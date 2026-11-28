@@ -37,6 +37,14 @@ For a marked cover satisfying complex Atiyah integrality, compute the [finite mi
 The diagonal equation supplies the cutoff using finite moments on that cover and a lower bound from the proposed witness.
 On at least one side the [matrix sum of the additional returns](../claims/Yin_C_A0361_v1.md#two-dual-columns-and-the-finite-matrix-bound) has a positive lower bound on both anchor directions at one order.
 For fixed first-pencil coefficients there is also a uniform finite ball distinguishing all half-increment groups from locally indicable markings.
+After imposing the maximal root of one known relation, fold the reference coefficients by their original endpoint and output row.
+The [two-row determinant bound and finite least-squares test](../claims/Yin_C_A0364_v1.md#the-signed-endpoint-calculation) detect a deficit on a linear combination of the two directions.
+For nonabelian loop groups first intersect all four anchor loop groups and test [malnormality or odd-dimensional abelian fibers](../claims/Yin_C_A0362_v1.md#the-intersection-at-both-anchors).
+A [free-by-cyclic example](../claims/Yin_C_A0363_v1.md#a-common-order-in-the-two-marked-groups) passes both positive matrix tests at the same order and realizes the diagonal commutator.
+For a common open label with nonzero mixed coefficient, the complete system also forces [negative real products of the two diagonal coefficients outside its centralizer](../claims/Yin_C_A0365_v1.md#a-trace-bound-on-the-centralizer).
+Use the [finite projection-column error bound](../claims/Yin_C_A0365_v1.md#a-finite-exclusion-from-bounds-on-the-two-projection-columns) to test an individual candidate.
+The remaining branch must realize those negative products along with positive two-direction returns and both off-diagonal identities.
+Seek an upper bound for their total negative contribution using the two off-diagonal identities between the original affine matrices at the same endpoints.
 In the witness group, adjoining a single constant row must increase the center-valued rank of one polynomial matrix by \((1/2)1\).
 For a given polynomial kernel measure the dimension \(h\) of its joint image in two selected input coordinates and the dimension \(b\) of the sum of their separate images.
 The [two bounded polynomial tests](../claims/Yin_C_A0255_v1.md#statement) recover both numbers, and \(b>h\) produces a nonzero two-square corner in the original scalar regular closure.
