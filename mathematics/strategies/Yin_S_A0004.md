@@ -43,8 +43,13 @@ For nonabelian loop groups first intersect all four anchor loop groups and test 
 A [free-by-cyclic example](../claims/Yin_C_A0363_v1.md#a-common-order-in-the-two-marked-groups) passes both positive matrix tests at the same order and realizes the diagonal commutator.
 For a common open label with nonzero mixed coefficient, the complete system also forces [negative real products of the two diagonal coefficients outside its centralizer](../claims/Yin_C_A0365_v1.md#a-trace-bound-on-the-centralizer).
 Use the [finite projection-column error bound](../claims/Yin_C_A0365_v1.md#a-finite-exclusion-from-bounds-on-the-two-projection-columns) to test an individual candidate.
-The remaining branch must realize those negative products along with positive two-direction returns and both off-diagonal identities.
-Seek an upper bound for their total negative contribution using the two off-diagonal identities between the original affine matrices at the same endpoints.
+When both positive tests pass and the separate negative contribution is large enough, [subtract the two off-diagonal products at the same original endpoints](../claims/Yin_C_A0368_v1.md#compressing-both-equations-on-the-same-set).
+The norm of the difference from a multiple of the two diagonal entries' difference controls the negative total, with the same equal-lift correction on both sides of the comparison.
+This rules out a nonabelian example at heat order \(102464\), where the required mass is \(1/16\) and the [actual mass exceeds \(1/10\)](../claims/Yin_C_A0368_v1.md#a-finite-cutoff-on-the-two-noncommuting-endpoints).
+For other pencils use the [two small singular subspaces on a common endpoint window](../claims/Yin_C_A0369_v1.md#a-finite-upper-bound-from-the-two-opposing-rows) or test several open coefficients against one centralizer.
+The two sides' mixed negative sums also obey a [joint lower bound](../claims/Yin_C_A0366_v1.md#the-four-signed-totals), and equality in a single nonzero open-coefficient bound forces an inversion subgroup.
+A [finite family with arbitrarily small tracial errors](../claims/Yin_C_A0367_v1.md#finite-matrices-with-strict-surplus-and-arbitrarily-small-errors) retains both positive tests and strictly more negative mass than every nonzero limiting open coefficient requires.
+In the remaining cases use the exact affine identities to bound the error in replacing the difference of the two off-diagonal products by a multiple of the diagonal difference, or to bound the overlap of the two small singular subspaces.
 In the witness group, adjoining a single constant row must increase the center-valued rank of one polynomial matrix by \((1/2)1\).
 For a given polynomial kernel measure the dimension \(h\) of its joint image in two selected input coordinates and the dimension \(b\) of the sum of their separate images.
 The [two bounded polynomial tests](../claims/Yin_C_A0255_v1.md#statement) recover both numbers, and \(b>h\) produces a nonzero two-square corner in the original scalar regular closure.
