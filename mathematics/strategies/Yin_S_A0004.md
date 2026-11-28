@@ -30,7 +30,13 @@ The same integral determinant hypothesis makes [regular ranks and algebraic Brow
 It now suffices, across torsion-free groups, to exclude one [complete traceless system of size two](../claims/Yin_C_A0250_v1.md#statement).
 A hypothetical failure of any rank, including an irrational rank, supplies all such systems in one finitely generated torsion-free extension by dividing projection traces on finite marked intervals.
 On the same marking the three simultaneous outputs must be \(E_{12},E_{21},E_{11}-E_{22}\) for a single family of bounded biorthogonal vectors with the paired left-translation spans in the [matrix-unit characterization](../claims/Yin_C_A0243_v2.md#statement).
-Use the diagonal-difference equation together with both off-diagonal equations; off-diagonal outputs alone already occur in the cyclic calibration.
+On a proposed finite local model, test whether both off-diagonal anchor matrices and the diagonal difference are [constant combinations of its two affine relation pencils](../claims/Yin_C_A0358_v1.md#lifting-the-three-witnessed-tensors), then test the two original regular rank increments.
+The diagonal difference forces [a common group label on paths joining the two anchors](../claims/Yin_C_A0359_v1.md#the-diagonal-difference-pairs-opposite-paths).
+An abelian intersection of the two closed-path groups at the first anchor forces a Klein bottle subgroup.
+For a marked cover satisfying complex Atiyah integrality, compute the [finite mixed return after removing all coincidences already present in the cover](../claims/Yin_C_A0360_v1.md#a-finite-signed-return-beyond-the-cover).
+The diagonal equation supplies the cutoff using finite moments on that cover and a lower bound from the proposed witness.
+On at least one side the [matrix sum of the additional returns](../claims/Yin_C_A0361_v1.md#two-dual-columns-and-the-finite-matrix-bound) has a positive lower bound on both anchor directions at one order.
+For fixed first-pencil coefficients there is also a uniform finite ball distinguishing all half-increment groups from locally indicable markings.
 In the witness group, adjoining a single constant row must increase the center-valued rank of one polynomial matrix by \((1/2)1\).
 For a given polynomial kernel measure the dimension \(h\) of its joint image in two selected input coordinates and the dimension \(b\) of the sum of their separate images.
 The [two bounded polynomial tests](../claims/Yin_C_A0255_v1.md#statement) recover both numbers, and \(b>h\) produces a nonzero two-square corner in the original scalar regular closure.
