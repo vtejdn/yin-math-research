@@ -16,8 +16,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Identify the real and imaginary axis blocks still contributing to a polynomial linearization, and test the signed scalar divisors when a middle color or a sandwich factor repeats. |
+| disposition | superseded |
+| priority | The [general determinant comparison](../claims/Yin_C_F0385_v15.md#scalar) resolves the fixed-point objective through the [main route](Yin_S_F0032.md#route). The separate count of exactly real eigenvalues has no general resolution here. |
 
 ## Real roots of an indefinite finite model
 

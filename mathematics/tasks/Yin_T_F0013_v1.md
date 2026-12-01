@@ -4,6 +4,11 @@ author: Yin
 
 # Dimension-limsup determinants of matrix-valued affine Wigner pencils
 
+The [general affine theorem](../claims/Yin_C_F0385_v15.md#decision-all-affine-scalar-reviewed) proves the ordinary limsup for every fixed matrix tuple and every permitted coupling.
+All diagonal factors of a full pencil converge in probability on common even dimensions; a shrunk subspace forces a zero determinant in every dimension.
+The [independent completion review](../audits/reviews/Yin_R_F0389_v15.md#all-affine-scalar-contracts) checks both cases against this contract.
+A separately assigned independent reviewer is inspecting the full matrix proof and its scalar application following the completion decision.
+
 ## Contract
 
 ### Input model
@@ -261,8 +266,7 @@ The distinction between public source status and the repository's internal resul
 The contract and selected lifecycle decision are unchanged by this literature assessment.
 
 ## Current decision
-
-[Selected decision](#decision-separated-determinant-objective)
+[Selected decision](#decision-original-affine-limsup-completed)
 
 ## Lifecycle and completion
 
@@ -278,3 +282,18 @@ The contract and selected lifecycle decision are unchanged by this literature as
 | Relation | Target | Scope |
 | --- | --- | --- |
 | contract | [Matrix-pencil determinant question](#contract) | Ordinary normalized determinant limsup equality for arbitrary fixed affine coefficients under fixed-law finite-variance Wigner inputs and arbitrary cross-size couplings. |
+
+### Decision original-affine-limsup-completed
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-01T23:47 |
+| status | completed |
+| authority | Yin selected the original Task for research under its recorded prove-or-counterexample contract. The responsible research agent evaluated the complete proof and the independent contract finding. |
+| reason | All finite-variance matrix pencils have the asserted full-dimensional ordinary limsup. Even-dimensional convergence in probability supplies a deterministic witnessing subsequence in the full-rank case. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| contract | [Original contract and completion criteria](#contract) | All stated fixed laws, within-dimension independence, arbitrary coupling and original mathematical objective. |
+| support | [Fixed proof](../claims/Yin_C_F0385_v15.md#statement) | Arbitrary complex affine coefficients, original true laws and diagonals, shrunk and full cases, and the ordinary normalized limsup on every coupling. |
+| review | [Independent proof and contract finding](../audits/reviews/Yin_R_F0389_v15.md#all-affine-scalar-contracts) | The independent examiner verified the complete fixed proof against every matrix Task requirement. |

@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test quadratic coefficient tensors and singular quadratic parts with repeated original colors, keeping the full-sequence area estimate. |
+| disposition | completed |
+| priority | The [all-polynomial Brown proof](../claims/Yin_C_F0186_v47.md#area) controls the ordinary planar potential through all dimensions, including products with repeated colors. |
 
 ## The full polynomial as one spectral problem
 

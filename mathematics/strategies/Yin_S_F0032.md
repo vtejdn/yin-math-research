@@ -16,8 +16,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Separate several spectral points on the same true finite arrays for full-sequence Brown convergence. Resolve the real and imaginary upper-axis matrix blocks, including their exact skew symmetry and genuine diagonals. |
+| disposition | completed |
+| priority | The [ordinary planar potential and Brown limit](../claims/Yin_C_F0186_v47.md#statement) and [two ordinary determinant upper limits](../claims/Yin_C_F0385_v15.md#statement) cover the three original contracts. |
 
 ## Current allocation and discriminating tests
 

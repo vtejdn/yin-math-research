@@ -4,6 +4,10 @@ author: Yin
 
 # Dimension-limsup determinants of scalar-valued Wigner polynomials
 
+The [prescribed-point theorem](../claims/Yin_C_F0385_v15.md#scalar) proves the ordinary limsup for every fixed scalar polynomial and every prescribed complex point under each allowed coupling.
+The [independent completion review](../audits/reviews/Yin_R_F0389_v15.md#all-affine-scalar-contracts) includes constants, the point \(P(0)\) and the original normalization.
+A separately assigned independent reviewer is inspecting the complete pencil-to-polynomial chain following the completion decision.
+
 ## Contract
 
 ### Input model and main question
@@ -243,8 +247,7 @@ The distinction between public source status and the repository's internal resul
 The contract and selected lifecycle decision are unchanged by this literature assessment.
 
 ## Current decision
-
-[Selected decision](#decision-separated-determinant-objective)
+[Selected decision](#decision-original-scalar-limsup-completed)
 
 ## Lifecycle and completion
 
@@ -260,3 +263,18 @@ The contract and selected lifecycle decision are unchanged by this literature as
 | Relation | Target | Scope |
 | --- | --- | --- |
 | contract | [Scalar-polynomial determinant question](#contract) | Ordinary normalized determinant limsup equality for every fixed scalar polynomial and fixed complex shift in the stated finite-variance model. |
+
+### Decision original-scalar-limsup-completed
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-01T23:47 |
+| status | completed |
+| authority | Yin selected the original Task for research under its recorded prove-or-counterexample contract. The responsible research agent evaluated the complete proof and the independent contract finding. |
+| reason | The arbitrary affine pencil comparison and the fixed-corner word chain give the original scalar ordinary limsup at every prescribed point under every allowed coupling. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| contract | [Original contract and completion criteria](#contract) | All stated fixed laws, within-dimension independence, arbitrary coupling and original mathematical objective. |
+| support | [Fixed proof](../claims/Yin_C_F0385_v15.md#scalar) | All complex scalar polynomials, each stipulated complex parameter, the exact finite and free linearization and the scalar normalization. |
+| review | [Independent proof and contract finding](../audits/reviews/Yin_R_F0389_v15.md#all-affine-scalar-contracts) | The independent examiner verified the complete proof against every scalar Task requirement, including constants and the stipulated value P(0). |

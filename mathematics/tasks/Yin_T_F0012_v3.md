@@ -7,6 +7,10 @@ author: Yin
 This is the finite-variance Wigner extension of the [completed GUE almost-sure contract](Yin_T_F0012_v2.md#contract).
 The GUE versions and their exact completion evidence remain preserved.
 
+The [full finite-variance proof](../claims/Yin_C_F0186_v47.md#decision-all-supports-brown-reviewed) gives almost-sure weak convergence through every dimension under each allowed coupling.
+Its [independent completion review](../audits/reviews/Yin_R_F0190_v46.md#all-supports-completion) checks the original hypotheses, all upper supports and the common event for bounded continuous tests.
+A separately assigned independent reviewer is inspecting the complete logical chain following the completion decision.
+
 ## Contract
 
 ### Input model and question
@@ -192,8 +196,7 @@ Neither upper-limit conclusion alone completes this Task's full-sequence almost-
 This organization leaves the present contract and selected lifecycle decision unchanged.
 
 ## Current decision
-
-[Selected decision](#decision-finite-variance-reopened)
+[Selected decision](#decision-original-brown-limit-completed)
 
 ## Lifecycle and completion
 
@@ -209,3 +212,18 @@ This organization leaves the present contract and selected lifecycle decision un
 | Relation | Target | Scope |
 | --- | --- | --- |
 | contract | [Finite-variance Wigner contract](#contract) | Fixed centered independent Wigner input laws with finite second moments, general scalar polynomials, and one-event almost-sure weak convergence under the stated cross-size couplings. |
+
+### Decision original-brown-limit-completed
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-01T23:47 |
+| status | completed |
+| authority | Yin selected the original Task for research under its recorded prove-or-counterexample contract. The responsible research agent evaluated the complete proof and the independent contract finding. |
+| reason | The ordinary potentials converge in local planar L1 through all dimensions on every allowed coupling. Their distributional Laplacians give the required Brown measure. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| contract | [Original contract and completion criteria](#contract) | All stated fixed laws, within-dimension independence, arbitrary coupling and original mathematical objective. |
+| support | [Fixed proof](../claims/Yin_C_F0186_v47.md#statement) | Local planar ordinary-log convergence and full-sequence almost-sure weak convergence for every fixed polynomial at the original two-moment law. |
+| review | [Independent proof and contract finding](../audits/reviews/Yin_R_F0190_v46.md#all-supports-completion) | The independent examiner verified the full fixed proof, all original support and coupling cases and the common event for bounded continuous tests. |

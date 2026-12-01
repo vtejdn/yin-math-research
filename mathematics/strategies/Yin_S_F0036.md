@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test actual physical-corner observations and conditional resampling for the longer repeated-power exteriors. |
+| disposition | completed |
+| priority | The [joint spectral-node proof](../claims/Yin_C_F0186_v47.md#nodes) and [area comparison](../claims/Yin_C_F0186_v47.md#area) give the full-sequence lower bound for each fixed polynomial. |
 | parent | [Ordinary cyclic shifts](Yin_S_F0035.md#route) |
 
 <a id="projected-sign-columns"></a>
