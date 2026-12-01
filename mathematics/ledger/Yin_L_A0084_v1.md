@@ -226,7 +226,7 @@ No invariance of \(Q\) under left \(B\)-multiplication, or commutation of its ke
 The analogous issue arises on the other endpoint side.
 
 The present calculation has not established conditions identifying the three actual transformations in (11) as one shared transform.
-Distinct blocks alone would not exclude that possibility: nonzero scalar multiples of one block induce the same displayed fractional transformation.
+Distinct blocks alone would not exclude that possibility: multiples of one block by nonzero complex scalars induce the same displayed fractional transformation.
 Such special cases have not been excluded by this comparison.
 Consequently this calculation has not supplied a common kernel transport of the kind proved from the single shared third-fraction coefficient matrix in C193 v9.
 Using one without establishing its actual coefficient and kernel-action conditions would drop cross-side data.
