@@ -441,6 +441,212 @@ If both old frames meet the punctured bound then a union bound gives both gains 
 Thus full \(q\)-direction steps of the initial gap have an unconditional usable right estimate and a precise missing mixed left estimate when \(q\ge3\).
 This transfer does not supply the partial final site at remainders \(1,\ldots,q-1\).
 
+<a id="cubic-cubic-mixed-obstruction"></a>
+## A mixed alignment compatible with both pure-power guards
+
+For \(p=q=3\) the left mixed initial-site estimate can fail on a bounded deterministic real symmetric pair, even when both singular kernels are simple and the punctured pure-power tests hold on both complete near-kernels.
+The shifts in this construction include a planar open set.
+It isolates the extra probabilistic input required by the displayed augmentation.
+
+Work first over \(\mathbb C^4\).
+Take \(X=\operatorname{diag}(-2,-1,1,2)\), \(a=(1,1,1,1)^{\mathsf T}/2\) and \(e=X^3a\).
+For real \(\tau,b\) near \(0,1\) set
+\[
+ g_1=(-1/6,1/3,-1/3,1/6)^{\mathsf T},\qquad
+ g_2=(1/6,-4/3,4/3,-1/6)^{\mathsf T},\qquad
+ g=g_1+(\tau+ib)g_2,\qquad z=\|g\|^2+\tau+ib .
+\]
+Then \(a^*g=e^*a=e^*Xg=0\), \(e^*g=1\), and \(a^*Xg=\tau+ib\).
+Let \(U=[e,a,g]\) and \(V=[a,g,za-Xg]\).
+The columns of \(U\) are independent since \(a\) is even under reversal and the odd vectors \(e,g\) are independent at this parameter and nearby.
+For the Hermitian completion observe that the off-diagonal pairings of \(U^*V\) in positions \(12,13,23\) are \(1,0,\|g\|^2\), with the corresponding conjugate transposes identical, and its diagonal entries are \(0,0,-g^*Xg\).
+Using \(L=V(U^*U)^{-1}U^*\) and \(R=I-U(U^*U)^{-1}U^*\), put
+\[
+                               Y=L+L^*R+R .
+\]
+Indeed \(L(I-R)=L\), and the compression of \(L\) to \(\operatorname{ran}U\) is Hermitian since \(U^*V\) is.
+It follows from the two complementary blocks that \(Y=Y^*\) and \(YU=V\).
+Thus \(Y X^3a=a,\ Ya=g,\ Yg=za-Xg\), giving
+\[
+          (Y^3X^3+XY)a=za,\qquad (YX^3-I)a=0 .
+\]
+For \(K=X^3Y^3+YX\) this identifies the left kernel at \(w=1+\bar z\) for the polynomial \(I+K\).
+
+Here are exact nonvanishing certificates for the corresponding right kernel on this same block.
+At \((\tau,b)=(0,1)\) the entries belong to \(\mathbb Q(i)\) and \(z=35/9+i\).
+Reduce the displayed formulas modulo \(101\), with \(i\mapsto10\); to take a conjugate, first change \(i\) to \(-i\) in the rational formula.
+The denominators in \(Y\) are invertible under this evaluation.
+The matrices \(Y\) and \(K-\bar zI\) reduce respectively to
+\[
+ \begin{pmatrix}80&25&48&52\\55&76&93&53\\98&59&76&96\\100&2&25&72\end{pmatrix},
+ \qquad
+ \begin{pmatrix}70&45&94&8\\7&2&55&11\\26&69&74&76\\99&86&80&6\end{pmatrix}.
+\]
+The first column \(h\) of \(\operatorname{adj}(K-\bar zI)\) reduces to \((24,69,16,85)^{\mathsf T}\), so the kernel has dimension one and this column is an actual right kernel vector.
+The determinants with columns \([a,Xa,X^2a,X^3a]\) and \([h,Yh,Y^2h,Y^3h]\) reduce to \(55\) and \(57\), respectively.
+For the conjugate block \(\det(\bar K-\bar zI)\) reduces to \(42\); one can use \(Y^{\mathsf T}\) for \(\bar Y\) in this computation.
+Thus, after replacing each Hermitian matrix by its realification \(\left(\begin{smallmatrix}\Re H&-\Im H\\\Im H&\Re H\end{smallmatrix}\right)\), the decomposition into the original four-dimensional sector and its conjugate leaves precisely these left and right kernels at the specified shift.
+Their pure-power estimates of degrees through three are strict by the two Krylov determinants, whereas the left mixed test has an exact null direction with coefficients proportional to \((-1,0,1)\) on \(a,X^3a,YX^3a\).
+All nonvanishing determinants remain nonzero in a neighborhood of \((0,1)\).
+Since \(\partial_\tau\Re z=1+2g_1^{\mathsf T}g_2=-8/9\) there and \(\Im z=b\), the real inverse function theorem gives an open set of shifts, with uniform positive bounds on a smaller compact neighborhood.
+
+To keep both near-kernels spread in arbitrarily large dimension, put \(n=8k\) and embed \(\mathbb R^8\) isometrically by \(Jv=v\otimes\mathbf1_k/\sqrt k\).
+Use \(JX_{\mathbb R}J^{\mathsf T}\) and \(JY_{\mathbb R}J^{\mathsf T}\) as the physical pair.
+On the orthogonal complement the polynomial is the identity; at the chosen shifts its lower singular bound is \(|1-w|\).
+On the embedded block the second ascending singular value stays bounded below on the smaller neighborhood.
+Every unit vector with residual \(\delta\) is therefore within \(O(\delta)\) of the corresponding unit kernel line, up to phase.
+Deleting a physical set \(T\) costs at most \(|T|\|v\|^2/k\) in squared norm for \(Jv\).
+In particular normalized pure polynomials of degrees at most three retain a constant norm on each required side after any \(\lfloor n/\log^2 n\rfloor\) erasures and sufficiently small residual.
+The left mixed relation survives identically on the same pair.
+Taking three orthogonal copies of the eight-dimensional block before the flat embedding makes the entire left and right kernels at the shift three-dimensional.
+The same lower bound for each normalized pure polynomial holds on every unit vector in the corresponding three-dimensional kernel, since the three squared norms add on orthogonal blocks.
+The previous flat embedding and the spectral gap on the kernel complement again give the punctured near-vector bounds in the large physical system.
+For every left kernel vector \(u\) one has \(YX^3u=u\).
+In any basis of the three-dimensional left kernel the projected columns \(X^3Yg\) and \(g\) therefore agree for every real fresh column \(g\), by adjunction.
+The actual left three-column determinant is identically zero despite the two full pure-power guards.
+This construction has deterministic dependent entries and supplies no probability estimate for independent Wigner arrays.
+
+<a id="many-power-spare-corners"></a>
+## Two pure directions and a complementary Schur corner
+
+For the mixed obstruction above the two pure incoming columns \(I,B=X_0^p\) and two pure outgoing rows \(I,Y_0\) still suffice at the algebraic level if the remaining \(q-2\) directions of each site are tested through the old top inverse.
+There is a specific spare direction in its joint coefficient image for every \(p\ge q\ge3\).
+In the inner Schur kernel index the rows by \(y^j\), \(0\le j<q\), and the columns by \(1\) and \(x^p y^k\), \(0\le k\le q-2\), absorbing the fixed row signs and permutations.
+For \(s=2\), the coordinate matrix \(H_s\) has entry one on \(j+k=q\) among the \(x^p y^k\) columns and zero elsewhere.
+Its only nonzero block is the invertible antidiagonal between the unused rows \(j=2,\ldots,q-1\) and unused columns \(k=1,\ldots,q-2\).
+For \(s=1\) use \(j+k=q-1\), between the unused rows \(j=1,\ldots,q-1\) and all \(x^p y^k\) columns.
+The first row and the single column without \(x^p\) are the active ones in this case.
+For \(p>q\), \(x^p\notin\mathbb C(y)\) on the irreducible curve as shown above, so any vanishing linear functional on the residue matrices must annihilate the coefficient of each power of \(y\) multiplying \(x^p\), in particular the indicated antidiagonal sum.
+For \(p=q\), on \(xy=t\) that coefficient occurs with multiplier \(t^q\) and power \(j+k-q\).
+For \(s=1\) this power is \(-1\), distinct from pure-column powers; for \(s=2\) it collides with the pure constant.
+Use **two** different simple branches \(t_1,t_2\) of \(t^q+t=w-1\).
+Their \(q\)-th powers differ by \(-(t_1-t_2)\); subtracting the constant-mode equations separates the antidiagonal from the pure constant.
+Exclude the finitely many critical levels and \(w=1\).
+The same functional argument cancels other distinct nodes and their conjugates by taking residues at this node alone.
+In particular \(H_s\), with just the indicated node supported, belongs to the joint matrix image modulo scalar kernels.
+This structured direction has zeros on the active rows and columns, which will isolate their pure overlaps even if all the omitted mixed linear columns align.
+
+<a id="many-power-boxes"></a>
+## A projected initial comparison with many original columns
+
+For a fixed regular old node let \(r\le2h\) be the largest gap \(t_r<N^{-Ah}t_{r+1}\) and put \(l=\lceil r/2\rceil\).
+Take \(l\) sites in specified order with \(s_j=2\) except \(s_l=1\) if \(r\) is odd, so \(\sum_j s_j=r\).
+At \(r=0\) the old determinant already supplies the initial product.
+Use the affine \(q\)-coordinate augmentation above, with old block \(\operatorname{diag}(M,I,\ldots,I)\); all \(q-2\) extra old identity channels have size \(n\).
+Suppose the singular gap is below one on the bottom side, so its \(r\) singular vectors are scalar physical vectors.
+On the original polynomial norm guard this follows from \(t_r\le N^{-Ah}t_{r+1}\) for large \(N\).
+Eliminating only the \((n-r)\) old scalar top and the identities gives the following normalized determinant, up to phase and the product \(p_{n-r}(M)\):
+\[
+        F(g_1,\ldots,g_l)=
+        \det\begin{pmatrix}
+        S_r&L(g)\\ R(g)&D+\mathcal Q(g,g)
+        \end{pmatrix}.
+\]
+Here \(S_r\) is the old bottom diagonal, \(L\) and \(R\) are its true physical frame observations, and \(D\) is the fixed internal corner, with any fixed signs from the auxiliary rows.
+The physical columns \(g_j\) in the following coefficient tests are raw: restore the factor \(N^{-1/2}\) in each linear occurrence in the final polynomial.
+The degree in any one column is at most \(2q\), one linear occurrence per new row or column in the uneliminated pencil.
+The top degree \(2q\) in **every** column is unchanged by \(D\) and gains the common factor \(N^{-ql}\).
+The top inverse has norm at most \(\max(1,t_{r+1}^{-1})\) and differs in its first physical block from \(M^{-1}\) by rank at most \(r\).
+The extra identity old channels contribute only fixed polynomial kernels.
+
+For precision, the finite-corner input needed below is the following one at this old node.
+On two fixed disjoint macroscopic physical panels, the finitely many same-site **symmetric** bilinear quadratic kernels have bounded-norm approximants after errors of arbitrarily small fixed fractional rank, and each real unit linear combination in a basis modulo scalar kernels has \(cn\) singular values above \(c\).
+The visible coefficient image of that basis contains both \(H_1,H_2\).
+This is the [finite-corner transfer](../claims/Yin_C_F0351_v8.md#ratios) and [basis-patch formulation](../claims/Yin_C_F0363_v4.md#patches) for the explicit rational kernels of the augmentation; below it is used only at its fixed-node, fixed-degree scope.
+Inter-site **unsymmetrized** kernels need no lower bound; their linear measurements against earlier probes can simply be set to zero.
+The deterministic construction now shows exactly how this input and the original punctured pure guards suffice.
+
+Set \(K=\lfloor n^{1/4}\rfloor\).
+For each of the \(l\) sites construct \(K\) alternatives consisting of finite coordinate sets (boxes) disjoint at that site.
+The aim is the following product property: for *every* choice of a box at each site, one monomial with \(2q\) distinct coordinates in each chosen box has absolute coefficient in \(F\) at least \(N^{-C h}\).
+All boxes, constants and tests are fixed before any original new column is drawn.
+
+First reserve \(2s_j\) disjoint maximum-volume coordinate bases for each alternative at site \(j\), successively outside all previously used indices, for the linear map \(g\mapsto(L_j(g),R_j(g))\) listing **all** old bottom entries on both sides.
+Each basis needs at most \(2qr\) coordinates.
+All these early reserves use \(O_q(h^2 K)=o(n/\log^2n)\) coordinates in total.
+On the common remaining set choose one formal \(g_j^0\) for each site.
+Choose them successively so that the \(s_j\) active pure columns and rows grow the two previously obtained volumes by at least \(N^{-C}\) each.
+Indeed, test \(s_j\) orthogonal directions perpendicular to all earlier active columns on the respective old bottom frames; the punctured pure estimates (5) and its \(X_0\) counterpart apply there.
+The fixed-dimensional complex Gaussian and projective-net test above, with a union bound for the two frames, gives both projected determinants and \(\|g_j^0\|\le C\sqrt n\) at once.
+The product of the two resulting square active-frame determinant moduli is at least \(N^{-Cl}\).
+Reproduce the *whole* pair \(L_j(g_j^0),R_j(g_j^0)\) on every reserved basis in its alternative, by expanding the common remaining coordinates in that maximum-volume basis.
+Each coefficient is at most \(\|g_j^0\|_1\le Cn\); these sparse probes will occupy the \(2s_j\) early slots.
+In particular every possible choice of alternatives gives the same early linear matrices.
+
+For each site, each alternative, and each of its \(q-s_j\) remaining pairs of slots, construct a bounded finite combination of bilinear probes realizing \(H_{s_j}\) in the same-site quadratic matrix.
+Use real unit vectors on the two different macroscopic panels.
+Require all old bottom linear observations on either vector to vanish.
+Require every mixed bilinear entry with all the previously fixed early vectors and with every late vector of an earlier pair to vanish, in both possible orders and using the kernels for their corresponding sites.
+These are \(O_q(hK)\) linear constraints on each panel, with real and imaginary parts separated, since each pair will need only a bounded number of probes.
+For this construction also remove all earlier coordinate supports and project off the rank-error ranges for the same-site matched corner.
+On the remaining two subspaces every unit real combination of the basis kernels still has operator norm bounded below, because the lost rank is smaller than the available positive fraction.
+The kernel evaluations on unit pairs are bounded above by the approximants there.
+By finite-dimensional real convex duality the balanced convex hull of these evaluation vectors contains a Euclidean ball of fixed radius in the basis coordinates.
+Thus each bounded target in that matrix image, in particular \(H_{s_j}\), is a linear combination of a bounded number of evaluations, with sum of absolute weights bounded by a fixed constant.
+This follows also by Carathéodory after scaling by the ball radius.
+Use a sum of paired evaluations for each specified pair of slots, so its two probe vectors in each term are matched; probes from different terms for the same pair are never used together.
+
+The vectors in one such matched pair can be replaced by sparse vectors without changing any required evaluation.
+For its first member take a maximum-volume coordinate basis for the finite linear list of bottom values, all mixed values with earlier probes, and every same-site quadratic entry against the current second member, on the allowed panel coordinates.
+Expand this first unit vector on that basis in the observation image; the coefficients are bounded by \(\sqrt n\) by Cramer's rule.
+Then do the same for its second member against the now sparse first member and all earlier tests.
+There are \(O_q(hK)\) retained coordinates per vector.
+The two panels are disjoint, and the union of supports for the terms of this matched pair is excluded in all subsequent pairs.
+Rank-error range constraints need only hold while selecting the original dense unit pair: its actual bounded quadratic values, including all zeros, survive the sparse replacements exactly.
+Thus the total number of forbidden coordinates over the construction is \(O_q((hK)^2)=o(n/\log^2 n)\), consistent with the earlier lower-rank and puncture budgets.
+The real and complex test lists have boundedly many entries per previous probe even if the true inter-site inverse kernels have arbitrarily large individual norms.
+
+Fix one alternative at each site and polarize the top degree of \(F\) in its \(2q\) separate slots there.
+Sum over the chosen representations of \(H_{s_j}\) for all designated late pairs.
+When \(S_r\) is replaced by zero, expansion in all old bottom rows and columns requires \(2r\) linear factors.
+Every late linear observation vanishes, so all these factors use exactly the \(2r\) early slots.
+The only remaining quadratic observations are the designated same-site matched pairs.
+After their bounded weighted sums they give \(H_{s_j}\) on each pair.
+Since each such matrix is supported on precisely the inactive rows and columns, the expansion leaves the two square determinants of the active early columns and rows, times the product of the nonzero complementary antidiagonal determinants.
+In detail all early slots for one site carry the same linear observations, so their coefficient for this site is multiplied by \((2s_j)!\); the \(q-s_j\) copies of the same complementary matrix give the factor \((q-s_j)!\), with the fixed additional factor two if using bilinear symmetrization.
+There is one overall sign from permuting the rows and columns.
+The resulting modulus is at least \(N^{-Cl}\).
+
+Restoring \(S_r\), a terms group containing \(a\ge1\) old bottom entries has only \(2(r-a)\) early linear slots.
+Exactly \(a\) additional early–early quadratic factors must occur: mixed early–late and unmatched late–late factors vanish.
+Every such early quadratic value is bounded by \(N^C\max(1,t_{r+1}^{-1})\), regardless of the previous choice of bases; each matched late value is bounded.
+The \(a\) small entries cost at most \(t_r^a\).
+All determinant permutations, fixed coefficients, sparse probe norms and sums of representation weights give a remaining factor at most \(N^{C'h}\), independently of the gap exponent \(A\).
+Consequently one can take \(A\) large enough for the complete restored sum to have modulus at least half the preceding lower bound.
+Expand the probes in their coordinates.
+Within each site its \(2q\) slots have disjoint supports for every matched choice of probes, so this derivative detects only monomials with \(2q\) distinct coordinates there.
+The product of all \(\ell^1\) bounds, the sums of representation weights, and the normalization \(N^{-ql}\) together cost at most \(N^{C''h}\).
+This proves the product property claimed for the boxes, including odd \(r\).
+
+<a id="many-power-original-return"></a>
+## Returning a product of coefficient boxes to the independent raw columns
+
+Here is a probability consequence of this product property that permits \(l=O(h)\) while keeping the local degree \(d_0=2q\) fixed.
+At each node of depth \(i\) choose a box in each of sites \(1,\ldots,i\).
+After observing the independent columns at sites \(i+1,\ldots,l\), take the coefficient vector of all monomials on \(d_0\) distinct coordinates per selected box at the first \(i\) sites.
+Call this node good if its maximum coordinate exceeds a threshold \(\lambda_i\).
+Before any observations all depth \(l\) nodes are good at \(\lambda_l=N^{-Ch}/2\) by the product property.
+Let \(D_0\le 2n^{d_0l}+2\) bound the real dimension after separating real and imaginary parts of any such vector.
+For a depth \(i-1\) node, condition on the already observed later columns.
+If at least \(K/(l+1)\) of its children are good, each such box at site \(i\) supplies a \(d_0\)-distinct coordinate monomial whose coefficient vector over the parent coordinates has Euclidean norm at least \(c\lambda_i\).
+These monomials are disjoint since the boxes for a single site are disjoint.
+One real unit linear functional in the parent coefficient space sees at least a fixed fraction at scale \(c'\lambda_i/\sqrt{D_0}\).
+Indeed a uniform spherical functional has a fixed positive probability of that overlap with any one such vector, by its second and fourth moments.
+Fix it before the site-\(i\) draw.
+The two-copy and fair-selector interval estimate for a degree \(d_0\) real polynomial now bounds conditional failure by \((K/(l+1))^{-1/2+o(1)}\) at the corresponding constant-fraction width.
+This uses only independent original entries at that site and the fixed input laws; e.g. interval thresholds are reduced by the fixed lower bound on the \(d_0\) endpoint half-differences.
+If the parent maximum were below \(\lambda_{i-1}=c_0\lambda_i/D_0\), its selected scalar absolute value would lie within that interval by the Euclidean norm bound, choosing \(c_0>0\) sufficiently small.
+
+Write \(\epsilon_i\) for the expected bad fraction of depth \(i\) nodes, averaging over their uniform independent box choices and the later actual column draws.
+The fraction of parents with too few good children is at most \(\epsilon_i/(1-1/(l+1))\) in expectation by Markov.
+Thus \(\epsilon_{i-1}\le(1-1/(l+1))^{-1}\epsilon_i+(K/(l+1))^{-1/2+o(1)}\).
+Starting at \(\epsilon_l=0\), the total multiplicative loss is at most \(e\) and \(\epsilon_0\le C l(K/(l+1))^{-1/2+o(1)}=n^{-1/8+o(1)}\).
+The final threshold is at least \(N^{-C h^2}\), since \(D_0\le 2n^{2ql}+2\).
+This prices one initial group relative to \(p_{n-r}(M)\); it conditions only in the reverse deterministic order of independent fresh columns.
+Using, for instance, 40 disjoint predetermined starting groups would make this group loss \(n^{-5+o(1)}\) conditional on their common old matrix, without conditioning later regular updates on a winning ordering.
+The adjacent-gap cost from the original principal trims remains \(O(h^3\log N)\).
+The complete fixed-power application still needs the explicit joint kernel/finite-corner check for the affine augmented pencil and both filtrations of the final restoration.
+
 ## A conditional multi-panel estimate
 
 First fix an old block.

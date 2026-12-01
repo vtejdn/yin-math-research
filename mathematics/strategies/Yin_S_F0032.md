@@ -428,7 +428,8 @@ For the [zero-energy problem without a positive diagonal difference](../drafts/Y
 The [odd-to-even determinant comparison](../claims/Yin_C_F0376_v2.md#decision-alternating-ordinary-reviewed) now gives the full almost-sure limsup at zero for the three-channel alternating sign model.
 The [original-law proof](../claims/Yin_C_F0376_v3.md#decision-fourth-real-reviewed) extends the comparison to fourth upper moments and second diagonal moments.
 The [three-channel classification](../claims/Yin_C_F0376_v4.md#decision-complex-triple-reviewed) allows complex alternating coefficients and constant changes on both sides.
-For further independent colors contributing to several channel directions at once, test the projection and bordering estimates on the actual raw coordinates after normalizing their covariance.
+For overlapping real alternating coefficients and a real alternating drift, the [coarse-scale terminal comparison](../claims/Yin_C_F0376_v7.md#decision-ten-thirds-reviewed) uses the original independent colors above a common \(10/3\) upper moment.
+Separate the restoration of a large singular subspace from the final few directions to reach upper laws closer to two moments.
 The [published cusp theorem's covariance assumption](../drafts/Yin_D_F0048.md#ehr25-fullness) excludes the correlated two-channel example.
 The [invertible sign evaluations](../claims/Yin_C_F0354_v1.md#statement) already address support, leaving the probability of a large logarithmic loss as the relevant quantity.
 

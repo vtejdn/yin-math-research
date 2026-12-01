@@ -101,4 +101,5 @@ The [critical recurrence theorem](../claims/Yin_C_F0373_v7.md#decision-critical-
 For arbitrary couplings, seek dimensions along which the probability of a fixed deficit tends to zero.
 The [nested-array theorem](../claims/Yin_C_F0373_v8.md#decision-joint-exchangeability-reviewed) covers the standard leading-minor coupling by conditioning on the failure event and preserving each original marginal through simultaneous vertex relabeling.
 For a general finite-size coupling, control the [smaller physical determinant on the flagged sites](../claims/Yin_C_F0373_v9.md#decision-physical-tail-space-reviewed) at the fixed nonreal point.
-With a bounded reference resolvent, estimate the terms that couple disjoint large edges and the number of near-singular local blocks that remain.
+The [original matching comparison](../claims/Yin_C_F0373_v10.md#decision-offsite-count-reviewed) permits removal of collisions at \(i\).
+Control the frequency of remaining edges whose one-edge determinant is close to an allowed integer root, taking account of the terms coupling different edges.
