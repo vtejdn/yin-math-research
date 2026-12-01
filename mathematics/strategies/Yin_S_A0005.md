@@ -13,40 +13,34 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Primary A0001 investigation: assess the full-support certificate on original unresolved inputs, retaining deficient support and the complete matrix-rank gap. |
+| disposition | paused |
+| priority | Selected row calibration completed; defer extension until an original unknown-rank input has a justified saturated pivot or graph-preserving transport. |
 
 ## Current allocation
 
-The [marked-input theorem](../claims/Yin_C_A0121_v2.md#statement), independently checked in [R_A0259](../audits/reviews/Yin_R_A0259_v1.md#full-support-for-the-specified-marked-input), completes the selected noncentral property-(T) calibration.
-For a specified finite generating sum with an isolated power added to the second vertex, its complete graph has expected support \(I_3\) and Hardy defect zero.
-The proof treats every bounded measurable edge relation through the full specialized block and two isolated cosets.
-Both vertex graph rows have rank one through their constant last coordinates, so the graph formula needs no unknown vertex integrality premise on this input.
-Its row rank was already known; the new result is the actual expected-support certificate.
+The [complete original-row theorem](../claims/Yin_C_A0121_v4.md#statement), independently checked in [R_A0265](../audits/reviews/Yin_R_A0265_v1.md#exact-support-classification-for-the-original-unmarked-row), resolves the selected support question for every finite \(U_1\in\mathbb CV_1\), \(U_2\in\mathbb CV_2\).
+The unchanged complete graph of \((a_1+b,U_1)+(U_2,a_2-b)\) has rational expected support.
+It is either the identity or the explicitly classified rank-one edge projection; a finite Laurent coefficient system on the original graph rows decides the case.
+In particular the original generating-sum inputs have full support without any added marker.
 
-The [marker-degeneration family](../claims/Yin_C_A0121_v3.md#statement), independently checked in [R_A0261](../audits/reviews/Yin_R_A0261_v1.md#constant-nullity-and-a-drop-in-expected-graph-support), prevents extending full support by simply deleting the added term.
-Its input converges in norm and its row nullity stays one, but the expected graph support has trace three at every nonzero parameter and trace one at zero.
-The limiting support remains rational, so this is not a rationality counterexample or a failure of every graph transport.
+The complete Taylor equations recover all bounded edge relations.
+The fixed pivot has finite group-ring inverse, and left edge linearity reduces the equations to a finite-dimensional rational coefficient span.
+Endpoint conditions alone remain insufficient even across all specified two-weight representations, as the same theorem's actual false positive shows.
+The [marker-degeneration example](../claims/Yin_C_A0121_v3.md#statement) remains a separate valid boundary: the proof does not remove a marker by continuity.
 
-The bounded strategy comparison now asks whether the new edge-relation method can control rational deficient support or unknown rank on a specified original finite input.
-Retain the complete original graph; adding an isolated power without an exact transport changes the object.
-One possible test derives finite coset equations for its bounded edge annihilator from the full deformation, but those equations must be sufficient for the actual annihilator before their rational solution space can identify the support.
-A necessary finite system alone does not close that gap.
-Choose an actual unresolved input and a discriminating first test, or defer this extension if both outcomes merely return to the existing unknown rank.
-Do not allocate another known-full-rank marked family as new matrix coverage.
+The row rank was known before this calculation.
+The theorem supplies no new unknown rank or all-matrix vertex coverage.
+The possible rank-two support would have yielded actual fractional vertex ranks, but the explicit classification excludes it for the entire row family.
+Close that calibration and allocate no further rank-two or marked-input search within it.
 
-Rational graph support feeds the [two-vertex rank formula](../claims/Yin_C_A0007_v13.md#statement); the two indicated vertex ranks must still be checked for each new input.
-The [Hardy criterion](../claims/Yin_C_A0120_v1.md#statement) concerns the ordinary dimension of the actual off-support image, not decay of expected-projection entries.
-The [A0003 route](Yin_S_A0013.md#current-allocation) owns a different finite-rank recovery problem.
-The [three-translation corner test](Yin_S_A0012.md#current-allocation) remains deferred until a specific missing vertex-rank premise makes it useful.
-The all-group A0001 contract remains open, including inputs outside an amalgamated decomposition.
+A new investigation on this route requires a specified original unknown-rank input and an independently justified pivot saturating its actual rank, or an exact graph-preserving transport with controlled remaining vertex ranks.
+A padding argument whose correction still contains the original unknown rank does not meet that condition.
+The [general graph formula](../claims/Yin_C_A0007_v13.md#statement) and [Hardy criterion](../claims/Yin_C_A0120_v1.md#statement) remain available at their proved scopes.
+The main agent's bounded comparison now selects among broader A0001 mechanisms using this completed calibration and the failed finite-clearing branch in S_A0004.
+The original all-group, all-matrix Task remains open.
 
-For the displayed retained rows \(Y_1=(a_1+b,U_1)\) and \(Y_2=(U_2,a_2-b)\), the original row rank is already one for every indicated pair \(U_1,U_2\).
-Indeed, in the [finite quotient representation](../claims/Yin_C_A0121_v1.md#the-finite-quotient-detecting-the-commutator), the edge element has zero off-diagonal blocks, the first block of \((Y_1)_{12}\) is \(\lambda(a_1)\otimes\pi(a)_{12}\), and the second block of \((Y_2)_{21}\) is \(\lambda(a_2)\otimes\pi(a)_{21}\).
-Both are invertible, so each rectangular corner has full row rank \(d\); the [corner inequality](../claims/Yin_C_A0123_v1.md#statement) gives \(2d\operatorname{rk}_G(Y_1+Y_2)\ge2d\).
-The row has one output, hence its rank and its kernel dimension are both one, and its graph projection has trace one.
-This direct specialization supplies no formula for the expected graph support or its Hardy defect.
-Retain this input only for that recovery question; a new rank application must escape the same two full rectangular corners and check its required vertex-rank premises.
+The [three-translation corner branch](Yin_S_A0012.md#current-allocation) remains deferred until a concrete missing vertex-rank premise makes it useful.
+The [A0003 route](Yin_S_A0013.md#current-allocation) owns the different original finite-rank recovery problem.
 
 ## Cyclic edge support through a regular group action
 
@@ -59,11 +53,10 @@ This gives an ordinary finite-rank problem for one explicit cyclic dual.
 The worked example has a one-dimensional image although the expectation before taking support has a nonrational coefficient and no gap on its support.
 
 The [property (T) vertex double](../claims/Yin_C_A0121_v1.md#the-obstruction-to-an-amenable-action) excludes an amenable action free on its cyclic edge.
-Test the Hardy condition there on a two-column, one-row additive matrix with a finite generating sum \(U_j\) from each vertex, for example the sum of rows \((a_1+b,U_1)\) and \((U_2,a_2-b)\) in the notation of that claim.
-Such an input has kernel dimension at least one, so its graph support contains actual information even before its rank is known.
-First test whether the expected graph support is full or is already fixed by edge Laurent relations.
-If neither happens, use exact edge restrictions or bound the ordinary off-support rank; decay or smoothness of the full expected kernel alone does not control this dimension.
-Independently proved vertex ranks are still needed to deduce the target integer.
+The [complete support classification](../claims/Yin_C_A0121_v4.md#statement) now resolves every finite input of the selected two-column row form on that double, including the original generating sums.
+It gives full support except for the explicit rank-one edge graph, and therefore finite Hardy defect throughout this family.
+The known row rank and the two constant graph columns fix the integer in this calibration.
+Other original matrices still require their own support and vertex-rank arguments.
 The [agent-S comparison](../ledger/Yin_L_A0069_v1.md#first-priority-for-all-matrix-sizes) records the scope relative to finite-edge permanence and the alternative route for an individual pencil.
 
 ## Algebraically normalized affiliated frames

@@ -252,6 +252,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0262](Yin_R_A0262_v1.md#actual-coefficients-and-the-canonical-one-step-obstruction) | Independent review of actual conjugation fields, the canonical single-shear obstruction and two-step recovery | [v1](Yin_R_A0262_v1.md) |
 | [Yin_R_A0263](Yin_R_A0263_v1.md#whole-finding) | Independent review of the localized ratio-family classification and the actual normalization obstructions | [v1](Yin_R_A0263_v1.md) |
 | [Yin_R_A0264](Yin_R_A0264_v1.md#actual-character-and-local-scalar-recovery) | Independent review of character-based repeated-label recovery from a local analytic scalar hypothesis | [v1](Yin_R_A0264_v1.md) |
+| [Yin_R_A0265](Yin_R_A0265_v1.md#exact-support-classification-for-the-original-unmarked-row) | Independent review of the complete original-row cyclic graph-support classification and finite criterion | [v1](Yin_R_A0265_v1.md) |
+| [Yin_R_A0266](Yin_R_A0266_v1.md#whole-finding) | Independent proof and native-program review of primitive word residues and the bounded common-character comparison | [v1](Yin_R_A0266_v1.md) |
+| [Yin_R_A0267](Yin_R_A0267_v1.md#central-scalar-cases-and-the-exact-fixed-pair-obstruction) | Independent review of central cyclic recovery without the local scalar hypothesis and the full fixed-pair orbit obstruction | [v1](Yin_R_A0267_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

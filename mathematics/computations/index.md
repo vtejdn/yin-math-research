@@ -9,7 +9,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_J_A0002](programs/Yin_J_A0002/readme.md) | Three double fibers in a finite image of the Nielsen–Soelberg eight-by-eight product table |  |
 | [Yin_J_A0003](programs/Yin_J_A0003/readme.md) | Exact fibers, coefficient families and an eight-equation contradiction on exterior thickenings of the Nielsen–Soelberg pair |  |
 | [Yin_J_A0004](programs/Yin_J_A0004/readme.md) | Product buckets, all possible sub-supports and coefficient contradictions on the Mian–Siddique rectangle |  |
-| [Yin_J_A0005](programs/Yin_J_A0005/readme.md) | Exact group rewriting, appendix products and unique-product tests on two-generator balls in Gardam's group |  |
+| [Yin_J_A0005](programs/Yin_J_A0005/readme.md) | Exact group rewriting, appendix products, bounded unique products and common-character residue comparisons in Gardam's group |  |
 | [Yin_J_A0006](programs/Yin_J_A0006/readme.md) | Girth, index-six subgroup certificates and integral abelianizations for the seven exceptional positive triples |  |
 | [Yin_J_A0007](programs/Yin_J_A0007/readme.md) | Endpoint multiplicities of nonbacktracking walks for the seven exceptional positive triples |  |
 | [Yin_J_A0008](programs/Yin_J_A0008/readme.md) | Gaussian periods and five- and ten-coordinate prime matching certificates at orders 20 and 25 |  |

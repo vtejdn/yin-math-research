@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Primary A0002 investigation: test primitive actual-word data at the allowed prime on residual common-character degree-one chains. |
+| priority | Primary A0002 allocation: reassess actual complex product-table and residual-word mechanisms after the bounded first-residue probe. |
 
 ## Current allocation
 
@@ -47,13 +47,17 @@ An actual degree-one pair built from \(X^4\) has a different common edge norm, s
 An explicit conjugation also takes an actual word outside the localized matrix order.
 The first missing condition on a general chain is membership of the recovered parameter in the distinguished commutative field, or a separately justified integral replacement for that presentation.
 
-One researcher now tests the actual normal-word information at the allowed prime \(s=1\), restricted throughout to nontrivial support in the common kernel of both characters.
-Retain the polynomial representatives, their central powers, pole orders and common edge norm when applying the rank-one and rank-two specialization in C108.
-Check whether the degree-one relation forces a useful flag or word-cancellation condition not already implied by the cubic and common norm.
-A finite search supplies only its stated range; another character-separated example cannot settle this residual test.
-Return a new actual-input restriction, an admissible integral normalization, or a concrete failure of the proposed prime-level implication.
-If the information only repeats the existing norm tests, stop that branch.
-The general residual degree-one implication and the chains of degrees two and three remain separate open questions.
+The [primitive-word result](../claims/Yin_C_A0110_v8.md#statement), independently checked with its native program in [R_A0266](../audits/reviews/Yin_R_A0266_v1.md#whole-finding), proves exact matrix pole orders and a necessary binary residue relation for a degree-one chain.
+The actual common-character pair \(bca,cab\) passes the original cubic but has independent residues.
+A second actual pair has dependent residues and a nonsingular adjoint pencil, so that first dependence is not sufficient.
+The [bounded J5 probe](../computations/programs/Yin_J_A0005/readme.md#separate-common-character-flag-probe) checks fourteen words and 91 pairs; all 21 cubic passes are already excluded by the old adjoint determinant.
+It supplies no new finite-annihilator support coverage.
+
+Stop the first-residue sufficiency branch and do not expand the same word list as a substitute for a new mechanism.
+A bounded agent-S comparison now rechecks the full complex zero-divisor contract against the actual integral-lift/product-table, commutator and residual-word routes.
+Its next selected test must specify an actual group, support and coefficient input and explain how either outcome changes the mathematical allocation.
+A higher-jet reformulation alone is insufficient: v5 already gives finite exact systems over the rational center.
+The actual residual degree-one implication and the chains of degrees two and three remain open, and the Gardam subproblem does not replace the full Task.
 
 The modular-lifting direction resumes only with collected factors, their actual product table and the residual element of one fixed integral lift.
 Apply the [sofic residual and amenable-coset criteria](../claims/Yin_C_A0039_v3.md#statement) to that input first.
