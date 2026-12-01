@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the joint covariance of the actual incoming and outgoing sign columns for the commutator cubic before selecting independent panels. |
+| priority | Test the projected-column and independent-panel estimates beyond fair signs, and test the two-repeated-color quartic on its original columns. |
 | parent | [Ordinary cyclic shifts](Yin_S_F0035.md#route) |
 
 <a id="projected-sign-columns"></a>
@@ -23,9 +23,8 @@ author: Yin
 
 For \([x,y]x\), condition on both old principal blocks and use their near-kernel frames \(U,V\).
 The [explicit incoming and outgoing observations](../drafts/Yin_D_F0045.md#cubic-physical-columns) depend on the same pair of fresh sign columns.
-For a proposed selection, form the real coefficient matrix \(J(U,V)\) of the stacked observations and remove exact linear dependencies before estimating the nonzero spectrum of \(N^{-1}JJ^{\mathsf T}\).
-Test a quantitative lower bound for the surviving directions on the original law, keeping track of the left and right volumes required by the [parent route](Yin_S_F0035.md#discrete-continuation-through-matrix-evaluations).
-If the bound survives, identify independent panels whose signs are still fresh after conditioning and check the [oversampled subspace estimate](../claims/Yin_C_F0196_v5.md#restricted-small-ball) for the corresponding old-measurable spaces.
+The [principal-trim proof](../claims/Yin_C_F0367_v2.md#argument) obtains the gain on the original signs by keeping three incoming and three outgoing directions and bounding the two projected volumes on the same event.
+For other entry laws, test the [oversampled subspace estimate](../claims/Yin_C_F0196_v5.md#restricted-small-ball) on the corresponding old-measurable spaces and check which panels retain independent entries after conditioning.
 Subsequent compressions require a fresh measurability check.
 If the panel estimate does not apply, the [arithmetic alternative](../drafts/Yin_D_F0045.md#a-conditional-multi-panel-estimate) requires a Gram bound and a least common denominator bound for the actual differenced coefficients, with enough probability decay after differencing.
 Resume the correlated-product disk test when there is a lower bound for the original near-kernel overlap with \(3A+B\) that controls the determinant somewhere in the disk.
@@ -50,7 +49,8 @@ Neither a first characteristic coefficient at infinity nor pointwise convergence
 The 19 November 2026 [discrete tests](../ledger/Yin_L_F0070_v3.md#density-obstructions) rule out replacing density slicing by coefficient irreducibility or large Boolean relative gradients alone.
 The [finite matrix residue detector](../ledger/Yin_L_F0070_v3.md#physical-detector) provides a different source of algebraic information, including an antisymmetric physical cross-color test that recovers all three auxiliary directions.
 The [commutator-cubic extension](../ledger/Yin_L_F0070_v4.md#schur) supplies the analogous full four-channel detector for \([x,y]x\).
-Prioritize its actual independent-panel and selected-volume interface; the earlier commutator companion has a thin-support Brown problem and served only as the first test of this mechanism.
+For the zero-diagonal sign cubic, the [selected-volume and six-panel proof](../claims/Yin_C_F0362_v5.md#cubic-terminal-tests) now supplies the full planar limit.
+To extend the input class, identify the concentration estimate for each actual fresh draw and check the probability left after all panel differences.
 The correlated-product disk pairing and the quartic principal trims above remain unresolved, without a claim that this new detector supplies either estimate.
 
 For a purely atomic upper law \(\mu\) and an absolutely continuous replacement \(\nu\), consider the mixture \((1-\theta_N)\mu+\theta_N\nu\) on its \(M=N(N-1)/2\) independent upper entries.

@@ -590,9 +590,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0359](Yin_R_F0359_v2.md#all-shifts) | Independent reviews of the winding obstruction, static Gram observation, affine realization and counterexamples at every shift | [v1](Yin_R_F0359_v1.md), [v2](Yin_R_F0359_v2.md) |
 | [Yin_R_F0364](Yin_R_F0364_v4.md#critical-shifts-whole-proof) | Independent proof review of the two critical real shifts for correlated sign forms | [v1](Yin_R_F0364_v1.md), [v2](Yin_R_F0364_v2.md), [v3](Yin_R_F0364_v3.md), [v4](Yin_R_F0364_v4.md) |
 | [Yin_R_F0367](Yin_R_F0367_v3.md#disk-minors-whole-proof) | Independent reviews of the cyclic pencil, the polynomial cutoff and the disk criterion with Taylor minors | [v1](Yin_R_F0367_v1.md), [v2](Yin_R_F0367_v2.md), [v3](Yin_R_F0367_v3.md) |
+| [Yin_R_F0370](Yin_R_F0370_v5.md#commutator-terminal-whole-proof) | Planar Brown convergence of the commutator cubic for two sign Wigner matrices | [v1](Yin_R_F0370_v1.md), [v2](Yin_R_F0370_v2.md), [v3](Yin_R_F0370_v3.md), [v4](Yin_R_F0370_v4.md), [v5](Yin_R_F0370_v5.md) |
+| [Yin_R_F0372](Yin_R_F0372_v3.md#entry-law-arc-whole-proof) | Review of the fixed-point determinant along a variance-preserving arc of Wigner laws | [v1](Yin_R_F0372_v1.md), [v2](Yin_R_F0372_v2.md), [v3](Yin_R_F0372_v3.md) |
+| [Yin_R_F0375](Yin_R_F0375_v2.md#commutator-trims-whole-proof) | Principal singular-value trims for the real sign commutator cubic | [v1](Yin_R_F0375_v1.md), [v2](Yin_R_F0375_v2.md) |
 | [Yin_R_F0376](Yin_R_F0376_v1.md#log-concentration-whole-proof) | Independent review of quantile-grid tube probabilities and Wigner limits under logarithmic concentration | [v1](Yin_R_F0376_v1.md) |
 | [Yin_R_F0378](Yin_R_F0378_v1.md#quadratic-finding) | Self-review of anticommutator duals and the precise quadratic selfadjoint obstructions | [v1](Yin_R_F0378_v1.md) |
 | [Yin_R_F0379](Yin_R_F0379_v1.md#shared-projection-finding) | Self-review of the maximal Delta example without a liberation dual system | [v1](Yin_R_F0379_v1.md) |
+| [Yin_R_F0380](Yin_R_F0380_v1.md#power-law-sign-whole-proof) | Algebraic eigenvalues and quadratic sign anti-concentration at a shared Wigner factor | [v1](Yin_R_F0380_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

@@ -39,6 +39,31 @@ The next quantitative test is to find exposure-compatible selected directions wi
 Only old-measurable spaces can be tested directly with the existing oversampling estimate.
 After a new compression, establish the new measurability and independence before reusing it; the displayed formulas alone give neither that induction nor the initial principal trims.
 
+<a id="cubic-selected-trims"></a>
+## Three directions on each side of the commutator cubic
+
+The [fixed trim argument](../claims/Yin_C_F0367_v2.md#argument) selects incoming columns \(1,2,3\) and outgoing rows \(2,3,4\) and uses the resulting product gain to reach two polylogarithmic principal trims.
+Its [statement and current decision](../claims/Yin_C_F0367_v2.md#statement) specify the sign laws, parameter scope and review status.
+The terminal problem below uses these scalar trims and an exterior with different left and right channel equations.
+
+<a id="commutator-exterior"></a>
+## Current boundary of the commutator-cubic calculation
+
+The [one-direction exterior compression](../claims/Yin_C_F0362_v5.md#commutator-exterior) holds on the actual principal block of the two-channel pencil at every nonzero parameter.
+
+<a id="one-color-cubic-detector"></a>
+The corresponding [three-direction residue calculation](../claims/Yin_C_F0362_v5.md#one-color-cubic-detector) fixes one color and uses one actual fresh column of the other color.
+It is a different observation from the original four-channel joint two-color kernel.
+
+<a id="cubic-initial-flags"></a>
+The [initial flag argument](../claims/Yin_C_F0362_v5.md#cubic-initial-flags) tests the two required orientations through near-eigenvectors of \(X[X,Y]\).
+
+<a id="cubic-terminal-tests"></a>
+The [six-panel argument](../claims/Yin_C_F0362_v5.md#cubic-terminal-tests) gives the [reviewed Brown limit](../claims/Yin_C_F0362_v5.md#decision-commutator-terminal-reviewed) for zero-diagonal fair signs.
+The deterministic analysis of the four-channel near-kernels uses self-adjointness, skew-adjointness and a polynomial norm guard, which also make sense beyond the sign model.
+An extension to arbitrary entry laws would require the projected-column and corner estimates in the actual coordinate space of each law, preserving its conditional exposure and norm exceptions.
+For a general polynomial the existence of either the three selected directions or this one-color exterior remains to be determined.
+
 ## A conditional multi-panel estimate
 
 First fix an old block.

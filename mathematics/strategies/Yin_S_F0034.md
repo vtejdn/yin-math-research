@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | At \(i\), test the microscopic root loss for a heavy-tailed atomic first color and a sign middle color on favorable dyadic dimensions. |
+| priority | Control the dependence of the near-kernel on the middle sign color at the heavy-tailed endpoint of the entry-law arc. |
 
 ## Real roots of an indefinite finite model
 
@@ -86,3 +86,9 @@ If disk occupancy persists, estimate the sum itself.
 By deterministic extraction and the [coupling criterion](../claims/Yin_C_F0190_v1.md#coupling-criterion), \(\liminf_\ell\Pr\{D_{N_\ell}(b)>\varepsilon\}=0\) for each \(\varepsilon>0\) suffices.
 A failure on selected dyadic sizes can redirect this approach.
 A counterexample to the full limsup would require a fixed deficit in the ordinary logarithm with a uniform positive probability through all sufficiently large sizes.
+
+The [fixed-point interpolation theorem](../claims/Yin_C_F0365_v3.md#decision-entry-law-arc-reviewed) keeps \(2\) and \(i\) fixed while varying the first law from signs to the power-law input at \(t=1\).
+It gives the required limsup outside a deterministic polar set of \(t\), and leaves membership of \(1\) unresolved.
+At \(t=1\), the [exact exclusion and sign estimates](../claims/Yin_C_F0373_v1.md#decision-original-sign-reviewed) rule out an eigenvalue at \(i\) on every realization and give conditional concentration for each direction measurable from \(X,Z\).
+To handle a direction selected by the full matrix, [leave out a sparse set of middle signs](../drafts/Yin_D_F0047.md#thin-mask) before selecting a trial space.
+Test whether the remaining vector bound survives the projection in the Schur complement, including the contribution in the complementary space that can cancel a small residual.

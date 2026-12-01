@@ -156,6 +156,7 @@ The [independent-panel extension](../claims/Yin_C_F0363_v3.md#statement) applies
 For every fixed integer \(q\ge2\), the [unequal-volume principal trims](../claims/Yin_C_F0367_v1.md#statement) and [joint quotient restoration](../claims/Yin_C_F0363_v4.md#statement) now give the [full Brown limit](../claims/Yin_C_F0362_v4.md#statement) for \(1+x^qy+yx\) and its fixed outer scalar polynomial images under the original real two-moment laws.
 The argument verifies a selected-channel gain condition without a full right directional floor.
 Its extension to an arbitrary polynomial and to the full complex-input contract remains open.
+For \(P=[x,y]x\) on two independent real sign Wigner matrices with identically zero diagonals, the [three-direction principal trims](../claims/Yin_C_F0367_v2.md#decision-commutator-trims-reviewed) and the [terminal determinant theorem](../claims/Yin_C_F0362_v5.md#decision-commutator-terminal-reviewed) give full-sequence almost-sure local planar \(L^1\) convergence of the ordinary potentials and weak convergence to the free Brown measure under every cross-size coupling.
 
 The separately authorized [matrix-valued affine-pencil Task F0013](Yin_T_F0013_v1.md#contract) and [scalar-valued polynomial Task F0014](Yin_T_F0014_v1.md#contract) study normalized determinant upper-limit equalities under the same fixed-law finite-variance model.
 The matrix question is sufficient for the scalar question through exact linearization.
