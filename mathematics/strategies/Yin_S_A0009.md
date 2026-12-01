@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Primary A0002 investigation: use actual-word localization on the degree-one ratio family, preserving the common-character restriction and the higher-chain gap. |
+| priority | Primary A0002 investigation: test primitive actual-word data at the allowed prime on residual common-character degree-one chains. |
 
 ## Current allocation
 
@@ -41,11 +41,19 @@ A noncommuting rational principal-unit pair has a shortest degree-one chain, no 
 Its reduced trace has an extra prime pole, so it violates the known actual-word localization.
 Thus neither blanket exclusion of all type-kernel degree-one chains nor a proof of compatibility from the weaker division-algebra conditions is available.
 
-One researcher now tests the entire displayed ratio family against the one-prime localization, first deriving the permitted coefficient field and norm-one units from its actual splitting entries.
-Then determine whether the common seven-character condition excludes the nontrivial members of that family.
-Any extension to all shortest chains requires a proved normalization preserving the original localized word constraints; an arbitrary conjugation or an endpoint treated as a group image does not supply it.
-Return the family exclusion or its precise failure, and the first missing step in that normalization, before investing in a general argument.
-The actual common-character-kernel degree-one implication and the chains of degrees two and three remain separate open questions.
+The [localized ratio-family classification](../claims/Yin_C_A0110_v7.md#statement), independently checked in [R_A0263](../audits/reviews/Yin_R_A0263_v1.md#whole-finding), completes that family test.
+Its intersection with the actual type-kernel image has exactly seven elements; only the identity has zero seven-character.
+An actual degree-one pair built from \(X^4\) has a different common edge norm, so conjugation and support renormalization cannot put every actual pair in the fixed localized family.
+An explicit conjugation also takes an actual word outside the localized matrix order.
+The first missing condition on a general chain is membership of the recovered parameter in the distinguished commutative field, or a separately justified integral replacement for that presentation.
+
+One researcher now tests the actual normal-word information at the allowed prime \(s=1\), restricted throughout to nontrivial support in the common kernel of both characters.
+Retain the polynomial representatives, their central powers, pole orders and common edge norm when applying the rank-one and rank-two specialization in C108.
+Check whether the degree-one relation forces a useful flag or word-cancellation condition not already implied by the cubic and common norm.
+A finite search supplies only its stated range; another character-separated example cannot settle this residual test.
+Return a new actual-input restriction, an admissible integral normalization, or a concrete failure of the proposed prime-level implication.
+If the information only repeats the existing norm tests, stop that branch.
+The general residual degree-one implication and the chains of degrees two and three remain separate open questions.
 
 The modular-lifting direction resumes only with collected factors, their actual product table and the residual element of one fixed integral lift.
 Apply the [sofic residual and amenable-coset criteria](../claims/Yin_C_A0039_v3.md#statement) to that input first.

@@ -250,6 +250,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0260](Yin_R_A0260_v1.md#whole-finding) | Independent review of actual and ambient degree-one adjoint chains and the localization boundary | [v1](Yin_R_A0260_v1.md) |
 | [Yin_R_A0261](Yin_R_A0261_v1.md#constant-nullity-and-a-drop-in-expected-graph-support) | Independent review of constant nullity and the loss of full expected graph support when a marker vanishes | [v1](Yin_R_A0261_v1.md) |
 | [Yin_R_A0262](Yin_R_A0262_v1.md#actual-coefficients-and-the-canonical-one-step-obstruction) | Independent review of actual conjugation fields, the canonical single-shear obstruction and two-step recovery | [v1](Yin_R_A0262_v1.md) |
+| [Yin_R_A0263](Yin_R_A0263_v1.md#whole-finding) | Independent review of the localized ratio-family classification and the actual normalization obstructions | [v1](Yin_R_A0263_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
