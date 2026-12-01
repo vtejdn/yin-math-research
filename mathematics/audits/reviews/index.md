@@ -628,6 +628,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0385](Yin_R_F0385_v2.md#common-commutator-whole-proof) | Review of products of overlapping central commutators | [v1](Yin_R_F0385_v1.md), [v2](Yin_R_F0385_v2.md) |
 | [Yin_R_F0386](Yin_R_F0386_v8.md#free-resolvent-critical) | Independent review of critical Wigner determinants in the free resolvent | [v1](Yin_R_F0386_v1.md), [v2](Yin_R_F0386_v2.md), [v3](Yin_R_F0386_v3.md), [v4](Yin_R_F0386_v4.md), [v5](Yin_R_F0386_v5.md), [v6](Yin_R_F0386_v6.md), [v7](Yin_R_F0386_v7.md), [v8](Yin_R_F0386_v8.md) |
 | [Yin_R_F0387](Yin_R_F0387_v1.md#finite-unitary-rank) | Independent review of finite unitary realizations at prescribed rational atomic marginals | [v1](Yin_R_F0387_v1.md) |
+| [Yin_R_F0388](Yin_R_F0388_v1.md#three-settings-on-each-side) | Independent review of free Bernoulli spectral bounds for two-setting and higher-setting Bell operators | [v1](Yin_R_F0388_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
