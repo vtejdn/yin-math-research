@@ -7,16 +7,24 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0001](../tasks/Yin_T_A0001_v1.md#contract) | Seek a scalar counterexample over the complex numbers by lifting a fixed finite zero product in an actual torsion-free group. |
-| [Yin_T_A0002](../tasks/Yin_T_A0002_v1.md#contract) | Test whether the collected four-line supports and coefficient equations can yield a finite complex zero product in the original cone group. |
+| [Yin_T_A0001](../tasks/Yin_T_A0001_v1.md#contract) | Seek a scalar counterexample over the complex numbers by lifting a fixed finite zero product in an actual torsion-free group. Independent work for this Task is deferred; reuse and restart conditions are stated in the current allocation. |
+| [Yin_T_A0002](../tasks/Yin_T_A0002_v1.md#contract) | Test whether the collected four-line supports and coefficient equations can yield a finite complex zero product in the original cone group. Independent work for this Task is deferred; reuse and restart conditions are stated in the current allocation. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | parent | [Relations-compatible analytic and algebraic ranks](Yin_S_A0004.md#current-structural-investigation) |
-| disposition | active |
-| priority | Bound the minimal sampled-label supports of the complete contact cycle space on a fixed exceptional tuple, over the bounded-cone covering supplied by the linear filling estimate. |
+| disposition | paused |
+| priority | Deferred for A0001 and A0002 until an actual four-line tuple admits a complete cone-cover or minimal-label-support certificate. |
+
+## Current allocation
+
+Both Task uses are deferred; this does not change either Task's mathematical objective.
+The next missing input is control of the entire covering family and its minimal sampled-label supports for one legitimate tuple, as specified by [finite contact elimination](#finite-contact-elimination).
+The four-cone example prevents promotion of two- and three-cone checks to that input.
+Resume with the actual collected group labels and a complete covering certificate, or a structural bound applicable to that complete family.
+An abstract signed contact matrix alone is not a realized torsion-free construction.
 
 ## Finite contact elimination
 

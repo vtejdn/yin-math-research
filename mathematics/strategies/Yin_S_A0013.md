@@ -15,7 +15,28 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Determine when the zero-kernel spectral projection of a bordered group-algebra pencil has its last diagonal coefficient in the division closure. |
+| priority | Focused A0003 investigation: test three external rank-one boundaries over a cyclic subgroup field under explicit binomial-unit hypotheses. |
+
+## Current allocation
+
+The completed finite-rank criterion and the [finite complex rank test](../claims/Yin_C_A0171_v1.md#statement) remain established tools.
+The current allocation concerns a structural extension of [subgroup fractions](../claims/Yin_C_A0193_v1.md#statement), not another equivalent formulation of regularity.
+Fix a torsion-free group, a nontrivial cyclic subgroup \(H=\langle h\rangle\), and \(B=\mathbb C(h)\).
+Allow arbitrary finite witness rank on the subgroup generator and total rank at most three on the remaining labels.
+For each occupied external label \(g\), retain the explicit hypothesis that every nonzero element of \(B+gB\) and \(B+Bg\) is an affiliated unit.
+The question is whether these assumptions force the element detected by the original finite-rank equation to belong to \(D_G\).
+The one- and two-external-rank conclusions are already proved; the three-term extension is provisional.
+
+One researcher should compare the [two-term elimination](../claims/Yin_C_A0193_v1.md#two-ranks-outside-the-subgroup) with three simple boundaries after balancing over \(B\), without assuming pairwise intersections of their factor spaces.
+First determine whether tensor dimension and the stated binomial hypotheses alone supply a common denominator, or identify a model showing which additional group information is necessary.
+An abstract tensor model can invalidate the elimination mechanism but cannot refute the torsion-free Task.
+A positive return must reconstruct the fractions in the actual regular affiliated algebra and retain every additional hypothesis.
+It would extend the covered witness class, not settle arbitrary witness rank.
+
+The [cyclic-edge route](Yin_S_A0005.md#current-allocation) owns the separate expected-support and Hardy-defect investigation.
+The [Atiyah main route](Yin_S_A0004.md#current-allocation) excludes a complete traceless system; an exclusion for one of its outputs is not a rational recovery theorem here.
+Further constant-term, moment or angular reformulations are deferred unless they construct an object missing from this argument.
+A main counterexample investigation requires an actual torsion-free candidate and a nonmembership test for its whole division closure; the retained torsion examples and conditional lamp constructions supply neither.
 
 ## Mechanism and current evidence
 

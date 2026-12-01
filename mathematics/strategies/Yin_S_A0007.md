@@ -13,8 +13,15 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Seek an invariant for actual infinite-dimensional coefficient rings with a proved kernel back-transfer; a faithful central-finite algebra model forces virtual abelianness and cannot extend the completed Promislow certificate to a new group class. |
+| disposition | paused |
+| priority | Reserve for an actual infinite-dimensional coefficient invariant with a justified return to the original kernel. |
+
+## Current allocation
+
+Independent investigation is deferred while no such invariant and back-transfer have been supplied.
+The [retained coefficient and realization obstructions](#mechanism-and-actual-input) remain necessary tests for any replacement.
+Resume with a specified relative system over the actual coefficient algebra and a demonstrated original-resolvent interface, or a new invariant that escapes the completed central-finite calibration.
+Finite jets, independent random weights and further virtually abelian examples alone do not meet that condition.
 
 ## Mechanism and actual input
 

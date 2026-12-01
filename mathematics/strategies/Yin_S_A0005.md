@@ -14,7 +14,21 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test finite-dimensional Hardy defects on noncentral cyclic edges outside the coamenable coset criterion, using actual kernel graphs with positive nullity. |
+| priority | Secondary A0001 investigation: determine the expected graph support for the retained noncentral cyclic-edge input and identify an actual Hardy-defect or edge-relation certificate. |
+
+## Current allocation
+
+One researcher should retain the complete original kernel graph and its edge restriction throughout this investigation.
+Use the [retained property-(T) vertex input](#cyclic-edge-support-through-a-regular-group-action), whose positive nullity prevents an empty-kernel calibration, to distinguish full expected support, support fixed by edge Laurent relations, and the genuinely unresolved case.
+In the last case the [Hardy criterion](../claims/Yin_C_A0120_v1.md#statement) asks for finite ordinary dimension of the actual off-support image, not decay of the expected projection's entries.
+The first unsupported step is a certificate for that dimension or the support on this actual input.
+A return must identify the support, prove a usable defect bound, or identify why the proposed certificate fails.
+A failure of this sufficient construction does not refute Atiyah integrality.
+
+Rational graph support feeds the [two-vertex rank formula](../claims/Yin_C_A0007_v13.md#statement), but independent vertex rank information is still required before concluding integrality.
+Check that downstream premise before extending a successful calculation to a group class.
+Request the [three-translation corner test](Yin_S_A0012.md#current-allocation) only when it supplies a specific missing vertex-rank input.
+The [A0003 route](Yin_S_A0013.md#current-allocation) pursues a different finite-rank recovery question and does not duplicate this Hardy-defect investigation.
 
 ## Cyclic edge support through a regular group action
 

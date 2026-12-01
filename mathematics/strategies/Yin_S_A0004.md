@@ -14,7 +14,28 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Exclude simultaneous traceless rank-one commutator witnesses on a common biorthogonal system. At noncyclic order twenty test the explicit nonsummable inverse at the second Schur pivot. For groups satisfying the integral determinant bound, use the open time chain to compare the generalized kernels of a mixed Schur complement with the preceding layer's atomless scalars. |
+| priority | Main A0001 investigation: derive a structural restriction from the simultaneous affine identities by testing equality in their common centralizer-window bound. |
+
+## Current allocation
+
+The main researcher retains the complete pair of affine pencils, their common biorthogonal system, and all three identities for the two off-diagonal outputs and the diagonal difference.
+The [size-two reduction](../claims/Yin_C_A0250_v1.md#statement) reaches this system even from an irrational initial rank obstruction.
+The [common-window inequalities](../claims/Yin_C_A0369_v1.md#several-open-coefficients-against-the-same-negative-sum) then give necessary finite tests, but do not establish a strict contradiction for every system.
+That missing structural implication is the first unsupported step of this proof direction.
+
+The next investigation takes one window containing both complete finite heat-diagonal supports, so the two tail errors vanish, and derives the equality conditions for the two small singular subspaces on the centralizer coordinates.
+It must test compatibility of a maximal singular direction with a nonzero central open coefficient using all three exact affine identities on the same input.
+A useful return is an additional relation or structural restriction not already supplied by the separate bounds, or an obstruction to the proposed equality argument.
+An abstract matrix example can refute the linear-algebra mechanism; it is not a torsion-free group counterexample.
+A group example must retain the actual relations, full first-translate lists and canonical trace.
+Do not infer a uniform angle gap or a finite exclusion merely from increasing the heat order.
+
+The [cyclic graph-support investigation](Yin_S_A0005.md#current-allocation) is the independent secondary allocation.
+The [deformation branch](Yin_S_A0012.md#current-allocation) is held for a specified corner question, and the two shared routes [S_A0008](Yin_S_A0008.md#current-allocation) and [S_A0011](Yin_S_A0011.md#current-allocation) are deferred for both Tasks.
+The noncyclic order-twenty second pivot remains a residual input, not a third independent campaign or a replacement for the all-input argument.
+The [Brown time-chain theorem](../claims/Yin_C_A0347_v7.md#statement) remains available under its integral determinant and coefficient hypotheses; the missing mixed-inverse atom exclusion is not assumed.
+Proof remains the main direction because the joint equations have excluded configurations passing the earlier tests.
+Testing the proposed structural restriction adversely is part of that investigation; another known-good calibration alone will not justify extending it.
 
 ## Rank-one commutator sums in the regular representation
 
@@ -566,9 +587,9 @@ The complete worked investigation has the [independent review](../audits/reviews
 
 ## Strategic reassessment
 
-The 10 November 2026 reassessment retained this route as the main approach and selected a structured finite-extension test over unrestricted depth-one experiments.
-Yin's subsequent request returns the immediate focus to the MSY23 linear-full characterization; its exact group specialization and coefficient-ring limits are now established above.
-The finite-extension investigation remains a completed calibration and potential application of the linear rank criterion.
+The [current allocation](#current-allocation) concentrates the main effort on compatibility of the complete traceless system and gives the cyclic graph-support route a separate secondary investigation.
+The exact group specialization of the MSY23 characterization and its coefficient-ring limits remain established inputs.
+The finite-extension investigation is a completed calibration and a reserve for a new covered scope or a new norm invariant.
 The amenable extraction and the [completed JZ19 tensor argument](../claims/Yin_C_A0002_v1.md#statement) close two specific interfaces; neither provides the missing implication from torsion-freeness to rational invertibility.
 The tensor argument works for arbitrary affiliated operators, so its conclusion alone does not distinguish the group-ring setting.
 For a scalar rational element \(r\), its centralizer lower bound gives

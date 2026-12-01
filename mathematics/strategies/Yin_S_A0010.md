@@ -13,8 +13,15 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Determine when finite group support forces normality from the vanishing triple commutator, starting with a support admitting an extremal layer and retaining candidates with trivial real character space. |
+| disposition | paused |
+| priority | Reserve for a finite coefficient certificate on an ungraded support or an actual finite adjoint orbit supplied by a modular lift. |
+
+## Current allocation
+
+This equivalent normality formulation is retained without an independent current allocation.
+The extreme-layer results do not settle supports with no useful real character, and the general finite-trace argument permits the matrix-type nilpotent obstruction.
+Resume with a concrete coefficient or orbit condition from the [characteristic-transfer route](Yin_S_A0009.md#current-allocation) that can be checked without assuming the domain conclusion.
+A further equivalent normality test by itself does not change that allocation.
 
 For the usual adjoint and \(\partial_D X=[D,X]\), [C_A0095](../claims/Yin_C_A0095_v1.md#statement) proves that the fixed torsion-free group ring is a domain exactly when every \(D\) with \(\partial_D^3(D^*)=0\) is normal.
 The factorial commutator estimate becomes exact nilpotence after restriction of scalars and passage to an integral matrix group ring.

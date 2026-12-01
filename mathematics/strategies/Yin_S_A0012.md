@@ -15,8 +15,16 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | parent | [Relations-compatible analytic and algebraic ranks](Yin_S_A0004.md#mechanism-and-obstruction) |
-| disposition | active |
-| priority | Test a correction with three distinct nonedge translations in one vertex when the other vertex correction is already detected. |
+| disposition | paused |
+| priority | Conditional support for the cyclic-edge investigation: test three distinct nonedge translations in one corner only after the other corner and the required rank transfer are fixed. |
+
+## Current allocation
+
+The deformation mechanism remains a child of the rational-rank main route, but has no independent current allocation.
+Resume for a specific vertex-rank obligation from [S_A0005](Yin_S_A0005.md#current-allocation), retaining the actual group relators and canonical trace at every phase.
+The next unsolved corner has three distinct nonedge translations on one side while the other side is already detected.
+A useful return is a common finite quotient and phase argument giving the required full corner rank, or an obstruction showing that this deformation leaves the original unknown vertex rank unchanged.
+In the latter case return to the graph-support problem instead of expanding a list of unrelated pencils.
 
 Use unitary representation families of the actual group to preserve the canonical trace throughout a deformation.
 At a singular parameter of the auxiliary polynomial matrix, its coefficients may simplify enough to give a regular-rank lower bound.

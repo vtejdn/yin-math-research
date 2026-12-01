@@ -13,8 +13,15 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test the ordered norm equation in the first prime-index extension of a known-good subgroup outside existing permanence results, using information that survives finite abelianization. |
+| disposition | paused |
+| priority | Reserve for an actual finite extension outside established permanence results or a new invariant for its ordered rational norm equation. |
+
+## Current allocation
+
+The crossed-product comparison and the index-two calibration are retained results, not a current independent investigation.
+No uncovered extension has yet been supplied by the [existing screening](#first-discriminating-step).
+Resume after identifying such an extension with its subgroup hypotheses checked, or a new norm invariant whose test would change the mechanism assessment.
+Further examples already covered by Linnell's class do not receive a separate allocation.
 
 ## Mechanism and missing bridge
 
@@ -24,7 +31,7 @@ The [completed index-two investigation](../ledger/Yin_L_A0003_v1.md#division-and
 Its [complete criterion](../ledger/Yin_L_A0003_v1.md#complete-norm-criterion-and-the-half-rank-witness) identifies division precisely with absence of a solution to \(\alpha(b)b=h\) in \(D\), and gives a finite group-ring matrix with kernel dimension \(1/2\) from any actual solution.
 The [earlier survey probe](../ledger/Yin_L_A0001_v1.md#finite-extension-probe) retains the initial conditional formulation; its embedding and complete-criterion obligations are now resolved at the new fixed home.
 The known transfer theorem with finite-classifying-space, cohomological-completeness and torsion-free-quotient assumptions is the comparison benchmark, as recorded in the [permanence discussion](../ledger/Yin_L_A0001_v1.md#coefficients-and-permanence).
-The [route-four reassessment](Yin_S_A0004.md#strategic-reassessment) selects this probe because its explicit extension relations may constrain rational elements, whereas the completed general finite-tracial lemmas supply no such constraint.
+The [route-four reassessment](Yin_S_A0004.md#strategic-reassessment) retains this probe as a reserve because its explicit extension relations may constrain rational elements, whereas the completed general finite-tracial lemmas supply no such constraint.
 This is cross-route reuse of the same finite-extension mechanism, not a claim that the general torsion-free problem has reduced to index two.
 
 The [KLS17 projective criterion](../audits/literature/KLS17/Yin_U001.md#the-projective-formulation-with-its-full-hypothesis) supplies a precise alternative interface: for an actual semisimple Artinian closure, finite-subgroup K_0 generation controls the sizes and number of its simple blocks.

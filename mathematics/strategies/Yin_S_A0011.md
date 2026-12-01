@@ -7,15 +7,23 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Detect failure of integrality by rational matrices on bounded direct powers of the original group. |
-| [Yin_T_A0002_v1](../tasks/Yin_T_A0002_v1.md#contract) | Test signed integral products and the alternating tensor of the left support on powers of one finite right support. |
+| [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Detect failure of integrality by rational matrices on bounded direct powers of the original group. Independent work for this Task is deferred; reuse and restart conditions are stated in the current allocation. |
+| [Yin_T_A0002_v1](../tasks/Yin_T_A0002_v1.md#contract) | Test signed integral products and the alternating tensor of the left support on powers of one finite right support. Independent work for this Task is deferred; reuse and restart conditions are stated in the current allocation. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test whether a noncommuting single-parameter pencil admits a square-group rank certificate, and use finite row coefficients and translate expansion to constrain scalar witnesses. |
+| disposition | paused |
+| priority | Deferred as an independent route for both Tasks; retain original-support Gram and translate tests as tools for selected A0002 inputs. |
+
+## Current allocation
+
+Both independent Task uses are deferred.
+Coefficient descent to direct powers still needs an independent rank constraint on those actual groups; it does not supply that constraint.
+The retained noncanonical-trace and finite-moment examples prevent replacing it by a larger finite moment list.
+Resume the A0001 use with a specific canonical-trace constraint not already equivalent to the desired integrality.
+For A0002, apply the [finite-support test](#a-finite-support-test-for-the-signed-alternating-factor) only to an actual surviving input selected in [S_A0009](Yin_S_A0009.md#current-allocation); tool reuse does not require restarting a separate campaign.
 
 [Alternation on direct powers](../claims/Yin_C_A0096_v1.md#statement) removes the complex coefficients in the two universal questions.
 A finite set of alternating rational expressions in the affiliated algebras is sufficient for a given complex matrix.

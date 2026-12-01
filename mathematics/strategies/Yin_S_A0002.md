@@ -14,14 +14,20 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | proposed |
-| priority | Reserve candidate; select a concrete infinite cyclic edge and a mechanism for its Tor or rank obstruction before allocating a parallel investigation. |
+| priority | Reserve until concrete cyclic edge embeddings and a testable Tor or rank mechanism are supplied. |
+
+## Current allocation
+
+This route has no current independent allocation.
+A proposed edge argument must specify its actual module sequence, whether it proves exact Tor vanishing or only dimension vanishing, and the subsequent comparison with the regular representation.
+Compare that output with the [graph-support route](Yin_S_A0005.md#current-allocation) before starting a parallel investigation.
 
 ## Mechanism and missing bridge
 
 For \(G=A*_C B\) with known torsion-free Atiyah vertex groups, investigate the \(*\)-regular closure amalgam and its \(\operatorname{Tor}_1\) obstruction from [SP25, Conjecture 7.1](https://arxiv.org/html/2409.12268v2#S7).
 The [survey's infinite-edge probe](../ledger/Yin_L_A0001_v1.md#infinite-edge-probe) fixes the ring, coefficient field and unresolved implication.
 The published finite-edge theorem supplies a baseline; in a torsion-free graph of groups those edges are trivial.
-The [current main-route reassessment](Yin_S_A0004.md#strategic-reassessment) gives the index-two relation test priority because this route still lacks a selected edge condition addressing its Tor obstruction and subsequent analytic-closure comparison.
+The [current main-route reassessment](Yin_S_A0004.md#current-allocation) prioritizes simultaneous affine identities and the separate graph-support investigation; this route still lacks a selected edge condition addressing its Tor obstruction and subsequent analytic-closure comparison.
 The available source audits do not close either obligation, so merely reformulating the Tor conjecture is not a reason to run this route in parallel.
 
 The [KLS17 audit](../audits/literature/KLS17/Yin_U001.md#why-condition-3-has-not-been-cleared) reinforces the need to verify this exactness interface: an equality in G_0 is not an available stable module isomorphism, and induction to the affiliated algebra needs its own justification on the relevant exact sequences.

@@ -13,8 +13,15 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Control exceptional cut directions through actual boundary maps and phase-sensitive forms; seek a bound below one half or on coefficient mass, while excluding relative commutator domination and local-gap coercivity as universal atom-only criteria. |
+| disposition | paused |
+| priority | Reserve for a kernel-specific cut estimate that does not force a spectral gap, or an independently justified finite projective extraction. |
+
+## Current allocation
+
+Independent investment is deferred because the phase-sensitive upper bound still lacks the step that would exclude the atom.
+The [retained obstructions](#current-structural-boundary) rule out replacing that step by local-gap coercivity, relative commutator domination or normalized boundary convergence.
+Resume when a concrete kernel-specific estimate or projective construction has a testable implication for the original kernel and survives those obstructions.
+The formulas remain available to a selected input in the main route; a new equivalent atom criterion alone does not reopen this campaign.
 
 ## Current structural boundary
 

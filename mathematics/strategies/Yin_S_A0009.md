@@ -13,8 +13,23 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test the actual residual elements of a fixed modular lift for a finite commutator orbit or sufficiently slow coset expansion, and check whether a sofic residual subgroup already excludes that lift. |
+| disposition | paused |
+| priority | First A0002 route on resumption: combine the three necessary tests for residual Gardam three-term supports; modular lifting waits for collected actual inputs. |
+
+## Current allocation
+
+The mathematical priority on resumption is the residual support \(\{1,u,v\}\) in the common kernel of the type and seven-valued characters.
+The [full-rank theorem](../claims/Yin_C_A0109_v1.md#statement) already handles the seven positive generators and the stated character-separated supports, so those cases are not a new search target.
+Use the same actual words in the faithful model for all three [reduced-norm and adjoint-determinant tests](../claims/Yin_C_A0110_v1.md#statement).
+The first unsupported step is whether their joint constraints exclude further actual supports or leave a coefficient configuration requiring a genuinely new representation test.
+One researcher should keep the common word pair and coefficient requirements together.
+A finite diagnostic must fix its left-support list before computation and report its whole surviving list; each certified exclusion concerns arbitrary finite right supports, while passing the necessary tests proves no zero product.
+If all tested pairs are excluded, seek a structural reason extending the exclusion before enlarging the word ball.
+
+The modular-lifting direction resumes only with collected factors, their actual product table and the residual element of one fixed integral lift.
+Apply the [sofic residual and amenable-coset criteria](../claims/Yin_C_A0039_v3.md#statement) to that input first.
+The [lift obstruction](../ledger/Yin_L_A0061_v1.md) prevents treating arbitrary precision modulo a prime as a support-compression theorem.
+Neither the full-complex Task nor its general counterexample route is replaced by the Gardam subproblem.
 
 The [single-prime test](../claims/Yin_C_A0093_v1.md#statement) represents the projective coefficient problem by one integer matrix.
 Its rational rank decides whether the two sets contain a complex zero product.
