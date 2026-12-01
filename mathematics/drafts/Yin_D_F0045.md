@@ -376,6 +376,71 @@ In particular, in a formal partially filled border \(\left(\begin{smallmatrix}0&
 The algebraic residue span can detect this one fixed compression.
 Transferring that observation to the physical mixed column tests, with their actual shared draw and error terms from the \(s\) small singular values, is a further probabilistic and quantitative problem.
 
+<a id="many-power-initial-volume"></a>
+## Distinct-coordinate coefficients for a full initial site
+
+There is a way to test a complete \(q\)-direction initial site using the single original real column.
+It requires a punctured directional estimate on each tested frame, and it gives the original-law failure exponent of the two-direction argument for every fixed \(q\).
+In the augmentation above the right side already meets this requirement for every \(p,q\ge2\).
+
+Write \(d=p+q,\ D=d+5,\ b_N=\lfloor n/\log^2N\rfloor\) and work on a fixed compact nonreal region with \(n\sim N\).
+For every normalized complex polynomial \(F\) of degree at most \(q-1\) (Euclidean coefficient norm one), every \(|T|\le b_N\), and every unit right scalar vector \(f\) with residual at most \(N^{-12D}\), the original old block satisfies
+\[
+                    \|\pi_{T^c}F(Y_0)f\|\ge N^{-30D}
+                    \tag{5}
+\]
+outside a summable exception, uniformly in the chosen shift there.
+In fact, use a coefficient mesh \(N^{-40D}\) on the normalized sphere and let \(F_0\) be the nearest mesh point.
+On the guard \(\|Y_0\|\le N^2\), its substitution changes the tested vector by \(o(N^{-30D})\).
+By the [polynomial sublevel interpolation and real-center counts](../claims/Yin_C_F0367_v4.md#directions), the spectral projection \(E=\mathbf 1_{\{|F_0(Y_0)|\le N^{-4D}\}}\) has rank \(O_d(n/\log^2N)\) uniformly over the mesh.
+On its complement use the spectral inverse of \(F_0(Y_0)\), whose norm is at most \(N^{4D}\).
+If (5) fails, \(f\) lies within \(2N^{-26D}\) of
+\[
+ \operatorname{ran}E+
+ (F_0(Y_0)|_{E^\perp})^{-1}(I-E)\mathbb C^T .
+\]
+This space is determined before drawing \(X_0\) and has dimension at most \(\operatorname{rank}E+|T|\).
+The union over \(T\) costs \(\exp(O(n\log\log N/\log^2N))\), the polynomial mesh costs a power of \(N\), and the \(N^{-12D}\)-nets of the normalized vectors in these spaces cost \(\exp(O_d(n/\log N))\).
+As in the [independent-color rectangles](../claims/Yin_C_F0367_v4.md#rectangles), the assumed scalar residual forces \(\|Y_0^q f\|\ge N^{-3D}\) on the separate original norm guard.
+Its nearby unit net vector keeps at least half that width, whereas its scalar residual at a nearby shift is \(O_d(N^{-12D+2d})\).
+The exponential conditional failure for a fixed vector absorbs the described nets, a polynomial mesh for the shift, and the prescribed near-full minors.
+The low-count and full norm exceptions are added at their original marginal probabilities.
+The same argument with the roles exchanged gives the punctured estimate for normalized pure polynomials of \(X_0\) of degree at most \(p\) on the left.
+
+Here is the deterministic transfer from (5) to coefficients.
+For a selected \(q\)-dimensional old test frame let \(A(g)\) be its \(q\)-by-\(q\) projected border matrix, linear over \(\mathbb C\) in a formal column \(g\in\mathbb C^n\).
+Conjugates of the fixed frame entries are absorbed in the coefficients.
+Assume its coordinate matrix norms are bounded by \(N^C\), and, for every \(|T|\le b_N\), unit \(v,d_0\in\mathbb C^q\), suppose that the linear form \(v^*A(\cdot)d_0\) has coefficient norm at least \(N^{-C}\) outside \(T\).
+The right physical observations \(g^{\mathsf T}Y_0^j f\), \(0\le j<q\), have precisely this property by (5), also after choosing any \(q\)-frame predictably inside the old scalar bottom space.
+On the left the required lists are \(f,X_0^p f,Y_0X_0^p f,\ldots,Y_0^{q-2}X_0^p f\).
+
+Fix an already punctured set of size at most \(b_N-q^3\).
+Among the vectorized \(q^2\)-entry coordinate matrices outside it, choose a basis maximizing the absolute determinant in orthonormal coordinates on their span.
+Delete the chosen indices and repeat \(q\) times, allowing the dimension of successive spans to drop.
+These \(q\) bases are disjoint, and the remaining set \(J'\) has suffered at most \(b_N\) deletions in total.
+For each fixed unit \(d_0\), \(A(g)d_0\) with standard circular complex Gaussian \(g\) on \(J'\) is a complex Gaussian vector whose covariance has least eigenvalue at least \(N^{-2C}\).
+Its density gives \(\Pr(\|A(g)d_0\|\le 2t)\le C_q (N^Ct)^{2q}\).
+With probability at least \(3/4\) the vector \(g\) has norm at most \(2\sqrt n\) and then \(\|A(g)\|\le N^{C_1}\), increasing \(C_1\) in terms of \(C,q\).
+Unit complex directions modulo phase have a net of size \(O_q((N^{C_1}/t)^{2q-2})\) at mesh \(t/(2N^{C_1})\).
+Indeed choose the largest coordinate as positive real and use the other \(q-1\) complex coordinates divided by this one as a bounded chart followed by normalization.
+Taking \(t=N^{-C_2}\) with \(2C_2>2qC+(2q-2)C_1+2\) makes the small-ball union less than \(1/4\).
+There exists a single formal \(g\) on \(J'\) with \(\|g\|\le2\sqrt n\) and \(|\det A(g)|\ge t^q\).
+
+Every coordinate matrix on \(J'\) expands in each of the \(q\) previous bases with coefficients of modulus at most one by the maximal determinant and Cramer's rule.
+In each basis \(j\) realize the same matrix \(A(g)\) as \(A(z_j)\), with \(z_j\) supported on that basis and maximum coordinate at most \(\|g\|_1\le 2n\).
+The coefficient of \(t_1\cdots t_q\) in \(\det A(\sum_jt_j z_j)\) equals \(q!\det A(g)\).
+Disjoint supports and the degree \(q\) show that only \(q\)-distinct-coordinate monomials of the original polynomial contribute to this coefficient.
+There are at most \((q^2)^q\) terms, with each coordinate product of size at most \((2n)^q\).
+Consequently one such coefficient outside the original puncture has magnitude at least \(N^{-C_3}\), for constants depending on the fixed data.
+The complex Gaussian vector and the \(z_j\) were only tests of deterministic polynomial coefficients.
+
+Greedy deletion therefore produces \(c_q n/\log^2N\) disjoint coefficients, before exposing the new physical column.
+The [two-copy sign selection and interval estimate](../claims/Yin_C_F0362_v7.md#quartic-screening) applies without change in quantifiers at this fixed degree \(q\): one real projection retains a positive fraction, and each set survives the independent endpoint differences with fixed positive probability.
+Restoring the column normalization \(N^{-q/2}\), the true projected absolute determinant exceeds \(N^{-C_4}\) outside conditional \(n^{-1/2+o(1)}\) failure.
+If both old frames meet the punctured bound then a union bound gives both gains on the very same new column.
+Thus full \(q\)-direction steps of the initial gap have an unconditional usable right estimate and a precise missing mixed left estimate when \(q\ge3\).
+This transfer does not supply the partial final site at remainders \(1,\ldots,q-1\).
+
 ## A conditional multi-panel estimate
 
 First fix an old block.

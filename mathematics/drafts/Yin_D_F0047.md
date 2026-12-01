@@ -357,69 +357,11 @@ For almost every such environment the nonzero and count guards hold eventually a
 The unrestricted-coupling problem still asks for one-size lower failure probabilities tending to zero along favorable dimensions, which a fixed positive success probability cannot provide.
 
 <a id="physical-tail-space"></a>
-## The physical determinant on the flagged coordinate space
+## Physical reduction at the small fixed cutoff
 
-Fix \(z\notin\mathbb R\) and use the small *fixed* \(K_z\) from the [critical recurrence theorem](../claims/Yin_C_F0373_v7.md#critical-recurrence).
-Take the original pure \(k^{-4}\) law, \(T=K_z\sqrt N\), \(X_0=X^{[T]}\), \(A_0=2+X_0\), \(B_0=X_0Y+YX_0+ZYZ\), and \(P_0=A_0B_0\).
-There are constants \(C_z<\infty\), \(c_z'>0\) such that, with probability tending to one and eventually almost surely on dyadic sizes under every coupling,
-\[
-        \|P_0\|\le C_z,\qquad s_{\min}(P_0-z)\ge c_z',
-        \qquad J_T\le C_z\sqrt N .
- \tag{10}
-\]
-The norm and count guards follow from the preceding proof at the fixed small multiplier.
-For the inverse write \(S_0=|A_0|^{1/2}\), \(Q_0=\mathbf1_{(-\infty,0)}(A_0)\), \(J_0=I-2Q_0\), \(C_0=S_0B_0S_0\), \(R_0=(C_0-z)^{-1}\), \(D_0=I_{Q_0}+2zQ_0 R_0 Q_0\).
-The small fixed cutoff was chosen so that \(D_0\) is within \(1/2\) of \(-I_{Q_0}\) on the guards and hence \(\|D_0^{-1}\|\le2\).
-In \(Q_0\oplus Q_0^\perp\), \(I+2zR_0Q_0\) is block lower triangular with diagonal \(D_0,I\), and off-diagonal norm at most \(2|z|/|\operatorname{Im}z|\).
-Its inverse is uniformly bounded there.
-Since \(C_0-zJ_0=(C_0-z)(I+2zR_0Q_0)\), the inverse of \(J_0C_0-z\) is uniformly bounded.
-Finally write \(P_0=UV\) with \(U=S_0,\ V=J_0S_0B_0\), giving \(VU=J_0C_0\).
-The identity
-\[
- (UV-z)^{-1}=-z^{-1}I+z^{-1}U(VU-z)^{-1}V
-\]
-then proves the physical least-value claim without inverting \(S_0\).
-
-Write \(\Delta=X-X_0\), of rank at most \(2J_T\).
-The exact expansion
-\[
-     P-P_0
-      =\Delta B_0 + A_0(\Delta Y+Y\Delta)+\Delta(\Delta Y+Y\Delta)
-\]
-has its column space contained in the sum of the three ranges \(\operatorname{ran}\Delta,\operatorname{ran}A_0\Delta,\operatorname{ran}A_0Y\Delta\).
-Thus \(\operatorname{rank}(P-P_0)\le6J_T\), and no more than \(6J_T\) singular values of the original physical \(P-z\) can be below \(c_z'\) on (10).
-For any deterministic \(b_N\to\infty\) with \(b_N=o(\sqrt N)\), write \(s_j=s_j(P-z)\).
-Then
-\[
-       U_N(z)=u(z)-\frac1N\sum_j\log^+(e^{-b_N}/s_j)+o_{\Pr}(1),
- \tag{11}
-\]
-and the error tends to zero almost surely on the dyadics under every coupling.
-In fact outside summable failures \(\|P-z\|\le N^{D_z}\) by the full Hilbert--Schmidt input guards.
-Rank interlacing gives difference of normalized log tests clipped to \([-b_N,D_z\log N]\) at most \(6J_T(b_N+D_z\log N)/N=o(1)\) on (10).
-The reference clip equals its ordinary value eventually on (10), and the starting ordinary logarithm tends to \(u(z)\) in the two claimed senses.
-This proves (11) and applies all the way to within \(o(\sqrt N)\) logarithmic units of the original physical bottom.
-
-There is an exact smaller determinant for the remaining ordinary comparison.
-Let \(E\) include the \(s\le2 J_T\) distinct physical sites incident to flagged edges, as an \(N\)-by-\(s\) coordinate isometry, and \(\Lambda=E^{\mathsf T}\Delta E\), so that \(\Delta=E\Lambda E^{\mathsf T}\).
-The flags, unflagged first-color values and \(Y,Z\) determine \(E,A_0,B_0\) without the restored integer magnitudes.
-On the guards (10) let \(\mathcal U=(E,A_0E,A_0YE)\) and let \(\mathcal V\) have the following three block rows:
-\[
- \Lambda E^{\mathsf T}B_0+\Lambda^2 E^{\mathsf T}Y
-       +\Lambda(E^{\mathsf T}YE)\Lambda E^{\mathsf T},
- \qquad \Lambda E^{\mathsf T}Y,\qquad \Lambda E^{\mathsf T}.
-\]
-Multiplication gives exactly \(P=P_0+\mathcal U\mathcal V\).
-The matrix determinant lemma yields
-\[
-   \frac{\det(P-z)}{\det(P_0-z)}
-       =\det_{3s}\bigl(I+\mathcal V(P_0-z)^{-1}\mathcal U\bigr).
- \tag{12}
-\]
-Every independent tail variable here still occurs in all the original places, including \(\Lambda^2\) and the sandwiched term.
-The determinant is taken in dimension at most \(6J_T=O(\sqrt N)\) on (10); when no edges are flagged it equals one.
-The growth of \(\|\Lambda\|\) costs at most polynomial norms on the original input guards, so the positive part of the normalized log of this smaller determinant is \(o(1)\).
-Bounding its negative log on the \(N\)-scale is the remaining obligation for an arbitrary-coupling lower limit.
+The [physical inverse and rank comparison](../claims/Yin_C_F0373_v9.md#physical-tail-space) localize any remaining original deficit to at most \(O(\sqrt N)\) physical singular values and to depths beyond \(o(\sqrt N)\).
+The [exact three-block determinant](../claims/Yin_C_F0373_v9.md#flagged-determinant) retains the linear and quadratic terms of the same original integer at its true pair of sites.
+A base sampled independently of the flag set will be used to distinguish the contributions of isolated site pairs from the coupling between them.
 
 <a id="conditional-dyson"></a>
 ## A six-parameter equation for the middle-color mean
@@ -496,3 +438,109 @@ The remaining term has norm at most \(2e_N/\lambda\).
 This gives \(\|V-V_*\|\le C e_N/\lambda^2\), establishing (13).
 With zero error the same argument gives uniqueness for any other exact positive solution.
 This replacement computes the conditional mean to a much smaller scale than (8) but does not estimate the number or logarithmic loss of its near-zero compressed modes.
+
+<a id="offsite-count"></a>
+## Averaging the coupling between the flagged site pairs
+
+For the original pure critical law, at each fixed \(z\notin\mathbb R\) the following is a strengthening of the [square-root physical count](../claims/Yin_C_F0373_v9.md#statement) at a polynomial threshold:
+\[
+        \#\{j:s_j(P-z)\le N^{-1/4}\}\le N^{49/100}
+ \tag{14}
+\]
+with probability tending to one and eventually almost surely along the dyadics under every coupling.
+In particular (11)'s original physical clipping conclusion extends to \(b_N=o(N^{51/100})\), \(b_N\to\infty\).
+The argument uses the tail exponent three and a second independent base draw; simply conditioning on a zeroed subgraph does not make its resolvent independent of the locations of the flags.
+
+Choose a sufficiently small fixed \(K=K_z>0\), \(T=K\sqrt N\), a second threshold \(T'=N^{1/2+\eta}\) with \(\eta=1/200\), and \(t=N^{-1/5}\).
+Independently on each strict upper edge draw a base integer \(M^0\) with the signed law conditioned on \(|M|\le T\), and a flag with probability \(\rho=\Pr(|M|>T)\le C_KN^{-3/2}\).
+All flags are independent of the entire base matrix and of \(Y,Z\).
+At flagged edges draw independent original integers from the conditional tail law in place of \(M^0\); this yields exactly the original Wigner input.
+For an intermediate matrix replace a flagged integer by its tail draw only when the latter has magnitude at most \(T'\); otherwise keep the base integer.
+No extra independence is imposed between different sizes by this one-size representation.
+
+The base matrix \(P_0=(2+X_0)B_0\) has \(\|(P_0-z)^{-1}\|,\|X_0\|,\|Y\|,\|Z\|\le C_z\) on a base-measurable guard whose failure vanishes and is summable along dyadic sizes.
+Here \(X_0\) is the independent conditional base, \(B_0=X_0Y+YX_0+ZYZ\).
+To see these guards directly, the conditional small first-color law has raw truncated second moment at most \(\sigma^2/(1-\rho)\) and its tail below \(T\) is bounded by the original tail divided by \(1-\rho\).
+At \(T_0=\sqrt N/\log^3(N+3)\) the [core walk bound](../claims/Yin_C_F0373_v5.md#core-norm) applies after multiplying the core by \(\sqrt{1-\rho}\); the resulting fixed-margin bound on its norm about two has summable failures.
+The conditional tail between \(T_0,T\) has maximum degree at most two with failure \(O(N^{-1/2}\log^{27}N)\).
+It adds norm at most \(2K/\sigma\).
+With the sign norm guards this yields the fixed small-negative-part estimate in the [physical inverse argument](../claims/Yin_C_F0373_v9.md#physical-tail-space), after choosing \(K\) and fixed core norm margins sufficiently small for the chosen \(z\).
+Thus the inverse and the other base operators are bounded before any flag locations are drawn.
+
+Let \(S\) be the actual set of sites incident to any flag, \(s=|S|\), and let \(E\) be its coordinate isometry.
+The near-full intermediate-to-original rank cost for the polynomials is at most \(6J_{T'}\) by the same rank identity, with \(\mathbb E J_{T'}=O(N^{1/2-3\eta})\).
+Write \(\Lambda=E^{\mathsf T}(X_{\rm mid}-X_0)E\).
+With vanishing and dyadically summable failure the flag graph has maximum degree two, by the three-edge count, and \(s=O(\sqrt N)\), by its binomial edge count.
+On these events \(\|\Lambda\|\le C_zN^\eta\), since a nonzero restored difference has magnitude at most \((T'+T)/(\sigma\sqrt N)\).
+For any physical matrix \(B\) put \([B]=E^{\mathsf T}BE\) and let \([B]_{\rm diag}\) keep just the diagonal entries.
+Conditionally on a good base sample, for every fixed base-measurable \(B\) of norm at most \(C_z\),
+\[
+    \mathbb E_{\rm flags}\|[B]-[B]_{\rm diag}\|_{\rm HS}^2\le C_z .
+\]
+Indeed for distinct sites \(i,j\), both can be selected either by their own edge, of probability \(\rho\), or by two distinct incident flags, together of probability at most \(N^2\rho^2\).
+Multiplying this \(O_K(N^{-1})\) upper bound by \(\sum_{ij}|B_{ij}|^2\le N C_z^2\) gives the result.
+This estimate is taken before imposing any degree or count guard on the flags.
+
+Let \(A_0=2+X_0,\ R_0=(P_0-z)^{-1}\), \(T_1=I,T_2=A_0,T_3=A_0Y\).
+For the intermediate matrix use the [three-block factorization](../claims/Yin_C_F0373_v9.md#flagged-determinant), with \(F=I_{3s}+\mathcal V R_0\mathcal U\), \(\mathcal U=(T_1E,T_2E,T_3E)\).
+For its \(j\)-th block column the three block rows added to the identity are
+\[
+ \begin{split}
+ &\Lambda[B_0R_0T_j]+\Lambda^2[YR_0T_j]
+              +\Lambda[Y]\Lambda[R_0T_j],\\
+ &\Lambda[YR_0T_j],\qquad \Lambda[R_0T_j].
+ \end{split}
+\]
+Define \(F_{\rm loc}\) by replacing every square bracket here by its diagonal.
+Every compressed base operator is bounded by a fixed constant before taking its diagonal.
+On the good flag graph event, telescoping the products and using the Hilbert--Schmidt ideal inequality gives
+\[
+  \|F-F_{\rm loc}\|_{\rm HS}^2
+   \le C_z N^{4\eta}\sum_B\|[B]-[B]_{\rm diag}\|_{\rm HS}^2 ,
+\]
+where \(B\) runs through only the displayed finite list, independent of \(N\).
+The conditional expectation of the right side is \(O_z(N^{4\eta})\).
+Thus the expected number of singular values of this difference above \(t\), charged only on the good base and flag guards, is at most \(C_zN^{4\eta}t^{-2}\).
+No statement of small full operator norm is needed.
+
+The matrix \(F_{\rm loc}\) splits over connected components of the flag graph, since only \(\Lambda\) has off-diagonal entries in the physical-site coordinate.
+The total number of sites in components with at least three vertices has bounded expectation: \(\mathbb E\sum_i\binom{\deg(i)}2=O(N^3\rho^2)=O(1)\).
+A connected component of size \(v\ge3\) contains at least \(v-2\ge v/3\) such incident pairs, as is already seen on a spanning tree.
+Charge all three auxiliary dimensions of those sites.
+Each other component is an isolated flagged edge, with a \(6\)-square matrix depending on just its one tail integer and the data already fixed in the base and flag graph.
+When the normalized increment on that edge is zero this matrix is the identity.
+As a function of its increment \(\lambda=(m-M^0)/(\sigma\sqrt N)\) it has entries of degree at most two, and its determinant \(f(\lambda)\) has degree at most twelve with \(f(0)=1\).
+If the tail draw exceeds \(T'\) the intermediate increment is zero, so it cannot produce \(s_{\min}\le2t\).
+Otherwise its norm is at most \(C_z N^{2\eta}\), hence a singular value at most \(2t\) requires \(|f(\lambda)|\le C_z t N^{10\eta}\).
+
+For any root \(w\ne0\) of this polynomial let \(h=(C_z t N^{10\eta})^{1/12}\).
+The necessary event \(|\lambda-w|\le h|w|\) becomes \(|m-(M^0+\sigma\sqrt N w)|\le h|\sigma\sqrt N w|\).
+On \(|m|>T\) and \(|M^0|\le T\), occurrence forces \(|\sigma\sqrt N w|\le 2|m|/(1-h)\).
+For sufficiently small \(h\) its event is consequently contained in a relative disk at \(M^0+\sigma\sqrt N w\) with relative radius at most \(4h\), by the triangle inequality.
+The original tail lattice estimate bounds its conditional probability by \(C_K(h+T^{-1})\).
+Using all at most twelve roots and then averaging the binomial number of flagged edges gives expected small-singular-value count of the isolated blocks bounded by
+\[
+ C_z\sqrt N\bigl((t N^{10\eta})^{1/12}+T^{-1}\bigr).
+\]
+The bound holds after fixing the graph, prior to exposing the independent tail magnitudes; multiplying the uniform conditional bound by the expected edge count is legitimate.
+The floors \(t=N^{-1/5},\eta=1/200\) make this \(O_z(N^{39/80})\).
+The contribution from the Hilbert--Schmidt error is \(O_z(N^{21/50})\).
+Indeed, split \(F-F_{\rm loc}\) at singular threshold \(t\); its bounded-norm part and its remaining rank imply
+\[
+     \#\{s(F)\le t\}\le\#\{s(F_{\rm loc})\le2t\}+\#\{s(F-F_{\rm loc})>t\}.
+\]
+
+To pass the count to the physical matrix put \(A=R_0\mathcal U\), \(B=\mathcal V\), so \(R_0(P_{\rm mid}-z)=I+AB\), \(F=I+BA\).
+The block matrix \(\left(\begin{smallmatrix}I&A\\-B&I\end{smallmatrix}\right)\) admits the two unit triangular reductions with diagonal forms \(\operatorname{diag}(I+AB,I)\) and \(\operatorname{diag}(I,F)\).
+All factors and their inverses cost at most \((1+\|A\|)^2(1+\|B\|)^2\le C_zN^{4\eta}\) in the singular-value comparison, since \(\|A\|\le C_z,\|B\|\le C_zN^{2\eta}\).
+The extra factor \(R_0\) in the physical spectrum has bounded norm.
+For large \(N\), \(C_zN^{4\eta}N^{-1/4}<t<1\), so the count for \(P_{\rm mid}-z\) below \(N^{-1/4}\) is bounded by the one for \(F\) below \(t\), and the inserted unit values do not enter.
+The original-to-intermediate rank cost has expectation \(O_z(N^{97/200})\).
+These estimates give expected count \(O_z(N^{39/80})\) on the good base and flag guards, with the guard indicators discarded from the positive upper bounds when taking expectations.
+Markov at \(N^{49/100}\) costs \(O_z(N^{-1/400})\), and the guard failures vanish and are summable on the dyadics.
+This proves (14).
+
+The original log clipped at \(N^{-1/4}\) tends to \(u(z)\) by the [physical comparison](../claims/Yin_C_F0373_v9.md#statement).
+Lowering the clip to \(e^{-b_N}\) costs at most \(N^{49/100}b_N/N=o(1)\) on (14), and a shallower \(b_N\to\infty\) already satisfies that earlier square-root clipping result.
+This proves the claimed improvement of the logarithmic window in all-size probability and dyadic almost-sure convergence under every coupling.
+It still permits a nonvanishing ordinary deficit from fewer singular values at exponentially smaller scales.

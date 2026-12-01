@@ -426,7 +426,9 @@ At a bulk root of strictly positive imaginary part the [range inverse on the sam
 For a singular diagonal increment the [projected sampling theorem](../claims/Yin_C_F0356_v9.md#decision-singular-increment-reviewed) moves the near spectrum when its reference subspace has the specified mass on the observed channels.
 For the [zero-energy problem without a positive diagonal difference](../drafts/Yin_D_F0048.md#offdiagonal-at-zero), the [rank estimate for the alternating pencil](../claims/Yin_C_F0376_v1.md#decision-alternating-rank-reviewed) controls exact zeros in both parities.
 The [odd-to-even determinant comparison](../claims/Yin_C_F0376_v2.md#decision-alternating-ordinary-reviewed) now gives the full almost-sure limsup at zero for the three-channel alternating sign model.
-Extend the comparison to different real upper laws by checking the original fresh variables in the bordering estimates.
+The [original-law proof](../claims/Yin_C_F0376_v3.md#decision-fourth-real-reviewed) extends the comparison to fourth upper moments and second diagonal moments.
+The [three-channel classification](../claims/Yin_C_F0376_v4.md#decision-complex-triple-reviewed) allows complex alternating coefficients and constant changes on both sides.
+For further independent colors contributing to several channel directions at once, test the projection and bordering estimates on the actual raw coordinates after normalizing their covariance.
 The [published cusp theorem's covariance assumption](../drafts/Yin_D_F0048.md#ehr25-fullness) excludes the correlated two-channel example.
 The [invertible sign evaluations](../claims/Yin_C_F0354_v1.md#statement) already address support, leaving the probability of a large logarithmic loss as the relevant quantity.
 
