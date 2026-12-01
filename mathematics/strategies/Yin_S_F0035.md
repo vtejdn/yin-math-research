@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Determine which principal trims and terminal determinant estimates for the quartic extend to two repeated powers of arbitrary fixed lengths. |
+| priority | Restore the ordinary determinant when both powers exceed two, starting with the mixed directions of the cubic power in each color. |
 
 ## The full polynomial as one spectral problem
 
@@ -102,8 +102,7 @@ Retaining three directions on either side of the five-channel pencil gives [both
 The [quartic terminal proof](../claims/Yin_C_F0362_v7.md#decision-quartic-terminal-reviewed) restores the augmented exterior and then the original physical pencil.
 Eight prescribed starting groups amplify the projected-area estimates, and the [odd-gap comparison](../claims/Yin_C_F0362_v7.md#quartic-odd-matching) supplies the last direction.
 For \(1+x^p y^q+yx\) with \(p,q\ge2\), the [principal-trim theorem](../claims/Yin_C_F0367_v4.md#decision-two-powers-trims-reviewed) retains \(p+2\) incoming and \(q+2\) outgoing directions at each physical site.
-For the terminal determinant, test the subfamily \(q=2\) by keeping \(Y\) fixed and computing the residue matrices of the longer \(X\)-chain.
-Transposition followed by exchanging the two input laws then covers \(p=2\) if the first subfamily succeeds.
-When both powers exceed two, identify the rank corrections in the actual augmented exterior before using a shorter word's terminal probability estimate.
+The [terminal theorem for one power two](../claims/Yin_C_F0362_v8.md#decision-one-power-two-reviewed) handles the longer \(X\)-chain and transfers the conclusion by transposition and exchange of the two input laws.
+For \(p,q\ge3\), test the [augmented matrix at \(q=3\)](../drafts/Yin_D_F0045.md#two-high-powers-exterior) on its actual mixed directions, and determine whether each possible terminal deficit can be restored.
 The separate [joint arithmetic calculation](../drafts/Yin_D_F0045.md) records a sufficient LCD condition after actual independent-panel differences, with its decoupling exponent and summability threshold.
 Its joint Gram and arithmetic hypotheses have not been proved for the Schur coefficients, so it remains a conditional alternative when the existing oversampled subspace argument does not apply.

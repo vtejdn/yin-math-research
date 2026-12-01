@@ -27,7 +27,8 @@ The other assumes [logarithmic interval concentration](../claims/Yin_C_F0368_v1.
 The [fixed-power theorem](../claims/Yin_C_F0362_v4.md#statement) also gives the full Brown limit for \(1+x^qy+yx\) at each fixed \(q\ge2\) under real two-moment inputs without a continuity hypothesis.
 Its planar estimate leaves the prescribed-point question for general powers open.
 
-For F0012, use the [ordinary quartic limit](../claims/Yin_C_F0362_v7.md#decision-quartic-terminal-reviewed) to test whether both restoration filtrations still work when either repeated word is lengthened.
+For F0012 the [ordinary terminal theorem](../claims/Yin_C_F0362_v8.md#decision-one-power-two-reviewed) covers every fixed pair with one power two.
+Use \(p=q=3\) to test mixed directions and terminal deficits when both repeated words are longer.
 For F0014, pursue the [fixed-\(i\) heavy-tailed product](Yin_S_F0034.md#atomic-input-at-the-positivity-threshold) at the pure \(k^{-4}\) masses, where the [integer-tail proof](../claims/Yin_C_F0373_v5.md#decision-thinner-power-tail-reviewed) loses the logarithmic gain that makes the total restoration error tend to zero.
 For F0013, use the [critical sign-pencil calculation](#a-critical-real-shift-for-f0013) to test which other finite coefficient spaces have an isolated bounded Dyson root.
 
@@ -420,8 +421,9 @@ The [sign-flip crossing estimate](../claims/Yin_C_F0356_v2.md#crossings) then su
 The [all-real-energy theorem](../claims/Yin_C_F0356_v5.md#decision-all-real-energies-reviewed) now covers Hermitian sign pencils whose common reducing blocks have scalar drift, scalar sum of squares and a positive diagonal sign difference.
 Isolation on the full algebra of each irreducible block covers the two edges where scalar stability fails.
 The [positive support-difference theorem](../claims/Yin_C_F0356_v6.md#decision-diagonal-support-reviewed) extends the result to all-moment entry laws, including complex strict upper entries with dependent real and imaginary parts, when each block admits two diagonal support points with strictly positive matrix difference.
-The [censored physical block estimate](../claims/Yin_C_F0374_v1.md#decision-log-fourth-local-reviewed) and [ordinary determinant theorem](../claims/Yin_C_F0356_v8.md#decision-finite-exception-reviewed) now cover general Hermitian coefficients with the positive support difference outside a finite set of energies, including original second moments on the diagonal.
-For the [zero-energy problem without a positive diagonal difference](../drafts/Yin_D_F0048.md#offdiagonal-at-zero), check even dimensions separately when a skew-symmetric realization makes every odd dimension singular.
+The [fourth-moment resolvent and determinant theorem](../claims/Yin_C_F0374_v2.md#decision-fourth-moment-reviewed) now covers general Hermitian coefficients with the positive support difference outside a finite set of energies, with ordinary fourth moments above the diagonal and second moments on the diagonal.
+For the [zero-energy problem without a positive diagonal difference](../drafts/Yin_D_F0048.md#offdiagonal-at-zero), the [rank estimate for the alternating pencil](../claims/Yin_C_F0376_v1.md#decision-alternating-rank-reviewed) controls exact zeros in both parities.
+Use the one-dimensional kernel of the odd principal minor to study the smallest nonzero singular values after restoring the last physical site.
 The [published cusp theorem's covariance assumption](../drafts/Yin_D_F0048.md#ehr25-fullness) excludes the correlated two-channel example.
 The [invertible sign evaluations](../claims/Yin_C_F0354_v1.md#statement) already address support, leaving the probability of a large logarithmic loss as the relevant quantity.
 

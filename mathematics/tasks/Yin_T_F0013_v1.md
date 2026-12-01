@@ -195,7 +195,10 @@ The [diagonal support extension](../claims/Yin_C_F0356_v6.md#decision-diagonal-s
 The [finite-variance diagonal theorem](../claims/Yin_C_F0356_v7.md#decision-two-moment-diagonal-reviewed) removes the higher diagonal moments.
 For arbitrary fixed Hermitian coefficients with such a positive support difference, the [finite-exception theorem](../claims/Yin_C_F0356_v8.md#decision-finite-exception-reviewed) gives the ordinary limsup outside a finite coefficient-dependent set of real energies when the strictly upper law has a fourth moment weighted by \(\log^{12}(e+|\xi|)\).
 It also covers each exceptional energy at which the stated Dyson root isolation can be verified.
+The [fourth-moment theorem](../claims/Yin_C_F0374_v2.md#decision-fourth-moment-reviewed) gives the same ordinary limits with an unweighted fourth moment on each strict upper law and the original second moments on the diagonal.
 Its fixed [nonreal obstruction](../claims/Yin_C_F0356_v3.md#nonreal) limits the use of constant channel changes to continue this argument to complex shifts.
+At zero energy in the three-channel alternating sign example, the [real-rank theorem](../claims/Yin_C_F0376_v1.md#decision-alternating-rank-reviewed) gives eventual invertibility at sizes \(2^j\) and eventual nullity one at sizes \(2^j+1\), almost surely under every coupling.
+The ordinary even-dimensional logarithm still depends on the sizes of the nonzero singular values.
 
 For word-chain linearizations of the two [free positive symmetrizer classes](../claims/Yin_C_F0358_v4.md#statement), one deterministic subsequence controls each fixed nonreal parameter outside a deterministic polar set.
 For \(P=(c+X)(XY+YX+ZYZ)\) the [fixed nonreal parameter results](../claims/Yin_C_F0360_v1.md#statement) and the [bounded real first-color theorem](../claims/Yin_C_F0361_v1.md#statement) include \(i\) under the stated input hypotheses and transfer with the exact auxiliary trace factor.

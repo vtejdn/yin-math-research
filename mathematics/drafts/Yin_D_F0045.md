@@ -262,6 +262,111 @@ The [two actual filtrations and area comparison](../claims/Yin_C_F0362_v7.md#qua
 The [full fixed quartic statement and assessment](../claims/Yin_C_F0362_v7.md#statement) give the model, quantifiers and examination status.
 The low-degree finite-feature argument above can also be used for one-step common positive probability when a growing matching has not been established.
 
+<a id="two-powers"></a>
+## Two powers beyond the quartic
+
+The [principal-trim proof for \(1+x^p y^q+yx\)](../claims/Yin_C_F0367_v4.md#statement) selects \(p+2\) incoming and \(q+2\) outgoing directions from \(p+q+1\) physical channels.
+The [terminal calculation when one power is two](../claims/Yin_C_F0362_v8.md#statement) retains the two-row augmentation for \(q=2\), with \(X_0^p\) in place of \(X_0^2\).
+It reaches \(p=2\) by ordinary transpose with exchanged real colors.
+Thus \(1+x^2y^3+yx\) is included in the proposed family with the same shift \(w\) and original color laws.
+
+<a id="two-high-powers-exterior"></a>
+## The first new exterior when both powers exceed two
+
+For general \(q\ge3\), freezing \(Y\) in the \(p\)-channel pencil with final block \(XY^q\) again gives the exterior first-channel spaces perpendicular to \(V=Y_{JI}\) on the left and \(W=(Y^q)_{JI}\) on the right.
+The acyclic auxiliary pivot still eliminates, but its correction to \(M=P_{p,q}(X_0,Y_0)-wI\) is \(B((Y^q)_{JJ}-Y_0^q)\) with \(B=X_0^p\).
+For \(q=3\) and \(D=Y_{II}\),
+\[
+   (Y^3)_{JJ}-Y_0^3=Y_0VV^{\mathsf T}+VV^{\mathsf T}Y_0+VDV^{\mathsf T},
+   \qquad
+   W=Y_0^2V+Y_0VD+V(V^{\mathsf T}V+D^2).
+\]
+Introduce one additional old physical channel of dimension \(n=|J|\) and three scalar auxiliary coordinates per omitted site.
+The following matrix, conditioned on \(X_0,Y_0,D\), is affine in the independent cross columns of \(V\):
+\[
+ \begin{pmatrix}
+ M&0&BY_0V&BV&V\\
+ 0&I&-V&0&0\\
+ -V^{\mathsf T}&0&I&0&0\\
+ -V^{\mathsf T}Y_0&0&-D&I&0\\
+ V^{\mathsf T}Y_0^2&V^{\mathsf T}&0&D&0
+ \end{pmatrix}.
+\]
+Indeed for the first-channel variable \(f\) the third and fourth row equations give \(s_1=V^{\mathsf T}f,\ s_2=V^{\mathsf T}Y_0f+Ds_1\).
+The second row gives \(z=V s_1\).
+The first row thus produces \(Mf+B(Y_0Vs_1+Vs_2)\) plus the \(V\)-border and the final row gives \(V^{\mathsf T}Y_0^2 f+V^{\mathsf T}z+Ds_2=W^{\mathsf T}f\).
+These eliminations use identity pivots only.
+As a result the absolute determinant equals the desired oblique compressed determinant times \(\operatorname{vol}(V)\operatorname{vol}(W)\) whenever both border matrices have full column rank.
+The old augmented block before adding sites is \(\operatorname{diag}(M,I)\); its subunit singular vectors lie in the first physical channel.
+
+The actual left observations at the initial frame thus use \(BY_0g,Bg,g\) and the right observations use \(-g,-Y_0g,Y_0^2g\), for the same real fresh column \(g\).
+The mixed left term tests \(Y_0X_0^p f\) at the adjoint near-vector, whereas the two-power principal trim used only polynomials in the separately frozen color there.
+Moreover a gap \(r\) now has two possible nonzero remainders modulo three.
+The two-row odd-gap comparison does not address these mixed three-direction volumes or both possible residual modes.
+This identifies a different augmented problem even after the scalar principal trims are established.
+
+For larger \(q\) the same block path identity gives a linear augmentation at the cost of \(q-2\) old identity channels.
+Set \(s_j=(Y^j)_{IJ}f\), \(z_j=V s_j\) for \(1\le j\le q-2\), and \(s_0=0\).
+Then
+\[
+ s_i= V^{\mathsf T}Y_0^{i-1}f+D s_{i-1}
+       +\sum_{j=1}^{i-2}V^{\mathsf T}Y_0^{i-2-j}z_j,
+ \qquad 1\le i\le q .
+\]
+This follows by unrolling the \(J\)-row recurrence starting with \((f,0)\).
+Use \(s_1,\ldots,s_{q-1}\) as auxiliary unknowns and prescribe \(s_q=0\) as the final border row.
+The top correction is \(\sum_{j=1}^{q-1}B Y_0^{q-1-j}V s_j\); adjoining the final \(V\)-column supplies the bordered determinant.
+The equations \(z_j=V s_j\) keep every block affine in \(V\) and all auxiliary eliminations have unit determinant up to sign.
+The number of auxiliary coordinates added per site has risen to \(q\); neither their original-law initial matching nor a full terminal result for \(\min(p,q)\ge3\) follows from this identity.
+
+<a id="many-power-normals"></a>
+## The \(Y^q\)-normal floor and regular residues for longer powers
+
+The large right normal \(W=(Y^q)_{JI}\) still has a uniform rectangular floor under the original fixed real two-moment law.
+For \(H_j=(Y^j)_{II}\), \(H_0=I\), the same block recurrence gives
+\[
+        W=\sum_{a=0}^{q-1}Y_0^a V H_{q-1-a}.
+\]
+Condition first on \(Y_0\) and test \(\mathcal K=[V,Y_0V,\ldots,Y_0^{q-1}V]\) on a fixed real unit vector in \(\mathbb R^{qk}\).
+The image is \(\sum_{j=1}^k f_j(Y_0)v_j\), where \(v_j\) is the corresponding independent normalized column and \(f_j\) is a real polynomial of degree at most \(q-1\), with total coefficient squared norm one across all \(j\).
+Choose \(q\) distinct fixed interior semicircle points \(t_1,\ldots,t_q\).
+Vandermonde inversion gives \(\sum_i\sum_j|f_j(t_i)|^2\ge c_q\), uniformly in \(k\); by Cauchy--Schwarz the first derivative of \(\sum_j|f_j(t)|^2\) is uniformly bounded on \([-2,2]\) in terms of \(q\) alone.
+Thus on at least one of \(q\) fixed intervals about these points the sum of squares is bounded below.
+Each interval contains \(c n\) eigenvalues of \(Y_0\) except with exponentially small failure by the [one-color weak law and row concentration](../claims/Yin_C_F0367_v1.md#thin-spaces).
+The raw input map has singular values \(N^{-1/2}(\sum_j|f_j(\lambda)|^2)^{1/2}\) indexed by eigenvalues \(\lambda\) of \(Y_0\).
+The [independent-coordinate projection estimate](../claims/Yin_C_F0186_v41.md#flattening) then bounds \(\|\sum_j f_j(Y_0)v_j\|\ge c'\) outside \(Ce^{-cn}\) conditionally on that old block.
+A net of mesh \(N^{-2q-2}\) costs \(\exp(O_q(k\log N))=\exp(o(n))\) for \(k=O_q(\log^3N)\).
+On the original guard \(\|Y\|\le N^2\), the map \(\mathcal K\) has norm at most \(C_qN^{2q}\), which justifies this net extension.
+Add the guard failure \(O(N^{-3})\) separately, without conditioning the columns of \(V\) on their norm.
+The map is real, so the resulting lower singular bound is also valid on complex vectors.
+Since the last coefficient block \(H_0\) of the displayed formula is \(I\), \(\|Wu\|\ge c'\|u\|\) outside the same exceptions, despite the dependence of the \(H_j\)'s on the columns of \(V\).
+This controls the normal geometry of the final \(p+1\)-direction restoration independently of the inner \(q\)-row determinant.
+
+For regular Schur steps the commuting residues still give an invertible matrix supported on a single node for every pair of powers.
+By ordinary transpose and exchange of the two real colors, take \(p\ge q\).
+Write \(t=xy\) off the coordinate axes.
+When \(p>q\), the commuting curve \(1+x^p y^q+xy=w\) is
+\[
+                   x^{p-q}=(w-1-t)/t^q .
+\]
+Over \(\mathbb C(t)\) this binomial is Eisenstein at \(t=w-1\ne0\): the right side has a simple zero there, whereas the leading coefficient is a unit.
+The Laurent change of variables \((x,y)\leftrightarrow(x,t/x)\) therefore gives an irreducible curve, also viewed over \(\mathbb C(x)\) or \(\mathbb C(y)\) because the original polynomial is primitive in both variables.
+On this curve \(y\notin\mathbb C(x)\) and \(x\notin\mathbb C(y)\), since the respective degrees are \(q,p\ge2\).
+If \(p=q\), take a nonzero simple branch \(xy=t\) of \(1+t^q+t=w\), excluding the finitely many critical levels in the planar argument.
+
+For the outer \(p\)-channel pencil with final block \(XY^q\) the actual left and right physical normals are those of the [short-power terminal proof](../claims/Yin_C_F0362_v8.md#exterior), with \(Y^q\) replacing \(Y^2\) in the extra right normal.
+The scalar pole gives the two vectors with entries \(\{y,1,x,\ldots,x^{p-1}\}\) and \(\{1,y^q,xy^q,\ldots,x^{p-1}y^q\}\).
+For \(p>q\), a nontrivial relation in the second list implies \(y^q\in\mathbb C(x)\), hence \(y=(w-1-x^p y^q)/x\in\mathbb C(x)\); the first list is independent by the same nonrationality of \(y\).
+For \(p=q\) both lists become distinct Laurent powers of \(x\) on the chosen branch.
+For the regular \(q\)-row augmented updates above the row and column residue lists, up to signs and permutation, are \(\{1,y,\ldots,y^{q-1}\}\) and \(\{1,x^p,x^p y,\ldots,x^p y^{q-2}\}\).
+The explicit old identity channels contribute polynomial terms and no poles.
+For \(p>q\) a relation in the second list would give \(x^p\in\mathbb C(y)\) and hence \(x=(w-1-x^py^q)/y\in\mathbb C(y)\).
+For \(p=q\), the second list consists of the powers \(0,-q,\ldots,-2\) of \(y\) on the chosen branch.
+In both cases the corresponding lists give simultaneous invertible evaluation matrices by choosing points on the same smooth analytic branch, as in the [node-supported detector](../claims/Yin_C_F0362_v8.md#residues).
+Summing the scaled residues and isolating distinct nodes supplies the requisite invertible **regular-step** direction in each coefficient image.
+This does not give independent coefficients for all entries of the \(q\)-by-\(q\) array: in the commuting residue alone, several products \(x^p y^{i+j}\) already coincide.
+The mixed initial projected columns, partly filled \(q\)-direction sites and their actual residual Schur coefficients remain open for \(p,q\ge3\).
+
 ## A conditional multi-panel estimate
 
 First fix an old block.

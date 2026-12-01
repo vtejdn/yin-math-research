@@ -97,3 +97,5 @@ Estimate the [normalized logarithmic loss when that number grows](../drafts/Yin_
 The [original-law restoration inequality](../claims/Yin_C_F0373_v4.md#raw-tail-restore) bounds the downward change of the ordinary logarithm when the large integer entries are put back individually.
 The [sharper depth bound](../claims/Yin_C_F0373_v4.md#ordinary-deficit) leaves only singular values below \(N^{-3}\exp(-N^{1/6-\varepsilon})\).
 Test whether the root of a single restored-entry determinant polynomial lies close enough to an allowed integer to cause a macroscopic drop at the critical tail.
+The [critical recurrence theorem](../claims/Yin_C_F0373_v7.md#decision-critical-recurrence-reviewed) gives a positive success probability independent of size and tolerance, which suffices for dimensions sampled independently.
+For arbitrary couplings, seek dimensions along which the probability of a fixed deficit tends to zero.
