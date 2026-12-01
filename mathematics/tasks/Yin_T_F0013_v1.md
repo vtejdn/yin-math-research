@@ -192,6 +192,9 @@ For the original sign forms \(U=A+2B,\ V=3A+B\), the [two critical shifts](../cl
 The [all-real-energy theorem for Hermitian sign pencils](../claims/Yin_C_F0356_v5.md#decision-all-real-energies-reviewed) allows each common reducing block to have its own scalar drift, scalar sum of squared coefficients and positive diagonal sign difference.
 It gives the required ordinary limsup at every prescribed real energy, including the edges of the individual blocks.
 The [diagonal support extension](../claims/Yin_C_F0356_v6.md#decision-diagonal-support-reviewed) allows all-moment Hermitian Wigner inputs when each block admits a positive matrix difference between two points of the joint diagonal support.
+The [finite-variance diagonal theorem](../claims/Yin_C_F0356_v7.md#decision-two-moment-diagonal-reviewed) removes the higher diagonal moments.
+For arbitrary fixed Hermitian coefficients with such a positive support difference, the [finite-exception theorem](../claims/Yin_C_F0356_v8.md#decision-finite-exception-reviewed) gives the ordinary limsup outside a finite coefficient-dependent set of real energies when the strictly upper law has a fourth moment weighted by \(\log^{12}(e+|\xi|)\).
+It also covers each exceptional energy at which the stated Dyson root isolation can be verified.
 Its fixed [nonreal obstruction](../claims/Yin_C_F0356_v3.md#nonreal) limits the use of constant channel changes to continue this argument to complex shifts.
 
 For word-chain linearizations of the two [free positive symmetrizer classes](../claims/Yin_C_F0358_v4.md#statement), one deterministic subsequence controls each fixed nonreal parameter outside a deterministic polar set.

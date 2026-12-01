@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Pursue discrete cubic Schur restoration and the fixed-\(i\) atomic product, and extend the isolated Dyson root argument to other sign pencils. |
+| priority | Extend quartic restoration to repeated powers, control the fixed-point heavy tail, and study real energies or coefficient pencils outside positive diagonal support flow. |
 
 ## Current allocation and discriminating tests
 
@@ -27,8 +27,8 @@ The other assumes [logarithmic interval concentration](../claims/Yin_C_F0368_v1.
 The [fixed-power theorem](../claims/Yin_C_F0362_v4.md#statement) also gives the full Brown limit for \(1+x^qy+yx\) at each fixed \(q\ge2\) under real two-moment inputs without a continuity hypothesis.
 Its planar estimate leaves the prescribed-point question for general powers open.
 
-For F0012, concentrate on the [commutator cubic](Yin_S_F0035.md#discrete-continuation-through-matrix-evaluations), where the four-channel residue calculation is available and the projected columns can be tested on the original signs.
-For F0014, pursue the [fixed-\(i\) heavy-tailed product](Yin_S_F0034.md#atomic-input-at-the-positivity-threshold) in parallel because the strip estimate already controls the logarithmic loss above a prescribed polynomial distance on favorable dimensions.
+For F0012, use the [ordinary quartic limit](../claims/Yin_C_F0362_v7.md#decision-quartic-terminal-reviewed) to test whether both restoration filtrations still work when either repeated word is lengthened.
+For F0014, pursue the [fixed-\(i\) heavy-tailed product](Yin_S_F0034.md#atomic-input-at-the-positivity-threshold) at the pure \(k^{-4}\) masses, where the [integer-tail proof](../claims/Yin_C_F0373_v5.md#decision-thinner-power-tail-reviewed) loses the logarithmic gain that makes the total restoration error tend to zero.
 For F0013, use the [critical sign-pencil calculation](#a-critical-real-shift-for-f0013) to test which other finite coefficient spaces have an isolated bounded Dyson root.
 
 For any real quadratic in independent real finite-variance Wigner inputs, the [general quadratic theorem](../claims/Yin_C_F0186_v42.md#statement) gives the two initial trims and summable deviations of the area where the first left or right overlap is inadequate.
@@ -420,7 +420,8 @@ The [sign-flip crossing estimate](../claims/Yin_C_F0356_v2.md#crossings) then su
 The [all-real-energy theorem](../claims/Yin_C_F0356_v5.md#decision-all-real-energies-reviewed) now covers Hermitian sign pencils whose common reducing blocks have scalar drift, scalar sum of squares and a positive diagonal sign difference.
 Isolation on the full algebra of each irreducible block covers the two edges where scalar stability fails.
 The [positive support-difference theorem](../claims/Yin_C_F0356_v6.md#decision-diagonal-support-reviewed) extends the result to all-moment entry laws, including complex strict upper entries with dependent real and imaginary parts, when each block admits two diagonal support points with strictly positive matrix difference.
-Test whether [censoring large diagonal coordinates](../drafts/Yin_D_F0048.md#scalar-square-edge) preserves the limsup with a finite diagonal moment strictly above two.
+The [censored physical block estimate](../claims/Yin_C_F0374_v1.md#decision-log-fourth-local-reviewed) and [ordinary determinant theorem](../claims/Yin_C_F0356_v8.md#decision-finite-exception-reviewed) now cover general Hermitian coefficients with the positive support difference outside a finite set of energies, including original second moments on the diagonal.
+For the [zero-energy problem without a positive diagonal difference](../drafts/Yin_D_F0048.md#offdiagonal-at-zero), check even dimensions separately when a skew-symmetric realization makes every odd dimension singular.
 The [published cusp theorem's covariance assumption](../drafts/Yin_D_F0048.md#ehr25-fullness) excludes the correlated two-channel example.
 The [invertible sign evaluations](../claims/Yin_C_F0354_v1.md#statement) already address support, leaving the probability of a large logarithmic loss as the relevant quantity.
 

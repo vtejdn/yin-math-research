@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Restore the bottom logarithm for the two-repeated-color quartic from its two principal trims and its actual augmented exterior. |
+| priority | Determine which principal trims and terminal determinant estimates for the quartic extend to two repeated powers of arbitrary fixed lengths. |
 
 ## The full polynomial as one spectral problem
 
@@ -99,9 +99,11 @@ The [full real two-moment proof](../claims/Yin_C_F0362_v6.md#decision-real-commu
 For \(1+x^2y^2+yx\), the [two physical directions](../drafts/Yin_D_F0045.md#quartic-direction-test) behave differently because bounded deterministic blocks can align the \(X^2\) direction on an open set of nonreal parameters.
 The [original-law two-rectangle estimate](../claims/Yin_C_F0367_v3.md#quartic-two-rectangles) excludes such alignment on the tested near-kernel directions.
 Retaining three directions on either side of the five-channel pencil gives [both principal trims](../claims/Yin_C_F0367_v3.md#decision-quartic-trims-reviewed) under the original real two-moment laws.
-The next step is a lower bound for the determinant of the [augmented exterior](../ledger/Yin_L_F0070_v1.md#quartic) using the same physical columns on both sides, with error probabilities sufficient for the planar terminal series.
-The [one-column calculation](../drafts/Yin_D_F0045.md#quartic-common-pair) gives a candidate positive probability of two simultaneous projected areas at a fixed node.
-Amplification across restored columns must account for the unused columns' conditional laws and the last unpaired direction when the initial gap is odd.
-The [fresh-border degree bound](../ledger/Yin_L_F0070_v3.md#fresh-border) gives a size-independent success probability once a quantitative conditional sign completion is available; such a completion and an amplification argument remain open.
+The [quartic terminal proof](../claims/Yin_C_F0362_v7.md#decision-quartic-terminal-reviewed) restores the augmented exterior and then the original physical pencil.
+Eight prescribed starting groups amplify the projected-area estimates, and the [odd-gap comparison](../claims/Yin_C_F0362_v7.md#quartic-odd-matching) supplies the last direction.
+For \(1+x^p y^q+yx\) with \(p,q\ge2\), the [principal-trim theorem](../claims/Yin_C_F0367_v4.md#decision-two-powers-trims-reviewed) retains \(p+2\) incoming and \(q+2\) outgoing directions at each physical site.
+For the terminal determinant, test the subfamily \(q=2\) by keeping \(Y\) fixed and computing the residue matrices of the longer \(X\)-chain.
+Transposition followed by exchanging the two input laws then covers \(p=2\) if the first subfamily succeeds.
+When both powers exceed two, identify the rank corrections in the actual augmented exterior before using a shorter word's terminal probability estimate.
 The separate [joint arithmetic calculation](../drafts/Yin_D_F0045.md) records a sufficient LCD condition after actual independent-panel differences, with its decoupling exponent and summability threshold.
 Its joint Gram and arithmetic hypotheses have not been proved for the Schur coefficients, so it remains a conditional alternative when the existing oversampled subspace argument does not apply.

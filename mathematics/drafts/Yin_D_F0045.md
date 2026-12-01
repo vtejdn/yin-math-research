@@ -242,6 +242,26 @@ The same applies after the \(N^{-1/2}\) physical column normalization, at the co
 Thus adaptive, old-measurable two-dimensional subspaces on both sides can gain two directions from the same actual column with a conditional success probability bounded below independently of size.
 The augmented terminal determinant must still handle a possible last single direction and the later columns using their actual post-selection laws.
 
+<a id="quartic-screening"></a>
+## Independent starting groups and the terminal quartic proof
+
+The [ordinary-law matching argument](../claims/Yin_C_F0362_v7.md#quartic-screening) increases the punctured coordinate count to order \(n/\log^2 N\).
+The resulting many disjoint top-degree coefficients give failure \(n^{-1/2+o(1)}\) for one prescribed original-law test.
+This estimate permits eight predetermined starting groups of \(h_N+1\) columns, so the subsequent actual-column law can be analyzed once per fixed ordering.
+
+<a id="quartic-gap"></a>
+At an odd initial gap the [truncated and actual augmented matrices](../claims/Yin_C_F0362_v7.md#quartic-gap) share a well-separated bottom line after the first \((r-1)/2\) site additions up to the quantified singular-vector perturbation.
+The complementary inverse contains one power of \(1/t_{r+1}\) and the true \(s'_1\det Q\) term survives in the last degree-four polynomial.
+
+<a id="quartic-odd-matching"></a>
+The [four distinct-coordinate test](../claims/Yin_C_F0362_v7.md#quartic-odd-matching) keeps the late-to-late kernel bounded after projecting off the rank errors and all early-to-late mixed terms.
+This reduces contamination to a multiple of \(s'_1/s'_2\) and supplies top-degree matchings at the odd site.
+
+<a id="quartic-orders"></a>
+The [two actual filtrations and area comparison](../claims/Yin_C_F0362_v7.md#quartic-orders) control regular increments of the augmented matrix and then restore the physical sites with the independent columns of the other color.
+The [full fixed quartic statement and assessment](../claims/Yin_C_F0362_v7.md#statement) give the model, quantifiers and examination status.
+The low-degree finite-feature argument above can also be used for one-step common positive probability when a growing matching has not been established.
+
 ## A conditional multi-panel estimate
 
 First fix an old block.

@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Control the dependence of the near-kernel on the middle sign color at the heavy-tailed endpoint of the entry-law arc. |
+| priority | Control the residual ordinary logarithm at the critical power-law tail by restoring large entries and estimating the remaining deep singular values. |
 
 ## Real roots of an indefinite finite model
 
@@ -94,3 +94,6 @@ The [sparse-sign theorem](../claims/Yin_C_F0373_v2.md#decision-frozen-sign-revie
 The complementary component can cancel its residual in the completed matrix.
 The [fixed-cluster result](../claims/Yin_C_F0373_v3.md#decision-fixed-clusters-reviewed) controls the completed matrix whenever an exceptionally small singular value is separated from the rest after a fixed number of directions.
 Estimate the [normalized logarithmic loss when that number grows](../drafts/Yin_D_F0047.md#growing-cluster-loss), allowing favorable dimensions for the ordinary limsup.
+The [original-law restoration inequality](../claims/Yin_C_F0373_v4.md#raw-tail-restore) bounds the downward change of the ordinary logarithm when the large integer entries are put back individually.
+The [sharper depth bound](../claims/Yin_C_F0373_v4.md#ordinary-deficit) leaves only singular values below \(N^{-3}\exp(-N^{1/6-\varepsilon})\).
+Test whether the root of a single restored-entry determinant polynomial lies close enough to an allowed integer to cause a macroscopic drop at the critical tail.

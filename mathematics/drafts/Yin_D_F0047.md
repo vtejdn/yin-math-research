@@ -149,3 +149,155 @@ One can choose a deterministic integer sequence \(k_N\to\infty\), without an exp
 For each integer \(j\) choose an increasing threshold \(n_j\) such that the probability with \(k=j,\varepsilon=1/j\) is at most \(1/j\) for every \(N\ge n_j\), and set \(k_N=j\) between thresholds.
 This only localizes a possible deficit to the large-count event.
 A sufficient new estimate would bound \(L_N\) on \(m_N>k_N\) in marginal probability along favorable dimensions.
+
+<a id="raw-tail-restore"></a>
+## At the raw-tail lattice scale
+
+The [one-edge restoration comparison](../claims/Yin_C_F0373_v4.md#raw-tail-restore) localizes downward logarithmic changes when restoring large raw integers; in particular a slowly growing normalized cutoff makes them negligible on the dyadics.
+The [ordinary deficit estimate](../claims/Yin_C_F0373_v4.md#ordinary-deficit) leaves only singular values beyond a stretched-exponential depth in the unmodified model.
+Here we keep the normalized raw cutoff **fixed**, so that there are order \(\sqrt N\) restored entries and their one-coordinate lattice atoms are of order \(1/\sqrt N\).
+Their separate moderate losses can still be controlled directly in normalized logarithmic units.
+
+Let \(T=K\sqrt N\) for any fixed \(K>0\) and sufficiently large \(N\).
+Follow the same original integer restoration, revealing the flagged values one at a time after the flags and all unflagged data have been drawn.
+At step \(h\) let \(f_h\) be the conditional univariate determinant polynomial, \(t_h\) the next raw integer, and \(Z_h=\log^-|f_h(t_h)/f_h(0)|\), using \(\log^-a=\max(0,-\log a)\).
+All intermediate determinants at integer arguments are nonzero.
+The degree and relative-root interval estimate give, for every \(x\ge0\),
+\[
+ \Pr\{Z_h>x\mid\text{flags and past}\}
+    \le C(e^{-x/12}+T^{-1}).
+\]
+For \(x\le12\log 2\) enlarge \(C\) and use the trivial bound.
+Integrating this tail up to \(bN\) and summing conditionally over the \(J_T\) flagged entries yields, for \(b>0\),
+\[
+ \mathbb E\,N^{-1}\sum_{h\le J_T}\min(Z_h,bN)
+      \le C\bigl(N T^{-3}+b N^2T^{-4}\bigr).
+ \tag{4}
+\]
+In particular, at every fixed \(\varepsilon>0\),
+\[
+ \Pr\{U_N<U_N^{[T]}-\varepsilon\}
+ \le C_\varepsilon(N T^{-3}+b N^2 T^{-4})
+       +\Pr\{\ \text{some }Z_h>bN\ \}.
+ \tag{5}
+\]
+The term due to moderate losses has limsup at most \(C_\varepsilon b/K^4\).
+The estimate is on the loss from the truncation and makes no assumption on the least singular values or the determinant at the starting matrix.
+
+There is a concrete one-dimensional remaining test for the last term.
+For each nonzero root \(z\) of each \(f_h\), counted with multiplicity, use the predictable weight
+\[
+  W_T(z)=\min(1,(T/|z|)^4)\,
+     \mathbf1_{\{\operatorname{dist}(z,\{n\in\mathbb Z:|n|>T\})
+                          \le |z|e^{-bN/12}\}} .
+\]
+When a disk is occupied its center has modulus at least \(T/(1+e^{-bN/12})\).
+The integer atom bound used for the fixed restoration theorem gives for that disk probability at most \(C(e^{-bN/12}+W_T(z)/T)\).
+The term with \(e^{-bN/12}\) allows intervals wider than one point at arbitrarily large roots.
+Conditional union at the first violating step and the tower property therefore give
+\[
+ \Pr\{\exists h:Z_h>bN\}
+ \le C\,\mathbb E J_T\,e^{-bN/12}
+       +{C\over T}\mathbb E\sum_{h\le J_T}\sum_{z:f_h(z)=0}W_T(z).
+ \tag{6}
+\]
+For fixed \(K>0\), if the final weighted frequency divided by \(T\) tends to zero for each fixed \(b>0\) on favorable dimensions, (5)--(6) and then \(b\downarrow0\) prove that the *original* ordinary log has no downward discrepancy of fixed size from this truncation on those dimensions.
+The expected total number of candidate closest atoms without the lattice-distance test is only \(O(\mathbb E J_T/T)=O(K^{-4})\) after multiplication by their one-site probabilities.
+This bound alone does not tend to zero for fixed \(K\).
+Quantitative avoidance of the integer lattice by the conditional roots, and the ordinary logarithm of the starting truncated model, remain open.
+
+<a id="mean-compression"></a>
+## The middle-color conditional mean on the whole negative space
+
+Return to the pure \(k^{-4}\) mass at the prescribed point \(i\).
+In view of the [one-sided ordinary-log comparison](../claims/Yin_C_F0373_v4.md#raw-tail-restore), first truncate at the growing raw threshold \(T=\sqrt N\log^2(N+2)\).
+In this section put \(X'=X^{[T]},\,A'=2+X',\,S=|A'|^{1/2},\,Q=\mathbf1_{(-\infty,0)}(A')\), \(B=X'Y+YX'+ZYZ,\ C=SBS,\ R=(C-i)^{-1}\), \(D=I_Q+2iQRQ\).
+The mean matrix
+\[
+        D_*=\mathbb E_Y D
+           =I_Q-2Q\,\mathbb E_Y[(I+C^2)^{-1}]\,Q
+ \tag{7}
+\]
+is Hermitian and depends only on \(X',Z\).
+The formula uses the symmetry \(Y\mapsto -Y\), under which \(C\mapsto-C\).
+Writing \(t_N=N^{-1/40}\), we have
+\[
+       \Pr(\|D-D_*\|>t_N)\longrightarrow0,\qquad
+       \sum_j\Pr(\|D-D_*\|>t_N)\big|_{N=2^j}<\infty .
+ \tag{8}
+\]
+This controls every direction of the negative subspace, without selecting that direction independently of \(Y\).
+
+Write \(L=\log(N+3)\).
+Work on the background guards \(\|X'\|\le C L^2,\ \|Z\|\le K,\ \operatorname{rank}Q\le N^{11/12}\).
+The first guard holds with vanishing and dyadically summable failure by the [truncated norm bound](../claims/Yin_C_F0373_v4.md#raw-tail-restore), and the second by the sign matrix norm bound.
+By rank interlacing \(\operatorname{rank}Q\le n_-(2+X)+2J_T\).
+The [negative index estimate](../claims/Yin_C_F0373_v4.md#power-edge) and \(\mathbb E J_T=O(\sqrt N)\) bound the failure of the rank guard by \(O(N^{-1/12})\).
+Condition on such a fixed \(X',Z\); all middle signs, including diagonals, are still independent and fair.
+
+For each fixed pair of complex unit vectors \(u,v\) put \(F(Y)=u^*Rv\).
+We claim that uniformly in all sign configurations
+\[
+            \sum_e |F(Y^e)-F(Y)|^2\le C L^{24}/N ,
+ \tag{9}
+\]
+where \(e\) runs through the diagonal and strict upper sign coordinates and \(Y^e\) flips that coordinate with its reflection.
+For off-diagonal \(e=(a,b)\) use the six-column factor \(U_e\) and symmetric matrix \(K_e\) in the [physical edge calculation](../claims/Yin_C_F0373_v3.md#flips) with \(X'\) in place of \(X\).
+For \(e=(a,a)\) use the three columns \(SX'e_a,Se_a,SZe_a\), with the symmetric matrix interchanging the first two coordinates and fixing the third.
+In both cases the change of \(C\) is \(h U_eK_eU_e^{\mathsf T}\), \(|h|=2/\sqrt N,\ \|K_e\|=1,\ \|U_e\|^2\le C L^6\).
+For any vector \(w\) put
+\[
+ a_j(w)^2=|(X'Sw)_j|^2+|(Sw)_j|^2+|(ZSw)_j|^2.
+\]
+The sum over \(j\) is at most \(C L^6\|w\|^2\).
+At a strict edge, \(\|U_e^{\mathsf T}w\|^2=a_a(w)^2+a_b(w)^2\); a diagonal edge uses only its one site.
+
+Since \(\|R\|\le1\), the rank update has \(\|(I+hK_eU_e^{\mathsf T}RU_e)^{-1}\|\le2\) for large \(N\).
+The resolvent identity therefore expresses \(F(Y^e)-F(Y)\) as the leading term
+\(-h\,u^*R U_eK_e U_e^{\mathsf T}Rv\) plus an error of modulus at most
+\[
+  2h^2\|U_e\|^2
+        \|U_e^{\mathsf T}R^*u\|\,\|U_e^{\mathsf T}Rv\|.
+\]
+Set \(w=R^*u,\ x=Rv\), both of norm at most one.
+At a strict edge the leading contraction without \(h\) is bounded by \(a_a(w)a_b(x)+a_b(w)a_a(x)\), because \(K_e\) pairs different physical endpoints.
+At a diagonal edge use \(a_a(w)a_a(x)\).
+The squared sum of the leading terms is thus at most \(C L^{12}/N\).
+For the errors it suffices to use \(\sum_e\|U_e^{\mathsf T}w\|^2\|U_e^{\mathsf T}x\|^2\le C N L^{12}\), by expanding the two-site sums and counting each site at most \(N\) times in the terms with repeated endpoints.
+The extra factor \(h^4\max_e\|U_e\|^4\) bounds the squared error sum by \(C L^{24}/N\).
+This proves (9); replacing a true flip by its derivative without estimating the repeated-endpoint terms would not suffice.
+
+For a real component \(f\) of \(F\), (9) yields conditional tails at most \(2\exp(-cNt^2/L^{24})\) around its conditional mean.
+Indeed the one-coordinate entropy of \(e^{\lambda f}\) is at most its covariance with \(\lambda f\), by concavity of \(\log\).
+For two equally likely values this covariance is bounded by a constant times \(\lambda^2\mathbb E_e[e^{\lambda f}(f-f^e)_+^2]\) for \(\lambda>0\), since \(e^a-e^b\le e^a(a-b)\) for \(a\ge b\).
+Tensorization of entropy on the independent signs and the uniform squared-difference bound give \(\operatorname{Ent}(e^{\lambda f})\le C\lambda^2L^{24}\mathbb E e^{\lambda f}/N\).
+Integrating \((\lambda^{-1}\log\mathbb E e^{\lambda f})'\) and applying exponential Markov proves the two-sided bound, also using \(-f\).
+Use the real and imaginary parts and a fixed \(1/4\)-net for both unit vectors in \(\operatorname{ran}Q\).
+There are at most \(9^{4\operatorname{rank}Q}\) pairs, and the net gives an operator norm bound by a fixed multiple of its bilinear-form maximum.
+Since \(Nt_N^2/L^{24}=N^{19/20}/L^{24}\gg N^{11/12}\), the conditional failure in (8) is at most \(\exp(-cN^{19/20}/L^{24})\) on the guards.
+This proves (8) in both asserted senses.
+
+Let \(k_N\) be the number of eigenvalues of \(D_*\), counted with multiplicity, whose absolute values are at most \(2t_N\).
+List the singular values of \(D\) in increasing order \(\delta_1,\ldots,\delta_{\operatorname{rank}Q}\).
+On (8)'s good event, \(\delta_j\ge t_N\) for \(j>k_N\) by the singular-value perturbation inequality.
+All \(\delta_j\le1\) since \(D\) is the compression of a unitary.
+Thus, up to \(o_{\Pr}(1)\) and an error vanishing almost surely on dyadic sizes, the *entire* normalized negative log of this truncated compression is \(N^{-1}\sum_{j\le k_N}\log^-\delta_j\).
+Indeed the error is bounded on the guards by \(N^{-1}\operatorname{rank}Q\log(1/t_N)\).
+The dimension \(k_N\) in this remaining estimate is a function of \(X',Z\) alone.
+In particular \(k_N=0\) with probability tending to one on favorable dimensions would suffice for the lower bound.
+
+To check the Hermitian reference for this truncated sample without equating \(S\) to its original counterpart, compare their inertia distribution functions.
+The [finite inertia comparison](../claims/Yin_C_F0358_v3.md#comparison) tests \(C\) against the Hermitian polynomial \(A'BA'-tA'\), with an error at most \(n_-(A')+\dim\ker A'\) for every real \(t\).
+Both here and in the original sample the kernel of \(2+X'\) or \(2+X\) is exactly zero: each underlying symmetric integer matrix has algebraic eigenvalues, and its nonzero eigenvalues scaled by \(\pi/\sqrt{15N}\) cannot equal \(-2\).
+For fixed \(t\) the two Hermitian polynomial evaluations differ in rank by at most \(C J_T\) by telescoping, uniformly in \(t\).
+The distribution functions of the Hermitian references therefore differ by at most \(C(r_{\rm orig}+J_T)/N\), by rank interlacing and \(\operatorname{rank}Q\le r_{\rm orig}+2J_T\).
+Outside summable probabilities both Hermitian reference norms are bounded by some fixed power of \(N\), using the original Hilbert--Schmidt input guards.
+On that interval the variation of \(\frac12\log(1+t^2)\) is \(O(\log N)\).
+The normalized reference logarithms consequently differ by \(o_{\Pr}(1)\) and almost surely by \(o(1)\) along dyadics, by the index and flag bounds already used.
+The original Hermitian reference tends almost surely to \(u(i)\).
+Together with the one-sided restoration this gives, along any deterministic subsequence of dyadic dimensions,
+\[
+   u(i)-U_N(i)\ \le\ {1\over N}\sum_{j\le k_N}\log^-\delta_j+o(1)
+\]
+almost surely under every coupling, and the same inequality with \(o_{\Pr}(1)\) through all dimensions.
+Determining or bounding this conditional mean's spectrum near zero at \(t=1\) in the pure \(k^{-4}\) model remains an additional mathematical input.

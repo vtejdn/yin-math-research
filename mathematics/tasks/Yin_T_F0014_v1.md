@@ -174,6 +174,10 @@ The [sparse-sign extension](../claims/Yin_C_F0373_v2.md#decision-frozen-sign-rev
 A small singular vector of the completed matrix can still have a component outside that subspace.
 For the full matrix \(M=C-iJ\) in the negative-subspace determinant representation, the [fixed-cluster theorem](../claims/Yin_C_F0373_v3.md#decision-fixed-clusters-reviewed) gives \(\Pr\{s_1(M)\le N^{-3},\ s_{k+1}(M)\ge N^{-1/4}\}\to0\) for each fixed \(k\).
 The microscopic logarithmic loss remains open on clusters whose dimension grows.
+For this power-law input, the [one-sided restoration of large entries and negative-index estimate](../claims/Yin_C_F0373_v4.md#decision-raw-restoration-depth-reviewed) locate a possible fixed deficit below singular-value scale \(N^{-3}\exp(-N^{1/6-\varepsilon})\) for each fixed \(0<\varepsilon<1/6\).
+The difference between the deficit and the remaining normalized loss tends to zero in probability, and almost surely along all dyadic dimensions.
+For the same product and each prescribed nonreal shift, the [integer-tail theorem](../claims/Yin_C_F0373_v5.md#decision-thinner-power-tail-reviewed) gives convergence in probability through all sizes and the almost-sure limsup under every coupling if the first entry law satisfies its relative interval bound and has tail at most \(C t^{-3}\log^{-p}(e+t)\) with \(p>0\).
+For \(p>1\) the ordinary potentials also converge almost surely along all dyadic dimensions.
 Keeping both \(i\) and the coefficient \(2\) fixed, a [variance-preserving change of the first entry law](../claims/Yin_C_F0365_v3.md#decision-entry-law-arc-reviewed) gives the ordinary limsup for quasi-every parameter on an arc from a bounded sign input to the original heavy-tailed input.
 The exceptional set is deterministic and polar, and can contain the heavy-tailed endpoint.
 With the same fixed spectral point \(i\), [variation of the coefficient](../claims/Yin_C_F0358_v5.md#statement) gives all-dyadic convergence for quasi-every real \(c>2\) even with entirely atomic laws and an arbitrary shared selfadjoint second factor.

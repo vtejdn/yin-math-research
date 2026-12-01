@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | For the repeated-color quartic, test the actual projected columns and the determinant comparison needed after the five-channel trim. |
+| priority | Test actual physical-corner observations and conditional resampling for the longer repeated-power exteriors. |
 | parent | [Ordinary cyclic shifts](Yin_S_F0035.md#route) |
 
 <a id="projected-sign-columns"></a>
@@ -51,7 +51,8 @@ The [finite matrix residue detector](../ledger/Yin_L_F0070_v3.md#physical-detect
 The [commutator-cubic extension](../ledger/Yin_L_F0070_v4.md#schur) supplies the analogous full four-channel detector for \([x,y]x\).
 For the zero-diagonal sign cubic, the [selected-volume and six-panel proof](../claims/Yin_C_F0362_v5.md#cubic-terminal-tests) now supplies the full planar limit.
 To extend the input class, identify the concentration estimate for each actual fresh draw and check the probability left after all panel differences.
-The correlated-product disk pairing and the quartic principal trims above remain unresolved, without a claim that this new detector supplies either estimate.
+The [quartic restoration and area bound](../claims/Yin_C_F0362_v7.md#quartic-orders) complete that example with the same physical columns on both sides.
+The correlated-product disk near \(i\) still needs its own estimate.
 
 For a purely atomic upper law \(\mu\) and an absolutely continuous replacement \(\nu\), consider the mixture \((1-\theta_N)\mu+\theta_N\nu\) on its \(M=N(N-1)/2\) independent upper entries.
 The original product is supported on the \(M\)-fold power of a countable set, to which the mixture product assigns exactly \((1-\theta_N)^M\).
