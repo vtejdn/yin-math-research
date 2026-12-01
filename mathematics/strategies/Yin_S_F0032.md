@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Keep the true diagonal in the remaining axial Brown and commutator cases, test free resolvent gaps for general pencils, and control multiple interacting low modes at the imaginary unit. |
+| priority | Extend the ordered polynomial classes, identify terminal tests for affine pencils at free spectral points, and control growing or weakly responding low singular spaces at the imaginary unit. |
 
 ## Current allocation and discriminating tests
 
@@ -33,13 +33,15 @@ The [mixed covariance proof](../claims/Yin_C_F0362_v14.md#decision-anisotropic-m
 The [triangular block comparison](../claims/Yin_C_F0362_v15.md#decision-one-oblique-reviewed) supplies the old Schur coefficients for an oblique line beside a standard axis or a genuinely planar color.
 For the remaining ordered families test opposite residues at actual finite matrix substitutions when the ordinary scalar substitutions share their poles.
 The [three-dimensional substitution](../claims/Yin_C_F0362_v17.md#decision-three-dimensional-poles-reviewed) now separates these poles for all the stated factor pairs on two imaginary axes with zero diagonals.
-Determine which exact rational identities persist in the physical Schur coefficients when the sampled real diagonals are restored.
+The [full-input radial comparison](../claims/Yin_C_F0362_v18.md#decision-radial-original-reviewed) restores arbitrary original diagonals for the two-factor family and a nonempty open ordered family.
+The remaining coefficient problem is to construct the required terminal observations beyond this open set.
 For F0014, pursue the [fixed-\(i\) heavy-tailed product](Yin_S_F0034.md#atomic-input-at-the-positivity-threshold) at the pure \(k^{-4}\) masses, where the [integer-tail proof](../claims/Yin_C_F0373_v5.md#decision-thinner-power-tail-reviewed) loses the logarithmic gain that makes the total restoration error tend to zero.
 The [critical product off both axes](../claims/Yin_C_F0380_v2.md#decision-off-axis-reviewed) now has its full ordinary lower comparison under the original laws.
 At the imaginary unit the [certified pulse](../claims/Yin_C_F0380_v1.md#decision-pulse-certificate-reviewed) has exactly two simple real resonances.
 For F0013, the [two-plane commutator comparison](../claims/Yin_C_F0376_v14.md#decision-two-complex-planes-reviewed) uses a particular finite pivot at zero.
 Its [two-line extension](../claims/Yin_C_F0376_v16.md#decision-ordered-lines-reviewed) treats oblique phases and arbitrary admissible diagonals.
-For an axial phase with a nonzero diagonal, measure the real diagonal contribution to the last Schur block, retaining its size relative to the small singular values.
+The [complete two-color commutator comparison](../claims/Yin_C_F0376_v18.md#decision-all-central-supports-reviewed) now covers every upper law and both original diagonals.
+Seek an explicit condition on a higher-dimensional Hermitian coefficient space that supplies all the needed terminal observations at a point in the free spectrum.
 For either determinant task, first test the [free spectral gap and finite-rank pulses](../claims/Yin_C_F0380_v8.md#decision-free-resolvent-reviewed) when the upper laws meet the critical-tail assumptions.
 At free spectral points or genuine pulse resonances, the ordinary lower bound must come from the corresponding original small singular spaces.
 Test whether other Hermitian coefficient spaces without a positive diagonal support difference admit a terminal comparison on their actual small singular spaces.

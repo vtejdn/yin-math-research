@@ -172,6 +172,8 @@ The [mixed-axis comparison](../claims/Yin_C_F0362_v14.md#decision-anisotropic-mi
 The [oblique-line theorem](../claims/Yin_C_F0362_v15.md#decision-one-oblique-reviewed) treats a line at an angle to both axes beside any genuine plane, a real axis, or a zero-diagonal imaginary axis, with the original second moments.
 The [two-oblique-line proof](../claims/Yin_C_F0362_v16.md#decision-two-oblique-reviewed) allows each color its own oblique phase and an arbitrary admissible diagonal.
 For two purely imaginary upper laws with zero diagonals, [three-dimensional matrix substitutions](../claims/Yin_C_F0362_v17.md#decision-three-dimensional-poles-reviewed) give the full ordinary Brown limit for all the factor polynomials above and for the ordered arrays passing the additional stated test.
+The [full-input theorem](../claims/Yin_C_F0362_v18.md#decision-radial-original-reviewed) gives almost-sure full-sequence Brown convergence for every \(1+F(x)G(y)+yx\) with real univariate factors of degrees at least two under every pair of original input laws and every size coupling.
+At each bidegree it also supplies one nonempty real Zariski open set of ordered arrays that works for all these input laws, and a more inclusive test for an individual model.
 It allows dependent real and imaginary parts, atoms, and arbitrary coupling across dimensions.
 
 The separately authorized [matrix-valued affine-pencil Task F0013](Yin_T_F0013_v1.md#contract) and [scalar-valued polynomial Task F0014](Yin_T_F0014_v1.md#contract) study normalized determinant upper-limit equalities under the same fixed-law finite-variance model.

@@ -111,4 +111,5 @@ The [true-history estimate](../claims/Yin_C_F0373_v15.md#decision-macroscopic-no
 The [exact scalar reduction](../claims/Yin_C_F0373_v16.md#decision-polylog-shells-reviewed) bounds the remaining dimension by \(C\log^{20}(N+3)\).
 Use the independent original signs and true rare integers to test the lower tail of this smaller determinant, accounting for how the remaining channels interact.
 The [growing sign matching](../claims/Yin_C_F0373_v17.md#decision-matching-signs-reviewed) rules out a catastrophic step with a separated lowest singular value and a fixed transverse response throughout the indicated original restoration order.
-Track several small singular directions together when their separation is smaller than the sign perturbation, and test which entry perturbations remain visible on that subspace.
+The [finite-dimensional cluster test](../claims/Yin_C_F0373_v18.md#decision-cluster-contour-reviewed) allows any fixed number of low directions when their compressed entry perturbation has the stated winding and boundary floor.
+Estimate the probability of more low directions than a fixed cutoff and the probability that none of the available original entries has this response on the cluster.

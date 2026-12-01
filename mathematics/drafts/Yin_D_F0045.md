@@ -1224,6 +1224,16 @@ This repairs the missing finite relation without any rate requirement on the ran
 For the factorized family with exactly one pure-imaginary and one oblique or genuinely planar upper law, the pole and terminal steps thus have the same inputs as for two independent formal pairs.
 This calculation does not yet remove arbitrary nonzero diagonals when both upper laws are standard axes, nor does it establish this univariate cancellation for general ordered nonfactorized arrays.
 
+<a id="radial-original-diagonals"></a>
+## Returning both original real diagonals by a central radial variable
+
+The [fixed radial proof](../claims/Yin_C_F0362_v18.md#argument) separates the unbarred and conjugate denominator groups after substituting \(tX,tY\) on generic matrix directions of arbitrarily large dimension.
+The [three-dimensional same-level witness](#three-by-three-pole-separation) serves when simultaneous reversal preserves the commuting polynomial, and scalar directions suffice for a broken sign or a freely variable formal companion.
+The exact auxiliary inverse corrections cancel the polynomial growth of the true inner and outer kernels at large \(|t|\).
+The outer \(Y\) column at the last relevant power may be only bounded, which suffices since a polynomial bounded at radial infinity equals its value at zero.
+This gives exact finite descent of each signed-limit relation separately on the original raw arrays.
+The resulting statement covers the arbitrary two-moment inputs for all factorized \(1+F(x)G(y)+yx\), and a uniform nonempty coefficient-open ordered family with the more inclusive model-specific resultant condition of [the fixed claim](../claims/Yin_C_F0362_v18.md#statement).
+
 ## A conditional multi-panel estimate
 
 First fix an old block.
