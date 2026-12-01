@@ -244,6 +244,10 @@ The [second-color dilation theorem](../claims/Yin_C_F0365_v1.md#statement) gives
 Under completely arbitrary raw laws the [dyadic strip comparison](../claims/Yin_C_F0365_v2.md#fixed) isolates the remaining sub-polynomial root-distance loss at \(i\).
 The [unequal-length cubic theorem](../claims/Yin_C_F0362_v3.md#statement) similarly gives every prescribed shift of its exact scalar linearization in the real two-moment model.
 
+For a tall block pencil, the [least singular value estimate](../claims/Yin_C_F0385_v8.md#decision-tall-wigner-reviewed) survives erasure of a fixed fraction of output sites even with an independent shift of unbounded norm, when each input line has more image directions than there are input channels.
+For a square pencil the [two image-dimension bounds](../claims/Yin_C_F0385_v9.md#decision-image-sum-reviewed) give the full ordinary limsup and convergence along all dyadics when the two minimum dimensions sum to more than the channel count and a real scalar substitution is invertible.
+This square theorem covers real symmetric data on real inputs and arbitrary complex coefficients with an active planar or oblique-line color.
+
 ## Public literature boundary
 
 The [2026-11-05 primary-source comparison](../ledger/Yin_L_F0062_v1.md#wigner-status) found no theorem or counterexample covering this exact contract and identified explicit related conjectures still discussed in 2026.

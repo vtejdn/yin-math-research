@@ -180,6 +180,9 @@ The [quadratic comparison with the original diagonals](../claims/Yin_C_F0362_v22
 The [single mixed word comparison](../claims/Yin_C_F0362_v23.md#decision-one-sided-product-reviewed) treats a product of two independently shifted Wigner colors. After scaling, translating and exchanging the two colors this also covers every affine part when just one of the two mixed coefficients is nonzero.
 It allows dependent real and imaginary parts, atoms, and arbitrary coupling across dimensions.
 
+The [many-color triangular product](../claims/Yin_C_F0362_v24.md#decision-triangular-many-color-product-reviewed) has the full-sequence Brown limit for any fixed number of factors at least three, with a new independent color in each affine factor and arbitrary dependence on earlier colors through its affine coefficients.
+For example this covers \((Z+X)(Y+X)X\), including its repeated occurrences of \(X\), for all original upper-law supports.
+
 The separately authorized [matrix-valued affine-pencil Task F0013](Yin_T_F0013_v1.md#contract) and [scalar-valued polynomial Task F0014](Yin_T_F0014_v1.md#contract) study normalized determinant upper-limit equalities under the same fixed-law finite-variance model.
 The matrix question is sufficient for the scalar question through exact linearization.
 Neither upper-limit conclusion alone completes this Task's full-sequence almost-sure weak convergence, as the [retained separation example](../ledger/Yin_L_F0061_v2.md#brown-nonimplication) explains.

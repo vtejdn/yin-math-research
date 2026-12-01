@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Resolve the quadratic boundary and test additional word orders beyond the full-input complex ordered theorem. |
+| priority | Test quadratic coefficient tensors and singular quadratic parts with repeated original colors, keeping the full-sequence area estimate. |
 
 ## The full polynomial as one spectral problem
 

@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Treat single mixed words and further color orders in the Brown problem, extend positive-frame and degenerate-frame pencils to the remaining supports, and generalize the true sign projection beyond the critical product. |
+| priority | Resolve repeated colors in quadratic Brown limits, use strict subspace expansion and matrix substitutions for square pencils, and remove fourth moments in the independent middle-color product. |
 
 ## Current allocation and discriminating tests
 

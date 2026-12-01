@@ -439,7 +439,7 @@ This gives \(\|V-V_*\|\le C e_N/\lambda^2\), establishing (13).
 With zero error the same argument gives uniqueness for any other exact positive solution.
 This replacement computes the conditional mean to a much smaller scale than (8) but does not estimate the number or logarithmic loss of its near-zero compressed modes.
 
-## The remaining heights on the imaginary axis
+## Repeated roots in other imaginary-axis pulse models
 
 The [ordinary result at \(i\)](../claims/Yin_C_F0373_v20.md#statement) uses the [two certified reflected resonances](../claims/Yin_C_F0380_v1.md#statement), [weighted shell reduction](../claims/Yin_C_F0373_v16.md#statement), [actual physical two-cut response](../claims/Yin_C_F0373_v18.md#cluster-refresh) and [tight symmetric count](../claims/Yin_C_F0373_v19.md#statement).
 The two neighboring-square approaches are retained at their [fixed finite history](../claims/Yin_C_F0373_v14.md#statement) and [macroscopic nonresonant history](../claims/Yin_C_F0373_v15.md#statement).
@@ -452,3 +452,110 @@ Moreover, if the full finite-rank block has a one-dimensional geometric kernel t
 The [mesh estimate for one independent reciprocal amplitude](../claims/Yin_C_F0373_v19.md#poisson-count) used its coefficient bounded away from zero.
 The [global cubic sign proof](../claims/Yin_C_F0373_v22.md#decision-all-heights-reviewed) excludes this obstruction for the present product at all nonzero imaginary heights.
 For a different product with an actual multiple pulse root, a quantitative splitting estimate using another original coordinate or direct control of the full cluster remains a possible approach.
+
+<a id="dyadic-nonreal"></a>
+## A possible strengthening for the critical integer model
+
+The [ordinary nonreal theorem](../claims/Yin_C_F0373_v22.md#statement) already proves the required full-dimension limsup for the critical integer and two-sign product at every prescribed nonreal point.
+The [ordinary real theorem](../claims/Yin_C_F0373_v24.md#statement) covers the entire real axis, including its zero-point predecessor, for that same model.
+A strengthening on all dyadic dimensions at nonreal centers could use the true middle-coordinate and six-channel method of the latter proof.
+The linearization uses \(\lambda^2=\omega\) in the two crossing positions and an ordinary transpose at nonreal \(\omega\).
+The direct and entrywise conjugated commuting denominators have distinct levels there.
+Their residue separation allows the three divided-difference coefficients in the earlier \(x\)-source construction to be complex, while the initial complementary target can still be chosen real positive.
+A proof of this stronger dyadic statement would additionally need the quantitative complex scalar-slice estimates for the growing integer cap, both actual low frames, and the original bottom return under that growth schedule.
+The full-limsup question for this one product is already answered.
+
+<a id="complex-rectangle"></a>
+## A conditional projection for a general linearly occurring Hermitian color
+
+For fixed complex noncommutative polynomial columns \(U_\nu\) of size \(m\)-by-one, rows \(V_\nu\) of size one-by-\(q\) and a frozen shift \(D\), put \(L=D+\sum_{\nu=1}^d U_\nu YV_\nu\), with all polynomial arguments in other independent original Hermitian colors.
+Their upper covariances and the covariance of \(Y\) may have any of the real support dimensions permitted in the [original input model](../tasks/Yin_T_F0013_v1.md#input-model).
+Assume just second moments and complex-scalar formal independence of the \(U_\nu\)'s.
+The conditional translated-ball conclusion of the [real result](../claims/Yin_C_F0387_v1.md#statement) holds with the same quantifiers for these complex data.
+
+Here is a direct proof from a genuine rectangle.
+Faithfulness of the free semicircular tuple and compactness of the complex unit sphere give at least \(cN\) singular values above \(b_0>0\) for the finitely many tested normalized combinations \(\sum\theta_\nu U_\nu\).
+The rank truncations, concentration by independent row groups and extension on a bounded finite net in the [large singular range argument](../claims/Yin_C_F0387_v1.md#large-rank) allow *every* complex unit combination on the same exponentially likely original background observations.
+Normalize \(v_\nu=V_\nu w/\max_\mu\|V_\mu w\|\), choose a maximizing index, and partition the \(N\) physical sites into \(B\) fixed intervals of comparable size with \(d/B<c/8\).
+One interval \(S\) has at least \(1/\sqrt B\) mass in norm for that maximizing feature.
+Write \(a\) for its normalized restriction there and \(\theta_\nu=\langle a,P_Sv_\nu\rangle\), so \(\|\theta\|_2\ge B^{-1/2}\).
+Choose output tests in the given complex projection and impose \(P_SU_\nu^* u=0\) for all \(\nu\); this costs at most \(d|S|\) complex dimensions.
+After intersection with the large left singular range of the appropriate coefficient combination there remain at least \(c'N\) complex test directions.
+Condition further on all physical edges of the middle color except the rectangle from \(S\) to \(S^c\).
+For a cross edge \(\{i,s\}\) with \(i\notin S,s\in S\), its term with output entering through \(s\) vanishes exactly for those tests.
+Choose a unit direction in the real covariance support of the upper law, and formally complexify the scalar coefficients on that direction.
+Each surviving adjoint coefficient, up to \(N^{-1/2}\) and an edge-dependent factor of modulus one, is \(\sum_\nu (U_\nu^*u)_i\overline{(v_\nu)_s}\).
+Taking the Frobenius norm on the genuine cross edges and contracting its \(s\)-index against \(a\) bounds it below by the norm of the corresponding \(\sum_\nu\overline{\theta_\nu} U_\nu^*u\).
+The conjugate on \(\theta_\nu\) matches the complex Hilbert adjoint of the combination with coefficients \(\theta_\nu\).
+There is no contribution on \(S\) by the imposed constraints.
+Thus at least \(c'N\) formal complex singular values of this one-direction map exceed \(c''/\sqrt N\).
+On its underlying actual real scalar direction the real part of its right singular projection has the same trace, rank at most twice that complex rank and norm at most one.
+It follows that at least \(c'''N\) real singular values on the actual total support exceed \(c''''/\sqrt N\), including when the original upper law is one-dimensional and purely imaginary.
+The [support-space projection inequality](../claims/Yin_C_F0367_v7.md#support) now proves the conditional exponential bound on the original raw coordinates after admissible translations.
+The estimate is uniform over the frozen tests but supplies no estimate by direct substitution for a vector selected using the unobserved edges.
+
+<a id="planar-return"></a>
+## A physical terminal with positive definite plane supports throughout
+
+For the [multi-color independent-factor product](../claims/Yin_C_F0387_v1.md#application), suppose for the moment every original complex upper law has positive definite real two-dimensional covariance, finite fourth moment and an independent real diagonal law of finite second moment.
+The fixed common norm proof still applies: after independent-copy symmetrization the complex even-walk expansion vanishes whenever any edge occurs an odd number of times, and the absolute value of each surviving mixed conjugate moment is bounded by the variance times the maximum amplitude to the remaining powers.
+The old affine coarse counts need only finite third raw upper moments.
+At a nonreal \(\omega\) use the old physical pencil with crossing \(\lambda^2=\omega\), and its adjoint with the conjugated crossing.
+For each pencil both graph equations at its own level give the conditional translated test using the rectangle above, so the two actual low frames have the required punctured root and full border bounds.
+The old clipping and the paired principal trim work on these two true frames.
+
+To test a matched terminal coefficient in the complexification of the real support of each original incoming group use the independent coordinates \(g=x+iy,\ \tilde g=x-iy\).
+A vector with \(g\) arbitrary and \(\tilde g=0\) tests only incoming columns, and interchanging them tests only the reflected rows; each test is a bounded complex combination of two permitted real-coordinate probes at a single *whole site*.
+On old singular bases \(V_0,U_0\) for the right and left, respectively, use one early column-only probe for \(U_0^*\mathcal Z(g)e_u\) and one early row-only probe on the other side for \(e_u^\mathsf T\mathcal Z(\tilde g)^\mathsf T V_0\).
+The two frames may differ; each punctured root floor provides its own volume on its separately allocated slots.
+In a late pair the row-only and column-only modes give the *ordered* matrix \(\mathcal Z(\tilde g)^\mathsf T G\mathcal Z(g)\).
+Ordered mixed observations can be imposed as zero with the same fixed-channel dimension costs as before.
+For each pure common admissible color the scalar formal kernel is the complex contraction of the corresponding entries of \(C_j G C_j\), without an entrywise real-part constraint.
+Any functional constant on the free raw kernel annihilates \(h_j h_j^\mathsf T\) at the simple scalar denominator, even if the old physical inverse is neither Hermitian nor symmetric.
+The positive complementary target and the full invertible target of the real model thus belong to the complex matched span.
+Freeness from distinct macroscopic panels, true fixed-height original comparison with the adjoint, finite-rank omissions and complex convex duality give bounded-weight dense witnesses.
+The early determinant is then the product of the two independently constructed active volumes, with the same matched complementary determinants.
+Complexification preserves a component tensor coefficient on distinct whole physical sites with only a constant per involved slot, since transforming between \((x,y)\) and \((g,\tilde g)\) has bounded norm and inverse.
+The [whole-plane raw return](../claims/Yin_C_F0362_v12.md#return) samples a single correlated real pair at each original upper site, with positive covariance and two-copy truncation before the independent fair selectors.
+At zero the scalar affine first factor uses its full covariance \(|\mathbb E\xi^2|<1\) and the [positive mirror-pair covariance theorem](../claims/Yin_C_F0186_v15.md#statement) on the same dyadics as the other factor.
+The general rectangle uses no plane assumption and no fourth moment; this terminal construction currently uses both as stated for the complete multi-color example.
+
+<a id="signed-fibers"></a>
+## Separating standard axes at a stipulated spectral parameter
+
+For the independent-factor product put \(q=2x+\sum\alpha_\ell z_\ell^2\) and \(h=d_0+d_x x+\sum d_\ell z_\ell\).
+Assume \(c_0d_0\prod d_\ell\ne0\).
+At \(\omega\ne0\) the commutative denominator is \(D_\omega=(c_0+t)(h+yq)-\omega\). Its coefficient in \(y\) and its constant coefficient in \(y\) are coprime: \(c_0+t\) cannot divide the latter, and the irreducible \(q\), monic up to a constant in \(x\), cannot divide it since at the substitution \(t=-c_0\) the latter is \(-\omega\).
+Thus \(D_\omega\) is irreducible in the complex polynomial ring by the primitive linear-polynomial criterion.
+At zero omit \(t\) and use the same test for \(D_0=h+yq\): \(q\) does not divide the nonzero affine \(h\) since \(q\) has genuine quadratic monomials, giving coprimeness again.
+
+For signs \(\sigma_t,\sigma_x,\sigma_y,\sigma_{z_\ell}\), apply them to the *variables* and allow an arbitrary other nominal level \(\omega'\).
+If the transformed \(D_{\omega'}(\sigma\cdot)\) is a scalar \(\delta D_\omega\), its coefficients of \(yz_\ell^2\) and \(tyz_\ell^2\) force \(\sigma_y=\delta\) and \(\sigma_t=1\).
+The \(xy\) coefficient forces \(\sigma_x=1\); the coefficient of \(t\) forces \(\delta=1\); and the \(tz_\ell\) coefficients force every \(\sigma_{z_\ell}=1\).
+The constant then requires \(\omega'=\omega\).
+At zero, \(D_0(\sigma\cdot)=\delta D_0\) forces \(\delta=1\) from \(d_0\), \(\sigma_y=\sigma_x=1\) from \(yz_\ell^2,xy\), and \(\sigma_{z_\ell}=1\) from \(d_\ell z_\ell\).
+Therefore the reflected divisor is disjoint as an irreducible component whenever at least one sign is minus, for every prescribed spectral point.
+At nonreal \(\omega\) the ordinary adjoint divisor at \(\bar\omega\) is different as well.
+
+For one fixed original real support direction per color the phase of a same-color matched quadratic cancels, including for oblique lines.
+If a real linear functional on these matched matrices vanished on a pair of genuine distinct fast panels, the [common-field implication](../claims/Yin_C_F0385_v5.md#panels) would force a scalar relation in separate original and reflected free tuples, agreeing only on their true standard-axis fields.
+In the independent companion identity one can specialize the nonstandard variables to signed copies of the original formal letters; use a minus on at least one nonstandard letter if no standard minus is present.
+Thus whenever the active tuple is not wholly real, at least one minus is available (at zero omit the absent \(T\)).
+At a real level test the real-dual Hermitian \(C=C^*\), since the old inverse is Hermitian: its ordinary and adjoint contracted kernels coincide.
+At a nonreal level the two contracted ordinary levels differ.
+Taking the residue along the isolated irreducible original divisor gives the vanishing of the test on each of the rank-one source matrices of the ordinary fiber.
+Zariski density on that divisor extends the result to all simple points of the fiber used to construct the required complementary and full targets.
+If the active tuple is all real, the previously reviewed ordinary real matrices apply without a sign separation.
+
+For this independent-factor product the late sources \(y,z_1,\dots,z_k,t\) have exactly zero \(u\) row and column in their source matrices on *every* original finite input.
+The same structural kernel holds for each true matched output and for every mixed coefficient between these late sources. Its preservation does not require the finite entrywise conjugate of a purely imaginary strict-upper color with a real diagonal to equal the negative input.
+Consequently approximating the free positive complementary target to small fixed norm is sufficient; a complete invertible target likewise survives approximation by a small fixed amount.
+For a free real-dual relation with zero corner, physical convergence in measure of its regularized corner gives an arbitrarily small singular threshold outside arbitrarily small fractional rank.
+Remove the upper singular ranges of a basis of these finitely many relations and all large matched entries.
+On their real orthogonal complement the positive singular surplus for every unit dual vector still gives bounded-weight representations of the projected target after arbitrary \(o(N)\) exact ordered mixed constraints.
+The original matched matrix differs from the prescribed target only by the chosen small error in the relation directions.
+Each of the finitely many polarized mixed determinants, computed within the fixed-dimensional complement, is then bounded below by a fixed positive number when all its arguments are that close to the same positive target.
+The true largest-gap error terms and root-frame transversality for the bare laws use the actual input support as in [the bare second-moment proof](../claims/Yin_C_F0387_v3.md#defects).
+For the two early linear slots at every new site, a real probe along the actual original \(x\)-support phase has two possibly different nonzero linear observations, one in each old singular frame.
+A single auxiliary Gaussian can meet both by its one-dimensional small-ball estimates and normalization as in the [original triangular product](../claims/Yin_C_F0362_v24.md#physical).
+In particular these screens neither assume all directions are complex planes nor require an exact companion identity in the presence of original nonzero diagonals.

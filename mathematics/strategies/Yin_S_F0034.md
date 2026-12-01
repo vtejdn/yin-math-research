@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Transfer the true conditional sign projection and the large-entry restoration from the solved critical product to further polynomial models at prescribed spectral points. |
+| priority | Restore the large entries of every color in the independent middle-color product, and identify which conditional estimates survive when a color occurs twice in one word. |
 
 ## Real roots of an indefinite finite model
 

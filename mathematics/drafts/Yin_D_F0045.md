@@ -1554,6 +1554,144 @@ In the regular four-panel test there are exactly two same-color matched pairs. D
 Those are projected away before the output small-ball test, independently of their amplitudes.
 Equivalently the two original one-pair width thresholds each acquire the one extra factor \(\delta\).
 The Fourier probabilities and the summability in the number of nodes are unchanged at the correspondingly smaller inverse-polynomial determinant threshold.
+
+<a id="two-triangular-square"></a>
+## Two overlapping factors with a genuine square term
+
+Take \(U=X+t\), \(V=dY+eX+s\) with complex \(d\ne0,e,s,t\).
+Up to adding a scalar this realizes every \(\kappa+\beta x+\gamma y+d\,yx+e x^2\) by choosing \(t=\gamma/d,\ s=\beta-et\).
+The cyclic pencil and its physical pivot are those of the independent shifted-factor proof, but the original \(x\)-coordinate now enters both channel positions with coefficients \(1,e\) and its returning edge uses the same coefficients on the conjugated raw coordinate.
+The \(y\)-coordinate still enters only position two with coefficient \(d\).
+The triangular map with diagonal \(1,d\) gives the two-channel singular floor for every new unit direction from the two old component norms, with the old and returning lists treated separately.
+In particular no Hermiticity of \(V\) for complex \(d,e,s\) is used.
+The first old component on either singular frame obeys \(VUu\approx wu\), or \(V^*U^*u\approx\bar w u\).
+Freezing \(X\) makes the entire \(eX+s\) term an already observed shift in the independent \(Y\) cross-rectangle test, so the first-channel puncture on both frames is unchanged.
+For other cyclic components the projected frozen-factor estimate of the several-color proof applies with the same independent last color.
+
+In the initial coupling one \(x\) probe gives the first-column observations on both old frames; the nonzero second-column value of that same probe is harmless because each late \(y\)-matched matrix is supported on \(E_{22}\).
+The old diagonal entries are \(G_{11}=(VU-w)^{-1}V,\ G_{22}=U(VU-w)^{-1}\), still invariant under formal reversal of the words since \(U,V\) are affine scalar forms.
+For the regular determinant assign the first pair to \(x\), the second to \(y\).
+The first pair may yield a full two-square matched matrix, but pairing the second with itself gives only \(E_{22}\) and forces the \((1,1)\) entry of the first.
+All crossed pairings into the last \(y\) panel have their coefficient vectors in the images of one of the first two fixed \(x\) probes, determined before the third draw.
+The normalized separated-node induction therefore needs only the indicated \(G_{11},G_{22}\), with the latter multiplied by \(d^2\), and every physical color remains sampled at its true law.
+
+At commuting arguments the product is \(F(x,y)=(x+t)(dy+ex+s)\).
+With one negative sign among its two inputs the \(xy\) coefficient changes.
+With both signs negative, invariance requires \(dt=0,\ et+s=0\), hence \(s=t=0\).
+If both standard signs are positive, reversal of each palindromic \(G_{ii}\) gives the same matrix exactly on the original real arrays.
+With any nonstandard letter vary its copied input slope independently; both variables participate in \(F\) because \(d\ne0\).
+Apart from simultaneous negation at zero shifts, the same genuine scalar margin and radial separation proof as for the independent factors thus applies, with arbitrary original diagonals.
+
+In that coincident case both original upper colors are imaginary and we use \(T=\left(\begin{smallmatrix}X&I\\-I&-(dY+eX)/w\end{smallmatrix}\right)\), including its exact true strict-upper skew reflection.
+If both genuine diagonals vanish, \(T^\mathsf T=-T\).
+In an even bottom gap assign both active columns at each of \(r/2\) sites.
+Choose \(g_x\) for the first old-frame perpendicular observation, then \(g_y\) for the second using its nonzero \(d\) times the second puncture; the already chosen \(e g_x\) is a fixed translation.
+A one-dimensional real Gaussian projection against that known shift gives a unit-size witness before the common norm normalization.
+The old active volume and its negative transpose therefore have the same polynomial squared bound as for two independent factors.
+At a regular site the two-square Schur correction is skew; its \(12\)-entry has an additional \(x\)-\(x\) term and the desired \(x\)-\(y\) term proportional to \(dG_{12}\).
+On two separate panels vary only \(x\) and then only \(y\), keeping the inactive independent colors fixed.
+The \(x\)-\(x\) part vanishes under the second difference and the commuting target \(G_{12}=w/(xv-w)\) with \(v=dy+ex\) separates every selected original and conjugate node.
+
+If at least one raw diagonal has positive variance, set \(\delta=N^{-1/2}\).
+Then \(T+T^{\mathsf T}=2\delta\operatorname{diag}(D_x,-(dD_y+eD_x)/w)\).
+For \(G=T^{-1}\), its symmetric part divided by \(\delta\) is \(G\operatorname{diag}(D_x,-(dD_y+eD_x)/w)G^{\mathsf T}\), without an inverse power of \(\delta\) after this identity is used.
+In the signed zero-diagonal free limit, replacing \(G^{\mathsf T}\) by \(-G\), the coefficient tensors of \(D_x,D_y\) in channel \(i\) are
+\[
+ -G_{i1,L}G_{1i,R}+(e/w)G_{i2,L}G_{2i,R},
+ \qquad(d/w)G_{i2,L}G_{2i,R}.
+\]
+At independent commuting pairs \((x_L,v_L),(x_R,v_R)\) the common denominator is \((w-x_L v_L)(w-x_R v_R)\).
+The respective numerator lists in channels 1 and 2 are
+\[
+ (-v_L v_R-ew,\ -dw),\qquad (w^2+ew x_Lx_R,\ dw x_Lx_R).
+\]
+The two commuting coordinates are independently prescribable as \(d\ne0\).
+Every listed numerator is generically nonzero on the left pole \(x_L v_L=w\ne0\), including either \(D_x\) numerator even when \(e\ne0\).
+The independent original centered raw diagonal laws have diagonal covariance, so each positive-variance component alone can be tested using the two copied free algebras and their coarse tensor contraction.
+Thus each needed normalized scalar has full joint real and imaginary node margins, without separating unobserved hypothetical copies of \(D_x\) in channels 1 and 2.
+The initial pure \(y\) target costs \(\delta^r\) on the old gap; in the four-panel regular estimate the two demanded diagonal entries cost \(\delta^2\), while all cross nuisance images remain projected away at any amplitude.
+This proves the same original full Brown and integrated bottom result for the whole two-factor triangular quadratic with a square term; the mixed \(xy\) or opposite square placements follow by transposition and interchange of colors.
+
+<a id="ordered-full-quadratic"></a>
+## Two square terms and both mixed words on general original colors
+
+Let \(M=\left(\begin{smallmatrix}a&b\\c&d\end{smallmatrix}\right)\), \(Z=(x,y)\), and \(P=Z MZ^{\mathsf T}+\ell(x,y)\) with complex affine \(\ell=\kappa+\beta x+\gamma y\).
+Take \(\det M\ne0,\ b\ne c,\ b+c\ne0\).
+The [already proved real binary result](../claims/Yin_C_F0351_v12.md#statement) covers real coefficients with real original entries even without the last condition.
+The following route works with all original complex Hermitian upper supports and arbitrary complex coefficients satisfying those three displayed tests.
+Use the three-channel pencil with root row \((\ell-w,X,Y)\), first column its same physical entries, and auxiliary two-by-two block \(-M^{-1}\).
+The Schur complement is precisely \(P-w\), and the fixed pivot has determinant \(\det(-M^{-1})\) per site at both finite and free levels.
+With \(R=(P-w)^{-1}\), \(v_i=(MZ^{\mathsf T})_i,\ u_i=(ZM)_i\), its inverse has \(G_{00}=R,\ G_{i0}=v_iR,\ G_{0i}=Ru_i,\ G_{ij}=-M_{ij}+v_iRu_j\).
+On a near-null graph the two auxiliary components are \(M(Xu,Yu)^{\mathsf T}\), up to a constant times the pencil residual, and on the left they use \(M^*\) instead.
+
+The two genuine physical coefficients are \(\beta E_{00}+E_{01}+E_{10}\) and \(\gamma E_{00}+E_{02}+E_{20}\).
+At a root channel \(u\) of each pencil frame and a tested new direction \(e\), smallness of both raw observations with \(e_0\) not polynomially tiny forces both auxiliary components to be scalar multiples of \(u\) to polynomial accuracy.
+Invertibility of \(M\), or of \(M^*\) for the other frame, forces \(Xu,Yu\) simultaneously scalar multiples.
+With \(e_0\) tiny the other \(e\)-components and \(\|u\|\ge cN^{-2}\) directly preclude this.
+To rule out simultaneous approximate scalar eigenvectors, freeze \(X\) and its sufficiently thin real spectral windows.
+The scalar uniform-center count in [the real trim](../claims/Yin_C_F0351_v12.md#real-trim) has the same proof at any complex Hermitian upper law: its conditional scalar finite comparison and input removal cover complex upper pairs, and the final frozen \((Y-\lambda)v\) test uses the [genuine translated rectangle](../claims/Yin_C_F0367_v7.md#support) for each fixed complex \(v\).
+At scale \(t=N^{-\sigma}\) with \(\sigma>0\) small, the \(X\)-windows have rank \(O(Nt)\) on polynomially many centers with exponentially accurate counts; fine nets have entropy \(O(Nt\log N)=o(N)\).
+The second-center mesh extends to \([-N^2,N^2]\) on the polynomial norm guard; Rayleigh quotients are real and a complex approximate scalar can be replaced by its real part for a Hermitian observable.
+Thus no true unit vector has both centered residuals of norm \(\le N^{-3}\) there simultaneously.
+These estimates give the full \(3+3\) principal gains on both true old singular spaces, with native full free polynomial \(P(\rho x,\rho y)-w\).
+
+For the early scalar root punctures take a net of exactly sparse complex vectors \(u\), supported on \(T\) of size at most \(N/\log^2 N\).
+Choose a nonzero quadratic word \(X_{i_2}X_{i_1}\) and two disjoint macroscopic sets \(I,J\) off \(T\).
+Apply two Cartesian differences on the genuine \(T\)-to-\(I\) rectangle of color \(i_1\) and the \(I\)-to-\(J\) rectangle of color \(i_2\), with all other original entries fixed.
+The only length-two path from \(T\) to \(J\) using both rectangles follows them in the specified order; this is true also for a repeated color, since the two physical cross rectangles are disjoint.
+All lower-degree and other top words disappear, leaving the product of the two independent rectangular differences times the fixed nonzero word coefficient.
+For each fixed vector, consecutive independent translated real-support row estimates give positive output norm outside \(Ce^{-cN}\); two Cauchy--Schwarz steps give the same exponential type for the original sparse residual.
+The transpose-adjoint polynomial has its own nonzero top word, so the same test works on the other singular frame.
+The polynomial norm guard allows passing to a polynomial mesh over all sparse coordinates, of total entropy \(O(N/\log N)\), and to the desired polynomial puncture and residual widths.
+
+Use the first auxiliary channel for the one active initial column, whose pure \(x\) observation is exactly the root vector on either side.
+All pure \(y\)-\(y\) pairs are supported on the root and second auxiliary channels.
+On this complement their two-square kernel is
+\[
+ \begin{pmatrix}
+ -M_{22}+(\gamma+v_2)R(\gamma+u_2)&(\gamma+v_2)R\\
+ R(\gamma+u_2)&R
+ \end{pmatrix},
+\]
+up to the physical transpose symmetrization on a chosen real fresh support phase.
+At a commuting point on the level \(P^{\rm com}(x,y)=w\) the rank-one residue is the outer product \((\gamma+v_2,1)^{\mathsf T}(\gamma+u_2,1)\).
+Each affine first entry has a nonzero linear part because the relevant row and column of \(M\) are nonzero.
+At a generic \(w\) the entire degree-two level, which is squarefree and not contained in any one line, makes each of the two first entries nonconstant.
+There exist two level points on which *both* entries have different values: if two different first entries had the same second entry, a third point with different second entry must differ in at least one of the first entries.
+They can be chosen at smooth regular points and off complex-conjugate or other node levels, discarding proper real algebraic exceptional sets of tuples.
+The sum of their two residue matrices is invertible, since its determinant is the product of the two nonzero differences.
+This gives an invertible complementary \(2\)-square even for complex coefficients and a shuffled physical transpose.
+The scalar pure \(x\)-\(x\) test needed to complete the \(3\)-square regular determinant is only \(G_{00}=R\): in the new active first auxiliary entry, \(A_x e_1=e_0\).
+
+Here is the signed-field separation for both kinds of tests.
+If the signs of \(x,y\) differ, the coefficient \(b+c\) of \(xy\) in the commuting leading symbol changes sign, so suitable scalar slopes distinguish the two denominators.
+If the signs agree, the leading homogeneous quadratic is unchanged under signing, while its order reverses in the transpose group.
+Writing \(Q=ax^2+bxy+cyx+dy^2\), the traces of \(Q\) and \(Q^{\rm rev}\), and of their second powers, are equal by cyclic word rotation.
+At degree six the only two exchanged binary cyclic words are the classes of \(x^2 y x y^2\) and \(x^2 y^2 x y\).
+Expanding the cube gives
+\[
+ \operatorname{Tr}(Q^3-(Q^{\rm rev})^3)
+ =3(c-b)(ad-bc)\operatorname{Tr}(X^2 YX Y^2-X^2Y^2XY).
+\]
+For \(X=\operatorname{diag}(1,2,3)\), \(Y\) the forward cyclic permutation of three coordinates, the last trace is the nonzero alternating Vandermonde up to sign.
+In dimension three the two monic characteristic polynomials therefore agree in their quadratic and linear coefficients and differ in their constant terms, so they have no common root.
+The same certified open set can be intersected with invertibility of both leading quadratic matrices, since a generic scalar evaluation of the nonconstant quadratic symbol is nonzero.
+At generic large radial parameter the finite affine and constant additions do not change this separation of leading spectra.
+Repeated blocks, admissibly independent companion slopes for nonstandard colors and the disjoint radial polynomial argument therefore split any putative scalar panel relation into an ordinary and a signed-transpose relation, after generic node exclusions.
+All the true \(2\)-square entries are \(O(1)\) on a radial line with invertible quadratic leading form, and \(R=O(t^{-2})\).
+Consequently each separate summand of that relation is constant in the radial parameter and hence equal to its own zero radial value, a scalar matrix for every generic finite tuple.
+This descends to formal scalar identities and the same exact finite identities on the true arrays, including original real diagonals on imaginary colors, as in [the finite radial descent](../claims/Yin_C_F0362_v18.md#finite-identities).
+Commuting residues of the unbarred identity now give the node-supported nonsingular complementary matrices and scalar \(R\) detector.
+
+For an initial group after the separated bottom gap the \(x\)-early pair and two \(y\)-late pairs give the product of the strict old left and right active volumes and the determinant of the prescribed complementary matrix.
+Each late pair is carried by genuine \(y\) probes only and reproduces the full complementary matrix at bounded convex weight, with both ordered mixed comparisons against all earlier probes zero.
+The other \(x\) components of the early pair enter no complementary determinant at zero bottom.
+At a regular site reserve four \(y\) panels then two \(x\) panels.
+The first four differences test the determinant of just that \(2\)-square output by the [joint quotient polarization](../claims/Yin_C_F0363_v4.md#polarization), before the last two independent \(x\)-differences.
+If these last two pair together, the previous \(y\) slots have no active row or column, so the only entry of the \(x\)-pair that survives is its scalar \(G_{00}\); if they pair crosswise, project off the images of one of the earlier \(y\) probes as in [the labeled four-panel estimate](../claims/Yin_C_F0362_v23.md#four-panels).
+At the level of fully polarized difference the simultaneous cost remains \(O(n^{-D/2})\) over \(D\) nodes: use the first four \(y\) draws' weak-node subset and then the two-panel \(x\) cost on the other nodes.
+Six Cartesian Cauchy--Schwarz steps give \(O(n^{-D/128})\) under the original data.
+The genuine three-channel old gap, six distinct physical sites per group, forty original starts and \(256\)-node area union give the usual summable ordinary lower comparison.
 The original matching and planar terminal proof then gives the one-sided unshifted product as well; this remains a candidate pending independent verification of the full one-sided construction.
 
 ## A conditional multi-panel estimate

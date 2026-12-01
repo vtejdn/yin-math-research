@@ -5,6 +5,7 @@ Mathematical content, source inspections, finite computation limits and review r
 
 | Material | Title and scope |
 | --- | --- |
+| [RV18 source notes](RV18/readme.md#local-regularization) | Finite-variance iid norm regularization by one small submatrix, Theorem 1.1 of the author manuscript. |
 | [Aag04 source notes](Aag04/readme.md#scalar-dt-fisher) | Scalar Fisher information for a circular perturbation of a triangular DT variable, Section 7 of the arXiv edition. |
 | [Iwa26/Yin_U001](Iwa26/Yin_U001.md#iwa26-u001) | Theorem 1.1 on the blow-up size of rectangular linear pencils with low-rank coefficients |
 | [Pel24/Yin_U001](Pel24/Yin_U001.md#pel24-u001) | Theorem 5.3 on Schatten classes of Hardy-projection commutators and the trace-class Besov criterion |

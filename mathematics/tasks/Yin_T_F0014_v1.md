@@ -225,6 +225,10 @@ The [coordinate-velocity criterion](../claims/Yin_C_F0378_v4.md#decision-homogen
 The [projected eigenvalue estimate](../claims/Yin_C_F0378_v5.md#decision-projected-euler-reviewed) also applies to a nonnormal homogeneous group and gives the product comparison at a nonreal point when the indicated smoothness and strip-count conditions hold.
 For \(XY-YX\) at a nonzero imaginary point it gives full-sequence ordinary convergence when one color has the indicated real-line or planar densities and its diagonal is either smooth as specified or zero.
 
+The [middle-color projection](../claims/Yin_C_F0387_v2.md#decision-rectangular-planar-reviewed) controls independent polynomial columns on an original cross rectangle using only second moments and allows arbitrary upper-law supports.
+For an independent affine left factor multiplying a sum of a real affine polynomial, the anticommutator, and several terms of the form \(Z_jYZ_j\), the [real](../claims/Yin_C_F0387_v1.md#application) and [planar](../claims/Yin_C_F0387_v2.md#planar-product) applications give convergence in probability at every fixed point and almost surely along all dyadics when the strict upper laws have finite fourth moments.
+The true diagonals only require second moments.
+
 ## Public literature boundary
 
 The [2026-11-05 primary-source comparison](../ledger/Yin_L_F0062_v1.md#wigner-status) found no theorem or counterexample covering this exact contract and identified explicit related conjectures still discussed in 2026.
