@@ -9,7 +9,7 @@ The GUE versions and their exact completion evidence remain preserved.
 
 The [full finite-variance proof](../claims/Yin_C_F0186_v47.md#decision-all-supports-brown-reviewed) gives almost-sure weak convergence through every dimension under each allowed coupling.
 Its [independent completion review](../audits/reviews/Yin_R_F0190_v46.md#all-supports-completion) checks the original hypotheses, all upper supports and the common event for bounded continuous tests.
-A separately assigned independent reviewer is inspecting the complete logical chain following the completion decision.
+The [independent inspection after completion](../audits/reviews/Yin_R_F0190_v47.md#postcompletion-whole-chain) checked the original physical arrays, the contributions from all small singular values and the passage to the common weak-convergence event.
 
 ## Contract
 

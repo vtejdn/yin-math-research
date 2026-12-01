@@ -559,3 +559,55 @@ The true largest-gap error terms and root-frame transversality for the bare laws
 For the two early linear slots at every new site, a real probe along the actual original \(x\)-support phase has two possibly different nonzero linear observations, one in each old singular frame.
 A single auxiliary Gaussian can meet both by its one-dimensional small-ball estimates and normalization as in the [original triangular product](../claims/Yin_C_F0362_v24.md#physical).
 In particular these screens neither assume all directions are complex planes nor require an exact companion identity in the presence of original nonzero diagonals.
+
+<a id="specialization-schedules"></a>
+## Stronger fixed-point schedules inherited from scalar substitutions
+
+The [adopted matrix and scalar theorem](../claims/Yin_C_F0385_v15.md#statement) resolves the original ordinary limsup. The following separate observation in this draft concerns stronger schedules at a prescribed point. It has not received a separate independent assessment.
+
+Split the active upper laws into the two standard axes (real, purely imaginary) and the nonaxial laws (oblique line or genuine plane).
+Substitute fixed complex constants for all nonaxial colors in a square affine pencil, retaining exactly the original matrices on the standard axes.
+Suppose the specialized pencil has finite free log and its ordinary comparison converges in probability on prescribed sizes.
+Then the unspecialized pencil converges in probability on those sizes.
+If the specialized ordinary comparison converges almost surely on any sequence of dyadic dimensions, the same is true of the unspecialized pencil on that sequence.
+These statements also apply to any fixed polynomial and center via its exact word-chain pivot.
+Such a substitution is a separate mathematical comparison; it does not approximate random entries by constants.
+
+For the proof use the original tight-block decomposition. Specialization cannot turn a shrunk original tuple into a full one, so the original is nonshrunk under the stated hypothesis.
+Each diagonal block retaining any active nonaxial coefficient has the [all-size marginal and whole-dyadic ordinary comparison](../claims/Yin_C_F0385_v12.md#statement), even with other colors on the axes.
+Every other diagonal block is literally unchanged by specializing those colors, in each finite realization and at the free tuple.
+The specialization of the entire original block triangular pencil remains full, so every specialized diagonal block is full over the free field.
+For completeness its free log is the sum of those block logs with their channel trace weights without having to know their individual physical lower estimates.
+Multiply each strictly upper \((i,j)\) coefficient block by \(t^{j-i}\), \(0\le t\le1\).
+The resulting compact family of specialized affine tuples is full at every \(t\), and the [uniform free lower-tail estimate](../claims/Yin_C_F0352_v1.md#statement) gives uniform logarithmic integrability near zero.
+For \(t>0\) the upper triangular scalings are similarities; take \(t\downarrow0\) using fixed-clip norm continuity and the uniform small tail.
+When no variables remain this is the finite constant block identity.
+
+With all block logs divided by the same \(N\), let \(u_b,\ell_{b,N}\) be the specialized finite free target and finite ordinary log of block \(b\), respectively.
+Each specialized block has the true full-size pathwise upper bound for every allowed coupling.
+Their finite totals add exactly, and
+\[
+  (u_b-\ell_{b,N})_+
+    \le \big(\textstyle\sum_i u_i-\sum_i\ell_{i,N}\big)_+
+                       +\sum_{i\ne b}(\ell_{i,N}-u_i)_+ .
+\]
+An exactly singular total has infinite positive downward deviation, consistent with the inequality.
+The total specialized convergence thus gives the ordinary convergence of every unchanged block on its specified sizes in probability or almost surely, respectively.
+The remaining nonaxial-containing blocks already have the required modes on those same dimensions.
+Taking their finite sum proves the assertion, including the matching free sum for the original pencil.
+The only coupling used at the specialization is the inherited coupling of its original standard-axis variables.
+
+There is a direct stronger conclusion if at most one standard-axis color occurs and it is real.
+Any nonscalar strict block without a nonaxial coefficient would have only \(D_0,A_0\).
+The full one-variable pencil \(D_0+tA_0\) has an invertible complex scalar value \(M\), since the free algebra on one letter is the ordinary polynomial algebra.
+Left normalization makes its combined coefficient span that of \(I,M^{-1}A_0\).
+An eigenline gives a tight line, contradicting strict expansion in dimension greater than one.
+The only surviving purely standard blocks are thus nonzero constants or scalar affine functions of the real Wigner variable. The latter have the [original all-size marginal and whole-dyadic ordinary limit](../claims/Yin_C_F0353_v2.md#statement).
+Combining blocks gives these stronger fixed-point schedules for every full pencil and every nonconstant scalar polynomial in this input class, even at a point where specializing all nonaxial variables to constants would leave an identically zero scalar polynomial.
+The fully general determinant theorem only needs the original common-even probability limit and a further extracted dyadic witness.
+
+For the separate full-sequence planar question, specializing to an axial polynomial with a known Brown comparison also bounds the unchanged axial block deficits in planar measure by the displayed inequality, using the original block upper bounds and Fubini.
+In the [generic-node joint calculation](../claims/Yin_C_F0186_v46.md#joint), the other selected simple blocks each have a surviving nonaxial coefficient.
+A vanished joint original-field sum belongs to the standard-axis common field; duplicating all nonaxial letters therefore kills its coefficients on words containing any of these letters.
+Their span is a two-sided ideal projecting nontrivially onto every selected simple summand and its adjoint, even when their active nonaxial letters differ.
+It equals the full direct sum on the separated tuple. This gives another reduction for those marked blocks; the [completed Brown Task](../tasks/Yin_T_F0012_v3.md#decision-original-brown-limit-completed) supplies the broader original conclusion.

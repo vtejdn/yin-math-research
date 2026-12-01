@@ -7,7 +7,7 @@ author: Yin
 The [general affine theorem](../claims/Yin_C_F0385_v15.md#decision-all-affine-scalar-reviewed) proves the ordinary limsup for every fixed matrix tuple and every permitted coupling.
 All diagonal factors of a full pencil converge in probability on common even dimensions; a shrunk subspace forces a zero determinant in every dimension.
 The [independent completion review](../audits/reviews/Yin_R_F0389_v15.md#all-affine-scalar-contracts) checks both cases against this contract.
-A separately assigned independent reviewer is inspecting the full matrix proof and its scalar application following the completion decision.
+The [independent inspection after completion](../audits/reviews/Yin_R_F0389_v16.md#completed-determinant-chain) checked the full chain, including the case of odd-dimensional alternating blocks, and confirmed the claimed limsup.
 
 ## Contract
 

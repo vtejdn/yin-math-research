@@ -6,7 +6,7 @@ author: Yin
 
 The [prescribed-point theorem](../claims/Yin_C_F0385_v15.md#scalar) proves the ordinary limsup for every fixed scalar polynomial and every prescribed complex point under each allowed coupling.
 The [independent completion review](../audits/reviews/Yin_R_F0389_v15.md#all-affine-scalar-contracts) includes constants, the point \(P(0)\) and the original normalization.
-A separately assigned independent reviewer is inspecting the complete pencil-to-polynomial chain following the completion decision.
+The [independent inspection after completion](../audits/reviews/Yin_R_F0389_v16.md#completed-determinant-chain) verified the full chain and identified the precise source for the free-field evaluation in the scalar proof.
 
 ## Contract
 
