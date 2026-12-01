@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Lead with the discrete cubic Schur border, run the fixed-\(i\) atomic product in parallel, and test the positive critical real shift of the two-channel sign pencil. |
+| priority | Pursue discrete cubic Schur restoration and the fixed-\(i\) atomic product, and extend the isolated Dyson root argument to other sign pencils. |
 
 ## Current allocation and discriminating tests
 
@@ -29,7 +29,7 @@ Its planar estimate leaves the prescribed-point question for general powers open
 
 For F0012, concentrate on the [commutator cubic](Yin_S_F0035.md#discrete-continuation-through-matrix-evaluations), where the four-channel residue calculation is available and the projected columns can be tested on the original signs.
 For F0014, pursue the [fixed-\(i\) heavy-tailed product](Yin_S_F0034.md#atomic-input-at-the-positivity-threshold) in parallel because the strip estimate already controls the logarithmic loss above a prescribed polynomial distance on favorable dimensions.
-For F0013, limit the first investigation to the [positive critical shift](#a-critical-real-shift-for-f0013) of a sign pencil with a known free target and a positive diagonal perturbation.
+For F0013, use the [critical sign-pencil calculation](#a-critical-real-shift-for-f0013) to test which other finite coefficient spaces have an isolated bounded Dyson root.
 
 For any real quadratic in independent real finite-variance Wigner inputs, the [general quadratic theorem](../claims/Yin_C_F0186_v42.md#statement) gives the two initial trims and summable deviations of the area where the first left or right overlap is inadequate.
 It allows the two new columns at a step to be dependent.
@@ -415,11 +415,11 @@ In the [two-channel Hermitian pencil](../claims/Yin_C_F0356_v3.md#example), fix 
 The scalar determinant at \(z_+\) and the companion determinant have the same absolute value.
 The normalized free logarithm for the pencil is \(\tfrac12\tau\log|uv-z_+|\), where \(u,v\) are the corresponding free forms.
 The positive difference of diagonal sign words survives at \(z_+\), while the [Dyson stability determinant](../claims/Yin_C_F0356_v3.md#stability) tends to zero at energy zero.
-First use the explicit Dyson equation to identify the loss at small imaginary part, then check whether finite-size spectral projection and eigenvalue count bounds can still support the [sign-flip crossing estimate](../claims/Yin_C_F0356_v2.md#crossings).
-In that estimate the expected number of eligible indices, multiplied by the number of flips per block and divided by \(\sqrt N\), must tend to zero uniformly over the central binomial range.
-If those bounds close, combine the resulting original-law lower bound with the [polynomially clipped logarithm](../claims/Yin_C_F0186_v40.md#determinant).
-If a bound fails at the endpoint, identify the scale and test the weaker normalized log loss on favorable dimensions using the [marginal criterion](../claims/Yin_C_F0190_v1.md#coupling-criterion).
-Extend to the negative endpoint or further coefficient spaces once there is an estimate on the original sign law that can transfer.
+The [isolated-root proof](../claims/Yin_C_F0356_v4.md#weak-law) now gives bounded diagonal resolvent blocks down to imaginary part \(N^{-31/32}\) at both critical shifts, even though the inverse stability operator grows as \(\eta^{-2/3}\).
+The [sign-flip crossing estimate](../claims/Yin_C_F0356_v2.md#crossings) then supplies the original-law singular-value floor, and [independent review](../audits/reviews/Yin_R_F0364_v4.md#critical-shifts-whole-proof) covers both endpoints and their determinant limits.
+The next coefficient test keeps the positive diagonal sign difference and allows several Hermitian coefficients whose squares sum to a scalar multiple of the identity.
+At a real spectral edge, test isolation in the whole space of channel matrices after decomposing the common reducing spaces of the coefficients.
+The [published cusp theorem's covariance assumption](../drafts/Yin_D_F0048.md#ehr25-fullness) excludes the correlated two-channel example.
 The [invertible sign evaluations](../claims/Yin_C_F0354_v1.md#statement) already address support, leaving the probability of a large logarithmic loss as the relevant quantity.
 
 ## Next discriminating work and limits

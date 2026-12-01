@@ -188,6 +188,7 @@ For either realization, [fixed clipping and the product coupling](../audits/revi
 A general three-dimensional coefficient space still needs a quantitative bottom estimate under the iid sign model.
 The [binary quadratic companion family](../claims/Yin_C_F0351_v12.md#statement) gives the ordinary equality at every prescribed shift for all nonsymmetric invertible real binary tensors with nonconstant commuting image and arbitrary real affine terms.
 The [two-channel correlated-product calculation](../claims/Yin_C_F0356_v3.md#stability) also gives a polynomial floor for its specified positive-chord sign pencils at nonzero stable real shifts.
+For the original sign forms \(U=A+2B,\ V=3A+B\), the [two critical shifts](../claims/Yin_C_F0356_v4.md#decision-critical-shifts-reviewed) complete the ordinary pencil limsup at every prescribed real shift.
 Its fixed [nonreal obstruction](../claims/Yin_C_F0356_v3.md#nonreal) limits the use of constant channel changes to continue this argument to complex shifts.
 
 For word-chain linearizations of the two [free positive symmetrizer classes](../claims/Yin_C_F0358_v4.md#statement), one deterministic subsequence controls each fixed nonreal parameter outside a deterministic polar set.
