@@ -28,3 +28,10 @@ Reproduction of the final bound requires only the given witness and the exact ch
 The numerical inequalities certify the residual, positive word-energy bound, and polynomial coefficient enclosures used in the [proof for a single restored edge](../../../claims/Yin_C_F0380_v1.md#decision-pulse-certificate-reviewed).
 The pulse is the limiting free single-edge object.
 An actual sequentially restored Wigner edge has its own conditional polynomial and its distance from the raw integer lattice remains a separate question.
+
+The [three-sign result](../../../claims/Yin_C_F0380_v4.md#decision-transverse-reviewed) uses the same witness to certify the imaginary displacement of the simple root when the second color is perturbed.
+Run its additional rational minor calculation from the repository root.
+
+```powershell
+python -B mathematics/computations/programs/Yin_J_F0011/verify_transverse.py
+```

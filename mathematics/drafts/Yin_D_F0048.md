@@ -174,8 +174,38 @@ This kills \(\Im c_{13}\).
 Translating the remaining \(ab\) block kills \(c_{23}\), then \(c_{12}=0\).
 Every nonzero functional on \(H_{22}=0\) thus has a nonzero actual two-line corner on some pair of disjoint dyadic intervals.
 A finite cover of the unit functional sphere suffices because the late convex evaluation may use a finite union of panel pairs.
-The fixed independent two-line variables have genuine rank-two real covariance across colors, so the earlier cube and physical-site matching tests keep their respective ranks.
-Both upper colors axial with an imaginary strict-upper color carrying additional real diagonal noise remain outside this argument.
+The [fixed two-line argument](../claims/Yin_C_F0376_v16.md#statement) includes the ordered Wigner moment limit and the full genuine-atom return for this case.
+
+<a id="mixed-axial-diagonal"></a>
+## Real diagonals on an imaginary line in the mixed real/imaginary commutator
+
+Take \(Y\) purely imaginary strictly above the diagonal, with its independent centered real diagonal still present, and take \(X\) real.
+In the canonical Hermitian gauge both supported raw variables \(a,b\) at old-to-new edges are real.
+Let \(T^0\) be the real symmetric baseline obtained by setting just the \(Y\) diagonal to zero.
+For a fixed small \(e>0\) let \(J_e,J_e^0\) be the two bounded spectral inverses on \(|T|,|T^0|>e\), extended by zero.
+Writing \(P,P^0\) for their omitted projections gives the exact difference
+\[
+  J_e-J_e^0=J_e(T^0-T)J_e^0+J_e P^0-P J_e^0 .
+\]
+The two spectral ranks are \(O(eN)\) and the actual top inverse only differs from \(J_e\) on those low directions and at most \(2H\) selected eigenvectors.
+Choose \(0<a<1/2\); all original diagonal entries of normalized magnitude above \(N^{-a}\) occupy \(O(N^{(1+2a)/2})=o(N)\) sites simultaneously over the prefixes outside \(O(N^{-(1-2a)/2})\) by the full finite variance.
+After removing these rank ranges jointly with the spectral errors, the true quadratic corner differs from the real one by \(O_e(N^{-a})\) in norm, not merely a fixed approximation error.
+On the real baseline the one-sided first-color tests span all five real symmetric directions with entry 22 zero, by the real free graph and the shift identities.
+The actual late paired combinations can therefore prescribe their exact real part and have an imaginary part of size \(O_e(N^{-a})\).
+Real constraints on earlier crossed observations retain both their real and imaginary parts throughout sparsification.
+
+At the initial \(r\)-frame choose all pure \(b\) witnesses to maximize the determinant modulus of their active columns over the product of supported unit balls after the early reserves.
+Writing \(B\) for their square active matrix, greedy selection gives \(|\det B|\ge c^r\).
+Replacing one column in this maximum shows each row \(w^*\) of \(B^{-1}\) satisfies \(\sup_{\|g\|\le1,g\text{ real}}|w^*V_3^*g|\le1\); the pure mass bound in whichever of the two real components is larger gives \(\|w\|\le C\).
+Thus \(\|B^{-1}\|\le C\sqrt r\), and all other observation columns on these normalized witnesses have norm at most a fixed constant.
+For the two late matrices at each added site the mixed adjugate \(J_j=\frac12[st]\operatorname{adj}(sH_{j1}+tH_{j2})\) equals \(e_2 e_2^*+O_e(N^{-a})\) after its fixed bilinear normalization.
+At empty old bottom the two matched late quadratics on each site use two of its three rows and columns, leaving one active row and one active column, so the full polarized answer is the sum of products of two old linear determinants weighted by one entry of \(J_j\) per site.
+The ideal term is \(|\det B|^2\).
+For a term with \(k\) exceptional cofactor matrices, replacing the corresponding \(k\) old columns on either side costs at most \((C\sqrt r)^k\) relative to \(|\det B|\) by multiplying by \(B^{-1}\) and applying Hadamard on the replaced coordinate minor.
+After summing over sites and their nine possible index pairs the relative perturbation is at most \((1+C_e r N^{-a})^r-1=o(1)\) for \(r=O(\log^2 N)\), also at every fixed precision.
+The regular three-pair determinant only needs continuity at a fixed invertible real target.
+These estimates preserve the prior signed gap and actual two-copy coefficient comparison for this mixed axial law with arbitrary real diagonals.
+The double imaginary axis with diagonal noise still has the alternating rather than real symmetric baseline.
 
 <a id="ehr25-fullness"></a>
 ## The covariance hypothesis in the correlated cusp local law

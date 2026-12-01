@@ -110,3 +110,5 @@ The [free cubic certificate](../claims/Yin_C_F0380_v1.md#decision-pulse-certific
 The [true-history estimate](../claims/Yin_C_F0373_v15.md#decision-macroscopic-nonband-reviewed) controls the next true draw after all nonband restorations and a polynomially growing band prefix.
 The [exact scalar reduction](../claims/Yin_C_F0373_v16.md#decision-polylog-shells-reviewed) bounds the remaining dimension by \(C\log^{20}(N+3)\).
 Use the independent original signs and true rare integers to test the lower tail of this smaller determinant, accounting for how the remaining channels interact.
+The [growing sign matching](../claims/Yin_C_F0373_v17.md#decision-matching-signs-reviewed) rules out a catastrophic step with a separated lowest singular value and a fixed transverse response throughout the indicated original restoration order.
+Track several small singular directions together when their separation is smaller than the sign perturbation, and test which entry perturbations remain visible on that subspace.

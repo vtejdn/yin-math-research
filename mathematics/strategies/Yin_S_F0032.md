@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the reflected Schur kernels on oblique upper laws, control the ordinary determinant of the last resonant channels at the imaginary unit, and extend the central pencil comparison beyond the commutator pivot. |
+| priority | Keep the true diagonal in the remaining axial Brown and commutator cases, test free resolvent gaps for general pencils, and control multiple interacting low modes at the imaginary unit. |
 
 ## Current allocation and discriminating tests
 
@@ -30,11 +30,18 @@ Its planar estimate leaves the prescribed-point question for general powers open
 For F0012 the [general factor theorem](../claims/Yin_C_F0362_v10.md#decision-polynomial-factors-reviewed) and the [open set of ordered arrays](../claims/Yin_C_F0362_v11.md#decision-generic-ordered-reviewed) give the full ordinary Brown comparison with two real finite-variance colors.
 The [complex terminal comparison](../claims/Yin_C_F0362_v12.md#decision-two-dimensional-ordered-reviewed) now covers the same families for two full-dimensional complex upper laws.
 The [mixed covariance proof](../claims/Yin_C_F0362_v14.md#decision-anisotropic-mixed-reviewed) also covers a general plane beside a real axis or a zero-diagonal imaginary axis.
-For oblique upper support, test whether an actual reflected Schur coefficient can vanish between two disjoint panels.
+The [triangular block comparison](../claims/Yin_C_F0362_v15.md#decision-one-oblique-reviewed) supplies the old Schur coefficients for an oblique line beside a standard axis or a genuinely planar color.
+For the remaining ordered families test opposite residues at actual finite matrix substitutions when the ordinary scalar substitutions share their poles.
+The [three-dimensional substitution](../claims/Yin_C_F0362_v17.md#decision-three-dimensional-poles-reviewed) now separates these poles for all the stated factor pairs on two imaginary axes with zero diagonals.
+Determine which exact rational identities persist in the physical Schur coefficients when the sampled real diagonals are restored.
 For F0014, pursue the [fixed-\(i\) heavy-tailed product](Yin_S_F0034.md#atomic-input-at-the-positivity-threshold) at the pure \(k^{-4}\) masses, where the [integer-tail proof](../claims/Yin_C_F0373_v5.md#decision-thinner-power-tail-reviewed) loses the logarithmic gain that makes the total restoration error tend to zero.
 The [critical product off both axes](../claims/Yin_C_F0380_v2.md#decision-off-axis-reviewed) now has its full ordinary lower comparison under the original laws.
 At the imaginary unit the [certified pulse](../claims/Yin_C_F0380_v1.md#decision-pulse-certificate-reviewed) has exactly two simple real resonances.
 For F0013, the [two-plane commutator comparison](../claims/Yin_C_F0376_v14.md#decision-two-complex-planes-reviewed) uses a particular finite pivot at zero.
+Its [two-line extension](../claims/Yin_C_F0376_v16.md#decision-ordered-lines-reviewed) treats oblique phases and arbitrary admissible diagonals.
+For an axial phase with a nonzero diagonal, measure the real diagonal contribution to the last Schur block, retaining its size relative to the small singular values.
+For either determinant task, first test the [free spectral gap and finite-rank pulses](../claims/Yin_C_F0380_v8.md#decision-free-resolvent-reviewed) when the upper laws meet the critical-tail assumptions.
+At free spectral points or genuine pulse resonances, the ordinary lower bound must come from the corresponding original small singular spaces.
 Test whether other Hermitian coefficient spaces without a positive diagonal support difference admit a terminal comparison on their actual small singular spaces.
 
 For any real quadratic in independent real finite-variance Wigner inputs, the [general quadratic theorem](../claims/Yin_C_F0186_v42.md#statement) gives the two initial trims and summable deviations of the area where the first left or right overlap is inadequate.

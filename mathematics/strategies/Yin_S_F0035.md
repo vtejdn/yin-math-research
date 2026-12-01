@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Extend the ordered polynomial comparison to complex Hermitian input laws and determine which coefficient arrays admit the two terminal residue tests. |
+| priority | Resolve the axial support and coefficient-symmetry cases of the ordered polynomial comparison, and identify the physical terminal tests for other coefficient arrays. |
 
 ## The full polynomial as one spectral problem
 

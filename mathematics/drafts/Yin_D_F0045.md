@@ -1020,6 +1020,210 @@ Both oblique fresh columns have their actual one-dimensional phases and use thei
 Their diagonal noises do not affect the exact split into original and conjugate variables.
 Thus for the two factorized and ordered-coefficient polynomial families the two-oblique terminal condition reduces to the independently checkable split-kernel argument above, even though joint scalar freeness of two triangles fails.
 
+<a id="odd-factors-imaginary-axes"></a>
+## Odd real factors on two purely imaginary zero-diagonal inputs
+
+Take \(P=1+F(x)G(y)+yx\) with \(F,G\) odd real polynomials of exact odd degrees \(p,q\ge3\).
+Assume both original centered upper laws are purely imaginary, both real diagonals zero and only second moments finite as in the other original-law comparisons.
+The exact finite partners are \(-X,-Y\).
+The scalar level polynomial \(\Phi=F(x)G(y)+xy+1-w\) is invariant under \((x,y)\mapsto(-x,-y)\), so the unbarred and transposed terms have the same commuting pole.
+The original real symmetric kernel on its actual supported column \(g=i r\) averages those two terms.
+At each simple commuting pole the numerator that survives is therefore the part invariant under simultaneous reversal.
+There is no sign change from differentiating a single term: both scalar denominator polynomials are identically \(\Phi(x,y)\) before the derivative used in the residue.
+The conjugate levels remain separate at nonreal nodes, including when several generic nodes are used.
+
+Use the [actual inner graph and column basis](../claims/Yin_C_F0362_v10.md#inner).
+Its pure column has numerators \(y^j\), \(0\le j<q\); its other columns have numerators \(F(x)y^{j+k}\), \(0\le k<q-1\).
+After averaging the first type survives for even \(j\), the second for odd \(j+k\).
+The triangular basis change from \(T_j(y)\) to the monomials is allowed for transpose as well since it has real constant coefficients.
+For each fixed generic \(y\) the all-\(p\)-roots argument gives the vanishing of the separate even pure column polynomial and odd antidiagonal polynomial in any relation, by the degree-one identity \(G(y)A(y)+(w-1-xy)B_1(y)=0\) at \(p\) distinct roots.
+Thus each even pure-column unit and each odd antidiagonal is available at one node alone in the real image after taking the conjugate-level pair, with the original fixed normalization.
+
+For two active directions use rows \(0,1\), columns \(1,F(x)\) and spare antidiagonal \(j+k=q\).
+This only fills the rows \(2,\ldots,q-1\) and columns \(k=1,\ldots,q-2\), with an invertible complementary matrix.
+For one active direction use the pure column and the *last* row \(j=q-1\).
+Use \(j+k=q-2\), also odd, to fill exactly the rows \(0,\ldots,q-2\) and all the remaining columns.
+Adding the available even pure-column unit at \(j=q-1\) gives a node-supported invertible regular inner target.
+The old punctured pure-polynomial estimate is uniform over all normalized row polynomials of degree at most \(q-1\), including the newly chosen last monomial.
+It gives the required single active linear observation with the same polynomial width, against the pure incoming column.
+The two-direction observations remain those of the original power-factor calculation.
+
+For the [outer residue graph](../claims/Yin_C_F0362_v10.md#outer) its row functions, after division by fixed signs, are \(1,x^aG(y)\ (0\le a<p)\) and its column functions are \(y,x^b\ (0\le b<p)\).
+With \(p=2k+1\), reversal projects each rank-one evaluation onto two blocks of size \(k+1\).
+The even block has rows \(1,x^{2a+1}G(y)\ (0\le a<k)\) and columns \(x^{2b}\ (0\le b\le k)\).
+The odd block has rows \(x^{2a}G(y)\ (0\le a\le k)\) and columns \(y,x^{2b+1}\ (0\le b<k)\).
+All four lists are separately independent on any irreducible curve component of \(\Phi=0\) at a generic \(w\).
+Indeed a vertical component is impossible except at \(x=0,w=1\): a fixed \(x\) giving an identically zero polynomial in \(y\) must first annihilate its leading coefficient \(F(x)\), then its linear coefficient \(x\).
+The same holds for horizontal components by exchange of the indeterminates.
+Thus \(x\) is nonconstant and \(G(y)\) is not identically zero on the component.
+The even columns and odd rows are independent by these facts.
+Dependence of the odd columns would give \(y=H(x)\) for an odd polynomial of degree at most \(p-2\).
+If \(H\ne0\), the degree \(p+q\deg H\) of \(F(x)G(H(x))\) strictly exceeds \(1+\deg H\); \(H=0\) is excluded by nonconstancy.
+Dependence of the even rows would force \(G(y) H(x)=1\) with \(H\) an odd polynomial of degree at most \(p-2\), after dividing by a nonzero constant.
+The coefficient of the constant term in this relation cannot vanish, by nonvanishing of \(G(y)\) and nonconstancy of \(x\).
+The level gives \(y=((w-1)H(x)-F(x))/(xH(x))\), a rational function growing at infinity because \(\deg F-\deg H-1\ge1\).
+But \(G(y)=1/H(x)\) tends to zero there, whereas the nonconstant polynomial \(G\) at that rational \(y\) grows.
+This proves the remaining independence.
+
+Choose \(k+1\) generic points on one irreducible component at which all four evaluation matrices are invertible simultaneously.
+For any independent list its evaluation determinant is nonzero at some such tuple by induction on its length.
+The product of the four determinants is nonzero on the irreducible power of the curve, so one may also exclude the finitely many singular or nongeneric residue points.
+Squarefreeness at the generic level follows from the same degree-\(p\) discriminant at a fixed generic \(y_*\) as for the original all-roots calculation.
+Absorb the nonzero derivatives in the commuting residue weights and sum the \(k+1\) two-block evaluations.
+Within each parity block the result is the corresponding row evaluation matrix times its column evaluation matrix transpose, with nonzero determinant.
+The resulting outer target is invertible and supported at the single nonconjugate node.
+
+The real Hermitian representation of the old signed probability model uses the ordinary free semicircular axes with the two exact finite signs, exactly as in the [signed-axis comparison](../claims/Yin_C_F0362_v13.md#joint).
+Formal identities modulo scalars therefore lift to the finite kernels.
+The preceding inner and outer targets restore the residue input lost when \(P^{\rm com}\) is invariant, so the existing consecutive-site initial and regular estimates apply with the new one-direction row.
+The flipped half-plane has the same proof at its conjugate nodes.
+This gives a candidate original ordinary limit for all such odd factors in the invariant class, with the usual locally integrated bottom series.
+For two even factors with both degrees even, the same invariant residue has unequal row and column dimensions in its two regular parity blocks.
+For example the inner regular image has \(q/2\) even rows and \(q/2+1\) even columns.
+This obstruction is to that commuting specialisation, and leaves the full even-degree question open.
+
+<a id="three-by-three-pole-separation"></a>
+## Separating coincident commuting poles by three-dimensional evaluations
+
+Take again \(P=1+F(X)G(Y)+YX\) with both purely imaginary upper laws and zero real diagonals.
+When simultaneous negation fails to preserve its commuting polynomial the [existing sign-breaking theorem](../claims/Yin_C_F0362_v13.md#poles) applies.
+When it does preserve that polynomial, \(F(-x)G(-y)=F(x)G(y)\) forces \(F(-x)=\epsilon F(x),\,G(-y)=\epsilon G(y)\) for one common \(\epsilon=\pm1\), by separation of the two variables.
+Thus the formal polynomial itself is invariant under simultaneous negation.
+Although it agrees with its reverse on scalar inputs, its true formal transpose partner at general matrix substitutions has polynomial \(P^{\rm rev}=1+G(Y)F(X)+XY\).
+The following separation recovers every original commuting residue, including those annihilated by direct evaluation at a scalar point.
+
+On all complex \(3\)-by-\(3\) matrices \(X,Y\), write \(F=F(X)\), \(G=G(Y)\), \(C=FG+YX\) and \(C'=GF+XY\).
+Cyclicity, \(XF=FX\) and \(YG=GY\) give \(\operatorname{Tr}C=\operatorname{Tr}C'\) and \(\operatorname{Tr}C^2=\operatorname{Tr}(C')^2\).
+For the mixed traces in the latter identity, \(\operatorname{Tr}(FGYX)=\operatorname{Tr}((XF)(YG))=\operatorname{Tr}(GFXY)\).
+Newton's cubic identity then gives
+\[
+ D(X,Y)=\det(P-wI)-\det(P^{\rm rev}-wI)
+   =\tfrac13\operatorname{Tr}(C^3-(C')^3),
+\]
+independently of \(w\).
+The two cyclic mixed terms in the last expression after division by three are
+\[
+ \operatorname{Tr}\big[(XF)G F(YG)-(XF)(YG)F G\big],
+ \qquad
+ \operatorname{Tr}\big[(XF)(YG)X Y-(XF)Y X(YG)\big].
+\]
+For diagonal \(X=\operatorname{diag}(x_i)\) and \(Y=U\operatorname{diag}(y_i)U^{-1}\), take
+\[
+                 U=\begin{pmatrix}1&1&0\\0&1&1\\1&0&1\end{pmatrix}.
+\]
+For diagonal lists \(d,e,g,h\) let \(D_1,D_2\) be the corresponding first two diagonal matrices and \(G_1,G_2\) the last two after conjugation by \(U\).
+The functional \(\operatorname{Tr}(D_1G_1D_2G_2-D_1G_2D_2G_1)\) alternates separately in the \(d,e\) and \(g,h\) pairs by cyclicity and vanishes if any of the four is constant.
+Each space of diagonal lists modulo constants is two-dimensional.
+The functional therefore equals a constant times \(\det[1,d,e]\det[1,g,h]\), with the lists as columns in the three site labels.
+Put \(d=g=(1,0,0)\), \(e=h=(0,1,0)\).
+Then \((G_1)_{12}=-1/2,\ (G_1)_{21}=0,\ (G_2)_{21}=1/2\), giving the constant \(-1/4\).
+Hence \(D\) at this specialization equals \(-1/4\) times
+\[
+ \det[1,xF,F]\det[1,G,yG]
+       +\det[1,xF,x]\det[1,yG,y] .
+\]
+The first product has a nonzero homogeneous part of degree \(2p+1\) in the \(x_i\), since \(p\ge2\) and the monomial powers \(0,p+1,p\) are distinct.
+The \(y\) determinant is nonzero by the distinct degrees \(0,q,q+1\).
+The second product has \(x\)-degree at most \(p+2<2p+1\).
+Consequently \(D\) is a nonzero polynomial in the \(18\) free matrix entries.
+
+For generic fixed \(w\), \(D\) and \(J_w(X,Y)=\det(P(X,Y)-wI)\) have no common nonconstant factor.
+Indeed every irreducible factor of the fixed \(D\) can divide \(J_w\) for at most three distinct \(w\), since the coefficient of \(w^3\) in \(J_w\) is the nonzero constant \(-1\).
+Otherwise four values would force every coefficient to vanish modulo that factor by scalar interpolation.
+On the hypersurface \(J_w=0\), the second determinant is \(-D\).
+Its nonvanishing locus is dense on *each* component in the ordinary complex topology, by the algebraic zero-set property on an irreducible complex hypersurface.
+At each simple commuting residue point \((x_1,y_1)\) used in the original estimates, start with both matrices diagonal, adding two arbitrary scalar pairs whose values at the finite lists of tested and conjugate levels avoid every pole.
+Here \(w\) is a simple eigenvalue of \(P\) and its first scalar branch has nonzero level gradient.
+The resulting hypersurface is smooth there, and one may approach within it by points with \(D\ne0\), still avoiding every other distinct node or conjugate level by continuity.
+For a formal relation of symmetric kernels multiply it at these finite matrix substitutions by \(J_w\).
+It is a rational matrix identity, initially where the finite denominators are invertible, hence continues after cancellation wherever its resulting denominators are nonzero.
+The single inverse \( (P-wI)^{-1}\) in each term at this node is replaced by its adjugate.
+All polynomial terms, other-node terms and the ordinary transpose partner vanish on \(J_w=0,\ D\ne0\) after multiplication by \(J_w\).
+Taking the \((1,1)\)-entry and the limit to the diagonal gives the original scalar pole numerator times the two nonzero complementary eigenvalue factors.
+This recovers the *unaveraged* original residue at every desired simple branch.
+Only rational formal identities were evaluated at these possibly non-Hermitian \(3\)-by-\(3\) tests; the raw random arrays remain Hermitian throughout the old-law comparison.
+The exact signed substitutions keep the old finite zero identities, and the same target images and terminal proof as in the two-independent-formal-partner case now apply for all degrees of \(F,G\).
+The preceding scalar parity obstruction is thus confined to dimension one.
+
+For an ordered real array \(P_c\) in the specified open family, the same method applies whenever the generic \(3\)-by-\(3\) characteristic polynomials of \(P_c(X,Y)\) and its signed reverse have nonzero resultant in their spectral variable.
+In fact this resultant is a fixed nonzero polynomial in \(X,Y\); outside its zero set the two spectra are disjoint.
+For generic \(w\) repeat the same factor avoidance with this resultant in place of \(D\).
+In the jointly even slice \(c_{ab}=0\) for odd \(a+b\) and \(p,q\) of the same parity, nonvanishing is a nonempty relative Zariski open condition by the pure-power example just proved.
+It meets the two original coefficient tests.
+When \(p\ge q\), keep \(B_q=x^p,\ B_0=B_1=0\) and perturb \(B_b=\epsilon x^b\) for \(2\le b<q\).
+Then \(1,B_2,\ldots,B_q\) are independent and their span omits \(x=B_1+x\).
+The open second test and the resultant remain nonzero for small nonzero \(\epsilon\), since both hold at the monomial point.
+For \(p<q\) apply the prescribed transpose-and-swap reduction.
+
+<a id="one-signed-arbitrary-diagonal"></a>
+## One pure-imaginary color with an arbitrary real diagonal beside a distinguishable color
+
+For the factorized \(1+F(x)G(y)+yx\) family the exact sign convention on the purely imaginary strict-upper law can be removed when its companion is oblique or genuinely planar.
+Write \(v\) for the signed color and \(u\) for the other color, with no restriction on which argument they occupy.
+Only the old tracial comparison discards both normalized original real diagonals in Hilbert--Schmidt norm; every actual finite border keeps them.
+In that limiting model \(\widetilde v=-v\), while \(u,\widetilde u\) are distinguishable in the following sense.
+Use the fast-label path model of the [two-oblique argument](#two-oblique-split-kernels).
+For an oblique color keep its opposite phase functions.
+For a genuinely planar color choose normalized real-coordinate functions in a two-dimensional complex Hilbert space: take a centered random upper value \(\xi\) in its \(L^2\) space and its conjugate, with both of norm one.
+At each oriented edge use the vector \(\xi\) for the original positive orientation and \(\bar\xi\) for the conjugate, interchanging them at negative orientation.
+Their Gram entry changes between \(\rho\) and \(\bar\rho\) under an orientation change, with \(|\rho|<1\), exactly as required in the leading raw tree moment.
+Separate colors use orthogonal Hilbert spaces, and each Wick-word path now carries the tensor product of its letter vectors.
+The signed color contributes the constant ratio \(-1\) at either orientation.
+On the other color an oblique letter has the nonconstant ratio from the two-oblique calculation, and if the color is planar the two unit vectors are noncollinear on every orientation chamber because \(|\rho|<1\).
+In a word containing such a color the two opposite Wick vectors are not proportional: for the planar case their pointwise tensor inner product has magnitude at most \(|\rho|<1\) at unit norms.
+For words containing signed letters alone the two vectors agree up to the predictable sign.
+Consequently the intersection of the two individual semicircular tuple algebras is \(W^*(v)\), by the same orthogonal Wick expansion.
+The fast-panel commutator and bounded-perturbation compression still show that any real Hermitian kernel combination with a vanishing corner has scalar total sum.
+Its two separate affiliated summands then both belong to \(\mathcal U(W^*(v))\).
+
+For a summand \(f(v,u)\) with this property, adjoin an independent free semicircular \(u'\) to the pair.
+The trace-preserving isomorphism taking \((v,u)\) to \((v,u')\) fixes \(W^*(v)\) and its affiliated algebra pointwise.
+Hence \(f(v,u)=f(v,u')\) in the affiliated algebra of the enlarged free semicircular triple and thus in its formal free field.
+Evaluate \(u'\) at a generic real scalar \(t\), away from any identically zero denominator after the substitution.
+The actual denominators are individual polynomial factors \(P-w\) or their reversals with real coefficients at a nonreal level, so the resulting univariate denominator is not the zero polynomial.
+This proves the formal identity \(f(v,u)=r(v)\) for a one-variable rational function.
+The same applies separately to the barred summand.
+The following argument shows that \(r\) is scalar for the *actual* inner and outer kernels.
+
+At each nonconjugate or conjugate level consider the commuting specialization of this one summand, with its appropriate word reversal for adjoint terms.
+Its only pole there can be written with denominator \(\Phi=F(x)G(y)+xy+1-w\).
+Choose a generic \(w\) for which \(\Phi\) is squarefree and has no horizontal or vertical component, as in the original all-root calculation.
+The univariate \(r(v)\) has at most finitely many poles, so it is regular on a dense part of *each* component of this bivariate level.
+Other tested levels and their conjugates are distinct.
+The numerator at \(w\) therefore vanishes on each component, hence it is divisible as a polynomial by \(\Phi\).
+For the inner entries the numerator is \(A(y)+F(x)B_1(y)\), and reducing it using \(F(x)G(y)=w-1-xy\) at all \(p\) distinct generic roots in \(x\) gives \(A=B_1=0\).
+Before the real constant column basis change the inner entries are based on \(y^j T_k(y)\) with \(T_k(y)=(G(y)-G_{\le k}(y))/y^{k+1}\) and \(0\le j<q\).
+Their exact auxiliary polynomial correction is
+\[
+        -\operatorname{pol}_{\infty}\big(y^j T_k(y)/G(y)\big)
+               =-\mathbf1_{j\ge k+1}y^{j-k-1},
+\]
+where \(\operatorname{pol}_{\infty}\) is the polynomial part at infinity.
+The equality follows since \(j\le q-1\) and \(\deg G_{\le k}\le k\).
+Thus the sum of all inner polynomial corrections at a level is \(-\operatorname{pol}_{\infty}(B_1/G)=0\), including after the constant real basis changes and in the commutative adjoint.
+
+For the outer entries use the actual rows \(1,x^aG(y)\ (0\le a<p)\) and columns \(y,T_b(x)\ (0\le b<p)\), where \(T_b=(F-F_{\le b})/x^{b+1}\) form a basis for degree at most \(p-1\).
+Their numerator at a level has the form
+\[
+      N=c y+E(x)+G(y)y C(x)+G(y) D(x),\qquad
+      \deg E,\deg C\le p-1,\quad \deg D\le2p-2 .
+\]
+If \(N=\Phi Q\), then \(\deg_y Q\le1\), so \(Q=A(x)y+B(x)\).
+Comparing the coefficient of \(y^{q+1}\), using \(q\ge2\), gives \(C=F A\), whence \(A=C=0\) by \(\deg C<p\).
+The coefficient of \(y^q\) gives \(D=F B\), after which the coefficient of \(y\) gives \(c=x B(x)\).
+Thus \(B=0\), \(c=D=E=0\).
+For the true triangular inverse the only polynomial correction is in the \(x^aG\)-row and \(T_b\)-column, equaling \(-\mathbf1_{a\ge b+1}x^{a-b-1}\).
+Indeed the first two normal rows use the root coordinate, and in the auxiliary coordinates the \((a,b+1)\) entry of the lower triangular pivot inverse has exactly this value.
+Equivalently this correction is \(-\operatorname{pol}_\infty(x^aT_b(x)/F(x))\), since \(a\le p-1\).
+Its sum is therefore \(-\operatorname{pol}_\infty(D/F)=0\), also for the commutative evaluation of the adjoint.
+
+Consequently for each summand the scalar restriction \(r(v)\) is constant: all inverse numerators and all true auxiliary polynomial corrections cancel in its commuting specialization, up to any explicitly included scalar.
+The free-field duplication identity then makes the *entire* unbarred or barred summand a scalar formal identity separately.
+It follows that every limiting zero relation still has its exact finite scalar value on the original independently evaluated barred and unbarred pairs, even when \(\bar V=-V+2\operatorname{diag}V\) on the true array.
+This repairs the missing finite relation without any rate requirement on the random diagonal.
+For the factorized family with exactly one pure-imaginary and one oblique or genuinely planar upper law, the pole and terminal steps thus have the same inputs as for two independent formal pairs.
+This calculation does not yet remove arbitrary nonzero diagonals when both upper laws are standard axes, nor does it establish this univariate cancellation for general ordered nonfactorized arrays.
+
 ## A conditional multi-panel estimate
 
 First fix an old block.

@@ -16,3 +16,10 @@ Theorem 2.6 on printed p. 28 (PDF p. 29) allows parameters in the ordered field 
 It makes the set defined by any first-order formula in real variables semialgebraic.
 The proof uses the projection theorem for existential quantifiers and complementation for universal quantifiers.
 These are the operations used to select the resolvent branch and the maximum over a compact semialgebraic family in the [uniform singular-value count](../../../claims/Yin_C_F0195_v2.md#argument).
+
+<a id="dimension-under-projection"></a>
+## Dimension of a semialgebraic projection
+
+On printed p. 56 (PDF p. 57), Lemma 3.17 bounds the dimension of a coordinate projection by the dimension of its source and gives equality when the projection is injective there.
+Theorem 3.18 on the same page gives the corresponding bound for a semialgebraic map, without a continuity assumption.
+For the [free exceptional centers](../../../claims/Yin_C_F0380_v5.md#curve), projection from the triple set to its amplitude coordinate is injective; projection to the two spectral coordinates then has dimension at most one.

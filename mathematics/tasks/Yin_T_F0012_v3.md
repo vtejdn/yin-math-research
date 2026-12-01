@@ -169,6 +169,9 @@ For every real array with \(c_{pq}\ne0\), the [complex principal-trim theorem](.
 When both complex upper laws have positive definite real two-dimensional covariance, the [complex terminal theorem](../claims/Yin_C_F0362_v12.md#decision-two-dimensional-ordered-reviewed) gives the full ordinary planar and Brown limits for every factor pair above and for every array in the stated Zariski open set.
 The [real-pseudovariance comparison](../claims/Yin_C_F0362_v13.md#decision-real-pseudovariance-reviewed) includes its stated axial cases.
 The [mixed-axis comparison](../claims/Yin_C_F0362_v14.md#decision-anisotropic-mixed-reviewed) gives the same limits for one arbitrary planar upper covariance beside a real color or a zero-diagonal pure imaginary color, in either order.
+The [oblique-line theorem](../claims/Yin_C_F0362_v15.md#decision-one-oblique-reviewed) treats a line at an angle to both axes beside any genuine plane, a real axis, or a zero-diagonal imaginary axis, with the original second moments.
+The [two-oblique-line proof](../claims/Yin_C_F0362_v16.md#decision-two-oblique-reviewed) allows each color its own oblique phase and an arbitrary admissible diagonal.
+For two purely imaginary upper laws with zero diagonals, [three-dimensional matrix substitutions](../claims/Yin_C_F0362_v17.md#decision-three-dimensional-poles-reviewed) give the full ordinary Brown limit for all the factor polynomials above and for the ordered arrays passing the additional stated test.
 It allows dependent real and imaginary parts, atoms, and arbitrary coupling across dimensions.
 
 The separately authorized [matrix-valued affine-pencil Task F0013](Yin_T_F0013_v1.md#contract) and [scalar-valued polynomial Task F0014](Yin_T_F0014_v1.md#contract) study normalized determinant upper-limit equalities under the same fixed-law finite-variance model.
