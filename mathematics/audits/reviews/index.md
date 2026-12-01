@@ -258,6 +258,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0268](Yin_R_A0268_v1.md#three-term-mechanism-and-index-two-recovery) | Independent review of the full three-term orbit and index-two recovery | [v1](Yin_R_A0268_v1.md) |
 | [Yin_R_A0269](Yin_R_A0269_v1.md#whole-finding) | Five-label triple-commutator obstruction: independent review | [v1](Yin_R_A0269_v1.md) |
 | [Yin_R_A0270](Yin_R_A0270_v1.md#exact-intersection-with-finite-cyclic-coset-legs) | Independent review of finite cyclic-coset primitives and the vertex intersection | [v1](Yin_R_A0270_v1.md) |
+| [Yin_R_A0271](Yin_R_A0271_v1.md#whole-finding) | Symmetric six-label normality certificates: independent review | [v1](Yin_R_A0271_v1.md) |
+| [Yin_R_A0272](Yin_R_A0272_v1.md#ore-comparison-with-unrestricted-vertex-primitives-and-a-restricted-target) | Independent review of the Ore vertex comparison and its relation-descent boundary | [v1](Yin_R_A0272_v1.md) |
+| [Yin_R_A0273](Yin_R_A0273_v1.md#one-sided-strengthening) | Independent reviews of finite cyclic-coset tensor recovery | [v1](Yin_R_A0273_v1.md) |
+| [Yin_R_A0274](Yin_R_A0274_v1.md#whole-finding) | Arbitrary coefficients on six labels: independent review | [v1](Yin_R_A0274_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
