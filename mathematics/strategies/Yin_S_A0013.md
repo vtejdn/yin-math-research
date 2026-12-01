@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Inspect the fixed cross-side comparison and isolate actual control of the left cyclic-field action before continuing the mixed-label kernel argument. |
+| priority | Express the verified one-sided invariant-kernel hypothesis through the original even-subgroup generators, keeping the character and rank restrictions explicit. |
 
 ## Current allocation
 
@@ -98,12 +98,23 @@ With an actual character to \(C_2\) killing \(h,g\), the resulting stack has the
 The actual adjoint-flipped endpoint data give a corresponding necessary stack on the other side.
 If an actual integer character instead kills \(h,g\) and is nonzero at \(k\), the same fixed result proves recovery; no lift of a finite character is assumed.
 
-The bounded cross-side calculation is now fixed in [L84](../ledger/Yin_L_A0084_v1.md#bounded-outcome-and-stopping-point), with independent inspection pending at this allocation.
+The bounded cross-side calculation is fixed in [L84](../ledger/Yin_L_A0084_v1.md#bounded-outcome-and-stopping-point) and independently checked in [R285](../audits/reviews/Yin_R_A0285_v1.md#actual-blocks-and-the-missing-transport).
 It retains the finite-character mixed list, original ranks at most two on \(g\), at most one on \(k\), arbitrary finite rank on \(h\), and the original binomial-unit assumptions.
 The four-by-four coefficient matrix and its three actual two-by-two blocks express the tensor rank as an equivalent inverse-block identity, rather than a new operator-kernel exclusion.
 The attempted substitution into the second fractions leaves commutators with left \(B\)-multiplication on the first common kernel.
 A right affiliated module is not thereby invariant under that left action.
-The current step is to inspect this exact comparison and its retained original-label operator matrices before selecting a new condition controlling the missing action.
+The [cyclic-invariance continuation](../ledger/Yin_L_A0084_v2.md), independently checked in [R289](../audits/reviews/Yin_R_A0289_v1.md#conditional-transport-and-compressed-residuals), closes only the coefficient-commutator step.
+Its exact inverse transports and actual label compressions still require additional module and group-action control; it proves neither sufficiency nor a counterexample to cyclic invariance alone.
+
+The [one-sided recovery theorem](../claims/Yin_C_A0193_v10.md#statement), independently checked in [R291](../audits/reviews/Yin_R_A0291_v1.md#one-sided-invariant-kernel-recovery), supplies an explicitly stronger sufficient condition.
+The first common-kernel module must be invariant under left \(B\) and left \(F_3\), and the actual separating character must vanish on the finite-conjugacy elements of \(K\).
+Finite trace preserves the necessary unit inverses; actual label recovery then makes the kernel projection central, and the character gives a contradiction to its nonzero value.
+No second-side invariance is required, but the original two-sided binomial hypotheses and rank class remain unchanged.
+The new assumptions are not automatic and are not the original full local criterion.
+
+The next bounded clarification tests whether, within these actual simultaneous fractions, the module-invariance assumptions are equivalent to commutation of the common-kernel projection with the original \(h,g\).
+Retain the finite-conjugacy character hypothesis and verify both directions using actual unit inverses.
+This would express a known sufficient condition through original generators; it would not establish those commutators for arbitrary witnesses or complete deletion.
 Further coefficient normalization alone is deferred.
 Neither subgroup division nor shortened-list integer ranks may be inserted as a premise, and the two sets of fractions cannot be chosen independently.
 The general two-equal-label case, the no-character cases, unrestricted original witnesses and complete removal of the local condition remain open.

@@ -59,3 +59,29 @@ That branch was not needed for the successful unique-matching certificate and is
 The rank implication requires the polynomial endpoint and actual-amalgam deformation arguments in C170 v2 and their stated fixed source interfaces.
 The direct nonzero coefficient scaling and edge-Laurent extension in that argument require no additional search.
 No full-rank theorem for arbitrary matrices over the vertex or double, new group class, or original-task counterexample is claimed.
+
+## Fixed-order arbitrary-lift class
+
+The separate [classify_upper.py](classify_upper.py) investigation fixes the original trial-one matching, potentials, phases and the valid row order retained in [inputs/upper_order.json](inputs/upper_order.json).
+It leaves search.py, verify.py and inputs/trial1.json unchanged.
+The new program imports only the existing exact binary matrix arithmetic and invertibility helpers from verify.py.
+
+From the repository root, run:
+
+    python -B mathematics/computations/programs/Yin_J_A0012/classify_upper.py --seconds 120
+
+The command needs the two tracked input files and writes the replaceable report mathematics/computations/outputs/Yin_J_A0012/upper_label_class.json.
+It first checks the complete original initial matrix and that all 168 matched labels are \(s\).
+It then enumerates exactly the 168 quotient matrices, without a matching solver, additional weights, or a new prime.
+The recorded run completed all 168 labels within the stated bound.
+
+The predicate discards identically zero scalar Laurent positions, requires every remaining gauged degree to be nonpositive, and requires each tight position to be strictly above the matched diagonal in the fixed order.
+Exactly \(I,\bar b,\bar a,\bar t\) satisfy it.
+The first two have zero corner; \(\bar a\) and \(\bar t\) contribute 55 and 82 tight positions, respectively.
+The matched label \(\bar s\) fails the strict-upper predicate at all 168 diagonal positions.
+Every excluded label has a concrete violating position in the generated report.
+
+The arbitrary-original-lift argument is retained in [C170 v3](../../../claims/Yin_C_A0170_v3.md#argument).
+It keeps each original group translation and preserves the \(\beta s_1\) diagonal for every nonzero \(\beta\), allowing arbitrary finite complex additions supported on the four permitted residue fibers.
+The computation classifies only this fixed sufficient predicate, not all supports that could have full regular rank.
+The new native enumeration is development-side evidence; its mathematical use is not independently reviewed here.

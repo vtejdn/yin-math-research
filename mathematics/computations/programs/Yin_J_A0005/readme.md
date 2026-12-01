@@ -315,3 +315,84 @@ The retained run completed in about 8.18 seconds for that phase, with high water
 The residual calculation is a fixed extraction from this same input, without an enlarged support, nonlinear solver or Groebner search.
 Resource stops remain unfinished results.
 Native reconstruction and development readback are distinct from independent review of the complete fixed proof.
+
+
+## Cyclic Laurent two-transverse separation
+
+The separate native program [cyclic_laurent_probe.py](cyclic_laurent_probe.py) supplies the exact finite certificate for the cyclic two-transverse comparison fixed in [Yin_C_A0374_v1](../../../claims/Yin_C_A0374_v1.md#argument).
+It does not alter the previous native probes.
+Its field is GF(64)=GF(8)[omega]/(omega^2+omega+1), with GF(8)=F2[theta]/(theta^3+theta+1).
+The default invocation is:
+
+~~~text
+python -B mathematics/computations/programs/Yin_J_A0005/cyclic_laurent_probe.py
+~~~
+
+Python 3.10 or later and the standard library suffice.
+The default replaceable output is `mathematics/computations/outputs/Yin_J_A0005/cyclic_laurent_probe.json`, located relative to this native J; `--output` permits an explicit alternative.
+The first run is bounded by 120 seconds, jet order two, 36 positive endpoint pairs and 12 exponent residue classes.
+The output retains the full 432 arrays of off-diagonal jets at the three cyclic zero places, including exact valuations zero through two and an explicit lower-bound marker for higher valuations.
+The all-exponent interpretation needs the proof that these jets depend only on n modulo 12 for n at least three, together with the norm and diagonal-valuation inequalities; it is not inferred by sampling large exponents.
+
+The completed development run excludes every cyclic target.
+Of the 360 transverse records, 342 have all three category valuations visible; norm compatibility leaves only three n=3 candidates, all excluded by the unchanged exact normalizer in `verify.py`.
+The other 18 records have an invisible central valuation but visible side valuations summing to one; the diagonal inequality bounds n by at most two without assuming a bound on the invisible valuation.
+This handles the possible high-order Frobenius cancellation in that category.
+The 108 n=0,1,2 base cases use the proved finite target-exponent bounds and retain every normal-form comparison; exactly 18, 9 and 6 endpoint pairs respectively meet the target union.
+The completed run took about 0.75 seconds.
+These are exact development calculations, not an independent review or a normality theorem for the larger Laurent family.
+
+
+## First three-transverse cyclic return
+
+The separate [cyclic_three_transverse_probe.py](cyclic_three_transverse_probe.py) supplies exact jets and the exhaustive finite exceptions for the actual word equation `b c^n a^2 = c^i a c^j`, as derived in [C374 v2](../../../claims/Yin_C_A0374_v2.md#argument).
+It imports the pure GF64 arithmetic/jet helpers from the unchanged `cyclic_laurent_probe.py` and the unchanged actual-word normalizer `verify.py` in this J.
+No previous native file is modified.
+
+~~~text
+python -B mathematics/computations/programs/Yin_J_A0005/cyclic_three_transverse_probe.py
+~~~
+
+The standard-library program resolves its default replaceable output to `mathematics/computations/outputs/Yin_J_A0005/cyclic_three_transverse_probe.json` using the containing J name; `--output` permits an explicit alternative.
+It uses order-two jets, twelve positive and four negative exponent residue representatives, the five finite exponents from -2 through 2, and a default 120-second cooperative cap.
+The positive all-exponent reduction uses the proved modulo-12 jet dependence for n at least three.
+Negative n=-m is separately normalized by multiplication by `(1+s)^m`, changing the norm count to `3H+i+j=2m+2`; its all-m leading-order proof is recorded in the responsible argument.
+The finite remaining target-exponent bounds are derived from polynomial-entry valuations before enumeration.
+Every jet coefficient and every candidate target normal form is retained.
+
+The development run completed in about 0.045 seconds.
+Its positive category valuation sums are at most two, excluding every positive n at least three by the norm count.
+Its negative categories are exactly `(1,2,0)` for the retained checks, with the separate proof covering all m at least three.
+Among the five finite cases there is exactly one match: `(n,i,j)=(0,-1,0)`, agreeing with the actual triangle relation `ba=c^{-1}`.
+This is one three-transverse word family, not a classification of all such families and not a normality theorem for an arbitrary Laurent input.
+The run and its internal assertions are development evidence, separate from independent proof and native review.
+
+
+## Complete three-transverse setup and bounded first return pass
+
+The separate [cyclic_e3_return_probe.py](cyclic_e3_return_probe.py) treats the canonical positive shapes `p c^N q c^m r`, with p,q,r in `abdefg`, m in {0,1,2}, and all integer N through the reductions recorded in [D_A0028](../../../drafts/Yin_D_A0028.md#the-complete-three-transverse-return-setup-and-the-bounded-first-pass).
+The signed-letter conversion retains the external cyclic factors and the shift of N.
+The literal 33-entry right-block table is the accepted C374 table, checked by the unchanged exact normalizer; it is not reconstructed from a sampled exponent search.
+Pure GF64 operations are imported from the unchanged `cyclic_laurent_probe.py`, and `verify.py` supplies the unchanged original-group normal forms.
+
+~~~text
+python -B mathematics/computations/programs/Yin_J_A0005/cyclic_e3_return_probe.py
+~~~
+
+The standard-library program resolves its replaceable output to `mathematics/computations/outputs/<actual J name>/cyclic_e3_return_probe.json`; `--output` accepts an explicit alternative.
+The fixed first pass uses order-two jets, 450 remaining shapes, twelve positive and four negative residue classes per shape, and a default 120-second cooperative time cap.
+The proof of the positive modulo-12 and negative modulo-4 dependence, the separate central normalization for negative exponents, and every norm/diagonal bound precede the finite tests in the responsible argument.
+An invisible valuation is only a lower bound of three.
+The program retains unresolved classes and never treats failure to see a leading coefficient as an exclusion.
+
+The accepted table completely handles 198 of the 648 shapes, including 36 all-integer return families from cyclic right blocks.
+For the other 450 shapes the completed development pass retains 7200 jet records and 2256 exhaustive finite exponent checks, with every candidate target range supplied by the proved valuation bounds.
+It finds 150 actual finite returns and leaves 387 unbounded residue classes unresolved (243 positive, 144 negative) on 168 shapes.
+Every unresolved record includes its actual shape, parameter residue and lower bound, and necessary target coordinates as affine functions of that one parameter.
+No cyclic-target class remains unresolved in this pass.
+There is a complete return classification on 480 shapes in total, but not on the other 168.
+
+The output status `complete_bounded_pass` describes completion of this finite work range, not a full classification of E3 or a normality theorem.
+The `unresolved` array is part of the mathematical result and must not be omitted when using the output.
+The completed run took about 5.45 seconds; a resource stop instead preserves its partial records and unfinished scope.
+These are development calculations awaiting the appropriate independent inspection, separate from the already accepted C374 theorem and its native program.

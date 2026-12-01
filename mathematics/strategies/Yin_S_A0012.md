@@ -15,8 +15,8 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | parent | [Relations-compatible analytic and algebraic ranks](Yin_S_A0004.md#mechanism-and-obstruction) |
-| disposition | active |
-| priority | Classify the finite quotient support types that preserve the fixed triangular endpoint, then test arbitrary finite original-group lifts supported on those types. |
+| disposition | paused |
+| priority | Resume for a new original-group input controlling the endpoint kernel or exposing the unknown matrix in a rank-determining corner. |
 
 ## Current allocation
 
@@ -28,14 +28,18 @@ It makes the actual group-ring endpoint triangular with unit diagonal before app
 The [tracked native input](../computations/programs/Yin_J_A0012/inputs/trial1.json) can be checked without rerunning the search.
 No unknown division or localization premise is used.
 
-The next bounded investigation fixes that certificate and its topological ordering.
-Enumerate the 168 quotient labels and test their exact scalar Laurent blocks against the retained row and column potentials.
-Ignore identically zero positions; require every remaining degree to satisfy the dual inequality and every tight position to be strictly above the matched diagonal.
-This selects a sufficient class of corrections preserving the original diagonal, not a necessary description of all full-rank inputs.
-Check whether arbitrary finite complex sums of original group elements whose reductions lie in that class can replace the correction added to a nonzero multiple of \(s_1\).
-Keep the second correction \(\kappa a_2+L_2(b)\) fixed at its proved scope, and retain every original regular group factor.
-The selected matching's diagonal consists entirely of \(s\), but any wider zero-coefficient or arbitrary-lift theorem needs its own fixed proof and inspection.
-This is one finite classification using the existing quotient and certificate, with no new matching search or prime enlargement.
+The [arbitrary-lift theorem](../claims/Yin_C_A0170_v3.md#statement), independently checked in [R286](../audits/reviews/Yin_R_A0286_v1.md#whole-fixed-classification-and-arbitrary-lift-argument), completes the fixed-order classification.
+Its allowed quotient labels are exactly \(I,\bar b,\bar a,\bar t\).
+For \(N=\Gamma(6)\), arbitrary finite complex additions supported in \(N\cup bN\cup aN\cup tN\) preserve the diagonal of a nonzero \(s_1\) term.
+This gives the stated original mixed ranks without bounds on the number, lengths or magnitudes of those coefficients; it remains a sufficient support class for this fixed certificate.
+
+The [universal endpoint comparison](../claims/Yin_C_A0170_v4.md#statement), independently checked in [R288](../audits/reviews/Yin_R_A0288_v1.md#whole-punctured-family-and-endpoint-argument), completes this mechanism test for every \(X\in M_n(\mathbb CN)\).
+Its corrections \(f_1(z)=zs_1I_n+cI_n-X\) and \(g_2(z)=za_2I_n+cI_n\) give full rank at every nonzero parameter, while the zero-parameter rank is exactly \(n+\operatorname{rk}_N X\).
+The actual diagonal kernel projection and scale-\(|z|\) singular-value calculation preserve the entire unknown endpoint mass.
+The integral-rank example in the same torsion-free group disproves the proposed endpoint rank-preservation inference.
+Further punctured regularization or enlargement of these already controlled support families is deferred as a route to the unknown rank.
+Resume only for a kernel-preserving realization, an actual endpoint estimate, or a corner that exposes the unknown matrix without already assuming its rank.
+No zero-parameter inverse, uniform jet bound or division property follows from the present corner proof.
 
 Use unitary representation families of the actual group to preserve the canonical trace throughout a deformation.
 At a singular parameter of the auxiliary polynomial matrix, its coefficients may simplify enough to give a regular-rank lower bound.

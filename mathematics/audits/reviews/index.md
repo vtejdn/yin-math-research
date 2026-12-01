@@ -271,6 +271,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0282](Yin_R_A0282_v1.md#whole-finding) | Independent complete review of the mixed twelve-label proof and full generator-span normality, every certificate and the exact residual contradiction | [v1](Yin_R_A0282_v1.md) |
 | [Yin_R_A0283](Yin_R_A0283_v1.md#common-kernels-and-isolated-characters) | Independent review of simultaneous common kernels, ordered fractional transforms, exact index-two stacks and infinite-character recovery | [v1](Yin_R_A0283_v1.md) |
 | [Yin_R_A0284](Yin_R_A0284_v1.md#whole-argument-and-native-certificate) | Independent review of the actual three-translation Schur rank theorem, exact tracked endpoint certificate and uniform nonzero-coefficient extension | [v1](Yin_R_A0284_v1.md) |
+| [Yin_R_A0285](Yin_R_A0285_v1.md#actual-blocks-and-the-missing-transport) | Independent review of the cross-side coefficient comparison | [v1](Yin_R_A0285_v1.md) |
+| [Yin_R_A0286](Yin_R_A0286_v1.md#whole-fixed-classification-and-arbitrary-lift-argument) | Independent review of the fixed-order arbitrary-lift class | [v1](Yin_R_A0286_v1.md) |
+| [Yin_R_A0287](Yin_R_A0287_v1.md#whole-finding) | Sharp cyclic Laurent separation: independent whole-proof review | [v1](Yin_R_A0287_v1.md) |
+| [Yin_R_A0288](Yin_R_A0288_v1.md#whole-punctured-family-and-endpoint-argument) | Independent review of the universal mixed-Schur family and endpoint kernel | [v1](Yin_R_A0288_v1.md) |
+| [Yin_R_A0289](Yin_R_A0289_v1.md#conditional-transport-and-compressed-residuals) | Independent review of conditional cross-side transport | [v1](Yin_R_A0289_v1.md) |
+| [Yin_R_A0290](Yin_R_A0290_v1.md#whole-finding) | A unique return in one three-transverse family: independent review | [v1](Yin_R_A0290_v1.md) |
+| [Yin_R_A0291](Yin_R_A0291_v1.md#one-sided-invariant-kernel-recovery) | Independent review of one-sided invariant-kernel recovery | [v1](Yin_R_A0291_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

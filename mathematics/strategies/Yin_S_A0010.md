@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test exact cyclic double-coset separation for arbitrary Laurent powers of c and the twelve fixed transverse labels, before extending the completed generator-span theorem. |
+| priority | Determine all-integer three-transverse returns needed by the Laurent commutator expansion, preserving target coordinates and cancellations between its components. |
 
 ## Current allocation
 
@@ -49,14 +49,21 @@ Combining successful variables at both outputs covers 39 inverse pairs; six actu
 The 42 independent-variable nonmembers remain valid and do not contradict that genuine-adjoint proof.
 This completes the selected finite-dimensional support family, without proving the domain assertion for arbitrary finite supports or annihilators.
 
-The next structural target is \(D=P(c)+W\), where \(P\) is an arbitrary finite complex Laurent polynomial and \(W\) is supported on the twelve fixed labels \(S=\{a,b,d,e,f,g,A,B,D,E,F,G\}\).
-Do not begin with a growing word ball or a new nonlinear solver.
-First determine whether there is a uniform finite \(N\) such that, for every \(r,s\in S\) and \(|n|>N\), the actual group element \(rc^ns\) lies in neither \(\langle c\rangle\) nor any \(\langle c\rangle t\langle c\rangle\) with \(t\in S\).
-Inspect the actual cyclic stabilizers and possible commensuration before assuming separation.
-A positive result would distinguish two transverse factors from the zero- and one-transverse outputs at large powers; additional coefficient arguments would still be needed for normality of the entire Laurent family.
-A negative return must give an actual infinite collision family and would refute this separation mechanism only, not the normality implication.
-The [working specification](../drafts/Yin_D_A0023.md) records the scope comparison and the unproved steps.
-The independent-second-vector problem and arbitrary support enlargement remain deferred during this bounded structural test.
+The structural target remains \(D=P(c)+W\), with arbitrary finite complex Laurent \(P\) and \(W\) supported on the twelve fixed transverse labels.
+The [sharp separation theorem](../claims/Yin_C_A0374_v1.md#statement), independently checked in [R287](../audits/reviews/Yin_R_A0287_v1.md#whole-finding), proves trivial transverse cyclic stabilizers and the exact cutoff \(|n|\ge3\) for two transverse factors returning to the cyclic or single-transverse components.
+Its norm and periodic-jet proof covers all integers; the complete small-exponent table supplies every exception, including the sharp identity \(ac^2e=b\).
+This supplies six free Laurent components and a finite rule for internal cyclic factors between two transverse letters.
+
+The [continuing Laurent calculation](../drafts/Yin_D_A0028.md) retains the full commutator expansion by transverse-factor count, which is not an actual group grading.
+The current missing input is the all-integer return data for \(pc^nqr\) and its inverse patterns, with \(p,q,r\) among the twelve transverse letters.
+Keep the cyclic target coordinates and any infinite families when the adjacent product is cyclic; an adjacent product already in a single-transverse double coset uses the shifted proved cutoff.
+The [first exact three-transverse return](../claims/Yin_C_A0374_v2.md#statement), independently checked in [R290](../audits/reviews/Yin_R_A0290_v1.md#whole-finding), classifies \(bc^na^2=c^iac^j\) completely: only \((n,i,j)=(0,-1,0)\) occurs.
+Its appearance before collection does not prove that its coefficient survives the other terms.
+The continuing native first pass covers 648 positive shapes after exact signed conversion and retains its development results and unresolved classes in D28.
+Its 387 remaining parameter classes have one invisible side valuation and one affine target coordinate; they are not exclusions or a completed all-family theorem.
+The next step must resolve these exact one-parameter equations using new structural information, retaining all actual infinite return families and original target coordinates.
+The fixed four-transverse contribution must also be retained before attempting coefficient peeling or a degree reduction for arbitrary \(P\).
+Do not truncate \(P\) itself from the internal five-coefficient rule, or replace this target by a bounded-degree assumption, growing word ball or nonlinear solver.
 The [characteristic-transfer route](Yin_S_A0009.md#current-allocation) remains deferred until a new actual-image input or verified collected source tuple is available.
 
 For the usual adjoint and \(\partial_D X=[D,X]\), [C_A0095](../claims/Yin_C_A0095_v1.md#statement) proves that the fixed torsion-free group ring is a domain exactly when every \(D\) with \(\partial_D^3(D^*)=0\) is normal.

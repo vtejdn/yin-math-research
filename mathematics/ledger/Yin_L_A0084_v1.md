@@ -251,6 +251,7 @@ They do not refute the original mixed-label question, and they do not justify an
 
 ## Inspection boundary
 
-The algebra and the failed substitution have been checked in the development context.
-Independent inspection of this fixed comparison is pending.
+The complete final comparison is independently checked in [R285](../audits/reviews/Yin_R_A0285_v1.md#actual-blocks-and-the-missing-transport).
+That finding verifies every block and operator formula and the narrowed conclusion that this calculation has not established the missing kernel transport.
+It also records the correction distinguishing differing blocks from the special case of a shared fractional transformation.
 No new common-kernel exclusion or Task conclusion is adopted here.
