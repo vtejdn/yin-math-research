@@ -116,6 +116,132 @@ The [fixed principal-trim proof](../claims/Yin_C_F0367_v3.md#statement) treats t
 The [remaining augmented determinant](../ledger/Yin_L_F0070_v1.md#quartic) contains the dependent pairs from each column of \(V\) and its \(Y_0\) or \(X_0^2\) image.
 The fixed-direction min--max estimate alone does not bound the adaptive leading overlap determinant on a terminal singular flag.
 
+<a id="quartic-one-sided-area"></a>
+## One fresh column gives a two-direction overlap with fixed positive probability
+
+Fix an old principal block in the [quartic model](../claims/Yin_C_F0367_v3.md#statement) and a prescribed compact nonreal node.
+On the left of the [augmented matrix](../ledger/Yin_L_F0070_v1.md#quartic) the tested pair is \(g,X^2g\); on the right it is \(g,Yg\).
+In this paragraph \(B=X^2\) or \(Y\) refers to the corresponding **old** matrix; \(g\) is one independent raw real column subsequently drawn.
+Take any complex two-dimensional subspace \(S\) of the matching old bottom singular frame whose entire unit sphere has residual at most \(N^{-20}\).
+The [two directional estimates](../claims/Yin_C_F0367_v3.md#five-channels) give \(\inf_\lambda\|(B-\lambda)x\|\ge\rho\) there with \(\rho=N^{-30}\), for all large \(N\) outside the stated old-block exceptions.
+For every set \(T\) of at most four coordinates let \(\pi_{T^c}\) remove those coordinates.
+The [fixed-degree sparse near-vector bound](../claims/Yin_C_F0186_v42.md#word-spread) gives \(\|\pi_{T^c}x\|\ge\kappa=(C\log^3 N)^{-C'}\) for each unit \(x\in S\), outside further \(O(N^{-J})\) exceptions for any prescribed fixed \(J\).
+Indeed a real or imaginary part of \(x\) has norm at least \(1/\sqrt2\); it is a near-vector of the real polynomial \((P_4-w)(P_4-\bar w)\) or its transpose, whose degree-eight highest word has coefficient one.
+The polynomial norm guard \(O(N^8)\) times \(N^{-20}\) still tends to zero.
+Both properties are simultaneous for all choices of \(S\) at that old block and node.
+
+Choose an orthonormal eigenbasis \(u,v\) of \(\pi_S B|_S\), with real eigenvalues \(\lambda_u,\lambda_v\).
+Put \(e=(B-\lambda_v)v\perp S\), so \(\|e\|\ge\rho\).
+For real \(g\) the modulus of the projected two-column determinant in this basis is \(|g^{\mathsf T}A g|\), where
+\[
+ A=\operatorname{sym}\{u(Bv)^{\mathsf T}-v(Bu)^{\mathsf T}\}.
+\]
+The matrix is complex symmetric under ordinary transpose and has rank at most four.
+For \(q=e/\|e\|\), \(A\bar q=\{u\|e\|-v\,q^*(Bu)\}/2\) belongs to \(S\) with norm at least \(\rho/2\).
+Let \(T\) index the four largest diagonal entries of \(A\) in absolute value.
+Since the diagonal matrix differs from the rank-four matrix \(A\) by \(\operatorname{off}(A)\), its Frobenius tail off \(T\) is at most \(\|\operatorname{off}(A)\|_{\rm HS}\) by best rank-four approximation.
+It follows that \(\|\pi_{T^c}A\|_{\rm HS}\le2\|\operatorname{off}(A)\|_{\rm HS}\).
+Testing on \(\bar q\) and using the sparse-vector bound for \(A\bar q\) gives \(\|\operatorname{off}(A)\|_{\rm HS}\ge\kappa\rho/4\).
+For some distinct \(i,j\) the coefficient \(2A_{ij}\) therefore has magnitude at least \(\kappa\rho/(2n)\), where \(n\) is the old physical dimension.
+
+Condition on all coordinates of \(g\) other than these two.
+For independent copies \(g'_i,g'_j\), the four-point alternating difference of the quadratic form is \(2A_{ij}(g_i-g'_i)(g_j-g'_j)\).
+The coordinates have a fixed nonconstant real law, so there are \(c_0,p>0\) with \(\Pr\{|g_i-g'_i|\ge c_0\}\ge p\).
+With probability at least \(p^2\) the four-point difference has size at least \(c_0^2|2A_{ij}|\).
+At least one of its four evaluations then differs from any fixed target by at least \(c_0^2|2A_{ij}|/4\).
+By identical marginals, the conditional probability of this deviation in the original draw is at least \(p^2/4\).
+This yields a polynomial lower bound with fixed positive success probability for one side of the projected two-column volume, even with arbitrary background-measurable \(S\); the normalized column divides the area by \(N\).
+It also exhibits a coefficient of the actual sign-cube polynomial that survives reduction of diagonal squares.
+Joint left and right success and a summable multishift failure estimate require further analysis because the two sides use the same raw coordinates.
+
+<a id="quartic-punctured-direction"></a>
+## Removing finitely many coordinates from the directional tests
+
+The following strengthening applies on the left with \(B=X^2\) and on the right with \(B=Y\), as required by the augmented matrix.
+Prescribe a compact nonreal node and any fixed integer \(L\).
+In addition to the old events above, outside summable old-block exceptions one has
+\[
+        \|\pi_{T^c}(B-\lambda)f\|\ge N^{-30}                     \tag{6}
+\]
+for every \(|T|\le L\), every complex \(\lambda\), and every unit vector \(f\) in the corresponding singular frame with residual \(\le N^{-20}\).
+The failure rates are uniform on the compact set for each prescribed node.
+From the sparse near-vector argument just used, simultaneously over \(T\), \(\|\pi_{T^c}f\|\ge\kappa=(C\log^3 N)^{-C'}\) for large \(N\).
+Thus on the full polynomial norm guard a violation of (6) requires \(|\lambda|\le N^5\).
+
+On the left condition on \(X\) and use the fixed-vector estimate for \(P_4^*\) in the [two-rectangle proof](../claims/Yin_C_F0367_v3.md#quartic-two-rectangles).
+On the right condition instead on \(Y\); the quadratic term in the independent color \(X\) is \(X^2 Y^2f\).
+Choose a real or imaginary part of \(Y^2 f\) of norm at least \(\|Y^2f\|/\sqrt2\); the same adjacent two-rectangle difference followed by projection onto its final sites gives an exponentially small probability at width \(c\|Y^2 f\|\) for each fixed input vector and target.
+The numerical-range bound \(|{\rm Im}\langle f,P_4 f\rangle|\le K^2 t+K\sqrt t\), now with \(t=\|Y^2 f\|\), gives \(t\ge cN^{-4}\) for a right near-vector on the guard.
+Its left counterpart with \(t=\|X^2 f\|\) is the corresponding step of the fixed proof.
+
+Take a complex \(N^{-40}\)-mesh for \(\lambda\) in that polynomial disk, and let \(\lambda_0\) be a nearest mesh point.
+Set \(\delta=N^{-\gamma}\) with \(\gamma\) from the thin-slice estimate and \(E=\mathbf 1_{\{|B-\lambda_0|\le\delta^2\}}\).
+For \(B=X^2\), the rank of \(E\) is \(O(n/\log^2 N)\) by the two real \(X\)-windows; for \(B=Y\) one \(Y\)-window suffices.
+For a violation of (6) the vector \((B-\lambda_0)f\) differs from its \(T\)-supported projection by at most \(2N^{-30}\).
+Consequently \(f\) has distance at most \(2N^{-30}\delta^{-2}\) from
+\[
+   \operatorname{ran}E+
+   (B-\lambda_0)^{-1}_{E^\perp}(I-E)\mathbb C^T.
+\]
+The inverse in this formula is the inverse on the complementary spectral space, and the space is determined by the conditioned input, \(T,\lambda_0\) alone.
+Its dimension is at most \(\operatorname{rank}E+L\).
+Use \(N^{-20}\)-nets and the same polynomial norm comparison as in the two-rectangle proof.
+The number of possible coordinate sets is \(O_L(n^L)\); the parameter mesh has polynomial size, while the sphere-net cost is \(\exp(O(n/\log N))\).
+The required independent-color test on every relevant net point retains width at least \(cN^{-5}\), whereas the residual forced by a violation on the guard is \(O(N^{-12})\).
+The two-rectangle exceptions remain exponentially small after these unions.
+The old sparse, norm and count exceptions are charged separately.
+
+<a id="quartic-common-pair"></a>
+## Both two-column areas from the same raw column
+
+On these old-block events the following single-draw estimate works simultaneously for the left and the right frames.
+For either choice let \(u,v\) be an orthonormal basis of any two-dimensional tested subspace, and let \(A=\operatorname{sym}(u(Bv)^{\mathsf T}-v(Bu)^{\mathsf T})\) as above.
+Fix any \(T\) of bounded size and write \(J=T^c\).
+The off-diagonal entries of \(A_{JJ}\) have Frobenius norm at least \(c\kappa^2 N^{-30}\), uniformly over all such choices when (6) and the sparse bound include four further removed coordinates.
+To prove this, remove also the four largest diagonal entries of \(A_{JJ}\), leaving \(J'\).
+The rank-four approximation calculation above gives \(\epsilon=\|A_{J'J'}\|\le2\|\operatorname{off}(A_{JJ})\|_{\rm HS}\).
+Let \(U\) have rows \(u_{J'}^{\mathsf T},v_{J'}^{\mathsf T}\), and \(W\) have rows \((Bu)_{J'}^{\mathsf T},(Bv)_{J'}^{\mathsf T}\).
+The sparse bound for unit linear combinations gives \(\sigma_{\min}(U)\ge\kappa\), so the Moore--Penrose right inverse \(S\) has norm at most \(\kappa^{-1}\).
+Complex test vectors are allowed in the following deterministic matrix identity:
+\[
+  \det(Ua,Wa)=a^{\mathsf T}A_{J'J'}a .
+\]
+For \(b\in\ker U\), polarization against \(a=Se_1,Se_2\) shows \(\|Wb\|\le C\epsilon\kappa^{-1}\|b\|\).
+Testing \(a=Sc\) shows \(|\det(c,WSc)|\le\epsilon\kappa^{-2}\|c\|^2\).
+Taking \(c=e_1,e_2,e_1+e_2\) bounds both off-diagonal entries of \(WS\) and the difference of its diagonal entries by \(C\epsilon\kappa^{-2}\).
+Hence \(WS\) is within that distance of \(\lambda I_2\) for some \(\lambda\).
+Since \(\|U\|\le1\) and \(I-SU\) projects onto \(\ker U\), these tests give \(\|W-\lambda U\|\le C\epsilon\kappa^{-2}\).
+Its first row and (6) imply \(\epsilon\ge c\kappa^2 N^{-30}\), as required.
+Some off-diagonal coefficient on the complement of any such \(T\) thus has absolute value at least \(c\kappa^2N^{-30}/n\).
+
+Let \(D_1(g),D_2(g)\) be the two quadratic forms from any old-measurable tested left and right frames at the node.
+Combine their scalar linear factors into row feature vectors \(h_i\in\mathbb C^8\), containing the entries at \(i\) of \(u,v,Bu,Bv\) for each side.
+Both quadratic forms are ordinary quadratics of \(\sum_i g_i h_i\), taking the simultaneous conjugates of the area determinants when the coordinates of \(g\) are real.
+Choose four disjoint bases in succession, each of maximal volume for the span of the feature rows that remain at the time it is chosen, and remove its rows.
+Every row remaining at the end is a linear combination of each earlier basis with coefficients of absolute value at most one by the single-row replacement formula; each basis has size at most eight.
+The punctured bounds ensure both forms on the final remainder have an off-diagonal coefficient of size at least \(\eta=c\kappa^2N^{-30}/n\), since at most 32 rows have been removed.
+Select the endpoints of one such coefficient for each form, at most four indices in total.
+On these variables the product of the two quadratics has some coefficient of magnitude at least \(c'\eta^2\).
+Indeed the coefficient norm of the product of two unit-coefficient-norm complex polynomials in at most four variables and of degree at most two each has positive minimum by compactness and absence of zero divisors.
+A fixed grid with five real points per variable norms quartics in this fixed dimension by interpolation.
+It follows that there is a feature vector \(h\) given by a bounded combination of the selected rows on which the product has magnitude at least \(c''\eta^2\).
+Represent this same \(h\) in each of the four removed bases.
+The representing coefficients have bounded magnitude and their four supports are disjoint.
+By homogeneity the coefficient of \(t_1t_2t_3t_4\) in the product evaluated on \(\sum_{a=1}^4t_a h\) equals \(4!\,D_1(h)D_2(h)\), with \(D_j(h)\) here denoting the quadratic on feature space.
+Expanding using the four disjoint supports shows that some degree-four coefficient with four distinct physical indices in \(D_1(g)D_2(g)\) has magnitude at least \(c'''\eta^2\).
+Only boundedly many terms occur in this expansion.
+This step accounts for cancellations between pairings and requires no independence between the two areas.
+
+Condition on all other coordinates and alternate over independent copies at the four selected indices.
+Since the degree is at most four, the alternating difference is exactly this coefficient times the four scalar differences.
+Each difference has magnitude at least a fixed \(c_0>0\) with probability at least \(p>0\) for the original nonconstant real law.
+The sixteen evaluations and identical marginals give a conditional probability at least \(p^4/16\) that the original product has magnitude at least \(c_0^4 c'''\eta^2/16\).
+Intersecting with the polynomial upper bound on the raw norm costs \(O(N^{-3})\) under the original draw.
+There both areas separately exceed an inverse power of \(N\) when the product succeeds, because each area is at most a fixed power of \(N\).
+The same applies after the \(N^{-1/2}\) physical column normalization, at the cost of \(N^{-1}\) in each area.
+Thus adaptive, old-measurable two-dimensional subspaces on both sides can gain two directions from the same actual column with a conditional success probability bounded below independently of size.
+The augmented terminal determinant must still handle a possible last single direction and the later columns using their actual post-selection laws.
+
 ## A conditional multi-panel estimate
 
 First fix an old block.

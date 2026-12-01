@@ -2,47 +2,39 @@
 author: Yin
 ---
 
-# Bounded entry laws and diagonal resampling for Hermitian Wigner pencils
+# Diagonal moment requirements for the physical support-difference argument
 
-The [isolated Dyson branch for the two critical product shifts](../claims/Yin_C_F0356_v4.md#weak-law) extends to [all prescribed real energies](../claims/Yin_C_F0356_v5.md#decision-all-real-energies-reviewed) under the blockwise scalar drift, scalar sum of squares and positive diagonal sign difference.
-The remaining question here is how those two uses of the sign law change for a bounded, possibly complex upper law and a general bounded diagonal law.
+The [diagonal-support theorem](../claims/Yin_C_F0356_v6.md#decision-diagonal-support-reviewed) permits complex upper entries with dependent real and imaginary parts and a different positive support difference on each reducing block.
+The scalar sum of squares and scalar drift on each block are the hypotheses of its [Dyson-root analysis](../claims/Yin_C_F0356_v5.md#dyson-roots).
+The remaining moment question is how much integrability the diagonal flow actually needs for the ordinary limsup.
 
 <a id="scalar-square-edge"></a>
-## Positive differences in the support of the diagonal law
+## Censoring large diagonal coordinates on favorable dimensions
 
-On each common reducing channel block retain \(A_0=aI\), \(\sum A_j^2=vI\), \(v>0\).
-Take the strict upper entries from arbitrary fixed bounded centered real or complex laws of variance one and the diagonals from fixed bounded centered real laws, with the original independence conditions.
-Write \(\mu\) for the joint law of the unscaled physical diagonal tuple.
-The proposed replacement for a positive sign difference is a pair \(x^-,x^+\in\operatorname{supp}\mu\) on this block with \(\sum_j(x_j^+-x_j^-)A_j>0\).
-The pair can depend on the block.
-Shrink disjoint neighborhoods \(O_\pm\) of the two support points so that all pairs of endpoints in them give a difference between \(cI\) and \(CI\) for fixed \(C\ge c>0\).
-Set \(q=\min(\mu(O_-),\mu(O_+))>0\).
-Write the diagonal law as the sum of the two restrictions \(q\,\mu(\cdot\mid O_\pm)\) and the residual positive measure of mass \(1-2q\).
-Independently at each site, mark it active with probability \(2q\).
-For an active site pre-sample both endpoints from the two conditional laws and choose between them by an independent fair sign.
-At an inactive site draw the normalized residual law, omitting this case when \(2q=1\).
-This represents the original one-size distribution exactly.
+Keep the coefficient and support hypotheses and all finite moments for the strict upper laws.
+As a first test, suppose the original diagonal laws have a finite common moment of order \(p>2\).
+Choose \(\gamma>0\) so small that \(s=1/2-2\gamma>1/p\), and set \(b_N=N^{-\gamma}\), with \(\gamma<1/6\).
+At each size replace any raw diagonal coordinate of magnitude exceeding \(N^s\) by zero.
+Coupling through the original diagonals shows that the probability of changing even one entry is at most \(CN^{1-sp}\), which tends to zero and is summable along dyadic sizes.
+The strict upper laws and their conditioning remain untouched.
 
-On an irreducible block the support difference also excludes eigenvalue \(-v\) of the variance map: an eigenmatrix would anticommute with every \(A_j\), hence with that positive difference.
-Thus the [edge-isolation and interior-root calculation](../claims/Yin_C_F0356_v5.md#dyson-roots) still applies.
-For a Schur row, its fresh independent variables are the whole raw complex entries or their conjugates as prescribed by reflection.
-Each contributes \(\mathbb E|\xi|^2=1\) on the diagonal of the conditional quadratic form.
-Bounded independent centered variables give \(C\sqrt p\) times the coefficient \(\ell^2\) norm for a scalar linear form, by applying the bounded exponential-moment inequality separately to real and imaginary parts.
-For the off-diagonal quadratic terms use the random splitting in the [physical block estimate](../claims/Yin_C_F0356_v4.md#weak-law).
-The centered squared-modulus terms are now an independent bounded linear sum with the diagonal coefficients and satisfy the same \(Cp\) Hilbert--Schmidt bound.
-Together these estimates give the conditional row error required in the [general block proof](../claims/Yin_C_F0356_v5.md#weak-law), without separating the real and imaginary parts into fictitious independent entries.
+In the [physical endpoint representation](../claims/Yin_C_F0356_v6.md#endpoints), use bounded neighborhoods of the two support points, sample the latent representation from the original law, and apply the censoring map afterwards at each site.
+For large \(N\) it fixes all pre-sampled active endpoints.
+Thus the active probability, the central binomial counts and their polynomial conditioning costs stay fixed, and the inactive residual may depend on \(N\).
+The diagonal perturbation at every path state is deterministically \(O(N^{-2\gamma})=o(b_N)\).
+The concentration of the fresh strict upper rows does not see this coordinate, and the [Dyson initialization and continuation](../claims/Yin_C_F0356_v6.md#upper-rows) use its size in the Schur equation without a centering requirement for the censored diagonal.
+At the coarser scale \(b_N\), comparison with the diagonal-free matrix still gives \(O(b_N)\) for every site block of the central spectral projection.
+The Bernoulli selector proof with moment order proportional to \(\log N\) retains arbitrary polynomial failure since \(b_N\log N\to0\).
+The leakage of the smaller \(2a\)-window outside that projection is \(O((a+N^{-2\gamma})/b_N)=o(1)\) with \(a=N^{-31/32}\).
+The [thin-window sampling and inertia estimates](../claims/Yin_C_F0356_v6.md#crossing) use this surviving positive mass and the bounds at \(a\); their block length \(\lceil N^{1/8}\rceil\) is unaffected.
+These substitutions propose a bound \(C_E N^{-1/4}+C N^{1-sp}\) for the original-law failure of the \(N^{-3}\) floor at each fixed real energy.
+If verified, the [clipped logarithm](../claims/Yin_C_F0186_v40.md#determinant) on the original centered model then gives all-size convergence in probability, dyadic almost-sure convergence and the all-size almost-sure limsup.
+This need not retain the \(N^{-1/4}\) failure rate for the original laws.
+Check the uses of the coarse projection in the complete count-conditioning argument before adopting this extension.
 
-In the diagonal flow, condition on the number of active sites and the number carrying their plus endpoint as in the [two-count construction](../claims/Yin_C_F0356_v2.md#argument).
-Permuting a uniform active set and revealing these counts reproduces the law of each state conditioned on those counts, also after averaging over the two independent endpoint draws.
-The random-matrix guard at a central state must be obtained by this average; conditioning a local law on a particular set of endpoint values would require a separate argument.
-The matrix with all physical diagonal noise removed is independent of every active/minus indicator.
-Those indicators are independent Bernoulli variables of parameter \(q\), so a fixed fraction of the restricted projector remains on the minus sites with arbitrary polynomial failure by the [matrix sampling argument](../claims/Yin_C_F0356_v2.md#negative-sites), using the centered Bernoulli selectors or independent symmetrization.
-For a deterministic state in the central range use the same polynomial cost of conditioning on the counts before taking a union over states.
-Since each realized flip is between \(cD_i/\sqrt N\) and \(CD_i/\sqrt N\), with \(D_i\) the site projection, the lower subspace mass and the positive inertia-drop trace bound use these deterministic bounds in place of a fixed flip matrix.
-For the upper trace estimate this comparison holds before averaging over the uniformly selected remaining sites, even after pre-sampling endpoint values.
-This gives a candidate extension of the \(N^{-3}\) floor and the ordinary determinant limsup at all real energies on these blocks.
-The Bernoulli projection and conditional sampling steps still need to be written in full and inspected together before adoption.
-If every diagonal is constant, no pair of support points has positive difference and this argument leaves the case open.
+At precisely two moments, the bound \(N\Pr\{|\zeta|>N^{1/2-2\gamma}\}\to0\) for fixed \(\gamma>0\) can fail.
+For instance a symmetric tail comparable at infinity to \(1/(t^2\log^2 t)\) has finite second moment and makes this quantity grow at a positive polynomial rate up to logarithms.
+The next issue there is controlling the exceptional diagonal sites in the physical projections while retaining the other sites for resampling.
 
 <a id="ehr25-fullness"></a>
 ## The covariance hypothesis in the correlated cusp local law

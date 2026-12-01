@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test selected left and right directions for the two-repeated-color quartic and compare its exterior with the proved real-law commutator cubic. |
+| priority | Restore the bottom logarithm for the two-repeated-color quartic from its two principal trims and its actual augmented exterior. |
 
 ## The full polynomial as one spectral problem
 
@@ -96,8 +96,12 @@ The [principal-trim proof](../claims/Yin_C_F0367_v2.md#argument) retains three c
 The [ordinary determinant proof](../claims/Yin_C_F0362_v5.md#commutator-exterior) then fixes \(Y\) and uses a two-channel exterior with three normal directions per restored site.
 Together they give the [full Brown limit](../claims/Yin_C_F0362_v5.md#decision-commutator-terminal-reviewed) for independent real sign inputs with zero diagonals under every cross-size coupling.
 The [full real two-moment proof](../claims/Yin_C_F0362_v6.md#decision-real-commutator-reviewed) carries the same construction through the original upper and diagonal laws, charging norm exceptions before applying each fresh-column estimate.
-For \(1+x^2y^2+yx\), the [two physical directions](../drafts/Yin_D_F0045.md#quartic-direction-test) behave differently: a nonreal near-eigenvalue separates the \(Y\) direction, while bounded deterministic blocks can align the \(X^2\) direction on an open set of nonreal parameters.
-For the two-repeated-color quartic, first test the [transverse covariance](../ledger/Yin_L_F0070_v3.md#joint-covariance) of the old near-kernels under \(Y_0\) and \(X_0^2\), using the existing oversampled independent-column estimate only before those columns have entered the tested subspaces.
+For \(1+x^2y^2+yx\), the [two physical directions](../drafts/Yin_D_F0045.md#quartic-direction-test) behave differently because bounded deterministic blocks can align the \(X^2\) direction on an open set of nonreal parameters.
+The [original-law two-rectangle estimate](../claims/Yin_C_F0367_v3.md#quartic-two-rectangles) excludes such alignment on the tested near-kernel directions.
+Retaining three directions on either side of the five-channel pencil gives [both principal trims](../claims/Yin_C_F0367_v3.md#decision-quartic-trims-reviewed) under the original real two-moment laws.
+The next step is a lower bound for the determinant of the [augmented exterior](../ledger/Yin_L_F0070_v1.md#quartic) using the same physical columns on both sides, with error probabilities sufficient for the planar terminal series.
+The [one-column calculation](../drafts/Yin_D_F0045.md#quartic-common-pair) gives a candidate positive probability of two simultaneous projected areas at a fixed node.
+Amplification across restored columns must account for the unused columns' conditional laws and the last unpaired direction when the initial gap is odd.
 The [fresh-border degree bound](../ledger/Yin_L_F0070_v3.md#fresh-border) gives a size-independent success probability once a quantitative conditional sign completion is available; such a completion and an amplification argument remain open.
 The separate [joint arithmetic calculation](../drafts/Yin_D_F0045.md) records a sufficient LCD condition after actual independent-panel differences, with its decoupling exponent and summability threshold.
 Its joint Gram and arithmetic hypotheses have not been proved for the Schur coefficients, so it remains a conditional alternative when the existing oversampled subspace argument does not apply.

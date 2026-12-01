@@ -419,7 +419,8 @@ The [isolated-root proof](../claims/Yin_C_F0356_v4.md#weak-law) now gives bounde
 The [sign-flip crossing estimate](../claims/Yin_C_F0356_v2.md#crossings) then supplies the original-law singular-value floor, and [independent review](../audits/reviews/Yin_R_F0364_v4.md#critical-shifts-whole-proof) covers both endpoints and their determinant limits.
 The [all-real-energy theorem](../claims/Yin_C_F0356_v5.md#decision-all-real-energies-reviewed) now covers Hermitian sign pencils whose common reducing blocks have scalar drift, scalar sum of squares and a positive diagonal sign difference.
 Isolation on the full algebra of each irreducible block covers the two edges where scalar stability fails.
-For bounded non-Gaussian upper laws, test [two separated portions of the actual diagonal distribution](../drafts/Yin_D_F0048.md#scalar-square-edge) that permit strictly positive flips while preserving the original law.
+The [positive support-difference theorem](../claims/Yin_C_F0356_v6.md#decision-diagonal-support-reviewed) extends the result to all-moment entry laws, including complex strict upper entries with dependent real and imaginary parts, when each block admits two diagonal support points with strictly positive matrix difference.
+Test whether [censoring large diagonal coordinates](../drafts/Yin_D_F0048.md#scalar-square-edge) preserves the limsup with a finite diagonal moment strictly above two.
 The [published cusp theorem's covariance assumption](../drafts/Yin_D_F0048.md#ehr25-fullness) excludes the correlated two-channel example.
 The [invertible sign evaluations](../claims/Yin_C_F0354_v1.md#statement) already address support, leaving the probability of a large logarithmic loss as the relevant quantity.
 

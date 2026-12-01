@@ -177,8 +177,7 @@ Finally \(h_n\log^-s_{2h_n+1}\) is at most \(N(b_{2h_n}-b_{h_n})\) plus the \(h_
 Their sum is \(O(h_n\log N)\) on the full polynomial guard, proving the adjacent loss assertion.
 
 ## Current assessment
-
-[Selected decision](#decision-quartic-trims-candidate)
+[Selected decision](#decision-quartic-trims-reviewed)
 
 ## Assessment history
 
@@ -197,3 +196,19 @@ Their sum is \(O(h_n\log N)\) on the full polynomial guard, proving the adjacent
 | support | [First color pair](#y-direction) | Rayleigh quotient comparison and deterministic \(Y\) nonalignment. |
 | support | [Two independent rectangles](#quartic-two-rectangles) | Symmetric reverse-term removal, fixed-vector two-moment small balls, spectral localization and nets for the \(X^2\) direction. |
 | support | [Retained limit](#products) | Polynomial growth cost and summable failures down to \(h_n\), initialization, scalar transfer and disk integration. |
+
+### Decision quartic-trims-reviewed
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-01T18:18 |
+| status | proved |
+| reason | Two independent rectangles exclude alignment with a narrow squared-input spectral window, and three directions on each side of a five-channel pencil recover both principal trims. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Two quartic retained logarithms](#statement) | Two original real finite-variance Wigner colors, admissible diagonal laws, arbitrary couplings, moving nonreal points and local planar limits. |
+| argument | [Conditional rectangles and five-channel volumes](#quartic-two-rectangles) | Original-law small-ball bounds on a narrow subspace, a fixed-direction min-max estimate, and the gain of one per added site. |
+| argument | [Principal product iteration](#products) | The two polylogarithmic omissions and the adjacent loss on prescribed near-full principal blocks. |
+| dependency | [Rectangular singular-volume inequality](Yin_C_F0366_v1.md#statement) | Product bound for the selected three incoming and three outgoing directions. |
+| review | [Independent quartic trim review](../audits/reviews/Yin_R_F0375_v3.md#quartic-trims-whole-proof) | Complete principal-trim proof and all reflected rectangular inputs. The bottom block of the ordinary determinant remains open. |
