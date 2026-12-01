@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Resolve the quadratic and multiword cases beyond the ordered Brown theorem, test pencils whose coefficient frame is degenerate, and obtain ordinary real-axis determinants for the critical integer model. |
+| priority | Treat single mixed words and further color orders in the Brown problem, extend positive-frame and degenerate-frame pencils to the remaining supports, and generalize the true sign projection beyond the critical product. |
 
 ## Current allocation and discriminating tests
 
@@ -36,7 +36,8 @@ The [three-dimensional substitution](../claims/Yin_C_F0362_v17.md#decision-three
 The [full-input radial comparison](../claims/Yin_C_F0362_v18.md#decision-radial-original-reviewed) restores arbitrary original diagonals for the two-factor family and a nonempty open ordered family.
 The [complex ordered comparison](../claims/Yin_C_F0362_v20.md#decision-complex-rectangle-reviewed) covers the entire top-corner-nonzero class in total degree at least three. Investigate the quadratic boundary and more general word orderings.
 For F0014 the [uncapped integer product](../claims/Yin_C_F0373_v22.md#decision-all-heights-reviewed) now has its ordinary determinant comparison at every prescribed nonreal point.
-Move the critical-product investigation to zero and the remaining real points, where the free polynomial can have spectrum.
+The [real-axis comparison](../claims/Yin_C_F0373_v24.md#decision-all-real-reviewed) closes the same critical model at every prescribed complex point.
+Test whether conditioning on all but one color gives a comparable small-space estimate in another scalar polynomial or its affine linearization.
 The [critical product off both axes](../claims/Yin_C_F0380_v2.md#decision-off-axis-reviewed) now has its full ordinary lower comparison under the original laws.
 At the imaginary unit the [certified pulse](../claims/Yin_C_F0380_v1.md#decision-pulse-certificate-reviewed) has exactly two simple real resonances.
 For F0013, the [two-plane commutator comparison](../claims/Yin_C_F0376_v14.md#decision-two-complex-planes-reviewed) uses a particular finite pivot at zero.

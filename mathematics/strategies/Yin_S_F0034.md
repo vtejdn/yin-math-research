@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Determine the ordinary determinant of the critical integer product at prescribed real points, starting with the two factors at zero and a common sequence of dimensions. |
+| priority | Transfer the true conditional sign projection and the large-entry restoration from the solved critical product to further polynomial models at prescribed spectral points. |
 
 ## Real roots of an indefinite finite model
 
@@ -114,4 +114,6 @@ The [growing sign matching](../claims/Yin_C_F0373_v17.md#decision-matching-signs
 The [finite-dimensional cluster test](../claims/Yin_C_F0373_v18.md#decision-cluster-contour-reviewed) allows any fixed number of low directions when their compressed entry perturbation has the stated winding and boundary floor.
 The [tight count and final sign draw](../claims/Yin_C_F0373_v20.md#decision-true-imaginary-reviewed) establish the original-law ordinary comparison at the imaginary unit.
 The [exact reciprocal cubic calculation](../claims/Yin_C_F0373_v22.md#decision-all-heights-reviewed) extends it to every prescribed nonreal point.
-At zero the ordinary determinant factors exactly. Control the second factor \(XY+YX+ZYZ\) at zero on sizes where the first factor \(2+X\) already attains its free logarithm.
+At zero the [factor argument](../claims/Yin_C_F0373_v23.md#decision-true-zero-reviewed) controls both \(XY+YX+ZYZ\) and \(2+X\) on the same sizes, including the whole dyadic sequence.
+For nonzero real shifts the [true sign projection and six-channel comparison](../claims/Yin_C_F0373_v24.md#decision-all-real-reviewed) now establish the ordinary limit even in the free spectrum.
+Identify which part of the argument applies when a different polynomial is linear in an independent original color. In particular test the rank of the resulting conditional map and the size of its possible low directions.

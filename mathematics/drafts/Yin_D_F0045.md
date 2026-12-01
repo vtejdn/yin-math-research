@@ -1437,6 +1437,125 @@ This gives the exact invertible original target \(\left(\begin{smallmatrix}0&1\\
 For the inner one-dimensional regular row the symmetric \(R\)-entry alone has independent original and conjugate node margins by its nonzero simple commuting residue; the initial inner direction is purely linear.
 The [unchanged physical estimates of the quadratic theorem](../claims/Yin_C_F0362_v21.md#return) now handle the genuine finite diagonal in the only remaining coalescent branch.
 
+<a id="one-sided-shifted-product"></a>
+## The product of two independently shifted Wigner colors
+
+For \(P=(Y+s)(X+t)=VU\), \(U=X+tI,\ V=Y+sI\), take the genuine cyclic pencil
+\[
+ L_w=\begin{pmatrix}U&I\\wI&V\end{pmatrix}.
+\]
+Exchanging its two block columns gives a unit root pivot and scalar complement \(w-VU\).
+Thus finite and free ordinary logs at physical normalization \(1/N\) coincide with those of the product minus \(wI\), up to a constant determinant of modulus one.
+Work on compact node patches away from \(w=0\); the removed disk can be handled by the usual planar area and log bounds.
+For \(R=(VU-w)^{-1}\), ordinary elimination gives
+\[
+       G_{11}=RV,\quad G_{12}=-R,\quad
+       G_{21}=-w(UV-w)^{-1},\quad G_{22}=UR .
+\]
+Both diagonal entries are invariant under reversal as rational functions of \(x,y\), by the two cyclic inverse identities.
+The physical edge maps are diagonal with the two independent raw color columns, and before the fixed spectral gauge the return uses their genuine adjoints.
+
+On the original polynomial norm guard, a unit near-right-kernel vector \((f_1,f_2)\) with inverse-polynomially small residual satisfies \(f_2=-Uf_1+O(\mathrm{res})\) and \(wf_1=-Vf_2+O(\mathrm{res})\).
+Both channel norms are at least \(cN^{-2}\) on the compact patch; the adjoint equations give the analogous bound for a near-left-kernel vector.
+Each constituent channel also has an inverse-polynomial floor *outside sparse physical sets*, on either singular frame.
+To check the first channel, divide through by its norm, use the two graph equations, and suppose the resulting \(u\) is concentrated to polynomial accuracy on a set of at most \(N/\log^2N\) old sites.
+Take a polynomial mesh of all such unit sparse complex vectors; together with the location choices its size is \(\exp(O(N/\log N))\).
+Freeze \(X\) and note that \(v=(X+t)u\) is fixed on each mesh vector. For an adjoint test use \(X+\bar t\).
+Any near-solution of \((Y+s)v=wu+o(1)\) requires \(\|v\|\gtrsim N^{-2}\) on the original norm guard, since \(|w|\) is fixed away from zero.
+For each fixed deterministic \(v\ne0\) and target the probability that \(Yv\) is within a sufficiently small fixed multiple of \(\|v\|\) of that target is \(O(e^{-cN})\).
+Indeed choose one of two complementary half-site sets carrying a fixed fraction of \(\|v\|\), expose all variables except the cross rectangle, and restrict to the other half of the rows.
+The independent rows of the remaining true rectangular difference have variance \(2\|v_I\|^2/N\) and uniformly integrable normalized squared norms by bounded truncation and the bounded fourth-moment calculation for independent sums.
+The independent copy and a row small-ball bound then give an exponential lower tail even after any translation, using the same fixed-accuracy rectangle estimate for the actual upper or conjugate positions.
+This beats the sparse mesh; the polynomial residual and sparse-approximation thresholds may be chosen successively to absorb the two \(O(N^2)\) operator losses and the first channel norm.
+The second channel follows after interchanging the two colors and reversing the scalar product.
+The adjoint test changes the order and conjugates the shifts, and obeys the same two independent-color argument.
+This provides both whole-space floors and simultaneous punctures for all the \(O((hK)^2)\) labels used below.
+
+The two long singular-product trims of \(L_w\) use the \(2+2\) reflected borders.
+For any unit new auxiliary direction \(e\) on an old low subframe, the formal input map has squared adjoint norm
+\(|e_1|^2\|f_1\|^2+|e_2|^2\|f_2\|^2\) on every unit old combination, hence an inverse-polynomial floor.
+The original real supported projection transfer, finite-dimensional channel nets, norm guards and high-deficit alternative of using the old moderate values give a gain of four retained values on adding two coordinates.
+The initial \(N/\log^3N\) prefix comparison uses the polynomial small singular counts for a compact full affine pencil and its two-moment finite initialization, as in the [original trim assembly](../claims/Yin_C_F0367_v5.md#assembly); the unit swap pivot keeps the formal polynomial full even at \(w=0\).
+The scalar/pencil trimmed values differ only by \(O(h\log N/N)\) at the \(h,2h\) endpoints via the finite unit-pivot polynomial multipliers and the omitted-factor inequality.
+
+Except when both input upper lines are purely imaginary and \(s=t=0\), there are two separate node-supported tests for the terminal, using a same-color bilinear pair on each of the two channels.
+For the first one use only two \(X\) probes on different panels, giving a multiple of \(E_{11}\) by the actual matrix \(G_{11}\); use only two \(Y\) probes for \(E_{22}\) from \(G_{22}\).
+At commuting points \(uv=w\ne0\) both numerators are nonzero and the unwanted distinct or conjugate node levels are excluded as in the complex-coefficient proof.
+For two standard axes a nonidentity sign always changes the commuting product except when both signs are minus and both shifts vanish.
+Real inputs with two positive signs have exact same-variable transpose and both palindrome terms coincide.
+A distinguishable color with an independently variable formal companion always changes the top commuting product along suitable radial slopes.
+Every true signed relation that needs restoration of a genuine diagonal is consequently separately scalar by the [radial separation proof](../claims/Yin_C_F0362_v18.md#finite-identities), applied to the two scalar diagonal observations.
+Their radial sizes are \(O(1/|u|)\) at the large central radial parameter \(u\), since the top physical product is invertible at a generic direction.
+Thus each single-color matched scalar has independent positive-fraction panel margins across all nodes and conjugates, sufficient for its own two-panel estimate, and the prescribed diagonal targets are uniformly available.
+There is no need to identify the joint zero relations involving the mixed \(G_{12},G_{21}\) kernels.
+
+For the simultaneous initial group use one active channel \(e_1\) at \(r\le2h\) actual sites in each of forty predetermined groups, with the two early linear slots in color \(X\).
+The first-component puncture on both old SVD frames and a single supported formal probe at each site give both projected old volumes of modulus at least \(N^{-Cr}\).
+One late pair at that site uses only the \(Y\) color to prescribe \(E_{22}\).
+Kill the true ordered mixed entries from both raw colors against the earlier probes and retain them exactly through maximum-volume sparsification.
+The signed-gap suppression, per-site degree four, \(N^{-2}\) raw normalization and the original reverse coefficient experiment give the same conditional \(N^{-1/8+o(1)}\) failure per group and \(N^{-Ch^2}\) initial width.
+Pre-expose the links and diagonals among all omitted sites before testing their original-to-old columns.
+
+At a regular site with degree-four determinant choose two separate \(X\) panels and two \(Y\) panels, fixing the inactive color on each panel.
+After the four differences the term which pairs the two \(X\) panels together and the two \(Y\) panels together is the product of their matched \(G_{11}\) and \(G_{22}\) real bilinear scalars at that node.
+All the other pairings contain the last \(Y\) vector against an image of one of the previously exposed \(X\) vectors under a true ordered cross matrix, hence can be annihilated in the last-panel output by projecting off the span of these finitely many already fixed vectors.
+The projected Fourier induction in the [physical multi-node polarization proof](../claims/Yin_C_F0363_v4.md#polarization) now needs the single-color coefficient margins only for the current matched diagonal entry.
+Earlier differences use the functions of each genuine supported site and one actual reflected coordinate; no replacement of the physical matrix by independent non-Hermitian edges is involved.
+With a fixed sufficiently large number of separated nodes this gives the same summable good-area comparison for all regular prefixes in each of the prescribed orders.
+
+<a id="one-sided-pure-imaginary"></a>
+## The unshifted product with two purely imaginary upper laws
+
+For \(s=t=0\) with both strict-upper colors purely imaginary, left multiply the cyclic pencil by \(\operatorname{diag}(1,-1/w)\) and use
+\[
+    T_w=\begin{pmatrix}X&I\\-I&-Y/w\end{pmatrix}.
+\]
+This shifts the full normalized log by \(-\log|w|\) for the pencil and its free comparison equally.
+At each near-full principal prefix with \(j=O(h)\) singular values omitted, this fixed channel change differs from the full determinant factor by at most \(O_w(j)\) in the top log; the triangular scalar pivot remains exact.
+The off-diagonal physical borders of \(T_w\) are negatives of ordinary transposes, even when genuine real diagonal noise is present, because the two original strict-upper entries are purely imaginary.
+
+If both real diagonals vanish, \(T_w^\mathsf T=-T_w\) identically for each prefix.
+Its singular values have even multiplicity and it has a unitary skew-Takagi congruence with \(2\)-by-\(2\) singular pairs: on a positive \(s^2\)-eigenspace of \(T^*T\), the map \(v\mapsto \overline{Tv}/s\) is antiunitary with square \(-I\), using \(\bar T=-T^*\); a zero space is even since a complex skew matrix has even rank and dimension \(2n\).
+Hence the largest strict old gap has even bottom dimension \(r\).
+Use \(l=r/2\) initial sites with both new channels active and no late slots.
+In the left Takagi pairing \(V^\mathsf T\mathcal Z(g)\) its two columns use independently \(g_x,g_y\) and the two old physical components.
+After the four disjoint bases per site and alternative are reserved, the punctures on each component of *every* low unit combination allow successive scalar perpendicular tests in these two colors, giving a square old volume at least \(N^{-Cr}\).
+The returning data are exact negative transposes, so the zero-bottom polarized coefficient with four early slots per site is the square of this determinant up to a fixed nonzero factor.
+The nonzero small skew bottom can either be put into its independent \(2\)-by-\(2\) canonical blocks or permuted by one fixed row-unitary into its singular diagonal after choosing the gap.
+Restoring each used small entry still forces an additional early--early quadratic covered by the same gap bound.
+For a regular principal addition the true \(2\)-square Schur correction is skew.
+Its determinant is the square of its \(12\)-entry, whose top part is a single bilinear test of the two independent physical color columns with raw kernel \(G_{12}\).
+At commuting points it is \(w/(xy-w)\), using this gauge.
+The original and conjugate node families are separated by distinct \(w,\bar w'\); both true axes change sign on conjugation and the commuting product does not.
+The two-panel Fourier comparison thus works directly for that scalar off-diagonal entry, with its threshold squared for the true determinant.
+
+If at least one original diagonal has positive variance, write \(D_x,D_y\) for the two independent raw real diagonal arrays and \(\delta=N^{-1/2}\).
+The gauge yields exactly
+\[
+       T_w+T_w^\mathsf T=2\delta D'_w,\qquad
+       D'_w=\operatorname{diag}(D_x,-D_y/w).
+\]
+Thus for \(G=T_w^{-1}\) one has \(G+G^\mathsf T=2\delta G D'_w G^\mathsf T\).
+The same-color physical matched kernel on each channel is, up to its fixed nonzero phase factors, \(\delta\) times the \(ii\) entry of \(G D'_w G^\mathsf T\).
+In the signed zero-diagonal tracial limit the latter is \(-\sum_j m_j G_{ij}D_jG_{ji}\), \(m_1=1,\ m_2=-1/w\).
+The centered independent raw diagonals commute with the fast label algebra and are jointly free from the two ordinary semicircular axes by the original colored tree limit.
+Repeating the [duplicated coarse tensor argument](#quadratic-coalescent-diagonal) separates every raw diagonal of positive variance: the two-color \(L^2\) contraction has the diagonal covariance matrix of their independent original centered laws.
+For a fixed \(i\) and any such \(j\), the tensor coefficient is \(-m_j G_{ij,L}G_{ji,R}\) at two independent formal semicircular-point copies.
+The four commuting entries of the free inverse are
+\[
+             \frac1{w-xy}\begin{pmatrix}-y&-w\\ w&w x\end{pmatrix}.
+\]
+Each \(G_{ij,L}\) has a nonzero simple pole at any generic \(x_Ly_L=w\ne0\), while \(G_{ji,R}\) can be kept nonzero away from its own pole.
+Independent copied variables and other or conjugate selected nodes have zero original residue there.
+This proves full real/imaginary node independence for the normalized same-color kernel in each separate physical channel, with the true fixed-rank corrections and fixed-height comparison treated before dropping their scaled error ranges.
+The singular-volume construction can now prescribe initial \(E_{22}\) with coefficient of order \(\delta\), and each regular same-color matched entry at that same scale.
+For \(r=O(h)\) initial sites the extra \(\delta^r\) loss is \(N^{-O(h)}\), within the gap and coefficient budgets; enlarge the fixed gap exponent before the tests.
+In the regular four-panel test there are exactly two same-color matched pairs. Dividing the final differenced determinant by \(\delta^2\) makes their desired product the product of the two normalized scalars, while the nuisance terms still lie in the same fixed-dimensional spans of the true cross images.
+Those are projected away before the output small-ball test, independently of their amplitudes.
+Equivalently the two original one-pair width thresholds each acquire the one extra factor \(\delta\).
+The Fourier probabilities and the summability in the number of nodes are unchanged at the correspondingly smaller inverse-polynomial determinant threshold.
+The original matching and planar terminal proof then gives the one-sided unshifted product as well; this remains a candidate pending independent verification of the full one-sided construction.
+
 ## A conditional multi-panel estimate
 
 First fix an old block.

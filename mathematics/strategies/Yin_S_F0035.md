@@ -112,6 +112,7 @@ The [two-dimensional terminal proof](../claims/Yin_C_F0362_v12.md#decision-two-d
 The [mixed-axis theorem](../claims/Yin_C_F0362_v14.md#decision-anisotropic-mixed-reviewed) covers any planar covariance beside an actual real or zero-diagonal imaginary color.
 The [radial separation proof](../claims/Yin_C_F0362_v18.md#decision-radial-original-reviewed) now covers the two-factor family for the complete original input model, and gives a coefficient-open ordered family uniform over the laws.
 The [full complex ordered theorem](../claims/Yin_C_F0362_v20.md#decision-complex-rectangle-reviewed) covers every nonzero highest corner and reversed-word coefficient in total degree at least three.
-At total degree two analyze the signed denominator coincidences and the exact effect of genuine diagonals.
+The [genuine diagonal comparison](../claims/Yin_C_F0362_v22.md#decision-true-diagonal-quadratic-reviewed) resolves the total-degree-two case with both mixed words present.
+Investigate a single mixed word with an affine drift, then determine which further word orderings can be observed through the actual rows.
 The separate [joint arithmetic calculation](../drafts/Yin_D_F0045.md) records a sufficient LCD condition after actual independent-panel differences, with its decoupling exponent and summability threshold.
 Its joint Gram and arithmetic hypotheses have not been proved for the Schur coefficients, so it remains a conditional alternative when the existing oversampled subspace argument does not apply.
