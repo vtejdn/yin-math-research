@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Restore the ordinary determinant when both powers exceed two, starting with the mixed directions of the cubic power in each color. |
+| priority | Extend the ordered polynomial comparison to complex Hermitian input laws and determine which coefficient arrays admit the two terminal residue tests. |
 
 ## The full polynomial as one spectral problem
 
@@ -106,6 +106,8 @@ The [terminal theorem for one power two](../claims/Yin_C_F0362_v8.md#decision-on
 For \(p,q\ge3\), test the [augmented matrix at \(q=3\)](../drafts/Yin_D_F0045.md#two-high-powers-exterior) on its actual mixed directions, and determine whether each possible terminal deficit can be restored.
 The [calculation for a full initial site](../drafts/Yin_D_F0045.md#many-power-initial-volume) supplies the right-sided estimate after deleting coordinates.
 The [double-cubic example](../claims/Yin_C_F0377_v1.md#decision-mixed-area-obstruction-reviewed) makes the left mixed determinant identically zero despite all the pure-power estimates.
-Test the alternative that uses two pure directions and completes the remaining directions with the residues of the actual Schur complement, including the partially filled final site.
+The [terminal comparison for all powers](../claims/Yin_C_F0362_v9.md#decision-all-powers-reviewed) uses pure directions and completes the remaining directions with the actual Schur residues.
+The [generic ordered-array theorem](../claims/Yin_C_F0362_v11.md#decision-generic-ordered-reviewed) supplies both terminal tests for a nonempty open set at each bidegree with real input laws.
+For a complex upper law, track the two real components of each original draw together when the reflected entry is revealed.
 The separate [joint arithmetic calculation](../drafts/Yin_D_F0045.md) records a sufficient LCD condition after actual independent-panel differences, with its decoupling exponent and summability threshold.
 Its joint Gram and arithmetic hypotheses have not been proved for the Schur coefficients, so it remains a conditional alternative when the existing oversampled subspace argument does not apply.

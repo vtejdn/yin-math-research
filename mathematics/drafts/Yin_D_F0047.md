@@ -440,217 +440,107 @@ With zero error the same argument gives uniqueness for any other exact positive 
 This replacement computes the conditional mean to a much smaller scale than (8) but does not estimate the number or logarithmic loss of its near-zero compressed modes.
 
 <a id="offsite-count"></a>
-## Spectral separation of the retained matching pairs
-
-For each fixed nonreal point the [off-diagonal count and deep clipping estimate](../claims/Yin_C_F0373_v10.md#offsite-count) hold for the original untruncated matrix.
-At \(i\) the [matching comparison](../claims/Yin_C_F0373_v10.md#matching-restoration) also permits removal of all colliding and very large tail edges for an ordinary lower bound.
-We refine the latter comparison by selecting additional edges using only the bounded background and the flag locations.
-The resulting entire coupling between different local pairs has polynomially small operator norm.
-This permits elimination of every pair whose individual matrix has a spectral gap at the chosen polynomial singular scale.
-
-Fix \(z=i\), use the small \(K=K_i\) of the physical comparison, and put \(T=K\sqrt N,\ L=\log^2(N+3),\ T'=L\sqrt N\).
-Take the independent base integer \(M^0\) on each edge conditional on \(|M|\le T\), the independent Bernoulli flags, and the independent flagged tail integers as in the [original sampling construction](../claims/Yin_C_F0373_v10.md#offsite-count).
-When suppressing a flagged edge in this argument retain its independent base integer rather than putting it at zero.
-All resulting reference matrices therefore still have integer first-color numerators.
-The bounded base \(P_0=(2+X_0)(X_0Y+YX_0+ZYZ)\) and its inverse at \(i\) satisfy the uniform guards before any flags are chosen.
-Its ordinary logarithm tends to \(u(i)\) in probability and almost surely along the dyadics under every coupling.
-Indeed on this representation the first color differs from the original zero-at-flag truncation only on \(J=O(\sqrt N)\) edges outside dyadically summable failures.
-The difference of the physical polynomials has rank at most \(6J\).
-Both physical operators at \(i\) and their inverses are uniformly bounded on the respective base and [zero-at-flag guards](../claims/Yin_C_F0373_v9.md#physical-tail-space).
-Integrating the rank inequality against a log clipped on this common compact interval shows their normalized ordinary logarithms differ by \(O(J/N)\), and the zero-at-flag log already tends to \(u(i)\).
-
-First suppress all edges touching another flag.
-The remaining flagged edges form a matching.
-Its endpoint set \(S\), conditional on its cardinality \(s\), is uniform among the \(s\)-element sets by invariance of the independent flag graph under every permutation of the vertices.
-It is independent of the entire bounded base including both other colors.
-There are \(s\le C_K\sqrt N\) sites except with exponentially small probability on the \(\sqrt N\) scale by the binomial bound for the full edge count.
-On a good base use the finite list of full matrices \(B\) whose brackets appear in the [three-row compression](../claims/Yin_C_F0373_v10.md#offsite-count).
-Their operator norms are at most \(C_K\).
-For this experiment one may declare every edge unused if the base guard or the count guard fails and charge that entire event separately.
-
-Let \(\theta=N^{-1/8}\).
-Mark a matching edge for suppression if one of its endpoints is incident, within \(S\), to an off-diagonal entry of modulus greater than \(\theta\) of any \(B\) in the list.
-For fixed \(B\) and \(s\le C_K\sqrt N\), a specified ordered pair of distinct sites is in \(S\) with probability \((s)_2/(N)_2\le C_K/N\), where \((n)_j\) denotes the falling factorial.
-Thus the expected number of these additional edges on the guards is \(O_K(\theta^{-2})=O_K(N^{1/4})\): each large entry in the sample marks at most two edges and \(\sum_{ij}|B_{ij}|^2\le C_KN\).
-Call the remaining matching endpoints \(S'\).
-The selection of these suppressed edges is independent of every tail draw conditional on the full base and flag graph.
-
-Here a fourth moment gives the needed uniform operator bound.
-For each fixed \(B\) let \(H\) have just its off-diagonal entries of modulus at most \(\theta\), with all other entries zero.
-Every row and column has squared Euclidean norm at most a constant.
-The discarded large-entry matrix has absolute row and column sums at most \(C_K/\theta\), so the Schur test gives \(\|H\|\le C_K/\theta\).
-For \(H_S\) its principal compression to the uniform \(S\), expand \(\operatorname{Tr}(H_S H_S^*)^2\) in cycles
-\[
-  H_{ij}\overline H_{kj}H_{kl}\overline H_{il}.
-\]
-Adjacent vertex equalities vanish.
-For cycles on two sites the total over all labels is \(\sum_{i\ne j}|H_{ij}|^4\le C_KN\theta^2\).
-On three sites either \(i=k\) or \(j=l\).
-In either case all summands are nonnegative and their sum is at most \(C_KN\) by the squared row and column bounds.
-The sum over four distinct sites is real and at most the unrestricted trace, since the omitted two- and three-site terms are nonnegative.
-The unrestricted trace is at most \(\|H\|^2\|H\|_{\rm HS}^2\le C_KN\theta^{-2}\).
-The sampling factor for \(d\) distinct sites is \((s)_d/(N)_d\le C_K N^{-d/2}\).
-Consequently
-\[
- \mathbb E[\|H_S\|^4\mid s,\mathrm{base}]
- \le C_K\{\theta^2+N^{-1/2}+N^{-1}\theta^{-2}\}
- \le C_K N^{-1/4}.
-\]
-With failure \(O_K(N^{-1/8})\) the finite list obeys \(\|H_S\|\le N^{-1/32}\) simultaneously, by Markov.
-On \(S'\) the full off-diagonal part of each compressed \(B\) agrees with the further principal compression of \(H_S\), so its norm has this same bound.
-No independence of \(S'\) from \(B\) is used.
-
-Keep an edge in this remaining matching at its actual tail value if \(|M|\le T'\), otherwise at its base value.
-Denote by \(P_{\rm keep}\) the resulting physical operator.
-The stepwise ordinary restoration from \(P_{\rm keep}\) to \(P\) first puts back all suppressed geometry-selected or collided edges with \(T<|M|\le T'\), then all edges with \(|M|>T'\).
-Both steps condition on the complete base and the flag graph, and additionally on the interval labels and the already used true entries.
-The remaining coordinates in either interval are independent and have the indicated conditional signed integer law.
-For the determinant polynomial in the raw entry, the comparison denominator is its value at \(M^0\), which is nonzero at \(i\) in every partial integer configuration.
-A drop by \(N^{-48}\) requires membership in some disk \(|m-w|\le N^{-4}|w-M^0|\), for at most twelve roots.
-Because \(|M^0|\le T<|m|\), this event is contained in \(|m-w|\le4N^{-4}|w|\) for large \(N\), by the triangle inequality.
-The [two interval concentration bounds](../claims/Yin_C_F0373_v10.md#matching-restoration) apply.
-Their union over the moderate restoration costs \(O_K((1+N^{1/4})(N^{-4}+T^{-1}))\), and over the upper restoration costs \(O_K(N^2(T')^{-3}(N^{-4}+(T')^{-1}))\).
-The number of restored entries times \(48\log N/N\) tends to zero in probability and almost surely on dyadics by the same expectations and Markov.
-The upper failure \(O(L^{-4})\) and the other polynomial failures are dyadically summable.
-Thus \((N^{-1}\log|\det(P_{\rm keep}-i)|-U_N(i))_+\) tends to zero in both senses.
-The selective removal does not apply after conditioning on whether an actual tail value produces a small local singular value.
-
-Use \(S'\) for the exact reduced determinant \(F\) of \(P_{\rm keep}-i\) relative to \(P_0-i\), and write \(D\) for the corresponding matrix in which each compressed base operator is replaced by its diagonal.
-It is the direct sum of \(6\)-dimensional matrices \(D_e\) over the remaining matching edges.
-An upper draw beyond \(T'\) gives increment zero and \(D_e=I_6\).
-The norm of the matching increment is at most \(C_K L\).
-Telescoping the three row blocks in operator norm on the preceding guard now gives
-\[
-             \|F-D\|\le C_K(1+L)^2N^{-1/32}\le\delta=N^{-1/40}
-\]
-for sufficiently large \(N\).
-Put \(r=N^{-1/80}\) and let \(\mathcal R=\{e:s_{\min}(D_e)\le r\}\), with \(\mathcal G\) its complement in this matching.
-Conditional on the entire base and graph the matrices \(D_e\) depend on separate original signed tail draws.
-The isolated-block determinant argument gives, uniformly,
-\[
- \Pr(e\in\mathcal R\mid\mathrm{base,graph})
- \le C_K\{(r(1+L)^{10})^{1/12}+T^{-1}\}.
-\]
-Here the determinant degree is at most twelve and the other five singular values are each at most \(C_K(1+L)^2\).
-Consequently \(|\mathcal R|\le N^{1/2-1/2000}\) outside vanishing and dyadically summable probabilities on the previous guards, since the conditional mean is \(O_K(N^{1/2-1/960}\log^{5/3}(N+3)+1)\).
-
-In the direct sum indexed by \(\mathcal G,\mathcal R\), \(F_{\mathcal G\mathcal G}\) has singular floor \(r-\delta\ge r/2\), and the off-diagonal rectangles have norm at most \(\delta\).
-The exact remaining matrix is
-\[
-   C_{\mathcal R}=F_{\mathcal R\mathcal R}
-    -F_{\mathcal R\mathcal G}(F_{\mathcal G\mathcal G})^{-1}F_{\mathcal G\mathcal R},
- \qquad
- \|C_{\mathcal R}-D_{\mathcal R\mathcal R}\|\le\delta+2\delta^2/r .
-\]
-An empty block has determinant one and needs no inverse on a nonzero space.
-The absolute log determinant of \(F_{\mathcal G\mathcal G}\) is \(O_K(\sqrt N\log N)\) from the singular floor, its \(O_K((1+L)^2)\) norm and its dimension.
-Thus the remaining normalized downward loss for \(P_{\rm keep}\) is exactly \(-N^{-1}\log|\det C_{\mathcal R}|\) up to a term tending to zero in the two modes above.
-Its positive log contribution is bounded by \(O_K(\sqrt N\log N)/N\).
-This identifies a smaller Schur complement of explicit, independently tested local pairs on which controlling the negative logarithm suffices for the original lower bound.
-
-There is a quantitative obstruction to recovering the full ordinary result just by counting these pairs.
-Write \(p_e=\Pr(e\in\mathcal R\mid\mathrm{base,graph})\).
-Conditioning on their identities also conditions each remaining raw draw on its own local failure set.
-One can start with all those entries set to their base values and keep the nonresonant values unchanged.
-The resulting local blocks at the replaced pairs become identities; the uniform off-diagonal operator estimate and all other local floors persist for this entire matrix.
-Its normalized log therefore tends to \(u(i)\) by the base comparison, even if the remaining pairs have been assigned arbitrarily within their nonresonant sets.
-Restoring the actual resonant entries one by one after revealing their indicators costs at most \(\min(1,C_K(N^{-4}+T^{-1})/p_e)\) per retained resonant pair with \(p_e>0\), by the integer polynomial test at \(M^0\).
-The possible cumulative correction outside these failed steps is \(O(\sqrt N\log N/N)\).
-After averaging over the independent indicators, the resulting conditional union cost is bounded by
-\[
-        C_K\sum_{e\ {\rm retained}}\min\{p_e,T^{-1}\}.
-\]
-Thus vanishing expectation of this explicit restricted sum on the base, graph and compression guards is sufficient for vanishing marginal lower-deficit probability, also along any deterministic subsequence for the corresponding limsup question.
-The cardinality bound from the larger radius \(r\) alone still allows order one for that sum.
-Neither the Schur estimate nor a conditional tail law concentrated on a local failure set proves a microscopic bound on the remaining determinant.
-
-
 <a id="single-spike-cubic"></a>
-## A real zero of the limiting one-pair determinant
+<a id="square-size-phases"></a>
+<a id="true-root-phases"></a>
+## From local pairs to deterministic windows in the original integers
 
-The uniform background at \(i\) already obstructs excluding all possible real tail increments by a fixed lower bound.
-This can be seen with an exact linearization of a single restored edge, which also halves the one-edge degree bound.
-For real symmetric finite inputs write \(A=2+X_0,\ B=X_0Y+YX_0+ZYZ,\ R=(AB-i)^{-1},\ R'=(BA-i)^{-1}\) on the base guard.
-The two-channel matrix and its inverse are
-\[
-  K=\begin{pmatrix}B&I\\ iI&A\end{pmatrix},\qquad
-  K^{-1}=\begin{pmatrix}RA&-R\\-iR'&BR\end{pmatrix}.
-\]
-Indeed \(BR A=I+iR'\), and the other blocks follow from the inverse equations.
-The polynomial identity \(\det K=\det(AB-i)\) follows first at invertible \(B\) by a Schur complement and then by continuity.
-For a real unit \(v\), an increment \(X_0\mapsto X_0+t vv^{\mathsf T}\) changes \(K\) by \(t U J U^{\mathsf T}\), where
-\[
- U=((v,0),(Yv,0),(0,v)),\qquad J=\begin{pmatrix}0&1&0\\1&0&0\\0&0&1\end{pmatrix}.
-\]
-The ratio of determinants is exactly \(\det(I_3+tJ U^{\mathsf T}K^{-1}U)\).
-For a reflected physical edge use both coordinate columns at its endpoints in place of \(v\) and replace \(J\) by \(J\otimes W\), \(W=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)\), using feature-first ordering.
-The exact ratio has degree at most six in its one normalized increment, also when the other original integer coordinates have arbitrary values and the starting determinant is nonzero.
-No independent draw replaces the occurrence of \(Y\) in these columns.
+The [selected-pair comparison](../claims/Yin_C_F0373_v11.md#schur) bounds the full coupling between the geometrically retained pairs, and the [single-pair computation](../claims/Yin_C_F0373_v12.md#cubic) identifies its homogeneous determinant \(Q(t)=p(t)p(-t)\).
+The [true sequential phase criterion](../claims/Yin_C_F0373_v12.md#true-root-phases) still requires control on microscopic windows in raw lattice coordinates.
+The following reduction identifies deterministic normalized-entry neighborhoods in the original matrix that suffice to carry an ordinary deficit.
+It uses only fixed-precision convergence at the single-pair step.
 
-For a uniform pair of distinct endpoints independent of the bounded conditional-small base, each of the \(2\)-square coordinate blocks in \(U^{\mathsf T}K^{-1}U\) tends in probability to the corresponding free trace times \(I_2\).
-Here and below the window for this convergence is fixed.
-We give details because \(K^{-1}\) is non-Hermitian and the upper tail cutoff grows in raw units.
-On the base guards the physical inverse can be approximated in operator norm to any fixed precision by a fixed noncommutative polynomial: approximate \(x^{-1}\) uniformly on the compact positive interval containing the spectrum of \((AB-i)^*(AB-i)\) and right multiply by \((AB-i)^*\).
-The same construction works for the free triple, whose inverse is bounded by the cyclic identity at \(A=2+s_x\ge0\), and for the transposed inverse.
-All exterior factors are uniformly bounded on the guards.
-Given a fixed word, compare \(X_0\) to \(X^{(h)}\) formed by keeping the entries of the coupled original \(X\) with raw magnitude at most a fixed \(h\) and zeroing the others.
-For \(h<T\), the expected normalized squared Hilbert--Schmidt difference is at most \(C\{\mathbb E[|M|^2\mathbf1_{\{|M|>h\}}]+\Pr(|M|>T)\}\).
-At a flag only the independent conditional-small base contributes; at unflagged coordinates the original and base coincide.
-The norm of \(X^{(h)}\) is at most three with probability tending to one for each fixed \(h\), by the [symmetric bounded-core walk estimate](../claims/Yin_C_F0373_v5.md#core-norm) with variance at most that of the original.
-Thus telescoping the word controls its mean squared error at a uniformly sampled diagonal site on joint norm guards by a constant times the displayed bound.
+<a id="deterministic-bands"></a>
+## Ordinary logarithm after removing the resonant integer bands
 
-For bounded fixed raw laws the diagonal entry of each word at a specified site tends in probability to its free trace with the corresponding first-color variance.
-In the usual anchored walk expansion the graph of any contributing walk is connected; nonzero terms require each independent colored edge to occur at least twice.
-For length \(k\) only trees with \(k/2\) distinct edges used twice can contribute in the limit, because one label is fixed and the denominator is \(N^{k/2}\).
-Their returning traversal pairs are the color-respecting noncrossing pairs, with the appropriate entry variances.
-Loops and different colors on the same pair cannot enter a leading tree term.
-For the variance two walks with independent edge sets have zero covariance, even if they share the fixed vertex.
-A shared edge in a tree of leading size would have to be traversed twice by each of the two closed walks using it, contradicting total multiplicity two on that edge.
-The finite remaining walk patterns vanish as powers of \(N\) for bounded raw variables.
-Letting \(h\to\infty\) recovers variance one; the fixed free word traces then converge by the same pairing formula.
-Finally the off-diagonal entry at the uniform distinct pair vanishes in probability since the squared Hilbert--Schmidt norm of each bounded block on the base guard is \(O(N)\).
-This proves the asserted compressed convergence by fixing the polynomial approximation precision before passing to the dimension limit.
-The endpoints of a uniform edge in the unsuppressed isolated matching have the same uniform distinct-pair distribution conditional on its positive edge count.
-The expected \(O(N^{1/4})\) further geometric deletions remove a vanishing fraction of these edges in probability, since the total flag count divided by \(\sqrt N\) tends to a positive constant and the collision count has bounded expectation.
+Write \(\mathcal Z=\{t_1,\ldots,t_k\}\) for the distinct real roots of \(Q\); this finite nonempty set is symmetric and excludes zero.
+There is a deterministic \(\varepsilon_N\downarrow0\) such that, if every original raw \(M_e\) with
+\[
+        \operatorname{dist}\bigl(M_e/(\sigma\sqrt N),\mathcal Z\bigr)\le\varepsilon_N
+ \tag{16}
+\]
+is set to zero with its reflection, keeping all other original entries and both other colors unchanged, the resulting physical matrix \(P^{\rm cut}\) satisfies
+\[
+        N^{-1}\log|\det(P^{\rm cut}-i)|\ \longrightarrow\ u(i)
+        \qquad\text{in probability through all dimensions}.
+ \tag{17}
+\]
+The expectation of the number of edges erased by (16) is \(O(\varepsilon_N\sqrt N+1)=o(\sqrt N)\).
+Consequently there is also a deterministic dyadic subsequence with the almost-sure ordinary limit in (17) under every coupling.
+The construction only specifies a sufficiently slow deterministic shrinkage and gives no polynomial window rate.
 
-To compute the limit use the free trace \(\tau\) and, for this calculation, write \(X,Y,Z\) for the free standard semicirculars and again \(A=2+X,\ B=XY+YX+ZYZ\).
-Let \(S=A^{1/2}\), \(C=SBS\), \(H=(I+C^2)^{-1}\), and put
-\[
- a=\tau(SHS),\quad b=\tau(YSCHS),\quad c=\tau(YSHSY),\quad
- d=\tau(H),\quad e=\tau(YSHSB),\quad f=\tau(BSHSB).
-\]
-These scalars are real: the real moments of words pass to the continuous functional calculus on the bounded ranges here.
-The common change \(Y\mapsto-Y\) preserves the joint law and makes \(B,C\) odd and \(H\) even.
-The identities \(RA=S(C+i)HS\), \(R=iI-iS(C+i)HSB\), and \(\tau(R)=\tau((C-i)^{-1})\) give the limiting one-site block
-\[
- G=\begin{pmatrix}ia&b&-id\\ b&ic&-e\\ d&-ie&f\end{pmatrix}.
-\]
-For its last row one may use \(R'=R^{\mathsf T}\) before passing to the limit, and reversal leaves the trace of real symmetric input words unchanged.
-The limiting polynomial for the reflected pair is consequently \(p(t)p(-t)\) with \(p(t)=\det(I_3+tJG)\), by diagonalizing the real exchange matrix \(W\).
-Convergence of its six-degree coefficients also yields uniform convergence in probability on each fixed compact set of \(t\).
+Take \(K>0\) smaller than the fixed background bound and \(\sigma\min_{z\in\mathcal Z}|z|/4\).
+Use \(T=K\sqrt N\) and its independent conditional-small alternative \(M_e^0\) at each flagged original entry, as in the [base law](../claims/Yin_C_F0373_v11.md#geometry).
+For a uniform pair \(e\) independent of the base let \(D_e(t)\) be the local \(6\)-dimensional matrix of that construction with arbitrary normalized increment \(t\), and set \(q_e(t)=\det D_e(t)\).
+Its coefficients through degree twelve, padding the coefficients of \(Q\) by zeros, converge in probability to those of \(Q\).
+Indeed the exact one-edge determinant ratio computed with both sites has the [single-pair coefficient limit](../claims/Yin_C_F0373_v12.md#edge).
+Its difference from \(q_e\) is obtained by zeroing the off-diagonal entries in the finitely many two-site base brackets in the three-row physical representation.
+Each such entry tends to zero for a uniform pair on a good base, by the normalized Hilbert--Schmidt bound.
+All remaining bracket entries are uniformly bounded there.
+The polynomial coefficient maps are fixed and continuous on that compact set, proving the assertion.
+If needed define the coefficients arbitrarily off a good base; this changes a vanishing probability.
 
-Write \(v=1+bt\).
-Direct expansion gives
-\[
- p(t)=v^2+ac\,t^2+
- t\{ f v^2+2 e d\,t v+c d^2t^2+a(cf-e^2)t^2\}.
-\]
-In fact \(a,c,d>0\) and \(cf-e^2>0\).
-The latter is the strict Gram determinant of \(H^{1/2}S Y,H^{1/2}S B\) in trace \(L^2\).
-The positive \(H\) is boundedly invertible, \(S\) has zero kernel since the semicircle has no atom at \(-2\), and the reduced centered words \(XY,YX,ZYZ\) in \(B\) are nonzero and orthogonal to \(Y\).
-Hence these two vectors are linearly independent.
-The bracket in the display is strictly positive for every real \(t\), since the form with matrix \(\left(\begin{smallmatrix}f&e\\e&c\end{smallmatrix}\right)\) is positive definite on \((v,dt)\).
-The cubic coefficient is
-\[
-     f b^2+2 e b d+c d^2+a(cf-e^2)>0 .
-\]
-Thus \(p(0)=1\), \(p(t)>0\) on \(t\ge0\), and \(p(t)\to-\infty\) as \(t\to-\infty\).
-It has a negative real zero \(t_*\), giving real zeros of the reflected limit at both \(t_*\) and \(-t_*\).
+Choose deterministic nondecreasing \(L_N\to\infty\), \(L_N\le\log\log(N+20)\), sufficiently slowly that
+\(\Pr(\max_d|[t^d](q_e-Q)|>L_N^{-30})\to0\) for the uniform pair.
+One may take increasing dimension thresholds at which the probability is below \(1/j\) for tolerance \(j^{-30}\), keeping the step function also below the stated logarithm.
+Use \(\varepsilon_N=L_N^{-1}\), \(T'=L_N\sqrt N\).
+Take the flags, suppress all collisions and suppress the pairs touching the [large off-diagonal base brackets](../claims/Yin_C_F0373_v11.md#geometry).
+Additionally suppress any remaining edge whose own local polynomial violates this coefficient tolerance.
+These suppressions depend on the independent base and graph before seeing any actual tail draw.
+On the size and base guards the additional coefficient suppression count has expectation \(o(\sqrt N)\): conditional on its number of edges the initial isolated matching is vertex-exchangeable and independent of the base, so its expected count of coefficient failures is bounded by \(C\sqrt N\) times the uniform-pair failure probability, prior to suppressing large bracket entries.
+The expected collision and large-bracket geometric suppression counts there were \(O(1)\) and \(O(N^{1/4})\).
+The probability any flag has \(|M_e^0|>N^{1/4}\) is \(O(\sqrt N\,N^{-3/4})=o(1)\), since the alternatives have the original law conditioned below \(T\) and are independent of flags.
+Also the full flag graph has maximum degree at most two with vanishing failure.
 
-In particular choose the initial cutoff still smaller if necessary so that \(K<\sigma|t_*|/4\).
-For a uniform pair in the isolated matching the original base integer \(M^0\) is \(O_{\Pr}(1)\), before the negligible geometric deletion.
-An allowed signed tail integer nearest \(M^0+\sigma\sqrt N\,t_*\) realizes an increment within \(1/(\sigma\sqrt N)\) of \(t_*\), with probability tending to one that its magnitude is within \((T,T']\).
-The determinant ratio for this one physically restored edge at that available value tends to zero in probability by continuity of the limiting polynomial and the coefficient convergence.
-This tests existence of an allowed tail value on a typical pair.
-It gives no exponentially accurate approximation to a root and no lower bound for the probability of a macroscopic deficit after the independent actual tail draws.
-A fixed root-free interval covering all normalized real spikes therefore cannot justify the needed microscopic estimate.
+Starting at the independent base, restore on the remaining good pairs only those actual entries of magnitude at most \(T'\) that do not satisfy (16).
+All other flagged entries are left at their base values for now; denote this physical matrix by \(P_{\rm good}\).
+For a restored entry its normalized increment \(t=(M_e-M_e^0)/(\sigma\sqrt N)\) differs from its original normalized value by \(O(N^{-1/4})\), hence \(\operatorname{dist}(t,\mathcal Z)\ge\varepsilon_N/2\) and \(|t|\le C_K L_N\).
+Since the highest real multiplicity of \(Q\) is at most three and it has positive degree with nonzero leading term, its absolute value on this region is at least \(c L_N^{-3}\) for large \(N\).
+This follows by factoring near the finitely many real roots and bounding its positive infimum away from them.
+The coefficient discrepancy at degree at most twelve costs \(O_K(L_N^{12-30})=o(L_N^{-3})\) uniformly there.
+As \(\|D_e(t)\|\le C_K(1+L_N)^2\), the local block singular floor is \(c_K L_N^{-13}\).
+A zero increment gives the identity.
+On the retained matching the [full off-diagonal operator estimate](../claims/Yin_C_F0373_v11.md#schur) applies uniformly over these actual completions and all further principal suppressions, giving \(\|F-\bigoplus D_e\|\le N^{-1/40}\).
+Thus \(\|F^{-1}\|\le C_K L_N^{13}\) and \(\|F\|\le C_K L_N^2\).
+The exact reduced determinant has \(O(\sqrt N)\) dimensions; its normalized log relative to the base is \(O_K(N^{-1/2}\log(2L_N))\).
+The ordinary log of \(P_{\rm good}-i\) therefore tends to \(u(i)\) in probability.
+The [physical factorization](../claims/Yin_C_F0373_v9.md#flagged-determinant) also gives
+\[
+   \|(P_{\rm good}-i)^{-1}\|\le C_K(1+L_N)^{15}
+\]
+by the inverse identity \(R_0-R_0\mathcal U F^{-1}\mathcal V R_0\), since \(\|R_0\|,\|\mathcal U\|\le C_K,\ \|\mathcal V\|\le C_K(1+L_N)^2\).
+
+Now set **all** entries satisfying (16) to actual zeros, including those on suppressed geometry.
+Every such entry is a flag for large \(N\); its raw value in \(P_{\rm good}\) was \(M_e^0\).
+The maximum of those alternatives and the common degree-two bound give \(\|\Delta X\|\le C_K N^{-1/4}\), irrespective of how those entries were selected.
+The current first-color norm is \(O_K(1+L_N)\) since its only restored increments form a matching.
+The exact quadratic product expansion at this matrix gives \(\|\Delta P\|\le C_K(1+L_N)N^{-1/4}\) using the bounded \(Y,Z\).
+Multiplication by its polynomial-in-\(L_N\) physical inverse therefore produces a perturbation of norm \(o(1)\).
+All singular values of the multiplicative perturbation of the identity are between \(1-o(1)\) and \(1+o(1)\), so this simultaneous replacement by genuine zeros costs \(o(1)\) in *absolute normalized* log.
+This order avoids conditioning an unrestricted integer tail on having produced a local failure and then attempting to replace it deterministically.
+
+Restore the still-hidden nonband entries, first the moderate entries \(T<|M|\le T'\) on the geometrically suppressed flags, then every entry with \(|M|>T'\) on the full flag graph.
+After conditioning on base, flag graph, the moderate/large and band labels, and the values already used, the first group's hidden entries have the original signed law conditioned on \(T<|M|\le T'\) and on failing (16).
+This restriction retains a uniformly positive fraction of the full tail at \(T\), since the entire interval \(T<|M|\le2T\) is nonband for sufficiently large \(N\) and \(T'\ge2T\).
+The second group's hidden law is the full signed tail at \(T'\), because all the bounded-center bands lie below \(T'\).
+The magnitude of the raw base point is at most \(T\).
+The [shifted relative-disk restoration](../claims/Yin_C_F0373_v11.md#restore), using the nonzero integer-configuration denominators, now bounds the probability of any moderate drop below \(N^{-48}\) on the geometry guards by \(C_K o(\sqrt N)(N^{-4}+T^{-1})=o(1)\).
+This uses the unconditional-on-values expected geometric count; revealing which of the suppressed entries are nonband moderate does not increase that count.
+All full upper restorations cost probability \(O(N^2(T')^{-3}(N^{-4}+(T')^{-1}))=o(1)\).
+The number of steps is \(O_{\Pr}(\sqrt N)\) and their allowed total normalized downward loss is \(o_{\Pr}(1)\).
+This gives the lower half of (17) for the specified model with genuine zeros in the deterministic intervals and every other original entry restored.
+
+For the upper half this matrix differs from the independent base at most at the original \(O_{\Pr}(\sqrt N)\) flagged edges, hence the physical matrices differ by rank \(O_{\Pr}(\sqrt N)\).
+Its norm has a polynomial guard by the original input Frobenius estimate, since setting a subset of its entries to zero can only decrease the first-color Frobenius norm.
+The base has uniform physical singular floor and upper bound at \(i\).
+On the guards the normalized log clipped below a sufficiently small fixed positive floor thus differs from the base's ordinary log by \(O_K(N^{-1/2}\log N)\) by rank interlacing.
+The ordinary value is bounded above by this clipped value.
+This completes (17).
+The raw bands contain \(O(\varepsilon_N\sqrt N+1)\) integers in total, each of mass \(O_K(N^{-2})\) because all centers are nonzero.
+Summing over \(O(N^2)\) original edges proves the stated expectation.
+All estimates were for the one-size law on a coupling that keeps the original unflagged sample, so the usual summable-deviation subsequence gives the dyadic conclusion for the intrinsic band-erased matrix under every original coupling.
+
+Restoring the actual band entries at the end is a distinct microscopic problem.
+Their conditional law is supported on only \(O(\varepsilon_N\sqrt N)\) possible integers and may charge an individual integer by order \(1/(\varepsilon_N\sqrt N)\).
+A union of the elementary one-root lattice bounds over the surviving random entries can therefore still have order one.
+The free cubic, the original one-edge phase, and the true sequential root measure give more structure than the count alone, but no interval-scale hopping estimate for the actual near roots has been shown.

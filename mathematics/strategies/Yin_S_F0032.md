@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Restore both powers above two, control the critical integer tail at a prescribed shift under arbitrary coupling, and extend zero-energy determinant estimates to other coefficient spaces. |
+| priority | Extend the ordered Brown theorem to complex inputs, test the actual critical integer phases under arbitrary coupling, and handle lower-rank alternating coefficient spaces at zero. |
 
 ## Current allocation and discriminating tests
 
@@ -27,8 +27,8 @@ The other assumes [logarithmic interval concentration](../claims/Yin_C_F0368_v1.
 The [fixed-power theorem](../claims/Yin_C_F0362_v4.md#statement) also gives the full Brown limit for \(1+x^qy+yx\) at each fixed \(q\ge2\) under real two-moment inputs without a continuity hypothesis.
 Its planar estimate leaves the prescribed-point question for general powers open.
 
-For F0012 the [ordinary terminal theorem](../claims/Yin_C_F0362_v8.md#decision-one-power-two-reviewed) covers every fixed pair with one power two.
-Use \(p=q=3\) to test mixed directions and terminal deficits when both repeated words are longer.
+For F0012 the [general factor theorem](../claims/Yin_C_F0362_v10.md#decision-polynomial-factors-reviewed) and the [open set of ordered arrays](../claims/Yin_C_F0362_v11.md#decision-generic-ordered-reviewed) give the full ordinary Brown comparison with two real finite-variance colors.
+For complex inputs first determine how the supported real directions of each strict upper draw enter its reflected physical column.
 For F0014, pursue the [fixed-\(i\) heavy-tailed product](Yin_S_F0034.md#atomic-input-at-the-positivity-threshold) at the pure \(k^{-4}\) masses, where the [integer-tail proof](../claims/Yin_C_F0373_v5.md#decision-thinner-power-tail-reviewed) loses the logarithmic gain that makes the total restoration error tend to zero.
 For F0013, use the [critical sign-pencil calculation](#a-critical-real-shift-for-f0013) to test which other finite coefficient spaces have an isolated bounded Dyson root.
 
@@ -429,7 +429,8 @@ The [odd-to-even determinant comparison](../claims/Yin_C_F0376_v2.md#decision-al
 The [original-law proof](../claims/Yin_C_F0376_v3.md#decision-fourth-real-reviewed) extends the comparison to fourth upper moments and second diagonal moments.
 The [three-channel classification](../claims/Yin_C_F0376_v4.md#decision-complex-triple-reviewed) allows complex alternating coefficients and constant changes on both sides.
 For overlapping real alternating coefficients and a real alternating drift, the [coarse-scale terminal comparison](../claims/Yin_C_F0376_v7.md#decision-ten-thirds-reviewed) uses the original independent colors above a common \(10/3\) upper moment.
-Separate the restoration of a large singular subspace from the final few directions to reach upper laws closer to two moments.
+The [bare-variance comparison](../claims/Yin_C_F0376_v10.md#decision-bare-variance-reviewed) supplies a common deterministic dyadic subsequence and the full almost-sure limsup for the rank-three alternating pencil.
+For a rank-two axial space, test the complementary drift and the central determinant of the resulting two-color commutator.
 The [published cusp theorem's covariance assumption](../drafts/Yin_D_F0048.md#ehr25-fullness) excludes the correlated two-channel example.
 The [invertible sign evaluations](../claims/Yin_C_F0354_v1.md#statement) already address support, leaving the probability of a large logarithmic loss as the relevant quantity.
 

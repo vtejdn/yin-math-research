@@ -162,6 +162,9 @@ For \(1+x^2y^2+yx\), the [five-channel principal trims](../claims/Yin_C_F0367_v3
 For every fixed \(p,q\ge2\), [both principal trims and the loss between them](../claims/Yin_C_F0367_v4.md#decision-two-powers-trims-reviewed) are now controlled for \(1+x^p y^q+yx\) under those laws.
 When \(\min(p,q)=2\), the [terminal theorem](../claims/Yin_C_F0362_v8.md#decision-one-power-two-reviewed) gives the ordinary local planar \(L^1\) limit and almost-sure weak Brown convergence through all dimensions, including the summable integrated loss for the bottom singular values.
 For \(p=q=3\) the [exact mixed-area obstruction](../claims/Yin_C_F0377_v1.md#decision-mixed-area-obstruction-reviewed) gives deterministic real symmetric matrices whose left and right pure-power estimates survive coordinate deletion although the three-column mixed area vanishes for every new column.
+The [complementary residue proof](../claims/Yin_C_F0362_v9.md#decision-all-powers-reviewed) bypasses that obstruction and gives the ordinary planar and full Brown limits for every fixed pair \(p,q\ge2\).
+The same conclusions hold for [all real polynomial factors](../claims/Yin_C_F0362_v10.md#decision-polynomial-factors-reviewed) in \(1+F(x)G(y)+yx\) with \(\deg F,\deg G\ge2\).
+For \(1+\sum_{a=0}^p\sum_{b=0}^q c_{ab}x^a y^b+yx\), the [ordered-array theorem](../claims/Yin_C_F0362_v11.md#decision-generic-ordered-reviewed) identifies a nonempty Zariski open set in the full real coefficient space at each fixed \(p,q\ge2\) on which the same ordinary limits hold under the original real two-moment laws.
 
 The separately authorized [matrix-valued affine-pencil Task F0013](Yin_T_F0013_v1.md#contract) and [scalar-valued polynomial Task F0014](Yin_T_F0014_v1.md#contract) study normalized determinant upper-limit equalities under the same fixed-law finite-variance model.
 The matrix question is sufficient for the scalar question through exact linearization.

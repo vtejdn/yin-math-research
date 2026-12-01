@@ -185,6 +185,8 @@ For unrestricted couplings the [physical singular-value estimate](../claims/Yin_
 At most \(O_z(\sqrt N)\) physical singular values can lie below a fixed positive constant with the same probability qualifications.
 The [sparse-pair estimate](../claims/Yin_C_F0373_v10.md#decision-offsite-count-reviewed) leaves at most \(N^{49/100}\) singular values below \(N^{-1/4}\) and permits every clipping depth \(b_N=o(N^{51/100})\) tending to infinity.
 At \(i\) the same proof removes tail edges meeting another tail edge when seeking the ordinary lower bound and retains the actual integer magnitudes on the surviving matching.
+The [exact resonant Schur complement](../claims/Yin_C_F0373_v11.md#decision-local-pairs-reviewed) retains the interactions between the remaining pairs.
+The [single-edge and square-dimension calculation](../claims/Yin_C_F0373_v12.md#decision-square-phase-reviewed) identifies a real root of the limiting pulse polynomial and a sufficient condition on the actual root measures before successive integer draws; this condition remains unverified for the original ensemble.
 Keeping both \(i\) and the coefficient \(2\) fixed, a [variance-preserving change of the first entry law](../claims/Yin_C_F0365_v3.md#decision-entry-law-arc-reviewed) gives the ordinary limsup for quasi-every parameter on an arc from a bounded sign input to the original heavy-tailed input.
 The exceptional set is deterministic and polar, and can contain the heavy-tailed endpoint.
 With the same fixed spectral point \(i\), [variation of the coefficient](../claims/Yin_C_F0358_v5.md#statement) gives all-dyadic convergence for quasi-every real \(c>2\) even with entirely atomic laws and an arbitrary shared selfadjoint second factor.

@@ -103,3 +103,5 @@ The [nested-array theorem](../claims/Yin_C_F0373_v8.md#decision-joint-exchangeab
 For a general finite-size coupling, control the [smaller physical determinant on the flagged sites](../claims/Yin_C_F0373_v9.md#decision-physical-tail-space-reviewed) at the fixed nonreal point.
 The [original matching comparison](../claims/Yin_C_F0373_v10.md#decision-offsite-count-reviewed) permits removal of collisions at \(i\).
 Control the frequency of remaining edges whose one-edge determinant is close to an allowed integer root, taking account of the terms coupling different edges.
+The [square-size criterion](../claims/Yin_C_F0373_v12.md#decision-square-phase-reviewed) requires information about the phases of the actual sequential roots at the precision of the raw integer lattice.
+Estimate their variation between square sizes or control the ordinary loss on the matched edges whose amplitudes approach the limiting real roots.
