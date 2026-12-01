@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Main A0001 investigation: test mechanisms using finite group-ring realization for the observable inverse Gram, with a bounded reassessment of proof and counterexample directions. |
+| priority | Main A0001 investigation: test finite-state elimination toward cyclic-subgroup descent in the four-cycle obstruction, retaining its scalar-injectivity and path-intersection hypotheses. |
 
 ## Current allocation
 
@@ -33,12 +33,17 @@ Its optimal finite coefficient constant is the observable inverse Gram, and a co
 The retained actual projection example satisfies all three limiting equations and both analytic ranks but has no required finite group-ring realization.
 These results identify a sharper finite test and the information that the projection limit loses; they do not prove a sublinear bound or exclude a new group configuration.
 
-The main researcher now assigns a bounded mechanism comparison before another general estimate is developed.
-A proposed continuation must specify how the finite group-ring realization and fixed numerical multipliers produce information not already present in the limiting equations or the inverse-Gram reformulation.
-Compare a concrete proof mechanism with an actual counterexample direction, preserving the original torsion-free and arbitrary-complex-coefficient scope.
-Return the first executable test, the missing implication back to the Task, and how either outcome changes allocation.
-A proposal that only asks to prove sublinear inverse-Gram growth is not yet a mechanism.
-For parameter-dependent weights retain the product of the multiplier cost and inverse-Gram constant, rather than a gain from either factor alone.
+The mechanism comparison found no supported route to a universal sublinear inverse-Gram bound.
+Keep that certificate as a tool and select a short finite-realization test instead.
+In the [four-cycle obstruction](../claims/Yin_C_A0266_v3.md#statement), retain the explicit scalar regular injectivity assumption and examine the case of a cyclic common path subgroup.
+Eliminate the tree parts of the actual endpoint relation graphs, then test whether the remaining states yield a nonzero single-sided group-ring denominator relation for the relevant projection.
+Such a relation would permit direct coset separation onto the cyclic subgroup; its production, not that elementary consequence, is the unproved step.
+
+This test must preserve every actual mixed relation and must not assume a free-amalgam normal form or rationality of the unknown projection.
+Reuse the [free-group descent](../claims/Yin_C_A0169_v1.md#statement) and [character-detected abelian descent](../claims/Yin_C_A0190_v1.md#statement) where applicable, and retain the [failure of unrestricted denominator clearing](../claims/Yin_C_A0353_v1.md#statement).
+Return an actual relation, a precise point where finite elimination stops, or a determination that the selected case is already covered.
+If the required step again assumes a spectral gap or the desired division property, stop this short branch rather than relabel that premise.
+The original all-group Task remains unchanged; the conditional four-cycle test does not cover every possible failure of scalar injectivity.
 
 The [cyclic graph-support investigation](Yin_S_A0005.md#current-allocation) is the independent secondary allocation.
 The [deformation branch](Yin_S_A0012.md#current-allocation) is held for a specified corner question, and the two shared routes [S_A0008](Yin_S_A0008.md#current-allocation) and [S_A0011](Yin_S_A0011.md#current-allocation) are deferred for both Tasks.
