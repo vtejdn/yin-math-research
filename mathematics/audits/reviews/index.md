@@ -236,6 +236,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0240](Yin_R_A0240_v1.md#selecting-a-scalar-inverse-outside-absolutely-summable-convolution) | Normal alternating images and the second Schur pivot | [v1](Yin_R_A0240_v1.md) |
 | [Yin_R_A0241](Yin_R_A0241_v1.md#intrinsic-complementary-determinants-on-the-time-chains) | Unbounded generalized kernels, open time chains and the integral determinant property | [v1](Yin_R_A0241_v1.md) |
 | [Yin_R_A0242](Yin_R_A0242_v1.md#one-transcendental-coefficient-at-a-fixed-inverse-depth) | Fixed-depth specialization, one-variable fields and equality of number-field ranks | [v1](Yin_R_A0242_v1.md) |
+| [Yin_R_A0249](Yin_R_A0249_v1.md#finite-heat-slack-and-joint-gram-bounds) | Independent review of finite heat slack, the joint Gram angle bound and the right-rank spectral-gap limitation | [v1](Yin_R_A0249_v1.md) |
+| [Yin_R_A0250](Yin_R_A0250_v1.md#whole-finding) | Independent review of coupled cubic pencils and coefficient-field exclusions for Gardam three-term supports | [v1](Yin_R_A0250_v1.md) |
+| [Yin_R_A0251](Yin_R_A0251_v1.md#three-external-boundaries) | Independent review of the three-boundary reduction, conditional recovery and actual complementary-plane example | [v1](Yin_R_A0251_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

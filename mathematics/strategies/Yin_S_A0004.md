@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Main A0001 investigation: derive a structural restriction from the simultaneous affine identities by testing equality in their common centralizer-window bound. |
+| priority | Main A0001 investigation: derive a scale-sensitive joint Gram or directed-vector bound from all three affine identities on one common endpoint window. |
 
 ## Current allocation
 
@@ -23,12 +23,16 @@ The [size-two reduction](../claims/Yin_C_A0250_v1.md#statement) reaches this sys
 The [common-window inequalities](../claims/Yin_C_A0369_v1.md#several-open-coefficients-against-the-same-negative-sum) then give necessary finite tests, but do not establish a strict contradiction for every system.
 That missing structural implication is the first unsupported step of this proof direction.
 
-The next investigation takes one window containing both complete finite heat-diagonal supports, so the two tail errors vanish, and derives the equality conditions for the two small singular subspaces on the centralizer coordinates.
-It must test compatibility of a maximal singular direction with a nonzero central open coefficient using all three exact affine identities on the same input.
-A useful return is an additional relation or structural restriction not already supplied by the separate bounds, or an obstruction to the proposed equality argument.
-An abstract matrix example can refute the linear-algebra mechanism; it is not a torsion-free group counterexample.
-A group example must retain the actual relations, full first-translate lists and canonical trace.
-Do not infer a uniform angle gap or a finite exclusion merely from increasing the heat order.
+The [finite heat and Gram result](../claims/Yin_C_A0369_v2.md#statement) shows that the final finite heat inequality is automatically strict, with an exponentially small lower bound on its slack.
+Exact finite equality is therefore not the next group-theoretic test.
+The same result identifies maximal angle with a common low singular vector and gives a quantitative angle bound from the joint Gram on centralizer coordinates.
+Its actual cyclic-group example proves that the right rank increment alone gives no uniform spectral gap.
+
+The next investigation retains a window containing both complete finite heat-diagonal supports and uses the same left pencil and all three identities to control near-saturation.
+Seek a lower bound for the joint Gram, or a more directed bound on the actual diagonal coefficient vectors, strong enough relative to the heat errors, chosen singular thresholds and nonzero open coefficients to improve the original finite test.
+A positive window eigenvalue or an angle strictly below one without these comparisons does not meet that requirement.
+A useful return is a group-dependent estimate with its parameter order and actual scope, or an obstruction to the proposed quantitative implication retaining the complete original input.
+An abstract matrix example can refute a weaker mechanism; it is not a torsion-free group counterexample.
 
 The [cyclic graph-support investigation](Yin_S_A0005.md#current-allocation) is the independent secondary allocation.
 The [deformation branch](Yin_S_A0012.md#current-allocation) is held for a specified corner question, and the two shared routes [S_A0008](Yin_S_A0008.md#current-allocation) and [S_A0011](Yin_S_A0011.md#current-allocation) are deferred for both Tasks.

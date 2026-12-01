@@ -30,6 +30,13 @@ Check that downstream premise before extending a successful calculation to a gro
 Request the [three-translation corner test](Yin_S_A0012.md#current-allocation) only when it supplies a specific missing vertex-rank input.
 The [A0003 route](Yin_S_A0013.md#current-allocation) pursues a different finite-rank recovery question and does not duplicate this Hardy-defect investigation.
 
+For the displayed retained rows \(Y_1=(a_1+b,U_1)\) and \(Y_2=(U_2,a_2-b)\), the original row rank is already one for every indicated pair \(U_1,U_2\).
+Indeed, in the [finite quotient representation](../claims/Yin_C_A0121_v1.md#the-finite-quotient-detecting-the-commutator), the edge element has zero off-diagonal blocks, the first block of \((Y_1)_{12}\) is \(\lambda(a_1)\otimes\pi(a)_{12}\), and the second block of \((Y_2)_{21}\) is \(\lambda(a_2)\otimes\pi(a)_{21}\).
+Both are invertible, so each rectangular corner has full row rank \(d\); the [corner inequality](../claims/Yin_C_A0123_v1.md#statement) gives \(2d\operatorname{rk}_G(Y_1+Y_2)\ge2d\).
+The row has one output, hence its rank and its kernel dimension are both one, and its graph projection has trace one.
+This direct specialization supplies no formula for the expected graph support or its Hardy defect.
+Retain this input only for that recovery question; a new rank application must escape the same two full rectangular corners and check its required vertex-rank premises.
+
 ## Cyclic edge support through a regular group action
 
 For \(G=G_1*_{H}G_2,\ H\cong\mathbb Z\), [the relative Følner theorem](../claims/Yin_C_A0119_v1.md#statement) now transfers integrality of all finite complex vertex matrices to all finite complex matrices over \(G\) if some \(G/K\) admits Følner sets and \(H\) acts freely there.

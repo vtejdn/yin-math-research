@@ -13,18 +13,24 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | First A0002 route on resumption: combine the three necessary tests for residual Gardam three-term supports; modular lifting waits for collected actual inputs. |
+| disposition | active |
+| priority | Primary A0002 investigation: compare the coupled natural and dual cubic test with the adjoint determinant on the same actual Gardam word pair. |
 
 ## Current allocation
 
-The mathematical priority on resumption is the residual support \(\{1,u,v\}\) in the common kernel of the type and seven-valued characters.
+The current mathematical priority is the residual support \(\{1,u,v\}\) in the common kernel of the type and seven-valued characters.
 The [full-rank theorem](../claims/Yin_C_A0109_v1.md#statement) already handles the seven positive generators and the stated character-separated supports, so those cases are not a new search target.
-Use the same actual words in the faithful model for all three [reduced-norm and adjoint-determinant tests](../claims/Yin_C_A0110_v1.md#statement).
-The first unsupported step is whether their joint constraints exclude further actual supports or leave a coefficient configuration requiring a genuinely new representation test.
-One researcher should keep the common word pair and coefficient requirements together.
-A finite diagnostic must fix its left-support list before computation and report its whole surviving list; each certified exclusion concerns arbitrary finite right supports, while passing the necessary tests proves no zero product.
-If all tested pairs are excluded, seek a structural reason extending the exclusion before enlarging the word ball.
+The [coupled cubic and coefficient-field result](../claims/Yin_C_A0110_v2.md#statement) proves that the common-norm test already follows from the original cubic test.
+The natural and contragredient representations must select the same irreducible cubic using the same reduced coefficient ratio.
+For any exact three-term support in the type kernel, a finite zero product in characteristic zero requires every residue degree above two in its normalized row field to be divisible by three.
+This gives the stated number-field exclusions for arbitrary finite opposite supports, without a regular Hilbert-space kernel conclusion.
+
+The next investigation asks whether the eight-dimensional adjoint identity, together with the original cubic condition, already forces the coupled trace scalar to vanish on actual word pairs.
+One researcher should retain the same words, faithful model and coefficient ratio throughout.
+If the implication holds, retain the coupled scalar only as a cheaper equivalent test and select a genuinely missing condition.
+If an actual pair passes the older tests but fails the coupled scalar, it yields a new support exclusion for every finite opposite support.
+An abstract matrix comparison only tests the algebraic implication; it supplies no group-word realization or zero divisor.
+A finite diagnostic must fix its left-support list before computation and report its whole surviving list, rather than enlarge the word ball when existing tests already exclude everything.
 
 The modular-lifting direction resumes only with collected factors, their actual product table and the residual element of one fixed integral lift.
 Apply the [sofic residual and amenable-coset criteria](../claims/Yin_C_A0039_v3.md#statement) to that input first.

@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Focused A0003 investigation: test three external rank-one boundaries over a cyclic subgroup field under explicit binomial-unit hypotheses. |
+| priority | Focused A0003 investigation: resolve coincident simultaneous subgroup fractions and repeated labels in the three-external-boundary problem. |
 
 ## Current allocation
 
@@ -27,11 +27,17 @@ For each occupied external label \(g\), retain the explicit hypothesis that ever
 The question is whether these assumptions force the element detected by the original finite-rank equation to belong to \(D_G\).
 The one- and two-external-rank conclusions are already proved; the three-term extension is provisional.
 
-One researcher should compare the [two-term elimination](../claims/Yin_C_A0193_v1.md#two-ranks-outside-the-subgroup) with three simple boundaries after balancing over \(B\), without assuming pairwise intersections of their factor spaces.
-First determine whether tensor dimension and the stated binomial hypotheses alone supply a common denominator, or identify a model showing which additional group information is necessary.
-An abstract tensor model can invalidate the elimination mechanism but cannot refute the torsion-free Task.
-A positive return must reconstruct the fractions in the actual regular affiliated algebra and retain every additional hypothesis.
-It would extend the covered witness class, not settle arbitrary witness rank.
+The [three-boundary reduction](../claims/Yin_C_A0193_v2.md#statement) now shows that a failure must have two four-dimensional endpoint spaces, each consisting of three pairwise complementary planes.
+Simultaneous bases give three subgroup fractions outside \(B\) whose pairwise differences must all be nonunits, including the possibility of a zero difference.
+The conditional recovery needs the stated additional division and intersection hypotheses; the original binomial assumptions do not establish them.
+An actual rational solution over \(\mathbb Z^4\) realizes the complementary-plane pattern, so dimension and incidence alone cannot force an intersection.
+
+One researcher should retain the simultaneous fraction construction and first investigate coincident fractions and repeated original labels.
+Test whether a binomial fraction that is also affiliated to the cyclic subgroup must descend to \(B\), using actual subgroup supports and the stated hypotheses.
+A useful return is a justified descent or denominator implication with its exact additional assumptions, or an obstruction identifying the missing group information.
+Arbitrary \(B\)-linear recombination of repeated labels is unavailable: the [coefficient-change calculation](../claims/Yin_C_A0193_v2.md#repeated-labels-and-a-failed-change-of-coefficients) produces an explicit commutator error.
+Any proposed reduction must preserve the original complex witness ranks and all three simultaneous fractions.
+A positive result would extend the covered witness class, not settle arbitrary witness rank.
 
 The [cyclic-edge route](Yin_S_A0005.md#current-allocation) owns the separate expected-support and Hardy-defect investigation.
 The [Atiyah main route](Yin_S_A0004.md#current-allocation) excludes a complete traceless system; an exclusion for one of its outputs is not a rational recovery theorem here.
