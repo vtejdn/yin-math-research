@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test arbitrary finite-rank recovery from finite cyclic-coset tensor legs through a saturated rational submodule; retain the exact boundary of denominator changes. |
+| priority | Extend one-sided finite-coset recovery to actual subgroups with division closure a division ring, using the specific affiliated tensor map rather than a global flatness assertion. |
 
 ## Current allocation
 
@@ -74,13 +74,21 @@ In general, a legal coupled change removes a factor or creates an endpoint inter
 If all four dimensions are three, this entire coordinate mechanism cannot produce that outcome; it does not exhibit a nonmember or establish the simultaneous nonunit constraints.
 Further arbitrary searches within that same orbit are deferred.
 
-One researcher now tests a different use of the cyclic subgroup at arbitrary finite witness rank.
-Let \(H_2=\ell^2(H)\), \(B_2=H_2\cap\mathbb C(h)\), and test whether \(H_2/B_2\) is flat over \(\mathbb C[H]\).
-Combine its induced quotient module with the [finite-coset embeddings](../claims/Yin_C_A0370_v1.md#the-induced-modules-are-the-stated-subspaces) to test whether an actual tensor boundary with all first legs in \(H_2\mathbb CG\) and all second legs in \(\mathbb CGH_2\) forces the detected element into \(D_G\).
-The finite-coset condition applies to the actual affiliated tensor factors after outer denominators.
-It is not assumed to survive conversion from arbitrary original bounded witnesses.
-Check that conversion separately and return either exact recovery under the stated condition or a precise failure; do not promote a module condition to unrestricted removal.
-The two-equal-label case with a different third label, the no-character cases, arbitrary witness rank and complete removal of the local condition remain open.
+The [finite-coset recovery theorem](../claims/Yin_C_A0373_v1.md#statement) and its [one-sided strengthening](../claims/Yin_C_A0373_v2.md#statement) are independently checked in [R273](../audits/reviews/Yin_R_A0273_v1.md#one-sided-strengthening).
+At arbitrary finite witness rank, it suffices that every restored tensor leg on one selected side is a finite sum of affiliated cyclic coefficients times group elements; the other side is unrestricted.
+The detected element then has a finite rational cyclic-coset expression and belongs to \(D_G\).
+Original legs with finite cyclic-coset support satisfy this condition when the outer denominator on that side is cyclic.
+A positive, boundedly invertible noncyclic denominator in the actual two-torus destroys the condition, so it cannot be inferred from arbitrary original group-ring legs.
+The condition is not necessary for all rational elements at a fixed cyclic subgroup.
+
+The next question replaces the cyclic subgroup by an arbitrary actual subgroup whose division closure is a division ring, allowing a non-Ore subgroup.
+For \(V=U(H)/D_H\), test the specific map
+\(V\otimes_{\mathbb C[H]}\mathbb CG\longrightarrow V\otimes_{\mathbb C[H]}U_G\).
+The proposed mechanism uses the finite-coset embedding of \(D_H\otimes_{\mathbb C[H]}\mathbb CG\), vector-space tensoring over \(D_H\), and balancing of actual inverses.
+It must not assume that \(V\), \(D_H\) or \(U_G\) is flat over the original group ring.
+Check the noncommutative common cutoff, both module orientations and the original outer-denominator scope before extending the recovery theorem.
+A positive result would remove commutativity and Ore requirements from the subgroup interface while retaining the actual division hypothesis and one-sided finite-coset condition.
+The two-equal-label case with a different third label, the no-character cases, unrestricted original witnesses and complete removal of the local condition remain open.
 
 The [cyclic-edge route](Yin_S_A0005.md#current-allocation) owns the separate expected-support and Hardy-defect investigation.
 The [retained Atiyah pencil route](Yin_S_A0004.md#current-allocation) seeks to exclude a complete traceless system; an exclusion for one of its outputs is not a rational recovery theorem here.

@@ -136,3 +136,44 @@ The calculation stopped at this certificate, as assigned.
 Quadratic multiplier row-space tests, proper support faces, real-adjoint or Groebner solving, and enlarged supports were not run.
 The result excludes this fixed full-support normality candidate; it neither proves the domain conjecture nor excludes arbitrary finite annihilators of every element on these labels.
 The exact result and its scope are retained in [the fixed five-term coefficient identity](../../../claims/Yin_C_A0095_v3.md#argument).
+
+## Separate symmetric six-label normality probe
+
+[normality_symmetric_probe.py](normality_symmetric_probe.py) tests exactly \(S=\{a,a^{-1},b,b^{-1},b^2,b^{-2}\}\), with normal labels \(a,A,b,B,F,f\), using the existing J5 normalizer.
+Run with assertions enabled:
+
+~~~text
+python -B mathematics/computations/programs/Yin_J_A0005/normality_symmetric_probe.py
+~~~
+
+Python 3.10 or later and its standard library suffice.
+The default replaceable output is `mathematics/computations/outputs/Yin_J_A0005/normality_symmetric_probe.json`, derived from the program location; `--output` is supported.
+The prior five-label and flag programs and their completed scopes are unchanged.
+
+The output retains the 336-column \((3,1)\) and 36-column \((1,1)\) bases, all collected \(E,H\) integer rows, actual group normalizations, rational echelon rows expressed in original \(E\) rows, and every quadratic-multiplier test.
+Label and column indices are zero-based; fractions are encoded as `[index,numerator,denominator]`.
+The four-term expansion and three recursive commutators agree exactly.
+The full-support selfadjoint control with real coefficients \((1,1,2,2,3,3)\) makes every \(E,H\) row zero, and no nonzero monomial \(E\) row occurs.
+
+The completed calculation collects 5184 \(E\) occurrences and 72 \(H\) occurrences into 368 and sixteen nonzero group rows.
+The \(E\) row space has rational rank 112 in 336 columns.
+All 21 degree-two \(z\) multipliers are tested for each of the sixteen \(H\) coefficients: 160 memberships and 176 nonmembers among 336 tests.
+Every \(H\) coefficient has a successful multiplier, so the C95 v2 sufficient certificate proves normality for every genuine complex full-support solution of the triple relation on this exact six-label support.
+The premise is nonempty by the selfadjoint control.
+
+Every successful combination was reconstructed from the original \(E\) integer rows.
+Each failed membership has a rational functional verified to annihilate all \(E\) rows and pair nontrivially with its target.
+Individual failed multipliers do not invalidate the sufficient criterion when another multiplier works, and these linear functionals are not genuine-adjoint coefficient solutions.
+These are development self-checks, not independent review.
+Proper coefficient faces, nonlinear or Groebner solving and enlarged supports were not tested.
+The complete mathematical certificate table is in [the fixed six-term argument](../../../claims/Yin_C_A0095_v4.md#sixteen-exact-linear-certificates).
+This result neither proves the general domain conjecture nor excludes arbitrary finite annihilators of every element on this support.
+
+### Deduction for all coefficient subsets
+
+The unchanged original rows also support [the two-square theorem](../../../claims/Yin_C_A0095_v5.md#statement).
+It selects sixteen exact square-multiplier identities for the eight opposite coefficient pairs and uses both unstarred variables in each pair.
+This proves commutation from the third commutator for two arbitrary, independently chosen elements of the six-dimensional complex span, allowing all zero coefficients.
+The normality consequence therefore covers every coefficient subset.
+This is a further algebraic deduction from the existing rows, not a proper-face search or a change to the native computation.
+The complete additional identities and zero-coefficient cases are retained in [the fixed argument](../../../claims/Yin_C_A0095_v5.md#argument).

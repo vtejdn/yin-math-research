@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the vertex tensor comparison that could remove the finite-coset restriction on primitives, starting with an exact Ore-domain calibration. |
+| priority | Extend the proved Ore comparison by testing relation descent on actual cyclic double-coset components under explicit centralizer hypotheses. |
 
 ## Current allocation
 
@@ -28,14 +28,17 @@ Its rank-two cyclic operator has zero translated coefficient sums but no Hilbert
 The edge augmentation image is not closed, and the central-edge calibration puts that operator in neither vertex augmentation subspace.
 The full Hilbert module is not flat over the actual congruence-double group ring; that statement is distinct from the Tor assertion in the [SP25 v2 original](../literature/pdf/SP25--arxiv-v2.pdf#page=28).
 
-One researcher now tests injectivity of the vertex comparison
-\(X\otimes_{\mathbb C[A]}Y\longrightarrow\ell^2(G)\otimes_{\mathbb C[A]}\ell^2(G)\), and the analogous map for the other vertex.
-Such comparisons would let the resulting operator have finite-coset legs while its initially given vertex primitives are arbitrary finite-rank operators.
-Begin with a vertex group ring that is an Ore domain whose nonzero elements are regularly injective.
-Check both localized module embeddings in the affiliated algebra and all quotient identifications before using the fraction division ring.
-Then isolate whether division of the vertex closure alone supplies the same comparison or leaves a precise denominator-clearing gap.
-The Ore case is a mechanism calibration, not evidence of a new group class.
-Stop at a proved comparison or a concrete missing implication; no unrestricted Tor, vertex integrality or all-matrix assertion is assumed.
+The [Ore comparison](../claims/Yin_C_A0370_v2.md#statement), independently checked in [R272](../audits/reviews/Yin_R_A0272_v1.md#ore-comparison-with-unrestricted-vertex-primitives-and-a-restricted-target), now proves both the Hilbert and affiliated vertex tensor injections when the vertex group ring is Ore and every nonzero scalar is regularly injective.
+The two vertex primitives may then be arbitrary finite-rank operators, while the target operator still needs finite-coset legs.
+Its actual free-group ideal shows why flatness of a module and division of the target alone do not provide the missing multiplication injection without Ore.
+The central-edge calibration is already covered by known Atiyah results and supplies no new group class.
+
+The next bounded question concerns the actual double cosets \(C\backslash G/A\), retaining the intersections \(C\cap gAg^{-1}\) and their embeddings.
+The same fixed result proves the single cyclic-leg multiplication injection under the explicit condition \(\operatorname{Cent}_{D_A}(b)=\mathbb C(b)\).
+Test whether corresponding conditions on each nontrivial conjugated cyclic intersection, together with a separate argument for trivial intersections, give the full multiplication injection for \(X\otimes_{\mathbb C[A]}D_A\).
+Check decomposition, bounded cutoffs and independence of actual double-coset components before applying the single-leg result.
+A conditional theorem must retain every unverified centralizer premise; an application needs those premises checked for the actual vertex.
+Stop at a proved comparison or a concrete obstruction for these specific modules; the unrestricted finite-rank target and Tor passage remain separate.
 
 ## Mechanism and missing bridge
 
