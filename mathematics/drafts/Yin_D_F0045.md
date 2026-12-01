@@ -712,6 +712,314 @@ For \(g=e^{i\theta}r\), the early linear observations have constant phases on th
 For a mixed pair the upper- and lower-half-plane arguments must be made separately or transferred via conjugation of the original laws.
 This mixed-axis argument still needs independent full-chain review; a nonzero diagonal on the pure-imaginary color, arbitrary one-dimensional phases and a nonreal companion pseudo-variance remain beyond the scope just established.
 
+<a id="mixed-background-corners"></a>
+## An arbitrary planar partner beside a real or purely imaginary axis
+
+The full two-dimensional companion need not have real pseudo-variance if the other color has a standard signed axis and its exact finite relation \(\bar X=\pm X\).
+In this paragraph \(X\) is real symmetric with any original real diagonal, or pure-imaginary Hermitian with zero diagonal, and \(Y\) has any positive definite real covariance \(Q\) on its upper entries with arbitrary original real diagonal.
+The colors are independent.
+The point needing a new check is the finite-corner lower count for nonscalar real symmetric rational kernels in the exact variables \(X,Y,\tilde Y=\bar Y\), seen by an incoming column of the signed-line color.
+The ordinary two-dimensional fresh column uses only the already verified Hermitian parts.
+
+For comparison of old moments only, split \(Q=Q_0+qI_2\) with \(q>0,\ Q_0\ge0\).
+Use a Hermitian Gaussian residual \(D_N\) formed from independent planar upper vectors of covariance \(Q_0\), and add an independent circular Hermitian Gaussian color \(G\) with matching covariance \(qI_2\).
+Take \(D_N,\bar D_N\) as two background matrices; they can be arbitrarily correlated and need not form a scalar free pair.
+Their operator norms have bounded moments and a fixed norm cutoff with exponentially small failure, by fixed sphere nets for the centered Gaussian Hermitian quadratic forms on the complex unit sphere.
+At each unit vector the quadratic variance is \(O(1/N)\) regardless of the within-edge covariance.
+The diagonal can be set to zero here; original diagonals have negligible normalized size at the fixed-moment transfers, with the finite signed-axis identity imposed exactly on the original samples.
+The single signed-line color \(X\) can be replaced in these moment tests by an independent normalized GOE or pure-imaginary skew Gaussian as appropriate; continue to put its formal partner equal to \(\pm X\).
+The centered joint moment expansion with any fixed deterministic *diagonal* panel projections has the same limit for these Gaussian comparisons and for the original arrays.
+Indeed leading walks are trees traversed once each way per edge, using exactly the original real covariance, with the correct upper or lower orientation in each mixed contraction.
+At bounded raw truncation first match the components' actual centered covariance by an invertible linear correction on their support, tending to the identity as the cutoff grows.
+The original two-moment normalized Hilbert--Schmidt truncations, spectral clipping, and upper-row-group concentration then transfer the usual fixed-polynomial singular tests.
+There is no assertion that the oriented residual \(D_N,\bar D_N\) is asymptotically free from those panels.
+
+Take any subsequence and pass further to convergent joint moments of the two uniformly bounded Gaussian backgrounds and the needed deterministic panel matrix units.
+The equal-sized panels have matrix units by identifying their physical coordinates in any order; at most a fixed number of leftover sites are negligible in normalized trace.
+These nondiagonal matrix units are needed only on the Gaussian side, while the singular counts on the original side use diagonal panel projections.
+One may first use a fixed high operator truncation of the Gaussian background and discard the exponentially rare complement.
+The positive trace limit gives a bounded tracial representation \(\mathcal A\), after removing the null part of its trace, containing these matrix units and the two backgrounds.
+The Gaussian noise \(G,\bar G\) tends jointly to two free standard semicirculars after rescaling, freely from the whole background; \(X\) contributes another such independent variable.
+Here is a direct mixed-moment reason.
+Write \(G\) and its conjugate as fixed orthogonal combinations of an independent real symmetric and pure-imaginary skew Gaussian of the same variance.
+The signed color contributes another independent Gaussian Hermitian variable of one of these two types.
+Use GOE diagonal variance two in the symmetric auxiliary Gaussian or zero as above; their difference is negligible in normalized moments.
+For each normalized species the covariance is \(N^{-1}(\delta_{il}\delta_{jk}+\epsilon\,\delta_{ik}\delta_{jl})\) for suitable \(\epsilon=1\) or \(-1\).
+Conditional on bounded deterministic backgrounds, Gaussian integration by parts on a normalized trace word pairs the first Gaussian with each occurrence of its species.
+The first covariance term splits the trace into the two normalized traces of the segments, and the second is \(N^{-1}\) times a normalized trace of a transposed segment times the other segment.
+The latter is \(O(1/N)\) at each fixed degree by Gaussian norm moments.
+Conditional fluctuations of the split traces can be dropped: the sum of squared derivatives of each normalized trace word has expectation \(O(1/N^2)\), since each differentiated raw Gaussian contributes \(1/(N\sqrt N)\) times an entry of a remaining matrix product of expected squared Frobenius norm \(O(N)\).
+The Gaussian Poincaré inequality gives that variance bound, with constants uniform over bounded backgrounds.
+Iterating the leading split is the scalar free Wick recursion relative to the background traces.
+Consequently conditionally expected trace words equal their free Wick expressions in *sample background traces* up to \(o(1)\).
+In passing to a limit of the background one can choose its tracial limit with deterministic trace words: its own Gaussian normalized trace words with fixed matrix units have the same \(O(1/N^2)\) variance by the derivative estimate, or take an almost-sure convergent subsequence of those concentrated words.
+Thus the limiting three primitive Hermitian variables can be written
+\[
+                x=s_0,\qquad y=d_1+\sigma s_1,\qquad
+                   \tilde y=d_2+\sigma s_2 ,
+\]
+with \(\sigma=\sqrt{2q}>0\), \(d_1,d_2\in\mathcal A\) bounded selfadjoints, and three standard semicirculars free from \(\mathcal A\) and each other.
+This only models the old tuple's tracial limit.
+The \(Y\)-column in its actual filtration remains the original possibly atomic, anisotropic complex sample.
+
+The finite tracial [full affine pencil estimate under arbitrary semicircular shifts](../claims/Yin_C_F0352_v1.md#statement) now gives a nonzero corner for every nonconstant Hermitian rational kernel \(R(x,y,\tilde y)\) of the real signed-line basis, regular as a formal expression at the origin.
+To prove the corner assertion, take \(m\) equal-panel matrix units \(e_{ij}\), put \(\mathcal B=e_{11}\mathcal A e_{11}\) with its normalized trace, and express matrices by entries \(e_{1i}Z e_{j1}\).
+The blocks of one scalar semicircular free from \(\mathcal A\) have a standard Hermitian Gaussian moment description over \(\mathcal B\).
+Indeed a pair of blocks \(e_{1i}s e_{j1},e_{1k}s e_{l1}\) evaluated with \(b\in\mathcal B\) between them contracts to \(\delta_{il}\delta_{jk}\tau_\mathcal B(b)e_{11}/m\), and repeated pairings obey the same recursion.
+Thus the \(m\) diagonal entries and the \(m(m-1)\) appropriately rescaled Hermitian real and imaginary parts of the upper entries are a scalar semicircular family free from \(\mathcal B\).
+The three primitive variables give independent such families.
+Their fixed positive scales stay bounded away from zero at this fixed \(m\).
+Each entry of the three shifted variables now has exactly the form of these free semicircular axes plus not necessarily commuting Hermitian background coordinates, after expressing upper block entries by their Hermitian real and imaginary parts.
+
+Formally substitute full generic Hermitian \(m\)-by-\(m\) matrices in the three variables of \(R\).
+For any \(i\ne j\) the resulting scalar \((i,j)\) entry is a nonzero free rational expression in those \(3m^2\) selfadjoint block variables.
+To verify nonvanishing, evaluate at zero background on actual scalar semicirculars free from the matrix units: the [distinct free-panel criterion](../claims/Yin_C_F0351_v9.md#kernels) gives a nonzero corner because \(R\) is nonscalar, and the preceding block Wick rule realizes this evaluation on precisely the generic variables just used.
+Every denominator remains nonzero in the corresponding full matrix sense by its evaluation at that same unshifted free system.
+A nonzero scalar rational expression with these full denominators has a full scalar-coefficient affine realization and full augmented Schur realization over the free field, by linearizing its finite expression; equivalently use the full-linear evaluation criterion.
+Apply C0352v1 to the full linear pencils at the actual shifted \(3m^2\) block coordinates of \(\mathcal B\).
+They remain invertible in the affiliated algebra, so their scalar Schur expression, the desired \((i,j)\) entry, is nonzero (in fact invertible in that corner).
+All rational zero relations in the three primitive formal variables hold exactly on the original finite tuple wherever regular.
+
+For a fixed compact parameter patch and its real unit coefficient sphere this gives a uniform positive-fraction singular lower margin for the bounded approximants, even across unknown background subsequential models.
+Otherwise take a contrary subsequence with the parameters and unit coefficients converging and the candidate corner tending to zero in singular measure.
+Extract a background model as above.
+All denominators are adjoints, conjugates or ordinary transposes of the original \(P(X,Y)-w\) for a member of the finite tuple.
+Their singular laws have the usual unbarred free limit for that member or its conjugate, without a zero atom and uniformly in compact parameters by continuity in measure.
+Hence a fixed small regularizing cutoff costs arbitrarily small rank in every compared model; fixed bounded outside-word truncations and regularized polynomial approximation identify the limiting rational corner.
+It would vanish there, contrary to the shifted full-pencil argument.
+This also permits arbitrarily small fixed fractional error ranks and bounded approximant norms at the eventual positive counts, followed by the usual physical upper-row concentration for old-block exceptions.
+The pole and conjugate separation then use the *freely varying formal* companion \(\tilde y\), never an independence assumption on \(D_N,\bar D_N\).
+The checked one-real-direction and true planar border tests give the same conditional determinant comparisons as in the real-pseudo-variance construction.
+This local argument does not assert an independent scalar free partner for the full input itself at nonreal pseudo-variance.
+
+<a id="one-oblique-line"></a>
+## One oblique line and a companion with real pseudo-variance
+
+Suppose the first original upper law is \(e^{i\theta}\eta\) for a centered real variable \(\eta\) of variance one and \(\sin(2\theta)\ne0\).
+Take the second color to be either a real line with arbitrary real diagonal, a purely imaginary line with zero diagonal, or a full plane with real pseudo-variance and arbitrary real diagonal.
+The first color allows its original arbitrary real diagonal \(D_X\), already divided by \(\sqrt N\).
+With \(T\) the normalized strictly upper array of \(\eta\)'s plus \(D_X/(2\cos\theta)\), the two exact finite variables are
+\[
+ X=e^{i\theta}T+e^{-i\theta}T^*,\qquad
+ \widetilde X=\bar X=e^{-i\theta}T+e^{i\theta}T^* .
+\]
+The two-by-two complex change of coordinates has determinant \(2i\sin(2\theta)\).
+The equalities use the reality of the finite upper entries of \(T\).
+The comparison below uses an auxiliary complex Gaussian triangle only to compute old tracial limits.
+For the other color use one Hermitian axis with \(\widetilde Y=\pm Y\) or the invertible real-linear combination of two Hermitian axes in the [real-pseudo-variance construction](../claims/Yin_C_F0362_v13.md#joint).
+
+Fix \(m\) consecutive panels of equal size in the induced order of the old indices, leaving at most \(m-1\) indices aside.
+The normalized traces of fixed words with only the diagonal panel projections inserted have the same limits as those for a circular complex Gaussian strict upper \(T\) with entry variance \(1/N\) and an independent GUE for each of the other standardized Hermitian axes.
+Indeed every leading tree walk traverses an edge once in each direction and strict upper triangularity enforces the same ordered index inequalities.
+The variance-one contraction on an admissible triangular edge is unchanged by circularization.
+For the other original axes different-component contractions vanish in either orientation, even when the real and imaginary parts on the same original upper edge are dependent.
+The finite diagonal loops cost a free index.
+For variables with only two moments, first use a fixed centered truncated vector of upper coordinates, correcting its covariance on its support, and then use normalized Hilbert--Schmidt truncation and spectral clipping.
+The original Hermitian variables and their transposes are tight in singular measure, and \(T\) is a fixed linear combination of them, so polynomial comparisons in singular measure have the same truncation justification.
+Changing an entire independent upper-row group changes all the original variables and their partners by bounded rank per variable.
+The resulting exponential row concentration for bounded-variation singular tests works with these specified panels.
+
+Put \(N'=mk\) on the Gaussian side after the bounded index deletion and use the panel size \(k\) for a normalized block trace.
+The \(m\) diagonal triangular blocks have the individual limiting laws of \(m^{-1/2}\) times a zero-diagonal DT-operator with unit-variance upper Gaussian normalization.
+The strict upper off-diagonal blocks of the triangle are independent full complex Gaussian \(k\)-by-\(k\) matrices of entry variance \(1/N\).
+The blocks of the other GUE axes give independent Hermitian diagonal blocks and full complex upper blocks with their actual adjoints below.
+All these full blocks are independent of the diagonal triangular blocks.
+The diagonal triangular blocks can be represented by *freely independent copies* \(T_1,\ldots,T_m\) for the trace tests with diagonal panel projections.
+To see this, expand the panel trace as closed walks in the block labels.
+Condition on all diagonal triangular blocks and pair the remaining independent full Gaussian species by integration by parts.
+The leading contractions of an off-diagonal block \(Z_{ij}\) pair it with \(Z_{ij}^*\) and split a closed walk into two closed walks starting in panels \(j\) and \(i\), with coefficient \(k/N\).
+A GUE diagonal block has the same splitting rule on its own index, retaining both complementary segments there.
+The variance of each normalized trace produced in the splitting is \(O(k^{-2})\) by Gaussian Poincaré and the squared Frobenius gradient estimate for fixed words.
+The participating Gaussian operator norms have uniformly bounded moments, including each triangular block by a bilinear sphere net applied to the independent upper Gaussian entries.
+One may therefore perform the finitely many splittings under a fixed large norm cutoff or directly in expectation by Cauchy--Schwarz.
+After every full Gaussian has been removed, each closed walk uses only triangular diagonal blocks, hence only \(T_j,T_j^*\) for the single panel where it starts.
+The remaining products of marginal trace words have deterministic limits by the same variance estimate or independence between distinct diagonal panels.
+The free product of the \(m\) marginal DT laws and the normalized free semicircular and circular full-block variables satisfies exactly these tested recursions.
+This identifies all the colored trace data used for compressed singular counts, which insert diagonal projections only.
+
+In this particular representation the tuple of real and imaginary parts of the independent \(T_j\)'s, together with the independent real coordinates of the full blocks, generates an affiliated copy of its scalar free field.
+For each DT pair use the [scalar Fisher estimate of Aagaard](../audits/literature/Aag04/readme.md#scalar-dt-fisher).
+For \(A_j=(\sqrt2\Re T_j,\sqrt2\Im T_j)\) and an independent standard free semicircular pair \(S_j\), its rescaled estimate is
+\[
+                   \lim_{t\downarrow0}t\,\Phi^*(A_j+\sqrt t S_j)=0 .
+\]
+The positive fixed panel scaling is absorbed by replacing \(t\) by its fixed scalar multiple.
+For each positive-variance semicircular component the same limit follows from its finite positive limiting variance.
+Choose all perturbing semicirculars freely from the whole tuple and one another.
+Since the perturbed families are then free, [free additivity of scalar Fisher information](../audits/literature/Voi98/Yin_U006.md) sums those estimates at the same \(t\).
+Thus the complete \(d\)-component bounded selfadjoint tuple has \(\delta^\star=d\) and \(\Delta=d\) by the dimension inequalities on pp. 5–6 of [MSY23](../literature/pdf/MSY23.pdf).
+The [full-linear free-field criterion](../audits/literature/MSY23/Yin_U001.md#msy23-u001) gives injective evaluation of its scalar free field.
+This uses Aagaard over the scalar algebra for the individually free copies in the chosen block realization.
+
+Let \(R\) be any selfadjoint nonscalar member of the real basis of generic Schur kernels modulo scalars, expressed in \(T,T^*\) and the other full Hermitian axes.
+Its denominators are regular at the origin on a parameter patch excluding the scalar zero levels, so its nc power series at zero has a nonzero nonempty word.
+In an upper corner \(i<j\) choose a nonzero word containing \(T\) or a full Hermitian letter.
+If the first word contains only \(T^*\), use its adjoint word and the conjugate coefficient.
+For a lower corner interchange \(T,T^*\).
+Substitute the upper triangular generic block matrix and its adjoint, and one or two full generic Hermitian block matrices for the companion axes.
+Keep the chosen word in diagonal panel \(i\) until a chosen permitted letter, cross once there to \(j\), then keep the suffix in panel \(j\).
+The decorated monomial is unique.
+Its letter labels recover the original word, and the crossing generator and the two different diagonal alphabets recover the crossing slot.
+At this stage each diagonal triangle is written in the two complex letters \(T_i,T_i^*\), and each strict upper full block in its own letter and adjoint, an invertible linear change from the independent real formal coordinates.
+Therefore that scalar corner rational expression is nonzero in their free field, and so is its actual affiliated evaluation.
+The denominators for its block construction are full at zero, even when matrix elimination is performed by a scalar linearization of the entire rational expression.
+This gives a positive-fraction lower singular margin in every required pair of disjoint consecutive equal-sized panels, by compactness, regularized polynomial approximation and the atomless free singular laws of the individual old denominators as in the [mixed-background corner argument](#mixed-background-corners).
+For larger consecutive panels pass to a common equal-interval refinement, or choose the actual panels equal in each fixed construction.
+No arbitrary mixing of the old physical order is required for the fair-selector and disjoint-box steps, which need a fixed finite collection of disjoint rows and columns of positive fraction.
+
+The invertible change \((T,T^*)\leftrightarrow(x,\widetilde x)\) also permits an independent *formal* choice of \(\widetilde x\) at the simple commuting residual tests.
+Thus the four denominators in the [physical one-dimensional kernel](../claims/Yin_C_F0362_v13.md#poles) separate at the required generic levels, even if the second color is also supported on a line.
+The fresh oblique column is \(g=e^{i\theta}r\) on the omitted highest sites.
+Its quadratic Schur statistics are exactly \(r^{\mathsf T}K r\), while its left and right linear observations acquire only fixed unit complex factors.
+Consequently one uses one real selector per physical block for this column and uses the existing real or planar original-column law for the other color.
+The transpose-and-swap direction conjugates the line angle and preserves the stated companion classes.
+The [two principal trims](../claims/Yin_C_F0367_v7.md#statement) already apply to all these original two-moment inputs.
+This supplies a candidate terminal comparison for the two ordered polynomial families.
+Two arbitrary triangular colors share their physical nest, and after the full Gaussians have been integrated out a single diagonal panel can contain both of those triangular colors in the same trace.
+The one-variable DT calculation above does not evaluate that joint rational algebra.
+
+<a id="oblique-arbitrary-plane"></a>
+## A full planar color with nonreal pseudo-variance beside the oblique line
+
+The preceding conclusion also admits any genuinely two-dimensional companion.
+Here is the additional joint-model argument.
+Let \(Q\) be its real upper covariance and put \(Q=Q_0+qI_2\) for some \(q>0\) with \(Q_0\ge0\).
+In a diagonal panel represent the companion and its conjugate by a residual Gaussian Hermitian pair with covariance \(Q_0\), plus an independent circular Hermitian Gaussian and its conjugate, at the common panel scale.
+For each fixed panel size take a tracial subsequential limit of its joint background \((T_i,D_i,\widetilde D_i)\), including the triangular variable of the oblique color and the two residual Hermitian matrices of the companion.
+Their limiting operator norms are bounded by the Gaussian bilinear or Hermitian sphere-net bound, and normalized moments concentrate by Gaussian Poincaré at each fixed degree.
+The marginal law of \(T_i\) is the same scaled quasinilpotent DT law as above, even though its joint tracial law with \(D_i,\widetilde D_i\) may reflect the common physical order inside the panel.
+Now take the tracial free product of these whole panel backgrounds, one factor for each \(i\).
+In particular the \(T_i\)'s from different panels are freely independent.
+Adjoin free standard semicirculars independently of that whole tracial algebra.
+
+On each panel the circular Hermitian Gaussian and its conjugate give two independent *limiting* semicircular increments, both of positive scale \(\sqrt{2q/m}\).
+Indeed they are orthogonal combinations of independent real symmetric and pure-imaginary skew Gaussian Hermitian matrices of equal variance.
+The transpose covariance contracts a normalized trace with an \(O(1/k)\) error at panel size \(k\), whereas the opposite orientation gives the scalar Wick split with the indicated covariance.
+For an upper off-diagonal panel pair \(i<j\) the two full complex blocks of \(Y,\widetilde Y\) have opposite-direction covariance
+\[
+ {1\over m}\begin{pmatrix}1&\rho\\\bar\rho&1\end{pmatrix},
+                  \qquad \rho=\mathbb E\xi_Y^2,\quad |\rho|<1 .
+\]
+Thus in the limiting closed-walk tests their upper blocks are an invertible complex linear combination of two independent circulars, with adjoints below.
+In finite Gaussian matrices the two upper blocks are correlated across the same \((a,b)\), including same-orientation contractions.
+Such a contraction includes an extra transposed segment and costs \(O(1/k)\) in normalized trace, by the same conditional Wick formula as above or by writing their real and imaginary arrays as two independent rectangular real Gaussians after a real covariance square root.
+Their opposite contractions are exactly those displayed.
+The strict upper off-diagonal blocks of the oblique triangle supply additional independent circulars.
+The full-block splittings with diagonal panel projections again leave products of closed background words lying each in one single panel.
+Such a word may now contain the three members of that same panel background together, precisely as in the actual trace sample.
+Consequently the free product of the *whole* marginal panel backgrounds reproduces every such test after integration of the full blocks.
+
+Write \(U\) for the real and imaginary parts of all \(T_i\), with nonzero fixed normalizations.
+The remaining generic selfadjoint block variables, after invertible real changes on each nondegenerate support, have coordinates \(V_j=d_j+\sigma_js_j\) with \(\sigma_j>0\), \(d_j\) in the joint background, and \(s_j\) the independent freely added semicirculars.
+In the full free-product standard tracial representation let \(P_\Omega\) be its vacuum projection and \(R_j\) the [right creation operators](../claims/Yin_C_F0352_v1.md#dual).
+They commute with every background entry and satisfy \([V_i,R_j]=\sigma_j\delta_{ij}P_\Omega\).
+For a finite-rank cycle \(\sum_i[F_i,U_i]+\sum_j[H_j,V_j]=0\), test by \(b'R_jc'\) for arbitrary two operators in the commutant of this entire free product and take the ordinary operator trace.
+The [bounded dual trace argument](../audits/literature/MSY23/Yin_U005.md#definition-61-and-proposition-62-the-dual-system-route) gives \(\sigma_j\langle(c')^*\Omega,H_j b'\Omega\rangle=0\).
+The commutant has cyclic vector \(\Omega\), whence \(H_j=0\) for every \(j\).
+Every full square affine pencil of \(U\) is injective before extending its tracial algebra, by the DT Fisher argument already given.
+Its zero-kernel spectral projection stays zero under the faithful trace-preserving inclusion into the full free product.
+Applying [MSY23, Theorem 3.1](../audits/literature/MSY23/Yin_U002.md#theorem-31-all-four-implications-reconstructed) in that larger finite tracial algebra gives \(\Delta(U)=\#U\) *there*, so the remaining finite-rank cycle \(\sum_i[F_i,U_i]=0\) also vanishes.
+This proves maximal \(\Delta\), and hence injective scalar free-field evaluation, for the full selected block tuple.
+The argument does not assume the residual companion is free of a triangular variable in its own panel.
+
+The one-crossing power-series coefficient now applies with two full formal Hermitian letters for \(Y,\widetilde Y\).
+All compact-patch margins and true physical restorations follow as in the preceding section, with the original planar companion using one selector per independent whole-site endpoint pair.
+This extends the first oblique-line argument to its arbitrary full-plane partner under finite second moments, including nonreal pseudo-variance and dependent coordinates inside one raw upper entry.
+Two oblique lines would leave two distinguished triangular variables together inside *each* panel background and supply no two-dimensional semicircular increment for the second one.
+For instance two independent upper Gaussian triangles in the same ordered \(N\)-site nest satisfy \(\lim\tau_N(T_1^*T_1T_2^*T_2)=1/3\), because the two independent covariance expectations at site \(a\) are both \((a-1)/N\).
+Each individual second moment tends to \(1/2\), so their joint scalar freeness would instead give \(1/4\).
+The rational corner criterion for that joint tuple remains unresolved.
+
+<a id="two-oblique-split-kernels"></a>
+## Separating the two actual Schur summands on interlaced physical panels
+
+The actual one-dimensional-border kernels do not require a joint free field on the two triangular colors.
+Take both strict upper laws on oblique lines \(e^{i\theta_c}\mathbb R\), \(\sin(2\theta_c)\ne0\), with arbitrary real finite-second-moment diagonals.
+Each Hermitian real linear combination of entries of the genuine symmetric Schur kernels has the form
+\[
+        H=f(X,Y)+g(\overline X,\overline Y).
+\]
+Here \(f,g\) are separately selfadjoint rational expressions, with real coefficient coordinates of the chosen linear combination, at the selected nodes and their complex conjugates.
+Indeed group \(K,K^*\) in the unbarred variables and \(K^{\mathsf T},\bar K\) in the barred ones in each of the two [physical symmetric arrays](../claims/Yin_C_F0362_v13.md#poles).
+There is no product mixing a barred and an unbarred letter in either summand.
+Each denominator belongs to one semicircular tuple and is invertible in its affiliated algebra, from the usual atomless singular law for that individual old polynomial.
+
+Use the panel label \(\lambda_a=a\bmod m\) in the induced increasing order of the old indices, with \(m\ge2\) fixed.
+The continuous physical coordinate \(u\in[0,1]\) has independent uniform label \(\lambda\in\{1,\ldots,m\}\) in each limiting vertex variable.
+In fact, for any fixed tree walk the scaled indices of its vertices with prescribed labels converge jointly in their Riemann sums to product Lebesgue measure times the corresponding product \(m^{-1}\) weights.
+Distinctness constraints cost a vanishing fraction, and the ordering comparisons have boundary in finitely many null hyperplanes.
+Truncation for two-moment inputs, opposite orientation on each leading edge and upper-row-group concentration are as in the preceding old-variable comparison.
+
+The following explicit Hilbert-space representation realizes the colored trace moments.
+For paths of length \(n\), use \(L^2\) of \(n+1\) continuous coordinates and their independent finite labels, with product probability measure and orthogonal summands indexed by the color sequence \(c_1,\ldots,c_n\).
+The vector \(\Omega\) is the constant on length zero.
+Let the left diagonal algebra multiply at the first vertex.
+For original or conjugate sign \(\epsilon=1,-1\), left creation of color \(c\) prepends a vertex and that color, multiplying the lifted old path by
+\[
+                  k_{c,\epsilon}(u_0,u_1)
+                    =e^{i\epsilon\theta_c\operatorname{sgn}(u_1-u_0)}.
+\]
+The Hermitian variables are these creations plus their adjoints.
+Contracting a creation-annihilation pair across an intervening diagonal multiplies the integrand at \((v,u)\) by \(\bar k_{c,\epsilon}(v,u)k_{c,\epsilon'}(v,u)\), matching the raw opposite-direction covariance at the ordered pair \((u,v)\).
+The noncrossing path recursion reproduces all leading colored trees with diagonal insertions and the finite tracial vacuum state.
+The cyclic tracial representation is understood with its faithful trace quotient.
+For each fixed sign the covariance against any slow diagonal \(b\in B=L^\infty[0,1]\) is \(\delta_{cd}\tau(b)\), so each individual original or conjugate tuple has the scalar free semicircular law freely from \(B\).
+This last assertion follows directly by scalar Wick splitting with interposed \(B\) factors.
+The algebra generated by the slow time and the joint old tuple sends \(\Omega\) into vectors independent of *all* the fast labels, as seen on words and then by \(L^2\) closure.
+
+Let \(e_i\) be the diagonal fast label projection at \(i\).
+If \(e_iH e_j=0\) in the affiliated algebra for one fixed \(i\ne j\), simultaneous permutations of the labels, fixing all old variables, give the equality for all ordered distinct pairs.
+Thus \(H\) commutes with every \(e_i\) in the affiliated algebra.
+The bounded transform \(a=(H-i)^{-1}\) is in the old algebra and also commutes with these projections.
+Right multiplication by a diagonal function is multiplication at the *last* vertex on path space: this operator commutes with every left creation, its adjoint and the left diagonal algebra, and agrees with left multiplication on \(\Omega\).
+On length \(n\ge1\) the squared \(L^2\)-norm of \([e_i,a]\Omega\) is \(2m^{-1}(1-m^{-1})\) times the squared norm of that length component of \(a\Omega\).
+Indeed its fast initial and final labels are independent, and that component has no label dependence.
+The zero commutator forces \(a\Omega\) to have length zero and depend only on slow time.
+The trace-preserving conditional expectation onto \(B\) is the \(L^2\) projection onto these vectors.
+Faithfulness gives \(a\in B\) and hence \(h=H\in\mathcal U(B)\).
+
+In fact \(h\) must be a scalar.
+For each \(M\) with \(p=\mathbf1_{[-M,M]}(h)\ne0\), put \(F=p f p,\ G=p g p\) in the corner's affiliated algebra.
+Since each separate tuple algebra is scalar free from \(B\), the \(pBp\)-conditional expectations of \(e^{itF}\) and \(e^{-itG}\) are scalars times \(p\).
+For a bounded spectral truncation of \(f\), the conditional moments of \(p f p\) are scalars times \(p\) by the scalar free moment expansion, since every intervening \(B\) letter is \(p\).
+Continuous approximation gives this property for the bounded exponential.
+Let the spectral truncation tend to infinity in measure: the selfadjoint compressions converge in measure, hence their bounded continuous exponential functions converge in \(L^2\) at each fixed \(t\).
+The same applies to \(g\).
+Now \(F+G=p h p\) is bounded.
+The bounded-perturbation Duhamel identity gives in the strong topology as \(t\to0\)
+\[
+       {e^{it F}-e^{-itG}\over it}
+          ={1\over t}\int_0^t e^{i(t-u)F}(p h p)e^{-iuG}\,du
+             \longrightarrow p h p .
+\]
+The integrand is uniformly bounded and the convergence therefore also holds against the trace in \(L^2\).
+Applying the conditional expectation gives \(p h p\) a scalar multiple of \(p\).
+The increasing nonzero cuts have compatible scalar values, so \(h\) itself is scalar.
+
+It remains to identify the intersection of the two ordinary semicircular tuple algebras.
+For each fixed sign, the normalized free Wick word of color sequence \(\boldsymbol c\) applied to \(\Omega\) is precisely
+\[
+           \prod_{a=1}^n k_{c_a,\epsilon}(u_{a-1},u_a)
+\]
+in the length-\(n\) summand of that color sequence.
+Subtracting the leading matched annihilation in the usual semicircular Wick recursion gives this identity, since each matched same-sign letter has conditional second moment one.
+These vectors give one orthonormal basis for each separately generated algebra in its \(L^2\) closure, by cyclicity and the triangular Wick change of basis.
+For every nonempty color sequence the ratio of the two basis functions is nonconstant.
+Any one edge's sign in the adjacent comparison pattern can be flipped while keeping all other signs prescribed: both orientations of a path have a nonempty open subset of \((0,1)^{n+1}\) realizing each pattern, by ordering the vertices in a linear extension of its directed path.
+Such a flip multiplies the ratio by \(e^{\pm4i\theta_c}\ne1\).
+Comparison of the orthogonal lengths and color labels gives intersection consisting just of constants.
+The conclusion for an affiliated selfadjoint element in both algebras follows by applying it to its bounded resolvent.
+Since \(f+g=h\) is scalar, the same affiliated operator \(f=h-g\) belongs to that intersection; both summands are scalar.
+Their individual scalar evaluations are scalar formal identities because each single free semicircular tuple faithfully realizes its free field.
+Every nonscalar formal Hermitian combination therefore has a nonzero actual fast-label corner on *each* distinct ordered pair.
+
+This proves the old singular margin by the same compactness and individual-denominator regularizations as in the signed-axis proof.
+The exact finite zero identities required in recovering the basis concern each scalar formal summand separately and thus hold on the corresponding finite tuple wherever regular.
+The formal barred coordinates are freely selectable for the commuting pole test; this is justified here for the split expressions solely by the intersection argument, without an assertion of injective evaluation for general mixed rational expressions.
+Both oblique fresh columns have their actual one-dimensional phases and use their real-coordinate selectors as already checked.
+Their diagonal noises do not affect the exact split into original and conjugate variables.
+Thus for the two factorized and ordered-coefficient polynomial families the two-oblique terminal condition reduces to the independently checkable split-kernel argument above, even though joint scalar freeness of two triangles fails.
+
 ## A conditional multi-panel estimate
 
 First fix an old block.

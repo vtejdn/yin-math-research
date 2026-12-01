@@ -26,4 +26,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_J_F0008](programs/Yin_J_F0008/readme.md) | Finite complex128 weighted Hilbert–Schmidt inverse/unweighting probes with residual and positive-input controls; 30 default finite cases, without an asymptotic or full-domain conclusion. |  |
 | [Yin_J_F0009](programs/Yin_J_F0009/readme.md) | Actual-law mixed-word Haar/Poisson coefficient kernels and coordinate-change diagnostics; exact finite coefficient/control checks and separately limited floating angular scans. |  |
 | [Yin_J_F0010](programs/Yin_J_F0010/readme.md) | Seeded 200000-draw one-Kraus size-two affine determinant screen; ordinary floating-point consistency evidence, without a certified global inequality. |  |
+| [Yin_J_F0011](programs/Yin_J_F0011/readme.md) | Exact rational residual and word-energy checks for the limiting single-edge cubic at the imaginary unit. |  |
 | [Yin_J_G0001](programs/Yin_J_G0001/readme.md) | Exact integer finite orbit-Gram and bounded reciprocal-pattern certificates; three native programs and required ledger input blocks, with source-only output locations and no receiving run. |  |

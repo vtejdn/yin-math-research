@@ -106,4 +106,7 @@ Control the frequency of remaining edges whose one-edge determinant is close to 
 The [square-size criterion](../claims/Yin_C_F0373_v12.md#decision-square-phase-reviewed) requires information about the phases of the actual sequential roots at the precision of the raw integer lattice.
 Estimate their variation between square sizes or control the ordinary loss on the matched edges whose amplitudes approach the limiting real roots.
 The [band-deletion proof](../claims/Yin_C_F0373_v13.md#decision-resonant-bands-reviewed) localizes the remaining physical comparison to the actual integers in deterministic shrinking amplitude bands.
-Test the lattice distances of the conditional roots when reintroducing those integers.
+The [free cubic certificate](../claims/Yin_C_F0380_v1.md#decision-pulse-certificate-reviewed) identifies exactly two simple real resonances at the imaginary unit.
+The [true-history estimate](../claims/Yin_C_F0373_v15.md#decision-macroscopic-nonband-reviewed) controls the next true draw after all nonband restorations and a polynomially growing band prefix.
+The [exact scalar reduction](../claims/Yin_C_F0373_v16.md#decision-polylog-shells-reviewed) bounds the remaining dimension by \(C\log^{20}(N+3)\).
+Use the independent original signs and true rare integers to test the lower tail of this smaller determinant, accounting for how the remaining channels interact.

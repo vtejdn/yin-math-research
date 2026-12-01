@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Extend the ordered Brown theorem to complex inputs, test the actual critical integer phases under arbitrary coupling, and handle lower-rank alternating coefficient spaces at zero. |
+| priority | Test the reflected Schur kernels on oblique upper laws, control the ordinary determinant of the last resonant channels at the imaginary unit, and extend the central pencil comparison beyond the commutator pivot. |
 
 ## Current allocation and discriminating tests
 
@@ -29,9 +29,13 @@ Its planar estimate leaves the prescribed-point question for general powers open
 
 For F0012 the [general factor theorem](../claims/Yin_C_F0362_v10.md#decision-polynomial-factors-reviewed) and the [open set of ordered arrays](../claims/Yin_C_F0362_v11.md#decision-generic-ordered-reviewed) give the full ordinary Brown comparison with two real finite-variance colors.
 The [complex terminal comparison](../claims/Yin_C_F0362_v12.md#decision-two-dimensional-ordered-reviewed) now covers the same families for two full-dimensional complex upper laws.
-For one-dimensional complex upper support, test the reflected-coordinate kernels on the actual phase lines.
+The [mixed covariance proof](../claims/Yin_C_F0362_v14.md#decision-anisotropic-mixed-reviewed) also covers a general plane beside a real axis or a zero-diagonal imaginary axis.
+For oblique upper support, test whether an actual reflected Schur coefficient can vanish between two disjoint panels.
 For F0014, pursue the [fixed-\(i\) heavy-tailed product](Yin_S_F0034.md#atomic-input-at-the-positivity-threshold) at the pure \(k^{-4}\) masses, where the [integer-tail proof](../claims/Yin_C_F0373_v5.md#decision-thinner-power-tail-reviewed) loses the logarithmic gain that makes the total restoration error tend to zero.
-For F0013, use the [critical sign-pencil calculation](#a-critical-real-shift-for-f0013) to test which other finite coefficient spaces have an isolated bounded Dyson root.
+The [critical product off both axes](../claims/Yin_C_F0380_v2.md#decision-off-axis-reviewed) now has its full ordinary lower comparison under the original laws.
+At the imaginary unit the [certified pulse](../claims/Yin_C_F0380_v1.md#decision-pulse-certificate-reviewed) has exactly two simple real resonances.
+For F0013, the [two-plane commutator comparison](../claims/Yin_C_F0376_v14.md#decision-two-complex-planes-reviewed) uses a particular finite pivot at zero.
+Test whether other Hermitian coefficient spaces without a positive diagonal support difference admit a terminal comparison on their actual small singular spaces.
 
 For any real quadratic in independent real finite-variance Wigner inputs, the [general quadratic theorem](../claims/Yin_C_F0186_v42.md#statement) gives the two initial trims and summable deviations of the area where the first left or right overlap is inadequate.
 It allows the two new columns at a step to be dependent.
