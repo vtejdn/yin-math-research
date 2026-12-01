@@ -498,6 +498,138 @@ The fixed-prefix failures are exponential in \(N\) except for the actual common 
 For the \(N/2\le m\le N\) principal prefixes at common normalization use the row guard once on the full array and restrict it, enlarging the relative deletion count by at most two.
 The remaining fixed tests permit a union over those prefixes and the bounded native scalar factors \(\sqrt{m/N}\) preserve all strict margins.
 
+<a id="axial-first-order"></a>
+## An actual imaginary-axis diagonal separates the two signed fields to first order
+
+Use a strictly expanding square combined symbol \(L=D+\sum A_i W_i\) as in the [matrix-base construction](../claims/Yin_C_F0385_v12.md#blowup), with every active strict upper on the real or imaginary axis (\(\epsilon_i=+1,-1\)).
+Suppose at least one imaginary-axis color \(h\) with \(A_h\ne0\) has a genuinely positive-variance raw real diagonal.
+Remove every such diagonal from its own original matrix to write \(W_i=X_i+\delta H_i\), \(\delta=N^{-1/2}\).
+Here \(H_i\) is the independent raw real diagonal on those imaginary colors only, and is zero otherwise.
+Keep every real-axis diagonal in its true \(X_i\).
+Then \(\bar X_i=\epsilon_i X_i\) exactly on the finite matrices, and \(\overline{W_i}=\epsilon_i(X_i-\delta H_i)\).
+The different nonzero \(H_i\)'s are independent centered commuting diagonals and are jointly independent of \(X\).
+
+For each pair \(j,k\) of raw line directions let \(F_{jk,C}\) be the original-field expression with both original and adjoint trace terms from the [physical polarization formula](../claims/Yin_C_F0385_v5.md#panels), including the scalar phase \(\bar\gamma_j\gamma_k\).
+Put \(\widetilde F_{jk,C}(x)=\overline{F}_{jk,C}(\epsilon x)\), with the bar conjugating the scalar coefficients.
+The real raw kernel seen by a real functional \(C\) on the true Schur output, up to the fixed common factor, is exactly
+\[
+        F_{jk,C}(X+\delta H)+\widetilde F_{jk,C}(X-\delta H).
+\]
+Work in the full complex matrix output as a real space when the original and adjoint classes are inequivalent, and in the Hermitian matrix space after the [true constant left normalization](../claims/Yin_C_F0385_v12.md#terminal) when they are equivalent.
+Let \(\mathcal N\) consist of all real functionals \(C\) for which every \(F_{jk,C}+\widetilde F_{jk,C}\) is scalar as a free rational function, and choose a real orthogonal complement.
+For \(C\in\mathcal N\) the true scalar can be discarded between disjoint physical panels.
+The remaining kernel is the exact difference \(F_{jk,C}(X+\delta H)-F_{jk,C}(X-\delta H)\).
+This is a finite rational identity on all regular true substitutions, not a division of a previously regularized error.
+The normalized limit is \(2\sum_i \partial_i F_{jk,C}(x)\# H_i\), with the ordinary free difference quotient and a two-leg contraction.
+The usual inverse identity proves it term by term: for \(M_\pm=D+\sum A_i(X_i\pm\delta H_i)\), \((M_+^{-1}-M_-^{-1})/\delta=-2 M_+^{-1}(\sum A_iH_i)M_-^{-1}\), and likewise in the adjoint branch.
+For \(C\in\mathcal N^\perp\) retain the unscaled limit \(F_{jk,C}+\widetilde F_{jk,C}\).
+The normal space does not depend on the nearby common native noise scale, since real dilation of all generators by a nonzero constant is invertible in their free field.
+
+Here are the independence details for this combined normalized list.
+The semicircular algebra \(\mathcal A\) is scalar free from the tensor product of the joint diagonal algebra \(\mathcal D=W^*(H_i)\) and the equal fast panel labels by the original colored doubled-tree comparison.
+If a given real combination has all its ordered panel tests zero, permutations of the labels force its raw function at each \(j,k\) to commute with every fast projection.
+By the [two-endpoint fast-label comparison](../claims/Yin_C_F0362_v22.md#panels) it belongs to \(\mathcal U(\mathcal D)\).
+For a nonselfadjoint raw function, apply this first to its affiliated real and imaginary Hermitian parts: every ordered off-diagonal corner of both is zero.
+Duplicate \(\mathcal A\) freely with another \(\mathcal A'\), fixing the same commuting diagonal algebra.
+Subtracting the two copies of the putative relation leaves a pure term of the zeroth-order tests and terms linear in each raw centered \(H_i\).
+Common bounded injective multipliers on the left and right regularize all rational coefficients as in the [copied-algebra tensor proof](../claims/Yin_C_F0362_v22.md#tensor).
+Conditional expectation onto \(\mathcal A*\mathcal A'\) removes all the diagonal terms, and their squared \(L^2\) norm is the sum of the two-leg tensor norms weighted by \(\operatorname{Var}H_i\).
+Indeed the centered independent diagonal coordinates have zero cross covariance.
+Undoing the common multipliers, the zeroth-order combination is scalar and therefore its coefficient in \(\mathcal N^\perp\) is zero.
+For the normalized coefficient \(C\in\mathcal N\), each \(\partial_iF_{jk,C}\) on a genuine diagonal is equal as an algebraic tensor to its version in the independent copy.
+The intersection of the finite algebraic tensors on the two copies consists only of \(\mathbb C(1\otimes1)\); the one-leg affiliated intersection is scalar by spectral projections or polar transforms, and the tensor assertion follows by extending a vector-space basis from their common line.
+In particular \(\partial_hF_{jk,C}\) is a scalar tensor for every \(j,k\).
+
+At the Hermitian matrix base of the strict combined pencil this conclusion kills every Taylor coefficient of length at least two containing an increment of the distinguished color \(h\).
+Indeed the derivative of \(F_{jk,C}-a_{jk}x_h\) in that letter is zero in the free tensor algebra.
+After substituting \(T_i\otimes1+\sum E_{uv}\otimes y_{iuv}\), its variation in each \(y_{huv}\) is identically zero at every regular expansion point, since the total derivative in the original color vanishes.
+In the formal series a cut at a marked \(h,u,v\) in a word identifies that word uniquely from its prefix and suffix.
+Thus no such marked word remains in the expansion, except possibly the single linear increment of \(a_{jk}x_h\) itself.
+The span of words of length at least two containing an \(h\)-increment has the full required image in the original/adjoint algebra from [the matrix-base proof](../claims/Yin_C_F0385_v12.md#terminal).
+For detail, every simple projection of the \(h\)-increments is nonzero and the nonempty words span the unital algebra on that component.
+Multiplying on both sides by the spans of nonempty words makes the full two-sided ideal of the \(h\)-increment using only words of length at least three, also after separating inequivalent classes.
+If the original and adjoint classes are distinct, the original trace then forces \(A_k C^* A_j=0\) on every pair; joint ranges and kernels force \(C=0\).
+If the classes are equivalent, normalize exactly to Hermitian symbols and use Hermitian \(C\); the two original trace terms coincide, and the same single simple algebra gives \(C=0\).
+This separates every unit real functional on the combined normalized old kernel list.
+
+For the physical realization, keep a true top inverse of \(L(X+\delta H)\) past its \(r\) bottom singular values.
+For the finitely many other denominators, including at the reflected \(X-\delta H\), remove a small fixed fraction by a fixed small singular cutoff.
+All of their free individual denominators are full, and the raw signs on the diagonal preserve the original two-moment law.
+On each regular finite tuple the difference-of-inverses identity precedes all height approximations; replacing either inverse by a top or a hard-cut inverse gives only the sum of the ranks of the omitted images in the difference and in each product.
+This persists after dividing by \(\delta\).
+If an involved pencil is singular, regularize the *tuple* by generic deterministic Hermitian substitutions of the same original upper symmetry, or work on sizes admitting the invertible substitution, and pass the retained inverse identities modulo the finite rank budgets.
+This point requires checking that the simultaneous regular substitutions are dense even if the noiseless alternating limit lacks an odd-dimensional scalar substitution.
+One can instead derive the normalized difference directly for arbitrary generalized inverses \(G_\pm\):
+\[
+ (G_+-G_-)/\delta
+  =-G_+((M_+-M_-)/\delta)G_-+
+       \{G_+(I-M_-G_-)-(I-G_+M_+)G_-\}/\delta .
+\]
+The two residual terms have ranks at most the two discarded singular counts.
+The rational scalar relations on \(\mathcal N\) must likewise hold modulo the fractional ranks when a regular evaluation at the same physical size is absent.
+One way is to compare after adjoining a bounded number of generic physical channels of a common matrix witness size, preserving the original old input as a principal corner up to bounded rank; that same-size padding and perturbation is to be checked before formally using the identity on singular arbitrary prefixes.
+
+After this exact rank transfer, first clip the raw \(H_i\) at sufficiently large fixed levels, then replace the individual hard-cut inverses by fixed-height bounded regularizations with arbitrarily small off-range norm errors.
+The normalized true list is thereby compared at fixed precision to the independent-diagonal free model with its full normalized output ball.
+The unscaled matrix basis equals that normalized basis on \(\mathcal N^\perp\) and has a factor \(\delta\) on \(\mathcal N\).
+Hence both \(\delta I\) and \(\delta(I-ee^*)\) have uniformly bounded target representations.
+A true initial product of \(O(H)\) complementary minors pays at most \(N^{-O(H)}\) extra, and a regular site pays \(N^{-O(1)}\); the signed-gap and original-column probabilities are unchanged after enlarging the fixed exponents.
+No original diagonal is resampled in the actual future edge experiment.
+
+<a id="axial-alternating"></a>
+## Standard-axis finite transposes and an alternating two-site terminal
+
+If every active imaginary upper has zero real diagonal, write \(W_i=\gamma_i H_i\), \(\gamma_i=1\) on the real axis and \(i\) on the imaginary axis.
+The physical arrays \(H_i\) are entrywise real with \(H_i^\mathsf T=\epsilon_i H_i\).
+For \(B_i=\gamma_iA_i\), the strict upper block is \(\sum B_i r_i\) on real coordinates and its lower return is \(\sum\epsilon_i B_i r_i\).
+On coefficient tuples the nontrivial exact operations are entrywise conjugation \(B_i\mapsto\bar B_i\), signed transpose \(B_i\mapsto\epsilon_i B_i^\mathsf T\), and signed adjoint \(B_i\mapsto\epsilon_i B_i^*\), with the usual operations on the constant drift.
+A real matrix base of the correct signed symmetry exists without any invertible scalar substitution.
+First take simultaneous Hermitian \(S_i\) for which \(L(S)\) and \(L(\epsilon\bar S)\) are invertible, using complex Zariski density of Hermitian inputs and a common multiple of the necessary witness dimensions.
+The Hermitian block arrays \(\operatorname{diag}(S_i,\epsilon_i\bar S_i)\) admit the common antiunitary real structure swapping the two blocks after entrywise conjugation.
+Its square is one and it sends each such array to its sign \(\epsilon_i\) times itself.
+In an orthonormal fixed real basis these are real symmetric for positive signs and purely imaginary Hermitian for negative signs.
+Dividing by \(\gamma_i\) gives the promised real signed-transpose base, and the four constant denominators are the original matrix and its three corresponding reflections.
+All formal increment matrix units are otherwise independent across the original letters, giving the same intertwiner descent as in the [matrix-base algebra](../claims/Yin_C_F0385_v12.md#blowup).
+
+An equivalence with the signed transpose gives an exact constant normalization to an ordinary symmetric or alternating *full physical matrix*, because the one-dimensional space of intertwiners is invariant under transpose-and-swap.
+In the alternating case its fixed coefficient matrices \(K_j\) on the real \(H_j\)'s have \(K_j^\mathsf T=-\epsilon_j K_j\), and \(K_0^\mathsf T=-K_0\).
+All genuine returning blocks are the negatives of ordinary transposes, even though a single auxiliary \(K_j\) may itself be symmetric.
+If the coefficient package is also equivalent to its complex conjugate, write \(\bar K_j P=QK_j\) for every \(j\), including the drift.
+Taking signed transposes gives another such pair \(Q^{-\mathsf T},P^{-\mathsf T}\), so uniqueness implies \(P^\mathsf T\bar K_jP=\lambda K_j\) with one common \(\lambda\).
+Composing the original and conjugate pairs gives \(\bar P P=sI,\ \bar Q Q=sI\), where \(s\) is nonzero real by similarity to its conjugate; rescale both pairs to \(s=\pm1\).
+Then \(|\lambda|=1\) and a common phase gives \(\lambda=1\).
+The antilinear map \(\bar P\circ{\rm conj}\) therefore preserves all the signed bilinear forms up to conjugation.
+For positive square its fixed real basis makes all \(K_j\) real; for negative square a quaternionic basis with \(\kappa=J_0\circ{\rm conj}\), \(J_0^\mathsf T=-J_0=J_0^{-1}\) standard real, makes all \(K_j\) quaternion-linear.
+In the latter case the whole original alternating pencil is both complex skew and quaternion-linear.
+Left multiplication by \(-J_0\) changes it to a Hermitian quaternion-linear matrix, since \(L^*=-\bar L\) and \(\bar L J_0=J_0 L\).
+The accepted [paired quaternionic terminal](../claims/Yin_C_F0385_v4.md#terminal) can then use \(I\) and \(I-ee^*-(\kappa e)(\kappa e)^*\), one physical site at a time.
+The two-order terms on a Hermitian test agree exactly, and the trace of a quaternion-linear channel product is real on true physical blocks.
+Hence the single irreducible matrix algebra sees all Hermitian quaternion-linear functionals.
+
+For a real alternating pencil, or a complex alternating pencil whose coefficient package is inequivalent to its conjugate, group the terminal sites in pairs on sizes with \(qN\) even.
+The old skew-Takagi low gap has even bottom dimension \(r\) when the starting old size is \(n=N-4H\).
+Use \(r/2\) packages with one genuinely active new channel \(e\) on each physical site, making \(r\) actual columns.
+The true low-space puncture from the [sitewise theorem](../claims/Yin_C_F0385_v11.md#statement) and the induced [square observation](../claims/Yin_C_F0385_v12.md#low) give one supported real witness for each successive perpendicular in the complex old space.
+The returning data are negative transposes, so at zero old bottom the oriented leading product is the square of this same complex active determinant, up to a nonzero constant sign.
+Use two disjoint copies of each early witness as in the genuine matched-coordinate construction.
+
+For each late pair keep its first probe entirely in the first new site of its package and its second probe in the other.
+Their polarized package matrix then has only the ordered top-right block \(Q=Z_1(c)^\mathsf T G Z_2(d)\) and its negative transpose in the bottom-left block.
+Nothing imposes symmetry on \(Q\).
+In the real representation a vanishing real functional forces \(\operatorname{Tr}(C^\mathsf T K_j^\mathsf T G K_k)\) scalar for every ordered pure-color pair; for the inequivalent conjugate complex case the real test adds its conjugate and the two simple matrix factors separate.
+The full derivative algebra at the real signed matrix base gives \(K_k C^*K_j^\mathsf T=0\) and joint images and kernels give \(C=0\).
+Thus the supported top-right matrices span the full real or full complex \(q\)-square matrix space with a positive convex margin, respectively.
+At an initial package choose the exact off-diagonal target \(I-ee^\mathsf T\), and at a regular package \(I\), taking \(e\) as a real coordinate.
+These give the full package targets \(J_2\otimes(I-ee^\mathsf T)\) and \(J_2\otimes I\).
+In the initial gap each physical site has two early slots and one slot from each of \(2q-2\) matched pairs; a regular package uses \(2q\) matched pairs, one slot at each physical site.
+Consequently the degree is \(4q\) per package, \(2q\) per physical site, with no superfluous diagonal term.
+Distinct old site labels can be reserved across all early and late probes even inside a package.
+The raw vector at one old label is the \(2g\)-dimensional pair of independent new-to-old original site vectors.
+Their cross link is internal to the new package and can be fixed beforehand.
+The true two-copy reverse-column estimate applies to these entire package vectors with that fixed degree.
+The complementary principal trim and largest-gap loss are the previous ones; all packages and the remaining number \(4H-r\) of regular physical sites are even.
+For odd \(q\) odd sizes have identically singular alternating matrices and the comparison uses every even size; for even \(q\) all sizes are eligible.
+
 <a id="ehr25-fullness"></a>
 ## The covariance hypothesis in the correlated cusp local law
 

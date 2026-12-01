@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Restore the large entries of every color in the independent middle-color product, and identify which conditional estimates survive when a color occurs twice in one word. |
+| priority | Identify the real and imaginary axis blocks still contributing to a polynomial linearization, and test the signed scalar divisors when a middle color or a sandwich factor repeats. |
 
 ## Real roots of an indefinite finite model
 

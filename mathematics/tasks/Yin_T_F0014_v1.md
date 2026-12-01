@@ -229,6 +229,12 @@ The [middle-color projection](../claims/Yin_C_F0387_v2.md#decision-rectangular-p
 For an independent affine left factor multiplying a sum of a real affine polynomial, the anticommutator, and several terms of the form \(Z_jYZ_j\), the [real](../claims/Yin_C_F0387_v1.md#application) and [planar](../claims/Yin_C_F0387_v2.md#planar-product) applications give convergence in probability at every fixed point and almost surely along all dyadics when the strict upper laws have finite fourth moments.
 The true diagonals only require second moments.
 
+The [exact linearization and matrix substitution theorem](../claims/Yin_C_F0385_v12.md#decision-combined-blocks-reviewed) establishes this Task's ordinary limsup for every complex polynomial and every prescribed point when all participating colors have planar covariance or oblique-line laws.
+It also gives convergence in probability through all sizes and almost surely along the whole dyadic sequence in that regime.
+For the independent middle-color product the [original two-moment proof](../claims/Yin_C_F0387_v3.md#decision-all-colors-bare-reviewed) gives a deterministic witnessing dyadic subsequence for each point when all upper laws are real or all have planar covariance.
+
+For this product with nonzero left constant, affine constant and every linear sandwich-color coefficient, the [signed-divisor proof](../claims/Yin_C_F0387_v4.md#decision-all-support-divisor-reviewed) gives the full limsup at every prescribed point for arbitrary mixtures of upper-law supports, with only the original second moments.
+
 ## Public literature boundary
 
 The [2026-11-05 primary-source comparison](../ledger/Yin_L_F0062_v1.md#wigner-status) found no theorem or counterexample covering this exact contract and identified explicit related conjectures still discussed in 2026.

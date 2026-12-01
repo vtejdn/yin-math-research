@@ -248,6 +248,11 @@ For a tall block pencil, the [least singular value estimate](../claims/Yin_C_F03
 For a square pencil the [two image-dimension bounds](../claims/Yin_C_F0385_v9.md#decision-image-sum-reviewed) give the full ordinary limsup and convergence along all dyadics when the two minimum dimensions sum to more than the channel count and a real scalar substitution is invertible.
 This square theorem covers real symmetric data on real inputs and arbitrary complex coefficients with an active planar or oblique-line color.
 
+For arbitrary complex coefficients the [matrix substitution and tight-subspace argument](../claims/Yin_C_F0385_v12.md#decision-combined-blocks-reviewed) gives the ordinary limit in probability through all dimensions and almost surely along all dyadics when every active upper law has planar covariance or lies on an oblique line.
+It allows an arbitrary drift, singular scalar substitutions, and an identically zero determinant when the combined tuple has a shrunk subspace.
+For Hermitian coefficients the [positive mixed determinant](../claims/Yin_C_F0388_v1.md#decision-positive-mixed-reviewed) permits every original law at a definite real scalar substitution whose imaginary-axis coordinates vanish.
+In particular all homogeneous Hermitian pencils satisfy the ordinary limsup at every prescribed nonzero real energy.
+
 ## Public literature boundary
 
 The [2026-11-05 primary-source comparison](../ledger/Yin_L_F0062_v1.md#wigner-status) found no theorem or counterexample covering this exact contract and identified explicit related conjectures still discussed in 2026.

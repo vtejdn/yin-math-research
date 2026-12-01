@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Resolve repeated colors in quadratic Brown limits, use strict subspace expansion and matrix substitutions for square pencils, and remove fourth moments in the independent middle-color product. |
+| priority | Separate several spectral points on the same true finite arrays for full-sequence Brown convergence. Resolve the real and imaginary upper-axis matrix blocks, including their exact skew symmetry and genuine diagonals. |
 
 ## Current allocation and discriminating tests
 
