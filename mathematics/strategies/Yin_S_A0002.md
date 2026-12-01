@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Extend the proved Ore comparison by testing relation descent on actual cyclic double-coset components under explicit centralizer hypotheses. |
+| priority | Test the full finite-rank target in the actual free-group calibration through verified universal-localization maps, separating that calibration from an unknown-group permanence proof. |
 
 ## Current allocation
 
@@ -33,12 +33,19 @@ The two vertex primitives may then be arbitrary finite-rank operators, while the
 Its actual free-group ideal shows why flatness of a module and division of the target alone do not provide the missing multiplication injection without Ore.
 The central-edge calibration is already covered by known Atiyah results and supplies no new group class.
 
-The next bounded question concerns the actual double cosets \(C\backslash G/A\), retaining the intersections \(C\cap gAg^{-1}\) and their embeddings.
-The same fixed result proves the single cyclic-leg multiplication injection under the explicit condition \(\operatorname{Cent}_{D_A}(b)=\mathbb C(b)\).
-Test whether corresponding conditions on each nontrivial conjugated cyclic intersection, together with a separate argument for trivial intersections, give the full multiplication injection for \(X\otimes_{\mathbb C[A]}D_A\).
-Check decomposition, bounded cutoffs and independence of actual double-coset components before applying the single-leg result.
-A conditional theorem must retain every unverified centralizer premise; an application needs those premises checked for the actual vertex.
-Stop at a proved comparison or a concrete obstruction for these specific modules; the unrestricted finite-rank target and Tor passage remain separate.
+The [double-coset theorem](../claims/Yin_C_A0370_v3.md#statement), independently checked in [R276](../audits/reviews/Yin_R_A0276_v1.md#double-coset-equivalence-and-its-conditional-comparison), now reduces the full localized-leg multiplication injection exactly to the single cyclic-leg maps for the nontrivial intersections.
+Trivial intersections impose no extra condition.
+The centralizer certificate works in an actual non-Ore free-group calibration.
+It is false at the identity component of the original congruence vertex, where an independent commuting group element lies outside the cyclic rational field.
+That failure does not refute the actual multiplication map, but the strong-centralizer branch is complete and deferred for that calibration.
+
+The next bounded test concerns the full finite-rank target for \(G=F(b,a,c)\), with vertices \(F(b,a),F(b,c)\) and edge \(\langle b\rangle\).
+Determine whether the actual free-group division closures and their universal-localization maps yield Tor vanishing over the coproduct of vertex division rings, then verify every passage back to the full Hilbert balanced tensor and finite-rank operator quotients.
+Inspect the needed primary localization statements and the actual affiliated embeddings; a free abstract skew field is not a substitute.
+The [SP25 selected original](../literature/pdf/SP25--arxiv-v2.pdf#page=12) uses Tor vanishing as a premise of Theorem 2.17, so that criterion cannot supply the premise being tested.
+The ambient free group is already known to satisfy Atiyah integrality.
+The purpose is to resolve an unrestricted-target calibration and identify exactly which localization input would be circular or unavailable for a new amalgam, without claiming new group coverage.
+Stop at that complete bounded chain or its precise missing input before proposing a general permanence theorem.
 
 ## Mechanism and missing bridge
 

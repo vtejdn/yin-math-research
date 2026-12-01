@@ -177,3 +177,37 @@ This proves commutation from the third commutator for two arbitrary, independent
 The normality consequence therefore covers every coefficient subset.
 This is a further algebraic deduction from the existing rows, not a proper-face search or a change to the native computation.
 The complete additional identities and zero-coefficient cases are retained in [the fixed argument](../../../claims/Yin_C_A0095_v5.md#argument).
+
+## Complete triangle-generator alphabet
+
+[generator_alphabet_probe.py](generator_alphabet_probe.py) uses the fourteen distinct labels in `abcdefgABCDEFG` order, with independent coefficient vectors.
+It imports the unchanged normalizer and the six-label row constructors for its exact specialization control.
+Run with assertions enabled:
+
+~~~text
+python -B mathematics/computations/programs/Yin_J_A0005/generator_alphabet_probe.py
+~~~
+
+Python 3.10 or later and its standard library suffice.
+The default replaceable output is `mathematics/computations/outputs/Yin_J_A0005/generator_alphabet_probe.json`; `--output` accepts another explicit path.
+It contains the 7840-column triple-commutator and 196-column self-commutator bases, all original integer rows, actual normalizations, exact controls, complete or partial echelon data and every selected target status with its evidence.
+The coefficient construction collects 153664 and 392 raw occurrences into 3564 and 98 nonzero rows, respectively.
+Direct and recursive expansions agree; the full-support selfadjoint control and complete six-label specialization agree exactly as well.
+
+Only squares of unstarred variables occurring in each self-commutator coefficient are tested.
+All 288 selected targets completed in the recorded run: 66 memberships and 222 exact nonmemberships, with no unresolved target.
+The rational row rank is 3040; eighteen self-commutator rows have all required squares, 48 have at least one, and fifty have none of the selected squares.
+Sixty memberships have a single original-row certificate, and six were supplied by full sparse rational elimination.
+Each successful combination is reconstructed from original integer rows, and each nonmember has a functional checked to annihilate every original row and to pair nontrivially with its target.
+These functionals are not coefficient evaluations or nonnormal solutions.
+
+The first certificate phase is capped at 120 seconds and 500000 stored nonzero entries, including combinations.
+The recorded run completed that phase in approximately 82.02 seconds with conservative nonzero accounting reaching 307287.
+A later resource stop records unfinished targets and never manufactures nonmembership; run times are machine-dependent.
+The fixed native computation, explicit identities and generated evidence support the [complete bounded argument](../../../claims/Yin_C_A0095_v6.md#complete-square-certificate-computation).
+No other quadratic multiplier family, nonlinear solver, Groebner calculation or enlarged support is part of this program.
+
+Six successful original-row identities also feed the separate [genuine-adjoint normality theorem](../../../claims/Yin_C_A0095_v6.md#statement).
+It needs only the coefficients at c and its inverse C to be nonzero; the other twelve may vanish.
+The theorem combines those identities with the actual type grading and trace positivity, rather than asserting the missing independent-variable row-space memberships.
+The native implementation self-checks are separate from mathematical independent review, whose exact scope belongs to the selected fixed Claim finding.

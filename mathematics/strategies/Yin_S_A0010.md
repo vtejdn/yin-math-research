@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test exact square-multiplier certificates on the complete inverse-closed seven-generator alphabet, after the six-dimensional coefficient space has been resolved. |
+| priority | Resolve the remaining coefficient strata of the generator alphabet, beginning with the seven positive generators and preserving the genuine-adjoint scope. |
 
 ## Current allocation
 
@@ -30,15 +30,25 @@ For each of the eight opposite coefficient pairs, both unstarred variables have 
 The actual relator collisions are retained, and the support subgroup has no real character because the original exponent rows \((5,-2),(1,8)\) have determinant \(42\).
 This completes that entire fixed subspace test, without excluding arbitrary finite annihilators of its elements.
 
-The next bounded input is the full inverse-closed alphabet of the seven-triangle presentation: all seven generators and their inverses.
-This tests whether the preceding coefficient mechanism survives all generator interactions, rather than extending a list of long words in the old characteristic-two representation.
-The exact polynomial space has \(14\binom{16}{3}=7840\) bidegree-\((3,1)\) columns, 153664 uncollected triple-commutator occurrences and 392 self-commutator occurrences.
-First construct the actual integer coefficient rows, verify them by recursive expansion, and retain the full-support selfadjoint control and the six-label specialization.
-For each self-commutator coefficient, test squared multipliers for every unstarred variable occurring in it.
-Success for all of those variables would give the same zero-safe argument for arbitrary independent coefficients; partial success must retain its exact uncovered scope.
-Start with direct short row combinations and sparse exact elimination, retaining reconstruction identities or exact separating functionals.
-Bound the first elimination attempt by 120 seconds and 500000 stored nonzero entries; hitting that limit means an unfinished exact certificate calculation, not nonmembership or a mathematical counterexample.
-Do not launch nonlinear or Groebner solving or enlarge the support in this unit.
+The [complete-alphabet result](../claims/Yin_C_A0095_v6.md#statement), independently checked in [R277](../audits/reviews/Yin_R_A0277_v1.md#whole-finding), proves normality whenever the coefficients at \(c,c^{-1}\) are both nonzero, allowing the other twelve coefficients to vanish.
+Six coefficient identities force the inverse coefficients to be proportional to the conjugate positive coefficients.
+The actual three-type grading and two trace identities then prove normality.
+This covers the whole fourteen-label full-support family without assuming that every independent-variable square certificate succeeds.
+
+The native all-squares test itself is complete: rank 3040, 66 memberships and 222 certified nonmemberships among 288 targets.
+A two-coordinate functional explains one obstruction directly.
+Those nonmemberships remain exact linear facts, and the genuine-adjoint trace argument uses additional structure that an independent second vector lacks.
+No arbitrary-support or arbitrary-annihilator conclusion follows.
+
+The remaining coefficient cases have \(z_c=0\) or \(z_C=0\).
+When exactly one is zero, the six identities and adjoint symmetry lead to a single type layer; check this reduction with its signs before the next use.
+The next bounded native input is therefore the seven positive triangle generators, with arbitrary complex coefficients including zeros.
+Construct its exact 588-column triple-commutator system from 9604 raw occurrences and its 49-column self-commutator system from 98 occurrences.
+Compare direct and recursive constructions and the corresponding restriction of the existing fourteen-label data.
+Test the appearing-variable squares with exact reconstruction identities or separating functionals, retaining the 120-second and 500000-entry limits for the first elimination attempt.
+A resource stop is unfinished work, and failure of a linear certificate is not failure of normality.
+Do not infer the result merely from the known injectivity of positive-generator combinations.
+The case with both distinguished coefficients zero, the independent-second-vector problem and nonlinear solvers remain deferred until this exact return.
 The [characteristic-transfer route](Yin_S_A0009.md#current-allocation) remains deferred until a new actual-image input or verified collected source tuple is available.
 
 For the usual adjoint and \(\partial_D X=[D,X]\), [C_A0095](../claims/Yin_C_A0095_v1.md#statement) proves that the fixed torsion-free group ring is a domain exactly when every \(D\) with \(\partial_D^3(D^*)=0\) is normal.

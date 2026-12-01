@@ -154,9 +154,16 @@ Recorded consumer navigation: Sufficient-class use in [Yin_C_F0094's statement](
 
 Exact definition homes and conventions: [The two fixed-ambient operations](../audits/literature/MSY23/Yin_U003.md#definitions-47-and-410-two-closures-in-one-ambient-algebra), [source terminology conversion](../audits/literature/MSY23/Yin_U002.md#fixed-ambient-closure-conventions), and the separate [matrix-domain Property I](../audits/literature/PV23/Yin_U001.md#matrix-domain-property-i).
 The [Lin06 comparison](../audits/literature/Lin06/Yin_U001.md#matrix-localization-and-fixed-ambient-closures) states the universal property of matrix localization and distinguishes its universal map from the image in a fixed ambient rational closure.
+The [NR01 formulation](../audits/literature/NR01/Yin_U001.md#source-statement-and-conventions) gives the same universal construction for morphisms between finitely generated projective left modules, with matrices as the finite-free case.
+The [Rei06 ambient convention](../audits/literature/Rei06/Yin_U001.md#inspected-edition-and-fixed-ambient-rings) specifies the matrices inverted by the chosen overring and the canonical map to its actual rational closure.
 The [central-idempotent division extension](../audits/literature/KLS17/Yin_U001.md#actual-division-closure-and-central-idempotent-extension), KLS17 Definition 2.2, is a different transfinite construction and does not adjoin arbitrary noncentral kernel projections.
 
 Recorded consumer navigation: [Yin_C_F0008's recorded uses](../ledger/Yin_L_F0004_v1.md#yin_c_f0008-definitions) distinguish closure operations in its statement/proof from the Property I terminology comparison.
+
+### Stably flat ring maps
+
+Exact definition home and source convention: [NR01 Definition 0.1 and the higher-Tor boundary](../audits/literature/NR01/Yin_U001.md#higher-tor-boundary).
+This condition includes every positive Tor degree; the first self-Tor vanishing of a universal localization does not by itself establish it.
 
 ### Center-valued dimensions and finite-subgroup trace lattices
 

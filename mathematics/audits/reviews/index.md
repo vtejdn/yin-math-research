@@ -262,6 +262,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0272](Yin_R_A0272_v1.md#ore-comparison-with-unrestricted-vertex-primitives-and-a-restricted-target) | Independent review of the Ore vertex comparison and its relation-descent boundary | [v1](Yin_R_A0272_v1.md) |
 | [Yin_R_A0273](Yin_R_A0273_v1.md#one-sided-strengthening) | Independent reviews of finite cyclic-coset tensor recovery | [v1](Yin_R_A0273_v1.md) |
 | [Yin_R_A0274](Yin_R_A0274_v1.md#whole-finding) | Arbitrary coefficients on six labels: independent review | [v1](Yin_R_A0274_v1.md) |
+| [Yin_R_A0275](Yin_R_A0275_v1.md#exact-one-sided-criterion-over-the-actual-subgroup-division-ring) | Independent review of the subgroup-division-ring finite-coset criterion | [v1](Yin_R_A0275_v1.md) |
+| [Yin_R_A0276](Yin_R_A0276_v1.md#double-coset-equivalence-and-its-conditional-comparison) | Independent review of the double-coset reduction of cyclic-coset multiplication | [v1](Yin_R_A0276_v1.md) |
+| [Yin_R_A0277](Yin_R_A0277_v1.md#whole-finding) | Complete-alphabet normality and square certificates: independent review | [v1](Yin_R_A0277_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Extend one-sided finite-coset recovery to actual subgroups with division closure a division ring, using the specific affiliated tensor map rather than a global flatness assertion. |
+| priority | Reassess the original kernel-projection witnesses using their idempotent and adjoint constraints, with actual rank and denominator changes tracked. |
 
 ## Current allocation
 
@@ -81,13 +81,17 @@ Original legs with finite cyclic-coset support satisfy this condition when the o
 A positive, boundedly invertible noncyclic denominator in the actual two-torus destroys the condition, so it cannot be inferred from arbitrary original group-ring legs.
 The condition is not necessary for all rational elements at a fixed cyclic subgroup.
 
-The next question replaces the cyclic subgroup by an arbitrary actual subgroup whose division closure is a division ring, allowing a non-Ore subgroup.
-For \(V=U(H)/D_H\), test the specific map
-\(V\otimes_{\mathbb C[H]}\mathbb CG\longrightarrow V\otimes_{\mathbb C[H]}U_G\).
-The proposed mechanism uses the finite-coset embedding of \(D_H\otimes_{\mathbb C[H]}\mathbb CG\), vector-space tensoring over \(D_H\), and balancing of actual inverses.
-It must not assume that \(V\), \(D_H\) or \(U_G\) is flat over the original group ring.
-Check the noncommutative common cutoff, both module orientations and the original outer-denominator scope before extending the recovery theorem.
-A positive result would remove commutativity and Ore requirements from the subgroup interface while retaining the actual division hypothesis and one-sided finite-coset condition.
+The [general subgroup criterion](../claims/Yin_C_A0373_v3.md#statement), independently checked in [R275](../audits/reviews/Yin_R_A0275_v1.md#exact-one-sided-criterion-over-the-actual-subgroup-division-ring), removes the cyclic and Ore restrictions when the actual subgroup division closure is a division ring.
+Its particular tensor injection uses division-ring vector spaces; the free-subgroup example explicitly rules out replacing it by group-ring flatness.
+The converse shows that this normalized one-sided certificate characterizes exactly \(D_H\mathbb CG\), with rank allowed to increase when labels are changed to a prescribed marking.
+The completed criterion therefore does not justify further attempts to make finite subgroup-coset expressions necessary for every rational element at a fixed subgroup.
+
+The next bounded investigation returns to \(p=p_{\ker x}\) for \(x\in D_G\), the original complete-deletion target.
+Compare the retained projection-separator and finite-rank constructions before extracting a new condition from \(p=p^*=p^2\).
+Test the actual cross-corner tensor identity and its adjoint, tracking every change in the original witness ranks and outer denominators.
+A corner identity that merely rewrites the existing regular-closure criterion is not a new recovery result.
+In particular no bound of three on external ranks is assumed for an arbitrary rational scalar.
+The intended return is a genuinely stronger constraint on the unresolved witnesses, an explicit rank or denominator obstruction, or a precise comparison showing why the retained mechanism already exhausts the proposal.
 The two-equal-label case with a different third label, the no-character cases, unrestricted original witnesses and complete removal of the local condition remain open.
 
 The [cyclic-edge route](Yin_S_A0005.md#current-allocation) owns the separate expected-support and Hardy-defect investigation.
