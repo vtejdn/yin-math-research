@@ -109,6 +109,7 @@ The [double-cubic example](../claims/Yin_C_F0377_v1.md#decision-mixed-area-obstr
 The [terminal comparison for all powers](../claims/Yin_C_F0362_v9.md#decision-all-powers-reviewed) uses pure directions and completes the remaining directions with the actual Schur residues.
 The [generic ordered-array theorem](../claims/Yin_C_F0362_v11.md#decision-generic-ordered-reviewed) supplies both terminal tests for a nonempty open set at each bidegree with real input laws.
 The [two-dimensional terminal proof](../claims/Yin_C_F0362_v12.md#decision-two-dimensional-ordered-reviewed) covers both families when each complex upper law has positive definite real covariance, with no density or component independence assumption.
-For a color supported on a phase line, determine which transpose kernels remain independent in the actual joint law of a matrix and its conjugate.
+The [mixed-axis theorem](../claims/Yin_C_F0362_v14.md#decision-anisotropic-mixed-reviewed) covers any planar covariance beside an actual real or zero-diagonal imaginary color.
+For an oblique phase line, test the old Schur coefficients using the actual joint law of a matrix and its conjugate on two disjoint panels.
 The separate [joint arithmetic calculation](../drafts/Yin_D_F0045.md) records a sufficient LCD condition after actual independent-panel differences, with its decoupling exponent and summability threshold.
 Its joint Gram and arithmetic hypotheses have not been proved for the Schur coefficients, so it remains a conditional alternative when the existing oversampled subspace argument does not apply.
