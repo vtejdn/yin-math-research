@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Main A0001 investigation: derive a scale-sensitive joint Gram or directed-vector bound from all three affine identities on one common endpoint window. |
+| priority | Main A0001 investigation: test mechanisms using finite group-ring realization for the observable inverse Gram, with a bounded reassessment of proof and counterexample directions. |
 
 ## Current allocation
 
@@ -28,11 +28,17 @@ Exact finite equality is therefore not the next group-theoretic test.
 The same result identifies maximal angle with a common low singular vector and gives a quantitative angle bound from the joint Gram on centralizer coordinates.
 Its actual cyclic-group example proves that the right rank increment alone gives no uniform spectral gap.
 
-The next investigation retains a window containing both complete finite heat-diagonal supports and uses the same left pencil and all three identities to control near-saturation.
-Seek a lower bound for the joint Gram, or a more directed bound on the actual diagonal coefficient vectors, strong enough relative to the heat errors, chosen singular thresholds and nonzero open coefficients to improve the original finite test.
-A positive window eigenvalue or an angle strictly below one without these comparisons does not meet that requirement.
-A useful return is a group-dependent estimate with its parameter order and actual scope, or an obstruction to the proposed quantitative implication retaining the complete original input.
-An abstract matrix example can refute a weaker mechanism; it is not a torsion-free group counterexample.
+The [three-identity certificate](../claims/Yin_C_A0369_v3.md#statement) now keeps the full two-by-two heat block and the off-diagonal term supplied by the diagonal identity.
+Its optimal finite coefficient constant is the observable inverse Gram, and a complete system forces at least linear growth for a fixed nonzero open coefficient.
+The retained actual projection example satisfies all three limiting equations and both analytic ranks but has no required finite group-ring realization.
+These results identify a sharper finite test and the information that the projection limit loses; they do not prove a sublinear bound or exclude a new group configuration.
+
+The main researcher now assigns a bounded mechanism comparison before another general estimate is developed.
+A proposed continuation must specify how the finite group-ring realization and fixed numerical multipliers produce information not already present in the limiting equations or the inverse-Gram reformulation.
+Compare a concrete proof mechanism with an actual counterexample direction, preserving the original torsion-free and arbitrary-complex-coefficient scope.
+Return the first executable test, the missing implication back to the Task, and how either outcome changes allocation.
+A proposal that only asks to prove sublinear inverse-Gram growth is not yet a mechanism.
+For parameter-dependent weights retain the product of the multiplier cost and inverse-Gram constant, rather than a gain from either factor alone.
 
 The [cyclic graph-support investigation](Yin_S_A0005.md#current-allocation) is the independent secondary allocation.
 The [deformation branch](Yin_S_A0012.md#current-allocation) is held for a specified corner question, and the two shared routes [S_A0008](Yin_S_A0008.md#current-allocation) and [S_A0011](Yin_S_A0011.md#current-allocation) are deferred for both Tasks.

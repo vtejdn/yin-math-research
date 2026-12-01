@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Focused A0003 investigation: resolve coincident simultaneous subgroup fractions and repeated labels in the three-external-boundary problem. |
+| priority | Focused A0003 investigation: seek a valid elimination for repeated labels and equal overgroups without assuming division of the enlarged subgroup. |
 
 ## Current allocation
 
@@ -32,12 +32,17 @@ Simultaneous bases give three subgroup fractions outside \(B\) whose pairwise di
 The conditional recovery needs the stated additional division and intersection hypotheses; the original binomial assumptions do not establish them.
 An actual rational solution over \(\mathbb Z^4\) realizes the complementary-plane pattern, so dimension and incidence alone cannot force an intersection.
 
-One researcher should retain the simultaneous fraction construction and first investigate coincident fractions and repeated original labels.
-Test whether a binomial fraction that is also affiliated to the cyclic subgroup must descend to \(B\), using actual subgroup supports and the stated hypotheses.
-A useful return is a justified descent or denominator implication with its exact additional assumptions, or an obstruction identifying the missing group information.
-Arbitrary \(B\)-linear recombination of repeated labels is unavailable: the [coefficient-change calculation](../claims/Yin_C_A0193_v2.md#repeated-labels-and-a-failed-change-of-coefficients) produces an explicit commutator error.
-Any proposed reduction must preserve the original complex witness ranks and all three simultaneous fractions.
-A positive result would extend the covered witness class, not settle arbitrary witness rank.
+The [rational label-recovery theorem](../claims/Yin_C_A0193_v3.md#statement) now recovers the external group element from every nontrivial binomial fraction with its actual unit denominator.
+Thus its generated division closure determines the one-generator overgroup of the cyclic subgroup, and equal simultaneous fractions force equal overgroups.
+The same result reuses the one-external-rank theorem to remove the intersection assumption from the pair-subgroup sufficient condition: any pair whose generated subgroup has division closure a division ring already gives recovery.
+Torsion-freeness and the original binomial assumptions still do not supply that division property.
+
+One researcher should now focus on repeated labels or equal overgroups that survive this screen.
+Determine whether the stated binomial hypotheses control differences of the two simultaneous nontrivial fractions, or permit a valid elimination preserving the original complex witness ranks.
+The [coefficient-change obstruction](../claims/Yin_C_A0193_v2.md#repeated-labels-and-a-failed-change-of-coefficients) continues to prohibit arbitrary balanced-coefficient recombination.
+A useful return must add an exact implication or identify a countermodel to a proposed mechanism with its actual representation scope.
+If the required additional hypothesis simply assumes division of the whole enlarged subgroup, use the existing theorem instead of treating it as a new bridge.
+A positive result at this scope would extend the covered witness class, not settle arbitrary witness rank or general division-closure descent.
 
 The [cyclic-edge route](Yin_S_A0005.md#current-allocation) owns the separate expected-support and Hardy-defect investigation.
 The [Atiyah main route](Yin_S_A0004.md#current-allocation) excludes a complete traceless system; an exclusion for one of its outputs is not a rational recovery theorem here.

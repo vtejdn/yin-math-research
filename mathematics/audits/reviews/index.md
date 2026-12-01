@@ -239,6 +239,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0249](Yin_R_A0249_v1.md#finite-heat-slack-and-joint-gram-bounds) | Independent review of finite heat slack, the joint Gram angle bound and the right-rank spectral-gap limitation | [v1](Yin_R_A0249_v1.md) |
 | [Yin_R_A0250](Yin_R_A0250_v1.md#whole-finding) | Independent review of coupled cubic pencils and coefficient-field exclusions for Gardam three-term supports | [v1](Yin_R_A0250_v1.md) |
 | [Yin_R_A0251](Yin_R_A0251_v1.md#three-external-boundaries) | Independent review of the three-boundary reduction, conditional recovery and actual complementary-plane example | [v1](Yin_R_A0251_v1.md) |
+| [Yin_R_A0252](Yin_R_A0252_v1.md#whole-finding) | Independent review of ambient norm-one countermodels to dual compatibility | [v1](Yin_R_A0252_v1.md) |
+| [Yin_R_A0253](Yin_R_A0253_v1.md#rational-recovery-and-pair-subgroup-criterion) | Independent review of external-label recovery and the pair-subgroup criterion | [v1](Yin_R_A0253_v1.md) |
+| [Yin_R_A0254](Yin_R_A0254_v1.md#three-identities-and-the-observable-inverse-gram) | Independent review of the three-identity observable inverse Gram and its analytic boundary | [v1](Yin_R_A0254_v1.md) |
+| [Yin_R_A0255](Yin_R_A0255_v1.md#whole-finding) | Independent review of actual-word localization, constant-field centralizers and the rational ambient pair | [v1](Yin_R_A0255_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
