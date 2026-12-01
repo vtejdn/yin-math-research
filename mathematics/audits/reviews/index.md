@@ -622,6 +622,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0383](Yin_R_F0383_v1.md#double-cubic-mixed-whole-proof) | Exact audit of the mixed-area obstruction for two cubic powers | [v1](Yin_R_F0383_v1.md) |
 | [Yin_R_F0384](Yin_R_F0384_v4.md#homogeneous-coordinate-velocity) | Independent review of the homogeneous-coordinate ordinary determinant criterion | [v1](Yin_R_F0384_v1.md), [v2](Yin_R_F0384_v2.md), [v3](Yin_R_F0384_v3.md), [v4](Yin_R_F0384_v4.md) |
 | [Yin_R_F0385](Yin_R_F0385_v2.md#common-commutator-whole-proof) | Review of products of overlapping central commutators | [v1](Yin_R_F0385_v1.md), [v2](Yin_R_F0385_v2.md) |
+| [Yin_R_F0387](Yin_R_F0387_v1.md#finite-unitary-rank) | Independent review of finite unitary realizations at prescribed rational atomic marginals | [v1](Yin_R_F0387_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

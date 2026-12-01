@@ -4,7 +4,6 @@ author: Yin
 
 # Finite unitary realizations of pencil ranks for free variables with rational atomic laws
 
-<a id="statement"></a>
 ## Statement
 
 Let \(X_1,\ldots,X_m\) be a \(*\)-free family of bounded normal operators in a tracial von Neumann algebra with faithful normal probability trace \(\tau\).
@@ -24,7 +23,6 @@ Then
 Each \(Y_i(V_i)\) has exactly the marginal spectral measure of \(X_i\) under normalized matrix trace.
 The maximum is for the specified pencil.
 
-<a id="argument"></a>
 ## Argument
 
 Let \(\mathbb F\) be the complex free field on the entries of \(m\) generic \(n\times n\) matrices \(U_i\).
@@ -79,11 +77,32 @@ A regular function vanishing on the unitary product thus vanishes on a complex n
 The open set meets the unitary product, where inversion agrees with the adjoint.
 This gives the asserted maximum and the prescribed eigenvalue multiplicities.
 
-<a id="source-scope"></a>
 ## Source scope
 
 The [ACSY24 source inspection](../audits/literature/ACSY24/Yin_U002.md#acsy24-u002) records the rank normalization, operator hypotheses and free-field realization of the published Theorem 4.1.
-The complex case of Iwamasa's preprint (arXiv:2611.31963v1, Theorem 1.1 and equation (1.2), p. 2) applies to the homogeneous block matrix above for every \(k\ge r\).
+The [complex case of Iwamasa's Theorem 1.1](../audits/literature/Iwa26/Yin_U001.md#iwa26-u001) (arXiv:2611.31963v1, equation (1.2), p. 2) applies to the homogeneous block matrix above for every \(k\ge r\).
 These two theorems are accepted here at their stated interfaces.
 The coefficient-rank calculation, Schur complements and attainment on the unitary group are the local deduction.
 The source proofs are used at the inspection depths recorded for the respective works.
+
+## Assessment history
+
+### Decision finite-unitary-realization
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-01T21:05 |
+| status | proved |
+| reason | The independent review checked the entire deduction and both theorem interfaces for each rectangular pencil and each admissible size. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Finite unitary realization](#statement) | Prescribed rational atomic marginals and normalized rank for every integer \(k\ge r\). |
+| argument | [Block pencil proof](#argument) | Free-field realization, coefficient ranks, both eliminations, and unitary attainment. |
+| dependency | [ACSY24, Theorem 4.1](../audits/literature/ACSY24/Yin_U002.md#acsy24-u002) | Rank-preserving free-field model with marginal multiplicities and normalization by the common denominator. |
+| dependency | [Iwa26, Theorem 1.1](../audits/literature/Iwa26/Yin_U001.md#iwa26-u001) | Exact generic rank of the homogeneous auxiliary pencil at each required blow-up size. |
+| review | [Independent whole-proof review](../audits/reviews/Yin_R_F0387_v1.md#finite-unitary-rank) | The fixed statement, complete argument and applicability of the two primary-source inputs. |
+
+## Current assessment
+
+[Selected decision](#decision-finite-unitary-realization)
