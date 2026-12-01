@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Resolve the remaining coefficient strata of the generator alphabet, beginning with the seven positive generators and preserving the genuine-adjoint scope. |
+| priority | Test the remaining mixed twelve-label face c=C=0 by exact appearing-variable square certificates and genuine-adjoint inverse-pair coverage. |
 
 ## Current allocation
 
@@ -40,15 +40,19 @@ A two-coordinate functional explains one obstruction directly.
 Those nonmemberships remain exact linear facts, and the genuine-adjoint trace argument uses additional structure that an independent second vector lacks.
 No arbitrary-support or arbitrary-annihilator conclusion follows.
 
-The remaining coefficient cases have \(z_c=0\) or \(z_C=0\).
-When exactly one is zero, the six identities and adjoint symmetry lead to a single type layer; check this reduction with its signs before the next use.
-The next bounded native input is therefore the seven positive triangle generators, with arbitrary complex coefficients including zeros.
-Construct its exact 588-column triple-commutator system from 9604 raw occurrences and its 49-column self-commutator system from 98 occurrences.
-Compare direct and recursive constructions and the corresponding restriction of the existing fourteen-label data.
-Test the appearing-variable squares with exact reconstruction identities or separating functionals, retaining the 120-second and 500000-entry limits for the first elimination attempt.
-A resource stop is unfinished work, and failure of a linear certificate is not failure of normality.
-Do not infer the result merely from the known injectivity of positive-generator combinations.
-The case with both distinguished coefficients zero, the independent-second-vector problem and nonlinear solvers remain deferred until this exact return.
+The [positive and negative strata](../claims/Yin_C_A0095_v7.md#statement), independently checked in [R279](../audits/reviews/Yin_R_A0279_v1.md#whole-finding), now prove normality on each seven-generator layer with arbitrary zero coefficients.
+The eighteen inverse-output pairs cover all 36 nonzero commutator coefficients, although twelve independent-variable square tests fail.
+The exact adjoint identity and the six retained identities also settle each exactly-one-nonzero c/C stratum.
+Thus only the mixed twelve-label face \(z_c=z_C=0\) remains within the fourteen-label input; its positive and negative subspaces are already covered.
+
+The next bounded native input is exactly \(a,b,d,e,f,g,A,B,D,E,F,G\), with capitals denoting inverses and arbitrary complex coefficients including zeros.
+Construct its 4368-column triple-commutator system from 82944 raw occurrences and its 144-column self-commutator system from 288 occurrences.
+Compare direct and recursive constructions and the entire corresponding restriction of the frozen fourteen-label rows when that optional output is available.
+Test each appearing unstarred-variable square, retaining explicit reconstruction identities or annihilating functionals and the 120-second and 500000-entry limits for the first elimination attempt.
+Then test whether genuine-adjoint inverse-output conjugacy covers every row, separately from the independent-variable memberships.
+If the cover is incomplete, retain the exact remaining coefficient supports and their structural obstruction before selecting another multiplier family.
+A resource stop is unfinished work, and a failed linear certificate is not a nonnormal solution.
+The independent-second-vector problem and nonlinear solvers remain deferred during this exact return.
 The [characteristic-transfer route](Yin_S_A0009.md#current-allocation) remains deferred until a new actual-image input or verified collected source tuple is available.
 
 For the usual adjoint and \(\partial_D X=[D,X]\), [C_A0095](../claims/Yin_C_A0095_v1.md#statement) proves that the fixed torsion-free group ring is a domain exactly when every \(D\) with \(\partial_D^3(D^*)=0\) is normal.

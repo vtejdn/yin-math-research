@@ -211,3 +211,63 @@ Six successful original-row identities also feed the separate [genuine-adjoint n
 It needs only the coefficients at c and its inverse C to be nonzero; the other twelve may vanish.
 The theorem combines those identities with the actual type grading and trace positivity, rather than asserting the missing independent-variable row-space memberships.
 The native implementation self-checks are separate from mathematical independent review, whose exact scope belongs to the selected fixed Claim finding.
+
+## Positive and negative seven-generator strata
+
+The program `positive_alphabet_probe.py` fixes the literal positive alphabet `abcdefg`.
+It constructs the coefficients of \(H=[D_z,Y_w]\) and \(\mathcal E=\operatorname{ad}_{D_z}^3(Y_w)\), where \(D_z=\sum_p z_pp\) and \(Y_w=\sum_p w_pp^{-1}\), first with independent complex coefficient variables.
+
+Run it with assertions enabled:
+
+~~~text
+python -B mathematics/computations/programs/Yin_J_A0005/positive_alphabet_probe.py
+~~~
+
+Python 3.10 or later and the standard library suffice.
+The program uses the unchanged J5 normalizer and exact rational linear-algebra helpers in `generator_alphabet_probe.py`.
+Its separate replaceable output is `mathematics/computations/outputs/Yin_J_A0005/positive_alphabet_probe.json`; `--output` accepts another explicit path.
+It retains both bases, every original integer coefficient row, actual group normalizations, all target certificates or separating functionals, the complete rational echelon basis and the inverse-pair cover.
+Sparse rational entries are `[index,numerator,denominator]`, with zero-based indices.
+Programs and outputs belonging to earlier tests are unchanged.
+
+The bidegree-\((3,1)\) basis has 588 columns, and the bidegree-\((1,1)\) basis has 49.
+There are 9604 raw triple-commutator occurrences and 98 raw self-commutator occurrences, collected into 869 and 36 nonzero rows.
+Direct and recursive constructions agree exactly.
+The all-ones positive coefficient vector gives a full-support normal control, checked on the actual rows.
+No nonzero triple-commutator coefficient is a single monomial.
+
+The exact rational row rank is 513.
+All 72 selected square targets completed: 60 memberships and 12 exact nonmemberships, with no unresolved targets.
+Thirty self-commutator rows have both required squares; six have neither.
+Every membership is reconstructed as a rational combination of the original integer rows.
+Each nonmember has a rational functional checked against all 869 original rows and paired nontrivially with its target.
+These nonmemberships are statements about the specified linear certificate test, not nonnormal coefficient assignments.
+
+For the genuine-adjoint specialization \(w=\overline z\), eighteen covered rows and their inverse outputs cover all 36 nonzero self-commutator coefficients.
+The program verifies the formal coefficient transpose relation at every inverse pair and retains the complete cover in `genuine_adjoint_inverse_pair_cover`.
+Each chosen coefficient has certificates for the squares of both unstarred variables occurring in it.
+If either variable is nonzero, its certificate forces that coefficient to vanish; if both are zero, its displayed polynomial already vanishes.
+The inverse coefficient is its complex conjugate under the genuine adjoint.
+This proves the candidate normality statement for all complex positive-generator coefficients, including zeros, without asserting the twelve missing independent-variable identities.
+The [complete candidate argument](../../../claims/Yin_C_A0095_v7.md#argument) retains the eighteen-pair table, all twelve failures, a direct separating functional, the exact adjoint sign proving the negative-generator case, and the precise use of accepted C95 v6 for the c/C consequence.
+The remaining mixed twelve-label face with both c and C coefficients zero is not settled.
+
+A separate full-alphabet specialization control requires `mathematics/computations/outputs/Yin_J_A0005/generator_alphabet_probe.json`, produced by the frozen `generator_alphabet_probe.py`.
+An alternative full-alphabet output path can be supplied with `--full-control-output`.
+To reproduce that control from native inputs, first run:
+
+~~~text
+python -B mathematics/computations/programs/Yin_J_A0005/generator_alphabet_probe.py
+~~~
+
+Then run the positive program above.
+The full-alphabet integer rows are the required input to this comparison; the positive program does not silently regenerate that older output.
+They were available in the recorded run, and the entire positive-variable specialization agreed exactly.
+When that input is absent, the positive program records the comparison as `not_available`; its own direct and recursive integer constructions and square tests still run.
+Such a run does not reproduce the unavailable cross-control.
+
+The first certificate phase is capped at 120 seconds and 500000 stored nonzero entries, including certificate combinations.
+The recorded run processed all 869 rows and all 72 targets in about 0.79 seconds, with conservative nonzero accounting of 19328 and no cap reached.
+A resource stop is recorded as unfinished rather than as nonmembership.
+No nonlinear solver, Groebner calculation, enlarged alphabet or further coefficient-face search belongs to this program.
+Native reconstruction checks remain distinct from independent review of the fixed candidate.

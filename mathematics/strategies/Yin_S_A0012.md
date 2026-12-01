@@ -15,15 +15,24 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | parent | [Relations-compatible analytic and algebraic ranks](Yin_S_A0004.md#mechanism-and-obstruction) |
-| disposition | paused |
-| priority | Conditional support for the cyclic-edge investigation: test three distinct nonedge translations in one corner only after the other corner and the required rank transfer are fixed. |
+| disposition | active |
+| priority | Test one explicit three-translation corner in the congruence double using exact graph phases and a Laurent initial matrix, with the opposite corner already detected. |
 
 ## Current allocation
 
-The deformation mechanism remains a child of the rational-rank main route, but has no independent current allocation.
-Resume for a specific vertex-rank obligation from [S_A0005](Yin_S_A0005.md#current-allocation), retaining the actual group relators and canonical trace at every phase.
-The next unsolved corner has three distinct nonedge translations on one side while the other side is already detected.
-A useful return is a common finite quotient and phase argument giving the required full corner rank, or an obstruction showing that this deformation leaves the original unknown vertex rank unchanged.
+The unrestricted free-group calibration in [C370 v4](../claims/Yin_C_A0370_v4.md#statement) is complete, while its global division input is unavailable for the unknown congruence double.
+The present allocation returns to one actual vertex-rank obligation there, retaining the group relators and canonical trace at every phase.
+Use the existing \(a,b,q,c,p\) below and set \(s=I+3E_{21}\), \(t=I+3E_{32}\), \(f_1=a_1+s_1+t_1\), and \(g_2=a_2\).
+Test whether the original matrix with rows \((p,-q-f_1)\), \((-q-g_2,p)\) has rank two.
+The second vertex corner is already detected by \(a_2\); the first retains three actual translations.
+
+Start with reduction to \(\operatorname{SL}_3(\mathbb F_2)\) and the graph weights induced by the nontrivial character of \(K=\langle\bar a,\bar b\rangle\) that kills \(\bar b\).
+These are character-twisted coset weights, not weights constant on K-cosets, so \(a\)'s corner does not disappear.
+First verify the actual quotient, all phase constraints and the exact nonzero blocks for this prime.
+Then seek a Laurent initial matrix or unique maximal-weight matching whose surviving blocks are group monomial units; use the existing generic-rank and two-corner interfaces only after that certificate is established.
+Before claiming new coverage, check the two relative translations against the retained free-subgroup and height arguments.
+The [working specification](../drafts/Yin_D_A0019.md) records the exact proposed object and preliminary comparisons; it is not adopted proof evidence.
+Stop this bounded test at a complete exact certificate or a precise obstruction showing that the deformation leaves the original unknown vertex rank unchanged.
 In the latter case return to the graph-support problem instead of expanding a list of unrelated pencils.
 
 Use unitary representation families of the actual group to preserve the canonical trace throughout a deformation.

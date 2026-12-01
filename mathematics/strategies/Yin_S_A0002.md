@@ -13,8 +13,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test the full finite-rank target in the actual free-group calibration through verified universal-localization maps, separating that calibration from an unknown-group permanence proof. |
+| disposition | paused |
+| priority | Retain the unrestricted free-group calibration; resume only for a new actual ring or module input that does not presuppose the unknown amalgam's global division closure. |
 
 ## Current allocation
 
@@ -39,13 +39,16 @@ The centralizer certificate works in an actual non-Ore free-group calibration.
 It is false at the identity component of the original congruence vertex, where an independent commuting group element lies outside the cyclic rational field.
 That failure does not refute the actual multiplication map, but the strong-centralizer branch is complete and deferred for that calibration.
 
-The next bounded test concerns the full finite-rank target for \(G=F(b,a,c)\), with vertices \(F(b,a),F(b,c)\) and edge \(\langle b\rangle\).
-Determine whether the actual free-group division closures and their universal-localization maps yield Tor vanishing over the coproduct of vertex division rings, then verify every passage back to the full Hilbert balanced tensor and finite-rank operator quotients.
-Inspect the needed primary localization statements and the actual affiliated embeddings; a free abstract skew field is not a substitute.
-The [SP25 selected original](../literature/pdf/SP25--arxiv-v2.pdf#page=12) uses Tor vanishing as a premise of Theorem 2.17, so that criterion cannot supply the premise being tested.
-The ambient free group is already known to satisfy Atiyah integrality.
-The purpose is to resolve an unrestricted-target calibration and identify exactly which localization input would be circular or unavailable for a new amalgam, without claiming new group coverage.
-Stop at that complete bounded chain or its precise missing input before proposing a general permanence theorem.
+The [unrestricted calibration](../claims/Yin_C_A0370_v4.md#statement), independently checked in [R281](../audits/reviews/Yin_R_A0281_v1.md#full-finite-rank-intersection-in-the-actual-free-calibration), completes the full finite-rank target for \(G=F(b,a,c)\), with vertices \(F(b,a),F(b,c)\) and edge \(\langle b\rangle\).
+The actual universal localizations give first self-Tor vanishing, the split coproduct sequence identifies the affiliated diagonal, and cyclic PID flatness reflects its injectivity to the whole Hilbert tensor.
+Both the target and the vertex primitives are unrestricted finite-rank operators, and the edge primitive is unique.
+This settles the calibration without adding a group to known Atiyah coverage.
+
+For an unknown amalgam, identifying the actual global division closure as a division ring and the required universal localization remains unsupported.
+Vertex information alone does not provide that input, and the [SP25 selected original](../literature/pdf/SP25--arxiv-v2.pdf#page=12) assumes the relevant Tor vanishing in Theorem 2.17.
+Further enlargement of the known free calibration is therefore deferred.
+Resume this route only for a new actual ring or module input that removes a stated missing step without assuming the desired global division conclusion.
+The next concrete A0001 allocation returns to [the three-translation vertex corner](Yin_S_A0012.md#current-allocation) in the original congruence double.
 
 ## Mechanism and missing bridge
 
@@ -59,7 +62,7 @@ It does not close general Tor vanishing or the analytic-closure comparison, and 
 A complete-pencil refutation still needs the actual finite coefficients, all three constant identities and both original rank increments of [C358](../claims/Yin_C_A0358_v1.md#statement).
 The [free-by-cyclic calibration](../claims/Yin_C_A0367_v1.md#statement) retains nonzero off-diagonal compressions and an already covered ambient group.
 The canonical half-circle edge projection in the congruence double has no supplied finite pencil meeting those requirements, and the complete C121 row family excludes its proposed rank-two support case.
-These comparisons supply no new complete-pencil candidate; the present allocation instead tests the specific tensor comparison above.
+These comparisons supply no new complete-pencil candidate, and the completed tensor comparison does not provide one.
 
 The [KLS17 audit](../audits/literature/KLS17/Yin_U001.md#why-condition-3-has-not-been-cleared) reinforces the need to verify this exactness interface: an equality in G_0 is not an available stable module isomorphism, and induction to the affiliated algebra needs its own justification on the relevant exact sequences.
 Finite-subgroup projective generation with a separately known semisimple target is usable, but supplies no replacement for the infinite-edge Tor or dimension-flatness argument.
