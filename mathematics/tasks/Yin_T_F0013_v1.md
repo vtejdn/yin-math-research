@@ -196,9 +196,13 @@ The [finite-variance diagonal theorem](../claims/Yin_C_F0356_v7.md#decision-two-
 For arbitrary fixed Hermitian coefficients with such a positive support difference, the [finite-exception theorem](../claims/Yin_C_F0356_v8.md#decision-finite-exception-reviewed) gives the ordinary limsup outside a finite coefficient-dependent set of real energies when the strictly upper law has a fourth moment weighted by \(\log^{12}(e+|\xi|)\).
 It also covers each exceptional energy at which the stated Dyson root isolation can be verified.
 The [fourth-moment theorem](../claims/Yin_C_F0374_v2.md#decision-fourth-moment-reviewed) gives the same ordinary limits with an unweighted fourth moment on each strict upper law and the original second moments on the diagonal.
+At an isolated root whose imaginary part is strictly positive on each block, the [bulk estimate](../claims/Yin_C_F0374_v3.md#decision-bulk-subfourth-reviewed) allows any common upper moment of order \(s>4-1/48\) under the same blockwise positive support difference.
+For bounded entries the [projected increment theorem](../claims/Yin_C_F0356_v9.md#decision-singular-increment-reviewed) also allows two diagonal atoms with a singular positive difference, provided its range captures a fixed fraction of every vector in the reference spectral window with the stated probability.
+Its irreducible two-channel example verifies this requirement for a rank-one increment outside a finite set of energies.
 Its fixed [nonreal obstruction](../claims/Yin_C_F0356_v3.md#nonreal) limits the use of constant channel changes to continue this argument to complex shifts.
 At zero energy in the three-channel alternating sign example, the [real-rank theorem](../claims/Yin_C_F0376_v1.md#decision-alternating-rank-reviewed) gives eventual invertibility at sizes \(2^j\) and eventual nullity one at sizes \(2^j+1\), almost surely under every coupling.
-The ordinary even-dimensional logarithm still depends on the sizes of the nonzero singular values.
+For this same zero-diagonal sign law the [ordinary determinant at zero](../claims/Yin_C_F0376_v2.md#decision-alternating-ordinary-reviewed) converges through even dimensions in probability and almost surely along the dyadics, with full-sequence almost-sure limsup \((\log 2-1)/2\) under every coupling.
+In every odd physical dimension the determinant vanishes identically.
 
 For word-chain linearizations of the two [free positive symmetrizer classes](../claims/Yin_C_F0358_v4.md#statement), one deterministic subsequence controls each fixed nonreal parameter outside a deterministic polar set.
 For \(P=(c+X)(XY+YX+ZYZ)\) the [fixed nonreal parameter results](../claims/Yin_C_F0360_v1.md#statement) and the [bounded real first-color theorem](../claims/Yin_C_F0361_v1.md#statement) include \(i\) under the stated input hypotheses and transfer with the exact auxiliary trace factor.

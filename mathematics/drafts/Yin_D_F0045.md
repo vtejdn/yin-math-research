@@ -367,6 +367,15 @@ Summing the scaled residues and isolating distinct nodes supplies the requisite 
 This does not give independent coefficients for all entries of the \(q\)-by-\(q\) array: in the commuting residue alone, several products \(x^p y^{i+j}\) already coincide.
 The mixed initial projected columns, partly filled \(q\)-direction sites and their actual residual Schur coefficients remain open for \(p,q\ge3\).
 
+For a fixed projection test there is a stronger algebraic fact even without that entrywise independence.
+Write \(r,l\) for the \(q\)-dimensional augmented residue column and row above and take fixed maps \(A:\mathbb C^q\to\mathbb C^b,\ D:\mathbb C^b\to\mathbb C^q\) of rank \(b\le q\).
+The \(b\) functions in \(A r\) are independent on the chosen branch, as are the \(b\) functions in \(lD\), by their respective full-list independence.
+There exist \(b\) simultaneous evaluation points making both \(b\)-by-\(b\) evaluation matrices invertible.
+For their sum of residue matrices \(H\), this means \(\det(AHD)\ne0\).
+In particular, in a formal partially filled border \(\left(\begin{smallmatrix}0&L\\R&H\end{smallmatrix}\right)\), if the \(s\) rows of \(L\) and \(s\) columns of \(R\) have rank \(s\), its remaining auxiliary determinant needs just the compression from \(\ker L\) to \((\operatorname{ran}R)^\perp\) of dimension \(q-s\).
+The algebraic residue span can detect this one fixed compression.
+Transferring that observation to the physical mixed column tests, with their actual shared draw and error terms from the \(s\) small singular values, is a further probabilistic and quantitative problem.
+
 ## A conditional multi-panel estimate
 
 First fix an old block.

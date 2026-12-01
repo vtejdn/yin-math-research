@@ -99,3 +99,5 @@ The [sharper depth bound](../claims/Yin_C_F0373_v4.md#ordinary-deficit) leaves o
 Test whether the root of a single restored-entry determinant polynomial lies close enough to an allowed integer to cause a macroscopic drop at the critical tail.
 The [critical recurrence theorem](../claims/Yin_C_F0373_v7.md#decision-critical-recurrence-reviewed) gives a positive success probability independent of size and tolerance, which suffices for dimensions sampled independently.
 For arbitrary couplings, seek dimensions along which the probability of a fixed deficit tends to zero.
+The [nested-array theorem](../claims/Yin_C_F0373_v8.md#decision-joint-exchangeability-reviewed) covers the standard leading-minor coupling by conditioning on the failure event and preserving each original marginal through simultaneous vertex relabeling.
+For a general finite-size coupling, control the [smaller physical determinant on the flagged sites](../drafts/Yin_D_F0047.md#physical-tail-space) at the fixed nonreal point.

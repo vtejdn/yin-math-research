@@ -95,79 +95,86 @@ Translating the scalar drift puts zero at any prescribed real energy; the except
 <a id="skew-border"></a>
 ## Three new coordinates at zero for the alternating sign pencil
 
-The [finite-field calculation](../claims/Yin_C_F0376_v1.md#statement) bounds the probability of excess exact nullity separately in the two parities.
-For the same signs use \(M\) odd, old real alternating matrix \(K=K_M/\sqrt M\), and an independent physical border of three new coordinates.
-An overall rescaling by \(\sqrt{M/(M+1)}\) gives the original next-size normalization.
-Here \(\mathcal S(T)=(\operatorname{Tr}T)I-T^\mathsf T\), by contracting the three alternating tensors.
-The positive-height physical solution is \(mI\), where \(m=(-i\eta-2m)^{-1}\) and \(\Im m>0\), by the usual uniqueness of the positive Dyson solution; its zero-height limit is \(iI/\sqrt2\).
-The zero-height derivative of the fixed-point equation moved to the left is \(I+\mathcal S/2\), with eigenvalues \(2,1/2,3/2\) on scalars, symmetric traceless matrices and skew matrices respectively.
-Thus the root is isolated even among complex matrices.
-The [bounded-block theorem](../claims/Yin_C_F0374_v1.md#statement) applies with no actual censoring for large sizes.
-For a real unit vector \(u\in\ker K\), it gives \(\max_i\|u_i\|^2\le C M^{-31/32}\) outside arbitrarily polynomially small failure, by the zero eigenspace term in the imaginary resolvent at \(\eta=M^{-31/32}\).
+The [finite-field count](../claims/Yin_C_F0376_v1.md#statement) bounds the probability of excess exact real nullity in either physical parity for the three-channel alternating pencil with genuine independent fair signs and zero diagonal.
+At zero its free Dyson solution \(iI/\sqrt2\) is isolated, even though no positive diagonal support difference exists.
+Appending three physical coordinates to a simple odd kernel yields a cubic in the new signs, and the [disjoint-coefficient estimate](../claims/Yin_C_F0376_v2.md#cubic) bounds the resulting ratio of the even determinant to the old nonzero singular product.
+The ratio alone leaves the old bottom product unconstrained.
+The [full comparison](../claims/Yin_C_F0376_v2.md#gap) first controls this product by selecting a growing singular gap and filling its low directions on true physical sites.
+For residue two the proof uses the determinant of a codimension-one even minor of the next odd prefix and then resumes with the complete original odd matrix.
+The resulting [ordinary-log statement and selected assessment](../claims/Yin_C_F0376_v2.md#statement) concern this sign model at the prescribed zero.
+The argument gives a sublinear total loss in the logarithm and leaves a polynomial individual least-value bound unresolved.
+Extending the proof past the cross-product coefficients requires verifying transversality for low vectors and recovering sufficiently many off-site inverse entries from the new-coordinate quadratic forms.
+Neither condition follows from the trace-zero property of a general channel pencil.
 
-On the simple-kernel event put \(G=K^+\), the inverse on \(u^\perp\) extended by zero.
-For an unnormalized real border \(X\) with site blocks \(X_i v=r_i\times v\), \(r_i\in\mathbb R^3\), set \(\ell=X^\mathsf T u\) and \(D=X^\mathsf T G X\).
-The opposite convention for all cross products changes only an overall sign of the cubic.
-Eliminating \(u^\perp\) by a determinant-one triangular congruence gives the alternating matrix on the old kernel and three new coordinates with blocks \(0,\ell^\mathsf T,-\ell,D\).
-Its Pfaffian is \(F=\ell_1D_{23}-\ell_2D_{13}+\ell_3D_{12}\).
-For the actual normalized border divide this homogeneous cubic by \(M^{3/2}\).
-The absolute Pfaffian of the full even matrix in this common size normalization is the product of \(|F|/M^{3/2}\) and the product of the positive singular values of \(K\) counted once per alternating pair.
-The signs in the new \(r_i\)'s are all independent conditional on the old matrix.
+<a id="skew-border-moments"></a>
+## Original real entry laws in the alternating comparison
 
-We first record transversality for the channel of the old kernel.
-For a unit channel \(e\) complete it to a real orthonormal triple \(e,a,b\), and write \(W_a=\sum a_jZ_j/\sqrt M\).
-On \(e\otimes h\) the squared norm of \(K\) is \(\|W_a h\|^2+\|W_b h\|^2\).
-For \(s_a,s_b\) in the free Fock representation, stacking the two creation operators has norm exactly \(\sqrt2\) on every unit vector, and stacking their adjoints has norm at most one by the orthogonality of their ranges of creation.
-The reverse triangle inequality gives the lower edge \((\sqrt2-1)^2\) as a lower bound for \(s_a^2+s_b^2\).
-[Anderson, Theorem 2](../literature/pdf/And13--arxiv-v3.pdf) on p. 4 therefore gives the lower bound with any fixed smaller constant for the finite polynomial at each fixed \(a,b\), eventually almost surely in the nested array, hence in marginal probability.
-The independent real signs and zero diagonal meet (1)--(5) on that page; the polynomial is evaluated in the three independent colors before taking these rotations.
+The [ordinary zero-energy sign comparison](../claims/Yin_C_F0376_v2.md#statement) only uses the special signs at the following places.
+Consider the same three alternating channel matrices with the three independent original real Wigner colors; let each raw upper variable \(\xi_c\) be centered with variance one and \(\mathbb E|\xi_c|^4\log^{12}(e+|\xi_c|)<\infty\), and each centered raw diagonal \(\zeta_c\) have a finite second moment.
+There is no sign, symmetry-in-law or positive diagonal support assumption.
+The physical matrix is still real alternating at energy zero and the free law is unchanged.
 
-There is also a summable dyadic error for this transversality.
-Put \(f=\lambda_{\min}(W_a^2+W_b^2)\).
-The normalized trace gives \(0\le f\le C\) deterministically since each entry of the normalized rotated matrices is bounded by \(\sqrt{3/M}\).
-For a unit minimizing vector \(h\) at the current signs write \(U h=(W_a h,W_b h)\).
-Flipping a color sign at \(ij\) changes \(U\) by \(\Delta U\); the positive part of the change in \(f\) is bounded by \(2|\langle Uh,\Delta U h\rangle|+\|\Delta U h\|^2\).
-The sum of the squares of the first terms over signs is \(O(M^{-1})\), since for each color they are bounded by \(C M^{-1/2}(|y_i h_j|+|y_j h_i|)\) with \(y=a_cW_a h+b_cW_b h\) and \(\|y\|\le C\).
-For the second terms the sum of squares is at most \(CM^{-2}\sum_{i<j}(h_i^2+h_j^2)^2=O(M^{-1})\).
-Symmetry under a sign flip and the Efron--Stein inequality give \(\operatorname{Var} f=O(M^{-1})\).
-The preceding convergence and boundedness give a fixed positive lower bound for \(\mathbb Ef\) for large \(M\); Chebyshev gives \(O(M^{-1})\) failure for a smaller bound.
-A fixed sufficiently fine net of unit channels suffices: for each net channel choose just one orthonormal complement, and use \(\|K\|\le C\) to transfer the lower bound on \(\|K(e\otimes h)\|\) uniformly in real unit \(h\).
-The norm bound for the three sign Wigner matrices fails with exponentially small probability by a fixed mesh of the unit sphere and Hoeffding for each real quadratic form.
-Thus every unit zero mode has distance at least a constant from each pure channel subspace \(e\otimes\mathbb R^M\), since its component in that subspace would otherwise have nearly unit norm and its complement would have too small an image to cancel.
-Equivalently \(\ell\), viewed as the linear map \(r\mapsto X(r)^\mathsf T u\), has \(\ell\ell^\mathsf T=\sum_i(\|u_i\|^2I-u_i u_i^\mathsf T)\ge cI\).
+Take the same \(n=N-4\lceil N^{1/25}\rceil\) and examine all prefixes of sizes \(n\le M\le N\) with the common normalization.
+To apply the native [bounded-site theorem](../claims/Yin_C_F0374_v1.md#statement) before censoring, all its high-probability estimates may be unioned over the \(O(N^{1/25})\) deterministic prefixes.
+For equality of their censored and uncensored versions, it suffices to discard *one* full-array event.
+Take \(T=\sqrt n/\log^3(n+3)\), below every native upper threshold at the prefixes for large \(N\).
+For diagonals use \(\epsilon_N\sqrt n\) with the decreasing sequence of the bounded-site theorem, so this also lies below their individual cutoffs.
+In taking the dyadic summability of the diagonal maximum at a constant multiple of \(\epsilon_N\sqrt N\), choose the slow sequence with a factor-two reserve, e.g. use half of the admissible threshold \(1/l\) in constructing the diagonal jump times, and use \(1/l\) for the actual native cutoffs.
+This is available by the very same fixed-level second-moment series; one may equivalently use the native theorem with twice a chosen weaker sequence.
+The probabilities \(CN^2\sum_c\Pr\{|\xi_c|>T\}\) and \(CN\sum_c\Pr\{|\zeta_c|>\epsilon_N\sqrt n\}\) then tend to zero and are summable along dyadic \(N\), by the upper fourth-log and diagonal second moments.
+The upper estimate tolerates a fixed factor \(1/2\) by applying the same tail calculation to twice the upper entry.
+In particular the original low spectral subspaces satisfy the same sitewise bounds on this common good event.
 
-Delete any \(O(M^{1/2})\) sites.
-The preceding projection estimate retains \(\ell\ell^\mathsf T\ge cI/2\) on the remaining variables for large \(M\).
-By the Cauchy--Binet formula some three columns of this restricted map have determinant of absolute value \(\ge cM^{-3/2}\); their matrix has bounded norm.
-At their at most three sites \(A\), any specified unit value of \(\ell_A\) can be realized using \(r_A\) of norm \(O(M^{3/2})\).
-Split the remaining sites into nearly equal sets \(B,C\).
-The cross block \(G_{BC}\) has at least \(cM\) singular values bounded below by \(c>0\), uniformly in these choices.
-Indeed for the projection \(P_B\) on all three channels at the \(B\)-sites, the cross block of \(K\) to its whole complement has squared Hilbert--Schmidt norm \(6|B|(M-|B|)/M\) and bounded operator norm.
-Hence the commutator \([K,P_B]\) has at least \(cM\) singular values \(\ge c\).
-Put \(J=K+u u^\mathsf T\).
-Both replacing \(K\) with \(J\) and replacing \(J^{-1}\) by \(G=J^{-1}-u u^\mathsf T\) change a commutator by rank at most two.
-The identity \([J^{-1},P_B]=-J^{-1}[J,P_B]J^{-1}\) and \(\|J\|\le C\) preserve these singular-value lower bounds up to constants and the finite ranks.
-The two off-diagonal blocks of the commutator for the skew matrix \(G\) have identical singular values.
-Removing \(A\) and the previously deleted sites from its complement costs only \(O(M^{1/2})\) in rank and gives the asserted bound.
+For the channel gap and operator norm, separate the zero-diagonal strict upper entries into a centered core at \(L=\log^2(N+3)\), a centered intermediate part \(L<|\xi_c|\le T\), and the rest.
+Outside the single modification event just described, the last centered part contributes only the deterministic mean, of matrix norm at most \(\sqrt N\,\mathbb E[|\xi_c|1_{|\xi_c|>T}]=O(\sqrt N/T^3)=o(1)\).
+The centered intermediate full matrix has independent selfadjoint edge contributions of norm \(O(\log^{-3}N)\) and matrix variance at most \(C\mathbb E[|\xi_c|^2 1_{|\xi_c|>L}]=O(\log^{-4}N)\).
+To see directly that this centered matrix \(H\) has norm at most \(\log^{-1/2}N\) outside arbitrary polynomial failure, take \(s=\lceil\log N\rceil\) in its trace moment of order \(2s\).
+In a contributing closed walk every unoriented edge occurs at least twice; with \(e\) different edges it visits at most \(e+1\) vertices.
+Label vertices by first occurrence, leaving at most \((2s)^{2s}\) patterns and \(N^{e+1}\) assignments per pattern.
+Independence, the bound \(C/(N\log^4 N)\) on each normalized entry variance and the entry bound \(C/\log^3 N\) give \(\mathbb E\operatorname{Tr}H^{2s}\le N(2s)^{2s}(C/\log^2 N)^{2s}\).
+Markov after division by \((\log^{-1/2}N)^{2s}\) decays faster than any fixed inverse power.
+Its principal restrictions have no larger norm.
+The true diagonal matrix on the common event has norm \(O(\epsilon_N)\) in every prefix.
+These comparisons put every true prefix within \(o(1)\) of the corresponding zero-diagonal centered core in operator norm simultaneously.
 
-If every cubic coefficient on a triple of sites in \(A,B,C\), one site from each, has magnitude \(<M^{-4}\), consider only the part trilinear in these three groups.
-For \(r_B,r_C\) in the respective kernels of \(\ell_B,\ell_C\), taking \(\ell_A=e_d\) leaves only the \(d\)-th axial component of \(X_B^\mathsf T G_{BC}X_C-X_C^\mathsf T G_{BC}^\mathsf T X_B\).
-Write this bilinear form as \(r_B^\mathsf T L_d r_C\).
-The coefficient bound, the size of \(r_A\), and its bounded number of coordinates give operator norm \(O(M^{5/2-4})\) for \(L_d\) on the two kernels.
-Each kernel has codimension at most three, so the whole \(L_d\) is within that norm of a matrix of rank at most six, by compressing with the two orthogonal projections.
-For \(d=3\), at sites \(i\in B,j\in C\) write \(T=G_{ij}\).
-The coefficients of \(r_{i,2}r_{j,1}\), \(r_{i,3}r_{j,1}\), \(r_{i,2}r_{j,3}\), \(r_{i,3}r_{j,2}\), \(r_{i,1}r_{j,3}\) in this bilinear form are respectively \(-T_{33},T_{23},T_{31},-T_{13},-T_{32}\), by the two cross products with the first two channel coordinate vectors.
-Cyclic channel permutations give every entry of \(T\) across the three choices of \(d\).
-Thus each of the nine channel subblocks of \(G_{BC}\) is, up to sign, a coordinate compression of one \(L_d\), and assembling them approximates \(G_{BC}\) within \(O(M^{-3/2})\) by a matrix of rank at most \(54\).
-This contradicts its macroscopic number of large singular values.
+For the core each flip in the [channel variance estimate](../claims/Yin_C_F0376_v2.md#guards) is replaced by one independent coordinate copy, whose difference is bounded by \(2L\).
+The witness has \(f=\lambda_{\min}(W_a^2+W_b^2)\le CL^2\) by the normalized trace and \(\|(W_a h,W_bh)\|\le CL\).
+The sum of squared positive differences of the two variational terms, uniformly in the new copies, is therefore bounded by \(C L^4/M\), using \(\sum_{ij}(h_i^2+h_j^2)^2=O(M)\).
+Efron--Stein with the exchangeability of each replacement gives \(\operatorname{Var} f\le C L^4/M\).
+For the individual upper edge of each centered core color, use a maximizing Rayleigh vector \(h\) and sum the squares of the positive old-minus-new eigenvalue differences.
+This sum is bounded by \(C L^2 M^{-1}\sum_{ij} h_i^2h_j^2\le C L^2/M\), also for the negative spectral edge after changing the sign.
+For each fixed channel-complement pair the native, original zero-diagonal polynomial has its spectral gap in probability by Anderson, Theorem 2, using its finite fourth moments and real entries.
+The native single colors likewise have bounded operator norms in probability.
+These statements are uniform over \(n\le M\le N\): along any chosen sequence of such prefixes one has \(M\to\infty\) and \(M/N\to1\), and the core differs from the original zero-diagonal model by \(o(1)\) in probability as just shown.
+Together with the vanishing variances, these median or fixed-quantile bounds give the same bounds with slack for the expectations (a variable lies within two standard deviations of its mean with probability at least three quarters).
+Chebyshev then bounds failure for each core prefix by \(O(L^4/M)\) before the finite channel net and the prefix union.
+On the common coupling event the resulting norm and channel gap transfer to the true matrix, uniformly for its entire low subspace as in the sign proof.
 
-Greedily deleting the three used sites gives at least \(cM^{1/2}\) site-disjoint degree-three coefficients of magnitude at least \(M^{-4}\) for the raw cubic.
-Every chosen triple is unchanged when powers of a sign are reduced on the cube, since its three sites differ and the total degree is three.
-Dividing by \(M^{3/2}\), the [real multilinear sign theorem](../audits/literature/MNV16/Yin_U001.md#matching-rank) thus bounds the conditional probability of \(|F|/M^{3/2}\le M^{-6}\) by \(M^{-1/4+o(1)}\) on the stated good old matrices.
-Together with the fixed [odd single-kernel estimate](../claims/Yin_C_F0376_v1.md#statement) this yields a polynomial failure estimate for a lower bound on the ratio of the two consecutive Pfaffian products.
-The ratio compares the even determinant with the odd matrix's nonzero product.
-That old product can itself contain very small factors, and the triangular congruence need not have polynomial norm since \(G\) has no available upper bound.
-An absolute polynomial floor for the even least singular value, or a sublinear total loss of the old bottom logarithm, remains open at zero.
+For every balanced split \(B,B^c\) in any of these prefixes, the true cross block has squared Hilbert--Schmidt norm bounded below by \(cM\), off an exponentially small event.
+For instance use a single color with \(\Pr(|\xi_c|\ge b)>c_0\) for some \(b,c_0>0\); its \(|B||B^c|\) independent cross coordinates meet this condition on a positive fraction except with failure \(e^{-cM^2}\).
+There are at most \(2^M\) splits.
+The resulting cross-block singular count, using the original norm guard, feeds the commutator and all later coordinate-recovery arguments with the same rank margins.
+
+For each projected \(l=2,3\) remaining direction test, a real centered upper variable of variance one has characteristic function of modulus \(\le\exp(-c t^2)\) for small real \(t\), uniformly across the fixed three laws.
+The original sitewise bound on each coefficient and the uniform real channel covariance therefore give precisely the same characteristic-function estimate up to scale \(cM^{31/64}\).
+Use \(\epsilon=M^{-1/4}\) now.
+Every entry of the raw test matrix has second moment at most one, so \(\|T_{\rm test}\|\le M^{1/16}\) outside conditional \(O(M^{-1/8})\).
+The \(l-1\) dimensional sphere net and fixed-direction smoothing give conditional failure
+\(O(M^{-1/8})+O(M^{(l-1)/16}\epsilon)=O(M^{-1/8})\) for \(l\le3\).
+These estimates condition only on the past of the new physical site.
+In particular \(O(N^{1/25})\) successive steps still cost a dyadically summable error.
+
+The internal diagonal of the new site is a real alternating \(3\)-by-\(3\) block independent of the fresh cross variables.
+It may be exposed before them.
+It adds degree at most one in the odd-to-even cubic Pfaffian and a constant in the even-to-odd quadratic principal comparison; in the simultaneous small-frame fill it belongs to the lower corner.
+For the original entries in the quadratic and cubic matching steps, take two independent copies at each coordinate and use a fair selector.
+On a fixed positive fraction of the disjoint top monomials every endpoint difference has absolute value bounded below by a common constant, outside \(e^{-c\sqrt M}\) failure, by independence and the nontriviality of the three upper laws.
+On conditioning on these pairs the surviving top coefficient is the original one times the half-differences.
+Repeated indices or lower degrees cannot produce a distinct-index top monomial.
+The [original matching bound](../audits/literature/MNV16/Yin_U001.md#matching-rank) on the true selectors then gives the same \(M^{-1/4+o(1)}\) short-interval cost.
+The algebra and three parity remainders in the fixed comparison are unchanged, using the actual norm guards to bound all retained columns and internal blocks.
+These substitutions give the same even ordinary-log, dyadic and full limsup conclusions, with the additional full-array failure tending to zero and summable on dyadics; they give no uniform polynomial rate for uncensored matrices.
+Passing below the fourth-log upper hypothesis would require an appropriate original or modified sitewise estimate after the necessary heavy-edge corrections.
 
 <a id="ehr25-fullness"></a>
 ## The covariance hypothesis in the correlated cusp local law

@@ -355,3 +355,144 @@ Independent dimensions are one instance; alternatively complete-success events f
 A further sufficient coupling condition is that, given the flags, nonexceeding first-color entries and other colors at every size, the flagged dyadic arrays are conditionally independent across sizes and each whole array has the product conditional law of the original signed tail coordinates at that size.
 For almost every such environment the nonzero and count guards hold eventually along the dyadics, and the same conditional product lower bound and Borel--Cantelli give infinitely many successes.
 The unrestricted-coupling problem still asks for one-size lower failure probabilities tending to zero along favorable dimensions, which a fixed positive success probability cannot provide.
+
+<a id="physical-tail-space"></a>
+## The physical determinant on the flagged coordinate space
+
+Fix \(z\notin\mathbb R\) and use the small *fixed* \(K_z\) from the [critical recurrence theorem](../claims/Yin_C_F0373_v7.md#critical-recurrence).
+Take the original pure \(k^{-4}\) law, \(T=K_z\sqrt N\), \(X_0=X^{[T]}\), \(A_0=2+X_0\), \(B_0=X_0Y+YX_0+ZYZ\), and \(P_0=A_0B_0\).
+There are constants \(C_z<\infty\), \(c_z'>0\) such that, with probability tending to one and eventually almost surely on dyadic sizes under every coupling,
+\[
+        \|P_0\|\le C_z,\qquad s_{\min}(P_0-z)\ge c_z',
+        \qquad J_T\le C_z\sqrt N .
+ \tag{10}
+\]
+The norm and count guards follow from the preceding proof at the fixed small multiplier.
+For the inverse write \(S_0=|A_0|^{1/2}\), \(Q_0=\mathbf1_{(-\infty,0)}(A_0)\), \(J_0=I-2Q_0\), \(C_0=S_0B_0S_0\), \(R_0=(C_0-z)^{-1}\), \(D_0=I_{Q_0}+2zQ_0 R_0 Q_0\).
+The small fixed cutoff was chosen so that \(D_0\) is within \(1/2\) of \(-I_{Q_0}\) on the guards and hence \(\|D_0^{-1}\|\le2\).
+In \(Q_0\oplus Q_0^\perp\), \(I+2zR_0Q_0\) is block lower triangular with diagonal \(D_0,I\), and off-diagonal norm at most \(2|z|/|\operatorname{Im}z|\).
+Its inverse is uniformly bounded there.
+Since \(C_0-zJ_0=(C_0-z)(I+2zR_0Q_0)\), the inverse of \(J_0C_0-z\) is uniformly bounded.
+Finally write \(P_0=UV\) with \(U=S_0,\ V=J_0S_0B_0\), giving \(VU=J_0C_0\).
+The identity
+\[
+ (UV-z)^{-1}=-z^{-1}I+z^{-1}U(VU-z)^{-1}V
+\]
+then proves the physical least-value claim without inverting \(S_0\).
+
+Write \(\Delta=X-X_0\), of rank at most \(2J_T\).
+The exact expansion
+\[
+     P-P_0
+      =\Delta B_0 + A_0(\Delta Y+Y\Delta)+\Delta(\Delta Y+Y\Delta)
+\]
+has its column space contained in the sum of the three ranges \(\operatorname{ran}\Delta,\operatorname{ran}A_0\Delta,\operatorname{ran}A_0Y\Delta\).
+Thus \(\operatorname{rank}(P-P_0)\le6J_T\), and no more than \(6J_T\) singular values of the original physical \(P-z\) can be below \(c_z'\) on (10).
+For any deterministic \(b_N\to\infty\) with \(b_N=o(\sqrt N)\), write \(s_j=s_j(P-z)\).
+Then
+\[
+       U_N(z)=u(z)-\frac1N\sum_j\log^+(e^{-b_N}/s_j)+o_{\Pr}(1),
+ \tag{11}
+\]
+and the error tends to zero almost surely on the dyadics under every coupling.
+In fact outside summable failures \(\|P-z\|\le N^{D_z}\) by the full Hilbert--Schmidt input guards.
+Rank interlacing gives difference of normalized log tests clipped to \([-b_N,D_z\log N]\) at most \(6J_T(b_N+D_z\log N)/N=o(1)\) on (10).
+The reference clip equals its ordinary value eventually on (10), and the starting ordinary logarithm tends to \(u(z)\) in the two claimed senses.
+This proves (11) and applies all the way to within \(o(\sqrt N)\) logarithmic units of the original physical bottom.
+
+There is an exact smaller determinant for the remaining ordinary comparison.
+Let \(E\) include the \(s\le2 J_T\) distinct physical sites incident to flagged edges, as an \(N\)-by-\(s\) coordinate isometry, and \(\Lambda=E^{\mathsf T}\Delta E\), so that \(\Delta=E\Lambda E^{\mathsf T}\).
+The flags, unflagged first-color values and \(Y,Z\) determine \(E,A_0,B_0\) without the restored integer magnitudes.
+On the guards (10) let \(\mathcal U=(E,A_0E,A_0YE)\) and let \(\mathcal V\) have the following three block rows:
+\[
+ \Lambda E^{\mathsf T}B_0+\Lambda^2 E^{\mathsf T}Y
+       +\Lambda(E^{\mathsf T}YE)\Lambda E^{\mathsf T},
+ \qquad \Lambda E^{\mathsf T}Y,\qquad \Lambda E^{\mathsf T}.
+\]
+Multiplication gives exactly \(P=P_0+\mathcal U\mathcal V\).
+The matrix determinant lemma yields
+\[
+   \frac{\det(P-z)}{\det(P_0-z)}
+       =\det_{3s}\bigl(I+\mathcal V(P_0-z)^{-1}\mathcal U\bigr).
+ \tag{12}
+\]
+Every independent tail variable here still occurs in all the original places, including \(\Lambda^2\) and the sandwiched term.
+The determinant is taken in dimension at most \(6J_T=O(\sqrt N)\) on (10); when no edges are flagged it equals one.
+The growth of \(\|\Lambda\|\) costs at most polynomial norms on the original input guards, so the positive part of the normalized log of this smaller determinant is \(o(1)\).
+Bounding its negative log on the \(N\)-scale is the remaining obligation for an arbitrary-coupling lower limit.
+
+<a id="conditional-dyson"></a>
+## A six-parameter equation for the middle-color mean
+
+Use the *growing* cutoff \(X'=X^{[\sqrt N\log^2(N+2)]}\) and notation from [the mean compression](#mean-compression).
+Conditional on \(X',Z\), that mean can be approximated without summing over sign completions.
+On the guards \(\|X'\|\le C L^2,\|Z\|\le K\), \(L=\log(N+3)\), put
+\[
+ (T_1,T_2,T_3)=(SX',S,SZ),\qquad (W_1,W_2,W_3)=(S,X'S,ZS).
+\]
+For a physical matrix \(V\) define the completely positive map
+\[
+    \Sigma_0[V]=\sum_{l,r=1}^3 T_l\,\operatorname{tr}_N(W_l V W_r^*)\,T_r^* .
+\]
+It is completely positive, for instance by expanding the normalized trace against the matrix units to obtain Kraus operators.
+More explicitly \(\Sigma_0[V]=N^{-1}\sum_{a,b}K_{ab}V K_{ab}^*\) with \(K_{ab}=\sum_l T_l e_a e_b^{\mathsf T}W_l\).
+There is a unique solution with \(0<V_*\le I\) to \(V_*=(I+\Sigma_0[V_*])^{-1}\), and
+\[
+          \|\mathbb E_Y R-iV_*\|\le C(1+L)^{60}/\sqrt N .
+ \tag{13}
+\]
+Here constants depend only on the norm guards, not on a cross-size coupling.
+In particular \(D_*\) in (7) can be replaced in the \(t_N=N^{-1/40}\) window argument by \(I_Q-2QV_*Q\), with an enlargement of its fixed window constant.
+The six real entries of the symmetric matrix \((\operatorname{tr}_N W_l V_* W_r^{\mathsf T})_{lr}\) determine this positive equation.
+
+To prove (13), write \(H_e=U_e K_e U_e^{\mathsf T}\) for the normalized-entry directions used in (9).
+Equivalently \(H_e=\sum_l T_l E_e W_l\), where \(E_e\) is the corresponding symmetric coordinate matrix.
+Set \(\Sigma_N[V]=N^{-1}\sum_e H_e V H_e^*\).
+For any matrix \(B\) direct summation gives
+\[
+  N^{-1}\sum_e E_e B E_e=\operatorname{tr}_N(B)I+
+        N^{-1}(B^{\mathsf T}-\operatorname{diag} B)
+\]
+with the actual single contribution of each diagonal sign.
+As \(\|T_l\|,\|W_l\|\le C L^3\), this gives \(\|\Sigma_N[B]-\Sigma_0[B]\|\le C L^{12}\|B\|/N\).
+In particular \(\|\Sigma_0[I]\|\le C L^{12}\).
+
+Forcing sign \(e\) to either value gives resolvents \(R^\pm_e\) with norm at most one.
+The exact two-value sign identity, applied before averaging over the other signs, gives
+\[
+  \mathbb E_Y[C R]=-\frac1N\sum_e H_e\,\mathbb E_Y[R^+_e H_e R^-_e].
+\]
+We compare this sum to \(-\mathbb E_Y[\Sigma_N[R]R]\) in operator norm.
+The errors can be bounded simultaneously at every sign configuration by testing any unit \(u,v\).
+The resolvent update gives \(\|R^\pm_e-R\|\le 2\|H_e\|/\sqrt N\), \(\|U_e^{\mathsf T}R^\pm_e v\|\le2\|U_e^{\mathsf T}R v\|\) and \(\|(R^\pm_e-R)v\|\le C\|U_e\|\|U_e^{\mathsf T}Rv\|/\sqrt N\), using \(\|U_e\|^2\le C L^6\).
+The endpoint-feature sum gives \(\sum_e\|U_e^{\mathsf T}x\|^2\le C N L^6\|x\|^2\) by counting the incident edges at each site, and hence \(\sum_e\|H_e x\|^2\le C N L^{12}\|x\|^2\).
+In the expansion of \(R^+_e H_e R^-_e-R H_e R\), the first error has bilinear absolute value after the outer \(H_e\) bounded by \(C L^9 N^{-1/2}\|H_e u\|\|U_e^{\mathsf T}Rv\|\).
+This uses \(\|R^+_e-R\|\) and \(\|H_e R^-_e v\|\le2\|U_e\|\|U_e^{\mathsf T}Rv\|\).
+The second error has the same bound using \(\|(R^-_e-R)v\|\) and \(\|H_e\|\le C L^6\).
+Cauchy--Schwarz in the sum and the factor \(1/N\) now bound the resulting operator error by \(C L^{18}/\sqrt N\).
+
+Let \(\bar R=\mathbb E_Y R\).
+The concentration used in (9), before taking any net, bounds the standard deviation of each fixed unit bilinear form of \(R\) by \(C L^{12}/\sqrt N\).
+By averaging the \(N\) coordinate bilinear forms and the bounds on the exterior factors, each scalar \(\operatorname{tr}_N W_l R W_r^*\) differs from its mean in \(L^1\) by at most \(C L^{18}/\sqrt N\).
+It follows that \(\|\mathbb E[\Sigma_0[R]R]-\Sigma_0[\bar R]\bar R\|\le C L^{24}/\sqrt N\).
+Using \((C-i)R=I\) and the covariance correction, we obtain
+\[
+          \|I+i\bar R+\Sigma_0[\bar R]\bar R\|\le C L^{24}/\sqrt N.
+\]
+Symmetry of the middle signs gives \(\bar R=iV\) with \(0<V\le I\), so for \(T=(I+\Sigma_0[V])^{-1}\) we have \(\|V-T\|\le e_N=C L^{24}/\sqrt N\).
+
+Here is the stability and uniqueness argument, retaining the dependence on the possibly growing background norm.
+Set \(\lambda=(1+\|\Sigma_0[I]\|)^{-1}\).
+The continuous map \(B\mapsto(I+\Sigma_0[B])^{-1}\) preserves the compact convex real symmetric interval \([\lambda I,I]\); finite-dimensional Brouwer gives a real symmetric solution \(V_*\) there.
+Any positive Hermitian solution lies in this interval.
+The approximate solution satisfies \(T\ge\lambda I,\ V\ge(\lambda-e_N)I\).
+Use a Kraus expression \(\Sigma_0[B]=\sum_\nu A_\nu B A_\nu^*\) and normalize \(V-V_*\) by \(V^{-1/2}\) on the left and \(V_*^{-1/2}\) on the right.
+The inverse identity \(T-V_*=-T\Sigma_0[V-V_*]V_*\) gives a two-sided map with factors \(L_\nu=V^{-1/2}TA_\nu V^{1/2}\) and \(B_\nu=V_*^{1/2}A_\nu^* V_*^{1/2}\).
+Its row variance is
+\(\sum L_\nu L_\nu^*=V^{-1/2}(T-T^2)V^{-1/2}\le I\), since \(e_N<\lambda^2\) for large \(N\).
+Its column variance is \(\sum B_\nu^*B_\nu=I-V_*\le (1-\lambda)I\).
+Row-column Cauchy--Schwarz thus bounds the normalized linear term by \(\sqrt{1-\lambda}\) times the norm of the normalized difference.
+The remaining term has norm at most \(2e_N/\lambda\).
+This gives \(\|V-V_*\|\le C e_N/\lambda^2\), establishing (13).
+With zero error the same argument gives uniqueness for any other exact positive solution.
+This replacement computes the conditional mean to a much smaller scale than (8) but does not estimate the number or logarithmic loss of its near-zero compressed modes.
