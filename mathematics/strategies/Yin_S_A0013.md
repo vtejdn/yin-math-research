@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the coupled endpoint constraints for the mixed list (g,g,k) when an actual order-two character isolates k, without assuming subgroup division or shortened-list integrality. |
+| priority | Inspect the fixed cross-side comparison and isolate actual control of the left cyclic-field action before continuing the mixed-label kernel argument. |
 
 ## Current allocation
 
@@ -92,14 +92,20 @@ Under the stated binomial hypotheses a nontrivial kernel projection has construc
 The only rational separator in that construction is the original kernel projection.
 This does not bound every possible witness, but the bare cross-corner proposal supplies no new rank-three reduction and is deferred.
 
-The next bounded investigation selects the mixed external list \((g,g,k)\), with original ranks at most two on \(g\) and at most one on \(k\), and arbitrary finite rank on \(h\).
-Retain the actual binomial-unit assumptions for both external labels and a character \(\chi:\langle h,g,k\rangle\to C_2\) with \(\chi(h)=\chi(g)=0\), \(\chi(k)=1\).
-The [working comparison](../drafts/Yin_D_A0018.md#selected-next-question) records this allocation and preliminary calculations, which are not adopted proof evidence.
-Starting from the simultaneous fraction geometry in C193 v2, retain both endpoint spaces, the two differences sharing the same third fraction and their common coefficients.
-Test whether their actual two-sheet kernel equations impose a joint restriction beyond the separate half-rank bounds.
-Neither division of the even subgroup nor shortened-list integer ranks may be inserted as a premise; those would return to an already covered case.
-Stop this bounded method test if it yields only separate kernel bounds or another equivalent norm equation, and retain the precise unused coupling before selecting a continuation.
-The infinite-character comparison in the working draft requires its own fixed proof and independent inspection before it is used as an established result.
+The [common-kernel strengthening](../claims/Yin_C_A0193_v9.md#statement), independently checked in [R283](../audits/reviews/Yin_R_A0283_v1.md#common-kernels-and-isolated-characters), now uses the original identity endpoint to show that a nonmember requires a nonzero common kernel of the two simultaneous differences.
+For the mixed list \((g,g,k)\), the shared third-fraction coefficients transform that common kernel by one actual unit, not by independent normalizations.
+With an actual character to \(C_2\) killing \(h,g\), the resulting stack has the additional row \(C_1-C_2\), exact index-two nullity and a relative bound by the same-label difference kernel.
+The actual adjoint-flipped endpoint data give a corresponding necessary stack on the other side.
+If an actual integer character instead kills \(h,g\) and is nonzero at \(k\), the same fixed result proves recovery; no lift of a finite character is assumed.
+
+The bounded cross-side calculation is now fixed in [L84](../ledger/Yin_L_A0084_v1.md#bounded-outcome-and-stopping-point), with independent inspection pending at this allocation.
+It retains the finite-character mixed list, original ranks at most two on \(g\), at most one on \(k\), arbitrary finite rank on \(h\), and the original binomial-unit assumptions.
+The four-by-four coefficient matrix and its three actual two-by-two blocks express the tensor rank as an equivalent inverse-block identity, rather than a new operator-kernel exclusion.
+The attempted substitution into the second fractions leaves commutators with left \(B\)-multiplication on the first common kernel.
+A right affiliated module is not thereby invariant under that left action.
+The current step is to inspect this exact comparison and its retained original-label operator matrices before selecting a new condition controlling the missing action.
+Further coefficient normalization alone is deferred.
+Neither subgroup division nor shortened-list integer ranks may be inserted as a premise, and the two sets of fractions cannot be chosen independently.
 The general two-equal-label case, the no-character cases, unrestricted original witnesses and complete removal of the local condition remain open.
 
 The [cyclic-edge route](Yin_S_A0005.md#current-allocation) owns the separate expected-support and Hardy-defect investigation.

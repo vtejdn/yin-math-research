@@ -16,24 +16,26 @@ author: Yin
 | --- | --- |
 | parent | [Relations-compatible analytic and algebraic ranks](Yin_S_A0004.md#mechanism-and-obstruction) |
 | disposition | active |
-| priority | Test one explicit three-translation corner in the congruence double using exact graph phases and a Laurent initial matrix, with the opposite corner already detected. |
+| priority | Classify the finite quotient support types that preserve the fixed triangular endpoint, then test arbitrary finite original-group lifts supported on those types. |
 
 ## Current allocation
 
 The unrestricted free-group calibration in [C370 v4](../claims/Yin_C_A0370_v4.md#statement) is complete, while its global division input is unavailable for the unknown congruence double.
-The present allocation returns to one actual vertex-rank obligation there, retaining the group relators and canonical trace at every phase.
-Use the existing \(a,b,q,c,p\) below and set \(s=I+3E_{21}\), \(t=I+3E_{32}\), \(f_1=a_1+s_1+t_1\), and \(g_2=a_2\).
-Test whether the original matrix with rows \((p,-q-f_1)\), \((-q-g_2,p)\) has rank two.
-The second vertex corner is already detected by \(a_2\); the first retains three actual translations.
+The [three-translation theorem](../claims/Yin_C_A0170_v2.md#statement), independently checked in [R284](../audits/reviews/Yin_R_A0284_v1.md#whole-argument-and-native-certificate), now gives rank two for the original matrix with rows \((p,-q-f_1)\), \((-q-g_2,p)\), where \(f_1=\alpha a_1+\beta s_1+\gamma t_1+L_1(b)\) and \(g_2=\kappa a_2+L_2(b)\), all four scalar coefficients nonzero.
+Here \(s=I+3E_{21}\), \(t=I+3E_{32}\), and the edge Laurent polynomials are arbitrary.
+The exact 168-point, 42-coset certificate has total matching weight 1244 and 305 tight entries.
+It makes the actual group-ring endpoint triangular with unit diagonal before applying the generic-rank and two-corner inequalities.
+The [tracked native input](../computations/programs/Yin_J_A0012/inputs/trial1.json) can be checked without rerunning the search.
+No unknown division or localization premise is used.
 
-Start with reduction to \(\operatorname{SL}_3(\mathbb F_2)\) and the graph weights induced by the nontrivial character of \(K=\langle\bar a,\bar b\rangle\) that kills \(\bar b\).
-These are character-twisted coset weights, not weights constant on K-cosets, so \(a\)'s corner does not disappear.
-First verify the actual quotient, all phase constraints and the exact nonzero blocks for this prime.
-Then seek a Laurent initial matrix or unique maximal-weight matching whose surviving blocks are group monomial units; use the existing generic-rank and two-corner interfaces only after that certificate is established.
-Before claiming new coverage, check the two relative translations against the retained free-subgroup and height arguments.
-The [working specification](../drafts/Yin_D_A0019.md) records the exact proposed object and preliminary comparisons; it is not adopted proof evidence.
-Stop this bounded test at a complete exact certificate or a precise obstruction showing that the deformation leaves the original unknown vertex rank unchanged.
-In the latter case return to the graph-support problem instead of expanding a list of unrelated pencils.
+The next bounded investigation fixes that certificate and its topological ordering.
+Enumerate the 168 quotient labels and test their exact scalar Laurent blocks against the retained row and column potentials.
+Ignore identically zero positions; require every remaining degree to satisfy the dual inequality and every tight position to be strictly above the matched diagonal.
+This selects a sufficient class of corrections preserving the original diagonal, not a necessary description of all full-rank inputs.
+Check whether arbitrary finite complex sums of original group elements whose reductions lie in that class can replace the correction added to a nonzero multiple of \(s_1\).
+Keep the second correction \(\kappa a_2+L_2(b)\) fixed at its proved scope, and retain every original regular group factor.
+The selected matching's diagonal consists entirely of \(s\), but any wider zero-coefficient or arbitrary-lift theorem needs its own fixed proof and inspection.
+This is one finite classification using the existing quotient and certificate, with no new matching search or prime enlargement.
 
 Use unitary representation families of the actual group to preserve the canonical trace throughout a deformation.
 At a singular parameter of the auxiliary polynomial matrix, its coefficients may simplify enough to give a regular-rank lower bound.

@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the remaining mixed twelve-label face c=C=0 by exact appearing-variable square certificates and genuine-adjoint inverse-pair coverage. |
+| priority | Test exact cyclic double-coset separation for arbitrary Laurent powers of c and the twelve fixed transverse labels, before extending the completed generator-span theorem. |
 
 ## Current allocation
 
@@ -43,16 +43,20 @@ No arbitrary-support or arbitrary-annihilator conclusion follows.
 The [positive and negative strata](../claims/Yin_C_A0095_v7.md#statement), independently checked in [R279](../audits/reviews/Yin_R_A0279_v1.md#whole-finding), now prove normality on each seven-generator layer with arbitrary zero coefficients.
 The eighteen inverse-output pairs cover all 36 nonzero commutator coefficients, although twelve independent-variable square tests fail.
 The exact adjoint identity and the six retained identities also settle each exactly-one-nonzero c/C stratum.
-Thus only the mixed twelve-label face \(z_c=z_C=0\) remains within the fourteen-label input; its positive and negative subspaces are already covered.
+The [mixed-face theorem](../claims/Yin_C_A0095_v8.md#statement), independently checked in [R282](../audits/reviews/Yin_R_A0282_v1.md#whole-finding), now completes the whole fourteen-generator complex span, allowing arbitrary zero coefficients.
+The exact twelve-label calculation has 150 successful and 42 failed square targets.
+Combining successful variables at both outputs covers 39 inverse pairs; six actual coefficients eliminate the two remaining outputs c and C.
+The 42 independent-variable nonmembers remain valid and do not contradict that genuine-adjoint proof.
+This completes the selected finite-dimensional support family, without proving the domain assertion for arbitrary finite supports or annihilators.
 
-The next bounded native input is exactly \(a,b,d,e,f,g,A,B,D,E,F,G\), with capitals denoting inverses and arbitrary complex coefficients including zeros.
-Construct its 4368-column triple-commutator system from 82944 raw occurrences and its 144-column self-commutator system from 288 occurrences.
-Compare direct and recursive constructions and the entire corresponding restriction of the frozen fourteen-label rows when that optional output is available.
-Test each appearing unstarred-variable square, retaining explicit reconstruction identities or annihilating functionals and the 120-second and 500000-entry limits for the first elimination attempt.
-Then test whether genuine-adjoint inverse-output conjugacy covers every row, separately from the independent-variable memberships.
-If the cover is incomplete, retain the exact remaining coefficient supports and their structural obstruction before selecting another multiplier family.
-A resource stop is unfinished work, and a failed linear certificate is not a nonnormal solution.
-The independent-second-vector problem and nonlinear solvers remain deferred during this exact return.
+The next structural target is \(D=P(c)+W\), where \(P\) is an arbitrary finite complex Laurent polynomial and \(W\) is supported on the twelve fixed labels \(S=\{a,b,d,e,f,g,A,B,D,E,F,G\}\).
+Do not begin with a growing word ball or a new nonlinear solver.
+First determine whether there is a uniform finite \(N\) such that, for every \(r,s\in S\) and \(|n|>N\), the actual group element \(rc^ns\) lies in neither \(\langle c\rangle\) nor any \(\langle c\rangle t\langle c\rangle\) with \(t\in S\).
+Inspect the actual cyclic stabilizers and possible commensuration before assuming separation.
+A positive result would distinguish two transverse factors from the zero- and one-transverse outputs at large powers; additional coefficient arguments would still be needed for normality of the entire Laurent family.
+A negative return must give an actual infinite collision family and would refute this separation mechanism only, not the normality implication.
+The [working specification](../drafts/Yin_D_A0023.md) records the scope comparison and the unproved steps.
+The independent-second-vector problem and arbitrary support enlargement remain deferred during this bounded structural test.
 The [characteristic-transfer route](Yin_S_A0009.md#current-allocation) remains deferred until a new actual-image input or verified collected source tuple is available.
 
 For the usual adjoint and \(\partial_D X=[D,X]\), [C_A0095](../claims/Yin_C_A0095_v1.md#statement) proves that the fixed torsion-free group ring is a domain exactly when every \(D\) with \(\partial_D^3(D^*)=0\) is normal.

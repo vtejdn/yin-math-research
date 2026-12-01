@@ -271,3 +271,47 @@ The recorded run processed all 869 rows and all 72 targets in about 0.79 seconds
 A resource stop is recorded as unfinished rather than as nonmembership.
 No nonlinear solver, Groebner calculation, enlarged alphabet or further coefficient-face search belongs to this program.
 Native reconstruction checks remain distinct from independent review of the fixed candidate.
+
+## Mixed twelve-generator face
+
+The program `mixed_twelve_probe.py` fixes the literal inverse-closed alphabet `abdefgABDEFG`, omitting c and C from both independent coefficient vectors.
+It constructs all integer coefficients of the self-commutator and triple commutator in the actual group, using the unchanged exact normalizer and rational helpers in this J.
+The [full argument](../../../claims/Yin_C_A0095_v8.md#argument) records the zero-safe combined inverse-pair criterion and the six residual coefficient identities.
+
+Run with assertions enabled:
+
+~~~text
+python -B mathematics/computations/programs/Yin_J_A0005/mixed_twelve_probe.py
+~~~
+
+Python 3.10 or later and the standard library suffice.
+The native path determines the default replaceable output `mathematics/computations/outputs/Yin_J_A0005/mixed_twelve_probe.json`; `--output` accepts an explicit alternative.
+The output retains both original integer arrays, bases, actual group normalizations, all target certificates or separating functionals, complete rational echelon data, both inverse-pair covers, the residual array and its raw contribution records.
+Sparse rational entries are `[index,numerator,denominator]`, with zero-based indices.
+
+The 82944 triple occurrences give 3096 nonzero rows on 4368 columns; the 288 self-commutator occurrences give 80 nonzero rows on 144 columns.
+Direct and recursive constructions agree, and the all-ones vector gives a full-support selfadjoint control.
+The exact rational row rank is 2326.
+All 192 appearing-variable square targets complete: 150 members, 42 exact nonmembers and no unfinished targets.
+Every membership is reconstructed from original rows and every nonmembership has an annihilating functional checked against all original rows.
+No failed square test is interpreted as a nonnormal coefficient assignment.
+
+Thirty inverse pairs have a complete square family on one side.
+Nine more are covered by combining successful variables at both outputs and checking that their union meets every quadratic monomial through its unstarred or conjugate factor.
+Under the genuine adjoint this leaves only the two output words C and c.
+The direct residual second commutator has 864 raw occurrences and 442 nonzero rows on 156 columns, agrees with its recursive construction, and is checked after substitution against the original two retained rows.
+Six actual output words each have exactly one raw contributor; their coefficients force the six positive coefficients to vanish if the C coefficient were nonzero, contradicting its original polynomial.
+The exact six rows and contributor lists remain in `residual_second_commutator`.
+This supports the candidate mixed-face theorem, whose use of genuine-adjoint conjugacy does not establish an independent-second-vector theorem.
+
+The optional full-alphabet cross-control uses the frozen `generator_alphabet_probe.json`, produced by running `generator_alphabet_probe.py` first, or an explicit `--full-control-output` file.
+It compares every integer coefficient after restricting both vectors to the twelve stated labels.
+That control was available and passed in the retained run.
+If the required output is absent, the program records `not_available`; the independent direct and recursive constructions still run and no unavailable cross-control is claimed.
+The previous complete-alphabet section gives the prerequisite command, and the mixed program does not silently rerun it.
+
+The first certificate phase is capped at 120 seconds and 500000 accounted stored nonzero entries, including certificate combinations and residual evidence.
+The retained run completed in about 8.18 seconds for that phase, with high water 127460 and no stop condition reached.
+The residual calculation is a fixed extraction from this same input, without an enlarged support, nonlinear solver or Groebner search.
+Resource stops remain unfinished results.
+Native reconstruction and development readback are distinct from independent review of the complete fixed proof.

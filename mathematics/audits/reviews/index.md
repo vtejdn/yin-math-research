@@ -268,6 +268,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0278](Yin_R_A0278_v1.md#direct-construction-and-exact-constructed-rank-bounds) | Independent review of the original kernel-projection witness, exact opposite-corner ranks and their conditional lower bounds | [v1](Yin_R_A0278_v1.md) |
 | [Yin_R_A0279](Yin_R_A0279_v1.md#whole-finding) | Independent complete review of positive and negative generator normality, exact inverse-pair certificates and the fourteen-label coefficient consequence | [v1](Yin_R_A0279_v1.md) |
 | [Yin_R_A0281](Yin_R_A0281_v1.md#full-finite-rank-intersection-in-the-actual-free-calibration) | Independent review of the unrestricted free-group finite-rank intersection, actual localization chain, source applicability and full Hilbert reflection | [v1](Yin_R_A0281_v1.md) |
+| [Yin_R_A0282](Yin_R_A0282_v1.md#whole-finding) | Independent complete review of the mixed twelve-label proof and full generator-span normality, every certificate and the exact residual contradiction | [v1](Yin_R_A0282_v1.md) |
+| [Yin_R_A0283](Yin_R_A0283_v1.md#common-kernels-and-isolated-characters) | Independent review of simultaneous common kernels, ordered fractional transforms, exact index-two stacks and infinite-character recovery | [v1](Yin_R_A0283_v1.md) |
+| [Yin_R_A0284](Yin_R_A0284_v1.md#whole-argument-and-native-certificate) | Independent review of the actual three-translation Schur rank theorem, exact tracked endpoint certificate and uniform nonzero-coefficient extension | [v1](Yin_R_A0284_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
