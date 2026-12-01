@@ -38,7 +38,7 @@ Each Task entrance includes only that route's explicit Task associations.
 
 | Route | Title | Author | Disposition | Priority | Exact Task contract | Association scope | Organization |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Yin_S_A0013](Yin_S_A0013.md) | Kernel projections and the unrestricted finite-rank equation | Yin | active | Focused A0003 investigation: test successive legal changes only in the uncovered conjugation-field cases, retaining the full nonmembership constraints. | [Yin_T_A0003_v3: Simplifying the finite-rank rationality criterion for torsion-free groups](../tasks/Yin_T_A0003_v3.md#contract) | Decide how far the local commutation condition can be removed for finitely generated torsion-free groups. | Root |
+| [Yin_S_A0013](Yin_S_A0013.md) | Kernel projections and the unrestricted finite-rank equation | Yin | active | Focused A0003 investigation: remove the local scalar hypothesis on explicit two-cyclic residuals while retaining the actual character and original witness constraints. | [Yin_T_A0003_v3: Simplifying the finite-rank rationality criterion for torsion-free groups](../tasks/Yin_T_A0003_v3.md#contract) | Decide how far the local commutation condition can be removed for finitely generated torsion-free groups. | Root |
 
 <a id="task-yin_t_f0001"></a>
 ## Yin_T_F0001
