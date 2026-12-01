@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Primary A0002 investigation: test whether the degree-one centralizer relation forces dual compatibility for actual words, then address the remaining chains of degree two or three. |
+| priority | Primary A0002 investigation: use actual-word localization on the degree-one ratio family, preserving the common-character restriction and the higher-chain gap. |
 
 ## Current allocation
 
@@ -35,11 +35,17 @@ Degree one is exactly a dependence among the three trace-zero centralizer planes
 This reduces the possible chain lengths without bounding the group-word lengths or proving nonsingularity.
 The proof is self-contained; the uninspected For75 original remains a source-comparison follow-up rather than an adopted theorem.
 
-One researcher now tests whether that degree-one relation under the original cubic and actual-word constraints forces the coupled scalar condition.
-Retain the same words, localized coefficient ring and reduced coefficient ratio; check ambient countermodels before treating an algebraic identity as an actual-image theorem.
-If the degree-one case is resolved, proceed to the length-two recurrence and then the remaining length-three case.
-A useful return is a genuine exclusion, an additional actual-word restriction, or a realized limitation of that proposed implication.
-An endpoint vector is not itself an actual group image merely because it centralizes an actual word, and no constant-field centralizer exclusion applies without its full hypotheses.
+The [actual and ambient degree-one models](../claims/Yin_C_A0110_v6.md#statement), independently checked in [R_A0260](../audits/reviews/Yin_R_A0260_v1.md#whole-finding), separate two proposed shortcuts.
+An actual type-kernel pair has a shortest degree-one chain and zero coupled scalar, but its seven-character values are distinct and C109 already excludes its support.
+A noncommuting rational principal-unit pair has a shortest degree-one chain, no common kernel and constant evaluation one, yet its coupled scalar is nonzero.
+Its reduced trace has an extra prime pole, so it violates the known actual-word localization.
+Thus neither blanket exclusion of all type-kernel degree-one chains nor a proof of compatibility from the weaker division-algebra conditions is available.
+
+One researcher now tests the entire displayed ratio family against the one-prime localization, first deriving the permitted coefficient field and norm-one units from its actual splitting entries.
+Then determine whether the common seven-character condition excludes the nontrivial members of that family.
+Any extension to all shortest chains requires a proved normalization preserving the original localized word constraints; an arbitrary conjugation or an endpoint treated as a group image does not supply it.
+Return the family exclusion or its precise failure, and the first missing step in that normalization, before investing in a general argument.
+The actual common-character-kernel degree-one implication and the chains of degrees two and three remain separate open questions.
 
 The modular-lifting direction resumes only with collected factors, their actual product table and the residual element of one fixed integral lift.
 Apply the [sofic residual and amenable-coset criteria](../claims/Yin_C_A0039_v3.md#statement) to that input first.

@@ -14,24 +14,32 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Primary A0001 investigation: determine the expected graph support for the retained noncentral cyclic-edge input and identify an actual Hardy-defect or edge-relation certificate. |
+| priority | Primary A0001 investigation: assess the full-support certificate on original unresolved inputs, retaining deficient support and the complete matrix-rank gap. |
 
 ## Current allocation
 
-One researcher retains the complete original kernel graph and its edge restriction throughout this investigation.
-This is the active A0001 allocation after the [finite row-elimination test](../ledger/Yin_L_A0081_v2.md#scope-and-conclusion) ruled out the selected clearing step in S_A0004.
-Choose the two finite generating sums explicitly, test degenerate support relations first, and determine the edge orthogonal complement from the original graph and the actual amalgam normal form.
-An abstract positive projection or a new proof of the already known row rank supplies no expected-support certificate.
-Use the [retained property-(T) vertex input](#cyclic-edge-support-through-a-regular-group-action), whose positive nullity prevents an empty-kernel calibration, to distinguish full expected support, support fixed by edge Laurent relations, and the genuinely unresolved case.
-In the last case the [Hardy criterion](../claims/Yin_C_A0120_v1.md#statement) asks for finite ordinary dimension of the actual off-support image, not decay of the expected projection's entries.
-The first unsupported step is a certificate for that dimension or the support on this actual input.
-A return must identify the support, prove a usable defect bound, or identify why the proposed certificate fails.
-A failure of this sufficient construction does not refute Atiyah integrality.
+The [marked-input theorem](../claims/Yin_C_A0121_v2.md#statement), independently checked in [R_A0259](../audits/reviews/Yin_R_A0259_v1.md#full-support-for-the-specified-marked-input), completes the selected noncentral property-(T) calibration.
+For a specified finite generating sum with an isolated power added to the second vertex, its complete graph has expected support \(I_3\) and Hardy defect zero.
+The proof treats every bounded measurable edge relation through the full specialized block and two isolated cosets.
+Both vertex graph rows have rank one through their constant last coordinates, so the graph formula needs no unknown vertex integrality premise on this input.
+Its row rank was already known; the new result is the actual expected-support certificate.
 
-Rational graph support feeds the [two-vertex rank formula](../claims/Yin_C_A0007_v13.md#statement), but independent vertex rank information is still required before concluding integrality.
-Check that downstream premise before extending a successful calculation to a group class.
-Request the [three-translation corner test](Yin_S_A0012.md#current-allocation) only when it supplies a specific missing vertex-rank input.
-The [A0003 route](Yin_S_A0013.md#current-allocation) pursues a different finite-rank recovery question and does not duplicate this Hardy-defect investigation.
+The [marker-degeneration family](../claims/Yin_C_A0121_v3.md#statement), independently checked in [R_A0261](../audits/reviews/Yin_R_A0261_v1.md#constant-nullity-and-a-drop-in-expected-graph-support), prevents extending full support by simply deleting the added term.
+Its input converges in norm and its row nullity stays one, but the expected graph support has trace three at every nonzero parameter and trace one at zero.
+The limiting support remains rational, so this is not a rationality counterexample or a failure of every graph transport.
+
+The bounded strategy comparison now asks whether the new edge-relation method can control rational deficient support or unknown rank on a specified original finite input.
+Retain the complete original graph; adding an isolated power without an exact transport changes the object.
+One possible test derives finite coset equations for its bounded edge annihilator from the full deformation, but those equations must be sufficient for the actual annihilator before their rational solution space can identify the support.
+A necessary finite system alone does not close that gap.
+Choose an actual unresolved input and a discriminating first test, or defer this extension if both outcomes merely return to the existing unknown rank.
+Do not allocate another known-full-rank marked family as new matrix coverage.
+
+Rational graph support feeds the [two-vertex rank formula](../claims/Yin_C_A0007_v13.md#statement); the two indicated vertex ranks must still be checked for each new input.
+The [Hardy criterion](../claims/Yin_C_A0120_v1.md#statement) concerns the ordinary dimension of the actual off-support image, not decay of expected-projection entries.
+The [A0003 route](Yin_S_A0013.md#current-allocation) owns a different finite-rank recovery problem.
+The [three-translation corner test](Yin_S_A0012.md#current-allocation) remains deferred until a specific missing vertex-rank premise makes it useful.
+The all-group A0001 contract remains open, including inputs outside an amalgamated decomposition.
 
 For the displayed retained rows \(Y_1=(a_1+b,U_1)\) and \(Y_2=(U_2,a_2-b)\), the original row rank is already one for every indicated pair \(U_1,U_2\).
 Indeed, in the [finite quotient representation](../claims/Yin_C_A0121_v1.md#the-finite-quotient-detecting-the-commutator), the edge element has zero off-diagonal blocks, the first block of \((Y_1)_{12}\) is \(\lambda(a_1)\otimes\pi(a)_{12}\), and the second block of \((Y_2)_{21}\) is \(\lambda(a_2)\otimes\pi(a)_{21}\).

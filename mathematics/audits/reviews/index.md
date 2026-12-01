@@ -246,6 +246,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0256](Yin_R_A0256_v1.md#whole-finding) | Independent review of shortest polynomial kernel chains, three centralizer planes and exact finite systems for the actual Gardam pencil | [v1](Yin_R_A0256_v1.md) |
 | [Yin_R_A0257](Yin_R_A0257_v1.md#legal-change-conditional-elimination-and-exact-model) | Independent review of legal repeated-label changes, the sufficient root condition and exact finite-window model limits | [v1](Yin_R_A0257_v1.md) |
 | [Yin_R_A0258](Yin_R_A0258_v1.md#no-finite-scalar-row-elimination-at-the-surviving-core) | Independent review of the finite row-elimination obstruction at the surviving four-cycle core | [v1](Yin_R_A0258_v1.md) |
+| [Yin_R_A0259](Yin_R_A0259_v1.md#full-support-for-the-specified-marked-input) | Independent review of full expected graph support for the specified marked congruence-double input | [v1](Yin_R_A0259_v1.md) |
+| [Yin_R_A0260](Yin_R_A0260_v1.md#whole-finding) | Independent review of actual and ambient degree-one adjoint chains and the localization boundary | [v1](Yin_R_A0260_v1.md) |
+| [Yin_R_A0261](Yin_R_A0261_v1.md#constant-nullity-and-a-drop-in-expected-graph-support) | Independent review of constant nullity and the loss of full expected graph support when a marker vanishes | [v1](Yin_R_A0261_v1.md) |
+| [Yin_R_A0262](Yin_R_A0262_v1.md#actual-coefficients-and-the-canonical-one-step-obstruction) | Independent review of actual conjugation fields, the canonical single-shear obstruction and two-step recovery | [v1](Yin_R_A0262_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Focused A0003 investigation: determine the actual conjugation field and test root solvability for legal repeated-label changes on original three-term witnesses. |
+| priority | Focused A0003 investigation: test successive legal changes only in the uncovered conjugation-field cases, retaining the full nonmembership constraints. |
 
 ## Current allocation
 
@@ -42,12 +42,20 @@ Its coefficient lies in \(C_g=B\cap gBg^{-1}\), with the second coefficient tran
 The constrained graph-matrix determinant gives a sufficient elimination criterion, but no root is known for every admissible witness.
 The accompanying model excludes a uniform fixed finite moment window only; it is noncanonical, its expression depends on the window, and its short difference is zero or an affiliated unit in every actual torsion-free regular representation.
 
-One researcher now determines the true conjugation field from cyclic subgroup intersections and commensuration, and tests the determinant equation on original repeated-label witnesses.
-Extract the compatibility conditions imposed on their graph matrix before using a rootless abstract matrix as an obstruction.
-The [earlier arbitrary-coefficient failure](../claims/Yin_C_A0193_v2.md#repeated-labels-and-a-failed-change-of-coefficients) continues to exclude unrestricted balanced recombination.
-A useful return must extend an actual original-group case, identify a new witness restriction, or refute a proposed mechanism at a demonstrated attainable scope.
-Do not replace root solvability by division of the enlarged subgroup or by a root in an unrelated algebraic extension.
-A positive result at this scope would extend the covered witness class, not settle arbitrary witness rank or general division-closure descent.
+The [actual-field and one-step obstruction](../claims/Yin_C_A0193_v5.md#statement), independently checked in [R_A0262](../audits/reviews/Yin_R_A0262_v1.md#actual-coefficients-and-the-canonical-one-step-obstruction), identifies \(C_g\) as \(\mathbb C\) or \(\mathbb C(h^m)\) with the actual exponent substitution.
+It also supplies a bounded canonical \(\mathbb Z^2\) witness of external rank exactly three for which every single original-pair shear fails on both sides.
+Two successive constant shears succeed on that same witness.
+Thus an immediately successful shear is not forced by the binomial assumptions and complementary planes, while eventual success remains possible.
+The displayed element is rational and supplies no failure under the additional assumption \(u\notin D_G\).
+
+One researcher now removes conjugation-field cases already covered by the pair-subgroup division criterion before investing in a sequence theorem.
+In particular, test the full-field case through its actual ascending conjugation relation and the retained results for the generated subgroup; do not infer local indicability from an arbitrary quotient.
+For any remaining field, retain the two simultaneous fraction systems and their pairwise nonunit differences forced by hypothetical nonmembership.
+Test the orbits of successive legal coefficient changes, including the conjugated action on the opposite factors, against those full constraints.
+A new rational example satisfying only the plane configuration does not settle that question.
+Return a new original-group case, an actual orbit restriction, or a decisive reason to stop the selected mechanism.
+Do not replace eventual success by division of the enlarged subgroup or a root in an unrelated algebraic extension.
+The unrestricted witness-rank problem and complete removal of the local condition remain open.
 
 The [cyclic-edge route](Yin_S_A0005.md#current-allocation) owns the separate expected-support and Hardy-defect investigation.
 The [retained Atiyah pencil route](Yin_S_A0004.md#current-allocation) seeks to exclude a complete traceless system; an exclusion for one of its outputs is not a rational recovery theorem here.
