@@ -15,8 +15,20 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Carry the finite-matrix residue detector through the actual cross-color Schur observation, and test its extension beyond commuting polynomial specializations. |
+| priority | Test the joint covariance of the actual incoming and outgoing sign columns for the commutator cubic before selecting independent panels. |
 | parent | [Ordinary cyclic shifts](Yin_S_F0035.md#route) |
+
+<a id="projected-sign-columns"></a>
+## Projected sign columns for the commutator cubic
+
+For \([x,y]x\), condition on both old principal blocks and use their near-kernel frames \(U,V\).
+The [explicit incoming and outgoing observations](../drafts/Yin_D_F0045.md#cubic-physical-columns) depend on the same pair of fresh sign columns.
+For a proposed selection, form the real coefficient matrix \(J(U,V)\) of the stacked observations and remove exact linear dependencies before estimating the nonzero spectrum of \(N^{-1}JJ^{\mathsf T}\).
+Test a quantitative lower bound for the surviving directions on the original law, keeping track of the left and right volumes required by the [parent route](Yin_S_F0035.md#discrete-continuation-through-matrix-evaluations).
+If the bound survives, identify independent panels whose signs are still fresh after conditioning and check the [oversampled subspace estimate](../claims/Yin_C_F0196_v5.md#restricted-small-ball) for the corresponding old-measurable spaces.
+Subsequent compressions require a fresh measurability check.
+If the panel estimate does not apply, the [arithmetic alternative](../drafts/Yin_D_F0045.md#a-conditional-multi-panel-estimate) requires a Gram bound and a least common denominator bound for the actual differenced coefficients, with enough probability decay after differencing.
+Resume the correlated-product disk test when there is a lower bound for the original near-kernel overlap with \(3A+B\) that controls the determinant somewhere in the disk.
 
 ## Determinant growth in a fixed disk
 

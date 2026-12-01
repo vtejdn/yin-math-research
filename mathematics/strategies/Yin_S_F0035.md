@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test finite matrix residue detectors and the actual discrete Schur border on Rademacher inputs, retaining the full finite-variance contract. |
+| priority | Test initial principal trims and the projected sign columns for the four-channel commutator cubic, with the two-repeated-color quartic as the next comparison. |
 
 ## The full polynomial as one spectral problem
 
@@ -92,9 +92,13 @@ The 19 November 2026 [matrix-evaluation test](../ledger/Yin_L_F0070_v3.md#matrix
 Its [cross-color physical observation](../ledger/Yin_L_F0070_v3.md#physical-detector) survives the transpose symmetry of the actual Schur quadratic form.
 The [four-channel extension](../ledger/Yin_L_F0070_v4.md#schur) now supplies an invertible physical detector for \([x,y]x\), with determinant \(1/81\), even though its commuting specialization vanishes identically.
 The [independent bounded review](../audits/reviews/Yin_R_F0377_v2.md#commutator-cubic-detector) verifies this algebraic statement and its exact limitations; the [prototype and covariance review](../audits/reviews/Yin_R_F0377_v1.md) covers the earlier tests separately.
-The next test is to carry this actual two-color observation through independent-panel polarization and selected-volume restoration.
-The [explicit projected incoming and outgoing columns](../drafts/Yin_D_F0045.md#cubic-physical-columns) fix the next covariance test on the original signs, including their shared occurrences on the two sides.
-This algebraic result supplies neither the initial trims nor the projected spread required by the restoration theorem.
+For this cubic, fix a candidate initial principal minor and its exterior before exposing the new signs.
+Test whether that same choice gives both required trimmed singular-value products and the physical left and right directions in the [projected-column test](Yin_S_F0036.md#projected-sign-columns).
+For an addition of four channels, the [unequal-volume bound](../claims/Yin_C_F0366_v1.md#statement) reduces the deficit when the selected left and right volumes have sizes \(a,b\) with \(a+b>4\).
+Start with all four channels on both sides.
+If a direction vanishes, test smaller selections compatible with the same minor and with strictly positive gain.
+Continue to Schur restoration only when the initial trims, projected volumes and exposure of fresh signs hold for compatible choices and with errors sufficient for the [planar deviation series](../claims/Yin_C_F0359_v2.md#equivalence).
+If an exact dependence exhausts the gain for the tested choices, record the lost directions and move the next comparison to \(1+x^2y^2+yx\).
 For the two-repeated-color quartic, first test the [transverse covariance](../ledger/Yin_L_F0070_v3.md#joint-covariance) of the old near-kernels under \(Y_0\) and \(X_0^2\), using the existing oversampled independent-column estimate only before those columns have entered the tested subspaces.
 The [fresh-border degree bound](../ledger/Yin_L_F0070_v3.md#fresh-border) gives a size-independent success probability once a quantitative conditional sign completion is available; such a completion and an amplification argument remain open.
 The separate [joint arithmetic calculation](../drafts/Yin_D_F0045.md) records a sufficient LCD condition after actual independent-panel differences, with its decoupling exponent and summability threshold.

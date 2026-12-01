@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | At a prescribed nonreal shift, test the compression to the negative subspace of a finite factor whose positive free limit has spectrum reaching zero. |
+| priority | At \(i\), test the microscopic root loss for a heavy-tailed atomic first color and a sign middle color on favorable dyadic dimensions. |
 
 ## Real roots of an indefinite finite model
 
@@ -63,3 +63,26 @@ Thus a sufficient next estimate is a vanishing probability of any root in one su
 With the test point kept at \(i\) and the first factor changed to \(c+X\), the [coefficient half-plane argument](../claims/Yin_C_F0358_v5.md#statement) gives summable deviations on all dyadic sizes for every real \(c>2\) outside a deterministic polar set, for every fixed selfadjoint second polynomial and arbitrary two-moment input laws.
 Its clipped reference has a strictly positive first factor, and its estimates on compact subsets of the coefficient half-plane do not reach the endpoint \(c=2\).
 This route requires a positive free symmetrizer or factor, while the [ordinary row-restoration route](Yin_S_F0032.md#current-allocation-and-discriminating-tests) also covers free limits with two-dimensional Brown support.
+
+## Atomic input at the positivity threshold
+
+Keep \(P=(2+X)(XY+YX+ZYZ)\) and the prescribed point \(i\).
+The [bounded-first-color theorem](../claims/Yin_C_F0361_v1.md#statement) already covers a real sign \(X\) even if both other colors are atomic.
+Use zero diagonal for \(X\) and a symmetric atomic upper law with masses proportional to \(k^{-4}\) at \(\pm k\), \(k\ge1\), rescaled to variance one.
+Its tail satisfies \(\Pr(|\xi|>t)\asymp t^{-3}\).
+Use independent real symmetric sign matrices for \(Y,Z\), including independent diagonal signs, with the usual \(N^{-1/2}\) normalization for all three colors.
+For each fixed \(K>2\), the expected number of strict upper entries with \(|X_{ij}|>K\) is of order \(\sqrt N\), and independence gives such a pair with probability tending to one.
+Its zero-diagonal two-site compression has eigenvalues \(\pm |X_{ij}|\), so both \(\|X\|\) and \(\operatorname{Tr}(2I+X)_-\) escape every fixed bound in probability.
+This tests the part left open by the [negative-trace criterion](../claims/Yin_C_F0360_v1.md#statement).
+The [middle-color dilation estimate](../claims/Yin_C_F0365_v1.md#dilation) also requires regularity absent for signs.
+
+Use the deterministic dyadic subsequence \(N_\ell\) in the [fixed-point formula](../claims/Yin_C_F0365_v2.md#fixed).
+For a fixed \(b>0\), let \(D_N(b)=N^{-1}\sum_\lambda\log^+(N^{-b}/|\lambda-i|)\), counting multiplicity and giving an exact root infinite loss.
+First condition on \(X,Z\) and vary one strict upper sign of \(Y\) together with its reflected entry.
+The change \(\delta Y\) changes the second factor by \(X\delta Y+\delta Y X+Z\delta Y Z\).
+Test whether such changes act nontrivially on the [negative-subspace compression](../claims/Yin_C_F0358_v3.md#argument) near a small determinant, keeping all three occurrences of the sign together.
+One sufficient outcome is a bound tending to zero for the probability of any root in \(B(i,N_\ell^{-b})\) along a further deterministic subsequence.
+If disk occupancy persists, estimate the sum itself.
+By deterministic extraction and the [coupling criterion](../claims/Yin_C_F0190_v1.md#coupling-criterion), \(\liminf_\ell\Pr\{D_{N_\ell}(b)>\varepsilon\}=0\) for each \(\varepsilon>0\) suffices.
+A failure on selected dyadic sizes can redirect this approach.
+A counterexample to the full limsup would require a fixed deficit in the ordinary logarithm with a uniform positive probability through all sufficiently large sizes.
