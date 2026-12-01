@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Extend the ordered polynomial classes, identify terminal tests for affine pencils at free spectral points, and control growing or weakly responding low singular spaces at the imaginary unit. |
+| priority | Resolve the quadratic and multiword cases beyond the ordered Brown theorem, test pencils whose coefficient frame is degenerate, and obtain ordinary real-axis determinants for the critical integer model. |
 
 ## Current allocation and discriminating tests
 
@@ -34,16 +34,18 @@ The [triangular block comparison](../claims/Yin_C_F0362_v15.md#decision-one-obli
 For the remaining ordered families test opposite residues at actual finite matrix substitutions when the ordinary scalar substitutions share their poles.
 The [three-dimensional substitution](../claims/Yin_C_F0362_v17.md#decision-three-dimensional-poles-reviewed) now separates these poles for all the stated factor pairs on two imaginary axes with zero diagonals.
 The [full-input radial comparison](../claims/Yin_C_F0362_v18.md#decision-radial-original-reviewed) restores arbitrary original diagonals for the two-factor family and a nonempty open ordered family.
-The remaining coefficient problem is to construct the required terminal observations beyond this open set.
-For F0014, pursue the [fixed-\(i\) heavy-tailed product](Yin_S_F0034.md#atomic-input-at-the-positivity-threshold) at the pure \(k^{-4}\) masses, where the [integer-tail proof](../claims/Yin_C_F0373_v5.md#decision-thinner-power-tail-reviewed) loses the logarithmic gain that makes the total restoration error tend to zero.
+The [complex ordered comparison](../claims/Yin_C_F0362_v20.md#decision-complex-rectangle-reviewed) covers the entire top-corner-nonzero class in total degree at least three. Investigate the quadratic boundary and more general word orderings.
+For F0014 the [uncapped integer product](../claims/Yin_C_F0373_v22.md#decision-all-heights-reviewed) now has its ordinary determinant comparison at every prescribed nonreal point.
+Move the critical-product investigation to zero and the remaining real points, where the free polynomial can have spectrum.
 The [critical product off both axes](../claims/Yin_C_F0380_v2.md#decision-off-axis-reviewed) now has its full ordinary lower comparison under the original laws.
 At the imaginary unit the [certified pulse](../claims/Yin_C_F0380_v1.md#decision-pulse-certificate-reviewed) has exactly two simple real resonances.
 For F0013, the [two-plane commutator comparison](../claims/Yin_C_F0376_v14.md#decision-two-complex-planes-reviewed) uses a particular finite pivot at zero.
 Its [two-line extension](../claims/Yin_C_F0376_v16.md#decision-ordered-lines-reviewed) treats oblique phases and arbitrary admissible diagonals.
 The [complete two-color commutator comparison](../claims/Yin_C_F0376_v18.md#decision-all-central-supports-reviewed) now covers every upper law and both original diagonals.
-Seek an explicit condition on a higher-dimensional Hermitian coefficient space that supplies all the needed terminal observations at a point in the free spectrum.
+The [nonselfadjoint coefficient frame comparison](../claims/Yin_C_F0385_v2.md#decision-nonselfadjoint-frame-reviewed) gives a sufficient criterion in any fixed dimension, including points of the free spectrum.
+Seek terminal observations on the actual small singular spaces when some pair of auxiliary directions is invisible to every coefficient.
 For either determinant task, first test the [free spectral gap and finite-rank pulses](../claims/Yin_C_F0380_v8.md#decision-free-resolvent-reviewed) when the upper laws meet the critical-tail assumptions.
-At free spectral points or genuine pulse resonances, the ordinary lower bound must come from the corresponding original small singular spaces.
+At a free resolvent point one may also test the [tail logarithm and local mass criteria](../claims/Yin_C_F0380_v10.md#decision-all-pulses-tail-reviewed), which allow pulse resonances.
 Test whether other Hermitian coefficient spaces without a positive diagonal support difference admit a terminal comparison on their actual small singular spaces.
 
 For any real quadratic in independent real finite-variance Wigner inputs, the [general quadratic theorem](../claims/Yin_C_F0186_v42.md#statement) gives the two initial trims and summable deviations of the area where the first left or right overlap is inadequate.

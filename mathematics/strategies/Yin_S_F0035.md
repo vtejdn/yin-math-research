@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Extend the full-input Brown theorem beyond the two-factor family by testing which ordered coefficient arrays yield both physical terminal comparisons. |
+| priority | Resolve the quadratic boundary and test additional word orders beyond the full-input complex ordered theorem. |
 
 ## The full polynomial as one spectral problem
 
@@ -111,6 +111,7 @@ The [generic ordered-array theorem](../claims/Yin_C_F0362_v11.md#decision-generi
 The [two-dimensional terminal proof](../claims/Yin_C_F0362_v12.md#decision-two-dimensional-ordered-reviewed) covers both families when each complex upper law has positive definite real covariance, with no density or component independence assumption.
 The [mixed-axis theorem](../claims/Yin_C_F0362_v14.md#decision-anisotropic-mixed-reviewed) covers any planar covariance beside an actual real or zero-diagonal imaginary color.
 The [radial separation proof](../claims/Yin_C_F0362_v18.md#decision-radial-original-reviewed) now covers the two-factor family for the complete original input model, and gives a coefficient-open ordered family uniform over the laws.
-Test whether additional coefficient arrays admit the same terminal observations and whether the signed denominator separation holds on their actual matrix substitutions.
+The [full complex ordered theorem](../claims/Yin_C_F0362_v20.md#decision-complex-rectangle-reviewed) covers every nonzero highest corner and reversed-word coefficient in total degree at least three.
+At total degree two analyze the signed denominator coincidences and the exact effect of genuine diagonals.
 The separate [joint arithmetic calculation](../drafts/Yin_D_F0045.md) records a sufficient LCD condition after actual independent-panel differences, with its decoupling exponent and summability threshold.
 Its joint Gram and arithmetic hypotheses have not been proved for the Schur coefficients, so it remains a conditional alternative when the existing oversampled subspace argument does not apply.

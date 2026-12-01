@@ -1234,6 +1234,209 @@ The outer \(Y\) column at the last relevant power may be only bounded, which suf
 This gives exact finite descent of each signed-limit relation separately on the original raw arrays.
 The resulting statement covers the arbitrary two-moment inputs for all factorized \(1+F(x)G(y)+yx\), and a uniform nonempty coefficient-open ordered family with the more inclusive model-specific resultant condition of [the fixed claim](../claims/Yin_C_F0362_v18.md#statement).
 
+<a id="ordered-without-extra-tests"></a>
+## Removing the sufficient coefficient conditions on the rectangle
+
+The [fixed all-array candidate](../claims/Yin_C_F0362_v19.md#statement) resolves the remaining coefficient checks of that comparison for \(c_{pq}\ne0\).
+At a generic fixed real \(x_*\), the \(q\) Lagrange weights on the \(y\)-roots give precisely \(\delta_{\ell j}\) on \(y^\ell T_j\).
+They give a complementary identity for the active row \(1\) and pure column \(1-B_q(X)/B_q(x_*)\), and one genuine site per small old dimension then suffices.
+The outer evaluations span simultaneously because their rows span on the union of the level components, while their columns span on each component separately.
+For invariant signs, a common monic divisor of the two three-dimensional characteristic polynomials would select a permutation-invariant subset of three distinct generic commuting diagonal values, forcing the entire polynomial.
+The explicit second- or third-trace difference in every coefficient rank excludes that possibility.
+The fixed proof includes the changed group size and the transfer back to the original real or complex entries.
+
+<a id="ordered-complex-coefficients"></a>
+## Complex ordered coefficients and a nonzero reversed coefficient
+
+For complex \(c_{ab}\) with \(c_{pq}\ne0\) the actual graph on the adjoint side of the [principal trim](../claims/Yin_C_F0367_v7.md#rectangle) replaces \(B_b(X)\) by \(\bar B_b(X)=\sum_a\bar c_{ab}X^a\).
+In particular the adjoint scalar map, after freezing \(X\), has action \(f+\sum_b Y^b\bar B_b(X)f+XYf\).
+The right map retains \(G_a(Y)\) before the \(X^a\)'s.
+The true consecutive-rectangle proof uses the entire complex vector \(\bar B_b(X)f\) or \(G_a(Y)f\), and its affine branch uses all complex \(\lambda\) in the two-interval floor for the frozen Hermitian input plus \(\lambda I\).
+The normalized coefficient mesh and punctured estimates there already include complex polynomials.
+The triangular principal pivot uses the actual \(c_{ab}\) in its row equations.
+Adjoint back substitution gives \(X^j g\) in the \(u_j\) locations and \(\bar B_q(X)g\) in \(v_q\).
+In the forward auxiliary-column combination \(v_{q-1}-(c_{p,q-1}/c_{pq})v_q\) the unwanted \(X\)-entry cancels before testing the old left frame.
+Writing left tests as conjugate coefficient vectors turns this ratio and \(c_{pq}\) into their complex conjugates in the adjoint map, without changing their singular floors.
+The incoming two \(Y\) tests give \(g,\bar B_q(X)g\) and the outgoing two \(X\) tests give \(f,G_p(Y)f\).
+All graph residuals and the gains in the two initial trimmed products use norms and absolute values, with both constant change of basis and inverse bounded for fixed \(c\).
+
+In the actual terminal outer pencil take the additional right normal vector on an input \(b\) to be \(e_0\otimes G_p(Y)^*b\).
+Its adjoint row is then \(b^*G_p(Y)\), exactly the row entering \((\Delta X)G_p(Y)\).
+With \(V=Y_{JI}\) put \(W=(G_p(Y)^*)_{JI}\).
+The principal terms \(VU^*,UW^*\) are killed on the expected left and right, and the final augmentation row is \(-W^*f=-(G_p(Y))_{IJ}f\).
+The old Krylov lower bound uses the degree-\(q\) coefficient \(\bar c_{pq}\ne0\) in \(G_p(Y)^*\).
+The algebraic inner final-row division and all actual rational kernels therefore still use the original \(c_{ab}\), including the triangular inverse corrections in the radial proof.
+The fixed column change producing the active \(I-B_q(X)/B_q(x_*)\) can be complex.
+It is a constant change of the complete outgoing column basis and becomes a real invertible linear change upon recording real and imaginary parts; its left pure test is the adjoint polynomial when expressed on a left frame.
+On real inputs the physical quadratic is complex-bilinear after polarization of the original real coordinates, so the two real coefficient lists transform by that same realification.
+For raw complex planes use the Hermitian parts of the transformed *actual* complex entry.
+
+The four denominator groups of the Schur comparison are now \(P_c-w\) (original), \(P_c^{\rm rev}(\widetilde x,\widetilde y)-w\) (ordinary transpose), \(P_{\bar c}(\widetilde x,\widetilde y)-\bar w\) (entrywise conjugate), and \(P_{\bar c}^{\rm rev}(x,y)-\bar w\) (adjoint).
+The last pair carries the conjugate coefficients as well as the conjugate level.
+On commuting scalar specializations \(\Phi_w^c=P_c^{\rm com}-w\) and \(\Phi_v^{\bar c}=P_{\bar c}^{\rm com}-v\) can be made generically disjoint in curve components for *independent* \(w,v\).
+Indeed fixing a generic \(w\) gives finitely many components, each appearing in at most one level \(v\) of the other polynomial.
+Equivalently take a fixed generic real \(x_*\) with \(B_q^c(x_*),B_q^{\bar c}(x_*)\ne0\); the resultant in \(y\) of these two level polynomials at \(x_*\) is nonzero as a polynomial of independent \(w,v\), since fixing \(w\) leaves finitely many \(y\) values and corresponding \(v\)'s.
+To exclude common *arbitrary* components, also use the resultant in \(y\) before specializing \(x\): a nonvertical shared component forces it to vanish identically in \(x\), hence at the selected \(x_*\).
+Vertical components exist only at the already excluded finite levels.
+Putting \(v=\bar w\), or using distinct separated nodes and conjugates, therefore excludes only a proper real null locus.
+At the fixed \(x_*\) this same resultant ensures that **all** the \(q\) roots used in the inner interpolation avoid the unwanted conjugate level.
+The regular inner and outer targets use generic simple points outside the remaining finite intersections.
+The root in \(t\) for the radial descent has identical same-level ordinary transpose coefficients \(c\) in the nonconjugate pair and \(\bar c\) in the conjugate pair.
+The determinant separation, signed trace-square/cubic tests and permutation-invariant divisor argument are over \(\mathbb C\); the positive projection trace in the single-flip test is multiplied by the nonzero possibly complex \(c_{pq}\).
+For different/conjugate levels the same nonzero resultant over independent spectral parameters still yields a proper real null locus.
+The fixed exceptional origin levels \(P_c(0,0)\), \(P_{\bar c}(0,0)\) are removed when they arise.
+No reflection of the old probability law is used to transfer the proof between the two half-planes.
+For exchanging the bidegrees the exact identity \(P_{c^{\mathsf T}}(\bar Y,\bar X)^{\mathsf T}=P_c(X,Y)\) uses ordinary transpose, so no coefficients are conjugated in this argument swap.
+Finally a nonzero complex coefficient \(d\) at \(YX\) reduces to coefficient one by dividing the full scalar polynomial and spectral variable by \(d\).
+The normalized log shifts by \(\log|d|\), Brown measure pushes forward by multiplication by \(d\), and the disk-integrated bottom series gains only \(O_{d,R}(h_N/N)\) plus its fixed planar area rescaling.
+
+<a id="ordered-one-power"></a>
+## The ordered family linear in one color
+
+Take \(p\ge2,\ q=1\) with \(c_{p1}\ne0\) and normalized \(YX\) coefficient one.
+The case \(p=1,\ q\ge2\) follows by ordinary transpose and interchange of the two colors.
+Write \(P=1+B_0(X)+B_1(X)Y+YX\), \(G_a(Y)=c_{a0}+c_{a1}Y\).
+In the left fixed-vector test, conditioning on \(X\) leaves the affine part \(Y\bar B_1(X)g+XYg\).
+The consecutive-interval real-domain restriction and projection off the reflected return in the [true complex rectangle calculation](../claims/Yin_C_F0367_v7.md#rectangle) already prove its exponential small-ball estimate without a higher-degree branch.
+On the right condition on \(Y\); the higher \(X\)-rectangles or the corresponding affine branch work unchanged.
+The resulting spectral meshes and punctured estimates allow degree \(p\) on the left and degree one on the right, with the same original conditional inputs.
+
+The principal physical pencil has variables \(f,v_1,t,u_1,\ldots,u_{p-1}\), with \(v_1=Yf,\ t=Xf\); its old scalar factor is \(P-w\).
+On the incoming side use the \(p\) pure columns \(u_1,\ldots,u_{p-1},v_1\), the additional \(t\), and the ordinary root \(f\).
+After subtracting \((c_{p0}/c_{p1})v_1\) from \(f\) the extra \(X\)-coefficient \(c_{p0}\) from \(Xg_p\) disappears, but the \(Xf\) in the \(t\)-equation still contributes \(Yg\) in the old left observation.
+Measured on the left frame, the \(Y\)-color part of the last two columns is the pair \(\bar B_1(X)g,g\) and there is no \(Y\) occurrence in the \(p\) pure columns.
+If the Euclidean norm of the last two auxiliary coefficients exceeds \(N^{-A}\), the two-moment pure polynomial floor on the left supplies a polynomial lower bound from this \(Y\) observation, since \(B_1\) has exact degree \(p\).
+Otherwise the pure \(X\) columns have coefficient norm bounded below, with powers \(1,X,\ldots,X^{p-2},\bar c_{p1}X^{p-1}\).
+The residual real-coordinate leakage \(O_P(N^{-A+2})\) from that last \(Yg\) is smaller than the pure floor on the actual \(\|Y\|\le N^2\) guard on taking \(A\) large once.
+The raw \(X\) and \(Y\) columns are independent, and one tests their supported directions by the same real singular projection mechanism.
+The outgoing three rows \(v_1,u_{p-1},t\) give the pure tests \(f,G_p(Y)f,f\), the first in the \(Y\)-color and the last two in the \(X\)-color.
+These three and the \(p+2\) incoming directions give the same three surplus directions over the physical pencil size \(p+2\), with polynomial-floor constants changed only at this fixed \(p\).
+The initial and ending principal trims therefore retain precisely the previous schedules.
+
+Here \(W=(G_p(Y)^*)_{JI}=\bar c_{p1} V\), since \(G_p(Y)=c_{p0}+c_{p1}Y\).
+The compressed left and right root spaces are both \(V^\perp\), while \((G_a(Y))_{JJ}=G_a(Y_0)\), so the genuine inner augmentation reduces after a constant last-row rescaling to
+\[
+                 Z_S=\begin{pmatrix}M&V_S\\-V_S^*&0\end{pmatrix}.
+\]
+Its determinant at the full omitted set is the scalar compressed determinant times \(\operatorname{vol}(V)^2\); the original exterior using \(W\) has only the extra fixed factor \(|c_{p1}|^{|I|}\).
+At each of the \(r\) initial sites there are two early slots and no late quadratic pairs.
+Both original active linear features are identity, so the punctured scalar frame on the common remaining sites provides the two simultaneous original polynomial-width tests.
+When the signed bottom is restored, each bottom entry again requires one early--early quadratic and the top inverse cost is covered by its adjacent gap.
+For regular inner steps the sole quadratic kernel is \(M^{-1}\); at a generic commuting level its nonzero simple pole supplies an invertible one-by-one direction supported on that node alone.
+Indeed \(B_1(x)+x\) has exact degree \(p\ge2\), so a fixed generic \(x\) leaves a nonconstant linear polynomial in \(y\).
+The supported Fourier and reverse-column selector estimates are then the existing degree-two case, including a single selector for a whole planar block.
+The rectangular floor for \(V\) and \(W=\bar c_{p1}V\) is just the original one-color rectangular input.
+
+The regular outer rows \(1,U_1,\ldots,U_p\) use the same triangular graph and the outer columns are \(y,1,x,\ldots,x^{p-1}\).
+Their [componentwise nondegeneracy](../claims/Yin_C_F0362_v19.md#outer) holds for \(q=1\) as well.
+The generic level is squarefree in \(y\), with no vertical or horizontal component except at finitely many levels.
+Positive-degree polynomial substitution \(y=A(x)\) would give the unique highest degree \(p+\deg A>1+\deg A\), and \(G_p(y)\) is a nonconstant linear polynomial.
+The unchanged two evaluation lists thus yield the full outer target.
+The actual outer \(t\)-radial inverse terms remain bounded because \(\deg D'_j\le\max(2,j)\) at \(q=1\): the \(j=1\), \(X^b\) column correction has exponent \(b-p\le-1\), and the \(Y\) column leading term is \(X^{-1}Y=O(1)\).
+All other \(j\) use the old bounds, and the inner \(M^{-1}\) decays.
+In the signed-invariant two-axis trace test the interior coefficient array has rank one, with a genuine linear \(G\).
+The determinant \(\det[1,G,yG]\) still has independent degrees \(0,1,2\), and the undesired two-\(YX\) terms have \(X\)-degree at most \(p+2<2p+1\).
+The mixed-sign projection trace remains nonzero by the same noncommuting rank-one projection test.
+Hence the original finite diagonal descent is still available.
+This argument leaves the case \(p=q=1\) for separate analysis, where the \(YX\) word has the same total degree as the top ordered word.
+
+<a id="quadratic-coalescent-diagonal"></a>
+## The first surviving true-diagonal coefficient at a coalescent quadratic
+
+The [fixed ordinary quadratic analysis](../claims/Yin_C_F0362_v21.md#statement) retains one case up to ordinary transpose and interchange.
+Take \(P=\kappa+\beta X+[Y,X]\), \(\operatorname{Re}\beta\ne0\), \(X\) real symmetric and \(Y=Y_0+\delta D\) with \(Y_0\) purely imaginary Hermitian and zero diagonal, \(\delta=N^{-1/2}\), and \(D\) the *raw* centered real diagonal of finite positive variance.
+It is independent of \(X,Y_0\).
+In this paragraph the names stand for the unperturbed old physical restrictions, at the common ambient normalization.
+Write \(M=P-w\), \(R=M^{-1}\).
+At regular nodes \(M^{\mathsf T}=M-2\delta[D,X]\), so \(R-R^{\mathsf T}=-2\delta R[D,X]R^{\mathsf T}\), and \(Y^{\mathsf T}=-Y+2\delta D\).
+The outer same-site kernels for a fresh real \(X\) column are the ordinary transpose symmetrizations \(S_{ij}\) of
+\[
+                    \binom I{\beta-Y}R(\,Y,\ I\,).
+\]
+Taking the trace-free linear combination of entries directly gives the exact additional kernel
+\[
+ H_{D,w}^{(N)}=(S_{22}-\beta S_{12}-S_{11})/\delta
+       =\{Y,R[D,X]R^{\mathsf T}\}-\{D,R^{\mathsf T}\},
+                \qquad \{a,b\}=ab+ba .
+\]
+Indeed subtracting the first two symmetrizations from the last leaves \(-(\{Y,R-R^{\mathsf T}\}+2\delta\{D,R^{\mathsf T}\})/2\) before the division.
+The rescaling does not enlarge the *rank* of any of the \(O(k)\) corrections between this unperturbed old inverse and the padded or bottom-trimmed physical kernel.
+
+The old limit has ordinary free semicircular axes \(x,y\), with the original imaginary-axis sign encoded by \(\widetilde y=-y\).
+The scaled physical diagonal tends in its own marginal to a real variable \(D\) of its given law, free from the ordinary semicircular pair, with the classical joint law of \(D\) and the fast residue-class label given by their tensor product.
+Indeed fixed bounded truncations of the raw diagonal and the strict-upper coordinates have the usual opposite-orientation doubled tree expansion; the distinct physical vertices carry independent original diagonal values and equidistributed deterministic labels.
+For unbounded \(D\) remove a fixed small fraction of its sites by a large fixed cutoff, returning the original diagonal in singular measure.
+The ordinary normalized perturbation \(\delta D\) tends to zero in normalized mean-square Hilbert--Schmidt norm even on the full array.
+The explicit formula above therefore gives the following normalized limiting list of outer old operators:
+\[
+                   R,\quad [R,y]/2,\quad
+        \beta[R,y]/2-yRy,\quad
+        K_{D,w}=\{y,R[D,x]R\}-\{D,R\},                 \tag{1}
+\]
+where \(R=(\kappa+\beta x+[y,x]-w)^{-1}\).
+The first three are the limits of \(S_{12},S_{11},S_{21}\), respectively.
+They and their adjoints are affiliated with the semicircular algebra \(A\); the last entry is linear in the centered independent diagonal \(D\).
+The true normalized list has ordinary bounded approximations after any required small fixed fractional rank loss by clipping the outside variables and regularizing the individual denominators.
+In particular one uses the displayed finite identity to approximate the fourth kernel and never divides a fixed-height approximation error by \(\delta\).
+
+Here is a test of a vanishing corner of a Hermitian real linear combination of (1) at distinct separated nodes.
+Use \(m\ge2\) equally spaced residue-class panels and put \(B=W^*(D)\).
+The old tracial comparison above is the scalar free product of \(A\) and \(B\bar\otimes\ell^\infty_m\), with the old entries belonging to \(A*B\).
+If the corner of the combination on one ordered distinct pair vanishes, symmetry of the fast labels gives all such corners zero.
+Its bounded resolvent then commutes with the fast label projections.
+Within the old algebra \(A*B\) any such bounded element lies in \(B\).
+To see this on the reduced free-product Hilbert space, an old word containing a centered \(A\)-letter lies in a subspace consisting of \(L^2(B)\) on its two ends and alternating prescribed centered internal spaces starting and ending in \(L^2(A)\ominus\mathbb C\).
+In the enlarged free product the two end spaces become \(L^2(B)\otimes L^2(\ell^\infty_m)\).
+The original word is constant in both end-label variables; multiplying by a label projection at the left or at the right multiplies precisely that end variable.
+The squared norm of the resulting commutator on the sum of all subspaces with an \(A\)-letter is \(2m^{-1}(1-m^{-1})\) times the squared norm there, even when either end factor is initially the identity.
+The remaining subspace is \(L^2(B)\), so the assertion follows by tracial projection and faithfulness.
+Consequently the full affiliated Hermitian combination belongs to \(\mathcal U(B)\).
+
+Adjoin another free copy \(A'\) of the semicircular pair, so that \(D\) is free from \(A*A'\).
+Replacing all unbarred old variables and their signed partners in the combination by their copies leaves its value unchanged because it is a function of \(D\) alone.
+Subtract these two expressions; the result is
+\[
+  F(A)-F(A')+\sum_i a_i(A)D b_i(A)-\sum_i a_i(A')D b_i(A')=0 .
+\]
+Here \(F\) contains the first three kinds of tests and their adjoints, and all coefficients of \(D\) are scalar free-field functions of the appropriate semicircular pair.
+Multiply on the left by a bounded injective \((1+\sum a_i a_i^*+\sum F F^*)^{-1/2}\) in \(A*A'\) and on the right by a bounded injective \((1+\sum b_i^*b_i)^{-1/2}\), with both copies included.
+The outside coefficients and the pure term are now bounded and each term involving \(D\) is in \(L^2\).
+Conditional expectation onto \(A*A'\) kills every such term, since \(D\) is centered and free of it.
+For bounded coefficients,
+\[
+     \left\|\sum a_i D b_i\right\|_2^2
+        =\operatorname{Var}(D)\sum_{i,j}
+               \tau(a_i^*a_j)\tau(b_j b_i^*) .
+\]
+This follows by one centered free pair contraction, and its right side is the squared coarse tensor norm times the nonzero variance.
+After undoing the injective left and right multipliers in the affiliated algebra, \(F(A)=F(A')\) and the two *algebraic* tensors of the fourth-direction coefficients agree, with independent formal variables in the two free copies.
+The bounded coefficient tensor embeds in its algebraic affiliated extension by ordinary vector-space injectivity, and the faithful free-field representation preserves finite tensor identities over \(\mathbb C\).
+
+For (1)'s last kernel evaluate its two tensor factors at independent commuting points \((x_L,y_L)\) and \((x_R,y_R)\).
+Its scalar tensor function is
+\[
+       (y_L+y_R)(x_R-x_L)r_Lr_R-r_L-r_R,\qquad
+             r_j=(\kappa+\beta x_j-w)^{-1}.
+\]
+At \(x_L=(w-\kappa)/\beta\), the numerator of its simple pole (after division by \(r_L\)) is \((y_L+y_R)/\beta-1\), generically nonzero.
+The copied tensor uses independent input variables and has no such pole; neither do the other nodes or the adjoint nodes after their proper real collision exclusions, including \((w-\kappa)/\beta=(\bar w'-\bar\kappa)/\bar\beta\).
+Thus both real and imaginary coefficients of the normalized fourth entry vanish at every selected node.
+
+The pure relation \(F(A)=F(A')\) makes that affiliated function scalar, by the intersection of two freely independent tracial algebras (or by independent substitution in the free field).
+In a commuting evaluation of the first three tests the numerators at a single original pole are \(1,0,-y^2\).
+Varying \(y\) therefore kills the first and third coefficients.
+For the remaining commutator, evaluate \(x\) on a diagonal two-by-two matrix with distinct indeterminates and \(y=sY_1\) with a nonzero \(12\)-entry.
+The first coefficient in \(s\) of \([R,y]\) there is \((r(x_1)-r(x_2))(Y_1)_{12}\).
+Its simple pole at the first chosen original node isolates its coefficient from all the other and conjugate nodes.
+This proves joint independence modulo scalars on every needed ordered physical persisting corner for the real and imaginary parts of the whole normalized list.
+Compactness, rank-bounded original upper-row concentration including the raw diagonals, and fixed-height polynomial approximation give the uniform original lower singular margins and bounded approximants.
+
+The genuine fourth unscaled matrix entry is \(S_{22}=\beta S_{12}+S_{11}+\delta H_{D,w}^{(N)}\).
+When constructing a node-supported regular detector choose zero response on the normalized fourth coordinate and set the first three \((S_{12},S_{11},S_{21})=(1,0,-1)\) at that node, zero elsewhere, with the independently available real/imaginary companions.
+This gives the exact invertible original target \(\left(\begin{smallmatrix}0&1\\-1&\beta\end{smallmatrix}\right)\), uniformly bounded in both the coefficient and detector directions at every \(N\).
+For the inner one-dimensional regular row the symmetric \(R\)-entry alone has independent original and conjugate node margins by its nonzero simple commuting residue; the initial inner direction is purely linear.
+The [unchanged physical estimates of the quadratic theorem](../claims/Yin_C_F0362_v21.md#return) now handle the genuine finite diagonal in the only remaining coalescent branch.
+
 ## A conditional multi-panel estimate
 
 First fix an old block.

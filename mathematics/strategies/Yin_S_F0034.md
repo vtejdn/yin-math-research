@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Control the residual ordinary logarithm at the critical power-law tail by restoring large entries and estimating the remaining deep singular values. |
+| priority | Determine the ordinary determinant of the critical integer product at prescribed real points, starting with the two factors at zero and a common sequence of dimensions. |
 
 ## Real roots of an indefinite finite model
 
@@ -112,4 +112,6 @@ The [exact scalar reduction](../claims/Yin_C_F0373_v16.md#decision-polylog-shell
 Use the independent original signs and true rare integers to test the lower tail of this smaller determinant, accounting for how the remaining channels interact.
 The [growing sign matching](../claims/Yin_C_F0373_v17.md#decision-matching-signs-reviewed) rules out a catastrophic step with a separated lowest singular value and a fixed transverse response throughout the indicated original restoration order.
 The [finite-dimensional cluster test](../claims/Yin_C_F0373_v18.md#decision-cluster-contour-reviewed) allows any fixed number of low directions when their compressed entry perturbation has the stated winding and boundary floor.
-Estimate the probability of more low directions than a fixed cutoff and the probability that none of the available original entries has this response on the cluster.
+The [tight count and final sign draw](../claims/Yin_C_F0373_v20.md#decision-true-imaginary-reviewed) establish the original-law ordinary comparison at the imaginary unit.
+The [exact reciprocal cubic calculation](../claims/Yin_C_F0373_v22.md#decision-all-heights-reviewed) extends it to every prescribed nonreal point.
+At zero the ordinary determinant factors exactly. Control the second factor \(XY+YX+ZYZ\) at zero on sizes where the first factor \(2+X\) already attains its free logarithm.

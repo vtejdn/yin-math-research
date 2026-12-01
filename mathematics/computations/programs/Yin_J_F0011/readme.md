@@ -35,3 +35,10 @@ Run its additional rational minor calculation from the repository root.
 ```powershell
 python -B mathematics/computations/programs/Yin_J_F0011/verify_transverse.py
 ```
+
+For the [ordinary determinant at every nonreal center](../../../claims/Yin_C_F0373_v22.md#decision-all-heights-reviewed), a separate symbolic calculation verifies the reciprocal cubic identity, the elimination resultant and the signs of eleven integer coefficients.
+It runs over the rationals using SymPy 1.14.0.
+
+```powershell
+py -3.14 -B mathematics/computations/programs/Yin_J_F0011/verify_heights.py
+```
