@@ -170,6 +170,8 @@ At \(c=2\) the [dilation argument](../claims/Yin_C_F0365_v1.md#statement) obtain
 For arbitrary middle laws the [fixed-point criterion](../claims/Yin_C_F0365_v2.md#fixed) identifies the remaining loss from eigenvalues at distances below every prescribed polynomial scale along favorable dimensions.
 For the [specified heavy-tailed first input and sign middle and last inputs](../claims/Yin_C_F0373_v1.md#statement), exact nonreal algebraic eigenvalues are excluded in every dimension.
 The conditional anti-concentration estimate at a vector chosen before the middle color still leaves the distances of the actual eigenvalues from \(i\) to be controlled.
+The [sparse-sign extension](../claims/Yin_C_F0373_v2.md#decision-frozen-sign-reviewed) controls all unit vectors in the small singular subspace selected with some middle-color signs withheld, with an exponentially small conditional failure probability on a background of probability tending to one.
+A small singular vector of the completed matrix can still have a component outside that subspace.
 Keeping both \(i\) and the coefficient \(2\) fixed, a [variance-preserving change of the first entry law](../claims/Yin_C_F0365_v3.md#decision-entry-law-arc-reviewed) gives the ordinary limsup for quasi-every parameter on an arc from a bounded sign input to the original heavy-tailed input.
 The exceptional set is deterministic and polar, and can contain the heavy-tailed endpoint.
 With the same fixed spectral point \(i\), [variation of the coefficient](../claims/Yin_C_F0358_v5.md#statement) gives all-dyadic convergence for quasi-every real \(c>2\) even with entirely atomic laws and an arbitrary shared selfadjoint second factor.

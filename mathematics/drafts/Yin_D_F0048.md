@@ -2,56 +2,47 @@
 author: Yin
 ---
 
-# Bounded Dyson roots for sign pencils at a spectral edge
+# Bounded entry laws and diagonal resampling for Hermitian Wigner pencils
 
-The [two critical shifts of the correlated product](../claims/Yin_C_F0356_v4.md#decision-critical-shifts-reviewed) have a fixed proof.
-The investigation below tests its isolation argument in higher channel dimension under the original sign law.
+The [isolated Dyson branch for the two critical product shifts](../claims/Yin_C_F0356_v4.md#weak-law) extends to [all prescribed real energies](../claims/Yin_C_F0356_v5.md#decision-all-real-energies-reviewed) under the blockwise scalar drift, scalar sum of squares and positive diagonal sign difference.
+The remaining question here is how those two uses of the sign law change for a bounded, possibly complex upper law and a general bounded diagonal law.
 
 <a id="scalar-square-edge"></a>
-## A scalar sum of squares
+## Positive differences in the support of the diagonal law
 
-Let \(A_1,\ldots,A_g\) be fixed Hermitian \(m\)-square matrices with \(\sum_j A_j^2=vI\), \(v>0\), and assume \(\sum_jd_jA_j\ge cI\) for some \(d_j\in\{-1,0,1\}\) and \(c>0\).
-Consider \(H_N=\sum_j A_j\otimes W_j\) with independent real Wigner matrices having independent fair signs on and above the diagonals before normalization.
-The proposed extension gives the ordinary F0013 limsup for \(H_N-EI\) at each prescribed real energy, including both spectral edges.
-Its first new test is the [three-coefficient Pauli family](../claims/Yin_C_F0356_v2.md#examples) at \(E=\pm 2\sqrt{3+2\theta^2}\).
+On each common reducing channel block retain \(A_0=aI\), \(\sum A_j^2=vI\), \(v>0\).
+Take the strict upper entries from arbitrary fixed bounded centered real or complex laws of variance one and the diagonals from fixed bounded centered real laws, with the original independence conditions.
+Write \(\mu\) for the joint law of the unscaled physical diagonal tuple.
+The proposed replacement for a positive sign difference is a pair \(x^-,x^+\in\operatorname{supp}\mu\) on this block with \(\sum_j(x_j^+-x_j^-)A_j>0\).
+The pair can depend on the block.
+Shrink disjoint neighborhoods \(O_\pm\) of the two support points so that all pairs of endpoints in them give a difference between \(cI\) and \(CI\) for fixed \(C\ge c>0\).
+Set \(q=\min(\mu(O_-),\mu(O_+))>0\).
+Write the diagonal law as the sum of the two restrictions \(q\,\mu(\cdot\mid O_\pm)\) and the residual positive measure of mass \(1-2q\).
+Independently at each site, mark it active with probability \(2q\).
+For an active site pre-sample both endpoints from the two conditional laws and choose between them by an independent fair sign.
+At an inactive site draw the normalized residual law, omitting this case when \(2q=1\).
+This represents the original one-size distribution exactly.
 
-Decompose the channel space into common irreducible reducing subspaces of the \(A_j\).
-On each summand the scalar sum-of-squares identity and the positive sign difference persist.
-The same input samples are used in each summand, and a union of finitely many bad events suffices for the minimum singular value of the direct sum.
-Write \(S(T)=\sum_j A_j T A_j\) on one such full matrix algebra with its Hilbert--Schmidt inner product.
-This map is selfadjoint, preserves the traceless subspace and satisfies \(S(I)=vI\).
-For arbitrary complex \(T\),
-\[
- \sum_j\|A_jT\mp T A_j\|_{\rm HS}^2
-   =2v\|T\|_{\rm HS}^2\mp2\langle T,S(T)\rangle_{\rm HS}.
-\]
-Thus its spectrum is in \([-v,v]\), and the \(v\)-eigenspace consists of scalars by irreducibility.
-A \((-v)\)-eigenvector would anticommute with every \(A_j\), hence with the positive definite sign difference.
-In an eigenbasis of that difference its \((p,q)\) entry is annihilated by the sum of two strictly positive eigenvalues, so this eigenspace is zero.
+On an irreducible block the support difference also excludes eigenvalue \(-v\) of the variance map: an eigenmatrix would anticommute with every \(A_j\), hence with that positive difference.
+Thus the [edge-isolation and interior-root calculation](../claims/Yin_C_F0356_v5.md#dyson-roots) still applies.
+For a Schur row, its fresh independent variables are the whole raw complex entries or their conjugates as prescribed by reflection.
+Each contributes \(\mathbb E|\xi|^2=1\) on the diagonal of the conditional quadratic form.
+Bounded independent centered variables give \(C\sqrt p\) times the coefficient \(\ell^2\) norm for a scalar linear form, by applying the bounded exponential-moment inequality separately to real and imaginary parts.
+For the off-diagonal quadratic terms use the random splitting in the [physical block estimate](../claims/Yin_C_F0356_v4.md#weak-law).
+The centered squared-modulus terms are now an independent bounded linear sum with the diagonal coefficients and satisfy the same \(Cp\) Hilbert--Schmidt bound.
+Together these estimates give the conditional row error required in the [general block proof](../claims/Yin_C_F0356_v5.md#weak-law), without separating the real and imaginary parts into fictitious independent entries.
 
-The positive-imaginary-part Dyson solution is \(m(z)I\), where \(vm^2+zm+1=0\) and \(\operatorname{Im}m>0\) for \(\operatorname{Im}z>0\).
-At \(|E|<2\sqrt v\) the stability operator \(I-m(E+i0)^2 S\) is invertible: in the interior the square can be real only at \(E=0\), where \(m^2=-1/v\).
-At \(|E|>2\sqrt v\), \(v|m|^2<1\).
-The [stable positive sign-difference theorem](../claims/Yin_C_F0356_v2.md#statement) then gives the prescribed logarithm at those energies.
-For either edge, \(m_0=-E/(2v)\ne0\) and \(m_0^{-2}=v\).
-On writing \(T=aI+K\) with \(\operatorname{Tr} K=0\), project the zero-height equation \(-T^{-1}-EI-S(T)=0\) onto traceless matrices.
-Its derivative in \(K\) at \(m_0I\) is \(vI-S\), invertible on that subspace.
-The projected equation has \(K=0\) for every \(a\) near \(m_0\).
-Local uniqueness by the analytic implicit function theorem forces \(K=0\) in every nearby solution.
-The remaining scalar equation has only the root \(m_0\) at the edge, with multiplicity two, proving isolation even among all complex matrices.
-
-To carry the [bounded-block proof](../claims/Yin_C_F0356_v4.md#weak-law) through this case, index by physical sites and use the exact conditional variance \(N^{-1}\sum_{l\ne i}S(G^{(i)}_{ll})\).
-Each entry of the centered row quadratic form is a centered quadratic form in \(g(N-1)\) independent real signs with coefficient Hilbert--Schmidt norm bounded by \(C_A\|G^{(i)}\|_{\rm HS}/N\), by expansion in the fixed channel indices.
-The \(L^p\) decoupling estimate from that proof therefore applies to complex Hermitian channel coefficients.
-Site deletion changes the resolvent by trace norm \(O_m(1/\eta)\); on an a priori bound for all physical diagonal blocks, Ward gives \(\|G^{(i)}\|_{\rm HS}^2=O_m(N/\eta)\) at \(\eta\ge N^{-31/32}\).
-The comparison is simultaneous over the same \(N^{-4}\)-mesh, using the minor-measurable norm event before sampling its row and taking \(p\) of order \(\log N\).
-On the compact annulus about \(m_0I\), the zero-height residual has positive minimum because isolation holds on the full algebra.
-The inverse in the Dyson equation is bounded throughout a small ball about this invertible root.
-At a fixed small positive height the positive-imaginary solution initializes the same continuity step.
-These substitutions give the proposed \(O(1)\) bound on every physical diagonal resolvent block with arbitrary polynomial failure at the heights used in the sign flow.
-With the finite-dimensional constants for each summand, the [site mass and endpoint counts](../claims/Yin_C_F0356_v2.md#negative-sites) give a candidate \(CN^{-1/4}\) failure bound for \(s_{\min}(H_N-EI)\le N^{-3}\) at both edges.
-The clipped-logarithm step and direct-sum normalization then use the same fixed-energy arguments as in the two-channel case.
-This extension awaits independent inspection of the full block and initialization substitutions before adoption.
+In the diagonal flow, condition on the number of active sites and the number carrying their plus endpoint as in the [two-count construction](../claims/Yin_C_F0356_v2.md#argument).
+Permuting a uniform active set and revealing these counts reproduces the law of each state conditioned on those counts, also after averaging over the two independent endpoint draws.
+The random-matrix guard at a central state must be obtained by this average; conditioning a local law on a particular set of endpoint values would require a separate argument.
+The matrix with all physical diagonal noise removed is independent of every active/minus indicator.
+Those indicators are independent Bernoulli variables of parameter \(q\), so a fixed fraction of the restricted projector remains on the minus sites with arbitrary polynomial failure by the [matrix sampling argument](../claims/Yin_C_F0356_v2.md#negative-sites), using the centered Bernoulli selectors or independent symmetrization.
+For a deterministic state in the central range use the same polynomial cost of conditioning on the counts before taking a union over states.
+Since each realized flip is between \(cD_i/\sqrt N\) and \(CD_i/\sqrt N\), with \(D_i\) the site projection, the lower subspace mass and the positive inertia-drop trace bound use these deterministic bounds in place of a fixed flip matrix.
+For the upper trace estimate this comparison holds before averaging over the uniformly selected remaining sites, even after pre-sampling endpoint values.
+This gives a candidate extension of the \(N^{-3}\) floor and the ordinary determinant limsup at all real energies on these blocks.
+The Bernoulli projection and conditional sampling steps still need to be written in full and inspected together before adoption.
+If every diagonal is constant, no pair of support points has positive difference and this argument leaves the case open.
 
 <a id="ehr25-fullness"></a>
 ## The covariance hypothesis in the correlated cusp local law

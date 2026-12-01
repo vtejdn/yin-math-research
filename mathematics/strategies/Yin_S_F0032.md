@@ -417,8 +417,9 @@ The normalized free logarithm for the pencil is \(\tfrac12\tau\log|uv-z_+|\), wh
 The positive difference of diagonal sign words survives at \(z_+\), while the [Dyson stability determinant](../claims/Yin_C_F0356_v3.md#stability) tends to zero at energy zero.
 The [isolated-root proof](../claims/Yin_C_F0356_v4.md#weak-law) now gives bounded diagonal resolvent blocks down to imaginary part \(N^{-31/32}\) at both critical shifts, even though the inverse stability operator grows as \(\eta^{-2/3}\).
 The [sign-flip crossing estimate](../claims/Yin_C_F0356_v2.md#crossings) then supplies the original-law singular-value floor, and [independent review](../audits/reviews/Yin_R_F0364_v4.md#critical-shifts-whole-proof) covers both endpoints and their determinant limits.
-The next coefficient test keeps the positive diagonal sign difference and allows several Hermitian coefficients whose squares sum to a scalar multiple of the identity.
-At a real spectral edge, test isolation in the whole space of channel matrices after decomposing the common reducing spaces of the coefficients.
+The [all-real-energy theorem](../claims/Yin_C_F0356_v5.md#decision-all-real-energies-reviewed) now covers Hermitian sign pencils whose common reducing blocks have scalar drift, scalar sum of squares and a positive diagonal sign difference.
+Isolation on the full algebra of each irreducible block covers the two edges where scalar stability fails.
+For bounded non-Gaussian upper laws, test [two separated portions of the actual diagonal distribution](../drafts/Yin_D_F0048.md#scalar-square-edge) that permit strictly positive flips while preserving the original law.
 The [published cusp theorem's covariance assumption](../drafts/Yin_D_F0048.md#ehr25-fullness) excludes the correlated two-channel example.
 The [invertible sign evaluations](../claims/Yin_C_F0354_v1.md#statement) already address support, leaving the probability of a large logarithmic loss as the relevant quantity.
 

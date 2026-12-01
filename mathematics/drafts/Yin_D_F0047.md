@@ -105,195 +105,13 @@ For the actual two-flip comparison (3), the determinant update can contain its c
 We can withhold an independent sparse set of edges that sees every proposed vector while changing the indefinite pencil by \(o(1)\) in norm.
 
 <a id="thin-mask"></a>
-## Sparse independent middle edges
+## The frozen singular space and its complement
 
-Take the event in the [uniform coefficient argument](../claims/Yin_C_F0373_v1.md#many-edges), with \(\|X\|\le N^2,\ \|Z\|\le K\) as in its proof.
-Independently mark each strict upper edge with probability \(p=A_0\log N/N\), where \(A_0\) is a sufficiently large fixed constant.
-Use one mark for both reflected entries.
-With conditional probability tending to one uniformly on the background event, the marked set has maximum physical degree \(O(\log N)\), and for every complex unit \(w\) at least \(c' pN^2\) of the marked coordinates have \(|G_{ab}(w)|\ge N^{-47}/2\).
-In fact, for a given vector the number of marked coefficients of modulus at least \(N^{-47}\) is a binomial variable of mean at least \(c pN^2\), with lower-tail failure at most \(\exp(-c pN^2/8)\).
-A Euclidean \(N^{-51}\)-net of the complex unit sphere costs at most \((1+2N^{51})^{2N}\) points.
-On the background guard \(\|G(w)-G(v)\|\le (4\|X\|+2\|Z\|^2)\|w-v\|\) for unit vectors, so a net approximation costs less than \(N^{-47}/2\).
-Choose \(A_0\) large enough for the union bound.
-The maximum degree claim follows by the scalar binomial upper tail and union over the \(N\) rows.
-For each fixed vector conditional on \(X,Z\), the marks and all unmarked middle signs, the [antichain estimate](../claims/Yin_C_F0373_v1.md#fixed-vector) on the marked signs now has right side \(C/\sqrt{N\log N}\) at radius \(N^{-48}\).
-The vector here may depend on all unmarked signs.
-
-The specified heavy-tailed first color also satisfies \(\|X\|\le C_\delta N^{1/6+\delta}\) with probability tending to one, for each fixed \(\delta>0\).
-For the part with normalized magnitudes \(v_{ij}\le1\), independence and \(\exp(t)\le 1+(e-1)t\) for \(0\le t\le1\) imply \(\max_i\sum_j v_{ij}^2\mathbf1_{\{v_{ij}\le1\}}\le C\log N\) with probability tending to one, using \(\sum_j\mathbb E v_{ij}^2\le1\) and a union over the rows.
-Given all magnitudes, the truncated matrix is a sum of independent symmetric signed matrices; the sum of their squares is diagonal with precisely these row sums.
-The [matrix sign moment estimate](../claims/Yin_C_F0356_v1.md#negative-sites) with moment order \(2\lceil\log N\rceil\) bounds the truncated operator norm by \(C'\log N\) with probability tending to one.
-The proof of that estimate uses only selfadjoint coefficients through the variance bound and the trace dimension, so it applies to the indefinite reflected edge matrices.
-The expected number of stars having any three distinct edges of normalized magnitude above one is \(O(N^4(N^{-3/2})^3)=O(N^{-1/2})\).
-By the raw tail of order \(t^{-3}\), the probability of any normalized entry exceeding \(N^{1/6+\delta}\) is \(O(N^{-3\delta})\).
-Except on these two events the large-entry part has operator norm at most \(2N^{1/6+\delta}\) by its row sums.
-This proves the claimed bound.
-
-Set all marked middle signs to zero to form \(Y_0,B_0,C_0\), retaining every diagonal sign.
-Uniformly over all sign completions on the good mark and norm events,
-\[
- \|C-C_0\|
- \le \|\,2+X\,\|(2\|X\|+\|Z\|^2)
-        O(\log N/\sqrt N)
- \le C_\delta N^{-1/6+2\delta}\log N .
-\]
-The first bound uses the maximum degree to control \(\|Y-Y_0\|\) for every completion.
-Taking, for instance, \(\delta=1/48\) makes the last bound \(O(N^{-1/8}\log N)\).
-Let \(V_0\) be the right singular subspace of \(C_0-iJ\) at singular values at most \(N^{-1/16}\).
-It is determined without any marked middle sign.
-Its dimension is at most \(\operatorname{rank}Q=o(N)\) almost surely for the first color, since \(C_0-iJ=(C_0-i)+2iQ\), the first term has least singular value at least one, and \(\operatorname{rank}Q/N\to0\) by the semicircle law.
-On the good events a unit vector with \(\|(C-iJ)v\|\le N^{-1/8}\) satisfies
-\[
- \operatorname{dist}(v,V_0)
- \le N^{1/16}\bigl(N^{-1/8}+\|C-C_0\|\bigr)
- = O(N^{-1/16}\log N).
-\]
-This step puts near-kernel vectors near a space independent of the tested signs.
-The space can grow with \(N\), and the approximation error is larger than the scalar test radius.
-Controlling the simultaneous small singular values of the effective operator on that space, including its dependence on the signs through its complementary resolvent, remains necessary for this approach.
-
-<a id="many-output-directions"></a>
-## Independent vector observations on the sparse set
-
-The same sparse mask, with \(A_0\) sufficiently large, gives an exponentially small conditional concentration probability for the *vector* \(Bw\) on each frozen direction \(w\).
-There are constants \(c_3,c_4>0\) and events of background-and-mask probability tending to one such that, on each such event, for every unit \(w\), center \(u\in\mathbb C^N\), and subspace \(E\subset\mathbb C^N\) of dimension at most \(c_3N\), fixed before revealing the marked middle signs,
-\[
- \Pr\{\operatorname{dist}(Bw-u,E)\le N^{-20}\mid X,Z,\text{mask},Y_{\rm unmarked}\}
-       \le \exp(-c_4N).
- \tag{8}
-\]
-The center, space and vector can all depend on the conditioning information.
-This tests the linear image in the original physical space and does not give the nonlinear determinant bound (3).
-
-First, for every sufficiently small fixed \(\rho>0\) there is a fixed \(\tau>0\) such that, with probability tending to one, each affine matrix \(aX+bI+cZ\), \(|a|^2+|b|^2+|c|^2=1\), has fewer than \(\rho N\) singular values below \(\tau\).
-The scalar pencils on this compact coefficient sphere are all full, so their free singular masses up to \(4\tau\) are uniformly small by the [uniform free estimate](../claims/Yin_C_F0352_v1.md#statement).
-At each point of a fixed coefficient net the [finite weak singular law](../claims/Yin_C_F0186_v4.md#statement) bounds the count at \(2\tau\), using a continuous majorant supported in \([0,4\tau]\).
-The weak law of large numbers for the independent squared magnitudes in \(X\) bounds \(N^{-1/2}\|X\|_{\rm HS}\) by a fixed constant with probability tending to one, and \(N^{-1/2}\|Z\|_{\rm HS}=1\).
-Changing coefficients by at most \(s\) costs at most \(C s\sqrt N\) in Hilbert--Schmidt norm.
-The singular decomposition of this difference splits off a part of rank at most \(C^2s^2N/\tau^2\), leaving norm at most \(\tau\).
-Choosing the fixed mesh \(s\) sufficiently small proves the uniform assertion by rank interlacing.
-
-Write \(H_{ij}=e_ie_j^{\mathsf T}+e_je_i^{\mathsf T}\), and let \(g_{ij}(w)=(XH_{ij}+H_{ij}X+ZH_{ij}Z)w\), without \(N^{-1/2}\).
-The columns indexed by a fixed endpoint \(j\) satisfy
-\[
- g_{ij}(w)=L_j e_i+L_i e_j,\qquad
- L_j=w_jX+(Xw)_jI+(Zw)_j Z .
- \tag{9}
-\]
-On the first [row-erasure exclusion](../claims/Yin_C_F0373_v1.md#erasures), for every unit \(w\) there are at least \(\gamma N\) indices \(j\) with \(\max(|w_j|,|(Zw)_j|)\ge N^{-5}\), up to rounding down.
-Otherwise remove all such indices, and both residual norms outside them are at most \(N^{-9/2}\), contradicting that exclusion.
-Take \(\rho<1/16\) in the affine singular count and fix any subspace \(V\) of dimension at most \(N/8\).
-For each retained \(j\), project away \(V+\operatorname{span}(Xe_j,e_j,Ze_j)\) and divide \(L_j\) by the Euclidean norm \(d_j\) of its coefficient triple.
-The projected normalized matrix still has at least \(3N/4\) singular values at least \(\tau\) for large \(N\), by interlacing and the bound on \(\rho\).
-At least \(N/2\) of its columns have norm at least \(\tau/4\).
-Otherwise take a set of \(\lceil N/2\rceil\) smaller columns; their squared Hilbert--Schmidt norm is less than \((N/2+1)\tau^2/16\), whereas their submatrix retains at least \(N/4-1\) singular values of size \(\tau\).
-The term \(L_i e_j\) vanishes in this projection.
-Since \(d_j\ge N^{-5}\), counting ordered pairs and then removing the diagonal and double counts gives at least \(c_5N^2\) strict upper edges satisfying
-\[
-     \operatorname{dist}(g_{ij}(w),V)\ge(\tau/4)N^{-5}.
- \tag{10}
-\]
-All these deterministic implications on the one background event hold simultaneously for all \(w,V\) in the stated ranges.
-
-Conditional on its cardinality, the marked set is uniformly distributed, so we may reveal its edges in uniformly random order without replacement.
-With probability tending to one there are at least \(L=\lfloor A_0N\log N/4\rfloor\) marks, by the binomial tail bound.
-For a fixed unit \(w\) accept each of the first \(L\) sampled columns whose distance to the span already accepted exceeds \(\tau N^{-5}/8\), stopping at \(k=\lfloor N/8\rfloor\) accepted columns.
-Before stopping, at most \(L=o(N^2)\) original choices have been removed, so (10) gives a conditional success probability at least a fixed \(c_6>0\) at each new draw.
-Comparison with \(L\) independent Bernoulli trials of parameter \(c_6\), or iteration of their conditional exponential bound, gives failure at most \(\exp(-c_7L)\).
-On success the complex Gram volume of the \(k\) selected columns exceeds \((\tau N^{-5}/8)^k\).
-The norm of the matrix of all marked columns is at most \(C N^2\): a coefficient vector of Euclidean norm one forms a complex symmetric matrix \(H\) of Hilbert--Schmidt norm \(\sqrt2\), and \(\|(XH+HX+ZHZ)w\|\le (2\|X\|+\|Z\|^2)\|H\|\).
-If more than half of the selected singular values were below \(N^{-15}\), their product would be at most \(N^{-6k}\) for large \(N\), contradicting the volume lower bound.
-Adding the remaining marked columns only increases the squared singular values of the output Gram matrix.
-Consequently at least \(\lfloor k/2\rfloor\) singular values of the complete marked map exceed \(N^{-16}\), uniformly in \(w\), with conditional probability tending to one.
-For the uniform assertion, first union the failure probabilities for a fixed \(N^{-21}\)-net, choosing \(A_0\) so large that \(c_7 L>50N\log N\).
-The number of net points is at most \((1+2N^{21})^{2N}\), and the linearity of the map in \(w\) changes its operator norm by at most \(CN^2N^{-21}\) in passing from a net point to its neighboring vector.
-
-To prove (8), fix a background and a marked set with these properties, and condition on all unmarked signs.
-Project the marked map away from \(E\) with \(\dim E\le N/100\), losing at most its codimension cost \(\dim E\) among its large singular values.
-Even after projecting off the span of \(j<N/100\) further marked columns, at least \(N/40\) singular values still exceed \(N^{-16}\) for large \(N\).
-The squared Hilbert--Schmidt norm of this projected map is at least \((N/40)N^{-32}\); as it has at most \(N^2\) columns, some column has distance at least \(N^{-18}\) from the previously selected output space.
-Choose \(\lfloor N/100\rfloor\) such successive columns before seeing their middle signs.
-After revealing every other marked sign, two different sign vectors on these chosen columns give projected outputs separated by at least \(2N^{-18}/\sqrt N\): use the last coordinate on which they differ and project off the preceding columns.
-All \(2^{\lfloor N/100\rfloor}\) sign configurations are equiprobable, and a ball of radius \(N^{-20}\) meets at most one.
-This proves (8), with arbitrary shifts due to the unmarked and remaining marked signs.
-
-If a frozen proposed space \(W\) has \(\dim W=o(N/\log N)\), (8) may also be applied on a polynomially fine net of its unit sphere, since its entropy then is \(o(N)\).
-For example, condition on the complete unmarked background and take a fixed linear map \(T\) of polynomial norm and fixed output erasure space \(E\) of the stated dimension; the target \(u=Tw\) can be used at each point.
-On the norm guards \(\|B\|\) is polynomially bounded for every marked completion, by the row-degree bound and the polynomial norm of \(Y\).
-For such \(W\), after choosing a sufficiently fine polynomial mesh, the probability of some unit \(w\in W\) with \(\operatorname{dist}((B-T)w,E)\le N^{-20}/2\) is at most \(\exp(-c'N)\).
-An exact near-kernel vector of the complete indefinite pencil need only lie at the larger distance \(O(N^{-1/16}\log N)\) from the frozen space under the preceding estimate.
-Moreover an effective equation on that space has the complementary inverse evaluated at the same marked signs.
-Thus (8) proves a uniform linear test on sufficiently small frozen spaces and leaves the required approximation or nonlinear resolvent estimate open.
-
-<a id="edge-count"></a>
-## The actual frozen near-kernel in the power-law model
-
-For this first color, with \(r=\operatorname{rank}Q=\#\{\lambda(X)<-2\}\), one has
-\[
-       \mathbb E(r/N)\le C N^{-1/12}.
-       \tag{11}
-\]
-In particular \(r\le N^{23/24}\) except with probability \(O(N^{-1/24})\), summable on all dyadic dimensions.
-We give a rate only for this specified raw law.
-Truncate each raw upper entry in magnitude at \(\sqrt N\) by setting larger entries equal to zero.
-Its truncated mean is zero by symmetry, the missing variance is \(O(N^{-1/2})\), and the truncated absolute third moment is \(O(\log N)\) by summing the \(k^{-4}\) masses.
-The expected rank cost is \(O(\sqrt N)\), since each removed edge costs at most two and has probability \(O(N^{-3/2})\).
-Write \(m_H(z)=N^{-1}\operatorname{Tr}(H-z)^{-1}\).
-At height \(0<\eta\le1\) the rank cost in the expected Stieltjes transform is \(O(N^{-1/2}\eta^{-1})\), using rank interlacing and the integral of the absolute derivative of \((x-z)^{-1}\).
-
-Replace the truncated upper entries one at a time by independent real Gaussians of variance one before division by \(\sqrt N\); include independent diagonal GOE entries of raw variance two in place of the zero diagonals.
-For a real raw parameter multiplying \(H_{ij}/\sqrt N\), the absolute \(j'\)-th derivative of the normalized resolvent trace is at most \(2j'!\,N^{-1-j'/2}\eta^{-1-j'}\) for \(1\le j'\le3\), since the differentiated product has rank at most two.
-The diagonal entries obey the same bound.
-Taylor expansion through second order for each replacement, using independence from the common entry-deleted matrix, bounds the uniform expected-transform difference to the usual variance-one GOE by
-\[
- C\bigl(N^{-1/2}\eta^{-1}
-       +N^{-1/2}\eta^{-3}
-       +N^{-1/2}\log(N+2)\eta^{-4}\bigr).
-\]
-The second term allows the variance mismatch, including the \(N\) zero diagonals whose cost is \(O(N^{-1}\eta^{-3})\).
-
-For the comparison GOE, Gaussian integration by parts using
-\(\mathbb E H_{ij}H_{kl}=(\delta_{ik}\delta_{jl}+\delta_{il}\delta_{jk})/N\)
-and \(\partial R=-R(\partial H)R\), \(R=(H-z)^{-1}\), gives
-\[
-     1+z\,\mathbb E m_H=-\mathbb E m_H^2-N^{-2}\mathbb E\operatorname{Tr} R^2 .
-\]
-For example, the expectation of \(N^{-1}\sum_{ij}H_{ij}R_{ji}\) sums the two pairings into \(-N^{-2}\sum_{ij}(R_{jj}R_{ii}+R_{ji}^2)\).
-The diagonal factor of two is included in this sum.
-Replacing one independent upper-row group costs at most \(C/(N\eta)\) in normalized trace by rank interlacing, so the sum of squared replacement bounds gives \(\mathbb E|m_H-\mathbb E m_H|^2\le C/(N\eta^2)\).
-Together with \(|\operatorname{Tr} R^2|\le N/\eta^2\), the quadratic equation at \(\mathbb E m_H\) has residual \(O(1/(N\eta^2))\).
-If \(m_{\rm sc}\) is the upper-half-plane solution of \(m^2+zm+1=0\), its other root \(-z-m_{\rm sc}\) has imaginary part below \(-\eta\).
-Factoring the quadratic and using \(\operatorname{Im}\mathbb E m_H>0\) bounds the difference to \(m_{\rm sc}\) by \(C/(N\eta^3)\).
-
-Take \(\eta=N^{-1/12}, T=N^{1/24}\).
-Eigenvalues below \(-T\) cost \(O(T^{-2})\) in expected normalized count by the trace second moment.
-For each real eigenvalue in \([-T,-2]\), its Lorentz kernel integrates to at least \(\pi/2\) over \([-2T,-2+\eta]\), an interval containing both of its adjacent half-windows of width \(\eta\) for large \(N\).
-The semicircle integral over this interval is \(O(\eta)\).
-Indeed a reference point \(-2+s\) with \(0\le s\le2\eta\) contributes at most \(\pi\), and for \(s>2\eta\) its contribution on the entire left half-line ending at \(-2+\eta\) is at most \(2\eta/s\).
-Integration against the semicircle density bounded by \(C\sqrt s\) on \(0\le s\le4\) proves this claim.
-The uniform transform comparison on the interval costs \(O(TN^{-1/2}\log(N+2)\eta^{-4}+T/(N\eta^3))=O(N^{-1/8}\log(N+2))\).
-Combining these bounds proves (11).
-
-In particular the test (8) on the whole frozen space does apply with the actual probability estimates.
-Fix a small \(s_0>0\) with \(\dim\mathbf1_{\{S<s_0\}}\le N/100\) with probability tending to one.
-Such a constant exists by the first-color semicircle law and its zero mass at \(-2\).
-On the established norm guards, \(\|S\|\le 2N,\ \|B_0\|\le C N^{5/2}\), and \(\sup_Y\|C-iJ\|\le C N^5\) over the possible marked completions.
-Every unit \(v\in V_0\) satisfies \(1-N^{-1/16}\le\|C_0v\|\le\|S\|\|B_0\|\|Sv\|\), so \(\|Sv\|\ge N^{-4}\) for large \(N\).
-Use \(w=Sv/\|Sv\|\) and let \(E\) be the spectral subspace \(S<s_0\).
-On \(E^\perp\) apply \(S^{-1}\), of norm at most \(1/s_0\), to the residual \((C-iJ)v\).
-For this frozen \(v\), the event \(\|(C-iJ)v\|\le 2N^{-26}\) forces \(Bw\) to lie within \(2N^{-22}/s_0\) of the affine space \(E+u(v)\), where \(u(v)=i(S|_{E^\perp})^{-1}P_{E^\perp}Jv/\|Sv\|\) is fixed under the conditioning.
-Apply (8) and union over a Euclidean \(N^{-34}\)-net in the unit sphere of \(V_0\).
-On \(r\le N^{23/24}\) its entropy is \(o(N)\); the norm bound \(C N^5\) makes the transfer error \(o(N^{-26})\).
-It follows that, outside background-and-mask probability \(o(1)\), conditionally on the frozen information,
-\[
- \Pr\{\ \exists v\in V_0,\ \|v\|=1:\ \|(C-iJ)v\|\le N^{-26}\ \}
-      \le e^{-cN}.
- \tag{12}
-\]
-The exact singular vector of \(C-iJ\) may have a component outside \(V_0\); its image can cancel the residual of the frozen component in (12).
-Passing to a Schur complement would require control in the small *left* singular space after compensating for that component.
-Estimate (8) permits erasure of at most \(N/100\) output dimensions, whereas projection onto this left space erases at least \(N-r\).
-Thus (12) addresses adaptive linear combinations within the frozen space and pinpoints the remaining complementary-space dependence.
+The [sparse original-sign construction](../claims/Yin_C_F0373_v2.md#thin-mask) uniformly moves the full matrix by \(O(N^{-1/8}\log N)\) on its good events.
+Its [vector estimate](../claims/Yin_C_F0373_v2.md#many-output-directions) supplies exponentially small conditional ball probabilities after deletion of at most \(N/100\) output dimensions.
+The [quantitative negative-edge count and restriction estimate](../claims/Yin_C_F0373_v2.md#edge-count) allow adaptive selection of \(v\) within the entire frozen near-kernel.
+The effective operator requires the projection onto the small left singular space; it discards at least \(N-\operatorname{rank}Q\) outputs.
+To determine how a change of one physical sign affects this operator, the calculation below tracks both complementary-space lifts through that same change.
 
 <a id="mixed-flip"></a>
 ## A finite flip on the effective left and right spaces
@@ -333,3 +151,191 @@ For edges between any two such indices, \(\|U_e\|^2\le C(2+\|X\|)(1+K^2+\log^2 N
 The coefficient \(d\) in (15) may therefore be chosen \(O_\delta(N^{-1/3+\delta}\log^2 N)\) on these edges.
 The [many-coefficient bound](../claims/Yin_C_F0373_v1.md#statement) is an absolute lower bound for a single vector, and does not give the relative inequality in (15) for enough flips of a single adaptive vector.
 Even such an inequality for one reduced vector would still require an argument controlling the least value or normalized determinant of the complete reduced matrix.
+
+<a id="relative-edges"></a>
+## Many actual sign flips for an adaptive reduced vector
+
+The relative comparison in (15) can be verified simultaneously on many marked edges.
+There are constants \(c_1,c_2>0\) such that, except on events of probability \(o(1)\) in \(X,Z\), the marks and the unmarked middle signs, the following holds for every completion \(y\).
+Use the common cutoff \(1/2\), low-channel matrix \(U_l\), and effective pencil \(F(y)\) above.
+If \(\|x\|=1\) and \(\|F(y)x\|\le1/8\), then at least \(c_1N\log N\) marked strict upper edges satisfy
+\[
+        |x^{\mathsf T}(F(y^e)-F(y))x|\ \ge\ N^{-9/4}.
+        \tag{16}
+\]
+The vector here can depend on the *whole* sign configuration.
+The same vector is tested at the two neighboring completions.
+We first sharpen the coefficient estimate on the light rows to make the quadratic-error bound relative to the response at these edges.
+
+The [weighted-net proof for row erasures](../claims/Yin_C_F0373_v1.md#erasures) gives the following stronger tolerances.
+There exist fixed \(\delta_0,\gamma>0\) so that, with probability tending to one, simultaneously for each \(I\) of size at most \(\gamma N\) and \(O=I^c\), the following configurations do not occur:
+\[
+\begin{split}
+ &\|w\|=1,\quad \|P_Ow\|,\|P_OZw\|\le\delta_0,\\
+ &\|w\|=1,\quad |\lambda|,|\mu|\le 2N^6,\quad
+ (1+|\mu|)\|P_O(X-\lambda)w\|\le\delta_0,\quad
+                 \|P_O(Z-\mu)w\|\le\delta_0 .
+\end{split}
+\tag{17}
+\]
+Indeed retain the constants \(K,a,\eta,\kappa,\gamma,d\) in the order of the fixed proof, and then choose \(\delta_0>0\) sufficiently small.
+For the first exclusion \(w\) lies within \(\delta_0\) of the sparse coordinate ball, so passage to its fixed mesh costs at most \(K(\delta_0+\eta)+\delta_0<a\).
+For the second, round \(\lambda,\mu\) at mesh \(N^{-15}\), which changes either residual after its indicated weight by \(o(1)\).
+With the same spectral slice and inverse on its complement, \(\operatorname{dist}(w,V)\le 2d^{-1}\delta_0/(1+|\mu|)\).
+The diagonal weight \(T\) from that proof has norm at most \(\max(1,|\mu|)\).
+Choosing \(2d^{-1}\delta_0<\eta/2\) therefore gives the same fixed mesh for \(Tw\) as in the original argument.
+The original output translation gains at most \(\delta_0\) in the rectangle test; choosing it smaller if necessary preserves the fixed bound \(a\).
+The same entropy, ordering of the \(X,Z\) exposures and conditional rectangle probabilities prove (17).
+
+Let \(I_*\) contain both ends of all strict edges with \(|X_{ab}|>1\).
+It has size at most \(\gamma N/8\) with probability tending to one because its expected size is \(O(\sqrt N)\).
+On the [truncated norm guard](../claims/Yin_C_F0373_v2.md#thin-mask) take \(L=K_1\log N\) sufficiently large that
+\[
+       \|P_{I_*^c}X\|\le L,\qquad
+       \|Xe_j\|\le L\quad (j\notin I_*),\qquad \|Z\|\le K .
+\]
+The first two inequalities follow by equality to the corresponding rows and columns of the truncated matrix.
+Fix any unit \(w\), and write \(f_j=(w_j,(Xw)_j,(Zw)_j)\).
+Outside \(I_*\), the sum of \(\|f_j\|^2\) is at most \(1+L^2+K^2\).
+Thus we can further delete at most \(\gamma N/8\) sites so that each surviving \(\|f_j\|\le C_\gamma L/\sqrt N\).
+Use \(I\) consisting of these deletions, \(I_*\), and any additional sites up to the total \(\gamma N\).
+Write \(a=P_Ow,\ b=P_OXw,\ c'=P_OZw\) and \(\delta=\|ab^{\mathsf T}+ba^{\mathsf T}+c'(c')^{\mathsf T}\|\).
+We claim \(\delta\ge c_2 L^{-4}\).
+If \(\|a\|\le\delta_0^2/(8L)\), then \(\|c'\|^2\le\delta+2\|a\|L\); for sufficiently small \(c_2\) the contrary bound on \(\delta\) would violate the first exclusion in (17).
+Otherwise set \(\mu=a^*c'/\|a\|^2,\lambda=a^*b/\|a\|^2\).
+They have magnitudes at most \(C L\) and \(C L^2\), respectively.
+The projections from the [rank-three calculation](../claims/Yin_C_F0373_v1.md#matching) give
+\[
+ \|c'-\mu a\|\le\sqrt\delta,\qquad
+ (1+|\mu|)\|b-\lambda a\|\le CL^2(\delta+K\sqrt\delta).
+\]
+Again \(\delta<c_2L^{-4}\) violates (17) after decreasing \(c_2\).
+
+Every eligible surviving block therefore has an entry of modulus at least \(b_N=c_2/(N L^4)\).
+The [matching and rank-three count](../claims/Yin_C_F0373_v1.md#matching) applies with diagonal threshold \(b_N\), strict-edge threshold \(b_N/4\) and cross-edge threshold \(b_N/16\).
+Four diagonal entries with off-diagonal entries smaller than one fourth the diagonal bound would be strictly diagonally dominant, and the same comparison applies to four different matched pairs.
+There remain a positive proportion of the sites as deletion budget, so this gives at least \(cN^2\) strict upper edges with
+\[
+ |G_{ab}(w)|\ge b_N/16,\qquad
+ \|f_a\|,\|f_b\|\le C_\gamma L/\sqrt N,\qquad a,b\notin I_* .
+ \tag{18}
+\]
+On a fixed \(N^{-10}\)-mesh of the unit sphere apply the binomial lower tail to the number of such edges among the marks, taking \(A_0\) large enough for the union bound of cost \((1+2N^{10})^{2N}\).
+If two unit vectors differ by \(N^{-10}\), their \(G\)-matrices differ in norm by \(O(N^{-8})\) on the polynomial guard, and their feature vectors at light sites differ by \(O(LN^{-10})\).
+Therefore every unit \(w\), simultaneously, has at least \(cN\log N\) marked edges as in (18), with the first lower bound halved and the second upper bound doubled.
+The good event sees none of the marked middle signs.
+
+Return to a given completion \(y\) and a given reduced \(x\) in (16).
+The [sparse perturbation bound](../claims/Yin_C_F0373_v2.md#thin-mask) holds uniformly over every completion.
+The unmarked \(Y_0\), conditionally on the marks, also has bounded norm with probability \(1-e^{-cN}\) by the same real-sphere sign-net argument as for \(Z\), now with some coefficients set to zero.
+Hence \(\sup_y\|Y(y)\|\le K'\), using the maximum marked degree for the omitted part.
+The high inverse for the two neighboring completions in (13) has norm at most three.
+Set \(v=W(y)x\).
+Its low coordinates equal \(x\), hence \(\|v\|\ge1\), and \(\|M(y)v\|=\|F(y)x\|\), by applying the unitary \(U^{\mathsf T}\).
+It follows that \(\|Sv\|\ge(7/8)/(\|S\|\|B(y)\|)\).
+With \(\delta'=1/48\), on the established heavy-tail norm guard we thus have \(\|Sv\|\ge cN^{-1/4-3\delta'/2}\) since \(\|B(y)\|\le K'(2\|X\|+K^2)\).
+Take \(w=Sv/\|Sv\|\), however it was selected, and use the simultaneous marked version of (18).
+On each selected edge \(\xi=U_e^{\mathsf T}v\) obeys \(\|\xi\|^2=\|Sv\|^2(\|f_a\|^2+\|f_b\|^2)\), and \(\xi^{\mathsf T}K_e\xi=2\|Sv\|^2 G_{ab}(w)\).
+Consequently \(|\xi^{\mathsf T}K_e\xi|\ge c L^{-6}\|\xi\|^2\) and also \(|\xi^{\mathsf T}K_e\xi|\ge c\|Sv\|^2/(N L^4)\).
+The bound \(6N^{-1/2}\|U_e\|^2\le C N^{-1/3+\delta'}L^2\) is \(o(L^{-6})\) for all these edges.
+Equation (15) holds with the current completion as reference, whichever sign it carries, by interchanging \(+\) and \(-\) if necessary.
+The resulting scalar flip difference is at least \(cN^{-3/2}L^{-4}\|Sv\|^2\ge c N^{-2-3\delta'}L^{-4}\).
+This exceeds \(N^{-9/4}\) for all sufficiently large \(N\) and proves (16).
+
+<a id="rotating-kernel"></a>
+## A moving-kernel obstruction to a scalar inference
+
+A deterministic real symmetric Schur example shows why testing the same vector at both endpoints of a flip does not suffice to bound the new smallest singular value, even with no higher powers of an individual sign in the effective matrix.
+Take \(k\) independent sign coordinates \(y_j\), write \(t=k^{-1}\sum_j y_j\), and first regard the \(y_j\) as real variables.
+Define
+\[
+ F(y)=\begin{pmatrix}1&t\\t&t^2+k^{-2}\sum_j(1-y_j^2)\end{pmatrix}.
+\]
+It is the Schur complement with low block \(\left(\begin{smallmatrix}1&t\\ t&1/k\end{smallmatrix}\right)\), high block \(\operatorname{diag}(-1,1,\ldots,1)\) of size \(k+1\), and coupling whose first column vanishes and whose second column equals \((t,y_1/k,\ldots,y_k/k)^{\mathsf T}\).
+The full matrix is affine in the variables and the high inverse has norm one.
+The effective matrix is affine in each individual \(y_j\), since the individual squares in \(t^2\) cancel.
+At each sign vertex it has rank one with unit kernel vector \(x=(-t,1)^{\mathsf T}/\sqrt{1+t^2}\).
+Every one-coordinate flip has
+\[
+     x^{\mathsf T}(F(y^e)-F(y))x=4/[k^2(1+t^2)]\ge2/k^2 .
+\]
+Nevertheless the neighbor also has an exact null vector obtained by replacing \(t\) by its new value.
+Adding a fixed tiny positive scalar to both low diagonal coordinates preserves the flip comparison and makes every effective least eigenvalue that scalar.
+This example imposes neither the original Wigner pencil nor its sign constraints on the high-dimensional coefficient representation.
+It isolates the remaining problem: a bound for one lifted vector under many genuine two-point sign changes does not yet bound the probability that a different vector gives a small determinant at the new sign vertex.
+
+<a id="isolated-marginal"></a>
+## Marginal probability of an isolated small singular value
+
+The local relative estimates and a block resampling argument do control an actual small singular value when the next one is separated.
+Write \(s_1(M)\le s_2(M)\) for the two smallest singular values of the full complex symmetric \(M=C-iJ\).
+In the original three-color model,
+\[
+        \Pr\{s_1(M)\le N^{-3},\ s_2(M)\ge N^{-1/4}\}=o(1).
+        \tag{19}
+\]
+The estimates are for every sufficiently large dimension and use only the one-size law.
+They do not bound \(\Pr\{s_1(M)\le N^{-3}\}\) when two or more singular values lie below the separation scale.
+
+Use the background-and-mask guards for (18), take \(\delta'=1/48\), and also require \(|I_*|\le N^{2/3}\), which fails with probability \(O(N^{-1/6})\) by its expected size.
+Condition on those background data and every unmarked middle sign, including the guard on \(\|Y_0\|\).
+The marked signs remain independent fair signs.
+Fix any marked completion \(y\) satisfying the event in (19), and choose its own Takagi basis with unit first vector \(v\), in which the full matrix is the diagonal sum \(s\oplus D\), \(s=s_1(M)\le N^{-3}\), \(s_{\min}(D)\ge g=N^{-1/4}\).
+The vector \(v\) and the complementary basis \(U_h\) may depend on \(y\).
+As above \(\|Sv\|\ge cN^{-1/4-3\delta'/2}\); set \(w=Sv/\|Sv\|\).
+Draw a uniform subset \(\mathcal J\) of \(\ell=\lfloor N^{1/200}\rfloor\) distinct marked edges, independently of \(y\), to be refreshed by independent fair signs.
+In particular, given \(y\), this draw does not depend on the adaptive choice of \(v\).
+
+Let \(\epsilon_0=1/100\).
+Except on \(O(\ell(N^{-1/3}+N^{-2\epsilon_0})+1/\ell)\) conditional probability in this draw, all selected endpoints are light and satisfy \(\|f_a\|\le L N^{\epsilon_0}/\sqrt N\), and at least \(c'\ell\) selected edges satisfy the stronger bounds (18).
+Indeed, on the light sites \(\sum\|f_a\|^2\le C L^2\), so there are at most \(CN^{1-2\epsilon_0}\) light sites violating the looser norm bound.
+The maximum marked degree \(O(\log N)\) and marked count comparable to \(N\log N\) imply the claimed exceptional endpoint probability uniformly for this \(w\).
+By (18) a fixed positive fraction of the marked edges are strong, so the hypergeometric variance bound and Chebyshev give the stated \(O(1/\ell)\) failure for the strong count.
+
+Fix such a draw.
+For any refreshed signs, write
+\[
+        H=M(y')-M(y)=\sum_{e\in\mathcal J}a_e U_eK_e U_e^{\mathsf T},
+        \qquad a_e=(y'_e-y_e)/\sqrt N .
+\]
+The common light-endpoint bound gives
+\(\sum_e\|U_e\|^2\le C\ell N^{1/6+\delta'}L^2\) and
+\(\|H\|\le C\ell N^{-1/3+\delta'}L^2=o(g)\).
+Thus in the chosen adaptive basis the complementary block \(D'=D+U_h^{\mathsf T}H U_h\) has inverse norm at most \(2/g\), uniformly over all refreshed signs.
+Its scalar Schur complement is
+\[
+ s+\sum_{e\in\mathcal J}a_e\,\xi_e^{\mathsf T}K_e\xi_e
+       -(U_h^{\mathsf T}Hv)^{\mathsf T}(D')^{-1}U_h^{\mathsf T}Hv ,
+       \qquad \xi_e=U_e^{\mathsf T}v .
+ \tag{20}
+\]
+For the remainder put \(b_*=\|Sv\|^2 N^{-3/2}L^{-4}\).
+The selected endpoint bounds give \(\sum_e\|\xi_e\|^2\le C\ell\|Sv\|^2 L^2 N^{-1+2\epsilon_0}\).
+Using the block matrix with columns all the \(U_e\), its squared norm is at most \(\sum_e\|U_e\|^2\), and \(\max_e|a_e|\le2/\sqrt N\).
+The remainder in (20) is therefore at most
+\[
+ \frac{8}{Ng}
+        \Big(\sum_e\|U_e\|^2\Big)\Big(\sum_e\|\xi_e\|^2\Big)
+ \le C b_*\,\ell^2 N^{-1/3+\delta'+1/4+2\epsilon_0} L^8=o(b_*).
+ \tag{21}
+\]
+Here \(2/200+1/48+2/100<1/12\).
+The complementary block change and off-diagonal coupling are both \(o(g)\).
+The triangular elimination of this coupling has both factor inverse norms bounded by two, since \(\|(D')^{-1}U_h^{\mathsf T}Hv\|=o(1)\).
+Consequently \(s_1(M(y'))\le N^{-3}\) implies that the scalar Schur complement has modulus at most \(4N^{-3}\), since \(g/2\gg N^{-3}\).
+The lower bound on \(\|Sv\|\) gives \(N^{-3}=o(b_*)\).
+
+All strong selected edges have \(|\xi_e^{\mathsf T}K_e\xi_e|/\sqrt N\ge c b_*\).
+The linear part of (20) is an affine function of the \(\ell\) independent newly drawn signs with these coefficients fixed at the original \(y\).
+If the new configuration has small \(s_1\), this linear form must have modulus \(o(b_*)\), by (21) uniformly in the new signs.
+Take real or imaginary parts, keeping at least half the strong coefficients in the same component of magnitude at least \(cb_*/\sqrt2\).
+After conditioning on the other signs and reflecting coefficient signs as needed, the interval preimage is an antichain, of conditional probability \(O(\ell^{-1/2})\).
+Uniformly for every original \(y\) in (19), averaging the good and exceptional choices of \(\mathcal J\) thus gives conditional probability \(O(N^{-1/400})\) that the refreshed configuration has \(s_1\le N^{-3}\).
+
+Write \(A\) for the event in (19) and \(p=\Pr(A\mid\text{frozen information})\).
+Given \(\mathcal J\) and all original signs outside it, the old and refreshed configurations are independent samples from the same conditional law.
+Their joint probability of \(A\), conditional only on the frozen information, is at least \(p^2\) by Jensen.
+The bound starting from any old \(y\in A\) makes that joint probability at most \(p\,O(N^{-1/400})\).
+Thus \(p=O(N^{-1/400})\) on the good frozen information.
+Its exceptional probability is \(o(1)\), proving (19).
+The proof uses the actual complementary inverse after refreshing several signs together; a fixed-direction test alone would not give this marginal.

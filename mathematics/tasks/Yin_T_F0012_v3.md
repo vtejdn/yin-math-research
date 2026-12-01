@@ -157,6 +157,7 @@ For every fixed integer \(q\ge2\), the [unequal-volume principal trims](../claim
 The argument verifies a selected-channel gain condition without a full right directional floor.
 Its extension to an arbitrary polynomial and to the full complex-input contract remains open.
 For \(P=[x,y]x\) on two independent real sign Wigner matrices with identically zero diagonals, the [three-direction principal trims](../claims/Yin_C_F0367_v2.md#decision-commutator-trims-reviewed) and the [terminal determinant theorem](../claims/Yin_C_F0362_v5.md#decision-commutator-terminal-reviewed) give full-sequence almost-sure local planar \(L^1\) convergence of the ordinary potentials and weak convergence to the free Brown measure under every cross-size coupling.
+The [real finite-variance extension](../claims/Yin_C_F0362_v6.md#decision-real-commutator-reviewed) gives both limits and the summable integrated bottom-log deviations for this cubic under any two real input laws in the contract, including different upper laws and arbitrary admissible diagonal laws.
 
 The separately authorized [matrix-valued affine-pencil Task F0013](Yin_T_F0013_v1.md#contract) and [scalar-valued polynomial Task F0014](Yin_T_F0014_v1.md#contract) study normalized determinant upper-limit equalities under the same fixed-law finite-variance model.
 The matrix question is sufficient for the scalar question through exact linearization.

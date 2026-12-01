@@ -90,5 +90,6 @@ A counterexample to the full limsup would require a fixed deficit in the ordinar
 The [fixed-point interpolation theorem](../claims/Yin_C_F0365_v3.md#decision-entry-law-arc-reviewed) keeps \(2\) and \(i\) fixed while varying the first law from signs to the power-law input at \(t=1\).
 It gives the required limsup outside a deterministic polar set of \(t\), and leaves membership of \(1\) unresolved.
 At \(t=1\), the [exact exclusion and sign estimates](../claims/Yin_C_F0373_v1.md#decision-original-sign-reviewed) rule out an eigenvalue at \(i\) on every realization and give conditional concentration for each direction measurable from \(X,Z\).
-To handle a direction selected by the full matrix, [leave out a sparse set of middle signs](../drafts/Yin_D_F0047.md#thin-mask) before selecting a trial space.
-Test whether the remaining vector bound survives the projection in the Schur complement, including the contribution in the complementary space that can cancel a small residual.
+The [sparse-sign theorem](../claims/Yin_C_F0373_v2.md#decision-frozen-sign-reviewed) controls even a completion-dependent direction inside the entire small singular space chosen from the frozen matrix.
+The complementary component can cancel its residual in the completed matrix.
+Use the [finite change of its Schur complement](../drafts/Yin_D_F0047.md#mixed-flip) to test whether resampling changes the small singular value itself.

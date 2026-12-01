@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the projected-column and independent-panel estimates beyond fair signs, and test the two-repeated-color quartic on its original columns. |
+| priority | For the repeated-color quartic, test the actual projected columns and the determinant comparison needed after the five-channel trim. |
 | parent | [Ordinary cyclic shifts](Yin_S_F0035.md#route) |
 
 <a id="projected-sign-columns"></a>
@@ -24,7 +24,7 @@ author: Yin
 For \([x,y]x\), condition on both old principal blocks and use their near-kernel frames \(U,V\).
 The [explicit incoming and outgoing observations](../drafts/Yin_D_F0045.md#cubic-physical-columns) depend on the same pair of fresh sign columns.
 The [principal-trim proof](../claims/Yin_C_F0367_v2.md#argument) obtains the gain on the original signs by keeping three incoming and three outgoing directions and bounding the two projected volumes on the same event.
-For other entry laws, test the [oversampled subspace estimate](../claims/Yin_C_F0196_v5.md#restricted-small-ball) on the corresponding old-measurable spaces and check which panels retain independent entries after conditioning.
+The [real-law proof](../claims/Yin_C_F0362_v6.md#panels) allows arbitrary centered admissible real diagonals and checks the physical corners and Fourier estimates with two moments for the original upper entries.
 Subsequent compressions require a fresh measurability check.
 If the panel estimate does not apply, the [arithmetic alternative](../drafts/Yin_D_F0045.md#a-conditional-multi-panel-estimate) requires a Gram bound and a least common denominator bound for the actual differenced coefficients, with enough probability decay after differencing.
 Resume the correlated-product disk test when there is a lower bound for the original near-kernel overlap with \(3A+B\) that controls the determinant somewhere in the disk.
