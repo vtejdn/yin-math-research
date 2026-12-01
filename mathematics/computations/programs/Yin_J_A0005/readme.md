@@ -96,3 +96,43 @@ Thus the residue test is nonvacuous on actual common-character inputs passing th
 Dependent first residues are not a sufficient chain certificate: the pair `ACB`, `cab` passes the cubic, has residue rank five, and has nonzero adjoint determinant at \(s=t=\theta\).
 The unbounded word problem, all longer supports, and a complete characterization of degree-one chains remain outside this finite run.
 The pole/flag argument and a hand-checkable independent-residue example are retained in [the fixed pole and residue argument](../../../claims/Yin_C_A0110_v8.md#argument).
+
+## Separate five-label normality probe
+
+[normality_probe.py](normality_probe.py) tests only the fixed support \(S=\{a,a^{-1},b,b^{-1},b^2\}\), whose seven-letter normal forms are `a,A,b,B,F`.
+It reuses the same exact normalizer and changes neither `verify.py` nor `flag_probe.py` or their prior scopes.
+The coefficient variables \(z_i,w_i\) are independent while constructing polynomial identities; the intended complex specialization is \(w_i=\overline{z_i}\), with all five \(z_i\ne0\).
+The tested expressions are \(H=[D_z,D_w^\dagger]\) and \(E=\operatorname{ad}_{D_z}^3(D_w^\dagger)\), as in [C95 v2](../../../claims/Yin_C_A0095_v2.md#a-finite-certificate-without-characters).
+
+Run with Python 3.10 or later and assertions enabled:
+
+~~~text
+python -B mathematics/computations/programs/Yin_J_A0005/normality_probe.py
+~~~
+
+No third-party packages or pre-existing output are required.
+The default replaceable output is `mathematics/computations/outputs/Yin_J_A0005/normality_probe.json`, derived from the program location; an explicit `--output` is also supported.
+This output retains the exact 175-column \((3,1)\) monomial basis, the 25-column \((1,1)\) basis, every nonzero integer row of \(E,H\), the actual group normalizations used, and the selected certificate with all occurrences at its output word.
+Indices in the output are zero-based, in the label order `a,A,b,B,bb`.
+An \(E\)-basis element is encoded by its five \(z\)-exponents and the index of its single \(w\)-factor.
+Arithmetic is over the integers throughout; no finite characteristic or floating-point threshold is used.
+
+The completed run collected 2500 expanded \(E\)-occurrences into 326 nonzero group rows, and fifty \(H\)-occurrences into sixteen nonzero rows.
+It found 126 nonzero monomial \(E\)-rows.
+The first selected certificate is the row at `D`, meaning the group element \(d^{-1}\), with exact coefficient
+\[
+                  E_{d^{-1}}=z_{a^{-1}}^2z_{b^2}w_b.
+\]
+All three occurrences at this output have the literal word `bbAAB`; the two other contributions have coefficients \(3\) and \(-3\) on the same second monomial and cancel.
+The identification `bbAAB = D` also follows from \(d=ba^2b^{-2}\).
+
+The program independently reconstructs all polynomial rows by three successive sparse commutators, normalizing intermediate products, and checks equality with the collected four-term binomial expansion.
+It also reconstructs the selected row from all its contributing occurrences and from the recursive result.
+These are implementation self-checks, not an independent mathematical review.
+
+After the genuine-adjoint specialization this coefficient is \(c_{a^{-1}}^2c_{b^2}\overline{c_b}\ne0\) for every coefficient vector of the specified full support.
+Hence no such element satisfies the triple relation at all: the normality implication on this full support is vacuous.
+The calculation stopped at this certificate, as assigned.
+Quadratic multiplier row-space tests, proper support faces, real-adjoint or Groebner solving, and enlarged supports were not run.
+The result excludes this fixed full-support normality candidate; it neither proves the domain conjecture nor excludes arbitrary finite annihilators of every element on these labels.
+The exact result and its scope are retained in [the fixed five-term coefficient identity](../../../claims/Yin_C_A0095_v3.md#argument).

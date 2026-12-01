@@ -13,15 +13,32 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Reserve for a finite coefficient certificate on an ungraded support or an actual finite adjoint orbit supplied by a modular lift. |
+| disposition | active |
+| priority | Primary A0002 test: exact quadratic-multiplier certificates on the inverse-closed six-label support a, inverse a, b, inverse b, b squared and its inverse. |
 
 ## Current allocation
 
-This equivalent normality formulation is retained without an independent current allocation.
-The extreme-layer results do not settle supports with no useful real character, and the general finite-trace argument permits the matrix-type nilpotent obstruction.
-Resume with a concrete coefficient or orbit condition from the [characteristic-transfer route](Yin_S_A0009.md#current-allocation) that can be checked without assuming the domain conclusion.
-A further equivalent normality test by itself does not change that allocation.
+The [five-label obstruction](../claims/Yin_C_A0095_v3.md#statement), independently checked in [R269](../audits/reviews/Yin_R_A0269_v1.md#whole-finding), completes the preceding exact-support test.
+The triple commutator has coefficient \(c_{a^{-1}}^2c_{b^2}\overline{c_b}\) at \(d^{-1}\), so its premise cannot hold on that full support.
+This is a vacuous normality implication, not a classification of arbitrary finite annihilators.
+
+One researcher now tests the inverse-closed support \(S=\{a,a^{-1},b,b^{-1},b^2,b^{-2}\}\) in the same actual Gardam group of C105 and C108.
+The support generates that group and admits no nonzero real character; the two defining exponent rows \((5,-2)\) and \((1,8)\) have determinant \(42\).
+The quartic expansion includes the actual relator equality \(aba^2=b^2a^{-2}b\), so this is not a free-word calculation.
+Full-support selfadjoint elements now satisfy the triple relation, giving a nonempty premise and an exact control for the coefficient calculation.
+
+Use the [character-free coefficient test](../claims/Yin_C_A0095_v2.md#a-finite-certificate-without-characters), keeping all 336 bidegree-\((3,1)\) monomials and all 5184 uncollected triple-commutator occurrences.
+Check the full integer expansion against recursive commutators and the selfadjoint control.
+For each nonzero self-commutator coefficient, test its 21 quadratic unstarred multipliers against the rational span of the triple-commutator coefficients.
+Retain exact coefficient identities or a precise row-space obstruction, not only numerical ranks.
+One successful monomial multiplier for each nonzero self-commutator coefficient suffices on full support; failure of another multiplier is not failure of that sufficient criterion.
+
+A successful certificate proves normality for this whole exact-support family with the usual adjoint.
+It does not exclude arbitrary finite annihilators of every element on that support or automatically cover coefficient faces.
+A failed linear certificate is not a genuine-adjoint solution: any later candidate must satisfy \(w_i=\overline{z_i}\) and be checked in the actual group ring.
+Only a verified nonnormal triple-commutator solution, followed by its explicit nonzero nilpotent and vanishing power, would produce a finite complex counterexample.
+Stop this six-label calculation at its exact return before enlarging the support or invoking a nonlinear or Groebner solver.
+The [characteristic-transfer route](Yin_S_A0009.md#current-allocation) retains its unproved actual-image and source-tuple requirements.
 
 For the usual adjoint and \(\partial_D X=[D,X]\), [C_A0095](../claims/Yin_C_A0095_v1.md#statement) proves that the fixed torsion-free group ring is a domain exactly when every \(D\) with \(\partial_D^3(D^*)=0\) is normal.
 The factorial commutator estimate becomes exact nilpotence after restriction of scalars and passage to an integral matrix group ring.

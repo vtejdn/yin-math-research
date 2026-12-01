@@ -13,8 +13,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Primary A0002 allocation: reassess actual complex product-table and residual-word mechanisms after the bounded first-residue probe. |
+| disposition | paused |
+| priority | Defer residual chain and modular-lift work until a new actual structural input or a verified collected source tuple is available; S10 has the current concrete test. |
 
 ## Current allocation
 
@@ -54,9 +54,10 @@ The [bounded J5 probe](../computations/programs/Yin_J_A0005/readme.md#separate-c
 It supplies no new finite-annihilator support coverage.
 
 Stop the first-residue sufficiency branch and do not expand the same word list as a substitute for a new mechanism.
-A bounded agent-S comparison now rechecks the full complex zero-divisor contract against the actual integral-lift/product-table, commutator and residual-word routes.
-Its next selected test must specify an actual group, support and coefficient input and explain how either outcome changes the mathematical allocation.
+The bounded comparison selected the [five-label characteristic-zero commutator test](Yin_S_A0010.md#current-allocation) as the current A0002 investigation.
+It has an actual finite group input and an exact coefficient calculation, whereas the modular branch still lacks a selected collected source tuple and the residual chain branch lacks a new actual-image bridge.
 A higher-jet reformulation alone is insufficient: v5 already gives finite exact systems over the rational center.
+Reopen this route for a structural restriction on the remaining actual words, a genuinely surviving input that discriminates a stronger test, or a validated source tuple with its complete product data.
 The actual residual degree-one implication and the chains of degrees two and three remain open, and the Gardam subproblem does not replace the full Task.
 
 The modular-lifting direction resumes only with collected factors, their actual product table and the residual element of one fixed integral lift.

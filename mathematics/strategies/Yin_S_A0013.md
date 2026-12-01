@@ -15,12 +15,12 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Focused A0003 investigation: test the full three-term coordinate freedom on mixed cyclic residuals, retaining the actual character and nonmembership constraints. |
+| priority | Test arbitrary finite-rank recovery from finite cyclic-coset tensor legs through a saturated rational submodule; retain the exact boundary of denominator changes. |
 
 ## Current allocation
 
 The completed finite-rank criterion and the [finite complex rank test](../claims/Yin_C_A0171_v1.md#statement) remain established tools.
-The current allocation concerns a structural extension of [subgroup fractions](../claims/Yin_C_A0193_v1.md#statement), not another equivalent formulation of regularity.
+The subgroup-fraction investigation starts from [C193 v1](../claims/Yin_C_A0193_v1.md#statement); the next allocation tests a module condition on its original tensor interface.
 Fix a torsion-free group, a nontrivial cyclic subgroup \(H=\langle h\rangle\), and \(B=\mathbb C(h)\).
 Allow arbitrary finite witness rank on the subgroup generator and total rank at most three on the remaining labels.
 For each occupied external label \(g\), retain the explicit hypothesis that every nonzero element of \(B+gB\) and \(B+Bg\) is an affiliated unit.
@@ -68,10 +68,18 @@ A common right basis change of the third plane does not alter the multipliers.
 A degree-four conjugate cross-ratio shows why arbitrary mixed cyclic coefficients cannot always be reduced to the single-term case by that entire fixed-pair action.
 This is not a realized nonmember witness and does not exclude moves mixing in the third plane.
 
-One researcher now tests that remaining freedom when all three labels equal \(g\) and the actual character exists.
-First derive the common normalization forced by all three nonunit fractional differences, then retain the original simultaneous-coordinate equations when writing the full \(\operatorname{GL}_3(C_g)\) and conjugate-dual action.
-A small commensuration-index case is a feasibility test, not a change of the Task contract.
-Return an original-witness subcase, an exact new orbit restriction, or a concrete obstruction; do not infer realization of a nonmember from an abstract cyclic-field example.
+The [full three-term theorem](../claims/Yin_C_A0193_v8.md#statement), independently checked in [R268](../audits/reviews/Yin_R_A0268_v1.md#three-term-mechanism-and-index-two-recovery), completes that coefficient-orbit test.
+For all three external labels equal to \(g\), the actual character and either cyclic-field index at most two force original-witness recovery, without the local scalar-injectivity hypothesis.
+In general, a legal coupled change removes a factor or creates an endpoint intersection exactly when one of the four specified coefficient-span dimensions is at most two.
+If all four dimensions are three, this entire coordinate mechanism cannot produce that outcome; it does not exhibit a nonmember or establish the simultaneous nonunit constraints.
+Further arbitrary searches within that same orbit are deferred.
+
+One researcher now tests a different use of the cyclic subgroup at arbitrary finite witness rank.
+Let \(H_2=\ell^2(H)\), \(B_2=H_2\cap\mathbb C(h)\), and test whether \(H_2/B_2\) is flat over \(\mathbb C[H]\).
+Combine its induced quotient module with the [finite-coset embeddings](../claims/Yin_C_A0370_v1.md#the-induced-modules-are-the-stated-subspaces) to test whether an actual tensor boundary with all first legs in \(H_2\mathbb CG\) and all second legs in \(\mathbb CGH_2\) forces the detected element into \(D_G\).
+The finite-coset condition applies to the actual affiliated tensor factors after outer denominators.
+It is not assumed to survive conversion from arbitrary original bounded witnesses.
+Check that conversion separately and return either exact recovery under the stated condition or a precise failure; do not promote a module condition to unrestricted removal.
 The two-equal-label case with a different third label, the no-character cases, arbitrary witness rank and complete removal of the local condition remain open.
 
 The [cyclic-edge route](Yin_S_A0005.md#current-allocation) owns the separate expected-support and Hardy-defect investigation.
