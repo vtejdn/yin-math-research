@@ -13,8 +13,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Main A0001 investigation: test finite-state elimination toward cyclic-subgroup descent in the four-cycle obstruction, retaining its scalar-injectivity and path-intersection hypotheses. |
+| disposition | paused |
+| priority | Defer new pencil work after the finite row-elimination obstruction; retain the complete three-identity certificate and reopen for a specific additional finite-coefficient mechanism. |
 
 ## Current allocation
 
@@ -34,23 +34,24 @@ The retained actual projection example satisfies all three limiting equations an
 These results identify a sharper finite test and the information that the projection limit loses; they do not prove a sublinear bound or exclude a new group configuration.
 
 The mechanism comparison found no supported route to a universal sublinear inverse-Gram bound.
-Keep that certificate as a tool and select a short finite-realization test instead.
-In the [four-cycle obstruction](../claims/Yin_C_A0266_v3.md#statement), retain the explicit scalar regular injectivity assumption and examine the case of a cyclic common path subgroup.
-Eliminate the tree parts of the actual endpoint relation graphs, then test whether the remaining states yield a nonzero single-sided group-ring denominator relation for the relevant projection.
-Such a relation would permit direct coset separation onto the cyclic subgroup; its production, not that elementary consequence, is the unproved step.
+The short finite-realization test selected afterward has now returned a decisive [row-elimination obstruction](../ledger/Yin_L_A0081_v2.md#scope-and-conclusion), independently checked in [R_A0258](../audits/reviews/Yin_R_A0258_v1.md#no-finite-scalar-row-elimination-at-the-surviving-core).
+At every surviving four-cycle core under the retained scalar-injectivity hypothesis, the necessary free column faces force both relevant principal-left-ideal intersections to be zero.
+Thus finite row combinations cannot clear the first mixed inverse or isolate a residual scalar variable, even with arbitrary ambient mixed relations or an additional cyclic-intersection hypothesis.
+Stop that search: its missing multiplier is proved not to exist at this scope.
+This changes the allocation because the proposed denominator relation, rather than its elementary cyclic-coset consequence, was the intended new input.
 
-This test must preserve every actual mixed relation and must not assume a free-amalgam normal form or rationality of the unknown projection.
-Reuse the [free-group descent](../claims/Yin_C_A0169_v1.md#statement) and [character-detected abelian descent](../claims/Yin_C_A0190_v1.md#statement) where applicable, and retain the [failure of unrestricted denominator clearing](../claims/Yin_C_A0353_v1.md#statement).
-Return an actual relation, a precise point where finite elimination stops, or a determination that the selected case is already covered.
-If the required step again assumes a spectral gap or the desired division property, stop this short branch rather than relabel that premise.
-The original all-group Task remains unchanged; the conditional four-cycle test does not cover every possible failure of scalar injectivity.
+Defer further work on this route while retaining the complete original pencils, all three identities and their coordinate maps.
+Reopen for a specified new mechanism using the second full pencil or actual finite coefficients outside that row module, or for an actual torsion-free candidate realizing the whole obstruction.
+A new scalar gap assumption, another fixed heat inequality or an untracked transfer of the original anchor to a Schur kernel does not meet that condition.
+The [free-group descent](../claims/Yin_C_A0169_v1.md#statement), [character-detected abelian descent](../claims/Yin_C_A0190_v1.md#statement) and [existing no-clearing example](../claims/Yin_C_A0353_v1.md#statement) retain their separate scopes.
+The failure of this mechanism neither refutes the all-group Task nor removes the unresolved scalar-injectivity cases.
 
-The [cyclic graph-support investigation](Yin_S_A0005.md#current-allocation) is the independent secondary allocation.
+The [cyclic graph-support investigation](Yin_S_A0005.md#current-allocation) now receives the active A0001 research allocation.
 The [deformation branch](Yin_S_A0012.md#current-allocation) is held for a specified corner question, and the two shared routes [S_A0008](Yin_S_A0008.md#current-allocation) and [S_A0011](Yin_S_A0011.md#current-allocation) are deferred for both Tasks.
 The noncyclic order-twenty second pivot remains a residual input, not a third independent campaign or a replacement for the all-input argument.
 The [Brown time-chain theorem](../claims/Yin_C_A0347_v7.md#statement) remains available under its integral determinant and coefficient hypotheses; the missing mixed-inverse atom exclusion is not assumed.
-Proof remains the main direction because the joint equations have excluded configurations passing the earlier tests.
-Testing the proposed structural restriction adversely is part of that investigation; another known-good calibration alone will not justify extending it.
+The complete-pencil obstruction remains available to a future refutation attempt, but no actual torsion-free realization satisfying its required regular ranks has been supplied.
+The active support investigation tests a different missing algebraic object on an actual noncentral input; its outcome will decide whether that proof mechanism merits further investment.
 
 ## Rank-one commutator sums in the regular representation
 

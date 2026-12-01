@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Primary A0002 investigation: analyze polynomial kernel chains of the actual singular adjoint pencil after excluding a common trace-zero kernel by word localization. |
+| priority | Primary A0002 investigation: test whether the degree-one centralizer relation forces dual compatibility for actual words, then address the remaining chains of degree two or three. |
 
 ## Current allocation
 
@@ -30,11 +30,16 @@ The [rational refinement and actual-word theorem](../claims/Yin_C_A0110_v4.md#st
 That localization makes the intersection of the actual image with the centralizer of any constant irreducible cubic element trivial.
 Consequently an actual pair satisfying the cubic condition is noncommuting and its two trace-zero adjoint operators have no common nonzero kernel vector.
 
-The next investigation therefore concerns a singular adjoint pencil with no common kernel, not the common-centralizer degeneracy of the ambient examples.
-One researcher should retain the same actual words, localized coefficient ring and reduced coefficient ratio while analyzing the minimal polynomial kernel chains.
-Check what the chain endpoints in the two centralizers and the intermediate recurrence force before searching more word pairs.
-A useful return is an additional actual-word restriction, a valid implication to dual compatibility, or a realized limitation of that chain argument.
-Singularity of a pencil does not by itself imply a common kernel, and an abstract matrix chain supplies no realization by Gardam words.
+The [independently reviewed short-chain theorem](../claims/Yin_C_A0110_v5.md#statement) bounds a shortest polynomial kernel vector by degree three, and by degree two in generic rank six.
+Degree one is exactly a dependence among the three trace-zero centralizer planes of the actual words \(V,U,U^{-1}V\), tested by six explicit vectors over the original rational center.
+This reduces the possible chain lengths without bounding the group-word lengths or proving nonsingularity.
+The proof is self-contained; the uninspected For75 original remains a source-comparison follow-up rather than an adopted theorem.
+
+One researcher now tests whether that degree-one relation under the original cubic and actual-word constraints forces the coupled scalar condition.
+Retain the same words, localized coefficient ring and reduced coefficient ratio; check ambient countermodels before treating an algebraic identity as an actual-image theorem.
+If the degree-one case is resolved, proceed to the length-two recurrence and then the remaining length-three case.
+A useful return is a genuine exclusion, an additional actual-word restriction, or a realized limitation of that proposed implication.
+An endpoint vector is not itself an actual group image merely because it centralizes an actual word, and no constant-field centralizer exclusion applies without its full hypotheses.
 
 The modular-lifting direction resumes only with collected factors, their actual product table and the residual element of one fixed integral lift.
 Apply the [sofic residual and amenable-coset criteria](../claims/Yin_C_A0039_v3.md#statement) to that input first.

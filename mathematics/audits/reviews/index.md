@@ -243,6 +243,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0253](Yin_R_A0253_v1.md#rational-recovery-and-pair-subgroup-criterion) | Independent review of external-label recovery and the pair-subgroup criterion | [v1](Yin_R_A0253_v1.md) |
 | [Yin_R_A0254](Yin_R_A0254_v1.md#three-identities-and-the-observable-inverse-gram) | Independent review of the three-identity observable inverse Gram and its analytic boundary | [v1](Yin_R_A0254_v1.md) |
 | [Yin_R_A0255](Yin_R_A0255_v1.md#whole-finding) | Independent review of actual-word localization, constant-field centralizers and the rational ambient pair | [v1](Yin_R_A0255_v1.md) |
+| [Yin_R_A0256](Yin_R_A0256_v1.md#whole-finding) | Independent review of shortest polynomial kernel chains, three centralizer planes and exact finite systems for the actual Gardam pencil | [v1](Yin_R_A0256_v1.md) |
+| [Yin_R_A0257](Yin_R_A0257_v1.md#legal-change-conditional-elimination-and-exact-model) | Independent review of legal repeated-label changes, the sufficient root condition and exact finite-window model limits | [v1](Yin_R_A0257_v1.md) |
+| [Yin_R_A0258](Yin_R_A0258_v1.md#no-finite-scalar-row-elimination-at-the-surviving-core) | Independent review of the finite row-elimination obstruction at the surviving four-cycle core | [v1](Yin_R_A0258_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

@@ -85,7 +85,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_L_A0078](Yin_L_A0078_v1.md) | A rational kernel projection whose polynomial annihilators have unbounded widths | [v1](Yin_L_A0078_v1.md) |
 | [Yin_L_A0079](Yin_L_A0079_v1.md) | Obstructions to group-algebra denominators and least-norm finite-rank witnesses | [v1](Yin_L_A0079_v1.md) |
 | [Yin_L_A0080](Yin_L_A0080_v1.md) | Fourier multipliers on rational elements and on a two-column kernel projection | [v1](Yin_L_A0080_v1.md) |
-| [Yin_L_A0081](Yin_L_A0081_v1.md) | A Schur kernel boundary and two-sided multiplication by group-ring elements | [v1](Yin_L_A0081_v1.md) |
+| [Yin_L_A0081](Yin_L_A0081_v2.md) | Schur kernel boundaries, two-sided multipliers and the finite row-elimination obstruction at a surviving four-cycle core | [v1](Yin_L_A0081_v1.md), [v2](Yin_L_A0081_v2.md) |
 | [Yin_L_A0082](Yin_L_A0082_v1.md) | Complex Atiyah integrality for the lifted triangle examples | [v1](Yin_L_A0082_v1.md) |
 | [Yin_L_A0083](Yin_L_A0083_v1.md) | Original-group calibrations of the order-twenty-six homology obstruction | [v1](Yin_L_A0083_v1.md) |
 | [Yin_L_F0001](Yin_L_F0001_v1.md) | Original normal polynomial-domain contract comparison | [v1](Yin_L_F0001_v1.md) |

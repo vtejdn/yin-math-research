@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Focused A0003 investigation: seek a valid elimination for repeated labels and equal overgroups without assuming division of the enlarged subgroup. |
+| priority | Focused A0003 investigation: determine the actual conjugation field and test root solvability for legal repeated-label changes on original three-term witnesses. |
 
 ## Current allocation
 
@@ -37,15 +37,20 @@ Thus its generated division closure determines the one-generator overgroup of th
 The same result reuses the one-external-rank theorem to remove the intersection assumption from the pair-subgroup sufficient condition: any pair whose generated subgroup has division closure a division ring already gives recovery.
 Torsion-freeness and the original binomial assumptions still do not supply that division property.
 
-One researcher should now focus on repeated labels or equal overgroups that survive this screen.
-Determine whether the stated binomial hypotheses control differences of the two simultaneous nontrivial fractions, or permit a valid elimination preserving the original complex witness ranks.
-The [coefficient-change obstruction](../claims/Yin_C_A0193_v2.md#repeated-labels-and-a-failed-change-of-coefficients) continues to prohibit arbitrary balanced-coefficient recombination.
-A useful return must add an exact implication or identify a countermodel to a proposed mechanism with its actual representation scope.
-If the required additional hypothesis simply assumes division of the whole enlarged subgroup, use the existing theorem instead of treating it as a new bridge.
+The [legal coefficient-change theorem](../claims/Yin_C_A0193_v4.md#statement), independently reviewed in [R_A0257](../audits/reviews/Yin_R_A0257_v1.md#legal-change-conditional-elimination-and-exact-model), now supplies a valid original-witness operation.
+Its coefficient lies in \(C_g=B\cap gBg^{-1}\), with the second coefficient transformed by actual conjugation; finite subgroup-boundary corrections preserve the external complex rank budget.
+The constrained graph-matrix determinant gives a sufficient elimination criterion, but no root is known for every admissible witness.
+The accompanying model excludes a uniform fixed finite moment window only; it is noncanonical, its expression depends on the window, and its short difference is zero or an affiliated unit in every actual torsion-free regular representation.
+
+One researcher now determines the true conjugation field from cyclic subgroup intersections and commensuration, and tests the determinant equation on original repeated-label witnesses.
+Extract the compatibility conditions imposed on their graph matrix before using a rootless abstract matrix as an obstruction.
+The [earlier arbitrary-coefficient failure](../claims/Yin_C_A0193_v2.md#repeated-labels-and-a-failed-change-of-coefficients) continues to exclude unrestricted balanced recombination.
+A useful return must extend an actual original-group case, identify a new witness restriction, or refute a proposed mechanism at a demonstrated attainable scope.
+Do not replace root solvability by division of the enlarged subgroup or by a root in an unrelated algebraic extension.
 A positive result at this scope would extend the covered witness class, not settle arbitrary witness rank or general division-closure descent.
 
 The [cyclic-edge route](Yin_S_A0005.md#current-allocation) owns the separate expected-support and Hardy-defect investigation.
-The [Atiyah main route](Yin_S_A0004.md#current-allocation) excludes a complete traceless system; an exclusion for one of its outputs is not a rational recovery theorem here.
+The [retained Atiyah pencil route](Yin_S_A0004.md#current-allocation) seeks to exclude a complete traceless system; an exclusion for one of its outputs is not a rational recovery theorem here.
 Further constant-term, moment or angular reformulations are deferred unless they construct an object missing from this argument.
 A main counterexample investigation requires an actual torsion-free candidate and a nonmembership test for its whole division closure; the retained torsion examples and conditional lamp constructions supply neither.
 

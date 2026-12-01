@@ -14,11 +14,14 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Secondary A0001 investigation: determine the expected graph support for the retained noncentral cyclic-edge input and identify an actual Hardy-defect or edge-relation certificate. |
+| priority | Primary A0001 investigation: determine the expected graph support for the retained noncentral cyclic-edge input and identify an actual Hardy-defect or edge-relation certificate. |
 
 ## Current allocation
 
-One researcher should retain the complete original kernel graph and its edge restriction throughout this investigation.
+One researcher retains the complete original kernel graph and its edge restriction throughout this investigation.
+This is the active A0001 allocation after the [finite row-elimination test](../ledger/Yin_L_A0081_v2.md#scope-and-conclusion) ruled out the selected clearing step in S_A0004.
+Choose the two finite generating sums explicitly, test degenerate support relations first, and determine the edge orthogonal complement from the original graph and the actual amalgam normal form.
+An abstract positive projection or a new proof of the already known row rank supplies no expected-support certificate.
 Use the [retained property-(T) vertex input](#cyclic-edge-support-through-a-regular-group-action), whose positive nullity prevents an empty-kernel calibration, to distinguish full expected support, support fixed by edge Laurent relations, and the genuinely unresolved case.
 In the last case the [Hardy criterion](../claims/Yin_C_A0120_v1.md#statement) asks for finite ordinary dimension of the actual off-support image, not decay of the expected projection's entries.
 The first unsupported step is a certificate for that dimension or the support on this actual input.
