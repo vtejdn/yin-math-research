@@ -113,6 +113,6 @@ The [mixed-axis theorem](../claims/Yin_C_F0362_v14.md#decision-anisotropic-mixed
 The [radial separation proof](../claims/Yin_C_F0362_v18.md#decision-radial-original-reviewed) now covers the two-factor family for the complete original input model, and gives a coefficient-open ordered family uniform over the laws.
 The [full complex ordered theorem](../claims/Yin_C_F0362_v20.md#decision-complex-rectangle-reviewed) covers every nonzero highest corner and reversed-word coefficient in total degree at least three.
 The [genuine diagonal comparison](../claims/Yin_C_F0362_v22.md#decision-true-diagonal-quadratic-reviewed) resolves the total-degree-two case with both mixed words present.
-Investigate a single mixed word with an affine drift, then determine which further word orderings can be observed through the actual rows.
+The [single mixed word theorem](../claims/Yin_C_F0362_v23.md#decision-one-sided-product-reviewed) includes an arbitrary complex affine part. Test ordered products of three or more independent colors and two-color polynomials involving pure quadratic words together with the mixed terms.
 The separate [joint arithmetic calculation](../drafts/Yin_D_F0045.md) records a sufficient LCD condition after actual independent-panel differences, with its decoupling exponent and summability threshold.
 Its joint Gram and arithmetic hypotheses have not been proved for the Schur coefficients, so it remains a conditional alternative when the existing oversampled subspace argument does not apply.

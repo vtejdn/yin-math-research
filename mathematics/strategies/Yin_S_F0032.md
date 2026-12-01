@@ -45,6 +45,8 @@ Its [two-line extension](../claims/Yin_C_F0376_v16.md#decision-ordered-lines-rev
 The [complete two-color commutator comparison](../claims/Yin_C_F0376_v18.md#decision-all-central-supports-reviewed) now covers every upper law and both original diagonals.
 The [nonselfadjoint coefficient frame comparison](../claims/Yin_C_F0385_v2.md#decision-nonselfadjoint-frame-reviewed) gives a sufficient criterion in any fixed dimension, including points of the free spectrum.
 Seek terminal observations on the actual small singular spaces when some pair of auxiliary directions is invisible to every coefficient.
+The [rectangular Gram family](../claims/Yin_C_F0385_v6.md#decision-rectangular-gram-reviewed) supplies examples in the free spectrum where these restricted observations suffice.
+For a positive frame on mixed standard axes, first apply the [finite signed intertwiner test](../claims/Yin_C_F0385_v7.md#decision-axial-separation-reviewed); when it fails, determine which genuine small-space observations remain after the reflected classes coincide.
 For either determinant task, first test the [free spectral gap and finite-rank pulses](../claims/Yin_C_F0380_v8.md#decision-free-resolvent-reviewed) when the upper laws meet the critical-tail assumptions.
 At a free resolvent point one may also test the [tail logarithm and local mass criteria](../claims/Yin_C_F0380_v10.md#decision-all-pulses-tail-reviewed), which allow pulse resonances.
 Test whether other Hermitian coefficient spaces without a positive diagonal support difference admit a terminal comparison on their actual small singular spaces.

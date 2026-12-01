@@ -177,6 +177,7 @@ At each bidegree it also supplies one nonempty real Zariski open set of ordered 
 The [real ordered theorem](../claims/Yin_C_F0362_v19.md#decision-all-ordered-reviewed) removes the additional coefficient tests when the top corner is nonzero.
 The [complex ordered theorem](../claims/Yin_C_F0362_v20.md#decision-complex-rectangle-reviewed) proves the ordinary full-sequence Brown limit for every \(P=\sum_{a=0}^p\sum_{b=0}^q c_{ab}x^ay^b+d\,yx\) with complex coefficients, \(c_{pq}d\ne0\), \(p,q\ge1\), and \(p+q\ge3\), under the complete original input laws.
 The [quadratic comparison with the original diagonals](../claims/Yin_C_F0362_v22.md#decision-true-diagonal-quadratic-reviewed) includes \(p=q=1\) as well, giving the same conclusion for any complex affine part when both \(xy\) and \(yx\) have nonzero coefficients.
+The [single mixed word comparison](../claims/Yin_C_F0362_v23.md#decision-one-sided-product-reviewed) treats a product of two independently shifted Wigner colors. After scaling, translating and exchanging the two colors this also covers every affine part when just one of the two mixed coefficients is nonzero.
 It allows dependent real and imaginary parts, atoms, and arbitrary coupling across dimensions.
 
 The separately authorized [matrix-valued affine-pencil Task F0013](Yin_T_F0013_v1.md#contract) and [scalar-valued polynomial Task F0014](Yin_T_F0014_v1.md#contract) study normalized determinant upper-limit equalities under the same fixed-law finite-variance model.
