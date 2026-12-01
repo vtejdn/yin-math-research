@@ -105,3 +105,5 @@ The [original matching comparison](../claims/Yin_C_F0373_v10.md#decision-offsite
 Control the frequency of remaining edges whose one-edge determinant is close to an allowed integer root, taking account of the terms coupling different edges.
 The [square-size criterion](../claims/Yin_C_F0373_v12.md#decision-square-phase-reviewed) requires information about the phases of the actual sequential roots at the precision of the raw integer lattice.
 Estimate their variation between square sizes or control the ordinary loss on the matched edges whose amplitudes approach the limiting real roots.
+The [band-deletion proof](../claims/Yin_C_F0373_v13.md#decision-resonant-bands-reviewed) localizes the remaining physical comparison to the actual integers in deterministic shrinking amplitude bands.
+Test the lattice distances of the conditional roots when reintroducing those integers.

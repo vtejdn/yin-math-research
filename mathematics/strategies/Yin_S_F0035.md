@@ -108,6 +108,7 @@ The [calculation for a full initial site](../drafts/Yin_D_F0045.md#many-power-in
 The [double-cubic example](../claims/Yin_C_F0377_v1.md#decision-mixed-area-obstruction-reviewed) makes the left mixed determinant identically zero despite all the pure-power estimates.
 The [terminal comparison for all powers](../claims/Yin_C_F0362_v9.md#decision-all-powers-reviewed) uses pure directions and completes the remaining directions with the actual Schur residues.
 The [generic ordered-array theorem](../claims/Yin_C_F0362_v11.md#decision-generic-ordered-reviewed) supplies both terminal tests for a nonempty open set at each bidegree with real input laws.
-For a complex upper law, track the two real components of each original draw together when the reflected entry is revealed.
+The [two-dimensional terminal proof](../claims/Yin_C_F0362_v12.md#decision-two-dimensional-ordered-reviewed) covers both families when each complex upper law has positive definite real covariance, with no density or component independence assumption.
+For a color supported on a phase line, determine which transpose kernels remain independent in the actual joint law of a matrix and its conjugate.
 The separate [joint arithmetic calculation](../drafts/Yin_D_F0045.md) records a sufficient LCD condition after actual independent-panel differences, with its decoupling exponent and summability threshold.
 Its joint Gram and arithmetic hypotheses have not been proved for the Schur coefficients, so it remains a conditional alternative when the existing oversampled subspace argument does not apply.

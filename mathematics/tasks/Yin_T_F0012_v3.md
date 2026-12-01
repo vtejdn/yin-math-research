@@ -165,6 +165,9 @@ For \(p=q=3\) the [exact mixed-area obstruction](../claims/Yin_C_F0377_v1.md#dec
 The [complementary residue proof](../claims/Yin_C_F0362_v9.md#decision-all-powers-reviewed) bypasses that obstruction and gives the ordinary planar and full Brown limits for every fixed pair \(p,q\ge2\).
 The same conclusions hold for [all real polynomial factors](../claims/Yin_C_F0362_v10.md#decision-polynomial-factors-reviewed) in \(1+F(x)G(y)+yx\) with \(\deg F,\deg G\ge2\).
 For \(1+\sum_{a=0}^p\sum_{b=0}^q c_{ab}x^a y^b+yx\), the [ordered-array theorem](../claims/Yin_C_F0362_v11.md#decision-generic-ordered-reviewed) identifies a nonempty Zariski open set in the full real coefficient space at each fixed \(p,q\ge2\) on which the same ordinary limits hold under the original real two-moment laws.
+For every real array with \(c_{pq}\ne0\), the [complex principal-trim theorem](../claims/Yin_C_F0367_v7.md#decision-complex-ordered-trims-reviewed) gives both retained products and their adjacent logarithmic loss for all permitted complex Hermitian upper laws, including laws supported on a real line of arbitrary phase.
+When both complex upper laws have positive definite real two-dimensional covariance, the [complex terminal theorem](../claims/Yin_C_F0362_v12.md#decision-two-dimensional-ordered-reviewed) gives the full ordinary planar and Brown limits for every factor pair above and for every array in the stated Zariski open set.
+It allows dependent real and imaginary parts, atoms, and arbitrary coupling across dimensions.
 
 The separately authorized [matrix-valued affine-pencil Task F0013](Yin_T_F0013_v1.md#contract) and [scalar-valued polynomial Task F0014](Yin_T_F0014_v1.md#contract) study normalized determinant upper-limit equalities under the same fixed-law finite-variance model.
 The matrix question is sufficient for the scalar question through exact linearization.

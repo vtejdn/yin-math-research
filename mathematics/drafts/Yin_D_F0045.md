@@ -647,6 +647,71 @@ Using, for instance, 40 disjoint predetermined starting groups would make this g
 The adjacent-gap cost from the original principal trims remains \(O(h^3\log N)\).
 The complete fixed-power application still needs the explicit joint kernel/finite-corner check for the affine augmented pencil and both filtrations of the final restoration.
 
+<a id="mixed-real-pseudovariance"></a>
+## Transpose kernels when a fresh color has only one real direction
+
+The [all-input principal result](../claims/Yin_C_F0367_v7.md#statement) already covers every complex upper law with finite second moments, including any fixed phase line.
+For the [ordinary terminal construction](../claims/Yin_C_F0362_v12.md#statement), when the fresh upper law is real or purely imaginary its physical column can instead be written \(g=e^{i\theta}r\) on taking all omitted sites last, with one original real scalar per site.
+The same-site sesquilinear quadratic entries then become \(r^{\mathsf T}K r\), so their actual symmetric kernel is \((K+K^{\mathsf T})/2\).
+In particular finite \(\bar X,\bar Y\), as well as \(X,Y\), occur in its real and imaginary parts; they are not additional independently sampled old colors.
+
+Suppose \(\rho_c=\mathbb E\xi_c^2\) is real for both colors.
+For a color with \(-1<\rho_c<1\), the real and imaginary centered components have zero real covariance and strictly positive variances.
+On the original strict upper edges take the real symmetric matrix with its real component and the Hermitian pure-imaginary matrix with its imaginary component, normalized by their respective standard deviations.
+They have a joint independent-standard-semicircular limit, jointly with the normally independent other colors and the deterministic coordinate projections used by the physical corners.
+In fact in the bounded centered trace expansion the only leading tree walks traverse each edge twice in opposite directions.
+The two same-component contractions give unit variance, and cross-component contractions vanish in either orientation by the zero real covariance.
+Independence is needed only between different unordered edges and different original colors.
+With a finite raw cutoff taken on the whole complex entry, any nonzero centering/covariance perturbation at this cutoff tends to zero as the cutoff grows; equivalently whiten the bounded two-component raw vector at each fixed cutoff before the tree comparison.
+The normalized Hilbert--Schmidt error tends to zero with cutoff for the normalized original tuple, and finite-rank row-group concentration continues to hold even though its two components at one edge are dependent.
+The [fixed-coordinate finite comparison](../claims/Yin_C_F0351_v6.md#physical-corners) therefore applies to this joint tuple, including compact real coefficient bases and a finite number of rational inverse kernels and their adjoints.
+Putting all the actual diagonal noise into the symmetric real component and zero into the imaginary one changes none of its limiting tree contractions.
+In these old variables \((x,\tilde x)\) for \(X,\bar X\) is an invertible linear change of two free standard semicirculars if \(|\rho_x|<1\); equivalently they have scalar semicircular covariance \(\left(\begin{smallmatrix}1&\rho_x\\\rho_x&1\end{smallmatrix}\right)\).
+The same holds for \(Y\).
+This argument with two independent scalar semicircular axes does not follow from a nonreal \(\rho_c\): the opposite edge orientations then give conjugate mixed contractions.
+
+For \(\rho_c=1\) the upper law is real and \(\bar X=X\) holds exactly, including its original real diagonal.
+For \(\rho_c=-1\) the upper is purely imaginary; with zero diagonal \(\bar X=-X\) holds exactly.
+For the latter type impose zero diagonal in this calculation.
+With an arbitrary real diagonal the equality is only \(\bar X=-X+2\operatorname{diag}X\).
+The small normalized diagonals in the limiting tree law do not imply the exact finite kernel identities needed in the terminal coefficient boxes.
+
+For a fresh one-dimensional real or imaginary law the scalar kernel real and imaginary parts are respectively
+\[
+     (K+K^{\mathsf T}+\bar K+K^*)/4,\qquad
+     (K+K^{\mathsf T}-\bar K-K^*)/(4i).
+\]
+They are real symmetric matrices expressed in the exact tuple \(X,\tilde X,Y,\tilde Y\).
+At commuting points the four terms have their respective poles at level \(w\) in \((x,y)\), level \(w\) in \((\tilde x,\tilde y)\), level \(\bar w\) in \((\tilde x,\tilde y)\), and level \(\bar w\) in \((x,y)\).
+If one of the two colors has \(-1<\rho_c<1\), its partner variable \(\tilde x\) or \(\tilde y\) can be specified freely in the formal semicircular free field, independent of \(x,y\).
+For a generic original point on a chosen simple level, varying this partner avoids the finitely many forbidden partner levels at the whole tested node tuple.
+Indeed the polynomial in that companion variable has nonzero top coefficient except at finitely many values of the other variable; vertical or horizontal components at one of these exceptional coordinates require an exceptional fixed level, which may be excluded.
+The original residue then survives with its known fixed factor, and its conjugate and transpose partners have zero residue.
+This recovers the inner complementary and regular directions and the outer detector of [the polynomial-factor](../claims/Yin_C_F0362_v10.md#spare) and [generic coefficient-array](../claims/Yin_C_F0362_v11.md#inner-image) calculations.
+Outer evaluation points can be perturbed slightly from the finite data \(x_i=i\) along their smooth branches, preserving their nonzero determinant.
+
+If both laws are on the real or purely imaginary axis with the exact diagonal conventions above, put \(\tilde x=\epsilon_x x,\ \tilde y=\epsilon_y y,\ \epsilon_c\in\{1,-1\}\).
+The fully real case has already been treated.
+For a nontrivial sign flip suppose the commuting polynomial \(P^{\rm com}(x,y)\) differs from its sign transform \(P_\epsilon(x,y)\).
+Only finitely many levels \(w\) can then have \(P^{\rm com}-w\) and \(P_\epsilon-w\) sharing an irreducible plane-curve component: it must divide the fixed nonzero polynomial \(P^{\rm com}-P_\epsilon\), and each of that polynomial's finitely many irreducible factors can divide at most one \(P^{\rm com}-w\).
+To handle a different node \(v\), the resultant in \(x\) of \(P^{\rm com}-u\) and \(P_\epsilon-v\), over the independent formal parameters \(u,v\) and \(y\), is nonzero.
+Indeed a root of the first polynomial is algebraic over \(\mathbb C(y,u)\), while \(v\) is algebraically independent.
+A nonzero coefficient in \(y\) therefore cuts out a proper algebraic bad locus in \((u,v)\); horizontal factors invisible in this elimination can arise only at finitely many levels where a top coefficient in \(x\) vanishes identically on such a component.
+The bad locus also remains a real null set when \(v=\bar u\), since the polynomials in \(u,\bar u\) are linearly independent as functions of the real and imaginary coordinates.
+Analogous eliminations handle distinct or conjugated members of a separated parameter tuple.
+Away from these loci, generic original simple residues avoid every partner pole on the sign-flipped curve.
+For the outer proof, on each of the finitely many chosen smooth branches one can make a sufficiently small independent perturbation of \(x_i\) to avoid the finitely many intersections, keeping the divided-difference determinant nonzero.
+The sign-breaking condition itself is open on rectangular arrays and intersects the known nonempty generic set since at least one nonconstant coefficient changes under any nontrivial sign flip.
+For factors whose commuting polynomial is invariant under the sign flip, coincident transpose residues may cancel: e.g. simultaneous minus signs at two cubic powers preserve the level and the term \(x^3 y^{q-1}\) is odd at \(q=3\).
+No general terminal conclusion for this invariant case follows from pole separation.
+
+The fresh planar colors still use the [two-dimensional Schur and physical-site matching theorem](../claims/Yin_C_F0363_v5.md#statement); the one-dimensional fresh colors use the original real Fourier and fair-selector estimates on their recovered actual symmetric kernels.
+The old finite-input dependencies in this reasoning are genuine identities when the one-dimensional axes obey the exact diagonal conventions.
+The physical norm floors and pure-direction input estimates use only the principal theorem's full support-space result.
+For \(g=e^{i\theta}r\), the early linear observations have constant phases on the left and right and the quadratic forms above have no such phase, so the real formal and disjoint-box comparisons keep their thresholds.
+For a mixed pair the upper- and lower-half-plane arguments must be made separately or transferred via conjugation of the original laws.
+This mixed-axis argument still needs independent full-chain review; a nonzero diagonal on the pure-imaginary color, arbitrary one-dimensional phases and a nonreal companion pseudo-variance remain beyond the scope just established.
+
 ## A conditional multi-panel estimate
 
 First fix an old block.

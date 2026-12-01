@@ -187,10 +187,18 @@ The [sparse-pair estimate](../claims/Yin_C_F0373_v10.md#decision-offsite-count-r
 At \(i\) the same proof removes tail edges meeting another tail edge when seeking the ordinary lower bound and retains the actual integer magnitudes on the surviving matching.
 The [exact resonant Schur complement](../claims/Yin_C_F0373_v11.md#decision-local-pairs-reviewed) retains the interactions between the remaining pairs.
 The [single-edge and square-dimension calculation](../claims/Yin_C_F0373_v12.md#decision-square-phase-reviewed) identifies a real root of the limiting pulse polynomial and a sufficient condition on the actual root measures before successive integer draws; this condition remains unverified for the original ensemble.
+After setting the entries in shrinking bands around these finitely many real resonances to zero, the [deterministic band-deletion theorem](../claims/Yin_C_F0373_v13.md#decision-resonant-bands-reviewed) gives the ordinary limit in probability through all dimensions and almost surely along \(N=2^j\) under every coupling.
+The expected deletion count is \(o(\sqrt N)\); restoring the original integers in these bands is the remaining ordinary lower-bound problem.
 Keeping both \(i\) and the coefficient \(2\) fixed, a [variance-preserving change of the first entry law](../claims/Yin_C_F0365_v3.md#decision-entry-law-arc-reviewed) gives the ordinary limsup for quasi-every parameter on an arc from a bounded sign input to the original heavy-tailed input.
 The exceptional set is deterministic and polar, and can contain the heavy-tailed endpoint.
 With the same fixed spectral point \(i\), [variation of the coefficient](../claims/Yin_C_F0358_v5.md#statement) gives all-dyadic convergence for quasi-every real \(c>2\) even with entirely atomic laws and an arbitrary shared selfadjoint second factor.
 For \(1+x^2y+yx\) the [real-shift extension](../claims/Yin_C_F0362_v3.md#statement) gives this Task's ordinary limsup at every prescribed complex parameter for two independent real finite-variance Wigner inputs.
+For \(P=XY-YX\) at the previously exceptional prescribed center zero, the [two-axis ordinary comparison](../claims/Yin_C_F0376_v11.md#decision-transverse-plane-reviewed) gives \(\limsup_N N^{-1}\log|\det P_N|=\log 2-1\) almost surely for every coupling of two independent real finite-variance Wigner inputs.
+The odd determinants vanish, and a deterministic dyadic subsequence attains the [free logarithm](../claims/Yin_C_F0379_v1.md#decision-commutator-pivot-reviewed) almost surely for every such coupling.
+The [pure imaginary upper-law theorem](../claims/Yin_C_F0376_v12.md#decision-imaginary-commutator-reviewed) also gives the central value \(\log 2-1\) and the two almost-sure limsups for two purely imaginary upper colors with identically zero diagonals.
+The [product theorem](../claims/Yin_C_F0379_v2.md#decision-common-commutators-reviewed) selects the same favorable sizes for finitely many commutators of real linear forms, including pairs sharing original colors, and permits the regular factors specified there in any order.
+The [coordinate-velocity criterion](../claims/Yin_C_F0378_v4.md#decision-homogeneous-velocity-reviewed) covers selfadjoint polynomials with a smooth homogeneous group at a separated real level.
+For \(XY-YX\) at a nonzero imaginary point it gives full-sequence ordinary convergence when one color has the indicated real-line or planar densities and its diagonal is either smooth as specified or zero.
 
 ## Public literature boundary
 

@@ -28,7 +28,8 @@ The [fixed-power theorem](../claims/Yin_C_F0362_v4.md#statement) also gives the 
 Its planar estimate leaves the prescribed-point question for general powers open.
 
 For F0012 the [general factor theorem](../claims/Yin_C_F0362_v10.md#decision-polynomial-factors-reviewed) and the [open set of ordered arrays](../claims/Yin_C_F0362_v11.md#decision-generic-ordered-reviewed) give the full ordinary Brown comparison with two real finite-variance colors.
-For complex inputs first determine how the supported real directions of each strict upper draw enter its reflected physical column.
+The [complex terminal comparison](../claims/Yin_C_F0362_v12.md#decision-two-dimensional-ordered-reviewed) now covers the same families for two full-dimensional complex upper laws.
+For one-dimensional complex upper support, test the reflected-coordinate kernels on the actual phase lines.
 For F0014, pursue the [fixed-\(i\) heavy-tailed product](Yin_S_F0034.md#atomic-input-at-the-positivity-threshold) at the pure \(k^{-4}\) masses, where the [integer-tail proof](../claims/Yin_C_F0373_v5.md#decision-thinner-power-tail-reviewed) loses the logarithmic gain that makes the total restoration error tend to zero.
 For F0013, use the [critical sign-pencil calculation](#a-critical-real-shift-for-f0013) to test which other finite coefficient spaces have an isolated bounded Dyson root.
 
@@ -430,7 +431,9 @@ The [original-law proof](../claims/Yin_C_F0376_v3.md#decision-fourth-real-review
 The [three-channel classification](../claims/Yin_C_F0376_v4.md#decision-complex-triple-reviewed) allows complex alternating coefficients and constant changes on both sides.
 For overlapping real alternating coefficients and a real alternating drift, the [coarse-scale terminal comparison](../claims/Yin_C_F0376_v7.md#decision-ten-thirds-reviewed) uses the original independent colors above a common \(10/3\) upper moment.
 The [bare-variance comparison](../claims/Yin_C_F0376_v10.md#decision-bare-variance-reviewed) supplies a common deterministic dyadic subsequence and the full almost-sure limsup for the rank-three alternating pencil.
-For a rank-two axial space, test the complementary drift and the central determinant of the resulting two-color commutator.
+The [two-axis comparison](../claims/Yin_C_F0376_v11.md#decision-transverse-plane-reviewed) also handles rank-two axes with transverse drift, giving the original real two-moment scalar commutator limsup at zero.
+For two purely imaginary upper laws with zero diagonals the [channel phase transformation](../claims/Yin_C_F0376_v12.md#decision-imaginary-commutator-reviewed) recovers the central commutator comparison.
+For one real and one purely imaginary upper law, determine which physical border comparisons survive the changed symmetry.
 The [published cusp theorem's covariance assumption](../drafts/Yin_D_F0048.md#ehr25-fullness) excludes the correlated two-channel example.
 The [invertible sign evaluations](../claims/Yin_C_F0354_v1.md#statement) already address support, leaving the probability of a large logarithmic loss as the relevant quantity.
 
