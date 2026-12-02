@@ -286,6 +286,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0297](Yin_R_A0297_v1.md#two-failure-comparisons-at-their-exact-scope) | Independent inspection of two-run approximation and enlarged lamp coefficients | [v1](Yin_R_A0297_v1.md) |
 | [Yin_R_A0298](Yin_R_A0298_v1.md#whole-finding) | Full cyclic Laurent normality: independent proof and projection review | [v1](Yin_R_A0298_v1.md) |
 | [Yin_R_A0299](Yin_R_A0299_v1.md#whole-free-word-separation-and-sharp-degree-witness) | Independent review of free-word separation by congruence-double twists | [v1](Yin_R_A0299_v1.md) |
+| [Yin_R_A0300](Yin_R_A0300_v1.md#whole-finding) | Independent review of the affine Serre frequency argument | [v1](Yin_R_A0300_v1.md) |
+| [Yin_R_A0301](Yin_R_A0301_v1.md#whole-argument) | Independent review of the non-dyadic lamp projection | [v1](Yin_R_A0301_v1.md) |
+| [Yin_R_A0302](Yin_R_A0302_v1.md#whole-finding) | Independent review of affine and polynomial transformations of cubic adjoint solutions | [v1](Yin_R_A0302_v1.md) |
+| [Yin_R_A0304](Yin_R_A0304_v1.md#whole-proof-finding) | Independent review of complex strong Atiyah for relatively closed analytic doubles | [v1](Yin_R_A0304_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

@@ -356,10 +356,12 @@ Declaring an abstract free field to be that target would not justify (13) for th
 Likewise using SP25, Theorem 2.17, to obtain that localization by inserting the desired Tor vanishing would be circular.
 
 For the original congruence double, [JZ19 already supplies the vertex division property](../ledger/Yin_L_A0001_v2.md#consequences-in-the-actual-regular-representation), with its actual complex-coefficient application checked in [R293](../audits/reviews/Yin_R_A0293_v1.md#congruence-vertex-source-applicability).
-The required vertex universal-localization identifications and compatible actual global division/localization input are still not supplied by that result.
+The required vertex universal-localization identifications and compatible actual global division/localization input are not supplied by that vertex result.
+The later [analytic-double theorem](Yin_C_A0377_v1.md#decision-reviewed-analytic-doubles) separately establishes complex strong Atiyah for the entire actual double, hence its actual global division property by the standard torsion-free interface.
+It does not establish injectivity of the abstract universal localization or the Tor equation required by the present localization argument.
 The earlier centralizer certificate also fails there, as recorded in C370 v3.
 Thus the present proof removes a real analytic comparison obstacle in the known free case but supplies no new all-matrix integrality coverage.
-Further work on the unknown double must establish a new actual ring or module input before reusing this localization chain; enlarging the free calibration alone would not meet that requirement.
+Further reuse of this localization chain on that double still requires the missing actual universal-localization input; enlarging the free calibration alone would not supply it.
 
 ## Assessment history
 

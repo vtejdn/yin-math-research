@@ -17,12 +17,15 @@ The [source application](../ledger/Yin_L_A0001_v2.md#consequences-in-the-actual-
 Repeating an endpoint construction whose only unknown input belongs to a vertex does not address the remaining mixed group.
 
 No additional universal-localization theorem applicable to this double was obtained in the source comparison below.
-There is a different, still provisional representation route: map the whole double to subgroups of torsion-free analytic pro-three groups and test whether a growing family separates its nonidentity elements.
+The finite-coset representation route now maps the whole double to separating subgroups of torsion-free analytic pro-three groups.
 The [accepted C376 theorem](../claims/Yin_C_A0376_v1.md#decision-reviewed-free-word-separation) now gives a complete direct separation argument for every nonidentity word in \(\langle a_1,a_2\rangle\), an all-parameter fixed-degree nilpotence bound, and a sharp degree-five certificate for a deeper commutator.
 The [whole independent review](../audits/reviews/Yin_R_A0299_v1.md#whole-free-word-separation-and-sharp-degree-witness) covers that fixed result.
 Its diagonal twists all kill the specified nonidentity double word \(s_1s_2^{-1}\), where \(s=I+3E_{21}\); that family cannot separate the whole double.
 The larger full-centralizer family remains a distinct unresolved candidate.
 The earlier six-dimensional calculation below retains the concrete obstruction and its first successful repair.
+The subsequent [finite-coset construction](#finite-coset-quotients-give-a-candidate-for-the-whole-double) proves complex strong Atiyah on this particular double by a different image family.
+Its complete general form is accepted in [C377](../claims/Yin_C_A0377_v1.md#decision-reviewed-analytic-doubles), including the explicit congruence-double instance, with [independent whole review](../audits/reviews/Yin_R_A0304_v1.md#whole-proof-finding).
+The continuing question below is its extension to different compatible vertex subgroups.
 
 ## Source comparison: actual closures do not identify the universal map
 
@@ -37,7 +40,8 @@ Theorem 2.17, printed p. 49 / PDF p. 18, supplies (ULA) for torsion-free groups 
 No membership argument putting the present vertex into those sufficient classes is supplied here; three-adic analytic subgroup coverage is not a hypothesis of those localization results.
 
 The [Rei06 inspection](../audits/literature/Rei06/Yin_U001.md#actual-localization-theorem) has the same relevant class restriction for the known actual localization theorem.
-The [C370 conditional extension](../claims/Yin_C_A0370_v4.md#consequence-for-the-research-route) therefore still lacks its vertex universal-localization identifications and compatible actual global division/localization input.
+The [C370 conditional extension](../claims/Yin_C_A0370_v4.md#consequence-for-the-research-route) therefore still lacks its vertex and global universal-localization identifications.
+The global division property is now separately supplied by C377 and the standard torsion-free strong-Atiyah interface.
 
 The retained [SP25 v2](../literature/pdf/SP25--arxiv-v2.pdf#page=12), Theorem 2.17 on PDF p. 12, assumes a left hereditary source, an epic map to a semisimple target, the specified faithful rank on finitely generated projectives, and the exact equation \(\operatorname{Tor}_1^R(S,S)=0\).
 It cannot establish that same Tor vanishing by itself.
@@ -238,6 +242,83 @@ No additional finite search or global-separation proof was performed here.
 Do not invest in rank calculations on increasingly large endpoint families before deciding this information-loss question.
 
 
+## A fixed finite separation test and why it does not compose
+
+For the natural three-dimensional representation, take the three twists
+\[
+               T=I,\qquad T=b,\qquad T=\Delta=\operatorname{diag}(4,4,1).
+\]
+They all centralize \(b\) and belong to \(I+3M_3(\mathbb Z_3)\).
+Their block product \(\Phi\) is therefore one whole-double map to a covered nine-dimensional analytic group.
+It is injective on each vertex and satisfies
+\[
+                   \Phi(V_1)\cap\Phi(V_2)=\Phi(\langle b\rangle).
+\]
+Indeed an equality \(\Phi(u_1)=\Phi(v_2)\) gives \(u=v\) from the identity twist, and then \(u\) commutes with both \(b\) and \(\Delta\).
+The first condition writes \(u\) as
+\[
+       \begin{pmatrix}r&t&c\\0&r&0\\0&d&e\end{pmatrix}.
+\]
+The second gives \(c=d=0\).
+All entries are integers, \(r^2e=1\), and the diagonal is one modulo three.
+Hence \(r=e=1\), and \(t\in3\mathbb Z\), so \(u\in\langle b\rangle\).
+
+It follows that \(\Phi\) detects every nonidentity word with reduced amalgam syllable length at most two, with arbitrary vertex elements as syllables.
+For a mixed two-syllable word, failure of the identity twist makes its two underlying vertex elements inverses, and failure of the other two twists would put that element in the edge, contradicting reduction.
+A three-syllable word is conjugate to a word of length at most two: move its first syllable to the end and multiply the two syllables in that vertex.
+Thus \(\Phi\) also detects all nonidentity words of length at most three, and every conjugate of such a word.
+
+This does not give a normal-form induction.
+The nonidentity four-syllable word \([a_1,a_2]\) is killed by all three twists, as follows already from the [degree-one obstruction](../claims/Yin_C_A0376_v1.md#the-complete-fixed-degree-obstruction).
+Correct vertex intersection and faithfulness on the vertices are therefore insufficient for faithfulness of the amalgam.
+The next construction preserves an entire finite quotient normal form rather than just its two-syllable intersections.
+
+<a id="finite-coset-quotients-give-a-candidate-for-the-whole-double"></a>
+## The fixed finite-coset theorem
+
+The complete argument is now fixed in [C377](../claims/Yin_C_A0377_v1.md#statement).
+It gives relative-closedness separation, an explicit free-kernel model, equivariant embeddings into torsion-free analytic pro-three groups, and the complex regular-rank passage for the whole selected double.
+Its current mathematical assessment and independent-review scope belong to that Claim.
+The earlier twist probes above are different constructions and are not dependencies of the finite-coset proof.
+
+## A shorter extension to different vertex groups
+
+The next candidate concerns finitely generated abstract subgroups \(A,B\le P\), where \(P\) is one torsion-free compact three-adic analytic pro-three group.
+Let \(H\le A\cap B\) and assume
+\[
+ A\cap\overline H^{\,P}=H=B\cap\overline H^{\,P}.
+\]
+The two edge embeddings are the displayed inclusions in this same ambient group.
+The proposed consequence is complex strong Atiyah for \(A*_H B\), still not for arbitrary edge embeddings or arbitrary torsion-free groups.
+
+Put \(V=\langle A,B\rangle\le P\), \(C=\overline H^{\,P}\), and \(K=V\cap C\).
+Then \(V\) is finitely generated, \(H\le K\subset C\), and
+\[
+ \overline K^{\,P}=C,\qquad V\cap\overline K^{\,P}=K,\qquad
+ A\cap K=H=B\cap K.
+\]
+Indeed \(H\le K\) gives \(C\subseteq\overline K^{\,P}\), while closedness of \(C\) gives the reverse inclusion.
+The final two intersections use exactly the two relative-closedness hypotheses.
+
+The maps \(A\to V_1\) and \(B\to V_2\) induce
+\[
+                         A*_H B\longrightarrow V*_K V.
+\]
+They are injective on the amalgam: each nonedge syllable remains outside \(K\), so a nonempty alternating reduced word stays reduced in the target; a nonidentity edge element remains nonidentity in a vertex.
+Thus the accepted C377 theorem and torsion-free subgroup inheritance would give the proposed consequence once this new embedding interface is fixed and independently checked, without constructing another analytic image family.
+No assertion \(A\cap B=H\) is needed; elements in the larger intersection remain in different vertex copies.
+The normal-form input is the standard amalgam reduction described in [DW13, arXiv v3, Proposition 3.3, Example 3.11 and Remark 3.13](../literature/pdf/DW13--arxiv-v3.pdf#page=22), printed/PDF pp. 22--25.
+Those passages and their surrounding graph conventions were inspected for this use; this is not a full audit of DW13.
+This extension is new development and is not included in C377 v1's statement or its independent review.
+
+A more elaborate finite-extension route was considered before this embedding comparison.
+The standard Kaluzhnin--Krasner construction embeds a group extension in the complete wreath product of its kernel and quotient.
+[Ols15, arXiv:1502.07052v1, Section 1, equations (1)--(2)](https://arxiv.org/html/1502.07052v1#S1) supplies the formula and its injectivity argument, inspected on printed/PDF pp. 1--2.
+The arXiv record identifies the 2015 submission; the rendered PDF title page also prints 23 August 2021, so that header is not treated as a separate verified submission.
+Only this introductory construction was inspected, not the later splitting and metabelian results or the original Kaluzhnin--Krasner paper.
+The shorter inclusion into \(V*_K V\) makes that additional construction unnecessary for the present two-vertex extension.
+The next work is to check and fix this direct extension at its own scope, then determine which compatibility or relative-closedness assumptions remain decisive beyond it.
+
 ## A related linearity theorem and its present scope
 
 The primary [DT26 arXiv v2](https://arxiv.org/html/2603.23969v2), Theorems 1.1, 1.5 and 2.1, was inspected at statement scope.
@@ -261,4 +342,6 @@ The original Mag35 proof was not read; its digitized title and article identity 
 AD07 and Mag35 were added to the shared bibliography.
 The particular alternating coefficient and all required local representation formulas are proved directly in C376, rather than adopted from an unchecked original proof.
 The finite native search and exact witness checks are retained in J13 with their actual scope and self-check relationship.
-C376 is independently accepted at its exact scope; full-double residual separation remains open beyond its known diagonal-family obstruction.
+C376 is independently accepted at its exact scope.
+The finite-coset theorem is independently accepted as C377; no full-double conclusion is inferred from C376's diagonal family.
+The standard two-domain ping-pong source statement was checked at Mor15, Exercise 4.9#4, printed p. 76 / PDF p. 92; its parameter-three application is proved directly in C377.

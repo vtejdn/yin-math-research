@@ -10,6 +10,8 @@ It derives a positive quadratic form, a spectral triangularity condition, and a 
 The arguments apply in any finite von Neumann algebra with a faithful trace, not only to group algebras.
 They do not classify its representations or establish normality of a scalar group-ring element.
 This is a proof development and comparison, not an independent review.
+The [independent whole review](../audits/reviews/Yin_R_A0300_v1.md#whole-finding) supports the current identities, positive forms, spectral conclusions and conditional gap bound at exactly this scope.
+It accepts the stated classical Serre presentation input and establishes neither an automatic positive gap nor scalar torsion-free normality.
 
 Let \((M,\tau)\) be a finite von Neumann algebra with faithful normal tracial state, and let \(D\in M\) satisfy
 \[

@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | Retain the unrestricted free-group calibration; resume only for a new actual ring or module input that does not presuppose the unknown amalgam's global division closure. |
+| priority | Retain the unrestricted calibration; resume for an actual localization or Tor input that contributes beyond the now covered analytic-double class. |
 
 ## Current allocation
 
@@ -50,7 +50,11 @@ Further enlargement of the known free calibration is therefore deferred.
 Resume this route only for a new actual ring or module input that removes a stated missing step without assuming the desired global division conclusion.
 The [source application to the congruence vertices](../ledger/Yin_L_A0001_v2.md#remaining-double-obstruction), independently checked in [R293](../audits/reviews/Yin_R_A0293_v1.md#congruence-vertex-source-applicability), now makes the actual vertex division input explicit.
 It does not supply the vertex universal-localization identifications or the global comparison and Tor vanishing.
-The [completed endpoint comparison](Yin_S_A0012.md#current-allocation) is deferred; the next useful A0001 investigation must address one of these genuinely mixed ring or module interfaces.
+The subsequent [analytic-double theorem](../claims/Yin_C_A0377_v1.md#decision-reviewed-analytic-doubles), independently checked in [R304](../audits/reviews/Yin_R_A0304_v1.md#whole-proof-finding), proves complex strong Atiyah for the entire actual congruence double by a different argument.
+The standard torsion-free strong-Atiyah interface therefore supplies its actual global division property.
+This removes that premise as an unknown for this example, while the abstract universal-localization identification and exact Tor equation remain separate.
+Further localization work on this already covered group is deferred unless it supplies a transferable input for groups outside that class.
+The [completed endpoint comparison](Yin_S_A0012.md#current-allocation) remains deferred for the same coverage reason.
 
 ## Mechanism and missing bridge
 

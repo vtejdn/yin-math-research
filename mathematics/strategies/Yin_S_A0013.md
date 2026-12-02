@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek an additional consequence of the original tensor or a different recovery mechanism; defer further equivalent rewrites of the common-kernel condition. |
+| priority | Test actual rational recovery or an intersection obstruction in the full matrix-lamp algebra; retain the tensor gap and stop scalar-trace exclusion. |
 
 ## Current allocation
 
@@ -122,6 +122,16 @@ Exponentially accurate group-ring projection approximants can erase all long equ
 A separate fixed six-site unit relation prevents extension of the original two-run word evaluations to the specified full-matrix lamp coefficients, including every positive finite amplification retaining those observations.
 This obstruction occurs before the determinant-array argument has legal evaluated inputs.
 A different valid representation or an actual restriction on how enlarged coefficients enter the rational expression is needed; neither full-ambient nonmembership nor an actual torsion-free seed is supplied.
+The [trace comparison](../ledger/Yin_L_A0085_v2.md), independently checked in [R301](../audits/reviews/Yin_R_A0301_v1.md#whole-argument), now rules out a further proposed obstruction.
+Two fixed affiliated inverse gates already give a rational projection of trace \(1/12\) in the intrinsic binary algebra and hence in the enlarged actual closure.
+Its trace agrees with the target's, but the two projections differ.
+Consequently neither dyadic traces nor generation of the enlarged \(K_0\) by the finite tensor base can exclude this target; the latter generation is explicitly false.
+The target's membership in the enlarged closure remains open.
+
+The next discriminating test is positive recovery: compare the odd-chain endpoint projection with the equal-run target by actual finite spin operations and shifts, and determine whether any resulting partial isometry has one finite rational expression.
+Matching the trace, matching the weights of each chain length, or forming an infinite operator sum does not establish that expression.
+An alternative is an actual intersection theorem for the enlarged closure and the binary von Neumann algebra; conditional expectation or averaging alone is not known to preserve division closure.
+A positive recovery would invalidate this enlarged model as the intended nonmembership witness, whereas a valid negative result would still require the separate torsion-free seed and ambient bridge.
 Further coefficient normalization alone is deferred.
 Neither subgroup division nor shortened-list integer ranks may be inserted as a premise, and the two sets of fractions cannot be chosen independently.
 The general two-equal-label case, the no-character cases, unrestricted original witnesses and complete removal of the local condition remain open.

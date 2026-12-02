@@ -16,11 +16,12 @@ author: Yin
 | --- | --- |
 | parent | [Relations-compatible analytic and algebraic ranks](Yin_S_A0004.md#mechanism-and-obstruction) |
 | disposition | paused |
-| priority | Resume for a genuinely mixed original-group pencil or a proved rank-preserving reduction to the covered vertices. |
+| priority | Resume for a mixed group outside the analytic-double class and an input whose integrality is not already covered. |
 
 ## Current allocation
 
-The unrestricted free-group calibration in [C370 v4](../claims/Yin_C_A0370_v4.md#statement) is complete, while its global division input is unavailable for the unknown congruence double.
+The unrestricted free-group calibration in [C370 v4](../claims/Yin_C_A0370_v4.md#statement) is complete.
+The subsequent [analytic-double theorem](../claims/Yin_C_A0377_v1.md#decision-reviewed-analytic-doubles) now covers every complex matrix over the entire congruence double, independently of these corner constructions.
 The [three-translation theorem](../claims/Yin_C_A0170_v2.md#statement), independently checked in [R284](../audits/reviews/Yin_R_A0284_v1.md#whole-argument-and-native-certificate), now gives rank two for the original matrix with rows \((p,-q-f_1)\), \((-q-g_2,p)\), where \(f_1=\alpha a_1+\beta s_1+\gamma t_1+L_1(b)\) and \(g_2=\kappa a_2+L_2(b)\), all four scalar coefficients nonzero.
 Here \(s=I+3E_{21}\), \(t=I+3E_{32}\), and the edge Laurent polynomials are arbitrary.
 The exact 168-point, 42-coset certificate has total matching weight 1244 and 305 tight entries.
@@ -40,8 +41,8 @@ The integral-rank example in the same torsion-free group disproves the proposed 
 The [JZ19 congruence-group application](../ledger/Yin_L_A0001_v2.md#consequences-in-the-actual-regular-representation), independently checked in [R293](../audits/reviews/Yin_R_A0293_v1.md#congruence-vertex-source-applicability), covers every complex matrix over \(V\) and \(N\); the endpoint integer rank is therefore already known throughout this family.
 The exact numerical rank of an individual \(X\) may be uncomputed, but its integrality is not the missing A0001 input.
 Further punctured regularization or enlargement of these vertex-endpoint families is deferred.
-Resume only for a genuinely mixed original-group input or an additional proved rank-preserving reduction from such inputs to covered vertex matrices.
-The vertex division rings are known through JZ19; their required universal-localization identification and the actual global comparison remain the separate [cyclic-edge obligations](Yin_S_A0002.md#current-allocation).
+Resume only for a mixed group outside that covered class and a mechanism addressing an actual remaining integrality question.
+The vertex and global division properties are now known, while the required universal-localization identifications remain the separate [cyclic-edge obligations](Yin_S_A0002.md#current-allocation).
 No zero-parameter inverse or uniform jet bound follows from the corner proof.
 
 Use unitary representation families of the actual group to preserve the canonical trace throughout a deformation.

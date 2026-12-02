@@ -115,9 +115,10 @@ Strong Atiyah identifies the actual vertex division closure as a division ring; 
 In particular, this application supplies neither the global comparison nor the desired first self-Tor vanishing in the cyclic-edge route.
 The separate [infinite-edge obligation](Yin_L_A0001_v1.md#infinite-edge-probe) remains in force.
 
-The useful next allocation must concern a genuinely mixed input or a new exact ring/module comparison across the cyclic edge.
-Repeating a construction whose only retained unknown matrix lies entirely in \(\mathbb CN\) cannot yield new Atiyah-integrality coverage for this double.
-An arbitrary original-group matrix cannot be replaced by such a vertex matrix without an additional proved rank-preserving reduction.
+The later [analytic-double theorem](../claims/Yin_C_A0377_v1.md#decision-reviewed-analytic-doubles), independently checked in [R304](../audits/reviews/Yin_R_A0304_v1.md#whole-proof-finding), supplies the missing whole-group integrality by a separate finite-coset construction.
+Its conclusion and the standard torsion-free division-closure interface give the actual global division property.
+This does not enlarge the vertex-source argument above or supply its missing universal-localization identifications.
+Repeating a construction whose only retained unknown matrix lies entirely in \(\mathbb CN\) supplies no further integrality coverage; the entire selected double is now covered by that separate theorem.
 
 ## Literature-search boundary
 

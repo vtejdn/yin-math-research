@@ -14,26 +14,29 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Investigate systematic separation of mixed vertex words by compatible edge and diagonal twists; retain the proved free-subgroup separation and its exact common-kernel limit. |
+| priority | Extend the proved analytic-double coverage to compatible unequal vertices, then test the precise ambient and relative-closedness limits. |
 
 ## Current allocation
 
-The [mixed representation investigation](../drafts/Yin_D_A0034.md) selects the original congruence double and whole-group maps into subgroups of \(I+3M_d(\mathbb Z_3)\).
-The [verified vertex source application](../ledger/Yin_L_A0001_v2.md#the-containing-pro-three-group) supplies the containing-group mechanism; its matrix-size variant gives covered image groups.
-If the proposed maps separate every nonidentity word, block products supply marked approximants and the retained JZ19 rank-convergence theorem would give integrality on the double.
-The separation property is unproved; no faithful representation or new group coverage is asserted.
+The [analytic-double theorem](../claims/Yin_C_A0377_v1.md#decision-reviewed-analytic-doubles), independently checked in [R304](../audits/reviews/Yin_R_A0304_v1.md#whole-proof-finding), proves complex strong Atiyah for every double \(V*_H V\) with \(V\) a finitely generated subgroup of one torsion-free compact three-adic analytic pro-three group \(P\) and \(V\cap\overline H^{\,P}=H\).
+It includes the original \(\Gamma(3)*_{\langle I+3E_{12}\rangle}\Gamma(3)\) and all its finite complex matrices.
+Finite coset quotients preserve each finite reduced free-kernel word.
+Equivariant embeddings place the resulting whole-group images in torsion-free analytic pro-three groups, and the precise JZ19 marked-rank theorem makes their integer regular ranks eventually equal to the original rank.
+This closes the previous all-word separation gap for the stated class, without a universal-localization or Tor premise.
 
 The [free-word theorem](../claims/Yin_C_A0376_v1.md#decision-reviewed-free-word-separation), independently checked in [R299](../audits/reviews/Yin_R_A0299_v1.md#whole-free-word-separation-and-sharp-degree-witness), now separates every nonidentity word in \(\langle a_1,a_2\rangle\) by a word-dependent whole-double map to a covered image group.
 It also gives one block product for every finite selected set, a nilpotence-class bound for every centralizer twist at each fixed symmetric-power degree, and the sharp degree-five witness for the specified higher commutator.
 The diagonal family nevertheless kills \(s_1s_2^{-1}\) for \(s=I+3E_{21}\), in every degree and finite block product.
 It therefore cannot furnish the required approximants for the entire double.
 
-The [continuing combined-twist probe](../drafts/Yin_D_A0034.md#a-combined-twist-detects-a-mixed-commutator) multiplies the diagonal twist by a power of the edge image.
-Its new direct calculation preserves the free-word images, removes that particular shared kernel element, and detects one commutator joining the two kinds of words.
-This extension remains development material; it is not included in the independent acceptance of C376.
-The next investigation must establish a systematic mixed-word separation property or expose a common kernel for the enlarged family.
-Success on the exhibited words is insufficient for full-double faithfulness or rank transfer.
-The [selected recent linearity-source comparison](../drafts/Yin_D_A0034.md#a-related-linearity-theorem-and-its-present-scope) supplies no applicable general theorem for this double at its inspected scope.
+The [combined-twist and short-word probes](../drafts/Yin_D_A0034.md#a-combined-twist-detects-a-mixed-commutator) retain separate useful diagnostics, including a fixed three-twist family that detects all words of syllable length at most three but kills a nonidentity four-syllable word.
+They are not inputs to C377, and further twist searches on the now covered double are deferred.
+The [selected recent linearity-source comparison](../drafts/Yin_D_A0034.md#a-related-linearity-theorem-and-its-present-scope) remains confined to its actual statement-level findings.
+
+The next candidate takes finitely generated \(A,B\le P\), with the same subgroup \(H\) relatively closed in both, and compares \(A*_H B\) with a covered double.
+The [direct embedding argument](../drafts/Yin_D_A0034.md#a-shorter-extension-to-different-vertex-groups) sets \(V=\langle A,B\rangle\) and \(K=V\cap\overline H^{\,P}\); the intended embedding preserves all nonedge syllables because \(A\cap K=H=B\cap K\).
+Fix and independently check this extension before using its broader conclusion.
+After that, test where compatible embeddings into one ambient \(P\), or relative closedness, actually fail; those requirements are not supplied for arbitrary torsion-free groups.
 
 ## Mechanism and known inputs
 
@@ -45,7 +48,7 @@ Reuse JZ19 when the approximating groups are sofic, and JZLA20 when the target i
 In the former setting, the main remaining question may be the existence of suitable integer-rank approximants rather than analytic convergence.
 The sofic \(\overline{\mathbb Q}\)-to-\(\mathbb C\) coefficient upgrade is already known.
 The [completed JZ19 tensor step](../claims/Yin_C_A0002_v1.md#statement) supplies its centralizer lower bound, not integer-rank approximants or the algebraic-coefficient Atiyah premise.
-The current concrete family still places construction of the required separating approximants before additional general spectral estimates.
+Further coverage requires suitable separating approximants or a proved embedding into the covered class before additional general spectral estimates are useful.
 
 The [KLS17 quotient approximation](../audits/literature/KLS17/Yin_U001.md#precise-coefficient-approximation-and-finite-subgroup-lifting) uses a descending normal chain, determinant bounds, algebraic coefficients and isomorphic lifts of every finite quotient subgroup.
 For a torsion-free target its lifting condition forces the quotients to be torsion free, so finite quotients with growing denominators do not enter this theorem.
@@ -54,9 +57,9 @@ An application to A0001 still needs an independently supplied quotient family an
 
 ## First discriminating step
 
-For the selected congruence double, test a systematic normal-form criterion for the compatible combined twists, retaining every original vertex syllable and the edge matching.
-Identify exactly which existing rank theorem applies.
-If none does, test a determinant, spectral-profile or other estimate that uniformly prevents positive spectral mass from accumulating at zero.
+Complete the proposed unequal-vertex embedding into the covered double with exact normal-form and subgroup-inheritance interfaces.
+For a genuinely different candidate group, identify the compatible ambient maps and edge topology before investing in larger matrix representations.
+The rank-convergence input is already available through JZ19 when the image groups are sofic; it is not the current gap for this construction.
 Require each approximation to preserve integer rank, or prove the additional divisibility needed to recover integers from a finer denominator lattice.
 
 ## Decision conditions and contribution

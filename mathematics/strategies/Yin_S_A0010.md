@@ -39,10 +39,18 @@ The next bounded strategy investigation tests whether a legitimate reduction of 
 It must check the actual equation and nonnormality after each proposed operation.
 Arbitrary left or right multiplication, nonunitary similarity, and subtraction of an arbitrary cyclic polynomial are not assumed to preserve those properties.
 Increasing the already solved Laurent degree or an unexplained word-ball search would not advance this missing step.
-The [new transformation investigation](../drafts/Yin_D_A0036.md) gives a development obstruction to genuine affine mixing with the adjoint, and an actual free-group control against unrestricted one-sided translation.
-Its remaining polynomial-current mechanism relies on the explicitly unreviewed [L63 interface](../ledger/Yin_L_A0063_v1.md#the-exact-serre-to-current-interface).
-Before treating that mechanism as an accepted input, inspect the interface independently and identify a scalar-group support decrease that keeps the transformed element nonnormal.
-Cancelling one old coefficient while adding uncontrolled support does not meet that obligation.
+The [transformation theorem](../claims/Yin_C_A0378_v1.md#decision-reviewed-transformations), independently checked in [R302](../audits/reviews/Yin_R_A0302_v1.md#whole-finding), excludes genuine affine mixing with the adjoint while preserving the cubic equation and nonnormality.
+Its exact polynomial-current transformations preserve the equation, and nonnormality of \(F=p(T_D)D\) is equivalent to \([D^*,F]\ne0\).
+Every finite iteration is already one polynomial transformation of the original witness, so iteration alone supplies no larger class of operations.
+The necessary classical current interface was separately checked in [R300](../audits/reviews/Yin_R_A0300_v1.md#whole-finding); R302 covers the complete extracted proof and all new applications.
+
+For a fixed degree \(N\) and desired support \(R\), the theorem gives the exact finite test
+\(\operatorname{rank}\binom{B_{N,R}}{C_N}>\operatorname{rank}B_{N,R}\), with actual collected group coefficients.
+The next investigation is whether the cubic equation and scalar torsion-free group structure force this strict inequality for some proper subset \(R\) of a hypothetical minimal witness's support, or instead obstruct all such decreases.
+The first missing step is simultaneous cancellation of every exterior coefficient while retaining a nonzero \(C_N\) image.
+Neither spectral positivity nor increasing the transformation degree supplies that inequality.
+The finite-matrix control shows that an argument using only the general tracial identities cannot establish the required decrease.
+The free-group translation control starts from a normal cubic solution and excludes unrestricted preservation on all solutions; it is not evidence about the effect on a particular hypothetical nonnormal solution.
 The [characteristic-transfer route](Yin_S_A0009.md#current-allocation) remains deferred until a new actual-image input or verified collected source tuple is available.
 
 For the usual adjoint and \(\partial_D X=[D,X]\), [C_A0095](../claims/Yin_C_A0095_v1.md#statement) proves that the fixed torsion-free group ring is a domain exactly when every \(D\) with \(\partial_D^3(D^*)=0\) is normal.

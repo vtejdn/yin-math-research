@@ -195,7 +195,9 @@ The [existing congruence-group coverage](../ledger/Yin_L_A0001_v2.md#consequence
 Hence the entire endpoint family already has integer rank, although the exact integer is not calculated here.
 That source application is not used in the proof of the punctured units, projection identity or spectral estimate above.
 Those formulas remain a boundary on endpoint rank preservation.
-A route toward new Atiyah coverage for the double must address a genuinely mixed original-group matrix or supply an additional rank-preserving reduction to an already covered vertex; enlarging this vertex-endpoint family alone does not do so.
+The later [analytic-double theorem](Yin_C_A0377_v1.md#decision-reviewed-analytic-doubles) independently covers every complex matrix over the whole double.
+It is not an input to the corner proof or an endpoint rank-preservation statement; the exact jump and spectral formulas above retain their original scope.
+Further enlargement of this vertex-endpoint family supplies no additional integrality coverage for that group.
 
 ## Assessment history
 
