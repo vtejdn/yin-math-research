@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Use computable height and class equations to eliminate cyclic exponents, then test the surviving square-zero coefficients on actual product fibers. |
+| priority | Test actual conjugate-mate and diagonal-collision configurations before selecting another square-zero coefficient system. |
 
 ## Current allocation
 
@@ -39,6 +39,13 @@ Actual word equality normalizes the input and collects the ordered product fiber
 A finite union of nonzero-coordinate charts gives both number-field positive witnesses and rational unit-ideal negative certificates, with a terminating certificate enumeration.
 The procedure covers arbitrary Laurent degree and every separately prescribed nilpotence index, but no solver has been run here and no arbitrary-support negative stopping rule follows.
 Further work should select an actual unresolved support family whose decision changes the remaining route, rather than repeat a solved Laurent degree range or confuse a theorem of decidability with a completed search.
+The [class-balanced support comparison](../ledger/Yin_L_A0092_v1.md#allocation-conclusion-and-remaining-gap) supplies no worthwhile new fixed solver instance.
+Its isospectral four-word family passes the class equations but has sixteen distinct ordered products, so diagonal coefficients already exclude a nonzero square-zero solution.
+The complete finite table and reproduction command are retained there, together with the development calculation that higher-current class traces are automatic commutator identities.
+These new comparisons are not independently reviewed Claim inputs.
+The next discriminating question is whether the actual group admits a finite nonempty support with explicit conjugate mates and a second representation of every diagonal product, or whether a structural argument excludes such configurations.
+Only supplied group-word certificates or a justified structural proof can answer that question; no general conjugacy oracle or unexplained larger word ball is selected.
+The torsion-free Klein-bottle control shows that such a surviving configuration need not be a zero divisor, so this proposed screen is not identified with the original domain question.
 
 The [complete Laurent theorem](../claims/Yin_C_A0095_v10.md#decision-reviewed-full-laurent-family), independently checked in [R298](../audits/reviews/Yin_R_A0298_v1.md#whole-finding), proves
 \(\operatorname{ad}_{P(c)+W}^3((P(c)+W)^*)=0\Rightarrow[P(c)+W,(P(c)+W)^*]=0\)

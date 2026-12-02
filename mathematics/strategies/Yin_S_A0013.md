@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test original-factor descent of the known rational-trace free-extension formulas, without repeating their established membership conclusion. |
+| priority | Select an input-dependent rational-coefficient condition that survives the retained specialization and canonical-projection controls. |
 
 ## Current allocation
 
@@ -184,9 +184,17 @@ Thus faithful tracial freeness and unitary generators alone cannot supply the de
 The same fixed result recovers a conditional canonical half-trace kernel in a free extension, without producing such a kernel or descending it to the original factor.
 The earlier [free cyclic-extension theorem](../claims/Yin_C_A0124_v1.md#decision-free-cyclic-kernel), independently checked in [R162](../audits/reviews/Yin_R_A0162_v1.md#whole-finding), already recovers every rational-trace kernel in a free extension and provides rank-metric approximants at irrational trace.
 Extending the half-trace membership conclusion alone is therefore not a new investigation.
-A direct finite-row Gram formula is useful only if it improves the known inverse construction or exposes an additional original-factor descent input; scalar dimension balance alone does not establish a matrix expected-support condition.
+The [single-Gram comparison](../ledger/Yin_L_A0091_v1.md#comparison-of-depth-size-and-the-remaining-boundary) completes the bounded follow-up without an improvement of the known inverse-depth bound or an original-factor descent input.
+Its new matrix-support calculation remains unreviewed exploration, and scalar dimension balance alone does not establish the needed matrix position.
+Further enlargement of that already covered rational-trace calibration is deferred.
 The next unresolved question is descent of those exact rational-trace formulas to the original canonical factor; irrational trace still requires finite exact attainment beyond the known approximation.
 The free-group retraction cannot be substituted into all affiliated inverses, and neither of these missing steps follows from the represented control.
+The [canonical coefficient comparison](../ledger/Yin_L_A0093_v1.md#other-inspected-inputs-and-the-next-selection-criterion) found no usable new universal mechanism in its bounded scope.
+It excludes constant unitary matrix substitution for the actual C124 pivots, and gives a canonical torsion-free wreath-product projection whose finite conjugate intersections all remain nonzero.
+The same comparison uses C158 to exclude that projection as the kernel of an actual rational scalar, preserving the distinction between projection geometry and rational input structure.
+Its new deductions remain unreviewed exploration rather than adopted Claim inputs.
+Further constant-matrix specialization and free Gram calibration are deferred; the next route selection must supply a concrete condition on a fixed rational realization's group-ring coefficients, without assuming its kernel is already rational.
+Finite trace windows, general positive Fourier slices and rank approximation alone have the stated retained obstructions and supply no such condition.
 The same fixed comparison rules out treating a general version of C385 as an independent solution, capturing arbitrary original-factor projections in the good factor, or transporting a free-factor source of integer rank onto an arbitrary scalar target.
 No broader universal route emerged from that bounded comparison, and no new strategy identifier is needed for this boundary test.
 The general two-equal-label case, the no-character cases, unrestricted original witnesses and complete removal of the local condition remain open.

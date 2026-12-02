@@ -309,6 +309,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0324](Yin_R_A0324_v1.md#whole-finding) | Independent review of interior positive-square expectation and annihilator descent | [v1](Yin_R_A0324_v1.md) |
 | [Yin_R_A0325](Yin_R_A0325_v1.md#whole-finding) | Independent review of the faithful noncanonical singular control | [v1](Yin_R_A0325_v1.md) |
 | [Yin_R_A0326](Yin_R_A0326_v1.md#whole-opposite-root-finding) | Independent review of bounded opposite-root descent and its unbounded boundary | [v1](Yin_R_A0326_v1.md) |
+| [Yin_R_A0327](Yin_R_A0327_v1.md#whole-common-subgroup-finding) | Independent review of unbounded cyclic descent through a common subgroup | [v1](Yin_R_A0327_v1.md) |
+| [Yin_R_A0328](Yin_R_A0328_v1.md#whole-two-transvection-finding) | Independent review of two-root and two-transvection affiliated descent | [v1](Yin_R_A0328_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
