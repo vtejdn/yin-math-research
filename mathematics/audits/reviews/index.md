@@ -288,8 +288,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0299](Yin_R_A0299_v1.md#whole-free-word-separation-and-sharp-degree-witness) | Independent review of free-word separation by congruence-double twists | [v1](Yin_R_A0299_v1.md) |
 | [Yin_R_A0300](Yin_R_A0300_v1.md#whole-finding) | Independent review of the affine Serre frequency argument | [v1](Yin_R_A0300_v1.md) |
 | [Yin_R_A0301](Yin_R_A0301_v1.md#whole-argument) | Independent review of the non-dyadic lamp projection | [v1](Yin_R_A0301_v1.md) |
-| [Yin_R_A0302](Yin_R_A0302_v1.md#whole-finding) | Independent review of affine and polynomial transformations of cubic adjoint solutions | [v1](Yin_R_A0302_v1.md) |
-| [Yin_R_A0304](Yin_R_A0304_v1.md#whole-proof-finding) | Independent review of complex strong Atiyah for relatively closed analytic doubles | [v1](Yin_R_A0304_v1.md) |
+| [Yin_R_A0302](Yin_R_A0302_v2.md#whole-finding) | Independent review of infinite square-zero current orbits | [v1](Yin_R_A0302_v1.md), [v2](Yin_R_A0302_v2.md) |
+| [Yin_R_A0304](Yin_R_A0304_v3.md#compatible-hnn-finding) | Independent review of the compatible HNN extension | [v1](Yin_R_A0304_v1.md), [v2](Yin_R_A0304_v2.md), [v3](Yin_R_A0304_v3.md) |
+| [Yin_R_A0305](Yin_R_A0305_v1.md#whole-finding) | Independent review of support rigidity and finite current orbits | [v1](Yin_R_A0305_v1.md) |
+| [Yin_R_A0308](Yin_R_A0308_v1.md#support-theorem) | Ope26g: complete support proof and torsion-free consequences | [v1](Yin_R_A0308_v1.md) |
+| [Yin_R_A0309](Yin_R_A0309_v1.md#whole-argument) | Independent review of endpoint recovery and matrix self-similarity | [v1](Yin_R_A0309_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

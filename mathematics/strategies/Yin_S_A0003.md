@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Extend the proved analytic-double coverage to compatible unequal vertices, then test the precise ambient and relative-closedness limits. |
+| priority | Verify the finite-graph quotient and free-kernel construction beyond the proved compatible amalgam and single-HNN cases. |
 
 ## Current allocation
 
@@ -33,10 +33,17 @@ The [combined-twist and short-word probes](../drafts/Yin_D_A0034.md#a-combined-t
 They are not inputs to C377, and further twist searches on the now covered double are deferred.
 The [selected recent linearity-source comparison](../drafts/Yin_D_A0034.md#a-related-linearity-theorem-and-its-present-scope) remains confined to its actual statement-level findings.
 
-The next candidate takes finitely generated \(A,B\le P\), with the same subgroup \(H\) relatively closed in both, and compares \(A*_H B\) with a covered double.
-The [direct embedding argument](../drafts/Yin_D_A0034.md#a-shorter-extension-to-different-vertex-groups) sets \(V=\langle A,B\rangle\) and \(K=V\cap\overline H^{\,P}\); the intended embedding preserves all nonedge syllables because \(A\cap K=H=B\cap K\).
-Fix and independently check this extension before using its broader conclusion.
-After that, test where compatible embeddings into one ambient \(P\), or relative closedness, actually fail; those requirements are not supplied for arbitrary torsion-free groups.
+The [compatible-amalgam extension](../claims/Yin_C_A0377_v2.md#decision-reviewed-compatible-amalgams), independently checked in [R304 v2](../audits/reviews/Yin_R_A0304_v2.md#compatible-amalgam-finding), now covers different finitely generated vertices in the same ambient group with the same edge relatively closed in both.
+It enlarges the intermediate edge to the closure intersection in the generated overgroup and preserves every original reduced syllable.
+The [compatible-HNN theorem](../claims/Yin_C_A0377_v3.md#decision-reviewed-compatible-hnn), independently checked in [R304 v3](../audits/reviews/Yin_R_A0304_v3.md#compatible-hnn-finding), also covers one associated isomorphism implemented by a specified ambient conjugator, with both associated subgroups relatively closed.
+Its two Britton orientations and embedding through a centralizer extension are proved; iteration alone gives no common analytic ambient realization for a larger graph.
+
+The [finite-graph candidate](../drafts/Yin_D_A0034.md#finite-graphs-through-a-free-kernel-and-a-wreath-embedding) starts instead from one actual homomorphism of the whole graph group into \(P\), injective on each vertex, with the incident edge images relatively closed there.
+The first missing interface is the simultaneous quotient graph and tail preservation of all nonedge labels; the next is the finite-rank free kernel of its finite image map.
+A normalized wreath embedding of that extension and its pullback to an open subgroup of \(P\) would supply the analytic image groups.
+These new interfaces and their conventions remain to be fixed, not inferred from the already proved one-edge cases.
+The [Klein-bottle calibration](../drafts/Yin_D_A0034.md#failure-of-the-three-adic-coset-construction-without-relative-closedness) shows why the specific three-adic coset construction can lose a nonidentity word when relative closedness is dropped, although that group itself has strong Atiyah.
+Compatibility and relative closedness are still not supplied for arbitrary torsion-free groups.
 
 ## Mechanism and known inputs
 
@@ -57,7 +64,7 @@ An application to A0001 still needs an independently supplied quotient family an
 
 ## First discriminating step
 
-Complete the proposed unequal-vertex embedding into the covered double with exact normal-form and subgroup-inheritance interfaces.
+Fix the finite quotient graph, prove its kernel free of finite rank, and check the actual wreath and pullback maps on every edge and stable letter.
 For a genuinely different candidate group, identify the compatible ambient maps and edge topology before investing in larger matrix representations.
 The rank-convergence input is already available through JZ19 when the image groups are sofic; it is not the current gap for this construction.
 Require each approximation to preserve integer rank, or prove the additional divisibility needed to recover integers from a finer denominator lattice.

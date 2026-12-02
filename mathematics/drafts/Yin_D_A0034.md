@@ -25,7 +25,7 @@ The larger full-centralizer family remains a distinct unresolved candidate.
 The earlier six-dimensional calculation below retains the concrete obstruction and its first successful repair.
 The subsequent [finite-coset construction](#finite-coset-quotients-give-a-candidate-for-the-whole-double) proves complex strong Atiyah on this particular double by a different image family.
 Its complete general form is accepted in [C377](../claims/Yin_C_A0377_v1.md#decision-reviewed-analytic-doubles), including the explicit congruence-double instance, with [independent whole review](../audits/reviews/Yin_R_A0304_v1.md#whole-proof-finding).
-The continuing question below is its extension to different compatible vertex subgroups.
+The continuing question below is the simultaneous construction for a finite graph of compatible vertex and edge groups.
 
 ## Source comparison: actual closures do not identify the universal map
 
@@ -281,35 +281,11 @@ It gives relative-closedness separation, an explicit free-kernel model, equivari
 Its current mathematical assessment and independent-review scope belong to that Claim.
 The earlier twist probes above are different constructions and are not dependencies of the finite-coset proof.
 
-## A shorter extension to different vertex groups
+## The compatible-amalgam extension
 
-The next candidate concerns finitely generated abstract subgroups \(A,B\le P\), where \(P\) is one torsion-free compact three-adic analytic pro-three group.
-Let \(H\le A\cap B\) and assume
-\[
- A\cap\overline H^{\,P}=H=B\cap\overline H^{\,P}.
-\]
-The two edge embeddings are the displayed inclusions in this same ambient group.
-The proposed consequence is complex strong Atiyah for \(A*_H B\), still not for arbitrary edge embeddings or arbitrary torsion-free groups.
-
-Put \(V=\langle A,B\rangle\le P\), \(C=\overline H^{\,P}\), and \(K=V\cap C\).
-Then \(V\) is finitely generated, \(H\le K\subset C\), and
-\[
- \overline K^{\,P}=C,\qquad V\cap\overline K^{\,P}=K,\qquad
- A\cap K=H=B\cap K.
-\]
-Indeed \(H\le K\) gives \(C\subseteq\overline K^{\,P}\), while closedness of \(C\) gives the reverse inclusion.
-The final two intersections use exactly the two relative-closedness hypotheses.
-
-The maps \(A\to V_1\) and \(B\to V_2\) induce
-\[
-                         A*_H B\longrightarrow V*_K V.
-\]
-They are injective on the amalgam: each nonedge syllable remains outside \(K\), so a nonempty alternating reduced word stays reduced in the target; a nonidentity edge element remains nonidentity in a vertex.
-Thus the accepted C377 theorem and torsion-free subgroup inheritance would give the proposed consequence once this new embedding interface is fixed and independently checked, without constructing another analytic image family.
-No assertion \(A\cap B=H\) is needed; elements in the larger intersection remain in different vertex copies.
-The normal-form input is the standard amalgam reduction described in [DW13, arXiv v3, Proposition 3.3, Example 3.11 and Remark 3.13](../literature/pdf/DW13--arxiv-v3.pdf#page=22), printed/PDF pp. 22--25.
-Those passages and their surrounding graph conventions were inspected for this use; this is not a full audit of DW13.
-This extension is new development and is not included in C377 v1's statement or its independent review.
+The complete different-vertex extension is accepted in [C377 v2](../claims/Yin_C_A0377_v2.md#decision-reviewed-compatible-amalgams), with [independent review](../audits/reviews/Yin_R_A0304_v2.md#compatible-amalgam-finding).
+It enlarges the edge only in the generated overgroup and preserves every nonedge syllable of the two original vertices.
+The fixed Claim owns the complete closure, injection and regular-rank argument.
 
 A more elaborate finite-extension route was considered before this embedding comparison.
 The standard Kaluzhnin--Krasner construction embeds a group extension in the complete wreath product of its kernel and quotient.
@@ -317,7 +293,94 @@ The standard Kaluzhnin--Krasner construction embeds a group extension in the com
 The arXiv record identifies the 2015 submission; the rendered PDF title page also prints 23 August 2021, so that header is not treated as a separate verified submission.
 Only this introductory construction was inspected, not the later splitting and metabelian results or the original Kaluzhnin--Krasner paper.
 The shorter inclusion into \(V*_K V\) makes that additional construction unnecessary for the present two-vertex extension.
-The next work is to check and fix this direct extension at its own scope, then determine which compatibility or relative-closedness assumptions remain decisive beyond it.
+The compatible-amalgam extension uses the shorter direct embedding.
+The wreath construction becomes relevant again for the separate finite-graph candidate below, whose quotient extension need not split.
+
+## One HNN edge implemented by an ambient conjugator
+
+The complete one-HNN argument is accepted in [C377 v3](../claims/Yin_C_A0377_v3.md#decision-reviewed-compatible-hnn), with [independent review](../audits/reviews/Yin_R_A0304_v3.md#compatible-hnn-finding).
+It matches both Britton pinches under \(t\mapsto zp\), embeds the centralizer extension into a relatively closed double in \(P\times\mathbb Z_3\), and restricts the accepted rank theorem.
+The specified ambient conjugator and both relative-closedness conditions remain hypotheses.
+The proof of this fixed version does not assert a finite-graph theorem.
+
+## Finite graphs through a free kernel and a wreath embedding
+
+The next candidate concerns a finite connected graph of finitely generated vertex groups, with fundamental group \(\Gamma\), together with a specified homomorphism
+\[
+                            \phi:\Gamma\longrightarrow P,
+\]
+where \(P\) is one torsion-free compact three-adic analytic pro-three group.
+Require that \(\phi\) be injective on each vertex group and that each incident edge image be relatively closed in its vertex image for the induced topology from \(P\).
+The map \(\phi\) is permitted to have a kernel on mixed words.
+Its existence supplies compatibility of all edge maps and stable letters at once, rather than asking whether separate vertex embeddings can be chosen compatibly.
+The candidate conclusion is complex strong Atiyah for \(\Gamma\), still under these explicit common-ambient and edge hypotheses.
+
+Here is the proposed complete construction and its current verification boundary.
+Choose a decreasing cofinal normal sequence \(P_l\) as in C377 v1 and reduce the vertex images and edge images modulo \(P_l\).
+Using the reductions of \(\phi\)'s stable-letter images should produce a quotient graph of finite groups \(\Gamma_l\), a map \(\gamma_l:\Gamma\to\Gamma_l\), and a compatible map
+\[
+ \pi_l:\Gamma_l\longrightarrow I_l\le P/P_l,
+ \qquad \pi_l\gamma_l=q_l\phi,
+\]
+where \(I_l\) is the finite image.
+The intended vertex restrictions of \(\pi_l\) are the actual subgroup inclusions into \(P/P_l\).
+Relative closedness should preserve every nonedge label in a given finite reduced graph word at every sufficiently large level, so that \(\gamma_l\) eventually detects that word.
+
+The first new interface to fix is this quotient graph with all edge-kernel identifications and reduced-word exclusions simultaneously checked.
+The next is that
+\[
+                    F_l:=\ker\pi_l
+\]
+is free of finite rank: the expected proof uses its free action on the Bass--Serre tree, since it meets every conjugate of a vertex group trivially, followed by finite index and finite generation.
+These are established Bass--Serre mechanisms, but their exact source passages and this application have not yet been fixed here.
+No finite \(\Gamma_l\) or torsion-free \(\Gamma_l\) is asserted.
+
+If these interfaces hold, put \(P'_l=q_l^{-1}(I_l)\), and use the pullback
+\[
+ \widehat\Gamma_l
+    =\{(g,p)\in\Gamma_l\times P'_l:\pi_l(g)=q_l(p)\}.
+\]
+It receives the whole-group map \(x\mapsto(\gamma_l(x),\phi(x))\).
+A normalized transversal for \(\Gamma_l\to I_l\) gives the standard Kaluzhnin--Krasner embedding
+\[
+                    \Gamma_l\hookrightarrow F_l^{I_l}\rtimes I_l
+\]
+over the same quotient \(I_l\), without assuming the extension splits.
+Pulling it back gives
+\(\widehat\Gamma_l\hookrightarrow F_l^{I_l}\rtimes P'_l\).
+Embedding the finite-rank free \(F_l\) in \(K=I+3M_2(\mathbb Z_3)\) componentwise then gives
+\[
+                  \widehat\Gamma_l\hookrightarrow K^{I_l}\rtimes P'_l.
+\]
+The action here is the finite coordinate permutation from the wreath embedding.
+Its exact left/right convention and pullback formula still need to be written and checked together; the inspected Ols15 formula above supplies the standard source input.
+
+The last group should satisfy the same compact analytic pro-three and torsion-free checks as C377 v1: \(P'_l\) is an open subgroup of \(P\), the coordinate action has finite image, and a finite-order element first projects trivially to \(P'_l\), then is trivial in the \(K\) coordinates.
+Tail separation would then give the already established complex marked-rank argument.
+This does not require the intermediate amalgams to embed faithfully in one fixed analytic group.
+It is a new candidate beyond the accepted double and compatible-amalgam results, not an accepted finite-graph conclusion.
+The next investigation is to fix the two indicated graph interfaces and the actual wreath/pullback conventions before any new theorem is adopted.
+
+## Failure of the three-adic coset construction without relative closedness
+
+Take the additive ambient group \(P=\mathbb Z_3\), the subgroup \(V=\mathbb Z\), and \(H=2\mathbb Z\).
+Multiplication by two is a homeomorphism of \(\mathbb Z_3\), so \(\overline H^{\,P}=P\) and \(V\cap\overline H^{\,P}=V\ne H\).
+For every finite three-power quotient, the image of \(H\) is the entire quotient, so the coset set \(Q_l/H_l\) is a singleton.
+The free factor in C377 v1's construction is then trivial and all its maps reduce to the fold into \(P\).
+They kill the nonidentity amalgam word \(xy^{-1}\) in
+\[
+                          V*_H V=\langle x,y\mid x^2=y^2\rangle.
+\]
+It is nonidentity by reduced normal form, since neither \(1\) nor \(-1\) in the additive vertex belongs to \(2\mathbb Z\).
+
+This is not a counterexample to strong Atiyah.
+Put \(u=xy^{-1}\), \(t=y\), so \(x=ut\).
+The defining relation becomes \(tut^{-1}=u^{-1}\), giving the Klein-bottle group \(\mathbb Z\rtimes_{-1}\mathbb Z\).
+Its explicit pair model is torsion-free: a finite-order pair projects to zero in the second \(\mathbb Z\), after which its first coordinate also vanishes.
+The subgroup generated by \(u,t^2\) is free abelian of rank two and has index two.
+This torsion-free elementary-amenable group is among the [known positive classes](../ledger/Yin_L_A0001_v1.md#known-positive-results).
+The failed conclusion is the universal separation of this particular three-adic coset construction after omitting its closedness assumption.
+Changing the prime or using a different construction is a different mechanism; the example does not make relative closedness a necessary condition for strong Atiyah.
 
 ## A related linearity theorem and its present scope
 

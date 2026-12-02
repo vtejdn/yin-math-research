@@ -90,6 +90,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_L_A0083](Yin_L_A0083_v1.md) | Original-group calibrations of the order-twenty-six homology obstruction | [v1](Yin_L_A0083_v1.md) |
 | [Yin_L_A0084](Yin_L_A0084_v3.md) | Generator commutation and the unchanged common-kernel obstruction | [v1](Yin_L_A0084_v1.md), [v2](Yin_L_A0084_v2.md), [v3](Yin_L_A0084_v3.md) |
 | [Yin_L_A0085](Yin_L_A0085_v2.md) | Non-dyadic rational projections and the lamp trace obstruction | [v1](Yin_L_A0085_v1.md), [v2](Yin_L_A0085_v2.md) |
+| [Yin_L_A0086](Yin_L_A0086_v1.md) | Support rigidity and the finite-orbit boundary for cubic witnesses | [v1](Yin_L_A0086_v1.md) |
 | [Yin_L_F0001](Yin_L_F0001_v1.md) | Original normal polynomial-domain contract comparison | [v1](Yin_L_F0001_v1.md) |
 | [Yin_L_F0002](Yin_L_F0002_v1.md) | Bounded Linearization: Exploratory Evidence | [v1](Yin_L_F0002_v1.md) |
 | [Yin_L_F0003](Yin_L_F0003_v1.md) | Boundedness after the Affiliated Main Theorem | [v1](Yin_L_F0003_v1.md) |

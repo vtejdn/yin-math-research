@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test a support-reduction or broader structural mechanism that preserves the actual cubic adjoint equation; the entire selected cyclic Laurent family is complete. |
+| priority | Investigate exterior coefficient dependence for the remaining infinite-orbit square-zero witnesses; the finite-orbit branch is excluded by the newly adopted source input. |
 
 ## Current allocation
 
@@ -35,7 +35,7 @@ This completes the selected arbitrary-Laurent family: no cyclic-degree band rema
 It does not settle supports containing unrestricted transverse products or arbitrary finite annihilators, and it does not decide the all-group domain conjecture.
 The [independent-second-vector result](../claims/Yin_C_A0095_v5.md#statement) remains a separate stronger implication on its own two-square support family; its distinct hypotheses and scope are not merged into the new genuine-adjoint theorem.
 
-The next bounded strategy investigation tests whether a legitimate reduction of a general nonnormal cubic witness can reach a controlled support family, or whether a different structural input can handle the missing supports.
+The current investigation follows square-zero witnesses in their actual scalar support subgroups, as permitted by the same-group C95 reduction, and asks for a real support decrease or another contradiction.
 It must check the actual equation and nonnormality after each proposed operation.
 Arbitrary left or right multiplication, nonunitary similarity, and subtraction of an arbitrary cyclic polynomial are not assumed to preserve those properties.
 Increasing the already solved Laurent degree or an unexplained word-ball search would not advance this missing step.
@@ -46,11 +46,31 @@ The necessary classical current interface was separately checked in [R300](../au
 
 For a fixed degree \(N\) and desired support \(R\), the theorem gives the exact finite test
 \(\operatorname{rank}\binom{B_{N,R}}{C_N}>\operatorname{rank}B_{N,R}\), with actual collected group coefficients.
-The next investigation is whether the cubic equation and scalar torsion-free group structure force this strict inequality for some proper subset \(R\) of a hypothetical minimal witness's support, or instead obstruct all such decreases.
-The first missing step is simultaneous cancellation of every exterior coefficient while retaining a nonzero \(C_N\) image.
-Neither spectral positivity nor increasing the transformation degree supplies that inequality.
+The [support and orbit comparison](../ledger/Yin_L_A0086_v1.md), independently checked in [R305](../audits/reviews/Yin_R_A0305_v1.md#whole-finding), proves that universal success of such proper-support descent already equals the original fixed-group domain question.
+It is not a smaller universal lemma that has been separated from that difficulty.
+When the support labels have distinct images in the support subgroup's abelianization, every current remaining in their span is only a scalar multiple of the original element.
+The square-zero search already has zero abelianized image and lies outside that separated-support case.
+Its occupied abelianized fibers have zero coefficient sums.
+
+For square-zero witnesses, extracting an extreme nonconstant real-character layer is a legal strict support reduction outside the polynomial-current family.
+Minimum square-zero support therefore makes every real character constant on its support, giving free abelian rank at most one for that support subgroup.
+This is distinct from C103's stronger normalization of a geometrically minimal pair; its independently translated factors need not remain equal or square-zero.
+The [same comparison](../ledger/Yin_L_A0086_v1.md#minimality-comparison) retains these different minimalities and the absence of a termination argument for repeated kernel passage.
+The first missing polynomial-current step remains simultaneous cancellation of every exterior coefficient while retaining a nonzero output.
+Neither spectral positivity nor increasing the transformation degree supplies that dependence.
 The finite-matrix control shows that an argument using only the general tracial identities cannot establish the required decrease.
 The free-group translation control starts from a normal cubic solution and excludes unrestricted preservation on all solutions; it is not evidence about the effect on a particular hypothetical nonnormal solution.
+
+The [infinite-orbit theorem](../claims/Yin_C_A0378_v2.md#decision-reviewed-infinite-square-zero-orbits), independently checked in [R302 v2](../audits/reviews/Yin_R_A0302_v2.md#whole-finding), now excludes finite current orbits for any nonzero square-zero scalar in a torsion-free group algebra.
+The new source input is Ope26g, Theorem 1.1, in its fixed 24 September 2026 edition, whose complete necessary proof has the separate [independent source finding](../audits/reviews/Yin_R_A0308_v1.md#support-theorem).
+A finite orbit would give an explicit finite-support projection with augmentation zero and positive trace, contradicting the source's direct scalar trace consequence.
+This adoption is new and does not retrospectively enlarge the conditional L86 comparison or its review.
+
+The remaining square-zero witnesses therefore have linearly independent \(T^nD\), infinite positive spectrum of \(D^*D\), and \(\operatorname{rank}C_N=N+1\) for every \(N\).
+The precise missing support condition is now \(\operatorname{rank}B_{N,R}<N+1\); no such rank drop follows from the full commutator-column rank.
+Concentrate on this actual exterior dependence in the zero-abelianized-image class, or on another argument excluding that class.
+The possible finite-orbit extension to general cubic solutions still needs its own representation-to-projection proof and is not required for the current square-zero reduction.
+No new trace assertion about inverse-closure projective classes is available from the source theorem.
 The [characteristic-transfer route](Yin_S_A0009.md#current-allocation) remains deferred until a new actual-image input or verified collected source tuple is available.
 
 For the usual adjoint and \(\partial_D X=[D,X]\), [C_A0095](../claims/Yin_C_A0095_v1.md#statement) proves that the fixed torsion-free group ring is a domain exactly when every \(D\) with \(\partial_D^3(D^*)=0\) is normal.

@@ -4,4 +4,5 @@ The [33-page author PDF](../../../literature/pdf/Ope26g.pdf) and its [official s
 Printed and PDF page numbers agree.
 The [contents](../../../literature/contents/Ope26g.md) cover both contents pages.
 
-[Yin's source unit](Yin_U001.md#ope26g-u001) checks the implication from the stated support theorem to the torsion-free trace formula and its scope for an inverse-layer application.
+[Yin's source unit](Yin_U001.md#ope26g-u001) explains the support proof, torsion-free trace formula, scalar-idempotent consequence, and their algebraic scope.
+The [fixed proof review](../../reviews/Yin_R_A0308_v1.md#support-theorem) records the complete necessary support-theorem inspection and its limits separately from the corollary recheck.
