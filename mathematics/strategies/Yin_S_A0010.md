@@ -76,6 +76,9 @@ Its represented group algebra nevertheless has an explicit nonzero linear kernel
 Thus these combined abstract hypotheses cannot force the missing exterior dependence.
 The next investigation must retain the original collected group coefficients or another additional property of the actual scalar group algebra; replacing that algebra by a faithful representation of its group elements loses decisive information.
 The same control creates a trace-one-half projection only after an affiliated inversion at which its augmentation cannot extend, so an algebraic idempotent trace formula cannot silently be reused there.
+The [actual-group calibration](../ledger/Yin_L_A0087_v2.md#regular-ranks), independently checked in [R310 v2](../audits/reviews/Yin_R_A0310_v2.md#whole-finding), further proves complex strong Atiyah and the domain property for that same generating group.
+One fixed transcendental 5-adic evaluation embeds its entire Laurent matrix group in a torsion-free analytic pro-5 congruence group; the complex group-algebra coefficients remain unchanged when the published group-class theorem is applied.
+Thus this represented quotient cannot supply a counterexample for its actual generating group, even through a different proposed lift.
 The possible finite-orbit extension to general cubic solutions still needs its own representation-to-projection proof and is not required for the current square-zero reduction.
 No new trace assertion about inverse-closure projective classes is available from the source theorem.
 The [characteristic-transfer route](Yin_S_A0009.md#current-allocation) remains deferred until a new actual-image input or verified collected source tuple is available.

@@ -293,7 +293,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0305](Yin_R_A0305_v1.md#whole-finding) | Independent review of support rigidity and finite current orbits | [v1](Yin_R_A0305_v1.md) |
 | [Yin_R_A0308](Yin_R_A0308_v1.md#support-theorem) | Ope26g: complete support proof and torsion-free consequences | [v1](Yin_R_A0308_v1.md) |
 | [Yin_R_A0309](Yin_R_A0309_v1.md#whole-argument) | Independent review of endpoint recovery and matrix self-similarity | [v1](Yin_R_A0309_v1.md) |
-| [Yin_R_A0310](Yin_R_A0310_v1.md#whole-finding) | Independent review of prime augmented algebras and their unitary-group quotient | [v1](Yin_R_A0310_v1.md) |
+| [Yin_R_A0310](Yin_R_A0310_v2.md#whole-finding) | Independent review of prime quotient controls and strong Atiyah for the actual unitary group | [v1](Yin_R_A0310_v1.md), [v2](Yin_R_A0310_v2.md) |
 | [Yin_R_A0312](Yin_R_A0312_v1.md#whole-controller-chain) | Independent review of the finite weighted spin controller and original-target recovery | [v1](Yin_R_A0312_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
