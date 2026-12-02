@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether polynomial-representation centralizer twists detect the next mixed word of the congruence double, with each image in a covered three-adic group. |
+| priority | Investigate systematic separation of mixed vertex words by compatible edge and diagonal twists; retain the proved free-subgroup separation and its exact common-kernel limit. |
 
 ## Current allocation
 
@@ -23,12 +23,17 @@ The [verified vertex source application](../ledger/Yin_L_A0001_v2.md#the-contain
 If the proposed maps separate every nonidentity word, block products supply marked approximants and the retained JZ19 rank-convergence theorem would give integrality on the double.
 The separation property is unproved; no faithful representation or new group coverage is asserted.
 
-The development probe finds that natural representations and all their direct copies kill \([a_1,a_2]\), whereas an explicit symmetric-square twist detects that word.
-That particular six-dimensional family still kills higher commutators.
-These are retained direct calculations, not independently accepted new Claims.
-The next bounded test is to detect \([[a_1,a_2],[a_1^2,a_2]]\) using the full centralizer and a small range of integral polynomial representations, or establish a common kernel for that chosen representation class.
-It concerns the actual quotient homomorphism, not an auxiliary matrix trace or another vertex-endpoint rank calculation.
-An unsuccessful bounded test would not exclude all such maps, and success on one word would not prove the required separation property.
+The [free-word theorem](../claims/Yin_C_A0376_v1.md#decision-reviewed-free-word-separation), independently checked in [R299](../audits/reviews/Yin_R_A0299_v1.md#whole-free-word-separation-and-sharp-degree-witness), now separates every nonidentity word in \(\langle a_1,a_2\rangle\) by a word-dependent whole-double map to a covered image group.
+It also gives one block product for every finite selected set, a nilpotence-class bound for every centralizer twist at each fixed symmetric-power degree, and the sharp degree-five witness for the specified higher commutator.
+The diagonal family nevertheless kills \(s_1s_2^{-1}\) for \(s=I+3E_{21}\), in every degree and finite block product.
+It therefore cannot furnish the required approximants for the entire double.
+
+The [continuing combined-twist probe](../drafts/Yin_D_A0034.md#a-combined-twist-detects-a-mixed-commutator) multiplies the diagonal twist by a power of the edge image.
+Its new direct calculation preserves the free-word images, removes that particular shared kernel element, and detects one commutator joining the two kinds of words.
+This extension remains development material; it is not included in the independent acceptance of C376.
+The next investigation must establish a systematic mixed-word separation property or expose a common kernel for the enlarged family.
+Success on the exhibited words is insufficient for full-double faithfulness or rank transfer.
+The [selected recent linearity-source comparison](../drafts/Yin_D_A0034.md#a-related-linearity-theorem-and-its-present-scope) supplies no applicable general theorem for this double at its inspected scope.
 
 ## Mechanism and known inputs
 
@@ -49,7 +54,7 @@ An application to A0001 still needs an independently supplied quotient family an
 
 ## First discriminating step
 
-For the selected congruence double, establish whether the specified whole-group maps separate the next mixed word before investing in a general marked-approximation argument.
+For the selected congruence double, test a systematic normal-form criterion for the compatible combined twists, retaining every original vertex syllable and the edge matching.
 Identify exactly which existing rank theorem applies.
 If none does, test a determinant, spectral-profile or other estimate that uniformly prevents positive spectral mass from accumulating at zero.
 Require each approximation to preserve integer rank, or prove the additional divisibility needed to recover integers from a finer denominator lattice.

@@ -14,65 +14,35 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Resolve the remaining cyclic degrees two through eight using the full projected equation and exact return coordinates; preserve all coefficient cancellations. |
+| priority | Test a support-reduction or broader structural mechanism that preserves the actual cubic adjoint equation; the entire selected cyclic Laurent family is complete. |
 
 ## Current allocation
 
-The [five-label obstruction](../claims/Yin_C_A0095_v3.md#statement), independently checked in [R269](../audits/reviews/Yin_R_A0269_v1.md#whole-finding), excludes the triple relation on that exact full support by a single nonzero coefficient.
-The [six-label calculation](../claims/Yin_C_A0095_v4.md#statement), independently checked in [R271](../audits/reviews/Yin_R_A0271_v1.md#whole-finding), has a nonempty premise and gives exact normality certificates.
-Its 336 multiplier questions give 160 memberships and 176 nonmembers; each nonzero self-commutator coefficient has a successful multiplier.
-A failed individual multiplier is not failure of that sufficient criterion or a genuine-adjoint solution.
+The [complete Laurent theorem](../claims/Yin_C_A0095_v10.md#decision-reviewed-full-laurent-family), independently checked in [R298](../audits/reviews/Yin_R_A0298_v1.md#whole-finding), proves
+\(\operatorname{ad}_{P(c)+W}^3((P(c)+W)^*)=0\Rightarrow[P(c)+W,(P(c)+W)^*]=0\)
+for every finite complex Laurent polynomial \(P\) and every complex combination \(W\) of the twelve transverse letters.
+All zero coefficients are allowed.
+For cyclic degree at least two and nonzero \(W\), it also forces a common adjoint scalar of modulus one and a constant difference \(\eta P-P^\#\).
+The low-degree case supplies normality only.
 
-The [two-square strengthening](../claims/Yin_C_A0095_v5.md#statement), independently checked in [R274](../audits/reviews/Yin_R_A0274_v1.md#whole-finding), now proves
-\(\operatorname{ad}_D^3(Y)=0\Rightarrow[D,Y]=0\)
-for any two elements of the span of \(a,a^{-1},b,b^{-1},b^2,b^{-2}\), with arbitrary independent complex coefficients including zeros.
-For each of the eight opposite coefficient pairs, both unstarred variables have a square certificate; this removes every nonvanishing assumption without a coefficient-face search.
-The actual relator collisions are retained, and the support subgroup has no real character because the original exponent rows \((5,-2),(1,8)\) have determinant \(42\).
-This completes that entire fixed subspace test, without excluding arbitrary finite annihilators of its elements.
+The proof chooses, in each of the six free components, the coordinate absent from its transverse coefficient.
+The [complete three-transverse return classification](../claims/Yin_C_A0374_v3.md#decision-reviewed-complete-three-transverse-returns) retains every finite target and infinite family.
+The exact four-transverse projection then bounds the selected coordinate in \([-3,3]\); the full equation gives two strict degree comparisons without discarding a transverse-count summand.
+The [native reproduction](../computations/programs/Yin_J_A0005/readme.md#exact-projected-degree-bounds) retains the exhaustive target universe and complete coefficient array.
+The earlier degree-nine theorem and full-generator theorem remain the exact inputs used in the fixed proof.
 
-The [complete-alphabet result](../claims/Yin_C_A0095_v6.md#statement), independently checked in [R277](../audits/reviews/Yin_R_A0277_v1.md#whole-finding), proves normality whenever the coefficients at \(c,c^{-1}\) are both nonzero, allowing the other twelve coefficients to vanish.
-Six coefficient identities force the inverse coefficients to be proportional to the conjugate positive coefficients.
-The actual three-type grading and two trace identities then prove normality.
-This covers the whole fourteen-label full-support family without assuming that every independent-variable square certificate succeeds.
+This completes the selected arbitrary-Laurent family: no cyclic-degree band remains.
+It does not settle supports containing unrestricted transverse products or arbitrary finite annihilators, and it does not decide the all-group domain conjecture.
+The [independent-second-vector result](../claims/Yin_C_A0095_v5.md#statement) remains a separate stronger implication on its own two-square support family; its distinct hypotheses and scope are not merged into the new genuine-adjoint theorem.
 
-The native all-squares test itself is complete: rank 3040, 66 memberships and 222 certified nonmemberships among 288 targets.
-A two-coordinate functional explains one obstruction directly.
-Those nonmemberships remain exact linear facts, and the genuine-adjoint trace argument uses additional structure that an independent second vector lacks.
-No arbitrary-support or arbitrary-annihilator conclusion follows.
-
-The [positive and negative strata](../claims/Yin_C_A0095_v7.md#statement), independently checked in [R279](../audits/reviews/Yin_R_A0279_v1.md#whole-finding), now prove normality on each seven-generator layer with arbitrary zero coefficients.
-The eighteen inverse-output pairs cover all 36 nonzero commutator coefficients, although twelve independent-variable square tests fail.
-The exact adjoint identity and the six retained identities also settle each exactly-one-nonzero c/C stratum.
-The [mixed-face theorem](../claims/Yin_C_A0095_v8.md#statement), independently checked in [R282](../audits/reviews/Yin_R_A0282_v1.md#whole-finding), now completes the whole fourteen-generator complex span, allowing arbitrary zero coefficients.
-The exact twelve-label calculation has 150 successful and 42 failed square targets.
-Combining successful variables at both outputs covers 39 inverse pairs; six actual coefficients eliminate the two remaining outputs c and C.
-The 42 independent-variable nonmembers remain valid and do not contradict that genuine-adjoint proof.
-This completes the selected finite-dimensional support family, without proving the domain assertion for arbitrary finite supports or annihilators.
-
-The structural target remains \(D=P(c)+W\), with arbitrary finite complex Laurent \(P\) and \(W\) supported on the twelve fixed transverse labels.
-The [sharp separation theorem](../claims/Yin_C_A0374_v1.md#statement), independently checked in [R287](../audits/reviews/Yin_R_A0287_v1.md#whole-finding), proves trivial transverse cyclic stabilizers and the exact cutoff \(|n|\ge3\) for two transverse factors returning to the cyclic or single-transverse components.
-Its norm and periodic-jet proof covers all integers; the complete small-exponent table supplies every exception, including the sharp identity \(ac^2e=b\).
-This supplies six free Laurent components and a finite rule for internal cyclic factors between two transverse letters.
-
-The [large-degree theorem](../claims/Yin_C_A0095_v9.md#decision-reviewed-large-cyclic-degree), independently checked in [R294](../audits/reviews/Yin_R_A0294_v1.md#whole-finding), proves normality whenever the maximum absolute exponent of \(P\) is at least nine.
-Its first degree comparison forces \(W^*=\eta W\), \(|\eta|=1\), unless \(W=0\); the second forces \(\eta P-P^\#\) to be constant.
-The argument retains all four transverse-count contributions and uses only the accepted two-transverse separation and polynomial coordinate bounds.
-It does not depend on the new complete three-transverse classification.
-Together with the full fourteen-generator result, and invariance under adding a scalar, this leaves only absolute cyclic degrees two through eight within this Laurent family.
-This is a proved bound on the remaining support class, not an assumed truncation of arbitrary \(P\).
-
-The [complete three-transverse theorem](../claims/Yin_C_A0374_v3.md#decision-reviewed-complete-three-transverse-returns) now fixes all 648 positive shapes and every integer parameter, including 36 all-integer families and 312 finite returns.
-Its signed substitution covers all 1728 original triples with every target coordinate retained.
-The exact-entry resolver excludes all 387 classes left by the former finite pass, including the checked diagonal branch; no new return survives.
-The [whole independent inspection](../audits/reviews/Yin_R_A0295_v1.md#verified-scope) and [independent repair review](../audits/reviews/Yin_R_A0296_v1.md#targeted-repair-finding) together cover the complete current proof and native evidence.
-The latter checks the corrected hidden-category bound and every affected class; the original negative finding remains at its actual input scope.
-The [earlier single-family result](../claims/Yin_C_A0374_v2.md#decision-reviewed-unique-three-transverse-return) remains accepted at its original scope.
-
-The [continuing Laurent calculation](../drafts/Yin_D_A0028.md) retains the full equation and the internal coefficient-extraction rule needed for coefficient analysis.
-The next investigation must use the actual sums of returning terms, including the fixed four-transverse contribution; transverse-factor count is not a group grading.
-It may test a sharper extreme-coefficient deduction or a bounded coefficient certificate for the now justified remaining band, with the original complex adjoint constraints intact.
-The five internal coefficients are taken after forming products such as \(PP^\#\); they do not justify discarding the other coefficients of \(P\).
-Even resolving this Laurent family would leave arbitrary finite supports in the triangle group and the original all-group domain conjecture open.
+The next bounded strategy investigation tests whether a legitimate reduction of a general nonnormal cubic witness can reach a controlled support family, or whether a different structural input can handle the missing supports.
+It must check the actual equation and nonnormality after each proposed operation.
+Arbitrary left or right multiplication, nonunitary similarity, and subtraction of an arbitrary cyclic polynomial are not assumed to preserve those properties.
+Increasing the already solved Laurent degree or an unexplained word-ball search would not advance this missing step.
+The [new transformation investigation](../drafts/Yin_D_A0036.md) gives a development obstruction to genuine affine mixing with the adjoint, and an actual free-group control against unrestricted one-sided translation.
+Its remaining polynomial-current mechanism relies on the explicitly unreviewed [L63 interface](../ledger/Yin_L_A0063_v1.md#the-exact-serre-to-current-interface).
+Before treating that mechanism as an accepted input, inspect the interface independently and identify a scalar-group support decrease that keeps the transformed element nonnormal.
+Cancelling one old coefficient while adding uncontrolled support does not meet that obligation.
 The [characteristic-transfer route](Yin_S_A0009.md#current-allocation) remains deferred until a new actual-image input or verified collected source tuple is available.
 
 For the usual adjoint and \(\partial_D X=[D,X]\), [C_A0095](../claims/Yin_C_A0095_v1.md#statement) proves that the fixed torsion-free group ring is a domain exactly when every \(D\) with \(\partial_D^3(D^*)=0\) is normal.

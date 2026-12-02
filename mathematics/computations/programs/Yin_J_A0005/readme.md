@@ -449,3 +449,32 @@ Inspect the status and the separate `lower_bound_discrepancies` array, not only 
 The corrected inputs give `complete_independent_finite_check` with no discrepancies.
 [R295](../../../audits/reviews/Yin_R_A0295_v1.md#native-lower-bound-finding) retains the original 42-record discrepancy and its scope; [R296](../../../audits/reviews/Yin_R_A0296_v1.md#targeted-repair-finding) separately verifies the repair and reconnects it to the whole argument.
 The checker is retained finite evidence, not a formal proof system or a substitute for the all-parameter mathematical review.
+
+## Exact projected degree bounds
+
+The retained [cyclic_projected_degree_bounds.py](cyclic_projected_degree_bounds.py) supplies the exact finite support evidence for the complete Laurent-family theorem [C95 v10](../../../claims/Yin_C_A0095_v10.md#decision-reviewed-full-laurent-family).
+It uses the accepted complete signed output of `cyclic_e3_exact_entry_resolution.py`, the C374 two-factor table, the complete actual-group normalizer, and the proved C95 v9 four-factor target box \([-7,7]^2\).
+It does not enlarge a word ball or use finite exponent samples as an all-integer argument.
+From empty outputs, run the two E3 prerequisite commands above before:
+
+~~~text
+python -B mathematics/computations/programs/Yin_J_A0005/cyclic_projected_degree_bounds.py
+~~~
+
+The program uses Python 3.10 or later and the standard library, with assertions enabled and a default cooperative limit of 120 seconds.
+Its actual containing J name determines the default output directory; `--input` and `--output` accept explicit paths.
+The separate replaceable output is `cyclic_projected_degree_bounds.json`.
+It contains all 144 signed two-factor returns, both placements of the 996 finite three-factor returns and 216 infinite families, the 690 fixed-triple returns, every returning four-letter input and every nonzero projected E4 coefficient row.
+For the second three-factor placement the inverse representative's left and right cyclic shifts are retained.
+The program checks every finite opposite-placement substitution in the actual group.
+
+All \(12^4=20736\) four-letter inputs are compared with the exhaustive theorem-backed set of \(6\cdot15^2\) single-transverse targets.
+There are 4632 returning input words.
+The complete E4 expansion has 82944 raw occurrences, of which 18528 project to these components; collecting commuting coefficient monomials leaves 186 nonzero rows and 4878 nonzero integer entries.
+All projected rows and coefficients match the accepted mixed-face direct expansion.
+For \(t\in\{a,f,g\}\) choose the left coordinate, and for \(t\in\{b,d,e\}\) choose the right coordinate.
+The exact fixed two-, three- and four-letter extrema in that coordinate are respectively \([-1,1]\), \([-2,2]\), and \([-3,3]\) in every component.
+All internal two-factor returns have selected coordinate of absolute value at most two.
+All finite three-factor entries have absolute value at most three; every infinite family has selected coordinate zero or \(n+\beta\), with \(|\beta|\le1\).
+These are complete support and coefficient checks, not independent review of the new normality proof.
+The [independent whole-proof review](../../../audits/reviews/Yin_R_A0298_v1.md#whole-finding) separately reconstructs all four-letter returns and the full coefficient array, and checks both degree comparisons and every declared input.

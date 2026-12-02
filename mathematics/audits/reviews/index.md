@@ -283,6 +283,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0294](Yin_R_A0294_v1.md#whole-finding) | Large cyclic Laurent degree forces normality: independent review | [v1](Yin_R_A0294_v1.md) |
 | [Yin_R_A0295](Yin_R_A0295_v1.md#verified-scope) | Complete three-transverse cyclic returns: independent proof and native review | [v1](Yin_R_A0295_v1.md) |
 | [Yin_R_A0296](Yin_R_A0296_v1.md#targeted-repair-finding) | Complete cyclic returns: independent review of the hidden-category bound repair | [v1](Yin_R_A0296_v1.md) |
+| [Yin_R_A0297](Yin_R_A0297_v1.md#two-failure-comparisons-at-their-exact-scope) | Independent inspection of two-run approximation and enlarged lamp coefficients | [v1](Yin_R_A0297_v1.md) |
+| [Yin_R_A0298](Yin_R_A0298_v1.md#whole-finding) | Full cyclic Laurent normality: independent proof and projection review | [v1](Yin_R_A0298_v1.md) |
+| [Yin_R_A0299](Yin_R_A0299_v1.md#whole-free-word-separation-and-sharp-degree-witness) | Independent review of free-word separation by congruence-double twists | [v1](Yin_R_A0299_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

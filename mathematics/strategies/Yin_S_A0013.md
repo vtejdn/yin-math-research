@@ -117,10 +117,11 @@ Under the retained character and finite-conjugacy hypotheses they are also equiv
 The [original tensor assembly](../ledger/Yin_L_A0084_v3.md#assembly-from-the-original-tensor-and-the-first-missing-step) leaves the precise residuals \([P,h]q,[P,g]q\); the existing endpoint row only annihilates those residuals and cannot be cancelled.
 The branch of further rewriting these same conditions is paused.
 The next strategy assessment must test an additional consequence of the full original tensor, a genuinely weaker sufficient input, or a mechanism that avoids this common-kernel condition.
-The [new strategy comparison](../drafts/Yin_D_A0035.md) tests an expression-specific specialization idea against the existing two-run nonrationality mechanism.
-Its development calibration has group-ring projections converging in rank exponentially fast while losing all sufficiently long equal-run tests; the supports grow, so it does not refute fixed-expression or uniformly controlled alternatives.
-No unconditional recovery route or actual torsion-free seed is obtained.
-Further investment in that lead requires a concrete error estimate on the same rare patterns and control of the fixed expression's inverse gates, rather than another unconditioned rank limit.
+The [rank-approximation and enlarged-lamp comparison](../ledger/Yin_L_A0085_v1.md), independently checked in [R297](../audits/reviews/Yin_R_A0297_v1.md#two-failure-comparisons-at-their-exact-scope), excludes two specific attempted bridges.
+Exponentially accurate group-ring projection approximants can erase all long equal-run tests when their supports grow; this does not refute fixed-expression or uniformly controlled alternatives.
+A separate fixed six-site unit relation prevents extension of the original two-run word evaluations to the specified full-matrix lamp coefficients, including every positive finite amplification retaining those observations.
+This obstruction occurs before the determinant-array argument has legal evaluated inputs.
+A different valid representation or an actual restriction on how enlarged coefficients enter the rational expression is needed; neither full-ambient nonmembership nor an actual torsion-free seed is supplied.
 Further coefficient normalization alone is deferred.
 Neither subgroup division nor shortened-list integer ranks may be inserted as a premise, and the two sets of fractions cannot be chosen independently.
 The general two-equal-label case, the no-character cases, unrestricted original witnesses and complete removal of the local condition remain open.

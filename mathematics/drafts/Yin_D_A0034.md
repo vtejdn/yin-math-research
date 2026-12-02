@@ -18,8 +18,11 @@ Repeating an endpoint construction whose only unknown input belongs to a vertex 
 
 No additional universal-localization theorem applicable to this double was obtained in the source comparison below.
 There is a different, still provisional representation route: map the whole double to subgroups of torsion-free analytic pro-three groups and test whether a growing family separates its nonidentity elements.
-A six-dimensional exact test separates a mixed word that every natural three-dimensional centralizer twist kills.
-It does not prove the required separation for all words, and its own explicit family still has a nontrivial kernel.
+The [accepted C376 theorem](../claims/Yin_C_A0376_v1.md#decision-reviewed-free-word-separation) now gives a complete direct separation argument for every nonidentity word in \(\langle a_1,a_2\rangle\), an all-parameter fixed-degree nilpotence bound, and a sharp degree-five certificate for a deeper commutator.
+The [whole independent review](../audits/reviews/Yin_R_A0299_v1.md#whole-free-word-separation-and-sharp-degree-witness) covers that fixed result.
+Its diagonal twists all kill the specified nonidentity double word \(s_1s_2^{-1}\), where \(s=I+3E_{21}\); that family cannot separate the whole double.
+The larger full-centralizer family remains a distinct unresolved candidate.
+The earlier six-dimensional calculation below retains the concrete obstruction and its first successful repair.
 
 ## Source comparison: actual closures do not identify the universal map
 
@@ -151,11 +154,11 @@ The matrix \(e_{14}\) commutes with \(A\) and \(A_t\), so \([[a_1,a_2],a_1]\) is
 That is a nonidentity free-group word, since the amalgam normal form makes \(\langle a_1,a_2\rangle\) free of rank two.
 There is no claim that one six-dimensional image is faithful, or that detecting \(w_0\) alone gives new integrality coverage.
 
-## Next discriminating investigation and allocation recommendation
+## Completed commutator test and the remaining separation question
 
 The constant natural representation and all its direct copies should be excluded from a proposed separating family.
 The symmetric-square example shows that changing the algebraic representation can remove their specific obstruction while retaining a whole-group map into a known analytic class.
-The next investigation should test whether the full centralizer, together with a small range of higher symmetric powers or other integral polynomial representations, can detect a word beyond the first commutator layer.
+The full-centralizer test beyond the first commutator layer has now returned a positive exact certificate.
 
 One precise target is
 \[
@@ -167,17 +170,95 @@ Writing \(x=a_1\), \(y=a_2\), \(X=x^{-1}\), \(Y=y^{-1}\), its freely reduced spe
 \]
 which is nonempty.
 The displayed six-dimensional family kills it, because its commutator subgroup on these two generators is central.
-Search for one exact \(\rho,T\) with \(T\equiv I\pmod3\), \([T,\rho(b)]=0\), and \(\phi_{\rho,T}(w_1)\ne I\), or derive an exact common-kernel obstruction for the chosen bounded representation class.
-An unsuccessful bounded search would not exclude all polynomial representations or all analytic image groups.
+The [full filtration argument](../claims/Yin_C_A0376_v1.md#the-complete-fixed-degree-obstruction) kills \(w_1\) for every centralizer twist in symmetric-power degrees at most four, with no bound on its parameters.
+The [degree-five construction](../claims/Yin_C_A0376_v1.md#the-exact-fifth-degree-witness) detects it, with its complete integer witness and separate implementation retained in [J13](../computations/programs/Yin_J_A0013/readme.md).
+The earlier finite filters sampled the full rational centralizer basis in degrees two and three; those unsuccessful samples alone were not an all-parameter exclusion.
+The filtration proof supplied the reason to skip degree four and test degree five, where basis vector 10 gave an exact success.
 
-A positive result would justify investigating the general separation mechanism; it would still leave arbitrary mixed words, including other vertex elements, unhandled.
-A structural obstruction shared by all such representations would instead eliminate this family from the proposed marked approximation and force a different representation class or a return to the exact cyclic-edge module question.
+The alternating-coefficient and diagonal-chain argument is retained in C376.
+Its diagonal construction separates every free-subgroup word, with the symmetric-power degree chosen as the number of its alternating blocks.
+All this family's twists preserve the full \(x,y\) block action and therefore kill \(s_1s_2^{-1}\) for \(s=I+3E_{21}\).
+The [common-kernel proof](../claims/Yin_C_A0376_v1.md#a-fixed-kernel-for-every-diagonal-twist) is an actual limitation, not just missing evidence of faithfulness.
+
+Consequently the next useful step must change the representation family while preserving the explicit free-word separation mechanism, or find a new exact mixed-group input.
+The following elementary combined-twist probe tests that enlargement without assuming general separation.
+
+### A combined twist detects a mixed commutator
+
+This is a new direct development calculation, separate from the independent acceptance of C376.
+Write \(A=\rho_k(a)\), \(B=\rho_k(b)\), \(S=\rho_k(s)\), and let \(T_0\) be any diagonal twist from C376.
+Both \(A\) and \(T_0AT_0^{-1}\) commute with \(B\), while \(T_0\) commutes with \(S\).
+Replacing \(T_0\) by \(T=B^nT_0\) therefore leaves the images of every word in \(F=\langle a_1,a_2\rangle\) unchanged.
+For \(h=s_1s_2^{-1}\), however,
+\[
+                     \phi_{k,T}(h)=\rho_k([s,b^n]).
+\]
+At \(n=1\), the actual three-by-three matrix is
+\[
+ [s,b]=
+ \begin{pmatrix}-8&27&0\\-27&91&0\\0&0&1\end{pmatrix}.
+\]
+It sends \(x^k\) to \((-8x-27y)^k\), so its symmetric power is nonidentity for every \(k\ge1\).
+Thus the same combined choice can retain a selected free-word detection while detecting \(h\); this is not an inference from two incompatible quotient maps.
+
+There is also a single exact test involving their commutator.
+On \(W_2\), use the ordered basis \((x^2,xy,xz,y^2,yz,z^2)\) and
+\[
+                 T_0=\operatorname{diag}(4,4,4,4,4,1),
+                 \qquad T=BT_0.
+\]
+Direct multiplication gives
+\[
+ \phi_{2,T}([a_1,a_2])=I+486E_{x^2,z^2}.
+\]
+Indeed \(A\) has entries \(9E_{x^2,xz}+9E_{xy,yz}+18E_{xz,z^2}+81E_{x^2,z^2}\) above the identity, and conjugation by \(T_0\) multiplies the last-column terms by four.
+Their group commutator is exactly the displayed rank-one increment; all triple products of the relevant increments vanish.
+Put \(C=\rho_2([s,b])\).
+It fixes \(z^2\) and sends \(x^2\) to \(64x^2+432xy+729y^2\).
+Consequently
+\[
+ \phi_{2,T}([[a_1,a_2],h])
+ =I-30618E_{x^2,z^2}
+      -209952E_{xy,z^2}
+      -354294E_{y^2,z^2}\ne I.
+\]
+For this equality use
+\([I+\lambda E,C]=I+\lambda(E-CEC^{-1})\);
+both rank-one cross products vanish because their range contains no \(z^2\) component.
+The map is defined on the whole original double, and \(T\equiv I\pmod3\), so its image is still in the covered three-adic group.
+The nonidentity image also proves that the tested mixed word is nonidentity in \(G\).
+
+Every diagonal family member kills \(h\), while every pure edge twist \(B^n\) gives equal images to \(a_1,a_2\).
+Thus neither family alone detects this mixed commutator.
+Their compatible product does.
+This is a concrete feasibility result for the enlargement, not a proof of residual separation for arbitrary vertex syllables.
+A useful continuation must test or prove a systematic separation property for the enlarged family, rather than infer it from this one calculation.
+No additional finite search or global-separation proof was performed here.
+
 Do not invest in rank calculations on increasingly large endpoint families before deciding this information-loss question.
+
+
+## A related linearity theorem and its present scope
+
+The primary [DT26 arXiv v2](https://arxiv.org/html/2603.23969v2), Theorems 1.1, 1.5 and 2.1, was inspected at statement scope.
+The first uses noncocompactness in the edge's Zariski closure for a nonlinearity conclusion; the second requires adjoint trace field different from \(\mathbb Q\).
+The matrix-entry criterion requires a common fixed identity block whose entries detect subgroup membership.
+The source proofs were not audited in this comparison.
+
+For \(V=\Gamma(3)\), the adjoint matrices are rational, so its adjoint trace field is \(\mathbb Q\).
+The real Zariski closure of \(\langle b\rangle\) is \(\{I+tE_{12}:t\in\mathbb R\}\); the edge is its lattice \(3\mathbb Z\), with compact quotient.
+Thus the specified negative theorem and trace-field positive theorem do not decide this double.
+No required identity-block membership detector has been constructed here.
+This does not exclude other source mechanisms or the larger full-centralizer family.
 
 ## Inspection limits
 
 The scoped comparison on 2026-12-02 reused JZ19, Rei06 and C370, read the published LL18 passages listed above, and checked SP25 v2, Theorem 2.17 and Conjecture 7.1, in the retained original.
 The complex marked-rank corollary was read directly in the retained JZ19 journal edition.
-No new bibliography key was needed.
-The two representation probes are direct algebraic calculations, self-checked here; no independent review or native finite search has yet been performed.
-The proposed residual separation and the suggested test of \(w_1\) remain unexecuted research obligations.
+The later formal-series attribution check inspected AD07, Theorem 2.11 and historical remarks 2.12, in the author's 31 March 2006 version on PDF p. 6.
+It confirms the classical Magnus--Fox embedding and identifies Mag35, Satz I, as the group-embedding source.
+The original Mag35 proof was not read; its digitized title and article identity and the precise attribution in AD07 were sufficient for the present reference use.
+AD07 and Mag35 were added to the shared bibliography.
+The particular alternating coefficient and all required local representation formulas are proved directly in C376, rather than adopted from an unchecked original proof.
+The finite native search and exact witness checks are retained in J13 with their actual scope and self-check relationship.
+C376 is independently accepted at its exact scope; full-double residual separation remains open beyond its known diagonal-family obstruction.
