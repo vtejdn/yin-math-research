@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test actual conjugate-mate and diagonal-collision configurations before selecting another square-zero coefficient system. |
+| priority | Test four-label conjugate-mate and diagonal-collision configurations using the actual group's abelian centralizers and unique roots. |
 
 ## Current allocation
 
@@ -46,6 +46,13 @@ These new comparisons are not independently reviewed Claim inputs.
 The next discriminating question is whether the actual group admits a finite nonempty support with explicit conjugate mates and a second representation of every diagonal product, or whether a structural argument excludes such configurations.
 Only supplied group-word certificates or a justified structural proof can answer that question; no general conjugacy oracle or unexplained larger word ball is selected.
 The torsion-free Klein-bottle control shows that such a surviving configuration need not be a zero divisor, so this proposed screen is not identified with the original domain question.
+The [centralizer and unique-root theorem](../claims/Yin_C_A0390_v1.md#decision-reviewed-roots-and-collisions), independently checked in [R330](../audits/reviews/Yin_R_A0330_v1.md#whole-finding), now supplies an actual-group constraint beyond that control.
+Every nontrivial group centralizer is abelian: the degree-three reduced norm eliminates the possible projective commutation scalar, and the ordinary centralizer is a cubic field.
+Together with the established torsion-freeness this makes every nonzero power map injective.
+The exact three-label orientation argument then excludes every diagonal-collision certificate of size at most three, without using the conjugate-mate condition.
+The older C19 theorem already excluded square-zero coefficients on that support size; the new progress is the group structure and coefficient-free configuration exclusion, not another small coefficient result.
+The first remaining cardinality is four, with conjugacy blocks of size four or two plus two and each square represented by two different other labels.
+No four-label realization, classification or new coefficient system is yet selected.
 
 The [complete Laurent theorem](../claims/Yin_C_A0095_v10.md#decision-reviewed-full-laurent-family), independently checked in [R298](../audits/reviews/Yin_R_A0298_v1.md#whole-finding), proves
 \(\operatorname{ad}_{P(c)+W}^3((P(c)+W)^*)=0\Rightarrow[P(c)+W,(P(c)+W)^*]=0\)
