@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Resolve the 387 recorded affine-coordinate return classes by exact matrix-entry valuations, retaining any parameter-independent diagonal branch. |
+| priority | Resolve the remaining cyclic degrees two through eight using the full projected equation and exact return coordinates; preserve all coefficient cancellations. |
 
 ## Current allocation
 
@@ -54,19 +54,25 @@ The [sharp separation theorem](../claims/Yin_C_A0374_v1.md#statement), independe
 Its norm and periodic-jet proof covers all integers; the complete small-exponent table supplies every exception, including the sharp identity \(ac^2e=b\).
 This supplies six free Laurent components and a finite rule for internal cyclic factors between two transverse letters.
 
-The [continuing Laurent calculation](../drafts/Yin_D_A0028.md) retains the full commutator expansion by transverse-factor count, which is not an actual group grading.
-The current missing input is the all-integer return data for \(pc^nqr\) and its inverse patterns, with \(p,q,r\) among the twelve transverse letters.
-Keep the cyclic target coordinates and any infinite families when the adjacent product is cyclic; an adjacent product already in a single-transverse double coset uses the shifted proved cutoff.
-The [first exact three-transverse return](../claims/Yin_C_A0374_v2.md#statement), independently checked in [R290](../audits/reviews/Yin_R_A0290_v1.md#whole-finding), classifies \(bc^na^2=c^iac^j\) completely: only \((n,i,j)=(0,-1,0)\) occurs.
-Its appearance before collection does not prove that its coefficient survives the other terms.
-The continuing native first pass covers 648 positive shapes after exact signed conversion and retains its development results and unresolved classes in D28.
-Its 387 remaining parameter classes have one invisible side valuation and one affine target coordinate; they are not exclusions or a completed all-family theorem.
-The [proposed matrix-entry reduction](../drafts/Yin_D_A0028.md#exact-matrix-entry-reduction-proposed-for-the-remaining-affine-classes) rewrites each recorded affine-coordinate class using fixed rational matrices and diagonal powers.
-Its next exact pass should extract a necessary integer parameter from one nonconstant entry factor, then check the candidate in the original group.
-The positive conjugation case with a diagonal fixed matrix needs a separate parameter-independent equality check and may retain an entire family.
-This reduction has not yet been executed on the 387 classes or independently inspected; their unresolved status is unchanged.
-The fixed four-transverse contribution must also be retained before attempting coefficient peeling or a degree reduction for arbitrary \(P\).
-Do not truncate \(P\) itself from the internal five-coefficient rule, or replace this target by a bounded-degree assumption, growing word ball or nonlinear solver.
+The [large-degree theorem](../claims/Yin_C_A0095_v9.md#decision-reviewed-large-cyclic-degree), independently checked in [R294](../audits/reviews/Yin_R_A0294_v1.md#whole-finding), proves normality whenever the maximum absolute exponent of \(P\) is at least nine.
+Its first degree comparison forces \(W^*=\eta W\), \(|\eta|=1\), unless \(W=0\); the second forces \(\eta P-P^\#\) to be constant.
+The argument retains all four transverse-count contributions and uses only the accepted two-transverse separation and polynomial coordinate bounds.
+It does not depend on the new complete three-transverse classification.
+Together with the full fourteen-generator result, and invariance under adding a scalar, this leaves only absolute cyclic degrees two through eight within this Laurent family.
+This is a proved bound on the remaining support class, not an assumed truncation of arbitrary \(P\).
+
+The [complete three-transverse theorem](../claims/Yin_C_A0374_v3.md#decision-reviewed-complete-three-transverse-returns) now fixes all 648 positive shapes and every integer parameter, including 36 all-integer families and 312 finite returns.
+Its signed substitution covers all 1728 original triples with every target coordinate retained.
+The exact-entry resolver excludes all 387 classes left by the former finite pass, including the checked diagonal branch; no new return survives.
+The [whole independent inspection](../audits/reviews/Yin_R_A0295_v1.md#verified-scope) and [independent repair review](../audits/reviews/Yin_R_A0296_v1.md#targeted-repair-finding) together cover the complete current proof and native evidence.
+The latter checks the corrected hidden-category bound and every affected class; the original negative finding remains at its actual input scope.
+The [earlier single-family result](../claims/Yin_C_A0374_v2.md#decision-reviewed-unique-three-transverse-return) remains accepted at its original scope.
+
+The [continuing Laurent calculation](../drafts/Yin_D_A0028.md) retains the full equation and the internal coefficient-extraction rule needed for coefficient analysis.
+The next investigation must use the actual sums of returning terms, including the fixed four-transverse contribution; transverse-factor count is not a group grading.
+It may test a sharper extreme-coefficient deduction or a bounded coefficient certificate for the now justified remaining band, with the original complex adjoint constraints intact.
+The five internal coefficients are taken after forming products such as \(PP^\#\); they do not justify discarding the other coefficients of \(P\).
+Even resolving this Laurent family would leave arbitrary finite supports in the triangle group and the original all-group domain conjecture open.
 The [characteristic-transfer route](Yin_S_A0009.md#current-allocation) remains deferred until a new actual-image input or verified collected source tuple is available.
 
 For the usual adjoint and \(\partial_D X=[D,X]\), [C_A0095](../claims/Yin_C_A0095_v1.md#statement) proves that the fixed torsion-free group ring is a domain exactly when every \(D\) with \(\partial_D^3(D^*)=0\) is normal.

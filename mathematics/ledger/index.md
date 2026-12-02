@@ -5,7 +5,7 @@ Mathematical content, source inspections, finite computation limits and review r
 
 | Material | Title and scope | Retained versions |
 | --- | --- | --- |
-| [Yin_L_A0001](Yin_L_A0001_v1.md) | Complex-coefficient Atiyah conjecture: known results and route boundaries | [v1](Yin_L_A0001_v1.md) |
+| [Yin_L_A0001](Yin_L_A0001_v2.md) | Existing complex Atiyah coverage for the congruence vertices | [v1](Yin_L_A0001_v1.md), [v2](Yin_L_A0001_v2.md) |
 | [Yin_L_A0002](Yin_L_A0002_v1.md) | Torsion-freeness and actual rational inverses: first mechanism tests | [v1](Yin_L_A0002_v1.md) |
 | [Yin_L_A0003](Yin_L_A0003_v1.md) | Actual index-two closure, complete rational norm criterion, half-rank witness and free-kernel residue calibration | [v1](Yin_L_A0003_v1.md) |
 | [Yin_L_A0004](Yin_L_A0004_v1.md) | General Atiyah linear-pencil equivalences, restricted bordered rank test and Laurent group-ring fullness obstruction | [v1](Yin_L_A0004_v1.md) |
@@ -88,7 +88,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_L_A0081](Yin_L_A0081_v2.md) | Schur kernel boundaries, two-sided multipliers and the finite row-elimination obstruction at a surviving four-cycle core | [v1](Yin_L_A0081_v1.md), [v2](Yin_L_A0081_v2.md) |
 | [Yin_L_A0082](Yin_L_A0082_v1.md) | Complex Atiyah integrality for the lifted triangle examples | [v1](Yin_L_A0082_v1.md) |
 | [Yin_L_A0083](Yin_L_A0083_v1.md) | Original-group calibrations of the order-twenty-six homology obstruction | [v1](Yin_L_A0083_v1.md) |
-| [Yin_L_A0084](Yin_L_A0084_v2.md) | Cross-side coefficient blocks, left cyclic-field invariance and the remaining inverse and group-label transport steps | [v1](Yin_L_A0084_v1.md), [v2](Yin_L_A0084_v2.md) |
+| [Yin_L_A0084](Yin_L_A0084_v3.md) | Generator commutation and the unchanged common-kernel obstruction | [v1](Yin_L_A0084_v1.md), [v2](Yin_L_A0084_v2.md), [v3](Yin_L_A0084_v3.md) |
 | [Yin_L_F0001](Yin_L_F0001_v1.md) | Original normal polynomial-domain contract comparison | [v1](Yin_L_F0001_v1.md) |
 | [Yin_L_F0002](Yin_L_F0002_v1.md) | Bounded Linearization: Exploratory Evidence | [v1](Yin_L_F0002_v1.md) |
 | [Yin_L_F0003](Yin_L_F0003_v1.md) | Boundedness after the Affiliated Main Theorem | [v1](Yin_L_F0003_v1.md) |

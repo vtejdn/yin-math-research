@@ -48,7 +48,9 @@ For an unknown amalgam, identifying the actual global division closure as a divi
 Vertex information alone does not provide that input, and the [SP25 selected original](../literature/pdf/SP25--arxiv-v2.pdf#page=12) assumes the relevant Tor vanishing in Theorem 2.17.
 Further enlargement of the known free calibration is therefore deferred.
 Resume this route only for a new actual ring or module input that removes a stated missing step without assuming the desired global division conclusion.
-The next concrete A0001 allocation returns to [the three-translation vertex corner](Yin_S_A0012.md#current-allocation) in the original congruence double.
+The [source application to the congruence vertices](../ledger/Yin_L_A0001_v2.md#remaining-double-obstruction), independently checked in [R293](../audits/reviews/Yin_R_A0293_v1.md#congruence-vertex-source-applicability), now makes the actual vertex division input explicit.
+It does not supply the vertex universal-localization identifications or the global comparison and Tor vanishing.
+The [completed endpoint comparison](Yin_S_A0012.md#current-allocation) is deferred; the next useful A0001 investigation must address one of these genuinely mixed ring or module interfaces.
 
 ## Mechanism and missing bridge
 

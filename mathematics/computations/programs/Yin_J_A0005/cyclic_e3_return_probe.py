@@ -235,12 +235,13 @@ def main():
                         fixed=minima[1]-h
                         left_affine=[0,fixed]
                         right_affine=[slope,m+2-3*h-fixed]
-                        hidden_constant=m+2-2*h-minima[1]
+                        # The hidden category is h plus the target exponent.
+                        hidden_constant=m+2-h-minima[1]
                     elif minima[2]<3 and minima[1]>=3:
                         fixed=minima[2]-h
                         left_affine=[slope,m+2-3*h-fixed]
                         right_affine=[0,fixed]
-                        hidden_constant=m+2-2*h-minima[2]
+                        hidden_constant=m+2-h-minima[2]
                     else:
                         left_affine=right_affine=None
                     if left_affine is not None:

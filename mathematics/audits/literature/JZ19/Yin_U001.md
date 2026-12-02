@@ -591,3 +591,17 @@ Under Theorem 10.7's torsion-free hypotheses, the actual $*$-regular closure is 
 Without the $\overline{\mathbb Q}$-Atiyah premise, Theorem 1.3 gives rank approximation but no integer-value restriction on its limits.
 Without soficity, this article supplies no replacement for the finite-to-affiliated rank interface.
 Consequently it provides a powerful conditional coefficient-change and closure-identification mechanism, but no unconditional proof for all torsion-free complex group algebras.
+
+<a id="torsion-free-p-adic-analytic-pro-p-groups"></a>
+## The complex-coefficient congruence-group input
+
+In the journal edition, printed p. 468 / PDF p. 5, Corollary 1.2(4) states the strong Atiyah conjecture over \(\mathbb C\) for every torsion-free \(p\)-adic analytic pro-\(p\) group.
+This is accepted here as an established external input at its stated scope.
+The immediately preceding Theorem 1.1 upgrades the algebraic-coefficient assertion for a sofic group to complex coefficients; the introductory paragraph identifies FL06, Theorem 1.1, as the algebraic-coefficient congruence-group input.
+The FL06 proof was not separately inspected for this application.
+
+The convention is the ordinary discrete-group rank, not a von Neumann algebra built from Haar measure on the compact group.
+Printed p. 467 / PDF p. 4 explicitly extends rank to noncountable groups by choosing a finitely generated subgroup containing the finite matrix support.
+The subgroup statement on p. 468 permits restriction to a subgroup with the same least common multiple of finite-subgroup orders; both numbers equal one in the torsion-free application.
+The [existing proof audit](#jz19-u001) retains its original inspection limits and corrections.
+This supplement checks the precise statement and conventions and creates no new full-proof review of FL06 or JZ19.

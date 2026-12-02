@@ -16,7 +16,7 @@ author: Yin
 | --- | --- |
 | parent | [Relations-compatible analytic and algebraic ranks](Yin_S_A0004.md#mechanism-and-obstruction) |
 | disposition | paused |
-| priority | Resume for a new original-group input controlling the endpoint kernel or exposing the unknown matrix in a rank-determining corner. |
+| priority | Resume for a genuinely mixed original-group pencil or a proved rank-preserving reduction to the covered vertices. |
 
 ## Current allocation
 
@@ -35,11 +35,14 @@ This gives the stated original mixed ranks without bounds on the number, lengths
 
 The [universal endpoint comparison](../claims/Yin_C_A0170_v4.md#statement), independently checked in [R288](../audits/reviews/Yin_R_A0288_v1.md#whole-punctured-family-and-endpoint-argument), completes this mechanism test for every \(X\in M_n(\mathbb CN)\).
 Its corrections \(f_1(z)=zs_1I_n+cI_n-X\) and \(g_2(z)=za_2I_n+cI_n\) give full rank at every nonzero parameter, while the zero-parameter rank is exactly \(n+\operatorname{rk}_N X\).
-The actual diagonal kernel projection and scale-\(|z|\) singular-value calculation preserve the entire unknown endpoint mass.
+The actual diagonal kernel projection and scale-\(|z|\) singular-value calculation preserve the entire original endpoint mass.
 The integral-rank example in the same torsion-free group disproves the proposed endpoint rank-preservation inference.
-Further punctured regularization or enlargement of these already controlled support families is deferred as a route to the unknown rank.
-Resume only for a kernel-preserving realization, an actual endpoint estimate, or a corner that exposes the unknown matrix without already assuming its rank.
-No zero-parameter inverse, uniform jet bound or division property follows from the present corner proof.
+The [JZ19 congruence-group application](../ledger/Yin_L_A0001_v2.md#consequences-in-the-actual-regular-representation), independently checked in [R293](../audits/reviews/Yin_R_A0293_v1.md#congruence-vertex-source-applicability), covers every complex matrix over \(V\) and \(N\); the endpoint integer rank is therefore already known throughout this family.
+The exact numerical rank of an individual \(X\) may be uncomputed, but its integrality is not the missing A0001 input.
+Further punctured regularization or enlargement of these vertex-endpoint families is deferred.
+Resume only for a genuinely mixed original-group input or an additional proved rank-preserving reduction from such inputs to covered vertex matrices.
+The vertex division rings are known through JZ19; their required universal-localization identification and the actual global comparison remain the separate [cyclic-edge obligations](Yin_S_A0002.md#current-allocation).
+No zero-parameter inverse or uniform jet bound follows from the corner proof.
 
 Use unitary representation families of the actual group to preserve the canonical trace throughout a deformation.
 At a singular parameter of the auxiliary polynomial matrix, its coefficients may simplify enough to give a regular-rank lower bound.
@@ -80,6 +83,6 @@ One prime and one choice of graph phases detect both corrections, including the 
 For two distinct nonedge translations in one diagonal corner, normalize by the first invertible term.
 The second then contributes a finite matrix times a single infinite-order translation, which is covered by the [circle determinant calculation](../claims/Yin_C_A0165_v1.md#eliminating-each-vertex-cycle).
 With three distinct nonedge translations, the normalized corner retains two different translations.
-The next question is whether their joint contribution can be made full when the other vertex is already detected.
-If varying the prime and phases leaves the same unknown vertex rank, return to [cyclic edge supports](Yin_S_A0005.md#cyclic-edge-support-through-a-regular-group-action).
+The three-translation and arbitrary-lift classifications above settle the selected sufficient corner families.
+A remaining mixed matrix must retain information beyond a single covered vertex rank before allocating a new deformation or returning to [cyclic edge supports](Yin_S_A0005.md#cyclic-edge-support-through-a-regular-group-action).
 The general \(P_k\Rightarrow P_{k+1}\) test also allows an arbitrary final diagonal and unrestricted coefficients; no common deformation under those hypotheses is known here.

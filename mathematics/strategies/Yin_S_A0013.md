@@ -15,12 +15,12 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Express the verified one-sided invariant-kernel hypothesis through the original even-subgroup generators, keeping the character and rank restrictions explicit. |
+| priority | Seek an additional consequence of the original tensor or a different recovery mechanism; defer further equivalent rewrites of the common-kernel condition. |
 
 ## Current allocation
 
 The completed finite-rank criterion and the [finite complex rank test](../claims/Yin_C_A0171_v1.md#statement) remain established tools.
-The subgroup-fraction investigation starts from [C193 v1](../claims/Yin_C_A0193_v1.md#statement); the next allocation tests a module condition on its original tensor interface.
+The subgroup-fraction investigation starts from [C193 v1](../claims/Yin_C_A0193_v1.md#statement); its latest module-condition comparison identifies the same unresolved common-kernel obstruction.
 Fix a torsion-free group, a nontrivial cyclic subgroup \(H=\langle h\rangle\), and \(B=\mathbb C(h)\).
 Allow arbitrary finite witness rank on the subgroup generator and total rank at most three on the remaining labels.
 For each occupied external label \(g\), retain the explicit hypothesis that every nonzero element of \(B+gB\) and \(B+Bg\) is an affiliated unit.
@@ -112,9 +112,15 @@ Finite trace preserves the necessary unit inverses; actual label recovery then m
 No second-side invariance is required, but the original two-sided binomial hypotheses and rank class remain unchanged.
 The new assumptions are not automatic and are not the original full local criterion.
 
-The next bounded clarification tests whether, within these actual simultaneous fractions, the module-invariance assumptions are equivalent to commutation of the common-kernel projection with the original \(h,g\).
-Retain the finite-conjugacy character hypothesis and verify both directions using actual unit inverses.
-This would express a known sufficient condition through original generators; it would not establish those commutators for arbitrary witnesses or complete deletion.
+The [generator comparison](../ledger/Yin_L_A0084_v3.md#actual-input-and-the-equivalent-conditions), independently checked in [R292](../audits/reviews/Yin_R_A0292_v1.md#equivalent-conditions-and-the-unchanged-residual-obligation), proves that the two module-invariance assumptions are equivalent to commutation of \(q\) with \(h,g\), and to centrality of \(q\).
+Under the retained character and finite-conjugacy hypotheses they are also equivalent to \(Q=0\), so this is not a weaker recovery condition.
+The [original tensor assembly](../ledger/Yin_L_A0084_v3.md#assembly-from-the-original-tensor-and-the-first-missing-step) leaves the precise residuals \([P,h]q,[P,g]q\); the existing endpoint row only annihilates those residuals and cannot be cancelled.
+The branch of further rewriting these same conditions is paused.
+The next strategy assessment must test an additional consequence of the full original tensor, a genuinely weaker sufficient input, or a mechanism that avoids this common-kernel condition.
+The [new strategy comparison](../drafts/Yin_D_A0035.md) tests an expression-specific specialization idea against the existing two-run nonrationality mechanism.
+Its development calibration has group-ring projections converging in rank exponentially fast while losing all sufficiently long equal-run tests; the supports grow, so it does not refute fixed-expression or uniformly controlled alternatives.
+No unconditional recovery route or actual torsion-free seed is obtained.
+Further investment in that lead requires a concrete error estimate on the same rare patterns and control of the fixed expression's inverse gates, rather than another unconditioned rank limit.
 Further coefficient normalization alone is deferred.
 Neither subgroup division nor shortened-list integer ranks may be inserted as a premise, and the two sets of fractions cannot be chosen independently.
 The general two-equal-label case, the no-character cases, unrestricted original witnesses and complete removal of the local condition remain open.

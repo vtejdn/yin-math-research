@@ -278,6 +278,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0289](Yin_R_A0289_v1.md#conditional-transport-and-compressed-residuals) | Independent review of conditional cross-side transport | [v1](Yin_R_A0289_v1.md) |
 | [Yin_R_A0290](Yin_R_A0290_v1.md#whole-finding) | A unique return in one three-transverse family: independent review | [v1](Yin_R_A0290_v1.md) |
 | [Yin_R_A0291](Yin_R_A0291_v1.md#one-sided-invariant-kernel-recovery) | Independent review of one-sided invariant-kernel recovery | [v1](Yin_R_A0291_v1.md) |
+| [Yin_R_A0292](Yin_R_A0292_v1.md#equivalent-conditions-and-the-unchanged-residual-obligation) | Independent inspection of generator commutation and common-kernel residuals | [v1](Yin_R_A0292_v1.md) |
+| [Yin_R_A0293](Yin_R_A0293_v1.md#congruence-vertex-source-applicability) | Review of the complex Atiyah coverage for the congruence vertices | [v1](Yin_R_A0293_v1.md) |
+| [Yin_R_A0294](Yin_R_A0294_v1.md#whole-finding) | Large cyclic Laurent degree forces normality: independent review | [v1](Yin_R_A0294_v1.md) |
+| [Yin_R_A0295](Yin_R_A0295_v1.md#verified-scope) | Complete three-transverse cyclic returns: independent proof and native review | [v1](Yin_R_A0295_v1.md) |
+| [Yin_R_A0296](Yin_R_A0296_v1.md#targeted-repair-finding) | Complete cyclic returns: independent review of the hidden-category bound repair | [v1](Yin_R_A0296_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

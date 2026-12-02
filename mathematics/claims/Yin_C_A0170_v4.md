@@ -50,7 +50,7 @@ The actual endpoint rank is
 \[
  \operatorname{rk}_G M_X(0)=n+\operatorname{rk}_G X.           \tag{3}
 \]
-Thus the unknown rank of \(X\) has not been removed.
+Thus this construction retains the numerical rank of \(X\) without calculating it.
 The endpoint kernel projection is exactly one half of the two-by-two matrix with every entry equal to the original \(P_X\), as in (6).
 On that diagonal kernel subspace, the original bounded matrix has norm exactly \(|z|\) times the vector norm, as in (7).
 Consequently the spectral projection of \(|M_X(z)|\) on \([0,|z|]\) has trace at least \(\dim_G\ker X\), and any bounded inverse, if it exists and that dimension is positive, has norm at least \(1/|z|\).
@@ -146,8 +146,8 @@ The orthogonal projection is
        \begin{pmatrix}P_X&P_X\\P_X&P_X\end{pmatrix}.          \tag{6}
 \]
 Taking the unnormalized coordinate trace proves (3).
-Subgroup inclusion preserves the original regular kernel dimension of \(X\), so this is also the same unknown dimension over \(N\).
-Formula (6) is an exact transport of the unknown projection, not an independent construction or quantization of it.
+Subgroup inclusion preserves the original regular kernel dimension of \(X\), so this is also the same dimension over \(N\).
+Formula (6) transports the original projection exactly; this calculation alone does not determine its trace.
 
 For a concrete nonzero input in the actual torsion-free group, take \(n=2\), \(X=\operatorname{diag}(0,1)\in M_2(\mathbb CN)\).
 Then
@@ -172,7 +172,7 @@ Write \(\nu=\dim_G\ker X\).
 The spectral projection of \(|M_X(z)|\) on \([0,|z|]\) has trace at least \(\nu\).
 Indeed if its trace were smaller, its orthogonal complement would meet the range of (6) nontrivially by finite von Neumann dimension comparison.
 Every nonzero vector in that intersection would have norm strictly increased beyond \(|z|\), contradicting (7).
-Thus the unknown endpoint mass is allowed to accumulate at scale \(|z|\) although the kernel is zero at every nonzero parameter.
+Thus the original endpoint mass can accumulate at scale \(|z|\) although the kernel is zero at every nonzero parameter.
 
 If \(\nu>0\) and \(z\ne0\), any bounded inverse of \(M_X(z)\), when one exists, has norm at least \(1/|z|\).
 An affiliated inverse may instead be unbounded.
@@ -191,9 +191,11 @@ That separate theorem is not applied automatically to this different polynomial 
 
 The corner test deliberately discards all off-diagonal auxiliary information about \(X\), because \(N\) acts trivially in the chosen finite quotient.
 It therefore gives the same punctured conclusion for every \(X\), including the explicit endpoint-kernel example above.
-To obtain information about the unknown rank one needs an additional input that controls the endpoint small-spectrum mass in (7), exposes \(X\) in a rank-determining corner, or provides an independent kernel-preserving realization whose remaining rank does not already contain \(\operatorname{rk}_N X\).
-None is supplied by the two single-translation corners or by punctured invertibility alone.
-The calculation should be retained as a boundary on endpoint transfer, not counted as a new solution of the unknown-rank problem.
+The [existing congruence-group coverage](../ledger/Yin_L_A0001_v2.md#consequences-in-the-actual-regular-representation), independently checked in [R293](../audits/reviews/Yin_R_A0293_v1.md#congruence-vertex-source-applicability), separately supplies integer rank for every \(X\in M_n(\mathbb CN)\) by JZ19.
+Hence the entire endpoint family already has integer rank, although the exact integer is not calculated here.
+That source application is not used in the proof of the punctured units, projection identity or spectral estimate above.
+Those formulas remain a boundary on endpoint rank preservation.
+A route toward new Atiyah coverage for the double must address a genuinely mixed original-group matrix or supply an additional rank-preserving reduction to an already covered vertex; enlarging this vertex-endpoint family alone does not do so.
 
 ## Assessment history
 

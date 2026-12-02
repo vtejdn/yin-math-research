@@ -370,7 +370,7 @@ The run and its internal assertions are development evidence, separate from inde
 
 ## Complete three-transverse setup and bounded first return pass
 
-The separate [cyclic_e3_return_probe.py](cyclic_e3_return_probe.py) treats the canonical positive shapes `p c^N q c^m r`, with p,q,r in `abdefg`, m in {0,1,2}, and all integer N through the reductions recorded in [D_A0028](../../../drafts/Yin_D_A0028.md#the-complete-three-transverse-return-setup-and-the-bounded-first-pass).
+The separate [cyclic_e3_return_probe.py](cyclic_e3_return_probe.py) treats the canonical positive shapes `p c^N q c^m r`, with p,q,r in `abdefg`, m in {0,1,2}, and all integer N through the fixed [C374 v3 argument](../../../claims/Yin_C_A0374_v3.md#argument).
 The signed-letter conversion retains the external cyclic factors and the shift of N.
 The literal 33-entry right-block table is the accepted C374 table, checked by the unchanged exact normalizer; it is not reconstructed from a sampled exponent search.
 Pure GF64 operations are imported from the unchanged `cyclic_laurent_probe.py`, and `verify.py` supplies the unchanged original-group normal forms.
@@ -390,9 +390,62 @@ For the other 450 shapes the completed development pass retains 7200 jet records
 It finds 150 actual finite returns and leaves 387 unbounded residue classes unresolved (243 positive, 144 negative) on 168 shapes.
 Every unresolved record includes its actual shape, parameter residue and lower bound, and necessary target coordinates as affine functions of that one parameter.
 No cyclic-target class remains unresolved in this pass.
-There is a complete return classification on 480 shapes in total, but not on the other 168.
+This first pass alone classifies 480 shapes; the exact resolver below completes the other 168.
 
 The output status `complete_bounded_pass` describes completion of this finite work range, not a full classification of E3 or a normality theorem.
 The `unresolved` array is part of the mathematical result and must not be omitted when using the output.
 The completed run took about 5.45 seconds; a resource stop instead preserves its partial records and unfinished scope.
-These are development calculations awaiting the appropriate independent inspection, separate from the already accepted C374 theorem and its native program.
+The [complete verified scope](../../../audits/reviews/Yin_R_A0295_v1.md#verified-scope) and [independent bound-repair review](../../../audits/reviews/Yin_R_A0296_v1.md#targeted-repair-finding) together inspect the current all-parameter proof and native evidence.
+
+
+## Exact rational-entry resolution of the E3 affine classes
+
+The separate [cyclic_e3_exact_entry_resolution.py](cyclic_e3_exact_entry_resolution.py) closes the 387 affine classes retained by the preceding bounded pass, using the ordered matrix reductions and exact rational-function valuations in [C374 v3](../../../claims/Yin_C_A0374_v3.md#fixed-entry-equations-for-every-affine-class).
+It uses the preserved `cyclic_e3_return_probe.json` as an explicit required generated input; it does not silently regenerate it or search for alternatives.
+From empty outputs, run the prerequisite and then the resolver:
+
+~~~text
+python -B mathematics/computations/programs/Yin_J_A0005/cyclic_e3_return_probe.py
+python -B mathematics/computations/programs/Yin_J_A0005/cyclic_e3_exact_entry_resolution.py
+~~~
+
+Both programs use Python 3.10 or later and the standard library.
+The resolver derives its default input/output directory from its actual containing J name and writes the separate replaceable `cyclic_e3_exact_entry_resolution.json`; `--input` and `--output` accept explicit paths.
+Its cooperative time limit is 120 seconds.
+Both stages calculate the parameter lower bound from the hidden category valuation, including its central order, while preserving the separately recorded target coordinates.
+
+The new arithmetic uses full polynomials over GF64, exact adjugates, and repeated exact division at a cyclic linear factor; it does not increase jet order or test a larger exponent sample.
+All fixed letter/right-block adjugate identities are checked.
+A selected entry gives at most one integer parameter for each nonconstant-factor branch.
+The positive-right diagonal branch is checked for exact off-diagonal zero and, if present, would compare all nine rational entries to decide the entire parameter family; none of the 90 actual positive-right classes has diagonal B.
+Every admissible finite parameter is tested by the actual group normalizer.
+
+The complete development run excludes 366 classes by the necessary parameter's range/residue, 18 by an identically zero fixed target entry, and three by unequal actual normal forms.
+There are no new finite returns or new infinite families.
+The resolver verifies all 7200 first-pass class keys, recorded jet-derived decisions and affine coordinates, reconstructs the exact set of 2256 required finite checks, and reruns every stored word comparison in them.
+The accepted-table finite controls are also checked.
+This reconciliation does not substitute developer checks for independent proof review of the complete result.
+
+The complete canonical classification has 36 all-integer families, 285 shapes with 312 finite returns, and 327 shapes with no returns, covering all 648 shapes.
+All finite target coordinates and infinite affine formulas are retained.
+Signed conversion yields 216 all-integer families, 888 signed triples with 996 finite returns, and 624 triples without returns, covering all 1728 signed triples.
+Every finite signed substitution is rechecked in the actual group.
+The completed resolver run took about 0.235 seconds.
+The status `complete_exact_resolution` concerns the support-return classification, not coefficient cancellation, independence of commutator terms, a Laurent-family normality theorem, or completion of A0002.
+
+## Independent complete return check
+
+The retained [verify_complete_returns_independent.py](verify_complete_returns_independent.py) imports no author calculation program or field/word helper.
+It independently reconstructs field arithmetic, all 7200 polynomial jets, 2256 finite target checks, 387 rational-entry exclusions, the actual triangle normalizer and complete canonical/signed tables.
+Run the preceding two commands before:
+
+~~~text
+python -B mathematics/computations/programs/Yin_J_A0005/verify_complete_returns_independent.py
+~~~
+
+The checker uses Python 3.10 or later, the standard library, assertions enabled, and a default 120-second cooperative limit.
+Its actual-J-relative default output is `complete_returns_independent_review.json`; `--probe`, `--resolution`, `--output` and `--seconds` select explicit alternatives.
+Inspect the status and the separate `lower_bound_discrepancies` array, not only the process exit code.
+The corrected inputs give `complete_independent_finite_check` with no discrepancies.
+[R295](../../../audits/reviews/Yin_R_A0295_v1.md#native-lower-bound-finding) retains the original 42-record discrepancy and its scope; [R296](../../../audits/reviews/Yin_R_A0296_v1.md#targeted-repair-finding) separately verifies the repair and reconnects it to the whole argument.
+The checker is retained finite evidence, not a formal proof system or a substitute for the all-parameter mathematical review.
