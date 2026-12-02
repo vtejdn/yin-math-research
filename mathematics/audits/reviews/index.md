@@ -289,12 +289,15 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0300](Yin_R_A0300_v1.md#whole-finding) | Independent review of the affine Serre frequency argument | [v1](Yin_R_A0300_v1.md) |
 | [Yin_R_A0301](Yin_R_A0301_v1.md#whole-argument) | Independent review of the non-dyadic lamp projection | [v1](Yin_R_A0301_v1.md) |
 | [Yin_R_A0302](Yin_R_A0302_v2.md#whole-finding) | Independent review of infinite square-zero current orbits | [v1](Yin_R_A0302_v1.md), [v2](Yin_R_A0302_v2.md) |
-| [Yin_R_A0304](Yin_R_A0304_v5.md#general-prime-finding) | Independent review of compatible finite graph groups at every prime | [v1](Yin_R_A0304_v1.md), [v2](Yin_R_A0304_v2.md), [v3](Yin_R_A0304_v3.md), [v4](Yin_R_A0304_v4.md), [v5](Yin_R_A0304_v5.md) |
+| [Yin_R_A0304](Yin_R_A0304_v6.md#ambient-automorphism-hnn-finding) | Independent review of ambient-automorphism HNN groups through their normal line kernels | [v1](Yin_R_A0304_v1.md), [v2](Yin_R_A0304_v2.md), [v3](Yin_R_A0304_v3.md), [v4](Yin_R_A0304_v4.md), [v5](Yin_R_A0304_v5.md), [v6](Yin_R_A0304_v6.md) |
 | [Yin_R_A0305](Yin_R_A0305_v1.md#whole-finding) | Independent review of support rigidity and finite current orbits | [v1](Yin_R_A0305_v1.md) |
 | [Yin_R_A0308](Yin_R_A0308_v1.md#support-theorem) | Ope26g: complete support proof and torsion-free consequences | [v1](Yin_R_A0308_v1.md) |
 | [Yin_R_A0309](Yin_R_A0309_v1.md#whole-argument) | Independent review of endpoint recovery and matrix self-similarity | [v1](Yin_R_A0309_v1.md) |
 | [Yin_R_A0310](Yin_R_A0310_v2.md#whole-finding) | Independent review of prime quotient controls and strong Atiyah for the actual unitary group | [v1](Yin_R_A0310_v1.md), [v2](Yin_R_A0310_v2.md) |
 | [Yin_R_A0312](Yin_R_A0312_v1.md#whole-controller-chain) | Independent review of the finite weighted spin controller and original-target recovery | [v1](Yin_R_A0312_v1.md) |
+| [Yin_R_A0313](Yin_R_A0313_v2.md#positive-comparison-finding) | Independent review of scaling HNN separation, abstract division and canonical subgroup ranks | [v1](Yin_R_A0313_v1.md), [v2](Yin_R_A0313_v2.md) |
+| [Yin_R_A0314](Yin_R_A0314_v1.md#whole-finding) | Independent review of the positive-characteristic shear obstruction | [v1](Yin_R_A0314_v1.md) |
+| [Yin_R_A0315](Yin_R_A0315_v1.md#whole-finding) | Independent review of single-coset kernel descent and cutoff obstructions | [v1](Yin_R_A0315_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

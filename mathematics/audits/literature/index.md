@@ -333,3 +333,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [NR01/Yin_U001](NR01/Yin_U001.md#nr01-u001) | Universal localization at finitely generated projectives, first self-Tor vanishing and the distinct higher-Tor condition, arXiv v1 selected passages. |
 | [Dic77/Yin_U001](Dic77/Yin_U001.md#dic77-u001) | Coproduct bimodule sequence and the additional hypotheses of the Mayer--Vietoris Tor sequence, original journal statements. |
 | [Rei06/Yin_U001](Rei06/Yin_U001.md#rei06-u001) | Published actual affiliated closures and Addendum 6.4(U) universal matrix localization, with the selected preprint comparison. |
+| [MD26b/Yin_U001](MD26b/Yin_U001.md#md26b-u001) | Canonical regular-rank shear obstruction and uniform finite-prime factorization bounds in Proposition B.1; bounded v1 proof reading, with separate statement-level and conditional Theorem D limits. |
+| [Sch00/Yin_U001](Sch00/Yin_U001.md#sch00-u001) | Corrected v4 normal cyclic and torsion-free elementary amenable extension permanence, full complex coefficients and explicit errata limits. |
+| [CD11/Yin_U001](CD11/Yin_U001.md#cd11-u001) | Published HNN soficity over a monotileably amenable subgroup and its cyclic-edge application, distinct from finite-image separation and integer ranks. |
+| [FSP26/Yin_U001](FSP26/Yin_U001.md#fsp26-u001) | Abstract division embeddings for graphs with strong-Atiyah vertices, the precise algebraic compatibility and semifir mechanism, and the distinct canonical-rank question. |

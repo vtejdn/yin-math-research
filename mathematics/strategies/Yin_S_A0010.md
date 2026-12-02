@@ -79,6 +79,14 @@ The same control creates a trace-one-half projection only after an affiliated in
 The [actual-group calibration](../ledger/Yin_L_A0087_v2.md#regular-ranks), independently checked in [R310 v2](../audits/reviews/Yin_R_A0310_v2.md#whole-finding), further proves complex strong Atiyah and the domain property for that same generating group.
 One fixed transcendental 5-adic evaluation embeds its entire Laurent matrix group in a torsion-free analytic pro-5 congruence group; the complex group-algebra coefficients remain unchanged when the published group-class theorem is applied.
 Thus this represented quotient cannot supply a counterexample for its actual generating group, even through a different proposed lift.
+The new [MD26b Proposition B.1 mechanism](../audits/literature/MD26b/Yin_U001.md#shear-rank) uses an actual infinite-order translation and shear conjugacies to force full canonical regular rank.
+Its complete local proof was inspected, while the paper's main geometric constructions and accompanying Lean development remain outside that inspection.
+The [positive-characteristic obstruction](../ledger/Yin_L_A0089_v1.md), independently checked in [R314](../audits/reviews/Yin_R_A0314_v1.md#whole-finding), proves that its required infinite-order central commutator cannot occur in the actual Gardam group.
+The entire group has a faithful nine-dimensional representation in characteristic two, where the shear equations force the central matrix to have finite order.
+Thus a shear-word search inside that group is excluded before any support enumeration.
+Any use of this source for characteristic transfer requires a different verified actual tuple, a narrow factorization and its post-amplification collected-support bounds; no such extraction from an arbitrary square-zero witness is known here.
+The [scaling HNN comparison](../ledger/Yin_L_A0088_v2.md#abstract-division), independently checked in [R313 v2](../audits/reviews/Yin_R_A0313_v2.md#positive-comparison-finding), also excludes that newly tested group from zero-divisor searching: FSP26 already embeds its entire complex group algebra in an abstract division ring.
+Its unresolved canonical matrix ranks belong to A0001, and its failure of residually finite image separation does not reopen its settled scalar domain question.
 The possible finite-orbit extension to general cubic solutions still needs its own representation-to-projection proof and is not required for the current square-zero reduction.
 No new trace assertion about inverse-closure projective classes is available from the source theorem.
 The [characteristic-transfer route](Yin_S_A0009.md#current-allocation) remains deferred until a new actual-image input or verified collected source tuple is available.

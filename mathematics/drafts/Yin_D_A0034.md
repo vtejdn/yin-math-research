@@ -2,7 +2,7 @@
 author: Yin
 ---
 
-# DoS: Mixed three-adic representations of the congruence double
+# DoS: Analytic separating maps and their boundaries
 
 ## Objective and current finding
 
@@ -25,7 +25,8 @@ The larger full-centralizer family remains a distinct unresolved candidate.
 The earlier six-dimensional calculation below retains the concrete obstruction and its first successful repair.
 The subsequent [finite-coset construction](#finite-coset-quotients-give-a-candidate-for-the-whole-double) proves complex strong Atiyah on this particular double by a different image family.
 Its complete general form is accepted in [C377](../claims/Yin_C_A0377_v1.md#decision-reviewed-analytic-doubles), including the explicit congruence-double instance, with [independent whole review](../audits/reviews/Yin_R_A0304_v1.md#whole-proof-finding).
-The continuing question below is the simultaneous construction for a finite graph of compatible vertex and edge groups.
+The finite-graph construction is now accepted, including every fixed prime, in [C377 v5](../claims/Yin_C_A0377_v5.md#decision-reviewed-general-prime-finite-graphs).
+The continuing investigation tests which new groups lie outside its separating mechanism and what additional information could cover them.
 
 ## Source comparison: actual closures do not identify the universal map
 
@@ -372,3 +373,13 @@ The finite native search and exact witness checks are retained in J13 with their
 C376 is independently accepted at its exact scope.
 The finite-coset theorem is independently accepted as C377; no full-double conclusion is inferred from C376's diagonal family.
 The standard two-domain ping-pong source statement was checked at Mor15, Exercise 4.9#4, printed p. 76 / PDF p. 92; its parameter-three application is proved directly in C377.
+
+## A scaling HNN extension that defeats residually finite image separation
+
+The complete finite-residual and pro-p arguments, the explicit torsion-free linear ambient map and its failed incidence condition are fixed in [L88](../ledger/Yin_L_A0088_v1.md).
+The whole-group canonical-rank comparison and alternative integer-rank mechanisms remain open.
+
+### The two-generator subgroup containing the residual word is already covered
+
+The complete normal-form embedding, free-by-cyclic identification and canonical subgroup ranks are fixed in [L88 v2](../ledger/Yin_L_A0088_v2.md#actual-small-subgroup), with its [independent review](../audits/reviews/Yin_R_A0313_v2.md#positive-comparison-finding).
+That comparison also proves soficity and an abstract division-ring embedding of the whole scaling HNN group, while preserving the unresolved canonical-rank boundary.
