@@ -22,3 +22,9 @@ The polynomial-ring uses and their own inspection limits remain in the [planar o
 
 The [official page for Tag 00FV](https://stacks.math.columbia.edu/tag/00FV) was retained on 2026-11-25 as [Theorem 10.34.1](../../../literature/pdf/The26b/00FV--20261125.html#00FV).
 Item 00FW identifies part (1) on that page and supplies the [finite residue extension theorem](Yin_U002.md#residue-fields-of-finite-type-algebras).
+
+
+### Extension of a discrete valuation
+
+The official online Tags [00IA](https://stacks.math.columbia.edu/tag/00IA) and [0ASH](https://stacks.math.columbia.edu/tag/0ASH), read on 2 December 2026 without a pinned whole-project revision, supply the [finite-extension valuation interface](Yin_U001.md#finite-extension-valuation).
+Its existence, normalization and inspection limits are separate from the earlier local-normal-domain reading.

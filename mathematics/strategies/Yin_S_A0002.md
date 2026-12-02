@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test cyclic affiliated intersection in the scaling HNN vertex beyond single scalar fractions; retain the separate higher-tensor and canonical-rank gaps. |
+| priority | Test cyclic descent of a two-by-two vertex Schur complement beyond scalar fractions; retain the separate higher-tensor and canonical-rank gaps. |
 
 ## Current allocation
 
@@ -32,6 +32,14 @@ Every such function admitting even one scalar group-ring denominator on either s
 Kie20 Proposition 4.6 supplies subgroup inclusion only; the inspected statement and proof do not settle this intersection.
 A positive answer removes all two-term cancellations, while a negative answer gives an explicit actual tensor kernel; neither alone decides all tensor lengths or canonical matrix rank.
 This bounded intersection investigation resumes the route without adopting global division, unrestricted Tor vanishing or an abstract-to-canonical rank equality.
+The [finite-index and tower boundaries](../claims/Yin_C_A0382_v2.md#decision-reviewed-tower-boundaries), independently checked in [R322](../audits/reviews/Yin_R_A0322_v1.md#whole-finding), now rule out two shortcuts.
+For every finite-index subgroup with actual division closure a division ring, descent holds even without normality; the chosen congruence chain consequently identifies the cyclic affiliated intersection with the decreasing intersection of its finite-index division rings.
+It does not interchange division closure with that infinite intersection.
+The actual cyclic subgroup is not a retract of any finite-index subgroup containing it, by an explicit Heisenberg commutator, so the finite-cover free-factor argument is unavailable here.
+The fixed input \((2-u)^{-1}\) has finite-index expectations of unbounded cyclic pole degree despite scalar denominators and two support labels; their limit is rational, and the obstruction concerns only fixed cyclic coefficient realizations.
+Further tower enumeration or virtual-retraction searches are deferred.
+The next matrix test is whether a nonzero \(a-b_0d^{-1}c_0\) with coefficients in \(\mathbb CV\) and \(d\ne0\), when it lies in \(U(\langle b\rangle)\), must lie in \(\mathbb C(b)\).
+This goes beyond the single scalar-fraction class; either outcome still leaves the separate simultaneous-squaring and higher-rank requirements visible.
 
 The [finite cyclic-coset theorem](../claims/Yin_C_A0370_v1.md#statement), independently checked in [R270](../audits/reviews/Yin_R_A0270_v1.md#exact-intersection-with-finite-cyclic-coset-legs), proves the exact vertex intersection when every primitive in both vertex decompositions has the specified finite-coset legs.
 Its right and left modules are \(X=\ell^2(C)\otimes_{\mathbb C[C]}\mathbb CG\) and \(Y=\mathbb CG\otimes_{\mathbb C[C]}\ell^2(C)\), respectively.

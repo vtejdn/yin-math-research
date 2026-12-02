@@ -302,6 +302,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0317](Yin_R_A0317_v1.md#whole-finding) | Independent review of nilpotent class traces and cyclic coefficient matching | [v1](Yin_R_A0317_v1.md) |
 | [Yin_R_A0318](Yin_R_A0318_v1.md#mixed-closure-finding) | Independent review of the regular mixed closure and scalar-fraction limits | [v1](Yin_R_A0318_v1.md) |
 | [Yin_R_A0319](Yin_R_A0319_v1.md#whole-finding) | Independent review of the fixed finite-pencil measure-limit theorem | [v1](Yin_R_A0319_v1.md) |
+| [Yin_R_A0320](Yin_R_A0320_v1.md#whole-finding) | Independent whole-chain review of free-factor rational descent | [v1](Yin_R_A0320_v1.md) |
+| [Yin_R_A0321](Yin_R_A0321_v1.md#whole-height-finding) | Independent review of characteristic-polynomial heights and cyclic matching bounds | [v1](Yin_R_A0321_v1.md) |
+| [Yin_R_A0322](Yin_R_A0322_v1.md#whole-finding) | Independent review of finite-index descent and the congruence-tower limits | [v1](Yin_R_A0322_v1.md) |
+| [Yin_R_A0323](Yin_R_A0323_v1.md#whole-square-zero-finding) | Independent review of the fixed-family square-zero decision | [v1](Yin_R_A0323_v1.md) |
+| [Yin_R_A0324](Yin_R_A0324_v1.md#whole-finding) | Independent review of interior positive-square expectation and annihilator descent | [v1](Yin_R_A0324_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

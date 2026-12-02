@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Apply actual conjugacy-class equations to square-zero supports and test the surviving class-balanced cases; a support-decreasing operation remains unavailable. |
+| priority | Use computable height and class equations to eliminate cyclic exponents, then test the surviving square-zero coefficients on actual product fibers. |
 
 ## Current allocation
 
@@ -23,9 +23,22 @@ Bass's linear-group mechanism makes every conjugacy-class coefficient sum of a c
 The actual skew model separately proves the Gardam group torsion-free and makes all integer powers of each nontrivial element pairwise nonconjugate.
 Consequently, for any fixed finite transverse set \(W\), a nilpotent \(P(g)+\sum_{w\in W}b_w w\) has cyclic coefficients determined exactly by conjugacy matches with \(W\), with zero constant term and at most \(|W|\) occupied cyclic exponents.
 The new necessary condition allows arbitrary axes and transverse words, but does not replace the completed cubic-normality theorem below or eliminate class-balanced nilpotents.
-The next concrete step is to determine the possible matches for an actual support and test the remaining coefficient equations together with the original square-zero identity.
+The next concrete step is to use the computable exponent bound below and form the remaining coefficient equations together with the original square-zero identity, rather than first solving every possible conjugacy question.
 No term may be deleted merely because its class sum vanishes, and no such equation is imposed on the nonnilpotent left factor from the characteristic-transfer route.
 Further investigation of NK1 vanishing solely to recover this trace constraint is deferred: the classical linear-group argument already gives it.
+
+The [height theorem](../claims/Yin_C_A0386_v1.md#decision-reviewed-height-bounds), independently checked in [R321](../audits/reviews/Yin_R_A0321_v1.md#whole-height-finding), makes the exponent restriction computable from actual finite words.
+The projective characteristic-polynomial height over \(\mathbb F_q(s)\) satisfies \(h(A^n)=|n|h(A)\), and height zero is equivalent to finite order.
+For the faithful Gardam adjoint representation, nontrivial words therefore have positive integer height; a word \(w\) conjugate to \(g^n\) must satisfy \(|n|=H(w)/H(g)\).
+For every fixed finite transverse set this gives an explicit finite superset of the possible cyclic exponents and an absolute Laurent degree bound for any nilpotent in the family.
+The full adjoint characteristic polynomial cannot distinguish the two signs, and the exact \(bca\) versus \(c^3\) example shows that even equal spectra and equal height do not imply conjugacy; a mod-two character excludes both signs there.
+The next coefficient test must allow zero coordinates and impose the same factor on both sides of the square-zero equation, rather than reuse an independent-left/right-factor criterion unchanged.
+The general height law supplies no bound on an unspecified nilpotence index and no termination argument for all finite transverse sets.
+The [fixed-family decision theorem](../claims/Yin_C_A0387_v1.md#decision-reviewed-fixed-family-decision), independently checked in [R323](../audits/reviews/Yin_R_A0323_v1.md#whole-square-zero-finding), now turns that exponent bound into an exact finite decision for each supplied axis and transverse set.
+Actual word equality normalizes the input and collects the ordered product fibers; the square-zero equations use the same coefficient variables twice and retain their characteristic-zero multiplicities.
+A finite union of nonzero-coordinate charts gives both number-field positive witnesses and rational unit-ideal negative certificates, with a terminating certificate enumeration.
+The procedure covers arbitrary Laurent degree and every separately prescribed nilpotence index, but no solver has been run here and no arbitrary-support negative stopping rule follows.
+Further work should select an actual unresolved support family whose decision changes the remaining route, rather than repeat a solved Laurent degree range or confuse a theorem of decidability with a completed search.
 
 The [complete Laurent theorem](../claims/Yin_C_A0095_v10.md#decision-reviewed-full-laurent-family), independently checked in [R298](../audits/reviews/Yin_R_A0298_v1.md#whole-finding), proves
 \(\operatorname{ad}_{P(c)+W}^3((P(c)+W)^*)=0\Rightarrow[P(c)+W,(P(c)+W)^*]=0\)

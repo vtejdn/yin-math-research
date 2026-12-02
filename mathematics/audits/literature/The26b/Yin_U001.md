@@ -38,3 +38,27 @@ These established inputs are accepted at the stated scope.
 Yin_C_F0090 separately proves the essential-bound and positive-denominator steps; those conclusions are not attributed to The26b.
 Normal domain and discrete valuation are abstract-ring notions here.
 The whole ring may be a field under tag 034X, and Yin_C_F0090 handles that case through complex-valued evaluation.
+
+
+<a id="finite-extension-valuation"></a>
+## Valuation extension with the base normalization
+
+The official online statements and displayed proofs of [Tag 00IA, Lemma 10.50.2](https://stacks.math.columbia.edu/tag/00IA), and [Tag 0ASH, Lemma 15.125.2](https://stacks.math.columbia.edu/tag/0ASH), were read on 2 December 2026.
+No pinned whole-project revision is asserted for this online reading.
+
+Tag 00IA supplies a valuation ring with the specified ambient fraction field dominating any given local subring.
+Apply it to the valuation ring \(\mathcal O_v\) of a discrete valuation v on K, viewed inside a finite algebraic extension L/K.
+The resulting valuation ring V has fraction field L and \(V\cap K=\mathcal O_v\).
+Indeed, if \(x\in K\setminus\mathcal O_v\), then \(x^{-1}\) lies in the maximal ideal of \(\mathcal O_v\), hence in that of V, so x cannot belong to V.
+The displayed proof uses a maximal dominating local ring, with Zorn's lemma and the standard lying-over theorem; those foundational inputs were accepted, not separately re-audited.
+
+Tag 0ASH gives finite index of the base value group in the extension value group for any finite fraction-field extension, without assuming separability.
+Its full displayed linear-independence proof was read.
+When the base value group is \(\mathbb Z\), this identifies the larger ordered value group with a subgroup of \(\mathbb Q\) extending the original integer normalization: for a value \(\gamma\), choose a positive integer m with \(m\gamma\in\mathbb Z\) and send it to \((m\gamma)/m\).
+Finite index guarantees such m, and torsion-freeness of an ordered group makes the definition independent of m and order preserving.
+
+Consequently every discrete valuation v of K admits an extension \(w:L^\times\to\mathbb Q\) with \(w|_{K^\times}=v\) for every finite algebraic L/K.
+These source statements are accepted only for this existence and normalization interface.
+No uniqueness, unramifiedness, equality in the fundamental inequality, or separability assertion is used.
+The derived height identities and their actual group application require the separate project argument.
+This bounded source reading is not an independent review of that argument or of the Stacks Project foundations.

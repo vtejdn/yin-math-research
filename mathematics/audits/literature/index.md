@@ -5,6 +5,7 @@ Mathematical content, source inspections, finite computation limits and review r
 
 | Material | Title and scope |
 | --- | --- |
+| [LL18/Yin_U001](LL18/Yin_U001.md#ll18-u001) | Published normal crossed products and finite-index actual closures, with the nonnormal and infinite-index descent boundaries. |
 | [PP90/Yin_U001](PP90/Yin_U001.md#pp90-u001) | First-page algebraic-element bound, its finite-class nilpotent consequence and its distinction from the Bass all-class theorem; no proof audit. |
 | [Bas76/Yin_U001](Bas76/Yin_U001.md#bas76-u001) | Universal-trace conventions, complete Proposition 8.6 inspection and the scalar linear-group nilpotent application; general condition (C) remains outside the proof verdict. |
 | [Kie20/Yin_U001](Kie20/Yin_U001.md#kie20-u001) | ArXiv v3 integral-coefficient subgroup inclusion, with no affiliated-intersection equality in Proposition 4.6. |
@@ -66,7 +67,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [AP18/Yin_U003](AP18/Yin_U003.md) | AP18-U003: Affiliation, adjoint domains and tracial L1 functionals |
 | [AP18/Yin_U004](AP18/Yin_U004.md) | Comparison of projections in a finite factor |
 | [Ans04/Yin_U001](Ans04/Yin_U001.md) | Ans04: Selected free Appell recurrence and orthogonality boundary |
-| [BBL21/Yin_U001](BBL21/Yin_U001.md) | BBL21: exact available atom formula and the ACSY24 citation gap |
+| [BBL21/Yin_U001](BBL21/Yin_U001.md) | Bounded interior subordination, exact atom interfaces and the retained ACSY24 citation boundary |
 | [BBLM05/Yin_U001](BBLM05/Yin_U001.md#bblm05-u001) | Independent-block resampling proxies and Theorem 2 at fourth moments; statement and application interface |
 | [BD78/Yin_U001](BD78/Yin_U001.md) | Derivation Extension to a Universal Localization |
 | [BKS97/Yin_U001](BKS97/Yin_U001.md) | BKS97-U001: The Scalar q-Hermite Spectral Law |
@@ -180,7 +181,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin20/Yin_U001](Yin20/Yin_U001.md) | Yin20: rational expressions, the free field and linear representations |
 | [FK86/Yin_U001](FK86/Yin_U001.md) | FK86-U001: The finite-tracial affiliated measure topology |
 | [Lyn73/Yin_U001](Lyn73/Yin_U001.md) | Lyn73-U001: The finite-index free subgroup of a finite free product |
-| [The26b/Yin_U001](The26b/Yin_U001.md) | The26b-U001: Local normal-domain and valuation interfaces |
+| [The26b/Yin_U001](The26b/Yin_U001.md) | Local normal-domain, DVR and finite-extension valuation-normalization interfaces |
 | [The26b/Yin_U002](The26b/Yin_U002.md) | Finite residue extensions at closed points |
 | [Yin20/Yin_U002](Yin20/Yin_U002.md) | Yin20: Evaluation Consistency, Schur Complements, and the Two Closures |
 | [BSS17/Yin_U001](BSS17/Yin_U001.md) | BSS17: The Standard Two-Projection Representation |

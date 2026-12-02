@@ -478,3 +478,41 @@ All internal two-factor returns have selected coordinate of absolute value at mo
 All finite three-factor entries have absolute value at most three; every infinite family has selected coordinate zero or \(n+\beta\), with \(|\beta|\le1\).
 These are complete support and coefficient checks, not independent review of the new normality proof.
 The [independent whole-proof review](../../../audits/reviews/Yin_R_A0298_v1.md#whole-finding) separately reconstructs all four-letter returns and the full coefficient array, and checks both degree comparisons and every declared input.
+
+
+## Characteristic-polynomial height diagnostic
+
+The separate [characteristic_height_probe.py](characteristic_height_probe.py) computes exact characteristic-polynomial heights for the actual Gardam adjoint representation on the nine-dimensional central division algebra.
+It reuses the GF(8) arithmetic and actual letter parameters in `flag_probe.py` and the complete actual normalizer in `verify.py`; neither existing program is modified.
+The basis is \(\theta^iX^j\), ordered first by j and then i, with \(0\le i,j<3\).
+Integers encode polynomials in s by binary coefficient bits, and each rational coefficient is retained as a reduced numerator/denominator pair.
+For a letter with parameter c the program applies \(X+c\) on the left and \(X^2+c^4X+c^6\) on the right, dividing by s+1; the inverse reverses the two factors.
+It verifies both products of these factors and both inverse adjoint products.
+The characteristic determinant uses subset expansion over \(\mathbb F_2[s,T]\), where all permutation signs are one, and does not divide by integers in characteristic two.
+
+Run from the repository root with Python 3.10 or later, the standard library and assertions enabled:
+
+~~~text
+python -B mathematics/computations/programs/Yin_J_A0005/characteristic_height_probe.py --seconds 120
+~~~
+
+No earlier generated output is required.
+The cooperative cap is at most 120 seconds.
+The actual containing J directory selects the default output at `characteristic_height_probe.json` in that J's replaceable output home; `--output` may select another explicit path.
+Only a complete successful calculation is published.
+The output retains the exact adjoint numerator matrices and denominators, actual normal forms, complete characteristic coefficients, primitive projective coordinates and heights.
+
+The fixed inputs are c, bca, cc and acA, where uppercase means inverse.
+They give heights 2, 6, 4 and 2, respectively.
+The inverse-c control has the same characteristic polynomial as c, and the actual conjugacy control acA has that polynomial as well.
+The exact ratio H(bca)/H(c)=3 supplies one further candidate ccc; its entire characteristic polynomial equals that of bca.
+The direct C2 character with values (0,1,1,1,1,0,0) on (a,b,c,d,e,f,g) checks all seven relators and excludes conjugacy of bca with both ccc and its inverse.
+No word ball or search over candidate groups is performed.
+
+The [fixed height theorem](../../../claims/Yin_C_A0386_v1.md#exact-power-formula) proves the all-integer formula independently of this finite diagnostic.
+Actual adjoint characteristic polynomials are invariant under inversion, so spectral comparison cannot choose between the two remaining signs.
+These computations are development checks, not independent review or a complete algorithm for group conjugacy.
+
+The fixed native and every characteristic coefficient in C386 were independently inspected in [R321](../../../audits/reviews/Yin_R_A0321_v1.md#whole-height-finding).
+The separate [reviewer-owned checker](verify_characteristic_height_independent.py) uses a GF(64) split model, an independent determinant calculation and explicit degree bounds for the same six fixed records.
+Its exact reproduction commands and observed scope are retained in [the supplementary finding](../../../audits/reviews/Yin_R_A0321_v1.md#supplementary-native-verification); that instrument is honestly recorded as self-reviewed, separately from the independent C386 finding.
