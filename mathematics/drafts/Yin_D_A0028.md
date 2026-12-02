@@ -336,3 +336,83 @@ The output's `complete_bounded_pass` status means only that the fixed finite dat
 There is no full-E3 return theorem or Laurent-normality conclusion from this pass.
 The next step, beyond this bounded unit, would have to resolve those specific affine-coordinate word families or supply an additional uniform structural restriction.
 No increase of jet order, word range or nonlinear solver was performed to turn the present unknown classes into apparent exclusions.
+
+
+## Exact matrix-entry reduction proposed for the remaining affine classes
+
+The remaining classes have one affine target exponent and one fixed target exponent.
+This permits a further algebraic reduction without increasing the jet order.
+The following identities have been checked directly in the development context, but have not yet been applied exhaustively to the 387 recorded classes or independently reviewed.
+The current unfinished count is unchanged.
+
+For one such class put
+\[
+ A=L_p,\qquad B=L_qQ^mL_r,\qquad D_t=L_t,\qquad S=1+s=d_0d_1d_2.
+\]
+All matrices here lie in the explicitly split matrix algebra over \(\mathbb F_{64}(x)\).
+Their inverses are defined there because they represent products of group generators.
+The matrices and all constant exponents below are fixed by the shape and the recorded residue class.
+They do not depend on the remaining integer parameter.
+
+For positive \(N\), the projective scalar exponent \(h_0\) is visible and fixed.
+If the target coordinates are \(i=N+b,j=j_0\), the proposed equality is equivalent to
+\[
+ Q^{-N}AQ^N=T,\qquad
+ T=S^{h_0}Q^bD_tQ^{j_0}B^{-1}.                    \tag{23}
+\]
+If instead \(i=i_0,j=N+b\), it is equivalent to
+\[
+ Q^NBQ^{-N}=T,\qquad
+ T=S^{h_0}A^{-1}Q^{i_0}D_tQ^b.                   \tag{24}
+\]
+Both equivalences follow by multiplying the original ordered matrix equality on the indicated left and right sides.
+No fixed matrix is commuted through \(Q\).
+
+For negative \(N=-k\), keep the visible cleared exponent \(H_0\), so the original scalar exponent is \(H_0-k\).
+If \(i=2k+b,j=j_0\), the correct equivalence is
+\[
+ (SQ^{-2})^k A Q^{-k}=T,\qquad
+ T=S^{H_0}Q^bD_tQ^{j_0}B^{-1}.                   \tag{25}
+\]
+If \(i=i_0,j=2k+b\), it is
+\[
+ Q^{-k} B(SQ^{-2})^k=T,\qquad
+ T=S^{H_0}A^{-1}Q^{i_0}D_tQ^b.                  \tag{26}
+\]
+The scalar \(S\) is central in this matrix algebra.
+These formulas retain the factor introduced by clearing negative powers; using the positive conjugation formula would lose it.
+
+Each matrix entry of the left sides of (23)--(26) is one fixed rational function times a power of another fixed rational function.
+For row \(u\) and column \(v\), the respective parameter-dependent factors are
+\[
+ (d_v/d_u)^N,\qquad (d_u/d_v)^N,\qquad
+ (S/(d_u^2d_v))^k,\qquad (S/(d_ud_v^2))^k.        \tag{27}
+\]
+The fixed coefficient is respectively \(A_{uv},B_{uv},A_{uv},B_{uv}\).
+For (23) and (25), choose an off-diagonal entry of \(A\); it is a nonzero constant by the accepted transverse splitting calculation.
+Its factor in (27) has a nonzero valuation at a cyclic zero place.
+For (26), any nonzero entry of \(B\) has a nonconstant displayed factor: when \(u=v\) it is \(S/d_u^3\), and otherwise it is a ratio of two distinct \(d\)'s.
+Thus a cyclic zero place with nonzero factor valuation can always be chosen.
+
+Whenever a selected entry has nonzero fixed coefficient \(C_{uv}\) and factor \(R(x)\), its equality to \(T_{uv}\) implies
+\[
+ t=\frac{\operatorname{ord}_{d_j}(T_{uv})-
+          \operatorname{ord}_{d_j}(C_{uv})}
+         {\operatorname{ord}_{d_j}(R)},           \tag{28}
+\]
+where \(t=N\) or \(k\) and the denominator is nonzero.
+If \(T_{uv}=0\), that class has no solution.
+Otherwise every order in (28) is an order of a fixed rational function, calculable exactly by polynomial factors rather than by a truncated jet.
+At most one integer candidate remains for that class.
+It must satisfy the recorded lower bound, sign and residue, and then be checked against the complete original-group normalizer and the actual target coordinates.
+The necessary entry equation alone is not sufficient for a group equality.
+
+The only extra branch is (24) when every off-diagonal entry of \(B\) is identically zero.
+Then \(B\) commutes with \(Q\), and the matrix equation reduces to the parameter-independent equality \(B=T\).
+An exact check yields either the whole recorded parameter class or none of it.
+This possible infinite family must be retained, not ruled out from the absence of an off-diagonal entry.
+If \(B\) has a nonzero off-diagonal entry, (28) applies to it just as above.
+
+This reduces the next pass to exact fixed rational-function valuations and finitely many original-word checks, with the diagonal branch treated separately.
+It is not a report that any of those checks have run or that the 387 classes have been resolved.
+The existing complete_bounded_pass output and its unresolved list remain the current finite evidence.

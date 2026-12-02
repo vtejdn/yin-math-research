@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Determine all-integer three-transverse returns needed by the Laurent commutator expansion, preserving target coordinates and cancellations between its components. |
+| priority | Resolve the 387 recorded affine-coordinate return classes by exact matrix-entry valuations, retaining any parameter-independent diagonal branch. |
 
 ## Current allocation
 
@@ -61,7 +61,10 @@ The [first exact three-transverse return](../claims/Yin_C_A0374_v2.md#statement)
 Its appearance before collection does not prove that its coefficient survives the other terms.
 The continuing native first pass covers 648 positive shapes after exact signed conversion and retains its development results and unresolved classes in D28.
 Its 387 remaining parameter classes have one invisible side valuation and one affine target coordinate; they are not exclusions or a completed all-family theorem.
-The next step must resolve these exact one-parameter equations using new structural information, retaining all actual infinite return families and original target coordinates.
+The [proposed matrix-entry reduction](../drafts/Yin_D_A0028.md#exact-matrix-entry-reduction-proposed-for-the-remaining-affine-classes) rewrites each recorded affine-coordinate class using fixed rational matrices and diagonal powers.
+Its next exact pass should extract a necessary integer parameter from one nonconstant entry factor, then check the candidate in the original group.
+The positive conjugation case with a diagonal fixed matrix needs a separate parameter-independent equality check and may retain an entire family.
+This reduction has not yet been executed on the 387 classes or independently inspected; their unresolved status is unchanged.
 The fixed four-transverse contribution must also be retained before attempting coefficient peeling or a degree reduction for arbitrary \(P\).
 Do not truncate \(P\) itself from the internal five-coefficient rule, or replace this target by a bounded-degree assumption, growing word ball or nonlinear solver.
 The [characteristic-transfer route](Yin_S_A0009.md#current-allocation) remains deferred until a new actual-image input or verified collected source tuple is available.
