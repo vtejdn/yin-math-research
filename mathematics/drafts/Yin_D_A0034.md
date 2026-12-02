@@ -294,7 +294,7 @@ The arXiv record identifies the 2015 submission; the rendered PDF title page als
 Only this introductory construction was inspected, not the later splitting and metabelian results or the original Kaluzhnin--Krasner paper.
 The shorter inclusion into \(V*_K V\) makes that additional construction unnecessary for the present two-vertex extension.
 The compatible-amalgam extension uses the shorter direct embedding.
-The wreath construction becomes relevant again for the separate finite-graph candidate below, whose quotient extension need not split.
+The wreath construction is used in the separate finite-graph theorem below, whose quotient extension need not split.
 
 ## One HNN edge implemented by an ambient conjugator
 
@@ -305,61 +305,25 @@ The proof of this fixed version does not assert a finite-graph theorem.
 
 ## Finite graphs through a free kernel and a wreath embedding
 
-The next candidate concerns a finite connected graph of finitely generated vertex groups, with fundamental group \(\Gamma\), together with a specified homomorphism
-\[
-                            \phi:\Gamma\longrightarrow P,
-\]
-where \(P\) is one torsion-free compact three-adic analytic pro-three group.
-Require that \(\phi\) be injective on each vertex group and that each incident edge image be relatively closed in its vertex image for the induced topology from \(P\).
-The map \(\phi\) is permitted to have a kernel on mixed words.
-Its existence supplies compatibility of all edge maps and stable letters at once, rather than asking whether separate vertex embeddings can be chosen compatibly.
-The candidate conclusion is complex strong Atiyah for \(\Gamma\), still under these explicit common-ambient and edge hypotheses.
+The complete finite-graph theorem is accepted in [C377 v4](../claims/Yin_C_A0377_v4.md#decision-reviewed-compatible-finite-graphs), with [independent review](../audits/reviews/Yin_R_A0304_v4.md#finite-graph-finding).
+The later [general-prime theorem](../claims/Yin_C_A0377_v5.md#decision-reviewed-general-prime-finite-graphs) includes the prime two with the required deeper congruence subgroup.
+Its hypotheses are a finite connected graph of finitely generated vertex groups, one specified whole-group homomorphism \(\phi:\Gamma\to P\) to a torsion-free compact three-adic analytic pro-three group, injectivity on every canonical vertex, and relative closedness of each incident edge image in that vertex image.
+The whole map supplies simultaneous compatibility of all edge maps and stable letters; independent choices of vertex embeddings are insufficient.
 
-Here is the proposed complete construction and its current verification boundary.
-Choose a decreasing cofinal normal sequence \(P_l\) as in C377 v1 and reduce the vertex images and edge images modulo \(P_l\).
-Using the reductions of \(\phi\)'s stable-letter images should produce a quotient graph of finite groups \(\Gamma_l\), a map \(\gamma_l:\Gamma\to\Gamma_l\), and a compatible map
+The fixed proof establishes [equal edge kernels and the quotient graph](../claims/Yin_C_A0377_v4.md#quotient-graphs-and-the-equality-of-edge-kernels), [tail preservation of every finite reduced loop](../claims/Yin_C_A0377_v4.md#tail-preservation-of-every-finite-reduced-loop), and [finite free rank of the specific kernel](../claims/Yin_C_A0377_v4.md#the-specified-finite-index-kernel-is-free-of-finite-rank).
+For a normalized section \(s_l:I_l\to\Gamma_l\), its [wreath convention](../claims/Yin_C_A0377_v4.md#a-wreath-embedding-with-a-fixed-action-convention) is
 \[
- \pi_l:\Gamma_l\longrightarrow I_l\le P/P_l,
- \qquad \pi_l\gamma_l=q_l\phi,
+ c_g(q)=s_l(q)g s_l(q\pi_l(g))^{-1},\qquad
+                  (\beta_r f)(q)=f(qr).
 \]
-where \(I_l\) is the finite image.
-The intended vertex restrictions of \(\pi_l\) are the actual subgroup inclusions into \(P/P_l\).
-Relative closedness should preserve every nonedge label in a given finite reduced graph word at every sufficiently large level, so that \(\gamma_l\) eventually detects that word.
+The complete cocycle, injectivity and pullback argument is retained there, without a splitting assumption.
+The [target and rank arguments](../claims/Yin_C_A0377_v4.md#the-targets-are-torsion-free-compact-analytic-pro-three-groups) give a tail-separating sequence of torsion-free analytic pro-three images and the arbitrary-complex regular-rank consequence.
+The [source boundary](../claims/Yin_C_A0377_v4.md#source-and-limitation-boundary) records the exact DW13, Ols15 and JZ19 passages and inspection depth.
 
-The first new interface to fix is this quotient graph with all edge-kernel identifications and reduced-word exclusions simultaneously checked.
-The next is that
-\[
-                    F_l:=\ker\pi_l
-\]
-is free of finite rank: the expected proof uses its free action on the Bass--Serre tree, since it meets every conjugate of a vertex group trivially, followed by finite index and finite generation.
-These are established Bass--Serre mechanisms, but their exact source passages and this application have not yet been fixed here.
-No finite \(\Gamma_l\) or torsion-free \(\Gamma_l\) is asserted.
-
-If these interfaces hold, put \(P'_l=q_l^{-1}(I_l)\), and use the pullback
-\[
- \widehat\Gamma_l
-    =\{(g,p)\in\Gamma_l\times P'_l:\pi_l(g)=q_l(p)\}.
-\]
-It receives the whole-group map \(x\mapsto(\gamma_l(x),\phi(x))\).
-A normalized transversal for \(\Gamma_l\to I_l\) gives the standard Kaluzhnin--Krasner embedding
-\[
-                    \Gamma_l\hookrightarrow F_l^{I_l}\rtimes I_l
-\]
-over the same quotient \(I_l\), without assuming the extension splits.
-Pulling it back gives
-\(\widehat\Gamma_l\hookrightarrow F_l^{I_l}\rtimes P'_l\).
-Embedding the finite-rank free \(F_l\) in \(K=I+3M_2(\mathbb Z_3)\) componentwise then gives
-\[
-                  \widehat\Gamma_l\hookrightarrow K^{I_l}\rtimes P'_l.
-\]
-The action here is the finite coordinate permutation from the wreath embedding.
-Its exact left/right convention and pullback formula still need to be written and checked together; the inspected Ols15 formula above supplies the standard source input.
-
-The last group should satisfy the same compact analytic pro-three and torsion-free checks as C377 v1: \(P'_l\) is an open subgroup of \(P\), the coordinate action has finite image, and a finite-order element first projects trivially to \(P'_l\), then is trivial in the \(K\) coordinates.
-Tail separation would then give the already established complex marked-rank argument.
-This does not require the intermediate amalgams to embed faithfully in one fixed analytic group.
-It is a new candidate beyond the accepted double and compatible-amalgam results, not an accepted finite-graph conclusion.
-The next investigation is to fix the two indicated graph interfaces and the actual wreath/pullback conventions before any new theorem is adopted.
+The first barriers to removing the hypotheses are concrete: without the whole compatible map, the two finite edge kernels need not agree; without relative closedness, the nonedge labels in a reduced loop need not survive the finite quotients.
+Neither barrier proves those hypotheses necessary for strong Atiyah.
+The counterexample to this particular construction below remains a separate useful boundary.
+The original all-torsion-free-groups Task remains open, and universal-localization and Tor comparisons are not consequences asserted by this theorem.
 
 ## Failure of the three-adic coset construction without relative closedness
 

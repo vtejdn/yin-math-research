@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Verify the finite-graph quotient and free-kernel construction beyond the proved compatible amalgam and single-HNN cases. |
+| priority | Identify a genuinely new compatible ambient realization or a separating construction beyond the proved general-prime finite-graph class. |
 
 ## Current allocation
 
@@ -38,10 +38,12 @@ It enlarges the intermediate edge to the closure intersection in the generated o
 The [compatible-HNN theorem](../claims/Yin_C_A0377_v3.md#decision-reviewed-compatible-hnn), independently checked in [R304 v3](../audits/reviews/Yin_R_A0304_v3.md#compatible-hnn-finding), also covers one associated isomorphism implemented by a specified ambient conjugator, with both associated subgroups relatively closed.
 Its two Britton orientations and embedding through a centralizer extension are proved; iteration alone gives no common analytic ambient realization for a larger graph.
 
-The [finite-graph candidate](../drafts/Yin_D_A0034.md#finite-graphs-through-a-free-kernel-and-a-wreath-embedding) starts instead from one actual homomorphism of the whole graph group into \(P\), injective on each vertex, with the incident edge images relatively closed there.
-The first missing interface is the simultaneous quotient graph and tail preservation of all nonedge labels; the next is the finite-rank free kernel of its finite image map.
-A normalized wreath embedding of that extension and its pullback to an open subgroup of \(P\) would supply the analytic image groups.
-These new interfaces and their conventions remain to be fixed, not inferred from the already proved one-edge cases.
+The [finite-graph theorem](../claims/Yin_C_A0377_v4.md#decision-reviewed-compatible-finite-graphs), independently checked in [R304 v4](../audits/reviews/Yin_R_A0304_v4.md#finite-graph-finding), resolves the simultaneous construction from one actual whole-group map into \(P\), injective on every vertex, with every incident edge relatively closed there.
+The quotient-edge kernels agree, every finite reduced loop survives on a tail, and the specified finite-image kernel is free of finite rank.
+Its normalized wreath embedding and pullback give the required whole analytic image groups.
+The [general-prime theorem](../claims/Yin_C_A0377_v5.md#decision-reviewed-general-prime-finite-graphs), independently checked in [R304 v5](../audits/reviews/Yin_R_A0304_v5.md#general-prime-finding), proves the same statement for every fixed prime, including two using the deeper auxiliary congruence subgroup.
+This covers all finite graphs under the stated map and incidence assumptions, without finite generation of the edges, and yields eventual equality of each fixed complex matrix rank.
+The result closes the anticipated quotient, free-kernel and prime restrictions; further word-length or graph-size tests within this class would not address the remaining all-group gap.
 The [Klein-bottle calibration](../drafts/Yin_D_A0034.md#failure-of-the-three-adic-coset-construction-without-relative-closedness) shows why the specific three-adic coset construction can lose a nonidentity word when relative closedness is dropped, although that group itself has strong Atiyah.
 Compatibility and relative closedness are still not supplied for arbitrary torsion-free groups.
 
@@ -64,8 +66,8 @@ An application to A0001 still needs an independently supplied quotient family an
 
 ## First discriminating step
 
-Fix the finite quotient graph, prove its kernel free of finite rank, and check the actual wreath and pullback maps on every edge and stable letter.
-For a genuinely different candidate group, identify the compatible ambient maps and edge topology before investing in larger matrix representations.
+For a genuinely different candidate group, determine whether the whole compatible ambient map and every incidence condition can be realized before investing in larger matrix representations.
+If the proposed group lacks this realization, identify a concrete alternative that supplies integer-rank separating images and test where the current quotient or pullback proof first fails.
 The rank-convergence input is already available through JZ19 when the image groups are sofic; it is not the current gap for this construction.
 Require each approximation to preserve integer rank, or prove the additional divisibility needed to recover integers from a finer denominator lattice.
 
