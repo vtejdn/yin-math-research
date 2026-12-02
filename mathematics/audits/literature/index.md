@@ -5,6 +5,10 @@ Mathematical content, source inspections, finite computation limits and review r
 
 | Material | Title and scope |
 | --- | --- |
+| [PP90/Yin_U001](PP90/Yin_U001.md#pp90-u001) | First-page algebraic-element bound, its finite-class nilpotent consequence and its distinction from the Bass all-class theorem; no proof audit. |
+| [Bas76/Yin_U001](Bas76/Yin_U001.md#bas76-u001) | Universal-trace conventions, complete Proposition 8.6 inspection and the scalar linear-group nilpotent application; general condition (C) remains outside the proof verdict. |
+| [Kie20/Yin_U001](Kie20/Yin_U001.md#kie20-u001) | ArXiv v3 integral-coefficient subgroup inclusion, with no affiliated-intersection equality in Proposition 4.6. |
+| [Mia26/Yin_U001](Mia26/Yin_U001.md#mia26-u001) | Fixed source and supplement boundaries between explicit incidence data and an actual collected group-ring tuple. |
 | [RV18 source notes](RV18/readme.md#local-regularization) | Finite-variance iid norm regularization by one small submatrix, Theorem 1.1 of the author manuscript. |
 | [Aag04 source notes](Aag04/readme.md#scalar-dt-fisher) | Scalar Fisher information for a circular perturbation of a triangular DT variable, Section 7 of the arXiv edition. |
 | [Iwa26/Yin_U001](Iwa26/Yin_U001.md#iwa26-u001) | Theorem 1.1 on the blow-up size of rectangular linear pencils with low-rank coefficients |

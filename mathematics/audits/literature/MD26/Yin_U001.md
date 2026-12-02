@@ -186,3 +186,24 @@ The [existing characteristic-two support calculation](../../../claims/Yin_C_A004
 That calculation has fixed characteristic and fixed type data as \(n\to\infty\), so it supplies no bound or obstruction uniform in the prime \(p\).
 [Ivanov, Section 8.3, PDF p.12](../../../literature/pdf/Iva26--arxiv-v1.pdf#page=12) already records the coefficient transfer for one fixed group and fixed supports, and states that his construction supplies no such uniformity.
 Proposition 8.3 removes the need to fix the whole group by using the finite partition of support products.
+
+
+<a id="published-package-executability"></a>
+## Bounded check for a directly executable source tuple
+
+On 2 December 2026 the fixed arXiv v1 passages in Sections 6.2, 7.4–7.5 and Appendix B were compared with the official supplement's public file inventory.
+The [v1.0.3 release](https://zenodo.org/records/23873781) and the [official repository tree at a3b05d9107e6755e6c6e9d75fb078c810da6d45a](https://github.com/Apsiape/kaplansky-conjectures-hyperbolic-groups/tree/a3b05d9107e6755e6c6e9d75fb078c810da6d45a) identify manuscript files, finite verification scripts and their recorded outputs.
+No associated Lean source or build was inspected.
+Appendix B describes type arithmetic, turn kernels, Perron certificates, random small cancellation samples and ring-identity controls; these are not a selected successful large matching with collected group-ring factors.
+The supplement inventory supplied no directly selectable complete tuple in this bounded check.
+
+The scale information is already a warning against generating the source graph as a substitute for missing data.
+For the Section 6 characteristic-three design, the displayed admissible vertex block is \(n_0=529553388\).
+For Section 7, \(q=3^5=243\), \(v=q^2+q+1=59293\), and the uniform B-side multiplier \(p^2v^2\) is \(31640938641\), before the sufficiently large replication parameter.
+These are graph/type construction quantities, not lower bounds for the actual collected supports or chosen root-component sizes.
+The existence statements do not identify a budget-sized successful outcome with a verified full product table.
+
+The explicitly cited smaller-incidence follow-up [Mia26](../Mia26/Yin_U001.md#realization-boundary) was checked through its fixed original's final selection and realization passages and official package READMEs.
+It supplies finite design data and a terminating matching-selection prescription, but no computed final matching, presentation, group equality data or collected factors in the inspected package.
+Its 6654-letter input must not be treated as a witness with support 6654.
+This bounded source probe therefore found no qualifying actual input for C39 or C93; it does not prove that no such input exists, and it changes no strategy disposition.

@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test finite-word normalization beyond the proved single-coset recovery and the failed two-coset K-cutoff. |
+| priority | Combine the regular intermediate ring with fixed finite matrix limits and grouped conditional expectation to test actual free-factor descent. |
 
 ## Current allocation
 
@@ -168,7 +168,21 @@ The same fixed result proves that for \(B=1+h\), no nonzero \(N_K\) left cutoff,
 It also gives an actual input whose intermediate solution has neither finite left nor finite right affiliated H-coset support.
 The exact finite Laurent remainder leaves a coefficient-extraction problem: inward Abel inverses and symmetric spectral truncations converge in measure to the same unbounded inverse but have trace limits one and one-half.
 Thus neither a finite-coset assumption nor measure convergence supplies the missing descent.
-The next normalization test allows coefficients from the whole bounded finite-word algebra and must prove their actual behavior; the present obstruction only excludes \(N_K\) coefficients.
+The [finite-word obstruction](../claims/Yin_C_A0381_v2.md#decision-reviewed-finite-word-obstruction), independently checked in [R315 v2](../audits/reviews/Yin_R_A0315_v2.md#whole-finding), now resolves that enlargement negatively.
+Every finite word in bounded \(K\)-coefficients and group-ring \(H\)-coefficients fails as a nonzero left normalization of the two-coset calibration, including every finite column.
+The proof uses finite right-factor prefixes, recovery of bounded coefficients after multiplication by an affiliate, and the zero intersection of extended proper left ideals in the two free factors.
+This closes the scalar and finite-column normalization method within that entire algebraic coefficient class.
+It does not exclude genuine inverses of mixed matrices or prove that the calibration's zero kernel is nonrational.
+Any further elimination proposal must go beyond that class and show how it recovers the actual subgroup coefficient, rather than only rewriting the existing bounded matrix equation.
+The [regular intermediate-ring theorem](../claims/Yin_C_A0384_v1.md#decision-reviewed-mixed-closure), independently checked in [R318](../audits/reviews/Yin_R_A0318_v1.md#mixed-closure-finding), provides such a different matrix construction.
+The actual ring \(R=\operatorname{Div}_{U_G}(\operatorname{alg}(U_K,D_H))\) is regular, so every \(x\in D_G\) has its kernel projection in \(R\), without assuming \(D_K\) regular.
+The remaining descent is the separate equality \(R\cap U_H=D_H\); merely knowing the enlarged ring regular does not establish it.
+The same fixed claim proves closure in measure for scalar fractions with numerator and denominator in fixed finite-dimensional spaces of a division ring.
+The [fixed finite matrix-limit theorem](../claims/Yin_C_A0385_v1.md#decision-reviewed-fixed-pencil-limit), independently checked in [R319](../audits/reviews/Yin_R_A0319_v1.md#whole-finding), completes this limit step beyond scalar denominators.
+For every fixed finite matrix size and fixed finite-dimensional group-ring coefficient space, convergence of one inverse entry or fixed complex compression in measure gives a limit in \(D_H\).
+The proof selects an irreducible parameter set from the sequence and uses a common Ore denominator there, including sequences confined to exceptional parameter loci; it requires no convergence of the other inverse entries.
+The next analytic assembly must use a conditional-expectation identity for the two free factor algebras and justify the specific singular evaluation.
+LS23's displayed individual-variable system cannot be applied to an arbitrary internally dependent tuple from \(N_K\); the grouped interface and the limit passage must be checked separately.
 The general two-coset and arbitrary-\(B\) statements remain open, and the bounded matrix equation in the fixed proof has not eliminated its affiliated components.
 No arbitrary conditional-expectation preservation or reverse-intersection theorem is assumed.
 Further coefficient normalization alone is deferred.

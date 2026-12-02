@@ -13,10 +13,25 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Retain the unrestricted calibration; resume for an actual localization or Tor input that contributes beyond the now covered analytic-double class. |
+| disposition | active |
+| priority | Test cyclic affiliated intersection in the scaling HNN vertex beyond single scalar fractions; retain the separate higher-tensor and canonical-rank gaps. |
 
 ## Current allocation
+
+The [single-stable-letter theorem](../claims/Yin_C_A0382_v1.md#decision-reviewed-single-letter-interface), independently checked in [R316](../audits/reviews/Yin_R_A0316_v1.md#single-letter-finding), supplies a new actual interface outside the covered analytic-double class.
+For the scaling HNN group over \(V=\Gamma(3)\), it proves injectivity of \(a\otimes d\mapsto atd\) on a precise rational family whose denominators lie in the Heisenberg centralizer of the edge generator.
+Two explicit bounded rational vertex coefficients nevertheless have no common nonzero scalar group-ring denominator, so merely enlarging scalar-clearing searches cannot give arbitrary tensor injectivity.
+The first possible two-term failure is exactly the unresolved equality
+\[
+D(V)\cap tD(V)t^{-1}
+=\{f(b):f(b),f(b^2)\in D(V)\}
+\stackrel{?}{=}\mathbb C(b).
+\]
+The functions here are actual measurable cyclic affiliates.
+Every such function admitting even one scalar group-ring denominator on either side is already rational, so a useful next probe must use genuine matrix denominators or a separately verified subgroup-intersection theorem.
+Kie20 Proposition 4.6 supplies subgroup inclusion only; the inspected statement and proof do not settle this intersection.
+A positive answer removes all two-term cancellations, while a negative answer gives an explicit actual tensor kernel; neither alone decides all tensor lengths or canonical matrix rank.
+This bounded intersection investigation resumes the route without adopting global division, unrestricted Tor vanishing or an abstract-to-canonical rank equality.
 
 The [finite cyclic-coset theorem](../claims/Yin_C_A0370_v1.md#statement), independently checked in [R270](../audits/reviews/Yin_R_A0270_v1.md#exact-intersection-with-finite-cyclic-coset-legs), proves the exact vertex intersection when every primitive in both vertex decompositions has the specified finite-coset legs.
 Its right and left modules are \(X=\ell^2(C)\otimes_{\mathbb C[C]}\mathbb CG\) and \(Y=\mathbb CG\otimes_{\mathbb C[C]}\ell^2(C)\), respectively.
@@ -46,8 +61,8 @@ This settles the calibration without adding a group to known Atiyah coverage.
 
 For an unknown amalgam, identifying the actual global division closure as a division ring and the required universal localization remains unsupported.
 Vertex information alone does not provide that input, and the [SP25 selected original](../literature/pdf/SP25--arxiv-v2.pdf#page=12) assumes the relevant Tor vanishing in Theorem 2.17.
-Further enlargement of the known free calibration is therefore deferred.
-Resume this route only for a new actual ring or module input that removes a stated missing step without assuming the desired global division conclusion.
+Further enlargement of the known free calibration remains deferred.
+The scaling-HNN allocation above tests a different actual ring interface without assuming the desired global division conclusion.
 The [source application to the congruence vertices](../ledger/Yin_L_A0001_v2.md#remaining-double-obstruction), independently checked in [R293](../audits/reviews/Yin_R_A0293_v1.md#congruence-vertex-source-applicability), now makes the actual vertex division input explicit.
 It does not supply the vertex universal-localization identifications or the global comparison and Tor vanishing.
 The subsequent [analytic-double theorem](../claims/Yin_C_A0377_v1.md#decision-reviewed-analytic-doubles), independently checked in [R304](../audits/reviews/Yin_R_A0304_v1.md#whole-proof-finding), proves complex strong Atiyah for the entire actual congruence double by a different argument.

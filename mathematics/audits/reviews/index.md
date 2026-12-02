@@ -297,7 +297,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0312](Yin_R_A0312_v1.md#whole-controller-chain) | Independent review of the finite weighted spin controller and original-target recovery | [v1](Yin_R_A0312_v1.md) |
 | [Yin_R_A0313](Yin_R_A0313_v2.md#positive-comparison-finding) | Independent review of scaling HNN separation, abstract division and canonical subgroup ranks | [v1](Yin_R_A0313_v1.md), [v2](Yin_R_A0313_v2.md) |
 | [Yin_R_A0314](Yin_R_A0314_v1.md#whole-finding) | Independent review of the positive-characteristic shear obstruction | [v1](Yin_R_A0314_v1.md) |
-| [Yin_R_A0315](Yin_R_A0315_v1.md#whole-finding) | Independent review of single-coset kernel descent and cutoff obstructions | [v1](Yin_R_A0315_v1.md) |
+| [Yin_R_A0315](Yin_R_A0315_v2.md#whole-finding) | Independent review of free-factor descent and the finite-word normalization obstruction | [v1](Yin_R_A0315_v1.md), [v2](Yin_R_A0315_v2.md) |
+| [Yin_R_A0316](Yin_R_A0316_v1.md#single-letter-finding) | Independent review of the single rational stable-letter interface | [v1](Yin_R_A0316_v1.md) |
+| [Yin_R_A0317](Yin_R_A0317_v1.md#whole-finding) | Independent review of nilpotent class traces and cyclic coefficient matching | [v1](Yin_R_A0317_v1.md) |
+| [Yin_R_A0318](Yin_R_A0318_v1.md#mixed-closure-finding) | Independent review of the regular mixed closure and scalar-fraction limits | [v1](Yin_R_A0318_v1.md) |
+| [Yin_R_A0319](Yin_R_A0319_v1.md#whole-finding) | Independent review of the fixed finite-pencil measure-limit theorem | [v1](Yin_R_A0319_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

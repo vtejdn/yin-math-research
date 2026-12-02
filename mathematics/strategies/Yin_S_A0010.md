@@ -14,9 +14,18 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek an actual group-basis mechanism for exterior coefficient dependence in the infinite square-zero branch; abstract trace, primeness and unitary-generation constraints are insufficient. |
+| priority | Apply actual conjugacy-class equations to square-zero supports and test the surviving class-balanced cases; a support-decreasing operation remains unavailable. |
 
 ## Current allocation
+
+The [nilpotent class-trace and matching theorem](../claims/Yin_C_A0383_v1.md#decision-reviewed-class-trace-matching), independently checked in [R317](../audits/reviews/Yin_R_A0317_v1.md#whole-finding), supplies an actual group-basis constraint without an NK1 or Farrell--Jones premise.
+Bass's linear-group mechanism makes every conjugacy-class coefficient sum of a complex nilpotent vanish.
+The actual skew model separately proves the Gardam group torsion-free and makes all integer powers of each nontrivial element pairwise nonconjugate.
+Consequently, for any fixed finite transverse set \(W\), a nilpotent \(P(g)+\sum_{w\in W}b_w w\) has cyclic coefficients determined exactly by conjugacy matches with \(W\), with zero constant term and at most \(|W|\) occupied cyclic exponents.
+The new necessary condition allows arbitrary axes and transverse words, but does not replace the completed cubic-normality theorem below or eliminate class-balanced nilpotents.
+The next concrete step is to determine the possible matches for an actual support and test the remaining coefficient equations together with the original square-zero identity.
+No term may be deleted merely because its class sum vanishes, and no such equation is imposed on the nonnilpotent left factor from the characteristic-transfer route.
+Further investigation of NK1 vanishing solely to recover this trace constraint is deferred: the classical linear-group argument already gives it.
 
 The [complete Laurent theorem](../claims/Yin_C_A0095_v10.md#decision-reviewed-full-laurent-family), independently checked in [R298](../audits/reviews/Yin_R_A0298_v1.md#whole-finding), proves
 \(\operatorname{ad}_{P(c)+W}^3((P(c)+W)^*)=0\Rightarrow[P(c)+W,(P(c)+W)^*]=0\)

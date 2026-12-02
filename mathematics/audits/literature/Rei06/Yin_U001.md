@@ -51,6 +51,32 @@ It supplies, for an actual free group \(F\),
 \]
 The hypotheses are satisfied: free groups belong to \(\mathcal C\) and have no nontrivial finite subgroups.
 
+<a id="scalar-ore-input"></a>
+## Addendum 6.4(O): scalar localization in the affiliated algebra
+
+In the [published 2006 chapter](../../../literature/pdf/Rei06--collection.pdf#page=137), Addendum 6.4(O), printed p. 127/PDF p. 137, assume that \(\Gamma\) is elementary amenable and that the orders of its finite subgroups have a common finite bound.
+Write \(\operatorname{NZD}(\mathbb C\Gamma)\) for all non-zero-divisors and
+\[
+ T=T(\mathbb C\Gamma\subset U\Gamma)
+   =\{s\in\mathbb C\Gamma:s\text{ is invertible in }U\Gamma\}.
+\]
+The source states that \(\mathbb C\Gamma\) satisfies the right Ore condition with respect to \(\operatorname{NZD}(\mathbb C\Gamma)\), and that this denominator set equals \(T\).
+Consequently \(\mathbb C\Gamma_T\) is realized as a ring of right fractions, and the natural map is an isomorphism
+\[
+       \mathbb C\Gamma_T\xrightarrow{\ \cong\ }D\Gamma
+       =D(\mathbb C\Gamma\subset U\Gamma)\subset U\Gamma.
+\]
+Under this map a right fraction \(as^{-1}\), with \(a\in\mathbb C\Gamma\) and \(s\in T\), is evaluated using the actual inverse of \(s\) in the affiliated algebra.
+Thus the conclusion identifies the fraction ring with the actual division closure, rather than merely embedding the group ring in some abstract ring.
+It does not assert that this closure is a skew field for every group satisfying the stated hypotheses.
+The published assertion is right Ore; an application requiring left fractions or a division-field specialization must also justify those steps.
+
+The statement and its hypotheses were read directly with the preceding Theorem 6.3/Addendum 6.4 context on printed p. 126/PDF p. 136, and the Addendum 6.4(O) paragraph was inspected visually.
+The meaning of \(T\), recalled before Definition 4.8 on printed p. 121/PDF p. 131, and the actual right-fraction map in Proposition 4.10(ii) and its proof on printed p. 123/PDF p. 133, were also checked directly.
+The source attributes the Ore statement to its reference [31].
+That reference and the full proof of the elementary-amenable Ore theorem were not independently audited here; the identified published theorem is accepted as an established external input within its stated scope.
+This elementary-amenable scalar assertion is not a scalar Ore statement for nonabelian free groups or arbitrary torsion-free groups.
+
 <a id="proof-and-comparison-limits"></a>
 ## Proof interfaces and limits
 
@@ -60,8 +86,7 @@ The [retained Lin93 inspection](../Lin93/Yin_U001.md#hughes-lewin-and-universali
 The exact published localization statement is accepted as an established external input at this scope.
 Neither the full chapter nor its reference proofs were independently audited in this unit.
 
-The inspected statements and relevant proof interfaces agree with the corresponding 2003 author-preprint passages listed in the [edition correspondence](readme.md#localization-input).
-That comparison does not extend to unselected pages.
-Addendum 6.4(O), on printed p. 127, has the smaller elementary-amenable hypothesis for the scalar Ore assertion.
-It is not a scalar Ore statement for free groups.
+The matrix-localization and free-group statements and relevant proof interfaces selected in the [edition correspondence](readme.md#localization-input) agree with the corresponding 2003 author-preprint passages.
+That comparison does not extend to unselected passages or assert a separate preprint comparison of Addendum 6.4(O).
+The separate [scalar Ore input](#scalar-ore-input) retains its elementary-amenable hypothesis and its directly inspected published-edition scope.
 No assertion for arbitrary torsion-free groups, no general injectivity of the canonical map to a rational closure, and no new Atiyah group coverage is inferred from this source inspection.
