@@ -80,3 +80,23 @@ For [C93](../../../claims/Yin_C_A0093_v1.md#statement), one instead needs the ac
 No such matrix was constructed here.
 The [C26 occurrence-lift obstruction](../../../claims/Yin_C_A0026_v2.md#the-witnesses-in-mghirbi-douglas-section-75) is not bypassed merely by using a smaller alphabet or renaming incidence data as supports.
 The present finding supplies no qualifying reopening input for the paused S9 route.
+
+
+<a id="finite-population-turn-interface"></a>
+## Additional finite-population and signed-dart interface
+
+A bounded additional reading on 2 December 2026 inspected Definition 2.1 on page 5, Section 4.3 and Lemma 4.2 with equations (4.12)–(4.17) on pages 11–12, and the complete signed-dart proof of Lemma 8.4 on page 23, in the same fixed PDF edition described above.
+The preceding incidence-construction proof, numerical finite certificate and probabilistic or geometric realization proofs were not newly audited.
+
+For \(n=mN_0\) and \(f=F_0/N_0\), the admissible finite interface (F2) gives each one-letter pool size \(mF_0+O(C_{\rm aff})\), with absolute error at most \(C_{\rm aff}\), and exact inverse-pool matching balances.
+Condition (F3) bounds each reduced two-letter candidate count in each of \(A_m^+,A_m^-,B_m\) by \(mF_0\Theta(t,u)\).
+Condition (F4) supplies a positive vector \(\phi\) and \(\Lambda<1\) with \(\Theta^{\circ2}\phi\le\Lambda\phi\).
+The denominator mF0 in the candidate-count bound is the leading pool size, not automatically the actual finite pool size.
+Section 4.3 uses the explicit leading kernel, fixed additive candidate-count errors and a strict inflation margin to obtain (F3)–(F4).
+Remark 4.3 allows root or reservoir types with zero limiting frequency while retaining positive multiplicities in each sufficiently large finite population.
+These are the precise hypotheses available for a further finite-population applicability argument; no selected matching is thereby supplied.
+
+Lemma 8.4 pairs the actual darts \((x,y,t)\) and \((x\cdot t,y\cdot t,\iota(t))\) in complete components.
+The actual path-label identities preserve \(g_xh_y^{-1}\), while the A-color sign reverses, proving the displayed integer signed-dart sum.
+This proof does not require distinct labels of different vertices or distinct product labels of different simultaneous-step components.
+The subsequent modular reduction and the root-protection hypothesis in Theorem 8.5 have their previously recorded scope; this additional reading does not extend them to arbitrary complex reweightings or certify the entire realization theorem.

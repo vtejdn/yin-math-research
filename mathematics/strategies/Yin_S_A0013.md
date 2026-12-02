@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Determine the canonical-group input needed for exact annihilator descent at a singular auxiliary block. |
+| priority | Test original-factor descent of the known rational-trace free-extension formulas, without repeating their established membership conclusion. |
 
 ## Current allocation
 
@@ -177,7 +177,16 @@ An exact nonzero mixed annihilator in that class therefore produces a nonzero po
 The explicit rational torus kernel projection has no continuous diagonal representative, so not every bounded rational expression can be replaced by this strict interior form with group-ring or continuous coefficient data.
 The next test keeps one general actual-unit descriptor and asks whether its exact nonzero annihilation relation yields a nonzero rational annihilator in the original factor.
 Regularized interior outputs are not assumed to retain that exact relation, and one nonzero piece does not imply full kernel coverage or finite attainment.
-A first calibration tests what fails if canonical group coefficients and trace are replaced by a merely faithful tracial representation; such a failure would identify missing structure, not refute the original Task.
+The [faithful noncanonical control](../claims/Yin_C_A0389_v1.md#decision-reviewed-noncanonical-singular-control), independently checked in [R325](../audits/reviews/Yin_R_A0325_v1.md#whole-finding), completes that first calibration.
+Its base scalar division closure is an inverse-closed local domain with a nonzero element whose base annihilator is zero, while one actual scalar Gram inverse in the larger represented closure recovers its nonzero kernel projection.
+The represented free-group algebra is faithful, but its trace is noncanonical and the new generator is outside the ambient canonical free-group division ring.
+Thus faithful tracial freeness and unitary generators alone cannot supply the desired singular descent.
+The same fixed result recovers a conditional canonical half-trace kernel in a free extension, without producing such a kernel or descending it to the original factor.
+The earlier [free cyclic-extension theorem](../claims/Yin_C_A0124_v1.md#decision-free-cyclic-kernel), independently checked in [R162](../audits/reviews/Yin_R_A0162_v1.md#whole-finding), already recovers every rational-trace kernel in a free extension and provides rank-metric approximants at irrational trace.
+Extending the half-trace membership conclusion alone is therefore not a new investigation.
+A direct finite-row Gram formula is useful only if it improves the known inverse construction or exposes an additional original-factor descent input; scalar dimension balance alone does not establish a matrix expected-support condition.
+The next unresolved question is descent of those exact rational-trace formulas to the original canonical factor; irrational trace still requires finite exact attainment beyond the known approximation.
+The free-group retraction cannot be substituted into all affiliated inverses, and neither of these missing steps follows from the represented control.
 The same fixed comparison rules out treating a general version of C385 as an independent solution, capturing arbitrary original-factor projections in the good factor, or transporting a free-factor source of integer rank onto an arbitrary scalar target.
 No broader universal route emerged from that bounded comparison, and no new strategy identifier is needed for this boundary test.
 The general two-equal-label case, the no-character cases, unrestricted original witnesses and complete removal of the local condition remain open.

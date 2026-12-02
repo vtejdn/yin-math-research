@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test cyclic descent of a two-by-two vertex Schur complement beyond scalar fractions; retain the separate higher-tensor and canonical-rank gaps. |
+| priority | Resolve unbounded opposite-root Schur descent by eliminating right subgroup translates, retaining the higher-tensor and canonical-rank gaps. |
 
 ## Current allocation
 
@@ -40,6 +40,12 @@ The fixed input \((2-u)^{-1}\) has finite-index expectations of unbounded cyclic
 Further tower enumeration or virtual-retraction searches are deferred.
 The next matrix test is whether a nonzero \(a-b_0d^{-1}c_0\) with coefficients in \(\mathbb CV\) and \(d\ne0\), when it lies in \(U(\langle b\rangle)\), must lie in \(\mathbb C(b)\).
 This goes beyond the single scalar-fraction class; either outcome still leaves the separate simultaneous-squaring and higher-rank requirements visible.
+The [opposite-root theorem](../claims/Yin_C_A0382_v3.md#decision-reviewed-opposite-root-descent), independently checked in [R326](../audits/reviews/Yin_R_A0326_v1.md#whole-opposite-root-finding), proves polynomial descent for every bounded coefficient in the cyclic algebra of \(u=I+3E_{21}\), with arbitrary finite V coefficients on both sides.
+The actual opposite cyclic roots have trivial intersection after every vertex conjugation, which also gives an affiliated tensor injection with one fixed right subgroup algebra.
+For unbounded coefficients, moving the right group labels can create several different subgroup algebras; the same cutoff argument does not eliminate them.
+A fixed scalar Poisson pencil tends to zero in measure while its H-expectation stays one, so fixed size and coefficient space do not justify passing expectation through this limit.
+The next test keeps the denominator \(1-u\) and first checks outer support in one normalizer coset, where all right coefficients can potentially return to one subgroup algebra.
+It then isolates the first genuinely multiple-right-subgroup case rather than enlarging bounded denominator or finite-index searches.
 
 The [finite cyclic-coset theorem](../claims/Yin_C_A0370_v1.md#statement), independently checked in [R270](../audits/reviews/Yin_R_A0270_v1.md#exact-intersection-with-finite-cyclic-coset-legs), proves the exact vertex intersection when every primitive in both vertex decompositions has the specified finite-coset legs.
 Its right and left modules are \(X=\ell^2(C)\otimes_{\mathbb C[C]}\mathbb CG\) and \(Y=\mathbb CG\otimes_{\mathbb C[C]}\ell^2(C)\), respectively.

@@ -64,6 +64,11 @@ The modular-lifting direction resumes only with collected factors, their actual 
 The [MD26 package check](../audits/literature/MD26/Yin_U001.md#published-package-executability) and [Mia26 realization check](../audits/literature/Mia26/Yin_U001.md#realization-boundary) found no selected collected tuple in the inspected originals and supplements.
 Their explicit incidence data and terminating selection prescriptions do not provide the actual group equalities, collected coefficients and residual products required here.
 This source check supplies no reopening input; it is not a nonexistence conclusion about computable tuples.
+The [complex type-weight comparison](../ledger/Yin_L_A0090_v1.md#bounded-conclusion) also supplies no new tuple.
+It separates the published obstruction to a full-type rank-one handshake certificate from the different equations attached to the components of an actual selected matching.
+The finite-population applicability calculation and component-weight deductions remain unreviewed exploration; they are not adopted Claim inputs.
+Character phases preserve the original nonzero product, and retaining a nonzero single-output inverse identity would contradict direct finiteness.
+Further phase or type-weight search is deferred until an actual matching or a structural theorem about its component matrices supplies information beyond the incidence data.
 Apply the [sofic residual and amenable-coset criteria](../claims/Yin_C_A0039_v3.md#statement) to that input first.
 The [lift obstruction](../ledger/Yin_L_A0061_v1.md) prevents treating arbitrary precision modulo a prime as a support-compression theorem.
 Neither the full-complex Task nor its general counterexample route is replaced by the Gardam subproblem.
