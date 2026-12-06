@@ -27,7 +27,7 @@ Labels refer to the TeX source; section names refer to the files in [paper/secti
 | TeX use | Role | Evidence and applicability |
 | --- | --- | --- |
 | `introduction.tex`, Section 1.1 | Definition of the Fuglede–Kadison determinant \(\exp\tau(\log\lvert x\rvert)\), allowed to vanish. | [FK52-U001](../../../audits/literature/FK52/Yin_U001.md#bounded-multiplicativity-and-the-finite-tracial-adaptation) inspected the published article, Definition p. 521 and the product proof pp. 522–529, with the adaptation from finite factors to finite tracial von Neumann algebras. This covers the convention. |
-| `linearization.tex`, proof of Lemma `lem:linearization`(2) and proof of Lemma `lem:free-blocks` | Multiplicativity \(\Delta(ST)=\Delta(S)\Delta(T)\) for bounded \(S,T\in M_q(\mathcal M)\), including zero values, and \(\Delta(e^{\mathcal N})=\lvert e^{\tau(\mathcal N)}\rvert\). | The same unit checked bounded multiplicativity with zero determinants and the traced derivative identity \(\sigma(\log(e^{A^*}e^Be^A))=\sigma(B)+2\operatorname{Re}\sigma(A)\); with \(B=0\) and \(\Delta(T)^2=\Delta(T^*T)\) this gives the exponential formula. \(M_q(\mathcal M)\) with \(\operatorname{tr}_q\otimes\tau\) is again finite tracial. |
+| `linearization.tex`, proof of Lemma `lem:linearization`(2) and proof of Lemma `lem:free-blocks` | Multiplicativity \(\Delta(ST)=\Delta(S)\Delta(T)\) for bounded \(S,T\in M_q(\mathcal M)\), including zero values, in both proofs; the exponential identity \(\Delta(e^{\mathcal N})=\lvert e^{\tau(\mathcal N)}\rvert\) for the factors in Lemma `lem:linearization`(2). | The same unit checked bounded multiplicativity with zero determinants and the traced derivative identity \(\sigma(\log(e^{A^*}e^Be^A))=\sigma(B)+2\operatorname{Re}\sigma(A)\); with \(B=0\) and \(\Delta(T)^2=\Delta(T^*T)\) this gives the exponential formula. \(M_q(\mathcal M)\) with \(\operatorname{tr}_q\otimes\tau\) is again finite tracial. |
 
 ## GNT14
 
@@ -47,6 +47,12 @@ Labels refer to the TeX source; section names refer to the files in [paper/secti
 | --- | --- | --- |
 | `introduction.tex`, Section 1.1 | Reference for the Brown measure \(\frac1{2\pi}\nabla^2\log\Delta(x-w)\). | The [source readme](../../../audits/literature/HL00/readme.md) records only Theorem 4.4 of the 1999 preprint, which concerns R-diagonal elements. The passage giving the definition and normalization has not been inspected. |
 | `reduction.tex`, Section 2.2 | The identity \(\log\Delta(x-w)=\int\log\lvert\lambda-w\rvert\,d\mu_x(\lambda)\) for bounded \(x\). | Not inspected; the statement, hypotheses and locator remain to be checked. |
+
+## HS07
+
+| TeX use | Role | Evidence and applicability |
+| --- | --- | --- |
+| `linearization.tex`, proof of Lemma `lem:free-blocks` | Bounded specialization of Proposition 2.24, including its short triangular-factorization proof; iteration gives the exact diagonal-block sum. | [HS07-U001](../../../audits/literature/HS07/Yin_U001.md#bounded-triangular-factorization) inspects Proposition 2.24 and its complete proof, equations (2.60)–(2.62), on pp. 22–23 of the 50-page author edition. The lemma uses a bounded operator in the finite tracial algebra \(M_q(\mathcal M)\), with \(\operatorname{tr}_q\otimes\tau\); the [normalized corner weights](../../../audits/literature/HS07/Yin_U001.md#block-trace-weights) are \(j_b/q\). Multiplying the logarithmic identity by \(q\) matches the \(f_b\) normalization used in Corollary `cor:block-sum`, as in the [monic specialization](../../../audits/literature/HS07/Yin_U001.md#monic-block-identity). Diagonal determinants may vanish; neither block invertibility nor freeness is needed. Only the bounded specialization is used, with multiplicativity supplied by FK52 above. |
 
 ## Luc02
 

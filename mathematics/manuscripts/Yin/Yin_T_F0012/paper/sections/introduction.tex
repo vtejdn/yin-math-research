@@ -64,8 +64,9 @@ Section~\ref{sec:reduction} reduces Theorem~\ref{thm:A} to the following lower b
 Theorem~\ref{thm:B} follows from Theorem~\ref{thm:A} and the arbitrariness of the coupling.
 
 To prove the lower bound we linearize $P$ (Section~\ref{sec:linearization}).
-At each spectral parameter $w$, the linearization becomes, after a constant normalization, a monic pencil $I+\sum_aB_a(w)\otimes x_a$, and a unitary change of basis makes it block upper triangular with irreducible diagonal blocks.
-The finite logarithmic determinant splits into the corresponding sum over blocks, and the free one is bounded above by the corresponding sum of free block values, so it suffices to bound each block from below.
+For $w\ne P(0)$, the linearization becomes, after a constant normalization, a monic pencil $I+\sum_aB_a(w)\otimes x_a$.
+A unitary change of basis simultaneously makes its coefficient matrices block upper triangular, with zero or irreducible diagonal tuples.
+After accounting for the constant normalization, both the finite and the free logarithmic determinants split into sums over their diagonal blocks (Corollary~\ref{cor:block-sum}), so it suffices to bound each block from below.
 
 For a block of size $j$ we compare the full $jN$-dimensional matrix with its principal submatrix on the first $n=N-k_N$ sites, where $k_N$ is of order $\log^2N$.
 On the old sites, the logarithmic product of all but the smallest $O(\log^2N)$ singular values converges almost surely to the free value through all sizes (Section~\ref{sec:trims}).

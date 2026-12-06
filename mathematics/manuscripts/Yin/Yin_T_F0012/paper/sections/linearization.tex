@@ -23,6 +23,7 @@ For $w\in\C$ put $M(w):=\operatorname{diag}(P(0)-w,I_{q-1})$ and, for a $d$-tupl
 \end{lemma}
 
 \begin{proof}
+If $q=1$, take $L(w;X)=P(X)-w$; both statements are immediate, so assume $q\ge2$.
 For each word with $k:=k_m\ge2$ let $Q_m(x):=I_{k-1}-N_m(x)$, where $N_m(x)$ has entries $x_{i_{m,r+1}}$ in the positions $(r,r+1)$, $1\le r\le k-2$, and zeros elsewhere.
 Let $b_m(x)$ be the row vector of length $k-1$ with first entry $-c_mx_{i_{m,1}}$ and other entries zero, and let $e_m(x)$ be the column vector of length $k-1$ with last entry $x_{i_{m,k}}$ and other entries zero.
 Since $N_m$ is strictly upper triangular, $Q_m^{-1}=\sum_{s\ge0}N_m^s$ is a polynomial matrix and its $(1,k-1)$ entry is $x_{i_{m,2}}\cdots x_{i_{m,k-1}}$.
@@ -102,16 +103,23 @@ For a zero block both functions vanish.
 
 \begin{lemma}\label{lem:free-blocks}
 Let $T\in M_q(\M)$ be block upper triangular with diagonal blocks $T_b\in M_{j_b}(\M)$.
-Then $q\log\Delta_{\tr_q\otimes\tau}(T)\le\sum_bj_b\log\Delta_{\tr_{j_b}\otimes\tau}(T_b)$ in $[-\infty,\infty)$.
+Then $q\log\Delta_{\tr_q\otimes\tau}(T)=\sum_bj_b\log\Delta_{\tr_{j_b}\otimes\tau}(T_b)$ in $[-\infty,\infty)$.
 \end{lemma}
 
 \begin{proof}
-For $\varepsilon>0$ the map $x\mapsto\frac12(\tr_q\otimes\tau)\bigl(\log(x^*x+\varepsilon)\bigr)$ is norm continuous on $M_q(\M)$, and it decreases to $\log\Delta_{\tr_q\otimes\tau}(x)$ as $\varepsilon\downarrow0$ by normality of the trace.
-Hence $\log\Delta$ is upper semicontinuous in norm.
-Let $r$ be the number of diagonal blocks and, for $0<t<1$, let $S_t$ be block diagonal with scalar blocks $t^{r-b}I_{j_b}$, $b=1,\ldots,r$.
-The block of $S_tTS_t^{-1}$ in position $(b,b')$ is $t^{b'-b}$ times that of $T$, so $S_tTS_t^{-1}$ converges in norm to the block diagonal operator $T_{\mathrm{diag}}:=\operatorname{diag}(T_1,\ldots,T_r)$ as $t\downarrow0$.
-By multiplicativity of $\Delta$ on bounded operators \cite{FK52}, $\Delta(S_tTS_t^{-1})=\Delta(S_t)\Delta(T)\Delta(S_t^{-1})=\Delta(T)$.
-Upper semicontinuity gives $\log\Delta(T)\le\log\Delta(T_{\mathrm{diag}})$, and $|T_{\mathrm{diag}}|=\operatorname{diag}(|T_1|,\ldots,|T_r|)$ gives $q\log\Delta_{\tr_q\otimes\tau}(T_{\mathrm{diag}})=\sum_bj_b\log\Delta_{\tr_{j_b}\otimes\tau}(T_b)$.
+This is the bounded case of \cite[Proposition~2.24]{HS07}; we recall its proof.
+For two blocks, write $\Delta=\Delta_{\tr_q\otimes\tau}$ and factor
+\[
+ T=\begin{pmatrix}A&B\\0&D\end{pmatrix}
+  =\begin{pmatrix}1&0\\0&D\end{pmatrix}
+   \underbrace{\begin{pmatrix}1&B\\0&1\end{pmatrix}}_{V}
+   \begin{pmatrix}A&0\\0&1\end{pmatrix}.
+\]
+Conjugation by the unitary $\operatorname{diag}(1,-1)$ sends $V$ to $V^{-1}$, so $\Delta(V)=\Delta(V^{-1})$.
+Bounded multiplicativity \cite{FK52} gives $\Delta(V)\Delta(V^{-1})=1$, hence $\Delta(V)=1$.
+The direct-sum trace formula assigns weights $j_1/q$ and $j_2/q$ to the logarithmic determinants of $A$ and $D$ in the two remaining factors.
+Multiplicativity gives the two-block identity, and iteration in the remaining corner proves the assertion.
+No inverse of $A$ or $D$ is used, so zero determinants are included.
 \end{proof}
 
 \begin{corollary}\label{cor:block-sum}
@@ -119,17 +127,17 @@ For $w\ne P(0)$,
 \[
  L_N(w)=\log|P(0)-w|+\sum_{b=1}^{r(w)}\ell_{N,b}(w),
  \qquad
- u(w)\le\log|P(0)-w|+\sum_{b=1}^{r(w)}f_b(w).
+ u(w)=\log|P(0)-w|+\sum_{b=1}^{r(w)}f_b(w).
 \]
 \end{corollary}
 
 \begin{proof}
 The finite identity follows from Lemma~\ref{lem:linearization}(1), $\det(M(w)\otimes I_N)=(P(0)-w)^N$, invariance of the determinant under the unitary $U(w)\otimes I_N$, and the block triangular structure.
-For the free inequality, Lemma~\ref{lem:linearization}(2) and multiplicativity of $\Delta$ give $u(w)=\log|P(0)-w|+q\log\Delta_{\tr_q\otimes\tau}(I_q\otimes1+\sum_aB_a(w)\otimes s_a)$, the unitary $U(w)\otimes1$ does not change the determinant, and Lemma~\ref{lem:free-blocks} applies.
+For the free identity, Lemma~\ref{lem:linearization}(2) and multiplicativity of $\Delta$ give $u(w)=\log|P(0)-w|+q\log\Delta_{\tr_q\otimes\tau}(I_q\otimes1+\sum_aB_a(w)\otimes s_a)$.
+Conjugation by $U(w)\otimes1$ preserves the determinant, so Lemma~\ref{lem:free-blocks} and the definition of $f_b$ give the second identity.
 \end{proof}
 
-Since $u$ is locally integrable and each $f_b$ is bounded above, Corollary~\ref{cor:block-sum} gives $f_b(w)>-\infty$ for almost every $w$ and every block.
-Only this inequality for $u$ is needed below: the lower bound for $L_N$ will be proved block by block.
+Since $u$ is locally integrable and each $f_b(w)<\infty$, Corollary~\ref{cor:block-sum} gives $f_b(w)>-\infty$ for almost every $w$ and every block.
 
 \begin{proposition}\label{prop:block-reduction}
 Suppose that for every $R>0$ and $\eta>0$, almost surely, the area of the set of $w$ with $|w|\le R$, $w\ne P(0)$, for which some nonzero block satisfies $\ell_{N,b}(w)<f_b(w)-\eta$, tends to zero.
@@ -137,6 +145,6 @@ Then \eqref{eq:bad-area} holds.
 \end{proposition}
 
 \begin{proof}
-If $\ell_{N,b}(w)\ge f_b(w)-\eta/q$ for every nonzero block, then, since $r(w)\le q$ and zero blocks contribute nothing, Corollary~\ref{cor:block-sum} gives $L_N(w)\ge\log|P(0)-w|+\sum_bf_b(w)-\eta\ge u(w)-\eta$.
+If $\ell_{N,b}(w)\ge f_b(w)-\eta/q$ for every nonzero block, then, since $r(w)\le q$ and zero blocks contribute nothing, Corollary~\ref{cor:block-sum} gives $L_N(w)\ge\log|P(0)-w|+\sum_bf_b(w)-\eta=u(w)-\eta$.
 The single point $w=P(0)$ has measure zero.
 \end{proof}

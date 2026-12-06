@@ -3,7 +3,7 @@
 This is the first version of the F0012 paper, *Almost sure Brown measure limits for polynomials in Wigner matrices with finite variance*.
 It proves Theorems A and B and contains no examples or comparisons with other work.
 The entry point is [main.tex](main.tex).
-It reads eight sections and eight appendices from [sections/](sections/) and the fourteen-work [bibliography subset](references.bib).
+It reads eight sections and eight appendices from [sections/](sections/) and the fifteen-work [bibliography subset](references.bib).
 The main text gives the reductions, the linearization and block decomposition, the separation of blocks, the principal trims, joint detection, restoration and the area argument.
 Each appendix proves one proposition or lemma of the main text.
 The [project record](../readme.md#mathematical-provenance) maps the results to their fixed mathematical support, and the [citation map](../citation.md) records the external citations.
@@ -28,6 +28,7 @@ The log reports no errors and no undefined references or citations.
 It reports 27 overfull horizontal boxes, three underfull vertical boxes during output, and three hyperref warnings about tokens in PDF strings.
 No pages were rendered or visually inspected, in accordance with the writer's policy.
 These are build facts, not a review of the mathematics.
+The current TeX source has not been rebuilt after the triangular-block revision, so the tracked PDF does not include that revision.
 
 ## Review state
 
