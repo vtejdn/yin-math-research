@@ -40,6 +40,13 @@ Each Task entrance includes only that route's explicit Task associations.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Yin_S_A0013](Yin_S_A0013.md) | Kernel projections and the unrestricted finite-rank equation | Yin | active | Select an input-dependent rational-coefficient condition that survives the retained specialization and canonical-projection controls. | [Yin_T_A0003_v3: Simplifying the finite-rank rationality criterion for torsion-free groups](../tasks/Yin_T_A0003_v3.md#contract) | Decide how far the local commutation condition can be removed for finitely generated torsion-free groups. | Root |
 
+<a id="task-yin_t_a0004"></a>
+## Yin_T_A0004
+
+| Route | Title | Author | Disposition | Priority | Exact Task contract | Association scope | Organization |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Yin_S_A0014](Yin_S_A0014.md) | Positive-cone geometry and auxiliary-metric elimination | Yin | paused | The authorized round has completed its discriminating mathematical tests; retain its partial elimination and counterexamples before considering a different bridge mechanism. | [Yin_T_A0004_v1: A common parent extremum principle for affine semicircular determinants](../tasks/Yin_T_A0004_v1.md#contract) | Test geometric partial optimization of positive scale and asymmetric variables as a route to exact common-parent reductions. | Root |
+
 <a id="task-yin_t_f0001"></a>
 ## Yin_T_F0001
 

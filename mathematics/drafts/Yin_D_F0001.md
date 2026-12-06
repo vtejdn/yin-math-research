@@ -7,10 +7,11 @@ author: Yin
 Date of the original comparison: 2026-10-10.
 Continuation: 2026-12-06.
 Authoring agent: root.
-Status: rolling, user-directed comparison and parent-action attempt; the common two-elimination theorem remains unproved.
+Status: rolling comparison and parent-action research; the common two-elimination theorem remains unproved.
 Sections 1–7 use the retained 2026-10-10 deduction, not an adopted Claim or a new independent proof of the full C_F0124 determinant theorem.
 Sections 9–10 received a fresh-agent local proof check against the Dyson and certificate inputs, without using either earlier optimization equality.
-That check covers (P5)–(P14), not the unresolved common-elimination claim, the entire draft, or the additional calculations below; no fixed Claim or formal review record is adopted here.
+That first-round check covers (P5)–(P14), not the unresolved common-elimination claim, the entire draft, or the later calculations.
+The additional round under [Task A0004](../tasks/Yin_T_A0004_v1.md#contract) is retained in Sections 14–18; its fixed mathematical extractions own their actual assessments and review scope.
 
 ## Question and scope
 
@@ -458,3 +459,194 @@ The logarithmic determinant term is affine along this path.
 For \(\varepsilon>0\) and \(X\ne0\), the \(\varepsilon^2Q_-\) contribution is strictly positive, since anticommutation with \(u_->0\) has no nonzero Hermitian kernel.
 This verifies local strict geodesic curvature of the regularized objective, not a global domain-convexity theorem or the missing extremum exchange.
 No interpolation or global convexity result is needed by the proof of (P11).
+
+## 14. Source recognition and the additional authorized round
+
+The subsequent round is the new [Task A0004](../tasks/Yin_T_A0004_v1.md#contract), with the [positive-cone and auxiliary-metric route](../strategies/Yin_S_A0014.md).
+It does not reopen the completed Task F0008.
+The common-parent contract concerns the original unregularized formulas; a common regularization would be sufficient but is not an additional required target.
+
+The global geometry contemplated after (P22) is already established in Kargin [Kar26, Lemmas 5.5–5.6, Corollary 5.7 and Proposition 5.8], with the regularized extension in Corollary 7.4.
+The applicable [original source passages](../literature/pdf/Kar26/source.html#S5.Thmtheo5) were checked in this round, rather than treating the geometry as a new project result.
+With that source's normalized trace, the objective in (P10) is \(2mF_{0,\varepsilon}(c)-m\).
+The polar normalizer and regularized HS construction in Sections 9–10 likewise have direct source precedents in Kar26 Sections 6–7.
+The earlier independently developed calculation and its actual local check remain recorded, but they supply no claim of novelty over that source.
+The strictness consequence in (P22) follows globally after combining the feasible-geodesic theorem with the positive anticommutator argument; there is no separate Claim merely re-proving the known geometry.
+
+## 15. An exact one-sided elimination, not just a symmetric slice
+
+The first fixed extraction of this round is the [Pauli-fiber elimination theorem](../claims/Yin_C_A0391_v1.md#statement).
+For the unregularized enlarged parent in (P15), give \(C\) the strict full-stability domain \(\mathcal B_\Theta\) and allow every Hermitian \(Q\), without an inertia restriction.
+Its quadratic envelope is geodesically convex by the checked Kar26 geometry.
+Two finite geometric midpoint averages define the explicit retraction
+
+\[
+ D(C)=C\#(U_zCU_z^*),\qquad
+ \mathcal R(C)=D(C)\#(U_xD(C)U_x^*)=I_2\otimes c(C),
+ \tag{P23}
+\]
+
+where \(U_s=\sigma_s\otimes I\).
+Both adjoint actions preserve the unregularized quadratic envelope, including the source term after quadratic maximization.
+This gives the exact ordered fiber value
+
+\[
+ W(c)=\min_{\substack{C\in\mathcal B_\Theta\\
+                  \mathcal R(C)=I_2\otimes c}}
+                \max_{Q=Q^*}\mathfrak P_0(C,Q),
+ \qquad c\in\mathcal B_\eta.
+ \tag{P24}
+\]
+
+The full reconstructible proof and source interfaces belong to the fixed extraction.
+The minimum is attained at \(I_2\otimes c\); neither the target determinant nor equality of global infima enters this proof.
+Thus the earlier unproved symmetry restriction has become an actual asymmetric-variable elimination for this one stable envelope.
+It has not become an elimination of the signed-Schur problem, whose domains and outer operation are different.
+
+## 16. A sharp obstruction to positive-reference elimination
+
+The second fixed extraction is the [positive-reference metric-fiber counterexample](../claims/Yin_C_A0392_v1.md#statement).
+It tests the enlargement \(H=L+\eta(b)\), \(L>0\), of the general Schur response, followed by optimization over the remaining positive reference on \(cbc=H\).
+At \(c=I\), this fiber is exactly \(b-\eta(b)>0\), not the whole positive cone.
+For
+
+\[
+ F=I+\tfrac12\sigma_x,\qquad
+ \eta(X)=\tfrac38\operatorname{Tr}(FX)F,\qquad
+ a=\sigma_z,
+ \tag{P25}
+\]
+
+one has \(\|\eta\|_{2\to2}=15/16\), a finite selfadjoint Kraus representation, and \(W(I)=0\).
+Nevertheless, with \(\mathcal L_b(Z)=bZb^{-1}+\eta(Z^*)\), the exact optimized gap is
+
+\[
+ \inf_{\substack{b>0\\b-\eta(b)>0}}
+ \{-2+\operatorname{ReTr}(a\mathcal L_b^{-1}a)\}
+ =\frac{16}{45}>W(I).
+ \tag{P26}
+\]
+
+This excludes the entire tested positive-reference fiber, including every admissible approaching sequence, rather than merely exhibiting a gap at one trial matrix.
+The fixed extraction supplies the complete real-linear inverse calculation and sharp approaching sequence, without reliance on numerical evidence.
+
+## 17. Further exact domain and gauge obstructions
+
+The following direct calculations are retained as local checks of the remaining bridge candidates, not as an assertion that every possible common parent is impossible.
+Their scope is separate from the fixed extractions and the reviews selected by those Claims.
+
+### 17.1 Restricting the entropy maximum changes its value
+
+A failed canonical entropy maximizer alone would not settle this issue, because indefinite \(Q\) can have nonunique entropy maximizers.
+There is instead an exact scalar value obstruction.
+Take \(m=1\), \(\eta(x)=\beta x\), \(B=\sqrt\beta\,\sigma_x\), \(\Theta(X)=BXB\), and \(Q=q\sigma_z\), where \(\beta>0\), \(q>0\) and \(q^2\beta>1\).
+For \(C>0\), full stability is equivalent to \(C+B>0\) and \(C-B>0\): normalize the single-Kraus map and require every eigenvalue of \(C^{-1/2}BC^{-1/2}\) to lie strictly between \(-1\) and \(1\).
+Writing \(d=\det C\), these two conditions imply \(d>\beta\), and
+
+\[
+ \tfrac12\operatorname{Tr}(QCQC)
+ =q^2\bigl(d+\tfrac12(C_{11}-C_{22})^2\bigr)\ge q^2d.
+\]
+
+Since \(\log d+1-q^2d\) is decreasing for \(d\ge\beta\), and \(C=\sqrt d I\) is stable for \(d>\beta\),
+
+\[
+ \sup_{C\in\mathcal B_\Theta}
+ \{\log\det C+1-\tfrac12\operatorname{Tr}(QCQC)\}
+ =\log\beta+1-q^2\beta.
+ \tag{P27}
+\]
+
+The unrestricted positive-cone value in the entropy identity is \(-2\log q\).
+The loss is \(q^2\beta-1-\log(q^2\beta)>0\).
+Thus the stable domain needed in (P24) cannot simply replace the full positive cone in (P15a), even for a symmetric invertible \(Q\) of balanced inertia with a negative bottom block.
+
+### 17.2 The canonical general trials can be fully unstable
+
+For \(C=\operatorname{diag}(u,v)\), \(u,v>0\), the exact full-stability criterion is
+
+\[
+ \mathcal C_C-\Theta>0
+ \quad\Longleftrightarrow\quad
+ \|\mathcal C_{u^{-1/2}}\eta\mathcal C_{v^{-1/2}}\|_{2\to2}<1
+ \quad\Longleftrightarrow\quad
+ \mathcal C_C+\Theta>0.
+ \tag{P28}
+\]
+
+To check the criterion, normalize \(\Theta\) by \(\mathcal C_{C^{-1/2}}\).
+On block-diagonal matrices it has operator matrix \(\begin{pmatrix}0&M\\M^*&0\end{pmatrix}\), with \(M=\mathcal C_{u^{-1/2}}\eta\mathcal C_{v^{-1/2}}\).
+A positive Perron eigenmatrix for the normalized CP, HS-selfadjoint map can be averaged under \(\operatorname{diag}(I,-I)\) to a nonzero block-diagonal eigenmatrix.
+Its largest eigenvalue is therefore \(\|M\|\), and the positive/negative-part norm argument used in the fixed geometry proof bounds the absolute value of every eigenvalue by the same number.
+The block-diagonal restriction also has eigenvalue \(-\|M\|\), which proves (P28).
+
+For \(\eta(X)=\gamma\operatorname{Tr}(X)I_m\) with \(\gamma>0\), put \(\tau=\operatorname{Tr}b\), \(h=1+\gamma\tau\), and \(C_b=\operatorname{diag}(hI,b^{-1})\).
+Criterion (P28) becomes exactly
+
+\[
+ \gamma^2m\operatorname{Tr}(b^2)<(1+\gamma\operatorname{Tr}b)^2.
+ \tag{P29}
+\]
+
+Every nonscalar positive ray eventually fails (P29), although the real-linear general response stays strictly positive for all \(b>0\).
+Indeed, \(|\operatorname{Tr}Z|^2\le\tau\operatorname{Tr}(Z^*Zb^{-1})\) gives its quadratic lower bound \(\operatorname{Tr}(Z^*Zb^{-1})\).
+In size two, take \(\gamma=1\), \(b=\operatorname{diag}(5,1)\), \(h=7\), and mean \(a=I\).
+The map has selfadjoint Kraus coefficients \(\sigma_\mu/\sqrt2\), including \(\sigma_0=I\), and \(\|M\|=\sqrt{52}/7>1\).
+The off-diagonal response is the finite \(Z_b=b/13\), with
+
+\[
+ V(b)=2\log7-\log5-2+\frac6{13}.
+\]
+
+But \(X=\operatorname{diag}(I,-2b^2)\) has balanced inertia and negative bottom block, while
+
+\[
+ \langle X,(\mathcal C_{C_b}+\Theta)X\rangle
+ =98+104-208=-6.
+\]
+
+Consequently \(\mathfrak P_0(C_b,sX)=2\log7-\log5-2+3s^2\) diverges to \(+\infty\).
+The finite off-diagonal inverse energy is not a full quadratic maximum at this trial, even after imposing that inertia and bottom-block condition.
+Moreover, a genuine congruence symmetry \(Q\mapsto GQG^*\), \(C\mapsto G^{-*}CG^{-1}\) preserving \(\operatorname{Tr}(Q\Theta Q)\) preserves the inertia of \(\mathcal C_C\pm\Theta\) by trace cyclicity.
+Such a symmetry cannot repair this unstable canonical embedding.
+
+### 17.3 A scalar gauge-orbit invariant, including zero regularization
+
+There is also a direct obstruction to mapping each Schur inner optimizer to the symmetric slice by a genuine noncompact congruence gauge.
+Take zero noise, scalar mean \(a=1\), regularization parameter \(\varepsilon\ge0\), and \(t=\varepsilon^2\).
+The general signed source and the inner Schur optimizers at fixed \(b>0\) are
+
+\[
+ K_t=\begin{pmatrix}1&1\\1&-t\end{pmatrix},\qquad
+ Q_b=\begin{pmatrix}1-b&b\\b&-b\end{pmatrix},\qquad
+ K_tQ_b=\begin{pmatrix}1&0\\1-(1+t)b&(1+t)b\end{pmatrix}.
+ \tag{P30}
+\]
+
+Their spectral discriminant is \((1-(1+t)b)^2\), positive except at the global optimum \(b=(1+t)^{-1}\).
+The balanced source is \(K_\varepsilon=\begin{pmatrix}\varepsilon&1\\1&-\varepsilon\end{pmatrix}\).
+For \(\varepsilon>0\), the determinant-one congruence \(T_\varepsilon=\operatorname{diag}(\sqrt\varepsilon,\varepsilon^{-1/2})\) satisfies \(T_\varepsilon^*K_tT_\varepsilon=K_\varepsilon\).
+For \(\varepsilon=0\), the same assertion holds with \(T_0=\begin{pmatrix}1&0\\-1/2&1\end{pmatrix}\).
+Transforming \(Q_b\) contragrediently preserves the spectrum of the source-response product.
+Every matrix on the entire real symmetric trace-zero slice, even without a sign restriction on \(q\), has the form
+
+\[
+ Q(q,h)=\begin{pmatrix}q&h\\h&-q\end{pmatrix},\qquad
+ \operatorname{spec}(K_\varepsilon Q(q,h))
+ =\{\varepsilon q+h\pm i(\varepsilon h-q)\}.
+ \tag{P31}
+\]
+
+Its discriminant is nonpositive, so it cannot equal the strictly positive discriminant in (P30) away from the optimizer.
+The full fixed-source congruence group \(G^*K_\varepsilon G=K_\varepsilon\) preserves this spectrum, since \(K_\varepsilon GQG^*=G^{-*}(K_\varepsilon Q)G^*\).
+Continuity of the characteristic polynomial also excludes an orbit-closure limit on that slice.
+Thus genuine gauge normalization cannot supply the missing pointwise reduction, already with no noise and including the unregularized target.
+The agreement at the global optimum does not extend to all trial matrices.
+
+## 18. Actual outcome and remaining scope
+
+Equation (P24) proves a genuine HS-side elimination of asymmetric positive variables for one stable quadratic envelope.
+Equation (P26) refutes elimination through the tested positive-reference metric fiber, and (P27)–(P31) explain independent failures of stable-domain substitution and symmetry-only repair.
+These are precise partial results and candidate obstructions, not a proof that no natural common parent can exist.
+Finishing this route would still require a partial-duality or repolarization theorem connecting the signed-Schur ordered problem and the stable-envelope fibers while preserving the actual domains and extremum orders.
+The [Task](../tasks/Yin_T_A0004_v1.md#contract) therefore remains uncompleted; the two fixed extractions own their actual review findings, while the additional draft calculations retain only their explicitly stated local-check scope.
