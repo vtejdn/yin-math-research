@@ -19,7 +19,7 @@ Root assigned this complementary check because that contribution is development 
 This reviewer was told the repair context and the proposed identity before reading v2, so this is not a blind review.
 The reviewer did not propose, develop or edit the application and independently checks its algebra, regularity input and domains below.
 
-This agent previously developed the separate target resolvent obstruction C_F0148 and the Riesz criterion retained in D_F0005.
+This agent previously developed the separate target resolvent obstruction C_F0148 and the target-only Riesz criterion later generalized in C_F0201.
 Those do not supply this repaired application.
 Although C_F0151 mentions the Riesz criterion as a comparison, that comparison and the new projective criterion are outside the present independent scope.
 Root's continuing D14 development was not consulted as proof evidence here.

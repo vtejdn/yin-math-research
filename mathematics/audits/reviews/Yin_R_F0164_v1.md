@@ -15,7 +15,7 @@ This review covers the entire statement and argument: actual target moment extra
 Root proposed the quadratic-test and soft-kernel ideas; the normal branch developed the proof.
 This reviewer did not participate in M1--M8 or the measurable-kernel extension, and did not read L_F0075 development.
 The assignment disclosed the intended interfaces.
-This reviewer previously independently reviewed C_F0153 and developed different normal tests in D_F0004 and nonnormal tests in L_F0077; those developments supply no missing premise here.
+This reviewer previously independently reviewed C_F0153 and developed different normal tests retained in L_F0056 and nonnormal tests retained in L_F0077; those developments supply no missing premise here.
 The new calculations were reconstructed from the fixed candidate.
 
 During review the author explicitly defined delta_N as the scalar free-reference derivation on C<Z,Z*,S>, zero on S, with actual vacuum xi_N and the already declared C_F0045 free-lift bound.

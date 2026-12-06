@@ -14,7 +14,7 @@ The normal-branch author developed the three-block semicircular construction; ro
 Neither development check is treated as independent evidence.
 The reviewer received the candidate's target and the two claimed constants in the assignment, but did not participate in this construction and did not read its D10 development or proof-generation discussion.
 
-This agent previously developed the distinct Haar/Poisson mixed-word tests and the geometry applicability investigation in D_F0004.
+This agent previously developed the distinct Haar/Poisson mixed-word tests and the geometry applicability investigation, now retained in L_F0056 and L_F0055.
 Those are related investigations of the same proposed universal inequality, and are not independent reviews of their own reasoning.
 They neither construct nor prove the present semicircular example and are not proof inputs here.
 This relationship is disclosed rather than deriving independence from a different task label.

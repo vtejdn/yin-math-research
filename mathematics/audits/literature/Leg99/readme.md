@@ -10,7 +10,7 @@ There is no supplied table of contents in the inspected opening pages; no conten
 
 ## Geometry applicability check, 2026-10-15
 
-For D_F0004, the agent read the primary published introduction and Theorem 0.1 on printed page 831 (PDF page 1), Theorem 0.2 on printed page 833 (PDF page 3), and the exact measure statement of Proposition 1.2 on printed pages 835-836 (PDF pages 5-6), with the surrounding reduction.
+For the geometry investigation retained in L_F0055, the agent read the primary published introduction and Theorem 0.1 on printed page 831 (PDF page 1), Theorem 0.2 on printed page 833 (PDF page 3), and the exact measure statement of Proposition 1.2 on printed pages 835-836 (PDF pages 5-6), with the surrounding reduction.
 Local first-page extraction verified title, author, journal volume and page range.
 This is statement and applicability inspection, not an original-proof audit.
 

@@ -14,7 +14,7 @@ Root assigned the fixed candidate and disclosed the general-branch author's deve
 The complete candidate selected by its initial decision dated 2026-10-14T19:01 and both exact direct inputs were examined.
 No general-branch D12 or proof-generation discussion was read, and no concurrently developed contraction lemma was used.
 
-Immediately before this review, this agent developed a separate weighted-liberation test in D_F0004 for the correlated Haar/Poisson family.
+Immediately before this review, this agent developed a separate weighted-liberation test, now retained in L_F0056, for the correlated Haar/Poisson family.
 That work is not independent review and disqualifies this agent from independently reviewing its own resulting proof.
 It is disjoint from the present semicircular relative-letter adjoint construction and is not an input here.
 This distinction is disclosed rather than inferring independence from the agent role alone.
@@ -154,7 +154,7 @@ Replacing (50) by (1) in that sentence is meaning-preserving locator maintenance
 Both direct inputs are matched to their exact scopes.
 The Miy22 word and trace interfaces retain the foundational source boundaries recorded in U001.
 C_F0142 is used only for generation, represented restrictions and the exact two actual-adjoint tests; its independent Hilbert-Schmidt range conclusion is irrelevant to this proof.
-The disjoint normal weighted-liberation development in D_F0004 and root's pending relative-degree contraction work are not inputs.
+The disjoint normal weighted-liberation development retained in L_F0056 and root's pending relative-degree contraction work are not inputs.
 
 ## Conclusion
 

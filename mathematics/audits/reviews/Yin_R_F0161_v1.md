@@ -15,7 +15,7 @@ The review covers the entire statement and argument: the arbitrary abelian-base 
 The normal-branch author developed this correction and root proposed the Gaussian diagnostic.
 This reviewer did not participate in that development and did not read L_F0075 for this review.
 The assignment disclosed the intended degree-one mechanism and the interfaces requiring attention.
-This reviewer previously performed the independent finite-model review of C_F0149 v2, and had earlier developed related but different normal liberation tests in D_F0004.
+This reviewer previously performed the independent finite-model review of C_F0149 v2, and had earlier developed related but different normal liberation tests, now retained in L_F0056.
 The reviewer also developed unrelated nonnormal row and holomorphic tests in L_F0077.
 These are disclosed prior context, not independent evidence for those developments.
 None supplies an unstated premise or a missing correction estimate here.
