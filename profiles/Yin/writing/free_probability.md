@@ -20,6 +20,11 @@ A manuscript for another audience can select a different explanation level.
 Use Yin's [operator restriction and projection notation](../terminology.md#operator-restriction-notation).
 When the vacuum projection first appears in a theorem statement, place its brief explanation immediately after the complete statement, rather than inserting a detached notation sentence into the preceding discussion.
 
+## Writing Models
+
+Use the current [F0001 manuscript](../../../mathematics/manuscripts/Yin/Yin_T_F0001/paper/main.tex) as an additional writing model for free-probability manuscripts, alongside the inherited author-wide models.
+This designation does not replace the author-wide primary model or adopt F0001's manuscript-specific choices for other papers.
+
 ## Community References
 
 For the sign of a dual system, Hochschild differentials, free Haar unitaries, tensor products, traces and module dimension, see Yin's [free-probability terminology](../terminology.md#free-probability-terminology).
