@@ -3,7 +3,11 @@
 <a id="usage-stop-condition"></a>
 ## Usage-Based Stop Condition
 
-**When the account's weekly quota is exhausted, do not start another exploration round.**
+This weekly-quota stop condition applies only to autonomous research running in Codex.
+It does not apply to research running in DeepSeek Harness (DSH), even if its model or account is also used with Codex.
+DSH research requires neither the Codex weekly-quota check nor a stop based on that quota; all other applicable Task/E conditions remain effective.
+
+**In Codex, when the account's weekly quota is exhausted, do not start another exploration round.**
 The default stopping threshold is weekly usage reaching 100%, regardless of the percentage already used when advancement begins.
 A current narrower human instruction remains effective; this is not a token budget.
 
@@ -29,7 +33,7 @@ Do not retain temporary account responses, past readings, retry narratives or st
 A quota stop does not resolve the mathematics, change Task lifecycle or authorize a replacement platform task.
 Use an actually supported platform control when needed and report any unavailable control truthfully.
 
-This default applies to autonomous Task advancement, not ordinary user-directed questions or maintenance turns.
+Within Codex, this default applies to autonomous Task advancement, not ordinary user-directed questions or maintenance turns.
 A later explicit usage instruction may override it.
 Maintain only the necessary current condition in the family's stable E under the [execution rules](../../framework/rules/execution.md).
 Task prose keeps mathematical contracts and decisions, with at most one unanchored operational family-E entrance.
