@@ -8,6 +8,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [AK24/Yin source notes](AK24/readme.md) | Selected variance-profile spectrum and pseudospectrum statements; consecutive-limit scope. |
 | [Gal19/Yin source notes](Gal19/readme.md) | Selected Schur-complement passages, inspected revision and real-symmetric scope. |
 | [Sio58/Yin source notes](Sio58/readme.md) | Selected general-minimax passages as an optional contrast to ordered extrema. |
+| [Kar26/Yin_U001](Kar26/Yin_U001.md#kar26-u001) | Full arXiv v1 inspection of shifted semicircular determinants; affine-algebraicity citation omission, faithful-setting qualification, kernel typo, attainment boundaries and fixed-source comparisons. |
+| [Kar26b source notes](Kar26b/readme.md) | Definition 2.21 and Lemma 3.4: the strictly positive symmetric-scaling input used in Kar26. |
+| [Kar26c source notes](Kar26c/readme.md) | Centered entrywise algebraicity and the precise affine citation-scope boundary in Kar26 Appendix B. |
+| [Yin26 source notes](Yin26/readme.md) | Fixed public Hexagon v1: selected comparison proof, positive coordinates and regularizing normalization, not the later local manuscript. |
+| [HH25 source notes](HH25/readme.md) | Theorem 3.1 on a selfadjoint variable plus an elliptic element: statement and applicability inspection. |
+| [AZ08 source notes](AZ08/readme.md) | ArXiv v2 Lemma 2.9.1: exact convergent finite-root statement and its matrix-resolvent applicability in Kar26. |
 | [LL18/Yin_U001](LL18/Yin_U001.md#ll18-u001) | Published normal crossed products and finite-index actual closures, with the nonnormal and infinite-index descent boundaries. |
 | [PP90/Yin_U001](PP90/Yin_U001.md#pp90-u001) | First-page algebraic-element bound, its finite-class nilpotent consequence and its distinction from the Bass all-class theorem; no proof audit. |
 | [Bas76/Yin_U001](Bas76/Yin_U001.md#bas76-u001) | Universal-trace conventions, complete Proposition 8.6 inspection and the scalar linear-group nilpotent application; general condition (C) remains outside the proof verdict. |
