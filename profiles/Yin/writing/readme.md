@@ -33,6 +33,14 @@ Make the change only after receiving approval.
 Whenever a mathematical manuscript lists Yin as an author, include his institutional affiliation and email address with his name in the author information.
 Use the details recorded in his [personal profile](../readme.md#author-information).
 
+<a id="manuscript-date"></a>
+## Manuscript Date
+
+Scope: Yin's mathematical manuscripts.
+
+Set the manuscript date with `\date{\today}`, so that each compilation shows its own date.
+Do not enter a fixed date by hand.
+
 <a id="compilation-and-layout-checks"></a>
 ## Compilation and Layout Checks
 

@@ -30,7 +30,7 @@ The labels below are local navigation labels, not proposed canonical bibliograph
   The publisher full text was not accessible.
   K26 explicitly identifies Corollary 1.5 as the semicircular norm formula and explains its spectral-edge formulation in Remark 1.3.
   Thus the original attribution is supported by the author's bibliographic record and K26, but the exact original Corollary 1.5 was **not directly inspected**.
-  Before inserting an exact original-result locator, inspect an accessible original copy.
+  The manuscript cites L99 as `Leh99` without a locator; before adding one, inspect an accessible original copy.
 - **HRFS07:** J. William Helton, Reza Rashidi Far and Roland Speicher, *Operator-valued semicircular elements: Solving a quadratic matrix equation with positivity constraints*, IMRN 2007, rnm086, DOI 10.1093/imrn/rnm086.
   [Author-hosted published PDF](https://mathweb.ucsd.edu/~helton/BILLSPAPERSscanned/HRS07.pdf).
   Inspected Theorem 2.1, Sections 2.1--2.2, Proposition 3.2 and the numerical discussion in Section 4.
@@ -116,7 +116,7 @@ In particular, \(J\) is not the linear objective of the SDP; convexity of the fe
 **Recommendation.**
 Add a short comparison paragraph after Theorem 1.6, with fuller detail at the start of Section 5.
 This is the strongest additional literature connection in the assigned sections.
-Verify the original L99 passage before citing its exact numbering; K26's relevant theorem was directly checked.
+Verify the original L99 passage before adding an exact locator to the manuscript's `\cite{Leh99}`; K26's relevant theorem was directly checked.
 
 ## 4. Lemma 4.1: the positive-cone minimum
 

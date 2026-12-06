@@ -195,6 +195,14 @@ Source evidence: [Kun26 source record](../../../audits/literature/Kun26/readme.m
 | --- | --- | --- |
 | `paper/sections/positive-pencils.tex`, `rem:positive-sdp` | `\cite[Theorem 1.9 and Section 4.1]{Kun26}` | Supplies the semicircular spectral-edge feasibility formula; the affine determinant minimum and least feasible matrix are established locally. |
 
+## `Leh99`
+
+Source evidence: [Kun26 source record](../../../audits/literature/Kun26/readme.md) records Kunisky's identification of the semicircular norm formula with Lehner's Corollary 1.5; the original article was not inspected.
+
+| TeX use | Citation locator | Application and boundary |
+| --- | --- | --- |
+| `paper/sections/positive-pencils.tex`, `rem:positive-sdp` | `\cite{Leh99}` | Attributes the semicircular norm formula to Lehner without a locator; the spectral-edge formulation used in the remark is cited from `Kun26`. |
+
 ## `Miy22`
 
 Source evidence: [Miy22-U001](../../../audits/literature/Miy22/Yin_U001.md#miy22-u001) records the published Section 2.1 Fock model and its normalization.
