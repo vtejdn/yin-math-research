@@ -11,7 +11,7 @@ Its initial decision is dated 2026-10-14T19:39.
 The reviewer did not contribute to this construction.
 Earlier work on other T_F0011 comparisons, normal contraction domains and weighted liberation counterexamples is separate from this proof.
 The supplied assignment described the claimed tuple and the verification targets and identified root and the general-branch author as developers.
-No D_F0003 development text or proof-generation dialogue was consulted.
+No L_F0076 development text or proof-generation dialogue was consulted.
 Developer checks are not treated as independent evidence.
 The fixed C and the exact source units were read and the calculations below were independently reconstructed.
 

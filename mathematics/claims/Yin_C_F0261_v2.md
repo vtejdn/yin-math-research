@@ -108,7 +108,7 @@ The separate accretive-family estimate is exactly the [rotated resolvent argumen
 ### Endpoint radial law
 
 At \(\rho=1/3\), take \(d\mu(v)=\tfrac23 v^{-1/3}1_{(0,1)}(v)\,dv\) and constant compressed phase \(m=\rho\).
-The real constant-phase radial trace functional used in the [radial power-law construction](../drafts/Yin_D_F0003.md#examples-with-a-strictly-positive-uniform-phase-defect) is
+The real constant-phase radial trace functional used in the [radial power-law construction](../ledger/Yin_L_F0076_v1.md#examples-with-a-strictly-positive-uniform-phase-defect) is
 \[
  \mathcal L(\phi)=\tfrac12\iint
  \left[(1+\rho)\frac{\phi(v)-\phi(w)}{v-w}

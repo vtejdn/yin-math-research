@@ -118,7 +118,7 @@ The [shifted resolvent differentiation](Yin_C_F0229_v1.md#argument) at squared r
    \tau(h_r(P))^2=r\operatorname{Re}\langle\xi,U a_r(P)\rangle
        +\iint a_r(v)a_r(w)\operatorname{Re}m(v,w)\,d\mu_b(v)d\mu_b(w).
 \]
-This is the fixed-radius identity used in the [nonpositive-phase test](../drafts/Yin_D_F0006.md#nonpositive-compressed-phase).
+This is the fixed-radius identity used in the [nonpositive-phase test](../ledger/Yin_L_F0078_v1.md#nonpositive-compressed-phase).
 Since \(h_r(v)\ge1/2\) for \(v\le r\), the assumed sign gives \(m_b(r)^2/r^2\le4|\langle\xi,K\rangle|\) for \(K=U P(P^2+r^2)^{-1}\).
 Its singular values are given by \(v/(v^2+r^2)\le\min(1/r,1/v)\) on the law of \(P\), with the continuous value zero at \(v=0\).
 Thus its mass above \(y>0\) is at most \(m_b(1/y)\le F_{\mathcal G}(1/y)\).

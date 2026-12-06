@@ -12,7 +12,7 @@ This is a separately assigned AI mathematical review, not a personal human inspe
 The reviewer did not propose, develop or edit [C_F0160 v1](../../claims/Yin_C_F0160_v1.md#statement).
 The coordinating agent supplied that fixed candidate and requested a whole-proof check, emphasizing full-core module finiteness, completed-tensor cuts, actual adjoint direct sums, the marginal projection, opposite-side ordering and the power/domain consequence.
 The free-module outline and its proof-generation discussion were not supplied or consulted.
-Neither D_F0006 nor other exploration notes were read.
+Neither L_F0078 nor other exploration notes were read.
 The reviewer previously completed the separate whole-proof review of C_F0159 recorded in [R_F0166](Yin_R_F0166_v1.md#conclusion), without participating in its proof development.
 That exact radial input review is reused here; the free-product lifting and all new consumer interfaces are checked in this review.
 

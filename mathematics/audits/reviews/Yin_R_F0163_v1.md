@@ -14,7 +14,7 @@ This review covers the full statement, both proof sections, the necessary finite
 It checks the scalar block reduction, rectangular finite-rank cycle, Hilbert--Schmidt trace order, actual compressed range, polynomial matrix transfer and bounded linear selection for each fixed P,i.
 
 Root and the general branch developed the proof.
-The reviewer did not participate in its scalar-null peeling, rectangular regularity or polynomial transfer, and did not read D_F0003 development for this review.
+The reviewer did not participate in its scalar-null peeling, rectangular regularity or polynomial transfer, and did not read L_F0076 development for this review.
 The assignment supplied the intended interfaces and proof outline before the fixed candidate.
 The reviewer had previously developed the row-resolvent argument C_F0148, which is an exact input to the separate matrix criterion C_F0154.
 That earlier development is not an independent review of itself.

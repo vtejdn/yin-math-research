@@ -207,7 +207,7 @@ Thus \(-\overline E_{i,0}\) provides the strong witness at \(i\), proving item 3
 
 ## Scope and provenance
 
-The coordinating agent developed the [different-component localization](../drafts/Yin_D_F0002.md#localization-between-separated-spectral-components), including the multiplier calculation before the right trace.
+The coordinating agent developed the [different-component localization](../ledger/Yin_L_F0075_v1.md#localization-between-separated-spectral-components), including the multiplier calculation before the right trace.
 The check_defect agent for Yin developed the same-component parameter argument with the coordinating agent's proposed partial-unitary defect and checked its transfer to the original mixed starred words.
 This extends the [finite arc calculation](Yin_C_F0234_v1.md#statement) to complete closed components.
 The older [single analytic closed-curve result](Yin_C_F0043_v1.md#statement) supplies the unitary energy argument at its original scope.

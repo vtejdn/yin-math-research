@@ -1,12 +1,21 @@
 ---
 author: Yin
 ---
-# Left-right quadratic adjoint estimates and a fixed-functional criterion
 
-Task: [T_F0011](../tasks/Yin_T_F0011_v1.md#contract).
-This continuing argument was developed on 2026-10-16 by the quadratic-abstract subagent for Yin, under root's existing execution coordination.
-It is a developer-checked reduction and sufficient-condition analysis, with no independent review or general normal estimate claimed.
-The main normal working material is [D_F0002](Yin_D_F0002.md).
+# Quadratic adjoint estimates, spectral cuts and singular shifts at a normal coordinate
+
+Human author: Yin.
+The calculations were developed and self-checked by AI agents working for Yin between 2026-10-15 and 2026-11-16, during research on [the comparison of full-domain duals with conjugate variables](../tasks/Yin_T_F0011_v1.md#contract).
+They are exploration findings: none has an independent review unless a linked Claim says so, and no section here is a Claim argument.
+
+This account retains reductions and tests concerning the two slices of the distinguished derivation at a normal coordinate, where they are not written in any Claim: the paired quadratic adjoint estimates (Q), the spectral-cut criterion, estimates at singular omitted shifts, dominating weights in specific models and lattice Gram bounds.
+Both slices are now [bounded by an absolute multiple of the vacuum norm on every finite normal tuple](../claims/Yin_C_F0346_v1.md#statement), which gives both canonical domains.
+Sentences below that call the endpoint estimates, the canonical domains, the normal implication or the existence of a separating normal tuple open, remaining or unresolved record the state when each section was written.
+The square-order inequalities (Q), their finite-family form (7) and fixed-vector form (8) are a different statement from the slice bound; for a general normal coordinate they are proved in no Claim, and sentences below saying so remain accurate.
+The two sections on divergent cubic concentration argue from the hypothesis that the cubic integral diverges; they are retained as conditional localization arguments, and whether that hypothesis can occur for an actual normal tuple was not rechecked against the theorem.
+
+The first-output-layer estimate and its joint-span refinement are proved in [C_F0223](../claims/Yin_C_F0223_v1.md#pairing-against-the-first-cyclic-span), the positive disk representation of the curvature kernel in [C_F0329](../claims/Yin_C_F0329_v1.md#integrating-the-two-block-estimate), and the subdivision estimate under feature domination in [C_F0337](../claims/Yin_C_F0337_v1.md#the-remaining-disks-under-feature-domination).
+The companion account of [lower-form routes and block identities](Yin_L_F0075_v1.md#bounded-vectors-versus-entire-l2) supplies the scalar uniform-interval example cited below.
 
 ## Exact question and reusable inputs
 
@@ -30,7 +39,7 @@ The proposed inequalities are
  \|T_r(a)\|_2^2\le C_r\|T_r(aa^*)\|_2.
  \tag{Q}
 \]
-D_F0002 already establishes automatic power growth and the implication from both estimates to both canonical bounded-vector domains.
+[C_F0160, Section 5](../claims/Yin_C_F0160_v1.md#5-radial-specialization-sharpness-and-canonical-domains) establishes automatic power growth and the implication from both estimates to both canonical bounded-vector domains.
 Those arguments are not reproved here.
 The actual adjoint-conjugation input is [C_F0073 Part A](../claims/Yin_C_F0073_v1.md#argument); the calculation below makes its effect on (Q) explicit.
 
@@ -81,7 +90,7 @@ If \(E_0\) is Hilbert-space bounded, (1)--(2) imply
 \]
 If \(F_0\) is Hilbert-space bounded, the right estimate follows with constant \(\sigma\|F_0\|_{2\to2}^2\), using \(\tau(aa^*)=\|a\|_2^2\).
 These are sufficient hypotheses; neither the actual vacuum condition nor full bounded-vector domains supplies Hilbert-space boundedness.
-The scalar uniform-interval example in D_F0002 already distinguishes those domain targets.
+The scalar uniform-interval example in L_F0075 already distinguishes those domain targets.
 
 There is also a restricted estimate with no Hilbert boundedness assumption.
 For every \(a\in P\) with \(\delta(a)=\delta(a^*)=0\), the actual adjoint formulas give \(T_\ell(a)=a\xi\) and \(T_r(a)=\xi a\).
@@ -202,7 +211,7 @@ The associated hermitian linear functional is
    \overline{\langle g,T(b^*)\rangle}\right).
 \]
 It is nonnegative on every algebraic sum of squares and satisfies \(\|T(a)\|_2^2\le\phi_g(a^*a)\).
-For an actual adjoint map T, (8) implies the original single-square inequality, and D_F0002's automatic growth then makes T bounded from the operator norm to H.
+For an actual adjoint map T, (8) implies the original single-square inequality, and the automatic power growth of C_F0160, Section 5 then makes T bounded from the operator norm to H.
 It follows that \(\phi_g\) is bounded on P and extends to a positive functional on its C*-completion.
 No claim of normality is needed here.
 
@@ -211,13 +220,6 @@ The original single-square inequality has not been shown here to imply the finit
 In particular, a search for one fixed g, including the candidate \(g=\xi\), introduces an additional simultaneous domination obligation.
 C_F0076 supplies actual tensor-leg domains and pure coassociativity, but no proof of (7) or (8).
 C_F0057's mixed-defect negativity does not by itself refute either the single-square estimates or this fixed-functional mechanism.
-
-## Present consequence and remaining question
-
-The universal normal problem can be concentrated on the left inequality, provided the final theorem covers the entire adjoint-stable normal ACSY class.
-Hilbert-space bounded slices give a direct positive subclass through (3); the other-coordinate algebra gives a different restricted subclass.
-A fixed-functional proof would follow from the precisely stated finite-family inequality.
-None of these reductions proves the left estimate for a general correlated normal system, gives a separating normal law, or by itself classifies the Task.
 
 <a id="selfadjoint-tests-and-the-correlated-unitary-obstruction"></a>
 ## Selfadjoint tests and a correlated-unitary obstruction
@@ -399,123 +401,6 @@ Along \(\gamma=1/4\) the squared correction norm grows comparably to \((2\beta-1
 This calculation determines the growth of the vacuum correction and supplies an upper bound on the cut norm.
 Below the integrability threshold the pair fails the required antecedent \(\mathsf A\), so these parameters do not test the unrestricted normal converse.
 
-<a id="first-output-layer-and-two-occurrence-inputs"></a>
-## The first output layer and the full slice on two-occurrence inputs
-
-Consider an arbitrary bounded normal ACSY tuple and distinguish coordinate \(i\).
-Use \(N=W^*(X_j:j\ne i)\), \(x=X_i-\mathbb E_N X_i\), \(H_x=\overline{NxN}^{\,2}\) (closed linear span), \(A=N\bar\otimes N^{\rm op}\), and the polar data \(W,h\) of [C_F0217](../claims/Yin_C_F0217_v1.md#statement).
-Let \(P_1\) be the Hilbert projection onto \(L^2(N)\oplus H_x\), and regard \(W^*:L^2(A)\to H_x\) as the isometry onto the coarse summand.
-Write \(\delta=\delta_i\), \(\xi=\delta^*(1\otimes1)\), \(Ep=(\mathrm{id}\otimes\tau)\bar\delta p\), and \(\epsilon(a)=(\delta(a^*))^\dagger\), where \(\dagger\) flips and takes adjoints.
-By the [normal phase formula](../claims/Yin_C_F0076_v1.md#statement), \(K=\bar\epsilon(x)=(\bar\delta x^*)^\dagger\) is in the abelian marginal tensor algebra and its phase has modulus one almost everywhere.
-Here both closed derivations kill \(N\) and intertwine its left and right actions by the [omitted-algebra graph argument](../claims/Yin_C_F0217_v1.md#the-closed-derivation-on-the-omitted-coordinate-algebra).
-Map a Hilbert tensor into \(L^2(\mathcal B)\), \(\mathcal B=M\bar\otimes M^{\rm op}\), by the linear unitary \(\Phi(c\otimes d)=c\otimes d^{\rm op}\).
-Set \(K_0=\Phi(K)^*\), which takes adjoints in both legs, with no additional flip.
-On the abelian marginal tensor subalgebra \(\Phi\) preserves multiplication as well as the trace and the adjoint, so \(K_0\) is unitary in \(\mathcal B\).
-With \(\mathbb E_A:\mathcal B\to A\) the product-trace-preserving conditional expectation, put
-\[
-                    V_p=\mathbb E_A\big((p\otimes1)K_0\big)\in A .
-\]
-For every bounded \(p\) which admits uniformly operator-bounded original core approximants converging strongly-star to \(p\) and in the graph of \(\bar\delta\), one has
-\[
-                 P_1 Ep=P_1(p\xi^*)-W^*\big(V_p h^{-1/2}\big).            \tag{L1}
-\]
-This includes every original starred polynomial.
-
-To verify (L1), take \(q=\sum_j a_j\otimes b_j^{\rm op}\in N\odot N^{\rm op}\) and \(y=qx=\sum_j a_jxb_j\).
-The bounded products \(y^*p\) belong to \(\operatorname{Dom}\bar\delta\) with the product rule.
-Indeed bounded strong-star approximations to \(a_j,b_j,\mathbb E_NX_i\) by omitted-coordinate core polynomials have identically zero derivatives.
-Such approximations exist by [Kaplansky density](../audits/literature/AP18/Yin_U001.md#ap18-u001), using the norm density of the polynomials in their \(C^*\)-algebra.
-They approximate \(y^*\) in its graph by the polynomial product rule, since bounded strong-star convergence of outer factors acts strongly on the coarse Hilbert space.
-Multiplying by the stipulated approximants for \(p\) gives the stated product rule in the closure.
-Pair the rule for \(y^*p\) with the vacuum tensor and use its actual adjoint.
-For \(y=axb\) the resulting endpoint term \((\tau\otimes\tau)((\bar\delta y^*)p)\) equals \(\langle a\otimes b^{\rm op},(p\otimes1)K_0\rangle_{L^2(\mathcal B)}\), with the inner product linear in its second entry.
-Indeed if \(K=c\otimes d\) then \(\bar\delta y^*=b^*d^*\otimes c^*a^*\), so the two factors after tracing are \(\tau(a^*p c^*)\) and \(\tau(b^*d^*)\).
-The two sides are continuous in the Hilbert tensor \(K\) for these fixed bounded elements, giving the identity for the actual phase.
-Summing and projecting onto \(A\) gives
-\[
-                 \langle qx,Ep\rangle=\langle qx,p\xi^*\rangle
-                                        -\langle q,V_p\rangle_{L^2(A)} .
-\]
-By the cyclic-module formula \(W(qx)=q h^{1/2}\), where \(W\) vanishes on its kernel summand, and both \(h^{1/2},h^{-1/2}\) are in \(L^2(A)\).
-Thus \(\langle qh^{1/2},V_p h^{-1/2}\rangle=\tau_A(q^*V_p)\), by tracial cycling of the two \(L^2\) factors and \(h^{-1/2}h^{1/2}=1\).
-This proves (L1) against \(H_x\) by density, even when \(H_x\) contains a singular summand.
-Testing instead against \(N\) gives \(\mathbb E_N(Ep)=\mathbb E_N(p\xi^*)\) by the same product rule with zero endpoint term.
-Orthogonality proves (L1) against the full range of \(P_1\).
-
-Conditional Schwarz, positivity of \(\mathbb E_A\), and unitarity of \(K_0\) give for any finite column
-\[
- \sum_j V_{p_j}^*V_{p_j}
- \ \le\ \mathbb E_A\!\left(K_0^*\big((\textstyle\sum_j p_j^*p_j)\otimes1\big)K_0\right)
- \ \le\ \left\|\sum_j p_j^*p_j\right\|1_A .
-\]
-Pairing with the normal positive functional \(a\mapsto\langle h^{-1/2},a h^{-1/2}\rangle\) bounds the column of correction terms in (L1).
-Projection is contractive and \(\sum_j\|p_j\xi^*\|_2^2\le\|\xi\|_2^2\|\sum_j p_j^*p_j\|\).
-The Hilbert direct-sum triangle inequality therefore yields
-\[
-   \left(\sum_j\|P_1Ep_j\|_2^2\right)^{1/2}
-    \le\big(\|\xi\|_2+\|h^{-1/2}\|_{2,A}\big)\left\|\sum_jp_j^*p_j\right\|^{1/2}
-    \le 2\|\xi\|_2\left\|\sum_jp_j^*p_j\right\|^{1/2}.               \tag{L2}
-\]
-The last inequality is the actual inverse-density estimate in C_F0217.
-Consequently the full [polynomial column cost](../claims/Yin_C_F0208_v1.md#statement) is finite exactly when the complementary cost for \((I-P_1)E\) is finite.
-
-In particular (L2) bounds the entire slice on finite columns from the linear span of \(N,NxN,NxNxN\), allowing arbitrary bounded coefficients in \(N\).
-The approximants above apply to each such word, since \(\bar\delta x=1\otimes1\), and also to every term in its finite product rule.
-For \(a,b,d\in N\) one has \(E(axbxd)=a\,\tau(bxd)+axb\,\tau(d)=axb\,\tau(d)\), as \(\mathbb E_Nx=0\).
-The slices on \(N\) and \(NxN\) lie in \(L^2(N)\).
-Thus \(P_1\) fixes the full slice on all these inputs.
-For unrestricted mixed words the new bound leaves only the component orthogonal to both the omitted algebra and its cyclic \(x\)-bimodule.
-No estimate on that remaining component has been deduced here.
-
-### The joint span of \(x\) and \(x^*\) under a phase gap
-
-There is a further estimate on \(H_{x,x^*}=\overline{\operatorname{span}(NxN+Nx^*N)}^{\,2}\) when \(t=\mathbb E_A(k)\), \(k=\Phi(\bar\delta x^*)\), satisfies \(\|t\|<1\).
-The scalar phase is symmetric in the two spectral variables, so \(k\) is unitary, \(\Phi(\bar\epsilon x)=k^*\), and \(K_0=k\) in (L1).
-Write \(y=qx+rx^*\) for \(q,r\in N\odot N^{\rm op}\) and let \(\pi(a\otimes b^{\rm op})v=avb\) on \(L^2(M)\).
-Taking \(\Phi\) of the two derivatives gives \(q+rk\) and \(qk^*+r\), respectively.
-The actual vacuum \(\xi\) of \(\delta\) and the actual vacuum \(\xi^*\) of \(\epsilon\) therefore give
-\[
- \langle y,\xi\rangle=\tau_A(q^*+t^*r^*),\qquad
- \langle y,\xi^*\rangle=\tau_A(tq^*+r^*) .
-\]
-Let \(P_{x,x^*}\) project onto this joint cyclic span and set \(\eta_1=P_{x,x^*}\xi,\ \eta_2=P_{x,x^*}\xi^*\).
-On the closed joint cyclic span of \(\eta_1,\eta_2\) under \(\pi(N\odot N^{\rm op})\), the action extends normally to \(A\).
-To check this without assuming a spatial tensor action on the whole ambient Hilbert space, close the restriction \(T:y\mapsto q+rk\) into \(L^2(\mathcal B)\).
-It is a well-defined closable map by the graph of \(\bar\delta\), and the polar isometry intertwines the two \(N\)-actions from \((\ker T)^\perp\) into the left regular action on \(L^2(\mathcal B)\), by the unitary graph argument in C_F0217.
-The latter action of \(A\subset\mathcal B\) is normal.
-Its closed range subspace \(\overline{\operatorname{ran}T}\) reduces this action since it reduces both factor actions.
-Thus the equivalent action \(\pi\) on \((\ker T)^\perp\) is normal on \(A\).
-Both projected vacua lie there, since the two vacuum pairings against \(y\) are the pairings of \(Ty\) with \(1,k\), respectively, and hence extend to zero on \(\ker T\).
-
-For a bounded \(p\) with the approximants used in (L1), write \(V_p=\mathbb E_A((p\otimes1)k)\) and \(U_p=\mathbb E_A(p\otimes1)\).
-The two endpoint computations on \(qx\) and \(rx^*\) give
-\[
- \langle y,p\xi^*-Ep\rangle=\tau_A(q^*V_p+r^*U_p).
-\]
-The \(x^*\)-term uses \(\bar\delta x=1\otimes1\) in \(\bar\delta((rx^*)^*)\).
-Set
-\[
- G=\begin{pmatrix}1&t\\t^*&1\end{pmatrix}\in M_2(A),\qquad
- \binom{a_p}{b_p}=G^{-1}\binom{V_p}{U_p}.
-\]
-This is a bounded inverse of norm at most \((1-\|t\|)^{-1}\) by the norm of its off-diagonal part.
-For \(a,b\in A\) the vacuum pairings above give
-\[
- \langle y,\pi(a)\eta_1+\pi(b)\eta_2\rangle
-  =\tau_A\!\left(q^*(a+tb)+r^*(t^*a+b)\right).
-\]
-For algebraic coefficients this follows by moving their adjoints onto \(y\), and bounded ultraweak approximation proves it for all \(a,b\) using normality on the projected vacua and normal tracial pairings on \(A\).
-Consequently \(P_{x,x^*}(p\xi^*-Ep)=\pi(a_p)\eta_1+\pi(b_p)\eta_2\).
-For any finite column, conditional Schwarz gives \(\sum_j(V_{p_j}^*V_{p_j}+U_{p_j}^*U_{p_j})\le2\|\sum_j p_j^*p_j\|1_A\).
-Applying \((G^{-1})^*G^{-1}\le(1-\|t\|)^{-2}I_2\) between each coefficient column and its adjoint gives
-\[
- \sum_j(a_{p_j}^*a_{p_j}+b_{p_j}^*b_{p_j})
- \le 2(1-\|t\|)^{-2}\left\|\sum_jp_j^*p_j\right\|1_A .
-\]
-Since both projected vacua have norm at most \(\|\xi\|_2\), the same triangle and projection argument gives the joint projected column bound with constant \(\big(1+2\sqrt2/(1-\|t\|)\big)\|\xi\|_2\), including the orthogonal \(L^2(N)\)-summand.
-This estimate controls the right slice on every original starred polynomial after projection to \(L^2(N)\oplus H_{x,x^*}\).
-The phase gap is an additional assumption, and the estimate allows divergence of its constant as \(\|t\|\uparrow1\).
-
 <a id="weighted-phase-and-a-gapless-normal-factor"></a>
 ## A vacuum-weighted phase condition and a normal factor with no phase gap
 
@@ -632,7 +517,7 @@ Thus \(B\le\sup_j[\tau(a_{r_j}(P_j)^2/w_j)/A_j]\,\|\sum_j w_j\|\).
 The bound also holds with left weights in \(W^*(|T_j^*|)\) by the corresponding left factorization.
 Pairwise orthogonality of the sharp small-value projections alone gives neither the orthogonality of the regularized vectors nor the displayed weighted bound.
 In particular \(w_j=h_{r_j}(P_j)\) gives the quotient \((1-A_j)/A_j\); this can grow when the small-mass test is most sensitive.
-For the [strict positive compressed phase countermodel](Yin_D_F0003.md#sharp-scalar-limits-of-radial-vacuum-tests-at-an-omitted-shift), the integral in (1) has the opposite sign, so its failure of exponent \(2/3\) is compatible with this calculation.
+For the [strict positive compressed phase countermodel](Yin_L_F0076_v1.md#sharp-scalar-limits-of-radial-vacuum-tests-at-an-omitted-shift), the integral in (1) has the opposite sign, so its failure of exponent \(2/3\) is compatible with this calculation.
 
 <a id="shifted-modulus-graph-and-phase-mismatch"></a>
 ## The two actual graph derivatives at the singular modulus
@@ -790,7 +675,7 @@ The [layer and Hardy calculation](../claims/Yin_C_F0261_v1.md#a-nonlinear-integr
 Thus \((1-B_\lambda K\sqrt\rho)I_\varepsilon^{1/3}\le C_1B_\lambda I_\varepsilon^{1/12}\|\xi\|_2^{1/2}\) with an absolute \(C_1\).
 For \(I_\varepsilon>0\) division and the fourth power yield (P2) at the truncated lower limit, and monotone convergence gives the full result.
 
-The [scalar radial models](Yin_D_F0003.md#sharp-scalar-limits-of-radial-vacuum-tests-at-an-omitted-shift) also quantify a limitation of this proof.
+The [scalar radial models](Yin_L_F0076_v1.md#sharp-scalar-limits-of-radial-vacuum-tests-at-an-omitted-shift) also quantify a limitation of this proof.
 For \(1/2<\alpha<2/3\) those laws have \(F(r)=r^\alpha\) on \((0,1)\) and constant compressed phase \(\rho_\alpha=(B_\alpha-A_\alpha)/(B_\alpha+A_\alpha)\), with the integrals defined there.
 In fact \(B_\alpha=\pi/\sin(\pi\alpha)\) and \(A_\alpha=-\pi\cot(\pi\alpha)\).
 To see both signs, integrate \(z^{\alpha-1}/(1+z)\) on a positively oriented slit annulus about the positive real axis with \(\arg z\in(0,2\pi)\).
@@ -1070,21 +955,6 @@ Every included point outside the interior is the left endpoint of an interior co
 Thus the relaxed admissible set contains a Borel superset of the stronger set of radii, which by construction has infinite \(\nu\)-measure.
 The argument needs only monotonicity and right continuity of the hard spectral measures for each shift.
 
-<a id="projection-regression-for-the-cubic-obstruction"></a>
-## Searching for a divergent sequence of regression residuals
-
-The [original-tuple cubic obstruction and least-squares construction](../claims/Yin_C_F0294_v1.md#statement) formulates a sufficient separation test for an actual normal pair.
-A prospective example must have small conditional regression errors on explicit shrinking projections often enough for the displayed dyadic series there to diverge.
-For any fixed projection the regularized shift witnesses in that construction allow the required approximation without a bounded minimizing shift.
-The existence of a joint law with the required divergence remains open.
-
-<a id="matching-singular-points-for-affine-shifts"></a>
-## Extending the obstruction from affine to arbitrary omitted shifts
-
-The [two-coordinate concentration argument](../claims/Yin_C_F0296_v1.md#argument) rescales a second coordinate derivation because differentiating an affine shift gives a nonzero scalar multiple of the vacuum tensor.
-For an arbitrary omitted shift, the corresponding derivative may have variable tensor values or the shift may lie outside its domain.
-It remains open whether such shifts can produce the divergent regression series above when the actual starred conjugate variables exist.
-
 ## Curvature forms on three and four alternating marginal unitaries
 
 Let \(A,B\) be the coordinate algebras in an [actual pair with product two-marginal trace](../claims/Yin_C_F0321_v1.md#statement), so \(\tau(ab)=\tau(a)\tau(b)\) for \(a\in A,\ b\in B\).
@@ -1141,76 +1011,6 @@ Consequently \(\operatorname{Re}\langle x,x\eta\rangle=0\), and pairing \(x(1+\e
 In particular, for centered marginal unitaries \(b,a\), one has \(\|P_{\mathcal U}(ba)\|_2\le\|\eta\|_2/\sqrt{1+\|\eta\|_2^2}\).
 This estimates an opposite-order projection in the unweighted Hilbert norm.
 The term \(K_A(M)-K_A(aM)\) involves the actual curvature kernel. The later uniform original slice estimate controls the corresponding matched energy on strict analytic tests.
-
-## Positive rectangular representation of the Menger kernel
-
-For a marginal probability \(\mu\) with an actual scalar vacuum let \(g(z,w)=\int\kappa(z,v,w)^2\,d\mu(v)\).
-There is a positive integral representation in which every summand tests two disjoint endpoint sets.
-This permits use of the [signed rectangular estimate](../claims/Yin_C_F0326_v1.md#statement) at the scale and angle of the triangle.
-
-Let \(dA\) be planar Lebesgue measure and \(B(a,r)\) an open disk.
-For \(z\ne w\) the change of variables \(a=z+|z-w|a'\), \(r=|z-w|r'\), followed by a rotation gives
-\[
- \int_0^\infty\int_{\mathbb C}
-    1_{B(a,r)}(z)1_{B(a,r)}(w)\,\frac{dA(a)\,dr}{r^5}
-        =\frac{c_0}{|z-w|^2}.
-\]
-Here \(0<c_0<\infty\) is the same integral at the points zero and one.
-The disks do not meet both points when \(r<1/2\).
-For \(r\ge1/2\) their possible centers have area at most \(\pi r^2\), and a positive measure of centers works for \(r>1\).
-For fixed \(v\) put \(h_v(z)=(z-v)/(\bar z-\bar v)\) away from \(v\).
-The inscribed-angle formula gives \(\kappa(z,v,w)^2=|h_v(z)-h_v(w)|^2/|z-w|^2\) on distinct triples, including collinear triples.
-Coincidences are product-null by diffuseness.
-
-For either \(p=\operatorname{Re}h_v\) or \(p=\operatorname{Im}h_v\) and \(-1<l<u<1\), set
-\[
-     E=B(a,r)\cap\{p>u\},\qquad F=B(a,r)\cap\{p<l\}.
-\]
-On each pair in the disk, integrating \(1_E(z)1_F(w)+1_F(z)1_E(w)\) over \(l<u\) gives \((p(z)-p(w))^2/2\), by the area of the triangle between the two real values.
-Consequently \(g\) is exactly \(2/c_0\) times the sum over both choices of \(p\) of the integrals of \(1_E\otimes1_F+1_F\otimes1_E\) against \(d\mu(v)\,dA(a)\,dr\,dl\,du/r^5\).
-This identity keeps the angular differences even when most of the mass is locally on a line.
-
-As a sufficient test, integrate the nonnegative cost on the right of the rectangular lower bound in C_F0326 against these same parameters, taking cost zero when either set has zero mass.
-Finiteness bounds the negative matched curvature form uniformly on the specified analytic unitaries.
-Indeed on \(1/n<r<n\) the bounded kernels have a finite integration domain after restricting centers to distance \(n\) from the compact spectrum.
-For a fixed unitary the insertion pairing there is a normal functional of the bounded kernel, so scalar Fubini applies.
-The resulting kernels increase to \(g\), and their products with \(z-w\) converge to \((z-w)g\) in the marginal coarse space by the [gap-weighted curvature estimate](../claims/Yin_C_F0292_v1.md#the-signed-estimate-on-analytic-unitaries).
-The generator identities and the convergent analytic series then give convergence of the matched forms on each fixed test.
-The cost contains only the actual liberation-vector measures of the two endpoint squares and of their cross terms.
-The [critical example](../claims/Yin_C_F0331_v1.md#decision-reviewed) makes this integrated cost infinite within the restricted comparison.
-The [smaller-endpoint subdivision](../claims/Yin_C_F0332_v1.md#decision-reviewed) controls the actual signed form there using a finite measure of mixed curvature.
-
-## Subdivision by values of a marginal function
-
-Suppose the spectral measure \(\nu\) of the actual partial liberation vacuum satisfies \(d\nu\le\|\phi(z)-\phi(w)\|^2d\mu(z)d\mu(w)\), where \(\phi\) is a bounded Borel map into a separable Hilbert space and its image has zero two-dimensional Hausdorff measure.
-This includes real-valued and circle-valued maps.
-Assume the divided-difference energy \(J_\phi=\iint\|\phi(z)-\phi(w)\|^2|z-w|^{-2}d\mu(z)d\mu(w)\) is finite.
-For the threshold sets \(E,F\) above write \(t=\mu(E)\ge s=\mu(F)>0\).
-Partition \(F\) by the inverse images of a countable Borel cover of the range with sum of squared diameters less than \(\epsilon\), assigning overlaps to their first member.
-Then \(\sum_i\nu(F_i^2)/\mu(F_i)^2\le\epsilon\) after omitting null cells.
-The first rectangular calculation in [C_F0332](../claims/Yin_C_F0332_v1.md#subdivision-by-cubes) gives
-\[
- -F_{q_{EF}}(u)
- \le \frac{2s}{t^2}\nu(E^2)+\frac{\nu(E\times F)+\nu(F\times E)}{t}
- \le \frac{10}{t}\int_{E\times F}\|\phi(z)-\phi(w)\|^2\,d\mu(z)d\mu(w).
-\]
-For the first inequality let \(\epsilon\) decrease to zero.
-For the second, insert any \(w\in F\) between two points of \(E\) in the squared triangle inequality, then average over \(w\).
-For either ordering of the endpoint masses and any constant vector \(c\), the last bound is at most \(20\int_B\|\phi-c\|^2d\mu\).
-For \(B=B(a,r)\) and fixed third point \(v\), the area of thresholds with nonempty endpoint sets is at most half the squared oscillation of \(p\) on \(B\).
-The formula for \(h_v\) bounds that area by \(C\min(1,r^2/|a-v|^2)\), using the bound \(2\) for the oscillation if \(|a-v|\le 2r\).
-
-For \(|a-v|\le 2r\) take \(c=\phi(v)\).
-Given \(z\in B\), the admissible centers have area at most \(\pi r^2\) and require \(r\ge |z-v|/3\).
-Integration against \(dA(a)\,dr/r^5\) thus charges this entire near part to \(C J_\phi\) for every marginal.
-For the far part set \(T(B)=\int\min(1,r^2/|a-v|^2)\,d\mu(v)\).
-On disks with \(T(B)\le K\mu(3B)\), average \(c=\phi(w)\) against normalized \(\mu\) on \(3B\).
-After integrating the thresholds and \(v\), the cost there is at most \(C K\int_{B\times3B}\|\phi(z)-\phi(w)\|^2 d\mu(z)d\mu(w)\).
-Now \(r\ge |z-w|/4\) and the centers still have area at most \(\pi r^2\), so these disks also cost at most \(C K J_\phi\) in total.
-In particular this argument covers measures satisfying \(\mu(B(x,R))\le K_0(R/s)^d\mu(B(x,s))\) for all \(x\) in their support and \(0<s<R\), with \(d<2\).
-Indeed for \(x\in B\) in the support the annuli at distances \(2^k r\) from \(a\) contribute at most \(C K_0 2^{-k(2-d)}\mu(3B)\) each.
-The [reweighted square-function argument](../claims/Yin_C_F0337_v1.md#decision-reviewed) bounds the signed contribution from the remaining disks without a growth restriction, completing the criterion under the stated domination by \(\phi\).
-The [Gaussian example](../claims/Yin_C_F0338_v1.md#decision-reviewed) excludes such domination under the original hypotheses.
 
 ## Radial planar smoothing of the finite labels
 
@@ -1269,3 +1069,34 @@ Failure of this sufficient matrix construction would leave open whether an actua
 The [unrestricted proof](../claims/Yin_C_F0346_v1.md#argument) uses positive matrices on the larger disk and retains their scalar cost under compression to the smaller disk.
 It integrates that cost against the actual marginal curvature and uses the signed estimate on the complementary disks.
 This proves the uniform bound for all actual models without requiring the scalar sufficient certificate here on every disk.
+
+## Full mixed-word formulas for free Haar unitaries
+
+Let U_1,...,U_d be freely independent Haar unitaries and fix i.
+On the evaluated Laurent core, delta(U_j)=delta_ij 1 tensor 1 and delta(U_j*)=-delta_ij U_j* tensor U_j*.
+The group-word orthonormal basis gives the actual vacuum xi=U_i.
+The tensor-adjoint formula, evaluated on every reduced word w, gives
+\[
+ T_\ell(w)=
+ \begin{cases}0,&w\text{ ends in }U_i^{-1},\\wU_i,&\text{otherwise},\end{cases}
+ \qquad
+ T_r(w)=
+ \begin{cases}0,&w\text{ begins in }U_i^{-1},\\U_iw,&\text{otherwise}.\end{cases}
+ \tag{Q4}
+\]
+The empty word falls in the second case.
+For example, in the left formula the contraction of delta(w*)* can survive only at the first letter of w*, which is U_i precisely when w ends in U_i inverse.
+Its surviving value is wU_i and cancels the a xi term.
+All other word cuts have a nonidentity reduced first leg and hence zero trace.
+The corresponding final-letter argument gives the right formula.
+The surviving output words are pairwise distinct, so both maps extend to partial isometries on H with norm one.
+Since ||U_i||2=1, the [bounded-H sufficient condition](#the-maps-are-actual-slice-adjoints) proves both (Q) with C_ell=C_r=1 on the entire mixed Laurent core.
+
+## A normalization limit of the Hilbert-bounded route on spectral graphs
+
+For C3 spectral graphs of a free standard semicircular family, [C_F0137's projective K correction](../claims/Yin_C_F0137_v1.md#projective-correction-of-full-domain-operators) is H-bounded because the reference right annihilation is H-bounded.
+However, subtracting its vacuum normalization introduces right multiplication by a vector eta, and H-boundedness of that multiplication requires eta in M rather than merely H.
+The current calculation does not establish that additional point, so this bounded-H route remains incomplete.
+The later [C_F0162 scalar-normal and freely independent result](../claims/Yin_C_F0162_v1.md#statement), using [C_F0160's fixed-vector lift](../claims/Yin_C_F0160_v1.md#statement), already proves both quadratic estimates for this free graph class without resolving the stronger H-bounded normalization point.
+This class therefore supplies no remaining counterexample candidate to (Q).
+The unresolved search still includes correlated nonlinear graphs and other normal tuples for which bounded-H duals are unavailable and the unitary first-order defect calculation does not apply.

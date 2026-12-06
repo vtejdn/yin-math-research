@@ -50,7 +50,7 @@ For arbitrary tuples finiteness of all \(\beta_i\) gives \(\mathsf F\).
 
 ### Actual derivations on the represented quotient
 
-This part extends the word-cut and Riesz argument used for a free target star algebra in [D_F0005](../drafts/Yin_D_F0005.md#an-exact-target-only-functional-reduction).
+This part extends the word-cut and Riesz argument first used for a free target star algebra.
 Given vectors \(K_j\in H\otimes_2 H\), use the word rule on the formal algebra with \(\delta x_j=\delta_{ij}1\otimes1\), \(\delta y_j=K_j\) and outer actions through evaluation.
 Denote its values by \(\widetilde\delta p\).
 Write \(K^\sharp\) for componentwise conjugate adjoint, taking \(u\otimes v\) to \(u^*\otimes v^*\).

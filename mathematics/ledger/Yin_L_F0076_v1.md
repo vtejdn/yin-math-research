@@ -1,45 +1,21 @@
 ---
 author: Yin
 ---
-# ACSY-to-full-domain exploration for general bounded tuples
 
-Task: [T_F0011, general-tuple implication](../tasks/Yin_T_F0011_v1.md#objective-2-arbitrary-tuples-and-maximal-delta).
-This rolling draft retains the continuing A-to-F branch.
-Fixed free-model mathematics is at [C_F0134](../claims/Yin_C_F0134_v1.md#statement); its assessment is owned there.
-Fixed results below retain the assessments at their linked Claims.
-Unfixed arguments are explicitly retained at developer-checked scope.
+# Conjugate variables versus bare full-domain duals on arbitrary tuples: reductions, criteria and failed constructions
 
-## Exact unresolved target
+Human author: Yin.
+The calculations were developed and self-checked by AI agents working for Yin between 2026-10-15 and 2026-11-16, during research on [the comparison of full-domain duals with conjugate variables](../tasks/Yin_T_F0011_v1.md#contract).
+They are exploration findings: none has an independent review unless a linked Claim says so, and no section here is a Claim argument.
 
-For a bounded generating tuple X in a finite tracial von Neumann algebra, A(X) is existence of outer Hilbert-space-tensor derivations on the represented star algebra C<X,X*> with prescribed values on X and actual vacuum adjoints.
-F(X) is existence of arbitrary linear maps D_i:M Omega to L2(M) satisfying [X_j,D_i]=delta_ij P on every bounded vector.
-S(X) adds all bounded vectors to the actual adjoint domains.
-Failure of a selected canonical candidate does not by itself refute the existential condition F.
+Here \(\mathsf A\), \(\mathsf F\) and \(\mathsf S\) are the [three hypotheses of the Task](../tasks/Yin_T_F0011_v1.md#three-hypotheses-that-must-remain-distinct).
+This account retains the reductions, exact criteria, model calculations and failed constructions from the search for a tuple with actual conjugate variables and no bare full-domain dual system, where they are not written in any Claim.
+The comparison is now settled: [the two-point-modulus tuple](../claims/Yin_C_F0225_v1.md#all-bounded-duals-and-the-separating-tuple) has \(\mathsf A\) without \(\mathsf F\), [the bounded-similarity tuple](../claims/Yin_C_F0133_v1.md#statement) has \(\mathsf S\) without \(\mathsf A\), and on normal tuples [\(\mathsf A\) and \(\mathsf S\) are equivalent](../claims/Yin_C_F0346_v1.md#statement).
+Sentences below that call either implication, the existence of a separating tuple or the normal comparison open, remaining or unresolved record the state when each section was written.
+Questions stated below about a specific model were not revisited after the comparison was settled.
 
-The implication A(X) implies F(X) for arbitrary bounded generating tuples remains unresolved.
-The converse is already refuted by [C_F0133](../claims/Yin_C_F0133_v1.md#statement), which is a separate branch.
-
-## Existing failures and fixed positive range
-
-[L_F0049](../ledger/Yin_L_F0049_v1.md) excludes the inverse-not-L2 singular tuple and the diffuse Jordan tuple as separating examples: their represented starred derivation conditions already fail.
-[C_F0128 v2](../claims/Yin_C_F0128_v2.md#statement) has weaker small-domain premises.
-The uniform singular sandwich in L_F0047 fails the actual vacuum condition.
-None establishes A true and F false.
-
-The complete free semicircular left-transport argument now belongs to [C_F0134](../claims/Yin_C_F0134_v1.md#argument), including the weighted-creation estimate, actual domains, actual vacua and necessity for every witness.
-Its conclusion is A(h,hS) iff F(h,hS) iff S(h,hS) iff h^{-1} in L2, under its stated scalar-conjugate and freeness hypotheses.
-The free model is therefore no longer a possible separating example; its proof is not duplicated here.
-
-## Fixed weighted criterion and current continuation
-
-The complete correlated-reference criterion formerly developed here is now fixed at [C_F0135](../claims/Yin_C_F0135_v1.md#statement), with its actual assessment owned there.
-It assumes a selfadjoint finite-Fisher reference pair and Hilbert-space boundedness only of the normalized canonical S-contraction.
-The fixed proof covers A iff inverse in L2, and the equivalence of F, S and the weighted polynomial bound.
-It includes every actual domain and all-witness necessity argument, so that proof is not duplicated here.
-
-The stronger kernel-weight estimate is proved and independently reviewed in C_F0136.
-C_F0138 uses it, together with the input-weight estimate, to remove the Hilbert-space bounded S-contraction premise from the one-sided actual-vacuum result.
-The remaining search concerns nonlinear coefficients outside the reference derivation kernel or an arbitrary reference tuple.
+Equation tags are local: (R1) and (T1)–(T3) are each used for more than one formula, and the numbers (124)–(129) belong to [the normal-domain shortcut account](Yin_L_F0055_v1.md).
+Sections that only pointed to a fixed Claim were not carried over, so some displayed numbers are not consecutive.
 
 ## Right transport remains positive in the sufficient direction
 
@@ -128,16 +104,6 @@ The polynomial divided difference is bounded on [0,1]^2, so the diagonal cutoff 
 Equation (19) is the actual conjugate-variable identity and its representing vector is bounded.
 Freely adjoining a standard semicircular S puts this explicit h in the hypotheses of C_F0134 with an unbounded L2 inverse.
 This elementary example is developer-checked here; it has not been included in C_F0134's fixed statement or independent review scope.
-
-## Fixed actual-vacuum criterion and the next coefficient class
-
-The complete argument without a Hilbert-space bounded reference contraction is now fixed at [C_F0138](../claims/Yin_C_F0138_v1.md#statement), whose actual assessment is owned there.
-It proves A(h,hS) iff S(h,hS) iff h^{-1} and h^{-1}xi_S belong to L2, and implies F(h,hS), for a finite-Fisher selfadjoint reference pair.
-The actual-vacuum necessity, input-weight estimate, both unbounded products, quantitative adjoint bound and S-to-A reconstruction are all retained there rather than duplicated here.
-
-The output kernel-weight mechanism is proved and independently reviewed in [C_F0136](../claims/Yin_C_F0136_v1.md#statement).
-Its finite kernel-tensor extension and Sylvester example are proved and independently reviewed in C_F0139; the still-unfixed structural explanation and weak-cluster variant are retained separately below.
-
 
 ## Fixed kernel-tensor theorem and Sylvester corollary
 
@@ -238,15 +204,6 @@ It can remain meaningful when beta is not in the coarse L2 space.
 The compactness used here is precisely the source-checked product of weak Hilbert balls and its closed linearity constraints; the candidate requires no projective-tensor dual identification.
 The weighted-graph construction remains a working candidate at the scope stated above, distinct from the accepted target-core theorem below.
 
-## Fixed target-core linear-coordinate theorem
-
-The complete actual-vacuum bridge, three-measure target-core approximation, pseudoinverse removal of an unnecessary H-injectivity premise, and identification of both supplied canonical closures are now fixed and independently reviewed at [C_F0141](../claims/Yin_C_F0141_v1.md#decision-reviewed).
-Its actual assessment is owned there.
-Generation and coarse nonvanishing remain explicit.
-That proof restores the target canonical domains without assuming 1/F is coarse L2, without a weak-cluster choice, and without applying a target derivation to reference coefficients outside its domain.
-The complete proof is not duplicated here.
-
-
 ## An exact integrability criterion retained for reuse
 
 Root observed that C_F0141's construction also proves a useful converse sufficient test at the same reference, generation and coarse-nonvanishing assumptions.
@@ -278,31 +235,6 @@ This statement is not an F-to-A converse and does not address nonlinear inverse 
 
 The standard diffuse-polynomial simplification remains available: if mu is diffuse and F is a nonzero polynomial, its zero set is mu tensor mu null by Fubini and finiteness of the roots of each nonzero one-variable specialization.
 It does not remove the separately stated generation hypothesis.
-
-## Fixed nonlinear target reduction and exact remaining tests
-
-The complete nonlinear construction for Y=ShS+i hSh is fixed at [C_F0142](../claims/Yin_C_F0142_v1.md#statement), with its assessment owned there.
-The fixed candidate contains generation, the affiliated Cayley construction of both represented starred derivations, uniqueness among all L0(M bar tensor M^op)-valued coordinate derivations, and the exact equivalence of A(h,Y) with the two actual adjoint conditions
-
-    1,C* in Dom(delta_Y|A_X)*,
-    C=partial_h Y,
-    delta_Y(p)=(partial_S p)(partial_S Y)^(-1).
-
-The complete proof, including the target relation hWZ=ZWh and its regular coefficient K, is retained there and not duplicated here.
-The separate positive-S Hilbert--Schmidt range proof is also fixed there.
-Root developed the necessary equation for arbitrary bare witnesses; this branch developed the nonlinear reduction and range formula.
-The developers are not independent reviewers of this result.
-
-The next exact obligations remain:
-
-1. Determine whether the two actual-adjoint conditions hold for a concrete finite-Fisher reference pair with h^{-1} unbounded, or find an exact criterion in such a class.
-   The bounded target derivative delta_Y(Y*) is a Cayley unitary even if the inverse Jacobian is not coarse L2.
-   Non-L2 of that inverse alone cannot reject A.
-2. Determine whether an arbitrary bare E:M->H with [E,h]=0 and [E,Y]=P is forced to have the same useful core/inverse-domain behavior.
-   Its commutators are maps M->H, so regularity of K in the coarse affiliated algebra does not act on them automatically.
-   Hilbert--Schmidt uniqueness is not bare-witness uniqueness.
-3. The positive-S weighted Hilbert--Schmidt solution does not settle the unweighted map h^{-1/2}U h^{-1/2}; sign-changing S also retains the inhomogeneous weighted range problem.
-   The finite diagnostics below distinguish these questions without resolving them.
 
 ## A special positive projective integral and a genuine sufficient regime
 
@@ -385,33 +317,6 @@ Indeed A>=ch gives J(1)<=1/(2c), by integrating exp(-tA)h exp(-tA)<=c^(-1) exp(-
 The map C_0(V)=h^(1/2)J(V)h^(1/2) has selfadjoint Kraus operators and norm at most ||h||/(2c).
 When that bound is below one, its Neumann resolvent also acts on B(H).
 This does not remove the h^(-1/2) unweighting and does not extend such maps to arbitrary B(M,H) inputs by itself.
-
-## Fixed free nonlinear actual-vacuum example and the remaining contraction issue
-
-The complete actual-vacuum proof for h=2+s_0, S=c+s_1, c>6, and Y=ShS+i hSh is fixed at [C_F0144](../claims/Yin_C_F0144_v1.md#statement), with its exact assessment owned there.
-It proves A(h,Y) although h^{-1} is unbounded and not in L2.
-The fixed proof contains the letter-1 count grading with unrestricted letter-0 count, the actual reference-adjoint norm bound, the coarse sum-denominator inverse, both graph-convergent series and the actual target pairings.
-None of that necessary proof is duplicated here.
-
-The full-domain issue for this concrete example is resolved by C_F0145 below.
-A useful exact primitive formula follows from the same Fock basis.
-For beta=U_r tensor U_t and a word w,
-
-    E_beta U_w = U_u U_r if w=u 1 reverse(t), and zero otherwise.
-
-Here E_beta=(id tensor tau) I_beta partial_1.
-The formula follows because tau(U_t U_v) is one precisely when v=reverse(t), and zero otherwise.
-It selects one suffix cut, but multiplication U_u U_r still includes cancellations, so an operator-norm bound does not follow merely from deleting a suffix.
-
-The complete finite-letter-count and summable-coefficient contraction argument is now fixed at [C_F0145](../claims/Yin_C_F0145_v1.md#statement), with its actual assessment owned there.
-Root developed the suffix-cut H-to-L1 estimate, duality and summation; this branch supplied the primitive formula and checked its tensor contractions and nonlinear application during development.
-These checks are not an independent review.
-The complete proof is not duplicated here.
-
-C_F0145's independently reviewed result restores both target canonical domains for the geometric beta series of C_F0144, including the h-coordinate correction, and therefore gives S and F for that concrete example.
-Its selected decision adopts the complete independent review R_F0152.
-The continuing question concerns an arbitrary integrable inverse Jacobian without this summable relative-degree expansion.
-The abstract coefficient obstruction below shows why actual reference adjoint membership by itself is insufficient.
 
 ## Coarse inverse integrability for every positive shift: no new domain conclusion
 
@@ -874,7 +779,7 @@ The affiliated similarity implements the displayed polynomial identity but is un
 The all-F nonexistence for X and the positive result here are therefore compatible.
 The holomorphic vacuum functional agrees for X and Y, but its target H norms and starred corrections remain different.
 
-The exact target-only graph-norm feasibility criterion, independently developed by the reviewer branch, is retained at [D_F0005](Yin_D_F0005.md#an-exact-target-only-functional-reduction), together with its CN21 source interface.
+The exact target-only graph-norm feasibility criterion, independently developed by the reviewer branch, is retained at [C_F0201](../claims/Yin_C_F0201_v1.md#argument), together with its CN21 source interface.
 Its full proof is not duplicated here.
 The present congruence comparison supplies no estimate for that graph norm on the X target core.
 
@@ -899,7 +804,7 @@ Thus this example satisfies both A and F and is no longer a separating candidate
 
 Root's bounded-selfadjoint-factorization automatic-continuity argument and exact projective-functional formulation are now adopted at [C_F0151 v2](../claims/Yin_C_F0151_v2.md#statement), with its selected review and assessment owned there.
 Version 2 corrects the concrete diffuseness interface.
-During development this was the interface in D_F0005.
+During development this was the interface in L_F0077.
 It constrains every possible bare witness rather than just the supplied canonical contraction; no claim of F existence follows from this constraint.
 
 ### The coefficient expansion and the limit of degree summation
@@ -1652,25 +1557,6 @@ If the starred tensors are themselves finite elementary sums, the approximation 
 The [fixed weighted-forcing account](../ledger/Yin_L_F0055_v1.md#weighted-forcing-and-the-uniform-trace-shortcut) retains the ellipsoid estimate and the exact scalar law where the sufficient weighted trace diverges while the worst minimum solution norm stays controlled.
 It does not refute an estimate sensitive to the full bounded-column forcing set; the general finite-to-global implication remains unresolved.
 
-## Corrected projective-symmetry source and the separate extension limit
-
-A bounded search for inverse-closed projective tensor algebras found Kumar--Rajpal, *Symmetry and quasi-centrality of operator space projective tensor product*, [registered KR12 source and inspection](../audits/literature/KR12/readme.md), arXiv:1205.1679v1, 8 May 2012.
-Its universal symmetry assertion cannot be used: the later primary [LSW24b-U001 correction](../audits/literature/LSW24b/Yin_U001.md#lsw24b-u001), verified by root, gives symmetry of the Banach projective tensor product of two C*-algebras exactly when at least one factor is type I.
-Thus the general projective-symmetry justification for inverting this Q+i is unavailable, even when h^{-1} is bounded.
-
-The original concrete concern was the use of a two-sided-ideal lemma in an abbreviated proper-left-ideal argument.
-That concern triggered the correction search; it is no longer recorded as an unresolved search for the validity of the universal assertion.
-Nonsymmetry alone does not decide projective invertibility of the particular Q+i in C_F0142.
-That special inverse, the two actual vacuum tests, and the arbitrary bare-F question remain separate.
-C_F0142 uses none of the invalid universal theorem.
-
-A second search for derivation extension to affiliated operators found Thom, *L2-cohomology for von Neumann algebras*, [registered Tho08 source and inspection](../audits/literature/Tho08/readme.md), arXiv:math/0601447v2, 15 March 2006.
-Definition 5.3 on p.10 and Theorem 5.8 on p.13 were read together with Theorems 4.3-4.5 and the extension's stated target.
-Its closability is from operator norm to convergence in measure, and the target is the algebra M_A generated by the specified matrix-level abelian weak-closure procedure.
-Hilbert-space closability of an ACSY derivation does not immediately verify this norm-to-measure hypothesis: a sequence of derivative values can converge in measure without a bounded Hilbert norm.
-Thus the source does not currently extend an arbitrary ACSY witness through h^{-1}, and no theorem from it is used.
-The target polynomial relation in C_F0142 resolves uniqueness here without that extension.
-
 ## Resolvent tests for the one-generator norm ratio
 
 For a single actual ACSY generator \(T\), the [countable assembly criterion](../claims/Yin_C_F0210_v1.md#statement) makes the ratio of the bounded-dual cost to the actual conjugate-vector norm a target across separate laws.
@@ -1701,16 +1587,6 @@ The scalar vacuum tested on holomorphic words alone only pairs with the degree-o
 Controlling an actual ACSY vacuum still requires all starred words and the starred-generator value.
 For later use, [Nica, Shlyakhtenko and Speicher](https://doi.org/10.1006/aima.1998.1780) study the different two-variable Fisher minimization for a prescribed singular-value distribution.
 No upper bound on the unrestricted ACSY vacuum or lower bound on the dual cost of a specific new law is supplied by that comparison.
-
-## Finite inverse probe and its limits
-
-[Computation J_F0008](../computations/programs/Yin_J_F0008/readme.md) retains the complete seeded complex128 probe, native program and output for 30 finite coefficient-algebra cases, with n=8,12,16,24,32, h quantile powers 0.8,1,1.2, and S a centered or +3 shifted GUE sample.
-All original and weighted equation residuals were below 6.2e-14; all 15 positive-S norm controls passed.
-
-For centered S and power 1.2, the normalized weighted U norm changed from approximately 1.19 to 1.52 between n=8 and n=32, whereas the unweighted V norm changed from approximately 8.82 to 54.25.
-This supports testing the unweighting separately from the weighted range, but proves neither an infinite-size divergence nor any free-limit transfer.
-The finite matrix inputs have atoms and are not admissible actual free-difference-quotient or full-domain-dual examples.
-In particular a large finite inverse norm does not show failure of C_F0142's target vacuum tests, whose generator values remain bounded by the exact resolvent identity.
 
 ## The tracial input topology for commutator lifting
 
@@ -1867,11 +1743,6 @@ Thus each uniformly bounded choice of vacua forces its starred-generator derivat
 This feature is compatible with the assembly theorem's hypothesis and explains why simultaneous uniform bounds on the two kinds of data would miss these blocks.
 For every such \(X\), \(X^*X\) and \(XX^*\) have different small spectral projections \(p\) and \(upu^*\), since \(s\) and \(usu^{-1}\) are distinct reduced group words.
 At a normal ACSY coordinate the [marginal phase formula](../claims/Yin_C_F0076_v1.md#statement) instead gives a starred value of Hilbert norm one.
-
-## Measurable functions of a normal coordinate and two-sided omitted-algebra twists
-
-The [fixed theorem and proof](../claims/Yin_C_F0226_v1.md#statement) retain the one-sided corner test for bounded Borel functions, asymptotic scalarity and the two-sided unitary changes at the distinguished coordinate.
-Its [transport argument](../claims/Yin_C_F0226_v1.md#transport-at-the-distinguished-coordinate) includes measurable coefficients, the adjoint vacuum, normal bounded-dual witnesses, original-core column estimates and singular projections.
 
 ## Sharp scalar limits of radial vacuum tests at an omitted shift
 

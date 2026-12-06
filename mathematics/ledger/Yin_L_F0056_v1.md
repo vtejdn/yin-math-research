@@ -29,7 +29,7 @@ Abstract spectral weights and finite numerical matrices without these properties
 
 ## Reuse before new tests
 
-The exact local inputs read are C_F0077's finite-kernel identities and actual adjoints; C_F0143's realized scalar positive-form obstruction; C_F0057's correlated Haar/Poisson family and explicit negative unweighted form; and D_F0002's continuing lower-form section.
+The exact local inputs read are C_F0077's finite-kernel identities and actual adjoints; C_F0143's realized scalar positive-form obstruction; C_F0057's correlated Haar/Poisson family and explicit negative unweighted form; and L_F0075's continuing lower-form section.
 The latter records a bounded primary-source search which did not verify a theorem supplying this specific estimate.
 That search is reused within this narrow scope; no new external theorem is assumed.
 
@@ -130,7 +130,7 @@ The differentiated binomial series converges for both gamma and its bounded inne
 Norm and first-derivative limits pass both sides of (T6).
 The same holds for u*.
 
-The actual unweighted lower bound from [D_F0002, (R1)](../drafts/Yin_D_F0002.md#continuing-lower-form-routes-after-the-curvature-obstruction), or directly [C_F0063's exact real liberation energy identity](../claims/Yin_C_F0063_v1.md#appendix-a-automatic-actual-liberation-contractions), gives \(\operatorname{Re}\langle u,C_1u\rangle\ge-\|\zeta\|_2^2=-2\sigma_r^2\).
+The actual unweighted lower bound from [L_F0075, (R1)](../ledger/Yin_L_F0075_v1.md#continuing-lower-form-routes-after-the-curvature-obstruction), or directly [C_F0063's exact real liberation energy identity](../claims/Yin_C_F0063_v1.md#appendix-a-automatic-actual-liberation-contractions), gives \(\operatorname{Re}\langle u,C_1u\rangle\ge-\|\zeta\|_2^2=-2\sigma_r^2\).
 Combining it with (T5)-(T6) proves the proposed estimate with C=1 for this entire test class:
 
 \[
@@ -301,4 +301,6 @@ Thus these are genuine negative mixed forms, but their negative ratios remain co
 Its finite checks and floating scans do not prove the all-degree inequalities (T14) and (T16), which follow from the displayed analytic estimates.
 The general commutator coefficients have the direct six-term derivation above.
 These are self-checked exploration findings, not a newly accepted Claim or formal independent review.
-[The continuing model-specific question](../drafts/Yin_D_F0004.md) keeps arbitrary mixed analytic unitaries, graph-only unbounded kernels and possible stronger hypotheses separate from the refuted universal estimate.
+The completed tests do not cover arbitrary mixed analytic unitaries in the fixed Haar/Poisson law or unbounded kernels allowed only by the actual square-root graph premise.
+No counterexample was obtained within the tested families; this leaves the already refuted universal estimate refuted.
+A model-specific continuation would need an exact estimate in this law or a stronger hypothesis excluding the localization mechanism of C_F0146.

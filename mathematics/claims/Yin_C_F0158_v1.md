@@ -191,7 +191,7 @@ Root proposed the coordinate-local normal-tuple formulation after the initial mi
 The author checked the actual one-sided adjoint domains, the sign in (Q8), the right-multiplication transport (Q9), the adjoint commutator (Q10), the scalar cancellation in (Q11), the L2 rather than operator-norm error term in (Q12), the opposite-algebra order and the absence of a freeness premise.
 The record retains a complete proof candidate for a separately arranged independent review.
 It does not carry an independent-review assessment from its inputs to this new deduction.
-The auxiliary bounded-H condition remains in [D_F0006](../drafts/Yin_D_F0006.md#the-maps-are-actual-slice-adjoints), and the free-Haar tests and spectral-graph normalization limit remain in [D_F0007](../drafts/Yin_D_F0007.md).
+The auxiliary bounded-H condition remains in [L_F0078](../ledger/Yin_L_F0078_v1.md#the-maps-are-actual-slice-adjoints), and the free-Haar tests and spectral-graph normalization limit remain in [its closing sections](../ledger/Yin_L_F0078_v1.md#full-mixed-word-formulas-for-free-haar-unitaries).
 They are not dependencies of this argument.
 
 ## Assessment history

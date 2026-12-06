@@ -81,7 +81,7 @@ The audit has not removed that obstacle or resolved general normal A implies S.
 
 ## A more specific continuing sufficient-condition route
 
-The [last section of D_F0002](../drafts/Yin_D_F0002.md#the-power-iteration-mechanism-from-mai15-and-the-missing-quadratic-estimate) retains the complete working calculation rather than treating it as an accepted new Claim.
+The complete calculation is written in [C_F0160, Section 5](../claims/Yin_C_F0160_v1.md#5-radial-specialization-sharpness-and-canonical-domains) with the vacuum norm as its constant; the argument is unchanged for any finite constant.
 For a general A derivation define the actually existing maps T_ell(a)=delta*(a tensor 1) and T_r(a)=delta*(1 tensor a).
 The general starred adjoint formula and the Leibniz rule already give
 \[

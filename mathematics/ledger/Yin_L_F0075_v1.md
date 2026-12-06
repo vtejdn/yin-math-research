@@ -1,34 +1,23 @@
 ---
 author: Yin
 ---
-# Normal ACSY vacua and canonical bounded-vector domains
 
-Task: [T_F0011](../tasks/Yin_T_F0011_v1.md#contract).
-This working material belongs to the normal-tuple branch of the authorized execution.
-The root agent owns its single execution document; this branch creates no separate execution authority.
+# Normal conjugate variables: lower-form routes, block identities and partial estimates before the uniform slice theorem
 
-## Exact target and accepted inputs
+Human author: Yin.
+The calculations were developed and self-checked by AI agents working for Yin between 2026-10-15 and 2026-11-16, during research on [the comparison of full-domain duals with conjugate variables](../tasks/Yin_T_F0011_v1.md#contract).
+They are exploration findings: none has an independent review unless a linked Claim says so, and no section here is a Claim argument.
 
-The [condition-A literature comparison](../ledger/Yin_L_F0051_v1.md) records the exact general/selfadjoint source boundaries, selected domain and Stein interfaces and concrete model literature.
-The [Voi99-U004 unitary-adjoint account](../audits/literature/Voi99/Yin_U004.md#unitary-derivation-and-fisher-information) supplies the L3-density interface and its adjoint-vector sign correction for \(d(U)=1\otimes U\).
-The [ACSY24-U003 receiving check](../audits/literature/ACSY24/Yin_U003.md#derivation-adjoint-and-compression) explicitly matches the general L3 application to the twisted derivation \(\partial(U)=1\otimes1\), with actual vacuum \(U(1-\mathrm i(Hp)(U))\), the Laurent/free-product core and the required freeness hypotheses.
-That checked source interface does not identify partial with d or supply the unresolved arbitrary-normal-tuple estimate below.
-The [full Mai15 and MSW17 audit comparison](../ledger/Yin_L_F0053_v2.md) records the source corrections and the exact real-coassociative estimate that motivates the final power-iteration section below.
+This account retains the routes tried for the implication from actual starred conjugate variables to strong duals on correlated normal tuples before that implication was proved.
+It keeps the identities, partial estimates, model calculations, source checks and failed shortcuts that are not written in any Claim.
+The implication itself is now [proved for every finite normal tuple](../claims/Yin_C_F0346_v1.md#statement).
+Sentences below that call the general normal estimate, a lower quadratic bound or the comparison open, remaining or unresolved record the state when each section was written.
+Each failed route remains a failure of that method; none of them is an obstruction to the theorem.
+Questions stated below about a specific model or auxiliary inequality were not revisited after the theorem, and are settled only where the theorem covers them.
 
-Let \(X\) be arbitrary correlated bounded normal generators of a finite tracial \(M\), let \(A=\mathbb C\langle X,X^*\rangle\), and assume the complete actual-vacuum derivation condition \(\mathsf A(X)\).
-The target is \(\mathsf S(X)\), preferably for the specified canonical contractions
-\[
- E_{i,0}=(\mathrm{id}\otimes\tau)\partial_i,\qquad
- D_i^{\mathrm{can}}=-\overline{E_{i,0}}.
-\]
-It is sufficient to bound both contractions from the operator norm on \(A\) into \(L^2(M)\), by [C_F0072](../claims/Yin_C_F0072_v1.md#statement).
-[C_F0070 Part B](../claims/Yin_C_F0070_v1.md#statement) identifies the canonical right full-domain problem under ACSY with existence of a bare full-domain dual, but does not provide the missing bound.
-
-The selfadjoint and mixed-unitary cases are retained in [C_F0071 v2](../claims/Yin_C_F0071_v2.md#statement).
-The scalar normal actual-vacuum estimate and free-product extension are retained in [C_F0055](../claims/Yin_C_F0055_v1.md#statement), using [C_F0045](../claims/Yin_C_F0045_v1.md#statement).
-The correlated growth class is covered by [C_F0078](../claims/Yin_C_F0078_v1.md#decision-reviewed).
-The bounded measurable Hermitian Gaussian class has the exact A/S criterion [C_F0157](../claims/Yin_C_F0157_v1.md#decision-reviewed), independently reviewed in [R_F0165](../audits/reviews/Yin_R_F0165_v1.md#conclusion), using the positive-kernel theorem [C_F0156](../claims/Yin_C_F0156_v1.md#decision-reviewed).
-Unrestricted correlated normal tuples remain open.
+Equation tags are local to their sections: (R1)–(R3) denote different formulas in the lower-form section and in the rectangular-block section.
+The power-iteration deduction of both canonical domains from the paired quadratic estimates is written in [the radial specialization](../claims/Yin_C_F0160_v1.md#5-radial-specialization-sharpness-and-canonical-domains), with its general form in [the endpoint synthesis](Yin_L_F0053_v2.md#a-more-specific-continuing-sufficient-condition-route).
+The companion account of [quadratic adjoint estimates, spectral cuts and singular shifts](Yin_L_F0078_v1.md) uses these sections.
 
 <a id="bounded-vectors-versus-entire-l2"></a>
 ## Bounded vectors and the entire Hilbert space are different domain targets
@@ -140,14 +129,6 @@ Its exact coassociativity defect is
 Thus an estimate with constant depending only linearly on the vacuum norm and vanishing at vacuum zero cannot be imported for all real derivations.
 This example does not have the prescribed rank-one generator values and is not a counterexample to the Task.
 
-## Current investigation
-
-The remaining target outside the accepted growth, spectral-geometry and Gaussian classes is a mixed-word lower quadratic estimate depending on the full joint vacuum.
-The verified graph-commutation and liberation interfaces below provide auxiliary domain information; C_F0057 rules out positivity and bounds based only on scalar marginal data.
-The established L_F0011 interface supplies the additional bounded graph approximation needed for a second canonical application on core inputs.
-
-No general normal implication or separating example has been established in this working material.
-
 ## Full graph commutation with the other-coordinate algebra
 
 Fix \(i\), let \(N=W^*(X_j:j\ne i)\), and put \(T=\overline{E_{i,0}}\).
@@ -185,21 +166,6 @@ In particular \(T\Omega=0\) and \(T^*\Omega=\xi_i\) imply
 \]
 This is a precise relative-module interface.
 It is not a norm estimate on arbitrary mixed words or all of \(M\).
-
-## Actual mixed defect and the remaining energy estimate
-
-[C_F0076](../claims/Yin_C_F0076_v1.md#decision-reviewed) supplies actual common tensor-leg graphs and pure coassociativity.
-The complete mixed-defect calculation and normalization are fixed in [C_F0078, Section 6](../claims/Yin_C_F0078_v1.md#6-the-actual-normal-mixed-energy-and-both-canonical-domains): if \(\epsilon=\delta^\#\) and
-\[
- S=(\delta\otimes1)\epsilon+(\epsilon\otimes1)\delta
- -(1\otimes\delta)\epsilon-(1\otimes\epsilon)\delta,
-\]
-then its marginal values are \((z-v)\mathfrak c^2\) and \((\bar z-\bar v)\mathfrak c^2\), and its values at the other starred coordinates vanish.
-For the real components \((\delta+\epsilon)/2\) and \((\delta-\epsilon)/(2\mathrm i)\), their sum of defects is \(S/2\).
-
-The nonnegative scalar coefficient \(\mathfrak c^2\) does not identify the entire mixed defect with a full inner derivation: that inner expression need not vanish on the other-coordinate algebra.
-Nor does scalar nonnegativity imply a nonnegative quadratic form on arbitrary mixed words, as C_F0057 shows.
-Actual domains have been resolved; the unrestricted lower quadratic estimate remains the issue.
 
 ## Bounded primary-source lead check
 
@@ -618,16 +584,6 @@ Its real symmetric g belongs to the actual marginal adjoint graph of C_F0077, ha
 The C_F0077 estimate inserted into the actual mixed-energy assembly of C_F0078 Section 6 gives both canonical domains for arbitrary correlated normal tuples of this type.
 This is a direct specialization, without a new Claim or an external named geometric theorem.
 Countably many pieces with unbounded curvature constants do not supply a uniform estimate; C_F0143 explains why such a passage cannot be automatic.
-
-## The arbitrary-weight lower estimate is false
-
-The complete realized free-product obstruction is fixed and adopted in [C_F0146](../claims/Yin_C_F0146_v1.md#decision-reviewed), with [independent review R_F0153](../audits/reviews/Yin_R_F0153_v1.md#conclusion).
-Its finite projection weight has actual squared vacuum norm 9t cubed/8 and an actual analytic-unitary form t squared times a fixed negative number.
-Thus no universal arbitrary-weight estimate can depend only on the squared square-root-vacuum norm.
-The counterexample is not a normal ACSY example and does not have a normal coordinate's curvature weight.
-The exact model, coefficient orders, corner normalizations and all actual-domain calculations are retained in the fixed Claim, equations (SC1)-(SC9).
-
-The accepted finite adjoint and free-product inputs of C_F0146 have their separate exact inspected sources.
 
 ## Actual unitary-phase families retain the curvature coupling
 
@@ -1221,29 +1177,6 @@ Heron's formula and the triangle inequalities give zero <= curvature squared <= 
 This pointwise comparison does not compare the signed forms Q on mixed unitaries, so it is not a lower-form proof.
 No integrability or actual limiting-domain assertion for this singular b is being added.
 
-
-## Gaussian correction and its exact scope
-
-The arbitrary-abelian-base relative-degree lemma, positive correction and finite separated-block actual domain theorem are fixed with the recorded unknown-relationship review in [C_F0153](../claims/Yin_C_F0153_v1.md#decision-reviewed) and [R_F0161](../audits/reviews/Yin_R_F0161_v1.md#conclusion).
-The correction controls all relative Wick degrees jointly, so the earlier penultimate-mass estimate is unnecessary for this Gaussian model.
-The finite atomic calculation remains a diagonal-zero divided-difference diagnostic, not an actual ACSY law.
-
-The bounded measurable positive extension is fixed and adopted in [C_F0156](../claims/Yin_C_F0156_v1.md#decision-reviewed).
-Its actual target moment tests force the degree-one correction into the coarse Hilbert space.
-Its [weak algebraic-tensor integration by parts](../claims/Yin_C_F0156_v1.md#weak-algebraic-tensor-integration-by-parts) and [full-adjoint commutator passage](../claims/Yin_C_F0156_v1.md#bounded-gaussian-kernels-and-the-original-reference-commutator) close the previously unresolved target-to-reference comparison without identifying maximal and minimal graph domains or assuming a supplied target derivative on the hidden semicircular variable.
-The actual target canonical closures, both bounded-vector domains and full vacua are included in the complete [R_F0164 review](../audits/reviews/Yin_R_F0164_v1.md#conclusion).
-
-The bounded measurable Hermitian criterion is fixed and adopted in [C_F0157](../claims/Yin_C_F0157_v1.md#decision-reviewed), with complete independent review [R_F0165](../audits/reviews/Yin_R_F0165_v1.md#conclusion).
-It gives equivalence of actual A, strong S, and the scalar actual vacuum together with the two precise reciprocal/ratio integrability conditions.
-Its [phase automorphism and zero-set test](../claims/Yin_C_F0157_v1.md#argument) cover the finite phase and zero-block observations as well.
-This criterion does not assert a bare-F converse.
-The original Task for arbitrary correlated normal laws remains open: the Gaussian relative-degree decomposition and phase automorphism are substantive class hypotheses.
-
-### A scalar square-root kernel cannot have the proposed uniform gap bound
-
-The [fixed three-point multiplier obstruction](../ledger/Yin_L_F0055_v1.md#scalar-square-root-multiplier-failure) retains the exact weighted eigenvectors, square-root kernel and divergence.
-It does not refute the desired lower form for an actual joint vacuum.
-
 ## Positive matrix ratios can cancel: a three-dimensional diagnostic
 
 Root proposed this matrix test for a possible several-Gaussian-coordinate extension; the calculation and positive definite factorizations below were separately checked in this branch as development, not independent review.
@@ -1375,141 +1308,6 @@ Its fourth-order coefficient growth is retained by the actual vacuum; it cannot 
 This settles the color-order diagnostic and removes that particular obstruction.
 It does not yet prove a multicoordinate Gaussian theorem: actual target moment extraction for the matrix ratios, the matrix-kernel approximation and weak commutator passage, intrinsic generation and the original canonical-domain identification still require full proofs.
 No new Claim, unrestricted-normal implication or A/S separating example is asserted.
-
-## The power-iteration mechanism from Mai15 and the missing quadratic estimate
-
-The directed source audit of 2026-10-16 separates the power-growth part of Mai15 Lemma 4.11 from the real/coassociative identity used in Theorem 4.9.
-This is a continuing sufficient-condition calculation, checked by root, not an adopted proof of A implies S.
-Its inputs are the general actual-adjoint formulas in [Mai15-U001](../audits/literature/Mai15/Yin_U001.md#mai15-u001), the [audited scalar power-iteration argument](../audits/literature/Mai15/Yin_U002.md#mai15-u002) of Mai15 Lemma 4.11 and the two-contraction graph mechanism in [C_F0072](../claims/Yin_C_F0072_v1.md#statement).
-The Hilbert-valued interpretation of the power-iteration lemma is essential: its proof uses only Hilbert norms of the outputs, although the source writes its target as M.
-
-Let P be a weakly dense unital star subalgebra of a finite tracial M and let delta:P -> H tensor_2 H be an outer derivation with actual xi=delta*(1 tensor 1) in H.
-No reality, normal generator or algebraic-tensor range is assumed for this calculation.
-The two maps
-\[
- T_\ell(a)=\delta^*(a\otimes1),\qquad
- T_r(a)=\delta^*(1\otimes a),\qquad a\in P,
-\]
-are actually defined, by the general adjoint-domain lemma.
-Writing star componentwise on the Hilbert tensor product, their formulas are
-\[
- T_\ell(a)=a\xi-(\tau\otimes\mathrm{id})\bigl(\delta(a^*)^*\bigr),
- \qquad
- T_r(a)=\xi a-(\mathrm{id}\otimes\tau)\bigl(\delta(a^*)^*\bigr).
-\]
-For either map T and every positive integer m, the Leibniz rule and bounded tensor contraction give
-\[
- \|T(a^m)\|_2
- \le \|a\|^m\|\xi\|_2
-       +m\|a\|^{m-1}\|\delta(a^*)\|_2.
-\]
-For a=0 the conclusion is immediate; otherwise taking m-th roots shows
-\[
- \limsup_{m\to\infty}\|T(a^m)\|_2^{1/m}\le\|a\|.
-\]
-Thus the growth hypothesis of the power-iteration lemma is automatic under the actual vacuum condition.
-
-The remaining sufficient inequalities would be finite positive constants C_ell,C_r such that
-\[
- \|T_\ell(a)\|_2^2\le C_\ell\|T_\ell(a^*a)\|_2,
- \qquad
- \|T_r(a)\|_2^2\le C_r\|T_r(aa^*)\|_2
- \quad(a\in P).
-\]
-For the left inequality put b=a*a, and for the right inequality put b=aa*.
-For either map T with its constant C, the chosen b is positive; iterate on b,b^2,b^4,... .
-For every n at least one,
-\[
- \|T(b)\|_2
- \le C^{1-2^{-n}}\|T(b^{2^n})\|_2^{2^{-n}}.
-\]
-The automatic power-growth bound gives ||T(b)||2 <= C||b||, and one more use of the assumed quadratic inequality gives ||T(a)||2 <= C||a||.
-This argument does not multiply outputs of T or require them to lie in M.
-
-Taking stars in the two actual-adjoint formulas yields
-\[
- (\mathrm{id}\otimes\tau)\delta(a)
-   =a\xi^*-T_r(a^*)^*,\qquad
- (\tau\otimes\mathrm{id})\delta(a)
-   =\xi^*a-T_\ell(a^*)^*.
-\]
-The two hypothetical quadratic estimates would therefore imply
-\[
- \|(\mathrm{id}\otimes\tau)\delta(a)\|_2
-    \le(\|\xi\|_2+C_r)\|a\|,
- \qquad
- \|(\tau\otimes\mathrm{id})\delta(a)\|_2
-    \le(\|\xi\|_2+C_\ell)\|a\|.
-\]
-C_F0072 then places all M Omega in both actual domains of the canonical right contraction and its adjoint.
-Applied to every prescribed coordinate derivation in A, the bounded generator-commutator identity extends by the closed graph, giving S.
-
-For a real coassociative algebraic-core-valued derivation, Mai15 Theorem 4.9 obtains the left quadratic estimate from its exact energy identity, with the constant given by ||xi||2.
-The identity T_r(a)=T_ell(a*)* transfers that estimate to the stated right inequality with aa*, not automatically with a*a.
-Root and both source readers checked this orientation separately; the earlier proposed right inequality with a*a was also sufficient, but was not the direct right-sided consequence of the source identity.
-If xi=0, that identity forces the maps to vanish, without dividing by a zero constant.
-For general normal A, that identity has not been established for these two maps.
-The normal phase, Hilbert-tensor iterated domains and pure coassociativity do not themselves supply the missing real energy identity.
-Realification retains a mixed defect, and the previously recorded marginal-positivity counterexamples still apply to attempts to discard it.
-This calculation isolates an automatic part and a sufficient unresolved part of one route; it does not assert that the quadratic inequalities are necessary for S or that they hold for all normal tuples.
-
-## Paired quadratic route: current boundary
-
-The completed-square refinement of the unitary calculation is now fixed in [C_F0158 v2](../claims/Yin_C_F0158_v2.md#decision-reviewed-quadratic), with full [independent review](../audits/reviews/Yin_R_F0167_v1.md#conclusion).
-Its exact identities retain the nonzero defect as the positive squares ||T_ell(a)-aU||2 squared and ||T_r(a)-Ua||2 squared, with the fixed vector 2xi-U.
-Thus this coordinate of an arbitrary correlated normal actual-A tuple has both quadratic estimates with constant ||2xi-U||2=sqrt(4||xi||2 squared-3).
-No optimality is asserted for this general unitary constant.
-
-The adopted [C_F0159](../claims/Yin_C_F0159_v1.md#decision-reviewed-quadratic) proves the sharp scalar constant ||xi||2 for every compact rotational actual-A law.
-The adopted [C_F0160](../claims/Yin_C_F0160_v1.md#decision-reviewed-quadratic) lifts any supplied fixed-vector quadratic domination through freely independent normal coordinate algebras.
-It retains the left a*a and right aa* orders on the entire mixed starred core.
-The adopted [C_F0161](../claims/Yin_C_F0161_v1.md#decision-reviewed-quadratic) excludes the universal constant ||xi||2 using an actual normal law on three displaced circles.
-That example already has bounded canonical operators and S, so it is neither a separation of A from S nor a counterexample to the existence of a larger finite constant.
-
-The adopted [C_F0162](../claims/Yin_C_F0162_v1.md#decision-reviewed-quadratic) now proves, for every scalar normal actual-A law,
-\[
- \|Tf\|_2^2\le\operatorname{Re}\langle T(f^2),\xi\rangle
- \quad(f=f^*),\qquad
- \|Ta\|_2^2\le2\operatorname{Re}\langle T(|a|^2),\xi\rangle
- \le2\|\xi\|_2\|T(|a|^2)\|_2.
-\]
-Its soft-kernel real energy inequality passes to the original actual adjoint after cancelling the common quadratic vacuum term; the remaining limit uses one strongly convergent vector and one weakly convergent vector.
-No principal-value or strong soft-vacuum convergence assumption is added.
-The complex factor two uses scalar commutativity only.
-C_F0160 then gives both inequalities, with constants 2||xi_i||2, for arbitrary freely independent normal coordinates on their full mixed core.
-Power iteration and the actual adjoint formulas give both slice constants 3||xi_i||2, and C_F0072 restores both original canonical bounded-vector domains and S.
-The S conclusion for this class was already known; the new result is the quadratic estimate and its constants.
-The full [R_F0171](../audits/reviews/Yin_R_F0171_v1.md#conclusion) and additional scalar [R_F0170](../audits/reviews/Yin_R_F0170_v1.md#scalar-conclusion) reviews support exactly these scopes.
-
-The remaining mathematical obligation is the same paired estimate for arbitrary correlated normal tuples with general normal distinguished coordinates.
-Neither the scalar identity |a| squared=f squared+h squared for a=f+i h nor the orthogonal free-product coefficient decomposition is available for arbitrary mixed noncommutative words.
-The new results therefore do not establish the unrestricted implication A implies S.
-The developer-checked [D_F0006](Yin_D_F0006.md) retains the abstract reductions, the Hilbert-bounded sufficient condition and the adjoint-tuple transfer of a universal left estimate to the right estimate.
-Its stronger finite-family domination criterion remains development material; it is not a missing dependency of any adopted result above.
-Operational suspension belongs to the Task's single execution document, and no further branch is selected here.
-
-## Endpoint continuation through positive quadratic tests
-
-The later explicit continuation request selects the two endpoint bounds from [DGS21-U001](../audits/literature/DGS21/Yin_U001.md#dgs21-u001) for the unrestricted normal branch.
-The new development in [D_F0006](Yin_D_F0006.md#selfadjoint-tests-and-the-correlated-unitary-obstruction) shows that a universal one-sided quadratic bound only on positive core inputs would suffice, using power growth and the adjoint-tuple transformation.
-It also gives a strictly positive mixed-word counterexample to transferring the scalar fixed-vacuum domination with vector xi and constant one.
-The all-degree calculation in that same actual Haar/Poisson law stays bounded for each fixed parameter, so it does not separate A from the canonical full-domain condition.
-The noncircular normal-coordinate diagnostic in J_F0009 found no factor-two obstruction in its specified exact finite-series test spaces; its infinite-tail and arbitrary-input limitations remain explicit.
-No general endpoint theorem, actual-A domain counterexample or new fixed Claim acceptance is asserted by this continuation.
-
-
-## A rank obstruction to recovering independent selfadjoint coordinates
-
-The [fixed rank-obstruction argument](../ledger/Yin_L_F0055_v1.md#rank-obstruction-for-real-and-imaginary-coordinates) retains the complete phase-coordinate matrix and represented-relation proof.
-It rules out the inverse-coordinate shortcut, without deciding A implies S.
-
-The source applicability check at [Die26](../audits/literature/Die26/readme.md#normal-dual-domain-boundary) does not repair this shortcut.
-Its discussion of real almost-coassociative families retains additional defect and regularity requirements; it is not an endpoint theorem for arbitrary normal actual-vacuum tuples.
-The universal single-endpoint reduction in [C_F0075, assertion 3](../claims/Yin_C_F0075_v1.md#statement) therefore remains the precise target.
-
-The accepted [arcsine consequences](../claims/Yin_C_F0163_v1.md#statement) have neither A nor S and do not separate those two hypotheses.
-They exclude replacing an ordinary dual by a liberation dual in the finite-rank rationality test.
-The unrestricted, nonnormal equivalence is already false by [C_F0133](../claims/Yin_C_F0133_v1.md#statement); that bounded-dual example is outside the normal target of this draft.
 
 ## Angular modes of the three-point curvature form
 
@@ -1659,26 +1457,6 @@ Fubini applies even without a cost bound, since its absolute majorant integrates
 Thus actual scalar \(\mathsf A\) allows curvature kernels with no exact positive mixture of measurable projection blocks.
 The actual scalar contraction still has the nonnegative jump form \(\tfrac12\iint g(z,v)|u(z)-u(v)|^2\,d\mu^2\) on core tests, by symmetry and inner scalar liberation.
 The signed coefficients in (P14) and the lower-bound question for correlated tuples remain open.
-
-<a id="canonical-column-moment-limits"></a>
-## Selecting tests that survive a normal moment limit
-
-The [common column normalization](../claims/Yin_C_F0227_v1.md#normalizing-columns-in-every-representation) and [limit criteria](../claims/Yin_C_F0227_v1.md#fixed-tests-along-limits) reduce the search to fixed rational polynomial columns of universal norm at most one.
-At each target level a strict margin must hold along a common subsequence while all coordinate vacuum norms stay bounded.
-It remains to produce a concrete sequence with these simultaneous margins.
-
-<a id="coarse-test-intertwining-gap"></a>
-## Localizing a shift outside the omitted algebra
-
-For the shift \(X_i-b\) with \(b\in N=W^*(X_j:j\ne i)\), [the one-corner and summed estimates](../claims/Yin_C_F0227_v1.md#intertwining-and-small-omitted-algebra-corners) rule out a diverging packing test using projections in \(N\) itself.
-The spectral projections of \(|X_i-b|\) can lie outside \(N\); estimates on those projections or on their conditional expectations are still needed.
-The same section excludes a sequence approximating Haar intertwining equations or the span of normalizing unitaries with vanishing Hilbert error and uniformly bounded vacuum norms.
-
-<a id="conditional-matrix-variance-vacuum"></a>
-### The remaining shift-distribution question
-
-The [conditional matrix covariance inequality](../claims/Yin_C_F0227_v1.md#conditional-matrix-covariance) bounds the integrable inverse of the conditional second moment \(\mathbb E_N((X_i-b)^*(X_i-b))\), including noncentral shifts \(b\).
-Relating this quantity to the distribution of \(|X_i-b|\) near zero would require control before taking \(\mathbb E_N\).
 
 <a id="polar-defect-and-four-point-arcs"></a>
 ## Line directions on corners of small polar phase loss
@@ -1981,8 +1759,3 @@ The [two-slice theorem](../claims/Yin_C_F0072_v1.md#statement) gives both origin
 The constants may depend on \(r\) and the distinguished map's bilipschitz constant.
 This calculation uses the free two-factor decomposition and the bounded one-factor operator \(D_r\) of this correlated model.
 Whether all actual correlated normal tuples have the full strong dual condition remains open.
-
-## Subtracting circular components from the curvature form
-
-The [signed block criterion and countable circle calculation](../claims/Yin_C_F0292_v1.md#statement) isolate the within-circle curvature contributions, even when the fourth curvature composition diverges.
-For a general planar marginal it remains to dominate the negative part after subtracting such contributions or to construct an actual normal tuple with unbounded original slices.

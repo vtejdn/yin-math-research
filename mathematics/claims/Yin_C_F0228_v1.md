@@ -167,7 +167,7 @@ Control of \((1-P_{\pm})E\) on arbitrary normal tuples remains an additional que
 ## Provenance
 
 The main agent proposed replacing the uniform phase gap by a vacuum-weighted estimate and testing whether the gap follows from a nonlinear marginal.
-The check_defect agent developed the covariance estimate, factor example and weighted target-vacuum proof for Yin in the [normal endpoint investigation](../drafts/Yin_D_F0006.md#weighted-phase-and-a-gapless-normal-factor).
+The check_defect agent developed the covariance estimate, factor example and weighted target-vacuum proof for Yin in the [normal endpoint investigation](../ledger/Yin_L_F0078_v1.md#weighted-phase-and-a-gapless-normal-factor).
 
 ## Assessment history
 

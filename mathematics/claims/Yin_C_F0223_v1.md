@@ -162,7 +162,7 @@ The first projection estimate requires no phase gap.
 The second uses the stated gap on the conditional expectation of the phase.
 The two results leave the complementary outputs on general mixed core words open.
 The responsible main agent proposed the second-layer investigation of [T_F0011](../tasks/Yin_T_F0011_v1.md#contract).
-The check_defect agent developed both polar and phase calculations for Yin in the [normal endpoint draft](../drafts/Yin_D_F0006.md#first-output-layer-and-two-occurrence-inputs) and prepared this fixed candidate.
+The check_defect agent developed both polar and phase calculations for Yin and prepared this fixed candidate.
 
 ## Assessment history
 

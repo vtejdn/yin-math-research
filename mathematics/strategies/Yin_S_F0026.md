@@ -39,7 +39,7 @@ The [common-factor example](../claims/Yin_C_F0148_v1.md#statement) also permits 
 
 The accepted [arcsine consequences](../claims/Yin_C_F0163_v1.md#statement), self-reviewed in [R_F0172](../audits/reviews/Yin_R_F0172_v1.md#whole-proof-finding), exclude ordinary duals and the proposed finite-rank liberation test in that example.
 Both A and S fail there, so it does not separate the two normal hypotheses.
-The [rank obstruction](../drafts/Yin_D_F0002.md#a-rank-obstruction-to-recovering-independent-selfadjoint-coordinates) rules out obtaining independent selfadjoint coordinates by inverting the normal phase matrix.
+The [rank obstruction](../ledger/Yin_L_F0055_v1.md#rank-obstruction-for-real-and-imaginary-coordinates) rules out obtaining independent selfadjoint coordinates by inverting the normal phase matrix.
 The [Die26 source boundary](../audits/literature/Die26/readme.md#normal-dual-domain-boundary) retains the additional assumptions in the almost-coassociative route; it supplies no unrestricted endpoint estimate.
 
 <a id="inputs-and-remaining-estimates"></a>
@@ -78,13 +78,13 @@ Together with C_F0162, that example has an optimal constant strictly larger than
 
 This stronger route asks for the paired quadratic estimate for arbitrary correlated normal tuples with general normal coordinates.
 Neither scalar real-imaginary decomposition nor the free-product direct-sum identity applies at that scope.
-[D_F0002](../drafts/Yin_D_F0002.md#paired-quadratic-route-current-boundary) retains the paired quadratic route.
-The [spectral cut criterion](../drafts/Yin_D_F0006.md#spectral-cuts-for-the-two-contraction-bounds) identifies the optimal positive-core bound on each leg with a supremum of spectral cut pairings.
+[L_F0075](../ledger/Yin_L_F0075_v1.md) retains the other routes tried at this scope.
+The [spectral cut criterion](../ledger/Yin_L_F0078_v1.md#spectral-cuts-for-the-two-contraction-bounds) identifies the optimal positive-core bound on each leg with a supremum of spectral cut pairings.
 The remaining estimate must control all unit test vectors on both legs for a fixed correlated tuple.
-On the signed-curvature route, the [angular calculation](../drafts/Yin_D_F0002.md#angular-modes-of-the-three-point-curvature-form) gives negative directions at a set of third points of positive measure even for an actual scalar conjugate variable.
+On the signed-curvature route, the [angular calculation](../ledger/Yin_L_F0075_v1.md#angular-modes-of-the-three-point-curvature-form) gives negative directions at a set of third points of positive measure even for an actual scalar conjugate variable.
 The test on arbitrary endpoint vectors omits constraints satisfied by the three vertices of an actual mixed unitary.
 Equations (P14) and (P15) retain those constraints and give a finite positive-semidefinite sufficient condition whose uniform validity remains open.
-The [positive-mixture estimate and three-circle example](../drafts/Yin_D_F0002.md#positive-mixtures-of-spectral-projection-blocks) extend the projection-block bound to an integral of such blocks and exhibit a scalar ACSY curvature kernel that has no exact representation of that kind.
+The [positive-mixture estimate and three-circle example](../ledger/Yin_L_F0075_v1.md#positive-mixtures-of-spectral-projection-blocks) extend the projection-block bound to an integral of such blocks and exhibit a scalar ACSY curvature kernel that has no exact representation of that kind.
 
 <a id="work-branches-and-decision-conditions"></a>
 ## Earlier approaches and their decision conditions
@@ -94,7 +94,7 @@ The fixed materials retain the scope of each intermediate result.
 
 The normal branch has a directly ACSY-based proof of the actual joint tensor-leg phase domains and starred-core coassociativity in [C_F0076](../claims/Yin_C_F0076_v1.md#statement), independently reviewed in [R_F0049](../audits/reviews/Yin_R_F0049_v1.md#conclusion).
 The subsequent reuse check located the main actual-domain mechanism already in [C_F0056](../claims/Yin_C_F0056_v1.md#statement) and [L_F0011](../ledger/Yin_L_F0011_v1.md); C_F0076 supplies an alternative proof and improves the regularized intermediate bound from 132 to 24, rather than first establishing the entire domain result.
-[D_F0002](../drafts/Yin_D_F0002.md) retains this comparison and the unresolved energy interface.
+[L_F0075](../ledger/Yin_L_F0075_v1.md#established-actual-mixed-energy-interface) retains this comparison and the energy interface.
 The target is a uniform right-contraction bound on all mixed starred words for arbitrary correlated normal tuples.
 [C_F0057](../claims/Yin_C_F0057_v1.md#statement) already excludes positivity or a lower bound determined only by marginal curvature.
 The unweighted liberation estimate in [C_F0063 Appendix A](../claims/Yin_C_F0063_v1.md#appendix-a-automatic-actual-liberation-contractions) supplies an auxiliary bound but does not invert the singular phase multiplier.
@@ -117,9 +117,9 @@ Version 1 bounds both original canonical domains by a finite descent from the ro
 A weaker marginal criterion now follows from [C_F0078 v2](../claims/Yin_C_F0078_v2.md#decision-reviewed), independently checked in [R_F0207](../audits/reviews/Yin_R_F0207_v1.md#curvature-row-criterion).
 Bounding the row integral of the curvature kernel and the product of that kernel with the endpoint distance suffices, even when no finite composition has a known uniform square-integrable row.
 The dyadic square sum of the maximal marginal ball densities implies both bounds and includes logarithmic decay with exponent greater than one half.
-A [correlated shrinking-circle example](../drafts/Yin_D_F0006.md#a-sharp-threshold-on-a-fixed-singular-marginal) tests the spectral cut bounds beyond the uniform curvature-row class by computing the exact second-chaos correction in the measurable Gaussian criterion.
+A [correlated shrinking-circle example](../ledger/Yin_L_F0078_v1.md#a-sharp-threshold-on-a-fixed-singular-marginal) tests the spectral cut bounds beyond the uniform curvature-row class by computing the exact second-chaos correction in the measurable Gaussian criterion.
 
-D_F0002 retains the failed complex cross-energy identity: the Haar test excludes coercivity from it alone.
+L_F0075 retains the failed complex cross-energy identity: the Haar test excludes coercivity from it alone.
 The accepted actual scalar-law obstruction [C_F0143](../claims/Yin_C_F0143_v1.md#statement), independently reviewed in [R_F0150](../audits/reviews/Yin_R_F0150_v1.md#conclusion), has finite curvature with divergent fourth kernel composition and a positive auxiliary contraction unbounded from the operator norm to L2, while the original normal canonical domains hold.
 This excludes the absolute auxiliary-norm approach at full scope; the remaining correlated target is a lower bound for its negative quadratic part.
 It is not a normal hypothesis-separation example.
@@ -129,12 +129,12 @@ Its three-block free semicircular law has weighted vacuum norm squared 9t cubed/
 This is a realized liberation example, not an abstract vector measure.
 Its marginal is atomic and its edge weight is not a normal-coordinate curvature kernel.
 The remaining normal route must therefore retain the full three-point phase/curvature coupling.
-D_F0002 records the actual almost-everywhere phase-family graph reduction.
+L_F0075 records the actual almost-everywhere phase-family graph reduction.
 The accepted [C_F0149 v2](../claims/Yin_C_F0149_v2.md#statement), checked in [R_F0157's whole-proof finding](../audits/reviews/Yin_R_F0157_v1.md#conclusion) with an unknown initial-context relationship, proves a uniform finite-model bound for every first-Wick vector and an exact operator formula on every relative Wick degree.
 Its proof retains the full three-point coupling; the operator includes a degree-lowering correction.
 The v1 vacuum-normalization comparison was removed in v2 and its finding remains in R_F0157.
 This does not control arbitrary analytic unitaries or arbitrary correlated normal laws.
-The continued three-block unitary cross-Gram identity and exact remaining estimates stay in D_F0002.
+The continued three-block unitary cross-Gram identity and exact remaining estimates stay in L_F0075.
 
 The arbitrary-tuple branch has excluded the free semicircular left-coordinate transformation as a separating class: [C_F0134](../claims/Yin_C_F0134_v1.md#statement), independently reviewed in [R_F0141](../audits/reviews/Yin_R_F0141_v1.md#conclusion), proves A(h,hS) iff F(h,hS) iff S(h,hS) iff h inverse belongs to L2, when h is positive regular with a scalar L2 conjugate and S is standard semicircular free from h.
 It also restores both canonical bounded-vector domains.
@@ -172,14 +172,14 @@ Actual Riesz adjoint tests and the reverse-core identity then give both original
 Applied to that inverse series and the finite h correction, it proves A, S and F for this genuinely nonlinear singular example.
 It does not require a projective inverse coefficient or settle arbitrary reference tuples.
 
-The [general-branch draft](../drafts/Yin_D_F0003.md) retains other model-specific actual-adjoint and all-witness tests.
+The [general-branch account](../ledger/Yin_L_F0076_v1.md) retains other model-specific actual-adjoint and all-witness tests.
 It also retains a bounded invertible coefficient with actual vacuum tests but an unbounded contraction, together with the proof that this bad coefficient cannot be an actual inverse Jacobian in the reference free algebra.
 Thus a free choice of a bad coefficient does not supply an ACSY separating tuple.
 [J_F0008](../computations/programs/Yin_J_F0008/readme.md) retains reproducible finite inverse diagnostics; its atomic matrix inputs are not actual ACSY examples.
 The global projective-inverse shortcut is excluded by the corrected source scope in [LSW24b-U001](../audits/literature/LSW24b/Yin_U001.md#lsw24b-u001), without deciding the particular coefficient's projective invertibility.
 Useful weaker graph methods and exact remaining integrability/range obligations stay in D.
 
-The adversarial [D_F0004](../drafts/Yin_D_F0004.md) studies the negative weighted liberation form in an actual Haar/Poisson joint law.
+The adversarial tests of the negative weighted liberation form in an actual Haar/Poisson joint law are fixed in the following ledger account.
 [L_F0056](../ledger/Yin_L_F0056_v1.md#uniform-bounds-for-two-mixed-word-families) retains the completed all-degree lower bounds for two explicit mixed-word families, controlled by the actual square-root vacuum; these remain development findings, not independently adopted Claims.
 [J_F0009](../computations/programs/Yin_J_F0009/readme.md) retains exact finite Laurent-kernel controls and a narrow floating diagnostic, without replacing the actual tracial law by finite matrices or asserting a universal bound.
 
@@ -192,7 +192,7 @@ Thus this tuple has maximal Delta while A and F both fail; it does not separate 
 More generally, for at least two coordinates, full A forces the inverse of sum_j X_j X_j* to have finite trace and every bounded vector to lie in the actual Hilbert row range.
 The two-point-modulus construction uses a singular-value lower bound along a sequence of laws.
 
-D_F0003 also retains the exact algebraic Ext-one splitting formulation and the simpler arcsine falsification of Delta implying F.
+L_F0076 also retains the exact algebraic Ext-one splitting formulation and the simpler arcsine falsification of Delta implying F.
 A free-algebra resolution of length one does not force Ext-one to vanish, and algebraic-dual-valued extensions do not provide Hilbert-valued maps.
 The natural right-annihilation construction is valid on the holomorphic core but fails already at a starred generator.
 A separate necessary system from actual ACSY bounded regularizations is retained without assuming Hilbert control of their commutators with the hidden reference h.
@@ -209,8 +209,8 @@ The general theorem and criterion are independently checked in [R_F0158](../audi
 Its selected decision adopts their complementary scopes.
 The general counterexample above uses a different family.
 The exact projective functional for this example is consequently bounded.
-D_F0003 now returns to arbitrary affine/polynomial matrix relations and their actual weighted range obligations; these are distinct from the settled example.
-D_F0005 retains its separate scalar Cauchy mechanism as a developer-checked diagnostic, with the positive full-domain resolution linked.
+L_F0076 treats arbitrary affine/polynomial matrix relations and their actual weighted range obligations; these are distinct from the settled example.
+L_F0077 retains its separate scalar Cauchy mechanism as a developer-checked diagnostic, with the positive full-domain resolution linked.
 
 The accepted [C_F0153](../claims/Yin_C_F0153_v1.md#statement), checked in [R_F0161's whole-proof finding](../audits/reviews/Yin_R_F0161_v1.md#conclusion) with an unknown initial-context relationship, proves both original canonical domains for a normal Gaussian pair (Z,T) obtained from a free semicircular by positive symmetric coefficients on finitely many separated spectral blocks of Z.
 Its arbitrary-abelian-base relative-degree lemma controls the correction by its actual vacuum uniformly in block sizes, masses and coefficient ratios, and yields the full analytic-unitary lower form.
@@ -222,8 +222,8 @@ The accepted [C_F0157](../claims/Yin_C_F0157_v1.md#statement), independently rev
 Actual target linear tests exclude zero sets; an explicit trace-preserving phase automorphism handles complex Hermitian kernels.
 This implies F but gives no bare-F converse.
 Under these equivalent conditions the already accepted C_F0075 comparison applies to the specified canonical operators and each fraction pair.
-D_F0002 retains the unique phase and lower-form diagnostics for the unrestricted correlated-normal question before its resolution.
-Its later developer-checked [colored-adjoint calculation](../drafts/Yin_D_F0002.md#the-actual-colored-adjoint-reverses-the-second-matrix-index) corrects a proposed matrix cancellation route: the actual real positive-matrix vacuum uses R minus its inverse transpose, so the constant-one coefficient estimate survives.
+L_F0075 retains the unique phase and lower-form diagnostics for the unrestricted correlated-normal question before its resolution.
+Its later developer-checked [colored-adjoint calculation](../ledger/Yin_L_F0075_v1.md#the-actual-colored-adjoint-reverses-the-second-matrix-index) corrects a proposed matrix cancellation route: the actual real positive-matrix vacuum uses R minus its inverse transpose, so the constant-one coefficient estimate survives.
 The untransposed counterexample is retained only as an inapplicable surrogate.
 Actual multicoordinate moment extraction, generation and original domain passage remain separate obligations.
 
@@ -232,16 +232,16 @@ The accepted [C_F0155](../claims/Yin_C_F0155_v1.md#statement), checked in [R_F01
 Consequently every bounded relation Pa=0 for a holomorphic polynomial matrix has a Hilbert solution Pz=-(id tensor tau)((delta_i P) dot a), with a bounded linear choice for each fixed P,i.
 This removes all such finite range obstructions.
 The choices in that construction depend on P; C_F0346 supplies the canonical dual on all bounded vectors by a different argument.
-D_F0003 owns the remaining finite-to-global interface.
+L_F0076 retains the finite-to-global interface.
 [C_F0200](../claims/Yin_C_F0200_v1.md#decision-reviewed), independently checked in [R_F0208](../audits/reviews/Yin_R_F0208_v1.md#whole-proof-finding), gives one normalized dual on the holomorphic module generated by any prescribed countable set of bounded inputs and the unit.
 Stabilization of closed restriction images permits a summably convergent choice on each countable chain.
 The same algebraic local solvability holds for the diffuse arcsine law, where every normalized solution maps the norm-one Chebyshev polynomial of degree n to a vector of Hilbert norm equal to the square root of n.
 The arcsine law has neither a global bare dual nor an actual conjugate variable.
-D_F0003 also constructs a finite-rank Hilbert operator satisfying every prescribed finite collection of commutator tests exactly.
-Its developer-checked [pointwise-radius criterion](../drafts/Yin_D_F0003.md#an-exact-pointwise-radius-criterion-for-bare-full-domain-duals) now identifies the exact additional requirement for bare F: choose finite radii for each input before the finite sets are selected, with one feasible family satisfying all their radius constraints simultaneously.
+L_F0076 also constructs a finite-rank Hilbert operator satisfying every prescribed finite collection of commutator tests exactly.
+Its developer-checked [pointwise-radius criterion](../ledger/Yin_L_F0076_v1.md#an-exact-pointwise-radius-criterion-for-bare-full-domain-duals) now identifies the exact additional requirement for bare F: choose finite radii for each input before the finite sets are selected, with one feasible family satisfying all their radius constraints simultaneously.
 A product of weak compact Hilbert balls then supplies a coherent global map; conversely any bare dual supplies those radii.
 A uniform operator-norm-to-H bound is only a stronger sufficient specialization.
-The equivalent [affine support estimate](../drafts/Yin_D_F0003.md#an-equivalent-estimate-on-every-affine-relation) expresses the exact requirement as abs(<eta,A_i tau(a)>) <= sum_l r_i(a_l) norm((L*eta)_l) for every bounded affine relation La=0, with radii chosen before all relations and r_i(1)=0.
+The equivalent [affine support estimate](../ledger/Yin_L_F0076_v1.md#an-equivalent-estimate-on-every-affine-relation) expresses the exact requirement as abs(<eta,A_i tau(a)>) <= sum_l r_i(a_l) norm((L*eta)_l) for every bounded affine relation La=0, with radii chosen before all relations and r_i(1)=0.
 The product-ball image and nearest-point argument prove equivalence with bare F at developer-checked scope.
 Actual ACSY data have not yet supplied these common coordinate radii or the equivalent estimate.
 Its subsequent estimates show why neither a fixed elementary approximation of the starred derivative tensors nor a uniform weighted inverse-trace bound closes this gap: the latter sufficient bound diverges in an explicit scalar finite-Fisher example although the true forced solutions remain controlled.
@@ -261,7 +261,7 @@ The universal positive direction is therefore equivalent to bounding the second 
 The [countable assembly theorem](../claims/Yin_C_F0210_v1.md#decision-reviewed) reduces a sufficient counterexample search to a sequence of single generators: an unbounded ratio of optimal dual cost to actual conjugate-vector norm gives a single ACSY generator with infinite cost, and then an actual two-coordinate separator.
 This criterion works at arbitrary finite cutoffs without a uniform bound on the derivative of the adjoint generator.
 The [mixed circular blocks](../claims/Yin_C_F0207_v1.md#decision-reviewed) show why the squared Hilbert–Schmidt norms of individual forced blocks cannot replace dual costs in this search.
-The [resolvent and word tests](../drafts/Yin_D_F0003.md#resolvent-tests-for-the-one-generator-norm-ratio) give lower bounds to compare with the norm of a particular actual vacuum.
+The [resolvent and word tests](../ledger/Yin_L_F0076_v1.md#resolvent-tests-for-the-one-generator-norm-ratio) give lower bounds to compare with the norm of a particular actual vacuum.
 
 The [common similarity theorem](../claims/Yin_C_F0203_v1.md#decision-reviewed) proves the positive direction for tuples jointly similar through a bounded invertible element to a selfadjoint tuple.
 For a single generator whose nonconstant holomorphic polynomial is central, [C_F0204](../claims/Yin_C_F0204_v1.md#decision-reviewed) already forces normality under ACSY, and hence full-domain duality by the scalar result.
@@ -285,7 +285,7 @@ For [one fixed correlated pair with a standard semicircular coordinate](../claim
 For a [symmetric Markov covariance density](../claims/Yin_C_F0262_v1.md#decision-reviewed), such marginal domination is equivalent to uniform boundedness of the integrals of its reciprocal on the rows.
 The [explicit full-algebra density](../claims/Yin_C_F0263_v1.md#decision-reviewed) combines the square of the field vacuum with its conditional expectation on the base.
 On the fixed two-disk pair it works in every \(L^s,\ 1\le s<4\), while no \(L^4\) density or convex mixture of the two marginals' densities suffices.
-The [weak fourth-moment calculation](../drafts/Yin_D_F0006.md#weak-fourth-moment-gaussian-density) estimates the spectral tail of this density and extends the obstruction to products of weights from the two marginals.
+The [weak fourth-moment calculation](../ledger/Yin_L_F0078_v1.md#weak-fourth-moment-gaussian-density) estimates the spectral tail of this density and extends the obstruction to products of weights from the two marginals.
 The [separated-interval law](../claims/Yin_C_F0264_v1.md#decision-reviewed) forces arbitrarily large dominating densities where the real vacuum stays bounded.
 After freely adjoining a semicircular coordinate, positive quadratic forms in the two vacua and their iterated marginal expectations still fail on the original scalar tests.
 At a [selfadjoint distinguished coordinate](../claims/Yin_C_F0266_v1.md#decision-reviewed), the canonical adjoint on the core acts isometrically on inputs weighted by a unique normal density.
@@ -326,7 +326,7 @@ It gives a \(C\sqrt{n-1}\) bound for \(n\) labels, uniformly over the other data
 The [parallel-line estimates](../claims/Yin_C_F0340_v2.md#decision-reviewed) give a cost bound proportional to the square of the number of lines with no dependence on their separation.
 The [finite-dimensional rank obstruction](../claims/Yin_C_F0343_v1.md#decision-reviewed) excludes every nontrivial trace-half model whose projection and labels generate a finite-dimensional algebra.
 The [type I classification](../claims/Yin_C_F0344_v1.md#decision-reviewed) excludes three or more nonzero labels in a type I generated algebra.
-To obtain a dimension-free upper bound, the [matrix inequalities from the individual spectral rows](../drafts/Yin_D_F0006.md#positive-matrix-bounds-for-the-lattice-cauchy-gram-form) can be tested on finite scalar data before constructing an operator model.
+To obtain a dimension-free upper bound, the [matrix inequalities from the individual spectral rows](../ledger/Yin_L_F0078_v1.md#positive-matrix-bounds-for-the-lattice-cauchy-gram-form) can be tested on finite scalar data before constructing an operator model.
 The [curvature graph calculation](../claims/Yin_C_F0345_v1.md#decision-reviewed) gives explicit scalar certificates for collinear and concyclic data.
 C_F0346 resolves the general signed bound by integrating the enlarged-disk estimate.
 The [relative Gaussian theorem](../claims/Yin_C_F0307_v1.md#decision-reviewed) bounds this ratio by \(\sqrt{17}\) for pure Hermitian Gaussian coefficient fields, even when only the distinguished vacuum exists.
@@ -347,14 +347,14 @@ The [unitary conjugation construction](../claims/Yin_C_F0324_v1.md#statement) al
 For either coordinate their spectral measures under left and right marginal multiplication have arbitrarily small bounded densities relative to the product marginal law.
 The [directional energy formula](../claims/Yin_C_F0318_v1.md#decision-reviewed) bounds total squared curvature by three times the squared norm of any directional component of the marginal vacuum.
 It identifies the remaining signed form with the transverse mixed slices.
-For [three alternating marginal unitaries](../drafts/Yin_D_F0006.md#curvature-forms-on-three-and-four-alternating-marginal-unitaries) both matched curvature forms are nonnegative under the product-trace hypothesis.
+For [three alternating marginal unitaries](../ledger/Yin_L_F0078_v1.md#curvature-forms-on-three-and-four-alternating-marginal-unitaries) both matched curvature forms are nonnegative under the product-trace hypothesis.
 At four factors the calculation already uses the conditional expectation of a product of three centered letters.
 Estimates on general contractions must also control linear combinations of words.
 The [four-point Gram identity](../claims/Yin_C_F0323_v1.md#decision-reviewed) bounds the integrated defect of a matrix of these moments and its inverse by the squared liberation gradient per channel.
 Pointwise upper and lower bounds for this matrix control slices on three-factor inputs.
 Under the product-density bound for the liberation gradient, [square-integrable kernels](../claims/Yin_C_F0326_v1.md#statement) have uniform signed form bounds, including the remainder after subtraction of admissible positive diagonal terms.
 Consequently a deficient pair in this restricted class must have a curvature kernel outside \(L^2(\mu\otimes\mu)\).
-The [disk and angular level-set representation](../drafts/Yin_D_F0006.md#positive-rectangular-representation-of-the-menger-kernel) writes this kernel as a positive integral of disjoint rectangular tests.
+The [disk and angular level-set representation](../claims/Yin_C_F0329_v1.md#integrating-the-two-block-estimate) writes this kernel as a positive integral of disjoint rectangular tests.
 The [integrated rectangle estimate](../claims/Yin_C_F0329_v1.md#decision-reviewed) gives both domains when the liberation density is bounded by a modulus \(\omega(|z-w|)\) with \(\int_0^1\omega(r)\,dr/r^2<\infty\).
 At critical linear decay, a [single exchange-symmetric pair](../claims/Yin_C_F0331_v1.md#decision-reviewed) already has divergent integrated cost even after choosing the best of three bounds on each rectangle.
 Its actual slices are bounded, and its curvature kernel admits no positive diagonal decomposition with a square-integrable remainder.
@@ -410,10 +410,10 @@ Its integrated identity controls the failure of the polar unitary of the shift t
 The [four-point estimate](../claims/Yin_C_F0230_v1.md#decision-reviewed) relates this loss to the angles of cross ratios drawn from two weighted marginal laws of the distinguished coordinate.
 Along bounded shifts with phase loss tending to zero on weights of uniformly positive trace, a subsequence of the weighted laws is carried in the limit by a common line.
 For singular spectral projections whose radii tend to zero, the mass estimate forces the traces to tend to zero, so that the positive lower trace in this conclusion cannot be retained.
-The [weighted polar derivative calculation](../drafts/Yin_D_F0006.md#shifted-modulus-graph-and-phase-mismatch) places the modulus in the closed derivation domain and controls the difference of its two derivative terms with the weight \((v+w)^{-1/2}\).
-For tests where the resolvent phase pairing is nonpositive, the [signed resolvent estimate](../drafts/Yin_D_F0006.md#nonpositive-compressed-phase) gives the exponent \(2/3\).
+The [weighted polar derivative calculation](../ledger/Yin_L_F0078_v1.md#shifted-modulus-graph-and-phase-mismatch) places the modulus in the closed derivation domain and controls the difference of its two derivative terms with the weight \((v+w)^{-1/2}\).
+For tests where the resolvent phase pairing is nonpositive, the [signed resolvent estimate](../ledger/Yin_L_F0078_v1.md#nonpositive-compressed-phase) gives the exponent \(2/3\).
 For a family of such tests a Hilbert-space overlap bound on the normalized resolvent vectors suffices for the required packing sum.
-The [scalar radial examples](../drafts/Yin_D_F0003.md#sharp-scalar-limits-of-radial-vacuum-tests-at-an-omitted-shift) show that the radial vacuum identity with a strictly positive compressed phase allows exponents between \(1/2\) and \(2/3\) in abstract scalar data.
+The [scalar radial examples](../ledger/Yin_L_F0076_v1.md#sharp-scalar-limits-of-radial-vacuum-tests-at-an-omitted-shift) show that the radial vacuum identity with a strictly positive compressed phase allows exponents between \(1/2\) and \(2/3\) in abstract scalar data.
 Realizing those data for an actual coordinate and omitted shift requires the phase to come from the marginal normal operator.
 The [overlapping projection estimates](../claims/Yin_C_F0258_v1.md#decision-reviewed) also test noncommuting projections outside the omitted algebra.
 Writing \(F(r)\) for the supremum, over all omitted shifts, of the singular mass up to \(r\), a finite original column cost \(c\) forces \(\int_0^\infty F(r)^3\,dr/r^3\le24c^2\).
@@ -426,16 +426,16 @@ The [endpoint integral for restricted shifts](../claims/Yin_C_F0261_v1.md#decisi
 The [positive-phase estimate](../claims/Yin_C_F0261_v2.md#decision-reviewed) gives the cubic integral for every uniform normalized phase bound strictly below \(1/3\), even when the maximizing shift varies with the radius.
 At equality the radial identities admit a square-integrable vacuum functional and logarithmic divergence, leaving realization by an actual omitted shift open.
 The [two original resolvent tests](../claims/Yin_C_F0269_v1.md#decision-reviewed) force the normalized right and left singular spectral projections of any divergent envelope to concentrate at the same marginal spectral point along a sequence of radii and shifts.
-The [mixed tests at the limiting point](../drafts/Yin_D_F0006.md#mixed-spectral-localization-at-divergent-shifts) also concentrate the polar variation, and a fixed shift must share that spectral point with the coordinate.
+The [mixed tests at the limiting point](../ledger/Yin_L_F0078_v1.md#mixed-spectral-localization-at-divergent-shifts) also concentrate the polar variation, and a fixed shift must share that spectral point with the coordinate.
 The [normal-residual classification](../claims/Yin_C_F0270_v1.md#decision-reviewed) excludes divergence for all shifts leaving a normal residual, with scalar shifts the only such choices for noncollinear marginal spectra.
 For [marginal secants in a single narrow cone](../claims/Yin_C_F0272_v1.md#decision-reviewed), the two resolvent traces give a quantitative cubic bound over the entire omitted algebra, including shifts leaving nonnormal residuals.
 The [local secant obstruction](../claims/Yin_C_F0273_v1.md#decision-reviewed) excludes divergence if every marginal spectral point has a unique limiting chord direction, even when those directions vary across the spectrum.
 At a putative fixed critical shift the limiting marginal point must have phase spread at least \(4/\sqrt3-2\).
 For a compact family of affine shifts by a second coordinate with slope bounded away from zero, the [simultaneous marginal test](../claims/Yin_C_F0296_v1.md#statement) constrains both spectra at the same character of the generated two-coordinate \(C^*\)-algebra.
-The [remaining arbitrary-shift problem](../drafts/Yin_D_F0006.md#matching-singular-points-for-affine-shifts) concerns shifts for which that second derivative has variable tensor values or is undefined.
+The [remaining arbitrary-shift problem](../claims/Yin_C_F0296_v1.md#argument) concerns shifts for which that second derivative has variable tensor values or is undefined.
 For a [fixed bounded Borel shift](../claims/Yin_C_F0298_v1.md#decision-reviewed), local adjoint tests on regular inverse branches constrain the two singular states even if the shift lies outside the global coarse derivative domain.
 For a [regularly varying singular law](../claims/Yin_C_F0274_v1.md#decision-reviewed) of index \(\alpha\) with divergent cubic integral, the corresponding bound is \(2(\csc(\pi\alpha/2)-1)\), including critical laws with a vanishing slowly varying factor.
-The [localization of the divergent integral](../drafts/Yin_D_F0006.md#local-critical-shell-integrals) retains radii of infinite cubic integral in every neighborhood of one exceptional point.
+The [localization of the divergent integral](../ledger/Yin_L_F0078_v1.md#local-critical-shell-integrals) retains radii of infinite cubic integral in every neighborhood of one exceptional point.
 The [disk pair with a common character](../claims/Yin_C_F0275_v1.md#decision-reviewed) realizes all marginal secant directions at that character while its nonnormal residual has singular mass asymptotic to \(s^2\).
 The [marginal density and spectral partition estimate](../claims/Yin_C_F0233_v1.md#decision-reviewed) bounds the original sum itself when each shift has a local finite-spectrum approximation with uniformly bounded effective number of spectral values and approximation and commutator errors of order \(r_j\sqrt{t_j}\).
 It applies to singular projections outside the omitted algebra and permits different spectral partitions for different shifts.
@@ -451,15 +451,15 @@ For arbitrary diffuse marginals, the [inverse spectral gap criterion](../claims/
 The [scalar vacuum norm squared](../claims/Yin_C_F0255_v1.md#decision-reviewed) is comparable to the sum of the total squared Menger curvature and the integral of the squared maximal linear density.
 For an [arbitrary scalar normal law](../claims/Yin_C_F0267_v1.md#decision-reviewed), a weight dominates the original slice exactly when it controls the local vacuum and line-density term pointwise and the positive two-point curvature integral on nonnegative tests.
 The same two constraints hold on the marginal compression of any mixed weight.
-On the uniform disk the [radial weight criterion](../drafts/Yin_D_F0006.md#radial-disk-weights) gives the sharp logarithmic power two at the center, also on the mixed core after a free extension.
+On the uniform disk the [radial weight criterion](../ledger/Yin_L_F0078_v1.md#radial-disk-weights) gives the sharp logarithmic power two at the center, also on the mixed core after a free extension.
 For [square-Dini changes of planar coordinates](../claims/Yin_C_F0254_v1.md#decision-reviewed), a direct comparison of the three-point soft Cauchy kernels gives an explicit upper bound for the new vacuum norm.
 For [all global bilipschitz homeomorphisms of the plane](../claims/Yin_C_F0256_v1.md#decision-reviewed), the geometric energy and the mixed vacuum norm squared are comparable in both directions with constants depending only on distortion.
 The [exact change in right column cost](../claims/Yin_C_F0257_v1.md#decision-reviewed) is measured on the original mixed columns by inserting the inverse secant of the coordinate change.
 If all near-identity maps have finite cost, the costs of their Lipschitz first variations must be uniformly bounded at a dense open set of centers.
-The [Poisson–Haar calculation](../drafts/Yin_D_F0002.md#poisson-haar-bilipschitz-orbit) controls the entire mixed word space on the bilipschitz orbit of that particular correlated pair through the last block in each reduced word.
+The [Poisson–Haar calculation](../ledger/Yin_L_F0075_v1.md#poisson-haar-bilipschitz-orbit) controls the entire mixed word space on the bilipschitz orbit of that particular correlated pair through the last block in each reduced word.
 For a [free unitary rotated by a Borel phase](../claims/Yin_C_F0265_v1.md#decision-reviewed), an arbitrary planar base with actual scalar vacuum yields both conditions exactly when the divided difference of the phase is square integrable or the unitary has Haar law.
 Thus even a discontinuous phase with finite energy can be treated on the full mixed core.
-The [density factorization argument](../drafts/Yin_D_F0002.md#cauchy-measure-with-cubic-density) also considers representations of a scalar law as an \(L^3\) density over a measure with uniformly bounded hard Cauchy truncations on \(L^2\).
+The [density factorization argument](../ledger/Yin_L_F0075_v1.md#cauchy-measure-with-cubic-density) also considers representations of a scalar law as an \(L^3\) density over a measure with uniformly bounded hard Cauchy truncations on \(L^2\).
 Any separating example must have finite inverse-gap energy of the liberation vector and fail a uniform regularized column bound, possibly after taking the adjoint tuple and adjoining two free Haar unitaries.
 The [dyadic column estimate](../claims/Yin_C_F0242_v1.md#decision-reviewed) gives at most logarithmic growth as the cutoff is removed, with square-root logarithmic growth for the off-diagonal vacuum contribution.
 The [localized curvature estimate](../claims/Yin_C_F0297_v1.md#decision-reviewed) sums the squared dyadic marginal ball densities without any separate summability assumption on the liberation vacuum.
@@ -471,7 +471,7 @@ The pair has full domains, so an estimate using this decomposition must also con
 For general marginals the remaining issue is cancellation across shells.
 On a [fixed correlated pair with rectangular spectral support](../claims/Yin_C_F0253_v1.md#decision-reviewed), the full soft cutoff has a uniform column bound, while a single half-plane cutoff costs at least a constant times \((\log(1/r))^{1/4}\).
 At each radius one mixed polynomial also gives this lower bound for the angular root mean square, so the estimate requires cancellation between opposite directions before taking norms.
-In the [Poisson Haar pair](../drafts/Yin_D_F0002.md#spectral-phases-in-r1-and-collinear-annular-outputs-in-a-correlated-haar-pair), the fine radial shells on powers of the generator product give positive multiples of the same vector, while the full shell series on its Laurent polynomials sums to zero.
+In the [Poisson Haar pair](../ledger/Yin_L_F0075_v1.md#spectral-phases-in-r1-and-collinear-annular-outputs-in-a-correlated-haar-pair), the fine radial shells on powers of the generator product give positive multiples of the same vector, while the full shell series on its Laurent polynomials sums to zero.
 Even for correlated Haar generators with bounded duals, the [fixed-cutoff counterexample](../claims/Yin_C_F0245_v1.md#decision-reviewed) shows that evaluating the free model's sliced words at the correlated generators gives an unbounded map on the correlated operator-norm unit ball.
 The [two-block criterion](../claims/Yin_C_F0239_v1.md#decision-reviewed) excludes the pair consisting of a diffuse normal coordinate and its conjugate by an independent free unitary of nonzero trace.
 The [singular disk coupling](../claims/Yin_C_F0240_v1.md#decision-reviewed) nevertheless supports bounded tests in both two-block directions even with positive diagonal mass.
@@ -494,14 +494,14 @@ The finite sum of the pair estimates controls the original mixed words on networ
 For [two graphs with equal slopes on their closed contact set](../claims/Yin_C_F0252_v1.md#decision-reviewed), assigning each common point a single real label retains its full spectral mass.
 The square-root height estimate sums the interaction of this set with all positive height bands, including when infinitely many complementary intervals meet the set.
 For [power-order contact](../claims/Yin_C_F0250_v1.md#decision-reviewed), interleaving the two branches in real intervals of the size of their separation gives a forward Lipschitz decoder and a cross-branch Schur estimate, including for \(x\pm i x^2\).
-For arbitrary planar marginals, the [rectangular liberation calculation](../drafts/Yin_D_F0002.md#a-rectangular-liberation-block-and-the-remaining-diagonal-terms) retains the two diagonal quadratic forms omitted by a cross-only estimate.
+For arbitrary planar marginals, the [rectangular liberation calculation](../ledger/Yin_L_F0075_v1.md#a-rectangular-liberation-block-and-the-remaining-diagonal-terms) retains the two diagonal quadratic forms omitted by a cross-only estimate.
 The fixed-center mass series in (R3) there is bounded uniformly by scalar packing.
 In the [Poisson unitary pair](../claims/Yin_C_F0251_v1.md#decision-reviewed), both diagonal forms can be arbitrarily negative on the same norm-one mixed word as the law varies; the actual cross compression of the liberation vacuum controls their weighted sum on all the tested powers.
 For a Lipschitz graph the [weak trace-class estimate](../audits/literature/CSZ18/Yin_U001.md#csz18-u001) applies to the exact inverse-secant symbol, and the [heat-semigroup BMO estimate](../audits/literature/CJSZ20/Yin_U001.md#cjsz20-u001) acts on its finite spectral blocks.
 The [semicircular Chebyshev tests](../claims/Yin_C_F0249_v1.md#decision-reviewed) have degree-dependent unbounded pairings on the entire graph heat BMO and weak trace-class unit balls, even for length-one mixed columns.
 For each fixed actual inverse secant their pairings are square summable, so a proof using these operator estimates must retain the special symbol in the mixed-word test.
 The [two-point modulus rank obstruction](../claims/Yin_C_F0232_v1.md#decision-reviewed) excludes every normal encoding retaining the full matrix-amplified star algebra of the nonnormal example, and rules out bounded-vacuum approximation of its real–imaginary and polar pairs in moments.
-For the alternative representation as the midpoint of two unitaries, [localization of the relative unitary](../drafts/Yin_D_F0006.md#two-point-modulus-matrix-encoding) forces vacuum blowup even for perturbations retaining just one approximate atom of positive mass.
+For the alternative representation as the midpoint of two unitaries, [localization of the relative unitary](../ledger/Yin_L_F0078_v1.md#two-point-modulus-matrix-encoding) forces vacuum blowup even for perturbations retaining just one approximate atom of positive mass.
 
 On the general branch, the [noisy Jordan family](../claims/Yin_C_F0213_v1.md#decision-reviewed) forces a bounded-dual cost of order inverse noise at fixed matrix size.
 At size two a separating sequence exists along this route exactly when the noise level times the norm of the projection of the canonical vacuum onto the kernel of the closed starred cut tends to zero on a subsequence.
@@ -513,8 +513,8 @@ The [bounded circular shear](../claims/Yin_C_F0221_v1.md#decision-reviewed) real
 The second generator in that quadratic family has growing operator norm, and the one-generator assembly does not furnish a separating law from these pairs.
 More sharply, the [joint graph-domain obstruction](../claims/Yin_C_F0222_v1.md#decision-reviewed) rules out the separated-spectra assembly itself at tuple length two or greater, even with nonnormal coordinates.
 A central projection in the generated \(C^*\)-algebra would give two incompatible equations in the affiliated algebra of a pair of corners.
-The [two-circular palindrome drift](../drafts/Yin_D_F0005.md#two-circular-palindrome-drift) has bounded operator norm and formally infinite derivative energy, but its first commutator remains bounded and the equal-cut vacuum correction has an unbounded starred value.
-For this drift the [analytic-word calculation](../drafts/Yin_D_F0005.md#circular-shear-analytic-columns) gives a uniform column bound even with arbitrarily many analytic noise letters, leaving the mixed starred tests essential to this route.
+The [two-circular palindrome drift](../ledger/Yin_L_F0077_v1.md#two-circular-palindrome-drift) has bounded operator norm and formally infinite derivative energy, but its first commutator remains bounded and the equal-cut vacuum correction has an unbounded starred value.
+For this drift the [analytic-word calculation](../ledger/Yin_L_F0077_v1.md#circular-shear-analytic-columns) gives a uniform column bound even with arbitrarily many analytic noise letters, leaving the mixed starred tests essential to this route.
 On the factor branch, the [weighted ergodic shift theorem](../claims/Yin_C_F0219_v1.md#decision-reviewed) excludes every nonconstant positive log-integrable weight from ACSY, even with atomic weight distributions.
 An irrational rotation gives a single generator of a type II factor with a bounded whole-Hilbert dual and no normalized coarse derivation.
 For candidate matrix encodings, the [Brown-measure energy obstruction](../claims/Yin_C_F0220_v1.md#decision-reviewed) requires mutually singular Brown measures across every commuting graph-domain projection.
@@ -524,7 +524,7 @@ The [continuous tests in C_F0201 v2](../claims/Yin_C_F0201_v2.md#decision-review
 For each proposed dual norm cap, a fixed finite-word test must retain a strictly positive discrepancy along a common subsequence, in a single coordinate and direction.
 The [pair-relative commutant theorem](../claims/Yin_C_F0202_v1.md#decision-reviewed) excludes nontrivial mixtures of distinct laws from both classes when there are at least two normal coordinates.
 Thus a limit retaining ACSY must generate a factor even when its proposed approximants have identical one-coordinate marginal laws.
-The [two translated semicircular systems](../drafts/Yin_D_F0003.md#exponential-word-obstructions-in-a-mixture-of-two-factor-laws) give explicit exponential growth of both represented word tests on a mixture.
+The [two translated semicircular systems](../ledger/Yin_L_F0076_v1.md#exponential-word-obstructions-in-a-mixture-of-two-factor-laws) give explicit exponential growth of both represented word tests on a mixture.
 
 The arbitrary-tuple counterexample uses nonnormal coordinates.
 In its single-generator building blocks the projections onto the small singular spaces of \(X\) and \(X^*\) differ.
@@ -556,7 +556,7 @@ The continuing D materials retain the further constructions and useful failures 
 
 The [Task completion decision](../tasks/Yin_T_F0011_v1.md#decision-complete-comparison) selects the normal theorem, general-tuple separations and full-contract review.
 
-The earlier normal-endpoint calculation is retained in [D_F0006](../drafts/Yin_D_F0006.md#selfadjoint-tests-and-the-correlated-unitary-obstruction).
+The earlier normal-endpoint calculation is retained in [L_F0078](../ledger/Yin_L_F0078_v1.md#selfadjoint-tests-and-the-correlated-unitary-obstruction).
 It reduces a sufficient universal quadratic theorem to positive core inputs and excludes the sharp scalar fixed-vacuum domination even on a strictly positive mixed test in an actual correlated-unitary model.
 The same model's all-degree adjoint norms remain bounded for each fixed law.
 The finite normal-coordinate-change tests in J_F0009 are diagnostic only and provide neither the unrestricted endpoint estimate nor an actual domain counterexample.

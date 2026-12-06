@@ -13,7 +13,7 @@ The complete fixed [C_F0157 v1](../../claims/Yin_C_F0157_v1.md), initial decisio
 The separate complete [R_F0164](Yin_R_F0164_v1.md#conclusion) for C_F0156 was read at its arrangement, bindings and conclusion; C_F0156 had been selected as proved and independently reviewed before this review was fixed.
 
 Root and the normal branch developed C_F0157 and its measurable phase/criterion proof.
-This reviewer did not contribute to that proof, to C_F0156's M1--M8 construction, or to the measurable Gaussian phase argument, and did not read D_F0002.
+This reviewer did not contribute to that proof, to C_F0156's M1--M8 construction, or to the measurable Gaussian phase argument, and did not read L_F0075.
 The assignments disclosed the intended criterion and the points needing scrutiny.
 The reviewer previously contributed the Wick-word contraction formula and cut/application checks during C_F0145's development, and developed separate nonnormal examples and finite-relation results.
 That earlier relative-degree work is an accepted ancestor of C_F0153, not an independently re-reviewed result here.
@@ -170,7 +170,7 @@ C_F0153 is consumed only at its explicitly proved arbitrary-abelian-base finite-
 C_F0070 is consumed at Part C and the normal uniqueness interface.
 
 The reviewer's earlier C_F0145 contribution remains development provenance, and no independent status for it is inferred from this record.
-There was no consultation of D_F0002, numerical experiment, new source theorem, formal proof, or author correction used to close a gap.
+There was no consultation of L_F0075, numerical experiment, new source theorem, formal proof, or author correction used to close a gap.
 
 ## Conclusion
 

@@ -170,5 +170,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_L_F0071](Yin_L_F0071_v1.md) | Matrix sizes in the free atomic model and in low-rank tensor blow-ups | [v1](Yin_L_F0071_v1.md) |
 | [Yin_L_F0073](Yin_L_F0073_v1.md) | Dimension-free rank bounds for matrix words, graph covers and twisted homology | [v1](Yin_L_F0073_v1.md) |
 | [Yin_L_F0074](Yin_L_F0074_v1.md) | Eigenvalue-statistic concentration and the joint node tests in the F0012 Brown limit | [v1](Yin_L_F0074_v1.md) |
+| [Yin_L_F0075](Yin_L_F0075_v1.md) | Normal conjugate variables: lower-form routes, block identities and partial estimates before the uniform slice theorem | [v1](Yin_L_F0075_v1.md) |
+| [Yin_L_F0076](Yin_L_F0076_v1.md) | Conjugate variables versus bare full-domain duals on arbitrary tuples: reductions, criteria and failed constructions | [v1](Yin_L_F0076_v1.md) |
+| [Yin_L_F0077](Yin_L_F0077_v1.md) | Common-left-factor and circular tests of bounded duals under conjugate variables | [v1](Yin_L_F0077_v1.md) |
+| [Yin_L_F0078](Yin_L_F0078_v1.md) | Quadratic adjoint estimates, spectral cuts and singular shifts at a normal coordinate | [v1](Yin_L_F0078_v1.md) |
 | [Yin_L_G0001](Yin_L_G0001_v1.md) | G0001 exploration: integer orbit Gram determinants | [v1](Yin_L_G0001_v1.md) |
 | [Yin_L_G0002](Yin_L_G0002_v1.md) | Single-Haar weight identity, regularization and the lower-certificate boundary | [v1](Yin_L_G0002_v1.md) |

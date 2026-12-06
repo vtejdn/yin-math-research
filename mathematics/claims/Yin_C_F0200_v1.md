@@ -149,7 +149,7 @@ A full-domain solution could be normalized and would be operator-norm-to-\(H\) b
 ## Provenance
 
 This project deduction for [T_F0011](../tasks/Yin_T_F0011_v1.md#contract) develops finite polynomial-relation solvability into a countable-domain theorem.
-The finite-module compatibility and closed restriction images were developed in [D_F0003](../drafts/Yin_D_F0003.md#simultaneous-solutions-on-finitely-generated-holomorphic-modules).
+The finite-module compatibility and closed restriction images were developed in [L_F0076](../ledger/Yin_L_F0076_v1.md#simultaneous-solutions-on-finitely-generated-holomorphic-modules).
 The countable construction and the quantitative arcsine obstruction are proved here.
 
 ## Assessment history

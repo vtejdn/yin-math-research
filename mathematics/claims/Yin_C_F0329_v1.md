@@ -11,7 +11,7 @@ author: Yin
 
 At an actual coordinate of a bounded normal tuple with faithful normal probability trace, let \(\mu\) be the compact marginal law, \(D>0\) its support diameter, and \(\zeta=(i\gamma)^*(1\otimes1)\) the real partial liberation vacuum.
 Write \(\nu\) for the joint spectral measure of \(\zeta\) under the two marginal actions and \(g(z,w)=\int\kappa(z,v,w)^2\,d\mu(v)\) for the squared Menger curvature kernel.
-Consider the [positive disk and angular rectangle representation](../drafts/Yin_D_F0006.md#positive-rectangular-representation-of-the-menger-kernel) and its nonnegative integrated cost \(\mathcal C\), defined precisely below.
+Consider the [positive disk and angular rectangle representation](#integrating-the-two-block-estimate) and its nonnegative integrated cost \(\mathcal C\), defined precisely below.
 If a bounded nondecreasing function \(\omega\) on \([0,D]\) satisfies
 \[
  d\nu(z,w)\le\omega(|z-w|)\,d\mu(z)d\mu(w),\qquad

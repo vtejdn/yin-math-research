@@ -11,7 +11,7 @@ The reviewer supplied the bounded-intertwining repair of the concrete hS applica
 
 The assignment supplied the hS factorization summary and verification targets.
 Earlier T_F0011 work and the reviewer's independent review of C_F0150 are related background, not development of this conditional theorem or projective criterion.
-No D_F0005 development text or proof-generation dialogue was consulted.
+No L_F0077 development text or proof-generation dialogue was consulted.
 The fixed versions and exact dependencies were read.
 No earlier C_F0151 review findings were supplied or relied on.
 The repair was communicated after checking v1; the unchanged portions were compared against v2.

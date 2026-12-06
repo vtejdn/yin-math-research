@@ -31,7 +31,7 @@ Its norm calculation was checked; nonsymmetry of l1(F2) and inheritance by close
 
 ## Effect on the nonlinear exploration
 
-The [continuing nonlinear test](../../../drafts/Yin_D_F0003.md) cannot use universal projective symmetry to lift the affiliated inverse of Q+i to a Banach projective inverse.
+The [continuing nonlinear test](../../../ledger/Yin_L_F0076_v1.md) cannot use universal projective symmetry to lift the affiliated inverse of Q+i to a Banach projective inverse.
 This disposes of that proposed general justification.
 It does not decide invertibility of this particular Q+i, nor the actual vacuum or bounded-vector domain questions.
 [C_F0142](../../../claims/Yin_C_F0142_v1.md#statement) has no dependency on the invalid universal assertion.

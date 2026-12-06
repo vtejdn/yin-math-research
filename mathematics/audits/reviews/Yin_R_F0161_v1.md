@@ -13,10 +13,10 @@ The complete fixed [C_F0153 v1](../../claims/Yin_C_F0153_v1.md), initial decisio
 The review covers the entire statement and argument: the arbitrary abelian-base relative Wick model, finite-degree weighted derivative and actual adjoints, outer inverse and componentwise adjoint coefficients, the positivity estimate, finite atomic interpretation, diffuse separated-projection graphs, free lift and target original domains, and the exact analytic-unitary mixed energy.
 
 The normal-branch author developed this correction and root proposed the Gaussian diagnostic.
-This reviewer did not participate in that development and did not read D_F0002 for this review.
+This reviewer did not participate in that development and did not read L_F0075 for this review.
 The assignment disclosed the intended degree-one mechanism and the interfaces requiring attention.
 This reviewer previously performed the independent finite-model review of C_F0149 v2, and had earlier developed related but different normal liberation tests in D_F0004.
-The reviewer also developed unrelated nonnormal row and holomorphic tests in D_F0005.
+The reviewer also developed unrelated nonnormal row and holomorphic tests in L_F0077.
 These are disclosed prior context, not independent evidence for those developments.
 None supplies an unstated premise or a missing correction estimate here.
 The new calculations below were reconstructed from the fixed candidate and its fixed direct inputs.

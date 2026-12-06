@@ -29,7 +29,7 @@ This established interface is accepted at its exact scope.
 
 Theorem 2.10 instead computes a von Neumann dimension of the **closure** of that domain.
 These are different objects; closure membership does not supply an actual vacuum.
-The local notation conversion and prescribed-coordinate affine slice are developed in [D_F0005](../../../drafts/Yin_D_F0005.md#an-exact-target-only-functional-reduction).
+The local notation conversion and prescribed-coordinate affine slice are developed in [C_F0201](../../../claims/Yin_C_F0201_v1.md#argument).
 
 ## Restriction is not extension
 

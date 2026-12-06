@@ -13,7 +13,7 @@ Corollary 3.12 gives the corresponding finite-p column estimates.
 Theorem 3.17 supplies a length-independent free Rosenthal comparison, while Corollary 4.7's length reduction is stated for the free-group setting.
 None of these displayed statements is an endpoint L-infinity contraction theorem for an arbitrary Hilbert kernel.
 
-The search application in [D_F0003](../../../drafts/Yin_D_F0003.md#one-hidden-factor-actual-a-and-the-full-forward-domain) concerns coupled kernels that replace or collapse the final two free blocks, rather than merely multiplying a whole first/last-factor projection by a central scalar.
+The search application in [L_F0076](../../../ledger/Yin_L_F0076_v1.md#one-hidden-factor-actual-a-and-the-full-forward-domain) concerns coupled kernels that replace or collapse the final two free blocks, rather than merely multiplying a whole first/last-factor projection by a central scalar.
 That operator has not been identified with a source theorem here.
 The specific coupled estimate is now supplied by the direct Fock argument in [C_F0152](../../../claims/Yin_C_F0152_v1.md#argument), whose own selected decision governs its review status.
 No MR17 result is used as a proof premise for that argument or C_F0150.

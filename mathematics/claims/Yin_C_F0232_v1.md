@@ -103,7 +103,7 @@ The numerical dimension formulas are contextual identifications and are not used
 ## Scope and provenance
 
 The check_defect agent developed the matrix-unit proof and its application to normal encodings for Yin during the investigation of [T_F0011](../tasks/Yin_T_F0011_v1.md#contract), following the coordinating agent's request to examine normal encodings of the two-point modulus counterexample.
-The [development entry](../drafts/Yin_D_F0006.md#two-point-modulus-matrix-encoding) records the remaining construction question.
+The [development entry](../ledger/Yin_L_F0078_v1.md#two-point-modulus-matrix-encoding) records the remaining construction question.
 A proper star subalgebra generating the same von Neumann algebra need not contain the group unitaries and matrix units in its actual derivation domains.
 Adding further independent generators to the represented algebra can change the available derivation parameters.
 The comparison and the perturbation exclusions therefore do not settle the existence of a separating normal law.

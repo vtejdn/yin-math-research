@@ -42,7 +42,7 @@ The general relative-homological formalism was not reaudited.
 The retained interface is the displayed bimodule resolution, with its stated multiplication order.
 The exact sequence is also split as a sequence of right T-modules because mu has right-module section t mapped to 1 tensor t.
 Consequently tensoring it over its right T-action with any left T-module preserves exactness.
-This immediate specialization is used in the [module-splitting investigation](../../../drafts/Yin_D_F0003.md#algebraic-module-splitting-does-not-erase-the-range-obstruction).
+This immediate specialization is used in the [module-splitting investigation](../../../ledger/Yin_L_F0076_v1.md#algebraic-module-splitting-does-not-erase-the-range-obstruction).
 
 A resolution of length one does not say that Ext to the power one vanishes, that every module is projective or injective, or that a linear map taking values in an algebraic dual takes values in a Hilbert space.
 The project-specific rank-one extension and those limitations belong to the linked draft.

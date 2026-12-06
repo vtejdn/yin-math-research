@@ -11,11 +11,11 @@ This separately organized agent review covers the entire fixed [C_F0148 v1](../.
 
 Root and the target-functional branch developed the resolvent proof; this reviewer supplied no development feedback, lemma, repair or estimate for that proof.
 Before the fixed Claim was available, the author sent the reviewer a short summary containing the normalized resolvent test, the claimed bounded weakly-null starred tensors, and the intended contradiction.
-The reviewer did not open D_F0005 or consult its proof-generation text.
+The reviewer did not open L_F0077 or consult its proof-generation text.
 This was not a blind review: the prospective mechanism was known.
 The calculations below were reconstructed from the fixed Claim, rather than accepting the summary as evidence.
 
-The reviewer had independently derived the earlier target-only Riesz/graph-norm criterion and developed a different positive congruence-coordinate comparison in D_F0003.
+The reviewer had independently derived the earlier target-only Riesz/graph-norm criterion and developed a different positive congruence-coordinate comparison in L_F0076.
 Neither argument is a premise of C_F0148.
 The reviewer also co-developed the earlier C_F0147 example.
 For that dependency, its already accepted complete independent [R_F0154](Yin_R_F0154_v1.md#conclusion) and unchanged fixed conclusions are reused; the present record does not reclassify this reviewer's own C_F0147 development as independent.

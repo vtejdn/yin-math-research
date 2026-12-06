@@ -7,7 +7,7 @@ Human author: Yin.
 The general ACSY-to-full-domain branch developed the finite row-relation obstruction and the concrete tuple.
 Root contributed the row-kernel mechanism, the maximal-Delta substitution lead and checks of the failed full-reference lift.
 Both are development contributors, not independent reviewers.
-This fixes the complete argument from the continuing D_F0003 investigation; it makes no ACSY-to-full-domain separation claim.
+This fixes the complete argument from the continuing L_F0076 investigation; it makes no ACSY-to-full-domain separation claim.
 
 ## Current assessment
 [Selected decision](#decision-reviewed)

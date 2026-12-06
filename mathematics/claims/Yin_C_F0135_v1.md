@@ -4,7 +4,7 @@ author: Yin
 # A weighted criterion for full-domain duals after a correlated coordinate change
 
 Human author: Yin.
-The acsy_to_full_domain agent developed this reduction in D_F0003 and fixed the complete argument for independent review during the authorized continuation of T_F0011.
+The acsy_to_full_domain agent developed this reduction in L_F0076 and fixed the complete argument for independent review during the authorized continuation of T_F0011.
 Root suggested the homogeneous automatic-continuity interface used in the all-witness direction.
 This mathematical development is distinct from the free semicircular weighted estimate.
 

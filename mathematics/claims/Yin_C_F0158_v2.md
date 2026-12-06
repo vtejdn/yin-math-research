@@ -271,7 +271,7 @@ The stronger exact identities and finite-family conclusion are substantive mathe
 The author also checked the actual one-sided adjoint domains, the sign in (Q8), the right-multiplication transport (Q9), the adjoint commutator (Q10), the scalar cancellation in (Q11), the exact equality before the norm estimate in (Q12), and the absence of a freeness premise.
 At the original candidate checkpoint, this complete stronger argument awaited a separately arranged fresh independent review covering v2; the [selected assessment](#current-assessment) records the subsequently adopted v2 finding.
 No independent-review assessment is carried from its inputs or the earlier candidate to this deduction.
-The auxiliary bounded-H condition remains in [D_F0006](../drafts/Yin_D_F0006.md#the-maps-are-actual-slice-adjoints), and the free-Haar benchmarks and spectral-graph normalization limit remain in [D_F0007](../drafts/Yin_D_F0007.md).
+The auxiliary bounded-H condition remains in [L_F0078](../ledger/Yin_L_F0078_v1.md#the-maps-are-actual-slice-adjoints), and the free-Haar benchmarks and spectral-graph normalization limit remain in [its closing sections](../ledger/Yin_L_F0078_v1.md#full-mixed-word-formulas-for-free-haar-unitaries).
 They are not dependencies of this proof.
 
 ## Assessment history

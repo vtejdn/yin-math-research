@@ -65,7 +65,7 @@ Their liberation derivatives converge by the explicit inner formula on the margi
 Consequently the iterated finite-kernel calculations apply on words with these bounded factors, including in a free enlargement.
 Only the liberation graph needs such an extension.
 
-Here is the [projection square calculation](../drafts/Yin_D_F0002.md#an-exact-projection-block-lower-identity-and-its-summation-limit) with its upper estimate.
+Here is the [projection square calculation](../ledger/Yin_L_F0075_v1.md#an-exact-projection-block-lower-identity-and-its-summation-limit) with its upper estimate.
 Every output \(G_ep\) ends in \(e\).
 For \(q=e\otimes e\), the kernel row is \(te\) and \(q\circ q=tq\).
 Let \(v=h\pm i\sqrt{1-h^2}\) for a strict selfadjoint contraction \(h\) in the core.

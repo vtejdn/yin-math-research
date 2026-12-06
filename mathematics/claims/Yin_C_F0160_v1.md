@@ -144,7 +144,7 @@ The statement uses normal scalar coordinate factors throughout.
 The C_F0045 proof uses the pointed free-product Hilbert representation already sourced there through [Voi98-U005](../audits/literature/Voi98/Yin_U005.md#voi98-u005) and its stated RX06 interface.
 This candidate reuses that checked representation with its exact scalar normal factors.
 C_F0045's little Grothendieck step is not used.
-The finite-family abstract separation argument in D_F0006 is also not used.
+The finite-family abstract separation argument in L_F0078 is also not used.
 The new step is summing the given fixed-vector marginal domination before taking a norm and identifying that sum through the vacuum-sector projection.
 There is no new external theorem or historical-priority assertion.
 

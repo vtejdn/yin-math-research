@@ -14,7 +14,7 @@ This finding is an independent review of C_F0145 and its use of C_F0072, not a n
 The explicit core-adjoint and weak-graph arguments in C_F0145 were reconstructed here.
 
 The supplied context identified the developers, outlined the requested verification obligations and reported that the separate C_F0144 review had passed.
-The reviewer read the fixed proof and direct inputs without consulting D_F0003 or its proof-generation dialogue, and formed these findings without reading the C_F0144 review report.
+The reviewer read the fixed proof and direct inputs without consulting L_F0076 or its proof-generation dialogue, and formed these findings without reading the C_F0144 review report.
 Prior familiarity with C_F0130 and C_F0072 did not replace rereading their invoked interfaces.
 Human authorship does not represent personal human proof inspection.
 

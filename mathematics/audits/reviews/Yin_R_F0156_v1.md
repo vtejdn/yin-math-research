@@ -12,7 +12,7 @@ The CN21 source unit was also checked at its expressly comparative restriction s
 The reviewer did not develop the coefficient choice, integrability argument or separated-leg adjoint construction.
 Prior work on other T_F0011 normal-domain questions, and earlier independent reviews of C_F0145 and C_F0147, is related background rather than development of this result.
 The assignment supplied the candidate X=(2+s0)S, the claimed actual-vacuum scope and the identities of the developers.
-No D_F0003 development notes or proof-generation dialogue were consulted.
+No L_F0076 development notes or proof-generation dialogue were consulted.
 The fixed C and its exact input sections were read, and the calculations below were reconstructed independently.
 No earlier C_F0150 review conclusion was supplied or relied on.
 

@@ -4,7 +4,7 @@ author: Yin
 # Actual target vacua force an integrable inverse row square
 
 Human author: Yin.
-The target-functional branch agent developed the resolvent test and its actual-core proof in D_F0005.
+The target-functional branch agent developed the resolvent test and its actual-core proof.
 Root checked its constants and weak-limit mechanism, suggested the general row formulation and the full bounded-vector range corollary.
 These are development contributions, not independent review.
 The general-branch agent had independently found the earlier Riesz criterion but did not develop the resolvent obstruction fixed here.
@@ -70,7 +70,7 @@ Together with C_F0147, this tuple has maximal Delta=2 while A and F both fail; i
 ## Reuse and source scope
 
 The exact tuple, its spectral facts, its target row-kernel traces and the existing all-bare-dual obstruction are fixed in [C_F0147](Yin_C_F0147_v1.md#statement).
-The current functional development first read that fixed result and its independent review, then the continuing D_F0003 boundaries.
+The current functional development first read that fixed result and its independent review, then the continuing L_F0076 boundaries.
 The present proof does not use a failed candidate lift as a universal obstruction.
 
 The known interpretation of actual-vacuum derivations as the actual gradient-adjoint domain was checked in [CN21-U001](../audits/literature/CN21/Yin_U001.md#cn21-u001), arXiv v2 Lemma 3.1, PDF p.9.

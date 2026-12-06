@@ -164,7 +164,7 @@ An algebraic bare dual need not define a bounded functional without an applicabl
 For X=hS, the preceding factorization argument supplies that implication, so (AC5)-(AC6) is an exact criterion for bare F at this test.
 Failure of boundedness would exclude every bare witness; an estimate on a single canonical derivative is not a substitute.
 
-The separate [actual ACSY graph criterion](../drafts/Yin_D_F0005.md#an-exact-target-only-functional-reduction) controls a different Hilbert graph functional on target polynomials.
+The separate [actual ACSY graph criterion](Yin_C_F0201_v1.md#argument) controls a different Hilbert graph functional on target polynomials.
 No estimate transferring that control to the projective norm on all bounded a has been proved.
 This is a concrete remaining comparison, not an assertion that Hahn--Banach by itself constructs the desired dual.
 

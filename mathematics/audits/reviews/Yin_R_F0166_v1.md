@@ -12,7 +12,7 @@ This is a separately assigned AI mathematical review, not a personal human inspe
 The reviewer did not develop or edit [C_F0159 v1](../../claims/Yin_C_F0159_v1.md#statement).
 The coordinating agent supplied that fixed candidate and an obligation list emphasizing radial atoms, the negative angular blocks, the zero endpoint, actual adjoints, sharpness and the necessity of excluding an origin atom.
 No proof-generation dialogue, separate author explanation or exploration notes were supplied or consulted.
-The working origin D_F0017 and the motivating D_F0002 were not consulted.
+The working origin D_F0017 and the motivating L_F0075 were not consulted.
 The review started from the exact statement, then reconstructed the four argument sections and checked the three direct dependency interfaces.
 After forming the initial mathematical findings, the reviewer read the existing [R_F0025](Yin_R_F0025_v1.md) and the arrangement, bindings and diffuse-law discussion of [R_F0049](Yin_R_F0049_v1.md#conclusion) to check the inherited review boundaries.
 Neither earlier review supplies evidence for the new quadratic calculation.

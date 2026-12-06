@@ -34,7 +34,7 @@ The weak topology on that Hilbert ball corresponds to the weak-star topology on 
 
 ## Application and limits
 
-The [D_F0003 pointwise-radius criterion](../../../drafts/Yin_D_F0003.md#an-exact-pointwise-radius-criterion-for-bare-full-domain-duals) uses a product of these weak compact balls indexed by a finite coordinate index and all bounded input vectors.
+The [L_F0076 pointwise-radius criterion](../../../ledger/Yin_L_F0076_v1.md#an-exact-pointwise-radius-criterion-for-bare-full-domain-duals) uses a product of these weak compact balls indexed by a finite coordinate index and all bounded input vectors.
 Complex linearity and the rank-one commutator identities are finite-coordinate weakly closed constraints.
 Its finite-intersection argument is proved in that responsible draft.
 

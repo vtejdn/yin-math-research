@@ -5,7 +5,7 @@ author: Yin
 
 ## Question and scope
 
-This computation supports the fixed adversarial tests in [L_F0056](../../../ledger/Yin_L_F0056_v1.md); [D_F0004](../../../drafts/Yin_D_F0004.md) retains the continuing model-specific questions.
+This computation supports the fixed adversarial tests in [L_F0056](../../../ledger/Yin_L_F0056_v1.md), whose [closing section](../../../ledger/Yin_L_F0056_v1.md#evidence-and-remaining-scope) states the model-specific cases those tests leave uncovered.
 For the realized C_F0057 free U,V model, it computes finite Laurent kernels for unitary mixed words using exact polynomial-in-r free moments.
 Angular scans are numerical diagnostics for a proposed universal lower bound normalized by the actual square-root-vacuum measure sigma_r squared times absolute(z-v) squared.
 The reduction and source scope remain in L_F0056; no finite random matrix model replaces the realized tracial law.
@@ -48,7 +48,7 @@ This scan establishes no result for arbitrary mixed words, analytic functional-c
 
 ## Normal coordinate-change diagnostic
 
-[normal_change.py](normal_change.py) tests the actual correlated normal family X=U+lambda U squared, Y=U*V from [D_F0006](../../../drafts/Yin_D_F0006.md#selfadjoint-tests-and-the-correlated-unitary-obstruction).
+[normal_change.py](normal_change.py) tests the actual correlated normal family X=U+lambda U squared, Y=U*V from [L_F0078](../../../ledger/Yin_L_F0078_v1.md#selfadjoint-tests-and-the-correlated-unitary-obstruction).
 The reference U,V law is the same free Haar/Poisson law.
 For real absolute(lambda) below one half, the divided-difference inverse has a projectively convergent Neumann series; the diagnostic retains its terms through degree N.
 It computes the resulting actual finite-insertion adjoint T_N and vacuum xi_N, not an exact coordinate derivation for X at finite N.

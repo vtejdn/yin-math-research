@@ -42,5 +42,5 @@ It proves Lipschitz functional-calculus and weak closedness properties at that u
 Theorem 6.9 preserves the dimension for that particular algebra.
 Membership and the uniform bound are premises; weak density alone does not put h or S_j into this algebra for C_F0147.
 
-The separate target-only functional criterion in [D_F0005](../../../drafts/Yin_D_F0005.md#an-exact-target-only-functional-reduction) uses the source's actual-versus-closed distinction.
+The separate target-only functional criterion in [C_F0201](../../../claims/Yin_C_F0201_v1.md#argument) uses the source's actual-versus-closed distinction.
 The new resolvent proof is fixed at [C_F0148's argument](../../../claims/Yin_C_F0148_v1.md#argument); it does not assume the full-Jacobian convergence required by Lemma 3.1, or invoke the uniform Dirichlet algebra without its premises.

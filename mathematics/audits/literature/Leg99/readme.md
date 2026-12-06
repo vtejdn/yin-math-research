@@ -19,5 +19,5 @@ Proposition 1.2 is a quantitative Lipschitz-graph conclusion for a compact measu
 These are scalar geometric conclusions.
 They give no trace-preserving joint-law decomposition or estimate for arbitrary mixed words.
 
-The precise mismatch with the normal ACSY domain question is retained in [D_F0004](../../../drafts/Yin_D_F0004.md#geometry-decomposition-branch-closed-with-explicit-interface-gaps).
+The precise mismatch with the normal ACSY domain question is retained in [L_F0055](../../../ledger/Yin_L_F0055_v1.md#geometry-and-joint-gluing).
 The branch does not use this paper as an unproved input to a new normal-domain theorem, and no exhaustive literature or historical-priority claim is made.

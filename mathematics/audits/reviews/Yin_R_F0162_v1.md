@@ -8,7 +8,7 @@ Human record author: Yin.
 This separately organized review covers the complete [C_F0154 v1](../../claims/Yin_C_F0154_v1.md#statement), its whole argument and exact C_F0148 Sections 1--2 input.
 The reviewer did not develop this matrix result.
 Earlier T_F0011 work on normal contractions and independent reviews of other row/domain claims are related background, not development of the matrix normalization or proof.
-The assignment supplied the claimed criterion and requested verification targets; no D_F0003 new development, proof-generation dialogue or earlier C_F0154 review conclusion was consulted.
+The assignment supplied the claimed criterion and requested verification targets; no L_F0076 new development, proof-generation dialogue or earlier C_F0154 review conclusion was consulted.
 The fixed claim and exact dependency were read before the following calculations were independently reconstructed.
 
 ## Review relationships

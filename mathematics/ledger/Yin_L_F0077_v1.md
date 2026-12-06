@@ -1,131 +1,20 @@
 ---
 author: Yin
 ---
-# Target-only functional tests for ACSY at the common-left-factor tuple
 
-This continuing draft originated in the developer branch assigned to the former review agent.
-Its author develops the arguments here; they are not independently reviewed.
-D_F0004 remains the separate normal weighted-liberation investigation.
-No new mathematical conclusion about A is selected by this draft.
+# Common-left-factor and circular tests of bounded duals under conjugate variables
 
-## Exact target and reuse boundary
+Human author: Yin.
+The calculations were developed and self-checked by AI agents working for Yin between 2026-10-15 and 2026-11-16, during research on [the comparison of full-domain duals with conjugate variables](../tasks/Yin_T_F0011_v1.md#contract).
+They are exploration findings: none has an independent review unless a linked Claim says so, and no section here is a Claim argument.
 
-The accepted [C_F0147](../claims/Yin_C_F0147_v1.md#statement), with its complete independent [R_F0154](../audits/reviews/Yin_R_F0154_v1.md#conclusion), supplies h=2+s_0 and X_j=hS_j for three free standard semicircular reference variables.
-The target algebra is N=W*(X_1,X_2), not an assumed equality with the reference algebra.
-The target star core is algebraically free on x_1,x_2,y_1,y_2 evaluated at X_1,X_2,X_1*,X_2*.
-Maximal Delta and failure of every bare full-domain coordinate dual are proved there.
-The later [C_F0148](../claims/Yin_C_F0148_v1.md#statement), with the complete self-reviewed [R_F0155 finding](../audits/reviews/Yin_R_F0155_v1.md#conclusion), excludes both actual target coordinate ACSY witnesses.
-This candidate no longer leaves a target-A question open and cannot separate A from F.
+This account retains test calculations on three families of nonnormal tuples, where they are not written in any Claim: the one-hidden-factor tuple \(X=hS\) of [C_F0150](../claims/Yin_C_F0150_v1.md#statement), the noisy Jordan family of [C_F0213](../claims/Yin_C_F0213_v1.md#statement), and circular shears and univalent changes related to [C_F0221](../claims/Yin_C_F0221_v1.md#statement) and [C_F0224](../claims/Yin_C_F0224_v1.md#statement).
+They were candidates for a tuple with actual conjugate variables and no bare full-domain dual system.
+That separation was obtained by a different family, [the two-point modulus](../claims/Yin_C_F0225_v1.md#all-bounded-duals-and-the-separating-tuple), so none of the candidates here is needed for it.
+Sentences below that call the existence of a separating tuple or sequence open record the state when each section was written.
+Questions about these specific families, such as the zero lower-limit condition at matrix size two and the old-coordinate costs of the palindrome shear, were not revisited.
 
-The D_F0003 investigation available at the original checkpoint was read before development.
-Its failed full-reference lift and failed right-annihilation domain at a starred generator are boundaries, not proofs against arbitrary target derivations.
-At that checkpoint, its bounded-regularization system was being developed separately by root.
-No argument here assumes that h or S_j belongs to an actual target derivation domain.
-
-A local search of the registered bibliography, contents and source units by free Stein kernels, partial conjugate variables, nonselfadjoint Fisher information and Jacobian-adjoint domains initially found no registered Charlesworth--Nelson interface.
-The subsequent primary-source inspection is now retained in CN21-U001 and CN25-U001 at their exact accepted scopes and stated corrections, linked below.
-Earlier broad Fisher/minimization searches are retained in D_F0003 and are not treated as a solution.
-
-## An exact target-only functional reduction
-
-Write H=L2(N), K=H tensor_2 H and A for the target star core.
-Algebraic freeness gives the four formal word-cut operators partial_xj and partial_yj on A, with values in A tensor_alg A.
-They are defined algebraically; no individual Hilbert closability is presumed.
-For a fixed coordinate i put
-
-\[
- L_i(p)=(\tau\otimes\tau)(\partial_{x_i}p),\qquad
- Gp=(p,\partial_{y_1}p,\partial_{y_2}p)\in H\oplus K\oplus K.
- \tag{F1}
-\]
-
-Then the target coordinate A witness exists if and only if there is a finite constant c_i such that
-
-\[
- |L_i(p)|\le c_i\bigl(\|p\|_2^2+
-       \|\partial_{y_1}p\|_2^2+\|\partial_{y_2}p\|_2^2\bigr)^{1/2}
- \quad(p\in A).
- \tag{F2}
-\]
-
-Here A witness means a derivation delta:A->K with delta X_j=delta_ij 1 tensor 1 and 1 tensor 1 in Dom(delta*).
-It places no independent normalization on delta X_j*.
-
-To prove the reduction, any such derivation has unique algebraic expression
-
-\[
- \delta p=\partial_{x_i}p+
-           \sum_{j=1}^2 I_{K_j}\partial_{y_j}p,
- \qquad K_j=\delta X_j^*\in K.
- \tag{F3}
-\]
-
-The finite word-cut expression and bounded outer factors define every insertion.
-Identify K with L2(N tensor_bar N^op); tensor adjoint below is componentwise adjoint, without a flip.
-Tracial cyclicity on a finite cut a tensor b gives
-
-\[
- \langle1,I_{K_j}(a\otimes b)\rangle
-      =\langle K_j^*,a\otimes b\rangle.
- \tag{F4}
-\]
-
-This identity holds for arbitrary Hilbert K_j by bounded multiplication and L2 approximation.
-If xi=delta*1, the actual adjoint identity is therefore
-
-\[
- L_i(p)=\langle\xi,p\rangle-
-                 \sum_j\langle K_j^*,\partial_{y_j}p\rangle.
- \tag{F5}
-\]
-
-Cauchy--Schwarz gives (F2).
-Conversely, G is injective because its first component is p.
-Thus (F2) defines a bounded linear functional on its range, extending continuously to its Hilbert closure.
-Riesz representation there gives xi,A_1,A_2 such that L_i(p)=<xi,p>+sum_j<A_j,partial_yj p>.
-Set K_j=-A_j*.
-Formula (F3) defines a derivation on the free target star algebra and (F4) gives <1,delta p>=<xi,p> for every p.
-This is exactly actual vacuum-adjoint membership.
-No target/reference extension or domain of an inverse occurs.
-
-Equivalently, failure of coordinate A is witnessed by a sequence of target polynomials with
-
-\[
- L_i(p_n)=1,\qquad
- \|p_n\|_2^2+\sum_j\|\partial_{y_j}p_n\|_2^2\longrightarrow0.
- \tag{F6}
-\]
-
-Indeed failure of boundedness yields ratios tending to infinity and scalar rescaling yields (F6); the converse is immediate.
-This is a concrete target-only negative-test obligation.
-Holomorphic polynomials would eliminate both unknown starred coefficients, but no purely holomorphic sequence is asserted.
-The fixed resolvent proof below produces a weak graph contradiction, which also implies existence of strong graph witnesses by this equivalence.
-
-The reduction itself is an elementary Hilbert functional argument, with actual coefficient order spelled out.
-It is self-checked development, not a completed obstruction or a claim that formal partials are closable.
-A free Stein/Jacobian source may supply a useful geometric interpretation, but a statement only about the closure of a module is not yet the actual prescribed-value criterion (F2).
-
-## Fixed resolvent obstruction and source boundary
-
-The complete target resolvent proof and its general row consequence are fixed and adopted at [C_F0148's reviewed decision](../claims/Yin_C_F0148_v1.md#decision-reviewed), supported by the complete self-reviewed [R_F0155 finding](../audits/reviews/Yin_R_F0155_v1.md#conclusion).
-That proof excludes both target coordinate ACSY witnesses for C_F0147, and more generally shows that a coordinate with positive row-kernel diagonal trace forces finite tau(Q^-1) when Q is regular.
-The full-system consequence includes an actual right inverse on bounded vectors through the row polar decomposition.
-Root contributed checks, the general formulation and the range corollary; these are development contributions.
-The full fixed proof is not duplicated here.
-
-The functional criterion above remains a separate reusable target-only reduction.
-It was independently rediscovered by the general branch, which links this responsible home rather than duplicating the proof.
-It is not a logical dependency of C_F0148's direct actual-derivation argument.
-
-The bounded source inspection is retained in [CN21-U001](../audits/literature/CN21/Yin_U001.md#cn21-u001) and [CN25-U001](../audits/literature/CN25/Yin_U001.md#cn25-u001).
-The first supplies an exact actual-domain interpretation, with a necessary target projection in the stated restriction-vacuum identity.
-The second requires actual polynomial/Jacobian weak limits or uniform derivative bounds; it does not justify a dimension bound from a smaller ambient presentation.
-Neither source is used to assume h or S_j lies in any target derivation domain.
-
-The proposed formal ambient holomorphic vacuum, whose Fock coefficients were suggested by root, was not promoted to a target obstruction: its infinite ambient norm alone would not show an unbounded projection to the target holomorphic space.
-The resolvent test resolves the concrete candidate without that unproved projection step.
-No native computation was started for this lead.
-
+The functional criterion for existence of a coordinate conjugate variable on a free target star algebra, which these tests use, is proved in general form in [C_F0201](../claims/Yin_C_F0201_v1.md#argument).
 
 ## Automatic continuity for a bounded selfadjoint factorization
 
@@ -144,13 +33,13 @@ The coupled coefficients in C_F0150 also have the scalar Laplace formulas alpha(
 Here ||exp(-th)||2 has order t^(-3/4) at infinity, so its square is time integrable but its norm is not.
 A triangle-inequality integration therefore does not give a full-domain bound.
 A Fourier or weighted free-product estimate would have to retain the oscillation and check every mixed target word; neither a one-block test nor the actual vacuum alone supplies it.
-D_F0003 owns that ongoing canonical construction attempt.
+L_F0076 retains that canonical construction attempt.
 
 ## Single resolvent tests satisfy a uniform forced-output bound
 
 This is a self-checked diagnostic developed by the target-functional branch after C_F0151, not an independently reviewed theorem or an F conclusion.
 Its purpose is to test the simplest all-witness consequence of the accepted automatic-continuity result for X=hS.
-The reuse pass read the complete C_F0150 construction, C_F0151 v2's projective criterion, and D_F0003's exact coupled expansions.
+The reuse pass read the complete C_F0150 construction, C_F0151 v2's projective criterion, and L_F0076's exact coupled expansions.
 The only extra computation below uses the already inspected semicircular noncrossing-pairing formula [NS06-U004](../audits/literature/NS06/Yin_U004.md#ns06-u004).
 No external search or source acquisition is needed.
 

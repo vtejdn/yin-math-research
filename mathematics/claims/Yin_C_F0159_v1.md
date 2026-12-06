@@ -86,7 +86,7 @@ No boundedness of these maps on the entire Hilbert space is assumed.
 | [C_F0047, Sections 2-6](Yin_C_F0047_v1.md#2-the-same-radius-calculation), with its [selected proof](Yin_C_F0047_v1.md#decision-candidate-0004) | Exact same-radius and unequal-radius Fourier formulas, actual midpoint vacuum criterion, the quantile Hardy estimate controlling the tail at zero, and the already established original bounded-function domains. |
 | [C_F0055, Section 7](Yin_C_F0055_v1.md#7-actual-adjoints-and-original-graph-restoration), with its [selected proof](Yin_C_F0055_v1.md#decision-candidate-0002) | The actual scalar adjoint identity \(E_0^*a=a\xi-JE_0Ja\), applied on the represented starred core. Its pairing is also explained directly below. |
 
-The [Mai15 norm-estimate audit](../audits/literature/Mai15/Yin_U002.md#mai15-u002) motivates the proposed paired estimates and the [power-iteration consumer](../drafts/Yin_D_F0002.md#the-power-iteration-mechanism-from-mai15-and-the-missing-quadratic-estimate).
+The [Mai15 norm-estimate audit](../audits/literature/Mai15/Yin_U002.md#mai15-u002) motivates the proposed paired estimates and the [power-iteration consumer](Yin_C_F0160_v1.md#5-radial-specialization-sharpness-and-canonical-domains).
 Its real coassociative energy identity is not an input to this proof.
 The additional argument is the elementary positive-kernel calculation below; no external theorem or novelty assertion is newly introduced.
 The working origin D_F0017 records extraction ancestry, not an additional proof dependency.

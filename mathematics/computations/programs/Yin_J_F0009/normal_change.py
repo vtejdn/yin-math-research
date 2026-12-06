@@ -1,6 +1,6 @@
 """Actual free Haar/Poisson moments for a normal coordinate change.
 
-Development diagnostic for D_F0006. Fractions are exact; N is a finite
+Development diagnostic for L_F0078. Fractions are exact; N is a finite
 Neumann truncation, not the full normal-coordinate derivation.
 """
 from fractions import Fraction as Q

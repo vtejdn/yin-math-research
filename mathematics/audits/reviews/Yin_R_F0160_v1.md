@@ -14,12 +14,12 @@ This review covers its complete statement and all six proof sections: actual coe
 
 The general-branch author and root developed the cut construction and supplied no proof contribution through this reviewer.
 The assignment disclosed the intended cancellation/column mechanism.
-Earlier, while developing a different test, this reviewer had read D_F0003's then-existing coupled coefficient expansion and its failed termwise summation bound.
+Earlier, while developing a different test, this reviewer had read L_F0076's then-existing coupled coefficient expansion and its failed termwise summation bound.
 Those prior inputs are disclosed: the review is not blind to the coefficient series.
 The reviewer did not read the later D12 complete-block/partial-block proof development and did not participate in its construction.
 All new estimates and their interfaces below were reconstructed from the fixed C.
 
-This reviewer developed the separate holomorphic scalar estimate in D_F0005 and the different row obstruction C_F0148.
+This reviewer developed the separate holomorphic scalar estimate in L_F0077 and the different row obstruction C_F0148.
 Those are related development, not independent evidence for themselves.
 Neither is a premise of C_F0152, and neither is used to supply a missing bound here.
 C_F0150's adopted actual-derivation construction is reused at its exact fixed scope; this review does not broaden it retrospectively.

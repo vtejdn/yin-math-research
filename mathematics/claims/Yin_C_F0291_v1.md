@@ -50,7 +50,7 @@ On an explicit correlated normal pair with \(\mu\) uniform on two perpendicular 
 There are also diffuse scalar marginals with actual normal conjugate variables that admit no finite positive weight satisfying the first inequality of (3).
 
 **Three atomic sites.**
-In the finite-marginal [Gram test (P14)](../drafts/Yin_D_F0002.md#angular-modes-of-the-three-point-curvature-form) take three planar sites \(z_i\), masses \(m_i\), and \(g_{ij}=\sum_{k\ne i,j}m_k\kappa(z_i,z_j,z_k)^2\) for \(i\ne j\).
+In the finite-marginal [Gram test (P14)](../ledger/Yin_L_F0075_v1.md#angular-modes-of-the-three-point-curvature-form) take three planar sites \(z_i\), masses \(m_i\), and \(g_{ij}=\sum_{k\ne i,j}m_k\kappa(z_i,z_j,z_k)^2\) for \(i\ne j\).
 The symmetric edge coefficients \(\alpha_{ij}\) and the single real triangle coefficient \(\lambda\) are required to satisfy
 \[
      g_{ij}=(m_i+m_j)\alpha_{ij}+m_k\lambda
