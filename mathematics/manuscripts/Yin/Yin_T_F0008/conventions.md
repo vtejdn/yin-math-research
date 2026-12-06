@@ -143,7 +143,7 @@ Place common identities before the proofs that use them, defer general technical
 <a id="opening-motivation"></a>
 ## Opening Motivation
 
-After the disclosure and before the mathematical background, identify the question in Roland Speicher's public blog post [Spe26](https://rolandspeicher.com/2026/09/09/a-story-of-the-determinant-of-operator-valued-semicircular-elements/) as the motivation: extending the determinant formula for centered operator-valued semicircular elements to arbitrary mean.
+At the beginning of the introduction and before the mathematical background, identify the question in Roland Speicher's public blog post [Spe26](https://rolandspeicher.com/2026/09/09/a-story-of-the-determinant-of-operator-valued-semicircular-elements/) as the motivation: extending the determinant formula for centered operator-valued semicircular elements to arbitrary mean.
 Cite the post and describe this work as an experiment in doing mathematics with AI.
 Keep this as one short paragraph.
 
@@ -163,15 +163,16 @@ The human contributor remains Sheng Yin.
 The platform's current category and declaration values are documented in its [official submission schema](https://hexagonmath.org/api/v1/openapi.json).
 
 The abstract states: "The text of this manuscript was generated entirely by OpenAI's large language model Astra."
-Begin the introduction with a separate paragraph headed "Disclosure of AI assistance." in bold.
-State that the mathematical content and text were generated entirely by an autonomous exploration system using this model under human guidance, followed by the declaration that no part has been checked and understood by the author.
+Place an unnumbered subsection headed "Disclosure of AI Assistance" at the end of the introduction, after the proof mechanism and organization.
+State that the author used an autonomous exploration system driven by OpenAI's large language model Astra and that the system generated all mathematical content and text under human guidance.
+Retain the declaration that no part of the work has been checked and understood by the author.
 Present the manuscript as a record of the exploration and its findings, shared in its current form to invite feedback and collaboration from interested readers.
 These are manuscript-specific disclosures.
 Existing agent reviews retain their actual checking relationships and do not establish human verification.
 
-For the disclosure paragraph's format and concise factual style, follow the bold run-in headings on page 2 of Wang and Yin, [Powers of generalized gamma convolutions, arXiv:2609.26558v1](https://arxiv.org/pdf/2609.26558v1).
-This is a scoped presentation reference: the model attribution, extent of generation, human-review status and opening placement follow this manuscript's own declarations.
-The reference paper's substantive-assistance description, repository statement and Apache license do not apply here.
+For the disclosure's format and concise, third-person factual style, follow the [F0001 disclosure](../Yin_T_F0001/paper/sections/introduction.tex#L284-L291).
+This is a scoped presentation reference: the model attribution, extent of generation and human-review status follow this manuscript's own declarations.
+F0001's statements about human mathematical contributions and author verification do not apply to this manuscript.
 
 CC0 1.0 Universal is the selected public license.
 The final rights confirmation has not been made.
