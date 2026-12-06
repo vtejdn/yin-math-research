@@ -5,6 +5,9 @@ Mathematical content, source inspections, finite computation limits and review r
 
 | Material | Title and scope |
 | --- | --- |
+| [AK24/Yin source notes](AK24/readme.md) | Selected variance-profile spectrum and pseudospectrum statements; consecutive-limit scope. |
+| [Gal19/Yin source notes](Gal19/readme.md) | Selected Schur-complement passages, inspected revision and real-symmetric scope. |
+| [Sio58/Yin source notes](Sio58/readme.md) | Selected general-minimax passages as an optional contrast to ordered extrema. |
 | [LL18/Yin_U001](LL18/Yin_U001.md#ll18-u001) | Published normal crossed products and finite-index actual closures, with the nonnormal and infinite-index descent boundaries. |
 | [PP90/Yin_U001](PP90/Yin_U001.md#pp90-u001) | First-page algebraic-element bound, its finite-class nilpotent consequence and its distinction from the Bass all-class theorem; no proof audit. |
 | [Bas76/Yin_U001](Bas76/Yin_U001.md#bas76-u001) | Universal-trace conventions, complete Proposition 8.6 inspection and the scalar linear-group nilpotent application; general condition (C) remains outside the proof verdict. |

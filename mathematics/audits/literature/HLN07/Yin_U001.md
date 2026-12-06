@@ -34,3 +34,11 @@ The displayed result does not assert a minimum over arbitrary positive matrix tr
 
 The source is therefore relevant to the [signed Schur exploration](../../../ledger/Yin_L_F0032_v1.md), but that record's exact free-probability equality and global comparison require their own proof.
 No general completely positive covariance adaptation, nonzero pseudo-covariance extension, full-paper audit or novelty conclusion follows from this reading.
+
+## Published-layout statement and hypotheses
+
+A separate selected reading used the [published-layout author copy](https://ligm.univ-eiffel.fr/~whachem/AAP0223.pdf), with Assumptions A1–A3 on pp. 879–880 and Section 4, Theorem 4.1 and equation (4.3), on pp. 891–892.
+The recorded hypotheses are real iid centered entries with unit variance and a finite \(4+\epsilon\) moment, a bounded variance profile, uniformly bounded row and column Euclidean norms of the deterministic shift, and an aspect-ratio limit.
+The theorem approximates a normalized expected logarithmic determinant through deterministic resolvent equations; equation (4.3) contains finite logarithmic determinants and a covariance correction at those equations.
+This is statement and hypothesis reading, not an audit of the proof in Appendix C or a verification of applicability to arbitrary completely positive coefficient maps.
+The published page locators do not replace the separately inspected arXiv v3 locator above.

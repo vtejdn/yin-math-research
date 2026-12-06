@@ -100,7 +100,7 @@ Preserve the distinction between the trace of the kernel projection and the mass
 Use the established lowercase b notation, synchronized provenance and citations.
 Mathematical, definition/citation and build reviews apply only to the manuscript revisions and scopes recorded for them; the writing edits in this selection are not covered by those reviews.
 The main-theorem proof in Section 3 stays logically independent of these applications and of the Speicher comparison.
-Selection for writing does not settle literature priority; the limited related-literature inspection in C_F0170 remains limited.
+Selection for writing does not settle literature priority; the contextual literature inspection in C_F0170 retains its limited scope.
 No new Claim decision, project Role or Task completion decision is implied by this plan.
 
 <a id="intro-result-organization"></a>
@@ -127,7 +127,8 @@ Distinguish rotation invariance from the cumulant structure from the variational
 
 ## Contextual Literature Placement
 
-Incorporate all substantive connections identified by the [manuscript-order literature assessment](related-literature/readme.md), including existing citations whose mathematical role needs explanation.
+Preserve all substantive contextual connections integrated in the current manuscript, as identified by the [citation map](citation.md), including explanations of existing citations' mathematical roles.
+The [contextual literature findings](literature-seek.md) retain the bounded search conclusions and optional uncited leads.
 Preserve the manuscript's section structure and flow.
 State a short connection beside the relevant definition, result or proof step; use a nearby remark when an explicit comparison requires more space.
 Do not move these explanations to a new appendix.

@@ -11,6 +11,8 @@ The passage explains that this function is geodesically convex and, for positive
 It also relates an attained capacity minimizer to scaling the coefficient tuple into doubly stochastic form.
 Theorem M1, printed p. 3, is explicitly labelled informal and describes the algorithmic capacity approximation.
 The selected reading checked these statements and the surrounding definitions; it did not audit the algorithmic proofs or establish complexity bounds for a new problem.
+Selected reading also covered Section 3.1, Definitions 3.3–3.5 and Proposition 3.6, for the scaling and orbit-norm formulations in the same full preprint.
+The scaling context allows independent left and right factors and must be distinguished from restricting a tuple to common positive congruences.
 
 The source connects homogeneous capacity, positive-definite geodesics, operator scaling and noncommutative optimization.
 Its geodesic convexity concerns the homogeneous capacity function.

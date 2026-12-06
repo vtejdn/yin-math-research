@@ -13,12 +13,10 @@ Actual external citation uses and their source-evidence links are recorded in [c
 The [Hexagon submission choices](conventions.md#hexagon-submission-choices) record the selected classifications, CC0 1.0 Universal license, and Yin's declarations about generation using OpenAI Astra and human checking and understanding.
 The disclosure in the abstract and at the beginning of the introduction identifies the model; the introduction states the author's own checking status and invites feedback and collaboration.
 
-The [contextual literature assessment](related-literature/readme.md) examines the manuscript in order for external mathematical connections beyond the indispensable proof inputs.
-Its inventory covers the 29 numbered statements of the earlier revision and its substantial unnumbered arguments in manuscript order.
-Yin authorized incorporating all substantive connections from that assessment.
-The current manuscript develops them at the corresponding definitions, proofs and nearby remarks; its bibliography uses the canonical source entries.
-The [citation map](citation.md) identifies the passages used for each comparison.
-Contextual comparisons retain their stated hypothesis and reading boundaries.
+The [contextual literature findings](literature-seek.md) retain the selective search scope, bounded findings and useful uncited leads beyond the indispensable proof inputs.
+The current manuscript develops Yin's authorized substantive comparisons at the corresponding definitions, proofs and nearby remarks; its bibliography uses the canonical source entries.
+The [citation map](citation.md) identifies the passages actually used for each comparison.
+Contextual comparisons retain their stated hypothesis and reading boundaries; optional search leads do not require further citations.
 
 ## Documents and Scope
 
