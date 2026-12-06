@@ -4,8 +4,8 @@
 Throughout this section $a_j=a_j^*$ for $1\le j\le n$.
 We write
 \[
- T=\sum_j a_j\otimes s_j=T^*,\qquad
- \eta(x)=\sum_j a_jxa_j,\qquad S=a_0+T,
+ T:=\sum_j a_j\otimes s_j=T^*,\qquad
+ \eta(x)=\sum_j a_jxa_j,\qquad S=a_0+T.
 \]
 For the formula for $S=a_0+T$, we also assume $a_0=a_0^*$.
 The same positive-cone minimization will give a formula for $T-iD$, with $D>0$, and supply the global comparison needed for a strict Hilbert--Schmidt formula for $S$.
@@ -136,6 +136,8 @@ Here selfadjointness permits the same positive factor on both sides; the display
 \subsection{The strict Hilbert--Schmidt formula}
 We now prove Proposition~\ref{prop:hs-formula}.
 The domain $\mathcal B_\eta$ in \eqref{eq:hs-domain} is nonempty, since large scalar multiples of $1_m$ belong to it.
+The change of variables in Lemma~\ref{lem:hs-coordinates} matches the determinant factors, but not generally the quadratic corrections.
+The pointwise comparison in Proposition~\ref{prop:hs-comparison} bounds the Hilbert--Schmidt infimum above by the general infimum, while the global bound in Lemma~\ref{lem:hs-global} yields the reverse inequality.
 
 \begin{remark}[The strict domain]\label{rem:hs-strict-domain}
 Speicher's public discussion \cite{Spe26} displays the affine determinant proposal and attributes both the proposal and a claimed proof to ChatGPT.
@@ -235,8 +237,12 @@ Thus $A,D\ge\id$ and
 \begin{equation}\label{eq:hs-block-identity}
  B(D+\id)^{-1}B^*=A-\id.
 \end{equation}
-The operator $K+\Psi J$ is positive definite.
-Indeed it is a congruence of $\mathcal T_b$, whose real quadratic form is bounded below by $\Tr(Y^*Yb^{-1})$ in the proof of Theorem~\ref{thm:main}.
+The real-linear map $\mathcal P(X):=c^{-1/2}Xc^{-1/2}$ is selfadjoint and invertible for the real Hilbert--Schmidt inner product, and
+\[
+ K+\Psi J=\mathcal P\,\mathcal T_b\,\mathcal P.
+\]
+By \eqref{eq:quadratic-lower-bound}, the real quadratic form of $\mathcal T_b$ is bounded below by $\Tr(Y^*Yb^{-1})$.
+This congruence makes $K+\Psi J$ positive definite.
 Its Schur complement is therefore
 \[
  F:=A+\Psi_+-B(D-\Psi_-)^{-1}B^*>0.

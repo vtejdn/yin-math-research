@@ -11,7 +11,7 @@ This work was motivated by a question posed by Roland Speicher in his blog \cite
 It is also an experiment in doing mathematics with AI.
 \medskip
 
-The Fuglede--Kadison determinant extends the absolute determinant of a finite matrix to operators in a finite tracial von Neumann algebra.
+The Fuglede--Kadison determinant extends the normalized absolute determinant of a finite matrix to operators in a finite tracial von Neumann algebra.
 For a matrix-valued semicircular element with zero mean, Mai and Speicher \cite[Theorem 1.2]{MS24} express this determinant through the capacity of a completely positive map determined by the coefficients.
 A deterministic term changes the question substantially.
 Such terms arise in particular when one studies the determinant of $T-zI$ as a function of the spectral parameter $z$.
@@ -137,7 +137,7 @@ At zero constant term, $Z_b=0$ for every trial, and
  \inf_{b>0}\frac{\det(1_m+\eta(b))}{\det b}=\Cap(\eta).
 \end{equation}
 For the lower bound, use $1_m+\eta(b)\ge\eta(b)$ and determinant monotonicity.
-Conversely, for every fixed $c>0$, the substitution $b=tc$ gives
+Conversely, for every fixed $c>0$, substituting $b=tc$ and letting $t\rightarrow\infty$ gives
 \[
  \frac{\det(1_m+\eta(tc))}{\det(tc)}
    =\frac{\det(t^{-1}1_m+\eta(c))}{\det c}
@@ -204,7 +204,7 @@ Section~\ref{sec:positive} proves the theorem and relates $q$ to the minimizer $
 Section~\ref{sec:ordered-minmax} gives ordered min--max formulas for scalar pencils, commuting coefficients and isotropic covariance, and a separate matrix formula when $\eta$ is strictly positive as a Hilbert--Schmidt operator.
 
 \subsection{Consequences for Brown measure}
-Let $T:=a_0+\sum_j a_j\otimes s_j$.
+For arbitrary complex coefficient matrices, let $T:=a_0+\sum_j a_j\otimes s_j$.
 The Brown measure $\mu_T$ is the probability measure whose logarithmic potential is $u(z):=\log\Delta(T-z1_m)$; the precise convention is recalled in Section~\ref{sec:spectral}, following \cite[Chapter 11, Section 9]{MS17}.
 Spectral shifts in Theorem~\ref{thm:main} therefore give $u$ and the spectral criterion
 \[

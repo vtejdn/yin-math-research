@@ -419,7 +419,8 @@ Under $\rho=0$, the further eigenvalue-count identity follows from the finite-di
 
 \subsection{Density from the variational optimizer}
 \label{subsec:brown-density}
-To differentiate the minimum value, we first prove that the Hessian at the minimizer is positive definite, using a positive matrix regularizer.
+We first compute the density of the regularized Brown measure for $\varepsilon>0$; the passage to $\mu_T$ below is weak convergence.
+To differentiate the minimum value, we prove that the Hessian at the minimizer is positive definite, using a positive matrix regularizer.
 All gradients and Hessians with respect to $b$ are taken on the real Hilbert space of Hermitian matrices with pairing $\langle k,l\rangle:=\Tr(kl)$.
 
 % Proof input: Yin_L_F0041, including the matrix-regularizer proof.
@@ -431,7 +432,8 @@ For every $D\in M_m(\C)$ with $D>0$,
  =\frac1{2m}\min_{b>0}\{\mathcal V_a(b)+\Tr(Db)\}.
 \end{equation}
 Its unique minimizer is $b_D=E_m((S^*S+D)^{-1})$.
-The real Hessian $\mathfrak H_D:=D_b^2\mathcal V_a(b_D)$ is positive definite, and its inverse is the completely positive map
+The real Hessian $\mathfrak H_D:=D_b^2\mathcal V_a(b_D)$ is positive definite.
+Its inverse on Hermitian matrices extends complex-linearly to a completely positive map on $M_m(\C)$ given by
 \begin{equation}\label{eq:brown-inverse-hessian}
  \mathfrak H_D^{-1}(k)
  =E_m((S^*S+D)^{-1}k(S^*S+D)^{-1}).
@@ -608,9 +610,9 @@ Its normalized trace recovers interval masses and atoms by \eqref{eq:stieltjes-i
 For a selfadjoint operator the Brown measure equals its scalar spectral measure on the real line \cite[Chapter 11, p.~270]{MS17}, and faithfulness identifies its support with the spectrum.
 The gap criterion in Section~\ref{subsec:gap-tools} therefore applies directly.
 
-For isotropic covariance $\eta(b)=\sigma\tr_m(b)1_m$, Proposition~\ref{prop:minmax-isotropic} reduces the calculation to two real variables.
+When $a_0,\ldots,a_n$ are selfadjoint and $\eta(b)=\sigma\tr_m(b)1_m$ with $\sigma>0$, Proposition~\ref{prop:minmax-isotropic} reduces the calculation to the two real variables $p,q$.
 The density of the spectral measure of $T$ is $q(X^{-1}(x))/(\pi\sigma)$, as stated in \eqref{eq:minmax-isotropic-density}.
-This one-dimensional density and the planar densities in Proposition~\ref{prop:brown-radial-details} refer to their respective hypotheses.
+This is a spectral density on the real line, rather than a planar Brown density; the planar densities in Proposition~\ref{prop:brown-radial-details} apply under their respective hypotheses.
 
 For a scalar circular variable of variance $v>0$, put $\eta(b)=vb$ and $\rho=0$.
 In \eqref{eq:brown-radial-envelope}, the substitution $t=v+b^{-1}>v$ gives

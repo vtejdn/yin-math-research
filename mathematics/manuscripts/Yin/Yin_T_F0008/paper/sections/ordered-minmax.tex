@@ -289,7 +289,22 @@ The scalar Hadamard unitary diagonalizes the two-by-two block pattern and gives
   -i\varepsilon\begin{pmatrix}D&0\\0&D\end{pmatrix}
   -\Xi(\mathcal G),\qquad \operatorname{Im}\mathcal G>0.
 \end{equation}
-Congruence by $\operatorname{diag}(D^{-1/2},D^{-1/2})$, and adjunction if needed to use the upper half-plane convention, reduce this equation to the uniqueness argument of Section~\ref{sec:dyson}.
+Put $\mathbb D:=\operatorname{diag}(D,D)$ and $A:=\left(\begin{smallmatrix}0&u\\u&0\end{smallmatrix}\right)$, and define
+\[
+ \begin{gathered}
+ \widehat G:=-\mathbb D^{1/2}\mathcal G\mathbb D^{1/2},\qquad
+ \widehat A:=\mathbb D^{-1/2}A\mathbb D^{-1/2},\\
+ \widehat\Xi(X):=\mathbb D^{-1/2}
+   \Xi(\mathbb D^{-1/2}X\mathbb D^{-1/2})\mathbb D^{-1/2}.
+ \end{gathered}
+\]
+Then \eqref{eq:minmax-auxiliary-dyson} becomes
+\[
+ \widehat G^{-1}=i\varepsilon1_{2m}-\widehat A-\widehat\Xi(\widehat G),
+ \qquad \operatorname{Im}\widehat G<0.
+\]
+The matrix $\widehat A$ is selfadjoint, and $\widehat\Xi$ has selfadjoint Kraus matrices obtained from those of $\Xi$ by congruence with $\mathbb D^{-1/2}$.
+The uniqueness argument of Section~\ref{sec:dyson} therefore applies.
 Thus $\mathcal G$, and hence the maximizing $v=v_\varepsilon(u)$, is unique.
 The auxiliary equation proves uniqueness; it does not restrict the freely chosen trial variables in \eqref{eq:minmax-matrix}.
 The equation for $v_\varepsilon(u)$ is also the case of \cite[Proposition 3.1 and Remark 3.2]{Bel15} with the source variables $X=0$ and $q=\varepsilon D$.

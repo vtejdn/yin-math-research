@@ -55,14 +55,14 @@ Continuity then shows that $\mathcal F_\varepsilon$ attains a global minimum in 
 
 \subsection{Critical points and the resolvent solution}
 We now identify every critical point of $\mathcal F_\varepsilon$.
-In this subsection $Y=Y_{\varepsilon,c}$.
+Fix a critical point $c>0$ of $\mathcal F_\varepsilon$, and put $Y:=Y_{\varepsilon,c}$.
 Differentiating the maximum in \eqref{eq:inner-maximum} requires only the explicit $c$-derivative: the derivative with respect to $Y$ vanishes at its maximizer.
 Put
 \begin{equation}\label{eq:auxiliary-P}
  P:=C^{-1}-Yc^{-1}Y^*.
 \end{equation}
 This matrix is initially only known to be selfadjoint.
-Differentiating \eqref{eq:regularized-objective} in every selfadjoint direction gives
+The vanishing first variation of \eqref{eq:regularized-objective} in every selfadjoint direction gives
 \begin{equation}\label{eq:regularized-critical}
  c^{-1}=1_m+\eta^*(P)+c^{-1}Y^*CYc^{-1}.
 \end{equation}
@@ -251,7 +251,7 @@ Passing to the limit in \eqref{eq:scaled-minimum} and using continuity of $\math
 Continuity of $\mathcal T_b^{-1}(a_0)$ gives $Z_{b_*}=E_m((S^*)^{-1})$.
 
 Every attained minimum lies in the open positive cone and is a critical point of the smooth real function $\mathcal V$.
-This also applies to the expression minimized in \eqref{eq:main-determinant}, which equals $\exp(\mathcal V(b)/(2m))$ for every $b>0$.
+The expression inside the infimum in \eqref{eq:main-determinant} is $\exp((\mathcal V(b)+m)/(2m))$, so it has exactly the same minimizers and critical points as $\mathcal V$.
 The preceding subsection has shown that every critical point forces invertibility.
 It also determines that critical point uniquely: once $S$ is invertible, the continued matrix Cauchy transform satisfies
 \[
