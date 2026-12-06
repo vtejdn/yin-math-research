@@ -2,10 +2,9 @@
 
 Author: Yin.
 
-Search and reading date: 2026-10-10.
 Scope: Corollary 1.7, Proposition 1.8 and every named result and substantial unnumbered discussion in Section 7 of the current [manuscript](../paper/sections/spectral.tex).
 This is a selective related-literature assessment, not a novelty assessment, a source intake, or an independent proof audit.
-Existing TeX, bibliography entries, registry records and fixed mathematical materials are unchanged.
+This assessment does not change existing TeX, bibliography entries, registry records or fixed mathematical materials.
 
 The purpose is to explain direct and indirect mathematical connections beyond indispensable proof inputs.
 A source's usefulness for comparison does not make it a premise of the manuscript's proof.
@@ -78,7 +77,7 @@ The proof uses the main formula to obtain monotonicity along rays, then factors 
 
 **Writing value and boundary.**
 This is a good place to explain what kind of atom information is being obtained: a location restriction, without atom weights or a claim that every allowed location is occupied.
-No exact external theorem proving this whole proposition under precisely its arbitrary-coefficient hypotheses was verified in this bounded search.
+No exact external theorem proving this whole proposition under precisely its arbitrary-coefficient hypotheses was verified.
 That statement is a search limit, not evidence of novelty.
 Do not add a theorem citation that only treats selfadjoint polynomials as if it proves this nonnormal statement.
 
@@ -140,7 +139,7 @@ The deformed commutative-base setting of [Alt--Kruger, deformed circular element
 Do not import disk-filling or support-equals-spectrum conclusions from these more structured settings.
 The companion random-matrix result concerns specified consecutive limits and assumptions, not arbitrary matrix-coefficient pencils.
 
-### Proposition 7.5: resolvent equation with a strict spectral-radius condition
+### Proposition 7.6: resolvent equation with a strict spectral-radius condition
 
 **Content.**
 Bounded invertibility is equivalent to a finite matrix equation together with `r(Psi_g)<1`.
@@ -159,13 +158,13 @@ The Kronecker source remains a lower-priority discovery until its exact applicab
 
 **Explicit overlap, calculated from the manuscript's maps.**
 Assume `rho=0`.
-If `a_0=diag(a_i)` and `eta(x)=diag(sum_j s_ij x_jj)`, then for `z` outside `spec(a_0)` the map in Corollary 7.6 has diagonal range, and its restriction to diagonal matrices is `D_(|a_i-z|^-2) S`, where `(S v)_i=sum_j s_ij v_j`.
+If `a_0=diag(a_i)` and `eta(x)=diag(sum_j s_ij x_jj)`, then for `z` outside `spec(a_0)` the map in Corollary 7.7 has diagonal range, and its restriction to diagonal matrices is `D_(|a_i-z|^-2) S`, where `(S v)_i=sum_j s_ij v_j`.
 It vanishes on matrices with zero diagonal, so its nonzero eigenvalues and spectral radius are exactly those of this restriction.
 Thus the manuscript's spectral-radius test reduces to the familiar variance-profile test in this overlap.
 The diagonal assumptions alone do not imply `rho=0`.
 This elementary identification does not transfer the other paper's support or density theorem beyond its assumptions.
 
-### Corollary 7.6: contour mass, exterior determinant and deterministic eigenvalue count
+### Corollary 7.7: contour mass, exterior determinant and deterministic eigenvalue count
 
 **Content.**
 A contour in the resolvent set gives Brown mass by integrating the trace of the expected resolvent.
@@ -180,7 +179,7 @@ Emphasize that the contour integral computes a spectral-cluster mass.
 The multiple-of-`1/m` conclusion here follows from the deterministic argument principle under `rho=0`; it is not an unconditional Brown-atom quantization theorem.
 This distinction is especially important if [SS15](#ss15) is cited nearby.
 
-### Lemma 7.7: positive matrix regularizer and inverse Hessian
+### Lemma 7.10: positive matrix regularizer and inverse Hessian
 
 **Content.**
 An arbitrary positive coefficient-algebra regularizer preserves the variational representation.
@@ -196,7 +195,7 @@ Retain its self-contained proof.
 If an optimization reference is included, use it for the general mechanism, without attributing this lemma to a convex-optimization theorem.
 Positive Hessian at the optimizer does not establish global convexity of the manuscript's functional.
 
-### Proposition 7.8: density through optimizer derivatives and Hessians
+### Proposition 7.11: density through optimizer derivatives and Hessians
 
 **Content.**
 The envelope derivative recovers the regularized Cauchy transform.
@@ -212,7 +211,7 @@ Present the Hessian formula as an expression for an already defined regularized 
 The other sources' nonzero circular covariance supplies regularization assumptions not present for arbitrary coefficients here.
 Do not infer existence of a limiting planar density from positivity at every positive regularizer.
 
-### Unnumbered linearized Dyson comparison after Proposition 7.8
+### Unnumbered linearized Dyson comparison after Proposition 7.11
 
 **Content.**
 A linearized Dyson equation recovers the same first and second potential derivatives as the optimizer method.
@@ -260,7 +259,7 @@ The scalar Hessian expression becomes an explicit positive approximate point mas
 **Worth connecting.**
 [Belinschi--Sniady--Speicher](#bss18), Section 2.1.6, supplies sufficient regularization context.
 A separate external citation for the elementary polar integral is unnecessary.
-Its main role is internal verification of Proposition 7.8.
+Its main role is internal verification of Proposition 7.11.
 
 ## Source notes and verification boundaries
 
@@ -358,7 +357,7 @@ No local law, finite-size rate, or theorem applicability to arbitrary coefficien
 Serban T. Belinschi, Piotr Sniady and Roland Speicher, *Eigenvalues of non-Hermitian random matrices and Brown measure of non-normal operators: Hermitian reduction and linearization method* (2018), [publisher](https://doi.org/10.1016/j.laa.2017.09.024), [public preprint](https://arxiv.org/pdf/1506.02017).
 Cited in the current manuscript as BSS18; the repository key BSS17 denotes an unrelated two-projection paper and must not be reused.
 Directly read Sections 2.1.5--2.1.6, (7)--(11), preprint pp.6--8, and the primary publisher abstract.
-The regularized Cauchy transform, positivity of regularized Brown measures and weak convergence are direct background for Proposition 7.8.
+The regularized Cauchy transform, positivity of regularized Brown measures and weak convergence are direct background for Proposition 7.11.
 Hermitization, subordination and linearization provide the computational comparison.
 The manuscript's additional representation uses its own variational optimizer and Hessian.
 No general random-matrix eigenvalue-convergence theorem is inferred from convergence of star moments.
@@ -370,7 +369,7 @@ Ping Zhong, *Brown measure of the sum of an elliptic operator and a free random 
 Registered as Zho26 and cited in the current manuscript.
 Directly read Theorem 4.2 and its proof, printed pp.28--30.
 For scalar free circular addition it gives a density in the positive subordination region, with a positive two-resolvent term and an implicit-derivative term.
-This is a useful methodological comparison to Proposition 7.8, under different structural assumptions.
+This is a useful methodological comparison to Proposition 7.11, under different structural assumptions.
 The source's Theorem 4.3 cites the stronger global bound from BYZ; cite that original source for the bound.
 Publication identity beyond the inspected preprint was not fully reconciled.
 
@@ -389,7 +388,7 @@ The current manuscript must separately verify scalar freeness before invoking th
 Stephen Boyd and Lieven Vandenberghe, *Convex Optimization* (2004), [authors' book page](https://web.stanford.edu/~boyd/cvxbook/), [authors' slides](https://web.stanford.edu/~boyd/cvxbook/bv_cvxslides.pdf).
 Registered as BV04 and cited in the current manuscript.
 The slide on partial minimization, PDF p.67, was directly inspected: eliminating a quadratic variable produces a Schur complement.
-The initial book-PDF retrieval failed; the coordinating reader subsequently obtained the [author-hosted UCLA copy](https://www.seas.ucla.edu/~vandenbe/cvxbook/bv_cvxbook.pdf) and read Appendix A.5.5, printed pp.650--651, as recorded in [the min--max analysis](minmax.md).
+The initial book-PDF retrieval failed; the [author-hosted UCLA copy](https://www.seas.ucla.edu/~vandenbe/cvxbook/bv_cvxbook.pdf) was read for Appendix A.5.5, printed pp.650--651, as recorded in [the min--max analysis](minmax.md).
 This is indirect conceptual background for (7.27), not verification of the exact nonlinear optimizer Hessian formula, and not evidence that the manuscript functional is jointly convex.
 Low-priority optional citation; the current proof is already short and self-contained.
 
@@ -399,10 +398,10 @@ Johannes Alt, Laszlo Erdos, Torben Kruger and Yuriy Nemish, *Location of the spe
 Absent from the manuscript and not found in the scoped registry search.
 Only the primary abstract/record was obtained; PDF retrieval did not provide readable theorem text.
 It is a plausible connection between structured block matrices, the matrix Dyson equation and spectral exclusion.
-Record as a lead requiring exact-theorem inspection, not a ready citation for Proposition 7.5's equivalence.
+Record as a lead requiring exact-theorem inspection, not a ready citation for Proposition 7.6's equivalence.
 No specific result number is adopted from search snippets.
 
-## Original editorial priorities
+## Editorial priorities
 
 1. Add the precise kernel-versus-Brown-atom comparison from ACSY24 near (7.11).
 2. Add Belinschi--Sniady--Speicher near the regularized density and linearized-Dyson discussion.

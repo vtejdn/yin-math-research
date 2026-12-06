@@ -4,7 +4,7 @@ author: Yin
 
 # Related literature for the general formula and its proof
 
-This is a manuscript-specific analysis of optional contextual citations, read on 2026-10-10.
+This is a manuscript-specific analysis of optional contextual citations.
 It covers Definitions 1.1 and 1.2, Theorem 1.3, Definition 2.1, and the unnumbered arguments in Sections 2 and 3 of the current [introduction](../paper/sections/introduction.tex), [preliminaries](../paper/sections/dyson.tex), and [main proof](../paper/sections/main-proof.tex).
 The comparison formulas and Brown-measure applications have separate analyses.
 
@@ -122,10 +122,10 @@ In Lemma 5.5's forward proof, the displayed equality for \(R-\phi(R)\) should be
 ## Additional lead with lower verification depth
 
 **Johannes Hoffmann, Tobias Mai and Roland Speicher, _Computing the Noncommutative Inner Rank by Means of Operator-Valued Free Probability Theory_, [publisher DOI](https://doi.org/10.1007/s10208-024-09684-5).**
-The primary publisher's indexed Section 4.4 and Lemma 4.6 were inspected in the public search result.
+Only the publisher's indexed Section 4.4 and Lemma 4.6, as shown in a public search result, were inspected.
 The lemma controls small spectral mass through a Fuglede–Kadison determinant under its stated selfadjoint and zero-kernel hypotheses.
 This provides an indirect computational interpretation of determinant estimates.
-Full publication-year/version metadata and the complete proof were not checked in this pass; an attempted additional arXiv open failed.
+Full publication-year/version metadata and the complete proof have not been checked, and the arXiv version was not accessible.
 Keep this as a follow-up lead rather than a citation-ready theorem comparison.
 Do not infer a spectral gap from the logarithmic small-mass estimate.
 

@@ -66,7 +66,7 @@ Source evidence: [Bel15 source record](../../../audits/literature/Bel15/readme.m
 
 | TeX use | Citation locator | Application and boundary |
 | --- | --- | --- |
-| `paper/sections/ordered-minmax.tex`, matrix minimax argument following `prop:minmax-matrix` | `\cite[Proposition 3.1 and Remark 3.2]{Bel15}` | Identifies the positive inner equation as a subordination specialization with source \(X=0\) and \(q=\varepsilon D\); the source's \(q\) is not the manuscript's variable \(q\), and no determinant minimization is imported. |
+| `paper/sections/ordered-minmax.tex`, matrix minimax argument following `thm:minmax-matrix` | `\cite[Proposition 3.1 and Remark 3.2]{Bel15}` | Identifies the positive inner equation as a subordination specialization with source \(X=0\) and \(q=\varepsilon D\); the source's \(q\) is not the manuscript's variable \(q\), and no determinant minimization is imported. |
 
 ## `Bia97`
 
@@ -98,8 +98,8 @@ Source evidence: [BV04 source record](../../../audits/literature/BV04/readme.md)
 
 | TeX use | Citation locator | Application and boundary |
 | --- | --- | --- |
-| `paper/sections/ordered-minmax.tex`, `prop:minmax-matrix` reduced-Hessian argument | `\cite[Appendix A.5.5]{BV04}` | Attributes the Schur elimination step for the Hessian after maximizing the auxiliary variable; positivity and global strict convexity are proved locally. |
-| `paper/sections/ordered-minmax.tex`, `prop:minmax-square-completion` | `\cite[Example 3.22]{BV04}` | Attributes finite-dimensional quadratic conjugacy for the positive coefficient operator; the operator's positivity is checked in the manuscript. |
+| `paper/sections/ordered-minmax.tex`, `thm:minmax-matrix` reduced-Hessian argument | `\cite[Appendix A.5.5]{BV04}` | Compares the reduced Hessian with the Schur complement obtained by eliminating the maximizing variable; positivity and global strict convexity are proved locally. |
+| `paper/sections/ordered-minmax.tex`, `rem:minmax-square-completion` | `\cite[Example 3.22]{BV04}` | Attributes finite-dimensional quadratic conjugacy for the positive coefficient operator; the operator's positivity is checked in the manuscript. |
 
 ## `BYZ24`
 
@@ -241,7 +241,7 @@ Source evidence: [Pop03 source record](../../../audits/literature/Pop03/readme.m
 
 | TeX use | Citation locator | Application and boundary |
 | --- | --- | --- |
-| `paper/sections/dyson.tex`, strict Stein criterion | `\cite[Lemma 5.5 and Theorem 5.9]{Pop03}` | Supplies the positive-map strict-defect/spectral-radius criterion; the manuscript's finite-dimensional conjugation and Neumann-series application is stated locally. |
+| `paper/sections/dyson.tex`, strict Stein criterion | `\cite[Lemma 5.5 and Theorem 5.9]{Pop03}` | Points to the positive-map strict-defect criterion for its relation to similarity to a strict contraction; the manuscript's finite-dimensional conjugation and Neumann-series application is stated locally. |
 
 ## `SH15`
 
@@ -253,14 +253,14 @@ Source evidence: [SH15 source record](../../../audits/literature/SH15/readme.md)
 
 ## `Spe26`
 
-Source evidence: [Spe26-U001](../../../audits/literature/Spe26/Yin_U001.md#spe26-u001) records the public discussion and its exact candidate-expression limits; no proof is attributed to that post.
+Source evidence: [Spe26-U001](../../../audits/literature/Spe26/Yin_U001.md#spe26-u001) records the public discussion and its exact candidate-expression limits; the post attributes a claimed proof to ChatGPT and gives neither a proof nor a proof link.
 
 | TeX use | Citation locator | Application and boundary |
 | --- | --- | --- |
 | `paper/sections/introduction.tex`, opening motivation | `\cite{Spe26}` | Attributes the motivating question about extending the centered determinant formula to arbitrary mean to the public blog post. |
-| `paper/sections/introduction.tex`, opening of “Other variational descriptions” | `\cite{Spe26}` | Attributes the candidate strict-domain Hilbert–Schmidt formula to the public discussion, not a proof. |
+| `paper/sections/introduction.tex`, opening of “Other variational descriptions” | `\cite{Spe26}` | Attributes the candidate strict-domain Hilbert–Schmidt formula as displayed in the public discussion; the post gives no proof or proof link. |
 | `paper/sections/imaginary-hs.tex`, positive-matrix formula discussion | `\cite{Spe26}` | Identifies the public candidate expression discussed before the local proof. |
-| `paper/sections/imaginary-hs.tex`, `rem:hs-strict-domain` | `\cite{Spe26}` | Attributes only the proposed expression; the manuscript records the undefined inverse on the nonstrict domain and proves its strict version. |
+| `paper/sections/imaginary-hs.tex`, `rem:hs-strict-domain` | `\cite{Spe26}` | Attributes only the candidate expression displayed in the post; the manuscript records the undefined inverse on the nonstrict domain and proves its strict version. |
 
 ## `Zho26`
 

@@ -213,7 +213,7 @@ Its inverse $K:=\eta^{-1}$ is a positive definite selfadjoint operator on Hilber
 \begin{remark}[Isotropic covariance and Hilbert--Schmidt positivity]\label{rem:minmax-domains}
 For $m>1$, the isotropic covariance in \eqref{eq:minmax-isotropy} vanishes on every traceless matrix.
 It is therefore not invertible as an operator on matrix space and does not satisfy \eqref{eq:minmax-hs-assumption}.
-Thus Theorem~\ref{prop:minmax-matrix} does not include the isotropic case of Proposition~\ref{prop:minmax-isotropic} when $m>1$.
+Thus Theorem~\ref{thm:minmax-matrix} does not include the isotropic case of Proposition~\ref{prop:minmax-isotropic} when $m>1$.
 On the other hand, this isotropic map satisfies the order-flatness condition of \cite[Assumption A1]{AEK19}, since its value on $b\ge0$ is exactly $\sigma\tr_m(b)1_m$.
 Order flatness therefore does not imply strict positivity on Hilbert--Schmidt space.
 \end{remark}
@@ -225,7 +225,7 @@ For $u=u^*$ and $v\ge0$, define
 \end{equation}
 with value $-\infty$ when $u+iv$ is singular.
 
-\begin{theorem}\label{prop:minmax-matrix}
+\begin{theorem}\label{thm:minmax-matrix}
 Let $S=a_0+\sum_j a_j\otimes s_j$, with all $a_j=a_j^*$, including $a_0$, and assume \eqref{eq:minmax-hs-assumption}.
 Then
 \begin{equation}\label{eq:minmax-matrix}
@@ -367,7 +367,7 @@ This proves \eqref{eq:minmax-matrix} and all its attainment claims.
 \end{proof}
 
 In the centered case $a_0=0$, the function $u\mapsto\max_{v\ge0}\mathcal H_0(u,v)$ is even, so convexity places a minimum at $u=0$.
-Consequently Theorem~\ref{prop:minmax-matrix} gives
+Consequently Theorem~\ref{thm:minmax-matrix} gives
 \begin{equation}\label{eq:minmax-matrix-centered}
 \begin{split}
  &\max_{v>0}\left\{\log\det v-\tfrac12\Tr(vK(v))\right\}\\
@@ -408,7 +408,7 @@ The final inequality follows by comparison with $\tau\log(s^2)=-1$.
 Thus deleting \eqref{eq:minmax-hs-assumption} changes the variational value, not just the proof of convexity.
 Like the scalar formula, the matrix identity maximizes in $v$ first and then minimizes in $u$; it does not assert a global saddle point or an interchange of extrema.
 
-\begin{remark}\label{prop:minmax-square-completion}
+\begin{remark}\label{rem:minmax-square-completion}
 There is also an ordered form of the strict Hilbert--Schmidt formula which does not require an inverse covariance.
 For $b>0$, let $c_b$ be the positive definite matrix defined in \eqref{eq:hs-balanced-scale}.
 Since $\mathcal C_{c_b}+\eta$ is positive definite on Hermitian matrices, quadratic conjugacy, as in \cite[Example 3.22]{BV04}, gives

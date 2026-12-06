@@ -1,4 +1,4 @@
-# Affine-Capacity Manuscript Conventions
+# Affine Semicircular Determinant Manuscript Conventions
 
 ### Yin_T_F0008: Covariance Argument
 
@@ -19,7 +19,7 @@ Once a trial \(b\) is fixed, use \(x\) for a separate dummy argument of an auxil
 Actual evaluations such as \(\eta(c)\), \(\eta^*(P)\), \(\rho(Z_b^*)\) and \(\Theta(G)\) retain their mathematical operands; the source does not make every operand the same variable.
 
 Follow MS24 in writing the covariance adjoints \(\eta^*,\rho^*\), the block arguments \(b_{ij}\), identity matrices \(1_m,1_{2m}\), and the trace distinction \(\operatorname{tr}_m=\operatorname{Tr}_m/m\).
-Keep the user's existing \(\Delta_m\) convention for the normalized finite determinant.
+Keep the existing \(\Delta_m\) convention for the normalized finite determinant.
 Coefficients \(a_j\), semicircular variables \(s_j\), and pencils/operators \(S,T\) already follow the source.
 Uppercase auxiliary matrix or transform names remain permitted where explicitly defined; MS24 itself uses a finite matrix \(B\) in its introduction.
 Its source-specific \(S^h,\eta^h\) do not require replacing Yin_T_F0008's general selfadjoint-pencil notation \(\mathscr H,\Theta\).
@@ -45,7 +45,7 @@ Apply this preference to current Yin_T_F0008 theorem summaries and subsequent ma
 <a id="yin_t_f0008-first-manuscript-selection"></a>
 ## Main Manuscript Results
 
-Combine Yin_C_F0126 and the attainment/unique-optimizer assertions of Yin_C_F0127 as the main theorem, present Yin_C_F0121 as the secondary theorem, put the Yin_C_F0119 eta-only counterexample in the introduction to motivate rho, and present Yin_C_F0123 as an application.
+Combine Yin_C_F0126 and the attainment/unique-optimizer assertions of Yin_C_F0127 as the main theorem, present Yin_C_F0121 as the secondary theorem, put the Yin_C_F0119 explicit scalar obstruction, which shows that \(a_0\) and \(\eta\) alone do not determine the affine determinant, in the introduction to motivate rho, and present Yin_C_F0123 as an application.
 The section plan below includes the selected further results.
 The [manuscript scope and provenance](readme.md#documents-and-scope) records their actual use.
 This selection does not itself extract reusable project lemmas or change Claim Role fields.
@@ -54,7 +54,7 @@ This selection does not itself extract reusable project lemmas or change Claim R
 ## Manuscript Section Plan
 
 Keep Yin_C_F0126/Yin_C_F0127 as the central theorem and Yin_C_F0121 as the secondary positive-pencil result.
-Organize the expanded paper as follows:
+Organize the paper as follows:
 
 1. Introduction.
 2. Preliminaries and the Dyson equation.
@@ -71,9 +71,9 @@ Isotropic covariance in dimension greater than one is not a special case of stri
 
 Use the existing lowercase b family for the general positive trial, with a separately defined lowercase c for the strict-domain variable in the comparison section.
 The [fixed quadratic energy-order bridge](../../../claims/Yin_C_F0182_v1.md#quadratic-energy-order) retains its actual author self-check scope.
-The parameterization now has its complete [C_F0164 proof home](../../../claims/Yin_C_F0164_v1.md#argument) and actual [internal self-review](../../../audits/reviews/Yin_R_F0175_v1.md#positive-cone-finding); no isolated independent review is asserted.
-The general determinant proof remains independent of the subsequent Speicher comparison.
-Preserve the distinction between the public proposal Spe26 and the private manuscript Spe26b in attribution.
+The parameterization has its complete [C_F0164 proof home](../../../claims/Yin_C_F0164_v1.md#argument) and actual [internal self-review](../../../audits/reviews/Yin_R_F0175_v1.md#positive-cone-finding); no isolated independent review is asserted.
+The general determinant proof remains independent of the Speicher comparison in Section 4.
+In attribution, keep the public discussion Spe26 distinct from the proof given in this manuscript.
 This selection changes no fixed mathematical Claim, review, Role or completed Task disposition.
 
 <a id="brown-application-plan"></a>
@@ -85,21 +85,21 @@ Record open manuscript problems in the [mathematical problem list](paper/review.
 | Planned subsection | Content and exposition | Responsible material and exact scope |
 | --- | --- | --- |
 | 7.1. Shifted potentials and spectral interpretation | Recall the normalized logarithmic potential of the Brown measure, the main variational formula for spectral shifts, and attainment as the full-spectrum criterion. Establish the interface used by all subsequent applications. | [C_F0123](../../../claims/Yin_C_F0123_v1.md), [C_F0126](../../../claims/Yin_C_F0126_v1.md), [C_F0127](../../../claims/Yin_C_F0127_v1.md). Retain the distinction between operator spectrum and support of the Brown measure. |
-| 7.2. Determinant lower bounds and atoms of the Brown measure | State short corollaries giving the uniform capacity lower bound, absence of atoms of the Brown measure at positive capacity for arbitrary constant term, and possible atom locations among the eigenvalues of the constant term without a capacity assumption. | [C_F0172, Sections 1--2](../../../claims/Yin_C_F0172_v1.md) and [C_F0171, Section 6](../../../claims/Yin_C_F0171_v1.md). Arbitrary complex coefficients; neither commutation nor rho=0 is assumed. Atomlessness alone does not imply planar absolute continuity. |
-| 7.3. Centered pencils with vanishing rho | Present one substantial proposition: the concave squared-radius envelope, radial cumulative mass from regularized minimizers, absolute continuity away from zero, the density bound, and the exact operator spectral disk. Add the positive-capacity corollary giving absolute continuity of the entire Brown measure. | [C_F0170, Sections 1--4](../../../claims/Yin_C_F0170_v1.md), using [C_F0172](../../../claims/Yin_C_F0172_v1.md) to exclude the remaining origin atom. Require zero constant term and rho=0; no flatness or irreducibility assumption. The proof does not identify the support of the Brown measure with the whole spectral disk. |
+| 7.2. Determinant lower bounds and atoms of the Brown measure | Prove the corollary stated in Section 1.4: the uniform capacity lower bound and absence of atoms of the Brown measure at positive capacity for arbitrary constant term. Also prove the atom-location proposition that Section 1.4 cites, which places every atom among the eigenvalues of the constant term without a capacity assumption. | [C_F0172, Sections 1--2](../../../claims/Yin_C_F0172_v1.md) and [C_F0171, Section 6](../../../claims/Yin_C_F0171_v1.md). Arbitrary complex coefficients; neither commutation nor rho=0 is assumed. Atomlessness alone does not imply planar absolute continuity. |
+| 7.3. Centered pencils with vanishing rho | Prove the radial proposition stated in Section 1.4: the concave squared-radius envelope, radial cumulative mass from regularized minimizers, absolute continuity away from zero, the density bound, and the exact operator spectral disk. Its positive-capacity clause uses the corollary, proved in Section 7.2, to exclude the origin atom. | [C_F0170, Sections 1--4](../../../claims/Yin_C_F0170_v1.md), using [C_F0172](../../../claims/Yin_C_F0172_v1.md) to exclude the remaining origin atom. Require zero constant term and rho=0; no flatness or irreducibility assumption. The proof does not identify the support of the Brown measure with the whole spectral disk. |
 | 7.4. An invertibility criterion and enclosed mass | Derive the finite algebraic equation plus strict CP spectral-radius condition. Under rho=0, specialize to the explicit affine spectral test and exterior determinant, then deduce the mass assigned by the Brown measure to the region enclosed by a resolvent contour from the deterministic eigenvalue count. | [C_F0171, Sections 1--3](../../../claims/Yin_C_F0171_v1.md). The general invertibility criterion permits arbitrary rho. The eigenvalue-count formula requires rho=0 and an actual contour in the resolvent set; it is not an unconditional atom-weight formula. |
 | 7.5. Density from the variational optimizer | Give the arbitrary positive matrix regularizer as a short lemma, prove the positive optimizer Hessian and its inverse formula, and state formulas for the derivative and Laplacian of the regularized logarithmic potential. Compare with the existing Dyson derivative system without duplicating both full calculations. | [C_F0169, Sections 1--4](../../../claims/Yin_C_F0169_v1.md), with [C_F0123](../../../claims/Yin_C_F0123_v1.md) supplying the Brown-measure normalization and weak regularization limit. Positivity is at the optimizer; no global convexity, uniform zero-regularizer stability or pointwise density limit is asserted. |
 | 7.6. Recoveries and examples | Retain selfadjoint spectral-measure recovery and the isotropic density from the ordered min--max section. Use the scalar circular law and translated deterministic point mass as short normalization checks for the new formulas. | [C_F0122](../../../claims/Yin_C_F0122_v1.md), [C_F0123](../../../claims/Yin_C_F0123_v1.md), [C_F0170, Section 6](../../../claims/Yin_C_F0170_v1.md), [C_F0169, Section 4](../../../claims/Yin_C_F0169_v1.md). Keep each example's hypotheses explicit. |
 
 Keep the short matrix-regularization and inverse-Hessian proof in the body.
-Appendix A may hold the long Hilbert--Schmidt/global quadratic-form comparison; No second appendix is selected.
+Appendix A may hold the long Hilbert--Schmidt/global quadratic-form comparison; no second appendix is planned.
 The optional residual/Dyson alternative in C_F0169 need not be repeated.
 Omit the optional circle-mean disk/atom recovery in C_F0171 and logarithmic disk-mass bound in C_F0172.
 Preserve the distinction between the trace of the kernel projection and the mass of an atom of the Brown measure next to any discussion of diverging regularized minimizers.
 
 Use the established lowercase b notation, synchronized provenance and citations.
-Mathematical, definition/citation and build reviews cover the actual manuscript revision at their recorded scopes.
-The earlier main-theorem proof stays logically independent of these applications and of the Speicher comparison.
+Mathematical, definition/citation and build reviews apply only to the manuscript revisions and scopes recorded for them; the writing edits in this selection are not covered by those reviews.
+The main-theorem proof in Section 3 stays logically independent of these applications and of the Speicher comparison.
 Selection for writing does not settle literature priority; the limited related-literature inspection in C_F0170 remains limited.
 No new Claim decision, project Role or Task completion decision is implied by this plan.
 

@@ -4,10 +4,10 @@ author: Yin
 
 # Related literature for the ordered min--max section
 
-The original analysis below follows Section 6 of the 33-page revision identified in the [original inventory](readme.md#original-29-item-inventory-in-the-33-page-revisions-order); its theorem and equation numbers are retained as historical locators.
+The analysis below was made for Section 6 of the earlier 33-page revision covered by the [inventory](readme.md#complete-inventory-in-manuscript-order); the statement and equation numbers used here are those of the current manuscript.
 It recorded contextual citation candidates, not new proof dependencies or novelty findings.
-The local Bia97 and BCG25 reading records were consulted first, followed by the selected reading specified below on 2026-10-10.
-The later authorized integration in the [current Section 6](../paper/sections/ordered-minmax.tex) is recorded at the end of this note.
+It draws on the local Bia97 and BCG25 reading records and the selected reading specified below.
+The integration in the [current Section 6](../paper/sections/ordered-minmax.tex) is recorded at the end of this note.
 
 ## Proposition 6.1: the shifted scalar semicircle
 
@@ -25,7 +25,7 @@ Their Stieltjes transform uses the denominator lambda minus z, so its sign must 
 Proposition 6.1 allows every real shift and optimizes in two successive variables.
 Equality of determinant values in the common exterior regime does not identify the trial domains or justify exchanging extrema.
 The strongest editorial use is a short comparison after the scalar formula, with the broader free-convolution discussion placed after Proposition 6.2.
-No claim of a new formula or of an extension of their entire theorem is supported by this bounded search.
+No claim of a new formula or of an extension of their entire theorem is supported by the reading recorded here.
 
 **Methodological contrast: Sion.**
 Maurice Sion, *On general minimax theorems*, Pacific Journal of Mathematics 8 (1958), 171--176, [publisher PDF](https://msp.org/pjm/1958/8-1/pjm-v8-n1-p14-s.pdf), Section 3, Theorem 3.4 and its following compactness corollary.
@@ -47,7 +47,7 @@ Its role in the article is to identify a transparent matrix class and to prepare
 **Direct identification, already cited: Bia97.**
 Philippe Biane, *On the free convolution with a semi-circular distribution*, Indiana University Mathematics Journal 46 (1997), 705--718, [journal page](https://www.iumj.indiana.edu/IUMJ/FULLTEXT/1997/46/1467).
 Section 3, Lemma 4, Proposition 2 and Corollary 3 identify the boundary coordinate and density.
-The retained published PDF, printed pp.708--711, was reread alongside the [existing source note](../../../../audits/literature/Bia97/readme.md).
+The retained published PDF, printed pp.708--711, was checked against the [existing source note](../../../../audits/literature/Bia97/readme.md).
 The correspondence is t=sigma, the input measure equal to the empirical eigenvalue measure nu, the boundary height v_t(p)=q(p), and psi_t(p)=X(p).
 This is an exact identification of those parts of the proposition.
 The source does not state the manuscript's ordered determinant optimization.
@@ -57,12 +57,12 @@ The manuscript uses a finite-atomic nu induced by a matrix and obtains its order
 These two different directions of scope should be stated separately.
 This is a worthwhile contextual citation in Section 6.2, and possibly one sentence in the introduction's discussion of related variational formulas.
 
-**Original research lead: operator-valued boundary geometry.**
+**Research lead: operator-valued boundary geometry.**
 Serban Teodor Belinschi, *Some Geometric Properties of the Subordination Function Associated to an Operator-Valued Free Convolution Semigroup*, [arXiv:1503.06390v2](https://arxiv.org/abs/1503.06390v2), revised 2016.
 Its author-supplied abstract explicitly places operator-valued semicircular convolution and boundary subordination in the continuation of Biane's work.
-In the original search the primary abstract and version history were read, but repeated PDF/HTML requests failed, so that analysis adopted no theorem-level assertion.
+This lead rests on the primary abstract and version history only; PDF/HTML access failed, and no theorem-level assertion is adopted from it.
 It was identified as further reading for the transition from scalar boundary coordinates to Theorem 6.4.
-The [subsequent Bel15 inspection](#bel15-integration-followup) records the now-retained source and the exact equation comparison separately.
+The [Bel15 inspection](#bel15-integration-followup) records the retained source and the exact equation comparison separately.
 
 ## Remark 6.3 and the covariance counterexample after Theorem 6.4
 
@@ -81,7 +81,7 @@ The quantitative MDE results have further hypotheses and are not invoked to prov
 ## Theorem 6.4: a matrix ordered minimum and maximum
 
 The important connection is between the optimizing equations and an operator-valued Dyson equation, together with convexity obtained after the inner maximization.
-The HRS07 and AEK sources described in [core.md](core.md) are relevant to the branch-selection and stability parts of this mechanism.
+The HRFS07 and AEK sources described in [core.md](core.md) are relevant to the branch-selection and stability parts of this mechanism.
 Biane and Belinschi provide scalar and operator-valued subordination context.
 None of the checked statements has been identified here with the complete ordered formula of Theorem 6.4, including its Hilbert--Schmidt positivity hypothesis, boundary maximizers and attainment assertions.
 
@@ -92,7 +92,9 @@ This is the same elimination operation, with the sign dictated by maximization.
 The source is a useful optional explanation of the method; it does not establish the positive definiteness of B for this Dyson problem or global convexity of the unreduced function.
 Its classical background status makes a citation less urgent than the closer free-probability comparisons.
 
-The centered equality (6.21) should be connected back to the capacity discussion in Section 1 and Lemma 4.1, as the manuscript already does.
+The right side of the centered equality (6.21) is \(\inf_{b>0}J_0(b)-m\), so (4.4) identifies its value with the capacity of Section 1.
+The text after `eq:minmax-matrix-centered` reaches the same value through the centered case of Theorem 1.3; a pointer to (4.4) would make the capacity connection explicit.
+Lemma 4.1 requires \(D>0\) and therefore is not the direct reference for this centered equation.
 An operator-scaling citation can provide context for the equation eta(b)=b^{-1}, but must retain the stronger hypothesis here: positive capacity alone does not supply all the attainment and uniqueness properties used in this subsection.
 
 ## Remark 6.5: completion of the quadratic correction
@@ -108,22 +110,22 @@ If terminology is useful, call it quadratic conjugacy or completion of the squar
 Neither that identification nor Sion's theorem supplies attainment of the infimum in b or an interchange of extrema.
 
 <a id="search-scope-and-remaining-work"></a>
-## Original search scope and limits
+## Search scope and limits
 
 The search found BCG25 already in the repository, rather than a newly acquired source.
 Bia97 was verified using the retained primary article after the publisher PDF endpoint failed.
 BCG25's arXiv PDF was read at equations (1.6), (1.12)--(1.15) and Section 1.3; the author's PDF order was used rather than the differing arXiv metadata order.
 Sion's Section 3 was read from the publisher.
 The UCLA copy of Boyd--Vandenberghe succeeded after the Stanford endpoint timed out; Examples 3.22--3.23 and the Schur-complement passages were read, not the whole book.
-Belinschi remained an abstract-level lead at the end of that original search.
+Within this search Belinschi was read only at abstract level; the [Bel15 reading](#bel15-integration-followup) below covers the stated comparison.
 
 It does not establish that no exact matrix min--max precedent exists.
 The highest-value editorial addition in this section is the BCG25 comparison; the AEK hypothesis distinction is next.
 The remaining references should be selected only if their explanations improve the actual text.
 
-## Authorized integration in the current manuscript
+## Integration in the current manuscript
 
-Yin subsequently authorized the whole substantive comparison map, retaining the existing section structure and concise prose.
+The integration covers the whole substantive comparison map, retaining the existing section structure and concise prose.
 The [current ordered min--max section](../paper/sections/ordered-minmax.tex) implements the following placements with actual canonical keys:
 
 - Before `prop:minmax-isotropic`, `Bia97` retains the exact boundary-coordinate/density identification, and `BCG25` supplies the broader-input but branch-restricted left-exterior comparison.
@@ -132,21 +134,21 @@ The [current ordered min--max section](../paper/sections/ordered-minmax.tex) imp
 - After `eq:minmax-matrix-inner` and the auxiliary uniqueness argument, `Bel15` identifies the positive inner equation as the specialization recorded below.
   `HRFS07` supplies the related half-plane uniqueness context in Section 2; it is not cited as a proof of the entire ordered formula.
 - After `eq:minmax-matrix-hessian`, `BV04`, Appendix A.5.5, explains the Schur-complement elimination.
-  In `prop:minmax-square-completion`, Example 3.22 explains the exact quadratic conjugacy.
+  In `rem:minmax-square-completion`, Example 3.22 explains the exact quadratic conjugacy.
   Neither citation asserts an interchange of extrema or attainment of the remaining infimum.
 
 Sion remains a methodological comparison in this analysis, rather than a manuscript proof reference: the paper retains its concrete non-saddle example and does not invoke minimax interchange.
 The commuting reduction and centered specialization keep their existing direct arguments.
 This implements the substantive connections without assigning an external theorem to every elementary step.
-The [citation map](../citation.md) identifies source applications; the [document README](../paper/readme.md#receiving-build) records the build.
+The [citation map](../citation.md) identifies source applications; the [document README](../paper/readme.md#latest-build) records the build.
 
 <a id="bel15-integration-followup"></a>
 ### Bel15: retained source and exact inner-equation specialization
 
-The subsequent source acquisition retained [Bel15.pdf](../../../../literature/pdf/Bel15.pdf), arXiv:1503.06390v2.
+The source acquisition retained [Bel15.pdf](../../../../literature/pdf/Bel15.pdf), arXiv:1503.06390v2.
 The [scoped source record](../../../../audits/literature/Bel15/readme.md) records direct reading of Proposition 3.1 and its setup (printed/PDF pp. 6–7), and Remark 3.2 (pp. 11–12).
-These passages were also checked against the TeX by the bounded integration reviewer.
-This later reading resolves the original access limitation for the stated comparison; the complete analytic proof and unrelated boundary results are not claimed as audited.
+These passages were also compared with the TeX during integration.
+This reading covers the stated comparison; the complete analytic proof and unrelated boundary results are not claimed as audited.
 
 Take the source's base algebra to be \(M_m(\mathbb C)\), its selfadjoint variable \(X=0\), and its prescribed regularizer \(q=\varepsilon D\), where \(D=\eta(1_m)>0\) has already been proved in the manuscript.
 Composing the manuscript covariance with evaluation at \(X=0\) gives the required completely positive map.
