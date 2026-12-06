@@ -125,6 +125,9 @@ Equivalently,
 The minimizers are the same as in \eqref{eq:main-determinant}.
 Here a critical point means that the first variation of $\mathcal V$ vanishes in every selfadjoint matrix direction.
 
+The real-linear equation for $Z_b$ eliminates an auxiliary matrix from a strictly concave real quadratic maximization, whose value is the nonnegative correction $\operatorname{Re}\Tr(a_0^*Z_b)$; see \eqref{eq:inner-maximum}.
+For each $\varepsilon>0$, adding $\varepsilon^2\Tr b$ to $\mathcal V(b)$ gives a coercive problem with unique minimizer $E_m((S^*S+\varepsilon^21_m)^{-1})$; see \eqref{eq:regularized-optimizer} and \eqref{eq:scaled-minimum}.
+
 At zero constant term, $Z_b=0$ for every trial, and
 \begin{equation}\label{eq:capacity-reduction}
  \inf_{b>0}\frac{\det(1_m+\eta(b))}{\det b}=\Cap(\eta).
@@ -244,7 +247,7 @@ The proof of the general formula starts with a regularized variational formula.
 The function being minimized has compact sublevel sets in the positive definite cone.
 A positive-map argument shows that every critical point has the signs required by the selfadjoint block resolvent.
 Dyson uniqueness then identifies the global minimizer.
-Rescaling the trial variable removes the regularizer.
+After rescaling the trial variable, bounds obtained by testing fixed positive matrices remove the regularizer.
 For the attainment assertion, a critical point yields a strict spectral-radius estimate and an analytic continuation of the matrix Cauchy transform through zero.
 This proof is independent of the later Hilbert--Schmidt comparison and of the applications to Brown measure.
 

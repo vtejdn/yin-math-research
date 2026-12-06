@@ -5,7 +5,9 @@ All traces in this section are unnormalized matrix traces.
 Adjoints of maps are taken for the Hilbert--Schmidt inner product unless stated otherwise.
 
 \subsection{A coercive regularization}
-For $\varepsilon>0$ and $c>0$, put
+Fix $\varepsilon>0$; our goal is the identity $\min_{c>0}\mathcal F_\varepsilon(c)=2m\log\Delta_\varepsilon(S)$, with $\mathcal F_\varepsilon$ defined below.
+We use the scaled trial $c=\varepsilon^2b$, so the added term $\varepsilon^2\Tr b$ becomes $\Tr c$ and controls escape to infinity.
+For $c>0$, put
 \[
  C:=\varepsilon^21_m+\eta(c),\qquad
  \mathcal L_{\varepsilon,c}(Y):=CYc^{-1}+\rho(Y^*).
@@ -108,13 +110,18 @@ Its Schur complement is $P+Yc^{-1}Y^*=C^{-1}$, so
 The upper right equality uses $CYc^{-1}+\rho(Y^*)=a_0$, and the lower diagonal equality is \eqref{eq:regularized-critical}.
 Now set
 \begin{equation}\label{eq:physical-block}
- \mathscr R:=\begin{pmatrix}i\varepsilon P&Y\\Y^*&ic/\varepsilon\end{pmatrix}.
+ \begin{split}
+ \mathscr R&:=\begin{pmatrix}i\varepsilon P&Y\\Y^*&ic/\varepsilon\end{pmatrix}\\
+ &=\begin{pmatrix}i\varepsilon 1_m&0\\0&1_m\end{pmatrix}
+   \mathfrak q
+   \begin{pmatrix}1_m&0\\0&-i\varepsilon^{-1}1_m\end{pmatrix}.
+ \end{split}
 \end{equation}
-Multiplying \eqref{eq:signed-inverse} by the corresponding diagonal scalars, or directly inverting \eqref{eq:physical-block}, gives
+Taking inverses in this factorization and using \eqref{eq:signed-inverse} and \eqref{eq:full-covariance} gives
 \[
  \mathscr R^{-1}=A-\Theta(\mathscr R)-i\varepsilon 1_{2m}.
 \]
-Since $\operatorname{Im}\mathscr R>0$, the matrix $-\mathscr R$ is the unique solution of \eqref{eq:dyson-general} at $i\varepsilon$.
+Since $P>0$ and $c>0$, we have $\operatorname{Im}\mathscr R>0$, so $-\mathscr R$ is the unique solution of \eqref{eq:dyson-general} at $i\varepsilon$.
 Thus $\mathscr R=E_{2m}((\mathscr H-i\varepsilon 1_{2m})^{-1})$.
 The operator block inverse yields
 \begin{equation}\label{eq:regularized-optimizer}

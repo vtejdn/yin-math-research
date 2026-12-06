@@ -286,7 +286,7 @@ Conversely, any positive solution of \eqref{eq:brown-radial-stein} makes
 completely positive with value $1_m-s^{-1}b^{-1}<1_m$ at the identity.
 Its norm, and hence its spectral radius, is less than one.
 Similarity gives $r(\eta)<s$.
-At zero the first critical identity would read $0=Y^{-*}$, which is impossible.
+At zero the identity $a_z=Y^{-*}+\rho(Y^*)$ from \eqref{eq:boundary-identities} would read $0=Y^{-*}$, which is impossible.
 This proves \eqref{eq:brown-spectral-disk}.
 Finally Corollary~\ref{cor:brown-capacity} removes the origin atom when capacity is positive.
 \end{proof}
@@ -421,6 +421,7 @@ Under $\rho=0$, the further eigenvalue-count identity follows from the finite-di
 \label{subsec:brown-density}
 We first compute the density of the regularized Brown measure for $\varepsilon>0$; the passage to $\mu_T$ below is weak convergence.
 To differentiate the minimum value, we prove that the Hessian at the minimizer is positive definite, using a positive matrix regularizer.
+A full matrix regularizer $D>0$ allows perturbations $D+tk$ for every Hermitian $k$ and sufficiently small real $t$, providing all directions needed to identify the inverse Hessian by differentiating stationarity.
 All gradients and Hessians with respect to $b$ are taken on the real Hilbert space of Hermitian matrices with pairing $\langle k,l\rangle:=\Tr(kl)$.
 
 % Proof input: Yin_L_F0041, including the matrix-regularizer proof.
@@ -502,7 +503,7 @@ Evaluate all derivatives of $F_\varepsilon$ at $(z,b_\varepsilon(z))$, and set
  \qquad h_y:=\partial_y\nabla_bF_\varepsilon.
 \]
 Set $\beta_\varepsilon:=(2\pi)^{-1}\nabla_z^2u_\varepsilon$.
-Then
+The first two terms below give the curvature in the two real directions with $b$ held fixed; the subtracted terms correct for the movement of the optimizer:
 \begin{equation}\label{eq:brown-hessian-density}
  \begin{split}
  \beta_\varepsilon(z)=\frac1{4\pi m}\bigl(&
@@ -555,16 +556,6 @@ The trace equals that of the positive invertible operator $Q^{-1/2}P^{-1}Q^{-1/2
 The weak convergence follows from \cite[Chapter 11, Section 9, (11.14)--(11.15)]{MS17}, with the normalization in \eqref{eq:brown-definition}.
 \end{proof}
 
-\begin{remark}[Free circular addition and uniform density bounds]
-\label{rem:brown-circular-addition}
-Suppose $x$ is an operator in a finite tracial von Neumann algebra and $c_t$ is a circular element of variance $t>0$, scalar $*$-free from $x$.
-Zhong's density formula for $x+c_t$ on its region where the subordination parameter is positive combines a two-resolvent term with the derivative of an implicitly determined parameter \cite[arXiv version, Theorem~4.2]{Zho26}.
-This gives a useful comparison with the optimizer differentiation above.
-Belinschi, Zhi Yin and Zhong prove, in this setting, that the regularized densities are uniformly bounded by $1/(\pi t)$ and that the limiting Brown measure is absolutely continuous with the same bound \cite[arXiv version, Theorem~7.10 and Lemma~7.11]{BYZ24}.
-Such a bound supplies the control needed when the regularizer tends to zero.
-The scalar freeness and nonzero circular variance in these results are additional assumptions; the general matrix-coefficient formula \eqref{eq:brown-hessian-density} does not supply them.
-\end{remark}
-
 Formula~\eqref{eq:brown-hessian-density} uses the positive minimizer, the inverse of $\mathcal T_b$, and two linear systems with the positive definite coefficient operator $\mathfrak H$ on Hermitian matrices.
 It provides another way to compute the same derivatives as the hermitized Dyson equation.
 To make the comparison explicit, set
@@ -598,6 +589,18 @@ Our block covariance does not satisfy the strictly positive lower bound in the f
 Here invertibility at positive $\varepsilon$ follows from the weighted estimate in Section~\ref{sec:dyson}.
 At the real parameter used in Section~\ref{sec:main-proof}, the strict inequality \eqref{eq:strict-full-stability} instead gives the invertible linearization needed for analytic continuation and the spectral gap.
 \end{remark}
+
+\begin{remark}[Free circular addition and uniform density bounds]
+\label{rem:brown-circular-addition}
+Suppose $x$ is an operator in a finite tracial von Neumann algebra and $c_t$ is a circular element of variance $t>0$, scalar $*$-free from $x$.
+Zhong's density formula for $x+c_t$ on its region where the subordination parameter is positive combines a two-resolvent term with the derivative of an implicitly determined parameter \cite[arXiv version, Theorem~4.2]{Zho26}.
+This gives a useful comparison with the optimizer differentiation above.
+Belinschi, Zhi Yin and Zhong prove, in this setting, that the regularized densities are uniformly bounded by $1/(\pi t)$ and that the limiting Brown measure is absolutely continuous with the same bound \cite[arXiv version, Theorem~7.10 and Lemma~7.11]{BYZ24}.
+Such a bound supplies the control needed when the regularizer tends to zero.
+The scalar freeness and nonzero circular variance in these results are additional assumptions; the general matrix-coefficient formula \eqref{eq:brown-hessian-density} does not supply them.
+\end{remark}
+
+The deterministic example at the end of this section checks the normalization and both real-direction contributions in \eqref{eq:brown-hessian-density}.
 
 \subsection{Recoveries and examples}
 If $a_0,a_j$ are selfadjoint, $T=T^*$ and the smaller matrix Cauchy transform satisfies

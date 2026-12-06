@@ -28,13 +28,6 @@ Thus the strict-positivity criterion in Theorem~\ref{thm:positive} agrees with t
 The determinant minimum and the least feasible matrix are obtained by the argument below.
 \end{remark}
 
-The function $J$ in \eqref{eq:positive-objective} is the ordinary log determinant of the positive matrix
-\begin{equation}\label{eq:positive-trial-matrix}
- P(b):=b^{-1/2}\exp\left(
- b^{1/2}(a_0-\tfrac12\eta(b))b^{1/2}-1_m\right)b^{-1/2}>0.
-\end{equation}
-Indeed, $\log\det P(b)=J(b)$, so $\Delta_m(P(b))=\exp(J(b)/m)$.
-
 \begin{proof}[Proof of Theorem~\ref{thm:positive}]
 \emph{Positivity from coefficients.}
 Use the full Fock space $\mathcal F:=\C\Omega\oplus\bigoplus_{k\ge1}(\C^n)^{\otimes k}$.
@@ -117,6 +110,12 @@ It cannot be attained there because the unique minimizer on $\mathcal B$ has $F(
 The feasible set is convex.
 The proof of minimality uses its least element and the nonnegative directional derivative of $J$ along segments starting there; it does not require convexity of $J$.
 
+The function $J$ in \eqref{eq:positive-objective} is the ordinary log determinant of the positive matrix
+\begin{equation}\label{eq:positive-trial-matrix}
+ P(b):=b^{-1/2}\exp\left(
+ b^{1/2}(a_0-\tfrac12\eta(b))b^{1/2}-1_m\right)b^{-1/2}>0.
+\end{equation}
+Indeed, $\log\det P(b)=J(b)$, so $\Delta_m(P(b))=\exp(J(b)/m)$.
 
 The two variational formulas minimize different functions and have different optimizers.
 Under the present assumption that $S$ is strictly positive, Theorem~\ref{thm:main} gives $b_*=E_m(S^{-2})$ and $Z_{b_*}=q$, whereas Theorem~\ref{thm:positive} minimizes at $q$ itself.

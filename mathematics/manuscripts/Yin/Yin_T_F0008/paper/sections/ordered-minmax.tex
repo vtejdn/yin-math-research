@@ -110,6 +110,10 @@ Write $\nu:=m^{-1}\sum_{k=1}^m\delta_{\lambda_k}$ for its eigenvalue probability
    +\frac12\int_\R\log\bigl((p-t)^2+q^2\bigr)\,\dd\nu(t).
 \]
 The logarithmic term is also $m^{-1}\log|\det((p+iq)1_m-a_0)|$.
+For $a\in\R$ and $\nu=\delta_a$, the change of real coordinate relating this action to \eqref{eq:minmax-scalar-action} is
+\[
+ \ell_{x,\delta_a,\sigma}(p,q)=\ell_{a-x,\sigma}(a-p,q).
+\]
 The spectral coordinate and density below are the finite-atomic case of Biane's description of free convolution with a semicircular distribution \cite[Section 3, Lemma 4, Proposition 2 and Corollary 3]{Bia97}.
 We give the proof in this setting together with the ordered variational expression for the logarithmic determinant.
 For comparison, \cite[Theorem 1.1 and (1.6)]{BCG25} gives a branch-restricted variational formula for scalar free additive convolutions at real points below the spectrum.
@@ -224,6 +228,7 @@ For $u=u^*$ and $v\ge0$, define
   -\frac12\Tr(vK(v))+\log|\det(u+iv)|,
 \end{equation}
 with value $-\infty$ when $u+iv$ is singular.
+For $m=1$ and $\eta=\sigma\id$ with $\sigma>0$, this action satisfies $\mathcal H_{a_0}(u,v)=\ell_{a_0,\sigma}(u,v)$.
 
 \begin{theorem}\label{thm:minmax-matrix}
 Let $S=a_0+\sum_j a_j\otimes s_j$, with all $a_j=a_j^*$, including $a_0$, and assume \eqref{eq:minmax-hs-assumption}.
@@ -237,6 +242,9 @@ The function $u\mapsto\max_{v\ge0}\mathcal H_{a_0}(u,v)$ is convex and tends to 
 \end{theorem}
 
 \begin{proof}
+We prove existence and uniqueness of the regularized inner maximum, then convexity after maximizing, before identifying the global ordered value and removing the regularizer.
+
+\emph{Existence and uniqueness of the inner maximum.}
 We first add a positive imaginary regularizer.
 Put $D:=\eta(1_m)>0$.
 Indeed a vector in the kernel of $\sum_j a_j^2$ would be killed by every $a_j$, so its rank-one projection would be in the kernel of $\eta$, contradicting \eqref{eq:minmax-hs-assumption}.
@@ -269,7 +277,8 @@ The maximum is therefore interior and satisfies
  v=\eta(q)+\varepsilon D.
 \end{equation}
 
-To prove uniqueness of this maximizer, associate to every interior stationary point the matrices and covariance
+We use an auxiliary doubled Dyson equation only to prove uniqueness of this maximizer, not to restrict the freely chosen trial variables in \eqref{eq:minmax-matrix}.
+Associate to every interior stationary point the matrices and covariance
 \[
  \mathcal G:=\begin{pmatrix}iq&p\\p&iq\end{pmatrix},
  \qquad
@@ -306,12 +315,11 @@ Then \eqref{eq:minmax-auxiliary-dyson} becomes
 The matrix $\widehat A$ is selfadjoint, and $\widehat\Xi$ has selfadjoint Kraus matrices obtained from those of $\Xi$ by congruence with $\mathbb D^{-1/2}$.
 The uniqueness argument of Section~\ref{sec:dyson} therefore applies.
 Thus $\mathcal G$, and hence the maximizing $v=v_\varepsilon(u)$, is unique.
-The auxiliary equation proves uniqueness; it does not restrict the freely chosen trial variables in \eqref{eq:minmax-matrix}.
 The equation for $v_\varepsilon(u)$ is also the case of \cite[Proposition 3.1 and Remark 3.2]{Bel15} with the source variables $X=0$ and $q=\varepsilon D$.
 That result describes the imaginary part of an operator-valued subordination function as a function of its real part.
 Here $-\operatorname{Im}(u+iv)^{-1}=(v+uv^{-1}u)^{-1}$.
 
-We next prove convexity after maximizing over $v$.
+\emph{Convexity after maximizing over $v$.}
 At $v=v_\varepsilon(u)$, define operators on the real Hilbert space of Hermitian matrices by
 \[
  \mathcal S_r(x):=\tfrac12(rxr^*+r^*xr),\qquad
@@ -350,6 +358,7 @@ Thus $u\mapsto\max_{v\ge0}\mathcal H_{a_0,\varepsilon}(u,v)$ is strictly convex.
 Testing $v=1_m$ also bounds it below by $\frac12\Tr((a_0-u)K(a_0-u))-C_0$, with $C_0$ independent of $0\le\varepsilon\le1$, because $|\det(u+i1_m)|\ge1$.
 Its minimizer in $u$ exists and is unique.
 
+\emph{Identification of the global value.}
 At this minimizing $u$ and $v=v_\varepsilon(u)$, stationarity in $u$ gives $u=a_0-\eta(p)$.
 Together with \eqref{eq:minmax-matrix-inner}, it gives
 \[
@@ -366,6 +375,7 @@ The primitive \eqref{eq:selfadjoint-potential}, after congruence by $D^{-1/2}$, 
 The right side is exactly $\mathcal H_{a_0,\varepsilon}(u,v)$ at these matrices: substitute $a_0-u=\eta(p)$ and $v-\varepsilon D=\eta(q)$.
 This identifies the global ordered extremum, not merely its stationary value.
 
+\emph{Removal of the regularizer.}
 Finally, the uniform bounds on the maximizing matrices $v$ and the explicit difference $\mathcal H_{a_0,\varepsilon}-\mathcal H_{a_0}$ give local uniform convergence of $u\mapsto\max_{v\ge0}\mathcal H_{a_0,\varepsilon}(u,v)$ as $\varepsilon\downarrow0$.
 The common coercive lower bound keeps the minimizing matrices $u$ in a compact set.
 The minima therefore converge to a finite, attained minimum of $u\mapsto\max_{v\ge0}\mathcal H_{a_0}(u,v)$.

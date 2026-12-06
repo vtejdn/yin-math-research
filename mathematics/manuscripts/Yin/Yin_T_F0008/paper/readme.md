@@ -60,6 +60,7 @@ This is a compilation record, not a mathematical review.
 
 ## Manuscript review
 
+Writing opinions are maintained in [revisions.md](revisions.md).
 The [mathematical problem list](review.md) is for unresolved findings about the paper.
 The [citation map](../citation.md) identifies the cited passages and their scope.
 The [project record](../readme.md#result-and-proof-provenance) selects the fixed mathematical evidence and records its actual review relationships.
