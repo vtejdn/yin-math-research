@@ -1,0 +1,142 @@
+\section{Linearization and triangular blocks}\label{sec:linearization}
+
+\subsection{A linearization of the scalar polynomial}
+
+Write the fixed polynomial as
+\[
+ P=c_0+\sum_{m=1}^Mc_m\,x_{i_{m,1}}x_{i_{m,2}}\cdots x_{i_{m,k_m}}
+\]
+with $c_0\in\C$, distinct nonempty words, and $c_m\ne0$.
+If $M=0$, then $P$ is constant, $\mu_N=\mu_p=\delta_{c_0}$, and $L_N=u=\log|c_0-\cdot|$, so both theorems hold trivially; we assume from now on that $P$ is not constant.
+Let $q:=1+\sum_{m:k_m\ge2}(k_m-1)$.
+
+\begin{lemma}\label{lem:linearization}
+There are matrices $A_1,\ldots,A_d\in M_q(\C)$ with the following property.
+For $w\in\C$ put $M(w):=\operatorname{diag}(P(0)-w,I_{q-1})$ and, for a $d$-tuple $X=(X_1,\ldots,X_d)$ in a unital algebra $\mathcal A$,
+\[
+ L(w;X):=M(w)\otimes1+\sum_{a=1}^dA_a\otimes X_a\in M_q(\mathcal A).
+\]
+\begin{enumerate}
+\item If $\mathcal A=M_N(\C)$, then $\det L(w;X)=\det(P(X)-w)$.
+\item If $\mathcal A=\M$, then $\log\Delta_{\tr_q\otimes\tau}(L(w;s))=q^{-1}\log\Delta(p-w)$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For each word with $k:=k_m\ge2$ let $Q_m(x):=I_{k-1}-N_m(x)$, where $N_m(x)$ has entries $x_{i_{m,r+1}}$ in the positions $(r,r+1)$, $1\le r\le k-2$, and zeros elsewhere.
+Let $b_m(x)$ be the row vector of length $k-1$ with first entry $-c_mx_{i_{m,1}}$ and other entries zero, and let $e_m(x)$ be the column vector of length $k-1$ with last entry $x_{i_{m,k}}$ and other entries zero.
+Since $N_m$ is strictly upper triangular, $Q_m^{-1}=\sum_{s\ge0}N_m^s$ is a polynomial matrix and its $(1,k-1)$ entry is $x_{i_{m,2}}\cdots x_{i_{m,k-1}}$.
+Hence $b_mQ_m^{-1}e_m=-c_mx_{i_{m,1}}\cdots x_{i_{m,k}}$.
+Put $a(x):=c_0+\sum_{m:k_m=1}c_mx_{i_{m,1}}$, let $Q$, $b$ and $e$ be the block diagonal matrix, row and column assembled from all words with $k_m\ge2$, and set
+\[
+ L(w;x):=\begin{pmatrix}a(x)-w&b(x)\\e(x)&Q(x)\end{pmatrix}.
+\]
+Its constant part is $M(w)$, its other entries are linear in $x$, and
+\begin{equation}\label{eq:schur-identity}
+ L(w;x)=\begin{pmatrix}1&bQ^{-1}\\0&1\end{pmatrix}
+ \begin{pmatrix}P(x)-w&0\\0&Q\end{pmatrix}
+ \begin{pmatrix}1&0\\Q^{-1}e&1\end{pmatrix}
+\end{equation}
+because $a-bQ^{-1}e=P$.
+This identity holds after substitution in any unital algebra.
+
+For matrices, $Q(X)$ is block upper triangular with identity diagonal blocks, and the two outer factors in \eqref{eq:schur-identity} have determinant one, which gives (1).
+For $\M$, the Fuglede--Kadison determinant is multiplicative on all bounded operators \cite{FK52}.
+Each outer factor has the form $e^{\mathcal N}$ with $\mathcal N$ nilpotent of trace zero, so its determinant is $|e^{\tau(\mathcal N)}|=1$, and the same holds for $Q(s)$.
+Since $\log\Delta_{\tr_q\otimes\tau}(\operatorname{diag}(p-w,Q(s)))=q^{-1}\log\Delta(p-w)+q^{-1}(q-1)\log\Delta_{\tr_{q-1}\otimes\tau}(Q(s))$, statement (2) follows.
+\end{proof}
+
+\subsection{Monic pencils and their triangular blocks}
+
+For $w\ne P(0)$ the matrix $M(w)$ is invertible, and
+\[
+ L(w;x)=M(w)\Bigl(I_q+\sum_{a=1}^dB_a(w)x_a\Bigr),\qquad B_a(w):=M(w)^{-1}A_a .
+\]
+We call $(B_a(w))_{a=1}^d$ the \emph{monic tuple} at $w$.
+A tuple $(B_a)_{a=1}^d$ in $M_j(\C)$ is \emph{irreducible} if its only common invariant subspaces are $0$ and $\C^j$.
+
+\begin{lemma}\label{lem:triangular}
+There is a Borel choice, for $w\in\C\setminus\{P(0)\}$, of an integer $r(w)$, sizes $j_1(w),\ldots,j_{r(w)}(w)$ with sum $q$, and a unitary $U(w)\in M_q(\C)$ such that the matrices $U(w)^*B_a(w)U(w)$, $a=1,\ldots,d$, are block upper triangular with respect to these sizes, and each tuple of diagonal blocks $B^{(b)}(w)=(B^{(b)}_a(w))_a$ is either zero or irreducible.
+\end{lemma}
+
+\begin{proof}
+Choose a nonzero common invariant subspace $V_1$ of minimal dimension; the restricted tuple on $V_1$ is zero or irreducible.
+Repeat with the induced tuple on $\C^q/V_1$, identified with $V_1^\perp$ through the orthogonal projection.
+An orthonormal basis adapted to the resulting flag gives $U(w)$.
+For a fixed dimension $k$, the set of pairs $(w,E)$, with $E$ the orthogonal projection onto a $k$-dimensional common invariant subspace, is a closed semialgebraic subset of $(\C\setminus\{P(0)\})\times M_q(\C)$, defined by $E=E^*=E^2$, $\Tr E=k$ and $B_a(w)E=EB_a(w)E$.
+The minimal dimension is therefore a Borel function of $w$, a measurable selection of $E$ exists, and Gram--Schmidt applied to the first linearly independent columns of $E$ and $I-E$ is Borel.
+Finitely many repetitions give the claim.
+\end{proof}
+
+\begin{lemma}\label{lem:irreducible}
+Let $B=(B_a)_{a=1}^d$ be a nonzero irreducible tuple in $M_j(\C)$.
+\begin{enumerate}
+\item The linear span of all nonempty words in $B_1,\ldots,B_d$ is $M_j(\C)$.
+\item $\bigcap_a\ker B_a=0$ and $\sum_a\operatorname{ran}B_a=\C^j$.
+\item If $j\ge2$, then $\dim\bigl(U+\sum_aB_aU\bigr)>\dim U$ for every subspace $0\ne U\ne\C^j$.
+\item The tuples $(B_a^*)_a$, $(B_a^{\mathsf T})_a$ and $(\overline{B_a})_a$ are irreducible.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+By Burnside's theorem the unital algebra generated by $B$ is $M_j(\C)$.
+The span $S$ of nonempty words is invariant under left and right multiplication by words, hence a two-sided ideal of $M_j(\C)$; it is nonzero, hence equal to $M_j(\C)$.
+The subspaces $\bigcap_a\ker B_a$ and $\sum_a\operatorname{ran}B_a$ are invariant, and neither is trivial in the excluded direction because $B\ne0$.
+If $U+\sum_aB_aU=U$, then $U$ is invariant.
+Finally, $U$ is invariant under $(B_a^*)$ if and only if $U^\perp$ is invariant under $(B_a)$, $U$ is invariant under $(\overline{B_a})$ if and only if $\overline U$ is invariant under $(B_a)$, and $B_a^{\mathsf T}=\overline{B_a}^{\,*}$.
+\end{proof}
+
+For a block $b$ of size $j_b$ at $w$ and an integer $m\le N$ we write
+\[
+ \mathbf L^{(b)}_m(w):=I_{j_b}\otimes I_m+\sum_{a=1}^dB^{(b)}_a(w)\otimes W^{(N)}_{a,[m]},
+\]
+where $W^{(N)}_{a,[m]}$ is the principal $m\times m$ submatrix of $W^{(N)}_a$ on the first $m$ indices, with its original normalization $N^{-1/2}$.
+The free counterpart is $\mathbf L^{(b)}(w):=I_{j_b}\otimes1+\sum_aB^{(b)}_a(w)\otimes s_a$.
+Put
+\[
+ \ell_{N,b}(w):=\frac1N\log\bigl|\det\mathbf L^{(b)}_N(w)\bigr|,
+ \qquad
+ f_b(w):=j_b\log\Delta_{\tr_{j_b}\otimes\tau}\bigl(\mathbf L^{(b)}(w)\bigr).
+\]
+For a zero block both functions vanish.
+
+\begin{lemma}\label{lem:free-blocks}
+Let $T\in M_q(\M)$ be block upper triangular with diagonal blocks $T_b\in M_{j_b}(\M)$.
+Then $q\log\Delta_{\tr_q\otimes\tau}(T)\le\sum_bj_b\log\Delta_{\tr_{j_b}\otimes\tau}(T_b)$ in $[-\infty,\infty)$.
+\end{lemma}
+
+\begin{proof}
+For $\varepsilon>0$ the map $x\mapsto\frac12(\tr_q\otimes\tau)\bigl(\log(x^*x+\varepsilon)\bigr)$ is norm continuous on $M_q(\M)$, and it decreases to $\log\Delta_{\tr_q\otimes\tau}(x)$ as $\varepsilon\downarrow0$ by normality of the trace.
+Hence $\log\Delta$ is upper semicontinuous in norm.
+Let $r$ be the number of diagonal blocks and, for $0<t<1$, let $S_t$ be block diagonal with scalar blocks $t^{r-b}I_{j_b}$, $b=1,\ldots,r$.
+The block of $S_tTS_t^{-1}$ in position $(b,b')$ is $t^{b'-b}$ times that of $T$, so $S_tTS_t^{-1}$ converges in norm to the block diagonal operator $T_{\mathrm{diag}}:=\operatorname{diag}(T_1,\ldots,T_r)$ as $t\downarrow0$.
+By multiplicativity of $\Delta$ on bounded operators \cite{FK52}, $\Delta(S_tTS_t^{-1})=\Delta(S_t)\Delta(T)\Delta(S_t^{-1})=\Delta(T)$.
+Upper semicontinuity gives $\log\Delta(T)\le\log\Delta(T_{\mathrm{diag}})$, and $|T_{\mathrm{diag}}|=\operatorname{diag}(|T_1|,\ldots,|T_r|)$ gives $q\log\Delta_{\tr_q\otimes\tau}(T_{\mathrm{diag}})=\sum_bj_b\log\Delta_{\tr_{j_b}\otimes\tau}(T_b)$.
+\end{proof}
+
+\begin{corollary}\label{cor:block-sum}
+For $w\ne P(0)$,
+\[
+ L_N(w)=\log|P(0)-w|+\sum_{b=1}^{r(w)}\ell_{N,b}(w),
+ \qquad
+ u(w)\le\log|P(0)-w|+\sum_{b=1}^{r(w)}f_b(w).
+\]
+\end{corollary}
+
+\begin{proof}
+The finite identity follows from Lemma~\ref{lem:linearization}(1), $\det(M(w)\otimes I_N)=(P(0)-w)^N$, invariance of the determinant under the unitary $U(w)\otimes I_N$, and the block triangular structure.
+For the free inequality, Lemma~\ref{lem:linearization}(2) and multiplicativity of $\Delta$ give $u(w)=\log|P(0)-w|+q\log\Delta_{\tr_q\otimes\tau}(I_q\otimes1+\sum_aB_a(w)\otimes s_a)$, the unitary $U(w)\otimes1$ does not change the determinant, and Lemma~\ref{lem:free-blocks} applies.
+\end{proof}
+
+Since $u$ is locally integrable and each $f_b$ is bounded above, Corollary~\ref{cor:block-sum} gives $f_b(w)>-\infty$ for almost every $w$ and every block.
+Only this inequality for $u$ is needed below: the lower bound for $L_N$ will be proved block by block.
+
+\begin{proposition}\label{prop:block-reduction}
+Suppose that for every $R>0$ and $\eta>0$, almost surely, the area of the set of $w$ with $|w|\le R$, $w\ne P(0)$, for which some nonzero block satisfies $\ell_{N,b}(w)<f_b(w)-\eta$, tends to zero.
+Then \eqref{eq:bad-area} holds.
+\end{proposition}
+
+\begin{proof}
+If $\ell_{N,b}(w)\ge f_b(w)-\eta/q$ for every nonzero block, then, since $r(w)\le q$ and zero blocks contribute nothing, Corollary~\ref{cor:block-sum} gives $L_N(w)\ge\log|P(0)-w|+\sum_bf_b(w)-\eta\ge u(w)-\eta$.
+The single point $w=P(0)$ has measure zero.
+\end{proof}

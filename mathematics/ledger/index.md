@@ -169,5 +169,6 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_L_F0070](Yin_L_F0070_v2.md) | Disk tests, marked trace observations and the elliptic companion of a correlated Wigner product | [v1](Yin_L_F0070_v1.md), [v2](Yin_L_F0070_v2.md) |
 | [Yin_L_F0071](Yin_L_F0071_v1.md) | Matrix sizes in the free atomic model and in low-rank tensor blow-ups | [v1](Yin_L_F0071_v1.md) |
 | [Yin_L_F0073](Yin_L_F0073_v1.md) | Dimension-free rank bounds for matrix words, graph covers and twisted homology | [v1](Yin_L_F0073_v1.md) |
+| [Yin_L_F0074](Yin_L_F0074_v1.md) | Eigenvalue-statistic concentration and the joint node tests in the F0012 Brown limit | [v1](Yin_L_F0074_v1.md) |
 | [Yin_L_G0001](Yin_L_G0001_v1.md) | G0001 exploration: integer orbit Gram determinants | [v1](Yin_L_G0001_v1.md) |
 | [Yin_L_G0002](Yin_L_G0002_v1.md) | Single-Haar weight identity, regularization and the lower-certificate boundary | [v1](Yin_L_G0002_v1.md) |

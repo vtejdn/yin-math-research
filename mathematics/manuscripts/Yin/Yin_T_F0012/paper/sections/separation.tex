@@ -1,0 +1,100 @@
+\section{Separation of blocks at different spectral parameters}\label{sec:separation}
+
+The restoration argument of Section~\ref{sec:restoration} tests several spectral parameters on the same random entries.
+This requires that the irreducible blocks at different parameters, together with certain reflections of them, be pairwise inequivalent.
+We show that this holds for almost every finite family of parameters.
+
+\subsection{Reflections}
+
+Let $\Gamma\subset\{\gamma\in\C:|\gamma|=1\}$ be a finite set containing $\pm1$; in Section~\ref{sec:detection} it consists of $\pm1$ and the phases $\pm\gamma$ of the entry laws supported on lines.
+A \emph{reflection} $\rho$ is a triple $(\epsilon,\varrho,\gamma)$ with $\epsilon,\varrho\in\{0,1\}$ and $\gamma\in\Gamma^d$.
+For a tuple $B=(B_a)_a$ in $M_j(\C)$ put
+\[
+ (\rho B)_a:=\gamma_a\,\mathcal C^\epsilon\mathcal T^\varrho(B_a),
+\]
+where $\mathcal C$ is entrywise complex conjugation and $\mathcal T$ is transposition.
+For the polynomial $P$ let $P^\rho$ be obtained by substituting $x_a\mapsto\gamma_ax_a$, reversing every word if $\varrho=1$, and conjugating every coefficient if $\epsilon=1$; for $w\in\C$ let $w^\rho:=w$ if $\epsilon=0$ and $w^\rho:=\bar w$ if $\epsilon=1$.
+Two tuples $B,B'$ in $M_j(\C)$ are \emph{equivalent} if $B'_a=SB_aS^{-1}$ for all $a$ and some invertible $S$.
+
+\begin{lemma}\label{lem:reflection-divides}
+Let $B$ be a nonzero irreducible diagonal block of the monic tuple at $w\ne P(0)$, and let $\rho$ be a reflection.
+For every $n$, the polynomial $X\mapsto\det(I+\sum_a(\rho B)_a\otimes X_a)$ in the entries of $X\in M_n(\C)^d$ divides $X\mapsto\det(P^\rho(X)-w^\rho)$.
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:linearization}, Lemma~\ref{lem:triangular} and the block triangular structure, $\det(P(X)-w)$ is a nonzero constant times the product over the diagonal blocks of $\det(I+\sum_aB^{(b)}_a\otimes X_a)$, as polynomials in the entries of $X$.
+Substituting $\gamma_aX_a$ for $X_a$ gives the phase factors.
+Taking the full transpose of the $jn\times jn$ matrix gives $\det(I+\sum_aB^{\mathsf T}_a\otimes X_a)=\det(I+\sum_aB_a\otimes X_a^{\mathsf T})$, and $P(X^{\mathsf T})$ is the transpose of the polynomial with reversed words evaluated at $X$.
+Complex conjugation gives $\det(I+\sum_a\overline{B_a}\otimes X_a)=\overline{\det(I+\sum_aB_a\otimes\overline{X_a})}$ and $\overline{\det(P(\overline X)-w)}=\det(\overline P(X)-\bar w)$, where $\overline P$ has conjugated coefficients.
+\end{proof}
+
+\subsection{A fixed matrix size detects nonconstant blocks}
+
+Let $b_0:=q^2$ and let $T=(T_1,\ldots,T_d)$ denote a $d$-tuple of $b_0\times b_0$ complex matrices.
+A property holds for \emph{generic} $T$ if it holds outside a proper Zariski closed subset of $M_{b_0}(\C)^d$.
+
+\begin{lemma}\label{lem:cycle}
+Let $B$ be a nonzero irreducible tuple in $M_j(\C)$ with $j\le q$.
+For generic $T$, the polynomial $t\mapsto\det(I+t\sum_aB_a\otimes T_a)$ is not constant.
+\end{lemma}
+
+\begin{proof}
+Let $S_\ell$ be the span of the words of lengths $1,\ldots,\ell$.
+If $S_\ell=S_{\ell+1}$, then $S_\ell$ is invariant under left multiplication by every $B_a$ and equals the span of all nonempty words.
+Hence $S_{j^2}=M_j(\C)$ by Lemma~\ref{lem:irreducible}(1), and since $\Tr I_j\ne0$ there is a word $B_{i_1}\cdots B_{i_h}$ with $h\le j^2\le b_0$ and nonzero trace.
+Let $E_{r,r'}$ be the matrix units of $M_{b_0}(\C)$ and let $T_a$ be the sum of $E_{r,r+1}$ over those $r\in\{1,\ldots,h\}$ with $i_r=a$, where $r+1$ is read modulo $h$.
+Then $K:=\sum_aB_a\otimes T_a=\sum_{r=1}^hB_{i_r}\otimes E_{r,r+1}$, so $\Tr K^m=0$ for $1\le m<h$ and $\Tr K^h=h\Tr(B_{i_1}\cdots B_{i_h})\ne0$, since the only closed paths of length $h$ traverse the labeled cycle once.
+The expansion $\log\det(I+tK)=\sum_{m\ge1}(-1)^{m+1}t^m\Tr(K^m)/m$ near $t=0$ shows that $\det(I+tK)$ is not constant.
+Nonconstancy in $t$ is the nonvanishing of some coefficient, a polynomial in the entries of $T$; it holds at this $T$, hence generically.
+\end{proof}
+
+\subsection{Coprime radial determinants}
+
+\begin{lemma}\label{lem:resultant}
+Let $\rho_1,\rho_2$ be reflections.
+There is a nonzero polynomial $G\in\C[z,z']$ with the following property.
+If $v\ne P^{\rho_1}(0)$, $v'\ne P^{\rho_2}(0)$ and $G(v,v')\ne0$, then for generic $T$ the polynomials $t\mapsto\det(P^{\rho_1}(tT)-v)$ and $t\mapsto\det(P^{\rho_2}(tT)-v')$ have no common root in $\C$.
+\end{lemma}
+
+\begin{proof}
+Let $\mathbb K$ be the field of rational functions in the entries of $T$, let $z,z'$ be indeterminates, and put $F_1(t,z):=\det(P^{\rho_1}(tT)-z)$, $F_2(t,z'):=\det(P^{\rho_2}(tT)-z')$.
+At $t=0$ these are $(P^{\rho_1}(0)-z)^{b_0}$ and $(P^{\rho_2}(0)-z')^{b_0}$, so both are nonzero polynomials in $t$.
+Suppose $t_0$ in an algebraic closure of $\mathbb K(z,z')$ is a common root.
+Then $t_0$ is algebraic over $\mathbb K(z)$, because $F_1(t,z)$ is a nonzero polynomial in $t$ with coefficients in $\mathbb K[z]$.
+Moreover $F_2(t_0,z')=0$, and $F_2(t_0,z')$ is, up to sign, a monic polynomial of degree $b_0$ in $z'$ with coefficients algebraic over $\mathbb K(z)$, so $z'$ would be algebraic over $\mathbb K(z)$, which is false.
+If one of the polynomials is constant in $t$ there is no root at all.
+Hence the resultant of $F_1$ and $F_2$ with respect to $t$, after clearing denominators, is a nonzero polynomial $H(T,z,z')$; when one of them is constant in $t$, we take $H$ to be that constant power.
+Let $G(z,z')$ be a nonzero coefficient of $H$ as a polynomial in the entries of $T$.
+If $G(v,v')\ne0$, then $H(T,v,v')\ne0$ for generic $T$, and the specialized polynomials have no common root.
+The leading coefficients in $t$ do not vanish for generic $T$ off a further proper algebraic set of levels, which we include in the zero set of $G$ by multiplying $G$ by the corresponding nonzero coefficients.
+\end{proof}
+
+\begin{corollary}\label{cor:separation}
+Let $\rho_1,\rho_2$ and $G$ be as in Lemma~\ref{lem:resultant}.
+Let $B$ and $B'$ be nonzero irreducible diagonal blocks of the monic tuples at $w\ne P(0)$ and $w'\ne P(0)$, respectively.
+If $G(w^{\rho_1},w'^{\rho_2})\ne0$, then $\rho_1B$ and $\rho_2B'$ are not equivalent.
+\end{corollary}
+
+\begin{proof}
+If they were equivalent, they would have the same size $j\le q$, and $D(t):=\det(I+t\sum_a(\rho_1B)_a\otimes T_a)$ would equal $\det(I+t\sum_a(\rho_2B')_a\otimes T_a)$.
+By Lemma~\ref{lem:reflection-divides}, $D$ divides both $\det(P^{\rho_1}(tT)-w^{\rho_1})$ and $\det(P^{\rho_2}(tT)-w'^{\rho_2})$.
+For generic $T$, $D$ is not constant by Lemma~\ref{lem:cycle} and Lemma~\ref{lem:irreducible}(4), so it has a root, which is a common root; this contradicts Lemma~\ref{lem:resultant}.
+\end{proof}
+
+\begin{corollary}\label{cor:generic-tuples}
+Fix $k\ge1$.
+For Lebesgue almost every $(w_1,\ldots,w_k)\in\C^k$ the following hold for all reflections $\rho_1,\rho_2$:
+\begin{enumerate}
+\item if $i\ne i'$, then no reflected nonzero block $\rho_1B$ at $w_i$ is equivalent to a reflected nonzero block $\rho_2B'$ at $w_{i'}$;
+\item if the conjugation indices of $\rho_1$ and $\rho_2$ differ, then no $\rho_1B$ is equivalent to any $\rho_2B'$, where $B,B'$ are nonzero blocks at the same $w_i$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+There are finitely many pairs of reflections.
+For $i\ne i'$, the function $(w_1,\ldots,w_k)\mapsto G(w_i^{\rho_1},w_{i'}^{\rho_2})$ is a nonzero polynomial in the real coordinates, because $w_i^{\rho_1}$ and $w_{i'}^{\rho_2}$ are algebraically independent functions over $\C$.
+In case (2) the pair of levels is $(w_i,\bar w_i)$ or $(\bar w_i,w_i)$, and $w_i,\bar w_i$ are algebraically independent over $\C$ as functions of the two real coordinates of $w_i$.
+The zero set of a nonzero real polynomial has Lebesgue measure zero, and Corollary~\ref{cor:separation} applies off these zero sets and off the hyperplanes $w_i=P(0)$.
+\end{proof}
+
+Two blocks at the same parameter with the same conjugation index, for example a block and its transpose, may be equivalent; this possibility is treated in Section~\ref{subsec:axial}.

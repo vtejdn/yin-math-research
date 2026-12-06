@@ -1,0 +1,694 @@
+\section{Proof of Proposition~\ref{prop:nonaxial-detection}}\label{app:detection}
+
+This appendix gives precise definitions of the objects in Proposition~\ref{prop:nonaxial-detection} and proves the precise form stated as Proposition~\ref{prop:det-main}.
+Throughout, $(w_1,\ldots,w_k)$ satisfies the conclusions of Corollary~\ref{cor:generic-tuples}, $w_v\ne P(0)$, and $B(v)=(B_a(v))_{a=1}^d$ is a nonzero irreducible diagonal block of the monic tuple at $w_v$, of size $j_v$.
+In Proposition~\ref{prop:nonaxial-detection} all $j_v$ equal $j$; the argument below does not use this.
+We assume that for every $v$ there is a nonaxial color $h_v$ with $B_{h_v}(v)\ne0$.
+We write $n=n_N$ for the number of old sites, $W_{a,[n]}$ for the principal $n\times n$ submatrix of $W^{(N)}_a$, and
+\[
+ L_n(v):=I_{j_v}\otimes I_n+\sum_{a=1}^dB_a(v)\otimes W_{a,[n]}\in M_{j_v}(\C)\otimes M_n(\C)
+\]
+for the old pencil at $w_v$, with $j_v\times j_v$ blocks $(\,\cdot\,)_{ii'}$ indexed by sites $i,i'\le n$.
+The proof uses only that $n/N\to1$.
+All matrices $M_{j}(\C)\otimes M_n(\C)$ carry the operator norm $\|\cdot\|$ and the Hilbert--Schmidt norm $\|\cdot\|_{\mathrm{HS}}$.
+
+\subsection{Definitions and the precise statement}
+
+\begin{definition}\label{def:det-supports}
+For a color $a$ let $\Sigma_a$ be the real covariance matrix of $(\Rea\xi_a,\Ima\xi_a)$, so that $\Tr\Sigma_a=\E|\xi_a|^2=1$, and put $\rho_a:=\E\xi_a^2$.
+The \emph{real support} $V_a\subset\C\cong\R^2$ is the range of $\Sigma_a$; it contains the support of $\xi_a$ almost surely, and $\dim_\R V_a\in\{1,2\}$.
+We fix a real orthonormal basis $(e_{a,r})_{r\le\dim V_a}$ of $V_a$ and call $\alpha_a:=e_{a,1}$ the \emph{direction} of $a$; if $\dim V_a=1$, then $V_a=\alpha_a\R$ and $\rho_a=\alpha_a^2$.
+The color $a$ is nonaxial if and only if $\dim V_a=2$ (equivalently $|\rho_a|<1$) or $\alpha_a^4\ne1$, and axial otherwise, in which case $\rho_a=\pm1$.
+The \emph{letter} of $a$ is $\mathsf v_a:=\Sigma_a^{1/2}\epsilon_1+i\,\Sigma_a^{1/2}\epsilon_2\in\C^2$, where $\epsilon_1,\epsilon_2$ is the standard basis of $\R^2$.
+\end{definition}
+
+A direct computation gives $|\mathsf v_a|^2=\Tr\Sigma_a=1$ and $\sum_\ell(\mathsf v_a)_\ell^2=(\Sigma_a)_{11}-(\Sigma_a)_{22}+2i(\Sigma_a)_{12}=\rho_a$.
+The vectors $\mathsf v_a,\overline{\mathsf v_a}$ are linearly independent if and only if $\dim V_a=2$.
+If $\dim V_a=1$ and $\alpha_a=e^{i\vartheta}$, then $\Sigma_a=\sigma\sigma^{\mathsf T}$ with $\sigma=(\cos\vartheta,\sin\vartheta)$, and $\mathsf v_a=\alpha_a\sigma$, $\overline{\mathsf v_a}=\overline{\alpha_a}\sigma$.
+
+\begin{definition}\label{def:det-panels}
+Fix an integer $P\ge2$.
+The \emph{panels} of the old sites are $\Pi_p:=\{i\le n:\ i\equiv p\bmod P\}$, $p\in\mathbb Z_P$.
+The panels are fixed before any fresh entry is drawn.
+\end{definition}
+
+In the regular steps of Section~\ref{sec:restoration} one takes $P=2j$, or $P=4j$ for pairs of sites.
+
+\begin{definition}\label{def:det-corner}
+A \emph{real test} is $C=(C_v)_v\in\bigoplus_vM_{j_v}(\C)$, and it is a \emph{unit} test if $\sum_v\|C_v\|_{\mathrm{HS}}^2=1$.
+For a family $F=(F(v))_v$ with $F(v)\in M_{j_v}(\C)\otimes M_n(\C)$, colors $a,b$ and sites $i,i'\le n$ put
+\[
+ K^C_{ab}[F](i,i'):=\sum_v\Bigl\{\Tr\bigl(C_v^*B_a(v)F(v)_{ii'}B_b(v)\bigr)+\Tr\bigl(C_vB_a(v)^*(F(v)^*)_{ii'}B_b(v)^*\bigr)\Bigr\}.
+\]
+For an ordered pair $(\Pi,\Pi')$ of distinct panels, the \emph{$C$-tested corner matrix} $M^C_{\Pi\Pi'}[F]$ is the real matrix with rows indexed by triples $(i,a,r)$, $i\in\Pi$, $r\le\dim V_a$, columns indexed by triples $(i',b,r')$, $i'\in\Pi'$, $r'\le\dim V_b$, and entries
+\[
+ M^C_{\Pi\Pi'}[F]_{(i,a,r),(i',b,r')}:=\Rea\bigl(\overline{e_{a,r}}\,e_{b,r'}\,K^C_{ab}[F](i,i')\bigr).
+\]
+Its singular values are taken for the real matrix exactly as displayed, with no further normalization.
+The $C$-tested corner matrix of the step is $M^C_{\Pi\Pi'}[G]$ with $G(v)$ the old inverse at $w_v$.
+\end{definition}
+
+The next lemma identifies Definition~\ref{def:det-corner} with the real bilinear form that the regular and initial steps test.
+
+\begin{lemma}\label{lem:det-polarization}
+Let $G(v)\in M_{j_v}(\C)\otimes M_n(\C)$, and let $x=(x_{a,i})$ be fresh coordinates of the form $x=y+y'$, with $y_{a,i}=\sum_rt_{a,i,r}e_{a,r}$ supported on $i\in\Pi$ and $y'_{b,i'}=\sum_{r'}t'_{b,i',r'}e_{b,r'}$ supported on $i'\in\Pi'$, where $t,t'$ are real.
+Put $Q_v(x):=\sum_{a,b}\sum_{i,i'\le n}\overline{x_{a,i}}\,x_{b,i'}\,B_a(v)G(v)_{ii'}B_b(v)$.
+Then the part of $\Rea\sum_v\Tr(C_v^*Q_v(x))$ that is bilinear in $(t,t')$ equals $t^{\mathsf T}M^C_{\Pi\Pi'}[G]\,t'$.
+\end{lemma}
+
+\begin{proof}
+The bilinear part consists of the terms with $i\in\Pi,i'\in\Pi'$ and those with $i\in\Pi',i'\in\Pi$.
+For the latter, $\Rea z=\Rea\bar z$ and $\overline{\Tr Z}=\Tr Z^*$ give
+\[
+ \Rea\bigl(\overline{y'_{a,i}}y_{b,i'}\Tr(C^*_vB_aG_{ii'}B_b)\bigr)=\Rea\bigl(\overline{y_{b,i'}}y'_{a,i}\Tr(C_vB_b^*(G^*)_{i'i}B_a^*)\bigr).
+\]
+Exchanging the names $a\leftrightarrow b$ and $i\leftrightarrow i'$ and adding the first group gives $\Rea\sum_{a,b}\sum_{i\in\Pi,i'\in\Pi'}\overline{y_{a,i}}y'_{b,i'}K^C_{ab}[G](i,i')$.
+Inserting $\overline{y_{a,i}}y'_{b,i'}=\sum_{r,r'}t_{a,i,r}t'_{b,i',r'}\overline{e_{a,r}}e_{b,r'}$ proves the claim.
+\end{proof}
+
+Since the Schur term in \eqref{eq:schur-ratio} carries the factor $-N^{-1}$ and the fresh coordinates are $N^{1/2}$ times the entries, the tested cross term of two panels in Proposition~\ref{prop:regular} is $-N^{-1}t^{\mathsf T}M^C_{\Pi\Pi'}[G]t'$ with $t,t'$ of order one per site.
+
+\begin{definition}\label{def:det-admissible}
+Let $L_n(v)^+$ be the Moore--Penrose inverse of $L_n(v)$, which is $L_n(v)^{-1}$ when the old pencil is invertible.
+The \emph{rank defect} of a family $F$ as in Definition~\ref{def:det-corner} is $\mathrm{R}(F):=\sum_v\rank\bigl(F(v)-L_n(v)^+\bigr)$.
+For $c,\theta>0$, a \emph{good old history with margins $(c,\theta)$} is a realization of the entries $\{(W_a)_{ii'}:i,i'\le n,\ a\le d\}$ for which, for every unit test $C$, every ordered pair $(\Pi,\Pi')$ of distinct panels and every family $F$,
+\begin{equation}\label{eq:det-good}
+ \#\bigl\{\text{singular values of }M^C_{\Pi\Pi'}[F]\text{ that are }\ge c\bigr\}\ \ge\ \theta n-\kappa_0\,\mathrm{R}(F),
+ \qquad\kappa_0:=4\max_vj_v .
+\end{equation}
+\end{definition}
+
+\begin{proposition}\label{prop:det-main}
+Under the standing assumptions of this appendix and for every $P\ge2$ there are $c,\theta,c_1>0$ and $C_1<\infty$ such that, for every $N$, the set of good old histories with margins $(c,\theta)$ contains an event, determined by the entries among the first $n$ sites, whose complement has probability at most $C_1e^{-c_1N}$.
+\end{proposition}
+
+\begin{remark}\label{rem:det-usage}
+The families used in Section~\ref{sec:restoration} have rank defect $O_q(k_N)$, so that \eqref{eq:det-good} gives at least $\theta n-O_q(k_N)$ singular values at least $c$.
+If $L_m$ is the old pencil after $m-n\le k_N$ omitted sites have been restored and both $L_m$ and $L_n$ are invertible, then the Schur complement formula writes the top left $n$-site block of $L_m^{-1}$ as $L_n^{-1}+L_n^{-1}XS^{-1}YL_n^{-1}$ with $S$ of size $j(m-n)$, so its rank defect is at most $j(m-n)$.
+If $L_n=\sum_ks_ku_kv_k^*$ is a singular value decomposition with $s_1\le s_2\le\cdots$, the top inverse at a cut $\sum_{k>r}s_k^{-1}v_ku_k^*$ has rank defect at most $r$.
+A family padded by zeros on the restored sites and restricted to the old panels changes no entry of $M^C_{\Pi\Pi'}$.
+In this sense Proposition~\ref{prop:det-main} is the precise form of Proposition~\ref{prop:nonaxial-detection}.
+\end{remark}
+
+\subsection{Rank and counting inequalities}
+
+Let $(\mathfrak N,\tau)$ be a von Neumann algebra with a faithful normal tracial state and let $U(\mathfrak N)$ be the $*$-algebra of closed densely defined operators affiliated with $\mathfrak N$, with strong sums and products \cite{MSY23}.
+For $T\in U(\mathfrak N)$ let $l(T),r(T)$ be its left and right support projections; they are equivalent, and we put $\operatorname{rk}(T):=\tau(r(T))=\tau(l(T))$.
+Then $\operatorname{rk}(T_1+T_2)\le\operatorname{rk}T_1+\operatorname{rk}T_2$ and $\operatorname{rk}(T_1T_2)\le\min(\operatorname{rk}T_1,\operatorname{rk}T_2)$, because $r(T_1+T_2)\le r(T_1)\vee r(T_2)$, $l(T_1T_2)\le l(T_1)$ and $r(T_1T_2)\le r(T_2)$.
+For $n\times n$ matrices with $\tau=n^{-1}\Tr$ we have $\operatorname{rk}T=n^{-1}\rank T$.
+
+\begin{lemma}\label{lem:det-entries}
+Let $Y\in M_J(U(\mathfrak N))$ and give $M_J(\mathfrak N)$ the trace $\Tr_J\otimes\tau$.
+Then every entry satisfies $\operatorname{rk}(Y_{st})\le(\Tr_J\otimes\tau)(l(Y))$ and $\operatorname{rk}(Y_{st})\le(\Tr_J\otimes\tau)(r(Y))$.
+\end{lemma}
+
+\begin{proof}
+Let $\varepsilon_t\colon\mathcal K\to\mathcal K^J$ be the inclusion of the $t$-th coordinate, so that $Y_{st}=\varepsilon_s^*Y\varepsilon_t$.
+If $\varepsilon_t\xi\in\ker Y$ then $\xi\in\ker Y_{st}$, hence $r(Y_{st})\le r(r(Y)\varepsilon_t)$, and $\tau(r(r(Y)\varepsilon_t))=(\Tr_J\otimes\tau)(l(r(Y)\varepsilon_t))\le(\Tr_J\otimes\tau)(r(Y))$, by equivalence of left and right supports in $M_{J+1}(\mathfrak N)$.
+The other inequality follows by taking adjoints.
+\end{proof}
+
+\begin{lemma}\label{lem:det-count}
+Let $T_1,T_3\in U(\mathfrak N)$ and $T_2\in\mathfrak N$ with $\|T_2\|\le\varepsilon$, and suppose $T:=T_1+T_2+T_3$ is bounded.
+Then for every $c>0$,
+\[
+ \tau\bigl(1_{(c,\infty)}(|T|)\bigr)\ \ge\ \tau\bigl(1_{(c+\varepsilon,\infty)}(|T_1|)\bigr)-\operatorname{rk}(T_3).
+\]
+\end{lemma}
+
+\begin{proof}
+For $M>c+\varepsilon$ let $p:=1_{(c+\varepsilon,M]}(|T_1|)$ and $q:=p\wedge(1-r(T_3))$, so that $\tau(q)\ge\tau(p)-\operatorname{rk}(T_3)$.
+For $0\ne\xi\in q\mathcal K$ we have $\xi\in\operatorname{dom}T_1$, $T_3\xi=0$ and $\|T_1\xi\|>(c+\varepsilon)\|\xi\|$, hence $\|T\xi\|>c\|\xi\|$.
+With $e:=1_{[0,c]}(|T|)$ this gives $e\wedge q=0$, hence $\tau(e)+\tau(q)=\tau(e\vee q)\le1$ and $\tau(1_{(c,\infty)}(|T|))=1-\tau(e)\ge\tau(q)$.
+Let $M\to\infty$.
+\end{proof}
+
+For matrices, Lemma~\ref{lem:det-count} is the Weyl inequality $\sigma_{i+r}(A)\le\sigma_i(A+E)+\|E'\|$ for $\rank E\le r$, rewritten for counting functions.
+We also use two elementary matrix facts.
+First, if $E$ is any matrix and $t>0$, then $E$ is the sum of a matrix of rank at most $\|E\|^2_{\mathrm{HS}}/t^2$ and a matrix of norm at most $t$, by splitting its singular value decomposition.
+Hence, by Lemma~\ref{lem:det-count},
+\begin{equation}\label{eq:det-hs-count}
+ \#\{\sigma(A+E)>c\}\ \ge\ \#\{\sigma(A)>c+t\}-t^{-2}\|E\|_{\mathrm{HS}}^2,
+ \qquad
+ \#\{\sigma(A+E)<c\}\ \le\ \#\{\sigma(A)<c+t\}+t^{-2}\|E\|^2_{\mathrm{HS}} .
+\end{equation}
+Second, if $f\colon\R\to\C$ is $\lambda$-Lipschitz and $H,H'$ are Hermitian matrices of the same size with orthonormal eigenbases $(h_s)$, $(h'_t)$ and eigenvalues $(\lambda_s),(\lambda'_t)$, then
+\begin{equation}\label{eq:det-lip}
+ \|f(H)-f(H')\|_{\mathrm{HS}}^2=\sum_{s,t}|f(\lambda_s)-f(\lambda'_t)|^2|\langle h_s,h'_t\rangle|^2\le\lambda^2\|H-H'\|^2_{\mathrm{HS}} .
+\end{equation}
+
+\begin{lemma}\label{lem:det-rank-corner}
+For every test $C$, colors and panels, and every family $E$, the real rank of $M^C_{\Pi\Pi'}[E]$ is at most $4\sum_vj_v\rank E(v)$, and $\|M^C_{\Pi\Pi'}[E]\|\le K_1\|C\|_{\max}\max_v\|E(v)\|$, where $\|C\|_{\max}:=\max_v\|C_v\|$ and $K_1:=2d^2\sum_vj_v\max_c\|B_c(v)\|^2$.
+Moreover $\|M^C_{\Pi\Pi'}[E]\|_{\mathrm{HS}}\le K_1\max_v\|C_v\|\sum_v\|E(v)\|_{\mathrm{HS}}$.
+\end{lemma}
+
+\begin{proof}
+Write $E(v)=\sum_{l\le\rho_v}x_ly_l^*$ with $\rho_v=\rank E(v)$ and $x_l,y_l\in\C^{j_v}\otimes\C^n$ with site components $x_{l,i},y_{l,i}\in\C^{j_v}$.
+Then $\overline{e_{a,r}}e_{b,r'}\Tr(C_v^*B_aE_{ii'}B_b)=\sum_l\bigl(y_{l,i'}^*B_be_{b,r'}\bigr)\bigl(C_v^*B_ax_{l,i}\overline{e_{a,r}}\bigr)$ is a sum of $\rho_v$ products of a row vector of length $j_v$ depending on the column index and a column vector depending on the row index, so this complex matrix has rank at most $j_v\rho_v$.
+The same holds for the term with $E^*$.
+Taking real parts at most doubles the real rank.
+For the norm, $(\Tr_j\otimes\mathrm{id})(Y)=\sum_s(\epsilon_s^*\otimes1)Y(\epsilon_s\otimes1)$ has norm at most $j\|Y\|$, and the matrix of real parts of the entries of a complex matrix $Z$ has norm at most $\|Z\|$; the block of all colors and directions is bounded by the sum over the $d^2$ color pairs.
+For the Hilbert--Schmidt bound, $|\Tr(C_v^*B_aE_{ii'}B_b)|\le\|C_v\|\,\|B_a\|\,\|B_b\|\,j_v^{1/2}\|E_{ii'}\|_{\mathrm{HS}}$, the second term involves $(E^*)_{ii'}=(E_{i'i})^*$, and summing the squares over $i,i'$ gives the claim.
+\end{proof}
+
+\subsection{The ordered model}
+
+Let $\mathsf X:=[0,1]\times\mathbb Z_P$ with the product $\mu$ of Lebesgue measure and the uniform probability on $\mathbb Z_P$, and write $x=(t(x),\phi(x))$ for the \emph{slow time} and the \emph{fast label} of $x\in\mathsf X$.
+Let $\mathfrak L:=\bigoplus_{a=1}^d\C^2$ with inclusions $\iota_a$.
+For a color $a$ and $x,y\in\mathsf X$ put
+\[
+ \psi_a(x,y):=\iota_a(\mathsf v_a)\ \text{if }t(x)<t(y),\qquad
+ \psi_a(x,y):=\iota_a(\overline{\mathsf v_a})\ \text{if }t(x)>t(y),\qquad
+ \psi_a(x,y):=0\ \text{otherwise},
+\]
+and $\widetilde\psi_a:=\overline{\psi_a}$, with entrywise conjugation in the standard basis.
+Let $\mathcal H:=\bigoplus_{l\ge0}\mathcal H_l$ with $\mathcal H_l:=L^2(\mathsf X^{l+1},\mu^{\otimes(l+1)};\mathfrak L^{\otimes l})$; an element of $\mathcal H_l$ is a function of a \emph{path} $(x_0,\ldots,x_l)$ with left vertex $x_0$ and right vertex $x_l$.
+Let $\hat1\in\mathcal H_0=L^2(\mathsf X)$ be the constant function one.
+For a bounded measurable $\chi\colon\mathsf X^2\to\mathfrak L$ define the creation operator
+\[
+ (\ell(\chi)\varphi)(x_0,x_1,\ldots,x_{l+1}):=\chi(x_0,x_1)\otimes\varphi(x_1,\ldots,x_{l+1}),\qquad\varphi\in\mathcal H_l .
+\]
+Its adjoint vanishes on $\mathcal H_0$ and is $(\ell(\chi)^*\varphi)(x_1,\ldots,x_l)=\int\langle\chi(x_0,x_1),\varphi(x_0,x_1,\ldots,x_l)\rangle_1\dd\mu(x_0)$ on $\mathcal H_l$, $l\ge1$, where $\langle\cdot,\cdot\rangle_1$ contracts the first tensor factor and is antilinear in its first argument; both have norm at most $\sup|\chi|$.
+Put
+\[
+ S_a:=\ell(\psi_a)+\ell(\psi_a)^*,\qquad\widetilde S_a:=\ell(\widetilde\psi_a)+\ell(\widetilde\psi_a)^*,
+\]
+and let $g\in L^\infty(\mathsf X)$ act by $(g\varphi)(x_0,\ldots,x_l):=g(x_0)\varphi(x_0,\ldots,x_l)$.
+Let $D:=L^\infty(\mathsf X)$, let $D_{\mathrm{slow}}\subset D$ consist of the functions of $t$ alone, and let $e_p:=1_{\{\phi=p\}}\in D$.
+Let $\mathcal H^\circ$ be the closure of $\mathfrak M^\sharp\hat1$, where $\mathfrak M^\sharp$ is the von Neumann algebra on $\mathcal H$ generated by $D$ and all $S_a,\widetilde S_a$, and let $\mathfrak M$ be the restriction of $\mathfrak M^\sharp$ to $\mathcal H^\circ$.
+Put $\tau(x):=\langle\hat1,x\hat1\rangle$, $\mathcal A:=W^*(S_1,\ldots,S_d)$, $\widetilde{\mathcal A}:=W^*(\widetilde S_1,\ldots,\widetilde S_d)$ and $\mathfrak M_0:=W^*(D_{\mathrm{slow}}\cup\mathcal A\cup\widetilde{\mathcal A})$, all inside $\mathfrak M$.
+Since $D\hat1$ is dense in $\mathcal H_0$, we have $\mathcal H_0\subset\mathcal H^\circ$.
+
+For $g\in L^\infty(\mathsf X)$ let $\mathsf R_g$ multiply a path function by $g(x_l)$, the value at the right vertex.
+Creation and annihilation change only the left end of a path, and on $\mathcal H_0$ the left and right vertices coincide, so $\mathsf R_g$ commutes with every $\ell(\chi)$, $\ell(\chi)^*$ and every element of $D$.
+Hence $\mathsf R_g$ commutes with $\mathfrak M^\sharp$, and $x\,g\hat1=\mathsf R_gx\hat1$ for $x\in\mathfrak M^\sharp$.
+
+\begin{lemma}\label{lem:det-fock-moments}
+Let $m\ge1$, let each $Y_k$, $k\le m$, be $S_{a_k}$ or $\widetilde S_{a_k}$ with letter function $\chi_k\in\{\psi_{a_k},\widetilde\psi_{a_k}\}$, and let $g_0,\ldots,g_m\in L^\infty(\mathsf X)$.
+For a noncrossing pair partition $\pi\in NC_2(m)$ let $[\,\cdot\,]_\pi$ be the quotient map of $\{0,\ldots,m\}$ by the equivalence relation generated by $0\sim m$ and, for each pair $\{k<k'\}$ of $\pi$, by $k\sim k'-1$ and $k-1\sim k'$, and let $V_\pi$ be its image.
+Then
+\begin{equation}\label{eq:det-moment}
+ \tau(g_0Y_1g_1\cdots Y_mg_m)=\sum_{\pi\in NC_2(m)}\int_{\mathsf X^{V_\pi}}\prod_{k=0}^mg_k(x_{[k]})\prod_{\{k<k'\}\in\pi}\bigl\langle\chi_k(x_{[k]},x_{[k-1]}),\chi_{k'}(x_{[k]},x_{[k-1]})\bigr\rangle\dd\mu^{\otimes V_\pi}(x),
+\end{equation}
+the sum being empty for odd $m$.
+\end{lemma}
+
+\begin{proof}
+Write each $Y_k=\ell(\chi_k)+\ell(\chi_k)^*$ and expand.
+Applied to $\hat1$, the operators act from $k=m$ down to $k=1$, and a term contributes to $\langle\hat1,\cdot\,\rangle$ only if the number of annihilations never exceeds the number of creations and the final path has length zero.
+In such a term every annihilation $\ell(\chi_k)^*$ removes the edge created by the latest unmatched creation $\ell(\chi_{k'})$, $k'>k$, which defines a bijection between contributing terms and $\pi\in NC_2(m)$.
+Label the left vertex of the path just after $Y_{k+1}$ has acted (or initially, for $k=m$) by the gap index $k$.
+The creation by $Y_{k'}$ adds a new left vertex, labelled $k'-1$, joined by the letter $\chi_{k'}(x_{k'-1},x_{k'})$ to the previous left vertex $k'$.
+The annihilation by $Y_k$ acts when the left vertex is $k=k'-1$, contracts $\chi_k(x_k,x_{k-1})$ against that letter, integrates out the left vertex, and leaves the left vertex $k-1=k'$.
+Each multiplication by $g_k$ evaluates at the current left vertex $k$, and the final inner product with $\hat1$ integrates the vertex $0=m$.
+Thus each class of $V_\pi$ is introduced once and integrated once against $\mu$, which is \eqref{eq:det-moment}.
+\end{proof}
+
+The classes $V_\pi$ are the blocks of the Kreweras complement of $\pi$, with the gaps $0$ and $m$ merged, so $|V_\pi|=m/2+1$.
+The pairing weights are, for $u=x_{[k]}$ and $w=x_{[k-1]}$ with $t(u)\ne t(w)$,
+\begin{equation}\label{eq:det-weights}
+ \langle\psi_a,\psi_b\rangle=\langle\widetilde\psi_a,\widetilde\psi_b\rangle=\delta_{ab},\qquad
+ \langle\widetilde\psi_a(u,w),\psi_b(u,w)\rangle=\delta_{ab}\begin{cases}\rho_a,&t(u)<t(w),\\ \overline{\rho_a},&t(u)>t(w),\end{cases}
+\end{equation}
+and $\langle\psi_a(u,w),\widetilde\psi_b(u,w)\rangle$ is the complex conjugate of the latter.
+
+\begin{lemma}\label{lem:det-tree}
+For each $a$ let $\eta_a$ be a bounded centered complex random variable with real covariance $\Sigma_a$, and let $Z^{(N)}_a$ be Hermitian $N\times N$ matrices with zero diagonal, independent entries $(Z_a)_{ik}=N^{-1/2}\eta_{a,ik}$ for $i<k$ distributed as $N^{-1/2}\eta_a$, all colors independent.
+Let $Y_k\in\{Z_{a_k,[n]},\overline{Z_{a_k,[n]}}\}$, and let $\Delta_k:=\operatorname{diag}(g_k(i/n,i\bmod P))_{i\le n}$ with $g_k(\cdot,p)$ continuous on $[0,1]$.
+Let $Y_k^\infty$ be $S_{a_k}$ or $\widetilde S_{a_k}$ correspondingly.
+Then $\E\,n^{-1}\Tr(\Delta_0Y_1\Delta_1\cdots Y_m\Delta_m)\to\tau(g_0Y_1^\infty g_1\cdots Y^\infty_mg_m)$.
+\end{lemma}
+
+\begin{proof}
+Let $K'$ bound all $|\eta_a|$, let $\|g\|:=\max_k\sup|g_k|$, and write $\mathbf i=(i_0,\ldots,i_{m-1})\in[n]^m$ with $i_m:=i_0$.
+Then
+\begin{equation}\label{eq:det-tree-expansion}
+ \E\,\frac1n\Tr(\Delta_0Y_1\Delta_1\cdots Y_m\Delta_m)=\frac1n\sum_{\mathbf i}\Bigl(\prod_{k=0}^{m}g_k(i_k/n,i_k\bmod P)\Bigr)\,\E\prod_{k=1}^m(Y_k)_{i_{k-1}i_k}.
+\end{equation}
+
+\emph{Step 1: vanishing terms.}
+The factor $(Y_k)_{i_{k-1}i_k}$ is zero if $i_{k-1}=i_k$, and otherwise it is $N^{-1/2}$ times $\eta_{a_k,e}$ or its conjugate, where $e=\{i_{k-1},i_k\}$ is the unordered \emph{edge} of step $k$.
+The variables $\eta_{a,e}$ for distinct pairs $(a,e)$ are independent and centered.
+Hence the expectation in \eqref{eq:det-tree-expansion} vanishes unless no step is a loop and every pair $(a_k,e_k)$ occurs for at least two steps.
+For the remaining sequences let $\mathsf V(\mathbf i)$ be the set of distinct indices and $\mathsf E(\mathbf i)$ the set of distinct edges.
+The edges form a connected graph, because consecutive steps share an index, so $|\mathsf V|\le|\mathsf E|+1$, and $|\mathsf E|\le m/2$ because each edge carries at least two steps.
+
+\emph{Step 2: lower order terms.}
+Each factor has modulus at most $K'N^{-1/2}$, so each summand is at most $\|g\|^{m+1}K'^mN^{-m/2}$.
+The partition of $\{0,\ldots,m-1\}$ into level sets of $\mathbf i$ takes at most $m^m$ values, and a given partition with $V$ blocks is realized by at most $n^V$ sequences.
+The sequences with $|\mathsf V|\le\lfloor m/2\rfloor$, which include all sequences when $m$ is odd, therefore contribute at most $m^m\|g\|^{m+1}K'^m\,n^{-1}n^{m/2}N^{-m/2}\le m^m\|g\|^{m+1}K'^m\,n^{-1/2}$ in absolute value.
+
+\emph{Step 3: leading terms.}
+Let $m$ be even and $|\mathsf V|=m/2+1$.
+Then $|\mathsf E|=m/2$, every edge carries exactly two steps, and the graph is a tree.
+A closed walk on a tree traverses each edge as often in one direction as in the other, so the two steps $k<k'$ on an edge satisfy $i_{k-1}=i_{k'}=:w$ and $i_k=i_{k'-1}=:u$.
+These pairs form a pair partition $\pi$ of $\{1,\ldots,m\}$.
+It is noncrossing: between the steps $k$ and $k'$ the walk goes from $u$ back to $u$ without using the edge $\{u,w\}$, so it stays in the component of $u$ in the tree with that edge removed, and any edge traversed strictly between $k$ and $k'$ cannot be traversed after $k'$, since the walk is then in the other component until it uses $\{u,w\}$ again, which it does not.
+By the displayed equalities, $\mathbf i$ is constant on the classes of $V_\pi$ of Lemma~\ref{lem:det-fock-moments}, and since $|V_\pi|=m/2+1=|\mathsf V|$, distinct classes carry distinct indices.
+Conversely, for $\pi\in NC_2(m)$ and an injective map $\lambda\colon V_\pi\to[n]$ the sequence $i_k:=\lambda([k]_\pi)$ is a closed walk without loops in which both steps of a pair traverse the same edge in opposite directions; it has $m/2+1$ distinct indices, so its connected graph has at least $m/2$ edges, and hence distinct pairs use distinct edges.
+This is a bijection between the leading sequences and the pairs $(\pi,\lambda)$.
+By independence over distinct edges, the expectation of a leading summand is $\prod_{\{k<k'\}\in\pi}\E[(Y_k)_{wu}(Y_{k'})_{uw}]$.
+If $a_k\ne a_{k'}$ this vanishes.
+Otherwise, with $Z=Z_{a_k}$, $\eta=\eta_{a_k}$, $\E|\eta|^2=\Tr\Sigma_{a_k}=1$ and $\E\eta^2=\rho_{a_k}$, the identities $(\overline Z)_{wu}=Z_{uw}$ and $Z_{wu}=\overline{Z_{uw}}$ give
+\[
+ N\E[Z_{wu}Z_{uw}]=N\E[\overline Z_{wu}\overline Z_{uw}]=1,\qquad
+ N\E[\overline Z_{wu}Z_{uw}]=N\E[Z_{uw}^2]=\rho_{a_k}1_{u<w}+\overline{\rho_{a_k}}1_{u>w},
+\]
+and $N\E[Z_{wu}\overline Z_{uw}]$ is the conjugate of the last value.
+These are the weights \eqref{eq:det-weights} with $t(u)<t(w)$ replaced by $u<w$.
+For $\pi\in NC_2(m)$ and $x\in\mathsf X^{V_\pi}$ let $\Phi_\pi(x)$ be the integrand of \eqref{eq:det-moment}, with the weight set to zero when two slow times in a pair coincide.
+For $\lambda\colon V_\pi\to[n]$ put $x(\lambda)_r:=(\lambda(r)/n,\lambda(r)\bmod P)$; for injective $\lambda$, the order of $\lambda(r),\lambda(r')$ is the order of the slow times.
+Hence the leading part of \eqref{eq:det-tree-expansion} equals
+\[
+ \sum_{\pi\in NC_2(m)}\frac{1}{nN^{m/2}}\sum_{\lambda\ \text{injective}}\Phi_\pi(x(\lambda))
+ =\Bigl(\frac nN\Bigr)^{m/2}\sum_{\pi\in NC_2(m)}\Bigl(n^{-m/2-1}\sum_{\lambda\in[n]^{V_\pi}}\Phi_\pi(x(\lambda))+O(n^{-1})\Bigr),
+\]
+since $|\Phi_\pi|\le\|g\|^{m+1}$ and at most $(m/2+1)^2n^{m/2}$ maps $\lambda$ are not injective.
+
+\emph{Step 4: Riemann sums.}
+Fix $\pi$, put $V:=|V_\pi|$ and fix fast labels $\varphi\in\mathbb Z_P^V$.
+The function $\Phi_\pi(\cdot,\varphi)$ on $[0,1]^V$ is bounded by $\|g\|^{m+1}$, uniformly continuous on each set $\Omega_\varepsilon:=\{s:\ |s_r-s_{r'}|\ge\varepsilon\text{ for }r\ne r'\}$, because there the order pattern of the slow times is locally constant and the $g_k(\cdot,p)$ are uniformly continuous, and $\operatorname{Leb}([0,1]^V\setminus\Omega_\varepsilon)\le V^2\cdot2\varepsilon$.
+The points $\lambda/n$ with $\lambda(r)\equiv\varphi_r\bmod P$ form a product grid with $n/P+O(1)$ points per coordinate, at spacing $P/n$.
+Assign to each grid point the half-open box of side $P/n$ to its left in every coordinate.
+For $n$ so large that $P/n<\varepsilon/2$ and the oscillation of $\Phi_\pi(\cdot,\varphi)$ on boxes contained in $\Omega_{\varepsilon/2}$ is at most $\varepsilon$, the boxes meeting $[0,1]^V\setminus\Omega_\varepsilon$ lie in the complement of $\Omega_{2\varepsilon}$, so
+\[
+ \Bigl|\,n^{-V}\!\!\sum_{\lambda\equiv\varphi}\Phi_\pi(x(\lambda))-P^{-V}\!\!\int_{[0,1]^V}\Phi_\pi(s,\varphi)\dd s\Bigr|
+ \le P^{-V}\bigl(\varepsilon+2\|g\|^{m+1}\cdot4V^2\varepsilon\bigr)+O(n^{-1}),
+\]
+where $O(n^{-1})$ accounts for the boundary boxes.
+Summing over $\varphi$ and letting $\varepsilon\downarrow0$ gives $n^{-V}\sum_\lambda\Phi_\pi(x(\lambda))\to\int\Phi_\pi\dd\mu^{\otimes V}$.
+Since $n/N\to1$, the expectation \eqref{eq:det-tree-expansion} converges to the right side of \eqref{eq:det-moment}, which is $\tau(g_0Y^\infty_1g_1\cdots Y^\infty_mg_m)$ by Lemma~\ref{lem:det-fock-moments}.
+\end{proof}
+
+By linearity, Lemma~\ref{lem:det-tree} extends to every noncommutative polynomial $\mathsf Q$ with complex coefficients in the variables $y_a,\tilde y_a$ and finitely many diagonal letters $g$ as in the lemma: $\E\,n^{-1}\Tr\mathsf Q(Z_{[n]},\overline{Z_{[n]}},\Delta)\to\tau(\mathsf Q(S,\widetilde S,g))$, where $Z_{[n]}=(Z_{a,[n]})_a$.
+The same holds for matrices of such polynomials with $(\Tr_J\otimes n^{-1}\Tr)$ and $\Tr_J\otimes\tau$.
+
+Variables $\eta_a$ as in Lemma~\ref{lem:det-tree} exist, for example the truncations constructed in Lemma~\ref{lem:det-truncation} below.
+By Lemma~\ref{lem:det-tree}, $\tau$ is a limit of tracial states on the $*$-algebra generated by $\{g:\ g(\cdot,p)\text{ continuous}\}$ and all $S_a,\widetilde S_a$, hence tracial there, and by weak density and normality of the vector state it is tracial on $\mathfrak M$.
+Since $\hat1$ is cyclic for $\mathfrak M$ on $\mathcal H^\circ$, it is separating, so $\tau$ is a faithful normal tracial state on $\mathfrak M$.
+For a von Neumann subalgebra $\mathfrak N\subset\mathfrak M$ let $E_{\mathfrak N}$ be the $\tau$-preserving conditional expectation; $E_{\mathfrak N}(x)\hat1$ is the orthogonal projection of $x\hat1$ onto the closure of $\mathfrak N\hat1$.
+In particular $E_D(x)\hat1$ is the $\mathcal H_0$-component of $x\hat1$.
+
+\begin{lemma}\label{lem:det-free}
+The families $(S_a)_a$ and $(\widetilde S_a)_a$ are free standard semicircular families, and each of $\mathcal A$ and $\widetilde{\mathcal A}$ is free from $D$ in $(\mathfrak M,\tau)$.
+For an axial color, $\widetilde S_a=\rho_aS_a$.
+\end{lemma}
+
+\begin{proof}
+If all $Y_k$ are of the form $S_{a_k}$, the weights in \eqref{eq:det-moment} are $\delta_{a_ka_{k'}}$ and do not depend on the vertices, so the integral factorizes over the classes of $V_\pi$.
+By traciality, $\tau(g_0Y_1g_1\cdots Y_mg_m)=\tau(Y_1g_1\cdots Y_m(g_mg_0))$, and \eqref{eq:det-moment} becomes $\sum_{\pi\in NC_2(m)}\prod_{\{k,k'\}\in\pi}\delta_{a_ka_{k'}}\prod_{V}\tau(\prod_{k\in V}g_k)$, the product over the blocks of the Kreweras complement with $g_mg_0$ in the last position.
+For $g_k=1$ this shows that $(S_a)$ has the moments of a free standard semicircular family, whose free cumulants are $\kappa_\pi[S_{a_1},\ldots,S_{a_m}]=\prod_{\{k,k'\}\in\pi}\delta_{a_ka_{k'}}$ for $\pi\in NC_2(m)$ and vanish for other $\pi\in NC(m)$ \cite[Lectures~8 and~11]{NS06}.
+For a family $(s_a)$ free from an algebra $D'$, \cite[Theorem~14.4]{NS06} gives $\varphi(s_{a_1}b_1\cdots s_{a_m}b_m)=\sum_{\pi\in NC(m)}\kappa_\pi[s_{a_1},\ldots,s_{a_m}]\varphi_{K(\pi)}[b_1,\ldots,b_m]$.
+Hence all mixed moments of $(S_a)$ and $D$ coincide with those of a free pair with the same marginals, so $\mathcal A$ and $D$ are free.
+The same argument applies to $(\widetilde S_a)$.
+For an axial color $\mathsf v_a$ is a real multiple of a real vector if $\rho_a=1$ and $i$ times one if $\rho_a=-1$, so $\widetilde\psi_a=\rho_a\psi_a$.
+\end{proof}
+
+\begin{lemma}\label{lem:det-wick}
+For a word $\omega=a_1\cdots a_l$ in the colors put $\Psi_\omega(x_0,\ldots,x_l):=\psi_{a_1}(x_0,x_1)\otimes\cdots\otimes\psi_{a_l}(x_{l-1},x_l)\in\mathcal H_l$, with $\Psi_\emptyset=\hat1$, and define $\widetilde\Psi_\omega$ with $\widetilde\psi$.
+The vectors $(\Psi_\omega)_\omega$ are orthonormal and $\mathcal A\hat1$ lies in their closed span; the closed span of $\{\Psi_\omega:\omega\text{ a word in the axial colors}\}$ is the closure of $W^*(S_a:a\text{ axial})\hat1$.
+The same holds with tildes.
+\end{lemma}
+
+\begin{proof}
+Vectors of different lengths lie in different $\mathcal H_l$, and for words of equal length with different colors at some position the letters lie in orthogonal summands of $\mathfrak L$; for equal words $|\Psi_\omega|=1$ pointwise off a null set.
+We have $\ell(\psi_a)\Psi_\omega=\Psi_{a\omega}$ and $\ell(\psi_a)^*\Psi_{b\omega'}=\delta_{ab}\Psi_{\omega'}$, $\ell(\psi_a)^*\hat1=0$, because $\int|\psi_a(x_0,x_1)|^2\dd\mu(x_0)=1$.
+Thus the span of $\{\Psi_\omega\}$ is invariant under all $S_a$, and its closure is invariant under $\mathcal A$.
+Restricted to axial words the same computation shows that the span is the image of the polynomials in the axial $S_a$.
+\end{proof}
+
+\begin{lemma}\label{lem:det-intersection}
+$\mathcal A\cap\widetilde{\mathcal A}=W^*(S_a:a\text{ axial})=:\mathcal A_{\mathrm{ax}}$, and $U(\mathcal A)\cap U(\widetilde{\mathcal A})=U(\mathcal A_{\mathrm{ax}})$.
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:det-free}, $\mathcal A_{\mathrm{ax}}\subset\mathcal A\cap\widetilde{\mathcal A}$.
+Let $x\in\mathcal A\cap\widetilde{\mathcal A}$ and, by Lemma~\ref{lem:det-wick}, write $x\hat1=\sum_\omega c_\omega\Psi_\omega=\sum_\omega\tilde c_\omega\widetilde\Psi_\omega$.
+Projecting onto the functions with values in $\iota_{a_1}(\C^2)\otimes\cdots\otimes\iota_{a_l}(\C^2)$ gives $c_\omega\Psi_\omega=\tilde c_\omega\widetilde\Psi_\omega$ almost everywhere, for each word $\omega$.
+For a sign pattern $\varsigma\in\{\pm1\}^l$ the set of paths with $\operatorname{sgn}(t(x_k)-t(x_{k-1}))=\varsigma_k$ for all $k$ has positive measure, and on it $\Psi_\omega=\bigotimes_ku_k$ and $\widetilde\Psi_\omega=\bigotimes_k\overline{u_k}$ with $u_k\in\{\iota(\mathsf v_{a_k}),\iota(\overline{\mathsf v_{a_k}})\}$ fixed.
+If some $a_k$ has $\dim V_{a_k}=2$, then $u_k,\overline{u_k}$ are independent, so $c_\omega=\tilde c_\omega=0$.
+Otherwise $\mathsf v_{a}=\alpha_a\sigma_a$ for every letter, and on the pattern $\varsigma$ we get $c_\omega\prod_k\alpha_{a_k}^{\varsigma_k}=\tilde c_\omega\prod_k\alpha_{a_k}^{-\varsigma_k}$.
+If some $a_k$ is nonaxial, changing $\varsigma_k$ alone multiplies the ratio $\prod_k\alpha_{a_k}^{2\varsigma_k}$ by $\alpha_{a_k}^{\pm4}\ne1$, which forces $c_\omega=\tilde c_\omega=0$.
+Hence $x\hat1$ lies in the closure of $\mathcal A_{\mathrm{ax}}\hat1$, so $\|x-E_{\mathcal A_{\mathrm{ax}}}(x)\|_2=0$ and $x\in\mathcal A_{\mathrm{ax}}$ by faithfulness.
+If $Z\in U(\mathcal A)\cap U(\widetilde{\mathcal A})$, the partial isometry and the spectral projections of $|Z|$ in its polar decomposition belong to $\mathcal A$ and to $\widetilde{\mathcal A}$, hence to $\mathcal A_{\mathrm{ax}}$, so $Z\in U(\mathcal A_{\mathrm{ax}})$.
+\end{proof}
+
+\begin{lemma}\label{lem:det-subordination}
+Let $\mathcal B\in\{\mathcal A,\widetilde{\mathcal A}\}$, $a=a^*\in\mathcal B$ and $f=f^*\in D$.
+For every $z$ with $\Ima z>0$ there is $\omega(z)\in\C$ such that $E_D[(z-f-a)^{-1}]=(\omega(z)-f)^{-1}$.
+\end{lemma}
+
+\begin{proof}
+Let $\kappa_m$ be the free cumulants of $a$ and $R(u):=\sum_{m\ge1}\kappa_mu^{m-1}$; since $\kappa_m=\sum_{\pi\in NC(m)}\mu(\pi,1_m)\tau_\pi(a)$ and both $|NC(m)|$ and the Möbius function of $NC(m)$ are bounded by $4^m$ \cite[Lectures~10 and~11]{NS06}, $|\kappa_m|\le16^m\|a\|^m$.
+Let $|z|>\|f\|+2\|a\|+1$ be so large that all series below converge absolutely, and put $h:=(z-f)^{-1}\in D$ and $Q:=E_D[(z-f-a)^{-1}]=\sum_{m\ge0}E_D[h(ah)^m]$.
+For $g\in D$, traciality and \cite[Theorem~14.4]{NS06}, applied to $a$ free from $D$ (Lemma~\ref{lem:det-free}), give
+\[
+ \tau\bigl(g\,h(ah)^m\bigr)=\tau\bigl(ah\,ah\cdots a\,(hgh)\bigr)=\sum_{\pi\in NC(m)}\kappa_\pi[a,\ldots,a]\,\tau_{K(\pi)}[h,\ldots,h,hgh].
+\]
+Decompose $\pi$ according to its block $\{1=i_1<\cdots<i_r\}$ containing $1$.
+The restrictions of $\pi$ to the intervals strictly between $i_s$ and $i_{s+1}$, $s<r$, and to the interval after $i_r$ are arbitrary noncrossing partitions, and the blocks of $K(\pi)$ are the blocks of the complements of these restrictions, where the block containing the last gap of the interval after $i_r$ also contains the entry $hgh$.
+Summing over $m$ and over these restrictions, and using that $D$ is abelian, gives $Q=h+h\,R(\tau(Q))\,Q$, that is $Q=(z-f-R(\tau(Q)))^{-1}$.
+Thus $Q^{-1}+f$ is a scalar multiple of $1$ for large $|z|$.
+For $\Ima z>0$ the operator inequality $\Ima(z-f-a)^{-1}\le-\Ima z\,\|z-f-a\|^{-2}$ and positivity of $E_D$ show that $Q(z)$ is invertible in $D$, so $z\mapsto Q(z)^{-1}+f-\tau(Q(z)^{-1}+f)$ is a $D$-valued analytic function on the upper half-plane which vanishes for large $|z|$, hence everywhere.
+\end{proof}
+
+\begin{lemma}\label{lem:det-constancy}
+Let $X\in U(\mathcal A)$, $Y\in U(\widetilde{\mathcal A})$ and $f\in U(D)$ be selfadjoint with $X+Y=f$.
+Then $f$ is a real scalar.
+\end{lemma}
+
+\begin{proof}
+Fix $z$ with $\Ima z>0$, and put $a:=-X$, $A:=f+a=Y$.
+Since $(z-Y)^{-1}\in\widetilde{\mathcal A}$ and $\widetilde{\mathcal A}$ is free from $D$, $E_D[(z-A)^{-1}]=\tau((z-Y)^{-1})=:\gamma$, and $\Ima\gamma=-\Ima z\,\|(z-Y)^{-1}\|_2^2<0$.
+For $M>0$ let $\pi_M(s):=\max(-M,\min(M,s))$, $a_M:=\pi_M(a)\in\mathcal A$, $f_M:=\pi_M(f)\in D$ and $A_M:=f_M+a_M$.
+With $p_M:=1_{(M,\infty)}(|f|)$ and $p'_M:=1_{(M,\infty)}(|a|)$ we have $A_M-A=p_M(f_M-f)+p'_M(a_M-a)$ in $U(\mathfrak M)$, so
+\[
+ \Delta_M:=(z-A_M)^{-1}-(z-A)^{-1}=(z-A_M)^{-1}(A_M-A)(z-A)^{-1}
+\]
+satisfies $\operatorname{rk}(\Delta_M)\le\tau(p_M)+\tau(p'_M)\to0$ and $\|\Delta_M\|\le2/\Ima z$.
+Hence $\|\Delta_M\|_2^2\le\|\Delta_M\|^2\tau(l(\Delta_M))\to0$, and, by Lemma~\ref{lem:det-subordination}, $(\omega_M-f_M)^{-1}=E_D[(z-A_M)^{-1}]\to\gamma$ in $L^2(D)$ for suitable $\omega_M\in\C$.
+Along a subsequence this holds almost everywhere on $\mathsf X$, so $\omega_M-f_M(x)\to\gamma^{-1}$ for almost every $x$, and therefore $f_M(x)-f_M(x')\to0$ for almost all $x,x'$.
+Since $f_M\to f$ pointwise, $f$ is almost everywhere constant.
+\end{proof}
+
+\begin{lemma}\label{lem:det-slow}
+Let $Z\in U(\mathfrak M_0)$ and suppose $e_pZe_{p'}=0$ for one ordered pair $p\ne p'$.
+Then $Z\in U(D_{\mathrm{slow}})$.
+\end{lemma}
+
+\begin{proof}
+For a permutation $\sigma$ of $\mathbb Z_P$ let $U_\sigma$ act on path functions by applying $\sigma^{-1}$ to the fast labels of all vertices.
+Since every $\psi_a$ and $\widetilde\psi_a$ depends only on slow times and $\mu$ is invariant, $U_\sigma$ is a unitary on $\mathcal H$ fixing $\hat1$, preserving $\mathcal H^\circ$, commuting with $\mathfrak M_0$ and with $U(\mathfrak M_0)$, and $U_\sigma e_qU_\sigma^*=e_{\sigma(q)}$.
+The symmetric group acts transitively on ordered pairs of distinct labels, so $e_qZe_{q'}=0$ for all $q\ne q'$, and also $e_qZ^*e_{q'}=(e_{q'}Ze_q)^*=0$.
+Hence $Z_1:=(Z+Z^*)/2$ satisfies $e_qZ_1=e_qZ_1e_q=Z_1e_q$, and its resolvent $R:=(Z_1-i)^{-1}\in\mathfrak M_0$ commutes with every $e_q$.
+The closed subspace of path functions that do not depend on fast labels contains $\hat1$ and is invariant under $D_{\mathrm{slow}}$, $S_a$, $\widetilde S_a$ and their adjoints, hence under $\mathfrak M_0$, so $R\hat1$ does not depend on fast labels.
+For $q\ne q'$ we have $0=e_qRe_{q'}\hat1=e_q\mathsf R_{e_{q'}}R\hat1$, so the $\mathcal H_l$-component of $R\hat1$, $l\ge1$, vanishes where $\phi(x_0)=q$ and $\phi(x_l)=q'$, and therefore everywhere.
+Thus $R\hat1\in\mathcal H_0$ is a function of slow time, $R\hat1=E_D(R)\hat1$, and faithfulness gives $R=E_D(R)\in D_{\mathrm{slow}}$.
+Since $R$ is injective, $Z_1=i+R^{-1}\in U(D_{\mathrm{slow}})$.
+The same argument applies to $(Z-Z^*)/(2i)$.
+\end{proof}
+
+The next lemma is the only place where the free field enters.
+A square matrix $A\in M_K(\C\langle x_1,\ldots,x_m\rangle)$ is \emph{full} if it is not a product $A=A'A''$ with $A'\in M_{K\times(K-1)}(\C\langle x\rangle)$ and $A''\in M_{(K-1)\times K}(\C\langle x\rangle)$.
+We use the following external input.
+If $s=(s_1,\ldots,s_m)$ is a free standard semicircular family in a tracial $W^*$-probability space $(\mathfrak N,\tau)$ and $A\in M_K(\C\langle x\rangle)$ has entries of degree at most one and is full, then $A(s)$ is invertible in $M_K(U(\mathfrak N))$.
+This is \cite[Theorem~1.1]{MSY23}, applicable because a free semicircular family has maximal $\Delta$ by \cite[Proposition~6.2]{MSY23}: on its full Fock space the right annihilation operators form a bounded dual system.
+
+\begin{lemma}\label{lem:det-taylor}
+Let $\Lambda(x)=I_J+\sum_{c\le m}A_cx_c$ with $A_c\in M_J(\C)$, $u\in\C^{1\times J}$ and $w\in\C^{J\times1}$, and let $s$ be a free standard semicircular family.
+Then $\Lambda(s)$ is invertible in $M_J(U(\mathfrak N))$, and if $u\Lambda(s)^{-1}w=0$, then $uA_{c_1}\cdots A_{c_l}w=0$ for all $l\ge0$ and all $c_1,\ldots,c_l$.
+\end{lemma}
+
+\begin{proof}
+If $\Lambda=A'A''$ through $J-1$, evaluation at $x=0$ would factor $I_J$ through $\C^{J-1}$; so $\Lambda$ is full and $\Lambda(s)$ is invertible.
+Let $A:=\begin{pmatrix}\Lambda&w\\u&0\end{pmatrix}$, of size $J+1$ with entries of degree at most one.
+Over any algebra in which $\Lambda$ is invertible,
+\[
+ A=\begin{pmatrix}1&0\\u\Lambda^{-1}&1\end{pmatrix}\begin{pmatrix}\Lambda&0\\0&-u\Lambda^{-1}w\end{pmatrix}\begin{pmatrix}1&\Lambda^{-1}w\\0&1\end{pmatrix}.
+\]
+At $s$ the middle factor is $\operatorname{diag}(\Lambda(s),0)$, so $A(s)$ is not invertible and $A$ is not full: $A=A'A''$ through $J$.
+For $L\ge1$ let $\mathcal W_L$ be the space with orthonormal basis $(\epsilon_\omega)$ indexed by words of length at most $L$ in the letters $1,\ldots,m$, and let $T_c\epsilon_\omega:=\epsilon_{c\omega}$ if $|\omega|<L$ and $T_c\epsilon_\omega:=0$ otherwise.
+The tuple $T$ is jointly nilpotent, so $\Lambda(T)=I+\sum_cA_c\otimes T_c$ is invertible with inverse $\sum_{l\le L}(-1)^l(\sum_cA_c\otimes T_c)^l$.
+The factorization gives $\rank A(T)\le J\dim\mathcal W_L$, while the displayed identity gives $\rank A(T)=J\dim\mathcal W_L+\rank(u\Lambda(T)^{-1}w)$.
+Hence $0=u\Lambda(T)^{-1}w\,\epsilon_\emptyset=\sum_{l\le L}(-1)^l\sum_{c_1,\ldots,c_l}(uA_{c_1}\cdots A_{c_l}w)\,\epsilon_{c_1\cdots c_l}$, and the words $c_1\cdots c_l$ are distinct basis vectors.
+\end{proof}
+
+\subsection{Nondegeneracy in the ordered model}
+
+For each $v$ put
+\[
+ \mathbf L_v:=I_{j_v}\otimes1+\sum_aB_a(v)\otimes S_a,\qquad
+ \overline{\mathbf L}_v:=I_{j_v}\otimes1+\sum_a\overline{B_a(v)}\otimes\widetilde S_a .
+\]
+By Lemmas~\ref{lem:det-free} and~\ref{lem:det-taylor}, $\mathbf L_v$ is invertible in $M_{j_v}(U(\mathcal A))$ and $\overline{\mathbf L}_v$ in $M_{j_v}(U(\widetilde{\mathcal A}))$; we write $G_v:=\mathbf L_v^{-1}$ and $\overline G_v:=\overline{\mathbf L}_v^{-1}$, and $(\Tr\otimes\mathrm{id})$ for the partial trace $M_{j_v}(U(\mathfrak M))\to U(\mathfrak M)$.
+For a real test $C$ and colors $a,b$ put $\gamma_{ab}:=\overline{\alpha_a}\alpha_b$,
+\begin{align*}
+ \mathfrak F^C_{ab}&:=\sum_v(\Tr\otimes\mathrm{id})\Bigl[(C_v^*B_a(v)\otimes1)G_v(B_b(v)\otimes1)+(C_vB_a(v)^*\otimes1)G_v^*(B_b(v)^*\otimes1)\Bigr]\in U(\mathcal A),\\
+ \widetilde{\mathfrak F}^C_{ab}&:=\sum_v(\Tr\otimes\mathrm{id})\Bigl[(C_v^{\mathsf T}\overline{B_a(v)}\otimes1)\overline G_v(\overline{B_b(v)}\otimes1)+(\overline{C_v}B_a(v)^{\mathsf T}\otimes1)\overline G_v^*(B_b(v)^{\mathsf T}\otimes1)\Bigr]\in U(\widetilde{\mathcal A}),
+\end{align*}
+and $\mathcal R^C_{ab}:=\frac12\bigl(\gamma_{ab}\mathfrak F^C_{ab}+\overline{\gamma_{ab}}\widetilde{\mathfrak F}^C_{ab}\bigr)\in U(\mathfrak M_0)$.
+The finite counterpart is the real $n\times n$ matrix $R^C_{ab}[F]$ with entries $\Rea(\gamma_{ab}K^C_{ab}[F](i,i'))$: its complex conjugate part is obtained from $K^C_{ab}[F]$ by conjugating all coefficients and replacing $W$ by $\overline W$.
+By Definition~\ref{def:det-corner}, $e_{p}R^C_{ab}[F]e_{p'}$ (with $e_p$ the diagonal indicator of $\Pi_p$) is, up to zero rows and columns, the submatrix of $M^C_{\Pi_p\Pi_{p'}}[F]$ with rows $(i,a,1)$ and columns $(i',b,1)$.
+
+\begin{proposition}\label{prop:det-structure}
+Let $C\ne0$ be a real test and $p\ne p'$.
+Then there are colors $a,b$ with $e_p\mathcal R^C_{ab}e_{p'}\ne0$.
+\end{proposition}
+
+\begin{proof}
+Suppose $e_p\mathcal R^C_{ab}e_{p'}=0$ for all $a,b$.
+Fix $a,b$ and write $\mathcal R:=\mathcal R^C_{ab}$.
+By Lemma~\ref{lem:det-slow}, $\mathcal R\in U(D_{\mathrm{slow}})$.
+Its selfadjoint part is $X+Y$ with $X:=\Rea(\gamma_{ab}\mathfrak F^C_{ab})/2\in U(\mathcal A)$ and $Y:=\Rea(\overline{\gamma_{ab}}\widetilde{\mathfrak F}^C_{ab})/2\in U(\widetilde{\mathcal A})$, where $\Rea T:=(T+T^*)/2$, and similarly for the imaginary part; Lemma~\ref{lem:det-constancy} shows that $\mathcal R$ is a scalar $\lambda$.
+Then $\gamma_{ab}\mathfrak F^C_{ab}=2\lambda-\overline{\gamma_{ab}}\widetilde{\mathfrak F}^C_{ab}$ lies in $U(\mathcal A)\cap U(\widetilde{\mathcal A})=U(\mathcal A_{\mathrm{ax}})$ by Lemma~\ref{lem:det-intersection}, and $\gamma_{ab}\ne0$.
+
+Let $\mathcal N$ be the set of nonaxial colors and let $(s_a)_{a\le d}\cup(s'_h)_{h\in\mathcal N}$ be a free standard semicircular family in a tracial $W^*$-probability space $\mathfrak N$.
+Let $\iota_1,\iota_2\colon\mathcal A\to\mathfrak N$ be the trace-preserving normal $*$-isomorphisms onto their images with $\iota_1(S_a)=s_a$ for all $a$, $\iota_2(S_a)=s_a$ for axial $a$ and $\iota_2(S_h)=s'_h$ for $h\in\mathcal N$; they exist because all three families are free standard semicircular families.
+Both extend to the algebras of affiliated operators, preserving sums, products, adjoints and inverses, and they agree on $U(\mathcal A_{\mathrm{ax}})$.
+Hence $\mathfrak F(s)=\mathfrak F(s_{\mathrm{ax}},s')$, where $\mathfrak F(x)$ denotes the rational expression defining $\mathfrak F^C_{ab}$ with $S$ replaced by $x$.
+Put $X_v:=B_b(v)C_v^*B_a(v)$ and $Y_v:=B_b(v)^*C_vB_a(v)^*$, so that $\mathfrak F(x)=\sum_v\Tr(X_v\Lambda_v(x)^{-1})+\Tr(Y_v\Lambda^\dagger_v(x)^{-1})$ with $\Lambda_v(x)=I+\sum_cB_c(v)x_c$ and $\Lambda^\dagger_v(x)=I+\sum_cB_c(v)^*x_c$.
+Since $\Tr(X\Lambda^{-1})=\sum_{s\le j}\epsilon_s^{\mathsf T}X\Lambda^{-1}\epsilon_s=u_X(I_j\otimes\Lambda)^{-1}w_j$ with the row $u_X:=(\epsilon_1^{\mathsf T}X,\ldots,\epsilon_j^{\mathsf T}X)$ and the column $w_j:=(\epsilon_1;\ldots;\epsilon_j)$, the difference $\mathfrak F(x)-\mathfrak F(x_{\mathrm{ax}},x')$ equals $u\Lambda(x,x')^{-1}w$ for a block diagonal $\Lambda$ with identity constant term, built from $j_v$ copies of each $\Lambda_v$ and $\Lambda_v^\dagger$ in the variables $x$ and in the variables $(x_{\mathrm{ax}},x')$, and constant $u,w$.
+Lemma~\ref{lem:det-taylor} shows that every coefficient of the formal expansion of this difference vanishes.
+A word $\omega=c_1\cdots c_l$ in the colors that contains a nonaxial color does not occur in the expansion of $\mathfrak F(x_{\mathrm{ax}},x')$, and its coefficient in $\mathfrak F(x)$ is $(-1)^l\sum_v\bigl(\Tr(X_v\,\omega(B(v)))+\Tr(Y_v\,\omega(B(v)^*))\bigr)$, where $\omega(B)=B_{c_1}\cdots B_{c_l}$.
+Therefore
+\begin{equation}\label{eq:det-word-identity}
+ \sum_v\Bigl(\Tr\bigl(B_b(v)C_v^*B_a(v)\,z(B(v))\bigr)+\Tr\bigl(B_b(v)^*C_vB_a(v)^*\,z(B(v)^*)\bigr)\Bigr)=0
+\end{equation}
+for every $z$ in the linear span $\mathcal J$ of the words containing at least one nonaxial color, and for all colors $a,b$.
+
+The tuples $B(v)^*$ are irreducible, since $U$ is invariant under $B(v)^*$ if and only if $U^\perp$ is invariant under $B(v)$.
+The list $B(1),\ldots,B(k),B(1)^*,\ldots,B(k)^*$ is pairwise inequivalent by Corollary~\ref{cor:generic-tuples}: $B(v)^*$ is the reflection $(1,1,(1,\ldots,1))$ of $B(v)$, so it has conjugation index one while $B(v')$ has index zero, and tuples at different parameters are separated by part~(1).
+Let $\Phi(z):=(z(B(v)),z(B(v)^*))_v$.
+By Lemma~\ref{lem:direct-sum}, $\Phi$ maps the span of nonempty words, and hence the free algebra, onto the full direct sum of the matrix algebras of the list.
+Since $\mathcal J$ is a two-sided ideal of the free algebra, $\Phi(\mathcal J)$ is a two-sided ideal of this direct sum, hence the sum of some of its summands.
+It contains $\Phi(x_{h_v})$, whose components at $B(v)$ and $B(v)^*$ are $B_{h_v}(v)\ne0$ and $B_{h_v}(v)^*\ne0$, so $\Phi(\mathcal J)$ is the full direct sum.
+Given $v_0$ and $Y\in M_{j_{v_0}}(\C)$, choose $z\in\mathcal J$ with $z(B(v_0))=Y$ and all other components zero; \eqref{eq:det-word-identity} gives $\Tr(B_b(v_0)C_{v_0}^*B_a(v_0)Y)=0$.
+Hence $B_b(v_0)C_{v_0}^*B_a(v_0)=0$ for all $a,b$.
+The subspaces $\sum_a\operatorname{ran}B_a(v_0)$ and $\bigcap_b\ker B_b(v_0)$ are invariant and the block is nonzero, so they are $\C^{j_{v_0}}$ and $0$, and $C_{v_0}^*=0$.
+Since $v_0$ is arbitrary, $C=0$, a contradiction.
+\end{proof}
+
+For $\eta>0$ put $G_{v,\eta}:=(\mathbf L_v^*\mathbf L_v+\eta^2)^{-1}\mathbf L_v^*\in M_{j_v}(\mathcal A)$ and $\overline G_{v,\eta}:=(\overline{\mathbf L}_v^*\overline{\mathbf L}_v+\eta^2)^{-1}\overline{\mathbf L}_v^*\in M_{j_v}(\widetilde{\mathcal A})$, and let $\mathcal R^C_{ab,\eta}$ be defined as $\mathcal R^C_{ab}$ with $G_v,\overline G_v$ replaced by $G_{v,\eta},\overline G_{v,\eta}$.
+Let $\nu_v(\delta):=(\Tr\otimes\tau)\bigl(1_{[0,\delta]}(|\mathbf L_v|)\bigr)$, which equals $(\Tr\otimes\tau)(1_{[0,\delta]}(|\overline{\mathbf L}_v|))$ because $(\widetilde S_a)$ and $(S_a)$ have the same distribution and entrywise conjugation of the coefficients does not change the distribution of $|\mathbf L_v|$.
+Since $\mathbf L_v$ is injective, $\nu_v(\delta)\to0$ as $\delta\downarrow0$.
+
+\begin{lemma}\label{lem:det-model-margin}
+For every unit test $C$ and every ordered pair $p\ne p'$ there are colors $a,b$ and $c_*,m_*,\delta_*,\eta_*>0$ with
+\[
+ \tau\bigl(1_{(3c_*,\infty)}(|e_p\mathcal R^C_{ab,\eta_*}e_{p'}|)\bigr)\ge\tfrac34m_*,\qquad
+ 4\sum_vj_v\nu_v(2\delta_*)\le\tfrac18m_*,\qquad
+ K_1\eta_*^2\delta_*^{-3}\le\tfrac12c_* .
+\]
+\end{lemma}
+
+\begin{proof}
+By Proposition~\ref{prop:det-structure} choose $a,b$ with $T:=e_p\mathcal R^C_{ab}e_{p'}\ne0$, and $c_*>0$ with $m_*:=\tau(1_{(4c_*,\infty)}(|T|))>0$.
+Write $\mathbf L_v=V_v|\mathbf L_v|$ with $V_v$ unitary, which is possible since $\mathbf L_v$ is injective in a finite algebra.
+Then $G_v-G_{v,\eta}=\varphi_\eta(|\mathbf L_v|)V_v^*$ with $\varphi_\eta(s)=\eta^2/(s(s^2+\eta^2))$.
+With $E_v:=1_{[0,\delta)}(|\mathbf L_v|)$ this is $\varphi_\eta(|\mathbf L_v|)E_vV_v^*$, whose left support is at most $E_v$, plus an operator of norm at most $\eta^2\delta^{-3}$, and the same holds for $\overline G_v$ and for the adjoints, with right supports.
+By Lemma~\ref{lem:det-entries} and the rank inequalities, $\mathcal R^C_{ab}-\mathcal R^C_{ab,\eta}$ is the sum of an operator of rank at most $4\sum_vj_v^2\nu_v(\delta)$ and one of norm at most $K_1\eta^2\delta^{-3}$, and multiplication by $e_p,e_{p'}$ does not increase either quantity.
+Choose $\delta_*$ with $4\sum_vj_v^2\nu_v(2\delta_*)\le m_*/8$, which also gives the second inequality, and then $\eta_*$ with $K_1\eta_*^2\delta_*^{-3}\le c_*/2$.
+Lemma~\ref{lem:det-count} with $T_1=T$ gives $\tau(1_{(3c_*,\infty)}(|e_p\mathcal R^C_{ab,\eta_*}e_{p'}|))\ge m_*-m_*/8$.
+\end{proof}
+
+\subsection{Comparison with the finite old pencils}
+
+For each color $a$ let $\lambda_a>0$ be the smallest eigenvalue of $\Sigma_a$ on $V_a$, and for $K>0$ let
+\[
+ \tau_a(K):=\E\bigl[|\xi_a|^21_{|\xi_a|>K}\bigr],
+\]
+which tends to zero as $K\to\infty$ because $\E|\xi_a|^2=1$.
+These two quantities and $\E\zeta_a^2$ are the only features of the laws that enter the error bounds below.
+
+\begin{lemma}\label{lem:det-truncation}
+Let $K>0$ satisfy $8\tau_a(K)^{1/2}\le\lambda_a$ for all $a$.
+Put $\xi_a^K:=\xi_a1_{|\xi_a|\le K}-\E[\xi_a1_{|\xi_a|\le K}]$, let $\Sigma^K_a$ be its real covariance, and $\eta_a:=\Sigma_a^{1/2}(\Sigma_a^K)^{-1/2}\xi_a^K$, with square roots and inverses taken on $V_a$.
+Then $\eta_a$ is a centered function of $\xi_a$ with values in $V_a$, real covariance exactly $\Sigma_a$, $|\eta_a|\le4K$, and
+\[
+ \varepsilon_a(K):=\E|\xi_a-\eta_a|^2\le\bigl(64\lambda_a^{-2}+2\bigr)\tau_a(K).
+\]
+\end{lemma}
+
+\begin{proof}
+Since $\xi_a$ is centered, $\E[\xi_a1_{|\xi_a|\le K}]=-\E[\xi_a1_{|\xi_a|>K}]$, and both $\xi^K_a$ and $\xi_a$ take values in $V_a$.
+Hence $\xi_a-\xi^K_a=\xi_a1_{|\xi_a|>K}-\E[\xi_a1_{|\xi_a|>K}]$ is centered with $\E|\xi_a-\xi_a^K|^2\le\E[|\xi_a|^21_{|\xi_a|>K}]=\tau_a(K)$, and $\E|\xi_a^K|^2\le1$.
+For real coordinates $x_r,x_s$ of $\xi_a$ and $x^K_r,x^K_s$ of $\xi^K_a$, the Cauchy--Schwarz inequality gives $|\E[x^K_rx^K_s]-\E[x_rx_s]|\le\|\xi^K_a-\xi_a\|_2(\|\xi_a^K\|_2+\|\xi_a\|_2)\le2\tau_a(K)^{1/2}$, so $\|\Sigma^K_a-\Sigma_a\|\le4\tau_a(K)^{1/2}\le\lambda_a/2$ and $\Sigma^K_a\ge\lambda_a/2$ on $V_a$.
+For positive definite $A,B$ with $A\ge\alpha$ and $B\ge\beta$, let $u$ be a unit eigenvector of $X:=A^{1/2}-B^{1/2}$ with eigenvalue of modulus $\|X\|$; then $\langle u,(A-B)u\rangle=\langle u,(A^{1/2}X+XB^{1/2})u\rangle$ has modulus $\|X\|\,\langle u,(A^{1/2}+B^{1/2})u\rangle\ge\|X\|(\alpha^{1/2}+\beta^{1/2})$.
+With $A=\Sigma_a$, $B=\Sigma_a^K$ this gives $\|\Sigma_a^{1/2}-(\Sigma^K_a)^{1/2}\|\le4\tau_a(K)^{1/2}\lambda_a^{-1/2}$, and with $\|(\Sigma^K_a)^{-1/2}\|\le(2/\lambda_a)^{1/2}$,
+\[
+ \bigl\|\Sigma_a^{1/2}(\Sigma_a^K)^{-1/2}-I\bigr\|\le4\sqrt2\,\tau_a(K)^{1/2}\lambda_a^{-1}\le1 .
+\]
+Therefore $|\eta_a|\le2|\xi^K_a|\le4K$, the real covariance of $\eta_a$ is $\Sigma_a^{1/2}(\Sigma^K_a)^{-1/2}\Sigma^K_a(\Sigma^K_a)^{-1/2}\Sigma_a^{1/2}=\Sigma_a$, and
+$\E|\xi_a-\eta_a|^2\le2\E|\xi_a-\xi^K_a|^2+2\E|(I-\Sigma_a^{1/2}(\Sigma_a^K)^{-1/2})\xi_a^K|^2\le2\tau_a(K)+64\tau_a(K)\lambda_a^{-2}$.
+\end{proof}
+
+With $\eta_a$ from Lemma~\ref{lem:det-truncation}, couple the matrices $Z_a$ of Lemma~\ref{lem:det-tree} with $W_a$ by $(Z_a)_{ik}:=N^{-1/2}\eta_a\bigl(N^{1/2}(W_a)_{ik}\bigr)$ for $i<k$, with zero diagonal, where $\eta_a(\cdot)$ is the function of Lemma~\ref{lem:det-truncation}.
+The strict upper entries of $Z_a$ are independent with the law of $N^{-1/2}\eta_a$, so Lemma~\ref{lem:det-tree} applies to them.
+Since the diagonal of $W_{a,[n]}$ consists of $N^{-1/2}\zeta_{a,i}$,
+\begin{equation}\label{eq:det-trunc-hs}
+ \E\|W_{a,[n]}-Z_{a,[n]}\|^2_{\mathrm{HS}}=\frac{n(n-1)}N\varepsilon_a(K)+\frac nN\E\zeta_a^2\le n\,\varepsilon_a(K)+\E\zeta_a^2 .
+\end{equation}
+Let $L^Z_n(v):=I\otimes I+\sum_aB_a(v)\otimes Z_{a,[n]}$ and $\beta_v:=\sum_a\|B_a(v)\|_{\mathrm{HS}}^2$; then, by the Cauchy--Schwarz inequality and $\|B\otimes X\|_{\mathrm{HS}}=\|B\|_{\mathrm{HS}}\|X\|_{\mathrm{HS}}$,
+\begin{equation}\label{eq:det-trunc-pencil}
+ \E\|L_n(v)-L^Z_n(v)\|^2_{\mathrm{HS}}\le d\,\beta_v\sum_a\bigl(n\,\varepsilon_a(K)+\E\zeta_a^2\bigr).
+\end{equation}
+
+\begin{lemma}\label{lem:det-norm}
+If $|\eta_a|\le K'$, there is $\Lambda_0=\Lambda_0(K')\ge2$ with $\Pr(\|Z_{a,[n]}\|>\Lambda_0)\le2e^{-N}$ for all $a$ and $N$.
+\end{lemma}
+
+\begin{proof}
+For unit $y,y'\in\C^n$, $N^{1/2}\langle y,Z_ay'\rangle=\sum_{i<k\le n}(\overline{y_i}\eta_{ik}y'_k+\overline{y_k}\overline{\eta_{ik}}y'_i)$ is a sum of independent centered terms whose real and imaginary parts lie in $[-K'\beta_{ik},K'\beta_{ik}]$, with $\beta_{ik}:=|y_i||y'_k|+|y_k||y'_i|$ and $\sum_{i<k}\beta_{ik}^2\le2\sum_{i,k}|y_i|^2|y'_k|^2+2\sum_{i,k}|y_k|^2|y'_i|^2=4$.
+Hoeffding's inequality (which follows from \eqref{eq:det-hoeffding} below) gives $\Pr(|\Rea N^{1/2}\langle y,Z_ay'\rangle|>u)\le2\exp(-u^2/(8K'^2))$, and the same for the imaginary part, so $\Pr(|\langle y,Z_ay'\rangle|>s)\le4\exp(-s^2N/(16K'^2))$.
+Let $\mathcal N$ be a maximal $\frac14$-separated subset of the unit sphere of $\C^n\cong\R^{2n}$; by volume comparison $|\mathcal N|\le9^{2n}$.
+If $y,y'$ are unit vectors with $|\langle y,Zy'\rangle|=\|Z\|$ and $z,z'\in\mathcal N$ are within $\frac14$ of them, then $\|Z\|\le|\langle z,Zz'\rangle|+\frac12\|Z\|$.
+Hence $\Pr(\|Z_{a,[n]}\|>\Lambda_0)\le9^{4N}\cdot4\exp(-\Lambda_0^2N/(64K'^2))\le2e^{-N}$ once $\Lambda_0^2\ge64K'^2(1+4\log9+\log2)$, and we also require $\Lambda_0\ge2$.
+\end{proof}
+
+We next record the moment method in the form used, for probability measures on $[0,\infty)$.
+
+\begin{lemma}\label{lem:det-moments-weak}
+Let $\mu_N$ and $\mu_\infty$ be finite positive measures on $[0,\infty)$ with $\mu_\infty$ supported in $[0,\Theta]$, and suppose $\int x^m\dd\mu_N\to\int x^m\dd\mu_\infty$ for every $m\ge0$.
+Then $\liminf_N\mu_N((s,\infty))\ge\mu_\infty((s,\infty))$ and $\limsup_N\mu_N([0,s])\le\mu_\infty([0,s])$ for every $s\ge0$.
+\end{lemma}
+
+\begin{proof}
+The masses $\mu_N([0,\infty))$ are bounded, and $\mu_N((R,\infty))\le R^{-1}\int x\dd\mu_N$ is uniformly small for large $R$, so every subsequence has a further subsequence converging weakly to some $\nu$.
+Since $\sup_N\int x^{m+1}\dd\mu_N<\infty$, the functions $x^m$ are uniformly integrable along it, so $\int x^m\dd\nu=\int x^m\dd\mu_\infty$ for all $m$.
+Then $\nu((\Theta+\epsilon,\infty))\le(\Theta+\epsilon)^{-2m}\int x^{2m}\dd\nu\le(\Theta/(\Theta+\epsilon))^{2m}\mu_\infty([0,\Theta])\to0$, so $\nu$ is supported in $[0,\Theta]$, and the Weierstrass theorem gives $\nu=\mu_\infty$.
+Hence $\mu_N\to\mu_\infty$ weakly, and the two inequalities are the portmanteau inequalities for the open set $(s,\infty)$ and the closed set $[0,s]$.
+\end{proof}
+
+\begin{lemma}\label{lem:det-expectation}
+Let $C,a,b$, $p\ne p'$, $\eta>0$, $c>0$ and $\delta>0$ be fixed, and put $G_\eta(v):=(L_n(v)^*L_n(v)+\eta^2)^{-1}L_n(v)^*$.
+Then
+\[
+ \liminf_{N\to\infty}\frac1n\E\,\#\bigl\{\sigma\bigl(e_pR^C_{ab}[G_\eta]e_{p'}\bigr)>2c\bigr\}\ge\tau\bigl(1_{(3c,\infty)}(|e_p\mathcal R^C_{ab,\eta}e_{p'}|)\bigr),
+ \qquad
+ \limsup_{N\to\infty}\frac1n\E\,\#\bigl\{\sigma(L_n(v))<\delta\bigr\}\le\nu_v(2\delta).
+\]
+\end{lemma}
+
+\begin{proof}
+Fix $K$ as in Lemma~\ref{lem:det-truncation}, let $\Lambda_0$ be given by Lemma~\ref{lem:det-norm} with $K'=4K$, and put $\Lambda:=1+\Lambda_0\max_v\sum_a\|B_a(v)\|$ and $t:=c/4$.
+All singular value counts below are taken for $n\times n$ matrices and normalized by $n$, so they lie in $[0,1]$, except those of $L_n(v)$, which lie in $[0,j_v]$.
+
+\emph{Step 1: truncation.}
+The map $L\mapsto(L^*L+\eta^2)^{-1}L^*$ is the lower left block of $\psi(H)$, where $H=\begin{pmatrix}0&L\\L^*&0\end{pmatrix}$ and $\psi(s)=s/(s^2+\eta^2)$, because $\psi(H)=H(H^2+\eta^2)^{-1}$ and $H^2=\operatorname{diag}(LL^*,L^*L)$.
+Since $|\psi'(s)|=|\eta^2-s^2|(s^2+\eta^2)^{-2}\le\eta^{-2}$, \eqref{eq:det-lip} gives $\|G_\eta(v)-G^Z_\eta(v)\|^2_{\mathrm{HS}}\le2\eta^{-4}\|L_n(v)-L_n^Z(v)\|^2_{\mathrm{HS}}$, where $G^Z_\eta$ is built from $L^Z_n$.
+The Hilbert--Schmidt bound of Lemma~\ref{lem:det-rank-corner}, which applies to the submatrix $R^C_{ab}$, and \eqref{eq:det-trunc-pencil} give
+\begin{equation}\label{eq:det-trunc-corner}
+ \frac1n\E\bigl\|R^C_{ab}[G_\eta]-R^C_{ab}[G^Z_\eta]\bigr\|^2_{\mathrm{HS}}\le\frac{2kK_1^2d}{\eta^4}\Bigl(\max_v\beta_v\Bigr)\sum_a\Bigl(\varepsilon_a(K)+\frac{\E\zeta_a^2}n\Bigr)=:\mathcal E_{N}(K).
+\end{equation}
+
+\emph{Step 2: polynomial approximation.}
+Let $\mathcal O_N$ be the event that $\|Z_{a,[n]}\|\le\Lambda_0$ for all $a$, so $\Pr(\mathcal O_N^c)\le2de^{-N}$ and $\|L^Z_n(v)\|\le\Lambda$ on $\mathcal O_N$.
+Since $\|S_a\|=\|\widetilde S_a\|=2\le\Lambda_0$, also $\|\mathbf L_v\|,\|\overline{\mathbf L}_v\|\le\Lambda$.
+By the Weierstrass theorem choose a real polynomial $\mathsf q$ with $|\mathsf q(s)-(s+\eta^2)^{-1}|\le t/(K_1\Lambda)$ for $s\in[0,\Lambda^2]$.
+For a matrix or operator $L$ with $\|L\|\le\Lambda$ we have $(L^*L+\eta^2)^{-1}L^*=L^*(LL^*+\eta^2)^{-1}$, so $G^{\mathsf q}:=L^*\mathsf q(LL^*)$ satisfies $\|(L^*L+\eta^2)^{-1}L^*-G^{\mathsf q}\|\le t/K_1$.
+Let $A_N:=e_pR^C_{ab}[G^{\mathsf q}]e_{p'}$, with $G^{\mathsf q}(v)$ built from $L^Z_n(v)$, and let $T^{\mathsf q}$ be $e_p\mathcal R^C_{ab}e_{p'}$ with $G_v,\overline G_v$ replaced by $\mathbf L_v^*\mathsf q(\mathbf L_v\mathbf L_v^*)$ and $\overline{\mathbf L}_v^*\mathsf q(\overline{\mathbf L}_v\overline{\mathbf L}_v^*)$.
+By Lemma~\ref{lem:det-rank-corner} and its verbatim analogue in $M_{j_v}(\mathfrak M)$, on $\mathcal O_N$ we have $\|e_p(R^C_{ab}[G^Z_\eta]-R^C_{ab}[G^{\mathsf q}])e_{p'}\|\le t$, and always $\|e_p\mathcal R^C_{ab,\eta}e_{p'}-T^{\mathsf q}\|\le t$.
+
+\emph{Step 3: the exact moments.}
+Write $\mathsf q(s)=\sum_{l\le\deg\mathsf q}q_ls^l$.
+Expanding $L^Z_n(v)=I\otimes I+\sum_cB_c(v)\otimes Z_{c,[n]}$ gives $G^{\mathsf q}(v)=\sum_\omega\beta_\omega(v)\otimes Z_{\omega}$, a finite sum over words $\omega$ in the letters $c\le d$, where $Z_\omega$ is the product of the $Z_{c,[n]}$ along $\omega$ and $\beta_\omega(v)\in M_{j_v}(\C)$ is a fixed polynomial in the $B_c(v),B_c(v)^*$ and the $q_l$.
+Since the $Z_{c,[n]}$ are Hermitian, $(G^{\mathsf q}(v)^*)=\sum_\omega\beta_\omega(v)^*\otimes Z_{\omega^{\mathrm{rev}}}$, with the reversed word.
+Hence the $n\times n$ matrix $K:=K^C_{ab}[G^{\mathsf q}]$ equals $\sum_\omega\kappa_\omega Z_\omega+\sum_\omega\kappa'_\omega Z_{\omega^{\mathrm{rev}}}$ with $\kappa_\omega:=\sum_v\Tr(C_v^*B_a(v)\beta_\omega(v)B_b(v))$ and $\kappa'_\omega:=\sum_v\Tr(C_vB_a(v)^*\beta_\omega(v)^*B_b(v)^*)$.
+Its entrywise conjugate is $\overline K=\sum_\omega\overline{\kappa_\omega}\,\overline Z_\omega+\sum_\omega\overline{\kappa'_\omega}\,\overline Z_{\omega^{\mathrm{rev}}}$, where $\overline Z_\omega$ is the product of the $\overline{Z_{c,[n]}}$.
+Thus $R^C_{ab}[G^{\mathsf q}]=\frac12(\gamma_{ab}K+\overline{\gamma_{ab}}\,\overline K)$ is a noncommutative polynomial $\mathsf P$ with complex coefficients in the $Z_{c,[n]}$ and $\overline{Z_{c,[n]}}$, its transpose $R^{\mathsf T}=R^*$ is the polynomial $\mathsf P^*$ obtained by reversing words and conjugating coefficients, and $A_NA_N^*=e_p\mathsf Pe_{p'}\mathsf P^*e_p$.
+The same expansion in the model, with $S_c$ and $\widetilde S_c$ in place of $Z_{c,[n]}$ and $\overline{Z_{c,[n]}}$, gives $T^{\mathsf q}=e_p\mathsf P(S,\widetilde S)e_{p'}$ and $T^{\mathsf q}T^{\mathsf q*}=e_p\mathsf P(S,\widetilde S)e_{p'}\mathsf P^*(S,\widetilde S)e_p$.
+By the polynomial form of Lemma~\ref{lem:det-tree} with the diagonal letters $e_p,e_{p'}$, for every $m\ge0$
+\[
+ \E\frac1n\Tr\bigl((A_NA_N^*)^m\bigr)\longrightarrow\tau\bigl((T^{\mathsf q}T^{\mathsf q*})^m\bigr).
+\]
+Let $\mu_N:=\E\,n^{-1}\sum_{l\le n}\delta_{\sigma_l(A_N)^2}$ and let $\mu_\infty$ be the distribution of $T^{\mathsf q}T^{\mathsf q*}$ under $\tau$, supported in $[0,\|T^{\mathsf q}\|^2]$.
+The display says that all moments of $\mu_N$ converge to those of $\mu_\infty$.
+By Lemma~\ref{lem:det-moments-weak} with $s=(2c+2t)^2$, and since $T^{\mathsf q}T^{\mathsf q*}$ and $T^{\mathsf q*}T^{\mathsf q}$ have spectral projections of equal trace on $(s,\infty)$,
+\[
+ \liminf_N\frac1n\E\#\{\sigma(A_N)>2c+2t\}\ge\tau\bigl(1_{(2c+2t,\infty)}(|T^{\mathsf q}|)\bigr)\ge\tau\bigl(1_{(3c,\infty)}(|e_p\mathcal R^C_{ab,\eta}e_{p'}|)\bigr),
+\]
+where the last step is Lemma~\ref{lem:det-count} with $\|T^{\mathsf q}-e_p\mathcal R^C_{ab,\eta}e_{p'}\|\le t$ and $2c+3t<3c$.
+
+\emph{Step 4: combination.}
+On $\mathcal O_N$, \eqref{eq:det-hs-count} with threshold $t$ and Lemma~\ref{lem:det-count} give
+\[
+ \#\{\sigma(e_pR^C_{ab}[G_\eta]e_{p'})>2c\}\ge\#\{\sigma(A_N)>2c+2t\}-t^{-2}\bigl\|R^C_{ab}[G_\eta]-R^C_{ab}[G^Z_\eta]\bigr\|^2_{\mathrm{HS}} .
+\]
+Taking expectations, using that normalized counts lie in $[0,1]$ off $\mathcal O_N$, and \eqref{eq:det-trunc-corner},
+\[
+ \frac1n\E\#\{\sigma(e_pR^C_{ab}[G_\eta]e_{p'})>2c\}\ge\frac1n\E\#\{\sigma(A_N)>2c+2t\}-2de^{-N}-\frac{16}{c^2}\mathcal E_N(K).
+\]
+As $N\to\infty$, $\mathcal E_N(K)\to\frac{2kK_1^2d}{\eta^4}(\max_v\beta_v)\sum_a\varepsilon_a(K)\le\frac{2kK_1^2d}{\eta^4}(\max_v\beta_v)\sum_a(64\lambda_a^{-2}+2)\tau_a(K)$.
+Since $K$ is arbitrary and $\tau_a(K)\to0$, the first claim follows.
+
+\emph{Step 5: small singular values.}
+By \eqref{eq:det-hs-count} with $t'=\delta/2$, $\#\{\sigma(L_n(v))<\delta\}\le\#\{\sigma(L^Z_n(v))<\tfrac32\delta\}+4\delta^{-2}\|L_n(v)-L^Z_n(v)\|^2_{\mathrm{HS}}$.
+The matrix $L^Z_n(v)^*L^Z_n(v)$ is a matrix of noncommutative polynomials in the $Z_{c,[n]}$, so the polynomial form of Lemma~\ref{lem:det-tree} gives $\E n^{-1}(\Tr_{j_v}\otimes\Tr)((L^{Z*}_nL^Z_n)^m)\to(\Tr\otimes\tau)((\mathbf L_v^*\mathbf L_v)^m)$ for all $m$.
+Lemma~\ref{lem:det-moments-weak}, applied to $\E n^{-1}\sum_l\delta_{\sigma_l(L_n^Z(v))^2}$ and the distribution of $\mathbf L_v^*\mathbf L_v$ under $\Tr\otimes\tau$ with $s=\frac94\delta^2$, and \eqref{eq:det-trunc-pencil} give
+\[
+ \limsup_N\frac1n\E\#\{\sigma(L_n(v))<\delta\}\le\nu_v(\tfrac32\delta)+4\delta^{-2}d\beta_v\sum_a\varepsilon_a(K)\le\nu_v(2\delta)+4\delta^{-2}d\beta_v\sum_a(64\lambda_a^{-2}+2)\tau_a(K),
+\]
+and $K$ is arbitrary.
+\end{proof}
+
+We use the following elementary inequality.
+If a random variable $Y$ satisfies $\E Y=0$ and $\alpha\le Y\le\alpha+\beta$, then for $s\in\R$
+\begin{equation}\label{eq:det-hoeffding}
+ \E e^{sY}\le e^{s^2\beta^2/8}.
+\end{equation}
+Indeed, convexity gives $e^{sY}\le\beta^{-1}\bigl((\alpha+\beta-Y)e^{s\alpha}+(Y-\alpha)e^{s(\alpha+\beta)}\bigr)$, so $\log\E e^{sY}\le\ell(s\beta)$ with $\ell(h):=-\theta h+\log(1-\theta+\theta e^h)$ and $\theta:=-\alpha/\beta\in[0,1]$; since $\ell(0)=\ell'(0)=0$ and $\ell''(h)=\theta e^h(1-\theta)/(1-\theta+\theta e^h)^2\le\frac14$, we get $\ell(h)\le h^2/8$.
+The same holds for conditional expectations with $\alpha$ measurable with respect to the conditioning $\sigma$-algebra.
+
+\begin{lemma}\label{lem:det-concentration}
+Let $X_1,\ldots,X_n$ be independent random elements, and let $f$ be a bounded measurable real function of $(X_1,\ldots,X_n)$ that changes by at most $\beta$ when one argument $X_r$ is changed and the others are kept.
+Then $\Pr(|f-\E f|\ge\lambda n)\le2\exp(-2\lambda^2n/\beta^2)$ for all $\lambda>0$.
+\end{lemma}
+
+\begin{proof}
+Let $\mathcal F_r:=\sigma(X_1,\ldots,X_r)$, $M_r:=\E[f\mid\mathcal F_r]$ and $D_r:=M_r-M_{r-1}$, so that $f-\E f=\sum_{r\le n}D_r$.
+By independence, $M_r=g_r(X_1,\ldots,X_r)$ with $g_r(x_1,\ldots,x_r):=\E f(x_1,\ldots,x_r,X_{r+1},\ldots,X_n)$, and for fixed $x_1,\ldots,x_{r-1}$ the function $x_r\mapsto g_r$ has oscillation at most $\beta$.
+Hence, given $\mathcal F_{r-1}$, $D_r$ is centered and takes values in an interval of length at most $\beta$ with $\mathcal F_{r-1}$-measurable endpoints.
+By the conditional form of \eqref{eq:det-hoeffding} and induction, $\E e^{s(f-\E f)}\le e^{ns^2\beta^2/8}$ for all $s\in\R$.
+Markov's inequality with $s=4\lambda/\beta^2$ gives $\Pr(f-\E f\ge\lambda n)\le e^{-2\lambda^2n/\beta^2}$, and the same bound holds for $-f$.
+\end{proof}
+
+We apply Lemma~\ref{lem:det-concentration} with $X_i:=\{(W_a)_{ii'}:\ i\le i'\le n,\ a\le d\}$, $i\le n$.
+These groups are independent, since all upper and diagonal entries are independent, and they determine all entries among the first $n$ sites.
+Changing $X_i$ changes each $W_{a,[n]}$ only in row and column $i$, hence changes $L_n(v)$ by $\sum_aB_a(v)\otimes(\epsilon_ia_a^*+b_a\epsilon_i^*)$ for some vectors $a_a,b_a$.
+The first sum has range in $\C^{j_v}\otimes\epsilon_i$ and the second vanishes on $\C^{j_v}\otimes\epsilon_i^\perp$, so the change $\Delta L$ has rank at most $2j_v$.
+Then $L'^*L'-L^*L=L'^*\Delta L+(\Delta L)^*L$ has rank at most $4j_v$, the difference of the resolvents $(L^*L+\eta^2)^{-1}$ equals $-(L'^*L'+\eta^2)^{-1}(L'^*L'-L^*L)(L^*L+\eta^2)^{-1}$ and has rank at most $4j_v$, and $G_\eta(v)$ changes by $\Delta(L^*L+\eta^2)^{-1}\cdot L'^*+(L^*L+\eta^2)^{-1}(\Delta L)^*$, of rank at most $6j_v$.
+By Lemma~\ref{lem:det-rank-corner} the matrix $e_pR^C_{ab}[G_\eta]e_{p'}$ changes by real rank at most $\beta_1:=24\sum_vj_v^2$, so by Lemma~\ref{lem:det-count} for matrices its count of singular values above $2c$ changes by at most $\beta_1$.
+Likewise $\#\{\sigma(L_n(v))<\delta\}$ changes by at most $2j_v$.
+Both counts are bounded measurable functions of $(X_1,\ldots,X_n)$, so Lemma~\ref{lem:det-concentration} applies with $\beta=\beta_1$ and $\beta=2j_v$, respectively.
+
+\subsection{Proof of Proposition~\ref{prop:det-main}}
+
+\begin{proof}[Proof of Proposition~\ref{prop:det-main}]
+For each unit test $C$ and ordered pair $p\ne p'$ take $a,b,c_*,m_*,\delta_*,\eta_*$ from Lemma~\ref{lem:det-model-margin}, and let $\mathcal U(C,p,p')$ be the open set of unit tests $C'$ with $\|C'-C\|_{\max}<c_*\eta_*/K_1$.
+By compactness of the unit sphere of tests finitely many such sets, indexed by $\iota\in I$, cover it for each of the finitely many ordered pairs.
+Put $c:=\min_\iota c_\iota$, $\theta:=\min_\iota m_\iota/4$, and let $s_\iota:=m_\iota/(16\max(1,4\sum_vj_v))$.
+For each $\iota$ let $\mathcal E^\iota_N$ be the event that
+\[
+ \#\{\sigma(e_pR^{C_\iota}_{a_\iota b_\iota}[G_{\eta_\iota}]e_{p'})>2c_\iota\}\ge\E\#\{\cdots\}-s_\iota n,
+ \qquad
+ \#\{\sigma(L_n(v))<\delta_\iota\}\le\E\#\{\cdots\}+s_\iota n\ \ \text{for all }v.
+\]
+By Lemma~\ref{lem:det-concentration} the complement of $\mathcal G_N:=\bigcap_\iota\mathcal E^\iota_N$ has probability at most $C_1e^{-c_1N}$, and $\mathcal G_N$ is determined by the old entries.
+By Lemmas~\ref{lem:det-expectation} and~\ref{lem:det-model-margin}, there is $N_0$ such that for $N\ge N_0$ and every $\iota$ the expectations satisfy $\E\#\{\sigma(e_pR^{C_\iota}[G_{\eta_\iota}]e_{p'})>2c_\iota\}\ge\frac{11}{16}m_\iota n$ and $4\sum_vj_v\E\#\{\sigma(L_n(v))<\delta_\iota\}\le\frac3{16}m_\iota n$; enlarging $C_1$ covers $N<N_0$.
+
+Fix $N\ge N_0$, a realization in $\mathcal G_N$, a unit test $C$, an ordered pair $p\ne p'$ and a family $F$.
+Choose $\iota$ with $C\in\mathcal U(C_\iota,p,p')$ and write $a,b,\eta,\delta$ for its data.
+Let $L_n(v)=\sum_ks_ku_kv_k^*$ be a singular value decomposition; then $L_n(v)^+-G_\eta(v)=\sum_k(1_{s_k>0}s_k^{-1}-s_k(s_k^2+\eta^2)^{-1})v_ku_k^*$ is the sum of a matrix of rank at most $\#\{s_k<\delta\}$ and one of norm at most $\eta^2\delta^{-3}$.
+Hence
+\[
+ R^C_{ab}[F]=R^{C_\iota}_{ab}[G_\eta]+R^{C-C_\iota}_{ab}[G_\eta]+R^C_{ab}[(L_n^+-G_\eta)_{s<\delta}]+R^C_{ab}[(L_n^+-G_\eta)_{s\ge\delta}]+R^C_{ab}[F-L_n^+],
+\]
+where, by Lemma~\ref{lem:det-rank-corner} and $\|G_\eta(v)\|\le(2\eta)^{-1}$, the second and fourth terms have norms at most $c_\iota/2$ each, the third has rank at most $4\sum_vj_v\#\{\sigma(L_n(v))<\delta\}\le(\frac3{16}+\frac1{16})m_\iota n$ on $\mathcal G_N$, and the last has rank at most $\kappa_0\mathrm R(F)$.
+Lemma~\ref{lem:det-count} for $n\times n$ matrices gives
+\[
+ \#\{\sigma(e_pR^C_{ab}[F]e_{p'})>c_\iota\}\ge\bigl(\tfrac{11}{16}-\tfrac1{16}-\tfrac14\bigr)m_\iota n-\kappa_0\mathrm R(F)\ge\theta n-\kappa_0\mathrm R(F).
+\]
+Since $e_pR^C_{ab}[F]e_{p'}$ is, up to zero rows and columns, a submatrix of $M^C_{\Pi_p\Pi_{p'}}[F]$, and singular values do not increase when passing to a submatrix, \eqref{eq:det-good} holds with $c\le c_\iota$.
+\end{proof}
+
+The proof used Lemma~\ref{lem:direct-sum} and Corollary~\ref{cor:generic-tuples}; Lemma~\ref{lem:trace-duality} is replaced by its variant for the ideal $\mathcal J$ and the adjoint tuples inside the proof of Proposition~\ref{prop:det-structure}, and Lemma~\ref{lem:low-space} is not needed.

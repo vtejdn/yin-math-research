@@ -1,0 +1,501 @@
+\section{The low-space estimate}\label{app:low-space}
+
+This appendix proves Lemma~\ref{lem:low-space} and the scalar statement for $j=1$ described after it.
+For $j\ge2$ we prove the more precise Lemma~\ref{lem:ls-low}, which gives the conclusion of Lemma~\ref{lem:low-space} simultaneously for every positive semidefinite form, with a margin proportional to the norm of the form.
+This uniformity is what the chain in the proof of Proposition~\ref{prop:trims} uses, since there the form depends on the direction of the new channel.
+The scalar statement is Lemma~\ref{lem:ls-scalar}.
+The main input is a lower bound for pencils with a sitewise drift on vectors whose components lie, outside a few exceptional sites, in a common hyperplane of $\C^j$ (Lemma~\ref{lem:ls-mixed}).
+Its proof combines a regularization of the rows of the Wigner matrices (Lemma~\ref{lem:ls-rows}), small-ball estimates for the entries connecting two disjoint sets of sites (Lemma~\ref{lem:ls-smallball}), and a direct comparison with the drift in the output directions that the noise barely reaches.
+
+\subsection{Conventions}
+
+Throughout, $N$ is the ambient size, $W_a:=W^{(N)}_a$, and $x^{(a)}_{kl}:=N^{1/2}(W_a)_{kl}$ are the raw entries.
+For $k<l$ the variable $x^{(a)}_{kl}$ has the law of $\xi_a$, the variable $x^{(a)}_{lk}=\overline{x^{(a)}_{kl}}$ has the law of $\overline{\xi_a}$, and $x^{(a)}_{kk}$ has the law of $\zeta_a$.
+Let $\mathcal L$ be the finite set consisting of the laws of $\xi_a$ and of $\overline{\xi_a}$, $a=1,\ldots,d$.
+Each law in $\mathcal L$ is centered with second absolute moment one.
+Put $\sigma_\zeta^2:=\max_a\E\zeta_a^2$.
+Then $\E\|W_a[X,Y]\|_{\mathrm{HS}}^2\le N+\sigma_\zeta^2$ for all $X,Y\subset[N]$, where $[m]:=\{1,\ldots,m\}$.
+
+For $X\subset[m]$ let $\Pi_X\colon\C^m\to\C^X$ be the restriction of coordinates.
+For $f=\sum_if_i\otimes e_i\in\C^j\otimes\C^m$ we write $f_X:=(I_j\otimes\Pi_X)f$ and identify $\C^j\otimes\C^X$ with $\bigoplus_{i\in X}\C^j$.
+For an operator $V$ on $\C^j\otimes\C^m$ and $X,Y\subset[m]$ put $V[X,Y]:=(I_j\otimes\Pi_X)V(I_j\otimes\Pi_Y)^*$, and similarly $T[X,Y]:=\Pi_XT\Pi_Y^*$ for an $m\times m$ matrix $T$.
+In particular $W_{a,[m]}[X,Y]=W_a[X,Y]$ for $X,Y\subset[m]$.
+
+We write $\sigma_1(T)\ge\sigma_2(T)\ge\cdots$ for the singular values of a linear map $T$, extended by zero, and $\lambda_1(H)\ge\lambda_2(H)\ge\cdots$ for the eigenvalues of a Hermitian matrix $H$.
+For a subspace $U$ let $P_U$ be the orthogonal projection onto $U$.
+For $g=(g_l)_{l\in X}\in\C^j\otimes\C^X$ put $Q(g):=\sum_{l\in X}g_lg_l^*\in M_j(\C)$.
+We use the following consequences of the min-max principle.
+\begin{enumerate}
+\item[(F1)] If $\rank(T-T')\le q$, then $\sigma_{k+q}(T)\le\sigma_k(T')$ for every $k$; also $\sigma_k(T+T')\le\sigma_k(T)+\|T'\|$ and $|\lambda_k(H)-\lambda_k(H')|\le\|H-H'\|$.
+\item[(F2)] If $P$ is an orthogonal projection with $\dim\ker P\le q$, then $\sigma_k(PT)\ge\sigma_{k+q}(T)$, by (F1) applied to $T$ and $PT$.
+\item[(F3)] If $0\le H\in M_j(\C)$ and $\Pi$ is an orthogonal projection of rank $j-r$, then $\Tr(\Pi H)\ge\lambda_{r+1}(H)$.
+Indeed $\operatorname{ran}\Pi$ meets the span of eigenvectors for $\lambda_1(H),\ldots,\lambda_{r+1}(H)$ in a unit vector $w$, and $\Tr(\Pi H\Pi)\ge\langle w,Hw\rangle\ge\lambda_{r+1}(H)$.
+If moreover $\operatorname{ran}\Pi$ is the orthogonal complement of the span of eigenvectors for $\lambda_1(H),\ldots,\lambda_r(H)$, then $\Tr(\Pi H)=\sum_{k>r}\lambda_k(H)\le(j-r)\lambda_{r+1}(H)$.
+\end{enumerate}
+
+\subsection{Elementary probabilistic tools}
+
+\begin{lemma}\label{lem:ls-binomial}
+Let $\iota_1,\ldots,\iota_n$ be independent $\{0,1\}$-valued random variables with $\Pr(\iota_k=1)\le p$.
+\begin{enumerate}
+\item For $t\ge0$, $\Pr(\sum_k\iota_k\ge t)\le\exp(-t+(e-1)pn)$.
+\item If $w_1,\ldots,w_n\in[0,2]$ and $t\ge0$, then $\Pr(\sum_kw_k\iota_k\ge t)\le\exp(-t+\tfrac12(e^2-1)p\sum_kw_k)$.
+\item For integers $1\le K\le xN$ with $0<x\le1$, $\sum_{k\le K}\binom Nk\le\exp(xN\log(e/x))$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+By independence, $\E e^{\sum_kw_k\iota_k}=\prod_k(1+\Pr(\iota_k=1)(e^{w_k}-1))\le\exp(p\sum_k(e^{w_k}-1))$.
+With $w_k=1$ and Markov's inequality this gives (1).
+For (2) use in addition $e^w-1\le\frac w2(e^2-1)$ for $w\in[0,2]$, which holds by convexity.
+For (3), $(K/N)^K\sum_{k\le K}\binom Nk\le\sum_{k\le K}\binom Nk(K/N)^k\le(1+K/N)^N\le e^K$, so the sum is at most $(eN/K)^K$.
+Since $K\mapsto K\log(eN/K)$ is nondecreasing for $K\le N$, this is at most $\exp(xN\log(e/x))$.
+\end{proof}
+
+\begin{lemma}\label{lem:ls-azuma}
+Let $Y_1,\ldots,Y_n$ be independent random elements of measurable spaces, and let $F=F(Y_1,\ldots,Y_n)$ be a bounded measurable function such that $|F(y)-F(y')|\le c$ whenever $y,y'$ differ in one coordinate.
+Then $\Pr(F-\E F\ge t)\le\exp(-t^2/(2nc^2))$ for $t\ge0$.
+\end{lemma}
+
+\begin{proof}
+Let $\mu_k$ be the law of $Y_k$, put $F_k:=\E[F\mid Y_1,\ldots,Y_k]$ and $D_k:=F_k-F_{k-1}$.
+By independence,
+\[
+ D_k=\int\Bigl(F(Y_{\le k},y_{>k})-F(Y_{<k},y_k,y_{>k})\Bigr)\,d\mu_k(y_k)\,d\textstyle\prod_{l>k}\mu_l(y_l),
+\]
+so $|D_k|\le c$ and $\E[D_k\mid Y_{<k}]=0$.
+For a random variable $D$ with values in $[-c,c]$ and conditional mean zero, convexity gives $e^{\lambda D}\le\frac{c-D}{2c}e^{-\lambda c}+\frac{c+D}{2c}e^{\lambda c}$, hence $\E[e^{\lambda D}\mid Y_{<k}]\le\cosh(\lambda c)\le e^{\lambda^2c^2/2}$.
+Iterating over $k=n,\ldots,1$ gives $\E e^{\lambda(F-\E F)}\le e^{n\lambda^2c^2/2}$, and Markov's inequality with $\lambda=t/(nc^2)$ gives the claim.
+\end{proof}
+
+\begin{lemma}\label{lem:ls-caratheodory}
+Let $y=\sum_{k=1}^M\alpha_ky_k$ be a convex combination of points $y_k$ of a real vector space of dimension $D$.
+Then $y$ is a convex combination of at most $D+1$ of the points $y_k$.
+\end{lemma}
+
+\begin{proof}
+If more than $D+1$ coefficients are positive, the corresponding points are affinely dependent, so there is $\beta\ne0$ supported on them with $\sum_k\beta_ky_k=0$ and $\sum_k\beta_k=0$.
+Some $\beta_k$ is positive; with $\tau:=\min\{\alpha_k/\beta_k:\beta_k>0\}$ the coefficients $\alpha-\tau\beta$ again represent $y$ as a convex combination, with fewer positive coefficients.
+Repeating this proves the lemma.
+\end{proof}
+
+\begin{lemma}\label{lem:ls-grid}
+Let $X$ be a finite nonempty set and $0<\epsilon\le1$, put $h:=\epsilon/\sqrt{2j|X|}$, and let $\mathcal N(X,\epsilon)$ be the set of $g\in\C^j\otimes\C^X$ with $\|g\|\le2$ whose coordinates in the standard basis lie in $h(\mathbb Z+i\mathbb Z)$.
+Then $|\mathcal N(X,\epsilon)|\le(13/\epsilon)^{2j|X|}$.
+For every $f\in\C^j\otimes\C^X$ with $\|f\|\le1$ and every complex linear map $T_0$ on $\C^j\otimes\C^X$ there is $g\in\mathcal N(X,\epsilon)$ with $\|g-f\|\le\epsilon$ and $\|T_0(g-f)\|\le\epsilon\|T_0\|_{\mathrm{HS}}/(2\sqrt{j|X|})$.
+\end{lemma}
+
+\begin{proof}
+Put $n':=2j|X|$, the number of real coordinates.
+The cubes of side $h$ centered at the points of $\mathcal N(X,\epsilon)$ are disjoint and have half-diagonal $\epsilon/2$, so they lie in the ball of radius $3$.
+Since $\Gamma(n'/2+1)\ge(n'/(2e))^{n'/2}$, the volume of this ball is at most $(3\sqrt{2\pi e/n'})^{n'}$, and the count is at most $(3\sqrt{2\pi e}/\epsilon)^{n'}\le(13/\epsilon)^{n'}$.
+For the second statement round every real coordinate of $f$ independently to one of the two neighbouring points of $h\mathbb Z$, with the probabilities chosen so that the rounded value has mean equal to the coordinate.
+Each rounding error has absolute value at most $h$, mean zero and variance at most $h^2/4$.
+The rounded point $g$ satisfies $\|g-f\|\le h\sqrt{n'}=\epsilon$, hence $\|g\|\le2$ and $g\in\mathcal N(X,\epsilon)$.
+Since $\|T_0(\mathrm ie_k)\|=\|T_0e_k\|$ for the standard basis vectors $e_k$, independence of the errors gives $\E\|T_0(g-f)\|^2\le\frac{h^2}4\cdot2\|T_0\|_{\mathrm{HS}}^2=\epsilon^2\|T_0\|_{\mathrm{HS}}^2/(4j|X|)$.
+Some realization of the rounding therefore has the asserted property.
+\end{proof}
+
+\subsection{A small-ball estimate}
+
+We use the following concentration inequality of Maurey, in the form stated in \cite[Theorem~3.7 and Corollary~3.8]{GNT14}: if $Y_1,\ldots,Y_n$ are independent random vectors in $\R^2$ whose laws are supported in sets of diameter at most $1$, and $g\colon(\R^2)^n\to\R$ is convex and $1$-Lipschitz for the Euclidean norm, then $\Pr(|g(Y)-\operatorname{med}g|\ge h)\le4e^{-h^2/4}$ for every $h>0$, where $\operatorname{med}g$ is a median of $g(Y)$.
+By scaling, if the supports have diameter at most $2T_0$, then $\Pr(|g(Y)-\operatorname{med}g|\ge h)\le4e^{-h^2/(16T_0^2)}$.
+
+\begin{lemma}\label{lem:ls-smallball}
+There are constants $c_{\mathrm{sb}},c_{\mathrm{ex}}>0$ and $C_{\mathrm{sb}}<\infty$, depending only on $\mathcal L$, with the following property.
+Let $T\colon\C^n\to\C^M$ be complex linear, let $b>0$ and let $s\ge1$ be an integer with $\sigma_s(T)\ge b$.
+Let $y\in\C^M$, and let $X=(X_1,\ldots,X_n)$ have independent coordinates whose laws belong to $\mathcal L$.
+Then
+\[
+ \Pr\bigl(\|TX-y\|\le c_{\mathrm{sb}}\,b\sqrt s\bigr)\le C_{\mathrm{sb}}e^{-c_{\mathrm{ex}}s}.
+\]
+\end{lemma}
+
+\begin{proof}
+We regard $\C$ as $\R^2$ and $\C^n$ as $\R^{2n}$ with the real inner product $\Rea\langle\cdot,\cdot\rangle$.
+
+\emph{Supports and truncation.}
+For $\mu\in\mathcal L$ let $V_\mu\subset\R^2$ be the real linear span of the support of $\mu$, and let $\Sigma_\mu$ be the real covariance matrix of $\mu$.
+For a real unit vector $w$, $\langle w,\Sigma_\mu w\rangle=\E\langle w,Z\rangle^2$ for $Z\sim\mu$ vanishes exactly when $\langle w,Z\rangle=0$ almost surely, that is, when $w\perp V_\mu$.
+Since $\Tr\Sigma_\mu=1$, $V_\mu\ne0$ and $\Sigma_\mu$ is positive definite on $V_\mu$.
+Let $\lambda:=\frac12\min_{\mu\in\mathcal L}\min\{\langle w,\Sigma_\mu w\rangle:w\in V_\mu,\ \|w\|=1\}>0$.
+By dominated convergence the covariance of the conditional law $\mu_{T_0}:=\mu(\,\cdot\mid|Z|\le T_0)$ tends to $\Sigma_\mu$ as $T_0\to\infty$.
+Since $\mathcal L$ is finite, we can fix $T_0\ge1$ such that $\mu(|Z|>T_0)\le1/16$ and the covariance of $\mu_{T_0}$ is at least $\lambda$ on $V_\mu$ for every $\mu\in\mathcal L$.
+The law $\mu_{T_0}$ is supported in $V_\mu\cap\{|z|\le T_0\}$.
+
+\emph{A real subspace.}
+Let $\mu_k$ be the law of $X_k$ and let $\mathcal V:=\bigoplus_kV_{\mu_k}\subset\R^{2n}$, so that $X\in\mathcal V$ almost surely.
+Each $V_{\mu_k}$ contains a line $e^{\mathrm i\varphi_k}\R$; put $D_\varphi:=\operatorname{diag}(e^{\mathrm i\varphi_k})$, so that $D_\varphi\R^n\subset\mathcal V$.
+Let $E$ be the orthogonal projection onto the span of right singular vectors of $T$ for $\sigma_1(T),\ldots,\sigma_s(T)$, so that $T^*T\ge b^2E$.
+Put $E':=D_\varphi^*ED_\varphi$ and let $G:=\Rea E'$ be its entrywise real part.
+For $x\in\R^n$ we have $\langle x,E'x\rangle=x^{\mathsf T}Gx$, hence $\|TD_\varphi x\|^2\ge b^2x^{\mathsf T}Gx$, and $0\le G\le I$.
+Writing $E'=\sum_{k\le s}q_kq_k^*$ with orthonormal $q_k$ gives $G=\sum_{k\le s}(\Rea q_k\Rea q_k^{\mathsf T}+\Ima q_k\Ima q_k^{\mathsf T})$, so $\rank G\le2s$ and $\Tr G=s$.
+If $n_+$ eigenvalues of $G$ are at least $1/4$, then $s\le n_++(2s-n_+)/4$, so $n_+\ge s/2$.
+On the span of the corresponding eigenvectors $\|TD_\varphi x\|\ge\frac b2\|x\|$.
+Since $x\mapsto D_\varphi x$ is a real isometry into $\mathcal V$, the restriction $T_{\mathcal V}$ of $T$ to $\mathcal V$, as a real linear map into $\R^{2M}$, has at least $s':=\lceil s/2\rceil$ singular values at least $b/2$, by the min-max principle.
+
+\emph{Reduction to a projection.}
+Let $v_1,\ldots,v_{s'}$ and $u_1,\ldots,u_{s'}$ be right and left singular vectors of $T_{\mathcal V}$ for singular values $\sigma_k\ge b/2$, let $\Pi$ be the orthogonal projection of $\R^{2n}$ onto $\spn\{v_k\}\subset\mathcal V$, and put $z:=\sum_k\sigma_k^{-1}\langle u_k,y\rangle v_k$.
+Then
+\[
+ \|TX-y\|^2\ge\sum_{k\le s'}\bigl(\sigma_k\langle v_k,X\rangle-\langle u_k,y\rangle\bigr)^2\ge\frac{b^2}4\|\Pi X-z\|^2 .
+\]
+It therefore suffices to find $c_0,c>0$ and $C<\infty$, depending only on $\mathcal L$, such that $\Pr(\|\Pi X-z\|\le c_0\sqrt{s'})\le Ce^{-cs'}$ for every such rank-$s'$ projection $\Pi$ with range in $\mathcal V$ and every $z$; then the lemma holds with $c_{\mathrm{sb}}:=c_0/(2\sqrt2)$.
+
+\emph{Weights and bad coordinates.}
+Let $P_k$ be the orthogonal projection of $\R^{2n}$ onto the $k$-th copy of $V_{\mu_k}$ and put $w_k:=\Tr(P_k\Pi P_k)\in[0,2]$.
+Since $\operatorname{ran}\Pi\subset\mathcal V$, $\sum_kw_k=\Tr\Pi=s'$.
+Let $B:=\{k:|X_k|>T_0\}$.
+By Lemma~\ref{lem:ls-binomial}(2) with $p=1/16$, $\Pr(\sum_{k\in B}w_k\ge s'/2)\le\exp(-s'/2+\frac{e^2-1}{32}s')\le e^{-s'/4}$.
+
+\emph{Concentration.}
+Fix $B_0\subset[n]$ with $\sum_{k\in B_0}w_k<s'/2$ and $\Pr(B=B_0)>0$.
+The event $\{B=B_0\}$ is a product event, so conditionally on it the $X_k$ are independent and $X_k$ has law $(\mu_k)_{T_0}$ for $k\notin B_0$.
+Condition further on $(X_k)_{k\in B_0}$, and let $Y:=(X_k)_{k\notin B_0}$.
+The function $f(Y):=\|\Pi X-z\|$ is convex and $1$-Lipschitz in $Y$, and each $X_k$, $k\notin B_0$, is supported in a set of diameter at most $2T_0$.
+By the inequality above, $\Pr(|f-\operatorname{med}f|\ge h)\le4e^{-h^2/(16T_0^2)}$, hence $\E(f-\operatorname{med}f)^2\le\int_0^\infty8he^{-h^2/(16T_0^2)}\,dh=64T_0^2$.
+The covariance of $Y$ is a sum of blocks $C_k\ge\lambda P_k$, so $\E f^2\ge\E\|\Pi(Y-\E Y)\|^2\ge\lambda\sum_{k\notin B_0}\Tr(\Pi P_k\Pi)=\lambda\sum_{k\notin B_0}w_k\ge\lambda s'/2$.
+By Minkowski's inequality $\operatorname{med}f\ge(\lambda s'/2)^{1/2}-8T_0$.
+If $s'\ge s_1:=2048T_0^2/\lambda$, then $\operatorname{med}f\ge\frac34(\lambda s'/2)^{1/2}$, and
+\[
+ \Pr\bigl(f\le\tfrac14(\lambda s'/2)^{1/2}\bigr)\le\Pr\bigl(f-\operatorname{med}f\le-\tfrac12(\lambda s'/2)^{1/2}\bigr)\le4e^{-\lambda s'/(128T_0^2)} .
+\]
+Integrating over the conditioning and adding the probability of the bad weights gives the required bound with $c_0:=\frac14(\lambda/2)^{1/2}$ and $c:=\min\{1/4,\lambda/(128T_0^2)\}$ when $s'\ge s_1$; for $s'<s_1$ it holds trivially after enlarging $C$ to $5e^{cs_1}$.
+Since $s'\ge s/2$, the lemma follows with $c_{\mathrm{ex}}:=c/2$ and $C_{\mathrm{sb}}:=C$.
+\end{proof}
+
+\subsection{Row regularization}
+
+We use the following theorem of Rebrova and Vershynin \cite[Theorem~1.1]{RV18}: there is an absolute constant $C_{\mathrm{RV}}$ such that, if $A$ is an $h\times h$ random matrix with independent identically distributed real entries of mean zero and variance one and $0<\epsilon\le1/6$, then with probability at least $1-7e^{-\epsilon h/12}$ one can replace by zero all entries of a submatrix with at most $\lceil\epsilon h\rceil$ rows and at most $\lceil\epsilon h\rceil$ columns so that the resulting matrix $\tilde A$ satisfies $\|\tilde A\|\le C_{\mathrm{RV}}\epsilon^{-1/2}\log(1/\epsilon)\sqrt h$.
+
+\begin{lemma}\label{lem:ls-rows}
+There is $C_{\mathrm{reg}}<\infty$, depending only on $d$ and the laws $\xi_a,\zeta_a$, with the following property.
+For every $\varepsilon\in(0,1]$ there are events $\Omega^{\mathrm{reg}}_N(\varepsilon)$ with $\sum_N\Pr(\Omega^{\mathrm{reg}}_N(\varepsilon)^c)<\infty$ on which some $R\subset[N]$ satisfies $|R|\le\varepsilon N$ and
+\[
+ \bigl\|W_a[[N]\setminus R,[N]]\bigr\|\le C_{\mathrm{reg}}/\varepsilon,\qquad a=1,\ldots,d .
+\]
+\end{lemma}
+
+\begin{proof}
+Put $\varepsilon':=\varepsilon/(16d)$ and $\varepsilon_l:=\varepsilon'/(l+1)^2\le1/6$ for $l\ge0$.
+Let $n:=2^{\lceil\log_2N\rceil}\in[N,2N)$.
+The event in the lemma depends only on $W^{(N)}$, so we may enlarge the probability space.
+For each $a$ let $X_a$ be an $n\times n$ Hermitian random matrix whose upper left $N\times N$ corner is $(x^{(a)}_{kl})_{k,l\le N}$, whose other entries strictly above the diagonal have the law of $\xi_a$, whose other diagonal entries have the law of $\zeta_a$, and whose new entries on and above the diagonal are independent of each other and of everything else.
+Then $W_a=N^{-1/2}X_a[[N],[N]]$, and for $R\subset[n]$ we have $\|W_a[[N]\setminus R,[N]]\|\le\sqrt2\,\|n^{-1/2}X_a[[n]\setminus R,[n]]\|$.
+It suffices to construct, outside events of probability $p_N$ with $\sum_Np_N<\infty$, a set $R_a\subset[n]$ with $|R_a|\le8\varepsilon'n$ and $\|n^{-1/2}X_a[[n]\setminus R_a,[n]]\|\le C'/\varepsilon$ for each $a$, with $C'$ depending only on $d$; then $R:=[N]\cap\bigcup_aR_a$ has $|R|\le16d\varepsilon'N=\varepsilon N$, and the lemma holds with $C_{\mathrm{reg}}:=\sqrt2\,C'$.
+We may assume $N\ge N_0(\varepsilon)$, choosing $\Omega^{\mathrm{reg}}_N(\varepsilon):=\emptyset$ for smaller $N$.
+Fix $a$ and write $X:=X_a$ and $x_{kl}$ for its entries.
+
+\emph{Dyadic decomposition.}
+Let $L_0$ be the largest $l\ge0$ with $h_l:=n2^{-l-1}\ge\log^4(n+3)$.
+For $0\le l\le L_0$ the \emph{parents} of level $l$ are the $2^l$ dyadic intervals of length $2h_l$, and each parent $P$ is the union of its left half $P_1$ and right half $P_2$.
+The \emph{leaves} are the dyadic intervals of length $h_{L_0}\in[\log^4(n+3),2\log^4(n+3))$.
+For two indices $k<l$, the smallest dyadic interval containing both is either a parent $P$ with $k\in P_1$, $l\in P_2$, or it is contained in a leaf.
+Accordingly $X=\sum_{l\le L_0}X^{(l)}+X^{\mathrm{leaf}}+X^{\mathrm{diag}}$, where $X^{(l)}$ consists of the blocks $X[P_1,P_2]$ and $X[P_2,P_1]=X[P_1,P_2]^*$ of the parents of level $l$, $X^{\mathrm{leaf}}$ of the off-diagonal entries inside leaves, and $X^{\mathrm{diag}}$ of the diagonal.
+
+\emph{Parents.}
+Let $P$ be a parent of level $l$ and $Y:=X[P_1,P_2]$, an $h_l\times h_l$ matrix with independent entries distributed as $\xi_a$.
+Let $\sigma_R^2:=\E(\Rea\xi_a)^2$ and $\sigma_I^2:=\E(\Ima\xi_a)^2$, so $\sigma_R^2+\sigma_I^2=1$.
+If $\sigma_R>0$ we apply \cite[Theorem~1.1]{RV18} to $\sigma_R^{-1}\Rea Y$ with $\epsilon=\varepsilon_l$, obtaining row and column sets $I_R\subset P_1$, $J_R\subset P_2$ of size at most $\varepsilon_lh_l+1$; if $\sigma_R=0$ then $\Rea Y=0$ and we put $I_R=J_R=\emptyset$.
+We treat $\Ima Y$ in the same way, obtaining $I_I,J_I$.
+Let $D_P:=I_R\cup J_R\cup I_I\cup J_I$.
+The rows of $\Rea Y$ outside $I_R$ coincide with those of the regularized matrix, and likewise for $\Ima Y$, so
+\[
+ \|Y[P_1\setminus D_P,P_2]\|\le(\sigma_R+\sigma_I)C_{\mathrm{RV}}\varepsilon_l^{-1/2}\log(1/\varepsilon_l)\sqrt{h_l}\le2C_{\mathrm{RV}}\varepsilon_l^{-1/2}\log(1/\varepsilon_l)\sqrt{h_l} .
+\]
+Since $X[P_2\setminus D_P,P_1]=(Y[P_1,P_2\setminus D_P])^*$ and the columns of the regularized matrices outside $J_R$, $J_I$ coincide with those of $\Rea Y$, $\Ima Y$, the same bound holds for $X[P_2\setminus D_P,P_1]$.
+The operator $X^{(l)}$ is block diagonal with respect to the parents of level $l$, and within a parent it is block anti-diagonal, so for every $R\subset[n]$ containing the sets $D_P$ of all parents $P$ of level $l$,
+\[
+ \|n^{-1/2}X^{(l)}[[n]\setminus R,[n]]\|\le2C_{\mathrm{RV}}\varepsilon_l^{-1/2}\log(1/\varepsilon_l)\,2^{-(l+1)/2} .
+\]
+We remove the indices in all sets $D_P$.
+The number of indices removed at level $l$ is at most $2^l\cdot4(\varepsilon_lh_l+1)=2\varepsilon_ln+2^{l+2}$, and the total over $l\le L_0$ is at most $4\varepsilon'n+2^{L_0+3}\le4\varepsilon'n+4n/\log^4(n+3)$, since $2^{L_0+1}=n/h_{L_0}$.
+Since $L_0+1\le3\log(n+3)$, every application of the theorem has $\varepsilon_lh_l\ge\varepsilon'\log^2(n+3)/9$, and there are fewer than $2n$ applications, so the parents fail with probability at most $14n\exp(-\varepsilon'\log^2(n+3)/108)$.
+
+\emph{Leaves and diagonal.}
+Put $m_0:=2\log^4(n+3)$.
+Call an entry $x_{kl}$, $k<l$ in a common leaf, large if $|x_{kl}|>\sqrt n/m_0$, and remove both $k$ and $l$.
+There are at most $nm_0/2$ such pairs, and by Chebyshev's inequality each is large with probability at most $m_0^2/n$; the indicators are independent.
+By Lemma~\ref{lem:ls-binomial}(1), more than $\varepsilon'n$ entries are large with probability at most $\exp(-\varepsilon'n+(e-1)m_0^3/2)$.
+After the large entries are replaced by zero, each leaf block has size at most $m_0$ and entries of modulus at most $\sqrt n/m_0$, hence norm at most $\sqrt n$.
+A row that is not removed contains no large entry, so $\|n^{-1/2}X^{\mathrm{leaf}}[[n]\setminus R,[n]]\|\le1$ for every $R$ containing the removed indices.
+Similarly remove $k$ if $|x_{kk}|>\sqrt n$; each $k$ is removed with probability at most $\sigma_\zeta^2/n$, and more than $\varepsilon'n$ such indices occur with probability at most $\exp(-\varepsilon'n+(e-1)\sigma_\zeta^2)$.
+Then $\|n^{-1/2}X^{\mathrm{diag}}[[n]\setminus R,[n]]\|\le1$ for every such $R$.
+
+\emph{Conclusion.}
+Let $R_a$ be the union of all removed indices.
+For $N\ge N_0(\varepsilon)$, outside the failure events, $|R_a|\le4\varepsilon'n+4n/\log^4(n+3)+3\varepsilon'n\le8\varepsilon'n$, and
+\[
+ \|n^{-1/2}X[[n]\setminus R_a,[n]]\|\le2C_{\mathrm{RV}}\sum_{l\ge0}\frac{(l+1)(\log(1/\varepsilon')+2\log(l+1))}{\varepsilon'^{1/2}2^{(l+1)/2}}+2\le C''\varepsilon'^{-1/2}(1+\log(1/\varepsilon'))+2,
+\]
+with an absolute constant $C''$.
+Since $\varepsilon'=\varepsilon/(16d)$ and $x^{1/2}(1+\log(1/x))\le2$ for $0<x\le1$, the right side is at most $C'/\varepsilon$ with $C'$ depending only on $d$.
+Since $N\le n<2N$, the total failure probability is at most $d\bigl(28N\exp(-\varepsilon'\log^2(N+3)/108)+\exp(-\varepsilon'N+(e-1)(2\log^4(2N+3))^3)+\exp(-\varepsilon'N+(e-1)\sigma_\zeta^2)\bigr)$, which is summable in $N$.
+\end{proof}
+
+On $\Omega^{\mathrm{reg}}_N(\varepsilon)$ we fix such a set $R$ by a measurable rule, for instance the first admissible set in a fixed enumeration of the subsets of $[N]$.
+Since $W_{a,[m]}[X,[m]]$ is a submatrix of $W_a[[N]\setminus R,[N]]$ for $X\subset[m]\setminus R$, the bound of Lemma~\ref{lem:ls-rows} holds for all prefixes simultaneously.
+
+\subsection{Old blocks}
+
+\begin{lemma}\label{lem:ls-oldcount}
+Let $D,A_1,\ldots,A_d\in M_j(\C)$.
+There are $K_1<\infty$ and $c_1>0$ such that, for all $m\le N$ and $I\subset[m]$, the matrix $Z:=\sum_aA_a\otimes W_a[I,I]$ satisfies
+\[
+ \Pr\bigl(\#\{k:\sigma_k(Z)>K_1\}>N/64\bigr)\le e^{-c_1N} .
+\]
+Let $K':=\|D\|+K_1$, let $V:=D\otimes I_I+Z$, and let $E_{\mathrm{hi}}$ be the span of the left singular vectors of $V$ for singular values larger than $K'$.
+If $\#\{k:\sigma_k(Z)>K_1\}\le N/64$, then $\dim E_{\mathrm{hi}}\le N/64$, and for every $I'\subset I$ and every orthogonal projection $P$ on $\C^j\otimes\C^{I'}$ vanishing on $(I_j\otimes\Pi_{I'})E_{\mathrm{hi}}$ we have $\|P(I_j\otimes\Pi_{I'})V\|\le K'$.
+\end{lemma}
+
+\begin{proof}
+Let $F$ be the count of singular values of $Z$ above $K_1$.
+Since $\|\sum_aA_a\otimes W_a[I,I]\|_{\mathrm{HS}}^2\le d\sum_a\|A_a\|_{\mathrm{HS}}^2\|W_a[I,I]\|_{\mathrm{HS}}^2$, we have $\E F\le\E\|Z\|_{\mathrm{HS}}^2/K_1^2\le d\sum_a\|A_a\|_{\mathrm{HS}}^2(N+\sigma_\zeta^2)/K_1^2\le N/128$ if $K_1^2:=128d\bigl(1+\sum_a\|A_a\|_{\mathrm{HS}}^2\bigr)(1+\sigma_\zeta^2)$.
+For $k\in I$ let $Y_k:=(x^{(a)}_{kl})_{a\le d,\ l\in I,\ l\ge k}$; these are independent and $F$ is a function of them.
+Changing $Y_k$ changes each $W_a[I,I]$ only in row $k$ and column $k$, so the change of $Z$ is $\sum_aA_a\otimes(e_k\alpha_a^{\mathsf T}+\beta_ae_k^{\mathsf T})$ for some vectors $\alpha_a,\beta_a$.
+The first part has range in $\C^j\otimes e_k$ and the second vanishes on the orthogonal complement of $\C^j\otimes e_k$, so the change has rank at most $2j$, and $F$ changes by at most $2j$ by (F1).
+Lemma~\ref{lem:ls-azuma} with $|I|\le N$ groups gives $\Pr(F>N/64)\le\exp(-(N/128)^2/(8j^2N))=:e^{-c_1N}$.
+If $F\le N/64$, then by (F1) $V$ has at most $N/64$ singular values above $K'$, so $\dim E_{\mathrm{hi}}\le N/64$.
+Write $V=P_{E_{\mathrm{hi}}}V+(I-P_{E_{\mathrm{hi}}})V$, where $\|(I-P_{E_{\mathrm{hi}}})V\|\le K'$.
+Since $P(I_j\otimes\Pi_{I'})P_{E_{\mathrm{hi}}}=0$, we get $P(I_j\otimes\Pi_{I'})V=P(I_j\otimes\Pi_{I'})(I-P_{E_{\mathrm{hi}}})V$, whose norm is at most $K'$.
+\end{proof}
+
+\subsection{Pencils with a sitewise drift on a mixed domain}
+
+For $D,A_1,\ldots,A_d\in M_j(\C)$ put
+\[
+ \Phi(X):=\sum_aA_aXA_a^*,\qquad\Psi(X):=DXD^*+\Phi(X),\qquad V_m:=D\otimes I_m+\sum_aA_a\otimes W_{a,[m]} .
+\]
+
+\begin{lemma}\label{lem:ls-mixed}
+Let $j\ge2$ and let $D,A_1,\ldots,A_d\in M_j(\C)$ satisfy:
+\begin{enumerate}
+\item[(a)] $\sum_aA_a^*A_a$ is invertible;
+\item[(b)] $\rank\Psi(P_U)\ge\dim U+1$ for every subspace $U\subset\C^j$ with $1\le\dim U\le j-1$.
+\end{enumerate}
+Then there are $\gamma,\varepsilon>0$ and events $\Omega_N$ with $\sum_N\Pr(\Omega_N^c)<\infty$ such that $\Omega_N\subset\Omega^{\mathrm{reg}}_N(\varepsilon)$, and on $\Omega_N$, with $R_N$ the set fixed after Lemma~\ref{lem:ls-rows}, the following holds.
+For all integers $N/2\le m\le N$, all $S,R\subset[m]$ with $|S|,|R|\le\varepsilon m$, every subspace $E\subset\C^j$ of dimension $j-1$, and every $f\in\C^j\otimes\C^m$ with $f_i\in E$ for $i\in[m]\setminus S$,
+\[
+ \bigl\|(V_mf)_{[m]\setminus(R\cup R_N)}\bigr\|\ge \gamma\|f\| .
+\]
+\end{lemma}
+
+\begin{proof}
+\emph{Step 1: constants.}
+For $1\le r\le j-1$ the map $U\mapsto\lambda_{r+1}(\Psi(P_U))$ is continuous and, by (b), positive on the compact set of $r$-dimensional subspaces; let $\kappa>0$ be the minimum over all $r$.
+Let $\nu>0$ be the least eigenvalue of $\sum_aA_a^*A_a$; then $\Tr\Phi(X)\ge\nu\Tr X$ and $\lambda_1(\Phi(X))\ge\nu\Tr X/j$ for $X\ge0$.
+Put $C_A:=3\sum_a\|A_a\|^2$ and $A_{\mathrm{HS}}:=\max_a\|A_a\|_{\mathrm{HS}}^2$.
+Let $c_{\mathrm{sb}},c_{\mathrm{ex}},C_{\mathrm{sb}}$ be as in Lemma~\ref{lem:ls-smallball} and put $c_*:=c_{\mathrm{sb}}/\sqrt8$ and $c_3:=c_{\mathrm{ex}}/8$.
+Let $K_1,c_1,K'$ be as in Lemma~\ref{lem:ls-oldcount} and $C_{\mathrm{reg}}$ as in Lemma~\ref{lem:ls-rows}.
+Choose $\delta'\in(0,1/(4j)]$ with $\delta'\log(e/\delta')\le c_3/8$, and put $K_2:=8d/\delta'$ and $K_3:=\frac12(dA_{\mathrm{HS}}K_2/j)^{1/2}$.
+Put $b_*:=\min\{\kappa/(2j),\kappa/(8djC_{\mathrm{reg}}^2)\}$.
+Put $t_0:=\nu/(4j)$, $\gamma_0:=c_*\sqrt{t_0}$, $\epsilon_0:=\min\{1,t_0/C_A,\gamma_0/(4K_3)\}$ and $\eta_1:=\min\{1/(2j),\gamma_0^2/(16jK'^2)\}$.
+For $\varepsilon\in(0,1]$ let $M:=\lceil\varepsilon^{-1/2}\rceil$, and for $1\le r\le j$ let $\eta_r:=\eta_1\varepsilon^{4(r-1)}$.
+For $1\le r\le j-1$ put
+\[
+ \theta_r:=b_*\eta_r\varepsilon^2,\qquad t_r:=\frac{\theta_r}{2M},\qquad \gamma_r:=c_*\sqrt{t_r},\qquad\epsilon_r:=\min\Bigl\{1,\frac{t_r}{C_A},\frac{\gamma_r}{4K_3}\Bigr\}.
+\]
+Since $M\le2\varepsilon^{-1/2}$ and $\sqrt t\ge\min\{t,1\}$, there is $c_8>0$, independent of $\varepsilon$, with $\epsilon_r\ge c_8\varepsilon^{4j}$ for all $r$ and all $\varepsilon\in(0,1]$.
+Now fix $\varepsilon\in(0,1/64]$ so small that
+\begin{align*}
+ &\varepsilon^{3/2}\le\frac{c_*^2b_*}{256jK'^2},\qquad 4\varepsilon+(j^2+1)\sqrt\varepsilon\le\frac18,\qquad \varepsilon\le\frac{c_8}{13},\\
+ &4\varepsilon\log\frac e{4\varepsilon}\le\frac12\min\Bigl\{\frac{c_1}2,\frac{\delta'}{16},\frac{c_3}{16}\Bigr\},\qquad 2j\bigl(4\varepsilon+(j^2+1)\sqrt\varepsilon\bigr)\max\Bigl\{(4j+1)\log\frac1\varepsilon,\log\frac{13}{\epsilon_0}\Bigr\}\le\frac{c_3}{32}.
+\end{align*}
+Then $\log(13/\epsilon_r)\le(4j+1)\log(1/\varepsilon)$ for $1\le r\le j-1$.
+The first condition gives $K'\sqrt{j\eta_{r+1}}\le \gamma_r/8$ for $1\le r\le j-1$, because $\gamma_r^2=c_*^2b_*\eta_r\varepsilon^2/(2M)\ge c_*^2b_*\eta_r\varepsilon^{5/2}/4$ and $j\eta_{r+1}=j\eta_r\varepsilon^4$.
+For $1\le r\le j-1$ fix a finite set $\mathcal U_r$ of $r$-dimensional subspaces such that every $r$-dimensional $U$ has some $U'\in\mathcal U_r$ with $\|P_U-P_{U'}\|\le \gamma_r/(8K')$, and put $\mathcal U_0:=\{0\}$.
+Finally put
+\[
+ \gamma:=\min\Bigl\{\frac{\gamma_0}2,\ \min_{1\le r\le j-1}\frac{\gamma_r}2,\ \min_{1\le r\le j-1}\Bigl(\frac{\kappa\eta_r}8\Bigr)^{1/2}\Bigr\}>0 .
+\]
+
+\emph{Step 2: admissible sets and fixed tests.}
+Fix $N$ and $N/2\le m\le N$.
+Partition $[m]$ into $M$ consecutive intervals, the \emph{cells}, of sizes $\lfloor m/M\rfloor$ or $\lceil m/M\rceil$.
+Let $\mathcal J_m$ be the family of sets $T\cup\bigcup\mathcal C$, where $T\subset[m]$ has $|T|\le4\varepsilon m$ and $\mathcal C$ is a set of at most $j^2+1$ cells.
+For $J\in\mathcal J_m$, $|J|\le(4\varepsilon+(j^2+1)\sqrt\varepsilon)m+j^2+1\le m/4$ once $m\ge8(j^2+1)$.
+For $J\in\mathcal J_m$ put $I:=[m]\setminus J$, let $\mathcal G_I$ be the $\sigma$-algebra generated by the $x^{(a)}_{kl}$ with $k,l\in I$, and let $E_{\mathrm{hi}}(I)$ be the space of Lemma~\ref{lem:ls-oldcount} for $V:=V_m[I,I]$.
+For $O\subset I$, $I':=I\setminus O$ and a subspace $U'\in\mathcal U_r$, let $P=P(J,O,U')$ be the orthogonal projection of $\C^j\otimes\C^{I'}$ onto the orthogonal complement of
+\[
+ V_m[I',I](U'\otimes\C^I)+(I_j\otimes\Pi_{I'})E_{\mathrm{hi}}(I) .
+\]
+It is $\mathcal G_I$-measurable.
+Let $\mathsf E_2(J)$ be the event that $Z=\sum_aA_a\otimes W_a[I,I]$ has at most $N/64$ singular values above $K_1$.
+On $\mathsf E_2(J)$ the kernel of $P$ has dimension at most $r|I|+N/64$, and $\|PV_m[I',I]\|\le K'$ by Lemma~\ref{lem:ls-oldcount}.
+
+\emph{Claim.}
+Let $J\in\mathcal J_m$, $O\subset I$ with $|O|\le\delta'm$, $0\le r\le j-1$, $U'\in\mathcal U_r$, and let $g\in\C^j\otimes\C^J$ satisfy $\lambda_{r+1}(\Phi(Q(g)))\ge t>0$.
+Then $\Pr\bigl(\mathsf E_2(J)\cap\{\|PV_m[I',J]g\|<c_*\sqrt t\}\bigr)\le C_{\mathrm{sb}}e^{-c_3N}$.
+
+Indeed, since the drift is sitewise and $I'\cap J=\emptyset$, $V_m[I',J]g=\sum_aA_a\otimes W_a[I',J]\,g$.
+As a function of the variables $x=(x^{(a)}_{il})_{a\le d,\,i\in I',\,l\in J}$ this is the complex linear map $T_gx$ with components $(T_gx)_i=N^{-1/2}\sum_{a,l}x^{(a)}_{il}A_ag_l$, $i\in I'$.
+These variables are independent, independent of $\mathcal G_I$, and their laws belong to $\mathcal L$.
+The components use disjoint sets of variables, and the $i$-th one satisfies $T_{g,i}T_{g,i}^*=N^{-1}\Phi(Q(g))$, so $T_g$ has at least $(r+1)|I'|$ singular values at least $(t/N)^{1/2}$.
+On $\mathsf E_2(J)$, by (F2), $PT_g$ has at least $(r+1)|I'|-r|I|-N/64=|I|-(r+1)|O|-N/64$ such singular values.
+Since $|J|\le m/4$, $(r+1)|O|\le j\delta'm\le m/4$ and $N/64\le m/32$, this number is at least $m/4\ge N/8$.
+Lemma~\ref{lem:ls-smallball}, applied conditionally on $\mathcal G_I$ with $s=\lceil N/8\rceil$ and $b=(t/N)^{1/2}$, proves the claim, because $c_{\mathrm{sb}}(t/N)^{1/2}(N/8)^{1/2}=c_*\sqrt t$.
+
+\emph{Step 3: the events.}
+For $J\in\mathcal J_m$ and $i\in I$ let $e_i(J):=\sum_a\|W_a[\{i\},J]\|_{\mathrm{HS}}^2$.
+These are independent over $i\in I$ and $\E e_i(J)=d|J|/N$, so $\Pr(e_i(J)>K_2|J|/N)\le d/K_2=\delta'/8$.
+Let $\mathsf E_3(J)$ be the event that at most $\delta'm/2$ indices $i\in I$ have $e_i(J)>K_2|J|/N$; by Lemma~\ref{lem:ls-binomial}(1) its complement has probability at most $\exp(-\delta'm/2+(e-1)\delta'm/8)\le e^{-\delta'N/8}$.
+By Lemma~\ref{lem:ls-oldcount}, $\Pr(\mathsf E_2(J)^c)\le e^{-c_1N}$.
+For nonempty $J\in\mathcal J_m$ let $\mathsf E_4(J)$ be the event that, for all $O\subset I$ with $|O|\le\delta'm$, all $0\le r\le j-1$, all $U'\in\mathcal U_r$ and all $g\in\mathcal N(J,\epsilon_r)$ with $\lambda_{r+1}(\Phi(Q(g)))\ge t_r$, either $\mathsf E_2(J)$ fails or $\|P(J,O,U')V_m[I',J]g\|\ge \gamma_r$.
+We bound the cardinalities.
+By Lemma~\ref{lem:ls-binomial}(3), $\log|\mathcal J_m|\le4\varepsilon N\log(e/(4\varepsilon))+(j^2+1)\log(M+1)$, which is at most $\min\{c_1/2,\delta'/16,c_3/16\}N$ for large $N$ by the choice of $\varepsilon$.
+The number of sets $O$ is at most $\exp(\delta'N\log(e/\delta'))\le e^{c_3N/8}$.
+For $J\in\mathcal J_m$ and $0\le r\le j-1$, Lemma~\ref{lem:ls-grid} and the choice of $\varepsilon$ give $\log|\mathcal N(J,\epsilon_r)|\le2j|J|\log(13/\epsilon_r)\le c_3N/32+2j(j^2+1)\max\{(4j+1)\log(1/\varepsilon),\log(13/\epsilon_0)\}\le c_3N/16$ for large $N$.
+By the claim with $t=t_r$, and since $c_*\sqrt{t_r}=\gamma_r$, $\Pr(\mathsf E_4(J)^c)\le e^{c_3N/8+c_3N/16}\,j\max_r|\mathcal U_r|\,C_{\mathrm{sb}}e^{-c_3N}$.
+Let $N_0$ be so large that all the inequalities above marked \emph{for large $N$} hold and $N/2\ge8(j^2+1)$.
+For $N\ge N_0$ let $\Omega_N$ be the intersection of $\Omega^{\mathrm{reg}}_N(\varepsilon)$ with all events $\mathsf E_2(J)\cap\mathsf E_3(J)\cap\mathsf E_4(J)$, $J\in\mathcal J_m$, $N/2\le m\le N$; for $N<N_0$ let $\Omega_N:=\emptyset$.
+Then for $N\ge N_0$
+\[
+ \Pr(\Omega_N^c)\le\Pr(\Omega^{\mathrm{reg}}_N(\varepsilon)^c)+N\Bigl(e^{-c_1N/2}+e^{-\delta'N/16}+j\max_r|\mathcal U_r|\,C_{\mathrm{sb}}e^{-3c_3N/4}\Bigr),
+\]
+which is summable in $N$.
+
+\emph{Step 4: the lower bound on $\Omega_N$.}
+Fix $N\ge N_0$, an outcome in $\Omega_N$, and $m,S,R,E,f$ as in the statement with $\|f\|=1$.
+Put $S_*:=S\cup R\cup(R_N\cap[m])$, so that $|S_*|\le2\varepsilon m+\varepsilon N\le4\varepsilon m$.
+Let $Q:=Q(f)$ and $Q_b:=\sum_{i\in[m]\setminus S_*}f_if_i^*$, so $\Tr Q=1$, $Q\ge Q_b$, and $\operatorname{ran}Q_b\subset E$ since $S\subset S_*$; in particular $\lambda_j(Q_b)=0$.
+If $\lambda_1(Q_b)<\eta_1$ put $r:=0$.
+Otherwise let $r$ be the least integer $1\le r\le j-1$ with $\lambda_{r+1}(Q_b)<\eta_{r+1}$; it exists because $\lambda_j(Q_b)=0<\eta_j$, and $\lambda_r(Q_b)\ge\eta_r$.
+In that case let $U$ be the span of eigenvectors of $Q_b$ for $\lambda_1(Q_b),\ldots,\lambda_r(Q_b)$, so $Q_b\ge\eta_rP_U$ and, by (F3),
+\begin{equation}\label{eq:ls-tail}
+ \sum_{i\in[m]\setminus S_*}\|(I-P_U)f_i\|^2=\Tr((I-P_U)Q_b)\le j\eta_{r+1} .
+\end{equation}
+We distinguish three cases; in each we find a set $G\subset[m]\setminus S_*$ with $\|(V_mf)_G\|\ge\gamma$, which suffices since $[m]\setminus S_*\subset[m]\setminus(R\cup R_N)$.
+
+\emph{Case 1: $r\ge1$ and $\lambda_{r+1}(\Phi(Q))<\theta_r$.}
+Let $\Pi$ be the orthogonal projection onto the orthogonal complement of the span of eigenvectors of $\Phi(Q)$ for its $r$ largest eigenvalues.
+By (F3), $\sum_a\sum_i\|\Pi A_af_i\|^2=\Tr(\Pi\Phi(Q))\le j\theta_r$.
+Let $G:=[m]\setminus S_*$.
+Since $(\Pi\otimes I_m)(A_a\otimes W_{a,[m]})=(I_j\otimes W_{a,[m]})(\Pi A_a\otimes I_m)$ and $\|W_{a,[m]}[G,[m]]\|\le C_{\mathrm{reg}}/\varepsilon$ because $G\cap R_N=\emptyset$,
+\[
+ \Bigl\|\Bigl((\Pi\otimes I_m)\sum_aA_a\otimes W_{a,[m]}f\Bigr)_G\Bigr\|\le\frac{C_{\mathrm{reg}}}\varepsilon\sum_a\Bigl(\sum_i\|\Pi A_af_i\|^2\Bigr)^{1/2}\le\frac{C_{\mathrm{reg}}}\varepsilon\sqrt{dj\theta_r}=C_{\mathrm{reg}}\sqrt{djb_*\eta_r}\le\frac12\Bigl(\frac{\kappa\eta_r}2\Bigr)^{1/2} .
+\]
+On the other hand, $\Phi(Q)\ge\Phi(Q_b)\ge\eta_r\Phi(P_U)$ gives $\Tr(\Pi\Phi(P_U))\le j\theta_r/\eta_r=jb_*\varepsilon^2\le\kappa/2$, while $\Tr(\Pi\Psi(P_U))\ge\lambda_{r+1}(\Psi(P_U))\ge\kappa$ by (F3).
+Hence $\Tr(\Pi DP_UD^*)\ge\kappa/2$, and
+\[
+ \bigl\|((\Pi\otimes I_m)(D\otimes I_m)f)_G\bigr\|^2=\sum_{i\in G}\|\Pi Df_i\|^2=\Tr(\Pi DQ_bD^*)\ge\eta_r\Tr(\Pi DP_UD^*)\ge\frac{\kappa\eta_r}2 .
+\]
+Since $\Pi\otimes I_m$ commutes with the restriction to $G$, we obtain $\|(V_mf)_G\|\ge\frac12(\kappa\eta_r/2)^{1/2}\ge\gamma$.
+
+\emph{Case 2: $r=0$.}
+Let $J:=S_*\in\mathcal J_m$, $t:=t_0$, $\epsilon:=\epsilon_0$, $\gamma':=\gamma_0$ and $U':=0$.
+Then $\|f_I\|^2\le\Tr Q_b\le(j-1)\eta_1<1/2$, so $\Tr Q(f_J)>1/2$ and $\lambda_1(\Phi(Q(f_J)))\ge\nu/(2j)=2t$; in particular $J\ne\emptyset$.
+
+\emph{Case 3: $r\ge1$ and $\lambda_{r+1}(\Phi(Q))\ge\theta_r$.}
+For a cell $C$ let $Q_{b,C}:=\sum_{i\in C\setminus S_*}f_if_i^*$; the average of the $Q_{b,C}$ over the $M$ cells is $Q_b/M$.
+By Lemma~\ref{lem:ls-caratheodory} in the real space of Hermitian $j\times j$ matrices, $Q_b/M=\sum_{C\in\mathcal C}\alpha_CQ_{b,C}$ for a set $\mathcal C$ of at most $j^2+1$ cells and convex weights $\alpha_C$.
+Let $J:=S_*\cup\bigcup\mathcal C\in\mathcal J_m$.
+Then $Q(f_J)\ge(Q-Q_b)+\sum_{C\in\mathcal C}Q_{b,C}\ge(Q-Q_b)+Q_b/M\ge Q/M$, hence $\lambda_{r+1}(\Phi(Q(f_J)))\ge\theta_r/M=2t_r$.
+Let $t:=t_r$, $\epsilon:=\epsilon_r$, $\gamma':=\gamma_r$, and choose $U'\in\mathcal U_r$ with $\|P_U-P_{U'}\|\le \gamma_r/(8K')$.
+
+\emph{Conclusion of Cases 2 and 3.}
+Let $I:=[m]\setminus J$, let $O$ be the set of $i\in I$ with $e_i(J)>K_2|J|/N$, put $I':=I\setminus O$, and let $P:=P(J,O,U')$.
+On $\mathsf E_3(J)$, $|O|\le\delta'm/2$, and
+\[
+ \|V_m[I',J]\|_{\mathrm{HS}}^2\le d\sum_a\|A_a\|_{\mathrm{HS}}^2\|W_a[I',J]\|_{\mathrm{HS}}^2\le dA_{\mathrm{HS}}\sum_{i\in I'}e_i(J)\le dA_{\mathrm{HS}}K_2|J| .
+\]
+By Lemma~\ref{lem:ls-grid} with $T_0:=PV_m[I',J]$ there is $g\in\mathcal N(J,\epsilon)$ with $\|g-f_J\|\le\epsilon$ and $\|PV_m[I',J](g-f_J)\|\le\epsilon K_3\le \gamma'/4$.
+Since $\|Q(g)-Q(f_J)\|\le\|g-f_J\|(\|g\|+\|f_J\|)\le3\epsilon$, (F1) gives $\lambda_{r+1}(\Phi(Q(g)))\ge2t-C_A\epsilon\ge t$.
+On $\mathsf E_2(J)\cap\mathsf E_4(J)$ therefore $\|PV_m[I',J]g\|\ge \gamma'$, and $\|PV_m[I',J]f_J\|\ge3\gamma'/4$.
+For the old part, $P$ vanishes on $V_m[I',I](U'\otimes\C^I)$ and $\|PV_m[I',I]\|\le K'$, so $\|PV_m[I',I]f_I\|\le K'\|((I-P_{U'})\otimes I)f_I\|$.
+In Case 2 this is at most $K'\|f_I\|\le K'\sqrt{j\eta_1}\le \gamma_0/4$.
+In Case 3, $I\subset[m]\setminus S_*$, so \eqref{eq:ls-tail} gives $\|((I-P_{U'})\otimes I)f_I\|\le\sqrt{j\eta_{r+1}}+\|P_U-P_{U'}\|$, and the bound is at most $\gamma_r/8+\gamma_r/8=\gamma_r/4$.
+Since $[m]=I\sqcup J$, in both cases
+\[
+ \|(V_mf)_{I'}\|\ge\|P(V_m[I',I]f_I+V_m[I',J]f_J)\|\ge\frac{3\gamma'}4-\frac{\gamma'}4=\frac{\gamma'}2\ge\gamma .
+\]
+Here $G:=I'\subset[m]\setminus J\subset[m]\setminus S_*$.
+This proves the lemma for unit $f$, and the general case follows by homogeneity.
+\end{proof}
+
+\subsection{The low-space estimate for $j\ge2$}
+
+\begin{lemma}\label{lem:ls-expansion}
+Let $B=(B_a)_{a=1}^d$ be a nonzero irreducible tuple in $M_j(\C)$ with $j\ge2$.
+Then both $(D,A_a)=(I_j,B_a)$ and $(D,A_a)=(I_j,B_a^*)$ satisfy (a) and (b) of Lemma~\ref{lem:ls-mixed}.
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:irreducible}(4) it suffices to treat $(I_j,B_a)$ for every nonzero irreducible tuple.
+The kernel of $\sum_aB_a^*B_a$ is $\bigcap_a\ker B_a=0$ by Lemma~\ref{lem:irreducible}(2).
+For a subspace $U$ with $1\le\dim U\le j-1$ we have $\Psi(P_U)=XX^*$ with $X:=[P_U,B_1P_U,\ldots,B_dP_U]$, whose range is $U+\sum_aB_aU$; its dimension exceeds $\dim U$ by Lemma~\ref{lem:irreducible}(3).
+\end{proof}
+
+\begin{lemma}\label{lem:ls-low}
+Let $j\ge2$ and let $B$ be a nonzero irreducible tuple in $M_j(\C)$.
+There are $c,\beta,\delta>0$ and events $\Omega^{\mathrm{low}}_N$ with $\sum_N\Pr((\Omega^{\mathrm{low}}_N)^c)<\infty$ such that on $\Omega^{\mathrm{low}}_N$ the following holds for all integers $N/2\le m\le N$, all $S\subset[m]$ with $|S|\le\delta m$, all positive semidefinite $K\in M_j(\C)$ and all unit vectors $v\in\C^j\otimes\C^m$:
+\begin{enumerate}
+\item if $\|\mathbf L_m^*v\|\le c$, then $\sum_{i\notin S}\langle v_i,Kv_i\rangle\ge\beta\|K\|$;
+\item if $\|\mathbf L_m v\|\le c$, then $\sum_{i\notin S}\langle v_i,Kv_i\rangle\ge\beta\|K\|$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Since $W_{a,[m]}$ is Hermitian, $\mathbf L_m^*=I_j\otimes I_m+\sum_aB_a^*\otimes W_{a,[m]}$ is the pencil $V_m$ of Lemma~\ref{lem:ls-mixed} for $(D,A_a)=(I_j,B_a^*)$, and $\mathbf L_m$ is the pencil for $(I_j,B_a)$.
+By Lemma~\ref{lem:ls-expansion}, Lemma~\ref{lem:ls-mixed} applies to both.
+Let $\gamma,\varepsilon$ be the smaller of the two constants, and let $\Omega^{\mathrm{low}}_N$ be the intersection of the two events, with sets $R_N$ and $R'_N$; put $\delta:=\varepsilon$.
+Put $C_L:=1+(C_{\mathrm{reg}}/\varepsilon)\sum_a\|B_a\|$, $\sqrt\beta:=\gamma/(4(\gamma+C_L))$ and $c:=\gamma/4$.
+
+We prove (1); (2) is identical with $R'_N$ in place of $R_N$.
+If $K=0$ there is nothing to prove, so let $K\ne0$, let $w$ be a unit eigenvector of $K$ for the eigenvalue $\|K\|$, and let $E:=w^\perp$, a subspace of dimension $j-1$.
+Then $\langle v_i,Kv_i\rangle\ge\|K\||\langle w,v_i\rangle|^2$.
+Suppose that $\|\mathbf L_m^*v\|\le c$ and $\sum_{i\notin S}\langle v_i,Kv_i\rangle<\beta\|K\|$.
+Let $u\in\C^j\otimes\C^m$ have components $u_i:=\langle w,v_i\rangle w$ for $i\notin S$ and $u_i:=0$ for $i\in S$.
+Then $\|u\|^2=\sum_{i\notin S}|\langle w,v_i\rangle|^2<\beta$, and $(v-u)_i\in E$ for $i\notin S$.
+Lemma~\ref{lem:ls-mixed} with $R=\emptyset$ gives $\|(\mathbf L_m^*(v-u))_{[m]\setminus R_N}\|\ge \gamma\|v-u\|\ge\gamma(1-\sqrt\beta)\ge3\gamma/4$.
+On the other hand, by Lemma~\ref{lem:ls-rows} the restriction of $\mathbf L_m^*$ to the output sites $[m]\setminus R_N$ has norm at most $C_L$, so
+\[
+ \|(\mathbf L_m^*(v-u))_{[m]\setminus R_N}\|\le\|\mathbf L_m^*v\|+C_L\|u\|\le\frac\gamma4+C_L\sqrt\beta\le\frac\gamma2 .
+\]
+This contradiction proves (1).
+\end{proof}
+
+\begin{proof}[Proof of Lemma~\ref{lem:low-space}]
+Lemma~\ref{lem:ls-low} with any fixed nonzero positive semidefinite $K$, for instance $K=I_j$, gives the statement with $\beta\|K\|$ in place of $\beta$, the same $K$ serving for $\mathbf L_m^*$ and for $\mathbf L_m$.
+\end{proof}
+
+\begin{remark}\label{rem:ls-forms}
+In the chain of the proof of Proposition~\ref{prop:trims}, the expected squared probe of a left low vector $v$ by the new border column in the channel direction $e$, $\|e\|=1$, is $N^{-1}\sum_i\langle v_i,K_ev_i\rangle$ with $K_e:=\sum_aB_aee^*B_a^*$, and that of a right low vector by the new border row is $N^{-1}\sum_i\langle v_i,K^\sharp_ev_i\rangle$ with $K^\sharp_e:=\sum_aB_a^*ee^*B_a$.
+Lemma~\ref{lem:ls-low} applies to all these forms at once, and $\|K_e\|\ge\Tr K_e/j\ge\nu_B/j$ and $\|K^\sharp_e\|\ge\nu_B'/j$, where $\nu_B,\nu_B'>0$ are the least eigenvalues of $\sum_aB_a^*B_a$ and $\sum_aB_aB_a^*$.
+\end{remark}
+
+\subsection{The scalar case}
+
+For $j=1$ the tuple $B$ is a nonzero vector $(b_a)_a\in\C^d$ and $\mathbf L_m=I_m+\sum_ab_aW_{a,[m]}$.
+
+\begin{lemma}\label{lem:ls-scalar}
+Let $j=1$.
+There are $c,\varepsilon_0>0$ and events $\Omega^{\mathrm{sc}}_N$ with $\Pr((\Omega^{\mathrm{sc}}_N)^c)=O(N^{-3})$ such that on $\Omega^{\mathrm{sc}}_N$ the following holds for all integers $N/2\le m\le N$, all $S\subset[m]$ with $|S|\le\varepsilon_0N/\log(N+3)$ and all unit vectors $v\in\C^m$: if $\|\mathbf L_mv\|\le c$ or $\|\mathbf L_m^*v\|\le c$, then $\sum_{i\in[m]\setminus S}|v_i|^2>N^{-8}$.
+\end{lemma}
+
+In particular the lemma applies to all sets of at most $n/\log^2n$ sites, $n=N-k_N$, for all sufficiently large $N$.
+
+\begin{proof}
+Since $\mathbf L_m^*=I_m+\sum_a\overline{b_a}W_{a,[m]}$, it suffices to treat $\mathbf L_m$ for an arbitrary nonzero coefficient vector $b$, and to intersect the events obtained for $b$ and $\overline b$.
+Fix $a_\star$ with $b_{a_\star}\ne0$, put $\rho:=c_{\mathrm{sb}}|b_{a_\star}|/4$, $C_b:=1+\sum_a|b_a|$ and $\varepsilon_0:=c_{\mathrm{ex}}/96$, and let $s_N:=\lfloor\varepsilon_0N/\log(N+3)\rfloor$.
+
+\emph{Norm guard.}
+By Markov's inequality, $\Pr(\|W_a\|_{\mathrm{HS}}>N^2)\le(N+\sigma_\zeta^2)/N^4$, so outside an event of probability $O(N^{-3})$ we have $\|\mathbf L_m\|\le C_bN^2$ for all $m\le N$.
+
+\emph{Fixed tests.}
+Let $N/2\le m\le N$, let $S\subset[m]$ be nonempty with $|S|\le s_N$, and let $g\in\mathcal N(S,N^{-5})$ with $\|g\|\ge1/2$, where $\mathcal N$ is the grid of Lemma~\ref{lem:ls-grid} for $j=1$.
+Since $(\mathbf L_mg)_i=\sum_ab_a(W_ag)_i$ for $i\notin S$, conditionally on all raw entries except $x^{(a_\star)}_{il}$ and $x^{(a_\star)}_{li}=\overline{x^{(a_\star)}_{il}}$, $i\in[m]\setminus S$, $l\in S$, the vector $(\mathbf L_mg)_{[m]\setminus S}$ equals $T_gx+y$, where $y$ is fixed, $x=(x^{(a_\star)}_{il})$ has independent coordinates with laws in $\mathcal L$, and $(T_gx)_i=b_{a_\star}N^{-1/2}\sum_{l\in S}x^{(a_\star)}_{il}g_l$.
+The rows of $T_g$ use disjoint variables, so $T_g$ has $m-|S|\ge N/4$ singular values equal to $|b_{a_\star}|\|g\|N^{-1/2}\ge|b_{a_\star}|/(2\sqrt N)$, for large $N$.
+Lemma~\ref{lem:ls-smallball} with $s=\lceil N/4\rceil$ gives $\Pr(\|(\mathbf L_mg)_{[m]\setminus S}\|\le \rho)\le C_{\mathrm{sb}}e^{-c_{\mathrm{ex}}N/4}$.
+The number of triples $(m,S,g)$ is at most $N(N+1)^{s_N}(13N^5)^{2s_N}\le N\exp(12s_N\log(N+3))\le Ne^{12\varepsilon_0N}$ for large $N$, by Lemma~\ref{lem:ls-grid}.
+Hence all these tests succeed outside an event of probability at most $C_{\mathrm{sb}}Ne^{-c_{\mathrm{ex}}N/8}$.
+Let $\Omega^{\mathrm{sc}}_N$ be the event that the norm guard holds and all tests succeed, for $N$ larger than a constant $N_0$ for which the inequalities above and $C_bN^2(N^{-4}+N^{-5})\le \rho/2$ hold; for $N<N_0$ put $\Omega^{\mathrm{sc}}_N:=\emptyset$.
+
+\emph{Conclusion.}
+On $\Omega^{\mathrm{sc}}_N$ let $v$ be a unit vector with $\sum_{i\notin S}|v_i|^2\le N^{-8}$, so $S\ne\emptyset$, and let $w:=v_S$.
+Then $\|w\|\ge(1-N^{-8})^{1/2}$, and Lemma~\ref{lem:ls-grid} gives $g\in\mathcal N(S,N^{-5})$ with $\|g-w\|\le N^{-5}$, hence $\|g\|\ge1/2$.
+Regarding $g$ as a vector in $\C^m$ supported on $S$, we have $\|v-g\|\le N^{-4}+N^{-5}$ and
+\[
+ \|\mathbf L_mv\|\ge\|(\mathbf L_mg)_{[m]\setminus S}\|-\|\mathbf L_m\|\|v-g\|\ge \rho-C_bN^2(N^{-4}+N^{-5})\ge\frac{\rho}2 .
+\]
+Thus the lemma holds with $c:=\rho/4$.
+\end{proof}

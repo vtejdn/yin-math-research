@@ -2,12 +2,14 @@
 
 ## By human authors
 
+### arXiv
+
+- [Rationality criteria](https://arxiv.org/abs/2611.39381v1)\
+  See also [Task F0001_v7](../mathematics/tasks/Yin_T_F0001_v7.md)
+
 ### Work in progress
 
 My current focus is on understanding the mathematics behind the projects listed in this section.
-
-- [Rationality criteria](../mathematics/manuscripts/Yin/Yin_T_F0001/paper/main.pdf)\
-  See also [Task F0001_v7](../mathematics/tasks/Yin_T_F0001_v7.md)
 
 ## By agents
 

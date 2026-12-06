@@ -1,0 +1,129 @@
+\section{Reductions}\label{sec:reduction}
+
+\subsection{Couplings and summability}
+
+The next lemma explains why Theorem~\ref{thm:A}, which holds under every coupling, is a statement about the laws of the individual $W^{(N)}$.
+
+\begin{lemma}\label{lem:couplings}
+For each $N$ let $F_N$ be a measurable function from the space of $d$-tuples of $N\times N$ Hermitian matrices to $[0,\infty]$, and put $X_N:=F_N(W^{(N)})$.
+The following are equivalent:
+\begin{enumerate}
+\item $X_N\to0$ almost surely under every coupling;
+\item $\sum_N\Pr(X_N>\varepsilon)<\infty$ for every $\varepsilon>0$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+The probability $\Pr(X_N>\varepsilon)$ depends only on the law of $W^{(N)}$, hence not on the coupling.
+If (2) holds, the first Borel--Cantelli lemma gives (1).
+Conversely, the product of the laws of the $W^{(N)}$ is a coupling under which the $X_N$ are independent.
+If $\sum_N\Pr(X_N>\varepsilon)=\infty$ for some $\varepsilon>0$, the second Borel--Cantelli lemma gives $X_N>\varepsilon$ infinitely often almost surely under this coupling, contradicting (1).
+\end{proof}
+
+\subsection{Logarithmic potentials}
+
+For a probability measure $\nu$ on $\C$ with $\int\log(1+|\lambda|)\dd\nu(\lambda)<\infty$ put $U_\nu(w):=\int\log|\lambda-w|\dd\nu(\lambda)\in[-\infty,\infty)$.
+Then $L_N=U_{\mu_N}$, and $u=U_{\mu_p}$ by the defining property of the Brown measure \cite{HL00}.
+Since $\log\Delta(x)\le\log\|x\|$, we also have $u(w)\le\log(\|p\|+|w|)$.
+
+\begin{lemma}\label{lem:negative-part}
+For every closed disk $D\subset\C$ there is $c_D<\infty$ such that $\int_D(U_\nu^-)^2\dd A\le c_D$ for every probability measure $\nu$ as above.
+\end{lemma}
+
+\begin{proof}
+Since $\log=\log^+-\log^-$, we have $U_\nu^-(w)\le\int\log^-|\lambda-w|\dd\nu(\lambda)$.
+By Jensen's inequality and Fubini's theorem,
+\[
+ \int_D(U_\nu^-)^2\dd A\le\int\int_D\bigl(\log^-|\lambda-w|\bigr)^2\dd A(w)\dd\nu(\lambda)\le c_D,
+ \qquad
+ c_D:=\int_{|z|<1}(\log|z|)^2\dd A(z)<\infty,
+\]
+because the integrand $(\log^-|\lambda-w|)^2$ vanishes for $|\lambda-w|\ge1$.
+\end{proof}
+
+For $\delta>0$ define the clipped potentials
+\[
+ u_{N,\delta}(w):=\frac1N\sum_{k=1}^N\log\max\bigl(\delta,\sigma_k(P_N-w)\bigr),
+ \qquad
+ u_\delta(w):=\tau\bigl(\log\max(\delta,|p-w|)\bigr).
+\]
+Since $|\det(P_N-w)|=\prod_k\sigma_k(P_N-w)$, we have $L_N\le u_{N,\delta}$ and $u\le u_\delta$.
+As $\delta\downarrow0$, $u_\delta$ decreases pointwise to $u$ by normality of $\tau$.
+
+The clipped potentials involve only the singular values of $P_N-w$, which are the square roots of the eigenvalues of the self-adjoint polynomial $(P_N-w)^*(P_N-w)$.
+The following input is the corresponding self-adjoint convergence theorem.
+
+\begin{proposition}\label{prop:hermitian}
+In the model of Section~\ref{subsec:model}, fix $P$, a coupling and $\delta>0$.
+Almost surely, $u_{N,\delta}\to u_\delta$ uniformly on compact subsets of $\C$.
+\end{proposition}
+
+\begin{proof}
+See Appendix~\ref{app:hermitian}.
+\end{proof}
+
+\subsection{Reduction of Theorem~\ref{thm:A} to a lower bound}
+
+\begin{proposition}\label{prop:reduction}
+Fix $P$ and a coupling.
+Suppose that for every $R>0$ and $\eta>0$, almost surely,
+\begin{equation}\label{eq:bad-area}
+ A\bigl(\{w:|w|\le R,\ L_N(w)<u(w)-\eta\}\bigr)\longrightarrow0 .
+\end{equation}
+Then the conclusions of Theorem~\ref{thm:A} hold.
+\end{proposition}
+
+\begin{proof}
+Fix $R\in\N$, let $D:=\{|w|\le R\}$, and intersect the events of Proposition~\ref{prop:hermitian} for $\delta=1/k$, $k\in\N$, with those of \eqref{eq:bad-area} for rational $\eta$.
+On this event we prove $\int_D|L_N-u|\dd A\to0$.
+
+For the upper deviation, $L_N\le u_{N,\delta}$ gives
+\[
+ (L_N-u)^+\le|u_{N,\delta}-u_\delta|+(u_\delta-u).
+\]
+By Proposition~\ref{prop:hermitian}, $\limsup_N\int_D(L_N-u)^+\dd A\le\int_D(u_\delta-u)\dd A$.
+The functions $u_\delta-u\ge0$ decrease to zero as $\delta\downarrow0$, and $u_1-u$ is integrable on $D$, because $u_1$ is bounded on $D$ and $u$ is locally integrable as the potential of a compactly supported probability measure.
+Monotone convergence gives $\int_D(L_N-u)^+\dd A\to0$.
+
+For the lower deviation, let $B_N:=\{w\in D:L_N(w)<u(w)-\eta\}$.
+Outside $B_N$ we have $(u-L_N)^+\le\eta$, and on $B_N$ we have $(u-L_N)^+\le u^++L_N^-$.
+By the Cauchy--Schwarz inequality and Lemma~\ref{lem:negative-part},
+\[
+ \int_D(u-L_N)^+\dd A\le\eta A(D)+A(B_N)^{1/2}\Bigl(\|u^+\|_{L^2(D)}+c_D^{1/2}\Bigr),
+\]
+where $u^+$ is bounded on $D$.
+By \eqref{eq:bad-area} the $\limsup$ is at most $\eta A(D)$, and $\eta$ is an arbitrary positive rational.
+
+Thus $L_N\to u$ in $L^1_{\mathrm{loc}}$.
+For $\psi\in C_c^\infty(\C)$,
+\[
+ \int\psi\dd\mu_N=\frac1{2\pi}\int(\nabla^2\psi)L_N\dd A\longrightarrow\frac1{2\pi}\int(\nabla^2\psi)u\dd A=\int\psi\dd\mu_p .
+\]
+Using a countable family of such $\psi$ that is dense in the continuous functions with compact support, $\mu_N$ converges vaguely to $\mu_p$ on one event.
+Since all $\mu_N$ and $\mu_p$ are probability measures, vague convergence implies weak convergence.
+\end{proof}
+
+\subsection{Theorem~\ref{thm:B} as a consequence of Theorem~\ref{thm:A}}
+
+\begin{proof}[Proof of Theorem~\ref{thm:B}, assuming Theorem~\ref{thm:A}]
+Fix $R$ and let $D:=\{|w|\le R\}$.
+For $0<\delta<1$ and $\sigma\ge0$ we have
+\[
+ \log^-\sigma\le\bigl(\log\max(\delta,\sigma)-\log\sigma\bigr)+\log(1/\delta),
+\]
+with nonnegative bracket.
+Summing over the $h_N$ smallest singular values and then adding the nonnegative brackets of the remaining ones,
+\[
+ \frac1N\sum_{k=1}^{h_N}\log^-\sigma_{N+1-k}(P_N-w)\le u_{N,\delta}(w)-L_N(w)+\frac{h_N\log(1/\delta)}N
+\]
+for all $w$ outside the finite spectrum of $P_N$.
+Let $X_N$ be the integral over $D$ of the left side.
+Theorem~\ref{thm:A} and Proposition~\ref{prop:hermitian} give, almost surely,
+\[
+ \limsup_{N\to\infty}X_N\le\int_D(u_\delta-u)\dd A ,
+\]
+and the right side tends to zero as $\delta\downarrow0$, as in the proof of Proposition~\ref{prop:reduction}.
+Thus $X_N\to0$ almost surely under every coupling, and Lemma~\ref{lem:couplings} gives $\sum_N\Pr(X_N>\varepsilon)<\infty$.
+\end{proof}
+
+It remains to prove \eqref{eq:bad-area}.

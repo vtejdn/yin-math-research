@@ -1,0 +1,60 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\E}{\mathbb E}
+\newcommand{\M}{\mathcal M}
+\newcommand{\dd}{\,d}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\Rea}{Re}
+\DeclareMathOperator{\Ima}{Im}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\spn}{span}
+\title[Brown measure limits for finite-variance Wigner polynomials]{Almost sure Brown measure limits for polynomials in Wigner matrices with finite variance}
+\date{}
+\begin{document}
+\begin{abstract}
+Let $P$ be a fixed noncommutative polynomial, not necessarily self-adjoint, in independent Wigner matrices whose entries have fixed centered laws with finite variance, with no further moment, density or nonatomicity assumption.
+We prove that the empirical eigenvalue distribution of $P$ converges almost surely to the Brown measure of $P$ evaluated at free semicircular elements, under every coupling of the different matrix sizes.
+The logarithmic potentials converge in local $L^1$ of the plane, and the integrated contribution of the smallest singular values has summable large deviations.
+The proof linearizes $P$, decomposes the linearization into irreducible triangular blocks at each spectral parameter, and restores the smallest singular values site by site, testing several spectral parameters simultaneously on the same random entries.
+\end{abstract}
+\maketitle
+\input{sections/introduction}
+\input{sections/reduction}
+\input{sections/linearization}
+\input{sections/separation}
+\input{sections/trims}
+\input{sections/detection}
+\input{sections/restoration}
+\input{sections/area}
+\appendix
+\input{sections/appendix-hermitian}
+\input{sections/appendix-small-mass}
+\input{sections/appendix-low-space}
+\input{sections/appendix-trims}
+\input{sections/appendix-detection}
+\input{sections/appendix-axial}
+\input{sections/appendix-initial}
+\input{sections/appendix-regular}
+\bibliographystyle{yin-amsalpha}
+\bibliography{references}
+\end{document}

@@ -1,0 +1,67 @@
+\section{The large singular values of a block}\label{sec:trims}
+
+Throughout this section $B=(B_a)_{a=1}^d$ is a fixed nonzero irreducible tuple in $M_j(\C)$, and
+\[
+ \mathbf L_m:=I_j\otimes I_m+\sum_{a=1}^dB_a\otimes W^{(N)}_{a,[m]},\qquad m\le N,
+\]
+with the normalization $N^{-1/2}$ of $W^{(N)}$ for every principal submatrix.
+We write $\sigma_1(\mathbf L_m)\ge\cdots\ge\sigma_{jm}(\mathbf L_m)$ and $\pi_i(\mathbf L_m):=\prod_{k\le i}\sigma_k(\mathbf L_m)$ for the product of the $i$ largest singular values.
+Let $f:=j\log\Delta_{\tr_j\otimes\tau}(I_j\otimes1+\sum_aB_a\otimes s_a)$.
+We use the parameters
+\[
+ H=H_N:=\lceil\log^2(N+3)\rceil,\qquad k_N:=40(4H+4),\qquad n=n_N:=N-k_N .
+\]
+The last $k_N$ sites are the \emph{omitted sites}; the first $n$ sites are the \emph{old sites}.
+
+\subsection{Inputs}
+
+The first input bounds the small singular values of the free pencils; in particular the dilations $I_j\otimes1+\theta\sum_aB_a\otimes s_a$ have no kernel (Lemma~\ref{lem:sm-kernel}).
+
+\begin{lemma}\label{lem:free-small-mass}
+There are $C<\infty$ and $\kappa>0$ such that, for every $\theta\in[1/2,1]$ and $0<t\le1$, the distribution $\nu_\theta$ of $|I_j\otimes1+\theta\sum_aB_a\otimes s_a|$ with respect to $\tr_j\otimes\tau$ satisfies $\nu_\theta([0,t])\le Ct^\kappa$.
+\end{lemma}
+
+\begin{proof}
+See Appendix~\ref{app:small-mass}.
+\end{proof}
+
+The second input is a lower bound on the action of the pencil on vectors with a small exceptional part.
+For $j\ge2$ it follows from the strict expansion in Lemma~\ref{lem:irreducible}(3).
+
+\begin{lemma}\label{lem:low-space}
+Let $j\ge2$.
+There are $c,\beta,\delta>0$ such that, outside events whose probabilities are summable in $N$, the following holds simultaneously for all $N/2\le m\le N$, all sets $S$ of at most $\delta m$ sites, all positive semidefinite $K\in M_j(\C)$ and all unit vectors $v=(v_i)_{i\le m}\in\C^j\otimes\C^m$: if $\|\mathbf L_m^*v\|\le c$ or $\|\mathbf L_mv\|\le c$, then $\sum_{i\notin S}\langle v_i,Kv_i\rangle\ge\beta\|K\|$.
+\end{lemma}
+
+\begin{proof}
+See Appendix~\ref{app:low-space}.
+\end{proof}
+
+The forms used below are $K_e:=\sum_aB_aee^*B_a^*$ for left low vectors and $K'_e:=\sum_aB_a^*ee^*B_a$ for right low vectors, for every unit $e\in\C^j$; they are nonzero by Lemma~\ref{lem:irreducible}(2).
+
+For $j=1$ the tuple is a nonzero vector of scalars $(b_a)_a$.
+Lemma~\ref{lem:ls-scalar} shows that, outside events of probability $O(N^{-3})$, every unit vector $v$ with $\|\mathbf L_mv\|\le c$ or $\|\mathbf L_m^*v\|\le c$ has mass greater than $N^{-8}$ outside every set of at most $\varepsilon_0N/\log(N+3)$ sites; this covers the $o(n/\log^2n)$ sites excluded in Section~\ref{sec:restoration}.
+
+\subsection{The trims}
+
+\begin{proposition}\label{prop:trims}
+Almost surely, under every coupling,
+\[
+ \frac1N\log\pi_{jn-H}(\mathbf L_n)\to f,\qquad
+ \frac1N\log\pi_{jn-2H}(\mathbf L_n)\to f,\qquad
+ \frac HN\log^-\sigma_{jn-2H}(\mathbf L_n)\to0 .
+\]
+\end{proposition}
+
+\begin{proof}
+See Appendix~\ref{app:trims}.
+\end{proof}
+
+\begin{corollary}\label{cor:trims-ae}
+For every disk $D$, almost surely, the conclusions of Proposition~\ref{prop:trims} hold for almost every $w\in D$ and every nonzero diagonal block $B^{(b)}(w)$ of the monic tuple at $w$, with $f=f_b(w)$.
+\end{corollary}
+
+\begin{proof}
+The blocks are Borel functions of $w$ (Lemma~\ref{lem:triangular}), and for each fixed $w$ Proposition~\ref{prop:trims} applies to each block.
+Fubini's theorem on the product of the probability space and $D$ gives one event of probability one on which the conclusions hold for almost every $w\in D$.
+\end{proof}

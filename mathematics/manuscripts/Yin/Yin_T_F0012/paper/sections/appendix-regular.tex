@@ -1,0 +1,309 @@
+\section{Proof of Proposition~\ref{prop:regular}}\label{app:regular}
+
+Throughout this appendix the tested parameters $w_1,\ldots,w_k$, their selected blocks $B(v)$ of common size $j$, and the common case of Proposition~\ref{prop:axial-detection} (or the nonaxial case of Proposition~\ref{prop:nonaxial-detection}) are fixed.
+Constants $c,C$ may change from line to line; they depend only on $q$, $d$, $k$, the laws $\xi_a,\zeta_a$ and the uniform constants of Lemma~\ref{lem:patches}, and never on $N$ or on the realization.
+
+\subsection{The step and the quantities to be bounded}\label{subsec:rg-setting}
+
+Let $O\supset[n]$ be the set of sites restored before the step, so that $O\setminus[n]$ consists of at most $k_N$ omitted sites.
+A \emph{single step} adds one new site $s$; a \emph{paired step} (case (4) of Proposition~\ref{prop:axial-detection}) adds two new sites $s,s'$.
+Put $j':=j$ for a single step and $j':=2j$ for a paired step, and $P:=2j'$.
+The panels $\Pi_1,\ldots,\Pi_P$ of the old sites are those of Definition~\ref{def:det-panels} with this $P$.
+In a paired step, the fresh entries to $s$ are used on the panels with odd label and those to $s'$ on the panels with even label; all other entries connecting $s,s'$ to $O$ are conditioned upon, together with the internal data.
+For a panel $\Pi_p$ we write $t_p$ for the vector of real coordinates, in the bases of Definition~\ref{def:det-supports}, of the fresh entries used on $\Pi_p$.
+The vectors $t_1,\ldots,t_P$ are independent and independent of everything conditioned upon.
+
+Let $S_v:=I_j$ except in cases (3) and (4), where $S_v$ is the intertwiner of Proposition~\ref{prop:axial-detection} normalized by $\|S_v\|=1$; let $\delta_v:=N^{-1/2}$ at a noisy parameter (case (1)) and $\delta_v:=1$ otherwise.
+Let $\Sigma_v$ be the $j'\times j'$ Schur complement \eqref{eq:schur-ratio} of the new site, or of the two new sites, with respect to the current pencil on $O$ at $w_v$, and put
+\[
+ f_v:=\det\bigl(\delta_v^{-1}(I_{j'/j}\otimes S_v)\Sigma_v\bigr).
+\]
+Since $|\det S_v|\le\|S_v\|^j=1$, a bad step at $w_v$, meaning $|\det\Sigma_v|<N^{-4q-4}$ with nonzero incoming determinant, gives
+\begin{equation}\label{eq:rg-threshold}
+ |f_v|<\varepsilon_N:=N^{j'/2}N^{-4q-4}.
+\end{equation}
+As a function of $(t_1,\ldots,t_P)$, the matrix $\delta_v^{-1}(I\otimes S_v)\Sigma_v$ equals a matrix independent of the $t_p$, minus $N^{-1}\delta_v^{-1}$ times a matrix whose entries are polynomials of degree at most two in the $t_p$.
+For distinct labels $p\ne p'$ let $H^v_{pp'}=H^v_{p'p}\in M_{j'}(\C)$ be the part of that quadratic matrix which is bilinear in $(t_p,t_{p'})$; it contains both orders of the two panels, and $\widehat H^v_{pp'}:=\delta_v^{-1}H^v_{pp'}$ is called a \emph{divided output}.
+
+For matrices $Y_1,\ldots,Y_{j'}\in M_{j'}(\C)$ let $\mathcal D(Y_1,\ldots,Y_{j'})$ be the coefficient of $\tau_1\cdots\tau_{j'}$ in $\det(\sum_r\tau_rY_r)$.
+It is complex multilinear and symmetric in its arguments, and $\mathcal D(Y,\ldots,Y)=j'!\det Y$.
+For an even set $\Lambda$ of labels let $\mathrm{PP}(\Lambda)$ be the set of its partitions into pairs.
+
+\subsection{Decoupling}
+
+\begin{lemma}\label{lem:rg-box}
+Let $X_1,\ldots,X_P$ be independent random variables, let $(X_p^0,X_p^1)_{p\le P}$ be independent with $X_p^0,X_p^1$ distributed as $X_p$, and for $\omega\in\{0,1\}^P$ put $X^\omega:=(X_1^{\omega_1},\ldots,X_P^{\omega_P})$.
+For every measurable set $A$,
+\[
+ \Pr(X\in A)^{2^P}\le\Pr\bigl(X^\omega\in A\ \text{for all }\omega\in\{0,1\}^P\bigr).
+\]
+\end{lemma}
+
+\begin{proof}
+We show by induction on $m\le P$ that $\Pr(X\in A)^{2^m}\le\Pr(X^{\omega}\in A$ for all $\omega$ with $\omega_p=0$ for $p>m)$, where for $p>m$ we use $X_p^0$ only.
+For $m=0$ this is an equality.
+For the induction step, let $Y$ collect the variables $X_p^0,X_p^1$, $p\le m$, and $X_p^0$, $p>m+1$, and let $E$ be the event on the right side at stage $m$, viewed as a function of $Y$ and $X_{m+1}^0$.
+By the Cauchy--Schwarz inequality in $Y$ and independence of $X_{m+1}^0$ and $X_{m+1}^1$,
+\[
+ \Pr(E)^2=\Bigl(\E_Y\Pr\bigl(E\mid Y\bigr)\Bigr)^2\le\E_Y\Pr(E\mid Y)^2=\Pr\bigl(E\cap E'\bigr),
+\]
+where $E'$ is $E$ with $X_{m+1}^0$ replaced by $X_{m+1}^1$.
+The event $E\cap E'$ is the right side at stage $m+1$, and the induction hypothesis raised to the square gives the claim.
+\end{proof}
+
+\begin{lemma}\label{lem:rg-multilinear}
+Let $t^0=(t^0_p)_p$ and $t^1=(t^1_p)_p$ be two values of the panel coordinates and $u_p:=t_p^0-t_p^1$.
+Then
+\[
+ \sum_{\omega\in\{0,1\}^P}(-1)^{|\omega|}f_v\bigl((t_p^{\omega_p})_p\bigr)
+ =(-N)^{-j'}\sum_{\pi\in\mathrm{PP}([P])}\mathcal D\bigl((\widehat H^v_e(u))_{e\in\pi}\bigr),
+\]
+where $|\omega|$ is the number of ones in $\omega$ and $\widehat H^v_{pp'}(u)$ is evaluated at $(u_p,u_{p'})$.
+\end{lemma}
+
+\begin{proof}
+The function $f_v$ is a polynomial of total degree at most $2j'=P$ in the coordinates of $(t_1,\ldots,t_P)$, because each entry of the matrix is a polynomial of degree at most two and the determinant has degree $j'$ in the entries.
+If a monomial does not involve the coordinates of some $t_p$, its terms for $\omega$ and for $\omega$ with the $p$-th entry flipped cancel in the alternating sum.
+A monomial involving all $P$ panels with total degree at most $P$ has degree exactly one in each $t_p$, and for such a monomial $\prod_p\ell_p(t_p)$ the alternating sum equals $\prod_p\bigl(\ell_p(t_p^0)-\ell_p(t_p^1)\bigr)=\prod_p\ell_p(u_p)$.
+Hence the left side is the part of $f_v$ that is linear in each $t_p$, evaluated at $u$.
+Write the matrix as a constant matrix plus terms that are linear in one $t_p$, quadratic in one $t_p$, or bilinear in a pair $(t_p,t_{p'})$, the latter being $-N^{-1}\widehat H^v_{pp'}$.
+Expanding the determinant by multilinearity, a product of $j'$ such terms is linear in each of the $P=2j'$ panels only if every factor is bilinear in two distinct panels and the pairs form a partition of $[P]$; each pair partition $\pi$ then contributes $(-N^{-1})^{j'}\mathcal D((\widehat H^v_e)_{e\in\pi})$.
+\end{proof}
+
+\subsection{The recursion}
+
+Let $J_0:=I_{j'}$ for a single step and $J_0:=\begin{pmatrix}0&I_j\\-I_j&0\end{pmatrix}$ for a paired step; in both cases $\det J_0=1$ and $\|J_0\|_{\mathrm{HS}}\le\sqrt{2q}$.
+For $0\le\ell\le j'$ define
+\[
+ U^v_\ell:=\sum_{\pi\in\mathrm{PP}([2\ell])}\mathcal D\bigl((\widehat H^v_e)_{e\in\pi},J_0,\ldots,J_0\bigr),
+\]
+with $j'-\ell$ copies of $J_0$, the outputs being evaluated at differences $u_p$ as in Lemma~\ref{lem:rg-multilinear}.
+Thus $U^v_0=j'!\det J_0=j'!\ge1$, and $U^v_{j'}$ is $(-N)^{j'}$ times the alternating sum of Lemma~\ref{lem:rg-multilinear}.
+
+\begin{lemma}\label{lem:rg-recursion}
+Let $1\le\ell\le j'$ and put
+\[
+ \lambda^v_\ell(Y):=\sum_{\pi\in\mathrm{PP}([2\ell-2])}\mathcal D\bigl((\widehat H^v_e)_{e\in\pi},Y,J_0,\ldots,J_0\bigr),\qquad Y\in M_{j'}(\C),
+\]
+with $j'-\ell$ copies of $J_0$.
+Then $\lambda^v_\ell$ is complex linear, depends only on $u_1,\ldots,u_{2\ell-2}$, satisfies $\lambda^v_\ell(J_0)=U^v_{\ell-1}$, and
+\[
+ U^v_\ell=\lambda^v_\ell\bigl(\widehat H^v_{2\ell-1,2\ell}\bigr)+R^v_\ell ,
+\]
+where $R^v_\ell$ is a real-linear function of $u_{2\ell}$ whose coefficient vector lies, for every value of $u_{2\ell-1}$, in the real span $\mathcal S$ of the coefficient vectors of the real-linear maps
+\[
+ u_{2\ell}\longmapsto\Rea\Tr\bigl(E^*\widehat H^{v'}_{a,2\ell}(u_a,u_{2\ell})\bigr),\qquad a\le2\ell-2,\ v'\le k,\ E\in\mathcal E,
+\]
+with $\mathcal E$ a fixed real basis of $M_{j'}(\C)$.
+The space $\mathcal S$ depends only on $u_1,\ldots,u_{2\ell-2}$ and the conditioned data, and $\dim\mathcal S\le m_0:=2Pk(j')^2$.
+\end{lemma}
+
+\begin{proof}
+Linearity and symmetry of $\mathcal D$ give the first assertions, and $\lambda^v_\ell(J_0)$ is the definition of $U^v_{\ell-1}$.
+Split $\mathrm{PP}([2\ell])$ according to whether $\{2\ell-1,2\ell\}$ is a pair.
+The partitions containing this pair contribute $\lambda^v_\ell(\widehat H^v_{2\ell-1,2\ell})$.
+In every other partition, $2\ell$ is paired with some $a\le2\ell-2$, so the contribution is a product of $\mathcal D$ with one argument $\widehat H^v_{a,2\ell}$, which is real-linear in $u_{2\ell}$, and with all other arguments independent of $u_{2\ell}$.
+Hence it equals $\Lambda(\widehat H^v_{a,2\ell}(u_a,u_{2\ell}))$ for a complex linear functional $\Lambda$ on $M_{j'}(\C)$ depending on $u_1,\ldots,u_{2\ell-1}$.
+Writing $\Lambda(Y)=\Tr(X Y)$ and expanding $\Rea$ and $\Ima$ of $\Tr(XY)$ in the basis $\mathcal E$ shows that the coefficient vectors of $\Rea\Lambda$ and $\Ima\Lambda$ as functions of $u_{2\ell}$ lie in $\mathcal S$.
+The dimension bound counts at most $2\ell-2<P$ labels $a$, $k$ parameters and $2(j')^2$ basis elements.
+\end{proof}
+
+\subsection{Test spaces and good histories}
+
+Let $\mathcal O_v\subset M_{j'}(\C)$ be the real space in which the divided outputs $\widehat H^v_{2\ell-1,2\ell}$ lie: $\mathcal O_v=M_j(\C)$ in the nonaxial case and in cases (1)--(2), the complex symmetric matrices in case (3), and the cross matrices $\{\begin{pmatrix}0&K\\-K^{\mathsf T}&0\end{pmatrix}:K\in M_j(\C)\}$ in case (4), by Proposition~\ref{prop:axial-detection} and the choice of odd and even panels.
+In all cases $J_0\in\mathcal O_v$.
+We use on $\mathcal O_v$ the real inner product $\langle X,Y\rangle:=\Rea\Tr(X^*Y)$; in case (4) we identify $\mathcal O_v$ with $M_j(\C)$ through $K$, which changes the inner product by the factor $2$.
+At a noisy parameter let $P_0,P_1$ be the orthogonal projections of Proposition~\ref{prop:axial-detection}(1) and $T_v:=P_0+N^{1/2}P_1$; otherwise $T_v:=\mathrm{id}$.
+Then $T_v$ is self-adjoint for $\langle\cdot,\cdot\rangle$, and
+\begin{equation}\label{eq:rg-divided}
+ \widehat H^v_{pp'}=\bigl(\delta_v^{-1}P_0+P_1\bigr)T_vH^v_{pp'},\qquad\bigl\|(\delta_vP_0+P_1)Y\bigr\|\le\|Y\|,
+\end{equation}
+with $P_0=\mathrm{id}$, $P_1=0$ at a non-noisy parameter.
+For a test $C=(C_v)_v\in\bigoplus_v\mathcal O_v$ let $\mathfrak M^C$ be the real matrix, with rows indexed by the coordinates of $t_{2\ell-1}$ and columns by those of $t_{2\ell}$, of the bilinear form $(t_{2\ell-1},t_{2\ell})\mapsto\sum_v\langle C_v,T_vH^v_{2\ell-1,2\ell}\rangle$.
+By Lemma~\ref{lem:det-polarization}, $\mathfrak M^C$ is the $C'$-tested corner matrix of Definition~\ref{def:det-corner} for the panels $(\Pi_{2\ell-1},\Pi_{2\ell})$ and the test $C'=(T_vC_v)_v$, and in case (4) it is the tested corner of the cross outputs.
+
+A \emph{good history} is a realization of the entries among the first $n$ sites, together with all conditioned data, satisfying the following.
+\begin{enumerate}
+\item[(H1)] The conclusions of Propositions~\ref{prop:nonaxial-detection} and~\ref{prop:axial-detection} hold with margins $(c_*,\theta_*)$, for the tests of the respective case.
+\item[(H2)] For each $v$, the old pencil $\mathbf L_n(w_v)$ has at most $\varepsilon_*n$ singular values below $\eta_*$.
+\item[(H3)] At a noisy parameter, at most $\varepsilon_*n$ old sites $i$ have $|N^{1/2}(W_h)_{ii}|>K_*$ for a noisy color $h$.
+\end{enumerate}
+Here $\varepsilon_*>0$ is a small constant chosen below, and $\eta_*,K_*$ are chosen depending on $\varepsilon_*$.
+
+\begin{lemma}\label{lem:rg-history}
+For every $\varepsilon_*>0$ there are $\eta_*,K_*>0$ such that, for $N$ larger than an onset size, the complement of the set of good histories has probability at most $Ce^{-cn}$.
+\end{lemma}
+
+\begin{proof}
+For (H1) this is Propositions~\ref{prop:nonaxial-detection} and~\ref{prop:axial-detection}.
+For (H2), let $\nu$ be the free singular value distribution of the block pencil at the dilation $(n/N)^{1/2}$; by Lemma~\ref{lem:free-small-mass}, $\nu([0,2\eta_*])\le C(2\eta_*)^\kappa\le\varepsilon_*/4$ for small $\eta_*$.
+By Proposition~\ref{prop:herm-matrix} and the bound for expectations in its proof, the expected proportion of singular values of $\mathbf L_n(w_v)$ below $\eta_*$ is at most $\varepsilon_*/2$ for large $N$.
+Changing the entries of one site changes $\mathbf L_n$ by a matrix of rank at most $2jd$, so the number of singular values below $\eta_*$ changes by at most $2jd$, and the bounded differences inequality \cite{War16} over the $n$ independent site families gives deviation probability at most $e^{-cn}$.
+For (H3), choose $K_*$ with $\Pr(|\zeta_h|>K_*)\le\varepsilon_*/2$ and apply the Chernoff bound to the independent diagonal entries.
+\end{proof}
+
+\begin{lemma}\label{lem:rg-structure}
+There are $\varepsilon_*,K_0,c_0,\theta_0>0$ such that on every good history the following holds.
+There is a real subspace $\mathcal R$ of the coordinate space of $t_{2\ell}$, with $\dim\mathcal R\le\theta_0n/8$, such that for every test $C$
+\[
+ \mathfrak M^C=\mathfrak G^C+\mathfrak E^C,
+\]
+with $\mathfrak G^C,\mathfrak E^C$ real-linear in $C$, $\|\mathfrak G^C\|\le K_0\|C\|$, the range of $(\mathfrak E^C)^{\mathsf T}$ contained in $\mathcal R$, and, for every unit test $C$, at least $\theta_0n$ singular values of $\mathfrak G^C$ at least $c_0$.
+\end{lemma}
+
+\begin{proof}
+Let $F(v)$ be the block of the current inverse on the old sites; by Remark~\ref{rem:det-usage} its rank defect is at most $jk_N$, so (H1) gives at least $\theta_*n-O(k_N)$ singular values of $\mathfrak M^C$ at least $c_*$ for unit $C$.
+At a non-noisy parameter let $F_b(v)$ be obtained from the current inverse by discarding the part of its singular value decomposition with singular values of the current pencil below $\eta_*$, and let $\mathfrak G^C$ and $\mathfrak E^C$ be the corners of $F_b$ and $F-F_b$.
+Then $\|F_b\|\le\eta_*^{-1}$, so $\|\mathfrak G^C\|\le K_0\|C\|$ with $K_0$ depending on $\eta_*$ and the block norms.
+The current pencil differs from the direct sum of $\mathbf L_n$ and a pencil on $O\setminus[n]$ by rank at most $2jk_N$, so by (H2) and Weyl's inequalities it has at most $\varepsilon_*n+3jk_N$ singular values below $\eta_*$, and $\rank(F-F_b)$ is bounded by this number.
+A corner is obtained from $F$ by a partial trace against fixed matrices on the channel factor, so $\rank\mathfrak E^C\le\kappa_1\rank(F-F_b)$ with $\kappa_1$ depending only on $j,d$.
+At a noisy parameter, Remark~\ref{rem:ax-input} and the finite identities of Appendix~\ref{app:axial} write $\mathfrak M^C$, up to a matrix of rank at most $K_1(k_N+\kappa'_N)$, as a real-linear combination in $C$ of matrices $\Tr(D_0\mathbf R_1)$ and $\Tr(D_0\mathbf R_1(Q\otimes H_h)\mathbf R_2)$, where the retained inverses have norm at most $1/t'$ and $\kappa'_N\le\varepsilon_*n$ outside $Ce^{-cN}$ for a suitable cutoff $t'$.
+Replacing $H_h$ by its truncation at $K_*$ changes these matrices by rank at most $\varepsilon_*n$ by (H3), and the truncated matrices have norm at most $K_0$.
+In both cases let $\mathcal R$ be the sum of the ranges of $(\mathfrak E^E)^{\mathsf T}$ over a real basis $E$ of the finite-dimensional test space; then $\dim\mathcal R\le C(\varepsilon_*n+k_N)$.
+By Weyl's inequalities, for unit $C$ the matrix $\mathfrak G^C$ has at least $\theta_*n-O(k_N)-C\varepsilon_*n$ singular values at least $c_*$.
+Choosing $\varepsilon_*$ small and $N$ large gives the claim with $\theta_0:=\theta_*/2$ and $c_0:=c_*$.
+\end{proof}
+
+\subsection{Spread of the outputs}
+
+The coordinates of $t_p$ come in independent \emph{factors}, one for each pair $(i,a)$ of a site $i\in\Pi_p$ and a color $a$; the factor $t_{p,(i,a)}$ takes values in $V_a\cong\R^{\dim V_a}$.
+The coordinates $u_p$ are differences of two independent copies of $t_p$; their factors are independent, symmetric, take values in $V_a$, and have covariance $2\Sigma_a$, which is positive definite on $V_a$.
+
+We use Maurey's concentration inequality in the form stated in \cite[Theorem~3.7 and Corollary~3.8]{GNT14}: if $Y_1,\ldots,Y_m$ are independent random vectors in $\R^2$ whose laws are supported in sets of diameter at most $2T_0$, and $g\colon(\R^2)^m\to\R$ is convex and $1$-Lipschitz for the Euclidean norm, then $\Pr(|g(Y)-\operatorname{med}g|\ge h)\le4e^{-h^2/(16T_0^2)}$.
+
+\begin{lemma}\label{lem:rg-spread}
+Let $\mathcal G=\{\mathfrak G_\beta\}$ be a family of real matrices, linear in $\beta\in\R^{k'}$, with rows indexed by the coordinates of $u_{2\ell-1}$, such that $\|\mathfrak G_\beta\|\le K_0$ and $\mathfrak G_\beta$ has at least $\theta_0n$ singular values at least $c_0$ for every unit $\beta$.
+Let $\mathcal R'$ be a fixed subspace of the coordinate space of $u_{2\ell}$ of dimension at most $\theta_0n/4$.
+There are $\rho,c_1,c>0$ such that, outside an event of probability at most $Ce^{-cn}$, for every unit $\beta$ and every set $T'$ of at most $\rho n$ sites of $\Pi_{2\ell}$,
+\[
+ \bigl\|Q_{T'}\mathfrak G_\beta^{\mathsf T}u_{2\ell-1}\bigr\|\ge c_1\sqrt n,
+\]
+where $Q_{T'}$ is the orthogonal projection onto the vectors orthogonal to $\mathcal R'$ and vanishing on the coordinates of $T'$.
+\end{lemma}
+
+\begin{proof}
+Write $x:=u_{2\ell-1}$.
+Choose $K$ so large that each factor satisfies $\Pr(|x_f|>K)\le\rho/(4d)$ and the covariance of $x_f$ conditioned on $|x_f|\le K$ is at least $c_KI$ on $V_a$, where $c_K>0$; this is possible because $2\Sigma_a$ is positive definite on $V_a$.
+By the Chernoff bound, the set $\mathcal H$ of factors with $|x_f|>K$ has at most $\rho n$ elements outside probability $e^{-cn}$.
+Condition on $\mathcal H$ and on $x_{\mathcal H}$.
+The remaining factors are independent, bounded by $K$, symmetric and hence centered, with covariance at least $c_KI$.
+Let $x_{\mathrm{lo}}:=x1_{\mathcal H^c}$ and $x_{\mathrm{hi}}:=x1_{\mathcal H}$, and let $Q'_{T'}$ be the orthogonal projection that, in addition to $Q_{T'}$, annihilates the $k'$ vectors $\mathfrak G_{e_r}^{\mathsf T}x_{\mathrm{hi}}$, $r\le k'$.
+Then $\|Q_{T'}\mathfrak G_\beta^{\mathsf T}x\|\ge\|Q'_{T'}\mathfrak G_\beta^{\mathsf T}x\|=\|A_\beta x_{\mathrm{lo}}\|$ with $A_\beta:=Q'_{T'}\mathfrak G_\beta^{\mathsf T}1_{\mathcal H^c}$.
+The matrix $A_\beta$ is obtained from $\mathfrak G_\beta^{\mathsf T}$ by deleting at most $2\rho n$ input coordinates and projecting away at most $2d\rho n+\theta_0n/4+k'$ output dimensions, so by Weyl's interlacing it has at least $\theta_0n/2$ singular values at least $c_0$ once $\rho$ is small and $n$ large.
+Hence $\E\|A_\beta x_{\mathrm{lo}}\|^2\ge c_K\|A_\beta\|_{\mathrm{HS}}^2\ge c_Kc_0^2\theta_0n/2=:m^2n$.
+The function $x_{\mathrm{lo}}\mapsto\|A_\beta x_{\mathrm{lo}}\|$ is convex and $K_0$-Lipschitz, and its factors have supports of diameter at most $2K$, so Maurey's inequality gives $\Pr(|\,\|A_\beta x_{\mathrm{lo}}\|-M_\beta|\ge h)\le4e^{-h^2/(16K^2K_0^2)}$ for a median $M_\beta$.
+Integrating this tail bound gives $\E(\|A_\beta x_{\mathrm{lo}}\|-M_\beta)^2\le CK^2K_0^2$, hence $M_\beta\ge m\sqrt n-CKK_0\ge m\sqrt n/2$ for large $n$, and $\Pr(\|A_\beta x_{\mathrm{lo}}\|<m\sqrt n/4)\le4e^{-c_2n}$ with $c_2:=m^2/(256K^2K_0^2)$, a constant not depending on $\rho$.
+Since $\|x_{\mathrm{lo}}\|\le K\sqrt{2dn}$, a net of mesh $m/(8K_0K\sqrt{2d})$ on the unit sphere of $\R^{k'}$, of cardinality $C$, extends the bound $m\sqrt n/8$ to all unit $\beta$.
+There are at most $\binom{n}{\rho n}\le e^{H(\rho)n}$ sets $T'$, where $H(\rho)\to0$ as $\rho\to0$; choosing $\rho$ with $H(\rho)<c_2/2$ and taking a union bound gives the claim with $c_1:=m/8$.
+\end{proof}
+
+\subsection{Disjoint bases and the Fourier estimate}
+
+\begin{lemma}\label{lem:rg-groups}
+Let $\mathcal W$ be a real $k'\times M$ matrix whose columns are grouped by the sites of $\Pi_{2\ell}$, at most $2d$ columns per site, such that after deleting the columns of any set of at most $\rho n$ sites the remaining matrix has $k'$-th singular value at least $c_1\sqrt n$.
+Then there are $L\ge\rho n/k'-1$ disjoint sets $I_1,\ldots,I_L$ of at most $k'$ sites each such that the columns of the sites in each $I_l$ form a matrix with $k'$-th singular value at least $c_2:=c_1/\sqrt{2dk'}$.
+\end{lemma}
+
+\begin{proof}
+Let $V$ be the matrix of the remaining columns, with $m\le2dn$ columns and $\sigma_{k'}(V)\ge c_1\sqrt n$.
+Choose $k'$ columns $V_S$ with maximal absolute value of the $k'\times k'$ determinant; it is nonzero since $V$ has rank $k'$.
+By Cramer's rule every column of $V$ is $V_S\alpha$ with $\|\alpha\|_\infty\le1$, so $V=V_SA$ with $\|A\|\le\sqrt{k'm}$, and $c_1\sqrt n\le\sigma_{k'}(V)\le\sigma_{k'}(V_S)\sqrt{k'm}$ gives $\sigma_{k'}(V_S)\ge c_2$.
+Let $I_1$ be the set of at most $k'$ sites of these columns; adding the other columns of these sites does not decrease the $k'$-th singular value.
+Delete the columns of $I_1$ and repeat; the hypothesis applies as long as at most $\rho n$ sites have been deleted.
+\end{proof}
+
+\begin{lemma}\label{lem:rg-fourier}
+Let $y=(y_f)$ have independent factors $y_f\in V_{a(f)}$, each distributed as a difference of two independent copies of $\xi_{a(f)}$, and let $Z:=\sum_fw_fy_f\in\R^{k'}$ with real $k'\times\dim V_{a(f)}$ matrices $w_f$.
+Suppose there are $L\ge1$ disjoint sets $\mathcal I_1,\ldots,\mathcal I_L$ of at most $dk'$ factors each such that $[w_f]_{f\in\mathcal I_l}$ has $k'$-th singular value at least $c_2$.
+Then for every $r>0$, $\sup_{b\in\R^{k'}}\Pr(\|Z-b\|\le r)\le C(r)L^{-k'/2}$, with $C(r)$ depending only on $r$, $c_2$, $k'$, $d$ and the laws.
+\end{lemma}
+
+\begin{proof}
+By covering the ball of radius $r$ with finitely many unit balls it suffices to take $r=1$.
+Let $\gamma$ be the standard Gaussian density on $\R^{k'}$.
+Since $1_{\|z\|\le1}\le e^{1/2}e^{-\|z\|^2/2}$ and $e^{-\|z\|^2/2}=\int e^{i\langle\vartheta,z\rangle}\gamma(\vartheta)\dd\vartheta$,
+\[
+ \Pr(\|Z-b\|\le1)\le e^{1/2}\int|\phi_Z(\vartheta)|\gamma(\vartheta)\dd\vartheta,\qquad
+ |\phi_Z(\vartheta)|\le\prod_{l=1}^L\prod_{f\in\mathcal I_l}|\phi_f(w_f^{\mathsf T}\vartheta)|,
+\]
+where $\phi_f$ is the characteristic function of $y_f$ and the factors outside the groups were bounded by one.
+Hölder's inequality with $L$ factors of exponent $L$ reduces the claim to $\int\prod_{f\in\mathcal I_l}|\phi_f(w_f^{\mathsf T}\vartheta)|^L\gamma(\vartheta)\dd\vartheta\le CL^{-k'/2}$ for each $l$.
+
+Fix a factor with law $\xi_a$ and let $D$ be the difference of two independent copies of $y_f$.
+Its covariance $4\Sigma_a$ is positive definite on $V_a$, so its support spans $V_a$; choose $\dim V_a$ disjoint closed balls $U_1,U_2$ around support points spanning $V_a$, with radius so small that any choice $D_b\in U_b$ gives a matrix $[D_b]_b$ with smallest singular value at least $s_0>0$, and put $p_*:=\min_b\Pr(D\in U_b)>0$.
+Since $1-|\phi_f(\vartheta')|^2=2\E\sin^2(\langle\vartheta',D\rangle/2)$ and $(1-v)^{L/2}\le e^{-Lv/2}$,
+\[
+ |\phi_f(\vartheta')|^L\le\exp\Bigl(-Lp_*\sum_b\E\bigl[\sin^2(\langle\vartheta',D\rangle/2)\bigm|D\in U_b\bigr]\Bigr)\le\E\exp\Bigl(-Lp_*\sum_b\sin^2(\langle\vartheta',D_b\rangle/2)\Bigr),
+\]
+by Jensen's inequality, where the $D_b$ are independent with the conditional laws of $D$ given $D\in U_b$.
+The constants can be chosen uniformly over the finitely many laws.
+Taking such independent samples $D_{f,b}$ for all $f\in\mathcal I_l$, the vectors $w_fD_{f,b}$ form a $k'\times m'$ matrix $[w_f]_f\operatorname{diag}([D_{f,b}]_b)$ with $m'\le2dk'$ and $k'$-th singular value at least $c_2s_0$.
+By the maximal-volume argument of Lemma~\ref{lem:rg-groups}, $k'$ of these vectors form a matrix $V_S$ with smallest singular value at least $c_3:=c_2s_0/(\sqrt{2d}\,k')$.
+Dropping the other nonnegative terms, it suffices to bound $\int\exp(-Lp_*\sum_{c\le k'}\sin^2(\langle\vartheta,v_c\rangle/2))\gamma(\vartheta)\dd\vartheta$ uniformly in such $V_S=[v_1,\ldots,v_{k'}]$.
+The vector $\varsigma:=V_S^{\mathsf T}\vartheta$ is Gaussian with covariance $V_S^{\mathsf T}V_S\ge c_3^2I$, and the integrand is $2\pi$-periodic in each coordinate of $\varsigma$.
+The periodization of the density of $\varsigma$ has Fourier coefficients of modulus at most $e^{-c_3^2\|m\|^2/2}$, $m\in\mathbb Z^{k'}$, so it is bounded by $C_3:=(2\pi)^{-k'}\sum_me^{-c_3^2\|m\|^2/2}$.
+Hence the integral is at most $C_3\bigl(\int_{-\pi}^\pi e^{-Lp_*\sin^2(s/2)}\dd s\bigr)^{k'}\le C_3\bigl(\pi^{3/2}(Lp_*)^{-1/2}\bigr)^{k'}$, using $\sin^2(s/2)\ge s^2/\pi^2$ for $|s|\le\pi$.
+\end{proof}
+
+\subsection{The two-panel estimate and the induction}
+
+\begin{lemma}\label{lem:rg-two-panel}
+Let $1\le\ell\le j'$, fix $u_1,\ldots,u_{2\ell-2}$, a good history, and a set $V'$ of $k'$ parameters at which $|U^v_{\ell-1}|>1/2$.
+Then
+\[
+ \Pr\bigl(|U^v_\ell|\le1/2\ \text{for all }v\in V'\bigm|u_1,\ldots,u_{2\ell-2}\bigr)\le Cn^{-k'/2}+Ce^{-cn}.
+\]
+\end{lemma}
+
+\begin{proof}
+Fix $v\in V'$.
+By \eqref{eq:rg-divided}, $\lambda^v_\ell(\widehat H^v_{2\ell-1,2\ell})=\mu_v(T_vH^v_{2\ell-1,2\ell})$ with the real-linear functional $\mu_v:=\lambda^v_\ell\circ(\delta_v^{-1}P_0+P_1)$ on $\mathcal O_v$, and $\mu_v\bigl((\delta_vP_0+P_1)J_0\bigr)=\lambda^v_\ell(J_0)=U^v_{\ell-1}$.
+Since $|U^v_{\ell-1}|>1/2$, one of $\Rea U^v_{\ell-1}$, $\Ima U^v_{\ell-1}$ exceeds $1/(2\sqrt2)$ in modulus; let $\varphi_v$ be $\Rea\mu_v$ or $\Rea(-i\mu_v)$ accordingly.
+Then $|\varphi_v(Y)|\le|\mu_v(Y)|$, and by \eqref{eq:rg-divided} and $\|J_0\|_{\mathrm{HS}}\le\sqrt{2q}$, the norm of $\varphi_v$ on $\mathcal O_v$ is at least $c_J:=1/(4\sqrt q)$.
+Let $C_v\in\mathcal O_v$ represent $\varphi_v$, so $\varphi_v(Y)=\langle C_v,Y\rangle$ and $\|C_v\|\ge c_J$, and put $\widehat C_v:=C_v/\|C_v\|$.
+If $|U^v_\ell|\le1/2$, then by Lemma~\ref{lem:rg-recursion}
+\[
+ \bigl|\langle\widehat C_v,T_vH^v_{2\ell-1,2\ell}\rangle+\langle\rho_v,u_{2\ell}\rangle\bigr|\le\frac1{2c_J},
+\]
+where $\rho_v$ is the coefficient vector of the corresponding normalized part of $R^v_\ell$, a vector in $\mathcal S$ depending on $u_{2\ell-1}$.
+With $\mathfrak M^{(v)}:=\mathfrak M^C$ for the test $C$ equal to $\widehat C_v$ at $v$ and zero elsewhere, the left side is $\langle\mathcal W_v,u_{2\ell}\rangle$ with $\mathcal W_v:=(\mathfrak M^{(v)})^{\mathsf T}u_{2\ell-1}+\rho_v$.
+
+For a unit $\beta\in\R^{k'}$, the test $\sum_v\beta_v\widehat C_v$ is a unit test, so Lemma~\ref{lem:rg-structure} applies to $\mathfrak M_\beta:=\sum_v\beta_v\mathfrak M^{(v)}=\mathfrak G_\beta+\mathfrak E_\beta$.
+Apply Lemma~\ref{lem:rg-spread} to $\mathfrak G_\beta$ with $\mathcal R':=\mathcal R+\mathcal S$, of dimension at most $\theta_0n/8+m_0\le\theta_0n/4$.
+Since $\sum_v\beta_v\mathcal W_v-\mathfrak G_\beta^{\mathsf T}u_{2\ell-1}=\mathfrak E_\beta^{\mathsf T}u_{2\ell-1}+\sum_v\beta_v\rho_v\in\mathcal R'$, and orthogonal projection does not increase norms, outside probability $Ce^{-cn}$ the matrix $\mathcal W$ with rows $\mathcal W_v$, restricted to the coordinates outside any set of at most $\rho n$ sites, has $k'$-th singular value at least $c_1\sqrt n$.
+This event depends only on $u_{2\ell-1}$, which is independent of $u_{2\ell}$.
+On it, Lemma~\ref{lem:rg-groups} gives $L\ge cn$ disjoint groups, and Lemma~\ref{lem:rg-fourier} applied to $Z:=\mathcal Wu_{2\ell}$ with $r:=\sqrt{k'}/(2c_J)$ bounds the conditional probability by $Cn^{-k'/2}$.
+\end{proof}
+
+\begin{lemma}\label{lem:rg-induction}
+On a good history, for $0\le\ell\le j'$ and every set $V'$ of tested parameters,
+\[
+ \Pr\bigl(|U^v_\ell|\le1/2\ \text{for all }v\in V'\bigr)\le C_\ell n^{-|V'|/2}+C_\ell e^{-c_\ell n}.
+\]
+\end{lemma}
+
+\begin{proof}
+For $\ell=0$ the event is empty when $V'\ne\emptyset$, since $U^v_0=j'!\ge1$.
+For the induction step, decompose the event according to the set $V''\subset V'$ of parameters with $|U^v_{\ell-1}|\le1/2$; this set is determined by $u_1,\ldots,u_{2\ell-2}$.
+Conditioning on these variables, Lemma~\ref{lem:rg-two-panel} applied to $V'\setminus V''$ and the induction hypothesis applied to $V''$ give
+\[
+ \bigl(C_{\ell-1}n^{-|V''|/2}+C_{\ell-1}e^{-c_{\ell-1}n}\bigr)\bigl(Cn^{-|V'\setminus V''|/2}+Ce^{-cn}\bigr),
+\]
+with the second factor replaced by one if $V''=V'$.
+Summing over the $2^{|V'|}$ subsets gives the claim.
+\end{proof}
+
+\subsection{Conclusion}
+
+\begin{proof}[Proof of Proposition~\ref{prop:regular}]
+Condition on a good history; by Lemma~\ref{lem:rg-history}, histories that are not good have probability at most $Ce^{-cn}$ and are excluded by the hypothesis of the proposition.
+Let $A$ be the event that $|f_v|<\varepsilon_N$ for all $k$ tested parameters, which contains the event that the step is bad at all of them by \eqref{eq:rg-threshold}.
+By Lemma~\ref{lem:rg-box} applied to the independent panel coordinates, and Lemma~\ref{lem:rg-multilinear},
+\[
+ \Pr(A)^{2^P}\le\Pr\Bigl(\Bigl|\sum_\omega(-1)^{|\omega|}f_v(t^\omega)\Bigr|\le2^P\varepsilon_N\ \text{for all }v\Bigr)=\Pr\bigl(|U^v_{j'}|\le N^{j'}2^P\varepsilon_N\ \text{for all }v\bigr),
+\]
+where $U^v_{j'}$ is evaluated at the differences $u_p=t_p^0-t_p^1$.
+Since $j'\le2q$, we have $N^{j'}2^P\varepsilon_N=2^PN^{3j'/2-4q-4}\le1/2$ for large $N$, and Lemma~\ref{lem:rg-induction} with $\ell=j'$ and $V'$ the set of all $k$ parameters bounds the right side by $Cn^{-k/2}+Ce^{-cn}$.
+Taking the $2^P$-th root gives $\Pr(A)\le Cn^{-k/2^{P+1}}+Ce^{-cn/2^P}$.
+For a single step $P=2j$, which gives the exponent $k/2^{2j+1}$, and for a paired step $P=4j$, which gives $k/2^{4j+1}$; in both cases the bound is at most $Cn^{-k/2^{4j+1}}+Ce^{-cn}$.
+\end{proof}

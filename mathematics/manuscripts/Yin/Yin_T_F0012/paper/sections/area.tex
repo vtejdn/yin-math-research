@@ -1,0 +1,128 @@
+\section{The area of the bad set and the proof of Theorem~\ref{thm:A}}\label{sec:area}
+
+Fix $R>0$ and let $D:=\{|w|\le R\}$.
+By Propositions~\ref{prop:reduction} and~\ref{prop:block-reduction}, it suffices to show that for every $\eta>0$, almost surely,
+\begin{equation}\label{eq:block-bad-area}
+ A\bigl(\{w\in D:\ \ell_{N,b}(w)<f_b(w)-\eta\ \text{for some nonzero block }b\text{ at }w\}\bigr)\longrightarrow0 .
+\end{equation}
+
+\subsection{Decomposition of the bad set}
+
+For $w\in D\setminus\{P(0)\}$ and a nonzero block $b$ at $w$, write $j_b$ for its size and $\mathbf L^{(b)}_n=\mathbf L^{(b)}_n(w)$ for its old pencil.
+Define the following subsets of $D$.
+\begin{itemize}
+\item $T_N(\eta)$: the set of $w$ at which, for some nonzero block, one of the three quantities in Proposition~\ref{prop:trims} differs from its limit by at least $\eta$.
+\item $I_N$: the set of $w$ at which, for some nonzero block, the old pencil is singular or no order has a successful initial step in the sense of Proposition~\ref{prop:initial}.
+\item $R_N^g$, $1\le g\le40$: the set of $w$ at which, for some nonzero block, the order $o_g$ has a successful initial step and a bad regular step.
+\end{itemize}
+Let $E_N$ be the finite set of $w$ that are eigenvalues of $P_N$ or of some principal block pencil occurring in the restoration.
+
+\begin{lemma}\label{lem:bad-decomposition}
+For all sufficiently large $N$, the set in \eqref{eq:block-bad-area} is contained in $T_N(\eta/3)\cup I_N\cup\bigcup_gR^g_N\cup E_N$.
+\end{lemma}
+
+\begin{proof}
+Let $w$ lie outside the four sets.
+For each nonzero block choose an order $o_g$ with a successful initial step; since $w\notin R^g_N$, no regular step of $o_g$ is bad.
+Proposition~\ref{prop:successful-node} applies, and since $w\notin T_N(\eta/3)$,
+\[
+ \ell_{N,b}(w)\ge f_b(w)-\tfrac\eta3-\tfrac\eta3-C\frac{(H^3+k_N)\log N}N\ge f_b(w)-\eta
+\]
+once the last term is below $\eta/3$.
+\end{proof}
+
+By Corollary~\ref{cor:trims-ae}, almost surely the three quantities of Proposition~\ref{prop:trims} converge for almost every $w\in D$, so $A(T_N(\eta/3))\to0$ by dominated convergence on the finite measure space $D$.
+The set $E_N$ is finite.
+It remains to show that $A(I_N)\to0$ and $A(R^g_N)\to0$ almost surely for each $g$.
+
+\subsection{Uniform constants}
+
+The constants in Propositions~\ref{prop:nonaxial-detection}, \ref{prop:axial-detection}, \ref{prop:initial} and~\ref{prop:regular} depend on the tested parameters through their blocks.
+They are finite at every tuple satisfying Corollary~\ref{cor:generic-tuples}, but not uniformly.
+
+\begin{lemma}\label{lem:patches}
+For every $k\ge1$ and $\vartheta>0$ there is a Borel set $\mathcal G\subset D^k$ with $A^{\otimes k}(D^k\setminus\mathcal G)<\vartheta$ such that the conclusions of Corollary~\ref{cor:generic-tuples} hold on $\mathcal G$, and the estimates of Propositions~\ref{prop:initial} and~\ref{prop:regular} hold for all tuples in $\mathcal G$, all choices of one nonzero block at each coordinate and all subsets of coordinates, with constants and onset size independent of the tuple.
+The exceptional events of these estimates that concern only the old pencils have probabilities whose sum over $N$ is finite, uniformly on $\mathcal G$.
+\end{lemma}
+
+\begin{proof}
+Let $\Omega_k\subset D^k$ be the set of tuples satisfying the conclusions of Corollary~\ref{cor:generic-tuples} and avoiding $P(0)$; it is Borel and of full measure, being the complement of finitely many zero sets of nonzero real polynomials.
+By Lemma~\ref{lem:triangular}, the block data at each coordinate, and the intertwiners of Proposition~\ref{prop:axial-detection} normalized by $\|S\|=1$ and selected as in Lemma~\ref{lem:triangular}, are Borel functions of the tuple.
+
+Each estimate of Propositions~\ref{prop:initial} and~\ref{prop:regular} and each estimate on the old pencils used in Section~\ref{sec:restoration} has the form $\Pr(E_N(w))\le K\,g_N$, or the corresponding bound for a conditional probability given finitely many random variables, where $g_N$ is the stated rate, $K$ a constant and $E_N(w)$ an event defined from the block data at $w$ and the entries of $W^{(N)}$.
+These events are jointly measurable in $(w,\omega)$.
+Determinants, singular values and their counts are Borel functions of finitely many matrix entries.
+Conditions quantified over a compact set of unit tests $C$ are replaced by the same conditions over a countable dense subset with the thresholds halved.
+This replacement is possible because $|\sigma_i(M^C)-\sigma_i(M^{C'})|\le L_N\|C-C'\|$ on the polynomial norm guard, with $L_N$ depending only on $N$ and the block norms, and because the proofs use the thresholds only up to fixed factors.
+Hence $w\mapsto\Pr(E_N(w))$ is Borel by Tonelli's theorem.
+Conditional probabilities given finitely many random variables are taken as regular conditional distributions depending measurably on $w$.
+
+For $M\in\N$ let $\mathcal G_M$ be the set of $w\in\Omega_k$ at which, for every $N\ge M$, every choice of one nonzero block at each coordinate and every subset of coordinates, all these estimates hold with the constant $M$ and with all fixed thresholds and margins at least $1/M$.
+There are countably many conditions, each Borel in $w$, so $\mathcal G_M$ is Borel.
+The sets $\mathcal G_M$ increase with $M$.
+Their union is $\Omega_k$, because at every $w\in\Omega_k$ the proofs of these propositions give finite constants, positive margins and a finite onset size.
+Choose $M$ with $A^{\otimes k}(D^k\setminus\mathcal G_M)<\vartheta$ and put $\mathcal G:=\mathcal G_M$.
+The row regularization used for the old pencils depends only on a fraction of sites, which can be lowered to one fixed rational value on $\mathcal G_M$, so its summable failure bound does not depend on the tuple.
+\end{proof}
+
+\subsection{The initial failure area}
+
+\begin{lemma}\label{lem:initial-area}
+Almost surely, $A(I_N)\to0$.
+\end{lemma}
+
+\begin{proof}
+Fix $a>0$ and let $\mathcal G\subset D$ be given by Lemma~\ref{lem:patches} with $k=1$ and $\vartheta=a/2$.
+Let $\mathcal O_N$ be the union of the exceptional events concerning the old pencils; $\sum_N\Pr(\mathcal O_N)<\infty$.
+If $A(I_N)\ge a$, then $A(I_N\cap\mathcal G)\ge a/2$.
+By Markov's inequality, Fubini's theorem, Proposition~\ref{prop:initial} and a union over at most $q$ blocks,
+\[
+ \Pr\bigl(A(I_N)\ge a\bigr)\le\Pr(\mathcal O_N)+\frac2a\int_{\mathcal G}\Pr\bigl(w\in I_N,\ \mathcal O_N^c\bigr)\dd A(w)\le\Pr(\mathcal O_N)+\frac{2qA(D)}a\,n^{-5/2+o(1)} .
+\]
+Singular old pencils occur only at finitely many $w$ for each realization, and contribute zero area.
+The right side is summable, so $\limsup_NA(I_N)\le a$ almost surely by the Borel--Cantelli lemma, and $a$ is arbitrary.
+\end{proof}
+
+\subsection{The regular failure area}
+
+The regular estimate of Proposition~\ref{prop:regular} applies to parameters whose selected blocks have the same size and the same case of Proposition~\ref{prop:axial-detection}.
+A \emph{class} is a pair $\kappa=(j,c)$ of a size $j\le q$ and one of the five cases (nonaxial, or cases (1)--(4) of Proposition~\ref{prop:axial-detection}); there are at most $5q$ classes.
+Let $R^{g,\kappa}_N$ be the set of $w\in R^g_N$ at which some block of class $\kappa$ has a bad regular step in the order $o_g$.
+Then $R^g_N=\bigcup_\kappa R^{g,\kappa}_N$.
+
+\begin{lemma}\label{lem:regular-area}
+For each $g$ and $\kappa$, almost surely, $A(R^{g,\kappa}_N)\to0$.
+\end{lemma}
+
+\begin{proof}
+Let $D_*:=2^{4q+2}$.
+Fix $a>0$ and let $\mathcal G\subset D^{D_*}$ be given by Lemma~\ref{lem:patches} with $k=D_*$ and $\vartheta=a^{D_*}/2$.
+If $A(R^{g,\kappa}_N)\ge a$, then $(R^{g,\kappa}_N)^{D_*}\cap\mathcal G$ has measure at least $a^{D_*}/2$.
+By Markov's inequality and Fubini's theorem,
+\begin{equation}\label{eq:moment}
+ \Pr\bigl(A(R^{g,\kappa}_N)\ge a\bigr)\le\Pr(\mathcal O_N)+\frac2{a^{D_*}}\int_{\mathcal G}\Pr\bigl(w_1,\ldots,w_{D_*}\in R^{g,\kappa}_N,\ \mathcal O_N^c\bigr)\dd A^{\otimes D_*}(w).
+\end{equation}
+
+Fix a tuple in $\mathcal G$.
+If all its coordinates lie in $R^{g,\kappa}_N$, assign to each coordinate $w_v$ a block of class $\kappa$ with a bad regular step in the order $o_g$, and the first such bad step.
+There are at most $(qk_N)^{D_*}$ assignments.
+Fix one, let $t_1<\cdots<t_p$ be the distinct steps that occur, and let $V_i$ be the set of coordinates assigned to $t_i$.
+We expose the entries connecting the omitted sites to the old sites in the order $o_g$.
+At step $t_i$, conditionally on everything exposed before it and on a good history, Proposition~\ref{prop:regular} with $k=|V_i|$ and $j\le q$ bounds the probability that the step is bad at all coordinates of $V_i$ by $Cn^{-|V_i|/2^{4q+1}}+Ce^{-cn}$.
+The blocks at different coordinates are inequivalent by Corollary~\ref{cor:generic-tuples}, and only one block is tested at each coordinate.
+Multiplying the conditional bounds in the order of the steps,
+\[
+ \Pr\bigl(\text{the assignment occurs},\ \mathcal O_N^c\bigr)\le\prod_{i=1}^p\bigl(Cn^{-|V_i|/2^{4q+1}}+Ce^{-cn}\bigr)\le C'n^{-D_*/2^{4q+1}}=C'n^{-2}.
+\]
+All estimates use the single exposure order $o_g$; estimates from different orders are never multiplied.
+Summing over assignments, the integral in \eqref{eq:moment} is at most $C'(qk_N)^{D_*}A(D)^{D_*}n^{-2}$, which is summable in $N$ because $k_N=O(\log^2N)$.
+The Borel--Cantelli lemma gives $\limsup_NA(R^{g,\kappa}_N)\le a$ almost surely.
+\end{proof}
+
+\subsection{Proof of Theorem~\ref{thm:A}}
+
+\begin{proof}[Proof of Theorem~\ref{thm:A}]
+By Lemma~\ref{lem:bad-decomposition}, Lemma~\ref{lem:initial-area}, Lemma~\ref{lem:regular-area} and the convergence $A(T_N(\eta/3))\to0$, the area in \eqref{eq:block-bad-area} tends to zero almost surely for every $\eta>0$ in a countable set and every $R\in\N$.
+Proposition~\ref{prop:block-reduction} gives \eqref{eq:bad-area}, and Proposition~\ref{prop:reduction} gives Theorem~\ref{thm:A}.
+Theorem~\ref{thm:B} then follows as in Section~\ref{sec:reduction}.
+\end{proof}

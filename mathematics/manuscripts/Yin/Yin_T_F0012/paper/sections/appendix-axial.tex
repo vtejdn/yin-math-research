@@ -1,0 +1,603 @@
+\section{Proof of Proposition~\ref{prop:axial-detection}}\label{app:axial}
+
+This appendix proves Proposition~\ref{prop:axial-detection} in the precise form of Proposition~\ref{prop:ax-precise} below.
+The proof has an algebraic part, which is complete here, and an analytic transfer from free counterparts to finite corners, which is the transfer part of the proof of Proposition~\ref{prop:nonaxial-detection}.
+The exact form in which that transfer is used is stated in Remark~\ref{rem:ax-input}.
+
+\subsection{Setting and notation}
+
+We use the setting of Section~\ref{subsec:one-step}.
+Fix $(w_1,\ldots,w_k)$ satisfying the conclusions of Corollary~\ref{cor:generic-tuples}, and at each $w_v$ a selected nonzero irreducible diagonal block $B(v)=(B_a(v))_a$ of size $j_v$.
+Let $\mathcal C$ be the set of colors $a$ with $B_a(v)\ne0$ for some $v$.
+As in Section~\ref{subsec:axial}, every $a\in\mathcal C$ is real or imaginary; we put $\gamma_a:=1$ for real and $\gamma_a:=i$ for imaginary colors, and $\epsilon_a:=\gamma_a^2\in\{1,-1\}$.
+Then $\gamma_a\epsilon_a=\overline{\gamma_a}$ and $\overline{\gamma_a}\epsilon_a=\gamma_a$.
+Colors outside $\mathcal C$ do not enter any pencil considered here.
+
+A color $h\in\mathcal C$ is \emph{noisy} if it is imaginary and $\E\zeta_h^2>0$.
+A parameter $w_v$ is \emph{noisy} if $B_h(v)\ne0$ for some noisy $h$, and \emph{exact} otherwise.
+For every $a\in\mathcal C$ and every $N$ we write
+\[
+ W_a=W_a^\circ+\delta H_a,\qquad \delta:=N^{-1/2},
+\]
+where $H_a:=N^{1/2}\operatorname{diag}(W_a)$ if $a$ is noisy and $H_a:=0$ otherwise.
+Thus $H_a$ is a real diagonal matrix with independent entries distributed as $\zeta_a$, independent of $W_a^\circ$.
+If $a$ is real, $W_a^\circ=W_a$ is real symmetric.
+If $a$ is imaginary, the off-diagonal entries of $W_a^\circ$ are purely imaginary and its diagonal vanishes, either by construction or because a centered law of zero variance vanishes almost surely.
+Hence
+\begin{equation}\label{eq:ax-signs}
+ \overline{W_a^\circ}=(W_a^\circ)^{\mathsf T}=\epsilon_aW_a^\circ,\qquad a\in\mathcal C .
+\end{equation}
+We put $Y_a:=W_a^\circ-\delta H_a$.
+Since $\epsilon_a=-1$ whenever $H_a\ne0$, \eqref{eq:ax-signs} gives
+\begin{equation}\label{eq:ax-conjugate-point}
+ \overline{W_a}=W_a^{\mathsf T}=\epsilon_aY_a,\qquad a\in\mathcal C .
+\end{equation}
+At an exact parameter only colors with $H_a=0$ occur in the pencil, so there $Y=W=W^\circ$ for all relevant colors.
+
+For a tuple $A=(A_a)_{a\in\mathcal C}$ in $M_n(\C)$ and a tuple $y$ of elements of a unital algebra we write
+\[
+ \mathbf P[A](y):=I_n\otimes1+\sum_aA_a\otimes y_a,\qquad G[A](y):=\mathbf P[A](y)^{-1}
+\]
+whenever the inverse exists.
+For a word $w=a_1\cdots a_\ell$ we put $A^w:=A_{a_1}\cdots A_{a_\ell}$ and $y^w:=y_{a_1}\cdots y_{a_\ell}$, with $A^\varnothing:=I_n$.
+For a tuple $A$ we use the tuples
+\[
+ A^*:=(A_a^*)_a,\qquad \epsilon\overline A:=(\epsilon_a\overline{A_a})_a,\qquad \epsilon A^{\mathsf T}:=(\epsilon_aA_a^{\mathsf T})_a .
+\]
+Multiplying the entries of $A$ by the phases $\overline{\gamma_a}$ maps $\widetilde A$, $\epsilon\widetilde A^{\mathsf T}$, $\overline{\widetilde A}$ and $\epsilon\widetilde A^*$ of Section~\ref{subsec:axial} to $A$, $\epsilon A^{\mathsf T}$, $\epsilon\overline A$ and $A^*$, respectively, where $\widetilde A_a:=\gamma_aA_a$.
+Entrywise multiplication by fixed phases commutes with simultaneous similarity, so it preserves equivalence and irreducibility.
+Moreover $\widetilde B_a^{\mathsf T}S=\epsilon_aS\widetilde B_a$ holds for all $a$ if and only if $B_a^{\mathsf T}S=\epsilon_aSB_a$ holds for all $a$.
+
+For $t>0$ and a square matrix $M$ we use the \emph{retained inverse}
+\[
+ \mathbf R_t(M):=f_t(M^*M)M^*,\qquad f_t(\lambda):=\lambda^{-1}\mathbf 1_{\lambda>t^2},
+\]
+which inverts $M$ on the singular directions with singular values larger than $t$ and vanishes on the others; we put $\mathbf R_0(M):=M^{-1}$ for invertible $M$.
+We always take $t$ outside the set of singular values of $M$, and we write $\kappa_t(M)$ for the number of singular values of $M$ below $t$.
+The actual old inverse, the inverse at a regular step and the top inverse at a strict cut are retained inverses in this sense.
+For a matrix $\mathbf R$ standing for an inverse and $D,E\in M_n(\C)$, an expression $\Tr(D\,\mathbf R\,E)$ with $\mathbf R\in M_n(\C)\otimes M_m(\C)$ means $(\Tr\otimes\mathrm{id})\bigl((D\otimes I_m)\mathbf R(E\otimes I_m)\bigr)\in M_m(\C)$, and similarly for $\mathbf R$ in $M_n$ over an operator algebra.
+For $Q\in M_n(\C)$ and $n\times n$ matrices $X,X'$ over an algebra we also use the two-leg expression
+\[
+ \Tr^{\otimes}(X,Q,X'):=\sum_{p,q,r=1}^nQ_{pq}\,X_{rp}\otimes X'_{qr},
+ \qquad (x\otimes x')\#d:=xdx',
+\]
+so that $\Tr^\otimes(X,Q,X')\#d=\Tr\bigl(X(Q\otimes d)X'\bigr)$.
+
+\subsection{The free counterparts}
+
+Let $y=(y_a)_{a\in\mathcal C}$ be noncommuting indeterminates.
+For a test $C=(C_v)_v\in\bigoplus_vM_{j_v}(\C)$ and colors $a,b\in\mathcal C$ we define, writing $B=B(v)$ inside the sums,
+\begin{align*}
+ F_{ab,C}(y)&:=\overline{\gamma_a}\gamma_b\sum_v\Bigl\{\Tr\bigl(C_v^*B_aG[B](y)B_b\bigr)+\Tr\bigl(C_vB_a^*G[B^*](y)B_b^*\bigr)\Bigr\},\\
+ \widetilde F_{ab,C}(y)&:=\gamma_a\overline{\gamma_b}\sum_v\Bigl\{\Tr\bigl(C_v^{\mathsf T}\overline{B_a}G[\epsilon\overline B](y)\overline{B_b}\bigr)+\Tr\bigl(\overline{C_v}B_a^{\mathsf T}G[\epsilon B^{\mathsf T}](y)B_b^{\mathsf T}\bigr)\Bigr\},\\
+ \Phi_{ab,C}&:=F_{ab,C}+\widetilde F_{ab,C},\qquad
+ \Psi_{ab,C}(y):=\overline{\gamma_a}\gamma_b\sum_v\Tr\bigl(C_v^*B_aG[B](y)B_b\bigr)+\gamma_a\overline{\gamma_b}\sum_v\Tr\bigl(C_v^{\mathsf T}\overline{B_a}G[\epsilon\overline B](y)\overline{B_b}\bigr),
+\end{align*}
+and, for $h\in\mathcal C$,
+\[
+ T_{ab,h,C}:=-\overline{\gamma_a}\gamma_b\sum_v\Bigl\{\Tr^\otimes\bigl(C_v^*B_aG[B],B_h,G[B]B_b\bigr)+\Tr^\otimes\bigl(C_vB_a^*G[B^*],B_h^*,G[B^*]B_b^*\bigr)\Bigr\}.
+\]
+Here $\widetilde F_{ab,C}(y)$ is obtained from $F_{ab,C}$ by conjugating all scalar coefficients and substituting $\epsilon_ay_a$ for $y_a$, and $T_{ab,h,C}$ is the derivative of $F_{ab,C}$ in the direction $y_h$, written as a two-leg tensor.
+Evaluated at free semicircular elements $s$, $F_{ab,C}(s)$ is the free counterpart \eqref{eq:polarized-test} with $\alpha_a=\gamma_a$, and $\widetilde F_{ab,C}(s)$ is its complex conjugate for the companion tuple, because for axial colors the companion field is $(\epsilon_as_a)_a$.
+
+\begin{remark}[Expansion coefficients]\label{rem:ax-coefficients}
+In formal power series, $G[A](y)=\sum_w(-1)^{|w|}A^w\otimes y^w$.
+Hence the coefficient of $y^w$ in $\Tr(DG[A](y)E)$ is $(-1)^{|w|}\Tr(DA^wE)$, and the coefficient of $y^u\otimes y^{u'}$ in $\Tr^\otimes(DG[A],Q,G[A]E)$ is $(-1)^{|u|+|u'|}\Tr(DA^uQA^{u'}E)$.
+In each of $\Phi_{ab,C}$, $\Psi_{ab,C}$ and $T_{ab,h,C}$ the sign depends only on the word lengths, so it is common to all terms.
+\end{remark}
+
+\subsection{The precise statement}
+
+\begin{proposition}\label{prop:ax-precise}
+In the setting above, suppose that $B_a(v)=0$ for every nonaxial color $a$ and every $v$.
+For an exact parameter $w_v$, either $\epsilon B(v)^{\mathsf T}$ is not equivalent to $B(v)$, or the invertible matrices $S$ with $B_a(v)^{\mathsf T}S=\epsilon_aSB_a(v)$ for all $a$ form, together with $0$, a complex line, and $S^{\mathsf T}=S$ or $S^{\mathsf T}=-S$ for all of them; we call $w_v$ \emph{transversal}, \emph{symmetric} or \emph{skew}, accordingly, and fix such an $S=S_v$ in the last two cases.
+\begin{enumerate}
+\item \emph{Noisy parameters.}
+Suppose all $w_v$ are noisy.
+Let $\mathcal N$ be the real space of $C\in\bigoplus_vM_{j_v}(\C)$ such that $\Phi_{ab,C}(s)$ is a scalar multiple of $1$ for all $a,b\in\mathcal C$, and let $P_0,P_1$ be the orthogonal projections onto $\mathcal N^\perp$ and $\mathcal N$ for the real pairing $\Rea\sum_v\Tr(C_v^*C'_v)$.
+Then $\mathcal N=\bigoplus_v\mathcal N_v$, where $\mathcal N_v$ is the corresponding space for $w_v$ alone, and the conclusion of Proposition~\ref{prop:nonaxial-detection} holds for the scaled tests $P_0C+N^{1/2}P_1C$, $C$ a unit test.
+It also holds for the tests $N^{1/2}C$, $C$ a unit test, that is, for all outputs multiplied by $N^{1/2}$.
+\item \emph{Transversal and symmetric parameters.}
+Suppose all $w_v$ are exact and none is skew.
+At a symmetric $w_v$ replace the old pencil by $(S_v\otimes I)\mathbf L$ and the output $\Sigma$ by the corresponding Schur complement.
+Then the normalized outputs at symmetric parameters are complex symmetric, and the conclusion of Proposition~\ref{prop:nonaxial-detection} holds for tests $C_v$ ranging over $M_{j_v}(\C)$ at transversal and over the complex symmetric matrices at symmetric parameters.
+\item \emph{Skew parameters.}
+Suppose all $w_v$ are skew.
+Then every $j_v$ is even, every normalized prefix pencil $(S_v\otimes I_m)\mathbf L_m$ is skew-symmetric of even size $j_vm$ and all its singular values have even multiplicity, and for two new sites $s,s'$ restored together the normalized $2j_v\times 2j_v$ output has the form $\begin{pmatrix}\ast&K\\-K^{\mathsf T}&\ast\end{pmatrix}$.
+The conclusion of Proposition~\ref{prop:nonaxial-detection} holds for the cross outputs $K$, with tests ranging over $M_{j_v}(\C)$ at every parameter and with the two panels carrying the fresh entries of $s$ and of $s'$, respectively.
+\end{enumerate}
+\end{proposition}
+
+Proposition~\ref{prop:ax-precise} is Proposition~\ref{prop:axial-detection} with the test spaces, normalizations and scalings made explicit.
+In the noisy case the scaled test $P_0C+N^{1/2}P_1C$ divides by $\delta$ exactly the outputs tested by $\mathcal N$, that is, by the tests annihilating the zeroth-order term up to scalars.
+For the transversal case the normalization is not needed; for the symmetric case the tests on the original outputs are $S_v^*D$ with $D$ complex symmetric, since $\Rea\Tr(D^*S_v\Sigma)=\Rea\Tr((S_v^*D)^*\Sigma)$.
+
+\subsection{The input from the nonaxial detection}
+
+\begin{remark}[Imported transfer]\label{rem:ax-input}
+The proof of Proposition~\ref{prop:nonaxial-detection} first shows that the free counterparts of all nonzero tests are nonscalar and then transfers this to the finite corners.
+We use the transfer in the following form, which is proved in Section~\ref{subsec:ax-transfer} by the same method.
+
+Let $\mathcal T$ be a real subspace of $\bigoplus_vM_{j_v}(\C)$, and for $C\in\mathcal T$ let $\mathfrak K_C$ be the $C$-tested corner matrix of the step, with rows indexed by $(a,i)\in\mathcal C\times\Pi$ and columns by $(b,i')\in\mathcal C\times\Pi'$.
+Suppose that, up to a common nonzero real factor and up to a matrix of rank at most $K_0(k_N+\kappa'_N)$ with a fixed $K_0$, every block $\mathfrak K_{ab,C}$ is the restriction to $\Pi\times\Pi'$ of the real part of a comparison matrix which is a finite combination, real-linear in $C$, of matrices
+\[
+ \Tr\bigl(D_0\mathbf R_1\bigr),\qquad \Tr\bigl(D_0\mathbf R_1(Q\otimes H_h)\mathbf R_2\bigr),
+\]
+where $D_0,Q$ are fixed matrices and the $\mathbf R_i$ are retained inverses, possibly multiplied by fixed invertible channel matrices, of the pencils $\mathbf P[A](Z)$ with $A$ among $B(v),B(v)^*,\epsilon\overline{B(v)},\epsilon B(v)^{\mathsf T}$ and $Z\in\{W,Y\}$.
+Here the retained inverses at $W$ use the cutoffs of the restoration, and $\kappa'_N$ is the total number of singular values below a fixed cutoff $t'>0$ of the pencils at $Y$ for which other cutoffs are used.
+The \emph{free counterpart} $\kappa_{ab,C}$ is obtained by replacing every retained inverse by the free inverse $G[A](s)$, multiplied by the same channel matrices, and $H_h$ by $\mathrm h_h$, where $s$ is a free semicircular family, $\mathcal D$ is the commutative von Neumann algebra generated by independent self-adjoint $\mathrm h_h$ affiliated with it, $\mathrm h_h$ distributed as $\zeta_h$ for noisy $h$ and $\mathrm h_h=0$ otherwise, and $W^*(s)$ and $\mathcal D$ are free.
+When no $H_h$ occurs, $\mathcal D=\C1$.
+
+\emph{(T) If for every nonzero $C\in\mathcal T$ there are $a,b$ with $\kappa_{ab,C}$ not affiliated with $\mathcal D$, then there are $c,\theta>0$, and for every $\eta>0$ a cutoff $t'>0$, such that $\kappa'_N\le\eta n$ outside events of probability $Ce^{-cN}$ and the conclusion of Proposition~\ref{prop:nonaxial-detection} holds for the matrices $\mathfrak K_C$, $C$ a unit vector of $\mathcal T$, with $\theta$ and $c$ not depending on $\eta$.}
+
+For $\mathcal D=\C1$ this is the transfer step of the proof of Proposition~\ref{prop:nonaxial-detection}, with the companion field of an axial color equal to $(\epsilon_as_a)_a$ and with fixed left normalizations of the old pencil allowed.
+For noisy parameters it is the same tree comparison in which the independent rescaled diagonal entries are additional labels at the vertices; their limit is free from $W^*(s)$, and $\delta H_h$ vanishes in normalized Hilbert--Schmidt norm while $H_h$ remains in the divided terms.
+Choosing $\eta<\theta/(2K_0)$ and removing the rank $K_0\eta n$ by Weyl's inequalities only replaces $\theta$ by $\theta/2$.
+\end{remark}
+
+\subsection{Affiliated operators and the free field}
+
+For a finite von Neumann algebra $\mathcal P$ with a faithful normal tracial state $\tau$ we write $\mathcal U(\mathcal P)$ for the $*$-algebra of closed densely defined operators on $L^2(\mathcal P,\tau)$ affiliated with $\mathcal P$.
+A \emph{non-zero-divisor} of $\mathcal P$ is an element $a$ with $ax\ne0\ne xa$ for all $0\ne x\in\mathcal P$.
+
+\begin{lemma}\label{lem:ax-affiliated}
+Let $(\mathcal P,\tau)$ be as above.
+\begin{enumerate}
+\item Every non-zero-divisor of $\mathcal P$ is invertible in $\mathcal U(\mathcal P)$, and every element of $\mathcal U(\mathcal P)$ has the form $a^{-1}b$ with $a,b\in\mathcal P$ and $a$ a non-zero-divisor.
+\item For finitely many $x_1,\ldots,x_p\in\mathcal U(\mathcal P)$ there are non-zero-divisors $a,c\in\mathcal P$ with $ax_i\in\mathcal P$ and $x_ic\in\mathcal P$ for all $i$.
+\item If $\mathcal Q\subset\mathcal P$ is a von Neumann subalgebra, then $\mathcal U(\mathcal Q)$ is identified with the $*$-subalgebra of $\mathcal U(\mathcal P)$ of operators affiliated with $\mathcal Q$; for such an operator the partial isometry of its polar decomposition and the spectral projections of its modulus lie in $\mathcal Q$.
+\item If $\mathcal Q_1,\mathcal Q_2\subset\mathcal P$ are free von Neumann subalgebras, then $\mathcal U(\mathcal Q_1)\cap\mathcal U(\mathcal Q_2)=\C1$.
+\item A trace-preserving $*$-isomorphism $\pi\colon\mathcal Q\to\mathcal Q'$ between von Neumann subalgebras of finite tracial von Neumann algebras extends uniquely to a $*$-isomorphism $\mathcal U(\mathcal Q)\to\mathcal U(\mathcal Q')$, given by $a^{-1}b\mapsto\pi(a)^{-1}\pi(b)$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+By \cite[Theorem~8.22]{Luc02}, $\mathcal U(\mathcal P)$ is the Ore localization of $\mathcal P$ with respect to its non-zero-divisors, which gives (1).
+For (2) it suffices to treat two elements $x_1=a_1^{-1}b_1$ and $x_2=a_2^{-1}b_2$ and then to induct.
+The Ore condition gives $a'\in\mathcal P$, a non-zero-divisor, and $r\in\mathcal P$ with $a'a_1=ra_2$.
+Then $a:=a'a_1$ is a non-zero-divisor with $ax_1=a'b_1$ and $ax_2=rb_2$ in $\mathcal P$.
+The right denominators $c$ are obtained by applying this to $x_1^*,\ldots,x_p^*$ and taking adjoints.
+Statement (3) is the standard description of affiliated operators: an element $a^{-1}b$ with $a,b\in\mathcal Q$ commutes with every unitary of the commutant of $\mathcal Q$ on $L^2(\mathcal P)$, and the polar parts and spectral projections of an operator affiliated with $\mathcal Q$ lie in $\mathcal Q''=\mathcal Q$.
+For (4), if $y\in\mathcal Q_1\cap\mathcal Q_2$, then $y^\circ:=y-\tau(y)1$ is a centered element of both algebras, and freeness gives $\tau((y^\circ)^*y^\circ)=\tau((y^\circ)^*)\tau(y^\circ)=0$, so $y\in\C1$.
+If $x\in\mathcal U(\mathcal Q_1)\cap\mathcal U(\mathcal Q_2)$ has polar decomposition $x=u|x|$, then by (3) the partial isometry $u$ and all spectral projections of $|x|$ lie in $\mathcal Q_1\cap\mathcal Q_2=\C1$.
+Hence $|x|$ is a scalar multiple of $1$ and $u$ is a scalar, so $x\in\C1$.
+For (5), $\pi$ maps non-zero-divisors to non-zero-divisors, and the displayed formula is well defined and multiplicative by the Ore calculus of fractions, since the Ore relations used to add and multiply fractions are relations in $\mathcal Q$ and are preserved by $\pi$.
+\end{proof}
+
+Let $\mathbb F$ be the free field on $y=(y_a)_{a\in\mathcal C}$, that is, the universal field of fractions of $\C\langle y\rangle$; every full square matrix over $\C\langle y\rangle$ is invertible over $\mathbb F$ \cite[Chapter~7]{Coh06}.
+A matrix $\mathbf P[A](y)$ is full: a factorization through fewer than $n$ columns over $\C\langle y\rangle$ would evaluate at $y=0$ to a factorization of $I_n$ through fewer than $n$ columns.
+Hence $G[A](y)\in M_n(\mathbb F)$, and $F_{ab,C},\widetilde F_{ab,C},\Phi_{ab,C},\Psi_{ab,C}\in\mathbb F$ and $T_{ab,h,C}\in\mathbb F\odot\mathbb F$, where $\odot$ denotes the algebraic tensor product over $\C$.
+
+\begin{lemma}\label{lem:ax-free}
+Let $s=(s_a)_{a\in\mathcal C}$ be a free standard semicircular family in $(\mathcal P,\tau)$ and $\mathcal A:=W^*(s)$.
+\begin{enumerate}
+\item For every real $t\ne0$ there is a unique unital injective homomorphism $\mathrm{ev}_t\colon\mathbb F\to\mathcal U(\mathcal A)$ with $\mathrm{ev}_t(y_a)=ts_a$.
+It maps $G[A](y)$ to the inverse of $\mathbf P[A](ts)$ in $M_n(\mathcal U(\mathcal A))$, which for $|t|\,\|\sum_aA_a\otimes s_a\|<1$ is the norm convergent series $\sum_w(-t)^{|w|}A^w\otimes s^w$.
+We write $r(s):=\mathrm{ev}_1(r)$.
+\item Let $r:=\sum_{\ell}\Tr\bigl(D_\ell G[A(\ell)](y)E_\ell\bigr)$ be a finite sum, with tuples $A(\ell)$ in $M_{n_\ell}(\C)$ and $D_\ell,E_\ell\in M_{n_\ell}(\C)$.
+Then $r(s)\in\C1$ if and only if $\sum_\ell\Tr(D_\ell A(\ell)^wE_\ell)=0$ for every nonempty word $w$.
+In that case $r=\sum_\ell\Tr(D_\ell E_\ell)$ in $\mathbb F$.
+\item Let $T:=\sum_\ell\Tr^\otimes\bigl(D_\ell G[A(\ell)],Q_\ell,G[A(\ell)]E_\ell\bigr)\in\mathbb F\odot\mathbb F$ with $Q_\ell\in M_{n_\ell}(\C)$.
+If $(\mathrm{ev}_1\otimes\mathrm{ev}_1)(T)\in\C(1\otimes1)$, then $\sum_\ell\Tr(D_\ell A(\ell)^uQ_\ell A(\ell)^{u'}E_\ell)=0$ for all words $u,u'$ which are not both empty.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+A free semicircular family has finite free Fisher information, hence maximal free entropy dimension and therefore $\Delta(s)=|\mathcal C|$ \cite[Section~6]{MSY23}, \cite{CS05}.
+By \cite[Theorem~1.1]{MSY23}, applied to the bounded tuple $s$, every full linear square matrix over $\C\langle y\rangle$ becomes invertible over $\mathcal U(\mathcal A)$ when evaluated at $s$, and there is a unique injective unital homomorphism $\mathbb F\to\mathcal U(\mathcal A)$ extending $y_a\mapsto s_a$.
+For $t\ne0$ the substitution $y_a\mapsto ty_a$ is an automorphism of $\C\langle y\rangle$ and preserves fullness, so the invertibility condition of \cite[Theorem~1.1]{MSY23} also holds for the tuple $ts$, and the same theorem gives $\mathrm{ev}_t$.
+A unital homomorphism maps the inverse of $\mathbf P[A](y)$ in $M_n(\mathbb F)$ to an inverse of its image, which is unique in the ring $M_n(\mathcal U(\mathcal A))$; for small $|t|$ the Neumann series is a bounded inverse.
+This proves (1).
+
+For (2), put $c_w:=(-1)^{|w|}\sum_\ell\Tr(D_\ell A(\ell)^wE_\ell)$.
+By (1), for $0<|t|<t_0$,
+\[
+ \mathrm{ev}_t(r)=\sum_{k\ge0}t^k\sum_{|w|=k}c_ws^w ,
+\]
+with norm convergence.
+If $r(s)=c1$, then $r-c=0$ in $\mathbb F$ by injectivity of $\mathrm{ev}_1$, hence $\mathrm{ev}_t(r)=c1$ for all $t\ne0$.
+The vector-valued power series in $t$ is then constant, so $\sum_{|w|=k}c_ws^w=0$ for every $k\ge1$.
+The monomials $s^w$ are linearly independent: in the full Fock space model $s_a=\ell_a+\ell_a^*$ \cite{NS06}, the component of tensor length $k$ of $s^w\Omega$, $|w|=k$, is $e_{a_1}\otimes\cdots\otimes e_{a_k}$, and all other components are shorter.
+Hence $c_w=0$ for every nonempty $w$.
+Conversely, if all these coefficients vanish, then $\mathrm{ev}_t(r)=c_\varnothing1$ for small $t\ne0$, injectivity of $\mathrm{ev}_t$ gives $r=c_\varnothing$ in $\mathbb F$, and therefore $r(s)=c_\varnothing1$.
+
+For (3), the map $\mathrm{ev}_1\otimes\mathrm{ev}_1$ is injective on $\mathbb F\odot\mathbb F$, as a tensor product of injective linear maps.
+Thus $T=c(1\otimes1)$ in $\mathbb F\odot\mathbb F$, and $(\mathrm{ev}_t\otimes\mathrm{ev}_t)(T)=c(1\otimes1)$ for every $t\ne0$.
+For small $|t|$ the legs of this element are given by the norm convergent series of (1), so it lies in $\mathcal A\odot\mathcal A$, which embeds injectively into the Hilbert space tensor product $L^2(\mathcal A)\bar\otimes L^2(\mathcal A)$.
+There, with $c_{u,u'}:=(-1)^{|u|+|u'|}\sum_\ell\Tr(D_\ell A(\ell)^uQ_\ell A(\ell)^{u'}E_\ell)$,
+\[
+ (\mathrm{ev}_t\otimes\mathrm{ev}_t)(T)=\sum_{k\ge0}t^k\sum_{|u|+|u'|=k}c_{u,u'}\,s^u\otimes s^{u'} ,
+\]
+with absolute convergence for small $|t|$, since $\|x\otimes x'\|=\|x\|_2\|x'\|_2\le\|x\|\,\|x'\|$.
+As in (2), every homogeneous part of positive degree vanishes.
+The vectors $s^u\otimes s^{u'}$ are linearly independent, as tensor products of linearly independent families, so $c_{u,u'}=0$ whenever $(u,u')\ne(\varnothing,\varnothing)$.
+\end{proof}
+
+\subsection{Isolation of the selected blocks}
+
+Let $\mathcal I\subset\C\langle y\rangle$ be the span of the nonempty words, and for $h\in\mathcal C$ let $\mathcal J_h$ be the span of all $z_1y_hz_2$ with $z_1,z_2\in\mathcal I$.
+For $z\in\C\langle y\rangle$ and a tuple $A$ we write $z(A)$ for its evaluation.
+Let $\mathcal K_v:=\{B(v),\,B(v)^*,\,\epsilon\overline{B(v)},\,\epsilon B(v)^{\mathsf T}\}$ and $\mathcal K:=\bigcup_v\mathcal K_v$.
+
+\begin{lemma}\label{lem:ax-isolate}
+\begin{enumerate}
+\item Every tuple in $\mathcal K$ is nonzero and irreducible.
+Tuples in $\mathcal K_v$ and $\mathcal K_{v'}$ with $v\ne v'$ are inequivalent.
+Within $\mathcal K_v$, neither $B(v)$ nor $\epsilon B(v)^{\mathsf T}$ is equivalent to $B(v)^*$ or to $\epsilon\overline{B(v)}$.
+If $\epsilon_aB_a(v)^{\mathsf T}=SB_a(v)S^{-1}$ for all $a$, then $B_a(v)^*=\overline S\,\epsilon_a\overline{B_a(v)}\,\overline S^{-1}$ for all $a$.
+If $\epsilon B(v)^{\mathsf T}$ is not equivalent to $B(v)$, then the four tuples of $\mathcal K_v$ are pairwise inequivalent.
+\item Let $\mathcal R\subset\mathcal K$ contain exactly one tuple of each equivalence class, and let $Y_R\in M_{j(R)}(\C)$ be given for $R\in\mathcal R$.
+There is $z\in\mathcal I$ with $z(R)=Y_R$ for all $R\in\mathcal R$, and then $z(A)=TY_RT^{-1}$ whenever $A=TRT^{-1}$ with $R\in\mathcal R$ and $A\in\mathcal K$.
+\item If moreover $Y_R=0$ for every $R\in\mathcal R$ with $R_h=0$, then $z$ can be chosen in $\mathcal J_h$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Irreducibility follows from Lemma~\ref{lem:irreducible}(4), since signs do not change invariant subspaces.
+In the notation of Section~\ref{sec:separation}, $B^*$, $\epsilon\overline B$ and $\epsilon B^{\mathsf T}$ are the reflections $(1,1,(1)_a)$, $(1,0,(\epsilon_a)_a)$ and $(0,1,(\epsilon_a)_a)$ of $B$, with $\Gamma\supset\{\pm1\}$.
+Corollary~\ref{cor:generic-tuples}(1) gives inequivalence across parameters, and Corollary~\ref{cor:generic-tuples}(2) gives inequivalence between conjugation indices $0$ and $1$ at one parameter.
+Conjugating $\epsilon_aB_a^{\mathsf T}=SB_aS^{-1}$ gives $\epsilon_aB_a^*=\overline S\,\overline{B_a}\,\overline S^{-1}$, which is the stated relation.
+Conversely, an equivalence $B^*=T(\epsilon\overline B)T^{-1}$ conjugates to $B^{\mathsf T}=\overline T(\epsilon B)\overline T^{-1}$, that is, $\epsilon B^{\mathsf T}=\overline TB\overline T^{-1}$; hence in the inequivalent case also $B^*$ and $\epsilon\overline B$ are inequivalent, which proves (1).
+Statement (2) is Lemma~\ref{lem:direct-sum} applied to $\mathcal R$, regarding tuples as $d$-tuples with zero entries outside $\mathcal C$ and deleting the words that contain letters outside $\mathcal C$, together with $z(TRT^{-1})=Tz(R)T^{-1}$.
+For (3), let $\pi$ be the evaluation of $\C\langle y\rangle$ at $(R)_{R\in\mathcal R}$ in $\bigoplus_RM_{j(R)}(\C)$.
+By (2), $\pi(\mathcal I)$ is the whole direct sum, so $\pi(\mathcal J_h)$ is the span of $\mathcal X\pi(y_h)\mathcal X'$ over all $\mathcal X,\mathcal X'$ in the direct sum, which is the two-sided ideal generated by $(R_h)_R$.
+Since each $M_{j(R)}(\C)$ is simple, this ideal is the sum of the summands with $R_h\ne0$, and it contains $(Y_R)_R$.
+\end{proof}
+\subsection{Forms and finite structure at exact parameters}
+
+\begin{lemma}\label{lem:ax-forms}
+Let $w_v$ be exact and write $B=B(v)$, $j=j_v$.
+\begin{enumerate}
+\item The space $\mathcal S$ of $S\in M_j(\C)$ with $B_a^{\mathsf T}S=\epsilon_aSB_a$ for all $a$ has dimension at most one, its nonzero elements are invertible, and it is spanned by an $S$ with $S^{\mathsf T}=S$ or $S^{\mathsf T}=-S$.
+It is nonzero if and only if $\epsilon B^{\mathsf T}$ is equivalent to $B$.
+If $S^{\mathsf T}=-S$, then $j$ is even.
+\item For $S\in\mathcal S\setminus0$ with $S^{\mathsf T}=\pm S$, every $m$ and every set of sites, the normalized pencil $\mathbf L':=(S\otimes I)\mathbf L$ on these sites satisfies $\mathbf L'^{\mathsf T}=\pm\mathbf L'$.
+\item For every square $M$ and $t\ge0$, $\mathbf R_t(M^{\mathsf T})=\mathbf R_t(M)^{\mathsf T}$, $\mathbf R_t(\overline M)=\overline{\mathbf R_t(M)}$, $\mathbf R_t(M^*)=\mathbf R_t(M)^*$ and $\mathbf R_t(-M)=-\mathbf R_t(M)$.
+In particular every retained inverse of $\mathbf L'$ satisfies $\mathbf R_t(\mathbf L')^{\mathsf T}=\pm\mathbf R_t(\mathbf L')$.
+\item Let new sites be appended to old sites, write the normalized pencil as $\begin{pmatrix}\mathbf L'_{\rm old}&\varkappa\\ \varrho&\Lambda\end{pmatrix}$ and let $\Omega:=\Lambda-\varrho\,\mathbf R_t(\mathbf L'_{\rm old})\,\varkappa$ be the normalized output.
+Then $\Omega^{\mathsf T}=\pm\Omega$.
+For one new site in the symmetric case $\Omega$ is a complex symmetric $j\times j$ matrix.
+For two new sites $s,s'$ in the skew case $\Omega=\begin{pmatrix}\Omega_{ss}&K\\-K^{\mathsf T}&\Omega_{s's'}\end{pmatrix}$ with $K:=\Omega_{ss'}$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+If $S\in\mathcal S$ and $Su=0$, then $SB_au=\epsilon_aB_a^{\mathsf T}Su=0$, so $\ker S$ is invariant and $S$ is zero or invertible by irreducibility.
+If $S_1,S_2\in\mathcal S$ are invertible, $S_1^{-1}S_2$ commutes with all $B_a$ and is a scalar by Burnside's theorem.
+Transposing $B_a^{\mathsf T}S=\epsilon_aSB_a$ gives $S^{\mathsf T}B_a=\epsilon_aB_a^{\mathsf T}S^{\mathsf T}$, that is, $S^{\mathsf T}\in\mathcal S$.
+Hence $S^{\mathsf T}=\lambda S$, and $S=\lambda^2S$ gives $\lambda=\pm1$.
+The relation $B_a^{\mathsf T}S=\epsilon_aSB_a$ with invertible $S$ is $\epsilon_aB_a^{\mathsf T}=SB_aS^{-1}$.
+If $S^{\mathsf T}=-S$, then $\det S=\det S^{\mathsf T}=(-1)^j\det S$ with $\det S\ne0$, so $j$ is even.
+This proves (1).
+At an exact parameter $W_a^{\mathsf T}=\epsilon_aW_a$ for all colors with $B_a\ne0$, by \eqref{eq:ax-conjugate-point} with $Y=W$, and the same holds for every principal submatrix.
+Hence $\mathbf L'^{\mathsf T}=S^{\mathsf T}\otimes I+\sum_aB_a^{\mathsf T}S^{\mathsf T}\otimes\epsilon_aW_a=\pm\bigl(S\otimes I+\sum_aSB_a\otimes W_a\bigr)=\pm\mathbf L'$, which is (2).
+For (3), $\mathbf R_t(M)^{\mathsf T}=\overline M f_t(M^{\mathsf T}\overline M)$, while $\mathbf R_t(M^{\mathsf T})=f_t(\overline MM^{\mathsf T})\overline M$; these agree by the identity $f(NN^*)N=Nf(N^*N)$ for $N:=\overline M$ and every Borel function $f$.
+The other identities follow in the same way from $\overline{f_t(M^*M)}=f_t(\overline{M}^*\overline M)$, from $f_t(M^*M)M^*=M^*f_t(MM^*)$, and from homogeneity.
+If $\mathbf L'^{\mathsf T}=\pm\mathbf L'$, then $\mathbf R_t(\mathbf L')^{\mathsf T}=\mathbf R_t(\pm\mathbf L')=\pm\mathbf R_t(\mathbf L')$.
+For (4), the transpose of the normalized pencil is $\pm$ itself, so $\Lambda^{\mathsf T}=\pm\Lambda$ and $\varrho=\pm\varkappa^{\mathsf T}$, and the same holds for $\mathbf L'_{\rm old}$ and, by (3), for $\mathbf R:=\mathbf R_t(\mathbf L'_{\rm old})$.
+Hence $(\varrho\mathbf R\varkappa)^{\mathsf T}=\varkappa^{\mathsf T}\mathbf R^{\mathsf T}\varrho^{\mathsf T}=(\pm1)^3\varrho\mathbf R\varkappa$, and $\Omega^{\mathsf T}=\pm\Omega$.
+The two displayed shapes are the cases of one site with the sign $+$ and of two sites with the sign $-$.
+\end{proof}
+
+\begin{lemma}\label{lem:ax-skew}
+Let $M$ be a complex skew-symmetric matrix of even size.
+Every singular value of $M$, including $0$, has even multiplicity.
+Consequently, if $s_1\le s_2\le\cdots$ are its singular values in increasing order and $s_r<s_{r+1}$, then $r$ is even.
+\end{lemma}
+
+\begin{proof}
+Since $M^{\mathsf T}=-M$, we have $\overline M=-M^*$.
+Let $\lambda>0$ be an eigenvalue of $M^*M$ with eigenspace $E$, and put $Jv:=\lambda^{-1/2}\overline{Mv}$ for $v\in E$.
+Then $M^*MJv=-\lambda^{-1/2}\overline MM\overline M\,\overline v=-\lambda^{-1/2}\overline M\,\overline{\overline MMv}=-\lambda^{-1/2}\overline M\,\overline{(-\lambda v)}=\lambda Jv$, so $J$ maps $E$ into itself.
+It is antilinear, $\|Jv\|^2=\lambda^{-1}\langle v,M^*Mv\rangle=\|v\|^2$, and $J^2v=\lambda^{-1}\overline M Mv=-\lambda^{-1}M^*Mv=-v$.
+For an antiunitary $J$ one has $\langle Jx,Jy\rangle=\langle y,x\rangle$, hence $\langle Jv,J^2v\rangle=\langle Jv,v\rangle$, that is, $\langle Jv,v\rangle=-\langle Jv,v\rangle=0$.
+Thus $\spn\{v,Jv\}$ is two-dimensional and $J$-invariant, its orthogonal complement in $E$ is $J$-invariant, and induction shows that $\dim E$ is even.
+The rank of $M$ is the sum of these even dimensions, so the dimension of $\ker M$, the size minus the rank, is even as well.
+Since a strict gap separates complete multiplicities, $r$ is even.
+\end{proof}
+
+\subsection{The finite tested corners}
+
+Fix a step as in Section~\ref{subsec:one-step}, with old sites $[m]$, a new site $s$, and disjoint panels $\Pi,\Pi'\subset[m]$.
+For $i\le m$ and $a\in\mathcal C$ the fresh entries are $(W_a)_{is}=\delta\gamma_at_{a,i}$ with real $t_{a,i}$, because $\xi_a$ is supported on $\gamma_a\R$.
+At each $w_v$ let $\mathbf R(v)$ be the retained inverse of the old pencil $\mathbf L(v)=\mathbf P[B(v)](W_{[m]})$ used at the step, and let $\Sigma(v)$ be the output \eqref{eq:schur-ratio} with $\mathbf R(v)$ in place of $G$.
+For a function $F$ of the form $F_{ab,C}$ we write $F^{\mathbf R}(W)$ for the matrix obtained by replacing $G[B(v)](y)$ by $\mathbf R(v)$ and $G[B(v)^*](y)$ by $\mathbf R(v)^*$; similarly, in $\widetilde F^{\mathbf R}(Y)$ the inverses $G[\epsilon\overline{B(v)}](y)$ and $G[\epsilon B(v)^{\mathsf T}](y)$ are replaced by $\overline{\mathbf R(v)}$ and $\mathbf R(v)^{\mathsf T}$.
+
+\begin{lemma}\label{lem:ax-kernels}
+\begin{enumerate}
+\item The part of $\Rea\sum_v\Tr(C_v^*\Sigma(v))$ which is bilinear in $(t_{a,i})_{i\in\Pi}$ and $(t_{b,i'})_{i'\in\Pi'}$ equals $-N^{-1}\sum_{a,b}\sum_{i\in\Pi,i'\in\Pi'}t_{a,i}t_{b,i'}\,\mathfrak K_{ab,C}[i,i']$, where
+\[
+ \mathfrak K_{ab,C}=\Rea F_{ab,C}^{\mathbf R}(W)=\tfrac12\bigl(F_{ab,C}^{\mathbf R}(W)+\widetilde F_{ab,C}^{\mathbf R}(Y)\bigr)
+\]
+entrywise on $\Pi\times\Pi'$.
+Moreover $\overline{\mathbf R(v)}$ and $\mathbf R(v)^{\mathsf T}$ are the retained inverses, with the same cutoff, of $\mathbf P[\epsilon\overline{B(v)}](Y)$ and $\mathbf P[\epsilon B(v)^{\mathsf T}](Y)$, and $\mathbf R(v)^*$ is that of $\mathbf P[B(v)^*](W)$.
+\item In the symmetric case, let $\mathbf R'(v)$ be a retained inverse of the normalized old pencil $(S_v\otimes I)\mathbf L(v)$ and $\Omega(v)$ the normalized output.
+For complex symmetric $D_v$, the corresponding bilinear part of $\Rea\sum_v\Tr(D_v^*\Omega(v))$ is given by item (1) with $C_v:=S_v^*D_v$ and with $\mathbf R(v)$ replaced by $\mathbf R'(v)(S_v\otimes I)$.
+\item For two new sites $s,s'$ with fresh entries $(W_a)_{is}=\delta\gamma_at_{a,i}$ and $(W_b)_{i's'}=\delta\gamma_bt'_{b,i'}$, the part of $\Rea\sum_v\Tr(C_v^*\Sigma^{(2)}(v)_{ss'})$ bilinear in $(t_{a,i})_{i\in\Pi}$ and $(t'_{b,i'})_{i'\in\Pi'}$ is $-N^{-1}\sum t_{a,i}t'_{b,i'}\,\Rea\mathfrak f_{ab,C}[i,i']$ with $\mathfrak f_{ab,C}:=\overline{\gamma_a}\gamma_b\sum_v\Tr\bigl(C_v^*B_a(v)\mathbf R(v)B_b(v)\bigr)$, and $\Rea\mathfrak f_{ab,C}=\frac12\Psi^{\mathbf R}_{ab,C}(Y)$, where the second term of $\Psi$ uses $\overline{\mathbf R(v)}$.
+In the skew case the same holds for the cross output $K(v)$ of the normalized pencil tested by $D_v$, with $C_v:=S_v^*D_v$ and $\mathbf R(v)$ replaced by $\mathbf R'(v)(S_v\otimes I)$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For (1), $(W_a)_{si}=\overline{(W_a)_{is}}=\delta\overline{\gamma_a}t_{a,i}$, so the quadratic part of $\Sigma(v)$ is $-N^{-1}\sum_{a,b}\sum_{i,i'}\overline{\gamma_a}\gamma_bt_{a,i}t_{b,i'}B_a\mathbf R_{ii'}B_b$.
+The monomial $t_{a,i}t_{b,i'}$ with $i\in\Pi$, $i'\in\Pi'$ arises from the ordered pairs $((a,i),(b,i'))$ and $((b,i'),(a,i))$, with matrix coefficient $\overline{\gamma_a}\gamma_bB_a\mathbf R_{ii'}B_b+\overline{\gamma_b}\gamma_aB_b\mathbf R_{i'i}B_a$.
+Since $\Rea z=\Rea\overline z$ and $\overline{\Tr(C^*B_b\mathbf R_{i'i}B_a)}=\Tr(CB_a^*(\mathbf R^*)_{ii'}B_b^*)$, the real test of the second matrix equals $\Rea\bigl(\overline{\gamma_a}\gamma_b\Tr(CB_a^*(\mathbf R^*)_{ii'}B_b^*)\bigr)$.
+This gives $\mathfrak K_{ab,C}=\Rea F^{\mathbf R}_{ab,C}(W)$.
+By \eqref{eq:ax-conjugate-point}, $\overline{\mathbf P[B](W)}=\mathbf P[\overline B](\overline W)=\mathbf P[\epsilon\overline B](Y)$ and $\mathbf P[B](W)^{\mathsf T}=\mathbf P[B^{\mathsf T}](W^{\mathsf T})=\mathbf P[\epsilon B^{\mathsf T}](Y)$, and $\mathbf P[B](W)^*=\mathbf P[B^*](W)$ since $W$ is Hermitian.
+Lemma~\ref{lem:ax-forms}(3) identifies the retained inverses, and conjugating the coefficients of $F^{\mathbf R}_{ab,C}(W)$ entrywise gives $\overline{F^{\mathbf R}_{ab,C}(W)}=\widetilde F^{\mathbf R}_{ab,C}(Y)$.
+For (2), the rows and columns of the normalized pencil at the new site are those of $\mathbf L$ multiplied on the left by $S_v$, so the quadratic part of $\Omega(v)$ is $-N^{-1}\sum\overline{\gamma_a}\gamma_bt_{a,i}t_{b,i'}S_vB_a\bigl(\mathbf R'(v)(S_v\otimes I)\bigr)_{ii'}B_b$, and $\Tr(D_v^*S_vX)=\Tr((S_v^*D_v)^*X)$.
+For (3), the $(s,s')$ block of the two-site Schur complement contains $-\sum_{a,b}\sum_{i,i'}(W_a)_{si}(W_b)_{i's'}B_a\mathbf R_{ii'}B_b$, and only this ordered product contributes to that block, because $t$ and $t'$ are different variables.
+Conjugation as in (1) gives the second term of $\Psi$, and the skew case follows as in (2).
+\end{proof}
+\subsection{Nondegeneracy at exact parameters}
+
+\begin{lemma}\label{lem:ax-exact}
+Suppose all $w_v$ are exact.
+\begin{enumerate}
+\item Suppose that no $w_v$ is skew, and let $\mathcal T_v:=M_{j_v}(\C)$ if $w_v$ is transversal and $\mathcal T_v:=S_v^*\operatorname{Sym}_{j_v}(\C)$ if $w_v$ is symmetric, where $\operatorname{Sym}_j(\C)$ denotes the complex symmetric matrices.
+If $0\ne C\in\bigoplus_v\mathcal T_v$, then $\Phi_{ab,C}(s)\notin\C1$ for some $a,b$.
+\item If $0\ne C\in\bigoplus_vM_{j_v}(\C)$, then $\Psi_{ab,C}(s)\notin\C1$ for some $a,b$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Suppose $\Phi_{ab,C}(s)\in\C1$ for all $a,b$.
+By Lemma~\ref{lem:ax-free}(2) and Remark~\ref{rem:ax-coefficients}, for every nonempty word $w$, and hence for every $z\in\mathcal I$,
+\begin{multline*}
+ \sum_v\Bigl\{\overline{\gamma_a}\gamma_b\Tr\bigl(C_v^*B_az(B)B_b\bigr)+\overline{\gamma_a}\gamma_b\Tr\bigl(C_vB_a^*z(B^*)B_b^*\bigr)\\
+ +\gamma_a\overline{\gamma_b}\Tr\bigl(C_v^{\mathsf T}\overline{B_a}z(\epsilon\overline B)\overline{B_b}\bigr)+\gamma_a\overline{\gamma_b}\Tr\bigl(\overline{C_v}B_a^{\mathsf T}z(\epsilon B^{\mathsf T})B_b^{\mathsf T}\bigr)\Bigr\}=0,
+\end{multline*}
+with $B=B(v)$ in the $v$-th summand.
+Fix $v$ and $Y\in M_{j_v}(\C)$, and choose by Lemma~\ref{lem:ax-isolate}(2) a $z\in\mathcal I$ with $z(B(v))=Y$ that vanishes on every tuple of $\mathcal K$ not equivalent to $B(v)$.
+By Lemma~\ref{lem:ax-isolate}(1), the only tuples of $\mathcal K$ equivalent to $B(v)$ are $B(v)$ itself and, in the symmetric case, $\epsilon B(v)^{\mathsf T}=S_vB(v)S_v^{-1}$.
+In the transversal case the identity becomes $\overline{\gamma_a}\gamma_b\Tr(C_v^*B_aYB_b)=0$.
+In the symmetric case $z(\epsilon B^{\mathsf T})=S_vYS_v^{-1}$ and $B_a^{\mathsf T}=\epsilon_aS_vB_aS_v^{-1}$, so the fourth term equals $\gamma_a\epsilon_a\overline{\gamma_b}\epsilon_b\Tr(S_v^{-1}\overline{C_v}S_vB_aYB_b)=\overline{\gamma_a}\gamma_b\Tr(S_v^{-1}\overline{C_v}S_vB_aYB_b)$, and the identity becomes $\overline{\gamma_a}\gamma_b\Tr\bigl((C_v^*+S_v^{-1}\overline{C_v}S_v)B_aYB_b\bigr)=0$.
+Since $Y$ is arbitrary, $B_bXB_a=0$ for all $a,b$, where $X:=C_v^*$ or $X:=C_v^*+S_v^{-1}\overline{C_v}S_v$.
+Then $X$ maps $\sum_a\operatorname{ran}B_a=\C^{j_v}$ into $\bigcap_b\ker B_b=0$ by Lemma~\ref{lem:irreducible}(2), so $X=0$.
+In the transversal case this is $C_v=0$.
+In the symmetric case write $C_v=S_v^*D$ with $D^{\mathsf T}=D$; since $S_v^*=\overline{S_v}$, we get $C_v^*=D^*S_v$ and $S_v^{-1}\overline{C_v}S_v=S_v^{-1}S_v\overline DS_v=D^*S_v$, so $X=2D^*S_v$ and $C_v=0$.
+For (2), the same argument applied to $\Psi$ involves only the first and third terms, and $\epsilon\overline{B(v)}$ is never equivalent to $B(v)$, so the identity becomes $\overline{\gamma_a}\gamma_b\Tr(C_v^*B_aYB_b)=0$ and $C_v=0$ for every exact parameter.
+\end{proof}
+\subsection{Finite identities at noisy parameters}
+
+\begin{lemma}\label{lem:ax-rational}
+Let $r=\sum_\ell\Tr(D_\ell G[A(\ell)](y)E_\ell)$ be as in Lemma~\ref{lem:ax-free}(2), with $\sum_\ell\Tr(D_\ell A(\ell)^wE_\ell)=0$ for every nonempty word $w$, and put $c:=\sum_\ell\Tr(D_\ell E_\ell)$.
+Let $Z\in M_m(\C)^{\mathcal C}$, and for each $\ell$ let $t_\ell\ge0$ be a cutoff which is not a singular value of $\mathbf P_\ell:=\mathbf P[A(\ell)](Z)$, with $t_\ell=0$ only if $\mathbf P_\ell$ is invertible.
+Then
+\[
+ \rank\Bigl(\sum_\ell\Tr\bigl(D_\ell\,\mathbf R_{t_\ell}(\mathbf P_\ell)\,E_\ell\bigr)-cI_m\Bigr)\le\sum_\ell n_\ell\,\kappa_{t_\ell}(\mathbf P_\ell).
+\]
+\end{lemma}
+
+\begin{proof}
+For $\lambda\in\C$ the determinant of $\mathbf P[A(\ell)](\lambda Z)$ is a polynomial in $\lambda$ with value $1$ at $\lambda=0$, so it vanishes only on a finite set $Z_\ell$.
+The matrix function $f(\lambda):=\sum_\ell\Tr\bigl(D_\ell\mathbf P[A(\ell)](\lambda Z)^{-1}E_\ell\bigr)$ is rational in $\lambda$ and regular off $\bigcup_\ell Z_\ell$.
+Near $\lambda=0$, by Remark~\ref{rem:ax-coefficients}, $f(\lambda)=\sum_w(-\lambda)^{|w|}\sum_\ell\Tr(D_\ell A(\ell)^wE_\ell)\,Z^w=cI_m$.
+By the identity theorem, $f(\lambda)=cI_m$ for every $\lambda\notin\bigcup_\ell Z_\ell$.
+Let $\lambda\to1$ through real values outside $\bigcup_\ell Z_\ell$.
+Since $t_\ell^2$ is not in the spectrum of $\mathbf P_\ell^*\mathbf P_\ell$, continuity of singular values shows that for $\lambda$ close to $1$ exactly $\kappa_{t_\ell}(\mathbf P_\ell)$ singular values of $\mathbf P[A(\ell)](\lambda Z)$ are below $t_\ell$, and continuity of the functional calculus for a function continuous near the spectrum gives $\mathbf R_{t_\ell}(\mathbf P[A(\ell)](\lambda Z))\to\mathbf R_{t_\ell}(\mathbf P_\ell)$.
+For such $\lambda$ the difference $\mathbf P[A(\ell)](\lambda Z)^{-1}-\mathbf R_{t_\ell}(\mathbf P[A(\ell)](\lambda Z))$ has rank $\kappa_{t_\ell}(\mathbf P_\ell)$.
+The partial trace $\Tr(D\,\cdot\,E)=\sum_{p=1}^{n}(e_p^{\mathsf T}\otimes I_m)(D\otimes I_m)\cdot(E\otimes I_m)(e_p\otimes I_m)$ multiplies ranks by at most $n$.
+Hence the retained expression at $\lambda Z$ differs from $cI_m$ by a matrix of rank at most $\sum_\ell n_\ell\kappa_{t_\ell}(\mathbf P_\ell)$, and a limit of matrices of rank at most $k$ has rank at most $k$.
+\end{proof}
+
+\begin{lemma}\label{lem:ax-difference}
+Let $M_\pm$ be square matrices of the same size and $G_\pm:=\mathbf R_{t_\pm}(M_\pm)$.
+Then
+\[
+ G_+-G_-=-G_+(M_+-M_-)G_-+\bigl(G_+(I-M_-G_-)-(I-G_+M_+)G_-\bigr),
+\]
+and the last bracket has rank at most $\kappa_{t_+}(M_+)+\kappa_{t_-}(M_-)$.
+In particular, for $M_\pm:=\mathbf P[B(v)](W^\circ\pm\delta H)$,
+\[
+ \frac{G_+-G_-}{\delta}=-2\,G_+\Bigl(\sum_hB_h(v)\otimes H_h\Bigr)G_-+\frac{\text{residual}}{\delta},\qquad\rank(\text{residual})\le\kappa_{t_+}(M_+)+\kappa_{t_-}(M_-).
+\]
+\end{lemma}
+
+\begin{proof}
+Expanding the right side gives $-G_+M_+G_-+G_+M_-G_-+G_+-G_+M_-G_--G_-+G_+M_+G_-=G_+-G_-$.
+The matrices $I-M_-G_-$ and $I-G_+M_+$ are the projections onto the singular directions omitted by the cutoffs, of ranks $\kappa_{t_-}(M_-)$ and $\kappa_{t_+}(M_+)$.
+The second display follows from $M_+-M_-=2\delta\sum_hB_h(v)\otimes H_h$, and division by $\delta$ does not change ranks.
+\end{proof}
+
+\subsection{Nondegeneracy at noisy parameters}
+
+\begin{lemma}\label{lem:ax-noisy-free}
+Let $s$ be a free semicircular family and $\mathcal D$ the commutative von Neumann algebra generated by independent self-adjoint $\mathrm h_h$, $h\in\mathcal C$, affiliated with $\mathcal D$, with $\tau(\mathrm h_h)=0$ and $\sigma_h^2:=\tau(\mathrm h_h^2)<\infty$, such that $W^*(s)$ and $\mathcal D$ are free.
+For tests $C_0,C_1$ put
+\[
+ K_{ab}:=\tfrac12\Phi_{ab,C_0}(s)+\sum_h\bigl((\mathrm{ev}_1\otimes\mathrm{ev}_1)T_{ab,h,C_1}\bigr)\#\mathrm h_h\in\mathcal U(W^*(s,\mathcal D)).
+\]
+If $K_{ab}$ is affiliated with $\mathcal D$ for all $a,b$, then $\Phi_{ab,C_0}(s)\in\C1$ for all $a,b$, and $(\mathrm{ev}_1\otimes\mathrm{ev}_1)T_{ab,h,C_1}\in\C(1\otimes1)$ for all $a,b$ and every $h$ with $\sigma_h>0$.
+\end{lemma}
+
+\begin{proof}
+Let $\mathcal P$ be the reduced free product of $W^*(s)$, a copy $W^*(s')$ of it and $\mathcal D$ \cite{NS06}.
+The pairs $(s,\mathcal D)$ and $(s',\mathcal D)$ in $\mathcal P$ have the same joint distribution as the given pair, so we may work in $\mathcal P$, and there is a trace-preserving $*$-isomorphism $\pi\colon W^*(s,\mathcal D)\to W^*(s',\mathcal D)$ with $\pi(s_a)=s'_a$ fixing $\mathcal D$.
+By Lemma~\ref{lem:ax-affiliated}(5) it extends to the affiliated algebras, fixes $\mathcal U(\mathcal D)$, and maps the inverse of $\mathbf P[A](s)$ to that of $\mathbf P[A](s')$, hence $K_{ab}(s)$ to the element $K_{ab}(s')$ defined in the same way with $s'$.
+If $K_{ab}(s)=d\in\mathcal U(\mathcal D)$, then $K_{ab}(s')=\pi(d)=d$, so $K_{ab}(s)-K_{ab}(s')=0$.
+
+Write $\phi:=\Phi_{ab,C_0}$ and $(\mathrm{ev}_1\otimes\mathrm{ev}_1)T_{ab,h,C_1}=\sum_ku_{h,k}\otimes v_{h,k}$, with $u_{h,k},v_{h,k}$ entries of the matrices in the definition of $T$, which lie in $\mathcal U(W^*(s))$ by Lemma~\ref{lem:ax-free}(1); let $u'_{h,k},v'_{h,k}$ be their images under $\pi$.
+Let $\mathcal B:=W^*(s,s')$.
+By Lemma~\ref{lem:ax-affiliated}(2) there are non-zero-divisors $a_0,c_0\in\mathcal B$ such that $a_0\phi(s)$, $a_0\phi(s')$, $a_0u_{h,k}$ and $a_0u'_{h,k}$ lie in $\mathcal B$ and $v_{h,k}c_0$, $v'_{h,k}c_0$ lie in $\mathcal B$.
+Then
+\[
+ 0=a_0\bigl(K_{ab}(s)-K_{ab}(s')\bigr)c_0=\tfrac12a_0\bigl(\phi(s)-\phi(s')\bigr)c_0+\sum_h\sum_k\Bigl((a_0u_{h,k})\mathrm h_h(v_{h,k}c_0)-(a_0u'_{h,k})\mathrm h_h(v'_{h,k}c_0)\Bigr).
+\]
+Every term is in $L^2(\mathcal P)$, since products $p\,\mathrm h\,q$ with $p,q\in\mathcal B$ and $\mathrm h\in L^2(\mathcal D)$ are square integrable.
+Since $\mathcal B$ and $\mathcal D$ are free, for bounded $p,q,p',q'\in\mathcal B$ and bounded centered $d,d'\in\mathcal D$ the freeness rule for alternating products gives
+\[
+ \tau\bigl((pdq)^*p'd'q'\bigr)=\tau(d^*d')\,\tau(p^*p')\,\tau(q'q^*),\qquad E_{\mathcal B}(pdq)=0,
+\]
+where $E_{\mathcal B}$ is the trace-preserving conditional expectation onto $\mathcal B$.
+By density both identities extend to centered $d,d'\in L^2(\mathcal D)$.
+Applying $E_{\mathcal B}$ to the display gives $a_0(\phi(s)-\phi(s'))c_0=0$, and since $a_0,c_0$ are invertible in $\mathcal U(\mathcal B)$, $\phi(s)=\phi(s')$.
+By Lemma~\ref{lem:ax-affiliated}(4), applied to the free algebras $W^*(s)$ and $W^*(s')$, $\phi(s)\in\C1$.
+
+The remaining sum vanishes.
+Let $\Xi_h\colon\mathcal B\odot\mathcal B\to L^2(\mathcal P)$ be the linear map $p\otimes q\mapsto p\,\mathrm h_hq$.
+The first identity above and $\tau(\mathrm h_h\mathrm h_{h'})=\sigma_h^2\delta_{hh'}$ show that $\|\Xi_h(x)\|_2=\sigma_h\|x\|$ for the Hilbert space tensor norm of $L^2(\mathcal B)\bar\otimes L^2(\mathcal B)$, and that the ranges of $\Xi_h$ and $\Xi_{h'}$ are orthogonal for $h\ne h'$.
+Hence, for every $h$ with $\sigma_h>0$, the element $x_h:=\sum_k\bigl(a_0u_{h,k}\otimes v_{h,k}c_0-a_0u'_{h,k}\otimes v'_{h,k}c_0\bigr)$ of $\mathcal B\odot\mathcal B$ has norm zero, and $x_h=0$ because $\mathcal B\odot\mathcal B$ embeds into $L^2(\mathcal B)\bar\otimes L^2(\mathcal B)$.
+As $\mathcal B\odot\mathcal B\to\mathcal U(\mathcal B)\odot\mathcal U(\mathcal B)$ is injective and $x\otimes x'\mapsto a_0^{-1}x\otimes x'c_0^{-1}$ is a linear bijection of the latter space, $\mathfrak t_h:=\sum_ku_{h,k}\otimes v_{h,k}$ equals $\sum_ku'_{h,k}\otimes v'_{h,k}$ in $\mathcal U(\mathcal B)\odot\mathcal U(\mathcal B)$.
+Thus $\mathfrak t_h\in(U\odot U)\cap(U'\odot U')$ with $U:=\mathcal U(W^*(s))$ and $U':=\mathcal U(W^*(s'))$, subspaces of $V:=\mathcal U(\mathcal B)$.
+For subspaces of a vector space, $(U\odot V)\cap(U'\odot V)=(U\cap U')\odot V$: choose a basis of $V$ consisting of a basis of $U\cap U'$, bases of complements of $U\cap U'$ in $U$ and in $U'$, which together are linearly independent, and further vectors, and compare the unique expansions $\sum_\beta e_\beta\otimes y_\beta$.
+The same argument in the second leg gives $(U\odot U)\cap(U'\odot U')=(U\cap U')\odot(U\cap U')=\C(1\otimes1)$ by Lemma~\ref{lem:ax-affiliated}(4).
+\end{proof}
+
+\begin{lemma}\label{lem:ax-noisy}
+Suppose all $w_v$ are noisy, and let $\mathcal N$, $P_0$, $P_1$ be as in Proposition~\ref{prop:ax-precise}(1).
+\begin{enumerate}
+\item $\mathcal N=\bigoplus_v\mathcal N_v$, so $P_0$ and $P_1$ act componentwise.
+\item If $C\ne0$, then with $C_0:=P_0C$ and $C_1:=P_1C$ the element $K_{ab}$ of Lemma~\ref{lem:ax-noisy-free} is not affiliated with $\mathcal D$ for some $a,b$, where $\mathrm h_h$ is distributed as $\zeta_h$ for noisy $h$ and $\mathrm h_h=0$ otherwise.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For (1), let $C\in\mathcal N$ and write $\Phi_{ab,C}=\sum_v\Phi^{(v)}_{ab,C_v}$, where the $v$-th summand involves only the four tuples of $\mathcal K_v$.
+By Lemma~\ref{lem:ax-free}(2), for every nonempty word $w$ the sum over $v$ of the coefficients $\ell_v(y^w)$ of $y^w$ in $\Phi^{(v)}_{ab,C_v}$ vanishes, hence $\sum_v\ell_v(z)=0$ for all $z\in\mathcal I$, with $\ell_v$ extended linearly.
+Each $\ell_v(z)$ depends only on the values of $z$ at the tuples of $\mathcal K_v$.
+Given a nonempty word $w$ and $v$, Lemma~\ref{lem:ax-isolate}(2) gives $z\in\mathcal I$ with $z(R)=R^w$ for the representatives $R$ of the classes met by $\mathcal K_v$ and $z(R)=0$ for the others; then $z(A)=A^w$ for every $A\in\mathcal K_v$, since $(TRT^{-1})^w=TR^wT^{-1}$, and $z$ vanishes on $\mathcal K_{v'}$, $v'\ne v$.
+Thus $\ell_v(y^w)=\ell_v(z)=\sum_{v'}\ell_{v'}(z)=0$, and Lemma~\ref{lem:ax-free}(2) gives $\Phi^{(v)}_{ab,C_v}(s)\in\C1$, that is, $C_v\in\mathcal N_v$.
+The converse inclusion is immediate, since a sum of scalars is a scalar.
+
+For (2), suppose all $K_{ab}$ are affiliated with $\mathcal D$.
+By Lemma~\ref{lem:ax-noisy-free}, $\Phi_{ab,C_0}(s)\in\C1$ for all $a,b$, so $C_0\in\mathcal N\cap\mathcal N^\perp=0$.
+Fix $v$ and a noisy $h$ with $B_h(v)\ne0$; then $\sigma_h^2=\E\zeta_h^2>0$, and Lemma~\ref{lem:ax-noisy-free} gives $(\mathrm{ev}_1\otimes\mathrm{ev}_1)T_{ab,h,C_1}\in\C(1\otimes1)$.
+By Lemma~\ref{lem:ax-free}(3) and Remark~\ref{rem:ax-coefficients}, for all nonempty $u,u'$, and hence for all $z_1,z_2\in\mathcal I$,
+\[
+ \sum_{v'}\Bigl\{\Tr\bigl(C_{1,v'}^*B_az_1(B)B_hz_2(B)B_b\bigr)+\Tr\bigl(C_{1,v'}B_a^*z_1(B^*)B_h^*z_2(B^*)B_b^*\bigr)\Bigr\}=0,\qquad B=B(v'),
+\]
+and therefore the same identity holds with $z_1(B)B_hz_2(B)$ and $z_1(B^*)B_h^*z_2(B^*)$ replaced by $z(B)$ and $z(B^*)$ for every $z\in\mathcal J_h$.
+Only the tuples $B(v'),B(v')^*$ occur here; they are pairwise inequivalent by Lemma~\ref{lem:ax-isolate}(1), and $B(v)_h\ne0$.
+Lemma~\ref{lem:ax-isolate}(3) gives $z\in\mathcal J_h$ with $z(B(v))=Y$ arbitrary and $z=0$ at all other tuples $B(v')$, $B(v')^*$.
+Hence $\Tr(C_{1,v}^*B_a(v)YB_b(v))=0$ for all $Y$ and $a,b$, and $C_{1,v}=0$ as in the proof of Lemma~\ref{lem:ax-exact}.
+Thus $C_1=0$ and $C=0$.
+\end{proof}
+\subsection{Proof of the proposition}
+
+\begin{proof}[Proof of Propositions~\ref{prop:ax-precise} and~\ref{prop:axial-detection}]
+At each $w_v$, either some noisy color has a nonzero coefficient, which is case~(1) of Proposition~\ref{prop:axial-detection}, or $w_v$ is exact.
+At an exact parameter, Lemma~\ref{lem:ax-forms}(1) shows that exactly one of the transversal, symmetric and skew cases occurs, and these are cases~(2), (3) and~(4) of Proposition~\ref{prop:axial-detection}, by the equivalence of the conditions for $B$ and $\widetilde B$ noted in the setting.
+In each case we verify the hypotheses of the transfer (T) of Remark~\ref{rem:ax-input} for a suitable linear family of tested corners and then apply (T).
+
+\emph{Noisy parameters.}
+Let $\mathbf R(v)$ be the retained inverse of $\mathbf L(v)=\mathbf P[B(v)](W)$ used at the step, with cutoff $t_v$, and fix a cutoff $t'>0$ which is not a singular value of $\mathbf P[B(v)](Y)$, and put $\mathbf R'(v):=\mathbf R_{t'}(\mathbf P[B(v)](Y))$.
+Since $Y$ is Hermitian, $\mathbf R'(v)^*$ is the retained inverse of $\mathbf P[B(v)^*](Y)$ with the same cutoff.
+For a test $C$ put $C_N:=P_0C+\delta^{-1}P_1C$; this is real-linear in $C$, and we apply (T) to the family $C\mapsto\mathfrak K_{C_N}$ on $\mathcal T:=\bigoplus_vM_{j_v}(\C)$.
+By Lemma~\ref{lem:ax-noisy}(1), $P_0$ and $P_1$ act componentwise.
+By Lemma~\ref{lem:ax-kernels}(1) and linearity, on $\Pi\times\Pi'$,
+\begin{multline*}
+ 2\mathfrak K_{ab,C_N}=\Bigl[F^{\mathbf R}_{ab,P_0C}(W)+\widetilde F^{\mathbf R}_{ab,P_0C}(Y)\Bigr]+\delta^{-1}\Bigl[F^{\mathbf R}_{ab,P_1C}(W)-F^{\mathbf R'}_{ab,P_1C}(Y)\Bigr]\\
+ +\delta^{-1}\Bigl[F^{\mathbf R'}_{ab,P_1C}(Y)+\widetilde F^{\mathbf R}_{ab,P_1C}(Y)\Bigr],
+\end{multline*}
+where $F^{\mathbf R'}(Y)$ uses $\mathbf R'(v)$ and $\mathbf R'(v)^*$.
+Since $P_1C\in\mathcal N$, Lemma~\ref{lem:ax-free}(2) shows that all nonempty-word coefficients of $\Phi_{ab,P_1C}$ vanish.
+Lemma~\ref{lem:ax-rational}, applied at $Z=Y$ to the pencils $\mathbf P[A](Y)$, $A\in\mathcal K_v$, with the retained inverses $\mathbf R'(v)$, $\mathbf R'(v)^*$, $\overline{\mathbf R(v)}$ and $\mathbf R(v)^{\mathsf T}$, shows that the last bracket is a scalar matrix up to rank at most $\sum_v4j_v\bigl(\kappa_{t'}(\mathbf P[B(v)](Y))+\kappa_{t_v}(\mathbf L(v))\bigr)$.
+A scalar matrix vanishes on $\Pi\times\Pi'$ because the panels are disjoint, and division by $\delta$ does not change ranks.
+By Lemma~\ref{lem:ax-difference} with $M_+=\mathbf P[B(v)](W)$, $M_-=\mathbf P[B(v)](Y)$, and its adjoint, the middle term equals
+\[
+ -2\,\overline{\gamma_a}\gamma_b\sum_v\Bigl\{\Tr\Bigl(C_{1,v}^*B_a\mathbf R\bigl(\textstyle\sum_hB_h\otimes H_h\bigr)\mathbf R'B_b\Bigr)+\Tr\Bigl(C_{1,v}B_a^*\mathbf R'^*\bigl(\textstyle\sum_hB_h^*\otimes H_h\bigr)\mathbf R^*B_b^*\Bigr)\Bigr\},
+ \qquad C_1:=P_1C,
+\]
+with $B=B(v)$, $\mathbf R=\mathbf R(v)$, $\mathbf R'=\mathbf R'(v)$, up to rank at most $\sum_v2j_v\bigl(\kappa_{t_v}(\mathbf L(v))+\kappa_{t'}(\mathbf P[B(v)](Y))\bigr)$.
+The real part of a matrix of rank $\rho$ has rank at most $2\rho$, and $\kappa_{t_v}(\mathbf L(v))=O(k_N)$ at the cuts used in the restoration.
+Thus $2\mathfrak K_{ab,C_N}$ is, up to rank $K_0(k_N+\kappa'_N)$, the real part of a comparison matrix of the form required in Remark~\ref{rem:ax-input}.
+Its free counterpart is $\Phi_{ab,P_0C}(s)+2\sum_h\bigl((\mathrm{ev}_1\otimes\mathrm{ev}_1)T_{ab,h,P_1C}\bigr)\#\mathrm h_h=2K_{ab}$, because $\Tr^\otimes(X,Q,X')\#\mathrm h=\Tr(X(Q\otimes\mathrm h)X')$ and both $\mathbf R$ and $\mathbf R'$ are replaced by the free inverse.
+By Lemma~\ref{lem:ax-noisy}(2) the hypothesis of (T) holds, and (T) gives the conclusion of Proposition~\ref{prop:nonaxial-detection} for the tests $C_N=P_0C+N^{1/2}P_1C$, $C$ a unit test, which is item~(1) of Proposition~\ref{prop:ax-precise}.
+
+For the tests $N^{1/2}C=\delta^{-1}C$ with $C$ a unit test, put $C':=\delta^{-1}P_0C+P_1C$.
+Then $C'_N=P_0C'+\delta^{-1}P_1C'=\delta^{-1}C$ and $\|C'\|^2=\delta^{-2}\|P_0C\|^2+\|P_1C\|^2\ge\|C\|^2=1$, since $\delta\le1$.
+In other words, the map $\delta^{-1}P_0+P_1$ from the scaled basis to the divided outputs has an inverse $\delta P_0+P_1$ of norm at most one.
+The corner tested by $\delta^{-1}C$ is $\|C'\|$ times the corner tested by $(C'/\|C'\|)_N$, so it has at least $\theta n$ singular values at least $c\|C'\|\ge c$ after the same rank removals.
+
+\emph{Transversal and symmetric parameters.}
+Let $\mathcal T:=\bigoplus_v\mathcal T_v$ as in Lemma~\ref{lem:ax-exact}(1).
+At a symmetric parameter we use the normalized old pencil $(S_v\otimes I)\mathbf L(v)$; by Lemma~\ref{lem:ax-forms}(4) the normalized outputs are complex symmetric for every retained inverse, including the top inverse at a strict cut.
+By Lemma~\ref{lem:ax-kernels}(1) and~(2), with $Y=W$ at exact parameters, $2\mathfrak K_{ab,C}=F^{\mathbf R}_{ab,C}(W)+\widetilde F^{\mathbf R}_{ab,C}(W)$ on $\Pi\times\Pi'$, where at symmetric parameters $\mathbf R(v)$ is the retained inverse of the normalized pencil multiplied on the right by $S_v\otimes I$, and tests $D_v$ on normalized outputs correspond to $C_v=S_v^*D_v$.
+This is a comparison matrix as in Remark~\ref{rem:ax-input} with $\mathcal D=\C1$, and its free counterpart is $\Phi_{ab,C}(s)$, since the free inverse of $(S_v\otimes1)\mathbf P[B(v)](s)$ multiplied by $S_v\otimes1$ is $G[B(v)](s)$.
+Lemma~\ref{lem:ax-exact}(1) verifies the hypothesis of (T), which gives item~(2) of Proposition~\ref{prop:ax-precise}, with complex symmetric tests $D_v$ at symmetric parameters.
+
+\emph{Skew parameters.}
+By Lemma~\ref{lem:ax-forms}(1) each $j_v$ is even, so every prefix pencil has even size $j_vm$, and by Lemma~\ref{lem:ax-forms}(2) the normalized prefix pencils are skew-symmetric.
+Lemma~\ref{lem:ax-skew} shows that their singular values have even multiplicities, and Lemma~\ref{lem:ax-forms}(4) gives the shape of the normalized output of two new sites.
+By Lemma~\ref{lem:ax-kernels}(3), the corner of the cross outputs $K(v)$ tested by $D=(D_v)_v$ is, on $\Pi\times\Pi'$, one half of $\Psi^{\mathbf R}_{ab,C}(W)$ with $C_v=S_v^*D_v$ and $\mathbf R(v)$ the retained inverse of the normalized pencil multiplied by $S_v\otimes I$.
+Its free counterpart is $\frac12\Psi_{ab,C}(s)$.
+Since $D\mapsto(S_v^*D_v)_v$ is a real-linear bijection of $\bigoplus_vM_{j_v}(\C)$, Lemma~\ref{lem:ax-exact}(2) verifies the hypothesis of (T) for all tests $D$, and (T) gives item~(3) of Proposition~\ref{prop:ax-precise}.
+\end{proof}
+
+\begin{remark}\label{rem:ax-scope}
+The algebraic statements used above, namely the free-field lemmas, the isolation of the selected blocks, the forms, the finite kernel formulas, the rank identities and the nondegeneracy at noisy and exact parameters, are proved completely in this appendix.
+The analytic comparison of the finite corners with their free counterparts, including the exponential bounds on good old histories and the control of $\kappa'_N$, is the transfer (T), proved in Section~\ref{subsec:ax-transfer} by the method of Appendix~\ref{app:detection}, with the independent diagonal entries as additional vertex labels at noisy parameters.
+\end{remark}
+
+\subsection{Proof of the transfer}\label{subsec:ax-transfer}
+
+In the setting of (T) only axial colors occur in the pencils.
+For a noisy color $h$ let $\nu_h$ be the law of $\zeta_h$, and put $\nu:=\bigotimes_h\nu_h$ on $\Omega:=\R^{\{h\text{ noisy}\}}$, with $\Omega$ a point if there is no noisy color.
+
+\emph{The enlarged ordered model.}
+Let $\mathsf X':=\mathsf X\times\Omega$ with $\mu':=\mu\otimes\nu$, where $\mathsf X$ and $\mu$ are as in Appendix~\ref{app:detection}.
+Repeat the construction of the ordered model with $\mathsf X'$ in place of $\mathsf X$: the letter functions $\psi_a$ depend only on the slow times, $D':=L^\infty(\mathsf X')$ acts at the left vertex, and $\mathfrak M'$, $\tau'$, $S_a$ are defined as before.
+Let $\mathcal D_\zeta\subset D'$ consist of the functions of the $\Omega$-coordinate, and let $\mathrm h_h$ be multiplication by the $h$-th coordinate of $\Omega$, affiliated with $\mathcal D_\zeta$.
+The proofs of Lemmas~\ref{lem:det-fock-moments}, \ref{lem:det-free}, \ref{lem:det-wick} and~\ref{lem:det-slow} use only that the letters depend on slow times alone and that $\mu'$ is a probability measure invariant under permutations of the fast labels, so they hold verbatim for $\mathsf X'$, with $D'$ in place of $D$ and $\mathfrak M'_0:=W^*(D'_{\mathrm{slow}}\cup\mathcal A)$, where $D'_{\mathrm{slow}}$ consists of the functions of the slow time and the $\Omega$-coordinate.
+For axial colors $\widetilde S_a=\rho_aS_a=\epsilon_aS_a$ by Lemma~\ref{lem:det-free}, so $\widetilde{\mathcal A}=\mathcal A$.
+In particular $\mathcal A$ is free from $D'$ in $(\mathfrak M',\tau')$, and the $\mathrm h_h$ are independent with laws $\nu_h$.
+
+\begin{lemma}\label{lem:ax-tree}
+Let $Z_a$ be as in Lemma~\ref{lem:det-tree} for the axial colors, let $K>0$, and let $H^K_h:=\operatorname{diag}(\zeta_{h,i}1_{|\zeta_{h,i}|\le K})_{i\le n}$ with independent $\zeta_{h,i}\sim\nu_h$, independent of $Z$.
+Let $\Delta_k:=\operatorname{diag}\bigl(g_k(i/n,i\bmod P)\prod_h(\zeta_{h,i}1_{|\zeta_{h,i}|\le K})^{r_{k,h}}\bigr)_{i\le n}$ with $g_k(\cdot,p)$ continuous and integers $r_{k,h}\ge0$, and let $g'_k$ be the corresponding function on $\mathsf X'$.
+Then $\E\,n^{-1}\Tr(\Delta_0Y_1\Delta_1\cdots Y_m\Delta_m)\to\tau'(g'_0Y^\infty_1g'_1\cdots Y^\infty_mg'_m)$, with $Y_k,Y^\infty_k$ as in Lemma~\ref{lem:det-tree} and $\nu$ replaced by the law of the truncated variables.
+The same holds for noncommutative polynomials and matrices of them, as after Lemma~\ref{lem:det-tree}.
+\end{lemma}
+
+\begin{proof}
+Condition on all $\zeta_{h,i}$; they are independent of $Z$, and the diagonal letters are bounded by $\|g\|\max(1,K)^{r}$ with $r:=\max_k\sum_hr_{k,h}$.
+Steps 1--3 of the proof of Lemma~\ref{lem:det-tree} apply to the conditional expectation with this bound, and the lower order terms are $O(n^{-1/2})$ uniformly in the conditioning.
+In the leading terms the indices $\lambda(V)$, $V\in V_\pi$, are distinct, so after taking the expectation over the $\zeta_{h,i}$ the diagonal factors at different classes are independent with the truncated law, and the leading part equals the expression of Step~3 with $\Phi_\pi(x(\lambda))$ replaced by $\overline\Phi_\pi(x(\lambda)):=\int\Phi_\pi(x(\lambda),\varsigma)\dd\nu_K^{\otimes V_\pi}(\varsigma)$, where $\Phi_\pi(\cdot,\varsigma)$ is the integrand of \eqref{eq:det-moment} on $\mathsf X'$.
+For fixed $\varsigma$ the function $\Phi_\pi(\cdot,\varsigma)$ has the continuity properties used in Step~4 with constants uniform in $\varsigma$, so $\overline\Phi_\pi$ has them too, and Step~4 gives convergence to $\int\Phi_\pi\dd\mu'^{\otimes V_\pi}$, which is the right side by Lemma~\ref{lem:det-fock-moments} on $\mathsf X'$.
+\end{proof}
+
+\begin{lemma}\label{lem:ax-intersection}
+$E_{D'}$ maps $W^*(\mathcal A\cup\mathcal D_\zeta)$ into $\mathcal D_\zeta$.
+Consequently, every selfadjoint operator affiliated with both $D'$ and $W^*(\mathcal A\cup\mathcal D_\zeta)$ is affiliated with $\mathcal D_\zeta$.
+\end{lemma}
+
+\begin{proof}
+Let $x:=d_0S_{a_1}d_1\cdots S_{a_m}d_m$ with $d_k\in\mathcal D_\zeta$, and $g\in D'$.
+By traciality and \cite[Theorem~14.4]{NS06}, applied to the family $(S_a)$, which is free from $D'$, $\tau'(gx)=\sum_{\pi\in NC(m)}\kappa_\pi[S_{a_1},\ldots,S_{a_m}]\,\tau'_{K(\pi)}[d_1,\ldots,d_{m-1},d_mgd_0]$.
+In each term the block of the Kreweras complement containing the last position contributes $\tau'(g\prod_{k\in B_0}d_k)$ and the other blocks contribute scalars, with $\prod_{k\in B_0}d_k\in\mathcal D_\zeta$ because $D'$ is commutative.
+Hence $\tau'(gx)=\tau'(gy)$ for some $y\in\mathcal D_\zeta$ independent of $g$, so $E_{D'}(x)=y$.
+By linearity and normality, $E_{D'}(W^*(\mathcal A\cup\mathcal D_\zeta))\subset\mathcal D_\zeta$.
+If $X$ is selfadjoint and affiliated with both algebras, its resolvent $R:=(X-i)^{-1}$ lies in both, so $R=E_{D'}(R)\in\mathcal D_\zeta$ and $X=i+R^{-1}$ is affiliated with $\mathcal D_\zeta$.
+\end{proof}
+
+\begin{proof}[Proof of (T)]
+Let $\Theta$ be the trace-preserving normal $*$-isomorphism from $W^*(s)*\mathcal D$ onto $W^*(\mathcal A\cup\mathcal D_\zeta)$ with $\Theta(s_a)=S_a$ and $\Theta(\mathrm h_h)=\mathrm h_h$; it exists because in both algebras the semicircular family is free from the commutative algebra generated by independent variables with laws $\nu_h$, and it extends to affiliated operators.
+For each test $C$ and colors $a,b$ let $\mathcal R'_{ab,C}:=\Theta(\kappa_{ab,C})$; by construction of the free counterpart, with the companion field $(\epsilon_aS_a)_a=(\widetilde S_a)_a$, this is the counterpart of $\mathfrak K_{ab,C}$ in the enlarged ordered model, in the sense that the finite comparison matrix and $\mathcal R'_{ab,C}$ are given by the same rational expression in $(W^\circ,\overline{W^\circ},H)$ and $(S,\widetilde S,\mathrm h)$, with $e_p$ for the indicator of the panel $\Pi_p$.
+
+\emph{Model nondegeneracy.}
+Let $C\ne0$ and $p\ne p'$, and suppose $e_p\mathcal R'_{ab,C}e_{p'}=0$ for all $a,b$.
+Lemma~\ref{lem:det-slow} on $\mathsf X'$ gives $\mathcal R'_{ab,C}\in U(D'_{\mathrm{slow}})$, and Lemma~\ref{lem:ax-intersection}, applied to its selfadjoint and skew-adjoint parts, gives $\mathcal R'_{ab,C}\in U(\mathcal D_\zeta)$.
+Then $\kappa_{ab,C}=\Theta^{-1}(\mathcal R'_{ab,C})$ is affiliated with $\mathcal D$ for all $a,b$, contrary to the hypothesis of (T).
+Hence for every unit test $C$ and every ordered pair $p\ne p'$ there are $a,b$ with $T:=e_p\mathcal R'_{ab,C}e_{p'}\ne0$.
+
+\emph{Model margins.}
+Exactly as in the proof of Lemma~\ref{lem:det-model-margin}, using that every pencil $\mathbf P[A](S)$ with $A$ among the four reflections is injective by Lemma~\ref{lem:det-taylor}, we obtain $c_*,m_*>0$ and regularization parameters $\delta_*,\eta_*$ such that the model counterpart with all free inverses replaced by $G_{\eta_*}(L):=(L^*L+\eta_*^2)^{-1}L^*$ has at least $\frac34m_*$ of its trace above $3c_*$, and the total free mass of the pencils below $2\delta_*$ is at most $m_*/8$ times a fixed constant.
+Replacing $\mathrm h_h$ by its truncation at $K$ changes the model counterpart by rank at most a constant times $\max_h\nu_h(|x|>K)$, which is at most $m_*/16$ for large $K$; by Lemma~\ref{lem:det-count} the truncated model keeps at least $\frac58m_*$ of its trace above $3c_*$.
+By compactness of the unit sphere of tests, finitely many such data cover all unit tests and ordered pairs, as in the proof of Proposition~\ref{prop:det-main}.
+
+\emph{Expected counts.}
+The proof of Lemma~\ref{lem:det-expectation} applies with the following changes.
+The comparison matrix is a finite real-linear combination of traces of products of at most two regularized inverses of pencils at $W$ or $Y$, possibly with a factor $Q\otimes H_h$ between them and fixed channel matrices.
+In Step~1 the off-diagonal entries are truncated by Lemma~\ref{lem:det-truncation}, $H_h$ is replaced by $H^K_h$ at the cost of rank at most $\#\{i:|\zeta_{h,i}|>K\}$, and the terms $\pm\delta H^K_h$ in the pencils at $W$ and $Y$ have norm at most $N^{-1/2}K$ and are removed at a vanishing norm cost; the diagonals of the remaining colors are removed at the Hilbert--Schmidt cost \eqref{eq:det-trunc-hs}.
+In Step~2 each regularized inverse is approximated in norm by $L^*\mathsf q(LL^*)$ on the event $\mathcal O_N$, and the products with the bounded $H^K_h$ are approximated accordingly.
+In Step~3 the moments of the resulting polynomial matrices converge by Lemma~\ref{lem:ax-tree}.
+The expected number of rows $i$ with $|\zeta_{h,i}|>K$ is at most $n\max_h\nu_h(|x|>K)$.
+This gives the analogues of both inequalities of Lemma~\ref{lem:det-expectation}, the second one for the pencils at $W$ and at $Y$.
+
+\emph{Concentration and conclusion.}
+Changing the entries of one site changes each pencil by rank at most $2j_v$, its regularized inverse by rank at most $6j_v$, and $H_h$ by rank at most one, so each comparison matrix changes by bounded rank and the counts of its singular values above a threshold, and of small singular values of the pencils, change by bounded amounts.
+Lemma~\ref{lem:det-concentration} over the independent site groups $X_i$, which include the diagonal entries, gives exponential concentration of these counts.
+The final assembly is that of the proof of Proposition~\ref{prop:det-main}: the actual retained inverses differ from the regularized ones by rank at most the number of singular values below $\delta_*$ plus norm at most $\eta_*^2\delta_*^{-3}$; the truncation of $H_h$ and the rank $K_0(k_N+\kappa'_N)$ of the representation are removed by Weyl's inequalities.
+The count of small singular values of the pencils at $Y$ below a cutoff $t'\le\delta_*$ is at most a fixed multiple of the free mass below $2t'$ plus $s n$, outside $Ce^{-cN}$, which gives $\kappa'_N\le\eta n$ for suitable $t'$, and $\theta,c$ do not depend on $\eta$.
+\end{proof}

@@ -1,0 +1,74 @@
+\section{Restoring the omitted sites}\label{sec:restoration}
+
+Fix a disk $D$ and a block selected at each tested parameter as in Section~\ref{sec:detection}.
+We use the parameters of Section~\ref{sec:trims}.
+Before any entry connecting an omitted site to an old site is drawn, we observe all diagonal entries of the omitted sites and all entries among the omitted sites; these \emph{internal} data are independent of the entries connecting omitted and old sites.
+The omitted sites are divided into forty \emph{groups} of $4H+4$ sites each.
+For each group $g$ we fix an \emph{order} $o_g$ of all omitted sites that begins with the sites of group $g$; the remaining sites are taken in a fixed order, in consecutive pairs when the selected block has a skew form.
+
+\subsection{The initial step}
+
+In cases (3) and (4) of Proposition~\ref{prop:axial-detection} let $S$ be the intertwiner there, normalized by $\|S\|=1$; in all other cases put $S:=I_j$.
+The \emph{gap pencil} on a set $I$ of sites is $(S\otimes I_{|I|})$ times the pencil on $I$, and $\widehat{\mathbf L}_n:=(S\otimes I_n)\mathbf L_n$.
+In cases (3) and (4) the gap pencil is symmetric or skew-symmetric, respectively.
+Let $s_1\le s_2\le\cdots\le s_{jn}$ denote the singular values of $\widehat{\mathbf L}_n$.
+For a fixed constant $A$, let $r\le2H$ be the largest index with $s_r<N^{-AH}s_{r+1}$, or $r=0$ if there is none.
+The index $r$ depends only on the old pencil.
+In the order $o_g$ we restore the first $r$ sites of group $g$ simultaneously, in consecutive pairs in case (4), where $r$ is even (Lemma~\ref{lem:in-even}).
+The \emph{determinant after the initial step} in the order $o_g$ is the determinant of the gap pencil on the old sites and these $r$ sites.
+The product of the singular values above the gap satisfies
+\begin{equation}\label{eq:gap-product}
+ \prod_{k>r}s_k\ \ge\ \pi_{jn-2H}(\mathbf L_n)\,\min\bigl(1,\sigma_{jn-2H}(\mathbf L_n)\bigr)^{2H}\exp(-CAH^3\log N).
+\end{equation}
+
+\begin{proposition}\label{prop:initial}
+There are $A$ and $C$ such that, for every tested parameter and selected block, conditionally on a good old history and on the internal data, the probability that, for all forty orders, the modulus of the determinant after the initial step is below $N^{-CH^2}\prod_{k>r}s_k$ is at most $n^{-5/2+o(1)}$.
+Moreover, if for some order $o_g$ this modulus is at least $N^{-CH^2}\prod_{k>r}s_k$, then the pencil on the old sites and the first $r$ sites of group $g$ satisfies
+\begin{equation}\label{eq:initial-converted}
+ \bigl|\det\mathbf L_{[n]\cup R_g}\bigr|\ \ge\ N^{-CH^2-3AH^3}\,\pi_{jn-2H}(\mathbf L_n)\,\min\bigl(1,\sigma_{jn-2H}(\mathbf L_n)\bigr)^{2H}.
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+See Appendix~\ref{app:initial}, where the good old history is specified by conditions (G1)--(G3).
+\end{proof}
+
+\subsection{Regular steps}
+
+After the initial step, the remaining omitted sites are restored one at a time in the chosen order, or in pairs in the skew case.
+A regular step is \emph{bad} for a parameter if its incoming determinant is nonzero and the ratio \eqref{eq:schur-ratio} has modulus below $N^{-4q-4}$.
+
+\begin{proposition}\label{prop:regular}
+There is $c>0$ with the following property.
+Let $w_1,\ldots,w_k$ satisfy the conclusions of Corollary~\ref{cor:generic-tuples} and lie in a set of tuples on which the constants of Section~\ref{sec:detection} are uniform.
+Suppose that at one regular step $k$ of these parameters are tested, with selected blocks of the same size $j$ and the same case of Proposition~\ref{prop:axial-detection}.
+Conditionally on a good history before this step,
+\[
+ \Pr(\text{the step is bad at all }k\text{ parameters})\le Cn^{-k/2^{4j+1}}+Ce^{-cn}.
+\]
+For one site at a time the exponent $k/2^{2j+1}$ holds.
+\end{proposition}
+
+\begin{proof}
+See Appendix~\ref{app:regular}, where the good history is specified by conditions (H1)--(H3).
+\end{proof}
+
+\subsection{The lower bound at a successful parameter}
+
+\begin{proposition}\label{prop:successful-node}
+Let $w$ be a parameter such that, for every nonzero block $b$ at $w$, the old pencil is regular, some order has a successful initial step, and no regular step of that order is bad.
+Then for every nonzero block,
+\[
+ \ell_{N,b}(w)\ \ge\ \frac1N\log\pi_{j_bn-2H}\bigl(\mathbf L^{(b)}_n(w)\bigr)-\frac{2H}N\log^-\sigma_{j_bn-2H}\bigl(\mathbf L^{(b)}_n(w)\bigr)-C\frac{(H^3+k_N)\log N}N .
+\]
+\end{proposition}
+
+\begin{proof}
+The determinant of the full pencil is the determinant of the pencil after the initial step times the product of the regular ratios along the chosen order.
+By \eqref{eq:initial-converted} and the bound $N^{-4q-4}$ for each of the at most $k_N$ regular ratios,
+\[
+ \log|\det\mathbf L^{(b)}_N(w)|\ge\log\pi_{j_bn-2H}-2H\log^-\sigma_{j_bn-2H}-(CH^2+3AH^3)\log N-(4q+4)k_N\log N ,
+\]
+where $\pi$ and $\sigma$ refer to $\mathbf L^{(b)}_n(w)$.
+The finite determinant factorization of Corollary~\ref{cor:block-sum} is exact in every order, so different blocks may use different orders.
+\end{proof}

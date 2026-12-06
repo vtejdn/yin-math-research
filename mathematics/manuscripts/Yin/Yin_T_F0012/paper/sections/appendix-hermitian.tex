@@ -1,0 +1,535 @@
+\section{Proof of Proposition~\ref{prop:hermitian}}\label{app:hermitian}
+
+Throughout this appendix we work in the model of Section~\ref{subsec:model}, and we fix $P$, a coupling and $\delta>0$.
+The argument uses only the finite second moments of $\xi_a$ and $\zeta_a$.
+It combines expected weak convergence, obtained by truncation and rank inequalities from the bounded-entry case, with a polynomial tail bound for singular values and a bounded-differences inequality over independent row blocks.
+
+\subsection{Notation and the self-adjoint reformulation}
+
+For fixed $N$ we write the entries of $W^{(N)}$ as
+\[
+ (W_a^{(N)})_{kl}=N^{-1/2}\xi_{a,kl}\quad(k<l),
+ \qquad
+ (W_a^{(N)})_{kk}=N^{-1/2}\zeta_{a,k},
+\]
+where the variables $\xi_{a,kl}$, $1\le k<l\le N$, and $\zeta_{a,k}$, $1\le k\le N$, $a=1,\ldots,d$, are independent, $\xi_{a,kl}$ has the law of $\xi_a$, and $\zeta_{a,k}$ has the law of $\zeta_a$.
+Their dependence on $N$ is suppressed.
+Put
+\[
+ m_2:=\max_{1\le a\le d}\max\bigl(1,\E\zeta_a^2\bigr)<\infty .
+\]
+On $N\times N$ matrices, $\tr:=N^{-1}\Tr$.
+For a Hermitian $n\times n$ matrix $B$ with eigenvalues $\lambda_1(B)\ge\cdots\ge\lambda_n(B)$ let $\mu_B:=n^{-1}\sum_i\delta_{\lambda_i(B)}$ and $F_B(x):=\mu_B((-\infty,x])$.
+For a square matrix $B$ and $t\ge0$ let $\kappa(B,t):=\#\{k:\sigma_k(B)>t\}$.
+
+The algebra $\C\langle x_1,\ldots,x_d\rangle$ carries the antilinear involution that fixes each $x_a$ and reverses words; we write $m^*$ for the reversed word of a word $m$.
+For every $d$-tuple $X$ of Hermitian matrices and every polynomial $R$ we have $R^*(X)=R(X)^*$, and likewise $R^*(s_1,\ldots,s_d)=R(s_1,\ldots,s_d)^*$ in $\M$.
+For $w\in\C$ put
+\[
+ Q_w:=(P-w)^*(P-w)\in\C\langle x_1,\ldots,x_d\rangle .
+\]
+It is self-adjoint, so $Q_w(X)$ is Hermitian and positive semidefinite for every Hermitian tuple $X$.
+Let $\mathcal W_P$ be the set consisting of the empty word and the words that occur in $P$ with nonzero coefficient, put $\mathcal S_P:=\{m^*m':m,m'\in\mathcal W_P\}$, and let
+\[
+ C_P:=\sum_{m\in\mathcal S_P}|m|,
+\]
+where $|m|$ is the length of $m$.
+Every $Q_w$ is a linear combination of words in $\mathcal S_P$, and $\mathcal S_P$ and $C_P$ do not depend on $w$.
+
+For a $d$-tuple $X$ of $N\times N$ Hermitian matrices put $\nu_{N,w}(X):=\mu_{Q_w(X)}$.
+Since $Q_w(W^{(N)})=(P_N-w)^*(P_N-w)$,
+\[
+ \nu_{N,w}(W^{(N)})=\frac1N\sum_{k=1}^N\delta_{\sigma_k(P_N-w)^2}.
+\]
+Let $\nu_w$ be the distribution of the positive element $Q_w(s_1,\ldots,s_d)=|p-w|^2$ with respect to $\tau$, that is, the unique Borel probability measure on $\R$ with $\tau(g(|p-w|^2))=\int g\dd\nu_w$ for every continuous $g$.
+It is supported in $[0,(\|p\|+|w|)^2]$, and $\int x^k\dd\nu_w(x)=\tau(Q_w(s_1,\ldots,s_d)^k)$ for every $k\ge0$.
+
+Define the continuous nondecreasing function
+\[
+ h_\delta(x):=\tfrac12\log\max(\delta^2,x)\quad(x\ge0),
+ \qquad
+ h_\delta(x):=\log\delta\quad(x<0).
+\]
+Since $h_\delta(\sigma^2)=\log\max(\delta,\sigma)$ for $\sigma\ge0$, functional calculus gives
+\begin{equation}\label{eq:herm-potentials}
+ u_{N,\delta}(w)=\int h_\delta\dd\nu_{N,w}(W^{(N)}),
+ \qquad
+ u_\delta(w)=\int h_\delta\dd\nu_w .
+\end{equation}
+
+If $P=c$ is constant, then $P_N=cI_N$ and $p=c\cdot1$, so $u_{N,\delta}(w)=\log\max(\delta,|c-w|)=u_\delta(w)$ for all $N$ and $w$, and Proposition~\ref{prop:hermitian} holds trivially.
+Henceforth $q:=\deg P\ge1$.
+We write $P=c_\emptyset+\sum_{m\in\mathcal W_P^+}c_mm$, where $\mathcal W_P^+$ is the nonempty set of nonempty words with nonzero coefficient, and put $K:=\#\mathcal W_P^+$ and $c_*:=\max_{m\in\mathcal W_P^+}|c_m|$.
+
+\subsection{Rank and singular-value inequalities}
+
+\begin{lemma}\label{lem:herm-rank}
+Let $X=(X_1,\ldots,X_d)$ and $Y=(Y_1,\ldots,Y_d)$ be $d$-tuples of $N\times N$ matrices, and let $R$ be a linear combination of words in a finite set $\mathcal S$.
+Then
+\[
+ \rank\bigl(R(X)-R(Y)\bigr)\le\Bigl(\sum_{m\in\mathcal S}|m|\Bigr)\sum_{a=1}^d\rank(X_a-Y_a).
+\]
+In particular $\rank(Q_w(X)-Q_w(Y))\le C_P\sum_a\rank(X_a-Y_a)$ for every $w\in\C$.
+\end{lemma}
+
+\begin{proof}
+For a word $m=x_{a_1}\cdots x_{a_k}$ we have the telescoping identity
+\[
+ m(X)-m(Y)=\sum_{l=1}^kX_{a_1}\cdots X_{a_{l-1}}(X_{a_l}-Y_{a_l})Y_{a_{l+1}}\cdots Y_{a_k}.
+\]
+Since $\rank(BCE)\le\rank C$ and the rank is subadditive, $\rank(m(X)-m(Y))\le\sum_{l=1}^k\rank(X_{a_l}-Y_{a_l})\le|m|\sum_a\rank(X_a-Y_a)$.
+Multiplying by scalar coefficients does not increase the rank, and summing over $m\in\mathcal S$ gives the claim.
+\end{proof}
+
+\begin{lemma}\label{lem:herm-count}
+Let $B$ and $C$ be Hermitian $n\times n$ matrices.
+\begin{enumerate}
+\item $\sup_{x\in\R}|F_B(x)-F_C(x)|\le\rank(B-C)/n$.
+\item For every bounded continuous nondecreasing $g\colon\R\to\R$,
+\[
+ \Bigl|\int g\dd\mu_B-\int g\dd\mu_C\Bigr|\le\Bigl(\sup g-\inf g\Bigr)\frac{\rank(B-C)}n .
+\]
+\item For every real $f\in C_c^1(\R)$,
+\[
+ \Bigl|\int f\dd\mu_B-\int f\dd\mu_C\Bigr|\le\min\Bigl(\|f'\|_{L^1}\frac{\rank(B-C)}n,\ \|f'\|_\infty\|B-C\|\Bigr).
+\]
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For $x\in\R$ let $k_B(x):=\#\{i:\lambda_i(B)>x\}$.
+We claim that $k_B(x)$ is the largest dimension of a subspace $S$ with $\langle Bv,v\rangle>x\|v\|^2$ for all nonzero $v\in S$.
+The span of the eigenvectors of $B$ with eigenvalues greater than $x$ is such a subspace.
+Conversely, a subspace of dimension greater than $k_B(x)$ meets the span of the eigenvectors with eigenvalues at most $x$, of dimension $n-k_B(x)$, in a nonzero vector $v$, and $\langle Bv,v\rangle\le x\|v\|^2$ for that $v$.
+Let $r:=\rank(B-C)$ and $V:=\ker(B-C)$, so that $\dim V\ge n-r$.
+If $S$ is optimal for $B$, then $S\cap V$ has dimension at least $k_B(x)-r$, and $\langle Cv,v\rangle=\langle Bv,v\rangle>x\|v\|^2$ for nonzero $v\in S\cap V$.
+Hence $k_C(x)\ge k_B(x)-r$, and by symmetry $|k_B(x)-k_C(x)|\le r$.
+Since $F_B=1-k_B/n$, this proves (1).
+
+For (2), let $g(-\infty):=\lim_{x\to-\infty}g(x)$ and let $dg$ be the finite Lebesgue--Stieltjes measure of $g$, which has no atoms because $g$ is continuous.
+Then $g(x)-g(-\infty)=\int\mathbf 1\{t<x\}\dd g(t)$, and Fubini's theorem gives
+\[
+ \int g\dd\mu_B-g(-\infty)=\int\bigl(1-F_B(t)\bigr)\dd g(t).
+\]
+Subtracting the same identity for $C$ and using (1) gives (2), since the total mass of $dg$ is $\sup g-\inf g$.
+
+For the first bound in (3), write $f=f_1-f_2$ with $f_1(x):=\int_{-\infty}^x(f')^+$ and $f_2(x):=\int_{-\infty}^x(f')^-$.
+Both are bounded, continuous and nondecreasing, and their oscillations add up to $\|f'\|_{L^1}$, so (2) applies.
+For the second bound, the min-max principle gives $|\lambda_i(B)-\lambda_i(C)|\le\|B-C\|$ for every $i$, and $|f(\lambda)-f(\lambda')|\le\|f'\|_\infty|\lambda-\lambda'|$.
+\end{proof}
+
+\begin{lemma}\label{lem:herm-singular}
+Let $B,B_1,B_2,C$ be $N\times N$ matrices and $t,t_1,t_2\ge0$.
+\begin{enumerate}
+\item $\kappa(B_1B_2,t_1t_2)\le\kappa(B_1,t_1)+\kappa(B_2,t_2)$ and $\kappa(B_1+B_2,t_1+t_2)\le\kappa(B_1,t_1)+\kappa(B_2,t_2)$.
+\item $|\sigma_k(B)-\sigma_k(C)|\le\|B-C\|$ for every $k$.
+\item If $B$ is Hermitian and $t>0$, then $\kappa(B,t)\le t^{-2}\Tr B^2$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+We first show that $\kappa(B,t)$ is the smallest codimension of a subspace $S\subset\C^N$ with $\|Bv\|\le t\|v\|$ for all $v\in S$.
+Let $v_1,\ldots,v_N$ be orthonormal right singular vectors with $\|Bv\|^2=\sum_k\sigma_k(B)^2|\langle v,v_k\rangle|^2$.
+The span of the $v_k$ with $\sigma_k(B)\le t$ has codimension $\kappa(B,t)$ and the required property.
+If $S$ has the property and codimension less than $\kappa(B,t)$, then $S$ contains a nonzero $v$ in the span of the $v_k$ with $\sigma_k(B)>t$, and for it $\|Bv\|>t\|v\|$, a contradiction.
+
+For the product in (1), let $S_1,S_2$ be optimal subspaces for $(B_1,t_1)$ and $(B_2,t_2)$.
+The subspace $S:=S_2\cap B_2^{-1}(S_1)$ has codimension at most $\kappa(B_2,t_2)+\kappa(B_1,t_1)$, because a linear inverse image does not increase codimension.
+For $v\in S$, $\|B_1B_2v\|\le t_1\|B_2v\|\le t_1t_2\|v\|$.
+For the sum, $S_1\cap S_2$ has codimension at most $\kappa(B_1,t_1)+\kappa(B_2,t_2)$, and $\|(B_1+B_2)v\|\le(t_1+t_2)\|v\|$ on it.
+
+For (2), the min-max principle for $B^*B$ gives $\sigma_k(B)=\max_{\dim S=k}\min_{v\in S,\|v\|=1}\|Bv\|$.
+Since $\|Bv\|\ge\|Cv\|-\|B-C\|$ for unit vectors $v$, we get $\sigma_k(B)\ge\sigma_k(C)-\|B-C\|$, and the claim follows by symmetry.
+
+For (3), the singular values of $B$ are the moduli of its eigenvalues, so $t^2\kappa(B,t)\le\sum_i\lambda_i(B)^2=\Tr B^2$.
+\end{proof}
+
+\subsection{A singular-value tail from second moments}
+
+\begin{lemma}\label{lem:herm-tail}
+Fix $r>0$.
+There are constants $t_0\ge1$ and $C_{\mathrm{tail}}<\infty$, depending only on $P$, $d$, $r$ and $m_2$, with the following property.
+Let $X$ be a random $d$-tuple of $N\times N$ Hermitian matrices, for any $N\ge1$, such that $\E\tr X_a^2\le m_2$ for every $a$.
+Then for every $w\in\C$ with $|w|\le r$ and every $t\ge t_0$,
+\begin{equation}\label{eq:herm-tail}
+ \E\frac{\kappa(P(X)-w,t)}N\le C_{\mathrm{tail}}t^{-2/q},
+\end{equation}
+and for every $T\ge t_0$,
+\begin{equation}\label{eq:herm-pos-ui}
+ \E\frac1N\sum_{k=1}^N\log\sigma_k(P(X)-w)\,\mathbf 1\{\sigma_k(P(X)-w)>T\}\le C_{\mathrm{tail}}\Bigl(\log T+\frac q2\Bigr)T^{-2/q}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Let $s\ge1$.
+For a word $m=x_{a_1}\cdots x_{a_k}\in\mathcal W_P^+$, so that $1\le k\le q$ and $s^k\le s^q$, Lemma~\ref{lem:herm-singular}(1) applied $k-1$ times gives
+\[
+ \kappa\bigl(m(X),s^q\bigr)\le\kappa\bigl(m(X),s^k\bigr)\le\sum_{l=1}^k\kappa(X_{a_l},s)\le q\sum_{a=1}^d\kappa(X_a,s).
+\]
+Since $|c_m|\le c_*$, also $\kappa(c_mm(X),c_*s^q)\le\kappa(m(X),s^q)$.
+The constant term satisfies $\kappa((c_\emptyset-w)I_N,|c_\emptyset|+r)=0$ when $|w|\le r$.
+Writing $P(X)-w$ as the sum of these $K+1$ terms, the sum rule in Lemma~\ref{lem:herm-singular}(1) gives
+\[
+ \kappa\bigl(P(X)-w,\,Kc_*s^q+|c_\emptyset|+r\bigr)\le Kq\sum_{a=1}^d\kappa(X_a,s).
+\]
+By Lemma~\ref{lem:herm-singular}(3), $\E\kappa(X_a,s)/N\le s^{-2}\E\tr X_a^2\le m_2s^{-2}$.
+
+Put $t_0:=2(Kc_*+|c_\emptyset|+r+1)$, let $t\ge t_0$, and choose $s:=(t/(2Kc_*))^{1/q}\ge1$.
+Then $Kc_*s^q+|c_\emptyset|+r\le t$, and since $\kappa(B,\cdot)$ is nonincreasing,
+\[
+ \E\frac{\kappa(P(X)-w,t)}N\le Kqd\,m_2\,s^{-2}=Kqd\,m_2(2Kc_*)^{2/q}\,t^{-2/q}.
+\]
+This proves \eqref{eq:herm-tail} with $C_{\mathrm{tail}}:=Kqd\,m_2(2Kc_*)^{2/q}$.
+
+For \eqref{eq:herm-pos-ui}, write $\sigma_k:=\sigma_k(P(X)-w)$ and $\kappa(t):=\kappa(P(X)-w,t)$.
+For $T\ge t_0\ge1$,
+\[
+ \sum_k\log\sigma_k\,\mathbf 1\{\sigma_k>T\}=\sum_k\Bigl(\log T+\int_T^\infty\mathbf 1\{\sigma_k>t\}\frac{dt}t\Bigr)\mathbf 1\{\sigma_k>T\}=\kappa(T)\log T+\int_T^\infty\kappa(t)\frac{dt}t .
+\]
+Taking expectations with Tonelli's theorem and using \eqref{eq:herm-tail} gives the bound $C_{\mathrm{tail}}(T^{-2/q}\log T+\int_T^\infty t^{-1-2/q}dt)$, which is \eqref{eq:herm-pos-ui}.
+\end{proof}
+
+For $X=W^{(N)}$ the hypothesis of Lemma~\ref{lem:herm-tail} holds, since
+\begin{equation}\label{eq:herm-second-moment}
+ \E\tr(W_a^{(N)})^2=\frac1N\sum_{k,l}\E|(W_a^{(N)})_{kl}|^2=\frac{N-1}N+\frac{\E\zeta_a^2}N\le m_2 .
+\end{equation}
+
+\subsection{Expected weak convergence}
+
+We use the following bounded-moment theorem for words in independent Wigner matrices \cite[Section~2.3, Theorem~4 and Remark~7]{Gui12}.
+Let $Y^{(N)}=(Y^{(N)}_1,\ldots,Y^{(N)}_d)$ be independent $N\times N$ Hermitian random matrices, real or complex, such that for each $a$ the entries $(Y^{(N)}_a)_{kl}$, $1\le k\le l\le N$, are independent and centered, $\max_{k,l}|N\E|(Y^{(N)}_a)_{kl}|^2-1|\to0$, and $\sup_{N,a,k,l}\E|N^{1/2}(Y^{(N)}_a)_{kl}|^j<\infty$ for every $j\in\N$.
+Then for every word $x_{a_1}\cdots x_{a_k}$,
+\begin{equation}\label{eq:herm-gui}
+ \lim_{N\to\infty}\E\tr\bigl(Y^{(N)}_{a_1}\cdots Y^{(N)}_{a_k}\bigr)=\tau(s_{a_1}\cdots s_{a_k}),
+\end{equation}
+the right side being the number of noncrossing pair partitions of $\{1,\ldots,k\}$ that pair only equal colours, which is the joint moment of a free standard semicircular family.
+No assumption is made there on the joint law of the real and imaginary parts of an entry.
+
+For a random Hermitian matrix $B$ we write $\E\mu_B$ for the probability measure $A\mapsto\E\mu_B(A)$, and $\Rightarrow$ denotes weak convergence of probability measures.
+
+\begin{lemma}\label{lem:herm-mean}
+For every $w\in\C$, $\E\nu_{N,w}(W^{(N)})\Rightarrow\nu_w$ as $N\to\infty$.
+\end{lemma}
+
+\begin{proof}
+Fix $w$ and abbreviate $Q:=Q_w$.
+The measure $\E\nu_{N,w}(W^{(N)})$ depends only on the law of $W^{(N)}$, so for each fixed $N$ we may realize $W^{(N)}$ on a probability space carrying, in addition, independent Rademacher variables $\varepsilon_{a,k}$, $1\le a\le d$, $1\le k\le N$, independent of the entries.
+Since the limit measure $\nu_w$ is a probability measure and $C_c^1(\R)$ is dense in $C_c(\R)$ for the supremum norm, it suffices to prove $\E\tr f(Q(W^{(N)}))\to\int f\dd\nu_w$ for every real $f\in C_c^1(\R)$; vague convergence of probability measures to a probability measure is weak convergence.
+Fix such an $f$.
+
+\emph{Truncation.}
+For $R>0$ put
+\[
+ \xi_{a,kl}^R:=\xi_{a,kl}\mathbf 1\{|\xi_{a,kl}|\le R\}-\E\bigl[\xi_a\mathbf 1\{|\xi_a|\le R\}\bigr],
+ \qquad
+ \sigma_{a,R}^2:=\E|\xi_{a,kl}^R|^2 .
+\]
+Since $\E\xi_a=0$, we have $\xi_{a,kl}-\xi_{a,kl}^R=\xi_{a,kl}\mathbf 1\{|\xi_{a,kl}|>R\}-\E[\xi_a\mathbf 1\{|\xi_a|>R\}]$, hence $\E|\xi_{a,kl}-\xi^R_{a,kl}|^2\le\E|\xi_a|^2\mathbf 1\{|\xi_a|>R\}\to0$ as $R\to\infty$.
+Consequently $\sigma_{a,R}\to1$, and there is $R_0$ with $\sigma_{a,R}\ge1/2$ for all $a$ and $R\ge R_0$.
+For $R\ge R_0$ put
+\[
+ e_R:=\max_a\E\bigl|\xi_a-\sigma_{a,R}^{-1}\xi_a^R\bigr|^2\le\max_a\Bigl(2\E|\xi_a-\xi_a^R|^2+2\sigma_{a,R}^2\bigl(1-\sigma_{a,R}^{-1}\bigr)^2\Bigr),
+\]
+where $\xi_a^R$ is defined from $\xi_a$ as above, so that $e_R\to0$ as $R\to\infty$.
+Fix $R\ge R_0$ and let $Y=Y^{(N)}$ be the Hermitian tuple with
+\[
+ (Y_a)_{kl}:=N^{-1/2}\sigma_{a,R}^{-1}\xi^R_{a,kl}\quad(k<l),
+ \qquad
+ (Y_a)_{kk}:=N^{-1/2}\varepsilon_{a,k}.
+\]
+Its entries on and above the diagonal are independent over all $a,k\le l$, centered, satisfy $N\E|(Y_a)_{kl}|^2=1$, and are bounded by $(4R+1)N^{-1/2}$, so \eqref{eq:herm-gui} applies to $Y$.
+The matrices $D_a:=W_a^{(N)}-Y_a$ are Hermitian and
+\begin{equation}\label{eq:herm-hs}
+ \E\tr D_a^2\le\frac{N(N-1)}{N^2}e_R+\frac{\E(\zeta_{a,1}-\varepsilon_{a,1})^2}N\le e_R+\frac{m_2+1}N .
+\end{equation}
+
+\emph{Spectral splitting and clipping.}
+Fix $0<\eta\le1$ and put $E_a:=D_a\mathbf 1_{[-\eta,\eta]}(D_a)$ and $B_a:=D_a-E_a$, by functional calculus.
+Then $\|E_a\|\le\eta$ and, by Lemma~\ref{lem:herm-singular}(3), $\rank B_a=\kappa(D_a,\eta)\le\eta^{-2}\Tr D_a^2$.
+Let $V_a:=\max(-3,\min(3,Y_a))$, by functional calculus, so that $\|V_a\|\le3$ and $\rank(Y_a-V_a)=\#\{i:|\lambda_i(Y_a)|>3\}$.
+For every $j\in\N$, Markov's inequality and \eqref{eq:herm-gui} for the word $x_a^{2j}$ give
+\[
+ \limsup_{N\to\infty}\E\frac{\rank(Y_a-V_a)}N\le\limsup_{N\to\infty}9^{-j}\E\tr Y_a^{2j}=9^{-j}\tau(s_a^{2j})\le(4/9)^j,
+\]
+because $\tau(s_a^{2j})$ is the $j$-th Catalan number, which is at most $4^j$.
+Hence $\E\rank(Y_a-V_a)/N\to0$.
+
+\emph{Comparison.}
+Write $W=W^{(N)}=Y+E+B$ componentwise, and compare $Q(W)$, $Q(Y+E)$, $Q(V+E)$, $Q(V)$ and $Q(Y)$ in this order.
+For the first, second and fourth steps we use Lemma~\ref{lem:herm-count}(3) with the rank bound and Lemma~\ref{lem:herm-rank}; the input differences are $B_a$, $Y_a-V_a$ and $Y_a-V_a$ respectively.
+For the third step, the inputs have norm at most $4$, and the telescoping identity in the proof of Lemma~\ref{lem:herm-rank} gives $\|m(V+E)-m(V)\|\le|m|4^{|m|-1}\eta$ for every word $m$.
+Writing $Q=\sum_{m\in\mathcal S_P}q_mm$, we obtain $\|Q(V+E)-Q(V)\|\le C_w\eta$ with $C_w:=\sum_m|q_m||m|4^{|m|-1}$, and Lemma~\ref{lem:herm-count}(3) with the norm bound applies.
+Altogether,
+\[
+ \bigl|\tr f(Q(W))-\tr f(Q(Y))\bigr|\le\|f'\|_{L^1}\frac{C_P}N\sum_a\bigl(\rank B_a+2\rank(Y_a-V_a)\bigr)+\|f'\|_\infty C_w\eta .
+\]
+Taking expectations and using \eqref{eq:herm-hs},
+\begin{equation}\label{eq:herm-chain}
+ \limsup_{N\to\infty}\bigl|\E\tr f(Q(W^{(N)}))-\E\tr f(Q(Y^{(N)}))\bigr|\le\|f'\|_{L^1}C_Pd\,\eta^{-2}e_R+\|f'\|_\infty C_w\eta .
+\end{equation}
+
+\emph{The bounded-entry limit.}
+Let $\rho_N:=\E\mu_{Q(Y^{(N)})}$.
+Each $Q^j$ is a linear combination of words, so \eqref{eq:herm-gui} gives $\int x^j\dd\rho_N=\E\tr Q(Y^{(N)})^j\to\tau(Q(s_1,\ldots,s_d)^j)=\int x^j\dd\nu_w$ for every $j\ge0$.
+In particular $\sup_N\int x^{2j}\dd\rho_N<\infty$ for every $j$, so $(\rho_N)$ is tight.
+Let $\rho$ be the weak limit of a subsequence $(\rho_{N_i})$.
+The uniform bound on the moments of order $2j+2$ makes $x^j$ uniformly integrable along the subsequence, so $\int x^j\dd\rho=\int x^j\dd\nu_w$ for all $j$.
+With $L:=\|Q(s_1,\ldots,s_d)\|$, for every $\epsilon>0$ we get $\rho(\{|x|>L+\epsilon\})\le(L+\epsilon)^{-2j}\int x^{2j}\dd\nu_w\le(L/(L+\epsilon))^{2j}\to0$ as $j\to\infty$.
+Thus $\rho$ and $\nu_w$ are supported in $[-L,L]$ and have equal moments, so $\rho=\nu_w$ by the Weierstrass approximation theorem.
+Hence $\rho_N\Rightarrow\nu_w$, and in particular $\E\tr f(Q(Y^{(N)}))\to\int f\dd\nu_w$ for each fixed $R\ge R_0$.
+
+By \eqref{eq:herm-chain}, $\limsup_N|\E\tr f(Q(W^{(N)}))-\int f\dd\nu_w|\le\|f'\|_{L^1}C_Pd\,\eta^{-2}e_R+\|f'\|_\infty C_w\eta$ for all $R\ge R_0$ and $0<\eta\le1$.
+The left side does not depend on $R$ or $\eta$; letting first $R\to\infty$ and then $\eta\downarrow0$ proves the claim.
+\end{proof}
+
+\subsection{Entry clipping, expectations and concentration}
+
+For each $N$ define the clipped tuple $\widehat W^{(N)}$ by replacing every variable $\xi_{a,kl}$ by $\widehat\xi_{a,kl}:=\xi_{a,kl}\mathbf 1\{|\xi_{a,kl}|\le N^2\}$ and every $\zeta_{a,k}$ by $\widehat\zeta_{a,k}:=\zeta_{a,k}\mathbf 1\{|\zeta_{a,k}|\le N^2\}$, without recentering.
+It is a $d$-tuple of Hermitian matrices whose entries on and above the diagonal are independent.
+
+\begin{lemma}\label{lem:herm-clip}
+For every $N\ge1$:
+\begin{enumerate}
+\item $\Pr(\widehat W^{(N)}\ne W^{(N)})\le d(1+m_2)N^{-2}$;
+\item $\|\widehat W_a^{(N)}\|\le N^{5/2}$ for every $a$, deterministically;
+\item $\E\tr(\widehat W_a^{(N)})^2\le m_2$ for every $a$.
+\end{enumerate}
+Moreover, for every $w\in\C$,
+\begin{equation}\label{eq:herm-clip-mean}
+ \lim_{N\to\infty}\E\int h_\delta\dd\nu_{N,w}(\widehat W^{(N)})=u_\delta(w).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+By Chebyshev's inequality $\Pr(|\xi_a|>N^2)\le N^{-4}$ and $\Pr(|\zeta_a|>N^2)\le m_2N^{-4}$, and a union bound over the $dN(N-1)/2$ off-diagonal and $dN$ diagonal variables gives (1).
+Every entry of $\widehat W_a^{(N)}$ has modulus at most $N^{-1/2}N^2$, so its Hilbert--Schmidt norm is at most $(N^2\cdot N^3)^{1/2}$, which gives (2).
+Clipping does not increase moduli, so (3) follows from \eqref{eq:herm-second-moment}.
+
+For \eqref{eq:herm-clip-mean}, fix $w$ and let $r:=|w|$.
+For every bounded continuous $g$, the measures $\nu_{N,w}(\widehat W^{(N)})$ and $\nu_{N,w}(W^{(N)})$ coincide outside the event in (1), so
+\[
+ \Bigl|\E\int g\dd\nu_{N,w}(\widehat W^{(N)})-\E\int g\dd\nu_{N,w}(W^{(N)})\Bigr|\le2\|g\|_\infty\Pr(\widehat W^{(N)}\ne W^{(N)})\to0 .
+\]
+Together with Lemma~\ref{lem:herm-mean}, this gives $\E\nu_{N,w}(\widehat W^{(N)})\Rightarrow\nu_w$.
+Let $T\ge\max(t_0,\delta,\|p\|+r)$, with $t_0$ from Lemma~\ref{lem:herm-tail}, and let $g_T:=\min(h_\delta,\log T)$, which is bounded and continuous.
+Then $\E\int g_T\dd\nu_{N,w}(\widehat W^{(N)})\to\int g_T\dd\nu_w=\int h_\delta\dd\nu_w$, where the last equality holds because $\nu_w$ is supported in $[0,(\|p\|+r)^2]\subset[0,T^2]$.
+For $x\ge0$ we have $0\le h_\delta(x)-g_T(x)\le\tfrac12\log x\,\mathbf 1\{x>T^2\}$, so with $\widehat\sigma_k:=\sigma_k(P(\widehat W^{(N)})-w)$,
+\[
+ 0\le\E\int(h_\delta-g_T)\dd\nu_{N,w}(\widehat W^{(N)})\le\E\frac1N\sum_k\log\widehat\sigma_k\,\mathbf 1\{\widehat\sigma_k>T\}\le C_{\mathrm{tail}}\Bigl(\log T+\frac q2\Bigr)T^{-2/q}
+\]
+by (3) and \eqref{eq:herm-pos-ui}.
+Hence $\limsup_N|\E\int h_\delta\dd\nu_{N,w}(\widehat W^{(N)})-u_\delta(w)|\le C_{\mathrm{tail}}(\log T+q/2)T^{-2/q}$ by \eqref{eq:herm-potentials}, and letting $T\to\infty$ proves \eqref{eq:herm-clip-mean}.
+\end{proof}
+
+The concentration step uses McDiarmid's bounded-differences inequality in the form \cite[Theorem~1]{War16}.
+Let $Z=(Z_1,\ldots,Z_n)$ be independent random variables, $Z_j$ taking values in a set $\Lambda_j$, and let $\Phi\colon\prod_j\Lambda_j\to\R$ satisfy $|\Phi(z)-\Phi(\tilde z)|\le c_j$ whenever $z$ and $\tilde z$ differ only in the $j$-th coordinate.
+Then $\Pr(\Phi(Z)\ge\E\Phi(Z)+t)\le\exp(-2t^2/\sum_jc_j^2)$ for every $t\ge0$.
+Applying this to $\Phi$ and $-\Phi$,
+\begin{equation}\label{eq:herm-mcdiarmid}
+ \Pr\bigl(|\Phi(Z)-\E\Phi(Z)|\ge t\bigr)\le2\exp\Bigl(-\frac{2t^2}{\sum_jc_j^2}\Bigr).
+\end{equation}
+
+\begin{lemma}\label{lem:herm-conc}
+Fix $w\in\C$ and put $\widehat F_N:=\int h_\delta\dd\nu_{N,w}(\widehat W^{(N)})$.
+There is $c>0$, depending on $P$, $d$, $w$ and $\delta$, such that for all $N\ge2$ and $t>0$,
+\[
+ \Pr\bigl(|\widehat F_N-\E\widehat F_N|\ge t\bigr)\le2\exp\Bigl(-\frac{c\,t^2N}{(\log N)^2}\Bigr).
+\]
+\end{lemma}
+
+\begin{proof}
+Let $A_P:=\sum_{m\in\mathcal W_P^+}|c_m|$.
+By Lemma~\ref{lem:herm-clip}(2), $\|P(\widehat W^{(N)})-w\|\le A_PN^{5q/2}+|c_\emptyset|+|w|$, so the spectrum of $Q_w(\widehat W^{(N)})$ lies in $[0,\Theta_N]$ with $\Theta_N:=(A_PN^{5q/2}+|c_\emptyset|+|w|)^2$.
+Let $\tilde h_N(x):=h_\delta(\min(x,\Theta_N))$.
+It is bounded, continuous and nondecreasing on $\R$, it agrees with $h_\delta$ on $[0,\Theta_N]$, and its oscillation is $V_N:=h_\delta(\Theta_N)-\log\delta$.
+There is $C<\infty$, depending on $P$, $w$ and $\delta$, with $V_N\le C\log N$ for all $N\ge2$.
+
+Group the independent variables into the $dN$ row blocks
+\[
+ Z_{a,k}:=\bigl(\widehat\zeta_{a,k},(\widehat\xi_{a,kl})_{l>k}\bigr),\qquad 1\le a\le d,\ 1\le k\le N,
+\]
+which are independent.
+The tuple $\widehat W^{(N)}$ is a function of these blocks; extend this function to all values of the blocks in $\R\times\C^{N-k}$ by the same formula.
+Define $\Phi:=\int\tilde h_N\dd\nu_{N,w}(\cdot)$ evaluated at this tuple, so that $\Phi(Z)=\widehat F_N$.
+Changing the single block $Z_{a,k}$ changes only the $a$-th matrix, and only in its $k$-th row and $k$-th column, so the change of that matrix has rank at most $2$.
+By Lemma~\ref{lem:herm-rank}, the change of $Q_w$ evaluated at the tuple has rank at most $2C_P$, and by Lemma~\ref{lem:herm-count}(2) the change of $\Phi$ is at most $c_{a,k}:=2C_PV_N/N$.
+Since $\sum_{a,k}c_{a,k}^2=4dC_P^2V_N^2/N$, inequality \eqref{eq:herm-mcdiarmid} gives the claim with $c:=(2dC_P^2C^2)^{-1}$.
+\end{proof}
+
+\subsection{Proof of Proposition~\ref{prop:hermitian}}
+
+\begin{proof}[Proof of Proposition~\ref{prop:hermitian}]
+The case of constant $P$ was treated above, so let $\deg P\ge1$.
+
+\emph{Step 1: convergence at a fixed parameter.}
+Fix $w\in\C$ and $\epsilon>0$.
+On the event $\{\widehat W^{(N)}=W^{(N)}\}$ we have $u_{N,\delta}(w)=\widehat F_N$ by \eqref{eq:herm-potentials}.
+By \eqref{eq:herm-clip-mean} there is $N_0$ such that $|\E\widehat F_N-u_\delta(w)|\le\epsilon/2$ for $N\ge N_0$, and then
+\[
+ \Pr\bigl(|u_{N,\delta}(w)-u_\delta(w)|>\epsilon\bigr)\le\Pr\bigl(\widehat W^{(N)}\ne W^{(N)}\bigr)+\Pr\bigl(|\widehat F_N-\E\widehat F_N|\ge\epsilon/2\bigr).
+\]
+By Lemma~\ref{lem:herm-clip}(1) and Lemma~\ref{lem:herm-conc} the right side is summable in $N$.
+These probabilities depend only on the law of $W^{(N)}$, and $|u_{N,\delta}(w)-u_\delta(w)|$ is a measurable function of $W^{(N)}$.
+Lemma~\ref{lem:couplings}, or directly the first Borel--Cantelli lemma, shows that $u_{N,\delta}(w)\to u_\delta(w)$ almost surely under the fixed coupling.
+
+\emph{Step 2: equicontinuity.}
+For all $z,w\in\C$, every $N$ and every realization, Lemma~\ref{lem:herm-singular}(2) with $\|(P_N-z)-(P_N-w)\|=|z-w|$ gives $|\sigma_k(P_N-z)-\sigma_k(P_N-w)|\le|z-w|$.
+Since $\sigma\mapsto\log\max(\delta,\sigma)$ is $\delta^{-1}$-Lipschitz on $[0,\infty)$,
+\begin{equation}\label{eq:herm-lipschitz}
+ |u_{N,\delta}(z)-u_{N,\delta}(w)|\le\frac{|z-w|}\delta .
+\end{equation}
+By Step 1 applied at $z$ and at $w$, the deterministic numbers $u_\delta(z)$ and $u_\delta(w)$ are almost sure limits of $u_{N,\delta}(z)$ and $u_{N,\delta}(w)$ on a common event of probability one, so $|u_\delta(z)-u_\delta(w)|\le|z-w|/\delta$ as well.
+
+\emph{Step 3: local uniformity.}
+Let $\Omega_\delta$ be the intersection over the countable set $\mathbb Q+i\mathbb Q$ of the events of Step 1; it has probability one.
+Fix an outcome in $\Omega_\delta$, a compact set $K\subset\C$ and $\epsilon>0$.
+Choose a finite set $G\subset\mathbb Q+i\mathbb Q$ such that every $z\in K$ has some $g\in G$ with $|z-g|\le\epsilon\delta/3$.
+For such $z$ and $g$, \eqref{eq:herm-lipschitz} and the Lipschitz bound for $u_\delta$ give
+\[
+ |u_{N,\delta}(z)-u_\delta(z)|\le\frac{2\epsilon}3+\max_{g'\in G}|u_{N,\delta}(g')-u_\delta(g')|,
+\]
+and the maximum over the finite set $G$ tends to zero.
+Hence $\limsup_N\sup_{z\in K}|u_{N,\delta}(z)-u_\delta(z)|\le2\epsilon/3$ for every $\epsilon>0$, so $u_{N,\delta}\to u_\delta$ uniformly on $K$.
+Since the event $\Omega_\delta$ does not depend on $K$, the convergence is uniform on every compact subset of $\C$ on one event of probability one.
+\end{proof}
+
+\subsection{Linear pencils with matrix coefficients}
+
+\begin{proposition}\label{prop:herm-matrix}
+Let $A_0,A_1,\ldots,A_d\in M_j(\C)$, put $X_N:=A_0\otimes I_N+\sum_aA_a\otimes W_a^{(N)}$ and $X:=A_0\otimes1+\sum_aA_a\otimes s_a$, and let $\nu_X$ be the distribution of $|X|$ with respect to $\tr_j\otimes\tau$.
+Fix a coupling and $\delta>0$.
+Almost surely,
+\[
+ \frac1{jN}\sum_{i\le jN}\log\max\bigl(\delta,\sigma_i(X_N)\bigr)\longrightarrow\int\log\max(\delta,x)\dd\nu_X(x).
+\]
+Moreover, the same holds with $W_a^{(N)}$ replaced by $W_{a,[m]}^{(N)}$, the principal submatrix of $W_a^{(N)}$ on the first $m$ sites with its normalization $N^{-1/2}$, along any sequence $m=m(N)$ with $m/N\to\theta\in(0,1]$ and $N\mapsto m(N)$ of bounded multiplicity, with $s_a$ replaced by $\theta^{1/2}s_a$ and $jN$ by $jm$.
+\end{proposition}
+
+Here $\tr_j$ is the normalized trace on $M_j(\C)$, and $\tr_j\otimes\tau$ is a faithful normal tracial state on $M_j(\C)\otimes\M$.
+We deduce both parts from Lemma~\ref{lem:herm-pencil-core} below, which allows the size and the coefficients to vary with $N$.
+
+For $b=(b_0,\ldots,b_d)\in M_j(\C)^{d+1}$ and a $d$-tuple $Y$ of $n\times n$ Hermitian matrices put
+\[
+ L_b(Y):=b_0\otimes I_n+\sum_{a=1}^db_a\otimes Y_a,
+ \qquad
+ L_b(s):=b_0\otimes1+\sum_{a=1}^db_a\otimes s_a\in M_j(\C)\otimes\M,
+\]
+and let $\nu_b$ be the distribution of $|L_b(s)|$ with respect to $\tr_j\otimes\tau$; it is supported in $[0,\|L_b(s)\|]$.
+Put $\|b\|:=\max_a\|b_a\|$.
+For a square matrix $Z$ of size $n'$ let $\varsigma_Z:=(n')^{-1}\sum_i\delta_{\sigma_i(Z)}$ be its singular-value distribution.
+Let $\ell_\delta(x):=\log\max(\delta,x)$ for $x\ge0$ and $\ell_\delta(x):=\log\delta$ for $x<0$; it is continuous, nondecreasing and $\delta^{-1}$-Lipschitz.
+For every $d$-tuple $W'$ of $n\times n$ random matrices with the law of $W^{(n)}$ we write $\widehat W'$ for the tuple obtained by the clipping that defines $\widehat W^{(n)}$, at modulus $n^2$; Lemma~\ref{lem:herm-clip}(1)--(3) holds for $(W',\widehat W')$ with $N$ replaced by $n$.
+
+\begin{lemma}\label{lem:herm-svpert}
+Let $Z,Z'$ be square matrices of size $n'$.
+\begin{enumerate}
+\item For every bounded continuous nondecreasing $g\colon\R\to\R$, $|\int g\dd\varsigma_Z-\int g\dd\varsigma_{Z'}|\le(\sup g-\inf g)\rank(Z-Z')/n'$.
+\item For every real $f\in C_c^1(\R)$, $|\int f\dd\varsigma_Z-\int f\dd\varsigma_{Z'}|\le\min\bigl(\|f'\|_{L^1}\rank(Z-Z')/n',\ \|f'\|_\infty\|Z-Z'\|\bigr)$.
+\item $\rank(L_b(Y)-L_b(Y'))\le j\sum_{a=1}^d\rank(Y_a-Y'_a)$ for all $d$-tuples $Y,Y'$ of $n\times n$ matrices.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Since $\kappa(Z-Z',0)=\rank(Z-Z')$, the sum rule in Lemma~\ref{lem:herm-singular}(1) gives $\kappa(Z,t)\le\kappa(Z',t)+\rank(Z-Z')$ for $t\ge0$, and by symmetry $|\varsigma_Z((t,\infty))-\varsigma_{Z'}((t,\infty))|\le\rank(Z-Z')/n'$ for every $t\in\R$.
+As in the proof of Lemma~\ref{lem:herm-count}(2), $\int g\dd\varsigma_Z-g(-\infty)=\int\varsigma_Z((t,\infty))\dd g(t)$, which gives (1).
+The first bound in (2) follows from (1) as in Lemma~\ref{lem:herm-count}(3), and the second from Lemma~\ref{lem:herm-singular}(2).
+Statement (3) follows from $L_b(Y)-L_b(Y')=\sum_ab_a\otimes(Y_a-Y'_a)$, subadditivity of the rank and $\rank(b_a\otimes(Y_a-Y'_a))=\rank b_a\cdot\rank(Y_a-Y'_a)\le j\rank(Y_a-Y'_a)$.
+\end{proof}
+
+\begin{lemma}\label{lem:herm-pencil-tail}
+Let $\beta>0$.
+There is $C_\beta<\infty$, depending only on $\beta$, $d$ and $m_2$, with the following property.
+Let $b\in M_j(\C)^{d+1}$ with $\|b\|\le\beta$, and let $Y$ be a random $d$-tuple of $n\times n$ Hermitian matrices with $\E\tr Y_a^2\le m_2$ for every $a$.
+Then for every $T\ge t_\beta:=\max(1,2\beta)$,
+\begin{equation}\label{eq:herm-pencil-ui}
+ \E\frac1{jn}\sum_{i=1}^{jn}\log\sigma_i(L_b(Y))\,\mathbf 1\{\sigma_i(L_b(Y))>T\}\le C_\beta\Bigl(\log T+\frac12\Bigr)T^{-2}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The singular values of $b_a\otimes Y_a$ are the products $\sigma_k(b_a)\sigma_l(Y_a)$, so $\kappa(b_a\otimes Y_a,\beta s)\le j\kappa(Y_a,s)$ for $s>0$, and $\kappa(b_0\otimes I_n,\beta)=0$.
+By the sum rule in Lemma~\ref{lem:herm-singular}(1) and Lemma~\ref{lem:herm-singular}(3),
+\[
+ \E\frac{\kappa(L_b(Y),\beta+d\beta s)}{jn}\le\sum_{a=1}^d\E\frac{\kappa(Y_a,s)}n\le d\,m_2s^{-2}.
+\]
+For $t\ge t_\beta$ choose $s:=t/(2d\beta)$; then $\beta+d\beta s\le t$, so $\E\kappa(L_b(Y),t)/(jn)\le4d^3\beta^2m_2t^{-2}$.
+The layer-cake computation in the proof of Lemma~\ref{lem:herm-tail}, with $q=1$, gives \eqref{eq:herm-pencil-ui} with $C_\beta:=4d^3\beta^2m_2$.
+\end{proof}
+
+\begin{lemma}\label{lem:herm-pencil-mean}
+For every $b\in M_j(\C)^{d+1}$, $\E\varsigma_{L_b(W^{(n)})}\Rightarrow\nu_b$ as $n\to\infty$.
+\end{lemma}
+
+\begin{proof}
+Fix a real $f\in C_c^1(\R)$; as in the proof of Lemma~\ref{lem:herm-mean} it suffices to prove $\E\int f\dd\varsigma_{L_b(W^{(n)})}\to\int f\dd\nu_b$.
+For $R\ge R_0$ and $0<\eta\le1$, let $Y$, $D_a$, $E_a$, $B_a$ and $e_R$ be as in that proof, at size $n$, so that $W^{(n)}=Y+E+B$.
+By Lemma~\ref{lem:herm-svpert}(2),(3), Lemma~\ref{lem:herm-singular}(3) and \eqref{eq:herm-hs},
+\[
+ \E\Bigl|\int f\dd\varsigma_{L_b(W^{(n)})}-\int f\dd\varsigma_{L_b(Y+E)}\Bigr|\le\|f'\|_{L^1}\sum_a\E\frac{\rank B_a}n\le\|f'\|_{L^1}d\,\eta^{-2}\Bigl(e_R+\frac{m_2+1}n\Bigr),
+\]
+and, since $\|L_b(Y+E)-L_b(Y)\|\le d\|b\|\eta$,
+\[
+ \Bigl|\int f\dd\varsigma_{L_b(Y+E)}-\int f\dd\varsigma_{L_b(Y)}\Bigr|\le\|f'\|_\infty d\|b\|\eta .
+\]
+Put $Y_0:=I_n$, $s_0:=1$ and $H:=L_b(Y)^*L_b(Y)=\sum_{a,a'=0}^db_a^*b_{a'}\otimes Y_aY_{a'}$.
+For every $k\ge0$, $H^k$ is a finite sum of terms $B\otimes Y_{a_1}\cdots Y_{a_{2k}}$ with $B\in M_j(\C)$ independent of $n$, and $(\tr_j\otimes\tr)(B\otimes C)=\tr_j(B)\tr(C)$.
+Hence \eqref{eq:herm-gui} gives $\E(\tr_j\otimes\tr)H^k\to(\tr_j\otimes\tau)\bigl((L_b(s)^*L_b(s))^k\bigr)$, the $k$-th moment of the distribution of $|L_b(s)|^2$.
+The argument of the paragraph on the bounded-entry limit in the proof of Lemma~\ref{lem:herm-mean} shows that $\E\mu_H$ converges weakly to this distribution, and composing with the continuous map $x\mapsto\sqrt{\max(x,0)}$ gives $\E\varsigma_{L_b(Y)}\Rightarrow\nu_b$.
+Therefore $\limsup_n|\E\int f\dd\varsigma_{L_b(W^{(n)})}-\int f\dd\nu_b|\le\|f'\|_{L^1}d\,\eta^{-2}e_R+\|f'\|_\infty d\|b\|\eta$, and letting $R\to\infty$ and then $\eta\downarrow0$ proves the claim.
+\end{proof}
+
+\begin{lemma}\label{lem:herm-pencil-core}
+Let $n(N)\ge1$ be integers with $n(N)\to\infty$ such that $N\mapsto n(N)$ has bounded multiplicity, let $b^{(N)},b\in M_j(\C)^{d+1}$ with $b^{(N)}\to b$, and for each $N$ let $W'^{(N)}$ be a $d$-tuple of $n(N)\times n(N)$ random matrices with the law of $W^{(n(N))}$, all defined on one probability space with arbitrary joint law across $N$.
+Then, almost surely,
+\[
+ \int\ell_\delta\dd\varsigma_{L_{b^{(N)}}(W'^{(N)})}\longrightarrow\int\ell_\delta\dd\nu_b .
+\]
+\end{lemma}
+
+\begin{proof}
+Write $n:=n(N)$, $Z_N:=L_{b^{(N)}}(W'^{(N)})$, $\widehat Z_N:=L_{b^{(N)}}(\widehat W'^{(N)})$, and let $\beta\ge1$ bound $\|b\|$ and all $\|b^{(N)}\|$.
+
+\emph{Expectations.}
+Fix a real $f\in C_c^1(\R)$ and $L\ge1$, and split $W'_a=G_a+H_a$ with $G_a:=W'_a\mathbf 1_{[-L,L]}(W'_a)$, so that $\|G_a\|\le L$ and $\rank H_a\le L^{-2}\Tr(W'_a)^2$.
+Then $Z_N-L_b(W'^{(N)})$ is the sum of $\sum_a(b_a^{(N)}-b_a)\otimes H_a$, of rank at most $j\sum_a\rank H_a$, and of a matrix of norm at most $(1+dL)\|b^{(N)}-b\|$.
+By Lemma~\ref{lem:herm-svpert}(2) and \eqref{eq:herm-second-moment},
+\[
+ \E\Bigl|\int f\dd\varsigma_{Z_N}-\int f\dd\varsigma_{L_b(W'^{(N)})}\Bigr|\le\|f'\|_{L^1}d\,m_2L^{-2}+\|f'\|_\infty(1+dL)\|b^{(N)}-b\|.
+\]
+Since $L_b(W'^{(N)})$ has the law of $L_b(W^{(n)})$ and $n\to\infty$, Lemma~\ref{lem:herm-pencil-mean} and the limits $N\to\infty$, then $L\to\infty$, give $\E\varsigma_{Z_N}\Rightarrow\nu_b$.
+As in the proof of \eqref{eq:herm-clip-mean}, $\E\varsigma_{\widehat Z_N}$ differs from $\E\varsigma_{Z_N}$ by at most $2\Pr(\widehat W'^{(N)}\ne W'^{(N)})\to0$ in total variation, so $\E\varsigma_{\widehat Z_N}\Rightarrow\nu_b$.
+For $T\ge\max(t_\beta,\delta,\|L_b(s)\|)$ the function $\min(\ell_\delta,\log T)$ is bounded and continuous, $0\le\ell_\delta(x)-\min(\ell_\delta(x),\log T)\le\log x\,\mathbf 1\{x>T\}$ for $x\ge0$, and $\nu_b$ is supported in $[0,T]$.
+Lemma~\ref{lem:herm-pencil-tail}, applicable to $\widehat W'^{(N)}$ by Lemma~\ref{lem:herm-clip}(3), bounds the expected contribution of $\{x>T\}$ by $C_\beta(\log T+1/2)T^{-2}$ uniformly in $N$.
+Letting $N\to\infty$ and then $T\to\infty$ gives $\E\int\ell_\delta\dd\varsigma_{\widehat Z_N}\to\int\ell_\delta\dd\nu_b$.
+
+\emph{Concentration.}
+By Lemma~\ref{lem:herm-clip}(2), $\|\widehat Z_N\|\le\beta(1+dn^{5/2})=:\Theta_N$.
+Let $\tilde\ell_N(x):=\ell_\delta(\min(x,\Theta_N))$; it is bounded, continuous and nondecreasing, agrees with $\ell_\delta$ on $[0,\Theta_N]$, and has oscillation $V_N:=\ell_\delta(\Theta_N)-\log\delta\le C\log n$ for $n\ge2$, with $C$ depending on $\beta$, $d$ and $\delta$.
+Use the $dn$ independent row blocks of $\widehat W'^{(N)}$ as in the proof of Lemma~\ref{lem:herm-conc}.
+Changing one block changes one input matrix by rank at most $2$, hence $L_{b^{(N)}}$ of the tuple by rank at most $2j$ by Lemma~\ref{lem:herm-svpert}(3), and $\int\tilde\ell_N\dd\varsigma$ by at most $2jV_N/(jn)$ by Lemma~\ref{lem:herm-svpert}(1).
+Inequality \eqref{eq:herm-mcdiarmid} gives, for $n\ge2$ and $t>0$,
+\[
+ \Pr\Bigl(\Bigl|\int\ell_\delta\dd\varsigma_{\widehat Z_N}-\E\int\ell_\delta\dd\varsigma_{\widehat Z_N}\Bigr|\ge t\Bigr)\le2\exp\Bigl(-\frac{t^2n}{2dC^2(\log n)^2}\Bigr).
+\]
+
+\emph{Summation.}
+Fix $\epsilon>0$.
+As in Step~1 of the proof of Proposition~\ref{prop:hermitian}, for all large $N$ the probability that $|\int\ell_\delta\dd\varsigma_{Z_N}-\int\ell_\delta\dd\nu_b|>\epsilon$ is at most $\phi(n(N))$, where
+\[
+ \phi(n):=d(1+m_2)n^{-2}+2\exp\Bigl(-\frac{\epsilon^2n}{8dC^2(\log n)^2}\Bigr)\quad(n\ge2)
+\]
+is summable over $n$.
+If every value of $N\mapsto n(N)$ is taken at most $M$ times, then $\sum_N\phi(n(N))\le M\sum_{n\ge2}\phi(n)+O(1)<\infty$.
+The first Borel--Cantelli lemma, which uses only these marginal probabilities, gives the almost sure convergence.
+\end{proof}
+
+\begin{proof}[Proof of Proposition~\ref{prop:herm-matrix}]
+Since $\int\ell_\delta\dd\varsigma_Z$ is the normalized sum of $\log\max(\delta,\sigma_i(Z))$, the first part is Lemma~\ref{lem:herm-pencil-core} with $n(N):=N$, $W'^{(N)}:=W^{(N)}$ and $b^{(N)}=b:=(A_0,\ldots,A_d)$, for which $L_b(s)=X$ and $\nu_b=\nu_X$.
+
+For the second part, $m(N)\to\infty$ because $m/N\to\theta>0$.
+Put $\theta_N:=(m/N)^{1/2}$ and $W_a'^{(N)}:=\theta_N^{-1}W_{a,[m]}^{(N)}$.
+Its entries above the diagonal are $m^{-1/2}\xi_{a,kl}$ and its diagonal entries are $m^{-1/2}\zeta_{a,k}$, $k,l\le m$, so $W'^{(N)}$ has the law of $W^{(m)}$.
+With $b^{(N)}:=(A_0,\theta_NA_1,\ldots,\theta_NA_d)$ we have $L_{b^{(N)}}(W'^{(N)})=A_0\otimes I_m+\sum_aA_a\otimes W_{a,[m]}^{(N)}$, of size $jm$.
+Moreover $b^{(N)}\to b:=(A_0,\theta^{1/2}A_1,\ldots,\theta^{1/2}A_d)$, and $L_b(s)=A_0\otimes1+\sum_aA_a\otimes\theta^{1/2}s_a$.
+Lemma~\ref{lem:herm-pencil-core} with $n(N):=m(N)$ gives the second part.
+\end{proof}

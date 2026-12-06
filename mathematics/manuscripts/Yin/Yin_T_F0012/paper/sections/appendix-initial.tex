@@ -1,0 +1,498 @@
+\section{Proof of Proposition~\ref{prop:initial}}\label{app:initial}
+
+Throughout this appendix we fix a tested parameter $w$ and the selected nonzero irreducible block $B=(B_a)_{a=1}^d$ of size $j\le q$ at $w$, with $\mathbf L_m=\mathbf L^{(b)}_m(w)$ as in Section~\ref{sec:trims}.
+Constants called $C,C_0,C_1,\ldots$ and $c,c_0,\ldots$ may depend on $q$, $d$, the laws $\xi_a$, and on the block through the bounds $\sum_a\|B_a\|$, the constants of the inputs (G2) and (G3) below and $\sigma_{\min}(S)^{-1}$; they never depend on $N$, on the realization, or on the gap constant $A$, unless this is stated.
+Statements hold for $N$ larger than an onset size depending on the same quantities.
+On the parameter sets of Lemma~\ref{lem:patches} all these quantities are uniformly bounded, so the constants and onset sizes are uniform there.
+
+\subsection{Conventions and the precise statement}\label{subsec:in-conventions}
+
+We identify $\C^j\otimes\C^m$ with $\bigoplus_{i\le m}\C^j$, so that the pencil on a set $I$ of sites has the $j\times j$ blocks $\delta_{ii'}I_j+\sum_a(W_a^{(N)})_{ii'}B_a$, $i,i'\in I$; this is a permutation similarity of the Kronecker form and changes no determinant or singular value.
+
+\emph{The gap pencil.}
+In cases (3) and (4) of Proposition~\ref{prop:axial-detection} let $S$ be the invertible intertwiner there, normalized by $\|S\|=1$, and let $\epsilon_S:=1$ in case (3) and $\epsilon_S:=-1$ in case (4), so that $S^{\mathsf T}=\epsilon_SS$.
+In all other cases put $S:=I_j$.
+For a set $I$ of sites the \emph{gap pencil} on $I$ is $(S\otimes I_{|I|})$ times the pencil on $I$; on the first $m$ sites we write $\widehat{\mathbf L}_m:=(S\otimes I_m)\mathbf L_m$.
+In the remaining cases the gap pencil is the pencil itself.
+Let $s_1\le s_2\le\cdots\le s_{jn}$ be the singular values of $\widehat{\mathbf L}_n$, and let $r\le 2H$ be the largest index with $s_r<N^{-AH}s_{r+1}$, or $r=0$ if there is none, as in Section~\ref{sec:restoration}.
+
+\emph{Initial sites.}
+For the order $o_g$ let $R_g$ be the set of its first $r$ sites; they belong to group $g$ because $r\le 2H<4H+4$.
+In case (4) the sites of $R_g$ are taken in consecutive pairs, which is possible because $r$ is even there (Lemma~\ref{lem:in-even}).
+The \emph{determinant after the initial step} in the order $o_g$ is the determinant of the gap pencil on $[n]\cup R_g$.
+
+\emph{Fresh and internal data.}
+For an old site $i\le n$ and an omitted site $t>n$ put $x_{a,i,t}:=N^{1/2}(W^{(N)}_a)_{it}$.
+These are strict upper entries, so they are independent copies of $\xi_a$, independent of all entries among old sites and of all internal data.
+For $t\in R_g$ the fresh column at $t$ is $z_t:=(x_{a,i,t})_{a\le d,\,i\le n}$.
+
+\emph{Real supports.}
+Let $E_a\subset\C$ be the range of the real covariance of $\xi_a$ in $\C\cong\R^2$, a real subspace of dimension one or two, and let $E:=\bigoplus_aE_a\subset\C^d$, of real dimension $D_E$.
+Since $\xi_a$ is centered, $\xi_a\in E_a$ almost surely, so $z_t$ takes values in $E^n$ almost surely.
+Let $\mu$ be the law of $(\xi_a)_{a\le d}$ on $E$; it is centered, has finite second moment, and its covariance is positive definite on $E$.
+We fix for each $a$ a real orthonormal basis $(f_{a,\gamma})_\gamma$ of $E_a$ and use the resulting real coordinates on $E$.
+For $\Omega\subset[n]$ let $\mathcal V(\Omega)$ be the real vector space of $h=(h_{a,i})$ with $h_{a,i}\in E_a$ and $h_{a,i}=0$ for $i\notin\Omega$; its elements are called real-supported vectors on $\Omega$, and $\operatorname{supp}h$ denotes the set of sites $i$ with $h_{\cdot,i}\ne0$.
+The norms $\|h\|_1$ and $\|h\|_2$ are taken in the real coordinates.
+For $h\in\mathcal V([n])$ let $\mathcal X(h)$ be the $jn\times j$ matrix with $i$-th block $S\sum_ah_{a,i}B_a$, and $\mathcal Y(h)$ the $j\times jn$ matrix with $i$-th block $S\sum_a\overline{h_{a,i}}B_a$.
+Both are real-linear in $h$, and with $C_B:=\sum_a\|B_a\|$ we have $\|\mathcal X(h)\|,\|\mathcal Y(h)\|\le C_B\|h\|_2$.
+
+With these conventions, the gap pencil on $[n]\cup R$ for a set $R=\{t_1,\ldots,t_r\}$ of omitted sites is
+\begin{equation}\label{eq:in-augmented}
+ \widehat{\mathbf L}_{[n]\cup R}=\begin{pmatrix}\widehat{\mathbf L}_n&N^{-1/2}\bigl(\mathcal X(z_{t_1}),\ldots,\mathcal X(z_{t_r})\bigr)\\ N^{-1/2}\bigl(\mathcal Y(z_{t_\ell})\bigr)_{\ell\le r}&\mathbf D_{\rm int}\end{pmatrix},
+\end{equation}
+where the last block row lists the $\mathcal Y(z_{t_\ell})$ below each other, and $\mathbf D_{\rm int}$ is the gap pencil on $R$ alone, a function of the internal data.
+
+\emph{The precise statement.}
+We prove Proposition~\ref{prop:initial} in the following form, with the gap pencil above.
+There are $A$ and $C$ such that, conditionally on a good old history in the sense of (G1)--(G3) below and on the internal data, the probability that for all forty orders the modulus of the determinant after the initial step is below $N^{-CH^2}\prod_{k>r}s_k$ is at most $n^{-5/2+o(1)}$, where $o(1)$ depends only on $q$, $d$ and the laws $\xi_a$.
+Moreover, if for some order this modulus is at least $N^{-CH^2}\prod_{k>r}s_k$, then
+\begin{equation}\label{eq:in-converted}
+ \bigl|\det\mathbf L_{[n]\cup R_g}\bigr|\ \ge\ N^{-CH^2-3AH^3}\,\pi_{jn-2H}(\mathbf L_n)\,\min\bigl(1,\sigma_{jn-2H}(\mathbf L_n)\bigr)^{2H},
+\end{equation}
+where $\mathbf L_{[n]\cup R_g}$ is the pencil itself; this is the form used in Proposition~\ref{prop:successful-node}.
+In the cases with $S=I_j$ the gap pencil is the pencil and the statement is literally that of Section~\ref{sec:restoration}.
+
+\subsection{The inputs}\label{subsec:in-inputs}
+
+The \emph{active vector} is the first standard basis vector $e_1\in\C^j$, and $Z:=I_j-e_1e_1^{\mathsf T}$; it is real, symmetric, and vanishes on the first row and column.
+For a unit vector $e\in\C^j$ put $K_e:=\sum_aB_aee^*B_a^*$ and $K'_e:=\sum_aB_a^*ee^*B_a$.
+A \emph{good old history} is a realization of the entries among old sites satisfying the following three conditions.
+
+\begin{itemize}
+\item[(G1)] \emph{Norm guard.} $\|\mathbf L_n\|\le N^2$.
+\item[(G2)] \emph{Low observations.} There are $c_0>0$ and $C_0$ such that for every $\Xi\subset[n]$ with $|\Xi|\le n/\log^2n$ and every unit $e\in\C^j$: every unit $u$ with $\|\mathbf L_n^*u\|\le c_0$ satisfies $\sum_{i\notin\Xi}\langle u_i,K_eu_i\rangle\ge N^{-C_0}$, and every unit $v$ with $\|\mathbf L_nv\|\le c_0$ satisfies $\sum_{i\notin\Xi}\langle v_i,K'_ev_i\rangle\ge N^{-C_0}$.
+\item[(G3)] \emph{Detection at the gap.} Let $\mathbf G$ be the top inverse of $\widehat{\mathbf L}_n$ at the index $r$ (Lemma~\ref{lem:in-schur}). There are disjoint deterministic panels $\Pi_1,\Pi_2\subset[n]$ and constants $\theta_D,c_D>0$ such that for every unit $C$ in the output space $\mathcal T$ the real bilinear form $\beta_C(y,y'):=\Rea\Tr\bigl(C^*\Psi(y,y')\bigr)$ on $\mathcal V(\Pi_1)\times\mathcal V(\Pi_2)$ has at least $\theta_Dn$ singular values at least $c_D\delta_N$.
+\end{itemize}
+
+In (G3) the output space is $\mathcal T:=M_j(\C)$, with the real inner product $\Rea\Tr(C^*Q)$, except in case (3), where $\mathcal T$ is the space of complex symmetric matrices; $\delta_N:=N^{-1/2}$ in case (1) and $\delta_N:=1$ otherwise; and the outputs are
+\begin{equation}\label{eq:in-outputs}
+ \Psi(y,y'):=\mathcal Y(y)\mathbf G\mathcal X(y')+\mathcal Y(y')\mathbf G\mathcal X(y)\quad\text{outside case (4)},\qquad
+ \Psi(y,y'):=\mathcal X(y)^{\mathsf T}\mathbf G\mathcal X(y')\quad\text{in case (4)}.
+\end{equation}
+In case (3), $\Psi(y,y')$ is symmetric by Lemma~\ref{lem:in-schur}(3).
+For $j=1$ condition (G3) is not used.
+
+\begin{remark}\label{rem:in-inputs}
+Condition (G1) fails with probability at most $CN^{-3}$ by Markov's inequality for the Hilbert--Schmidt norms, since $\E\|W_a^{(N)}\|_{\rm HS}^2\le CN$.
+Condition (G2) is Lemma~\ref{lem:low-space}, in its form for all unit vectors $e$ with the forms $K_e$ on the left and $K'_e$ on the right, applied with $m=n$ and $\delta n\ge n/\log^2n$, which gives the constant $\beta$ in place of $N^{-C_0}$; for $j=1$ it is the scalar sparse statement of Section~\ref{sec:trims}, which gives $\|u_{\Xi^c}\|\ge N^{-4}$ and hence (G2) with $C_0=9$, because $K_e=K'_e=\sum_a|B_a|^2>0$.
+Condition (G3) is the content of Propositions~\ref{prop:nonaxial-detection} and~\ref{prop:axial-detection} for the inverse at a gap, used in the following way.
+In the nonaxial case and in cases (2)--(4) these propositions give, for every unit test, at least $\theta n$ singular values at least $c$ after the removal of $O(k_N)$ ranks; by Weyl's inequality $\sigma_{k+p}(X+Y)\le\sigma_k(X)$ for $\rank Y\le p$, the tested form itself has at least $\theta n-O(k_N)\ge\theta n/2$ such singular values.
+In case (1) the propositions give this bound for the tests $(P_{\mathcal N^\perp}+\delta_N^{-1}P_{\mathcal N})\widetilde C$ with $\widetilde C$ a unit vector, where $\mathcal N$ is the subspace of tests annihilated by the zeroth-order term; a unit $C$ equals this expression for $\widetilde C:=(P_{\mathcal N^\perp}+\delta_NP_{\mathcal N})C$, whose norm is at least $\delta_N$, and homogeneity of $C\mapsto\beta_C$ gives the bound $c\delta_N$.
+In case (4) the propositions concern the cross outputs of two new sites, which are the outputs $\Psi$ of \eqref{eq:in-outputs} by Lemma~\ref{lem:in-schur}(3).
+All three conditions concern only the old entries, and the complements of (G1)--(G3) are among the old exceptional events of Section~\ref{sec:area}.
+\end{remark}
+
+\subsection{The gap index and the Schur reduction}\label{subsec:in-gap}
+
+\begin{lemma}\label{lem:in-gap-product}
+With $s_k$ the singular values of the gap pencil, inequality \eqref{eq:gap-product} holds with $\pi_{jn-2H}$ and $s_{2H+1}$ taken for $\widehat{\mathbf L}_n$ and with the constant $C=3$.
+\end{lemma}
+
+\begin{proof}
+By the maximality of $r$, $s_k\ge N^{-AH}s_{k+1}$ for every $k$ with $r<k\le 2H$.
+Iterating, $s_k\ge N^{-AH(2H+1-k)}s_{2H+1}$ for $r<k\le 2H+1$.
+Since $\pi_{jn-2H}(\widehat{\mathbf L}_n)=\prod_{k>2H}s_k$,
+\[
+ \prod_{k>r}s_k=\pi_{jn-2H}(\widehat{\mathbf L}_n)\prod_{k=r+1}^{2H}s_k\ge\pi_{jn-2H}(\widehat{\mathbf L}_n)\,N^{-AH\sum_{k=r+1}^{2H}(2H+1-k)}\,s_{2H+1}^{2H-r}.
+\]
+The exponent sum is at most $\sum_{i=1}^{2H}i=H(2H+1)\le3H^2$, and $s_{2H+1}^{2H-r}\ge\min(1,s_{2H+1})^{2H}$.
+\end{proof}
+
+\begin{lemma}\label{lem:in-normalized}
+For every $m\le N$ and every set $I$ of sites, the determinant of the gap pencil on $I$ is $\det(S)^{|I|}$ times the determinant of the pencil on $I$.
+Moreover $\pi_{jn-2H}(\widehat{\mathbf L}_n)\ge|\det S|^n\pi_{jn-2H}(\mathbf L_n)$ and $s_{2H+1}\ge\sigma_{\min}(S)\,\sigma_{jn-2H}(\mathbf L_n)$.
+\end{lemma}
+
+\begin{proof}
+The first assertion is multiplicativity of the determinant, since $\det(S\otimes I_{|I|})=\det(S)^{|I|}$.
+For a square matrix $Y$ and $p\ge1$, $\pi_p(Y)$ is the operator norm of the $p$-th exterior power of $Y$, so $\pi_p(Y_1Y_2)\le\pi_p(Y_1)\pi_p(Y_2)$.
+Put $X:=S\otimes I_n$ and $p:=jn-2H$.
+The singular values of $X$ are those of $S$, each repeated $n$ times, and all are at most $\|S\|=1$.
+Hence the product of the $p$ smallest singular values of $X$ is at least the product of all of them, which is $|\det S|^n$, and $\pi_p(X^{-1})\le|\det S|^{-n}$.
+Therefore $\pi_p(\mathbf L_n)=\pi_p(X^{-1}\widehat{\mathbf L}_n)\le|\det S|^{-n}\pi_p(\widehat{\mathbf L}_n)$.
+Finally, by the minimax characterization, the $k$-th smallest singular value of $X\mathbf L_n$ is at least $\sigma_{\min}(X)$ times that of $\mathbf L_n$, and the $(2H+1)$-st smallest singular value of $\mathbf L_n$ is $\sigma_{jn-2H}(\mathbf L_n)$.
+\end{proof}
+
+\begin{lemma}\label{lem:in-even}
+In cases (3) and (4) of Proposition~\ref{prop:axial-detection}, the gap pencil on every set $I$ of sites satisfies $\widehat{\mathbf L}_I^{\mathsf T}=\epsilon_S\widehat{\mathbf L}_I$, and $\mathcal Y(h)=\epsilon_S\mathcal X(h)^{\mathsf T}$ for every real-supported $h$.
+In case (4), $j$ is even, every singular value of $\widehat{\mathbf L}_n$ has even multiplicity, and the index $r$ is even.
+\end{lemma}
+
+\begin{proof}
+In these cases every color $a$ with $B_a\ne0$ is real or imaginary, $E_a=\gamma_a\R$ with $\gamma_a\in\{1,i\}$, and every entry of $W_a^{(N)}$ lies in $E_a$; for imaginary colors this uses that their diagonal laws vanish.
+For $x\in E_a$ we have $\bar x=\epsilon_ax$.
+The relation $\widetilde B_a^{\mathsf T}S=\epsilon_aS\widetilde B_a$ with $\widetilde B_a=\gamma_aB_a$ gives $B_a^{\mathsf T}S=\epsilon_aSB_a$, hence $(xSB_a)^{\mathsf T}=xB_a^{\mathsf T}S^{\mathsf T}=\epsilon_S\epsilon_axSB_a=\epsilon_S\,\bar xSB_a$ for $x\in E_a$.
+Applied to $x=h_{a,i}$ this gives $\mathcal X(h)^{\mathsf T}=\epsilon_S\mathcal Y(h)$.
+The block $(i,i')$ of $\widehat{\mathbf L}_I^{\mathsf T}$ is the transpose of the block $(i',i)$ of $\widehat{\mathbf L}_I$, namely $\delta_{ii'}S^{\mathsf T}+\sum_a\bigl((W_a)_{i'i}SB_a\bigr)^{\mathsf T}=\epsilon_S\bigl(\delta_{ii'}S+\sum_a\overline{(W_a)_{i'i}}SB_a\bigr)$, and $\overline{(W_a)_{i'i}}=(W_a)_{ii'}$.
+
+In case (4), $\det S=\det S^{\mathsf T}=(-1)^j\det S$ with $\det S\ne0$, so $j$ is even, and $T:=\widehat{\mathbf L}_n$ is a complex skew-symmetric matrix of even size $jn$.
+Since $T^*=\overline{T^{\mathsf T}}=-\overline T$, we have $T^*T=-\overline TT$.
+For $s>0$ let $\mathcal E_s$ be the eigenspace of $T^*T$ for the eigenvalue $s^2$ and define the antilinear map $\mathcal J v:=s^{-1}\overline{Tv}$.
+Then $T^*T\mathcal Jv=-s^{-1}\overline T\,T\,\overline T\,\overline v=s^{-1}\overline{T(-\overline TT)v}=s^{-1}\overline{TT^*Tv}=s^2\mathcal Jv$, so $\mathcal J$ maps $\mathcal E_s$ into itself.
+Moreover $\langle\mathcal Jx,\mathcal Jy\rangle=s^{-2}\langle Ty,Tx\rangle=\langle y,x\rangle$ on $\mathcal E_s$, and $\mathcal J^2v=s^{-2}\overline T\,Tv=-s^{-2}T^*Tv=-v$.
+For $0\ne v\in\mathcal E_s$, $\langle\mathcal Jv,v\rangle=\langle\mathcal Jv,-\mathcal J^2v\rangle=-\langle\mathcal Jv,v\rangle$ by the last two identities applied to $x=v$, $y=\mathcal Jv$, so $v\perp\mathcal Jv$.
+The span of $v,\mathcal Jv$ is $\mathcal J$-invariant, and so is its orthogonal complement in $\mathcal E_s$, because $\langle\mathcal Jx,v\rangle=-\langle\mathcal Jx,\mathcal J^2v\rangle=-\langle\mathcal Jv,x\rangle$ and $\langle\mathcal Jx,\mathcal Jv\rangle=\langle v,x\rangle$.
+By induction $\dim\mathcal E_s$ is even.
+The rank of $T$ is the sum of these dimensions, hence even, and the kernel has even dimension $jn-\rank T$.
+Thus in the increasing list $s_1\le s_2\le\cdots$ we have $s_{2i-1}=s_{2i}$ for all $i$, and a strict inequality $s_r<s_{r+1}$ forces $r$ to be even.
+\end{proof}
+
+For $r\ge0$ with $s_{r+1}>0$ fix a singular value decomposition $\widehat{\mathbf L}_n=\sum_ks_ku_kv_k^*$ with orthonormal $(u_k)$ and $(v_k)$, and put $U_b:=(u_1,\ldots,u_r)$, $V_b:=(v_1,\ldots,v_r)$, $U_t:=(u_k)_{k>r}$, $V_t:=(v_k)_{k>r}$, $\Sigma_b:=\operatorname{diag}(s_1,\ldots,s_r)$ and $\Sigma_t:=\operatorname{diag}(s_k)_{k>r}$.
+The \emph{top inverse} at the index $r$ is $\mathbf G:=V_t\Sigma_t^{-1}U_t^*$.
+
+\begin{lemma}\label{lem:in-schur}
+Suppose $s_{r+1}>0$.
+\begin{enumerate}
+\item $\|\mathbf G\|=s_{r+1}^{-1}$, and $\mathbf G=\varphi(T^*T)T^*$ for $T:=\widehat{\mathbf L}_n$, where $\varphi(x):=x^{-1}$ for $x\ge s_{r+1}^2$ and $\varphi(x):=0$ for $x\le s_r^2$; in particular $\mathbf G$ does not depend on the chosen decomposition when $r=0$ or $s_r<s_{r+1}$.
+\item For every set $R=\{t_1,\ldots,t_r\}$ of omitted sites,
+\begin{equation}\label{eq:in-schur}
+ \bigl|\det\widehat{\mathbf L}_{[n]\cup R}\bigr|=\Bigl(\prod_{k>r}s_k\Bigr)|F_R|,\qquad
+ F_R:=\det\begin{pmatrix}\Sigma_b&N^{-1/2}U_b^*\mathcal X(z)\\ N^{-1/2}\mathcal Y(z)V_b&\mathbf D_{\rm int}-N^{-1}\mathcal Y(z)\mathbf G\mathcal X(z)\end{pmatrix},
+\end{equation}
+where $\mathcal X(z):=(\mathcal X(z_{t_1}),\ldots,\mathcal X(z_{t_r}))$ and $\mathcal Y(z)$ lists the $\mathcal Y(z_{t_\ell})$ below each other.
+\item In cases (3) and (4), $\mathbf G^{\mathsf T}=\epsilon_S\mathbf G$. Consequently $\Psi(y,y')$ is symmetric in case (3), and in case (4) $\mathcal Y(y)\mathbf G\mathcal X(y')=-\Psi(y,y')$ and $\mathcal Y(y')\mathbf G\mathcal X(y)=\Psi(y,y')^{\mathsf T}$ for real-supported $y,y'$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(1) $T^*T=\sum_ks_k^2v_kv_k^*$, so $\varphi(T^*T)T^*=\sum_{k>r}s_k^{-2}v_kv_k^*\sum_{k'}s_{k'}v_{k'}u_{k'}^*=\sum_{k>r}s_k^{-1}v_ku_k^*=\mathbf G$.
+
+(2) Multiply $\widehat{\mathbf L}_{[n]\cup R}$ in \eqref{eq:in-augmented} on the left by $\operatorname{diag}((U_b,U_t)^*,I)$ and on the right by $\operatorname{diag}((V_b,V_t),I)$; this does not change the modulus of the determinant and produces
+\[
+ \begin{pmatrix}\Sigma_b&0&N^{-1/2}U_b^*\mathcal X(z)\\0&\Sigma_t&N^{-1/2}U_t^*\mathcal X(z)\\ N^{-1/2}\mathcal Y(z)V_b&N^{-1/2}\mathcal Y(z)V_t&\mathbf D_{\rm int}\end{pmatrix}.
+\]
+The Schur complement of the invertible block $\Sigma_t$ is the matrix in \eqref{eq:in-schur}, because $V_t\Sigma_t^{-1}U_t^*=\mathbf G$, and $\det\Sigma_t=\prod_{k>r}s_k$.
+
+(3) By Lemma~\ref{lem:in-even}, $T^{\mathsf T}=\epsilon_ST$, so $T^*=\epsilon_S\overline T$ and $T^{\mathsf T}\overline T=TT^*$.
+By (1), $\mathbf G^{\mathsf T}=\overline T\varphi(T^{\mathsf T}\overline T)=\epsilon_ST^*\varphi(TT^*)=\epsilon_S\varphi(T^*T)T^*=\epsilon_S\mathbf G$, using $T^*p(TT^*)=p(T^*T)T^*$ for polynomials $p$ and hence for all functions on the finite spectrum.
+With $\mathcal Y(h)=\epsilon_S\mathcal X(h)^{\mathsf T}$ from Lemma~\ref{lem:in-even}, in case (3) $\Psi(y,y')=M+M^{\mathsf T}$ for $M:=\mathcal X(y)^{\mathsf T}\mathbf G\mathcal X(y')$, and in case (4) $\mathcal Y(y)\mathbf G\mathcal X(y')=-\Psi(y,y')$ and $\mathcal Y(y')\mathbf G\mathcal X(y)=-\mathcal X(y')^{\mathsf T}\mathbf G\mathcal X(y)=\mathcal X(y')^{\mathsf T}\mathbf G^{\mathsf T}\mathcal X(y)=\Psi(y,y')^{\mathsf T}$.
+\end{proof}
+
+By \eqref{eq:in-schur}, the determinant after the initial step in the order $o_g$ is below $N^{-CH^2}\prod_{k>r}s_k$ if and only if $|F_{R_g}|<N^{-CH^2}$.
+If $r=0$, then $F_{R_g}=1$, or $\prod_{k>0}s_k=0$ when $s_1=0$, and the initial step never fails; if $r\ge1$, then $s_{r+1}>N^{AH}s_r\ge0$.
+We assume $r\ge1$ from now on.
+
+\subsection{Deterministic tools}\label{subsec:in-tools}
+
+\begin{lemma}\label{lem:in-maxvol}
+Let $\Theta\colon\R^{\mathcal C}\to\R^M$ be linear, $\mathcal C$ a finite coordinate set, and $\mathcal C'\subset\mathcal C$.
+There is a set $\mathcal C''\subset\mathcal C'$ of at most $M$ coordinates such that for every $x\in\R^{\mathcal C}$ supported in $\mathcal C'$ there is $\tilde x$ supported in $\mathcal C''$ with $\Theta\tilde x=\Theta x$ and $\|\tilde x\|_1\le M\|x\|_1$.
+\end{lemma}
+
+\begin{proof}
+Let $\rho$ be the dimension of the span $V$ of the vectors $\Theta e_c$, $c\in\mathcal C'$, fix a basis of $V$, and choose $\mathcal C''=\{c_1,\ldots,c_\rho\}\subset\mathcal C'$ maximizing the modulus of the determinant of the coordinates of $\Theta e_{c_1},\ldots,\Theta e_{c_\rho}$; this maximum is positive.
+By Cramer's rule every $\Theta e_c$, $c\in\mathcal C'$, equals $\sum_k\alpha_{c,k}\Theta e_{c_k}$ with $|\alpha_{c,k}|\le1$, since $\alpha_{c,k}$ is a quotient of two such determinants.
+Put $\tilde x:=\sum_k\bigl(\sum_cx_c\alpha_{c,k}\bigr)e_{c_k}$.
+\end{proof}
+
+\begin{lemma}\label{lem:in-realize}
+Let $\mathcal T$ be a real inner product space of dimension $\tau$, $\mathcal S$ a compact set, $\Psi\colon\mathcal S\to\mathcal T$ continuous, and $\rho>0$ such that for every unit $C\in\mathcal T$ some $\varsigma\in\mathcal S$ has $\langle C,\Psi(\varsigma)\rangle\ge\rho$.
+Then every $Z\in\mathcal T$ can be written as $Z=\sum_{k=1}^{\tau+1}w_k\Psi(\varsigma_k)$ with $\varsigma_k\in\mathcal S$ and $\sum_k|w_k|\le\|Z\|/\rho$.
+\end{lemma}
+
+\begin{proof}
+The convex hull $\mathcal K$ of $\Psi(\mathcal S)\cup(-\Psi(\mathcal S))$ is compact.
+If some $z$ with $\|z\|\le\rho$ were not in $\mathcal K$, a separating unit $C$ would satisfy $\langle C,z\rangle>\max_{\mathcal K}\langle C,\cdot\rangle\ge\rho\ge\|z\|$, which is impossible.
+Hence $\rho Z/\|Z\|\in\mathcal K$ for $Z\ne0$, and Carath\'eodory's theorem writes it as a convex combination of at most $\tau+1$ points of $\Psi(\mathcal S)\cup(-\Psi(\mathcal S))$.
+\end{proof}
+
+We also use Cauchy's interlacing inequality: if $\Gamma$ is a real matrix and $P,P'$ are orthogonal projections of coranks at most $p$, then $\sigma_k(P\Gamma P')\ge\sigma_{k+2p}(\Gamma)$.
+
+\subsection{Anticoncentration}\label{subsec:in-anti}
+
+We use the following theorem of Meka, Nguyen and Vu \cite[Theorem~1.6]{MNV16}.
+For a real multilinear polynomial $P(\varepsilon)=\sum_{|T|\le d}\alpha_T\prod_{i\in T}\varepsilon_i$ of degree $d$ in variables $\varepsilon_1,\ldots,\varepsilon_m$, its rank is the largest number of pairwise disjoint $d$-element sets $T$ with $|\alpha_T|\ge1$.
+There is an absolute constant $B_0$ such that, if the rank $\varrho$ is at least $2$, the $\varepsilon_i$ are independent fair signs and $I\subset\R$ is an interval of length one, then
+\[
+ \Pr\{P(\varepsilon)\in I\}\le\exp\bigl(B_0d\log d\,\log\log\varrho+B_0d^2\log d\bigr)\varrho^{-1/2}.
+\]
+For $d\ge1$ and $\varrho\ge2$ let $\chi_d(\varrho)$ be the supremum of the right side over all $\varrho'\ge\varrho$; it is finite, nonincreasing, and $\chi_d(\varrho)=\varrho^{-1/2+o(1)}$ as $\varrho\to\infty$.
+
+For a real polynomial $\psi$ in the coordinates of $y_1,\ldots,y_m\in\R^{D}$ and a set $T=\{i_1,\ldots,i_d\}\subset[m]$ of $d$ distinct indices, let $\mathsf A_T(\psi)\in(\R^D)^{\otimes d}$ be the tensor whose entry $(\gamma_1,\ldots,\gamma_d)$ is the coefficient in $\psi$ of the monomial $\prod_{u\le d}y_{i_u,\gamma_u}$.
+
+\begin{lemma}\label{lem:in-anti}
+Let $\nu$ be a centered Borel probability measure on $\R^D$ with finite second moment and positive definite covariance, and let $d\ge1$.
+There are $c_1>0$ and $p_0\in(0,1]$, depending only on $\nu$ and $d$, with the following property.
+Let $y_1,\ldots,y_m$ be independent with law $\nu$, let $\psi$ be a real polynomial in their coordinates of total degree at most $d$, let $\lambda>0$, and let $T_1,\ldots,T_L\subset[m]$ be pairwise disjoint sets of size $d$ with $\|\mathsf A_{T_k}(\psi)\|_{\rm HS}\ge\lambda$ for all $k$.
+Then
+\[
+ \Pr\{|\psi(y)|\le c_1\lambda\}\le\phi_{\nu,d}(L):=e^{-p_0L/8}+\chi_d\bigl(\lceil p_0L/2\rceil\bigr)
+\]
+when $\lceil p_0L/2\rceil\ge2$; in particular $\phi_{\nu,d}(L)=L^{-1/2+o(1)}$ as $L\to\infty$.
+\end{lemma}
+
+\begin{proof}
+Let $y'_i,y''_i$, $i\le m$, be independent with law $\nu$, and $\varepsilon_i$ independent fair signs, independent of them.
+Then $y_i:=a_i+\varepsilon_ib_i$ with $a_i:=(y'_i+y''_i)/2$ and $b_i:=(y'_i-y''_i)/2$ equals $y'_i$ or $y''_i$ according to the sign, so $(y_i)_i$ has the required law.
+Conditionally on $(y'_i,y''_i)_i$, the function $\varepsilon\mapsto\psi(a+\varepsilon b)$ on $\{\pm1\}^m$ is a real multilinear polynomial $P$ of degree at most $d$, obtained by reducing $\varepsilon_i^2=1$.
+A monomial of $\psi$ contributes to the coefficient of $\prod_{i\in T_k}\varepsilon_i$ only if it has odd degree in the coordinates of each $y_i$, $i\in T_k$; since its total degree is at most $d=|T_k|$, it has degree one in each such $y_i$ and degree zero in the others, and it contributes through the $b$-parts only.
+Hence this coefficient is $\mathsf A_{T_k}(\psi)[b_{i_1},\ldots,b_{i_d}]$, the full contraction of the tensor with $b_{i_1}\otimes\cdots\otimes b_{i_d}$.
+
+The law of $b_i$ is symmetric with covariance half that of $\nu$.
+Choose $R_0$ such that $\Pr\{|b_i|\le R_0\}\ge1/2$ and the covariance of $b_i$ conditioned on $|b_i|\le R_0$ is at least $\sigma_0I$ for some $\sigma_0>0$; this is possible by dominated convergence, and the conditioned law is still centered by symmetry.
+Fix $k$, write $\mathsf A:=\mathsf A_{T_k}(\psi)$, and condition on the event $\{|b_i|\le R_0,\ i\in T_k\}$ of probability at least $2^{-d}$, under which the $b_i$, $i\in T_k$, remain independent.
+Then $\E[\mathsf A[b]^2]=\langle\mathsf A,\Sigma_{R_0}^{\otimes d}\mathsf A\rangle\ge\sigma_0^d\|\mathsf A\|_{\rm HS}^2$ for the conditional covariance $\Sigma_{R_0}$, and $|\mathsf A[b]|\le R_0^d\|\mathsf A\|_{\rm HS}$.
+The Paley--Zygmund inequality gives $\Pr\{\mathsf A[b]^2\ge\tfrac12\E[\mathsf A[b]^2]\}\ge\E[\mathsf A[b]^2]/(4R_0^{2d}\|\mathsf A\|_{\rm HS}^2)\ge\sigma_0^d/(4R_0^{2d})$ under the conditioning.
+Thus, with $c_2:=(\sigma_0^d/2)^{1/2}$ and $p_0:=2^{-d}\sigma_0^d/(4R_0^{2d})$, the event $\{|\mathsf A_{T_k}(\psi)[b]|\ge c_2\lambda\}$ has probability at least $p_0$.
+These events are independent over $k$, because the $T_k$ are disjoint, so by the Chernoff bound at least $\lceil p_0L/2\rceil$ of them occur except with probability $e^{-p_0L/8}$.
+On this event $P/(c_2\lambda)$ has degree exactly $d$ and rank at least $\lceil p_0L/2\rceil$, and the theorem of Meka, Nguyen and Vu, applied to an interval of length one containing $[-1/4,1/4]$, gives $\Pr\{|\psi(y)|\le c_2\lambda/4\mid(y'_i,y''_i)_i\}\le\chi_d(\lceil p_0L/2\rceil)$.
+Take $c_1:=c_2/4$.
+\end{proof}
+
+\begin{lemma}\label{lem:in-reverse}
+Let $\nu$, $D$, $d$, $c_1$ and $\phi_{\nu,d}$ be as in Lemma~\ref{lem:in-anti}, and let $l,K,m\ge1$.
+Let $Y_1,\ldots,Y_l$ be independent, $Y_\omega=(y_{\omega,i})_{i\le m}$ with independent $y_{\omega,i}$ of law $\nu$.
+Let $F$ be a complex polynomial in the coordinates of $Y_1,\ldots,Y_l$ of degree at most $d$ in the coordinates of each $Y_\omega$.
+For each $\omega$ let $\mathcal B_{\omega,1},\ldots,\mathcal B_{\omega,K}\subset[m]$ be pairwise disjoint, and call an $(\omega,\kappa)$-box monomial a product $\prod_{u\le d}y_{\omega,i_u,\gamma_u}$ with distinct $i_1,\ldots,i_d\in\mathcal B_{\omega,\kappa}$.
+Suppose $\lambda>0$ and, for every $\kappa\in[K]^l$, some product $\prod_\omega M_\omega$ of $(\omega,\kappa_\omega)$-box monomials has a coefficient of modulus at least $\lambda$ in $F$.
+Put $D_0:=2(mD)^{dl}$ and $L_*:=\lceil K/(12(l+1))\rceil$, and suppose $\lceil p_0L_*/2\rceil\ge2$.
+Then
+\[
+ \Pr\bigl\{|F(Y)|<\lambda\,(c_1/(2D_0))^l\bigr\}\le e\,l\,\phi_{\nu,d}(L_*).
+\]
+\end{lemma}
+
+\begin{proof}
+For $0\le i\le l$ let $F_i$ be the polynomial in $Y_1,\ldots,Y_i$ obtained from $F$ by substituting the observed values of $Y_{i+1},\ldots,Y_l$.
+A node of depth $i$ is a tuple $\kappa=(\kappa_1,\ldots,\kappa_i)\in[K]^i$.
+Let $\mathcal M(\kappa)$ be the set of products $\prod_{\omega\le i}M_\omega$ of $(\omega,\kappa_\omega)$-box monomials, with $\mathcal M(\emptyset)$ consisting of the empty product; then $|\mathcal M(\kappa)|\le(mD)^{di}\le D_0/2$ for $i<l$.
+Let $v_i(\kappa)\in\C^{\mathcal M(\kappa)}$ be the vector of coefficients of $F_i$ on these monomials, and call $\kappa$ good if $\max_M|v_i(\kappa)_M|\ge\lambda_i$, where $\lambda_l:=\lambda$ and $\lambda_{i-1}:=c_1\lambda_i/(2D_0)$.
+Goodness at depth $i$ is a function of $Y_{i+1},\ldots,Y_l$; all nodes of depth $l$ are good by hypothesis, and the root is good if and only if $|F(Y)|\ge\lambda_0$.
+
+Fix $i\ge1$ and a node $\kappa'$ of depth $i-1$, and condition on $Y_{i+1},\ldots,Y_l$.
+Since $F_{i-1}$ is obtained from $F_i$ by substituting $Y_i$, we have $v_{i-1}(\kappa')=\Phi(Y_i)$ with $\Phi(Y_i)_M:=\sum_\eta\operatorname{coef}_{F_i}(M\eta)\,\eta(Y_i)$, the sum running over the monomials $\eta$ in the coordinates of $Y_i$.
+For each good child $(\kappa',k)$ fix a monomial $M$ and an $(i,k)$-box monomial $\eta_k$ with $|\operatorname{coef}_{F_i}(M\eta_k)|\ge\lambda_i$; the vector $u_k:=(\operatorname{coef}_{F_i}(M'\eta_k))_{M'\in\mathcal M(\kappa')}$ is the coefficient of $\eta_k$ in $\Phi$ and has Euclidean norm at least $\lambda_i$.
+Suppose there are $G\ge K/(l+1)$ good children.
+View $\C^{\mathcal M(\kappa')}$ as a real space of dimension $D'\le D_0$.
+For $\vartheta$ uniform on its unit sphere and a fixed vector $u$, the variable $X:=D'\langle\vartheta,u\rangle^2/\|u\|^2$ has $\E X=1$ and $\E X^2=3D'/(D'+2)\le3$, so $\Pr\{X\ge1/2\}\ge1/12$ by the Paley--Zygmund inequality.
+Hence some unit $\vartheta$ has $|\langle\vartheta,u_k\rangle|>\lambda_i/(2\sqrt{D_0})$ for at least $G/12\ge L_*$ indices $k$; we fix such $\vartheta$ as a function of the conditioning.
+The real polynomial $\psi:=\langle\vartheta,\Phi\rangle$ in the coordinates of $Y_i$ has total degree at most $d$, and for each of these $k$ the tensor $\mathsf A_{T_k}(\psi)$, with $T_k$ the set of sites of $\eta_k$, has the entry $\langle\vartheta,u_k\rangle$, so its norm is at least $\lambda_i/(2\sqrt{D_0})$.
+The sets $T_k$ are pairwise disjoint because the boxes $\mathcal B_{i,k}$ are.
+By Lemma~\ref{lem:in-anti}, conditionally, $|\psi(Y_i)|\le c_1\lambda_i/(2\sqrt{D_0})$ with probability at most $\phi_{\nu,d}(L_*)$.
+Otherwise $\|\Phi(Y_i)\|\ge|\psi(Y_i)|$ and $\max_M|v_{i-1}(\kappa')_M|\ge\|\Phi(Y_i)\|/\sqrt{D_0/2}>c_1\lambda_i/(\sqrt2D_0)\ge\lambda_{i-1}$, so $\kappa'$ is good.
+
+Let $X_i$ be the fraction of bad nodes among the $K^i$ nodes of depth $i$.
+A bad node of depth $i-1$ either has fewer than $K/(l+1)$ good children, hence more than $Kl/(l+1)$ bad children, or falls into the exceptional event of the preceding paragraph.
+Counting bad children and taking conditional expectations, $\E X_{i-1}\le\frac{l+1}{l}\E X_i+\phi_{\nu,d}(L_*)$.
+Since $X_l=0$, $\Pr\{|F(Y)|<\lambda_0\}=\E X_0\le\phi_{\nu,d}(L_*)\sum_{i<l}(1+1/l)^i\le e\,l\,\phi_{\nu,d}(L_*)$.
+\end{proof}
+
+\subsection{Units, witnesses and probes}\label{subsec:in-construction}
+
+Fix one order $o_g$ and write $R:=R_g=\{t_1,\ldots,t_r\}$ in the order of $o_g$.
+The \emph{units} are the singletons $\{t_\ell\}$, except in case (4), where they are the consecutive pairs $\{t_{2\ell-1},t_{2\ell}\}$.
+Let $l$ be the number of units, so $l=r$ or $l=r/2$, and for a unit $\omega$ put $d_\omega:=2j|\omega|$ and $m_\omega:=(j-1)|\omega|$.
+For an old site $i$ the variable of $\omega$ at $i$ is $Y_{\omega,i}:=(x_{a,i,t})_{a\le d,\,t\in\omega}\in E^\omega$, and $Y_\omega:=(Y_{\omega,i})_{i\le n}$.
+These variables are independent over $\omega$ and $i$, independent of the old history and the internal data, and $Y_{\omega,i}$ has the law $\mu^{\otimes|\omega|}$, which is centered, has finite second moment and positive definite covariance in the real coordinates of $E^\omega$.
+
+Let $K:=\lfloor n^{1/8}\rfloor$ and $k_0:=2j^2+1\ge\dim_\R\mathcal T+1$.
+The \emph{linear list} of $h\in\mathcal V([n])$ is $\mathcal O(h):=(U_b^*\mathcal X(h),\mathcal Y(h)V_b)$, a real-linear map into a real space of dimension $4jr$.
+Each unit $\omega$ carries $m_\omega$ \emph{late pairs} $p=1,\ldots,m_\omega$.
+For a singleton $\omega=\{t\}$ both members of a late pair belong to the column $t$.
+For a pair $\omega=\{t,t'\}$ the first member of a late pair belongs to the column $t$ and the second to the column $t'$.
+Thus every column $t$ carries two early slots and $2j-2$ late slots.
+
+The construction below depends only on the old history; it uses (G1)--(G3).
+Every vector constructed in it is called a \emph{probe}, and the probes are produced in the order of the steps.
+
+\emph{Step 1: early reserves.}
+Enumerate the triples $(t,\kappa,\iota)\in R\times[K]\times\{1,2\}$.
+For each triple in turn let $\Omega$ be the set of old sites not used by earlier reserves, apply Lemma~\ref{lem:in-maxvol} to $\Theta:=\mathcal O$ on the real coordinates of $\mathcal V([n])$ with $\mathcal C'$ the coordinates at sites of $\Omega$, and let the reserve $\mathcal R_{t,\kappa,\iota}$ be the set of sites of the resulting $\mathcal C''$; it has at most $4jr$ sites.
+Let $\Omega_*$ be the set of old sites outside all reserves.
+There are at most $8jr^2K\le32jH^2K\le n/\log^2n$ reserved sites.
+
+\emph{Step 2: witnesses.}
+Let $\eta_0:=\sigma_{\min}(S)N^{-C_0/2}/8$.
+We choose $h^0_{t_1},\ldots,h^0_{t_r}\in\mathcal V(\Omega_*)$ with $\|h^0_{t_\ell}\|_2\le2\sqrt{D_En}$ such that the vectors $c_\ell:=U_b^*\mathcal X(h^0_{t_\ell})e_1\in\C^r$ and the rows $\varrho_\ell:=e_1^{\mathsf T}\mathcal Y(h^0_{t_\ell})V_b$ satisfy
+\begin{equation}\label{eq:in-volumes}
+ \bigl|\det(c_1,\ldots,c_r)\bigr|\ge\eta_0^r,\qquad\bigl|\det(\varrho_1;\ldots;\varrho_r)\bigr|\ge\eta_0^r,
+\end{equation}
+where the second matrix has the rows $\varrho_\ell$.
+Suppose $h^0_{t_1},\ldots,h^0_{t_{\ell-1}}$ are chosen.
+Choose unit vectors $\varpi\in\C^r$ orthogonal to $c_1,\ldots,c_{\ell-1}$ and $\varpi'\in\C^r$ with $\varrho_k\varpi'=0$ for $k<\ell$.
+Consider the real-linear functionals $f(h):=\varpi^*U_b^*\mathcal X(h)e_1$ and $f'(h):=e_1^{\mathsf T}\mathcal Y(h)V_b\varpi'$ on $\mathcal V(\Omega_*)$, with values in $\C\cong\R^2$.
+The vector $u:=U_b\varpi$ is a unit vector with $\|\widehat{\mathbf L}_n^*u\|\le s_r$; put $u'':=(S^*\otimes I_n)u$, so that $\|u''\|\ge\sigma_{\min}(S)$ and $\|\mathbf L_n^*u''\|\le s_r$.
+Then $f(h)=\sum_{i,a}h_{a,i}\,(u''_i)^*B_ae_1$, and since each $f_{a,\gamma}$ has modulus one, the Hilbert--Schmidt norm of $f$ satisfies
+\[
+ \|f\|_{\rm HS}^2=\sum_{i\in\Omega_*}\sum_a\dim_\R(E_a)\,\bigl|(u''_i)^*B_ae_1\bigr|^2\ge\sum_{i\in\Omega_*}\langle u''_i,K_{e_1}u''_i\rangle .
+\]
+By (G1), $s_r<N^{-AH}s_{r+1}\le N^{2-AH}\le c_0\sigma_{\min}(S)$, so (G2) applied to $u''/\|u''\|$ with $\Xi:=[n]\setminus\Omega_*$ gives $\|f\|_{\rm HS}^2\ge\sigma_{\min}(S)^2N^{-C_0}$.
+Similarly $v:=V_b\varpi'$ is a unit vector with $\|\mathbf L_nv\|\le s_r/\sigma_{\min}(S)\le c_0$, and $f'(h)=\sum_{i,a}\overline{h_{a,i}}\,(S^*e_1)^*B_av_i$, so (G2) with $e:=S^*e_1/\|S^*e_1\|$ gives $\|f'\|_{\rm HS}^2\ge\|S^*e_1\|^2N^{-C_0}\ge\sigma_{\min}(S)^2N^{-C_0}$.
+Let $\varsigma$ be a standard Gaussian vector in the real coordinates of $\mathcal V(\Omega_*)$.
+The real part and the imaginary part of $f(\varsigma)$ are centered Gaussian with variances adding up to $\|f\|_{\rm HS}^2$, so one of them has standard deviation at least $\|f\|_{\rm HS}/\sqrt2$, and $\Pr\{|f(\varsigma)|\le\|f\|_{\rm HS}/8\}\le(2/\sqrt{2\pi})\sqrt2/8<1/7$; the same holds for $f'$.
+Moreover $\Pr\{\|\varsigma\|_2>2\sqrt{D_En}\}\le1/4$ by Markov's inequality.
+Hence some value $h$ of $\varsigma$ satisfies $|f(h)|\ge\eta_0$, $|f'(h)|\ge\eta_0$ and $\|h\|_2\le2\sqrt{D_En}$, and we put $h^0_{t_\ell}:=h$.
+Since $\varpi$ is a unit vector orthogonal to $c_1,\ldots,c_{\ell-1}$, the distance from $c_\ell$ to their span is at least $|\varpi^*c_\ell|=|f(h^0_{t_\ell})|\ge\eta_0$, and similarly for the rows; \eqref{eq:in-volumes} follows because the modulus of a determinant is the product of these successive distances.
+
+\emph{Step 3: early probes.}
+For each $(t,\kappa,\iota)$, the list $\mathcal O(h^0_t)$ lies in the span of the $\mathcal O(e_c)$ over the coordinates $c$ at sites of $\Omega_*$, which is contained in the set used in Step~1 for $(t,\kappa,\iota)$.
+Lemma~\ref{lem:in-maxvol} yields an early probe $\hat h_{t,\kappa,\iota}\in\mathcal V(\mathcal R_{t,\kappa,\iota})$ with $\mathcal O(\hat h_{t,\kappa,\iota})=\mathcal O(h^0_t)$ and $\|\hat h_{t,\kappa,\iota}\|_1\le4jr\,\|h^0_t\|_1\le8jrD_En$.
+In particular $U_b^*\mathcal X(\hat h_{t,\kappa,\iota})=a_t:=U_b^*\mathcal X(h^0_t)$ and $\mathcal Y(\hat h_{t,\kappa,\iota})V_b=b_t:=\mathcal Y(h^0_t)V_b$ for both $\iota$, and $a_te_1=c_\ell$, $e_1^{\mathsf T}b_t=\varrho_\ell$ for $t=t_\ell$.
+
+\emph{Step 4: late probes.}
+This step is void if $j=1$.
+Enumerate the triples $(\omega,\kappa,p)$ with $\omega$ a unit, $\kappa\in[K]$ and $p\le m_\omega$.
+For each triple in turn let $\mathcal P$ be the set of all probes constructed before, and $\Xi$ the union of their supports.
+For $\iota=1,2$ let $V_\iota$ be the subspace of $y\in\mathcal V(\Pi_\iota\setminus\Xi)$ with
+\begin{equation}\label{eq:in-late-constraints}
+ \mathcal O(y)=0,\qquad\mathcal Y(y)\mathbf G\mathcal X(h)=0\quad\text{and}\quad\mathcal Y(h)\mathbf G\mathcal X(y)=0\quad\text{for all }h\in\mathcal P .
+\end{equation}
+For every unit $C\in\mathcal T$, let $\Gamma_C$ be the real matrix of $\beta_C$ and $P_\iota$ the orthogonal projection onto $V_\iota$; condition (G3) and Cauchy's interlacing inequality give unit $y\in V_1$ and $y'\in V_2$ with $\beta_C(y,y')=\sigma_1(P_1\Gamma_CP_2)\ge\sigma_{1+2p_*}(\Gamma_C)\ge c_D\delta_N$, provided the coranks of $V_1,V_2$ in $\mathcal V(\Pi_1),\mathcal V(\Pi_2)$ are at most $p_*$ with $2p_*+1\le\theta_Dn$; this proviso is verified below.
+By Lemma~\ref{lem:in-realize}, applied on the compact set of such unit pairs, there are unit $y_k\in V_1$, $y'_k\in V_2$ and real $w_k$, $k\le k_0$, with
+\begin{equation}\label{eq:in-target}
+ \sum_{k\le k_0}w_k\Psi(y_k,y'_k)=Z,\qquad\sum_{k\le k_0}|w_k|\le\frac{\sqrt j}{c_D\delta_N}\le\frac{\sqrt{jN}}{c_D}.
+\end{equation}
+For each $k$ we now replace $y_k,y'_k$ by sparse vectors.
+Let $\Theta_k(y)$ list $\mathcal O(y)$, the matrices $\mathcal Y(y)\mathbf G\mathcal X(h)$ and $\mathcal Y(h)\mathbf G\mathcal X(y)$ for $h\in\mathcal P$, and $\mathcal Y(y)\mathbf G\mathcal X(y'_k)$ and $\mathcal Y(y'_k)\mathbf G\mathcal X(y)$; Lemma~\ref{lem:in-maxvol} on the coordinates at sites of $\Pi_1\setminus\Xi$ gives $\tilde y_k\in\mathcal V(\Pi_1\setminus\Xi)$ with $\Theta_k(\tilde y_k)=\Theta_k(y_k)$.
+Then let $\Theta'_k(y')$ list the same quantities with $\tilde y_k$ in place of $y'_k$, and obtain $\tilde y'_k\in\mathcal V(\Pi_2\setminus\Xi)$ with $\Theta'_k(\tilde y'_k)=\Theta'_k(y'_k)$.
+The new vectors satisfy \eqref{eq:in-late-constraints}, and $\mathcal Y(\tilde y_k)\mathbf G\mathcal X(\tilde y'_k)=\mathcal Y(y_k)\mathbf G\mathcal X(y'_k)$ and $\mathcal Y(\tilde y'_k)\mathbf G\mathcal X(\tilde y_k)=\mathcal Y(y'_k)\mathbf G\mathcal X(y_k)$.
+By \eqref{eq:in-outputs} and Lemma~\ref{lem:in-schur}(3) these two matrices determine $\Psi$, so $\Psi(\tilde y_k,\tilde y'_k)=\Psi(y_k,y'_k)$ and \eqref{eq:in-target} holds for the sparse pairs.
+The late probes of $(\omega,\kappa,p)$ are the $2k_0$ vectors $\tilde y_k,\tilde y'_k$.
+
+\emph{Counting.}
+The total number of probes is $P_{\rm tot}\le2rK+2k_0jrK\le C_5HK$.
+Each list $\Theta_k,\Theta'_k$ has real dimension at most $4jr+4j^2(P_{\rm tot}+1)\le C_5HK$, so each late probe has at most $C_5HK$ sites, and $\|\tilde y_k\|_1\le C_5HK\|y_k\|_1\le C_5HK\sqrt{D_En}$.
+Hence $|\Xi|\le C_6(HK)^2$ at every stage, and the coranks of $V_\iota$ are at most $p_*:=D_EC_6(HK)^2+4jr+4j^2P_{\rm tot}\le C_7(HK)^2$.
+Since $H\le C\log^2n$ and $K\le n^{1/8}$, we have $2p_*+1\le\theta_Dn$ for large $N$, which verifies the proviso.
+For large $N$ every probe $h$ satisfies $\|h\|_2\le\|h\|_1\le N^2$.
+
+\emph{Boxes.}
+For a unit $\omega$ and $\kappa\in[K]$ the box $\mathcal B_{\omega,\kappa}$ is the union of the supports of the early probes $\hat h_{t,\kappa,\iota}$, $t\in\omega$, $\iota=1,2$, and of all late probes of the triples $(\omega,\kappa,p)$.
+Early probes lie in pairwise disjoint reserves, and every late triple avoids the supports of all earlier probes, including the early ones.
+Hence two probes belonging to different early triples or to different late triples have disjoint supports, the two members of one late pair lie in the disjoint panels, and the boxes $\mathcal B_{\omega,\kappa}$ are pairwise disjoint.
+
+\subsection{The product property}\label{subsec:in-product}
+
+We regard $F_R$ in \eqref{eq:in-schur} as a polynomial in the real coordinates of the variables $Y_\omega$; its coefficients are functions of the old history and the internal data.
+
+\begin{lemma}\label{lem:in-polar}
+There are $C_3$ and $C_4$, independent of $A$, such that the following holds for $A:=C_3+13$ and all large $N$, on a good old history and for all internal data.
+The polynomial $F_R$ has degree at most $d_\omega$ in the coordinates of each $Y_\omega$, and for every $\kappa\in[K]^l$ some product $\prod_\omega M_\omega$ of $(\omega,\kappa_\omega)$-box monomials, in the sense of Lemma~\ref{lem:in-reverse} with the boxes $\mathcal B_{\omega,\kappa}$, has a coefficient of modulus at least $N^{-C_4H}$ in $F_R$.
+\end{lemma}
+
+\begin{proof}
+\emph{Degrees.}
+In the matrix of \eqref{eq:in-schur}, an entry in a row of the block of a new site $t$ is at most linear in the real coordinates of $z_t$ through $\mathcal Y(z_t)$, an entry in a column of that block is at most linear in them through $\mathcal X(z_t)$, and no other entry depends on $z_t$.
+Every term of the Leibniz expansion uses $j$ rows and $j$ columns of this block, so $F_R$ has degree at most $2j$ in $z_t$ and at most $d_\omega$ in $Y_\omega$.
+
+\emph{Polarization.}
+Fix $\kappa$ and a choice $\tau$ of an index $\tau(\omega,p)\in[k_0]$ for every late pair.
+The slots of the column $t\in\omega$ are the two early slots carrying $\hat h_{t,\kappa_\omega,1},\hat h_{t,\kappa_\omega,2}$ with variables $s_{t,1},s_{t,2}$, and the late slots carrying the members of the pairs $(\tilde y_k,\tilde y'_k)$, $k=\tau(\omega,p)$, of the triples $(\omega,\kappa_\omega,p)$ that belong to this column, with variables $s_{\omega,p}$ for the first member and $s'_{\omega,p}$ for the second.
+Substitute for each $z_t$ the sum over the slots of $t$ of the variable times the probe, and let $\mathrm{Pol}(\kappa,\tau)$ be the coefficient of the product of all $2jr$ variables in the resulting polynomial $F_R(s)$.
+Since the probes in the slots of one unit have pairwise disjoint sets of sites, each real coordinate of $Y_\omega$ lies in the support of at most one slot, and
+\begin{equation}\label{eq:in-pol-expansion}
+ \mathrm{Pol}(\kappa,\tau)=\sum_{(c_\sigma)}\operatorname{coef}_{F_R}\Bigl(\prod_\sigma y_{c_\sigma}\Bigr)\prod_\sigma h_\sigma[c_\sigma],
+\end{equation}
+where $\sigma$ runs over the slots, $h_\sigma$ is the probe in $\sigma$, and $c_\sigma$ runs over the coordinates of the column of $\sigma$ at the sites of $\operatorname{supp}h_\sigma$.
+Indeed a monomial of $F_R$ contributes to the product of all variables only if it contains exactly one coordinate from the support of every slot, each to the first power, and no other coordinate.
+For each unit $\omega$ the coordinates $c_\sigma$ of its $d_\omega$ slots lie at distinct old sites of $\mathcal B_{\omega,\kappa_\omega}$, so every monomial in \eqref{eq:in-pol-expansion} is a product of $(\omega,\kappa_\omega)$-box monomials.
+
+\emph{Reduction.}
+We compute the coefficient in the matrix of \eqref{eq:in-schur} after the substitution.
+Each of its entries in the first $r$ columns or rows outside $\Sigma_b$ has degree one in the variables, and each entry of $\mathbf D_{\rm int}-N^{-1}\mathcal Y(z)\mathbf G\mathcal X(z)$ is the constant entry of $\mathbf D_{\rm int}$ plus a part of degree two.
+If a Leibniz term uses $r-a$ entries of $\Sigma_b$, it uses $a$ entries in the first $r$ rows outside $\Sigma_b$, $a$ entries in the first $r$ columns outside $\Sigma_b$ and $jr-a$ entries of the lower right block, so its degree is at most $2jr$ with equality only if all lower right entries contribute their parts of degree two.
+Hence $\mathbf D_{\rm int}$ does not affect $\mathrm{Pol}(\kappa,\tau)$.
+Expand $N^{-1}\mathcal Y(z_t)\mathbf G\mathcal X(z_{t'})$ as the sum over slots $\sigma$ of $t$ and $\sigma'$ of $t'$ of the product of their variables times $N^{-1}\mathcal Y(h_\sigma)\mathbf G\mathcal X(h_{\sigma'})$.
+Terms with $\sigma=\sigma'$ carry the square of a variable, and removing all such terms does not change the coefficient of a squarefree monomial.
+If one of $\sigma,\sigma'$ is a late slot and they are not the two members of one late pair, the term vanishes by \eqref{eq:in-late-constraints}, applied to the probe constructed later.
+By $\mathcal O=0$ on late probes, the first $r$ rows and columns involve only early slots, with the entries $N^{-1/2}(s_{t,1}+s_{t,2})a_t$ and $N^{-1/2}(s_{t,1}+s_{t,2})b_t$.
+For the two members $y,y'$ of a late pair of a singleton $\{t\}$, the remaining terms of $N^{-1}\mathcal Y(z)\mathbf G\mathcal X(z)$ in the block $(t,t)$ are $s_{\omega,p}s'_{\omega,p}N^{-1}\Psi(y,y')$ by \eqref{eq:in-outputs}.
+For a pair unit $\{t,t'\}$, the remaining terms are $-s_{\omega,p}s'_{\omega,p}N^{-1}\Psi(y,y')$ in the block $(t,t')$ and $s_{\omega,p}s'_{\omega,p}N^{-1}\Psi(y,y')^{\mathsf T}$ in the block $(t',t)$, by Lemma~\ref{lem:in-schur}(3).
+Let $\iota_t\colon\C^j\to\C^{jr}$ be the embedding of the block of $t$, and put $\mathcal J_{\{t\}}(X):=-\iota_tX\iota_t^{\mathsf T}$ and $\mathcal J_{\{t,t'\}}(X):=\iota_tX\iota_{t'}^{\mathsf T}-\iota_{t'}X^{\mathsf T}\iota_t^{\mathsf T}$.
+Let $\mathcal E(s)$ be the matrix with blocks $\sum_{\iota,\iota'}s_{t,\iota}s_{t',\iota'}\mathcal Y(\hat h_{t,\kappa_\omega,\iota})\mathbf G\mathcal X(\hat h_{t',\kappa_{\omega'},\iota'})$, where $\omega\ni t$ and $\omega'\ni t'$.
+For families $X=(X_{\omega,p})$ of $j\times j$ matrices and variables $u=(u_{\omega,p})$ put
+\[
+ \mathfrak M(s,u;X):=\begin{pmatrix}\Sigma_b&N^{-1/2}\bigl((s_{t,1}+s_{t,2})a_t\bigr)_t\\ N^{-1/2}\bigl((s_{t,1}+s_{t,2})b_t\bigr)_t&-N^{-1}\mathcal E(s)+N^{-1}\sum_{\omega,p}u_{\omega,p}\mathcal J_\omega(X_{\omega,p})\end{pmatrix},
+\]
+and let $f(X)$ be the coefficient of $\prod_ts_{t,1}s_{t,2}\prod_{\omega,p}u_{\omega,p}$ in $\det\mathfrak M(s,u;X)$.
+The preceding discussion shows $\mathrm{Pol}(\kappa,\tau)=f(\Psi_\tau)$, where $(\Psi_\tau)_{\omega,p}$ is the output of the pair $\tau(\omega,p)$ of the triple $(\omega,\kappa_\omega,p)$, because the late variables enter only through the products $u_{\omega,p}=s_{\omega,p}s'_{\omega,p}$.
+The coefficient of $\prod u_{\omega,p}$ in $\det(M_0+\sum u_{\omega,p}M_{\omega,p})$ is the mixed derivative at $u=0$, which is a multilinear function of the matrices $M_{\omega,p}$; since $\mathcal J_\omega$ is linear, $f$ is multilinear in $X$.
+By \eqref{eq:in-target} for every late triple,
+\begin{equation}\label{eq:in-weighted}
+ \mathfrak P(\kappa):=\sum_\tau\Bigl(\prod_{\omega,p}w_{\omega,\kappa_\omega,p,\tau(\omega,p)}\Bigr)\mathrm{Pol}(\kappa,\tau)=f(Z,\ldots,Z),
+\end{equation}
+where $w_{\omega,\kappa,p,k}$ are the weights of the triple $(\omega,\kappa,p)$.
+
+\emph{Zero bottom.}
+Expanding the determinant along the diagonal entries of $\Sigma_b$ gives $f(Z,\ldots,Z)=\sum_{\mathcal K\subset[r]}\bigl(\prod_{k\in\mathcal K}s_k\bigr)\mathfrak P_{\mathcal K}$, where $\mathfrak P_{\mathcal K}$ is the same coefficient for the matrix obtained by deleting the rows and columns in $\mathcal K$ from the first $r$ and replacing the remaining part of $\Sigma_b$ by zero.
+For $\mathcal K=\emptyset$, every Leibniz term uses $r$ entries $N^{-1/2}(s_{t,1}+s_{t,2})(a_t)_{\cdot\cdot}$ and $r$ entries $N^{-1/2}(s_{t,1}+s_{t,2})(b_t)_{\cdot\cdot}$, which already carry degree $2r$ in the early variables, so no entry of $\mathcal E(s)$ contributes.
+Call the first coordinate of each block active and the others inactive.
+The matrix $\mathcal J_\omega(Z)$ vanishes on the active rows and columns, and on the inactive ones of $\omega$ it equals $J_\omega:=-I_{j-1}$ for a singleton and $J_\omega:=\begin{pmatrix}0&I_{j-1}\\-I_{j-1}&0\end{pmatrix}$ for a pair, so $|\det J_\omega|=1$ and $J_\omega$ has size $m_\omega$.
+Let $\mathcal W:=\bigoplus_\omega\nu_\omega J_\omega$ with $\nu_\omega:=\sum_pu_{\omega,p}$, let $\mathsf A_{\rm act}$ be the $r\times r$ matrix with columns $(s_{t,1}+s_{t,2})a_te_1$ and $\mathsf B_{\rm act}$ the $r\times r$ matrix with rows $(s_{t,1}+s_{t,2})e_1^{\mathsf T}b_t$, and let $\mathsf A_{\rm in},\mathsf B_{\rm in}$ collect the inactive columns and rows.
+After a permutation of rows and columns the relevant matrix is
+\[
+ \begin{pmatrix}0&N^{-1/2}\mathsf A_{\rm act}&N^{-1/2}\mathsf A_{\rm in}\\ N^{-1/2}\mathsf B_{\rm act}&0&0\\ N^{-1/2}\mathsf B_{\rm in}&0&N^{-1}\mathcal W\end{pmatrix}.
+\]
+When all $\nu_\omega\ne0$, the Schur complement of $N^{-1}\mathcal W$ only changes the upper left zero block, and $\det\begin{pmatrix}X&Y\\W&0\end{pmatrix}=(-1)^r\det Y\det W$ for $r\times r$ blocks; as a polynomial identity,
+\[
+ \det=(-1)^rN^{-r}\det\mathsf A_{\rm act}\det\mathsf B_{\rm act}\prod_\omega\bigl(N^{-1}\nu_\omega\bigr)^{m_\omega}\det J_\omega .
+\]
+Here $\det\mathsf A_{\rm act}=\prod_t(s_{t,1}+s_{t,2})\det(c_1,\ldots,c_r)$ and $\det\mathsf B_{\rm act}=\prod_t(s_{t,1}+s_{t,2})\det(\varrho_1;\ldots;\varrho_r)$.
+The coefficient of $\prod_ts_{t,1}s_{t,2}$ in $\prod_t(s_{t,1}+s_{t,2})^2$ is $2^r$, and that of $\prod_pu_{\omega,p}$ in $\nu_\omega^{m_\omega}$ is $m_\omega!$.
+Since $\sum_\omega m_\omega=(j-1)r$, \eqref{eq:in-volumes} gives
+\[
+ |\mathfrak P_\emptyset|=2^r\prod_\omega m_\omega!\;N^{-jr}\bigl|\det(c_1,\ldots,c_r)\bigr|\bigl|\det(\varrho_1;\ldots;\varrho_r)\bigr|\ge N^{-jr}\eta_0^{2r}\ge N^{-C_3H},
+\]
+with $C_3:=2q+2C_0+4$, because $\eta_0\ge N^{-C_0/2-1}$ and $r\le2H$.
+
+\emph{Nonzero bottom.}
+Let $\mathcal K\ne\emptyset$ with $|\mathcal K|=a'$.
+A contributing Leibniz term uses $r-a'$ entries from each of the two linear blocks, which carry early degree $2(r-a')$, so it uses exactly $a'$ entries of $\mathcal E(s)$ and $(j-1)r$ entries of the late part.
+The coefficients of the variables in the linear entries are at most $\|\mathcal X(\hat h)\|,\|\mathcal Y(\hat h)\|\le C_BN^2$, those in the entries of $N^{-1}\mathcal E(s)$ are at most $2N^{-1}C_B^2N^4\|\mathbf G\|=2C_B^2N^3s_{r+1}^{-1}$ by Lemma~\ref{lem:in-schur}(1), and those in the late entries are at most $N^{-1}$.
+The number of Leibniz terms times the number of monomial choices in their entries is at most $(2jr)!\,(4j)^{2jr}\le N^H$ for large $N$.
+Hence $|\mathfrak P_{\mathcal K}|\le N^{11H}(N^4/s_{r+1})^{a'}$ for large $N$, and, since $s_k\le s_r<N^{-AH}s_{r+1}$ for $k\in\mathcal K$,
+\[
+ \sum_{\mathcal K\ne\emptyset}\Bigl(\prod_{k\in\mathcal K}s_k\Bigr)|\mathfrak P_{\mathcal K}|\le N^{11H}\sum_{a'=1}^r\binom r{a'}N^{(4-AH)a'}\le N^{11H}\cdot3rN^{4-AH}\le N^{(12-A)H}=N^{-(C_3+1)H}.
+\]
+Therefore $|\mathfrak P(\kappa)|\ge|\mathfrak P_\emptyset|/2\ge N^{-C_3H}/2$.
+
+\emph{Conclusion.}
+By \eqref{eq:in-target}, $\sum_\tau\prod_{\omega,p}|w_{\omega,\kappa_\omega,p,\tau(\omega,p)}|=\prod_{\omega,p}\sum_k|w_{\omega,\kappa_\omega,p,k}|\le(\sqrt{jN}/c_D)^{(j-1)r}\le N^{2qH}$, so by \eqref{eq:in-weighted} some $\tau$ has $|\mathrm{Pol}(\kappa,\tau)|\ge N^{-(C_3+2q)H}/2$.
+By \eqref{eq:in-pol-expansion}, $|\mathrm{Pol}(\kappa,\tau)|\le\max|\operatorname{coef}|\prod_\sigma\|h_\sigma\|_1\le\max|\operatorname{coef}|\,N^{4jr}$, the maximum taken over the monomials in \eqref{eq:in-pol-expansion}.
+Thus one of these products of box monomials has a coefficient of modulus at least $N^{-C_4H}$ with $C_4:=C_3+10q+1$.
+\end{proof}
+
+\subsection{Proof of Proposition~\ref{prop:initial}}\label{subsec:in-proof}
+
+Let $A:=C_3+13$ be as in Lemma~\ref{lem:in-polar}; it depends only on $q$ and $C_0$.
+Fix a good old history and the internal data, and let $\mathcal F$ denote the $\sigma$-field they generate.
+The index $r$, the gap pencil, the matrices $U_b,V_b,\Sigma_b,\mathbf G$, the sets $R_g$, the units, the probes and the boxes are $\mathcal F$-measurable (Remark~\ref{rem:in-measurable}), and if $r=0$ there is nothing to prove.
+
+\emph{One group.}
+Fix $g$ and apply Lemma~\ref{lem:in-reverse} to the variables $Y_\omega$ of the units of $R_g$, with $m:=n$, $\nu:=\mu^{\otimes|\omega|}$, $D:=D_E|\omega|$, $d:=d_\omega$, which are the same for all units, with $F:=F_{R_g}$, the boxes of Section~\ref{subsec:in-construction}, and $\lambda:=N^{-C_4H}$.
+The variables $Y_\omega$ are independent of $\mathcal F$ with the stated laws, $F_{R_g}$ and the boxes are $\mathcal F$-measurable, and the hypotheses on degrees and coefficients hold by Lemma~\ref{lem:in-polar}; hence the lemma applies conditionally on $\mathcal F$.
+Here $l\le 2H$, $L_*=\lceil K/(12(l+1))\rceil\ge n^{1/8}/(50H)$ for large $N$, and $\lceil p_0L_*/2\rceil\ge2$ for large $N$.
+With $D_0=2(nD)^{dl}$ we have $\log(2D_0/c_1)\le C(H+1)\log N$, so $\lambda(c_1/(2D_0))^l\ge N^{-CH^2}$ for a constant $C$ depending only on $q$, $d$, the laws, $C_0$ and $c_D$.
+By \eqref{eq:in-schur} and Lemma~\ref{lem:in-reverse},
+\[
+ \Pr\Bigl\{\bigl|\det\widehat{\mathbf L}_{[n]\cup R_g}\bigr|<N^{-CH^2}\prod_{k>r}s_k\ \Big|\ \mathcal F\Bigr\}\le\Pr\bigl\{|F_{R_g}|<N^{-CH^2}\bigm|\mathcal F\bigr\}\le 2eH\,\phi_{\nu,d}(L_*)=n^{-1/16+o(1)},
+\]
+where $o(1)$ depends only on $q$, $d$ and the laws, because $\phi_{\nu,d}(L)=L^{-1/2+o(1)}$, $L_*\ge n^{1/8-o(1)}$ and $H=n^{o(1)}$.
+
+\emph{Forty groups.}
+The groups are disjoint, so the families $(x_{a,i,t})_{a\le d,\,i\le n,\,t\in R_g}$, $g=1,\ldots,40$, consist of distinct strict upper entries; they are independent of each other and of $\mathcal F$, also conditionally on the $\mathcal F$-measurable sets $R_g$.
+For each $g$ the failure event is a function of $\mathcal F$ and of the $g$-th family.
+Hence, conditionally on $\mathcal F$, the forty failure events are independent, and the probability that all of them occur is at most $(n^{-1/16+o(1)})^{40}=n^{-5/2+o(1)}$.
+This proves the first assertion of the precise statement in Section~\ref{subsec:in-conventions}, and Lemma~\ref{lem:in-gap-product} proves \eqref{eq:gap-product} for the gap pencil.
+
+\emph{Return to the pencil.}
+Suppose that for some $g$ the determinant after the initial step has modulus at least $N^{-CH^2}\prod_{k>r}s_k$; this includes $r=0$.
+By Lemma~\ref{lem:in-normalized}, $|\det S|\le\|S\|^j=1$, Lemma~\ref{lem:in-gap-product}, and $\min(1,\sigma_{\min}(S)x)\ge\sigma_{\min}(S)\min(1,x)$,
+\[
+ \bigl|\det\mathbf L_{[n]\cup R_g}\bigr|=|\det S|^{-n-r}\bigl|\det\widehat{\mathbf L}_{[n]\cup R_g}\bigr|\ge|\det S|^{-n}N^{-CH^2-3AH^3}\pi_{jn-2H}(\widehat{\mathbf L}_n)\min(1,s_{2H+1})^{2H}
+\]
+\[
+ \ge N^{-CH^2-3AH^3}\sigma_{\min}(S)^{2H}\,\pi_{jn-2H}(\mathbf L_n)\min\bigl(1,\sigma_{jn-2H}(\mathbf L_n)\bigr)^{2H}.
+\]
+Since $\sigma_{\min}(S)^{2H}\ge N^{-H}$ for large $N$, this gives \eqref{eq:in-converted} after enlarging $C$ by one.
+\qed
+
+\begin{remark}\label{rem:in-measurable}
+All selections in Sections~\ref{subsec:in-gap}--\ref{subsec:in-construction} can be made by Borel rules in the old history.
+The singular value decomposition and the coordinate sets of Lemma~\ref{lem:in-maxvol} are chosen by the first admissible choice in fixed enumerations, for instance by Gram--Schmidt applied to the images of the coordinate vectors under the spectral projections, and the first maximizer among the finitely many coordinate sets.
+The witnesses of Step~2 range over an open nonempty set, defined by the strict inequalities $|f|>\|f\|_{\rm HS}/8$, $|f'|>\|f'\|_{\rm HS}/8$ and $\|h\|_2<2\sqrt{D_En}$, and the first point with rational coordinates in a fixed enumeration is chosen.
+In Step~4, let $\mathcal S_0$ be the countable set of unit pairs whose coordinates in Borel bases of $V_1,V_2$ are rational after normalization; the convex hull of $\pm\Psi(\mathcal S_0)$ is dense in that of $\pm\Psi$ of all unit pairs, which contains the closed ball of radius $c_D\delta_N$ by the proof of Lemma~\ref{lem:in-realize}, and a convex set in a finite-dimensional space whose closure contains a ball contains the concentric ball of half the radius.
+Hence \eqref{eq:in-target} holds with pairs from $\mathcal S_0$ and the weight bound doubled, which changes only the constant $C_4$, and the first admissible finite tuple in a fixed enumeration is chosen, with weights given by the least-norm solution.
+The functional $\vartheta$ in Lemma~\ref{lem:in-reverse} satisfies strict inequalities, so it can be taken as the first point of a fixed countable dense subset of the sphere with this property, and the monomials $\eta_k$ are chosen by a fixed enumeration.
+\end{remark}
+

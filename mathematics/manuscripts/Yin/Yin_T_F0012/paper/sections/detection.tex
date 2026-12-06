@@ -1,0 +1,101 @@
+\section{Joint detection of blocks at several parameters}\label{sec:detection}
+
+\subsection{One restoration step}\label{subsec:one-step}
+
+Fix a nonzero irreducible tuple $B$ in $M_j(\C)$, a prefix size $m<N$ and a new site $s>m$ that is added to the first $m$ sites.
+We write $\mathbf L:=\mathbf L_m$ for the old pencil, assume it invertible, and put $G:=\mathbf L^{-1}$ with $j\times j$ blocks $G_{ii'}$, $i,i'\le m$.
+The fresh entries are $x_{a,i}:=N^{1/2}(W_a^{(N)})_{is}$, $i\le m$; they are independent copies of $\xi_a$ and independent of $\mathbf L$.
+By the Schur complement formula,
+\begin{equation}\label{eq:schur-ratio}
+ \frac{\det\mathbf L_{\{1,\ldots,m,s\}}}{\det\mathbf L}=\det\Sigma,\qquad
+ \Sigma:=I_j+\sum_aB_a(W_a)_{ss}-\frac1N\sum_{a,b}\sum_{i,i'\le m}\overline{x_{a,i}}\,x_{b,i'}\,B_aG_{ii'}B_b ,
+\end{equation}
+where $\mathbf L_{\{1,\ldots,m,s\}}$ is the pencil on the sites $1,\ldots,m,s$.
+Thus $\det\Sigma$ is a polynomial of degree at most $2j$ in the real coordinates of the fresh entries.
+Its homogeneous part of degree $2j$ is $(-N)^{-j}\det(\sum_{a,b}\sum_{i,i'}\overline{x_{a,i}}x_{b,i'}B_aG_{ii'}B_b)$.
+
+To exploit independence we split the old sites into disjoint \emph{panels}, fixed before the fresh entries are drawn.
+For two panels $\Pi,\Pi'$ and colors $a,b$, the \emph{corner} of the step is the bilinear map
+\[
+ (y,y')\longmapsto\sum_{i\in\Pi,\,i'\in\Pi'}\overline{y_i}\,y'_{i'}\,B_aG_{ii'}B_b\in M_j(\C),
+ \qquad y\in\C^{\Pi},\ y'\in\C^{\Pi'} .
+\]
+When several spectral parameters $w_1,\ldots,w_k$ are tested at the same step, each parameter $w_v$ has its own block tuple $B(v)$, old pencil and inverse $G(v)$, while the fresh entries are common.
+A real test is a family $C=(C_v)_v\in\bigoplus_vM_j(\C)$, acting on a family $(Q_v)_v$ of $j\times j$ matrices by $\Rea\sum_v\Tr(C_v^*Q_v)$.
+
+\subsection{The algebraic core}
+
+\begin{lemma}\label{lem:direct-sum}
+Let $B(1),\ldots,B(k)$ be nonzero irreducible tuples, of sizes $j_1,\ldots,j_k$, which are pairwise inequivalent.
+For every $(Y_1,\ldots,Y_k)\in\bigoplus_vM_{j_v}(\C)$ there is an element $z$ of the span of nonempty words in $x_1,\ldots,x_d$ such that $z(B(v))=Y_v$ for all $v$.
+\end{lemma}
+
+\begin{proof}
+Let $\mathcal F$ be the free unital algebra on $x_1,\ldots,x_d$, $\mathcal I$ the ideal spanned by nonempty words, and $\pi_v\colon\mathcal F\to M_{j_v}(\C)$ the evaluation at $B(v)$.
+Each $\pi_v$ is surjective by Burnside's theorem, so $\ker\pi_v$ is a maximal two-sided ideal.
+If $\ker\pi_v=\ker\pi_{v'}$, then $\pi_{v'}\circ\pi_v^{-1}$ is an algebra isomorphism $M_{j_v}(\C)\to M_{j_{v'}}(\C)$, hence $j_v=j_{v'}$ and, by the Skolem--Noether theorem, it is inner, so $B(v)$ and $B(v')$ are equivalent.
+Thus the kernels are distinct maximal ideals, pairwise comaximal, and the Chinese remainder theorem gives $e_v\in\mathcal F$ with $\pi_{v'}(e_v)=\delta_{vv'}I$.
+By Lemma~\ref{lem:irreducible}(1) there is $i_v\in\mathcal I$ with $\pi_v(i_v)=Y_v$.
+Then $z:=\sum_ve_vi_v\in\mathcal I$ has the required values.
+\end{proof}
+
+\begin{lemma}\label{lem:trace-duality}
+In the setting of Lemma~\ref{lem:direct-sum}, let $C_v\in M_{j_v}(\C)$.
+If $\sum_v\Tr\bigl(C_v^*B_a(v)\,z(B(v))\,B_b(v)\bigr)=0$ for all colors $a,b$ and all $z\in\mathcal I$, then $C_v=0$ for all $v$.
+\end{lemma}
+
+\begin{proof}
+Fix $v$ and choose $z$ by Lemma~\ref{lem:direct-sum} with $z(B(v))=Y$ arbitrary and $z(B(v'))=0$ for $v'\ne v$.
+Then $\Tr(B_b(v)C_v^*B_a(v)Y)=0$ for all $Y$, so $B_b(v)C_v^*B_a(v)=0$ for all $a,b$.
+Hence $C_v^*$ maps $\sum_a\operatorname{ran}B_a(v)=\C^{j_v}$ into $\bigcap_b\ker B_b(v)=0$ by Lemma~\ref{lem:irreducible}(2).
+\end{proof}
+
+\subsection{Nonaxial colors}
+
+We call the law $\xi_a$ \emph{nonaxial} if its real covariance in $\C\cong\R^2$ has rank two, or if it is supported on a line $e^{i\theta}\R$ with $\sin2\theta\ne0$.
+Otherwise $\xi_a$ is supported on $\R$ or on $i\R$, and we call it \emph{real} or \emph{imaginary}, respectively.
+
+Let $G_v:=(I_j\otimes1+\sum_aB_a(v)\otimes s_a)^{-1}$ be the free inverse, which is affiliated with $M_j(\M)$ because the constant term is invertible.
+The finite inverses $G(v)$ are compared with $G_v$ through the corners.
+Fix an actual unit phase $\alpha_a$ in the real support of each $\xi_a$.
+Polarizing the incoming and returning fresh entries of two colors $a,b$ on two distinct panels and comparing with the free inverse, the real test $C$ applied to the corners has, up to a common nonzero real factor, the free counterpart
+\begin{equation}\label{eq:polarized-test}
+ \overline{\alpha_a}\alpha_b\sum_v\Bigl\{\Tr\bigl(C_v^*B_a(v)G_vB_b(v)\bigr)+\Tr\bigl(C_vB_a(v)^*G_v^*B_b(v)^*\bigr)\Bigr\},
+\end{equation}
+together with its complex conjugate for the companion tuple.
+
+\begin{proposition}\label{prop:nonaxial-detection}
+Let $(w_1,\ldots,w_k)$ satisfy the conclusions of Corollary~\ref{cor:generic-tuples}, and let one nonzero block be selected at each $w_v$, each having a nonzero coefficient on some nonaxial color.
+Fix the panels of Definition~\ref{def:det-panels}.
+Then there are $c,\theta,c_1>0$ and $C_1<\infty$ such that, for every $N$, outside an event of probability at most $C_1e^{-c_1N}$ that depends only on the entries among the first $n$ sites, the following holds.
+For every unit real test $C$, every ordered pair of distinct panels and every family $F$ of admissible inverses in the sense of Definition~\ref{def:det-admissible}, the $C$-tested corner matrix $M^C_{\Pi\Pi'}[F]$ of Definition~\ref{def:det-corner} has at least $\theta n-4\max_vj_v\,\mathrm R(F)$ singular values at least $c$.
+\end{proposition}
+
+\begin{proof}
+See Appendix~\ref{app:detection}; Remark~\ref{rem:det-usage} shows that the current, cut and padded inverses used in Section~\ref{sec:restoration} have rank defect $\mathrm R(F)=O(k_N)$.
+\end{proof}
+
+\subsection{Real and imaginary colors}\label{subsec:axial}
+
+Suppose every selected block has zero coefficients on all nonaxial colors.
+Then the swapped term in \eqref{eq:polarized-test} involves the transposed tuple, and separation of a block from its transpose at the same parameter is not available (Corollary~\ref{cor:generic-tuples} only separates different conjugation indices).
+Write $W_a=\gamma_aX_a$ with $\gamma_a\in\{1,i\}$ and $X_a$ real, so that $X_a^{\mathsf T}=\epsilon_aX_a$ with $\epsilon_a=1$ for real and $\epsilon_a=-1$ for imaginary colors, except for the diagonal of imaginary colors.
+The four traces in the polarized physical test involve the tuples $\widetilde B_a:=\gamma_aB_a$, $\epsilon_a\widetilde B_a^{\mathsf T}$, $\overline{\widetilde B_a}$ and $\epsilon_a\widetilde B_a^*$, which are reflections of the selected block in the sense of Section~\ref{sec:separation} with $\Gamma=\{\pm1,\pm i\}$.
+By Corollary~\ref{cor:generic-tuples}, the conjugated tuples are inequivalent to the unconjugated ones, at the same and at different parameters.
+
+\begin{proposition}\label{prop:axial-detection}
+Under the hypotheses of Corollary~\ref{cor:generic-tuples}, at each selected parameter one of the following holds for the selected block.
+\begin{enumerate}
+\item \emph{Noisy diagonal.} Some imaginary color with nonzero coefficient has a diagonal law of positive variance. Let $\mathcal N$ be the real space of tests for which the free counterpart \eqref{eq:polarized-test}, together with its companion conjugate, is scalar for every pair of colors, and let $P_0,P_1$ be the orthogonal projections onto $\mathcal N^\perp$ and $\mathcal N$. Then the conclusion of Proposition~\ref{prop:nonaxial-detection} holds for the tests $P_0C+N^{1/2}P_1C$ and for the tests $N^{1/2}C$, $C$ a unit test.
+\item \emph{Inequivalent transpose.} The tuple $(\epsilon_a\widetilde B_a^{\mathsf T})_a$ is not equivalent to $(\widetilde B_a)_a$. Then the conclusion of Proposition~\ref{prop:nonaxial-detection} holds.
+\item \emph{Symmetric form.} There is an invertible symmetric $S$ with $\widetilde B_a^{\mathsf T}S=\epsilon_aS\widetilde B_a$ for all $a$. Then, after left multiplication of the block pencil by $S$, the outputs are complex symmetric and the conclusion of Proposition~\ref{prop:nonaxial-detection} holds for tests $C_v$ ranging over the complex symmetric matrices.
+\item \emph{Skew form.} There is an invertible skew-symmetric $S$ with $\widetilde B_a^{\mathsf T}S=\epsilon_aS\widetilde B_a$ for all $a$. Then $j$ is even, the normalized pencils are skew-symmetric with singular values of even multiplicity, and the conclusion of Proposition~\ref{prop:nonaxial-detection} holds for the cross outputs $K$ of two new sites restored together, with tests ranging over $M_j(\C)$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+See Appendix~\ref{app:axial}.
+\end{proof}
+
+The targets of the restoration in Section~\ref{sec:restoration} are $I_j-ee^*$ at an initial step and $I_j$ at a regular step, for a unit vector $e$; in the symmetric case $e$ is real and the targets are symmetric, and in the noisy case they are multiplied by $\delta$.
+In the skew case the cross output of two new sites $s,s'$ restored together has the form $\begin{pmatrix}0&K\\-K^{\mathsf T}&0\end{pmatrix}$ with $K\in M_j(\C)$, and the targets are $K=I_j-ee^{\mathsf T}$ and $K=I_j$.

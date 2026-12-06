@@ -1,0 +1,77 @@
+\section{Introduction}\label{sec:introduction}
+
+For a non-self-adjoint random matrix, weak convergence of the singular value distributions of all shifts does not by itself determine the limit of the eigenvalue distribution.
+The eigenvalues are governed by the logarithmic potential, and the smallest singular values of the shifted matrices can carry a non-negligible part of it.
+For a polynomial in independent Wigner matrices, the natural limit is the Brown measure of the same polynomial evaluated at free semicircular elements.
+This paper proves this convergence almost surely when the entries have fixed laws with only a finite second moment, under every coupling of the different matrix sizes.
+
+\subsection{The model}\label{subsec:model}
+
+Fix an integer $d\ge1$.
+For each $a\in\{1,\ldots,d\}$ fix a complex random variable $\xi_a$ with $\E\xi_a=0$ and $\E|\xi_a|^2=1$, and a real random variable $\zeta_a$ with $\E\zeta_a=0$ and $\E\zeta_a^2<\infty$.
+The real and imaginary parts of $\xi_a$ may be dependent, and the laws may have atoms.
+For every $N\ge1$, let $W^{(N)}=(W^{(N)}_1,\ldots,W^{(N)}_d)$ be a $d$-tuple of $N\times N$ Hermitian random matrices with the following law:
+the families $\{(W_a^{(N)})_{kl}:1\le k\le l\le N\}$, $a=1,\ldots,d$, are independent; within the $a$-th family the entries are independent, the entries with $k<l$ are distributed as $N^{-1/2}\xi_a$, and the diagonal entries are distributed as $N^{-1/2}\zeta_a$.
+The entries below the diagonal are the complex conjugates of those above it.
+All $W^{(N)}$, $N\ge1$, are defined on one probability space, and no assumption is made on the joint law of $W^{(N)}$ and $W^{(N')}$ for $N\ne N'$.
+We call such a choice of joint law a \emph{coupling}.
+
+Let $P\in\C\langle x_1,\ldots,x_d\rangle$ be a fixed noncommutative polynomial in self-adjoint indeterminates; $P$ need not be self-adjoint.
+Put $P_N:=P(W^{(N)})$ and let
+\[
+ \mu_N:=\frac1N\sum_{k=1}^N\delta_{\lambda_k(P_N)}
+\]
+be its empirical eigenvalue distribution, counted with algebraic multiplicity.
+
+Let $(\M,\tau)$ be a finite von Neumann algebra with a faithful normal tracial state, containing free standard semicircular elements $s_1,\ldots,s_d$, and put $p:=P(s_1,\ldots,s_d)\in\M$.
+For $x\in\M$ the Fuglede--Kadison determinant is $\Delta(x):=\exp\tau(\log|x|)\in[0,\infty)$ \cite{FK52}, and the Brown measure $\mu_x$ is the probability measure on $\C$ given in the sense of distributions by
+\[
+ \mu_x:=\frac1{2\pi}\nabla^2\log\Delta(x-w),
+\]
+where $\nabla^2$ is the Laplacian in the real coordinates of $w$; see \cite{HL00}.
+For an $N\times N$ matrix $A$ and the normalized trace, $\Delta(A-w)=|\det(A-w)|^{1/N}$ and $\mu_A$ is the empirical eigenvalue distribution of $A$.
+We write
+\[
+ L_N(w):=\frac1N\log|\det(P_N-w)|,\qquad u(w):=\log\Delta(p-w),
+\]
+so that $\mu_N=\frac1{2\pi}\nabla^2L_N$ and $\mu_p=\frac1{2\pi}\nabla^2u$.
+Area measure on $\C$ is denoted by $dA$, and $\sigma_1(X)\ge\sigma_2(X)\ge\cdots$ denote the singular values of a square matrix $X$.
+
+\subsection{Main results}\label{subsec:main-results}
+
+\begin{maintheorem}\label{thm:A}
+In the model of Section~\ref{subsec:model}, fix a polynomial $P\in\C\langle x_1,\ldots,x_d\rangle$ and a coupling.
+Almost surely, $L_N\to u$ in $L^1_{\mathrm{loc}}(\C,dA)$ as $N\to\infty$, and $\mu_N$ converges weakly to the Brown measure $\mu_p$.
+In particular there is one event of probability one on which $\int f\,d\mu_N\to\int f\,d\mu_p$ for every bounded continuous function $f\colon\C\to\R$.
+\end{maintheorem}
+
+The convergence holds through all $N$, not only along a subsequence.
+Since the coupling is arbitrary, Theorem~\ref{thm:A} is equivalent to summability of the probabilities of fixed deviations (Lemma~\ref{lem:couplings}).
+The following quantitative consequence concerns the smallest singular values.
+
+\begin{maintheorem}\label{thm:B}
+In the setting of Theorem~\ref{thm:A}, put $h_N:=\lceil\log(N+3)\log\log(N+3)\rceil$.
+For every $R>0$ and $\varepsilon>0$,
+\[
+ \sum_{N>h_N}\Pr\Bigl\{\frac1N\int_{|w|\le R}\sum_{k=1}^{h_N}\log^-\sigma_{N+1-k}(P_N-w)\dd A(w)>\varepsilon\Bigr\}<\infty .
+\]
+\end{maintheorem}
+
+\subsection{Outline of the proof}\label{subsec:outline}
+
+The weak convergence of the singular value distributions of $P_N-w$ is a statement about self-adjoint polynomials, and it controls the logarithmic potential from above and after removing the smallest singular values (Proposition~\ref{prop:hermitian}).
+Section~\ref{sec:reduction} reduces Theorem~\ref{thm:A} to the following lower bound: for every disk $D$ and every $\eta>0$, the area of the set of $w\in D$ with $L_N(w)<u(w)-\eta$ tends to zero almost surely.
+Theorem~\ref{thm:B} follows from Theorem~\ref{thm:A} and the arbitrariness of the coupling.
+
+To prove the lower bound we linearize $P$ (Section~\ref{sec:linearization}).
+At each spectral parameter $w$, the linearization becomes, after a constant normalization, a monic pencil $I+\sum_aB_a(w)\otimes x_a$, and a unitary change of basis makes it block upper triangular with irreducible diagonal blocks.
+The finite logarithmic determinant splits into the corresponding sum over blocks, and the free one is bounded above by the corresponding sum of free block values, so it suffices to bound each block from below.
+
+For a block of size $j$ we compare the full $jN$-dimensional matrix with its principal submatrix on the first $n=N-k_N$ sites, where $k_N$ is of order $\log^2N$.
+On the old sites, the logarithmic product of all but the smallest $O(\log^2N)$ singular values converges almost surely to the free value through all sizes (Section~\ref{sec:trims}).
+The remaining part is controlled by restoring the omitted sites one at a time: the ratio of determinants at each step is a polynomial in the fresh entries connecting the new site to the old ones.
+Its anticoncentration uses only the second moments of the entry laws and gives a failure probability that is a small negative power of $N$ (Section~\ref{sec:restoration}).
+This bound is not summable, so we test several spectral parameters at once.
+For almost every finite family of spectral parameters, the blocks at different parameters, and their reflections by conjugation and transposition, are pairwise inequivalent (Section~\ref{sec:separation}).
+The fresh entries then detect all chosen blocks independently (Section~\ref{sec:detection}), and simultaneous failure at many parameters has summable probability.
+A moment bound for the area of the bad set completes the proof (Section~\ref{sec:area}).

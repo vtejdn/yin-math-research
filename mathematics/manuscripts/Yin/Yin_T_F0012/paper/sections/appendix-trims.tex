@@ -1,0 +1,438 @@
+\section{Proof of Proposition~\ref{prop:trims}}\label{app:trims}
+
+Throughout this appendix $B=(B_a)_{a=1}^d$, $\mathbf L_m$, $f$, $H$, $k_N$ and $n$ are as in Section~\ref{sec:trims}, and $\nu_\theta$, $C$ and $\kappa$ are as in Lemma~\ref{lem:free-small-mass}.
+We put
+\[
+ S:=\sum_{a=1}^dB_a\otimes s_a,\qquad
+ X_\theta:=I_j\otimes1+\theta S,\qquad
+ \omega:=\Bigl(\sum_{a=1}^d\|B_a\|^2\Bigr)^{1/2}>0,\qquad
+ Q_0:=2+2\sum_{a=1}^d\|B_a\| .
+\]
+Thus $\nu_\theta$ is the distribution of $|X_\theta|$ with respect to $\tr_j\otimes\tau$, and $f=j\int\log x\dd\nu_1(x)$.
+Constants called $c_i$, $C_i$ depend only on $B$ and on the laws of $\xi_1,\ldots,\xi_d$, unless further dependence is indicated.
+
+\subsection{Conventions and inputs}
+
+For a complex matrix $Z$ with $p$ columns we write $\sigma_1(Z)\ge\sigma_2(Z)\ge\cdots$ for its singular values, with missing singular values equal to zero, $\pi_i(Z):=\prod_{k\le i}\sigma_k(Z)$ and $\pi_0(Z):=1$.
+For a matrix $U$ with $k$ columns put $\operatorname{vol}_k(U):=\det(U^*U)^{1/2}$.
+We use the following standard facts of linear algebra.
+\begin{enumerate}
+\item $\pi_k(Z)=\|\Lambda^kZ\|$, where $\Lambda^kZ$ is the $k$-th exterior power; its matrix entries in the exterior bases built from the standard bases are the $k\times k$ minors of $Z$; consequently $\pi_k(XZY)\le\|X\|^k\pi_k(Z)\|Y\|^k$ and $\pi_k(ZY)\le\pi_k(Z)\pi_k(Y)$.
+\item If $P,Q$ are contractions, then $\sigma_i(PZQ)\le\sigma_i(Z)$ for every $i$; in particular the singular values of a principal submatrix are bounded by those of the matrix with the same index.
+\item $|\sigma_i(Z)-\sigma_i(Z')|\le\|Z-Z'\|$ for every $i$.
+\item If $U$ has $k$ columns $u_1,\ldots,u_k$, then $\operatorname{vol}_k(U)=\pi_k(U)=\|u_1\wedge\cdots\wedge u_k\|\ge\sigma_k(U)^k$, and $\operatorname{vol}_k(PU)\le\operatorname{vol}_k(P'U)$ for orthogonal projections $P\le P'$, since $U^*PU\le U^*P'U$.
+For a square matrix $[Y,Z]$ split into two blocks of columns, $|\det[Y,Z]|\le\operatorname{vol}(Y)\operatorname{vol}(Z)$.
+\end{enumerate}
+
+We use Proposition~\ref{prop:hermitian} in the following matrix-coefficient form, which is the same self-adjoint convergence statement for the matrix polynomial $X_N^*X_N$.
+
+\begin{proposition}[Matrix form of Proposition~\ref{prop:hermitian}]\label{prop:tr-hermitian-matrix}
+Let $A_0,A_1,\ldots,A_d\in M_j(\C)$, put $X_N:=A_0\otimes I_N+\sum_aA_a\otimes W^{(N)}_a$ and $X:=A_0\otimes1+\sum_aA_a\otimes s_a$, and let $\nu_X$ be the distribution of $|X|$ with respect to $\tr_j\otimes\tau$.
+Fix a coupling and $\delta>0$.
+Almost surely,
+\[
+ \frac1{jN}\sum_{i=1}^{jN}\log\max\bigl(\delta,\sigma_i(X_N)\bigr)\longrightarrow\int\log\max(\delta,x)\dd\nu_X(x).
+\]
+\end{proposition}
+
+\begin{proof}
+This is the first assertion of Proposition~\ref{prop:herm-matrix}.
+\end{proof}
+
+For a unit vector $e\in\C^j$ put
+\[
+ K_e:=\sum_{a=1}^dB_aee^*B_a^*,\qquad K'_e:=\sum_{a=1}^dB_a^*ee^*B_a .
+\]
+We use Lemma~\ref{lem:low-space} with $S=\emptyset$ in the following form, in which the form is $K_e$ on the left and $K'_e$ on the right, uniformly over all unit $e$.
+There are $c_*,\beta_*>0$ and events $E^{\mathrm{ls}}_N$ with $\sum_N\Pr\bigl((E^{\mathrm{ls}}_N)^c\bigr)<\infty$ such that, on $E^{\mathrm{ls}}_N$, for all $N/2\le m\le N$, all unit $e\in\C^j$ and all unit $v\in\C^j\otimes\C^m$,
+\begin{equation}\label{eq:tr-low}
+ \|\mathbf L_m^*v\|\le c_*\ \Longrightarrow\ \langle v,(K_e\otimes I_m)v\rangle\ge\beta_*,
+ \qquad
+ \|\mathbf L_mv\|\le c_*\ \Longrightarrow\ \langle v,(K'_e\otimes I_m)v\rangle\ge\beta_* .
+\end{equation}
+For $j=1$ the tuple is a nonzero vector of scalars, $K_e=K'_e=\omega^2$ for every unit $e$, and \eqref{eq:tr-low} holds deterministically with $E^{\mathrm{ls}}_N$ the whole space, any $c_*>0$ and $\beta_*=\omega^2$.
+Since $\langle v,(K_e\otimes I_m)v\rangle\le\|K_e\|\le\omega^2$, we may and do assume $\beta_*\le\omega^2$.
+
+Let $\mathcal A_m\subset M_{jm}(\C)$ be the set of matrices $L$ satisfying \eqref{eq:tr-low} with $L$ in place of $\mathbf L_m$, and let $\overline{\mathcal A}_m$ be its closure.
+If $L\in\overline{\mathcal A}_m$, then \eqref{eq:tr-low} holds for $L$ with $c_*/2$ in place of $c_*$.
+Indeed, if $L_k\in\mathcal A_m$ converge to $L$ and $\|L^*v\|\le c_*/2$, then $\|L_k^*v\|\le c_*$ for large $k$, and similarly on the right.
+On $E^{\mathrm{ls}}_N$ we have $\mathbf L_m\in\overline{\mathcal A}_m$ for all $N/2\le m\le N$, and $\{\mathbf L_m\in\overline{\mathcal A}_m\}$ is an event because $\overline{\mathcal A}_m$ is closed.
+
+\subsection{Deterministic estimates}
+
+\begin{lemma}\label{lem:tr-projection}
+Let $T,R\colon\C^{p}\to\C^{h}$ be linear, let $1\le k\le\min(p,h)$ and $\rank R\le k$, and put $c_k:=2^{3k}\binom{2k}{k}$.
+Fix a singular value decomposition of $T$ and let $P$ be the orthogonal projection onto the orthogonal complement of its first $k$ left singular vectors.
+Then $\pi_k(PR)\le c_k\,\pi_k(T-R)$.
+\end{lemma}
+
+\begin{proof}
+Put $E:=T-R$.
+If $\pi_k(PR)=0$ there is nothing to prove.
+If $\pi_k(T)=0$, then $\rank T<k$, the first $k$ left singular vectors span a space containing the range of $T$, hence $PT=0$, $PR=-PE$ and $\pi_k(PR)\le\pi_k(E)\le c_k\pi_k(E)$.
+Assume now $\pi_k(PR)\pi_k(T)>0$; then $\rank R=k$.
+
+Let $F$ be an orthonormal frame of the first $k$ right singular vectors of $T$ in the fixed decomposition and let $G$ be an orthonormal frame of $\operatorname{ran}R^*$.
+Put $\mathcal V:=\spn(F,G)$, of dimension $d_0\le2k$, and $\mathcal H:=\operatorname{ran}(TF)\oplus\operatorname{ran}(PR)$.
+The two summands are orthogonal, $\operatorname{ran}(TF)$ is the span of the first $k$ left singular vectors because $\pi_k(T)>0$, and $\operatorname{ran}(PR)$ has dimension $k$, so $\dim\mathcal H=2k$.
+Every vector $Rv=(I-P)Rv+PRv$ lies in $\mathcal H$.
+In orthonormal bases of $\mathcal V$ and $\mathcal H$ let $C$ and $D_0$ be the compressions of $T$ and $E$ from $\mathcal V$ to $\mathcal H$, and use $F,G$ also for the coordinate matrices of the frames in $\mathcal V$.
+Then $C-D_0$ is the restriction of $R$ to $\mathcal V$, so $\rank(C-D_0)\le k$, and the square matrix $B_0:=[CF,(C-D_0)G]$ represents the $2k$ vectors $TF,RG$ in $\mathcal H$.
+The volume of the first $k$ columns is $\pi_k(T)$, and the projections of the last $k$ columns orthogonally to the first $k$ are the columns of $PRG$, whose volume is $\pi_k(PR)$ because $R=RGG^*$.
+Hence
+\begin{equation}\label{eq:tr-B0}
+ |\det B_0|=\pi_k(T)\,\pi_k(PR)>0 .
+\end{equation}
+All columns of $B_0$ are combinations of columns of $[C,D_0]$, so $\Sigma:=CC^*+D_0D_0^*$ is positive definite.
+Put $X:=\Sigma^{-1/2}C$ and $Y:=\Sigma^{-1/2}D_0$, so that $XX^*+YY^*=I_{2k}$ and $\|[X,Y]\|=1$.
+The factorization
+\[
+ \Sigma^{-1/2}B_0=[X,Y]\begin{pmatrix}F&G\\0&-G\end{pmatrix}
+\]
+and the bound $2$ for the norm of the last factor, obtained by splitting it into its block diagonal and its off-diagonal part, give $|\det(\Sigma^{-1/2}B_0)|\le2^{2k}$, that is,
+\begin{equation}\label{eq:tr-B0-upper}
+ |\det B_0|\le2^{2k}\det(\Sigma)^{1/2}.
+\end{equation}
+
+The kernel of $(X-Y)^*$ has dimension at least $2k-k=k$, and on it $X^*v=Y^*v$, so $\langle XX^*v,v\rangle=\|v\|^2/2$.
+By the min-max principle the decreasing eigenvalues $\lambda_1\ge\cdots\ge\lambda_{2k}$ of $XX^*$ lie in $[0,1]$ and satisfy $\lambda_k\ge1/2$; the same argument for $YY^*=I_{2k}-XX^*$ gives $\lambda_{k+1}\le1/2$.
+In the expansion of $\det(tXX^*+YY^*)=\prod_{i=1}^{2k}(t\lambda_i+1-\lambda_i)$ all coefficients are nonnegative, and the coefficient of $t^k$ contains the term $\prod_{i\le k}\lambda_i\prod_{i>k}(1-\lambda_i)\ge2^{-2k}$.
+Since $\det(tCC^*+D_0D_0^*)=\det(\Sigma)\det(tXX^*+YY^*)$, the coefficient of $t^k$ in $\det(tCC^*+D_0D_0^*)$ is at least $2^{-2k}\det\Sigma$.
+By the Cauchy--Binet formula for $[\sqrt t\,C,D_0][\sqrt t\,C,D_0]^*$, this coefficient equals $\sum_{I,J}|\det[C_I,(D_0)_J]|^2$, the sum over $k$-element sets $I,J$ of columns of $C$ and $D_0$.
+Each term is at most $\operatorname{vol}_k(C_I)^2\operatorname{vol}_k((D_0)_J)^2\le\pi_k(T)^2\pi_k(E)^2$, because $C_I$ and $(D_0)_J$ are compressions of $T$ and $E$.
+There are at most $\binom{2k}{k}^2$ terms, so $2^{-2k}\det\Sigma\le\binom{2k}{k}^2\pi_k(T)^2\pi_k(E)^2$.
+Together with \eqref{eq:tr-B0} and \eqref{eq:tr-B0-upper} this gives $\pi_k(T)\pi_k(PR)\le2^{3k}\binom{2k}{k}\pi_k(T)\pi_k(E)$, and we cancel $\pi_k(T)>0$.
+\end{proof}
+
+\begin{lemma}\label{lem:tr-border}
+Let $M\in M_p(\C)$, $U,V\in\C^{p\times k}$, $D\in M_k(\C)$ and
+\[
+ Z:=\begin{pmatrix}M&U\\V^*&D\end{pmatrix}.
+\]
+Let $0\le r\le p-2k$, fix a singular value decomposition of $M$, and let $Q_L$ and $Q_R$ be the orthogonal projections onto the orthogonal complements of its first $r+k$ left and its first $r$ right singular vectors, respectively.
+Then
+\[
+ \pi_{r+2k}(Z)\ge c_k^{-1}\,\pi_r(M)\operatorname{vol}_k(Q_LU)\operatorname{vol}_k(Q_RV).
+\]
+\end{lemma}
+
+\begin{proof}
+If $\pi_r(M)=0$ there is nothing to prove.
+Conjugating $Z$ by the unitary block diagonal matrices built from the singular frames of $M$ and the identity on the last $k$ coordinates, we may assume $M=\operatorname{diag}(\Delta_1,T)$ with $\Delta_1=\operatorname{diag}(\sigma_1,\ldots,\sigma_r)$ invertible and $T=\operatorname{diag}(\sigma_{r+1},\ldots,\sigma_p)$; we write $U=(U_1;U_2)$ and $V=(V_1;V_2)$ accordingly.
+For $r=0$ the blocks indexed by $1,\ldots,r$ are absent.
+Put $A:=D-V_1^*\Delta_1^{-1}U_1$ and assume first that $A$ is invertible.
+
+For $k$-element sets $I,J$ of tail indices $\{r+1,\ldots,p\}$, consider the minor of $Z$ with rows and columns given by the head indices $\{1,\ldots,r\}$, the set $I$ or $J$, and the $k$ added indices.
+Eliminating the head block and then the added block by Schur complements gives
+\[
+ \det\begin{pmatrix}\Delta_1&0&U_1\\0&T_{IJ}&U_{2,I}\\V_1^*&(V_2^*)_J&D\end{pmatrix}
+ =\det\Delta_1\,\det A\,\det\bigl((T-U_2A^{-1}V_2^*)_{IJ}\bigr).
+\]
+These minors are the entries of the compression of $\Lambda^{r+2k}Z$ to orthonormal exterior basis vectors, and the matrix of the last determinants over all $I,J$ is $\Lambda^k(T-R_0)$ with $R_0:=U_2A^{-1}V_2^*$.
+Hence $\pi_{r+2k}(Z)\ge\pi_r(M)|\det A|\,\pi_k(T-R_0)$.
+Apply Lemma~\ref{lem:tr-projection} to $T$, with its given diagonal decomposition, and $R_0$; here $k\le p-r$ and $\rank R_0\le k$.
+The projection $P$ removes the tail coordinates $r+1,\ldots,r+k$, and $\pi_k(T-R_0)\ge c_k^{-1}\pi_k(PR_0)$.
+Since $\Lambda^k\C^k$ is one-dimensional, $\Lambda^k(PR_0)=\Lambda^k(PU_2)\,(\det A)^{-1}\,\Lambda^k(V_2^*)$ is a product of maps through a line, so $\pi_k(PR_0)=\operatorname{vol}_k(PU_2)|\det A|^{-1}\operatorname{vol}_k(V_2)$.
+In the original coordinates, $\operatorname{vol}_k(PU_2)=\operatorname{vol}_k(Q_LU)$ and $\operatorname{vol}_k(V_2)=\operatorname{vol}_k(Q_RV)$.
+This proves the claim for invertible $A$.
+In general, replace $D$ by $D+\epsilon I_k$ for all but finitely many $\epsilon>0$ for which $A+\epsilon I_k$ is invertible; the right side does not change, and the left side is continuous in $\epsilon$.
+\end{proof}
+
+\begin{lemma}\label{lem:tr-svd}
+For each $p$ there is a Borel map assigning to every $Z\in M_p(\C)$ orthonormal bases $(x_i)_{i\le p}$ and $(y_i)_{i\le p}$ of $\C^p$ with $Zy_i=\sigma_i(Z)x_i$ and $Z^*x_i=\sigma_i(Z)y_i$ for all $i$.
+\end{lemma}
+
+\begin{proof}
+The eigenvalues $\lambda_1(Z)\ge\cdots\ge\lambda_p(Z)$ of $Z^*Z$ are continuous in $Z$.
+With $g_k(x):=\max(0,1-k|x|)$, the matrices $g_k(Z^*Z-\lambda_i(Z)I)$ are continuous in $Z$ and converge to the spectral projection $P_i(Z)$ of $Z^*Z$ for the eigenvalue $\lambda_i(Z)$, so $P_i$ is Borel; the same holds for the projection onto $\ker Z^*$.
+The pattern of equalities among the $\lambda_i(Z)$ takes finitely many values on Borel sets.
+On each such set, apply Gram--Schmidt to the first linearly independent columns of the projections onto the distinct eigenspaces, in decreasing order of eigenvalues, to obtain $(y_i)$, which is Borel because the selection of the first independent columns is determined by ranks of submatrices.
+Put $x_i:=\sigma_i(Z)^{-1}Zy_i$ when $\sigma_i(Z)>0$, and complete by Gram--Schmidt applied to the first linearly independent columns of the projection onto $\ker Z^*$.
+\end{proof}
+
+Throughout, singular value decompositions of the matrices $\mathbf L_m$ are the ones given by Lemma~\ref{lem:tr-svd}.
+
+\subsection{A small-ball estimate}
+
+We use the following concentration inequality for convex functions of bounded independent coordinates, due to Maurey \cite[Theorem~3.7 and Corollary~3.8]{GNT14}.
+Let $\mu_1,\ldots,\mu_K$ be probability measures on $\R^2$, each supported in a set of diameter at most $1$, let $\mu$ be their product on $(\R^2)^K$, let $g$ be convex and $1$-Lipschitz with respect to the Euclidean norm of $(\R^2)^K$, and let $M_g$ be a median of $g$ under $\mu$.
+Then
+\begin{equation}\label{eq:tr-maurey}
+ \mu\{|g-M_g|\ge s\}\le4e^{-s^2/4},\qquad s\ge0 .
+\end{equation}
+
+\begin{lemma}\label{lem:tr-smallball}
+There are $c_1\in(0,1/8]$ and $C_1<\infty$ with the following property.
+Let $\mathcal K$ be a finite set, let $a\colon\mathcal K\to\{1,\ldots,d\}$, and let $(\zeta_k)_{k\in\mathcal K}$ be independent with $\zeta_k$ distributed as $\xi_{a(k)}$.
+Let $\Phi\colon\C^{\mathcal K}\to\C^p$ be complex linear with $\|\Phi\|\le1$, let $\varphi_k:=\Phi\epsilon_k$ for the standard basis $(\epsilon_k)$, and put $T:=\sum_k\|\varphi_k\|^2$.
+Then
+\[
+ \Pr\bigl(\|\Phi\zeta\|\le c_1T^{1/2}\bigr)\le C_1e^{-c_1T}.
+\]
+\end{lemma}
+
+\begin{proof}
+For $R>0$ let $p_a(R):=\Pr(|\xi_a|>R)$, $m_a(R):=\E(\xi_a\mid|\xi_a|\le R)$ and $v_a(R):=\E(|\xi_a-m_a(R)|^2\mid|\xi_a|\le R)$.
+Since $\E\xi_a=0$ and $\E|\xi_a|^2=1$, we have $p_a(R)\to0$, $m_a(R)\to0$ and $v_a(R)\to1$ as $R\to\infty$.
+Fix $R\ge1$ with $p_a(R)\le1/8$ and $v_a(R)\ge1/2$ for all $a$, and write $p_k,m_k,v_k$ for the values at $a(k)$.
+Put $c_1:=1/(1024R^2)$ and $C_1:=5e$.
+If $T<1024R^2$, then $C_1e^{-c_1T}\ge5$ and there is nothing to prove, so assume $T\ge1024R^2$.
+
+Let $J:=\{k:|\zeta_k|\le R\}$ and $w_k:=\|\varphi_k\|^2\in[0,1]$.
+Since $e^{w}-1\le(e-1)w$ for $w\in[0,1]$ and the indicators of $k\notin J$ are independent,
+\[
+ \Pr\Bigl(\sum_{k\notin J}w_k>\frac T2\Bigr)\le e^{-T/2}\prod_k\bigl(1+p_k(e^{w_k}-1)\bigr)\le\exp\Bigl(-\frac T2+\frac{(e-1)T}8\Bigr)\le e^{-T/4}.
+\]
+Condition on $J$ and on $(\zeta_k)_{k\notin J}$, on the event $\sum_{k\in J}w_k\ge T/2$.
+The variables $x_k:=\zeta_k-m_k$, $k\in J$, are then independent, centered, with $\E|x_k|^2=v_k\ge1/2$, and each is supported in a disk of radius $R$.
+Write $\Phi\zeta=\sum_{k\in J}x_k\varphi_k+y$, where $y$ is fixed under the conditioning, and let $g(x):=\|\sum_{k\in J}x_k\varphi_k+y\|$, a convex and $1$-Lipschitz function on $\C^J=(\R^2)^J$.
+Applying \eqref{eq:tr-maurey} to $g(2R\,\cdot)/(2R)$ gives $\Pr(|g-M_g|\ge s)\le4e^{-s^2/(16R^2)}$, where $M_g$ is a conditional median, hence $\E(g-M_g)^2\le\int_0^\infty8se^{-s^2/(16R^2)}\dd s=64R^2$.
+Since the $x_k$ are independent and centered, $\E g^2=\sum_{k\in J}v_kw_k+\|y\|^2\ge T/4$.
+By Minkowski's inequality $M_g\ge(\E g^2)^{1/2}-8R\ge T^{1/2}/2-T^{1/2}/4=T^{1/2}/4$, using $8R\le T^{1/2}/4$.
+Consequently $\Pr(g\le T^{1/2}/8)\le\Pr(|g-M_g|\ge T^{1/2}/8)\le4e^{-T/(1024R^2)}$.
+Combining the two estimates, $\Pr(\|\Phi\zeta\|\le T^{1/2}/8)\le e^{-T/4}+4e^{-c_1T}\le5e^{-c_1T}$, and $c_1\le1/8$.
+\end{proof}
+
+\subsection{The projected borders}
+
+Fix $N$ and $m<N$.
+Let $\mathcal F_m$ be the $\sigma$-algebra generated by the entries $(W^{(N)}_a)_{kl}$, $k,l\le m$, $a\le d$, and let $c_{a,s}:=(W^{(N)}_a)_{s,m+1}$, $s\le m$.
+The variables $\xi_{a,s}:=N^{1/2}c_{a,s}$ are independent, independent of $\mathcal F_m$, and $\xi_{a,s}$ is distributed as $\xi_a$.
+Ordering the old sites first, $\mathbf L_{m+1}$ has the block form of Lemma~\ref{lem:tr-border} with $M=\mathbf L_m$, $k=j$, a corner $D$ depending on the diagonal entries, and
+\[
+ Ue=\sum_{a=1}^d(B_ae)\otimes c_a,\qquad Ve=\sum_{a=1}^d(B_a^*e)\otimes c_a,\qquad e\in\C^j,
+\]
+where $c_a:=(c_{a,s})_{s\le m}$.
+Indeed the new row of $\mathbf L_{m+1}$ maps $v=(v_s)_{s\le m}$ to $\sum_{a,s}\overline{c_{a,s}}B_av_s=V^*v$, because $(W_a)_{m+1,s}=\overline{c_{a,s}}$.
+
+\begin{lemma}\label{lem:tr-step}
+There are $c_2,c_3>0$ and $C_2<\infty$, depending only on $B$, the laws, $c_*$ and $\beta_*$, with the following property.
+Let $N/2\le m<N$, let $4j\le\ell\le jm$, put $r:=jm-\ell$, and let $0<\eta\le c_*/2$.
+Let $Q_L,Q_R$ be as in Lemma~\ref{lem:tr-border} for $M=\mathbf L_m$ and $k=j$.
+Then
+\[
+ \Pr\Bigl(\mathbf L_m\in\overline{\mathcal A}_m,\ \sigma_{r+2j}(\mathbf L_m)<\eta,\ \operatorname{vol}_j(Q_LU)\operatorname{vol}_j(Q_RV)<\bigl(c_2^2\ell/N\bigr)^j\Bigr)\le C_2e^{-c_3\ell}.
+\]
+\end{lemma}
+
+\begin{proof}
+Put $\tilde\ell:=\lceil\ell/2\rceil$, so that $\tilde\ell\le\ell-2j+1$ because $\ell\ge4j$.
+Condition on $\mathcal F_m$ and assume $\mathbf L_m\in\overline{\mathcal A}_m$ and $\sigma_{r+2j}(\mathbf L_m)<\eta$.
+Let $Q$ be the projection onto the span of the last $\tilde\ell$ left singular vectors $f^{(1)},\ldots,f^{(\tilde\ell)}$ of $\mathbf L_m$.
+Their indices are at least $jm-\tilde\ell+1\ge r+2j$, so their singular values are below $\eta\le c_*/2$, that is, $\|\mathbf L_m^*f^{(i)}\|<c_*/2$, and $Q\le Q_L$.
+By \eqref{eq:tr-low} for $\overline{\mathcal A}_m$, $\langle f^{(i)},(K_e\otimes I_m)f^{(i)}\rangle\ge\beta_*$ for all unit $e$ and all $i$.
+
+Fix a unit $e\in\C^j$, and for $v\in\C^j\otimes\C^m$ write $v_s\in\C^j$ for its component at the site $s$.
+In the frame $(f^{(i)})$, the vector $QUe$ has coordinates $N^{-1/2}\Phi_e\xi$, where $\xi:=(\xi_{a,s})$ and $\Phi_e$ is the complex linear map with $\Phi_e\epsilon_{a,s}=(\langle f^{(i)}_s,B_ae\rangle)_{i\le\tilde\ell}$.
+We have $\|\Phi_e\|\le\omega$, because $\|\sum_a(B_ae)\otimes\xi_a\|\le\sum_a\|B_a\|\|\xi_a\|\le\omega\|\xi\|$, and
+\[
+ \sum_{a,s}\|\Phi_e\epsilon_{a,s}\|^2=\sum_{i\le\tilde\ell}\langle f^{(i)},(K_e\otimes I_m)f^{(i)}\rangle\in\bigl[\beta_*\tilde\ell,\ \omega^2\tilde\ell\bigr].
+\]
+Lemma~\ref{lem:tr-smallball} applied to $\omega^{-1}\Phi_e$ gives
+\[
+ \Pr\bigl(\|QUe\|\le a\mid\mathcal F_m\bigr)\le C_1e^{-c_1\beta_*\tilde\ell/\omega^2},\qquad a:=c_1(\beta_*\tilde\ell/N)^{1/2}.
+\]
+Moreover $\E(\|QU\|_{\mathrm{HS}}^2\mid\mathcal F_m)=N^{-1}\sum_{i\le j}\sum_{\iota\le\tilde\ell}\langle f^{(\iota)},(K_{e_i}\otimes I_m)f^{(\iota)}\rangle\le j\omega^2\tilde\ell/N$ for the standard basis $(e_i)$.
+Put $t:=c_1\beta_*/(4j\omega^2)$ and $A:=e^{t\tilde\ell}(j\omega^2\tilde\ell/N)^{1/2}$; by Markov's inequality $\Pr(\|QU\|>A\mid\mathcal F_m)\le e^{-2t\tilde\ell}$.
+Let $\epsilon:=a/(2A)=c_1\beta_*^{1/2}e^{-t\tilde\ell}/(2j^{1/2}\omega)\le1$, and let $\mathcal N$ be an $\epsilon$-net of the unit sphere of $\C^j=\R^{2j}$ with $|\mathcal N|\le(3/\epsilon)^{2j}$, which exists because the balls of radius $\epsilon/2$ around a maximal $\epsilon$-separated set are disjoint and contained in the ball of radius $1+\epsilon/2$.
+If $\|QU\|\le A$ and $\|QUe'\|>a$ for all $e'\in\mathcal N$, then for every unit $e$ and $e'\in\mathcal N$ with $\|e-e'\|\le\epsilon$ we get $\|QUe\|\ge a-A\epsilon=a/2$.
+The conditional probability that this fails is at most
+\[
+ \Bigl(\frac{6j^{1/2}\omega}{c_1\beta_*^{1/2}}\Bigr)^{2j}e^{2jt\tilde\ell}C_1e^{-4jt\tilde\ell}+e^{-2t\tilde\ell}\le C'e^{-2t\tilde\ell}\le C'e^{-t\ell}.
+\]
+On the complement, $\sigma_j(QU)\ge a/2\ge c_2(\ell/N)^{1/2}$ with $c_2:=c_1\beta_*^{1/2}/(2\sqrt2)$, hence $\operatorname{vol}_j(Q_LU)\ge\operatorname{vol}_j(QU)\ge(c_2^2\ell/N)^{j/2}$.
+
+The right border is treated in the same way, with the last $\tilde\ell$ right singular vectors $g^{(i)}$, which satisfy $\|\mathbf L_mg^{(i)}\|<c_*/2$ and span a space contained in $\operatorname{ran}Q_R$, with $\langle g^{(i)}_s,B_a^*e\rangle$ in place of $\langle f^{(i)}_s,B_ae\rangle$, and with $K'_e$ in place of $K_e$.
+The conditional failure probability of the two estimates together is at most $2C'e^{-t\ell}$.
+Since the conditioning event and the frames are Borel functions of $\mathbf L_m$ by Lemma~\ref{lem:tr-svd}, and $\xi$ is independent of $\mathcal F_m$, integrating over $\mathcal F_m$ proves the claim with $C_2:=2C'$ and $c_3:=t$.
+No independence between the two borders is used.
+\end{proof}
+
+\subsection{Free and clipped logarithms}
+
+For a Borel probability measure $\lambda$ on $[0,\infty)$ with $\int\log^+x\dd\lambda<\infty$ and $\delta\ge0$ put $G_\lambda(\delta):=\int\log\max(\delta,x)\dd\lambda(x)\in[-\infty,\infty)$, with $\log\max(0,x)=\log x$.
+
+\begin{lemma}\label{lem:tr-clip}
+For $0\le\delta<\delta'$,
+\[
+ G_\lambda(\delta')-G_\lambda(\delta)=\int_\delta^{\delta'}\frac{\lambda([0,s))}s\dd s\in[0,\infty].
+\]
+In particular, if $\delta>0$, then $\lambda([0,\delta))\log(\delta'/\delta)\le G_\lambda(\delta')-G_\lambda(\delta)\le\lambda([0,\delta'))\log(\delta'/\delta)$.
+\end{lemma}
+
+\begin{proof}
+For $x\ge0$ we have $\log\max(\delta',x)-\log\max(\delta,x)=\int_\delta^{\delta'}\mathbf 1_{\{x<s\}}s^{-1}\dd s$, as one checks separately for $x\le\delta$, $\delta<x<\delta'$ and $x\ge\delta'$.
+Integrate against $\lambda$ and use Tonelli's theorem; the bounds follow from monotonicity of $s\mapsto\lambda([0,s))$.
+\end{proof}
+
+\begin{lemma}\label{lem:tr-free}
+For $\theta\in[1/2,1]$ put $F(\theta):=j\int\log x\dd\nu_\theta(x)$.
+\begin{enumerate}
+\item $\nu_\theta$ is supported in $[0,Q_0]$.
+\item For $0<t\le1$, $0\le G_{\nu_\theta}(t)-G_{\nu_\theta}(0)\le Ct^\kappa/\kappa$.
+\item $F$ is finite and continuous on $[1/2,1]$, and $F(1)=f$.
+\item For $\theta\in[1/2,1]$, the distribution $\nu^{(\theta)}$ of $|\theta^{-1}I_j\otimes1+S|$ is the image of $\nu_\theta$ under $x\mapsto x/\theta$; it is supported in $[0,Q_0]$, satisfies $\nu^{(\theta)}([0,t))\le Ct^\kappa$ for $0<t\le1$, and $j\,G_{\nu^{(\theta)}}(0)=F(\theta)-j\log\theta$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Since $\|s_a\|=2$, we have $\|X_\theta\|\le1+2\sum_a\|B_a\|\le Q_0$ and $\|\theta^{-1}I_j\otimes1+S\|\le2+2\sum_a\|B_a\|=Q_0$, which gives (1) and the support claim in (4).
+By Lemma~\ref{lem:tr-clip} with $\delta=0$ and Lemma~\ref{lem:free-small-mass}, $G_{\nu_\theta}(t)-G_{\nu_\theta}(0)=\int_0^t\nu_\theta([0,s))s^{-1}\dd s\le\int_0^tCs^{\kappa-1}\dd s=Ct^\kappa/\kappa$, which is (2).
+For fixed $t>0$ the function $y\mapsto\log\max(t,y^{1/2})$ is continuous on $[0,Q_0^2]$, and $\theta\mapsto X_\theta^*X_\theta$ is norm continuous with spectra in $[0,Q_0^2]$; approximating this function uniformly by polynomials shows that $\theta\mapsto G_{\nu_\theta}(t)=(\tr_j\otimes\tau)\bigl(\log\max(t,|X_\theta|)\bigr)$ is continuous.
+By (2), $jG_{\nu_\theta}(t)$ converges to $F(\theta)$ uniformly on $[1/2,1]$ as $t\downarrow0$, so $F$ is finite and continuous.
+By definition of the Fuglede--Kadison determinant, $F(1)=j(\tr_j\otimes\tau)(\log|X_1|)=f$.
+Finally $|\theta^{-1}I_j\otimes1+S|=\theta^{-1}|X_\theta|$, which gives the image statement, $\nu^{(\theta)}([0,t))=\nu_\theta([0,\theta t))\le C(\theta t)^\kappa\le Ct^\kappa$, and $jG_{\nu^{(\theta)}}(0)=F(\theta)-j\log\theta$.
+\end{proof}
+
+\subsection{Native sizes}
+
+For a matrix $Y$ of size $jm$ let $\lambda(Y):=(jm)^{-1}\sum_{i\le jm}\delta_{\sigma_i(Y)}$.
+
+\begin{lemma}\label{lem:tr-native}
+Let $\beta\in[0,1/4]$ and $m(N):=N-k_N-\lfloor\beta N\rfloor$.
+\begin{enumerate}
+\item There is $C_\beta<\infty$ such that $\#\{N:m(N)=m\}\le C_\beta$ for every $m$, and $m(N)\ge N/2$ for all large $N$.
+\item Let $A_0\in M_j(\C)$, let $D_N\in M_j(\C)$ be deterministic with $D_N\to A_0$, and let $\delta,\gamma>0$.
+Put $\theta_N:=(m(N)/N)^{1/2}$, $W'_a:=\theta_N^{-1}W^{(N)}_{a,[m(N)]}$, $Y_N:=D_N\otimes I_{m(N)}+\sum_aB_a\otimes W'_a$, and let $\nu_{A_0}$ be the distribution of $|A_0\otimes1+S|$ with respect to $\tr_j\otimes\tau$.
+Then
+\[
+ \sum_N\Pr\Bigl(\bigl|G_{\lambda(Y_N)}(\delta)-G_{\nu_{A_0}}(\delta)\bigr|>\gamma\Bigr)<\infty .
+\]
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(1)
+Since $k_N=160(H_N+1)=O(\log^2N)$, we have $m(N)\ge N(1-\beta)-k_N\ge N/2$ for large $N$.
+Choose $N_0$ such that for $N\ge N_0$ we have $k_N\le N/4$ and $320\log(2N+6)/(N+3)\le1/4$.
+Let $N_0\le N<N'$.
+If $N'>2N+3$, then $m(N')\ge N'/2>N\ge m(N)$.
+If $N'\le2N+3$, then $\log^2(N'+3)-\log^2(N+3)\le\frac{N'-N}{N+3}\cdot2\log(2N+6)$, hence $k_{N'}-k_N\le160+(N'-N)/4$ and
+\[
+ m(N')-m(N)\ge(N'-N)(1-\beta)-1-(k_{N'}-k_N)\ge(N'-N)/2-161 .
+\]
+Thus $m(N)=m(N')$ with $N,N'\ge N_0$ forces $|N-N'|\le322$, and $C_\beta:=N_0+323$ works.
+
+(2)
+For $m\ge1$ let $X_m:=A_0\otimes I_m+\sum_aB_a\otimes W^{(m)}_a$ and $Z_m:=|G_{\lambda(X_m)}(\delta)-G_{\nu_{A_0}}(\delta)|$, a measurable function of $W^{(m)}$.
+By Proposition~\ref{prop:tr-hermitian-matrix}, $Z_m\to0$ almost surely under every coupling, so Lemma~\ref{lem:couplings} gives $\sum_m\Pr(Z_m>\gamma/2)<\infty$.
+The tuple $W'$ has the law of $W^{(m(N))}$, because the entries of $W^{(N)}_{[m]}$ are those of the model at size $m$ multiplied by $(m/N)^{1/2}$.
+Let $X'_N:=A_0\otimes I_{m(N)}+\sum_aB_a\otimes W'_a$.
+Then $\Pr(|G_{\lambda(X'_N)}(\delta)-G_{\nu_{A_0}}(\delta)|>\gamma/2)=\Pr(Z_{m(N)}>\gamma/2)$, and by (1) the sum of these over $N$ is at most $C_\beta\sum_m\Pr(Z_m>\gamma/2)<\infty$.
+Since $x\mapsto\log\max(\delta,x)$ is $\delta^{-1}$-Lipschitz, the third standard fact gives $|G_{\lambda(Y_N)}(\delta)-G_{\lambda(X'_N)}(\delta)|\le\|D_N-A_0\|/\delta$, which is below $\gamma/2$ for all large $N$.
+\end{proof}
+
+\subsection{Proof of Proposition~\ref{prop:trims}}
+
+For $h\in\{H,2H\}$ put $Y^h_N:=N^{-1}\log\pi_{jn-h}(\mathbf L_n)\in[-\infty,\infty)$, a measurable function of $W^{(N)}$.
+We prove that for every $\epsilon>0$ and $h\in\{H,2H\}$,
+\begin{equation}\label{eq:tr-goal}
+ \sum_N\Pr\bigl(Y^h_N>f+\epsilon\bigr)<\infty,\qquad\sum_N\Pr\bigl(Y^h_N<f-\epsilon\bigr)<\infty .
+\end{equation}
+
+\emph{The conclusion from \eqref{eq:tr-goal}.}
+The factors of $\pi_{jn-H}(\mathbf L_n)/\pi_{jn-2H}(\mathbf L_n)$ are the $H$ singular values $\sigma_i(\mathbf L_n)$, $jn-2H<i\le jn-H$, each at most $\sigma_{jn-2H}(\mathbf L_n)$.
+Hence, if $Y^H_N$ and $Y^{2H}_N$ lie in $[f-\epsilon,f+\epsilon]$, then either $\sigma_{jn-2H}(\mathbf L_n)\ge1$ or
+\[
+ \frac HN\log^-\sigma_{jn-2H}(\mathbf L_n)\le Y^{2H}_N-Y^H_N\le2\epsilon .
+\]
+By \eqref{eq:tr-goal} and the first Borel--Cantelli lemma, which holds for every joint law of the $W^{(N)}$, applied with $\epsilon=1/k$ for all $k\in\N$, the three convergences of Proposition~\ref{prop:trims} hold almost surely under every coupling.
+
+\emph{Upper bound.}
+Fix $\epsilon>0$ and $h$, and choose $\delta\in(0,1]$ with $jC\delta^\kappa/\kappa\le\epsilon/4$.
+Since $\max(\delta,\sigma)\ge\delta$ and $\delta\le1$,
+\[
+ \pi_{jn-h}(\mathbf L_n)\le\prod_{i\le jn-h}\max(\delta,\sigma_i(\mathbf L_n))\le\delta^{-h}\prod_{i\le jn}\max(\delta,\sigma_i(\mathbf L_n)).
+\]
+Apply Lemma~\ref{lem:tr-native} with $\beta=0$, so that $m(N)=n$, with $\theta_N=(n/N)^{1/2}$, $A_0=I_j$, $D_N=\theta_N^{-1}I_j$ and $\gamma=\epsilon/(4j)$.
+Then $\mathbf L_n=\theta_NY_N$, and since $\theta_N\le1$ we have $\log\max(\delta,\theta_N y)\le\log\max(\delta,y)$.
+Outside events with summable probabilities,
+\[
+ Y^h_N\le\frac{jn}N\,G_{\lambda(Y_N)}(\delta)+\frac hN\log\frac1\delta\le\frac{jn}N\Bigl(G_{\nu_1}(\delta)+\frac\epsilon{4j}\Bigr)+\frac hN\log\frac1\delta ,
+\]
+where $\nu_{A_0}=\nu_1$.
+By Lemma~\ref{lem:tr-free}(2),(3), $jG_{\nu_1}(\delta)\le f+jC\delta^\kappa/\kappa\le f+\epsilon/4$, and $|(n/N)-1|\,|G_{\nu_1}(\delta)|+(h/N)\log(1/\delta)\to0$.
+Hence $Y^h_N\le f+\epsilon$ outside events with summable probabilities, which is the first part of \eqref{eq:tr-goal}.
+
+\emph{Parameters for the lower bound.}
+Fix $\epsilon>0$ and $h$.
+For $\eta>0$ put $\beta_0:=\eta^{\kappa/2}$, $\theta_\infty:=(1-\beta_0)^{1/2}$ and $C_5:=\log c_j+2j\log^+(1/c_2)$, and choose $Q\ge e$ with $\log Q\ge4(\log Q_0+1)$; $Q$ does not depend on $\eta$.
+By Lemma~\ref{lem:tr-free}(3) and since $\eta^{\kappa/2}\log(1/\eta)\to0$, we can fix $\eta>0$ such that
+\begin{gather*}
+ \eta\le\min(c_*/2,1/2),\qquad\beta_0\le1/8,\qquad C2^\kappa\eta^{\kappa/2}\le1/4,\\
+ \Lambda:=\beta_0\bigl(2j\log(1/\eta)+C_5+j\log(2e/\beta_0)\bigr)\le\epsilon/4,\\
+ |(1-\beta_0)F(\theta_\infty)-f|+j\beta_0\bigl(|\log\theta_\infty|+\log Q\bigr)\le\epsilon/4 .
+\end{gather*}
+Put $b_N:=\lfloor\beta_0N\rfloor$, $n_0:=n-b_N$, $M:=jn_0$, and $r_0:=M-jb_N-h$.
+For large $N$ we have $n_0\ge N/2$ by Lemma~\ref{lem:tr-native}(1), $b_N\ge\beta_0N/2$, $H\ge4j$, and $r_0\ge M/2+1$, since $jb_N+h\le jN/8+2H$ and $M\ge jN/2$.
+
+\emph{Start.}
+Apply Lemma~\ref{lem:tr-native} with $\beta=\beta_0$, so that $m(N)=n_0$, with $\theta_N=(n_0/N)^{1/2}\to\theta_\infty$, $D_N=\theta_N^{-1}I_j$ and $A_0=\theta_\infty^{-1}I_j$, at the levels $\delta\in\{\eta,2\eta,1\}$.
+Then $\nu_{A_0}=\nu^{(\theta_\infty)}$ in the notation of Lemma~\ref{lem:tr-free}(4), and $\mathbf L_{n_0}=\theta_NY_N$.
+Let $x_1\ge\cdots\ge x_M$ be the singular values of $Y_N$, and write $\lambda:=\lambda(Y_N)$ and $\nu^0:=\nu^{(\theta_\infty)}$.
+Outside events with summable probabilities, the following three estimates hold.
+
+First, with $\gamma_1:=\beta_0(\log2)/8$, Lemma~\ref{lem:tr-clip} and Lemma~\ref{lem:tr-free}(4) give
+\[
+ \lambda([0,\eta))\log2\le G_\lambda(2\eta)-G_\lambda(\eta)\le G_{\nu^0}(2\eta)-G_{\nu^0}(\eta)+2\gamma_1\le C(2\eta)^\kappa\log2+2\gamma_1 ,
+\]
+so $\lambda([0,\eta))\le C2^\kappa\eta^\kappa+\beta_0/4\le\beta_0/2$.
+Hence $\#\{i:x_i<\eta\}\le jN\beta_0/2<jb_N\le M-r_0$, and therefore $x_i\ge\eta$ for all $i\le r_0+1$.
+
+Second, $G_\lambda(1)\le G_{\nu^0}(1)+1\le\log Q_0+1$ by Lemma~\ref{lem:tr-free}(4), so $\#\{i:x_i>Q\}\log Q\le MG_\lambda(1)$ gives $\#\{i:x_i>Q\}\le M/4$.
+Since $r_0+1\ge\lceil M/2\rceil$, we get $x_{r_0+1}\le x_{\lceil M/2\rceil}\le Q$.
+
+Third, with $\gamma_2:=\epsilon/(4j)$, $G_\lambda(\eta)\ge G_{\nu^0}(\eta)-\gamma_2\ge G_{\nu^0}(0)-\gamma_2$.
+
+On these events, since $\log\max(\eta,x_i)\le\log Q$ for $i>r_0$ and $\log x_i=\log\max(\eta,x_i)$ for $i\le r_0$,
+\[
+ \sum_{i\le r_0}\log x_i\ge MG_\lambda(\eta)-(M-r_0)\log Q .
+\]
+Using $0\le r_0\le jN$, $\log\theta_N\le0$, $|n_0/N-(1-\beta_0)|\le(k_N+1)/N$ and Lemma~\ref{lem:tr-free}(4), we obtain
+\begin{align*}
+ \frac1N\log\pi_{r_0}(\mathbf L_{n_0})
+ &=\frac{r_0}N\log\theta_N+\frac1N\sum_{i\le r_0}\log x_i\\
+ &\ge j\log\theta_N+\frac{jn_0}N\bigl(G_{\nu^0}(0)-\gamma_2\bigr)-\Bigl(j\beta_0+\frac hN\Bigr)\log Q\\
+ &\ge(1-\beta_0)F(\theta_\infty)-j\beta_0|\log\theta_\infty|-j\beta_0\log Q-\frac\epsilon4-\rho_N ,
+\end{align*}
+where $\rho_N:=j|G_{\nu^0}(0)|(k_N+1)/N+j|\log\theta_N-\log\theta_\infty|+(h/N)\log Q\to0$ is deterministic.
+By the choice of $\eta$, $N^{-1}\log\pi_{r_0}(\mathbf L_{n_0})\ge f-\epsilon/2-\rho_N$.
+
+\emph{Chain.}
+For $n_0\le m\le n$ put $\ell_m:=h+j(n-m)$ and $r_m:=jm-\ell_m$, so that $\ell_{n_0}=jb_N+h$, $r_{n_0}=r_0$, $r_n=jn-h$ and $r_{m+1}=r_m+2j$.
+For $n_0\le m<n$ we have $N/2\le m<N$ and $4j\le H\le\ell_m\le jb_N+h\le jm$.
+Let $\Omega_N$ be the intersection of $E^{\mathrm{ls}}_N$ with the complements of the events of Lemma~\ref{lem:tr-step} for $m=n_0,\ldots,n-1$, with $\ell=\ell_m$ and the fixed $\eta$.
+Then
+\[
+ \Pr(\Omega_N^c)\le\Pr\bigl((E^{\mathrm{ls}}_N)^c\bigr)+C_2\sum_{\ell\ge H}e^{-c_3\ell}\le\Pr\bigl((E^{\mathrm{ls}}_N)^c\bigr)+\frac{C_2e^{-c_3\log^2(N+3)}}{1-e^{-c_3}},
+\]
+which is summable in $N$.
+
+On $\Omega_N$ we have $\mathbf L_m\in\overline{\mathcal A}_m$ for all $n_0\le m\le n$, and we claim that for $n_0\le m<n$
+\begin{equation}\label{eq:tr-chain-step}
+ \log\pi_{r_{m+1}}(\mathbf L_{m+1})\ge\log\pi_{r_m}(\mathbf L_m)-2j\log\frac1\eta-C_5-j\log^+\frac N{\ell_m}.
+\end{equation}
+If $\sigma_{r_m+2j}(\mathbf L_m)\ge\eta$, then, since $\mathbf L_m$ is a principal submatrix of $\mathbf L_{m+1}$ and $r_m+2j\le jm$, the second standard fact gives
+\[
+ \pi_{r_m+2j}(\mathbf L_{m+1})\ge\pi_{r_m+2j}(\mathbf L_m)\ge\pi_{r_m}(\mathbf L_m)\eta^{2j}.
+\]
+Otherwise $\sigma_{r_m+2j}(\mathbf L_m)<\eta$, and on $\Omega_N$ Lemma~\ref{lem:tr-step} gives $\operatorname{vol}_j(Q_LU)\operatorname{vol}_j(Q_RV)\ge(c_2^2\ell_m/N)^j$.
+Lemma~\ref{lem:tr-border} with $r=r_m\le jm-2j$ gives
+\[
+ \pi_{r_m+2j}(\mathbf L_{m+1})\ge c_j^{-1}\pi_{r_m}(\mathbf L_m)\bigl(c_2^2\ell_m/N\bigr)^j .
+\]
+In both cases \eqref{eq:tr-chain-step} follows, since $\eta\le1$.
+
+Summing \eqref{eq:tr-chain-step} over $m$, and using $\ell_m\ge n-m$, $\log^+(N/(n-m))=\log(N/(n-m))$ and $b!\ge(b/e)^b$,
+\[
+ \sum_{m=n_0}^{n-1}\log^+\frac N{\ell_m}\le\sum_{k=1}^{b_N}\log\frac Nk\le b_N\log\frac{eN}{b_N}\le b_N\log\frac{2e}{\beta_0} .
+\]
+Since $b_N\le\beta_0N$, on $\Omega_N$
+\[
+ Y^h_N=\frac1N\log\pi_{r_n}(\mathbf L_n)\ge\frac1N\log\pi_{r_0}(\mathbf L_{n_0})-\Lambda\ge\frac1N\log\pi_{r_0}(\mathbf L_{n_0})-\frac\epsilon4 .
+\]
+
+\emph{Lower bound.}
+Combining the start and the chain, outside events with summable probabilities we have $Y^h_N\ge f-3\epsilon/4-\rho_N$, and $\rho_N\le\epsilon/4$ for large $N$.
+This is the second part of \eqref{eq:tr-goal}, which completes the proof of Proposition~\ref{prop:trims}.
+\qed

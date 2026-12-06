@@ -1,0 +1,245 @@
+\section{Proof of Lemma~\ref{lem:free-small-mass}}\label{app:small-mass}
+
+Throughout this appendix $B=(B_a)_{a=1}^d$ is a fixed tuple in $M_j(\C)$, and $s_1,\ldots,s_d$ are free standard semicircular elements in $(\M,\tau)$.
+Irreducibility of $B$ and $B\ne0$ are not used.
+For $c\in\R$ put
+\[
+ L_c:=cI_j\otimes1+\sum_{a=1}^dB_a\otimes s_a\in M_j(\M),
+\]
+and let $\rho_c$ be the distribution of $|L_c|$ with respect to $\tr_j\otimes\tau$.
+For $\theta\in[1/2,1]$ we have $I_j\otimes1+\theta\sum_aB_a\otimes s_a=\theta L_{1/\theta}$, hence $|I_j\otimes1+\theta\sum_aB_a\otimes s_a|=\theta|L_{1/\theta}|$ and
+\begin{equation}\label{eq:sm-dilation}
+ \nu_\theta([0,t])=\rho_{1/\theta}([0,t/\theta]),\qquad t>0 .
+\end{equation}
+Thus Lemma~\ref{lem:free-small-mass} concerns the family of constant coefficients $cI_j$, $c\in[1,2]$.
+The proof bounds a regularized mass of $\rho_c$ through the matrix Dyson equation, shows that this regularized mass is a semialgebraic function of the regularization parameter after maximizing over $c$, and extracts a power law from an algebraic relation.
+
+\subsection{Hermitization and the Dyson equation}
+
+For $X\in M_k(\C)$ write $\Ima X:=(X-X^*)/(2i)$, and let $\mathcal E:=\mathrm{id}_{M_{2j}(\C)}\otimes\tau\colon M_{2j}(\M)\to M_{2j}(\C)$.
+Put
+\[
+ \Lambda(c):=\begin{pmatrix}0&cI_j\\cI_j&0\end{pmatrix},\qquad
+ \widehat B_a:=\begin{pmatrix}0&B_a\\B_a^*&0\end{pmatrix},\qquad
+ \Theta(X):=\sum_{a=1}^d\widehat B_aX\widehat B_a,
+\]
+and
+\[
+ \widehat L_c:=\Lambda(c)\otimes1+\sum_{a=1}^d\widehat B_a\otimes s_a
+ =\begin{pmatrix}0&L_c\\L_c^*&0\end{pmatrix}\in M_{2j}(\M).
+\]
+The matrices $\Lambda(c)$ and $\widehat B_a$ are self-adjoint, so $\widehat L_c$ is self-adjoint, $\Theta(X)^*=\Theta(X^*)$, $\Ima\Theta(X)=\Theta(\Ima X)$, and $\Theta(X)\ge0$ whenever $X\ge0$.
+The map $\mathcal E$ is positive: for $x\in\C^{2j}$ and $Y\ge0$ in $M_{2j}(\M)$ one has $\langle\mathcal E(Y)x,x\rangle=\tau\bigl((x^*\otimes1)Y(x\otimes1)\bigr)\ge0$.
+It is unital and satisfies $\mathcal E(Y)^*=\mathcal E(Y^*)$ and $\tr_{2j}\mathcal E(Y)=(\tr_{2j}\otimes\tau)(Y)$.
+
+\begin{lemma}\label{lem:sm-dyson}
+Let $c\in\R$ and $\eta>0$, and put $G(c,\eta):=\mathcal E\bigl((i\eta I_{2j}\otimes1-\widehat L_c)^{-1}\bigr)$.
+Then $-\Ima G(c,\eta)$ is positive definite and
+\begin{equation}\label{eq:sm-dyson}
+ \bigl(i\eta I_{2j}-\Lambda(c)-\Theta(G)\bigr)G=I_{2j}
+\end{equation}
+holds for $G=G(c,\eta)$.
+Conversely, every $G\in M_{2j}(\C)$ such that $-\Ima G$ is positive definite and \eqref{eq:sm-dyson} holds equals $G(c,\eta)$.
+\end{lemma}
+
+\begin{proof}
+Write $H:=\widehat L_c$ and $\Lambda:=\Lambda(c)$.
+For $z\in\C$ with $\Ima z>0$ put $G(z):=\mathcal E((zI_{2j}\otimes1-H)^{-1})$, so that $G(c,\eta)=G(i\eta)$.
+
+\emph{Positivity.}
+Since $H$ is self-adjoint, $(i\eta-H)^{-1}=(-i\eta-H)(\eta^2+H^2)^{-1}$, with commuting factors.
+Hence $\Ima(i\eta-H)^{-1}=-\eta(\eta^2+H^2)^{-1}\le-\eta(\eta^2+\|H\|^2)^{-1}$, and positivity of $\mathcal E$ gives $-\Ima G(i\eta)\ge\eta(\eta^2+\|H\|^2)^{-1}I_{2j}$.
+
+\emph{Moments.}
+Put $C_0:=\Lambda$, $C_a:=\widehat B_a$ and $s_0:=1$.
+For $k\ge0$ let $Q_k:=\mathcal E(H^k)$, so that
+\[
+ Q_k=\sum_{\mathbf a\in\{0,\ldots,d\}^k}C_{a_1}\cdots C_{a_k}\,\tau(s_{a_1}\cdots s_{a_k}).
+\]
+For $\mathbf a\in\{0,\ldots,d\}^k$ let $\mathcal P(\mathbf a)$ be the set of noncrossing pair partitions of the ordered set $\{p:a_p\ne0\}$ whose blocks $\{p,p'\}$ satisfy $a_p=a_{p'}$.
+The moment formula for free standard semicircular elements \cite[equation~(14.5)]{NS06}, applied with the trivial algebra $\C$ in the role of the algebra free from the semicircular family, gives $\tau(s_{a_1}\cdots s_{a_k})=\#\mathcal P(\mathbf a)$.
+Hence $Q_k=\sum_{\mathbf a}\sum_{\pi\in\mathcal P(\mathbf a)}C_{a_1}\cdots C_{a_k}$, with $Q_0=I_{2j}$.
+Let $k\ge1$ and split this sum according to $a_1$.
+The terms with $a_1=0$ are in bijection with the pairs $(\mathbf a',\pi)$ with $\mathbf a'=(a_2,\ldots,a_k)$ and $\pi\in\mathcal P(\mathbf a')$, and contribute $\Lambda Q_{k-1}$.
+If $a_1=a\ne0$, then $\pi$ pairs $1$ with some $p\in\{2,\ldots,k\}$ with $a_p=a$, and since $\pi$ is noncrossing, every other block lies in $\{2,\ldots,p-1\}$ or in $\{p+1,\ldots,k\}$.
+Conversely, every choice of $a\in\{1,\ldots,d\}$, of $p$, and of sequences on the two intervals with partitions in the corresponding sets $\mathcal P$, produces such a pair $(\mathbf a,\pi)$, and this correspondence is bijective.
+Summing, these terms contribute $\sum_a\sum_{p=2}^k\widehat B_aQ_{p-2}\widehat B_aQ_{k-p}$, where an empty interval contributes $Q_0=I_{2j}$.
+Therefore
+\begin{equation}\label{eq:sm-recursion}
+ Q_k=\Lambda Q_{k-1}+\sum_{r+r'=k-2}\Theta(Q_r)Q_{r'},\qquad k\ge1,
+\end{equation}
+where the sum is empty for $k=1$.
+
+\emph{The equation.}
+The function $F(z):=(zI_{2j}-\Lambda-\Theta(G(z)))G(z)-I_{2j}$ is analytic on the upper half-plane, since the resolvent is analytic there and $\mathcal E$ is bounded and linear.
+For $|z|>\|H\|$ we have $G(z)=\sum_{k\ge0}Q_kz^{-k-1}$ with $\|Q_k\|\le\|H\|^k$, so that all series below converge absolutely.
+The coefficient of $z^{-k}$ in $zG(z)-I_{2j}-\Lambda G(z)-\Theta(G(z))G(z)$ is $Q_0-I_{2j}=0$ for $k=0$ and $Q_k-\Lambda Q_{k-1}-\sum_{r+r'=k-2}\Theta(Q_r)Q_{r'}=0$ for $k\ge1$, by \eqref{eq:sm-recursion}.
+Thus $F$ vanishes on the nonempty open set of $z$ with $\Ima z>0$ and $|z|>\|H\|$, hence on the whole connected upper half-plane, and in particular at $z=i\eta$.
+
+\emph{Uniqueness.}
+Let $G_1,G_2$ satisfy \eqref{eq:sm-dyson} with $-\Ima G_\ell$ positive definite, and put $V_\ell:=-\Ima G_\ell$.
+By \eqref{eq:sm-dyson}, $G_\ell$ is invertible and $G_\ell^{-1}=i\eta I_{2j}-\Lambda-\Theta(G_\ell)$.
+The identity $G^{-1}-G^{-*}=G^{-1}(G^*-G)G^{-*}=G^{-*}(G^*-G)G^{-1}$ gives $\Ima(G_\ell^{-1})=G_\ell^{-1}V_\ell G_\ell^{-*}=G_\ell^{-*}V_\ell G_\ell^{-1}$, while $\Ima(G_\ell^{-1})=\eta I_{2j}+\Theta(V_\ell)$ because $\Lambda$ is self-adjoint.
+Hence
+\begin{equation}\label{eq:sm-ward}
+ V_\ell=G_\ell\bigl(\eta I_{2j}+\Theta(V_\ell)\bigr)G_\ell^*=G_\ell^*\bigl(\eta I_{2j}+\Theta(V_\ell)\bigr)G_\ell .
+\end{equation}
+The difference $D:=G_1-G_2$ satisfies $G_1^{-1}DG_2^{-1}=G_2^{-1}-G_1^{-1}=\Theta(D)$, so $D=G_1\Theta(D)G_2$.
+Put $W:=V_1^{-1/2}DV_2^{-1/2}$, $\mathsf L_a:=V_1^{-1/2}G_1\widehat B_aV_1^{1/2}$ and $\mathsf R_a:=V_2^{1/2}\widehat B_aG_2V_2^{-1/2}$.
+Then $W=\sum_a\mathsf L_aW\mathsf R_a$.
+By \eqref{eq:sm-ward},
+\[
+ \sum_a\mathsf L_a\mathsf L_a^*=I_{2j}-\eta V_1^{-1/2}G_1G_1^*V_1^{-1/2},\qquad
+ \sum_a\mathsf R_a^*\mathsf R_a=I_{2j}-\eta V_2^{-1/2}G_2^*G_2V_2^{-1/2}.
+\]
+Since $G_1,G_2$ are invertible, both sums are positive semidefinite matrices strictly smaller than $I_{2j}$, so their norms $\alpha_1,\alpha_2$ are less than one.
+Writing $\sum_a\mathsf L_aW\mathsf R_a$ as the product of the row $(\mathsf L_1,\ldots,\mathsf L_d)$, the block diagonal matrix $I_d\otimes W$ and the column $(\mathsf R_1,\ldots,\mathsf R_d)^{\mathsf T}$, we obtain $\|W\|\le\alpha_1^{1/2}\alpha_2^{1/2}\|W\|$.
+Hence $W=0$ and $G_1=G_2$.
+Applied with $G_2=G(c,\eta)$, this proves the converse statement.
+\end{proof}
+
+\begin{lemma}\label{lem:sm-law}
+For $c\in\R$ and $\eta>0$ put $\phi(c,\eta):=-\eta\,\Ima\tr_{2j}G(c,\eta)$.
+Then
+\begin{equation}\label{eq:sm-phi}
+ \phi(c,\eta)=\int\frac{\eta^2}{s^2+\eta^2}\dd\rho_c(s).
+\end{equation}
+Consequently $0<\phi(c,\eta)\le1$, $\phi(c,\cdot)$ is nondecreasing, $\rho_c([0,t])\le2\phi(c,t)$ for every $t>0$, and $|\phi(c,\eta)-\phi(c',\eta)|\le|c-c'|/\eta$ for all $c,c'\in\R$.
+\end{lemma}
+
+\begin{proof}
+As in the proof of Lemma~\ref{lem:sm-dyson}, $(i\eta-\widehat L_c)^{-1}=-\widehat L_c(\eta^2+\widehat L_c^2)^{-1}-i\eta(\eta^2+\widehat L_c^2)^{-1}$, and the first term is self-adjoint, so its trace is real.
+Hence $\phi(c,\eta)=\eta^2(\tr_{2j}\otimes\tau)((\eta^2+\widehat L_c^2)^{-1})$.
+Since $\widehat L_c^2=\operatorname{diag}(L_cL_c^*,L_c^*L_c)$, this is the average of $(\tr_j\otimes\tau)(\eta^2(\eta^2+L_cL_c^*)^{-1})$ and $(\tr_j\otimes\tau)(\eta^2(\eta^2+L_c^*L_c)^{-1})$.
+The bounded positive operators $L_cL_c^*$ and $L_c^*L_c$ have the same moments with respect to the trace $\tr_j\otimes\tau$, by traciality for positive powers, hence the same distribution.
+The distribution of $L_c^*L_c=|L_c|^2$ is the image of $\rho_c$ under $s\mapsto s^2$, which gives \eqref{eq:sm-phi}.
+The integrand lies in $(0,1]$ and is nondecreasing in $\eta$, and it is at least $1/2$ for $s\in[0,t]$ when $\eta=t$.
+Finally, $\|(i\eta-\widehat L_c)^{-1}\|\le1/\eta$ and $\|\widehat L_c-\widehat L_{c'}\|=|c-c'|$, so the resolvent identity gives $\|(i\eta-\widehat L_c)^{-1}-(i\eta-\widehat L_{c'})^{-1}\|\le|c-c'|/\eta^2$, and $|(\tr_{2j}\otimes\tau)(Y)|\le\|Y\|$ gives the last claim.
+\end{proof}
+
+\subsection{No atom at zero}
+
+A square matrix $A\in M_j(\C\langle x_1,\ldots,x_d\rangle)$ is \emph{full} if there is no factorization $A=PQ$ with $P\in M_{j,r}(\C\langle x_1,\ldots,x_d\rangle)$, $Q\in M_{r,j}(\C\langle x_1,\ldots,x_d\rangle)$ and $r<j$.
+It is \emph{affine linear} if $A=A_0+\sum_aA_ax_a$ with $A_0,\ldots,A_d\in M_j(\C)$.
+
+\begin{lemma}\label{lem:sm-kernel}
+For every $c\ne0$ the operator $L_c$ has zero kernel, and $\rho_c(\{0\})=0$.
+\end{lemma}
+
+\begin{proof}
+The affine linear matrix $A_c:=cI_j+\sum_aB_ax_a$ is full.
+Indeed, the evaluation $x_a\mapsto0$ is a unital homomorphism $\C\langle x_1,\ldots,x_d\rangle\to\C$, and a factorization $A_c=PQ$ through $r<j$ would give $cI_j=P(0)Q(0)$, a matrix of rank at most $r<j$.
+
+The moments $(\tr_j\otimes\tau)((L_c^*L_c)^k)$ are finite linear combinations, with coefficients depending only on $c$ and $B$, of mixed moments $\tau(s_{a_1}\cdots s_{a_m})$, and these are given by the formula $\tau(s_{a_1}\cdots s_{a_m})=\#\mathcal P(a_1,\ldots,a_m)$ used in the proof of Lemma~\ref{lem:sm-dyson}.
+Since $L_c^*L_c$ is bounded, its distribution, and hence $\rho_c$, does not depend on the choice of $(\M,\tau)$ and of the free standard semicircular family.
+Moreover $\rho_c(\{0\})$ is the value of $\tr_j\otimes\tau$ at the projection onto $\ker|L_c|=\ker L_c$.
+It therefore suffices to show that $L_c$ has zero kernel in one realization.
+This gives $\rho_c(\{0\})=0$, and then, in every realization, the projection onto $\ker L_c$ has trace zero and vanishes by faithfulness of $\tr_j\otimes\tau$.
+
+We use the full Fock space model \cite[Lecture~7]{NS06}, \cite[Section~2.1]{Miy22}.
+Let $\mathcal F$ be the Hilbert space with orthonormal basis $(e_w)$ indexed by the words $w$ in the alphabet $\{1,\ldots,d\}$, including the empty word, and put $\Omega:=e_\emptyset$.
+Define bounded operators by $\ell_ae_w:=e_{aw}$ and $r_ae_w:=e_{wa}$.
+Then $\ell_a^*e_{bw}=\delta_{ab}e_w$, $r_a^*e_{wb}=\delta_{ab}e_w$ and $\ell_a^*\Omega=r_a^*\Omega=0$.
+With $s_a:=\ell_a+\ell_a^*$, $\M_0:=W^*(s_1,\ldots,s_d)\subset B(\mathcal F)$ and $\tau_0(x):=\langle x\Omega,\Omega\rangle$, the cited sources give that $\tau_0$ is a faithful normal tracial state on $\M_0$, that $s_1,\ldots,s_d$ are free standard semicircular elements, and that $x\mapsto x\Omega$ extends to a unitary from $L^2(\M_0,\tau_0)$ onto $\mathcal F$ mapping $1$ to $\Omega$.
+
+We check that $[r_a^*,s_b]=\delta_{ab}P_\Omega$, where $P_\Omega$ is the orthogonal projection onto $\C\Omega$.
+On $\Omega$, $r_a^*\ell_b\Omega=r_a^*e_b=\delta_{ab}\Omega$ and $\ell_br_a^*\Omega=0$, while $r_a^*\ell_b^*\Omega=\ell_b^*r_a^*\Omega=0$.
+For a nonempty word $w=w'c$ with last letter $c$, both $r_a^*\ell_be_w$ and $\ell_br_a^*e_w$ equal $\delta_{ac}e_{bw'}$.
+For a word $w=c$ of length one, $r_a^*\ell_b^*e_c=\delta_{bc}r_a^*\Omega=0$ and $\ell_b^*r_a^*e_c=\delta_{ac}\ell_b^*\Omega=0$.
+For a word $w=c\,w''\,c'$ of length at least two, both $r_a^*\ell_b^*e_w$ and $\ell_b^*r_a^*e_w$ equal $\delta_{bc}\delta_{ac'}e_{w''}$.
+Hence $D_a:=-r_a^*$ are bounded operators on $L^2(\M_0,\tau_0)\cong\mathcal F$ with $[s_b,D_a]=\delta_{ab}P_\Omega$, that is, a dual system for $(s_1,\ldots,s_d)$ in the sense of \cite[Definition~6.1]{MSY23}.
+By \cite[Proposition~6.2]{MSY23}, the existence of a dual system implies $\Delta(s_1,\ldots,s_d)=d$ for the quantity $\Delta$ of \cite[Section~3]{MSY23}, which is defined through the von Neumann dimension of the Hilbert--Schmidt closure of the space of finite-rank cycles and is not the Fuglede--Kadison determinant.
+By \cite[Theorem~3.1]{MSY23}, for a tuple $X$ of $d$ bounded operators in a finite von Neumann algebra with faithful normal tracial state, $\Delta(X)=d$ implies that every full affine linear square matrix over $\C\langle x_1,\ldots,x_d\rangle$ evaluates at $X$ to an operator with zero kernel.
+Applied to $A_c$ in $M_j(\M_0)$, this shows that $L_c=A_c(s_1,\ldots,s_d)$ has zero kernel.
+\end{proof}
+
+\subsection{A semialgebraic bound}
+
+We use the following notions from \cite{Cos00}.
+A subset of $\R^k$ is semialgebraic if it is defined by a Boolean combination of polynomial equations and strict inequalities with real coefficients; every semialgebraic set is a finite union of sets $\{x:P(x)=0,\ P_1(x)>0,\ldots,P_l(x)>0\}$ with real polynomials $P,P_1,\ldots,P_l$ \cite[Proposition~2.1]{Cos00}.
+By the Tarski--Seidenberg principle in the form \cite[Theorem~2.6]{Cos00}, every subset of $\R^k$ defined by a first-order formula of the language of ordered fields with real parameters, that is, by polynomial equations and inequalities with real coefficients combined by Boolean connectives and quantifiers over real variables, is semialgebraic.
+
+\begin{lemma}\label{lem:sm-semialgebraic}
+For $0<\eta\le1$ the maximum $\psi(\eta):=\max_{c\in[1,2]}\phi(c,\eta)$ exists.
+The graph $\{(\eta,\psi(\eta)):0<\eta\le1\}$ is a semialgebraic subset of $\R^2$, $0<\psi\le1$, and $\psi(\eta)\to0$ as $\eta\downarrow0$.
+\end{lemma}
+
+\begin{proof}
+The maximum exists because $\phi(\cdot,\eta)$ is continuous by Lemma~\ref{lem:sm-law}, and $0<\psi\le1$ by the same lemma.
+
+Identify $G\in M_{2j}(\C)$ with $(X,Y)\in M_{2j}(\R)^2$ through $G=X+iY$.
+The real and imaginary parts of the entries of $(i\eta I_{2j}-\Lambda(c)-\Theta(G))G-I_{2j}$ are polynomials in $(c,\eta,X,Y)$ with real coefficients, determined by the real and imaginary parts of the entries of the fixed matrices $B_a$.
+The matrix $V:=-\Ima G$ is Hermitian, and the real and imaginary parts of its entries are linear in $(X,Y)$.
+By Sylvester's criterion, $V$ is positive definite if and only if its leading principal minors $m_1(V),\ldots,m_{2j}(V)$ are positive.
+Each $m_k(V)$ is real, so it equals the real part of a determinant, which is a polynomial with real coefficients in the real and imaginary parts of the entries.
+Finally $\Ima\tr_{2j}G=(2j)^{-1}\Tr Y$.
+By Lemma~\ref{lem:sm-dyson}, for $1\le c\le2$ and $0<\eta\le1$ there is exactly one $(X,Y)$ satisfying the polynomial equations and the inequalities $m_k>0$, namely the one corresponding to $G(c,\eta)$.
+Therefore
+\[
+ \Gamma:=\{(c,\eta,y):1\le c\le2,\ 0<\eta\le1,\ y=\phi(c,\eta)\}
+\]
+is the set of $(c,\eta,y)$ with $1\le c\le2$ and $0<\eta\le1$ for which there exists $(X,Y)$ satisfying these equations and inequalities and $y=-\eta(2j)^{-1}\Tr Y$.
+This is a first-order formula, so $\Gamma$ is semialgebraic.
+By \cite[Proposition~2.1]{Cos00}, membership in $\Gamma$ is expressed by a quantifier-free formula.
+The graph of $\psi$ is the set of $(\eta,y)$ such that $0<\eta\le1$, there is $c$ with $(c,\eta,y)\in\Gamma$, and $y'\le y$ for all $(c',y')$ with $(c',\eta,y')\in\Gamma$.
+This is again a first-order formula, so the graph is semialgebraic.
+
+As $\eta\downarrow0$, the integrand in \eqref{eq:sm-phi} decreases pointwise to the indicator function of $\{0\}$ and is bounded by one.
+By dominated convergence and Lemma~\ref{lem:sm-kernel}, $\phi(c,\eta)\to\rho_c(\{0\})=0$ for every $c\in[1,2]$.
+Let $\varepsilon>0$.
+For each $c\in[1,2]$ choose $\eta_c\in(0,1]$ with $\phi(c,\eta_c)<\varepsilon/2$, and, by Lemma~\ref{lem:sm-law}, an open neighbourhood $U_c$ of $c$ with $\phi(c',\eta_c)<\varepsilon$ for $c'\in U_c$.
+Finitely many $U_{c_1},\ldots,U_{c_k}$ cover $[1,2]$.
+Put $\eta_*:=\min_i\eta_{c_i}$.
+For $0<\eta\le\eta_*$ and $c'\in U_{c_i}\cap[1,2]$, monotonicity in Lemma~\ref{lem:sm-law} gives $\phi(c',\eta)\le\phi(c',\eta_{c_i})<\varepsilon$.
+Hence $\psi(\eta)<\varepsilon$ for $0<\eta\le\eta_*$.
+\end{proof}
+
+\begin{lemma}\label{lem:sm-power}
+Let $\psi\colon(0,1]\to[0,1]$ have semialgebraic graph and satisfy $\psi(\eta)\to0$ as $\eta\downarrow0$.
+Then there are an integer $r\ge1$ and $C<\infty$ such that $\psi(\eta)\le C\eta^{1/r}$ for all $\eta\in(0,1]$.
+\end{lemma}
+
+\begin{proof}
+Let $\Gamma_\psi$ be the graph of $\psi$, and write $\Gamma_\psi=\bigcup_k\{P_k=0,\ P_{k,1}>0,\ldots,P_{k,l_k}>0\}$ by \cite[Proposition~2.1]{Cos00}.
+Let $\mathcal S$ be the finite set of nonconstant polynomials among the $P_k$ and $P_{k,i}$; the constant ones have the same sign at every point.
+Let $0<\eta_0<1$ and $p:=(\eta_0,\psi(\eta_0))$.
+Suppose that no element of $\mathcal S$ vanishes at $p$.
+By continuity there is an open neighbourhood $U$ of $p$ on which every polynomial among the $P_k$ and $P_{k,i}$ has the same sign as at $p$.
+Whether a point lies in $\Gamma_\psi$ depends only on these signs, so $U\subset\Gamma_\psi$.
+This is impossible, because $(\eta_0,\psi(\eta_0)+\delta)\in U\setminus\Gamma_\psi$ for small $\delta>0$.
+Hence some element of $\mathcal S$ vanishes at $p$; in particular $\mathcal S\ne\emptyset$.
+The product $Q_0$ of the elements of $\mathcal S$ is a nonzero polynomial with $Q_0(\eta,\psi(\eta))=0$ for $0<\eta<1$.
+Write $Q_0=\eta^eQ$ with $e\ge0$ maximal, so that $Q\in\R[\eta,y]$, $Q(0,\cdot)$ is a nonzero polynomial, and $Q(\eta,\psi(\eta))=0$ for $0<\eta<1$.
+
+Letting $\eta\downarrow0$ gives $Q(0,0)=0$ by continuity, since $\psi(\eta)\to0$.
+Hence $Q(0,y)=y^rg(y)$ with an integer $r\ge1$ and a polynomial $g$ with $g(0)\ne0$.
+Since $Q(\eta,y)-Q(0,y)$ is divisible by $\eta$, there is $R\in\R[\eta,y]$ with $Q(0,y)-Q(\eta,y)=\eta R(\eta,y)$; put $M:=\max_{[0,1]^2}|R|$.
+Choose $\eta_1\in(0,1)$ such that $|g(\psi(\eta))|\ge|g(0)|/2$ for $0<\eta\le\eta_1$.
+For such $\eta$,
+\[
+ \tfrac12|g(0)|\,\psi(\eta)^r\le|Q(0,\psi(\eta))|=|Q(0,\psi(\eta))-Q(\eta,\psi(\eta))|=\eta|R(\eta,\psi(\eta))|\le M\eta,
+\]
+so $\psi(\eta)\le(2M/|g(0)|)^{1/r}\eta^{1/r}$.
+For $\eta_1<\eta\le1$ we have $\psi(\eta)\le1\le\eta_1^{-1/r}\eta^{1/r}$.
+The claim follows with $C:=\max\{(2M/|g(0)|)^{1/r},\eta_1^{-1/r}\}$.
+\end{proof}
+
+\subsection{Conclusion}
+
+\begin{proof}[Proof of Lemma~\ref{lem:free-small-mass}]
+By Lemmas~\ref{lem:sm-semialgebraic} and~\ref{lem:sm-power} there are an integer $r\ge1$ and $C_1<\infty$ with $\psi(\eta)\le C_1\eta^{1/r}$ for $0<\eta\le1$.
+Put $\kappa:=1/r$ and $C_2:=\max\{2C_1,1\}$.
+For $c\in[1,2]$ and $0<u\le1$, Lemma~\ref{lem:sm-law} gives $\rho_c([0,u])\le2\phi(c,u)\le2\psi(u)\le C_2u^\kappa$.
+For $1<u\le2$ we have $\rho_c([0,u])\le1\le C_2u^\kappa$.
+Now let $\theta\in[1/2,1]$ and $0<t\le1$.
+Then $c:=1/\theta\in[1,2]$ and $u:=t/\theta\in(0,2]$ with $u\le2t$, so \eqref{eq:sm-dilation} gives
+\[
+ \nu_\theta([0,t])=\rho_c([0,u])\le C_2u^\kappa\le2^\kappa C_2\,t^\kappa .
+\]
+This proves the lemma with $C:=2^\kappa C_2$; the constants depend only on $B$.
+\end{proof}
+
+\begin{remark}\label{rem:sm-kernel}
+The absence of a kernel for the dilations $I_j\otimes1+\theta\sum_aB_a\otimes s_a$, stated before Lemma~\ref{lem:free-small-mass}, is the case $c=1/\theta$ of Lemma~\ref{lem:sm-kernel}.
+It does not follow from invertibility of $I_j\otimes1$ alone; it uses that the corresponding affine linear matrix is full and that free semicircular elements evaluate full affine linear matrices injectively.
+\end{remark}
