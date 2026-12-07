@@ -42,3 +42,5 @@ Strict positivity as an operator on Hilbert–Schmidt space is a separate condit
 The bounded search used the primary arXiv version and the publisher's matching stability section.
 It stopped after the exact operator, assumptions and locators were established.
 The random-matrix local laws and universality results were outside this reading scope.
+
+The [bounded balanced-polar comparison with Kar26](../Kar26/Yin_U001.md#balanced-polar-literature) additionally inspects preprint pp. 18–20, distinguishing the printed imaginary-part identity from the immediately derived real-part equation and the positive-normalizer convention.

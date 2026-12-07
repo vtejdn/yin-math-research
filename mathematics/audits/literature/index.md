@@ -10,6 +10,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Gal19/Yin source notes](Gal19/readme.md) | Selected Schur-complement passages, inspected revision and real-symmetric scope. |
 | [Sio58/Yin source notes](Sio58/readme.md) | Selected general-minimax passages as an optional contrast to ordered extrema. |
 | [Kar26/Yin_U001](Kar26/Yin_U001.md#kar26-u001) | Full arXiv v1 inspection of shifted semicircular determinants; affine-algebraicity citation omission, faithful-setting qualification, kernel typo, attainment boundaries and fixed-source comparisons. |
+| [AEK20 source notes](AEK20/readme.md) | Published balanced polar decomposition and saturated self-energy; bounded comparison of printed and derived Dyson identities with Kar26. |
 | [Kar26b source notes](Kar26b/readme.md) | Definition 2.21 and Lemma 3.4: the strictly positive symmetric-scaling input used in Kar26. |
 | [Kar26c source notes](Kar26c/readme.md) | Centered entrywise algebraicity and the precise affine citation-scope boundary in Kar26 Appendix B. |
 | [Yin26 source notes](Yin26/readme.md) | Fixed public Hexagon v1: selected comparison proof, positive coordinates and regularizing normalization, not the later local manuscript. |

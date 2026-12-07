@@ -254,6 +254,99 @@ The displayed limit is the inverse of the regularization-selected normalizer of 
 This inverse reduces to \(|G|\) when \(G\) is definite, in particular in the unbounded gaps.
 The paper does not replace this derivative-dependent limit by an unjustified ordinary polar decomposition.
 
+<a id="balanced-polar-literature"></a>
+### Balanced polar decomposition and conditional real-linearity
+
+This bounded comparison inspects the earlier balanced-polar formulas, not the full proofs or quantitative stability theorems of the earlier papers, and makes no earliest-priority claim.
+It is separate from the independent Kar26 readings described above.
+For a fixed positive normalizer, the identity \(G^{-1}=bG^*b\) replaces inversion by a real-linear operation on the ambient matrix space.
+The equivalence with the Dyson equation still requires the nonlinear compatibility \(G^*bG=b^{-1}\); fixing an arbitrary positive matrix and solving the resulting linear equations does not establish that compatibility or invertibility of the coefficient operators.
+Kar26 itself relates its factorization to the balanced polar decomposition in [Section 6.1](https://arxiv.org/html/2610.15180v1#S6.SS1), citing AEK19 as reference [1].
+
+**AEK19.**
+The inspected source is the [arXiv v5 edition](<../../../literature/pdf/AEK19--arxiv-v5.pdf#page=18>) identified in its [source notes](../AEK19/readme.md), with printed pages equal to PDF positions in the selected pp. 18–20.
+Its native convention is \(-M^{-1}=\zeta I-A+\mathcal S[M]\), with \(\operatorname{Im}M>0\), selfadjoint \(A\), and positivity-preserving, Hilbert–Schmidt-selfadjoint \(\mathcal S\).
+Definition 4.5, (4.21), defines the saturated self-energy operator; (4.29)–(4.30) and the following paragraph explicitly give and name the balanced polar decomposition.
+Writing \(T=(\operatorname{Im}M)^{-1/2}(\operatorname{Re}M)(\operatorname{Im}M)^{-1/2}\), these native formulas read
+
+\[
+W=(I+T^2)^{1/4},\qquad U=(T-iI)(I+T^2)^{-1/2},
+\qquad Q=W\sqrt{\operatorname{Im}M},\qquad M=Q^*U^*Q.
+\]
+
+Here \(U\) has negative imaginary part and \(Q\) is generally not positive or selfadjoint.
+In the notation of those passages, \(\mathcal F[X]=Q\mathcal S[Q^*XQ]Q^*\) and \(-\operatorname{Im}U=W^{-2}\).
+Their printed (4.32), p. 20, is equivalent to
+
+\[
+(\mathrm{Id}-\mathcal F)[-\operatorname{Im}U]
+ =(\operatorname{Im}\zeta)QQ^*.
+\]
+
+The complete transformed MDE and the real-part plus-operator equation are immediate algebraic consequences of the displayed definitions, but were not located as printed formulas in the selected passages.
+This is not a claim that they occur nowhere else in the paper.
+
+**AEK20.**
+The [publisher edition](<../../../literature/pdf/AEK20--published.pdf#page=16>), [source explanation](../AEK20/readme.md), works in a unital von Neumann algebra with a faithful normal tracial state; the matrix specialization uses the normalized matrix trace.
+Its Dyson equation is
+
+\[
+-m(z)^{-1}=zI-a+S[m(z)],\qquad \operatorname{Im}m(z)>0,
+\]
+
+with selfadjoint \(a\) and a positivity-preserving linear \(S\) symmetric for the trace inner product.
+For the matching matrix model \(S=\eta\), its convention is \(m=-G\).
+Use AEK20's native notation here: \(z\) is the upper-half-plane spectral parameter and \(w\) is an auxiliary algebra element, not Kar26's scalar spectral parameter.
+For \(Y=\operatorname{Im}m>0\), its (3.1), printed p. 1436 / PDF p. 16, defines
+
+\[
+w=Y^{-1/2}(\operatorname{Re}m)Y^{-1/2}+iI,
+\qquad q=|w|^{1/2}Y^{1/2},\qquad u=w|w|^{-1}.
+\]
+
+Equations (3.2)–(3.4), printed p. 1437 / PDF p. 17, explicitly state
+
+\[
+m=q^*uq,\qquad
+-u^*=q(zI-a)q^*+F[u],\qquad
+F[X]=qS[q^*Xq]q^*.
+\]
+
+They call \(m=q^*uq\) the balanced polar decomposition and \(F\) the saturated self-energy operator, and explicitly credit the matrix-algebra decomposition to AEK19.
+In contrast to AEK19's native \(U\), the unitary \(u\) here has positive imaginary part.
+For \(z=\tau+i\varepsilon\), taking real and imaginary parts gives the local algebraic translation
+
+\[
+(\mathrm{Id}+F)[\operatorname{Re}u]
+ =q(a-\tau I)q^*,\qquad
+(\mathrm{Id}-F)[\operatorname{Im}u]
+ =\varepsilon qq^*.
+\]
+
+The imaginary equation is explicitly printed, unnumbered, on p. 1438 / PDF p. 18; (5.5), p. 1449 / PDF p. 29, also writes it for \(f_u=\rho^{-1}\operatorname{Im}u\).
+The real-part equation above is a direct consequence of printed (3.3) or (3.8), not a quotation of a separately located display.
+No estimates attached to (5.5) under the paper's additional assumptions are imported here.
+
+**Positive-normalizer convention.**
+The following is a direct polar-decomposition and sign conversion, not the assertion that the papers' \(q\) or \(Q\) is positive.
+Write \(q=Vp\), where \(V\) is unitary and \(p=(q^*q)^{1/2}>0\), and set \(v=V^*uV\).
+Then \(m=pvp\), and the convention of this Kar26 unit is
+
+\[
+b=(q^*q)^{-1}=p^{-2},\qquad
+G=-m=b^{-1/2}(-v)b^{-1/2},\qquad G^{-1}=bG^*b.
+\]
+
+Thus \(b\) is the inverse of \(q^*q\), not \(q^*q\) itself.
+For \(S=\eta\), the corresponding balanced operators satisfy
+
+\[
+F[X]=V\widehat\eta_b(V^*XV)V^*.
+\]
+
+These identities explain the same conditional real-linearity and the two plus/minus operators already used in the earlier MDE literature.
+They do not by themselves supply a variational principle over freely chosen scales, nor justify attributing the exact phrase “linear after fixing b” to either inspected paper.
+
 ## Sections 7–8: regularization and passage to the real axis
 
 For \(\varepsilon>0\), the regularized supremum over \(u=u^*\), \(\gamma\succeq0\) has exact effective domain \(\mathcal F^\circ\), and there
