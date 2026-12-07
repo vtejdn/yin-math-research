@@ -11,7 +11,7 @@ The [build record](paper/readme.md#latest-build) states the build status.
 Actual external citation uses and their source-evidence links are recorded in [citation.md](citation.md).
 
 The [Hexagon submission choices](conventions.md#hexagon-submission-choices) record the selected classifications, CC0 1.0 Universal license, and Yin's declarations about generation using OpenAI Astra and human checking and understanding.
-The disclosure in the abstract and at the end of the introduction identifies the model; the introduction states the author's own checking status and invites feedback and collaboration.
+These platform-specific declarations are separate from the concise, framework-level [ACME disclosure](paper/sections/introduction.tex#L261-L267) at the end of the introduction.
 
 The [contextual literature findings](literature-seek.md) retain the selective search scope, bounded findings and useful uncited leads beyond the indispensable proof inputs.
 The current manuscript develops Yin's authorized substantive comparisons at the corresponding definitions, proofs and nearby remarks; its bibliography uses the canonical source entries.

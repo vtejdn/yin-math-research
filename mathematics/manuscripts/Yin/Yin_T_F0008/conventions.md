@@ -162,17 +162,15 @@ The text-origin field does not designate an AI system as a contributor.
 The human contributor remains Sheng Yin.
 The platform's current category and declaration values are documented in its [official submission schema](https://hexagonmath.org/api/v1/openapi.json).
 
-The abstract states: "The text of this manuscript was generated entirely by OpenAI's large language model Astra."
-Place an unnumbered subsection headed "Disclosure of AI Assistance" at the end of the introduction, after the proof mechanism and organization.
-State that the author used an autonomous exploration system driven by OpenAI's large language model Astra and that the system generated all mathematical content and text under human guidance.
-Retain the declaration that no part of the work has been checked and understood by the author.
-Present the manuscript as a record of the exploration and its findings, shared in its current form to invite feedback and collaboration from interested readers.
-These are manuscript-specific disclosures.
+Use the concise framework-level ACME disclosure at the end of the introduction, in an unnumbered subsection headed "Disclosure of AI Assistance" after the proof mechanism and organization.
+State that the author set research objectives and guided key decisions, while AI agents autonomously explored possible solutions and proof strategies within ACME.
+Link the public research materials and exploration records under Task F0008, and present the manuscript as an open record of the exploration and its findings.
+Do not require separate model-attribution, total-generation or author-checking declarations in the abstract or introduction.
+This presentation choice does not change the platform-specific provenance declarations above or establish human verification.
 Existing agent reviews retain their actual checking relationships and do not establish human verification.
 
 For the disclosure's format and concise, third-person factual style, follow the [F0001 disclosure](../Yin_T_F0001/paper/sections/introduction.tex#L284-L291).
-This is a scoped presentation reference: the model attribution, extent of generation and human-review status follow this manuscript's own declarations.
-F0001's statements about human mathematical contributions and author verification do not apply to this manuscript.
+This is a scoped presentation reference and does not import F0001's statements about human mathematical contributions or author verification.
 
 CC0 1.0 Universal is the selected public license.
 The final rights confirmation has not been made.
