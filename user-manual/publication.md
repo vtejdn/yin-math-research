@@ -4,7 +4,7 @@
 
 ### arXiv
 
-- [Rationality criteria](https://arxiv.org/abs/2611.39381v1)\
+- [Rationality criteria of affiliated operators](https://arxiv.org/abs/2611.39381v1)\
   See also [Task F0001_v7](../mathematics/tasks/Yin_T_F0001_v7.md)
 
 ### Work in progress
@@ -18,8 +18,6 @@ Therefore, we claim no research priority or scholarly credit for the raw agent-g
 If you find any of the material in this repository useful for your own research, feel free to use, adapt, or build on it.
 A brief acknowledgment of the source would be appreciated.
 
-- [A variational formula for affine semicircular determinants](../mathematics/manuscripts/Yin/Yin_T_F0008/paper/main.pdf)\
-  See also [Task F0008](../mathematics/tasks/Yin_T_F0008_v1.md)
 - [Task F0015](../mathematics/tasks/Yin_T_F0015_v1.md) (completed): almost-sure logarithmic determinant convergence for matrix-valued affine polynomials in independent Haar unitary matrices.
 - [Task F0016](../mathematics/tasks/Yin_T_F0016_v1.md) (completed): determinant approximation of Laurent polynomials in uniform random permutation matrices.
 
