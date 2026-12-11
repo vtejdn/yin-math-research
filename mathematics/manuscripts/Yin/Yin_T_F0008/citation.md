@@ -210,7 +210,7 @@ Source evidence: [Miy22-U001](../../../audits/literature/Miy22/Yin_U001.md#miy22
 | TeX use | Citation locator | Application and boundary |
 | --- | --- | --- |
 | `paper/sections/main-proof.tex`, Fock-space power-decay inversion proof | `\cite[Section 2.1, pp.~3--5]{Miy22}` | Supplies the joint semicircular distribution and vacuum cyclicity of the left-creation operators on the full Fock space; the factorization, direct power-decay inversions, spectral permanence and vacuum expectation calculation are local. |
-| `paper/sections/positive-pencils.tex`, Fock-space positivity proof | `\cite[Section 2.1, pp.~3--5]{Miy22}` | Supplies the joint semicircular distribution of the left-creation operators; the square-completion and positivity consequence are local. |
+| `paper/sections/positive-pencils.tex`, Fock-space positivity proof | `\cite[Section 2.1, pp.~3--5]{Miy22}` | Supplies the joint semicircular distribution of the left-creation operators; the square-completion, positivity and least-feasible-matrix consequences are local. |
 
 ## `MS17`
 
@@ -250,7 +250,7 @@ Source evidence: [Pop03 source record](../../../audits/literature/Pop03/readme.m
 
 | TeX use | Citation locator | Application and boundary |
 | --- | --- | --- |
-| `paper/sections/dyson.tex`, strict Stein criterion | `\cite[Lemma 5.5 and Theorem 5.9]{Pop03}` | Points to the positive-map strict-defect criterion for its relation to similarity to a strict contraction; the manuscript's finite-dimensional conjugation and Neumann-series application is stated locally. |
+| `paper/sections/dyson.tex`, strict Stein criterion | `\cite[Lemma 5.5 and Theorem 5.9]{Pop03}` | Points to the positive-map strict-defect criterion for its relation to similarity to a strict contraction; the manuscript's finite-dimensional positive-map power-decay and Neumann-series application is stated locally. |
 
 ## `SH15`
 

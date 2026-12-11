@@ -27,7 +27,7 @@ The [project record](../readme.md) owns selection and mathematical provenance, a
 The main result remains C_F0126/C_F0127 and the secondary positive-pencil theorem remains C_F0121.
 The comparison and applications do not enter the proof of the main theorem.
 The optional disk-mass/circle-mean remarks and the extra rational L2/divergence consequences remain outside this manuscript.
-No Task is reopened and no Claim Role is changed; the manuscript adopts the independently reviewed `v2` proofs of `C_F0126` and `C_F0124` and the independently reviewed `v3` proof of `C_F0127`, while preserving all earlier versions untouched.
+No Task is reopened and no Claim Role is changed; the manuscript adopts the independently reviewed simplified proofs of `C_F0126_v2`, `C_F0124_v2`, `C_F0127_v4`, `C_F0121_v2`, `C_F0182_v2`, `C_F0125_v2`, `C_F0171_v2` and `C_F0170_v2`, while preserving all earlier versions untouched.
 
 External attribution is recorded in the [citation map](../citation.md); the manuscript does not cite Kar26.
 Source identity, source-statement inspection, local proof checking and literature priority remain separate.

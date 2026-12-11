@@ -133,14 +133,11 @@ Monotone spectral integration gives $\log\Delta_\varepsilon(S)\downarrow\log\Del
 \subsection{Positive maps and spectral gaps}\label{subsec:gap-tools}
 We record two tools for identifying spectral gaps from the matrix Cauchy transform.
 For a linear map on a finite-dimensional space, write $r(\Psi)$ for its spectral radius, the largest modulus of its eigenvalues.
-If $\Psi(b)=\sum_j c_jbc_j^*$ on $M_m(\C)$, then the row operator $[c_1\ \cdots\ c_n]$ gives
-\[
- \|\Psi\|=\|\Psi(1_m)\|.
-\]
-Indeed it gives the upper bound, and evaluation at $1_m$ gives equality.
-If $W>0$ and $W-\Psi(W)>0$, conjugating the map by $b\mapsto W^{1/2}bW^{1/2}$ makes its value at the identity strictly less than the identity.
-Its spectral radius is therefore less than one.
-In finite dimension this implies convergence of $(\id-\Psi)^{-1}=\sum_{k\ge0}\Psi^k$, which preserves positivity.
+Suppose $\Psi:M_m(\C)\to M_m(\C)$ is a positive linear map and $W>0$ satisfies $W-\Psi(W)>0$.
+Put $\theta:=\|W^{-1/2}\Psi(W)W^{-1/2}\|\in[0,1)$, so that $\Psi(W)\le\theta W$.
+Positivity of $\Psi$ gives $0\le\Psi^k(W)\le\theta^k W$ by induction for every $k\ge0$.
+Every selfadjoint $x\in M_m(\C)$ satisfies $-\alpha W\le x\le\alpha W$ with $\alpha:=\|W^{-1/2}xW^{-1/2}\|$, hence $-\alpha\theta^k W\le\Psi^k(x)\le\alpha\theta^k W$; splitting an arbitrary $x\in M_m(\C)$ into selfadjoint parts yields $\|\Psi^k\|=O(\theta^k)$.
+Consequently $r(\Psi)\le\theta<1$, and in finite dimension $(\id-\Psi)^{-1}=\sum_{k\ge0}\Psi^k$ converges in norm and preserves positivity.
 This is the finite-dimensional positive-map form of the strict Stein criterion; see \cite[Lemma 5.5 and Theorem 5.9]{Pop03} for its relation to similarity to a strict contraction.
 
 Next let $K=K^*\in M_d(\M)$, with scalar spectral measure $\nu_K$, and let $g(w):=E_d((w1_d-K)^{-1})$.

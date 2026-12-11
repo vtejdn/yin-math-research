@@ -277,44 +277,30 @@ The maximum is therefore interior and satisfies
  v=\eta(q)+\varepsilon D.
 \end{equation}
 
-We use an auxiliary doubled Dyson equation only to prove uniqueness of this maximizer, not to restrict the freely chosen trial variables in \eqref{eq:minmax-matrix}.
-Associate to every interior stationary point the matrices and covariance
+We prove uniqueness of the positive solution of \eqref{eq:minmax-matrix-inner} directly inside $M_m(\C)$.
+Suppose $v_1,v_2>0$ both satisfy \eqref{eq:minmax-matrix-inner}, and put $r_s:=(u+iv_s)^{-1}=p_s-iq_s$ for $s=1,2$.
+From $r_s^{-1}=u+iv_s$ and $(r_s^*)^{-1}=u-iv_s$, the resolvent difference identity gives $2iq_s=r_s^*-r_s=2ir_sv_sr_s^*=2ir_s^*v_sr_s$, so $q_s=r_sv_sr_s^*=r_s^*v_sr_s>0$.
+Using $r_1^{-1}-r_2^{-1}=i\eta(q_1-q_2)$ and $(r_1^*)^{-1}-(r_2^*)^{-1}=-i\eta(q_1-q_2)$, we obtain
 \[
- \mathcal G:=\begin{pmatrix}iq&p\\p&iq\end{pmatrix},
- \qquad
- \Xi\begin{pmatrix}x&y\\z&w\end{pmatrix}
-       :=\begin{pmatrix}\eta(w)&0\\0&\eta(x)\end{pmatrix}.
+ r_1-r_2=-ir_1\eta(q_1-q_2)r_2,\qquad
+ r_1^*-r_2^*=ir_1^*\eta(q_1-q_2)r_2^*.
 \]
-The map $\Xi$ is completely positive and has selfadjoint Kraus matrices: for each $a_j$ use
+Subtracting the first identity from the second and dividing by $2i$ yields
 \[
- \frac1{\sqrt2}\begin{pmatrix}0&a_j\\a_j&0\end{pmatrix},
- \qquad
- \frac1{\sqrt2}\begin{pmatrix}0&ia_j\\-ia_j&0\end{pmatrix}.
+ q_1-q_2=\tfrac12\bigl(r_1\eta(q_1-q_2)r_2+r_1^*\eta(q_1-q_2)r_2^*\bigr).
 \]
-The scalar Hadamard unitary diagonalizes the two-by-two block pattern and gives
-\begin{equation}\label{eq:minmax-auxiliary-dyson}
- \mathcal G^{-1}
- =\begin{pmatrix}0&u\\u&0\end{pmatrix}
-  -i\varepsilon\begin{pmatrix}D&0\\0&D\end{pmatrix}
-  -\Xi(\mathcal G),\qquad \operatorname{Im}\mathcal G>0.
-\end{equation}
-Put $\mathbb D:=\operatorname{diag}(D,D)$ and $A:=\left(\begin{smallmatrix}0&u\\u&0\end{smallmatrix}\right)$, and define
+Set $W:=q_1^{-1/2}(q_1-q_2)q_2^{-1/2}$, and for each $1\le j\le n$ define
 \[
- \begin{gathered}
- \widehat G:=-\mathbb D^{1/2}\mathcal G\mathbb D^{1/2},\qquad
- \widehat A:=\mathbb D^{-1/2}A\mathbb D^{-1/2},\\
- \widehat\Xi(X):=\mathbb D^{-1/2}
-   \Xi(\mathbb D^{-1/2}X\mathbb D^{-1/2})\mathbb D^{-1/2}.
- \end{gathered}
+ L_j:=q_1^{-1/2}r_1a_jq_1^{1/2},\quad
+ \widetilde L_j:=q_1^{-1/2}r_1^*a_jq_1^{1/2},\quad
+ R_j:=q_2^{1/2}a_jr_2q_2^{-1/2},\quad
+ \widetilde R_j:=q_2^{1/2}a_jr_2^*q_2^{-1/2}.
 \]
-Then \eqref{eq:minmax-auxiliary-dyson} becomes
-\[
- \widehat G^{-1}=i\varepsilon1_{2m}-\widehat A-\widehat\Xi(\widehat G),
- \qquad \operatorname{Im}\widehat G<0.
-\]
-The matrix $\widehat A$ is selfadjoint, and $\widehat\Xi$ has selfadjoint Kraus matrices obtained from those of $\Xi$ by congruence with $\mathbb D^{-1/2}$.
-The uniqueness argument of Section~\ref{sec:dyson} therefore applies.
-Thus $\mathcal G$, and hence the maximizing $v=v_\varepsilon(u)$, is unique.
+Then $W=\tfrac12\sum_j L_jWR_j+\tfrac12\sum_j\widetilde L_jW\widetilde R_j$.
+Because $a_j=a_j^*$, $q_s=r_s(\eta(q_s)+\varepsilon D)r_s^*=r_s^*(\eta(q_s)+\varepsilon D)r_s$, $\varepsilon D>0$ and $r_1,r_2$ are invertible, all four positive semidefinite sums $\sum_j L_jL_j^*$, $\sum_j\widetilde L_j\widetilde L_j^*$, $\sum_j R_j^*R_j$ and $\sum_j\widetilde R_j^*\widetilde R_j$ are strictly less than $1_m$.
+The row and column operator norm estimate, just as in Section~\ref{sec:dyson}, therefore gives $\|W\|<\|W\|$ unless $W=0$.
+Hence $W=0$, so $q_1=q_2$ and $v_1=\eta(q_1)+\varepsilon D=v_2$.
+Thus the maximizing $v=v_\varepsilon(u)$ is unique.
 The equation for $v_\varepsilon(u)$ is also the case of \cite[Proposition 3.1 and Remark 3.2]{Bel15} with the source variables $X=0$ and $q=\varepsilon D$.
 That result describes the imaginary part of an operator-valued subordination function as a function of its real part.
 Here $-\operatorname{Im}(u+iv)^{-1}=(v+uv^{-1}u)^{-1}$.
@@ -332,7 +318,7 @@ Therefore
 \[
  \eta\mathcal S_r(v)=\eta(q)=v-\varepsilon D<v.
 \]
-Conjugating the positive map $\eta\mathcal S_r$ by $x\mapsto v^{1/2}xv^{1/2}$ makes its value at $1_m$ strictly less than $1_m$, so its spectral radius is less than one.
+The positive-map estimate of Section~\ref{subsec:gap-tools} therefore gives $r(\eta\mathcal S_r)<1$.
 The Hilbert--Schmidt selfadjoint operator $\eta^{1/2}\mathcal S_r\eta^{1/2}$ is similar to it.
 Its spectrum lies in $(-1,1)$, which proves $K-\mathcal S_r>0$ as a quadratic form.
 The square root $\eta^{1/2}$ here is the positive square root on Hilbert--Schmidt space; no positivity as a matrix map is used.

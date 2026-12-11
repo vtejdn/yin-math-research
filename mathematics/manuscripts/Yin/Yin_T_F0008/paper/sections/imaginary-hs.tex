@@ -217,47 +217,51 @@ For every $b>0$,
 The inequality can be strict, even when $\eta=0$.
 \end{proposition}
 \begin{proof}
-Under the congruence below, the transformed Hilbert--Schmidt solution $w$ is Hermitian, whereas the transformed general solution $X$ need not be.
-Eliminating the skew-Hermitian part of $X$ will produce a Schur complement $F$ on the Hermitian subspace; the bound $F\le\id+\Psi_+$ will then give the energy inequality after inversion.
-Fix $b$ and put $c:=c_b$, $p:=c^{1/2}bc^{1/2}$, $a:=c^{-1/2}a_0c^{-1/2}$, $\Psi:=\mathcal C_{c^{-1/2}}\eta\mathcal C_{c^{-1/2}}$.
-The transformed equations for $w:=c^{1/2}h_bc^{1/2}$ and $X:=c^{1/2}Z_bc^{1/2}$ are
+Fix $b>0$ and put $c:=c_b$, $p:=c^{1/2}bc^{1/2}>0$, $a:=c^{-1/2}a_0c^{-1/2}=a^*$, and $\Psi:=\mathcal C_{c^{-1/2}}\eta\mathcal C_{c^{-1/2}}$.
+On the real vector space $M_m(\C)$ use the inner product $\langle x,y\rangle_{\R}:=\operatorname{Re}\Tr(x^*y)$.
+By the proof of Lemma~\ref{lem:hs-coordinates}, $\Psi$ is completely positive, adjoint-preserving, Hilbert--Schmidt selfadjoint and satisfies $\|\Psi\|_{2\to2}<1$, so $\id+\Psi>0$.
+For $w:=c^{1/2}h_bc^{1/2}=(\id+\Psi)^{-1}(a)=w^*$, we have
 \begin{equation}\label{eq:hs-transformed-equations}
- (\id+\Psi)w=a,\qquad pXp^{-1}+\Psi(X^*)=a.
+ (\id+\Psi)w=a,\qquad
+ q_{\rm HS}(b)=\langle a,w\rangle_{\R}=\langle w,(\id+\Psi)w\rangle_{\R}\ge0.
 \end{equation}
-The quadratic corrections are $\langle a,w\rangle_{\R}$ and $\langle a,X\rangle_{\R}$, for $\langle x,y\rangle_{\R}:=\operatorname{Re}\Tr(x^*y)$.
+By \eqref{eq:hs-determinant-factor}, $c^{-1/2}H_bc^{-1/2}=c^{1/2}bc^{1/2}=p$ and $c^{-1/2}b^{-1}c^{-1/2}=p^{-1}$.
+Under the bijection $X=c^{1/2}Yc^{1/2}$ on $M_m(\C)$, with $K(X):=pXp^{-1}$, the quadratic maximization \eqref{eq:inner-maximum} at $\varepsilon=1$ (where $\rho=\eta$) becomes
+\[
+ q_{\rm gen}(b)
+   =\max_{X\in M_m(\C)}
+    \bigl\{2\langle a,X\rangle_{\R}-\langle X,K(X)+\Psi(X^*)\rangle_{\R}\bigr\}.
+\]
 
-On this real Hilbert space let $J(x):=x^*$ and $K(x):=pxp^{-1}$.
-The operator $K$ is positive definite and selfadjoint, $J$ is a selfadjoint involution, and $KJK=J$.
-Splitting into Hermitian and skew-Hermitian matrices gives
+Choose an orthonormal basis of $\C^m$ in which $p=\operatorname{diag}(p_1,\ldots,p_m)$ with $p_1,\ldots,p_m>0$, and define a trial matrix $X\in M_m(\C)$ in this basis by
 \[
- K=\begin{pmatrix}A&B\\B^*&D\end{pmatrix},\qquad
- \Psi=\begin{pmatrix}\Psi_+&0\\0&\Psi_-\end{pmatrix}.
+ X_{jk}:=\frac{2p_k}{p_j+p_k}\,w_{jk}
+ \qquad (1\le j,k\le m).
 \]
-Here adjoints and inequalities are for the real inner product.
-The identity $KJK=J$ yields $A^2-BB^*=\id$, $AB=BD$ and $D^2-B^*B=\id$.
-Thus $A,D\ge\id$ and
-\begin{equation}\label{eq:hs-block-identity}
- B(D+\id)^{-1}B^*=A-\id.
-\end{equation}
-The real-linear map $\mathcal P(X):=c^{-1/2}Xc^{-1/2}$ is selfadjoint and invertible for the real Hilbert--Schmidt inner product, and
+Since $w=w^*$, we have $(X^*)_{jk}=\overline{X_{kj}}=\frac{2p_j}{p_j+p_k}w_{jk}$, hence $X+X^*=2w$ and $K(X)=pXp^{-1}=X^*$.
+Write $X=w+iy$, where $y:=\frac{1}{2i}(X-X^*)=y^*$ has entries $y_{jk}=\frac{i(p_j-p_k)}{p_j+p_k}w_{jk}$ and $X^*=w-iy$.
+Because $a,w,y,\Psi(w),\Psi(y)$ are selfadjoint, the traces $\Tr(ay)$, $\Tr(wy)$ and $\Tr(w\Psi(y))=\Tr(y\Psi(w))$ are real, so
 \[
- K+\Psi J=\mathcal P\,\mathcal T_b\,\mathcal P.
+ \langle a,X\rangle_{\R}=\langle a,w\rangle_{\R},\qquad
+ \langle X,K(X)\rangle_{\R}=\operatorname{Re}\Tr\bigl((w-iy)^2\bigr)=\Tr(w^2)-\Tr(y^2),
 \]
-By \eqref{eq:quadratic-lower-bound}, the real quadratic form of $\mathcal T_b$ is bounded below by $\Tr(Y^*Yb^{-1})$.
-This congruence makes $K+\Psi J$ positive definite.
-Its Schur complement is therefore
+and
 \[
- F:=A+\Psi_+-B(D-\Psi_-)^{-1}B^*>0.
+ \langle X,\Psi(X^*)\rangle_{\R}
+   =\operatorname{Re}\Tr\bigl((w-iy)(\Psi(w)-i\Psi(y))\bigr)
+   =\Tr(w\Psi(w))-\Tr(y\Psi(y)).
 \]
-Since $\|\Psi\|_{2\to2}<1$, we have $0<D-\Psi_-<D+\id$.
-Inverting and using \eqref{eq:hs-block-identity} gives $F\le\id+\Psi_+$.
-The right-hand side $a$ in \eqref{eq:hs-transformed-equations} is Hermitian, so block inversion gives
+Thus $\langle X,K(X)+\Psi(X^*)\rangle_{\R}=\langle w,(\id+\Psi)w\rangle_{\R}-\langle y,(\id+\Psi)y\rangle_{\R}$.
+Substituting this $X$ into the maximization formula and using \eqref{eq:hs-transformed-equations} gives
 \[
- q_{\rm gen}(b)=\langle a,F^{-1}a\rangle_{\R}
-    \ge\langle a,(\id+\Psi_+)^{-1}a\rangle_{\R}
-    =q_{\rm HS}(b)\ge0.
+ q_{\rm gen}(b)
+   \ge 2\langle a,w\rangle_{\R}-\langle w,(\id+\Psi)w\rangle_{\R}+\langle y,(\id+\Psi)y\rangle_{\R}
+   =q_{\rm HS}(b)+\langle y,(\id+\Psi)y\rangle_{\R}
+   \ge q_{\rm HS}(b)\ge0,
 \]
-Together with \eqref{eq:hs-determinant-factor}, this proves the claim.
+since $\id+\Psi>0$.
+In particular, since $y=0$ if and only if $[p,w]=0$ (and $w$ solves $K(w)+\Psi(w^*)=a$ when $[p,w]=0$), equality $q_{\rm gen}(b)=q_{\rm HS}(b)$ holds if and only if $[p,w]=0$.
+Together with \eqref{eq:hs-determinant-factor} and the strict $\eta=0$ example in Remark~\ref{rem:hs-objectives}, this proves the claim.
 \end{proof}
 
 The remaining ingredient gives $\log\Delta(S)\le\Phi_{\rm HS}(c)$ for every $c\in\mathcal B_\eta$.

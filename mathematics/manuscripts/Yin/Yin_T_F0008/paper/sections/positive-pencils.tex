@@ -51,20 +51,27 @@ The selfadjoint Dyson equation, continued from the upper half-plane through this
 Hence $q(t)\in\mathcal B_{\rm str}$ for $t>0$ and $q=q(0)$ belongs to $\mathcal B$.
 
 \emph{The expectation of $S^{-1}$ is the least feasible matrix.}
-Fix any $b\in\mathcal B$ and start the iteration
-\begin{equation}\label{eq:monotone-iteration}
- q_0:=0,\qquad q_{k+1}:=(a_0-\eta(q_k))^{-1}.
-\end{equation}
-For $0\le X\le b$, positivity of $\eta$ gives $a_0-\eta(X)\ge a_0-\eta(b)\ge b^{-1}>0$.
-The iteration is therefore defined, order preserving and bounded above by $b$, so $0<q_1\le q_2\le\cdots\le b$.
-Its limit is the expectation of $S^{-1}$, as can be seen without selecting an algebraic root.
-Compress the Fock realization of $S$ to words of length at most $N$.
-Each compression is at least $\gamma I$.
-Separate the vacuum from the subtrees classified by the last letter of a word.
-Every subtree carries the same pencil truncated at depth $N-1$; eliminating these blocks shows that the vacuum block of the inverse is exactly $q_{N+1}$ in \eqref{eq:monotone-iteration}.
-The compressions, extended by $\gamma I$ on the orthogonal complements, converge strongly to $S$ and have uniformly bounded inverses.
-Their inverses converge strongly to $S^{-1}$, by the resolvent identity.
-Taking vacuum matrix coefficients identifies the limit as $q$.
+Fix any $b\in\mathcal B$.
+If $n=0$, then $S=a_0\ge b^{-1}>0$ immediately gives $q=a_0^{-1}\le b$.
+Assume now that $n\ge1$.
+Because $F(b)\ge0$, identity \eqref{eq:fock-square} yields
+\[
+ (I+C)^*(I+C)\le b^{1/2}Sb^{1/2}.
+\]
+Since $C^*=\sum_j d_j\otimes\ell_j^*$ annihilates $\C^m\otimes\Omega$, every vector $w\in\C^m$ satisfies $(I+C)^*(w\otimes\Omega)=w\otimes\Omega$.
+Fix any $v\in\C^m$, put $w:=b^{1/2}v$, and let $\zeta:=(b^{1/2}Sb^{1/2})^{-1}(w\otimes\Omega)=b^{-1/2}S^{-1}(v\otimes\Omega)$, so that $\langle w\otimes\Omega,\zeta\rangle=\langle v\otimes\Omega,S^{-1}(v\otimes\Omega)\rangle=\langle v,qv\rangle\ge0$.
+Applying the Cauchy--Schwarz inequality in $\C^m\otimes\mathcal F$ and the displayed operator bound gives
+\[
+ \begin{split}
+ \langle v,qv\rangle^2
+   &=\bigl|\langle(I+C)^*(w\otimes\Omega),\zeta\rangle\bigr|^2
+    =\bigl|\langle w\otimes\Omega,(I+C)\zeta\rangle\bigr|^2\\
+   &\le\|w\|^2\,\langle\zeta,(I+C)^*(I+C)\zeta\rangle\\
+   &\le\|w\|^2\,\langle\zeta,b^{1/2}Sb^{1/2}\zeta\rangle
+    =\langle v,bv\rangle\,\langle v,qv\rangle.
+ \end{split}
+\]
+Since $q>0$, dividing by $\langle v,qv\rangle>0$ for every nonzero $v\in\C^m$ gives $\langle v,qv\rangle\le\langle v,bv\rangle$.
 Thus
 \begin{equation}\label{eq:least-feasible}
  q\le b\qquad(b\in\mathcal B).
@@ -75,27 +82,21 @@ The first variation of $J$ is
 \[
  dJ(b)[Y]=\Tr(F(b)Y),\qquad Y=Y^*.
 \]
-For $b\in\mathcal B$ write $Y:=b-q\ge0$ and $b_t:=q+tY$.
-The function $F$ is operator concave on positive matrices: its second derivative along this segment is $-2b_t^{-1}Yb_t^{-1}Yb_t^{-1}\le0$.
-Consequently $F(b_t)\ge(1-t)F(q)+tF(b)\ge0$, and
-\begin{equation}\label{eq:objective-order}
- \frac{d}{dt}J(b_t)=\Tr(F(b_t)Y)\ge0.
-\end{equation}
-This proves $J(b)\ge J(q)$.
-
-For uniqueness it suffices to prove strictness near $q$.
-Let $q':=\left.\frac{d}{dt}q(t)\right|_{t=0}=E_m(S^{-2})>0$.
-Differentiation of \eqref{eq:gap-dyson} gives $q'=q^2+q\eta(q')q$.
-Set $c_j:=q^{1/2}a_jq^{1/2}$ and $\Phi(x):=\sum_jc_jxc_j$.
-With $H:=q^{-1/2}q'q^{-1/2}>0$ this reads $H-\Phi(H)=q>0$.
-The positive-map estimate in Section~\ref{subsec:gap-tools} shows that the spectral radius of $\Phi$ is less than one.
-The map $\Phi$ is also selfadjoint for the Hilbert-Schmidt inner product $\langle X,Y\rangle:=\Tr(X^*Y)$.
-It follows that the Hessian of $J$ at $q$, in the direction $Y=q^{1/2}Zq^{1/2}\ne0$, is
+Fix any $b\in\mathcal B$ with $b\ne q$, and put $Y:=b-q$ and $b_t:=q+tY>0$ for $t\in[0,1]$.
+By \eqref{eq:least-feasible}, $Y\ge0$ and $Y\ne0$.
+Define $h(t):=\frac{d}{dt}J(b_t)=\Tr(F(b_t)Y)$.
+Differentiating $F(b_t)=a_0-b_t^{-1}-\eta(b_t)$ twice in $t$ gives $\frac{d^2}{dt^2}F(b_t)=-2b_t^{-1}Yb_t^{-1}Yb_t^{-1}$, and therefore
 \[
- d^2J(q)[Y,Y]=\Tr(Z^2)-\Tr(Z\Phi(Z))>0.
+ h''(t)
+   =-2\Tr(b_t^{-1}Yb_t^{-1}Yb_t^{-1}Y)
+   =-2\Tr\bigl((b_t^{-1/2}Yb_t^{-1/2})^3\bigr)<0
+ \qquad (t\in[0,1]),
 \]
-Since $dJ(q)=0$, this gives $J(q+tY)>J(q)$ for small positive $t$.
-Together with \eqref{eq:objective-order}, it proves uniqueness.
+because $b_t^{-1/2}Yb_t^{-1/2}$ is positive semidefinite and nonzero.
+Thus $h$ is strictly concave on $[0,1]$.
+At the endpoints, $h(0)=\Tr(F(q)Y)=0$ by \eqref{eq:gap-dyson}, while $h(1)=\Tr(F(b)Y)=\Tr(Y^{1/2}F(b)Y^{1/2})\ge0$.
+Strict concavity gives $h(t)>(1-t)h(0)+th(1)\ge0$ for all $t\in(0,1)$, so $J(b)-J(q)=\int_0^1 h(t)\dd t>0$.
+This proves both global minimality and uniqueness of $q$ on $\mathcal B$.
 
 Finally, \eqref{eq:selfadjoint-potential} at zero, where $G(0)=-q$, gives
 \[
@@ -108,7 +109,7 @@ It cannot be attained there because the unique minimizer on $\mathcal B$ has $F(
 \end{proof}
 
 The feasible set is convex.
-The proof of minimality uses its least element and the nonnegative directional derivative of $J$ along segments starting there; it does not require convexity of $J$.
+The proof of minimality and uniqueness uses its least element and the strictly positive directional derivative of $J$ along open segments starting there; it does not require convexity of $J$.
 
 The function $J$ in \eqref{eq:positive-objective} is the ordinary log determinant of the positive matrix
 \begin{equation}\label{eq:positive-trial-matrix}
@@ -119,7 +120,7 @@ Indeed, $\log\det P(b)=J(b)$, so $\Delta_m(P(b))=\exp(J(b)/m)$.
 
 The two variational formulas minimize different functions and have different optimizers.
 Under the present assumption that $S$ is strictly positive, Theorem~\ref{thm:main} gives $b_*=E_m(S^{-2})$ and $Z_{b_*}=q$, whereas Theorem~\ref{thm:positive} minimizes at $q$ itself.
-The differentiated Dyson equation above relates them by
+The first identity of \eqref{eq:boundary-identities}, evaluated at $Z_{b_*}=q=q^*$, relates them by
 \begin{equation}\label{eq:optimizer-relation}
  b_*=q^2+q\eta(b_*)q.
 \end{equation}

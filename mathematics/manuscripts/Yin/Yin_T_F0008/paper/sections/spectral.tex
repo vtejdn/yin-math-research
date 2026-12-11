@@ -98,7 +98,7 @@ An atom at $z$ would make \eqref{eq:brown-logarithmic-potential} equal $-\infty$
 This proves the assertion about atoms.
 \end{proof}
 
-% Proof input: Yin_L_F0042, Section 6.
+% Proof input: Yin_C_F0171_v2, Section 6.
 \begin{proposition}[Possible atom locations]\label{prop:brown-atoms}
 For every $z\in\C$,
 \begin{equation}\label{eq:brown-atom-locations}
@@ -128,17 +128,15 @@ Fubini's theorem therefore shows that a compactly supported logarithmic potentia
 If $u_0(r_0e^{i\theta})=-\infty$ for $r_0>0$, monotonicity would make it $-\infty$ on $[r_0/2,r_0]e^{i\theta}$, a contradiction.
 Hence $\Delta(T_0-z1_m)>0$ for $z\ne0$.
 
-Now suppose $A=a_0-z1_m$ is invertible and write
+Now suppose $A:=a_0-z1_m$ is invertible and write
 \[
  T-z1_m=A(1_m+C),\qquad
  C:=\sum_j A^{-1}a_j\otimes s_j.
 \]
-The centered conclusion applied to $C$ at the shift $-1$ gives $\log\Delta(1_m+C)>-\infty$.
-If $c>0$ is the smallest singular value of $A$, then, with $B:=1_m+C$, $(AB)^*(AB)\ge c^2B^*B$.
-Add $\varepsilon^21_m$, apply the operator-monotone logarithm and the trace, and let $\varepsilon\downarrow0$.
-The result is
+The centered conclusion applied to $C$ at the shift $-1$ gives $\Delta(1_m+C)>0$.
+By determinant multiplicativity,
 \[
- \log\Delta(T-z1_m)\ge\log c+\log\Delta(1_m+C)>-\infty.
+ \Delta(T-z1_m)=\Delta_m(A)\,\Delta(1_m+C)>0.
 \]
 This proves \eqref{eq:brown-atom-locations} and the last assertion.
 \end{proof}
@@ -201,7 +199,7 @@ Since all cumulants of order greater than two vanish, \cite[Definition 2.10]{DG2
 These cumulants are unchanged when $T$ is replaced by $e^{i\theta}T$, so its $M_m(\C)$-valued $*$-distribution is rotation invariant.
 We now apply Theorem~\ref{thm:main} to $T-z1_m$ to prove Proposition~\ref{prop:brown-radial} and the following formulas for the logarithmic potential and density of $\mu_T$.
 
-% Proof input: fixed radial deduction Yin_C_F0170.
+% Proof input: fixed radial deduction Yin_C_F0170_v2.
 \begin{proposition}[Radial density and minimizers]\label{prop:brown-radial-details}
 The function $f$ in Proposition~\ref{prop:brown-radial} is given by
 \begin{equation}\label{eq:brown-radial-envelope}
@@ -272,22 +270,8 @@ For a fixed positive $s$, bound their derivatives between their left and right s
 First send $\varepsilon$ to zero, then send the secant increment to zero.
 Since $f$ is differentiable, $f_\varepsilon'(s)\to f'(s)$, proving \eqref{eq:brown-radial-optimizer}.
 
-For the spectrum, the critical identities \eqref{eq:boundary-identities} with $a_z=-z1_m$ and $\rho=0$ force $z\ne0$, $Y=-1_m/\overline z$, and
-\begin{equation}\label{eq:brown-radial-stein}
- (s\id-\eta)b=1_m,\qquad b>0,\qquad s=|z|^2.
-\end{equation}
-If $s>r(\eta)$, the positive convergent series $b=\sum_{k\ge0}s^{-k-1}\eta^k(1_m)$ solves this equation.
-With the displayed $Y$ it satisfies $\mathcal T_b(Y)=-z1_m$, has $P=H_b^{-1}-Yb^{-1}Y^*=0$, and satisfies \eqref{eq:unregularized-critical}.
-Theorem~\ref{thm:main} therefore puts $z$ in the resolvent set.
-Conversely, any positive solution of \eqref{eq:brown-radial-stein} makes
-\[
- x\longmapsto s^{-1}b^{-1/2}\eta(b^{1/2}xb^{1/2})b^{-1/2}
-\]
-completely positive with value $1_m-s^{-1}b^{-1}<1_m$ at the identity.
-Its norm, and hence its spectral radius, is less than one.
-Similarity gives $r(\eta)<s$.
-At zero the identity $a_z=Y^{-*}+\rho(Y^*)$ from \eqref{eq:boundary-identities} would read $0=Y^{-*}$, which is impossible.
-This proves \eqref{eq:brown-spectral-disk}.
+For the spectrum, Corollary~\ref{cor:brown-contour-mass} below (whose proof uses only Theorem~\ref{thm:main} and is independent of this subsection) gives \eqref{eq:brown-affine-circular-spectrum} for arbitrary $a_0$ when $\rho=0$.
+Specializing \eqref{eq:brown-affine-circular-spectrum} to $a_0=0$, where $\spec(a_0)=\{0\}$ and $a_z^{-1}\eta(x)a_z^{-*}=|z|^{-2}\eta(x)$ for $z\ne0$, immediately yields \eqref{eq:brown-spectral-disk}.
 Finally Corollary~\ref{cor:brown-capacity} removes the origin atom when capacity is positive.
 \end{proof}
 
@@ -313,7 +297,7 @@ For $g\in M_m(\C)$ invertible, put
 \[
  \Psi_g(x):=g\eta(x)g^*.
 \]
-% Proof input: Yin_L_F0042, Sections 1--3.
+% Proof input: Yin_C_F0171_v2, Sections 1--3.
 \begin{proposition}\label{prop:brown-stable-resolvent}
 A point $z$ lies outside $\spec(T)$ if and only if there is an invertible $g\in M_m(\C)$ such that
 \begin{equation}\label{eq:brown-stable-resolvent}
@@ -330,7 +314,7 @@ The strict spectral-radius condition is equivalent to the existence of a positiv
 \begin{proof}
 If $z\notin\spec(T)$, Theorem~\ref{thm:main} gives an attained minimum.
 The identities \eqref{eq:boundary-identities} then give \eqref{eq:brown-stable-resolvent} with $g=Y^*$ and $b-g\eta(b)g^*=gg^*>0$.
-Conjugating by $b^{1/2}$ turns $\Psi_g$ into a completely positive map with value strictly less than $1_m$ at the identity, so its spectral radius is less than one.
+The positive-map estimate of Section~\ref{subsec:gap-tools} therefore gives $r(\Psi_g)<1$.
 
 Conversely, suppose \eqref{eq:brown-stable-resolvent} holds and define $b$ by the positive series in \eqref{eq:brown-stable-minimizer}.
 Then $b=gH_bg^*$.
@@ -424,7 +408,7 @@ To differentiate the minimum value, we prove that the Hessian at the minimizer i
 A full matrix regularizer $D>0$ allows perturbations $D+tk$ for every Hermitian $k$ and sufficiently small real $t$, providing all directions needed to identify the inverse Hessian by differentiating stationarity.
 All gradients and Hessians with respect to $b$ are taken on the real Hilbert space of Hermitian matrices with pairing $\langle k,l\rangle:=\Tr(kl)$.
 
-% Proof input: Yin_L_F0041, including the matrix-regularizer proof.
+% Proof input: Yin_C_F0169_v1, Section 2.
 \begin{lemma}\label{lem:brown-matrix-regularizer}
 Fix an affine pencil $S$ with constant term $a$, and let $\mathcal V_a$ be the function in \eqref{eq:main-action} with $a_0=a$.
 For every $D\in M_m(\C)$ with $D>0$,
@@ -450,13 +434,13 @@ Its coefficient maps are
 Use the trial bijection $b':=D^{1/2}bD^{1/2}$.
 If $Z=\mathcal T_b^{-1}(a)$, the corresponding solution for $SD^{-1/2}$ is $Z'=ZD^{1/2}$: its equation is the old equation multiplied on the right by $D^{-1/2}$.
 The quadratic correction $\operatorname{Re}\Tr(a^*Z)$ is unchanged, the logarithm of the determinant ratio decreases by $\log\det D$, and the linear term is $\Tr(Db)$.
-The same determinant term appears on the operator side, since
+The same determinant term appears on the operator side: setting $Q:=S^*S+D>0$, determinant multiplicativity applied to $(SD^{-1/2})^*(SD^{-1/2})+1_m=D^{-1/2}QD^{-1/2}=(Q^{1/2}D^{-1/2})^*(Q^{1/2}D^{-1/2})$ gives
 \[
- (SD^{-1/2})^*(SD^{-1/2})+1_m
-   =D^{-1/2}(S^*S+D)D^{-1/2}.
+ \tfrac12\varphi_m\log(D^{-1/2}QD^{-1/2})
+   =\log\Delta(Q^{1/2}D^{-1/2})
+   =\log\Delta(Q^{1/2})+\log\Delta_m(D^{-1/2})
+   =\tfrac12\varphi_m\log Q-\frac1{2m}\log\det D.
 \]
-The trace-log congruence identity follows without commutation: for positive invertible $Q$, differentiate $\varphi_m\log(D^{-t/2}QD^{-t/2})$.
-Cyclicity of the trace makes its derivative $-\tr_m\log D$; integrating from $t=0$ to $t=1$ gives the required subtraction of $m^{-1}\log\det D$.
 This proves \eqref{eq:brown-matrix-regularizer}.
 Transforming the known unique minimizer gives $b_D$ as stated.
 
@@ -587,7 +571,7 @@ Our block covariance does not satisfy the strictly positive lower bound in the f
        =\begin{pmatrix}0&0\\0&\eta^*(P)\end{pmatrix}.
 \]
 Here invertibility at positive $\varepsilon$ follows from the weighted estimate in Section~\ref{sec:dyson}.
-At a critical point of $\mathcal V$, the spectral-radius bound $r(\Psi)<1$ in Section~\ref{sec:main-proof} instead produces an explicit bounded inverse of $S$ on the full Fock space without inverting the real-parameter Dyson linearization.
+At a critical point of $\mathcal V$, the direct geometric power-decay bounds for $\Psi$ and $\Psi^*$ in Section~\ref{sec:main-proof} instead produce an explicit bounded inverse of $S$ on the full Fock space without inverting the real-parameter Dyson linearization.
 \end{remark}
 
 \begin{remark}[Free circular addition and uniform density bounds]

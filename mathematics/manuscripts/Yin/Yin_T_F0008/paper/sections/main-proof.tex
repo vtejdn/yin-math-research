@@ -219,30 +219,22 @@ The same differentiation as above, with the term $\Tr c$ absent, gives
  b^{-1}=\eta^*(P)+b^{-1}Y^*HYb^{-1}.
 \end{equation}
 Set $U:=H^{1/2}Yb^{-1/2}$, $K:=1_m-U^*U$, $W:=1_m-UU^*$, and $\Phi(x):=H^{-1/2}\eta(b^{1/2}xb^{1/2})H^{-1/2}$.
-Then $P=H^{-1/2}WH^{-1/2}$, conjugating \eqref{eq:unregularized-critical} by $b^{1/2}$ gives
-\[
- K=\Phi^*(W),\qquad
- \text{equivalently}\qquad
- U^*U-1_m=\Phi^*(UU^*-1_m),
-\]
-and because $H\ge1_m$,
+Then $P=H^{-1/2}WH^{-1/2}$, conjugating \eqref{eq:unregularized-critical} by $b^{1/2}$ gives $K=\Phi^*(W)$, and because $H\ge1_m$,
 \[
  \Phi(1_m)=1_m-H^{-1}\le(1-\delta)1_m,
  \qquad \delta:=\|H\|^{-1}\in(0,1].
 \]
-Let $e_+:=\mathbf{1}_{(0,\infty)}(U^*U-1_m)$.
-Positivity of $\Phi$ gives $0\le\Phi(e_+)\le\Phi(1_m)\le(1-\delta)1_m$, so multiplying $U^*U-1_m=\Phi^*(UU^*-1_m)$ by $e_+$ and taking the trace yields
+Let $e_+:=\mathbf{1}_{(0,\infty)}(K)$ and $e_-:=\mathbf{1}_{(0,\infty)}(-K)$, so that $(e_+-e_-)K=|K|$ and $-1_m\le e_+-e_-\le1_m$.
+Positivity of $\Phi$ gives $-(1-\delta)1_m\le-\Phi(1_m)\le\Phi(e_+-e_-)\le\Phi(1_m)\le(1-\delta)1_m$, hence $\|\Phi(e_+-e_-)\|\le1-\delta$.
+Writing $W=W_+-W_-$ with $W_\pm\ge0$ and $|W|=W_++W_-$, testing $K=\Phi^*(W)$ against $e_+-e_-$ yields
 \[
- \Tr((U^*U-1_m)_+)
-   =\Tr(\Phi(e_+)(UU^*-1_m))
-   \le(1-\delta)\Tr((UU^*-1_m)_+).
+ \Tr|K|
+   =\Tr\bigl(\Phi(e_+-e_-)W\bigr)
+   \le\|\Phi(e_+-e_-)\|\Tr|W|
+   \le(1-\delta)\Tr|W|.
 \]
-Since $U^*U$ and $UU^*$ are isospectral and $\delta>0$, this forces $\Tr((U^*U-1_m)_+)=0$, hence $K\ge0$ and $W\ge0$.
-Tracing $K=\Phi^*(W)$ directly then gives
-\[
- \Tr K=\Tr(\Phi(1_m)W)\le(1-\delta)\Tr W=(1-\delta)\Tr K,
-\]
-forcing $\Tr K=0$ and hence $K=0$.
+Because $U$ is square, $U^*U$ and $UU^*$ have the same eigenvalues with multiplicities, so $K$ and $W$ are isospectral and $\Tr|W|=\Tr|K|$.
+Since $\delta>0$, this forces $\Tr|K|=0$, hence $K=0$.
 Consequently $U$ is unitary, $W=0$, $P=0$, and $Y=H^{-1/2}Ub^{1/2}$ is invertible.
 We have proved
 \begin{equation}\label{eq:boundary-identities}
