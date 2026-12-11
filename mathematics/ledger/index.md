@@ -99,6 +99,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_L_A0092](Yin_L_A0092_v1.md) | Class-balanced support selection and a failed isospectral test | [v1](Yin_L_A0092_v1.md) |
 | [Yin_L_A0093](Yin_L_A0093_v1.md) | Canonical coefficient information and limits of free-extension kernel descent | [v1](Yin_L_A0093_v1.md) |
 | [Yin_L_A0094](Yin_L_A0094_v1.md) | Semifir comparison, bounded diffuse-unitary layer linearization, and amenable C*-assembly spectral connectedness | [v1](Yin_L_A0094_v1.md) |
+| [Yin_L_A0095](Yin_L_A0095_v1.md) | Amenable F0003-F0004 closure boundaries, quasi-idempotent barriers, and formal noncommutative rational series | [v1](Yin_L_A0095_v1.md) |
 | [Yin_L_F0001](Yin_L_F0001_v1.md) | Original normal polynomial-domain contract comparison | [v1](Yin_L_F0001_v1.md) |
 | [Yin_L_F0002](Yin_L_F0002_v1.md) | Bounded Linearization: Exploratory Evidence | [v1](Yin_L_F0002_v1.md) |
 | [Yin_L_F0003](Yin_L_F0003_v1.md) | Boundedness after the Affiliated Main Theorem | [v1](Yin_L_F0003_v1.md) |
