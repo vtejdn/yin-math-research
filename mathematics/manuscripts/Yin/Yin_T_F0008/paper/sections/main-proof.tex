@@ -252,19 +252,20 @@ We have proved
 where $Y^{-*}:=(Y^*)^{-1}$.
 
 We now construct an explicit bounded inverse of $S$ on the full Fock space and identify $Y$ and $b$ from its vacuum coefficients.
-Set $x_j:=a_jY^*$ ($1\le j\le n$) and define the positive linear map $\Psi(x):=\sum_{j=1}^n x_jxx_j^*$ on $M_m(\C)$, with adjoint $\Psi^*(x)=\sum_{j=1}^n x_j^*xx_j$.
-Multiplying the second identity of \eqref{eq:boundary-identities} on the right by $Y^*$ gives $a_0Y^*=1_m+\sum_{j=1}^n x_j^2$, while the first identity gives
-\begin{equation}\label{eq:fock-weight-one}
- \Psi(H)=\sum_{j=1}^n a_j(Y^*HY)a_j^*=\eta(b)=H-1_m.
-\end{equation}
-Because $H>0$ and $H-\Psi(H)=1_m>0$, the positive-map estimate in Section~\ref{subsec:gap-tools} gives $r(\Psi)<1$, so the Neumann series $\sum_{q=0}^\infty\Psi^q$ converges in norm and satisfies
+Set $x_j:=a_jY^*$ ($1\le j\le n$) and define the positive linear map $\Psi(x):=\sum_{j=1}^n x_jxx_j^*$ on $M_m(\C)$, with adjoint $\Psi^*(x):=\sum_{j=1}^n x_j^*xx_j$ relative to $\langle x,y\rangle:=\Tr(x^*y)$.
+Multiplying the second identity of \eqref{eq:boundary-identities} on the right by $Y^*$ gives $a_0Y^*=1_m+\sum_{j=1}^n x_j^2$, while the first gives
 \[
- (\id-\Psi)^{-1}(1_m)=\sum_{q=0}^\infty\Psi^q(1_m)=H.
+ \Psi(H)=\sum_{j=1}^n a_j(Y^*HY)a_j^*=\eta(b)=H-1_m.
 \]
-The adjoint series therefore also converges in norm and defines a positive definite matrix
-\begin{equation}\label{eq:fock-weight-two}
- P_2:=\sum_{p=0}^\infty(\Psi^*)^p(1_m)\ge1_m>0,
- \qquad \Psi^*(P_2)=P_2-1_m.
+Because $H=1_m+\eta(b)\ge1_m$, we have $1_m\le H\le\|H\|1_m$, so setting $q:=1-\|H\|^{-1}\in[0,1)$ yields $\Psi(H)=H-1_m\le qH$.
+By positivity of $\Psi$ and induction on $k\ge0$ (with $0^0:=1$ when $q=0$), we obtain $0\le\Psi^k(H)\le q^kH$, and hence
+\begin{equation}\label{eq:fock-psi-decay}
+ 0\le\Psi^k(1_m)\le\Psi^k(H)\le q^kH
+ \qquad (k\ge0).
+\end{equation}
+Telescoping $1_m=H-\Psi(H)$ gives $\sum_{k=0}^N\Psi^k(1_m)=H-\Psi^{N+1}(H)\longrightarrow H$ in norm as $N\rightarrow\infty$, so
+\begin{equation}\label{eq:fock-psi-sum}
+ \sum_{k=0}^\infty\Psi^k(1_m)=H.
 \end{equation}
 
 When $n=0$, we have $H=1_m$, $a_0=Y^{-*}$ and $b=Y^*Y$, so $S=Y^{-*}\otimes 1$ is immediately invertible in $M_m(\M)$ with $E_m((S^*)^{-1})=Y$ and $E_m((S^*S)^{-1})=b$.
@@ -287,18 +288,24 @@ Using $\ell_j^*\ell_k=\delta_{jk}I$ and $a_0Y^*=1_m+\sum_j x_j^2$, direct expans
     +\sum_{j=1}^n x_j\otimes(\ell_j^*+\ell_j)
    =\pi_m(S)(Y^*\otimes I).
 \end{equation}
-Conjugating $A_{\rm ann}$ by $H^{1/2}\otimes I$ gives $B:=(H^{-1/2}\otimes I)A_{\rm ann}(H^{1/2}\otimes I)$, which satisfies
+Since $A_{\rm ann}^*=\sum_{j=1}^n x_j^*\otimes\ell_j$ and $A_{\rm cr}^*=\sum_{j=1}^n x_j^*\otimes\ell_j^*$, the relation $\ell_i^*\ell_j=\delta_{ij}I$ gives $A_{\rm ann}(x\otimes I)A_{\rm ann}^*=\Psi(x)\otimes I$ and $A_{\rm cr}^*(x\otimes I)A_{\rm cr}=\Psi^*(x)\otimes I$ for every $x\in M_m(\C)$.
+By induction on $k\ge0$,
+\begin{equation}\label{eq:fock-powers}
+ A_{\rm ann}^k(A_{\rm ann}^*)^k=\Psi^k(1_m)\otimes I,\qquad
+ (A_{\rm cr}^*)^kA_{\rm cr}^k=(\Psi^*)^k(1_m)\otimes I.
+\end{equation}
+Applying the $C^*$-norm identity to \eqref{eq:fock-powers} and using \eqref{eq:fock-psi-decay} gives $\|A_{\rm ann}^k\|^2=\|\Psi^k(1_m)\|\le q^k\|H\|$.
+Moreover, $(\Psi^*)^k(1_m)\ge0$, so its operator norm is at most its trace, and trace duality $(\Psi^*)^k=(\Psi^k)^*$ with \eqref{eq:fock-powers} and \eqref{eq:fock-psi-decay} yields
 \[
- BB^*=(H^{-1/2}\Psi(H)H^{-1/2})\otimes I=(1_m-H^{-1})\otimes I
+ \|A_{\rm cr}^k\|^2
+   =\|(\Psi^*)^k(1_m)\|
+   \le\Tr\bigl((\Psi^*)^k(1_m)\bigr)
+   =\Tr\bigl(\Psi^k(1_m)\bigr)
+   \le q^k\Tr H.
 \]
-by $\ell_j^*\ell_k=\delta_{jk}I$ and \eqref{eq:fock-weight-one}.
-Hence $\|B\|^2=\|BB^*\|=1-\|H\|^{-1}<1$, so $F_1=(H^{1/2}\otimes I)(1_m\otimes I+B)(H^{-1/2}\otimes I)$ is invertible in $\mathcal B(\C^m\otimes\mathcal F)$ with absolutely norm-convergent inverse $F_1^{-1}=\sum_{q=0}^\infty(-1)^qA_{\rm ann}^q$.
-Similarly, conjugating $A_{\rm cr}$ by $P_2^{-1/2}\otimes I$ gives $C:=(P_2^{1/2}\otimes I)A_{\rm cr}(P_2^{-1/2}\otimes I)$, which satisfies
-\[
- C^*C=(P_2^{-1/2}\Psi^*(P_2)P_2^{-1/2})\otimes I=(1_m-P_2^{-1})\otimes I
-\]
-by $\ell_j^*\ell_k=\delta_{jk}I$ and \eqref{eq:fock-weight-two}.
-Hence $\|C\|^2=\|C^*C\|=1-\|P_2\|^{-1}<1$, so $F_2=(P_2^{-1/2}\otimes I)(1_m\otimes I+C)(P_2^{1/2}\otimes I)$ is invertible in $\mathcal B(\C^m\otimes\mathcal F)$ with absolutely norm-convergent inverse $F_2^{-1}=\sum_{p=0}^\infty(-1)^pA_{\rm cr}^p$.
+Hence $\|A_{\rm ann}^k\|\le q^{k/2}\|H\|^{1/2}$ and $\|A_{\rm cr}^k\|\le q^{k/2}(\Tr H)^{1/2}$ for all $k\ge0$.
+Since $q^{1/2}<1$, both series $\sum_{k=0}^\infty(-1)^kA_{\rm ann}^k$ and $\sum_{k=0}^\infty(-1)^kA_{\rm cr}^k$ converge absolutely in operator norm in $\mathcal B(\C^m\otimes\mathcal F)$.
+For either operator $A\in\{A_{\rm ann},A_{\rm cr}\}$, the partial sums $T_N:=\sum_{k=0}^N(-1)^kA^k$ satisfy $(1_m\otimes I+A)T_N=T_N(1_m\otimes I+A)=1_m\otimes I+(-1)^NA^{N+1}\longrightarrow1_m\otimes I$ in norm, so $F_1$ and $F_2$ are invertible in $\mathcal B(\C^m\otimes\mathcal F)$ with absolutely norm-convergent inverses $F_1^{-1}=\sum_{k=0}^\infty(-1)^kA_{\rm ann}^k$ and $F_2^{-1}=\sum_{k=0}^\infty(-1)^kA_{\rm cr}^k$.
 
 By \eqref{eq:fock-factorization} and invertibility of $Y$, $\pi_m(S)$ is boundedly invertible in $\mathcal B(\C^m\otimes\mathcal F)$ with
 \begin{equation}\label{eq:fock-inverse}
@@ -307,24 +314,25 @@ By \eqref{eq:fock-factorization} and invertibility of $Y$, $\pi_m(S)$ is bounded
 Because $M_m(\mathcal N_{\mathcal F})$ is a unital $C^*$-subalgebra of $\mathcal B(\C^m\otimes\mathcal F)$, it is inverse-closed there, so $\pi_m(S)^{-1}\in M_m(\mathcal N_{\mathcal F})$ and $S^{-1}\in M_m(\mathcal N)\subseteq M_m(\M)$.
 
 Moreover, $\langle u,E_m(T)v\rangle=\langle u\otimes\Omega,\pi_m(T)(v\otimes\Omega)\rangle$ for all $T\in M_m(\mathcal N)$ and $u,v\in\C^m$.
-Since $\ell_j^*\Omega=0$, we have $F_1^{-1}(v\otimes\Omega)=v\otimes\Omega$, while every $p\ge1$ term of $F_2^{-1}(v\otimes\Omega)$ lies in $\C^m\otimes(\C^n)^{\otimes p}$ and is orthogonal to $\C^m\otimes\Omega$.
+Since $\ell_j^*\Omega=0$, we have $F_1^{-1}(v\otimes\Omega)=v\otimes\Omega$, while every $k\ge1$ term of $F_2^{-1}(v\otimes\Omega)$ lies in $\C^m\otimes(\C^n)^{\otimes k}$ and is orthogonal to $\C^m\otimes\Omega$.
 Thus \eqref{eq:fock-inverse} gives $\langle u,E_m(S^{-1})v\rangle=\langle u,Y^*v\rangle$, so $Y=E_m((S^*)^{-1})$.
 Taking adjoints in \eqref{eq:fock-inverse} yields $\pi_m((S^*)^{-1})=(F_1^{-1})^*(F_2^{-1})^*(Y\otimes I)$.
-Here $(F_2^{-1})^*(Yv\otimes\Omega)=Yv\otimes\Omega$, and the norm-convergent expansion of $(F_1^{-1})^*$ gives
+Here $(F_2^{-1})^*(Yv\otimes\Omega)=Yv\otimes\Omega$ because $A_{\rm cr}^*=\sum_{j=1}^n x_j^*\otimes\ell_j^*$ annihilates $\C^m\otimes\Omega$, and the norm-convergent expansion of $(F_1^{-1})^*$ gives
 \[
  \pi_m((S^*)^{-1})(v\otimes\Omega)
-   =\sum_{q=0}^\infty(-1)^q
-    \sum_{j_1,\ldots,j_q=1}^n
-    (x_{j_1}^*\cdots x_{j_q}^*Yv)\otimes(e_{j_1}\otimes\cdots\otimes e_{j_q}).
+   =\sum_{k=0}^\infty(-1)^k(A_{\rm ann}^*)^k(Yv\otimes\Omega).
 \]
-Since $(S^*S)^{-1}=((S^*)^{-1})^*(S^*)^{-1}$ and the simple tensors form an orthonormal system in $\mathcal F$, taking inner products and using \eqref{eq:boundary-identities} yields
+Since $A_{\rm ann}^*=\sum_{j=1}^n x_j^*\otimes\ell_j$ raises the tensor degree by one, the $k$-th summand lies in $\C^m\otimes(\C^n)^{\otimes k}$ (with $(\C^n)^{\otimes0}:=\C\Omega$), and these subspaces are pairwise orthogonal for distinct $k\ge0$.
+Using $(S^*S)^{-1}=((S^*)^{-1})^*(S^*)^{-1}$, norm convergence, orthogonality of the levels, \eqref{eq:fock-powers}, \eqref{eq:fock-psi-sum} and \eqref{eq:boundary-identities} yields
 \[
  \begin{split}
  \langle u,E_m((S^*S)^{-1})v\rangle
    &=\langle\pi_m((S^*)^{-1})(u\otimes\Omega),\,\pi_m((S^*)^{-1})(v\otimes\Omega)\rangle\\
-   &=\sum_{q=0}^\infty\sum_{j_1,\ldots,j_q=1}^n
-     \langle u,\,Y^*x_{j_q}\cdots x_{j_1}x_{j_1}^*\cdots x_{j_q}^*Yv\rangle\\
-   &=\Bigl\langle u,\,Y^*\Bigl(\sum_{q=0}^\infty\Psi^q(1_m)\Bigr)Yv\Bigr\rangle
+   &=\sum_{k=0}^\infty
+     \langle(A_{\rm ann}^*)^k(Yu\otimes\Omega),\,(A_{\rm ann}^*)^k(Yv\otimes\Omega)\rangle\\
+   &=\sum_{k=0}^\infty
+     \langle Yu\otimes\Omega,\,A_{\rm ann}^k(A_{\rm ann}^*)^k(Yv\otimes\Omega)\rangle\\
+   &=\Bigl\langle u,\,Y^*\Bigl(\sum_{k=0}^\infty\Psi^k(1_m)\Bigr)Yv\Bigr\rangle
     =\langle u,Y^*HYv\rangle
     =\langle u,bv\rangle.
  \end{split}
