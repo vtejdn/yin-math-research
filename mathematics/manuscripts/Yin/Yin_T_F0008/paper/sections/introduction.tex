@@ -88,7 +88,7 @@ For each $b>0$, define
 This is a real-linear map on the real vector space of complex matrices.
 Its invertibility for every $b>0$ is part of the next theorem.
 
-% Provenance: Yin_C_F0126 and Yin_C_F0127; the manuscript proof uses the direct spectral-gap argument.
+% Provenance: Yin_C_F0126_v2 and Yin_C_F0127_v2; the manuscript proof uses the chiral Dyson-action, positive-part trace and two-weight Fock-space factorization arguments.
 \begin{theorem}\label{thm:main}
 Let $S$ be the pencil in Definition~\ref{def:affine-pencil}, with arbitrary complex coefficient matrices.
 For every $b>0$, the map $\mathcal T_b$ in \eqref{eq:inner-map} is invertible as a real-linear map on $M_m(\C)$.
@@ -245,10 +245,10 @@ For general coefficients, Section~\ref{subsec:brown-density} computes the Laplac
 \subsection{Proof mechanism and organization}
 The proof of the general formula starts with a regularized variational formula.
 The function being minimized has compact sublevel sets in the positive definite cone.
-A positive-map argument shows that every critical point has the signs required by the selfadjoint block resolvent.
-Dyson uniqueness then identifies the global minimizer.
+Identifying the regularized objective with a chiral real Dyson action shows that every critical point satisfies the block Dyson equation, and a short trace comparison using the positive part of the critical-point defect shows that it has the signs required by the block resolvent.
+Dyson uniqueness then identifies the global minimizer and gives its value in one trace step.
 After rescaling the trial variable, bounds obtained by testing fixed positive matrices remove the regularizer.
-For the attainment assertion, a critical point yields a strict spectral-radius estimate and an analytic continuation of the matrix Cauchy transform through zero.
+For the attainment assertion, a critical point yields an explicit two-factor Fock-space factorization whose two factors are inverted by separate positive-map weights, directly giving a bounded inverse and identifying the unique minimizer from its vacuum coefficients.
 This proof is independent of the later Hilbert--Schmidt comparison and of the applications to Brown measure.
 
 Section~\ref{sec:dyson} establishes the common Dyson and spectral tools.

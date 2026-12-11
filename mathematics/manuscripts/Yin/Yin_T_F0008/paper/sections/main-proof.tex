@@ -56,73 +56,118 @@ Since $t-\log t\to+\infty$ as $t\downarrow0$ or $t\to\infty$, every sublevel set
 Continuity then shows that $\mathcal F_\varepsilon$ attains a global minimum in the positive cone.
 
 \subsection{Critical points and the resolvent solution}
-We now identify every critical point of $\mathcal F_\varepsilon$.
-Fix a critical point $c>0$ of $\mathcal F_\varepsilon$, and put $Y:=Y_{\varepsilon,c}$.
-Differentiating the maximum in \eqref{eq:inner-maximum} requires only the explicit $c$-derivative: the derivative with respect to $Y$ vanishes at its maximizer.
-Put
-\begin{equation}\label{eq:auxiliary-P}
- P:=C^{-1}-Yc^{-1}Y^*.
+We now identify every critical point of $\mathcal F_\varepsilon$ through the chiral real Dyson action.
+Put $J_{2m}:=\operatorname{diag}(1_m,-1_m)$ and define the real vector subspace
+\[
+ \mathcal S:=\{\mathscr R\in M_{2m}(\C):J_{2m}\mathscr R^*J_{2m}=-\mathscr R\}.
+\]
+Writing $\mathscr R$ in $m\times m$ blocks shows that $\mathcal S$ consists precisely of the matrices
+\begin{equation}\label{eq:physical-block}
+ \mathscr R_\varepsilon(P,Y,c)
+   :=\begin{pmatrix}i\varepsilon P&Y\\Y^*&ic/\varepsilon\end{pmatrix},
+ \qquad P=P^*,\quad c=c^*,\quad Y\in M_m(\C).
 \end{equation}
-This matrix is initially only known to be selfadjoint.
-The vanishing first variation of \eqref{eq:regularized-objective} in every selfadjoint direction gives
+Notice that $\mathcal S$ is closed under taking adjoints: if $J_{2m}X^*J_{2m}=-X$, then taking adjoints gives $J_{2m}(X^*)^*J_{2m}=-X^*$.
+
+Let $\mathcal U_\varepsilon\subset\mathcal S$ be the open subset defined by $c>0$ and $M:=P+Yc^{-1}Y^*>0$.
+The map $\Phi_\varepsilon:\{M>0\}\times M_m(\C)\times\{c>0\}\to\mathcal U_\varepsilon$ given by $\Phi_\varepsilon(M,Y,c):=\mathscr R_\varepsilon(M-Yc^{-1}Y^*,Y,c)$ is a smooth diffeomorphism onto $\mathcal U_\varepsilon$, with inverse $\mathscr R_\varepsilon(P,Y,c)\mapsto(P+Yc^{-1}Y^*,Y,c)$.
+For $\mathscr R=\Phi_\varepsilon(M,Y,c)\in\mathcal U_\varepsilon$, the Schur complement of $ic/\varepsilon$ is $i\varepsilon P-Y(ic/\varepsilon)^{-1}Y^*=i\varepsilon M$, so $\det\mathscr R=(-1)^m\det M\det c\ne0$.
+Hence every $\mathscr R\in\mathcal U_\varepsilon$ is invertible and satisfies $-\log|\det\mathscr R|=-\log\det M-\log\det c$.
+
+On $\mathcal U_\varepsilon$, define the real Dyson action
+\begin{equation}\label{eq:chiral-dyson-action}
+ \Psi_\varepsilon(\mathscr R)
+   :=-\log|\det\mathscr R|
+     -\tfrac12\operatorname{Re}\Tr(\Theta(\mathscr R)\mathscr R)
+     +\operatorname{Re}\Tr((A-i\varepsilon1_{2m})\mathscr R)
+     -2m.
+\end{equation}
+Direct block multiplication with \eqref{eq:full-covariance} gives
+\[
+ \operatorname{Re}\Tr((A-i\varepsilon1_{2m})\mathscr R)
+   =2\operatorname{Re}\Tr(a_0^*Y)+\varepsilon^2\Tr P+\Tr c
+\]
+and
+\[
+ \tfrac12\operatorname{Re}\Tr(\Theta(\mathscr R)\mathscr R)
+   =-\Tr(P\eta(c))+\operatorname{Re}\Tr(Y^*\rho(Y^*)).
+\]
+Combining the $P$-terms into $\Tr(PC)$ and substituting $P=M-Yc^{-1}Y^*$ transforms $\widetilde\Psi_\varepsilon(M,Y,c):=\Psi_\varepsilon(\Phi_\varepsilon(M,Y,c))$ into the decoupled sum
+\begin{equation}\label{eq:decoupled-action}
+ \begin{split}
+ \widetilde\Psi_\varepsilon(M,Y,c)
+   ={}&(-\log\det M+\Tr(MC)-m)\\
+      &+(-\log\det c+\Tr c-m)\\
+      &+(2\operatorname{Re}\Tr(a_0^*Y)-B_{\varepsilon,c}(Y)).
+ \end{split}
+\end{equation}
+For fixed $c>0$, the variables $M>0$ and $Y\in M_m(\C)$ are completely decoupled.
+Setting $X:=C^{1/2}MC^{1/2}>0$ gives $-\log\det M+\Tr(MC)-m=\log\det C+(-\log\det X+\Tr X-m)\ge\log\det C$ by the scalar inequality $\lambda-1-\log\lambda\ge0$ on the eigenvalues of $X$, with unique minimizer $M=C^{-1}$.
+By \eqref{eq:inner-maximum}, the unique maximizer over $Y$ is $Y=Y_{\varepsilon,c}$ with value $\operatorname{Re}\Tr(a_0^*Y_{\varepsilon,c})$.
+Therefore, for every $c>0$,
+\begin{equation}\label{eq:saddle-representation}
+ \mathcal F_\varepsilon(c)
+   =\min_{M>0}\max_{Y\in M_m(\C)}\widetilde\Psi_\varepsilon(M,Y,c)
+   =\widetilde\Psi_\varepsilon(C^{-1},Y_{\varepsilon,c},c).
+\end{equation}
+
+Now fix any critical point $c>0$ of $\mathcal F_\varepsilon$, and set $Y:=Y_{\varepsilon,c}$,
+\begin{equation}\label{eq:auxiliary-P}
+ P:=C^{-1}-Yc^{-1}Y^*,
+\end{equation}
+and $\mathscr R:=\Phi_\varepsilon(C^{-1},Y,c)=\mathscr R_\varepsilon(P,Y,c)\in\mathcal U_\varepsilon$.
+At $(C^{-1},Y,c)$, the partial derivatives $\partial_M\widetilde\Psi_\varepsilon$ and $\partial_Y\widetilde\Psi_\varepsilon$ vanish by interior extremality, and differentiating \eqref{eq:saddle-representation} by the chain rule gives $\partial_c\widetilde\Psi_\varepsilon=0$.
+Because $\Phi_\varepsilon$ is a diffeomorphism onto the open subset $\mathcal U_\varepsilon\subset\mathcal S$, it follows that $d\Psi_\varepsilon(\mathscr R)[\delta\mathscr R]=0$ for every $\delta\mathscr R\in\mathcal S$.
+Differentiating \eqref{eq:chiral-dyson-action} along $\mathscr R+t\,\delta\mathscr R$ and using the bilinear trace symmetry $\Tr(\Theta(X)Z)=\Tr(X\Theta(Z))$ yields
+\[
+ 0=d\Psi_\varepsilon(\mathscr R)[\delta\mathscr R]
+  =\operatorname{Re}\Tr(\mathscr G\,\delta\mathscr R),
+ \qquad
+ \mathscr G:=-\mathscr R^{-1}-\Theta(\mathscr R)+A-i\varepsilon1_{2m}.
+\]
+Each term of $\mathscr G$ lies in $\mathcal S$: taking inverses in $J_{2m}\mathscr R^*J_{2m}=-\mathscr R$ gives $J_{2m}(\mathscr R^{-1})^*J_{2m}=-\mathscr R^{-1}$, the relations $A^*=A$, $B_j^*=B_j$, $J_{2m}AJ_{2m}=-A$ and $J_{2m}B_jJ_{2m}=-B_j$ give $J_{2m}A^*J_{2m}=-A$ and $J_{2m}\Theta(\mathscr R)^*J_{2m}=\sum_j(-B_j)(-\mathscr R)(-B_j)=-\Theta(\mathscr R)$, and $J_{2m}(-i\varepsilon1_{2m})^*J_{2m}=i\varepsilon1_{2m}$.
+Hence $\mathscr G\in\mathcal S$, and therefore also $\mathscr G^*\in\mathcal S$.
+Testing $\delta\mathscr R=\mathscr G^*$ gives $0=\operatorname{Re}\Tr(\mathscr G\mathscr G^*)=\Tr(\mathscr G\mathscr G^*)$, so $\mathscr G=0$, that is,
+\begin{equation}\label{eq:critical-dyson}
+ \mathscr R^{-1}=A-\Theta(\mathscr R)-i\varepsilon1_{2m}.
+\end{equation}
+
+We next prove that $P$ is positive definite.
+The vanishing $c$-variation $\partial_c\widetilde\Psi_\varepsilon=0$ of \eqref{eq:decoupled-action} in every selfadjoint direction at fixed $(C^{-1},Y)$ gives
 \begin{equation}\label{eq:regularized-critical}
  c^{-1}=1_m+\eta^*(P)+c^{-1}Y^*CYc^{-1}.
 \end{equation}
-Indeed, the terms involving the derivative of $C$ combine to $\Tr(\eta^*(P)\,dc)$; the derivative of $c^{-1}$ in the quadratic form contributes $\Tr(c^{-1}Y^*CYc^{-1}\,dc)$.
-
-We next prove that $P$ is positive definite.
+Indeed, the terms involving the derivative of $C$ combine to $\Tr(\eta^*(P)\,dc)$, and the derivative of $c^{-1}$ in the quadratic form contributes $\Tr(c^{-1}Y^*CYc^{-1}\,dc)$.
 Set
 \[
- U:=C^{1/2}Yc^{-1/2},\qquad K:=1_m-U^*U,\qquad W:=1_m-UU^*,
-\]
-and define the completely positive map
-\[
+ U:=C^{1/2}Yc^{-1/2},\qquad
  \Phi(x):=C^{-1/2}\eta(c^{1/2}xc^{1/2})C^{-1/2}.
 \]
-Then $P=C^{-1/2}WC^{-1/2}$, and \eqref{eq:regularized-critical} is equivalent to
+Then $P=C^{-1/2}(1_m-UU^*)C^{-1/2}$, the linear map $\Phi$ is positive and satisfies
 \begin{equation}\label{eq:sign-fixed-point}
- K=c+\Phi^*(W),\qquad
- \Phi(1_m)=1_m-\varepsilon^2C^{-1}<1_m.
+ \Phi(1_m)=1_m-\varepsilon^2C^{-1}\le1_m,
 \end{equation}
-Choose a unitary extension $V$ of the polar factor of the square matrix $U$, so that $U=V(U^*U)^{1/2}$ and $W=VKV^*$.
-For $\Lambda(x):=\Phi^*(VxV^*)$ we have $\Lambda^*(1_m)=V^*\Phi(1_m)V<1_m$.
-The positive-map estimate in Section~\ref{subsec:gap-tools} implies that the spectral radius of $\Lambda$, equal to that of its adjoint, is less than one.
-Thus
+and conjugating \eqref{eq:regularized-critical} by $c^{1/2}$ gives $1_m-U^*U=c+\Phi^*(1_m-UU^*)$, equivalently
 \[
- K=(\id-\Lambda)^{-1}(c)=\sum_{k\ge0}\Lambda^k(c)>0.
+ U^*U-1_m=-c+\Phi^*(UU^*-1_m).
 \]
-It follows that $W>0$ and $P>0$ as required.
-
-Consider the invertible selfadjoint block matrix
+Let $e:=\mathbf{1}_{[0,\infty)}(U^*U-1_m)$ be the spectral projection of the selfadjoint matrix $U^*U-1_m$ for the closed half-line $[0,\infty)$, and write $X_+:=\tfrac12(|X|+X)$ for the positive part of a selfadjoint matrix $X$.
+Then $e(U^*U-1_m)=(U^*U-1_m)_+$, $UU^*-1_m\le(UU^*-1_m)_+$, and positivity of $\Phi$ together with $0\le e\le1_m$ and \eqref{eq:sign-fixed-point} gives $0\le\Phi(e)\le\Phi(1_m)\le1_m$.
+Multiplying the displayed identity by $e$ and taking the trace yields
 \[
- \mathfrak q:=\begin{pmatrix}P&Y\\Y^*&-c\end{pmatrix}.
-\]
-Its Schur complement is $P+Yc^{-1}Y^*=C^{-1}$, so
-\begin{equation}\label{eq:signed-inverse}
- \mathfrak q^{-1}=
- \begin{pmatrix}
- C&CYc^{-1}\\
- c^{-1}Y^*C&-c^{-1}+c^{-1}Y^*CYc^{-1}
- \end{pmatrix}
- =\begin{pmatrix}\varepsilon^21_m&a_0\\a_0^*&-1_m\end{pmatrix}
-       -\Theta(\mathfrak q).
-\end{equation}
-The upper right equality uses $CYc^{-1}+\rho(Y^*)=a_0$, and the lower diagonal equality is \eqref{eq:regularized-critical}.
-Now set
-\begin{equation}\label{eq:physical-block}
  \begin{split}
- \mathscr R&:=\begin{pmatrix}i\varepsilon P&Y\\Y^*&ic/\varepsilon\end{pmatrix}\\
- &=\begin{pmatrix}i\varepsilon 1_m&0\\0&1_m\end{pmatrix}
-   \mathfrak q
-   \begin{pmatrix}1_m&0\\0&-i\varepsilon^{-1}1_m\end{pmatrix}.
+ \Tr((U^*U-1_m)_+)
+   &=-\Tr(ec)+\Tr(\Phi(e)(UU^*-1_m))\\
+   &\le-\Tr(ec)+\Tr(\Phi(e)(UU^*-1_m)_+)\\
+   &\le-\Tr(ec)+\Tr((UU^*-1_m)_+).
  \end{split}
-\end{equation}
-Taking inverses in this factorization and using \eqref{eq:signed-inverse} and \eqref{eq:full-covariance} gives
-\[
- \mathscr R^{-1}=A-\Theta(\mathscr R)-i\varepsilon 1_{2m}.
 \]
-Since $P>0$ and $c>0$, we have $\operatorname{Im}\mathscr R>0$, so $-\mathscr R$ is the unique solution of \eqref{eq:dyson-general} at $i\varepsilon$.
-Thus $\mathscr R=E_{2m}((\mathscr H-i\varepsilon 1_{2m})^{-1})$.
+Because $U$ is square, $U^*U$ and $UU^*$ have the same eigenvalues with multiplicities, so $\Tr((U^*U-1_m)_+)=\Tr((UU^*-1_m)_+)$.
+Cancelling this finite nonnegative quantity gives $\Tr(c^{1/2}ec^{1/2})=\Tr(ec)\le0$, forcing $e=0$.
+Every eigenvalue of $U^*U-1_m$ is therefore strictly negative, so $U^*U<1_m$, hence $UU^*<1_m$ and $P>0$.
+
+Since $P>0$ and $c>0$, we have $\operatorname{Im}\mathscr R=\operatorname{diag}(\varepsilon P,c/\varepsilon)>0$, so by \eqref{eq:critical-dyson}, $-\mathscr R$ is the unique resolvent solution of \eqref{eq:dyson-general} at $i\varepsilon$.
+Thus $\mathscr R=E_{2m}((\mathscr H-i\varepsilon1_{2m})^{-1})$.
 The operator block inverse yields
 \begin{equation}\label{eq:regularized-optimizer}
  \begin{split}
@@ -135,27 +180,22 @@ Every critical point therefore has the same $c=c_\varepsilon$.
 Since a minimum exists, $c_\varepsilon$ is the unique minimizer and the unique critical point of $\mathcal F_\varepsilon$.
 
 \subsection{The minimum value and removal of regularization}
-All quantities in the next calculation are evaluated at \eqref{eq:regularized-optimizer}.
-Write $\gamma_\rho:=\operatorname{Re}\Tr(Y^*\rho(Y^*))$.
-The Schur complement gives $|\det\mathscr R|=\det c/\det C$, while block multiplication gives
+Evaluate \eqref{eq:chiral-dyson-action} and \eqref{eq:critical-dyson} at the unique minimizer \eqref{eq:regularized-optimizer}.
+Multiplying \eqref{eq:critical-dyson} on the right by $\mathscr R$ and taking the real part of the trace gives
 \[
- \tfrac12\operatorname{Re}\Tr(\Theta(\mathscr R)\mathscr R)
-       =-\Tr(P\eta(c))+\gamma_\rho.
+ \operatorname{Re}\Tr((A-i\varepsilon1_{2m})\mathscr R)-2m
+   =\operatorname{Re}\Tr(\Theta(\mathscr R)\mathscr R).
 \]
-Applying \eqref{eq:regularized-primitive} to $G_\varepsilon=-\mathscr R$ therefore gives
-\begin{equation}\label{eq:minimum-primitive}
- 2m\log\Delta_\varepsilon(S)
- =\log\det C-\log\det c-\Tr(P\eta(c))+\gamma_\rho.
-\end{equation}
-On the other hand, $\mathcal L_{\varepsilon,c}(Y)=a_0$ and the trace of \eqref{eq:regularized-critical} after multiplication by $c$ give
-\[
- \operatorname{Re}\Tr(a_0^*Y)=\Tr(Y^*CYc^{-1})+\gamma_\rho,
- \qquad
- m=\Tr c+\Tr(P\eta(c))+\Tr(Y^*CYc^{-1}).
-\]
-Substitution in \eqref{eq:minimum-primitive} proves
+Substituting this identity into \eqref{eq:chiral-dyson-action} and applying \eqref{eq:saddle-representation} and \eqref{eq:regularized-primitive} to $G_\varepsilon=-\mathscr R$ immediately proves
 \begin{equation}\label{eq:regularized-minimum}
- 2m\log\Delta_\varepsilon(S)=\min_{c>0}\mathcal F_\varepsilon(c).
+ \begin{split}
+ \min_{c>0}\mathcal F_\varepsilon(c)
+   &=\mathcal F_\varepsilon(c_\varepsilon)
+    =\Psi_\varepsilon(\mathscr R)\\
+   &=-\log|\det\mathscr R|
+     +\tfrac12\operatorname{Re}\Tr(\Theta(\mathscr R)\mathscr R)
+    =2m\log\Delta_\varepsilon(S).
+ \end{split}
 \end{equation}
 
 The substitution $c=\varepsilon^2b$ is a bijection of the positive cone.
@@ -171,17 +211,39 @@ Taking the infimum over fixed trials proves convergence to $\alpha$, also when $
 Since the left-hand side decreases to $2m\log\Delta(S)$, we obtain $2m\log\Delta(S)=\inf_{b>0}\mathcal V(b)$.
 Exponentiating proves \eqref{eq:main-determinant}.
 
-\subsection{A critical point forces a spectral gap}
+\subsection{A critical point forces bounded invertibility}
 Suppose now that $b>0$ is a critical point of $\mathcal V$.
 Write $H:=1_m+\eta(b)$, $Y:=Z_b$, and $P:=H^{-1}-Yb^{-1}Y^*$.
 The same differentiation as above, with the term $\Tr c$ absent, gives
 \begin{equation}\label{eq:unregularized-critical}
  b^{-1}=\eta^*(P)+b^{-1}Y^*HYb^{-1}.
 \end{equation}
-Set $U:=H^{1/2}Yb^{-1/2}$ and use the same $K,W,V,\Phi$ as in \eqref{eq:sign-fixed-point}, with $C=H$ and $c=b$.
-This time $K=\Phi^*(W)=\Lambda(K)$ and $\Phi(1_m)=1_m-H^{-1}<1_m$.
-Thus $K=0$.
-Consequently $U$ is unitary, $P=0$, and $Y$ is invertible.
+Set $U:=H^{1/2}Yb^{-1/2}$, $K:=1_m-U^*U$, $W:=1_m-UU^*$, and $\Phi(x):=H^{-1/2}\eta(b^{1/2}xb^{1/2})H^{-1/2}$.
+Then $P=H^{-1/2}WH^{-1/2}$, conjugating \eqref{eq:unregularized-critical} by $b^{1/2}$ gives
+\[
+ K=\Phi^*(W),\qquad
+ \text{equivalently}\qquad
+ U^*U-1_m=\Phi^*(UU^*-1_m),
+\]
+and because $H\ge1_m$,
+\[
+ \Phi(1_m)=1_m-H^{-1}\le(1-\delta)1_m,
+ \qquad \delta:=\|H\|^{-1}\in(0,1].
+\]
+Let $e_+:=\mathbf{1}_{(0,\infty)}(U^*U-1_m)$.
+Positivity of $\Phi$ gives $0\le\Phi(e_+)\le\Phi(1_m)\le(1-\delta)1_m$, so multiplying $U^*U-1_m=\Phi^*(UU^*-1_m)$ by $e_+$ and taking the trace yields
+\[
+ \Tr((U^*U-1_m)_+)
+   =\Tr(\Phi(e_+)(UU^*-1_m))
+   \le(1-\delta)\Tr((UU^*-1_m)_+).
+\]
+Since $U^*U$ and $UU^*$ are isospectral and $\delta>0$, this forces $\Tr((U^*U-1_m)_+)=0$, hence $K\ge0$ and $W\ge0$.
+Tracing $K=\Phi^*(W)$ directly then gives
+\[
+ \Tr K=\Tr(\Phi(1_m)W)\le(1-\delta)\Tr W=(1-\delta)\Tr K,
+\]
+forcing $\Tr K=0$ and hence $K=0$.
+Consequently $U$ is unitary, $W=0$, $P=0$, and $Y=H^{-1/2}Ub^{1/2}$ is invertible.
 We have proved
 \begin{equation}\label{eq:boundary-identities}
  b=Y^*(1_m+\eta(b))Y,\qquad
@@ -189,58 +251,85 @@ We have proved
 \end{equation}
 where $Y^{-*}:=(Y^*)^{-1}$.
 
-These identities also give a spectral-radius bound on the full block space.
-Define the completely positive maps
-\[
- \mathcal A(x):=Y^*\eta(x)Y,\qquad
- \mathcal B(x):=Y\eta^*(x)Y^*.
-\]
-The first identity in \eqref{eq:boundary-identities} says $b-\mathcal A(b)=Y^*Y>0$, so the spectral radius of $\mathcal A$ is less than one.
-The map $\mathcal B$ is similar to $\mathcal A^*:x\mapsto\eta^*(YxY^*)$, by conjugation with the invertible map $x\mapsto YxY^*$.
-It too has spectral radius less than one.
-Hence
-\[
- P_0:=(\id-\mathcal B)^{-1}(YY^*)>0,
- \qquad P_0-\mathcal B(P_0)=YY^*.
-\]
-Put
-\begin{equation}\label{eq:gap-basepoint}
- G_0:=-\begin{pmatrix}0&Y\\Y^*&0\end{pmatrix},\qquad
- D:=\begin{pmatrix}P_0&0\\0&b\end{pmatrix}>0,
- \qquad \mathcal S(x):=G_0\Theta(x)G_0.
+We now construct an explicit bounded inverse of $S$ on the full Fock space and identify $Y$ and $b$ from its vacuum coefficients.
+Set $x_j:=a_jY^*$ ($1\le j\le n$) and define the positive linear map $\Psi(x):=\sum_{j=1}^n x_jxx_j^*$ on $M_m(\C)$, with adjoint $\Psi^*(x)=\sum_{j=1}^n x_j^*xx_j$.
+Multiplying the second identity of \eqref{eq:boundary-identities} on the right by $Y^*$ gives $a_0Y^*=1_m+\sum_{j=1}^n x_j^2$, while the first identity gives
+\begin{equation}\label{eq:fock-weight-one}
+ \Psi(H)=\sum_{j=1}^n a_j(Y^*HY)a_j^*=\eta(b)=H-1_m.
 \end{equation}
-The second identity in \eqref{eq:boundary-identities} and its adjoint give $G_0^{-1}=-A-\Theta(G_0)$.
-Moreover,
-\begin{equation}\label{eq:strict-full-stability}
- D-\mathcal S(D)=G_0^2
-       =\operatorname{diag}(YY^*,Y^*Y)>0.
+Because $H>0$ and $H-\Psi(H)=1_m>0$, the positive-map estimate in Section~\ref{subsec:gap-tools} gives $r(\Psi)<1$, so the Neumann series $\sum_{q=0}^\infty\Psi^q$ converges in norm and satisfies
+\[
+ (\id-\Psi)^{-1}(1_m)=\sum_{q=0}^\infty\Psi^q(1_m)=H.
+\]
+The adjoint series therefore also converges in norm and defines a positive definite matrix
+\begin{equation}\label{eq:fock-weight-two}
+ P_2:=\sum_{p=0}^\infty(\Psi^*)^p(1_m)\ge1_m>0,
+ \qquad \Psi^*(P_2)=P_2-1_m.
 \end{equation}
-The positive-map estimate therefore gives $r(\mathcal S)<1$ on all of $M_{2m}(\C)$.
 
-We explain why the selfadjoint solution $G_0$ is the value at zero of the analytically continued matrix Cauchy transform.
-For invertible $G$ near $G_0$ set
-\[
- \mathcal E(w,G):=G^{-1}-w1_{2m}+A+\Theta(G).
-\]
-Its derivative with respect to $G$ at $(0,G_0)$ is the invertible complex-linear map
-\[
- L(X):=-G_0^{-1}(\id-\mathcal S)(X)G_0^{-1}.
-\]
-This produces a unique local analytic solution $g(w)$ with $g(0)=G_0$.
-Indeed, on a sufficiently small closed ball about $G_0$ the map $G\mapsto G-L^{-1}\mathcal E(w,G)$ has derivative in $G$ of norm at most $1/2$.
-For $|w|$ small it maps that ball into itself, because its value at the center tends to $G_0$.
-Its iterates converge uniformly to the unique fixed point, and locally uniform convergence of the holomorphic iterates gives analyticity in $w$.
+When $n=0$, we have $H=1_m$, $a_0=Y^{-*}$ and $b=Y^*Y$, so $S=Y^{-*}\otimes 1$ is immediately invertible in $M_m(\M)$ with $E_m((S^*)^{-1})=Y$ and $E_m((S^*S)^{-1})=b$.
+Assume now that $n\ge1$, and let $\mathcal N:=W^*(s_1,\ldots,s_n)\subseteq\M$.
+Consider the full Fock space $\mathcal F:=\C\Omega\oplus\bigoplus_{k\ge1}(\C^n)^{\otimes k}$ with orthonormal basis $e_1,\ldots,e_n$ of $\C^n$, vacuum vector $\Omega$, and left creation operators $\ell_j\in\mathcal B(\mathcal F)$ satisfying $\ell_j^*\ell_k=\delta_{jk}I$ and $\ell_j^*\Omega=0$.
+The operators $s_j^{\mathcal F}:=\ell_j+\ell_j^*$ have the joint semicircular distribution of $s_1,\ldots,s_n$ in the vacuum state, and the vacuum vector is cyclic for $\mathcal N_{\mathcal F}:=W^*(s_1^{\mathcal F},\ldots,s_n^{\mathcal F})$; see \cite[Section 2.1, pp.~3--5]{Miy22}.
+Since $\tau|_{\mathcal N}$ is faithful and normal, the map sending $p(s_1,\ldots,s_n)$ to $p(s_1^{\mathcal F},\ldots,s_n^{\mathcal F})\Omega$ extends to a unitary from $L^2(\mathcal N,\tau)$ onto $\mathcal F$, implementing a faithful normal $*$-isomorphism $\pi:\mathcal N\xrightarrow{\sim}\mathcal N_{\mathcal F}\subseteq\mathcal B(\mathcal F)$ with $\pi(s_j)=\ell_j+\ell_j^*$ and $\tau(x)=\langle\Omega,\pi(x)\Omega\rangle$ for all $x\in\mathcal N$.
 
-Adjoint symmetry and local uniqueness give $g(\overline w)=g(w)^*$.
-Differentiating the equation at zero and using \eqref{eq:strict-full-stability} yields
-\begin{equation}\label{eq:gap-derivative}
- g'(0)=-(\id-\mathcal S)^{-1}(G_0^2)=-D<0.
+Write $\pi_m:=\id_{M_m(\C)}\otimes\pi$, and define operators on $\C^m\otimes\mathcal F$ by
+\[
+ A_{\rm ann}:=\sum_{j=1}^n x_j\otimes\ell_j^*,\qquad
+ A_{\rm cr}:=\sum_{j=1}^n x_j\otimes\ell_j,\qquad
+ F_1:=1_m\otimes I+A_{\rm ann},\qquad
+ F_2:=1_m\otimes I+A_{\rm cr}.
+\]
+Using $\ell_j^*\ell_k=\delta_{jk}I$ and $a_0Y^*=1_m+\sum_j x_j^2$, direct expansion gives the exact factorization
+\begin{equation}\label{eq:fock-factorization}
+ F_1F_2
+   =\Bigl(1_m+\sum_{j=1}^n x_j^2\Bigr)\otimes I
+    +\sum_{j=1}^n x_j\otimes(\ell_j^*+\ell_j)
+   =\pi_m(S)(Y^*\otimes I).
 \end{equation}
-Thus $\operatorname{Im}g(i\varepsilon)=-\varepsilon D+O(\varepsilon^2)<0$ for small $\varepsilon>0$.
-Dyson uniqueness identifies $g(i\varepsilon)$ with the matrix Cauchy transform of $\mathscr H$.
-The identity theorem extends this equality to the upper half of a small disk.
-Since $g$ is selfadjoint on the real diameter, the spectral-gap criterion in Section~\ref{subsec:gap-tools} shows that $\mathscr H$ is boundedly invertible.
-As $\mathscr H^2=\operatorname{diag}(SS^*,S^*S)$, this is equivalent to bounded invertibility of $S$.
+Conjugating $A_{\rm ann}$ by $H^{1/2}\otimes I$ gives $B:=(H^{-1/2}\otimes I)A_{\rm ann}(H^{1/2}\otimes I)$, which satisfies
+\[
+ BB^*=(H^{-1/2}\Psi(H)H^{-1/2})\otimes I=(1_m-H^{-1})\otimes I
+\]
+by $\ell_j^*\ell_k=\delta_{jk}I$ and \eqref{eq:fock-weight-one}.
+Hence $\|B\|^2=\|BB^*\|=1-\|H\|^{-1}<1$, so $F_1=(H^{1/2}\otimes I)(1_m\otimes I+B)(H^{-1/2}\otimes I)$ is invertible in $\mathcal B(\C^m\otimes\mathcal F)$ with absolutely norm-convergent inverse $F_1^{-1}=\sum_{q=0}^\infty(-1)^qA_{\rm ann}^q$.
+Similarly, conjugating $A_{\rm cr}$ by $P_2^{-1/2}\otimes I$ gives $C:=(P_2^{1/2}\otimes I)A_{\rm cr}(P_2^{-1/2}\otimes I)$, which satisfies
+\[
+ C^*C=(P_2^{-1/2}\Psi^*(P_2)P_2^{-1/2})\otimes I=(1_m-P_2^{-1})\otimes I
+\]
+by $\ell_j^*\ell_k=\delta_{jk}I$ and \eqref{eq:fock-weight-two}.
+Hence $\|C\|^2=\|C^*C\|=1-\|P_2\|^{-1}<1$, so $F_2=(P_2^{-1/2}\otimes I)(1_m\otimes I+C)(P_2^{1/2}\otimes I)$ is invertible in $\mathcal B(\C^m\otimes\mathcal F)$ with absolutely norm-convergent inverse $F_2^{-1}=\sum_{p=0}^\infty(-1)^pA_{\rm cr}^p$.
+
+By \eqref{eq:fock-factorization} and invertibility of $Y$, $\pi_m(S)$ is boundedly invertible in $\mathcal B(\C^m\otimes\mathcal F)$ with
+\begin{equation}\label{eq:fock-inverse}
+ \pi_m(S)^{-1}=(Y^*\otimes I)F_2^{-1}F_1^{-1}.
+\end{equation}
+Because $M_m(\mathcal N_{\mathcal F})$ is a unital $C^*$-subalgebra of $\mathcal B(\C^m\otimes\mathcal F)$, it is inverse-closed there, so $\pi_m(S)^{-1}\in M_m(\mathcal N_{\mathcal F})$ and $S^{-1}\in M_m(\mathcal N)\subseteq M_m(\M)$.
+
+Moreover, $\langle u,E_m(T)v\rangle=\langle u\otimes\Omega,\pi_m(T)(v\otimes\Omega)\rangle$ for all $T\in M_m(\mathcal N)$ and $u,v\in\C^m$.
+Since $\ell_j^*\Omega=0$, we have $F_1^{-1}(v\otimes\Omega)=v\otimes\Omega$, while every $p\ge1$ term of $F_2^{-1}(v\otimes\Omega)$ lies in $\C^m\otimes(\C^n)^{\otimes p}$ and is orthogonal to $\C^m\otimes\Omega$.
+Thus \eqref{eq:fock-inverse} gives $\langle u,E_m(S^{-1})v\rangle=\langle u,Y^*v\rangle$, so $Y=E_m((S^*)^{-1})$.
+Taking adjoints in \eqref{eq:fock-inverse} yields $\pi_m((S^*)^{-1})=(F_1^{-1})^*(F_2^{-1})^*(Y\otimes I)$.
+Here $(F_2^{-1})^*(Yv\otimes\Omega)=Yv\otimes\Omega$, and the norm-convergent expansion of $(F_1^{-1})^*$ gives
+\[
+ \pi_m((S^*)^{-1})(v\otimes\Omega)
+   =\sum_{q=0}^\infty(-1)^q
+    \sum_{j_1,\ldots,j_q=1}^n
+    (x_{j_1}^*\cdots x_{j_q}^*Yv)\otimes(e_{j_1}\otimes\cdots\otimes e_{j_q}).
+\]
+Since $(S^*S)^{-1}=((S^*)^{-1})^*(S^*)^{-1}$ and the simple tensors form an orthonormal system in $\mathcal F$, taking inner products and using \eqref{eq:boundary-identities} yields
+\[
+ \begin{split}
+ \langle u,E_m((S^*S)^{-1})v\rangle
+   &=\langle\pi_m((S^*)^{-1})(u\otimes\Omega),\,\pi_m((S^*)^{-1})(v\otimes\Omega)\rangle\\
+   &=\sum_{q=0}^\infty\sum_{j_1,\ldots,j_q=1}^n
+     \langle u,\,Y^*x_{j_q}\cdots x_{j_1}x_{j_1}^*\cdots x_{j_q}^*Yv\rangle\\
+   &=\Bigl\langle u,\,Y^*\Bigl(\sum_{q=0}^\infty\Psi^q(1_m)\Bigr)Yv\Bigr\rangle
+    =\langle u,Y^*HYv\rangle
+    =\langle u,bv\rangle.
+ \end{split}
+\]
+Therefore every critical point satisfies $Y=E_m((S^*)^{-1})$ and $b=E_m((S^*S)^{-1})$.
 
 \subsection{Attainment and the unique minimizer}
 Conversely, suppose that $S$ is boundedly invertible.
@@ -259,13 +348,7 @@ Continuity of $\mathcal T_b^{-1}(a_0)$ gives $Z_{b_*}=E_m((S^*)^{-1})$.
 
 Every attained minimum lies in the open positive cone and is a critical point of the smooth real function $\mathcal V$.
 The expression inside the infimum in \eqref{eq:main-determinant} is $\exp((\mathcal V(b)+m)/(2m))$, so it has exactly the same minimizers and critical points as $\mathcal V$.
-The preceding subsection has shown that every critical point forces invertibility.
-It also determines that critical point uniquely: once $S$ is invertible, the continued matrix Cauchy transform satisfies
-\[
- G_0=-E_{2m}(\mathscr H^{-1}),\qquad
- g'(0)=-E_{2m}(\mathscr H^{-2}).
-\]
-The upper right block of the first identity determines $Y=E_m((S^*)^{-1})$, and the lower diagonal block of \eqref{eq:gap-derivative} determines $b=E_m((S^*S)^{-1})$.
+The preceding subsection has shown that every critical point forces bounded invertibility of $S$ and uniquely satisfies $b=E_m((S^*S)^{-1})$ and $Z_b=E_m((S^*)^{-1})$.
 This proves all equivalences and the uniqueness assertion in Theorem~\ref{thm:main}.
 
 \begin{remark}[Capacity and attainment]\label{rem:capacity-attainment}

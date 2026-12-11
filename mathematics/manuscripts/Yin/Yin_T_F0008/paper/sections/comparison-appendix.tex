@@ -28,15 +28,11 @@ If $A=A^*$ has $\|A\|\le\theta<1$ on a finite-dimensional Hilbert space $\mathca
  \|L\|\le(1-\theta)^{-1}.
 \end{equation}
 The norm bound follows by factoring $J-A=J(\id-JA)$ and using the Neumann series.
-To prove the order bound, put $D_0:=\id-A>0$ and $P:=(\id-J)/2$, an orthogonal projection.
-When $P\ne0$, block elimination, or direct multiplication, gives
-\[
- (D_0-2P)^{-1}=D_0^{-1}+2D_0^{-1}P
-   (\id_{P\mathcal H}-2PD_0^{-1}P)^{-1}PD_0^{-1}.
-\]
-Because $D_0^{-1}\ge(1+\theta)^{-1}\id>\tfrac12\id$, the middle inverse is strictly negative on $P\mathcal H$.
-The correction is negative semidefinite, which proves \eqref{eq:hs-involution-inverse}.
-For $P=0$ the correction is absent.
+To prove the order bound, put $D_0:=\id-A>0$, $P:=(\id-J)/2$, and $T:=D_0^{-1/2}PD_0^{-1/2}$.
+Then $P$ is an orthogonal projection with $J=\id-2P$, so $J-A=D_0^{1/2}(\id-2T)D_0^{1/2}$.
+Moreover, $D_0^{-1}\ge(1+\theta)^{-1}\id>\tfrac12\id$, so $PD_0^{-1}P$ vanishes on $\ker P$ and exceeds $\tfrac12\id$ on $\operatorname{ran}P$.
+Since $T=(PD_0^{-1/2})^*(PD_0^{-1/2})$ and $PD_0^{-1}P$ have the same nonzero eigenvalues, $\spec(T)\subseteq\{0\}\cup(\tfrac12,\infty)$.
+On this set $(1-2t)^{-1}\le1$, so spectral calculus gives $(\id-2T)^{-1}\le\id$, and conjugating by $D_0^{-1/2}$ yields $(J-A)^{-1}=D_0^{-1/2}(\id-2T)^{-1}D_0^{-1/2}\le D_0^{-1}$, proving \eqref{eq:hs-involution-inverse}.
 
 There is an additional positivity-preservation fact when $A$ is a completely positive map and $J(x)=uxu$ with $u=u^*=u^{-1}$:
 \begin{equation}\label{eq:hs-inverse-cp}

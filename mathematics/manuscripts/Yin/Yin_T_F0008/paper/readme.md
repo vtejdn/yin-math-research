@@ -17,7 +17,7 @@ The [project record](../readme.md) owns selection and mathematical provenance, a
 | --- | --- |
 | 1. Introduction | Define the affine determinant problem and both coefficient maps; state the general formula and attainment theorem; recover ordinary capacity at zero mean; state the strict Hilbert--Schmidt formula, positive-pencil theorem, capacity corollary and radial Brown proposition. |
 | 2. Preliminaries and the Dyson equation | Establish the matrix Cauchy transform, uniqueness, logarithmic primitive, full block covariance, regularization and strict spectral-gap interface. |
-| 3. Proof of the general formula and attainment | Prove the regularized global minimum, the required signs, value identification, removal of regularization, critical-point/invertibility equivalence and unique optimizer. |
+| 3. Proof of the general formula and attainment | Prove the regularized global minimum through the chiral real Dyson action and positive-part trace bound, evaluate the minimum in one trace step, remove regularization, and establish the critical-point/invertibility equivalence and unique optimizer via two-weight Fock-space factorization. |
 | 4. Imaginary constant terms and the strict Hilbert--Schmidt formula | Prove the formula for T-iD and the capacity limit; parameterize the strict domain; compare the two quadratic corrections and establish both directions of the determinant identity. |
 | 5. Strictly positive affine pencils | Prove strict-feasibility equivalence, the minimum over matrix supersolutions and its unique least optimizer, and relate it to the general formula. |
 | 6. Ordered min--max principles | Treat scalar, commuting and isotropic coefficients, then separately strict HS-positive covariance; prove the reduced Hessian and limiting argument; state the negative-HS counterexample and inverse-free square completion. |
@@ -27,7 +27,7 @@ The [project record](../readme.md) owns selection and mathematical provenance, a
 The main result remains C_F0126/C_F0127 and the secondary positive-pencil theorem remains C_F0121.
 The comparison and applications do not enter the proof of the main theorem.
 The optional disk-mass/circle-mean remarks and the extra rational L2/divergence consequences remain outside this manuscript.
-No Task is reopened and no Claim Role or fixed mathematical version is changed.
+No Task is reopened and no Claim Role is changed; the manuscript adopts the independently reviewed `v2` proofs of `C_F0126`, `C_F0127` and `C_F0124` while preserving all original `v1` versions untouched.
 
 External attribution is recorded in the [citation map](../citation.md); the manuscript does not cite Kar26.
 Source identity, source-statement inspection, local proof checking and literature priority remain separate.

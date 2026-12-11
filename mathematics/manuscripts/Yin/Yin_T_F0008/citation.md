@@ -209,6 +209,7 @@ Source evidence: [Miy22-U001](../../../audits/literature/Miy22/Yin_U001.md#miy22
 
 | TeX use | Citation locator | Application and boundary |
 | --- | --- | --- |
+| `paper/sections/main-proof.tex`, two-weight Fock-space inversion proof | `\cite[Section 2.1, pp.~3--5]{Miy22}` | Supplies the joint semicircular distribution and vacuum cyclicity of the left-creation operators on the full Fock space; the two-weight factorization, norm-convergent inversions, spectral permanence and vacuum expectation calculation are local. |
 | `paper/sections/positive-pencils.tex`, Fock-space positivity proof | `\cite[Section 2.1, pp.~3--5]{Miy22}` | Supplies the joint semicircular distribution of the left-creation operators; the square-completion and positivity consequence are local. |
 
 ## `MS17`
