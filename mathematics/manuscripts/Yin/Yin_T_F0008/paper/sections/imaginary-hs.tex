@@ -125,8 +125,7 @@ For selfadjoint coefficients, \eqref{eq:imaginary-homogeneous-capacity} can be w
 \[
  m\Cap(\eta)^{1/m}
  =\inf_{\substack{c>0\\\det c=1}}
-       \sum_j\|c^{1/2}a_jc^{1/2}\|_{\rm HS}^2,
- \qquad \|x\|_{\rm HS}^2:=\Tr(x^*x).
+       \sum_j\|c^{1/2}a_jc^{1/2}\|_{\rm HS}^2.
 \]
 This expresses capacity through an infimum over common positive congruences of the coefficient matrices.
 It is related to the capacity and norm minimizations in operator scaling \cite{AZGL+18}, where independent left and right changes of basis are allowed.
@@ -168,13 +167,13 @@ Moreover,
 For $c>0$, set $\Psi:=\mathcal C_{c^{-1/2}}\eta\mathcal C_{c^{-1/2}}$.
 It is completely positive and Hilbert--Schmidt selfadjoint.
 If $c\in\mathcal B_\eta$, congruence gives $\id-\Psi>0$.
-For a Hermitian eigenmatrix $x$ of $\Psi$, positivity gives
+For a selfadjoint eigenmatrix $x$ of $\Psi$, positivity gives
 \[
  |\Tr(x\Psi(x))|\le\Tr(|x|\Psi(|x|))
        \le\lambda_{\max}(\Psi)\Tr(x^2).
 \]
 The first inequality follows by expanding $x=x_+-x_-$; the diagonal and mixed traces are all nonnegative.
-Every eigenvalue has a nonzero Hermitian eigenmatrix, since $\Psi$ preserves adjoints.
+Every eigenvalue has a nonzero selfadjoint eigenmatrix, since $\Psi$ preserves adjoints.
 Consequently $\|\Psi\|_{2\to2}=\lambda_{\max}(\Psi)<1$.
 Both $\id-\Psi$ and $\id+\Psi$ are therefore positive definite.
 The Neumann series for $(\id-\Psi)^{-1}$ is completely positive, and its zeroth term shows that

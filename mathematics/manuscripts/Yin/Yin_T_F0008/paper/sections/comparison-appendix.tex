@@ -17,7 +17,7 @@ We will establish the uniform bound
  \qquad \theta=\|\Psi\|_{2\to2}<1.
 \end{equation}
 
-We maximize the regularized difference $F_\varepsilon$ over the Hermitian constant term $a$.
+We maximize the regularized difference $F_\varepsilon$ over the selfadjoint constant term $a$.
 At a maximizer, the Dyson equation forces the absolute determinant on the support of the real part of the expected resolvent to equal one.
 Using the inverse comparison below to eliminate this corner leaves a positive matrix equation on the kernel, to which Lemma~\ref{lem:imaginary-minimum} applies.
 
@@ -43,13 +43,13 @@ Each summand is completely positive and the series converges in norm.
 This does not assert that $L$ is positive as a Hilbert--Schmidt operator; the order comparison in \eqref{eq:hs-involution-inverse} is a separate assertion.
 
 \subsection{A maximum over the constant term}
-For fixed $\varepsilon>0$, the function $F_\varepsilon$ attains its global maximum on the real vector space of Hermitian matrices.
+For fixed $\varepsilon>0$, the function $F_\varepsilon$ attains its global maximum on the real vector space of selfadjoint matrices.
 Indeed, $K^{-1}\ge(1+\theta)^{-1}\id$, whereas
 \[
  \ell_\varepsilon(a)\le\tfrac12
        \log((\|a\|+\|T_\Psi\|)^2+\varepsilon^2).
 \]
-The negative quadratic term consequently dominates as $\|a\|_2\to\infty$.
+The negative quadratic term consequently dominates as $\|a\|_{\rm HS}\rightarrow\infty$.
 Continuity gives a maximum.
 
 Fix a maximizing $a$, and write
@@ -90,7 +90,7 @@ Let $e$ be the orthogonal projection onto the range of $H$, let $f:=1_m-e$, and 
 The matrices $Q,B,R$ commute with these projections, since $Q$ and $B$ commute with $H^2$.
 
 On the $e$-corner the matrix $H_e$ is invertible.
-Set $u:=\operatorname{sign}(H_e)$, the selfadjoint unitary with eigenvalues the signs of the eigenvalues of $H_e$.
+Set $u:=\operatorname{sgn}(H_e)$, the selfadjoint unitary with eigenvalues the signs of the eigenvalues of $H_e$.
 Since $Q_e$ commutes with $|H_e|$, \eqref{eq:hs-support-identities} implies $B_e=uQ_eu$.
 Consequently $R_e^{-1}=uR_e^*u$, so $|\det R_e|=1$.
 On the $f$-corner, $H_f=0$, and the same identities give $R_f=iQ_f$, $B_f=Q_f^{-1}$.
@@ -152,8 +152,7 @@ Comparison with $x=f$, together with the trace of \eqref{eq:hs-effective-equatio
  \log\det Q_f\ge\frac\varepsilon2\Tr(DQ_f)
        -\varepsilon\Tr D+\tfrac12(r-\Tr\Phi(f)).
 \]
-Substitute this into \eqref{eq:hs-maximal-value} and use \eqref{eq:hs-kernel-determinant}--\eqref{eq:hs-effective-equation}.
-The terms containing $\Tr(DQ_f)$ cancel, and the last term is nonnegative by \eqref{eq:hs-effective-trace}.
+Substituting this lower bound for $\log\det Q_f$ into the preceding display for $F_\varepsilon(a)$ cancels the terms containing $\Tr(DQ_f)$, and the last term is nonnegative by \eqref{eq:hs-effective-trace}.
 We obtain
 \begin{equation}\label{eq:hs-uniform-errors}
  F_\varepsilon(a)\le-\tfrac12+\frac\varepsilon m\Tr D
@@ -168,6 +167,6 @@ Since the Hilbert--Schmidt norm of a rank-$d$ identity is $\sqrt d$, complete po
  \Tr D\le r+\frac{\theta\sqrt{dr}}{1-\theta}
                   \le\frac m{1-\theta}.
 \]
-Thus \eqref{eq:hs-uniform-errors} implies \eqref{eq:hs-regularized-global} at every maximum and hence at every Hermitian constant term $a$.
+Thus \eqref{eq:hs-uniform-errors} implies \eqref{eq:hs-regularized-global} at every maximum and hence at every selfadjoint constant term $a$.
 Finally, spectral integration gives $\ell_\varepsilon(a)\downarrow\log\Delta(a+T_\Psi)$ as $\varepsilon\downarrow0$.
 This proves \eqref{eq:hs-global-comparison}, including a limit of $-\infty$.

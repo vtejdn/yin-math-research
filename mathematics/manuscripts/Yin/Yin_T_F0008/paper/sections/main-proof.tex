@@ -18,8 +18,7 @@ The map $\mathcal L_{\varepsilon,c}$ is selfadjoint for this inner product, and 
  B_{\varepsilon,c}(Y):=\Tr(Y^*CYc^{-1})
              +\operatorname{Re}\Tr(Y^*\rho(Y^*)).
 \end{equation}
-For the second summand, symmetry follows from cyclicity of the trace:
-$\operatorname{Re}\Tr(X^*a_jY^*a_j) =\operatorname{Re}\Tr(Y^*a_jX^*a_j)$.
+For the second summand, symmetry follows from cyclicity of the trace: $\operatorname{Re}\Tr(X^*a_jY^*a_j)=\operatorname{Re}\Tr(Y^*a_jX^*a_j)$.
 To check positivity, set $D_j:=c^{-1/2}Y^*a_jc^{1/2}$.
 Then
 \[
@@ -52,7 +51,7 @@ Hence
  \mathcal F_\varepsilon(c)\ge
  m\log\varepsilon^2+\Tr c-\log\det c-m.
 \]
-Since $t-\log t\to+\infty$ as $t\downarrow0$ or $t\to\infty$, every sublevel set is contained in $\{\alpha 1_m\le c\le\beta 1_m\}$ for some $0<\alpha\le\beta<\infty$.
+Since $t-\log t\rightarrow+\infty$ as $t\downarrow0$ or $t\rightarrow\infty$, every sublevel set is contained in $\{\alpha 1_m\le c\le\beta 1_m\}$ for some $0<\alpha\le\beta<\infty$.
 Continuity then shows that $\mathcal F_\varepsilon$ attains a global minimum in the positive cone.
 
 \subsection{Critical points and the resolvent solution}
@@ -137,7 +136,7 @@ The vanishing $c$-variation $\partial_c\widetilde\Psi_\varepsilon=0$ of \eqref{e
 \begin{equation}\label{eq:regularized-critical}
  c^{-1}=1_m+\eta^*(P)+c^{-1}Y^*CYc^{-1}.
 \end{equation}
-Indeed, the terms involving the derivative of $C$ combine to $\Tr(\eta^*(P)\,dc)$, and the derivative of $c^{-1}$ in the quadratic form contributes $\Tr(c^{-1}Y^*CYc^{-1}\,dc)$.
+Indeed, in a selfadjoint direction $k$, the terms involving the derivative of $C$ combine to $\Tr(\eta^*(P)k)$, and the derivative of $c^{-1}$ in the quadratic form contributes $\Tr(c^{-1}Y^*CYc^{-1}k)$.
 Set
 \[
  U:=C^{1/2}Yc^{-1/2},\qquad
@@ -244,25 +243,25 @@ We have proved
 where $Y^{-*}:=(Y^*)^{-1}$.
 
 We now construct an explicit bounded inverse of $S$ on the full Fock space and identify $Y$ and $b$ from its vacuum coefficients.
-Set $x_j:=a_jY^*$ ($1\le j\le n$) and define the positive linear map $\Psi(x):=\sum_{j=1}^n x_jxx_j^*$ on $M_m(\C)$, with adjoint $\Psi^*(x):=\sum_{j=1}^n x_j^*xx_j$ relative to $\langle x,y\rangle:=\Tr(x^*y)$.
+Set $x_j:=a_jY^*$ ($1\le j\le n$) and define the positive linear map $\Psi(x):=\sum_{j=1}^n x_jxx_j^*$ on $M_m(\C)$, with Hilbert--Schmidt adjoint $\Psi^*(x)=\sum_{j=1}^n x_j^*xx_j$.
 Multiplying the second identity of \eqref{eq:boundary-identities} on the right by $Y^*$ gives $a_0Y^*=1_m+\sum_{j=1}^n x_j^2$, while the first gives
 \[
  \Psi(H)=\sum_{j=1}^n a_j(Y^*HY)a_j^*=\eta(b)=H-1_m.
 \]
-Because $H=1_m+\eta(b)\ge1_m$, we have $1_m\le H\le\|H\|1_m$, so setting $q:=1-\|H\|^{-1}\in[0,1)$ yields $\Psi(H)=H-1_m\le qH$.
-By positivity of $\Psi$ and induction on $k\ge0$ (with $0^0:=1$ when $q=0$), we obtain $0\le\Psi^k(H)\le q^kH$, and hence
+Because $H=1_m+\eta(b)\ge1_m$, we have $1_m\le H\le\|H\|1_m$, so setting $\theta:=1-\delta=1-\|H\|^{-1}\in[0,1)$ yields $\Psi(H)=H-1_m\le\theta H$.
+By positivity of $\Psi$ and induction on $k\ge0$ (with $0^0:=1$ when $\theta=0$), we obtain $0\le\Psi^k(H)\le\theta^kH$, and hence
 \begin{equation}\label{eq:fock-psi-decay}
- 0\le\Psi^k(1_m)\le\Psi^k(H)\le q^kH
+ 0\le\Psi^k(1_m)\le\Psi^k(H)\le\theta^kH
  \qquad (k\ge0).
 \end{equation}
-Telescoping $1_m=H-\Psi(H)$ gives $\sum_{k=0}^N\Psi^k(1_m)=H-\Psi^{N+1}(H)\longrightarrow H$ in norm as $N\rightarrow\infty$, so
+Telescoping $1_m=H-\Psi(H)$ gives $\sum_{k=0}^N\Psi^k(1_m)=H-\Psi^{N+1}(H)\rightarrow H$ in norm as $N\rightarrow\infty$, so
 \begin{equation}\label{eq:fock-psi-sum}
  \sum_{k=0}^\infty\Psi^k(1_m)=H.
 \end{equation}
 
 When $n=0$, we have $H=1_m$, $a_0=Y^{-*}$ and $b=Y^*Y$, so $S=Y^{-*}\otimes 1$ is immediately invertible in $M_m(\M)$ with $E_m((S^*)^{-1})=Y$ and $E_m((S^*S)^{-1})=b$.
 Assume now that $n\ge1$, and let $\mathcal N:=W^*(s_1,\ldots,s_n)\subseteq\M$.
-Consider the full Fock space $\mathcal F:=\C\Omega\oplus\bigoplus_{k\ge1}(\C^n)^{\otimes k}$ with orthonormal basis $e_1,\ldots,e_n$ of $\C^n$, vacuum vector $\Omega$, and left creation operators $\ell_j\in\mathcal B(\mathcal F)$ satisfying $\ell_j^*\ell_k=\delta_{jk}I$ and $\ell_j^*\Omega=0$.
+Consider the full Fock space $\mathcal F:=\C\Omega\oplus\bigoplus_{k\ge1}(\C^n)^{\otimes k}$ with orthonormal basis $e_1,\ldots,e_n$ of $\C^n$, vacuum vector $\Omega$, and left creation operators $\ell_j\in\mathcal B(\mathcal F)$ acting by $\ell_j\Omega:=e_j$ and $\ell_j\xi:=e_j\otimes\xi$ on $(\C^n)^{\otimes k}$ ($k\ge1$), so that $\ell_j^*\ell_k=\delta_{jk}I$ and $\ell_j^*\Omega=0$.
 The operators $s_j^{\mathcal F}:=\ell_j+\ell_j^*$ have the joint semicircular distribution of $s_1,\ldots,s_n$ in the vacuum state, and the vacuum vector is cyclic for $\mathcal N_{\mathcal F}:=W^*(s_1^{\mathcal F},\ldots,s_n^{\mathcal F})$; see \cite[Section 2.1, pp.~3--5]{Miy22}.
 Since $\tau|_{\mathcal N}$ is faithful and normal, the map sending $p(s_1,\ldots,s_n)$ to $p(s_1^{\mathcal F},\ldots,s_n^{\mathcal F})\Omega$ extends to a unitary from $L^2(\mathcal N,\tau)$ onto $\mathcal F$, implementing a faithful normal $*$-isomorphism $\pi:\mathcal N\xrightarrow{\sim}\mathcal N_{\mathcal F}\subseteq\mathcal B(\mathcal F)$ with $\pi(s_j)=\ell_j+\ell_j^*$ and $\tau(x)=\langle\Omega,\pi(x)\Omega\rangle$ for all $x\in\mathcal N$.
 
@@ -286,18 +285,18 @@ By induction on $k\ge0$,
  A_{\rm ann}^k(A_{\rm ann}^*)^k=\Psi^k(1_m)\otimes I,\qquad
  (A_{\rm cr}^*)^kA_{\rm cr}^k=(\Psi^*)^k(1_m)\otimes I.
 \end{equation}
-Applying the $C^*$-norm identity to \eqref{eq:fock-powers} and using \eqref{eq:fock-psi-decay} gives $\|A_{\rm ann}^k\|^2=\|\Psi^k(1_m)\|\le q^k\|H\|$.
+Applying the $C^*$-norm identity to \eqref{eq:fock-powers} and using \eqref{eq:fock-psi-decay} gives $\|A_{\rm ann}^k\|^2=\|\Psi^k(1_m)\|\le\theta^k\|H\|$.
 Moreover, $(\Psi^*)^k(1_m)\ge0$, so its operator norm is at most its trace, and trace duality $(\Psi^*)^k=(\Psi^k)^*$ with \eqref{eq:fock-powers} and \eqref{eq:fock-psi-decay} yields
 \[
  \|A_{\rm cr}^k\|^2
    =\|(\Psi^*)^k(1_m)\|
    \le\Tr\bigl((\Psi^*)^k(1_m)\bigr)
    =\Tr\bigl(\Psi^k(1_m)\bigr)
-   \le q^k\Tr H.
+   \le\theta^k\Tr H.
 \]
-Hence $\|A_{\rm ann}^k\|\le q^{k/2}\|H\|^{1/2}$ and $\|A_{\rm cr}^k\|\le q^{k/2}(\Tr H)^{1/2}$ for all $k\ge0$.
-Since $q^{1/2}<1$, both series $\sum_{k=0}^\infty(-1)^kA_{\rm ann}^k$ and $\sum_{k=0}^\infty(-1)^kA_{\rm cr}^k$ converge absolutely in operator norm in $\mathcal B(\C^m\otimes\mathcal F)$.
-For either operator $A\in\{A_{\rm ann},A_{\rm cr}\}$, the partial sums $T_N:=\sum_{k=0}^N(-1)^kA^k$ satisfy $(1_m\otimes I+A)T_N=T_N(1_m\otimes I+A)=1_m\otimes I+(-1)^NA^{N+1}\longrightarrow1_m\otimes I$ in norm, so $F_1$ and $F_2$ are invertible in $\mathcal B(\C^m\otimes\mathcal F)$ with absolutely norm-convergent inverses $F_1^{-1}=\sum_{k=0}^\infty(-1)^kA_{\rm ann}^k$ and $F_2^{-1}=\sum_{k=0}^\infty(-1)^kA_{\rm cr}^k$.
+Hence $\|A_{\rm ann}^k\|\le\theta^{k/2}\|H\|^{1/2}$ and $\|A_{\rm cr}^k\|\le\theta^{k/2}(\Tr H)^{1/2}$ for all $k\ge0$.
+Since $\theta^{1/2}<1$, both series $\sum_{k=0}^\infty(-1)^kA_{\rm ann}^k$ and $\sum_{k=0}^\infty(-1)^kA_{\rm cr}^k$ converge absolutely in operator norm in $\mathcal B(\C^m\otimes\mathcal F)$.
+For either operator $B\in\{A_{\rm ann},A_{\rm cr}\}$, the partial sums $T_N:=\sum_{k=0}^N(-1)^kB^k$ satisfy $(1_m\otimes I+B)T_N=T_N(1_m\otimes I+B)=1_m\otimes I+(-1)^NB^{N+1}\rightarrow1_m\otimes I$ in norm, so $F_1$ and $F_2$ are invertible in $\mathcal B(\C^m\otimes\mathcal F)$ with absolutely norm-convergent inverses $F_1^{-1}=\sum_{k=0}^\infty(-1)^kA_{\rm ann}^k$ and $F_2^{-1}=\sum_{k=0}^\infty(-1)^kA_{\rm cr}^k$.
 
 By \eqref{eq:fock-factorization} and invertibility of $Y$, $\pi_m(S)$ is boundedly invertible in $\mathcal B(\C^m\otimes\mathcal F)$ with
 \begin{equation}\label{eq:fock-inverse}
@@ -339,10 +338,10 @@ The minimizing trial in \eqref{eq:scaled-minimum} is
 \]
 Norm continuity of inversion in a spectral gap gives
 \[
- b_\varepsilon\longrightarrow b_*=E_m((S^*S)^{-1})>0,
- \qquad Y_\varepsilon\longrightarrow E_m((S^*)^{-1}).
+ b_\varepsilon\rightarrow b_*=E_m((S^*S)^{-1})>0,
+ \qquad Y_\varepsilon\rightarrow E_m((S^*)^{-1}).
 \]
-The matrices $b_\varepsilon$ stay bounded, so $\varepsilon^2\Tr b_\varepsilon\to0$.
+The matrices $b_\varepsilon$ stay bounded, so $\varepsilon^2\Tr b_\varepsilon\rightarrow0$.
 Passing to the limit in \eqref{eq:scaled-minimum} and using continuity of $\mathcal V$ shows that $b_*$ attains its infimum.
 Continuity of $\mathcal T_b^{-1}(a_0)$ gives $Z_{b_*}=E_m((S^*)^{-1})$.
 
@@ -353,6 +352,6 @@ This proves all equivalences and the uniqueness assertion in Theorem~\ref{thm:ma
 
 \begin{remark}[Capacity and attainment]\label{rem:capacity-attainment}
 Attainment of homogeneous capacity is related to exact operator scaling \cite[Theorem 4.7]{Gur04}, and is a different question from attainment in Theorem~\ref{thm:main}.
-For $m=1$, $a_0=0$ and $\eta(b)=b$, the homogeneous quotient $\eta(b)/b$ is identically one, whereas $(1+\eta(b))/b=1+1/b$ reaches its infimum only as $b\to\infty$.
+For $m=1$, $a_0=0$ and $\eta(b)=b$, the homogeneous quotient $\eta(b)/b$ is identically one, whereas $(1+\eta(b))/b=1+1/b$ reaches its infimum only as $b\rightarrow\infty$.
 The corresponding standard semicircular element is not invertible.
 \end{remark}

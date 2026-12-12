@@ -30,16 +30,14 @@ The determinant minimum and the least feasible matrix are obtained by the argume
 
 \begin{proof}[Proof of Theorem~\ref{thm:positive}]
 \emph{Positivity from coefficients.}
-Use the full Fock space $\mathcal F:=\C\Omega\oplus\bigoplus_{k\ge1}(\C^n)^{\otimes k}$.
-The left creation operators $\ell_j\in\mathcal B(\mathcal F)$ prepend the $j$th basis vector and satisfy $\ell_i^*\ell_j=\delta_{ij}I$.
-The operators $\ell_j+\ell_j^*$ have the joint semicircular distribution of the $s_j$; see \cite[Section 2.1, pp.~3--5]{Miy22}.
-The vacuum state on their generated von Neumann algebra is faithful and tracial.
-Thus equality of these joint distributions gives the same matrix spectral laws and positivity tests as in $M_m(\M)$.
+When $n=0$, we have $S=a_0$ and $F(b)=a_0-b^{-1}$, so $F(b)\ge\delta 1_m$ immediately gives $S\ge\delta 1_m$, while $S\ge\gamma 1_m$ gives $q(t):=(a_0-t1_m)^{-1}\in\mathcal B_{\rm str}$ for $0<t<\gamma$ and $q=a_0^{-1}\in\mathcal B$.
+Suppose now that $n\ge1$, and realize $s_1,\ldots,s_n$ on the full Fock space $\mathcal F$ via the faithful normal $*$-isomorphism $\pi$ of Section~\ref{sec:main-proof}, identifying $s_j$ with $\ell_j+\ell_j^*$.
+Since the vacuum state is faithful and tracial on the generated von Neumann algebra, this realization preserves matrix spectral laws and positivity tests in $M_m(\M)$.
 
 Given $b>0$, put $d_j:=b^{1/2}a_jb^{1/2}$ and $C:=\sum_jd_j\otimes\ell_j\in\mathcal B(\C^m\otimes\mathcal F)$.
 Direct multiplication gives the square completion
 \begin{equation}\label{eq:fock-square}
- b^{1/2}Sb^{1/2}=(I+C)^*(I+C)+b^{1/2}F(b)b^{1/2}.
+ b^{1/2}Sb^{1/2}=(1_m\otimes I+C)^*(1_m\otimes I+C)+b^{1/2}F(b)b^{1/2}.
 \end{equation}
 If $F(b)\ge\delta 1_m$ with $\delta>0$, this proves $S\ge\delta 1_m$.
 Conversely, suppose $S\ge\gamma 1_m$.
@@ -56,17 +54,17 @@ If $n=0$, then $S=a_0\ge b^{-1}>0$ immediately gives $q=a_0^{-1}\le b$.
 Assume now that $n\ge1$.
 Because $F(b)\ge0$, identity \eqref{eq:fock-square} yields
 \[
- (I+C)^*(I+C)\le b^{1/2}Sb^{1/2}.
+ (1_m\otimes I+C)^*(1_m\otimes I+C)\le b^{1/2}Sb^{1/2}.
 \]
-Since $C^*=\sum_j d_j\otimes\ell_j^*$ annihilates $\C^m\otimes\Omega$, every vector $w\in\C^m$ satisfies $(I+C)^*(w\otimes\Omega)=w\otimes\Omega$.
+Since $C^*=\sum_j d_j\otimes\ell_j^*$ annihilates $\C^m\otimes\Omega$, every vector $w\in\C^m$ satisfies $(1_m\otimes I+C)^*(w\otimes\Omega)=w\otimes\Omega$.
 Fix any $v\in\C^m$, put $w:=b^{1/2}v$, and let $\zeta:=(b^{1/2}Sb^{1/2})^{-1}(w\otimes\Omega)=b^{-1/2}S^{-1}(v\otimes\Omega)$, so that $\langle w\otimes\Omega,\zeta\rangle=\langle v\otimes\Omega,S^{-1}(v\otimes\Omega)\rangle=\langle v,qv\rangle\ge0$.
 Applying the Cauchy--Schwarz inequality in $\C^m\otimes\mathcal F$ and the displayed operator bound gives
 \[
  \begin{split}
  \langle v,qv\rangle^2
-   &=\bigl|\langle(I+C)^*(w\otimes\Omega),\zeta\rangle\bigr|^2
-    =\bigl|\langle w\otimes\Omega,(I+C)\zeta\rangle\bigr|^2\\
-   &\le\|w\|^2\,\langle\zeta,(I+C)^*(I+C)\zeta\rangle\\
+   &=\bigl|\langle(1_m\otimes I+C)^*(w\otimes\Omega),\zeta\rangle\bigr|^2
+    =\bigl|\langle w\otimes\Omega,(1_m\otimes I+C)\zeta\rangle\bigr|^2\\
+   &\le\|w\|^2\,\langle\zeta,(1_m\otimes I+C)^*(1_m\otimes I+C)\zeta\rangle\\
    &\le\|w\|^2\,\langle\zeta,b^{1/2}Sb^{1/2}\zeta\rangle
     =\langle v,bv\rangle\,\langle v,qv\rangle.
  \end{split}
@@ -104,7 +102,7 @@ Finally, \eqref{eq:selfadjoint-potential} at zero, where $G(0)=-q$, gives
                        +\tfrac12\Tr(q\eta(q))\right)=J(q)/m.
 \]
 The last equality uses the trace of \eqref{eq:gap-dyson} at $t=0$.
-Since $q(t)\to q$ and $q(t)\in\mathcal B_{\rm str}$ for $t>0$, the strict-domain infimum is the same.
+Since $q(t)\rightarrow q$ and $q(t)\in\mathcal B_{\rm str}$ for $t>0$, the strict-domain infimum is the same.
 It cannot be attained there because the unique minimizer on $\mathcal B$ has $F(q)=0$.
 \end{proof}
 

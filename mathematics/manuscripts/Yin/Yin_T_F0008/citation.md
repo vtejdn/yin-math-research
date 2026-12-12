@@ -209,8 +209,7 @@ Source evidence: [Miy22-U001](../../../audits/literature/Miy22/Yin_U001.md#miy22
 
 | TeX use | Citation locator | Application and boundary |
 | --- | --- | --- |
-| `paper/sections/main-proof.tex`, Fock-space power-decay inversion proof | `\cite[Section 2.1, pp.~3--5]{Miy22}` | Supplies the joint semicircular distribution and vacuum cyclicity of the left-creation operators on the full Fock space; the factorization, direct power-decay inversions, spectral permanence and vacuum expectation calculation are local. |
-| `paper/sections/positive-pencils.tex`, Fock-space positivity proof | `\cite[Section 2.1, pp.~3--5]{Miy22}` | Supplies the joint semicircular distribution of the left-creation operators; the square-completion, positivity and least-feasible-matrix consequences are local. |
+| `paper/sections/main-proof.tex`, Fock-space power-decay inversion proof | `\cite[Section 2.1, pp.~3--5]{Miy22}` | Supplies the joint semicircular distribution and vacuum cyclicity of the left-creation operators on the full Fock space (reused by internal cross-reference in `paper/sections/positive-pencils.tex`); the factorization, direct power-decay inversions, spectral permanence and vacuum expectation calculation are local. |
 
 ## `MS17`
 
@@ -268,8 +267,8 @@ Source evidence: [Spe26-U001](../../../audits/literature/Spe26/Yin_U001.md#spe26
 | --- | --- | --- |
 | `paper/sections/introduction.tex`, opening motivation | `\cite{Spe26}` | Attributes the motivating question about extending the centered determinant formula to arbitrary mean to the public blog post. |
 | `paper/sections/introduction.tex`, opening of “Other variational descriptions” | `\cite{Spe26}` | Attributes the candidate strict-domain Hilbert–Schmidt formula as displayed in the public discussion; the post gives no proof or proof link. |
-| `paper/sections/imaginary-hs.tex`, positive-matrix formula discussion | `\cite{Spe26}` | Identifies the public candidate expression discussed before the local proof. |
-| `paper/sections/imaginary-hs.tex`, `rem:hs-strict-domain` | `\cite{Spe26}` | Attributes only the candidate expression displayed in the post; the manuscript records the undefined inverse on the nonstrict domain and proves its strict version. |
+| `paper/sections/imaginary-hs.tex`, `rem:hs-strict-domain` (opening) | `\cite{Spe26}` | Identifies the public candidate expression and its claimed proof attribution before the local strict-domain proof. |
+| `paper/sections/imaginary-hs.tex`, `rem:hs-strict-domain` (closing) | `\cite{Spe26}` | Attributes only the candidate expression displayed in the post; the manuscript records the undefined inverse on the nonstrict domain and proves its strict version. |
 
 ## `Zho26`
 

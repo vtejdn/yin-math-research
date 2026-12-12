@@ -150,7 +150,7 @@ Spectral calculus gives
 \begin{equation}\label{eq:brown-kernel-limit}
  \lim_{\varepsilon\downarrow0}\varepsilon^2
                \tr_m b_\varepsilon(z)
-   =\varphi_m(1_{\{0\}}(S_z^*S_z)).
+   =\varphi_m(\mathbf{1}_{\{0\}}(S_z^*S_z)).
 \end{equation}
 This is the trace of the kernel projection of $S_z$, which need not equal $\mu_T(\{z\})$.
 More generally, the former is at most the latter; see \cite[Section~2.1, p.~12]{ACSY24} for this distinction between point-spectrum weights and atoms of the Brown measure.
@@ -268,7 +268,7 @@ Differentiating the minimum value therefore gives
 The functions $f_\varepsilon$ are concave and decrease to $f$.
 For a fixed positive $s$, bound their derivatives between their left and right secant slopes.
 First send $\varepsilon$ to zero, then send the secant increment to zero.
-Since $f$ is differentiable, $f_\varepsilon'(s)\to f'(s)$, proving \eqref{eq:brown-radial-optimizer}.
+Since $f$ is differentiable, $f_\varepsilon'(s)\rightarrow f'(s)$, proving \eqref{eq:brown-radial-optimizer}.
 
 For the spectrum, Corollary~\ref{cor:brown-contour-mass} below (whose proof uses only Theorem~\ref{thm:main} and is independent of this subsection) gives \eqref{eq:brown-affine-circular-spectrum} for arbitrary $a_0$ when $\rho=0$.
 Specializing \eqref{eq:brown-affine-circular-spectrum} to $a_0=0$, where $\spec(a_0)=\{0\}$ and $a_z^{-1}\eta(x)a_z^{-*}=|z|^{-2}\eta(x)$ for $z\ne0$, immediately yields \eqref{eq:brown-spectral-disk}.
@@ -405,20 +405,20 @@ Under $\rho=0$, the further eigenvalue-count identity follows from the finite-di
 \label{subsec:brown-density}
 We first compute the density of the regularized Brown measure for $\varepsilon>0$; the passage to $\mu_T$ below is weak convergence.
 To differentiate the minimum value, we prove that the Hessian at the minimizer is positive definite, using a positive matrix regularizer.
-A full matrix regularizer $D>0$ allows perturbations $D+tk$ for every Hermitian $k$ and sufficiently small real $t$, providing all directions needed to identify the inverse Hessian by differentiating stationarity.
-All gradients and Hessians with respect to $b$ are taken on the real Hilbert space of Hermitian matrices with pairing $\langle k,l\rangle:=\Tr(kl)$.
+A full matrix regularizer $D>0$ allows perturbations $D+tk$ for every selfadjoint $k$ and sufficiently small real $t$, providing all directions needed to identify the inverse Hessian by differentiating stationarity.
+All gradients and Hessians with respect to $b$ are taken on the real Hilbert space of selfadjoint matrices with the Hilbert--Schmidt pairing $\langle k,l\rangle=\Tr(kl)$.
 
 % Proof input: Yin_C_F0169_v1, Section 2.
 \begin{lemma}\label{lem:brown-matrix-regularizer}
-Fix an affine pencil $S$ with constant term $a$, and let $\mathcal V_a$ be the function in \eqref{eq:main-action} with $a_0=a$.
+Fix an affine pencil $S$ as in Definition~\ref{def:affine-pencil}, and let $\mathcal V$ be the function in \eqref{eq:main-action}.
 For every $D\in M_m(\C)$ with $D>0$,
 \begin{equation}\label{eq:brown-matrix-regularizer}
  \tfrac12\varphi_m\log(S^*S+D)
- =\frac1{2m}\min_{b>0}\{\mathcal V_a(b)+\Tr(Db)\}.
+ =\frac1{2m}\min_{b>0}\{\mathcal V(b)+\Tr(Db)\}.
 \end{equation}
 Its unique minimizer is $b_D=E_m((S^*S+D)^{-1})$.
-The real Hessian $\mathfrak H_D:=D_b^2\mathcal V_a(b_D)$ is positive definite.
-Its inverse on Hermitian matrices extends complex-linearly to a completely positive map on $M_m(\C)$ given by
+The real Hessian $\mathfrak H_D:=D_b^2\mathcal V(b_D)$ is positive definite.
+Its inverse on selfadjoint matrices extends complex-linearly to a completely positive map on $M_m(\C)$ given by
 \begin{equation}\label{eq:brown-inverse-hessian}
  \mathfrak H_D^{-1}(k)
  =E_m((S^*S+D)^{-1}k(S^*S+D)^{-1}).
@@ -432,8 +432,8 @@ Its coefficient maps are
  \rho_D(x):=\sum_j a_jD^{-1/2}xa_jD^{-1/2}.
 \]
 Use the trial bijection $b':=D^{1/2}bD^{1/2}$.
-If $Z=\mathcal T_b^{-1}(a)$, the corresponding solution for $SD^{-1/2}$ is $Z'=ZD^{1/2}$: its equation is the old equation multiplied on the right by $D^{-1/2}$.
-The quadratic correction $\operatorname{Re}\Tr(a^*Z)$ is unchanged, the logarithm of the determinant ratio decreases by $\log\det D$, and the linear term is $\Tr(Db)$.
+If $Z=\mathcal T_b^{-1}(a_0)$, the corresponding solution for $SD^{-1/2}$ is $Z'=ZD^{1/2}$: its equation is the old equation multiplied on the right by $D^{-1/2}$.
+The quadratic correction $\operatorname{Re}\Tr(a_0^*Z)$ is unchanged, the logarithm of the determinant ratio decreases by $\log\det D$, and the linear term is $\Tr(Db)$.
 The same determinant term appears on the operator side: setting $Q:=S^*S+D>0$, determinant multiplicativity applied to $(SD^{-1/2})^*(SD^{-1/2})+1_m=D^{-1/2}QD^{-1/2}=(Q^{1/2}D^{-1/2})^*(Q^{1/2}D^{-1/2})$ gives
 \[
  \tfrac12\varphi_m\log(D^{-1/2}QD^{-1/2})
@@ -445,9 +445,9 @@ This proves \eqref{eq:brown-matrix-regularizer}.
 Transforming the known unique minimizer gives $b_D$ as stated.
 
 Put $Q_D:=S^*S+D$.
-Stationarity and its derivative in a Hermitian direction $k$ give
+Stationarity and its derivative in a selfadjoint direction $k$ give
 \[
- \nabla\mathcal V_a(b_D)+D=0,\qquad
+ \nabla\mathcal V(b_D)+D=0,\qquad
  D_Db_D[k]=-E_m(Q_D^{-1}kQ_D^{-1})=:-\mathcal A_D(k),
  \qquad \mathfrak H_D\mathcal A_D=\id.
 \]
@@ -465,13 +465,13 @@ Thus $\mathcal A_D$ is positive definite on the finite-dimensional real space, s
 
 The same formula at $D=t1_m\downarrow0$ shows that, whenever $S$ is boundedly invertible, the Hessian at its unregularized minimizer is positive definite with inverse $k\mapsto E_m((S^*S)^{-1}k(S^*S)^{-1})$.
 This is a statement at the minimizer.
-It does not imply global convexity of $\mathcal V_a$.
+It does not imply global convexity of $\mathcal V$.
 At positive regularizer one obtains the quadratic-form bounds
 \[
  \lambda_{\min}(D)^2\id\le\mathfrak H_D
        \le(\|S\|^2+\|D\|)^2\id.
 \]
-Indeed the operator $Q_D^{-1/2}kQ_D^{-1/2}$ in the proof has Hilbert--Schmidt norm between $\|Q_D\|^{-1}\|k\|_2$ and $\lambda_{\min}(D)^{-1}\|k\|_2$.
+Indeed the operator $Q_D^{-1/2}kQ_D^{-1/2}$ in the proof has Hilbert--Schmidt norm between $\|Q_D\|^{-1}\|k\|_{\rm HS}$ and $\lambda_{\min}(D)^{-1}\|k\|_{\rm HS}$.
 The lower bound can degenerate as $D$ tends to zero.
 
 \begin{proposition}\label{prop:brown-optimizer-density}
@@ -503,7 +503,7 @@ It is positive, and $\beta_\varepsilon(z)\dd^2z$ converges weakly to $\mu_T$ as 
 \begin{proof}
 For fixed positive $\varepsilon$, the resolvent formulas \eqref{eq:brown-regularized-optimizer} are real analytic in $x,y$.
 At the minimizer the derivative with respect to $b$ vanishes, so differentiation of the minimum value uses only the explicit parameter derivative.
-The quadratic correction $\operatorname{Re}\Tr(a^*Z_b)$ has first variation $2\langle da,Z_b\rangle_{\R}$.
+Viewed as a function of the constant term $a\in M_m(\C)$ at fixed $b$, the quadratic correction $\operatorname{Re}\Tr(a^*\mathcal T_b^{-1}(a))$ has directional derivative $2\langle h,\mathcal T_b^{-1}(a)\rangle_{\R}$ in any direction $h\in M_m(\C)$.
 Since $\partial_xa_z=-1_m$ and $\partial_ya_z=-i1_m$, it follows that
 \[
  \partial_xu_\varepsilon=-\frac1m\operatorname{Re}\Tr Z_\varepsilon,
@@ -540,7 +540,7 @@ The trace equals that of the positive invertible operator $Q^{-1/2}P^{-1}Q^{-1/2
 The weak convergence follows from \cite[Chapter 11, Section 9, (11.14)--(11.15)]{MS17}, with the normalization in \eqref{eq:brown-definition}.
 \end{proof}
 
-Formula~\eqref{eq:brown-hessian-density} uses the positive minimizer, the inverse of $\mathcal T_b$, and two linear systems with the positive definite coefficient operator $\mathfrak H$ on Hermitian matrices.
+Formula~\eqref{eq:brown-hessian-density} uses the positive minimizer, the inverse of $\mathcal T_b$, and two linear systems with the positive definite coefficient operator $\mathfrak H$ on selfadjoint matrices.
 It provides another way to compute the same derivatives as the hermitized Dyson equation.
 To make the comparison explicit, set
 \[
@@ -611,7 +611,7 @@ In \eqref{eq:brown-radial-envelope}, the substitution $t=v+b^{-1}>v$ gives
   \end{cases}
 \]
 For $s\le v$ the infimum is the limit at $t=v$; for $s>v$ it is attained at $t=s$.
-Thus $F(s)=\min\{s/v,1\}$ and $\beta(z)=(\pi v)^{-1}1_{\{|z|^2<v\}}$, the normalized uniform law on the disk of radius $\sqrt v$.
+Thus $F(s)=\min\{s/v,1\}$ and $\beta(z)=(\pi v)^{-1}\mathbf{1}_{\{|z|^2<v\}}$, the normalized uniform law on the disk of radius $\sqrt v$.
 If instead $T=\operatorname{diag}(c,0)$ with $c$ standard circular, the normalized potential is the mean of the two diagonal potentials.
 It gives half the circular law and half an atom at zero, illustrating the possibility allowed by \eqref{eq:brown-radial-density}.
 More generally, invariant block decompositions give weighted sums of the Brown measures of the diagonal blocks; in a $\mathrm{II}_1$-factor this is \cite[Proposition~6.5]{HS09}, with the weights given by the traces of the block projections.

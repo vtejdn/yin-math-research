@@ -16,7 +16,7 @@ Put $\Theta(b):=\sum_jB_jbB_j$ for $b\in M_d(\C)$.
 \begin{definition}\label{def:cauchy-transform}
 The matrix-valued Cauchy transform of $K$ is
 \[
- G(w):=E_d[(w1_d-K)^{-1}],\quad \operatorname{Im}w>0.
+ G(w):=E_d((w1_d-K)^{-1}),\quad \operatorname{Im}w>0.
 \]
 \end{definition}
 We use the resolvent convention of \cite[Chapter 9, (9.5)]{MS17}.
@@ -26,16 +26,16 @@ The operator-valued semicircular moment rule gives the \emph{Dyson equation}
 \end{equation}
 Here $\operatorname{Im}G:=(G-G^*)/(2i)$, and the inequality is negative definiteness.
 The source input is \cite[Chapter 9, Definition 10, Theorem 11 and Proposition 13]{MS17}.
-The moment recursion is
+Writing $Q_k:=E_d(K^k)$ ($k\ge0$), the moment recursion is
 \[
  Q_0=1_d,\qquad Q_k=AQ_{k-1}
-       +\sum_{r+s=k-2}\Theta(Q_r)Q_s,\quad Q_k:=E_d[K^k].
+       +\sum_{\substack{r+s=k-2\\r,s\ge0}}\Theta(Q_r)Q_s.
 \]
 The empty sum is zero.
 Inserting this recursion into the convergent large-$|w|$ resolvent series proves \eqref{eq:dyson-general} there; analytic continuation proves it throughout the upper half-plane.
 
 The imaginary-part condition selects exactly one solution at each $w$.
-With $W:=iG$ and $V:=-i(w1_d-A)$, the equation takes the positive-real-part form $VW+\Theta(W)W=1_d$ studied in \cite[Theorem 2.1 and Section 3]{HRFS07} by holomorphic contraction.
+With $\widetilde W:=iG$ and $\widetilde V:=-i(w1_d-A)$, the equation takes the positive-real-part form $\widetilde V\widetilde W+\Theta(\widetilde W)\widetilde W=1_d$ studied in \cite[Theorem 2.1 and Section 3]{HRFS07} by holomorphic contraction.
 We include a direct proof because its estimate also gives the invertibility needed when differentiating the Dyson equation.
 Suppose $G_1,G_2$ are solutions and put $V_j:=-\operatorname{Im}G_j>0$, $v:=\operatorname{Im}w$.
 Taking imaginary parts of the inverse equation gives
@@ -105,7 +105,7 @@ Put $\Theta(b):=\sum_jB_jbB_j$ and
  \eta^*(b):=\sum_j a_j^*ba_j,\qquad
  \rho^*(b):=\sum_j a_j^*ba_j^*.
 \]
-These are the Hilbert--Schmidt adjoints of $\eta$ and $\rho$ for $\langle b,c\rangle:=\Tr(b^*c)$.
+These are the Hilbert--Schmidt adjoints of $\eta$ and $\rho$.
 We follow the notation of \cite[Lemma 3.5(ii)]{MS24}.
 Direct multiplication gives
 \begin{equation}\label{eq:full-covariance}
@@ -131,7 +131,7 @@ This follows from \eqref{eq:selfadjoint-potential}.
 Monotone spectral integration gives $\log\Delta_\varepsilon(S)\downarrow\log\Delta(S)$, also when the limit is $-\infty$.
 
 \subsection{Positive maps and spectral gaps}\label{subsec:gap-tools}
-We record two tools for identifying spectral gaps from the matrix Cauchy transform.
+We record a positive-map spectral-radius criterion used throughout the paper together with Stieltjes inversion for identifying spectral gaps from the matrix Cauchy transform.
 For a linear map on a finite-dimensional space, write $r(\Psi)$ for its spectral radius, the largest modulus of its eigenvalues.
 Suppose $\Psi:M_m(\C)\to M_m(\C)$ is a positive linear map and $W>0$ satisfies $W-\Psi(W)>0$.
 Put $\theta:=\|W^{-1/2}\Psi(W)W^{-1/2}\|\in[0,1)$, so that $\Psi(W)\le\theta W$.

@@ -20,7 +20,7 @@ with $\log0=-\infty$.
 \begin{proposition}\label{prop:minmax-scalar}
 For a standard semicircular element $s$,
 \begin{equation}\label{eq:minmax-scalar}
- \log\Delta_\tau(a+\sqrt\sigma\,s)
+ \log\Delta(a+\sqrt\sigma\,s)
    =\min_{p\in\R}\max_{q\ge0}\ell_{a,\sigma}(p,q).
 \end{equation}
 For every $p$, the maximizer in $q$ is unique.
@@ -57,12 +57,12 @@ The unique maximizing $q(p)$ therefore satisfies $q(p)^2=(\sigma-p^2)_+$, and th
 \end{equation}
 Its value and first derivative agree at both joining points.
 Its second derivative is $2/\sigma$ in the inner interval and $1/\sigma-1/p^2>0$ in the two open outer intervals.
-Thus it is continuously differentiable, strictly convex, and tends to $+\infty$ as $|p|\to\infty$.
+Thus it is continuously differentiable, strictly convex, and tends to $+\infty$ as $|p|\rightarrow\infty$.
 Solving $f_{a,\sigma}'(p)=0$ gives \eqref{eq:minmax-scalar-optimizer}.
 
 The scalar Dyson equation and \eqref{eq:selfadjoint-potential} give
 \[
- \log\Delta_\tau(a+\sqrt\sigma\,s)
+ \log\Delta(a+\sqrt\sigma\,s)
  =\begin{cases}
    \frac12\log\sigma-\frac12+\dfrac{a^2}{4\sigma},
               &|a|\le2\sqrt\sigma,\\[3pt]
@@ -77,7 +77,7 @@ Substitution in \eqref{eq:minmax-scalar-reduced} now proves \eqref{eq:minmax-sca
 \end{proof}
 
 The pair $(p_*,q_*)$ need not be a global saddle point of $\ell_{a,\sigma}$.
-If $|a|>2\sqrt\sigma$, then $q_*=0$, whereas $\ell_{a,\sigma}(p,0)\to-\infty$ as $p\to0$.
+If $|a|>2\sqrt\sigma$, then $q_*=0$, whereas $\ell_{a,\sigma}(p,0)\rightarrow-\infty$ as $p\rightarrow0$.
 Hence $p_*$ does not minimize the slice with $q=q_*$.
 The convexity used in the proof is the convexity after maximizing over $q$; it does not authorize an exchange of the two extrema.
 
@@ -87,7 +87,7 @@ Put $a_k:=a_{0k}$ and $\sigma_k:=\sum_{j=1}^n a_{jk}^2$.
 The $k$th diagonal entry has a semicircular distribution with mean $a_k$ and variance $\sigma_k$.
 Therefore, if all $\sigma_k>0$,
 \begin{equation}\label{eq:minmax-commuting}
- \log\Delta_\varphi(S)
+ \log\Delta(S)
  =\frac1m\min_{p\in\R^m}\max_{q\in[0,\infty)^m}
        \sum_{k=1}^m\ell_{a_k,\sigma_k}(p_k,q_k).
 \end{equation}
@@ -103,11 +103,11 @@ Assume now that
        =\sigma\tr_m(b)1_m,\qquad \sigma>0,
 \end{equation}
 and let $a_0=a_0^*$ be arbitrary.
-Write $\nu:=m^{-1}\sum_{k=1}^m\delta_{\lambda_k}$ for its eigenvalue probability measure, with algebraic multiplicities, and define
+Let $\lambda_1,\ldots,\lambda_m$ be the eigenvalues of $a_0$ counted with algebraic multiplicities, write $\nu:=m^{-1}\sum_{k=1}^m\delta_{\lambda_k}$ for its eigenvalue probability measure, and define
 \[
  \ell_{x,\nu,\sigma}(p,q)
  :=\frac{(x-p)^2-q^2}{2\sigma}
-   +\frac12\int_\R\log\bigl((p-t)^2+q^2\bigr)\,\dd\nu(t).
+   +\frac12\int_\R\log\bigl((p-t)^2+q^2\bigr)\dd\nu(t).
 \]
 The logarithmic term is also $m^{-1}\log|\det((p+iq)1_m-a_0)|$.
 For $a\in\R$ and $\nu=\delta_a$, the change of real coordinate relating this action to \eqref{eq:minmax-scalar-action} is
@@ -122,26 +122,26 @@ That work permits more general input measures; the ordered expression below uses
 \begin{proposition}\label{prop:minmax-isotropic}
 Under \eqref{eq:minmax-isotropy}, for every $x\in\R$,
 \begin{equation}\label{eq:minmax-isotropic}
- \log\Delta_\varphi(S-x1_m)
+ \log\Delta(S-x1_m)
  =\min_{p\in\R}\max_{q\ge0}\ell_{x,\nu,\sigma}(p,q).
 \end{equation}
 Both successive extrema are attained, and $p\mapsto\max_{q\ge0}\ell_{x,\nu,\sigma}(p,q)$ has a unique minimizer.
 
 More precisely, set
 \[
- I(p,q):=\int_\R\frac{\dd\nu(t)}{(p-t)^2+q^2},
+ I(p,q):=\int_\R\frac{d\nu(t)}{(p-t)^2+q^2},
 \]
 interpreting a pole at $q=0$ as $+\infty$.
 For fixed $p$, the maximizing $q(p)$ is zero if $I(p,0)\le1/\sigma$ and is otherwise the unique positive solution of $I(p,q)=1/\sigma$.
 The function
 \begin{equation}\label{eq:minmax-isotropic-coordinate}
  X(p):=p+\sigma\int_\R
-          \frac{p-t}{(p-t)^2+q(p)^2}\,\dd\nu(t)
+          \frac{p-t}{(p-t)^2+q(p)^2}\dd\nu(t)
 \end{equation}
 is a strictly increasing homeomorphism of $\R$, and the minimizing $p$ is $X^{-1}(x)$.
 The entire spectral measure of $S$ has the continuous density
 \begin{equation}\label{eq:minmax-isotropic-density}
- \frac{\dd\mu_S}{\dd x}(x)
+ \frac{d\mu_S}{dx}(x)
        =\frac{q(X^{-1}(x))}{\pi\sigma}.
 \end{equation}
 \end{proposition}
@@ -154,9 +154,9 @@ Its endpoints solve the rational equation $I(p,0)=1/\sigma$ away from the finite
 
 On an interval with $q=q(p)>0$, let
 \[
- B:=\int_\R\frac{\dd\nu(t)}{((p-t)^2+q^2)^2},
+ B:=\int_\R\frac{d\nu(t)}{((p-t)^2+q^2)^2},
  \qquad
- C:=\int_\R\frac{p-t}{((p-t)^2+q^2)^2}\,\dd\nu(t).
+ C:=\int_\R\frac{p-t}{((p-t)^2+q^2)^2}\dd\nu(t).
 \]
 Implicit differentiation gives $q'=-C/(qB)$ and hence
 \begin{equation}\label{eq:minmax-isotropic-monotonicity}
@@ -174,7 +174,7 @@ It remains to identify the value.
 For $z=x+i\varepsilon$, $\varepsilon>0$, the Dyson equation reduces to
 \begin{equation}\label{eq:minmax-isotropic-dyson}
  G(z)=(w(z)1_m-a_0)^{-1},\qquad
- g(z):=\tr_mG(z)=\int_\R\frac{\dd\nu(t)}{w(z)-t},\qquad
+ g(z):=\tr_mG(z)=\int_\R\frac{d\nu(t)}{w(z)-t},\qquad
  w(z):=z-\sigma g(z).
 \end{equation}
 Write $w=p+iq$, with $q>0$.
@@ -190,8 +190,8 @@ The preceding uniqueness proves convergence to $X^{-1}(x)+i q(X^{-1}(x))$.
 
 The primitive \eqref{eq:selfadjoint-potential} becomes
 \begin{equation}\label{eq:minmax-isotropic-primitive}
- \log\Delta_\varphi(S-z1_m)
- =\int_\R\log|w(z)-t|\,\dd\nu(t)
+ \log\Delta(S-z1_m)
+ =\int_\R\log|w(z)-t|\dd\nu(t)
        +\frac\sigma2\operatorname{Re}(g(z)^2).
 \end{equation}
 In the boundary limit $g=(x-p-iq)/\sigma$, and the right side is exactly $\ell_{x,\nu,\sigma}(p,q)$ at $p=X^{-1}(x)$ and $q=q(p)$.
@@ -207,8 +207,7 @@ Faithfulness identifies its support with the operator spectrum.
 
 \subsection{Strict positivity on Hilbert--Schmidt space}
 
-On $M_m(\C)$ use the Hilbert--Schmidt inner product $\langle x,y\rangle_2:=\Tr(x^*y)$.
-Assume that the selfadjoint covariance $\eta$ is strictly positive for this inner product:
+Assume that the selfadjoint covariance $\eta$ is strictly positive with respect to the Hilbert--Schmidt inner product $\langle\cdot,\cdot\rangle$:
 \begin{equation}\label{eq:minmax-hs-assumption}
  \Tr(x^*\eta(x))>0\qquad(x\ne0).
 \end{equation}
@@ -234,11 +233,11 @@ For $m=1$ and $\eta=\sigma\id$ with $\sigma>0$, this action satisfies $\mathcal 
 Let $S=a_0+\sum_j a_j\otimes s_j$, with all $a_j=a_j^*$, including $a_0$, and assume \eqref{eq:minmax-hs-assumption}.
 Then
 \begin{equation}\label{eq:minmax-matrix}
- \log\Delta_\varphi(S)
+ \log\Delta(S)
  =\frac1m\min_{u=u^*}\max_{v\ge0}\mathcal H_{a_0}(u,v).
 \end{equation}
 Both successive extrema are attained and the value is finite.
-The function $u\mapsto\max_{v\ge0}\mathcal H_{a_0}(u,v)$ is convex and tends to $+\infty$ as $\|u\|_2\to\infty$.
+The function $u\mapsto\max_{v\ge0}\mathcal H_{a_0}(u,v)$ is convex and tends to $+\infty$ as $\|u\|_{\rm HS}\rightarrow\infty$.
 \end{theorem}
 
 \begin{proof}
@@ -259,7 +258,7 @@ For $\varepsilon>0$, set
 \end{equation}
 Since $K(D)=1_m$, its difference from \eqref{eq:minmax-matrix-action} is $\varepsilon\Tr v-\frac12\varepsilon^2\Tr D$.
 
-For fixed $u$, strict positivity of $K$ makes the negative quadratic term in $v$ dominate the logarithmic term as $\|v\|_2\to\infty$.
+For fixed $u$, strict positivity of $K$ makes the negative quadratic term in $v$ dominate the logarithmic term as $\|v\|_{\rm HS}\rightarrow\infty$.
 Upper semicontinuity at singular matrices, together with the finite trial $v=1_m$, gives a global maximum over $v\ge0$.
 Its maximizers are uniformly bounded for $u$ in a compact set and $0\le\varepsilon\le1$.
 
@@ -306,13 +305,13 @@ That result describes the imaginary part of an operator-valued subordination fun
 Here $-\operatorname{Im}(u+iv)^{-1}=(v+uv^{-1}u)^{-1}$.
 
 \emph{Convexity after maximizing over $v$.}
-At $v=v_\varepsilon(u)$, define operators on the real Hilbert space of Hermitian matrices by
+At $v=v_\varepsilon(u)$, define operators on the real Hilbert space of selfadjoint matrices by
 \[
  \mathcal S_r(x):=\tfrac12(rxr^*+r^*xr),\qquad
  \mathcal A_r(x):=\operatorname{Re}(rxr),\qquad
  \mathcal C_r(x):=\operatorname{Im}(rxr).
 \]
-Here real and imaginary parts mean Hermitian parts.
+Here real and imaginary parts mean the selfadjoint parts $(X+X^*)/2$ and $(X-X^*)/(2i)$.
 The map $\mathcal S_r$ is completely positive and selfadjoint for the trace pairing, and $r^*vr=rvr^*=q$.
 Therefore
 \[
@@ -354,7 +353,7 @@ Together with \eqref{eq:minmax-matrix-inner}, it gives
 The resolvent uniqueness argument identifies $r=E_m((S+i\varepsilon D)^{-1})$.
 The primitive \eqref{eq:selfadjoint-potential}, after congruence by $D^{-1/2}$, gives
 \begin{equation}\label{eq:minmax-matrix-value}
- m\log\Delta_\varphi(S+i\varepsilon D)
+ m\log\Delta(S+i\varepsilon D)
  =-\log|\det r|
        +\tfrac12\operatorname{Re}\Tr(r\eta(r)).
 \end{equation}
@@ -368,10 +367,10 @@ The minima therefore converge to a finite, attained minimum of $u\mapsto\max_{v\
 On the operator side set $\widetilde S:=D^{-1/2}SD^{-1/2}=\widetilde S^*$.
 Then
 \[
- \log\Delta_\varphi(S+i\varepsilon D)
+ \log\Delta(S+i\varepsilon D)
  =\frac1m\log\det D
    +\frac12\varphi\log(\widetilde S^2+\varepsilon^21_m)
- \longrightarrow\log\Delta_\varphi(S)
+ \rightarrow\log\Delta(S)
 \]
 by selfadjoint spectral calculus and determinant multiplicativity.
 This proves \eqref{eq:minmax-matrix} and all its attainment claims.
@@ -413,16 +412,16 @@ The right-hand side of \eqref{eq:minmax-matrix} is therefore at most $-(1+t^2)/2
 In contrast, the actual pencil $S=tX+Z\otimes s$ satisfies
 \[
  S^2=(t^2+s^2)1_2,\qquad
- \log\Delta_\varphi(S)=\tfrac12\tau\log(t^2+s^2)>-\tfrac12.
+ \log\Delta(S)=\tfrac12\tau\log(t^2+s^2)>-\tfrac12.
 \]
 The final inequality follows by comparison with $\tau\log(s^2)=-1$.
 Thus deleting \eqref{eq:minmax-hs-assumption} changes the variational value, not just the proof of convexity.
 Like the scalar formula, the matrix identity maximizes in $v$ first and then minimizes in $u$; it does not assert a global saddle point or an interchange of extrema.
 
-\begin{remark}\label{rem:minmax-square-completion}
+\begin{remark}[An ordered form without inverting $\eta$]\label{rem:minmax-square-completion}
 There is also an ordered form of the strict Hilbert--Schmidt formula which does not require an inverse covariance.
 For $b>0$, let $c_b$ be the positive definite matrix defined in \eqref{eq:hs-balanced-scale}.
-Since $\mathcal C_{c_b}+\eta$ is positive definite on Hermitian matrices, quadratic conjugacy, as in \cite[Example 3.22]{BV04}, gives
+Since $\mathcal C_{c_b}+\eta$ is positive definite on selfadjoint matrices, quadratic conjugacy, as in \cite[Example 3.22]{BV04}, gives
 \begin{align*}
  \frac12\Tr\bigl(a_0(\mathcal C_{c_b}+\eta)^{-1}(a_0)\bigr)
  =\max_{h=h^*}\bigl\{\Tr(a_0h)
@@ -432,7 +431,7 @@ The unique maximizer is $h=(\mathcal C_{c_b}+\eta)^{-1}(a_0)$.
 Inserting this identity in Proposition~\ref{prop:hs-formula} and using \eqref{eq:hs-determinant-factor} yields
 \begin{equation}\label{eq:minmax-hs-square-completion}
 \begin{split}
- \log\Delta_\varphi(S)=-\frac12+\inf_{b>0}\max_{h=h^*}
+ \log\Delta(S)=-\frac12+\inf_{b>0}\max_{h=h^*}
  \biggl\{&\frac1{2m}\log\frac{\det(1_m+\eta(b))}{\det b}
        +\tr_m(a_0h)\\
        &-\frac12\tr_m(hc_bhc_b+h\eta(h))\biggr\}.
