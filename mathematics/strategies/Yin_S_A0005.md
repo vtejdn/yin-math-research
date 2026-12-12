@@ -8,15 +8,20 @@ author: Yin
 | Task | Scope |
 | --- | --- |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Seek finite-witness integer kernel-trace transfer for torsion-free amalgams through operator-valued subordination, retaining the full-support obligation and additional gap to arbitrary torsion-free groups. |
+| [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Recover rational kernel projections of additive amalgam and graph-group matrices from expected edge supports and operator-valued free convolution (C142, C145, C148, C150, and C152). |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
+| parent | [Graph-of-groups permanence, cyclic amalgamation, and scaling HNN localization](Yin_S_A0002.md#route) |
 | disposition | paused |
-| priority | Selected row calibration completed; defer extension until an original unknown-rank input has a justified saturated pivot or graph-preserving transport. |
+| priority | Selected row calibration completed under parent S_A0002; defer extension until an original unknown-rank input has a justified saturated pivot, rational expected edge support, or non-singular CP-map correspondence. |
 
 ## Current allocation
+
+This substrategy of [Yin_S_A0002](Yin_S_A0002.md#route) supplies the analytic operator-valued subordination and expected-edge-support counterpart to the parent strategy's universal-localization and semifir bridge, serving both integer kernel-trace transfer (`A0001`) and amalgamated rational kernel-projection recovery (`A0003`, [C142](../claims/Yin_C_A0142_v1.md#statement) and [C145](../claims/Yin_C_A0145_v1.md#statement)).
+Two newly audited primary sources sharpen its diffuse-edge boundaries: [BMS17-U001](../audits/literature/BMS17/Yin_U001.md#finite-dimensional-base-atom-criterion) confirms that Fréchet-analytic subordination maps \(\omega_j(\mathbb H^+(B))\subset\mathbb H^+(B)\) have strictly bounded-below imaginary-part increments only when \(\dim_{\mathbb C}B<\infty\) (requiring explicit expected-support normalization over diffuse cyclic bases \(B=\mathcal N(\langle b\rangle)\)), and [Shl00-U001](../audits/literature/Shl00/Yin_U001.md#relative-free-entropy-and-applicability-boundaries) proves that on \(G_{\mathrm{sc}}\) the selfadjoint stable-letter sum \(X=t+t^*\) has covariance singular with respect to both \(\tau\) and \(\mathrm{id}_B\), forcing \(\Phi^*(X:B,\tau)=\Phi^*(X:B,\mathrm{id}_B)=+\infty\).
 
 The [complete original-row theorem](../claims/Yin_C_A0121_v4.md#statement), independently checked in [R_A0265](../audits/reviews/Yin_R_A0265_v1.md#exact-support-classification-for-the-original-unmarked-row), resolves the selected support question for every finite \(U_1\in\mathbb CV_1\), \(U_2\in\mathbb CV_2\).
 The unchanged complete graph of \((a_1+b,U_1)+(U_2,a_2-b)\) has rational expected support.

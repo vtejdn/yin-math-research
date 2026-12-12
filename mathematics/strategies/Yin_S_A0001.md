@@ -8,17 +8,21 @@ author: Yin
 | Task | Scope |
 | --- | --- |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Transfer the complex-coefficient conjecture from a normal finite-index subgroup to its torsion-free overgroup under explicit sufficient hypotheses. |
+| [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Retain the completed two-way finite-index transfer of complete deletion and compare crossed-product rational norm equations with subgroup regularity. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
+| parent | [Graph-of-groups permanence, cyclic amalgamation, and scaling HNN localization](Yin_S_A0002.md#route) |
 | disposition | paused |
-| priority | Reserve for an actual finite extension outside established permanence results or a new invariant for its ordered rational norm equation. |
+| priority | Reserve under S_A0002 for an actual finite extension outside established A0001 permanence results or a new invariant for its ordered rational norm equation; two-way finite-index transfer for A0003 is already proved in L73. |
 
 ## Current allocation
 
-The crossed-product comparison and the index-two calibration are retained results, not a current independent investigation.
+This substrategy of [Yin_S_A0002](Yin_S_A0002.md#route) handles finite-index normal extensions via division-ring crossed products, complementing infinite-edge amalgam and HNN extensions in the parent strategy.
+For A0003, two-way transfer of complete deletion across finite-index inclusions is already proved in [L73](../ledger/Yin_L_A0073_v1.md#scope-of-the-transfer).
+The crossed-product comparison and the index-two calibration for A0001 are retained results, not a current independent investigation.
 No uncovered extension has yet been supplied by the [existing screening](#first-discriminating-step).
 Resume after identifying such an extension with its subgroup hypotheses checked, or a new norm invariant whose test would change the mechanism assessment.
 Further examples already covered by Linnell's class do not receive a separate allocation.

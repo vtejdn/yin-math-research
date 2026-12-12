@@ -2,22 +2,27 @@
 author: Yin
 ---
 
-# Kernel projections and the unrestricted finite-rank equation
+# Finite-rank commutators, kernel projections, and division-closure regularity
 
 ## Task associations
 
 | Task | Scope |
 | --- | --- |
-| [A0003](../tasks/Yin_T_A0003_v3.md#contract) | Decide how far the local commutation condition can be removed for finitely generated torsion-free groups. |
+| [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Prove triviality of scalar rational kernel projections and exclude rank-one right-commutator sums on a fixed finite marking, establishing that the affiliated division closure is a division ring. |
+| [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Decide how far the local commutation condition can be removed for finitely generated torsion-free groups via rational kernel-projection membership and rank-one commutator range separation. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Select an input-dependent rational-coefficient condition that survives the retained specialization and canonical-projection controls. |
+| priority | Select an input-dependent rational-coefficient condition for kernel-projection descent and rank-one commutator separation that survives specialization and canonical-projection controls; coordinate the diffuse-unitary layer-linearization subroute. |
 
 ## Current allocation
+
+This main strategy governs intrinsic affiliated-operator and finite-rank right-commutator analysis inside \(U_G=L^0(\mathcal N(G))\) on a fixed finitely generated torsion-free group \(G\), without assuming a graph-of-groups decomposition ([Yin_S_A0002](Yin_S_A0002.md#route)) or amenability ([Yin_S_A0010](Yin_S_A0010.md#route)).
+By [C157](../claims/Yin_C_A0157_v1.md#separating-the-ranges-and-excluding-rank-one) and [L94](../ledger/Yin_L_A0094_v1.md#bounded-gate-collapse-and-amenable-spectral-connectedness), on any single fixed finite marking \(S\) of \(G\), separating the ranges of each rank-one commutator sum \(\partial_S T=\sum_{g\in S}[\rho_g,T_g]\) and its adjoint by right multiplication by a projection in \(D_G\) is equivalent to complete deletion of the local condition (`A0003`, von Neumann regularity of \(D_G\)), whereas excluding rank-one outputs altogether (\(\operatorname{im}\partial_S\cap\mathcal R_1(\ell^2(G))=\varnothing\)) is equivalent to complex strong Atiyah (`A0001`, \(D_G\) a division ring, which in turn implies `A0002`).
+It coordinates the paused substrategy [Yin_S_A0004](Yin_S_A0004.md#route), which holds the inductive scalar inverse-layer Brown-measure criterion ([C347 v7](../claims/Yin_C_A0347_v7.md#statement)), its bounded diffuse-unitary additive matrix linearization \(\widetilde H_Y\) ([L94](../ledger/Yin_L_A0094_v1.md#bounded-additive-linearization-of-the-inverse-layer)), and the size-two traceless pencil system ([C250](../claims/Yin_C_A0250_v1.md#statement), paused after the finite row-elimination obstruction [L81 v2](../ledger/Yin_L_A0081_v2.md#scope-and-conclusion)).
 
 The completed finite-rank criterion and the [finite complex rank test](../claims/Yin_C_A0171_v1.md#statement) remain established tools.
 The subgroup-fraction investigation starts from [C193 v1](../claims/Yin_C_A0193_v1.md#statement); its latest module-condition comparison identifies the same unresolved common-kernel obstruction.
@@ -200,8 +205,8 @@ No broader universal route emerged from that bounded comparison, and no new stra
 The general two-equal-label case, the no-character cases, unrestricted original witnesses and complete removal of the local condition remain open.
 Neither subgroup division nor shortened-list integer ranks may be inserted as a premise, and the two sets of fractions cannot be chosen independently.
 
-The [cyclic-edge route](Yin_S_A0005.md#current-allocation) owns the separate expected-support and Hardy-defect investigation.
-The [retained Atiyah pencil route](Yin_S_A0004.md#current-allocation) seeks to exclude a complete traceless system; an exclusion for one of its outputs is not a rational recovery theorem here.
+The amalgamated expected-support and Hardy-defect subroute now resides under [Yin_S_A0005](Yin_S_A0005.md#current-allocation) within [Yin_S_A0002](Yin_S_A0002.md#route).
+The [layer-linearization and size-two pencil subroute](Yin_S_A0004.md#current-allocation) is coordinated under this strategy; excluding a complete traceless system establishes full division (`A0001`), whereas rational kernel-projection recovery (`A0003`) allows nontrivial projections inside \(D_G\).
 Further constant-term, moment or angular reformulations are deferred unless they construct an object missing from this argument.
 A main counterexample investigation requires an actual torsion-free candidate and a nonmembership test for its whole division closure; the retained torsion examples and conditional lamp constructions supply neither.
 

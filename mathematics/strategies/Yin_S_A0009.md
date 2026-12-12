@@ -7,18 +7,20 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0002](../tasks/Yin_T_A0002_v1.md#contract) | Detect a complex zero product supported on subsets of a verified product table in a torsion-free group by its geometric coefficient equations and their reductions. |
+| [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Test whether positive-characteristic zero-divisor product tables can lift to a complex scalar zero divisor refuting integer kernel dimension, or establish fixed-group support exclusions. |
+| [Yin_T_A0002_v1](../tasks/Yin_T_A0002_v1.md#contract) | Detect a complex zero product supported on subsets of a verified product table in a torsion-free group by its geometric coefficient equations and their reductions. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | Defer residual chain and modular-lift work until a new actual structural input or a verified collected source tuple is available; S10 has the current concrete test. |
+| priority | Reserve coordinating positive-characteristic product-table transfer, characteristic-two cone lifting (S_A0008), and direct-power alternating support filters (S_A0011) until a verified collected source tuple or new actual-image bridge is available; active characteristic-zero work proceeds in S_A0010. |
 
 ## Current allocation
 
-The current mathematical priority is the residual support \(\{1,u,v\}\) in the common kernel of the type and seven-valued characters.
+This reserve main strategy coordinates positive-characteristic-to-complex counterexample transfer and product-table support elimination across A0002 and A0001, together with its two paused substrategies [Yin_S_A0008](Yin_S_A0008.md#route) (characteristic-two four-line cone lifting) and [Yin_S_A0011](Yin_S_A0011.md#route) (direct-power alternating Gram and coefficient-descent tests), while active characteristic-zero triple-commutator normality and amenable \(C^*\)-assembly pinching proceed in [Yin_S_A0010](Yin_S_A0010.md#route).
+The current mathematical priority within this reserve is the residual support \(\{1,u,v\}\) in the common kernel of the type and seven-valued characters.
 The [full-rank theorem](../claims/Yin_C_A0109_v1.md#statement) already handles the seven positive generators and the stated character-separated supports, so those cases are not a new search target.
 The [coupled cubic and coefficient-field result](../claims/Yin_C_A0110_v2.md#statement) proves that the common-norm test already follows from the original cubic test.
 The natural and contragredient representations must select the same irreducible cubic using the same reduced coefficient ratio.

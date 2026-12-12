@@ -7,14 +7,16 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Prove that the actual affiliated rational closure of a complex group ring is a division ring, using the MSY23 equivalence with integer matrix rank. |
+| [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Prove that the actual affiliated rational closure of a complex group ring is a division ring via inductive inverse-layer atomlessness, bounded diffuse-unitary layer linearization, and size-two traceless pencil exclusion. |
+| [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Compare layerwise Brown-measure atom exclusion and bounded diffuse-unitary affine linearizations with rational kernel-projection recovery under parent strategy S_A0013. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
+| parent | [Finite-rank commutators, kernel projections, and division-closure regularity](Yin_S_A0013.md#route) |
 | disposition | paused |
-| priority | Defer new pencil work after the finite row-elimination obstruction; retain the complete three-identity certificate and reopen for a specific additional finite-coefficient mechanism. |
+| priority | Defer size-two finite scalar row-elimination searches after L81 v2; reopen for a non-free or single-row rank-one diffuse-unitary atom-exclusion bound on the bounded linearized layer pencil of L94, or for a new finite-coefficient mechanism outside the excluded row module. |
 
 ## Current allocation
 
@@ -46,12 +48,10 @@ A new scalar gap assumption, another fixed heat inequality or an untracked trans
 The [free-group descent](../claims/Yin_C_A0169_v1.md#statement), [character-detected abelian descent](../claims/Yin_C_A0190_v1.md#statement) and [existing no-clearing example](../claims/Yin_C_A0353_v1.md#statement) retain their separate scopes.
 The failure of this mechanism neither refutes the all-group Task nor removes the unresolved scalar-injectivity cases.
 
-The [cyclic graph-support investigation](Yin_S_A0005.md#current-allocation) now receives the active A0001 research allocation.
-The [deformation branch](Yin_S_A0012.md#current-allocation) is held for a specified corner question, and the two shared routes [S_A0008](Yin_S_A0008.md#current-allocation) and [S_A0011](Yin_S_A0011.md#current-allocation) are deferred for both Tasks.
-The noncyclic order-twenty second pivot remains a residual input, not a third independent campaign or a replacement for the all-input argument.
-The [Brown time-chain theorem](../claims/Yin_C_A0347_v7.md#statement) remains available under its integral determinant and coefficient hypotheses; the missing mixed-inverse atom exclusion is not assumed.
-The complete-pencil obstruction remains available to a future refutation attempt, but no actual torsion-free realization satisfying its required regular ranks has been supplied.
-The active support investigation tests a different missing algebraic object on an actual noncentral input; its outcome will decide whether that proof mechanism merits further investment.
+Active intrinsic commutator and division-closure work is coordinated in the parent strategy [Yin_S_A0013](Yin_S_A0013.md#route), while amalgamated corner twisting ([Yin_S_A0012](Yin_S_A0012.md#route)) and amalgamated subordination ([Yin_S_A0005](Yin_S_A0005.md#route)) are now organized under [Yin_S_A0002](Yin_S_A0002.md#route), and characteristic-two lifting ([Yin_S_A0008](Yin_S_A0008.md#route)) together with direct-power tests ([Yin_S_A0011](Yin_S_A0011.md#route)) are organized under [Yin_S_A0009](Yin_S_A0009.md#route).
+For the [Brown time-chain theorem](../claims/Yin_C_A0347_v7.md#statement), [L94](../ledger/Yin_L_A0094_v1.md#bounded-additive-linearization-of-the-inverse-layer) now supplies a complete bounded diffuse-unitary additive matrix linearization: under the layer-\(j\) division hypothesis \((I_j)\), every scalar \(Y\in D_{j+1}\) has \(\dim_{\mathcal N(G)}\ker_{\ell^2}Y=\dim_{\mathcal N(G)}\ker_{\ell^2}\widetilde M_Y=\tfrac{1}{2}\dim_{\mathcal N(G)}\ker_{\ell^2}\widetilde H_Y\) for a bounded affine pencil \(\widetilde M_Y=A_0+\sum_{r=1}^m C_r\otimes U_r\in M_{N+1}(\mathcal N(G))\) built from constant rank-one algebraic matrices \(C_r\) and marginally atomless Cayley unitaries \(U_r=(x_r-\mathrm i)(x_r+\mathrm i)^{-1}\) (contrast Anderson's polynomial linearization in [BMS17-U001](../audits/literature/BMS17/Yin_U001.md#definition-anderson-linearization), which requires algebraic matrix invertibility).
+Reopening the layer-induction branch therefore requires an operator-valued or non-free atom-exclusion mechanism at zero for \(\widetilde H_Y\) that overcomes single-row summand rank deficiency and ambient group relations among \(U_1,\ldots,U_m\).
+The noncyclic order-twenty second pivot remains a residual input rather than a separate campaign, and the complete-pencil obstruction remains available to a future refutation attempt if a torsion-free realization of its required regular ranks is found.
 
 ## Rank-one commutator sums in the regular representation
 

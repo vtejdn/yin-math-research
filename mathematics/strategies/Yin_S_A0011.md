@@ -14,13 +14,14 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
+| parent | [Characteristic transfer through the integral product table](Yin_S_A0009.md#route) |
 | disposition | paused |
-| priority | Deferred as an independent route for both Tasks; retain original-support Gram and translate tests as tools for selected A0002 inputs. |
+| priority | Deferred under S_A0009 as an independent route for A0001 and A0002; retain alternating direct-power coefficient descent (paired with C159 and C162 in S_A0013) and original-support Gram and translate tests as tools for selected S_A0009 and S_A0010 inputs. |
 
 ## Current allocation
 
-Both independent Task uses are deferred.
-Coefficient descent to direct powers still needs an independent rank constraint on those actual groups; it does not supply that constraint.
+This substrategy of [Yin_S_A0009](Yin_S_A0009.md#route) retains direct-power alternating-tensor coefficient descent and finite-support Gram/translate tests; both independent Task uses are deferred.
+Coefficient descent to direct powers still needs an independent rank constraint on those actual groups (compare the sofic countable integer-coefficient tests [C159](../claims/Yin_C_A0159_v1.md#statement) and [C162](../claims/Yin_C_A0162_v1.md#statement) in [Yin_S_A0013](Yin_S_A0013.md#route)); it does not supply that constraint.
 The retained noncanonical-trace and finite-moment examples prevent replacing it by a larger finite moment list.
 Resume the A0001 use with a specific canonical-trace constraint not already equivalent to the desired integrality.
 For A0002, apply the [finite-support test](#a-finite-support-test-for-the-signed-alternating-factor) only to an actual surviving input selected in [S_A0009](Yin_S_A0009.md#current-allocation); tool reuse does not require restarting a separate campaign.

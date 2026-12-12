@@ -7,16 +7,16 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0001](../tasks/Yin_T_A0001_v1.md#contract) | Seek a scalar counterexample over the complex numbers by lifting a fixed finite zero product in an actual torsion-free group. Independent work for this Task is deferred; reuse and restart conditions are stated in the current allocation. |
-| [Yin_T_A0002](../tasks/Yin_T_A0002_v1.md#contract) | Test whether the collected four-line supports and coefficient equations can yield a finite complex zero product in the original cone group. Independent work for this Task is deferred; reuse and restart conditions are stated in the current allocation. |
+| [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Seek a scalar counterexample over the complex numbers by lifting a fixed finite zero product in an actual torsion-free group. Independent work for this Task is deferred; reuse and restart conditions are stated in the current allocation. |
+| [Yin_T_A0002_v1](../tasks/Yin_T_A0002_v1.md#contract) | Test whether the collected four-line supports and coefficient equations can yield a finite complex zero product in the original cone group. Independent work for this Task is deferred; reuse and restart conditions are stated in the current allocation. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| parent | [Relations-compatible analytic and algebraic ranks](Yin_S_A0004.md#current-structural-investigation) |
+| parent | [Characteristic transfer through the integral product table](Yin_S_A0009.md#route) |
 | disposition | paused |
-| priority | Deferred for A0001 and A0002 until an actual four-line tuple admits a complete cone-cover or minimal-label-support certificate. |
+| priority | Deferred under S_A0009 for A0001 and A0002 until an actual four-line tuple admits a complete cone-cover or minimal-label-support certificate. |
 
 ## Current allocation
 

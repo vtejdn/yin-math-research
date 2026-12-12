@@ -8,15 +8,19 @@ author: Yin
 | Task | Scope |
 | --- | --- |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Transfer integer kernel dimensions along specified marked-group approximations, separating existing convergence theorems from genuinely missing inputs. |
+| [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Test rational kernel-projection membership via finite-model rank convergence in sofic and amenable marked limits (C144 and C156). |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Use the proved normal-cyclic extension mechanism and test the remaining scaling HNN ranks beyond residually finite image separation. |
+| disposition | paused |
+| priority | Compatible pro-p finite-graph and normal-cyclic HNN approximations are proved (C377 v1-v6), while L88 rules out residually finite image separation on the scaling HNN group; reopen only for a new covered-quotient family or a beyond-residually-finite integer-rank model. |
 
 ## Current allocation
+
+This reserve main strategy owns external marked-group and covered-quotient rank approximation \(G_i\to G\), including the two-rank finite-model criteria for A0003 ([C144](../claims/Yin_C_A0144_v1.md#statement) and [C156](../claims/Yin_C_A0156_v1.md#statement)).
+Work here is paused after completing the pro-\(p\) finite-graph and normal-cyclic HNN theorems below and proving in [L88](../ledger/Yin_L_A0088_v1.md) that no residually finite image family separates the scaling HNN group \(G_{\mathrm{sc}}\); active work on \(G_{\mathrm{sc}}\) now proceeds via canonical semifir localization in [Yin_S_A0002](Yin_S_A0002.md#route).
 
 The [analytic-double theorem](../claims/Yin_C_A0377_v1.md#decision-reviewed-analytic-doubles), independently checked in [R304](../audits/reviews/Yin_R_A0304_v1.md#whole-proof-finding), proves complex strong Atiyah for every double \(V*_H V\) with \(V\) a finitely generated subgroup of one torsion-free compact three-adic analytic pro-three group \(P\) and \(V\cap\overline H^{\,P}=H\).
 It includes the original \(\Gamma(3)*_{\langle I+3E_{12}\rangle}\Gamma(3)\) and all its finite complex matrices.

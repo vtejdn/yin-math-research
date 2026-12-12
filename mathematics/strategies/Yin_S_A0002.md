@@ -1,22 +1,29 @@
 ---
 author: Yin
 ---
-# Infinite cyclic amalgamation through universal localization
+# Graph-of-groups permanence, cyclic amalgamation, and scaling HNN localization
 
 ## Task associations
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Seek a controlled infinite-edge extension of known graph-of-groups permanence for complex group rings. |
+| [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Establish strong-Atiyah integer matrix-rank permanence across infinite-edge amalgams, HNN extensions (including the scaling HNN test group), and subgroup extensions. |
+| [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Establish division-closure regularity and complete deletion of the local commutation condition across graphs of groups, cyclic edges, HNN extensions, and finite-index extensions. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek coefficient extraction for the fixed three-label support where common-subgroup separation fails; retain general denominators and canonical-rank gaps. |
+| priority | Resolve the canonical HNN semifir localization bridge on the scaling HNN group, starting with three-label cyclic coefficient extraction and full-matrix invertibility; coordinate the paused finite-extension, amalgamated-subordination, and corner-twisting subroutes. |
 
 ## Current allocation
+
+This main strategy governs subgroup-to-overgroup decompositions and Bass--Serre extensions (\(A*_C B\), HNN extensions \(A*_{C,\theta}\), and finite-index extensions \(H\triangleleft G\)), keeping a clear boundary from intrinsic single-group commutator and layer analysis ([Yin_S_A0013](Yin_S_A0013.md#route)) and from scalar zero-divisor normality and amenable \(C^*\)-assembly pinching ([Yin_S_A0010](Yin_S_A0010.md#route)).
+It coordinates three paused substrategies: [Yin_S_A0001](Yin_S_A0001.md#route) (finite-index normal crossed products, where two-way transfer of complete deletion for A0003 is already proved in [L73](../ledger/Yin_L_A0073_v1.md#scope-of-the-transfer)), [Yin_S_A0005](Yin_S_A0005.md#route) (operator-valued amalgamated subordination and expected cyclic-edge kernel support), and [Yin_S_A0012](Yin_S_A0012.md#route) (unitary corner-deformation rank bounds for mixed amalgam pencils).
+On the primary non-amenable frontier \(G_{\mathrm{sc}}=\langle V,t\mid t^{-1}bt=b^2\rangle\) over \(V=\Gamma(3)\), the scalar zero-divisor question A0002 is already positively settled by `FSP26` ([L88 v2](../ledger/Yin_L_A0088_v2.md#abstract-division)) while residually finite quotient separation is proved impossible ([L88 v1](../ledger/Yin_L_A0088_v1.md), pausing [Yin_S_A0003](Yin_S_A0003.md#route)), making \(G_{\mathrm{sc}}\) the decisive open test group for both A0001 and A0003.
+The [semifir comparison](../ledger/Yin_L_A0094_v1.md#abstract-semifir-versus-affiliated-closure) constructs the canonical unital \(*\)-homomorphism \(\Phi:\mathcal S=D_V*_{F,\theta}t^{\pm 1}\to D_{G_{\mathrm{sc}}}\subseteq U_{G_{\mathrm{sc}}}\) satisfying \(\operatorname{rk}_{G_{\mathrm{sc}}}(\Phi(A))\le\rho_{\mathcal S}(A)\) and isolates the exact two analytical gaps separating `FSP26`'s universal division ring \(E_{\mathrm{univ}}=\mathcal S_{\Sigma_{\mathrm{full}}}\) from \(D_{G_{\mathrm{sc}}}\): injectivity \(\ker\Phi=0\) (starting with cyclic intersection \(D_V\cap U_{\langle b\rangle}=\mathbb C(b)\) paired with the unrestricted commutator equation of [C131](../claims/Yin_C_A0131_v1.md#statement) and the cyclic Hardy defect of [C120](../claims/Yin_C_A0120_v1.md#statement)), and full-matrix regular invertibility \(\Sigma_{\mathrm{reg}}=\Sigma_{\mathrm{full}}\).
+By [PT11-U001](../audits/literature/PT11/Yin_U001.md#applicability-boundary-for-scaling-hnn), \(V\subset G_{\mathrm{sc}}\) is \(q\)-normal so untwisted affiliated cohomology restriction \(\mathrm{res}^{G_{\mathrm{sc}}}_V:H^1(G_{\mathrm{sc}},U_{G_{\mathrm{sc}}})\to H^1(V,U_{G_{\mathrm{sc}}})\) is injective; differentiating with respect to the stable letter \(t\) therefore requires the Bass--Serre amalgamated bimodule derivation into \(U_{G_{\mathrm{sc}}}\otimes_{U_{\langle b\rangle}}U_{G_{\mathrm{sc}}}\), while [Shl00-U001](../audits/literature/Shl00/Yin_U001.md#relative-free-entropy-and-applicability-boundaries) shows that \(X=t+t^*\) has singular covariance against both \(\tau\) and \(\mathrm{id}\) on \(\mathcal N(\langle b\rangle)\).
 
 The [single-stable-letter theorem](../claims/Yin_C_A0382_v1.md#decision-reviewed-single-letter-interface), independently checked in [R316](../audits/reviews/Yin_R_A0316_v1.md#single-letter-finding), supplies a new actual interface outside the covered analytic-double class.
 For the scaling HNN group over \(V=\Gamma(3)\), it proves injectivity of \(a\otimes d\mapsto atd\) on a precise rational family whose denominators lie in the Heisenberg centralizer of the edge generator.

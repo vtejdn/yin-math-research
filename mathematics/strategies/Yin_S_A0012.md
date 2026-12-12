@@ -8,15 +8,16 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0001](../tasks/Yin_T_A0001_v1.md#contract) | Determine regular ranks of mixed complex group-ring pencils, starting with the first Schur step and its repeated-denominator extensions. |
+| [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Determine regular ranks of mixed complex group-ring pencils over amalgams and HNN extensions, starting with the first Schur step and its repeated-denominator extensions. |
+| [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Compare unitary corner-deformation rank bounds with endpoint kernel-projection jumps on mixed amalgamated pencils. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| parent | [Relations-compatible analytic and algebraic ranks](Yin_S_A0004.md#mechanism-and-obstruction) |
+| parent | [Graph-of-groups permanence, cyclic amalgamation, and scaling HNN localization](Yin_S_A0002.md#route) |
 | disposition | paused |
-| priority | Resume for a mixed group outside the analytic-double class and an input whose integrality is not already covered. |
+| priority | Reserve under S_A0002; resume only for a mixed amalgam or HNN group outside the covered analytic-double class and an input whose integrality or kernel projection is not already settled. |
 
 ## Current allocation
 

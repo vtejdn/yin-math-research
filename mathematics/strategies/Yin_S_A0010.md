@@ -1,22 +1,30 @@
 ---
 author: Yin
 ---
-# Normality from a triple commutator in a torsion-free group algebra
+# Scalar zero-divisor normality and the amenable C*-assembly spectral pinch
 
 ## Task associations
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0002](../tasks/Yin_T_A0002_v1.md#contract) | Test the fixed-group domain assertion by the equivalent normality condition on a single finite group-ring element. |
+| [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Resolve complex strong Atiyah on torsion-free amenable groups through its equivalence with scalar zero-divisor absence and the C*-assembly versus Mahler-determinant spectral pinch. |
+| [Yin_T_A0002_v1](../tasks/Yin_T_A0002_v1.md#contract) | Test the fixed-group complex domain assertion by triple-commutator normality, square-zero support structure, and the amenable C*-assembly quasi-idempotent barrier. |
+| [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Discharge amenable Ore and rational-kernel-exhaustion criteria by excluding algebraic zero divisors and bounding bounded-closure approximations to nontrivial kernel projections. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test four-label conjugate-mate and diagonal-collision configurations using the actual group's abelian centralizers and unique roots. |
+| priority | Test four-label conjugate-mate and diagonal-collision configurations via abelian centralizers on fixed torsion-free groups, and exploit the amenable C*-assembly quarter-norm barrier against Mahler logarithmic trace decay. |
 
 ## Current allocation
+
+This main strategy governs scalar group-ring zero-divisor and square-zero analysis via triple-commutator normality (\(\operatorname{ad}_D^3(D^*)=0\Rightarrow[D,D^*]=0\), [C095](../claims/Yin_C_A0095_v1.md#statement)) together with the torsion-free amenable equivalence `A0001` \(\iff\) `A0002` (\(\Rightarrow\) `A0003`), keeping a clear boundary from Bass--Serre subgroup extensions ([Yin_S_A0002](Yin_S_A0002.md#route)) and non-amenable affiliated finite-rank commutator descent ([Yin_S_A0013](Yin_S_A0013.md#route)).
+Across torsion-free amenable groups, any failure of `A0001` or of finite group-ring rational-kernel exhaustion in `A0003` ([C001 v2](../claims/Yin_C_A0001_v2.md#finite-scalar-descent-and-a-complete-conditional-kernel-witness), [C161](../claims/Yin_C_A0161_v1.md#statement), [C164](../claims/Yin_C_A0164_v1.md#statement)) produces a nonzero algebraic square-zero element \(D\in\mathcal O_K[G]\) (\(D^2=0\)).
+On torsion-free amenable groups, [L94](../ledger/Yin_L_A0094_v1.md#bounded-gate-collapse-and-amenable-spectral-connectedness) and [L95](../ledger/Yin_L_A0095_v1.md#f0003-f0004-amenable-boundaries-and-quasi-idempotent-barrier) establish that \(\mathcal D_{\mathrm{bdd}}(G)=\operatorname{Div}_{C^*_r(G)}(\mathbb CG)\subseteq C^*_r(G)\) contains no nontrivial idempotents, \(\operatorname{dist}_{\|\cdot\|}(p,C^*_r(G))=\tfrac{1}{2}\) for every nontrivial projection \(p\in\mathcal N(G)\), and \(\sigma(D^*D)=[0,\|D\|^2]\) (with \(\operatorname{cap}(\sigma(D^*D))>2\) for \(0\ne D\in\mathbb Z[G]\), while universal `F0003` bounded-closure equality and `F0004` \(L^2\)-boundedness fail whenever \(\mathbb Z^2\) or \(\mathbb Z^5\le G\)).
+Moreover, for any hypothetical algebraic zero divisor \(0\ne a\in\overline{\mathbb Q}G\) on a torsion-free amenable group, [L95](../ledger/Yin_L_A0095_v1.md#formal-noncommutative-rational-series-exploration) Proposition 3(2) constructs an operator-convergent recognizable series curve \(y_r=\pi(T_r)=\varepsilon_r(\varepsilon_r+a^*a)^{-1}\in\mathcal D_{\mathrm{bdd}}(G)_+\) locked between the \(C^*\)-assembly barrier \(\|y_r-y_r^2\|_{C^*_r(G)}\equiv\tfrac{1}{4}\) near \(r=1\) and the Mahler determinant trace decay \(\tau(y_r-y_r^2)=O(1/|\log(1-r)|)\to 0\) of [C347 v7](../claims/Yin_C_A0347_v7.md#statement), while Proposition 4(1) excludes recognizable geodesic formal series for nontrivial projections on all torsion-free groups of subexponential growth.
+Positive-characteristic product-table lifting and direct-power support filters remain separately organized in the paused reserve [Yin_S_A0009](Yin_S_A0009.md#route), and general Følner window-cut and Cauchy-residue bounds remain in the paused reserve [Yin_S_A0006](Yin_S_A0006.md#route).
 
 The [nilpotent class-trace and matching theorem](../claims/Yin_C_A0383_v1.md#decision-reviewed-class-trace-matching), independently checked in [R317](../audits/reviews/Yin_R_A0317_v1.md#whole-finding), supplies an actual group-basis constraint without an NK1 or Farrell--Jones premise.
 Bass's linear-group mechanism makes every conjugacy-class coefficient sum of a complex nilpotent vanish.

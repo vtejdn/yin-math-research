@@ -8,17 +8,21 @@ author: Yin
 | Task | Scope |
 | --- | --- |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Seek integer atom residues from torsion-free primitive return words and their multivariate determinant series, retaining arbitrary complex coefficients. |
+| [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Test formal noncommutative rational and geodesic series recognizability against bounded and affiliated rational kernel projections (L95 Propositions 3 and 4). |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
+| parent | [Cauchy residues, Følner window cuts, and geometric index formulas](Yin_S_A0006.md#route) |
 | disposition | paused |
-| priority | Reserve for an actual infinite-dimensional coefficient invariant with a justified return to the original kernel. |
+| priority | Reserve under S_A0006 for an actual infinite-dimensional coefficient invariant with a justified return to the original kernel; geodesic normal-form recognizability is excluded beyond Z by the Z^2 Pascal Hankel-rank obstruction (L95 Proposition 4). |
 
 ## Current allocation
 
-Independent investigation is deferred while no such invariant and back-transfer have been supplied.
+This substrategy of [Yin_S_A0006](Yin_S_A0006.md#route) tracks primitive return-word Euler products, formal noncommutative series recognizability, and central-finite algebraic models.
+By [L95](../ledger/Yin_L_A0095_v1.md#formal-noncommutative-rational-series-exploration) Proposition 4, recognizable geodesic formal series force \(\ell^1(G)\subseteq C^*_r(G)\) membership (and hence exclude nontrivial projections) on all torsion-free groups of subexponential growth, whereas on \(\mathbb Z^2\) even the bounded unit \((3-g_1-g_2)^{-1}\in\mathcal D_{\mathrm{bdd}}(\mathbb Z^2)\) has infinite shortlex Hankel rank, ruling out geodesic recognizability as a general characterization of \(\mathcal D_{\mathrm{bdd}}(G)\) or \(D_G\).
+Independent investigation is deferred while no infinite-dimensional invariant and back-transfer have been supplied.
 The [retained coefficient and realization obstructions](#mechanism-and-actual-input) remain necessary tests for any replacement.
 Resume with a specified relative system over the actual coefficient algebra and a demonstrated original-resolvent interface, or a new invariant that escapes the completed central-finite calibration.
 Finite jets, independent random weights and further virtually abelian examples alone do not meet that condition.

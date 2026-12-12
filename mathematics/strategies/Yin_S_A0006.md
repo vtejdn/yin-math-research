@@ -1,24 +1,27 @@
 ---
 author: Yin
 ---
-# Cauchy residues through geometric index formulas
+# Cauchy residues, Følner window cuts, and geometric index formulas
 
 ## Task associations
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Seek a relation-compatible geometric index formula for spectral residues of finite complex group-ring matrices. |
+| [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Seek relation-compatible geometric index formulas and Følner window-cut estimates for zero-atom spectral residues of finite complex group-ring matrices. |
+| [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Characterize radial Abel resolvent limits of formal recognizable series in the regular closure and test kernel-projection locality without assuming a spectral gap. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | Reserve for a kernel-specific cut estimate that does not force a spectral gap, or an independently justified finite projective extraction. |
+| priority | Reserve for a kernel-specific cut estimate that does not force a spectral gap, or an independently justified finite projective extraction; coordinate the return-word determinant subroute S_A0007 while active amenable zero-divisor pinching proceeds in S_A0010. |
 
 ## Current allocation
 
-Independent investment is deferred because the phase-sensitive upper bound still lacks the step that would exclude the atom.
+This reserve main strategy owns spectral-resolvent boundary residues, Følner window-cut energy bounds, and formal recognizable radial resolvent limits ([L95](../ledger/Yin_L_A0095_v1.md#formal-noncommutative-rational-series-exploration) Proposition 3), coordinating the primitive return-word determinant substrategy [Yin_S_A0007](Yin_S_A0007.md#route).
+On torsion-free amenable groups, active exploitation of the \(C^*\)-assembly quarter-norm barrier \(\|y_r-y_r^2\|_{C^*_r(G)}\equiv\tfrac{1}{4}\) against Mahler logarithmic trace decay now proceeds in [Yin_S_A0010](Yin_S_A0010.md#route), while [L95](../ledger/Yin_L_A0095_v1.md#f0003-f0004-amenable-boundaries-and-quasi-idempotent-barrier) Proposition 1 rules out universal `F0003` bounded-closure equality and `F0004` \(L^2\)-boundedness once \(\mathbb Z^2\) or \(\mathbb Z^5\le G\).
+Independent investment in general window-cut bounds here remains deferred because the phase-sensitive upper bound still lacks the step that would exclude the atom.
 The [retained obstructions](#current-structural-boundary) rule out replacing that step by local-gap coercivity, relative commutator domination or normalized boundary convergence.
 Resume when a concrete kernel-specific estimate or projective construction has a testable implication for the original kernel and survives those obstructions.
 The formulas remain available to a selected input in the main route; a new equivalent atom criterion alone does not reopen this campaign.
