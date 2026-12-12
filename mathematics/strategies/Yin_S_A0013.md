@@ -16,11 +16,25 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test descent of scalar projections for the fixed nilpotent kernel, and separate it from regularity inside one cyclic extension. |
+| priority | Determine when the Hankel realization descends to the original coefficient ring and when the support of a kernel does so over a cyclic or free quotient. |
 
 ## Current allocation
 
 This main strategy governs intrinsic affiliated-operator and finite-rank right-commutator analysis inside \(U_G=L^0(\mathcal N(G))\) on a fixed finitely generated torsion-free group \(G\), without assuming a graph-of-groups decomposition ([Yin_S_A0002](Yin_S_A0002.md#route)) or amenability ([Yin_S_A0010](Yin_S_A0010.md#route)).
+
+The [tree defect theorem](../claims/Yin_C_A0404_v1.md#decision-reviewed-one-tree-defect), independently checked in [R346](../audits/reviews/Yin_R_A0346_v1.md#one-tree-defect), proves that the two bounded fraction defects have the same rank for the rooted tree of any free basis.
+Checking one suffices for a finite free basis.
+For a countably infinite basis a Haar unitary outside the reduced algebra already gives both ranks one.
+This disproves the two specified converses in Linnell's English statements under the reading allowing infinite bases, with the exact [source boundary](../audits/literature/Lin00/Yin_U004.md#journal-comparison-and-the-basis-size).
+The graph projection test is restored by requiring either reduced-algebra entries or finite first length moment of their squared Fourier masses.
+The original finitely generated contract does not allow this counterexample.
+
+The [crossed-product criterion](../claims/Yin_C_A0406_v1.md#decision-reviewed-hankel-crossings), independently checked in [R348](../audits/reviews/Yin_R_A0348_v1.md#hankel-crossings), recovers a twisted matrix realization from the finite module ranks of the terminal crossing blocks.
+It characterizes the two coincident closures starting from all bounded kernel coefficients.
+For coefficients from the group regular closure a common denominator of kernel matrix ranks allows descent.
+For a countable group with infinite nonidentity conjugacy classes, this denominator condition is already equivalent to descent on the indicated positive-power partial isometries.
+For a wreath product with an infinite cyclic shift, this last test detects integrality on all direct powers of the lamp group.
+Test whether one can use discrete invariant ranks on the center in place of a single scalar denominator.
 
 For a single \(x\in D_G\), the [one-variable calculation](../claims/Yin_C_A0401_v1.md#decision-reviewed-laurent-ideals), independently checked in [R343](../audits/reviews/Yin_R_A0343_v1.md#whole-finding), replaces the kernel-projection test by a pure tensor in two principal ideals of \(M_2(D_G[z^{\pm1}])\).
 This tensor vanishes exactly when the right ideal is projective, equivalently flat.

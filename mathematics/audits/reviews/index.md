@@ -325,6 +325,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0341](Yin_R_A0341_v4.md#regular-graph-filtrations) | Independent reviews of graph ranks, subgroup filtrations, extensions and regular closures | [v1](Yin_R_A0341_v1.md), [v2](Yin_R_A0341_v2.md), [v3](Yin_R_A0341_v3.md), [v4](Yin_R_A0341_v4.md) |
 | [Yin_R_A0342](Yin_R_A0342_v1.md#controlled-trace) | Independent review of trace defects with bounded support and kernels with a finite coordinate | [v1](Yin_R_A0342_v1.md) |
 | [Yin_R_A0343](Yin_R_A0343_v1.md#whole-finding) | Independent review of principal ideals in finite Laurent rings and the three group tests | [v1](Yin_R_A0343_v1.md) |
+| [Yin_R_A0344](Yin_R_A0344_v1.md#tree-tests) | Independent review of the Laurent moment criterion and conditional expectations on a tree | [v1](Yin_R_A0344_v1.md) |
+| [Yin_R_A0345](Yin_R_A0345_v1.md#cyclic-tests) | Independent review of scalar resolvents and a single central conditional expectation | [v1](Yin_R_A0345_v1.md) |
+| [Yin_R_A0346](Yin_R_A0346_v1.md#one-tree-defect) | Independent review of the one-defect tree criterion and rank-one unitaries for arbitrary free bases | [v1](Yin_R_A0346_v1.md) |
+| [Yin_R_A0347](Yin_R_A0347_v1.md#planar-returns) | Independent review of the planar contour and stationary return test | [v1](Yin_R_A0347_v1.md) |
+| [Yin_R_A0348](Yin_R_A0348_v1.md#hankel-crossings) | Independent review of the Hankel criterion, twisted realization and coefficient descent | [v1](Yin_R_A0348_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

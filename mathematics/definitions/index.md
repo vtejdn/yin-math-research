@@ -249,6 +249,14 @@ For the [Laurent rings and ideal multiplication](../claims/Yin_C_A0401_v1.md#sta
 The [one-variable comparison](../claims/Yin_C_A0401_v1.md#a-split-kernel-in-one-variable) uses the module and matrix properties on that page.
 The [source check](../audits/reviews/Yin_R_A0343_v1.md#source-coverage-and-limits) explains why clause (vi) is excluded.
 
+### Tree defects, crossing matrices and conditional expectations
+
+The [rooted tree and both fraction defects](../claims/Yin_C_A0404_v1.md#statement) use the identity action on the auxiliary coordinate.
+The [source comparison](../audits/literature/Lin00/Yin_U004.md#journal-comparison-and-the-basis-size) and [rank-one unitary family](../claims/Yin_C_A0404_v1.md#unitaries-with-a-rank-one-defect) specify the dependence on the cardinality of the free basis.
+The [Hankel blocks and finite module rank](../claims/Yin_C_A0406_v1.md#the-two-crossing-directions) use terminal words, with the [cyclic specialization](../claims/Yin_C_A0406_v1.md#cyclic-groups-and-finite-matrices) compared to [Imina and Saito, p. 77](../literature/pdf/IS94.pdf#page=3).
+The [first moment criterion](../claims/Yin_C_A0402_v1.md#first-moment-test) uses every central cut for an arbitrary finite tracial coefficient algebra.
+The [two tree models](../claims/Yin_C_A0402_v1.md#tree-tests), [one-dimensional first returns and orthogonal pair](../claims/Yin_C_A0403_v1.md#two-scalar-tests) and [planar contours](../claims/Yin_C_A0405_v1.md#the-local-permutation) specify different coordinates retained by their expectations.
+
 ### Group approximation, Hughes freeness and rational complexity
 
 | Concept and exact home | Source convention and use |

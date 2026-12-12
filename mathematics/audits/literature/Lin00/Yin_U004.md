@@ -45,7 +45,8 @@ Neither density of finite-support polynomials nor a directed union of finitely g
 
 The present unit therefore accepts the displayed bounded input at finite generator rank.
 The proof of Lin00's unbounded theorem may also be read conditionally on that input for a larger free group.
-No counterexample to the arbitrary-rank theorem is asserted, and the missing reduction is not silently treated as an established consequence of the finite-generator audit.
+That comparison left the unrestricted implication open at the time of the audit.
+The [later investigation of an infinite basis](#journal-comparison-and-the-basis-size) concerns exactly this boundary.
 The domain argument in U003 itself works for arbitrary sums once its summability condition and the bounded input are supplied.
 
 ## Affiliated-operator foundations and the trace step
@@ -126,6 +127,25 @@ A ResearchGate journal-PDF record was located but direct download returned HTTP 
 The usable Lin93 evidence came from the library scans; only that selected online source scope was inspected.
 Failed responses and rendering byproducts are not article artifacts.
 No author contact, source modification, formal verification or external human review occurred.
+
+## Journal comparison and the basis size
+
+On 2026-12-12 UTC the agent for Yin inspected the publisher's PDF text of the [journal version](https://doi.org/10.1006/jfan.1999.3526), printed pp. 117–119, alongside [arXiv v1, pp. 2–4](../../../literature/pdf/Lin00--arxiv-v1.pdf#page=2).
+On journal p. 117 the amplification allows finitely or infinitely many copies, and the free-group setting and the basis \(X\) are introduced without an explicit finiteness restriction there.
+Page 118 gives the two bounded fraction tests in Theorem 1.1 and asks immediately afterwards about sufficiency of the first one.
+Proposition 1.2 on pp. 118–119 gives the criterion on a subspace of finite codimension with the indicated domain convention.
+The preprint has the corresponding statements and question.
+No identity of the complete proofs in the two editions is asserted.
+The journal PDF was available for reading through the indexed publisher text, while a separate direct request returned an access page without a PDF.
+The retained local original is still arXiv v1.
+
+The proof of [Duchamp and Reutenauer, Proposition 5, p. 618](../../../literature/pdf/DR97.pdf#page=6) explicitly uses finiteness of \(X\).
+The [tree calculation](../../../claims/Yin_C_A0404_v1.md#statement) tests the two implications on the literal unrestricted reading using the rooted Cayley tree.
+The [rank-one construction and its domain check](../../../claims/Yin_C_A0404_v1.md#the-length-exponent-and-the-literature-boundary) distinguish the assertion with no restriction on the basis from the bounded intersection with the division closure.
+The [two graph spaces](../../../claims/Yin_C_A0404_v1.md#two-graph-subspaces) address the one-test question.
+The mathematical status and review of these arguments belong to the [selected claim assessment](../../../claims/Yin_C_A0404_v1.md#current-assessment).
+No claim is made about an implicit convention intended by the author.
+The older checks of the finite-generator argument and of the separate division-ring assertion are unchanged.
 
 ## Independent cross-review performed
 

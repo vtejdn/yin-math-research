@@ -21,6 +21,14 @@ author: Yin
 
 This main strategy owns spectral-resolvent boundary residues, Følner window-cut energy bounds, and formal recognizable radial resolvent limits ([L95](../ledger/Yin_L_A0095_v1.md#formal-noncommutative-rational-series-exploration) Proposition 3), coordinating the primitive return-word determinant substrategy [Yin_S_A0007](Yin_S_A0007.md#route).
 
+The [first moment theorem](../claims/Yin_C_A0402_v1.md#decision-reviewed-tree-tests) and [R344](../audits/reviews/Yin_R_A0344_v1.md#tree-tests) give a complete test for Laurent series with orthogonal initial and final supports over bounded operator coefficients.
+After conditional expectation the edge model violates it exactly at probability \(1/3\), and the vertex model violates it at every probability strictly between zero and one.
+The [scalar version](../claims/Yin_C_A0403_v1.md#decision-reviewed-cyclic-tests), independently checked in [R345](../audits/reviews/Yin_R_A0345_v1.md#cyclic-tests), uses the first return of one lazy walk and retains amenability.
+The [noncentral version](../claims/Yin_C_A0405_v1.md#decision-reviewed-planar-returns), independently checked in [R347](../audits/reviews/Yin_R_A0347_v1.md#planar-returns), keeps the obstruction even when almost surely all the underlying permutation orbits are finite.
+The needed preservation of membership concerns the specified conditional expectations.
+The central two-variable example in (5) of the scalar version excludes a general preservation theorem even with trivial input group.
+The [Hankel criterion](../claims/Yin_C_A0406_v1.md#decision-reviewed-hankel-crossings) and [R348](../audits/reviews/Yin_R_A0348_v1.md#hankel-crossings) allow one to test that larger ring directly on arbitrary matrices.
+
 The [finite-support calculation](../claims/Yin_C_A0400_v1.md#decision-reviewed-controlled-trace) and [independent review](../audits/reviews/Yin_R_A0342_v1.md#controlled-trace) show that a kernel projection with finite support in a torsion-free direct factor has trace in the rank group of the coefficient group, for matrices over the indicated finite group algebra with regular coefficients.
 Finite-window compression recovers the projection coefficients and the additive commutator identity evaluates the trace by augmentation.
 For an arbitrary regular-closure projection even support at the identity of the second factor is insufficient when the coefficient group has torsion.

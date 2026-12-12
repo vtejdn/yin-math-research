@@ -22,6 +22,12 @@ author: Yin
 
 This main strategy governs scalar group-ring zero-divisor and square-zero analysis via triple-commutator normality (\(\operatorname{ad}_D^3(D^*)=0\Rightarrow[D,D^*]=0\), [C095](../claims/Yin_C_A0095_v1.md#statement)) together with the torsion-free amenable equivalence `A0001` \(\iff\) `A0002` (\(\Rightarrow\) `A0003`), keeping a clear boundary from Bass--Serre subgroup extensions ([Yin_S_A0002](Yin_S_A0002.md#route)) and non-amenable affiliated finite-rank commutator descent ([Yin_S_A0013](Yin_S_A0013.md#route)).
 
+The [central scalar test](../claims/Yin_C_A0403_v1.md#decision-reviewed-cyclic-tests), independently reviewed in [R345](../audits/reviews/Yin_R_A0345_v1.md#cyclic-tests), uses an actual group-ring input and an absolutely summable resolvent for any finite zero product.
+In (3) the limiting crossing rank per height equals twice the smaller support trace of the two positive inputs.
+It is enough to prevent this strictly positive growth for the indicated orthogonal pair over a wreath product with one central variable.
+The necessity of a uniform bound under the stated closure condition does not give that condition.
+This calculation preserves amenability and the fixed input group, except when changing the coefficient test to signed inputs by passage to direct powers.
+
 The [two-variable calculation](../claims/Yin_C_A0401_v1.md#decision-reviewed-laurent-ideals), independently inspected in [R343](../audits/reviews/Yin_R_A0343_v1.md#whole-finding), turns any nonzero square-zero scalar in a fixed group algebra into two nonflat principal ideals over the product with \(\mathbb Z^2\).
 A tensor killed by multiplication has central annihilator exactly \((z-1,w-1)\) in the three-position instance.
 The signed version can require a change of group and uses free products.
