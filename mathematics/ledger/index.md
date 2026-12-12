@@ -98,7 +98,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_L_A0091](Yin_L_A0091_v1.md) | A single Gram presentation of known rational kernel recovery and its limits | [v1](Yin_L_A0091_v1.md) |
 | [Yin_L_A0092](Yin_L_A0092_v1.md) | Class-balanced support selection and a failed isospectral test | [v1](Yin_L_A0092_v1.md) |
 | [Yin_L_A0093](Yin_L_A0093_v1.md) | Canonical coefficient information and limits of free-extension kernel descent | [v1](Yin_L_A0093_v1.md) |
-| [Yin_L_A0094](Yin_L_A0094_v1.md) | Semifir comparison, bounded diffuse-unitary layer linearization, and amenable C*-assembly spectral connectedness | [v1](Yin_L_A0094_v1.md) |
+| [Yin_L_A0094](Yin_L_A0094_v2.md#scope-of-the-correction) | Semifir comparison, inverse layers and amenable spectral connectedness, with the corrected countability reduction | [v1](Yin_L_A0094_v1.md), [v2](Yin_L_A0094_v2.md) |
 | [Yin_L_A0095](Yin_L_A0095_v1.md) | Amenable F0003-F0004 closure boundaries, quasi-idempotent barriers, and formal noncommutative rational series | [v1](Yin_L_A0095_v1.md) |
 | [Yin_L_A0096](Yin_L_A0096_v1.md) | Right-commutator output-rank spectrum and Schatten-compact ideal relaxations | [v1](Yin_L_A0096_v1.md) |
 | [Yin_L_F0001](Yin_L_F0001_v1.md) | Original normal polynomial-domain contract comparison | [v1](Yin_L_F0001_v1.md) |

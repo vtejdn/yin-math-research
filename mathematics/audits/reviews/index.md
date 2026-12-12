@@ -289,7 +289,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0300](Yin_R_A0300_v1.md#whole-finding) | Independent review of the affine Serre frequency argument | [v1](Yin_R_A0300_v1.md) |
 | [Yin_R_A0301](Yin_R_A0301_v1.md#whole-argument) | Independent review of the non-dyadic lamp projection | [v1](Yin_R_A0301_v1.md) |
 | [Yin_R_A0302](Yin_R_A0302_v2.md#whole-finding) | Independent review of infinite square-zero current orbits | [v1](Yin_R_A0302_v1.md), [v2](Yin_R_A0302_v2.md) |
-| [Yin_R_A0304](Yin_R_A0304_v6.md#ambient-automorphism-hnn-finding) | Independent review of ambient-automorphism HNN groups through their normal line kernels | [v1](Yin_R_A0304_v1.md), [v2](Yin_R_A0304_v2.md), [v3](Yin_R_A0304_v3.md), [v4](Yin_R_A0304_v4.md), [v5](Yin_R_A0304_v5.md), [v6](Yin_R_A0304_v6.md) |
+| [Yin_R_A0304](Yin_R_A0304_v8.md#whole-finding) | Independent review of graph groups over a sofic group and restricted permutation products | [v1](Yin_R_A0304_v1.md), [v2](Yin_R_A0304_v2.md), [v3](Yin_R_A0304_v3.md), [v4](Yin_R_A0304_v4.md), [v5](Yin_R_A0304_v5.md), [v6](Yin_R_A0304_v6.md), [v7](Yin_R_A0304_v7.md), [v8](Yin_R_A0304_v8.md) |
 | [Yin_R_A0305](Yin_R_A0305_v1.md#whole-finding) | Independent review of support rigidity and finite current orbits | [v1](Yin_R_A0305_v1.md) |
 | [Yin_R_A0308](Yin_R_A0308_v1.md#support-theorem) | Ope26g: complete support proof and torsion-free consequences | [v1](Yin_R_A0308_v1.md) |
 | [Yin_R_A0309](Yin_R_A0309_v1.md#whole-argument) | Independent review of endpoint recovery and matrix self-similarity | [v1](Yin_R_A0309_v1.md) |
@@ -312,8 +312,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0327](Yin_R_A0327_v1.md#whole-common-subgroup-finding) | Independent review of unbounded cyclic descent through a common subgroup | [v1](Yin_R_A0327_v1.md) |
 | [Yin_R_A0328](Yin_R_A0328_v1.md#whole-two-transvection-finding) | Independent review of two-root and two-transvection affiliated descent | [v1](Yin_R_A0328_v1.md) |
 | [Yin_R_A0329](Yin_R_A0329_v1.md#whole-three-transvection-finding) | Independent review of the three-transvection separation boundary | [v1](Yin_R_A0329_v1.md) |
-| [Yin_R_A0330](Yin_R_A0330_v1.md#whole-finding) | Independent review of centralizers, unique roots and three-label collisions | [v1](Yin_R_A0330_v1.md) |
+| [Yin_R_A0330](Yin_R_A0330_v2.md#whole-finding) | Independent reviews of power maps, repeated squares and the simultaneous product and conjugacy tests | [v1](Yin_R_A0330_v1.md), [v2](Yin_R_A0330_v2.md) |
 | [Yin_R_A0332](Yin_R_A0332_v1.md#pauli-fiber-finding) | Independent whole-proof findings for the exact Pauli-fiber elimination and the 16/45 positive-reference gap | [v1](Yin_R_A0332_v1.md) |
+| [Yin_R_A0333](Yin_R_A0333_v1.md#whole-finding) | Independent review of finite quotient components and unrestricted cyclic coefficients | [v1](Yin_R_A0333_v1.md) |
+| [Yin_R_A0334](Yin_R_A0334_v1.md#finding) | Independent review of strong Atiyah for finite permutation actions | [v1](Yin_R_A0334_v1.md) |
+| [Yin_R_A0335](Yin_R_A0335_v1.md#whole-finding) | Independent review of three-term annihilators and two regular rank estimates in Gardam’s group | [v1](Yin_R_A0335_v1.md) |
+| [Yin_R_A0336](Yin_R_A0336_v1.md#whole-proof-finding) | Independent review of the conditional band trace and the finite annihilator criterion | [v1](Yin_R_A0336_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

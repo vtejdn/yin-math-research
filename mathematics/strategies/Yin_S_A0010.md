@@ -16,15 +16,25 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test four-label conjugate-mate and diagonal-collision configurations via abelian centralizers on fixed torsion-free groups, and exploit the amenable C*-assembly quarter-norm barrier against Mahler logarithmic trace decay. |
+| priority | Test whether tensor evaluations can obstruct zero products on unbounded supports after both character sums vanish. Retain the separate amenable spectral test. |
 
 ## Current allocation
 
 This main strategy governs scalar group-ring zero-divisor and square-zero analysis via triple-commutator normality (\(\operatorname{ad}_D^3(D^*)=0\Rightarrow[D,D^*]=0\), [C095](../claims/Yin_C_A0095_v1.md#statement)) together with the torsion-free amenable equivalence `A0001` \(\iff\) `A0002` (\(\Rightarrow\) `A0003`), keeping a clear boundary from Bass--Serre subgroup extensions ([Yin_S_A0002](Yin_S_A0002.md#route)) and non-amenable affiliated finite-rank commutator descent ([Yin_S_A0013](Yin_S_A0013.md#route)).
+
+The [three-term theorem](../claims/Yin_C_A0110_v9.md#decision-reviewed-tensor-triples), independently reviewed in [R335](../audits/reviews/Yin_R_A0335_v1.md#whole-finding), excludes every finite left or right annihilator of a nonzero scalar on at most three elements of Gardam's group in characteristics zero and two.
+The opposite support is unrestricted.
+For complex triples distinguished by either \(d\) or \(\psi\), the actual regular rank is one.
+When both characters are constant the tensor and dual norm equations exclude finite annihilators, with no full-rank conclusion in general.
+For arbitrary complex nilpotents the [class sums](../claims/Yin_C_A0383_v1.md#statement) already force vanishing on every joint character fiber.
+The two cyclic rank bounds then supply no positive lower bound.
+The next discrimination is whether the tensor method gives a rank above one half on an actual square-zero candidate beyond the character tests.
+If independent parameter choices only separate group elements without controlling the rank of their sum, defer that method.
+
 Across torsion-free amenable groups, any failure of `A0001` or of finite group-ring rational-kernel exhaustion in `A0003` ([C001 v2](../claims/Yin_C_A0001_v2.md#finite-scalar-descent-and-a-complete-conditional-kernel-witness), [C161](../claims/Yin_C_A0161_v1.md#statement), [C164](../claims/Yin_C_A0164_v1.md#statement)) produces a nonzero algebraic square-zero element \(D\in\mathcal O_K[G]\) (\(D^2=0\)).
 On torsion-free amenable groups, [L94](../ledger/Yin_L_A0094_v1.md#bounded-gate-collapse-and-amenable-spectral-connectedness) and [L95](../ledger/Yin_L_A0095_v1.md#f0003-f0004-amenable-boundaries-and-quasi-idempotent-barrier) establish that \(\mathcal D_{\mathrm{bdd}}(G)=\operatorname{Div}_{C^*_r(G)}(\mathbb CG)\subseteq C^*_r(G)\) contains no nontrivial idempotents, \(\operatorname{dist}_{\|\cdot\|}(p,C^*_r(G))=\tfrac{1}{2}\) for every nontrivial projection \(p\in\mathcal N(G)\), and \(\sigma(D^*D)=[0,\|D\|^2]\) (with \(\operatorname{cap}(\sigma(D^*D))>2\) for \(0\ne D\in\mathbb Z[G]\), while universal `F0003` bounded-closure equality and `F0004` \(L^2\)-boundedness fail whenever \(\mathbb Z^2\) or \(\mathbb Z^5\le G\)).
 Moreover, for any hypothetical algebraic zero divisor \(0\ne a\in\overline{\mathbb Q}G\) on a torsion-free amenable group, [L95](../ledger/Yin_L_A0095_v1.md#formal-noncommutative-rational-series-exploration) Proposition 3(2) constructs an operator-convergent recognizable series curve \(y_r=\pi(T_r)=\varepsilon_r(\varepsilon_r+a^*a)^{-1}\in\mathcal D_{\mathrm{bdd}}(G)_+\) locked between the \(C^*\)-assembly barrier \(\|y_r-y_r^2\|_{C^*_r(G)}\equiv\tfrac{1}{4}\) near \(r=1\) and the Mahler determinant trace decay \(\tau(y_r-y_r^2)=O(1/|\log(1-r)|)\to 0\) of [C347 v7](../claims/Yin_C_A0347_v7.md#statement), while Proposition 4(1) excludes recognizable geodesic formal series for nontrivial projections on all torsion-free groups of subexponential growth.
-Positive-characteristic product-table lifting and direct-power support filters remain separately organized in the paused reserve [Yin_S_A0009](Yin_S_A0009.md#route), and general Følner window-cut and Cauchy-residue bounds remain in the paused reserve [Yin_S_A0006](Yin_S_A0006.md#route).
+Positive-characteristic product-table lifting and direct-power support filters remain separately organized in the paused reserve [Yin_S_A0009](Yin_S_A0009.md#route), and general Følner window-cut and Cauchy-residue bounds remain deferred within [Yin_S_A0006](Yin_S_A0006.md#route).
 
 The [nilpotent class-trace and matching theorem](../claims/Yin_C_A0383_v1.md#decision-reviewed-class-trace-matching), independently checked in [R317](../audits/reviews/Yin_R_A0317_v1.md#whole-finding), supplies an actual group-basis constraint without an NK1 or Farrell--Jones premise.
 Bass's linear-group mechanism makes every conjugacy-class coefficient sum of a complex nilpotent vanish.
@@ -51,16 +61,18 @@ The [class-balanced support comparison](../ledger/Yin_L_A0092_v1.md#allocation-c
 Its isospectral four-word family passes the class equations but has sixteen distinct ordered products, so diagonal coefficients already exclude a nonzero square-zero solution.
 The complete finite table and reproduction command are retained there, together with the development calculation that higher-current class traces are automatic commutator identities.
 These new comparisons are not independently reviewed Claim inputs.
-The next discriminating question is whether the actual group admits a finite nonempty support with explicit conjugate mates and a second representation of every diagonal product, or whether a structural argument excludes such configurations.
-Only supplied group-word certificates or a justified structural proof can answer that question; no general conjugacy oracle or unexplained larger word ball is selected.
+The [new construction](../claims/Yin_C_A0390_v2.md#statement) tests the proposed conjugate-mate and repeated-square screen on an actual support.
 The torsion-free Klein-bottle control shows that such a surviving configuration need not be a zero divisor, so this proposed screen is not identified with the original domain question.
 The [centralizer and unique-root theorem](../claims/Yin_C_A0390_v1.md#decision-reviewed-roots-and-collisions), independently checked in [R330](../audits/reviews/Yin_R_A0330_v1.md#whole-finding), now supplies an actual-group constraint beyond that control.
 Every nontrivial group centralizer is abelian: the degree-three reduced norm eliminates the possible projective commutation scalar, and the ordinary centralizer is a cubic field.
 Together with the established torsion-freeness this makes every nonzero power map injective.
 The exact three-label orientation argument then excludes every diagonal-collision certificate of size at most three, without using the conjugate-mate condition.
 The older C19 theorem already excluded square-zero coefficients on that support size; the new progress is the group structure and coefficient-free configuration exclusion, not another small coefficient result.
-The first remaining cardinality is four, with conjugacy blocks of size four or two plus two and each square represented by two different other labels.
-No four-label realization, classification or new coefficient system is yet selected.
+The [four-label theorem](../claims/Yin_C_A0390_v2.md#decision-reviewed-square-supports), independently checked in [R330 v2](../audits/reviews/Yin_R_A0330_v2.md#whole-finding), proves that every nonempty support of at most four elements contains a square with just one ordered factorization.
+In the same group there is a support of \(476\) elements on which every product repeats and every label has a distinct conjugate in the support.
+Each proper nonempty subset has a singleton product.
+The original \(17\)-by-\(28\) rectangle still forbids a nonzero square-zero coefficient vector on the full support over every field.
+Retire deletion based solely on these two tests and retain the coefficient equations on the full set of ordered product fibers.
 
 The [complete Laurent theorem](../claims/Yin_C_A0095_v10.md#decision-reviewed-full-laurent-family), independently checked in [R298](../audits/reviews/Yin_R_A0298_v1.md#whole-finding), proves
 \(\operatorname{ad}_{P(c)+W}^3((P(c)+W)^*)=0\Rightarrow[P(c)+W,(P(c)+W)^*]=0\)
@@ -130,7 +142,7 @@ The entire group has a faithful nine-dimensional representation in characteristi
 Thus a shear-word search inside that group is excluded before any support enumeration.
 Any use of this source for characteristic transfer requires a different verified actual tuple, a narrow factorization and its post-amplification collected-support bounds; no such extraction from an arbitrary square-zero witness is known here.
 The [scaling HNN comparison](../ledger/Yin_L_A0088_v2.md#abstract-division), independently checked in [R313 v2](../audits/reviews/Yin_R_A0313_v2.md#positive-comparison-finding), also excludes that newly tested group from zero-divisor searching: FSP26 already embeds its entire complex group algebra in an abstract division ring.
-Its unresolved canonical matrix ranks belong to A0001, and its failure of residually finite image separation does not reopen its settled scalar domain question.
+The [scaling theorem](../claims/Yin_C_A0377_v7.md#decision-reviewed-auxiliary-quotient) now also proves integrality of all its canonical complex matrix ranks, even though its finite quotients miss a nontrivial word.
 The possible finite-orbit extension to general cubic solutions still needs its own representation-to-projection proof and is not required for the current square-zero reduction.
 No new trace assertion about inverse-closure projective classes is available from the source theorem.
 The [characteristic-transfer route](Yin_S_A0009.md#current-allocation) remains deferred until a new actual-image input or verified collected source tuple is available.

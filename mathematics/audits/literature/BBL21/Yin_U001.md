@@ -94,6 +94,18 @@ The theorem's existence of boundary values in this base does not put those value
 Nor does it make the trace of an arbitrary base support projection an integer under the unnormalized matrix trace.
 The [A0001 feasibility record](../../../ledger/Yin_L_A0013_v1.md) retains these separate restrictions and an actual group-ring example where the expected kernel has full support and nonclosed range.
 
+### Trace calculation in the preprint
+
+The 12 December 2026 check of [arXiv v2, pp. 6–8](../../../literature/pdf/BBL21--arxiv-v2.pdf#page=6) covers the step from Theorem 3.2(iv)–(v) to the trace assertion in Theorem 3.5(vii).
+The second display of Remark 3.3 on p. 7 prints \(X_2-\beta_2\) in its second kernel.
+The preceding identity with \(j=2\) uses \(X_2-b_2\), as does Theorem 3.2(iv).
+The intended trace consequence follows directly with that latter kernel.
+Indeed, for \(e_j=\ker((X_j-b_j)\beta_j^{-1/2})\), the map \(\beta_j^{1/2}\) takes the range of \(p_j=\ker(X_j-b_j)\) bijectively onto the range of \(e_j\).
+Polar decomposition gives \(\tau(p_j)=\tau(e_j)\).
+Part (iv) therefore gives \(\tau(p_j)=\tau(\beta_j E_B(p))\), and summing by (v) gives \(1+\tau(p)\).
+The outer exponents in the trace display on p. 8 are \(1/2\) and \(-1/2\), as confirmed in the rendered page.
+This check concerns the specified preprint passages and does not compare the published text.
+
 ### Cauchy boundary recovery
 
 On 2026-11-11 a development helper checked Lemmas 2.1 and 2.3 in the matching arXiv v2 primary text for the Cauchy-transform exploration in [L_A0015](../../../ledger/Yin_L_A0015_v1.md#boundary-residues-and-reciprocal-slopes).

@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the rank-one right-commutator criterion against its three coupled obstructions via two prioritized entry points: joint scaling-HNN Bass--Serre bimodule-derivation spectral cutoffs on the zero-gap denominator (coordinated with S_A0002) and canonical group-comultiplication plus Mahler near-zero spectral decay controls; coordinate the paused layer-linearization subroute. |
+| priority | Test group comultiplication and spectral decay against exact finite tensor rank for the general rank-one commutator criterion. The scaling HNN instance is settled by C377 v7. |
 
 ## Current allocation
 
@@ -29,21 +29,19 @@ First, by [C140](../claims/Yin_C_A0140_v1.md#statement) and [C389](../claims/Yin
 Second, in \(\partial_S K=cqP_e pc\), the expression-dependent witness rank \(\sum_{g\in S}\kappa_g\ge2\) (paired total rank at least four in [C157 v2](../claims/Yin_C_A0157_v2.md#statement)) escapes the three-term endpoint-intersection regime of [C189](../claims/Yin_C_A0189_v1.md#statement) and [C193 v8](../claims/Yin_C_A0193_v8.md#statement), while clearing unbounded corners by the positive injective contraction \(c\in\mathcal N(G)\) with \(0\in\sigma(c)\) destroys finite group-ring coset support ([C373 v2](../claims/Yin_C_A0373_v2.md#statement)), forfeits the identity endpoint \(1\), and prevents finite scalar row elimination ([L81 v2](../ledger/Yin_L_A0081_v2.md#scope-and-conclusion)).
 Third, nontrivial group relations create an infinite-dimensional relator-cycle kernel \(\ker\partial_S\) ([C131](../claims/Yin_C_A0131_v1.md#the-cycle-of-a-relator)), ruling out coordinate dual systems \([X_j,D_i]=\delta_{ij}P_e\) on \(\mathbb CG\delta_e\) and absorbing finite-window trace pairings modulo \(\ker\partial_S\).
 
-Work under this strategy is prioritized around two concrete discriminating entry points designed to couple canonical-basis rigidity, zero-gap denominator control on \(c\), and quotienting of \(\ker\partial_S\):
+The [integral rank theorem for the scaling HNN group](../claims/Yin_C_A0377_v7.md#decision-reviewed-auxiliary-quotient) and [unrestricted cyclic extraction](../claims/Yin_C_A0382_v8.md#statement) resolve the two targets of the earlier Bass--Serre test on that group.
+There is no nontrivial kernel projection of a scalar in its division closure on which to test the proposed cutoff.
+This branch is deferred until an uncovered group is supplied.
+The [restriction](../audits/literature/PT11/Yin_U001.md#applicability-boundary-for-scaling-hnn) and [covariance](../audits/literature/Shl00/Yin_U001.md#relative-free-entropy-and-applicability-boundaries) calculations retain their original scope.
 
-1. Joint scaling-HNN Bass--Serre bimodule-derivation and spectral-cutoff test (coordinated with [Yin_S_A0002](Yin_S_A0002.md#current-allocation)):
-   on \(G_{\mathrm{sc}}=\langle V,t\mid t^{-1}bt=b^2\rangle\) over \(V=\Gamma(3)\), pair \(\partial_S K=cqP_e pc\) with the Bass--Serre amalgamated bimodule derivation into \(U_{G_{\mathrm{sc}}}\otimes_{U_{\langle b\rangle}}U_{G_{\mathrm{sc}}}\), which bypasses the untwisted \(q\)-normal cohomology injectivity of [PT11-U001](../audits/literature/PT11/Yin_U001.md#applicability-boundary-for-scaling-hnn) and annihilates the scaling relator cycles in \(\ker\partial_S\),
-   then test whether spectral cutoffs \(\mathbf1_{[\varepsilon,1]}(c)\) control the stable-letter derivation defect as \(\varepsilon\downarrow0\) and link to the fixed three-label cyclic extraction test of [C382 v7](../claims/Yin_C_A0382_v7.md#decision-reviewed-three-transvection-boundary).
-2. Canonical group comultiplication and Mahler near-zero spectral-decay test:
-   on general or sofic finitely generated torsion-free groups, couple \(\partial_S K=cqP_e pc\) with canonical-basis invariants absent in [C140](../claims/Yin_C_A0140_v1.md#statement)---specifically the canonical comultiplication \(\Delta_G:\mathcal N(G)\to\mathcal N(G)\bar\otimes\mathcal N(G)\), \(\Delta_G(\lambda_g)=\lambda_g\otimes\lambda_g\), used as a two-leg structural constraint on the rank-one commutator output rather than a positive Fourier-multiplier slice obstructed by [L80](../ledger/Yin_L_A0080_v1.md#a-positive-rational-density-on-the-two-torus),
-   combined with punctured logarithmic Fuglede--Kadison determinant control ([C347 v7](../claims/Yin_C_A0347_v7.md#statement)) on the near-zero spectral tail of \(c=(1+\sum_{g,j}(e_{gj}e_{gj}^*+f_{gj}^*f_{gj}))^{-1/2}\)---to test whether near-zero spectral decay precludes \(q\otimes_{D_G}p=0\) for \(0<p<1\).
+The remaining direct test uses canonical group comultiplication and near-zero spectral decay.
+On general or sofic finitely generated torsion-free groups, couple \(\partial_S K=cqP_e pc\) with canonical-basis invariants absent in [C140](../claims/Yin_C_A0140_v1.md#statement)---specifically the canonical comultiplication \(\Delta_G:\mathcal N(G)\to\mathcal N(G)\bar\otimes\mathcal N(G)\), \(\Delta_G(\lambda_g)=\lambda_g\otimes\lambda_g\), used as a two-leg structural constraint on the rank-one commutator output rather than a positive Fourier-multiplier slice obstructed by [L80](../ledger/Yin_L_A0080_v1.md#a-positive-rational-density-on-the-two-torus),
+combined with punctured logarithmic Fuglede--Kadison determinant control ([C347 v7](../claims/Yin_C_A0347_v7.md#statement)) on the near-zero spectral tail of \(c=(1+\sum_{g,j}(e_{gj}e_{gj}^*+f_{gj}^*f_{gj}))^{-1/2}\)---to test whether near-zero spectral decay precludes \(q\otimes_{D_G}p=0\) for \(0<p<1\).
 
-Continue the first entry point if the Bass--Serre \(t\)-derivation defect under \(\mathbf1_{[\varepsilon,1]}(c)\) either vanishes in the limit or reduces to cyclic-edge rationality on \(G_{\mathrm{sc}}\).
-Redirect if the singular covariance of \(t+t^*\) over \(\mathcal N(\langle b\rangle)\) ([Shl00-U001](../audits/literature/Shl00/Yin_U001.md#relative-free-entropy-and-applicability-boundaries)) absorbs the cutoff estimate without constraining \(p\).
-Continue the second entry point if pairing \(\Delta_G\) with logarithmic-determinant tail decay constrains the orthogonal support corners \(p,q\) beyond single-leg multiplier slices.
+Continue this investigation if pairing \(\Delta_G\) with logarithmic-determinant tail decay constrains the orthogonal support corners \(p,q\) beyond single-leg multiplier slices.
 Pause and reassess toward countermodel localization if the two-leg identity factors solely through already obstructed finite-moment windows.
 By [L96](../ledger/Yin_L_A0096_v1.md#standing-setup-and-output-rank-spectrum), output rank one is the sole gap in the finite-rank output spectrum \(\{0\}\cup\mathbb Z_{\ge 2}\) separating division rings from zero-divisor splitting, whereas relaxing witness tuples from \(\mathcal F(\ell^2(G))\) even to \(\bigcap_{0<r<\infty}\mathcal S_r(\ell^2(G))\subset\mathcal S_1(\ell^2(G))\) allows the zero-gap outer regularizer \(c\) to smooth nonrational measurable projections into rank-one outputs ([L96](../ledger/Yin_L_A0096_v1.md#schatten-and-compact-relaxations), which also classifies \(P_e\in\partial_S(\mathcal S_p^d)\) and the \(\Delta-1\) harmonic \(\mathcal S_2\)-cycle excess).
-Both entry points must therefore preserve exact finite algebraic tensor rank rather than pass to Schatten or compact completions of \(\partial_S\).
+Any such test must preserve the finite algebraic tensor condition.
 
 The completed finite-rank criterion and the [finite complex rank test](../claims/Yin_C_A0171_v1.md#statement) remain established tools.
 The subgroup-fraction investigation starts from [C193 v1](../claims/Yin_C_A0193_v1.md#statement); its latest module-condition comparison identifies the same unresolved common-kernel obstruction.

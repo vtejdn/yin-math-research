@@ -14,16 +14,25 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Reserve for a kernel-specific cut estimate that does not force a spectral gap, or an independently justified finite projective extraction; coordinate the return-word determinant subroute S_A0007 while active amenable zero-divisor pinching proceeds in S_A0010. |
+| disposition | active |
+| priority | Test exact finite annihilators of the original matrix band. Keep the general cut estimates and the return-word route in reserve. |
 
 ## Current allocation
 
-This reserve main strategy owns spectral-resolvent boundary residues, Følner window-cut energy bounds, and formal recognizable radial resolvent limits ([L95](../ledger/Yin_L_A0095_v1.md#formal-noncommutative-rational-series-exploration) Proposition 3), coordinating the primitive return-word determinant substrategy [Yin_S_A0007](Yin_S_A0007.md#route).
+This main strategy owns spectral-resolvent boundary residues, Følner window-cut energy bounds, and formal recognizable radial resolvent limits ([L95](../ledger/Yin_L_A0095_v1.md#formal-noncommutative-rational-series-exploration) Proposition 3), coordinating the primitive return-word determinant substrategy [Yin_S_A0007](Yin_S_A0007.md#route).
+
+On 2026-12-12 the [separated band calculation](../claims/Yin_C_A0394_v1.md#decision-reviewed-band-comparison), independently checked in [R336](../audits/reviews/Yin_R_A0336_v1.md#whole-proof-finding), gave a specific projective input to this route.
+Assuming the indicated preprint construction and estimates, the matrix projection \(p_0\) has trace \((n!)^2q^{-n-1}/(2n+1)!\).
+Its free scalar compression has no nonzero finite annihilator on either side, even in a larger group.
+Test the uncompressed matrix by finding exact rows killing it whose stack has rank greater than \(N-1\), equivalently a finite compression with \(d_F<1\).
+This would give an actual group-ring kernel of noninteger trace upon verification of the construction and torsion-freeness.
+The argument uses no finite-generation assertion about general reduced-algebra elements, as explained in the [countability correction](../ledger/Yin_L_A0094_v2.md#scope-of-the-correction).
+Neither approximation in norm nor adding independent free variables to a single diffuse approximant addresses this requirement.
+A proof that its finite annihilators are too small would retire this particular test.
 On torsion-free amenable groups, active exploitation of the \(C^*\)-assembly quarter-norm barrier \(\|y_r-y_r^2\|_{C^*_r(G)}\equiv\tfrac{1}{4}\) against Mahler logarithmic trace decay now proceeds in [Yin_S_A0010](Yin_S_A0010.md#route), while [L95](../ledger/Yin_L_A0095_v1.md#f0003-f0004-amenable-boundaries-and-quasi-idempotent-barrier) Proposition 1 rules out universal `F0003` bounded-closure equality and `F0004` \(L^2\)-boundedness once \(\mathbb Z^2\) or \(\mathbb Z^5\le G\).
 Independent investment in general window-cut bounds here remains deferred because the phase-sensitive upper bound still lacks the step that would exclude the atom.
 The [retained obstructions](#current-structural-boundary) rule out replacing that step by local-gap coercivity, relative commutator domination or normalized boundary convergence.
-Resume when a concrete kernel-specific estimate or projective construction has a testable implication for the original kernel and survives those obstructions.
+Resume general window-cut work when a concrete kernel-specific estimate has a testable implication for the original kernel and survives those obstructions.
 The formulas remain available to a selected input in the main route; a new equivalent atom criterion alone does not reopen this campaign.
 
 ## Current structural boundary
