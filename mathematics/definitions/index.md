@@ -231,6 +231,15 @@ The [projection filtration and agreement for an inclusion](../claims/Yin_C_A0399
 For the general convention see [Cornut, §2.4](../literature/pdf/Cor18.pdf#page=16).
 The condition [\(P(G)\)](../claims/Yin_C_A0399_v2.md#ranks-and-filtrations) uses all subgroups and the actual division closures.
 The [classes \(\mathcal T\) and \(\mathcal Q\)](../claims/Yin_C_A0399_v2.md#the-classes-of-groups) distinguish the two sets of operations used for iterating the graph theorem.
+The [quotient classes \(\mathcal Q^+\) and \(\mathcal R\)](../claims/Yin_C_A0399_v3.md#two-classes-of-quotients) allow extensions and distinguish the two hypotheses for rank and agreement.
+The [rank group \(\Lambda(J)\), its denominator and the regular ring filtration](../claims/Yin_C_A0399_v4.md#rings-rank-groups-and-filtrations) enter the [class \(\mathcal B\)](../claims/Yin_C_A0399_v4.md#an-iteration-and-its-consequences).
+At a separable incidence the [intersection ring \(E_A(C)\)](../claims/Yin_C_A0382_v9.md#intersection-and-agreement) supplies a possibly different coefficient choice.
+
+### Subgroups and cyclic actions
+
+The [almost malnormal condition](../claims/Yin_C_A0036_v2.md#statement) is used both in the ambient group and modulo a specified central subgroup.
+The [countably generated integral Heisenberg group \(N\) and family \(\mathcal A\)](../claims/Yin_C_A0248_v4.md#a-fixed-group-and-its-actions) fix the kernel in the cyclic action test.
+For the comparison using involutory generators see [Erschler and Zheng, Example 3.1](../literature/pdf/EZ20.pdf#page=16).
 
 ### Group approximation, Hughes freeness and rational complexity
 

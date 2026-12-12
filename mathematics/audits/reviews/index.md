@@ -64,7 +64,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0064](Yin_R_A0064_v1.md#whole-argument-finding) | Boundary supports and Newton polygons in the coefficient variety | [v1](Yin_R_A0064_v1.md) |
 | [Yin_R_A0065](Yin_R_A0065_v1.md#whole-argument-finding) | Finite tests for exclusion of two half ranks | [v1](Yin_R_A0065_v1.md) |
 | [Yin_R_A0066](Yin_R_A0066_v1.md#whole-argument-finding) | Coupled fibers in exterior thickenings of the Nielsen–Soelberg table | [v1](Yin_R_A0066_v1.md) |
-| [Yin_R_A0067](Yin_R_A0067_v1.md#whole-argument-finding) | A homogeneous unit and a prime denominator in a cyclic extension | [v1](Yin_R_A0067_v1.md) |
+| [Yin_R_A0067](Yin_R_A0067_v2.md#whole-finding) | Independent reviews of prime-index witnesses, central roots and conjugation in finite extensions | [v1](Yin_R_A0067_v1.md), [v2](Yin_R_A0067_v2.md) |
 | [Yin_R_A0068](Yin_R_A0068_v1.md#whole-argument-finding) | An index-two character, analytic rank and the second Schur coefficient | [v1](Yin_R_A0068_v1.md) |
 | [Yin_R_A0069](Yin_R_A0069_v1.md#whole-argument-finding) | Binary incidence obstructions and lifting a fixed zero product | [v1](Yin_R_A0069_v1.md) |
 | [Yin_R_A0070](Yin_R_A0070_v3.md#whole-finding) | Independent reviews of marked-point lifting, fixed-factor precision and modular kernel counts | [v1](Yin_R_A0070_v1.md), [v2](Yin_R_A0070_v2.md), [v3](Yin_R_A0070_v3.md) |
@@ -195,7 +195,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0198](Yin_R_A0198_v1.md#the-uniform-gap-and-solvable-quotients-at-order-26) | Exceptional markings and the uniform order-26 gap | [v1](Yin_R_A0198_v1.md) |
 | [Yin_R_A0199](Yin_R_A0199_v1.md#single-translations-of-a-half-trace-kernel) | Original-group Gram tests and single translations of half kernels | [v1](Yin_R_A0199_v1.md) |
 | [Yin_R_A0200](Yin_R_A0200_v1.md#independent-verification-of-the-four-results) | Rational rank denominators and the order-24 four-site transfer | [v1](Yin_R_A0200_v1.md) |
-| [Yin_R_A0201](Yin_R_A0201_v3.md#scalar-dichotomy) | Independent reviews of matrix nullities and scalar dimensions with signed finite annihilators | [v1](Yin_R_A0201_v1.md), [v2](Yin_R_A0201_v2.md), [v3](Yin_R_A0201_v3.md) |
+| [Yin_R_A0201](Yin_R_A0201_v4.md#fixed-nilpotent-kernel) | Independent reviews of ranges of nullities, finite annihilators and the fixed nilpotent kernel | [v1](Yin_R_A0201_v1.md), [v2](Yin_R_A0201_v2.md), [v3](Yin_R_A0201_v3.md), [v4](Yin_R_A0201_v4.md) |
 | [Yin_R_A0202](Yin_R_A0202_v1.md#the-remaining-primes-and-path-frequencies) | Singular transfers, finite commutator quotients and cyclic denominators at order 24 | [v1](Yin_R_A0202_v1.md) |
 | [Yin_R_A0203](Yin_R_A0203_v1.md#sizes-of-corners-in-a-factor) | Local commutator equations and same-group rank comparisons | [v1](Yin_R_A0203_v1.md) |
 | [Yin_R_A0205](Yin_R_A0205_v1.md#the-twenty-marked-metabelian-candidates) | Metabelian markings, adjacent cyclic subgroups and central quotients at order 24 | [v1](Yin_R_A0205_v1.md) |
@@ -289,7 +289,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0300](Yin_R_A0300_v1.md#whole-finding) | Independent review of the affine Serre frequency argument | [v1](Yin_R_A0300_v1.md) |
 | [Yin_R_A0301](Yin_R_A0301_v1.md#whole-argument) | Independent review of the non-dyadic lamp projection | [v1](Yin_R_A0301_v1.md) |
 | [Yin_R_A0302](Yin_R_A0302_v2.md#whole-finding) | Independent review of infinite square-zero current orbits | [v1](Yin_R_A0302_v1.md), [v2](Yin_R_A0302_v2.md) |
-| [Yin_R_A0304](Yin_R_A0304_v11.md#finding) | Independent reviews of graph groups, restricted permutation products, abelian adjunctions and square-zero edge differences | [v1](Yin_R_A0304_v1.md), [v2](Yin_R_A0304_v2.md), [v3](Yin_R_A0304_v3.md), [v4](Yin_R_A0304_v4.md), [v5](Yin_R_A0304_v5.md), [v6](Yin_R_A0304_v6.md), [v7](Yin_R_A0304_v7.md), [v8](Yin_R_A0304_v8.md), [v9](Yin_R_A0304_v9.md), [v10](Yin_R_A0304_v10.md), [v11](Yin_R_A0304_v11.md) |
+| [Yin_R_A0304](Yin_R_A0304_v12.md#finding) | Independent reviews of graph ranks from analytic embeddings, finite covers, adjunctions and rational conjugacy | [v1](Yin_R_A0304_v1.md), [v2](Yin_R_A0304_v2.md), [v3](Yin_R_A0304_v3.md), [v4](Yin_R_A0304_v4.md), [v5](Yin_R_A0304_v5.md), [v6](Yin_R_A0304_v6.md), [v7](Yin_R_A0304_v7.md), [v8](Yin_R_A0304_v8.md), [v9](Yin_R_A0304_v9.md), [v10](Yin_R_A0304_v10.md), [v11](Yin_R_A0304_v11.md), [v12](Yin_R_A0304_v12.md) |
 | [Yin_R_A0305](Yin_R_A0305_v1.md#whole-finding) | Independent review of support rigidity and finite current orbits | [v1](Yin_R_A0305_v1.md) |
 | [Yin_R_A0308](Yin_R_A0308_v1.md#support-theorem) | Ope26g: complete support proof and torsion-free consequences | [v1](Yin_R_A0308_v1.md) |
 | [Yin_R_A0309](Yin_R_A0309_v1.md#whole-argument) | Independent review of endpoint recovery and matrix self-similarity | [v1](Yin_R_A0309_v1.md) |
@@ -298,7 +298,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0313](Yin_R_A0313_v2.md#positive-comparison-finding) | Independent review of scaling HNN separation, abstract division and canonical subgroup ranks | [v1](Yin_R_A0313_v1.md), [v2](Yin_R_A0313_v2.md) |
 | [Yin_R_A0314](Yin_R_A0314_v1.md#whole-finding) | Independent review of the positive-characteristic shear obstruction | [v1](Yin_R_A0314_v1.md) |
 | [Yin_R_A0315](Yin_R_A0315_v2.md#whole-finding) | Independent review of free-factor descent and the finite-word normalization obstruction | [v1](Yin_R_A0315_v1.md), [v2](Yin_R_A0315_v2.md) |
-| [Yin_R_A0316](Yin_R_A0316_v1.md#single-letter-finding) | Independent review of the single rational stable-letter interface | [v1](Yin_R_A0316_v1.md) |
+| [Yin_R_A0316](Yin_R_A0316_v2.md#separable-graph-kernel-finding) | Independent reviews of rational stable-letter maps, separable incidences and evaluation of graph rings | [v1](Yin_R_A0316_v1.md), [v2](Yin_R_A0316_v2.md) |
 | [Yin_R_A0317](Yin_R_A0317_v1.md#whole-finding) | Independent review of nilpotent class traces and cyclic coefficient matching | [v1](Yin_R_A0317_v1.md) |
 | [Yin_R_A0318](Yin_R_A0318_v1.md#mixed-closure-finding) | Independent review of the regular mixed closure and scalar-fraction limits | [v1](Yin_R_A0318_v1.md) |
 | [Yin_R_A0319](Yin_R_A0319_v1.md#whole-finding) | Independent review of the fixed finite-pencil measure-limit theorem | [v1](Yin_R_A0319_v1.md) |
@@ -322,7 +322,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0338](Yin_R_A0338_v1.md#whole-finding) | Independent review of rank obstructions on supports and on immersed graphs | [v1](Yin_R_A0338_v1.md) |
 | [Yin_R_A0339](Yin_R_A0339_v1.md#strict-free-rank) | Independent review of nullity and a strict rank condition for a spectral gap | [v1](Yin_R_A0339_v1.md) |
 | [Yin_R_A0340](Yin_R_A0340_v1.md#whole-finding) | Independent review of localization and ranks for graphs of regular coefficient rings | [v1](Yin_R_A0340_v1.md) |
-| [Yin_R_A0341](Yin_R_A0341_v2.md#whole-finding) | Independent reviews of subgroup filtrations and ranks for graphs of groups and their iteration | [v1](Yin_R_A0341_v1.md), [v2](Yin_R_A0341_v2.md) |
+| [Yin_R_A0341](Yin_R_A0341_v4.md#regular-graph-filtrations) | Independent reviews of graph ranks, subgroup filtrations, extensions and regular closures | [v1](Yin_R_A0341_v1.md), [v2](Yin_R_A0341_v2.md), [v3](Yin_R_A0341_v3.md), [v4](Yin_R_A0341_v4.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

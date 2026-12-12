@@ -28,6 +28,13 @@ Its additive decomposition is a finite-sum direct sum of \(D(H;F)t\) components.
 The proof uses automorphism invariance for closure under multiplication and the directness of the larger affiliated subgroup-coset components for injectivity.
 It does not replace the crossed product by an untwisted group algebra.
 
+In a recheck on 2026-12-12 UTC for [the central root review](../../reviews/Yin_R_A0067_v2.md#finite-index-coefficients-center-and-nullities), I verified a typographical issue at the top of [printed p. 46](../../../literature/pdf/LL18--journal.pdf#page=15).
+The printed summand is \(D(H;F)G\cdot t\).
+Each such summand would be the whole ring \(D(H;F)G\), so directness for more than one coset requires the summands \(D(H;F)\cdot t\) used above.
+Closure under multiplication follows from conjugation and the group cocycle, and the sum contains the generating rings.
+The directness follows in the larger affiliated coset sum by multiplying a finite relation on the left by a common bounded cutoff with full support to separate its Fourier supports.
+This verifies the reading used in the existing inspection and leaves the finite-index application unchanged.
+
 <a id="finite-index-closure"></a>
 ## Lemma 2.9: actual finite-index closure
 

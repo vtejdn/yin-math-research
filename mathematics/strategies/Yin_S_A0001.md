@@ -15,16 +15,26 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | parent | [Graph-of-groups permanence, cyclic amalgamation, and scaling HNN localization](Yin_S_A0002.md#route) |
-| disposition | paused |
-| priority | Reserve under S_A0002 for an actual finite extension outside established A0001 permanence results or a new invariant for its ordered rational norm equation; two-way finite-index transfer for A0003 is already proved in L73. |
+| disposition | active |
+| priority | Test whether a homogeneous unit of prime order forces an intersection with a conjugate abelian subfield or a strictly smaller rational witness. |
 
 ## Current allocation
 
 This substrategy of [Yin_S_A0002](Yin_S_A0002.md#route) handles finite-index normal extensions via division-ring crossed products, complementing infinite-edge amalgam and HNN extensions in the parent strategy.
 For A0003, two-way transfer of complete deletion across finite-index inclusions is already proved in [L73](../ledger/Yin_L_A0073_v1.md#scope-of-the-transfer).
 The crossed-product comparison and the index-two calibration for A0001 are retained results, not a current independent investigation.
-No uncovered extension has yet been supplied by the [existing screening](#first-discriminating-step).
-Resume after identifying such an extension with its subgroup hypotheses checked, or a new norm invariant whose test would change the mechanism assessment.
+
+On 2026-12-12 UTC the [central root and conjugation theorem](../claims/Yin_C_A0036_v2.md#decision-reviewed-central-roots-and-intersections), independently checked in [R67 v2](../audits/reviews/Yin_R_A0067_v2.md#whole-finding), gave a test of the full finite-extension question.
+It suffices and is necessary to exclude \(x^p=h\) in \(D_H\) for each prime \(p\) and each central element \(h\) of infinite order in a torsion-free group \(H\) with integer ranks and torsion-free \(H/\langle h\rangle\).
+The root itself is allowed to be noncentral.
+When subgroup filtrations agree, a root would have to be noncentral, and (9) of that result requires pairwise minimal intersections for the specified conjugates even after an arbitrary rational change of basis.
+At a prime step with the subgroup intersection hypothesis, the sole remaining algebraic alternative to a division ring is one matrix algebra of size \(p\).
+In the wider [iteration with finite rank denominators](../claims/Yin_C_A0399_v4.md#decision-reviewed-regular-graph-filtrations), the [independently reviewed calculation](../audits/reviews/Yin_R_A0341_v4.md#regular-graph-filtrations) identifies the matrix size with the exact denominator for torsion-free groups.
+
+For index two and a locally indicable kernel, compare the two ends of a skew Laurent expansion when conjugation reverses the chosen height.
+In this case a map onto the infinite dihedral group can reduce the question to the preimage of a reflection.
+A recursive solution must supply a strict decrease that survives passing to that subgroup.
+Test rational complexity on both ends, including the cost of clearing the common denominator and normalizing a basis.
 Further examples already covered by Linnell's class do not receive a separate allocation.
 
 ## Mechanism and missing bridge
@@ -75,7 +85,7 @@ In screening an extension, first test the [abelianized norm class](../claims/Yin
 An invariant integer valuation detecting the class exists precisely when the quotient character lifts integrally up to changing the quotient generator.
 For finite abelianization, invest in the division-ring unit class or a residue of the ordered norm only after identifying a group outside established transfer results.
 
-For a new-coverage attempt, first identify a concrete \(H\) and extension not already covered by applicable finite-extension theorems; the bounded screening has not yet established such a pair.
+Require any general descent to work with infinitely generated intermediate kernels even when the initial witness uses only a finite set.
 For a distinct mechanism test, the retained [Promislow pair](../ledger/Yin_L_A0003_v1.md#retained-candidate-beyond-the-ambient-cyclic-quotient-test) has no nonzero ambient homomorphism to \(\mathbb Z\), so the successful cyclic reduction cannot be repeated directly.
 Its torsion-free virtually abelian status is already known; investigating its rational norm equation would test an additional invariant, not new group coverage.
 Do not repeat the completed crossed-product comparison or expand more cyclic examples unless a concrete new use requires them.

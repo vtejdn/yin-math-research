@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Extend agreement of subgroup filtrations beyond the iterated graph construction, starting with separable subgroups and their actual intersection rings. |
+| priority | Seek a descent that forces finite-extension denominators to be one, and test which subgroup filtrations can be recovered beyond finite-index separation. |
 
 ## Current allocation
 
@@ -35,9 +35,18 @@ The [iteration theorem](../claims/Yin_C_A0399_v2.md#decision-reviewed-iterated-g
 It covers arbitrary iterations from locally indicable groups by graphs, directed unions and extensions by locally indicable quotients.
 This includes torsion-free groups acting factor by factor on a finite product of trees with finite vertex tuple stabilizers.
 A finite extension in construction 4 still requires the integer rank property of the ambient group.
-Test whether one can retain agreement at a fixed rank denominator through a finite extension and then use the action of the finite quotient to improve the denominator.
 
-This strategy coordinates three paused substrategies, [Yin_S_A0001](Yin_S_A0001.md#route) (finite-index normal crossed products, where two-way transfer of complete deletion for A0003 is already proved in [L73](../ledger/Yin_L_A0073_v1.md#scope-of-the-transfer)), [Yin_S_A0005](Yin_S_A0005.md#route) (operator-valued amalgamated subordination and expected cyclic-edge kernel support), and [Yin_S_A0012](Yin_S_A0012.md#route) (unitary corner-deformation rank bounds for mixed amalgam pencils).
+The [relative extension theorem](../claims/Yin_C_A0399_v3.md#decision-reviewed-relative-graph-quotients), independently checked in [R341 v3](../audits/reviews/Yin_R_A0341_v3.md#whole-finding), needs only integer ranks and torsion-freeness of the kernel for the rank assertion with quotient in \(\mathcal Q^+\).
+This quotient class starts with locally indicable and torsion-free elementary amenable groups, using graphs, directed unions and extensions.
+For the larger quotient class \(\mathcal R\), when the full group already has integer ranks and is torsion-free, agreement for one inclusion reduces exactly to agreement inside the kernel.
+
+The [regular closure theorem](../claims/Yin_C_A0399_v4.md#decision-reviewed-regular-graph-filtrations), independently checked in [R341 v4](../audits/reviews/Yin_R_A0341_v4.md#regular-graph-filtrations), proves the finite-index equivalence for agreement under a common denominator.
+It also computes the full additive group of graph ranks from the vertex rank groups when the individual denominators are finite and the incidences have agreement.
+This gives complete deletion for arbitrary graphs of virtually locally indicable groups and for the specified actions on a finite product of trees even with permutations of the factors.
+For a finite-index subgroup of index \(m\) with denominator one, the proof gives a denominator dividing \(m\) for the overgroup.
+
+The [finite-extension investigation](Yin_S_A0001.md#route) is active after the [central root reduction](../claims/Yin_C_A0036_v2.md#decision-reviewed-central-roots-and-intersections).
+The two paused substrategies are [Yin_S_A0005](Yin_S_A0005.md#route) on amalgamated subordination and [Yin_S_A0012](Yin_S_A0012.md#route) on unitary corner deformations.
 On 2026-12-12, [C377 v7](../claims/Yin_C_A0377_v7.md#decision-reviewed-auxiliary-quotient), independently reviewed in [R304 v7](../audits/reviews/Yin_R_A0304_v7.md#whole-finding), settled complex strong Atiyah, the domain assertion and complete deletion for \(G_{\mathrm{sc}}=\langle V,t\mid t^{-1}bt=b^2\rangle\) over \(V=\Gamma(3)\).
 This goes beyond [the abstract division embedding](../ledger/Yin_L_A0088_v2.md#abstract-division).
 The [finite residual word](../ledger/Yin_L_A0088_v1.md#every-finite-image-kills-the-same-word) still rules out separating the whole group by residually finite images.
@@ -58,16 +67,22 @@ The [higher-rank theorem](../claims/Yin_C_A0377_v11.md#decision-reviewed-square-
 It uses square-zero differences whose primitive parts retain rank at all chosen primes.
 The free quotient now lets the proof use a finite subtree at a time, independently of any ratio around a cycle.
 
+The [rational conjugacy theorem](../claims/Yin_C_A0377_v12.md#decision-reviewed-rationally-conjugate-edges), independently checked in [R304 v12](../audits/reviews/Yin_R_A0304_v12.md#finding), removes rank preservation for all square-zero differences.
+It also covers virtually solvable edges satisfying the simultaneous conjugacy hypothesis after block sums on a finite-index subgroup of the edge.
+Neither the prime nor the rational conjugating matrix need be shared between different edges.
+
 The [exact support criterion](../claims/Yin_C_A0158_v2.md#decision-reviewed-exact-subgroup-supports), independently checked in [R172 v2](../audits/reviews/Yin_R_A0172_v2.md#whole-finding), now identifies recovery over a specified regular coefficient ring with injectivity of multiplication after tensoring with the subgroup affiliated ring.
 At a separable subgroup of a group with semisimple Artinian regular closure it applies over the intersection with the ambient regular closure.
 For the graph cuts with the C145 action conditions it applies over the actual regular closure of the retained subgraph, with no vertex regularity assumption.
 In the free product the [complementary rank construction](../claims/Yin_C_A0124_v2.md#decision-reviewed-one-free-product) makes descent from the division closure to a free factor equivalent to complete deletion when quantified over all two-generator torsion-free complements.
-At a separable incidence first compare the filtrations over all intermediate finite-index groups.
+The [intersection-ring theorem](../claims/Yin_C_A0382_v9.md#decision-reviewed-separable-graph-kernel), independently reviewed in [R316 v2](../audits/reviews/Yin_R_A0316_v2.md#separable-graph-kernel-finding), gives agreement at a separable incidence with the ring obtained by intersection.
+It computes the kernel of evaluation over the canonical rings when the intersection rings match, and proves injectivity and full rank comparison over those larger rings.
+In particular arbitrary doubles along separable subgroups of a torsion-free group with integral ranks have integral ranks without a soficity assumption.
 A remaining question is whether the ring obtained by intersection can be larger than the canonical one for a cyclic subgroup.
 
 The [semifir comparison](../ledger/Yin_L_A0094_v1.md#abstract-semifir-versus-affiliated-closure) constructs the canonical unital \(*\)-homomorphism \(\Phi:\mathcal S=D_V*_{F,\theta}t^{\pm 1}\to D_{G_{\mathrm{sc}}}\subseteq U_{G_{\mathrm{sc}}}\) satisfying \(\operatorname{rk}_{G_{\mathrm{sc}}}(\Phi(A))\le\rho_{\mathcal S}(A)\) and isolates the exact two analytical gaps separating `FSP26`'s universal division ring \(E_{\mathrm{univ}}=\mathcal S_{\Sigma_{\mathrm{full}}}\) from \(D_{G_{\mathrm{sc}}}\): injectivity \(\ker\Phi=0\) (starting with cyclic intersection \(D_V\cap U_{\langle b\rangle}=\mathbb C(b)\) paired with the unrestricted commutator equation of [C131](../claims/Yin_C_A0131_v1.md#statement) and the cyclic Hardy defect of [C120](../claims/Yin_C_A0120_v1.md#statement)), and full-matrix regular invertibility \(\Sigma_{\mathrm{reg}}=\Sigma_{\mathrm{full}}\).
 The [untwisted restriction theorem](../audits/literature/PT11/Yin_U001.md#applicability-boundary-for-scaling-hnn) and [singular covariance](../audits/literature/Shl00/Yin_U001.md#relative-free-entropy-and-applicability-boundaries) remain limitations of the earlier derivation proposal.
-The graph proof bypasses the proposed spectral-cutoff calculation and leaves the stronger semifir identification undecided.
+By C382 v9 the two gaps for the original presentation, for every signed scaling pair, are now equivalent to the one equality \(D_V\cap U_{\langle b\rangle}=\mathbb C(b)\).
 The comparison is now relevant to a wider class of graphs because a commensuration may identify the two intersection fields even before their rationality is known.
 
 The [single-stable-letter theorem](../claims/Yin_C_A0382_v1.md#decision-reviewed-single-letter-interface), independently checked in [R316](../audits/reviews/Yin_R_A0316_v1.md#single-letter-finding), supplies a new actual interface outside the covered analytic-double class.
@@ -148,7 +163,8 @@ The [source application to the congruence vertices](../ledger/Yin_L_A0001_v2.md#
 It does not supply the vertex universal-localization identifications or the global comparison and Tor vanishing.
 The subsequent [analytic-double theorem](../claims/Yin_C_A0377_v1.md#decision-reviewed-analytic-doubles), independently checked in [R304](../audits/reviews/Yin_R_A0304_v1.md#whole-proof-finding), proves complex strong Atiyah for the entire actual congruence double by a different argument.
 The standard torsion-free strong-Atiyah interface therefore supplies its actual global division property.
-This removes that premise as an unknown for this example, while the abstract universal-localization identification and exact Tor equation remain separate.
+The graph of vertex division rings over the actual intersection field now has the localization and Tor conclusions of C398 by C382 v9.
+For the presentation over the cyclic rational field one must still determine the intersection.
 Further localization work on this already covered group is deferred unless it supplies a transferable input for groups outside that class.
 The [completed endpoint comparison](Yin_S_A0012.md#current-allocation) remains deferred for the same coverage reason.
 
@@ -171,9 +187,9 @@ Finite-subgroup projective generation with a separately known semisimple target 
 
 ## First discriminating step
 
-Start with a separable \(C\cong\mathbb Z\) and a commensuration identifying its two copies.
-Check the filtration criterion for the intersection fields, then identify the kernel of the original graph of rings over \(\mathbb C(C)\) using its length-one words.
-For a finite cover of a graph of congruence groups, test whether rational conjugacy can replace matching the integral lattices in one fixed analytic group.
+Test the finite-index obstruction on a prime step with an action on trees in which the quotient permutes the factors.
+For subgroup agreement, test whether the unique maximizing projection is forced into the subgroup algebra by the action of automorphisms fixing the subgroup pointwise.
+At a cyclic arithmetic subgroup, separate this support question from rationality of the resulting coefficients.
 State separately whether the target is exact Tor vanishing or only vanishing of its von Neumann dimension, and verify which conclusion would imply the required rank property.
 Screen proposed examples against locally indicable, class \(\mathcal C\), virtually special and other applicable published cases.
 

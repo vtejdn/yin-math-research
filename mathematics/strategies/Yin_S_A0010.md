@@ -39,6 +39,9 @@ Across torsion-free amenable groups, any failure of `A0001` or of finite group-r
 The [kernel-dimension dichotomy](../claims/Yin_C_A0248_v2.md#decision-reviewed-all-real-nullities), independently reviewed in [R201 v2](../audits/reviews/Yin_R_A0201_v2.md#all-real-nullities), gives a sharper consequence inside this class.
 Under even one amenable failure, every prescribed countable set of nonnegative real numbers occurs as nullities of positive integral matrices in a single finitely generated torsion-free amenable group.
 The proof of this assertion ends before any free product is taken.
+The [one-wreath construction](../claims/Yin_C_A0248_v4.md#decision-reviewed-fixed-nilpotent-kernel), independently checked in [R201 v4](../audits/reviews/Yin_R_A0201_v4.md#fixed-nilpotent-kernel), preserves amenability for an amenable starting group and uses one fixed nilpotent group under different cyclic actions.
+Its projection and countability criteria apply to every finite direct power of the chosen group.
+The zero-offset division-closure version uses a new choice of lamp group in the unrestricted class.
 This allows the search for an obstruction to just one specified noninteger value, while the initial group and the group realizing that value can differ.
 
 The [scalar dichotomy](../claims/Yin_C_A0248_v3.md#decision-reviewed-scalar-dichotomy), independently reviewed in [R201 v3](../audits/reviews/Yin_R_A0201_v3.md#scalar-dichotomy), reduces the full zero-divisor assertion to excluding nullity \(1/2\) for a signed selfadjoint scalar with zero identity coefficient, augmentation zero and a nonzero signed finite annihilator.

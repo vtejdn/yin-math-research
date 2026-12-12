@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test boundedness of the integer spectrum in the height realization, completeness of rational identities for the conjugation test and descent from a free product. |
+| priority | Test descent of scalar projections for the fixed nilpotent kernel, and separate it from regularity inside one cyclic extension. |
 
 ## Current allocation
 
@@ -28,6 +28,15 @@ The group can depend on that set.
 It can also supply projections of all prescribed traces in \([0,1]\) from a countable list in the rational-coefficient division closure and unital algebraic matrix units of every size there.
 It now suffices to exclude a unital rational two-by-two matrix algebra in those scalar closures, even for an exclusively irrational initial obstruction.
 The mechanism counts four free auxiliary coordinates per finite interval and selects an additional dimension by a commutator in a torsion-free solvable direct factor.
+The [fixed-kernel theorem](../claims/Yin_C_A0248_v4.md#decision-reviewed-fixed-nilpotent-kernel), independently checked in [R201 v4](../audits/reviews/Yin_R_A0201_v4.md#fixed-nilpotent-kernel), makes a much smaller family sufficient.
+For one lamp group \(H\), the conjecture on all its finite direct powers is equivalent to countability of the nullities in (3) for every fixed template.
+Only the cyclic action on a fixed two-step nilpotent factor varies.
+After dividing that extension by the central copy of \(\mathbb Z\), the quotient stays fixed as well.
+At the universal level it suffices to descend the projections in (5) to the complex regular closure of the normal subgroup.
+If the conjecture fails, these projections can lie outside that ring while being rank limits of projections over the original wreath product.
+The offset in (4) must be retained for an arbitrary seed from a regular closure.
+Try first to control the coefficient of height zero when all other heights vanish in an actual rational expression.
+The element may be supported entirely in the original direct factor.
 This supplies exact complementary ranks in independent free factors.
 
 The [power and oracle theorem](../claims/Yin_C_A0395_v1.md#decision-reviewed-powers), independently checked in [R337](../audits/reviews/Yin_R_A0337_v1.md#powers), develops the proposed word problem and height tests.
@@ -50,6 +59,9 @@ The [simultaneous realization theorem](../claims/Yin_C_A0124_v2.md#decision-revi
 One can use a two-generator torsion-free \(H\), even simultaneously for a countable family of \(G\)'s.
 The single Gram inverse uses a complementary integral matrix and just enough free cyclic rows.
 The remaining descent to \(D_G\) is equivalent to A0003 for the original group.
+The [rank denominator theorem](../claims/Yin_C_A0399_v4.md#decision-reviewed-regular-graph-filtrations), independently checked in [R341 v4](../audits/reviews/Yin_R_A0341_v4.md#regular-graph-filtrations), gives complete deletion for arbitrary graphs of virtually locally indicable groups and for the stated actions on a finite product of trees even with factor permutations.
+For the graph conclusion each vertex needs a finite denominator, but the denominators can be unbounded across the graph.
+The bounded-denominator hypothesis in the all-subgroup induction must be checked separately.
 At the universal level it suffices to pass regularity from a countable torsion-free free product to a free factor, even assuming regularity for the complementary factor.
 Test first whether this descent can be forced by actual canonical coefficients, since the argument below excludes replacing them by an arbitrary represented tracial algebra.
 By [C157](../claims/Yin_C_A0157_v1.md#separating-the-ranges-and-excluding-rank-one) and [L94](../ledger/Yin_L_A0094_v1.md#bounded-gate-collapse-and-amenable-spectral-connectedness), on any single fixed finite marking \(S\) of \(G\), separating the ranges of each rank-one commutator sum \(\partial_S T=\sum_{g\in S}[\rho_g,T_g]\) and its adjoint by right multiplication by a projection in \(D_G\) is equivalent to complete deletion of the local condition (`A0003`, von Neumann regularity of \(D_G\)), whereas excluding rank-one outputs altogether (\(\operatorname{im}\partial_S\cap\mathcal R_1(\ell^2(G))=\varnothing\)) is equivalent to complex strong Atiyah (`A0001`, \(D_G\) a division ring, which in turn implies `A0002`).
