@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test descent of exact kernel projections from a free product and use the new equivalence to exclusion of a single half-dimensional integral matrix kernel. |
+| priority | Test boundedness of the integer spectrum in the height realization, completeness of rational identities for the conjugation test and descent from a free product. |
 
 ## Current allocation
 
@@ -29,6 +29,22 @@ It can also supply projections of all prescribed traces in \([0,1]\) from a coun
 It now suffices to exclude a unital rational two-by-two matrix algebra in those scalar closures, even for an exclusively irrational initial obstruction.
 The mechanism counts four free auxiliary coordinates per finite interval and selects an additional dimension by a commutator in a torsion-free solvable direct factor.
 This supplies exact complementary ranks in independent free factors.
+
+The [power and oracle theorem](../claims/Yin_C_A0395_v1.md#decision-reviewed-powers), independently checked in [R337](../audits/reviews/Yin_R_A0337_v1.md#powers), develops the proposed word problem and height tests.
+If integrality fails, one fixed positive integral matrix template can realize any ordered sequence in \([0,1]\) using only powers \(s^k\) in a single two-generator torsion-free marked group chosen for the sequence.
+For one such group a solvable group of rational unitaries has word problem of strictly higher Turing degree.
+The projections used in the test have uniformly approximable traces relative to the ambient word problem, even though their zero indices need not be enumerable with this oracle.
+Test whether rational identities can be enumerated completely for these commutators.
+The second test requires finite support in height for a rational unitary with orthogonal coefficients, equivalently boundedness of the integer-spectrum compression in (7).
+The exact first moment bound and attainment in all finite windows still permit an unbounded example with torsion.
+Any argument here must use the torsion-free hypothesis.
+
+For a rank-one commutator sum the [matrix inequalities](../claims/Yin_C_A0396_v1.md#decision-reviewed-column-ranks) require spectral radius at least one on one of the two endpoint systems, even at unbounded total rank.
+The [independent review](../audits/reviews/Yin_R_A0338_v1.md#whole-finding) also checks the distinction between occurrence graphs and actual group products.
+For another restricted test the [free product classification](../claims/Yin_C_A0394_v4.md#decision-reviewed-rational-intertwiners), independently checked in [R336 v4](../audits/reviews/Yin_R_A0336_v4.md#whole-proof-finding), settles deletion for the specified intertwiners when all entries are tested together.
+In particular it applies without a further entrywise qualification to the scalar centralizer.
+An arbitrary affiliated element need not intertwine the two operators, and this calculation gives no such reduction.
+
 The [subgroup support theorem](../claims/Yin_C_A0158_v2.md#decision-reviewed-exact-subgroup-supports), independently reviewed in [R172 v2](../audits/reviews/Yin_R_A0172_v2.md#whole-finding), proves exact descent of the regular closure from a free product, even with torsion.
 The [simultaneous realization theorem](../claims/Yin_C_A0124_v2.md#decision-reviewed-one-free-product), independently reviewed in [R162 v2](../audits/reviews/Yin_R_A0162_v2.md#one-free-product), now gives \(D_{G*H}\cap U_G=R_G\) in a single free product for any countable torsion-free \(G\).
 One can use a two-generator torsion-free \(H\), even simultaneously for a countable family of \(G\)'s.

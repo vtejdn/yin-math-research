@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test exact finite annihilators of the original matrix band. Keep the general cut estimates and the return-word route in reserve. |
+| priority | Extend the free translation calculation to dependent labels by testing when a failure of strict expansion on an isotropic subspace actually creates an atom. |
 
 ## Current allocation
 
@@ -24,11 +24,33 @@ This main strategy owns spectral-resolvent boundary residues, Følner window-cut
 On 2026-12-12 the [separated band calculation](../claims/Yin_C_A0394_v1.md#decision-reviewed-band-comparison), independently checked in [R336](../audits/reviews/Yin_R_A0336_v1.md#whole-proof-finding), gave a specific projective input to this route.
 Assuming the indicated preprint construction and estimates, the matrix projection \(p_0\) has trace \((n!)^2q^{-n-1}/(2n+1)!\).
 Its free scalar compression has no nonzero finite annihilator on either side, even in a larger group.
-Test the uncompressed matrix by finding exact rows killing it whose stack has rank greater than \(N-1\), equivalently a finite compression with \(d_F<1\).
-This would give an actual group-ring kernel of noninteger trace upon verification of the construction and torsion-freeness.
+The proposed finite test asked for exact rows killing the uncompressed matrix projection whose stack has rank greater than \(N-1\), equivalently a finite compression with \(d_F<1\).
+Such a stack would give an actual group-ring kernel of noninteger trace upon verification of the construction and torsion-freeness.
 The argument uses no finite-generation assertion about general reduced-algebra elements, as explained in the [countability correction](../ledger/Yin_L_A0094_v2.md#scope-of-the-correction).
 Neither approximation in norm nor adding independent free variables to a single diffuse approximant addresses this requirement.
-A proof that its finite annihilators are too small would retire this particular test.
+
+The [finite row theorem](../claims/Yin_C_A0394_v2.md#decision-reviewed-finite-band-rows), independently reviewed in [R336 v2](../audits/reviews/Yin_R_A0336_v2.md#whole-proof-finding), rules out this test under the specified preprint hypotheses.
+The original matrix has no eigenvalues in the upper band and every finite annihilating row vanishes on the whole active matrix space \(W\).
+In particular \(d_F=\dim W\ge1\) for every finite \(F\) containing the identity.
+The free product argument uses the projection onto reduced words ending in the positive free generator and a resolvent on the complementary spectral space.
+
+The [regular closure argument](../claims/Yin_C_A0394_v3.md#decision-reviewed-regular-band-annihilators), independently checked in [R336 v3](../audits/reviews/Yin_R_A0336_v3.md#whole-proof-finding), proves injectivity for every constant matrix shift of the free product operator.
+In particular its entire spectrum has no atoms.
+A finite-rank terminal commutator suffices for the same annihilator conclusion on every separated spectral set.
+This includes all rows over the regular closure by taking their initial projections.
+Adding finitely many auxiliary coordinates therefore cannot realize the upper projection as the closed coordinate image of a group-ring kernel.
+Under the same preprint assumptions, even the scalar compression has no nonzero annihilator in the regular closure.
+
+The [intertwiner classification](../claims/Yin_C_A0394_v4.md#decision-reviewed-rational-intertwiners), independently checked in [R336 v4](../audits/reviews/Yin_R_A0336_v4.md#whole-proof-finding), reduces simultaneous membership in the regular closure for a rectangular intertwiner to equations over \(\mathbb C(t)\).
+The test gives actual integral rank and membership in the division closure, including all scalar elements of the centralizer.
+The two constant matrix shifts need not be selfadjoint.
+
+The [free translation theorem](../claims/Yin_C_A0397_v1.md#decision-reviewed-strict-free-rank), independently reviewed in [R339](../audits/reviews/Yin_R_A0339_v1.md#strict-free-rank), expresses nullity as a maximum over constant subspaces for arbitrary affiliated coefficients.
+For bounded coefficients, strict expansion on every nonzero subspace also bounds the operator below.
+Using the estimate on isotropic subspaces gives [absolute continuity and annihilator rigidity for arbitrary Borel sets](../claims/Yin_C_A0394_v5.md#decision-reviewed-borel-bands), independently reviewed in [R336 v5](../audits/reviews/Yin_R_A0336_v5.md#whole-proof-finding).
+The density for the unshifted operator is bounded on each compact subset of \(\mathbb R\setminus\{0\}\).
+Each spectral projection belongs to the matrix regular closure exactly when it is the constant projection on the active summands.
+Test dependent labels by locating the first failure of the strict isotropic inequality and checking directly whether the corresponding subspace gives an atom.
 On torsion-free amenable groups, active exploitation of the \(C^*\)-assembly quarter-norm barrier \(\|y_r-y_r^2\|_{C^*_r(G)}\equiv\tfrac{1}{4}\) against Mahler logarithmic trace decay now proceeds in [Yin_S_A0010](Yin_S_A0010.md#route), while [L95](../ledger/Yin_L_A0095_v1.md#f0003-f0004-amenable-boundaries-and-quasi-idempotent-barrier) Proposition 1 rules out universal `F0003` bounded-closure equality and `F0004` \(L^2\)-boundedness once \(\mathbb Z^2\) or \(\mathbb Z^5\le G\).
 Independent investment in general window-cut bounds here remains deferred because the phase-sensitive upper bound still lacks the step that would exclude the atom.
 The [retained obstructions](#current-structural-boundary) rule out replacing that step by local-gap coercivity, relative commutator domination or normalized boundary convergence.

@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether the fixed auxiliary image can vary while retaining integer ranks in finite approximations of the original graph. |
+| priority | Test whether a finite cover and rational conjugacy suffice for unipotent directions with nonunit initial elementary divisors. |
 
 ## Current allocation
 
@@ -25,6 +25,21 @@ It establishes complex strong Atiyah for every scaling pair of nonzero exponents
 A finite permutation representation can preserve the edge exclusions lost by the analytic coordinate on each interval.
 Only the auxiliary finite-index kernel needs a separating family with a prescribed agreement on one vertex.
 The [whole-group obstruction](../ledger/Yin_L_A0088_v1.md#every-finite-image-kills-the-same-word) remains in force.
+
+The [transvection theorem](../claims/Yin_C_A0377_v10.md#decision-reviewed-transvection-graphs), independently checked in [R304 v10](../audits/reviews/Yin_R_A0304_v10.md#finding), removes the restriction on the two valuations.
+After passing to the character kernel, the finite subgraphs admit covers with matched cyclic actions.
+Choose a prime for one original vertex, then average the other embeddings over changes of basis and different powers of this prime.
+A triangular system matches the probability laws of the valuations, and the final finite changes of basis match the two primitive directions at each valuation.
+Only the component containing the prescribed original embedding is needed.
+
+The [square-zero result](../claims/Yin_C_A0377_v11.md#decision-reviewed-square-zero-graphs), independently reviewed in [R304 v11](../audits/reviews/Yin_R_A0304_v11.md#finding), allows arbitrary ranks when the primitive differences retain their ranks at all the chosen primes.
+Pass to the normal subgroup given by the covering tree and use the extension theorem with locally indicable quotient.
+On each finite subtree repeated blocks first align the rational ranks along each edge.
+The lattice estimate (5) controls the total change of elementary divisors, and the two sums in (9) force termination of the matching construction even when ranks differ at a vertex.
+The [filtration criterion](../claims/Yin_C_A0399_v1.md#decision-reviewed-graph-filtrations) suggests another use of finite quotients.
+Try enlarging each lifted vertex to a full principal congruence subgroup.
+A rational conjugation of the edge images then identifies finite-index subgroups of the enlarged vertices.
+Check separability and agreement over the intersection fields first for a primitive rank-two difference with elementary divisors one and three.
 
 The [finite permutation theorem](../claims/Yin_C_A0393_v1.md#decision-reviewed-permutation-products), independently reviewed in [R334](../audits/reviews/Yin_R_A0334_v1.md#finding), provides integral ranks for a finite set of free group coordinates permuted by a torsion-free sofic group with integral ranks.
 The [sofic ambient theorem](../claims/Yin_C_A0377_v8.md#decision-reviewed-sofic-ambient), independently reviewed in [R304 v8](../audits/reviews/Yin_R_A0304_v8.md#whole-finding), applies this to arbitrary finite quotients separating incidences together with a fixed auxiliary image.

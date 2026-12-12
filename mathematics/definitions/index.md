@@ -191,6 +191,13 @@ Algebraic Hankel rank has its own entry below.
 
 Recorded consumer navigation: Statement/proof uses: [Yin_C_F0007](../ledger/Yin_L_F0004_v1.md#yin_c_f0007-definitions); specified P2 use: [Yin_C_F0029-P2](../ledger/Yin_L_F0004_v1.md#yin_c_f0029-definitions).
 
+### Incidence matrices, matched letters and product fibers
+
+The [positive map on matrix spaces and the classes of a letter](../claims/Yin_C_A0396_v1.md#matrix-spaces-and-classes) extend the [scalar squared-turn matrix](../audits/literature/MD26/Yin_U001.md#type-incidence-and-squared-turn-matrix).
+The [weighted support bound](../claims/Yin_C_A0396_v1.md#weighted-support-bound) specifies the incidence and column-overlap weights.
+The [source comparison](../claims/Yin_C_A0396_v1.md#sources-and-scope) locates the design matrix estimate, and the [adoption record](../claims/Yin_C_A0396_v1.md#decision-reviewed-column-ranks) identifies the prescribed-margin scaling theorem.
+The [actual support test](../claims/Yin_C_A0396_v1.md#actual-supports) and [geometric conditions](../claims/Yin_C_A0396_v1.md#geometry-and-multiplicities) use these definitions at different scopes.
+
 ### Følner boundaries, propagation and local projection dimension
 
 Exact source homes and conventions: [Ele03's right-invariant word metric, inner boundary, Følner exhaustion and convolution width](../audits/literature/Ele03/Yin_U001.md#folner-and-propagation), and [finite-set projection dimension](../audits/literature/Ele03/Yin_U001.md#local-dimension).
@@ -211,6 +218,19 @@ Recorded consumer navigation: [matrix kernel estimate](../claims/Yin_C_A0001_v1.
 | [Affiliated Hilbert–Schmidt centralizer](../audits/literature/JZ19/Yin_U001.md#hilbert-schmidt-mechanism) | The definition uses denominator-cleared affiliated commutation; [generalized-kernel layers and the completed tensor map](../claims/Yin_C_A0002_v1.md#statement) retain their exact closed-power, trace and domain conventions. |
 
 Recorded consumer navigation: [JZ19's coefficient-change argument](../audits/literature/JZ19/Yin_U001.md#base-change-proof), [JZLA20's actual-closure comparison](../audits/literature/JZLA20/Yin_U001.md#general-torsion-free-boundary), and [the fourth route](../strategies/Yin_S_A0004.md#source-audit-findings).
+
+### Graphs of coefficient rings and full maps
+
+The [graph of coefficient rings](../claims/Yin_C_A0398_v1.md#coefficients-and-edge-supports) uses the presentation of [Fisher and Sánchez-Peralta, Definition 3.1](../literature/pdf/FSP26.pdf#page=14) with the specified orientation.
+The [full maps on projective modules](../claims/Yin_C_A0398_v1.md#conclusions) use factorization dimensions as in [Sánchez-Peralta, arXiv v2, §2.7](../literature/pdf/SP25--arxiv-v2.pdf#page=10).
+The [comparison of the two rank conventions](../claims/Yin_C_A0398_v1.md#division-rings-and-the-applications) concerns the division-ring case.
+
+### Filtrations for subgroup inclusions
+
+The [projection filtration and agreement for an inclusion](../claims/Yin_C_A0399_v1.md#the-condition-on-a-single-incidence) use an unnormalized degree on division-ring subspaces.
+For the general convention see [Cornut, §2.4](../literature/pdf/Cor18.pdf#page=16).
+The condition [\(P(G)\)](../claims/Yin_C_A0399_v2.md#ranks-and-filtrations) uses all subgroups and the actual division closures.
+The [classes \(\mathcal T\) and \(\mathcal Q\)](../claims/Yin_C_A0399_v2.md#the-classes-of-groups) distinguish the two sets of operations used for iterating the graph theorem.
 
 ### Group approximation, Hughes freeness and rational complexity
 

@@ -15,12 +15,29 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Extend the abelian coefficient argument to other vertex groups, or recover the expected support over an original vertex without the common target. |
+| priority | Extend agreement of subgroup filtrations beyond the iterated graph construction, starting with separable subgroups and their actual intersection rings. |
 
 ## Current allocation
 
 This main strategy governs subgroup-to-overgroup decompositions and Bass--Serre extensions (\(A*_C B\), HNN extensions \(A*_{C,\theta}\), and finite-index extensions \(H\triangleleft G\)), keeping a clear boundary from intrinsic single-group commutator and layer analysis ([Yin_S_A0013](Yin_S_A0013.md#route)) and from scalar zero-divisor normality and amenable \(C^*\)-assembly pinching ([Yin_S_A0010](Yin_S_A0010.md#route)).
-It coordinates three paused substrategies: [Yin_S_A0001](Yin_S_A0001.md#route) (finite-index normal crossed products, where two-way transfer of complete deletion for A0003 is already proved in [L73](../ledger/Yin_L_A0073_v1.md#scope-of-the-transfer)), [Yin_S_A0005](Yin_S_A0005.md#route) (operator-valued amalgamated subordination and expected cyclic-edge kernel support), and [Yin_S_A0012](Yin_S_A0012.md#route) (unitary corner-deformation rank bounds for mixed amalgam pencils).
+
+The [localization theorem](../claims/Yin_C_A0398_v1.md#decision-reviewed-graph-localization), independently checked in [R340](../audits/reviews/Yin_R_A0340_v1.md#whole-finding), proves injectivity of the graph of regular coefficient rings, universal localization at the actual invertible matrices and vanishing of every positive Tor group in (5) under the edge support hypothesis (H).
+It always applies with all affiliated coefficients.
+The smaller vertex and edge closures require their own support argument.
+
+The [subgroup intersection theorem](../claims/Yin_C_A0158_v3.md#decision-reviewed-locally-indicable-quotients), independently checked in [R172 v3](../audits/reviews/Yin_R_A0172_v3.md#locally-indicable-quotients), descends intersection through a locally indicable quotient with torsion-free kernel satisfying complex strong Atiyah.
+In particular \(D_G\cap U_H=D_H\) for any subgroup \(H\) of a locally indicable \(G\).
+The [filtration theorem](../claims/Yin_C_A0399_v1.md#decision-reviewed-graph-filtrations), independently checked in [R341 v1](../audits/reviews/Yin_R_A0341_v1.md#whole-finding), transfers agreement from the two incidences of a cut to the included vertices.
+It proves integrality, the domain assertion and complete deletion for arbitrary graphs of locally indicable groups, including the actual localization with their canonical division rings.
+The key point is that one can use the same maximizing projections on both sides for almost every parameter before integrating.
+
+The [iteration theorem](../claims/Yin_C_A0399_v2.md#decision-reviewed-iterated-graph-filtrations), independently checked in [R341 v2](../audits/reviews/Yin_R_A0341_v2.md#whole-finding), proves agreement for every subgroup of the resulting groups by extending a derivation on an amalgam of copies through two tree actions.
+It covers arbitrary iterations from locally indicable groups by graphs, directed unions and extensions by locally indicable quotients.
+This includes torsion-free groups acting factor by factor on a finite product of trees with finite vertex tuple stabilizers.
+A finite extension in construction 4 still requires the integer rank property of the ambient group.
+Test whether one can retain agreement at a fixed rank denominator through a finite extension and then use the action of the finite quotient to improve the denominator.
+
+This strategy coordinates three paused substrategies, [Yin_S_A0001](Yin_S_A0001.md#route) (finite-index normal crossed products, where two-way transfer of complete deletion for A0003 is already proved in [L73](../ledger/Yin_L_A0073_v1.md#scope-of-the-transfer)), [Yin_S_A0005](Yin_S_A0005.md#route) (operator-valued amalgamated subordination and expected cyclic-edge kernel support), and [Yin_S_A0012](Yin_S_A0012.md#route) (unitary corner-deformation rank bounds for mixed amalgam pencils).
 On 2026-12-12, [C377 v7](../claims/Yin_C_A0377_v7.md#decision-reviewed-auxiliary-quotient), independently reviewed in [R304 v7](../audits/reviews/Yin_R_A0304_v7.md#whole-finding), settled complex strong Atiyah, the domain assertion and complete deletion for \(G_{\mathrm{sc}}=\langle V,t\mid t^{-1}bt=b^2\rangle\) over \(V=\Gamma(3)\).
 This goes beyond [the abstract division embedding](../ledger/Yin_L_A0088_v2.md#abstract-division).
 The [finite residual word](../ledger/Yin_L_A0088_v1.md#every-finite-image-kills-the-same-word) still rules out separating the whole group by residually finite images.
@@ -30,18 +47,28 @@ At the level-three vertex one can adjoin a root of \(b\) of every positive order
 The finite-index kernel consists of folded copies of the original vertex.
 The new step uses character roots to exclude idempotents in a finite commutative extension of the field recovered on the edge.
 It does not give the same conclusion for nonabelian finite-dimensional algebras, where even a simple algebra can have proper idempotents.
-In particular the argument for roots alone leaves unequal three-adic valuations in a scaling HNN extension open here.
+
+The [transvection theorem](../claims/Yin_C_A0377_v10.md#decision-reviewed-transvection-graphs), independently reviewed in [R304 v10](../audits/reviews/Yin_R_A0304_v10.md#finding), now covers all signed nonzero scaling pairs, including unequal three-adic valuations, and simultaneous extensions on separate stable letters.
+In each finite graph one may vary the vertex dimension and congruence prime, as well as the transvection directions at a single vertex.
+The proof first passes to the kernel of a positive rational character.
+On each finite connected subgraph there it suffices to separate the incidences and to embed a finite-index subgroup and each original vertex compatibly into a group with integral ranks.
+The auxiliary overgroup and the finite-index subgroup can depend on the vertex.
+The [cover construction](Yin_S_A0003.md#current-allocation) supplies those embeddings without requiring a single conjugation for the original graph.
+The [higher-rank theorem](../claims/Yin_C_A0377_v11.md#decision-reviewed-square-zero-graphs), independently reviewed in [R304 v11](../audits/reviews/Yin_R_A0304_v11.md#finding), also permits different ranks on opposite ends of a cyclic edge.
+It uses square-zero differences whose primitive parts retain rank at all chosen primes.
+The free quotient now lets the proof use a finite subtree at a time, independently of any ratio around a cycle.
 
 The [exact support criterion](../claims/Yin_C_A0158_v2.md#decision-reviewed-exact-subgroup-supports), independently checked in [R172 v2](../audits/reviews/Yin_R_A0172_v2.md#whole-finding), now identifies recovery over a specified regular coefficient ring with injectivity of multiplication after tensoring with the subgroup affiliated ring.
 At a separable subgroup of a group with semisimple Artinian regular closure it applies over the intersection with the ambient regular closure.
 For the graph cuts with the C145 action conditions it applies over the actual regular closure of the retained subgraph, with no vertex regularity assumption.
 In the free product the [complementary rank construction](../claims/Yin_C_A0124_v2.md#decision-reviewed-one-free-product) makes descent from the division closure to a free factor equivalent to complete deletion when quantified over all two-generator torsion-free complements.
-The next graph question is whether the incident field in a finite-index kernel can be controlled using the commensurations of the original vertices.
+At a separable incidence first compare the filtrations over all intermediate finite-index groups.
+A remaining question is whether the ring obtained by intersection can be larger than the canonical one for a cyclic subgroup.
 
 The [semifir comparison](../ledger/Yin_L_A0094_v1.md#abstract-semifir-versus-affiliated-closure) constructs the canonical unital \(*\)-homomorphism \(\Phi:\mathcal S=D_V*_{F,\theta}t^{\pm 1}\to D_{G_{\mathrm{sc}}}\subseteq U_{G_{\mathrm{sc}}}\) satisfying \(\operatorname{rk}_{G_{\mathrm{sc}}}(\Phi(A))\le\rho_{\mathcal S}(A)\) and isolates the exact two analytical gaps separating `FSP26`'s universal division ring \(E_{\mathrm{univ}}=\mathcal S_{\Sigma_{\mathrm{full}}}\) from \(D_{G_{\mathrm{sc}}}\): injectivity \(\ker\Phi=0\) (starting with cyclic intersection \(D_V\cap U_{\langle b\rangle}=\mathbb C(b)\) paired with the unrestricted commutator equation of [C131](../claims/Yin_C_A0131_v1.md#statement) and the cyclic Hardy defect of [C120](../claims/Yin_C_A0120_v1.md#statement)), and full-matrix regular invertibility \(\Sigma_{\mathrm{reg}}=\Sigma_{\mathrm{full}}\).
 The [untwisted restriction theorem](../audits/literature/PT11/Yin_U001.md#applicability-boundary-for-scaling-hnn) and [singular covariance](../audits/literature/Shl00/Yin_U001.md#relative-free-entropy-and-applicability-boundaries) remain limitations of the earlier derivation proposal.
 The graph proof bypasses the proposed spectral-cutoff calculation and leaves the stronger semifir identification undecided.
-Further analysis of that identification is deferred until it can affect integer ranks outside the covered class.
+The comparison is now relevant to a wider class of graphs because a commensuration may identify the two intersection fields even before their rationality is known.
 
 The [single-stable-letter theorem](../claims/Yin_C_A0382_v1.md#decision-reviewed-single-letter-interface), independently checked in [R316](../audits/reviews/Yin_R_A0316_v1.md#single-letter-finding), supplies a new actual interface outside the covered analytic-double class.
 For the scaling HNN group over \(V=\Gamma(3)\), it proves injectivity of \(a\otimes d\mapsto atd\) on a precise rational family whose denominators lie in the Heisenberg centralizer of the edge generator.
@@ -131,8 +158,8 @@ For \(G=A*_C B\) with known torsion-free Atiyah vertex groups, investigate the \
 The [survey's infinite-edge probe](../ledger/Yin_L_A0001_v1.md#infinite-edge-probe) fixes the ring, coefficient field and unresolved implication.
 The published finite-edge theorem supplies a baseline; in a torsion-free graph of groups those edges are trivial.
 The [complete selected graph-support calibration](../claims/Yin_C_A0121_v4.md#statement) now resolves its original row family but leaves the unknown-rank saturation step open.
-The present bounded module test examines a different exactness interface.
-It does not close general Tor vanishing or the analytic-closure comparison, and merely restating those obligations would not justify extending this allocation.
+For graphs with the required agreement the filtration argument now supplies the hypothesis of the localization theorem, including for all pairs of modules in (5).
+For arbitrary vertices satisfying the integer rank condition, agreement at their incidences is still missing, as is a general proof of the required Tor vanishing over the smaller rings.
 
 A complete-pencil refutation still needs the actual finite coefficients, all three constant identities and both original rank increments of [C358](../claims/Yin_C_A0358_v1.md#statement).
 The [free-by-cyclic calibration](../claims/Yin_C_A0367_v1.md#statement) retains nonzero off-diagonal compressions and an already covered ambient group.
@@ -144,9 +171,9 @@ Finite-subgroup projective generation with a separately known semisimple target 
 
 ## First discriminating step
 
-Start with \(C\cong\mathbb Z\) and concrete embeddings into the vertex groups.
-Inspect the finite-edge proof of SP25, Lemma 3.2, to isolate the argument that uses finite-dimensional edge spaces.
-Compare a flatness or universal-localization replacement with a rank-metric analytic replacement.
+Start with a separable \(C\cong\mathbb Z\) and a commensuration identifying its two copies.
+Check the filtration criterion for the intersection fields, then identify the kernel of the original graph of rings over \(\mathbb C(C)\) using its length-one words.
+For a finite cover of a graph of congruence groups, test whether rational conjugacy can replace matching the integral lattices in one fixed analytic group.
 State separately whether the target is exact Tor vanishing or only vanishing of its von Neumann dimension, and verify which conclusion would imply the required rank property.
 Screen proposed examples against locally indicable, class \(\mathcal C\), virtually special and other applicable published cases.
 

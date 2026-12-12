@@ -97,10 +97,18 @@ The [A0001 feasibility record](../../../ledger/Yin_L_A0013_v1.md) retains these 
 ### Trace calculation in the preprint
 
 The 12 December 2026 check of [arXiv v2, pp. 6–8](../../../literature/pdf/BBL21--arxiv-v2.pdf#page=6) covers the step from Theorem 3.2(iv)–(v) to the trace assertion in Theorem 3.5(vii).
+The [independent review of the free-generator application](../../reviews/Yin_R_A0339_v1.md#source-verification) also identified a sign error in the factorization on p. 7.
+In fact \(\omega_j-X_j=\beta_j^{1/2}f_j\beta_j^{1/2}+b_j-X_j\).
+After factoring out the two positive square roots, the middle term is \(f_j-\beta_j^{-1/2}(X_j-b_j)\beta_j^{-1/2}\), as in the limit at the top of the page.
+Use that order of subtraction in the factorization, inverse and Cauchy transform there.
+Reversing the sign of the whole operator inside the kernel has no effect on (3.5).
+For general \(b\) the reciprocal transform just before (3.6) must be evaluated at \(b+\mathrm i y\), with \(F_X(b+\mathrm i y)/(\mathrm i y)\to E(p)^{-1}\) by (3.4) and invertibility.
+The application to two kernel projections uses \(b=0\).
 The second display of Remark 3.3 on p. 7 prints \(X_2-\beta_2\) in its second kernel.
 The preceding identity with \(j=2\) uses \(X_2-b_2\), as does Theorem 3.2(iv).
 The intended trace consequence follows directly with that latter kernel.
 Indeed, for \(e_j=\ker((X_j-b_j)\beta_j^{-1/2})\), the map \(\beta_j^{1/2}\) takes the range of \(p_j=\ker(X_j-b_j)\) bijectively onto the range of \(e_j\).
+In the convention of initial and range supports, the right support of \(\beta_j^{1/2}p_j\) is \(p_j\) and its left support is \(e_j\), in the reverse order to the list in [Remark 3.4](../../../literature/pdf/BBL21--arxiv-v2.pdf#page=8).
 Polar decomposition gives \(\tau(p_j)=\tau(e_j)\).
 Part (iv) therefore gives \(\tau(p_j)=\tau(\beta_j E_B(p))\), and summing by (v) gives \(1+\tau(p)\).
 The outer exponents in the trace display on p. 8 are \(1/2\) and \(-1/2\), as confirmed in the rendered page.

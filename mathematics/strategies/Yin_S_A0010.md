@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek a constraint on full products beyond the tensor leading term, or exclude a half-dimensional kernel in the torsion-free amenable case. |
+| priority | Test whether the rank inequalities on actual rectangles exclude a signed selfadjoint product with nullity one half, or give a compatible infinite family of support identities. |
 
 ## Current allocation
 
@@ -40,6 +40,18 @@ The [kernel-dimension dichotomy](../claims/Yin_C_A0248_v2.md#decision-reviewed-a
 Under even one amenable failure, every prescribed countable set of nonnegative real numbers occurs as nullities of positive integral matrices in a single finitely generated torsion-free amenable group.
 The proof of this assertion ends before any free product is taken.
 This allows the search for an obstruction to just one specified noninteger value, while the initial group and the group realizing that value can differ.
+
+The [scalar dichotomy](../claims/Yin_C_A0248_v3.md#decision-reviewed-scalar-dichotomy), independently reviewed in [R201 v3](../audits/reviews/Yin_R_A0201_v3.md#scalar-dichotomy), reduces the full zero-divisor assertion to excluding nullity \(1/2\) for a signed selfadjoint scalar with zero identity coefficient, augmentation zero and a nonzero signed finite annihilator.
+The group can be required to have two generators and the kernel projection to use one inverse of an integral scalar.
+In the amenable class the positive sums of hermitian squares with a signed finite annihilator give the separate test at the same nullity.
+The free extensions in the signed selfadjoint and inverse assertions do not preserve amenability.
+
+The [column rank inequalities](../claims/Yin_C_A0396_v1.md#decision-reviewed-column-ranks), independently reviewed in [R338](../audits/reviews/Yin_R_A0338_v1.md#whole-finding), apply to every finite rectangle of group elements and include a coefficient-independent lower bound from each support pattern.
+They keep every common column of that rectangle.
+The examples with large girth in the same result preclude inferring distinct group labels from the two occurrence graphs and cancellation alone.
+For the half-dimensional test, try rectangles made of several translates of the signed supports, tracking how the columns used by two translates intersect.
+A proof must still allow the support sizes and the group to vary.
+
 On torsion-free amenable groups, [L94](../ledger/Yin_L_A0094_v1.md#bounded-gate-collapse-and-amenable-spectral-connectedness) and [L95](../ledger/Yin_L_A0095_v1.md#f0003-f0004-amenable-boundaries-and-quasi-idempotent-barrier) establish that \(\mathcal D_{\mathrm{bdd}}(G)=\operatorname{Div}_{C^*_r(G)}(\mathbb CG)\subseteq C^*_r(G)\) contains no nontrivial idempotents, \(\operatorname{dist}_{\|\cdot\|}(p,C^*_r(G))=\tfrac{1}{2}\) for every nontrivial projection \(p\in\mathcal N(G)\), and \(\sigma(D^*D)=[0,\|D\|^2]\) (with \(\operatorname{cap}(\sigma(D^*D))>2\) for \(0\ne D\in\mathbb Z[G]\), while universal `F0003` bounded-closure equality and `F0004` \(L^2\)-boundedness fail whenever \(\mathbb Z^2\) or \(\mathbb Z^5\le G\)).
 Moreover, for any hypothetical algebraic zero divisor \(0\ne a\in\overline{\mathbb Q}G\) on a torsion-free amenable group, [L95](../ledger/Yin_L_A0095_v1.md#formal-noncommutative-rational-series-exploration) Proposition 3(2) constructs an operator-convergent recognizable series curve \(y_r=\pi(T_r)=\varepsilon_r(\varepsilon_r+a^*a)^{-1}\in\mathcal D_{\mathrm{bdd}}(G)_+\) locked between the \(C^*\)-assembly barrier \(\|y_r-y_r^2\|_{C^*_r(G)}\equiv\tfrac{1}{4}\) near \(r=1\) and the Mahler determinant trace decay \(\tau(y_r-y_r^2)=O(1/|\log(1-r)|)\to 0\) of [C347 v7](../claims/Yin_C_A0347_v7.md#statement), while Proposition 4(1) excludes recognizable geodesic formal series for nontrivial projections on all torsion-free groups of subexponential growth.
 Positive-characteristic product-table lifting and direct-power support filters remain separately organized in the paused reserve [Yin_S_A0009](Yin_S_A0009.md#route), and general Følner window-cut and Cauchy-residue bounds remain deferred within [Yin_S_A0006](Yin_S_A0006.md#route).

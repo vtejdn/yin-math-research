@@ -20,7 +20,11 @@ author: Yin
 ## Current allocation
 
 This reserve main strategy coordinates positive-characteristic-to-complex counterexample transfer and product-table support elimination across A0002 and A0001, together with its two paused substrategies [Yin_S_A0008](Yin_S_A0008.md#route) (characteristic-two four-line cone lifting) and [Yin_S_A0011](Yin_S_A0011.md#route) (direct-power alternating Gram and coefficient-descent tests), while active characteristic-zero triple-commutator normality and amenable \(C^*\)-assembly pinching proceed in [Yin_S_A0010](Yin_S_A0010.md#route).
-The current mathematical priority within this reserve is the residual support \(\{1,u,v\}\) in the common kernel of the type and seven-valued characters.
+The [tensor argument](../claims/Yin_C_A0110_v9.md#decision-reviewed-tensor-triples), independently reviewed in [R335](../audits/reviews/Yin_R_A0335_v1.md#whole-finding), resolves the former three-label finite-annihilator question in the Gardam group, including the common kernel of the type and seven-valued characters.
+It covers all finite opposite supports on either side in characteristic zero and characteristic two.
+Its analytic rank conclusion for triples still needs a nonconstant character among the two specified there.
+The [full tensor test](../claims/Yin_C_A0110_v10.md#decision-reviewed-tensor-detection), independently reviewed in [R335 v2](../audits/reviews/Yin_R_A0335_v2.md#whole-finding), handles detection of characteristic-two products at a support-dependent size and exhibits the limits of fixed dimensions and leading terms.
+Use the earlier cubic and short-chain calculations below as comparisons for stronger support tests.
 The [full-rank theorem](../claims/Yin_C_A0109_v1.md#statement) already handles the seven positive generators and the stated character-separated supports, so those cases are not a new search target.
 The [coupled cubic and coefficient-field result](../claims/Yin_C_A0110_v2.md#statement) proves that the common-norm test already follows from the original cubic test.
 The natural and contragredient representations must select the same irreducible cubic using the same reduced coefficient ratio.
@@ -56,11 +60,11 @@ The [bounded J5 probe](../computations/programs/Yin_J_A0005/readme.md#separate-c
 It supplies no new finite-annihilator support coverage.
 
 Stop the first-residue sufficiency branch and do not expand the same word list as a substitute for a new mechanism.
-The bounded comparison selected the [five-label characteristic-zero commutator test](Yin_S_A0010.md#current-allocation) as the current A0002 investigation.
-It has an actual finite group input and an exact coefficient calculation, whereas the modular branch still lacks a selected collected source tuple and the residual chain branch lacks a new actual-image bridge.
-A higher-jet reformulation alone is insufficient: v5 already gives finite exact systems over the rational center.
-Reopen this route for a structural restriction on the remaining actual words, a genuinely surviving input that discriminates a stronger test, or a validated source tuple with its complete product data.
-The actual residual degree-one implication and the chains of degrees two and three remain open, and the Gardam subproblem does not replace the full Task.
+For the current characteristic-zero investigations see [S10](Yin_S_A0010.md#current-allocation).
+The modular branch still lacks a selected collected source tuple.
+The short-chain calculation alone gives finite exact systems over the rational center.
+Reopen this route for a stronger test on larger actual supports or a validated source tuple with its complete product data.
+The earlier chain tests are no longer required to exclude three-term annihilators.
 
 The modular-lifting direction resumes only with collected factors, their actual product table and the residual element of one fixed integral lift.
 The [MD26 package check](../audits/literature/MD26/Yin_U001.md#published-package-executability) and [Mia26 realization check](../audits/literature/Mia26/Yin_U001.md#realization-boundary) found no selected collected tuple in the inspected originals and supplements.
