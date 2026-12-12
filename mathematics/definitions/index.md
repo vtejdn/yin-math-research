@@ -576,3 +576,13 @@ The [lower-envelope argument](../claims/Yin_C_F0348_v1.md#lower-envelope) uses t
 
 The [recursive definition](../claims/Yin_C_F0186_v37.md#elliptic-definition) follows Definition 2.1 in the [KPV17 author manuscript](../audits/literature/KPV17/readme.md), including the kernel restriction for a semidefinite multiplier.
 The [Wigner logarithm proof](../claims/Yin_C_F0186_v37.md#argument) uses this recursion for deterministic inverse-tail estimates.
+
+### Affiliated-cohomology rank density, weak-Atiyah kernel condition, and wq-normal subgroups
+
+Exact source homes in [PT11 arXiv v2](../audits/literature/PT11/readme.md#arxiv-v2-edition): [rank-dense right-\(LG\)-module inclusions and affiliated \(1\)-cocycles](../audits/literature/PT11/Yin_U001.md#rank-dense-and-affiliated-cohomology) (p. 6), the [integral weak-Atiyah \(\ell^2\)-kernel condition \((\star)\)](../audits/literature/PT11/Yin_U001.md#weak-atiyah-condition-star) (p. 11), and the [\(s\)-normal, \(q\)-normal, \(ws\)-normal, and \(wq\)-normal subgroup hierarchy](../audits/literature/PT11/Yin_U001.md#wq-and-ws-normality-definitions) (Section 5.1, p. 14).
+Consumer navigation: comparison with scaling-HNN Bass--Serre derivations in [L94](../ledger/Yin_L_A0094_v1.md#abstract-semifir-versus-affiliated-closure).
+
+### Operator-valued h-transform subordination map and Anderson's selfadjoint linearization
+
+Exact source homes in [BMS17 arXiv v3](../audits/literature/BMS17/readme.md#arxiv-v3-edition): the [non-tracial \(C^*\)-operator-valued \(h\)-transform and Earle--Hamilton fixed-point map \(f_b\)](../audits/literature/BMS17/Yin_U001.md#operator-valued-transforms-and-subordination) (Section 2, pp. 5--7) and [Anderson's selfadjoint polynomial linearization \(L_p\)](../audits/literature/BMS17/Yin_U001.md#definition-anderson-linearization) (Definition 3.1 and Corollary 3.5, pp. 16--19, requiring algebraic invertibility of the lower-right block \(Q\) in the polynomial matrix ring).
+Consumer navigation: comparison with bounded diffuse-unitary inverse-layer linearization in [L94](../ledger/Yin_L_A0094_v1.md#bounded-additive-linearization-of-the-inverse-layer).
