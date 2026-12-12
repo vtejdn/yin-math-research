@@ -265,7 +265,11 @@ They are advisory and do not override explicit writing conventions.
 Saved writing preferences and notes are consulted as needed in later relevant writing.
 The agent continually revises, merges and condenses the notes in response to new feedback; formal preferences and manuscript conventions are updated based on the author's explicit requirements or expressly adopted choices.
 
-### <a id="lean-formalization"></a>Lean formalization
+## <a id="lean-formalization"></a>Lean formalization
+
+Under construction.
+
+## Public support
 
 Under construction.
 
@@ -273,7 +277,7 @@ Under construction.
 
 ### Framework version
 
-The current framework version is 0.12.1.
+The current framework version is 0.14.1.
 
 When automatic checks are enabled and network access is permitted,
 the [agent](#notion-agent) checks the [official ACME framework](https://github.com/vtejdn/acme) for a newer version at the start of work, at most once per UTC day.
@@ -375,7 +379,7 @@ A Task organizes research around a precise mathematical objective, its authorize
 | Task status | Meaning for the reader |
 | --- | --- |
 | `proposed` | A research question has been put forward but has not yet become an active research objective. |
-| `active` | The investigation is authorized and remains ongoing. |
+| `active` | The Task is authorized and remains a research goal. |
 | `paused` | The investigation is deliberately on hold, with an intention and a stated basis for resuming it. |
 | `blocked` | A specific missing input or unmet prerequisite prevents the next necessary step. The record explains what is needed for progress to resume. |
 | `completed` | The agreed completion criteria have been met, with supporting mathematical evidence and the required review. |

@@ -1,13 +1,13 @@
 /.tmp/
-/.generated/
+/.agents/
 /execution/
 /.vscode/
 /.codex/
-/.pytest_cache/
 /.venv/
 /repository/.lock
 /repository/framework-update-check.json
 # Local credentials must not enter Git history.
+/profiles/*/secrets/
 /profiles/*/secrets.md
 __pycache__/
 *.py[cod]
@@ -18,6 +18,3 @@ __pycache__/
 /mathematics/literature/**/*.pdf
 
 # Manuscript and presentation outputs use collection-local .gitignore rules.
-
-# Machine-local Windows cache artifacts.
-/%SystemDrive%/

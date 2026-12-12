@@ -274,7 +274,11 @@ Son recomendaciones auxiliares y no sustituyen las convenciones explícitas de r
 Las preferencias y notas guardadas se consultan según sea necesario en posteriores trabajos de redacción relacionados.
 El agente revisa, combina y condensa las notas a medida que recibe nuevos comentarios; las preferencias formales y las convenciones del manuscrito se actualizan conforme a las exigencias explícitas o las decisiones adoptadas por el autor.
 
-### <a id="lean-formalization"></a>Formalización en Lean
+## <a id="lean-formalization"></a>Formalización en Lean
+
+En elaboración.
+
+## Apoyo público
 
 En elaboración.
 
@@ -282,7 +286,7 @@ En elaboración.
 
 ### Versión del marco
 
-La versión actual del marco es 0.12.1.
+La versión actual del marco es 0.14.1.
 
 Cuando las comprobaciones automáticas estén activadas y se permita el acceso a la red,
 el [agente](#notion-agent) comprobará al comenzar el trabajo si hay una versión más reciente del [marco ACME oficial](https://github.com/vtejdn/acme), como máximo una vez por día UTC.
@@ -384,7 +388,7 @@ Un Task organiza la investigación en torno a un objetivo matemático preciso, s
 | Estado del Task | Significado para el lector |
 | --- | --- |
 | `proposed` | Se ha planteado una pregunta de investigación, pero aún no se ha convertido en un objetivo de investigación activo. |
-| `active` | La investigación está autorizada y sigue en curso. |
+| `active` | Está autorizado y sigue siendo un objetivo de investigación. |
 | `paused` | La investigación está detenida deliberadamente, con intención de retomarla y una base explícita para hacerlo. |
 | `blocked` | Una entrada concreta que falta o un requisito previo incumplido impide el siguiente paso necesario. El registro explica qué se necesita para reanudar el avance. |
 | `completed` | Se han cumplido los criterios de finalización acordados, con evidencia matemática de apoyo y la revisión necesaria. |

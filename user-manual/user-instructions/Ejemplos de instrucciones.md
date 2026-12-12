@@ -9,6 +9,10 @@ Adapte la redacción a su pregunta, sus archivos y el alcance real del trabajo.
 
 ## <a id="setup"></a>Instrucciones de configuración
 
+Utilice estos ejemplos para instalar ACME, preparar su espacio de trabajo y configurar Git, los repositorios remotos y el apoyo público.
+
+### Configurar el espacio de trabajo
+
 Utilice estos ejemplos para preparar su espacio de trabajo, registrar su identidad de autor y configurar los recursos locales.
 Consulte la sección de [configuración](<../Manual de usuario.md#setup>) del manual para conocer el orden de los pasos de instalación y registro.
 
@@ -16,15 +20,29 @@ Consulte la sección de [configuración](<../Manual de usuario.md#setup>) del ma
 | --- | --- |
 | <a id="install-acme"></a> Descargue e instale ACME (https://github.com/vtejdn/acme) en `D:\my-math-repository`. | Antes de la primera instalación, confirmar que la raíz local real del proyecto y cualquier repositorio remoto del proyecto seleccionado no contengan contenido ni historial del proyecto, salvo la configuración inicial de Git. Si algún destino ya está ocupado, conservarlo, detener esta instalación e indicar qué lado está ocupado. Solo tras confirmar que todos los destinos aplicables están vacíos, instalar los archivos de la versión oficial seleccionada en la raíz del proyecto sin los metadatos Git del repositorio oficial; completar la configuración necesaria, verificar la versión y los puntos de entrada, e informar de la ubicación, la versión y el trabajo pendiente. Una instalación ACME existente sigue el procedimiento de actualización autorizado; incorporarse a una colaboración implica clonar su repositorio real de investigación. |
 | <a id="register"></a> Registre Ali como mi clave de autor; utilice Alice como nombre completo. | Tras comprobar la clave y los registros existentes, utilizar los valores proporcionados: `Ali` como clave de autor y `Alice` como nombre para la atribución de `LICENSE`. Registrarle, añadir la atribución conservando las identidades y los avisos existentes, y asociar esta copia de trabajo con `Ali` si utiliza Git. |
+| <a id="setup-repo"></a> Establezca la clave del repositorio en `〈clave del repositorio〉`. | Validar la clave elegida, registrar un valor válido y actualizar las referencias actuales afectadas; pedirle otra elección si no es válida. La clave del repositorio es independiente de la abreviatura, el nombre completo y el título del README del proyecto; conservar el significado de las claves de autor, las identidades de los materiales y los datos históricos de procedencia. |
+| Establezca la abreviatura y el nombre completo del repositorio en `〈abreviatura〉` y `〈nombre completo〉`. | Registrar la abreviatura y el nombre completo del proyecto elegidos por separado, comprobando que ambos sean texto no vacío de una sola línea. Utilizarlos para formar el encabezado principal del README «〈abreviatura〉: 〈nombre completo〉», mantener la coherencia entre la configuración y el título y conservar el resto del texto. La clave del repositorio se establece por separado. |
+
+### Configurar Git
+
+| Ejemplo de instrucción | Acciones esperadas del agente |
+| --- | --- |
 | <a id="install-git"></a> Instale [Git](<../git-repository/Repositorios Git.md#notion-git>). | Comprobar si Git ya está instalado, instalarlo si es necesario e informar de la versión disponible y de los pasos de configuración pendientes. |
 | <a id="setup-git"></a> Establezca el nombre para los commits de Git de este repositorio en `Alice` y el correo electrónico en `alice@email.com`. | Comprobar la identidad de Git efectiva para los commits de este repositorio. Configurar el nombre y el correo electrónico proporcionados en el ámbito del repositorio o del árbol de trabajo cuando sea necesario. Verificar que coincidan con los datos de identidad Git registrados para el autor e informar de los valores efectivos. |
+
+### Configurar el repositorio remoto
+
+| Ejemplo de instrucción | Acciones esperadas del agente |
+| --- | --- |
 | Explíqueme cómo conectarme a [GitHub](<../git-repository/Repositorios Git.md#notion-github>). | Explicar cómo iniciar sesión, autenticarse y conectarse a un repositorio remoto, indicando los pasos que debe completar personalmente. |
 | <a id="test-github-ssh"></a> Pruebe mi conexión SSH a GitHub. | Probar la autenticación con `ssh -T git@github.com` usando la configuración de SSH prevista para Git y sustituir el nombre del host por el alias configurado, si lo hay. Antes de aceptar una clave de host nueva, comprobar que su huella digital coincida con una de las publicadas por GitHub. Dar por correcta la autenticación si GitHub la confirma en su mensaje, aunque el código de salida sea `1`. Informar de la cuenta que aparece en el mensaje y de cualquier discrepancia con la cuenta esperada. Si la prueba falla, indicar el error concreto. [Guía de GitHub para probar la conexión SSH](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/testing-your-ssh-connection) |
 | He configurado la conexión a GitHub. Compruebe la conexión. | Identificar el repositorio de GitHub de destino y ejecutar `git ls-remote` mediante la conexión SSH o HTTPS configurada para comprobar el acceso de lectura. Si el repositorio está vacío, la comprobación puede tener éxito sin devolver referencias. Indicar el destino, el protocolo utilizado, la cuenta si se pudo verificar y el resultado de la lectura o el error concreto. [Referencia de Git para `ls-remote`](https://git-scm.com/docs/git-ls-remote) |
-| <a id="setup-repo"></a> Establezca la clave del repositorio en `〈clave del repositorio〉`. | Validar la clave elegida, registrar un valor válido y actualizar las referencias actuales afectadas; pedirle otra elección si no es válida. La clave del repositorio es independiente de la abreviatura, el nombre completo y el título del README del proyecto; conservar el significado de las claves de autor, las identidades de los materiales y los datos históricos de procedencia. |
-| Establezca la abreviatura y el nombre completo del repositorio en `〈abreviatura〉` y `〈nombre completo〉`. | Registrar la abreviatura y el nombre completo del proyecto elegidos por separado, comprobando que ambos sean texto no vacío de una sola línea. Utilizarlos para formar el encabezado principal del README «〈abreviatura〉: 〈nombre completo〉», mantener la coherencia entre la configuración y el título y conservar el resto del texto. La clave del repositorio se establece por separado. |
 | <a id="connect-github"></a> Configure Git y conéctelo a mi repositorio vacío <https://github.com/alice/acme>. | Comprobar el directorio del proyecto actual y confirmar, con el método de autenticación elegido, que el repositorio remoto indicado se puede leer y no contiene contenido ni historial del proyecto. Al preparar una primera instalación, comprobar también que el directorio local esté vacío salvo por la configuración de Git y dejar para después de la instalación la configuración del repositorio en ACME, el registro del autor y la asociación de la copia de trabajo. Si se cumplen las condiciones, inicializar Git según sea necesario, configurar el remoto y verificar la conexión, conservando los commits existentes y los demás ajustes. Informar del resultado de la conexión. Si un destino no cumple las condiciones o no se puede verificar, preservar su estado y explicar el motivo. Si se cumplen las condiciones y el encargo incluye inicializar el proyecto en GitHub, añadir el tema `acme-math` al repositorio elegido si falta, conservando los temas existentes y la visibilidad del repositorio. Confirmar que el tema está presente o explicar qué impidió comprobarlo o añadirlo. Si el encargo se limita a configurar el remoto localmente, modificar solo la configuración local de Git. |
 | <a id="clone-repo"></a> [Clone](<../Manual de usuario.md#notion-clone>) el repositorio de mi colaborador <https://github.com/alice/acme> y regístreme como Bob. | Clonar el repositorio compartido y comprobar la clave de autor `Bob`, su identidad real y los registros existentes. En un primer registro, preguntar antes por el nombre de atribución de `LICENSE` elegido de forma independiente y después registrar al autor y añadir el aviso necesario. Reutilizar una identidad existente aplicable, asociar la nueva copia de trabajo Git con la clave verificada, conservar los autores y materiales de investigación existentes y explicar la configuración de identidad de los commits de Git. |
+
+### <a id="setup-public-support"></a>Configurar el apoyo público
+
+En elaboración.
 
 ## <a id="research"></a>Instrucciones de investigación
 
@@ -113,6 +131,10 @@ Utilice estos ejemplos para las operaciones de [Git](<../git-repository/Reposito
 | Importe mis preferencias de redacción y el manuscrito F0001 desde mi repositorio `〈URL del repositorio〉`. | Importar las preferencias personales de redacción seleccionadas que sigan siendo aplicables, junto con los archivos fuente, las figuras, la bibliografía y el apoyo matemático necesario para el manuscrito F0001; conservar la autoría y el alcance de las preferencias, reutilizar los materiales locales existentes, reparar las referencias, realizar las comprobaciones de compilación necesarias e informar de las entradas que falten y de los problemas pendientes. |
 | Reciba materiales relacionados con el Task A0001 de Alice desde `〈URL del repositorio〉`. | Verificar el repositorio de origen y la identidad de autor de Alice, seleccionar los resultados, argumentos, cálculos y revisiones relacionados con A0001 que sean necesarios para esta solicitud y reutilizar los materiales existentes adecuados; conservar la autoría original, las fuentes exactas, todo el contenido matemático necesario y las limitaciones reales de las revisiones, e informar de las entradas necesarias que no estén disponibles. Realizar la investigación posterior dentro de su propio Task y de su autorización. |
 
+### Apoyo público
+
+En elaboración.
+
 ### Mantenimiento habitual
 
 | Ejemplo de instrucción | Acciones esperadas del agente |
@@ -128,6 +150,8 @@ Utilice estos ejemplos para las operaciones de [Git](<../git-repository/Reposito
 | Acepte las reparaciones de materiales según las reglas del marco. | Encargar a un agente independiente que no haya participado en la inspección o reparación del mismo alcance ni heredado las discusiones sustantivas relacionadas que compruebe las reparaciones presentadas y los documentos y programas que citen estos materiales o dependan de ellos frente a los problemas originales y las reglas actuales, e informe del alcance aceptado o rechazado. Retirar de las listas de pendientes solo las partes aceptadas dentro de las facultades reales de resolución del autor correspondiente o de la parte receptora, conservando los puntos fallidos, no aceptados, fuera del alcance y añadidos simultáneamente; durante la aceptación no se reparan materiales, y la aceptación de conformidad no equivale a revisión matemática independiente. |
 
 ## <a id="writing-instructions"></a>Redacción de manuscritos
+
+Utilice estos ejemplos para redactar y corregir manuscritos, mantener las preferencias y convenciones de redacción, revisar manuscritos y buscar bibliografía relacionada.
 
 | Ejemplo de instrucción | Acciones esperadas del agente |
 | --- | --- |
@@ -150,3 +174,4 @@ Utilice estos ejemplos para las operaciones de [Git](<../git-repository/Reposito
 
 | Ejemplo de instrucción | Acciones esperadas del agente |
 | --- | --- |
+

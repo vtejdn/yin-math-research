@@ -274,7 +274,11 @@ Sie sind beratend und setzen ausdrückliche Schreibvereinbarungen nicht außer K
 Gespeicherte Schreibpräferenzen und Notizen werden bei späteren einschlägigen Schreibarbeiten nach Bedarf herangezogen.
 Der Agent überarbeitet, bündelt und strafft die Notizen fortlaufend anhand neuer Rückmeldungen; formelle Präferenzen und Manuskriptvereinbarungen werden aufgrund ausdrücklicher Anforderungen des Autors oder seiner ausdrücklichen Übernahme entsprechender Vorgaben aktualisiert.
 
-### <a id="lean-formalization"></a>Formalisierung in Lean
+## <a id="lean-formalization"></a>Formalisierung in Lean
+
+In Arbeit.
+
+## Öffentliche Unterstützung
 
 In Arbeit.
 
@@ -282,7 +286,7 @@ In Arbeit.
 
 ### Version des Rahmenwerks
 
-Die aktuelle Version des Rahmenwerks ist 0.12.1.
+Die aktuelle Version des Rahmenwerks ist 0.14.1.
 
 Wenn automatische Prüfungen aktiviert sind und Netzwerkzugriff erlaubt ist,
 prüft der [Agent](#notion-agent) zu Arbeitsbeginn höchstens einmal pro UTC-Tag, ob eine neuere Version des [offiziellen ACME-Rahmenwerks](https://github.com/vtejdn/acme) verfügbar ist.
@@ -384,7 +388,7 @@ Ein Task organisiert Forschung um ein präzises mathematisches Ziel, seinen frei
 | Task-Status | Bedeutung für den Leser |
 | --- | --- |
 | `proposed` | Eine Forschungsfrage wurde vorgeschlagen, ist aber noch kein aktives Forschungsziel. |
-| `active` | Die Untersuchung ist freigegeben und wird weitergeführt. |
+| `active` | Der Task ist freigegeben und bleibt als Forschungsziel bestehen. |
 | `paused` | Die Untersuchung ist bewusst unterbrochen; die Absicht und eine ausdrücklich genannte Grundlage zur Fortsetzung sind festgehalten. |
 | `blocked` | Eine konkret fehlende Eingabe oder unerfüllte Voraussetzung verhindert den nächsten notwendigen Schritt. Der Eintrag erläutert, was für weitere Fortschritte benötigt wird. |
 | `completed` | Die vereinbarten Abschlusskriterien sind mit unterstützenden mathematischen Belegen und der erforderlichen Prüfung erfüllt. |

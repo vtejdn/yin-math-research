@@ -274,7 +274,11 @@ Elles ont valeur de conseil et ne remplacent pas les conventions de rédaction e
 Les préférences et les notes enregistrées sont consultées au besoin lors des travaux de rédaction ultérieurs pertinents.
 L’agent révise, fusionne et condense les notes au fil des nouveaux retours ; les préférences formelles et les conventions du manuscrit sont mises à jour selon les exigences explicites ou les choix adoptés par l’auteur.
 
-### <a id="lean-formalization"></a>Formalisation en Lean
+## <a id="lean-formalization"></a>Formalisation en Lean
+
+En cours de rédaction.
+
+## Soutien du public
 
 En cours de rédaction.
 
@@ -282,7 +286,7 @@ En cours de rédaction.
 
 ### Version du cadre
 
-La version actuelle du cadre est 0.12.1.
+La version actuelle du cadre est 0.14.1.
 
 Lorsque les vérifications automatiques sont activées et que l’accès au réseau est autorisé,
 l’[agent](#notion-agent) vérifie au début du travail, au plus une fois par jour UTC, si une nouvelle version du [cadre ACME officiel](https://github.com/vtejdn/acme) est disponible.
@@ -384,7 +388,7 @@ Un Task organise la recherche autour d’un objectif mathématique précis, de s
 | État du Task | Signification pour le lecteur |
 | --- | --- |
 | `proposed` | Une question de recherche a été proposée, mais n’est pas encore devenue un objectif de recherche actif. |
-| `active` | La recherche est autorisée et se poursuit. |
+| `active` | Le Task est autorisé et reste un objectif de recherche. |
 | `paused` | La recherche est volontairement suspendue, avec une intention de reprise et une base explicitement indiquée pour celle-ci. |
 | `blocked` | Une donnée d’entrée précise manque ou un prérequis n’est pas satisfait, empêchant la prochaine étape nécessaire. L’enregistrement explique ce qui est requis pour reprendre la progression. |
 | `completed` | Les critères d’achèvement convenus sont satisfaits, avec les éléments mathématiques justificatifs et la vérification requise. |

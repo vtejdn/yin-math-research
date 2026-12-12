@@ -9,6 +9,10 @@ Adapt the wording to your actual question, files and scope.
 
 ## <a id="setup"></a>Setup instructions
 
+Use these examples to install ACME, prepare your workspace, configure Git and a remote repository, and set up public support.
+
+### Set up your workspace
+
 Use these examples to prepare your workspace, register your author identity and configure local resources.
 See the manual's [setup](../user-manual.md#setup) section for the sequence of installation and registration steps.
 
@@ -16,15 +20,29 @@ See the manual's [setup](../user-manual.md#setup) section for the sequence of in
 | --- | --- |
 | <a id="install-acme"></a> Download and install ACME (https://github.com/vtejdn/acme) in `D:\my-math-repository`. | Before first installation, confirm that the actual local project root and any selected project remote contain no project content or history apart from Git setup. If either is occupied, preserve it, stop this installation and report which side is occupied. Once all applicable targets are confirmed empty, install files from the selected official version at the project root without the official repository's Git metadata; complete necessary setup, verify the version and entry points, and report the location, version and unfinished work. Existing ACME installations follow the upgrade procedure when authorized; joining a collaboration uses a clone of its actual research repository. |
 | <a id="register"></a>Register Ali as my author key; use Alice for the full name. | Use the supplied `Ali` as your author key and `Alice` as your `LICENSE` attribution name, after checking the key and existing registrations. Register you, add the attribution while preserving existing identities and notices, and associate this working copy with `Ali` if it uses Git. |
+| <a id="setup-repo"></a> Set the repository key to `〈repository key〉`. | Validate the selected repository key, record a valid value and update affected current references; ask you to choose another if it is invalid. The repository key is independent of the project abbreviation, full name and README title; preserve the meaning of author keys, material identities and historical source facts. |
+| Set the repository abbreviation and full name to `〈abbreviation〉` and `〈full name〉`. | Record your separately chosen project abbreviation and full name, checking that both are nonempty single-line text. Use them to form the README's main heading as “〈abbreviation〉: 〈full name〉”, keeping the configuration and heading consistent and preserving the remaining prose. Set the repository key separately from these choices. |
+
+### Set up Git
+
+| Example instruction | Expected agent actions |
+| --- | --- |
 | <a id="install-git"></a> Install [Git](../git-repository/git-repository.md#notion-git). | Check whether Git is already installed, install it if needed, and report the available version and any remaining setup steps. |
 | <a id="setup-git"></a> Set the Git commit name to `Alice` and email to `alice@email.com` for this repository. | Check the effective Git commit identity for this repository. Configure the supplied name and email at the repository or worktree scope when needed. Verify that they match the registered author's Git identity mapping and report the effective values. |
+
+### Set up a remote repository
+
+| Example instruction | Expected agent actions |
+| --- | --- |
 | Tell me how to connect to [GitHub](../git-repository/git-repository.md#notion-github). | Explain how to sign in, authenticate and connect to a remote repository, identifying any steps you need to complete yourself. |
 | <a id="test-github-ssh"></a> Test my SSH connection to GitHub | Test authentication with `ssh -T git@github.com` using the SSH settings intended for Git, substituting the configured host alias if applicable. Verify any new host key's fingerprint against GitHub's published values before accepting it. Treat GitHub's authentication greeting as success even with exit status `1`. Report the account named in the greeting and any mismatch with the expected account, or report the specific failure. [GitHub's SSH test guide](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/testing-your-ssh-connection) |
 | I have set up the connection to Github. Test the connection. | Identify the intended GitHub repository and use `git ls-remote` over its configured SSH or HTTPS connection to test read access. A successful check can return no refs for an empty repository. Report the target, transport, verified account if available, and read result or specific error. [Git reference for `ls-remote`](https://git-scm.com/docs/git-ls-remote) |
-| <a id="setup-repo"></a> Set the repository key to `〈repository key〉`. | Validate the selected repository key, record a valid value and update affected current references; ask you to choose another if it is invalid. The repository key is independent of the project abbreviation, full name and README title; preserve the meaning of author keys, material identities and historical source facts. |
-| Set the repository abbreviation and full name to `〈abbreviation〉` and `〈full name〉`. | Record your separately chosen project abbreviation and full name, checking that both are nonempty single-line text. Use them to form the README's main heading as “〈abbreviation〉: 〈full name〉”, keeping the configuration and heading consistent and preserving the remaining prose. Set the repository key separately from these choices. |
 | <a id="connect-github"></a>Set up Git and connect it to my empty repository <https://github.com/alice/acme>. | Check the current project directory and use the chosen authentication method to confirm that the specified remote can be read and has no project content or history. When preparing for a first installation, also confirm that the local directory is empty apart from Git setup and leave ACME repository settings, author registration and working copy binding until after installation. If the conditions are met, initialize Git as needed, configure the remote and verify the connection, preserving existing commits and other settings. Report the connection result. If a target does not meet the conditions or cannot be verified, preserve its current state and explain why. If the setup conditions are met and the request includes initializing the GitHub project, add `acme-math` to the selected repository's Topics when absent, preserving its existing Topics and visibility. Confirm that the Topic is present or explain what prevented checking or adding it. For a request limited to local remote configuration, change only local Git settings. |
 | <a id="clone-repo"></a> [Clone](../user-manual.md#notion-clone) my collaborator's repository <https://github.com/alice/acme> and register me as Bob. | Clone the shared repository and check the author key `Bob`, your actual identity and existing registration. For first registration, ask for your independently chosen `LICENSE` attribution name before registering you and adding any required notice. Reuse an applicable existing identity, associate the new Git working copy with the verified author key, preserve existing authors and research materials, and explain the Git commit identity settings. |
+
+### <a id="setup-public-support"></a>Set up public support
+
+Under construction.
 
 ## <a id="research"></a>Research instructions
 
@@ -113,6 +131,10 @@ Use these examples for [Git](../git-repository/git-repository.md#notion-git) ope
 | Import my writing settings and manuscript F0001 from my repository `〈repository URL〉`. | Import the selected personal writing settings that still apply, along with the source files, figures, bibliography and necessary mathematical support for manuscript F0001; preserve authorship and the scope of the settings, reuse existing local materials, repair references, perform necessary build checks, and report missing inputs and remaining issues. |
 | Receive materials related to Alice's Task A0001 from `〈repository URL〉`. | Verify the source repository and Alice's author identity, select the results, arguments, computations and reviews related to A0001 that are needed for this request, and reuse adequate existing materials; preserve original authorship, exact sources, complete necessary mathematics and actual review limitations, and report unavailable necessary inputs. Conduct subsequent research under your own Task and authorization. |
 
+### Public support
+
+Under construction.
+
 ### Routine maintenance
 
 | Example instruction | Expected agent actions |
@@ -128,6 +150,8 @@ Use these examples for [Git](../git-repository/git-repository.md#notion-git) ope
 | Accept material repairs according to the framework rules. | Have an independent agent that neither participated in inspection or repair of the same scope nor inherited related substantive discussion check submitted repairs and documents and programs that cite or depend on these materials against the original issues and current rules, and report which repairs pass or fail and the scope checked. Clear accepted worklist portions only within actual author-side or receiving-side disposition authority, retaining failed, unaccepted, out-of-scope and concurrently added items; acceptance does not repair materials, and conformity acceptance is not independent mathematical review. |
 
 ## <a id="writing-instructions"></a>Writing manuscripts
+
+Use these examples to write and revise manuscripts, maintain writing preferences and conventions, review manuscripts and search for related literature.
 
 | Example instruction | Expected agent actions |
 | --- | --- |
@@ -150,3 +174,4 @@ Use these examples for [Git](../git-repository/git-repository.md#notion-git) ope
 
 | Example instruction | Expected agent actions |
 | --- | --- |
+

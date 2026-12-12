@@ -46,14 +46,14 @@ Retained fixed decisions keep their exact scope; history is navigation, not a ne
 | Yin_T_A0001 | [v1](Yin_T_A0001_v1.md) | [decision-initial](Yin_T_A0001_v1.md#decision-initial) |
 | Yin_T_A0002 | [v1](Yin_T_A0002_v1.md) | [decision-initial](Yin_T_A0002_v1.md#decision-initial) |
 | Yin_T_A0003 | [v1](Yin_T_A0003_v1.md) | [decision-proposed](Yin_T_A0003_v1.md#decision-proposed) |
-| Yin_T_A0003 | [v2](Yin_T_A0003_v2.md) | [decision-revised-objective](Yin_T_A0003_v2.md#decision-revised-objective); [decision-finite-rank-characterization](Yin_T_A0003_v2.md#decision-finite-rank-characterization) |
+| Yin_T_A0003 | [v2](Yin_T_A0003_v2.md) | [decision-revised-objective](Yin_T_A0003_v2.md#decision-revised-objective)<br>[decision-finite-rank-characterization](Yin_T_A0003_v2.md#decision-finite-rank-characterization) |
 | Yin_T_A0003 | [v3](Yin_T_A0003_v3.md) | [decision-reopened](Yin_T_A0003_v3.md#decision-reopened) |
 | Yin_T_A0004 | [v1](Yin_T_A0004_v1.md) | [decision-initial](Yin_T_A0004_v1.md#decision-initial) |
 | Yin_T_F0001 | [v1](Yin_T_F0001_v1.md) | [decision-candidate-0001](Yin_T_F0001_v1.md#decision-candidate-0001) |
 | Yin_T_F0001 | [v2](Yin_T_F0001_v2.md) | [decision-candidate-0005](Yin_T_F0001_v2.md#decision-candidate-0005) |
 | Yin_T_F0001 | [v3](Yin_T_F0001_v3.md) | [decision-candidate-0006](Yin_T_F0001_v3.md#decision-candidate-0006) |
 | Yin_T_F0001 | [v4](Yin_T_F0001_v4.md) | [decision-candidate-0007](Yin_T_F0001_v4.md#decision-candidate-0007) |
-| Yin_T_F0001 | [v5](Yin_T_F0001_v5.md) | [decision-candidate-0008](Yin_T_F0001_v5.md#decision-candidate-0008); [decision-candidate-0009](Yin_T_F0001_v5.md#decision-candidate-0009) |
+| Yin_T_F0001 | [v5](Yin_T_F0001_v5.md) | [decision-candidate-0008](Yin_T_F0001_v5.md#decision-candidate-0008)<br>[decision-candidate-0009](Yin_T_F0001_v5.md#decision-candidate-0009) |
 | Yin_T_F0001 | [v6](Yin_T_F0001_v6.md) | [decision-candidate-0010](Yin_T_F0001_v6.md#decision-candidate-0010) |
 | Yin_T_F0001 | [v7](Yin_T_F0001_v7.md) | [decision-candidate-0011](Yin_T_F0001_v7.md#decision-candidate-0011) |
 | Yin_T_F0002 | [v1](Yin_T_F0002_v1.md) | [decision-candidate-0001](Yin_T_F0002_v1.md#decision-candidate-0001) |
@@ -65,14 +65,14 @@ Retained fixed decisions keep their exact scope; history is navigation, not a ne
 | Yin_T_F0006 | [v1](Yin_T_F0006_v1.md) | [decision-candidate-0001](Yin_T_F0006_v1.md#decision-candidate-0001) |
 | Yin_T_F0007 | [v1](Yin_T_F0007_v1.md) | [decision-candidate-0001](Yin_T_F0007_v1.md#decision-candidate-0001) |
 | Yin_T_F0008 | [v1](Yin_T_F0008_v1.md) | [decision-candidate-0001](Yin_T_F0008_v1.md#decision-candidate-0001) |
-| Yin_T_F0009 | [v1](Yin_T_F0009_v1.md) | [decision-candidate-0001](Yin_T_F0009_v1.md#decision-candidate-0001); [decision-candidate-0002](Yin_T_F0009_v1.md#decision-candidate-0002) |
-| Yin_T_F0010 | [v1](Yin_T_F0010_v1.md) | [decision-initial](Yin_T_F0010_v1.md#decision-initial); [decision-completed-single-haar-analysis-2026-10-13](Yin_T_F0010_v1.md#decision-completed-single-haar-analysis-2026-10-13) |
-| Yin_T_F0011 | [v1](Yin_T_F0011_v1.md) | [decision-initial](Yin_T_F0011_v1.md#decision-initial); [decision-pause-after-round](Yin_T_F0011_v1.md#decision-pause-after-round); [decision-resume-normal-converse](Yin_T_F0011_v1.md#decision-resume-normal-converse); [decision-complete-comparison](Yin_T_F0011_v1.md#decision-complete-comparison) |
-| Yin_T_F0012 | [v1](Yin_T_F0012_v1.md) | [decision-initial](Yin_T_F0012_v1.md#decision-initial); [decision-full-polynomial-proof](Yin_T_F0012_v1.md#decision-full-polynomial-proof) |
-| Yin_T_F0012 | [v2](Yin_T_F0012_v2.md) | [decision-almost-sure-reopened](Yin_T_F0012_v2.md#decision-almost-sure-reopened); [decision-almost-sure-completed](Yin_T_F0012_v2.md#decision-almost-sure-completed) |
-| Yin_T_F0012 | [v3](Yin_T_F0012_v3.md) | [decision-finite-variance-reopened](Yin_T_F0012_v3.md#decision-finite-variance-reopened); [decision-original-brown-limit-completed](Yin_T_F0012_v3.md#decision-original-brown-limit-completed) |
-| Yin_T_F0013 | [v1](Yin_T_F0013_v1.md) | [decision-separated-determinant-objective](Yin_T_F0013_v1.md#decision-separated-determinant-objective); [decision-original-affine-limsup-completed](Yin_T_F0013_v1.md#decision-original-affine-limsup-completed) |
-| Yin_T_F0014 | [v1](Yin_T_F0014_v1.md) | [decision-separated-determinant-objective](Yin_T_F0014_v1.md#decision-separated-determinant-objective); [decision-original-scalar-limsup-completed](Yin_T_F0014_v1.md#decision-original-scalar-limsup-completed) |
-| Yin_T_F0015 | [v1](Yin_T_F0015_v1.md) | [decision-initial](Yin_T_F0015_v1.md#decision-initial); [decision-completed-full-haar-limit](Yin_T_F0015_v1.md#decision-completed-full-haar-limit) |
-| Yin_T_F0016 | [v1](Yin_T_F0016_v1.md) | [decision-initial](Yin_T_F0016_v1.md#decision-initial); [decision-completed-coupling-classification](Yin_T_F0016_v1.md#decision-completed-coupling-classification) |
-| Yin_T_F0017 | [v1](Yin_T_F0017_v1.md) | [decision-assigned-search](Yin_T_F0017_v1.md#decision-assigned-search); [decision-incorporated-into-f0003](Yin_T_F0017_v1.md#decision-incorporated-into-f0003) |
+| Yin_T_F0009 | [v1](Yin_T_F0009_v1.md) | [decision-candidate-0001](Yin_T_F0009_v1.md#decision-candidate-0001)<br>[decision-candidate-0002](Yin_T_F0009_v1.md#decision-candidate-0002) |
+| Yin_T_F0010 | [v1](Yin_T_F0010_v1.md) | [decision-initial](Yin_T_F0010_v1.md#decision-initial)<br>[decision-completed-single-haar-analysis-2026-10-13](Yin_T_F0010_v1.md#decision-completed-single-haar-analysis-2026-10-13) |
+| Yin_T_F0011 | [v1](Yin_T_F0011_v1.md) | [decision-initial](Yin_T_F0011_v1.md#decision-initial)<br>[decision-pause-after-round](Yin_T_F0011_v1.md#decision-pause-after-round)<br>[decision-resume-normal-converse](Yin_T_F0011_v1.md#decision-resume-normal-converse)<br>[decision-complete-comparison](Yin_T_F0011_v1.md#decision-complete-comparison) |
+| Yin_T_F0012 | [v1](Yin_T_F0012_v1.md) | [decision-initial](Yin_T_F0012_v1.md#decision-initial)<br>[decision-full-polynomial-proof](Yin_T_F0012_v1.md#decision-full-polynomial-proof) |
+| Yin_T_F0012 | [v2](Yin_T_F0012_v2.md) | [decision-almost-sure-reopened](Yin_T_F0012_v2.md#decision-almost-sure-reopened)<br>[decision-almost-sure-completed](Yin_T_F0012_v2.md#decision-almost-sure-completed) |
+| Yin_T_F0012 | [v3](Yin_T_F0012_v3.md) | [decision-finite-variance-reopened](Yin_T_F0012_v3.md#decision-finite-variance-reopened)<br>[decision-original-brown-limit-completed](Yin_T_F0012_v3.md#decision-original-brown-limit-completed) |
+| Yin_T_F0013 | [v1](Yin_T_F0013_v1.md) | [decision-separated-determinant-objective](Yin_T_F0013_v1.md#decision-separated-determinant-objective)<br>[decision-original-affine-limsup-completed](Yin_T_F0013_v1.md#decision-original-affine-limsup-completed) |
+| Yin_T_F0014 | [v1](Yin_T_F0014_v1.md) | [decision-separated-determinant-objective](Yin_T_F0014_v1.md#decision-separated-determinant-objective)<br>[decision-original-scalar-limsup-completed](Yin_T_F0014_v1.md#decision-original-scalar-limsup-completed) |
+| Yin_T_F0015 | [v1](Yin_T_F0015_v1.md) | [decision-initial](Yin_T_F0015_v1.md#decision-initial)<br>[decision-completed-full-haar-limit](Yin_T_F0015_v1.md#decision-completed-full-haar-limit) |
+| Yin_T_F0016 | [v1](Yin_T_F0016_v1.md) | [decision-initial](Yin_T_F0016_v1.md#decision-initial)<br>[decision-completed-coupling-classification](Yin_T_F0016_v1.md#decision-completed-coupling-classification) |
+| Yin_T_F0017 | [v1](Yin_T_F0017_v1.md) | [decision-assigned-search](Yin_T_F0017_v1.md#decision-assigned-search)<br>[decision-incorporated-into-f0003](Yin_T_F0017_v1.md#decision-incorporated-into-f0003) |
