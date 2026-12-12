@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek an integer vertex rank argument without the fixed auxiliary quotient in C377 v8. Test the necessity of the common ambient homomorphism in a vertex amalgam. |
+| priority | Extend the abelian coefficient argument to other vertex groups, or recover the expected support over an original vertex without the common target. |
 
 ## Current allocation
 
@@ -24,6 +24,20 @@ It coordinates three paused substrategies: [Yin_S_A0001](Yin_S_A0001.md#route) (
 On 2026-12-12, [C377 v7](../claims/Yin_C_A0377_v7.md#decision-reviewed-auxiliary-quotient), independently reviewed in [R304 v7](../audits/reviews/Yin_R_A0304_v7.md#whole-finding), settled complex strong Atiyah, the domain assertion and complete deletion for \(G_{\mathrm{sc}}=\langle V,t\mid t^{-1}bt=b^2\rangle\) over \(V=\Gamma(3)\).
 This goes beyond [the abstract division embedding](../ledger/Yin_L_A0088_v2.md#abstract-division).
 The [finite residual word](../ledger/Yin_L_A0088_v1.md#every-finite-image-kills-the-same-word) still rules out separating the whole group by residually finite images.
+
+The [abelian adjunction theorem](../claims/Yin_C_A0377_v9.md#decision-reviewed-abelian-adjunctions), independently reviewed in [R304 v9](../audits/reviews/Yin_R_A0304_v9.md#whole-finding), removes the common-target requirement for one abelian vertex under its separability and finite-quotient conditions.
+At the level-three vertex one can adjoin a root of \(b\) of every positive order, or attach \(\mathbb Q^2\) along the indicated commuting lattice.
+The finite-index kernel consists of folded copies of the original vertex.
+The new step uses character roots to exclude idempotents in a finite commutative extension of the field recovered on the edge.
+It does not give the same conclusion for nonabelian finite-dimensional algebras, where even a simple algebra can have proper idempotents.
+In particular the argument for roots alone leaves unequal three-adic valuations in a scaling HNN extension open here.
+
+The [exact support criterion](../claims/Yin_C_A0158_v2.md#decision-reviewed-exact-subgroup-supports), independently checked in [R172 v2](../audits/reviews/Yin_R_A0172_v2.md#whole-finding), now identifies recovery over a specified regular coefficient ring with injectivity of multiplication after tensoring with the subgroup affiliated ring.
+At a separable subgroup of a group with semisimple Artinian regular closure it applies over the intersection with the ambient regular closure.
+For the graph cuts with the C145 action conditions it applies over the actual regular closure of the retained subgraph, with no vertex regularity assumption.
+In the free product the [complementary rank construction](../claims/Yin_C_A0124_v2.md#decision-reviewed-one-free-product) makes descent from the division closure to a free factor equivalent to complete deletion when quantified over all two-generator torsion-free complements.
+The next graph question is whether the incident field in a finite-index kernel can be controlled using the commensurations of the original vertices.
+
 The [semifir comparison](../ledger/Yin_L_A0094_v1.md#abstract-semifir-versus-affiliated-closure) constructs the canonical unital \(*\)-homomorphism \(\Phi:\mathcal S=D_V*_{F,\theta}t^{\pm 1}\to D_{G_{\mathrm{sc}}}\subseteq U_{G_{\mathrm{sc}}}\) satisfying \(\operatorname{rk}_{G_{\mathrm{sc}}}(\Phi(A))\le\rho_{\mathcal S}(A)\) and isolates the exact two analytical gaps separating `FSP26`'s universal division ring \(E_{\mathrm{univ}}=\mathcal S_{\Sigma_{\mathrm{full}}}\) from \(D_{G_{\mathrm{sc}}}\): injectivity \(\ker\Phi=0\) (starting with cyclic intersection \(D_V\cap U_{\langle b\rangle}=\mathbb C(b)\) paired with the unrestricted commutator equation of [C131](../claims/Yin_C_A0131_v1.md#statement) and the cyclic Hardy defect of [C120](../claims/Yin_C_A0120_v1.md#statement)), and full-matrix regular invertibility \(\Sigma_{\mathrm{reg}}=\Sigma_{\mathrm{full}}\).
 The [untwisted restriction theorem](../audits/literature/PT11/Yin_U001.md#applicability-boundary-for-scaling-hnn) and [singular covariance](../audits/literature/Shl00/Yin_U001.md#relative-free-entropy-and-applicability-boundaries) remain limitations of the earlier derivation proposal.
 The graph proof bypasses the proposed spectral-cutoff calculation and leaves the stronger semifir identification undecided.

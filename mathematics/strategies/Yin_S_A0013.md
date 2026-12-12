@@ -16,11 +16,26 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test group comultiplication and spectral decay against exact finite tensor rank for the general rank-one commutator criterion. The scaling HNN instance is settled by C377 v7. |
+| priority | Test descent of exact kernel projections from a free product and use the new equivalence to exclusion of a single half-dimensional integral matrix kernel. |
 
 ## Current allocation
 
 This main strategy governs intrinsic affiliated-operator and finite-rank right-commutator analysis inside \(U_G=L^0(\mathcal N(G))\) on a fixed finitely generated torsion-free group \(G\), without assuming a graph-of-groups decomposition ([Yin_S_A0002](Yin_S_A0002.md#route)) or amenability ([Yin_S_A0010](Yin_S_A0010.md#route)).
+
+On 2026-12-12 the [range dichotomy](../claims/Yin_C_A0248_v2.md#decision-reviewed-all-real-nullities), independently checked in [R201 v2](../audits/reviews/Yin_R_A0201_v2.md#all-real-nullities), removed the rationality restriction on the half-dimensional test.
+An initial failure of any rank gives a single finitely generated torsion-free group realizing any prescribed countable set of nonnegative nullities by positive integral matrices.
+The group can depend on that set.
+It can also supply projections of all prescribed traces in \([0,1]\) from a countable list in the rational-coefficient division closure and unital algebraic matrix units of every size there.
+It now suffices to exclude a unital rational two-by-two matrix algebra in those scalar closures, even for an exclusively irrational initial obstruction.
+The mechanism counts four free auxiliary coordinates per finite interval and selects an additional dimension by a commutator in a torsion-free solvable direct factor.
+This supplies exact complementary ranks in independent free factors.
+The [subgroup support theorem](../claims/Yin_C_A0158_v2.md#decision-reviewed-exact-subgroup-supports), independently reviewed in [R172 v2](../audits/reviews/Yin_R_A0172_v2.md#whole-finding), proves exact descent of the regular closure from a free product, even with torsion.
+The [simultaneous realization theorem](../claims/Yin_C_A0124_v2.md#decision-reviewed-one-free-product), independently reviewed in [R162 v2](../audits/reviews/Yin_R_A0162_v2.md#one-free-product), now gives \(D_{G*H}\cap U_G=R_G\) in a single free product for any countable torsion-free \(G\).
+One can use a two-generator torsion-free \(H\), even simultaneously for a countable family of \(G\)'s.
+The single Gram inverse uses a complementary integral matrix and just enough free cyclic rows.
+The remaining descent to \(D_G\) is equivalent to A0003 for the original group.
+At the universal level it suffices to pass regularity from a countable torsion-free free product to a free factor, even assuming regularity for the complementary factor.
+Test first whether this descent can be forced by actual canonical coefficients, since the argument below excludes replacing them by an arbitrary represented tracial algebra.
 By [C157](../claims/Yin_C_A0157_v1.md#separating-the-ranges-and-excluding-rank-one) and [L94](../ledger/Yin_L_A0094_v1.md#bounded-gate-collapse-and-amenable-spectral-connectedness), on any single fixed finite marking \(S\) of \(G\), separating the ranges of each rank-one commutator sum \(\partial_S T=\sum_{g\in S}[\rho_g,T_g]\) and its adjoint by right multiplication by a projection in \(D_G\) is equivalent to complete deletion of the local condition (`A0003`, von Neumann regularity of \(D_G\)), whereas excluding rank-one outputs altogether (\(\operatorname{im}\partial_S\cap\mathcal R_1(\ell^2(G))=\varnothing\)) is equivalent to complex strong Atiyah (`A0001`, \(D_G\) a division ring, which in turn implies `A0002`).
 It coordinates the paused substrategy [Yin_S_A0004](Yin_S_A0004.md#route), which holds the inductive scalar inverse-layer Brown-measure criterion ([C347 v7](../claims/Yin_C_A0347_v7.md#statement)), its bounded diffuse-unitary additive matrix linearization \(\widetilde H_Y\) ([L94](../ledger/Yin_L_A0094_v1.md#bounded-additive-linearization-of-the-inverse-layer)), and the size-two traceless pencil system ([C250](../claims/Yin_C_A0250_v1.md#statement), paused after the finite row-elimination obstruction [L81 v2](../ledger/Yin_L_A0081_v2.md#scope-and-conclusion)).
 
@@ -171,6 +186,16 @@ The specified full matrix-lamp model cannot serve as the proposed nonmembership 
 The earlier intrinsic nonmembership and the precise height-free exclusion remain valid at their original smaller-ring scopes.
 The decisive new mechanism is finite control followed by a globally valid inverse and recovery from known source support; it does not prove regularity of the entire enlarged closure or supply a torsion-free group example.
 Further attempts to exclude this same target from the full model are closed.
+
+The [local block theorem](../claims/Yin_C_A0379_v3.md#decision-reviewed-local-blocks), independently checked in [R312 v2](../audits/reviews/Yin_R_A0312_v2.md#local-block-recovery), covers the signed vertex kernel and every interior rational atom for unequal as well as equal bit probabilities.
+A finite partition of each symbol into pieces with left-invertible maps into the opposite symbol suffices.
+With regular lamp division closure the condition means both projections are full, and one free cyclic supplement to a group with a rational seed always suffices for it.
+The [independent decoration theorem](../claims/Yin_C_A0177_v2.md#decision-reviewed-decorated-lamps), independently checked in [R176 v2](../audits/reviews/Yin_R_A0176_v2.md#decorated-lamps), gives nonmembership even with arbitrary local commutative decorations.
+It uses repeated bits and fresh independent data on the repeated sites.
+For arbitrary rational seeds, one fixed torsion-free solvable direct factor suffices to recover the projections.
+The two examples of strict enlargement of the division closure in that theorem start with groups containing torsion.
+In seeking a torsion-free counterexample, exclude the locally recoverable class before trying a determinant obstruction.
+A mere failure to extend the original periodic specializations no longer identifies the decisive boundary.
 The ensuing free-factor test is now complete.
 Let \(G=K*H\), where \(K\) is any nontrivial finitely generated torsion-free group and \(H=F(a,b)\), with actual subgroup affiliated inclusions.
 The [free-factor descent theorem](../claims/Yin_C_A0381_v3.md#decision-reviewed-free-factor-descent), independently checked in [R320](../audits/reviews/Yin_R_A0320_v1.md#whole-finding), proves
@@ -211,8 +236,9 @@ Extending the half-trace membership conclusion alone is therefore not a new inve
 The [single-Gram comparison](../ledger/Yin_L_A0091_v1.md#comparison-of-depth-size-and-the-remaining-boundary) completes the bounded follow-up without an improvement of the known inverse-depth bound or an original-factor descent input.
 Its new matrix-support calculation remains unreviewed exploration, and scalar dimension balance alone does not establish the needed matrix position.
 Further enlargement of that already covered rational-trace calibration is deferred.
-The next unresolved question is descent of those exact rational-trace formulas to the original canonical factor; irrational trace still requires finite exact attainment beyond the known approximation.
-The free-group retraction cannot be substituted into all affiliated inverses, and neither of these missing steps follows from the represented control.
+The [new complementary-rank calculation](../claims/Yin_C_A0248_v2.md#exact-projections-and-matrix-units) removes the restriction to rational traces when the free supplement can vary.
+The remaining issue is descent to the original canonical factor or a proof that a specified smaller extension suffices.
+The free-group retraction cannot be substituted into all affiliated inverses, and the represented control supplies no such descent.
 The [canonical coefficient comparison](../ledger/Yin_L_A0093_v1.md#other-inspected-inputs-and-the-next-selection-criterion) found no usable new universal mechanism in its bounded scope.
 It excludes constant unitary matrix substitution for the actual C124 pivots, and gives a canonical torsion-free wreath-product projection whose finite conjugate intersections all remain nonzero.
 The same comparison uses C158 to exclude that projection as the kernel of an actual rational scalar, preserving the distinction between projection geometry and rational input structure.

@@ -451,14 +451,17 @@ For an original first Schur input its size is \(p+q\), and a positive gap on the
 For each fixed divisor \(d>1\), excluding all rational ranks with reduced denominator divisible by \(d\) across torsion-free groups is [equivalent to excluding unital \(M_d(\mathbb C)\) in finite scalar inverse layers](../claims/Yin_C_A0242_v1.md#statement).
 The same equivalence identifies the obstruction with divisibility of the unit by \(d\) in algebraic \(K_0\) of the actual division closure.
 One noninteger rational rank would propagate to [every rational nullity in a single group](../claims/Yin_C_A0248_v1.md#statement), so universal exclusion of unit divisibility by two alone rules out all rational counterexamples.
-For an irrational input the interval construction gives equal projective summands in the star-regular closure; whether those projections occur in the smaller scalar division closure remains open.
+For an irrational input the interval construction alone gives equal projective summands in the star-regular closure.
+The [full range theorem](../claims/Yin_C_A0248_v2.md#decision-reviewed-all-real-nullities), independently reviewed in [R201 v2](../audits/reviews/Yin_R_A0201_v2.md#all-real-nullities), now gives every matrix size in the actual rational-coefficient division closure of a single finitely generated torsion-free group.
+Its two successive wreath products and solvable length comparison allow the group to change.
+Universal exclusion of the half-dimensional rank or of the two-by-two matrix units is therefore sufficient for the entire conjecture.
 The forward construction can use \(G*\mathbb Z\), and the reverse construction from divisibility gives a group-ring matrix of rank \(a+1/d\) in the very group where the divisibility occurs.
 For a first Schur scalar of rank \(1/q\), test for algebraic matrix units of size \(q\) already in \(D_2(G*\mathbb Z)\).
 In the original group, [locality of the division closure](../claims/Yin_C_A0268_v1.md#statement) is exactly exclusion of a positive rational contraction with both endpoint atoms.
 A nontrivial Schur kernel of scalar center-valued rank forces an equal-atom witness in the next layer or strictly positive nullities tending to zero in one fixed polynomial matrix size.
 When either the first row or the first column has closed range, [its bounded Gram scalar](../claims/Yin_C_A0269_v1.md#the-row-and-column-gram-scalars) has the exact Schur rank in the first layer.
 If it generates the full reduced group algebra as a closed ideal, a pair of equal atoms already occurs in the original second layer.
-For irrational rank the same construction gives positive contractions fixing the kernel with arbitrarily small error in the rank metric.
+In the particular free cyclic extension the earlier argument at irrational rank still gives positive contractions fixing the kernel with arbitrarily small error in the rank metric.
 The next group-specific issue is whether the original kernel projection, now known to be a bounded rational element upstairs in the rational case, can be obtained or excluded in the original group.
 The [amplified comparison](../ledger/Yin_L_A0070_v1.md#a-finite-tracial-comparison-inside-one-factor) gives full inner rank at every multiplicity and inverse depth for a scalar-injective polynomial tuple and exhibits a separate failure of descent for an atomic scalar law.
 At nullity one half, an [original-group test](../claims/Yin_C_A0125_v2.md#group-ring-witnesses-and-the-exact-projection) uses a positive three-by-three group-ring matrix for each finite sum of translations.

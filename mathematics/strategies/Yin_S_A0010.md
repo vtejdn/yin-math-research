@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether tensor evaluations can obstruct zero products on unbounded supports after both character sums vanish. Retain the separate amenable spectral test. |
+| priority | Seek a constraint on full products beyond the tensor leading term, or exclude a half-dimensional kernel in the torsion-free amenable case. |
 
 ## Current allocation
 
@@ -28,10 +28,18 @@ For complex triples distinguished by either \(d\) or \(\psi\), the actual regula
 When both characters are constant the tensor and dual norm equations exclude finite annihilators, with no full-rank conclusion in general.
 For arbitrary complex nilpotents the [class sums](../claims/Yin_C_A0383_v1.md#statement) already force vanishing on every joint character fiber.
 The two cyclic rank bounds then supply no positive lower bound.
-The next discrimination is whether the tensor method gives a rank above one half on an actual square-zero candidate beyond the character tests.
-If independent parameter choices only separate group elements without controlling the rank of their sum, defer that method.
+The [tensor test theorem](../claims/Yin_C_A0110_v10.md#decision-reviewed-tensor-detection), independently checked in [R335 v2](../audits/reviews/Yin_R_A0335_v2.md#whole-finding), proves two distinct limitations.
+No fixed representation dimension suffices for the stated repeated-product and class-balance tests.
+Even in all tensor degrees, looking only at the first nonzero homogeneous degree can give square zero while the actual group-ring square is nonzero.
+For fixed sets \(S,T\) in characteristic two the full product is detected through \(\lfloor\log_2 |ST|\rfloor\) tensor factors with per-variable degree at most eight times the signed word bound.
+Further tensor work needs an obstruction to the full equations, for example by using the extra requirement of a characteristic-zero lift.
+Neither another fixed dimension nor separation of the group labels alone would suffice.
 
 Across torsion-free amenable groups, any failure of `A0001` or of finite group-ring rational-kernel exhaustion in `A0003` ([C001 v2](../claims/Yin_C_A0001_v2.md#finite-scalar-descent-and-a-complete-conditional-kernel-witness), [C161](../claims/Yin_C_A0161_v1.md#statement), [C164](../claims/Yin_C_A0164_v1.md#statement)) produces a nonzero algebraic square-zero element \(D\in\mathcal O_K[G]\) (\(D^2=0\)).
+The [kernel-dimension dichotomy](../claims/Yin_C_A0248_v2.md#decision-reviewed-all-real-nullities), independently reviewed in [R201 v2](../audits/reviews/Yin_R_A0201_v2.md#all-real-nullities), gives a sharper consequence inside this class.
+Under even one amenable failure, every prescribed countable set of nonnegative real numbers occurs as nullities of positive integral matrices in a single finitely generated torsion-free amenable group.
+The proof of this assertion ends before any free product is taken.
+This allows the search for an obstruction to just one specified noninteger value, while the initial group and the group realizing that value can differ.
 On torsion-free amenable groups, [L94](../ledger/Yin_L_A0094_v1.md#bounded-gate-collapse-and-amenable-spectral-connectedness) and [L95](../ledger/Yin_L_A0095_v1.md#f0003-f0004-amenable-boundaries-and-quasi-idempotent-barrier) establish that \(\mathcal D_{\mathrm{bdd}}(G)=\operatorname{Div}_{C^*_r(G)}(\mathbb CG)\subseteq C^*_r(G)\) contains no nontrivial idempotents, \(\operatorname{dist}_{\|\cdot\|}(p,C^*_r(G))=\tfrac{1}{2}\) for every nontrivial projection \(p\in\mathcal N(G)\), and \(\sigma(D^*D)=[0,\|D\|^2]\) (with \(\operatorname{cap}(\sigma(D^*D))>2\) for \(0\ne D\in\mathbb Z[G]\), while universal `F0003` bounded-closure equality and `F0004` \(L^2\)-boundedness fail whenever \(\mathbb Z^2\) or \(\mathbb Z^5\le G\)).
 Moreover, for any hypothetical algebraic zero divisor \(0\ne a\in\overline{\mathbb Q}G\) on a torsion-free amenable group, [L95](../ledger/Yin_L_A0095_v1.md#formal-noncommutative-rational-series-exploration) Proposition 3(2) constructs an operator-convergent recognizable series curve \(y_r=\pi(T_r)=\varepsilon_r(\varepsilon_r+a^*a)^{-1}\in\mathcal D_{\mathrm{bdd}}(G)_+\) locked between the \(C^*\)-assembly barrier \(\|y_r-y_r^2\|_{C^*_r(G)}\equiv\tfrac{1}{4}\) near \(r=1\) and the Mahler determinant trace decay \(\tau(y_r-y_r^2)=O(1/|\log(1-r)|)\to 0\) of [C347 v7](../claims/Yin_C_A0347_v7.md#statement), while Proposition 4(1) excludes recognizable geodesic formal series for nontrivial projections on all torsion-free groups of subexponential growth.
 Positive-characteristic product-table lifting and direct-power support filters remain separately organized in the paused reserve [Yin_S_A0009](Yin_S_A0009.md#route), and general Følner window-cut and Cauchy-residue bounds remain deferred within [Yin_S_A0006](Yin_S_A0006.md#route).
