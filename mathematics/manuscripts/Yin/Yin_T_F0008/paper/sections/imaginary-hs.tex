@@ -13,9 +13,9 @@ The same positive-cone minimization will give a formula for $T-iD$, with $D>0$, 
 \subsection{A positive-cone minimum}
 For $D>0$ and $b>0$, define
 \begin{equation}\label{eq:imaginary-action}
- J_D(b):=-\log\det b+\Tr(Db)+\tfrac12\Tr(b\eta(b)).
+ J_D(b):=-\log\det b+\Tr_m(Db)+\tfrac12\Tr_m(b\eta(b)).
 \end{equation}
-All finite traces here are unnormalized.
+All traces here are unnormalized.
 
 \begin{lemma}\label{lem:imaginary-minimum}
 The function $J_D$ has a unique minimizer on the positive definite cone.
@@ -30,7 +30,7 @@ If $D\ge\delta1_m$, then
  J_D(b)\ge\sum_{k=1}^m(-\log\lambda_k+\delta\lambda_k),
 \]
 where $\lambda_k>0$ are the eigenvalues of $b$.
-Indeed, $\Tr(ba_jba_j)=\Tr((b^{1/2}a_jb^{1/2})^2)\ge0$.
+Indeed, $\Tr_m(ba_jba_j)=\Tr_m((b^{1/2}a_jb^{1/2})^2)\ge0$.
 Each scalar summand is bounded below and tends to infinity at both ends of $(0,\infty)$.
 Every sublevel set is therefore contained in a compact subset of the positive definite cone, and a minimum exists.
 
@@ -38,14 +38,14 @@ To see uniqueness, join two positive matrices by $b(t):=b_0^{1/2}e^{tx}b_0^{1/2}
 In a basis diagonalizing $x$, write its eigenvalues as $x_k$, and set $d:=b_0^{1/2}Db_0^{1/2}>0$, $c_j:=b_0^{1/2}a_jb_0^{1/2}=c_j^*$.
 Then
 \[
- \Tr(Db(t))=\sum_k d_{kk}e^{tx_k},\qquad
- \Tr(b(t)a_jb(t)a_j)=\sum_{k,l}|(c_j)_{kl}|^2e^{t(x_k+x_l)}.
+ \Tr_m(Db(t))=\sum_k d_{kk}e^{tx_k},\qquad
+ \Tr_m(b(t)a_jb(t)a_j)=\sum_{k,l}|(c_j)_{kl}|^2e^{t(x_k+x_l)}.
 \]
 The second expressions are convex in $t$, the first is strictly convex if $x\ne0$, and $-\log\det b(t)$ is affine.
 Thus $J_D$ is strictly convex along every nonconstant such path.
 Finally, symmetry of $\eta$ for the trace pairing gives
 \[
- dJ_D(b)[x]=\Tr((-b^{-1}+D+\eta(b))x),\qquad x=x^*.
+ dJ_D(b)[x]=\Tr_m((-b^{-1}+D+\eta(b))x),\qquad x=x^*.
 \]
 This proves the critical-point equation.
 A critical point minimizes along each of these paths, which join it to every positive matrix, so it is the unique global minimizer.
@@ -84,9 +84,9 @@ Its imaginary part is strictly negative, so $G=-ib$ with $b>0$.
 The Dyson equation gives $b^{-1}=1_m+\eta(b)$, and \eqref{eq:selfadjoint-potential} gives
 \[
  \log\Delta(T-i1_m)
-   =-\frac1m\log\det b-\frac1{2m}\Tr(b\eta(b)).
+   =-\frac1m\log\det b-\frac1{2m}\Tr_m(b\eta(b)).
 \]
-The trace identity $m=\Tr b+\Tr(b\eta(b))$ identifies this value with $(J_{1_m}(b)-m)/m$.
+The trace identity $m=\Tr_m b+\Tr_m(b\eta(b))$ identifies this value with $(J_{1_m}(b)-m)/m$.
 Lemma~\ref{lem:imaginary-minimum} identifies $b$ as the unique minimizer.
 
 For general $D$, put $T':=D^{-1/2}TD^{-1/2}$ and $\eta'(x):=\sum_j(D^{-1/2}a_jD^{-1/2})x(D^{-1/2}a_jD^{-1/2})$.
@@ -99,7 +99,7 @@ This reduces the assertion to the case already proved.
 \end{proof}
 
 Letting $D=\varepsilon1_m$ tend to zero in Proposition~\ref{prop:imaginary-drift} gives a formula for $T$.
-Put $J_0(b):=-\log\det b+\tfrac12\Tr(b\eta(b))$.
+Put $J_0(b):=-\log\det b+\tfrac12\Tr_m(b\eta(b))$.
 Then
 \begin{equation}\label{eq:imaginary-zero}
  \Delta(T)=\exp\left(\frac{\inf_{b>0}J_0(b)-m}{m}\right),
@@ -107,7 +107,7 @@ Then
  \Cap(\eta)=\exp\left(2\inf_{b>0}J_0(b)-m\right).
 \end{equation}
 The convention is $\exp(-\infty)=0$, and no attainment is asserted.
-Indeed, $J_{\varepsilon1_m}(b)=J_0(b)+\varepsilon\Tr b$, and testing each fixed $b$ shows that its infima decrease to $\inf J_0$.
+Indeed, $J_{\varepsilon1_m}(b)=J_0(b)+\varepsilon\Tr_m b$, and testing each fixed $b$ shows that its infima decrease to $\inf J_0$.
 On the operator side, $\log\Delta(T-i\varepsilon1_m) =\frac12\varphi_m\log(T^2+\varepsilon^21_m)$ decreases to $\log\Delta(T)$.
 This proves the first equality.
 The second follows from the zero-mean case of Theorem~\ref{thm:main}, which recovers the capacity identity in \cite[Theorem 1.2]{MS24}.
@@ -115,9 +115,9 @@ The second follows from the zero-mean case of Theorem~\ref{thm:main}, which reco
 Scaling $b=tc$, with $\det c=1$, also gives
 \begin{equation}\label{eq:imaginary-homogeneous-capacity}
  \Cap(\eta)=\inf_{b>0}
-   \frac{\bigl(\Tr(b\eta(b))/m\bigr)^m}{(\det b)^2}.
+   \frac{\bigl(\Tr_m(b\eta(b))/m\bigr)^m}{(\det b)^2}.
 \end{equation}
-For $\beta:=\Tr(c\eta(c))>0$, the minimum of $-m\log t+t^2\beta/2$ is $m/2+(m/2)\log(\beta/m)$; if $\beta=0$, its infimum is $-\infty$.
+For $\beta:=\Tr_m(c\eta(c))>0$, the minimum of $-m\log t+t^2\beta/2$ is $m/2+(m/2)\log(\beta/m)$; if $\beta=0$, its infimum is $-\infty$.
 This proves \eqref{eq:imaginary-homogeneous-capacity}.
 
 \begin{remark}[Capacity and common congruences]\label{rem:capacity-congruence}
@@ -169,8 +169,8 @@ It is completely positive and Hilbert--Schmidt selfadjoint.
 If $c\in\mathcal B_\eta$, congruence gives $\id-\Psi>0$.
 For a selfadjoint eigenmatrix $x$ of $\Psi$, positivity gives
 \[
- |\Tr(x\Psi(x))|\le\Tr(|x|\Psi(|x|))
-       \le\lambda_{\max}(\Psi)\Tr(x^2).
+ |\Tr_m(x\Psi(x))|\le\Tr_m(|x|\Psi(|x|))
+       \le\lambda_{\max}(\Psi)\Tr_m(x^2).
 \]
 The first inequality follows by expanding $x=x_+-x_-$; the diagonal and mixed traces are all nonnegative.
 Every eigenvalue has a nonzero selfadjoint eigenmatrix, since $\Psi$ preserves adjoints.
@@ -195,14 +195,14 @@ This identifies the explicit positive solution, while the positive-map argument 
 Write $h_b:=(\mathcal C_{c_b}+\eta)^{-1}(a_0)$ and retain $Z_b=\mathcal T_b^{-1}(a_0)$ from Theorem~\ref{thm:main}; here $\rho=\eta$.
 Define
 \begin{equation}\label{eq:hs-energies}
- q_{\rm HS}(b):=\Tr(a_0h_b),\qquad
- q_{\rm gen}(b):=\operatorname{Re}\Tr(a_0Z_b).
+ q_{\rm HS}(b):=\Tr_m(a_0h_b),\qquad
+ q_{\rm gen}(b):=\operatorname{Re}\Tr_m(a_0Z_b).
 \end{equation}
 Define
 \begin{equation}\label{eq:hs-objectives}
  \begin{split}
  \Phi_{\rm HS}(c)&:=\frac{2\log\det c-m+
-             \Tr(a_0(\mathcal C_c+\eta)^{-1}(a_0))}{2m},\\
+             \Tr_m(a_0(\mathcal C_c+\eta)^{-1}(a_0))}{2m},\\
  \Phi_{\rm gen}(b)&:=\frac{\mathcal V(b)}{2m}.
  \end{split}
 \end{equation}
@@ -217,7 +217,7 @@ The inequality can be strict, even when $\eta=0$.
 \end{proposition}
 \begin{proof}
 Fix $b>0$ and put $c:=c_b$, $p:=c^{1/2}bc^{1/2}>0$, $a:=c^{-1/2}a_0c^{-1/2}=a^*$, and $\Psi:=\mathcal C_{c^{-1/2}}\eta\mathcal C_{c^{-1/2}}$.
-On the real vector space $M_m(\C)$ use the inner product $\langle x,y\rangle_{\R}:=\operatorname{Re}\Tr(x^*y)$.
+On the real vector space $M_m(\C)$ use the inner product $\langle x,y\rangle_{\R}:=\operatorname{Re}\Tr_m(x^*y)$.
 By the proof of Lemma~\ref{lem:hs-coordinates}, $\Psi$ is completely positive, adjoint-preserving, Hilbert--Schmidt selfadjoint and satisfies $\|\Psi\|_{2\to2}<1$, so $\id+\Psi>0$.
 For $w:=c^{1/2}h_bc^{1/2}=(\id+\Psi)^{-1}(a)=w^*$, we have
 \begin{equation}\label{eq:hs-transformed-equations}
@@ -239,16 +239,16 @@ Choose an orthonormal basis of $\C^m$ in which $p=\operatorname{diag}(p_1,\ldots
 \]
 Since $w=w^*$, we have $(X^*)_{jk}=\overline{X_{kj}}=\frac{2p_j}{p_j+p_k}w_{jk}$, hence $X+X^*=2w$ and $K(X)=pXp^{-1}=X^*$.
 Write $X=w+iy$, where $y:=\frac{1}{2i}(X-X^*)=y^*$ has entries $y_{jk}=\frac{i(p_j-p_k)}{p_j+p_k}w_{jk}$ and $X^*=w-iy$.
-Because $a,w,y,\Psi(w),\Psi(y)$ are selfadjoint, the traces $\Tr(ay)$, $\Tr(wy)$ and $\Tr(w\Psi(y))=\Tr(y\Psi(w))$ are real, so
+Because $a,w,y,\Psi(w),\Psi(y)$ are selfadjoint, the traces $\Tr_m(ay)$, $\Tr_m(wy)$ and $\Tr_m(w\Psi(y))=\Tr_m(y\Psi(w))$ are real, so
 \[
  \langle a,X\rangle_{\R}=\langle a,w\rangle_{\R},\qquad
- \langle X,K(X)\rangle_{\R}=\operatorname{Re}\Tr\bigl((w-iy)^2\bigr)=\Tr(w^2)-\Tr(y^2),
+ \langle X,K(X)\rangle_{\R}=\operatorname{Re}\Tr_m\bigl((w-iy)^2\bigr)=\Tr_m(w^2)-\Tr_m(y^2),
 \]
 and
 \[
  \langle X,\Psi(X^*)\rangle_{\R}
-   =\operatorname{Re}\Tr\bigl((w-iy)(\Psi(w)-i\Psi(y))\bigr)
-   =\Tr(w\Psi(w))-\Tr(y\Psi(y)).
+   =\operatorname{Re}\Tr_m\bigl((w-iy)(\Psi(w)-i\Psi(y))\bigr)
+   =\Tr_m(w\Psi(w))-\Tr_m(y\Psi(y)).
 \]
 Thus $\langle X,K(X)+\Psi(X^*)\rangle_{\R}=\langle w,(\id+\Psi)w\rangle_{\R}-\langle y,(\id+\Psi)y\rangle_{\R}$.
 Substituting this $X$ into the maximization formula and using \eqref{eq:hs-transformed-equations} gives
@@ -271,7 +271,7 @@ Let $\Psi$ be completely positive and Hilbert--Schmidt selfadjoint, with $\theta
 For every $a=a^*$,
 \begin{equation}\label{eq:hs-global-comparison}
  \log\Delta(a+T_\Psi)
- \le-\tfrac12+\frac1{2m}\Tr(a(\id+\Psi)^{-1}(a)).
+ \le-\tfrac12+\frac1{2m}\Tr_m(a(\id+\Psi)^{-1}(a)).
 \end{equation}
 The assertion includes determinant zero.
 \end{lemma}
@@ -306,12 +306,12 @@ More generally, when $\eta=0$,
 \[
  \begin{split}
  q_{\rm gen}(b)-q_{\rm HS}(b)
- &=\Tr(ba_0^2)-\Tr(b^{1/2}a_0b^{1/2}a_0)\\
+ &=\Tr_m(ba_0^2)-\Tr_m(b^{1/2}a_0b^{1/2}a_0)\\
  &=\tfrac12\|[b^{1/2},a_0]\|_{\rm HS}^2
- =\Tr(b)I_{\rm WY}\bigl(b/\Tr(b),a_0\bigr).
+ =\Tr_m(b)I_{\rm WY}\bigl(b/\Tr_m(b),a_0\bigr).
  \end{split}
 \]
-Here $I_{\rm WY}(d,a):=-\tfrac12\Tr([d^{1/2},a]^2)$ is the Wigner--Yanase skew information for $d\ge0$, $\Tr d=1$ and $a=a^*$; see \cite{Han08}.
+Here $I_{\rm WY}(d,a):=-\tfrac12\Tr_m([d^{1/2},a]^2)$ is the Wigner--Yanase skew information for $d\ge0$, $\Tr_m d=1$ and $a=a^*$; see \cite{Han08}.
 Hence this difference vanishes exactly when $b$ and $a_0$ commute.
 For every $\eta$ in the present setting, $\Phi_{\rm HS}(c_b)$ and $\Phi_{\rm gen}(b)$ coincide pointwise when $a_0=0$.
 For scalar selfadjoint data $\eta(b)=\sigma b$, both $h_b$ and $Z_b$ are $a_0/(b^{-1}+2\sigma)$ and $c_b^2=\sigma+b^{-1}$, so the entire scalar formulas also coincide pointwise.

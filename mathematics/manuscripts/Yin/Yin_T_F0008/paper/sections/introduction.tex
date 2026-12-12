@@ -5,24 +5,22 @@ It also serves as an experiment in working with LLMs to investigate open-ended m
 The main merit of this work is to provide a concrete expression for the Fuglede--Kadison determinant of an affine semicircular pencil with arbitrary mean, extending the known results for centered cases.
 \medskip
 
-The Fuglede--Kadison determinant extends the normalized absolute determinant of a finite matrix to operators in a finite tracial von Neumann algebra.
+The Fuglede--Kadison determinant extends the normalized absolute determinant of a matrix to operators in a finite tracial von Neumann algebra.
 For a matrix-valued semicircular element with zero mean, Mai and Speicher \cite[Theorem 1.2]{MS24} express this determinant through the capacity of a completely positive map determined by the coefficients.
 A deterministic term changes the question substantially.
-Such terms arise in particular when one studies the determinant of $T-z$ as a function of the spectral parameter $z$.
+Such terms arise in particular when one studies the determinant of $T-z$ as a function of the parameter $z$.
 
 In this paper we express the Fuglede--Kadison determinant of an affine semicircular pencil with complex matrix coefficients as an infimum over positive definite matrices.
 We prove that the infimum is attained exactly when the pencil is invertible, and determine the unique minimizer in that case.
 
 \subsection{Setting and the coefficient maps}
 Let $(\M,\tau)$ be a finite von Neumann algebra with faithful normal tracial state.
-Throughout, $n\ge0$ and $s_1,\ldots,s_n\in\M$ are freely independent standard semicircular elements (with the family empty when $n=0$).
+Throughout, $n\ge1$ and $s_1,\ldots,s_n\in\M$ are freely independent standard semicircular elements.
 Each has spectral density $(2\pi)^{-1}\sqrt{4-t^2}$ on $[-2,2]$.
-Freeness means that the trace of a product of centered elements from the generated unital algebras vanishes whenever adjacent factors come from different algebras; see \cite[Section 1.11 and Chapter 2, Section 2]{MS17}.
 
-For $m\ge1$, write $\Tr_m$ for the ordinary matrix trace, $\tr_m:=\Tr_m/m$, $\varphi_m:=\tr_m\otimes\tau$, and $E_m:=\id_{M_m(\C)}\otimes\tau$.
-Subscripts on $\Tr$ and $\varphi$ will be omitted when the size is fixed.
-On $M_m(\C)$ we use the Hilbert--Schmidt inner product $\langle x,y\rangle:=\Tr(x^*y)$ and norm $\|x\|_{\rm HS}:=\Tr(x^*x)^{1/2}$.
-The notation $b>0$ means that the finite matrix $b$ is positive definite, while $b\ge0$ means positive semidefinite.
+For $m\ge1$, write $\Tr_m$ for the unnormalized trace, $\tr_m:=\Tr_m/m$, $\varphi_m:=\tr_m\otimes\tau$, and $E_m:=\id_{M_m(\C)}\otimes\tau$.
+On $M_m(\C)$ we use the Hilbert--Schmidt inner product $\langle x,y\rangle:=\Tr_m(x^*y)$ and norm $\|x\|_{\rm HS}:=\Tr_m(x^*x)^{1/2}$.
+The notation $b>0$ means that the matrix $b$ is positive definite, while $b\ge0$ means positive semidefinite.
 The identity matrix of size $m$ is written $1_m$, following \cite[Section 2.2]{MS24}.
 
 \begin{definition}\label{def:determinant-capacity}
@@ -46,11 +44,10 @@ Capacity also connects this determinant problem with operator scaling and noncom
 The homogeneous function $\log\det\eta(b)-\log\det b$ is studied by geodesically convex optimization in \cite[Section 1.1]{AZGL+18}.
 
 \begin{definition}\label{def:affine-pencil}
-For $n\ge0$ and $a_0,a_1,\ldots,a_n\in M_m(\C)$, an affine semicircular pencil is the operator
+For $n\ge1$ and $a_0,a_1,\ldots,a_n\in M_m(\C)$, an affine semicircular pencil is the operator
 \begin{equation}\label{eq:affine-pencil}
- S:=a_0+\sum_{j=1}^n a_j\otimes s_j\in M_m(\M),
+ S:=a_0+\sum_{j=1}^n a_j\otimes s_j\in M_m(\M).
 \end{equation}
-where the empty sum is zero when $n=0$.
 Here $a_0$ denotes $a_0\otimes1_{\M}$.
 We use the same convention for other matrices in $M_m(\C)$.
 We associate to the coefficients $a_1,\ldots,a_n$ the complex-linear maps
@@ -98,12 +95,12 @@ Then
 \begin{equation}\label{eq:main-determinant}
  \Delta(S)=e^{-1/2}\inf_{b>0}
  \left[\frac{\det(1_m+\eta(b))}{\det b}\right]^{1/(2m)}
- \exp\left[\frac1{2m}\operatorname{Re}\Tr(a_0^*Z_b)\right].
+ \exp\left[\frac1{2m}\operatorname{Re}\Tr_m(a_0^*Z_b)\right].
 \end{equation}
 Define
 \begin{equation}\label{eq:main-action}
  \mathcal V(b):=\log\det H_b-\log\det b-m
-                 +\operatorname{Re}\Tr(a_0^*Z_b).
+                 +\operatorname{Re}\Tr_m(a_0^*Z_b).
 \end{equation}
 The following conditions are equivalent:
 \begin{enumerate}
@@ -126,8 +123,8 @@ Equivalently,
 The minimizers are the same as in \eqref{eq:main-determinant}.
 Here a critical point means that the first variation of $\mathcal V$ vanishes in every selfadjoint matrix direction.
 
-The real-linear equation for $Z_b$ eliminates an auxiliary matrix from a strictly concave real quadratic maximization, whose value is the nonnegative correction $\operatorname{Re}\Tr(a_0^*Z_b)$; see \eqref{eq:inner-maximum}.
-For each $\varepsilon>0$, adding $\varepsilon^2\Tr b$ to $\mathcal V(b)$ gives a coercive problem with unique minimizer $E_m((S^*S+\varepsilon^21_m)^{-1})$; see \eqref{eq:regularized-optimizer} and \eqref{eq:scaled-minimum}.
+The real-linear equation for $Z_b$ eliminates an auxiliary matrix from a strictly concave real quadratic maximization, whose value is the nonnegative correction $\operatorname{Re}\Tr_m(a_0^*Z_b)$; see \eqref{eq:inner-maximum}.
+For each $\varepsilon>0$, adding $\varepsilon^2\Tr_m b$ to $\mathcal V(b)$ gives a coercive problem with unique minimizer $E_m((S^*S+\varepsilon^21_m)^{-1})$; see \eqref{eq:regularized-optimizer} and \eqref{eq:scaled-minimum}.
 
 At zero constant term, $Z_b=0$ for every trial, and
 \begin{equation}\label{eq:capacity-reduction}
@@ -161,7 +158,7 @@ Put $h_c:=(\mathcal C_c+\eta)^{-1}(a_0)$.
 Then
 \begin{equation}\label{eq:hs-determinant}
  \Delta(S)=e^{-1/2}\inf_{c\in\mathcal B_\eta}
-       \Delta_m(c)\exp\left(\frac1{2m}\Tr(a_0h_c)\right).
+       \Delta_m(c)\exp\left(\frac1{2m}\Tr_m(a_0h_c)\right).
 \end{equation}
 \end{proposition}
 Section~\ref{sec:imaginary-hs} proves this formula and compares its trial domain and quadratic correction with those of Theorem~\ref{thm:main}.
@@ -180,7 +177,7 @@ The feasible and strictly feasible sets are respectively
 \end{definition}
 Define
 \begin{equation}\label{eq:positive-objective}
- J(b):=-\log\det b+\Tr(a_0b)-\tfrac12\Tr(b\eta(b))-m.
+ J(b):=-\log\det b+\Tr_m(a_0b)-\tfrac12\Tr_m(b\eta(b))-m.
 \end{equation}
 
 % Provenance: Yin_C_F0121_v2 (Fock Cauchy--Schwarz and strict segment-derivative concavity proof).

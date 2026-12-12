@@ -1,35 +1,35 @@
 \section{Proof of the general formula and attainment}\label{sec:main-proof}
 
 We retain the notation of Theorem~\ref{thm:main} and the block covariance in \eqref{eq:full-covariance}.
-All traces in this section are unnormalized matrix traces.
+All traces in this section are unnormalized.
 Adjoints of maps are taken for the Hilbert--Schmidt inner product unless stated otherwise.
 
 \subsection{A coercive regularization}
 Fix $\varepsilon>0$; our goal is the identity $\min_{c>0}\mathcal F_\varepsilon(c)=2m\log\Delta_\varepsilon(S)$, with $\mathcal F_\varepsilon$ defined below.
-We use the scaled trial $c=\varepsilon^2b$, so the added term $\varepsilon^2\Tr b$ becomes $\Tr c$ and controls escape to infinity.
+We use the scaled trial $c=\varepsilon^2b$, so the added term $\varepsilon^2\Tr_m b$ becomes $\Tr_m c$ and controls escape to infinity.
 For $c>0$, put
 \[
  C:=\varepsilon^21_m+\eta(c),\qquad
  \mathcal L_{\varepsilon,c}(Y):=CYc^{-1}+\rho(Y^*).
 \]
-On the real vector space $M_m(\C)$ use the inner product $\langle X,Y\rangle_{\R}:=\operatorname{Re}\Tr(X^*Y)$.
+On the real vector space $M_m(\C)$ use the inner product $\langle X,Y\rangle_{\R}:=\operatorname{Re}\Tr_m(X^*Y)$.
 The map $\mathcal L_{\varepsilon,c}$ is selfadjoint for this inner product, and its quadratic form is
 \begin{equation}\label{eq:quadratic-form}
- B_{\varepsilon,c}(Y):=\Tr(Y^*CYc^{-1})
-             +\operatorname{Re}\Tr(Y^*\rho(Y^*)).
+ B_{\varepsilon,c}(Y):=\Tr_m(Y^*CYc^{-1})
+             +\operatorname{Re}\Tr_m(Y^*\rho(Y^*)).
 \end{equation}
-For the second summand, symmetry follows from cyclicity of the trace: $\operatorname{Re}\Tr(X^*a_jY^*a_j)=\operatorname{Re}\Tr(Y^*a_jX^*a_j)$.
+For the second summand, symmetry follows from cyclicity of the trace: $\operatorname{Re}\Tr_m(X^*a_jY^*a_j)=\operatorname{Re}\Tr_m(Y^*a_jX^*a_j)$.
 To check positivity, set $D_j:=c^{-1/2}Y^*a_jc^{1/2}$.
 Then
 \[
- |\Tr(D_j^2)|\le\Tr(D_j^*D_j)
-      =\Tr(Y^*a_jca_j^*Yc^{-1}).
+ |\Tr_m(D_j^2)|\le\Tr_m(D_j^*D_j)
+      =\Tr_m(Y^*a_jca_j^*Yc^{-1}).
 \]
 The inequality is the Hilbert--Schmidt Cauchy--Schwarz inequality applied to $D_j^*$ and $D_j$.
 Consequently,
 \begin{equation}\label{eq:quadratic-lower-bound}
  B_{\varepsilon,c}(Y)\ge
-           \varepsilon^2\Tr(Y^*Yc^{-1})>0\qquad(Y\ne0).
+           \varepsilon^2\Tr_m(Y^*Yc^{-1})>0\qquad(Y\ne0).
 \end{equation}
 Thus $\mathcal L_{\varepsilon,c}$ is invertible as a real-linear map on $M_m(\C)$.
 Its unique solution $Y=Y_{\varepsilon,c}$ at right-hand side $a_0$ depends smoothly on $c$.
@@ -38,18 +38,18 @@ In particular, $\varepsilon=1$, $c=b$ proves the asserted invertibility of $\mat
 Define
 \begin{equation}\label{eq:regularized-objective}
  \mathcal F_\varepsilon(c):=\log\det C-\log\det c
-       +\Tr c-m+\operatorname{Re}\Tr(a_0^*Y_{\varepsilon,c}).
+       +\Tr_m c-m+\operatorname{Re}\Tr_m(a_0^*Y_{\varepsilon,c}).
 \end{equation}
 Completing the square in the real inner product gives
 \begin{equation}\label{eq:inner-maximum}
- \operatorname{Re}\Tr(a_0^*Y_{\varepsilon,c})
- =\max_Y\{2\operatorname{Re}\Tr(a_0^*Y)-B_{\varepsilon,c}(Y)\}
+ \operatorname{Re}\Tr_m(a_0^*Y_{\varepsilon,c})
+ =\max_Y\{2\operatorname{Re}\Tr_m(a_0^*Y)-B_{\varepsilon,c}(Y)\}
  \ge0.
 \end{equation}
 Hence
 \[
  \mathcal F_\varepsilon(c)\ge
- m\log\varepsilon^2+\Tr c-\log\det c-m.
+ m\log\varepsilon^2+\Tr_m c-\log\det c-m.
 \]
 Since $t-\log t\rightarrow+\infty$ as $t\downarrow0$ or $t\rightarrow\infty$, every sublevel set is contained in $\{\alpha 1_m\le c\le\beta 1_m\}$ for some $0<\alpha\le\beta<\infty$.
 Continuity then shows that $\mathcal F_\varepsilon$ attains a global minimum in the positive cone.
@@ -77,32 +77,32 @@ On $\mathcal U_\varepsilon$, define the real Dyson action
 \begin{equation}\label{eq:chiral-dyson-action}
  \Psi_\varepsilon(\mathscr R)
    :=-\log|\det\mathscr R|
-     -\tfrac12\operatorname{Re}\Tr(\Theta(\mathscr R)\mathscr R)
-     +\operatorname{Re}\Tr((A-i\varepsilon1_{2m})\mathscr R)
+     -\tfrac12\operatorname{Re}\Tr_{2m}(\Theta(\mathscr R)\mathscr R)
+     +\operatorname{Re}\Tr_{2m}((A-i\varepsilon1_{2m})\mathscr R)
      -2m.
 \end{equation}
 Direct block multiplication with \eqref{eq:full-covariance} gives
 \[
- \operatorname{Re}\Tr((A-i\varepsilon1_{2m})\mathscr R)
-   =2\operatorname{Re}\Tr(a_0^*Y)+\varepsilon^2\Tr P+\Tr c
+ \operatorname{Re}\Tr_{2m}((A-i\varepsilon1_{2m})\mathscr R)
+   =2\operatorname{Re}\Tr_m(a_0^*Y)+\varepsilon^2\Tr_m P+\Tr_m c
 \]
 and
 \[
- \tfrac12\operatorname{Re}\Tr(\Theta(\mathscr R)\mathscr R)
-   =-\Tr(P\eta(c))+\operatorname{Re}\Tr(Y^*\rho(Y^*)).
+ \tfrac12\operatorname{Re}\Tr_{2m}(\Theta(\mathscr R)\mathscr R)
+   =-\Tr_m(P\eta(c))+\operatorname{Re}\Tr_m(Y^*\rho(Y^*)).
 \]
-Combining the $P$-terms into $\Tr(PC)$ and substituting $P=M-Yc^{-1}Y^*$ transforms $\widetilde\Psi_\varepsilon(M,Y,c):=\Psi_\varepsilon(\Phi_\varepsilon(M,Y,c))$ into the decoupled sum
+Combining the $P$-terms into $\Tr_m(PC)$ and substituting $P=M-Yc^{-1}Y^*$ transforms $\widetilde\Psi_\varepsilon(M,Y,c):=\Psi_\varepsilon(\Phi_\varepsilon(M,Y,c))$ into the decoupled sum
 \begin{equation}\label{eq:decoupled-action}
  \begin{split}
  \widetilde\Psi_\varepsilon(M,Y,c)
-   ={}&(-\log\det M+\Tr(MC)-m)\\
-      &+(-\log\det c+\Tr c-m)\\
-      &+(2\operatorname{Re}\Tr(a_0^*Y)-B_{\varepsilon,c}(Y)).
+   ={}&(-\log\det M+\Tr_m(MC)-m)\\
+      &+(-\log\det c+\Tr_m c-m)\\
+      &+(2\operatorname{Re}\Tr_m(a_0^*Y)-B_{\varepsilon,c}(Y)).
  \end{split}
 \end{equation}
 For fixed $c>0$, the variables $M>0$ and $Y\in M_m(\C)$ are completely decoupled.
-Setting $X:=C^{1/2}MC^{1/2}>0$ gives $-\log\det M+\Tr(MC)-m=\log\det C+(-\log\det X+\Tr X-m)\ge\log\det C$ by the scalar inequality $\lambda-1-\log\lambda\ge0$ on the eigenvalues of $X$, with unique minimizer $M=C^{-1}$.
-By \eqref{eq:inner-maximum}, the unique maximizer over $Y$ is $Y=Y_{\varepsilon,c}$ with value $\operatorname{Re}\Tr(a_0^*Y_{\varepsilon,c})$.
+Setting $X:=C^{1/2}MC^{1/2}>0$ gives $-\log\det M+\Tr_m(MC)-m=\log\det C+(-\log\det X+\Tr_m X-m)\ge\log\det C$ by the scalar inequality $\lambda-1-\log\lambda\ge0$ on the eigenvalues of $X$, with unique minimizer $M=C^{-1}$.
+By \eqref{eq:inner-maximum}, the unique maximizer over $Y$ is $Y=Y_{\varepsilon,c}$ with value $\operatorname{Re}\Tr_m(a_0^*Y_{\varepsilon,c})$.
 Therefore, for every $c>0$,
 \begin{equation}\label{eq:saddle-representation}
  \mathcal F_\varepsilon(c)
@@ -117,16 +117,16 @@ Now fix any critical point $c>0$ of $\mathcal F_\varepsilon$, and set $Y:=Y_{\va
 and $\mathscr R:=\Phi_\varepsilon(C^{-1},Y,c)=\mathscr R_\varepsilon(P,Y,c)\in\mathcal U_\varepsilon$.
 At $(C^{-1},Y,c)$, the partial derivatives $\partial_M\widetilde\Psi_\varepsilon$ and $\partial_Y\widetilde\Psi_\varepsilon$ vanish by interior extremality, and differentiating \eqref{eq:saddle-representation} by the chain rule gives $\partial_c\widetilde\Psi_\varepsilon=0$.
 Because $\Phi_\varepsilon$ is a diffeomorphism onto the open subset $\mathcal U_\varepsilon\subset\mathcal S$, it follows that $d\Psi_\varepsilon(\mathscr R)[\delta\mathscr R]=0$ for every $\delta\mathscr R\in\mathcal S$.
-Differentiating \eqref{eq:chiral-dyson-action} along $\mathscr R+t\,\delta\mathscr R$ and using the bilinear trace symmetry $\Tr(\Theta(X)Z)=\Tr(X\Theta(Z))$ yields
+Differentiating \eqref{eq:chiral-dyson-action} along $\mathscr R+t\,\delta\mathscr R$ and using the bilinear trace symmetry $\Tr_{2m}(\Theta(X)Z)=\Tr_{2m}(X\Theta(Z))$ yields
 \[
  0=d\Psi_\varepsilon(\mathscr R)[\delta\mathscr R]
-  =\operatorname{Re}\Tr(\mathscr G\,\delta\mathscr R),
+  =\operatorname{Re}\Tr_{2m}(\mathscr G\,\delta\mathscr R),
  \qquad
  \mathscr G:=-\mathscr R^{-1}-\Theta(\mathscr R)+A-i\varepsilon1_{2m}.
 \]
 Each term of $\mathscr G$ lies in $\mathcal S$: taking inverses in $J_{2m}\mathscr R^*J_{2m}=-\mathscr R$ gives $J_{2m}(\mathscr R^{-1})^*J_{2m}=-\mathscr R^{-1}$, the relations $A^*=A$, $B_j^*=B_j$, $J_{2m}AJ_{2m}=-A$ and $J_{2m}B_jJ_{2m}=-B_j$ give $J_{2m}A^*J_{2m}=-A$ and $J_{2m}\Theta(\mathscr R)^*J_{2m}=\sum_j(-B_j)(-\mathscr R)(-B_j)=-\Theta(\mathscr R)$, and $J_{2m}(-i\varepsilon1_{2m})^*J_{2m}=i\varepsilon1_{2m}$.
 Hence $\mathscr G\in\mathcal S$, and therefore also $\mathscr G^*\in\mathcal S$.
-Testing $\delta\mathscr R=\mathscr G^*$ gives $0=\operatorname{Re}\Tr(\mathscr G\mathscr G^*)=\Tr(\mathscr G\mathscr G^*)$, so $\mathscr G=0$, that is,
+Testing $\delta\mathscr R=\mathscr G^*$ gives $0=\operatorname{Re}\Tr_{2m}(\mathscr G\mathscr G^*)=\Tr_{2m}(\mathscr G\mathscr G^*)$, so $\mathscr G=0$, that is,
 \begin{equation}\label{eq:critical-dyson}
  \mathscr R^{-1}=A-\Theta(\mathscr R)-i\varepsilon1_{2m}.
 \end{equation}
@@ -136,7 +136,7 @@ The vanishing $c$-variation $\partial_c\widetilde\Psi_\varepsilon=0$ of \eqref{e
 \begin{equation}\label{eq:regularized-critical}
  c^{-1}=1_m+\eta^*(P)+c^{-1}Y^*CYc^{-1}.
 \end{equation}
-Indeed, in a selfadjoint direction $k$, the terms involving the derivative of $C$ combine to $\Tr(\eta^*(P)k)$, and the derivative of $c^{-1}$ in the quadratic form contributes $\Tr(c^{-1}Y^*CYc^{-1}k)$.
+Indeed, in a selfadjoint direction $k$, the terms involving the derivative of $C$ combine to $\Tr_m(\eta^*(P)k)$, and the derivative of $c^{-1}$ in the quadratic form contributes $\Tr_m(c^{-1}Y^*CYc^{-1}k)$.
 Set
 \[
  U:=C^{1/2}Yc^{-1/2},\qquad
@@ -155,14 +155,14 @@ Then $e(U^*U-1_m)=(U^*U-1_m)_+$, $UU^*-1_m\le(UU^*-1_m)_+$, and positivity of $\
 Multiplying the displayed identity by $e$ and taking the trace yields
 \[
  \begin{split}
- \Tr((U^*U-1_m)_+)
-   &=-\Tr(ec)+\Tr(\Phi(e)(UU^*-1_m))\\
-   &\le-\Tr(ec)+\Tr(\Phi(e)(UU^*-1_m)_+)\\
-   &\le-\Tr(ec)+\Tr((UU^*-1_m)_+).
+ \Tr_m((U^*U-1_m)_+)
+   &=-\Tr_m(ec)+\Tr_m(\Phi(e)(UU^*-1_m))\\
+   &\le-\Tr_m(ec)+\Tr_m(\Phi(e)(UU^*-1_m)_+)\\
+   &\le-\Tr_m(ec)+\Tr_m((UU^*-1_m)_+).
  \end{split}
 \]
-Because $U$ is square, $U^*U$ and $UU^*$ have the same eigenvalues with multiplicities, so $\Tr((U^*U-1_m)_+)=\Tr((UU^*-1_m)_+)$.
-Cancelling this finite nonnegative quantity gives $\Tr(c^{1/2}ec^{1/2})=\Tr(ec)\le0$, forcing $e=0$.
+Because $U$ is square, $U^*U$ and $UU^*$ have the same eigenvalues with multiplicities, so $\Tr_m((U^*U-1_m)_+)=\Tr_m((UU^*-1_m)_+)$.
+Cancelling this finite nonnegative quantity gives $\Tr_m(c^{1/2}ec^{1/2})=\Tr_m(ec)\le0$, forcing $e=0$.
 Every eigenvalue of $U^*U-1_m$ is therefore strictly negative, so $U^*U<1_m$, hence $UU^*<1_m$ and $P>0$.
 
 Since $P>0$ and $c>0$, we have $\operatorname{Im}\mathscr R=\operatorname{diag}(\varepsilon P,c/\varepsilon)>0$, so by \eqref{eq:critical-dyson}, $-\mathscr R$ is the unique resolvent solution of \eqref{eq:dyson-general} at $i\varepsilon$.
@@ -182,8 +182,8 @@ Since a minimum exists, $c_\varepsilon$ is the unique minimizer and the unique c
 Evaluate \eqref{eq:chiral-dyson-action} and \eqref{eq:critical-dyson} at the unique minimizer \eqref{eq:regularized-optimizer}.
 Multiplying \eqref{eq:critical-dyson} on the right by $\mathscr R$ and taking the real part of the trace gives
 \[
- \operatorname{Re}\Tr((A-i\varepsilon1_{2m})\mathscr R)-2m
-   =\operatorname{Re}\Tr(\Theta(\mathscr R)\mathscr R).
+ \operatorname{Re}\Tr_{2m}((A-i\varepsilon1_{2m})\mathscr R)-2m
+   =\operatorname{Re}\Tr_{2m}(\Theta(\mathscr R)\mathscr R).
 \]
 Substituting this identity into \eqref{eq:chiral-dyson-action} and applying \eqref{eq:saddle-representation} and \eqref{eq:regularized-primitive} to $G_\varepsilon=-\mathscr R$ immediately proves
 \begin{equation}\label{eq:regularized-minimum}
@@ -192,7 +192,7 @@ Substituting this identity into \eqref{eq:chiral-dyson-action} and applying \eqr
    &=\mathcal F_\varepsilon(c_\varepsilon)
     =\Psi_\varepsilon(\mathscr R)\\
    &=-\log|\det\mathscr R|
-     +\tfrac12\operatorname{Re}\Tr(\Theta(\mathscr R)\mathscr R)
+     +\tfrac12\operatorname{Re}\Tr_{2m}(\Theta(\mathscr R)\mathscr R)
     =2m\log\Delta_\varepsilon(S).
  \end{split}
 \end{equation}
@@ -201,11 +201,11 @@ The substitution $c=\varepsilon^2b$ is a bijection of the positive cone.
 It gives $C=\varepsilon^2H_b$ and $\mathcal L_{\varepsilon,c}=\mathcal T_b$, hence
 \begin{equation}\label{eq:scaled-minimum}
  2m\log\Delta_\varepsilon(S)
-      =\min_{b>0}\{\mathcal V(b)+\varepsilon^2\Tr b\}.
+      =\min_{b>0}\{\mathcal V(b)+\varepsilon^2\Tr_m b\}.
 \end{equation}
 Let $\alpha:=\inf_{b>0}\mathcal V(b)\in[-\infty,\infty)$.
 The right-hand side is at least $\alpha$.
-For each fixed $b>0$ it is at most $\mathcal V(b)+\varepsilon^2\Tr b$, so its upper limit as $\varepsilon\downarrow0$ is at most $\mathcal V(b)$.
+For each fixed $b>0$ it is at most $\mathcal V(b)+\varepsilon^2\Tr_m b$, so its upper limit as $\varepsilon\downarrow0$ is at most $\mathcal V(b)$.
 Taking the infimum over fixed trials proves convergence to $\alpha$, also when $\alpha=-\infty$.
 Since the left-hand side decreases to $2m\log\Delta(S)$, we obtain $2m\log\Delta(S)=\inf_{b>0}\mathcal V(b)$.
 Exponentiating proves \eqref{eq:main-determinant}.
@@ -213,7 +213,7 @@ Exponentiating proves \eqref{eq:main-determinant}.
 \subsection{A critical point forces bounded invertibility}
 Suppose now that $b>0$ is a critical point of $\mathcal V$.
 Write $H:=1_m+\eta(b)$, $Y:=Z_b$, and $P:=H^{-1}-Yb^{-1}Y^*$.
-The same differentiation as above, with the term $\Tr c$ absent, gives
+The same differentiation as above, with the term $\Tr_m c$ absent, gives
 \begin{equation}\label{eq:unregularized-critical}
  b^{-1}=\eta^*(P)+b^{-1}Y^*HYb^{-1}.
 \end{equation}
@@ -227,13 +227,13 @@ Let $e_+:=\mathbf{1}_{(0,\infty)}(K)$ and $e_-:=\mathbf{1}_{(0,\infty)}(-K)$, so
 Positivity of $\Phi$ gives $-(1-\delta)1_m\le-\Phi(1_m)\le\Phi(e_+-e_-)\le\Phi(1_m)\le(1-\delta)1_m$, hence $\|\Phi(e_+-e_-)\|\le1-\delta$.
 Writing $W=W_+-W_-$ with $W_\pm\ge0$ and $|W|=W_++W_-$, testing $K=\Phi^*(W)$ against $e_+-e_-$ yields
 \[
- \Tr|K|
-   =\Tr\bigl(\Phi(e_+-e_-)W\bigr)
-   \le\|\Phi(e_+-e_-)\|\Tr|W|
-   \le(1-\delta)\Tr|W|.
+ \Tr_m|K|
+   =\Tr_m\bigl(\Phi(e_+-e_-)W\bigr)
+   \le\|\Phi(e_+-e_-)\|\Tr_m|W|
+   \le(1-\delta)\Tr_m|W|.
 \]
-Because $U$ is square, $U^*U$ and $UU^*$ have the same eigenvalues with multiplicities, so $K$ and $W$ are isospectral and $\Tr|W|=\Tr|K|$.
-Since $\delta>0$, this forces $\Tr|K|=0$, hence $K=0$.
+Because $U$ is square, $U^*U$ and $UU^*$ have the same eigenvalues with multiplicities, so $K$ and $W$ are isospectral and $\Tr_m|W|=\Tr_m|K|$.
+Since $\delta>0$, this forces $\Tr_m|K|=0$, hence $K=0$.
 Consequently $U$ is unitary, $W=0$, $P=0$, and $Y=H^{-1/2}Ub^{1/2}$ is invertible.
 We have proved
 \begin{equation}\label{eq:boundary-identities}
@@ -259,8 +259,7 @@ Telescoping $1_m=H-\Psi(H)$ gives $\sum_{k=0}^N\Psi^k(1_m)=H-\Psi^{N+1}(H)\right
  \sum_{k=0}^\infty\Psi^k(1_m)=H.
 \end{equation}
 
-When $n=0$, we have $H=1_m$, $a_0=Y^{-*}$ and $b=Y^*Y$, so $S=Y^{-*}\otimes 1$ is immediately invertible in $M_m(\M)$ with $E_m((S^*)^{-1})=Y$ and $E_m((S^*S)^{-1})=b$.
-Assume now that $n\ge1$, and let $\mathcal N:=W^*(s_1,\ldots,s_n)\subseteq\M$.
+Let $\mathcal N:=W^*(s_1,\ldots,s_n)\subseteq\M$.
 Consider the full Fock space $\mathcal F:=\C\Omega\oplus\bigoplus_{k\ge1}(\C^n)^{\otimes k}$ with orthonormal basis $e_1,\ldots,e_n$ of $\C^n$, vacuum vector $\Omega$, and left creation operators $\ell_j\in\mathcal B(\mathcal F)$ acting by $\ell_j\Omega:=e_j$ and $\ell_j\xi:=e_j\otimes\xi$ on $(\C^n)^{\otimes k}$ ($k\ge1$), so that $\ell_j^*\ell_k=\delta_{jk}I$ and $\ell_j^*\Omega=0$.
 The operators $s_j^{\mathcal F}:=\ell_j+\ell_j^*$ have the joint semicircular distribution of $s_1,\ldots,s_n$ in the vacuum state, and the vacuum vector is cyclic for $\mathcal N_{\mathcal F}:=W^*(s_1^{\mathcal F},\ldots,s_n^{\mathcal F})$; see \cite[Section 2.1, pp.~3--5]{Miy22}.
 Since $\tau|_{\mathcal N}$ is faithful and normal, the map sending $p(s_1,\ldots,s_n)$ to $p(s_1^{\mathcal F},\ldots,s_n^{\mathcal F})\Omega$ extends to a unitary from $L^2(\mathcal N,\tau)$ onto $\mathcal F$, implementing a faithful normal $*$-isomorphism $\pi:\mathcal N\xrightarrow{\sim}\mathcal N_{\mathcal F}\subseteq\mathcal B(\mathcal F)$ with $\pi(s_j)=\ell_j+\ell_j^*$ and $\tau(x)=\langle\Omega,\pi(x)\Omega\rangle$ for all $x\in\mathcal N$.
@@ -290,11 +289,11 @@ Moreover, $(\Psi^*)^k(1_m)\ge0$, so its operator norm is at most its trace, and 
 \[
  \|A_{\rm cr}^k\|^2
    =\|(\Psi^*)^k(1_m)\|
-   \le\Tr\bigl((\Psi^*)^k(1_m)\bigr)
-   =\Tr\bigl(\Psi^k(1_m)\bigr)
-   \le\theta^k\Tr H.
+   \le\Tr_m\bigl((\Psi^*)^k(1_m)\bigr)
+   =\Tr_m\bigl(\Psi^k(1_m)\bigr)
+   \le\theta^k\Tr_m H.
 \]
-Hence $\|A_{\rm ann}^k\|\le\theta^{k/2}\|H\|^{1/2}$ and $\|A_{\rm cr}^k\|\le\theta^{k/2}(\Tr H)^{1/2}$ for all $k\ge0$.
+Hence $\|A_{\rm ann}^k\|\le\theta^{k/2}\|H\|^{1/2}$ and $\|A_{\rm cr}^k\|\le\theta^{k/2}(\Tr_m H)^{1/2}$ for all $k\ge0$.
 Since $\theta^{1/2}<1$, both series $\sum_{k=0}^\infty(-1)^kA_{\rm ann}^k$ and $\sum_{k=0}^\infty(-1)^kA_{\rm cr}^k$ converge absolutely in operator norm in $\mathcal B(\C^m\otimes\mathcal F)$.
 For either operator $B\in\{A_{\rm ann},A_{\rm cr}\}$, the partial sums $T_N:=\sum_{k=0}^N(-1)^kB^k$ satisfy $(1_m\otimes I+B)T_N=T_N(1_m\otimes I+B)=1_m\otimes I+(-1)^NB^{N+1}\rightarrow1_m\otimes I$ in norm, so $F_1$ and $F_2$ are invertible in $\mathcal B(\C^m\otimes\mathcal F)$ with absolutely norm-convergent inverses $F_1^{-1}=\sum_{k=0}^\infty(-1)^kA_{\rm ann}^k$ and $F_2^{-1}=\sum_{k=0}^\infty(-1)^kA_{\rm cr}^k$.
 
@@ -341,7 +340,7 @@ Norm continuity of inversion in a spectral gap gives
  b_\varepsilon\rightarrow b_*=E_m((S^*S)^{-1})>0,
  \qquad Y_\varepsilon\rightarrow E_m((S^*)^{-1}).
 \]
-The matrices $b_\varepsilon$ stay bounded, so $\varepsilon^2\Tr b_\varepsilon\rightarrow0$.
+The matrices $b_\varepsilon$ stay bounded, so $\varepsilon^2\Tr_m b_\varepsilon\rightarrow0$.
 Passing to the limit in \eqref{eq:scaled-minimum} and using continuity of $\mathcal V$ shows that $b_*$ attains its infimum.
 Continuity of $\mathcal T_b^{-1}(a_0)$ gives $Z_{b_*}=E_m((S^*)^{-1})$.
 

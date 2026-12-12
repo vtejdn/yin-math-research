@@ -30,8 +30,7 @@ The determinant minimum and the least feasible matrix are obtained by the argume
 
 \begin{proof}[Proof of Theorem~\ref{thm:positive}]
 \emph{Positivity from coefficients.}
-When $n=0$, we have $S=a_0$ and $F(b)=a_0-b^{-1}$, so $F(b)\ge\delta 1_m$ immediately gives $S\ge\delta 1_m$, while $S\ge\gamma 1_m$ gives $q(t):=(a_0-t1_m)^{-1}\in\mathcal B_{\rm str}$ for $0<t<\gamma$ and $q=a_0^{-1}\in\mathcal B$.
-Suppose now that $n\ge1$, and realize $s_1,\ldots,s_n$ on the full Fock space $\mathcal F$ via the faithful normal $*$-isomorphism $\pi$ of Section~\ref{sec:main-proof}, identifying $s_j$ with $\ell_j+\ell_j^*$.
+Realize $s_1,\ldots,s_n$ on the full Fock space $\mathcal F$ via the faithful normal $*$-isomorphism $\pi$ of Section~\ref{sec:main-proof}, identifying $s_j$ with $\ell_j+\ell_j^*$.
 Since the vacuum state is faithful and tracial on the generated von Neumann algebra, this realization preserves matrix spectral laws and positivity tests in $M_m(\M)$.
 
 Given $b>0$, put $d_j:=b^{1/2}a_jb^{1/2}$ and $C:=\sum_jd_j\otimes\ell_j\in\mathcal B(\C^m\otimes\mathcal F)$.
@@ -50,8 +49,6 @@ Hence $q(t)\in\mathcal B_{\rm str}$ for $t>0$ and $q=q(0)$ belongs to $\mathcal 
 
 \emph{The expectation of $S^{-1}$ is the least feasible matrix.}
 Fix any $b\in\mathcal B$.
-If $n=0$, then $S=a_0\ge b^{-1}>0$ immediately gives $q=a_0^{-1}\le b$.
-Assume now that $n\ge1$.
 Because $F(b)\ge0$, identity \eqref{eq:fock-square} yields
 \[
  (1_m\otimes I+C)^*(1_m\otimes I+C)\le b^{1/2}Sb^{1/2}.
@@ -78,28 +75,28 @@ Thus
 \emph{Global minimality and strictness.}
 The first variation of $J$ is
 \[
- dJ(b)[Y]=\Tr(F(b)Y),\qquad Y=Y^*.
+ dJ(b)[Y]=\Tr_m(F(b)Y),\qquad Y=Y^*.
 \]
 Fix any $b\in\mathcal B$ with $b\ne q$, and put $Y:=b-q$ and $b_t:=q+tY>0$ for $t\in[0,1]$.
 By \eqref{eq:least-feasible}, $Y\ge0$ and $Y\ne0$.
-Define $h(t):=\frac{d}{dt}J(b_t)=\Tr(F(b_t)Y)$.
+Define $h(t):=\frac{d}{dt}J(b_t)=\Tr_m(F(b_t)Y)$.
 Differentiating $F(b_t)=a_0-b_t^{-1}-\eta(b_t)$ twice in $t$ gives $\frac{d^2}{dt^2}F(b_t)=-2b_t^{-1}Yb_t^{-1}Yb_t^{-1}$, and therefore
 \[
  h''(t)
-   =-2\Tr(b_t^{-1}Yb_t^{-1}Yb_t^{-1}Y)
-   =-2\Tr\bigl((b_t^{-1/2}Yb_t^{-1/2})^3\bigr)<0
+   =-2\Tr_m(b_t^{-1}Yb_t^{-1}Yb_t^{-1}Y)
+   =-2\Tr_m\bigl((b_t^{-1/2}Yb_t^{-1/2})^3\bigr)<0
  \qquad (t\in[0,1]),
 \]
 because $b_t^{-1/2}Yb_t^{-1/2}$ is positive semidefinite and nonzero.
 Thus $h$ is strictly concave on $[0,1]$.
-At the endpoints, $h(0)=\Tr(F(q)Y)=0$ by \eqref{eq:gap-dyson}, while $h(1)=\Tr(F(b)Y)=\Tr(Y^{1/2}F(b)Y^{1/2})\ge0$.
+At the endpoints, $h(0)=\Tr_m(F(q)Y)=0$ by \eqref{eq:gap-dyson}, while $h(1)=\Tr_m(F(b)Y)=\Tr_m(Y^{1/2}F(b)Y^{1/2})\ge0$.
 Strict concavity gives $h(t)>(1-t)h(0)+th(1)\ge0$ for all $t\in(0,1)$, so $J(b)-J(q)=\int_0^1 h(t)\dd t>0$.
 This proves both global minimality and uniqueness of $q$ on $\mathcal B$.
 
 Finally, \eqref{eq:selfadjoint-potential} at zero, where $G(0)=-q$, gives
 \[
  \log\Delta(S)=\tfrac1m\left(-\log\det q
-                       +\tfrac12\Tr(q\eta(q))\right)=J(q)/m.
+                       +\tfrac12\Tr_m(q\eta(q))\right)=J(q)/m.
 \]
 The last equality uses the trace of \eqref{eq:gap-dyson} at $t=0$.
 Since $q(t)\rightarrow q$ and $q(t)\in\mathcal B_{\rm str}$ for $t>0$, the strict-domain infimum is the same.
@@ -109,7 +106,7 @@ It cannot be attained there because the unique minimizer on $\mathcal B$ has $F(
 The feasible set is convex.
 The proof of minimality and uniqueness uses its least element and the strictly positive directional derivative of $J$ along open segments starting there; it does not require convexity of $J$.
 
-The function $J$ in \eqref{eq:positive-objective} is the ordinary log determinant of the positive matrix
+The function $J$ in \eqref{eq:positive-objective} is the log determinant of the positive matrix
 \begin{equation}\label{eq:positive-trial-matrix}
  P(b):=b^{-1/2}\exp\left(
  b^{1/2}(a_0-\tfrac12\eta(b))b^{1/2}-1_m\right)b^{-1/2}>0.

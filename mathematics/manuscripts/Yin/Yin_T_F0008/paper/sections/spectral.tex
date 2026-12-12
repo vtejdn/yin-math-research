@@ -13,7 +13,7 @@ Applying Theorem~\ref{thm:main} to $S_z$ gives the logarithmic potential of $\mu
 For $b>0$, write $Z_b(z):=\mathcal T_b^{-1}(a_z)$ and
 \[
  \mathcal V_z(b):=\log\det H_b-\log\det b-m
-                   +\operatorname{Re}\Tr(a_z^*Z_b(z)),
+                   +\operatorname{Re}\Tr_m(a_z^*Z_b(z)),
  \qquad H_b=1_m+\eta(b).
 \]
 Theorem~\ref{thm:main} gives
@@ -57,7 +57,7 @@ For $\varepsilon>0$, set
 The rescaled minimum \eqref{eq:scaled-minimum} reads
 \begin{equation}\label{eq:brown-regularized-minimum}
  u_\varepsilon(z)=\frac1{2m}\min_{b>0}F_\varepsilon(z,b),
- \qquad F_\varepsilon(z,b):=\mathcal V_z(b)+\varepsilon^2\Tr b.
+ \qquad F_\varepsilon(z,b):=\mathcal V_z(b)+\varepsilon^2\Tr_m b.
 \end{equation}
 Its unique minimizer $b_\varepsilon(z)$ and the matrix $Z_\varepsilon(z)=\mathcal T_{b_\varepsilon(z)}^{-1}(a_z)$ are
 \begin{equation}\label{eq:brown-regularized-optimizer}
@@ -74,11 +74,11 @@ Here \eqref{eq:brown-regularized-minimum} expresses the same regularized potenti
 \subsection{Determinant lower bounds and atoms of the Brown measure}
 \label{subsec:brown-atoms}
 We first prove Corollary~\ref{cor:brown-capacity}, then locate the possible atoms without assuming positive capacity.
-For $a\in M_m(\C)$ and $b>0$, put $q_a(b):=\operatorname{Re}\Tr(a^*\mathcal T_b^{-1}(a))$.
+For $a\in M_m(\C)$ and $b>0$, put $q_a(b):=\operatorname{Re}\Tr_m(a^*\mathcal T_b^{-1}(a))$.
 
 % Proof inputs: Yin_C_F0126 and Yin_C_F0172.
 \begin{proof}[Proof of Corollary~\ref{cor:brown-capacity}]
-Use the real inner product $\langle X,Y\rangle_{\R}:=\operatorname{Re}\Tr(X^*Y)$.
+Use the real inner product $\langle X,Y\rangle_{\R}:=\operatorname{Re}\Tr_m(X^*Y)$.
 The positivity established in \eqref{eq:quadratic-lower-bound}, at $\varepsilon=1$, implies
 \[
  q_a(b)=\langle a,\mathcal T_b^{-1}(a)\rangle_{\R}\ge0.
@@ -205,7 +205,7 @@ The function $f$ in Proposition~\ref{prop:brown-radial} is given by
 \begin{equation}\label{eq:brown-radial-envelope}
  f(s)=\frac1{2m}\inf_{b>0}
  \left\{\log\det H_b-\log\det b-m
-                       +s\Tr(H_b^{-1}b)\right\}.
+                       +s\Tr_m(H_b^{-1}b)\right\}.
 \end{equation}
 The radial distribution $F$ in \eqref{eq:brown-radial-cdf} is locally Lipschitz on $(0,\infty)$, and
 \begin{equation}\label{eq:brown-radial-density}
@@ -218,7 +218,7 @@ where $\alpha:=\lim_{s\downarrow0}F(s)$.
 For every $s>0$,
 \begin{equation}\label{eq:brown-radial-optimizer}
  F(s)=\frac{s}{m}\lim_{\varepsilon\downarrow0}
- \Tr\bigl((1_m+\eta(b_\varepsilon(s)))^{-1}b_\varepsilon(s)\bigr),
+ \Tr_m\bigl((1_m+\eta(b_\varepsilon(s)))^{-1}b_\varepsilon(s)\bigr),
 \end{equation}
 where the minimizer in \eqref{eq:brown-regularized-optimizer} depends only on $s=|z|^2$.
 \end{proposition}
@@ -263,7 +263,7 @@ This minimizer is smooth for $s>0$, either from its resolvent expression along $
 Differentiating the minimum value therefore gives
 \[
  f_\varepsilon'(s)=\frac1{2m}
-          \Tr(H_{b_\varepsilon(s)}^{-1}b_\varepsilon(s)).
+          \Tr_m(H_{b_\varepsilon(s)}^{-1}b_\varepsilon(s)).
 \]
 The functions $f_\varepsilon$ are concave and decrease to $f$.
 For a fixed positive $s$, bound their derivatives between their left and right secant slopes.
@@ -372,7 +372,7 @@ If $\rho=0$, \eqref{eq:brown-stable-resolvent} forces $g_z=a_z^{-1}$.
 The equation has no solution when $a_z$ is singular.
 When $a_z$ is invertible, $r(\Psi_{g_z})<1$ holds exactly under the strict inequality complementary to \eqref{eq:brown-affine-circular-spectrum}.
 At a resolvent point, $b_z=a_z^{-1}H_{b_z}a_z^{-*}$ and $Z_{b_z}(z)=a_z^{-*}$.
-Thus $\det H_{b_z}/\det b_z=|\det a_z|^2$, while the quadratic correction equals $\operatorname{Re}\Tr(a_z^*a_z^{-*})=m$.
+Thus $\det H_{b_z}/\det b_z=|\det a_z|^2$, while the quadratic correction equals $\operatorname{Re}\Tr_m(a_z^*a_z^{-*})=m$.
 Substitution proves \eqref{eq:brown-exterior-potential} in every resolvent component.
 Finally $-g_z=(z1_m-a_0)^{-1}$ in \eqref{eq:brown-contour-mass}, and the finite-dimensional argument principle proves \eqref{eq:brown-eigenvalue-mass}.
 \end{proof}
@@ -406,7 +406,7 @@ Under $\rho=0$, the further eigenvalue-count identity follows from the finite-di
 We first compute the density of the regularized Brown measure for $\varepsilon>0$; the passage to $\mu_T$ below is weak convergence.
 To differentiate the minimum value, we prove that the Hessian at the minimizer is positive definite, using a positive matrix regularizer.
 A full matrix regularizer $D>0$ allows perturbations $D+tk$ for every selfadjoint $k$ and sufficiently small real $t$, providing all directions needed to identify the inverse Hessian by differentiating stationarity.
-All gradients and Hessians with respect to $b$ are taken on the real Hilbert space of selfadjoint matrices with the Hilbert--Schmidt pairing $\langle k,l\rangle=\Tr(kl)$.
+All gradients and Hessians with respect to $b$ are taken on the real Hilbert space of selfadjoint matrices with the Hilbert--Schmidt pairing $\langle k,l\rangle=\Tr_m(kl)$.
 
 % Proof input: Yin_C_F0169_v1, Section 2.
 \begin{lemma}\label{lem:brown-matrix-regularizer}
@@ -414,7 +414,7 @@ Fix an affine pencil $S$ as in Definition~\ref{def:affine-pencil}, and let $\mat
 For every $D\in M_m(\C)$ with $D>0$,
 \begin{equation}\label{eq:brown-matrix-regularizer}
  \tfrac12\varphi_m\log(S^*S+D)
- =\frac1{2m}\min_{b>0}\{\mathcal V(b)+\Tr(Db)\}.
+ =\frac1{2m}\min_{b>0}\{\mathcal V(b)+\Tr_m(Db)\}.
 \end{equation}
 Its unique minimizer is $b_D=E_m((S^*S+D)^{-1})$.
 The real Hessian $\mathfrak H_D:=D_b^2\mathcal V(b_D)$ is positive definite.
@@ -433,7 +433,7 @@ Its coefficient maps are
 \]
 Use the trial bijection $b':=D^{1/2}bD^{1/2}$.
 If $Z=\mathcal T_b^{-1}(a_0)$, the corresponding solution for $SD^{-1/2}$ is $Z'=ZD^{1/2}$: its equation is the old equation multiplied on the right by $D^{-1/2}$.
-The quadratic correction $\operatorname{Re}\Tr(a_0^*Z)$ is unchanged, the logarithm of the determinant ratio decreases by $\log\det D$, and the linear term is $\Tr(Db)$.
+The quadratic correction $\operatorname{Re}\Tr_m(a_0^*Z)$ is unchanged, the logarithm of the determinant ratio decreases by $\log\det D$, and the linear term is $\Tr_m(Db)$.
 The same determinant term appears on the operator side: setting $Q:=S^*S+D>0$, determinant multiplicativity applied to $(SD^{-1/2})^*(SD^{-1/2})+1_m=D^{-1/2}QD^{-1/2}=(Q^{1/2}D^{-1/2})^*(Q^{1/2}D^{-1/2})$ gives
 \[
  \tfrac12\varphi_m\log(D^{-1/2}QD^{-1/2})
@@ -455,7 +455,7 @@ The map $\mathcal A_D$ is completely positive and selfadjoint for the trace pair
 Moreover
 \[
  \langle k,\mathcal A_D(k)\rangle
-  =(\Tr\otimes\tau)
+  =(\Tr_m\otimes\tau)
        ((Q_D^{-1/2}kQ_D^{-1/2})^2)>0
        \qquad(k=k^*\ne0).
 \]
@@ -478,7 +478,7 @@ The lower bound can degenerate as $D$ tends to zero.
 For each $\varepsilon>0$, the regularized logarithmic potential satisfies
 \begin{equation}\label{eq:brown-envelope-transform}
  \partial_z u_\varepsilon(z)
-       =-\frac1{2m}\Tr Z_\varepsilon(z)^*.
+       =-\frac1{2m}\Tr_m Z_\varepsilon(z)^*.
 \end{equation}
 Evaluate all derivatives of $F_\varepsilon$ at $(z,b_\varepsilon(z))$, and set
 \[
@@ -503,12 +503,12 @@ It is positive, and $\beta_\varepsilon(z)\dd^2z$ converges weakly to $\mu_T$ as 
 \begin{proof}
 For fixed positive $\varepsilon$, the resolvent formulas \eqref{eq:brown-regularized-optimizer} are real analytic in $x,y$.
 At the minimizer the derivative with respect to $b$ vanishes, so differentiation of the minimum value uses only the explicit parameter derivative.
-Viewed as a function of the constant term $a\in M_m(\C)$ at fixed $b$, the quadratic correction $\operatorname{Re}\Tr(a^*\mathcal T_b^{-1}(a))$ has directional derivative $2\langle h,\mathcal T_b^{-1}(a)\rangle_{\R}$ in any direction $h\in M_m(\C)$.
+Viewed as a function of the constant term $a\in M_m(\C)$ at fixed $b$, the quadratic correction $\operatorname{Re}\Tr_m(a^*\mathcal T_b^{-1}(a))$ has directional derivative $2\langle h,\mathcal T_b^{-1}(a)\rangle_{\R}$ in any direction $h\in M_m(\C)$.
 Since $\partial_xa_z=-1_m$ and $\partial_ya_z=-i1_m$, it follows that
 \[
- \partial_xu_\varepsilon=-\frac1m\operatorname{Re}\Tr Z_\varepsilon,
+ \partial_xu_\varepsilon=-\frac1m\operatorname{Re}\Tr_m Z_\varepsilon,
  \qquad
- \partial_yu_\varepsilon=-\frac1m\operatorname{Im}\Tr Z_\varepsilon.
+ \partial_yu_\varepsilon=-\frac1m\operatorname{Im}\Tr_m Z_\varepsilon.
 \]
 This is \eqref{eq:brown-envelope-transform}.
 

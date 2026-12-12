@@ -2,13 +2,13 @@
 \label{app:comparison}
 
 We prove Lemma~\ref{lem:hs-global}, retaining a positive regularizer until the last step.
-All traces on finite matrix algebras and their corners are unnormalized.
+All traces on matrix algebras and their corners are unnormalized.
 Set $K:=\id+\Psi$ and
 \[
  \ell_\varepsilon(a):=\tfrac12\varphi_m
        \log((a+T_\Psi)^2+\varepsilon^21_m),\qquad
  F_\varepsilon(a):=\ell_\varepsilon(a)
-       -\tfrac1{2m}\Tr(aK^{-1}(a)),\quad a=a^*.
+       -\tfrac1{2m}\Tr_m(aK^{-1}(a)),\quad a=a^*.
 \]
 We will establish the uniform bound
 \begin{equation}\label{eq:hs-regularized-global}
@@ -57,7 +57,7 @@ Fix a maximizing $a$, and write
  R:=E_m((a+T_\Psi-i\varepsilon1_m)^{-1})=H+iQ,
  \qquad H=H^*,\quad Q>0.
 \]
-Differentiation under the trace gives $d\ell_\varepsilon(a)[h]=m^{-1}\Tr(Hh)$ for $h=h^*$.
+Differentiation under the trace gives $d\ell_\varepsilon(a)[h]=m^{-1}\Tr_m(Hh)$ for $h=h^*$.
 For example, differentiate $(a+T_\Psi)^2+\varepsilon^21_m$ and use the traced logarithmic derivative and cyclicity.
 Stationarity therefore gives $H=K^{-1}(a)$.
 The Dyson equation becomes
@@ -68,13 +68,13 @@ The Dyson equation becomes
 The logarithmic primitive \eqref{eq:selfadjoint-potential} gives
 \[
  \ell_\varepsilon(a)=-\frac1m\log|\det R|
-       +\frac1{2m}\Tr(H\Psi(H)-Q\Psi(Q)).
+       +\frac1{2m}\Tr_m(H\Psi(H)-Q\Psi(Q)).
 \]
-Taking real traces in $RR^{-1}=1_m$ yields $\Tr H^2+\Tr(Q\Psi(Q))+\varepsilon\Tr Q=m$.
+Taking real traces in $RR^{-1}=1_m$ yields $\Tr_m H^2+\Tr_m(Q\Psi(Q))+\varepsilon\Tr_m Q=m$.
 Thus
 \begin{equation}\label{eq:hs-maximal-value}
  F_\varepsilon(a)=-\tfrac12-\frac1m\log|\det R|
-                         +\frac{\varepsilon}{2m}\Tr Q.
+                         +\frac{\varepsilon}{2m}\Tr_m Q.
 \end{equation}
 We next control the last two terms, including when $H$ has a kernel.
 
@@ -124,12 +124,12 @@ Indeed, the positive block operator $\id-\Psi|_{M_e\oplus M_f}$ has positive Sch
 Replacing $(\id_e-A)^{-1}$ by the smaller operator $L$ preserves this inequality.
 In particular,
 \begin{equation}\label{eq:hs-effective-trace}
- \Tr\Phi(f)<r\quad\text{if }r>0.
+ \Tr_m\Phi(f)<r\quad\text{if }r>0.
 \end{equation}
 The remaining Dyson equation and the trace of \eqref{eq:hs-support-elimination} now read
 \begin{equation}\label{eq:hs-effective-equation}
  Q_f^{-1}=\Phi(Q_f)+\varepsilon D,\qquad
- \Tr Q=\Tr(DQ_f)+\varepsilon\Tr L(e).
+ \Tr_m Q=\Tr_m(DQ_f)+\varepsilon\Tr_m L(e).
 \end{equation}
 The second equality uses selfadjointness of $L$ and $\Psi_{ef}^*=\Psi_{fe}$.
 If $e=0$, take $\Phi:=\Psi$, $D:=1_m$ and omit all terms containing $L$; the same conclusions hold.
@@ -138,33 +138,33 @@ If $e=0$, take $\Phi:=\Psi$, $D:=1_m$ and omit all terms containing $L$; the sam
 Substituting \eqref{eq:hs-kernel-determinant} and the trace identity in \eqref{eq:hs-effective-equation} into \eqref{eq:hs-maximal-value} leaves
 \[
  F_\varepsilon(a)=-\tfrac12+
-   \frac1m\left(-\log\det Q_f+\frac{\varepsilon}{2}\Tr(DQ_f)\right)
-   +\frac{\varepsilon^2}{2m}\Tr L(e).
+   \frac1m\left(-\log\det Q_f+\frac{\varepsilon}{2}\Tr_m(DQ_f)\right)
+   +\frac{\varepsilon^2}{2m}\Tr_m L(e).
 \]
 Suppose $r>0$.
 Lemma~\ref{lem:imaginary-minimum}, applied on the $f$-corner with covariance $\Phi$ and positive matrix parameter $\varepsilon D$, shows that $Q_f$ minimizes
 \[
- -\log\det x+\varepsilon\Tr(Dx)+\tfrac12\Tr(x\Phi(x)),
+ -\log\det x+\varepsilon\Tr_m(Dx)+\tfrac12\Tr_m(x\Phi(x)),
  \qquad x>0\text{ on }f\C^m.
 \]
 Comparison with $x=f$, together with the trace of \eqref{eq:hs-effective-equation} multiplied by $Q_f$, yields
 \[
- \log\det Q_f\ge\frac\varepsilon2\Tr(DQ_f)
-       -\varepsilon\Tr D+\tfrac12(r-\Tr\Phi(f)).
+ \log\det Q_f\ge\frac\varepsilon2\Tr_m(DQ_f)
+       -\varepsilon\Tr_m D+\tfrac12(r-\Tr_m\Phi(f)).
 \]
-Substituting this lower bound for $\log\det Q_f$ into the preceding display for $F_\varepsilon(a)$ cancels the terms containing $\Tr(DQ_f)$, and the last term is nonnegative by \eqref{eq:hs-effective-trace}.
+Substituting this lower bound for $\log\det Q_f$ into the preceding display for $F_\varepsilon(a)$ cancels the terms containing $\Tr_m(DQ_f)$, and the last term is nonnegative by \eqref{eq:hs-effective-trace}.
 We obtain
 \begin{equation}\label{eq:hs-uniform-errors}
- F_\varepsilon(a)\le-\tfrac12+\frac\varepsilon m\Tr D
-                          +\frac{\varepsilon^2}{2m}\Tr L(e).
+ F_\varepsilon(a)\le-\tfrac12+\frac\varepsilon m\Tr_m D
+                          +\frac{\varepsilon^2}{2m}\Tr_m L(e).
 \end{equation}
 If $f=0$, \eqref{eq:hs-kernel-determinant} and \eqref{eq:hs-support-elimination} give the same bound with the $D$-term omitted.
 
 These error terms are uniform over the maximizing matrices $a$ and the support projections of the associated matrices $H$.
 Since the Hilbert--Schmidt norm of a rank-$d$ identity is $\sqrt d$, complete positivity and the norm bounds give
 \[
- 0\le\Tr L(e)\le\frac d{1-\theta},\qquad
- \Tr D\le r+\frac{\theta\sqrt{dr}}{1-\theta}
+ 0\le\Tr_m L(e)\le\frac d{1-\theta},\qquad
+ \Tr_m D\le r+\frac{\theta\sqrt{dr}}{1-\theta}
                   \le\frac m{1-\theta}.
 \]
 Thus \eqref{eq:hs-uniform-errors} implies \eqref{eq:hs-regularized-global} at every maximum and hence at every selfadjoint constant term $a$.

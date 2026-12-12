@@ -209,7 +209,7 @@ Faithfulness identifies its support with the operator spectrum.
 
 Assume that the selfadjoint covariance $\eta$ is strictly positive with respect to the Hilbert--Schmidt inner product $\langle\cdot,\cdot\rangle$:
 \begin{equation}\label{eq:minmax-hs-assumption}
- \Tr(x^*\eta(x))>0\qquad(x\ne0).
+ \Tr_m(x^*\eta(x))>0\qquad(x\ne0).
 \end{equation}
 Its inverse $K:=\eta^{-1}$ is a positive definite selfadjoint operator on Hilbert--Schmidt space.
 
@@ -223,8 +223,8 @@ Order flatness therefore does not imply strict positivity on Hilbert--Schmidt sp
 For $u=u^*$ and $v\ge0$, define
 \begin{equation}\label{eq:minmax-matrix-action}
  \mathcal H_{a_0}(u,v)
- :=\frac12\Tr\bigl((a_0-u)K(a_0-u)\bigr)
-  -\frac12\Tr(vK(v))+\log|\det(u+iv)|,
+ :=\frac12\Tr_m\bigl((a_0-u)K(a_0-u)\bigr)
+  -\frac12\Tr_m(vK(v))+\log|\det(u+iv)|,
 \end{equation}
 with value $-\infty$ when $u+iv$ is singular.
 For $m=1$ and $\eta=\sigma\id$ with $\sigma>0$, this action satisfies $\mathcal H_{a_0}(u,v)=\ell_{a_0,\sigma}(u,v)$.
@@ -251,12 +251,12 @@ For $\varepsilon>0$, set
 \begin{equation}\label{eq:minmax-matrix-regularized}
 \begin{split}
  \mathcal H_{a_0,\varepsilon}(u,v)
- :={}&\frac12\Tr\bigl((a_0-u)K(a_0-u)\bigr)
+ :={}&\frac12\Tr_m\bigl((a_0-u)K(a_0-u)\bigr)
  +\log|\det(u+iv)|\\
- &-\frac12\Tr\bigl((v-\varepsilon D)K(v-\varepsilon D)\bigr).
+ &-\frac12\Tr_m\bigl((v-\varepsilon D)K(v-\varepsilon D)\bigr).
 \end{split}
 \end{equation}
-Since $K(D)=1_m$, its difference from \eqref{eq:minmax-matrix-action} is $\varepsilon\Tr v-\frac12\varepsilon^2\Tr D$.
+Since $K(D)=1_m$, its difference from \eqref{eq:minmax-matrix-action} is $\varepsilon\Tr_m v-\frac12\varepsilon^2\Tr_m D$.
 
 For fixed $u$, strict positivity of $K$ makes the negative quadratic term in $v$ dominate the logarithmic term as $\|v\|_{\rm HS}\rightarrow\infty$.
 Upper semicontinuity at singular matrices, together with the finite trial $v=1_m$, gives a global maximum over $v\ge0$.
@@ -268,7 +268,7 @@ The gradient in $v$ is $-K(v)+\varepsilon1_m+q$.
 Testing positive directions and both radial directions at a maximum gives
 \[
  C:=K(v)-\varepsilon1_m-q\ge0,
- \qquad \Tr(Cv)=0.
+ \qquad \Tr_m(Cv)=0.
 \]
 Applying the positive map $\eta$ yields $v=\eta(q)+\varepsilon D+\eta(C)\ge\varepsilon D>0$.
 The maximum is therefore interior and satisfies
@@ -340,7 +340,7 @@ The implicit-function theorem makes $v_\varepsilon(u)$ smooth, and the reduced H
 \end{equation}
 This is the Schur complement obtained by eliminating the maximizing variable; compare \cite[Appendix A.5.5]{BV04}.
 Thus $u\mapsto\max_{v\ge0}\mathcal H_{a_0,\varepsilon}(u,v)$ is strictly convex.
-Testing $v=1_m$ also bounds it below by $\frac12\Tr((a_0-u)K(a_0-u))-C_0$, with $C_0$ independent of $0\le\varepsilon\le1$, because $|\det(u+i1_m)|\ge1$.
+Testing $v=1_m$ also bounds it below by $\frac12\Tr_m((a_0-u)K(a_0-u))-C_0$, with $C_0$ independent of $0\le\varepsilon\le1$, because $|\det(u+i1_m)|\ge1$.
 Its minimizer in $u$ exists and is unique.
 
 \emph{Identification of the global value.}
@@ -355,7 +355,7 @@ The primitive \eqref{eq:selfadjoint-potential}, after congruence by $D^{-1/2}$, 
 \begin{equation}\label{eq:minmax-matrix-value}
  m\log\Delta(S+i\varepsilon D)
  =-\log|\det r|
-       +\tfrac12\operatorname{Re}\Tr(r\eta(r)).
+       +\tfrac12\operatorname{Re}\Tr_m(r\eta(r)).
 \end{equation}
 The right side is exactly $\mathcal H_{a_0,\varepsilon}(u,v)$ at these matrices: substitute $a_0-u=\eta(p)$ and $v-\varepsilon D=\eta(q)$.
 This identifies the global ordered extremum, not merely its stationary value.
@@ -369,7 +369,7 @@ Then
 \[
  \log\Delta(S+i\varepsilon D)
  =\frac1m\log\det D
-   +\frac12\varphi\log(\widetilde S^2+\varepsilon^21_m)
+   +\frac12\varphi_m\log(\widetilde S^2+\varepsilon^21_m)
  \rightarrow\log\Delta(S)
 \]
 by selfadjoint spectral calculus and determinant multiplicativity.
@@ -380,8 +380,8 @@ In the centered case $a_0=0$, the function $u\mapsto\max_{v\ge0}\mathcal H_0(u,v
 Consequently Theorem~\ref{thm:minmax-matrix} gives
 \begin{equation}\label{eq:minmax-matrix-centered}
 \begin{split}
- &\max_{v>0}\left\{\log\det v-\tfrac12\Tr(vK(v))\right\}\\
- &\qquad=\min_{b>0}\left\{-\log\det b+\tfrac12\Tr(b\eta(b))\right\}-m.
+ &\max_{v>0}\left\{\log\det v-\tfrac12\Tr_m(vK(v))\right\}\\
+ &\qquad=\min_{b>0}\left\{-\log\det b+\tfrac12\Tr_m(b\eta(b))\right\}-m.
 \end{split}
 \end{equation}
 Both optimizers are unique under \eqref{eq:minmax-hs-assumption}.
@@ -403,9 +403,9 @@ Let
 This covariance is completely positive, invertible and Hilbert--Schmidt selfadjoint, but $K=\eta$ satisfies $K(X)=-X$.
 At $u=0$, the function $v\mapsto\mathcal H_{a_0}(0,v)$ is
 \[
- -t^2+\log\det v-\tfrac12\Tr(vZvZ).
+ -t^2+\log\det v-\tfrac12\Tr_2(vZvZ).
 \]
-For $v>0$ with diagonal entries $\alpha,\delta$, $\Tr(vZvZ)=(\alpha-\delta)^2+2\det v$.
+For $v>0$ with diagonal entries $\alpha,\delta$, $\Tr_2(vZvZ)=(\alpha-\delta)^2+2\det v$.
 The inequality $\log r-r\le-1$ for $r>0$ shows that the maximum over $v\ge0$ is $-t^2-1$, achieved at $v=1_2$.
 Singular $v$ gives value $-\infty$.
 The right-hand side of \eqref{eq:minmax-matrix} is therefore at most $-(1+t^2)/2$.
@@ -423,9 +423,9 @@ There is also an ordered form of the strict Hilbert--Schmidt formula which does 
 For $b>0$, let $c_b$ be the positive definite matrix defined in \eqref{eq:hs-balanced-scale}.
 Since $\mathcal C_{c_b}+\eta$ is positive definite on selfadjoint matrices, quadratic conjugacy, as in \cite[Example 3.22]{BV04}, gives
 \begin{align*}
- \frac12\Tr\bigl(a_0(\mathcal C_{c_b}+\eta)^{-1}(a_0)\bigr)
- =\max_{h=h^*}\bigl\{\Tr(a_0h)
-       -\tfrac12\Tr(hc_bhc_b+h\eta(h))\bigr\}.
+ \frac12\Tr_m\bigl(a_0(\mathcal C_{c_b}+\eta)^{-1}(a_0)\bigr)
+ =\max_{h=h^*}\bigl\{\Tr_m(a_0h)
+       -\tfrac12\Tr_m(hc_bhc_b+h\eta(h))\bigr\}.
 \end{align*}
 The unique maximizer is $h=(\mathcal C_{c_b}+\eta)^{-1}(a_0)$.
 Inserting this identity in Proposition~\ref{prop:hs-formula} and using \eqref{eq:hs-determinant-factor} yields

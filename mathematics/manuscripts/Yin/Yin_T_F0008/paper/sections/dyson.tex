@@ -66,17 +66,17 @@ Consequently $X\mapsto X-G\Theta(X)G$ is invertible.
 We use uniqueness to identify the variational critical points in Sections~\ref{sec:main-proof} and~\ref{sec:ordered-minmax}, and this invertibility for the derivatives in Section~\ref{subsec:brown-density}.
 
 \subsection{Integrating the Cauchy transform}
-The covariance is symmetric for the bilinear trace pairing: $\Tr(\Theta(X)Y)=\Tr(X\Theta(Y))$.
+The covariance is symmetric for the bilinear trace pairing: $\Tr_d(\Theta(X)Y)=\Tr_d(X\Theta(Y))$.
 Choose the analytic logarithm of $\det G(w)$ compatible with $G(w)\sim w^{-1}1_d$ at infinity.
 Then
 \begin{equation}\label{eq:primitive}
  F(w):=-\frac1d\log\det G(w)
-        +\frac1{2d}\Tr(\Theta(G(w))G(w))
+        +\frac1{2d}\Tr_d(\Theta(G(w))G(w))
       =\varphi_d(\Log(w1_d-K)).
 \end{equation}
 To prove this identity, differentiate \eqref{eq:dyson-general} and take the trace to obtain
 \[
- \Tr G=-\Tr(G^{-1}G')+\Tr(\Theta(G)G').
+ \Tr_d G=-\Tr_d(G^{-1}G')+\Tr_d(\Theta(G)G').
 \]
 Thus both sides of \eqref{eq:primitive} have derivative $\tr_dG$.
 Both are $\log w+o(1)$ as $w=it$ tends to infinity, which fixes the additive constant.
@@ -84,7 +84,7 @@ Taking real parts gives
 \begin{equation}\label{eq:selfadjoint-potential}
  \log\Delta(K-w1_d)
  =-\frac1d\log|\det G(w)|
-       +\frac1{2d}\operatorname{Re}\Tr(\Theta(G(w))G(w)).
+       +\frac1{2d}\operatorname{Re}\Tr_d(\Theta(G(w))G(w)).
 \end{equation}
 
 The identity extends to a real spectral gap by continuity.
@@ -125,7 +125,7 @@ Since $\mathscr H^2=\operatorname{diag}(SS^*,S^*S)$, the resolvent $G_\varepsilo
 \begin{equation}\label{eq:regularized-primitive}
  \log\Delta_\varepsilon(S)
  =-\frac1{2m}\log|\det G_\varepsilon|
-  +\frac1{4m}\operatorname{Re}\Tr(\Theta(G_\varepsilon)G_\varepsilon).
+  +\frac1{4m}\operatorname{Re}\Tr_{2m}(\Theta(G_\varepsilon)G_\varepsilon).
 \end{equation}
 This follows from \eqref{eq:selfadjoint-potential}.
 Monotone spectral integration gives $\log\Delta_\varepsilon(S)\downarrow\log\Delta(S)$, also when the limit is $-\infty$.
