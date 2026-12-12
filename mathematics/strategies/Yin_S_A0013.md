@@ -22,6 +22,12 @@ author: Yin
 
 This main strategy governs intrinsic affiliated-operator and finite-rank right-commutator analysis inside \(U_G=L^0(\mathcal N(G))\) on a fixed finitely generated torsion-free group \(G\), without assuming a graph-of-groups decomposition ([Yin_S_A0002](Yin_S_A0002.md#route)) or amenability ([Yin_S_A0010](Yin_S_A0010.md#route)).
 
+For a single \(x\in D_G\), the [one-variable calculation](../claims/Yin_C_A0401_v1.md#decision-reviewed-laurent-ideals), independently checked in [R343](../audits/reviews/Yin_R_A0343_v1.md#whole-finding), replaces the kernel-projection test by a pure tensor in two principal ideals of \(M_2(D_G[z^{\pm1}])\).
+This tensor vanishes exactly when the right ideal is projective, equivalently flat.
+The coefficient of \(z-1\) in a splitting gives an inner inverse of \(x\).
+Passing to the division closure of the product with \(\mathbb Z\) inverts \(z-1\) and loses this coefficient test.
+The scalar test with two Laurent variables in the same result detects a different obstruction, already present in rings with matrix units even when they are regular.
+
 On 2026-12-12 the [range dichotomy](../claims/Yin_C_A0248_v2.md#decision-reviewed-all-real-nullities), independently checked in [R201 v2](../audits/reviews/Yin_R_A0201_v2.md#all-real-nullities), removed the rationality restriction on the half-dimensional test.
 An initial failure of any rank gives a single finitely generated torsion-free group realizing any prescribed countable set of nonnegative nullities by positive integral matrices.
 The group can depend on that set.

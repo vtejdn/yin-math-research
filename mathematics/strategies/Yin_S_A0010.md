@@ -22,6 +22,13 @@ author: Yin
 
 This main strategy governs scalar group-ring zero-divisor and square-zero analysis via triple-commutator normality (\(\operatorname{ad}_D^3(D^*)=0\Rightarrow[D,D^*]=0\), [C095](../claims/Yin_C_A0095_v1.md#statement)) together with the torsion-free amenable equivalence `A0001` \(\iff\) `A0002` (\(\Rightarrow\) `A0003`), keeping a clear boundary from Bass--Serre subgroup extensions ([Yin_S_A0002](Yin_S_A0002.md#route)) and non-amenable affiliated finite-rank commutator descent ([Yin_S_A0013](Yin_S_A0013.md#route)).
 
+The [two-variable calculation](../claims/Yin_C_A0401_v1.md#decision-reviewed-laurent-ideals), independently inspected in [R343](../audits/reviews/Yin_R_A0343_v1.md#whole-finding), turns any nonzero square-zero scalar in a fixed group algebra into two nonflat principal ideals over the product with \(\mathbb Z^2\).
+A tensor killed by multiplication has central annihilator exactly \((z-1,w-1)\) in the three-position instance.
+The signed version can require a change of group and uses free products.
+At finite index the [two-coset calculation](../claims/Yin_C_A0036_v4.md#decision-reviewed-two-coset-tensors), checked in [R67 v4](../audits/reviews/Yin_R_A0067_v4.md#two-coset-tensors), already gives a nonzero tensor on the subgroup itself when the subgroup algebra embeds in a division ring and the index is two.
+For a locally indicable kernel a minimum-width annihilator can lose all finite kernel vectors upon truncation and free enlargement.
+Any further truncation test must address the choice of annihilator within the original subgroup or use a quantity that excludes the extra right factor.
+
 The [three-term theorem](../claims/Yin_C_A0110_v9.md#decision-reviewed-tensor-triples), independently reviewed in [R335](../audits/reviews/Yin_R_A0335_v1.md#whole-finding), excludes every finite left or right annihilator of a nonzero scalar on at most three elements of Gardam's group in characteristics zero and two.
 The opposite support is unrestricted.
 For complex triples distinguished by either \(d\) or \(\psi\), the actual regular rank is one.

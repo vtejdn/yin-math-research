@@ -16,7 +16,7 @@ author: Yin
 | --- | --- |
 | parent | [Graph-of-groups permanence, cyclic amalgamation, and scaling HNN localization](Yin_S_A0002.md#route) |
 | disposition | active |
-| priority | Test whether a homogeneous unit of prime order forces an intersection with a conjugate abelian subfield or a strictly smaller rational witness. |
+| priority | Test a prime that permutes tree factors using simultaneous localization at stabilizers, and retain denominator descent at a reversing character. |
 
 ## Current allocation
 
@@ -31,10 +31,20 @@ When subgroup filtrations agree, a root would have to be noncentral, and (9) of 
 At a prime step with the subgroup intersection hypothesis, the sole remaining algebraic alternative to a division ring is one matrix algebra of size \(p\).
 In the wider [iteration with finite rank denominators](../claims/Yin_C_A0399_v4.md#decision-reviewed-regular-graph-filtrations), the [independently reviewed calculation](../audits/reviews/Yin_R_A0341_v4.md#regular-graph-filtrations) identifies the matrix size with the exact denominator for torsion-free groups.
 
-For index two and a locally indicable kernel, compare the two ends of a skew Laurent expansion when conjugation reverses the chosen height.
-In this case a map onto the infinite dihedral group can reduce the question to the preimage of a reflection.
-A recursive solution must supply a strict decrease that survives passing to that subgroup.
-Test rational complexity on both ends, including the cost of clearing the common denominator and normalizing a basis.
+The [reflection calculation](../claims/Yin_C_A0036_v3.md#decision-reviewed-reflection-denominators), independently inspected in [R67 v3](../audits/reviews/Yin_R_A0067_v3.md#reflection-denominators), conjugates any index-two involution over a reversing character to a monomial at a reflection.
+Two separate relaxations make normalization at any single denominator coefficient arbitrarily expensive.
+Neither example bounds the complexity after allowing all conjugations.
+The [two-coset analysis](../claims/Yin_C_A0036_v4.md#decision-reviewed-two-coset-tensors), independently checked in [R67 v4](../audits/reviews/Yin_R_A0067_v4.md#two-coset-tensors), gives an inner-rank obstruction when the witness is a group-ring scalar and a further tensor obstruction for a finite annihilator.
+The latter step does not apply to a general homogeneous involution in the affiliated algebra.
+
+The [trace estimate](../claims/Yin_C_A0400_v1.md#decision-reviewed-controlled-trace) and its [independent review](../audits/reviews/Yin_R_A0342_v1.md#controlled-trace) exclude approximations to a homogeneous unitary of prime order with a fixed number of group labels, bounded norm and vanishing unnormalized trace-norm error at matrix sizes prime to the order.
+Allowing the support to grow removes that conclusion even for the circle control.
+
+For two factors exchanged by an element of the group, test localization at the matrices coming from both families of vertex stabilizers.
+At the subgroup preserving each tree there are two separate graph descriptions of the division closure.
+Determine whether passing to a common ring before adjoining the permutation can retain the generation of projective classes by the original ring.
+A positive assertion must control the map on projective classes in the extension itself.
+Surjectivity for either graph before the extension is insufficient.
 Further examples already covered by Linnell's class do not receive a separate allocation.
 
 ## Mechanism and missing bridge

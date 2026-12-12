@@ -21,6 +21,11 @@ author: Yin
 
 This main strategy owns spectral-resolvent boundary residues, Følner window-cut energy bounds, and formal recognizable radial resolvent limits ([L95](../ledger/Yin_L_A0095_v1.md#formal-noncommutative-rational-series-exploration) Proposition 3), coordinating the primitive return-word determinant substrategy [Yin_S_A0007](Yin_S_A0007.md#route).
 
+The [finite-support calculation](../claims/Yin_C_A0400_v1.md#decision-reviewed-controlled-trace) and [independent review](../audits/reviews/Yin_R_A0342_v1.md#controlled-trace) show that a kernel projection with finite support in a torsion-free direct factor has trace in the rank group of the coefficient group, for matrices over the indicated finite group algebra with regular coefficients.
+Finite-window compression recovers the projection coefficients and the additive commutator identity evaluates the trace by augmentation.
+For an arbitrary regular-closure projection even support at the identity of the second factor is insufficient when the coefficient group has torsion.
+For torsion-free coefficient groups such a failure at the identity is already equivalent, over the whole class, to failure of A0001.
+
 On 2026-12-12 the [separated band calculation](../claims/Yin_C_A0394_v1.md#decision-reviewed-band-comparison), independently checked in [R336](../audits/reviews/Yin_R_A0336_v1.md#whole-proof-finding), gave a specific projective input to this route.
 Assuming the indicated preprint construction and estimates, the matrix projection \(p_0\) has trace \((n!)^2q^{-n-1}/(2n+1)!\).
 Its free scalar compression has no nonzero finite annihilator on either side, even in a larger group.

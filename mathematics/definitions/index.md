@@ -241,6 +241,14 @@ The [almost malnormal condition](../claims/Yin_C_A0036_v2.md#statement) is used 
 The [countably generated integral Heisenberg group \(N\) and family \(\mathcal A\)](../claims/Yin_C_A0248_v4.md#a-fixed-group-and-its-actions) fix the kernel in the cyclic action test.
 For the comparison using involutory generators see [Erschler and Zheng, Example 3.1](../literature/pdf/EZ20.pdf#page=16).
 
+### Finite support and tensor products of principal ideals
+
+The [two-coset tensor](../claims/Yin_C_A0036_v4.md#two-generators) uses the right ideal of the first row and the left ideal of a kernel column.
+The [coefficient identity](../claims/Yin_C_A0400_v1.md#noncommutative-coefficients) takes the quotient by additive commutators as a vector space.
+For the [Laurent rings and ideal multiplication](../claims/Yin_C_A0401_v1.md#statement), regularity of an element means \(xdx=x\) for some \(d\), as in [Reich, Definition 12.1(i), p. 95](../literature/pdf/Rei98.pdf#page=99).
+The [one-variable comparison](../claims/Yin_C_A0401_v1.md#a-split-kernel-in-one-variable) uses the module and matrix properties on that page.
+The [source check](../audits/reviews/Yin_R_A0343_v1.md#source-coverage-and-limits) explains why clause (vi) is excluded.
+
 ### Group approximation, Hughes freeness and rational complexity
 
 | Concept and exact home | Source convention and use |

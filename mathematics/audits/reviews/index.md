@@ -64,7 +64,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0064](Yin_R_A0064_v1.md#whole-argument-finding) | Boundary supports and Newton polygons in the coefficient variety | [v1](Yin_R_A0064_v1.md) |
 | [Yin_R_A0065](Yin_R_A0065_v1.md#whole-argument-finding) | Finite tests for exclusion of two half ranks | [v1](Yin_R_A0065_v1.md) |
 | [Yin_R_A0066](Yin_R_A0066_v1.md#whole-argument-finding) | Coupled fibers in exterior thickenings of the Nielsen–Soelberg table | [v1](Yin_R_A0066_v1.md) |
-| [Yin_R_A0067](Yin_R_A0067_v2.md#whole-finding) | Independent reviews of prime-index witnesses, central roots and conjugation in finite extensions | [v1](Yin_R_A0067_v1.md), [v2](Yin_R_A0067_v2.md) |
+| [Yin_R_A0067](Yin_R_A0067_v4.md#two-coset-tensors) | Independent reviews of prime-index witnesses, central roots, reflection denominators and scalar products in finite extensions | [v1](Yin_R_A0067_v1.md), [v2](Yin_R_A0067_v2.md), [v3](Yin_R_A0067_v3.md), [v4](Yin_R_A0067_v4.md) |
 | [Yin_R_A0068](Yin_R_A0068_v1.md#whole-argument-finding) | An index-two character, analytic rank and the second Schur coefficient | [v1](Yin_R_A0068_v1.md) |
 | [Yin_R_A0069](Yin_R_A0069_v1.md#whole-argument-finding) | Binary incidence obstructions and lifting a fixed zero product | [v1](Yin_R_A0069_v1.md) |
 | [Yin_R_A0070](Yin_R_A0070_v3.md#whole-finding) | Independent reviews of marked-point lifting, fixed-factor precision and modular kernel counts | [v1](Yin_R_A0070_v1.md), [v2](Yin_R_A0070_v2.md), [v3](Yin_R_A0070_v3.md) |
@@ -323,6 +323,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0339](Yin_R_A0339_v1.md#strict-free-rank) | Independent review of nullity and a strict rank condition for a spectral gap | [v1](Yin_R_A0339_v1.md) |
 | [Yin_R_A0340](Yin_R_A0340_v1.md#whole-finding) | Independent review of localization and ranks for graphs of regular coefficient rings | [v1](Yin_R_A0340_v1.md) |
 | [Yin_R_A0341](Yin_R_A0341_v4.md#regular-graph-filtrations) | Independent reviews of graph ranks, subgroup filtrations, extensions and regular closures | [v1](Yin_R_A0341_v1.md), [v2](Yin_R_A0341_v2.md), [v3](Yin_R_A0341_v3.md), [v4](Yin_R_A0341_v4.md) |
+| [Yin_R_A0342](Yin_R_A0342_v1.md#controlled-trace) | Independent review of trace defects with bounded support and kernels with a finite coordinate | [v1](Yin_R_A0342_v1.md) |
+| [Yin_R_A0343](Yin_R_A0343_v1.md#whole-finding) | Independent review of principal ideals in finite Laurent rings and the three group tests | [v1](Yin_R_A0343_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
