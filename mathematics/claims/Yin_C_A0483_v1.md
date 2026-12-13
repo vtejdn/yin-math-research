@@ -336,7 +336,7 @@ I did not independently audit the full source proofs or reproduce the computer-a
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-nielsen-quotient)
 
 ## Assessment history
 
@@ -361,3 +361,26 @@ I did not independently audit the full source proofs or reproduce the computer-a
 | dependency | [KT26](../literature/pdf/KT26--arxiv-v3.pdf#page=4) | Lemma 2.4 for the mass outside a largest color class. |
 | support | [Kun](../literature/pdf/Kun16.pdf#page=1) | Theorem 1, original graph decomposition behind AT26, Theorem 2.5. |
 | support | [BJ26](../literature/pdf/BJ26.pdf#page=2) | Kazhdan pair convention. |
+
+### Decision reviewed-nielsen-quotient
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T19:38 |
+| status | proved |
+| reason | The compressed spectral gap, effective presentation and finite-detection equivalence give the claimed quotient. The coordinate images are not LEF, and the variance estimate is conditional on soficity. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Nielsen transformations with constants, (1)–(3), survival in finite quotients and failure of local finite embeddings. |
+| argument | [Argument](#argument) | Conjugation table, projection bound, ring reduction, undecidability, marked limit, perfect group argument and expanding models. |
+| dependency | [KKN21](../literature/pdf/KKN21.pdf#page=10) | ArXiv v2, (1), Proposition 4.1, Corollary 4.2 and Proposition 5.7 for the unnormalized Nielsen Laplacian. |
+| dependency | [EJZ10](../literature/pdf/EJZ10--arxiv-v2.pdf#page=1) | Theorem 1.1 for the elementary group of the finitely generated group algebra. |
+| dependency | [Bridson and Wilton](../literature/pdf/BW15b.pdf#page=2) | Theorem A for arbitrary finite presentations. |
+| dependency | [C466](Yin_C_A0466_v1.md#decision-reviewed-finite-tests) | Uniform enumeration for computably enumerable relators and closedness of the marked determinant locus. |
+| dependency | [BS15](../audits/literature/BS15/Yin_U001.md#bs15-u001) | Characterization by permutation traces along a free presentation. |
+| dependency | [AT26](../literature/pdf/AT26.pdf#page=4) | Theorem 2.5, labeled form of Kun's expander decomposition for the ambient and coordinate groups. |
+| dependency | [KT26](../literature/pdf/KT26--arxiv-v3.pdf#page=4) | Lemma 2.4 for the mass outside a largest color class. |
+| support | [Kun](../literature/pdf/Kun16.pdf#page=1) | Theorem 1, original graph decomposition behind AT26, Theorem 2.5. |
+| support | [BJ26](../literature/pdf/BJ26.pdf#page=2) | Kazhdan pair convention. |
+| review | [Independent finding R425](../audits/reviews/Yin_R_A0425_v1.md#finding) | All four parts including the Laplacian convention, simultaneous quotient construction, the perfect group argument and the comparison of expander components. |

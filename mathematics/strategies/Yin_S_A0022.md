@@ -43,7 +43,11 @@ These model logarithms give no violation on the limiting group.
 
 By [C470](../claims/Yin_C_A0470_v1.md#decision-reviewed-central-projection) the single central projection \(p=(1-j)/2\) for the dyadic involution \(j\) suffices.
 Use the normalized trace on this summand in every matrix size.
-Investigate whether the two free generators can be eliminated by amalgamated resolvent identities over the Kazhdan subgroup while preserving a determinant inequality.
+The [finite-ball formula in C481](../claims/Yin_C_A0481_v1.md#decision-reviewed-finite-ball-test) reduces the sign test to positive regularized compressions over the Kazhdan subgroup.
+It suffices to control the difference of the two edge terms and three copies of the vertex term, allowing the stated multiple of the pencil nullity.
+For injective inputs the logarithmic difference decreases to the desired value.
+For general inputs keep the kernel term, since finite compressions can all be injective even when the limit is singular.
+Test whether an arithmetic inequality on the shared images over the subgroup survives this subtraction.
 The [finite-cover obstruction](../claims/Yin_C_A0470_v1.md#selection-on-finite-covers) rules out selecting whole coefficients by the indicated translations even for one invertible input.
 A different averaging argument must control cancellation inside a coefficient and the kernel contribution separately.
 If a negative witness appears, distinguish a finite negative value from a divergence in [A0006](../tasks/Yin_T_A0006_v2.md#contract).

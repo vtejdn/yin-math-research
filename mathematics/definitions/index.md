@@ -306,6 +306,9 @@ The [summed proximity of an algebraic tuple](../claims/Yin_C_A0472_v1.md#stateme
 The [coset coefficient of a reverse defect](../claims/Yin_C_A0473_v1.md#statement) depends on the specified quotient and its approximation over the prime field.
 The [cost of an integral realization](../claims/Yin_C_A0474_v1.md#operations-on-integral-realizations) is the logarithmic determinant of the pivot.
 The [weighted estimate on one group](../claims/Yin_C_A0475_v1.md#statement) specifies the size and coefficient dependence of the lower bound used in [complex specialization](../claims/Yin_C_A0476_v1.md#statement).
+The [finite-ball test](../claims/Yin_C_A0481_v1.md#statement) compresses the entire Gram matrix over the kernel of a free quotient and uses the normalized central trace.
+The [positive singular mass and linear circuit size](../claims/Yin_C_A0482_v1.md#statement) enter a single template with an explicit loss of trace.
+The [Nielsen transformations with constants](../claims/Yin_C_A0483_v1.md#nielsen-transformations-with-constants) act on a free product and fix the coefficient group pointwise.
 
 ### Sparse complexes and formal matrix localization
 

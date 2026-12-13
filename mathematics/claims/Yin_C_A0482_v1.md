@@ -422,7 +422,7 @@ A polynomial upper bound on the number of terms alone does not establish that co
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-fixed-template)
 
 ## Assessment history
 
@@ -446,3 +446,25 @@ A polynomial upper bound on the number of terms alone does not establish that co
 | dependency | [C461](Yin_C_A0461_v1.md#any-jump-and-an-injective-matrix-of-determinant-zero) | Application with torsion allowed and unconditional replacement of an individual divergence by an injective Gram example. |
 | support | [C413](Yin_C_A0413_v1.md#recursive-torsion-free-quotients-and-two-fixed-words) | Free lists and prescribed multipliers as motivation for (6). |
 | support | [Leiserson, Lecture 17, Theorem 4](#permutations-and-the-number-of-steps) | Attribution for the Beneš permutation routing argument included here. |
+
+### Decision reviewed-fixed-template
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T19:38 |
+| status | proved |
+| reason | The routing and the two successive time registers realize one fixed integral matrix. The trace losses give the stated circuit criterion and its converse in the class allowing torsion. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Fixed word matrix, positive singular values, linear circuit bound and equivalence in the class allowing torsion. |
+| argument | [Argument](#argument) | Reduction to five permutations, two uses of free lists, finite time registers, elimination and logarithmic consequences. |
+| dependency | [C448, dimension comparison](Yin_C_A0448_v1.md#dimension-at-a-singular-value-threshold) | Variational inequality for the graph subspace in (4). |
+| dependency | [HNN embedding](Yin_C_A0377_v3.md#normal-form-source) | Diekert and Weiß, arXiv v3, base group embedding for the two uses of (6), accepted at statement level. |
+| dependency | [The Stacks Project, Tag 09HY](#storing-all-steps-on-a-cyclic-orbit) | Cyclicity of the multiplicative group of the finite field supplying the operator on time states, used at statement level. |
+| dependency | [C448, (1)](Yin_C_A0448_v1.md#the-interval-operator-with-no-free-boundary-variables) | One integral matrix from any sequence of markings of the fixed template. |
+| dependency | [C448, (7)](Yin_C_A0448_v1.md#individual-finiteness-forces-uniform-bounds) | Integration with summable weights and a finite rescaling cost. |
+| dependency | [C461](Yin_C_A0461_v1.md#any-jump-and-an-injective-matrix-of-determinant-zero) | Application with torsion allowed and unconditional replacement of an individual divergence by an injective Gram example. |
+| support | [C413](Yin_C_A0413_v1.md#recursive-torsion-free-quotients-and-two-fixed-words) | Free lists and prescribed multipliers as motivation for (6). |
+| support | [Leiserson, Lecture 17, Theorem 4](#permutations-and-the-number-of-steps) | Attribution for the Beneš permutation routing argument included here. |
+| review | [Independent finding R424](../audits/reviews/Yin_R_A0424_v1.md#fixed-word-matrix-finding) | Complete comparison including elimination at a singular pivot, both clock normalizations, template size, coefficient count and the two determinant-class implications. |

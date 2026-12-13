@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Look for a finite presentation whose sofic quotients detect a word exactly when a given finite quotient problem has a positive answer. |
+| priority | Compare coordinate and diagonal expander components in the determinant quotient of C483 to test whether that quotient can be sofic. |
 
 ## Current question and mechanism
 
@@ -37,10 +37,11 @@ This last restriction does not produce one.
 
 ## Next discriminating steps and decision conditions
 
-Test a reduction from existence of a finite quotient separating a marked word.
-A proposed reduction needs both a uniform construction of approximations from a finite witness and a proof that any approximations separating the word imply the existence of an exact finite witness.
-Inspect the actions on expanding orbits when an extra generator maps a Kazhdan subgroup into itself.
-Check that moving between different orbit sizes does not defeat the second implication.
-The [subgroup tests in BCLV24](../literature/pdf/BCLV24.pdf#page=17) concern distributions of stabilizers.
-Use that source for comparison only until an argument enforces normality or regular traces.
-Return to the uniform bound formulation if the proposed relation on orbits recovers only approximate quotients.
+The [Nielsen construction of C483](../claims/Yin_C_A0483_v1.md#decision-reviewed-nielsen-quotient) changes the test.
+It supplies one quotient satisfying the determinant bound at every rank, with a coordinate image \(K\) and central quotient \(K/Z(K)\) that admit no local embeddings into finite groups.
+At every rank \(m\ge46\) the corresponding finitely generated subgroup is Kazhdan.
+This construction is existential, and failure of local finite embeddings alone does not disprove soficity.
+Investigate soficity by comparing components for two commuting coordinate groups and their diagonal in the same expanding model.
+Use the averaged variance bound in C483 to control changes of scale, and distinguish bounded from growing intersections of the two coordinate components.
+The [centralizer theorem of Alekseev and Thom](../literature/pdf/AT26.pdf#page=2) gives an obstruction if a coordinate acquires a sofic representation with ergodic centralizer.
+A converse for arbitrary invariant random subgroups is unnecessary for this test.

@@ -48,9 +48,13 @@ The [interval count](../ledger/Yin_L_A0102_v1.md#a-limitation-of-triangular-subm
 The [link count](../ledger/Yin_L_A0102_v1.md#a-common-right-factor-for-the-marked-line-blocks) also limits a specific way of sharing inputs in the marked-line construction.
 Both are exploratory restrictions on the method.
 
-With a triangular Schur complement one can prescribe an integral superdiagonal for the output block, leaving its determinant unchanged when the diagonal is fixed.
-Check how many unit pivots are obtained and how much the remaining coefficients grow.
-For a fixed-size counterexample to the logarithmic bound it suffices to spend a logarithmic coefficient cost of smaller order than the total negative logarithm, after all pivot contributions.
-For a single divergent example one needs a different estimate controlling the trace spent on every encoded block.
-Test both costs explicitly before passing to a limit.
-If the transfer forces a fractional analytic dimension, send that obstruction back to the [shared rank question](Yin_S_A0013.md#route).
+For all groups allowing torsion, [C482](../claims/Yin_C_A0482_v1.md#decision-reviewed-fixed-template) reduces a divergent example to the cost of a linear circuit.
+For a circuit with \(s\) gates and \(k\) inputs and outputs put \(n=2k+3s\).
+It suffices to make the negative part of the logarithm divided by \(n\log^2(2+n)\log\log(4+n)\) unbounded.
+The [independent labels in L103](../ledger/Yin_L_A0103_v1.md#independent-degrees-in-the-support) obstruct the direct implementation in the original group.
+Test the [version using local averages](../ledger/Yin_L_A0103_v1.md#a-target-without-the-stable-letters) and account for paths leaving the original subgroup before cancellation.
+
+For the torsion-free construction, test integral changes of basis before eliminating any pivot.
+A fixed-size counterexample to the logarithmic bound would need logarithmic coefficient cost of smaller order than the total negative logarithm.
+This is a different cost test from the circuit criterion, which presently uses torsion.
+If a transfer forces a fractional analytic dimension, send that obstruction back to the [shared rank question](Yin_S_A0013.md#route).
