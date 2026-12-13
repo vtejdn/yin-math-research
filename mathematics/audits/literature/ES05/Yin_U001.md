@@ -1,0 +1,28 @@
+---
+author: Yin
+---
+# Yin on the determinant bound of Elek and Szabó
+
+<a id="es05-u001"></a>
+## The integral bound for sofic groups
+
+The public preprint [ES05, arXiv:math/0408400v2](https://arxiv.org/abs/math/0408400v2) revises Proposition 6.1.
+The [local copy](../../../literature/pdf/ES05.pdf#page=17) has 20 pages.
+The following references use that version.
+
+Theorem 5 on p. 18 establishes the determinant conjecture for sofic groups.
+For \(A\in M_n(\mathbb ZG)\) and \(G\) sofic, take \(\Delta=A^*A\).
+In Proposition 6.1(b) on p. 17 the finite models \(\Delta_m=A_m^*A_m\) satisfy
+\[
+  \limsup_m\frac{\log\det^*(\Delta_m)}{|V_m|}
+        \le \log\det_{\mathcal N(G)}(\Delta),
+\]
+where \(V_m\) is the model vertex set and the product in \(\det^*\) excludes zero eigenvalues.
+Lemma 6.4 uses the absolute value of the lowest nonzero coefficient of the characteristic polynomial of the integral positive semidefinite matrix \(\Delta_m\).
+This positive integer is the product above, with empty product one.
+The normalization divides by the vertex count and leaves the matrix trace unnormalized.
+In the [kernel-removed convention](../Luc22/Yin_U001.md#luc22-kernel-removed-determinant), the right hand side is twice the integral of the logarithm over the positive singular values of \(A\), so that integral is nonnegative.
+
+The inspection on 13 December 2026 covered the proposition, the integer product argument and the deduction of the theorem.
+It did not independently verify every approximation estimate or the cited limit arguments.
+The theorem gives no converse.

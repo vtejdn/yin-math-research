@@ -335,6 +335,8 @@ The [ordered lists and matrix test](../claims/Yin_C_A0416_v1.md#statement) use d
 | Concept and exact home | Source convention and use |
 | --- | --- |
 | [Sofic and general finite-set approximation](../audits/literature/JZ19/Yin_U001.md#rank-and-approximation-definitions) | The group, marked finite sets and matrix-rank normalization remain explicit. |
+| [Permutation traces, sofic traces and Lück's condition on traces](../audits/literature/BS15/Yin_U001.md#bs15-u001) | Finite permutation characters are normalized, while the determinant tests use the unnormalized matrix trace. |
+| [Invariant random subgroups, associated traces and co-hyperlinearity](../audits/literature/Man25/Yin_U001.md#man25-u001) | The distinction between a membership probability and the indicator of a normal subgroup determines when the trace comes from a quotient group. |
 | [Marked-group convergence](../audits/literature/JZLA20/Yin_U001.md#approximation-proof) | The source's fixed free-group and normal-subgroup description supplies its approximation setting. |
 | [Local indicability and Hughes-free rank](../audits/literature/JZLA20/Yin_U001.md#hughes-free) | Independence over the subgroup division closure and the infinite cyclic quotient are part of the hypotheses. |
 | [Rational semirings, finite source and tree complexity](../audits/literature/JZLA20/Yin_U001.md#rational-complexity) | Complexity is minimized over representations in the stated rooted-tree well-order. |

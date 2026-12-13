@@ -182,13 +182,16 @@
     "Yin_R_G": 6,
     "Yin_S_A": 17,
     "Yin_S_F": 39,
-    "Yin_T_A": 7,
+    "Yin_T_A": 8,
     "Yin_T_F": 19,
     "U/PT11/Yin": 2,
     "U/BMS17/Yin": 2,
     "U/Shl00/Yin": 2,
     "U/Ope26a/Yin": 2,
-    "U/Ope26b/Yin": 2
+    "U/Ope26b/Yin": 2,
+    "U/ES05/Yin": 2,
+    "U/BS15/Yin": 2,
+    "U/Man25/Yin": 2
   },
   "repository": "yin-math-research",
   "repository_abbr": "YMR",
