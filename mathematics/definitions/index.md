@@ -321,6 +321,10 @@ The [two counting conditions](../claims/Yin_C_A0500_v1.md#two-counting-condition
 The [path coefficients](../claims/Yin_C_A0501_v1.md#statement) sum all paths with a given group label before taking rank.
 The [span of integral nullities](../claims/Yin_C_A0502_v1.md#statement) uses a specified family of finite group constructions.
 The [simultaneous recovery assertion](../claims/Yin_C_A0503_v1.md#statement) bounds the word problem of one free factor for a sequence of groups.
+The [conditional atom property](../claims/Yin_C_A0504_v1.md#conditional-atoms-after-fixing-finitely-many-coordinates) concerns exact agreement on independent replacement of a random set of coordinates.
+The [stabilizer orbit condition for abelian lamps](../claims/Yin_C_A0505_v1.md#statement) concerns the action on elements of one lamp.
+The [integral elimination test](../claims/Yin_C_A0506_v1.md#statement) permits an overgroup and stabilization by identity blocks.
+The [rank distance of sampled powers](../claims/Yin_C_A0507_v1.md#statement) allows arbitrary affiliated coefficients on the other direct factor.
 
 ### Sparse complexes and formal matrix localization
 

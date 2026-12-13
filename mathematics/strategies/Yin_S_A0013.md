@@ -36,6 +36,13 @@ In each case the remaining question is descent of the complex division closure f
 The tower in C503 gives a regular countable overgroup of the same word problem degree for an individual group under the universal computability assumption.
 It does not give a new relation descending an inverse from that tower.
 
+The [sparse resampling of C504](../claims/Yin_C_A0504_v1.md#decision-reviewed-sparse-resampling) and [rationality on one site of C505](../claims/Yin_C_A0505_v1.md#decision-reviewed-abelian-lamps) give equality of filtrations for every subgroup of the abelian base of a permutational wreath product.
+The acting group is arbitrary.
+The more general version of C505 specifies the finite orbit condition on each stabilizer.
+The resulting graph theorem gives transfer of integral ranks and regularity of division closures with torsion-free edges inside these bases.
+It still requires the respective conclusion on the vertices.
+Test whether one can control the rank in the semidirect product itself from the acting group.
+
 For [A0006 v2](../tasks/Yin_T_A0006_v2.md#contract), [S23](Yin_S_A0023.md#route) tests the new rational eigenvalue and the resampling estimate against finite and infinite random components.
 The [eigenvalue of C465](../claims/Yin_C_A0465_v1.md#decision-reviewed-rational-eigenvalue) has integer multiplicity and therefore gives no violation of A0001 on its own.
 A bounded-coefficient example with persistent loss of rank would return to the marked convergence and kernel questions below.

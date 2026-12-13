@@ -76,6 +76,9 @@ The [compression test in C499](../claims/Yin_C_A0499_v1.md#decision-reviewed-fou
 For the binary lamp example it gives a sharp limit on the trace of the compressing projection if it annihilates each unwanted term.
 With cancellation it gives a separate finite grid for bounded integral compressions.
 Test whether a projection defined by an actual inverse or a kernel can do more.
+The [Clifford compression of C504](../claims/Yin_C_A0504_v1.md#decision-reviewed-sparse-resampling) gives the desired infinitely many distinct parameters with an absolutely summable projection.
+Even its exponentially close dyadic approximants miss the required rank distance.
+A rank distance strictly below the trace of the projection would suffice, but equality holds throughout the specified class of overgroups.
 The [integral span calculation in C502](../claims/Yin_C_A0502_v1.md#decision-reviewed-integral-list) also supplies a numerical list independent of the complex input.
 The [application to A0003](../claims/Yin_C_A0503_v1.md#decision-reviewed-word-problem-recovery) belongs to S13.
 Test restrictions on this common field and the cost of generating its elements by actual rational expressions.

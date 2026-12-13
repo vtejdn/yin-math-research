@@ -72,3 +72,6 @@ A fixed-size logarithmic lower bound on each such group would therefore imply co
 The [path estimates of C501](../claims/Yin_C_A0501_v1.md#decision-reviewed-path-ranks) restrict the use of independent free labels to reduce the norm further.
 The shorter products there give only the two sums of permutation operators.
 For an unconditional construction, compare triangular elimination with a common right factor having left inverses modulo all the selected primes.
+The [augmentation bound of C506](../claims/Yin_C_A0506_v1.md#decision-reviewed-augmentation-elimination) now rules out reduction to fixed size even by stable integral changes of basis on the full matrices of L102 and C480, with an arbitrary lower right block.
+For the original C480 matrix reduction at two already requires retaining at least the entire target size.
+This leaves open new matrices with different pivots, a new compression modulo the primes or representations other than integral equivalence.

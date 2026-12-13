@@ -194,7 +194,7 @@ The estimates here leave open fixed size by other constructions, and give no low
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-augmentation-elimination)
 
 ## Assessment history
 
@@ -216,3 +216,23 @@ The estimates here leave open fixed size by other constructions, and give no low
 | dependency | [C478](Yin_C_A0478_v1.md#decision-reviewed-scalar-loss) | The left factors before packing, their widths and the lower bound for the prime product. |
 | support | [L102](../ledger/Yin_L_A0102_v1.md#a-triangular-choice-of-the-desired-output) | The elimination problem and the repeated binomial factors to which (6) applies. |
 | support | [L103](../ledger/Yin_L_A0103_v1.md#which-cost-would-suffice) | The elementary dyadic estimate for the largest prime used in (6). |
+
+### Decision reviewed-augmentation-elimination
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T22:42 |
+| status | proved |
+| reason | The augmented kernels and cokernels at each prime power bound what can remain after every integral equivalence in (1). The specified widths and the separate reduction at two yield the lower bounds for the three applications. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Bounds for integral elimination, modular widths and the three constructions. |
+| argument | [Argument](#argument) | Kernel and cokernel counts, sharpness, repeated blocks, integer pivots and applications. |
+| dependency | [C479](Yin_C_A0479_v1.md#decision-reviewed-torsion-free-factorizations) | The common binomial and exact widths before and after scalar restriction in (6). |
+| dependency | [C480](Yin_C_A0480_v1.md#decision-reviewed-torsion-free-loss) | The tensor target, augmented relator matrix, intermediate sizes and Schur complement modulo two. |
+| dependency | [C477](Yin_C_A0477_v1.md#decision-reviewed-large-prime-compression) | The affine dimension, number of holes and packing width at each prime. |
+| dependency | [C478](Yin_C_A0478_v1.md#decision-reviewed-scalar-loss) | The left factors before packing, their widths and the lower bound for the prime product. |
+| support | [L102](../ledger/Yin_L_A0102_v1.md#a-triangular-choice-of-the-desired-output) | The elimination problem and the repeated binomial factors to which (6) applies. |
+| support | [L103](../ledger/Yin_L_A0103_v1.md#which-cost-would-suffice) | The elementary dyadic estimate for the largest prime used in (6). |
+| review | [Independent finding R449](../audits/reviews/Yin_R_A0449_v1.md#finding) | All statements, the sharpness of the estimate from two dimensions alone, repeated blocks, prime powers and the actual parameter choices. |

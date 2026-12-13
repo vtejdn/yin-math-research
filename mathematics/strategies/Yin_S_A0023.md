@@ -33,6 +33,11 @@ This gives no fractional dimension.
 The [tests in L100](../ledger/Yin_L_A0100_v1.md#keeping-the-same-projection) obstruct recoding on a fixed projection.
 The [finite component calculation](../ledger/Yin_L_A0100_v1.md#finite-components-in-a-symbolic-system) also pays for rational denominators in proportion to component size.
 These two calculations are exploratory.
+For the [stopping time in L98](../ledger/Yin_L_A0098_v1.md#what-a-random-exponent-realizes), [C507](../claims/Yin_C_A0507_v1.md#decision-reviewed-sampled-powers) gives the exact rank distance even with arbitrary affiliated coefficients on the other direct factor.
+It is half the rank of the spectral part on which the positive contraction is strictly below one.
+The distance remains the same for every integer truncation at two or above.
+Thus replacing a fixed formula by a rank limit cannot implement this use of the random exponent.
+This argument leaves products along the shift and the reversed extension with an abelian kernel to investigate.
 The [lamp estimate](../claims/Yin_C_A0468_v1.md#decision-reviewed-lamp-comparison) gives positive ordinary determinant whenever a single indicated quotient has positive ordinary determinant.
 
 ## Next step and decision conditions

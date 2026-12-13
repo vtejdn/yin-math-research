@@ -404,7 +404,7 @@ Neither the exclusion above nor the general threshold implication decides whethe
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-sparse-resampling)
 
 ## Assessment history
 
@@ -429,3 +429,26 @@ Neither the exclusion above nor the general threshold implication decides whethe
 | dependency | [C158 v2](Yin_C_A0158_v2.md#decision-reviewed-exact-subgroup-supports) | Finite homogeneous equations for multiplication by a fixed element of the regular closure. |
 | dependency | [C498](Yin_C_A0498_v1.md#decision-reviewed-uniform-complex-radii) | Finiteness of parameters of large drops for fixed complex pencils under integral rank continuity. |
 | dependency | [C461](Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities) | Divergence for an injective integral Gram matrix from an unrestricted marked jump. |
+
+### Decision reviewed-sparse-resampling
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T22:42 |
+| status | proved |
+| reason | The automorphisms from the cocycle give rank continuity of the maximizing projection. The conditional atom argument and the sign changes give the two different consequences for the finite lamps and the infinite Clifford sum. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Sparse resampling, conditional atoms, finite abelian lamps, compression, determinant implication and exact distance under the indicated cocycle conditions. |
+| argument | [Argument](#argument) | Construction of the automorphism, comparison of maxima, conditional atoms, Clifford relations, finite systems, change of signs and extension of the cocycle. |
+| dependency | [C417](Yin_C_A0417_v1.md#decision-reviewed-rank-filtrations) | Rank continuity of relative inverses, approximation of projections, complete-lattice maximization and conclusions under equality of filtrations. |
+| dependency | [C460](Yin_C_A0460_v1.md#decision-reviewed-filtration-limits) | The dual test (1) with all subgroup projections and input projections over the regular closure. |
+| dependency | [Den09](../audits/literature/Den09/Yin_U001.md#group-algebra-and-the-exact-mahler-interface) | Fourier representation of the discrete abelian groups on their compact duals. |
+| dependency | [C453](Yin_C_A0453_v1.md#decision-reviewed-tensor-differences) | Trace-preserving inclusions and dimensions of affiliated kernel and image modules. |
+| dependency | [C248 v2](Yin_C_A0248_v2.md#decision-reviewed-all-real-nullities) | The fixed group for the singleton at zero and the shifted commutator test. |
+| dependency | [C499](Yin_C_A0499_v1.md#decision-reviewed-fourier-compression) | Length projection and fixed rational realization with the reflected shift. |
+| dependency | [C158 v2](Yin_C_A0158_v2.md#decision-reviewed-exact-subgroup-supports) | Finite homogeneous equations for multiplication by a fixed element of the regular closure. |
+| dependency | [C498](Yin_C_A0498_v1.md#decision-reviewed-uniform-complex-radii) | Finiteness of parameters of large drops for fixed complex pencils under integral rank continuity. |
+| dependency | [C461](Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities) | Divergence for an injective integral Gram matrix from an unrestricted marked jump. |
+| review | [Independent finding R447](../audits/reviews/Yin_R_A0447_v1.md#finding) | All statements including the conditional atom lemma, the general cocycle hypotheses, the shift marking, finite dyadic approximations and the strict rank threshold. |

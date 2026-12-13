@@ -193,7 +193,7 @@ The full product group ring lies in the indicated algebraic crossed product, so 
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-sampled-powers)
 
 ## Assessment history
 
@@ -215,3 +215,23 @@ The full product group ring lies in the indicated algebraic crossed product, so 
 | dependency | [Che26](../audits/literature/Che26/Yin_U001.md#embeddings-in-the-fixed-group) | The fixed solvable group and the free abelian subgroup providing the independent circle coordinates. |
 | support | [L98](../ledger/Yin_L_A0098_v1.md#what-a-random-exponent-realizes) | The proposed sampling procedure, with its elementary calculation repeated here. |
 | support | [C463](Yin_C_A0463_v1.md#decision-reviewed-fixed-prime) | A boundedly invertible input with determinant below one on a torsion-free group, subject to the external hypotheses there. |
+
+### Decision reviewed-sampled-powers
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T22:42 |
+| status | proved |
+| reason | The two filtration comparisons reduce the projection objective to constant operators. A coupling with the mass at exponent one then gives the sharp distance in the enlarged coefficient ring. The cutoff in (5) and (6) is an integer. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Countable partitions, couplings, exact distance at a weight at least one half and the application to random powers on the fixed group. |
+| argument | [Argument](#argument) | Whole proof including (7), the fiber comparison, graph projections for affiliated matrices, both distances and the determinant calculation. |
+| dependency | [C411](Yin_C_A0411_v1.md#ranks-subgroups-and-quotient-classes) | The group class allowing the comparison of projection filtrations. |
+| dependency | [C421](Yin_C_A0421_v1.md#decision-reviewed-crossed-product-filtrations) | Part 1 for the subgroup with all coefficients allowed and part 2 for the scalar algebra in the smaller crossed product. |
+| dependency | [C417](Yin_C_A0417_v1.md#decision-reviewed-rank-filtrations) | Matrix regularity, the complete lattice argument and the fraction field for torsion-free abelian groups. |
+| dependency | [Che26](../audits/literature/Che26/Yin_U001.md#embeddings-in-the-fixed-group) | The fixed solvable group and the free abelian subgroup providing the independent circle coordinates. |
+| support | [L98](../ledger/Yin_L_A0098_v1.md#what-a-random-exponent-realizes) | The proposed sampling procedure, with its elementary calculation repeated here. |
+| support | [C463](Yin_C_A0463_v1.md#decision-reviewed-fixed-prime) | A boundedly invertible input with determinant below one on a torsion-free group, subject to the external hypotheses there. |
+| review | [Independent finding R450](../audits/reviews/Yin_R_A0450_v1.md#finding) | All three parts with integer cutoffs, including measurable reductions for general coefficient algebras and the distinction between the larger ring and the group ring. |

@@ -280,7 +280,7 @@ The additive nullity identity gives the integral rank assertion, and [C131](Yin_
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-abelian-lamps)
 
 ## Assessment history
 
@@ -304,3 +304,25 @@ The additive nullity identity gives the integral rank assertion, and [C131](Yin_
 | dependency | [C454](Yin_C_A0454_v1.md#decision-reviewed-sofic-descent) | Descent within the abelian base. No application of its soficity hypothesis to the semidirect product is required. |
 | dependency | [C377](Yin_C_A0377_v5.md#the-algebraic-finite-graph-interfaces-and-their-applicability) | Torsion in a graph group is conjugate into a vertex group. |
 | dependency | [C131](Yin_C_A0131_v1.md#which-rationality-is-detected) | Closure equality and deletion of the local test. |
+
+### Decision reviewed-abelian-lamps
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T22:42 |
+| status | proved |
+| reason | The finite trace on the changed orbits controls lifting through the unchanged system. Polynomial solutions give separate rationality, and the sparse disagreement estimate reduces it to rational functions of finitely many variables on countably many pieces. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Equality of filtrations, descent to all subgroups of the base and the graph implications for the indicated actions. |
+| argument | [Argument](#argument) | Whole proof including (4)–(8), truncation to finite orbits, polynomial solutions in a finite algebra, the rationality argument and rank approximation. |
+| dependency | [C417](Yin_C_A0417_v1.md#decision-reviewed-rank-filtrations) | Part 1 for the criterion using the countable amalgam and consequences of equality, part 2 for the graph applications and the torsion-free abelian field calculation. |
+| dependency | [C373](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Preservation of relative inverses and traces on smaller support groups. |
+| dependency | [Hun74](../literature/pdf/Hun74.pdf#page=102) | Theorem II.2.1, p. 76 for the decomposition of each finitely generated abelian lamp. |
+| dependency | [C468](Yin_C_A0468_v1.md#trace-on-the-changed-orbits) | Covariant fields on finitely many right stabilizer orbits and their finite trace, here with an invariant law on the remaining sites. |
+| dependency | [C504](Yin_C_A0504_v1.md#conditional-atoms-after-fixing-finitely-many-coordinates) | Essential countability of a scalar function on a product of finite alphabets from vanishing probability of disagreement under sparse independent replacement. |
+| dependency | [C454](Yin_C_A0454_v1.md#decision-reviewed-sofic-descent) | Descent within the abelian base. No application of its soficity hypothesis to the semidirect product is required. |
+| dependency | [C377](Yin_C_A0377_v5.md#the-algebraic-finite-graph-interfaces-and-their-applicability) | Torsion in a graph group is conjugate into a vertex group. |
+| dependency | [C131](Yin_C_A0131_v1.md#which-rationality-is-detected) | Closure equality and deletion of the local test. |
+| review | [Independent finding R448](../audits/reviews/Yin_R_A0448_v1.md#finding) | Full proof including infinite stabilizers, conditional atoms on the finite alphabets, the hypothesis on stabilizer orbits and the graph implications. |
