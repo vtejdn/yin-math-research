@@ -284,7 +284,7 @@ If any asserted consequence of \(\mathsf{DC}\) fails, the failure of \(\mathsf{D
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-complex-induction)
 
 ## Assessment history
 
@@ -308,3 +308,25 @@ If any asserted consequence of \(\mathsf{DC}\) fails, the failure of \(\mathsf{D
 | dependency | [C347](Yin_C_A0347_v3.md#an-actual-linear-system-and-its-spectral-comparison) | Rational expressions using actual inverses. |
 | dependency | [C488](Yin_C_A0488_v1.md#decision-reviewed-one-parameter) | The sole input giving one-parameter maximality from individual determinant class for all groups. |
 | dependency | [C482](Yin_C_A0482_v1.md#decision-reviewed-fixed-template) | Uniform bound for each integral word matrix under determinant class and the injective Gram matrix consequence. |
+
+### Decision reviewed-complex-induction
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T20:32 |
+| status | proved |
+| reason | The field comparison transports the algebraic generalized eigenspaces and the full tensor square sum. Equality of those sums excludes every extra rank drop. The marked assertion uses the separate integral circuit estimate under determinant class on all groups. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Reduction to one parameter on direct powers and consequences for fields, the three rank lattices and marked groups. |
+| argument | [Argument](#argument) | Whole proof including the generic hypersurfaces, the excess nullity of a singular pencil and the full tensor square sum. |
+| dependency | [C128](Yin_C_A0128_v1.md#decision-rank-strata-at-fixed-support) | Rank sublevels and interpolation on an irreducible variety. |
+| dependency | [C476](Yin_C_A0476_v1.md#algebraic-extensions-of-the-parameter-field) | Primitive element, absolute irreducibility, common extensions over the constants and the later uniform interpolation, without its logarithmic bound. |
+| dependency | [C453](Yin_C_A0453_v1.md#decision-reviewed-tensor-differences) | Equations (1) and (9)–(12), including the triangular elimination after (12) and countability of eigenvalues. |
+| dependency | [C158](Yin_C_A0158_v2.md#coordinate-projections-of-finite-systems) | Relative inverses and dimensions of images of solution spaces. |
+| dependency | [C417](Yin_C_A0417_v1.md#operations-and-limits) | Rank continuity of the finite operations and limits of projections. |
+| dependency | [C347](Yin_C_A0347_v3.md#an-actual-linear-system-and-its-spectral-comparison) | Rational expressions using actual inverses. |
+| dependency | [C488](Yin_C_A0488_v1.md#decision-reviewed-one-parameter) | The sole input giving one-parameter maximality from individual determinant class for all groups. |
+| dependency | [C482](Yin_C_A0482_v1.md#decision-reviewed-fixed-template) | Uniform bound for each integral word matrix under determinant class and the injective Gram matrix consequence. |
+| review | [Independent finding R431](../audits/reviews/Yin_R_A0431_v1.md#finding) | Whole proof, including the finite range of powers, the algebraic extension of a real base, corner nullities and the additional determinant hypothesis for marked convergence. |
