@@ -428,6 +428,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0448](Yin_R_A0448_v1.md#finding) | Descent to abelian lamps under arbitrary permutation actions in C505 | [v1](Yin_R_A0448_v1.md) |
 | [Yin_R_A0449](Yin_R_A0449_v1.md#finding) | Augmentation obstructions to stable integral elimination of modular pivots in C506 | [v1](Yin_R_A0449_v1.md) |
 | [Yin_R_A0450](Yin_R_A0450_v1.md#finding) | Rank distance for sampling powers on Chen’s group in C507 | [v1](Yin_R_A0450_v1.md) |
+| [Yin_R_A0451](Yin_R_A0451_v1.md#finding) | Single-site conditional laws and quantitative lamp reductions in C508 | [v1](Yin_R_A0451_v1.md) |
+| [Yin_R_A0452](Yin_R_A0452_v1.md#finding) | Omitted-zero logarithms under infinite cyclic extensions in C509 | [v1](Yin_R_A0452_v1.md) |
+| [Yin_R_A0453](Yin_R_A0453_v1.md#finding) | Cyclic inverses and separation from integral coefficients in C510 | [v1](Yin_R_A0453_v1.md) |
+| [Yin_R_A0454](Yin_R_A0454_v1.md#finding) | Failure of determinant class for a noncanonical trace after a central extension in C511 | [v1](Yin_R_A0454_v1.md) |
+| [Yin_R_A0455](Yin_R_A0455_v1.md#finding) | Matching bounds for group-ring determinants on a quotient graph in C512 | [v1](Yin_R_A0455_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
