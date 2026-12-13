@@ -372,7 +372,7 @@ This step makes no assertion about single-parameter maximality in the case where
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-torsion-free-circuit)
 
 ## Assessment history
 
@@ -396,3 +396,25 @@ This step makes no assertion about single-parameter maximality in the case where
 | dependency | [C461](Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities) | Unconditional implication from a divergence in the torsion-free class to an injective positive integral Gram example there. |
 | dependency | [C488](Yin_C_A0488_v1.md#decision-reviewed-one-parameter) | The size and logarithmic loss of the companion circuits under any transcendental rank drop, before their use on general groups. |
 | dependency | [C489](Yin_C_A0489_v1.md#decision-reviewed-complex-induction) | The induction, the closed rank lattice transfer and the proof of marked convergence with a new integral input. |
+
+### Decision reviewed-torsion-free-circuit
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T20:45 |
+| status | proved |
+| reason | The two free copies give a controlled similarity and the cyclic shifts have global affiliated pivots. The trace losses give (1) and the circuit estimate. The two field equivalences use only torsion-free determinant class by splitting on the truth of complex strong Atiyah. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Fixed template for positive singular values, circuit bound, divergence criterion and the two definite field reductions conditional on torsion-free determinant class. |
+| argument | [Argument](#argument) | Whole proof including free projections, similarity estimates, list evaluation, both uses of (4), the correction for infinite shifts and the final rank implications. |
+| dependency | [C414](Yin_C_A0414_v1.md#a-computable-list-of-expressions-for-projections) | The actual half projection in a rational division closure under failure of complex strong Atiyah. |
+| dependency | [C482](Yin_C_A0482_v1.md#decision-reviewed-fixed-template) | Circuit elimination, matching and permutation routing, the two list constructions and the block computation being modified. |
+| dependency | [C377](Yin_C_A0377_v3.md#normal-form-source) | HNN normal forms ensuring embedding and preservation of torsion-freeness. |
+| dependency | [C347](Yin_C_A0347_v3.md#an-actual-linear-system-and-its-spectral-comparison) | Actual Schur realization by fixed matrices over the rational group ring. |
+| dependency | [C448](Yin_C_A0448_v1.md#decision-reviewed-injective-determinants) | The spectral dimension bounds and the conversion from unbounded logarithmic losses on a fixed template to an individual infinite loss. |
+| dependency | [C461](Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities) | Unconditional implication from a divergence in the torsion-free class to an injective positive integral Gram example there. |
+| dependency | [C488](Yin_C_A0488_v1.md#decision-reviewed-one-parameter) | The size and logarithmic loss of the companion circuits under any transcendental rank drop, before their use on general groups. |
+| dependency | [C489](Yin_C_A0489_v1.md#decision-reviewed-complex-induction) | The induction, the closed rank lattice transfer and the proof of marked convergence with a new integral input. |
+| review | [Independent finding R433](../audits/reviews/Yin_R_A0433_v1.md#finding) | Whole proof including the fixed expression, all reducing projections, the clock sizes, both determinant implications and the distinct hypotheses of the coefficient statements. |

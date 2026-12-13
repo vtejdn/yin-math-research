@@ -18,7 +18,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Determine how far the one-parameter implication of C488 goes for direct powers and for the torsion-free class. |
+| priority | Test whether the marked and field comparisons can be obtained on the torsion-free class without assuming failure of strong Atiyah or passing to groups with torsion. |
 | parent | [Yin_S_A0013](Yin_S_A0013.md#route) |
 
 ## Feedback and lineage
@@ -55,6 +55,15 @@ The coefficient transfer needs only particular sequences of matrices built from 
 The [companion pencil argument of C488](../claims/Yin_C_A0488_v1.md#decision-reviewed-one-parameter) gives maximal rank at each transcendental parameter under individual determinant class for all groups.
 Computing the same integer linear form in many copies by the seven-product recursion in that proof costs less than the logarithmic loss from a rank drop.
 The [circuit criterion](../claims/Yin_C_A0482_v1.md#decision-reviewed-fixed-template) used to detect this loss needs groups with torsion.
-The [proposed induction on the number of parameters](../claims/Yin_C_A0489_v1.md#statement) tests the one-parameter hypothesis on direct powers.
-A positive result must still address the algebraic rank question.
+The [induction on the number of parameters](../claims/Yin_C_A0489_v1.md#decision-reviewed-complex-induction) uses only one-parameter maximality on the specified direct powers.
+It compares the sum of squares of all generalized kernel increments to its value above a generic base point.
+Under determinant class on all groups this gives maximal rank on the variety determined by the algebraic relations of a complex coefficient tuple.
+It also gives marked convergence with an extra integral bound supplied by C482.
+
+For the torsion-free class a [projection of trace one half](../claims/Yin_C_A0491_v1.md#decision-reviewed-torsion-free-circuit) supplies a replacement construction.
+Under individual determinant class for torsion-free groups alone, each of A0001 and A0004 is equivalent to its own version over the algebraic numbers.
+The proof handles the case of complex integrality directly.
+The separate conclusion of field invariance in C491 still assumes the half projection.
+Test what follows from integrality in that remaining case using integral ranks on the direct powers.
+Both the determinant and the algebraic rank questions are open here.
 The remit for A0001, A0004 and A0005 here concerns this coefficient implication and its direct consequences.

@@ -309,6 +309,9 @@ The [weighted estimate on one group](../claims/Yin_C_A0475_v1.md#statement) spec
 The [finite-ball test](../claims/Yin_C_A0481_v1.md#statement) compresses the entire Gram matrix over the kernel of a free quotient and uses the normalized central trace.
 The [positive singular mass and linear circuit size](../claims/Yin_C_A0482_v1.md#statement) enter a single template with an explicit loss of trace.
 The [Nielsen transformations with constants](../claims/Yin_C_A0483_v1.md#nielsen-transformations-with-constants) act on a free product and fix the coefficient group pointwise.
+The [single-parameter rank property and coefficient variety](../claims/Yin_C_A0489_v1.md#statement) use algebraic constants for both the pencil and the defining relations.
+The [torsion-free circuit estimate](../claims/Yin_C_A0491_v1.md#statement) specifies the role of a rational projection of trace one half.
+The [local coloring rules](../claims/Yin_C_A0492_v1.md#local-coloring-rules) test relators and finite color patterns at the same vertex without requiring freeness.
 
 ### Sparse complexes and formal matrix localization
 

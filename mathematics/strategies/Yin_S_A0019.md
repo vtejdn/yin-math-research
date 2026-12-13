@@ -51,3 +51,12 @@ The [density estimate of C486](../claims/Yin_C_A0486_v1.md#decision-reviewed-int
 The [common kernel calculation in C487](../claims/Yin_C_A0487_v1.md#decision-reviewed-coordinate-kernels) applies also to finite-index subgroups after passing to the appropriate central quotients.
 This does not identify the stabilizers of components in approximate actions.
 Test how much of a complementary group survives on the set of coordinate components, keeping track of the stabilizers as well as of the cardinalities.
+
+In a [minimal detecting sofic quotient](../claims/Yin_C_A0490_v1.md#decision-reviewed-component-actions), the unused coordinate groups act asymptotically freely on these component sets when one chooses at most one label per index.
+Every fixed nonidentity element of the complementary Nielsen group moves a proportion bounded away from zero.
+For disjoint coordinate blocks the relative intersection tends to zero, which is compatible with the growth of the absolute intersection.
+The [abelian example and the support obstruction of L105](../ledger/Yin_L_A0105_v1.md#orbit-sizes-after-quotienting-by-additional-coordinates) show the limits of counting and of a proposed passage to an infinite-index subgroup.
+Test whether rigidity of the non-LEF coefficients can exclude the intermediate sizes.
+
+A second direction uses the [local coloring rules in C492](../claims/Yin_C_A0492_v1.md#local-coloring-rules).
+Determine whether a finite family of displacement labels can realize the conditional loop tests in this setting or whether there is a direct computational obstruction for colored models.

@@ -61,3 +61,7 @@ For the torsion-free construction, test integral changes of basis before elimina
 A fixed-size counterexample to the logarithmic bound would need logarithmic coefficient cost of smaller order than the total negative logarithm.
 This is a different cost test from the circuit criterion, which presently uses torsion.
 If a transfer forces a fractional analytic dimension, send that obstruction back to the [shared rank question](Yin_S_A0013.md#route).
+
+Under failure of complex strong Atiyah, [C491](../claims/Yin_C_A0491_v1.md#decision-reviewed-torsion-free-circuit) also gives the circuit test on the torsion-free class.
+For the same \(n\), a sufficient condition for divergence there is an unbounded ratio to \(n\log^2(2+n)(1+\log\log(4+n))^4\).
+The extra logarithmic cost comes from the probability of the two cycles used to read the instructions.

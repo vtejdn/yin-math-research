@@ -321,7 +321,7 @@ I checked the statements and applicability on pp. 3–6 without independently au
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-component-actions)
 
 ## Assessment history
 
@@ -339,3 +339,19 @@ I checked the statements and applicability on pp. 3–6 without independently au
 | argument | [Argument](#argument) | Selection of uniform component sets, stabilizer embeddings, finite-orbit quotients and averaging disjoint copies. |
 | dependency | [C483](Yin_C_A0483_v1.md#decision-reviewed-nielsen-quotient) | Nielsen relations, the initial quotient, property (T), the finite presentation test for the image of P and the two-way component matching. |
 | dependency | [AT26](../literature/pdf/AT26.pdf#page=6) | Lemma 2.4 and Theorem 2.5 on p. 4, and Theorem 3.1 on p. 6, for essential equivalence, the component decompositions and the centralizer of the sofic embedding of the Kazhdan subgroup. |
+
+### Decision reviewed-component-actions
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T20:45 |
+| status | proved |
+| reason | The finite-orbit argument excludes nontrivial normal subgroups acting on finite orbits in a limiting component action. The averaging argument gives freeness for the stated coordinate products and forces small relative intersections. It gives only detection for general words. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Minimal sofic quotient, induced approximations on component sets and relative intersection bound for disjoint supports. |
+| argument | [Argument](#argument) | Selection of uniform component sets, stabilizer embeddings, finite-orbit quotients and averaging disjoint copies. |
+| dependency | [C483](Yin_C_A0483_v1.md#decision-reviewed-nielsen-quotient) | Nielsen relations, the initial quotient, property (T), the finite presentation test for the image of P and the two-way component matching. |
+| dependency | [AT26](../literature/pdf/AT26.pdf#page=6) | Lemma 2.4 and Theorem 2.5 on p. 4, and Theorem 3.1 on p. 6, for essential equivalence, the component decompositions and the centralizer of the sofic embedding of the Kazhdan subgroup. |
+| review | [Independent finding R432](../audits/reviews/Yin_R_A0432_v1.md#finding) | The quotient construction, uniform component selection, finite stabilizer models, finite-orbit collapse, averaging and the two different limits. |
