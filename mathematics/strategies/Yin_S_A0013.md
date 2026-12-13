@@ -28,6 +28,14 @@ It tests the transfer from algebraic to complex ranks in A0001, A0004 and A0005.
 The [simultaneous prime construction in S25](Yin_S_A0025.md#route) already rules out the proposed logarithmic scale for integral scalars with torsion.
 Rank multiplicities and logarithmic rates remain separate issues.
 
+For A0003 the [integral list of C502](../claims/Yin_C_A0502_v1.md#decision-reviewed-integral-list) and [the common free factor in C503](../claims/Yin_C_A0503_v1.md#decision-reviewed-word-problem-recovery) address the order of the quantifiers in the recovery question.
+A single factor can handle all the affiliated elements of a group without increasing the degree of its word problem, provided the individual integral nullities are computable in the respective word problems throughout the torsion-free class.
+Individual determinant class on that class suffices for this hypothesis.
+For a torsion-free sofic input no such hypothesis is needed.
+In each case the remaining question is descent of the complex division closure from this one free product, even when the kernel dimension is a computable noninteger.
+The tower in C503 gives a regular countable overgroup of the same word problem degree for an individual group under the universal computability assumption.
+It does not give a new relation descending an inverse from that tower.
+
 For [A0006 v2](../tasks/Yin_T_A0006_v2.md#contract), [S23](Yin_S_A0023.md#route) tests the new rational eigenvalue and the resampling estimate against finite and infinite random components.
 The [eigenvalue of C465](../claims/Yin_C_A0465_v1.md#decision-reviewed-rational-eigenvalue) has integer multiplicity and therefore gives no violation of A0001 on its own.
 A bounded-coefficient example with persistent loss of rank would return to the marked convergence and kernel questions below.

@@ -376,7 +376,7 @@ It gives no decision of soficity and no lower bound for arbitrary groups.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-uniform-complex-radii)
 
 ## Assessment history
 
@@ -402,3 +402,27 @@ It gives no decision of soficity and no lower bound for arbitrary groups.
 | dependency | [C491](Yin_C_A0491_v1.md#decision-reviewed-torsion-free-circuit) | Equivalence of the half projection and failure of universal complex integrality, and the torsion-free circuit bound under the stated assumptions. |
 | dependency | [C461](Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities) | Conversion from a divergence to an injective Gram matrix for either class. |
 | dependency | [C495](Yin_C_A0495_v1.md#decision-reviewed-determinant-separation) | Effective closedness of the determinant family on finite powers, inclusion of the sofic groups and recognizability of inconsistency for the final comparison. |
+
+### Decision reviewed-uniform-complex-radii
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T22:16 |
+| status | proved |
+| reason | The three tensor differences detect a discrepancy at the same complex specialization. The integer circuits bound the degree and height of a large exceptional parameter under the stated determinant and projection hypotheses. The last comparison uses only the effectively closed family on the powers. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Uniformity over all complex coefficients, finiteness of the large drops and conditional effective degree, height and divergence consequences, and limits of the halting test. |
+| argument | [Argument](#argument) | Whole argument including the common choice of the two pencils, the tensor difference, the polynomial system, the circuit count and the limitation of the halting test. |
+| dependency | [C447](Yin_C_A0447_v1.md#word-tests-and-traces) | Compactness by normal subgroup axioms and, when imposed, torsion-free implications. |
+| dependency | [C488](Yin_C_A0488_v1.md#decision-reviewed-one-parameter) | Interpolation in (2) there, polynomial linearization, seven-product recursion with fixed integer multipliers and the elementary Mahler measure bounds. |
+| dependency | [C497](Yin_C_A0497_v1.md#cutting-out-a-finite-exceptional-set) | Square completion of the free rows, preserving polynomial dependence on the other variables. |
+| dependency | [C248 v2](Yin_C_A0248_v2.md#removing-one-dimension-and-passing-to-a-scalar) | Nullity after adjoining one free row for every bounded matrix over the previous group. |
+| dependency | [C453](Yin_C_A0453_v1.md#decision-reviewed-tensor-differences) | Affiliated modules and trace dimensions, tensor differences with unnormalized traces and countability of eigenvalues. |
+| dependency | [C347 v3](Yin_C_A0347_v3.md#an-actual-linear-system-and-its-spectral-comparison) | Actual systems with invertible auxiliary blocks for rational expressions, independent of the sofic estimates there. |
+| dependency | [C482](Yin_C_A0482_v1.md#decision-reviewed-fixed-template) | Circuit bound under determinant class on all groups. |
+| dependency | [C491](Yin_C_A0491_v1.md#decision-reviewed-torsion-free-circuit) | Equivalence of the half projection and failure of universal complex integrality, and the torsion-free circuit bound under the stated assumptions. |
+| dependency | [C461](Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities) | Conversion from a divergence to an injective Gram matrix for either class. |
+| dependency | [C495](Yin_C_A0495_v1.md#decision-reviewed-determinant-separation) | Effective closedness of the determinant family on finite powers, inclusion of the sofic groups and recognizability of inconsistency for the final comparison. |
+| review | [Independent finding R441](../audits/reviews/Yin_R_A0441_v1.md#finding) | All four parts, the quantitative bounds and the separate restrictions on the torsion-free case and the halting test. |

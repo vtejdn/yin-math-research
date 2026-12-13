@@ -65,3 +65,10 @@ If a transfer forces a fractional analytic dimension, send that obstruction back
 Under failure of complex strong Atiyah, [C491](../claims/Yin_C_A0491_v1.md#decision-reviewed-torsion-free-circuit) also gives the circuit test on the torsion-free class.
 For the same \(n\), a sufficient condition for divergence there is an unbounded ratio to \(n\log^2(2+n)(1+\log\log(4+n))^4\).
 The extra logarithmic cost comes from the probability of the two cycles used to read the instructions.
+
+With the same projection hypothesis the [two counts of C500](../claims/Yin_C_A0500_v1.md#decision-reviewed-fixed-size-loss) compress a dense integral matrix to a fixed size, at a cost in trace bounded by a power of the logarithm of its original size.
+On one two-generator torsion-free group this gives polynomial loss up to logarithmic factors in the coefficient norm.
+A fixed-size logarithmic lower bound on each such group would therefore imply complex strong Atiyah.
+The [path estimates of C501](../claims/Yin_C_A0501_v1.md#decision-reviewed-path-ranks) restrict the use of independent free labels to reduce the norm further.
+The shorter products there give only the two sums of permutation operators.
+For an unconditional construction, compare triangular elimination with a common right factor having left inverses modulo all the selected primes.

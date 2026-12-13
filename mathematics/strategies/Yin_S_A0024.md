@@ -69,6 +69,15 @@ Without any such hypothesis the [recovery result of C497](../claims/Yin_C_A0497_
 It is the union of the scalar intersections of the rational division closures in the chosen class.
 In particular a transcendental scalar in one such closure would give divergence for the unrestricted group class.
 The transfer of that divergence to the torsion-free class still uses failure of strong Atiyah there.
+
+The [uniform comparison in C498](../claims/Yin_C_A0498_v1.md#decision-reviewed-uniform-complex-radii) applies simultaneously to every assignment of complex coefficients on a fixed list of words.
+It gives a test for divergence by finding infinitely many distinct parameters with a fixed positive rank drop, as well as an effective height and degree restriction under the indicated determinant hypothesis.
+The [compression test in C499](../claims/Yin_C_A0499_v1.md#decision-reviewed-fourier-compression) tries to produce such parameters from traces of rational expressions.
+For the binary lamp example it gives a sharp limit on the trace of the compressing projection if it annihilates each unwanted term.
+With cancellation it gives a separate finite grid for bounded integral compressions.
+Test whether a projection defined by an actual inverse or a kernel can do more.
+The [integral span calculation in C502](../claims/Yin_C_A0502_v1.md#decision-reviewed-integral-list) also supplies a numerical list independent of the complex input.
+The [application to A0003](../claims/Yin_C_A0503_v1.md#decision-reviewed-word-problem-recovery) belongs to S13.
 Test restrictions on this common field and the cost of generating its elements by actual rational expressions.
 Both the determinant and the algebraic rank questions are open here.
 The remit for A0001, A0004 and A0005 here concerns this coefficient implication and its direct consequences.

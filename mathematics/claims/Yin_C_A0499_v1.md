@@ -298,7 +298,7 @@ Clearing the denominators of a rational projection gives the stated application.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-fourier-compression)
 
 ## Assessment history
 
@@ -321,3 +321,25 @@ Clearing the denominators of a rational projection gives the stated application.
 | dependency | [C488](Yin_C_A0488_v1.md#decision-reviewed-one-parameter) | Divergence from a transcendental rank drop, allowing torsion. |
 | dependency | [C461](Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities) | Divergence from a marked jump for a fixed complex matrix, allowing torsion. |
 | dependency | [C476](Yin_C_A0476_v1.md#decision-reviewed-complex-ranks) | Coefficient embedding invariance and marked convergence for groups satisfying the bound of one. |
+
+### Decision reviewed-fourier-compression
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T22:16 |
+| status | proved |
+| reason | The disjoint translate argument gives the coset test for individual Fourier terms. For the length projection the forced tail of the Fourier support gives the sharp bound, and the integral subset products give a separate finite grid allowing cancellation. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Isolation by an overgroup projection, scalar and determinant implications, binary length trace and inequality (4). |
+| argument | [Argument](#argument) | Conjugation of Fourier labels, two pencils, marked limits, length transfer, Fourier support and subset products. |
+| dependency | [C248 v2](Yin_C_A0248_v2.md#a-group-recording-a-set-of-lengths) | The group recording the sequence, its central generator and the independent lamp representation used in (6). |
+| dependency | [C347 v3](Yin_C_A0347_v3.md#an-actual-linear-system-and-its-spectral-comparison) | Affiliated linearization of a bounded rational output. |
+| dependency | [C453](Yin_C_A0453_v1.md#conventions-on-modules-and-traces) | Images, kernels and trace dimensions of affiliated columns. |
+| dependency | [C497](Yin_C_A0497_v1.md#decision-reviewed-scalar-recovery) | Field of definition of rational pencil rank sublevels and its description by actual scalar intersections. |
+| dependency | [C488](Yin_C_A0488_v1.md#decision-reviewed-one-parameter) | Divergence from a transcendental rank drop, allowing torsion. |
+| dependency | [C461](Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities) | Divergence from a marked jump for a fixed complex matrix, allowing torsion. |
+| dependency | [C476](Yin_C_A0476_v1.md#decision-reviewed-complex-ranks) | Coefficient embedding invariance and marked convergence for groups satisfying the bound of one. |
+| support | [Luc22](../audits/literature/Luc22/Yin_U001.md#luc22-four-lehmer-constants) | Attribution for the amenable determinant bound proved directly here. |
+| review | [Independent finding R442](../audits/reviews/Yin_R_A0442_v1.md#finding) | The full proof, the precise distinction between the two kinds of compression and the attribution for amenable groups. |

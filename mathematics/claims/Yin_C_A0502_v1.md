@@ -164,7 +164,7 @@ This proves part 2.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-integral-list)
 
 ## Assessment history
 
@@ -186,3 +186,23 @@ This proves part 2.
 | dependency | [C488](Yin_C_A0488_v1.md#pencils-and-the-total-size-of-their-rank-drops) | The interpolation argument and its extension by polynomial linearization, without determinant assumptions. |
 | dependency | [C497](Yin_C_A0497_v1.md#decision-reviewed-scalar-recovery) | Cutting out a finite sublevel, (6), and alternating tensors and free conjugates, with both projections supplied directly by regularity here. |
 | dependency | [C453](Yin_C_A0453_v1.md#an-arbitrary-rectangular-pencil) | Fiber rank calculation on a direct product with an infinite cyclic group. |
+
+### Decision reviewed-integral-list
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T22:16 |
+| status | proved |
+| reason | The regular closure on the tensor square supplies both projections directly. Companion matrices and finite graph systems then eliminate one scalar at a time. This gives the numerical span and a uniform list without having to process an unknown complex tuple. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Exact rational span using only finite products and free cyclic extensions, and a countable supply of values under a uniform computation hypothesis. |
+| argument | [Argument](#argument) | Whole proof including the change of closure in the finite exceptional set calculation, conjugate ranks, cyclic integration and enumeration. |
+| dependency | [C158](Yin_C_A0158_v2.md#coordinate-projections-of-finite-systems) | Graphs by finite equations, including the use of relative inverses over conjugation-stable fields. |
+| dependency | [Matrix regularity](../audits/literature/JZ19/Yin_U001.md#regular-closure-definitions) | Finite matrix relative inverses in the regular closure with the inherited involution. |
+| dependency | [C373](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Preservation of relative inverses, supports and traces under subgroup inclusion. |
+| dependency | [C488](Yin_C_A0488_v1.md#pencils-and-the-total-size-of-their-rank-drops) | The interpolation argument and its extension by polynomial linearization, without determinant assumptions. |
+| dependency | [C497](Yin_C_A0497_v1.md#decision-reviewed-scalar-recovery) | Cutting out a finite sublevel, (6), and alternating tensors and free conjugates, with both projections supplied directly by regularity here. |
+| dependency | [C453](Yin_C_A0453_v1.md#an-arbitrary-rectangular-pencil) | Fiber rank calculation on a direct product with an infinite cyclic group. |
+| review | [Independent finding R445](../audits/reviews/Yin_R_A0445_v1.md#finding) | All groups and coefficient steps in (1), the allowed group operations and the precise hypothesis and conclusion of the enumeration. |

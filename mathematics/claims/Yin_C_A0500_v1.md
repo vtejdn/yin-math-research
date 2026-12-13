@@ -245,7 +245,7 @@ Thus the construction does not place the examples on a bounded-norm template.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-fixed-size-loss)
 
 ## Assessment history
 
@@ -267,3 +267,23 @@ Thus the construction does not place the examples on a bounded-norm template.
 | dependency | [C347](Yin_C_A0347_v3.md#an-actual-linear-system-and-its-spectral-comparison) | Fixed linear systems for actual rational expressions with affiliated pivots. |
 | dependency | [C480](Yin_C_A0480_v1.md#decision-reviewed-torsion-free-loss) | Growing-size matrices with the stated norm, dimension bounds and reducing subspace. |
 | dependency | [C414](Yin_C_A0414_v1.md#the-common-ambient-group) | Embedding a countable torsion-free group into a two-generator torsion-free group. |
+
+### Decision reviewed-fixed-size-loss
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T22:16 |
+| status | proved |
+| reason | Two counting conditions and the overlapping ranges preserve enough of the positive singular mass. The integral realization costs only a fixed size under the half projection hypothesis, which is essential to this argument. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Equations (1)–(3) and their implications under the half projection hypothesis. |
+| argument | [Argument](#argument) | Whole argument from the independent bits and positive singular mass to the single two-generator group. |
+| dependency | [C491](Yin_C_A0491_v1.md#decision-reviewed-torsion-free-circuit) | Equivalence of the hypothesis to failure of complex strong Atiyah, the cyclic power formula, auxiliary markers and comparison for unbounded affiliated outputs. |
+| dependency | [C373](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Subgroup inclusion for actual affiliated inverses and the trace. |
+| dependency | [C448](Yin_C_A0448_v1.md#dimension-at-a-singular-value-threshold) | Threshold comparison for the bounded compressed operator and the two count equations. |
+| dependency | [C347](Yin_C_A0347_v3.md#an-actual-linear-system-and-its-spectral-comparison) | Fixed linear systems for actual rational expressions with affiliated pivots. |
+| dependency | [C480](Yin_C_A0480_v1.md#decision-reviewed-torsion-free-loss) | Growing-size matrices with the stated norm, dimension bounds and reducing subspace. |
+| dependency | [C414](Yin_C_A0414_v1.md#the-common-ambient-group) | Embedding a countable torsion-free group into a two-generator torsion-free group. |
+| review | [Independent finding R443](../audits/reviews/Yin_R_A0443_v1.md#finding) | Both parts and the consequences for fixed sizes, including the precise projection hypothesis and the dependence on coefficient norm. |

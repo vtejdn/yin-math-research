@@ -232,7 +232,7 @@ The construction therefore supplies neither an independent label for every pair 
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-path-ranks)
 
 ## Assessment history
 
@@ -252,3 +252,21 @@ The construction therefore supplies neither an independent label for every pair 
 | support | [C485](Yin_C_A0485_v1.md#where-the-suffix-product-becomes-unique) | The earlier path argument with scalar coefficients and a selected suffix. |
 | support | [C207](Yin_C_A0207_v1.md#localization-and-the-weighted-matching) | Ordering matched rows and columns by the directed graph on the matched pairs. |
 | support | [C482](Yin_C_A0482_v1.md#reading-a-list-of-group-elements-by-binary-addresses) | Motivation for the separate requirement on the freely independent labels. |
+
+### Decision reviewed-path-ranks
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T22:16 |
+| status | proved |
+| reason | The forest argument controls the sum of ranks after aggregation and charges additional terms outside the specified labels. The alternate permutation choices preserve the necessary overlap estimates while giving short products for the sums alone. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Both bounds, the necessary cost for freely independent labels at all positions and the alternative permutation choices. |
+| argument | [Argument](#argument) | Whole argument including the forest rank estimate, ties, aggregation by arrows, changes of preference and pairwise overlaps. |
+| dependency | [C500](Yin_C_A0500_v1.md#two-counting-conditions) | The two counting conditions, the trace of the common event and the overlap estimates in the application and alternative choices. |
+| support | [C485](Yin_C_A0485_v1.md#where-the-suffix-product-becomes-unique) | The earlier path argument with scalar coefficients and a selected suffix. |
+| support | [C207](Yin_C_A0207_v1.md#localization-and-the-weighted-matching) | Ordering matched rows and columns by the directed graph on the matched pairs. |
+| support | [C482](Yin_C_A0482_v1.md#reading-a-list-of-group-elements-by-binary-addresses) | Motivation for the separate requirement on the freely independent labels. |
+| review | [Independent finding R444](../audits/reviews/Yin_R_A0444_v1.md#finding) | Both path estimates, the exact implementation restriction and the scope of the alternative choices. |

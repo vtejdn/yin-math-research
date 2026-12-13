@@ -315,6 +315,12 @@ The [local coloring rules](../claims/Yin_C_A0492_v1.md#local-coloring-rules) tes
 The [test with one forbidden loop](../claims/Yin_C_A0494_v1.md#statement) checks the actual fixed points of words in a finite permutation action.
 The [coordinate field of a single group](../claims/Yin_C_A0496_v1.md#statement) records linear dependences in the rational division closure.
 The [common field of definition](../claims/Yin_C_A0497_v1.md#statement) takes a union of scalar intersections over a specified class.
+The [uniform radius for arbitrary coefficients](../claims/Yin_C_A0498_v1.md#statement) uses the same specialization in both markings.
+The [coset criterion](../claims/Yin_C_A0499_v1.md#isolating-each-term) tests one group element at a time.
+The [two counting conditions](../claims/Yin_C_A0500_v1.md#two-counting-conditions) use overlapping sets of independent projections.
+The [path coefficients](../claims/Yin_C_A0501_v1.md#statement) sum all paths with a given group label before taking rank.
+The [span of integral nullities](../claims/Yin_C_A0502_v1.md#statement) uses a specified family of finite group constructions.
+The [simultaneous recovery assertion](../claims/Yin_C_A0503_v1.md#statement) bounds the word problem of one free factor for a sequence of groups.
 
 ### Sparse complexes and formal matrix localization
 

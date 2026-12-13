@@ -256,7 +256,7 @@ Conversely testing the indicated two-generator groups includes the one just cons
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-word-problem-recovery)
 
 ## Assessment history
 
@@ -285,3 +285,30 @@ Conversely testing the indicated two-generator groups includes the one just cons
 | dependency | [C461](Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities) | Uniform rate (3) on the marked closure of the finite-support parameters under failure of complex integrality, and the injective Gram reduction. |
 | dependency | [C446](Yin_C_A0446_v1.md#decision-reviewed-computable-traces) | Trace computations for projections with arbitrary complex constants in a division closure. |
 | dependency | [C491](Yin_C_A0491_v1.md#decision-reviewed-torsion-free-circuit) | Uniform spectral bound under determinant class in the nonintegral case. |
+
+### Decision reviewed-word-problem-recovery
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T22:16 |
+| status | proved |
+| reason | The list of possible values suffices to build the groups before the input expressions are known. Applying a single rate on the closure of the finite-support parameters gives the required recursion through the levels. The converse uses only trace computability on the free product. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | One jump, the sofic case, all three universal properties, determinant and rank consequences and the remaining descent test. |
+| argument | [Argument](#argument) | Whole proof including (4)–(6), the two countable embeddings, uniform rates before the choice of sets and the passage to the union. |
+| dependency | [C502](Yin_C_A0502_v1.md#statement) | Uniform supply of real numbers containing all complex nullities at each level, and the graph description over each field. |
+| dependency | [C429](Yin_C_A0429_v1.md#decision-reviewed-recovery-in-overgroups) | Digit selection and interval supplement for one matrix, and the moment estimate using soficity. |
+| dependency | [C248](Yin_C_A0248_v2.md#decision-reviewed-all-real-nullities) | The integer array groups, positive lamp calculation with both endpoint conditions, free rows and positive scalar compression. |
+| dependency | [C414](Yin_C_A0414_v1.md#the-common-ambient-group) | Countable embedding into a two-generator group with a word algorithm, used with trivial central subgroup. |
+| dependency | [C132](Yin_C_A0132_v1.md#argument) | Inversion of invertible affiliated matrices by scalar Gram elimination in a division closure. |
+| dependency | [C124](Yin_C_A0124_v2.md#decision-reviewed-one-free-product) | The Gram identity and the graph evaluation with a supplementary block, extended to bounded division closure inputs in that block. |
+| dependency | [C373](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Preservation of relative inverses, true inverses, traces and kernels on actual subgroups. |
+| dependency | [C158](Yin_C_A0158_v2.md#decision-reviewed-exact-subgroup-supports) | Free-factor descent of the complex regular closure and graph systems. |
+| dependency | [CD11](../audits/literature/CD11/Yin_U001.md#hnn-soficity) | Corollary 3.6 over the trivial subgroup for adjoining a free cyclic factor in part 1. |
+| dependency | [C131](Yin_C_A0131_v1.md#which-rationality-is-detected) | Division ring criterion, identification of the unrestricted witnesses and the equivalence for complete deletion. |
+| dependency | [C461](Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities) | Uniform rate (3) on the marked closure of the finite-support parameters under failure of complex integrality, and the injective Gram reduction. |
+| dependency | [C446](Yin_C_A0446_v1.md#decision-reviewed-computable-traces) | Trace computations for projections with arbitrary complex constants in a division closure. |
+| dependency | [C491](Yin_C_A0491_v1.md#decision-reviewed-torsion-free-circuit) | Uniform spectral bound under determinant class in the nonintegral case. |
+| review | [Independent finding R446](../audits/reviews/Yin_R_A0446_v1.md#finding) | All three parts, the uniformity of the auxiliary groups, the tower, and the distinction between recovery and descent. |
