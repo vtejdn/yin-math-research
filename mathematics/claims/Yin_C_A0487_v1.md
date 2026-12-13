@@ -149,7 +149,7 @@ It leaves open the sizes of intersections of expander components in approximate 
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-coordinate-kernels)
 
 ## Assessment history
 
@@ -167,3 +167,19 @@ It leaves open the sizes of intersections of expander components in approximate 
 | argument | [Argument](#argument) | Commutator identities, induction on the conjugated translations and the augmentation kernel. |
 | dependency | [C483](Yin_C_A0483_v1.md#decision-reviewed-nielsen-quotient) | Tuple conventions, the finite quotient test, property (T) and finite generation of the elementary group, and the map from the finitely presented group without finite quotients. |
 | dependency | [C121](Yin_C_A0121_v1.md#decision-property-t-bending-test) | The finite-index restriction argument for property (T) with the ambient group and subgroup specified above. |
+
+### Decision reviewed-coordinate-kernels
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T20:20 |
+| status | proved |
+| reason | Powers of the Nielsen transformations identify the commutator subgroups of the kernels with the coefficient subgroup and give equality of the induced kernels modulo centers. The two applications retain their distinct noncentrality hypotheses. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | All finite-index restrictions, arbitrary target groups, the two coefficient subgroups and the non-LEF conclusion. |
+| argument | [Argument](#argument) | Commutator identities, induction on the conjugated translations and the augmentation kernel. |
+| dependency | [C483](Yin_C_A0483_v1.md#decision-reviewed-nielsen-quotient) | Tuple conventions, the finite quotient test, property (T) and finite generation of the elementary group, and the map from the finitely presented group without finite quotients. |
+| dependency | [C121](Yin_C_A0121_v1.md#decision-property-t-bending-test) | The finite-index restriction argument for property (T) with the ambient group and subgroup specified above. |
+| review | [Independent finding R429](../audits/reviews/Yin_R_A0429_v1.md#finding) | Full proof including both signs, finite-index restrictions, the augmentation kernel and the two local finite embedding tests. |

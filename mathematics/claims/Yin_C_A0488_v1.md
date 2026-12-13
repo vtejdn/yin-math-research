@@ -214,7 +214,7 @@ Equation (1) gives full rank at every transcendental point, proving the eigenval
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-one-parameter)
 
 ## Assessment history
 
@@ -237,3 +237,24 @@ Equation (1) gives full rank at every transcendental point, proving the eigenval
 | dependency | [C347](Yin_C_A0347_v3.md#an-actual-linear-system-and-its-spectral-comparison) | Actual auxiliary systems and rank elimination in the affiliated ring. |
 | support | [Str69](#computing-many-copies-of-one-integer-linear-form) | Original seven-product method, with the formulas and the cost in signed additions verified here. |
 | support | [C351](Yin_C_A0351_v1.md#full-polynomial-evaluations-at-a-transcendental-point) | Earlier full-rank formulation under the integral determinant bound. |
+
+### Decision reviewed-one-parameter
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T20:20 |
+| status | proved |
+| reason | The common kernel loss cancels in the companion comparison. Computing the shared coefficient forms on many copies costs a strictly smaller power than the logarithmic loss. The template for all groups gives the conditional rank and eigenvalue statements. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Maximal rank at transcendental parameters, one-variable coefficient fields, actual rational eigenvalues and the divergence consequence. |
+| argument | [Argument](#argument) | Interpolation, irreducible selection, companion perturbation, signed linear circuits on multiple copies and the field reductions. |
+| dependency | [C482](Yin_C_A0482_v1.md#decision-reviewed-fixed-template) | Equivalence of the circuit bound and individual determinant class for the unrestricted group class, including the injective consequence. |
+| dependency | [C128](Yin_C_A0128_v1.md#interpolation-on-the-coordinate-ring) | Evaluation on the polynomial input space and lower semicontinuity of regular rank. |
+| dependency | [Luc22](../audits/literature/Luc22/Yin_U001.md#the-determinant-excludes-the-kernel) | Multiplicative Mahler measure of a polynomial in one variable. |
+| dependency | [C476](Yin_C_A0476_v1.md#algebraic-extensions-of-the-parameter-field) | The finite-extension step only, with the input on one independent parameter proved here. |
+| dependency | [C347](Yin_C_A0347_v3.md#an-actual-linear-system-and-its-spectral-comparison) | Actual auxiliary systems and rank elimination in the affiliated ring. |
+| support | [Str69](#computing-many-copies-of-one-integer-linear-form) | Original seven-product method, with the formulas and the cost in signed additions verified here. |
+| support | [C351](Yin_C_A0351_v1.md#full-polynomial-evaluations-at-a-transcendental-point) | Earlier full-rank formulation under the integral determinant bound. |
+| review | [Independent finding R430](../audits/reviews/Yin_R_A0430_v1.md#transcendental-rank-finding) | Whole proof including the coefficient cost, powers in the circuit estimate, the finite extension step and the actual affiliated eigenvalue test. |

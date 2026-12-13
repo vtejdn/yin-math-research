@@ -52,7 +52,10 @@ For all groups allowing torsion, [C482](../claims/Yin_C_A0482_v1.md#decision-rev
 For a circuit with \(s\) gates and \(k\) inputs and outputs put \(n=2k+3s\).
 It suffices to make the negative part of the logarithm divided by \(n\log^2(2+n)\log\log(4+n)\) unbounded.
 The [independent labels in L103](../ledger/Yin_L_A0103_v1.md#independent-degrees-in-the-support) obstruct the direct implementation in the original group.
-Test the [version using local averages](../ledger/Yin_L_A0103_v1.md#a-target-without-the-stable-letters) and account for paths leaving the original subgroup before cancellation.
+For the [version using local averages](../ledger/Yin_L_A0103_v1.md#a-target-without-the-stable-letters), [C485](../claims/Yin_C_A0485_v1.md#decision-reviewed-necessary-cancellations) shows how many products outside the line groups must cancel for a circuit to pass this test, even when it uses an overgroup.
+The [integral factors in L104](../ledger/Yin_L_A0104_v1.md#gate-costs-and-support) reduce the cost but do not reach the required range.
+The [fixed projection argument](../ledger/Yin_L_A0104_v1.md#bounded-support-on-a-fixed-projection) also obstructs raising a rational denominator without increasing the support when retaining a common eigenspace.
+Test circuits with genuinely varying spectral subspaces or a different way of producing a string of small singular values.
 
 For the torsion-free construction, test integral changes of basis before eliminating any pivot.
 A fixed-size counterexample to the logarithmic bound would need logarithmic coefficient cost of smaller order than the total negative logarithm.

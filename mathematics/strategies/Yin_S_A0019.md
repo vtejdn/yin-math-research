@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Compare coordinate and diagonal expander components in the determinant quotient of C483 to test whether that quotient can be sofic. |
+| priority | Test whether the large intersections forced by C486 can coexist with the nontrivial coordinate groups in a sofic model of the Nielsen quotient. |
 
 ## Current question and mechanism
 
@@ -45,3 +45,9 @@ Investigate soficity by comparing components for two commuting coordinate groups
 Use the averaged variance bound in C483 to control changes of scale, and distinguish bounded from growing intersections of the two coordinate components.
 The [centralizer theorem of Alekseev and Thom](../literature/pdf/AT26.pdf#page=2) gives an obstruction if a coordinate acquires a sofic representation with ergodic centralizer.
 A converse for arbitrary invariant random subgroups is unnecessary for this test.
+
+The [coloring argument in C484](../claims/Yin_C_A0484_v1.md#decision-reviewed-bounded-colors) excludes bounded intersections when diagonal sizes are controlled.
+The [density estimate of C486](../claims/Yin_C_A0486_v1.md#decision-reviewed-intersection-density) forces intersections larger than any fixed cutoff for a proportion at least \(1/4-\epsilon\) of the ordered coordinate pairs at a typical vertex, in the successive limits there.
+The [common kernel calculation in C487](../claims/Yin_C_A0487_v1.md#decision-reviewed-coordinate-kernels) applies also to finite-index subgroups after passing to the appropriate central quotients.
+This does not identify the stabilizers of components in approximate actions.
+Test how much of a complementary group survives on the set of coordinate components, keeping track of the stabilizers as well as of the cardinalities.

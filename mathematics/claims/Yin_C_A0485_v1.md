@@ -263,7 +263,7 @@ They give no upper bound on the number of products that a signed circuit can can
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-necessary-cancellations)
 
 ## Assessment history
 
@@ -284,3 +284,22 @@ They give no upper bound on the number of products that a signed circuit can can
 | dependency | [C478](Yin_C_A0478_v1.md#one-involution-for-all-primes) | The elementary lower estimate for the product of the selected primes. |
 | support | [L103](../ledger/Yin_L_A0103_v1.md#a-target-without-the-stable-letters) | Origin of the matrix, with its input properties derived here. |
 | support | [C482](Yin_C_A0482_v1.md#statement) | Circuit model, negative logarithmic integral, cost function and the purpose of testing the ratio. |
+
+### Decision reviewed-necessary-cancellations
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T20:20 |
+| status | proved |
+| reason | The incidence diagram bounds short relations and hence translate intersections. Counting the complete products through the circuit gives the asserted necessary cancellation estimates in any overgroup. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Spectral estimates and required cancellations for the unextended matrix in any overgroup. |
+| argument | [Argument](#argument) | Planar short relations, translate intersections, diagonal support and the count using alternative suffixes. |
+| dependency | [C477](Yin_C_A0477_v1.md#decision-reviewed-large-prime-compression) | The affine data, point degree, incidence girth, interpolation, modular identity and size bounds in (1) and (5). |
+| dependency | [Ope26a, Section 3.1 and Lemma 3.2](../audits/literature/Ope26a/Yin_U001.md#local-to-global-group-construction-and-packing) | The group presentation, embedded point groups and planar argument on pp. 7–9, inspected directly for the modification with a distinguished black vertex. |
+| dependency | [C478](Yin_C_A0478_v1.md#one-involution-for-all-primes) | The elementary lower estimate for the product of the selected primes. |
+| support | [L103](../ledger/Yin_L_A0103_v1.md#a-target-without-the-stable-letters) | Origin of the matrix, with its input properties derived here. |
+| support | [C482](Yin_C_A0482_v1.md#statement) | Circuit model, negative logarithmic integral, cost function and the purpose of testing the ratio. |
+| review | [Independent finding R427](../audits/reviews/Yin_R_A0427_v1.md#finding) | Full statement including the vertex with prescribed cyclic order, the two suffix bounds, spectral estimates and the limits on unrestricted circuits. |

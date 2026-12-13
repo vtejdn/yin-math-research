@@ -18,7 +18,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test lower bounds restricted to the fixed word families used in the coefficient proof after failure of the unrestricted logarithmic estimate. |
+| priority | Determine how far the one-parameter implication of C488 goes for direct powers and for the torsion-free class. |
 | parent | [Yin_S_A0013](Yin_S_A0013.md#route) |
 
 ## Feedback and lineage
@@ -52,8 +52,9 @@ The coefficient transfer needs only particular sequences of matrices built from 
 
 ## Next step and decision conditions
 
-Restrict the defect estimate to the actual families in the proof of C475.
-Test whether one can control the loss after evaluating a fixed word polynomial at varying algebraic tuples, even when there is no bound uniform in word support.
-The first test is a sequence of rational polynomials of one operator with increasing degree and height.
-A positive result must still address all parameter fields and the remaining algebraic rank question.
+The [companion pencil argument of C488](../claims/Yin_C_A0488_v1.md#decision-reviewed-one-parameter) gives maximal rank at each transcendental parameter under individual determinant class for all groups.
+Computing the same integer linear form in many copies by the seven-product recursion in that proof costs less than the logarithmic loss from a rank drop.
+The [circuit criterion](../claims/Yin_C_A0482_v1.md#decision-reviewed-fixed-template) used to detect this loss needs groups with torsion.
+The [proposed induction on the number of parameters](../claims/Yin_C_A0489_v1.md#statement) tests the one-parameter hypothesis on direct powers.
+A positive result must still address the algebraic rank question.
 The remit for A0001, A0004 and A0005 here concerns this coefficient implication and its direct consequences.

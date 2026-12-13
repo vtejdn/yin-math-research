@@ -156,7 +156,7 @@ Chebyshev's inequality gives (2).
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-intersection-density)
 
 ## Assessment history
 
@@ -175,3 +175,20 @@ Chebyshev's inequality gives (2).
 | dependency | [C483](Yin_C_A0483_v1.md#decision-reviewed-nielsen-quotient) | Nielsen conjugations, normalized Laplacian, variance argument and the fixed coordinate group. |
 | dependency | [C484](Yin_C_A0484_v1.md#statement) | Conditional bound (1), the three inequalities in (8) and the passage to a combined expander. |
 | dependency | [AT26](../literature/pdf/AT26.pdf#page=4) | Theorem 2.5 on the labeled expander decompositions. |
+
+### Decision reviewed-intersection-density
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T20:20 |
+| status | proved |
+| reason | The moving threshold and the two variance bounds give the stated density in the successive limits. The conclusion concerns cardinality alone. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Lower density of large intersections and concentration with the two specified orders of limits. |
+| argument | [Argument](#argument) | Three size estimates, moving Lipschitz cutoffs and the displacement of the proportion of pairs. |
+| dependency | [C483](Yin_C_A0483_v1.md#decision-reviewed-nielsen-quotient) | Nielsen conjugations, normalized Laplacian, variance argument and the fixed coordinate group. |
+| dependency | [C484](Yin_C_A0484_v1.md#statement) | Conditional bound (1), the three inequalities in (8) and the passage to a combined expander. |
+| dependency | [AT26](../literature/pdf/AT26.pdf#page=4) | Theorem 2.5 on the labeled expander decompositions. |
+| review | [Independent finding R428](../audits/reviews/Yin_R_A0428_v1.md#finding) | Both inequalities, the Chebyshev consequence and the transfer of the three product estimates from C484. |

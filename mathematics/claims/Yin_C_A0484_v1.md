@@ -398,7 +398,7 @@ I checked those statements and the applicable hypotheses, including the labeled 
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-bounded-colors)
 
 ## Assessment history
 
@@ -418,3 +418,21 @@ I checked those statements and the applicable hypotheses, including the labeled 
 | dependency | [BS15](../audits/literature/BS15/Yin_U001.md#bs15-u001) | Free-presentation criterion for sofic approximations. |
 | dependency | [AT26](../literature/pdf/AT26.pdf#page=2) | Theorem A for ergodic centralizers, and Theorem 2.5 on p. 4 for the labeled expander decompositions. |
 | dependency | [KT26](../literature/pdf/KT26--arxiv-v3.pdf#page=4) | Lemmas 2.4 and 2.5, pp. 4–5, for the majority and median bounds. |
+
+### Decision reviewed-bounded-colors
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T20:20 |
+| status | proved |
+| reason | The bounded occurrence hypothesis gives a quotient with finite kernel and ergodic permutation centralizer, hence a local finite embedding. The component consequences follow at the indicated bounded intersection and size scales. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Bounded multiplicities, a quotient by a finite normal subgroup and both diagonal component obstructions. |
+| argument | [Argument](#argument) | Row and column classes, tuple separation, recovery of nearly equivariant permutations, ergodicity and transfer from intersecting cells. |
+| dependency | [C483](Yin_C_A0483_v1.md#decision-reviewed-nielsen-quotient) | The group detected in the coordinate image and the conjugation and Kazhdan properties used in the application. |
+| dependency | [BS15](../audits/literature/BS15/Yin_U001.md#bs15-u001) | Free-presentation criterion for sofic approximations. |
+| dependency | [AT26](../literature/pdf/AT26.pdf#page=2) | Theorem A for ergodic centralizers, and Theorem 2.5 on p. 4 for the labeled expander decompositions. |
+| dependency | [KT26](../literature/pdf/KT26--arxiv-v3.pdf#page=4) | Lemmas 2.4 and 2.5, pp. 4–5, for the majority and median bounds. |
+| review | [Independent finding R426](../audits/reviews/Yin_R_A0426_v1.md#finding) | Whole argument, including extraction over products, concentration in the tuple cells, the finite kernel, and passing to combined components. |
