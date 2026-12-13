@@ -15,11 +15,23 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Screen further quotient constructions for cases where the incident intersection rings cannot already be matched by rational conjugacy. |
+| priority | Test the uniform exclusion of a half kernel along the fixed conjugacy orbit, keeping loss of rank in the limit separate from an actual nonintegral rank. |
 
 ## Current allocation
 
 This main strategy owns external marked-group and covered-quotient rank approximation \(G_i\to G\), including the two-rank finite-model criteria for A0003 ([C144](../claims/Yin_C_A0144_v1.md#statement) and [C156](../claims/Yin_C_A0156_v1.md#statement)).
+
+The [single-orbit theorem](../claims/Yin_C_A0413_v1.md#decision-reviewed-conjugacy-orbit), independently checked in [R355](../audits/reviews/Yin_R_A0355_v1.md#conjugacy-orbit), gives an exact universal test on two fixed elements of one finitely presented torsion-free group.
+Use the decreasing moments in (2) there for the conjugates at odd distances.
+If the group itself has integral ranks and the conjecture nevertheless fails, one fixed integral pencil has injective samples with unnormalized logarithmic determinant tending to minus infinity and with every prescribed limiting zero mass strictly between zero and one available along subsequences.
+Thus checking actual kernels in the universal finitely presented group alone still leaves a second possibility.
+The observation that an integer rank dominates the regular rank in that case gives no equality for arbitrary subgroups.
+
+The [fixed word problem theorem](../claims/Yin_C_A0414_v1.md#decision-reviewed-fixed-word-problem) and [R356](../audits/reviews/Yin_R_A0356_v1.md#fixed-word-problem) give an exact single-group test on a different group, of word problem degree \(0'\).
+Every nonempty effectively closed class of marked groups has a representative in it when the class requires torsion-freeness.
+The four-letter example excludes a general argument replacing such a representative by one with enumerable relations.
+Seek an additional property of the spectral classes in (3) there that would allow this replacement, or test directly whether the uniform moment implications of C413 have finite certificates.
+The [single-direction theorem](../claims/Yin_C_A0415_v1.md#decision-reviewed-one-dimensional-edge) and [R357](../audits/reviews/Yin_R_A0357_v1.md#one-dimensional-edge) allow the narrower orbit and integer coefficient restrictions in (9) there.
 On 2026-12-12 the [scaling HNN theorem](../claims/Yin_C_A0377_v7.md#decision-reviewed-auxiliary-quotient), independently checked in [R304 v7](../audits/reviews/Yin_R_A0304_v7.md#whole-finding), reopened this route jointly with [S_A0002](Yin_S_A0002.md#current-allocation).
 It establishes complex strong Atiyah for every scaling pair of nonzero exponents with equal three-adic valuations, including \(1,2\), and gives complete deletion there.
 A finite permutation representation can preserve the edge exclusions lost by the analytic coordinate on each interval.

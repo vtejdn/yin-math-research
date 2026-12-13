@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether a central block rank can dominate a convex combination of the others, and extend the finite Hankel recovery to the invariant central grid. |
+| priority | Test central block comparisons and rationality of subgroup coefficients by varying an integer cocycle in a probability-preserving action. |
 
 ## Current allocation
 
@@ -43,7 +43,16 @@ For coefficients from the group regular closure a common denominator of kernel m
 For a countable group with infinite nonidentity conjugacy classes, this denominator condition is already equivalent to descent on the indicated positive-power partial isometries.
 For a wreath product with an infinite cyclic shift, this last test detects integrality on all direct powers of the lamp group.
 The [simultaneous rank formula](../claims/Yin_C_A0408_v1.md#decision-reviewed-simultaneous-ranks) and [nilpotence criterion](../claims/Yin_C_A0409_v1.md#decision-reviewed-nilpotence-index) now give expected support descent and equality of rank groups over any free quotient under the indicated invariant central gap.
-For the Hankel realization, test whether the semilinear shifts force the nested finite column and row bounds to be attained at uniform word lengths on all invariant central cuts.
+The [finite reconstruction theorem](../claims/Yin_C_A0406_v2.md#decision-reviewed-finite-reconstruction), independently checked in [R348 v2](../audits/reviews/Yin_R_A0348_v2.md#finite-reconstruction), gives a uniform length \(2J\) for the stated global center and coefficient hypotheses.
+On a countable kernel, actual descent on the original group is controlled by bounded nilpotence index downstairs and absence of the disjoint translates in (4) there.
+For one central letter this needs only the nilpotence bound downstairs.
+For countable amenable kernels the condition for any given action is equivalent to the bound upstairs.
+The unrestricted-cardinality equivalence using the auxiliary central group is a test on an enlarged group.
+
+The [fixed unitary construction](../claims/Yin_C_A0414_v1.md#decision-reviewed-fixed-word-problem) and [R356](../audits/reviews/Yin_R_A0356_v1.md#fixed-word-problem) specify one three-generator group inside the rational division closure of a fixed two-generator group.
+Its word problem undergoes the indicated jump in (2) there exactly in the branch of failure of integer ranks.
+The eventual value in the construction is rational with no supplied computable stopping time.
+This does not decide which branch holds.
 
 For a single \(x\in D_G\), the [one-variable calculation](../claims/Yin_C_A0401_v1.md#decision-reviewed-laurent-ideals), independently checked in [R343](../audits/reviews/Yin_R_A0343_v1.md#whole-finding), replaces the kernel-projection test by a pure tensor in two principal ideals of \(M_2(D_G[z^{\pm1}])\).
 This tensor vanishes exactly when the right ideal is projective, equivalently flat.

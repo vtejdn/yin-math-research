@@ -22,6 +22,12 @@ author: Yin
 
 This main strategy governs scalar group-ring zero-divisor and square-zero analysis via triple-commutator normality (\(\operatorname{ad}_D^3(D^*)=0\Rightarrow[D,D^*]=0\), [C095](../claims/Yin_C_A0095_v1.md#statement)) together with the torsion-free amenable equivalence `A0001` \(\iff\) `A0002` (\(\Rightarrow\) `A0003`), keeping a clear boundary from Bass--Serre subgroup extensions ([Yin_S_A0002](Yin_S_A0002.md#route)) and non-amenable affiliated finite-rank commutator descent ([Yin_S_A0013](Yin_S_A0013.md#route)).
 
+The [ordered products](../claims/Yin_C_A0416_v1.md#decision-reviewed-ordered-products) and [R358](../audits/reviews/Yin_R_A0358_v1.md#ordered-products) realize an arbitrary scalar as the negative Schur complement of a two-by-two matrix with ordered entries.
+The labels giving the diagonal commutators obey only the indicated one-sided commutations across different indices.
+The finite-support test and the analytic test have the same transformation, but they ask different questions.
+The finite pattern argument of [C413](../claims/Yin_C_A0413_v1.md#an-orbit-with-prescribed-odd-distances) uses only finitely many equalities and inequalities for a scalar zero product, so the finitely presented universal group suffices for that question.
+For the respective reviews see [R355](../audits/reviews/Yin_R_A0355_v1.md#conjugacy-orbit) and [R356](../audits/reviews/Yin_R_A0356_v1.md#fixed-word-problem) on [the alternative using one low degree](../claims/Yin_C_A0414_v1.md#two-choices-of-word-problem).
+
 The [nilpotence theorem](../claims/Yin_C_A0409_v1.md#decision-reviewed-nilpotence-index), independently checked in [R351](../audits/reviews/Yin_R_A0351_v1.md#nilpotence-index), gives the exact scalar rank denominator for an extension of a torsion-free amenable group by a free group.
 It is the supremum of the nilpotence indices in either complex group ring, with infinity allowed.
 The [graph and extension reduction](../claims/Yin_C_A0411_v1.md#decision-reviewed-amenable-actions) and [R353](../audits/reviews/Yin_R_A0353_v1.md#amenable-actions) transfer a failure in the class of (7) to a failure on an amenable subgroup.

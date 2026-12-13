@@ -54,7 +54,7 @@ The remaining amenable problem belongs to [the scalar investigation](Yin_S_A0010
 
 For a free quotient the [simultaneous optimizer](../claims/Yin_C_A0408_v1.md#decision-reviewed-simultaneous-ranks), independently reviewed in [R350](../audits/reviews/Yin_R_A0350_v1.md#simultaneous-ranks), gives the exact expected kernel support over the normal subgroup when its dimensions in the fixed center have a common grid.
 The [nilpotence theorem](../claims/Yin_C_A0409_v1.md#decision-reviewed-nilpotence-index) and [R351](../audits/reviews/Yin_R_A0351_v1.md#nilpotence-index) identify the optimal bound on the individual denominators with the supremal nilpotence index upstairs.
-Test whether one can also descend the crossing realizations using this grid.
+The [finite reconstruction theorem](../claims/Yin_C_A0406_v2.md#decision-reviewed-finite-reconstruction), independently reviewed in [R348 v2](../audits/reviews/Yin_R_A0348_v2.md#finite-reconstruction), proves descent of the crossing realization under the fixed central gap when the individual coefficients lie in the designated ring.
 A group-ring kernel has no prescribed finite support in the quotient, so finite polynomial inputs alone do not settle the question.
 
 The [finite-extension investigation](Yin_S_A0001.md#route) is active after the [central root reduction](../claims/Yin_C_A0036_v2.md#decision-reviewed-central-roots-and-intersections).

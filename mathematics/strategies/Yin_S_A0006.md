@@ -15,11 +15,19 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Extend the free translation calculation to dependent labels by testing when a failure of strict expansion on an isotropic subspace actually creates an atom. |
+| priority | Test the first matrix constraints in the height equations after the one-dimensional defect, preserving the group products in their actual order. |
 
 ## Current allocation
 
 This main strategy owns spectral-resolvent boundary residues, Følner window-cut energy bounds, and formal recognizable radial resolvent limits ([L95](../ledger/Yin_L_A0095_v1.md#formal-noncommutative-rational-series-exploration) Proposition 3), coordinating the primitive return-word determinant substrategy [Yin_S_A0007](Yin_S_A0007.md#route).
+
+The [edge calculation](../claims/Yin_C_A0415_v1.md#decision-reviewed-one-dimensional-edge), independently checked in [R357](../audits/reviews/Yin_R_A0357_v1.md#one-dimensional-edge), gives a finite scalar test with independent integer heights, and excludes noninteger ranks at arbitrary matrix sizes with one coefficient of rank at most four under the adjacent free pair hypothesis.
+On the twice embedded marked groups one can therefore require all three defects to be at least two for a witness of nullity strictly between zero and one.
+The [ordered product construction](../claims/Yin_C_A0416_v1.md#decision-reviewed-ordered-products), independently checked in [R358](../audits/reviews/Yin_R_A0358_v1.md#ordered-products), realizes every original scalar at defect two in the single direction.
+Even arbitrarily long prescribed free intervals do not remove the scalar question when the length of the pencil can grow.
+The commuting determinant loses the diagonal commutators.
+Investigate matrix constraints using the actual products on successive layers.
+A criterion working only for ordered scalar sums has reached its limit here.
 
 The [first moment theorem](../claims/Yin_C_A0402_v1.md#decision-reviewed-tree-tests) and [R344](../audits/reviews/Yin_R_A0344_v1.md#tree-tests) give a complete test for Laurent series with orthogonal initial and final supports over bounded operator coefficients.
 After conditional expectation the edge model violates it exactly at probability \(1/3\), and the vertex model violates it at every probability strictly between zero and one.

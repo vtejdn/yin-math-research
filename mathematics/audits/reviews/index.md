@@ -329,13 +329,17 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0345](Yin_R_A0345_v1.md#cyclic-tests) | Independent review of scalar resolvents and a single central conditional expectation | [v1](Yin_R_A0345_v1.md) |
 | [Yin_R_A0346](Yin_R_A0346_v1.md#one-tree-defect) | Independent review of the one-defect tree criterion and rank-one unitaries for arbitrary free bases | [v1](Yin_R_A0346_v1.md) |
 | [Yin_R_A0347](Yin_R_A0347_v1.md#planar-returns) | Independent review of the planar contour and stationary return test | [v1](Yin_R_A0347_v1.md) |
-| [Yin_R_A0348](Yin_R_A0348_v1.md#hankel-crossings) | Independent review of the Hankel criterion, twisted realization and coefficient descent | [v1](Yin_R_A0348_v1.md) |
+| [Yin_R_A0348](Yin_R_A0348_v2.md#finite-reconstruction) | Independent reviews of Hankel tests and finite reconstruction over a free quotient | [v1](Yin_R_A0348_v1.md), [v2](Yin_R_A0348_v2.md) |
 | [Yin_R_A0349](Yin_R_A0349_v1.md#simultaneous-localization) | Independent review of simultaneous localization at tree stabilizers | [v1](Yin_R_A0349_v1.md) |
 | [Yin_R_A0350](Yin_R_A0350_v1.md#simultaneous-ranks) | Independent review of simultaneous rank maximization and free quotients | [v1](Yin_R_A0350_v1.md) |
 | [Yin_R_A0351](Yin_R_A0351_v1.md#nilpotence-index) | Independent review of nilpotence indices and kernel dimensions | [v1](Yin_R_A0351_v1.md) |
 | [Yin_R_A0352](Yin_R_A0352_v1.md#tree-exchange-family) | Independent review of the groups exchanging two trees and their graded representations | [v1](Yin_R_A0352_v1.md) |
 | [Yin_R_A0353](Yin_R_A0353_v1.md#amenable-actions) | Independent review of filtrations for amenable actions and graph quotients | [v1](Yin_R_A0353_v1.md) |
 | [Yin_R_A0354](Yin_R_A0354_v1.md#comparison-of-block-ranks) | Independent review of block ranks and the division closure | [v1](Yin_R_A0354_v1.md) |
+| [Yin_R_A0355](Yin_R_A0355_v1.md#conjugacy-orbit) | Independent review of a single conjugacy orbit for the complex Atiyah question | [v1](Yin_R_A0355_v1.md) |
+| [Yin_R_A0356](Yin_R_A0356_v1.md#fixed-word-problem) | Independent review of the fixed word problem for the torsion-free Atiyah conjecture | [v1](Yin_R_A0356_v1.md) |
+| [Yin_R_A0357](Yin_R_A0357_v1.md#one-dimensional-edge) | Independent review of three-term pencils with a one-dimensional edge defect | [v1](Yin_R_A0357_v1.md) |
+| [Yin_R_A0358](Yin_R_A0358_v1.md#ordered-products) | Independent review of ordered products at two or more kernel coordinates | [v1](Yin_R_A0358_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

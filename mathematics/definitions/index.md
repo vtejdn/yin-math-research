@@ -266,6 +266,14 @@ The [nilpotence index and overlapping central supports](../claims/Yin_C_A0409_v1
 The [amenable actions and quotient classes](../claims/Yin_C_A0411_v1.md#ranks-subgroups-and-quotient-classes) use the Følner condition on sets and the filtration of regular subspaces.
 The [normalized block ranks](../claims/Yin_C_A0412_v1.md#a-test-on-matrices-over-the-original-group-ring) count each block identity as one and sum over matrix coordinates.
 The [unitary representation test](../claims/Yin_C_A0412_v1.md#finite-dimensional-unitary-representations) distinguishes the subgroup of finite conjugacy classes, its torsion subgroup and the common kernel of finite-dimensional unitary representations.
+The [word length bound](../claims/Yin_C_A0406_v2.md#a-bound-using-only-invariant-central-cuts) tests invariant cuts, while the [disjoint translates](../claims/Yin_C_A0406_v2.md#descent-on-the-original-group) use the full center.
+
+### Marked groups and ordered pencils
+
+The [marked space and the single orbit](../claims/Yin_C_A0413_v1.md#two-elements-of-a-finitely-presented-group) use all word equalities and inequalities, and [the spectral tests](../claims/Yin_C_A0413_v1.md#the-spectral-test) use unnormalized moments.
+For [the fixed low oracle and word problem](../claims/Yin_C_A0414_v1.md#statement) the inverse gates must be defined in the actual affiliated algebra.
+The [one-direction edge defect](../claims/Yin_C_A0415_v1.md#a-single-direction) is the nullity over a one-variable field.
+The [ordered lists and matrix test](../claims/Yin_C_A0416_v1.md#statement) use decreasing indices without a repeated index in each word.
 
 ### Group approximation, Hughes freeness and rational complexity
 
