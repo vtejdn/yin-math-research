@@ -265,7 +265,7 @@ The spectral estimate on the rows, their comparison over all arrows with a commo
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-row-separation)
 
 ## Assessment history
 
@@ -285,3 +285,21 @@ The spectral estimate on the rows, their comparison over all arrows with a commo
 | dependency | [AT26, Lemmas 3.2 and 3.4](../literature/pdf/AT26.pdf#page=7) | Uniformly good components, partial intertwining and improvement of composable maps. |
 | dependency | [AT26, Definitions 4.1 and 4.3 and Lemma 4.2](../literature/pdf/AT26.pdf#page=11) | Finite groupoid, representative distances and bisections. |
 | dependency | [AT26, Proposition 4.5](../literature/pdf/AT26.pdf#page=14) | The approximations of the centralizing permutations and their fixed products in (5). |
+
+### Decision reviewed-row-separation
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T21:10 |
+| status | proved |
+| reason | The finite groupoid transports rows to one source component. The spectral estimate separates their distances and the threshold sum removes multiplicities without losing a positive fraction of the paths. The selected color at each class may be chosen from a witness. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Simultaneous realization of the prescribed fixed and moved points up to arbitrarily small error on finite permutation sets. |
+| argument | [Argument](#argument) | Transport on the finite groupoid, separation of rows, passage to equivalence classes and removal of weights. |
+| dependency | [AT26, Theorem 2.5](../literature/pdf/AT26.pdf#page=4) | Expander decomposition for the given sofic approximation of the Kazhdan group. |
+| dependency | [AT26, Lemmas 3.2 and 3.4](../literature/pdf/AT26.pdf#page=7) | Uniformly good components, partial intertwining and improvement of composable maps. |
+| dependency | [AT26, Definitions 4.1 and 4.3 and Lemma 4.2](../literature/pdf/AT26.pdf#page=11) | Finite groupoid, representative distances and bisections. |
+| dependency | [AT26, Proposition 4.5](../literature/pdf/AT26.pdf#page=14) | The approximations of the centralizing permutations and their fixed products in (5). |
+| review | [Independent finding R435](../audits/reviews/Yin_R_A0435_v1.md#finding) | All hypotheses and steps, including the uniform groupoid comparisons, spectral gap, mixed colors, path order, and removal of weights. |

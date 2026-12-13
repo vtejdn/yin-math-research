@@ -364,3 +364,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Man25/Yin_U001](Man25/Yin_U001.md#man25-u001) | Theorem 1.3 for invariant random subgroups and the extra condition needed for regular group traces. |
 | [Che26/Yin_U001](Che26/Yin_U001.md#che26-u001) | Three-term scalar weak isomorphisms giving all four Lehmer constants one on a fixed torsion-free residually \(p\) solvable group. |
 | [WWY26/Yin_U001](WWY26/Yin_U001.md#wwy26-u001) | Theorem 1.3 on complex examples with determinant zero and the positive result for torsion-free abelian groups extended by an infinite cyclic group. |
+| [BCV24/Yin_U001](BCV24/Yin_U001.md#bcv24-u001) | Tailored strategies, effective inputs and the nonhalting supremum bound needed for the group argument. |

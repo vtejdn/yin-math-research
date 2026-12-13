@@ -186,7 +186,7 @@ The presentation conclusions follow by applying the two implications of C492 sep
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-binary-table)
 
 ## Assessment history
 
@@ -206,3 +206,21 @@ The presentation conclusions follow by applying the two implications of C492 sep
 | dependency | [C492](Yin_C_A0492_v1.md#decision-reviewed-local-coloring) | The two directions for a finite presentation with a distinguished word, without its conditional computability input. |
 | dependency | [EJZ10](../literature/pdf/EJZ10--arxiv-v2.pdf#page=1) | Theorem 1.1 on property (T) of the elementary group of size three over a finitely generated unital associative ring. |
 | support | [BCLV24](../literature/pdf/BCLV24.pdf#page=38) | Definition 7.1 motivates the single forbidden loop and the involution hypothesis on the exact model. |
+
+### Decision reviewed-binary-table
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T21:10 |
+| status | proved |
+| reason | The free associative ring gives the required words with one fixed Kazhdan generating set. The affine condition distinguishes the central involution everywhere. Separating finite quotients supply freeness for the row comparison and do not change the local errors. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Two implications between finite tests with one forbidden loop and computably listed local coloring rules, followed by the presentation consequences. |
+| argument | [Argument](#argument) | Universal elementary group, prescribed words, finite specializations and direct product with separating quotients. |
+| dependency | [C493](Yin_C_A0493_v1.md#statement) | Extraction of a finite permutation test from the estimates on binary rows for one fixed group and one sufficiently large number of coordinates. |
+| dependency | [C492](Yin_C_A0492_v1.md#decision-reviewed-local-coloring) | The two directions for a finite presentation with a distinguished word, without its conditional computability input. |
+| dependency | [EJZ10](../literature/pdf/EJZ10--arxiv-v2.pdf#page=1) | Theorem 1.1 on property (T) of the elementary group of size three over a finitely generated unital associative ring. |
+| support | [BCLV24](../literature/pdf/BCLV24.pdf#page=38) | Definition 7.1 motivates the single forbidden loop and the involution hypothesis on the exact model. |
+| review | [Independent finding R436](../audits/reviews/Yin_R_A0436_v1.md#finding) | Full proof including the fixed group for all vector lengths, signed letters, both model implications and the applications of C493 and C492. |
