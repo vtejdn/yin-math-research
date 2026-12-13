@@ -424,6 +424,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0444](Yin_R_A0444_v1.md#finding) | Ranks of paths with freely independent labels in C501 | [v1](Yin_R_A0444_v1.md) |
 | [Yin_R_A0445](Yin_R_A0445_v1.md#finding) | Exact complex nullities from integral nullities on products and free cyclic extensions in C502 | [v1](Yin_R_A0445_v1.md) |
 | [Yin_R_A0446](Yin_R_A0446_v1.md#finding) | Simultaneous recovery with control of the word problem in C503 | [v1](Yin_R_A0446_v1.md) |
+| [Yin_R_A0447](Yin_R_A0447_v1.md#finding) | Sparse resampling, finite lamps and a compression by anticommuting involutions in C504 | [v1](Yin_R_A0447_v1.md) |
+| [Yin_R_A0448](Yin_R_A0448_v1.md#finding) | Descent to abelian lamps under arbitrary permutation actions in C505 | [v1](Yin_R_A0448_v1.md) |
+| [Yin_R_A0449](Yin_R_A0449_v1.md#finding) | Augmentation obstructions to stable integral elimination of modular pivots in C506 | [v1](Yin_R_A0449_v1.md) |
+| [Yin_R_A0450](Yin_R_A0450_v1.md#finding) | Rank distance for sampling powers on Chen’s group in C507 | [v1](Yin_R_A0450_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
