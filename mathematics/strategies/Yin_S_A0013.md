@@ -10,9 +10,9 @@ author: Yin
 | --- | --- |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Prove triviality of scalar rational kernel projections and exclude rank-one right-commutator sums on a fixed finite marking, establishing that the affiliated division closure is a division ring. |
 | [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Decide how far the local commutation condition can be removed for finitely generated torsion-free groups via rational kernel-projection membership and rank-one commutator range separation. |
+| [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#contract) | Test division-closure regularity, recursive word-problem trace constraints, and conjugacy-orbit rank stability on finitely presented torsion-free groups and the single universal group \(U\). |
 | [Yin_T_A0005_v1](../tasks/Yin_T_A0005_v1.md#contract) | Test semisimple Artinian structure of \(\mathcal R_{\mathbb C,G}\), scalar equality \(D_{\mathbb C,G}=\mathcal R_{\mathbb C,G}\), and external \(M_{\ell(G)}(\mathcal D)\) inner-rank models for bounded-torsion groups. |
 | [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Test individual \(L^2\)-determinant class finiteness \(\mathcal P_G(B)>-\infty\) and \(\ell^1\)-norm / fixed-template lower bounds \(\mathcal P_G(B)\ge -F(k,\|B\|_{\ell^1})>-\infty\) following the audited negative resolution of \(\mathcal P_G(B)\ge 0\) ([C462](../claims/Yin_C_A0462_v1.md#statement)). |
-| [Yin_T_A0007_v1](../tasks/Yin_T_A0007_v1.md#contract) | Test division-closure regularity, recursive word-problem trace constraints, and conjugacy-orbit rank stability on finitely presented torsion-free groups and the single universal group \(U\). |
 
 ## Route
 

@@ -313,7 +313,6 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0328](Yin_R_A0328_v1.md#whole-two-transvection-finding) | Independent review of two-root and two-transvection affiliated descent | [v1](Yin_R_A0328_v1.md) |
 | [Yin_R_A0329](Yin_R_A0329_v1.md#whole-three-transvection-finding) | Independent review of the three-transvection separation boundary | [v1](Yin_R_A0329_v1.md) |
 | [Yin_R_A0330](Yin_R_A0330_v2.md#whole-finding) | Independent reviews of power maps, repeated squares and the simultaneous product and conjugacy tests | [v1](Yin_R_A0330_v1.md), [v2](Yin_R_A0330_v2.md) |
-| [Yin_R_A0332](Yin_R_A0332_v1.md#pauli-fiber-finding) | Independent whole-proof findings for the exact Pauli-fiber elimination and the 16/45 positive-reference gap | [v1](Yin_R_A0332_v1.md) |
 | [Yin_R_A0333](Yin_R_A0333_v1.md#whole-finding) | Independent review of finite quotient components and unrestricted cyclic coefficients | [v1](Yin_R_A0333_v1.md) |
 | [Yin_R_A0334](Yin_R_A0334_v1.md#finding) | Independent review of strong Atiyah for finite permutation actions | [v1](Yin_R_A0334_v1.md) |
 | [Yin_R_A0335](Yin_R_A0335_v2.md#whole-finding) | Independent reviews of three-term annihilators, tensor tests and their limits in Gardam’s group | [v1](Yin_R_A0335_v1.md), [v2](Yin_R_A0335_v2.md) |
@@ -754,7 +753,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0390](Yin_R_F0390_v4.md#all-support-divisor) | Independent review of the signed divisor and the original Wigner product | [v1](Yin_R_F0390_v1.md), [v2](Yin_R_F0390_v2.md), [v3](Yin_R_F0390_v3.md), [v4](Yin_R_F0390_v4.md) |
 | [Yin_R_F0391](Yin_R_F0391_v1.md#positive-mixed-whole-proof) | Independent review of the positive matched targets at a definite Wigner substitution | [v1](Yin_R_F0391_v1.md) |
 | [Yin_R_F0392](Yin_R_F0392_v3.md#c-f0121-v2-finding) | Independent proof reviews of the simplified affine semicircular determinant proofs (`v2`/`v3`/`v4`) and structural-obstruction ledger (`v1`/`v2`/`v3`) | [v1](Yin_R_F0392_v1.md), [v2](Yin_R_F0392_v2.md), [v3](Yin_R_F0392_v3.md) |
-| [Yin_R_F0393](Yin_R_F0393_v1.md#pauli-fiber-finding) | Independent whole-proof findings for the F-series transferred exact Pauli-fiber elimination and 16/45 positive-reference metric-fiber gap | [v1](Yin_R_F0393_v1.md) |
+| [Yin_R_F0393](Yin_R_F0393_v1.md#pauli-fiber-finding) | Independent whole-proof findings for the exact Pauli-fiber elimination and the 16/45 positive-reference gap | [v1](Yin_R_F0393_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

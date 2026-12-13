@@ -11,7 +11,6 @@ author: Yin
   No numerical evidence, proof assistant or known global determinant optimization value substituted for proof.
 - Target and records: [Yin_T_F0018_v1, contract](../../tasks/Yin_T_F0018_v1.md#contract), for scope only; the two fixed inputs bound below are the actual review targets.
 - Artifact and scope: [Yin_C_F0389_v1](../../claims/Yin_C_F0389_v1.md), Statement and both Proof subsections, and [Yin_C_F0390_v1](../../claims/Yin_C_F0390_v1.md), Statement and all three Proof subsections; whole-proof findings, not a Task-completion or whole-support-chain audit.
-  The identical mathematical statements and proofs were originally inspected at their former A-series addresses [Yin_C_A0391_v1](../../claims/Yin_C_A0391_v1.md) and [Yin_C_A0392_v1](../../claims/Yin_C_A0392_v1.md) in [Yin_R_A0332_v1](Yin_R_A0332_v1.md) prior to line transfer into F.
 - Starting assessment: The two new fixed Claims had no selected proved assessment before this review.
   The strong common-parent Task remained unresolved.
 

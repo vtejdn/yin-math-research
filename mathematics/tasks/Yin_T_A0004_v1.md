@@ -1,35 +1,54 @@
 ---
 author: Yin
 ---
-# A common parent extremum principle for affine semicircular determinants
+# The complex-coefficient strong Atiyah conjecture for finitely presented torsion-free groups
 
 ## Contract
 
 ### Original question
 
-Let S=a+sum_j a_j s_j, where a and all a_j are finite complex selfadjoint m by m matrices and the s_j form a standard free semicircular family.
-Write eta(X)=sum_j a_j X a_j and C_c(X)=cXc.
-For b>0 set H_b=I+eta(b), T_b(Z)=H_b Z b^{-1}+eta(Z^*), and V(b)=log det H_b-log det b-m+Re Tr(a T_b^{-1}(a)).
-For c>0 with C_c-eta strictly positive on Hilbert--Schmidt space, set b_c=(C_c-eta)^{-1}(I) and W(c)=2 log det c-m+Tr(a(C_c+eta)^{-1}(a)).
-Construct a finite-dimensional parent functional with explicit trial domains and rigorously justified extremum orders whose two exact partial-optimization reductions give V(b) and W(c).
-A common regularized parent yielding V(b)+epsilon^2 Tr b and W(c)+epsilon^2 Tr b_c for epsilon>0, with justified zero-regularization limits, is one sufficient approach rather than an additional completion requirement.
+Let \(G=\langle S\mid R\rangle\) (\(|S|<\infty\), \(|R|<\infty\)) range over all finitely presented torsion-free discrete groups.
+Let \(\lambda_G\) be the left regular representation of \(G\) on \(\ell^2(G)\), and equip \(\mathcal N(G)=\lambda_G(G)''\) with its group trace \(\tau_G(T)=\langle\delta_e,T\delta_e\rangle\).
+For integers \(m,n\ge 1\) and \(A\in M_{m,n}(\mathbb CG)\), let \(\lambda_G(A):\ell^2(G)^n\to\ell^2(G)^m\) act by entrywise left convolution, and let \(p_A\in M_n(\mathcal N(G))\) denote the orthogonal projection onto \(\ker\lambda_G(A)\).
+Determine whether every finitely presented torsion-free group \(G\) and every matrix \(A\in M_{m,n}(\mathbb CG)\) satisfy
+\[
+ \dim_{\mathcal N(G)}\ker\lambda_G(A)
+   =(\operatorname{Tr}_n\otimes\tau_G)(p_A)\in\mathbb Z_{\ge 0},
+\]
+where \(\operatorname{Tr}_n\) is the usual trace on \(M_n(\mathbb C)\) (\(\operatorname{Tr}_n(I_n)=n\)).
 
-### Scope and exclusions
+### Scope boundaries and relation to the full torsion-free conjecture
 
-The common selfadjoint coefficient range is the target; extending the HS formula to arbitrary nonselfadjoint coefficients is not required.
-The parent must not be defined using the target logarithmic determinant, the known equality of the two infima, or a tautological combination of the two objectives.
-A common stationary equation, an unproved minimax exchange, or a symmetry restriction without an actual elimination theorem is insufficient.
-This is a new follow-up question and does not reopen the completed affine-capacity Task F0008.
-Yin authorized one further research round; continuation beyond that round requires its actual applicable authority.
+Geometrically, because every finitely presented group is the fundamental group of a finite two-dimensional CW complex (and of a closed smooth four-manifold), this contract (\(\mathsf A_{\mathrm{fp}}\)) coincides with integrality of \(L^2\)-Betti numbers and cellular \(L^2\)-cochain kernel dimensions on universal covers of closed manifolds and finite CW complexes with torsion-free fundamental group.
+Algebraically, for each fixed finitely presented torsion-free group \(G\), integrality of \(\dim_{\mathcal N(G)}\ker\lambda_G(A)\) for all finite matrices \(A\) over \(\mathbb CG\) is equivalent to the affiliated division closure \(D_G=\operatorname{Div}_{L^0(\mathcal N(G))}(\mathbb CG)\) being a division ring.
+
+Unlike the full torsion-free strong Atiyah Task [Yin_T_A0001](Yin_T_A0001_v1.md#contract) (\(\mathsf A\)), finite generation of the support subgroup of \(A\) does not by itself supply a finite presentation: infinitely presented finitely generated torsion-free groups need not embed into any finitely presented torsion-free group (for instance when their word problem is non-computable).
+Separating \(\mathsf A_{\mathrm{fp}}\) as its own contract isolates the recursive-enumerability and universal-embedding mechanisms available exclusively on finitely presented torsion-free groups while clarifying the exact passage from \(\mathsf A_{\mathrm{fp}}\) to [Yin_T_A0001](Yin_T_A0001_v1.md#contract) and [Yin_T_A0003](Yin_T_A0003_v3.md#contract).
 
 ### Completion criteria
 
-Supply the explicit parent, exact reductions with all domains and limit orders, and a global proof with the required independent review.
-An obstruction to one candidate or a useful partial duality is retained as progress but does not alone complete the general common-parent objective.
+Either prove \(\dim_{\mathcal N(G)}\ker\lambda_G(A)\in\mathbb Z_{\ge 0}\) for every finitely presented torsion-free group \(G\) and every finite complex group-ring matrix \(A\in M_{m,n}(\mathbb CG)\), or exhibit an explicit finitely presented torsion-free group \(G\) and a matrix \(A\in M_{m,n}(\mathbb CG)\) whose kernel has provably nonintegral von Neumann dimension.
+Completion requires a full proof or fully verified counterexample chain with no unresolved mathematical dependencies, together with an independent full-chain review covering the exact contract.
+
+## Starting evidence
+
+1. **Single-group universality and the conjugacy-orbit test ([C413](../claims/Yin_C_A0413_v1.md#statement), reviewed in [R355](../audits/reviews/Yin_R_A0355_v1.md#conjugacy-orbit)).**
+   By Chiodo's universal finitely presented torsion-free construction, every countable recursively presented torsion-free group (hence every finitely presented torsion-free group) embeds into one fixed finitely presented torsion-free group \(U\).
+   Because von Neumann kernel dimensions are invariant under subgroup inclusion, this entire Task \(\mathsf A_{\mathrm{fp}}\) is equivalent to the strong Atiyah conjecture on the single fixed group \(U\).
+   Moreover, [C413](../claims/Yin_C_A0413_v1.md#two-ways-in-which-the-test-could-fail) reduces any failure on a countable subgroup of \(U\) to a three-coefficient conjugacy-orbit pencil \(M_i=A_0+bA_1+s^{-i}bs^iA_2\) over \(U\) exhibiting either rank discontinuity along the marked limit or omitted-zero logarithmic determinant collapse \(\inf_i\mathcal P_U(M_i)=-\infty\) (tracked under [Yin_T_A0006](Yin_T_A0006_v2.md#contract)).
+2. **Exact decomposition of full torsion-free Atiyah into \(\mathsf A_{\mathrm{fp}}\) plus marked continuity ([C447](../claims/Yin_C_A0447_v1.md#statement), reviewed in [R389](../audits/reviews/Yin_R_A0389_v1.md#rank-jumps); [C446](../claims/Yin_C_A0446_v1.md#statement), reviewed in [R388](../audits/reviews/Yin_R_A0388_v1.md#computable-traces)).**
+   Across all marked torsion-free groups, the full torsion-free conjecture [Yin_T_A0001](Yin_T_A0001_v1.md#contract) factors strictly as
+   \[
+    \mathsf A
+    \iff \mathsf A_{\mathrm{fp}}\wedge\mathsf C
+    \iff \mathsf A_{\mathrm{fp}}\wedge\mathsf R,
+   \]
+   where \(\mathsf C\) is continuity of fixed-matrix von Neumann nullity on the compact space \(\mathcal T_d\) of marked \(d\)-generated torsion-free groups and \(\mathsf R\) is complete deletion of the local commutation condition in [Yin_T_A0003](Yin_T_A0003_v3.md#contract).
+   Furthermore, on torsion-free groups of word-problem Turing degree at most \(0'\), \(\mathsf A_{\mathrm{fp}}\) combined with individual determinant-class finiteness \(\mathcal P_G(T)>-\infty\) already implies integrality of all complex group-ring matrix nullities ([C447](../claims/Yin_C_A0447_v1.md#statement) eq. (9)).
 
 ## Current decision
 
-[Selected decision](#decision-moved-to-f0018)
+[Selected decision](#decision-initial)
 
 ## Lifecycle and completion
 
@@ -37,39 +56,11 @@ An obstruction to one candidate or a useful partial duality is retained as progr
 
 | Field | Value |
 | --- | --- |
-| date | 2026-12-06T11:21 |
+| date | 2026-12-13T12:38 |
 | status | active |
-| authority | Yin assigned the responding agent the main research role and authorized one additional research round on this question. |
-| reason | The previous bounded attempt supplied exact Schur and polar reductions but did not justify elimination of asymmetric variables or the change of extremum direction. |
+| authority | Yin assigned the complex-coefficient strong Atiyah conjecture for finitely presented torsion-free groups at identifier Yin_T_A0004 after migrating the former affine semicircular determinant parent-functional Task and its materials to the F-series. |
+| reason | Finite presentation reduces the entire conjecture to one universal finitely presented torsion-free group U and cleanly separates recursive-presentation / closed-manifold integrality from marked-space rank continuity and division-closure regularity on infinitely presented groups. |
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| contract | [Contract](#contract) | The exact common-parent question, coefficient range, exclusions and completion criteria above. |
-
-### Decision moved-to-f0018
-
-| Field | Value |
-| --- | --- |
-| date | 2026-12-13T11:07 |
-| status | retired |
-| authority | Yin instructed moving A0004 together with its related strategy and materials into the F-series line. |
-| reason | This affine semicircular determinant common-parent contract belongs to the F-series free-probability line and continues in Yin_T_F0018_v1; this A-series Task is retired in place without claiming a mathematical resolution. |
-
-| Relation | Target | Scope |
-| --- | --- | --- |
-| contract | [Contract](#contract) | The original common-parent search, now carried in full by Yin_T_F0018_v1. |
-
-## Inputs
-
-The [comparison and first parent-action attempt](../drafts/Yin_D_F0001.md#8-a-parent-action-attempt-2026-12-06) supplies the actual tested actions, regularized HS envelope, pointwise energy gap and failed extremum exchanges.
-It is an exploratory input rather than accepted fixed support for completing this Task.
-The [general formula](../claims/Yin_C_F0126_v1.md) and [strict-HS certificate coordinates](../claims/Yin_C_F0164_v1.md) supply their stated finite-matrix definitions and applicable established interfaces.
-
-## Current mathematical position
-
-The [Pauli-fiber extraction](../claims/Yin_C_A0391_v1.md#statement) gives an exact asymmetric-variable elimination for the unregularized stable HS envelope.
-It does not connect that envelope to the signed-Schur domain or recover V(b).
-The [positive-reference extraction](../claims/Yin_C_A0392_v1.md#statement) proves an exact 16/45 gap for the tested auxiliary-metric fiber at c=I, ruling out that proposed bridge rather than every common parent.
-Their fixed Claims own the actual assessments and review scope.
-The [research continuation](../drafts/Yin_D_F0001.md#14-source-recognition-and-the-additional-authorized-round) retains the further domain and congruence-gauge obstructions with their explicit local-check limits.
-The [route](../strategies/Yin_S_A0014.md) is superseded by its F-series continuation [Yin_S_F0038](../strategies/Yin_S_F0038.md), and the active continuing Task is [Yin_T_F0018_v1](Yin_T_F0018_v1.md#contract) with transferred F-series extractions [Yin_C_F0389_v1](../claims/Yin_C_F0389_v1.md#statement) and [Yin_C_F0390_v1](../claims/Yin_C_F0390_v1.md#statement).
+| contract | [Contract](#contract) | Integer von Neumann kernel dimension for all finite complex group-ring matrices over finitely presented torsion-free discrete groups. |

@@ -162,7 +162,6 @@ The two-midpoint retraction and ordered fiber statement (3)--(4) are the partial
 The parent (2) is the unregularized stable envelope, with all Hermitian Q.
 This statement does not replace the full positive C-cone in the separate entropy maximization, does not recover V(b), and does not assert regularized Pauli symmetry.
 Its extraction context is the [earlier parent attempt](../drafts/Yin_D_F0001.md#11-the-unresolved-common-elimination-step), not a logical dependence on either known optimization value.
-This F-series Claim is the line-transferred home of [Yin_C_A0391_v1](Yin_C_A0391_v1.md#statement), with identical mathematical statement and proof.
 
 ## Current assessment
 

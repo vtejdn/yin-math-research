@@ -182,7 +182,6 @@ Letting x decrease to 1/7 proves that its infimum is exactly 106/45, hence (4) h
 The response and all constants in (4) are exact finite-matrix calculations; no known logarithmic-determinant optimization value or numerical evidence is used in the proof.
 The source of the candidate is the [positive-reference route](../strategies/Yin_S_F0038.md), not an additional mathematical premise.
 The strict gap concerns the pointwise c=I fiber of that candidate, not the equality of the original global infima and not every possible parent functional.
-This F-series Claim is the line-transferred home of [Yin_C_A0392_v1](Yin_C_A0392_v1.md#statement), with identical mathematical statement and proof.
 
 ## Current assessment
 

@@ -11,7 +11,7 @@ Status: rolling comparison and parent-action research; the common two-eliminatio
 Sections 1–7 use the retained 2026-10-10 deduction, not an adopted Claim or a new independent proof of the full C_F0124 determinant theorem.
 Sections 9–10 received a fresh-agent local proof check against the Dyson and certificate inputs, without using either earlier optimization equality.
 That first-round check covers (P5)–(P14), not the unresolved common-elimination claim, the entire draft, or the later calculations.
-The additional round under [Task F0018](../tasks/Yin_T_F0018_v1.md#contract) (transferred from the retired A-series registration [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#decision-moved-to-f0018)) is retained in Sections 14–18; its fixed mathematical extractions own their actual assessments and review scope.
+The additional round under [Task F0018](../tasks/Yin_T_F0018_v1.md#contract) is retained in Sections 14–18; its fixed mathematical extractions own their actual assessments and review scope.
 
 ## Question and scope
 

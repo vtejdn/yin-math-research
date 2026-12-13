@@ -23,7 +23,6 @@ One concrete candidate varies the positive white reference L in H=L+eta(b), then
 The discriminating issue is whether the resulting positive supersolution cone contains a metric that removes the quadratic response gap, or whether complete positivity supplies a counterexample.
 A complementary finite step is to determine global geodesic convexity of the strict HS domain and the regularized envelope, because pointwise curvature alone supplies no global partial-duality theorem.
 These are exploratory mechanisms, not equivalences asserted without proof.
-This F-series route carries the common-parent mechanism transferred from the superseded A-series registration [Yin_S_A0014](Yin_S_A0014.md).
 
 ## Inputs and Obstruction
 
