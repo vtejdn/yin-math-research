@@ -174,7 +174,7 @@
     "Yin_J_A": 15,
     "Yin_J_F": 12,
     "Yin_J_G": 2,
-    "Yin_L_A": 98,
+    "Yin_L_A": 99,
     "Yin_L_F": 80,
     "Yin_L_G": 3,
     "Yin_R_A": 406,
@@ -192,7 +192,9 @@
     "U/ES05/Yin": 2,
     "U/BS15/Yin": 2,
     "U/Man25/Yin": 2,
-    "U/Che26/Yin": 2
+    "U/Che26/Yin": 2,
+    "U/WWY26/Yin": 2,
+    "U/HS09/Yin": 2
   },
   "repository": "yin-math-research",
   "repository_abbr": "YMR",

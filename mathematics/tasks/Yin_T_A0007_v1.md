@@ -51,9 +51,22 @@ Completion requires independent review of the entire argument, including the gro
 
 ## Current decision
 
-[Selected decision](#decision-proposed)
+[Selected decision](#decision-approved)
 
 ## Lifecycle and completion
+
+### Decision approved
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T13:55 |
+| status | active |
+| authority | Yin explicitly approved A0007 as a formal research task. |
+| reason | The proposed converse for regular group traces is now an approved research objective under its original hypotheses and completion criteria. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| contract | [Determinants and soficity](#contract) | Whether the bound of one for all integral matrices with the zero singular values omitted forces a discrete group to be sofic. |
 
 ### Decision proposed
 

@@ -275,6 +275,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [HL00 source notes](HL00/readme.md) | HL00: scalar R-diagonal comparison |
 | [HRFS07 source notes](HRFS07/readme.md) | HRFS07: half-plane uniqueness for the operator-valued quadratic equation |
 | [HS09 source notes](HS09/readme.md) | HS09: spectral subspaces and invariant block masses |
+| [HS09/Yin_U001](HS09/Yin_U001.md#hs09-u001) | Theorem 8.1(a) and the strong operator limit of \(\lvert T^n\rvert^{1/n}\) in a finite factor of type II. |
 | [Han08 source notes](Han08/readme.md) | Han08: Wigner–Yanase Skew Information |
 | [KR12 source notes](KR12/readme.md) | KR12: projective symmetry claim and its use limitation |
 | [KSW23 source notes](KSW23/readme.md) | KSW23: Conjugate variables for q-Araki--Woods models |
@@ -362,3 +363,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [BS15/Yin_U001](BS15/Yin_U001.md#bs15-u001) | The trace criteria for soficity and the determinant bound under a free presentation. |
 | [Man25/Yin_U001](Man25/Yin_U001.md#man25-u001) | Theorem 1.3 for invariant random subgroups and the extra condition needed for regular group traces. |
 | [Che26/Yin_U001](Che26/Yin_U001.md#che26-u001) | Three-term scalar weak isomorphisms giving all four Lehmer constants one on a fixed torsion-free residually \(p\) solvable group. |
+| [WWY26/Yin_U001](WWY26/Yin_U001.md#wwy26-u001) | Theorem 1.3 on complex examples with determinant zero and the positive result for torsion-free abelian groups extended by an infinite cyclic group. |

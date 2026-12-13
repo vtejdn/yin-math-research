@@ -495,6 +495,8 @@ Recorded consumer navigation: The same-unit division-subring instance and preser
 
 Exact source interface and conventions: [FK86, Sections 1.2 and 1.4–1.5](../audits/literature/FK86/Yin_U001.md#measure-topology-interface) retains the projection-neighborhood description, complete Hausdorff topological star-algebra interface and accepted-foundation limits.
 
+The [ring of log-integrable affiliated operators](../ledger/Yin_L_A0098_v1.md#log-integrable-ring) uses the positive part of the logarithm at infinity, with the reciprocal distribution controlling the determinant of an injective bounded matrix.
+
 Recorded consumer navigation: measure-gluing steps in [Yin_C_F0085-P1](../claims/Yin_C_F0085_v1.md#yin_c_f0085-p1) and [Yin_C_F0086-P1](../claims/Yin_C_F0086_v1.md#yin_c_f0086-p1).
 
 <a id="commutative-bounded-descent"></a>
