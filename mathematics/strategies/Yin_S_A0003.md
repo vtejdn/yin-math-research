@@ -21,6 +21,11 @@ author: Yin
 
 This main strategy owns external marked-group and covered-quotient rank approximation \(G_i\to G\), including the two-rank finite-model criteria for A0003 ([C144](../claims/Yin_C_A0144_v1.md#statement) and [C156](../claims/Yin_C_A0156_v1.md#statement)).
 
+The [coefficient transfer by products with the limit](../claims/Yin_C_A0449_v1.md#decision-reviewed-products-with-the-limit), independently checked in [R391](../audits/reviews/Yin_R_A0391_v1.md#products-with-the-limit), shows that for all torsion-free groups continuity for integral matrices is equivalent to continuity for all complex matrices.
+A discontinuity at a complex specialization is detected on a product of the varying group with fixed copies of its limit and a free abelian group.
+This leaves the original question of continuity for integral matrices.
+The computability conclusion is individual and likewise changes the group.
+
 The [rank jump dichotomy](../claims/Yin_C_A0447_v1.md#decision-reviewed-rank-jumps), independently checked in [R389](../audits/reviews/Yin_R_A0389_v1.md#rank-jumps), separates the two obligations for all torsion-free groups.
 A failure either persists under finitely many word tests or yields a kernel dimension that computes a jump relative to the word problem.
 In particular integer ranks on finitely presented torsion-free groups and complete deletion on finitely generated torsion-free groups together are equivalent to universal integer ranks.
@@ -136,6 +141,7 @@ If the \(G_i\) are torsion-free Atiyah groups and their kernel dimensions conver
 The [survey's approximation probe](../ledger/Yin_L_A0001_v1.md#approximation-probe) records this finite-lattice argument, a sufficient small-spectrum estimate and the two main failure modes.
 
 Reuse JZ19 when the approximating groups are sofic, and JZLA20 when the target is virtually locally indicable.
+The [amenable subgroup descent](../claims/Yin_C_A0454_v1.md#decision-reviewed-sofic-descent) now uses the freedom to choose two simultaneous matchings of finite models, as explained in [the graph strategy](Yin_S_A0002.md#current-allocation).
 In the former setting, the main remaining question may be the existence of suitable integer-rank approximants rather than analytic convergence.
 The sofic \(\overline{\mathbb Q}\)-to-\(\mathbb C\) coefficient upgrade is already known.
 The [completed JZ19 tensor step](../claims/Yin_C_A0002_v1.md#statement) supplies its centralizer lower bound, not integer-rank approximants or the algebraic-coefficient Atiyah premise.

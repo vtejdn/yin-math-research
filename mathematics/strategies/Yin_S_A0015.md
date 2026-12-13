@@ -28,6 +28,12 @@ The [twisted polynomial theorem](../claims/Yin_C_A0426_v1.md#decision-reviewed-t
 With (F) the homogeneous image count in [C428](../claims/Yin_C_A0428_v1.md#decision-reviewed-unipotent-extensions) and [R370](../audits/reviews/Yin_R_A0370_v1.md#unipotent-extensions) proves the normalized limit is an integer.
 This argument also gives integer ranks for all extensions with free kernel of rank two through four over a torsion-free sofic group with complex strong Atiyah.
 
+For an elementary amenable image on the rational abelianization use the [truncation theorem](../claims/Yin_C_A0456_v1.md#statement) and [R398](../audits/reviews/Yin_R_A0398_v1.md#elementary-actions).
+When powers of the augmentation ideal separate the kernel \(H\) and \(d(Q)=1\), this excludes scalar zero products in every extension, without a bound on the dimension of that representation.
+For sofic \(Q\) it gives integer ranks on \(G/Z(H)\) and on \(G\) when the extension splits or \(Z(H)=1\).
+The [center-valued result](../claims/Yin_C_A0451_v1.md#decision-reviewed-determinants-and-center) also gives the equality of the two closures on sofic groups of finite denominator.
+For nonsplit extensions a remaining issue is the central subgroup of the kernel invisible to conjugation, even when the rank statement holds after dividing it out.
+
 The [leading term rule](../claims/Yin_C_A0425_v1.md#leading-terms-for-an-abelian-kernel) and [R367](../audits/reviews/Yin_R_A0367_v1.md#first-order-tests) do not require a section homomorphism.
 They give a domain result in C428 even for the central subgroup left undetected by conjugation.
 This passage uses no claim that the rank limit for a split action still works for a nonsplit extension.

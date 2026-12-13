@@ -15,11 +15,18 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Extend subgroup descent past finite returns and test finite extensions of graphs of free groups outside the two-tree theorem. |
+| priority | Extend descent beyond amenable subgroups in sofic groups and address finite extensions with two distinct classes of free vertex groups. |
 
 ## Current allocation
 
 This main strategy governs subgroup-to-overgroup decompositions and Bass--Serre extensions (\(A*_C B\), HNN extensions \(A*_{C,\theta}\), and finite-index extensions \(H\triangleleft G\)), keeping a clear boundary from intrinsic single-group commutator and layer analysis ([Yin_S_A0013](Yin_S_A0013.md#route)) and from scalar zero-divisor normality and amenable \(C^*\)-assembly pinching ([Yin_S_A0010](Yin_S_A0010.md#route)).
+
+The [amenable subgroup theorem](../claims/Yin_C_A0454_v1.md#decision-reviewed-sofic-descent), independently checked in [R396](../audits/reviews/Yin_R_A0396_v1.md#sofic-descent), gives equality of the filtrations in the rank closures at every amenable subgroup of every sofic group.
+In particular arbitrary graphs of torsion-free sofic groups satisfying complex strong Atiyah inherit it when the edges are amenable.
+No subgroup separation by finite quotients is required.
+The proof forces approximate invariance in rank under every permutation of the blocks of each fixed shape by comparing two approximations to a double.
+The repeated subspaces can then be read in an amenable finite-lamp wreath product.
+To go past amenable edges, test whether models with an exact copy of the subgroup acting on every fiber allow the same rank comparison without a partition inside that subgroup.
 
 The [localization theorem](../claims/Yin_C_A0398_v1.md#decision-reviewed-graph-localization), independently checked in [R340](../audits/reviews/Yin_R_A0340_v1.md#whole-finding), proves injectivity of the graph of regular coefficient rings, universal localization at the actual invertible matrices and vanishing of every positive Tor group in (5) under the edge support hypothesis (H).
 It always applies with all affiliated coefficients.
@@ -110,7 +117,11 @@ In the free product the [complementary rank construction](../claims/Yin_C_A0124_
 The [intersection-ring theorem](../claims/Yin_C_A0382_v9.md#decision-reviewed-separable-graph-kernel), independently reviewed in [R316 v2](../audits/reviews/Yin_R_A0316_v2.md#separable-graph-kernel-finding), gives agreement at a separable incidence with the ring obtained by intersection.
 It computes the kernel of evaluation over the canonical rings when the intersection rings match, and proves injectivity and full rank comparison over those larger rings.
 In particular arbitrary doubles along separable subgroups of a torsion-free group with integral ranks have integral ranks without a soficity assumption.
-A remaining question is whether the ring obtained by intersection can be larger than the canonical one for a cyclic subgroup.
+The [cyclic question (7) for the scaling extensions](../claims/Yin_C_A0382_v9.md#scaling) is now settled affirmatively by (1) of C454.
+Indeed the congruence vertex is residually finite by reduction of matrix entries and thus sofic, and its integer ranks make its division, regular and rank closures equal.
+The edge field in each case is exactly the rational function field in the indicated power of \(b\).
+All five conditions in C382 v9 therefore hold for every nonzero signed scaling pair, including equality of the actual rank and the inner rank in the original presentation.
+For general nonsofic vertices the intersection with the affiliated algebra of a cyclic group may still require an additional argument.
 
 The [semifir comparison](../ledger/Yin_L_A0094_v1.md#abstract-semifir-versus-affiliated-closure) constructs the canonical unital \(*\)-homomorphism \(\Phi:\mathcal S=D_V*_{F,\theta}t^{\pm 1}\to D_{G_{\mathrm{sc}}}\subseteq U_{G_{\mathrm{sc}}}\) satisfying \(\operatorname{rk}_{G_{\mathrm{sc}}}(\Phi(A))\le\rho_{\mathcal S}(A)\) and isolates the exact two analytical gaps separating `FSP26`'s universal division ring \(E_{\mathrm{univ}}=\mathcal S_{\Sigma_{\mathrm{full}}}\) from \(D_{G_{\mathrm{sc}}}\): injectivity \(\ker\Phi=0\) (starting with cyclic intersection \(D_V\cap U_{\langle b\rangle}=\mathbb C(b)\) paired with the unrestricted commutator equation of [C131](../claims/Yin_C_A0131_v1.md#statement) and the cyclic Hardy defect of [C120](../claims/Yin_C_A0120_v1.md#statement)), and full-matrix regular invertibility \(\Sigma_{\mathrm{reg}}=\Sigma_{\mathrm{full}}\).
 The [untwisted restriction theorem](../audits/literature/PT11/Yin_U001.md#applicability-boundary-for-scaling-hnn) and [singular covariance](../audits/literature/Shl00/Yin_U001.md#relative-free-entropy-and-applicability-boundaries) remain limitations of the earlier derivation proposal.

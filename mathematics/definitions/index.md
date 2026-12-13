@@ -286,6 +286,14 @@ The [coefficient and ambient crossed products](../claims/Yin_C_A0421_v1.md#rings
 The [measurable cocycle condition](../claims/Yin_C_A0421_v1.md#the-subgroup-test) includes the case of a [measure free factor in the sense of Gaboriau, Definition 3.1](../literature/pdf/Gab05--arxiv-v2.pdf#page=10) in the stated class.
 The [invariant partitions and equivalent finite-return condition](../claims/Yin_C_A0422_v1.md#two-equivalent-action-hypotheses) use right translations of the blocks for a left convolution operator.
 The [orbit displacement and separation measures](../claims/Yin_C_A0422_v1.md#sources-of-the-action-hypotheses-and-obstructions) are tested only along the specified subgroup.
+The [trace pairing on Hilbert–Schmidt intertwiners](../claims/Yin_C_A0450_v1.md#the-pairing-on-the-direct-square) uses the quotient by its radical.
+The [tensor difference](../claims/Yin_C_A0453_v1.md#statement) uses the full affiliated kernel and successive generalized root projections.
+The [central support test by determinants](../claims/Yin_C_A0451_v1.md#the-determinant-identity) uses the logarithm with zero singular values omitted.
+The [coefficient change on subspaces](../claims/Yin_C_A0452_v1.md#coefficient-changes-on-subspaces) is defined by systems of equations.
+The [sofic descent argument](../claims/Yin_C_A0454_v1.md#kernel-subspaces-in-a-sofic-approximation) uses the rank distance on model projections normalized by the number of points.
+The [counts of orthogonal projections on powers](../claims/Yin_C_A0455_v1.md#statement) distinguish support on the finite conjugacy center from [arbitrary abelian support](../claims/Yin_C_A0455_v1.md#using-coordinates-from-projections-on-different-powers).
+The [action on the rational abelianization](../claims/Yin_C_A0456_v1.md#statement) governs the quotients by the kernels of the maps to the augmentation truncations.
+The [right denominator for a kernel projection](../claims/Yin_C_A0457_v1.md#detecting-denominators-from-the-actual-kernel) is a nonzero element of the indicated abelian subgroup ring.
 
 ### Sparse complexes and formal matrix localization
 
@@ -314,6 +322,7 @@ For [the fixed low oracle and word problem](../claims/Yin_C_A0414_v1.md#statemen
 The [computability conventions for complex constants](../claims/Yin_C_A0446_v1.md#statement) concern a single matrix at a time.
 The [finite word patterns and relative jump](../claims/Yin_C_A0447_v1.md#statement) use the same marking throughout the [sequence of word tests](../claims/Yin_C_A0447_v1.md#word-tests-and-traces).
 The [positive singular value distribution and logarithmic integral](../claims/Yin_C_A0448_v1.md#statement) omit the atom at zero and use the sum of the matrix diagonal traces.
+The [products with a marked limit](../claims/Yin_C_A0449_v1.md#statement) carry separate markings and keep the auxiliary factors fixed along the sequence.
 The [one-direction edge defect](../claims/Yin_C_A0415_v1.md#a-single-direction) is the nullity over a one-variable field.
 The [ordered lists and matrix test](../claims/Yin_C_A0416_v1.md#statement) use decreasing indices without a repeated index in each word.
 

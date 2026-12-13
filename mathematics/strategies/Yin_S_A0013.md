@@ -22,6 +22,20 @@ author: Yin
 
 This main strategy governs intrinsic affiliated-operator and finite-rank right-commutator analysis inside \(U_G=L^0(\mathcal N(G))\) on a fixed finitely generated torsion-free group \(G\), without assuming a graph-of-groups decomposition ([Yin_S_A0002](Yin_S_A0002.md#route)) or amenability ([Yin_S_A0010](Yin_S_A0010.md#route)).
 
+The [Fourier support theorem](../claims/Yin_C_A0451_v1.md#decision-reviewed-determinants-and-center) and [R393](../audits/reviews/Yin_R_A0393_v1.md#determinants-and-center) show that for every sofic group with finite rank denominator the division and regular closures coincide.
+For a torsion-free sofic group all center-valued ranks are constant even without a denominator bound.
+The [commuting projection theorem](../claims/Yin_C_A0452_v1.md#decision-reviewed-haar-on-commuting-projections) and [R394](../audits/reviews/Yin_R_A0394_v1.md#haar-measure-on-commuting-projections) also give Haar spectral distribution on every projection over the rank closure commuting with an infinite-order element.
+The [subgroup proof](../claims/Yin_C_A0454_v1.md#decision-reviewed-sofic-descent) subsequently identifies the whole intersection with the affiliated algebra of a torsion-free abelian subgroup.
+
+For nonsofic groups distinguish the needed analytic bounds on direct powers from the transfer of coefficients.
+The [trace pairing of intertwiners](../claims/Yin_C_A0450_v1.md#decision-reviewed-trace-pairing) and [R392](../audits/reviews/Yin_R_A0392_v1.md#trace-pairing) transfer the central Fourier test using a quotient by the radical.
+The [tensor difference formula](../claims/Yin_C_A0453_v1.md#decision-reviewed-tensor-differences) and [R395](../audits/reviews/Yin_R_A0395_v1.md#tensor-differences) give a second transfer using the full kernel, including unbounded operators.
+They do not require field embeddings to preserve ranks.
+If the determinant hypotheses are unavailable, the [growth obstruction](../claims/Yin_C_A0455_v1.md#decision-reviewed-diagonal-projections) and [R397](../audits/reviews/Yin_R_A0397_v1.md#diagonal-projections) require the logarithm of the rank denominator to grow at least quadratically on the powers of a torsion-free group with a nontrivial projection supported on an abelian subgroup.
+The obstruction also applies if the first such projection occurs on a higher power.
+A positive argument along these lines would need a separate upper bound, or an exclusion of central projections without growth assumptions.
+Even a proof of constancy would still leave the scalar value to be determined.
+
 For a projection in a complex division closure, [the trace theorem](../claims/Yin_C_A0446_v1.md#decision-reviewed-computable-traces) and [R388](../audits/reviews/Yin_R_A0388_v1.md#computable-traces) give computability of its trace from the word problem, allowing arbitrary complex constants in the expression.
 The conclusion is individual and requires no uniform procedure for choosing the defining algebraic set.
 With the [rank jump theorem](../claims/Yin_C_A0447_v1.md#decision-reviewed-rank-jumps) and [R389](../audits/reviews/Yin_R_A0389_v1.md#rank-jumps), universal deletion would force a failure of integrality to persist on a finite set of word tests and would force continuity of every fixed complex matrix nullity on the whole torsion-free marked space in that case.

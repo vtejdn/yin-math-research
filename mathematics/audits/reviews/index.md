@@ -369,6 +369,15 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0388](Yin_R_A0388_v1.md#computable-traces) | Independent review of traces in a complex division closure | [v1](Yin_R_A0388_v1.md) |
 | [Yin_R_A0389](Yin_R_A0389_v1.md#rank-jumps) | Independent review of rank jumps and failure of recovery for kernel projections | [v1](Yin_R_A0389_v1.md) |
 | [Yin_R_A0390](Yin_R_A0390_v1.md#injective-determinants) | Independent review of the transfer from varying injective matrices to a single determinant of zero under the two hypotheses. | [v1](Yin_R_A0390_v1.md) |
+| [Yin_R_A0391](Yin_R_A0391_v1.md#products-with-the-limit) | Independent review of coefficient removal for marked convergence and individual computation using mixed products. | [v1](Yin_R_A0391_v1.md) |
+| [Yin_R_A0392](Yin_R_A0392_v1.md#trace-pairing) | Independent review of the Hilbert–Schmidt pairing and the tests on powers for central coefficients. | [v1](Yin_R_A0392_v1.md) |
+| [Yin_R_A0393](Yin_R_A0393_v1.md#determinants-and-center) | Independent review of center-valued ranks from integral determinants on direct powers. | [v1](Yin_R_A0393_v1.md) |
+| [Yin_R_A0394](Yin_R_A0394_v1.md#haar-measure-on-commuting-projections) | Independent review of the distribution of an infinite-order element on a commuting projection of the rank closure. | [v1](Yin_R_A0394_v1.md) |
+| [Yin_R_A0395](Yin_R_A0395_v1.md#tensor-differences) | Independent review of the exact tensor difference formula and the transfer at a central weight. | [v1](Yin_R_A0395_v1.md) |
+| [Yin_R_A0396](Yin_R_A0396_v1.md#sofic-descent) | Independent review of descent to all amenable subgroups of sofic groups and its graph consequences. | [v1](Yin_R_A0396_v1.md) |
+| [Yin_R_A0397](Yin_R_A0397_v1.md#diagonal-projections) | Independent review of growth of rank denominators on powers, including the phase estimate. | [v1](Yin_R_A0397_v1.md) |
+| [Yin_R_A0398](Yin_R_A0398_v1.md#elementary-actions) | Independent review of rank and domain transfer under elementary amenable actions on the rational abelianization. | [v1](Yin_R_A0398_v1.md) |
+| [Yin_R_A0399](Yin_R_A0399_v1.md#abelian-denominators) | Independent review of projection traces with abelian denominators, finite degree tests and scalar zero products. | [v1](Yin_R_A0399_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
