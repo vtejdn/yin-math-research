@@ -361,3 +361,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [ES05/Yin_U001](ES05/Yin_U001.md#es05-u001) | Theorem 5 and the integer product argument for the lower bound on sofic groups. |
 | [BS15/Yin_U001](BS15/Yin_U001.md#bs15-u001) | The trace criteria for soficity and the determinant bound under a free presentation. |
 | [Man25/Yin_U001](Man25/Yin_U001.md#man25-u001) | Theorem 1.3 for invariant random subgroups and the extra condition needed for regular group traces. |
+| [Che26/Yin_U001](Che26/Yin_U001.md#che26-u001) | Three-term scalar weak isomorphisms giving all four Lehmer constants one on a fixed torsion-free residually \(p\) solvable group. |

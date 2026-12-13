@@ -586,6 +586,7 @@ The [retained orbit-flow discussion](../ledger/Yin_L_G0001_v1.md) uses the DGB16
 Exact source home and conventions: [Luc22's four distinct infima](../audits/literature/Luc22/Yin_U001.md#luc22-four-lehmer-constants), retaining the matrix/scalar and weak-isomorphism restrictions and the strict determinant-greater-than-one condition.
 
 Recorded consumer navigation: [Luc22-U002's abelian comparison](../audits/literature/Luc22/Yin_U002.md#what-theorem-101-proves) uses the four constants at its stated source and comparison scope.
+The [three-term examples in Che26](../audits/literature/Che26/Yin_U001.md#che26-u001) give all four infima equal to one on a fixed torsion-free solvable group.
 
 ### Matrix geometric mean
 
