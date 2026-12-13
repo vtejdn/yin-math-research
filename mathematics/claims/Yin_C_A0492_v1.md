@@ -524,7 +524,7 @@ The determinant implication for sofic groups is used at the scope of the existin
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-local-coloring)
 
 ## Assessment history
 
@@ -551,3 +551,28 @@ The determinant implication for sofic groups is used at the scope of the existin
 | support | [ES05 closure](../literature/pdf/ES05.pdf#page=3) | Closure under extensions with amenable quotient, proved directly in the particular construction. |
 | support | [KT26 examples](../literature/pdf/KT26--arxiv-v3.pdf#page=15) | Theorem E and §5.2 for the mechanism of the Laurent polynomial example. |
 | support | [BCLV24](../literature/pdf/BCLV24.pdf#page=38) | Definition 7.1 and Theorems 7.3–7.4 for comparison of the promise and the missing displacement hypothesis only. |
+
+### Decision reviewed-local-coloring
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T21:02 |
+| status | proved |
+| reason | The finite Kazhdan cover and the central quotient give the first implication. The orders of the images of the central elements yield the required limiting pattern choices. The two computational statements have different hypotheses and the invariant law alone is insufficient. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Both implications for local coloring rules, the algorithm conditional on A0007, the invariant-law obstruction and the sufficient condition involving displacements. |
+| argument | [Argument](#argument) | Kazhdan cover and central quotient, finite witnesses, comparison of orders, both algorithmic reductions and the dual-number example. |
+| dependency | [EJZ10](../literature/pdf/EJZ10--arxiv-v2.pdf#page=39) | Theorem 6.9 for the finite Kazhdan cover with elementary matrix size seven. |
+| dependency | [EJZ10, Theorem 1.1](../literature/pdf/EJZ10--arxiv-v2.pdf#page=1) | Kazhdan property for the elementary groups in the dual-number example. |
+| dependency | [AT26](../literature/pdf/AT26.pdf#page=4) | Theorem 2.5 for the restrictions to the Kazhdan image and to the two Kazhdan groups in the invariant-law test. |
+| dependency | [BJ26](../literature/pdf/BJ26.pdf#page=4) | Lemmas 2.1 and 2.2 for finite groups on expanding components and pullback under normalizers. |
+| dependency | [KT26](../literature/pdf/KT26--arxiv-v3.pdf#page=5) | Proposition 3.1 for the diagonal algebra of an infranormal subgroup in a sofic representation. |
+| dependency | [C466](Yin_C_A0466_v1.md#decision-reviewed-finite-tests) | Uniform enumeration of the determinant radical. |
+| dependency | [ES05](../audits/literature/ES05/Yin_U001.md#es05-u001) | The integral determinant bound for sofic quotients, with zero singular values omitted. |
+| support | [C467](Yin_C_A0467_v1.md#finite-local-models-of-the-kernel) | Central quotient and local finite reduction over a Laurent polynomial ring, adapted here to matrix blocks. |
+| support | [ES05 closure](../literature/pdf/ES05.pdf#page=3) | Closure under extensions with amenable quotient, proved directly in the particular construction. |
+| support | [KT26 examples](../literature/pdf/KT26--arxiv-v3.pdf#page=15) | Theorem E and §5.2 for the mechanism of the Laurent polynomial example. |
+| support | [BCLV24](../literature/pdf/BCLV24.pdf#page=38) | Definition 7.1 and Theorems 7.3–7.4 for comparison of the promise and the missing displacement hypothesis only. |
+| review | [Independent finding R434](../audits/reviews/Yin_R_A0434_v1.md#finding) | Whole proof including the cover, finite model extension, component laws, invariant probability example and conditional displacement criterion. |

@@ -110,6 +110,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_L_A0103](Yin_L_A0103_v1.md) | Circuit cost of the simultaneous prime construction and a version without stable letters | [v1](Yin_L_A0103_v1.md) |
 | [Yin_L_A0104](Yin_L_A0104_v1.md) | Integral circuits for the line sums and denominators on a fixed projection | [v1](Yin_L_A0104_v1.md) |
 | [Yin_L_A0105](Yin_L_A0105_v1.md) | Three limits on reducing the size of Nielsen models | [v1](Yin_L_A0105_v1.md) |
+| [Yin_L_A0106](Yin_L_A0106_v1.md) | Dependence of the selected coloring on the permutation approximations | [v1](Yin_L_A0106_v1.md) |
 | [Yin_L_F0001](Yin_L_F0001_v1.md) | Original normal polynomial-domain contract comparison | [v1](Yin_L_F0001_v1.md) |
 | [Yin_L_F0002](Yin_L_F0002_v1.md) | Bounded Linearization: Exploratory Evidence | [v1](Yin_L_F0002_v1.md) |
 | [Yin_L_F0003](Yin_L_F0003_v1.md) | Boundedness after the Affiliated Main Theorem | [v1](Yin_L_F0003_v1.md) |

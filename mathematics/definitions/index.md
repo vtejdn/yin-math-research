@@ -312,6 +312,7 @@ The [Nielsen transformations with constants](../claims/Yin_C_A0483_v1.md#nielsen
 The [single-parameter rank property and coefficient variety](../claims/Yin_C_A0489_v1.md#statement) use algebraic constants for both the pencil and the defining relations.
 The [torsion-free circuit estimate](../claims/Yin_C_A0491_v1.md#statement) specifies the role of a rational projection of trace one half.
 The [local coloring rules](../claims/Yin_C_A0492_v1.md#local-coloring-rules) test relators and finite color patterns at the same vertex without requiring freeness.
+The [test with one forbidden loop](../claims/Yin_C_A0494_v1.md#statement) checks the actual fixed points of words in a finite permutation action.
 
 ### Sparse complexes and formal matrix localization
 
