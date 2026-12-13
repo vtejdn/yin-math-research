@@ -21,6 +21,9 @@ author: Yin
 
 This main strategy owns external marked-group and covered-quotient rank approximation \(G_i\to G\), including the two-rank finite-model criteria for A0003 ([C144](../claims/Yin_C_A0144_v1.md#statement) and [C156](../claims/Yin_C_A0156_v1.md#statement)).
 
+The [Taylor rank formula](../claims/Yin_C_A0427_v1.md#decision-reviewed-taylor-ranks) and [R369](../audits/reviews/Yin_R_A0369_v1.md#taylor-ranks) now treat rational affine actions by comparing a fixed prime and varying truncation order, then letting the prime grow.
+The [polynomial action strategy](Yin_S_A0015.md#current-allocation) handles the additional integrality argument and the separate nonsplit case.
+
 The [single-orbit theorem](../claims/Yin_C_A0413_v1.md#decision-reviewed-conjugacy-orbit), independently checked in [R355](../audits/reviews/Yin_R_A0355_v1.md#conjugacy-orbit), gives an exact universal test on two fixed elements of one finitely presented torsion-free group.
 Use the decreasing moments in (2) there for the conjugates at odd distances.
 If the group itself has integral ranks and the conjecture nevertheless fails, one fixed integral pencil has injective samples with unnormalized logarithmic determinant tending to minus infinity and with every prescribed limiting zero mass strictly between zero and one available along subsequences.

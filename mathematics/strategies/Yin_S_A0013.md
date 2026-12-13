@@ -22,6 +22,13 @@ author: Yin
 
 This main strategy governs intrinsic affiliated-operator and finite-rank right-commutator analysis inside \(U_G=L^0(\mathcal N(G))\) on a fixed finitely generated torsion-free group \(G\), without assuming a graph-of-groups decomposition ([Yin_S_A0002](Yin_S_A0002.md#route)) or amenability ([Yin_S_A0010](Yin_S_A0010.md#route)).
 
+The [recovery theorem](../claims/Yin_C_A0429_v1.md#decision-reviewed-recovery-in-overgroups), independently checked in [R371](../audits/reviews/Yin_R_A0371_v1.md#recovery-in-overgroups), distinguishes two questions about access to a kernel projection.
+For a rational-coefficient input, recovery in some finitely generated torsion-free overgroup of no higher word-problem degree is equivalent to computability of the nullity from the original word problem.
+This criterion gives no descent back to the original group.
+For a single positive input with no nonzero atoms and only its copies exposed, the order of the direct and free products matters even for algebraic masses.
+Seek an obstruction using the actual original group letters or an example of a rational matrix nullity that cannot be computed from its word problem.
+An undecidable zero set for a sequence with uniformly computable values does not suffice.
+
 The [comparison of block ranks](../claims/Yin_C_A0412_v1.md#decision-reviewed-comparison-of-block-ranks), independently checked in [R354](../audits/reviews/Yin_R_A0354_v1.md#comparison-of-block-ranks), gives an exact criterion for complete deletion at finite denominator.
 A failure forces a single block rank to dominate a convex combination of the other block ranks on every group-ring matrix.
 Pairwise comparisons alone have not been proved sufficient for detecting failure.

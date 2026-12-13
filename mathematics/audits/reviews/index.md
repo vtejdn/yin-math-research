@@ -348,6 +348,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0364](Yin_R_A0364_v1.md#invariant-partitions) | Independent review of invariant random partitions, subgroup supports and finite conjugacy coefficients | [v1](Yin_R_A0364_v1.md) |
 | [Yin_R_A0365](Yin_R_A0365_v1.md#free-flags) | Independent review of uniform free flags and the length bound for sparse exact complexes | [v1](Yin_R_A0365_v1.md) |
 | [Yin_R_A0366](Yin_R_A0366_v1.md#formal-vertex-localization) | Independent review of formal localization, cyclic vertex denominators and the tree exchange | [v1](Yin_R_A0366_v1.md) |
+| [Yin_R_A0367](Yin_R_A0367_v1.md#first-order-tests) | Independent review of first-order tests for a square-zero matrix and a zero product | [v1](Yin_R_A0367_v1.md) |
+| [Yin_R_A0368](Yin_R_A0368_v1.md#twisted-polynomials) | Independent review of twisted polynomial coefficients and rank limits | [v1](Yin_R_A0368_v1.md) |
+| [Yin_R_A0369](Yin_R_A0369_v1.md#taylor-ranks) | Independent review of the Taylor rank formula for rational affine extensions | [v1](Yin_R_A0369_v1.md) |
+| [Yin_R_A0370](Yin_R_A0370_v1.md#unipotent-extensions) | Independent review of integral ranks for unipotent actions and extensions with a free kernel | [v1](Yin_R_A0370_v1.md) |
+| [Yin_R_A0371](Yin_R_A0371_v1.md#recovery-in-overgroups) | Independent review of kernel projection recovery in overgroups | [v1](Yin_R_A0371_v1.md) |
+| [Yin_R_A0372](Yin_R_A0372_v1.md#graded-rank-tests) | Independent review of graded Betti limits and generic rank | [v1](Yin_R_A0372_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

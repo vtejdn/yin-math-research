@@ -286,6 +286,17 @@ A [finite free flag and its retraction](../claims/Yin_C_A0423_v1.md#square-zero-
 The [category of cones and the formal localization](../claims/Yin_C_A0424_v1.md#universal-matrix-localization) use perfect complexes of left modules and [the idempotent completion of the quotient](../claims/Yin_C_A0424_v1.md#a-localization-observation).
 The [cyclic denominators in a tree exchange](../claims/Yin_C_A0424_v1.md#two-trees) use both families of vertex groups.
 
+### Polynomial actions and recovery
+
+For [first-order tests](../claims/Yin_C_A0425_v1.md#rings-and-tensor-powers), products of matrix entries in successive bimodules mean balanced tensors.
+The [polynomial extension with twisted coefficients](../claims/Yin_C_A0426_v1.md#the-polynomial-ring) uses monomials with the coefficients on the right, and the [ordinary homogeneous rank test](../claims/Yin_C_A0426_v1.md#a-rank-lemma-for-ordinary-polynomial-matrices) uses the model size as divisor.
+The [Taylor representation, truncation sizes and image increments](../claims/Yin_C_A0427_v1.md#two-finite-matrices-at-each-order) are defined for rational actions of a sofic group.
+The [filtration hypothesis (F)](../claims/Yin_C_A0428_v1.md#actions-on-finite-dimensional-spaces) is imposed after complexification for rational actions.
+The [permitted inputs and operations](../claims/Yin_C_A0429_v1.md#the-permitted-inputs) for recovery from a zero mass distinguish copies of a bounded positive scalar from its internal group letters.
+The [dyadic models](../claims/Yin_C_A0429_v1.md#a-bound-for-the-one-atom-model) test ambient soficity with torsion allowed.
+The [graded Betti numbers](../claims/Yin_C_A0430_v1.md#counterexamples) count shifts in a minimal graded resolution, with the [pure resolutions](../claims/Yin_C_A0430_v1.md#pure-resolutions-and-symmetric-matrices) normalized by the number of degree zero generators.
+The [kernel spaces and their polynomial multiples](../claims/Yin_C_A0430_v1.md#a-further-test-in-the-twisted-models) use the input degree before shifting.
+
 ### Marked groups and ordered pencils
 
 The [marked space and the single orbit](../claims/Yin_C_A0413_v1.md#two-elements-of-a-finitely-presented-group) use all word equalities and inequalities, and [the spectral tests](../claims/Yin_C_A0413_v1.md#the-spectral-test) use unnormalized moments.
