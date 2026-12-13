@@ -325,6 +325,11 @@ The [conditional atom property](../claims/Yin_C_A0504_v1.md#conditional-atoms-af
 The [stabilizer orbit condition for abelian lamps](../claims/Yin_C_A0505_v1.md#statement) concerns the action on elements of one lamp.
 The [integral elimination test](../claims/Yin_C_A0506_v1.md#statement) permits an overgroup and stabilization by identity blocks.
 The [rank distance of sampled powers](../claims/Yin_C_A0507_v1.md#statement) allows arbitrary affiliated coefficients on the other direct factor.
+The [conditional lamp law and regularized logarithms](../claims/Yin_C_A0508_v1.md#statement) distinguish a kernel term from the contribution of the positive singular values.
+The [finite intervals of a cyclic extension](../claims/Yin_C_A0509_v1.md#statement) select the last output after the earlier ones vanish.
+The [distance to integral coefficients](../claims/Yin_C_A0510_v1.md#statement) uses the supremum of the individual distances to integers.
+The [noncanonical trace example](../claims/Yin_C_A0511_v1.md#statement) distinguishes the trace of a representation from the regular group trace.
+The [alternating sums along cycles](../claims/Yin_C_A0512_v1.md#statement) use a graph over the original group and a graph over its quotient.
 
 ### Sparse complexes and formal matrix localization
 

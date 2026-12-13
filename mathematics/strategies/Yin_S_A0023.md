@@ -38,6 +38,19 @@ It is half the rank of the spectral part on which the positive contraction is st
 The distance remains the same for every integer truncation at two or above.
 Thus replacing a fixed formula by a rank limit cannot implement this use of the random exponent.
 This argument leaves products along the shift and the reversed extension with an abelian kernel to investigate.
+
+The [interval comparison of C509](../claims/Yin_C_A0509_v1.md#decision-reviewed-cyclic-logarithm) treats an infinite cyclic quotient.
+A common denominator for the ranks of the integral coefficient matrices suffices to pass determinant class, including for singular inputs, up a finite series of torsion-free abelian extensions.
+This applies to a quotient equal to Chen's group.
+Without the denominator, test the negative logarithm of the last output after imposing zero on all previous outputs.
+The [faithful trace example of C511](../claims/Yin_C_A0511_v1.md#decision-reviewed-noncanonical-transfer) shows why an argument using only the axioms of a faithful trace cannot give the transfer in general.
+It differs from the group trace on a generator.
+
+In the other orientation [C508](../claims/Yin_C_A0508_v1.md#decision-reviewed-conditional-lamp-rates) bounds the excess kernel trace by the lamp degree times the expected largest conditional atom.
+For relations divisible by \(q\), regularization at \(\exp(-q)\) detects divergence even on a sequence of singular reductions.
+The [matching estimate of C512](../claims/Yin_C_A0512_v1.md#decision-reviewed-matching-bounds) gives a positive result using the alternating sums on the quotient graph.
+In particular the integral lower bound of one survives for some lamp matrices whose specialization at one vanishes.
+Test which configurations of cycles with zero alternating sum survive the phase comparison.
 The [lamp estimate](../claims/Yin_C_A0468_v1.md#decision-reviewed-lamp-comparison) gives positive ordinary determinant whenever a single indicated quotient has positive ordinary determinant.
 
 ## Next step and decision conditions

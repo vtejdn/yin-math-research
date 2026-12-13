@@ -245,7 +245,7 @@ In particular no uniform estimate on the \(Y_n\) follows here just from the indi
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-cyclic-logarithm)
 
 ## Assessment history
 
@@ -267,3 +267,23 @@ In particular no uniform estimate on the \(Y_n\) follows here just from the indi
 | support | [C134](Yin_C_A0134_v1.md#finite-coset-matrices) | Finite coset compression argument adapted here to include all central cuts. |
 | support | [Luc22](../audits/literature/Luc22/Yin_U001.md#transfers-and-finite-group-calculations) | Attribution for the finite-index comparison by restriction to all cosets. |
 | support | [L98](../ledger/Yin_L_A0098_v1.md#cyclic-extensions) | Earlier transfer for division rings and injective matrices. |
+
+### Decision reviewed-cyclic-logarithm
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T23:05 |
+| status | proved |
+| reason | The last outputs of the finite intervals increase to the full rank in the stated sense. A uniform grid forces stabilization, and character averaging and trace concavity then control the logarithm even for singular matrices. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Equations (1) through (4), the scalar and central rank conditions, both height orientations and iteration. |
+| argument | [Argument](#argument) | Compressed ranks, projection lift, regularized trace inequalities, comparison on the initial space and transfer. |
+| dependency | [C468](Yin_C_A0468_v1.md#a-local-logarithmic-comparison) | Subharmonicity of the rectangular regularized trace logarithm, used for the analytic polynomial in (8). |
+| dependency | [C453](Yin_C_A0453_v1.md#conventions-on-modules-and-traces) | Affiliated module dimensions under invertible changes of coordinates in the comparison with L98. |
+| dependency | [Che26](../audits/literature/Che26/Yin_U001.md#embeddings-in-the-fixed-group) | The three torsion-free abelian factors in the example of the quotient. |
+| support | [C134](Yin_C_A0134_v1.md#finite-coset-matrices) | Finite coset compression argument adapted here to include all central cuts. |
+| support | [Luc22](../audits/literature/Luc22/Yin_U001.md#transfers-and-finite-group-calculations) | Attribution for the finite-index comparison by restriction to all cosets. |
+| support | [L98](../ledger/Yin_L_A0098_v1.md#cyclic-extensions) | Earlier transfer for division rings and injective matrices. |
+| review | [Independent finding R452](../audits/reviews/Yin_R_A0452_v1.md#finding) | The full comparison, rank grids including central cuts, iteration, singular rectangular inputs and the precise limitations without stabilization. |

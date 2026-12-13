@@ -75,3 +75,7 @@ For an unconditional construction, compare triangular elimination with a common 
 The [augmentation bound of C506](../claims/Yin_C_A0506_v1.md#decision-reviewed-augmentation-elimination) now rules out reduction to fixed size even by stable integral changes of basis on the full matrices of L102 and C480, with an arbitrary lower right block.
 For the original C480 matrix reduction at two already requires retaining at least the entire target size.
 This leaves open new matrices with different pivots, a new compression modulo the primes or representations other than integral equivalence.
+The [cyclic inverse estimates of C510](../claims/Yin_C_A0510_v1.md#decision-reviewed-cyclic-pivots) test the alternative of generating large denominators from cyclic groups of growing order.
+With a bounded number of terms and bounded Laurent widths a sparse nonintegral remainder comes only from bounded orders.
+For a fixed list of primitive invertible polynomials the separate quantitative estimate also applies to a dense remainder.
+These obstructions concern the prescribed coefficient identities and leave the general spectral problem open.

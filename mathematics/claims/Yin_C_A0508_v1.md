@@ -257,7 +257,7 @@ This leaves open the control of the additional negative contribution below the c
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-conditional-lamp-rates)
 
 ## Assessment history
 
@@ -275,3 +275,19 @@ This leaves open the control of the additional negative contribution below the c
 | argument | [Argument](#argument) | Whole proof including (6)–(9), conditioning on invariant events, smoothing and the separate contribution of the kernel. |
 | dependency | [C468](Yin_C_A0468_v1.md#decision-reviewed-lamp-comparison) | Fourier representation and trace, differentiation over the marks, trace on the changed orbits, the subharmonic function and its Riesz mass bound. |
 | dependency | [Den09](../audits/literature/Den09/Yin_U001.md#group-algebra-and-the-exact-mahler-interface) | Fourier representation for a discrete abelian group and the identification of the trace with Haar integration. |
+
+### Decision reviewed-conditional-lamp-rates
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T23:05 |
+| status | proved |
+| reason | Conditioning on invariant partitions retains the finite orbit trace. The smoothed logarithmic potentials control the regularization error, and the largest conditional atom gives the optimal bound on excess kernel dimension for the cyclic reductions. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Both parts including the conditional probability hypothesis, sharpness, the interval of regularization scales, and invariant module quotients. |
+| argument | [Argument](#argument) | Whole proof including (6)–(9), conditioning on invariant events, smoothing and the separate contribution of the kernel. |
+| dependency | [C468](Yin_C_A0468_v1.md#decision-reviewed-lamp-comparison) | Fourier representation and trace, differentiation over the marks, trace on the changed orbits, the subharmonic function and its Riesz mass bound. |
+| dependency | [Den09](../audits/literature/Den09/Yin_U001.md#group-algebra-and-the-exact-mahler-interface) | Fourier representation for a discrete abelian group and the identification of the trace with Haar integration. |
+| review | [Independent finding R451](../audits/reviews/Yin_R_A0451_v1.md#finding) | All laws and scales, including dependent coordinates, singular inputs, module quotients and the direction of the unregularized limit bound. |

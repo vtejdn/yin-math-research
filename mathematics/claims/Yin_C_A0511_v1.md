@@ -261,7 +261,7 @@ The positive part is again bounded by the fixed coefficient norm and matrix size
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-noncanonical-transfer)
 
 ## Assessment history
 
@@ -281,3 +281,22 @@ The positive part is again bounded by the fixed coefficient norm and matrix size
 | dependency | [Weak Nullstellensatz](../audits/literature/The26b/Yin_U002.md#residue-fields-of-finite-type-algebras) | Algebraic bases satisfying the finite coefficient constraints in (4). |
 | support | [C254 v2](Yin_C_A0254_v2.md#an-explicit-radius-for-integer-coefficients) | Permutations of a free ball, used for linear independence before perturbation. |
 | support | [C509](Yin_C_A0509_v1.md#statement) | The canonical cyclic transfer question motivating this test with a different trace. |
+
+### Decision reviewed-noncanonical-transfer
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T23:05 |
+| status | proved |
+| reason | The finite-dimensional substitutions preserve all preceding algebraic ranks and force the desired logarithmic losses on the growing blocks. The trace is faithful and fails the regular trace identity on a generator. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | All algebraic base matrices, the integral pencil, every specialization in (1), the central extension in (2) and the distinction from the group trace. |
+| argument | [Argument](#argument) | Cayley formulas, rectangular rank witnesses, simultaneous perturbations, faithfulness, logarithmic costs and passage to the Haar variable. |
+| dependency | [GGOW20](../audits/literature/GGOW20/Yin_U001.md#ggow20-u001) | Theorem 1.4, specifically existence of an invertible substitution for a square complex homogeneous pencil without a shrunk subspace. |
+| dependency | [Weak Nullstellensatz](../audits/literature/The26b/Yin_U002.md#residue-fields-of-finite-type-algebras) | Algebraic bases satisfying the finite coefficient constraints in (4). |
+| support | [C254 v2](Yin_C_A0254_v2.md#an-explicit-radius-for-integer-coefficients) | Permutations of a free ball, used for linear independence before perturbation. |
+| support | [C509](Yin_C_A0509_v1.md#statement) | The canonical cyclic transfer question motivating this test with a different trace. |
+| dependency | [Tonelli](../literature/pdf/Tao11--author-preliminary.pdf#page=216) | Tao11, Theorem 1.7.15, printed pp. 200–201, for integration of the nonnegative contributions over the countable indices and the circle as checked in R454. |
+| review | [Independent finding R454](../audits/reviews/Yin_R_A0454_v1.md#finding) | All base matrices and parameter choices, faithfulness, product integration, arithmetic input statements and the exclusion of a canonical trace conclusion. |

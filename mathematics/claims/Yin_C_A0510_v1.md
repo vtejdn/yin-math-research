@@ -431,7 +431,7 @@ This proves the stated limitations on the proposed replacement.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-cyclic-pivots)
 
 ## Assessment history
 
@@ -454,3 +454,24 @@ This proves the stated limitations on the proposed replacement.
 | dependency | [C464](Yin_C_A0464_v1.md#integral-elimination) | The two-corner complement used in the last application. |
 | support | [L104](../ledger/Yin_L_A0104_v1.md#bounded-support-on-a-fixed-projection) | The rational linear functional for clearing denominators from a finite span. |
 | support | [L100](../ledger/Yin_L_A0100_v1.md#keeping-the-same-projection) | The earlier spectral test with a fixed projection. |
+
+### Decision reviewed-cyclic-pivots
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T23:05 |
+| status | proved |
+| reason | Short recurrences over the common cyclic subgroup bound the orders needed for a sparse residue. Primitive interval relations give a quantitative gap for dense residues, while finite generation of the coincidence relations gives the separate compactness assertion. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Bounds for cyclic inverses, varying translated functions and projections, and the specified Schur complements. |
+| argument | [Argument](#argument) | Transfer of primitive recurrences, coset intersections, integral left inverses, common powers, limiting coincidences and denominator comparisons. |
+| dependency | [C478](Yin_C_A0478_v1.md#combining-the-congruences) | The actual diagonal target with a common involution in the matrix before packing. |
+| dependency | [C478 prime product](Yin_C_A0478_v1.md#one-involution-for-all-primes) | The lower bound on the product used for both comparisons. |
+| dependency | [C480](Yin_C_A0480_v1.md#the-integral-matrix-and-its-inverse) | The Schur complement on the tensor product. |
+| dependency | [C480 tensor matrix](Yin_C_A0480_v1.md#an-integral-matrix-with-zero-augmentation) | The rank, size and coefficient sum giving a nonzero entry of large denominator. |
+| dependency | [C464](Yin_C_A0464_v1.md#integral-elimination) | The two-corner complement used in the last application. |
+| support | [L104](../ledger/Yin_L_A0104_v1.md#bounded-support-on-a-fixed-projection) | The rational linear functional for clearing denominators from a finite span. |
+| support | [L100](../ledger/Yin_L_A0100_v1.md#keeping-the-same-projection) | The earlier spectral test with a fixed projection. |
+| review | [Independent finding R453](../audits/reviews/Yin_R_A0453_v1.md#finding) | The estimates for all allowed orders and coefficients, translated functions, variable projections and the exact applications to proposed Schur complements. |

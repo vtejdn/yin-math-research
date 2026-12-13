@@ -290,7 +290,7 @@ Using just this pair in a scalar gives the stated zero specialization and still 
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-matching-bounds)
 
 ## Assessment history
 
@@ -308,3 +308,21 @@ Using just this pair in a scalar gives the stated zero specialization and still 
 | argument | [Argument](#argument) | Whole proof including (6)–(8), weak compactness, duality and approximation of fractional matchings, boundary phases and the explicit examples. |
 | dependency | [C468](Yin_C_A0468_v1.md#decision-reviewed-lamp-comparison) | Covariant tracial fields and the trace logarithm calculation, both given here in the form for arbitrary bounded operator fields and the half-plane. |
 | support | [S23](../strategies/Yin_S_A0023.md#current-question-and-mechanism) | The problem of an injective lamp input when direct specialization has a kernel. |
+
+### Decision reviewed-matching-bounds
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T23:05 |
+| status | proved |
+| reason | The stationary fractional matchings are supported on the equality edges of the potentials. The cycle assumptions permit the two phase comparisons and give the coefficient bound on approaching the finite matching size. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Exact ranks and logarithmic bounds, stationary weights on a quotient, arbitrary complex coefficients and the two lamp tests. |
+| argument | [Argument](#argument) | Whole proof including (6)–(8), weak compactness, duality and approximation of fractional matchings, boundary phases and the explicit examples. |
+| dependency | [C468](Yin_C_A0468_v1.md#decision-reviewed-lamp-comparison) | Covariant tracial fields and the trace logarithm calculation, both given here in the form for arbitrary bounded operator fields and the half-plane. |
+| support | [S23](../strategies/Yin_S_A0023.md#current-question-and-mechanism) | The problem of an injective lamp input when direct specialization has a kernel. |
+| support | [Paf10](../literature/pdf/Paf10.pdf#page=105) | Paffenholz, 19 February 2013 version, pp. 11–1 and [11–2](../literature/pdf/Paf10.pdf#page=106), on the matching polytope near (11.2) and the König–Egerváry theorem, Theorem 11.2. These are attributions for the two finite facts proved here, with parallel edges allowed directly. |
+| support | [EL09](../literature/pdf/EL09.pdf#page=2) | Elek and Lippner, arXiv v1, Proposition 1.1 on p. 2, for comparison with the absence of short augmenting paths in bounded-degree Borel graphs. The stationary finite-round argument here bounds an expected count and uses no assertion of an exact Borel choice. |
+| review | [Independent finding R455](../audits/reviews/Yin_R_A0455_v1.md#finding) | The whole proof, both graph hypotheses, the analytic removal of edges, the two lamp criteria and the scope of the lower bound. |
