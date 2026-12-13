@@ -418,6 +418,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0438](Yin_R_A0438_v1.md#finding) | The field of definition of ranks and the scalars on direct powers in C496 | [v1](Yin_R_A0438_v1.md) |
 | [Yin_R_A0439](Yin_R_A0439_v1.md#finding) | The field of definition of regular ranks without an integrality hypothesis in C497 | [v1](Yin_R_A0439_v1.md) |
 | [Yin_R_A0440](Yin_R_A0440_v1.md#finding) | Second full-chain review of A0007 and the regular determinant bound in C495 | [v1](Yin_R_A0440_v1.md) |
+| [Yin_R_A0441](Yin_R_A0441_v1.md#finding) | Uniformity for arbitrary complex coefficients and effective bounds on large rank drops in C498 | [v1](Yin_R_A0441_v1.md) |
+| [Yin_R_A0442](Yin_R_A0442_v1.md#finding) | Coset isolation and compressions of binary lamp projections in C499 | [v1](Yin_R_A0442_v1.md) |
+| [Yin_R_A0443](Yin_R_A0443_v1.md#finding) | Fixed matrix size and polynomial determinant loss under failure of strong Atiyah in C500 | [v1](Yin_R_A0443_v1.md) |
+| [Yin_R_A0444](Yin_R_A0444_v1.md#finding) | Ranks of paths with freely independent labels in C501 | [v1](Yin_R_A0444_v1.md) |
+| [Yin_R_A0445](Yin_R_A0445_v1.md#finding) | Exact complex nullities from integral nullities on products and free cyclic extensions in C502 | [v1](Yin_R_A0445_v1.md) |
+| [Yin_R_A0446](Yin_R_A0446_v1.md#finding) | Simultaneous recovery with control of the word problem in C503 | [v1](Yin_R_A0446_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
