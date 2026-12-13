@@ -382,6 +382,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0402](Yin_R_A0402_v1.md#filtration-limits) | Independent review of subgroup filtration limits on amalgams and of descent to the base of a permutational wreath product. | [v1](Yin_R_A0402_v1.md) |
 | [Yin_R_A0403](Yin_R_A0403_v1.md#uniform-nullities) | Independent review of the injective determinant comparison and uniform rates from individual nullity computations. | [v1](Yin_R_A0403_v1.md) |
 | [Yin_R_A0404](Yin_R_A0404_v1.md#c462-and-a0006-completion-finding) | Independent full-chain completion review of C462, Ope26a, Ope26b, and the negative resolution of Task A0006 | [v1](Yin_R_A0404_v1.md) |
+| [Yin_R_A0405](Yin_R_A0405_v1.md#finding) | Independent review of the finite HNN presentation, characteristic-three graph input and determinant of two thirds in C463 | [v1](Yin_R_A0405_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

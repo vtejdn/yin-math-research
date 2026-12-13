@@ -231,6 +231,27 @@ The normal form and analytic inputs are used at their cited scope.
 | dependency | [Trace convention](../audits/literature/Luc22/Yin_U001.md#the-determinant-excludes-the-kernel) | Agreement on invertible operators with the original omitted-zero determinant. |
 | support | [C434](Yin_C_A0434_v1.md#integral-elimination-to-two-rows) | Origin of the integral pivot and central lift, with the finite presentation and recurrence proved here. |
 
+### Decision reviewed-fixed-prime
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T13:03 |
+| status | proved |
+| reason | Independent review verified the finite presentation, word-sum construction, two pivots and determinant, including the terminating graph selection under the cited geometric and probabilistic theorems. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Transfer from (1) to (2)–(3) and existence of input by a terminating finite-data search with the cited external theorems. |
+| argument | [Argument](#argument) | HNN extensions, recursion (4), congruences (5), integral word sums and matrix (6), both eliminations, inverse, determinant and construction of (1) from (7). |
+| dependency | [Mghirbi and Douglas](../literature/pdf/MD26.pdf#page=5) | MD26, arXiv v1, Theorem B and §§3.1–3.2 for a finite aspherical presentation and protection of roots, pp. 5, 9–10. |
+| dependency | [Characteristic three](../literature/pdf/MD26.pdf#page=28) | MD26, arXiv v1, Lemmas 6.1 and 7.2, Proposition 7.9, Corollary 7.10 and Proposition 7.11, pp. 18, 24 and 28–30. Existence for fixed pattern bounds and the signed identities. |
+| dependency | [HNN normal form](../literature/pdf/DW13--arxiv-v3.pdf#page=24) | Diekert and Weiß, arXiv v3, Proposition 3.3, Example 3.12 and Remark 3.13(ii) for each base embedding and reduced words. |
+| dependency | [Multiplicativity](../audits/literature/FK52/Yin_U001.md#bounded-multiplicativity-and-the-finite-tracial-adaptation) | Invertible operators with the group trace extended by the unnormalized matrix trace. |
+| dependency | [Shears](../audits/literature/HS07/Yin_U001.md#bounded-triangular-factorization) | Determinant one for triangular eliminations at both pivots. |
+| dependency | [Trace convention](../audits/literature/Luc22/Yin_U001.md#the-determinant-excludes-the-kernel) | Agreement on invertible operators with the original omitted-zero determinant. |
+| support | [C434](Yin_C_A0434_v1.md#integral-elimination-to-two-rows) | Origin of the integral pivot and central lift, with the finite presentation and recurrence proved here. |
+| review | [Independent finding R405](../audits/reviews/Yin_R_A0405_v1.md#finding) | Whole statement and argument in the fixed candidate at bfdf98c. The source theorems were checked for applicability. The existence proof supplies a search prescription without a computed matching. |
+
 ## Current assessment
 
-[Selected decision](#decision-fixed-prime)
+[Selected decision](#decision-reviewed-fixed-prime)
