@@ -266,7 +266,7 @@ The argument does not resolve the general torsion-free questions of integrality 
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-indicable-logarithms)
 
 ## Assessment history
 
@@ -293,3 +293,28 @@ The argument does not resolve the general torsion-free questions of integrality 
 | dependency | [Luc22](../audits/literature/Luc22/Yin_U001.md#transfers-and-finite-group-calculations) | Finite-index trace normalization. |
 | dependency | [Division criterion](../ledger/Yin_L_A0001_v1.md#formulation-and-algebraic-interface) | Equivalence of the complex division ring property and complex integer ranks for torsion-free groups. |
 | support | [L98](../ledger/Yin_L_A0098_v1.md#log-integrable-ring) | The earlier cyclic extension argument assuming the entire division ring on the kernel is logarithmically integrable. |
+
+### Decision reviewed-indicable-logarithms
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T23:38 |
+| status | proved |
+| reason | At a primitive expression whose source admits a cyclic quotient, strict decrease of the leading term and weak decrease at all inverse inputs suffice. Division by the height variable preserves the proper expressions after a cancellation, so the logarithmic induction requires no summation of a formal series in the affiliated algebra. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Both equivalences, complex coefficients on virtually locally indicable groups, the relative case and the conditional localization of an integral counterexample. |
+| argument | [Argument](#argument) | Whole proof including the common ring for the first induction, (1)–(4), all inverse inputs and the singular matrix comparison. |
+| dependency | [C373](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Subgroup representations and the actual affiliated operations. |
+| dependency | [JZLA20 on rank](../audits/literature/JZLA20/Yin_U001.md#natural-extensions) | The common regular ambient ring, Proposition 3.11 in the [Hughes-free rank argument](../audits/literature/JZLA20/Yin_U001.md#hughes-free) and the [analytical induction](../audits/literature/JZLA20/Yin_U001.md#atiyah-proof). |
+| dependency | [JZLA20 on expressions](../audits/literature/JZLA20/Yin_U001.md#rational-complexity) | Lemmas 4.1–4.3 and 4.5 and Theorem 4.4 for trees, source and regular inclusions, and [Proposition 5.1](../audits/literature/JZLA20/Yin_U001.md#key-induction) on all homogeneous terms and the equality case. |
+| dependency | [C158](Yin_C_A0158_v3.md#decision-reviewed-locally-indicable-quotients) | The actual Ore fractions and the application of the complexity comparison once the division closure is a division ring. |
+| dependency | [HS07](../audits/literature/HS07/Yin_U001.md#affiliated-logarithms) | The logarithmic ring, fractions, determinant multiplicativity and the inverse criterion in the finite trace setting. |
+| dependency | [C509](Yin_C_A0509_v1.md#decision-reviewed-cyclic-logarithm) | Height averaging for bounded polynomials and the comparison using an invertible submatrix of the full rank. |
+| dependency | [C12](Yin_C_A0012_v1.md#rational-expressions-and-explicit-polynomial-schur-realizations) | Constant Schur realization of scalar rational expressions, with the polynomial operations checked here over the skew ring. |
+| dependency | [Hun74](../literature/pdf/Hun74.pdf#page=102) | Theorem II.2.1, p. 76 for the finitely generated abelianization. |
+| dependency | [Luc22](../audits/literature/Luc22/Yin_U001.md#transfers-and-finite-group-calculations) | Finite-index trace normalization. |
+| dependency | [Division criterion](../ledger/Yin_L_A0001_v1.md#formulation-and-algebraic-interface) | Equivalence of the complex division ring property and complex integer ranks for torsion-free groups. |
+| support | [L98](../ledger/Yin_L_A0098_v1.md#log-integrable-ring) | The earlier cyclic extension argument assuming the entire division ring on the kernel is logarithmically integrable. |
+| review | [Independent finding R456](../audits/reviews/Yin_R_A0456_v1.md#finding) | Both reductions, the two distinct uses of a series ring, the logarithmic calculations and the field, subgroup and finite-index applications. |

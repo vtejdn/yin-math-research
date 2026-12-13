@@ -43,6 +43,14 @@ The resulting graph theorem gives transfer of integral ranks and regularity of d
 It still requires the respective conclusion on the vertices.
 Test whether one can control the rank in the semidirect product itself from the acting group.
 
+The [reduction of C513](../claims/Yin_C_A0513_v1.md#decision-reviewed-indicable-logarithms) locates any failure of the division ring property inside a finitely generated subgroup with finite abelianization.
+When the division closure is a division ring, the same subgroup test suffices for individual determinant class.
+In particular the cyclic quotient of a finitely generated subgroup can be used without assuming the whole kernel already has the desired logarithms.
+The [regular closure test of C516](../claims/Yin_C_A0516_v1.md#decision-reviewed-regular-logarithms) compares both logarithmic tails on actual graph systems, without any integer rank hypothesis.
+For finite edges [C515](../claims/Yin_C_A0515_v1.md#decision-reviewed-finite-edge-logarithms) transfers complex determinant class across both kinds of graph cuts.
+The finite dimension of the edge algebra enters the choice of a critical subspace and the finite covering of the remaining directions.
+For infinite edges test whether the same estimates require uniformity in the edge projections.
+
 For [A0006 v2](../tasks/Yin_T_A0006_v2.md#contract), [S23](Yin_S_A0023.md#route) tests the new rational eigenvalue and the resampling estimate against finite and infinite random components.
 The [eigenvalue of C465](../claims/Yin_C_A0465_v1.md#decision-reviewed-rational-eigenvalue) has integer multiplicity and therefore gives no violation of A0001 on its own.
 A bounded-coefficient example with persistent loss of rank would return to the marked convergence and kernel questions below.

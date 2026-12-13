@@ -51,6 +51,16 @@ For relations divisible by \(q\), regularization at \(\exp(-q)\) detects diverge
 The [matching estimate of C512](../claims/Yin_C_A0512_v1.md#decision-reviewed-matching-bounds) gives a positive result using the alternating sums on the quotient graph.
 In particular the integral lower bound of one survives for some lamp matrices whose specialization at one vanishes.
 Test which configurations of cycles with zero alternating sum survive the phase comparison.
+
+## Locally indicable groups
+
+For an extension with locally indicable quotient the [induction of C513](../claims/Yin_C_A0513_v1.md#decision-reviewed-indicable-logarithms) applies when the coefficient division closure is a division ring and injective square matrices over the coefficient group satisfy determinant class.
+For locally indicable groups themselves, [C514](../claims/Yin_C_A0514_v1.md#decision-reviewed-uniform-indicable) gives a uniform lower bound for each fixed complex template, and a computable lower bound depending on size, coefficient norm and a bounded index for integral inputs.
+This treats the two parts of the A0006 contract in that class.
+The search proves termination without controlling its running time.
+For bi-ordered groups [C517](../claims/Yin_C_A0517_v1.md#decision-reviewed-ordered-reduction) gives an arithmetic lower bound for the leading coefficient of the Dieudonné determinant.
+Its comparison with the analytic determinant requires the two specified support conditions.
+Test whether taking leading terms of the pivots at a cyclic character, as in C514, can remove them.
 The [lamp estimate](../claims/Yin_C_A0468_v1.md#decision-reviewed-lamp-comparison) gives positive ordinary determinant whenever a single indicated quotient has positive ordinary determinant.
 
 ## Next step and decision conditions

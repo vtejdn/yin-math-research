@@ -384,7 +384,7 @@ This proves both assertions including for infinite graphs.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-finite-edge-logarithms)
 
 ## Assessment history
 
@@ -410,3 +410,27 @@ This proves both assertions including for infinite graphs.
 | dependency | [C496](Yin_C_A0496_v1.md#detecting-the-field-from-ranks) | Descent by reduced bases of spaces of equations, independent of the integer rank hypothesis in that application. |
 | dependency | [The26b](../audits/literature/The26b/Yin_U002.md#residue-fields-of-finite-type-algebras) | Finite residue extension for the proper ideal in (11). |
 | support | [Ued08](../audits/literature/Ued08/Yin_U001.md#ued08-u001) | Attribution for the amplified model checked by normal forms in C398. |
+
+### Decision reviewed-finite-edge-logarithms
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T23:38 |
+| status | proved |
+| reason | Subordination gives the logarithmic comparison over the finite edge algebra. The critical projections split the kernel loss, and the compression inequalities and convexity on the remaining rays bound the residual logarithm. The graph reductions respect the field conditions. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Determinant class on graphs with finite edges and the joint transfer with coefficient invariance over a common field. |
+| argument | [Argument](#argument) | Equations (2)–(11), the projection inequalities and ray estimates, and the reductions for amalgams and HNN extensions. |
+| dependency | [C7 v13](Yin_C_A0007_v13.md#free-vertex-projections-with-a-common-kernel-of-full-expected-support) | Join of free projections with full expected support, for (2). |
+| dependency | [BBL21](../audits/literature/BBL21/Yin_U001.md#upper-half-plane-subordination-without-a-kernel-hypothesis) | Interior identity (3.7) for expectation onto the generated algebra, used before (4). |
+| dependency | [FK52](../audits/literature/FK52/Yin_U001.md#bounded-multiplicativity-and-the-finite-tracial-adaptation) | Traced derivative, Schur elimination and bounded determinant multiplicativity on the injective corner in (7). |
+| dependency | [C398](Yin_C_A0398_v1.md#factoring-a-matrix-across-a-cut) | Word splitting and two-row reduction on bounded generating rings. |
+| dependency | [C398, HNN model](Yin_C_A0398_v1.md#the-two-hnn-corners) | Freeness with the two diagonal edge copies and the orientation of the stable letter. |
+| dependency | [C399 v3](Yin_C_A0399_v3.md#classes-and-tree-actions) | Graph normal form and the embedded finite subgraphs. |
+| dependency | [C128](Yin_C_A0128_v1.md#interpolation-on-the-coordinate-ring) | Complex Zariski closedness of each rank sublevel in (11). |
+| dependency | [C496](Yin_C_A0496_v1.md#detecting-the-field-from-ranks) | Descent by reduced bases of spaces of equations, independent of the integer rank hypothesis in that application. |
+| dependency | [The26b](../audits/literature/The26b/Yin_U002.md#residue-fields-of-finite-type-algebras) | Finite residue extension for the proper ideal in (11). |
+| support | [Ued08](../audits/literature/Ued08/Yin_U001.md#ued08-u001) | Attribution for the amplified model checked by normal forms in C398. |
+| review | [Independent finding R458](../audits/reviews/Yin_R_A0458_v1.md#finding) | Both versions of the transfer, all spectral and field steps, and the reduction for amalgams, HNN extensions and arbitrary graphs. |

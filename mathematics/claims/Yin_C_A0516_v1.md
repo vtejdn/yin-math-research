@@ -218,7 +218,7 @@ The cases of zero or one nontrivial factor in these last assertions are immediat
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-regular-logarithms)
 
 ## Assessment history
 
@@ -243,3 +243,26 @@ The cases of zero or one nontrivial factor in these last assertions are immediat
 | dependency | [C7 v10](Yin_C_A0007_v10.md#scalars-in-the-division-closure-on-a-sofic-group) | The fixed field of automorphisms over a subfield of the complex numbers, independent of soficity. |
 | support | [C347 v3](Yin_C_A0347_v3.md#an-actual-linear-system-and-its-spectral-comparison) | Earlier comparison at zero for a Schur system with unique auxiliary coordinates. |
 | support | [C352](Yin_C_A0352_v1.md#one-lower-bound-for-all-scalar-multiples) | Multiplication matrices in a number field, used here over general characteristic zero fields without its integral lower bound. |
+
+### Decision reviewed-regular-logarithms
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T23:38 |
+| status | proved |
+| reason | Both coordinate compressions of the graph preserve the relevant supports and are bounded by finite group-ring systems. This controls the positive and negative logarithms and permits scalar extension. The free product criterion requires the common field. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Spectral estimates (1) at all positive thresholds, equivalence for the actual regular closure, scalar extension and the graph and free product assertions. |
+| argument | [Argument](#argument) | Affiliated graph images, Gram compressions with their exact kernels, both logarithmic integrals, field extension and the joint rank field. |
+| dependency | [C158 v2](Yin_C_A0158_v2.md#coordinate-projections-of-finite-systems) | Equations for a relative inverse on affiliated columns, allowing auxiliary kernels. |
+| dependency | [C399 v4](Yin_C_A0399_v4.md#dimension-groups-for-regular-closures) | Finite systems over the initial unital star subring for (3). |
+| dependency | [JZ19](../audits/literature/JZ19/Yin_U001.md#regular-closure-definitions) | Relative inverses, their iteration and the matrix regularity needed for the third condition. |
+| dependency | [HS07](../audits/literature/HS07/Yin_U001.md#affiliated-logarithms) | Ring property of the logarithmic class for finite tracial algebras and finite matrices. |
+| dependency | [C515](Yin_C_A0515_v1.md#argument) | Finite-edge transfer of the two properties and the per-automorphism idempotent calculation for free products. |
+| dependency | [C496](Yin_C_A0496_v1.md#decision-reviewed-coordinate-fields) | Coordinate fields for torsion-free groups with integer complex ranks, rank-preserving automorphisms and scalar intersection for ICC groups. |
+| dependency | [C7 v10](Yin_C_A0007_v10.md#scalars-in-the-division-closure-on-a-sofic-group) | The fixed field of automorphisms over a subfield of the complex numbers, independent of soficity. |
+| support | [C347 v3](Yin_C_A0347_v3.md#an-actual-linear-system-and-its-spectral-comparison) | Earlier comparison at zero for a Schur system with unique auxiliary coordinates. |
+| support | [C352](Yin_C_A0352_v1.md#one-lower-bound-for-all-scalar-multiples) | Multiplication matrices in a number field, used here over general characteristic zero fields without its integral lower bound. |
+| review | [Independent finding R459](../audits/reviews/Yin_R_A0459_v1.md#finding) | The spectral bounds, all four conditions, and the field assertions and applications with their individual hypotheses. |

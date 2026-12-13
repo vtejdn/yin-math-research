@@ -328,7 +328,7 @@ No assertion about the priority of these results is intended.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-uniform-indicable)
 
 ## Assessment history
 
@@ -354,3 +354,27 @@ No assertion about the priority of these results is intended.
 | dependency | [C468](Yin_C_A0468_v1.md#a-local-logarithmic-comparison) | Subharmonicity of the regularized logarithm used to compare the values on circles. |
 | dependency | [Hun74](../literature/pdf/Hun74.pdf#page=102) | Finitely generated abelian groups in the word tests and in the approximation of an ordered image by a cyclic character. |
 | dependency | [Luc22](../audits/literature/Luc22/Yin_U001.md#transfers-and-finite-group-calculations) | Finite-index transfer with the coset trace normalization. |
+
+### Decision reviewed-uniform-indicable
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T23:38 |
+| status | proved |
+| reason | Maximality identifies the compact tables. Finite support comparisons in any limiting order can be made in a cyclic quotient. The radial lower bound then only charges leading terms of lower complexity, yielding finite trees and the terminating rational search. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | All three parts, the complex template bound, the computable integral bound and the finite decision tables. |
+| argument | [Argument](#argument) | Whole proof including (3)–(8), the compact division tables, the order comparisons for all pairs and the finite search. |
+| dependency | [C513](Yin_C_A0513_v1.md#statement) | Individual logarithms at all complex scales, clearing, the division property, minimal trees, strict and weak bounds for homogeneous terms, and the final rank minor. |
+| dependency | [JZLA20 on maximality](../audits/literature/JZLA20/Yin_U001.md#universality) | Theorem 8.1 over a locally indicable group, using the [Hughes-free analytic division ring](../audits/literature/JZLA20/Yin_U001.md#atiyah-proof) of Corollary 6.3. |
+| dependency | [JZLA20 on trees](../audits/literature/JZLA20/Yin_U001.md#rational-complexity) | Lemmas 4.1 and 4.3 and Theorem 4.4 for pruning and normalization, and [Proposition 5.1](../audits/literature/JZLA20/Yin_U001.md#key-induction) in the cyclic comparison. |
+| dependency | [C447](Yin_C_A0447_v1.md#word-tests-and-traces) | Moment upper approximations to nullity, finite word tests and the recognition of emptiness by covering with forbidden cylinders. |
+| dependency | [C12](Yin_C_A0012_v1.md#rational-expressions-and-explicit-polynomial-schur-realizations) | Determination of expression ranks by group-ring ranks when all inversions are actual. |
+| dependency | [C158](Yin_C_A0158_v3.md#subgroup-and-cyclic-coordinates) | Actual coset independence and common left denominators, with the box count given here for free abelian quotients. |
+| dependency | [HS07](../audits/literature/HS07/Yin_U001.md#affiliated-logarithms) | Multiplicativity and unit condition in the logarithmic ring. |
+| dependency | [C468](Yin_C_A0468_v1.md#a-local-logarithmic-comparison) | Subharmonicity of the regularized logarithm used to compare the values on circles. |
+| dependency | [Hun74](../literature/pdf/Hun74.pdf#page=102) | Finitely generated abelian groups in the word tests and in the approximation of an ordered image by a cyclic character. |
+| dependency | [Luc22](../audits/literature/Luc22/Yin_U001.md#transfers-and-finite-group-calculations) | Finite-index transfer with the coset trace normalization. |
+| review | [Independent finding R457](../audits/reviews/Yin_R_A0457_v1.md#finding) | All three parts and the finite proof search, including the distinction between the algorithm and any estimate on its running time. |

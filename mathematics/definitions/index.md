@@ -330,6 +330,11 @@ The [finite intervals of a cyclic extension](../claims/Yin_C_A0509_v1.md#stateme
 The [distance to integral coefficients](../claims/Yin_C_A0510_v1.md#statement) uses the supremum of the individual distances to integers.
 The [noncanonical trace example](../claims/Yin_C_A0511_v1.md#statement) distinguishes the trace of a representation from the regular group trace.
 The [alternating sums along cycles](../claims/Yin_C_A0512_v1.md#statement) use a graph over the original group and a graph over its quotient.
+The [logarithmic ring](../claims/Yin_C_A0513_v1.md#the-logarithmic-ring-and-a-polynomial-at-height-zero) uses integrability of the positive part for affiliated operators.
+The [sign assignments for degrees](../claims/Yin_C_A0514_v1.md#orders-of-the-degrees) allow arbitrary total orders on a finite-rank abelian image.
+The [logarithmic comparison over an edge](../claims/Yin_C_A0515_v1.md#the-logarithm-of-a-free-sum) uses a finite-dimensional algebra and its inherited trace.
+The [two tails of a regular expression](../claims/Yin_C_A0516_v1.md#statement) are measured on positive singular values without rank completion.
+The [Malcev–Neumann and Dieudonné determinant conventions](../claims/Yin_C_A0517_v1.md#statement) specify the leading coefficient used for reduction at a valuation.
 
 ### Sparse complexes and formal matrix localization
 

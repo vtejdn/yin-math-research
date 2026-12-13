@@ -81,6 +81,9 @@ Even its exponentially close dyadic approximants miss the required rank distance
 A rank distance strictly below the trace of the projection would suffice, but equality holds throughout the specified class of overgroups.
 The [integral span calculation in C502](../claims/Yin_C_A0502_v1.md#decision-reviewed-integral-list) also supplies a numerical list independent of the complex input.
 The [application to A0003](../claims/Yin_C_A0503_v1.md#decision-reviewed-word-problem-recovery) belongs to S13.
+The [two graph comparisons in C516](../claims/Yin_C_A0516_v1.md#decision-reviewed-regular-logarithms) pass individual integral determinant class on one group to all coefficients algebraic over the scalar intersection of its rational regular closure.
+For distinct factors in a free product the exact criterion there uses the common field.
+The [reduction at a valuation in C517](../claims/Yin_C_A0517_v1.md#decision-reviewed-ordered-reduction) gives algebraic-integral eigenvalues on virtually bi-orderable groups independently of the original determinant bound.
 Test restrictions on this common field and the cost of generating its elements by actual rational expressions.
 Both the determinant and the algebraic rank questions are open here.
 The remit for A0001, A0004 and A0005 here concerns this coefficient implication and its direct consequences.
