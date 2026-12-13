@@ -403,6 +403,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0423](Yin_R_A0423_v1.md#finding) | The finite-ball determinant test for a free quotient in C481 | [v1](Yin_R_A0423_v1.md) |
 | [Yin_R_A0424](Yin_R_A0424_v1.md#fixed-word-matrix-finding) | A fixed word matrix for the positive singular values of linear circuits in C482 | [v1](Yin_R_A0424_v1.md) |
 | [Yin_R_A0425](Yin_R_A0425_v1.md#finding) | Nielsen transformations, finite detection and the determinant quotient in C483 | [v1](Yin_R_A0425_v1.md) |
+| [Yin_R_A0426](Yin_R_A0426_v1.md#finding) | Bounded color multiplicities and diagonal expander components in C484 | [v1](Yin_R_A0426_v1.md) |
+| [Yin_R_A0427](Yin_R_A0427_v1.md#finding) | Circuit cancellations and the support of sums of local averages in C485 | [v1](Yin_R_A0427_v1.md) |
+| [Yin_R_A0428](Yin_R_A0428_v1.md#finding) | Large intersections among coordinate cells in Nielsen models in C486 | [v1](Yin_R_A0428_v1.md) |
+| [Yin_R_A0429](Yin_R_A0429_v1.md#finding) | Coordinate kernels in finite-index subgroups of Nielsen groups in C487 | [v1](Yin_R_A0429_v1.md) |
+| [Yin_R_A0430](Yin_R_A0430_v1.md#transcendental-rank-finding) | The companion pencil and the parallel integer linear forms in C488 | [v1](Yin_R_A0430_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
