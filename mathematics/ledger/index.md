@@ -101,6 +101,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_L_A0094](Yin_L_A0094_v2.md#scope-of-the-correction) | Semifir comparison, inverse layers and amenable spectral connectedness, with the corrected countability reduction | [v1](Yin_L_A0094_v1.md), [v2](Yin_L_A0094_v2.md) |
 | [Yin_L_A0095](Yin_L_A0095_v1.md) | Amenable F0003-F0004 closure boundaries, quasi-idempotent barriers, and formal noncommutative rational series | [v1](Yin_L_A0095_v1.md) |
 | [Yin_L_A0096](Yin_L_A0096_v1.md) | Right-commutator output-rank spectrum and Schatten-compact ideal relaxations | [v1](Yin_L_A0096_v1.md) |
+| [Yin_L_A0097](Yin_L_A0097_v1.md) | Multiplicative-unitary coactions, vacuum-translate commutator fibers, normal Fredholm-module integrality, and bounded-torsion Sylvester inner ranks | [v1](Yin_L_A0097_v1.md) |
 | [Yin_L_F0001](Yin_L_F0001_v1.md) | Original normal polynomial-domain contract comparison | [v1](Yin_L_F0001_v1.md) |
 | [Yin_L_F0002](Yin_L_F0002_v1.md) | Bounded Linearization: Exploratory Evidence | [v1](Yin_L_F0002_v1.md) |
 | [Yin_L_F0003](Yin_L_F0003_v1.md) | Boundedness after the Affiliated Main Theorem | [v1](Yin_L_F0003_v1.md) |
