@@ -356,7 +356,7 @@ The sign of (3) for all pencils of C467 remains open.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-finite-ball-test)
 
 ## Assessment history
 
@@ -381,3 +381,26 @@ The sign of (3) for all pencils of C467 remains open.
 | dependency | [FK52](../audits/literature/FK52/Yin_U001.md#bounded-multiplicativity-and-the-finite-tracial-adaptation) | Multiplicativity for the Schur comparison. |
 | dependency | [HS07](../audits/literature/HS07/Yin_U001.md#bounded-triangular-factorization) | Triangular factors with the inherited corner traces. |
 | dependency | [ES05](../audits/literature/ES05/Yin_U001.md#es05-u001) | Nonnegativity over the free subgroup in the first example. |
+
+### Decision reviewed-finite-ball-test
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T19:35 |
+| status | proved |
+| reason | The two tree decompositions give the trace limit and both monotonicities. Keeping the kernel term yields the signed test in every size and the pencil reduction, including a uniform loss proportional to nullity. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Both monotonicities, (1)–(4), the nullity formula (7), the allowed loss and the failures of changing the order of limits. |
+| argument | [Argument](#argument) | Walk counts, control near the cut, growth and inverse comparisons, central restriction, chains and the two finite tree calculations. |
+| dependency | [C467](Yin_C_A0467_v1.md#decision-reviewed-explicit-extension) | Group and free action, fixed central involution, residual finiteness of the free group and the role of the nonsofic example. |
+| dependency | [C470](Yin_C_A0470_v1.md#decision-reviewed-central-projection) | The normalized central test for both groups and the determinant bound on the kernel summand. |
+| dependency | [C408, (8)](Yin_C_A0408_v1.md#the-smallest-maximizing-projection) | Unrestricted projection formula applied before the central cut. |
+| dependency | [C408, suffix equations](Yin_C_A0408_v1.md#all-matrices-and-the-two-closures) | Integral linearization in the positive free generators. |
+| dependency | [C474](Yin_C_A0474_v1.md#a-chain-with-bounded-kernel-dimension) | Positive diagonal chain and bounded nullity at growing size. |
+| dependency | [C347](Yin_C_A0347_v7.md#pseudodeterminants-under-a-change-of-metric) | Change of the logarithm on complementary projections under elimination. |
+| dependency | [FK52](../audits/literature/FK52/Yin_U001.md#bounded-multiplicativity-and-the-finite-tracial-adaptation) | Multiplicativity for the Schur comparison. |
+| dependency | [HS07](../audits/literature/HS07/Yin_U001.md#bounded-triangular-factorization) | Triangular factors with the inherited corner traces. |
+| dependency | [ES05](../audits/literature/ES05/Yin_U001.md#es05-u001) | Nonnegativity over the free subgroup in the first example. |
+| review | [Independent finding R423](../audits/reviews/Yin_R_A0423_v1.md#finding) | Full proof including the distinct Cayley tree conventions, the kernel formula, both counterexamples and the restricted source comparisons. |
