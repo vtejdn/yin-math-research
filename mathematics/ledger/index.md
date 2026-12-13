@@ -105,6 +105,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_L_A0098](Yin_L_A0098_v1.md) | Chen's cyclic shifts with coefficients of small determinant, a random exponent, period comparison and reduction for group extensions | [v1](Yin_L_A0098_v1.md) |
 | [Yin_L_A0099](Yin_L_A0099_v1.md) | Commuting translates and unused characters in two group-ring determinant tests | [v1](Yin_L_A0099_v1.md) |
 | [Yin_L_A0100](Yin_L_A0100_v1.md) | Limits on encoding small rational eigenvalues by integral group-ring matrices | [v1](Yin_L_A0100_v1.md) |
+| [Yin_L_A0101](Yin_L_A0101_v1.md) | Layered permutation models for testing a word in sofic quotients | [v1](Yin_L_A0101_v1.md) |
+| [Yin_L_A0102](Yin_L_A0102_v1.md) | Reducing the number of coordinates in simultaneous prime factorizations | [v1](Yin_L_A0102_v1.md) |
 | [Yin_L_F0001](Yin_L_F0001_v1.md) | Original normal polynomial-domain contract comparison | [v1](Yin_L_F0001_v1.md) |
 | [Yin_L_F0002](Yin_L_F0002_v1.md) | Bounded Linearization: Exploratory Evidence | [v1](Yin_L_F0002_v1.md) |
 | [Yin_L_F0003](Yin_L_F0003_v1.md) | Boundedness after the Affiliated Main Theorem | [v1](Yin_L_F0003_v1.md) |

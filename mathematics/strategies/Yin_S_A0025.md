@@ -43,6 +43,11 @@ The finite matrix units used in the scalar construction are unavailable by the s
 
 ## Next step and decision conditions
 
+The [triangular calculation of L102](../ledger/Yin_L_A0102_v1.md#a-triangular-choice-of-the-desired-output) eliminates all but one of the target coordinates at an acceptable logarithmic cost, leaving the prime pivots.
+The [interval count](../ledger/Yin_L_A0102_v1.md#a-limitation-of-triangular-submatrices) rules out a fixed-size remainder by selection of a triangular minor in the original basis.
+The [link count](../ledger/Yin_L_A0102_v1.md#a-common-right-factor-for-the-marked-line-blocks) also limits a specific way of sharing inputs in the marked-line construction.
+Both are exploratory restrictions on the method.
+
 With a triangular Schur complement one can prescribe an integral superdiagonal for the output block, leaving its determinant unchanged when the diagonal is fixed.
 Check how many unit pivots are obtained and how much the remaining coefficients grow.
 For a fixed-size counterexample to the logarithmic bound it suffices to spend a logarithmic coefficient cost of smaller order than the total negative logarithm, after all pivot contributions.

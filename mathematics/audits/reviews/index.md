@@ -400,6 +400,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0420](Yin_R_A0420_v1.md#scalar-determinant-loss) | Polynomial determinant loss for invertible integral scalars in C478 | [v1](Yin_R_A0420_v1.md) |
 | [Yin_R_A0421](Yin_R_A0421_v1.md#modular-factorizations) | Two modular factorizations on torsion-free groups in C479 | [v1](Yin_R_A0421_v1.md) |
 | [Yin_R_A0422](Yin_R_A0422_v1.md#torsion-free-polynomial-loss) | Torsion-free polynomial loss per coordinate and a reducing eigenspace in C480 | [v1](Yin_R_A0422_v1.md) |
+| [Yin_R_A0423](Yin_R_A0423_v1.md#finding) | The finite-ball determinant test for a free quotient in C481 | [v1](Yin_R_A0423_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
