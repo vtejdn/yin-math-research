@@ -390,6 +390,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0410](Yin_R_A0410_v1.md#finding) | Finite tests, quotient radicals and word problem degrees in C466 | [v1](Yin_R_A0410_v1.md) |
 | [Yin_R_A0411](Yin_R_A0411_v1.md#kernel-determinants-and-arithmetic) | Kernel determinants and arithmetic consequences of the integral bound in C469 | [v1](Yin_R_A0411_v1.md) |
 | [Yin_R_A0412](Yin_R_A0412_v1.md#finding) | The negative central summand of the nonsofic extension in C470 | [v1](Yin_R_A0412_v1.md) |
+| [Yin_R_A0413](Yin_R_A0413_v1.md#finding) | Simultaneous algebraic approximation over all embeddings in C472 | [v1](Yin_R_A0413_v1.md) |
+| [Yin_R_A0414](Yin_R_A0414_v1.md#finding) | Coset coefficients of modular defects and the stable finiteness tests in C473 | [v1](Yin_R_A0414_v1.md) |
+| [Yin_R_A0415](Yin_R_A0415_v1.md#finding) | Schur realizations and closure under division of reverse defects in C474 | [v1](Yin_R_A0415_v1.md) |
+| [Yin_R_A0416](Yin_R_A0416_v1.md#finding) | The height bound with a variable adjoint for singular matrices in C471 | [v1](Yin_R_A0416_v1.md) |
+| [Yin_R_A0417](Yin_R_A0417_v1.md#finding) | The logarithmic bound on one group and the cost of algebraic specialization in C475 | [v1](Yin_R_A0417_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
