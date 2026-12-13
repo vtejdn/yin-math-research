@@ -34,6 +34,13 @@ The [graph and extension reduction](../claims/Yin_C_A0411_v1.md#decision-reviewe
 In seeking a contradiction, separate an unbounded sequence of nilpotence indices on one fixed group from the amplification obtained by changing the group.
 None of these results forbids a single nonzero nilpotent in a torsion-free amenable group.
 
+The [exact window theorem](../claims/Yin_C_A0418_v1.md#decision-reviewed-exact-windows), independently checked in [R360](../audits/reviews/Yin_R_A0360_v1.md#exact-windows), gives finite group-ring columns with closed image the entire Hilbert kernel for amenable groups with locally bounded index of nilpotence.
+This means a finite bound on the regular closure of each finitely generated subgroup separately.
+In this regime one has common denominators and equality of closures.
+For an amenable group with one bound \(B\), the full center-valued nullity is recovered by rounding one coset calculation with relative boundary less than \(1/(nB^2)\).
+Even without the index bound, the center-valued dimensions from the regular closure are in the norm closure of the finite central sums on the torsion subgroup of the finite conjugacy subgroup.
+The next issue is whether the exact finite columns at a proposed finite index above one force a smaller index, or a zero product with additional detectable structure.
+
 The [central scalar test](../claims/Yin_C_A0403_v1.md#decision-reviewed-cyclic-tests), independently reviewed in [R345](../audits/reviews/Yin_R_A0345_v1.md#cyclic-tests), uses an actual group-ring input and an absolutely summable resolvent for any finite zero product.
 In (3) the limiting crossing rank per height equals twice the smaller support trace of the two positive inputs.
 It is enough to prevent this strictly positive growth for the indicated orthogonal pair over a wreath product with one central variable.

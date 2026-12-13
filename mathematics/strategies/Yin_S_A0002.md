@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test which actions force agreement without a denominator bound, and seek descent of finite-extension denominators to one in the simultaneous localization. |
+| priority | Test subgroup descent by actions with finite returns, and seek descent of finite-extension denominators to one in the simultaneous localization. |
 
 ## Current allocation
 
@@ -51,6 +51,19 @@ It gives (6) there for vertices of finite denominator in the stated classes even
 For graphs of torsion-free amenable and locally indicable groups, and the operations in (7) there, any failure of integer ranks already produces a scalar zero product of nonzero elements in an amenable subgroup.
 This implication requires no denominator assumption.
 The remaining amenable problem belongs to [the scalar investigation](Yin_S_A0010.md#route).
+
+The [rank closure comparison](../claims/Yin_C_A0417_v1.md#decision-reviewed-rank-filtrations), independently checked in [R359](../audits/reviews/Yin_R_A0359_v1.md#rank-filtrations), removes denominator hypotheses from the filtration arguments for graphs, amenable actions and the relative class \(\mathcal A\).
+The expectation of the intersection of two copies gives a closest projection for the rank distance.
+This replaces a continuity hypothesis on expected supports.
+Rank closedness at each edge suffices to obtain the original localization and the exact sum of rank groups, including vertices with no finite denominator.
+For an amenable action the [exact window theorem](../claims/Yin_C_A0418_v1.md#decision-reviewed-exact-windows) and [R360](../audits/reviews/Yin_R_A0360_v1.md#exact-windows) allow a separate return to the original regular closure if each finitely generated subgroup has bounded nilpotence index.
+
+The [operator coefficient comparison](../claims/Yin_C_A0421_v1.md#decision-reviewed-crossed-product-filtrations), independently checked in [R363](../audits/reviews/Yin_R_A0363_v1.md#crossed-product-filtrations), extends the two graph arguments to tracial crossed products.
+A measurable cocycle to a countable member of \(\mathcal A\) that restricts to a fixed injection on an edge group suffices for equality of filtrations at that incidence.
+This allows nonabelian targets and in particular measure free factors in the stated class.
+For virtually finitely generated abelian edges the [divided difference test](../claims/Yin_C_A0419_v1.md#decision-reviewed-divided-differences) and [R361](../audits/reviews/Yin_R_A0361_v1.md#divided-differences) also allow the tracial representation families in (2) there.
+These tests impose conditions on each embedding of the edge group.
+For a weaker condition, investigate whether a finite-measure set in an infinite measure action can replace a finite coset window when almost every subgroup orbit visits the set only finitely often.
 
 For a free quotient the [simultaneous optimizer](../claims/Yin_C_A0408_v1.md#decision-reviewed-simultaneous-ranks), independently reviewed in [R350](../audits/reviews/Yin_R_A0350_v1.md#simultaneous-ranks), gives the exact expected kernel support over the normal subgroup when its dimensions in the fixed center have a common grid.
 The [nilpotence theorem](../claims/Yin_C_A0409_v1.md#decision-reviewed-nilpotence-index) and [R351](../audits/reviews/Yin_R_A0351_v1.md#nilpotence-index) identify the optimal bound on the individual denominators with the supremal nilpotence index upstairs.

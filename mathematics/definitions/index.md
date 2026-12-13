@@ -268,6 +268,16 @@ The [normalized block ranks](../claims/Yin_C_A0412_v1.md#a-test-on-matrices-over
 The [unitary representation test](../claims/Yin_C_A0412_v1.md#finite-dimensional-unitary-representations) distinguishes the subgroup of finite conjugacy classes, its torsion subgroup and the common kernel of finite-dimensional unitary representations.
 The [word length bound](../claims/Yin_C_A0406_v2.md#a-bound-using-only-invariant-central-cuts) tests invariant cuts, while the [disjoint translates](../claims/Yin_C_A0406_v2.md#descent-on-the-original-group) use the full center.
 
+### Rank closures, actions and central dimensions
+
+The [rank closure and the equality of filtrations](../claims/Yin_C_A0417_v1.md#comparing-two-projection-lattices) use the rank of the difference and the largest maximizing projections at each parameter.
+The [outer bimodule distance](../claims/Yin_C_A0417_v1.md#an-equalizer-in-the-rank-metric) uses compression on both sides, with the [convention of Thom, §2](../literature/pdf/Tho08c--arxiv-v1.pdf#page=2).
+An [exact window](../claims/Yin_C_A0418_v1.md#passing-from-enlarged-stabilizers-to-the-original-ones) refers to closed spans after right translation.
+The [finite conjugacy center and the two indices](../claims/Yin_C_A0418_v1.md#conventions) enter the [central rank space](../claims/Yin_C_A0420_v1.md#central-ranks-and-points), which uses Boolean homomorphisms on the central projections of the regular closure.
+The [operator Loewner matrices](../claims/Yin_C_A0419_v1.md#families-of-representations) use pairwise distinct circle points and an unnormalized tracial rank, extending the [finite-dimensional convention](../literature/pdf/MA06.pdf#page=2).
+The [coefficient and ambient crossed products](../claims/Yin_C_A0421_v1.md#rings-inside-finite-tracial-algebras) use different closures even for all affiliated coefficients.
+The [measurable cocycle condition](../claims/Yin_C_A0421_v1.md#the-subgroup-test) includes the case of a [measure free factor in the sense of Gaboriau, Definition 3.1](../literature/pdf/Gab05--arxiv-v2.pdf#page=10) in the stated class.
+
 ### Marked groups and ordered pencils
 
 The [marked space and the single orbit](../claims/Yin_C_A0413_v1.md#two-elements-of-a-finitely-presented-group) use all word equalities and inequalities, and [the spectral tests](../claims/Yin_C_A0413_v1.md#the-spectral-test) use unnormalized moments.

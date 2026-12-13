@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test central block comparisons and rationality of subgroup coefficients by varying an integer cocycle in a probability-preserving action. |
+| priority | Decide whether a central rank cut invisible to unitary twists can separate two specializations on all group-ring matrices, including when finite denominators are available only pointwise. |
 
 ## Current allocation
 
@@ -29,6 +29,18 @@ In a torsion-free failure with finite denominator, some subgroup of finite index
 This excludes residually finite groups and groups with all nonidentity conjugacy classes infinite under the denominator hypothesis.
 For an amenable quotient, failure at a normal subgroup of finite denominator persists even if the overgroup has no common denominator.
 Test the remaining comparison on two copies using the diagonal inclusion, keeping track of which central projections an actual rank estimate can detect.
+
+The [central spectral projections and separation criterion](../claims/Yin_C_A0420_v1.md#decision-reviewed-central-rank-tests), independently checked in [R362](../audits/reviews/Yin_R_A0362_v1.md#central-rank-tests), now require only bounded nilpotence index in the regular closure for a finitely generated group.
+If that bound is \(B\), a multiplier supported on the ball of radius \(B-1\) achieves the maximal allowed rank simultaneously on every central cut.
+An obstruction is a pair of different points in the space of central projections with the inequalities (5) there for every finite list.
+A limiting probability measure could lose the positive mass at the second point.
+Test whether this comparison can persist for two twists of the same central extension after passing to a common quotient.
+
+The [divided difference test](../claims/Yin_C_A0419_v1.md#decision-reviewed-divided-differences) and [R361](../audits/reviews/Yin_R_A0361_v1.md#divided-differences) give a separate obstruction at an infinite-order element of finite conjugacy class.
+A nonzero coefficient of a center-valued rank there rules out any unitary family in its centralizer satisfying (2) with a nonzero exponent.
+An integer cocycle in a probability-preserving action that restricts to that exponent suffices, even without moment estimates.
+For a finitely generated free abelian subgroup, enough such characters force the actual intersection in the rank closure to be its ordinary rational function field.
+For the remaining central cases the existence of the families is the missing hypothesis.
 
 The [tree defect theorem](../claims/Yin_C_A0404_v1.md#decision-reviewed-one-tree-defect), independently checked in [R346](../audits/reviews/Yin_R_A0346_v1.md#one-tree-defect), proves that the two bounded fraction defects have the same rank for the rooted tree of any free basis.
 Checking one suffices for a finite free basis.

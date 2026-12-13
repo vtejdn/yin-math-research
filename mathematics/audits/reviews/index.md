@@ -340,6 +340,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0356](Yin_R_A0356_v1.md#fixed-word-problem) | Independent review of the fixed word problem for the torsion-free Atiyah conjecture | [v1](Yin_R_A0356_v1.md) |
 | [Yin_R_A0357](Yin_R_A0357_v1.md#one-dimensional-edge) | Independent review of three-term pencils with a one-dimensional edge defect | [v1](Yin_R_A0357_v1.md) |
 | [Yin_R_A0358](Yin_R_A0358_v1.md#ordered-products) | Independent review of ordered products at two or more kernel coordinates | [v1](Yin_R_A0358_v1.md) |
+| [Yin_R_A0359](Yin_R_A0359_v1.md#rank-filtrations) | Independent review of filtrations and subgroup comparisons in the rank closure | [v1](Yin_R_A0359_v1.md) |
+| [Yin_R_A0360](Yin_R_A0360_v1.md#exact-windows) | Independent review of exact windows and center-valued ranks for amenable actions | [v1](Yin_R_A0360_v1.md) |
+| [Yin_R_A0361](Yin_R_A0361_v1.md#divided-differences) | Independent review of divided differences and cocycle tests for subgroup coefficients | [v1](Yin_R_A0361_v1.md) |
+| [Yin_R_A0362](Yin_R_A0362_v1.md#central-rank-tests) | Independent review of central projections and simultaneous ranks at bounded nilpotence index | [v1](Yin_R_A0362_v1.md) |
+| [Yin_R_A0363](Yin_R_A0363_v1.md#crossed-product-filtrations) | Independent review of filtrations in crossed products and the subgroup test by measurable cocycles | [v1](Yin_R_A0363_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
