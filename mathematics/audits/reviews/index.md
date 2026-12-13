@@ -383,6 +383,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0403](Yin_R_A0403_v1.md#uniform-nullities) | Independent review of the injective determinant comparison and uniform rates from individual nullity computations. | [v1](Yin_R_A0403_v1.md) |
 | [Yin_R_A0404](Yin_R_A0404_v1.md#c462-and-a0006-completion-finding) | Independent full-chain completion review of C462, Ope26a, Ope26b, and the negative resolution of Task A0006 | [v1](Yin_R_A0404_v1.md) |
 | [Yin_R_A0405](Yin_R_A0405_v1.md#finding) | Independent review of the finite HNN presentation, characteristic-three graph input and determinant of two thirds in C463 | [v1](Yin_R_A0405_v1.md) |
+| [Yin_R_A0406](Yin_R_A0406_v1.md#finding) | Modular comparison of projections and a witness on the incidence group in C464 | [v1](Yin_R_A0406_v1.md) |
+| [Yin_R_A0407](Yin_R_A0407_v1.md#finding) | The rational eigenvalue and the prime-power determinants on torsion-free groups in C465 | [v1](Yin_R_A0407_v1.md) |
+| [Yin_R_A0408](Yin_R_A0408_v1.md#finding) | The LEF kernel, the hyperlinear nonsofic extension and the monomial models in C467 | [v1](Yin_R_A0408_v1.md) |
+| [Yin_R_A0409](Yin_R_A0409_v1.md#lamp-comparison) | Resampling, the lamp comparison and its spectral consequences in C468 | [v1](Yin_R_A0409_v1.md) |
+| [Yin_R_A0410](Yin_R_A0410_v1.md#finding) | Finite tests, quotient radicals and word problem degrees in C466 | [v1](Yin_R_A0410_v1.md) |
+| [Yin_R_A0411](Yin_R_A0411_v1.md#kernel-determinants-and-arithmetic) | Kernel determinants and arithmetic consequences of the integral bound in C469 | [v1](Yin_R_A0411_v1.md) |
+| [Yin_R_A0412](Yin_R_A0412_v1.md#finding) | The negative central summand of the nonsofic extension in C470 | [v1](Yin_R_A0412_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

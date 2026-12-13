@@ -35,7 +35,7 @@ Invariance then makes \(N\) normal, and \(\tau_H\) is the pullback of the regula
 The cited separation does not impose this extra condition.
 
 <a id="finite-word-tests"></a>
-## Finite word tests
+## Finite word tests for the logarithmic integral
 
 Lemma 3.5 on p. 10 supplies decreasing rational polynomial majorants of \(f\) on any fixed interval \([0,M]\) with \(M\) a positive integer.
 The polynomials converge pointwise, including at zero.

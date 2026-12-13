@@ -103,6 +103,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_L_A0096](Yin_L_A0096_v1.md) | Right-commutator output-rank spectrum and Schatten-compact ideal relaxations | [v1](Yin_L_A0096_v1.md) |
 | [Yin_L_A0097](Yin_L_A0097_v1.md) | Multiplicative-unitary coactions, vacuum-translate commutator fibers, normal Fredholm-module integrality, and bounded-torsion Sylvester inner ranks | [v1](Yin_L_A0097_v1.md) |
 | [Yin_L_A0098](Yin_L_A0098_v1.md) | Chen's cyclic shifts with coefficients of small determinant, a random exponent, period comparison and reduction for group extensions | [v1](Yin_L_A0098_v1.md) |
+| [Yin_L_A0099](Yin_L_A0099_v1.md) | Commuting translates and unused characters in two group-ring determinant tests | [v1](Yin_L_A0099_v1.md) |
+| [Yin_L_A0100](Yin_L_A0100_v1.md) | Limits on encoding small rational eigenvalues by integral group-ring matrices | [v1](Yin_L_A0100_v1.md) |
 | [Yin_L_F0001](Yin_L_F0001_v1.md) | Original normal polynomial-domain contract comparison | [v1](Yin_L_F0001_v1.md) |
 | [Yin_L_F0002](Yin_L_F0002_v1.md) | Bounded Linearization: Exploratory Evidence | [v1](Yin_L_F0002_v1.md) |
 | [Yin_L_F0003](Yin_L_F0003_v1.md) | Boundedness after the Affiliated Main Theorem | [v1](Yin_L_F0003_v1.md) |

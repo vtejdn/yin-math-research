@@ -11,7 +11,8 @@ The [local copy](../../../literature/pdf/ES05.pdf#page=17) has 20 pages.
 The following references use that version.
 
 Theorem 5 on p. 18 establishes the determinant conjecture for sofic groups.
-For \(A\in M_n(\mathbb ZG)\) and \(G\) sofic, take \(\Delta=A^*A\).
+For a general \(B\in M_n(\mathbb ZG)\) and \(G\) sofic, pass to the finitely generated support subgroup, which is sofic and has the same trace distribution on the given matrix.
+Section 6 on p. 16 fixes a positive selfadjoint input, so use \(A=B^*B\) there and take \(\Delta=A^*A=(B^*B)^2\).
 In Proposition 6.1(b) on p. 17 the finite models \(\Delta_m=A_m^*A_m\) satisfy
 \[
   \limsup_m\frac{\log\det^*(\Delta_m)}{|V_m|}
@@ -21,7 +22,8 @@ where \(V_m\) is the model vertex set and the product in \(\det^*\) excludes zer
 Lemma 6.4 uses the absolute value of the lowest nonzero coefficient of the characteristic polynomial of the integral positive semidefinite matrix \(\Delta_m\).
 This positive integer is the product above, with empty product one.
 The normalization divides by the vertex count and leaves the matrix trace unnormalized.
-In the [kernel-removed convention](../Luc22/Yin_U001.md#luc22-kernel-removed-determinant), the right hand side is twice the integral of the logarithm over the positive singular values of \(A\), so that integral is nonnegative.
+In the [kernel-removed convention](../Luc22/Yin_U001.md#luc22-kernel-removed-determinant), the right hand side is twice the integral of the logarithm over the positive singular values of \(A\), hence four times the corresponding integral for \(B\).
+It follows that the integral for \(B\) is nonnegative.
 
 The inspection on 13 December 2026 covered the proposition, the integer product argument and the deduction of the theorem.
 It did not independently verify every approximation estimate or the cited limit arguments.
