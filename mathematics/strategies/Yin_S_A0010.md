@@ -8,7 +8,7 @@ author: Yin
 | Task | Scope |
 | --- | --- |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Resolve complex strong Atiyah on torsion-free amenable groups through its equivalence with scalar zero-divisor absence and the C*-assembly versus Mahler-determinant spectral pinch. |
-| [Yin_T_A0002_v1](../tasks/Yin_T_A0002_v1.md#contract) | Test the fixed-group complex domain assertion by triple-commutator normality, square-zero support structure, and the amenable C*-assembly quasi-idempotent barrier. |
+| [Yin_T_A0002_v2](../tasks/Yin_T_A0002_v2.md#contract) | Resolve the torsion-free amenable complex domain conjecture by triple-commutator normality, square-zero support structure, locally bounded nilpotence-index windows, and the amenable C*-assembly quasi-idempotent barrier. |
 | [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Discharge amenable Ore and rational-kernel-exhaustion criteria by excluding algebraic zero divisors and bounding bounded-closure approximations to nontrivial kernel projections. |
 
 ## Route

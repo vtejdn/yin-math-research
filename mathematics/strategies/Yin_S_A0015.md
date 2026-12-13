@@ -9,7 +9,7 @@ author: Yin
 | Task | Scope |
 | --- | --- |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Transfer complex integer ranks from the quotient to extensions with an abelian or unipotently represented kernel. |
-| [Yin_T_A0002_v1](../tasks/Yin_T_A0002_v1.md#contract) | Exclude zero products via the first nonzero homogeneous components, retaining the action even for nonsplit extensions. |
+| [Yin_T_A0002_v2](../tasks/Yin_T_A0002_v2.md#contract) | Exclude zero products on torsion-free amenable extensions via first nonzero homogeneous components, retaining the action even for nonsplit extensions. |
 | [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Establish complete deletion for the finitely generated groups where the extension argument yields a division ring. |
 
 ## Route
