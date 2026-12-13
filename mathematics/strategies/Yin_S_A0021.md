@@ -13,8 +13,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test determinant transfer between Bernoulli crossed products and finite lamp reductions, keeping the omitted-zero convention throughout. |
+| disposition | paused |
+| priority | Resume the tests below if a separate objective calls for the entropy and permanence questions for a specified action. |
 
 ## Current question and mechanism
 
@@ -37,3 +37,9 @@ Test the reverse direction using Fourier projections of a finite cyclic lamp, ke
 A converse for this comparison could transport a failure of the determinant bound.
 The [individual finiteness problem](Yin_S_A0023.md#route) requires control of an infinite logarithmic deficit.
 Defer estimation via Rokhlin entropy until a condition excluding the C463 example is available.
+
+## Scope after the determinant converse
+
+The [decision on A0007](../tasks/Yin_T_A0007_v1.md#decision-determinant-converse-fails) completes the original objective by [C495](../claims/Yin_C_A0495_v1.md#decision-reviewed-determinant-separation).
+The general determinant converse has a negative answer.
+The separate comparison for the selected actions remains open.

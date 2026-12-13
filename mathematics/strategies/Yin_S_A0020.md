@@ -13,8 +13,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test the proved field-invariance condition on the nonsofic extension and look for additional restrictions on polynomial evaluations. |
+| disposition | paused |
+| priority | Resume the tests below if a separate objective calls for further arithmetic restrictions on a specified group. |
 
 ## Current question and mechanism
 
@@ -40,3 +40,9 @@ This does not reconstruct finite permutation models.
 Next test a positive-characteristic obstruction to rank invariance by comparing ranks after scalar extension on the [nonsofic extension](Yin_S_A0022.md#route).
 A violation of field invariance there would disprove its determinant bound.
 The search for a sufficient condition under weaker hypotheses belongs to [S24](Yin_S_A0024.md#route).
+
+## Scope after the determinant converse
+
+The [decision on A0007](../tasks/Yin_T_A0007_v1.md#decision-determinant-converse-fails) completes the original objective by [C495](../claims/Yin_C_A0495_v1.md#decision-reviewed-determinant-separation).
+Arithmetic conclusions of the bound can hold on a nonsofic group.
+Work on the weaker individual determinant hypothesis continues in [S24](Yin_S_A0024.md#route).

@@ -414,7 +414,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0434](Yin_R_A0434_v1.md#finding) | Local coloring models and a finite presentation with central labels in C492 | [v1](Yin_R_A0434_v1.md) |
 | [Yin_R_A0435](Yin_R_A0435_v1.md#finding) | Point stabilizers and vector-valued colorings on expanding components in C493 | [v1](Yin_R_A0435_v1.md) |
 | [Yin_R_A0436](Yin_R_A0436_v1.md#finding) | The binary table and the effective family of local rules in C494 | [v1](Yin_R_A0436_v1.md) |
+| [Yin_R_A0437](Yin_R_A0437_v1.md#finding) | First full-chain review of A0007 and the determinant converse in C495 | [v1](Yin_R_A0437_v1.md) |
 | [Yin_R_A0438](Yin_R_A0438_v1.md#finding) | The field of definition of ranks and the scalars on direct powers in C496 | [v1](Yin_R_A0438_v1.md) |
+| [Yin_R_A0439](Yin_R_A0439_v1.md#finding) | The field of definition of regular ranks without an integrality hypothesis in C497 | [v1](Yin_R_A0439_v1.md) |
+| [Yin_R_A0440](Yin_R_A0440_v1.md#finding) | Second full-chain review of A0007 and the regular determinant bound in C495 | [v1](Yin_R_A0440_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

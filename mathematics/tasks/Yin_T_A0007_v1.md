@@ -51,9 +51,31 @@ Completion requires independent review of the entire argument, including the gro
 
 ## Current decision
 
-[Selected decision](#decision-approved)
+[Selected decision](#decision-determinant-converse-fails)
 
 ## Lifecycle and completion
+
+### Decision determinant-converse-fails
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T21:28 |
+| status | completed |
+| authority | Yin approved this question for formal research and entrusted its advancement to the main research agent. |
+| reason | A single finitely generated nonsofic group satisfies the integral determinant bound in every matrix size, even on each finite direct power. Two independent full-chain reviews verified the counterexample criterion with the regular trace and the value zero for the logarithm at zero. |
+
+The counterexample follows by a computability and compactness argument.
+It has an element of order two.
+The conclusion leaves the torsion-free converse and the individual determinant-class question of A0006 separate.
+The proof uses the weak nonhalting bound of one half from the tailored game reduction and the sum of absolute coefficient magnitudes for the spectral bound.
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| contract | [Determinants and soficity](#contract) | The converse for all discrete groups, with the original trace, matrix size and kernel conventions. |
+| support | [C495 statement](../claims/Yin_C_A0495_v1.md#statement) | Existence of the nonsofic group satisfying the bound, including its finite direct powers. |
+| argument | [C495 proof](../claims/Yin_C_A0495_v1.md#argument) | Whole construction and selection of the same regular trace for all tests. |
+| review | [Independent full-chain review R437](../audits/reviews/Yin_R_A0437_v1.md#finding) | The exact contract, the statement and argument of C495 and all supporting steps used for this conclusion. |
+| review | [Independent full-chain review R440](../audits/reviews/Yin_R_A0440_v1.md#finding) | Second end-to-end verification, including the game threshold, the model and group constructions, and the kernel convention. |
 
 ### Decision approved
 

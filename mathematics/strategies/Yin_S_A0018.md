@@ -13,8 +13,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test the original torsion-free hyperbolic group using the full two-sided ideal after ruling out the characteristic-two incidence example. |
+| disposition | paused |
+| priority | Resume the tests below if a separate objective calls for an explicit base group or a torsion-free example. |
 
 ## Current question and mechanism
 
@@ -47,3 +47,9 @@ Defer the alternative of turning the invariant random subgroup of [Man25](../aud
 
 On 13 December 2026 UTC the central extension question moved to [S22](Yin_S_A0022.md#route).
 The subsequent comparison on \(N\) removes the proposed character-sector test on \(L\times F\) from the current allocation.
+
+## Scope after the determinant converse
+
+The [decision on A0007](../tasks/Yin_T_A0007_v1.md#decision-determinant-converse-fails) completes the original objective by [C495](../claims/Yin_C_A0495_v1.md#decision-reviewed-determinant-separation).
+The compactness argument selects a quotient with an involution.
+It does not decide the bound on the particular base groups considered here.

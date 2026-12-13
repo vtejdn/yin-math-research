@@ -313,6 +313,8 @@ The [single-parameter rank property and coefficient variety](../claims/Yin_C_A04
 The [torsion-free circuit estimate](../claims/Yin_C_A0491_v1.md#statement) specifies the role of a rational projection of trace one half.
 The [local coloring rules](../claims/Yin_C_A0492_v1.md#local-coloring-rules) test relators and finite color patterns at the same vertex without requiring freeness.
 The [test with one forbidden loop](../claims/Yin_C_A0494_v1.md#statement) checks the actual fixed points of words in a finite permutation action.
+The [coordinate field of a single group](../claims/Yin_C_A0496_v1.md#statement) records linear dependences in the rational division closure.
+The [common field of definition](../claims/Yin_C_A0497_v1.md#statement) takes a union of scalar intersections over a specified class.
 
 ### Sparse complexes and formal matrix localization
 

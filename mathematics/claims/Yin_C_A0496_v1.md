@@ -238,7 +238,7 @@ Neither cited argument supplies (4) from just rank integrality on direct powers.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-coordinate-fields)
 
 ## Assessment history
 
@@ -261,3 +261,24 @@ Neither cited argument supplies (4) from just rank integrality on direct powers.
 | dependency | [C491](Yin_C_A0491_v1.md#decision-reviewed-torsion-free-circuit) | Consequences of individual torsion-free determinant class in the case of failure of complex integrality. |
 | dependency | [C461](Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities) | Reduction to injective positive integral Gram matrices within the torsion-free class. |
 | support | [JZLA20](../audits/literature/JZLA20/Yin_U001.md#the-actual-analytic-division-ring-and-the-consequences-in-section-6) | Comparison to the scalar, ICC, tensor product and Ore arguments for locally indicable groups. |
+
+### Decision reviewed-coordinate-fields
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T21:22 |
+| status | proved |
+| reason | Elimination over the scalar extension gives the rank-preserving automorphisms, and the alternating tensors recover each dependence coefficient on a finite power. The torsion-free dichotomy retains the stated determinant and integrality hypotheses. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Smallest fields of definition for a group and its powers, eigenvalues, the ICC case and the scalar criterion under individual determinant class. |
+| argument | [Argument](#argument) | Whole argument including the simultaneous field, both Ore conditions, singleton rank drops, descent of closed sets and the two torsion-free cases. |
+| dependency | [C96](Yin_C_A0096_v1.md#decision-alternating-coefficients) | Division-closure criterion, affiliated alternating tensors, transfer from rational integrality on all powers and the finite-dimensional multiplication test. |
+| dependency | [C7 v10](Yin_C_A0007_v10.md#scalars-in-the-division-closure-on-a-sofic-group) | Realization of a finite rational expression and the fixed field of automorphisms, without using soficity for these steps. |
+| dependency | [C128](Yin_C_A0128_v1.md#interpolation-on-the-coordinate-ring) | Complex Zariski closedness before descent to the coordinate field. |
+| dependency | [C489](Yin_C_A0489_v1.md#decision-reviewed-complex-induction) | The transfer from maximality in one parameter on all powers to the conclusions for arbitrary complex coefficients. |
+| dependency | [C491](Yin_C_A0491_v1.md#decision-reviewed-torsion-free-circuit) | Consequences of individual torsion-free determinant class in the case of failure of complex integrality. |
+| dependency | [C461](Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities) | Reduction to injective positive integral Gram matrices within the torsion-free class. |
+| support | [JZLA20](../audits/literature/JZLA20/Yin_U001.md#the-actual-analytic-division-ring-and-the-consequences-in-section-6) | Comparison to the scalar, ICC, tensor product and Ore arguments for locally indicable groups. |
+| review | [Independent finding R438](../audits/reviews/Yin_R_A0438_v1.md#finding) | Full proof including Ore fractions, the smallest fields, ICC and direct power comparisons, and the implications under the two hypotheses. |

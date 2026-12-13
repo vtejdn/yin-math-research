@@ -251,7 +251,7 @@ The proof gives no equality of determinants with limits of finite determinants.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-determinant-separation)
 
 ## Assessment history
 
@@ -274,3 +274,31 @@ The proof gives no equality of determinants with limits of finite determinants.
 | dependency | [C466](Yin_C_A0466_v1.md#decision-reviewed-finite-tests) | Rational polynomial tests, effective compactness and low basis construction applied to the family with all finite powers. |
 | dependency | [ES05](../audits/literature/ES05/Yin_U001.md#es05-u001) | Inclusion of sofic groups for the omitted-zero determinant convention. |
 | support | [BCLV24](../literature/pdf/BCLV24.pdf#page=38) | Definition 7.1 and Theorem 7.3 for the stabilizer test and comparison with the direct limiting proof above. |
+
+### Decision reviewed-determinant-separation
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T21:28 |
+| status | proved |
+| reason | The sofic radical cannot be computably enumerable, while the regular determinant tests on all powers define a uniformly effectively closed family. The same chosen quotient fails soficity and satisfies all the inequalities, with an involution and low word problem. |
+
+For the spectral cutoff in the argument use \(M_0\ge\max(1,(\sum_{i,j,g}|A_{ij,g}|)^2)\) as in C466.
+The nonhalting estimate used from BCV24 is \(\operatorname{val}^*(G_M)\le1/2\).
+The strict endpoint in the printed statement is unnecessary.
+The [threshold check](../audits/literature/BCV24/Yin_U001.md#bcv24-u001) distinguishes the supremum from attainment and records the relevant estimates.
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Nonsofic marking with the integral determinant bound on every finite power, low word problem, involution and the more general effective obstruction. |
+| argument | [Argument](#argument) | Whole proof including the test from a machine, the quantifiers for the sofic radical, membership bits, the value assigned to the kernel and the low basis argument. |
+| dependency | [BCV24](../literature/pdf/BCV24.pdf#page=20) | Theorem 2.31 with the strategy, value and encoding definitions on pp. 15–18 and 25–27, using only the nonhalting bound at most one half. |
+| dependency | [C492](Yin_C_A0492_v1.md#decision-reviewed-local-coloring) | Part 1 only, its finite presentations, detection and recovery of approximate colorings. |
+| dependency | [C493](Yin_C_A0493_v1.md#decision-reviewed-row-separation) | Recovering a finite permutation model with prescribed loops and moved points using the auxiliary sofic approximations. |
+| dependency | [C494](Yin_C_A0494_v1.md#decision-reviewed-binary-table) | Both implications for the computably enumerated coloring instances and the resulting finite presentations. |
+| dependency | [C466](Yin_C_A0466_v1.md#decision-reviewed-finite-tests) | Rational polynomial tests with the square of the sum of absolute coefficients, effective compactness and low basis construction applied to the family with all finite powers. |
+| dependency | [ES05](../audits/literature/ES05/Yin_U001.md#es05-u001) | Inclusion of sofic groups for the omitted-zero determinant convention. |
+| support | [BCLV24](../literature/pdf/BCLV24.pdf#page=38) | Definition 7.1 and Theorem 7.3 for the stabilizer test and comparison with the direct limiting proof above. |
+| support | [BCV24 source note](../audits/literature/BCV24/Yin_U001.md#bcv24-u001) | Effective game data and the weak nonhalting threshold sufficient here. |
+| review | [Independent finding R437](../audits/reviews/Yin_R_A0437_v1.md#finding) | Whole argument and exact task contract, including all finite powers, the omission of zero, the effective family and the low basis step. |
+| review | [Independent finding R440](../audits/reviews/Yin_R_A0440_v1.md#finding) | Separate whole-chain check of the game reduction, the algebraic and component constructions, the two quantifier directions, and the same regular group trace. |

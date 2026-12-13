@@ -13,8 +13,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Decide the omitted-zero bound in the negative central summand of the nonsofic extension in C467 and test the consequences of either answer. |
+| disposition | paused |
+| priority | Resume the tests below if a separate objective calls for the bound on the specified hyperlinear extension or the permanence problem. |
 
 ## Feedback and lineage
 
@@ -52,3 +52,9 @@ The [finite-cover obstruction](../claims/Yin_C_A0470_v1.md#selection-on-finite-c
 A different averaging argument must control cancellation inside a coefficient and the kernel contribution separately.
 If a negative witness appears, distinguish a finite negative value from a divergence in [A0006](../tasks/Yin_T_A0006_v2.md#contract).
 Keep the comparison with linear and weak soficity secondary until it furnishes an estimate on this summand.
+
+## Scope after the determinant converse
+
+The [decision on A0007](../tasks/Yin_T_A0007_v1.md#decision-determinant-converse-fails) completes the original objective by [C495](../claims/Yin_C_A0495_v1.md#decision-reviewed-determinant-separation).
+The nonsofic quotient was selected from finite presentations.
+The proof does not identify it with the particular central extension studied here.

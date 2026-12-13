@@ -13,8 +13,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Extend the one-sided inverse calculation to singular matrices over the ring obtained by dividing the defect ideal by its characteristic, then test the ideal on subgroups. |
+| disposition | paused |
+| priority | Resume the tests below if a separate objective calls for single-group stable finiteness. |
 
 ## Current question and mechanism
 
@@ -59,3 +59,9 @@ It does not settle the test on the original group.
 The next question is whether one can detect an element of the divided ideal without passing to a higher direct power.
 Test the cyclic support argument on a subgroup with no separating finite-dimensional approximations, then try to replace the external coordinates in the proof of C473 by internal conjugates.
 The search for a converse from arbitrary permutation separators is deferred until an operation on integral matrices can implement a separator that depends on several words.
+
+## Scope after the determinant converse
+
+The [decision on A0007](../tasks/Yin_T_A0007_v1.md#decision-determinant-converse-fails) completes the original objective by [C495](../claims/Yin_C_A0495_v1.md#decision-reviewed-determinant-separation).
+The counterexample on all finite powers rules out characterizing soficity using the determinant inequalities alone.
+The extra hypotheses needed to deduce stable finiteness on a single group are still of separate interest.

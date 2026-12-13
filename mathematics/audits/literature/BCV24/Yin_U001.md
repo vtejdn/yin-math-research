@@ -82,3 +82,32 @@ The repetition threshold in (227) is then at most \(1/4\), which suffices for (2
 In fact the same comparison of threshold dimensions works at \(1/4\) on the compressed side of (229).
 This extra margin concerns the choice of constants in the construction and is unnecessary for C495.
 These calculations address the two substitutions, without a separate verification of all the inputs to Theorem 7.1.
+
+## The dimension factor after detyping
+
+A second review led to this additional comparison of the question reduction on [pp. 94](../../../literature/pdf/BCV24.pdf#page=94), [103–105](../../../literature/pdf/BCV24.pdf#page=103), [110](../../../literature/pdf/BCV24.pdf#page=110) and [129](../../../literature/pdf/BCV24.pdf#page=129).
+Theorem 4.36 states preservation of perfect Z-aligned strategies.
+Its proof on p. 129 explicitly follows perfect strategies commuting along edges through padding, Theorem 4.24 and Corollary 4.42.
+This is the stronger completeness property used on p. 202.
+
+For the other direction, take the dimension estimates of Corollary 4.43 and Theorem 4.24(3) as inputs.
+Corollary 4.43 changes a loss \(\epsilon\) to \(O_h(\sqrt{\epsilon})\) at the same dimension, under the type-loop hypothesis checked in the application on p. 129.
+For code dimension \(k=2^{\lambda n}\) and unnormalized distance \(d\) there, \(1+k^2/d^2\) is bounded by the stated relative distance estimate.
+Keeping the factor from Theorem 4.24(3) yields the dimension lower bound with multiplier
+\[
+           2^k\big(1-O_h(\sqrt{\epsilon})\big)
+\]
+and input loss \(O_h(\epsilon^{1/16})\).
+The intermediate display on p. 129 omits the multiplier.
+Direct substitution justifies the formula above and does not by itself give the stronger \(2^k(1-c\epsilon)\) in Theorem 4.36.
+For (225) one can fix \(\epsilon_1>0\) sufficiently small depending only on \(h\) that the multiplier is at least \(2^{k-1}\) and the input success threshold at least \(1/2\).
+Use this smaller fixed \(\epsilon_1\) also in the choices of \(C,\epsilon_2\) and \(K\) above.
+The polynomial estimates still hold.
+This addresses the use in (225), leaving the sharper error dependence unasserted here.
+
+The bounded verifier for this invocation of Theorem 4.36 is the original \(V\), as specified on p. 105.
+The runtime bound on indices in [Definition 2.50 and footnote 28](../../../literature/pdf/BCV24.pdf#page=27) starts at two.
+Definition 4.33 prints a bound for all indices, although it describes the associated games for \(n\ge2\).
+The comparison on p. 129 concerns indices \(2^n\) with \(n\ge2\).
+For the sampling convention, Remark 4.32 on p. 103 gives the finite uniform seed and the two marginal procedures.
+The scope of this check is the indicated interface between estimates and the effective data, without a new proof of any of the three compression ingredients.

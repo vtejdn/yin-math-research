@@ -357,7 +357,7 @@ The arguments used here recover a common field by passing to overgroups and obta
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-scalar-recovery)
 
 ## Assessment history
 
@@ -387,3 +387,31 @@ The arguments used here recover a common field by passing to overgroups and obta
 | dependency | [C489](Yin_C_A0489_v1.md#decision-reviewed-complex-induction) | The induction over algebraically closed constants with the changes detailed here and the stated implication over the algebraic numbers. |
 | dependency | [C128](Yin_C_A0128_v1.md#interpolation-on-the-coordinate-ring) | Complex Zariski closedness before descent. |
 | dependency | [C491](Yin_C_A0491_v1.md#decision-reviewed-torsion-free-circuit) | Torsion-free determinant implication under failure of complex integrality. |
+
+### Decision reviewed-scalar-recovery
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T21:26 |
+| status | proved |
+| reason | The finite exceptional parameters are recovered through the two kernel projections in the tensor difference. Alternation and free conjugates recover the coefficients, and the change of constant field gives descent to the asserted smallest field in each class. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Common field of definition, rank-preserving automorphisms, arbitrary coefficient fields, eigenvalues, both group classes and determinant consequences. |
+| argument | [Argument](#argument) | Whole argument including the two kernel estimates in (7), the independent matrix tensors, recovery in overgroups and descent through algebraic points. |
+| dependency | [C488](Yin_C_A0488_v1.md#decision-reviewed-one-parameter) | Finite one-variable losses and pencil linearization without a determinant hypothesis, and the final implication for all groups. |
+| dependency | [C248 v2](Yin_C_A0248_v2.md#decision-reviewed-all-real-nullities) | The single free row formula (8) and the interval construction with the order-two input when torsion is allowed. |
+| dependency | [C132](Yin_C_A0132_v1.md#argument) | Gram elimination for actual inverses of square matrices over division closures, requiring no complex scalar extension. |
+| dependency | [C453](Yin_C_A0453_v1.md#decision-reviewed-tensor-differences) | Affiliated modules and products, triangular decomposition with the complement of the root modules, finite chain multiplicities and dimensions of distinct root spaces. |
+| dependency | [C429](Yin_C_A0429_v1.md#decision-reviewed-recovery-in-overgroups) | Simultaneous recovery of two kernel projections as one block diagonal projection over a torsion-free overgroup with a freely chosen oracle. |
+| dependency | [C461](Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities) | Arbitrary supplementary nullities with torsion allowed and the final injective Gram reduction in the torsion-free class. |
+| dependency | [C124 v2](Yin_C_A0124_v2.md#a-single-gram-inverse) | The integer-nullity Gram identity after a supplementary block and free rows. |
+| dependency | [C96](Yin_C_A0096_v1.md#alternation-in-actual-affiliated-rings) | Nonvanishing of the alternating tensor using one bounded left clearing factor, applied to matrices. |
+| dependency | [C124 v1](Yin_C_A0124_v1.md#free-conjugates-and-sums-of-positive-operators) | Rank of a sum of free conjugates of a positive affiliated operator. |
+| dependency | [C7 v10](Yin_C_A0007_v10.md#scalars-in-the-division-closure-on-a-sofic-group) | Realizations of scalars and the fixed-field argument independent of the sofic hypothesis. |
+| dependency | [C347 v3](Yin_C_A0347_v3.md#an-actual-linear-system-and-its-spectral-comparison) | Schur linearization of actual rational expressions without any need for soficity. |
+| dependency | [C489](Yin_C_A0489_v1.md#decision-reviewed-complex-induction) | The induction over algebraically closed constants with the changes detailed here and the stated implication over the algebraic numbers. |
+| dependency | [C128](Yin_C_A0128_v1.md#interpolation-on-the-coordinate-ring) | Complex Zariski closedness before descent. |
+| dependency | [C491](Yin_C_A0491_v1.md#decision-reviewed-torsion-free-circuit) | Torsion-free determinant implication under failure of complex integrality. |
+| review | [Independent finding R439](../audits/reviews/Yin_R_A0439_v1.md#finding) | Whole proof for both group classes, including finite chains, the two overgroup constructions, uncountable constant fields and the distinct hypotheses for determinant divergence. |

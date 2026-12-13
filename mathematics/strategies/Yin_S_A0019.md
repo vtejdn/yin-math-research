@@ -13,8 +13,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test whether the large intersections forced by C486 can coexist with the nontrivial coordinate groups in a sofic model of the Nielsen quotient. |
+| disposition | completed |
+| priority | The sofic and determinant radicals differ on finite presentations by C495. Revisit this proof if a specific objection affects the separation. |
 
 ## Current question and mechanism
 
@@ -35,7 +35,7 @@ Large exact quotients do not give this obstruction without control of approximat
 If the converse fails there is already a counterexample of low word problem degree.
 This last restriction does not produce one.
 
-## Next discriminating steps and decision conditions
+## Alternative tests on Nielsen groups
 
 The [Nielsen construction of C483](../claims/Yin_C_A0483_v1.md#decision-reviewed-nielsen-quotient) changes the test.
 It supplies one quotient satisfying the determinant bound at every rank, with a coordinate image \(K\) and central quotient \(K/Z(K)\) that admit no local embeddings into finite groups.
@@ -58,5 +58,16 @@ For disjoint coordinate blocks the relative intersection tends to zero, which is
 The [abelian example and the support obstruction of L105](../ledger/Yin_L_A0105_v1.md#orbit-sizes-after-quotienting-by-additional-coordinates) show the limits of counting and of a proposed passage to an infinite-index subgroup.
 Test whether rigidity of the non-LEF coefficients can exclude the intermediate sizes.
 
-A second direction uses the [local coloring rules in C492](../claims/Yin_C_A0492_v1.md#local-coloring-rules).
-Determine whether a finite family of displacement labels can realize the conditional loop tests in this setting or whether there is a direct computational obstruction for colored models.
+## Separation by finite coloring models
+
+The [finite presentations in C492](../claims/Yin_C_A0492_v1.md#decision-reviewed-local-coloring) turn every exact finite coloring model into detection in a sofic quotient, and detection into approximations with arbitrarily small error.
+The [order comparison in L106](../ledger/Yin_L_A0106_v1.md#what-this-excludes) shows why the selected pattern distribution need not be determined by the regular trace alone.
+The [finite groupoid argument in C493](../claims/Yin_C_A0493_v1.md#decision-reviewed-row-separation) recovers point stabilizers, using the spectral gap to separate distinct rows.
+The [binary function construction in C494](../claims/Yin_C_A0494_v1.md#decision-reviewed-binary-table) supplies the rows for the tests with one forbidden loop.
+This bypasses the proposed bound on the number of displacements.
+
+The [halting reduction and effective closedness in C495](../claims/Yin_C_A0495_v1.md#decision-reviewed-determinant-separation) show that the sofic radical cannot be computably enumerable.
+The regular determinant inequalities can be imposed even on all finite powers while keeping the corresponding radical computably enumerable.
+The [first independent review](../audits/reviews/Yin_R_A0437_v1.md#finding) and [the separate adversarial check](../audits/reviews/Yin_R_A0440_v1.md#finding) support the [completed decision](../tasks/Yin_T_A0007_v1.md#decision-determinant-converse-fails).
+The scope of the nonhalting threshold used here is recorded in the [BCV24 source inspection](../audits/literature/BCV24/Yin_U001.md#bcv24-u001).
+The questions above about specific Nielsen groups remain separate from this conclusion.

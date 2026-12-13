@@ -11,14 +11,14 @@ author: Yin
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Compare ranks on a torsion-free group at complex and algebraic coefficients under the lower bound and identify what would still have to be proved for integer ranks. |
 | [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#contract) | Make the comparison on the universal finitely presented torsion-free group, preserving the fixed group in each integral determinant test. |
 | [Yin_T_A0005_v1](../tasks/Yin_T_A0005_v1.md#contract) | Test the same implication for the rank lattice with denominator given by the least common multiple of the finite subgroup orders, including groups with torsion. |
-| [Yin_T_A0007_v1](../tasks/Yin_T_A0007_v1.md#contract) | In the case of the original determinant bound, combine the height estimate with invariance over number fields to test arbitrary field embeddings. |
+| [Yin_T_A0007_v1](../tasks/Yin_T_A0007_v1.md#contract) | The [completed separation](../claims/Yin_C_A0495_v1.md#decision-reviewed-determinant-separation) leaves no need for a further embedding test for this Task. The remaining investigations use the other listed Tasks. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether the marked and field comparisons can be obtained on the torsion-free class without assuming failure of strong Atiyah or passing to groups with torsion. |
+| priority | Determine which real scalars can occur in rational division closures, and test the restrictions from the complexity of their realizations. |
 | parent | [Yin_S_A0013](Yin_S_A0013.md#route) |
 
 ## Feedback and lineage
@@ -64,6 +64,11 @@ For the torsion-free class a [projection of trace one half](../claims/Yin_C_A049
 Under individual determinant class for torsion-free groups alone, each of A0001 and A0004 is equivalent to its own version over the algebraic numbers.
 The proof handles the case of complex integrality directly.
 The separate conclusion of field invariance in C491 still assumes the half projection.
-Test what follows from integrality in that remaining case using integral ranks on the direct powers.
+The [field comparison in C496](../claims/Yin_C_A0496_v1.md#decision-reviewed-coordinate-fields) identifies the field of definition when ranks are integral on the powers.
+Without any such hypothesis the [recovery result of C497](../claims/Yin_C_A0497_v1.md#decision-reviewed-scalar-recovery) identifies the smallest common field of definition over all groups and separately over all torsion-free groups.
+It is the union of the scalar intersections of the rational division closures in the chosen class.
+In particular a transcendental scalar in one such closure would give divergence for the unrestricted group class.
+The transfer of that divergence to the torsion-free class still uses failure of strong Atiyah there.
+Test restrictions on this common field and the cost of generating its elements by actual rational expressions.
 Both the determinant and the algebraic rank questions are open here.
 The remit for A0001, A0004 and A0005 here concerns this coefficient implication and its direct consequences.
