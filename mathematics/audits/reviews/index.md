@@ -357,6 +357,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0373](Yin_R_A0373_v1.md#finding) | Independent review of central cyclic extensions and truncation lengths | [v1](Yin_R_A0373_v1.md) |
 | [Yin_R_A0374](Yin_R_A0374_v1.md#abelian-towers) | Independent review of ranks for extensions by abelian groups of finite rational rank | [v1](Yin_R_A0374_v1.md) |
 | [Yin_R_A0375](Yin_R_A0375_v1.md#virtual-tree-quotients) | Independent review of rank denominators for extensions of groups virtually acting on a tree | [v1](Yin_R_A0375_v1.md) |
+| [Yin_R_A0376](Yin_R_A0376_v1.md#rational-determinants) | Independent review of positive rational determinants in size two | [v1](Yin_R_A0376_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

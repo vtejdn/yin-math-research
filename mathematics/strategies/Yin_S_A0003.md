@@ -30,6 +30,13 @@ If the group itself has integral ranks and the conjecture nevertheless fails, on
 Thus checking actual kernels in the universal finitely presented group alone still leaves a second possibility.
 The observation that an integer rank dominates the regular rank in that case gives no equality for arbitrary subgroups.
 
+A uniform positive lower bound for determinants of integral matrices over this fixed group already fails in size two.
+Under the prime-field existence theorem used in [C434](../claims/Yin_C_A0434_v1.md#decision-reviewed-rational-determinants), every positive rational number occurs, even with inverse in \(\ell^1\).
+The [independent review](../audits/reviews/Yin_R_A0376_v1.md#rational-determinants) covers the transfer to the restricted pencils of C415.
+Their coefficient triples vary with the prescribed determinant.
+For each individual template the homomorphic images of the chosen marked pair inherit a common bound on the inverse.
+To test the second alternative of C413 one still needs a single triple and control over all of its marked samples.
+
 The [fixed word problem theorem](../claims/Yin_C_A0414_v1.md#decision-reviewed-fixed-word-problem) and [R356](../audits/reviews/Yin_R_A0356_v1.md#fixed-word-problem) give an exact single-group test on a different group, of word problem degree \(0'\).
 Every nonempty effectively closed class of marked groups has a representative in it when the class requires torsion-freeness.
 The four-letter example excludes a general argument replacing such a representative by one with enumerable relations.
