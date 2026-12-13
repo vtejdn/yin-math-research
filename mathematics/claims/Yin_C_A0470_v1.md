@@ -177,7 +177,7 @@ This argument only rules out the stated method of obtaining a full-rank coeffici
 
 ## Current assessment
 
-[Selected decision](#decision-central-projection)
+[Selected decision](#decision-reviewed-central-projection)
 
 ## Assessment history
 
@@ -199,3 +199,23 @@ This argument only rules out the stated method of obtaining a full-rank coeffici
 | dependency | [C467, finite models](Yin_C_A0467_v1.md#selected-characters) | The finite-image representations and phase computation (4) restricted here to odd indices. |
 | dependency | [C467, monomial traces](Yin_C_A0467_v1.md#what-the-full-average-does-to-the-trace) | Monomial conjugation and the criterion relating the full Galois average to soficity. |
 | support | [L98](../ledger/Yin_L_A0098_v1.md#a-bound-from-an-extremal-coefficient) | The ordinary determinant estimate motivating the coefficient selection test. |
+
+### Decision reviewed-central-projection
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T17:43 |
+| status | proved |
+| reason | The scaling map and trace splitting prove the equivalence. The two obstructions apply at the fixed choices and with the rank loss specified in the argument. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Identity (1), the equivalent determinant test, the two model obstructions and the finite-cover rank loss. |
+| argument | [Argument](#argument) | The scaling automorphism of the cover, spectral measure calculation, powers, signed trace models, tensor squares and labeled graph. |
+| dependency | [C467, construction](Yin_C_A0467_v1.md#the-group) | The Laurent ring, scalar quotient, action, finite generation and nonsoficity of the specified semidirect product. |
+| dependency | [C467, kernel](Yin_C_A0467_v1.md#finite-local-models-of-the-kernel) | Integral determinant bound on the kernel. |
+| dependency | [C467, cover](Yin_C_A0467_v1.md#two-central-quotients) | The central dyadic subgroup of the cover and the quotient by its integral subgroup. |
+| dependency | [C467, finite models](Yin_C_A0467_v1.md#selected-characters) | The finite-image representations and phase computation (4) restricted here to odd indices. |
+| dependency | [C467, monomial traces](Yin_C_A0467_v1.md#what-the-full-average-does-to-the-trace) | Monomial conjugation and the criterion relating the full Galois average to soficity. |
+| support | [L98](../ledger/Yin_L_A0098_v1.md#a-bound-from-an-extremal-coefficient) | The ordinary determinant estimate motivating the coefficient selection test. |
+| review | [Independent finding R412](../audits/reviews/Yin_R_A0412_v1.md#finding) | All three parts and the exact uses of C467, including the lift, coset edge and normalization checks. |

@@ -164,7 +164,7 @@ The construction also preserves torsion-freeness.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-finite-tests)
 
 ## Assessment history
 
@@ -184,3 +184,21 @@ The construction also preserves torsion-freeness.
 | dependency | [BS15](../audits/literature/BS15/Yin_U001.md#bs15-u001) | Pointwise approximation of regular traces along a free presentation. |
 | support | [Man25](../audits/literature/Man25/Yin_U001.md#finite-word-tests) | The polynomial approach to determinant conditions, with a separate explicit formula here. |
 | support | [Hir14](../literature/pdf/Hir14--author.pdf#page=30) | Theorem 3.10 for attribution of the low basis argument reproduced here. |
+
+### Decision reviewed-finite-tests
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T17:43 |
+| status | proved |
+| reason | The explicit rational majorants yield the effective compactness argument, both equivalences and the conditional assertions on degrees. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Effective closedness, comparison on finite presentations, uniform model bounds and word problem degrees. |
+| argument | [Argument](#argument) | Harmonic-number polynomials, finite certificates, diagonal products, low basis and finite local models. |
+| dependency | [ES05](../audits/literature/ES05/Yin_U001.md#es05-u001) | Sofic groups satisfy the ordinary integral bound with zero singular values omitted. |
+| dependency | [BS15](../audits/literature/BS15/Yin_U001.md#bs15-u001) | Pointwise approximation of regular traces along a free presentation. |
+| support | [Man25](../audits/literature/Man25/Yin_U001.md#finite-word-tests) | The polynomial approach to determinant conditions, with a separate explicit formula here. |
+| support | [Hir14](../literature/pdf/Hir14--author.pdf#page=30) | Theorem 3.10 for attribution of the low basis argument reproduced here. |
+| review | [Independent finding R410](../audits/reviews/Yin_R_A0410_v1.md#finding) | Full proof including both disproof criteria, the low basis argument and the torsion-free restriction. |

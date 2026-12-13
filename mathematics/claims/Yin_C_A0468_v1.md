@@ -230,7 +230,7 @@ It is not a bound in the coefficient norm alone and does not establish the bound
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-lamp-comparison)
 
 ## Assessment history
 
@@ -247,3 +247,18 @@ It is not a bound in the coefficient norm alone and does not establish the bound
 | statement | [Statement](#statement) | Uniform regularized comparison for invariant fields and roots of unity, including the quotient, determinant and kernel conclusions. |
 | argument | [Argument](#argument) | One-site differentiation, trace on finite orbit corners, local subharmonic comparison and spectral limits. |
 | support | [Period comparison in L98](../ledger/Yin_L_A0098_v1.md#period-comparison) | Motivation for the degree bound and the Poisson–Jensen mechanism, reproved here for the stabilizer trace. |
+
+### Decision reviewed-lamp-comparison
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T17:43 |
+| status | proved |
+| reason | The stabilizer trace controls the cost of each resampling, and the integrated estimate and limiting arguments give the asserted determinant and rank comparisons. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Uniform regularized comparison for invariant fields and roots of unity, including the quotient, determinant and kernel conclusions. |
+| argument | [Argument](#argument) | One-site differentiation, trace on finite orbit corners, local subharmonic comparison and spectral limits. |
+| support | [Period comparison in L98](../ledger/Yin_L_A0098_v1.md#period-comparison) | Motivation for the degree bound and the Poisson–Jensen mechanism, reproved here for the stabilizer trace. |
+| review | [Independent finding R409](../audits/reviews/Yin_R_A0409_v1.md#lamp-comparison) | Full comparison, the cyclic improvement, the limits and the distinction between ordinary and omitted-zero logarithms. |

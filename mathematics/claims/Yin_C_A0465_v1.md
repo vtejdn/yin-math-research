@@ -247,6 +247,27 @@ This use does not include a new audit of the geometric and probabilistic proofs 
 | support | [C252](Yin_C_A0252_v1.md#the-promislow-group-and-the-index-four-subgroup) | The relator matrix with invertible augmentation and regular rank one, verified directly in (4). |
 | support | [C434](Yin_C_A0434_v1.md#from-a-one-sided-inverse-to-a-single-intermediate-column) | The one-sided inverse identities used to separate the summands in the product through the relator matrix. |
 
+### Decision reviewed-rational-eigenvalue
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T17:43 |
+| status | proved |
+| reason | The two ideals and the regular rank of the relator matrix give multiplicity one at one third. The second construction gives the exact finite logarithms on the original subgroup. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Equations (1) and (2) over a finitely presented torsion-free extension and its original subgroup, with coefficient growth. |
+| argument | [Argument](#argument) | Relator rank, group embeddings, both ideals, modular matrix multiplication, analytic rank, integrality, growth and determinant. |
+| dependency | [C463](Yin_C_A0463_v1.md#decision-reviewed-fixed-prime) | The initial data, group, central infinite-order element and recursion giving (3), with the external input at its stated scope. |
+| dependency | [HNN normal form](../literature/pdf/DW13--arxiv-v3.pdf#page=24) | Diekert and Weiß, arXiv v3, Proposition 3.3, Example 3.12 and Remark 3.13(ii) for the embeddings and reduced powers in (5). |
+| dependency | [Bounded multiplicativity](../audits/literature/FK52/Yin_U001.md#bounded-multiplicativity-and-the-finite-tracial-adaptation) | Ordinary determinants of bounded operators, including injective operators with unbounded inverse. |
+| dependency | [Triangular factorization](../audits/literature/HS07/Yin_U001.md#bounded-triangular-factorization) | Determinant one for the two shears at the scalar pivot. |
+| dependency | [Circle formula](../audits/literature/Luc22/Yin_U001.md#the-determinant-excludes-the-kernel) | Integral of the logarithm for the infinite cyclic generator and the omitted-zero convention on injective inputs. |
+| support | [C252](Yin_C_A0252_v1.md#the-promislow-group-and-the-index-four-subgroup) | The relator matrix with invertible augmentation and regular rank one, verified directly in (4). |
+| support | [C434](Yin_C_A0434_v1.md#from-a-one-sided-inverse-to-a-single-intermediate-column) | The one-sided inverse identities used to separate the summands in the product through the relator matrix. |
+| review | [Independent finding R407](../audits/reviews/Yin_R_A0407_v1.md#finding) | Both families, the embeddings, the cited characteristic-three input, the eigenprojection dimension and the growth of the coefficient norm. |
+
 ## Current assessment
 
-[Selected decision](#decision-rational-eigenvalue)
+[Selected decision](#decision-reviewed-rational-eigenvalue)

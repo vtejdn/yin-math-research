@@ -322,6 +322,28 @@ This use includes no full audit of the source proofs or of any formalization.
 | support | [BJ26 central action](../literature/pdf/BJ26.pdf#page=3) | ArXiv v1, p. 3, for the specific cycle and dilation on the central coordinates. |
 | support | [Tho10 monomial models](../literature/pdf/Tho10.pdf#page=12) | Journal edition, Corollary 3.8 and the second proof of Proposition 3.3, (2), pp. 206–207. |
 
+### Decision reviewed-explicit-extension
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T17:43 |
+| status | proved |
+| reason | The Laurent ring construction has the stated kernel, action and nonsoficity obstruction. The selected and fully averaged characters have the distinct limits established in the argument. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Properties of the groups in (1) and (2), finite-image integrality, the monomial characterization and the selected-character example. |
+| argument | [Argument](#argument) | Construction, local embeddings, nonsoficity, two quotients, finite models, logarithmic determinants and the full Galois average. |
+| dependency | [EJZ10](../literature/pdf/EJZ10--arxiv-v2.pdf#page=1) | ArXiv v2, Theorem 1.1 and §6.1 (6.1), pp. 1 and 34, for the finitely generated elementary Kazhdan group. |
+| dependency | [BJ26](../literature/pdf/BJ26.pdf#page=2) | ArXiv v1, Theorem B, (1.1), applied to the two normalizers of the Kazhdan kernel. |
+| dependency | [Tho10](../literature/pdf/Tho10.pdf#page=11) | Journal edition, Remark 3.5, p. 205, for the quotient of the residually finite cover by the central cyclic subgroup. |
+| dependency | [ES05](../audits/literature/ES05/Yin_U001.md#es05-u001) | Theorem 5 for the sofic kernel with zero singular values omitted. |
+| dependency | [BS15](../audits/literature/BS15/Yin_U001.md#bs15-u001) | Proposition 3.4 and Remark 3.6, approximation of a pulled-back regular trace by permutation traces. |
+| support | [Bur26](../literature/pdf/Bur26.pdf#page=2) | Hexagon v1, §2 Lemma 2 and §3, pp. 2–4, for the algebra and scalar subgroup over the dyadics and the congruence models. |
+| support | [BJ26 central action](../literature/pdf/BJ26.pdf#page=3) | ArXiv v1, p. 3, for the specific cycle and dilation on the central coordinates. |
+| support | [Tho10 monomial models](../literature/pdf/Tho10.pdf#page=12) | Journal edition, Corollary 3.8 and the second proof of Proposition 3.3, (2), pp. 206–207. |
+| review | [Independent finding R408](../audits/reviews/Yin_R_A0408_v1.md#finding) | Whole construction including the cited Kazhdan and nonsoficity criteria at their stated scopes, the character models and the trace obstruction. |
+
 ## Current assessment
 
-[Selected decision](#decision-explicit-extension)
+[Selected decision](#decision-reviewed-explicit-extension)

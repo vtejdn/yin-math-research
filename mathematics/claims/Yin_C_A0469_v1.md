@@ -139,7 +139,7 @@ No conclusion about sofic approximation or general transcendental coefficient em
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-kernel-arithmetic)
 
 ## Assessment history
 
@@ -160,3 +160,22 @@ No conclusion about sofic approximation or general transcendental coefficient em
 | dependency | [FK52](../audits/literature/FK52/Yin_U001.md#bounded-multiplicativity-and-the-finite-tracial-adaptation) | Determinant multiplicativity on bounded invertible corners and trace scaling. |
 | support | [C451](Yin_C_A0451_v1.md#the-determinant-identity) | Precedent for the growing off-diagonal power, with a different diagonal and kernel calculation here. |
 | support | [BS15](../literature/pdf/BS15.pdf#page=11) | Proposition 4.5 and Corollary 4.6 as the comparison over sofic groups. |
+
+### Decision reviewed-kernel-arithmetic
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T17:43 |
+| status | proved |
+| reason | The triangular power test on an integral kernel gives the claimed arithmetic restrictions. The number-field rank assertion also has the earlier proof in [C352](Yin_C_A0352_v1.md#decision-regular-ranks-across-number-field-embeddings). |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Algebraic rank invariance, eigenvalue integrality, the power multiplicities and the two modular implications. |
+| argument | [Argument](#argument) | Kernel restriction, the lattice argument, similarity, scalar restriction and the modular test. |
+| dependency | [C347 v7](Yin_C_A0347_v7.md#decision-intrinsic-complementary-determinants-on-the-time-chains) | Algebraicity for integral matrices from the Brown atom theorem under the single group bound. |
+| dependency | [HS07](../audits/literature/HS07/Yin_U001.md#bounded-triangular-factorization) | Bounded triangular formula on the effective supports with inherited trace. |
+| dependency | [FK52](../audits/literature/FK52/Yin_U001.md#bounded-multiplicativity-and-the-finite-tracial-adaptation) | Determinant multiplicativity on bounded invertible corners and trace scaling. |
+| support | [C451](Yin_C_A0451_v1.md#the-determinant-identity) | Precedent for the growing off-diagonal power, with a different diagonal and kernel calculation here. |
+| support | [BS15](../literature/pdf/BS15.pdf#page=11) | Proposition 4.5 and Corollary 4.6 as the comparison over sofic groups. |
+| review | [Independent finding R411](../audits/reviews/Yin_R_A0411_v1.md#kernel-determinants-and-arithmetic) | Full argument, including the eigenvalue and modular statements and comparison with C352. |

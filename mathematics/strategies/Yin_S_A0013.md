@@ -23,6 +23,10 @@ author: Yin
 
 ## Current allocation
 
+For [A0006 v2](../tasks/Yin_T_A0006_v2.md#contract), [S23](Yin_S_A0023.md#route) tests the new rational eigenvalue and the resampling estimate against finite and infinite random components.
+The [eigenvalue of C465](../claims/Yin_C_A0465_v1.md#decision-reviewed-rational-eigenvalue) has integer multiplicity and therefore gives no violation of A0001 on its own.
+A bounded-coefficient example with persistent loss of rank would return to the marked convergence and kernel questions below.
+
 This main strategy governs intrinsic affiliated-operator and finite-rank right-commutator analysis inside \(U_G=L^0(\mathcal N(G))\) on a fixed finitely generated torsion-free group \(G\), without assuming a graph-of-groups decomposition ([Yin_S_A0002](Yin_S_A0002.md#route)) or amenability ([Yin_S_A0010](Yin_S_A0010.md#route)).
 
 The [Fourier support theorem](../claims/Yin_C_A0451_v1.md#decision-reviewed-determinants-and-center) and [R393](../audits/reviews/Yin_R_A0393_v1.md#determinants-and-center) show that for every sofic group with finite rank denominator the division and regular closures coincide.

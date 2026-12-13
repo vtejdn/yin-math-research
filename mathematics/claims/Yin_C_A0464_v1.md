@@ -139,7 +139,7 @@ The family therefore proves neither a zero determinant for one integral matrix n
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-modular-comparison)
 
 ## Assessment history
 
@@ -158,3 +158,20 @@ The family therefore proves neither a zero determinant for one integral matrix n
 | dependency | [Ope26a](../audits/literature/Ope26a/Yin_U001.md#ope26a-u001) | Proposition 2.3, Lemma 3.2, Section 4.1 and the existence and finite prescription in Sections 5–6. |
 | dependency | [Bounded multiplicativity](../audits/literature/FK52/Yin_U001.md#bounded-multiplicativity-and-the-finite-tracial-adaptation) | Invertible matrices with the unnormalized matrix trace. |
 | support | [Ope26b](../audits/literature/Ope26b/Yin_U001.md#corner-lifting-and-block-shear-determinant) | Source of the corner inversion and integral elimination method. |
+
+### Decision reviewed-modular-comparison
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T17:43 |
+| status | proved |
+| reason | The two-corner calculation gives the determinant and eigenvalue assertions, and the rank estimate for the incidence maps is strict before any HNN extension. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Modular comparison, the rational eigenvalue and the witness on the incidence group. |
+| argument | [Argument](#argument) | Lifting, elimination, restriction of scalars and the strict incidence inequality. |
+| dependency | [Ope26a](../audits/literature/Ope26a/Yin_U001.md#ope26a-u001) | Proposition 2.3, Lemma 3.2, Section 4.1 and the existence and finite prescription in Sections 5–6. |
+| dependency | [Bounded multiplicativity](../audits/literature/FK52/Yin_U001.md#bounded-multiplicativity-and-the-finite-tracial-adaptation) | Invertible matrices with the unnormalized matrix trace. |
+| support | [Ope26b](../audits/literature/Ope26b/Yin_U001.md#corner-lifting-and-block-shear-determinant) | Source of the corner inversion and integral elimination method. |
+| review | [Independent finding R406](../audits/reviews/Yin_R_A0406_v1.md#finding) | Corner identities, elimination, restriction of scalars and the incidence hypotheses, with the least-prime theorem used at statement level. |

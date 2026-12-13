@@ -1,0 +1,46 @@
+---
+author: Yin
+---
+# Lower logarithmic tails from rational eigenspaces and random lamp fields
+
+## Task associations
+
+| Task | Scope |
+| --- | --- |
+| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Decide whether a fixed finite matrix can combine the negative logarithms of modular examples at indefinitely many scales, with separate tests for torsion-free groups and bounded coefficient norm. |
+
+## Route
+
+| Field | Value |
+| --- | --- |
+| disposition | active |
+| priority | Test singular specializations and changing eigenspaces that survive the finite-component bound, and seek a fixed positive nullity jump as an alternative. |
+| parent | [Yin_S_A0013](Yin_S_A0013.md#route) |
+
+## Current question and mechanism
+
+Seek integral matrices with arbitrarily negative omitted-zero logarithms while the size and coefficient norm stay bounded.
+For a single injective matrix one must have an infinite negative logarithmic integral.
+The [marked nullity result](../claims/Yin_C_A0461_v1.md#any-jump-and-an-injective-matrix-of-determinant-zero) specifies when a persistent loss of rank in a limit supplies an injective witness, including the additional hypotheses on the torsion-free construction.
+The other test combines the small determinants with the random shifts studied in [L98](../ledger/Yin_L_A0098_v1.md#period-comparison).
+Track the measure of the selected part and the total logarithmic loss on it, using the original group trace.
+
+## Inputs and obstruction
+
+The [size-three family on a fixed torsion-free group](../claims/Yin_C_A0465_v1.md#decision-reviewed-rational-eigenvalue) has determinant \(3^{-m}\) with coefficient norm at least \(3^m\).
+The associated size-two example on an overgroup has eigenvalue \(1/3\) of dimension one.
+This gives no fractional dimension.
+The [tests in L100](../ledger/Yin_L_A0100_v1.md#keeping-the-same-projection) obstruct recoding on a fixed projection.
+The [finite component calculation](../ledger/Yin_L_A0100_v1.md#finite-components-in-a-symbolic-system) also pays for rational denominators in proportion to component size.
+These two calculations are exploratory.
+The [lamp estimate](../claims/Yin_C_A0468_v1.md#decision-reviewed-lamp-comparison) gives positive ordinary determinant whenever a single indicated quotient has positive ordinary determinant.
+
+## Next step and decision conditions
+
+First examine a crossed product in which every available specialization has a kernel.
+Use the regularized estimate together with the rate of disappearance of the kernel terms.
+A bounded error in this passage gives a criterion for individual finiteness.
+In the opposite direction test operators on infinite components or configurations with varying kernel projections.
+A construction must still give an integral matrix with finite support and prove injectivity for the ordinary determinant or remove the kernel for the omitted-zero logarithm.
+If a rank jump appears, first check its torsion requirements and its relevance to the other Tasks sharing S13.
+The [single-group determinant question in S17](Yin_S_A0017.md#route) supplies additional tests on the modular input.

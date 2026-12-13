@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Derive same-group defect-ideal restrictions from the unitriangular Schur identity and test extreme binary traces against rational polynomial logarithm majorants on free groups. |
+| priority | Extend the one-sided inverse calculation to singular matrices over the ring obtained by dividing the defect ideal by its characteristic, then test the ideal on subgroups. |
 
 ## Current question and mechanism
 
@@ -33,20 +33,27 @@ This main strategy investigates the positive direction of [Yin_T_A0007_v1](../ta
    Because \(A_0B_0-I_r\in pM_r(\mathbb Z[G])\), \(A_0\tilde w_\alpha=(I_r-A_0B_0)A_0w_\alpha\in pM_{r\times 1}(\mathbb Z[G])\), \(\tilde f_\alpha B_0=f_\alpha B_0(I_r-A_0B_0)\in pM_{1\times r}(\mathbb Z[G])\), and \(\tilde f_{\mathrm{row}}\tilde w_{\mathrm{col}}=\sum_{\alpha=1}^t f_\alpha C_0^2 w_\alpha\equiv h\pmod p\), every entry of \(A\) lies in \(\mathbb Z[G]\), while unitriangular row and column operations over \(\mathbb Z[1/p][G]\) reduce \(A\) to \(\operatorname{diag}(pI_{rt},-p^{-1}I_{rt},-p^{-1}h)\).
    Consequently, for every \(h\in\mathbb Z[G]\cap\mathcal N(G)^\times\) with \((h\bmod p)\in\mathcal I\), the matrix \(A\) is invertible in \(M_{2rt+1}(\mathcal N(G))\) and satisfies \(\det_{\mathcal N(G)}(A)=\det_{\mathcal N(G)}(h)/p\), forcing \(\det_{\mathcal N(G)}(h)\ge p\) under \(D(G)\).
 
-2. **Convex cone duality and binary-trace extremality on free groups.**
-   Under the [Balci--Skandalis pullback characterization](../audits/literature/BS15/Yin_U001.md#bs15-u001), both the sofic trace set \(\mathcal T_{\mathrm{sof}}(F_d)\) (convex by finite disjoint-union block permutations) and the determinant trace set \(\mathcal T_{\mathrm{det}}(F_d)\) (cut out by the decreasing rational polynomial majorants \(g_n^N(A^*A)\) of [Man25](../audits/literature/Man25/Yin_U001.md#finite-word-tests)) are compact convex subsets of \(\mathcal T(F_d)\).
-   By Hahn--Banach separation, a regular group trace \(\mathbf 1_N\) (\(G=F_d/N\)) is non-sofic if and only if some selfadjoint \(x\in\mathbb Q[F_d]\) satisfies \(\chi_\sigma(x)\ge 0\) on every finite permutation character \(\chi_\sigma\) while \(\mathbf 1_N(x)<0\).
-   Whereas [Man25](../audits/literature/Man25/Yin_U001.md#man25-u001) exploits invariant random subgroups whose fractional word traces \(0<\tau(w)\ll 1\) prevent kernel formation, a group trace satisfies \(\mathbf 1_N(w)\in\{0,1\}\), so every word identity in \(G\) produces an exact singular-value kernel erased by \(f(0)=0\).
+2. **Permutation traces and determinant tests.**
+   The [permutation trace criterion](../audits/literature/BS15/Yin_U001.md#bs15-u001) realizes the sofic trace set as a compact convex set in the pointwise topology.
+   Convexity follows by disjoint unions with rational weights obtained by repeating the actions.
+   A separating real functional depends on finitely many coordinates, so a rational selfadjoint group-ring separator suffices after a small change of its constant coefficient.
+   For comparison with the determinant tests use the [rational majorants in C466](../claims/Yin_C_A0466_v1.md#a-rational-logarithm-approximation) with the spectral interval fixed for the particular matrix.
+   The [finite tests in Man25](../audits/literature/Man25/Yin_U001.md#finite-word-tests) also require their size and norm restrictions.
+   The passage from inequalities for the integrated trace of an invariant random subgroup to a single regular group trace remains open.
 
 ## Verified inputs and current obstructions
 
-- The forward implication \(\text{sofic}\Longrightarrow D(G)\) is established in [ES05/Yin_U001](../audits/literature/ES05/Yin_U001.md#es05-u001), the free-group trace formulation in [BS15/Yin_U001](../audits/literature/BS15/Yin_U001.md#bs15-u001), and the rational polynomial logarithm upper bounds in [Man25/Yin_U001](../audits/literature/Man25/Yin_U001.md#finite-word-tests).
-- The HNN determinant construction in [Yin_C_A0463_v1](../claims/Yin_C_A0463_v1.md#statement) (reviewed in [R405](../audits/reviews/Yin_R_A0405_v1.md#finding)) and the semidirect construction in [Yin_C_A0462_v1](../claims/Yin_C_A0462_v1.md#statement) (reviewed in [R404](../audits/reviews/Yin_R_A0404_v1.md#c462-and-a0006-completion-finding) from [Ope26b/Yin_U001](../audits/literature/Ope26b/Yin_U001.md#ope26b-u001)) adjoin external generators to force a low-determinant unit such as \(1+2t\) or \(1+x\) into the defect ideal.
-- **First obstruction (defect-ideal avoidance on fixed groups):** On an un-enlarged group \(G\), a proper two-sided ideal \(\mathcal I\triangleleft\omega(\mathbb F_p[G])\) need not contain \(1+(p-1)g\) (which requires \(1-g\in\mathcal I\) and gives determinant \(p-1<p\) for \(p\ge 3\), \(\operatorname{ord}(g)=\infty\)) or \(1+z\) (which gives determinant \(2^{1/\ell}<2\) in \(\mathbb Q[G]^\times\) for \(p=2\) and odd torsion order \(\ell\ge 3\), as when \(\mathcal I\) is annihilated by the central idempotent of \(z\)).
-- **Second obstruction (non-negativity vs. log-positivity cone gap):** The permutation-nonnegative cone in \(\mathbb Q[F_d]\) is larger than the algebraic sum-of-squares cone, and it remains open whether every permutation-nonnegative separator witnessing \(\mathbf 1_N\notin\mathcal T_{\mathrm{sof}}(F_d)\) can be majorized modulo \(\ker(\lambda_G)\) by matrix-trace evaluations of \(g_n^N(A^*A)\) with \(A\in M_m(\mathbb Z[F_d])\).
+The [projection comparison in C464](../claims/Yin_C_A0464_v1.md#decision-reviewed-modular-comparison) excludes a modular factorization of a higher-trace rational projection through a lower-trace one under the integral determinant bound, with denominators prime to the characteristic.
+The [kernel calculation in C469](../claims/Yin_C_A0469_v1.md#decision-reviewed-kernel-arithmetic) forces analytic injectivity of any lift with a modular left inverse.
+Neither test detects all nonzero reverse defects of square matrices.
+The [rational eigenvalue of C465](../claims/Yin_C_A0465_v1.md#decision-reviewed-rational-eigenvalue) illustrates the force of the test after additional group embeddings.
+It does not settle the test on the original group.
 
 ## Next discriminating steps and decision conditions
 
-1. Classify which elements \(h\in\mathbb Z[G]\cap\mathcal N(G)^\times\) satisfy \(\det_{\mathcal N(G)}(h)<p\) and test whether every nonzero two-sided ideal \(\mathcal I\triangleleft\mathbb F_p[G]\) on a finitely generated group (or on a torsion-free group for \(p\ge 2\)) must intersect the mod-\(p\) reduction of that low-determinant unit locus, or else exhibit a group ring where a proper two-sided ideal avoids all such reductions.
-2. Compare the dual cone generated by the rational polynomial determinant tests \((\operatorname{Tr}_m\otimes\tau)(g_n^N(A^*A))\ge 0\) at binary points \(\tau=\mathbf 1_N\in\{0,1\}^{F_d}\) against finite-index and permutation stability conditions on almost-homomorphisms \(F_d\to S_k\).
-3. **Continuation and redirection conditions:** If Step 1 proves \(D(G)\Longrightarrow\) positive-characteristic matrix stable finiteness (equivalently vector-alphabet surjunctivity of linear cellular automata over \(\mathbb F_p^r\)), retain the theorem as a standalone Claim and test whether full permutation approximation follows; if a proper defect ideal provably avoids all low-determinant lifts, redirect primary weight toward the concrete non-sofic test families in [Yin_S_A0018](Yin_S_A0018.md#route) and the central-extension cocycle permanence tests in [Yin_S_A0022](Yin_S_A0022.md#route).
+First pass from one invertible lift to all matrix polynomials in the divided elements and their adjoints.
+A chain with a bounded kernel dimension should control the change of the omitted-zero logarithm under elimination.
+Then ask which coefficients can be extracted from the ideal by finite-dimensional approximations of a quotient.
+Any argument using a determinant bound on direct powers must state this additional assumption separately.
+If the defect survives only in a subgroup with no useful approximations, return to its intrinsic geometry in [S18](Yin_S_A0018.md#route).
+The search for a converse from arbitrary permutation separators is deferred until an operation on integral matrices can implement a separator that depends on several words.
