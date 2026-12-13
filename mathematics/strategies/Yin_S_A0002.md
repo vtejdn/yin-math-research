@@ -9,6 +9,7 @@ author: Yin
 | --- | --- |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Establish strong-Atiyah integer matrix-rank permanence across infinite-edge amalgams, HNN extensions (including the scaling HNN test group), and subgroup extensions. |
 | [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Establish division-closure regularity and complete deletion of the local commutation condition across graphs of groups, cyclic edges, HNN extensions, and finite-index extensions. |
+| [Yin_T_A0005_v1](../tasks/Yin_T_A0005_v1.md#contract) | Extend graph-of-groups permanence and test finite-extension \(K_0\)-induction surjectivity (or virtual-torsion splitting counterexamples) for bounded-torsion groups with \(\ell(G)<\infty\). |
 
 ## Route
 

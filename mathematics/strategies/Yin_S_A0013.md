@@ -10,6 +10,8 @@ author: Yin
 | --- | --- |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Prove triviality of scalar rational kernel projections and exclude rank-one right-commutator sums on a fixed finite marking, establishing that the affiliated division closure is a division ring. |
 | [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Decide how far the local commutation condition can be removed for finitely generated torsion-free groups via rational kernel-projection membership and rank-one commutator range separation. |
+| [Yin_T_A0005_v1](../tasks/Yin_T_A0005_v1.md#contract) | Test semisimple Artinian structure of \(\mathcal R_{\mathbb C,G}\), scalar equality \(D_{\mathbb C,G}=\mathcal R_{\mathbb C,G}\), and external \(M_{\ell(G)}(\mathcal D)\) inner-rank models for bounded-torsion groups. |
+| [Yin_T_A0006_v1](../tasks/Yin_T_A0006_v1.md#contract) | Complete end-to-end source-proof verification of modular direct-finiteness inputs for the [C434](../claims/Yin_C_A0434_v1.md#statement) integral determinant counterexamples and separate \(\mathcal P_G(B)<0\) from logarithmic divergence \(\mathcal P_G(B)=-\infty\). |
 
 ## Route
 

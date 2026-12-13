@@ -63,6 +63,21 @@ Each Task entrance includes only that route's explicit Task associations.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Yin_S_A0014](Yin_S_A0014.md) | Positive-cone geometry and auxiliary-metric elimination | Yin | paused | The authorized round has completed its discriminating mathematical tests; retain its partial elimination and counterexamples before considering a different bridge mechanism. | [Yin_T_A0004_v1: A common parent extremum principle for affine semicircular determinants](../tasks/Yin_T_A0004_v1.md#contract) | Test geometric partial optimization of positive scale and asymmetric variables as a route to exact common-parent reductions. | Root |
 
+<a id="task-yin_t_a0005"></a>
+## Yin_T_A0005
+
+| Route | Title | Author | Disposition | Priority | Exact Task contract | Association scope | Organization |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Yin_S_A0002](Yin_S_A0002.md) | Graph-of-groups permanence, cyclic amalgamation, and scaling HNN localization | Yin | active | Test subgroup descent when permutation models with constant subgroup coefficients are unavailable, and isolate the finite generation argument for intersecting free vertex groups. | [Yin_T_A0005_v1: The complex-coefficient strong Atiyah conjecture for groups with bounded torsion](../tasks/Yin_T_A0005_v1.md#contract) | Extend graph-of-groups permanence and test finite-extension \(K_0\)-induction surjectivity (or virtual-torsion splitting counterexamples) for bounded-torsion groups with \(\ell(G)&lt;\infty\). | Root |
+| [Yin_S_A0013](Yin_S_A0013.md) | Finite-rank commutators, kernel projections, and division-closure regularity | Yin | active | Test whether a nonintegral rank forced by finite word data would also obstruct complete deletion, and distinguish recovery in an overgroup from recovery in the original group. | [Yin_T_A0005_v1: The complex-coefficient strong Atiyah conjecture for groups with bounded torsion](../tasks/Yin_T_A0005_v1.md#contract) | Test semisimple Artinian structure of \(\mathcal R_{\mathbb C,G}\), scalar equality \(D_{\mathbb C,G}=\mathcal R_{\mathbb C,G}\), and external \(M_{\ell(G)}(\mathcal D)\) inner-rank models for bounded-torsion groups. | Root |
+
+<a id="task-yin_t_a0006"></a>
+## Yin_T_A0006
+
+| Route | Title | Author | Disposition | Priority | Exact Task contract | Association scope | Organization |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Yin_S_A0013](Yin_S_A0013.md) | Finite-rank commutators, kernel projections, and division-closure regularity | Yin | active | Test whether a nonintegral rank forced by finite word data would also obstruct complete deletion, and distinguish recovery in an overgroup from recovery in the original group. | [Yin_T_A0006_v1: The integral Determinant Conjecture for discrete groups](../tasks/Yin_T_A0006_v1.md#contract) | Complete end-to-end source-proof verification of modular direct-finiteness inputs for the &#91;C434&#93;(../claims/Yin_C_A0434_v1.md#statement) integral determinant counterexamples and separate \(\mathcal P_G(B)&lt;0\) from logarithmic divergence \(\mathcal P_G(B)=-\infty\). | Root |
+
 <a id="task-yin_t_f0001"></a>
 ## Yin_T_F0001
 
