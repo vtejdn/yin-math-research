@@ -52,7 +52,7 @@ Consequently, completing a negative resolution of the literal \(\mathcal P_G(B)\
 
 ## Current decision
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-negative-resolution)
 
 ## Lifecycle and completion
 
@@ -68,3 +68,20 @@ Consequently, completing a negative resolution of the literal \(\mathcal P_G(B)\
 | Relation | Target | Scope |
 | --- | --- | --- |
 | contract | [Contract](#contract) | Nonnegativity of the omitted-zero logarithmic Fuglede-Kadison determinant for all finite square integral group-ring matrices over discrete groups, resolved by a complete proof or fully audited counterexample. |
+
+### Decision negative-resolution
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T11:37 |
+| status | completed |
+| authority | Yin instructed fixing the required mathematical materials under ACME rules, completing Task A0006, and then upgrading A0006 to investigate lower bounds. |
+| reason | The unrestricted integral Determinant Conjecture for discrete groups is resolved negatively: Claim Yin_C_A0462_v1 and the complete local source-proof audits Ope26a/Yin_U001 and Ope26b/Yin_U001, verified end to end by independent review Yin_R_A0404_v1, exhibit a finitely generated discrete group G_D, odd matrix size n = 2d+1, and rationally invertible integral matrices A_m in M_n(Z[G_D]) with P_{G_D}(A_m) = -m k_0 theta log 2 < 0, relying on Linnik's classical least-prime theorem as sole external input. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| contract | [Contract](#contract) | Negative resolution of P_G(B) >= 0 (det_{N(G)}^{(1)}(B) >= 1) across discrete groups G and square integral group-ring matrices B in M_k(ZG). |
+| support | [Negative resolution and norm-scaling claim](../claims/Yin_C_A0462_v1.md#decision-proved) | Explicit family A_m in M_{2d+1}(Z[G_D]) with P_{G_D}(A_1) < 0, inf_B P_{G_D}(B) = -infinity, and two-sided logarithmic l^1-norm calibration. |
+| dependency | [Characteristic-two direct-finiteness proof audit](../audits/literature/Ope26a/Yin_U001.md#ope26a-u001) | Complete Sections 1--6 proof audit of Theorem 1.1 of Ope26a, verified independently in Yin_R_A0404_v1#ope26a-source-proof-finding. |
+| dependency | [Group-ring determinant counterexample proof audit](../audits/literature/Ope26b/Yin_U001.md#ope26b-u001) | Complete Sections 1--5 proof audit of Ope26b, verified independently in Yin_R_A0404_v1#ope26b-source-proof-finding. |
+| review | [Independent full-chain completion review](../audits/reviews/Yin_R_A0404_v1.md#c462-and-a0006-completion-finding) | Independent end-to-end verification of Ope26a, Ope26b, Yin_C_A0462_v1, and exact match to the A0006 v1 contract. |

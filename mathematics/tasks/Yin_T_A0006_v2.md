@@ -1,0 +1,89 @@
+---
+author: Yin
+---
+# Lower bounds and determinant-class finiteness for omitted-zero logarithmic group-ring determinants
+
+## Contract
+
+### Upgraded lower-bound questions
+
+Let \(G\) be a discrete group, let \(\lambda_G\) be its left regular representation on \(\ell^2(G)\), and equip \(\mathcal N(G)=\lambda_G(G)''\) with its group trace \(\tau_G(T)=\langle\delta_e,T\delta_e\rangle\).
+For each integer \(k\ge 1\) and each square integral group-ring matrix \(B=\sum_{g\in G}B_g g\in M_k(\mathbb ZG)\) acting by entrywise left convolution \(\lambda_G(B):\ell^2(G)^k\to\ell^2(G)^k\), retain the unnormalized omitted-zero logarithmic Fuglede--Kadison determinant
+\[
+ \mathcal P_G(B):=\int_{(0,\infty)}\log t\,d\operatorname{Tr}_G\mathbf 1_{[0,t]}\bigl(|\lambda_G(B)|\bigr)\in[-\infty,\infty),
+ \qquad
+ \det_{\mathcal N(G)}^{(1)}(B):=\exp\bigl(\mathcal P_G(B)\bigr)\in[0,\infty),
+\]
+where \(\operatorname{Tr}_G:=\operatorname{Tr}_k\otimes\tau_G\) (\(\operatorname{Tr}_k(I_k)=k\)), \(\mathcal P_G(0):=0\), and \(\|B\|_{\ell^1}:=\sum_{g\in G}\sum_{i,j=1}^k |(B_g)_{ij}|\).
+
+The [completed v1 negative resolution](Yin_T_A0006_v1.md#decision-negative-resolution) ([C462](../claims/Yin_C_A0462_v1.md#statement), independently reviewed in [R404](../audits/reviews/Yin_R_A0404_v1.md#c462-and-a0006-completion-finding)) disproves \(\mathcal P_G(B)\ge 0\) and establishes that even on a single fixed finitely generated group \(G_D\) and fixed matrix size \(n=2d+1\),
+\[
+ \inf_{B\in M_n(\mathbb Z[G_D])}\mathcal P_{G_D}(B)=-\infty.
+\]
+Thus no matrix-independent constant lower bound \(\mathcal P_G(B)\ge -C(G,k)>-\infty\) can hold across \(M_k(\mathbb ZG)\).
+This upgraded contract asks whether \(\mathcal P_G(B)\) nevertheless admits a **finite lower bound** in the two remaining natural senses, tracked both for all discrete groups and for the torsion-free class central to the Atiyah conjectures:
+
+1. **Individual lower bound (\(L^2\)-determinant class finiteness).**
+   Determine whether every discrete group \(G\) (and, specifically, every torsion-free discrete group \(G\)), every \(k\ge 1\), and every \(B\in M_k(\mathbb ZG)\) satisfy
+   \[
+    \mathcal P_G(B)>-\infty
+    \qquad\bigl(\text{equivalently }\det_{\mathcal N(G)}^{(1)}(B)>0\bigr).
+    \tag{1}
+   \]
+2. **Complexity-controlled and template-uniform lower bounds.**
+   Determine whether \(\mathcal P_G(B)\) admits an explicit finite lower bound depending only on matrix size and coefficient complexity,
+   \[
+    \mathcal P_G(B)\ge -F\bigl(k,\|B\|_{\ell^1}\bigr)>-\infty
+    \qquad\bigl(\text{or }-F(G,k,\|B\|_{\ell^1})>-\infty\text{ for fixed }G\bigr),
+    \tag{2}
+   \]
+   such as a logarithmic bound \(-C_k\log(\|B\|_{\ell^1}+1)\) matching the [C462](../claims/Yin_C_A0462_v1.md#statement) eq. (5) witness rate, and in particular whether every fixed formal integral word-matrix template \(Y\in M_k(\mathbb ZF_r)\) enjoys a uniform lower bound \(\inf_G\mathcal P_G(Y(G))>-\infty\) across all \(r\)-marked discrete groups (or across all \(r\)-marked torsion-free groups), including the bounded-\(\ell^1\)-norm conjugacy-orbit triple \(M_i=A_0+bA_1+s^{-i}bs^iA_2\) of [C413](../claims/Yin_C_A0413_v1.md#two-ways-in-which-the-test-could-fail) eq. (5).
+
+### Reduction to finitely generated groups and completion criteria
+
+Right-coset decomposition of \(\ell^2(G)\) preserves \(\mathcal P_G(B)\) upon passing to the finitely generated support subgroup \(H=\langle\bigcup_{i,j}\operatorname{supp}(B_{ij})\rangle\le G\), so both questions (1) and (2) reduce to finitely generated discrete groups.
+
+Completion of this upgraded Task requires resolving the lower-bound hierarchy with complete proofs or fully audited counterexamples and an independent full-chain review covering the exact contract:
+- Either prove individual determinant-class finiteness (1) across all discrete groups (or prove (1) for torsion-free groups while exhibiting an audited divergence \(\mathcal P_G(B)=-\infty\) with torsion) and settle whether a complexity-controlled lower bound (2) in \((k,\|B\|_{\ell^1})\) holds or fails on bounded-\(\ell^1\)-norm sequences;
+- Or exhibit an explicit discrete group \(G\), an integer \(k\ge 1\), and a matrix \(B\in M_k(\mathbb ZG)\) with \(\mathcal P_G(B)=-\infty\) (\(\det_{\mathcal N(G)}^{(1)}(B)=0\)), which simultaneously refutes both (1) and (2) for that group class, and determine whether such divergence can occur on a torsion-free group.
+Partial resolutions establishing (2) for restricted group classes, sharpening the optimal growth rate of \(F(k,\|B\|_{\ell^1})\) beyond \(\log(\|B\|_{\ell^1}+1)\), or separating fixed-template lower bounds from varying-support \(\|B\|_{\ell^1}\)-bounds count as substantive progress without closing the full contract prematurely.
+
+## Starting results and structural equivalences
+
+1. **Completed `v1` baseline and logarithmic \(\ell^1\)-norm calibration ([C462](../claims/Yin_C_A0462_v1.md#decision-proved), [Ope26a/Yin_U001](../audits/literature/Ope26a/Yin_U001.md#ope26a-u001), [Ope26b/Yin_U001](../audits/literature/Ope26b/Yin_U001.md#ope26b-u001), [R404](../audits/reviews/Yin_R_A0404_v1.md#c462-and-a0006-completion-finding)).**
+   The witness matrices \(A_m\in M_{2d+1}(\mathbb Z[G_D])\) (\(m\ge 1\)) satisfy \(\mathcal P_{G_D}(A_m)=-m k_0\theta\log 2\to -\infty\), refuting \(\mathcal P_G(B)\ge 0\) and every matrix-independent lower bound \(\mathcal P_G(B)\ge -C(G,k)\).
+   However, every \(A_m\) is invertible in \(M_{2d+1}(\mathbb Q[G_D])\), hence satisfies \(\mathcal P_{G_D}(A_m)>-\infty\) individually, and its canonical reduced lifts obey two-sided logarithmic scaling
+   \[
+    -\theta\log\bigl(\|A_m\|_{\ell^1}+1\bigr)
+    <\mathcal P_{G_D}(A_m)
+    \le -c_1\log\bigl(\|A_m\|_{\ell^1}+1\bigr).
+   \]
+   Thus any candidate lower bound \(-F(k,\|B\|_{\ell^1})\) in (2) across general discrete groups must grow at least as fast as \(c\log(\|B\|_{\ell^1}+1)\) as \(\|B\|_{\ell^1}\to\infty\) (and conditionally on `MD26`, the same holds on the finitely presented torsion-free universal group \(U\) at \(k=2\) via [C434](../claims/Yin_C_A0434_v1.md#statement)).
+2. **Unconditional reduction of singular matrices to injective positive integral Gram matrices ([C461](../claims/Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities), reviewed in [R403](../audits/reviews/Yin_R_A0403_v1.md#uniform-nullities)).**
+   Both in the class of all discrete groups and in the class of all torsion-free discrete groups (without assuming any Atiyah failure or rank jump), individual determinant-class finiteness \(\mathcal P_G(B)>-\infty\) for **every** square integral matrix \(B\) throughout the class is equivalent to strict positivity \(\det_{\mathcal N(G)}(T)>0\) (\(\mathcal P_G(T)>-\infty\)) for **every injective positive integral Gram matrix** \(T=W^*W\) throughout that class.
+3. **Promotion from individual finiteness (1) to template-uniform lower bounds and Atiyah consequences ([C448](../claims/Yin_C_A0448_v1.md#statement), [C461](../claims/Yin_C_A0461_v1.md#any-jump-and-an-injective-matrix-of-determinant-zero), [C447](../claims/Yin_C_A0447_v1.md#statement)).**
+   In the class of all finitely generated discrete groups allowing torsion (unconditionally, using the order-two averaging projection), individual determinant-class finiteness (1) already forces absence of marked-space nullity jumps and uniform template lower bounds \(\inf_Q\mathcal P_Q(Y(Q))>-\infty\) for fixed word templates; contrapositively, any marked-space nullity jump anywhere in the unrestricted class automatically produces an injective positive integral Gram matrix \(T(J)\) of determinant zero (\(\mathcal P_J(T(J))=-\infty\), [C461](../claims/Yin_C_A0461_v1.md#any-jump-and-an-injective-matrix-of-determinant-zero) eq. (1)).
+   In the torsion-free class, individual determinant-class finiteness (1) on groups of word-problem degree \(0'\) combined with the finitely presented torsion-free strong Atiyah conjecture \(\mathsf A_{\mathrm{fp}}\) ([Yin_T_A0007](Yin_T_A0007_v1.md#contract)) already suffices to establish the full torsion-free strong Atiyah conjecture \(\mathsf A\) ([Yin_T_A0001](Yin_T_A0001_v1.md#contract)) without requiring the refuted \(\mathcal P_G(B)\ge 0\) inequality ([C448](../claims/Yin_C_A0448_v1.md#statement)).
+
+## Current decision
+
+[Selected decision](#decision-reopened-lower-bounds)
+
+## Lifecycle and completion
+
+### Decision reopened-lower-bounds
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T11:37 |
+| status | active |
+| authority | Yin instructed completing A0006 v1 after fixing its audited counterexample materials and upgrading A0006 to investigate whether a lower bound holds. |
+| reason | With P_G(B) >= 0 and matrix-independent lower bounds inf_B P_G(B) > -infinity refuted by Yin_C_A0462_v1, the decisive open determinant questions are individual L^2-determinant class finiteness P_G(B) > -infinity and complexity-controlled lower bounds in matrix size k and the l^1-norm of B (including uniform lower bounds on bounded-norm templates). |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| contract | [Contract](#contract) | Individual L^2-determinant class finiteness P_G(B) > -infinity and complexity-controlled or template-uniform lower bounds across discrete and torsion-free groups. |
+| support | [Completed v1 negative resolution](Yin_T_A0006_v1.md#decision-negative-resolution) | Audited refutation of P_G(B) >= 0 on G_D with Linnik's theorem as sole external input. |
+| support | [Fixed-size unbounded negativity and logarithmic norm rate](../claims/Yin_C_A0462_v1.md#decision-proved) | Refutation of matrix-independent lower bounds and two-sided logarithmic l^1-norm witness calibration. |
+| support | [Injective Gram reduction and jump-to-zero-determinant promotion](../claims/Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities) | Equivalence of general determinant class with injective positive integral Gram matrices and construction of determinant-zero injective matrices from marked nullity jumps. |
+| support | [Torsion-free uniform template bounds and Atiyah bridge](../claims/Yin_C_A0448_v1.md#statement) | Sufficiency of individual determinant-class finiteness at word-problem degree 0' together with A_fp for full torsion-free strong Atiyah. |

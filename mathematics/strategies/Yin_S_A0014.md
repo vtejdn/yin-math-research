@@ -13,8 +13,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | The authorized round has completed its discriminating mathematical tests; retain its partial elimination and counterexamples before considering a different bridge mechanism. |
+| disposition | superseded |
+| priority | Moved to the F-series free-probability line as [Yin_S_F0038](Yin_S_F0038.md) under [Yin_T_F0018_v1](../tasks/Yin_T_F0018_v1.md#contract); retain this A-series record only for historical address continuity. |
 
 ## Current Question or Precise Target
 
@@ -45,4 +45,4 @@ The route is paused after the authorized additional round, not declared refuted 
 Do not repeat the positive-reference fiber, stable-domain substitution or symmetry-only gauge proposal without changing the mathematical mechanism that their counterexamples address.
 A useful reconsideration would give an explicit partial-duality or repolarization map with common admissible variables and justified optimization orders, bypassing those precise obstructions.
 The existing HS-side retraction may then serve as an input, but its value inequality alone does not recover the general objective.
-Another research round requires its applicable human authorization; the owning Task remains mathematically unresolved.
+Another research round requires its applicable human authorization; the continuing active Task and paused route now reside in the F-series at [Yin_T_F0018_v1](../tasks/Yin_T_F0018_v1.md#contract) and [Yin_S_F0038](Yin_S_F0038.md).

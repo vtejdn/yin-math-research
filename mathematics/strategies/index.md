@@ -61,7 +61,7 @@ Each Task entrance includes only that route's explicit Task associations.
 
 | Route | Title | Author | Disposition | Priority | Exact Task contract | Association scope | Organization |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Yin_S_A0014](Yin_S_A0014.md) | Positive-cone geometry and auxiliary-metric elimination | Yin | paused | The authorized round has completed its discriminating mathematical tests; retain its partial elimination and counterexamples before considering a different bridge mechanism. | [Yin_T_A0004_v1: A common parent extremum principle for affine semicircular determinants](../tasks/Yin_T_A0004_v1.md#contract) | Test geometric partial optimization of positive scale and asymmetric variables as a route to exact common-parent reductions. | Root |
+| [Yin_S_A0014](Yin_S_A0014.md) | Positive-cone geometry and auxiliary-metric elimination | Yin | superseded | Moved to the F-series free-probability line as &#91;Yin_S_F0038&#93;(Yin_S_F0038.md) under &#91;Yin_T_F0018_v1&#93;(../tasks/Yin_T_F0018_v1.md#contract); retain this A-series record only for historical address continuity. | [Yin_T_A0004_v1: A common parent extremum principle for affine semicircular determinants](../tasks/Yin_T_A0004_v1.md#contract) | Test geometric partial optimization of positive scale and asymmetric variables as a route to exact common-parent reductions. | Root |
 
 <a id="task-yin_t_a0005"></a>
 ## Yin_T_A0005
@@ -76,7 +76,15 @@ Each Task entrance includes only that route's explicit Task associations.
 
 | Route | Title | Author | Disposition | Priority | Exact Task contract | Association scope | Organization |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Yin_S_A0013](Yin_S_A0013.md) | Finite-rank commutators, kernel projections, and division-closure regularity | Yin | active | Test whether a nonintegral rank forced by finite word data would also obstruct complete deletion, and distinguish recovery in an overgroup from recovery in the original group. | [Yin_T_A0006_v1: The integral Determinant Conjecture for discrete groups](../tasks/Yin_T_A0006_v1.md#contract) | Complete end-to-end source-proof verification of modular direct-finiteness inputs for the &#91;C434&#93;(../claims/Yin_C_A0434_v1.md#statement) integral determinant counterexamples and separate \(\mathcal P_G(B)&lt;0\) from logarithmic divergence \(\mathcal P_G(B)=-\infty\). | Root |
+| [Yin_S_A0013](Yin_S_A0013.md) | Finite-rank commutators, kernel projections, and division-closure regularity | Yin | active | Test whether a nonintegral rank forced by finite word data would also obstruct complete deletion, and distinguish recovery in an overgroup from recovery in the original group. | [Yin_T_A0006_v2: Lower bounds and determinant-class finiteness for omitted-zero logarithmic group-ring determinants](../tasks/Yin_T_A0006_v2.md#contract) | Test individual \(L^2\)-determinant class finiteness \(\mathcal P_G(B)&gt;-\infty\) and \(\ell^1\)-norm / fixed-template lower bounds \(\mathcal P_G(B)\ge -F(k,\&#124;B\&#124;_{\ell^1})&gt;-\infty\) following the audited negative resolution of \(\mathcal P_G(B)\ge 0\) (&#91;C462&#93;(../claims/Yin_C_A0462_v1.md#statement)). | Root |
+
+<a id="task-yin_t_a0007"></a>
+## Yin_T_A0007
+
+| Route | Title | Author | Disposition | Priority | Exact Task contract | Association scope | Organization |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Yin_S_A0002](Yin_S_A0002.md) | Graph-of-groups permanence, cyclic amalgamation, and scaling HNN localization | Yin | active | Test subgroup descent when permutation models with constant subgroup coefficients are unavailable, and isolate the finite generation argument for intersecting free vertex groups. | [Yin_T_A0007_v1: The complex-coefficient strong Atiyah conjecture for finitely presented torsion-free groups](../tasks/Yin_T_A0007_v1.md#contract) | Establish strong-Atiyah permanence across finite HNN and amalgamated towers building finitely presented torsion-free groups, including Chiodo's universal finitely presented torsion-free group \(U\). | Root |
+| [Yin_S_A0013](Yin_S_A0013.md) | Finite-rank commutators, kernel projections, and division-closure regularity | Yin | active | Test whether a nonintegral rank forced by finite word data would also obstruct complete deletion, and distinguish recovery in an overgroup from recovery in the original group. | [Yin_T_A0007_v1: The complex-coefficient strong Atiyah conjecture for finitely presented torsion-free groups](../tasks/Yin_T_A0007_v1.md#contract) | Test division-closure regularity, recursive word-problem trace constraints, and conjugacy-orbit rank stability on finitely presented torsion-free groups and the single universal group \(U\). | Root |
 
 <a id="task-yin_t_f0001"></a>
 ## Yin_T_F0001
@@ -210,6 +218,13 @@ Each Task entrance includes only that route's explicit Task associations.
 | [Yin_S_F0032](Yin_S_F0032.md) | Finite-variance spectral controls and the planar logarithmic defect | Yin | completed | The &#91;ordinary planar potential and Brown limit&#93;(../claims/Yin_C_F0186_v47.md#statement) and &#91;two ordinary determinant upper limits&#93;(../claims/Yin_C_F0385_v15.md#statement) cover the three original contracts. | [Yin_T_F0014_v1: Dimension-limsup determinants of scalar-valued Wigner polynomials](../tasks/Yin_T_F0014_v1.md#contract) | Determinant limsup through exact linearization and justified scalar subclasses, retaining every fixed parameter and repeated-variable obligations. | Root |
 | [Yin_S_F0034](Yin_S_F0034.md) | Negative inertia and the remaining determinant at a nonreal shift | Yin | superseded | The &#91;general determinant comparison&#93;(../claims/Yin_C_F0385_v15.md#scalar) resolves the fixed-point objective through the &#91;main route&#93;(Yin_S_F0032.md#route). The separate count of exactly real eigenvalues has no general resolution here. | [Yin_T_F0014_v1: Dimension-limsup determinants of scalar-valued Wigner polynomials](../tasks/Yin_T_F0014_v1.md#contract) | Determine the logarithmic contribution of the exceptional nonreal roots. | Root |
 | &#8627; [Yin_S_F0037](Yin_S_F0037.md) | Trace observations after omitting irregular Wigner entries | Yin | completed | Completed for each fixed positive absolutely continuous mass in every strict upper law, with arbitrary diagonal laws in the contract. | [Yin_T_F0014_v1: Dimension-limsup determinants of scalar-valued Wigner polynomials](../tasks/Yin_T_F0014_v1.md#contract) | Prescribed-shift limsups, including the value of the polynomial at zero. | Parent outside this view: [Yin_S_F0035](Yin_S_F0035.md#route) |
+
+<a id="task-yin_t_f0018"></a>
+## Yin_T_F0018
+
+| Route | Title | Author | Disposition | Priority | Exact Task contract | Association scope | Organization |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Yin_S_F0038](Yin_S_F0038.md) | Positive-cone geometry and auxiliary-metric elimination | Yin | paused | The authorized round has completed its discriminating mathematical tests; retain its partial elimination and counterexamples before considering a different bridge mechanism. | [Yin_T_F0018_v1: A common parent extremum principle for affine semicircular determinants](../tasks/Yin_T_F0018_v1.md#contract) | Test geometric partial optimization of positive scale and asymmetric variables as a route to exact common-parent reductions. | Root |
 
 ## Feedback and Derived Routes
 

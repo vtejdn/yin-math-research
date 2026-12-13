@@ -11,7 +11,7 @@ Status: rolling comparison and parent-action research; the common two-eliminatio
 Sections 1–7 use the retained 2026-10-10 deduction, not an adopted Claim or a new independent proof of the full C_F0124 determinant theorem.
 Sections 9–10 received a fresh-agent local proof check against the Dyson and certificate inputs, without using either earlier optimization equality.
 That first-round check covers (P5)–(P14), not the unresolved common-elimination claim, the entire draft, or the later calculations.
-The additional round under [Task A0004](../tasks/Yin_T_A0004_v1.md#contract) is retained in Sections 14–18; its fixed mathematical extractions own their actual assessments and review scope.
+The additional round under [Task F0018](../tasks/Yin_T_F0018_v1.md#contract) (transferred from the retired A-series registration [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#decision-moved-to-f0018)) is retained in Sections 14–18; its fixed mathematical extractions own their actual assessments and review scope.
 
 ## Question and scope
 
@@ -462,7 +462,7 @@ No interpolation or global convexity result is needed by the proof of (P11).
 
 ## 14. Source recognition and the additional authorized round
 
-The subsequent round is the new [Task A0004](../tasks/Yin_T_A0004_v1.md#contract), with the [positive-cone and auxiliary-metric route](../strategies/Yin_S_A0014.md).
+The subsequent round is [Task F0018](../tasks/Yin_T_F0018_v1.md#contract), with the [positive-cone and auxiliary-metric route](../strategies/Yin_S_F0038.md).
 It does not reopen the completed Task F0008.
 The common-parent contract concerns the original unregularized formulas; a common regularization would be sufficient but is not an additional required target.
 
@@ -475,7 +475,7 @@ The strictness consequence in (P22) follows globally after combining the feasibl
 
 ## 15. An exact one-sided elimination, not just a symmetric slice
 
-The first fixed extraction of this round is the [Pauli-fiber elimination theorem](../claims/Yin_C_A0391_v1.md#statement).
+The first fixed extraction of this round is the [Pauli-fiber elimination theorem](../claims/Yin_C_F0389_v1.md#statement).
 For the unregularized enlarged parent in (P15), give \(C\) the strict full-stability domain \(\mathcal B_\Theta\) and allow every Hermitian \(Q\), without an inertia restriction.
 Its quadratic envelope is geodesically convex by the checked Kar26 geometry.
 Two finite geometric midpoint averages define the explicit retraction
@@ -505,7 +505,7 @@ It has not become an elimination of the signed-Schur problem, whose domains and 
 
 ## 16. A sharp obstruction to positive-reference elimination
 
-The second fixed extraction is the [positive-reference metric-fiber counterexample](../claims/Yin_C_A0392_v1.md#statement).
+The second fixed extraction is the [positive-reference metric-fiber counterexample](../claims/Yin_C_F0390_v1.md#statement).
 It tests the enlargement \(H=L+\eta(b)\), \(L>0\), of the general Schur response, followed by optimization over the remaining positive reference on \(cbc=H\).
 At \(c=I\), this fiber is exactly \(b-\eta(b)>0\), not the whole positive cone.
 For
@@ -649,4 +649,4 @@ Equation (P24) proves a genuine HS-side elimination of asymmetric positive varia
 Equation (P26) refutes elimination through the tested positive-reference metric fiber, and (P27)–(P31) explain independent failures of stable-domain substitution and symmetry-only repair.
 These are precise partial results and candidate obstructions, not a proof that no natural common parent can exist.
 Finishing this route would still require a partial-duality or repolarization theorem connecting the signed-Schur ordered problem and the stable-envelope fibers while preserving the actual domains and extremum orders.
-The [Task](../tasks/Yin_T_A0004_v1.md#contract) therefore remains uncompleted; the two fixed extractions own their actual review findings, while the additional draft calculations retain only their explicitly stated local-check scope.
+The [Task](../tasks/Yin_T_F0018_v1.md#contract) therefore remains uncompleted; the two fixed extractions own their actual review findings, while the additional draft calculations retain only their explicitly stated local-check scope.
