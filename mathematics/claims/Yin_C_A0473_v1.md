@@ -411,7 +411,7 @@ The direct-power argument leaves the case of arbitrary normal \(p\)-subgroups an
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-coset-coefficients)
 
 ## Assessment history
 
@@ -434,3 +434,25 @@ The direct-power argument leaves the case of arbitrary normal \(p\)-subgroups an
 | support | [AP17](../literature/pdf/AP17.pdf#page=16) | Theorem 7.4 and Claim 7.5 on tensor separation, with the finite rectangular construction proved here. |
 | support | [C434](Yin_C_A0434_v1.md#integral-elimination-to-two-rows) | The scalar block elimination adapted in (7) to a rectangular inverse. |
 | support | [Sofic approximation](../audits/literature/JZ19/Yin_U001.md#rank-and-approximation-definitions) | Finite permutation models giving (2) over every prime field. |
+
+### Decision reviewed-coset-coefficients
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T18:08 |
+| status | proved |
+| reason | The tensor separation and finite-support bounds establish the conditional claims. The Schur implication used as a hypothesis is supplied by [C474](Yin_C_A0474_v1.md#decision-reviewed-schur-realization). The direct-power assertion retains its extra group hypotheses. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Coset coefficients, the bound on denominators, nilpotence and the two stable finiteness criteria under their stated hypotheses. |
+| argument | [Argument](#argument) | Exact rectangular compression, integral pivot, finite supports, separation for abelian kernels, partial diagonals and the limits of the ideal argument. |
+| dependency | [Schur realization](Yin_C_A0474_v1.md#statement) | Explicit hypothesis (1) at the group under test, including the direct power only in part 4. |
+| dependency | [FK52](../audits/literature/FK52/Yin_U001.md#bounded-multiplicativity-and-the-finite-tracial-adaptation) | Logarithmic determinant of the invertible pivot in (7) for the summed matrix trace. |
+| dependency | [Luc22](../audits/literature/Luc22/Yin_U001.md#the-determinant-excludes-the-kernel) | The circle logarithm for an infinite-order element in the first limit of the ideal argument. |
+| dependency | [ES05](../audits/literature/ES05/Yin_U001.md#es05-u001) | Determinant bound for the free group used in the nonamenable example only. |
+| support | [AP17](../literature/pdf/AP17.pdf#page=16) | Theorem 7.4 and Claim 7.5 on tensor separation, with the finite rectangular construction proved here. |
+| support | [C434](Yin_C_A0434_v1.md#integral-elimination-to-two-rows) | The scalar block elimination adapted in (7) to a rectangular inverse. |
+| support | [Sofic approximation](../audits/literature/JZ19/Yin_U001.md#rank-and-approximation-definitions) | Finite permutation models giving (2) over every prime field. |
+| dependency | [Finitely generated abelian groups](../literature/pdf/Hun74.pdf#page=102) | Theorem II.2.1, p. 76, on the finite-index free subgroup used in part 2. |
+| review | [Independent finding R414](../audits/reviews/Yin_R_A0414_v1.md#finding) | Conditional proof, including both group classes, the growth test and the limits of the ideal argument. The review checks the statement of C474 at the application. |

@@ -23,6 +23,11 @@ author: Yin
 
 ## Current allocation
 
+The joint [coefficient comparison in S24](Yin_S_A0024.md#route) concerns the original determinant bound and a possible weaker size-dependent hypothesis.
+It tests the transfer from algebraic to complex ranks in A0001, A0004 and A0005.
+The [simultaneous prime construction in S25](Yin_S_A0025.md#route) already rules out the proposed logarithmic scale for integral scalars with torsion.
+Rank multiplicities and logarithmic rates remain separate issues.
+
 For [A0006 v2](../tasks/Yin_T_A0006_v2.md#contract), [S23](Yin_S_A0023.md#route) tests the new rational eigenvalue and the resampling estimate against finite and infinite random components.
 The [eigenvalue of C465](../claims/Yin_C_A0465_v1.md#decision-reviewed-rational-eigenvalue) has integer multiplicity and therefore gives no violation of A0001 on its own.
 A bounded-coefficient example with persistent loss of rank would return to the marked convergence and kernel questions below.

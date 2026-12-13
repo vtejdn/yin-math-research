@@ -1,0 +1,49 @@
+---
+author: Yin
+---
+# Combining prime factorizations while controlling the size and coefficients of a single operator
+
+## Task associations
+
+| Task | Scope |
+| --- | --- |
+| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Decide how far simultaneous modular factorizations can lower the determinant at fixed size, at bounded coefficient norm and on a single integral matrix, separately for torsion-free groups. |
+
+## Route
+
+| Field | Value |
+| --- | --- |
+| disposition | active |
+| priority | Seek fixed size on torsion-free groups and bounded support in the unrestricted case, using the size of the loss relative to the cost of each elimination. |
+| parent | [Yin_S_A0013](Yin_S_A0013.md#route) |
+
+## Feedback and lineage
+
+| Relation | Source | Scope |
+| --- | --- | --- |
+| feedback | [Yin_S_A0024](Yin_S_A0024.md#current-question) | Testing the dimensional constant in the proposed lower bound led to combining compression over different prime fields. |
+| feedback | [Yin_S_A0023](Yin_S_A0023.md#current-question-and-mechanism) | A spectral mass at a rational value with a large denominator can be used if the cost of realizing it at many scales is sufficiently low. |
+
+## Current question
+
+Suppose a common target on \(t\) coordinates factors modulo \(p\) through \(d_p\) coordinates, for many distinct primes \(p\).
+If \(q\) is their product, a diagonal pivot \(p I_{d_p}\) at each prime allows the Schur complement to divide the target by \(q\).
+The positive contribution of these pivots to the logarithm is \(\sum_p d_p\log p\).
+The [common involution and integral lift](../claims/Yin_C_A0478_v1.md#combining-the-congruences) specify the actual congruences, including the sign and factor \(q/p\).
+
+## Inputs and obstruction
+
+With torsion the [prime field construction](../claims/Yin_C_A0477_v1.md#decision-reviewed-large-prime-compression) and the [scalar construction](../claims/Yin_C_A0478_v1.md#decision-reviewed-scalar-loss) give polynomial loss as a function of the coefficient norm on one finitely presented group.
+The scalar is invertible over the rational group ring.
+The coefficient norm grows, so the construction cannot yet be used as a single divergent logarithm.
+In the torsion-free setting the [marked-line construction](../claims/Yin_C_A0479_v1.md#statement) and [tensor powers of a relator matrix](../claims/Yin_C_A0480_v1.md#statement) give a separate test in growing dimensions.
+The finite matrix units used in the scalar construction are unavailable by the same method.
+
+## Next step and decision conditions
+
+With a triangular Schur complement one can prescribe an integral superdiagonal for the output block, leaving its determinant unchanged when the diagonal is fixed.
+Check how many unit pivots are obtained and how much the remaining coefficients grow.
+For a fixed-size counterexample to the logarithmic bound it suffices to spend a logarithmic coefficient cost of smaller order than the total negative logarithm, after all pivot contributions.
+For a single divergent example one needs a different estimate controlling the trace spent on every encoded block.
+Test both costs explicitly before passing to a limit.
+If the transfer forces a fractional analytic dimension, send that obstruction back to the [shared rank question](Yin_S_A0013.md#route).

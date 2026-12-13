@@ -125,7 +125,7 @@ The ring assertion applies.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-schur-realization)
 
 ## Assessment history
 
@@ -144,3 +144,19 @@ The ring assertion applies.
 | dependency | [Change of metric](Yin_C_A0347_v7.md#pseudodeterminants-under-a-change-of-metric) | Change in the omitted-zero logarithm under a bounded invertible matrix with ordinary determinant one. |
 | dependency | [HS07](../audits/literature/HS07/Yin_U001.md#bounded-triangular-factorization) | Triangular factorization for the pivot and for the injective diagonal on the orthogonal complement of the kernel. |
 | support | [S17](../strategies/Yin_S_A0017.md#current-question-and-mechanism) | The initial Schur argument for one invertible lift. |
+
+### Decision reviewed-schur-realization
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T18:08 |
+| status | proved |
+| reason | The kernel trace stays bounded as the length increases, so the two limits justify passing the bound through Schur complements even with singular outputs. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Integral Schur realizations with sublinear pivot cost, closure under ring operations and division of modular defects. |
+| argument | [Argument](#argument) | Product realization, the positive diagonal chain, the complementary projection estimates and the explicit pivot. |
+| dependency | [Change of metric](Yin_C_A0347_v7.md#pseudodeterminants-under-a-change-of-metric) | Change in the omitted-zero logarithm under a bounded invertible matrix with ordinary determinant one. |
+| dependency | [HS07](../audits/literature/HS07/Yin_U001.md#bounded-triangular-factorization) | Triangular factorization for the pivot and for the injective diagonal on the orthogonal complement of the kernel. |
+| review | [Independent finding R415](../audits/reviews/Yin_R_A0415_v1.md#finding) | Full proof including the rational inverse of the pivot, the integral realization rules and both limits. |

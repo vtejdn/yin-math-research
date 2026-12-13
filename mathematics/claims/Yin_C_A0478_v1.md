@@ -188,7 +188,7 @@ Taking the largest even \(N\le s^{1/(5B+4)}\) gives the supremum bound, and (1) 
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-scalar-loss)
 
 ## Assessment history
 
@@ -209,3 +209,22 @@ Taking the largest even \(N\le s^{1/(5B+4)}\) gives the supremum bound, and (1) 
 | dependency | [Fuglede and Kadison](../audits/literature/FK52/Yin_U001.md#bounded-multiplicativity-and-the-finite-tracial-adaptation) | Products of bounded invertibles with the finite trace rescaled to the summed trace. |
 | dependency | [Chiodo](../literature/pdf/Chi14--arxiv-v4.pdf#page=3) | Theorem 2.2 embeds the recursively presented free product in a finitely presented group. |
 | support | [Ope26a](../audits/literature/Ope26a/Yin_U001.md#local-to-global-group-construction-and-packing) | The finite character matrix units motivate the scalar construction with denominator at most twice the next integer. |
+
+### Decision reviewed-scalar-loss
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T18:17 |
+| status | proved |
+| reason | The common projection, simultaneous prime pivots and integral scalar representation give the claimed polynomial loss at size one, preserving an eigenspace of the stated trace in the universal overgroup. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Polynomial loss for invertible scalars on one finitely presented group, with the common reducing eigenspace. |
+| argument | [Argument](#argument) | Prime product, common involution, integral elimination, spectral subspace, finite matrix units and embedding. |
+| dependency | [C477](Yin_C_A0477_v1.md#statement) | Uniform polynomial size and support with at least the fourth power of the prime as the ratio of rows to intermediate columns. |
+| dependency | [Diekert and Weiß](../literature/pdf/DW13--arxiv-v3.pdf#page=23) | Corollary 3.9 and Example 3.11 give the two embeddings for each cyclic amalgam. |
+| dependency | [Fuglede and Kadison](../audits/literature/FK52/Yin_U001.md#bounded-multiplicativity-and-the-finite-tracial-adaptation) | Products of bounded invertibles with the finite trace rescaled to the summed trace. |
+| dependency | [Chiodo](../literature/pdf/Chi14--arxiv-v4.pdf#page=3) | Theorem 2.2 embeds the recursively presented free product in a finitely presented group. |
+| support | [Ope26a](../audits/literature/Ope26a/Yin_U001.md#local-to-global-group-construction-and-packing) | The finite character matrix units motivate the scalar construction with denominator at most twice the next integer. |
+| review | [Independent finding R420](../audits/reviews/Yin_R_A0420_v1.md#scalar-determinant-loss) | Whole argument, including a separate [check of C477](../audits/reviews/Yin_R_A0420_v1.md#prime-field-compression), the arithmetic estimates, embeddings and spectral calculation. |

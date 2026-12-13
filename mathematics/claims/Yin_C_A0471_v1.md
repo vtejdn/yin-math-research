@@ -168,7 +168,7 @@ Equation (6) now gives (2).
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-height-bound)
 
 ## Assessment history
 
@@ -188,3 +188,23 @@ Equation (6) now gives (2).
 | dependency | [Polynomial tests](Yin_C_A0466_v1.md#decision-reviewed-finite-tests) | The logarithm approximation used for a direct product with a free abelian group. |
 | dependency | [Multiplicativity](../audits/literature/FK52/Yin_U001.md#bounded-multiplicativity-and-the-finite-tracial-adaptation) | Bounded maps on their supports, including dense range without a bounded inverse. |
 | dependency | [Ring of integers](#paying-only-for-the-denominator-ideal) | The26b, Tags 032L and 034X, for the number field and local principality. |
+
+### Decision reviewed-height-bound
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T18:08 |
+| status | proved |
+| reason | The polynomial specialization keeps the ranks of the products, so growth of the powers removes the basis cost. The interpolation step is also the affine case of [C128](Yin_C_A0128_v1.md#interpolation-on-the-coordinate-ring). |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Equations (1) and (2) for singular matrices and the improvement at full rank. |
+| argument | [Argument](#argument) | Interpolation, the full-rank products on the supports, the finite abelian reductions, denominator lattices and the limit in the power. |
+| dependency | [Metric formula](Yin_C_A0347_v7.md#pseudodeterminants-under-a-change-of-metric) | Scaling chosen columns in the presence of a kernel. |
+| dependency | [Polynomial tests](Yin_C_A0466_v1.md#decision-reviewed-finite-tests) | The logarithm approximation used for a direct product with a free abelian group. |
+| dependency | [Multiplicativity](../audits/literature/FK52/Yin_U001.md#bounded-multiplicativity-and-the-finite-tracial-adaptation) | Bounded maps on their supports, including dense range without a bounded inverse. |
+| dependency | [Ring of integers](#paying-only-for-the-denominator-ideal) | The26b, Tags 032L and 034X, for the number field and local principality. |
+| support | [C128](Yin_C_A0128_v1.md#interpolation-on-the-coordinate-ring) | Earlier version of rank interpolation over a general affine variety. |
+| support | [Sch01](../literature/pdf/Sch01--arxiv-v2.pdf#page=6) | Theorem 1.21 and the [erratum](../literature/pdf/Sch01--arxiv-v2.pdf#page=27) for comparison with the direct abelian product argument. |
+| review | [Independent finding R416](../audits/reviews/Yin_R_A0416_v1.md#finding) | Full argument, denominator scaling, bounds on support corners, full-rank improvement and comparisons with C128 and Sch01. |

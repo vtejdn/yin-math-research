@@ -302,6 +302,10 @@ The [determinant and sofic radicals](../claims/Yin_C_A0466_v1.md#statement) are 
 A [local embedding into finite groups](../claims/Yin_C_A0467_v1.md#finite-local-models-of-the-kernel) is required only on the chosen finite set and its indicated products.
 The [lamp degree and regularized logarithm](../claims/Yin_C_A0468_v1.md#statement) are defined for a transitive set of coordinates and an invariant field law.
 The [negative central summand](../claims/Yin_C_A0470_v1.md#statement) uses a normalized group trace on the summand and the sum of the matrix diagonal traces.
+The [summed proximity of an algebraic tuple](../claims/Yin_C_A0472_v1.md#statement) counts every field embedding and uses the index of the common denominator ideal.
+The [coset coefficient of a reverse defect](../claims/Yin_C_A0473_v1.md#statement) depends on the specified quotient and its approximation over the prime field.
+The [cost of an integral realization](../claims/Yin_C_A0474_v1.md#operations-on-integral-realizations) is the logarithmic determinant of the pivot.
+The [weighted estimate on one group](../claims/Yin_C_A0475_v1.md#statement) specifies the size and coefficient dependence of the lower bound used in [complex specialization](../claims/Yin_C_A0476_v1.md#statement).
 
 ### Sparse complexes and formal matrix localization
 

@@ -607,7 +607,7 @@ The isolated-component estimate is proved directly in (9)–(10), so the proof d
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-summed-proximity)
 
 ## Assessment history
 
@@ -631,3 +631,25 @@ The isolated-component estimate is proved directly in (9)–(10), so the proof d
 | support | [CP99](../literature/pdf/CP99.pdf#page=7) | Isolated-component Hilbert bound, with a direct proof here. |
 | support | [Mas07b](../literature/pdf/Mas07b.pdf#page=14) | Auxiliary varieties and restriction lattices in the second preprint. |
 | support | [Mas07](../literature/pdf/Mas07.pdf#page=12) | Projective approximation cycles and the two possible changes of dimension in the third preprint. |
+
+### Decision reviewed-summed-proximity
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T18:08 |
+| status | proved |
+| reason | The direct cut estimates, weighted minimum and affine height comparison prove the stated total proximity with two real constraints at a complex evaluation. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Approximation for an algebraically independent tuple with a prescribed nonvanishing polynomial and the full denominator ideal. |
+| argument | [Argument](#argument) | Chow forms, restrictions and their covolumes, the descent in dimension and size, and conversion to the affine height. |
+| dependency | [Cha89](../literature/pdf/Cha89.pdf#page=2) | Upper Hilbert estimate for an equidimensional geometrically reduced homogeneous ideal over the rationals. |
+| dependency | [VauND](../literature/pdf/VauND.pdf#page=4) | Theorems 3.8–3.9 for full lattices in their Euclidean spans. |
+| dependency | [Projective sections](#chow-forms-and-norms) | The26b, Tags 01WC, 0B2N and 0FD6, on the incidence projection and general linear sections. |
+| dependency | [Valuation extension](#cutting-a-variety-by-an-integral-form) | The26b, Tag 00IA, for a valuation ring dominating the indicated localization in a splitting field. |
+| dependency | [Ring of integers](#the-affine-chart-and-the-denominator-ideal) | The26b, Tags 032L and 034X, for the number field and local principality of fractional ideals. |
+| support | [CP99](../literature/pdf/CP99.pdf#page=7) | Isolated-component Hilbert bound, with a direct proof here. |
+| support | [Mas07b](../literature/pdf/Mas07b.pdf#page=14) | Auxiliary varieties and restriction lattices in the second preprint. |
+| support | [Mas07](../literature/pdf/Mas07.pdf#page=12) | Projective approximation cycles and the two possible changes of dimension in the third preprint. |
+| review | [Independent finding R413](../audits/reviews/Yin_R_A0413_v1.md#finding) | Full argument including the denominator ideal, all embeddings, the external inputs and the metric limitation of the source comparison. |

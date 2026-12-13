@@ -164,7 +164,7 @@ It gives no such inference from individual finiteness alone.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-weighted-lattice)
 
 ## Assessment history
 
@@ -187,3 +187,24 @@ It gives no such inference from individual finiteness alone.
 | dependency | [HS07](../audits/literature/HS07/Yin_U001.md#bounded-triangular-factorization) | Determinant of a positive invertible block by Schur pivots. |
 | support | [VauND](../literature/pdf/VauND.pdf#page=4) | Theorem 3.8 for the lattice box argument proved directly above. |
 | support | [C471](Yin_C_A0471_v1.md#powers-retaining-their-full-initial-rank) | Origin of the independent variables for the adjoint, used here on finite boxes. |
+
+### Decision reviewed-weighted-lattice
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T18:08 |
+| status | proved |
+| reason | The rank estimate in a finite box and the weighted lattice bound yield (2) under (1), with a nonnegative integer degree bound and a constant independent of the number field. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | The uniform lower bound (2) over every field and tuple under (1) on one group. |
+| argument | [Argument](#argument) | No wrap on the inner box, product restrictions, loss of rank, simultaneous multiplier and coefficient norm after scalar restriction. |
+| dependency | [C128](Yin_C_A0128_v1.md#interpolation-on-the-coordinate-ring) | The polynomial rank maximum outside a countable union of proper algebraic subsets. |
+| dependency | [C471, ideal identity](Yin_C_A0471_v1.md#paying-only-for-the-denominator-ideal) | Only (6) and its number field hypotheses, independent of the determinant bound. |
+| dependency | [Change of metric](Yin_C_A0347_v7.md#pseudodeterminants-under-a-change-of-metric) | Change of basis with an error at most a constant times the matrix size. |
+| dependency | [FK52](../audits/literature/FK52/Yin_U001.md#bounded-multiplicativity-and-the-finite-tracial-adaptation) | Ordinary logarithms of the restricted factors on their supports. |
+| dependency | [HS07](../audits/literature/HS07/Yin_U001.md#bounded-triangular-factorization) | Determinant of a positive invertible block by Schur pivots. |
+| support | [VauND](../literature/pdf/VauND.pdf#page=4) | Theorem 3.8 for the lattice box argument proved directly above. |
+| support | [C471](Yin_C_A0471_v1.md#powers-retaining-their-full-initial-rank) | Origin of the independent variables for the adjoint, used here on finite boxes. |
+| review | [Independent finding R417](../audits/reviews/Yin_R_A0417_v1.md#finding) | Full conditional estimate, including the sole ideal identity imported from C471 and the order of the limits. |

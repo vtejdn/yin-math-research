@@ -240,7 +240,7 @@ The existence proof guarantees termination for sufficiently large \(p\).
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-large-prime-compression)
 
 ## Assessment history
 
@@ -261,3 +261,22 @@ The existence proof guarantees termination for sufficiently large \(p\).
 | dependency | [Ope26a, avoidance](../literature/pdf/Ope26a.pdf#page=20) | Lemma 5.7, pp. 20–21, with the displayed estimates for this event family. |
 | support | [Ope26a construction](../audits/literature/Ope26a/Yin_U001.md#finite-field-simplex-and-line-sums) | Lemma 2.1, Sections 3–4 and Theorem 5.1 with its proof in Section 5, adapted in the argument to new density and fields. |
 | support | [C464](Yin_C_A0464_v1.md#the-incidence-group-before-the-character-construction) | Starting trace comparison using the local averages. |
+
+### Decision reviewed-large-prime-compression
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T18:17 |
+| status | proved |
+| reason | The denser puncture set preserves the occupancy and polygon estimates. Packing on the nontrivial central summand gives the fourth-power ratio and the uniform polynomial size bound over the prime field. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Uniform polynomial support and a ratio at least the fourth power of the prime for the rectangular factorization. |
+| argument | [Argument](#argument) | Sampling, direction spaces, local lemma, interpolation, embedded local groups and the packing over the prime field. |
+| dependency | [Xyl11](../literature/pdf/Xyl11.pdf#page=1) | Theorem 1.1, pp. 65–66, for the least prime in a coprime residue class. |
+| dependency | [Ope26a, local groups](../literature/pdf/Ope26a.pdf#page=7) | Section 3.1 and Lemma 3.2, pp. 7–9, for the finite presentation and local embeddings at girth twelve. |
+| dependency | [Ope26a, avoidance](../literature/pdf/Ope26a.pdf#page=20) | Lemma 5.7, pp. 20–21, with the displayed estimates for this event family. |
+| support | [Ope26a construction](../audits/literature/Ope26a/Yin_U001.md#finite-field-simplex-and-line-sums) | Lemma 2.1, Sections 3–4 and Theorem 5.1 with its proof in Section 5, adapted in the argument to new density and fields. |
+| support | [C464](Yin_C_A0464_v1.md#the-incidence-group-before-the-character-construction) | Starting trace comparison using the local averages. |
+| review | [Independent finding R419](../audits/reviews/Yin_R_A0419_v1.md#finding) | Full proof including the change of characteristic, local embeddings and avoidance, with the least-prime theorem used at statement level. |

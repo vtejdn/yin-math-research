@@ -395,6 +395,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0415](Yin_R_A0415_v1.md#finding) | Schur realizations and closure under division of reverse defects in C474 | [v1](Yin_R_A0415_v1.md) |
 | [Yin_R_A0416](Yin_R_A0416_v1.md#finding) | The height bound with a variable adjoint for singular matrices in C471 | [v1](Yin_R_A0416_v1.md) |
 | [Yin_R_A0417](Yin_R_A0417_v1.md#finding) | The logarithmic bound on one group and the cost of algebraic specialization in C475 | [v1](Yin_R_A0417_v1.md) |
+| [Yin_R_A0418](Yin_R_A0418_v1.md#finding) | Complex ranks, rational expressions and marked convergence in C476 | [v1](Yin_R_A0418_v1.md) |
+| [Yin_R_A0419](Yin_R_A0419_v1.md#finding) | Rectangular factorizations over large prime fields in C477 | [v1](Yin_R_A0419_v1.md) |
+| [Yin_R_A0420](Yin_R_A0420_v1.md#scalar-determinant-loss) | Polynomial determinant loss for invertible integral scalars in C478 | [v1](Yin_R_A0420_v1.md) |
+| [Yin_R_A0421](Yin_R_A0421_v1.md#modular-factorizations) | Two modular factorizations on torsion-free groups in C479 | [v1](Yin_R_A0421_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
