@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek a descent that forces finite-extension denominators to be one, and test which subgroup filtrations can be recovered beyond finite-index separation. |
+| priority | Test which actions force agreement without a denominator bound, and seek descent of finite-extension denominators to one in the simultaneous localization. |
 
 ## Current allocation
 
@@ -44,6 +44,18 @@ The [regular closure theorem](../claims/Yin_C_A0399_v4.md#decision-reviewed-regu
 It also computes the full additive group of graph ranks from the vertex rank groups when the individual denominators are finite and the incidences have agreement.
 This gives complete deletion for arbitrary graphs of virtually locally indicable groups and for the specified actions on a finite product of trees even with permutations of the factors.
 For a finite-index subgroup of index \(m\) with denominator one, the proof gives a denominator dividing \(m\) for the overgroup.
+
+The [amenable action theorem](../claims/Yin_C_A0411_v1.md#decision-reviewed-amenable-actions), independently checked in [R353](../audits/reviews/Yin_R_A0353_v1.md#amenable-actions), transfers agreement from all point stabilizers at finite ambient denominator.
+Its relative version combines these actions with arbitrary graphs and extensions in the quotient.
+It gives (6) there for vertices of finite denominator in the stated classes even without one common denominator.
+For graphs of torsion-free amenable and locally indicable groups, and the operations in (7) there, any failure of integer ranks already produces a scalar zero product of nonzero elements in an amenable subgroup.
+This implication requires no denominator assumption.
+The remaining amenable problem belongs to [the scalar investigation](Yin_S_A0010.md#route).
+
+For a free quotient the [simultaneous optimizer](../claims/Yin_C_A0408_v1.md#decision-reviewed-simultaneous-ranks), independently reviewed in [R350](../audits/reviews/Yin_R_A0350_v1.md#simultaneous-ranks), gives the exact expected kernel support over the normal subgroup when its dimensions in the fixed center have a common grid.
+The [nilpotence theorem](../claims/Yin_C_A0409_v1.md#decision-reviewed-nilpotence-index) and [R351](../audits/reviews/Yin_R_A0351_v1.md#nilpotence-index) identify the optimal bound on the individual denominators with the supremal nilpotence index upstairs.
+Test whether one can also descend the crossing realizations using this grid.
+A group-ring kernel has no prescribed finite support in the quotient, so finite polynomial inputs alone do not settle the question.
 
 The [finite-extension investigation](Yin_S_A0001.md#route) is active after the [central root reduction](../claims/Yin_C_A0036_v2.md#decision-reviewed-central-roots-and-intersections).
 The two paused substrategies are [Yin_S_A0005](Yin_S_A0005.md#route) on amalgamated subordination and [Yin_S_A0012](Yin_S_A0012.md#route) on unitary corner deformations.

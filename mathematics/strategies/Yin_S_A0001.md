@@ -16,7 +16,7 @@ author: Yin
 | --- | --- |
 | parent | [Graph-of-groups permanence, cyclic amalgamation, and scaling HNN localization](Yin_S_A0002.md#route) |
 | disposition | active |
-| priority | Test a prime that permutes tree factors using simultaneous localization at stabilizers, and retain denominator descent at a reversing character. |
+| priority | Test whether the projective classes of the simultaneous localization in the finite extension come from the group ring, starting with the torsion-free family exchanging two trees. |
 
 ## Current allocation
 
@@ -40,9 +40,15 @@ The latter step does not apply to a general homogeneous involution in the affili
 The [trace estimate](../claims/Yin_C_A0400_v1.md#decision-reviewed-controlled-trace) and its [independent review](../audits/reviews/Yin_R_A0342_v1.md#controlled-trace) exclude approximations to a homogeneous unitary of prime order with a fixed number of group labels, bounded norm and vanishing unnormalized trace-norm error at matrix sizes prime to the order.
 Allowing the support to grow removes that conclusion even for the circle control.
 
-For two factors exchanged by an element of the group, test localization at the matrices coming from both families of vertex stabilizers.
-At the subgroup preserving each tree there are two separate graph descriptions of the division closure.
-Determine whether passing to a common ring before adjoining the permutation can retain the generation of projective classes by the original ring.
+The [simultaneous localization](../claims/Yin_C_A0407_v1.md#decision-reviewed-simultaneous-localization), independently checked in [R349](../audits/reviews/Yin_R_A0349_v1.md#simultaneous-localization), gives an invariant hereditary subring \(S\) using all conjugate vertex denominators at one coordinate of the product.
+The finite crossed product \(B\) surjects on projective classes onto \(D_G\).
+In index two the decisive equation over \(S\) is \(\alpha(X)X=h I_n\) in odd size.
+One finite list of vertex denominators suffices for the divisibility test on graded representations, with a finite list of group elements sufficient for ordinary homomorphisms at bounded target denominator.
+
+The [arithmetic family](../claims/Yin_C_A0410_v1.md#decision-reviewed-tree-exchange-family), independently checked in [R352](../audits/reviews/Yin_R_A0352_v1.md#tree-exchange-family), is torsion-free and exchanges two trees of degree \(q+1\) for each prime power \(q\equiv3\bmod4\).
+Every subgroup of odd finite index requires group-level faithfulness for any graded representation of odd degree and odd target denominator.
+No finite-index subgroup has a character onto the integers.
+Use the case \(q=3\) to test whether an odd solution would force an integral projective trace by lifting its class from \(\mathbb CG\).
 A positive assertion must control the map on projective classes in the extension itself.
 Surjectivity for either graph before the extension is insufficient.
 Further examples already covered by Linnell's class do not receive a separate allocation.

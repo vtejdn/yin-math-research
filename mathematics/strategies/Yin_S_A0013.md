@@ -16,11 +16,19 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Determine when the Hankel realization descends to the original coefficient ring and when the support of a kernel does so over a cyclic or free quotient. |
+| priority | Test whether a central block rank can dominate a convex combination of the others, and extend the finite Hankel recovery to the invariant central grid. |
 
 ## Current allocation
 
 This main strategy governs intrinsic affiliated-operator and finite-rank right-commutator analysis inside \(U_G=L^0(\mathcal N(G))\) on a fixed finitely generated torsion-free group \(G\), without assuming a graph-of-groups decomposition ([Yin_S_A0002](Yin_S_A0002.md#route)) or amenability ([Yin_S_A0010](Yin_S_A0010.md#route)).
+
+The [comparison of block ranks](../claims/Yin_C_A0412_v1.md#decision-reviewed-comparison-of-block-ranks), independently checked in [R354](../audits/reviews/Yin_R_A0354_v1.md#comparison-of-block-ranks), gives an exact criterion for complete deletion at finite denominator.
+A failure forces a single block rank to dominate a convex combination of the other block ranks on every group-ring matrix.
+Pairwise comparisons alone have not been proved sufficient for detecting failure.
+In a torsion-free failure with finite denominator, some subgroup of finite index has the same failure and has an infinite-order central element invisible in every finite-dimensional unitary representation.
+This excludes residually finite groups and groups with all nonidentity conjugacy classes infinite under the denominator hypothesis.
+For an amenable quotient, failure at a normal subgroup of finite denominator persists even if the overgroup has no common denominator.
+Test the remaining comparison on two copies using the diagonal inclusion, keeping track of which central projections an actual rank estimate can detect.
 
 The [tree defect theorem](../claims/Yin_C_A0404_v1.md#decision-reviewed-one-tree-defect), independently checked in [R346](../audits/reviews/Yin_R_A0346_v1.md#one-tree-defect), proves that the two bounded fraction defects have the same rank for the rooted tree of any free basis.
 Checking one suffices for a finite free basis.
@@ -34,7 +42,8 @@ It characterizes the two coincident closures starting from all bounded kernel co
 For coefficients from the group regular closure a common denominator of kernel matrix ranks allows descent.
 For a countable group with infinite nonidentity conjugacy classes, this denominator condition is already equivalent to descent on the indicated positive-power partial isometries.
 For a wreath product with an infinite cyclic shift, this last test detects integrality on all direct powers of the lamp group.
-Test whether one can use discrete invariant ranks on the center in place of a single scalar denominator.
+The [simultaneous rank formula](../claims/Yin_C_A0408_v1.md#decision-reviewed-simultaneous-ranks) and [nilpotence criterion](../claims/Yin_C_A0409_v1.md#decision-reviewed-nilpotence-index) now give expected support descent and equality of rank groups over any free quotient under the indicated invariant central gap.
+For the Hankel realization, test whether the semilinear shifts force the nested finite column and row bounds to be attained at uniform word lengths on all invariant central cuts.
 
 For a single \(x\in D_G\), the [one-variable calculation](../claims/Yin_C_A0401_v1.md#decision-reviewed-laurent-ideals), independently checked in [R343](../audits/reviews/Yin_R_A0343_v1.md#whole-finding), replaces the kernel-projection test by a pure tensor in two principal ideals of \(M_2(D_G[z^{\pm1}])\).
 This tensor vanishes exactly when the right ideal is projective, equivalently flat.

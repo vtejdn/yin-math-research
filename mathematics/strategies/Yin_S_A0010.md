@@ -22,6 +22,12 @@ author: Yin
 
 This main strategy governs scalar group-ring zero-divisor and square-zero analysis via triple-commutator normality (\(\operatorname{ad}_D^3(D^*)=0\Rightarrow[D,D^*]=0\), [C095](../claims/Yin_C_A0095_v1.md#statement)) together with the torsion-free amenable equivalence `A0001` \(\iff\) `A0002` (\(\Rightarrow\) `A0003`), keeping a clear boundary from Bass--Serre subgroup extensions ([Yin_S_A0002](Yin_S_A0002.md#route)) and non-amenable affiliated finite-rank commutator descent ([Yin_S_A0013](Yin_S_A0013.md#route)).
 
+The [nilpotence theorem](../claims/Yin_C_A0409_v1.md#decision-reviewed-nilpotence-index), independently checked in [R351](../audits/reviews/Yin_R_A0351_v1.md#nilpotence-index), gives the exact scalar rank denominator for an extension of a torsion-free amenable group by a free group.
+It is the supremum of the nilpotence indices in either complex group ring, with infinity allowed.
+The [graph and extension reduction](../claims/Yin_C_A0411_v1.md#decision-reviewed-amenable-actions) and [R353](../audits/reviews/Yin_R_A0353_v1.md#amenable-actions) transfer a failure in the class of (7) to a failure on an amenable subgroup.
+In seeking a contradiction, separate an unbounded sequence of nilpotence indices on one fixed group from the amplification obtained by changing the group.
+None of these results forbids a single nonzero nilpotent in a torsion-free amenable group.
+
 The [central scalar test](../claims/Yin_C_A0403_v1.md#decision-reviewed-cyclic-tests), independently reviewed in [R345](../audits/reviews/Yin_R_A0345_v1.md#cyclic-tests), uses an actual group-ring input and an absolutely summable resolvent for any finite zero product.
 In (3) the limiting crossing rank per height equals twice the smaller support trace of the two positive inputs.
 It is enough to prevent this strictly positive growth for the indicated orthogonal pair over a wreath product with one central variable.

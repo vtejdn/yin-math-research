@@ -257,6 +257,16 @@ The [Hankel blocks and finite module rank](../claims/Yin_C_A0406_v1.md#the-two-c
 The [first moment criterion](../claims/Yin_C_A0402_v1.md#first-moment-test) uses every central cut for an arbitrary finite tracial coefficient algebra.
 The [two tree models](../claims/Yin_C_A0402_v1.md#tree-tests), [one-dimensional first returns and orthogonal pair](../claims/Yin_C_A0403_v1.md#two-scalar-tests) and [planar contours](../claims/Yin_C_A0405_v1.md#the-local-permutation) specify different coordinates retained by their expectations.
 
+### Rank denominators and the regular closure
+
+The [simultaneous ring and the size test](../claims/Yin_C_A0407_v1.md#a-formula-for-the-denominator) use vertex stabilizers and their conjugates in a finite extension.
+The [arithmetic construction](../claims/Yin_C_A0410_v1.md#construction) specifies the factor exchange for the two equal-valency trees and the quotient of order four.
+The [invariant rank objectives](../claims/Yin_C_A0408_v1.md#a-uniform-formula) and [fixed central algebra](../claims/Yin_C_A0408_v1.md#a-free-quotient) distinguish a common spectral grid from a scalar trace denominator.
+The [nilpotence index and overlapping central supports](../claims/Yin_C_A0409_v1.md#statement) use scalar elements and orthogonal projections before matrix amplification.
+The [amenable actions and quotient classes](../claims/Yin_C_A0411_v1.md#ranks-subgroups-and-quotient-classes) use the Følner condition on sets and the filtration of regular subspaces.
+The [normalized block ranks](../claims/Yin_C_A0412_v1.md#a-test-on-matrices-over-the-original-group-ring) count each block identity as one and sum over matrix coordinates.
+The [unitary representation test](../claims/Yin_C_A0412_v1.md#finite-dimensional-unitary-representations) distinguishes the subgroup of finite conjugacy classes, its torsion subgroup and the common kernel of finite-dimensional unitary representations.
+
 ### Group approximation, Hughes freeness and rational complexity
 
 | Concept and exact home | Source convention and use |
