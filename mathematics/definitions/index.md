@@ -296,6 +296,9 @@ The [permitted inputs and operations](../claims/Yin_C_A0429_v1.md#the-permitted-
 The [dyadic models](../claims/Yin_C_A0429_v1.md#a-bound-for-the-one-atom-model) test ambient soficity with torsion allowed.
 The [graded Betti numbers](../claims/Yin_C_A0430_v1.md#counterexamples) count shifts in a minimal graded resolution, with the [pure resolutions](../claims/Yin_C_A0430_v1.md#pure-resolutions-and-symmetric-matrices) normalized by the number of degree zero generators.
 The [kernel spaces and their polynomial multiples](../claims/Yin_C_A0430_v1.md#a-further-test-in-the-twisted-models) use the input degree before shifting.
+The [valuation length of a matrix](../claims/Yin_C_A0431_v1.md#a-ring-for-evaluating-the-truncated-expressions) permits negative valuations with a separate bound at zero.
+The [localization at the quotient and its graded image spaces](../claims/Yin_C_A0432_v1.md#a-formula-using-the-localization-at-the-quotient) retain the conjugation action in the grading.
+The [central parameter](../claims/Yin_C_A0433_v1.md#a-ring-with-a-central-parameter) is fixed by the finite quotient, which can permute the other indeterminates.
 
 ### Marked groups and ordered pencils
 

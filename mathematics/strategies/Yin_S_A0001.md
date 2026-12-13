@@ -24,6 +24,11 @@ This substrategy of [Yin_S_A0002](Yin_S_A0002.md#route) handles finite-index nor
 For A0003, two-way transfer of complete deletion across finite-index inclusions is already proved in [L73](../ledger/Yin_L_A0073_v1.md#scope-of-the-transfer).
 The crossed-product comparison and the index-two calibration for A0001 are retained results, not a current independent investigation.
 
+The [denominator comparison for abelian kernels](../claims/Yin_C_A0433_v1.md#decision-reviewed-virtual-tree-quotients), independently checked in [R375](../audits/reviews/Yin_R_A0375_v1.md#virtual-tree-quotients), applies to all extensions of the arithmetic exchange groups by torsion-free abelian groups with finite action image.
+It permits a deformation on the simultaneous vertex localization without carrying the full division ring into the deformation.
+If the quotient has denominator one then the extension does too.
+This implication does not distinguish the two possible denominators for the exchange group itself.
+
 On 2026-12-12 UTC the [central root and conjugation theorem](../claims/Yin_C_A0036_v2.md#decision-reviewed-central-roots-and-intersections), independently checked in [R67 v2](../audits/reviews/Yin_R_A0067_v2.md#whole-finding), gave a test of the full finite-extension question.
 It suffices and is necessary to exclude \(x^p=h\) in \(D_H\) for each prime \(p\) and each central element \(h\) of infinite order in a torsion-free group \(H\) with integer ranks and torsion-free \(H/\langle h\rangle\).
 The root itself is allowed to be noncentral.

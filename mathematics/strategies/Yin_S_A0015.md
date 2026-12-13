@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Determine whether the ranks in the twisted polynomial models are integral for an arbitrary five-dimensional irreducible action and test the missing central extension step. |
+| priority | Extend the domain result to five-dimensional actions and test whether the graded localization can be used without the first Tor condition. |
 
 ## Current allocation
 
@@ -44,10 +44,16 @@ The twisted models also have integral normalized limits for the spans of polynom
 The first family fails this test, while the second family in seven variables fails it at the next kernel.
 For five and six variables try to control the degrees of new kernel generators, or exclude the square summable relative gaps required in five variables by (3) there.
 
-For a nonsplit extension, retain the factor from multiplying representatives beyond the least degree.
-Test first a central infinite cyclic kernel whose generator cannot be detected by the filtered rational representations in C428.
-A formal elimination at the augmentation of that generator needs a reason why its pivots measure the actual regular rank.
-The purpose of this test is to separate the effect of the extension class from a constraint on the linear action.
+For nonsplit extensions the [central cyclic formula](../claims/Yin_C_A0431_v1.md#decision-reviewed-central-cyclic-towers) and [R373](../audits/reviews/Yin_R_A0373_v1.md#finding) recover ranks using the quotients by increasing powers of one prime on the kernel.
+The [multivariable formula](../claims/Yin_C_A0432_v1.md#decision-reviewed-abelian-towers), independently checked in [R374](../audits/reviews/Yin_R_A0374_v1.md#abelian-towers), allows a noncentral abelian kernel between the integral and prime-local lattices.
+The comparisons at fixed truncation order use soficity of the indicated tower.
+The formula in the localized ring also requires integral ranks and the idempotent-ideal condition (3) there on the torsion-free quotient.
+Under (F) this proves integrality on the extension.
+Test whether further terms of a quotient relation can be controlled if that ideal has a nonzero first quotient.
+
+A different [denominator comparison](../claims/Yin_C_A0433_v1.md#decision-reviewed-virtual-tree-quotients) and [R375](../audits/reviews/Yin_R_A0375_v1.md#virtual-tree-quotients) work for every torsion-free abelian kernel with finite action image over a group virtually acting on a tree with free vertex stabilizers.
+Here the denominator divides that of the quotient without the tower or a splitting.
+Use [the finite-extension strategy](Yin_S_A0001.md#current-allocation) for the remaining parity question in the quotient itself.
 
 ## Decision conditions and contribution
 

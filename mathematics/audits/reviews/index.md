@@ -354,6 +354,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0370](Yin_R_A0370_v1.md#unipotent-extensions) | Independent review of integral ranks for unipotent actions and extensions with a free kernel | [v1](Yin_R_A0370_v1.md) |
 | [Yin_R_A0371](Yin_R_A0371_v1.md#recovery-in-overgroups) | Independent review of kernel projection recovery in overgroups | [v1](Yin_R_A0371_v1.md) |
 | [Yin_R_A0372](Yin_R_A0372_v1.md#graded-rank-tests) | Independent review of graded Betti limits and generic rank | [v1](Yin_R_A0372_v1.md) |
+| [Yin_R_A0373](Yin_R_A0373_v1.md#finding) | Independent review of central cyclic extensions and truncation lengths | [v1](Yin_R_A0373_v1.md) |
+| [Yin_R_A0374](Yin_R_A0374_v1.md#abelian-towers) | Independent review of ranks for extensions by abelian groups of finite rational rank | [v1](Yin_R_A0374_v1.md) |
+| [Yin_R_A0375](Yin_R_A0375_v1.md#virtual-tree-quotients) | Independent review of rank denominators for extensions of groups virtually acting on a tree | [v1](Yin_R_A0375_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
