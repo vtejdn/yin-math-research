@@ -16,7 +16,7 @@ author: Yin
 | --- | --- |
 | parent | [Graph-of-groups permanence, cyclic amalgamation, and scaling HNN localization](Yin_S_A0002.md#route) |
 | disposition | active |
-| priority | Test whether the projective classes of the simultaneous localization in the finite extension come from the group ring, starting with the torsion-free family exchanging two trees. |
+| priority | Determine whether the noncyclic vertex matrices create a class of odd dimension after the cyclic denominators have been inverted in the exchange family. |
 
 ## Current allocation
 
@@ -48,7 +48,12 @@ One finite list of vertex denominators suffices for the divisibility test on gra
 The [arithmetic family](../claims/Yin_C_A0410_v1.md#decision-reviewed-tree-exchange-family), independently checked in [R352](../audits/reviews/Yin_R_A0352_v1.md#tree-exchange-family), is torsion-free and exchanges two trees of degree \(q+1\) for each prime power \(q\equiv3\bmod4\).
 Every subgroup of odd finite index requires group-level faithfulness for any graded representation of odd degree and odd target denominator.
 No finite-index subgroup has a character onto the integers.
-Use the case \(q=3\) to test whether an odd solution would force an integral projective trace by lifting its class from \(\mathbb CG\).
+The [formal localization argument](../claims/Yin_C_A0424_v1.md#decision-reviewed-formal-vertex-localization), independently checked in [R366](../audits/reviews/Yin_R_A0366_v1.md#formal-vertex-localization), puts the same odd-size criterion in the formal ring even without injectivity into the affiliated algebra.
+For this family, inverting matrices from each individual cyclic vertex subgroup creates no such odd solution.
+The cones of these denominators generate a category with vanishing first negative \(K\)-group, by grouping them according to their maximal abelian centralizers in \(K\) and the normalizers in \(G\).
+A direct endomorphism algebra calculation on the smaller individual modules fails the required flatness test on both sides.
+Test the remaining obstruction in the quotient by this category, taking into account the morphisms created by the quotient.
+In particular, conjugate stabilizers in the same direction can be commensurable, so the double coset calculation for centralizers does not extend directly.
 A positive assertion must control the map on projective classes in the extension itself.
 Surjectivity for either graph before the extension is insufficient.
 Further examples already covered by Linnell's class do not receive a separate allocation.

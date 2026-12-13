@@ -345,6 +345,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0361](Yin_R_A0361_v1.md#divided-differences) | Independent review of divided differences and cocycle tests for subgroup coefficients | [v1](Yin_R_A0361_v1.md) |
 | [Yin_R_A0362](Yin_R_A0362_v1.md#central-rank-tests) | Independent review of central projections and simultaneous ranks at bounded nilpotence index | [v1](Yin_R_A0362_v1.md) |
 | [Yin_R_A0363](Yin_R_A0363_v1.md#crossed-product-filtrations) | Independent review of filtrations in crossed products and the subgroup test by measurable cocycles | [v1](Yin_R_A0363_v1.md) |
+| [Yin_R_A0364](Yin_R_A0364_v1.md#invariant-partitions) | Independent review of invariant random partitions, subgroup supports and finite conjugacy coefficients | [v1](Yin_R_A0364_v1.md) |
+| [Yin_R_A0365](Yin_R_A0365_v1.md#free-flags) | Independent review of uniform free flags and the length bound for sparse exact complexes | [v1](Yin_R_A0365_v1.md) |
+| [Yin_R_A0366](Yin_R_A0366_v1.md#formal-vertex-localization) | Independent review of formal localization, cyclic vertex denominators and the tree exchange | [v1](Yin_R_A0366_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

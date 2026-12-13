@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test subgroup descent by actions with finite returns, and seek descent of finite-extension denominators to one in the simultaneous localization. |
+| priority | Extend subgroup descent past the finite-return criterion and test whether a noncyclic denominator can give odd rank in a tree exchange. |
 
 ## Current allocation
 
@@ -63,7 +63,14 @@ A measurable cocycle to a countable member of \(\mathcal A\) that restricts to a
 This allows nonabelian targets and in particular measure free factors in the stated class.
 For virtually finitely generated abelian edges the [divided difference test](../claims/Yin_C_A0419_v1.md#decision-reviewed-divided-differences) and [R361](../audits/reviews/Yin_R_A0361_v1.md#divided-differences) also allow the tracial representation families in (2) there.
 These tests impose conditions on each embedding of the edge group.
-For a weaker condition, investigate whether a finite-measure set in an infinite measure action can replace a finite coset window when almost every subgroup orbit visits the set only finitely often.
+
+The [random partition theorem](../claims/Yin_C_A0422_v1.md#decision-reviewed-invariant-partitions), independently checked in [R364](../audits/reviews/Yin_R_A0364_v1.md#invariant-partitions), permits a finite-measure set in place of a finite coset window.
+Arbitrarily small relative boundary and almost surely finite returns under the subgroup give equality of filtrations.
+For a cyclic center, passing to the space of orbits and working in finite corners gives vanishing of the nonidentity coefficient of every center-valued rank.
+Summability of the exponential of the negative scaled squared displacement for every positive scale suffices.
+Decay of the pair probabilities alone does not give the summability used here.
+At an infinite subgroup, relative property (T) excludes both this finite-return condition and the nonzero phase tests.
+For this remaining case investigate a method using algebraic specializations of the subgroup coefficients.
 
 For a free quotient the [simultaneous optimizer](../claims/Yin_C_A0408_v1.md#decision-reviewed-simultaneous-ranks), independently reviewed in [R350](../audits/reviews/Yin_R_A0350_v1.md#simultaneous-ranks), gives the exact expected kernel support over the normal subgroup when its dimensions in the fixed center have a common grid.
 The [nilpotence theorem](../claims/Yin_C_A0409_v1.md#decision-reviewed-nilpotence-index) and [R351](../audits/reviews/Yin_R_A0351_v1.md#nilpotence-index) identify the optimal bound on the individual denominators with the supremal nilpotence index upstairs.

@@ -277,6 +277,14 @@ The [finite conjugacy center and the two indices](../claims/Yin_C_A0418_v1.md#co
 The [operator Loewner matrices](../claims/Yin_C_A0419_v1.md#families-of-representations) use pairwise distinct circle points and an unnormalized tracial rank, extending the [finite-dimensional convention](../literature/pdf/MA06.pdf#page=2).
 The [coefficient and ambient crossed products](../claims/Yin_C_A0421_v1.md#rings-inside-finite-tracial-algebras) use different closures even for all affiliated coefficients.
 The [measurable cocycle condition](../claims/Yin_C_A0421_v1.md#the-subgroup-test) includes the case of a [measure free factor in the sense of Gaboriau, Definition 3.1](../literature/pdf/Gab05--arxiv-v2.pdf#page=10) in the stated class.
+The [invariant partitions and equivalent finite-return condition](../claims/Yin_C_A0422_v1.md#two-equivalent-action-hypotheses) use right translations of the blocks for a left convolution operator.
+The [orbit displacement and separation measures](../claims/Yin_C_A0422_v1.md#sources-of-the-action-hypotheses-and-obstructions) are tested only along the specified subgroup.
+
+### Sparse complexes and formal matrix localization
+
+A [finite free flag and its retraction](../claims/Yin_C_A0423_v1.md#square-zero-matrices) use the conventions of [Avramov, Buchweitz and Iyengar, §§2.1–2.2](../literature/pdf/ABI07--arxiv-v3.pdf#page=9) and the [connecting maps](../claims/Yin_C_A0423_v1.md#successive-connecting-maps) on coefficient modules.
+The [category of cones and the formal localization](../claims/Yin_C_A0424_v1.md#universal-matrix-localization) use perfect complexes of left modules and [the idempotent completion of the quotient](../claims/Yin_C_A0424_v1.md#a-localization-observation).
+The [cyclic denominators in a tree exchange](../claims/Yin_C_A0424_v1.md#two-trees) use both families of vertex groups.
 
 ### Marked groups and ordered pencils
 
