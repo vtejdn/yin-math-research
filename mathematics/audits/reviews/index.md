@@ -433,6 +433,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0453](Yin_R_A0453_v1.md#finding) | Cyclic inverses and separation from integral coefficients in C510 | [v1](Yin_R_A0453_v1.md) |
 | [Yin_R_A0454](Yin_R_A0454_v1.md#finding) | Failure of determinant class for a noncanonical trace after a central extension in C511 | [v1](Yin_R_A0454_v1.md) |
 | [Yin_R_A0455](Yin_R_A0455_v1.md#finding) | Matching bounds for group-ring determinants on a quotient graph in C512 | [v1](Yin_R_A0455_v1.md) |
+| [Yin_R_A0456](Yin_R_A0456_v1.md#finding) | Individual determinant class and subgroups with finite abelianization in C513 | [v1](Yin_R_A0456_v1.md) |
+| [Yin_R_A0457](Yin_R_A0457_v1.md#finding) | Computable uniform logarithmic bounds on locally indicable groups in C514 | [v1](Yin_R_A0457_v1.md) |
+| [Yin_R_A0458](Yin_R_A0458_v1.md#finding) | Transfer of determinant class across finite edge groups in C515 | [v1](Yin_R_A0458_v1.md) |
+| [Yin_R_A0459](Yin_R_A0459_v1.md#finding) | Two logarithmic tails and scalar fields for free products in C516 | [v1](Yin_R_A0459_v1.md) |
+| [Yin_R_A0460](Yin_R_A0460_v1.md#finding) | Leading coefficients and modular ranks on bi-ordered groups in C517 | [v1](Yin_R_A0460_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

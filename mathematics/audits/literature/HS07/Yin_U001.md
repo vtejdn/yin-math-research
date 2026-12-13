@@ -124,3 +124,39 @@ A separately organized source-and-normalization inspection, outside substantive 
 Both inspections use bounded multiplicativity as the already checked input; they do not re-audit the unbounded extension.
 These are source-level inspections and a direct normalization check, not a formal review of a whole project proof.
 This unit selects no new proof for a project Claim, changes no Task decision, and certifies no other part of a Brown-convergence argument.
+
+<a id="affiliated-logarithms"></a>
+## Positive logarithms of affiliated operators
+
+For the group-ring determinant question the main agent for Yin separately inspected [the same author edition, pp. 3–7](../../../literature/pdf/HS07--author.pdf#page=3), on 13 December 2026 UTC.
+This reading covers Definition 2.1, Lemmas 2.3–2.4 and Propositions 2.5–2.6, including the fraction calculation and the product and sum arguments at the scope used below.
+It does not enlarge the scope of the earlier independent inspection of bounded triangular matrices.
+
+Let \(M\) be finite with a faithful normal tracial state \(\tau\).
+In its affiliated algebra write \(M^\Delta\) for the operators \(T\) with \(\tau\log^+|T|<\infty\), taking the positive part of the logarithm to vanish at zero.
+Here the determinant \(\Delta(T)=\exp(\tau\log|T|)\) counts the entire kernel and can vanish.
+In particular on a square unit of \(M^\Delta\) both logarithmic parts are integrable.
+Indeed \(T\) and its affiliated inverse then have finite positive parts, and by polar decomposition the spectral law of the absolute value of the inverse is the reciprocal of the original law.
+Conversely when \(T\in M^\Delta\) and \(\Delta(T)>0\), there is no kernel, the range is dense by finiteness, and the same calculation puts \(T^{-1}\) in \(M^\Delta\) with determinant \(\Delta(T)^{-1}\).
+This is the use of [Lemma 2.3](../../../literature/pdf/HS07--author.pdf#page=4).
+
+[Lemma 2.4](../../../literature/pdf/HS07--author.pdf#page=5) characterizes this class by bounded fractions \(T=AB^{-1}\), or equally \(T=C^{-1}D\), with positive denominator determinants.
+For the right fraction one can take \(B=(1+|T|^2)^{-1/2}\), \(A=TB\).
+Its denominator has finite logarithm since the integrand \(\log(1+t^2)\) is bounded by \(\log2+2\log^+t\).
+Conversely take a positive denominator by polar decomposition.
+The form bound on \(B^{-1}A^*AB^{-1}\) by \(\|A\|^2 B^{-2}\) and monotonicity of the logarithm give integrability.
+In the last inequality for \(\tau(\log(1+B^{-2}))\) on [p. 6](../../../literature/pdf/HS07--author.pdf#page=6), the term printed as \(-2\Delta(B)\) must read \(-2\log\Delta(B)\), by the preceding equality with \(-2\tau(\log B)\).
+This is finite by the denominator hypothesis.
+Taking adjoints gives the other side.
+The particular polar fraction gives \(\log\Delta(T)=\log\Delta(A)-\log\Delta(B)\) by scalar spectral integration.
+For general choices \(CA=DB\), so [bounded multiplicativity](../FK52/Yin_U001.md#bounded-multiplicativity-and-the-finite-tracial-adaptation) proves equality of the two ratios and independence of the fraction, even for zero numerator determinant.
+
+[Propositions 2.5 and 2.6](../../../literature/pdf/HS07--author.pdf#page=7) therefore give a ring and multiplicativity on it.
+For \(S=C^{-1}D,\ T=AB^{-1}\), first write \(DAB^{-1}=E^{-1}F\) by the fraction criterion, then \(ST=(EC)^{-1}F\).
+The fraction ratios give \(\Delta(ST)=\Delta(S)\Delta(T)\).
+For addition use \(S+T=C^{-1}(DB+CA)B^{-1}\).
+As [R456](../../reviews/Yin_R_A0456_v1.md#finding) also observed, the proof of Proposition 2.6 on p. 7 prints \(S,T\in M\) at this step, where Lemma 2.4 gives the necessary fractions for \(S,T\in M^\Delta\).
+The involution preserves the class by the common singular-value law of \(T\) and \(T^*\).
+The same assertions hold with the matrix trace summed on the diagonal, by applying the normalized formula and raising the determinant to the matrix size.
+Membership of a finite matrix is equivalent to membership of its entries, by cutting with matrix units in the ring and adding the corners back.
+These statements use no convergence of formal Laurent series and no positive determinant bound for group-ring matrices.
