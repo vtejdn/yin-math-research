@@ -16,17 +16,23 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Decide whether a central rank cut invisible to unitary twists can separate two specializations on all group-ring matrices, including when finite denominators are available only pointwise. |
+| priority | Test whether a nonintegral rank forced by finite word data would also obstruct complete deletion, and distinguish recovery in an overgroup from recovery in the original group. |
 
 ## Current allocation
 
 This main strategy governs intrinsic affiliated-operator and finite-rank right-commutator analysis inside \(U_G=L^0(\mathcal N(G))\) on a fixed finitely generated torsion-free group \(G\), without assuming a graph-of-groups decomposition ([Yin_S_A0002](Yin_S_A0002.md#route)) or amenability ([Yin_S_A0010](Yin_S_A0010.md#route)).
 
+For a projection in a complex division closure, [the trace theorem](../claims/Yin_C_A0446_v1.md#decision-reviewed-computable-traces) and [R388](../audits/reviews/Yin_R_A0388_v1.md#computable-traces) give computability of its trace from the word problem, allowing arbitrary complex constants in the expression.
+The conclusion is individual and requires no uniform procedure for choosing the defining algebraic set.
+With the [rank jump theorem](../claims/Yin_C_A0447_v1.md#decision-reviewed-rank-jumps) and [R389](../audits/reviews/Yin_R_A0389_v1.md#rank-jumps), universal deletion would force a failure of integrality to persist on a finite set of word tests and would force continuity of every fixed complex matrix nullity on the whole torsion-free marked space in that case.
+This isolates the case where word problem complexity alone may fail to detect a projection outside the division closure.
+An argument with the actual group letters must still explain why a projection recoverable after extending the group descends, or exhibit a failure of descent.
+
 The [recovery theorem](../claims/Yin_C_A0429_v1.md#decision-reviewed-recovery-in-overgroups), independently checked in [R371](../audits/reviews/Yin_R_A0371_v1.md#recovery-in-overgroups), distinguishes two questions about access to a kernel projection.
 For a rational-coefficient input, recovery in some finitely generated torsion-free overgroup of no higher word-problem degree is equivalent to computability of the nullity from the original word problem.
 This criterion gives no descent back to the original group.
 For a single positive input with no nonzero atoms and only its copies exposed, the order of the direct and free products matters even for algebraic masses.
-Seek an obstruction using the actual original group letters or an example of a rational matrix nullity that cannot be computed from its word problem.
+When there is a nonintegral marked limit of integral approximants and integrality holds for finitely presented groups, C447 gives a rational matrix with nullity of strictly higher degree after joining with the word problem.
 An undecidable zero set for a sequence with uniformly computable values does not suffice.
 
 The [comparison of block ranks](../claims/Yin_C_A0412_v1.md#decision-reviewed-comparison-of-block-ranks), independently checked in [R354](../audits/reviews/Yin_R_A0354_v1.md#comparison-of-block-ranks), gives an exact criterion for complete deletion at finite denominator.

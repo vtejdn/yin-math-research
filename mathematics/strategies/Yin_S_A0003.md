@@ -15,11 +15,21 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the uniform exclusion of a half kernel along the fixed conjugacy orbit, keeping loss of rank in the limit separate from an actual nonintegral rank. |
+| priority | Separate a failure forced by finite word tests from one appearing only in marked limits, and try to exclude the latter using injective operators. |
 
 ## Current allocation
 
 This main strategy owns external marked-group and covered-quotient rank approximation \(G_i\to G\), including the two-rank finite-model criteria for A0003 ([C144](../claims/Yin_C_A0144_v1.md#statement) and [C156](../claims/Yin_C_A0156_v1.md#statement)).
+
+The [rank jump dichotomy](../claims/Yin_C_A0447_v1.md#decision-reviewed-rank-jumps), independently checked in [R389](../audits/reviews/Yin_R_A0389_v1.md#rank-jumps), separates the two obligations for all torsion-free groups.
+A failure either persists under finitely many word tests or yields a kernel dimension that computes a jump relative to the word problem.
+In particular integer ranks on finitely presented torsion-free groups and complete deletion on finitely generated torsion-free groups together are equivalent to universal integer ranks.
+The [injective construction](../claims/Yin_C_A0448_v1.md#decision-reviewed-injective-determinants) and [R390](../audits/reviews/Yin_R_A0390_v1.md#injective-determinants) turn a failure confined to marked limits into one injective positive integral matrix of determinant zero.
+Thus even individual positivity on injective inputs at word problem degree \(0'\) would suffice to pass from the finitely presented case to the general case.
+Each closed edge supplies one equation to each of its adjacent intervals, so the construction introduces no independent kernel coordinates.
+Neither the finite word obstruction nor the vanishing determinant on an injective input is currently excluded.
+Give priority to arguments that remove an obstruction on one entire branch.
+Changing the marking size or normalizing the target nullity alone leaves these two obligations intact.
 
 The [Taylor rank formula](../claims/Yin_C_A0427_v1.md#decision-reviewed-taylor-ranks) and [R369](../audits/reviews/Yin_R_A0369_v1.md#taylor-ranks) now treat rational affine actions by comparing a fixed prime and varying truncation order, then letting the prime grow.
 The [polynomial action strategy](Yin_S_A0015.md#current-allocation) handles the additional integrality argument and the separate nonsplit case.
@@ -35,7 +45,8 @@ Under the prime-field existence theorem used in [C434](../claims/Yin_C_A0434_v1.
 The [independent review](../audits/reviews/Yin_R_A0376_v1.md#rational-determinants) covers the transfer to the restricted pencils of C415.
 Their coefficient triples vary with the prescribed determinant.
 For each individual template the homomorphic images of the chosen marked pair inherit a common bound on the inverse.
-To test the second alternative of C413 one still needs a single triple and control over all of its marked samples.
+Testing the second alternative of C413 directly with determinants would require one fixed triple and estimates across its marked samples.
+The alternative argument in C448 instead changes both the operator and the ambient group.
 
 The [fixed word problem theorem](../claims/Yin_C_A0414_v1.md#decision-reviewed-fixed-word-problem) and [R356](../audits/reviews/Yin_R_A0356_v1.md#fixed-word-problem) give an exact single-group test on a different group, of word problem degree \(0'\).
 Every nonempty effectively closed class of marked groups has a representative in it when the class requires torsion-freeness.

@@ -24,6 +24,12 @@ This substrategy of [Yin_S_A0002](Yin_S_A0002.md#route) handles finite-index nor
 For A0003, two-way transfer of complete deletion across finite-index inclusions is already proved in [L73](../ledger/Yin_L_A0073_v1.md#scope-of-the-transfer).
 The crossed-product comparison and the index-two calibration for A0001 are retained results, not a current independent investigation.
 
+The [projective class theorem](../claims/Yin_C_A0440_v1.md#decision-reviewed-commensurated-vertex) and its [independent review](../audits/reviews/Yin_R_A0382_v1.md#commensurated-vertex) remove the second tree whenever the finite extension commensurates the free vertex group.
+For a smaller subgroup commensurated throughout the extension, all projective classes still lift from the complex group algebra after adjoining that subgroup's division closure.
+Use the latter result on the intersection of two conjugate stabilizers when the extension interchanges the classes.
+One still needs to compare the two remaining localizations over the enlarged coefficient ring.
+For actual products of locally finite trees with trivial pair stabilizers, the [geometric argument](../claims/Yin_C_A0441_v1.md#decision-reviewed-tree-geometry) and [R383](../audits/reviews/Yin_R_A0383_v1.md#tree-geometry) already cover arbitrary torsion-free finite extensions under cocompactness, finite generation of one vertex group or condition (1) there.
+
 The [denominator comparison for abelian kernels](../claims/Yin_C_A0433_v1.md#decision-reviewed-virtual-tree-quotients), independently checked in [R375](../audits/reviews/Yin_R_A0375_v1.md#virtual-tree-quotients), applies to all extensions of the arithmetic exchange groups by torsion-free abelian groups with finite action image.
 It permits a deformation on the simultaneous vertex localization without carrying the full division ring into the deformation.
 If the quotient has denominator one then the extension does too.

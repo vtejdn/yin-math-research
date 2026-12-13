@@ -363,6 +363,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0379](Yin_R_A0379_v1.md#neighboring-maps) | Independent review of rank and finite generation for neighboring maps | [v1](Yin_R_A0379_v1.md) |
 | [Yin_R_A0380](Yin_R_A0380_v1.md#vertex-fractions) | Independent review of finite generation with vertex fractions in the other direction | [v1](Yin_R_A0380_v1.md) |
 | [Yin_R_A0381](Yin_R_A0381_v1.md#tree-exchange) | Independent review of the complex strong Atiyah assertion for two locally finite trees | [v1](Yin_R_A0381_v1.md) |
+| [Yin_R_A0382](Yin_R_A0382_v1.md#commensurated-vertex) | Independent review of lifting projective classes through a commensurated subgroup | [v1](Yin_R_A0382_v1.md) |
+| [Yin_R_A0383](Yin_R_A0383_v1.md#tree-geometry) | Independent review of finite extensions and the geometry of two tree actions | [v1](Yin_R_A0383_v1.md) |
+| [Yin_R_A0384](Yin_R_A0384_v1.md#rectangles) | Independent review of the finite width obstructions and the limits of the rectangular factorization test. | [v1](Yin_R_A0384_v1.md) |
+| [Yin_R_A0388](Yin_R_A0388_v1.md#computable-traces) | Independent review of traces in a complex division closure | [v1](Yin_R_A0388_v1.md) |
+| [Yin_R_A0389](Yin_R_A0389_v1.md#rank-jumps) | Independent review of rank jumps and failure of recovery for kernel projections | [v1](Yin_R_A0389_v1.md) |
+| [Yin_R_A0390](Yin_R_A0390_v1.md#injective-determinants) | Independent review of the transfer from varying injective matrices to a single determinant of zero under the two hypotheses. | [v1](Yin_R_A0390_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

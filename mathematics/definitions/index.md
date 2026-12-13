@@ -33,6 +33,7 @@ The [vector-valued Calderón–Zygmund operator](../audits/literature/GM00/Yin_U
 The [finite off-alphabet contact matrix and output space](../ledger/Yin_L_A0058_v1.md#the-finite-elimination-object) retain actual oriented Cayley edges, group translations and complex signs before computing sparse cycle outputs.
 The [marked Schur observable](../ledger/Yin_L_A0058_v1.md#linearization-must-preserve-the-spectral-observable) specifies the parameter derivative and auxiliary-block contribution needed to retain the original Cauchy residue.
 
+The [rectangle factorization](../claims/Yin_C_A0442_v1.md#statement) fixes the block widths and the cell equations, and its [row and column cycle exclusions](../claims/Yin_C_A0442_v1.md#geometric-condition) use the incidence graphs.
 The [partition of support products](../audits/literature/MD26/Yin_U001.md#the-partition-of-the-support-products) records equalities among the products of two enumerated supports, as used in MD26 Proposition 8.3.
 The [alternating tensor on separate group coordinates](../claims/Yin_C_A0096_v1.md#an-integral-annihilator-on-a-direct-power) specifies the signed integral test and the multiplicity classes used to remove the original coefficients.
 The [three-translation progression count](../claims/Yin_C_A0098_v2.md#statement-and-counts) fixes the edge, center and isolate multiplicities and the symmetric-difference normalization of the subgroup expansion.
@@ -265,6 +266,8 @@ The [two localizations and the two-factor criterion](../claims/Yin_C_A0436_v1.md
 For the [category with vanishing tensor and first Tor](../claims/Yin_C_A0436_v1.md#finite-presentation-inside-an-induced-module), the [intrinsic edge spaces](../claims/Yin_C_A0435_v1.md#reduction-and-uniqueness) give a [positive additive size for split sequences](../claims/Yin_C_A0435_v1.md#statement).
 The [semisimple vertex coefficients and neighboring maps](../claims/Yin_C_A0437_v1.md#statement) use this size on one tree to test injectivity on the other.
 The [successive socles of the fraction quotient](../claims/Yin_C_A0438_v1.md#the-filtration-of-the-fraction-module) use simplicity in that category on restriction to a vertex group.
+The [coefficient ring of a commensurated subgroup](../claims/Yin_C_A0440_v1.md#statement) is formed in the actual affiliated algebra.
+The [two tree actions](../claims/Yin_C_A0441_v1.md#statement) distinguish a trivial pair stabilizer from the stabilizers of individual vertices.
 The [invariant rank objectives](../claims/Yin_C_A0408_v1.md#a-uniform-formula) and [fixed central algebra](../claims/Yin_C_A0408_v1.md#a-free-quotient) distinguish a common spectral grid from a scalar trace denominator.
 The [nilpotence index and overlapping central supports](../claims/Yin_C_A0409_v1.md#statement) use scalar elements and orthogonal projections before matrix amplification.
 The [amenable actions and quotient classes](../claims/Yin_C_A0411_v1.md#ranks-subgroups-and-quotient-classes) use the Følner condition on sets and the filtration of regular subspaces.
@@ -308,6 +311,9 @@ The [central parameter](../claims/Yin_C_A0433_v1.md#a-ring-with-a-central-parame
 
 The [marked space and the single orbit](../claims/Yin_C_A0413_v1.md#two-elements-of-a-finitely-presented-group) use all word equalities and inequalities, and [the spectral tests](../claims/Yin_C_A0413_v1.md#the-spectral-test) use unnormalized moments.
 For [the fixed low oracle and word problem](../claims/Yin_C_A0414_v1.md#statement) the inverse gates must be defined in the actual affiliated algebra.
+The [computability conventions for complex constants](../claims/Yin_C_A0446_v1.md#statement) concern a single matrix at a time.
+The [finite word patterns and relative jump](../claims/Yin_C_A0447_v1.md#statement) use the same marking throughout the [sequence of word tests](../claims/Yin_C_A0447_v1.md#word-tests-and-traces).
+The [positive singular value distribution and logarithmic integral](../claims/Yin_C_A0448_v1.md#statement) omit the atom at zero and use the sum of the matrix diagonal traces.
 The [one-direction edge defect](../claims/Yin_C_A0415_v1.md#a-single-direction) is the nullity over a one-variable field.
 The [ordered lists and matrix test](../claims/Yin_C_A0416_v1.md#statement) use decreasing indices without a repeated index in each word.
 
