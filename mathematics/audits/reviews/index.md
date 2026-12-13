@@ -378,6 +378,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0397](Yin_R_A0397_v1.md#diagonal-projections) | Independent review of growth of rank denominators on powers, including the phase estimate. | [v1](Yin_R_A0397_v1.md) |
 | [Yin_R_A0398](Yin_R_A0398_v1.md#elementary-actions) | Independent review of rank and domain transfer under elementary amenable actions on the rational abelianization. | [v1](Yin_R_A0398_v1.md) |
 | [Yin_R_A0399](Yin_R_A0399_v1.md#abelian-denominators) | Independent review of projection traces with abelian denominators, finite degree tests and scalar zero products. | [v1](Yin_R_A0399_v1.md) |
+| [Yin_R_A0400](Yin_R_A0400_v1.md#general-approximation) | Independent review of integral product tests for complex ranks in a general approximation. | [v1](Yin_R_A0400_v1.md) |
+| [Yin_R_A0401](Yin_R_A0401_v1.md#coefficient-descent) | Independent review of subgroup descent by finite permutations with group coefficients. | [v1](Yin_R_A0401_v1.md) |
+| [Yin_R_A0402](Yin_R_A0402_v1.md#filtration-limits) | Independent review of subgroup filtration limits on amalgams and of descent to the base of a permutational wreath product. | [v1](Yin_R_A0402_v1.md) |
+| [Yin_R_A0403](Yin_R_A0403_v1.md#uniform-nullities) | Independent review of the injective determinant comparison and uniform rates from individual nullity computations. | [v1](Yin_R_A0403_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

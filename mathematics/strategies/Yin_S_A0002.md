@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Extend descent beyond amenable subgroups in sofic groups and address finite extensions with two distinct classes of free vertex groups. |
+| priority | Test subgroup descent when permutation models with constant subgroup coefficients are unavailable, and isolate the finite generation argument for intersecting free vertex groups. |
 
 ## Current allocation
 
@@ -26,7 +26,17 @@ In particular arbitrary graphs of torsion-free sofic groups satisfying complex s
 No subgroup separation by finite quotients is required.
 The proof forces approximate invariance in rank under every permutation of the blocks of each fixed shape by comparing two approximations to a double.
 The repeated subspaces can then be read in an amenable finite-lamp wreath product.
-To go past amenable edges, test whether models with an exact copy of the subgroup acting on every fiber allow the same rank comparison without a partition inside that subgroup.
+The [coefficient version of the argument](../claims/Yin_C_A0459_v1.md#decision-reviewed-coefficient-descent), independently checked in [R401](../audits/reviews/Yin_R_A0401_v1.md#coefficient-descent), also treats nonamenable subgroups when the permutation models carry a fixed group of coefficients as in (4)–(5) there.
+For arbitrary sofic groups \(B,K\) and an amenable subgroup \(A\le K\) it gives equality for \(B\times A\le B\times K\), including the direct factor \(B\).
+One compares two model sizes inside a disjoint union before choosing the repeated projections.
+This avoids assuming compactness over \(B\).
+It does not imply integer ranks for \(B\times K\) from the respective integer ranks of \(B,K\).
+
+The [limit tests](../claims/Yin_C_A0460_v1.md#decision-reviewed-filtration-limits) and [R402](../audits/reviews/Yin_R_A0402_v1.md#filtration-limits) address both increasing subgroups and a fixed subgroup in varying ambient groups.
+The mixed free products control rank distances between near maximizers at different indices.
+The [permutational wreath product](../claims/Yin_C_A0460_v1.md#the-base-of-a-permutational-wreath-product) gives models for the coefficient criterion when the countable lamp and acting groups are sofic and the action on the countable set is sofic.
+For the general subgroup problem one must still obtain either suitable models or convergence on the requisite amalgams with a source of equality at the approximating stages.
+A failure of either transfer under the group and filtration hypotheses would yield a [marked jump](Yin_S_A0003.md#current-allocation).
 
 The [localization theorem](../claims/Yin_C_A0398_v1.md#decision-reviewed-graph-localization), independently checked in [R340](../audits/reviews/Yin_R_A0340_v1.md#whole-finding), proves injectivity of the graph of regular coefficient rings, universal localization at the actual invertible matrices and vanishing of every positive Tor group in (5) under the edge support hypothesis (H).
 It always applies with all affiliated coefficients.
@@ -232,7 +242,9 @@ Finite-subgroup projective generation with a separately known semisimple target 
 
 The [two-tree theorem](../claims/Yin_C_A0439_v1.md#decision-reviewed-tree-exchange), with [independent review](../audits/reviews/Yin_R_A0381_v1.md#tree-exchange), excludes odd solutions in the factor exchange for locally finite trees with finite pair stabilizers and a torsion-free group.
 The corresponding denominator is one, even with infinite quotient graph.
-For a further finite-index step, test what remains valid for graphs of free groups if the conjugate vertex groups meet nontrivially.
+For a finite extension exchanging two classes of free vertex groups with nontrivial intersection, the [working argument](../drafts/Yin_D_A0083.md#the-intended-application-to-two-classes) proposes using the intersection as coefficient subgroup.
+The [projective lifting result](../claims/Yin_C_A0440_v1.md#decision-reviewed-commensurated-vertex) supplies integrality on projectives over that intermediate ring.
+The expansion and finite generation arguments with division rings of stabilizers are unfinished, so there is no extension of the two-tree theorem to this case here.
 For subgroup agreement, test whether the unique maximizing projection is forced into the subgroup algebra by the action of automorphisms fixing the subgroup pointwise.
 At a cyclic arithmetic subgroup, separate this support question from rationality of the resulting coefficients.
 State separately whether the target is exact Tor vanishing or only vanishing of its von Neumann dimension, and verify which conclusion would imply the required rank property.

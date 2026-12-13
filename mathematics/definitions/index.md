@@ -294,6 +294,10 @@ The [sofic descent argument](../claims/Yin_C_A0454_v1.md#kernel-subspaces-in-a-s
 The [counts of orthogonal projections on powers](../claims/Yin_C_A0455_v1.md#statement) distinguish support on the finite conjugacy center from [arbitrary abelian support](../claims/Yin_C_A0455_v1.md#using-coordinates-from-projections-on-different-powers).
 The [action on the rational abelianization](../claims/Yin_C_A0456_v1.md#statement) governs the quotients by the kernels of the maps to the augmentation truncations.
 The [right denominator for a kernel projection](../claims/Yin_C_A0457_v1.md#detecting-denominators-from-the-actual-kernel) is a nonzero element of the indicated abelian subgroup ring.
+The [word matrices for a general approximation](../claims/Yin_C_A0458_v1.md#general-approximations) use trace divided by the number of coefficient orbits.
+The [monomial model](../claims/Yin_C_A0459_v1.md#statement) tests the site permutations separately from their group coefficients.
+The [dual maximization test](../claims/Yin_C_A0460_v1.md#a-dual-test-using-the-full-subgroup-algebra) fixes an ambient regular projection and varies subgroup projections.
+The [uniform moment estimate](../claims/Yin_C_A0461_v1.md#from-individual-computability-to-uniform-spectral-bounds) specifies both the class of marked groups and the word problem oracle.
 
 ### Sparse complexes and formal matrix localization
 
