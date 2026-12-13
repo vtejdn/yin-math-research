@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Extend subgroup descent past the finite-return criterion and test whether a noncyclic denominator can give odd rank in a tree exchange. |
+| priority | Extend subgroup descent past finite returns and test finite extensions of graphs of free groups outside the two-tree theorem. |
 
 ## Current allocation
 
@@ -219,7 +219,9 @@ Finite-subgroup projective generation with a separately known semisimple target 
 
 ## First discriminating step
 
-Test the finite-index obstruction on a prime step with an action on trees in which the quotient permutes the factors.
+The [two-tree theorem](../claims/Yin_C_A0439_v1.md#decision-reviewed-tree-exchange), with [independent review](../audits/reviews/Yin_R_A0381_v1.md#tree-exchange), excludes odd solutions in the factor exchange for locally finite trees with finite pair stabilizers and a torsion-free group.
+The corresponding denominator is one, even with infinite quotient graph.
+For a further finite-index step, test what remains valid for graphs of free groups if the conjugate vertex groups meet nontrivially.
 For subgroup agreement, test whether the unique maximizing projection is forced into the subgroup algebra by the action of automorphisms fixing the subgroup pointwise.
 At a cyclic arithmetic subgroup, separate this support question from rationality of the resulting coefficients.
 State separately whether the target is exact Tor vanishing or only vanishing of its von Neumann dimension, and verify which conclusion would imply the required rank property.

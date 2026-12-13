@@ -358,6 +358,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0374](Yin_R_A0374_v1.md#abelian-towers) | Independent review of ranks for extensions by abelian groups of finite rational rank | [v1](Yin_R_A0374_v1.md) |
 | [Yin_R_A0375](Yin_R_A0375_v1.md#virtual-tree-quotients) | Independent review of rank denominators for extensions of groups virtually acting on a tree | [v1](Yin_R_A0375_v1.md) |
 | [Yin_R_A0376](Yin_R_A0376_v1.md#rational-determinants) | Independent review of positive rational determinants in size two | [v1](Yin_R_A0376_v1.md) |
+| [Yin_R_A0377](Yin_R_A0377_v1.md#intrinsic-edges) | Independent review of intrinsic edge spaces and strict expansion | [v1](Yin_R_A0377_v1.md) |
+| [Yin_R_A0378](Yin_R_A0378_v1.md#two-factors) | Independent review of the exchange equation over the linear span of two factors | [v1](Yin_R_A0378_v1.md) |
+| [Yin_R_A0379](Yin_R_A0379_v1.md#neighboring-maps) | Independent review of rank and finite generation for neighboring maps | [v1](Yin_R_A0379_v1.md) |
+| [Yin_R_A0380](Yin_R_A0380_v1.md#vertex-fractions) | Independent review of finite generation with vertex fractions in the other direction | [v1](Yin_R_A0380_v1.md) |
+| [Yin_R_A0381](Yin_R_A0381_v1.md#tree-exchange) | Independent review of the complex strong Atiyah assertion for two locally finite trees | [v1](Yin_R_A0381_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

@@ -16,7 +16,7 @@ author: Yin
 | --- | --- |
 | parent | [Graph-of-groups permanence, cyclic amalgamation, and scaling HNN localization](Yin_S_A0002.md#route) |
 | disposition | active |
-| priority | Determine whether the noncyclic vertex matrices create a class of odd dimension after the cyclic denominators have been inverted in the exchange family. |
+| priority | Extend the finite-index argument from two commensurability classes with trivial opposite intersections to graphs with free vertex stabilizers. |
 
 ## Current allocation
 
@@ -27,7 +27,7 @@ The crossed-product comparison and the index-two calibration for A0001 are retai
 The [denominator comparison for abelian kernels](../claims/Yin_C_A0433_v1.md#decision-reviewed-virtual-tree-quotients), independently checked in [R375](../audits/reviews/Yin_R_A0375_v1.md#virtual-tree-quotients), applies to all extensions of the arithmetic exchange groups by torsion-free abelian groups with finite action image.
 It permits a deformation on the simultaneous vertex localization without carrying the full division ring into the deformation.
 If the quotient has denominator one then the extension does too.
-This implication does not distinguish the two possible denominators for the exchange group itself.
+The argument for the quotient itself is now supplied by the two-tree result below.
 
 On 2026-12-12 UTC the [central root and conjugation theorem](../claims/Yin_C_A0036_v2.md#decision-reviewed-central-roots-and-intersections), independently checked in [R67 v2](../audits/reviews/Yin_R_A0067_v2.md#whole-finding), gave a test of the full finite-extension question.
 It suffices and is necessary to exclude \(x^p=h\) in \(D_H\) for each prime \(p\) and each central element \(h\) of infinite order in a torsion-free group \(H\) with integer ranks and torsion-free \(H/\langle h\rangle\).
@@ -57,9 +57,18 @@ The [formal localization argument](../claims/Yin_C_A0424_v1.md#decision-reviewed
 For this family, inverting matrices from each individual cyclic vertex subgroup creates no such odd solution.
 The cones of these denominators generate a category with vanishing first negative \(K\)-group, by grouping them according to their maximal abelian centralizers in \(K\) and the normalizers in \(G\).
 A direct endomorphism algebra calculation on the smaller individual modules fails the required flatness test on both sides.
-Test the remaining obstruction in the quotient by this category, taking into account the morphisms created by the quotient.
-In particular, conjugate stabilizers in the same direction can be commensurable, so the double coset calculation for centralizers does not extend directly.
-A positive assertion must control the map on projective classes in the extension itself.
+
+The [two-tree theorem](../claims/Yin_C_A0439_v1.md#decision-reviewed-tree-exchange) and its [independent whole-chain review](../audits/reviews/Yin_R_A0381_v1.md#tree-exchange) give denominator one even with exchange for two locally finite trees and a torsion-free group with finite vertex pair stabilizers.
+In particular this settles all the arithmetic examples of C410 and gives denominator one for the abelian extensions above.
+In the [relation basis calculation](../claims/Yin_C_A0436_v1.md#decision-reviewed-two-factors), one application of each localization suffices in the linear span of products.
+The [strict presentation on a free tree](../claims/Yin_C_A0435_v1.md#decision-reviewed-intrinsic-edges) and the [comparison of neighboring images](../claims/Yin_C_A0437_v1.md#decision-reviewed-neighboring-maps) give a finite generation theorem on each layer of the [fraction quotient](../claims/Yin_C_A0438_v1.md#decision-reviewed-vertex-fractions).
+The quotient by any fixed number of layers embeds after extension in the other direction.
+This forces a finite final layer and gives the equivariant finite projective resolution needed to apply the integral trace theorem.
+
+The finite-index version allows all conjugates of one vertex class to stay in that class, or both classes to be permuted.
+Test whether the same argument works with just one tree and a commensurated free vertex group.
+If two distinct classes occur with nontrivial intersection, first identify a coefficient ring using their common subgroup and check which relative projectives have integral trace.
+Any further descent must control the map on projective classes in the extension itself.
 Surjectivity for either graph before the extension is insufficient.
 Further examples already covered by Linnell's class do not receive a separate allocation.
 

@@ -261,6 +261,10 @@ The [two tree models](../claims/Yin_C_A0402_v1.md#tree-tests), [one-dimensional 
 
 The [simultaneous ring and the size test](../claims/Yin_C_A0407_v1.md#a-formula-for-the-denominator) use vertex stabilizers and their conjugates in a finite extension.
 The [arithmetic construction](../claims/Yin_C_A0410_v1.md#construction) specifies the factor exchange for the two equal-valency trees and the quotient of order four.
+The [two localizations and the two-factor criterion](../claims/Yin_C_A0436_v1.md#statement) distinguish the linear span of products from a single matrix factorization.
+For the [category with vanishing tensor and first Tor](../claims/Yin_C_A0436_v1.md#finite-presentation-inside-an-induced-module), the [intrinsic edge spaces](../claims/Yin_C_A0435_v1.md#reduction-and-uniqueness) give a [positive additive size for split sequences](../claims/Yin_C_A0435_v1.md#statement).
+The [semisimple vertex coefficients and neighboring maps](../claims/Yin_C_A0437_v1.md#statement) use this size on one tree to test injectivity on the other.
+The [successive socles of the fraction quotient](../claims/Yin_C_A0438_v1.md#the-filtration-of-the-fraction-module) use simplicity in that category on restriction to a vertex group.
 The [invariant rank objectives](../claims/Yin_C_A0408_v1.md#a-uniform-formula) and [fixed central algebra](../claims/Yin_C_A0408_v1.md#a-free-quotient) distinguish a common spectral grid from a scalar trace denominator.
 The [nilpotence index and overlapping central supports](../claims/Yin_C_A0409_v1.md#statement) use scalar elements and orthogonal projections before matrix amplification.
 The [amenable actions and quotient classes](../claims/Yin_C_A0411_v1.md#ranks-subgroups-and-quotient-classes) use the Følner condition on sets and the filtration of regular subspaces.
