@@ -162,7 +162,7 @@ This completes the proof.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-torsion-free-loss)
 
 ## Assessment history
 
@@ -184,3 +184,23 @@ This completes the proof.
 | dependency | [FK52](../audits/literature/FK52/Yin_U001.md#bounded-multiplicativity-and-the-finite-tracial-adaptation) | Products and shears on the regular Hilbert space with the summed matrix trace. |
 | dependency | [C413](Yin_C_A0413_v1.md#recursive-torsion-free-quotients-and-two-fixed-words) | Inclusion of each finitely presented torsion-free group in the same fixed group. |
 | support | [C478](Yin_C_A0478_v1.md#combining-the-congruences) | The prime pivots and the reduction of the integral numerator separately at each prime. |
+
+### Decision reviewed-torsion-free-loss
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T18:35 |
+| status | proved |
+| reason | The tensor powers and simultaneous prime pivots give the stated loss and large reducing space, while the virtually abelian subgroup supplies an absolutely summable inverse. The matrix sizes grow. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Polynomial loss per coordinate, absolute summability of the inverse and the reducing subspace on a fixed torsion-free group. |
+| argument | [Argument](#argument) | Tensor powers, cyclic identifications, simultaneous residues, inverse, determinant and dimension estimates. |
+| dependency | [C465](Yin_C_A0465_v1.md#a-rank-one-matrix-with-augmentation-four-times-the-identity) | The torsion-free virtually abelian group, the rank of the two-by-two matrix and its augmentation. |
+| dependency | [C479](Yin_C_A0479_v1.md#statement) | The factorization for the central binomial in (1), with the dimension and support bounds. |
+| dependency | [HNN normal form](../literature/pdf/DW13--arxiv-v3.pdf#page=24) | DW13, arXiv v3, Proposition 3.3, Example 3.12 and Remark 3.13(ii) on base embeddings and reduced powers. |
+| dependency | [FK52](../audits/literature/FK52/Yin_U001.md#bounded-multiplicativity-and-the-finite-tracial-adaptation) | Products and shears on the regular Hilbert space with the summed matrix trace. |
+| dependency | [C413](Yin_C_A0413_v1.md#recursive-torsion-free-quotients-and-two-fixed-words) | Inclusion of each finitely presented torsion-free group in the same fixed group. |
+| support | [C478](Yin_C_A0478_v1.md#combining-the-congruences) | The prime pivots and the reduction of the integral numerator separately at each prime. |
+| review | [Independent finding R422](../audits/reviews/Yin_R_A0422_v1.md#torsion-free-polynomial-loss) | Complete proof at the stated scope, including the torsion-free factorization inputs, fixed-group embedding, inverse and spectral estimates. |

@@ -18,7 +18,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Keep the coefficient estimate on one group even as the degree of the field grows, then compare transcendental ranks with algebraic ranks within each irreducible component. |
+| priority | Test lower bounds restricted to the fixed word families used in the coefficient proof after failure of the unrestricted logarithmic estimate. |
 | parent | [Yin_S_A0013](Yin_S_A0013.md#route) |
 
 ## Feedback and lineage
@@ -40,17 +40,20 @@ It would still require both a lower bound and the algebraic rank assertion to se
 
 ## Inputs and obstruction
 
-The method of [C471](../claims/Yin_C_A0471_v1.md#statement) tests large powers after restriction of scalars.
-The proposed [sum over the full orbit](../claims/Yin_C_A0472_v1.md#statement) pays for the denominator ideal and all archimedean sizes once.
-An estimate with an extra factor of the field degree may lose this comparison.
-Neither the [negative examples](../claims/Yin_C_A0465_v1.md#decision-reviewed-rational-eigenvalue) nor their powers rule out the displayed lower bound.
+The [weighted estimate in C475](../claims/Yin_C_A0475_v1.md#decision-reviewed-weighted-lattice) works on a single group by taking a finite box before varying the field.
+Combining it with [the simultaneous approximation in C472](../claims/Yin_C_A0472_v1.md#decision-reviewed-summed-proximity) proves the implication in [C476](../claims/Yin_C_A0476_v1.md#decision-reviewed-complex-ranks).
+No field invariance over number fields is required for the transfer of a closed rank lattice.
+Arbitrary field invariance uses the additional input of [C352](../claims/Yin_C_A0352_v1.md#decision-regular-ranks-across-number-field-embeddings) for the original determinant bound.
+
+The proposed inequality fails already for a [scalar over a group with torsion](../claims/Yin_C_A0478_v1.md#decision-reviewed-scalar-loss).
+The [torsion-free construction](../claims/Yin_C_A0480_v1.md#decision-reviewed-torsion-free-loss) disproves the same bound in growing dimensions on the universal group of A0004.
+The coefficient transfer in C476 therefore cannot be applied there with this hypothesis.
+The coefficient transfer needs only particular sequences of matrices built from fixed word polynomials, with the length of a power tending to infinity before the number field varies.
 
 ## Next step and decision conditions
 
-Choose denominator lattices with archimedean weights adjusted to the individual conjugates.
-Use finite cyclic shifts of growing period and retain all but a vanishing fraction of the rank in the powers, so that no lower bound on an auxiliary infinite group is needed.
-If that estimate works, test specialization and restriction of scalars separately.
-The original determinant lower bound also gives [number-field symmetry](../claims/Yin_C_A0352_v1.md#decision-regular-ranks-across-number-field-embeddings).
-Keep the use of this extra conclusion separate from the rank-lattice argument.
-Then test the size dependence on examples furnished by the other A0006 mechanisms.
+Restrict the defect estimate to the actual families in the proof of C475.
+Test whether one can control the loss after evaluating a fixed word polynomial at varying algebraic tuples, even when there is no bound uniform in word support.
+The first test is a sequence of rational polynomials of one operator with increasing degree and height.
+A positive result must still address all parameter fields and the remaining algebraic rank question.
 The remit for A0001, A0004 and A0005 here concerns this coefficient implication and its direct consequences.

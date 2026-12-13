@@ -36,7 +36,9 @@ The [common involution and integral lift](../claims/Yin_C_A0478_v1.md#combining-
 With torsion the [prime field construction](../claims/Yin_C_A0477_v1.md#decision-reviewed-large-prime-compression) and the [scalar construction](../claims/Yin_C_A0478_v1.md#decision-reviewed-scalar-loss) give polynomial loss as a function of the coefficient norm on one finitely presented group.
 The scalar is invertible over the rational group ring.
 The coefficient norm grows, so the construction cannot yet be used as a single divergent logarithm.
-In the torsion-free setting the [marked-line construction](../claims/Yin_C_A0479_v1.md#statement) and [tensor powers of a relator matrix](../claims/Yin_C_A0480_v1.md#statement) give a separate test in growing dimensions.
+The [torsion-free factorizations](../claims/Yin_C_A0479_v1.md#decision-reviewed-torsion-free-factorizations) and [tensor powers of a relator matrix](../claims/Yin_C_A0480_v1.md#decision-reviewed-torsion-free-loss) give polynomial loss per coordinate for growing dimensions.
+An eigenvalue of small absolute value has normalized multiplicity tending to one.
+The total coefficient norm is unbounded on this family.
 The finite matrix units used in the scalar construction are unavailable by the same method.
 
 ## Next step and decision conditions

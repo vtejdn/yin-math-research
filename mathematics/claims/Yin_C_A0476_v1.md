@@ -186,7 +186,7 @@ The Atiyah implications now follow from part 1 and the right-coset trace identit
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-complex-ranks)
 
 ## Assessment history
 
@@ -211,3 +211,26 @@ The Atiyah implications now follow from part 1 and the right-coset trace identit
 | dependency | [Field and polynomial facts](#algebraic-extensions-of-the-parameter-field) | The26b, Tags 030N and 00FV, in characteristic zero and over the algebraic closure of the rationals. |
 | dependency | [C413](Yin_C_A0413_v1.md#recursive-torsion-free-quotients-and-two-fixed-words) | The universal group for the stated application to finitely presented torsion-free groups. |
 | support | [JZ19](../audits/literature/JZ19/Yin_U001.md#base-change-proof) | Comparison with the sofic coefficient argument and its hypotheses. |
+
+### Decision reviewed-complex-ranks
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T18:19 |
+| status | proved |
+| reason | A rank drop contradicts the summed height estimates. Restriction of scalars resolves every component, and the same finite interpolation nodes give uniform approximation for marked limits. The conclusion requires the stated group bound. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Field embeddings, limits of algebraic ranks, rational expressions, marked convergence and the conditional Atiyah implications. |
+| argument | [Argument](#argument) | Loss of rank, comparison of the two summed bounds, specialization on each component, linear systems and common finite interpolation. |
+| dependency | [C472](Yin_C_A0472_v1.md#decision-reviewed-summed-proximity) | Total proximity outside a fixed hypersurface, with all embeddings and the common denominator ideal. |
+| dependency | [C475](Yin_C_A0475_v1.md#decision-reviewed-weighted-lattice) | The estimate with one constant on the group, for matrices over any number field. |
+| dependency | [C128](Yin_C_A0128_v1.md#decision-rank-strata-at-fixed-support) | Algebraicity of sublevels, rank maxima and interpolation on coordinate rings. |
+| dependency | [C352](Yin_C_A0352_v1.md#decision-regular-ranks-across-number-field-embeddings) | Invariance over number fields for the stronger hypothesis only. |
+| dependency | [C347](Yin_C_A0347_v3.md#an-actual-linear-system-and-its-spectral-comparison) | The linear system for rational expressions and full-rank pivots. |
+| dependency | [C466](Yin_C_A0466_v1.md#a-rational-logarithm-approximation) | Decreasing polynomial tests for passage to marked limits. |
+| dependency | [Field and polynomial facts](#algebraic-extensions-of-the-parameter-field) | The26b, Tags 030N and 00FV, in characteristic zero and over the algebraic closure of the rationals. |
+| dependency | [C413](Yin_C_A0413_v1.md#recursive-torsion-free-quotients-and-two-fixed-words) | The universal group for the stated application to finitely presented torsion-free groups. |
+| support | [JZ19](../audits/literature/JZ19/Yin_U001.md#base-change-proof) | Comparison with the sofic coefficient argument and its hypotheses. |
+| review | [Independent finding R418](../audits/reviews/Yin_R_A0418_v1.md#finding) | Full implication including the two distinct embedding hypotheses, expression coefficients, marked convergence and the conditional Atiyah applications. |

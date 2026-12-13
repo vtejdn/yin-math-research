@@ -290,7 +290,7 @@ The modular identities leave the simultaneous integral construction and the dete
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-torsion-free-factorizations)
 
 ## Assessment history
 
@@ -311,3 +311,22 @@ The modular identities leave the simultaneous integral construction and the dete
 | support | [Marked lines and interpolation](../literature/pdf/MD26b.pdf#page=10) | MD26b, §§4.1–4.4, pp. 9–12, for the construction and count adapted to growing matrix size. |
 | support | [Diagonal conjugation](../literature/pdf/MD26b.pdf#page=5) | MD26b, (2.3)–(2.4) for the change of the diagonal, implemented here with the same multiplier for all lines. |
 | support | [Tree form estimate](Yin_C_A0064_v1.md#the-row-map-and-its-kernel) | The adjacency bound for the regular representation of a rank-two free subgroup used in (2). |
+
+### Decision reviewed-torsion-free-factorizations
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-13T18:19 |
+| status | proved |
+| reason | The quantitative marked-line construction gives the factorization in the group algebra itself. The free subgroups allow a common target on all lines and the free-group estimate gives the asserted operator bounds. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Simultaneous modular factorizations with polynomial dimensions and coefficient counts, the central binomial and the boundedly invertible free group target. |
+| argument | [Argument](#argument) | Marked lines, the group algebra factors, the common HNN multipliers, scalar restriction and the operator bounds. |
+| dependency | [MD26b geometry](../literature/pdf/MD26b.pdf#page=13) | ArXiv v1, Lemmas 5.1–5.2 for the triangle complex with the verified link bounds, giving torsion-freeness and a free basis on each line. |
+| dependency | [HNN normal form](../literature/pdf/DW13--arxiv-v3.pdf#page=22) | DW13, arXiv v3, Proposition 3.3, Corollary 3.9, Example 3.12 and Remark 3.13(ii) for each successive extension. |
+| support | [Marked lines and interpolation](../literature/pdf/MD26b.pdf#page=10) | MD26b, §§4.1–4.4, pp. 9–12, for the construction and count adapted to growing matrix size. |
+| support | [Diagonal conjugation](../literature/pdf/MD26b.pdf#page=5) | MD26b, (2.3)–(2.4) for the change of the diagonal, implemented here with the same multiplier for all lines. |
+| support | [Tree form estimate](Yin_C_A0064_v1.md#the-row-map-and-its-kernel) | The adjacency bound for the regular representation of a rank-two free subgroup used in (2). |
+| review | [Independent finding R421](../audits/reviews/Yin_R_A0421_v1.md#modular-factorizations) | Full proof including the changed parameters, both geometric inputs of MD26b, conjugations, dimensions and coefficient counts. |

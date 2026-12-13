@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test rank invariance under arbitrary field embeddings by estimating the sum of omitted-zero logarithms over conjugate algebraic tuples. |
+| priority | Test the proved field-invariance condition on the nonsofic extension and look for additional restrictions on polynomial evaluations. |
 
 ## Current question and mechanism
 
@@ -33,8 +33,10 @@ Loss from taking only selected characters can occur with integral entries in a c
 
 ## Next discriminating steps and decision conditions
 
-First replace an adjoint by a polynomial matrix in independent circle variables, and retain the rank of every fixed power by specialization.
-Estimate the denominator cost by the index of a common denominator ideal and remove the fixed archimedean change of basis by increasing the power before varying the field.
-Independently test whether an algebraically independent complex tuple admits approximating algebraic orbits with the required total logarithmic proximity outside every fixed hypersurface.
-If both estimates hold, use polynomial interpolation to exclude a rank drop and restriction of scalars to handle a finite extension.
-A separate specialization or multiplicity argument will be needed to draw conclusions where the determinant hypothesis has already failed.
+The [variable adjoint calculation](../claims/Yin_C_A0471_v1.md#decision-reviewed-height-bound) and the [approximation over all embeddings](../claims/Yin_C_A0472_v1.md#decision-reviewed-summed-proximity) resolve the two uniformity issues.
+The [complex coefficient theorem](../claims/Yin_C_A0476_v1.md#decision-reviewed-complex-ranks) now proves embedding invariance under the integral determinant bound, including rational expressions at the expanded coefficients.
+It also proves complex rank convergence under marked limits for a common lower bound.
+This does not reconstruct finite permutation models.
+Next test a positive-characteristic obstruction to rank invariance by comparing ranks after scalar extension on the [nonsofic extension](Yin_S_A0022.md#route).
+A violation of field invariance there would disprove its determinant bound.
+The search for a sufficient condition under weaker hypotheses belongs to [S24](Yin_S_A0024.md#route).
