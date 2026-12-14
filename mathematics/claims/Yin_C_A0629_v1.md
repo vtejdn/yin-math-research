@@ -283,7 +283,7 @@ Thus the change of order extends the indicated criteria for the coefficient boun
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-reordering-degrees)
 
 ## Assessment history
 
@@ -307,3 +307,25 @@ Thus the change of order extends the indicated criteria for the coefficient boun
 | dependency | [C625](Yin_C_A0625_v1.md#a-central-extension-and-a-shift) | Central extension and shift in the example. |
 | dependency | [C568](Yin_C_A0568_v1.md#from-the-count-to-the-logarithm) | Inheritance of stabilizers and transition to the analytic estimates. |
 | dependency | [C567](Yin_C_A0567_v1.md#statement) | Series conventions, arithmetic bound and residue ranks. |
+
+### Decision reviewed-reordering-degrees
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T17:00 |
+| status | proved |
+| reason | A finite list of signs preserves all pivot series, including every coefficient on the leading coset. The kernel keeps its original order, so the local period comparison applies there. The image gives the second comparison over ordered subquotients. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Conditions (1)–(2), both inequalities (3) in the original order, individual stabilizers, subgroups, equivariant quotients and finite extensions. |
+| argument | [Argument](#argument) | Whole proof including (4)–(6), the calculation with arbitrary series supports, the restricted subgroup and new order, positivity at the kernel and image and the example. |
+| dependency | [C521](Yin_C_A0521_v1.md#word-supports-and-finite-sums) | Finite minimal words under subsequence inclusion. |
+| dependency | [C621 v2](Yin_C_A0621_v2.md#series-operations) | Geometric inversion and leading coefficient values, with the [finite change of order](Yin_C_A0621_v2.md#finite-supports-and-a-change-of-order) as a model. |
+| dependency | [C624](Yin_C_A0624_v1.md#testing-one-power) | Fixed comparisons, discrete calculation, full expansion, signed sum and Magnus order. |
+| dependency | [C628](Yin_C_A0628_v1.md#extending-from-a-later-cyclic-subgroup) | The counts and their pointwise bound, identity (5), discrete limit, (8), successive subsequences, the kernel calculation and the free pair argument. |
+| dependency | [C627](Yin_C_A0627_v1.md#statement) | The class of ordered groups, restriction of positive words, matrix implication (2), regrouping and the group criteria. |
+| dependency | [C625](Yin_C_A0625_v1.md#a-central-extension-and-a-shift) | Central extension and shift in the example. |
+| dependency | [C568](Yin_C_A0568_v1.md#from-the-count-to-the-logarithm) | Inheritance of stabilizers and transition to the analytic estimates. |
+| dependency | [C567](Yin_C_A0567_v1.md#statement) | Series conventions, arithmetic bound and residue ranks. |
+| review | [Independent finding R580](../audits/reviews/Yin_R_A0580_v1.md#finding) | Whole proof of (1)–(6), including the series calculation, the kernel and image inequalities, the action and order in the example, subgroups, individual stabilizers, equivariant quotients and finite extensions. |

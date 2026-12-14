@@ -100,3 +100,8 @@ A restriction count from a later cyclic subgroup keeps the original costs fixed.
 It has a discrete limit on the degrees needed for the inner comparison.
 This covers the [example with a free group and a dilation](../claims/Yin_C_A0628_v1.md#a-free-group-and-a-dilation).
 For a fixed power, determine whether a change of order inside the hull can preserve the full first coefficients of all pivots.
+
+The [local change of order in C629](../claims/Yin_C_A0629_v1.md#decision-reviewed-reordering-degrees) preserves every term on the leading coset.
+The map to an ordered group only has to send a finite list of positive elements to nonnegative elements.
+The [free factor example](../claims/Yin_C_A0629_v1.md#changing-the-position-of-a-free-subgroup) uses a different truncation for each list.
+Test whether keeping only a finite multiplication table can replace the homomorphism in this criterion.

@@ -433,6 +433,7 @@ The [tower of C625](../claims/Yin_C_A0625_v1.md#statement) requires normality on
 The [period condition of C626](../claims/Yin_C_A0626_v1.md#statement) uses the least finite periods of elements of the kernel under individual elements of the upper subgroup of a jump.
 The [ordered subquotients of C627](../claims/Yin_C_A0627_v1.md#statement) carry support bounds inherited from the ambient ordered group before either taking a subgroup or projecting.
 The [local denominators in C628](../claims/Yin_C_A0628_v1.md#statement) come from the intersection with each finitely generated subgroup, while the periods are still taken on the whole upper subgroup.
+The [finite signs of C629](../claims/Yin_C_A0629_v1.md#finite-sign-constraints-for-series) preserve the full pivot series in a fixed calculation on supports bounded by positive words.
 
 ### Sparse complexes and formal matrix localization
 
