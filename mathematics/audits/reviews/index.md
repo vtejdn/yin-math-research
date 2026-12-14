@@ -455,6 +455,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0475](Yin_R_A0475_v1.md#finding) | Graded unitaries under mixing of finitely many sites in C532 | [v1](Yin_R_A0475_v1.md) |
 | [Yin_R_A0476](Yin_R_A0476_v1.md#finding) | A relative property T obstruction to graded lifts in C533 | [v1](Yin_R_A0476_v1.md) |
 | [Yin_R_A0477](Yin_R_A0477_v1.md#finding) | Two limiting projections in a skew cyclic pencil in C534 | [v1](Yin_R_A0477_v1.md) |
+| [Yin_R_A0478](Yin_R_A0478_v1.md#finding) | Regular traces after finite-rank changes of a permutation action in C535 | [v1](Yin_R_A0478_v1.md) |
+| [Yin_R_A0479](Yin_R_A0479_v1.md#finding) | Finite orbits after finitely many changes of sites in C536 | [v1](Yin_R_A0479_v1.md) |
+| [Yin_R_A0480](Yin_R_A0480_v1.md#finding) | Finite kernels for actions differing from permutations by finite rank in C537 | [v1](Yin_R_A0480_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
