@@ -462,6 +462,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0482](Yin_R_A0482_v1.md#finding) | Polynomial bounds for shifts and limiting lines in C539 | [v1](Yin_R_A0482_v1.md) |
 | [Yin_R_A0483](Yin_R_A0483_v1.md#finding) | Invariant characters and the number of letters in a grading in C540 | [v1](Yin_R_A0483_v1.md) |
 | [Yin_R_A0484](Yin_R_A0484_v1.md#finding) | Center-valued dimensions and descent from free products in C541 | [v1](Yin_R_A0484_v1.md) |
+| [Yin_R_A0485](Yin_R_A0485_v1.md#finding) | Conditioning on finitely many choices of Laurent coefficients in C542 | [v1](Yin_R_A0485_v1.md) |
+| [Yin_R_A0486](Yin_R_A0486_v1.md#finding) | Measurable choices at a common Haar coordinate in C543 | [v1](Yin_R_A0486_v1.md) |
+| [Yin_R_A0487](Yin_R_A0487_v1.md#finding) | A relative Kazhdan bound from a central Fourier coefficient in C544 | [v1](Yin_R_A0487_v1.md) |
+| [Yin_R_A0488](Yin_R_A0488_v1.md#finding) | A central Fourier coefficient from commuting projections in C545 | [v1](Yin_R_A0488_v1.md) |
+| [Yin_R_A0489](Yin_R_A0489_v1.md#finding) | Integral detection and measurable projections in a rational rank closure in C546 | [v1](Yin_R_A0489_v1.md) |
+| [Yin_R_A0490](Yin_R_A0490_v1.md#finding) | Haar measure without relative property T in C547 | [v1](Yin_R_A0490_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
