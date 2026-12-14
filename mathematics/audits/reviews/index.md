@@ -545,6 +545,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0565](Yin_R_A0565_v1.md#finding) | Coefficient recovery using large commutator images in C615 | [v1](Yin_R_A0565_v1.md) |
 | [Yin_R_A0566](Yin_R_A0566_v1.md#finding) | Many translations in each layer of one integral word matrix in C616 | [v1](Yin_R_A0566_v1.md) |
 | [Yin_R_A0567](Yin_R_A0567_v1.md#finding) | Size of layers approximating three permutations with common relabelings in C617 | [v1](Yin_R_A0567_v1.md) |
+| [Yin_R_A0568](Yin_R_A0568_v1.md#finding) | Traces of finitary actions and coefficient recovery in C618 | [v1](Yin_R_A0568_v1.md) |
+| [Yin_R_A0569](Yin_R_A0569_v1.md#finding) | Finitary permutation quotients and complex linear actions in C619 | [v1](Yin_R_A0569_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
