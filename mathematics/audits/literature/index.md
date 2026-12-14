@@ -366,3 +366,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [WWY26/Yin_U001](WWY26/Yin_U001.md#wwy26-u001) | Theorem 1.3 on complex examples with determinant zero and the positive result for torsion-free abelian groups extended by an infinite cyclic group. |
 | [BCV24/Yin_U001](BCV24/Yin_U001.md#bcv24-u001) | Tailored strategies, effective inputs and the nonhalting supremum bound needed for the group argument. |
 | [EJZ10/Yin_U001](EJZ10/Yin_U001.md#ejz10-u001) | The cyclic ordering of the three subgroups giving the stated Kazhdan bound at size seven. |
+| [Ver18/Yin_U001](Ver18/Yin_U001.md#ver18-u001) | Binomial comparison in the bipartite four-cycle estimate. |
+| [MTB16/Yin_U001](MTB16/Yin_U001.md#mtb16-u001) | Root products in a binomial and three local issues in the preprint on hereditary irreducibility. |
