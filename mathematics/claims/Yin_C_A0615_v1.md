@@ -289,7 +289,7 @@ An embedding of \(S\) in a unitriangular group alone does not give the requisite
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-commutator-images)
 
 ## Assessment history
 
@@ -314,3 +314,29 @@ An embedding of \(S\) in a unitriangular group alone does not give the requisite
 | dependency | [C600 example](Yin_C_A0600_v1.md#what-local-finiteness-allows) | Perfection for the rational order by the elementary commutator formula, with the attribution to Berrick and Downey there. |
 | support | [C600](Yin_C_A0600_v1.md#passage-to-perfect-subgroups) | Chain intersection and minimality for simultaneous tests, used here with a single copy. |
 | support | [C614](Yin_C_A0614_v1.md#a-lower-bound-from-translates) | The basis of translates covering the support union, used directly on the residual Fourier sum in (6). |
+
+### Decision reviewed-commutator-images
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T14:31 |
+| status | proved |
+| reason | The good characters have positive density at a fixed precision. A choice avoiding the other visible labels gives the uniform estimate. Passing to centralizers at bounded index gives the restriction, with a bound on the normal closures in a minimal subgroup. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Parts 1–3, the obstruction inside the radical and injectivity for full finitary unitriangular radicals. |
+| argument | [Argument](#argument) | Whole proof including (5)–(7), restrictions of lattices in induced representations, the flag estimate and the application on one group. |
+| dependency | [C612](Yin_C_A0612_v1.md#character-selection-and-the-induction-assertion) | Uniform filter (5), and the central character conclusion at bounded derived length for the subgroup of the stabilizer inside L. |
+| dependency | [C612 induction](Yin_C_A0612_v1.md#passing-to-a-character-stabilizer) | Induced action, scalar filtering and the normal abelian centralizer calculation. |
+| dependency | [Hun74](../audits/literature/Hun74/Yin_U003.md#proof-audit) | IV.3.9 for extending characters of finite abelian groups of prime power order. |
+| dependency | [C604](Yin_C_A0604_v1.md#the-determinant-bound-and-finite-subgroups) | Integral lifts restricted to the radical and the bounded coefficient algebra on each finite subgroup. |
+| dependency | [C597](Yin_C_A0597_v1.md#support-of-a-rational-expression-and-the-normal-subgroup) | The exponential bound (7) for the number of labels at each precision. |
+| dependency | [C587](Yin_C_A0587_v1.md#two-evaluations-of-an-inverse) | The evaluation map under the determinant hypothesis on one group. |
+| dependency | [C600 example](Yin_C_A0600_v1.md#what-local-finiteness-allows) | Perfection for the rational order by the elementary commutator formula, with the attribution to Berrick and Downey there. |
+| support | [C600](Yin_C_A0600_v1.md#passage-to-perfect-subgroups) | Chain intersection and minimality for simultaneous tests, used here with a single copy. |
+| support | [C614](Yin_C_A0614_v1.md#a-lower-bound-from-translates) | The basis of translates covering the support union, used directly on the residual Fourier sum in (6). |
+| dependency | [Hungerford, Zorn's lemma](../literature/pdf/Hun74.pdf#page=39) | Printed p. 13 for the minimal subgroup by reverse inclusion. |
+| support | [Rob96](../literature/pdf/Rob96.pdf#page=146) | Second edition, §5.2.3 on p. 129 and [§5.1.3](../literature/pdf/Rob96.pdf#page=139) on p. 122 for the centralizer of the maximal normal abelian subgroup. |
+| support | [Hun74, II.5.1–3](../literature/pdf/Hun74.pdf#page=119) | Fixed-point counts and order-p factors on p. 93. |
+| review | [Independent finding R565](../audits/reviews/Yin_R_A0565_v1.md#finding) | Whole proof of (1)–(7), including the density bound, all finite sections, normal closures and the full finitary upper unitriangular case. |

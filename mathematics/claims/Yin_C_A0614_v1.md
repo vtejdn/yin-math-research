@@ -215,7 +215,7 @@ The last assertion follows from the [two-term classification of C598](Yin_C_A059
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-growth-at-one-prime)
 
 ## Assessment history
 
@@ -236,3 +236,22 @@ The last assertion follows from the [two-term classification of C598](Yin_C_A059
 | dependency | [C587](Yin_C_A0587_v1.md#rational-operations-and-powers-of-a-prime) | Evaluation, normalization and division, and [finite-field specialization](Yin_C_A0587_v1.md#the-bordered-test-and-stable-finiteness). |
 | dependency | [C598](Yin_C_A0598_v1.md#bordered-matrices-and-two-term-residues) | Two-term classification in the kernel residue. |
 | support | [C597](Yin_C_A0597_v1.md#support-of-a-rational-expression-and-the-normal-subgroup) | Length of the labels in the geometric series after normalizing a pivot. |
+
+### Decision reviewed-growth-at-one-prime
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T14:31 |
+| status | proved |
+| reason | The translated supports give a dimension sum at all precisions, yielding the growth estimate with its stated constant. The fixed columns and the two sign sums admit lifts in intrinsic balls without an assumption about distortion. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | All three implications, quantitative translate and growth bounds (4)–(5) and the finite set expansion consequence. |
+| argument | [Argument](#argument) | Whole proof including the change between ambient and intrinsic word lengths, the fixed vector over the radical and the two sign sums. |
+| dependency | [C473](Yin_C_A0473_v1.md#a-bound-on-the-number-of-denominators) | Additive denominator count (4) there, rederived under the scalar hypothesis here. |
+| dependency | [C604](Yin_C_A0604_v1.md#the-determinant-bound-and-finite-subgroups) | Ring estimates for the radical, for [the subgroup at an involution](Yin_C_A0604_v1.md#the-case-of-an-involution) and the finite column and defect arguments. |
+| dependency | [C587](Yin_C_A0587_v1.md#rational-operations-and-powers-of-a-prime) | Evaluation, normalization and division, and [finite-field specialization](Yin_C_A0587_v1.md#the-bordered-test-and-stable-finiteness). |
+| dependency | [C598](Yin_C_A0598_v1.md#bordered-matrices-and-two-term-residues) | Two-term classification in the kernel residue. |
+| support | [C597](Yin_C_A0597_v1.md#support-of-a-rational-expression-and-the-normal-subgroup) | Length of the labels in the geometric series after normalizing a pivot. |
+| review | [Independent finding R564](../audits/reviews/Yin_R_A0564_v1.md#finding) | All three results, the finite expansion estimate, the constant in (5), the distinction between the two lengths and the complementary terms at an involution. |

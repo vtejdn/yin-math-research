@@ -228,7 +228,7 @@ If either ratio is unbounded, the corresponding \(L(Y)\) are unbounded, so that 
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-grouped-translations)
 
 ## Assessment history
 
@@ -248,3 +248,21 @@ If either ratio is unbounded, the corresponding \(L(Y)\) are unbounded, so that 
 | dependency | [C377 v3](Yin_C_A0377_v3.md#normal-form-source) | HNN base inclusions for the two permutations of a free basis fixing the central involution. |
 | dependency | [C599](Yin_C_A0599_v1.md#decision-reviewed-cyclic-coordinates) | Cyclic coordinates and traces, common address word, varying lists of group elements and ordered products. |
 | dependency | [C516](Yin_C_A0516_v1.md#a-single-graph-for-both-tails) | Fixed rational graph equations, integral output construction and positive singular comparison. |
+
+### Decision reviewed-grouped-translations
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T14:31 |
+| status | proved |
+| reason | The two sums on the inner coordinate give all labels required at each outer position. The central signs select one per input, including at a repeated displacement. Grouping consecutive switches gives the asserted savings for both size conventions. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Both size conventions, arbitrary layers in (2), the trace estimates, the equivalence and the consequence of unbounded ratios. |
+| argument | [Argument](#argument) | Grouping, conjugation, simultaneous sums, fixed expression, positive counts and logarithmic consequences. |
+| dependency | [C482](Yin_C_A0482_v1.md#decision-reviewed-fixed-template) | Circuit reduction, coloring, binary routing, data coordinates, free addressing and passage from unbounded logarithms of one template to an injective Gram matrix. |
+| dependency | [C377 v3](Yin_C_A0377_v3.md#normal-form-source) | HNN base inclusions for the two permutations of a free basis fixing the central involution. |
+| dependency | [C599](Yin_C_A0599_v1.md#decision-reviewed-cyclic-coordinates) | Cyclic coordinates and traces, common address word, varying lists of group elements and ordered products. |
+| dependency | [C516](Yin_C_A0516_v1.md#a-single-graph-for-both-tails) | Fixed rational graph equations, integral output construction and positive singular comparison. |
+| review | [Independent finding R566](../audits/reviews/Yin_R_A0566_v1.md#finding) | All of (1)–(11), group extensions, selection, the two positions of the clock, trace, constants and unrestricted implications for logarithmic integrals. |

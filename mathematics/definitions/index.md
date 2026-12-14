@@ -418,6 +418,10 @@ The [modulus estimate of C610](../claims/Yin_C_A0610_v1.md#statement) uses a geo
 The [lamp supports of C611](../claims/Yin_C_A0611_v1.md#statement) are measured after a homomorphism, and the rank estimate uses the occurrences of letters in an expression.
 The [bounded algebra of C612](../claims/Yin_C_A0612_v1.md#the-algebraic-assertion) uses a single divided sum in a single copy of the finite group.
 The [integer lists of C613](../claims/Yin_C_A0613_v1.md#punctured-lines-and-arbitrary-lists-at-the-points) allow arbitrary modular combinations on the prescribed side of the interpolation.
+The [two growth tests of C614](../claims/Yin_C_A0614_v1.md#statement) use balls in the ambient group and in the subgroup, respectively.
+The [bounded commutator images of C615](../claims/Yin_C_A0615_v1.md#statement) are measured on normal abelian subgroups of finite sections.
+The [layers of C616](../claims/Yin_C_A0616_v1.md#statement) select one displacement per input without requiring the resulting map to be a permutation.
+The [position sets of C617](../claims/Yin_C_A0617_v1.md#statement) use common injections for inputs and outputs, with a separate path per input in each list.
 
 ### Sparse complexes and formal matrix localization
 

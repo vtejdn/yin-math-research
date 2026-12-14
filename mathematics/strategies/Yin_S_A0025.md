@@ -167,6 +167,11 @@ The revised test of determinant class for three terms per row and column has cos
 A bounded number of layers brings this down to \(O(n\log(2+n))\).
 The remaining difficulty in attaining the latter bound for general permutations is how to perform a different conditional translation at each step without reading all bits of the address at each layer.
 
+The [selection among several translations in C616](../claims/Yin_C_A0616_v1.md#decision-reviewed-grouped-translations) uses the inner cyclic coordinate to add the candidate terms and one conjugation to select the required term for each input.
+Grouping consecutive binary switches reduces the general cost to \(O(n\log^2 n/\log\log n)\).
+For a direct representation by these lists the [count in C617](../claims/Yin_C_A0617_v1.md#decision-reviewed-three-permutations) gives a matching lower bound even with common relabelings, extra coordinates and small errors in rank and squared tracial \(L^2\)-norm.
+Try to compare the positive singular values without preserving the positions of all three matchings.
+
 ## Relations over the completion at a prime
 
 The [full comparison of C602](../claims/Yin_C_A0602_v1.md#decision-reviewed-all-rational-relations) removes the restriction on torsion from C601.
@@ -182,6 +187,10 @@ The [coefficient rings of C604](../claims/Yin_C_A0604_v1.md#decision-reviewed-hi
 This gives stable finiteness when the radical is locally finite.
 For the remaining involution the subgroup of the radical acting by maps with finitely many commutators on the detected elementary abelian group must have an infinite finitely generated subgroup.
 The case of trivial conjugation still requires a separate argument.
+
+The [two sign sums of C614](../claims/Yin_C_A0614_v1.md#the-two-projections-for-an-involution) impose an intrinsic growth bound on that finitely generated subgroup even when the conjugation is trivial.
+Slow growth inside the radical suffices for stable finiteness.
+The stronger relative growth condition, using balls in the ambient group, gives injectivity of the comparison at all primes.
 
 ## A common row at several moduli
 

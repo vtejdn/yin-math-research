@@ -104,3 +104,9 @@ The [single-copy estimate of C612](../claims/Yin_C_A0612_v1.md#decision-reviewed
 In a finite image the character stabilizer reduces the derived length inside the normal subgroup.
 The cost for selecting that stabilizer is uniform at each step, but the iteration still uses a bound on the derived length in each target.
 Test which steps can be discarded when very few coefficients are visible at low precision.
+
+In [C615](../claims/Yin_C_A0615_v1.md#decision-reviewed-commutator-images) large commutator images on an abelian section permit a single character to exclude all visible labels outside a chosen subgroup while keeping a nonzero Fourier sum.
+A middle cut works for the full upper unitriangular groups over the prime field with no bound on size.
+In general a smallest subgroup on which the one-copy tests persist must meet the uniform restrictions in (4) there.
+For a locally finite \(p\)-group this puts every element of that subgroup inside a nilpotent normal subgroup.
+The latter condition alone also holds in the perfect example on the rationals, where every elementary generator has its normal closure inside an abelian rectangular block.

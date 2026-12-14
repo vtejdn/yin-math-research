@@ -164,7 +164,7 @@ This explains why the counting argument alone gives no example of logarithmic di
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-three-permutations)
 
 ## Assessment history
 
@@ -183,3 +183,20 @@ This explains why the counting argument alone gives no example of logarithmic di
 | dependency | [AP18](../literature/pdf/AP18.pdf#page=39) | Author draft, pp. 33–34, Proposition 2.2.4 and the preceding support conventions for polar decomposition, also [checked for C613](../audits/reviews/Yin_R_A0563_v1.md#finding). |
 | dependency | [C616](Yin_C_A0616_v1.md#grouping-binary-switches) | Grouped permutations with five lists and the trace factor in (1) there, used for the matching upper order. |
 | support | [C570](Yin_C_A0570_v1.md#counting-lists-and-permutations) | Earlier counting question for individual tables with uniformly approximable systems. |
+
+### Decision reviewed-three-permutations
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T14:31 |
+| status | proved |
+| reason | An independent set of missing positions gives a diagonal compression with singular values at least one. Both errors restrict its size. Counting the shared injections and all destination choices gives the stated exponent and the matching order for direct representations. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | All quantifiers in (1)–(3), the finite search, the matching upper order and the limits on the layer model. |
+| argument | [Argument](#argument) | Whole proof including (4)–(5), compression with two errors, the two arbitrary injections, bit counts, empty lists and search. |
+| dependency | [AP18](../literature/pdf/AP18.pdf#page=39) | Author draft, pp. 33–34, Proposition 2.2.4 and the preceding support conventions for polar decomposition, also [checked for C613](../audits/reviews/Yin_R_A0563_v1.md#finding). |
+| dependency | [C616](Yin_C_A0616_v1.md#grouping-binary-switches) | Grouped permutations with five lists and the trace factor in (1) there, used for the matching upper order. |
+| support | [C570](Yin_C_A0570_v1.md#counting-lists-and-permutations) | Earlier counting question for individual tables with uniformly approximable systems. |
+| review | [Independent finding R567](../audits/reviews/Yin_R_A0567_v1.md#finding) | Entire proof of (1)–(5), including operator entries, a single path per list and input, the search cutoff, the layer comparison and its limits. |
