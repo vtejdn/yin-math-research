@@ -468,6 +468,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0488](Yin_R_A0488_v1.md#finding) | A central Fourier coefficient from commuting projections in C545 | [v1](Yin_R_A0488_v1.md) |
 | [Yin_R_A0489](Yin_R_A0489_v1.md#finding) | Integral detection and measurable projections in a rational rank closure in C546 | [v1](Yin_R_A0489_v1.md) |
 | [Yin_R_A0490](Yin_R_A0490_v1.md#finding) | Haar measure without relative property T in C547 | [v1](Yin_R_A0490_v1.md) |
+| [Yin_R_A0491](Yin_R_A0491_v1.md#finding) | Cyclic descent from sequences of finite rotations in C548 | [v1](Yin_R_A0491_v1.md) |
+| [Yin_R_A0492](Yin_R_A0492_v1.md#finding) | Integer counts under cyclic extensions of degree groups in C549 | [v1](Yin_R_A0492_v1.md) |
+| [Yin_R_A0493](Yin_R_A0493_v1.md#finding) | Composition factors for finite degree lattices in C550 | [v1](Yin_R_A0493_v1.md) |
+| [Yin_R_A0494](Yin_R_A0494_v1.md#finding) | The integral determinant bound on bi-orderable groups in C551 | [v1](Yin_R_A0494_v1.md) |
+| [Yin_R_A0495](Yin_R_A0495_v1.md#finding) | Descent to abelian subgroups by prescribed characters in C552 | [v1](Yin_R_A0495_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
