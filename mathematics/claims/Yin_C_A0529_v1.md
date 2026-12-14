@@ -351,7 +351,7 @@ The search was stopped once the first-return and rank arguments above sufficed.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-lamp-corner)
 
 ## Assessment history
 
@@ -376,3 +376,26 @@ The search was stopped once the first-return and rank arguments above sufficed.
 | dependency | [C491](Yin_C_A0491_v1.md#decision-reviewed-torsion-free-circuit) | Complex coefficients and marked rank convergence throughout the torsion-free class under both hypotheses. |
 | dependency | [C489](Yin_C_A0489_v1.md#decision-reviewed-complex-induction) | The power criterion and consequences of one-parameter maximality. |
 | dependency | [C448](Yin_C_A0448_v1.md#decision-reviewed-injective-determinants) | The bounded Schur complement inequality and uniformity for a fixed integral template. |
+
+### Decision reviewed-lamp-corner
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T01:08 |
+| status | proved |
+| reason | Under failure of complex strong Atiyah the first return produces independent orientations on one fixed corner. The compatible matrix units have kernel coefficients after removal of a lift. This gives the representations, iterations and transfers, with the additional determinant hypothesis where stated. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Equations (1)–(3), the matrix units, the iterated representations and all three consequences under the stated hypotheses. |
+| argument | [Argument](#argument) | First returns, prime factors, compatible matrix units, support and covariance, regular representations, rational systems and graph projections in marked limits. |
+| dependency | [C414](Yin_C_A0414_v1.md#a-computable-list-of-expressions-for-projections) | The actual half projection on a finitely generated torsion-free group under failure of complex strong Atiyah. |
+| dependency | [C373 v3](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Subgroup inclusion, traces and affiliated inverses, also over the rationals. |
+| dependency | [C516](Yin_C_A0516_v1.md#decision-reviewed-regular-logarithms) | Lower logarithmic tail for a matrix over the rational regular closure and support of the compressed kernel as the graph projection. |
+| dependency | [C461](Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities) | Injective integral Gram reduction in the torsion-free class. |
+| dependency | [C12](Yin_C_A0012_v1.md#rational-expressions-and-explicit-polynomial-schur-realizations) | Fixed actual Schur realizations and rank difference with the pivot. |
+| dependency | [C497](Yin_C_A0497_v1.md#decision-reviewed-scalar-recovery) | The field defining torsion-free rank sublevels and its transcendental obstruction. |
+| dependency | [C491](Yin_C_A0491_v1.md#decision-reviewed-torsion-free-circuit) | Complex coefficients and marked rank convergence throughout the torsion-free class under both hypotheses. |
+| dependency | [C489](Yin_C_A0489_v1.md#decision-reviewed-complex-induction) | The power criterion and consequences of one-parameter maximality. |
+| dependency | [C448](Yin_C_A0448_v1.md#decision-reviewed-injective-determinants) | The bounded Schur complement inequality and uniformity for a fixed integral template. |
+| review | [Independent finding R472](../audits/reviews/Yin_R_A0472_v1.md#finding) | All assertions, including (2a), the first return with an affiliated inverse, group and trace identifications, and the two convergence arguments. |

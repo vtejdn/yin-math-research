@@ -69,6 +69,8 @@ Without any such hypothesis the [recovery result of C497](../claims/Yin_C_A0497_
 It is the union of the scalar intersections of the rational division closures in the chosen class.
 In particular a transcendental scalar in one such closure would give divergence for the unrestricted group class.
 The transfer of that divergence to the torsion-free class still uses failure of strong Atiyah there.
+The [corner construction in S27](Yin_S_A0027.md#mechanism) now treats this transfer for certain actions and group extensions.
+It uses one fixed rational half projection and a separate support condition for the group unitaries.
 
 The [uniform comparison in C498](../claims/Yin_C_A0498_v1.md#decision-reviewed-uniform-complex-radii) applies simultaneously to every assignment of complex coefficients on a fixed list of words.
 It gives a test for divergence by finding infinitely many distinct parameters with a fixed positive rank drop, as well as an effective height and degree restriction under the indicated determinant hypothesis.

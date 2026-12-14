@@ -452,6 +452,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0472](Yin_R_A0472_v1.md#finding) | Locally finite lamps in a rational corner over a torsion-free group in C529 | [v1](Yin_R_A0472_v1.md) |
 | [Yin_R_A0473](Yin_R_A0473_v1.md#finding) | Rank losses for jets, cyclic shifts and simultaneous prime circuits in C530 | [v1](Yin_R_A0473_v1.md) |
 | [Yin_R_A0474](Yin_R_A0474_v1.md#finding) | Torsion detected by permutation cocycles in C531 | [v1](Yin_R_A0474_v1.md) |
+| [Yin_R_A0475](Yin_R_A0475_v1.md#finding) | Graded unitaries under mixing of finitely many sites in C532 | [v1](Yin_R_A0475_v1.md) |
+| [Yin_R_A0476](Yin_R_A0476_v1.md#finding) | A relative property T obstruction to graded lifts in C533 | [v1](Yin_R_A0476_v1.md) |
+| [Yin_R_A0477](Yin_R_A0477_v1.md#finding) | Two limiting projections in a skew cyclic pencil in C534 | [v1](Yin_R_A0477_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

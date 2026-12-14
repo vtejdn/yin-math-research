@@ -309,7 +309,7 @@ Neither result rules out an efficient circuit in general.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-jet-and-shift)
 
 ## Assessment history
 
@@ -336,3 +336,28 @@ Neither result rules out an efficient circuit in general.
 | support | [C465](Yin_C_A0465_v1.md#a-rank-one-matrix-congruent-to-the-identity) | Powers on the eigenspace at one third motivating the formal delay test. |
 | support | [C508, (3)](Yin_C_A0508_v1.md#statement) | Comparison with roots of unity for conditional lamp laws. |
 | support | [C509, (1)–(3)](Yin_C_A0509_v1.md#statement) | Comparison with the interval method in an infinite cyclic extension. |
+
+### Decision reviewed-jet-and-shift
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T01:08 |
+| status | proved |
+| reason | Interpolation with repeated orders gives the total loss of rank. The difference at the cyclic cut bounds the initial logarithmic loss. The separate circuit bound counts the prime factors changed at each gate and requires the specified erasures. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Rank losses with multiplicities, cyclic singular values, the gate bound and their applications. |
+| argument | [Argument](#argument) | Whole argument including (1)–(8), both circuit comparisons and the scope of the obstructions. |
+| dependency | [HS07, Proposition 2.24](../audits/literature/HS07/Yin_U001.md#bounded-triangular-factorization) | Bounded triangular logarithm on the compressed corner of the coefficient matrix, with the summed trace recovered from the normalized formula. |
+| dependency | [C524](Yin_C_A0524_v1.md#a-triangular-restriction) | Cutting the top singular values in a diffuse extension and comparison of the compressed singular values. |
+| dependency | [C524, (1)](Yin_C_A0524_v1.md#the-part-of-the-spectrum-covered-by-the-estimate) | Optional initial lower bound for a singular zero-degree integral matrix. |
+| dependency | [C482](Yin_C_A0482_v1.md#decision-reviewed-fixed-template) | Circuit definition, sparse reduction, graph comparison on positive singular values and exact size function. |
+| dependency | [C485](Yin_C_A0485_v1.md#integrality-and-spectral-bounds) | Direct product matrix, prime congruences, rank estimates, small eigenvalue and logarithmic loss. |
+| dependency | [C478](Yin_C_A0478_v1.md#one-involution-for-all-primes) | Prime product lower bound used in the mass and gate estimates. |
+| support | [C488, (2)](Yin_C_A0488_v1.md#pencils-and-the-total-size-of-their-rank-drops) | Interpolation on input and output polynomials at distinct points. |
+| support | [C458, (4)](Yin_C_A0458_v1.md#reading-a-whole-chain-in-a-single-copy) | Chain kernels motivating simultaneous interpolation with multiplicities. |
+| support | [C465](Yin_C_A0465_v1.md#a-rank-one-matrix-congruent-to-the-identity) | Powers on the eigenspace at one third motivating the formal delay test. |
+| support | [C508, (3)](Yin_C_A0508_v1.md#statement) | Comparison with roots of unity for conditional lamp laws. |
+| support | [C509, (1)–(3)](Yin_C_A0509_v1.md#statement) | Comparison with the interval method in an infinite cyclic extension. |
+| review | [Independent finding R473](../audits/reviews/Yin_R_A0473_v1.md#finding) | All eight formulas, exact and approximate comparisons, gate costs and the limits of both obstructions. |

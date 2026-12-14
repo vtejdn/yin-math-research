@@ -43,7 +43,9 @@ By [C527](../claims/Yin_C_A0527_v1.md#decision-reviewed-real-jump-comparisons) a
 The quotient \(\mathbb Z[1/2]\) has no nonzero homomorphism to a free abelian group of finite rank.
 In [L107](../ledger/Yin_L_A0107_v1.md#a-module-with-no-best-representative) even the cyclic outer variable permits nonattainment of a greatest degree modulo a submodule.
 This obstructs using the Noetherian argument without a replacement.
-Try to realize the additive size required by [C525, (8)](../claims/Yin_C_A0525_v1.md#the-orbit-argument-and-its-general-hypotheses) first when the coefficient ring is a commutative union of Laurent rings.
-One option is to use discrete valuations separately and compare their contributions before passing to the union.
+For an abelian upper subgroup the [divisor calculation of C528](../claims/Yin_C_A0528_v1.md#decision-reviewed-abelian-divisors) gives the comparison even with infinite generation and dilations.
+It uses the stabilizer of each valuation separately, with the ratio of logarithmic contribution to width unchanged upon factoring over a larger finite degree lattice.
+For a nonabelian upper subgroup, first test a real quotient of rational rank one.
+Determine whether simple modules over the skew Laurent rings of finite degree subgroups admit a comparable splitting and stabilizer argument.
 A negative result on the series ring alone still requires a realization by a single group-ring matrix to disprove the ordered comparison.
 A negative finite logarithm alone would leave the individual finiteness question intact.

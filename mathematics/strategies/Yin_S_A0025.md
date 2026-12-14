@@ -84,3 +84,6 @@ The [initial logarithmic integral in C524](../claims/Yin_C_A0524_v1.md#decision-
 For the local averages in C485, retaining the indicated large eigenspace up to the stated errors requires at least a constant times \(tN^{3/2}\) expanded terms.
 This estimate permits arbitrary changes of labels and leaves gate reuse open.
 Test whether keeping a fixed smaller positive proportion instead can reduce the gate cost below the threshold.
+The [cyclic cut in C530](../claims/Yin_C_A0530_v1.md#decision-reviewed-jet-and-shift) bounds the available proportion when the zero-degree matrix has a controlled initial logarithmic integral.
+The prime erasure bound there also prevents a gain for circuits on the direct product with only \(O(\log N)\) prime coordinates per gate on average.
+The open circuit question allows labels using many prime coordinates and overgroups without separate erasures.

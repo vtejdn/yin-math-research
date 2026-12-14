@@ -19,7 +19,7 @@ Suppose given a cocycle
 \[
                  c:G\longrightarrow B,\qquad c(gh)=c(g)\,(g c(h)).
 \]
-Thus every \(c(g)\) has finite support, without a common bound.
+Thus every \(c(g)\) has finite support, with no common bound required.
 Use the affine action on the full product \(\prod_i H_i\) given by \(x\mapsto c(g)(g x)\).
 We ask that every finite-order \(g\ne1\) act without a fixed point in this product.
 Equivalently for each such \(g\) at least one of its cycles, of length \(d\) at \(i\), satisfies
@@ -250,11 +250,14 @@ The boundary is for the finite-support cocycle construction and leaves other way
 
 A search on 14 December 2026 UTC covered permutation cocycles, commensurated subsets, property FW and torsion in wreath products.
 The cited passages of Cornulier, arXiv:1302.5982v2, provide the definition and the comparison action.
-The arguments from that action through the finite-index conclusion and for the Kazhdan constant are given above.
+[Pages 3 and 9 of the same version](../literature/pdf/Cor16--arxiv-v2.pdf#page=3) recall the implication from Kazhdan's property to FW.
+For the graph product argument, see also [Antolín and Minasyan, arXiv:1111.2448v3, Section 3, pp. 8–9](../literature/pdf/AM15--arxiv-v3.pdf#page=8) for the retractions, finite support reduction and amalgam.
+[Genevois and Martin, arXiv:1809.08091v3, Lemma 2.29, p. 18](../literature/pdf/GM19--arxiv-v3.pdf#page=18) give the stronger finite subgroup containment attributed there to Green.
+We gave the arguments needed for the action, the graph product and the Kazhdan constant directly above.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-torsion-cycles)
 
 ## Assessment history
 
@@ -275,3 +278,22 @@ The arguments from that action through the finite-index conclusion and for the K
 | dependency | [C399 v3](Yin_C_A0399_v3.md#classes-and-tree-actions) | Tree and stabilizers for the graph product amalgam. |
 | support | [C493](Yin_C_A0493_v1.md#statement) | The convention for a positive Kazhdan constant. |
 | support | [Cor16](../literature/pdf/Cor16--arxiv-v2.pdf#page=2) | ArXiv v2, Definition 1.A.1 and [Section 4.G](../literature/pdf/Cor16--arxiv-v2.pdf#page=28) on commensurating actions of wreath products. |
+
+### Decision reviewed-torsion-cycles
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T01:08 |
+| status | proved |
+| reason | The cycle product detects precisely when the subgroup over the cocycle graph is torsion-free. Under the half-projection hypothesis, (8) of C529 keeps the needed rational coefficients inside the kernel. The property FW argument identifies the scope of this particular construction. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Equations (1)–(2), both constructions, the determinant and coefficient implications, bounded families and unconditional group scope. |
+| argument | [Argument](#argument) | Whole proof including the cycle order, subgroup membership of the rational operands, graph products, property FW and the direct argument for a Kazhdan constant. |
+| dependency | [C529](Yin_C_A0529_v1.md#statement) | Lamp representation with (8), the quotient through free groups, permutation action and all transfers for representations with the indicated support. |
+| dependency | [C373 v3](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Subgroup inclusion for rational division closures and reflection of units. |
+| dependency | [C399 v3](Yin_C_A0399_v3.md#classes-and-tree-actions) | Tree and stabilizers for the graph product amalgam. |
+| support | [C493](Yin_C_A0493_v1.md#statement) | The convention for a positive Kazhdan constant. |
+| support | [Cor16](../literature/pdf/Cor16--arxiv-v2.pdf#page=2) | ArXiv v2, Definition 1.A.1 and [Section 4.G](../literature/pdf/Cor16--arxiv-v2.pdf#page=28) on commensurating actions of wreath products. |
+| review | [Independent finding R474](../audits/reviews/Yin_R_A0474_v1.md#finding) | Both constructions, transfers with their separate hypotheses, the uniform family and all group assertions including property FW and the graph product. |

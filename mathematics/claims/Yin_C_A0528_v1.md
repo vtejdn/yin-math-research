@@ -66,7 +66,7 @@ It equals the quotient of the least homogeneous terms in any fraction descriptio
 This follows by taking least terms in the product clearing the denominator, since the cosets are ordered intervals and the coefficient field has no zero divisors.
 The homomorphism \(d\) vanishes on all homogeneous units, by [C513](Yin_C_A0513_v1.md#the-logarithmic-ring-and-a-polynomial-at-height-zero) and multiplication of least terms.
 On nonzero \(p\in S\) we have \(d(p)\ge0\).
-Indeed take a finite \(L\) containing its degrees and a surjection \(L\to\mathbb Z\) preserving the finitely many strict comparisons by [C514](Yin_C_A0514_v1.md#orders-of-the-degrees).
+Indeed take a finitely generated \(L\) containing its degrees and, when \(L\ne0\), a surjection \(L\to\mathbb Z\) preserving the finitely many strict comparisons by [C514](Yin_C_A0514_v1.md#orders-of-the-degrees).
 For \(L=0\) the assertion is immediate.
 Otherwise apply [the polynomial inequality of C513](Yin_C_A0513_v1.md#the-logarithmic-ring-and-a-polynomial-at-height-zero) inside \(\chi^{-1}(L)\) in this direction after shifting the least degree to zero.
 The coefficients are over the logarithmic ring of the kernel, since the kernel contains \(N\) and the coefficients can include its group units.
@@ -262,7 +262,7 @@ It gives no priority conclusion.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-abelian-divisors)
 
 ## Assessment history
 
@@ -285,3 +285,24 @@ It gives no priority conclusion.
 | dependency | [C514](Yin_C_A0514_v1.md#orders-of-the-degrees) | Simultaneous cyclic comparison for finitely many degrees. |
 | dependency | [Hun74](../literature/pdf/Hun74.pdf#page=190) | Theorem III.6.14 on unique factorization and [Theorem II.2.1](../literature/pdf/Hun74.pdf#page=102) on finitely generated abelian groups. |
 | support | [L107](../ledger/Yin_L_A0107_v1.md#a-module-with-no-best-representative) | Failure of the maximum at dyadic degrees motivating the valuation calculation. |
+
+### Decision reviewed-abelian-divisors
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T01:08 |
+| status | proved |
+| reason | Enlarging the degree lattice preserves the ratio of logarithmic contribution to width on every new factor. One positive ratio restricts the possible dilations, and the valuation stabilizer then has only finitely many relevant cosets. The sum over each class is nonnegative. The finite degree comparison uses a finitely generated subgroup as clarified in R471. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Orbit comparison when the upper subgroup is abelian, separate classes of ratios, the alternatives for all jumps and finite extensions. |
+| argument | [Argument](#argument) | Whole proof including (2)–(9), the two changes to the earlier index argument and the normalizer in a support subgroup. |
+| dependency | [C525](Yin_C_A0525_v1.md#statement) | Rational terms, convex jump facts, telescoping and [the general orbit argument](Yin_C_A0525_v1.md#the-orbit-argument-and-its-general-hypotheses) adapted to a valuation stabilizer. |
+| dependency | [C526](Yin_C_A0526_v1.md#invariance-under-the-ambient-group) | Order automorphisms of a real subgroup act by positive dilations. |
+| dependency | [C527](Yin_C_A0527_v1.md#statement) | Finite equivariant tests on the other orbits and the full, singular and finite extension conclusions. |
+| dependency | [C513](Yin_C_A0513_v1.md#the-logarithmic-ring-and-a-polynomial-at-height-zero) | Scalar logarithms, multiplication and comparison with the first term in a cyclic direction. |
+| dependency | [C514](Yin_C_A0514_v1.md#orders-of-the-degrees) | Simultaneous cyclic comparison for finitely many degrees. |
+| dependency | [Hun74](../literature/pdf/Hun74.pdf#page=190) | Theorem III.6.14 on unique factorization and [Theorem II.2.1](../literature/pdf/Hun74.pdf#page=102) on finitely generated abelian groups. |
+| support | [L107](../ledger/Yin_L_A0107_v1.md#a-module-with-no-best-representative) | Failure of the maximum at dyadic degrees motivating the valuation calculation. |
+| review | [Independent finding R471](../audits/reviews/Yin_R_A0471_v1.md#finding) | All parts, including the reduced stabilizer, valuation extensions, weighted sum and the support subgroup argument. The wording at the use of C514 follows the clarification in the finding. |

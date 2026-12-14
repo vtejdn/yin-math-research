@@ -344,6 +344,10 @@ The [cyclic contribution in C523](../claims/Yin_C_A0523_v1.md#statement) uses th
 The [initial logarithmic integral in C524](../claims/Yin_C_A0524_v1.md#statement) is taken in decreasing order of singular values.
 The [convex jumps in C525](../claims/Yin_C_A0525_v1.md#statement) give the terms in the comparison between the regular logarithm and the logarithm of the leading coefficient.
 The [weight in C526](../claims/Yin_C_A0526_v1.md#statement) uses the outer series ring over a normalizer when applied in [the equivariant comparisons of C527](../claims/Yin_C_A0527_v1.md#statement).
+The [ratio in C528](../claims/Yin_C_A0528_v1.md#factoring-over-finite-sets-of-degrees) divides the logarithmic contribution of an irreducible by its width.
+The [representations in C529](../claims/Yin_C_A0529_v1.md#statement) have a prescribed group degree and rational coefficients on the kernel of the quotient.
+The [higher orders of evaluation in C530](../claims/Yin_C_A0530_v1.md#multiple-orders-at-distinct-points) use multiplication on truncated polynomials.
+The [cycle test in C531](../claims/Yin_C_A0531_v1.md#statement) asks for a nontrivial product in at least one cycle of each nonidentity torsion element.
 
 ### Sparse complexes and formal matrix localization
 
