@@ -446,7 +446,7 @@ The argument imposes no general growth rate on these supports and leaves the unr
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-rank-closure-coefficients)
 
 ## Assessment history
 
@@ -474,3 +474,30 @@ The argument imposes no general growth rate on these supports and leaves the unr
 | support | [C7 v10](Yin_C_A0007_v10.md#decision-boundary-field) | Scalar recovery from the ranks of graph equations and the fixed field argument. |
 | support | [C488](Yin_C_A0488_v1.md#decision-reviewed-one-parameter) | Small integer polynomial by counting, modified for a central Laurent polynomial in (8). |
 | support | [C496](Yin_C_A0496_v1.md#decision-reviewed-coordinate-fields) | Comparison with the ICC argument using a division ring. |
+
+### Decision reviewed-rank-closure-coefficients
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T08:46 |
+| status | proved |
+| reason | The central polynomial argument applies to the graph approximation over one number field at a time. Translation and passage to a finite index centralizer recover all coefficients. The bordered matrix criterion then gives the reductions on the stated classes of subgroups. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Equations (1)–(7), the field and intersection hypotheses, both example classes, extension and subgroup operations, and the restriction on powers. |
+| argument | [Argument](#argument) | Whole argument including (8)–(13), the central polynomial, the bounded number of large rows, translated kernels, finite-index reduction and both characteristic comparisons. |
+| dependency | [C417](Yin_C_A0417_v1.md#decision-reviewed-rank-filtrations) | Rank continuity of relative inverses in finite sizes. |
+| dependency | [C373 v3](Yin_C_A0373_v3.md#decision-reviewed-subgroup-division-criterion) | Affiliated subgroup inclusions and support calculations. |
+| dependency | [C382 v2](Yin_C_A0382_v2.md#decision-reviewed-tower-boundaries) | Finite-index matrix representation also for nonnormal subgroups. |
+| dependency | [C516](Yin_C_A0516_v1.md#decision-reviewed-regular-logarithms) | Graph of a regular expression, positive singular value comparison and algebraic scalar extension. |
+| dependency | [C469](Yin_C_A0469_v1.md#decision-reviewed-kernel-arithmetic) | Galois invariance of algebraic ranks under the integral determinant bound. |
+| dependency | [C581](Yin_C_A0581_v1.md#decision-reviewed-coset-sums) | Affiliated finite-index column decomposition and finite support after grouping over subgroups of pairwise finite intersection. |
+| dependency | [C567](Yin_C_A0567_v1.md#decision-reviewed-quotient-divisibility) | Analytic and ordered series ranks, compatibility of the division closures and comparison with rank modulo a prime. |
+| dependency | [JZ19, Theorem 1.3 and Corollary 1.7](../audits/literature/JZ19/Yin_U001.md#rank-and-approximation-definitions) | Complex sofic rank approximation and invariance under coefficient embeddings, checked also on printed pp. 470–471. |
+| dependency | [Hun74, II.2.1](../literature/pdf/Hun74.pdf#page=102) | Finitely generated abelian groups on printed p. 76 for the central support subgroup. |
+| support | [C7 v10](Yin_C_A0007_v10.md#decision-boundary-field) | Scalar recovery from the ranks of graph equations and the fixed field argument. |
+| support | [C488](Yin_C_A0488_v1.md#decision-reviewed-one-parameter) | Small integer polynomial by counting, modified for a central Laurent polynomial in (8). |
+| support | [C496](Yin_C_A0496_v1.md#decision-reviewed-coordinate-fields) | Comparison with the ICC argument using a division ring. |
+| support | [Hun74](../literature/pdf/Hun74.pdf#page=286) | V, Theorem 3.8 and VI, Corollary 1.3 and Definition 1.4 for extension of field embeddings, as checked in R527. |
+| review | [Independent finding R527](../audits/reviews/Yin_R_A0527_v1.md#finding) | Entire argument including the field, tensor product, rank comparisons, prime powers, finite index operations and the two examples. |

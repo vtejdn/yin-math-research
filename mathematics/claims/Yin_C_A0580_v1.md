@@ -294,7 +294,7 @@ No priority or publication claim is made.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-simultaneous-detection)
 
 ## Assessment history
 
@@ -324,3 +324,33 @@ No priority or publication claim is made.
 | dependency | [C495](Yin_C_A0495_v1.md#the-sofic-radical-is-not-computably-enumerable) | Nonenumerability of nonhalting and the finite test background via C576, including the [scope at BCV24](../audits/literature/BCV24/Yin_U001.md#bcv24-u001). |
 | dependency | [L1](../ledger/Yin_L_A0001_v1.md#formulation-and-algebraic-interface) | Integral regular ranks and the complex division closure for torsion-free groups. |
 | support | [Rau22](../literature/pdf/Rau22.pdf#page=108) | Problems 5.4.25 and 6.4.7 on pp. 108 and 118, and the word algorithm convention in Section 1.2.3.1 on p. 31. |
+
+### Decision reviewed-simultaneous-detection
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T08:46 |
+| status | proved |
+| reason | The single program forces the bounds on the whole list through the implication from halting to soficity of the entire graph and the mixed rank calculation. The two applications of the shifts preserve the required bounds. Detection of the distinguished elements and soficity of the marked subgroups each test totality, giving the two completeness assertions and the failure of recognition in both directions. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | All bounds and ranks, markings, complexities, the restrictions on sofic targets, the fixed finitely presented ambient case and the recognition question. |
+| argument | [Argument](#argument) | Whole argument including (1)–(7), the simultaneous test, absence of flags, the two distinct uses of the sparse construction, upper and lower bounds and the exact coding convention. |
+| dependency | [C576](Yin_C_A0576_v1.md#statement) | The group on an unflagged input, the halting case and the effective data before any halting decision. |
+| dependency | [C577](Yin_C_A0577_v1.md#statement) | Soficity of the whole graph in the halting case. |
+| dependency | [C578](Yin_C_A0578_v1.md#statement) | Marker powers, the polynomial bound with effective constants, detection obstruction on the kernel and mixed ranks in the halting case. |
+| dependency | [C579](Yin_C_A0579_v1.md#statement) | The amalgamated words, projection to a row, uniform word algorithms, mixed product preservation and the second sparse construction. |
+| dependency | [C559](Yin_C_A0559_v1.md#argument) | Effective closed tests including all three-adic factors, the sofic factor assertion, passage to local embeddings and the two separate shift arguments. |
+| dependency | [C575](Yin_C_A0575_v1.md#effective-tests-and-the-universal-marked-quotient) | Rank divisibility tests of (5) there, also for the extra products by C559. |
+| dependency | [C466](Yin_C_A0466_v1.md#a-rational-logarithm-approximation) | Polynomial trace majorants of the logarithm with zero omitted. |
+| dependency | [C555](Yin_C_A0555_v1.md#two-generators-suffice) | Shift permanence for soficity and the [determinant calculation for powers](Yin_C_A0555_v1.md#the-determinant-family-and-changes-of-word-problem-degree). |
+| dependency | [C509](Yin_C_A0509_v1.md#statement) | Integral rank transfer through shifts. |
+| dependency | [C476](Yin_C_A0476_v1.md#statement) | Rank convergence with a common determinant bound. |
+| dependency | [C561](Yin_C_A0561_v1.md#the-two-universal-groups) | Inclusion of the recursively presented group in the fixed finitely presented group for the subgroup question. |
+| dependency | [C495](Yin_C_A0495_v1.md#the-sofic-radical-is-not-computably-enumerable) | Nonenumerability of nonhalting and the finite test background via C576, including the [scope at BCV24](../audits/literature/BCV24/Yin_U001.md#bcv24-u001). |
+| dependency | [L1](../ledger/Yin_L_A0001_v1.md#formulation-and-algebraic-interface) | Integral regular ranks and the complex division closure for torsion-free groups. |
+| support | [Rau22](../literature/pdf/Rau22.pdf#page=108) | Problems 5.4.25 and 6.4.7 on pp. 108 and 118, and the word algorithm convention in Section 1.2.3.1 on p. 31. |
+| support | [Chi14](../literature/pdf/Chi14--arxiv-v4.pdf#page=6) | Lemma 4.1 on p. 6 with Section 2.1 on p. 3 for the standard totality problem, as checked in R525. |
+| review | [Independent finding R525](../audits/reviews/Yin_R_A0525_v1.md#finding) | The complete construction, its source inputs and both complexity arguments, including the convention of Rauzy and the totality reference. |
+| review | [Independent finding R528](../audits/reviews/Yin_R_A0528_v1.md#finding) | A second full review from the game reduction, including the weak source threshold, coloring estimates, marked algorithms, product bounds and the spare code convention on p. 30 of Rauzy. |

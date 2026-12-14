@@ -494,3 +494,11 @@ No fixed finite-dimensional specialization can preserve the full division closur
 For witnesses concentrated on a subgroup, balance the tensor equation over its division closure when it is a division ring and count the ranks of the remaining terms. [Subgroup fractions](../claims/Yin_C_A0193_v1.md#statement)
 For three rank-one terms over the scalars, a possible counterexample requires a singular four-site scalar for each pair of labels, with each pair subgroup having finite abelianization. [Pair obstruction](../claims/Yin_C_A0189_v1.md#the-obstruction-at-total-rank-three)
 For arbitrary ranks, the next obstruction to the subgroup argument is the case of at least three remaining simple boundaries whose first and second factor spaces have no forced pairwise intersection.
+
+## Rational coefficients and subgroup cosets
+
+The [polar decomposition in C581](../claims/Yin_C_A0581_v1.md#affiliated-sums) controls sums of affiliated coefficients on cosets of subgroups with pairwise finite intersection.
+It gives finite support for the [cyclic Schur expression](../claims/Yin_C_A0581_v1.md#consequence-for-cyclic-schur-expressions) with any two outer supports under the indicated separation.
+Without separation, [C582](../claims/Yin_C_A0582_v1.md#finite-support-in-a-rank-closure) recovers the field of a finite group polynomial in the rank closure of a regular closure over algebraic coefficients under the original determinant bound.
+The translated kernel projections give injectivity after scalar extension for groups with infinite nonidentity conjugacy classes.
+The prime comparison in [C582 (3)](../claims/Yin_C_A0582_v1.md#the-two-conditions-used-for-modular-reduction) requires a separate argument.

@@ -108,3 +108,11 @@ The question of a linear cost in the unrestricted transfer of singular values re
 The [variational comparison in C574](../claims/Yin_C_A0574_v1.md#decision-reviewed-variational-fourier) permits arbitrary auxiliary equations over a subgroup.
 An exact restricted output supported on one translate of a second subgroup forces a corresponding double coset among the input labels.
 This is also a quantitative restriction on an approximate output.
+
+## Powers of the error in a modular inverse
+
+For integral lifts of a one-sided inverse, look at powers of the difference between the identity and the forward product.
+The [coset calculation of C581](../claims/Yin_C_A0581_v1.md#reduction-modulo-an-integer) rules out confinement to a virtually cyclic subgroup for any such power if the reverse product fails after reduction.
+The [larger subgroups of C582](../claims/Yin_C_A0582_v1.md#several-subgroups-in-an-arbitrary-ambient-group) include sofic groups and groups with a torsion-free abelian normal subgroup and bi-ordered quotient.
+There the restriction is on the intersections between the chosen larger subgroups after conjugating the original subgroup by the outer labels.
+It remains to handle infinite intersections of infinite index when no such larger subgroup is available.
