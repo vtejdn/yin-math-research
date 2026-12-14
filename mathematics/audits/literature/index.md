@@ -368,3 +368,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [EJZ10/Yin_U001](EJZ10/Yin_U001.md#ejz10-u001) | The cyclic ordering of the three subgroups giving the stated Kazhdan bound at size seven. |
 | [Ver18/Yin_U001](Ver18/Yin_U001.md#ver18-u001) | Binomial comparison in the bipartite four-cycle estimate. |
 | [MTB16/Yin_U001](MTB16/Yin_U001.md#mtb16-u001) | Root products in a binomial and three local issues in the preprint on hereditary irreducibility. |
+| [Cor06/Yin_U001](Cor06/Yin_U001.md#cor06-u001) | Graph constraints and the direction of the free subgroup conclusion in Proposition 2.10. |
+| [Wad15/Yin_U001](Wad15/Yin_U001.md#wad15-u001) | Remainder and final index in the square-free coefficient argument of Lemma 4.7. |

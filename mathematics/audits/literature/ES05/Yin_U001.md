@@ -28,3 +28,12 @@ It follows that the integral for \(B\) is nonnegative.
 The inspection on 13 December 2026 covered the proposition, the integer product argument and the deduction of the theorem.
 It did not independently verify every approximation estimate or the cited limit arguments.
 The theorem gives no converse.
+
+## Columns of the finite approximation
+
+The independent reviewer of [C588](../../../claims/Yin_C_A0588_v1.md#statement) pointed out a repeated membership condition in the formula immediately before Proposition 6.1.
+The main agent for Yin checked the [rendered p. 17 of arXiv v2](../../../literature/pdf/ES05.pdf#page=17) on 14 December 2026 UTC.
+The first condition for the zero column should read \(y\notin V_m^0\).
+The next condition \(y\in V_m^0\) selects the column defined by the local model on the good vertices, with zero elsewhere outside that column's indicated ball.
+As printed the two prescriptions overlap even for the identity operator.
+The permutation proof of the required bound in [C451](../../../claims/Yin_C_A0451_v1.md#statement) does not depend on that formula.
