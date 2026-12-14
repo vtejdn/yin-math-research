@@ -242,7 +242,7 @@ The obstruction allows torsion in the sofic image.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-decidable-coloring)
 
 ## Assessment history
 
@@ -263,3 +263,22 @@ The obstruction allows torsion in the sofic image.
 | dependency | [C556](Yin_C_A0556_v1.md#decision-reviewed-nested-orders) | Order comparisons in the common center, inclusion and conjugation, and the even-order mass from a nontrivial commutator. |
 | dependency | [HNN normal form](Yin_C_A0377_v3.md#normal-form-source) | Vertex embedding, reduced words and the infinite order of (1). |
 | dependency | [Tree action](Yin_C_A0377_v5.md#the-algebraic-finite-graph-interfaces-and-their-applicability) | Every element of finite order is conjugate into the vertex group. |
+
+### Decision reviewed-decidable-coloring
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T08:07 |
+| status | proved |
+| reason | The free module realizes the residual vectors on independent coordinates for each loop. The central comparisons exclude positive ties and force strictly smaller orders on the residuals. The resulting finite relations enforce the coloring tests even on an arbitrary detecting sofic image. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Both algorithm outcomes, the marking, finite quotient, torsion-free kernel, word and obstruction. |
+| argument | [Argument](#argument) | Whole argument including (1)–(8), the pruning and finite list. |
+| dependency | [C558](Yin_C_A0558_v1.md#decision-reviewed-single-test) | The machine-dependent coloring rules, exact model, finite presentation of the Heisenberg group with its action, congruence kernel, final sofic implication and source limits. |
+| dependency | [C557](Yin_C_A0557_v1.md#decision-reviewed-heisenberg-models) | The groups on additive coordinates, property (T), conjugation on the subgroups and multiple HNN normal form. |
+| dependency | [C556](Yin_C_A0556_v1.md#decision-reviewed-nested-orders) | Order comparisons in the common center, inclusion and conjugation, and the even-order mass from a nontrivial commutator. |
+| dependency | [HNN normal form](Yin_C_A0377_v3.md#normal-form-source) | Vertex embedding, reduced words and the infinite order of (1). |
+| dependency | [Tree action](Yin_C_A0377_v5.md#the-algebraic-finite-graph-interfaces-and-their-applicability) | Every element of finite order is conjugate into the vertex group. |
+| review | [Independent finding R521](../audits/reviews/Yin_R_A0521_v1.md#finding) | All outcomes, pruning, actual group, quotient and word problem algorithms, and the obstruction using only the finite list. |

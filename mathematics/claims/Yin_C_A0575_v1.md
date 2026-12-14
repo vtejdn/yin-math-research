@@ -103,7 +103,7 @@ Each strict violation at a finite stage gives a common negative upper bound on t
 For the joint class impose in addition just the tests in [the first part of C559](Yin_C_A0559_v1.md#polynomial-tests-for-the-two-assertions) on the powers themselves.
 We recall two features of these tests.
 
-For a square integral word matrix \(Y\) of size \(k\), take an integer \(M\ge1\) bounding the square of its coefficient sum in absolute value, before evaluating the words.
+For a square integral word matrix \(Y\) of size \(k\), take an integer \(M\ge1\) bounding the square of the sum of the absolute values of its coefficients, before evaluating the words.
 With \(t_n=\operatorname{tr}(I-Y^*Y/M)^n\), require the interval
 \[
          \left[k-t_n,\ k-t_n+2kM/j+k(1-2^{-j}/M)^n\right]            \tag{5}
@@ -243,7 +243,7 @@ The construction here uses the specified project inputs and their source scopes.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-recursive-or-products)
 
 ## Assessment history
 
@@ -267,3 +267,25 @@ The construction here uses the specified project inputs and their source scopes.
 | dependency | [C509](Yin_C_A0509_v1.md#statement) | Integer rank transfer under cyclic extensions. |
 | dependency | [C513](Yin_C_A0513_v1.md#the-rank-reduction) | Rank integrality after the extra locally indicable factors. |
 | dependency | [C413](Yin_C_A0413_v1.md#recursive-torsion-free-quotients-and-two-fixed-words) | Recursive embedding into the universal finitely presented torsion-free group, as used in [C561](Yin_C_A0561_v1.md#the-two-universal-groups). |
+
+### Decision reviewed-recursive-or-products
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T08:07 |
+| status | proved |
+| reason | The common kernel is computably enumerable by compactness. A first failure in a finite pairing occurs in the same cylinder. The powers embed at common sites in the new marking, so the resulting tests concern a single product and the separate degree choices preserve them. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Both classes, full implications for existence, perfect families, tests at each split, fixed group inclusion and word problem degrees. |
+| argument | [Argument](#argument) | Whole proof including (1)–(6), the conditional hypotheses and the distinct scopes of the original and enlarged markings. |
+| dependency | [C559](Yin_C_A0559_v1.md#decision-reviewed-simultaneous-bounds) | The effective presentation, the closed complex tests and their moment bound, the sofic product and the extra degree construction. |
+| dependency | [C466](Yin_C_A0466_v1.md#argument) | Rational polynomial tests, effective compactness, low basis and the degree groups. |
+| dependency | [C555](Yin_C_A0555_v1.md#two-generators-suffice) | Two-letter embedding, interval algorithm and [permanence on powers](Yin_C_A0555_v1.md#the-determinant-family-and-changes-of-word-problem-degree). |
+| dependency | [C558](Yin_C_A0558_v1.md#two-generators-preserving-the-rank-condition) | Rank calculation for the wreath products under the uniform determinant bound as used in C559. |
+| dependency | [C476](Yin_C_A0476_v1.md#statement) | Rank convergence over the projected products. |
+| dependency | [C509](Yin_C_A0509_v1.md#statement) | Integer rank transfer under cyclic extensions. |
+| dependency | [C513](Yin_C_A0513_v1.md#the-rank-reduction) | Rank integrality after the extra locally indicable factors. |
+| dependency | [C413](Yin_C_A0413_v1.md#recursive-torsion-free-quotients-and-two-fixed-words) | Recursive embedding into the universal finitely presented torsion-free group, as used in [C561](Yin_C_A0561_v1.md#the-two-universal-groups). |
+| review | [Independent finding R520](../audits/reviews/Yin_R_A0520_v1.md#finding) | All product, tree and degree assertions under their respective hypotheses, with the coefficient bound in (5) clarified. |

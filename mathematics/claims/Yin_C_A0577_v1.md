@@ -243,7 +243,7 @@ Thus \(P_e\) is sofic, as claimed.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-whole-graph-soficity)
 
 ## Assessment history
 
@@ -267,3 +267,25 @@ Thus \(P_e\) is sofic, as claimed.
 | dependency | [C555 on finite extensions](Yin_C_A0555_v1.md#passing-to-systems-on-torsion-free-groups) | Section embedding and soficity with finite quotient. |
 | dependency | [HNN normal form](Yin_C_A0377_v3.md#normal-form-source) | Reduced words in the graph groups and the auxiliary extension with finite vertex. |
 | support | [C377 v9](Yin_C_A0377_v9.md#separating-the-vertices) | Comparison with the finite permutation proof of residual finiteness. |
+
+### Decision reviewed-whole-graph-soficity
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T08:07 |
+| status | proved |
+| reason | The dyadic truncation and odd reduction keep nonmembership in each direct summand, and the extra coloring coordinates detect odd multiples and roots outside the exceptional edge. The finite permutation construction therefore detects every prescribed reduced word off the boundary of the state set. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Soficity in the exact case, the approximants, graph descriptions, epimorphisms and marked convergence. |
+| argument | [Argument](#argument) | Whole argument including (1)–(10), the finite permutation image and the Følner limit. |
+| dependency | [C576](Yin_C_A0576_v1.md#the-group-and-its-marking) | The group and marking, dyadic basis changes, edge maps, normal form and the fixed congruence quotient in (4). |
+| dependency | [C576 on the coloring](Yin_C_A0576_v1.md#the-coloring-data) | The exact finite action survives pruning when the machine halts. |
+| dependency | [C558](Yin_C_A0558_v1.md#a-finite-presentation-and-the-converse-for-its-quotients) | Separating finite quotients of the elementary group on the free ring. |
+| dependency | [C557](Yin_C_A0557_v1.md#soficity-of-the-group-with-the-extra-letter) | Amenability and Følner sets in the group of triangular transformations. |
+| dependency | [C555](Yin_C_A0555_v1.md#a-uniform-bound-in-the-halting-case) | Finite quotients of free groups separating any prescribed finite set. |
+| dependency | [C555 on finite extensions](Yin_C_A0555_v1.md#passing-to-systems-on-torsion-free-groups) | Section embedding and soficity with finite quotient. |
+| dependency | [HNN normal form](Yin_C_A0377_v3.md#normal-form-source) | Reduced words in the graph groups and the auxiliary extension with finite vertex. |
+| support | [C377 v9](Yin_C_A0377_v9.md#separating-the-vertices) | Comparison with the finite permutation proof of residual finiteness. |
+| review | [Independent finding R522](../audits/reviews/Yin_R_A0522_v1.md#finding) | Both kernel graphs, finite quotients, the state transitions and finite permutation construction, the whole group and the marked convergence on products. |
