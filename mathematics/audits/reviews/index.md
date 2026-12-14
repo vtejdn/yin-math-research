@@ -473,6 +473,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0493](Yin_R_A0493_v1.md#finding) | Composition factors for finite degree lattices in C550 | [v1](Yin_R_A0493_v1.md) |
 | [Yin_R_A0494](Yin_R_A0494_v1.md#finding) | The integral determinant bound on bi-orderable groups in C551 | [v1](Yin_R_A0494_v1.md) |
 | [Yin_R_A0495](Yin_R_A0495_v1.md#finding) | Descent to abelian subgroups by prescribed characters in C552 | [v1](Yin_R_A0495_v1.md) |
+| [Yin_R_A0496](Yin_R_A0496_v1.md#finding) | Odd roots and the extraction of colorings in C553 | [v1](Yin_R_A0496_v1.md) |
+| [Yin_R_A0497](Yin_R_A0497_v1.md#finding) | A uniform index for the exact coloring model in C554 | [v1](Yin_R_A0497_v1.md) |
+| [Yin_R_A0498](Yin_R_A0498_v1.md#finding) | The two-generator torsion-free determinant separation in C555 | [v1](Yin_R_A0498_v1.md) |
+| [Yin_R_A0499](Yin_R_A0499_v1.md#finding) | A second review of the torsion-free determinant separation in C555 | [v1](Yin_R_A0499_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
