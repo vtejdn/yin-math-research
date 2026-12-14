@@ -270,7 +270,7 @@ The assertions are conditional on the structure of the subgroup \(S\), without a
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-finitary-traces)
 
 ## Assessment history
 
@@ -291,3 +291,24 @@ The assertions are conditional on the structure of the subgroup \(S\), without a
 | dependency | [C597](Yin_C_A0597_v1.md#valuations-and-distributed-zeros) | Compatible cyclotomic fields, [Fourier uniqueness](Yin_C_A0597_v1.md#fourier-uniqueness-and-a-limitation) and [the count bound](Yin_C_A0597_v1.md#support-of-a-rational-expression-and-the-normal-subgroup). |
 | dependency | [C606](Yin_C_A0606_v1.md#a-criterion-for-the-finite-tests) | The integer example with zero Fourier values and boundedness on the abelian group. |
 | dependency | [C587](Yin_C_A0587_v1.md#two-evaluations-of-an-inverse) | Evaluation from the completed rational expressions under the determinant hypothesis on one group. |
+
+### Decision reviewed-finitary-traces
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T15:01 |
+| status | proved |
+| reason | Ordinary characters test the kernels of permutation and finite field actions at each precision. On their intersection, translating powers of the trace difference recovers the shortest character products. The Fourier argument applies after separating the parts of prime-to-p order. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Both fibre sums, necessity of a growth restriction in the second, the application to a single group and the monomial case. |
+| argument | [Argument](#argument) | Whole proof including (4)–(10), division in the completed ring, the two types of kernel tests, finite detection of shortest products, mixed orders and local Fourier uniqueness. |
+| dependency | [C615](Yin_C_A0615_v1.md#application-to-the-sofic-radical) | Passage from a kernel to the bounded algebra on each finite subgroup of the radical. |
+| dependency | [C604](Yin_C_A0604_v1.md#the-determinant-bound-and-finite-subgroups) | Divided lifts in (1) there and the coefficient bound in (2). |
+| dependency | [C597](Yin_C_A0597_v1.md#valuations-and-distributed-zeros) | Compatible cyclotomic fields, [Fourier uniqueness](Yin_C_A0597_v1.md#fourier-uniqueness-and-a-limitation) and [the count bound](Yin_C_A0597_v1.md#support-of-a-rational-expression-and-the-normal-subgroup). |
+| dependency | [C606](Yin_C_A0606_v1.md#a-criterion-for-the-finite-tests) | The integer example with zero Fourier values and boundedness on the abelian group. |
+| dependency | [C587](Yin_C_A0587_v1.md#two-evaluations-of-an-inverse) | Evaluation from the completed rational expressions under the determinant hypothesis on one group. |
+| dependency | [Hungerford, VII.5.2(ii)](../literature/pdf/Hun74.pdf#page=393) | Printed p. 367, the characteristic polynomial identity for rational matrices on a generating list and on the regular space. |
+| support | [Hungerford, VIII.5.5](../literature/pdf/Hun74.pdf#page=422) | Printed p. 396 on closure of integral elements, proved at the required scope here. |
+| review | [Independent finding R568](../audits/reviews/Yin_R_A0568_v1.md#finding) | All fibre sums and (1)–(10), including the use of the completed coefficient ring, shortest products, mixed orders, the growth qualification and the radical application. |

@@ -422,6 +422,8 @@ The [two growth tests of C614](../claims/Yin_C_A0614_v1.md#statement) use balls 
 The [bounded commutator images of C615](../claims/Yin_C_A0615_v1.md#statement) are measured on normal abelian subgroups of finite sections.
 The [layers of C616](../claims/Yin_C_A0616_v1.md#statement) select one displacement per input without requiring the resulting map to be a permutation.
 The [position sets of C617](../claims/Yin_C_A0617_v1.md#statement) use common injections for inputs and outputs, with a separate path per input in each list.
+A [finitary action in C618](../claims/Yin_C_A0618_v1.md#statement) requires finite support for each permutation or finite rank for the difference between each transformation and the identity.
+The [permutation kernel in C619](../claims/Yin_C_A0619_v1.md#statement) has abelian image in the given complex action, which can have infinite dimension.
 
 ### Sparse complexes and formal matrix localization
 

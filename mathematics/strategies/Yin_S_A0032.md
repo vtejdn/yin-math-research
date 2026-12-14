@@ -110,3 +110,8 @@ A middle cut works for the full upper unitriangular groups over the prime field 
 In general a smallest subgroup on which the one-copy tests persist must meet the uniform restrictions in (4) there.
 For a locally finite \(p\)-group this puts every element of that subgroup inside a nilpotent normal subgroup.
 The latter condition alone also holds in the perfect example on the rationals, where every elementary generator has its normal closure inside an abelian rectangular block.
+
+The [character tests of C618](../claims/Yin_C_A0618_v1.md#decision-reviewed-finitary-traces) need no bound on the number of terms when the locally finite radical is separated by finitary permutations or finitary linear actions over finite fields away from the given prime.
+For finitary complex linear actions the [permutation quotients of C619](../claims/Yin_C_A0619_v1.md#decision-reviewed-finitary-permutation-quotients) leave only commuting images to test, and the growth condition for the Fourier step holds for rational expressions.
+A finitary linear action in the same characteristic as the prime still requires a different argument.
+In this case normalizing the permutation trace on the vectors of a finite dimensional space need not preserve integrality at the prime.

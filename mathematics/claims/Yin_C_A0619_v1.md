@@ -308,7 +308,7 @@ Only the abstract was checked, and the proof of (1) uses the finite group theore
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-finitary-permutation-quotients)
 
 ## Assessment history
 
@@ -331,3 +331,25 @@ Only the abstract was checked, and the proof of (1) uses the finite group theore
 | support | [Hal06, Lemma 2.9](../literature/pdf/Hal06.pdf#page=10) | Printed p. 454 on the kernel and support in the permutation ultraproduct, checked directly above for finite subgroups. |
 | support | [LP00, §§2.2–2.3](#blocks-and-ultraproducts) | Printed p. 1916 on blocks, normal subgroups and ultraproducts, with the needed cases proved directly. |
 | support | [Weh01, abstract](#the-infinite-dimensional-classification) | Comparison with the classification of infinite-dimensional locally finite primitive finitary groups in characteristic zero. |
+
+### Decision reviewed-finitary-permutation-quotients
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T15:01 |
+| status | proved |
+| reason | The finite restrictions in the primitive case have a uniform bound on the number of moved points for each fixed group element. The action on all jumps of a maximal chain remains finitary, and its kernel acts by commuting transformations. This permits the use of C618. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | The permutation action in (1), the product embedding for separating families, the sums in (2) and injectivity under the stated assumptions on the radical. |
+| argument | [Argument](#argument) | Whole argument including normal closure irreducibility, finite irreducible restrictions, (3), the maximal chain and the application to the common kernel. |
+| dependency | [Hun74, §7](../literature/pdf/Hun74.pdf#page=39) | Choice and Zorn's lemma on printed p. 13 for the ultrafilter, direct subfamily and maximal chain. |
+| dependency | [LP11, Theorem 0.2](../literature/pdf/LP11.pdf#page=2) | Printed p. 1106, (a)–(d) in characteristic zero give the uniform index bound used in finite dimension and on blocks. |
+| dependency | [Hal06, Theorem 5.2](../literature/pdf/Hal06.pdf#page=36) | Printed p. 480 for the finite primitive image, with the [natural module on p. 457](../literature/pdf/Hal06.pdf#page=13) and degree as on p. 445. |
+| dependency | [C618](Yin_C_A0618_v1.md#statement) | Formula (3) there gives (2) here, and its [group-ring application](Yin_C_A0618_v1.md#the-group-ring-application) gives injectivity for a separating family. |
+| support | [Hal06, Lemma 2.9](../literature/pdf/Hal06.pdf#page=10) | Printed p. 454 on the kernel and support in the permutation ultraproduct, checked directly above for finite subgroups. |
+| support | [LP00, §§2.2–2.3](#blocks-and-ultraproducts) | Printed p. 1916 on blocks, normal subgroups and ultraproducts, with the needed cases proved directly. |
+| support | [Weh01, abstract](#the-infinite-dimensional-classification) | Comparison with the classification of infinite-dimensional locally finite primitive finitary groups in characteristic zero. |
+| dependency | [Hungerford, IX.1.10](../literature/pdf/Hun74.pdf#page=445) | Printed p. 419, parts (i)–(ii) of Schur's lemma on the projections between simple modules for the normal subgroup. |
+| review | [Independent finding R569](../audits/reviews/Yin_R_A0569_v1.md#finding) | Full proof of (1)–(3), with the characteristic zero finite group theorems, reduction to blocks, ultraproduct, maximal chain, separating families and all hypotheses of C618. |
