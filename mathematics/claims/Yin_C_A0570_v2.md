@@ -496,7 +496,7 @@ The problem of replacing the factor \(H(n)\) in [C482, (1)](Yin_C_A0482_v1.md#st
 
 ## Current assessment
 
-[Selected decision](#decision-active-addresses)
+[Selected decision](#decision-reviewed-active-labels)
 
 ## Assessment history
 
@@ -521,3 +521,26 @@ The problem of replacing the factor \(H(n)\) in [C482, (1)](Yin_C_A0482_v1.md#st
 | support | [IPV13](../literature/pdf/IPV13.pdf#page=10) | Scalar Fourier height on printed p. 240, (3.1). |
 | support | [PPKZ24](../literature/pdf/PPKZ24.pdf#page=4) | ArXiv v1, Section 1.1 on p. 4, for the sign table. |
 | support | [R515 v1](../audits/reviews/Yin_R_A0515_v1.md#the-scalar-test-and-its-missing-hypothesis) | The zero projection example explaining the change in the scalar test. |
+
+### Decision reviewed-active-labels
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T07:22 |
+| status | proved |
+| reason | The two nonzero addresses supply both a nontrivial image and a genuine exclusion in the scalar formula. Disjoint Fourier supports force distinct labels on any such addresses. With this condition the estimates, limits and converse constructions have their claimed scope. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Uniform system approximation, Fourier height, packing, table counts, equivalence with a marked jump and conditional determinant consequences. |
+| argument | [Argument](#argument) | Equations (1)–(13), the two spectral restrictions, word approximation, separation and both constructions from a jump. |
+| argument | [Applications and limits](#applications-and-limits) | Distinct labels, one controlled bit, cyclic markers, subgroup stabilizers, scalar test (14) and the finite-group bound. |
+| dependency | [C516](Yin_C_A0516_v1.md#decision-reviewed-regular-logarithms) | Affiliated graph representation with relative inverses, restricted spectral comparison and dimension of coordinate images. |
+| dependency | [C449](Yin_C_A0449_v1.md#decision-reviewed-products-with-the-limit) | Passage from a complex jump to an integral jump in the same class. |
+| dependency | [C461](Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities) | Injective integral Gram matrix of determinant zero and the word problem degree, with the stated torsion-free qualification. |
+| dependency | [C482](Yin_C_A0482_v1.md#decision-reviewed-fixed-template) | Binary address group, projections, list implementation and controlled flip used in the specific applications. |
+| support | [C447](Yin_C_A0447_v1.md#decision-reviewed-rank-jumps) | Compactness of marked spaces and finite word moments used in (6). |
+| support | [IPV13](../literature/pdf/IPV13.pdf#page=10) | Scalar Fourier height on printed p. 240, (3.1). |
+| support | [PPKZ24](../literature/pdf/PPKZ24.pdf#page=4) | ArXiv v1, Section 1.1 on p. 4, for the sign table. |
+| support | [R515 v1](../audits/reviews/Yin_R_A0515_v1.md#the-scalar-test-and-its-missing-hypothesis) | The zero projection example explaining the change in the scalar test. |
+| review | [Independent finding R515](../audits/reviews/Yin_R_A0515_v2.md#finding) | Independent recheck of all v2 changes and the complete revised assembly, using R515 v1 only for unaffected arguments. |

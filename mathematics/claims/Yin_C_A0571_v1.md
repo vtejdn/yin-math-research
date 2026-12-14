@@ -5,7 +5,7 @@ author: Yin
 # Comparing two systems by their coefficient modules over a cyclic group
 
 The main agent for Yin developed this argument on 14 December 2026 UTC for [A0006](../tasks/Yin_T_A0006_v2.md#contract) along [S31](../strategies/Yin_S_A0031.md#mechanism).
-The [obstruction of C569](Yin_C_A0569_v1.md#statement) rules out a nonnegative additive length on arbitrary finitely presented modules over the series ring used there.
+The [obstruction of C569](Yin_C_A0569_v1.md#statement) rules out a nonnegative additive length on all finitely presented modules over the series ring used there that is finite and strictly positive on \(R/PR\).
 An inclusion of two modules may require representatives with arbitrarily large losses of degree for its inverse on the image.
 In the determinant comparison there is extra information.
 Two elimination systems for the same matrix provide explicit maps of their subquotients which extend to maps on the ambient vector spaces.
@@ -292,7 +292,7 @@ All extension and comparison formulas for the present unnormalized torsion modul
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-filtered-systems)
 
 ## Assessment history
 
@@ -312,3 +312,21 @@ All extension and comparison formulas for the present unnormalized torsion modul
 | dependency | [C525](Yin_C_A0525_v1.md#an-additive-size-for-quotients-of-modules) | Two free covers in the finitely presented torsion case of (6). |
 | support | [JZ19 and Li21](../audits/literature/JZ19/Yin_U001.md#exact-rank-to-length) | Precedent for infimum and supremum formulas on modules in the normalized setting. |
 | support | [C569](Yin_C_A0569_v1.md#closed-images-and-the-inverse-bound) | Distinction between algebraic injections and degree bounds on the inverse, for comparison with the proof of (4). |
+
+### Decision reviewed-filtered-systems
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T07:22 |
+| status | proved |
+| reason | Sizes on the induced filtrations of subquotients compare under surjections with bounded degree loss. The inverse in (10) has just this property. Triangular combination therefore gives the product inequality without imposing invariance under arbitrary module isomorphisms. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Both choices of the outer ring, reductions in arbitrary ambient spaces, the Schur comparison and its application to products. |
+| argument | [Argument](#argument) | Whole proof, including (6)–(10), extensions to arbitrary coefficient torsion modules, filtration bounds and all explicit maps in the directions used. |
+| dependency | [C517](Yin_C_A0517_v1.md#statement) | Dieudonné determinant and elementary operations over a division ring. |
+| dependency | [C525](Yin_C_A0525_v1.md#an-additive-size-for-quotients-of-modules) | Two free covers in the finitely presented torsion case of (6). |
+| support | [JZ19 and Li21](../audits/literature/JZ19/Yin_U001.md#exact-rank-to-length) | Precedent for infimum and supremum formulas on modules in the normalized setting. |
+| support | [C569](Yin_C_A0569_v1.md#closed-images-and-the-inverse-bound) | Distinction between algebraic injections and degree bounds on the inverse, for comparison with the proof of (4). |
+| review | [Independent finding R516](../audits/reviews/Yin_R_A0516_v1.md#finding) | Both outer rings, the extension of torsion length, the filtration comparisons, the two elimination systems and the scope clarification for C569. |

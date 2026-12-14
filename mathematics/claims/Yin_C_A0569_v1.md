@@ -334,7 +334,7 @@ It leaves open comparisons restricted to maps satisfying suitable bounds such as
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-nonclosed-injections)
 
 ## Assessment history
 
@@ -358,3 +358,25 @@ It leaves open comparisons restricted to maps satisfying suitable bounds such as
 | support | [C525](Yin_C_A0525_v1.md#the-relative-index-of-a-full-matrix) | Use of subquotients in comparing the modules in the relative index. |
 | support | [BHK18](../literature/pdf/BHK18--arxiv-v2.pdf#page=2) | Theorem 1.1 on complete metric spaces, with the nested balls argument given here. |
 | support | [Hörmander](../literature/pdf/Hor89.pdf#page=49) | Proof of Theorem 2.4.1 on pp. 41–42 as motivation for successive approximations. |
+
+### Decision reviewed-nonclosed-injections
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T07:22 |
+| status | proved |
+| reason | The coefficient stages admit arbitrarily many equivalent character projections. Disjoint output projections then give the two injections even after the indicated localizations. The truncation estimate for a bounded inverse on the image and the explicit missing limit explain the obstruction to an additive length. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | The count and the permitted denominators, both injections, failure of additive length, and the bound for closed images. |
+| argument | [Argument](#argument) | Whole argument including (1)–(8), the witness of nonclosedness and the scope of the obstruction. |
+| dependency | [C513](Yin_C_A0513_v1.md#the-logarithmic-ring-and-a-polynomial-at-height-zero) | For (2), logarithmic multiplicativity, subgroup inclusion and the estimate for a cyclic polynomial with invertible constant term. |
+| dependency | [Den09](../audits/literature/Den09/Yin_U001.md#mahler-measure) | Integrability for a nonzero Laurent polynomial on a finite-dimensional torus, the one-variable formula and the [Fourier convention](../audits/literature/Den09/Yin_U001.md#group-fourier-convention). |
+| dependency | [C568](Yin_C_A0568_v1.md#decision-reviewed-abelian-kernel) | The determinant bound after restricting to the quotient subgroup \(m^{-1}\mathbb Z\times\mathbb Z\). |
+| support | [C568](Yin_C_A0568_v1.md#scope-of-the-action-hypothesis) | The translation action and its finite cyclic eigenvectors in the final example. |
+| support | [C549](Yin_C_A0549_v1.md#use-in-ordered-series) | The weight on torsion right modules over an ordered series ring that motivates the test here. |
+| support | [C525](Yin_C_A0525_v1.md#the-relative-index-of-a-full-matrix) | Use of subquotients in comparing the modules in the relative index. |
+| support | [BHK18](../literature/pdf/BHK18--arxiv-v2.pdf#page=2) | Theorem 1.1 on complete metric spaces, with the nested balls argument given here. |
+| support | [Hörmander](../literature/pdf/Hor89.pdf#page=49) | Proof of Theorem 2.4.1 on pp. 41–42 as motivation for successive approximations. |
+| review | [Independent finding R514](../audits/reviews/Yin_R_A0514_v1.md#finding) | All three parts, the scalar logarithm, the denominators and the topology, including the scope of the nonexistence conclusion. |
