@@ -430,6 +430,7 @@ The [orbit supports of C622](../claims/Yin_C_A0622_v1.md#statement) come from fi
 The [local condition of C623 v2](../claims/Yin_C_A0623_v2.md#statement) tests the ordered chain of convex subgroups inside each finitely generated subgroup.
 The [convex hull in C624](../claims/Yin_C_A0624_v1.md#statement) is taken in the original ordered quotient before removing the degrees inside each site.
 The [tower of C625](../claims/Yin_C_A0625_v1.md#statement) requires normality only in the next convex subgroup and uses unions at limits.
+The [period condition of C626](../claims/Yin_C_A0626_v1.md#statement) uses the least finite periods of elements of the kernel under individual elements of the upper subgroup of a jump.
 
 ### Sparse complexes and formal matrix localization
 

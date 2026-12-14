@@ -294,7 +294,7 @@ The distinction is for these criteria in the given order and does not rule out d
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-period-divisors)
 
 ## Assessment history
 
@@ -317,3 +317,24 @@ The distinction is for these criteria in the given order and does not rule out d
 | dependency | [C625](Yin_C_A0625_v1.md#statement) | Other jump alternatives and the [central extension in each slot](Yin_C_A0625_v1.md#a-central-extension-and-a-shift) of the example. |
 | dependency | [C623 v2](Yin_C_A0623_v2.md#an-example-with-an-infinite-decreasing-chain-in-every-order) | Cyclic linear polynomial and its logarithm in the example. |
 | support | [C572](Yin_C_A0572_v1.md#multiplicities-measured-at-a-fixed-cyclic-subgroup) | Initial restriction count in the comparison of stabilizers. |
+
+### Decision reviewed-period-divisors
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T16:23 |
+| status | proved |
+| reason | A nonzero coordinate of the orbit count of stable factors bounds the product of the number of simple classes and their multiplicity. When the count vanishes, transport preserves the scalar modulo the roots of unity supplied by the upper subgroup. Counting twists now uses only the common divisors in (1). |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | The extra jump condition (1), both bounds (2), subgroup, quotient and finite extension provisions. |
+| argument | [Argument](#argument) | Whole proof including (3)–(8), semilinear transport, orbit and multiplicity bounds, passage to the logarithm and the example. |
+| dependency | [C568](Yin_C_A0568_v1.md#a-scalar-homomorphism) | Stable factorization and binomial rule, leading coefficients, [direction and count](Yin_C_A0568_v1.md#the-count-at-a-rational-direction), descent to the jump, summation, restrictions, quotients and finite extensions. |
+| dependency | [C566](Yin_C_A0566_v1.md#several-independent-exponent-differences) | Bounded splitting in affine support rank at least two used in C568. |
+| dependency | [C549](Yin_C_A0549_v1.md#cyclic-stages-and-induction) | Semisimple induction, twist action, determinant of a semilinear generator, stabilization, finite orbit and localization, with (7)–(8) here replacing its scalar estimate. |
+| dependency | [C567](Yin_C_A0567_v1.md#series-ranks-and-positive-letters) | Ordered multiplication and first coefficients, arithmetic bounds and residue ranks. |
+| dependency | [C625](Yin_C_A0625_v1.md#statement) | Other jump alternatives and the [central extension in each slot](Yin_C_A0625_v1.md#a-central-extension-and-a-shift) of the example. |
+| dependency | [C623 v2](Yin_C_A0623_v2.md#an-example-with-an-infinite-decreasing-chain-in-every-order) | Cyclic linear polynomial and its logarithm in the example. |
+| support | [C572](Yin_C_A0572_v1.md#multiplicities-measured-at-a-fixed-cyclic-subgroup) | Initial restriction count in the comparison of stabilizers. |
+| review | [Independent finding R577](../audits/reviews/Yin_R_A0577_v1.md#finding) | Whole proof of (1)–(8), including the scalar on the zero set of the orbit count, semilinear transport, bounds on multiplicities and stabilizer orbits, passage to both inequalities, subgroup and quotient provisions, finite extensions and the example. |

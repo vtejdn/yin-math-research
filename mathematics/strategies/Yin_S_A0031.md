@@ -84,3 +84,8 @@ The [limiting weight in C625](../claims/Yin_C_A0625_v1.md#decision-reviewed-orde
 It gives the inequality when the criterion of C624 holds on a convex subgroup and the remaining tower satisfies the local order hypothesis at its successive quotients.
 This includes the [central extension with a shift](../claims/Yin_C_A0625_v1.md#a-central-extension-and-a-shift).
 A separate question is how much of the action of the normalizer is needed in the period hypothesis of C568.
+
+The [orbit count of C626](../claims/Yin_C_A0626_v1.md#decision-reviewed-period-divisors) reduces the period test to the upper subgroup of the jump.
+Only the common divisors of its finite periods and the denominators of the rational direction need a bound.
+The [example with two different primes](../claims/Yin_C_A0626_v1.md#an-example-with-unbounded-periods-and-dyadic-denominators) satisfies this condition even though the earlier period and tower conditions fail in the indicated order.
+It remains to treat common divisors of unbounded size when the orbit count of stable factors vanishes.
