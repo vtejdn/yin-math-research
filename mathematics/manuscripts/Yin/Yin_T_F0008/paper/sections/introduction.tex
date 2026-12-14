@@ -142,8 +142,8 @@ Hence our formula recovers \eqref{eq:centered-capacity} directly.
 The proof of Theorem~\ref{thm:main} uses the semicircular Dyson equation, rather than the centered determinant identity, to establish the general formula.
 
 \subsection{Other variational descriptions}
-Throughout this subsection assume $a_j=a_j^*$ for $0\le j\le n$.
-We first prove a strict-domain version of the formula displayed in Speicher's public discussion~\cite{Spe26}.
+For selfadjoint coefficients, two further descriptions of $\Delta(S)$ use different trial domains.
+The first is a strict-domain version of the formula displayed in Speicher's public discussion~\cite{Spe26}.
 For $c>0$, put $\mathcal C_c(x):=cxc$ and
 \begin{equation}\label{eq:hs-domain}
  \mathcal B_\eta:=
@@ -163,7 +163,9 @@ Then
 \end{proposition}
 Section~\ref{sec:imaginary-hs} proves this formula and compares its trial domain and quadratic correction with those of Theorem~\ref{thm:main}.
 
-Strictly positive pencils admit a minimum over a linear matrix inequality.
+The second description applies to strictly positive pencils, meaning $S\ge\gamma1_m$ for some $\gamma>0$.
+Here the determinant is given by a minimum over matrices $b>0$ satisfying $b^{-1}\le a_0-\eta(b)$, that is, over supersolutions of the selfadjoint Dyson equation $q^{-1}=a_0-\eta(q)$.
+By a Schur complement, this nonlinear condition is equivalent to positivity of a block matrix depending affinely on $b$.
 \begin{definition}\label{def:positive-feasibility}
 For $b>0$, put
 \begin{equation}\label{eq:positive-lmi}
@@ -175,7 +177,8 @@ The feasible and strictly feasible sets are respectively
  \mathcal B_{\rm str}:=\{b>0:L(b)>0\}.
 \end{equation}
 \end{definition}
-Define
+Thus $b\in\mathcal B$ exactly when $b^{-1}\le a_0-\eta(b)$, and $b\in\mathcal B_{\rm str}$ exactly when this inequality is strict.
+On these sets we minimize
 \begin{equation}\label{eq:positive-objective}
  J(b):=-\log\det b+\Tr_m(a_0b)-\tfrac12\Tr_m(b\eta(b))-m.
 \end{equation}
@@ -183,7 +186,7 @@ Define
 % Provenance: Yin_C_F0121_v2 (Fock Cauchy--Schwarz and strict segment-derivative concavity proof).
 \begin{theorem}[Strictly positive pencils]\label{thm:positive}
 Assume $a_j=a_j^*$ for $0\le j\le n$.
-The pencil $S$ is strictly positive, meaning $S\ge\gamma1_m$ for some $\gamma>0$, if and only if $\mathcal B_{\rm str}$ is nonempty.
+The pencil $S$ is strictly positive if and only if $\mathcal B_{\rm str}$ is nonempty.
 Under this hypothesis,
 \begin{equation}\label{eq:positive-minimum}
  \Delta(S)=\exp\left(\frac1m\min_{b\in\mathcal B}J(b)\right)
