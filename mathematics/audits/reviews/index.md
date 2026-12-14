@@ -517,6 +517,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0537](Yin_R_A0537_v1.md#finding) | A second review from the verifier to the finitely presented family in C590 | [v1](Yin_R_A0537_v1.md) |
 | [Yin_R_A0538](Yin_R_A0538_v2.md#finding) | Stable finiteness from direct powers and simultaneous selection on finite supports in C591 | [v1](Yin_R_A0538_v1.md), [v2](Yin_R_A0538_v2.md) |
 | [Yin_R_A0539](Yin_R_A0539_v2.md#finding) | A second review of the subgroup selection and stable finiteness in C591 | [v1](Yin_R_A0539_v1.md), [v2](Yin_R_A0539_v2.md) |
+| [Yin_R_A0540](Yin_R_A0540_v1.md#finding) | Character tests under a finite conjugacy hypothesis in C592 | [v1](Yin_R_A0540_v1.md) |
+| [Yin_R_A0541](Yin_R_A0541_v1.md#finding) | Successive projections and angular costs for powers in C593 | [v1](Yin_R_A0541_v1.md) |
+| [Yin_R_A0542](Yin_R_A0542_v1.md#finding) | Annihilating rows and arbitrary actions on abelian normal torsion in C594 | [v1](Yin_R_A0542_v1.md) |
+| [Yin_R_A0543](Yin_R_A0543_v1.md#finding) | Lattices on finite subgroups for the rational evaluation in C595 | [v1](Yin_R_A0543_v1.md) |
+| [Yin_R_A0544](Yin_R_A0544_v1.md#finding) | All algebraic matrix tests and the independent cyclic variable in C596 | [v1](Yin_R_A0544_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
