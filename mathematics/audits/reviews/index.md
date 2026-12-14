@@ -536,6 +536,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0556](Yin_R_A0556_v1.md#finding) | A second review of the growth threshold and the strict tests in C606 | [v1](Yin_R_A0556_v1.md) |
 | [Yin_R_A0557](Yin_R_A0557_v1.md#finding) | Three-dimensional marked lines and sparse modular factorizations in C607 | [v1](Yin_R_A0557_v1.md) |
 | [Yin_R_A0558](Yin_R_A0558_v1.md#finding) | Short lifts, determinant losses and the implication for strong Atiyah in C608 | [v1](Yin_R_A0558_v1.md) |
+| [Yin_R_A0559](Yin_R_A0559_v1.md#finding) | Weighted projective incidence identities over composite moduli in C609 | [v1](Yin_R_A0559_v1.md) |
+| [Yin_R_A0560](Yin_R_A0560_v1.md#finding) | Sharp size of a composite modulus for balanced intersections in C610 | [v1](Yin_R_A0560_v1.md) |
+| [Yin_R_A0561](Yin_R_A0561_v1.md#finding) | Rank changes of individual lamp coefficients in C611 | [v1](Yin_R_A0561_v1.md) |
+| [Yin_R_A0562](Yin_R_A0562_v1.md#finding) | Coefficient recovery on solvable p-groups from one copy in C612 | [v1](Yin_R_A0562_v1.md) |
+| [Yin_R_A0563](Yin_R_A0563_v1.md#finding) | Integer vector counts for interpolation on punctured lines in C613 | [v1](Yin_R_A0563_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
