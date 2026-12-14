@@ -9,7 +9,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [AK24/Yin source notes](AK24/readme.md) | Selected variance-profile spectrum and pseudospectrum statements; consecutive-limit scope. |
 | [Gal19/Yin source notes](Gal19/readme.md) | Selected Schur-complement passages, inspected revision and real-symmetric scope. |
 | [Sio58/Yin source notes](Sio58/readme.md) | Selected general-minimax passages as an optional contrast to ordered extrema. |
-| [Kar26/Yin_U001](Kar26/Yin_U001.md#kar26-u001) | Full arXiv v1 inspection of shifted semicircular determinants; affine-algebraicity citation omission, faithful-setting qualification, kernel typo, attainment boundaries and fixed-source comparisons. |
+| [Kar26/Yin_U001](Kar26/Yin_U001.md#kar26-u001) | Full arXiv v1 inspection of shifted semicircular determinants and targeted arXiv v2 comparison (Section 8.2/Appendix C Yin-formula derivation, Remark 10.3 on CKMYZ26, Appendix B affine-algebraicity repair, self-contained Section 11 scalability). |
 | [AEK20 source notes](AEK20/readme.md) | Published balanced polar decomposition and saturated self-energy; bounded comparison of printed and derived Dyson identities with Kar26. |
 | [Kar26b source notes](Kar26b/readme.md) | Definition 2.21 and Lemma 3.4: the strictly positive symmetric-scaling input used in Kar26. |
 | [Kar26c source notes](Kar26c/readme.md) | Centered entrywise algebraicity and the precise affine citation-scope boundary in Kar26 Appendix B. |
@@ -47,7 +47,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [And13/Yin_U001](And13/Yin_U001.md#and13-u001) | Finite-fourth-moment spectral inclusion and norm convergence for real Wigner inputs; exact complex independence and diagonal-moment limits |
 | [AEKN19/Yin_U001](AEKN19/Yin_U001.md#kronecker-pseudospectrum) | Stable block law and pseudospectrum inclusion for Kronecker matrices, with the covariance and moment hypotheses used for a Wigner companion |
 | [EYY12/Yin_U001](EYY12/Yin_U001.md#eyy12-u001) | Wigner eigenvalue confinement, rigidity and semicircle counting estimates for bounded standardized entries |
-| [CKMYZ26/Yin_U001](CKMYZ26/Yin_U001.md#ckmyz26-u001) | Second-moment criterion, disk error, Gaussian rotation and comparison with the repository's disk criterion and adopted GUE proof |
+| [CKMYZ26/Yin_U001](CKMYZ26/Yin_U001.md#ckmyz26-u001) | ArXiv v1 second-moment criterion, disk error, Gaussian rotation and GUE proof comparison, plus arXiv v2 statement reading (almost-sure weak and Hausdorff convergence, support-spectrum equality, Dyson-equation Brown-measure algorithm). |
 | [Ele03/Yin_U001](Ele03/Yin_U001.md#ele03-u001) | Complete four-page proof audit; finite propagation, local dimension, Følner error and the rational-operator transfer boundary |
 | [JZ19/Yin_U001](JZ19/Yin_U001.md#jz19-u001) | Complete published-edition audit; coefficient change, ranked regular envelopes, arithmetic repairs and the separately reviewed Lemma 9.10(2) completion |
 | [JZ99 source notes](JZ99/readme.md) | Journal original for Lemma 2.15; the scoped tensor-product and scalar-extension check remains in JZ19's source unit |
