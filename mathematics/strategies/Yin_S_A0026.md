@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test the contribution of an infinitely generated ordered real quotient for which there is no suitable finitely generated image. |
+| disposition | completed |
+| priority | The comparison now holds at every convex jump. Revisit it if a specific new objection affects the module or orbit argument. |
 | parent | [Yin_S_A0023](Yin_S_A0023.md#route) |
 
 ## Mechanism
@@ -38,14 +38,20 @@ The [invariant cyclic case of C523](../claims/Yin_C_A0523_v1.md#decision-reviewe
 The [filtration calculation of C526](../claims/Yin_C_A0526_v1.md#decision-reviewed-graded-weights) gives another when the real quotient is finitely generated, allowing dilations.
 By [C527](../claims/Yin_C_A0527_v1.md#decision-reviewed-real-jump-comparisons) a positive comparison follows even when one can only preserve the signs of finitely many specified elements at a time by an equivariant homomorphism to a finitely generated real subgroup.
 
-## Remaining test
+## Infinite degree groups
 
 The quotient \(\mathbb Z[1/2]\) has no nonzero homomorphism to a free abelian group of finite rank.
 In [L107](../ledger/Yin_L_A0107_v1.md#a-module-with-no-best-representative) even the cyclic outer variable permits nonattainment of a greatest degree modulo a submodule.
 This obstructs using the Noetherian argument without a replacement.
 For an abelian upper subgroup the [divisor calculation of C528](../claims/Yin_C_A0528_v1.md#decision-reviewed-abelian-divisors) gives the comparison even with infinite generation and dilations.
 It uses the stabilizer of each valuation separately, with the ratio of logarithmic contribution to width unchanged upon factoring over a larger finite degree lattice.
-For a nonabelian upper subgroup, first test a real quotient of rational rank one.
-Determine whether simple modules over the skew Laurent rings of finite degree subgroups admit a comparable splitting and stabilizer argument.
-A negative result on the series ring alone still requires a realization by a single group-ring matrix to disprove the ordered comparison.
-A negative finite logarithm alone would leave the individual finiteness question intact.
+
+For the general case [C549](../claims/Yin_C_A0549_v1.md#decision-reviewed-cyclic-counts) follows one simple constituent along an increasing sequence of cyclic degree groups.
+The first scalar coefficient of a semilinear determinant bounds the multiplicity and the orbit of this choice.
+Inverting the elements of zero count gives a right Noetherian ring.
+The [finite lattices of C550](../claims/Yin_C_A0550_v1.md#decision-reviewed-degree-factors) provide the comparison of the two weights under enlargement and the criterion for merging simple factors.
+The [full orbit comparison in C551](../claims/Yin_C_A0551_v1.md#decision-reviewed-all-biorders) uses a separate rational direction for each selected class.
+It proves the leading coefficient inequality on every bi-ordered group and the integral determinant bound of one also on every finite extension.
+The [independent review](../audits/reviews/Yin_R_A0494_v1.md#finding) covers the applied inputs and orbit calculation.
+This closes the ordered comparison within A0006.
+The broader lower bounds on arbitrary torsion-free groups remain open.

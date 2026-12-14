@@ -453,7 +453,7 @@ The direct module argument settles the required comparison without a priority cl
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-degree-factors)
 
 ## Assessment history
 
@@ -477,3 +477,26 @@ The direct module argument settles the required comparison without a priority cl
 | support | [Hun74, group series](../literature/pdf/Hun74.pdf#page=135) | II.8.9–11 for attribution of the refinement argument. |
 | support | [Hun74, simple modules](../literature/pdf/Hun74.pdf#page=445) | IX.1.10 for attribution of the nonzero map argument between simple modules. |
 | support | [C528](Yin_C_A0528_v1.md#factoring-over-finite-sets-of-degrees) | The abelian factor comparison motivating (3) and (5). |
+
+### Decision reviewed-degree-factors
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T03:19 |
+| status | proved |
+| reason | A common separating direction detects all subquotients of a finite list. The induced exact sequence reduces additive functions to principal values. Laurent coefficients control pure extensions and finite character twists control finite-index induction, including multiplicity and merging. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Parts 1–5 for all finitely generated degree lattices in one convex jump, including (1)–(5). |
+| argument | [Argument](#argument) | Detection by one cyclic localization, (7)–(8) on induced modules, real widths, changes of lattice, character twists and descent of common factors. |
+| dependency | [C525](Yin_C_A0525_v1.md#finitely-many-jumps) | Normality of the lower subgroup and the ordered real embedding of the quotient. |
+| dependency | [C526](Yin_C_A0526_v1.md#argument) | Noetherian Ore domains, exact cyclic localization, the skew Laurent principal ideal property, positive dilations and the nonnegative weight in (4) there, applied inside each preimage of a finite degree lattice. |
+| dependency | [C517](Yin_C_A0517_v1.md#statement) | Ordered and actual division rings, local indicability and the Dieudonné determinant. |
+| dependency | [C513](Yin_C_A0513_v1.md#argument) | Subgroup invariance and multiplication of finite logarithms, and the cyclic Laurent expansion for the generator of a new direct summand. |
+| dependency | [Hun74](../literature/pdf/Hun74.pdf#page=102) | Theorem II.2.1 on the structure of finitely generated abelian groups for lattice coordinates, splitting the enlargement and separating cosets by characters. |
+| support | [Hun74, group series](../literature/pdf/Hun74.pdf#page=135) | II.8.9–11 for attribution of the refinement argument. |
+| support | [Hun74, simple modules](../literature/pdf/Hun74.pdf#page=445) | IX.1.10 for attribution of the nonzero map argument between simple modules. |
+| support | [C528](Yin_C_A0528_v1.md#factoring-over-finite-sets-of-degrees) | The abelian factor comparison motivating (3) and (5). |
+| review | [Independent finding R493](../audits/reviews/Yin_R_A0493_v1.md#finding) | All five parts including localization at any primitive direction, weights, induction and the common factor criterion. |
+| support | [Hun74 on splitting](../literature/pdf/Hun74.pdf#page=463) | IX.3.6 on pp. 437–438 for the coordinate complement construction after (12). |

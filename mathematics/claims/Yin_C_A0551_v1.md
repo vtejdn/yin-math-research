@@ -350,7 +350,7 @@ There is no claim of soficity for these groups.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-all-biorders)
 
 ## Assessment history
 
@@ -376,3 +376,27 @@ There is no claim of soficity for these groups.
 | dependency | [C509](Yin_C_A0509_v1.md#stabilization-and-iteration) | Full minor comparison in the omitted-zero convention. |
 | dependency | [C373 v3](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Subgroup inclusion, traces, actual affiliated inverses and finite support for expressions. |
 | support | [C528](Yin_C_A0528_v1.md#counting-at-one-valuation) | The smaller normalizer comparison for an abelian upper subgroup. |
+
+### Decision reviewed-all-biorders
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T03:19 |
+| status | proved |
+| reason | A common simple constituent over the large coefficient division ring descends to a common nonzero subquotient at a finite stage. The resulting integer count detects one orbit with finite stabilizer index. Summing over the admissible dilations gives the nonnegative contribution of each convex jump orbit. The leading coefficient then gives the integral and modular bounds. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Both inequalities for arbitrary bi-orders, all cardinalities, modular ranks, singular matrices and the finite-index assertion. |
+| argument | [Argument](#argument) | Whole proof including (3)–(12), the specialization in C525 and the subgroup comparison. |
+| dependency | [C549](Yin_C_A0549_v1.md#statement) | Cyclic stage counts, finite stabilizer index, localized inverses and the module weight over the ordered quotient. |
+| dependency | [C550](Yin_C_A0550_v1.md#statement) | Finite degree classes, cyclic localizations, additive weights, principal generation, splitting and common factors. |
+| dependency | [C525](Yin_C_A0525_v1.md#the-orbit-argument-and-its-general-hypotheses) | Ordered coset modules, elimination, index and pivot formula with the smaller stabilizer. |
+| dependency | [C525 on the jumps](Yin_C_A0525_v1.md#finitely-many-jumps) | Real quotient, finite normalized terms and telescoping. |
+| dependency | [C525 on comparison](Yin_C_A0525_v1.md#choosing-the-cyclic-comparison) | Summing pivot logarithms and the finite-index argument. |
+| dependency | [C517](Yin_C_A0517_v1.md#statement) | Division rings, regular rank, ordered series and the arithmetic bound on the leading coefficient. |
+| dependency | [C513](Yin_C_A0513_v1.md#statement) | Finite logarithms for the subgroup division rings. |
+| dependency | [C509](Yin_C_A0509_v1.md#stabilization-and-iteration) | Full minor comparison in the omitted-zero convention. |
+| dependency | [C373 v3](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Subgroup inclusion, traces, actual affiliated inverses and finite support for expressions. |
+| support | [C528](Yin_C_A0528_v1.md#counting-at-one-valuation) | The smaller normalizer comparison for an abelian upper subgroup. |
+| review | [Independent finding R494](../audits/reviews/Yin_R_A0494_v1.md#finding) | Full argument including the applied proofs in C549 and C550, the ordered series and index input, finite extensions, singular matrices and arbitrary cardinality. |

@@ -292,7 +292,7 @@ Here the integer bound (6) permits a Noetherian ring after localization at the c
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-cyclic-counts)
 
 ## Assessment history
 
@@ -314,3 +314,26 @@ Here the integer bound (6) permits a Noetherian ring after localization at the c
 | dependency | [C526 on the coefficient ring](Yin_C_A0526_v1.md#cyclic-comparisons-on-torsion-modules) | The two-cover calculation for a right principal domain. |
 | dependency | [C526 on series](Yin_C_A0526_v1.md#reduction-of-series-modulo-a-submodule) | Noetherian reduction, followed by [comparison of filtrations](Yin_C_A0526_v1.md#comparing-the-filtrations) and the [additivity and determinant formula](Yin_C_A0526_v1.md#additivity-and-the-determinant). |
 | support | [C525](Yin_C_A0525_v1.md#the-orbit-argument-and-its-general-hypotheses) | Required module closure properties and normalizer action. |
+
+### Decision reviewed-cyclic-counts
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T03:19 |
+| status | proved |
+| reason | The leading coefficient of the semilinear determinant bounds the multiplicity throughout induction and the orbit of the stabilized count. Zero counts admit common right multiples of zero count. The localized coefficient ring is right Noetherian and has the claimed weight. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | All counts, finite orbits, the localization, and the [series application](#use-in-ordered-series) with convex upper subgroup. |
+| argument | [Argument](#argument) | Whole proof including (5)–(8), the finite-index extensions and the substitution in C526. |
+| dependency | [C517](Yin_C_A0517_v1.md#from-ordered-series-to-the-analytic-rank) | Ordered series, leading complex coefficient, Dieudonné determinants and subgroup division rings. |
+| dependency | [C523](Yin_C_A0523_v1.md#row-reduction-over-the-skew-laurent-polynomials) | Cyclic skew Laurent division. |
+| dependency | [C385](Yin_C_A0385_v1.md#why-the-central-parameter-ring-is-a-domain-and-is-ore) | Common right multiples in right Noetherian domains. |
+| dependency | [C526 on the coefficient ring](Yin_C_A0526_v1.md#cyclic-comparisons-on-torsion-modules) | The two-cover calculation for a right principal domain. |
+| dependency | [C526 on series](Yin_C_A0526_v1.md#reduction-of-series-modulo-a-submodule) | Noetherian reduction, followed by [comparison of filtrations](Yin_C_A0526_v1.md#comparing-the-filtrations) and the [additivity and determinant formula](Yin_C_A0526_v1.md#additivity-and-the-determinant). |
+| support | [C525](Yin_C_A0525_v1.md#the-orbit-argument-and-its-general-hypotheses) | Required module closure properties and normalizer action. |
+| review | [Independent finding R492](../audits/reviews/Yin_R_A0492_v1.md#finding) | The whole argument including multiplicities, finite stabilizer index, the Ore condition and the ordered series application when H is convex. |
+| support | [Hun74 on finite length](../literature/pdf/Hun74.pdf#page=401) | VIII.1.8–11 with opposite rings in the scope on p. 372. |
+| support | [Hun74 on splitting](../literature/pdf/Hun74.pdf#page=463) | IX.3.6 on p. 437 applied to the restricted direct sum of simple right modules. |
+| support | [Coh06](../literature/pdf/Coh06.pdf#page=62) | Theorem 0.7.1, Proposition 0.7.3 and Corollary 0.7.7 for right fractions and common multiples. |

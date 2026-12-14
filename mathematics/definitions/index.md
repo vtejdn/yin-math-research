@@ -355,6 +355,8 @@ The [projections of C534](../claims/Yin_C_A0534_v1.md#statement) are obtained by
 The [kernel quotient and character test of C540](../claims/Yin_C_A0540_v1.md#statement) use conjugation by the whole covering group, with commutators of lifts over the specified subgroup.
 The [two fields in C542](../claims/Yin_C_A0542_v1.md#statement) distinguish a Haar variable used in selecting the coefficients from a fresh field used only for the monomials.
 The [subgroup in C547](../claims/Yin_C_A0547_v1.md#statement) collects the elements of an abelian subgroup which generate a cyclic subgroup with relative property (T) inside some finitely generated subgroup.
+The [prescribed vector tests of C548](../claims/Yin_C_A0548_v1.md#statement) and [C552](../claims/Yin_C_A0552_v1.md#statement) measure the cost of imposing a character on one unit vector.
+The [integer multiplicities in C549](../claims/Yin_C_A0549_v1.md#statement) and the [negligible modules of C550](../claims/Yin_C_A0550_v1.md#statement) control the jump contributions in [C551](../claims/Yin_C_A0551_v1.md#statement).
 
 ### Sparse complexes and formal matrix localization
 

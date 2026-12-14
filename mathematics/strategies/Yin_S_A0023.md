@@ -72,7 +72,7 @@ The search proves termination without controlling its running time.
 For bi-ordered groups [C517](../claims/Yin_C_A0517_v1.md#decision-reviewed-ordered-reduction) gives an arithmetic lower bound for the leading coefficient of the Dieudonné determinant.
 Its comparison with the analytic determinant in C517 requires two support conditions.
 The [orbit argument in S26](Yin_S_A0026.md#mechanism) now replaces these conditions by finite tests on the ordered quotients of convex jumps.
-That route has taken up the remaining ordered comparison.
+The [full comparison in C551](../claims/Yin_C_A0551_v1.md#decision-reviewed-all-biorders) finishes that route without further conditions on the bi-order.
 The [lamp estimate](../claims/Yin_C_A0468_v1.md#decision-reviewed-lamp-comparison) gives positive ordinary determinant whenever a single indicated quotient has positive ordinary determinant.
 
 ## Next step and decision conditions

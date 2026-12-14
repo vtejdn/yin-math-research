@@ -378,7 +378,7 @@ The [sofic descent theorem C454](Yin_C_A0454_v1.md#statement) covers every amena
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-rotated-descent)
 
 ## Assessment history
 
@@ -402,3 +402,26 @@ The [sofic descent theorem C454](Yin_C_A0454_v1.md#statement) covers every amena
 | support | [C547](Yin_C_A0547_v1.md#commutators-in-rank) | Passage from a fixed regular expression to the rank closure and comparison with the cut inequality. |
 | support | [C419](Yin_C_A0419_v1.md#families-of-representations) | Comparison with the criterion by divided differences. |
 | support | [C454](Yin_C_A0454_v1.md#statement) | Comparison with descent for sofic ambient groups. |
+
+### Decision reviewed-rotated-descent
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T03:19 |
+| status | proved |
+| reason | The commutator estimates control graph interpolation around the finite rotation. The loss of dimension on each occupied interval controls gaps in the sequence. Overlaps then force a single rational function, giving the full comparison. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Equality of filtrations, the intersection and support conclusions, both alternative phase tests, divisibility chains and the consequence for graphs. |
+| argument | [Argument](#argument) | Whole argument including (6)–(13), the change by a real character, countable reduction, specialization of the rational equation and the example on sparse periods. |
+| dependency | [C417](Yin_C_A0417_v1.md#conclusions) | The criterion by countably many copies in part 1, equality consequences and the graph theorem on the original closures in part 2. |
+| dependency | [C417 operations](Yin_C_A0417_v1.md#operations-and-limits) | Actual subgroup inclusions, rank closure, matrix supports and joins. |
+| dependency | [C544](Yin_C_A0544_v1.md#an-event-with-a-small-boundary) | The Gaussian construction and half-plane disagreement estimate, used only on the chosen eigenvector. |
+| dependency | [C540](Yin_C_A0540_v1.md#crossing-an-event-boundary) | Tracial crossed product and rank bounds for commutators with group letters and regular expressions. |
+| dependency | [C545](Yin_C_A0545_v1.md#the-expected-support-over-an-abelian-subgroup) | The join of copies over the subgroup of powers, using the field property proved here directly. |
+| support | [C547](Yin_C_A0547_v1.md#commutators-in-rank) | Passage from a fixed regular expression to the rank closure and comparison with the cut inequality. |
+| support | [C419](Yin_C_A0419_v1.md#families-of-representations) | Comparison with the criterion by divided differences. |
+| support | [C454](Yin_C_A0454_v1.md#statement) | Comparison with descent for sofic ambient groups. |
+| review | [Independent finding R491](../audits/reviews/Yin_R_A0491_v1.md#finding) | All assumptions and conclusions, including angular criteria, periods, graph consequences and the limitation on sparse periods. |
+| support | [BHV08](../literature/pdf/BHV08--draft-2007.pdf#page=382) | Draft dated 23 February 2007, Theorem C.4.10 on pp. 376–377, for attribution of the cyclic realization proved here. |

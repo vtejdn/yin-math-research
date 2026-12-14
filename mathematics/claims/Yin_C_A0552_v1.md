@@ -436,7 +436,7 @@ For comparison, [C419](Yin_C_A0419_v1.md#families-of-representations) uses a fam
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-abelian-characters)
 
 ## Assessment history
 
@@ -464,3 +464,34 @@ For comparison, [C419](Yin_C_A0419_v1.md#families-of-representations) uses a fam
 | dependency | [C544](Yin_C_A0544_v1.md#an-event-with-a-small-boundary) | Gaussian vector process, phase and half-plane estimate in (11). |
 | dependency | [C540](Yin_C_A0540_v1.md#crossing-an-event-boundary) | Rank bounds on commutators and the crossed-product Fourier formula in (11)–(12) and afterwards. |
 | support | [C454](Yin_C_A0454_v1.md#statement) | Comparison with abelian descent for sofic ambient groups and the identification of the regular closure on the subgroup. |
+
+### Decision reviewed-abelian-characters
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T03:19 |
+| status | proved |
+| reason | The finite rotation result gives rationality in one direction. Conditional atoms and the transformed graphs reduce the continuous character test to finite rank. The separate Baire argument covers all free abelian ranks with the prescribed directional hypotheses. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Both tests, both angle alternatives, the central sufficient condition, all cardinalities, equality of filtrations, (4) and the graph consequence. |
+| argument | [Argument](#argument) | Whole argument including (5)–(12), simultaneous eigenvectors, the Baire argument, both reductions to finitely many coordinates and the positive definite functions. |
+| dependency | [C417](Yin_C_A0417_v1.md#conclusions) | Test by copies, equality consequences and the graph theorem on the original closures. |
+| dependency | [C417 operations](Yin_C_A0417_v1.md#operations-and-limits) | Rank closure, subgroup inclusions and support operations. |
+| dependency | [C417 values](Yin_C_A0417_v1.md#maximization-on-a-complete-projection-lattice) | Equality of the value functions for the scalar cuts on each cyclic subgroup under (2). |
+| dependency | [C548 displacement](Yin_C_A0548_v1.md#displacement-under-powers) | Approximate additive characters, finite corrections, limits of positive definite coefficients and both alternative angle tests with the simultaneous constraints in (5). |
+| dependency | [C548 rotations](Yin_C_A0548_v1.md#graphs-and-a-semicircle) | Rotation model and field test in the direction of a primitive character with a fixed complementary coordinate. |
+| dependency | [C548 rational equation](Yin_C_A0548_v1.md#a-rational-equation-at-every-period) | Basis coefficients, rational equations, separated intervals and comparison over the common divisor subgroup in the proof of (7). |
+| dependency | [C419](Yin_C_A0419_v1.md#random-rows-and-rational-functions) | Second scalar fact on separate rationality in finite rank, applied after passing to a finite covering torus. |
+| dependency | [C7](Yin_C_A0007_v13.md#two-rows-on-the-support-of-their-common-kernel) | Formula (4) there and its maximizing projection on the rows given by two complementary graph projections in (9). |
+| dependency | [C545](Yin_C_A0545_v1.md#the-expected-support-over-an-abelian-subgroup) | The join of copies over the subgroup of the selected coordinates, with the field assertions obtained here. |
+| dependency | [C544](Yin_C_A0544_v1.md#an-event-with-a-small-boundary) | Gaussian vector process, phase and half-plane estimate in (11). |
+| dependency | [C540](Yin_C_A0540_v1.md#crossing-an-event-boundary) | Rank bounds on commutators and the crossed-product Fourier formula in (11)–(12) and afterwards. |
+| support | [C454](Yin_C_A0454_v1.md#statement) | Comparison with abelian descent for sofic ambient groups and the identification of the regular closure on the subgroup. |
+| review | [Independent finding R495](../audits/reviews/Yin_R_A0495_v1.md#finding) | All stated criteria, graph consequences, arbitrary cardinalities, both reductions and the central sufficient condition. |
+| support | [BHV08](../literature/pdf/BHV08--draft-2007.pdf#page=382) | Draft of 23 February 2007, Theorem C.4.10 and Exercises C.6.7 and C.6.11 for the cyclic representation, zero extension and the difference set. |
+| support | [BHV08 on the dual](../literature/pdf/BHV08--draft-2007.pdf#page=403) | Theorems D.1.2–3 and D.3.1(i), Exercises D.5.3–5 for Haar expansion, spectral measures and dual quotients. |
+| support | [BHK18](../literature/pdf/BHK18--arxiv-v2.pdf#page=2) | Theorem 1.1 and formulation (N) for the closed cover argument. |
+| support | [Tao09](../literature/pdf/Tao09/fourier-transform-20090406.html#planch) | Notes 2, Theorems 21 and 57 on Haar Fourier analysis and positive type. |
+| support | [Tao09a](../literature/pdf/Tao09a/compactness-20090209.html#tych) | Notes 10, Theorem 10 for compactness of the product used for the coefficient limit. |

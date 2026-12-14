@@ -48,6 +48,9 @@ A non-Haar spectral measure on a commuting projection requires relative property
 The [two-copy amalgam in C545](../claims/Yin_C_A0545_v1.md#decision-reviewed-cyclic-amalgam) gives the converse reduction to a central coefficient on another group.
 It also characterizes the universal assertion by scalar cuts in the rank closure.
 Test when the resulting field on the cyclic subgroup is exactly the rational function field.
+The [finite rotation criterion of C548](../claims/Yin_C_A0548_v1.md#decision-reviewed-rotated-descent) now proves exactly that equality and the full comparison of filtrations under the stated estimates at a sequence of phases.
+The [character tests in C552](../claims/Yin_C_A0552_v1.md#decision-reviewed-abelian-characters) extend this comparison to abelian subgroups, with separate tests for arbitrary torsion-free abelian groups and free abelian groups.
+Test whether the directions and periods used for these comparisons are available in groups without relative property (T) at the individual elements.
 
 The [integral and measurable formulations in C546](../claims/Yin_C_A0546_v1.md#decision-reviewed-integral-masks) turn one such coefficient into all symmetric measurable cuts in a rational rank closure.
 They allow the operator in [C543](../claims/Yin_C_A0543_v1.md#statement) to be realized in the same kind of closure.
