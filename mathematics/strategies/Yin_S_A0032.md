@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Examine the intersection of kernels of the marked solutions before replacing any individual solution by a recursively presented group. |
+| priority | Test whether the recursively presented group can be made finitely presented while preserving its determinant and rank bounds and its obstruction to soficity. |
 
 ## Mechanism
 
@@ -32,3 +32,21 @@ A failure detectable by a finite pattern involves only finitely many marked fact
 Check whether this loss would force a large set of distinct pairs and whether it concerns determinant bounds, integral ranks or both.
 The comparison with [the fixed finitely presented group in C561](../claims/Yin_C_A0561_v1.md#the-two-universal-groups) should preserve the operators and ranks actually realized on a subgroup.
 An embedding into the universal group gives no assurance that every matrix over that group satisfies the same bounds.
+
+## A family with a common word algorithm
+
+The [intersection argument in C575](../claims/Yin_C_A0575_v1.md#statement) gives a recursively presented solution for the fixed test under a binary product hypothesis.
+In the absence of such a solution there is a Cantor set of markings on which all pairs of distinct points fail a fixed test after combining their markings.
+This alternative concerns the particular finite presentation used there.
+
+One can bypass the choice of a quotient by changing the presentation.
+The [new groups of C576](../claims/Yin_C_A0576_v1.md#the-group-and-its-marking) impose inequalities on the orders in finite components in place of exact coloring equations in the group.
+In the halting case the [finite actions of C577](../claims/Yin_C_A0577_v1.md#the-permutation-model) approximate the whole group.
+The [subgroup calculation of C578](../claims/Yin_C_A0578_v1.md#filtrations-at-the-new-incidences) gives the mixed rank assertion in that case, and the [padded positions of C579](../claims/Yin_C_A0579_v1.md#the-sparse-marking) give a polynomial word algorithm even when the preparations take arbitrarily long.
+
+The [simultaneous tests in C580](../claims/Yin_C_A0580_v1.md#testing-a-family-simultaneously) force both bounds on the selected family, including mixed products.
+In the resulting two-generator group, membership in the intersection of kernels of all maps to sofic groups is complete at the second existential level of the arithmetical hierarchy.
+The [embedding in a fixed finitely presented group](../claims/Yin_C_A0580_v1.md#complexity-of-detection-and-of-subgroup-soficity) preserves the test for soficity of subgroups.
+The embedding argument gives no extension of homomorphisms to a sofic target.
+Investigate whether the group itself can be made finitely presented while retaining the two bounds and the obstruction to soficity.
+The direct product question for arbitrary pairs also remains open.
