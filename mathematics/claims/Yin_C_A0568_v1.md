@@ -401,7 +401,7 @@ Consequently
                    \ge\lim_i\ell_{K_i}(c(A_i))=\ell_K(c(A)).
 \]
 For \(A\) over \(E*B\) clear the finitely many coefficients on the left by a nonzero \(z\in\mathbb CK\).
-Each side of (2) increases by the size of \(A\) times \(\ell_K(z)\), on the first side by multiplicativity and on the second by the first coefficient homomorphism applied to the Dieudonné determinant.
+Each side of (2) changes by the size of \(A\) times \(\ell_K(z)\), on the first side by multiplicativity and on the second by applying the homomorphism \(x\mapsto\ell_K(c(x))\) to the Dieudonné determinant.
 This proves (2) in full.
 
 For (3) apply [the full minor inequality of C509](Yin_C_A0509_v1.md#stabilization-and-iteration) to \(T,A\), then (2) to \(A\) and [C567, (5)](Yin_C_A0567_v1.md#prime-characteristics-and-logarithms).
@@ -454,7 +454,7 @@ The comparisons at jumps here use the indicated project arguments with the coeff
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-abelian-kernel)
 
 ## Assessment history
 
@@ -484,3 +484,32 @@ The comparisons at jumps here use the indicated project arguments with the coeff
 | dependency | [C509](Yin_C_A0509_v1.md#stabilization-and-iteration) | Full minor comparison, including the singular case. |
 | dependency | [C517](Yin_C_A0517_v1.md#from-ordered-series-to-the-analytic-rank) | Nondecreasing character on a finitely generated ordered subgroup in the first example. |
 | support | [C393](Yin_C_A0393_v1.md#the-passage-to-free-groups-and-other-separated-groups) | Magnus expansion for the order in the first example. |
+
+### Decision reviewed-abelian-kernel
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T06:44 |
+| status | proved |
+| reason | The multiplicative power on the kernel is enough to bound both multiplicity and stabilizer index. A cyclic terminal stage also suffices without that power. The comparison at each jump then uses only the ordered quotient, and specialization of the pivot coefficients passes the estimate to the stated approximations. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Both determinant inequalities for all the specified extensions and their integral consequence at finite index. |
+| argument | [Argument](#argument) | Whole proof, including the two last examples, all substitutions in the ordered comparison, and specialization of the division ring expressions. |
+| dependency | [C567](Yin_C_A0567_v1.md#statement) | Series with the lifts in this extension, analytic ranks, positive letter presentations, first coefficients and (5) there. |
+| dependency | [C566](Yin_C_A0566_v1.md#several-independent-exponent-differences) | Bounded number of factors at complex affine rank at least two by exposed differences, and the [finite lattice reduction](Yin_C_A0566_v1.md#argument). |
+| dependency | [C525](Yin_C_A0525_v1.md#finitely-many-jumps) | Real quotients and telescoping, [elimination](Yin_C_A0525_v1.md#solving-away-the-other-cosets) and [relative index](Yin_C_A0525_v1.md#the-relative-index-of-a-full-matrix). |
+| dependency | [C513](Yin_C_A0513_v1.md#statement) | Additivity and finiteness of the logarithms, cyclic fractions and the comparison at invertible constant term. |
+| dependency | [C523](Yin_C_A0523_v1.md#row-reduction-over-the-skew-laurent-polynomials) | Cyclic determinant reduction over division coefficients. |
+| dependency | [C526](Yin_C_A0526_v1.md#cosets-and-the-coefficient-domain) | Ore property, cyclic module weights, invariance under conjugation and passage to the order on a finite lattice. |
+| dependency | [C549](Yin_C_A0549_v1.md#argument) | Entire cyclic induction, integer counts, localization and series module argument with the finite bounds in (6) or a final cyclic stage. |
+| dependency | [C550](Yin_C_A0550_v1.md#argument) | Finite lattice divisor groups, cyclic localization, weights, induction and common factors with the verified coefficient inputs. |
+| dependency | [C551](Yin_C_A0551_v1.md#argument) | Rational direction, finite descent, stabilizers, ordered site calculation, summation and restriction to subgroups. |
+| dependency | [C373 v3](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Subgroup inclusion, regular traces and rational operations on affiliated operators. |
+| dependency | [C542](Yin_C_A0542_v1.md#one-variable-in-a-determinant) | Estimate (4) applied after restricting to translates of a circle in a direction separating the support exponents, for (9). |
+| dependency | [C509](Yin_C_A0509_v1.md#stabilization-and-iteration) | Full minor comparison, including the singular case. |
+| dependency | [C517](Yin_C_A0517_v1.md#from-ordered-series-to-the-analytic-rank) | Nondecreasing character on a finitely generated ordered subgroup in the first example. |
+| support | [C393](Yin_C_A0393_v1.md#the-passage-to-free-groups-and-other-separated-groups) | Magnus expansion for the order in the first example. |
+| support | [R513 on the congruence calculation](../audits/reviews/Yin_R_A0513_v1.md#the-scalar-and-the-period-bound) | Morris, Mor15 version 1.0, Theorem 4.8.2, proof of Case 1 on pp. 66–67 for the classical binomial argument. |
+| review | [Independent finding R513](../audits/reviews/Yin_R_A0513_v1.md#finding) | Both inequalities, the substitutes for the scalar count, the checked chain of earlier inputs, limits, finite extensions and examples. The homomorphism in the denominator calculation has been made explicit as indicated. |

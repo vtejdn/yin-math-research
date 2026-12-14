@@ -372,6 +372,7 @@ The [product graphs in C564](../claims/Yin_C_A0564_v1.md#graphs-of-the-products)
 The [trimming in C565](../claims/Yin_C_A0565_v1.md#the-limit-and-exponential-thresholds) removes a fixed trace at the lower end of all singular values, including the zero singular values.
 The [positive prime classes in C566](../claims/Yin_C_A0566_v1.md#statement) have strictly positive logarithmic Mahler measure and are taken up to signed group monomials.
 The [first coefficient over an ordered quotient in C567](../claims/Yin_C_A0567_v1.md#statement) uses right coefficients in the kernel field and a chosen lift for each quotient element.
+The [period condition in C568](../claims/Yin_C_A0568_v1.md#statement) concerns the elements of the normalizer acting trivially on one jump quotient and imposes no restriction on infinite orbits.
 
 ### Sparse complexes and formal matrix localization
 

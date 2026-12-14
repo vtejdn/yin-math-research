@@ -41,3 +41,14 @@ The [prime classes in C566](../claims/Yin_C_A0566_v1.md#decision-reviewed-abelia
 For each class the [index at its stabilizer in C567](../claims/Yin_C_A0567_v1.md#decision-reviewed-quotient-divisibility) gives a nonnegative sum of the orders at the conjugate primes.
 The kernel logarithm of the first determinant coefficient therefore bounds the entire weighted rank loss in prime characteristics.
 It remains to compare this kernel logarithm with the regular logarithm of the original matrix.
+
+## Sufficient action conditions
+
+The [comparison of C568](../claims/Yin_C_A0568_v1.md#decision-reviewed-abelian-kernel) proves both estimates if at each jump the degrees are separated by integer characters or the relevant action has a common multiple of its finite periods.
+The latter condition holds for every action on an abelian kernel of finite rational rank.
+It also suffices to approximate the kernel by equivariant torsion-free quotients satisfying the indicated hypotheses.
+Gaussian pivots specialize after only finitely many denominator tests and the Mahler measures of their first coefficients converge.
+
+In the last example of C568, rational translations on the basis labelled by the rational numbers modulo one make all the character twists isomorphic.
+The multiplicity through the cyclic tower is then unbounded.
+Test whether a real additive weight on the relevant modules can replace the integer counts when this happens, keeping explicit track of the maps that actually arise in the comparison.
