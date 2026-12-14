@@ -288,7 +288,7 @@ Thus (6) applies even though a partition by the central supports of these same b
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-projection-loss)
 
 ## Assessment history
 
@@ -310,3 +310,23 @@ Thus (6) applies even though a partition by the central supports of these same b
 | dependency | [C515](Yin_C_A0515_v1.md#cutting-the-projections) | Spectral comparison on an injective compression for (2). |
 | dependency | [C466](Yin_C_A0466_v1.md#a-rational-logarithm-approximation) | Polynomial majorants of the logarithm that vanish at zero in the passage from (10) to (6). |
 | support | [C519](Yin_C_A0519_v1.md#definition-of-the-random-graph) | Graph for comparison in the final example, using only its definition. |
+
+### Decision reviewed-projection-loss
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T00:36 |
+| status | proved |
+| reason | Discarding the free kernel and unused cokernel before changing the metric keeps the chain error bounded. The local estimate and stationarity give the stated loss in terms of the two crossing ranks. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Both local inequalities, weighted stationary families with varying denominators, and the resulting lower bound for a positive integral matrix. |
+| argument | [Argument](#argument) | Equations (1)–(10), including the restrictions on the pivot, the two ordered limits, the trace sums, and the two examples. |
+| dependency | [C347 v7](Yin_C_A0347_v7.md#pseudodeterminants-under-a-change-of-metric) | Change of the omitted-zero logarithm under a bounded shear on the effective square corner. |
+| dependency | [C474](Yin_C_A0474_v1.md#a-chain-with-bounded-kernel-dimension) | The logarithm and nullity of (8) on the kernel and support of its positive diagonal. |
+| dependency | [HS07](../audits/literature/HS07/Yin_U001.md#bounded-triangular-factorization) | Bounded triangular determinant formula with inherited trace on the injective part in (8). |
+| dependency | [C515](Yin_C_A0515_v1.md#cutting-the-projections) | Spectral comparison on an injective compression for (2). |
+| dependency | [C466](Yin_C_A0466_v1.md#a-rational-logarithm-approximation) | Polynomial majorants of the logarithm that vanish at zero in the passage from (10) to (6). |
+| support | [C519](Yin_C_A0519_v1.md#definition-of-the-random-graph) | Graph for comparison in the final example, using only its definition. |
+| review | [Independent finding R463](../audits/reviews/Yin_R_A0463_v1.md#finding) | Both local estimates, the weighted stationary criterion, all limiting operations and the two examples. |

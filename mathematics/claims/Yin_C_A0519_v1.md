@@ -298,7 +298,7 @@ The argument gives no bound when the partitions are unavailable or the subgroup 
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-stationary-sections)
 
 ## Assessment history
 
@@ -321,3 +321,24 @@ The argument gives no bound when the partitions are unavailable or the subgroup 
 | support | [C470](Yin_C_A0470_v1.md#the-endomorphism-and-the-trace-identity) | Clearing the denominator of a central projection once for arbitrary powers of a Gram matrix. |
 | support | [L100](../ledger/Yin_L_A0100_v1.md#finite-components-in-a-symbolic-system) | Finite-component comparison for a split extension with abelian kernel. |
 | support | [LSW10](../literature/pdf/LSW10--arxiv-v2.pdf#page=11) | ArXiv v2, Section 3.4, normal extension with amenable quotient, for comparison with the finite sections here. |
+
+### Decision reviewed-stationary-sections
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T00:36 |
+| status | proved |
+| reason | The central support patterns are rational. Powers remove the denominator cost on each pattern, and stationary finite sections then pass the polynomial logarithm inequalities to the group trace. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Extension, coefficient ring, joint graph and partition hypotheses, bound on the generated ring, moment limits and exclusion of the tuple in C511. |
+| argument | [Argument](#argument) | Whole argument including (1)–(9), conditioning on graph patterns, a fresh cyclic coordinate and the example with infinite components. |
+| dependency | [C406 v2](Yin_C_A0406_v2.md#finite-conjugacy-classes-and-the-amenable-case) | Locally finite torsion subgroup and support identity for a positive central finite sum, starting after the finite vector has been obtained. |
+| dependency | [C418](Yin_C_A0418_v1.md#approximation-in-operator-norm-and-arithmetic-of-the-ranks) | Formula for the center expectation on a finite sum at the end of the section. |
+| dependency | [C466](Yin_C_A0466_v1.md#a-rational-logarithm-approximation) | Polynomial majorants (2) tending to the logarithm with zero omitted on the fixed bounded spectral interval. |
+| dependency | [C511](Yin_C_A0511_v1.md#decision-reviewed-noncanonical-transfer) | Infinite negative logarithm of the integral pencil at the product with an independent Haar coordinate. |
+| support | [C470](Yin_C_A0470_v1.md#the-endomorphism-and-the-trace-identity) | Clearing the denominator of a central projection once for arbitrary powers of a Gram matrix. |
+| support | [L100](../ledger/Yin_L_A0100_v1.md#finite-components-in-a-symbolic-system) | Finite-component comparison for a split extension with abelian kernel. |
+| support | [LSW10](../literature/pdf/LSW10--arxiv-v2.pdf#page=11) | ArXiv v2, Section 3.4, normal extension with amenable quotient, for comparison with the finite sections here. |
+| review | [Independent finding R462](../audits/reviews/Yin_R_A0462_v1.md#finding) | All claims on the generated ring, graph marginal and conditional traces, including the moment and path applications. |

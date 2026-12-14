@@ -171,7 +171,7 @@ The argument supplies no extension of (1) to arbitrary additive subgroups of \(\
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-real-jump-comparisons)
 
 ## Assessment history
 
@@ -193,3 +193,23 @@ The argument supplies no extension of (1) to arbitrary additive subgroups of \(\
 | dependency | [C517](Yin_C_A0517_v1.md#from-ordered-series-to-the-analytic-rank) | Identifications by actual division closures and the ordered comparison of ranks. |
 | dependency | [C523](Yin_C_A0523_v1.md#coset-coefficients) | Least coset and constant coefficient calculations. |
 | dependency | [C518](Yin_C_A0518_v1.md#statement) | Restricting along a nondecreasing real character preserves the leading bound from the kernel. |
+
+### Decision reviewed-real-jump-comparisons
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T00:36 |
+| status | proved |
+| reason | Changing the order inside the normalizer leaves the outer coset order and the actual rational operations fixed. The weight of C526 therefore applies in (8) of C525, and positivity on the finite test gives the original least terms. The dilation construction includes some infinitely generated quotients. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | All three parts including the finite equivariant tests, the integral comparison and the example of nonnormal dense layers. |
+| argument | [Argument](#argument) | Whole proof including termwise identification of the outer series rings, (5), kernels, approximations and the dilation action. |
+| dependency | [C525](Yin_C_A0525_v1.md#the-orbit-argument-and-its-general-hypotheses) | The three hypotheses, general inequality (8), telescoping on all orbits and the submatrix and finite-index consequences. |
+| dependency | [C526](Yin_C_A0526_v1.md#statement) | The right module class and its additive weight on the series ring over the normalizer for a finitely generated real layer. |
+| dependency | [C521](Yin_C_A0521_v1.md#statement) | Positive finite presentations and ordered limits. |
+| dependency | [C517](Yin_C_A0517_v1.md#from-ordered-series-to-the-analytic-rank) | Identifications by actual division closures and the ordered comparison of ranks. |
+| dependency | [C523](Yin_C_A0523_v1.md#coset-coefficients) | Least coset and constant coefficient calculations. |
+| dependency | [C518](Yin_C_A0518_v1.md#statement) | Restricting along a nondecreasing real character preserves the leading bound from the kernel. |
+| review | [Independent finding R470](../audits/reviews/Yin_R_A0470_v1.md#finding) | All parts, including equivariance of the finite comparisons, the two ordered realizations, the integral, limit and finite-index applications, and the examples. |

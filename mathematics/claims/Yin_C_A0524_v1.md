@@ -344,7 +344,7 @@ The use of the triangular determinant theorem is confined to the bounded case in
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-initial-logarithms)
 
 ## Assessment history
 
@@ -369,3 +369,26 @@ The use of the triangular determinant theorem is confined to the bounded case in
 | support | [C482](Yin_C_A0482_v1.md#decision-reviewed-fixed-template) | Circuit cost compared with the support after expansion. |
 | support | [Tho15, Theorem 9](../literature/pdf/Tho15.pdf#page=9) | Communications in Mathematics 23 (2015), pp. 8–9, scalar rank bound and norm comparison. |
 | support | [FK86](../literature/pdf/FK86.pdf#page=5) | Definitions 1.3 and 2.1, Proposition 2.2 on pp. 272–274, for the singular number convention. |
+
+### Decision reviewed-initial-logarithms
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T00:36 |
+| status | proved |
+| reason | The scalar norm estimate and weighted logarithm control the selected rows. Cutting their polar decompositions gives a triangular restriction and the asserted initial integral, including the sparse restrictions on approximate eigenspaces. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Integral on the largest singular values, concentration restrictions, several approximate eigenvalues, equality cases and applications. |
+| argument | [Argument](#argument) | Whole argument including (1)–(8), the finite spectral partitions, the rectangular cuts, the interpolation constants and the coefficient counts. |
+| dependency | [HS07](../audits/literature/HS07/Yin_U001.md#bounded-triangular-factorization) | Bounded triangular logarithm with normalized corner weights, used on the selected subspace and rescaled to the summed trace. |
+| dependency | [C448](Yin_C_A0448_v1.md#dimension-at-a-singular-value-threshold) | Spectral subspace comparison at a nonnegative threshold, including the finite tracial version. |
+| dependency | [C512](Yin_C_A0512_v1.md#two-finite-matching-facts) | Rank bounded by the maximum matching size for the finite graph of nonzero entries, with no lamp hypotheses needed. |
+| dependency | [C485](Yin_C_A0485_v1.md#integrality-and-spectral-bounds) | Rank at most twice the size divided by the fourth power of the prime for each contribution and the scalar on the common kernel. |
+| dependency | [C478](Yin_C_A0478_v1.md#one-involution-for-all-primes) | Lower bound on the logarithm of the prime product used in both examples. |
+| dependency | [C480](Yin_C_A0480_v1.md#decision-reviewed-torsion-free-loss) | Eigenvalue, dimension, power of two and prime product bound in the torsion-free construction. |
+| support | [C482](Yin_C_A0482_v1.md#decision-reviewed-fixed-template) | Circuit cost compared with the support after expansion. |
+| support | [Tho15, Theorem 9](../literature/pdf/Tho15.pdf#page=9) | Communications in Mathematics 23 (2015), pp. 8–9, scalar rank bound and norm comparison. |
+| support | [FK86](../literature/pdf/FK86.pdf#page=5) | Definitions 1.3 and 2.1, Proposition 2.2 on pp. 272–274, for the singular number convention. |
+| review | [Independent finding R467](../audits/reviews/Yin_R_A0467_v1.md#finding) | The row and matrix inequalities, several spectral tests and the quantitative applications with their individual normalizations. |

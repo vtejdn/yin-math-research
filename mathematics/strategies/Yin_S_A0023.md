@@ -52,6 +52,12 @@ The [matching estimate of C512](../claims/Yin_C_A0512_v1.md#decision-reviewed-ma
 In particular the integral lower bound of one survives for some lamp matrices whose specialization at one vanishes.
 Test which configurations of cycles with zero alternating sum survive the phase comparison.
 
+For a normal subgroup satisfying the integral bound of one, [C519](../claims/Yin_C_A0519_v1.md#decision-reviewed-stationary-sections) passes it to the indicated ring of matrices when the graph of the central supports admits stationary partitions into finite sets with vanishing crossing probability.
+The moment limit result excludes a realization of C511 along these partitions.
+Even when such a partition is impossible, [C520](../claims/Yin_C_A0520_v1.md#decision-reviewed-projection-loss) allows noncentral projections on the finite sets.
+For denominator \(d\) and norm bound \(M\ge1\), one estimate uses the internal crossing rank times \(\log(d^4M)\).
+Seek examples where the full crossing rank tends to zero but the averaged cost stays bounded away from zero or tends to infinity.
+
 ## Locally indicable groups
 
 For an extension with locally indicable quotient the [induction of C513](../claims/Yin_C_A0513_v1.md#decision-reviewed-indicable-logarithms) applies when the coefficient division closure is a division ring and injective square matrices over the coefficient group satisfy determinant class.
@@ -59,8 +65,9 @@ For locally indicable groups themselves, [C514](../claims/Yin_C_A0514_v1.md#deci
 This treats the two parts of the A0006 contract in that class.
 The search proves termination without controlling its running time.
 For bi-ordered groups [C517](../claims/Yin_C_A0517_v1.md#decision-reviewed-ordered-reduction) gives an arithmetic lower bound for the leading coefficient of the Dieudonné determinant.
-Its comparison with the analytic determinant requires the two specified support conditions.
-Test whether taking leading terms of the pivots at a cyclic character, as in C514, can remove them.
+Its comparison with the analytic determinant in C517 requires two support conditions.
+The [orbit argument in S26](Yin_S_A0026.md#mechanism) now replaces these conditions by finite tests on the ordered quotients of convex jumps.
+That route has taken up the remaining ordered comparison.
 The [lamp estimate](../claims/Yin_C_A0468_v1.md#decision-reviewed-lamp-comparison) gives positive ordinary determinant whenever a single indicated quotient has positive ordinary determinant.
 
 ## Next step and decision conditions

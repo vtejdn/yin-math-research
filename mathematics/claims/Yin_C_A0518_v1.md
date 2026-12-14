@@ -217,7 +217,7 @@ The passage to \(A_m\) can enlarge the dimension, so this existence by itself gi
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-height-sections)
 
 ## Assessment history
 
@@ -237,3 +237,21 @@ The passage to \(A_m\) can enlarge the dimension, so this existence by itself gi
 | dependency | [C514](Yin_C_A0514_v1.md#orders-of-the-degrees) | Independence of homogeneous terms, finitely generated abelian degrees and the common multiple argument. |
 | dependency | [C517](Yin_C_A0517_v1.md#statement) | Ordered series rings, leading coefficients, their comparison with actual ranks, and finiteness of the primes with rank loss. |
 | dependency | [C509](Yin_C_A0509_v1.md#stabilization-and-iteration) | Comparison with full square submatrices of the same regular rank. |
+
+### Decision reviewed-height-sections
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T00:36 |
+| status | proved |
+| reason | The intermediate height in each triangular product stays inside the chosen sets. This identifies the diagonal over the kernel and transfers the logarithm and the two ordered obstructions with asymptotically equal multiplicities. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Exact integral restrictions for real heights, the ordered coefficient and prime ranks, and quantitative descent of a strict failure. |
+| argument | [Argument](#argument) | Whole proof including (5) for dense images, the intermediate heights in (7), the regularized limit and both rank estimates. |
+| dependency | [C513](Yin_C_A0513_v1.md#statement) | Division closures, finite logarithms, triangular elimination and subgroup inclusion. |
+| dependency | [C514](Yin_C_A0514_v1.md#orders-of-the-degrees) | Independence of homogeneous terms, finitely generated abelian degrees and the common multiple argument. |
+| dependency | [C517](Yin_C_A0517_v1.md#statement) | Ordered series rings, leading coefficients, their comparison with actual ranks, and finiteness of the primes with rank loss. |
+| dependency | [C509](Yin_C_A0509_v1.md#stabilization-and-iteration) | Comparison with full square submatrices of the same regular rank. |
+| review | [Independent finding R461](../audits/reviews/Yin_R_A0461_v1.md#finding) | All three parts, the restriction for dense height groups, ordered series and prime ranks, and the per-dimension conclusions. |

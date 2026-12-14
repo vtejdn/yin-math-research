@@ -200,7 +200,7 @@ Its determinant has nonnegative value by the polynomial calculation, proving (1)
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-normal-cyclic-step)
 
 ## Assessment history
 
@@ -219,3 +219,20 @@ Its determinant has nonnegative value by the polynomial calculation, proving (1)
 | dependency | [C517](Yin_C_A0517_v1.md#statement) | Ordered series, the two realizations of the rational division ring, Dieudonné determinants and the ordered row reduction adapted here. |
 | dependency | [C513](Yin_C_A0513_v1.md#the-logarithmic-ring-and-a-polynomial-at-height-zero) | Finite and additive logarithms, the cyclic fractions and the polynomial inequality (2) in that claim. |
 | support | [JZLA20 U001](../audits/literature/JZLA20/Yin_U001.md#universality) | The skew Laurent principal ideal ring in the proof of Lemma 8.3, with the needed row operations proved here. |
+
+### Decision reviewed-normal-cyclic-step
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T00:36 |
+| status | proved |
+| reason | The leading rows over the skew Laurent polynomials have finite codimension on the chosen columns. Each strict enlargement decreases that codimension, so the reduction proves nonnegativity on the whole indicated series ring. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Inequality (1) for an invariant cyclic character, its interpretation (2) for an ordered cyclic jump and the stated scope for dense quotients. |
+| argument | [Argument](#argument) | Whole argument including the crossed product formula (3), the polynomial bound (4) and termination of the row operations after (5). |
+| dependency | [C517](Yin_C_A0517_v1.md#statement) | Ordered series, the two realizations of the rational division ring, Dieudonné determinants and the ordered row reduction adapted here. |
+| dependency | [C513](Yin_C_A0513_v1.md#the-logarithmic-ring-and-a-polynomial-at-height-zero) | Finite and additive logarithms, the cyclic fractions and the polynomial inequality (2) in that claim. |
+| support | [JZLA20 U001](../audits/literature/JZLA20/Yin_U001.md#universality) | The skew Laurent principal ideal ring in the proof of Lemma 8.3, with the needed row operations proved here. |
+| review | [Independent finding R466](../audits/reviews/Yin_R_A0466_v1.md#finding) | All assertions, including the series ring form of the inequality, the invariant cyclic direction and the scope for a dense quotient. |

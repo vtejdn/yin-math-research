@@ -283,7 +283,7 @@ It leaves open the approximation problem for general overgroups and does not set
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-clifford-actions)
 
 ## Assessment history
 
@@ -303,3 +303,21 @@ It leaves open the approximation problem for general overgroups and does not set
 | dependency | [C417](Yin_C_A0417_v1.md#decision-reviewed-rank-filtrations) | Rank closure, rank continuity of relative inverses and modularity of the projection trace. |
 | dependency | [C453](Yin_C_A0453_v1.md#decision-reviewed-tensor-differences) | Trace-preserving inclusions on affiliated operators, support projections and ranks. |
 | dependency | [C495](Yin_C_A0495_v1.md#decision-reviewed-determinant-separation) | Finitely generated nonsofic group for the optional choice of the translation group in the example. |
+
+### Decision reviewed-clifford-actions
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T00:36 |
+| status | proved |
+| reason | The auxiliary character space makes each change of action inner on the specified corner. Its finite implementers and scalar multiplication factors allow sign changes converging in rank on each fixed element of the regular closure. They move the infinite projection to one with zero intersection. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Finite-rank changes of a permutation action, exact distance to all subprojections and the example without the sign cocycle. |
+| argument | [Argument](#argument) | Whole argument including the finite orbit in the corner, scalar multiplication factors, trace comparison and obstruction to the cocycle. |
+| dependency | [C504](Yin_C_A0504_v1.md#decision-reviewed-sparse-resampling) | Group model, rank threshold, projection distance formula and exact sign condition for the comparison. |
+| dependency | [C417](Yin_C_A0417_v1.md#decision-reviewed-rank-filtrations) | Rank closure, rank continuity of relative inverses and modularity of the projection trace. |
+| dependency | [C453](Yin_C_A0453_v1.md#decision-reviewed-tensor-differences) | Trace-preserving inclusions on affiliated operators, support projections and ranks. |
+| dependency | [C495](Yin_C_A0495_v1.md#decision-reviewed-determinant-separation) | Finitely generated nonsofic group for the optional choice of the translation group in the example. |
+| review | [Independent finding R465](../audits/reviews/Yin_R_A0465_v1.md#finding) | Finite-rank changes, all sign choices, the explicit example and its failure of the earlier cocycle condition for the prescribed subgroup. |

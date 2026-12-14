@@ -387,7 +387,7 @@ The support calculation for (5) instead uses the ordered group division ring alr
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-graded-weights)
 
 ## Assessment history
 
@@ -411,3 +411,25 @@ The support calculation for (5) instead uses the ordered group division ring alr
 | dependency | [Coh06](../literature/pdf/Coh06.pdf#page=87) | Proposition 1.1.3 on skew polynomial rings over right Noetherian domains with automorphism. |
 | dependency | [Hor89](../literature/pdf/Hor89.pdf#page=37) | Theorem 2.3.4 for extension of the real limit functional dominated by the supremum norm. |
 | support | [Hun74](../literature/pdf/Hun74.pdf#page=135) | II.8.9 on the two subquotients, used for attribution of the calculation in (7). |
+
+### Decision reviewed-graded-weights
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T00:36 |
+| status | proved |
+| reason | Averaging cyclic comparisons gives an invariant size on torsion modules over the coefficient domain. Noetherianity and finite lifts give maximal representatives. The paired filtrations give an additive size for all the stated modules with the required values on square presentations. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | A Serre class of right modules with an additive nonnegative weight satisfying (1) on every full square matrix over the stated series ring, and the contribution (2) for the finitely generated ordered real quotient. |
+| argument | [Argument](#argument) | Whole argument including (3) and (4), the infinite reductions in (5), the induced filtration in (6), the paired quotients (7) and the passage from (8) to square matrices. |
+| dependency | [C523](Yin_C_A0523_v1.md#argument) | Coset series for normal convex subgroups, cyclic polynomial comparison applied within H and the skew Laurent division algorithm. |
+| dependency | [C517](Yin_C_A0517_v1.md#statement) | Ordered series division ring with finite coefficient products, the actual division rings and the Dieudonné determinant. |
+| dependency | [C513](Yin_C_A0513_v1.md#the-logarithmic-ring-and-a-polynomial-at-height-zero) | Finiteness and multiplicativity for the logarithms in the subgroup division rings. |
+| dependency | [C514](Yin_C_A0514_v1.md#orders-of-the-degrees) | Free abelian coordinates and finite sign comparison by a surjective cyclic character. |
+| dependency | [C385](Yin_C_A0385_v1.md#why-the-central-parameter-ring-is-a-domain-and-is-ore) | The common right multiple argument for a right Noetherian domain. |
+| dependency | [Coh06](../literature/pdf/Coh06.pdf#page=87) | Proposition 1.1.3 on skew polynomial rings over right Noetherian domains with automorphism. |
+| dependency | [Hor89](../literature/pdf/Hor89.pdf#page=37) | Theorem 2.3.4 for extension of the real limit functional dominated by the supremum norm. |
+| support | [Hun74](../literature/pdf/Hun74.pdf#page=135) | II.8.9 on the two subquotients, used for attribution of the calculation in (7). |
+| review | [Independent finding R469](../audits/reviews/Yin_R_A0469_v1.md#finding) | The nonnegative weight, its invariance and additivity, all full square presentations and the ordered comparison on the indicated quotient. |

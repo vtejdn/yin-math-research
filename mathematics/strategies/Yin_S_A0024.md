@@ -79,6 +79,9 @@ Test whether a projection defined by an actual inverse or a kernel can do more.
 The [Clifford compression of C504](../claims/Yin_C_A0504_v1.md#decision-reviewed-sparse-resampling) gives the desired infinitely many distinct parameters with an absolutely summable projection.
 Even its exponentially close dyadic approximants miss the required rank distance.
 A rank distance strictly below the trace of the projection would suffice, but equality holds throughout the specified class of overgroups.
+The [change of action in C522](../claims/Yin_C_A0522_v1.md#decision-reviewed-clifford-actions) proves equality also for split actions differing from a single permutation action by finite rank at each group element.
+It includes an example where the earlier cocycle test does not apply.
+A positive construction in this model would have to move outside that class.
 The [integral span calculation in C502](../claims/Yin_C_A0502_v1.md#decision-reviewed-integral-list) also supplies a numerical list independent of the complex input.
 The [application to A0003](../claims/Yin_C_A0503_v1.md#decision-reviewed-word-problem-recovery) belongs to S13.
 The [two graph comparisons in C516](../claims/Yin_C_A0516_v1.md#decision-reviewed-regular-logarithms) pass individual integral determinant class on one group to all coefficients algebraic over the scalar intersection of its rational regular closure.

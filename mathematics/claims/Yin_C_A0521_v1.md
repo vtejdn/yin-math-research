@@ -218,7 +218,7 @@ The bibliographic comparison supplies no logical input or assertion of priority.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-ordered-tables)
 
 ## Assessment history
 
@@ -238,3 +238,21 @@ The bibliographic comparison supplies no logical input or assertion of priority.
 | dependency | [C514](Yin_C_A0514_v1.md#a-compact-space-of-zero-tests) | Existence, uniqueness and effective closedness of the characteristic zero division tables. |
 | dependency | [C518](Yin_C_A0518_v1.md#statement) | Exact restrictions and leading terms for a step of the real character chain in part 4. |
 | support | [LR13](../literature/pdf/LR13--arxiv-v1.pdf#page=14) | Free group comparison in Section 4, arXiv v1, pp. 11 and 14. |
+
+### Decision reviewed-ordered-tables
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T00:36 |
+| status | proved |
+| reason | The finite subsequence test permits a change of lower bound after cancellation. Compact division tables then make the least terms computable from finite order tests in rational syntax. Together with the modular divisibility this gives the uniform bound on exceptional primes. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Any cut and field in part 1, characteristic zero tables, uniform prime exclusions and the ordered comparison on the stated limits. |
+| argument | [Argument](#argument) | Whole argument including the subsequence proof, prefix change (4), rational inversion, finite table search and the distinction for a threshold. |
+| dependency | [C517](Yin_C_A0517_v1.md#statement) | Ordered series field, leading coefficients, bi-orders and the actual characteristic zero comparison, prime divisibility and full matrices. |
+| dependency | [C514](Yin_C_A0514_v1.md#a-compact-space-of-zero-tests) | Existence, uniqueness and effective closedness of the characteristic zero division tables. |
+| dependency | [C518](Yin_C_A0518_v1.md#statement) | Exact restrictions and leading terms for a step of the real character chain in part 4. |
+| support | [LR13](../literature/pdf/LR13--arxiv-v1.pdf#page=14) | Free group comparison in Section 4, arXiv v1, pp. 11 and 14. |
+| review | [Independent finding R464](../audits/reviews/Yin_R_A0464_v1.md#finding) | All four parts including arbitrary initial segments, effectivity, the prime exclusion and the ordered limits of finite chains. |

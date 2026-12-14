@@ -79,3 +79,8 @@ The [cyclic inverse estimates of C510](../claims/Yin_C_A0510_v1.md#decision-revi
 With a bounded number of terms and bounded Laurent widths a sparse nonintegral remainder comes only from bounded orders.
 For a fixed list of primitive invertible polynomials the separate quantitative estimate also applies to a dense remainder.
 These obstructions concern the prescribed coefficient identities and leave the general spectral problem open.
+
+The [initial logarithmic integral in C524](../claims/Yin_C_A0524_v1.md#decision-reviewed-initial-logarithms) bounds even approximate concentration using only the number of terms in each row.
+For the local averages in C485, retaining the indicated large eigenspace up to the stated errors requires at least a constant times \(tN^{3/2}\) expanded terms.
+This estimate permits arbitrary changes of labels and leaves gate reuse open.
+Test whether keeping a fixed smaller positive proportion instead can reduce the gate cost below the threshold.

@@ -335,6 +335,15 @@ The [sign assignments for degrees](../claims/Yin_C_A0514_v1.md#orders-of-the-deg
 The [logarithmic comparison over an edge](../claims/Yin_C_A0515_v1.md#the-logarithm-of-a-free-sum) uses a finite-dimensional algebra and its inherited trace.
 The [two tails of a regular expression](../claims/Yin_C_A0516_v1.md#statement) are measured on positive singular values without rank completion.
 The [Malcev–Neumann and Dieudonné determinant conventions](../claims/Yin_C_A0517_v1.md#statement) specify the leading coefficient used for reduction at a valuation.
+The [finite height sets](../claims/Yin_C_A0518_v1.md#finite-sets-in-the-quotient) depend on the pivot position and allow real heights.
+The [quotient graph in C519](../claims/Yin_C_A0519_v1.md#definition-of-the-random-graph) uses the central supports of the entries.
+The [stationary projections in C520](../claims/Yin_C_A0520_v1.md#stationary-families-of-projections) separate the full crossing rank and the internal rank.
+The [positive alphabet in C521](../claims/Yin_C_A0521_v1.md#statement) specifies a finite presentation after translating the least term.
+The [finite-rank changes of action in C522](../claims/Yin_C_A0522_v1.md#statement) concern the binary linear action on the quotient by the central involution.
+The [cyclic contribution in C523](../claims/Yin_C_A0523_v1.md#statement) uses the character on a normal convex subgroup.
+The [initial logarithmic integral in C524](../claims/Yin_C_A0524_v1.md#statement) is taken in decreasing order of singular values.
+The [convex jumps in C525](../claims/Yin_C_A0525_v1.md#statement) give the terms in the comparison between the regular logarithm and the logarithm of the leading coefficient.
+The [weight in C526](../claims/Yin_C_A0526_v1.md#statement) uses the outer series ring over a normalizer when applied in [the equivariant comparisons of C527](../claims/Yin_C_A0527_v1.md#statement).
 
 ### Sparse complexes and formal matrix localization
 

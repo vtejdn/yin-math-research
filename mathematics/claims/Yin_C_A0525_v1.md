@@ -368,7 +368,7 @@ No priority claim or conclusion for an arbitrary bi-order is made.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-convex-orbits)
 
 ## Assessment history
 
@@ -389,3 +389,22 @@ No priority claim or conclusion for an arbitrary bi-order is made.
 | dependency | [C521](Yin_C_A0521_v1.md#statement) | Positive finite presentations, the subsequence argument in its proof and passage of the leading comparison to ordered limits. |
 | dependency | [C523](Yin_C_A0523_v1.md#statement) | Coset series ring, cyclic grading, width reduction, and the full series inequality in [the final argument](Yin_C_A0523_v1.md#removing-the-coset-denominators) used in (7). |
 | dependency | [C509](Yin_C_A0509_v1.md#stabilization-and-iteration) | Full submatrix of the same regular rank and omitted-zero determinant comparison. |
+
+### Decision reviewed-convex-orbits
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T00:36 |
+| status | proved |
+| reason | A finite positive presentation sees only finitely many jumps. The series modules on ordered cosets isolate finitely many exceptional orbits and give a relative index. On each orbit admitting the stated cyclic comparisons the total is nonnegative, with no bound needed on the length of the convex chain. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | All three parts, the jump condition and the general orbit implication (8) with its three hypotheses. |
+| argument | [Argument](#argument) | Whole proof including ordered cosets, right-module size, the two eliminations, telescoping and limit and subgroup arguments. |
+| dependency | [C513](Yin_C_A0513_v1.md#statement) | Finite and additive logarithms, subgroup inclusions and elimination over the actual division ring. |
+| dependency | [C517](Yin_C_A0517_v1.md#statement) | Ordered series, character construction, constant matrices, actual division ring comparison, modular divisibility and coset representation. |
+| dependency | [C521](Yin_C_A0521_v1.md#statement) | Positive finite presentations, the subsequence argument in its proof and passage of the leading comparison to ordered limits. |
+| dependency | [C523](Yin_C_A0523_v1.md#statement) | Coset series ring, cyclic grading, width reduction, and the full series inequality in [the final argument](Yin_C_A0523_v1.md#removing-the-coset-denominators) used in (7). |
+| dependency | [C509](Yin_C_A0509_v1.md#stabilization-and-iteration) | Full submatrix of the same regular rank and omitted-zero determinant comparison. |
+| review | [Independent finding R468](../audits/reviews/Yin_R_A0468_v1.md#finding) | All parts and the general orbit implication under its three hypotheses, including the module sizes, triangular inverses, two uses of Schur elimination and the limit assertion. |
