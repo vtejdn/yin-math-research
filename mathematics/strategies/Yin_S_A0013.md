@@ -36,6 +36,12 @@ In each case the remaining question is descent of the complex division closure f
 The tower in C503 gives a regular countable overgroup of the same word problem degree for an individual group under the universal computability assumption.
 It does not give a new relation descending an inverse from that tower.
 
+The [two independent runs of C541](../claims/Yin_C_A0541_v1.md#decision-reviewed-central-descent) rule out universal descent if one matrix projection over a torsion-free rank closure has nonconstant center-valued dimension.
+The needed projection can then be made exactly zero and exactly one on two sets of central characters of positive measure.
+This does not require that the rank denominator be finite.
+A constant fractional dimension does not give this obstruction.
+Test how the [event commutators of C540](../claims/Yin_C_A0540_v1.md#crossing-an-event-boundary) restrict these sets when the central generator can act by small nonzero rotations.
+
 The [sparse resampling of C504](../claims/Yin_C_A0504_v1.md#decision-reviewed-sparse-resampling) and [rationality on one site of C505](../claims/Yin_C_A0505_v1.md#decision-reviewed-abelian-lamps) give equality of filtrations for every subgroup of the abelian base of a permutational wreath product.
 The acting group is arbitrary.
 The more general version of C505 specifies the finite orbit condition on each stabilizer.

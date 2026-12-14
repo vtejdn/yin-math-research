@@ -352,6 +352,7 @@ The [two actions of C532](../claims/Yin_C_A0532_v1.md#statement) may differ on f
 The [relative property (T) convention and factorization in C533](../claims/Yin_C_A0533_v1.md#statement) specify the obstruction to the prescribed Fourier supports.
 The [three requirements in C537](../claims/Yin_C_A0537_v1.md#statement) distinguish a regular trace, Fourier support over a quotient, and full grading with rational kernel coefficients.
 The [projections of C534](../claims/Yin_C_A0534_v1.md#statement) are obtained by alternating inverse images and twisted closed images.
+The [kernel quotient and character test of C540](../claims/Yin_C_A0540_v1.md#statement) use conjugation by the whole covering group, with commutators of lifts over the specified subgroup.
 
 ### Sparse complexes and formal matrix localization
 

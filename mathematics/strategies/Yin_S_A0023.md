@@ -81,6 +81,11 @@ First examine a crossed product in which every available specialization has a ke
 Use the regularized estimate together with the rate of disappearance of the kernel terms.
 A bounded error in this passage gives a criterion for individual finiteness.
 In the opposite direction test operators on infinite components or configurations with varying kernel projections.
+The [shifts in C539](../claims/Yin_C_A0539_v1.md#decision-reviewed-shift-power) have a lower bound with optimal power \(1/12000\) of the norm on the indicated scalar ring.
+The first angle logarithm in C534 tends to zero at every fixed stage in the example there, yet the limiting logarithms tend to negative infinity across the family.
+The individual matrices still have finite logarithms and their norms grow.
+The limiting projections lie outside the actual rational regular closure of the coefficient group.
+Test whether one fixed integral expression can realize this loss.
 A construction must still give an integral matrix with finite support and prove injectivity for the ordinary determinant or remove the kernel for the omitted-zero logarithm.
 If a rank jump appears, first check its torsion requirements and its relevance to the other Tasks sharing S13.
 The [single-group determinant question in S17](Yin_S_A0017.md#route) supplies additional tests on the modular input.

@@ -404,7 +404,7 @@ Such changes cannot move the scalar projections on \(B_0,B_1\) into their comple
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-central-descent)
 
 ## Assessment history
 
@@ -441,3 +441,38 @@ Such changes cannot move the scalar projections on \(B_0,B_1\) into their comple
 | dependency | [C124](Yin_C_A0124_v2.md#a-single-gram-inverse) | The actual Gram identity for twelve copies of the signed lamplighter operator. |
 | support | [C128](Yin_C_A0128_v1.md#interpolation-on-the-coordinate-ring) | Interpolation mechanism for the strengthened degree statement. |
 | support | [C379](Yin_C_A0379_v3.md#statement) | Comparison with local coefficient changes between the two symbols. |
+
+### Decision reviewed-central-descent
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T02:08 |
+| status | proved |
+| reason | The conditional rank yields two events on which the constructed projection is exactly zero and one. Free products over the center reduce the independent runs to scalar boundary parameters. Uniform separation and elimination contradict the prescribed rank changes, including in the example with torsion. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Conditional failure of descent from nonconstant center-valued ranks, universal consequences and the explicit family with torsion. |
+| argument | [Argument](#argument) | Whole argument including the scalar degree bound, the free intersection test, central fibers, selection of intervals, both group constructions and the auxiliary free products. |
+| dependency | [C413](Yin_C_A0413_v1.md#a-dominating-integer-rank) | Algebraic ultraproduct over a nonprincipal ultrafilter and simultaneous lifting of finitely many identities, using the Cohn appendix cited there. |
+| dependency | [Noetherianity](Yin_C_F0091_v1.md#reuse-and-accepted-source-inputs) | Finite type algebras over a field in the interpolation and incidence arguments. |
+| dependency | [The26b, Lemma 51.4](../literature/pdf/The26b--algebra-20261002.pdf#page=121) | Krull intersection in the local ring of an irreducible affine variety over the scalar ultraproduct, version ed88ff78. |
+| dependency | [The26b, weak Nullstellensatz](../audits/literature/The26b/Yin_U002.md#residue-fields-of-finite-type-algebras) | Inverting one coordinate in the proof of projective closedness. |
+| dependency | [C7](Yin_C_A0007_v13.md#two-rows-on-the-support-of-their-common-kernel) | Formula (4) there for two free tracial algebras with scalar base, applied to projections and to one Haar row. |
+| dependency | [Normal form](Yin_C_A0377_v4.md#tail-preservation-of-every-finite-reduced-loop) | The DW13 vertex inclusions and reduced forms for the central amalgams, applied on finite trees. |
+| dependency | [C373](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Subgroup representations preserve the actual operators, supports and traces. |
+| dependency | [JZ19](../audits/literature/JZ19/Yin_U001.md#regular-closure-definitions) | Matrix regularity and relative inverses in the actual affiliated algebras. |
+| dependency | [C354](Yin_C_A0354_v1.md#the-regular-trace-at-a-central-character) | Central Fourier representation, trace and freeness, applied also to the direct sum of cyclic central groups. |
+| dependency | [C173](Yin_C_A0173_v1.md#kernel-on-two-consecutive-runs) | Signed current and the binary integral example. |
+| dependency | [C131 v2](Yin_C_A0131_v2.md#linear-pencils-for-scalar-rational-operations) | Affine realization on the shift and single-site generators, with constant borders, and scalar Gram elimination. |
+| dependency | [C177](Yin_C_A0177_v2.md#a-square-matrix-with-a-prescribed-last-coordinate-support) | Last-coordinate support and the repeated-word argument, adapted to finite tracial fibers and restriction of input coordinates. |
+| dependency | [C417](Yin_C_A0417_v1.md#operations-and-limits) | Projection approximation over the regular closure in rank. |
+| dependency | [C409](Yin_C_A0409_v1.md#central-supports-and-dimension-differences) | Center-valued dimensions from group-ring systems. |
+| dependency | [C451](Yin_C_A0451_v1.md#sofic-groups-and-arbitrary-conjugacy-classes) | The finite-index coefficient calculation and the deductions from constant center-valued dimensions alone. |
+| dependency | [C248](Yin_C_A0248_v2.md#removing-one-dimension-and-passing-to-a-scalar) | Nullity after adjoining one free cyclic row, also for the stated tracial fibers. |
+| dependency | [C131 v1](Yin_C_A0131_v1.md#statement) | Unrestricted equation detects regular-closure membership. |
+| dependency | [C503](Yin_C_A0503_v1.md#statement) | Two-generator free supplement and its word problem bounds on the constructed torsion-free group. |
+| dependency | [C124](Yin_C_A0124_v2.md#a-single-gram-inverse) | The actual Gram identity for twelve copies of the signed lamplighter operator. |
+| support | [C128](Yin_C_A0128_v1.md#interpolation-on-the-coordinate-ring) | Interpolation mechanism for the strengthened degree statement. |
+| support | [C379](Yin_C_A0379_v3.md#statement) | Comparison with local coefficient changes between the two symbols. |
+| review | [Independent finding R484](../audits/reviews/Yin_R_A0484_v1.md#finding) | All claims, centralizers, interpolation, independent runs, free reduction, the example and both word problem comparisons. |

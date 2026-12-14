@@ -60,3 +60,10 @@ Full grading for the central extensions of finite-index subgroups by a group of 
 Conversely an arbitrary such extension occurs in a semidirect product with rank differences at most two.
 The reverse implication preserves only the grading one actually starts with.
 Test when the central coordinates can be kept homogeneous.
+
+The [section labels in C538](../claims/Yin_C_A0538_v1.md#decision-reviewed-central-sections) now give full grading at one fourth of the actor trace for central extensions with commuting site preimages, even with arbitrarily many changes to the central coordinate.
+Two steps handle an arbitrary equivariant biadditive pairing of two such abelian modules.
+The example (13) has no torsion-free subgroup of finite index.
+The [character comparison in C540](../claims/Yin_C_A0540_v1.md#decision-reviewed-kernel-characters) rules out particular covers independently of any Atiyah hypothesis.
+In the finite quotients there, even a common positive corner trace does not provide a bound on the number of letters for the prescribed covers.
+Test other covers of the nonsplit acting group in C537 and separate restrictions imposed by the quotient from restrictions imposed by a particular choice of lifts.

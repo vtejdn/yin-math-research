@@ -452,7 +452,7 @@ Together with the lower bound above and \(1-(1-\delta_N)^j\le j\delta_N\), this 
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-shift-power)
 
 ## Assessment history
 
@@ -479,3 +479,28 @@ Together with the lower bound above and \(1-(1-\delta_N)^j\le j\delta_N\), this 
 | dependency | [FK52](../audits/literature/FK52/Yin_U001.md#bounded-multiplicativity-and-the-finite-tracial-adaptation) | Products of bounded factors with the given finite tracial convention. |
 | dependency | [HS07](../audits/literature/HS07/Yin_U001.md#bounded-triangular-factorization) | Triangular logarithms for the injective blocks in (7) and the size-four pencil. |
 | dependency | [ES05](../audits/literature/ES05/Yin_U001.md#the-integral-bound-for-sofic-groups) | Nonsoficity from a negative logarithm on an integral matrix. |
+
+### Decision reviewed-shift-power
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T02:08 |
+| status | proved |
+| reason | The complementary logarithmic potentials control the frozen minors. The highest noise coefficients bound their weighted degrees, and the finite sections preserve the norm bounds. The reset calculation gives the exact stage costs even though the limiting lines leave every finite set of sites. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Equations (1)–(6), the degrees and norms in the two rings, the extension and the limiting projections. |
+| argument | [Argument](#argument) | Construction, finite label models, cost of the atomic substitutions, norm estimates, finite sections and explicit slopes. |
+| dependency | [C480](Yin_C_A0480_v1.md#decision-reviewed-torsion-free-loss) | Fixed torsion-free group, tensor rank, prime pivots, dimensions, lift bounds and integral block before the changes in (7). |
+| dependency | [C465](Yin_C_A0465_v1.md#a-rank-one-matrix-with-augmentation-four-times-the-identity) | First entry of the relator matrix and the orders of its factors in the torsion-free group. |
+| dependency | [C478](Yin_C_A0478_v1.md#decision-reviewed-scalar-loss) | Lower bound on the prime product and matrix units from the nontrivial characters, with the original trace and denominator. |
+| dependency | [C468](Yin_C_A0468_v1.md#a-local-logarithmic-comparison) | Subharmonicity for regularized bounded polynomial matrices with a finite trace. |
+| dependency | [C460](Yin_C_A0460_v1.md#the-base-of-a-permutational-wreath-product) | The finite permutation and injection conditions, including the constructions for translations and finite sets. |
+| dependency | [C519](Yin_C_A0519_v1.md#limits-of-moments) | Passage from a uniform logarithmic lower bound to the limit of singular laws, adapted to a finite negative bound. |
+| dependency | [C534](Yin_C_A0534_v1.md#decision-reviewed-cyclic-flags) | Projection recursion, the two block logarithms and the finite-section estimate in the tracial crossed product. |
+| dependency | [Luc22](../audits/literature/Luc22/Yin_U001.md#the-determinant-excludes-the-kernel) | Circle integrals for the infinite-order group elements in the first entry. |
+| dependency | [FK52](../audits/literature/FK52/Yin_U001.md#bounded-multiplicativity-and-the-finite-tracial-adaptation) | Products of bounded factors with the given finite tracial convention. |
+| dependency | [HS07](../audits/literature/HS07/Yin_U001.md#bounded-triangular-factorization) | Triangular logarithms for the injective blocks in (7) and the size-four pencil. |
+| dependency | [ES05](../audits/literature/ES05/Yin_U001.md#the-integral-bound-for-sofic-groups) | Nonsoficity from a negative logarithm on an integral matrix. |
+| review | [Independent finding R482](../audits/reviews/Yin_R_A0482_v1.md#finding) | All statements (1)–(6), both rings, the extension hypotheses, sharp growth, the projections and the scope of the torsion-free construction. |

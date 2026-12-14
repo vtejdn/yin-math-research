@@ -321,7 +321,7 @@ It does not rely on an extension of the countability theorem to a nonseparable t
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-kernel-characters)
 
 ## Assessment history
 
@@ -345,3 +345,25 @@ It does not rely on an extension of the countability theorem to a nonseparable t
 | dependency | [C373 v3](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Actual subgroup inclusions. |
 | dependency | [JZ19](../audits/literature/JZ19/Yin_U001.md#regular-closure-definitions) | Relative inverse and support conventions. |
 | support | [NPS07](../literature/pdf/NPS07.pdf#page=5) | Lemma 1.1, Theorem 1.2 and Section 2 for the projective comparison and relative property example, independently proved here. |
+
+### Decision reviewed-kernel-characters
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T02:08 |
+| status | proved |
+| reason | The event commutator gives (4) even for relative inverses. A projective invariant line forces agreement on the subgroup in (1). Counting the restrictions yields (3), and the matrix units cancel the multiplier at a fixed trace in the finite quotients. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Finiteness, count, both types of extensions, hypotheses and lower bound on the number of letters. |
+| statement | [Fourier coefficients](#an-estimate-for-fourier-coefficients) | Both event versions and character forms of (4). |
+| argument | [Argument](#argument) | Whole proof, projective comparison, the two shears, counting and construction (7). |
+| dependency | [C533](Yin_C_A0533_v1.md#characters-and-the-homogeneous-components) | Compression to a Fourier component of a quotient. |
+| dependency | [C121](Yin_C_A0121_v1.md#the-obstruction-to-an-amenable-action) | Torsion-freeness of the level-three subgroup. |
+| dependency | [C538](Yin_C_A0538_v1.md#statement) | Grading at trace one fourth in the single finite site case and pullback. |
+| dependency | [C529](Yin_C_A0529_v1.md#matrix-units-and-the-degrees-of-the-lamps) | A full finite matrix algebra over a torsion-free group at trace one fourth. |
+| dependency | [C373 v3](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Actual subgroup inclusions. |
+| dependency | [JZ19](../audits/literature/JZ19/Yin_U001.md#regular-closure-definitions) | Relative inverse and support conventions. |
+| support | [NPS07](../literature/pdf/NPS07.pdf#page=5) | Lemma 1.1, Theorem 1.2 and Section 2 for the projective comparison and relative property example, independently proved here. |
+| review | [Independent finding R483](../audits/reviews/Yin_R_A0483_v1.md#finding) | Complete argument and examples including the conditional use of C538 and the original projective comparison. |

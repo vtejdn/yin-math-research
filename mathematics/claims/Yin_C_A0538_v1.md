@@ -330,7 +330,7 @@ Here the actor already has (1) and the additional central extension is on the in
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-central-sections)
 
 ## Assessment history
 
@@ -353,3 +353,24 @@ Here the actor already has (1) and the additional central extension is on the in
 | dependency | [C373 v3](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Subgroups, traces and preservation of actual inverses. |
 | support | [C531](Yin_C_A0531_v1.md#argument) | Pullback of a grading, also checked directly. |
 | support | [C537](Yin_C_A0537_v1.md#statement) | The three distinct requirements and the remaining case for actors. |
+
+### Decision reviewed-central-sections
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T02:08 |
+| status | proved |
+| reason | The section label and its central correction transform together. This gives the required degree on the unchanged sites and a finite correction on the exceptional ones. The second application to the triangular action gives the pairing and the stated scaling. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Full grading, two applications, pullback, determinants, coefficients and marked families. |
+| statement | [Example](#an-extension-without-a-torsion-free-subgroup-of-finite-index) | The group in (13), its torsion and the conditional full grading. |
+| argument | [Argument](#argument) | Whole proof including (4)–(13) and both uniformity steps. |
+| dependency | [C414](Yin_C_A0414_v1.md#a-computable-list-of-expressions-for-projections) | The half projection under failure of complex strong Atiyah. |
+| dependency | [C532](Yin_C_A0532_v1.md#argument) | Equivariant digits, graph product, admissible sets, the first step in the pairing construction and the eigenvalue implication. |
+| dependency | [C529](Yin_C_A0529_v1.md#argument) | First returns, trace and rank transfers and the comparison using fixed formulas. |
+| dependency | [C373 v3](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Subgroups, traces and preservation of actual inverses. |
+| support | [C531](Yin_C_A0531_v1.md#argument) | Pullback of a grading, also checked directly. |
+| support | [C537](Yin_C_A0537_v1.md#statement) | The three distinct requirements and the remaining case for actors. |
+| review | [Independent finding R481](../audits/reviews/Yin_R_A0481_v1.md#finding) | Complete construction, all transfers, the example and uniformity for the marked actor coordinates before arbitrary pullback. |
