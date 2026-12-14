@@ -142,8 +142,8 @@ Hence our formula recovers \eqref{eq:centered-capacity} directly.
 The proof of Theorem~\ref{thm:main} uses the semicircular Dyson equation, rather than the centered determinant identity, to establish the general formula.
 
 \subsection{Other variational descriptions}
-Throughout this subsection assume $a_j=a_j^*$ for $0\le j\le n$.
-We first prove a strict-domain version of the formula displayed in Speicher's public discussion~\cite{Spe26}.
+For selfadjoint coefficients, two further descriptions of $\Delta(S)$ use different trial domains.
+The first is a strict-domain version of the formula displayed in Speicher's public discussion~\cite{Spe26}.
 For $c>0$, put $\mathcal C_c(x):=cxc$ and
 \begin{equation}\label{eq:hs-domain}
  \mathcal B_\eta:=
@@ -163,7 +163,9 @@ Then
 \end{proposition}
 Section~\ref{sec:imaginary-hs} proves this formula and compares its trial domain and quadratic correction with those of Theorem~\ref{thm:main}.
 
-Strictly positive pencils admit a minimum over a linear matrix inequality.
+The second description applies to strictly positive pencils, meaning $S\ge\gamma1_m$ for some $\gamma>0$.
+Here the determinant is given by a minimum over matrices $b>0$ satisfying $b^{-1}\le a_0-\eta(b)$, that is, over supersolutions of the selfadjoint Dyson equation $q^{-1}=a_0-\eta(q)$.
+By a Schur complement, this nonlinear condition is equivalent to positivity of a block matrix depending affinely on $b$.
 \begin{definition}\label{def:positive-feasibility}
 For $b>0$, put
 \begin{equation}\label{eq:positive-lmi}
@@ -175,7 +177,8 @@ The feasible and strictly feasible sets are respectively
  \mathcal B_{\rm str}:=\{b>0:L(b)>0\}.
 \end{equation}
 \end{definition}
-Define
+Thus $b\in\mathcal B$ exactly when $b^{-1}\le a_0-\eta(b)$, and $b\in\mathcal B_{\rm str}$ exactly when this inequality is strict.
+On these sets we minimize
 \begin{equation}\label{eq:positive-objective}
  J(b):=-\log\det b+\Tr_m(a_0b)-\tfrac12\Tr_m(b\eta(b))-m.
 \end{equation}
@@ -183,7 +186,7 @@ Define
 % Provenance: Yin_C_F0121_v2 (Fock Cauchy--Schwarz and strict segment-derivative concavity proof).
 \begin{theorem}[Strictly positive pencils]\label{thm:positive}
 Assume $a_j=a_j^*$ for $0\le j\le n$.
-The pencil $S$ is strictly positive, meaning $S\ge\gamma1_m$ for some $\gamma>0$, if and only if $\mathcal B_{\rm str}$ is nonempty.
+The pencil $S$ is strictly positive if and only if $\mathcal B_{\rm str}$ is nonempty.
 Under this hypothesis,
 \begin{equation}\label{eq:positive-minimum}
  \Delta(S)=\exp\left(\frac1m\min_{b\in\mathcal B}J(b)\right)
@@ -243,20 +246,33 @@ Section~\ref{subsec:brown-radial} proves this proposition and gives the distribu
 For general coefficients, Section~\ref{subsec:brown-density} computes the Laplacian of the regularized logarithmic potential through the Hessian at the minimizer.
 
 \subsection{Proof mechanism and organization}
-The proof of the general formula starts with a regularized variational formula.
-The function being minimized has compact sublevel sets in the positive definite cone.
-Identifying the regularized objective with a chiral real Dyson action shows that every critical point satisfies the block Dyson equation, and a short trace comparison using the positive part of the critical-point defect shows that it has the signs required by the block resolvent.
-Dyson uniqueness then identifies the global minimizer and gives its value in one trace step.
-After rescaling the trial variable, bounds obtained by testing fixed positive matrices remove the regularizer.
-For the attainment assertion, a critical point yields an explicit two-factor Fock-space factorization whose factors invert via direct geometric power decay, directly giving a bounded inverse and identifying the unique minimizer from its vacuum coefficients.
+Mai and Speicher obtain the centered identity \eqref{eq:centered-capacity} through operator scaling of the covariance map \cite[Sections 3.2--3.4]{MS24}.
+Our proof of Theorem~\ref{thm:main} works instead with the Dyson equation of the selfadjoint hermitization $\mathscr H=\left(\begin{smallmatrix}0&S\\S^*&0\end{smallmatrix}\right)$ and recovers the centered case through \eqref{eq:capacity-reduction}.
+
+Adding $\varepsilon^2\Tr_m b$ to $\mathcal V$ and substituting $c=\varepsilon^2b$ gives a regularized objective with compact sublevel sets in the positive definite cone, so it has a global minimizer.
+This objective is obtained from a real-valued Dyson action on $2m\times2m$ block matrices by minimizing and maximizing over two of its matrix variables, so every critical point of the objective yields a solution of the Dyson equation of $\mathscr H$ at $i\varepsilon$.
+A trace inequality shows that this block solution has the sign of imaginary part that selects the resolvent solution, and uniqueness of that solution identifies it with the matrix-valued resolvent of $\mathscr H$.
+Hence the regularized objective has a unique critical point, and the trace of the Dyson equation turns its minimum into $2m\log\Delta_\varepsilon(S)$.
+The regularizer is then removed: $\varepsilon^2\Tr_m b\ge0$ gives the lower bound $\inf_{b>0}\mathcal V(b)$, testing a fixed $b>0$ gives the matching upper bound as $\varepsilon\downarrow0$, and $\log\Delta_\varepsilon(S)$ decreases to $\log\Delta(S)$.
+
+For attainment, a trace inequality at a critical point $b$ of $\mathcal V$ shows that $Z_b$ is invertible and yields two matrix identities relating $b$, $Z_b$ and the coefficients.
+On the full Fock space, these identities factor $S$, up to an invertible matrix factor, into two operators of the form identity plus a creation or annihilation part.
+Geometric decay of the powers of an associated positive map inverts both factors by norm-convergent series.
+The resulting bounded inverse of $S$ identifies $b$ and $Z_b$ with $E_m((S^*S)^{-1})$ and $E_m((S^*)^{-1})$ through its vacuum coefficients.
+Conversely, if $S$ is boundedly invertible, the regularized minimizers converge to $E_m((S^*S)^{-1})$, which therefore attains the infimum.
 This proof is independent of the later Hilbert--Schmidt comparison and of the applications to Brown measure.
+
+Proposition~\ref{prop:hs-formula} compares the two trial domains through the bijection of Lemma~\ref{lem:hs-coordinates}, which matches the determinant factors.
+A pointwise comparison of the quadratic corrections gives one inequality between the infima, and the global estimate of Lemma~\ref{lem:hs-global} gives the other.
+Theorem~\ref{thm:positive} rests on a square completion of $b^{1/2}Sb^{1/2}$ on the full Fock space.
+A Cauchy--Schwarz estimate at the vacuum vector shows that $E_m(S^{-1})$ is the least feasible matrix, and strict concavity of the derivative of $J$ along segments starting there proves its unique minimality.
 
 Section~\ref{sec:dyson} establishes the common Dyson and spectral tools.
 Section~\ref{sec:main-proof} proves Theorem~\ref{thm:main}.
-Section~\ref{sec:imaginary-hs} treats imaginary constant terms and the strict Hilbert--Schmidt comparison.
-Section~\ref{sec:positive} gives the order-theoretic formula for strictly positive pencils, and Section~\ref{sec:ordered-minmax} establishes the ordered min--max principles.
-Section~\ref{sec:spectral} develops the applications to spectra and Brown measures.
-Appendix~\ref{app:comparison} contains the global comparison argument used in Section~\ref{sec:imaginary-hs}.
+Section~\ref{sec:imaginary-hs} treats imaginary constant terms and proves Proposition~\ref{prop:hs-formula}.
+Section~\ref{sec:positive} proves Theorem~\ref{thm:positive}, and Section~\ref{sec:ordered-minmax} establishes the ordered min--max principles.
+Section~\ref{sec:spectral} proves Corollary~\ref{cor:brown-capacity} and Proposition~\ref{prop:brown-radial} and develops further applications to spectra and Brown measure.
+Appendix~\ref{app:comparison} proves Lemma~\ref{lem:hs-global}, the global comparison used in Section~\ref{sec:imaginary-hs}.
 
 \subsection*{Disclosure of AI Assistance}
 The author used \href{https://github.com/vtejdn/acme}{ACME}, a framework for autonomous and collaborative mathematical exploration, in this research.
