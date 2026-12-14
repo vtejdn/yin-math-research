@@ -541,6 +541,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0561](Yin_R_A0561_v1.md#finding) | Rank changes of individual lamp coefficients in C611 | [v1](Yin_R_A0561_v1.md) |
 | [Yin_R_A0562](Yin_R_A0562_v1.md#finding) | Coefficient recovery on solvable p-groups from one copy in C612 | [v1](Yin_R_A0562_v1.md) |
 | [Yin_R_A0563](Yin_R_A0563_v1.md#finding) | Integer vector counts for interpolation on punctured lines in C613 | [v1](Yin_R_A0563_v1.md) |
+| [Yin_R_A0564](Yin_R_A0564_v1.md#finding) | Growth from denominators in a single group in C614 | [v1](Yin_R_A0564_v1.md) |
+| [Yin_R_A0565](Yin_R_A0565_v1.md#finding) | Coefficient recovery using large commutator images in C615 | [v1](Yin_R_A0565_v1.md) |
+| [Yin_R_A0566](Yin_R_A0566_v1.md#finding) | Many translations in each layer of one integral word matrix in C616 | [v1](Yin_R_A0566_v1.md) |
+| [Yin_R_A0567](Yin_R_A0567_v1.md#finding) | Size of layers approximating three permutations with common relabelings in C617 | [v1](Yin_R_A0567_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
