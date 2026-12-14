@@ -1,0 +1,36 @@
+---
+author: Yin
+---
+
+# Determinant bounds over a bi-ordered quotient with an abelian kernel
+
+## Task associations
+
+| Task | Scope |
+| --- | --- |
+| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Compare the omitted-zero logarithm with zero and with the losses of rank in prime characteristics when a bi-order exists only on the quotient. |
+
+## Route
+
+| Field | Value |
+| --- | --- |
+| disposition | active |
+| priority | Separate the arithmetic inequality for the first coefficient in the kernel from the orbit comparisons above it. |
+
+## Mechanism
+
+On 14 December 2026 UTC the main agent for Yin proposed to extend the [bi-order theorem](../claims/Yin_C_A0551_v1.md#statement) of [S26](Yin_S_A0026.md#mechanism) to an extension of a bi-orderable group by a torsion-free abelian kernel.
+An invariant order on the kernel is not assumed.
+In particular, conjugation can invert or permute its elements.
+The [locally indicable case](../claims/Yin_C_A0513_v1.md#statement) of [S23](Yin_S_A0023.md#locally-indicable-groups) already gives finite logarithms here.
+
+Use ordered series on the quotient with coefficients in the fraction field of the kernel.
+For the first coefficients of the Gaussian pivots of an integral matrix, separate the divisors of positive logarithmic measure over the integers.
+Stabilization of these divisors under extraction of roots would allow the [index argument](../claims/Yin_C_A0525_v1.md#the-relative-index-of-a-full-matrix) at their stabilizers.
+This part uses the coefficients of the actual extension, including any twisting by group elements of the kernel.
+
+Above the kernel the [integer counts](../claims/Yin_C_A0549_v1.md#the-leading-scalar-bound) use a conjugation-invariant leading complex coefficient.
+First test whether replacing this coefficient by its class modulo a fixed finite group of roots of unity still bounds the multiplicities in all cyclic towers.
+Determine which actions admit this replacement, and track the role of possible unbounded periods on the kernel.
+A positive result should cover singular integral matrices and finite extensions.
+A failure of this scalar argument alone would leave the determinant inequality undecided.
