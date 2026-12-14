@@ -406,6 +406,7 @@ The [truncated multiplication in C598](../claims/Yin_C_A0598_v1.md#statement) us
 The [two cyclic coordinates in C599](../claims/Yin_C_A0599_v1.md#two-cyclic-coordinates-and-the-product-formula) share a central element whose order is the larger of the two periods.
 The [bounded algebras in C600](../claims/Yin_C_A0600_v1.md#the-simultaneous-bounds) bound coefficient denominators simultaneously for all products of the selected generators.
 The [words in C601](../claims/Yin_C_A0601_v1.md#word-maps-in-the-simultaneous-bounds) allow arbitrary constants, inverses and repeated occurrences.
+The [subgroup in C602](../claims/Yin_C_A0602_v1.md#subgroups-used-in-the-proof) is the largest normal locally finite \(p\)-subgroup contained in the intersection of kernels of maps to sofic groups.
 
 ### Sparse complexes and formal matrix localization
 

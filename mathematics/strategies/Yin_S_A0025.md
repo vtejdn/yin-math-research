@@ -166,3 +166,14 @@ The [two cyclic coordinates of C599](../claims/Yin_C_A0599_v1.md#decision-review
 The revised test of determinant class for three terms per row and column has cost \(O(n\log^2(2+n))\).
 A bounded number of layers brings this down to \(O(n\log(2+n))\).
 The remaining difficulty in attaining the latter bound for general permutations is how to perform a different conditional translation at each step without reading all bits of the address at each layer.
+
+## Relations over the completion at a prime
+
+The [full comparison of C602](../claims/Yin_C_A0602_v1.md#decision-reviewed-all-rational-relations) removes the restriction on torsion from C601.
+When an excluded label generates a normal closure containing an infinite finitely generated torsion locally \(p\)-indicable group, the restricted Burnside theorem supplies elements of increasing order inside that fixed subgroup.
+Using only right multipliers for its long products preserves the lost rank.
+The singular comparison from C598 applies after multiplying on both sides to impose the same support on the two spaces.
+
+The denominator and reduction conclusions of C582 therefore hold for all moduli under the bound on finite direct powers.
+A single group without that hypothesis still has the simultaneous rank estimate of C598.
+Investigate the residues of higher precision in this estimate, beginning with an element of order two at the prime two.

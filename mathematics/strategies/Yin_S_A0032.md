@@ -84,3 +84,8 @@ In the [finite tests of C600](../claims/Yin_C_A0600_v1.md#simultaneous-applicati
 The [twisted trace of C601](../claims/Yin_C_A0601_v1.md#word-maps-in-the-simultaneous-bounds) then tests arbitrary words in each element of a finite subgroup.
 Even a number of occurrences that grows with the length of the product is allowed.
 This explains where the assumption on unboundedly many direct powers enters that proof.
+
+The [comparison of C602](../claims/Yin_C_A0602_v1.md#decision-reviewed-all-rational-relations) gives a necessary test for closure under direct powers on arbitrary groups.
+If the rational expression with invertible reduction vanishes in the affiliated algebra but survives at some finite precision, a finite direct power must violate the determinant bound.
+The proof gives no common exponent for the powers needed over all expressions.
+It uses arbitrarily many coordinates to bound products of arbitrary length in the finite subgroup step.

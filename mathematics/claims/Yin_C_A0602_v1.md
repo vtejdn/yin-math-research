@@ -344,7 +344,7 @@ The [finite-field specialization of C587](Yin_C_A0587_v1.md#the-bordered-test-an
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-all-rational-relations)
 
 ## Assessment history
 
@@ -376,3 +376,34 @@ The [finite-field specialization of C587](Yin_C_A0587_v1.md#the-bordered-test-an
 | dependency | [C582](Yin_C_A0582_v1.md#the-two-conditions-used-for-modular-reduction) | Rationality from (1) there and finite-support comparison from (3) to (5). |
 | support | [Zel91](../literature/pdf/Zel91.pdf#page=3) | English issue, p. 43, Theorem 2 with the formulation on p. 41 for odd exponents, subsumed at odd prime powers by the corollary in Zel92. |
 | support | [CS11](../literature/pdf/CS11.pdf#page=1) | Published introduction, p. 159, for the standard residually finite consequence of the restricted Burnside theorem. |
+
+### Decision reviewed-all-rational-relations
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T11:57 |
+| status | proved |
+| reason | The restricted Burnside theorem supplies high orders inside a fixed finitely generated subgroup when needed. The fixed left multipliers preserve a positive rank loss. Multiplication on both sides confines the triangular logarithm to the common support. The resulting row obstruction supplies the simultaneous test on the largest normal locally finite p-subgroup in the indicated intersection. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Both zero implications under (1), the precise expressions, finite-support conclusion and stable finiteness. |
+| argument | [Argument](#argument) | Whole proof including (3)–(8), fixed subgroup and averaging choices, operation on supports, and the changes to the finite subgroup and simultaneous tests on all direct powers. |
+| dependency | [Zel92](../literature/pdf/Zel92.pdf#page=2) | English issue, pp. 543–544, Theorem 2 and its Corollary for prime-power exponents, accepted at statement scope. |
+| dependency | [C441](Yin_C_A0441_v1.md#one-finitely-generated-stabilizer) | Finite generation of a finite-index subgroup. |
+| dependency | [C591 v2](Yin_C_A0591_v2.md#decision-reviewed-forest-selection) | Sofic projection, augmentation calculation (9), circle integral and the prior direct proof of stable finiteness. |
+| dependency | [C559](Yin_C_A0559_v1.md#polynomial-tests-for-the-two-assertions) | Direct product with a sofic factor under the original determinant bound. |
+| dependency | [C373 v3](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Affiliated inclusion for the diagonal embeddings. |
+| dependency | [C594](Yin_C_A0594_v1.md#changing-differences-and-retaining-an-annihilating-row) | The construction of the row, with the needed averaging identities repeated here for the new hypothesis on the normal subgroup. |
+| dependency | [C598](Yin_C_A0598_v1.md#decision-reviewed-singular-lifts) | Part (3) for one prime and a singular integral lift on the product group. |
+| dependency | [HS07](../audits/literature/HS07/Yin_U001.md#bounded-triangular-factorization) | Bounded triangular logarithm on the common support in the estimate following (7). |
+| dependency | [C595](Yin_C_A0595_v1.md#a-rational-idempotent-over-a-finite-p-group) | Finite-group idempotent, minor and lattice arguments through (6), with the contradiction supplied by the new (3) here. |
+| dependency | [C600](Yin_C_A0600_v1.md#simultaneous-application-of-the-finite-subgroup-test) | Common algebra bound from distinct cosets and (8) for the largest normal locally finite p-subgroup in the indicated intersection. |
+| dependency | [C597](Yin_C_A0597_v1.md#support-of-a-rational-expression-and-the-normal-subgroup) | The support estimate (7). |
+| dependency | [C601](Yin_C_A0601_v1.md#decision-reviewed-twisted-traces) | The algebraic implication (2) for the resulting family of coefficients. |
+| dependency | [C587](Yin_C_A0587_v1.md#decision-reviewed-completed-ring-evaluations) | Pivot invertibility, the evaluation homomorphism, division, bordered test and finite-field specialization. |
+| dependency | [C582](Yin_C_A0582_v1.md#the-two-conditions-used-for-modular-reduction) | Rationality from (1) there and finite-support comparison from (3) to (5). |
+| support | [Zel91](../literature/pdf/Zel91.pdf#page=3) | English issue, p. 43, Theorem 2 with the formulation on p. 41 for odd exponents, subsumed at odd prime powers by the corollary in Zel92. |
+| support | [CS11](../literature/pdf/CS11.pdf#page=1) | Published introduction, p. 159, for the standard residually finite consequence of the restricted Burnside theorem. |
+| review | [Independent finding R551](../audits/reviews/Yin_R_A0551_v1.md#finding) | Second independent full review of (1)–(8), all uses of the subgroup hypotheses, the complete argument through C601 and both consequences. |
+| review | [Independent finding R550](../audits/reviews/Yin_R_A0550_v1.md#finding) | Independent full review of (1)–(8), the complete argument through C601, the external input scope and both consequences. |
