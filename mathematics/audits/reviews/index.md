@@ -438,6 +438,16 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0458](Yin_R_A0458_v1.md#finding) | Transfer of determinant class across finite edge groups in C515 | [v1](Yin_R_A0458_v1.md) |
 | [Yin_R_A0459](Yin_R_A0459_v1.md#finding) | Two logarithmic tails and scalar fields for free products in C516 | [v1](Yin_R_A0459_v1.md) |
 | [Yin_R_A0460](Yin_R_A0460_v1.md#finding) | Leading coefficients and modular ranks on bi-ordered groups in C517 | [v1](Yin_R_A0460_v1.md) |
+| [Yin_R_A0461](Yin_R_A0461_v1.md#finding) | Exact restrictions to a kernel at real heights in C518 | [v1](Yin_R_A0461_v1.md) |
+| [Yin_R_A0462](Yin_R_A0462_v1.md#finding) | Stationary partitions for a family of quotient graphs in C519 | [v1](Yin_R_A0462_v1.md) |
+| [Yin_R_A0463](Yin_R_A0463_v1.md#finding) | The loss from compression to a noncentral projection in C520 | [v1](Yin_R_A0463_v1.md) |
+| [Yin_R_A0464](Yin_R_A0464_v1.md#finding) | Rational cuts and effective leading terms for ordered groups in C521 | [v1](Yin_R_A0464_v1.md) |
+| [Yin_R_A0465](Yin_R_A0465_v1.md#finding) | Rank distance after finite-rank changes of a permutation action in C522 | [v1](Yin_R_A0465_v1.md) |
+| [Yin_R_A0466](Yin_R_A0466_v1.md#finding) | The inequality at an invariant cyclic character in C523 | [v1](Yin_R_A0466_v1.md) |
+| [Yin_R_A0467](Yin_R_A0467_v1.md#finding) | Logarithmic bounds for the largest singular values in C524 | [v1](Yin_R_A0467_v1.md) |
+| [Yin_R_A0468](Yin_R_A0468_v1.md#finding) | The total logarithm at an orbit of convex jumps in C525 | [v1](Yin_R_A0468_v1.md) |
+| [Yin_R_A0469](Yin_R_A0469_v1.md#finding) | An additive logarithmic weight for ordered series at a finitely generated real jump in C526 | [v1](Yin_R_A0469_v1.md) |
+| [Yin_R_A0470](Yin_R_A0470_v1.md#finding) | An integral determinant bound from finite comparisons on convex jumps in C527 | [v1](Yin_R_A0470_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
