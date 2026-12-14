@@ -357,6 +357,9 @@ The [two fields in C542](../claims/Yin_C_A0542_v1.md#statement) distinguish a Ha
 The [subgroup in C547](../claims/Yin_C_A0547_v1.md#statement) collects the elements of an abelian subgroup which generate a cyclic subgroup with relative property (T) inside some finitely generated subgroup.
 The [prescribed vector tests of C548](../claims/Yin_C_A0548_v1.md#statement) and [C552](../claims/Yin_C_A0552_v1.md#statement) measure the cost of imposing a character on one unit vector.
 The [integer multiplicities in C549](../claims/Yin_C_A0549_v1.md#statement) and the [negligible modules of C550](../claims/Yin_C_A0550_v1.md#statement) control the jump contributions in [C551](../claims/Yin_C_A0551_v1.md#statement).
+The [comparison in C553](../claims/Yin_C_A0553_v1.md#statement) uses two nested Kazhdan subgroups and an element with square in the smaller one.
+The [index hypothesis of C554](../claims/Yin_C_A0554_v1.md#statement) concerns a quotient through which an exact coloring action factors.
+The [two-marked implication in C555](../claims/Yin_C_A0555_v1.md#statement) tests a word on all torsion-free sofic quotients of a finite presentation.
 
 ### Sparse complexes and formal matrix localization
 

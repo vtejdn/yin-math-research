@@ -249,13 +249,15 @@ The finite presentations and the converse for those rules are replaced here by C
 Their external inputs include [EJZ10, Theorem 6.9](../literature/pdf/EJZ10--arxiv-v2.pdf#page=39), [AT26, Theorem 2.5](../literature/pdf/AT26.pdf#page=4), and [BJ26, Lemmas 2.1–2.2](../literature/pdf/BJ26.pdf#page=4).
 We do not claim independent proofs of those theorems or of the full game compression theorem.
 The word substitution uses the two wreath products explicitly to preserve the properties in question.
+For the section map we use the Kaluzhnin–Krasner embedding as in [C377 v5, (P13)–(P14)](Yin_C_A0377_v5.md#the-same-cocycle-and-the-new-analytic-target), with the translation convention changed as explained in [R499](../audits/reviews/Yin_R_A0499_v1.md#sources-and-limits-of-inspection).
+The two shifts in (5) use the wreath product method of the Neumanns and Hall as in [C248 v3](Yin_C_A0248_v3.md#a-uniform-two-generator-embedding) and the discussion of [Olshanskii and Osin, arXiv v4](../literature/pdf/OO13--arxiv-v4.pdf#page=1), pp. 1, 3, 6 and 10.
 An arbitrary group embedding into a two-generator group would not suffice.
 The separation uses non-enumerability in (2).
 In particular no estimate on the rate of convergence in any chosen sequence of sofic approximations is assumed.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-torsion-free-separation)
 
 ## Assessment history
 
@@ -281,3 +283,30 @@ In particular no estimate on the rate of convergence in any chosen sequence of s
 | dependency | [C519](Yin_C_A0519_v1.md#definition-of-the-random-graph) | Integral coset matrix formula for finite sections. |
 | dependency | [ES05](../audits/literature/ES05/Yin_U001.md#es05-u001) | Theorem 5 for integral matrices of sofic groups with the regular trace. |
 | support | [C539](Yin_C_A0539_v1.md#finite-sections-of-another-extension) | Box exhaustion for fixed trace tests. |
+
+### Decision reviewed-torsion-free-separation
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T03:46 |
+| status | proved |
+| reason | The uniform index in the halting case gives a finite reduction to pairs on two letters. The failure of enumeration for the torsion-free sofic class separates it from each effectively closed superclass. The determinant tests on all powers and the constructions for the word problem give the stated examples. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Two-generator torsion-free nonsofic group, all positive finite powers, low and prescribed degrees, effective closed classes and the radical. |
+| argument | [Argument](#argument) | Whole proof including (3)–(5), subgroup and product tests, compactness and both wreath constructions. |
+| dependency | [C553](Yin_C_A0553_v1.md#statement) | Commutator detection in a sofic quotient forces arbitrarily accurate coloring models. |
+| dependency | [C554](Yin_C_A0554_v1.md#statement) | Computable finite presentation and sofic detection with a bounded torsion-free index in the exact case. |
+| dependency | [C494](Yin_C_A0494_v1.md#argument) | Binary table and commuting action in the exact case, and recovery of passing fractions from the full sequence. |
+| dependency | [C493](Yin_C_A0493_v1.md#argument) | The recovery of point stabilizers used in C494. |
+| dependency | [C495 on the game](Yin_C_A0495_v1.md#a-computable-test-of-the-action-on-a-finite-set) | The computable test and both game implications, using the [source threshold of BCV24](../audits/literature/BCV24/Yin_U001.md#bcv24-u001). |
+| dependency | [C495 on powers](Yin_C_A0495_v1.md#the-determinant-family-and-the-regular-trace) | Effective closedness of the regular determinant inequalities for every finite direct power. |
+| dependency | [C466](Yin_C_A0466_v1.md#argument) | Finite consistency, the low basis argument and the torsion-free family of prescribed degrees. |
+| dependency | [C519](Yin_C_A0519_v1.md#definition-of-the-random-graph) | Integral coset matrix formula for finite sections. |
+| dependency | [ES05](../audits/literature/ES05/Yin_U001.md#es05-u001) | Theorem 5 for integral matrices of sofic groups with the regular trace. |
+| support | [C539](Yin_C_A0539_v1.md#finite-sections-of-another-extension) | Box exhaustion for fixed trace tests. |
+| review | [Independent finding R498](../audits/reviews/Yin_R_A0498_v1.md#finding) | Full argument including the two new inputs, the game threshold, the effective reductions, finite powers and degrees. |
+| review | [Independent finding R499](../audits/reviews/Yin_R_A0499_v1.md#finding) | A second full inspection including both new preliminary results, embedding steps, sources and limitations. |
+| support | [Section map in C377 v5](Yin_C_A0377_v5.md#the-same-cocycle-and-the-new-analytic-target) | Kaluzhnin–Krasner embedding, (P13)–(P14) with Ols15 §1 (1)–(2) for the action convention. |
+| support | [Two-generator construction in C248 v3](Yin_C_A0248_v3.md#a-uniform-two-generator-embedding) | Wreath product method of the Neumanns and Hall as discussed in OO13, arXiv v4, pp. 1, 3, 6 and 10. |

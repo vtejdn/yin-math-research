@@ -361,7 +361,7 @@ The normal group used in the Følner construction has its own finite multiplicat
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-bounded-index)
 
 ## Assessment history
 
@@ -381,3 +381,23 @@ The normal group used in the Følner construction has its own finite multiplicat
 | dependency | [C492](Yin_C_A0492_v1.md#a-finite-presentation) | Local coloring convention, elementary words and the [Laurent reduction and Følner construction](Yin_C_A0492_v1.md#an-exact-model-supplies-a-sofic-quotient). |
 | dependency | [C121](Yin_C_A0121_v1.md#the-obstruction-to-an-amenable-action) | The integer congruence calculation, reproduced at size seven. |
 | support | [C494](Yin_C_A0494_v1.md#the-table-of-binary-functions) | Intended type of exact finite model. |
+
+### Decision reviewed-bounded-index
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T03:46 |
+| status | proved |
+| reason | The free diagonal block controls the index independently of the size of the model. The two reductions of that block and additive evaluation in the center preserve the tested tables and separate the chosen root from the smaller subgroup. The resulting lamp supplies the detected commutator. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Computable data with (1), the assumption on the exact action and the index bound (2) with infinite-order detection. |
+| argument | [Argument](#argument) | Whole proof including (3)–(8), the finite tables, the larger subgroup chosen by limits and both semidirect products. |
+| dependency | [EJZ10](../literature/pdf/EJZ10--arxiv-v2.pdf#page=39) | Theorem 6.9 on pp. 39–40 applied twice to associative rings over the integers at size seven. |
+| dependency | [C492](Yin_C_A0492_v1.md#a-finite-presentation) | Local coloring convention, elementary words and the [Laurent reduction and Følner construction](Yin_C_A0492_v1.md#an-exact-model-supplies-a-sofic-quotient). |
+| dependency | [C121](Yin_C_A0121_v1.md#the-obstruction-to-an-amenable-action) | The integer congruence calculation, reproduced at size seven. |
+| support | [C494](Yin_C_A0494_v1.md#the-table-of-binary-functions) | Intended type of exact finite model. |
+| review | [Independent finding R497](../audits/reviews/Yin_R_A0497_v1.md#finding) | The full presentation and both assertions including finite table maps, the factorization hypothesis, torsion, soficity and the bound. |
+| support | [Congruence argument in R497](../audits/reviews/Yin_R_A0497_v1.md#torsion-in-the-triangular-quotient) | Morris, Mor15 version 1.0, Theorem 4.8.2, proof of Case 1 on pp. 66–67 for the classical integer calculation. |
+| support | [Elek and Szabó](../literature/pdf/ES05.pdf#page=3) | Subgroups, products and extensions with amenable quotient, used here with direct approximation arguments. |

@@ -348,7 +348,7 @@ It assumes neither torsion-freeness nor a determinant bound and establishes no g
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-odd-comparison)
 
 ## Assessment history
 
@@ -367,3 +367,20 @@ It assumes neither torsion-freeness nor a determinant bound and establishes no g
 | dependency | [AT26](../literature/pdf/AT26.pdf#page=4) | ArXiv v1, Theorem 2.5 for the restrictions to the infinite Kazhdan subgroups in use. |
 | dependency | [BJ26](../literature/pdf/BJ26.pdf#page=4) | ArXiv v1, Lemmas 2.1 and 2.2 for simultaneous repair, exact finite groups and order transport on the larger components. |
 | support | [C492](Yin_C_A0492_v1.md#decision-reviewed-local-coloring) | Local model convention, component calculation for finitely many normalizers and the pattern selection argument adapted to variable orders. |
+
+### Decision reviewed-odd-comparison
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T03:46 |
+| status | proved |
+| reason | Averaging both component agreement and the increments of the two repaired actions rules out a discrepancy on the odd part. The even part then suffices for the variable thresholds and for extraction of the colors. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Approximate models for every positive tolerance under the two Kazhdan subgroup hypotheses, the commutator test and the normalizer relations. |
+| argument | [Argument](#argument) | Uniform odd root comparison, finite groups on the larger components, lower bound on even mass and restriction to that mass. |
+| dependency | [AT26](../literature/pdf/AT26.pdf#page=4) | ArXiv v1, Theorem 2.5 for the restrictions to the infinite Kazhdan subgroups in use. |
+| dependency | [BJ26](../literature/pdf/BJ26.pdf#page=4) | ArXiv v1, Lemmas 2.1 and 2.2 for simultaneous repair, exact finite groups and order transport on the larger components. |
+| support | [C492](Yin_C_A0492_v1.md#decision-reviewed-local-coloring) | Local model convention, component calculation for finitely many normalizers and the pattern selection argument adapted to variable orders. |
+| review | [Independent finding R496](../audits/reviews/Yin_R_A0496_v1.md#finding) | All hypotheses, the comparison uniform in the period, even mass and recovery of arbitrarily accurate finite models. |
