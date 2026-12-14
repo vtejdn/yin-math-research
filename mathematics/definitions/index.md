@@ -387,6 +387,12 @@ The [positions in C579](../claims/Yin_C_A0579_v1.md#the-sparse-marking) depend o
 The [sofic radical in C580](../claims/Yin_C_A0580_v1.md#statement) is the intersection of the kernels of homomorphisms into sofic groups.
 The [cosets in C581](../claims/Yin_C_A0581_v1.md#affiliated-sums) use left representatives with the affiliated entries on the right.
 The [two conditions in C582](../claims/Yin_C_A0582_v1.md#the-two-conditions-used-for-modular-reduction) separate coefficient recovery and the rank comparison at a prime.
+The [coset maps in C583](../claims/Yin_C_A0583_v1.md#a-commuting-family-from-coset-spaces) use separate copies of the permutation set even for repeated subgroups.
+The [two projection counts in C584](../claims/Yin_C_A0584_v1.md#a-determinant-identity-and-the-rank-increase) use the ranges of the restricted output and the adjoint of the original matrix.
+The [Nielsen transformations of C585](../claims/Yin_C_A0585_v1.md#nielsen-transformations-with-conjugated-multipliers) fix the two additional letters used to conjugate the multipliers.
+The [sites in C586](../claims/Yin_C_A0586_v1.md#the-patterns-and-the-sites) determine the [graph product at the vertex](../claims/Yin_C_A0586_v1.md#the-vertex-group) and the [loops and doubling action](../claims/Yin_C_A0586_v1.md#the-loops-and-the-doubling-automorphism).
+The [completion at a prime in C587](../claims/Yin_C_A0587_v1.md#two-evaluations-of-an-inverse) requires finite supports for individual reductions, with no bound uniform in precision.
+The [finite algebra of C588](../claims/Yin_C_A0588_v1.md#a-finite-algebra-for-the-graph-product) has zero products at each site and imposes commutation across adjacent sites.
 
 ### Sparse complexes and formal matrix localization
 

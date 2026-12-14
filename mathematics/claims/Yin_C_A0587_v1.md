@@ -315,7 +315,7 @@ It gives no general identification of the entire affiliated algebra with a compl
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-completed-ring-evaluations)
 
 ## Assessment history
 
@@ -340,3 +340,27 @@ It gives no general identification of the entire affiliated algebra with a compl
 | dependency | [C582](Yin_C_A0582_v1.md#decision-reviewed-rank-closure-coefficients) | The two hypotheses, their consequence for polynomial residues and the lifting argument at composite modulus. |
 | support | [C460](Yin_C_A0460_v1.md#the-base-of-a-permutational-wreath-product) | Comparison with the permutational wreath product argument. |
 | support | [C580](Yin_C_A0580_v1.md#decision-reviewed-simultaneous-detection) | Definition of the sofic radical. |
+
+### Decision reviewed-completed-ring-evaluations
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T09:39 |
+| status | proved |
+| reason | The saddle identity at all precisions gives the evaluation map. In the infinite cyclic base the denominators are products of conjugates of elements of logarithmic determinant zero. In a finite cyclic base the disjoint translated events give the stated rank excess. These arguments prove both comparisons without assuming the bound on extensions from its validity on the initial group. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Both evaluation directions, both wreath product hypotheses, the fixed size determinant sequence, quantitative rank and sofic separation, finite residues and fields of positive characteristic. |
+| argument | [Argument](#argument) | Whole argument including (1)–(10), normalization at the prime, both determinant calculations, the finite permutation construction, compression and specialization. |
+| dependency | [C469](Yin_C_A0469_v1.md#decision-reviewed-kernel-arithmetic) | Analytic invertibility of a square pivot with invertible reduction. |
+| dependency | [C584](Yin_C_A0584_v1.md#a-determinant-identity-and-the-rank-increase) | Saddle matrix inequality on the kernel of the fixed block row in (5). |
+| dependency | [C373 v3](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Affiliated inclusions and rank under restriction. |
+| dependency | [C434](Yin_C_A0434_v1.md#infinite-cyclic-coordinates-and-a-weak-isomorphism) | Circle determinant of the individual differences and the interpolation precedent, independent of the existence input there. |
+| dependency | [C513](Yin_C_A0513_v1.md#argument) | Inverses and shears in the logarithmic ring with [HS07 multiplicativity](../audits/literature/HS07/Yin_U001.md#affiliated-logarithms). |
+| dependency | [C559](Yin_C_A0559_v1.md#polynomial-tests-for-the-two-assertions) | Passage of the integral determinant bound to a product with a sofic group. |
+| dependency | [C582](Yin_C_A0582_v1.md#decision-reviewed-rank-closure-coefficients) | The two hypotheses, their consequence for polynomial residues and the lifting argument at composite modulus. |
+| support | [C460](Yin_C_A0460_v1.md#the-base-of-a-permutational-wreath-product) | Comparison with the permutational wreath product argument. |
+| support | [C580](Yin_C_A0580_v1.md#decision-reviewed-simultaneous-detection) | Definition of the sofic radical. |
+| support | [The26b](../audits/literature/The26b/Yin_U002.md#residue-fields-of-finite-type-algebras) | Theorem 10.34.1(1), the weak Nullstellensatz for the final specialization, also proved directly in the argument. |
+| review | [Independent finding R533](../audits/reviews/Yin_R_A0533_v1.md#finding) | Entire argument including the support and kernel conventions, finite cyclic and sofic constructions and specialization to a finite field. |

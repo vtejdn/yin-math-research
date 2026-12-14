@@ -116,3 +116,15 @@ The [coset calculation of C581](../claims/Yin_C_A0581_v1.md#reduction-modulo-an-
 The [larger subgroups of C582](../claims/Yin_C_A0582_v1.md#several-subgroups-in-an-arbitrary-ambient-group) include sofic groups and groups with a torsion-free abelian normal subgroup and bi-ordered quotient.
 There the restriction is on the intersections between the chosen larger subgroups after conjugating the original subgroup by the outer labels.
 It remains to handle infinite intersections of infinite index when no such larger subgroup is available.
+
+The [commuting equations in C583](../claims/Yin_C_A0583_v1.md#decision-reviewed-coset-equations) now rule out every virtually nilpotent support subgroup for the powers of the forward error.
+For the [reverse error and lifted right inverse in C584](../claims/Yin_C_A0584_v1.md#one-sided-inverses-at-increasing-precision), at least one of the specified counts grows linearly with precision even on cosets of subgroups satisfying the original determinant bound.
+The [same calculation on spectral cuts](../claims/Yin_C_A0584_v1.md#the-logarithm-on-finite-sets-of-cosets) forces many crossings for any efficient circuit producing enough small positive singular values in the simultaneous prime test.
+
+## Comparing the two evaluations
+
+For the closure of rational expressions under inverses with invertible reduction, [C587](../claims/Yin_C_A0587_v1.md#decision-reviewed-completed-ring-evaluations) gives a homomorphism from the values in the completion at a prime onto their analytic values under the original determinant bound.
+A kernel element with nonzero residue must have at least two support elements in each occupied fibre over the quotient by the sofic radical.
+The bound on either of the indicated wreath products gives injectivity.
+The problem is whether the original bound or its version on all direct powers already forces this.
+In the alternative, determine how small one can keep the norm and number of group labels in the fixed-size witnesses of C587 (3).

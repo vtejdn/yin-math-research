@@ -50,3 +50,13 @@ The [embedding in a fixed finitely presented group](../claims/Yin_C_A0580_v1.md#
 The embedding argument gives no extension of homomorphisms to a sofic target.
 Investigate whether the group itself can be made finitely presented while retaining the two bounds and the obstruction to soficity.
 The direct product question for arbitrary pairs also remains open.
+
+## A finitely presented replacement
+
+The old groups in C576 are [not finitely presented](../claims/Yin_C_A0586_v1.md#the-original-groups-cannot-be-finitely-presented).
+The [automorphisms in C585](../claims/Yin_C_A0585_v1.md#decision-reviewed-nielsen-action) allow a fixed finitely presented group to implement all the coloring tests.
+Instead of making all the sites commute, use only the cliques in the [finite presentation of C586](../claims/Yin_C_A0586_v1.md#a-finite-presentation).
+Its doubling letter moves the subgroups used in the test at the distinguished site.
+The [model in C588](../claims/Yin_C_A0588_v1.md#decision-reviewed-mixed-finite-graphs) treats finitely many of the translated letters at a time before adjoining the doubling letter.
+This gives the two implications needed for a new diagonal selection.
+The sparse positions of C579 suffice for two generators with a word algorithm, but a further finite presentation argument is needed to retain two generators here.

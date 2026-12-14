@@ -382,7 +382,7 @@ No identification of all affiliated operators with rational fractions is made.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-coset-equations)
 
 ## Assessment history
 
@@ -405,3 +405,25 @@ No identification of all affiliated operators with rational fractions is made.
 | support | [C513](Yin_C_A0513_v1.md#division-by-the-height-variable-after-cancelling-the-constant) | Common denominator comparison with skew Laurent series. |
 | support | [C582](Yin_C_A0582_v1.md#several-subgroups-in-an-arbitrary-ambient-group) | Earlier comparison at a prime and grouping the cosets after conjugation. |
 | support | [C465](Yin_C_A0465_v1.md#prime-powers-on-the-original-group) | Geometric series of error powers in successive lifts. |
+
+### Decision reviewed-coset-equations
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T09:39 |
+| status | proved |
+| reason | The lamp equations have trivial joint kernel for disjoint cosets even on unbounded operators. The coefficient projections on the subgroup fractions commute with the other equations, and lifting the transfers over the residue field proves the prime power step. The comparison with C465 applies to the starting square pair only, without an assertion for its later rectangular error. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Disjoint unions for arbitrary subgroups, pairwise transfers for the specified rational cosets, prime integrality, algebraic version, modular inverse implication and all powers of the error. |
+| argument | [Argument](#argument) | Whole proof including (5)–(12), both uses of a larger group, the finite-index and cyclic steps, nilpotent series, residue fractions and the prime power induction. |
+| dependency | [C373 v3](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Affiliated subgroup inclusions and ordinary support properties. |
+| dependency | [JZLA20](../audits/literature/JZLA20/Yin_U001.md#atiyah-proof) | Corollary 6.3 for the locally indicable extension in characteristic zero. |
+| dependency | [Hun74](../literature/pdf/Hun74.pdf#page=102) | II, Theorem 2.1, p. 76 for the infinite abelianization. |
+| dependency | [C581](Yin_C_A0581_v1.md#commensurate-subgroups-and-cyclic-coefficients) | Finite-index representation and the first coset column in (12) there. |
+| support | [C513](Yin_C_A0513_v1.md#division-by-the-height-variable-after-cancelling-the-constant) | Common denominator comparison with skew Laurent series. |
+| support | [C582](Yin_C_A0582_v1.md#several-subgroups-in-an-arbitrary-ambient-group) | Earlier comparison at a prime and grouping the cosets after conjugation. |
+| support | [C465](Yin_C_A0465_v1.md#prime-powers-on-the-original-group) | Geometric series of error powers in successive lifts. |
+| support | [Rob96](../literature/pdf/Rob96.pdf#page=148) | Sections 5.2.5–6, 5.2.17–18, 5.2.20 and 5.4.15(i) on pp. 131–132, 137 and 153, for the group series proved here, as checked in R529. |
+| review | [Independent finding R529](../audits/reviews/Yin_R_A0529_v1.md#finding) | All cases of (1)–(4) at the stated subgroup scopes, both characteristic calculations, the nilpotent series, all inverse steps and the scope of C465. |

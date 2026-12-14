@@ -381,7 +381,7 @@ The argument here leaves soficity of the entire new group in the halting case to
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-finite-coloring-graphs)
 
 ## Assessment history
 
@@ -410,3 +410,31 @@ The argument here leaves soficity of the entire new group in the halting case to
 | support | [C531](Yin_C_A0531_v1.md#group-constructions) | Reducing a graph product to a finite induced graph and the amalgam at one site. |
 | support | [C377 v10](Yin_C_A0377_v10.md#a-presentation-for-the-subgroups-used-below) | Transport of representatives along paths for the presentation of the kernel. |
 | support | [Cor06](../literature/pdf/Cor06--arxiv-v2.pdf#page=5) | ArXiv v2, Proposition 2.10, first case, for comparison with the omitted site commutations. |
+
+### Decision reviewed-finite-coloring-graphs
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T09:39 |
+| status | proved |
+| reason | The commutations on translated cliques give the required local equations, and the doubling letter generates all dyadic coordinates. Normal forms prove the polynomial bound and the order comparisons give the obstruction. The larger commutation graphs show why finite presentation fails for the old groups. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | All outputs, both machine implications as stated and the free subgroup in every kernel for the original groups. |
+| argument | [Argument](#argument) | Whole argument including (1)–(8), the graph, the shift, both presentations, normal forms and the comparison with C576. |
+| dependency | [C585](Yin_C_A0585_v1.md#statement) | Fixed presented group, word problem, congruence kernel, test letters, exact finite action and converse using the subgroup image. |
+| dependency | [C576](Yin_C_A0576_v1.md#the-group-and-its-marking) | Original groups, markings, pruning, [central comparisons](Yin_C_A0576_v1.md#comparison-of-the-central-orders) and [pattern extraction](Yin_C_A0576_v1.md#the-sofic-obstruction) before the final choice of acting group. |
+| dependency | [C557](Yin_C_A0557_v1.md#heisenberg-groups-with-several-central-coordinates) | Coordinate laws and property (T), [multiple HNN normal form](Yin_C_A0557_v1.md#the-subgroup-of-bounded-index) and [level-three torsion-freeness](Yin_C_A0557_v1.md#the-specified-acting-group). |
+| dependency | [C558](Yin_C_A0558_v1.md#a-finite-presentation-and-the-converse-for-its-quotients) | Explicit presentation on the linear group and the integral columns. |
+| dependency | [AM15](../literature/pdf/AM15--arxiv-v3.pdf#page=7) | ArXiv v3, Section 2.2, Theorem 2.2 and Section 3 on reduced syllables and their support. |
+| dependency | [C556](Yin_C_A0556_v1.md#statement) | Simultaneous order comparisons and the commutator bound on the mass of the selected subset. |
+| dependency | [C578](Yin_C_A0578_v1.md#word-length-and-detection-on-the-kernel) | Counting loop letters and passing from a detecting quotient of the kernel to one of the whole group. |
+| dependency | [C555](Yin_C_A0555_v1.md#passing-to-systems-on-torsion-free-groups) | Soficity of extensions by finite groups. |
+| dependency | [C377 v3](Yin_C_A0377_v3.md#normal-form-source) | HNN normal form and embedded vertex group. |
+| dependency | [C377 v5](Yin_C_A0377_v5.md#the-algebraic-finite-graph-interfaces-and-their-applicability) | Conjugacy of finite-order elements into a vertex group. |
+| support | [C531](Yin_C_A0531_v1.md#group-constructions) | Reducing a graph product to a finite induced graph and the amalgam at one site. |
+| support | [C377 v10](Yin_C_A0377_v10.md#a-presentation-for-the-subgroups-used-below) | Transport of representatives along paths for the presentation of the kernel. |
+| support | [Cor06](../literature/pdf/Cor06--arxiv-v2.pdf#page=5) | ArXiv v2, Proposition 2.10, first case, for comparison with the omitted site commutations. |
+| support | [Cor06 U001](../audits/literature/Cor06/Yin_U001.md#cor06-u001) | Scope and correction of the first case of Proposition 2.10 in the preprint comparison. |
+| review | [Independent finding R532](../audits/reviews/Yin_R_A0532_v1.md#finding) | Complete graph construction, both presentations, detection and complexity, and the free subgroup in the kernel of every finitely presented cover of the earlier groups. |

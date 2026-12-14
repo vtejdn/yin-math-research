@@ -461,7 +461,7 @@ This calculation gives no construction of a divergent logarithm.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-coset-losses)
 
 ## Assessment history
 
@@ -490,3 +490,32 @@ This calculation gives no construction of a divergent logarithm.
 | support | [C39 v3](Yin_C_A0039_v3.md#independent-translates-and-amenable-cosets) | Independent translates of a fixed residue in the support counts. |
 | support | [C473](Yin_C_A0473_v1.md#a-bound-on-the-number-of-denominators) | Finite packing of coefficient representatives adapted to the rank cost in (10). |
 | support | [HP03, Theorem 2.1(ii)](../audits/literature/HP03/Yin_U001.md#hp03-u001) | Operator Jensen attribution for (11), with the compression calculation given here on the full space. |
+
+### Decision reviewed-coset-losses
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T09:39 |
+| status | proved |
+| reason | The support decomposition gives the three triangular blocks with the restricted traces. The row estimates, lattice packing and resolvent comparison yield the claimed expansion and spectral costs, including the subtraction of the kernel. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Equations (1)–(7), including the two norm choices and their hypotheses, the power dichotomy and the circuit consequence. |
+| argument | [Argument](#argument) | Whole argument including (8)–(12), the effective support, ordered and sofic calculations, packing and the kernel subtraction. |
+| dependency | [HS07, Proposition 2.24](../audits/literature/HS07/Yin_U001.md#bounded-triangular-factorization) | Bounded triangular logarithm with the inherited corner traces, including vanishing determinants in (1). |
+| dependency | [JZ19, Theorem 1.3](../audits/literature/JZ19/Yin_U001.md#rank-and-approximation-definitions) | Complex ranks in the finite models of the sofic subgroup in the row norm and reverse error arguments. |
+| dependency | [C517](Yin_C_A0517_v1.md#decision-reviewed-ordered-reduction) | Ordered series operations, regular ranks, constant row reduction over a discrete valuation ring, and integrality of leading coefficients. |
+| dependency | [C551](Yin_C_A0551_v1.md#decision-reviewed-all-biorders) | Lower bound by the logarithm of the leading coefficient in (9) and the proof of (4). |
+| dependency | [C469](Yin_C_A0469_v1.md#decision-reviewed-kernel-arithmetic) | Full regular rank of the pivot in the bordered test under the single group determinant bound. |
+| dependency | [C482](Yin_C_A0482_v1.md#decision-reviewed-fixed-template) | Circuit convention, size, row and column bounds and transfer of positive singular values in (7). |
+| dependency | [C485](Yin_C_A0485_v1.md#decision-reviewed-necessary-cancellations) | Common eigenspace and loss bounds in the simultaneous prime example. |
+| dependency | [C530](Yin_C_A0530_v1.md#twisting-a-sparse-system) | Size implications of the cost ratio for the C485 family. |
+| support | [C564](Yin_C_A0564_v1.md#decision-reviewed-modular-products) | Rank increase question and comparison with hypotheses on short product cycles. |
+| support | [C582](Yin_C_A0582_v1.md#decision-reviewed-rank-closure-coefficients) | Bordered condition, geometric lift and orientation of the finite models. |
+| support | [C39 v3](Yin_C_A0039_v3.md#independent-translates-and-amenable-cosets) | Independent translates of a fixed residue in the support counts. |
+| support | [C473](Yin_C_A0473_v1.md#a-bound-on-the-number-of-denominators) | Finite packing of coefficient representatives adapted to the rank cost in (10). |
+| support | [HP03, Theorem 2.1(ii)](../audits/literature/HP03/Yin_U001.md#hp03-u001) | Operator Jensen attribution for (11), with the compression calculation given here on the full space. |
+| support | [Mec19](../literature/pdf/Mec19.pdf#page=58) | Hadamard’s inequality preceding Theorem 6.14, for the row bound. |
+| support | [VauND](../literature/pdf/VauND.pdf#page=4) | Blichfeldt’s principle, Theorem 3.8, for the volume comparison in (10), as checked in R530. |
+| review | [Independent finding R530](../audits/reviews/Yin_R_A0530_v1.md#finding) | All of (1)–(7), the determinant identity, singular case, two norm choices, both branches of the power test, the lattice argument and the circuit consequence. |

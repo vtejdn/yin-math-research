@@ -472,7 +472,7 @@ The game and row-extraction inputs have the inspection limits of C495, C558 and 
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-nielsen-action)
 
 ## Assessment history
 
@@ -498,3 +498,27 @@ The game and row-extraction inputs have the inspection limits of C495, C558 and 
 | dependency | [C493](Yin_C_A0493_v1.md#statement) | Row separation for \(a=1\), giving passing fractions tending to one. |
 | support | [SS26](../literature/pdf/SS26.pdf#page=8) | ArXiv v2, Lemma 3.4, Propositions 4.5, 4.8 and 4.9 and Lemmas 5.6–5.8 for the affine limit method and the ordinary Nielsen calculations. |
 | support | [C483](Yin_C_A0483_v1.md#conjugation-and-finite-actions) | Convention for actions on finite tuples via the inverse automorphism. |
+
+### Decision reviewed-nielsen-action
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T09:39 |
+| status | proved |
+| reason | The specified projection commutations and the sum over all generators with a common target remove the affine cross term. Infeasibility of a finite test certifies the required constant, and the two enlargements preserve the exact and approximate color tests. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | All three parts, the two choices of the free factor and the uniform word problem bound. |
+| argument | [Argument](#argument) | Whole argument, including (1)–(12), finite tests, the limiting projections, the ambient group and both coloring implications. |
+| dependency | [AFV08](../literature/pdf/AFV08--arxiv-v4.pdf#page=2) | ArXiv v4, Theorem 1 on the full automorphism group in rank at least four. |
+| dependency | [Sch08](../literature/pdf/Sch08--arxiv-v1.pdf#page=7) | ArXiv v1, Theorems 3.5 and 5.2 on compressed free words and the automorphism group. |
+| dependency | [C393](Yin_C_A0393_v1.md#the-passage-to-free-groups-and-other-separated-groups) | Truncated Magnus maps separating every fixed nonidentity free word. |
+| dependency | [C557](Yin_C_A0557_v1.md#the-specified-acting-group) | Torsion-freeness of the three-adic matrix groups at level three. |
+| dependency | [C494](Yin_C_A0494_v1.md#words-to-be-used-in-the-coloring-rules) | Scalar additions, paired diagonal words and the [binary table](Yin_C_A0494_v1.md#the-table-of-binary-functions) with the prescribed differences. |
+| dependency | [C495](Yin_C_A0495_v1.md#a-computable-test-of-the-action-on-a-finite-set) | Machine-dependent test, exact permutation model and the [recovery implication](Yin_C_A0495_v1.md#recovering-a-quantum-strategy-in-the-limit). |
+| dependency | [C558](Yin_C_A0558_v1.md#one-choice-of-the-vector-length) | Sufficient weak nonhalting bound and the [diagonal action](Yin_C_A0558_v1.md#a-finite-presentation-and-the-converse-for-its-quotients) preserving the color errors. |
+| dependency | [C493](Yin_C_A0493_v1.md#statement) | Row separation for \(a=1\), giving passing fractions tending to one. |
+| support | [SS26](../literature/pdf/SS26.pdf#page=8) | ArXiv v2, Lemma 3.4, Propositions 4.5, 4.8 and 4.9 and Lemmas 5.6–5.8 for the affine limit method and the ordinary Nielsen calculations. |
+| support | [C483](Yin_C_A0483_v1.md#conjugation-and-finite-actions) | Convention for actions on finite tuples via the inverse automorphism. |
+| review | [Independent finding R531](../audits/reviews/Yin_R_A0531_v1.md#finding) | Both choices of ambient group and the full argument, including the finite search, the uniform complexity bound and the stated external inputs. |

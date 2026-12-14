@@ -444,7 +444,7 @@ The finite presentation and obstruction for the opposite machine case are in C58
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-mixed-finite-graphs)
 
 ## Assessment history
 
@@ -477,3 +477,35 @@ The finite presentation and obstruction for the opposite machine case are in C58
 | dependency | [ES10](../literature/pdf/ES10--arxiv-v2.pdf#page=2) | Theorem 1 on amalgams over finite subgroups at the statement scope of C578. |
 | support | [Wad15](../literature/pdf/Wad15--arxiv-v2.pdf#page=8) | ArXiv v2, Proposition 4.4 and Lemma 4.7 for comparison with the coefficient in (3). |
 | support | [C559](Yin_C_A0559_v1.md#statement) | Finite multiplication table convention for the additional factor. |
+
+### Decision reviewed-mixed-finite-graphs
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T09:39 |
+| status | proved |
+| reason | The truncated algebra separates the required site configurations while preserving the edge kernels on cliques. The state models handle each fixed test before the cyclic extension. The two filtration comparisons then retain integral ranks with all the specified extra factors. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Soficity of both groups and all mixed products and additional factors with their indicated hypotheses in (1). |
+| argument | [Argument](#argument) | Whole proof including (1)–(10), the reductions, the two kernels and the cyclic extensions. |
+| dependency | [C586](Yin_C_A0586_v1.md#argument) | Sites, clique subgroups, loop maps, normal forms, the semidirect product, finite-index kernel and exact model in the halting case. |
+| dependency | [C585](Yin_C_A0585_v1.md#the-ambient-group-and-its-congruence-kernel) | Separating finite actions and three-adic representations of the congruence kernel. |
+| dependency | [C577](Yin_C_A0577_v1.md#argument) | Kernel graph calculation, action on coloring coordinates, matched edge images and finite permutation construction. |
+| dependency | [C557](Yin_C_A0557_v1.md#soficity-of-the-group-with-the-extra-letter) | Amenable triangular group actions and the [three-adic argument](Yin_C_A0557_v1.md#the-specified-acting-group). |
+| dependency | [C555](Yin_C_A0555_v1.md#passing-to-systems-on-torsion-free-groups) | Extension by finite groups and [unrestricted wreath products](Yin_C_A0555_v1.md#two-generators-suffice) with the infinite cyclic group. |
+| dependency | [C578](Yin_C_A0578_v1.md#filtrations-at-the-new-incidences) | Amalgams with a common action and comparison over the dyadic line. |
+| dependency | [C417](Yin_C_A0417_v1.md#conclusions) | Finite index, rank closedness at finite denominator and graph transfer of nullity groups. |
+| dependency | [C459](Yin_C_A0459_v1.md#statement) | Direct factor comparison with trivial amenable subgroup and sofic factors. |
+| dependency | [C460](Yin_C_A0460_v1.md#transfer-across-amalgamated-products) | Second transfer for a fixed subgroup with pure and mixed amalgams. |
+| dependency | [C476](Yin_C_A0476_v1.md#statement) | Marked rank convergence on every finite marking under the common sofic determinant bound. |
+| dependency | [C428](Yin_C_A0428_v1.md#actions-on-finite-dimensional-spaces) | Kernel detection with filtered rational representations, and [operations on (F)](Yin_C_A0428_v1.md#operations-on-the-representations). |
+| dependency | [C509](Yin_C_A0509_v1.md#statement) | Equation (1) for successive differences of section ranks in arbitrary infinite cyclic semidirect products. |
+| dependency | [JZ19](../audits/literature/JZ19/Yin_U001.md#torsion-free-p-adic-analytic-pro-p-groups) | Corollary 1.2(4) for the groups of matrices congruent to identity modulo three. |
+| dependency | [ES05](../audits/literature/ES05/Yin_U001.md#es05-u001) | Nonnegative omitted-zero integral logarithmic determinant for sofic groups. |
+| dependency | [ES10](../literature/pdf/ES10--arxiv-v2.pdf#page=2) | Theorem 1 on amalgams over finite subgroups at the statement scope of C578. |
+| support | [Wad15](../literature/pdf/Wad15--arxiv-v2.pdf#page=8) | ArXiv v2, Proposition 4.4 and Lemma 4.7 for comparison with the coefficient in (3). |
+| support | [C559](Yin_C_A0559_v1.md#statement) | Finite multiplication table convention for the additional factor. |
+| support | [Wad15 U001](../audits/literature/Wad15/Yin_U001.md#wad15-u001) | The two local corrections to Lemma 4.7 affect the comparison text only. The finite algebra calculation here is independent. |
+| review | [Independent finding R534](../audits/reviews/Yin_R_A0534_v1.md#finding) | The full proof under an exact finite coloring, including the graph reductions, shifted letters, the mixed rank argument, passage to all three-adic tables and the separate range of the sofic factor. |
