@@ -904,6 +904,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0391](Yin_R_F0391_v1.md#positive-mixed-whole-proof) | Independent review of the positive matched targets at a definite Wigner substitution | [v1](Yin_R_F0391_v1.md) |
 | [Yin_R_F0392](Yin_R_F0392_v3.md#c-f0121-v2-finding) | Independent proof reviews of the simplified affine semicircular determinant proofs (`v2`/`v3`/`v4`) and structural-obstruction ledger (`v1`/`v2`/`v3`) | [v1](Yin_R_F0392_v1.md), [v2](Yin_R_F0392_v2.md), [v3](Yin_R_F0392_v3.md) |
 | [Yin_R_F0393](Yin_R_F0393_v1.md#pauli-fiber-finding) | Independent whole-proof findings for the exact Pauli-fiber elimination and the 16/45 positive-reference gap | [v1](Yin_R_F0393_v1.md) |
+| [Yin_R_F0394](Yin_R_F0394_v1.md#finding) | Independent whole-proof review of conditional support-equals-spectrum for matrix-valued affine elliptic and semicircular pencils (Yin_C_F0391) | [v1](Yin_R_F0394_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
