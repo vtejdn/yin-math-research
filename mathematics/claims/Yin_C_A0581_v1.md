@@ -418,7 +418,7 @@ The arguments neither establish integral determinant class for arbitrary groups 
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-coset-sums)
 
 ## Assessment history
 
@@ -439,3 +439,23 @@ The arguments neither establish integral determinant class for arbitrary groups 
 | dependency | [C382 v8](Yin_C_A0382_v8.md#decision-reviewed-quotient-components) | First-column decomposition of affiliated operators, used in (12) and in reduction via finite-index abelian subgroups. |
 | support | [C382 v3](Yin_C_A0382_v3.md#decision-reviewed-opposite-root-descent) | Trivial cyclic intersections at opposite roots, checked again for (4). |
 | support | [C434](Yin_C_A0434_v1.md#decision-reviewed-rational-determinants) | The modular one-sided inverse input motivating the test of forward errors. |
+
+### Decision reviewed-coset-sums
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T08:22 |
+| status | proved |
+| reason | The simultaneous high spectral cuts have quadratically small overlap by the finite subgroup intersections. The tail iteration and coset orthogonality give the stated integrability and support conclusions, and both reductions of the inverse identities work with their specified carriers. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Affiliated sums, integrability, finite Fourier support, cyclic Schur expressions and the two modular tests including error powers. |
+| argument | [Argument](#argument) | Equations (1)–(12), all tail estimates, commensurate subgroups, Laurent reduction, compatible finite partitions and the forward product argument. |
+| dependency | [C373 v3](Yin_C_A0373_v3.md#decision-reviewed-subgroup-division-criterion) | Actual affiliated subgroup inclusions and support operations in the regular representations. |
+| dependency | [C382 v2](Yin_C_A0382_v2.md#decision-reviewed-tower-boundaries) | Finite-index matrix inclusions with an arbitrary finite-index subgroup. |
+| dependency | [C382 v8](Yin_C_A0382_v8.md#decision-reviewed-quotient-components) | First-column decomposition of affiliated operators, used in (12) and in reduction via finite-index abelian subgroups. |
+| support | [C382 v3](Yin_C_A0382_v3.md#decision-reviewed-opposite-root-descent) | Trivial cyclic intersections at opposite roots, checked again for (4). |
+| support | [C434](Yin_C_A0434_v1.md#decision-reviewed-rational-determinants) | The modular one-sided inverse input motivating the test of forward errors. |
+| dependency | [Hun74, II.2.1](../literature/pdf/Hun74.pdf#page=102) | Finitely generated abelian groups on printed p. 76 for the finite-index free subgroup and separation in the abelian quotient, as checked in R526. |
+| review | [Independent finding R526](../audits/reviews/Yin_R_A0526_v1.md#finding) | All finite sums, integrability conclusions, the cyclic application, modular reductions and powers of the error, including the abelian structure theorem checked in the review. |

@@ -249,7 +249,7 @@ This holds also for arbitrary \(H\) as in part 2 by restriction to the finite su
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-mixed-coloring-ranks)
 
 ## Assessment history
 
@@ -280,3 +280,32 @@ This holds also for arbitrary \(H\) as in part 2 by restriction to the finite su
 | dependency | [ES10](../literature/pdf/ES10--arxiv-v2.pdf#page=2) | Theorem 1 at the finite amenable edge, at the statement scope used in [C460](Yin_C_A0460_v1.md#where-the-convergence-hypotheses-hold). |
 | support | [AJS09](../literature/pdf/AJS09.pdf#page=4) | The equal-label product and the sum of squares in Theorems 4–5 on printed pp. 28–29, with the direct calculation in (2). |
 | support | [C575](Yin_C_A0575_v1.md#statement) | The two single-group conditions for the product question. |
+
+### Decision reviewed-mixed-coloring-ranks
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T08:22 |
+| status | proved |
+| reason | The loop count bounds cyclic exponents and the equal-word recursion avoids expansion in the free algebra. Odd reductions of each direct summand preserve the fixed subgroup and make the required mixed amalgams sofic. This proves the incidence comparison and the integral ranks on the specified mixed products. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | All word, length and detection assertions on unflagged inputs and all mixed products with the indicated additional factor on halting inputs. |
+| argument | [Argument](#argument) | Whole proof, including (1)–(4), the countable subgroup reductions, both kinds of edge and the mixed limit. |
+| dependency | [C576](Yin_C_A0576_v1.md#statement) | The actual marked group and finite quotient, edge bases, power normal forms and forced obstruction. |
+| dependency | [C577](Yin_C_A0577_v1.md#statement) | Exact model, sofic graphs and congruence kernels, edge descriptions and marked convergence. |
+| dependency | [C555](Yin_C_A0555_v1.md#passing-to-systems-on-torsion-free-groups) | Extension by the finite image of the congruence quotient. |
+| dependency | [C557](Yin_C_A0557_v1.md#passing-through-the-loops-with-direct-factors) | Filtrations for the full additive group and for the dyadic line, product graphs and [vertex representations](Yin_C_A0557_v1.md#integral-ranks-of-the-vertex-powers). |
+| dependency | [C558](Yin_C_A0558_v1.md#the-extra-rank-condition-in-the-halting-case) | Truncated word representations at size seven with independent diagonal blocks and the three-adic factor. |
+| dependency | [C417](Yin_C_A0417_v1.md#conclusions) | Finite indices, the action comparison and graph theorem including rank closedness at integral ranks. |
+| dependency | [C459](Yin_C_A0459_v1.md#statement) | Product comparison over a trivial amenable subgroup with exact sofic coefficient group. |
+| dependency | [C460](Yin_C_A0460_v1.md#transfer-across-amalgamated-products) | Fixed subgroup comparison with all pure and mixed finite amalgams. |
+| dependency | [C476](Yin_C_A0476_v1.md#statement) | Marked rank convergence on groups with the integral determinant bound. |
+| dependency | [C428](Yin_C_A0428_v1.md#actions-on-finite-dimensional-spaces) | The unipotent extension over the product with an extra factor. |
+| dependency | [JZ19](../audits/literature/JZ19/Yin_U001.md#torsion-free-p-adic-analytic-pro-p-groups) | Corollary 1.2(4) on the groups of matrices congruent to the identity modulo three. |
+| dependency | [ES05](../audits/literature/ES05/Yin_U001.md#es05-u001) | Integral determinant bound on sofic groups. |
+| dependency | [ES10](../literature/pdf/ES10--arxiv-v2.pdf#page=2) | Theorem 1 at the finite amenable edge, at the statement scope used in [C460](Yin_C_A0460_v1.md#where-the-convergence-hypotheses-hold). |
+| support | [AJS09](../literature/pdf/AJS09.pdf#page=4) | The equal-label product and the sum of squares in Theorems 4–5 on printed pp. 28–29, with the direct calculation in (2). |
+| support | [C575](Yin_C_A0575_v1.md#statement) | The two single-group conditions for the product question. |
+| review | [Independent finding R523](../audits/reviews/Yin_R_A0523_v1.md#finding) | The full proof at its conditional scopes, including the uniform exponent, finite intersections of conjugates, rank limits and the extra matrix group. |

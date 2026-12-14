@@ -250,7 +250,7 @@ This proves sufficiency without requiring the chosen quotients or their approxim
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-padded-amalgams)
 
 ## Assessment history
 
@@ -276,3 +276,27 @@ This proves sufficiency without requiring the chosen quotients or their approxim
 | dependency | [C558](Yin_C_A0558_v1.md#two-generators-preserving-the-rank-condition) | Integral ranks on powers with the extra factors of (3) under two successive unrestricted wreath products. |
 | support | [C562](Yin_C_A0562_v1.md#the-regular-traces-on-the-two-generator-groups) | Infinite lists and the earlier overlap test. |
 | support | [Dar15](../literature/pdf/Dar15.pdf#page=5) | arXiv v1, Theorem 1 and Corollary 1 on p. 3, construction on p. 5 and Lemmas 2–4 on pp. 6–7, for comparison with the unmodified countable embedding. |
+
+### Decision reviewed-padded-amalgams
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T08:22 |
+| status | proved |
+| reason | The common cyclic powers can be transferred without increasing word length. At distant positions all nonzero powers are detected even after projection to a row. The time bound on the remaining records and the finite amalgam comparisons prove the word and mixed rank assertions. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | All input hypotheses, uniform algorithms, embeddings, order tests, soficity, determinant bounds and mixed ranks. |
+| argument | [Argument](#argument) | Whole proof including (1)–(5), the restriction to completed records and both directions of the common order criterion. |
+| dependency | [Normal form](Yin_C_A0377_v3.md#normal-form-source) | Amalgam injections and reduced words over the specified cyclic subgroup. |
+| dependency | [Tree action](Yin_C_A0377_v5.md#the-algebraic-finite-graph-interfaces-and-their-applicability) | Torsion in finite subamalgams. |
+| dependency | [C555](Yin_C_A0555_v1.md#two-generators-suffice) | Shift convention, the commutator calculation and soficity through unrestricted products and shifts. |
+| dependency | [ES10](../literature/pdf/ES10--arxiv-v2.pdf#page=2) | Theorem 1 for two sofic factors over an amenable subgroup, applied successively to finite or infinite cyclic identifications. |
+| dependency | [ES05](../audits/literature/ES05/Yin_U001.md#es05-u001) | Theorem 5 for the integral determinant bound on sofic groups. |
+| dependency | [C459](Yin_C_A0459_v1.md#statement) | Equality of the filtrations in (2) with the remaining product as the coefficient group. |
+| dependency | [C417](Yin_C_A0417_v1.md#conclusions) | Part 2 with rank-closed edges and formula (5) for nullity groups. |
+| dependency | [C558](Yin_C_A0558_v1.md#two-generators-preserving-the-rank-condition) | Integral ranks on powers with the extra factors of (3) under two successive unrestricted wreath products. |
+| support | [C562](Yin_C_A0562_v1.md#the-regular-traces-on-the-two-generator-groups) | Infinite lists and the earlier overlap test. |
+| support | [Dar15](../literature/pdf/Dar15.pdf#page=5) | arXiv v1, Theorem 1 and Corollary 1 on p. 3, construction on p. 5 and Lemmas 2–4 on pp. 6–7, for comparison with the unmodified countable embedding. |
+| review | [Independent finding R524](../audits/reviews/Yin_R_A0524_v1.md#finding) | Entire construction, including the projection to a single row, precise common-order criterion and all input hypotheses for the simultaneous estimates. |
