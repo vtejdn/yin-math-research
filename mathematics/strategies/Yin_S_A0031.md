@@ -89,3 +89,8 @@ The [orbit count of C626](../claims/Yin_C_A0626_v1.md#decision-reviewed-period-d
 Only the common divisors of its finite periods and the denominators of the rational direction need a bound.
 The [example with two different primes](../claims/Yin_C_A0626_v1.md#an-example-with-unbounded-periods-and-dyadic-denominators) satisfies this condition even though the earlier period and tower conditions fail in the indicated order.
 It remains to treat common divisors of unbounded size when the orbit count of stable factors vanishes.
+
+The [ordered subquotient argument of C627](../claims/Yin_C_A0627_v1.md#decision-reviewed-ordered-subquotients) covers one such case by keeping the positive words before projecting to the right group.
+It allows convex extensions and directed unions to alternate, with finite index allowed as well.
+The class includes all bi-orders on metabelian groups and the specified groups with a nilpotent normal subgroup.
+For stabilizers containing a free group, test whether the common divisors can be bounded separately on the finitely generated subgroups used at each power.

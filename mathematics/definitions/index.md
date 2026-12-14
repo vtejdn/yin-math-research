@@ -431,6 +431,7 @@ The [local condition of C623 v2](../claims/Yin_C_A0623_v2.md#statement) tests th
 The [convex hull in C624](../claims/Yin_C_A0624_v1.md#statement) is taken in the original ordered quotient before removing the degrees inside each site.
 The [tower of C625](../claims/Yin_C_A0625_v1.md#statement) requires normality only in the next convex subgroup and uses unions at limits.
 The [period condition of C626](../claims/Yin_C_A0626_v1.md#statement) uses the least finite periods of elements of the kernel under individual elements of the upper subgroup of a jump.
+The [ordered subquotients of C627](../claims/Yin_C_A0627_v1.md#statement) carry support bounds inherited from the ambient ordered group before either taking a subgroup or projecting.
 
 ### Sparse complexes and formal matrix localization
 

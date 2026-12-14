@@ -350,7 +350,7 @@ The comparison concerns the hypotheses yielding the first coefficient bound, wit
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-ordered-subquotients)
 
 ## Assessment history
 
@@ -375,3 +375,27 @@ The comparison concerns the hypotheses yielding the first coefficient bound, wit
 | dependency | [C568](Yin_C_A0568_v1.md#equivariant-quotients-of-the-kernel) | Jump restrictions, coefficient approximation and finite extensions. |
 | dependency | [C567](Yin_C_A0567_v1.md#statement) | Rank and arithmetic bounds. |
 | dependency | [C626](Yin_C_A0626_v1.md#statement) | Other alternatives and the [group and order in the example](Yin_C_A0626_v1.md#an-example-with-unbounded-periods-and-dyadic-denominators). |
+
+### Decision reviewed-ordered-subquotients
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T16:40 |
+| status | proved |
+| reason | The finite graph argument keeps the positive word bound under restriction to convex and finite-index subgroups. Passing to ordered subquotients allows directed unions to alternate with convex extensions. A finite tower obtained from the ranks of the images proves the nilpotent normal subgroup criterion. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Matrix implication (2) for the class and subquotients specified, nilpotent normal subgroup criterion, metabelian orders, regular bounds (3)–(4) including the countable, subgroup, quotient and finite extension provisions. |
+| argument | [Argument](#argument) | Whole proof including (5)–(8), closure operations, convex subgroups by rank, regular determinant and the action with unbounded common divisors. |
+| dependency | [C623 v2](Yin_C_A0623_v2.md#statement) | Matrix implication for the initial local order condition. |
+| dependency | [C622](Yin_C_A0622_v1.md#paths-between-two-classes) | Finitely many strict itineraries and the two support properties used with C623 v2. |
+| dependency | [C621 v2](Yin_C_A0621_v2.md#series-operations) | Crossed series operations, first coefficient on products and geometric inversion. |
+| dependency | [C625](Yin_C_A0625_v1.md#passing-through-the-tower) | Regrouping over convex normal subgroups and use of the fixed matrices before positivity. |
+| dependency | [C525](Yin_C_A0525_v1.md#finitely-many-jumps) | Ordered jumps, conjugation and real quotients. |
+| dependency | [C624](Yin_C_A0624_v1.md#testing-one-power) | Coefficient matrix inequality and weights, fixed matrix identity (6), full supports (7) and the signed orbit sum. |
+| dependency | [C568](Yin_C_A0568_v1.md#equivariant-quotients-of-the-kernel) | Jump restrictions, coefficient approximation and finite extensions. |
+| dependency | [C567](Yin_C_A0567_v1.md#statement) | Rank and arithmetic bounds. |
+| dependency | [C626](Yin_C_A0626_v1.md#statement) | Other alternatives and the [group and order in the example](Yin_C_A0626_v1.md#an-example-with-unbounded-periods-and-dyadic-denominators). |
+| support | [C568 jump restriction](Yin_C_A0568_v1.md#from-the-count-to-the-logarithm) | Final paragraph immediately before the equivariant quotient section, for inheritance of the stabilizer condition. |
+| review | [Independent finding R578](../audits/reviews/Yin_R_A0578_v1.md#finding) | Whole proof of (1)–(8), including the subquotient quantifiers, finite-index substitution, convex tower, group-ring applications and example, with the jump restriction paragraph of C568 identified in the finding. |
