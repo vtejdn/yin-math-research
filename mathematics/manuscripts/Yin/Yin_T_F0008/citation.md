@@ -116,7 +116,6 @@ Source evidence: [CKMYZ26-U001](../../../audits/literature/CKMYZ26/Yin_U001.md#v
 | TeX use | Citation locator | Application and boundary |
 | --- | --- | --- |
 | `paper/sections/spectral.tex`, Brown-measure definition paragraph | `\cite[Theorem 1.3]{CKMYZ26}` | Records equality of the support of the Brown measure and the spectrum for scalar noncommutative polynomials in free semicircular variables; no such equality is assumed or proved for general matrix-coefficient pencils. |
-| `paper/sections/spectral.tex`, Brown-measure definition paragraph | `\cite[Theorem 5.2]{CKMYZ26}` | Identifies the linear-pencil criterion through which the source proves that equality; its irreducibility and no-intertwiner hypotheses are not verified here. |
 | `paper/sections/spectral.tex`, comparison after `eq:potential-derivatives` | `\cite[Theorem 1.5, Lemma 5.8 and Section 7]{CKMYZ26}` | Compares the source's Dyson-equation algorithm for admissible affine linearizations with the optimizer-based derivative formulas; no algorithmic convergence claim is imported. |
 
 ## `DG24`
