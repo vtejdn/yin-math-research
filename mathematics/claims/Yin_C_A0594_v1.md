@@ -293,7 +293,7 @@ The finite-conjugacy assumption of C592 was used there to obtain the character i
 
 ## Current assessment
 
-[Selected decision](#decision-abelian-normal-subgroup)
+[Selected decision](#decision-reviewed-arbitrary-action)
 
 ## Assessment history
 
@@ -316,3 +316,24 @@ The finite-conjugacy assumption of C592 was used there to obtain the character i
 | dependency | [C373 v3](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Affiliated embeddings under group inclusions and preservation of ranks and logarithms. |
 | dependency | [C559](Yin_C_A0559_v1.md#polynomial-tests-for-the-two-assertions) | The determinant bound on a product with a sofic group. |
 | dependency | [HS07](../audits/literature/HS07/Yin_U001.md#affiliated-logarithms) | Logarithmic ring and multiplicativity for the lower block triangular lift. |
+
+### Decision reviewed-arbitrary-action
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T11:07 |
+| status | proved |
+| reason | The two averages preserve the row obstruction without requiring the finite subgroup to be normal. Applying it on the divided character component removes the finite conjugacy hypothesis for the abelian conclusions. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Injectivity under the abelian hypothesis and exclusion of a Prüfer square, the modular comparison, the fibre and support conclusions, and (1) with its stated locally finite hypotheses. |
+| argument | [Argument](#argument) | Whole proof including the two finite averages, matrix orientation, characteristic-zero lift, existence of the abelian subgroup and character division. |
+| dependency | [C592](Yin_C_A0592_v1.md#finite-character-values-and-division) | Finite cyclotomic bases, changes of level and powers of the uniformizer. |
+| dependency | [C592 character sums](Yin_C_A0592_v1.md#from-character-values-to-coefficient-sums) | The deductions from its (4) through the finite residual, the divisible subgroup, the support bound, injectivity and modular comparison. |
+| dependency | [C591 v2](Yin_C_A0591_v2.md#decision-reviewed-forest-selection) | The weak isomorphism comparison (3), the infinite-order differences, the augmentation calculation (9) and the sofic projection. |
+| dependency | [C587](Yin_C_A0587_v1.md#decision-reviewed-completed-ring-evaluations) | Evaluation, normalization and division by powers of a prime. |
+| dependency | [C373 v3](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Affiliated embeddings under group inclusions and preservation of ranks and logarithms. |
+| dependency | [C559](Yin_C_A0559_v1.md#polynomial-tests-for-the-two-assertions) | The determinant bound on a product with a sofic group. |
+| dependency | [HS07](../audits/literature/HS07/Yin_U001.md#affiliated-logarithms) | Logarithmic ring and multiplicativity for the lower block triangular lift. |
+| review | [Independent finding R542](../audits/reviews/Yin_R_A0542_v1.md#finding) | The full statement and proof, including (1) for the indicated locally finite subgroup, the hypotheses of the character argument and the support conclusions. |

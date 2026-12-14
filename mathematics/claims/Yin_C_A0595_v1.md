@@ -296,7 +296,7 @@ No argument here rules out all such growth for a general locally finite \(p\)-gr
 
 ## Current assessment
 
-[Selected decision](#decision-finite-subgroup-tests)
+[Selected decision](#decision-reviewed-finite-lattices)
 
 ## Assessment history
 
@@ -319,3 +319,25 @@ No argument here rules out all such growth for a general locally finite \(p\)-gr
 | dependency | [C441](Yin_C_A0441_v1.md#one-finitely-generated-stabilizer) | Finite generation of a finite-index subgroup. |
 | support | [Hun74, II.5.3–4](../literature/pdf/Hun74.pdf#page=119) | Finite p-groups and the centre calculation, pp. 93–94. |
 | support | [Hun74, IX.5.8](../literature/pdf/Hun74.pdf#page=480) | Maschke's theorem and the regular trace calculation on p. 454. The projection and trace arguments are given here. |
+
+### Decision reviewed-finite-lattices
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T11:07 |
+| status | proved |
+| reason | The rational idempotent and the equation on consecutive lattices bound the denominators of every product. The quotient and subgroup estimates recover the coefficients under the two hypotheses on the largest subgroup. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Existence of the locally finite subgroup, the two injectivity criteria, modular comparison, fibre assertions and the tests (1)–(3). |
+| argument | [Argument](#argument) | Whole proof including rationality of the idempotent, construction of the row in (6), characteristic polynomials, projected traces and passage to the group. |
+| dependency | [C594](Yin_C_A0594_v1.md#a-matrix-obstruction) | Its (1) for a locally finite normal locally p-indicable subgroup containing the specified subgroups in the sofic radical. |
+| dependency | [C592](Yin_C_A0592_v1.md#finite-character-values-and-division) | Cyclotomic rings, transitions, separation and valuations. |
+| dependency | [C592 coefficient recovery](Yin_C_A0592_v1.md#from-character-values-to-coefficient-sums) | Cyclic polynomial calculation, descent on the abelian subgroup, injectivity and modular consequences. |
+| dependency | [C587](Yin_C_A0587_v1.md#decision-reviewed-completed-ring-evaluations) | The evaluation map and division by a prime after subtracting a truncation. |
+| dependency | [C441](Yin_C_A0441_v1.md#one-finitely-generated-stabilizer) | Finite generation of a finite-index subgroup. |
+| support | [Hun74, II.5.3–4](../literature/pdf/Hun74.pdf#page=119) | Finite p-groups and the centre calculation, pp. 93–94. |
+| support | [Hun74, IX.5.8](../literature/pdf/Hun74.pdf#page=480) | Maschke's theorem and the regular trace calculation on p. 454. The projection and trace arguments are given here. |
+| support | [DW13](../literature/pdf/DW13--arxiv-v3.pdf#page=31) | ArXiv v3, Corollaries 3.20–3.21, for comparison with the coset calculation in C441 as checked in R543. |
+| review | [Independent finding R543](../audits/reviews/Yin_R_A0543_v1.md#finding) | The entire proof of (1)–(3), recovery over finite quotients and subgroups of finite index, and both cases of injectivity. |

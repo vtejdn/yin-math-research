@@ -422,7 +422,7 @@ Together with rationality under \(D(G)\), this gives the stated finite-support c
 
 ## Current assessment
 
-[Selected decision](#decision-character-tests)
+[Selected decision](#decision-reviewed-finite-orbits)
 
 ## Assessment history
 
@@ -445,3 +445,24 @@ Together with rationality under \(D(G)\), this gives the stated finite-support c
 | dependency | [C559](Yin_C_A0559_v1.md#polynomial-tests-for-the-two-assertions) | Passage of the determinant bound to a product with a sofic group. |
 | dependency | [HS07](../audits/literature/HS07/Yin_U001.md#affiliated-logarithms) | Logarithmic ring and multiplicativity for the block pivots in (2). |
 | dependency | [Hun74](../audits/literature/Hun74/Yin_U003.md#proof-audit) | IV.3.9, pp. 195–196, for extension to an abelian overgroup of a character with divisible target. |
+
+### Decision reviewed-finite-orbits
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T11:07 |
+| status | proved |
+| reason | Commuting the differences through the pivot makes a power divisible by the prime. Division on the character component and interpolation then give the claimed identities. The descent to the divisible subgroup and the finite support comparison give the injectivity criterion. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Injectivity with the finite conjugacy hypothesis and no pair of independent Prüfer groups, comparison at the indicated primes, coefficient sums in (1), the support conditions on both subgroups and the single-group test (2). |
+| argument | [Argument](#argument) | Whole argument including the finite normal subgroup, central projection, finite-index restriction, interpolation, character calculations and descent to the divisible subgroup. |
+| dependency | [C591 v2](Yin_C_A0591_v2.md#decision-reviewed-forest-selection) | The single-group inequality (2), normalized border, infinite-order differences, augmentation calculation (9) and the sofic projection. |
+| dependency | [C587](Yin_C_A0587_v1.md#decision-reviewed-completed-ring-evaluations) | Evaluation, normalization, block formulas, division by a prime and the bordered rank comparison. |
+| dependency | [C582](Yin_C_A0582_v1.md#decision-reviewed-rank-closure-coefficients) | Finite-index matrix representation, rationality and the comparison at composite moduli. |
+| dependency | [C373 v3](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Affiliated embeddings and preservation of ranks and logarithms under subgroup inclusions. |
+| dependency | [C559](Yin_C_A0559_v1.md#polynomial-tests-for-the-two-assertions) | Passage of the determinant bound to a product with a sofic group. |
+| dependency | [HS07](../audits/literature/HS07/Yin_U001.md#affiliated-logarithms) | Logarithmic ring and multiplicativity for the block pivots in (2). |
+| dependency | [Hun74](../audits/literature/Hun74/Yin_U003.md#proof-audit) | IV.3.9, pp. 195–196, for extension to an abelian overgroup of a character with divisible target. |
+| review | [Independent finding R540](../audits/reviews/Yin_R_A0540_v1.md#finding) | Full proof including the single-group test, the hypotheses on powers, all character and support comparisons and the two modular consequences. |

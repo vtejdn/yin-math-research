@@ -397,6 +397,10 @@ The [two-generator subgroup of C589](../claims/Yin_C_A0589_v1.md#a-finite-cyclic
 The [short word test of C590](../claims/Yin_C_A0590_v1.md#the-two-visible-letters-on-short-words) uses the two adjacent occupied positions of its marking.
 The [ideal in C591 v2](../claims/Yin_C_A0591_v2.md#a-bound-for-one-group) consists of the residues of the kernel of the evaluation map in C587.
 A [locally \(p\)-indicable group in C591 v2](../claims/Yin_C_A0591_v2.md#residues-and-the-evaluation-map) requires a quotient of order \(p\) for each nontrivial finitely generated subgroup.
+The [finite residual in C592](../claims/Yin_C_A0592_v1.md#statement) is the intersection of kernels of all homomorphisms of the subgroup to finite groups.
+The [two costs in C593](../claims/Yin_C_A0593_v1.md#statement) use successive projections for the entire power and one angle for each split, respectively.
+The [denominator test in C595](../claims/Yin_C_A0595_v1.md#tests-at-finite-precision) uses a fixed power of the prime for all products within one truncation.
+The [extra coefficient in C596](../claims/Yin_C_A0596_v1.md#statement) generates a larger algebra before taking the actual regular closure.
 
 ### Sparse complexes and formal matrix localization
 

@@ -350,7 +350,7 @@ This excludes the example in (3) from \(R_{\mathbb Q}(G)\).
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-power-angles)
 
 ## Assessment history
 
@@ -373,3 +373,25 @@ This excludes the example in (3) from \(R_{\mathbb Q}(G)\).
 | dependency | [C466](Yin_C_A0466_v1.md#a-rational-logarithm-approximation) | Finite polynomial trace tests for nonnegativity of the omitted-zero integral under marked convergence. |
 | support | [C565](Yin_C_A0565_v1.md#a-corresponding-formula-for-powers) | The invariant corner to which the error estimate in (1) applies. |
 | support | [Robinson, Theorem 2, checked passage](#a-finite-shift-with-a-prescribed-delay) | Attribution of the unitary dilation in (4), verified directly here for the finite weighted shift. |
+
+### Decision reviewed-power-angles
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T11:07 |
+| status | proved |
+| reason | The range restrictions give the exact sum. Balanced splitting supplies the sufficient estimate. Rational blocks on disjoint projections give both examples with the specified angles and trace, and the argument for the actual regular closure excludes the divergent one there. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | The power comparisons, group consequence, equivalence for every nondecreasing upper bound, quantitative divergence and converse separation. |
+| argument | [Argument](#argument) | Support factorizations, balanced splitting, finite shifts, rational matrix units, choice of widths and exclusion from the actual closure. |
+| dependency | [FK52](../audits/literature/FK52/Yin_U001.md#bounded-multiplicativity-and-the-finite-tracial-adaptation) | Ordinary bounded multiplicativity with inherited traces on isometrically identified support corners, including zero determinant. |
+| dependency | [C516](Yin_C_A0516_v1.md#scalar-and-matrix-logarithms) | Matrix supports and kernel projections given by finite regular operations. |
+| dependency | [C563](Yin_C_A0563_v1.md#decision-reviewed-sampling-sections) | Power and integral section comparison for actual rational regular expressions and promotion of superlinear losses to a single divergent integral matrix, including the torsion-free case. |
+| dependency | [C482](Yin_C_A0482_v1.md#representing-the-coordinates-and-the-diagonal-operations) | The one-bit rational matrix units and their traces, used on separate lamp sites. |
+| dependency | [C466](Yin_C_A0466_v1.md#a-rational-logarithm-approximation) | Finite polynomial trace tests for nonnegativity of the omitted-zero integral under marked convergence. |
+| support | [C565](Yin_C_A0565_v1.md#a-corresponding-formula-for-powers) | The invariant corner to which the error estimate in (1) applies. |
+| support | [Robinson, Theorem 2, checked passage](#a-finite-shift-with-a-prescribed-delay) | Attribution of the unitary dilation in (4), verified directly here for the finite weighted shift. |
+| support | [Rob18](../literature/pdf/Rob18.pdf#page=2) | Theorem 2 with Theorem 0, as checked for the finite dilation. |
+| review | [Independent finding R541](../audits/reviews/Yin_R_A0541_v1.md#finding) | All of (1)–(3), both examples, regular closures and the distinction between an envelope and an individual sequence of losses. |

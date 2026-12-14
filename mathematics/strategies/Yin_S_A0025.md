@@ -139,3 +139,9 @@ The [first version](../audits/reviews/Yin_R_A0538_v1.md#the-missing-implication)
 An obstruction to reduction for a single group must therefore contend with products of differences on independent coordinates.
 Test which of these comparisons can be implemented in the same group.
 For the original finiteness question, a negative logarithm on one of the finite powers still requires a separate amplification to give an infinite loss.
+
+The [character tests in C592](../claims/Yin_C_A0592_v1.md#decision-reviewed-finite-orbits) further restrict the coefficients on the finite residual of the remaining normal subgroup under the finite conjugacy hypothesis.
+The [matrix obstruction of C594](../claims/Yin_C_A0594_v1.md#decision-reviewed-arbitrary-action) works even for nonnormal finite subgroups of a locally finite normal subgroup and requires no orbit bound.
+In the [finite lattices of C595](../claims/Yin_C_A0595_v1.md#decision-reviewed-finite-lattices) the denominator loss for a subgroup character depends only on the index.
+For a rational expression the support at a given precision also has a growth bound from the finite lists in that expression.
+Test whether this prevents vanishing of every character sum on a product of two Prüfer groups.

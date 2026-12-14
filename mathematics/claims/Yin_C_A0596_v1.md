@@ -581,7 +581,7 @@ This contradicts (2) for the constructed \(U\), proving the stated exclusion.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-central-variable)
 
 ## Assessment history
 
@@ -606,3 +606,27 @@ This contradicts (2) for the constructed \(U\), proving the stated exclusion.
 | dependency | [C516](Yin_C_A0516_v1.md#a-single-graph-for-both-tails) | Finite graph comparisons giving both logarithmic parts on the actual regular closure of the bounded base algebra. |
 | dependency | [C511, integration](Yin_C_A0511_v1.md#the-faithful-representation-and-the-logarithmic-sums) | Integration over the independent circle and the countable weighted finite singular-value lists in (5). |
 | support | [C565](Yin_C_A0565_v1.md#two-nilpotent-blocks-with-one-longer-chain) | Comparison with its perturbation and a fixed power having exceptionally small positive singular values in a noncanonical representation. |
+
+### Decision reviewed-central-variable
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T11:07 |
+| status | proved |
+| reason | Rank preservation is imposed before the final choice of the perturbations. The resulting block weights control each of the base tests and the angular envelope while the power losses and the central integral diverge. The coefficient is still outside the actual regular closure of the algebraic group ring. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | All assertions (1)–(6), the extra coefficient, both closures and the distinction from a finite group-ring expression. |
+| argument | [Argument](#argument) | Whole argument including rational rank preservation, power and pencil perturbations, choices of dimensions and weights, the trace on all base tests, and the cyclic enlargement for initial zero costs. |
+| dependency | [C593, power costs](Yin_C_A0593_v1.md#the-cost-at-a-single-split) | Factoring through the two support restrictions to estimate the angular cost in (12), and the sufficient summability implication. |
+| dependency | [C593, shift](Yin_C_A0593_v1.md#a-finite-shift-with-a-prescribed-delay) | Earlier shift and parameters for the comparison (6). |
+| dependency | [C593, group coordinates](Yin_C_A0593_v1.md#putting-all-the-shifts-in-one-group-algebra-with-summable-coefficients) | Rational matrix units and their traces, and the weights for (6). |
+| dependency | [C511, finite tests](Yin_C_A0511_v1.md#preserving-a-finite-list-of-base-ranks) | Algebraic triangular coefficient form, rectangular substitutions and persistence of the kernel ranks under the perturbations in (8). |
+| dependency | [GGOW20](../audits/literature/GGOW20/Yin_U001.md#ggow20-u001) | Theorem 1.4 for full-rank substitutions of the completed homogeneous pencils in the finite-test argument. |
+| dependency | [Weak Nullstellensatz](../audits/literature/The26b/Yin_U002.md#residue-fields-of-finite-type-algebras) | Algebraic choices in the triangular coefficient forms in C511. |
+| dependency | [C516](Yin_C_A0516_v1.md#a-single-graph-for-both-tails) | Finite graph comparisons giving both logarithmic parts on the actual regular closure of the bounded base algebra. |
+| dependency | [C511, integration](Yin_C_A0511_v1.md#the-faithful-representation-and-the-logarithmic-sums) | Integration over the independent circle and the countable weighted finite singular-value lists in (5). |
+| support | [C565](Yin_C_A0565_v1.md#two-nilpotent-blocks-with-one-longer-chain) | Comparison with its perturbation and a fixed power having exceptionally small positive singular values in a noncanonical representation. |
+| support | [FK86](../literature/pdf/FK86.pdf#page=7) | Propositions 2.2 and 2.4 for comparison with the finite-dimensional singular-value formula in (11), checked in R544. |
+| review | [Independent finding R544](../audits/reviews/Yin_R_A0544_v1.md#finding) | Complete proof of (1)–(6), including the rank argument, choices of parameters, approximation in two topologies, base algebra and its closure, the pencil and its injective completion. |
