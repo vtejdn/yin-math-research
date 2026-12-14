@@ -79,3 +79,8 @@ The [choice of direction in C624](../claims/Yin_C_A0624_v1.md#decision-reviewed-
 For this it suffices that every finitely generated subgroup of the convex hull of the jump stabilizer meet the upper group of the jump in degrees separated by integer characters.
 This criterion imposes no order condition on the right group.
 Test whether one can first descend through a quotient of the right group and then choose a direction for the remaining coefficients.
+
+The [limiting weight in C625](../claims/Yin_C_A0625_v1.md#decision-reviewed-ordered-quotients) works simultaneously for the inner tests arising at every power.
+It gives the inequality when the criterion of C624 holds on a convex subgroup and the remaining tower satisfies the local order hypothesis at its successive quotients.
+This includes the [central extension with a shift](../claims/Yin_C_A0625_v1.md#a-central-extension-and-a-shift).
+A separate question is how much of the action of the normalizer is needed in the period hypothesis of C568.

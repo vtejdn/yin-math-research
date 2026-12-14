@@ -294,7 +294,7 @@ These comparisons concern the stated hypotheses for this order only.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-ordered-quotients)
 
 ## Assessment history
 
@@ -318,3 +318,25 @@ These comparisons concern the stated hypotheses for this order only.
 | dependency | [C568](Yin_C_A0568_v1.md#equivariant-quotients-of-the-kernel) | Restricting the jump and its stabilizer, approximating the kernel and finite extensions. |
 | support | [C620](Yin_C_A0620_v1.md#one-denominator-for-all-powers) | Finite determinant formula underlying (4) via C624. |
 | support | [C621 v2](Yin_C_A0621_v2.md#the-need-for-a-condition-on-units) | The unit condition used inside C623 v2. |
+
+### Decision reviewed-ordered-quotients
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T16:11 |
+| status | proved |
+| reason | Normalized simple class counts are bounded pointwise by the finite divisors. A single subsequential limit on the countable division subring gives positivity at the starting subgroup and retains the determinant values for all powers. The support properties allow passage through the tower. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Conditions (1)–(2), both inequalities (3), the countable stabilizer variant, restriction, equivariant quotients and finite extensions. |
+| argument | [Argument](#argument) | Whole proof including (4)–(9), the limit on the countable division subring, the series subrings, tower induction and the example. |
+| dependency | [C624](Yin_C_A0624_v1.md#one-coefficient-stage) | The cyclic stage and discrete calculation, the fixed list and power identity (4)–(6) there, support control (7), finite itineraries, choice of direction, final summation and the example. |
+| dependency | [C572](Yin_C_A0572_v1.md#multiplicities-measured-at-a-fixed-cyclic-subgroup) | Compatibility and the detection assertion (5)–(7) for the boundedness of normalized weights. |
+| dependency | [C622](Yin_C_A0622_v1.md#statement) | All three support properties over the ordered right group. |
+| dependency | [C623 v2](Yin_C_A0623_v2.md#statement) | Matrix implication (3) applied at each successor, grouping of series and the cyclic Laurent class calculation. |
+| dependency | [C567](Yin_C_A0567_v1.md#series-ranks-and-positive-letters) | Series conventions, actual division rings and residue ranks. |
+| dependency | [C568](Yin_C_A0568_v1.md#equivariant-quotients-of-the-kernel) | Restricting the jump and its stabilizer, approximating the kernel and finite extensions. |
+| support | [C620](Yin_C_A0620_v1.md#one-denominator-for-all-powers) | Finite determinant formula underlying (4) via C624. |
+| support | [C621 v2](Yin_C_A0621_v2.md#the-need-for-a-condition-on-units) | The unit condition used inside C623 v2. |
+| review | [Independent finding R576](../audits/reviews/Yin_R_A0576_v1.md#finding) | Whole proof of (1)–(9), including the common weight, restricted rings, induction at successors and limits, individual stabilizers, subgroups, equivariant quotients, finite extensions and the example for the indicated order. |
