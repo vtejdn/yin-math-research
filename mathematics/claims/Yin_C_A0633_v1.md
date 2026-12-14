@@ -1,0 +1,145 @@
+---
+author: Yin
+---
+
+# Which central relations remain after adding integer characters
+
+The main researcher for Yin developed this argument on 14 December 2026 UTC for [A0006](../tasks/Yin_T_A0006_v2.md#contract) and [S31](../strategies/Yin_S_A0031.md#finite-matrices-over-the-right-group).
+The [decomposition in C632](Yin_C_A0632_v1.md#statement) lifts one part of a cocycle and obtains the other from an ordered image.
+We propose an exact test for the auxiliary central extensions used there.
+Only commutators over finitely generated subgroups of the kernel of the map to the ordered image enter the test.
+
+## Statement
+
+Let \(Z\) be a central convex subgroup in a bi-ordered group \(B\), with quotient \(Q=B/Z\).
+Use \(Z\) additively.
+For every convex jump \(J<H\le Z\) fix the map \(\chi_H:H\to H/J\subseteq\mathbb R\) and a set \(\mathcal S_H\) of positive integers containing one.
+For a subgroup \(E\le Z\) impose the following condition at every such jump.
+The homomorphisms \(\rho:\chi_H(E\cap H)\to\mathbb Q\) satisfying
+\[
+           \sup_{u\in\chi_H(E\cap H),\ s\in\mathcal S_H}
+                       \gcd(\operatorname{den}(\rho(u)),s)<\infty    \tag{1}
+\]
+must separate points.
+We say that \(E\) satisfies (1) when this holds at all the indicated jumps.
+The denominator is positive and reduced, with \(\operatorname{den}(0)=1\).
+
+Fix a normal subgroup \(N\trianglelefteq Q\).
+Choose a free presentation \(p:F\to Q\) with kernel \(R\) and lift \(p\) to \(h:F\to B\) using the free generators.
+Write
+\[
+ \begin{split}
+   L&=R/[F,R],\qquad
+   I=\bigcap_{\xi\in\operatorname{Hom}(L,\mathbb Z)}\ker\xi,\\
+   L_D&=\operatorname{image}\bigl(R\cap[p^{-1}D,p^{-1}D]\to L\bigr),\\
+   E_D&=\kappa(I\cap L_D)\le Z ,
+ \end{split}                                                         \tag{2}
+\]
+where \(\kappa:L\to Z\) is induced by \(h|_R\), since \(Z\) is central.
+These are definitions from the chosen presentation, without any finiteness assumption on \(L\).
+The proposed assertion is that the following are equivalent.
+
+1. For every finitely generated subgroup \(D\le N\), the subgroup \(E_D\) satisfies (1).
+2. There exists a central extension \(A\to U\to Q\), with kernel \(A\) separated by integer characters, such that in
+   \[
+                         B^+=B\times_Q U
+   \]
+   every finitely generated subgroup \(\Delta\) mapping into \(N\) has \(\Delta\cap Z\) satisfying (1).
+   Here \(Z\) is included by \(z\mapsto(z,1)\).
+3. The second assertion holds with the extra requirement that any one prescribed finite table in \(B\) can be lifted to \(B^+\) keeping all its specified word identities and making the \(U\)-coordinate of every listed word over the identity of \(Q\) trivial.
+   The auxiliary central extension is allowed to depend on the table.
+
+In particular the first condition is independent of the free presentation and the choices of lifts.
+Full lifting of the central cocycle as in [C631 (1)](Yin_C_A0631_v1.md#statement) for some section is equivalent to \(\kappa(I)=0\).
+For (1) on the \(E_D\) one only tests the indicated intersections and need not obtain zero.
+
+### Application to the determinant
+
+Take any extension \(1\to K\to G\xrightarrow{\pi}B\to1\) with \(K\) torsion-free abelian.
+Let \(\mathcal S_H\) be the actual least finite periods of elements of \(K\) under single elements of \(H\).
+For each finite list of positive elements of \(Q\), suppose there is a surjection \(f:Q\to T\) into an ordered group of the class \(\mathcal C\) of [C627](Yin_C_A0627_v1.md#statement), nonnegative on the list, such that the following hold.
+
+* The convex jump quotients of \(N=\ker f\) with its induced order are separated by integer characters.
+* The equivalent conditions above hold for this \(N\).
+
+The proposed consequence is
+\[
+       \ell_G(D_0)\ge\ell_K(c(D_0)),\qquad
+       \mathcal P_G(X)\ge\ell_K(c(D_0))
+                 \ge\sum_{p\ \mathrm{prime}}(r-r_p(X))\log p\ge0.     \tag{3}
+\]
+Use the conventions of [C568](Yin_C_A0568_v1.md#statement), including left convolution, regular trace summed on matrix diagonals, ordinary and omitted-zero logarithms and the first coefficient in the given order.
+The first bound uses every full square \(D_0\) over the finite crossed sums \(\mathbb C(K)*B\).
+The second uses any integral rectangular group-ring matrix \(X\) of positive rank \(r\), any full submatrix \(D_0\) of size \(r\) and the [residue ranks of C567](Yin_C_A0567_v1.md#statement).
+Nonnegativity includes rank zero and holds on every finite extension of \(G\).
+The equivalence is for the specified auxiliary central extensions and is not a necessary condition for (3).
+
+## Argument
+
+### Subgroups and finitely many extra generators
+
+Condition (1) passes to subgroups by restriction.
+If \(E\le E'\le Z\) with \(E'/E\) finitely generated and \(E\) satisfies (1), so does \(E'\).
+Indeed \((E'\cap H)/(E\cap H)\) embeds in \(E'/E\), hence is finitely generated by the [elementary abelian group argument in C632](Yin_C_A0632_v1.md#the-jumps-of-the-cover).
+Thus the two images under \(\chi_H\) also differ by a finitely generated quotient.
+Each homomorphism in (1) extends to the larger image by rational linear extension on their rational spans.
+The values on lifts of finitely many new generators have a fixed common denominator.
+This multiplies the old bound by at most that denominator, so (1) is preserved.
+Such extensions separate the nonzero elements in the old rational span by taking multiples there.
+Elements outside the span are separated by additional rational linear functionals vanishing on that span, which have bounded denominators on the larger image by the same reasoning.
+
+### Necessity and full lifting
+
+Assume the second assertion and fix a finitely generated \(D\le N\).
+Lift \(p\) to \(U\) on the free generators.
+The resulting map \(L\to A\) kills \(I\) since the integer characters of \(A\) separate points.
+Use this lift and \(h\) together as a map \(F\to B^+\).
+Choose a finitely generated subgroup \(\Delta\) of \(B^+\) generated by lifts of generators of \(D\).
+All elements above \(D\) belong to \(\Delta\) times the central kernel \(Z\oplus A\).
+Their commutators therefore lie in \([\Delta,\Delta]\).
+For a class in \(I\cap L_D\) take a representative in \(R\cap[p^{-1}D,p^{-1}D]\).
+Its image lies in \(\Delta\) and has trivial \(U\)-coordinate.
+Consequently \(E_D\le\Delta\cap Z\), as required.
+
+The same calculation explains full lifting.
+The subgroup \(I\) has trivial image in \(F/[F,F]\) because the coordinate characters of that free abelian group restrict to integer characters on \(L\).
+If the cocycle lifts through a central extension by a group separated by integer characters, lift the free generators there and then map into \(B\).
+As above the resulting map on \(L\) kills \(I\).
+It agrees with \(\kappa\) on \(I\), since two lifts to \(B\) differ by a homomorphism \(F\to Z\) and the representatives of \(I\) lie in \([F,F]\).
+Conversely if \(\kappa(I)=0\), use the [presentation construction of C631](Yin_C_A0631_v1.md#a-presentation-criterion) with \(L/I\) in place of its torsion-free quotient in (3).
+Indeed \(L/I\) is separated by integer characters by definition and \(\kappa\) factors through it.
+The section words of \(Q\) in \(F\) give the desired lifted cocycle.
+
+### Scope of the partial argument
+
+The reverse construction and the determinant implication have not been verified here.
+The candidate approach takes \(A=L/I\) and quotients by the saturation of the finitely many coordinates from the finite table, as in [C632](Yin_C_A0632_v1.md#a-cover-for-one-finite-table).
+For a finitely generated subgroup upstairs the proposed comparison would first control its commutator subgroup intersected with \(Z\), using \(I\cap L_D\) and the finite rank subgroup removed in the quotient.
+The remaining part would be measured in the abelianization of that finitely generated subgroup.
+The sufficiency argument, the exact control required by (1) and the application through the jump tests remain obligations.
+No independent finding is asserted for any part of this candidate.
+
+## Current assessment
+
+[Selected decision](#decision-initial)
+
+## Assessment history
+
+### Decision initial
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T17:25 |
+| status | open |
+| reason | The candidate isolates the relations annihilated by all integer characters in a free presentation. The argument for necessity and the observation about full lifts are retained without review. Sufficiency and the determinant implication remain unchecked. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Proposed equivalence of the three conditions, independence, full lifting and determinant application (3). |
+| argument | [Partial argument](#argument) | Restriction of the denominator condition, necessity and the full lifting observation only, with the remaining obligations stated separately. |
+| support | [C631](Yin_C_A0631_v1.md#a-presentation-criterion) | Construction with the quotient of the relation group by torsion. |
+| support | [C632](Yin_C_A0632_v1.md#statement) | Earlier cocycle decomposition and the proposed use of a finite table. |
+| support | [C629](Yin_C_A0629_v1.md#statement) | Homomorphism test with a period condition for the proposed determinant application. |
+| support | [C627](Yin_C_A0627_v1.md#statement) | Ordered group class appearing in the proposed application. |
+| support | [C568](Yin_C_A0568_v1.md#statement) | Logarithms and normalization. |
+| support | [C567](Yin_C_A0567_v1.md#statement) | Residue rank conventions. |
