@@ -203,7 +203,7 @@ The triangular rule and (3) give (4).
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-finite-differences)
 
 ## Assessment history
 
@@ -223,3 +223,22 @@ The triangular rule and (3) give (4).
 | support | [Cam17](../literature/pdf/Cam17.pdf#page=1) | Author notes of 30 March 2017, §1, p. 1, for determinants of finite-rank perturbations of the identity over a field. |
 | support | [C571](Yin_C_A0571_v1.md#combining-the-systems) | The combined system with the intermediate columns, displayed again here. |
 | support | [C569](Yin_C_A0569_v1.md#statement) | Limitation on lengths of arbitrary subquotients in a cyclic example. |
+
+### Decision reviewed-finite-differences
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T15:39 |
+| status | proved |
+| reason | The difference between the two Schur systems uses only one fixed finite denominator. Its cost bounds the value of every power from below. This gives the comparison and its composition rule without a module length assumption. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | All rules for (2), comparison (3) and products (4), with just the matrix positivity assumption (1). |
+| argument | [Argument](#argument) | Whole proof including (5)–(9), the finite determinant, separate changes of variables, bounded cost across powers, the two shears and the composition formula. |
+| dependency | [Coh06](../literature/pdf/Coh06.pdf#page=518) | Cambridge 2006, §7.10, p. 494, Dieudonné determinant on invertible matrices over a division ring, with [the conventions on pp. xvi–xvii](../literature/pdf/Coh06.pdf#page=18). |
+| support | [Cam17](../literature/pdf/Cam17.pdf#page=1) | Author notes of 30 March 2017, §1, p. 1, for determinants of finite-rank perturbations of the identity over a field. |
+| support | [C571](Yin_C_A0571_v1.md#combining-the-systems) | The combined system with the intermediate columns, displayed again here. |
+| support | [C569](Yin_C_A0569_v1.md#statement) | Limitation on lengths of arbitrary subquotients in a cyclic example. |
+| support | [Coh06, Lemma 0.5.8](../literature/pdf/Coh06.pdf#page=56) | Pages 32–33, (11)–(12), for the identity interchanging the two products in (5) and the inverse formula in (8), both verified directly. |
+| review | [Independent finding R570](../audits/reviews/Yin_R_A0570_v1.md#finding) | Full proof of (1)–(9), the finite determinant, the comparison operator, the use of admissibility and the product with the intermediate columns. |

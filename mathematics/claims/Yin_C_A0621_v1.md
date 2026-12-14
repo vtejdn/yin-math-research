@@ -240,7 +240,7 @@ This proves (3) and the descent assertion.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-unrestricted-descent)
 
 ## Assessment history
 
@@ -262,3 +262,18 @@ This proves (3) and the descent assertion.
 | dependency | [Hun74](../literature/pdf/Hun74.pdf#page=102) | II.2.1, printed p. 76, on finitely generated abelian groups. |
 | support | [Oki23](../literature/pdf/Oki23.pdf#page=18) | ArXiv:1907.04512v2, Proposition 3.8 on the Smith–McMillan form, with the existence argument for (5) given here. |
 | support | [C514](Yin_C_A0514_v1.md#orders-of-the-degrees) | Finite sign preservation by an integral character of a finite rank free abelian group. |
+
+### Decision unrestricted-descent
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T15:40 |
+| status | refuted |
+| reason | The extra descent for arbitrary lift changes without (1) fails on a single rational Laurent monomial. The two positive conclusions under (1) remain valid and are included in v2. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | The entire v1 assertion, in particular the unrestricted choice of lifts in (3) after dropping (1). |
+| argument | [Counterexample](Yin_C_A0621_v2.md#the-need-for-a-condition-on-units) | The scalar with coefficient one half and its change of lift force only zero and one as possible entries and exclude negative valuation. |
+| review | [R571](../audits/reviews/Yin_R_A0571_v1.md#finding) | Independent finding on v1, including the counterexample and the unaffected positive claims. |
+| review | [R574](../audits/reviews/Yin_R_A0574_v1.md#finding) | Separate check of the counterexample against v1 as part of the review of the correction. |

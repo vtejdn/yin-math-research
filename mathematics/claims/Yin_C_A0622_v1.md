@@ -369,7 +369,7 @@ This proves the stated sufficiency and locates the remaining matrix question out
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-ordered-orbit-paths)
 
 ## Assessment history
 
@@ -394,3 +394,26 @@ This proves the stated sufficiency and locates the remaining matrix question out
 | dependency | [C572](Yin_C_A0572_v1.md#argument) | Restriction weights and localization through (9), site blocks, systems for the pivots and shears, and the final signed divisor sum. |
 | dependency | [C620](Yin_C_A0620_v1.md#statement) | Finite matrix comparison, powers with a fixed denominator and the product of Schur complements. |
 | dependency | [C621](Yin_C_A0621_v1.md#statement) | Positivity for crossed series finite below on an ordered subgroup of the reals at each successor stage. |
+
+### Decision reviewed-ordered-orbit-paths
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T15:39 |
+| status | proved |
+| reason | The finite strict paths control the real degrees and the nested intersections. The two positive assertions of C621 used in the proof hold under (1), as in v2. The support restriction persists through every power needed in the separate matrix test. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | All three support assertions, the extension of (4) under (3), the weaker countable condition and the sufficient matrix test for arbitrary right actions. |
+| argument | [Argument](#argument) | Whole argument including (5)–(9), the limit stages, the smaller space of series, the two eliminations and every power in the finite test. |
+| dependency | [C521](Yin_C_A0521_v1.md#word-supports-and-finite-sums) | Subsequence comparison for words in a finite alphabet. |
+| dependency | [C525](Yin_C_A0525_v1.md#finitely-many-jumps) | Ordered jump quotients and power bounds. |
+| dependency | [C525 on the site modules](Yin_C_A0525_v1.md#the-modules-on-ordered-cosets) | Ordered product supports and right module operations. |
+| dependency | [C525 on elimination](Yin_C_A0525_v1.md#solving-away-the-other-cosets) | Path inverse, compression and elimination one orbit at a time. |
+| dependency | [C567](Yin_C_A0567_v1.md#statement) | Crossed series, positive presentations and integral bound using residue ranks. |
+| dependency | [C568](Yin_C_A0568_v1.md#statement) | Other jump alternatives, telescoping, restriction to subgroups, equivariant quotients and final determinant bounds. |
+| dependency | [C572](Yin_C_A0572_v1.md#argument) | Restriction weights and localization through (9), site blocks, systems for the pivots and shears, and the final signed divisor sum. |
+| dependency | [C620](Yin_C_A0620_v1.md#statement) | Finite matrix comparison, powers with a fixed denominator and the product of Schur complements. |
+| dependency | [C621 v2](Yin_C_A0621_v2.md#statement) | Positive case 2 under (1), unchanged from the use of v1 in the argument and checked for both versions by R572. No use of the unrestricted descent in v1. |
+| review | [Independent finding R572](../audits/reviews/Yin_R_A0572_v1.md#finding) | All path assertions, the determinant comparison in (4), the subgroup and approximation provisions, and the finite matrix test on both supports. The review includes the exact positive case of C621 v2. |

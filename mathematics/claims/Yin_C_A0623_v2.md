@@ -325,7 +325,7 @@ Thus the example distinguishes the order and action hypotheses for this extensio
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-local-convex-chains)
 
 ## Assessment history
 
@@ -350,3 +350,26 @@ Thus the example distinguishes the order and action hypotheses for this extensio
 | dependency | [C622](Yin_C_A0622_v1.md#statement) | Finiteness of jump projections below a bound, stabilization of nested coset intersections and the [sufficient matrix test](Yin_C_A0622_v1.md#the-matrices-for-arbitrary-right-actions) for the full comparison. |
 | support | [C569](Yin_C_A0569_v1.md#the-value-of-a-nonunit-modulo-the-central-element) | One-variable logarithm of the linear factor, evaluated again in the example. |
 | support | [C623 v1](Yin_C_A0623_v1.md#argument) | Earlier version using the wider descent assertion, replaced by the argument with (U). |
+
+### Decision reviewed-local-convex-chains
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T15:39 |
+| status | proved |
+| reason | The inner unit check permits the corrected descent at every step. Finiteness of the recorded parts keeps all the necessary lifts inside a fixed finitely generated subgroup. Its convex chain cannot continue decreasing. The stated example separates the two order conditions. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Matrix inequality (3) under the two support hypotheses and the determinant comparison (4) under the local order alternative. |
+| argument | [Argument](#argument) | Whole argument including normality, preservation of whole coset intersections, finite generation along the descent, the application and the example in every order. |
+| dependency | [C517](Yin_C_A0517_v1.md#statement) | Dieudonné determinant and elimination conventions. |
+| dependency | [C525](Yin_C_A0525_v1.md#finitely-many-jumps) | Convex closures by powers and the ordered real quotient of each jump. |
+| dependency | [C567](Yin_C_A0567_v1.md#series-ranks-and-positive-letters) | Crossed ordered series over division rings and inverses of positive perturbations of the identity. |
+| dependency | [C572](Yin_C_A0572_v1.md#argument) | Coefficient weights, stabilizers and inequality (9) over the localized ring, applied to the test for (4). |
+| dependency | [C620](Yin_C_A0620_v1.md#one-denominator-for-all-powers) | Finite determinant inequalities used for the powers in the comparison of the two systems, through C622. |
+| dependency | [C621](Yin_C_A0621_v2.md#statement) | Descent assertion (3) for individual terms of a finite polynomial in real degrees with (U) on the inner ring and the chosen lifts. |
+| dependency | [C622](Yin_C_A0622_v1.md#statement) | Finiteness of jump projections below a bound, stabilization of nested coset intersections and the [sufficient matrix test](Yin_C_A0622_v1.md#the-matrices-for-arbitrary-right-actions) for the full comparison. |
+| support | [C569](Yin_C_A0569_v1.md#the-value-of-a-nonunit-modulo-the-central-element) | One-variable logarithm of the linear factor, evaluated again in the example. |
+| support | [C623 v1](Yin_C_A0623_v1.md#argument) | Earlier version using the wider descent assertion, replaced by the argument with (U). |
+| review | [Independent finding R573](../audits/reviews/Yin_R_A0573_v1.md#finding) | Complete v2 proof including (3), (4), the prescribed order, the forced jump and the infinite decreasing chains in every order in the example. |

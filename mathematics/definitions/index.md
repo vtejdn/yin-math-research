@@ -424,6 +424,10 @@ The [layers of C616](../claims/Yin_C_A0616_v1.md#statement) select one displacem
 The [position sets of C617](../claims/Yin_C_A0617_v1.md#statement) use common injections for inputs and outputs, with a separate path per input in each list.
 A [finitary action in C618](../claims/Yin_C_A0618_v1.md#statement) requires finite support for each permutation or finite rank for the difference between each transformation and the identity.
 The [permutation kernel in C619](../claims/Yin_C_A0619_v1.md#statement) has abelian image in the given complex action, which can have infinite dimension.
+The [finite factorizations of C620](../claims/Yin_C_A0620_v1.md#statement) require both maps through the finite coordinates to preserve the specified submodules.
+The [unit hypothesis of C621 v2](../claims/Yin_C_A0621_v2.md#statement) retains zero value on units in the descent to individual coefficients.
+The [orbit supports of C622](../claims/Yin_C_A0622_v1.md#statement) come from finite words in a fixed positive alphabet between a source site and a specified right orbit.
+The [local condition of C623 v2](../claims/Yin_C_A0623_v2.md#statement) tests the ordered chain of convex subgroups inside each finitely generated subgroup.
 
 ### Sparse complexes and formal matrix localization
 

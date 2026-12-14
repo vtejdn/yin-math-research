@@ -263,7 +263,7 @@ This proves (3) and the descent assertion.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-cyclic-minors)
 
 ## Assessment history
 
@@ -286,3 +286,24 @@ This proves (3) and the descent assertion.
 | support | [Oki23](../literature/pdf/Oki23.pdf#page=18) | ArXiv:1907.04512v2, Proposition 3.8 on the Smith–McMillan form, with the existence argument for (5) given here. |
 | support | [C514](Yin_C_A0514_v1.md#orders-of-the-degrees) | Finite sign preservation by an integral character of a finite rank free abelian group. |
 | support | [C621 v1](Yin_C_A0621_v1.md#statement) | Earlier version with the wider descent assertion, refuted in [the example above](#the-need-for-a-condition-on-units). |
+
+### Decision reviewed-cyclic-minors
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T15:39 |
+| status | proved |
+| reason | The boundary minors have costs independent of section length, and the change of order keeps the same coefficient sums in each Gaussian step. The descent retains zero value on units, including at the inner stages. The example refutes the unrestricted descent of v1. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Both classes, the crossed series conventions and descent (3) under (U). |
+| argument | [Argument](#argument) | Counterexample to the unrestricted descent of v1 and whole corrected proof including (4)–(8), column and row choices, limit steps, the finite truncation, monoid supports and preservation of the computation after reordering. |
+| dependency | [C517](Yin_C_A0517_v1.md#statement) | Ordered supports with finite coefficient products and conventions on the Dieudonné determinant. |
+| dependency | [C526](Yin_C_A0526_v1.md#reduction-of-series-modulo-a-submodule) | Support of the positive monoid, with the coefficient counting argument repeated here. |
+| dependency | [Coh06](../literature/pdf/Coh06.pdf#page=518) | Cambridge 2006, §7.10, p. 494 on the division-ring determinant. |
+| dependency | [Hun74](../literature/pdf/Hun74.pdf#page=102) | II.2.1, printed p. 76, on finitely generated abelian groups. |
+| support | [Oki23](../literature/pdf/Oki23.pdf#page=18) | ArXiv:1907.04512v2, Proposition 3.8 on the Smith–McMillan form, with the existence argument for (5) given here. |
+| support | [C514](Yin_C_A0514_v1.md#orders-of-the-degrees) | Finite sign preservation by an integral character of a finite rank free abelian group. |
+| support | [C621 v1](Yin_C_A0621_v1.md#statement) | Earlier version with the wider descent assertion, refuted in [the example above](#the-need-for-a-condition-on-units). |
+| review | [Independent finding R574](../audits/reviews/Yin_R_A0574_v1.md#finding) | Both positive assertions, the descent (3) under (U), all choices of lifts and the counterexample to v1. |

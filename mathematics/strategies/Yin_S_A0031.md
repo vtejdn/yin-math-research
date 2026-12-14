@@ -61,3 +61,16 @@ In the Schur comparison the inverse on the image has a formula on the ambient ve
 Using the normalized restriction of composition multiplicities to the initial cyclic subgroup gives the [third alternative of C572](../claims/Yin_C_A0572_v1.md#decision-reviewed-cyclic-normalizer).
 It suffices at the jump that the part of the normalizer acting trivially on the quotient be cyclic modulo the upper subgroup.
 The next test is a larger ordered group on the right, where a bounded shift can cover infinitely many degrees.
+
+## Finite matrices over the right group
+
+The [comparison of C620](../claims/Yin_C_A0620_v1.md#decision-reviewed-finite-differences) reduces the Schur inequality to finite matrices, including when a single denominator is needed for all powers of a finite-rank difference added to the identity.
+The [boundary minors in C621 v2](../claims/Yin_C_A0621_v2.md#decision-reviewed-cyclic-minors) preserve the leading determinant inequality at a cyclic step.
+A change of order extends this to real degrees with supports finite below.
+The [separate unit condition](../claims/Yin_C_A0621_v2.md#the-need-for-a-condition-on-units) still applies when one descends a negative value through an inner series ring.
+
+The [path supports in C622](../claims/Yin_C_A0622_v1.md#decision-reviewed-ordered-orbit-paths) meet this finiteness condition at each convex jump.
+Their intersections with decreasing chains of convex cosets stabilize.
+The [descent of C623 v2](../claims/Yin_C_A0623_v2.md#decision-reviewed-local-convex-chains) gives the comparison when each finitely generated subgroup of the right group has its convex subgroups well ordered by inclusion.
+This can hold even when every bi-order on the entire right group has an infinite decreasing chain.
+For a general right group, determine when the coefficients actually used in the comparison can all be taken at one cyclic stage of the rational direction.
