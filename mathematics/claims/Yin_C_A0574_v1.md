@@ -404,7 +404,7 @@ The variational identities leave the existence of a divergent test family for in
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-variational-fourier)
 
 ## Assessment history
 
@@ -426,3 +426,23 @@ The variational identities leave the existence of a divergent test family for in
 | dependency | [C461](Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities) | The interval construction with torsion and the injective Gram matrix consequence. |
 | support | [C570 v2](Yin_C_A0570_v2.md#decision-reviewed-active-labels) | Minimal output, the scalar cyclic unitary used in the coefficient construction and comparison of height conventions. |
 | support | [C573](Yin_C_A0573_v1.md#distances-and-logarithmic-losses) | Motivation for the converse with an allowance on every word in a prescribed ball. |
+
+### Decision reviewed-variational-fourier
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T07:39 |
+| status | proved |
+| reason | Compression against the last identity block gives the exact positive Gram trace. The single cyclic coordinate permits arbitrarily dispersed other coefficients with the indicated radii. The formulas and their coset consequences therefore hold with the stated kernel convention. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Fixed matrix upper bounds, exact realizations, the four tests, balls of prescribed radius and fixed-group implications. |
+| argument | [Argument](#argument) | Equations (1)–(17), restrictions, positive spectrum, spectral partitions, the single cyclic factor and simultaneous tests. |
+| argument | [Applications and scope](#applications-and-scope) | Omitted-zero recovery, entrywise heights, (18)–(19), subgroup implications and the transfer for varying groups. |
+| dependency | [C516](Yin_C_A0516_v1.md#decision-reviewed-regular-logarithms) | Affiliated support inverses and the restricted singular value estimate in (10). |
+| dependency | [C448](Yin_C_A0448_v1.md#decision-reviewed-injective-determinants) | Integrated interval estimate for changing evaluations of a fixed template. |
+| dependency | [C461](Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities) | The interval construction with torsion and the injective Gram matrix consequence. |
+| support | [C570 v2](Yin_C_A0570_v2.md#decision-reviewed-active-labels) | Minimal output, the scalar cyclic unitary used in the coefficient construction and comparison of height conventions. |
+| support | [C573](Yin_C_A0573_v1.md#distances-and-logarithmic-losses) | Motivation for the converse with an allowance on every word in a prescribed ball. |
+| review | [Independent finding R519](../audits/reviews/Yin_R_A0519_v1.md#finding) | Entire proof, including all four tests, the prescribed radii, countable sums, the original-group case, transfer and both coset statements. |

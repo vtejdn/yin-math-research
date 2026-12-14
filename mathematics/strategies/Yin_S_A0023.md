@@ -109,3 +109,8 @@ For a central monic pencil this recovers the Brown disk masses at continuity rad
 The remaining cost can be superlinear despite finite angle logarithms under a faithful noncanonical trace.
 For a possible group-trace example, test a fixed \(U\) on the increasing union of its power kernels.
 When the induced operator on the quotient has finite logarithm, only the restriction to the closure of this union can produce a superlinear loss.
+
+The [variational equalities of C574](../claims/Yin_C_A0574_v1.md#decision-reviewed-variational-fourier) test the logarithmic integral of a positive Gram matrix by the last coefficient block of a partial isometry in its graph equations.
+For the scalar trace of that block the original group suffices.
+With one independent cyclic unitary the entire matrix coefficient can be tested, and the same solution works at every radius.
+An actual failure still requires a lower bound diverging along a family of projections for one finite integral system.

@@ -104,3 +104,7 @@ The [zero address in v1](../audits/reviews/Yin_R_A0515_v1.md#the-scalar-test-and
 The [distance bounds in C573](../claims/Yin_C_A0573_v1.md#decision-reviewed-fourier-loss) still detect sufficiently slow decay of the total trace.
 For one fixed system, sufficiently large weighted distances to the Fourier supports force an individual failure on the same group.
 The question of a linear cost in the unrestricted transfer of singular values remains open.
+
+The [variational comparison in C574](../claims/Yin_C_A0574_v1.md#decision-reviewed-variational-fourier) permits arbitrary auxiliary equations over a subgroup.
+An exact restricted output supported on one translate of a second subgroup forces a corresponding double coset among the input labels.
+This is also a quantitative restriction on an approximate output.
