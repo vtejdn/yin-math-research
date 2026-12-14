@@ -201,7 +201,7 @@ In particular no fixed-size compression of a growing family follows from (6).
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-identity-augmentation)
 
 ## Assessment history
 
@@ -222,3 +222,22 @@ In particular no fixed-size compression of a growing family follows from (6).
 | support | [C194](Yin_C_A0194_v1.md#an-explicit-perfect-marking) | Faithful lifted circle action for the same covering group, here applied to a different third parameter. |
 | support | [C465](Yin_C_A0465_v1.md#a-rank-one-matrix-with-augmentation-four-times-the-identity) | Precedent for using the relations to obtain small regular rank and large augmentation rank. |
 | support | [C506](Yin_C_A0506_v1.md#statement) | Scope of the earlier elimination obstruction. |
+
+### Decision reviewed-identity-augmentation
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T05:25 |
+| status | proved |
+| reason | The unimodular relator rows give regular rank one. On the complementary tensor summand the logarithm is bounded on both sides by the estimate for the positive spectral parameter. The estimates preserve nullity at size multiplier two and detect divergence, injectivity and the stated lower-bound tests. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Identity specialization, quantitative nullity and logarithm formulas, inverse, group classes and equivalent tests. |
+| argument | [Argument](#argument) | Whole proof including (1)–(6), elementary relator rows, spectral measures, the two lower bounds and the template quantifiers. |
+| dependency | [Mil75](../audits/literature/Mil75/Yin_U001.md#lifted-triangle-presentation) | Full lifted triangle presentation, central generator and the given parameters. |
+| dependency | [C509](Yin_C_A0509_v1.md#stabilization-and-iteration) | Equal-rank submatrix argument for the first entry of the relator matrix. |
+| support | [C194](Yin_C_A0194_v1.md#an-explicit-perfect-marking) | Faithful lifted circle action for the same covering group, here applied to a different third parameter. |
+| support | [C465](Yin_C_A0465_v1.md#a-rank-one-matrix-with-augmentation-four-times-the-identity) | Precedent for using the relations to obtain small regular rank and large augmentation rank. |
+| support | [C506](Yin_C_A0506_v1.md#statement) | Scope of the earlier elimination obstruction. |
+| review | [Independent finding R505](../audits/reviews/Yin_R_A0505_v1.md#finding) | All constructions, constants, singular spectra, group classes and implications, including injectivity on the required product tuples. |

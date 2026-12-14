@@ -295,7 +295,9 @@ Take the Gram sum on the word matrices.
 This gives a positive integral word matrix with the required three evaluations.
 The operator at the negative marking has the same regular spectrum and logarithm as in C561.
 The chosen word lifts have no larger coefficient norm in either input matrix.
-The bound \(8\cdot2^{64}(k_N+\|A_N\|_{\ell^1})^2\) in C560 was obtained by summing the squares of the two separate norm bounds and therefore applies before evaluating the words.
+Put \(L=k_N+\|A_N\|_{\ell^1}\).
+The lifted inputs have norms at most \(2L\cdot2^{16}\) and \(2k_N\cdot2^{32}\), respectively, by [C560, (3)–(4)](Yin_C_A0560_v1.md#the-reducing-summands).
+Summing their squares gives at most \(8\cdot2^{64}L^2\) before evaluating the words.
 It gives \(N^{20001}\) for all sufficiently large \(N\) by [C480](Yin_C_A0480_v1.md#statement).
 This proves (3) with \(d_N=2k_N\).
 The labels all project trivially to \(W\), proving the last specialization assertion as well.
@@ -313,7 +315,7 @@ There is no uniform word length claim.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-proper-quotients)
 
 ## Assessment history
 
@@ -343,3 +345,32 @@ There is no uniform word length claim.
 | dependency | [C480](Yin_C_A0480_v1.md#statement) | Coefficient bounds giving (3) before word evaluation. |
 | support | [C557](Yin_C_A0557_v1.md#the-specified-acting-group) | Congruence group and direct product application for the initial cyclic group. |
 | support | [Countable conjugator construction](../literature/pdf/Osi10.pdf#page=2) | Osi10, p. 1, for the attribution to Higman and the Neumanns. |
+
+### Decision reviewed-proper-quotients
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T05:25 |
+| status | proved |
+| reason | The cyclic extensions preserve the extra ranks in the halting case. Countably many conjugacy requirements can therefore be imposed in the diagonal argument. The finite trace decomposition proves the all-trace conclusion. Separate difference sets give the shared quotients and the distinct regular evaluations with the stated costs. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | All three groups of each kind, all trace and degree assertions, common markings and reductions. |
+| argument | [Argument](#argument) | Whole proof including (1)–(6), cyclic HNN extensions, finite powers, the low marking and the quantitative transfer. |
+| dependency | [C558](Yin_C_A0558_v1.md#statement) | Finite pair for the diagonal machine, with the stronger positive case. |
+| dependency | [C559](Yin_C_A0559_v1.md#argument) | Effective class, diagonal program, low basis and passage of ranks through the unrestricted wreath product. |
+| dependency | [C555](Yin_C_A0555_v1.md#two-generators-suffice) | Shift convention, product and extension arguments for soficity and the [determinant bounds](Yin_C_A0555_v1.md#the-determinant-family-and-changes-of-word-problem-degree). |
+| dependency | [Tree action](Yin_C_A0377_v5.md#the-algebraic-finite-graph-interfaces-and-their-applicability) | HNN embeddings and torsion-freeness. |
+| dependency | [CD11](../audits/literature/CD11/Yin_U001.md#hnn-soficity) | Corollary 3.6 over infinite cyclic subgroups. |
+| dependency | [C417](Yin_C_A0417_v1.md#conclusions) | Part 2 for the graph rank comparison with a direct factor. |
+| dependency | [C459](Yin_C_A0459_v1.md#statement) | Formula (2) for the exact coefficient group and the amenable subgroup of the sofic factor. |
+| dependency | [ES05](../audits/literature/ES05/Yin_U001.md#es05-u001) | Integral inequality on all sofic groups. |
+| dependency | [Osi10](../literature/pdf/Osi10.pdf#page=3) | Journal Corollary 1.2 for the negative group and the general torsion-free reductions. |
+| dependency | [C560](Yin_C_A0560_v1.md#statement) | Identity augmentation and the sum of squares. |
+| dependency | [C561](Yin_C_A0561_v1.md#large-losses-with-all-finite-dimensional-evaluations-equal-to-the-identity) | The negative sequence and the fixed two-generator input group. |
+| dependency | [C480](Yin_C_A0480_v1.md#statement) | Coefficient bounds giving (3) before word evaluation. |
+| support | [C557](Yin_C_A0557_v1.md#the-specified-acting-group) | Congruence group and direct product application for the initial cyclic group. |
+| support | [Countable conjugator construction](../literature/pdf/Osi10.pdf#page=2) | Osi10, p. 1, for the attribution to Higman and the Neumanns. |
+| review | [Independent finding R507](../audits/reviews/Yin_R_A0507_v1.md#finding) | Entire argument including all three groups of both kinds, extra factors, traces, cyclic extensions, finite representations, simultaneous word lifts and reductions. |
+| support | [Hun74](../literature/pdf/Hun74.pdf#page=456) | Proposition IX.2.13, pp. 430–431, for the nilpotence step also proved directly for the finite-dimensional algebra. |

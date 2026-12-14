@@ -159,7 +159,8 @@ Here \(\mathbb Z\subseteq\Lambda(Q)\) by the zero matrix.
 
 The projection \(A\to P*\langle a\rangle\) killing \(Q\) is injective on the edge group by the free list check.
 Thus its kernel intersects that edge trivially.
-Formula (6) in C417 applies with this kernel and quotient in \(\mathcal A\).
+Formula (6) in C417 applies to this kernel because the quotient belongs to \(\mathcal A\).
+There is no assumption on membership of the kernel in that class.
 It gives equality of the edge filtrations in \(A\) by the trivial subgroup calculation.
 On the \(B\) side it holds since \(B\) itself belongs to \(\mathcal A\).
 The free edge group has rank denominator one by the same graph formula applied to the free product of its cyclic factors.
@@ -239,6 +240,7 @@ Injectivity on each input is preserved by C560.
 
 For (2), any finite list of word tests in a torsion-free marking is realized by a recursively presentable torsion-free marking.
 Indeed take the given finite equalities as relators and form the universal torsion-free quotient by [the recursive rule in C413](Yin_C_A0413_v1.md#recursive-torsion-free-quotients-and-two-fixed-words), valid on any finite number of letters.
+As explained in [R506](../audits/reviews/Yin_R_A0506_v1.md#finding), the exponent in the test for a trivial positive power must be at least one, regardless of the convention on natural numbers in the proof of [Chiodo, Lemma 3.6, p. 5](../literature/pdf/Chi14--arxiv-v4.pdf#page=5).
 It maps onto the subgroup of the original marking, so none of the required nonidentity elements is lost.
 All these markings occur on tuples in \(V_*\).
 On unrestricted markings simply impose the finitely many relators, giving the same assertion with \(V_{\rm all}\).
@@ -325,7 +327,7 @@ The finite-dimensional representations do not approximate the regular trace, sin
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-linear-representations)
 
 ## Assessment history
 
@@ -351,3 +353,27 @@ The finite-dimensional representations do not approximate the regular trace, sin
 | dependency | [C466](Yin_C_A0466_v1.md#a-rational-logarithm-approximation) | Upper semicontinuity of the integral logarithm with zero omitted. |
 | dependency | [C478](Yin_C_A0478_v1.md#one-fixed-group) | Universal group for finite presentations and the [scalar sequence](Yin_C_A0478_v1.md#statement). |
 | dependency | [C480](Yin_C_A0480_v1.md#statement) | Size, coefficient norm, inverse and logarithm in (8). |
+
+### Decision reviewed-linear-representations
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T05:25 |
+| status | proved |
+| reason | The two lists stay free after killing the original group. Only the quotient in the filtration argument needs to be in the action and graph class. Thus the original nullity group is preserved, and all linear images are trivial. The explicit membership tests and marked upper semicontinuity prove the claimed reductions. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Two-generator embedding, representations, finite subgroups, rank closures, word problem, template and individual tests, universal groups and quantitative examples. |
+| argument | [Argument](#argument) | Whole proof including (1)–(8), the projection on the edge, word parsing and the distinctions among the tests. |
+| dependency | [C417](Yin_C_A0417_v1.md#conclusions) | Parts 1–3 for the rank closures, graph rank formula and quotient comparison. |
+| dependency | [C411](Yin_C_A0411_v1.md#ranks-subgroups-and-quotient-classes) | The quotient class built using actions, graphs and extensions. |
+| dependency | [Normal forms](Yin_C_A0377_v3.md#normal-form-source) | Amalgam and HNN embeddings and reductions. |
+| dependency | [Tree action](Yin_C_A0377_v5.md#the-algebraic-finite-graph-interfaces-and-their-applicability) | Stabilizers of vertices and conjugacy of finite subgroups into vertices. |
+| dependency | [C557](Yin_C_A0557_v1.md#soficity-of-the-group-with-the-extra-letter) | The free group on cosets in (5). |
+| dependency | [C560](Yin_C_A0560_v1.md#statement) | Identity specialization and the two logarithmic estimates used in the test reductions and (8). |
+| dependency | [C413](Yin_C_A0413_v1.md#recursive-torsion-free-quotients-and-two-fixed-words) | Chiodo's universal torsion-free group, finite patterns and the two free lists. |
+| dependency | [C466](Yin_C_A0466_v1.md#a-rational-logarithm-approximation) | Upper semicontinuity of the integral logarithm with zero omitted. |
+| dependency | [C478](Yin_C_A0478_v1.md#one-fixed-group) | Universal group for finite presentations and the [scalar sequence](Yin_C_A0478_v1.md#statement). |
+| dependency | [C480](Yin_C_A0480_v1.md#statement) | Size, coefficient norm, inverse and logarithm in (8). |
+| review | [Independent finding R506](../audits/reviews/Yin_R_A0506_v1.md#finding) | All three parts and consequences, with the word tests, the closure implication in its forward direction, the two universal groups and the limits of the fixed-group assertion. |

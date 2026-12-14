@@ -18,8 +18,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Construct a correction of regular rank one with identity augmentation. Compare the resulting matrices on groups with the same marked proper quotients. |
+| disposition | completed |
+| priority | Recheck the reductions if an objection affects the relator matrix, edge subgroup, diagonal choice or interpretation of the traces. |
 
 ## Mechanism
 
@@ -34,3 +34,18 @@ Try conjugating all nonidentity elements in a countable overgroup by successive 
 Use a shift over this group to obtain a two-generator example in which every proper quotient is metabelian.
 Compare the same shift construction starting from groups with the [large negative logarithms of C480](../claims/Yin_C_A0480_v1.md#statement).
 Check which data from finite representations survive when the regular traces differ.
+
+## Results of the comparison
+
+The [correction in C560](../claims/Yin_C_A0560_v1.md#decision-reviewed-identity-augmentation) doubles size, preserves nullity and preserves determinant class in both directions.
+The spectral parameter on the other summand is controlled by a square vanishing at zero and one.
+The [two-generator amalgam of C561](../claims/Yin_C_A0561_v1.md#decision-reviewed-linear-representations) retains the additive group of nullities, torsion orders and word problem degree, while every finite-dimensional linear representation is trivial.
+A single finitely presented torsion-free group of this type suffices for A0004 and for the uniform determinant question of A0006 on torsion-free markings without requiring injectivity.
+There is no implication that an unbounded negative sequence on this group produces a single divergent matrix on it.
+
+The [conjugacy constructions in C562](../claims/Yin_C_A0562_v1.md#decision-reviewed-proper-quotients) yield a countable torsion-free simple nonsofic group satisfying the determinant bound for every normalized trace on every positive finite power.
+The separate two-generator examples have the same marked proper quotients and finite-dimensional representations.
+One has polynomial losses per coordinate on matrices equal to the identity on the other two.
+The three independent findings [R505](../audits/reviews/Yin_R_A0505_v1.md#finding), [R506](../audits/reviews/Yin_R_A0506_v1.md#finding) and [R507](../audits/reviews/Yin_R_A0507_v1.md#finding) give the proof and source limits.
+The comparison leaves the individual question open.
+The cost of obtaining a large loss in fixed size remains under [S25](Yin_S_A0025.md#next-step-and-decision-conditions).
