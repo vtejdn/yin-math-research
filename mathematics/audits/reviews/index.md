@@ -482,6 +482,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0502](Yin_R_A0502_v1.md#finding) | A single finite test with integral ranks in the halting case in C558 | [v1](Yin_R_A0502_v1.md) |
 | [Yin_R_A0503](Yin_R_A0503_v1.md#finding) | The nonsofic group with both rank and determinant conditions in C559 | [v1](Yin_R_A0503_v1.md) |
 | [Yin_R_A0504](Yin_R_A0504_v1.md#finding) | A second review of simultaneous integral ranks and the determinant bound in C559 | [v1](Yin_R_A0504_v1.md) |
+| [Yin_R_A0505](Yin_R_A0505_v1.md#finding) | An identity augmentation for regular ranks and logarithms in C560 | [v1](Yin_R_A0505_v1.md) |
+| [Yin_R_A0506](Yin_R_A0506_v1.md#finding) | A two-generator overgroup with no linear representations in C561 | [v1](Yin_R_A0506_v1.md) |
+| [Yin_R_A0507](Yin_R_A0507_v1.md#finding) | All traces of a simple group and identical marked proper quotients in C562 | [v1](Yin_R_A0507_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
