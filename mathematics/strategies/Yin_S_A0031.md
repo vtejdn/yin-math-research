@@ -111,3 +111,7 @@ A single finitely generated subgroup of the example dies under every homomorphis
 Its intersection with the central jump contains the entire dyadic group, obstructing C629.
 The finite tables nevertheless suffice for the permutation action.
 Determine when one can obtain approximations for every extension over the same base.
+
+The [central covers of C631](../claims/Yin_C_A0631_v1.md#decision-reviewed-central-covers) preserve the finite table by pullback for every extension over the group in C630.
+They use a lift of the central cocycle to an abelian group separated by integer characters.
+Examine the obstruction to this lift even when the higher jump quotients are cyclic.

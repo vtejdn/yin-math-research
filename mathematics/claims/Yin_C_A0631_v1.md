@@ -168,7 +168,7 @@ Unlike the particular finite tables of C630, the pullbacks do not require an app
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-central-covers)
 
 ## Assessment history
 
@@ -188,3 +188,22 @@ Unlike the particular finite tables of C630, the pullbacks do not require an app
 | dependency | [C568](Yin_C_A0568_v1.md#statement) | First coefficient bound at integer-separated jumps, with arbitrary action and twisting. |
 | dependency | [C567](Yin_C_A0567_v1.md#statement) | Series conventions and residue ranks. |
 | dependency | [C624](Yin_C_A0624_v1.md#a-free-group-in-the-normalizer) | The jumps of the Magnus order in the application. |
+
+### Decision reviewed-central-covers
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T17:18 |
+| status | proved |
+| reason | After imposing the finitely many central relations the quotient still admits separating integer characters. The lifted words preserve the required signs and the pullback preserves the kernel. The pairing of C630 lifts by keeping a distinct basis vector for each integer index. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Lifted central cocycle criterion, estimates (2) for arbitrary extensions over the base, finite extensions, presentation criterion and the base of C630. |
+| argument | [Argument](#argument) | Whole proof including saturation, simultaneous strict signs, pullback, presentation (3), the jump calculation and the lift of the pairing. |
+| dependency | [C630](Yin_C_A0630_v1.md#passage-through-finite-tables) | Finite table transfer, the ordered module, the pairing, its invariance and the specific group in (3) there. |
+| dependency | [C568](Yin_C_A0568_v1.md#statement) | First coefficient bound at integer-separated jumps, with arbitrary action and twisting. |
+| dependency | [C567](Yin_C_A0567_v1.md#statement) | Series conventions and residue ranks. |
+| dependency | [C624](Yin_C_A0624_v1.md#a-free-group-in-the-normalizer) | The jumps of the Magnus order in the application. |
+| support | [BL00, UCF copy](../audits/literature/BL00/readme.md#yin) | Gordan's theorem, §2.2, Theorem 2.2.1, p. 30, for attribution of real separation proved directly here, as checked in [R582](../audits/reviews/Yin_R_A0582_v1.md#sources-and-limits). |
+| review | [Independent finding R582](../audits/reviews/Yin_R_A0582_v1.md#finding) | Whole proof of (1)–(3), including saturation, simultaneous strict signs, the new order, pullback, presentation, extension bounds and pairing of C630. |
