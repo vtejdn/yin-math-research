@@ -109,6 +109,16 @@ Source evidence: [BYZ24 source record](../../../audits/literature/BYZ24/readme.m
 | --- | --- | --- |
 | `paper/sections/spectral.tex`, `rem:brown-circular-addition` | `\cite[arXiv version, Theorem~7.10 and Lemma~7.11]{BYZ24}` | Compares a uniform regularized-density bound and limiting absolute continuity under scalar free circular addition; those assumptions are not asserted for general matrix-coefficient pencils. |
 
+## `CKMYZ26`
+
+Source evidence: [CKMYZ26-U001](../../../audits/literature/CKMYZ26/Yin_U001.md#v2-main-results) records the retained arXiv v2 statements of Theorems 1.3 and 1.5 and their scalar-polynomial scope; the proofs were not audited.
+
+| TeX use | Citation locator | Application and boundary |
+| --- | --- | --- |
+| `paper/sections/spectral.tex`, Brown-measure definition paragraph | `\cite[Theorem 1.3]{CKMYZ26}` | Records equality of the support of the Brown measure and the spectrum for scalar noncommutative polynomials in free semicircular variables; no such equality is assumed or proved for general matrix-coefficient pencils. |
+| `paper/sections/spectral.tex`, Brown-measure definition paragraph | `\cite[Theorem 5.2]{CKMYZ26}` | Identifies the linear-pencil criterion through which the source proves that equality; its irreducibility and no-intertwiner hypotheses are not verified here. |
+| `paper/sections/spectral.tex`, comparison after `eq:potential-derivatives` | `\cite[Theorem 1.5, Lemma 5.8 and Section 7]{CKMYZ26}` | Compares the source's Dyson-equation algorithm for admissible affine linearizations with the optimizer-based derivative formulas; no algorithmic convergence claim is imported. |
+
 ## `DG24`
 
 Source evidence: [DG24 source record](../../../audits/literature/DG24/readme.md) records the retained arXiv v2 definitions, theorem and their matrix-valued cumulant scope.
@@ -186,6 +196,15 @@ Source evidence: [HS09 source record](../../../audits/literature/HS09/readme.md)
 | `paper/sections/spectral.tex`, `rem:brown-spectral-subspaces` | `\cite[Theorem~1.1]{HS09}` | Supplies the invariant-subspace projection whose trace is the Brown measure of the Borel set, under the source's II\(_1\)-factor hypothesis. |
 | `paper/sections/spectral.tex`, `rem:brown-spectral-subspaces` | `\cite[Introduction, (1.3)]{HS09}` | Identifies the Riesz-idempotent comparison for a contour in the resolvent set; the local eigenvalue-count specialization additionally assumes \(\rho=0\). |
 | `paper/sections/spectral.tex`, invariant-block recovery paragraph | `\cite[Proposition~6.5]{HS09}` | Supplies the weighted Brown-measure decomposition for an invariant projection; the scalar circular block example is computed locally. |
+
+## `Kar26`
+
+Source evidence: [Kar26-U001](../../../audits/literature/Kar26/Yin_U001.md#v2-edition-comparison) records the retained arXiv v2 statement numbering, the Yin26 comparison in its Section 8.2 and the inspection scope.
+
+| TeX use | Citation locator | Application and boundary |
+| --- | --- | --- |
+| `paper/sections/introduction.tex`, after `prop:hs-formula` | `\cite[Theorems 1.1 and 1.4 and Corollary 1.5]{Kar26}` | Attributes the independent closed-domain variational formula for selfadjoint coefficients, its centered capacity case and its hermitization for Brown measure; the manuscript's strict-domain proposition and general formula are proved locally. |
+| `paper/sections/imaginary-hs.tex`, `rem:hs-strict-domain` | `\cite[Section 1 and Theorem 8.1]{Kar26}` | Describes the source's closed feasible set and extended-valued supremum, converted to the manuscript's unnormalized trace; it is a comparison of formulations, not a use of the source in the local proof. |
 
 ## `Kun26`
 
