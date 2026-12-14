@@ -94,3 +94,9 @@ The [ordered subquotient argument of C627](../claims/Yin_C_A0627_v1.md#decision-
 It allows convex extensions and directed unions to alternate, with finite index allowed as well.
 The class includes all bi-orders on metabelian groups and the specified groups with a nilpotent normal subgroup.
 For stabilizers containing a free group, test whether the common divisors can be bounded separately on the finitely generated subgroups used at each power.
+
+The [local condition of C628](../claims/Yin_C_A0628_v1.md#decision-reviewed-local-period-divisors) permits these separate bounds in the starting subgroup of the tower.
+A restriction count from a later cyclic subgroup keeps the original costs fixed.
+It has a discrete limit on the degrees needed for the inner comparison.
+This covers the [example with a free group and a dilation](../claims/Yin_C_A0628_v1.md#a-free-group-and-a-dilation).
+For a fixed power, determine whether a change of order inside the hull can preserve the full first coefficients of all pivots.

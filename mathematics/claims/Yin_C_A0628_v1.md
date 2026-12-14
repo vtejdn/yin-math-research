@@ -379,7 +379,7 @@ The distinctions concern the criteria with this order and do not rule out other 
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-local-period-divisors)
 
 ## Assessment history
 
@@ -404,3 +404,26 @@ The distinctions concern the criteria with this order and do not rule out other 
 | dependency | [C567](Yin_C_A0567_v1.md#statement) | Rank and arithmetic bounds. |
 | dependency | [C627](Yin_C_A0627_v1.md#statement) | The class and alternative (4) compared in the example. |
 | dependency | [C623 v2](Yin_C_A0623_v2.md#an-example-with-an-infinite-decreasing-chain-in-every-order) | Scalar skew Laurent class and its logarithm in the example. |
+
+### Decision reviewed-local-period-divisors
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T16:51 |
+| status | proved |
+| reason | A restriction count from each later cyclic subgroup preserves the indicator at the original lattice. Its values on the required subgroup stabilize by a bound for one simple constituent. Two successive limits give a common weight for the tower without changing the costs of the comparisons. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Local condition (1), bounds (2), tower, individual stabilizers, subgroups, equivariant quotients and finite extensions. |
+| argument | [Argument](#argument) | Whole proof including (3)–(8), the condition on one constituent, localization at the limit, both subsequences, the example and the exclusion of a free pair. |
+| dependency | [C624](Yin_C_A0624_v1.md#one-coefficient-stage) | Denominator restriction, discrete comparison, fixed list, power identity, full supports, finite itineraries, jump sum and Magnus order. |
+| dependency | [C572](Yin_C_A0572_v1.md#multiplicities-measured-at-a-fixed-cyclic-subgroup) | Initial restriction count, detection (6), localization (9) and finite lattice inputs. |
+| dependency | [C549](Yin_C_A0549_v1.md#cyclic-stages-and-induction) | Induction at a cyclic stage, conjugacy criterion, restriction and determinant calculation. |
+| dependency | [C626](Yin_C_A0626_v1.md#induction-and-twisting) | Denominator and period comparison, stable factor count, bounds (7)–(8) and passage to the integral estimates. |
+| dependency | [C625](Yin_C_A0625_v1.md#a-convergent-sequence-of-weights) | Pointwise bound, subrings, tower, restricted order, example of the pairing and application to logarithms. |
+| dependency | [C568](Yin_C_A0568_v1.md#from-the-count-to-the-logarithm) | Finite lattices, jump restriction and ensuing approximation and finite extensions. |
+| dependency | [C567](Yin_C_A0567_v1.md#statement) | Rank and arithmetic bounds. |
+| dependency | [C627](Yin_C_A0627_v1.md#statement) | The class and alternative (4) compared in the example. |
+| dependency | [C623 v2](Yin_C_A0623_v2.md#an-example-with-an-infinite-decreasing-chain-in-every-order) | Scalar skew Laurent class and its logarithm in the example. |
+| review | [Independent finding R579](../audits/reviews/Yin_R_A0579_v1.md#finding) | Full proof of (1)–(8), including the condition on a single constituent, the localization calculation, both subsequences, the tower, individual stabilizers, subgroups, equivariant quotients, finite extensions and the example. |
