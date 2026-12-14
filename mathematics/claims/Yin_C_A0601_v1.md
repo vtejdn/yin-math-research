@@ -266,7 +266,7 @@ The modular consequences follow by [the bordered argument in C587](Yin_C_A0587_v
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-twisted-traces)
 
 ## Assessment history
 
@@ -292,3 +292,28 @@ The modular consequences follow by [the bordered argument in C587](Yin_C_A0587_v
 | dependency | [Hun74](../audits/literature/Hun74/Yin_U003.md#proof-audit) | IV.3.9 for extension of characters into the divisible group of roots. |
 | support | [Hun74, II.5.1](../literature/pdf/Hun74.pdf#page=119) | Orbit count on the quotient of the centralizer on p. 93, with proof included. |
 | support | [FM78](../literature/pdf/FM78.pdf#page=8) | Lemmas 2–3 for the method of distributing zeros as used in C597. |
+
+### Decision reviewed-twisted-traces
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T11:38 |
+| status | proved |
+| reason | Permutation of the slots preserves the integral lattice and gives the ordered product in the trace. The uniform denominator bounds permit selection first by the commutators and then on the abelian subgroup. Both selections use costs fixed before choosing the finite subgroup. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Injectivity and the modular consequences, uniqueness in (2), and the finite assertions (4)–(6). |
+| argument | [Argument](#argument) | Whole proof including the coefficient extraction, uniform count bounds, the two character selections using (7) and the passage to the evaluation kernel. |
+| dependency | [C600](Yin_C_A0600_v1.md#simultaneous-application-of-the-finite-subgroup-test) | Condition in (3) for the restricted coefficients of the kernel on every coset, with simultaneous products. |
+| dependency | [C600 selection](Yin_C_A0600_v1.md#selecting-characters-at-a-prescribed-precision) | Character selection with multiple precisions, made uniform in (5). |
+| dependency | [C597](Yin_C_A0597_v1.md#valuations-and-distributed-zeros) | Compatible cyclotomic rings and the polynomial estimates in (4) there. |
+| dependency | [C597 support](Yin_C_A0597_v1.md#decreasing-proportions-give-uniqueness) | Decreasing proportions and the [exponential support bound](Yin_C_A0597_v1.md#support-of-a-rational-expression-and-the-normal-subgroup) from rationality. |
+| dependency | [C595](Yin_C_A0595_v1.md#the-locally-finite-subgroup) | Existence of the largest locally finite subgroup under the hypotheses. |
+| dependency | [C587](Yin_C_A0587_v1.md#the-bordered-test-and-stable-finiteness) | Evaluation and bordered rank comparison under injectivity. |
+| dependency | [C582](Yin_C_A0582_v1.md#the-two-conditions-used-for-modular-reduction) | Rationality and the passage from (3) to (5) for finite support, as [applied in C592](Yin_C_A0592_v1.md#the-remaining-support-and-injectivity). |
+| dependency | [Hun74](../audits/literature/Hun74/Yin_U003.md#proof-audit) | IV.3.9 for extension of characters into the divisible group of roots. |
+| support | [Hun74, II.5.1](../literature/pdf/Hun74.pdf#page=119) | Orbit count on the quotient of the centralizer on p. 93, with proof included. |
+| support | [FM78](../literature/pdf/FM78.pdf#page=8) | Lemmas 2–3 for the method of distributing zeros as used in C597. |
+| support | [Rob96](../literature/pdf/Rob96.pdf#page=146) | Second edition, 5.2.3 on p. 129 and [5.1.3](../literature/pdf/Rob96.pdf#page=139) on p. 122 for the centralizer assertion proved in the finite case here, checked in R549. |
+| review | [Independent finding R549](../audits/reviews/Yin_R_A0549_v1.md#finding) | The entire proof of (1)–(7), the simultaneous product bound, both uniform selections, passage to the evaluation map and the modular consequences. |

@@ -275,7 +275,7 @@ The [argument in C482](Yin_C_A0482_v1.md#the-logarithmic-consequence) then yield
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-cyclic-coordinates)
 
 ## Assessment history
 
@@ -296,3 +296,22 @@ The [argument in C482](Yin_C_A0482_v1.md#the-logarithmic-consequence) then yield
 | dependency | [C516](Yin_C_A0516_v1.md#a-single-graph-for-both-tails) | Fixed finite equations for relative inverses, clearing denominators and the positive lower-tail inequality. |
 | dependency | [C448](Yin_C_A0448_v1.md#individual-finiteness-forces-uniform-bounds) | Fixed-template uniformity in the unrestricted group class. |
 | dependency | [C461](Yin_C_A0461_v1.md#any-jump-and-an-injective-matrix-of-determinant-zero) | Passage to a finitely generated group carrying an injective positive integral Gram matrix of determinant zero. |
+
+### Decision reviewed-cyclic-coordinates
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T11:38 |
+| status | proved |
+| reason | The shared central element selects exactly one inner position for each layer. The two lists freely generate their respective groups and recover arbitrary labels by multiplication. The fixed graph equations preserve the claimed positive counts with the product of the two trace factors. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Both positive singular comparisons, both costs, the equivalence and the consequence of unbounded ratios. |
+| argument | [Argument](#argument) | Whole proof including (3)–(7), the overgroups, the fixed word matrix and both directions of the equivalence. |
+| dependency | [C482](Yin_C_A0482_v1.md#decision-reviewed-fixed-template) | Reduction to three terms, binary routing, data indices and their traces, free lists and the consequence of unbounded logarithms on one template. |
+| dependency | [C377 v5](Yin_C_A0377_v5.md#the-algebraic-finite-graph-interfaces-and-their-applicability) | HNN normal form for the rotation and the two free lists. |
+| dependency | [C516](Yin_C_A0516_v1.md#a-single-graph-for-both-tails) | Fixed finite equations for relative inverses, clearing denominators and the positive lower-tail inequality. |
+| dependency | [C448](Yin_C_A0448_v1.md#individual-finiteness-forces-uniform-bounds) | Fixed-template uniformity in the unrestricted group class. |
+| dependency | [C461](Yin_C_A0461_v1.md#any-jump-and-an-injective-matrix-of-determinant-zero) | Passage to a finitely generated group carrying an injective positive integral Gram matrix of determinant zero. |
+| review | [Independent finding R547](../audits/reviews/Yin_R_A0547_v1.md#finding) | All comparisons including the variant (2), the trivial second coordinate, the finite expression, trace factors, torsion scope and both uniformity implications. |

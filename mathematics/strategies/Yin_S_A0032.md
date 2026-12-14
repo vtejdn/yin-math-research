@@ -79,3 +79,8 @@ For the kernel of rational evaluation at one prime, [C594](../claims/Yin_C_A0594
 The [two cases of C595](../claims/Yin_C_A0595_v1.md#decision-reviewed-finite-lattices) give injectivity with some locally finite normal torsion in the sofic radical.
 These arguments still need direct powers to separate the other group labels.
 It remains to determine when the tests on those powers can be obtained from the bound on the original group.
+
+In the [finite tests of C600](../claims/Yin_C_A0600_v1.md#simultaneous-application-of-the-finite-subgroup-test), separate coordinates of a finite cyclic group put the different embeddings into one coefficient bound.
+The [twisted trace of C601](../claims/Yin_C_A0601_v1.md#word-maps-in-the-simultaneous-bounds) then tests arbitrary words in each element of a finite subgroup.
+Even a number of occurrences that grows with the length of the product is allowed.
+This explains where the assumption on unboundedly many direct powers enters that proof.

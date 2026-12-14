@@ -374,7 +374,7 @@ Counting pairs proves (3).
 
 ## Current assessment
 
-[Selected decision](#decision-fourier-uniqueness)
+[Selected decision](#decision-reviewed-sparse-fourier)
 
 ## Assessment history
 
@@ -396,3 +396,24 @@ Counting pairs proves (3).
 | dependency | [C587](Yin_C_A0587_v1.md#decision-reviewed-completed-ring-evaluations) | Rational evaluation, normalization and geometric expansion at a prime. |
 | dependency | [Hun74](../audits/literature/Hun74/Yin_U003.md#proof-audit) | IV.3.9 for extension of a character with divisible target. |
 | support | [FM78](../literature/pdf/FM78.pdf#page=6) | Theorem 1 and Lemmas 1–3 and 5, pp. 229–236, for the method of choosing zeros, the valuation estimates and substitution by prime powers. The estimates, support bounds and descent used here are proved in the argument. |
+
+### Decision reviewed-sparse-fourier
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T11:38 |
+| status | proved |
+| reason | Decreasing proportions of zeros suffice under the divergent sum. The integer construction uses a different choice of proportions and the stated descent. The support bound for rational expressions meets the uniqueness hypothesis after passage to the abelian quotients. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Identity (1), injectivity and modular consequences under the group hypotheses, uniqueness under (2) and the integer example (3). |
+| argument | [Argument](#argument) | Whole proof including (4)–(9), the support count, passage to abelian quotients, the integer descent and the fibre sums. |
+| dependency | [C595](Yin_C_A0595_v1.md#decision-reviewed-finite-lattices) | The largest locally finite subgroup, vanishing on character fibres of finite-index subgroups and the finite cyclotomic fields. |
+| dependency | [C592](Yin_C_A0592_v1.md#finite-character-values-and-division) | Cyclotomic integral bases, changes of level and uniformizers. |
+| dependency | [C592 cyclic sums](Yin_C_A0592_v1.md#from-character-values-to-coefficient-sums) | The polynomial calculation following (6) for the integer example. |
+| dependency | [C587](Yin_C_A0587_v1.md#decision-reviewed-completed-ring-evaluations) | Rational evaluation, normalization and geometric expansion at a prime. |
+| dependency | [Hun74](../audits/literature/Hun74/Yin_U003.md#proof-audit) | IV.3.9 for extension of a character with divisible target. |
+| support | [FM78](../literature/pdf/FM78.pdf#page=6) | Theorem 1 and Lemmas 1–3 and 5, pp. 229–236, for the method of choosing zeros, the valuation estimates and substitution by prime powers. The estimates, support bounds and descent used here are proved in the argument. |
+| dependency | [C592 modular consequences](Yin_C_A0592_v1.md#the-remaining-support-and-injectivity) | The last implication from injectivity, using [C587 on bordered ranks](Yin_C_A0587_v1.md#the-bordered-test-and-stable-finiteness) and [C582 (3) and (5)](Yin_C_A0582_v1.md#the-two-conditions-used-for-modular-reduction) for finite support and composite moduli. |
+| review | [Independent finding R545](../audits/reviews/Yin_R_A0545_v1.md#finding) | Full argument including (1)–(9), the support growth of the example, coefficient recovery and the modular consequences under the stated group hypotheses. |

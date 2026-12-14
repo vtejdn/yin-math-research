@@ -145,3 +145,24 @@ The [matrix obstruction of C594](../claims/Yin_C_A0594_v1.md#decision-reviewed-a
 In the [finite lattices of C595](../claims/Yin_C_A0595_v1.md#decision-reviewed-finite-lattices) the denominator loss for a subgroup character depends only on the index.
 For a rational expression the support at a given precision also has a growth bound from the finite lists in that expression.
 Test whether this prevents vanishing of every character sum on a product of two Prüfer groups.
+
+## Singular lifts and simultaneous diagonal copies
+
+The [estimate of C598](../claims/Yin_C_A0598_v1.md#decision-reviewed-singular-lifts) works on the original group.
+It adds rank losses at relatively prime moduli even when the common lift is singular.
+For polynomial matrices the costs add at distinct integer arguments with multiplicities, without a coprimality requirement.
+In particular a two-term residue in the evaluation kernel can only occur at two with relative order two.
+It remains to exclude that case on the original group alone.
+
+The [support bound of C597](../claims/Yin_C_A0597_v1.md#decision-reviewed-sparse-fourier) rules out the obstruction from two independent Prüfer groups.
+For a locally finite normal subgroup the [common products of C600](../claims/Yin_C_A0600_v1.md#decision-reviewed-diagonal-products) permit restriction to a perfect subgroup.
+The [twisted trace in C601](../claims/Yin_C_A0601_v1.md#decision-reviewed-twisted-traces) handles even that subgroup by taking commutators with a maximal abelian normal subgroup at each precision.
+The costs of the two character selections are independent of this finite subgroup.
+The next test concerns elements of arbitrarily large finite order in a finitely generated subgroup outside the locally finite part.
+
+## Trace loss for layered matrices
+
+The [two cyclic coordinates of C599](../claims/Yin_C_A0599_v1.md#decision-reviewed-cyclic-coordinates) remove a factor of order \(\log\log n\) from the general cost of C482.
+The revised test of determinant class for three terms per row and column has cost \(O(n\log^2(2+n))\).
+A bounded number of layers brings this down to \(O(n\log(2+n))\).
+The remaining difficulty in attaining the latter bound for general permutations is how to perform a different conditional translation at each step without reading all bits of the address at each layer.

@@ -265,7 +265,7 @@ This argument leaves open whether the indicated involutions can occur.
 
 ## Current assessment
 
-[Selected decision](#decision-simultaneous-rank-losses)
+[Selected decision](#decision-reviewed-singular-lifts)
 
 ## Assessment history
 
@@ -287,3 +287,23 @@ This argument leaves open whether the indicated involutions can occur.
 | support | [C591 v2](Yin_C_A0591_v2.md#an-integral-matrix-for-powers-of-a-fraction) | Single-prime test with an injective lift motivating the use of (7) on the truncated kernels. |
 | support | [C591 v2](Yin_C_A0591_v2.md#residues-of-analytic-zeroes) | Bordered reduction adapted to several primes and rectangular matrices. |
 | support | [C530](Yin_C_A0530_v1.md#multiple-orders-at-distinct-points) | Truncated polynomial multiplication at several points and the convention for multiplicity in (2). |
+
+### Decision reviewed-singular-lifts
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T11:38 |
+| status | proved |
+| reason | Truncated multiplication retains the required rank loss after taking powers on the constant support. The last coefficient map gives a bounded shear and a common Gram term. Its fixed logarithm disappears in the first limit, and interpolation then gives the simultaneous estimate. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Inequalities (1)–(3), the converse, sharp examples and two-term residues. |
+| argument | [Argument](#argument) | Power and pencil construction, bounded determinant calculation, interpolation, common bordered lift and two-term restriction. |
+| dependency | [HS07](../audits/literature/HS07/Yin_U001.md#bounded-triangular-factorization) | Bounded triangular logarithms on the retained spaces and their corners with inherited traces in (8). |
+| dependency | [FK52](../audits/literature/FK52/Yin_U001.md#bounded-multiplicativity-and-the-finite-tracial-adaptation) | Bounded determinant multiplicativity for the shear, the Gram matrix and the inverse shift powers in (8). |
+| dependency | [C587](Yin_C_A0587_v1.md#decision-reviewed-completed-ring-evaluations) | Evaluation homomorphism, analytic pivot invertibility and normalization for (3). |
+| support | [C591 v2](Yin_C_A0591_v2.md#an-integral-matrix-for-powers-of-a-fraction) | Single-prime test with an injective lift motivating the use of (7) on the truncated kernels. |
+| support | [C591 v2](Yin_C_A0591_v2.md#residues-of-analytic-zeroes) | Bordered reduction adapted to several primes and rectangular matrices. |
+| support | [C530](Yin_C_A0530_v1.md#multiple-orders-at-distinct-points) | Truncated polynomial multiplication at several points and the convention for multiplicity in (2). |
+| review | [Independent finding R546](../audits/reviews/Yin_R_A0546_v1.md#finding) | Whole proof of (1)–(3), both limits, interpolation, common borders and the two-term restriction. |

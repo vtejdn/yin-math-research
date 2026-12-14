@@ -288,7 +288,7 @@ It provides neither a realization as the subgroup in the statement nor an elemen
 
 ## Current assessment
 
-[Selected decision](#decision-perfect-subgroups)
+[Selected decision](#decision-reviewed-diagonal-products)
 
 ## Assessment history
 
@@ -312,3 +312,26 @@ It provides neither a realization as the subgroup in the statement nor an elemen
 | dependency | [C559](Yin_C_A0559_v1.md#polynomial-tests-for-the-two-assertions) | Passage of the determinant bound to a product with a sofic group. |
 | dependency | [Hun74](../audits/literature/Hun74/Yin_U003.md#proof-audit) | IV.3.9 for extension of a character with divisible target. |
 | support | [Berrick and Downey](../literature/pdf/BD84.pdf#page=1) | Proposition 1.1 and (3.2) for the McLain example verified directly here. |
+
+### Decision reviewed-diagonal-products
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T11:38 |
+| status | proved |
+| reason | The separate cosets allow the whole product algebra to be tested at each precision. The character combinations retain the cost bound before restricting to a subgroup containing the commutator. Passage to descending intersections gives the claimed perfect subgroup. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Identity (1), the smaller perfect subgroup, injectivity, the modular comparison and the bounds (2)–(3) with passage to descending intersections. |
+| argument | [Argument](#argument) | Whole proof including the sofic radical of the product, distinct finite coordinates for the cosets, the common coefficient bound, character selection, subgroup restriction and the limitation. |
+| dependency | [C595](Yin_C_A0595_v1.md#decision-reviewed-finite-lattices) | The largest locally finite subgroup and (2) for the full list of coefficients from one rational expression. |
+| dependency | [C597](Yin_C_A0597_v1.md#decreasing-proportions-give-uniqueness) | The finite polynomial construction and its valuation estimates. |
+| dependency | [C587](Yin_C_A0587_v1.md#decision-reviewed-completed-ring-evaluations) | Rational operations, evaluation and division at finite precision. |
+| dependency | [C592](Yin_C_A0592_v1.md#the-remaining-support-and-injectivity) | Bordered rank comparison and finite-support reduction from injectivity. |
+| dependency | [C373 v3](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Affiliated embeddings under group inclusions. |
+| dependency | [C559](Yin_C_A0559_v1.md#polynomial-tests-for-the-two-assertions) | Passage of the determinant bound to a product with a sofic group. |
+| dependency | [Hun74](../audits/literature/Hun74/Yin_U003.md#proof-audit) | IV.3.9 for extension of a character with divisible target. |
+| support | [Berrick and Downey](../literature/pdf/BD84.pdf#page=1) | Proposition 1.1 and (3.2) for the McLain example verified directly here. |
+| dependency | [C597 support](Yin_C_A0597_v1.md#support-of-a-rational-expression-and-the-normal-subgroup) | The exponential bound (7) for a fixed rational expression. |
+| review | [Independent finding R548](../audits/reviews/Yin_R_A0548_v1.md#finding) | Whole proof and hypotheses including the finite test, precision selection, chain intersection, subgroup conclusions and the McLain example. |

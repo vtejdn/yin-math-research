@@ -401,6 +401,11 @@ The [finite residual in C592](../claims/Yin_C_A0592_v1.md#statement) is the inte
 The [two costs in C593](../claims/Yin_C_A0593_v1.md#statement) use successive projections for the entire power and one angle for each split, respectively.
 The [denominator test in C595](../claims/Yin_C_A0595_v1.md#tests-at-finite-precision) uses a fixed power of the prime for all products within one truncation.
 The [extra coefficient in C596](../claims/Yin_C_A0596_v1.md#statement) generates a larger algebra before taking the actual regular closure.
+The [growth condition in C597](../claims/Yin_C_A0597_v1.md#fourier-uniqueness-and-a-limitation) counts the coefficients surviving at each precision.
+The [truncated multiplication in C598](../claims/Yin_C_A0598_v1.md#statement) uses a separate integer order at each integer argument.
+The [two cyclic coordinates in C599](../claims/Yin_C_A0599_v1.md#two-cyclic-coordinates-and-the-product-formula) share a central element whose order is the larger of the two periods.
+The [bounded algebras in C600](../claims/Yin_C_A0600_v1.md#the-simultaneous-bounds) bound coefficient denominators simultaneously for all products of the selected generators.
+The [words in C601](../claims/Yin_C_A0601_v1.md#word-maps-in-the-simultaneous-bounds) allow arbitrary constants, inverses and repeated occurrences.
 
 ### Sparse complexes and formal matrix localization
 
