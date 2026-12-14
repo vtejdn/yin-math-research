@@ -448,6 +448,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0468](Yin_R_A0468_v1.md#finding) | The total logarithm at an orbit of convex jumps in C525 | [v1](Yin_R_A0468_v1.md) |
 | [Yin_R_A0469](Yin_R_A0469_v1.md#finding) | An additive logarithmic weight for ordered series at a finitely generated real jump in C526 | [v1](Yin_R_A0469_v1.md) |
 | [Yin_R_A0470](Yin_R_A0470_v1.md#finding) | An integral determinant bound from finite comparisons on convex jumps in C527 | [v1](Yin_R_A0470_v1.md) |
+| [Yin_R_A0471](Yin_R_A0471_v1.md#finding) | An orbit with an abelian upper subgroup in C528 | [v1](Yin_R_A0471_v1.md) |
+| [Yin_R_A0472](Yin_R_A0472_v1.md#finding) | Locally finite lamps in a rational corner over a torsion-free group in C529 | [v1](Yin_R_A0472_v1.md) |
+| [Yin_R_A0473](Yin_R_A0473_v1.md#finding) | Rank losses for jets, cyclic shifts and simultaneous prime circuits in C530 | [v1](Yin_R_A0473_v1.md) |
+| [Yin_R_A0474](Yin_R_A0474_v1.md#finding) | Torsion detected by permutation cocycles in C531 | [v1](Yin_R_A0474_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
