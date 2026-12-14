@@ -554,6 +554,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0574](Yin_R_A0574_v1.md#finding) | Ordered series and corrected descent under the unit condition in C621 | [v1](Yin_R_A0574_v1.md) |
 | [Yin_R_A0575](Yin_R_A0575_v1.md#finding) | Cyclic coefficient stages on the convex hull of a jump stabilizer in C624 | [v1](Yin_R_A0575_v1.md) |
 | [Yin_R_A0576](Yin_R_A0576_v1.md#finding) | Cyclic coefficient stages and a tower of ordered quotients in C625 | [v1](Yin_R_A0576_v1.md) |
+| [Yin_R_A0577](Yin_R_A0577_v1.md#finding) | Finite periods in the upper subgroup of a convex jump in C626 | [v1](Yin_R_A0577_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
