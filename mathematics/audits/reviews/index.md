@@ -558,6 +558,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0578](Yin_R_A0578_v1.md#finding) | Ordered subquotients and the first determinant coefficient in C627 | [v1](Yin_R_A0578_v1.md) |
 | [Yin_R_A0579](Yin_R_A0579_v1.md#finding) | Local denominator bounds at an ordered jump in C628 | [v1](Yin_R_A0579_v1.md) |
 | [Yin_R_A0580](Yin_R_A0580_v1.md#finding) | A change of order for one determinant comparison in C629 | [v1](Yin_R_A0580_v1.md) |
+| [Yin_R_A0581](Yin_R_A0581_v1.md#finding) | Determinant inequalities under finite multiplication tests in C630 | [v1](Yin_R_A0581_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
