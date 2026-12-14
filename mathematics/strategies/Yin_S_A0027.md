@@ -44,3 +44,10 @@ Test which changes of the action preserve rational matrix units and the degree o
 For a group \(G\) and a prime \(p\), examine the cocycle \(g\mapsto g-1\) into the augmentation ideal of \(\mathbb F_pG\).
 Its orbit condition is useful only if the corresponding cover detects torsion and carries the required representation.
 Check each of these two requirements separately.
+
+The [finite changes of sites in C532](../claims/Yin_C_A0532_v1.md#decision-reviewed-finite-site-lift) allow isomorphisms at the other sites.
+The example there acts transitively on the nonzero vectors of an infinite binary direct sum and has no detecting cocycle of the earlier kind.
+For the [augmentation ideal in C533](../claims/Yin_C_A0533_v1.md#decision-reviewed-relative-rigidity), the resulting graph can be torsion-free even though no nonzero corner with the required Fourier supports exists.
+An infinite subgroup with relative property (T) gives this obstruction when the lifted cocycle factors through the indicated permutation module.
+Test realizations with a different factorization or with only the trace requirement.
+In the latter case the argument for pulling back a quotient must be replaced.

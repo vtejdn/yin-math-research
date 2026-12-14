@@ -348,6 +348,9 @@ The [ratio in C528](../claims/Yin_C_A0528_v1.md#factoring-over-finite-sets-of-de
 The [representations in C529](../claims/Yin_C_A0529_v1.md#statement) have a prescribed group degree and rational coefficients on the kernel of the quotient.
 The [higher orders of evaluation in C530](../claims/Yin_C_A0530_v1.md#multiple-orders-at-distinct-points) use multiplication on truncated polynomials.
 The [cycle test in C531](../claims/Yin_C_A0531_v1.md#statement) asks for a nontrivial product in at least one cycle of each nonidentity torsion element.
+The [two actions of C532](../claims/Yin_C_A0532_v1.md#statement) may differ on finitely many sites at each group element.
+The [relative property (T) convention and factorization in C533](../claims/Yin_C_A0533_v1.md#statement) specify the obstruction to the prescribed Fourier supports.
+The [projections of C534](../claims/Yin_C_A0534_v1.md#statement) are obtained by alternating inverse images and twisted closed images.
 
 ### Sparse complexes and formal matrix localization
 

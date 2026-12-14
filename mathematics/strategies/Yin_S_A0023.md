@@ -45,6 +45,11 @@ This applies to a quotient equal to Chen's group.
 Without the denominator, test the negative logarithm of the last output after imposing zero on all previous outputs.
 The [faithful trace example of C511](../claims/Yin_C_A0511_v1.md#decision-reviewed-noncanonical-transfer) shows why an argument using only the axioms of a faithful trace cannot give the transfer in general.
 It differs from the group trace on a generator.
+The [limiting projections in C534](../claims/Yin_C_A0534_v1.md#decision-reviewed-cyclic-flags) separate two possible sources of loss in a cyclic pencil.
+For an injective pencil, an infinite negative logarithm for the first product of projections suffices for divergence.
+The second product can have infinite loss even for a determinant-class pencil with a faithful noncanonical trace.
+For a central variable the distinction is measured by a point mass and a punctured logarithmic integral.
+Test whether the first product can have infinite loss with the group trace.
 
 In the other orientation [C508](../claims/Yin_C_A0508_v1.md#decision-reviewed-conditional-lamp-rates) bounds the excess kernel trace by the lamp degree times the expected largest conditional atom.
 For relations divisible by \(q\), regularization at \(\exp(-q)\) detects divergence even on a sequence of singular reductions.

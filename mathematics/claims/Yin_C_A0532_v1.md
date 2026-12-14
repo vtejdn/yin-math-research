@@ -311,7 +311,7 @@ The [finite-rank argument in C522](Yin_C_A0522_v1.md#statement) instead concerns
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-finite-site-lift)
 
 ## Assessment history
 
@@ -331,3 +331,21 @@ The [finite-rank argument in C522](Yin_C_A0522_v1.md#statement) instead concerns
 | dependency | [C531](Yin_C_A0531_v1.md#argument) | Graph product torsion argument, kernel formulas and the precise permutation cocycle test used for comparison. |
 | dependency | [C373 v3](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Subgroup inclusion, reflection of units and affiliated inverses. |
 | dependency | [C497](Yin_C_A0497_v1.md#statement) | Algebraicity over the torsion-free common field and the conditional determinant obstruction. |
+
+### Decision reviewed-finite-site-lift
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T01:23 |
+| status | proved |
+| reason | Equivariant digits allow isomorphisms on the finite sites. The finite sum of intertwiners corrects the exceptional coordinates and has degree zero. The abelianized obstruction to torsion gives the second lift, and the counting argument separates the example from the previous permutation criterion. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Both covers, all consequences under their stated hypotheses, bounded families and unconditional separation from the permutation cocycle criterion. |
+| argument | [Argument](#argument) | Whole argument including the weight comparison, actual inverses, action identities, quotient supports, torsion test and the counting obstruction. |
+| dependency | [C529](Yin_C_A0529_v1.md#argument) | Half projection, return expansion, subgroup and regular representation comparisons, determinant, scalar and fixed-formula consequences. |
+| dependency | [C531](Yin_C_A0531_v1.md#argument) | Graph product torsion argument, kernel formulas and the precise permutation cocycle test used for comparison. |
+| dependency | [C373 v3](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Subgroup inclusion, reflection of units and affiliated inverses. |
+| dependency | [C497](Yin_C_A0497_v1.md#statement) | Algebraicity over the torsion-free common field and the conditional determinant obstruction. |
+| review | [Independent finding R475](../audits/reviews/Yin_R_A0475_v1.md#finding) | All parts, including both covers, first returns and corrections, fixed formulas, eigenvalues and separation. |

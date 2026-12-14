@@ -481,7 +481,7 @@ This example concerns a faithful trace that differs from the group trace.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-cyclic-flags)
 
 ## Assessment history
 
@@ -510,3 +510,30 @@ This example concerns a faithful trace that differs from the group trace.
 | dependency | [C488](Yin_C_A0488_v1.md#pencils-and-the-total-size-of-their-rank-drops) | The evaluation argument for countably many losses, applied here to arbitrary bounded rectangular coefficients. |
 | dependency | [C162](Yin_C_A0162_v1.md#the-integral-pencil-on-lamplighter-intervals) | The integral interval equations, the word polynomials, the trace and the exceptional parameters. |
 | dependency | [C511](Yin_C_A0511_v1.md#decision-reviewed-noncanonical-transfer) | The finite test linearization, simultaneous block ranks, perturbation criterion, word separation and weighting, adapted to the size-six example. |
+
+### Decision reviewed-cyclic-flags
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T01:23 |
+| status | proved |
+| reason | The limiting projections split the pencil into a dense range and an injective block. On the increasing input flag the logarithm is exact for an injective pencil. The circle comparison gives the potential test, including the distinction between the second angle and the full logarithm. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Equations (1)–(7), the transfer and central tests, the lamplighter example and the faithful noncanonical example. |
+| argument | [Argument](#argument) | The two flags, corner comparisons, skew truncation, circle measures and examples including the rank-preserving perturbation. |
+| dependency | [C509](Yin_C_A0509_v1.md#decision-reviewed-cyclic-logarithm) | Height averaging, regularized trace limits and comparison of positive singular values on a subprojection of the initial support. |
+| dependency | [C468](Yin_C_A0468_v1.md#a-local-logarithmic-comparison) | Subharmonicity for bounded rectangular polynomials and the logarithmic growth bound on the mass of the Riesz measure. |
+| dependency | [C508](Yin_C_A0508_v1.md#averaging-the-logarithmic-kernel) | Difference of compactly supported circle averages, with the disk radius enlarged in (9). |
+| dependency | [HS07, Proposition 2.24](../audits/literature/HS07/Yin_U001.md#bounded-triangular-factorization) | Bounded triangular logarithm after polar identification, using the summed corner traces. |
+| dependency | [FK52](../audits/literature/FK52/Yin_U001.md#bounded-multiplicativity-and-the-finite-tracial-adaptation) | Bounded multiplicativity between the support corners in (3). |
+| dependency | [C515](Yin_C_A0515_v1.md#cutting-the-projections) | The two complementary products of projections have identical singular laws on the open unit interval. |
+| dependency | [C515, elimination](Yin_C_A0515_v1.md#the-graph-cuts-and-coefficient-automorphisms) | Bounded invertible changes preserve determinant class for the passage to a pencil. |
+| dependency | [C516](Yin_C_A0516_v1.md#regular-closure-and-scalar-extension) | Matrix regularity and logarithms at the finite stages and on the actual regular closure, including passage to algebraic coefficients. |
+| dependency | [C453](Yin_C_A0453_v1.md#conventions-on-modules-and-traces) | Exact images and kernels of maps on affiliated columns in (5). |
+| dependency | [C347 v7](Yin_C_A0347_v7.md#pseudodeterminants-under-a-change-of-metric) | Change of the omitted-zero logarithm under a bounded similarity in (5). |
+| dependency | [C488](Yin_C_A0488_v1.md#pencils-and-the-total-size-of-their-rank-drops) | The evaluation argument for countably many losses, applied here to arbitrary bounded rectangular coefficients. |
+| dependency | [C162](Yin_C_A0162_v1.md#the-integral-pencil-on-lamplighter-intervals) | The integral interval equations, the word polynomials, the trace and the exceptional parameters. |
+| dependency | [C511](Yin_C_A0511_v1.md#decision-reviewed-noncanonical-transfer) | The finite test linearization, simultaneous block ranks, perturbation criterion, word separation and weighting, adapted to the size-six example. |
+| review | [Independent finding R477](../audits/reviews/Yin_R_A0477_v1.md#finding) | All statements covering the skew flags, finite sections, central measure and both examples with the specific traces. |

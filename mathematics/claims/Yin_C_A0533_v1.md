@@ -342,7 +342,7 @@ The argument for the whole Kazhdan group above uses the fixed vectors of the act
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-relative-rigidity)
 
 ## Assessment history
 
@@ -364,3 +364,23 @@ The argument for the whole Kazhdan group above uses the fixed vectors of the act
 | dependency | [C121](Yin_C_A0121_v1.md#the-obstruction-to-an-amenable-action) | Torsion-freeness in the level-three subgroup of the integral group and the finite-index induction argument. |
 | dependency | [C529](Yin_C_A0529_v1.md#the-regular-representation-and-the-two-transfers) | Regular trace and conditional transfers if rational coefficients were obtained on the graph. |
 | dependency | [C532](Yin_C_A0532_v1.md#transfers-and-uniformity) | Rational corner inverse and conditional eigenvalue consequence on a cover with the specified rational coefficients. |
+
+### Decision reviewed-relative-rigidity
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T01:23 |
+| status | proved |
+| reason | Sparse character changes yield a nonzero invariant section. Its two supports permit multiplication along the color classes, so the Fourier weights give an invariant probability for the affine action. The specified augmentation and semidirect product examples have no finite orbit. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | The finite orbit implication and all three consequences with the stated action and factorization assumptions. |
+| argument | [Argument](#argument) | Whole proof including both character laws, the common support, products of intertwiners, the Fourier argument, graph application and examples. |
+| support | [Pop07](../literature/pdf/Pop07--arxiv-v8.pdf#page=32) | ArXiv v8, Definition 4.1 and the method of Lemma 4.2, pp. 32–33, with the comparison on p. 21. |
+| dependency | [EJZ10](../literature/pdf/EJZ10--arxiv-v2.pdf#page=1) | ArXiv v2, Theorem 1.1 for both elementary groups in the Kazhdan example. |
+| dependency | [CT11](../literature/pdf/CT11--arxiv-v3.pdf#page=2) | ArXiv v3, Theorem 1, (P) implying failure of relative property (T) in the finite-rank contrast. |
+| dependency | [C121](Yin_C_A0121_v1.md#the-obstruction-to-an-amenable-action) | Torsion-freeness in the level-three subgroup of the integral group and the finite-index induction argument. |
+| dependency | [C529](Yin_C_A0529_v1.md#the-regular-representation-and-the-two-transfers) | Regular trace and conditional transfers if rational coefficients were obtained on the graph. |
+| dependency | [C532](Yin_C_A0532_v1.md#transfers-and-uniformity) | Rational corner inverse and conditional eigenvalue consequence on a cover with the specified rational coefficients. |
+| review | [Independent finding R476](../audits/reviews/Yin_R_A0476_v1.md#finding) | Finite orbit implication, graph obstruction, Kazhdan example, finite-rank contrast and the stated external inputs. |
