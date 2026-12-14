@@ -271,7 +271,7 @@ They supply no assertion about ranks or determinants by themselves.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-nested-orders)
 
 ## Assessment history
 
@@ -290,3 +290,20 @@ They supply no assertion about ranks or determinants by themselves.
 | dependency | [AT26](../literature/pdf/AT26.pdf#page=4) | ArXiv v1, Definitions 2.1–2.2 and Theorem 2.5 for the restrictions to the infinite Kazhdan subgroups in use. |
 | dependency | [BJ26](../literature/pdf/BJ26.pdf#page=4) | ArXiv v1, Lemma 2.1 for finite groups and uniform estimates for all powers on each retained component. |
 | dependency | [C553](Yin_C_A0553_v1.md#decision-reviewed-odd-comparison) | The odd root comparison (4)–(5) and the deduction of (12) from the commutator test, used for (3). |
+
+### Decision reviewed-nested-orders
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T04:41 |
+| status | proved |
+| reason | The averaged disagreement with the small-component action is uniformly small over all shifts. Testing the order and half the order chosen on each larger component gives the asserted divisibility and equality of the exponents of two. This yields the conjugation and commutator conclusions. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Simultaneous order rules for finitely many centers, inclusions, conjugations and commutator tests on a common subsequence. |
+| argument | [Argument](#argument) | Uniform comparison, divisibility and the half-order test, transport in both directions and the even mass bound. |
+| dependency | [AT26](../literature/pdf/AT26.pdf#page=4) | ArXiv v1, Definitions 2.1–2.2 and Theorem 2.5 for the restrictions to the infinite Kazhdan subgroups in use. |
+| dependency | [BJ26](../literature/pdf/BJ26.pdf#page=4) | ArXiv v1, Lemma 2.1 for finite groups and uniform estimates for all powers on each retained component. |
+| dependency | [C553](Yin_C_A0553_v1.md#decision-reviewed-odd-comparison) | The odd root comparison (4)–(5) and the deduction of (12) from the commutator test, used for (3). |
+| review | [Independent finding R500](../audits/reviews/Yin_R_A0500_v1.md#finding) | All finite lists of tests, uniform shifts, variable periods, divisibility, transport and the separate even mass estimates. |

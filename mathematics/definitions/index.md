@@ -360,6 +360,10 @@ The [integer multiplicities in C549](../claims/Yin_C_A0549_v1.md#statement) and 
 The [comparison in C553](../claims/Yin_C_A0553_v1.md#statement) uses two nested Kazhdan subgroups and an element with square in the smaller one.
 The [index hypothesis of C554](../claims/Yin_C_A0554_v1.md#statement) concerns a quotient through which an exact coloring action factors.
 The [two-marked implication in C555](../claims/Yin_C_A0555_v1.md#statement) tests a word on all torsion-free sofic quotients of a finite presentation.
+The [component orders in C556](../claims/Yin_C_A0556_v1.md#statement) use separately edited generators for each subgroup.
+The [Heisenberg groups of C557](../claims/Yin_C_A0557_v1.md#heisenberg-groups-with-several-central-coordinates) allow a varying additive group of central coordinates.
+The [extra factors in C558](../claims/Yin_C_A0558_v1.md#statement) lie in level-three congruence groups.
+The [class in C559](../claims/Yin_C_A0559_v1.md#an-effective-class-and-a-diagonal-machine) requires the determinant bound on all finite powers and integral ranks on their products with those factors.
 
 ### Sparse complexes and formal matrix localization
 

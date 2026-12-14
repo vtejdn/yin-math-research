@@ -225,14 +225,16 @@ The separation rests on the [single finite test and source interfaces of C558](Y
 In particular it uses the game and expansion theorems at the scope stated there, with the [weak nonhalting threshold of BCV24](../audits/literature/BCV24/Yin_U001.md#bcv24-u001).
 No full independent proof of those literature results is asserted.
 For the arithmetic tests we use the exact Galois invariance and closed lattice assertions under the integral determinant inequality, not any implication from individual finiteness alone.
-The lifting calculation above is the elementary Newton proof of the simple-root form of Hensel's lemma.
+The lifting calculation above is the elementary Newton proof of [the strong form of Hensel's lemma in Conrad, Theorem 4.1, p. 6](../literature/pdf/ConND.pdf#page=6).
+The derivative may be divisible by three.
+For polynomial content and primitive elements see also [Hungerford, Lemmas III.6.11 and III.6.13](../literature/pdf/Hun74.pdf#page=188) and [Proposition V.6.15(i)](../literature/pdf/Hun74.pdf#page=313).
 No decision procedure for the complete theory of the three-adic field is assumed.
 The [low basis attribution in C466](Yin_C_A0466_v1.md#word-problem-degrees) applies to the marking chosen here.
 The later degree change is an embedding, so the resulting group of a specified degree need not be the same marked quotient of the finite presentation.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-simultaneous-bounds)
 
 ## Assessment history
 
@@ -257,3 +259,30 @@ The later degree change is an embedding, so the resulting group of a specified d
 | dependency | [C555](Yin_C_A0555_v1.md#two-generators-suffice) | Two shifts, word problem degree, products and determinant bounds. |
 | dependency | [C509](Yin_C_A0509_v1.md#statement) | Rank differences for the cyclic extensions in the two shifts. |
 | support | [C426](Yin_C_A0426_v1.md#uniform-specialization-for-sparse-matrices) | Primitive element choice and power basis. |
+
+### Decision reviewed-simultaneous-bounds
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T04:41 |
+| status | proved |
+| reason | The determinant conditions give finite rank tests for algebraic coefficients and the transfer to complex coefficients. The local field calculation enumerates all needed auxiliary patterns. The diagonal program therefore yields a finite source whose distinguished word survives in a low quotient with both bounds and dies in every sofic quotient. The degree changes preserve the two bounds. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | All powers, extra factors, the finite source and distinguished word, division conclusion and degrees. |
+| argument | [Argument](#argument) | Whole argument including (1)–(3), the three-adic enumeration, diagonal program and both choices of degree. |
+| dependency | [C558](Yin_C_A0558_v1.md#statement) | Both alternatives on two letters, including the powers with extra three-adic factors and the [source scope](Yin_C_A0558_v1.md#sources-and-limits). |
+| dependency | [C466](Yin_C_A0466_v1.md#argument) | Polynomial trace constraints, compactness, low basis and the groups with prescribed word problem degree. |
+| dependency | [C469](Yin_C_A0469_v1.md#statement) | Part 1 on all conjugate matrices. |
+| dependency | [C476](Yin_C_A0476_v1.md#statement) | Parts 1 and 3 for complex coefficients and marked limits with the determinant inequality. |
+| dependency | [Division criterion](../ledger/Yin_L_A0001_v1.md#formulation-and-algebraic-interface) | Equivalence with integral complex ranks in the torsion-free case. |
+| dependency | [C513](Yin_C_A0513_v1.md#statement) | Part 1 for the locally indicable quotient. |
+| dependency | [C555](Yin_C_A0555_v1.md#two-generators-suffice) | Two shifts, word problem degree, products and determinant bounds. |
+| dependency | [C509](Yin_C_A0509_v1.md#statement) | Rank differences for the cyclic extensions in the two shifts. |
+| support | [C426](Yin_C_A0426_v1.md#uniform-specialization-for-sparse-matrices) | Primitive element choice and power basis. |
+| review | [Independent finding R503](../audits/reviews/Yin_R_A0503_v1.md#finding) | Full chain including C556 to C558, the game threshold, the rank tests, the extra factors, the diagonal algorithm and the degree assertions. |
+| review | [Independent finding R504](../audits/reviews/Yin_R_A0504_v1.md#finding) | A second complete inspection covering the chain from the game to the single presentation, the arithmetic tests, the extra factors and the two degree constructions. |
+| support | [ConND](../literature/pdf/ConND.pdf#page=6) | Theorem 4.1 on p. 6 for the strong valuation form of the lifting calculation in the argument. |
+| support | [Hun74 on polynomials](../literature/pdf/Hun74.pdf#page=188) | Lemmas III.6.11 and III.6.13 on pp. 162–163 for content and irreducibility. |
+| support | [Hun74 on field generators](../literature/pdf/Hun74.pdf#page=313) | Proposition V.6.15(i) on pp. 287–288 for the primitive element of a finite separable extension. |

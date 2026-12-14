@@ -15,8 +15,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Compare orders across different expanding decompositions and construct finite models using triangular groups with three-dimensional actions. Check rank integrality before reducing the number of generators. |
+| disposition | completed |
+| priority | Recheck the argument if an objection concerns the finite presentation, expansion estimates, rank permanence, effectivity or external inputs. |
 
 ## Mechanism
 
@@ -31,3 +31,17 @@ Use a graph of groups to implement the shifts and the letter detecting the root.
 The edge subgroups should have equality of the [filtrations in C417](../claims/Yin_C_A0417_v1.md#comparing-two-projection-lattices) even with extra direct factors.
 In the last step one needs an effectively closed family that retains the halting models and has both rank and determinant conditions.
 A proof for this family would not imply a lower bound or an integer rank for every torsion-free group.
+
+## Simultaneous bounds on every power
+
+The [order comparison of C556](../claims/Yin_C_A0556_v1.md#decision-reviewed-nested-orders) passes the exponent of two between the expanding components for nested Kazhdan subgroups.
+The [Heisenberg groups of C557](../claims/Yin_C_A0557_v1.md#decision-reviewed-heisenberg-models) therefore suffice for the local rules.
+In the exact case the powers of a normal subgroup of uniformly bounded index have integral complex ranks.
+The [single finite test of C558](../claims/Yin_C_A0558_v1.md#decision-reviewed-single-test) uses a diagonal approximation and the [size-seven constant](../audits/literature/EJZ10/Yin_U001.md#ejz10-u001) to replace the earlier sequence of presentations.
+
+The [diagonal program in C559](../claims/Yin_C_A0559_v1.md#decision-reviewed-simultaneous-bounds) gives a finite presentation and a word killed in every sofic quotient but detected in a quotient with both bounds.
+In particular a single two-generator torsion-free nonsofic group can satisfy complex strong Atiyah and the integral determinant inequality on all its positive finite powers.
+The determinant assertion allows an extra sofic direct factor and the rank assertion permits factors with finite table embeddings into the specified three-adic matrix groups.
+The full independent findings [R503](../audits/reviews/Yin_R_A0503_v1.md#finding) and [R504](../audits/reviews/Yin_R_A0504_v1.md#finding) give the proof and source limits.
+The finite presentation is for the source of the quotient map.
+Neither unrestricted Task is closed by this construction.

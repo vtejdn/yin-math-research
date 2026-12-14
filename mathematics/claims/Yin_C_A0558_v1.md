@@ -53,6 +53,8 @@ The bound of that theorem and Proposition 6.7, (6.6), gives a Kazhdan constant a
                         \ \ge\ \kappa_*:=\frac1{200(d_0+1)} .      \tag{2}
 \]
 Adding inverses does not change the maximum displacement.
+For the strict inequality used to obtain this bound on p. 38 use the [cyclic reordering of the three subgroups](../audits/literature/EJZ10/Yin_U001.md#the-order-of-the-three-subgroups) in Corollary 3.3(b).
+The printed ordering would give equality in that intermediate test.
 The same bound works on every quotient with the images of these generators by pulling back unitary representations.
 
 Choose by integer search a positive even \(a_0\) with
@@ -225,7 +227,7 @@ This result gives a finite test, with no bound on its size intended for practica
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-single-test)
 
 ## Assessment history
 
@@ -252,3 +254,29 @@ This result gives a finite test, with no bound on its size intended for practica
 | dependency | [C476](Yin_C_A0476_v1.md#statement) | Marked rank convergence on sofic groups. |
 | dependency | [C509](Yin_C_A0509_v1.md#statement) | Formula (1) for the ranks on extensions by an infinite cyclic group. |
 | dependency | [ES05](../audits/literature/ES05/Yin_U001.md#es05-u001) | Integral inequality for sofic groups. |
+
+### Decision reviewed-single-test
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T04:41 |
+| status | proved |
+| reason | The diagonal action retains the uniform displacement bound and restores the named generators. Both the finite presentation and the projection to the two congruence groups are computable. The one-coordinate test and shift substitution therefore give one finite pair with the claimed alternatives. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Single pair on two letters, sofic alternatives, rank condition with extra factors and the determinant bound. |
+| argument | [Argument](#argument) | Whole proof including (1)–(3), the diagonal approximation, congruence quotient and both shifts. |
+| dependency | [C495](Yin_C_A0495_v1.md#a-computable-test-of-the-action-on-a-finite-set) | Finite permutation test and its converse at the [weak nonhalting threshold](../audits/literature/BCV24/Yin_U001.md#bcv24-u001). |
+| dependency | [C494](Yin_C_A0494_v1.md#words-to-be-used-in-the-coloring-rules) | Elementary words, local rules and binary table applied with seven blocks. |
+| dependency | [C493](Yin_C_A0493_v1.md#statement) | Recovery of passing fractions from the actual diagonal sofic approximation. |
+| dependency | [EJZ10](../literature/pdf/EJZ10--arxiv-v2.pdf#page=39) | Proposition 6.7 and Theorem 6.9 over the integers at size seven, with (6.6). |
+| dependency | [FV01](../literature/pdf/FV01.pdf#page=30) | Presentation (26) in the arXiv v1 edition, with the attribution stated there. |
+| dependency | [C557](Yin_C_A0557_v1.md#argument) | Heisenberg construction, extraction on a positive proportion, graph and rank comparison with extra factors. |
+| dependency | [C555](Yin_C_A0555_v1.md#passing-to-systems-on-torsion-free-groups) | Section embedding, finite products and two-letter substitution including permanence of soficity. |
+| dependency | [JZ19](../audits/literature/JZ19/Yin_U001.md#torsion-free-p-adic-analytic-pro-p-groups) | Corollary 1.2(4) for the discrete matrix groups in (1). |
+| dependency | [C476](Yin_C_A0476_v1.md#statement) | Marked rank convergence on sofic groups. |
+| dependency | [C509](Yin_C_A0509_v1.md#statement) | Formula (1) for the ranks on extensions by an infinite cyclic group. |
+| dependency | [ES05](../audits/literature/ES05/Yin_U001.md#es05-u001) | Integral inequality for sofic groups. |
+| review | [Independent finding R502](../audits/reviews/Yin_R_A0502_v1.md#finding) | All assertions including the numerical bound after cyclic reordering, the use of the positive fraction in C557 and preservation of ranks including the extra factors. |
+| support | [Numerical check](../audits/literature/EJZ10/Yin_U001.md#ejz10-u001) | At size seven the cyclic order of the three subgroups gives the strict inequality in the proof of the stated bound. |

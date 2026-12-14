@@ -414,7 +414,7 @@ The claim concerns its specified subgroup and its powers.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-heisenberg-models)
 
 ## Assessment history
 
@@ -445,3 +445,34 @@ The claim concerns its specified subgroup and its powers.
 | dependency | [ES05](../audits/literature/ES05/Yin_U001.md#es05-u001) | Integral determinant bound on sofic groups. |
 | support | [C554](Yin_C_A0554_v1.md#a-sofic-group-with-a-commuting-letter) | Finite tables and the section construction. |
 | support | [C411](Yin_C_A0411_v1.md#ranks-subgroups-and-quotient-classes) | The convention for amenable actions on sets. |
+
+### Decision reviewed-heisenberg-models
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T04:41 |
+| status | proved |
+| reason | The smaller subgroups transport every required central order. The kernel of the triangular action admits finite tables with free letters. The congruence vertex and the two types of loop preserve the required integer ranks after adding direct factors. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Effective presentation and both implications, including the special choice of acting group. |
+| argument | [Argument](#argument) | Whole proof including (1)–(10), extra direct factors and passage to the image. |
+| dependency | [C556](Yin_C_A0556_v1.md#statement) | Comparison of exponents for inclusions and conjugation, order tests and even mass. |
+| dependency | [C553](Yin_C_A0553_v1.md#comparing-the-orders-and-recovering-the-coloring) | Recovery of a finite model from the exponents. |
+| dependency | [EJZ10](../literature/pdf/EJZ10--arxiv-v2.pdf#page=1) | Theorem 1.1 at elementary size three over the integers. |
+| dependency | [Sha99](../literature/pdf/Sha99.pdf#page=9) | Theorem 2.1, p. 152, on the two-coordinate planes. |
+| dependency | [Normal forms](Yin_C_A0377_v3.md#normal-form-source) | DW13 v3, pp. 22–25, for HNN normal forms. |
+| dependency | [C428](Yin_C_A0428_v1.md#actions-on-finite-dimensional-spaces) | The extension criterion with a rational representation, applied to all vertex powers. |
+| dependency | [C417](Yin_C_A0417_v1.md#conclusions) | Parts 2 and 3 for the graph rank comparison, finite index and amenable actions. |
+| dependency | [C459](Yin_C_A0459_v1.md#statement) | Direct factors including the additional sofic factor. |
+| dependency | [C555](Yin_C_A0555_v1.md#a-uniform-bound-in-the-halting-case) | Choice of the acting group, residual finiteness, congruence kernel and index. |
+| dependency | [C377 v5](Yin_C_A0377_v5.md#a-torsion-free-congruence-group-at-every-prime) | Torsion-free compact analytic congruence groups and explicit embeddings of finite-rank free groups at level three. |
+| dependency | [JZ19](../audits/literature/JZ19/Yin_U001.md#torsion-free-p-adic-analytic-pro-p-groups) | Corollary 1.2(4) for the underlying discrete groups. |
+| dependency | [C476](Yin_C_A0476_v1.md#statement) | Convergence of complex ranks on image groups. |
+| dependency | [ES05](../audits/literature/ES05/Yin_U001.md#es05-u001) | Integral determinant bound on sofic groups. |
+| support | [C554](Yin_C_A0554_v1.md#a-sofic-group-with-a-commuting-letter) | Finite tables and the section construction. |
+| support | [C411](Yin_C_A0411_v1.md#ranks-subgroups-and-quotient-classes) | The convention for amenable actions on sets. |
+| review | [Independent finding R501](../audits/reviews/Yin_R_A0501_v1.md#finding) | The construction and both implications, source interfaces, the finite-index kernel, graph, all powers and the three-adic application. |
+| support | [Dey65](../literature/pdf/Dey65.pdf#page=17) | Theorem (7.1), p. 77, for the residual finiteness of a free product, attributed there to Gruenberg. The proof here uses explicit permutations. |
+| support | [Section convention](Yin_C_A0377_v4.md#a-wreath-embedding-with-a-fixed-action-convention) | The argument in (6) and (7) of C557 uses free letters on a coset space and the subsequent finite approximation uses the section cocycle. |
