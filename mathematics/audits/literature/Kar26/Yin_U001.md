@@ -671,3 +671,25 @@ No unsupported random-matrix convergence, all-point attainment, Brown-support eq
 For reuse of the main formula, preserve the Hilbert–Schmidt order, normalized trace, extended-valued boundary supremum and faithful operator setting, and include the corrected affine algebraicity input when using the atom/log-integrability refinement.
 
 The [concept index](<../../../definitions/index.md#capacity-and-affine-determinants>) locates the closed-domain objective and unitary-normalizer definitions retained here.
+
+<a id="v2-edition-comparison"></a>
+## ArXiv v2 edition comparison (11 December 2026)
+
+The retained v2 edition is [arXiv:2610.15180v2](https://arxiv.org/abs/2610.15180v2), revised 11 December 2026, 58 pages, saved locally as [Kar26--arxiv-v2.pdf](../../../literature/pdf/Kar26--arxiv-v2.pdf) with [searchable contents](../../../literature/contents/Kar26--arxiv-v2.md); printed and one-based PDF page numbers agree throughout.
+This targeted inspection read Section 1 (pp. 3–9), Section 8.2 (pp. 35–37), Sections 9–11 (pp. 37–48), Appendix B (pp. 51–55), Appendix C (pp. 55–57), and the references (pp. 57–58) of v2; Sections 2–8.1 and Appendix A of v2 were not re-audited line by line from scratch, so the full-proof inspection above remains tied to v1 except where explicitly checked below.
+
+The main statements and numbering in v2 are as follows:
+
+- Theorem 1.1 and Theorem 8.1 (pp. 5, 33) state the real-axis variational formula \(\log\Delta(S_a-z)=-\tfrac12+\inf_{b\in\mathcal F}F_z(b)\) in \([-\infty,\infty)\) for every \(z\in\mathbb R\), with value \(-\infty\) if and only if \(z\) is an atom of \(\mu_{S_a}\) and with the regularized scales \(b_\varepsilon\) forming a minimizing sequence.
+- Definition 1.2, Theorem 1.3, Proposition 9.1, Proposition 9.2, Proposition 9.3, Corollary 9.4, Proposition 9.5, Example 9.8, and Remark 9.9 (pp. 6, 37–43) treat attainment at nondegenerate regular points and feasible unitary normalizers, noting non-uniqueness in indefinite spectral gaps; Corollary 9.4 corresponds to v1 Corollary 9.3 after the insertion of Proposition 9.2.
+- Theorem 1.4, Theorem 11.3, and Corollary 11.4 (pp. 6, 46–48) give the centered capacity identity \(\inf_{b\in\mathcal F}\Delta(b)=\operatorname{Cap}(\eta)^{1/(2m)}\) and recover the Mai–Speicher formula; Lemma 11.2 (pp. 45–46) now supplies a self-contained proof of symmetric scalability \(\eta(C)=C^{-1}\) for strictly positive Hilbert–Schmidt selfadjoint maps by minimizing \(g(C):=\operatorname{tr}(C\eta(C))-2\log\det C\), removing v1's external reliance on Kar26b.
+- Corollary 1.5 and Corollary 10.1 (pp. 7, 43–44) apply hermitization \(H_z\in M_{2m}(\mathbb C)\otimes\mathcal A\) to arbitrary complex-coefficient matrix semicirculars \(S=a_0\otimes 1+\sum_i a_i\otimes s_i\), giving \(\log\Delta(S-z)=-\tfrac12+\inf_{b\in\mathcal F^h}F_z^h(b)\) and recovering the Brown measure as \((2\pi)^{-1}\nabla_z^2\) of the right-hand side.
+
+Three substantive additions and repairs distinguish v2 from v1:
+
+- Section 8.2 (pp. 35–37, Corollary 8.3 and Lemma 8.4) and Appendix C (pp. 55–57) derive the selfadjoint case of Yin's unconstrained variational formula (citing Hexagon v1 `2610.00180v1`, Theorem 1.3 and Proposition 4.7) from Theorem 8.1, proving the quadratic comparison Lemma 8.4 via the Sylvester-equation trial matrix and proving \(\Phi(q_\varepsilon)=F_z(b_\varepsilon)\) along \(q_\varepsilon:=-\operatorname{Im}G(z+i\varepsilon)/\varepsilon\), which converges to \(-G'(z)\) when \(S_a-z\) is invertible.
+- Remark 10.3 (p. 44; see also p. 7) records the relation to CKMYZ26 (citing arXiv:2611.12785), noting that CKMYZ26 obtains the hermitized form of Theorem 3.1, proves support-spectrum equality for scalar semicircular polynomials, and proves \(L^1_{\mathrm{loc}}\) convergence in expectation of GUE polynomial potentials while leaving the pointwise \(z=0\) Mai–Speicher conjecture open.
+- Appendix B (pp. 51–55) explicitly repairs the v1 affine-algebraicity citation-scope omission by applying the holomorphic implicit function theorem at \((0,I)\) to the affine polynomial system \(\widetilde G(t)-I-ta\widetilde G(t)-t^2\eta(\widetilde G(t))\widetilde G(t)=0\) for \(\widetilde G(t)=(\mathrm{id}\otimes\tau)[(I-tS_a)^{-1}]\), and cites Brieskorn–Knörrer (Section 8.3, Theorem 1) for convergent Puiseux expansions in Lemma B.1.
+
+The former v1 Section 12 is removed in v2, with its Yin26 and CKMYZ26 discussions reorganized into Section 8.2, Remark 10.3, and Appendix C.
+Two minor v1 qualifications remain in v2: Section 1 (p. 4) still writes "tracial noncommutative probability space" without explicitly stating faithfulness, and the proof of Corollary 10.1 (p. 44) still prints \(\ker H_z=\ker(S-z)\oplus\ker((S-z)^*)\) with the two summands reversed (harmless to the trace and conclusion).
