@@ -63,7 +63,7 @@ We record four elementary tracial facts valid in every finite von Neumann algebr
     \log\Delta_{\operatorname{tr}_m\otimes\sigma}(U)=\sum_{\ell=1}^q\frac{m_\ell}{m}\log\Delta_{\operatorname{tr}_{m_\ell}\otimes\sigma}(D_\ell)
    \]
    for any upper block-triangular \(U\in M_m(\mathcal N)\) with diagonal blocks \(D_\ell\in M_{m_\ell}(\mathcal N)\) (including the extended value \(-\infty\)).
-   Moreover, \(U\) is invertible in \(M_m(\mathcal N)\) if and only if every \(D_\ell\) is invertible in \(M_{m_\ell}(\mathcal N)\): in the two-block case, invertibility of \(U\) makes the lower-right block of \(U^{-1}\) a right inverse of \(D_2\), hence a two-sided inverse by finiteness of \(M_{d_2}(\mathcal N)\), and block elimination \(U=\begin{pmatrix}I&-CD_2^{-1}\\0&I\end{pmatrix}\begin{pmatrix}D_1&0\\0&D_2\end{pmatrix}\) gives invertibility of \(D_1\) (and conversely), with induction giving the general case.
+   Moreover, \(U\) is invertible in \(M_m(\mathcal N)\) if and only if every \(D_\ell\) is invertible in \(M_{m_\ell}(\mathcal N)\): in the two-block case, invertibility of \(U\) makes the lower-right block of \(U^{-1}\) a right inverse of \(D_2\), hence a two-sided inverse by finiteness of \(M_{d_2}(\mathcal N)\), and block elimination \(U=\begin{pmatrix}I&CD_2^{-1}\\0&I\end{pmatrix}\begin{pmatrix}D_1&0\\0&D_2\end{pmatrix}\) (with inverse elimination factor \(\begin{pmatrix}I&-CD_2^{-1}\\0&I\end{pmatrix}\)) gives invertibility of \(D_1\) (and conversely), with induction giving the general case.
    Finally, for any \(B\in\mathcal N\) and any nonconstant rational function \(f=p/q\) with coprime polynomials \(p,q\) and no poles on \(\operatorname{spec}(B)\), \(q(B)\) is invertible and factoring \(p(\lambda)-zq(\lambda)\) over \(\mathbb C\) gives by multiplicativity
    \[
     \log\Delta_\sigma(f(B)-z1)=\log\Delta_\sigma(p(B)-zq(B))-\log\Delta_\sigma(q(B))=\int_{\mathbb C}\log|f(\lambda)-z|\,d\mu_B(\lambda),
@@ -90,7 +90,7 @@ We record four elementary tracial facts valid in every finite von Neumann algebr
    \[
     b(B(w))=\frac{2}{\pi}\int_{|z|<R}\log\Delta_\sigma(B(w)-z1)\,d^2z-2R^2\log R+R^2.
    \]
-   Replacing \(\log\Delta_\sigma(B(w)-z1)\) by \(\frac12\sigma(\log((B(w)-z1)^*(B(w)-z1)+\epsilon 1))\) produces subharmonic functions \(b_\epsilon(w)\) (by item 3 and differentiation/mean-value integration over \(|z|<R\)) that decrease monotonically to the finite limit \(b(B(w))\) as \(\epsilon\downarrow 0\) (bounded above uniformly for \(0<\epsilon\le R^2\) by \(\log(5R^2)\) in the integrand); hence \(w\mapsto b(B(w))\) is subharmonic on \(W\).
+   Replacing \(\log\Delta_\sigma(B(w)-z1)\) by \(\frac12\sigma(\log((B(w)-z1)^*(B(w)-z1)+\epsilon 1))\) produces subharmonic functions \(b_\epsilon(w)\) (by item 3 and mean-value integration over \(|z|<R\)) that decrease monotonically to the finite limit \(b(B(w))\) as \(\epsilon\downarrow 0\) (the integrand is bounded above uniformly on \(\{|z|<R\}\) for \(0<\epsilon\le R^2\) by \(\frac12\log(5R^2)\), since \(\|(B(w)-z1)^*(B(w)-z1)+\epsilon 1\|\le (2R)^2+R^2=5R^2\)); hence \(w\mapsto b(B(w))\) is subharmonic on \(W\).
    For every integer \(\ell\ge 1\), item 1 gives \(u_\ell(w):=\int_{\mathbb C}|z|^{2\ell}\,d\mu_{B(w)}(z)=b(B(w)^\ell)\), and for every holomorphic scalar function \(f\), \(e^{\operatorname{Re}f(w)}u_\ell(w)=b(e^{f(w)/2}B(w)^\ell)\) is subharmonic.
    Hence whenever \(h\) is harmonic near a closed disk and \(\log u_\ell\le h\) on its boundary (writing \(h=\operatorname{Re}f\) locally), the maximum principle for the subharmonic function \(e^{-h}u_\ell\) gives \(\log u_\ell\le h\) inside the disk, so \(\log u_\ell\) is subharmonic (or identically \(-\infty\)) on each connected component of \(W\).
    Consequently \(M_\ell(w):=\bigl(\int_{\mathbb C}|z|^{2\ell}\,d\mu_{B(w)}(z)\bigr)^{1/(2\ell)}=\exp((2\ell)^{-1}\log u_\ell(w))\) is finite and subharmonic on \(W\) (taking \(M_\ell\equiv 0\) on any component where \(u_\ell\equiv 0\)), and \(M_\ell(w)\uparrow r_B(B(w)):=\max\{|z|:z\in\operatorname{supp}\mu_{B(w)}\}\) as \(\ell\to\infty\) because \(\mu_{B(w)}\) is a compactly supported probability measure.
@@ -119,7 +119,7 @@ By Burnside's theorem, for each \(\ell\in\{1,\dots,q\}\) there exist \(m_\ell^2\
 
 The finitely many entries of \(S\), \(S^{-1}\), and all \(A_j^{(\ell)}\) generate a finite extension \(K/\mathbb C(z)\) inside \(F\).
 Since \(\operatorname{char}\mathbb C(z)=0\), the primitive element theorem yields \(\theta\in K\) with \(K=\mathbb C(z)(\theta)\).
-Let \(p(z,t)\in\mathbb C[z,t]\) be the minimal polynomial of \(\theta\) over \(\mathbb C(z)\) cleared of \(z\)-denominators (so \(p\) is irreducible over \(\mathbb C(z)\) with \(\deg_t p\ge 1\)).
+Let \(p(z,t)\in\mathbb C[z,t]\) be the minimal polynomial of \(\theta\) over \(\mathbb C(z)\) cleared of \(z\)-denominators and chosen primitive in \(\mathbb C[z][t]\) (so \(p\) is irreducible in \(\mathbb C[z,t]\) with \(\deg_t p\ge 1\)).
 Every entry of \(S\), \(S^{-1}\), and \(A_j^{(\ell)}\), as well as each \(d_\ell\), can be written as \(f=U_f(z,\theta)/Q_f(z,\theta)\) with \(U_f,Q_f\in\mathbb C[z,t]\) and \(Q_f(z,\theta)\neq 0\) in \(K\).
 For each nonzero element \(g\in K\) drawn from the finite list consisting of all denominators \(Q_f(z,\theta)\), all determinants \(d_\ell\), and one chosen nonzero matrix entry from each block \(A^{(\ell)}\) that is not identically zero over \(K\), take the minimal polynomial of \(g\) over \(\mathbb C(z)\) and clear denominators; its constant term (in the indeterminate of the minimal polynomial) is a nonzero polynomial in \(\mathbb C[z]\).
 Define the finite exceptional set \(\Lambda\subset\mathbb C\) to be the union of:
@@ -129,7 +129,7 @@ Define the finite exceptional set \(\Lambda\subset\mathbb C\) to be the union of
 
 Let \(\Omega\subset\mathbb C\setminus\Lambda\) be any simply connected domain.
 Because the leading \(t\)-coefficient and \(t\)-discriminant of \(p(z,t)\) do not vanish on \(\Omega\), the equation \(p(z,t)=0\) defines \(\deg_t p\) distinct simple holomorphic roots on \(\Omega\); choose one holomorphic branch \(\theta:\Omega\to\mathbb C\).
-Every polynomial relation in \(\mathbb C[z,t]\) satisfied by the algebraic element \(\theta\in K\) is divisible by \(p(z,t)\) in \(\mathbb C(z)[t]\) and therefore vanishes after substituting \(t=\theta(z)\) on \(\Omega\).
+Every polynomial relation in \(\mathbb C[z,t]\) satisfied by the algebraic element \(\theta\in K\) is divisible by \(p(z,t)\) in \(\mathbb C[z,t]\) (by Gauss's lemma) and therefore vanishes after substituting \(t=\theta(z)\) on \(\Omega\).
 In particular, each element \(g\) in the finite list above satisfies its cleared minimal polynomial after substitution, whose nonvanishing constant term on \(\Omega\) prevents \(g(z)\) from vanishing anywhere on \(\Omega\).
 Hence all denominators \(Q_f(z,\theta(z))\) are nonvanishing on \(\Omega\), making \(S:\Omega\to\operatorname{GL}_m(\mathbb C)\), \(S^{-1}\), and \(A_j^{(\ell)}:\Omega\to M_{m_\ell}(\mathbb C)\) holomorphic on \(\Omega\) with \(S(z)^{-1}A_j(z)S(z)\) upper block-triangular and diagonal tuples \(A^{(\ell)}(z)=(A_1^{(\ell)}(z),\dots,A_n^{(\ell)}(z))\).
 Moreover, \(d_\ell(z)\neq 0\) on \(\Omega\), so the \(m_\ell^2\) chosen word matrices span \(M_{m_\ell}(\mathbb C)\) at every \(z\in\Omega\), which forces \(A^{(\ell)}(z)\) to be irreducible at every \(z\in\Omega\).
@@ -163,8 +163,8 @@ Because each \(\nabla^2 V_{\rho,\ell}\) is a nonnegative Radon measure and \(m_\
 
 Fix \(\rho\in[0,1)\) and let \(\Lambda\) be the finite exceptional set from Step 2.
 Let \(D\) be any open disk with \(\overline D\subset\mathbb C\setminus(\operatorname{supp}\mu_{T_\rho}\cup\Lambda)\).
-Pick \(z_*\in\mathbb C\setminus(\Lambda\cup\operatorname{spec}(T_\rho))\) (for instance, any \(z_*\notin\Lambda\) with \(|z_*|>\|T_\rho\|\)).
-Because \(\Lambda\) is finite, \(\mathbb C\setminus(\Lambda\cup\overline D)\) is path-connected, so \(\overline D\) and \(z_*\) can be joined by a simple arc in \(\mathbb C\setminus\Lambda\); taking a sufficiently small tubular neighborhood of \(\overline D\cup\gamma\) gives a simply connected domain \(\Omega\subset\mathbb C\setminus\Lambda\) containing \(D\) and \(z_*\).
+Pick \(z_*\in\mathbb C\setminus(\Lambda\cup\operatorname{spec}(T_\rho)\cup\overline D)\) (for instance, any \(z_*\) with \(|z_*|\) larger than \(\|T_\rho\|\) and \(\max\{|w|:w\in\Lambda\cup\overline D\}\)).
+Because \(\Lambda\) is finite, \(\mathbb C\setminus(\Lambda\cup\overline D)\) is path-connected, so \(\overline D\) and \(z_*\) can be joined by a simple polygonal arc \(\gamma\subset\mathbb C\setminus\Lambda\) meeting \(\overline D\) at a single boundary point; taking a sufficiently small tubular neighborhood of \(\overline D\cup\gamma\) gives a simply connected domain \(\Omega\subset\mathbb C\setminus\Lambda\) containing \(D\) and \(z_*\).
 
 Apply Step 2 on \(\Omega\).
 Since \(z_*\notin\operatorname{spec}(T_\rho)\), every block pencil \(T_{\rho,\ell}(z_*)\) is invertible in \(M_{m_\ell}(\mathcal M)\).
@@ -287,3 +287,23 @@ The external correspondence is documented in [CKMYZ26/Yin_U001.md](../audits/lit
 Aside from **(H1)** and **(H2)**, the proof uses only established standard results: Brown's theorem and Fuglede--Kadison determinant multiplicativity and differentiation ([HS07]), Burnside's theorem on irreducible matrix algebras over algebraically closed fields, the primitive element theorem, Procesi's invariant theorem and reductive GIT separation of closed simple-representation orbits, Weyl's lemma and standard subharmonicity theorems, Gelfand's spectral radius formula, and the tracial free product of finite von Neumann algebras.
 Removing the conditional hypotheses to obtain an unconditional local theorem reduces strictly to verifying **(H1)** and **(H2)** (that is, auditing CKMYZ26 v2 Lemma 5.9 and Sections 5.2--5.6).
 Remark (outside the proved Statement): by standard matrix Schur linearization of \(P(s)-zI_m\) into a larger affine pencil, the same reduction extends directly to matrix-valued noncommutative polynomials \(P(s)\in M_m(\mathcal M)\).
+
+## Current assessment
+
+[Selected decision](#decision-proved)
+
+## Assessment history
+
+### Decision proved
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T12:16 |
+| status | proved |
+| reason | The complete conditional proof from (H1) and (H2) to Parts 1 and 2 passes independent whole-proof review in Yin_R_F0394_v1; removing (H1) and (H2) remains separate and requires auditing CKMYZ26 v2 Lemma 5.9 and Sections 5.2--5.6. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Exact conditional statement for arbitrary matrix-valued affine elliptic and semicircular pencils under (H1) and (H2). |
+| argument | [Complete proof](#proof) | Self-contained five-step conditional proof (tracial preliminaries, algebraic-closure Burnside decomposition, elliptic doubling, free-product holomorphic rotation, and intertwiner-avoidance rigidity). |
+| review | [Independent whole-proof finding](../audits/reviews/Yin_R_F0394_v1.md#finding) | Complete independent verification of Statement and Steps 1--5 at the stated conditional scope. |
