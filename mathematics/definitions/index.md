@@ -428,6 +428,7 @@ The [finite factorizations of C620](../claims/Yin_C_A0620_v1.md#statement) requi
 The [unit hypothesis of C621 v2](../claims/Yin_C_A0621_v2.md#statement) retains zero value on units in the descent to individual coefficients.
 The [orbit supports of C622](../claims/Yin_C_A0622_v1.md#statement) come from finite words in a fixed positive alphabet between a source site and a specified right orbit.
 The [local condition of C623 v2](../claims/Yin_C_A0623_v2.md#statement) tests the ordered chain of convex subgroups inside each finitely generated subgroup.
+The [convex hull in C624](../claims/Yin_C_A0624_v1.md#statement) is taken in the original ordered quotient before removing the degrees inside each site.
 
 ### Sparse complexes and formal matrix localization
 

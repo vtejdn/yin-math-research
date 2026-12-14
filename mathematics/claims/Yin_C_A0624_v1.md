@@ -398,7 +398,7 @@ The example distinguishes the hypotheses for the given order, without excluding 
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-cyclic-stages)
 
 ## Assessment history
 
@@ -427,3 +427,30 @@ The example distinguishes the hypotheses for the given order, without excluding 
 | support | [C517](Yin_C_A0517_v1.md#reduction-of-coefficients) | Discrete leading column argument adapted here to a right principal coefficient domain. |
 | support | [C549](Yin_C_A0549_v1.md#use-in-ordered-series) | Earlier series comparison via torsion modules. |
 | support | [C393](Yin_C_A0393_v1.md#the-passage-to-free-groups-and-other-separated-groups) | Magnus expansion with the source attribution there, as used in the example in C568. |
+
+### Decision reviewed-cyclic-stages
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T15:59 |
+| status | proved |
+| reason | A common lattice fixes both comparison costs and every exceptional orbit before the choice of direction. Each finite power uses degrees in a finitely generated subgroup of the convex hull. One can choose the direction for that power to put its coefficients at a discrete cyclic stage. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Alternative (1), both inequalities (2), subgroup, quotient and finite extension provisions and the more precise stabilizer variant. |
+| argument | [Argument](#argument) | Whole proof including (3)–(7), the discrete calculation, fixed exceptional orbits and comparisons, the direction depending on the power and the free group example. |
+| dependency | [C567](Yin_C_A0567_v1.md#series-ranks-and-positive-letters) | Actual rings in the crossed series, rational presentations and residue ranks. |
+| dependency | [C568](Yin_C_A0568_v1.md#division-rings-along-a-jump-of-the-quotient) | Divisors, real weights, choice of rational directions, jump summation, restriction, approximation and finite extensions. |
+| dependency | [C572](Yin_C_A0572_v1.md#multiplicities-measured-at-a-fixed-cyclic-subgroup) | Restriction weights and finite stabilizers through (9), site systems and the equality in the derivation of (12) there. |
+| dependency | [C551](Yin_C_A0551_v1.md#summing-the-integer-inequalities) | Matching the transported classes at a single finite lattice, and the final signed divisor sum. |
+| dependency | [C525](Yin_C_A0525_v1.md#the-relative-index-of-a-full-matrix) | Finite orbits of jumps met by positive letters, site inverses and elimination. |
+| dependency | [C571](Yin_C_A0571_v1.md#length-on-torsion-modules-over-the-coefficient-domain) | Freeness and the rank of finitely generated submodules over the right coefficient ring. |
+| dependency | [C620](Yin_C_A0620_v1.md#statement) | Finite-rank differences, the Schur systems and the fixed-denominator identity, used before the positivity inference. |
+| dependency | [C621 v2](Yin_C_A0621_v2.md#series-operations) | Orbit constant matrix calculation (4) in the crossed series with the condition on units. |
+| dependency | [C622](Yin_C_A0622_v1.md#paths-between-two-classes) | Finite strict itineraries, [exceptional orbit elimination](Yin_C_A0622_v1.md#elimination-at-the-exceptional-orbits) and the maps used in the full matrix test, with support before grouping justified here. |
+| dependency | [C623 v2](Yin_C_A0623_v2.md#passage-to-the-regular-logarithm) | The other jump conditions and the scalar skew Laurent class in the example. |
+| support | [C517](Yin_C_A0517_v1.md#reduction-of-coefficients) | Discrete leading column argument adapted here to a right principal coefficient domain. |
+| support | [C549](Yin_C_A0549_v1.md#use-in-ordered-series) | Earlier series comparison via torsion modules. |
+| support | [C393](Yin_C_A0393_v1.md#the-passage-to-free-groups-and-other-separated-groups) | Magnus expansion with the source attribution there, as used in the example in C568. |
+| review | [Independent finding R575](../audits/reviews/Yin_R_A0575_v1.md#finding) | The full proof of (1)–(7), including the smaller convex hull in the countable case, the support calculation on the original group, the choice of direction, the provisions on subgroups, quotients and finite extensions, and the example. |

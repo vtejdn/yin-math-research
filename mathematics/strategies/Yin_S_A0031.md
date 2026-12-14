@@ -74,3 +74,8 @@ Their intersections with decreasing chains of convex cosets stabilize.
 The [descent of C623 v2](../claims/Yin_C_A0623_v2.md#decision-reviewed-local-convex-chains) gives the comparison when each finitely generated subgroup of the right group has its convex subgroups well ordered by inclusion.
 This can hold even when every bi-order on the entire right group has an infinite decreasing chain.
 For a general right group, determine when the coefficients actually used in the comparison can all be taken at one cyclic stage of the rational direction.
+
+The [choice of direction in C624](../claims/Yin_C_A0624_v1.md#decision-reviewed-cyclic-stages) can be made anew for each power after fixing both comparison costs.
+For this it suffices that every finitely generated subgroup of the convex hull of the jump stabilizer meet the upper group of the jump in degrees separated by integer characters.
+This criterion imposes no order condition on the right group.
+Test whether one can first descend through a quotient of the right group and then choose a direction for the remaining coefficients.
