@@ -458,6 +458,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0478](Yin_R_A0478_v1.md#finding) | Regular traces after finite-rank changes of a permutation action in C535 | [v1](Yin_R_A0478_v1.md) |
 | [Yin_R_A0479](Yin_R_A0479_v1.md#finding) | Finite orbits after finitely many changes of sites in C536 | [v1](Yin_R_A0479_v1.md) |
 | [Yin_R_A0480](Yin_R_A0480_v1.md#finding) | Finite kernels for actions differing from permutations by finite rank in C537 | [v1](Yin_R_A0480_v1.md) |
+| [Yin_R_A0481](Yin_R_A0481_v1.md#finding) | Full grading for central extensions with a permutation quotient in C538 | [v1](Yin_R_A0481_v1.md) |
+| [Yin_R_A0482](Yin_R_A0482_v1.md#finding) | Polynomial bounds for shifts and limiting lines in C539 | [v1](Yin_R_A0482_v1.md) |
+| [Yin_R_A0483](Yin_R_A0483_v1.md#finding) | Invariant characters and the number of letters in a grading in C540 | [v1](Yin_R_A0483_v1.md) |
+| [Yin_R_A0484](Yin_R_A0484_v1.md#finding) | Center-valued dimensions and descent from free products in C541 | [v1](Yin_R_A0484_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
