@@ -497,6 +497,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0517](Yin_R_A0517_v1.md#finding) | An extra alternative at the normalizer of a convex jump in C572 | [v1](Yin_R_A0517_v1.md) |
 | [Yin_R_A0518](Yin_R_A0518_v1.md#finding) | Fourier distance and logarithmic loss for integral equations in C573 | [v1](Yin_R_A0518_v1.md) |
 | [Yin_R_A0519](Yin_R_A0519_v1.md#finding) | Variational recovery of positive singular values by Fourier tests in C574 | [v1](Yin_R_A0519_v1.md) |
+| [Yin_R_A0520](Yin_R_A0520_v1.md#finding) | Universal marked quotients and incompatible pairs in C575 | [v1](Yin_R_A0520_v1.md) |
+| [Yin_R_A0521](Yin_R_A0521_v1.md#finding) | A decidable graph group for the finite coloring test in C576 | [v1](Yin_R_A0521_v1.md) |
+| [Yin_R_A0522](Yin_R_A0522_v1.md#finding) | Soficity of the entire graph from a finite coloring in C577 | [v1](Yin_R_A0522_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
