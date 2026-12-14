@@ -333,7 +333,7 @@ No classification of extensions or conclusion of Tate's theorem is assumed.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-finite-kernels)
 
 ## Assessment history
 
@@ -356,3 +356,25 @@ No classification of extensions or conclusion of Tate's theorem is assumed.
 | dependency | [C373 v3](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Subgroup inclusion, reflection of units and preservation of affiliated inverses. |
 | dependency | [C497](Yin_C_A0497_v1.md#statement) | Torsion-free field, eigenvalues and conditional determinant obstruction. |
 | support | [Mil96](../literature/pdf/Mil96--v4.03.pdf#page=93) | Splitting module in Chapter II, proof of Theorem 3.11, with the section and boundary conventions of Example 1.18(b) and Remark 1.21. |
+
+### Decision reviewed-finite-kernels
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T01:43 |
+| status | proved |
+| reason | The corrected graph of the coordinate functionals gives the finite kernel. Its average gives the stated trace after lifting. For the reverse construction the augmentation basis realizes the cocycle and recovers the cyclic extension. Both hypotheses on strong Atiyah failure and torsion-free determinant class apply in the uniform family conclusion. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Both directions, trace factors, reduction to central cyclic kernels, rank bound, grading distinctions, coefficients and marked families. |
+| argument | [Argument](#argument) | Whole proof including the corrected coordinate graph, choices in (8)–(10), finite kernel average and the embedding (12). |
+| dependency | [C529](Yin_C_A0529_v1.md#argument) | Grading, finite group lift, restriction to a subgroup and fixed-formula comparison. |
+| dependency | [C535](Yin_C_A0535_v1.md#argument) | The construction with finite invariant subspace, trace factor and transfers under the regular trace alone. |
+| dependency | [C536](Yin_C_A0536_v1.md#correcting-a-commensurated-subset) | Quantitative correction of a commensurated graph using a positive Kazhdan constant. |
+| dependency | [C531](Yin_C_A0531_v1.md#group-constructions) | Coset construction for the embedding in a finite permutation wreath product. |
+| dependency | [C373 v3](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Subgroup inclusion, reflection of units and preservation of affiliated inverses. |
+| dependency | [C497](Yin_C_A0497_v1.md#statement) | Torsion-free field, eigenvalues and conditional determinant obstruction. |
+| support | [Mil96](../literature/pdf/Mil96--v4.03.pdf#page=93) | Splitting module in Chapter II, proof of Theorem 3.11, with the section and boundary conventions of Example 1.18(b) and Remark 1.21. |
+| review | [Independent finding R480](../audits/reviews/Yin_R_A0480_v1.md#finding) | Both directions, quantitative claims, finite index, source use, the three grading requirements and transfers. |
+| dependency | [C531 on property FW](Yin_C_A0531_v1.md#property-fw-and-torsion) | Invariant correction of a commensurated subset and the Kazhdan implication used through C536. |

@@ -350,6 +350,7 @@ The [higher orders of evaluation in C530](../claims/Yin_C_A0530_v1.md#multiple-o
 The [cycle test in C531](../claims/Yin_C_A0531_v1.md#statement) asks for a nontrivial product in at least one cycle of each nonidentity torsion element.
 The [two actions of C532](../claims/Yin_C_A0532_v1.md#statement) may differ on finitely many sites at each group element.
 The [relative property (T) convention and factorization in C533](../claims/Yin_C_A0533_v1.md#statement) specify the obstruction to the prescribed Fourier supports.
+The [three requirements in C537](../claims/Yin_C_A0537_v1.md#statement) distinguish a regular trace, Fourier support over a quotient, and full grading with rational kernel coefficients.
 The [projections of C534](../claims/Yin_C_A0534_v1.md#statement) are obtained by alternating inverse images and twisted closed images.
 
 ### Sparse complexes and formal matrix localization

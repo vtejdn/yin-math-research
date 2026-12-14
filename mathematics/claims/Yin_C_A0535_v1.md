@@ -380,7 +380,7 @@ It does not settle the existence of the representations (5) for arbitrary acting
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-row-translations)
 
 ## Assessment history
 
@@ -406,3 +406,27 @@ It does not settle the existence of the representations (5) for arbitrary acting
 | dependency | [C533](Yin_C_A0533_v1.md#a-kazhdan-semidirect-product-with-only-involutions-as-nontrivial-torsion) | Dual numbers, the torsion-free specialization test, property (T) argument and scope of the obstruction. |
 | dependency | [C121](Yin_C_A0121_v1.md#the-obstruction-to-an-amenable-action) | Property (T) on a finite-index subgroup. |
 | dependency | [EJZ10](../literature/pdf/EJZ10--arxiv-v2.pdf#page=1) | ArXiv v2, Theorem 1.1 for the elementary group over the two-variable integral polynomial ring. |
+
+### Decision reviewed-row-translations
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T01:43 |
+| status | proved |
+| reason | The row maps give a genuine action on the digit variables. The finite translation and the invariant-subspace construction recover the scaled regular trace with grading over the acting group. The transfers only require this trace. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Both sufficient conditions, the free group application, transfers, bounded families and the two unconditional distinctions. |
+| argument | [Argument](#argument) | Whole proof including (3), the ambient action, rational character projections, (9)–(11), regular trace and both examples. |
+| dependency | [C529](Yin_C_A0529_v1.md#argument) | Common corner, orientations, matrix units, permutation lifts, determinant and coefficient transfers and fixed-formula comparison. |
+| dependency | [C373 v3](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Subgroup inclusion, reflection of units and preservation of affiliated inverses. |
+| dependency | [C164](Yin_C_A0164_v1.md#independent-projections-at-the-lamps) | Trace representation argument for the normal embedding. |
+| dependency | [C12](Yin_C_A0012_v1.md#rational-expressions-and-explicit-polynomial-schur-realizations) | Rank differences for rational expressions and their inverse operands. |
+| dependency | [C497](Yin_C_A0497_v1.md#statement) | Eigenvalue and common-field implications at the torsion-free scope. |
+| dependency | [C531](Yin_C_A0531_v1.md#property-fw-and-torsion) | Property FW from property (T) and the graph outside finitely many sites. |
+| dependency | [C532](Yin_C_A0532_v1.md#an-action-transitive-on-nonzero-vectors) | Transitivity on nonzero vectors and its obstruction to a detecting permutation cocycle. |
+| dependency | [C533](Yin_C_A0533_v1.md#a-kazhdan-semidirect-product-with-only-involutions-as-nontrivial-torsion) | Dual numbers, the torsion-free specialization test, property (T) argument and scope of the obstruction. |
+| dependency | [C121](Yin_C_A0121_v1.md#the-obstruction-to-an-amenable-action) | Property (T) on a finite-index subgroup. |
+| dependency | [EJZ10](../literature/pdf/EJZ10--arxiv-v2.pdf#page=1) | ArXiv v2, Theorem 1.1 for the elementary group over the two-variable integral polynomial ring. |
+| review | [Independent finding R478](../audits/reviews/Yin_R_A0478_v1.md#finding) | Both constructions, family bounds, coefficient and determinant transfers, examples and grading scope. |

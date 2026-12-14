@@ -51,3 +51,12 @@ For the [augmentation ideal in C533](../claims/Yin_C_A0533_v1.md#decision-review
 An infinite subgroup with relative property (T) gives this obstruction when the lifted cocycle factors through the indicated permutation module.
 Test realizations with a different factorization or with only the trace requirement.
 In the latter case the argument for pulling back a quotient must be replaced.
+
+The [orbit bound in C536](../claims/Yin_C_A0536_v1.md#decision-reviewed-finite-orbits) shows that allowing finitely many changed columns still forces virtual torsion-freeness in the presence of FW if every torsion element is detected.
+The [finite-rank changes of C535](../claims/Yin_C_A0535_v1.md#decision-reviewed-row-translations) allow infinitely many changed columns.
+They give the regular trace and the grading by the acting group when this group is free, and for actions having the indicated finite invariant subspace.
+The [two directions of C537](../claims/Yin_C_A0537_v1.md#decision-reviewed-finite-kernels) isolate a remaining case when the acting group is torsion-free with property FW.
+Full grading for the central extensions of finite-index subgroups by a group of order \(p\) suffices for the trace conclusion.
+Conversely an arbitrary such extension occurs in a semidirect product with rank differences at most two.
+The reverse implication preserves only the grading one actually starts with.
+Test when the central coordinates can be kept homogeneous.

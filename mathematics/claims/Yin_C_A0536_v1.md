@@ -91,7 +91,8 @@ This gives a \(G_0\)-invariant correction, whose difference is bounded, in the q
            4q\kappa^{-2}\max_{\substack{g\in G_0\\ |g|_S\le 2q-1}}
                                      |gM\triangle M|.               \tag{4}
 \]
-This is the finite coset induction of [Cornulier, Section 4.F](../literature/pdf/Cor16--arxiv-v2.pdf#page=28) applied directly to this subset.
+This is the finite coset induction of [Cornulier, Proposition 4.F.2](../literature/pdf/Cor16--arxiv-v2.pdf#page=27) applied directly to this subset.
+The displayed fiber computation includes the translate by the new coset representative in the error set, as explained in the [source check in R479](../audits/reviews/Yin_R_A0479_v1.md#source-coverage).
 
 ### Correcting the coordinate embeddings
 
@@ -218,7 +219,7 @@ It does not impose a limitation on a construction that only asks for the regular
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-finite-orbits)
 
 ## Assessment history
 
@@ -238,3 +239,21 @@ It does not impose a limitation on a construction that only asks for the regular
 | dependency | [C532](Yin_C_A0532_v1.md#statement) | Change of action, finite admissible sets and precise hypothesis on the abelianized cocycle. |
 | support | [Cor16](../literature/pdf/Cor16--arxiv-v2.pdf#page=2) | ArXiv v2, Definition 1.A.1 and finite coset induction in Section 4.F. |
 | support | [C493](Yin_C_A0493_v1.md#statement) | The positive Kazhdan constant convention. |
+
+### Decision reviewed-finite-orbits
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T01:43 |
+| status | proved |
+| reason | Correcting the graph of coordinate values gives a finite invariant set of exceptional sites. The coset induction bounds the index, and the bounded orbit data persist at the marked limit. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Finite orbits, the torsion-free index bound (2), and the marked families for both earlier criteria. |
+| argument | [Argument](#argument) | Whole proof including (3)–(6), the discarded invariant sites, support count, finite-index action and diagonal selection. |
+| dependency | [C531](Yin_C_A0531_v1.md#property-fw-and-torsion) | The fixed vector calculation, permutation cocycle test and its family hypotheses. |
+| dependency | [C532](Yin_C_A0532_v1.md#statement) | Change of action, finite admissible sets and precise hypothesis on the abelianized cocycle. |
+| support | [Cor16](../literature/pdf/Cor16--arxiv-v2.pdf#page=2) | ArXiv v2, Definition 1.A.1 and finite coset induction in Section 4.F. |
+| support | [C493](Yin_C_A0493_v1.md#statement) | The positive Kazhdan constant convention. |
+| review | [Independent finding R479](../audits/reviews/Yin_R_A0479_v1.md#finding) | All three parts including the admissible sets, the two index estimates and the distinct hypotheses on limits. |
