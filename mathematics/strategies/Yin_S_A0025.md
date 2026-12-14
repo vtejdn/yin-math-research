@@ -177,3 +177,27 @@ The singular comparison from C598 applies after multiplying on both sides to imp
 The denominator and reduction conclusions of C582 therefore hold for all moduli under the bound on finite direct powers.
 A single group without that hypothesis still has the simultaneous rank estimate of C598.
 Investigate the residues of higher precision in this estimate, beginning with an element of order two at the prime two.
+
+The [coefficient rings of C604](../claims/Yin_C_A0604_v1.md#decision-reviewed-higher-precision) retain the original determinant bound on all matrices after a restriction to the sofic radical.
+This gives stable finiteness when the radical is locally finite.
+For the remaining involution the subgroup of the radical acting by maps with finitely many commutators on the detected elementary abelian group must have an infinite finitely generated subgroup.
+The case of trivial conjugation still requires a separate argument.
+
+## A common row at several moduli
+
+The [formula of C605](../claims/Yin_C_A0605_v1.md#decision-reviewed-common-row) needs a left factor at each modulus for one common pair of group polynomials.
+The finite quotient and left multiple tests limit independent choices for the different moduli.
+The frequency bound there also rules out many disjoint choices of alphabets in a signed cancellation construction satisfying the specified strict spectral conditions.
+Test unequal weights on the two sides of the product, keeping the right factor small enough for the norm bound.
+
+## A shorter lift using distinct products
+
+The [geometry of C607](../claims/Yin_C_A0607_v1.md#decision-reviewed-three-dimensional-lines) gives an output size of order \(p^7\) and an intermediate size of order \(p^6\) for the central binomial.
+The choice of directions permits Euclidean triangles at the limiting link angles.
+Each output entry uses at most \(O(p^6)\) different product labels, even before cancellation.
+The [binary expansion and independent lifts in C608](../claims/Yin_C_A0608_v1.md#decision-reviewed-short-integral-lifts) use this last bound to control the coefficient norm across primes.
+
+On one finitely presented torsion-free group the loss per coordinate at coefficient budget \(x\) can be at least of order \((x\sqrt{\log x})^{1/22}\), with growing matrix size.
+For a scalar on one finitely presented group allowing torsion the corresponding exponent is \(1/29\).
+For a torsion-free group the fixed-size transfer in C608 still requires failure of complex strong Atiyah.
+The repeated use of different line labels is a cost to address when seeking a bounded template.

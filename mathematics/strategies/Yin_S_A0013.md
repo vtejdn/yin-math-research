@@ -502,3 +502,7 @@ It gives finite support for the [cyclic Schur expression](../claims/Yin_C_A0581_
 Without separation, [C582](../claims/Yin_C_A0582_v1.md#finite-support-in-a-rank-closure) recovers the field of a finite group polynomial in the rank closure of a regular closure over algebraic coefficients under the original determinant bound.
 The translated kernel projections give injectivity after scalar extension for groups with infinite nonidentity conjugacy classes.
 The prime comparison in [C582 (3)](../claims/Yin_C_A0582_v1.md#the-two-conditions-used-for-modular-reduction) requires a separate argument.
+
+The [prime comparison of C602](../claims/Yin_C_A0602_v1.md#decision-reviewed-all-rational-relations) now gives C582 (3) at every prime under the original determinant bound on finite direct powers, including groups with torsion.
+The [finite-power test of C603](../claims/Yin_C_A0603_v1.md#decision-reviewed-computable-rank-gap) needs only a bound on the number of labels for its normalized bordered systems.
+In the reverse direction, a lower bound of order \(-\|Y\|_{\ell^1}^{\alpha}\) at every fixed size on every two-generator torsion-free group with one fixed \(0\le\alpha<1/22\) would prove complex strong Atiyah by [C608 (4)](../claims/Yin_C_A0608_v1.md#consequence-for-fixed-size-on-torsion-free-groups).
