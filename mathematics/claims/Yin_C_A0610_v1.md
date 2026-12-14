@@ -271,7 +271,7 @@ This gives the claimed obstruction to the small-cost test, at the exact scope of
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-balanced-composite)
 
 ## Assessment history
 
@@ -291,3 +291,21 @@ This gives the claimed obstruction to the small-cost test, at the exact scope of
 | support | [MD26](../audits/literature/MD26/Yin_U001.md#type-incidence-and-squared-turn-matrix) | ArXiv v1, §8, pp. 32–33, the real rank test and the convention on types and inverse letters. |
 | support | [Mec19](../literature/pdf/Mec19.pdf#page=58) | Hadamard's inequality preceding Theorem 6.14, for the bound on minors, as [checked for C584](../audits/reviews/Yin_R_A0530_v1.md#finding). |
 | support | [C609](Yin_C_A0609_v1.md#why-these-are-the-relevant-factorizations) | Inverse-symmetric weights in the application to signed cancellations. |
+
+### Decision reviewed-balanced-composite
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T13:54 |
+| status | proved |
+| reason | The covariance estimates provide independent short rows on both sides. Counting the image modulo the full composite modulus gives the leading constant, attained by the stated incidence example. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Real rank and row selection, composite bound and leading constant, and the application under the stated vertex and unit conditions. |
+| argument | [Argument](#argument) | Whole proof including (6)–(9), the composite image count, the projective example and the support estimate. |
+| dependency | [C605](Yin_C_A0605_v1.md#proof-of-the-frequency-bound) | The weighted squared-turn inequality (9), rederived before (6), and [the common-row cost test](Yin_C_A0605_v1.md#a-common-row). |
+| support | [MD26](../audits/literature/MD26/Yin_U001.md#type-incidence-and-squared-turn-matrix) | ArXiv v1, §8, pp. 32–33, the real rank test and the convention on types and inverse letters. |
+| support | [Mec19](../literature/pdf/Mec19.pdf#page=58) | Hadamard's inequality preceding Theorem 6.14, for the bound on minors, as [checked for C584](../audits/reviews/Yin_R_A0530_v1.md#finding). |
+| support | [C609](Yin_C_A0609_v1.md#why-these-are-the-relevant-factorizations) | Inverse-symmetric weights in the application to signed cancellations. |
+| review | [Independent finding R560](../audits/reviews/Yin_R_A0560_v1.md#finding) | Whole proof of (1)–(9), including the probability estimates, divisibility, sharpness and the separate coverage hypotheses on the application. |

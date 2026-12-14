@@ -124,3 +124,7 @@ The obstruction uses one infinitely supported coefficient on a fixed locally fin
 To get an integral example it would suffice to realize both pencil coefficients there in the actual rational regular closure of an overgroup.
 Indeed the inclusion into the direct product with an infinite cyclic group preserves each base expression, and [C516](../claims/Yin_C_A0516_v1.md#a-single-graph-for-both-tails) then applies to the divergent pencil.
 The rank approximation alone gives no such realization.
+
+The [rank change estimate of C611](../claims/Yin_C_A0611_v1.md#decision-reviewed-lamp-rank-changes) excludes even one coefficient of a modified example in any overgroup admitting the specified map to a permutational product with bounded elementary abelian ranks in its factors.
+The original coefficients also satisfy a support restriction, and the additional exclusion for them uses finite suborbits and a condition separating the roles of the sites.
+A realization would have to evade the estimates for every such homomorphism, or use a different way of producing the small singular values.

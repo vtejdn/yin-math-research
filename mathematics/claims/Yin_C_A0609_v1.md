@@ -218,7 +218,7 @@ Thus taking more prime factors or raising the exponent of \(p\) does not by itse
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-weighted-lines)
 
 ## Assessment history
 
@@ -238,3 +238,21 @@ Thus taking more prime factors or raising the exponent of \(p\) does not by itse
 | dependency | [MD26, Definition 7.1](../literature/pdf/MD26.pdf#page=24) | ArXiv v1, pp. 24–26, Lemmas 7.2 and 7.5 and Proposition 7.6 for the type lists, involution and the single root. |
 | support | [MD26, signed products](../literature/pdf/MD26.pdf#page=18) | ArXiv v1, Lemma 6.1 and [Proposition 7.11](../literature/pdf/MD26.pdf#page=30), for comparison with the calculation here. |
 | support | [C605](Yin_C_A0605_v1.md#a-common-row) | The common-row criterion and size requirement to which (5) applies. |
+
+### Decision reviewed-weighted-lines
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T13:54 |
+| status | proved |
+| reason | Two plain pencils determine the factors after division by their least valuations. The extra rows and their intersections then give exactly the specified annihilator. The application uses all the stipulated types before any coincidences of group labels. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | All of (1)–(5) and the scope on full type lists. |
+| argument | [Argument](#argument) | Whole proof including normalization, singleton exclusion, the two sets of extras, the unit component and the signed pairing. |
+| dependency | [MD26, Definition 6.2](../literature/pdf/MD26.pdf#page=19) | ArXiv v1, pp. 19–20, for the two lists and the matching of extras to ordinary letters. |
+| dependency | [MD26, Definition 7.1](../literature/pdf/MD26.pdf#page=24) | ArXiv v1, pp. 24–26, Lemmas 7.2 and 7.5 and Proposition 7.6 for the type lists, involution and the single root. |
+| support | [MD26, signed products](../literature/pdf/MD26.pdf#page=18) | ArXiv v1, Lemma 6.1 and [Proposition 7.11](../literature/pdf/MD26.pdf#page=30), for comparison with the calculation here. |
+| support | [C605](Yin_C_A0605_v1.md#a-common-row) | The common-row criterion and size requirement to which (5) applies. |
+| review | [Independent finding R559](../audits/reviews/Yin_R_A0559_v1.md#finding) | All of (1)–(5), both directions, nonunit weights and the type and root assumptions for the signed products. |

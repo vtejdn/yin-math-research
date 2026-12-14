@@ -202,7 +202,7 @@ The same argument after transposing the identity allows the short lists on the o
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-integer-vector-counts)
 
 ## Assessment history
 
@@ -221,3 +221,22 @@ The same argument after transposing the identity allows the short lists on the o
 | dependency | [C607](Yin_C_A0607_v1.md#decision-reviewed-three-dimensional-lines) | The actual marks, rectangle products, free generators (5) and quadratic field line sums used for the two counts. |
 | dependency | [C608](Yin_C_A0608_v1.md#decision-reviewed-short-integral-lifts) | Prime choices for the matching order in (5), without using the later integral lifts. |
 | support | [C584](Yin_C_A0584_v1.md#the-row-norms-and-modular-relations) | The independent-row and divisible-minor argument there motivates the ordinary integer minor estimate here. |
+
+### Decision reviewed-integer-vector-counts
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T13:54 |
+| status | proved |
+| reason | The free-generator twist gives the full rank needed at every marked line. The complementary minor supplies all powers of the composite modulus, and adding the inequalities proves the sharp order when the geometry varies. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Equations (1)–(5), arbitrary coefficient lists and extensions, both sides of the interpolation and the two sharpness assertions. |
+| argument | [Argument](#argument) | Whole argument including (6), the minor on the complementary coordinates, free-generator twists and the changing geometries. |
+| dependency | [C607](Yin_C_A0607_v1.md#decision-reviewed-three-dimensional-lines) | The actual marks, rectangle products, free generators (5) and quadratic field line sums used for the two counts. |
+| dependency | [C608](Yin_C_A0608_v1.md#decision-reviewed-short-integral-lifts) | Prime choices for the matching order in (5), without using the later integral lifts. |
+| support | [C584](Yin_C_A0584_v1.md#the-row-norms-and-modular-relations) | The independent-row and divisible-minor argument there motivates the ordinary integer minor estimate here. |
+| dependency | [AP18](../literature/pdf/AP18.pdf#page=39) | Author draft, pp. 33–34, Proposition 2.2.4 and the preceding support conventions for polar decomposition. |
+| support | [Mec19](../literature/pdf/Mec19.pdf#page=58) | Hadamard's column bound immediately before Theorem 6.14, for the estimate on the complementary minor. |
+| review | [Independent finding R563](../audits/reviews/Yin_R_A0563_v1.md#finding) | Full proof of (1)–(6), the two sides, coefficient extensions, both equalities and the attained order of the list count. |

@@ -299,7 +299,7 @@ The restriction on stabilizer orbits here enters the construction of the finite 
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-lamp-rank-changes)
 
 ## Assessment history
 
@@ -320,3 +320,22 @@ The restriction on stabilizer orbits here enters the construction of the finite 
 | dependency | [C373 v3](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Affiliated embeddings and preservation of ranks for the diagonal inclusion. |
 | support | [C504](Yin_C_A0504_v1.md#a-cocycle-on-the-ambient-group) | Comparison with rank changes under sparse perturbations on abelian lamps. |
 | support | [C516](Yin_C_A0516_v1.md#a-single-graph-for-both-tails) | Consequence for integral determinant class if the rational realization could be achieved. |
+
+### Decision reviewed-lamp-rank-changes
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T13:54 |
+| status | proved |
+| reason | The modified gates preserve the required matrix tests and cause a definite rank change on the selected blocks. The rank estimate for finite expressions applies to the diagonal embedding. The argument for the original coefficients uses the additional hypotheses on the action. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | All three exclusions, the quantitative tests and the distinction between the original and modified coefficients. |
+| argument | [Argument](#argument) | Construction preserving the matrix tests, comparison on joint sign projections, independent and conditional swaps, and the support counts. |
+| dependency | [C596](Yin_C_A0596_v1.md#decision-reviewed-central-variable) | Finite tests, rational pencils, doubling, powers, group coordinates and cyclic enlargement used with the indicated modifications. |
+| dependency | [C417](Yin_C_A0417_v1.md#operations-and-limits) | Rank inequalities for products, sums and relative inversion in (6). |
+| dependency | [C373 v3](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Affiliated embeddings and preservation of ranks for the diagonal inclusion. |
+| support | [C504](Yin_C_A0504_v1.md#a-cocycle-on-the-ambient-group) | Comparison with rank changes under sparse perturbations on abelian lamps. |
+| support | [C516](Yin_C_A0516_v1.md#a-single-graph-for-both-tails) | Consequence for integral determinant class if the rational realization could be achieved. |
+| review | [Independent finding R561](../audits/reviews/Yin_R_A0561_v1.md#finding) | All three exclusions and both bounds, including the perturbation, joint sign projections, support conditions and the two forms of resampling. |

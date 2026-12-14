@@ -413,6 +413,11 @@ The [letter frequencies in C605](../claims/Yin_C_A0605_v1.md#letter-frequencies)
 The [criterion in C606](../claims/Yin_C_A0606_v1.md#statement) bounds the number of nonzero coefficients modulo each sufficiently large prime power at one fixed prime.
 The [product labels of C607](../claims/Yin_C_A0607_v1.md#group-elements-before-cancellation) are counted before collecting the products in each output entry.
 The [integral lifts of C608](../claims/Yin_C_A0608_v1.md#binary-expansion-and-a-variance-bound) expand only the first factor in binary.
+The [letters of C609](../claims/Yin_C_A0609_v1.md#statement) have weights equal on inverse pairs.
+The [modulus estimate of C610](../claims/Yin_C_A0610_v1.md#statement) uses a geometric average of the common divisors of the modulus and the weighted intersections.
+The [lamp supports of C611](../claims/Yin_C_A0611_v1.md#statement) are measured after a homomorphism, and the rank estimate uses the occurrences of letters in an expression.
+The [bounded algebra of C612](../claims/Yin_C_A0612_v1.md#the-algebraic-assertion) uses a single divided sum in a single copy of the finite group.
+The [integer lists of C613](../claims/Yin_C_A0613_v1.md#punctured-lines-and-arbitrary-lists-at-the-points) allow arbitrary modular combinations on the prescribed side of the interpolation.
 
 ### Sparse complexes and formal matrix localization
 

@@ -201,3 +201,15 @@ On one finitely presented torsion-free group the loss per coordinate at coeffici
 For a scalar on one finitely presented group allowing torsion the corresponding exponent is \(1/29\).
 For a torsion-free group the fixed-size transfer in C608 still requires failure of complex strong Atiyah.
 The repeated use of different line labels is a cost to address when seeking a bounded template.
+
+## Restrictions on changes of weights
+
+For the full projective lists in [C609](../claims/Yin_C_A0609_v1.md#decision-reviewed-weighted-lines) every weight in the rank-one identity is the same and is annihilated by the gcd there.
+For the two specified lists of Mghirbi and Douglas this rules out gaining a second digit by changing the weights.
+More generally, under the frequency, width and divisibility assumptions in [C610](../claims/Yin_C_A0610_v1.md#decision-reviewed-balanced-composite), an alphabet of size \(m\) permits a modulus at most \((1+o(1))\sqrt m\).
+This bound is sharp for incidence matrices.
+The group-ring application requires the stated coverage and distinctness assumptions.
+
+In the geometry of C607 the [integer vector count of C613](../claims/Yin_C_A0613_v1.md#decision-reviewed-integer-vector-counts) limits lifting on just one side while leaving the other completely free.
+When \(\log q\) is of order \(X\) for the varying geometries there, the required number of polynomially bounded integer vectors has order \(X^7/\log X\), counting separately for each geometry.
+Investigate whether group relations between different products can reduce the cost after the interpolation, without having to shorten these lists.

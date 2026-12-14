@@ -99,3 +99,8 @@ The [equivalence of C606](../claims/Yin_C_A0606_v1.md#decision-reviewed-sharp-co
 For the opposite growth range an integer family on two Prüfer groups has no strict test.
 It has vanishing sums on every character fibre and lies outside the rational expressions in C602.
 A proof using only the first reduction for the rational problem must therefore use more than the existence of those tests for arbitrary completed families.
+
+The [single-copy estimate of C612](../claims/Yin_C_A0612_v1.md#decision-reviewed-one-copy-lattices) gives the comparison from the bound on the original group if the sofic radical is locally finite and the maps specified there separate points.
+In a finite image the character stabilizer reduces the derived length inside the normal subgroup.
+The cost for selecting that stabilizer is uniform at each step, but the iteration still uses a bound on the derived length in each target.
+Test which steps can be discarded when very few coefficients are visible at low precision.

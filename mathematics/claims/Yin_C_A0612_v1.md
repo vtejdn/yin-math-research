@@ -242,7 +242,7 @@ The [bordered argument of C587](Yin_C_A0587_v1.md#the-bordered-test-and-stable-f
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-one-copy-lattices)
 
 ## Assessment history
 
@@ -266,3 +266,26 @@ The [bordered argument of C587](Yin_C_A0587_v1.md#the-bordered-test-and-stable-f
 | dependency | [C587](Yin_C_A0587_v1.md#the-bordered-test-and-stable-finiteness) | Evaluation homomorphism and implication from injectivity to the bordered comparison. |
 | support | [Hun74, II.5.1](../literature/pdf/Hun74.pdf#page=119) | Fixed-point count for a finite p-group, p. 93, with proof included. |
 | support | [C602](Yin_C_A0602_v1.md#statement) | The comparison without separation assumptions under determinant bounds on all powers. |
+
+### Decision reviewed-one-copy-lattices
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T13:54 |
+| status | proved |
+| reason | Using the induced representation at each character stabilizer preserves a full lattice after the first precision loss. The second loss recovers the individual coefficients. The bound is uniform at fixed derived length and index valuation, which suffices for the images of the radical. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Fibre sums for (1), injectivity under separation, the comparison, the finite bound (4) and its sharpness for an eventual count envelope. |
+| argument | [Argument](#argument) | Whole proof including (5)–(8), central characters and bounded lattices at each step of the induction, and passage from finite images to (2). |
+| dependency | [C601](Yin_C_A0601_v1.md#a-cost-independent-of-the-finite-group) | Uniform character selection (5) there, extended here to coefficients in finite cyclotomic valuation rings. |
+| dependency | [C597](Yin_C_A0597_v1.md#valuations-and-distributed-zeros) | Compatible cyclotomic fields, valuations, and [the exponential count bound (7)](Yin_C_A0597_v1.md#support-of-a-rational-expression-and-the-normal-subgroup). |
+| dependency | [Hun74](../audits/literature/Hun74/Yin_U003.md#proof-audit) | IV.3.9 for extension of a character on the central subgroup to the normal abelian subgroup. |
+| dependency | [C606](Yin_C_A0606_v1.md#a-criterion-for-the-finite-tests) | The integer family in the convergent case and the simultaneous boundedness from vanishing Fourier values. |
+| dependency | [C604](Yin_C_A0604_v1.md#the-determinant-bound-and-finite-subgroups) | (1) and (2) on the radical for a single copy. |
+| dependency | [C587](Yin_C_A0587_v1.md#the-bordered-test-and-stable-finiteness) | Evaluation homomorphism and implication from injectivity to the bordered comparison. |
+| support | [Hun74, II.5.1](../literature/pdf/Hun74.pdf#page=119) | Fixed-point count for a finite p-group, p. 93, with proof included. |
+| support | [C602](Yin_C_A0602_v1.md#statement) | The comparison without separation assumptions under determinant bounds on all powers. |
+| support | [Rob96](../literature/pdf/Rob96.pdf#page=146) | Second edition, §5.2.3, p. 129, for the analogous centralizer argument for nilpotent groups, compared in R562. |
+| review | [Independent finding R562](../audits/reviews/Yin_R_A0562_v1.md#finding) | Whole proof of (1)–(8), central characters and simultaneous precision choices, sharpness for the eventual envelope and the application on a single group. |
