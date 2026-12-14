@@ -512,6 +512,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0532](Yin_R_A0532_v1.md#finding) | Finitely presented graphs for the coloring test in C586 | [v1](Yin_R_A0532_v1.md) |
 | [Yin_R_A0533](Yin_R_A0533_v1.md#finding) | Rational evaluations in the affiliated algebra and at a prime in C587 | [v1](Yin_R_A0533_v1.md) |
 | [Yin_R_A0534](Yin_R_A0534_v1.md#finding) | Soficity and mixed ranks on the finitely presented coloring groups in C588 | [v1](Yin_R_A0534_v1.md) |
+| [Yin_R_A0535](Yin_R_A0535_v1.md#finding) | Two generators with finite presentation and a word algorithm in C589 | [v1](Yin_R_A0535_v1.md) |
+| [Yin_R_A0536](Yin_R_A0536_v1.md#finding) | A finitely presented family with a common word algorithm in C590 | [v1](Yin_R_A0536_v1.md) |
+| [Yin_R_A0537](Yin_R_A0537_v1.md#finding) | A second review from the verifier to the finitely presented family in C590 | [v1](Yin_R_A0537_v1.md) |
+| [Yin_R_A0538](Yin_R_A0538_v2.md#finding) | Stable finiteness from direct powers and simultaneous selection on finite supports in C591 | [v1](Yin_R_A0538_v1.md), [v2](Yin_R_A0538_v2.md) |
+| [Yin_R_A0539](Yin_R_A0539_v2.md#finding) | A second review of the subgroup selection and stable finiteness in C591 | [v1](Yin_R_A0539_v1.md), [v2](Yin_R_A0539_v2.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
