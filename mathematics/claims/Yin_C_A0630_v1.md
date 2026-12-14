@@ -257,7 +257,7 @@ Since the extensions with quotient \(B_d\) satisfy (1) by [C627 (3)](Yin_C_A0627
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-finite-tables-of-extensions)
 
 ## Assessment history
 
@@ -284,3 +284,29 @@ Since the extensions with quotient \(B_d\) satisfy (1) by [C627 (3)](Yin_C_A0627
 | dependency | [C625](Yin_C_A0625_v1.md#a-central-extension-and-a-shift) | Bilinear central extension and shifts. |
 | dependency | [C624](Yin_C_A0624_v1.md#a-free-group-in-the-normalizer) | Magnus order on the free group. |
 | dependency | [C623 v2](Yin_C_A0623_v2.md#an-example-with-an-infinite-decreasing-chain-in-every-order) | Scalar skew Laurent class and its logarithm. |
+
+### Decision reviewed-finite-tables-of-extensions
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T17:09 |
+| status | proved |
+| reason | The finite tests preserve rational pivot presentations and the first coefficient logarithms converge. The shear forces the same translation to vanish under every proposed homomorphism, but Magnus truncations preserve any fixed finite list of words and site equalities. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Finite table transfer, both inequalities (1)–(2), finite extensions, the example (3) and failure of the indicated jump criteria in its order. |
+| argument | [Argument](#argument) | Whole proof including (4)–(7), the single subgroup in all kernels, word and site tests and exact preservation of leading coefficients. |
+| dependency | [C514](Yin_C_A0514_v1.md#a-compact-space-of-zero-tests) | Clopen rational tests for locally indicable markings with complex constants. |
+| dependency | [C521](Yin_C_A0521_v1.md#how-to-find-a-finite-table) | Projection of clopen tests and the [positive word calculation](Yin_C_A0521_v1.md#word-supports-and-finite-sums). |
+| dependency | [C567](Yin_C_A0567_v1.md#series-ranks-and-positive-letters) | Actual ranks, positive path presentations for the ordered quotient and arithmetic estimates. |
+| dependency | [C568](Yin_C_A0568_v1.md#equivariant-quotients-of-the-kernel) | Uniform logarithmic tails on the kernel, ordinary logarithms, clearing, full minors and finite extensions. |
+| dependency | [C629](Yin_C_A0629_v1.md#finite-sign-constraints-for-series) | Finite alphabets above the least degree, Magnus truncations and the test for the example. |
+| dependency | [C627](Yin_C_A0627_v1.md#statement) | The ordered group class, criterion (4), closure and first coefficient bound on the approximating groups. |
+| dependency | [C628](Yin_C_A0628_v1.md#a-free-group-and-a-dilation) | Exclusion of free pairs from the class, the tower, individual stabilizers and local alternative. |
+| dependency | [C626](Yin_C_A0626_v1.md#the-two-functions-on-the-coefficient-field) | Stable factor count and period condition. |
+| dependency | [C625](Yin_C_A0625_v1.md#a-central-extension-and-a-shift) | Bilinear central extension and shifts. |
+| dependency | [C624](Yin_C_A0624_v1.md#a-free-group-in-the-normalizer) | Magnus order on the free group. |
+| dependency | [C623 v2](Yin_C_A0623_v2.md#an-example-with-an-infinite-decreasing-chain-in-every-order) | Scalar skew Laurent class and its logarithm. |
+| support | [AD07 author version](../audits/literature/AD07/readme.md#yin) | Theorem 2.11 and historical remarks 2.12 on p. 6 for the Magnus embedding used through C624. |
+| review | [Independent finding R581](../audits/reviews/Yin_R_A0581_v1.md#finding) | Whole proof of (1)–(7), including complex zero tests, first coefficients, logarithmic limits, the fixed subgroup in all kernels, projection of infinite sums, the center and site tests, the individual stabilizer, equivariant quotients and finite extensions. |

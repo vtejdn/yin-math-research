@@ -105,3 +105,9 @@ The [local change of order in C629](../claims/Yin_C_A0629_v1.md#decision-reviewe
 The map to an ordered group only has to send a finite list of positive elements to nonnegative elements.
 The [free factor example](../claims/Yin_C_A0629_v1.md#changing-the-position-of-a-free-subgroup) uses a different truncation for each list.
 Test whether keeping only a finite multiplication table can replace the homomorphism in this criterion.
+
+The [finite tables of C630](../claims/Yin_C_A0630_v1.md#decision-reviewed-finite-tables-of-extensions) preserve the first coefficient bound when the entire extension can be approximated.
+A single finitely generated subgroup of the example dies under every homomorphism to a group without free pairs.
+Its intersection with the central jump contains the entire dyadic group, obstructing C629.
+The finite tables nevertheless suffice for the permutation action.
+Determine when one can obtain approximations for every extension over the same base.
