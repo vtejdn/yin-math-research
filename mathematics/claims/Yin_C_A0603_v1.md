@@ -306,7 +306,7 @@ Apply (2).
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-computable-rank-gap)
 
 ## Assessment history
 
@@ -332,3 +332,27 @@ Apply (2).
 | dependency | [C373 v3](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Affiliated embeddings and ranks. |
 | dependency | [C466](Yin_C_A0466_v1.md#a-rational-logarithm-approximation) | Rational upper approximations using the omitted-zero convention and finite Boolean tests. |
 | dependency | [Keh25](../audits/literature/Keh25/Yin_U001.md#exact-accepted-interfaces) | Proposition 1.21 and Theorem 1.22 for the finite subcover in a product of finite sets. |
+
+### Decision reviewed-computable-rank-gap
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T12:22 |
+| status | proved |
+| reason | The formal right sides survive the averaging identities before any determinant estimate. The strict trace inequality can be certified by finitely many bits. The finite subcover charges every precision used and gives one positive bound, with large primes controlled directly. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Computable finite powers, precision and rank bounds in (2), the explicit large-prime case and the bordered consequence (3). |
+| argument | [Argument](#argument) | Whole proof including (4)–(8), the formal identities, largest locally finite subgroup in the whole group, and the finite cover with only a finite input promise. |
+| dependency | [C602](Yin_C_A0602_v1.md#decision-reviewed-all-rational-relations) | Normal-closure alternatives, averaging and triangular comparison, with the entire group replacing the intersection of kernels and a formal right side replacing analytic annihilation. |
+| dependency | [C601](Yin_C_A0601_v1.md#decision-reviewed-twisted-traces) | Purely algebraic (2) under the divergent sum for a locally finite p-group. |
+| dependency | [C600](Yin_C_A0600_v1.md#simultaneous-application-of-the-finite-subgroup-test) | Diagonal copies with distinct finite labels, collecting them on the specified cosets. |
+| dependency | [C598](Yin_C_A0598_v1.md#decision-reviewed-singular-lifts) | Part (3) for a single prime and a singular integral lift, used only in the rank inferences. |
+| dependency | [C595](Yin_C_A0595_v1.md#a-row-from-consecutive-powers) | Finite-group unbounded powers argument through the column calculation in (7) there, keeping its right side as in (8) here. |
+| dependency | [C587](Yin_C_A0587_v1.md#decision-reviewed-completed-ring-evaluations) | Evaluation, rational operations, division and the final border. |
+| dependency | [C559](Yin_C_A0559_v1.md#polynomial-tests-for-the-two-assertions) | Passage to the product with the finite factor. |
+| dependency | [C373 v3](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Affiliated embeddings and ranks. |
+| dependency | [C466](Yin_C_A0466_v1.md#a-rational-logarithm-approximation) | Rational upper approximations using the omitted-zero convention and finite Boolean tests. |
+| dependency | [Keh25](../audits/literature/Keh25/Yin_U001.md#exact-accepted-interfaces) | Proposition 1.21 and Theorem 1.22 for the finite subcover in a product of finite sets. |
+| review | [Independent finding R552](../audits/reviews/Yin_R_A0552_v1.md#finding) | All of (1)–(8), the formal identities, finite precision promise, uniformity in the group and coefficients, and the two explicit applications. |

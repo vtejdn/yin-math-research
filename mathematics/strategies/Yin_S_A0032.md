@@ -89,3 +89,8 @@ The [comparison of C602](../claims/Yin_C_A0602_v1.md#decision-reviewed-all-ratio
 If the rational expression with invertible reduction vanishes in the affiliated algebra but survives at some finite precision, a finite direct power must violate the determinant bound.
 The proof gives no common exponent for the powers needed over all expressions.
 It uses arbitrarily many coordinates to bound products of arbitrary length in the finite subgroup step.
+
+For a [prescribed support envelope in C603](../claims/Yin_C_A0603_v1.md#decision-reviewed-computable-rank-gap) it suffices to check a single computable finite power.
+The resulting rank gap is uniform even in the prime and in the sizes and heights of the normalized rational systems.
+For large primes the first support alone gives a quantitative result under the original bound on one group.
+Determine whether such a uniform conclusion can hold for every prime without using information about higher precision.

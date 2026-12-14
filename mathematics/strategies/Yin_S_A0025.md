@@ -177,3 +177,15 @@ The singular comparison from C598 applies after multiplying on both sides to imp
 The denominator and reduction conclusions of C582 therefore hold for all moduli under the bound on finite direct powers.
 A single group without that hypothesis still has the simultaneous rank estimate of C598.
 Investigate the residues of higher precision in this estimate, beginning with an element of order two at the prime two.
+
+The [coefficient rings of C604](../claims/Yin_C_A0604_v1.md#decision-reviewed-higher-precision) retain the original determinant bound on all matrices after a restriction to the sofic radical.
+This gives stable finiteness when the radical is locally finite.
+For the remaining involution the subgroup of the radical acting by maps with finitely many commutators on the detected elementary abelian group must have an infinite finitely generated subgroup.
+The case of trivial conjugation still requires a separate argument.
+
+## A common row at several moduli
+
+The [formula of C605](../claims/Yin_C_A0605_v1.md#decision-reviewed-common-row) needs a left factor at each modulus for one common pair of group polynomials.
+The finite quotient and left multiple tests limit independent choices for the different moduli.
+The frequency bound there also rules out many disjoint choices of alphabets in a signed cancellation construction satisfying the specified strict spectral conditions.
+Test unequal weights on the two sides of the product, keeping the right factor small enough for the norm bound.

@@ -284,7 +284,7 @@ This contradicts evenness of the matrix of \(c^m\) and proves (4).
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-higher-precision)
 
 ## Assessment history
 
@@ -307,3 +307,24 @@ This contradicts evenness of the matrix of \(c^m\) and proves (4).
 | dependency | [C373 v3](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Affiliated embeddings and preservation of traces, inverses and logarithms under subgroup inclusion. |
 | support | [C591 v2](Yin_C_A0591_v2.md#injectivity-over-a-locally-p-indicable-subgroup) | Restricting an algebraic kernel vector to finitely many coset coordinates, used here with a nilpotent ideal. |
 | support | [C595](Yin_C_A0595_v1.md#tests-at-finite-precision) | Finite subgroup lattice comparison under the earlier direct power and torsion assumptions. |
+
+### Decision reviewed-higher-precision
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T12:22 |
+| status | proved |
+| reason | The normalized border gives the bound on the rational coefficient ring. The finite lamps retain products of the restrictions, and the character projections further restrict the two-term case. The finite lattice calculation applies to every indicated subgroup and rules out the stated fixed columns. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | The determinant bounds for the three rings, (1)–(4), stable finiteness and conditional injectivity. |
+| argument | [Argument](#argument) | Higher precision in (5), restriction to two subgroups, finite lattices, coset columns and the signed permutation test. |
+| dependency | [C598](Yin_C_A0598_v1.md#decision-reviewed-singular-lifts) | Part (1) for a single modulus in (5), and the elementary abelian group in the two-term case. |
+| dependency | [C587](Yin_C_A0587_v1.md#decision-reviewed-completed-ring-evaluations) | The evaluation map, division in the completion, the singleton fibre obstruction and finite-field specialization. |
+| dependency | [C591 v2](Yin_C_A0591_v2.md#intersecting-with-the-sofic-radical) | Finite list of separating homomorphisms, the sofic lamp group and its projection. |
+| dependency | [C559](Yin_C_A0559_v1.md#polynomial-tests-for-the-two-assertions) | Passage from the given determinant bound to a product with a sofic factor. |
+| dependency | [C373 v3](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Affiliated embeddings and preservation of traces, inverses and logarithms under subgroup inclusion. |
+| support | [C591 v2](Yin_C_A0591_v2.md#injectivity-over-a-locally-p-indicable-subgroup) | Restricting an algebraic kernel vector to finitely many coset coordinates, used here with a nilpotent ideal. |
+| support | [C595](Yin_C_A0595_v1.md#tests-at-finite-precision) | Finite subgroup lattice comparison under the earlier direct power and torsion assumptions. |
+| review | [Independent finding R553](../audits/reviews/Yin_R_A0553_v1.md#finding) | Entire argument including (1)–(6), the sofic projection, finite subgroup and quotient cases, character cylinders and the final finite representation. |

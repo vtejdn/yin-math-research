@@ -257,7 +257,7 @@ The inequalities leave open overlapping alphabets, other ways of ensuring torsio
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-common-row)
 
 ## Assessment history
 
@@ -282,3 +282,26 @@ The inequalities leave open overlapping alphabets, other ways of ensuring torsio
 | support | [MD26](../audits/literature/MD26/Yin_U001.md#proof-check) | Squared-turn matrix and positive vector in Theorem 8.1, used as the starting calculation of (9). |
 | support | [MD26, Lemma 6.1](../literature/pdf/MD26.pdf#page=18) | Signed cancellation underlying the proposed simultaneous products, checked directly above. |
 | support | [MD26, Proposition 7.11](../literature/pdf/MD26.pdf#page=30) | Single-prime root exception and signs, with the graph-size and support qualifications stated above. |
+
+### Decision reviewed-common-row
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T12:22 |
+| status | proved |
+| reason | The same integral lift on the union of supports implements the two-column construction. The alternative uses the existing result under failure of strong Atiyah. Finite images and common multiples give the stated divisibility tests, and the covariance and strict spectral comparisons yield the frequency bounds. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Equations (1)–(8), the finite quotient and relator tests, and first-order optimality for the stated distributions. |
+| argument | [Argument](#argument) | Whole argument for the criterion, alternatives, divisibility, relator test, spectral inequalities and sharpness. |
+| support | [Applications and limits](#application-to-signed-cancellations-and-limits) | Collected coefficients, separate sides and actual hypotheses for the application of (8). |
+| dependency | [C564](Yin_C_A0564_v1.md#decision-reviewed-modular-products) | Square construction and determinant formula (3) for the common row and the target. |
+| dependency | [HS07](../audits/literature/HS07/Yin_U001.md#bounded-triangular-factorization) | Bounded triangular logarithm after exchanging the two columns, allowing zero ordinary determinant. |
+| dependency | [C414](Yin_C_A0414_v1.md#the-common-ambient-group) | Embedding a countable torsion-free group in a two-generator torsion-free group. |
+| dependency | [C500](Yin_C_A0500_v1.md#decision-reviewed-fixed-size-loss) | Fixed-size estimate (2) upon failure of complex strong Atiyah. |
+| dependency | [C465](Yin_C_A0465_v1.md#a-rank-one-matrix-with-augmentation-four-times-the-identity) | Presentation of the Promislow group and its integral relator row identity (4). |
+| support | [MD26](../audits/literature/MD26/Yin_U001.md#proof-check) | Squared-turn matrix and positive vector in Theorem 8.1, used as the starting calculation of (9). |
+| support | [MD26, Lemma 6.1](../literature/pdf/MD26.pdf#page=18) | Signed cancellation underlying the proposed simultaneous products, checked directly above. |
+| support | [MD26, Proposition 7.11](../literature/pdf/MD26.pdf#page=30) | Single-prime root exception and signs, with the graph-size and support qualifications stated above. |
+| review | [Independent finding R554](../audits/reviews/Yin_R_A0554_v1.md#finding) | All of (1)–(8), including the strict norm hypothesis for integral coset sums, the relator row, the first-order example and the scope of the graph inputs. |
