@@ -532,6 +532,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0552](Yin_R_A0552_v1.md#finding) | Computable rank gaps with a finite number of powers in C603 | [v1](Yin_R_A0552_v1.md) |
 | [Yin_R_A0553](Yin_R_A0553_v1.md#finding) | Higher precision and finite subgroups under the original determinant bound in C604 | [v1](Yin_R_A0553_v1.md) |
 | [Yin_R_A0554](Yin_R_A0554_v1.md#finding) | A common row and the limits of signed cancellation in C605 | [v1](Yin_R_A0554_v1.md) |
+| [Yin_R_A0555](Yin_R_A0555_v1.md#finding) | Sharp growth for sparse p-adic Fourier uniqueness and finite tests in C606 | [v1](Yin_R_A0555_v1.md) |
+| [Yin_R_A0556](Yin_R_A0556_v1.md#finding) | A second review of the growth threshold and the strict tests in C606 | [v1](Yin_R_A0556_v1.md) |
+| [Yin_R_A0557](Yin_R_A0557_v1.md#finding) | Three-dimensional marked lines and sparse modular factorizations in C607 | [v1](Yin_R_A0557_v1.md) |
+| [Yin_R_A0558](Yin_R_A0558_v1.md#finding) | Short lifts, determinant losses and the implication for strong Atiyah in C608 | [v1](Yin_R_A0558_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
