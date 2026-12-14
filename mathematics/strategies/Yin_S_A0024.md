@@ -92,3 +92,6 @@ The [reduction at a valuation in C517](../claims/Yin_C_A0517_v1.md#decision-revi
 Test restrictions on this common field and the cost of generating its elements by actual rational expressions.
 Both the determinant and the algebraic rank questions are open here.
 The remit for A0001, A0004 and A0005 here concerns this coefficient implication and its direct consequences.
+
+For the [Fourier test in C570 v2](../claims/Yin_C_A0570_v2.md#scalar-tests-in-the-torsion-free-class), a scalar implementation carrying two distinct labels on nonzero projections in a torsion-free group already forces a nonintegral nullity.
+The [distance estimates of C573](../claims/Yin_C_A0573_v1.md#consequences-for-determinant-class) separate this use of two addresses from the further spectral evidence needed to infer an individual divergence.

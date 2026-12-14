@@ -496,6 +496,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0516](Yin_R_A0516_v1.md#finding) | Comparisons of systems for a cyclic outer group in C571 | [v1](Yin_R_A0516_v1.md) |
 | [Yin_R_A0517](Yin_R_A0517_v1.md#finding) | An extra alternative at the normalizer of a convex jump in C572 | [v1](Yin_R_A0517_v1.md) |
 | [Yin_R_A0518](Yin_R_A0518_v1.md#finding) | Fourier distance and logarithmic loss for integral equations in C573 | [v1](Yin_R_A0518_v1.md) |
+| [Yin_R_A0519](Yin_R_A0519_v1.md#finding) | Variational recovery of positive singular values by Fourier tests in C574 | [v1](Yin_R_A0519_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

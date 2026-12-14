@@ -52,3 +52,12 @@ Gaussian pivots specialize after only finitely many denominator tests and the Ma
 In the last example of C568, rational translations on the basis labelled by the rational numbers modulo one make all the character twists isomorphic.
 The multiplicity through the cyclic tower is then unbounded.
 Test whether a real additive weight on the relevant modules can replace the integer counts when this happens, keeping explicit track of the maps that actually arise in the comparison.
+
+## A cyclic action on the right
+
+The [nonclosed injections of C569](../claims/Yin_C_A0569_v1.md#decision-reviewed-nonclosed-injections) obstruct a length invariant under arbitrary isomorphisms of subquotients and finite and positive on the specified quotient.
+For a cyclic outer group the [filtered comparison of C571](../claims/Yin_C_A0571_v1.md#decision-reviewed-filtered-systems) needs a size inequality only along maps with bounded degree loss.
+In the Schur comparison the inverse on the image has a formula on the ambient vector spaces and therefore has this bound.
+Using the normalized restriction of composition multiplicities to the initial cyclic subgroup gives the [third alternative of C572](../claims/Yin_C_A0572_v1.md#decision-reviewed-cyclic-normalizer).
+It suffices at the jump that the part of the normalizer acting trivially on the quotient be cyclic modulo the upper subgroup.
+The next test is a larger ordered group on the right, where a bounded shift can cover infinitely many degrees.

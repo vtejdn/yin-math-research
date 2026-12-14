@@ -338,7 +338,7 @@ This example tests the action hypotheses and does not assert a failure of any in
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-cyclic-normalizer)
 
 ## Assessment history
 
@@ -362,3 +362,25 @@ This example tests the action hypotheses and does not assert a failure of any in
 | dependency | [C525](Yin_C_A0525_v1.md#the-modules-on-ordered-cosets) | Ordered site modules, positive paths and [elimination of the complementary sites](Yin_C_A0525_v1.md#solving-away-the-other-cosets). |
 | dependency | [C571](Yin_C_A0571_v1.md#statement) | Reductions of positive systems and the inequality for products of Schur complements with only the final product required to preserve the module. |
 | support | [C569](Yin_C_A0569_v1.md#statement) | Obstruction to a length finite and positive on the specified quotient and additive for arbitrary short exact sequences of finitely presented modules. |
+
+### Decision reviewed-cyclic-normalizer
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T07:33 |
+| status | proved |
+| reason | The normalized restriction multiplicities remain compatible through all larger cyclic stages. At a fixed lattice they detect one orbit, and only finitely many orbits can contribute at an enlargement. The filtered comparison applies to the actual product systems. This proves both inequalities under the extra alternative. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Both determinant bounds, the extra alternative at individual jumps, approximation, the countable stabilizer version and finite extensions. |
+| argument | [Argument](#argument) | Whole proof including (4)–(12), the nonintegral weights and the dyadic example. |
+| dependency | [C568](Yin_C_A0568_v1.md#decision-reviewed-abelian-kernel) | Quotient series, jump inputs, contributions at the other jumps, telescoping, subgroups, equivariant quotients and final bounds. |
+| dependency | [C567](Yin_C_A0567_v1.md#statement) | Positive presentations and actual division rings with a bi-ordered quotient. |
+| dependency | [C549](Yin_C_A0549_v1.md#cyclic-stages-and-induction) | Coset basis, cyclic stages, denominator and [localization calculations](Yin_C_A0549_v1.md#the-ring-where-zero-counts-are-inverted) through the conclusions used in (9). |
+| dependency | [C550](Yin_C_A0550_v1.md#statement) | Divisors, simple classes, induction, ratios and common factors at finite lattices. |
+| dependency | [C551](Yin_C_A0551_v1.md#argument) | Cyclic localization and coefficient extension, finite descent, the dilation test and the final signed divisor sum. |
+| dependency | [C525](Yin_C_A0525_v1.md#the-modules-on-ordered-cosets) | Ordered site modules, positive paths and [elimination of the complementary sites](Yin_C_A0525_v1.md#solving-away-the-other-cosets). |
+| dependency | [C571](Yin_C_A0571_v1.md#statement) | Reductions of positive systems and the inequality for products of Schur complements with only the final product required to preserve the module. |
+| support | [C569](Yin_C_A0569_v1.md#statement) | Obstruction to a length finite and positive on the specified quotient and additive for arbitrary short exact sequences of finitely presented modules. |
+| review | [Independent finding R517](../audits/reviews/Yin_R_A0517_v1.md#finding) | Full argument including finite support, all maps used from C571, the subgroup and countable stabilizer qualifications and the dyadic example. |

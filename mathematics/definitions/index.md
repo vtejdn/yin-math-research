@@ -373,6 +373,11 @@ The [trimming in C565](../claims/Yin_C_A0565_v1.md#the-limit-and-exponential-thr
 The [positive prime classes in C566](../claims/Yin_C_A0566_v1.md#statement) have strictly positive logarithmic Mahler measure and are taken up to signed group monomials.
 The [first coefficient over an ordered quotient in C567](../claims/Yin_C_A0567_v1.md#statement) uses right coefficients in the kernel field and a chosen lift for each quotient element.
 The [period condition in C568](../claims/Yin_C_A0568_v1.md#statement) concerns the elements of the normalizer acting trivially on one jump quotient and imposes no restriction on infinite orbits.
+The [series injections of C569](../claims/Yin_C_A0569_v1.md#closed-images-and-the-inverse-bound) distinguish injectivity from bounded loss of degree under inversion on the image.
+The [minimal output in C570 v2](../claims/Yin_C_A0570_v2.md#systems-and-uniform-approximation) is orthogonal to the outputs obtainable at input zero.
+The [size in C571](../claims/Yin_C_A0571_v1.md#the-size-on-a-filtered-subquotient) uses the length of one successive quotient of the induced filtration.
+The [multiplicity in C572](../claims/Yin_C_A0572_v1.md#multiplicities-measured-at-a-fixed-cyclic-subgroup) is measured by restriction and division by a cyclic subgroup index.
+The [distance in C573](../claims/Yin_C_A0573_v1.md#distances-and-logarithmic-losses) is the smallest marked word length in the Fourier support of the given restricted map.
 
 ### Sparse complexes and formal matrix localization
 

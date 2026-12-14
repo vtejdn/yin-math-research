@@ -417,7 +417,7 @@ The linear cost question for [C482](Yin_C_A0482_v1.md#statement) remains open he
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-fourier-loss)
 
 ## Assessment history
 
@@ -440,3 +440,24 @@ The linear cost question for [C482](Yin_C_A0482_v1.md#statement) remains open he
 | dependency | [C482](Yin_C_A0482_v1.md#decision-reviewed-fixed-template) | Binary address group, projections and permutation layer for the fixed examples. |
 | support | [C56](Yin_C_A0056_v1.md#decision-nonclosed-spectral-mass) | Normalized polynomial and elementary degree and size bounds, restated here. |
 | support | [C570 v2](Yin_C_A0570_v2.md#decision-active-addresses) | Minimal output, the exact scalar test on nonzero addresses and the one-bit example developed quantitatively here. |
+
+### Decision reviewed-fourier-loss
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T07:33 |
+| status | proved |
+| reason | The restriction to the auxiliary kernel and the separate scaling argument give two threshold estimates valid on all the indicated subprojections. Orthogonality then allows their costs to be added before integration. The fixed-group divergent sums force an individual failure without a prior rank hypothesis. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Equations, threshold estimates, distance and height bounds, individual and varying-evaluation consequences. |
+| argument | [Argument](#argument) | Equations (1)–(15), the two compressions, auxiliary inverse cutoff, rescaling, integrations, volume variant and determinant transfer. |
+| argument | [Applications](#applications-to-labels) | Nonzero scalar addresses, the controlled flip, shrinking traces and finite-group bounds. |
+| dependency | [C516](Yin_C_A0516_v1.md#decision-reviewed-regular-logarithms) | Affiliated graph representation, support inverses and restriction inequality in (7). |
+| dependency | [C448](Yin_C_A0448_v1.md#decision-reviewed-injective-determinants) | The interval construction and its integrated lower bound on varying evaluations. |
+| dependency | [C461](Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities) | The interval construction with torsion and the exact-nullity supplement for injectivity. |
+| dependency | [C482](Yin_C_A0482_v1.md#decision-reviewed-fixed-template) | Binary address group, projections and permutation layer for the fixed examples. |
+| support | [C56](Yin_C_A0056_v1.md#decision-nonclosed-spectral-mass) | Normalized polynomial and elementary degree and size bounds, restated here. |
+| support | [C570 v2](Yin_C_A0570_v2.md#decision-active-addresses) | Minimal output, the exact scalar test on nonzero addresses and the one-bit example developed quantitatively here. |
+| review | [Independent finding R518](../audits/reviews/Yin_R_A0518_v1.md#finding) | All thresholds, weighted sums, height estimates, rational and torsion-free qualifications and the applications using the revised scalar test in C570 v2. |

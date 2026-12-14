@@ -95,3 +95,12 @@ The two row counts can grow.
 The link count there rules out a positive increase through bounded intermediate dimension at polynomial support costs and exponential modulus when all product graphs have no four-cycle and one side also has no eight-cycle.
 For the weaker exclusion of four-cycles it gives a restriction on the surviving rows and columns even for signed coefficients.
 Test a growing intermediate dimension with a fixed number of columns and enough shared product labels to keep a positive increase of rank.
+
+## Fourier coefficients of a specified output
+
+Even one of the controlled bit operations in C482 has small individual Fourier coefficients.
+The [table bounds of C570 v2](../claims/Yin_C_A0570_v2.md#decision-reviewed-active-labels) would force a jump in a fixed nullity if such an operation were realized by a fixed system on an input projection of trace bounded below.
+The [zero address in v1](../audits/reviews/Yin_R_A0515_v1.md#the-scalar-test-and-its-missing-hypothesis) is excluded from the separate inference of nonintegral rank for a single scalar implementation.
+The [distance bounds in C573](../claims/Yin_C_A0573_v1.md#decision-reviewed-fourier-loss) still detect sufficiently slow decay of the total trace.
+For one fixed system, sufficiently large weighted distances to the Fourier supports force an individual failure on the same group.
+The question of a linear cost in the unrestricted transfer of singular values remains open.
