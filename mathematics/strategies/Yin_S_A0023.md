@@ -114,3 +114,13 @@ The [variational equalities of C574](../claims/Yin_C_A0574_v1.md#decision-review
 For the scalar trace of that block the original group suffices.
 With one independent cyclic unitary the entire matrix coefficient can be tested, and the same solution works at every radius.
 An actual failure still requires a lower bound diverging along a family of projections for one finite integral system.
+
+## Successive projections in a fixed group trace
+
+The [sum in C593](../claims/Yin_C_A0593_v1.md#decision-reviewed-power-angles) gives the full power loss up to a linear term for a contraction with finite negative logarithm.
+For the simpler costs of a single split, summability of the upper bounds divided by the dyadic lengths suffices.
+The divergent examples can even pass [every algebraic matrix test on the enlarged base algebra in C596](../claims/Yin_C_A0596_v1.md#decision-reviewed-central-variable).
+The obstruction uses one infinitely supported coefficient on a fixed locally finite group.
+To get an integral example it would suffice to realize both pencil coefficients there in the actual rational regular closure of an overgroup.
+Indeed the inclusion into the direct product with an infinite cyclic group preserves each base expression, and [C516](../claims/Yin_C_A0516_v1.md#a-single-graph-for-both-tails) then applies to the divergent pencil.
+The rank approximation alone gives no such realization.

@@ -74,3 +74,8 @@ The [power obstruction of C591 v2](../claims/Yin_C_A0591_v2.md#statement) now gi
 A group satisfying the original determinant bound but admitting a modular one-sided inverse with a nonzero reverse defect would disprove closure under direct powers.
 If the defect occurs over a group with no element of order \(p\), the estimate uses only the maximum support size of an entry of that defect in characteristic \(p\).
 Existence of such a group remains open.
+
+For the kernel of rational evaluation at one prime, [C594](../claims/Yin_C_A0594_v1.md#decision-reviewed-arbitrary-action) compares a matrix over the completed ring with an annihilating row over a finite subgroup.
+The [two cases of C595](../claims/Yin_C_A0595_v1.md#decision-reviewed-finite-lattices) give injectivity with some locally finite normal torsion in the sofic radical.
+These arguments still need direct powers to separate the other group labels.
+It remains to determine when the tests on those powers can be obtained from the bound on the original group.
