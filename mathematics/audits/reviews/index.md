@@ -522,6 +522,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0542](Yin_R_A0542_v1.md#finding) | Annihilating rows and arbitrary actions on abelian normal torsion in C594 | [v1](Yin_R_A0542_v1.md) |
 | [Yin_R_A0543](Yin_R_A0543_v1.md#finding) | Lattices on finite subgroups for the rational evaluation in C595 | [v1](Yin_R_A0543_v1.md) |
 | [Yin_R_A0544](Yin_R_A0544_v1.md#finding) | All algebraic matrix tests and the independent cyclic variable in C596 | [v1](Yin_R_A0544_v1.md) |
+| [Yin_R_A0545](Yin_R_A0545_v1.md#finding) | Sparse p-adic Fourier uniqueness and an integer family beyond it in C597 | [v1](Yin_R_A0545_v1.md) |
+| [Yin_R_A0546](Yin_R_A0546_v1.md#finding) | Simultaneous rank losses for singular lifts and polynomial matrices in C598 | [v1](Yin_R_A0546_v1.md) |
+| [Yin_R_A0547](Yin_R_A0547_v1.md#finding) | Two cyclic coordinates for a single integral template in C599 | [v1](Yin_R_A0547_v1.md) |
+| [Yin_R_A0548](Yin_R_A0548_v1.md#finding) | Common bounds on diagonal embeddings and restriction to perfect subgroups in C600 | [v1](Yin_R_A0548_v1.md) |
+| [Yin_R_A0549](Yin_R_A0549_v1.md#finding) | Twisted traces and a uniform cost for locally finite normal torsion in C601 | [v1](Yin_R_A0549_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
