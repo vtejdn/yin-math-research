@@ -492,7 +492,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0512](Yin_R_A0512_v1.md#finding) | Divisibility over an ordered quotient in C567 | [v1](Yin_R_A0512_v1.md) |
 | [Yin_R_A0513](Yin_R_A0513_v1.md#finding) | The integral determinant bound with an abelian kernel and bi-ordered quotient in C568 | [v1](Yin_R_A0513_v1.md) |
 | [Yin_R_A0514](Yin_R_A0514_v1.md#finding) | Nonclosed injections over Laurent series modules in C569 | [v1](Yin_R_A0514_v1.md) |
-| [Yin_R_A0515](Yin_R_A0515_v1.md#finding) | Fourier tests and the zero address in the original scalar test in C570 | [v1](Yin_R_A0515_v1.md) |
+| [Yin_R_A0515](Yin_R_A0515_v2.md#finding) | Fourier and table bounds in C570 with the correction for nonzero address projections | [v1](Yin_R_A0515_v1.md), [v2](Yin_R_A0515_v2.md) |
 | [Yin_R_A0516](Yin_R_A0516_v1.md#finding) | Comparisons of systems for a cyclic outer group in C571 | [v1](Yin_R_A0516_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
