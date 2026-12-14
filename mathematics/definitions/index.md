@@ -436,6 +436,8 @@ The [local denominators in C628](../claims/Yin_C_A0628_v1.md#statement) come fro
 The [finite signs of C629](../claims/Yin_C_A0629_v1.md#finite-sign-constraints-for-series) preserve the full pivot series in a fixed calculation on supports bounded by positive words.
 The [two finite tests of C630](../claims/Yin_C_A0630_v1.md#statement) specify identities in the extension and signs of the images in its ordered quotient.
 The [central cover in C631](../claims/Yin_C_A0631_v1.md#statement) uses a lifted cocycle and the saturation of only finitely many central relations.
+The [decomposition of C632](../claims/Yin_C_A0632_v1.md#statement) permits an additional cocycle from an ordered quotient.
+The [subgroups in C633 (2)](../claims/Yin_C_A0633_v1.md#statement) occur in a proposed criterion for auxiliary central extensions.
 
 ### Sparse complexes and formal matrix localization
 

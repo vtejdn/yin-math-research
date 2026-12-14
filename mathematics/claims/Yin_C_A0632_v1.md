@@ -180,7 +180,7 @@ This proves the stated distinction for the chosen central subgroup and order.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-central-cocycle-parts)
 
 ## Assessment history
 
@@ -202,3 +202,24 @@ This proves the stated distinction for the chosen central subgroup and order.
 | dependency | [C627](Yin_C_A0627_v1.md#consequence-for-group-rings) | Ordered class, metabelian groups and alternative (4) for jumps above the kernel of the ordered image. |
 | dependency | [C568](Yin_C_A0568_v1.md#statement) | Bounds for integer-separated jumps. |
 | dependency | [C567](Yin_C_A0567_v1.md#statement) | Rank and arithmetic bounds. |
+
+### Decision reviewed-central-cocycle-parts
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T17:26 |
+| status | proved |
+| reason | On the kernel of the chosen surjective homomorphism, the contribution from its image vanishes. The extra central coordinates needed for one finite table leave only a finitely generated group controlling intersections there. The invariant bilinear pairing proves that a lift of the entire cocycle can fail. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Decomposition (1), bounds (2) for arbitrary torsion-free abelian kernels, finite extensions and the example. |
+| argument | [Argument](#argument) | Whole proof including (3), the choice of order at a finite list, pullback, the invariant pairing and failure of the separate criteria. |
+| dependency | [C631](Yin_C_A0631_v1.md#imposing-finitely-many-central-relations) | Saturation, integer characters on the central quotient, pullback and the pairing over the group of C630. |
+| dependency | [C630](Yin_C_A0630_v1.md#passage-through-finite-tables) | Finite table transfer, bilinear product, the subgroup killed by all allowed maps, periods and individual stabilizers. |
+| dependency | [C629](Yin_C_A0629_v1.md#statement) | Homomorphism and kernel criterion for jumps within the original central subgroup. |
+| dependency | [C627](Yin_C_A0627_v1.md#consequence-for-group-rings) | Ordered class, metabelian groups and alternative (4) for jumps above the kernel of the ordered image. |
+| dependency | [C568](Yin_C_A0568_v1.md#statement) | Bounds for integer-separated jumps. |
+| dependency | [C567](Yin_C_A0567_v1.md#statement) | Rank and arithmetic bounds. |
+| support | [Hun74, p. 73](../literature/pdf/Hun74.pdf#page=99) | Theorems II.1.4 and II.1.6 for attribution of finite generation, proved here and checked in [R583](../audits/reviews/Yin_R_A0583_v1.md#sources-and-limits). |
+| review | [Independent finding R583](../audits/reviews/Yin_R_A0583_v1.md#finding) | Full proof of (1)–(3), with the surjection interpreted as a group homomorphism, the pullback, both estimates, finite extensions and the example separating the two criteria for the specified central subgroup and order. |

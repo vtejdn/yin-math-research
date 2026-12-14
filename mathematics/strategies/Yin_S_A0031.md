@@ -115,3 +115,8 @@ Determine when one can obtain approximations for every extension over the same b
 The [central covers of C631](../claims/Yin_C_A0631_v1.md#decision-reviewed-central-covers) preserve the finite table by pullback for every extension over the group in C630.
 They use a lift of the central cocycle to an abelian group separated by integer characters.
 Examine the obstruction to this lift even when the higher jump quotients are cyclic.
+
+The [decomposition in C632](../claims/Yin_C_A0632_v1.md#decision-reviewed-central-cocycle-parts) allows a contribution from an ordered image and lifts only the remaining part of the central cocycle.
+The [invariant pairing in the example](../claims/Yin_C_A0632_v1.md#a-cocycle-that-does-not-admit-the-lift-of-c631) precludes lifting the whole cocycle.
+The [proposal in C633](../claims/Yin_C_A0633_v1.md#decision-initial) isolates central relations annihilated by all integer characters.
+Its sufficiency and determinant implications remain open.
