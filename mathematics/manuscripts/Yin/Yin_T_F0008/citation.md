@@ -217,7 +217,6 @@ Source evidence: [MS17-U001](../../../audits/literature/MS17/Yin_U001.md#ms17-u0
 
 | TeX use | Citation locator | Application and boundary |
 | --- | --- | --- |
-| `paper/sections/introduction.tex`, semicircular setting | `\cite[Section 1.11 and Chapter 2, Section 2]{MS17}` | Supplies the adopted freeness terminology for the standard semicircular family. |
 | `paper/sections/introduction.tex`, Brown-measure introduction | `\cite[Chapter 11, Section 9]{MS17}` | Supplies the logarithmic-potential convention; the variational formula is proved locally. |
 | `paper/sections/dyson.tex`, matrix Cauchy transform | `\cite[Chapter 9, (9.5)]{MS17}` | Supplies the resolvent sign convention. |
 | `paper/sections/dyson.tex`, Dyson equation | `\cite[Chapter 9, Definition 10, Theorem 11 and Proposition 13]{MS17}` | Supplies the operator-valued semicircular moment/Dyson input; the convergent-series argument and continuation are given in the manuscript. |
@@ -238,6 +237,7 @@ Source evidence: [MS24-U001](../../../audits/literature/MS24/Yin_U001.md#ms24-u0
 | `paper/sections/introduction.tex`, complete-positivity explanation | `\cite[Section 2.2]{MS24}` | Supports complete positivity of coefficient maps of the displayed Kraus form. |
 | `paper/sections/introduction.tex`, `def:affine-pencil` terminology sentence | `\cite[p.~3]{MS24}` | Supports the source's extended semicircular-pencil terminology for nonselfadjoint coefficient matrices. |
 | `paper/sections/introduction.tex`, coefficient-map notation | `\cite[Theorem 1.2 and Lemma 3.5(ii)]{MS24}` | Supplies the \(\eta,\rho\) notation and covariance-map formulas. |
+| `paper/sections/introduction.tex`, opening of “Proof mechanism and organization” | `\cite[Sections 3.2--3.4]{MS24}` | Identifies the source's scaling proof of the centered identity, recorded in [MS24-U003](../../../audits/literature/MS24/Yin_U003.md#ms24-u003), as a contrast; no step of that proof is used in the manuscript. |
 | `paper/sections/dyson.tex`, determinant convention paragraph | `\cite[Proposition 2.3]{MS24}` | Supplies multiplicativity and the block-diagonal determinant rule under the stated normalized trace. |
 | `paper/sections/dyson.tex`, `subsec:hermitization` | `\cite[Section 3]{MS24}` | Supplies the source's block construction used in hermitization. |
 | `paper/sections/dyson.tex`, adjoint covariance maps | `\cite[Lemma 3.5(ii)]{MS24}` | Supports the notation for \(\eta^*,\rho^*\) and the block covariance action. |
