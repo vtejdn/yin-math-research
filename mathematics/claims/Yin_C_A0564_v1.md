@@ -388,7 +388,7 @@ They leave open the existence of the rank increase required in (2) for unrestric
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-modular-products)
 
 ## Assessment history
 
@@ -415,3 +415,28 @@ They leave open the existence of the rank increase required in (2) for unrestric
 | support | [Ver18](../literature/pdf/Ver18.pdf#page=1) | Attribution for the two-class four-cycle estimate at Theorem 1 with both forbidden side sizes two, proved directly after (10). |
 | support | [C479](Yin_C_A0479_v1.md#the-group-and-the-line-matrices) | Comparison with the links before scalar interpolation and changes of labels. |
 | support | [C506](Yin_C_A0506_v1.md#statement) | Scope of the obstruction for stable integral elimination. |
+
+### Decision reviewed-modular-products
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T06:10 |
+| status | proved |
+| reason | The compression on the kernel of the upper matrix gives the negative term for the rank increase. Pair counting and elimination with a common denominator give the stated matching and support restrictions and the rational lift for large modulus. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Fixed-column determinant estimate, matching and rectangle bounds, and rational factorization under the cycle exclusions. |
+| argument | [Argument](#argument) | Whole argument including (1)–(11), composite moduli, bounds for the supports and denominators, and applications to simultaneous primes. |
+| dependency | [FK52](../audits/literature/FK52/Yin_U001.md#bounded-multiplicativity-and-the-finite-tracial-adaptation) | Ordinary determinants of bounded operators in (3), including a possible zero determinant. |
+| dependency | [HS07](../audits/literature/HS07/Yin_U001.md#bounded-triangular-factorization) | Logarithm zero of the triangular shear in (3). |
+| dependency | [C442](Yin_C_A0442_v1.md#approximate-diagonal-scaling) | Approximate scaling of a nonnegative square array with a positive perfect matching for (4) and its rectangular consequence. |
+| dependency | [C512](Yin_C_A0512_v1.md#two-finite-matching-facts) | Upper rank bound from a finite bipartite graph covering all nonzero positions in (5). |
+| dependency | [C480](Yin_C_A0480_v1.md#the-same-target-at-many-primes) | Binomial bound for the product of primes in the indicated interval. |
+| support | [L102](../ledger/Yin_L_A0102_v1.md#what-would-give-a-fixed-size-estimate) | Earlier inverse criterion with a square right factor and identity target. |
+| support | [L102](../ledger/Yin_L_A0102_v1.md#a-common-right-factor-for-the-marked-line-blocks) | Weights on repeated products for the more restricted common lists. |
+| support | [C442](Yin_C_A0442_v1.md#a-quadratic-inequality-on-the-blocks-of-a-row) | The Motzkin–Straus argument and reciprocal weights used in (9) and the proof of (4). |
+| support | [Ver18](../literature/pdf/Ver18.pdf#page=1) | Attribution for the two-class four-cycle estimate at Theorem 1 with both forbidden side sizes two, proved directly after (10). |
+| support | [C479](Yin_C_A0479_v1.md#the-group-and-the-line-matrices) | Comparison with the links before scalar interpolation and changes of labels. |
+| support | [C506](Yin_C_A0506_v1.md#statement) | Scope of the obstruction for stable integral elimination. |
+| review | [Independent finding R509](../audits/reviews/Yin_R_A0509_v1.md#finding) | All estimates, graph hypotheses, integral lifting for composite moduli, asymptotic exponent and the independent counting proof, including the distinction from a source misprint. |

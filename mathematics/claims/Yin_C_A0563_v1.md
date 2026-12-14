@@ -519,7 +519,7 @@ This finishes the two equivalences.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-sampling-sections)
 
 ## Assessment history
 
@@ -544,3 +544,26 @@ This finishes the two equivalences.
 | dependency | [C453](Yin_C_A0453_v1.md#decision-reviewed-tensor-differences) | Affiliated column modules, images and trace dimensions for graph calculations and (17). |
 | dependency | [C448](Yin_C_A0448_v1.md#decision-reviewed-injective-determinants) | Spectral comparison by dimension, with the bounded restriction checked in (17). |
 | support | [C447](Yin_C_A0447_v1.md#decision-reviewed-rank-jumps) | Finite word tests for the moments used to compute each of two given kernel traces. |
+
+### Decision reviewed-sampling-sections
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T06:10 |
+| status | proved |
+| reason | Disjoint positions sum the full section trace with one reciprocal length in the probability. The integer rank alternative avoids the need for a prior counterexample on torsion-free groups. The section, power and restricted angle tests thus characterize both lower bounds with the stated quantifiers. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Both spectral bounds, products and degrees, individual and uniform tests, regular expressions and the restricted central pencils. |
+| argument | [Argument](#argument) | Whole argument including (1)–(19), the two commutator tables, probabilities, rank increments, graph systems, skew sections and both implications for the angles. |
+| dependency | [C248 v2](Yin_C_A0248_v2.md#decision-reviewed-all-real-nullities) | Bilinear group construction and trace of independent lamps with a shift, modified in (6)–(11) for integer tables and two independent lines. |
+| dependency | [C499](Yin_C_A0499_v1.md#decision-reviewed-fourier-compression) | Endpoint maps in the finite length test, adapted in (7)–(8) to return by the untwisted transport. |
+| dependency | [C516](Yin_C_A0516_v1.md#decision-reviewed-regular-logarithms) | Integral graph comparison with auxiliary kernels, positive comparison on fixed supports, and matrix relative inverses in the actual rational regular closure. |
+| dependency | [C509](Yin_C_A0509_v1.md#decision-reviewed-cyclic-logarithm) | Last output ranks, increasing Gram operators, total deficit and comparison with the full section in (14)–(15). |
+| dependency | [C534](Yin_C_A0534_v1.md#decision-reviewed-cyclic-flags) | Triangular factorization on support corners in (15) and upper bounds (3) and (5) there for the square injective pencils in (18). |
+| dependency | [C545](Yin_C_A0545_v1.md#decision-reviewed-cyclic-amalgam) | Coordinate decomposition of the trace of a projection, using only operations over the rational regular closure here. |
+| dependency | [C453](Yin_C_A0453_v1.md#decision-reviewed-tensor-differences) | Affiliated column modules, images and trace dimensions for graph calculations and (17). |
+| dependency | [C448](Yin_C_A0448_v1.md#decision-reviewed-injective-determinants) | Spectral comparison by dimension, with the bounded restriction checked in (17). |
+| support | [C447](Yin_C_A0447_v1.md#decision-reviewed-rank-jumps) | Finite word tests for the moments used to compute each of two given kernel traces. |
+| review | [Independent finding R508](../audits/reviews/Yin_R_A0508_v1.md#finding) | All spectral and product conclusions, including the degrees, both equivalences, singular powers, the affiliation domain and the zero fibre of the angle formula. |

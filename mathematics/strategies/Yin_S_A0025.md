@@ -87,3 +87,11 @@ Test whether keeping a fixed smaller positive proportion instead can reduce the 
 The [cyclic cut in C530](../claims/Yin_C_A0530_v1.md#decision-reviewed-jet-and-shift) bounds the available proportion when the zero-degree matrix has a controlled initial logarithmic integral.
 The prime erasure bound there also prevents a gain for circuits on the direct product with only \(O(\log N)\) prime coordinates per gate on average.
 The open circuit question allows labels using many prime coordinates and overgroups without separate erasures.
+
+## Modular factorizations with many rows
+
+The [rank increase in C564](../claims/Yin_C_A0564_v1.md#decision-reviewed-modular-products) gives a square Gram matrix of fixed size if the right matrix has a fixed number of columns.
+The two row counts can grow.
+The link count there rules out a positive increase through bounded intermediate dimension at polynomial support costs and exponential modulus when all product graphs have no four-cycle and one side also has no eight-cycle.
+For the weaker exclusion of four-cycles it gives a restriction on the surviving rows and columns even for signed coefficients.
+Test a growing intermediate dimension with a fixed number of columns and enough shared product labels to keep a positive increase of rank.

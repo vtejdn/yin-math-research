@@ -94,3 +94,12 @@ The [conditional realization in C546](../claims/Yin_C_A0546_v1.md#decision-revie
 A construction must still give an integral matrix with finite support and prove injectivity for the ordinary determinant or remove the kernel for the omitted-zero logarithm.
 If a rank jump appears, first check its torsion requirements and its relevance to the other Tasks sharing S13.
 The [single-group determinant question in S17](Yin_S_A0017.md#route) supplies additional tests on the modular input.
+
+## Fixed powers and finite sections
+
+The [sampling theorem of C563](../claims/Yin_C_A0563_v1.md#decision-reviewed-sampling-sections) converts superlinear negative logarithmic integrals of powers of one matrix into an individual failure on the same group or on one product.
+The same is true of lower triangular sections of one finite list.
+For torsion-free groups it is enough to extract a nontrivial projection in the rational regular closure when the increments of the section ranks fail to stabilize.
+If the increments stabilize and all the initial logarithms are finite, the section bounds are linear.
+This gives a test for both group classes without assuming a counterexample to the strong Atiyah conjecture.
+Determine how much of a section logarithm can be lost on the positive singular values in the shrinking trace interval left by the kernel projections.
