@@ -529,6 +529,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0549](Yin_R_A0549_v1.md#finding) | Twisted traces and a uniform cost for locally finite normal torsion in C601 | [v1](Yin_R_A0549_v1.md) |
 | [Yin_R_A0550](Yin_R_A0550_v1.md#finding) | Rational relations on arbitrary groups satisfying the bound on direct powers in C602 | [v1](Yin_R_A0550_v1.md) |
 | [Yin_R_A0551](Yin_R_A0551_v1.md#finding) | A second review of the rational relations for groups with arbitrary torsion in C602 | [v1](Yin_R_A0551_v1.md) |
+| [Yin_R_A0552](Yin_R_A0552_v1.md#finding) | Computable rank gaps with a finite number of powers in C603 | [v1](Yin_R_A0552_v1.md) |
+| [Yin_R_A0553](Yin_R_A0553_v1.md#finding) | Higher precision and finite subgroups under the original determinant bound in C604 | [v1](Yin_R_A0553_v1.md) |
+| [Yin_R_A0554](Yin_R_A0554_v1.md#finding) | A common row and the limits of signed cancellation in C605 | [v1](Yin_R_A0554_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
