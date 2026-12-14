@@ -340,7 +340,7 @@ This excludes the strict inequality C603 (6), proving (3).
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-sharp-completed-tests)
 
 ## Assessment history
 
@@ -363,3 +363,27 @@ This excludes the strict inequality C603 (6), proving (3).
 | dependency | [Hun74](../audits/literature/Hun74/Yin_U003.md#proof-audit) | IV.3.9 for extension of a character to an abelian group. |
 | support | [FM78](../literature/pdf/FM78.pdf#page=6) | Theorem 1 and Lemmas 1–3 and 5, pp. 229–236, for the method in C597, with the new correction replacing the power substitution. |
 | support | [C347 v6](Yin_C_A0347_v6.md#the-singular-product-on-an-open-time-chain) | Comparison with its Cauchy–Binet calculation, repeated here for the two different lattice matrices. |
+
+### Decision reviewed-sharp-completed-tests
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T13:00 |
+| status | proved |
+| reason | Inverting the new factor on the scaled quotient preserves earlier values with summable denominator costs. The descent keeps an ordinary integer at each position. The common lattice for word maps and their inverses gives the converse to the strict test on locally finite groups of the indicated prime. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | All four conditions, normalizations, eventual and all-precision bounds, and the finite-test equivalence (3) without a growth hypothesis. |
+| argument | [Argument](#argument) | Whole proof including (4)–(10), the correction, descent, Fourier values, simultaneous bounds, formal identities, lattices and minors. |
+| dependency | [C597](Yin_C_A0597_v1.md#decision-reviewed-sparse-fourier) | Fourier uniqueness, integral bases, distributed zeros, cyclic fibre sums and exponential bound for rational expressions. |
+| dependency | [C601](Yin_C_A0601_v1.md#word-maps-in-the-simultaneous-bounds) | Word maps with inverses, the bounded lattice and its algebraic uniqueness implication (2). |
+| dependency | [C603](Yin_C_A0603_v1.md#existence-of-a-strict-test-before-any-determinant-assumption) | The strict test and its construction from an unbounded algebra at one precision. |
+| dependency | [C600](Yin_C_A0600_v1.md#the-simultaneous-bounds) | Definition of the simultaneous product condition. |
+| dependency | [Hun74](../audits/literature/Hun74/Yin_U003.md#proof-audit) | IV.3.9 for extension of a character to an abelian group. |
+| support | [FM78](../literature/pdf/FM78.pdf#page=6) | Theorem 1 and Lemmas 1–3 and 5, pp. 229–236, for the method in C597, with the new correction replacing the power substitution. |
+| support | [C347 v6](Yin_C_A0347_v6.md#the-singular-product-on-an-open-time-chain) | Comparison with its Cauchy–Binet calculation, repeated here for the two different lattice matrices. |
+| dependency | [C592](Yin_C_A0592_v1.md#from-character-values-to-coefficient-sums) | Character orthogonality and recovery in a cyclic group at finite precision. |
+| support | [Lyo03](../literature/pdf/Lyo03--arxiv-v4.pdf#page=11) | ArXiv v4, §4, (4.1) and the [exterior-power formula](../literature/pdf/Lyo03--arxiv-v4.pdf#page=7) for attribution of Cauchy–Binet as checked in R555. |
+| review | [Independent finding R556](../audits/reviews/Yin_R_A0556_v1.md#finding) | Second independent full review of the sharpness construction and both implications for the strict tests, including nonabelian locally finite groups at the given prime. |
+| review | [Independent finding R555](../audits/reviews/Yin_R_A0555_v1.md#finding) | Whole proof of (1)–(10), including arbitrary envelopes, the integer normalization, the two precision conventions, the lattice comparison and exclusion from rational evaluation. |

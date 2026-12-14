@@ -240,7 +240,7 @@ The integral lift across different primes and its determinant require a separate
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-three-dimensional-lines)
 
 ## Assessment history
 
@@ -262,3 +262,23 @@ The integral lift across different primes and its determinant require a separate
 | support | [Distinct representatives](../literature/pdf/Hal35.pdf#page=2) | Hall, Theorem 1, p. 27, for the matching criterion proved above. |
 | support | [Triangle construction](../literature/pdf/MD26b.pdf#page=10) | Mghirbi and Douglas, §§4.2–4.3, and link maps of Lemmas 5.1–5.2 on p. 13. |
 | support | [Finite orbit](../literature/pdf/MD26.pdf#page=35) | Fixed-point fact in the proof of Theorem D, established here by midpoint comparison. |
+
+### Decision reviewed-three-dimensional-lines
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T13:00 |
+| status | proved |
+| reason | The grid gives enough incidences to match each line to a distinct mark. The direction condition excludes four- and six-cycles, and the Euclidean link bounds give the needed geodesics. The two sheets of the product then give the claimed distinct labels and multiplicities. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Central binomial factorization (1), dimensions, factor sizes, product supports (2) and multiplicities for all primes in range. |
+| argument | [Argument](#argument) | Whole argument from the grid and matching to the individual products after field restriction. |
+| dependency | [C479](Yin_C_A0479_v1.md#decision-reviewed-torsion-free-factorizations) | Rectangle relations, interpolation, normalization and HNN multiplier argument at the verified new sizes and free subgroup hypotheses. |
+| dependency | [Euclidean geometry](../literature/pdf/OP22.pdf#page=2) | Osajda and Przytycki, published §§1–2, pp. 1–4, Theorem E, Theorems 2.1–2.2, completeness and identification of the Alexandrov angle from the link. |
+| dependency | [HNN normal form](../literature/pdf/DW13--arxiv-v3.pdf#page=22) | Diekert and Weiß, arXiv v3, Proposition 3.3, Corollary 3.9, Example 3.12 and Remark 3.13(ii), as applied in C479. |
+| support | [Distinct representatives](../literature/pdf/Hal35.pdf#page=2) | Hall, Theorem 1, p. 27, for the matching criterion proved above. |
+| support | [Triangle construction](../literature/pdf/MD26b.pdf#page=10) | Mghirbi and Douglas, §§4.2–4.3, and link maps of Lemmas 5.1–5.2 on p. 13. |
+| support | [Finite orbit](../literature/pdf/MD26.pdf#page=35) | Fixed-point fact in the proof of Theorem D, established here by midpoint comparison. |
+| review | [Independent finding R557](../audits/reviews/Yin_R_A0557_v1.md#finding) | Full prime-by-prime result including all constants, matching, metric links, distinctness, scalar restriction, normal forms and the bounds before collection. |

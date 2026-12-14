@@ -300,7 +300,7 @@ The right side dominates each \(x^\alpha\) with \(\alpha<1/22\) as \(x\) tends t
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-short-integral-lifts)
 
 ## Assessment history
 
@@ -322,3 +322,23 @@ The right side dominates each \(x^\alpha\) with \(\alpha<1/22\) as \(x\) tends t
 | dependency | [C413](Yin_C_A0413_v1.md#recursive-torsion-free-quotients-and-two-fixed-words) | One finitely presented torsion-free group containing all groups used for (1). |
 | dependency | [C500](Yin_C_A0500_v1.md#decision-reviewed-fixed-size-loss) | Fixed-size comparison under failure of complex strong Atiyah and the two-generator embedding. |
 | support | [C479](Yin_C_A0479_v1.md#decision-reviewed-torsion-free-factorizations) | Earlier construction with a larger ratio of dimensions and larger costs at each prime. |
+
+### Decision reviewed-short-integral-lifts
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T13:00 |
+| status | proved |
+| reason | The binary expansion leaves room for the chosen number of primes. Independence within a single product coefficient and the count of distinct labels give the norm estimate. The two inverse rings and trace factors give the asserted losses. Fixed size without torsion uses the failure hypothesis in C500. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | All estimates (1)–(4), common reducing spaces, the two inverse rings, and the fixed-size implication. |
+| argument | [Argument](#argument) | Whole proof including (5)–(9), the primes, choice of dimensions, independence for each label, the two fixed groups and the passage to real budgets. |
+| dependency | [C607](Yin_C_A0607_v1.md#statement) | The binomial factorizations and support counts (1)–(2) at primes in the specified interval. |
+| dependency | [C480](Yin_C_A0480_v1.md#decision-reviewed-torsion-free-loss) | Promislow targets, cyclic embeddings, binomial estimate, Schur elimination and the inverse over the absolutely summable algebra. |
+| dependency | [C478](Yin_C_A0478_v1.md#decision-reviewed-scalar-loss) | Matrix units at the chosen power of two, scalar logarithm and fixed finitely presented group with torsion. |
+| dependency | [C413](Yin_C_A0413_v1.md#recursive-torsion-free-quotients-and-two-fixed-words) | One finitely presented torsion-free group containing all groups used for (1). |
+| dependency | [C500](Yin_C_A0500_v1.md#decision-reviewed-fixed-size-loss) | Fixed-size comparison under failure of complex strong Atiyah and the two-generator embedding. |
+| support | [C479](Yin_C_A0479_v1.md#decision-reviewed-torsion-free-factorizations) | Earlier construction with a larger ratio of dimensions and larger costs at each prime. |
+| review | [Independent finding R558](../audits/reviews/Yin_R_A0558_v1.md#finding) | Entire proof of (1)–(9), the norm and dimension estimates, common reducing spaces, embeddings and the conditional passage to fixed size. |

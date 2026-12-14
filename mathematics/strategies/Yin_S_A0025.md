@@ -189,3 +189,15 @@ The [formula of C605](../claims/Yin_C_A0605_v1.md#decision-reviewed-common-row) 
 The finite quotient and left multiple tests limit independent choices for the different moduli.
 The frequency bound there also rules out many disjoint choices of alphabets in a signed cancellation construction satisfying the specified strict spectral conditions.
 Test unequal weights on the two sides of the product, keeping the right factor small enough for the norm bound.
+
+## A shorter lift using distinct products
+
+The [geometry of C607](../claims/Yin_C_A0607_v1.md#decision-reviewed-three-dimensional-lines) gives an output size of order \(p^7\) and an intermediate size of order \(p^6\) for the central binomial.
+The choice of directions permits Euclidean triangles at the limiting link angles.
+Each output entry uses at most \(O(p^6)\) different product labels, even before cancellation.
+The [binary expansion and independent lifts in C608](../claims/Yin_C_A0608_v1.md#decision-reviewed-short-integral-lifts) use this last bound to control the coefficient norm across primes.
+
+On one finitely presented torsion-free group the loss per coordinate at coefficient budget \(x\) can be at least of order \((x\sqrt{\log x})^{1/22}\), with growing matrix size.
+For a scalar on one finitely presented group allowing torsion the corresponding exponent is \(1/29\).
+For a torsion-free group the fixed-size transfer in C608 still requires failure of complex strong Atiyah.
+The repeated use of different line labels is a cost to address when seeking a bounded template.
