@@ -88,14 +88,14 @@ For a well-ordered set of strictly positive elements, all words in it have well-
 Indeed the inverse of one minus the sum of those elements has nonnegative coefficients by induction on its support, with constant one.
 The inverse equation contains every word product in that support, as in [C526](Yin_C_A0526_v1.md#reduction-of-series-modulo-a-submodule).
 Repeated substitution shows that the coefficient at any element bounds the number of words with that product of length at most \(n\), for each \(n\).
-These support facts allow the geometric inverse after removing the first term on the left, proving the division ring assertion with (5).
+These support facts allow the geometric inverse after removing the first term on the left, proving the division ring assertion with (6).
 The same reasoning works for division ring coefficients with the actions and factors coming from a crossed product.
 
 The quotient is locally indicable by [C517](Yin_C_A0517_v1.md#from-ordered-series-to-the-analytic-rank).
 Every nontrivial finitely generated subgroup of \(G\) either has a nontrivial image there or is itself free abelian of positive finite rank.
 Thus \(G\) is locally indicable.
 For \(k=\mathbb Q,\mathbb C\), [JZLA20, Corollary 6.3](../audits/literature/JZLA20/Yin_U001.md#atiyah-proof) gives the analytic division ring, and [C513](Yin_C_A0513_v1.md#statement) gives finite logarithms for its nonzero elements.
-The crossed product \(F*B\) of finite sums in (5) embeds in this division ring.
+The crossed product \(F*B\) of finite sums in (6) embeds in this division ring.
 One clears the finitely many right denominators in \(kK\) at once, and the remaining coefficients in distinct cosets have disjoint group support.
 The same is true on all subgroups of \(B\), taking their full preimages.
 The division closure of such finite sums for a subgroup \(L\le B\) is just \(D_k(\pi^{-1}L)\) by generation and [actual subgroup inclusion](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients).
@@ -139,7 +139,7 @@ The same proof of (1) works for the complex coefficient field.
 Fix \(k=\mathbb Q\) and a valuation \(v\) as in (3).
 The values of \(v\) on \(K\) and on the signs vanish, since these are units of \(\mathbb ZK\).
 Let \(S\) be its valuation ring.
-The sum \(\delta(a)=\sum_{Jb}v(\beta_b a)\) on \(F^\times\) is a homomorphism invariant under \(B\), by the finite support assumption and permutation of left cosets.
+The sum \(\delta(a)=\sum_{Jb}v(\beta_b a)\) on \(F^\times\) is a homomorphism invariant under \(B\), by the finite support assumption and permutation of the orbits for left multiplication by \(J\).
 In particular \(\delta(c(x))\) is a homomorphism on \(\mathcal F_k^\times\), by (6) at the first terms.
 This proves the independence in (3) by applying the homomorphism to the [Dieudonné determinant](Yin_C_A0517_v1.md#statement).
 It remains to show nonnegativity on the specified matrices.
@@ -167,7 +167,7 @@ Take a square matrix \(P\) over \(\mathbb ZG\) supported on quotient degrees at 
 Write \(l\) for its size.
 At site \(b\) its diagonal block is \(\beta_{b^{-1}}(P_0)\), and every other term moves strictly forward in \(B\).
 Its inverse diagonal block has entries over \(S\) except on a finite union of right \(J\)-orbits \(bJ\).
-Indeed the adjugate formula suffices wherever \(v(\beta_{b^{-1}}\det P_0)=0\), and inversion sends these orbits to the left cosets in (3).
+Indeed the adjugate formula suffices wherever \(v(\beta_{b^{-1}}\det P_0)=0\), and inversion sends these orbits to the orbits for left multiplication by \(J\) in (3).
 Use \(E\) for that exceptional union and \(U=B\setminus E\).
 
 The [ordered coset elimination of C525](Yin_C_A0525_v1.md#solving-away-the-other-cosets) applies to these sites with the free right action of \(J\).
@@ -266,7 +266,7 @@ The argument uses integral coefficients on the kernel, since a valuation of a ra
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-quotient-divisibility)
 
 ## Assessment history
 
@@ -293,3 +293,28 @@ The argument uses integral coefficients on the kernel, since a valuation of a ra
 | dependency | [C528](Yin_C_A0528_v1.md#counting-at-one-valuation) | Right division, principal ideals and column reduction at a stabilizer. |
 | dependency | [C525](Yin_C_A0525_v1.md#an-additive-size-for-quotients-of-modules) | Additive size, relative index and the [ordered elimination](Yin_C_A0525_v1.md#solving-away-the-other-cosets) used for (7). |
 | dependency | [C566](Yin_C_A0566_v1.md#statement) | Finite sums over orbits of prime classes of positive logarithm and the localization by elements of logarithm zero, for (5) and the final assertion. |
+
+### Decision reviewed-quotient-divisibility
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T06:26 |
+| status | proved |
+| reason | Right series coefficients give an integral module under left convolution, even when stabilizers of primes are proper. Clearing the presentation on the left identifies the orbit index with the sum for the Gaussian pivots. Reduction at rational primes and the positive prime weights then prove (5). |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | All assertions through (5), including nonsplit extensions, regular rank, prime reductions, choices and localization. |
+| argument | [Argument](#argument) | Whole proof, including (6)–(8), commensurability and coefficient clearing on the left. |
+| dependency | [C517](Yin_C_A0517_v1.md#statement) | Ordinary series supports, Dieudonné determinant and rank conventions. |
+| dependency | [C517 on orders](Yin_C_A0517_v1.md#from-ordered-series-to-the-analytic-rank) | Local indicability of the quotient. |
+| dependency | [C526](Yin_C_A0526_v1.md#reduction-of-series-modulo-a-submodule) | Support argument for inverses used for positive paths. |
+| dependency | [C521](Yin_C_A0521_v1.md#word-supports-and-finite-sums) | Positive labels, finite state restrictions, lower bounds and rational operations, with translated weights in (1). |
+| dependency | [JZLA20](../audits/literature/JZLA20/Yin_U001.md#key-induction) | Theorem 5.2 on uniqueness for Hughes-free division rings over the quotient crossed product, and [Corollary 6.3](../audits/literature/JZLA20/Yin_U001.md#atiyah-proof) for the group. |
+| dependency | [C513](Yin_C_A0513_v1.md#division-by-the-height-variable-after-cancelling-the-constant) | Analytic cyclic fractions and the [locally indicable case](Yin_C_A0513_v1.md#statement) for logarithms. |
+| dependency | [C373 v3](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Subgroup inclusion in the affiliated algebra. |
+| dependency | [C523](Yin_C_A0523_v1.md#coset-coefficients) | Product of lifted terms and [elimination at an invertible constant block](Yin_C_A0523_v1.md#removing-the-coset-denominators). |
+| dependency | [C528](Yin_C_A0528_v1.md#counting-at-one-valuation) | Right division, principal ideals and column reduction at a stabilizer. |
+| dependency | [C525](Yin_C_A0525_v1.md#an-additive-size-for-quotients-of-modules) | Additive size, relative index and the [ordered elimination](Yin_C_A0525_v1.md#solving-away-the-other-cosets) used for (7). |
+| dependency | [C566](Yin_C_A0566_v1.md#statement) | Finite sums over orbits of prime classes of positive logarithm and the localization by elements of logarithm zero, for (5) and the final assertion. |
+| review | [Independent finding R512](../audits/reviews/Yin_R_A0512_v1.md#finding) | All arguments, including the division ring identification and use of C566. The equation locators and wording for orbits of left multiplication were corrected as identified in this finding. |

@@ -320,7 +320,7 @@ These references identify the existing results and the related calculation, with
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-abelian-primes)
 
 ## Assessment history
 
@@ -345,3 +345,26 @@ These references identify the existing results and the related calculation, with
 | support | [vdP95](../literature/pdf/vdP95.pdf#page=1) | Theorem on p. 287 as the precedent for bounded factorization in fractional powers in several variables. |
 | support | [MTB16](../literature/pdf/MTB16.pdf#page=13) | ArXiv v1, Proposition 32(2) with Definitions 6 and 25, for the precedent over the rationals. |
 | support | [MTB16](../literature/pdf/MTB16.pdf#page=7) | Product of the roots of a binomial factor in the proof of Proposition 16, as in (8). |
+
+### Decision reviewed-abelian-primes
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T06:26 |
+| status | proved |
+| reason | Annihilators of the character stabilizers bound the number of multivariable factors. Products of roots give the separate bound in one variable. The finite refinements therefore stabilize at positive logarithm and give the equivariant valuations and localization stated here. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Finite weighted decomposition, local rings, prime valuations, orbit formula, subgroup restrictions and unique factorization after localization. |
+| argument | [Argument](#argument) | Whole proof including (1)–(9), the finite norm, absence of repeated factors, both bounds and passage to arbitrary groups in the stated class. |
+| dependency | [Den09](../audits/literature/Den09/Yin_U001.md#group-fourier-convention) | Trace and Fourier multiplier normalization on a finite-rank lattice. |
+| dependency | [Den09](../audits/literature/Den09/Yin_U001.md#mahler-measure) | Logarithmic integrability and the one-variable root formula, including roots on the circle. |
+| dependency | [Hun74](../literature/pdf/Hun74.pdf#page=102) | Theorem II.2.1, p. 76, on finitely generated abelian groups and their quotients. |
+| dependency | [Hun74](../literature/pdf/Hun74.pdf#page=190) | Theorem III.6.14, p. 164, on polynomial rings over unique factorization domains. |
+| dependency | [Hun74](../literature/pdf/Hun74.pdf#page=188) | Lemmas III.6.11–13, pp. 162–164, on primitive polynomials and integer coefficients after division. |
+| support | [C528](Yin_C_A0528_v1.md#factoring-over-finite-sets-of-degrees) | The orbit of the complex factors under multiplication of variables by roots of unity, verified here for the finite-rank lattice. |
+| support | [vdP95](../literature/pdf/vdP95.pdf#page=1) | Theorem on p. 287 as the precedent for bounded factorization in fractional powers in several variables. |
+| support | [MTB16](../literature/pdf/MTB16.pdf#page=13) | ArXiv v1, Proposition 32(2) with Definitions 6 and 25, for the precedent over the rationals. |
+| support | [MTB16](../literature/pdf/MTB16.pdf#page=7) | Product of the roots of a binomial factor in the proof of Proposition 16, as in (8). |
+| review | [Independent finding R511](../audits/reviews/Yin_R_A0511_v1.md#finding) | All valuations, the two factor bounds, subgroup restrictions, source identification and separation of the proof from unrelated preprint errors. |

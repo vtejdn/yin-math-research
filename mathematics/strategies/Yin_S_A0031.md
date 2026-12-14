@@ -34,3 +34,10 @@ First test whether replacing this coefficient by its class modulo a fixed finite
 Determine which actions admit this replacement, and track the role of possible unbounded periods on the kernel.
 A positive result should cover singular integral matrices and finite extensions.
 A failure of this scalar argument alone would leave the determinant inequality undecided.
+
+## First coefficients
+
+The [prime classes in C566](../claims/Yin_C_A0566_v1.md#decision-reviewed-abelian-primes) give an automorphism-equivariant decomposition of logarithmic Mahler measure even on a divisible kernel.
+For each class the [index at its stabilizer in C567](../claims/Yin_C_A0567_v1.md#decision-reviewed-quotient-divisibility) gives a nonnegative sum of the orders at the conjugate primes.
+The kernel logarithm of the first determinant coefficient therefore bounds the entire weighted rank loss in prime characteristics.
+It remains to compare this kernel logarithm with the regular logarithm of the original matrix.

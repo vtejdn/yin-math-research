@@ -369,6 +369,9 @@ The [nullity group in C561](../claims/Yin_C_A0561_v1.md#statement) is the additi
 The [normalized traces in C562](../claims/Yin_C_A0562_v1.md#statement) include all conjugacy-invariant positive definite functions of value one at the identity.
 The [section tests in C563](../claims/Yin_C_A0563_v1.md#statement) use the total negative logarithmic integral over positive singular values, with the unnormalized matrix trace, divided by the section length.
 The [product graphs in C564](../claims/Yin_C_A0564_v1.md#graphs-of-the-products) use the terms of each factor after collecting labels, including pairs whose product coefficient vanishes modulo the chosen modulus.
+The [trimming in C565](../claims/Yin_C_A0565_v1.md#the-limit-and-exponential-thresholds) removes a fixed trace at the lower end of all singular values, including the zero singular values.
+The [positive prime classes in C566](../claims/Yin_C_A0566_v1.md#statement) have strictly positive logarithmic Mahler measure and are taken up to signed group monomials.
+The [first coefficient over an ordered quotient in C567](../claims/Yin_C_A0567_v1.md#statement) uses right coefficients in the kernel field and a chosen lift for each quotient element.
 
 ### Sparse complexes and formal matrix localization
 

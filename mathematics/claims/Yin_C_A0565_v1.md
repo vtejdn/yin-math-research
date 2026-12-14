@@ -658,7 +658,7 @@ Now (5) gives (7).
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-exponential-sections)
 
 ## Assessment history
 
@@ -690,3 +690,33 @@ Now (5) gives (7).
 | dependency | [C511](Yin_C_A0511_v1.md#decision-reviewed-noncanonical-transfer) | Simultaneous maximal ranks, coordinate spans, fixed-rank perturbations and word separation for the noncanonical example. |
 | dependency | [C516](Yin_C_A0516_v1.md#a-single-graph-for-both-tails) | Finite tracial graph comparison for the powers of the inverse Cayley expressions in the example. |
 | dependency | [C448](Yin_C_A0448_v1.md#dimension-at-a-singular-value-threshold) | Schur comparison and subtraction of the full kernel in the finite section example. |
+
+### Decision reviewed-exponential-sections
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T06:26 |
+| status | proved |
+| reason | The triangular restrictions and Brown projections give the lower estimate. Weighted similarity gives the upper estimate at each radius. The complementary mass is explicit and can carry superlinear loss even with two finite angle logarithms for the separate faithful trace. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | All assertions (1)–(7), the finite estimates, power comparison and limits of the example. |
+| argument | [Argument](#argument) | Whole argument including (8)–(16), the perturbation at the endpoint of the infimum, linearization, two graph costs and preservation of the algebraic tests. |
+| dependency | [FK86](../literature/pdf/FK86.pdf#page=19) | Theorem 4.2(ii) and the preceding definition and condition (5), used at bounded inputs in (8). |
+| dependency | [HS07 potential](../literature/pdf/HS07--author.pdf#page=8) | Theorem 2.7(ii) and uniqueness of the Brown measure for bounded inputs. |
+| dependency | [HS09 invariant projection](../literature/pdf/HS09.pdf#page=2) | Main Theorem 1.1 at a bounded operator in a tracial factor of type II1 for the two Borel cuts in (11). |
+| dependency | [HS09 decomposition](../literature/pdf/HS09.pdf#page=51) | Proposition 6.5, (6.11), restoring the summed trace for the two restricted measures. |
+| dependency | [FK52](../audits/literature/FK52/Yin_U001.md#bounded-multiplicativity-and-the-finite-tracial-adaptation) | Bounded multiplicativity with ordinary logarithms, including determinant zero. |
+| dependency | [HS07 triangular factors](../audits/literature/HS07/Yin_U001.md#bounded-triangular-factorization) | Ordinary logarithms of bounded triangular operators with inherited traces on projection ranges. |
+| dependency | [C421](Yin_C_A0421_v1.md#the-two-systems-of-copies) | Scalar tracial free product and reduced words for the factor embedding. |
+| dependency | [C524](Yin_C_A0524_v1.md#statement) | Singular value distributions, initial logarithmic integrals and the omitted-zero convention. |
+| dependency | [C530](Yin_C_A0530_v1.md#the-cyclic-shift-and-the-lower-triangular-matrix) | Comparison after a change of small rank and after compression. |
+| dependency | [C468](Yin_C_A0468_v1.md#a-local-logarithmic-comparison) | Disk inequality for regularized trace logarithms in the proof of (13). |
+| dependency | [C534](Yin_C_A0534_v1.md#decision-reviewed-cyclic-flags) | Circle means, crossed product heights, exact section nullities, flags, logarithms near zero, the finite coefficient formula and the size-six pencil. |
+| dependency | [C563](Yin_C_A0563_v1.md#decision-reviewed-sampling-sections) | From unbounded normalized losses of the same integral sections to individual divergence on the relevant group class. |
+| dependency | [C347 v7](Yin_C_A0347_v7.md#pseudodeterminants-under-a-change-of-metric) | Change of the omitted-zero determinant under an invertible multiplier for (14), independent of the arithmetic hypothesis there. |
+| dependency | [C511](Yin_C_A0511_v1.md#decision-reviewed-noncanonical-transfer) | Simultaneous maximal ranks, coordinate spans, fixed-rank perturbations and word separation for the noncanonical example. |
+| dependency | [C516](Yin_C_A0516_v1.md#a-single-graph-for-both-tails) | Finite tracial graph comparison for the powers of the inverse Cayley expressions in the example. |
+| dependency | [C448](Yin_C_A0448_v1.md#dimension-at-a-singular-value-threshold) | Schur comparison and subtraction of the full kernel in the finite section example. |
+| review | [Independent finding R510](../audits/reviews/Yin_R_A0510_v1.md#finding) | All results for pencils, higher polynomials, powers, the remaining trace interval, perturbations and the noncanonical example. |

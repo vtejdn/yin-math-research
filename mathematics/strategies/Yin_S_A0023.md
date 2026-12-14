@@ -103,3 +103,9 @@ For torsion-free groups it is enough to extract a nontrivial projection in the r
 If the increments stabilize and all the initial logarithms are finite, the section bounds are linear.
 This gives a test for both group classes without assuming a counterexample to the strong Atiyah conjecture.
 Determine how much of a section logarithm can be lost on the positive singular values in the shrinking trace interval left by the kernel projections.
+
+The [trimmed integral of C565](../claims/Yin_C_A0565_v1.md#decision-reviewed-exponential-sections) has an exact limit for every fixed omitted trace.
+For a central monic pencil this recovers the Brown disk masses at continuity radii below one from the exponential thresholds of finite sections.
+The remaining cost can be superlinear despite finite angle logarithms under a faithful noncanonical trace.
+For a possible group-trace example, test a fixed \(U\) on the increasing union of its power kernels.
+When the induced operator on the quotient has finite logarithm, only the restriction to the closure of this union can produce a superlinear loss.
