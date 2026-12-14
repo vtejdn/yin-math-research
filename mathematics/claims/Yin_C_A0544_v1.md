@@ -135,7 +135,7 @@ For any \(R>0\) Jensen's formula centered at \(j_0\) gives
 with multiplicities.
 To see the formula, factor out the finitely many zeros in the disk for radii with no boundary zeros.
 The remaining logarithm of the modulus is harmonic and has its mean at the center.
-Each zero contributes the logarithmic difference between the radius and its distance to the center by the circle mean of the linear factor, obtained by expanding the logarithm inside the unit disk.
+Each zero contributes the logarithmic difference between the radius and its distance to the center by the [circle mean of the linear factor](../audits/literature/Den09/Yin_U001.md#mahler-conventions-and-singularities), obtained by expanding the logarithm inside the unit disk.
 The exponential bound gives the term \(2\delta R\) on averaging the absolute sine.
 Limits from below give the estimate at all radii.
 
@@ -309,7 +309,7 @@ The case of an infinite central subgroup with relative property (T) and no known
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-central-test)
 
 ## Assessment history
 
@@ -323,8 +323,7 @@ The case of an infinite central subgroup with relative property (T) and no known
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Statement](#statement) | Both exclusions, general groups, Fourier support, comparison and the finite-denominator case. |
-| statement | [Quantitative test](#a-quantitative-test-in-the-central-case) | Arbitrary and scalar central actions, constants and the variant with row and column vectors. |
+| statement | [Statement](#statement) | Both exclusions, general groups, Fourier support, comparison and the finite-denominator case. The [Quantitative test](#a-quantitative-test-in-the-central-case) includes arbitrary and scalar central actions, constants and the variant with row and column vectors. |
 | argument | [Argument](#argument) | Whole proof, including (4)–(10), the scalar extraction and the centralizer. |
 | dependency | [C540](Yin_C_A0540_v1.md#crossing-an-event-boundary) | Rank of event commutators in a finite crossed product and the trace convention. |
 | dependency | [C541](Yin_C_A0541_v1.md#producing-the-two-sets-of-characters) | Free row construction and scalar central fiber disintegration, here with a final block of rows. |
@@ -336,3 +335,28 @@ The case of an infinite central subgroup with relative property (T) and no known
 | dependency | [C412](Yin_C_A0412_v1.md#a-test-on-matrices-over-the-original-group-ring) | Finite denominator, torsion subgroup and central projections. |
 | dependency | [C131](Yin_C_A0131_v1.md#statement) | Criterion for complete deletion. |
 | support | [KLS17](../audits/literature/KLS17/Yin_U001.md#center-valued-trace-and-dimension) | Journal Definition 2.1 and separate scope of Definition 1.2. |
+
+### Decision reviewed-central-test
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T02:44 |
+| status | proved |
+| reason | The two fiber sets have a common set of rotation orbits of controlled measure. The extra rows separate their projections, and the spectral estimate forces the displayed event commutator rank. Scalar extraction and restriction to the centralizer complete the implication. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Both exclusions, general groups, Fourier support, comparison and the finite-denominator case. The [Quantitative test](#a-quantitative-test-in-the-central-case) includes arbitrary and scalar central actions, constants and the variant with row and column vectors. |
+| argument | [Argument](#argument) | Whole proof, including (4)–(10), the scalar extraction and the centralizer. |
+| dependency | [C540](Yin_C_A0540_v1.md#crossing-an-event-boundary) | Rank of event commutators in a finite crossed product and the trace convention. |
+| dependency | [C541](Yin_C_A0541_v1.md#producing-the-two-sets-of-characters) | Free row construction and scalar central fiber disintegration, here with a final block of rows. |
+| dependency | [C248](Yin_C_A0248_v2.md#removing-one-dimension-and-passing-to-a-scalar) | Each fresh row removes one unit of nullity down to zero. |
+| dependency | [C373 v3](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Preservation of trace, support and actual inverses. |
+| dependency | [C417](Yin_C_A0417_v1.md#operations-and-limits) | Rank approximation and the [index comparison](Yin_C_A0417_v1.md#center-valued-comparison). |
+| dependency | [C409](Yin_C_A0409_v1.md#central-supports-and-dimension-differences) | Central dimensions of images as differences of kernel dimensions. |
+| dependency | [C451](Yin_C_A0451_v1.md#statement) | Finite-index coefficient, direct-power alternative and implications from just the Fourier support. |
+| dependency | [C412](Yin_C_A0412_v1.md#a-test-on-matrices-over-the-original-group-ring) | Finite denominator, torsion subgroup and central projections. |
+| dependency | [C131](Yin_C_A0131_v1.md#statement) | Criterion for complete deletion. |
+| support | [KLS17](../audits/literature/KLS17/Yin_U001.md#center-valued-trace-and-dimension) | Journal Definition 2.1 and separate scope of Definition 1.2. |
+| review | [Independent finding R487](../audits/reviews/Yin_R_A0487_v1.md#finding) | All statements including the uniform constant, row and column variant, finite denominator and alternative on each centralizer. |
+| support | [Den09](../audits/literature/Den09/Yin_U001.md#mahler-conventions-and-singularities) | Section 1 on the mean of a linear factor in the displayed Jensen estimate. |

@@ -246,7 +246,7 @@ The construction of (1) itself does not use this last implication.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-cyclic-amalgam)
 
 ## Assessment history
 
@@ -270,3 +270,25 @@ The construction of (1) itself does not use this last implication.
 | dependency | [C541](Yin_C_A0541_v1.md#statement) | From failure of assertion 1 to an actual missing projection on a finitely generated torsion-free group. |
 | support | [C452](Yin_C_A0452_v1.md#the-conditional-trace-on-a-cyclic-subgroup) | The scalar meet calculation for two copies over one cyclic group. |
 | support | [C454](Yin_C_A0454_v1.md#statement) | Existing fraction field conclusion for abelian subgroups of sofic groups. |
+
+### Decision reviewed-cyclic-amalgam
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T02:44 |
+| status | proved |
+| reason | The scalar supports preserve the summed coefficient. Free intersection after a central translation gives the squared coefficient with the indicated sign. Disjoint copies then realize the spectral cuts. Maximization, the support identity and adjoining a root give the other implications. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Inequality (1) with simultaneous real Fourier coefficients, the five assertions and the conditional obstruction to complete deletion. |
+| argument | [Argument](#argument) | Whole proof including (4)–(7), the rational version of (7), the expected support calculation and the root test in the field. |
+| dependency | [C417](Yin_C_A0417_v1.md#operations-and-limits) | Actual subgroup inclusions, matrix relative inverses, supports and completeness under joins and meets, with the same operation proofs over the rationals. |
+| dependency | [C417 maximization](Yin_C_A0417_v1.md#maximization-on-a-complete-projection-lattice) | Largest optimizer at the parameter equal to the trace of the abelian cut. |
+| dependency | [Normal form](Yin_C_A0377_v4.md#tail-preservation-of-every-finite-reduced-loop) | The DW13 vertex inclusions and reduced words for the finite subamalgams. |
+| dependency | [C7](Yin_C_A0007_v13.md#two-rows-on-the-support-of-their-common-kernel) | Formula (4) there and its maximization for the two scalar rows after cutting by an edge projection. |
+| dependency | [C451](Yin_C_A0451_v1.md#sofic-groups-and-arbitrary-conjugacy-classes) | Finite-index trace transfer to the centralizer, without a soficity hypothesis. |
+| dependency | [C541](Yin_C_A0541_v1.md#statement) | From failure of assertion 1 to an actual missing projection on a finitely generated torsion-free group. |
+| support | [C452](Yin_C_A0452_v1.md#the-conditional-trace-on-a-cyclic-subgroup) | The scalar meet calculation for two copies over one cyclic group. |
+| support | [C454](Yin_C_A0454_v1.md#statement) | Existing fraction field conclusion for abelian subgroups of sofic groups. |
+| review | [Independent finding R488](../audits/reviews/Yin_R_A0488_v1.md#finding) | All statements, including the torsion-free universal quantifiers, projection cuts, expected supports, field and root conclusions. |

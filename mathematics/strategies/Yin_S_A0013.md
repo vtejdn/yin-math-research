@@ -42,6 +42,17 @@ This does not require that the rank denominator be finite.
 A constant fractional dimension does not give this obstruction.
 Test how the [event commutators of C540](../claims/Yin_C_A0540_v1.md#crossing-an-event-boundary) restrict these sets when the central generator can act by small nonzero rotations.
 
+The [central test of C544](../claims/Yin_C_A0544_v1.md#decision-reviewed-central-test) gives an explicit lower bound on displacement by the matrix labels if a central Fourier coefficient is nonzero.
+The [conditional Gaussian estimate of C547](../claims/Yin_C_A0547_v1.md#decision-reviewed-cyclic-gaussian) removes centrality in the qualitative implication.
+A non-Haar spectral measure on a commuting projection requires relative property (T) for the cyclic subgroup inside a finitely generated subgroup.
+The [two-copy amalgam in C545](../claims/Yin_C_A0545_v1.md#decision-reviewed-cyclic-amalgam) gives the converse reduction to a central coefficient on another group.
+It also characterizes the universal assertion by scalar cuts in the rank closure.
+Test when the resulting field on the cyclic subgroup is exactly the rational function field.
+
+The [integral and measurable formulations in C546](../claims/Yin_C_A0546_v1.md#decision-reviewed-integral-masks) turn one such coefficient into all symmetric measurable cuts in a rational rank closure.
+They allow the operator in [C543](../claims/Yin_C_A0543_v1.md#statement) to be realized in the same kind of closure.
+The remaining step for A0006 is to control the size of finite expressions or replace the rank limit by an actual regular expression.
+
 The [sparse resampling of C504](../claims/Yin_C_A0504_v1.md#decision-reviewed-sparse-resampling) and [rationality on one site of C505](../claims/Yin_C_A0505_v1.md#decision-reviewed-abelian-lamps) give equality of filtrations for every subgroup of the abelian base of a permutational wreath product.
 The acting group is arbitrary.
 The more general version of C505 specifies the finite orbit condition on each stabilizer.

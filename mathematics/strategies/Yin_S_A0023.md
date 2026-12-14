@@ -86,6 +86,11 @@ The first angle logarithm in C534 tends to zero at every fixed stage in the exam
 The individual matrices still have finite logarithms and their norms grow.
 The limiting projections lie outside the actual rational regular closure of the coefficient group.
 Test whether one fixed integral expression can realize this loss.
+
+For finite stabilizers and the sofic actions in [C542](../claims/Yin_C_A0542_v1.md#decision-reviewed-mask-entropy), entropy controls the effect of measurable finite choices of the Laurent coefficients, uniformly in their values and exponents.
+For an infinite stabilizer [C543](../claims/Yin_C_A0543_v1.md#decision-reviewed-common-coordinate) gives a single injective matrix with infinite negative logarithm using measurable coefficients in a torsion-free solvable group von Neumann algebra.
+The necessary projections there lie outside the rank closure.
+The [conditional realization in C546](../claims/Yin_C_A0546_v1.md#decision-reviewed-integral-masks) puts the same kind of example in a rational rank closure on another group, still without the finite expression needed for the integral question.
 A construction must still give an integral matrix with finite support and prove injectivity for the ordinary determinant or remove the kernel for the omitted-zero logarithm.
 If a rank jump appears, first check its torsion requirements and its relevance to the other Tasks sharing S13.
 The [single-group determinant question in S17](Yin_S_A0017.md#route) supplies additional tests on the modular input.

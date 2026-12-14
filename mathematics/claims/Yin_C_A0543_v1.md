@@ -282,7 +282,7 @@ Producing the same coefficient choices by a bounded list of actual group-ring ex
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-common-coordinate)
 
 ## Assessment history
 
@@ -305,3 +305,24 @@ Producing the same coefficient choices by a bounded list of actual group-ring ex
 | dependency | [C482 routing](Yin_C_A0482_v1.md#permutations-and-the-number-of-steps) | Routing on binary strings, with the same bit order on every horizontal interval. |
 | dependency | [C505](Yin_C_A0505_v1.md#statement) | Fraction field intersection for the entire torsion-free abelian permutation base. |
 | dependency | [C466](Yin_C_A0466_v1.md#a-rational-logarithm-approximation) | Decreasing polynomial majorants and the inequality for the limit superior. |
+
+### Decision reviewed-common-coordinate
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T02:44 |
+| status | proved |
+| reason | The disjoint intervals store the selected polynomial circuits. Their least singular values and densities give a divergent integral for one injective matrix. The fresh field and finite models have the stated comparisons. The excluded projection keeps this example outside the integral problem. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Infinite negative logarithm for an injective measurable selection in a torsion-free solvable group, independent comparison, exclusion from the rank closure and failure of a common bound for finite actions. |
+| argument | [Argument](#argument) | Whole proof including the coefficient choice, the register equations in the actual group representation, trace normalization, and limits of finite models. |
+| dependency | [C542](Yin_C_A0542_v1.md#statement) | Finite-action bounds in (3) there, applied separately with the chosen colors and the fresh field. |
+| dependency | [C468](Yin_C_A0468_v1.md#fourier-coordinates-and-the-effect-of-one-site) | Regular Fourier representation, root trace and shift conventions. |
+| dependency | [C488](Yin_C_A0488_v1.md#computing-many-copies-of-one-integer-linear-form) | Seven-product calculation for the digit matrix of the integer form on many inputs, with the input powers first calculated separately. |
+| dependency | [C482](Yin_C_A0482_v1.md#reduction-to-three-terms-in-each-row-and-column) | Copy variables, elimination and decomposition into five weighted permutations. |
+| dependency | [C482 routing](Yin_C_A0482_v1.md#permutations-and-the-number-of-steps) | Routing on binary strings, with the same bit order on every horizontal interval. |
+| dependency | [C505](Yin_C_A0505_v1.md#statement) | Fraction field intersection for the entire torsion-free abelian permutation base. |
+| dependency | [C466](Yin_C_A0466_v1.md#a-rational-logarithm-approximation) | Decreasing polynomial majorants and the inequality for the limit superior. |
+| review | [Independent finding R486](../audits/reviews/Yin_R_A0486_v1.md#finding) | Whole proof including the transitive solvable group, finite actions, routing, masking, rank closure and both logarithms. |

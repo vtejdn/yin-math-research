@@ -335,8 +335,7 @@ It does not rely on an extension of the countability theorem to a nonseparable t
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Statement](#statement) | Finiteness, count, both types of extensions, hypotheses and lower bound on the number of letters. |
-| statement | [Fourier coefficients](#an-estimate-for-fourier-coefficients) | Both event versions and character forms of (4). |
+| statement | [Statement](#statement) | Finiteness, count, both types of extensions, hypotheses and lower bound on the number of letters. The [estimate for Fourier coefficients](#an-estimate-for-fourier-coefficients) includes both event versions and character forms of (4). |
 | argument | [Argument](#argument) | Whole proof, projective comparison, the two shears, counting and construction (7). |
 | dependency | [C533](Yin_C_A0533_v1.md#characters-and-the-homogeneous-components) | Compression to a Fourier component of a quotient. |
 | dependency | [C121](Yin_C_A0121_v1.md#the-obstruction-to-an-amenable-action) | Torsion-freeness of the level-three subgroup. |
@@ -356,8 +355,7 @@ It does not rely on an extension of the countability theorem to a nonseparable t
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Statement](#statement) | Finiteness, count, both types of extensions, hypotheses and lower bound on the number of letters. |
-| statement | [Fourier coefficients](#an-estimate-for-fourier-coefficients) | Both event versions and character forms of (4). |
+| statement | [Statement](#statement) | Finiteness, count, both types of extensions, hypotheses and lower bound on the number of letters. The [estimate for Fourier coefficients](#an-estimate-for-fourier-coefficients) includes both event versions and character forms of (4). |
 | argument | [Argument](#argument) | Whole proof, projective comparison, the two shears, counting and construction (7). |
 | dependency | [C533](Yin_C_A0533_v1.md#characters-and-the-homogeneous-components) | Compression to a Fourier component of a quotient. |
 | dependency | [C121](Yin_C_A0121_v1.md#the-obstruction-to-an-amenable-action) | Torsion-freeness of the level-three subgroup. |

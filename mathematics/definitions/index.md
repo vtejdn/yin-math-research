@@ -353,6 +353,8 @@ The [relative property (T) convention and factorization in C533](../claims/Yin_C
 The [three requirements in C537](../claims/Yin_C_A0537_v1.md#statement) distinguish a regular trace, Fourier support over a quotient, and full grading with rational kernel coefficients.
 The [projections of C534](../claims/Yin_C_A0534_v1.md#statement) are obtained by alternating inverse images and twisted closed images.
 The [kernel quotient and character test of C540](../claims/Yin_C_A0540_v1.md#statement) use conjugation by the whole covering group, with commutators of lifts over the specified subgroup.
+The [two fields in C542](../claims/Yin_C_A0542_v1.md#statement) distinguish a Haar variable used in selecting the coefficients from a fresh field used only for the monomials.
+The [subgroup in C547](../claims/Yin_C_A0547_v1.md#statement) collects the elements of an abelian subgroup which generate a cyclic subgroup with relative property (T) inside some finitely generated subgroup.
 
 ### Sparse complexes and formal matrix localization
 

@@ -344,8 +344,7 @@ Here the actor already has (1) and the additional central extension is on the in
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Statement](#statement) | Full grading, two applications, pullback, determinants, coefficients and marked families. |
-| statement | [Example](#an-extension-without-a-torsion-free-subgroup-of-finite-index) | The group in (13), its torsion and the conditional full grading. |
+| statement | [Statement](#statement) | Full grading, two applications, pullback, determinants, coefficients and marked families. The [Example](#an-extension-without-a-torsion-free-subgroup-of-finite-index) includes the group in (13), its torsion and the conditional full grading. |
 | argument | [Argument](#argument) | Whole proof including (4)–(13) and both uniformity steps. |
 | dependency | [C414](Yin_C_A0414_v1.md#a-computable-list-of-expressions-for-projections) | The half projection under failure of complex strong Atiyah. |
 | dependency | [C532](Yin_C_A0532_v1.md#argument) | Equivariant digits, graph product, admissible sets, the first step in the pairing construction and the eigenvalue implication. |
@@ -364,8 +363,7 @@ Here the actor already has (1) and the additional central extension is on the in
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Statement](#statement) | Full grading, two applications, pullback, determinants, coefficients and marked families. |
-| statement | [Example](#an-extension-without-a-torsion-free-subgroup-of-finite-index) | The group in (13), its torsion and the conditional full grading. |
+| statement | [Statement](#statement) | Full grading, two applications, pullback, determinants, coefficients and marked families. The [Example](#an-extension-without-a-torsion-free-subgroup-of-finite-index) includes the group in (13), its torsion and the conditional full grading. |
 | argument | [Argument](#argument) | Whole proof including (4)–(13) and both uniformity steps. |
 | dependency | [C414](Yin_C_A0414_v1.md#a-computable-list-of-expressions-for-projections) | The half projection under failure of complex strong Atiyah. |
 | dependency | [C532](Yin_C_A0532_v1.md#argument) | Equivariant digits, graph product, admissible sets, the first step in the pairing construction and the eigenvalue implication. |

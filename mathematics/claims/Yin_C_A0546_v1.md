@@ -375,7 +375,7 @@ Thus the construction leaves both integral questions of A0006 open.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-integral-masks)
 
 ## Assessment history
 
@@ -404,3 +404,30 @@ Thus the construction leaves both integral questions of A0006 open.
 | dependency | [C543](Yin_C_A0543_v1.md#statement) | The entire choice of acting group, site set, circuits, routing, register equations, spectral estimate and independent-field comparison with the label and scale changes in (10). |
 | dependency | [C516](Yin_C_A0516_v1.md#regular-closure-and-scalar-extension) | Comparison to integral matrices for a single finite regular expression. |
 | support | [C488](Yin_C_A0488_v1.md#pencils-and-the-total-size-of-their-rank-drops) | The interpolation argument, written here directly at arbitrary degree on the central cuts. |
+
+### Decision reviewed-integral-masks
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T02:44 |
+| status | proved |
+| reason | Pairing opposite powers preserves a nonzero coefficient at each exceptional scalar step. Shears recover the symmetric measurable cuts. They implement the bounded-alphabet example and the asserted approximation within the stated closures. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Equivalence of (1)–(3) separately in both classes, and the conditional example (4), independent comparison and regular approximations. |
+| argument | [Argument](#argument) | Whole argument including central pairing on graph equations, both scalar removal cases, correlations of the shear, measurable choices and the two logarithmic limits. |
+| dependency | [C545](Yin_C_A0545_v1.md#statement) | Transfer to a central coefficient and the five equivalent universal conditions for torsion-free groups. |
+| dependency | [C545 scalar reduction](Yin_C_A0545_v1.md#scalar-projections-with-the-same-summed-fourier-coefficients) | Support decomposition (4) there using only rational operations and relative inverses. |
+| dependency | [C545 cyclic events](Yin_C_A0545_v1.md#spectral-projections-from-disjoint-copies) | Formula (7) there in the rational rank closure. |
+| dependency | [C417](Yin_C_A0417_v1.md#operations-and-limits) | Approximation by projections over the regular closure, continuity of supports and rank operations, also over the rationals. |
+| dependency | [C373](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Actual subgroup inclusions with traces, supports and spectral measures. |
+| dependency | [C502 graph equations](Yin_C_A0502_v1.md#graphs-over-the-coefficient-field) | Graphs of expressions over each conjugation-stable field and simultaneous scalar realizations by direct products. |
+| dependency | [C502 finite sets](Yin_C_A0502_v1.md#finite-exceptional-sets-do-not-require-new-word-problems) | The polynomial of the rank sublevel in the coefficient field of the finite constructions used before (7). |
+| dependency | [C502 generic parameter](Yin_C_A0502_v1.md#removing-one-scalar-at-a-time) | Fourier integration at a new independent cyclic generator, applied also after a central cut. |
+| dependency | [Normal form](Yin_C_A0377_v4.md#tail-preservation-of-every-finite-reduced-loop) | The DW13 vertex inclusions and reduced forms for the common cyclic subgroup and the shear amalgam. |
+| dependency | [C468](Yin_C_A0468_v1.md#fourier-coordinates-and-the-effect-of-one-site) | Independent Haar fields, group shifts and regular trace of the embedded subgroup. |
+| dependency | [C543](Yin_C_A0543_v1.md#statement) | The entire choice of acting group, site set, circuits, routing, register equations, spectral estimate and independent-field comparison with the label and scale changes in (10). |
+| dependency | [C516](Yin_C_A0516_v1.md#regular-closure-and-scalar-extension) | Comparison to integral matrices for a single finite regular expression. |
+| support | [C488](Yin_C_A0488_v1.md#pencils-and-the-total-size-of-their-rank-drops) | The interpolation argument, written here directly at arbitrary degree on the central cuts. |
+| review | [Independent finding R489](../audits/reviews/Yin_R_A0489_v1.md#finding) | Full equivalences for both classes and the logarithmic constructions, including their conditional hypotheses and rank closure boundary. |

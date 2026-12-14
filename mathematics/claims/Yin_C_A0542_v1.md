@@ -238,7 +238,7 @@ Here the law of the Haar field is unchanged, and the colors can be chosen from t
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-mask-entropy)
 
 ## Assessment history
 
@@ -260,3 +260,23 @@ Here the law of the Haar field is unchanged, and the colors can be chosen from t
 | dependency | [Luc22](../audits/literature/Luc22/Yin_U001.md#the-determinant-excludes-the-kernel) | Circle formula including the leading coefficient, applied successively to Laurent polynomials. |
 | dependency | [C466](Yin_C_A0466_v1.md#a-rational-logarithm-approximation) | Decreasing polynomial majorants for the logarithm with zero omitted. |
 | support | [C508](Yin_C_A0508_v1.md#statement) | Comparison with resampling for a fixed matrix under changes of the lamp law. |
+
+### Decision reviewed-mask-entropy
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T02:44 |
+| status | proved |
+| reason | The sparse one-variable estimate controls deviations of the logarithm in each lamp variable. Exposing the variables and bounding the entropy cost of the selected pattern gives the comparison uniformly in the regularization, and hence the kernel and logarithmic assertions. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | All complex weights in (2), integer weights in (3), finite stabilizers and the bound independent of exponent magnitudes and coefficient sizes. |
+| argument | [Argument](#argument) | Whole proof including (4)–(7), the entropy estimate and the two limits for general measurable choices. |
+| dependency | [C468](Yin_C_A0468_v1.md#fourier-coordinates-and-the-effect-of-one-site) | The Fourier model and trace, applied to all lamp orbits and also with a second field. |
+| dependency | [Dob17](../literature/pdf/Dob17.pdf#page=1) | Published Theorem 1.1 on p. 484 for nonmonic complex polynomials with a prescribed number of terms, used in (4). |
+| dependency | [JZ19](../audits/literature/JZ19/Yin_U001.md#rank-and-approximation-definitions) | Finite permutation approximation convention and word tests. |
+| dependency | [Luc22](../audits/literature/Luc22/Yin_U001.md#the-determinant-excludes-the-kernel) | Circle formula including the leading coefficient, applied successively to Laurent polynomials. |
+| dependency | [C466](Yin_C_A0466_v1.md#a-rational-logarithm-approximation) | Decreasing polynomial majorants for the logarithm with zero omitted. |
+| support | [C508](Yin_C_A0508_v1.md#statement) | Comparison with resampling for a fixed matrix under changes of the lamp law. |
+| review | [Independent finding R485](../audits/reviews/Yin_R_A0485_v1.md#finding) | All estimates, finite models, arbitrary measurable functions, both coefficient cases, the example and the indicated source passages. |
