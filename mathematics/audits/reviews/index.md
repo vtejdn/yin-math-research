@@ -477,6 +477,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0497](Yin_R_A0497_v1.md#finding) | A uniform index for the exact coloring model in C554 | [v1](Yin_R_A0497_v1.md) |
 | [Yin_R_A0498](Yin_R_A0498_v1.md#finding) | The two-generator torsion-free determinant separation in C555 | [v1](Yin_R_A0498_v1.md) |
 | [Yin_R_A0499](Yin_R_A0499_v1.md#finding) | A second review of the torsion-free determinant separation in C555 | [v1](Yin_R_A0499_v1.md) |
+| [Yin_R_A0500](Yin_R_A0500_v1.md#finding) | Central orders for nested Kazhdan subgroups in C556 | [v1](Yin_R_A0500_v1.md) |
+| [Yin_R_A0501](Yin_R_A0501_v1.md#finding) | The Heisenberg coloring construction and ranks on powers in C557 | [v1](Yin_R_A0501_v1.md) |
+| [Yin_R_A0502](Yin_R_A0502_v1.md#finding) | A single finite test with integral ranks in the halting case in C558 | [v1](Yin_R_A0502_v1.md) |
+| [Yin_R_A0503](Yin_R_A0503_v1.md#finding) | The nonsofic group with both rank and determinant conditions in C559 | [v1](Yin_R_A0503_v1.md) |
+| [Yin_R_A0504](Yin_R_A0504_v1.md#finding) | A second review of simultaneous integral ranks and the determinant bound in C559 | [v1](Yin_R_A0504_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

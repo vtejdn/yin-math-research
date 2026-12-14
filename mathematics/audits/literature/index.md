@@ -365,3 +365,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Che26/Yin_U001](Che26/Yin_U001.md#che26-u001) | Three-term scalar weak isomorphisms giving all four Lehmer constants one on a fixed torsion-free residually \(p\) solvable group. |
 | [WWY26/Yin_U001](WWY26/Yin_U001.md#wwy26-u001) | Theorem 1.3 on complex examples with determinant zero and the positive result for torsion-free abelian groups extended by an infinite cyclic group. |
 | [BCV24/Yin_U001](BCV24/Yin_U001.md#bcv24-u001) | Tailored strategies, effective inputs and the nonhalting supremum bound needed for the group argument. |
+| [EJZ10/Yin_U001](EJZ10/Yin_U001.md#ejz10-u001) | The cyclic ordering of the three subgroups giving the stated Kazhdan bound at size seven. |
