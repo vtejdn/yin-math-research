@@ -128,3 +128,14 @@ A kernel element with nonzero residue must have at least two support elements in
 The bound on either of the indicated wreath products gives injectivity.
 The problem is whether the original bound or its version on all direct powers already forces this.
 In the alternative, determine how small one can keep the norm and number of group labels in the fixed-size witnesses of C587 (3).
+
+The [single-group estimate in C591 v2](../claims/Yin_C_A0591_v2.md#a-bound-for-one-group) bounds the extra nullity by the logarithmic determinant of a weakly invertible lift divided by the logarithm of the prime.
+It implies injectivity for two nonzero terms at infinite relative order.
+The [forest selection](../claims/Yin_C_A0591_v2.md#simultaneous-selection-on-a-finite-support) gives stable finiteness in every positive characteristic from the determinant bound on direct powers.
+The general exponent uses the union of supports.
+The sharper bound for individual entries assumes a largest normal torsion locally \(p\)-indicable subgroup.
+The [first version](../audits/reviews/Yin_R_A0538_v1.md#the-missing-implication) gave no justification for existence of that largest subgroup.
+
+An obstruction to reduction for a single group must therefore contend with products of differences on independent coordinates.
+Test which of these comparisons can be implemented in the same group.
+For the original finiteness question, a negative logarithm on one of the finite powers still requires a separate amplification to give an infinite loss.

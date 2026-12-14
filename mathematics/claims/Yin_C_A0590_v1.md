@@ -273,7 +273,7 @@ There is no assertion of a logarithmic lower bound for matrices over arbitrary t
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-finite-presentation-separation)
 
 ## Assessment history
 
@@ -306,3 +306,35 @@ There is no assertion of a logarithmic lower bound for matrices over arbitrary t
 | dependency | [L1](../ledger/Yin_L_A0001_v1.md#formulation-and-algebraic-interface) | Equivalence of the rank and division ring conditions for torsion-free groups. |
 | support | [BCV24 U001](../audits/literature/BCV24/Yin_U001.md#bcv24-u001) | Weak bound in the finite verifier input and the limits of the source inspection. |
 | support | [Hun74](../literature/pdf/Hun74.pdf#page=286) | V, Theorem 3.8 on extending field embeddings for characteristic zero, as [checked in R527](../audits/reviews/Yin_R_A0527_v1.md#finding). |
+
+### Decision reviewed-finite-presentation-separation
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T10:19 |
+| status | proved |
+| reason | The finite graph construction and the two-generator embedding preserve both regular estimates in the halting case. The diagonal program then forces the estimates on all the selected groups and the additional tests while retaining the prescribed halting behavior. The two adjacent positions give the common word and the short input algorithm. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | All group properties, the fixed word, the uniform algorithm, finite presentations and recognition, mixed and iterated products and optional forbidden tests. |
+| argument | [Argument](#argument) | Whole argument including (1)–(5), the short and long word tests, simultaneous semidecision, absence of flags, the two types of quotients and the limits of the construction. |
+| dependency | [C585](Yin_C_A0585_v1.md#decision-reviewed-nielsen-action) | Effective fixed group and coloring test from the machine code. |
+| dependency | [C586](Yin_C_A0586_v1.md#decision-reviewed-finite-coloring-graphs) | Presentation and word bounds, marker order, finite index, halting case and restriction in the nonhalting case. |
+| dependency | [C588](Yin_C_A0588_v1.md#decision-reviewed-mixed-finite-graphs) | Whole-group soficity and integral ranks on mixed products when the prescribed exact coloring exists. |
+| dependency | [C589](Yin_C_A0589_v1.md#statement) | Cyclic HNN extensions, two-letter subgroup, presentation algorithm on the translates, word tests and preservation of the mixed assertions in the sofic case. |
+| dependency | [BHMS13](../literature/pdf/BHMS13--arxiv-v1.pdf#page=15) | ArXiv v1, Theorem 3.7 for the translated tuples at the spacings of (4). |
+| dependency | [C377 v5](Yin_C_A0377_v5.md#the-algebraic-finite-graph-interfaces-and-their-applicability) | HNN normal form and the smaller vertex on two infinite cyclic factors. |
+| dependency | [C555](Yin_C_A0555_v1.md#two-generators-suffice) | Soficity and torsion-freeness of the ambient shift for the marked limit. |
+| dependency | [C580](Yin_C_A0580_v1.md#decision-reviewed-simultaneous-detection) | Effective rejection tests on products and transfer to finite tables, also [the test formulas in C575](Yin_C_A0575_v1.md#effective-tests-and-the-universal-marked-quotient). |
+| dependency | [C559](Yin_C_A0559_v1.md#polynomial-tests-for-the-two-assertions) | Determinant bound with arbitrary sofic extra factors, effective three-adic patterns and rank divisibility on algebraic coefficients. |
+| dependency | [C466](Yin_C_A0466_v1.md#a-rational-logarithm-approximation) | Rational polynomial tests of the integral determinant bound with the kernel omitted. |
+| dependency | [C476](Yin_C_A0476_v1.md#statement) | Complex rank transfer on products with a common determinant bound. |
+| dependency | [ES05](../audits/literature/ES05/Yin_U001.md#es05-u001) | Theorem 5 on the regular logarithmic determinant with the kernel omitted. |
+| dependency | [C587](Yin_C_A0587_v1.md#decision-reviewed-completed-ring-evaluations) | Polynomial residues and stable finiteness via finite cyclic wreath products, also the finite permutation construction. |
+| dependency | [C495](Yin_C_A0495_v1.md#the-sofic-radical-is-not-computably-enumerable) | Nonenumerability of the complement of the halting set. |
+| dependency | [L1](../ledger/Yin_L_A0001_v1.md#formulation-and-algebraic-interface) | Equivalence of the rank and division ring conditions for torsion-free groups. |
+| support | [BCV24 U001](../audits/literature/BCV24/Yin_U001.md#bcv24-u001) | Weak bound in the finite verifier input and the limits of the source inspection. |
+| support | [Hun74](../literature/pdf/Hun74.pdf#page=286) | V, Theorem 3.8 on extending field embeddings for characteristic zero, as [checked in R527](../audits/reviews/Yin_R_A0527_v1.md#finding). |
+| review | [Independent finding R536](../audits/reviews/Yin_R_A0536_v1.md#finding) | Independent review of the complete proof chain, the common marker and all uniformity and recognition statements at the indicated external source scope. |
+| review | [Independent finding R537](../audits/reviews/Yin_R_A0537_v1.md#finding) | Independent complete proof review including the weak verifier bound, Kazhdan argument, graph products, effective presentation and rank transfer. |

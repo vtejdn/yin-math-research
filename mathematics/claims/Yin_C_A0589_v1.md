@@ -201,7 +201,7 @@ This proves part 3.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-two-generator-presentation)
 
 ## Assessment history
 
@@ -231,3 +231,31 @@ This proves part 3.
 | support | [C577](Yin_C_A0577_v1.md#the-permutation-model) | Finite images detecting paths in the extensions of finite groups. |
 | support | [C579](Yin_C_A0579_v1.md#the-sparse-marking) | Isolating a commutator by unique differences. |
 | support | [C580](Yin_C_A0580_v1.md#statement) | Definition of the sofic radical. |
+
+### Decision reviewed-two-generator-presentation
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T10:19 |
+| status | proved |
+| reason | The cyclic HNN extensions make the original tuple into commutators. The two occurrences of every letter allow surjection onto every pair of coordinates while retaining the unique overlaps. This gives the effective presentation and the asserted quotient and rank properties. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | All markings and algorithms, both quotient classes, actual embedding, torsion-freeness, ranks on mixed products and the determinant bound under the stated hypotheses. |
+| argument | [Argument](#argument) | Whole proof including (1)–(4), the pair projections, presentation and complexity, the finite quotients and passage to the finite table condition. |
+| dependency | [C377 v5](Yin_C_A0377_v5.md#the-algebraic-finite-graph-interfaces-and-their-applicability) | HNN normal form, inclusion of vertex groups and tree action on torsion. |
+| dependency | [BHMS13](../literature/pdf/BHMS13--arxiv-v1.pdf#page=15) | ArXiv v1, Theorem 3.7 on producing a finite presentation on the given list under virtual surjectivity to pairs. |
+| dependency | [CD11](../audits/literature/CD11/Yin_U001.md#hnn-soficity) | Corollary 3.6 for infinite cyclic edge groups. |
+| dependency | [C555](Yin_C_A0555_v1.md#two-generators-suffice) | Products and extension by the shift in the sofic case. |
+| dependency | [C562](Yin_C_A0562_v1.md#adding-conjugators-in-the-sofic-case) | Product argument for successive cyclic HNN extensions. |
+| dependency | [C459](Yin_C_A0459_v1.md#statement) | Equality of the filtrations in the product with an amenable subgroup of a sofic group. |
+| dependency | [C417](Yin_C_A0417_v1.md#conclusions) | Rank closure on the edges and graph formula for the nullity groups. |
+| dependency | [C557](Yin_C_A0557_v1.md#the-specified-acting-group) | Level-three congruence groups. |
+| dependency | [C509](Yin_C_A0509_v1.md#statement) | The section rank formula for cyclic quotients. |
+| dependency | [C476](Yin_C_A0476_v1.md#statement) | Complex rank convergence on markings with the common determinant bound. |
+| dependency | [ES05](../audits/literature/ES05/Yin_U001.md#es05-u001) | Nonnegative logarithmic determinant with zero omitted for sofic groups. |
+| support | [C577](Yin_C_A0577_v1.md#the-permutation-model) | Finite images detecting paths in the extensions of finite groups. |
+| support | [C579](Yin_C_A0579_v1.md#the-sparse-marking) | Isolating a commutator by unique differences. |
+| support | [C580](Yin_C_A0580_v1.md#statement) | Definition of the sofic radical. |
+| review | [Independent finding R535](../audits/reviews/Yin_R_A0535_v1.md#finding) | Whole proof including the algorithm of BHMS13, normal forms, the bounds on words, finite images and mixed products. |

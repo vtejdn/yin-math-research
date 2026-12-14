@@ -513,7 +513,7 @@ Thus the prime field case proves (1) and the sharper assertion with the addition
 
 ## Current assessment
 
-[Selected decision](#decision-forest-selection)
+[Selected decision](#decision-reviewed-forest-selection)
 
 ## Assessment history
 
@@ -541,3 +541,32 @@ Thus the prime field case proves (1) and the sharper assertion with the addition
 | support | [Cochran–Harvey](../literature/pdf/CH08.pdf#page=13) | Proposition 4.11 and the following remark on p. 689 give attribution for the algebraic injectivity step proved here. |
 | support | [R538 v1](../audits/reviews/Yin_R_A0538_v1.md#finding) | The missing product step in [v1](Yin_C_A0591_v1.md#products-of-differences-in-separate-coordinates), motivating the new simultaneous selection. |
 | support | [R539 v1](../audits/reviews/Yin_R_A0539_v1.md#finding) | Independent finding on the scope left by the missing step in v1. |
+
+### Decision reviewed-forest-selection
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-14T10:19 |
+| status | proved |
+| reason | For each forest whose differences generate an unsuitable normal subgroup the product argument supplies one selected edge, simultaneously across the forests. The remaining edges generate a suitable subgroup, and interpolation makes every listed residue vanish in the quotient. This gives the revised exponent for the union of supports. The sharper exponent requires the additional hypothesis stated here. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Bounds (1)–(5), the revised exponent, its conditional sharper form, the simultaneous subgroup, the two idempotent assertions, evaluation injectivity and the finite-support comparison in the stated cases. |
+| argument | [Argument](#argument) | Whole proof including (6)–(11), the sofic projection, finite-support descent and field specialization. |
+| dependency | [C587](Yin_C_A0587_v1.md#decision-reviewed-completed-ring-evaluations) | The evaluation map, normalization, division by a prime, finite cyclic wreath products of sofic groups, bordered rank and finite-type specialization. |
+| dependency | [HS07](../audits/literature/HS07/Yin_U001.md#affiliated-logarithms) | Ring operations, inverses with integrable positive logarithm and multiplicativity for the compressed matrix in (6). |
+| dependency | [C373 v3](Yin_C_A0373_v3.md#actual-subgroup-inclusion-and-containment-of-the-rational-coefficients) | Affiliated embeddings under injective group maps and preservation of ranks and spectral measures. |
+| dependency | [C434](Yin_C_A0434_v1.md#infinite-cyclic-coordinates-and-a-weak-isomorphism) | The circle logarithm for an infinite-order difference, independently of the conditional constructions there. |
+| dependency | [C559](Yin_C_A0559_v1.md#polynomial-tests-for-the-two-assertions) | Passage of the determinant bound to a direct product with a sofic group. |
+| dependency | [C582](Yin_C_A0582_v1.md#decision-reviewed-rank-closure-coefficients) | Finite-support rationality and the comparison at composite moduli from the bordered tests. |
+| support | [C469](Yin_C_A0469_v1.md#an-integral-test-confined-to-a-kernel) | Integral off-diagonal power test generalized in (6). |
+| support | [C580](Yin_C_A0580_v1.md#statement) | Convention for the sofic radical. |
+| support | [Milne](../literature/pdf/Mil96--v4.03.pdf#page=85) | Chapter II, Lemma 2.6, for the augmentation calculation proved directly in (9). |
+| support | [Cochran–Harvey](../literature/pdf/CH08.pdf#page=13) | Proposition 4.11 and the following remark on p. 689 give attribution for the algebraic injectivity step proved here. |
+| support | [R538 v1](../audits/reviews/Yin_R_A0538_v1.md#finding) | The missing product step in [v1](Yin_C_A0591_v1.md#products-of-differences-in-separate-coordinates), motivating the new simultaneous selection. |
+| support | [R539 v1](../audits/reviews/Yin_R_A0539_v1.md#finding) | Independent finding on the scope left by the missing step in v1. |
+| support | [Keh25](../audits/literature/Keh25/Yin_U001.md#exact-accepted-interfaces) | Proposition 1.21 and Theorem 1.22 on pp. 7–8, product compactness for the simultaneous bit conditions in (4). |
+| support | [HS83 attribution](#injectivity-over-a-locally-p-indicable-subgroup) | The publisher abstract attributes the mod-p equivalence to Howie and Schneebeli. The proof here uses the stated finite-column argument. |
+| review | [Independent finding R538](../audits/reviews/Yin_R_A0538_v2.md#finding) | Independent recheck after the gap in v1, covering the whole v2 assembly, the finite bound and its sharper conditional version, field specialization and compactness. |
+| review | [Independent finding R539](../audits/reviews/Yin_R_A0539_v2.md#finding) | Independent whole-proof recheck of the revised selection, the sharper conditional bound and all remaining implications at the scopes given in v2. |

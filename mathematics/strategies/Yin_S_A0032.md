@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether the recursively presented group can be made finitely presented while preserving its determinant and rank bounds and its obstruction to soficity. |
+| priority | Determine whether the original determinant bound on one group suffices for the comparison proved on finite direct powers, or find a pair that fails the product test. |
 
 ## Mechanism
 
@@ -60,3 +60,17 @@ Its doubling letter moves the subgroups used in the test at the distinguished si
 The [model in C588](../claims/Yin_C_A0588_v1.md#decision-reviewed-mixed-finite-graphs) treats finitely many of the translated letters at a time before adjoining the doubling letter.
 This gives the two implications needed for a new diagonal selection.
 The sparse positions of C579 suffice for two generators with a word algorithm, but a further finite presentation argument is needed to retain two generators here.
+
+## Finite presentations and the remaining product question
+
+The [repeated letters in C589](../claims/Yin_C_A0589_v1.md#decision-reviewed-two-generator-presentation) give a two-generator group by using finite cyclic coordinates, with surjective projections to pairs.
+The [family in C590](../claims/Yin_C_A0590_v1.md#decision-reviewed-finite-presentation-separation) has finite presentations and one polynomial word algorithm.
+The soficity test there uses the same word throughout the family, and every finite quotient kills that word.
+The selected mixed products retain both estimates.
+The determinant assertion even passes the prescribed tests on iterated cyclic wreath products.
+This solves the finite presentation objective of the preceding section, allowing a new group at the selection step.
+
+The [power obstruction of C591 v2](../claims/Yin_C_A0591_v2.md#statement) now gives a separate way to test closure under direct products.
+A group satisfying the original determinant bound but admitting a modular one-sided inverse with a nonzero reverse defect would disprove closure under direct powers.
+If the defect occurs over a group with no element of order \(p\), the estimate uses only the maximum support size of an entry of that defect in characteristic \(p\).
+Existence of such a group remains open.

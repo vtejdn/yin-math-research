@@ -393,6 +393,10 @@ The [Nielsen transformations of C585](../claims/Yin_C_A0585_v1.md#nielsen-transf
 The [sites in C586](../claims/Yin_C_A0586_v1.md#the-patterns-and-the-sites) determine the [graph product at the vertex](../claims/Yin_C_A0586_v1.md#the-vertex-group) and the [loops and doubling action](../claims/Yin_C_A0586_v1.md#the-loops-and-the-doubling-automorphism).
 The [completion at a prime in C587](../claims/Yin_C_A0587_v1.md#two-evaluations-of-an-inverse) requires finite supports for individual reductions, with no bound uniform in precision.
 The [finite algebra of C588](../claims/Yin_C_A0588_v1.md#a-finite-algebra-for-the-graph-product) has zero products at each site and imposes commutation across adjacent sites.
+The [two-generator subgroup of C589](../claims/Yin_C_A0589_v1.md#a-finite-cyclic-set-of-coordinates) uses an infinite cyclic shift acting through a finite cyclic permutation.
+The [short word test of C590](../claims/Yin_C_A0590_v1.md#the-two-visible-letters-on-short-words) uses the two adjacent occupied positions of its marking.
+The [ideal in C591 v2](../claims/Yin_C_A0591_v2.md#a-bound-for-one-group) consists of the residues of the kernel of the evaluation map in C587.
+A [locally \(p\)-indicable group in C591 v2](../claims/Yin_C_A0591_v2.md#residues-and-the-evaluation-map) requires a quotient of order \(p\) for each nontrivial finitely generated subgroup.
 
 ### Sparse complexes and formal matrix localization
 
