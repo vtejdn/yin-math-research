@@ -74,8 +74,17 @@ This proves [probability and mean limits](../claims/Yin_C_F0406_v2.md#classes) f
 Average approximation to signed axes works for a block inequivalent to its signed transpose.
 For other arrays a [site relation between the two kernels](../claims/Yin_C_F0408_v1.md#statement) forces a coefficient identity in mean square.
 [A single diagonal unitary](../claims/Yin_C_F0406_v3.md#statement) must approximate the signed axes of every active color on a failing block, with compatible signs on its coefficients.
-The remaining case concerns defects from this approximation.
-The [doubling proposal](../ledger/Yin_L_F0080_v2.md#doubling) first tests diagonal defects, with a separate [area argument](../ledger/Yin_L_F0080_v2.md#area) for the probability rate.
+The [probability theorem for arbitrary directions](../claims/Yin_C_F0406_v4.md#statement) resolves the remaining phase defects under logarithmic diagonal negligibility in probability.
+It covers all fixed matrix polynomials and R1, with the expectation upgrades and the slow regularization conclusions at the indicated diagonal moment bound.
+The proof tests [constraints from incident edges](../claims/Yin_C_F0409_v1.md#statement) before using [disjoint groups of columns](../claims/Yin_C_F0414_v1.md#statement) and [one common channel map](../claims/Yin_C_F0415_v1.md#statement).
+Switching a matching gives [a common real shift](../claims/Yin_C_F0412_v1.md#statement).
+The [partial doubling](../claims/Yin_C_F0413_v1.md#statement) implements the [earlier proposal](../ledger/Yin_L_F0080_v2.md#doubling) with [translated exterior tests](../claims/Yin_C_F0411_v1.md#exterior) and [restoration at a common threshold](../claims/Yin_C_F0410_v1.md#threshold).
+
+For weaker diagonal assumptions, first test whether a small principal block containing the exceptional sites can be eliminated while retaining independent edges on the rest.
+The determinant of the eliminated block and the large singular values of the correction may supply a level-independent offset after normalization.
+The negative singular logarithms of the remaining Schur complement still require control.
+For almost-sure convergence, the [area argument](../ledger/Yin_L_F0080_v2.md#area) must use the same sample over a positive-area set of levels.
+The probability proof alone gives no summability when the number of useful changes per row tends to infinity arbitrarily slowly.
 
 For a fixed level, [sparse resampling](../claims/Yin_C_F0395_v1.md#proof) and [the inverse block estimate](../claims/Yin_C_F0396_v1.md#statement) give summable failures on the eligible dimensions under fixed laws.
 The proof uses a common bounded part of positive variance in every entry law.
