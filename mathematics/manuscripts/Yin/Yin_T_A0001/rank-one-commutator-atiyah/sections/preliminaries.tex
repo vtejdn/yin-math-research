@@ -1,0 +1,249 @@
+\section{Preliminaries}
+\label{sec:prelim}
+
+Throughout this note, $G$ denotes a discrete group with identity element~$e$.
+We adopt the convention that the inner product on a complex Hilbert space is conjugate-linear in the first variable and linear in the second variable.
+For $H:=\ell^2(G)$ with orthonormal basis $(\delta_g)_{g\in G}$, this means
+\[\langle\xi,\eta\rangle:=\sum_{g\in G}\overline{\xi(g)}\,\eta(g)\qquad (\xi,\eta\in H).\]
+In the group von Neumann algebra $\cN(G):=\{\lambda_g : g\in G\}''\subseteq\cB(H)$, we identify $g\in G$ with $\lambda_g\in\cN(G)$ whenever convenient, so that $\C G\subseteq\cN(G)$ is a unital $*$-subalgebra with involution $(\sum_g a_g g)^*:=\sum_g \overline{a_g}\,g^{-1}$.
+The commutant $\cN(G)'$ in $\cB(H)$ is the right group von Neumann algebra $\cR(G):=\{\rho_g : g\in G\}''$, where $\rho_g\delta_h:=\delta_{hg}$.
+Notice that $\rho_g\rho_h=\rho_{hg}$ and $\rho_g^*=\rho_{g^{-1}}$ for all $g,h\in G$.
+The canonical faithful normal tracial state on $\cN(G)$ is $\tau_G(x):=\langle\delta_e,x\delta_e\rangle$.
+
+\subsection{Affiliated operators, relative inverses, and regular rank}
+\label{subsec:affiliated}
+
+\begin{definition}
+\label{def:affiliated}
+A closed densely defined linear operator $x:\operatorname{dom}(x)\longrightarrow H$ is called \emph{affiliated} with $\cN(G)$ if $x$ commutes with every unitary $u'\in\cR(G)=\cN(G)'$, meaning that $u'(\operatorname{dom}(x))\subseteq\operatorname{dom}(x)$ and $u'x\xi=xu'\xi$ for all $\xi\in\operatorname{dom}(x)$.
+We write $U:=L^0(\cN(G))$ for the set of all closed densely defined operators affiliated with $\cN(G)$.
+\end{definition}
+
+Because $(\cN(G),\tau_G)$ is a finite von Neumann algebra, the set $U=L^0(\cN(G))$ forms a unital $*$-algebra under strong sum, strong product, and operator adjoint: for any $x,y\in U$, the algebraic sum $x+y$ and composition $xy$ are densely defined and closable, and their closures belong to~$U$ (see \cite[Section~7.2 and Theorem~7.2.8]{AP18} or \cite[Theorem~8.22]{Luc02}).
+Every element $x\in U$ has a polar decomposition $x=v|x|$, where $|x|:=(x^*x)^{1/2}\in U$ is positive self-adjoint and $v\in\cN(G)$ is a partial isometry with initial projection $v^*v=\pi_{(\ker x)^\perp}=\pi_{\overline{\im x^*}}$ and final projection $vv^*=\pi_{\overline{\im x}}$ in $\cN(G)$.
+Moreover, for any $x\in U$ and $n\ge 1$, the spectral projection $e_n:=\mathbf 1_{[0,n]}(|x|)\in\cN(G)$ satisfies $xe_n\in\cN(G)$ and $e_n\uparrow 1$ strongly; even more directly, for any finite family $x_1,\ldots,x_m\in U$, the bounded positive operators
+\begin{equation}
+\label{eq:denom-clear}
+c_L:=\Bigl(1+\sum_{j=1}^m x_j x_j^*\Bigr)^{-1/2}\in\cN(G),\qquad
+c_R:=\Bigl(1+\sum_{j=1}^m x_j^* x_j\Bigr)^{-1/2}\in\cN(G)
+\end{equation}
+are contractions in $\cN(G)$ with trivial kernel (hence invertible in~$U$) such that $c_L x_j\in\cN(G)$ and $x_j c_R\in\cN(G)$ with operator norm at most~$1$ for every $j=1,\ldots,m$.
+Indeed, for each $j$ we have $(c_L x_j)(c_L x_j)^*=c_L(x_j x_j^*)c_L\le c_L(1+\sum_i x_i x_i^*)c_L=1$ and similarly $(x_j c_R)^*(x_j c_R)\le 1$.
+
+The same affiliated-operator calculus applies to matrices: for every $m\ge 1$, the matrix algebra $M_m(U)$ is naturally identified with $L^0(M_m(\cN(G)))$ acting on $H^m$, equipped with the unnormalized faithful normal trace $\Tr_m((x_{r,s})):=\sum_{r=1}^m\tau_G(x_{r,r})$ on $M_m(\cN(G))$.
+Every rectangular matrix $X\in M_{m,n}(U)$ can be viewed inside a square matrix ring $M_N(U)$ ($N:=\max(m,n)$) by padding with zeros, and thus admits a polar decomposition $X=V|X|$ with $V\in M_{m,n}(\cN(G))$ a partial isometry satisfying $V^*V=\pi_{(\ker X)^\perp}=\pi_{\overline{\im X^*}}\in M_n(\cN(G))$ and $VV^*=\pi_{\overline{\im X}}\in M_m(\cN(G))$.
+
+\begin{definition}
+\label{def:rel-inv-rank}
+For $X\in M_{m,n}(U)$ with polar decomposition $X=V|X|$, the \emph{relative inverse} (or Moore--Penrose inverse) of $X$ is the unique matrix $X^{[-1]}\in M_{n,m}(U)$ defined by
+\[X^{[-1]}:=\bigl(|X|+\pi_{\ker X}\bigr)^{-1}\pi_{(\ker X)^\perp}V^*.\]
+The \emph{regular rank} of $X$ is
+\[\rk_G(X):=\Tr_m\bigl(\pi_{\overline{\im X}}\bigr)=\Tr_n\bigl(\pi_{(\ker X)^\perp}\bigr)=n-\Tr_n\bigl(\pi_{\ker X}\bigr)\in [0,\min(m,n)].\]
+\end{definition}
+
+Using the polar decomposition $X=V|X|$ and traciality of $\Tr$, one checks immediately that $X^{[-1]}$ satisfies the four Moore--Penrose identities
+\begin{equation}
+\label{eq:mp-identities}
+X X^{[-1]} X=X,\qquad X^{[-1]} X X^{[-1]}=X^{[-1]},\qquad
+X^{[-1]}X=\pi_{\overline{\im X^*}},\qquad X X^{[-1]}=\pi_{\overline{\im X}},
+\end{equation}
+as well as $(X^*)^{[-1]}=(X^{[-1]})^*$ and $X^{[-1]}=(X^*X)^{[-1]}X^*$.
+When $X\in M_n(U)$ is self-adjoint, $X$ and $X^{[-1]}$ commute (both are Borel functions of~$X$).
+In particular, $U$ is a $*$-regular ring (von Neumann regular with proper involution: $x^*x=0$ implies $x=0$).
+By faithfulness of $\tau_G$, an element $x\in U$ has $\rk_G(x)=0$ if and only if $x=0$, and $\rk_G(x)=1$ if and only if $\pi_{\ker x}=0$ and $\pi_{\overline{\im x}}=1$, which holds if and only if $x$ is invertible in~$U$ (with $x^{-1}=x^{[-1]}$).
+Similarly, for any $X\in M_{m,n}(U)$, we have $\rk_G(X^*)=\rk_G(X)$, and if $P\in\GL_m(U)$ and $Q\in\GL_n(U)$, then $\ker(PX)=\ker(X)$ implies $\rk_G(PX)=\rk_G(X)$, whence also $\rk_G(XQ)=\rk_G(Q^*X^*)=\rk_G(X^*)=\rk_G(X)$.
+For block matrices, $\rk_G(X\oplus Y)=\rk_G(X)+\rk_G(Y)$, and if $K\in M_{\ell,k}(\cN(G))$ and $\alpha\in M_{\ell,1}(\cN(G))$ with $P:=\pi_{\overline{\im K}}\in M_\ell(\cN(G))$ and $Q:=I_\ell-P$, then
+\begin{equation}
+\label{eq:rank-increment}
+\rk_G([K,\alpha])=\rk_G(K)+\rk_G(Q\alpha).
+\end{equation}
+Indeed, the closed range of $[K,\alpha]:H^{k+1}\longrightarrow H^\ell$ is $\overline{K(H^k)+\alpha(H)}=\overline{PH^\ell+\alpha(H)}=PH^\ell\oplus\overline{Q\alpha(H)}$, because $PH^\ell$ is closed and $Q=I_\ell-P$ projects orthogonally onto $(PH^\ell)^\perp$.
+For any closed $\cR(G)$-invariant subspace $W\subseteq H^m$, its orthogonal projection $\pi_W$ belongs to $M_m(\cN(G))$, and its von Neumann dimension is defined by $\dim_G(W):=\Tr_m(\pi_W)\in[0,m]$.
+Taking von Neumann dimensions yields~\eqref{eq:rank-increment}.
+Finally, if $G_0\le G$ is a subgroup, then decomposing $H=\ell^2(G)$ along right cosets of $G_0$ identifies $\cN(G_0)$ as a trace-preserving von Neumann subalgebra of $\cN(G)$, so $\rk_{G_0}(A)=\rk_G(A)$ for every finite matrix $A$ over $\cN(G_0)$ (see \cite[Section~1.1]{Luc02}).
+
+\subsection{Division closure and $*$-regular closure}
+\label{subsec:closures}
+
+\begin{definition}
+\label{def:closures}
+Let $A\subseteq U=L^0(\cN(G))$ be a unital $*$-subring.
+\begin{enumerate}
+\item The \emph{division closure} $\Div_U(A)$ is the smallest unital subring of $U$ containing $A$ that is closed under taking inverses of elements invertible in~$U$ (if $x\in\Div_U(A)$ is invertible in~$U$, then $x^{-1}\in\Div_U(A)$).
+\item The \emph{$*$-regular closure} $\Reg_U(A)$ is the smallest unital $*$-subring of $U$ containing $A$ that is closed under taking relative inverses (if $x\in\Reg_U(A)$, then $x^{[-1]}\in\Reg_U(A)$).
+\end{enumerate}
+For $A=\C G$, we write $D:=\Div_U(\C G)$ and $R:=\Reg_U(\C G)$.
+\end{definition}
+
+Clearly $\C G\subseteq D\subseteq R\subseteq U$.
+Moreover, $D$ is automatically closed under the involution $*$, because $\{x\in D : x^*\in D\}$ is a unital subring of $U$ containing $\C G$ and closed under $U$-inverses.
+Every element $x\in R$ has its support projections $\pi_{\overline{\im x}}=xx^{[-1]}$ and $\pi_{\ker x}=1-x^{[-1]}x$ in~$R$.
+
+The following two lemmas provide the algebraic backbone of Theorem~\ref{thm:main}.
+The first is the epic property of $*$-regular closures from \cite[Proposition~6.1]{JZ19}, proved here directly by an elementary tensor calculation.
+
+\begin{lemma}
+\label{lem:epic-regular}
+For every $r\in R=\Reg_U(\C G)$, one has
+\[r\otimes_{\C G} 1 = 1\otimes_{\C G} r \qquad \text{in } U\otimes_{\C G} U.\]
+\end{lemma}
+
+\begin{proof}
+Define
+\[B:=\{u\in U : u\otimes_{\C G} 1 = 1\otimes_{\C G} u \text{ in } U\otimes_{\C G} U\}.\]
+We verify that $B$ is a unital $*$-subring of $U$ containing $\C G$ and closed under relative inverses; this will imply $R\subseteq B$.
+
+First, $\C G\subseteq B$ directly by the $\C G$-balancing of $U\otimes_{\C G} U$.
+Clearly $B$ is closed under addition and subtraction.
+If $u\in B$, then multiplying $u\otimes_{\C G} 1=1\otimes_{\C G} u$ in the $U$-$U$-bimodule $U\otimes_{\C G} U$ on the left by $x\in U$ and on the right by $y\in U$ gives
+\begin{equation}
+\label{eq:move-across}
+xu\otimes_{\C G} y = x\otimes_{\C G} uy \qquad (x,y\in U,\; u\in B).
+\end{equation}
+In particular, if $u,v\in B$, then $uv\otimes_{\C G} 1 = u\otimes_{\C G} v = 1\otimes_{\C G} uv$, so $B$ is a unital subring of~$U$.
+
+Next, define a conjugate-linear map $\sharp:U\otimes_{\C G} U\longrightarrow U\otimes_{\C G} U$ by $(x\otimes_{\C G} y)^\sharp:=y^*\otimes_{\C G} x^*$.
+This map is well-defined because $\C G$ is $*$-invariant: for $a\in\C G$ we have $a^*\in\C G$, so $(xa\otimes_{\C G} y)^\sharp=y^*\otimes_{\C G} a^*x^*=y^*a^*\otimes_{\C G} x^*=(x\otimes_{\C G} ay)^\sharp$.
+If $u\in B$, applying $\sharp$ to $u\otimes_{\C G} 1=1\otimes_{\C G} u$ yields $1\otimes_{\C G} u^*=u^*\otimes_{\C G} 1$, so $u^*\in B$.
+Thus $B$ is a unital $*$-subring of~$U$.
+
+Finally, let $x\in B$.
+Then $r:=x^*x\in B$ is self-adjoint, so $s:=r^{[-1]}$ satisfies $rs=sr$, $rsr=r$, and $srs=s$.
+Using these relations together with~\eqref{eq:move-across} for $r\in B$, we compute in $U\otimes_{\C G} U$:
+\begin{align*}
+s\otimes_{\C G} 1
+&= s^2 r\otimes_{\C G} 1
+ = s^2\otimes_{\C G} r
+ = s^2\otimes_{\C G} r^2 s
+ = s^2 r^2\otimes_{\C G} s \\
+&= sr\otimes_{\C G} s
+ = sr\otimes_{\C G} rs^2
+ = sr^2\otimes_{\C G} s^2
+ = r\otimes_{\C G} s^2
+ = 1\otimes_{\C G} rs^2
+ = 1\otimes_{\C G} s,
+\end{align*}
+where we used $s^2r^2=(sr)^2=s(rsr)=sr$ and $sr^2=rsr=r$.
+Hence $(x^*x)^{[-1]}=s\in B$.
+Since $B$ is a $*$-subring, we conclude that $x^{[-1]}=(x^*x)^{[-1]}x^*\in B$.
+Therefore $R\subseteq B$, completing the proof.
+\end{proof}
+
+The second lemma gives a completely self-contained proof of the equivalence between the complex strong Atiyah conjecture and the division-ring property of~$D$ (cf.\ \cite[Lemma~10.39]{Luc02} and \cite[Theorem~5.25]{MSY23}).
+
+\begin{lemma}
+\label{lem:atiyah-division}
+For any discrete group $G$, the following assertions are equivalent:
+\begin{enumerate}
+\item The division closure $D=\Div_U(\C G)$ is a division ring.
+\item Every finite matrix $A\in M_{m,n}(\C G)$ satisfies $\rk_G(A)\in\Z$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Suppose first that $D$ is a division ring, and let $A\in M_{m,n}(\C G)\subseteq M_{m,n}(D)$.
+By Gaussian elimination over the division ring $D$, there exist invertible matrices $P\in\GL_m(D)$ and $Q\in\GL_n(D)$ and an integer $0\le r\le\min(m,n)$ such that $PAQ=\bigl(\begin{smallmatrix} I_r & 0 \\ 0 & 0 \end{smallmatrix}\bigr)$.
+Since $D\subseteq U$, we have $P\in\GL_m(U)$ and $Q\in\GL_n(U)$, so $\rk_G(A)=\rk_G(PAQ)=\rk_G(I_r)=r\in\Z$.
+
+Conversely, suppose that $\rk_G(A)\in\Z$ for every finite matrix $A$ over $\C G$.
+Let $\mathcal L\subseteq U$ be the set of elements $x\in U$ that admit a \emph{linear representation} over $\C G$: there exist $m\ge 1$, a row $u\in M_{1,m}(\C G)$, a column $v\in M_{m,1}(\C G)$, and a matrix $L\in M_m(\C G)$ that is invertible in $M_m(U)$ such that $x=uL^{-1}v$.
+We show that $\mathcal L$ is a division-closed unital subring of $U$ containing $\C G$.
+Every $a\in\C G$ lies in $\mathcal L$ via $a=(a)(1)^{-1}(1)$.
+If $x_1=u_1L_1^{-1}v_1$ and $x_2=u_2L_2^{-1}v_2$ lie in $\mathcal L$, then $-x_1=(-u_1)L_1^{-1}v_1\in\mathcal L$ and
+\[x_1+x_2 = \begin{pmatrix} u_1 & u_2 \end{pmatrix}\begin{pmatrix} L_1 & 0 \\ 0 & L_2 \end{pmatrix}^{-1}\begin{pmatrix} v_1 \\ v_2 \end{pmatrix}\in\mathcal L,\qquad
+x_1x_2 = \begin{pmatrix} u_1 & 0 \end{pmatrix}\begin{pmatrix} L_1 & -v_1u_2 \\ 0 & L_2 \end{pmatrix}^{-1}\begin{pmatrix} 0 \\ v_2 \end{pmatrix}\in\mathcal L,\]
+where both block matrices lie in $M_{m_1+m_2}(\C G)$ and are invertible in $M_{m_1+m_2}(U)$ because $L_1$ and $L_2$ are.
+Next, for any $x=uL^{-1}v\in\mathcal L$ with $L\in M_m(\C G)\cap\GL_m(U)$, consider the $(m+1)\times(m+1)$ matrix
+\[M:=\begin{pmatrix} 0 & u \\ v & -L \end{pmatrix}\in M_{m+1}(\C G).\]
+Direct block multiplication in $M_{m+1}(U)$ yields the Schur factorization
+\begin{equation}
+\label{eq:schur-factorization}
+\begin{pmatrix} 1 & uL^{-1} \\ 0 & I_m \end{pmatrix}
+\begin{pmatrix} 0 & u \\ v & -L \end{pmatrix}
+\begin{pmatrix} 1 & 0 \\ L^{-1}v & I_m \end{pmatrix}
+= \begin{pmatrix} x & 0 \\ 0 & -L \end{pmatrix}.
+\end{equation}
+If $x$ is invertible in $U$, then the right-hand side of~\eqref{eq:schur-factorization} is invertible in $M_{m+1}(U)$, hence so is~$M$, and inverting~\eqref{eq:schur-factorization} shows that the $(1,1)$-entry of $M^{-1}$ equals $x^{-1}$; thus $x^{-1}=e_1^T M^{-1}e_1\in\mathcal L$, where $e_1:=(1,0,\ldots,0)^T\in\C^{m+1}$.
+Therefore $\mathcal L$ is a unital subring of $U$ containing $\C G$ and closed under $U$-inverses, so $D\subseteq\mathcal L$.
+
+Now let $x\in D\setminus\{0\}$.
+Choose a linear representation $x=uL^{-1}v$ with $L\in M_m(\C G)\cap\GL_m(U)$.
+Since the two outer triangular factors in~\eqref{eq:schur-factorization} belong to $\GL_{m+1}(U)$, taking regular ranks in~\eqref{eq:schur-factorization} gives
+\[\rk_G(x)+m = \rk_G(x)+\rk_G(-L) = \rk_G(M)\in\Z,\]
+where $\rk_G(M)\in\Z$ by hypothesis.
+Thus $\rk_G(x)\in\Z\cap[0,1]=\{0,1\}$.
+Since $x\neq 0$ and $\tau_G$ is faithful, we have $\rk_G(x)>0$, so $\rk_G(x)=1$.
+Hence $x$ is invertible in $U$, and therefore $x^{-1}\in D$ by definition of $D$.
+This shows that $D$ is a division ring.
+\end{proof}
+
+\subsection{Finite-rank operators as tensors and commutator balancing}
+\label{subsec:tensors}
+
+Let $J:H\longrightarrow H$ be the canonical conjugate-linear unitary involution given by $(J\eta)(g):=\overline{\eta(g^{-1})}$, so that $J(y\delta_e)=y^*\delta_e$ for every $y\in\cN(G)$ and $J\lambda_g=\rho_{g^{-1}}J$ for every $g\in G$ (checked on basis vectors: $J\lambda_g\delta_h=J\delta_{gh}=\delta_{h^{-1}g^{-1}}=\rho_{g^{-1}}\delta_{h^{-1}}=\rho_{g^{-1}}J\delta_h$).
+For $\xi,\eta\in H$, define the rank-at-most-$1$ operator $\Theta(\xi\otimes\eta)\in\cF(H)$ by
+\begin{equation}
+\label{eq:theta-def}
+\Theta(\xi\otimes\eta)\zeta:=\langle J\eta,\zeta\rangle\,\xi\qquad (\zeta\in H).
+\end{equation}
+Because $J$ is conjugate-linear and $\langle\cdot,\zeta\rangle$ is conjugate-linear in the first slot, the map $(\xi,\eta)\longmapsto\Theta(\xi\otimes\eta)$ is $\C$-bilinear and induces a $\C$-linear isomorphism
+\[\Theta:H\otimes_{\C} H\xrightarrow{\;\sim\;}\cF(H).\]
+Let $P_e\in\cF(H)$ denote the orthogonal projection onto $\C\delta_e$.
+For $x,y\in\cN(G)$ and $\zeta\in H$, we have
+\[\Theta(x\delta_e\otimes y\delta_e)\zeta = \langle y^*\delta_e,\zeta\rangle\,x\delta_e = \langle\delta_e,y\zeta\rangle\,x\delta_e = (xP_ey)\zeta,\]
+so $\Theta(x\delta_e\otimes y\delta_e)=xP_ey$.
+Moreover, an element $t\in H\otimes_{\C} H$ has $\rank_{\C}(\Theta(t))=1$ if and only if $t$ is a nonzero pure tensor $\xi\otimes_{\C}\eta$ with $\xi,\eta\in H\setminus\{0\}$.
+
+We also embed $H$ into $U=L^0(\cN(G))$ as the standard $L^2$-subspace $L^2(\cN(G))$.
+For each $\xi\in H$, define the linear operator $L_\xi^0$ on the dense subspace $\C G\delta_e\subseteq H$ by $L_\xi^0(\sum_g a_g\delta_g):=\sum_g a_g\rho_g\xi$.
+For all $x,y\in G$, direct evaluation gives
+\[\langle L_{J\xi}^0\delta_x,\delta_y\rangle = \langle\rho_x J\xi,\delta_y\rangle = \langle J\xi,\delta_{yx^{-1}}\rangle = \xi(xy^{-1}) = (\rho_y\xi)(x) = \langle\delta_x,L_\xi^0\delta_y\rangle,\]
+so $(L_\xi^0)^*\supseteq L_{J\xi}^0$ is densely defined.
+Hence $L_\xi^0$ is closable, and since $L_\xi^0$ commutes with every $\rho_g$ on the core $\C G\delta_e$, its closure $L_\xi$ belongs to $U=L^0(\cN(G))$ and satisfies $L_\xi\delta_e=\xi$.
+Thus $\xi\longmapsto L_\xi$ is a $\C$-linear injection $H\hookrightarrow U$ extending the inclusion $\cN(G)\hookrightarrow U$ (via $x\delta_e\longmapsto x$), and satisfying
+\[L_{\lambda_g\xi} = g L_\xi,\qquad L_{\rho_g\xi} = L_\xi g\qquad (\xi\in H,\; g\in G).\]
+We henceforth identify $H$ with its image $L^2(\cN(G))\subseteq U$.
+Because tensor products over the field $\C$ preserve injections, we obtain an induced $\C$-linear inclusion $H\otimes_{\C} H\hookrightarrow U\otimes_{\C} U$.
+
+For each $g\in G$, define the $U$-$U$-bimodule endomorphism $\Psi_g:U\otimes_{\C} U\longrightarrow U\otimes_{\C} U$ by
+\begin{equation}
+\label{eq:psi-def}
+\Psi_g(u\otimes_{\C} v):=ug\otimes_{\C} v - u\otimes_{\C} gv\qquad (u,v\in U).
+\end{equation}
+
+\begin{lemma}
+\label{lem:commutator-balancing}
+For every $g\in G$, the operator $\Psi_g$ leaves $H\otimes_{\C} H\subseteq U\otimes_{\C} U$ invariant and satisfies
+\begin{equation}
+\label{eq:commutator-psi}
+[\rho_g,\Theta(t)] = \Theta\bigl(\Psi_g(t)\bigr)\qquad (t\in H\otimes_{\C} H).
+\end{equation}
+Moreover, if $S\subseteq G$ is any generating set of $G$, then
+\begin{equation}
+\label{eq:kernel-tensor}
+\ker\bigl(U\otimes_{\C} U\twoheadrightarrow U\otimes_{\C G} U\bigr) = \sum_{g\in S}\im(\Psi_g).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+For $\xi,\eta,\zeta\in H$ and $g\in G$, using $\rho_g^*=\rho_{g^{-1}}$ and $\rho_{g^{-1}}J=J\lambda_g$, we compute
+\begin{align*}
+[\rho_g,\Theta(\xi\otimes\eta)]\zeta
+&= \langle J\eta,\zeta\rangle\,\rho_g\xi - \langle J\eta,\rho_g\zeta\rangle\,\xi \\
+&= \langle J\eta,\zeta\rangle\,\rho_g\xi - \langle J(\lambda_g\eta),\zeta\rangle\,\xi
+ = \Theta(\rho_g\xi\otimes\eta - \xi\otimes\lambda_g\eta)\zeta.
+\end{align*}
+Under the identification $H=L^2(\cN(G))\subseteq U$, we have $\rho_g\xi=\xi g$ and $\lambda_g\eta=g\eta$, so $\rho_g\xi\otimes\eta-\xi\otimes\lambda_g\eta=\Psi_g(\xi\otimes\eta)\in H\otimes_{\C} H$.
+This proves~\eqref{eq:commutator-psi} by $\C$-linearity.
+
+For~\eqref{eq:kernel-tensor}, let $W:=\sum_{g\in S}\im(\Psi_g)\subseteq U\otimes_{\C} U$.
+Clearly $W\subseteq\ker(U\otimes_{\C} U\twoheadrightarrow U\otimes_{\C G} U)$.
+For the reverse inclusion, the kernel of $U\otimes_{\C} U\twoheadrightarrow U\otimes_{\C G} U$ is spanned over $\C$ by all elements $\Psi_h(u\otimes v)=uh\otimes v-u\otimes hv$ with $h\in G$ and $u,v\in U$.
+Let $G_W:=\{h\in G : \im(\Psi_h)\subseteq W\}$.
+By definition, $S\subseteq G_W$, and $e\in G_W$ since $\Psi_e=0$.
+For any $h_1,h_2\in G_W$ and $u,v\in U$, we have
+\[\Psi_{h_1h_2}(u\otimes v) = uh_1h_2\otimes v - u\otimes h_1h_2v = \Psi_{h_2}(uh_1\otimes v) + \Psi_{h_1}(u\otimes h_2v)\in W,\]
+and for any $h\in G_W$,
+\[\Psi_{h^{-1}}(u\otimes v) = uh^{-1}\otimes v - u\otimes h^{-1}v = -\Psi_h(uh^{-1}\otimes h^{-1}v)\in W.\]
+Hence $G_W$ is a subgroup of $G$ containing $S$, so $G_W=G$ and~\eqref{eq:kernel-tensor} follows.
+\end{proof}

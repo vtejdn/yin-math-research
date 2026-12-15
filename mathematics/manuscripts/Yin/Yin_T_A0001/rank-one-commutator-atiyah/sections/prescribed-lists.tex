@@ -1,0 +1,194 @@
+\section{Prescribed lists, linear pencils, and character deletion}
+\label{sec:prescribed}
+
+In Theorem~\ref{thm:main}, the operators $T_g\in\cF(H)$ may have arbitrarily large finite rank and the group elements range over a generating set $S$.
+We now fix an arbitrary finite list $s_1,\ldots,s_k\in G$ (allowing repetitions, and without assuming that $s_1,\ldots,s_k$ generate $G$ or that $G$ is torsion-free) and restrict each operator $T_i$ to have complex rank at most~$1$.
+Note that any finite-rank commutator sum $\sum_{g\in S}[\rho_g,T_g]$ as in Theorem~\ref{thm:main} can be written in the form $\sum_{i=1}^k[\rho_{s_i},T_i]$ with $\rank_{\C}(T_i)\le 1$ simply by decomposing each $T_g$ into rank-$1$ summands and repeating the label $g$ accordingly.
+
+\subsection{Proof of Theorem~\ref{thm:prescribed}}
+\label{subsec:proof-prescribed}
+
+\begin{proof}[Proof of Theorem~\ref{thm:prescribed}]
+We prove $(1)\Rightarrow(2)\Rightarrow(3)$ and $(3)\Rightarrow(2)\Rightarrow(1)$.
+Along the way, we note that $(3)\Rightarrow(2)\Rightarrow(1)$ holds without any upper bound on the number of rows $\ell$, while $(1)\Rightarrow(2)$ automatically produces $\ell\le 2k$.
+
+\emph{Proof of $(1)\Rightarrow(2)$.}
+Assume that $T_1,\ldots,T_k\in\cB(H)$ have complex rank at most~$1$ and that $\sum_{i=1}^k[\rho_{s_i},T_i]$ has complex rank~$1$.
+By~\eqref{eq:theta-def}, write $T_i=\Theta(u_i\otimes_{\C} v_i)$ with $u_i,v_i\in H$ ($1\le i\le k$) and $\sum_{i=1}^k[\rho_{s_i},T_i]=\Theta(w\otimes_{\C} z)$ with $w,z\in H\setminus\{0\}$.
+Applying Lemma~\ref{lem:commutator-balancing} and injectivity of $\Theta$, we obtain in $H\otimes_{\C} H\subseteq U\otimes_{\C} U$:
+\begin{equation}
+\label{eq:rank1-tensor}
+\sum_{i=1}^k\bigl((u_i s_i)\otimes_{\C} v_i - u_i\otimes_{\C}(s_i v_i)\bigr) = w\otimes_{\C} z.
+\end{equation}
+Let $V:=\operatorname{span}_{\C}\{u_1,\ldots,u_k,u_1s_1,\ldots,u_ks_k\}\subseteq H$, and set $\ell:=\dim_{\C}(V)\le 2k$.
+Choosing a $\C$-linear functional $\phi:H\longrightarrow\C$ with $\phi(z)=1$ and applying $\id_H\otimes\phi:H\otimes_{\C} H\longrightarrow H$ to~\eqref{eq:rank1-tensor} yields
+\[w = \sum_{i=1}^k\bigl(\phi(v_i)\,u_i s_i - \phi(s_i v_i)\,u_i\bigr)\in V.\]
+Since $w\neq 0$, we have $1\le\ell\le 2k$.
+Choose a $\C$-basis $f_1,\ldots,f_\ell$ of $V$, and write $f:=(f_1,\ldots,f_\ell)\in H^{1\times\ell}\subseteq U^{1\times\ell}$.
+Expand $u_i,u_is_i,-w\in V$ in this basis:
+\[u_i = \sum_{r=1}^\ell c_{r,i}f_r,\qquad u_i s_i = \sum_{r=1}^\ell d_{r,i}f_r,\qquad -w = \sum_{r=1}^\ell\alpha_r f_r,\]
+which defines column vectors $c_i,d_i,\alpha\in\C^\ell$ ($1\le i\le k$).
+Set $K:=[\,c_1s_1-d_1,\ldots,c_ks_k-d_k\,]\in M_{\ell,k}(\C G)$ and $v:=(v_1,\ldots,v_k)^T\in H^k\subseteq U^k$.
+
+First, for every $1\le i\le k$, the $i$-th entry of $fK\in U^{1\times k}$ is
+\[(fK)_i = f(c_i s_i - d_i) = \Bigl(\sum_{r=1}^\ell c_{r,i}f_r\Bigr)s_i - \sum_{r=1}^\ell d_{r,i}f_r = u_i s_i - u_i s_i = 0,\]
+so $fK=0$ in $U^{1\times k}$, while $f\alpha=\sum_{r=1}^\ell\alpha_r f_r=-w\neq 0$ in~$U$.
+Second, substituting the basis expansions into~\eqref{eq:rank1-tensor} gives
+\[\sum_{r=1}^\ell f_r\otimes_{\C}\Bigl(\sum_{i=1}^k(d_{r,i}-c_{r,i}s_i)v_i\Bigr) = \sum_{r=1}^\ell f_r\otimes_{\C}(-\alpha_r z).\]
+Because $f_1,\ldots,f_\ell$ are $\C$-linearly independent, equating the coefficients of each $f_r$ and negating yields
+\begin{equation}
+\label{eq:pencil-kv}
+Kv = \alpha z\qquad\text{in } H^\ell\subseteq U^\ell.
+\end{equation}
+Let $P:=\pi_{\overline{\im K}}=KK^{[-1]}\in M_\ell(\cN(G))$ and $Q:=I_\ell-P\in M_\ell(\cN(G))$.
+By~\eqref{eq:rank-increment}, we have $\rk_G([K,\alpha])-\rk_G(K)=\rk_G(Q\alpha)$.
+If $\rk_G(Q\alpha)=0$, then $Q\alpha=0$, so $\alpha=P\alpha=KK^{[-1]}\alpha$ in $U^\ell$; multiplying on the left by $f$ gives $f\alpha=(fK)K^{[-1]}\alpha=0$, contradicting $f\alpha=-w\neq 0$.
+Thus $\rk_G(Q\alpha)>0$.
+On the other hand, multiplying~\eqref{eq:pencil-kv} on the left by $Q$ and using $QK=0$ yields $(Q\alpha)z=0$ in $U^\ell$.
+Setting $p_R:=(Q\alpha)^{[-1]}(Q\alpha)\in\cN(G)$, we get $p_R z=0$, hence $(1-p_R)z=z\neq 0$, which forces $1-p_R\neq 0$ and therefore $\rk_G(Q\alpha)=\tau_G(p_R)<1$.
+Consequently, $0<\rk_G([K,\alpha])-\rk_G(K)<1$, proving~(2).
+
+\emph{Proof of $(2)\Rightarrow(3)$.}
+Assume $0<\rk_G([K,\alpha])-\rk_G(K)<1$ for $K=[\,c_1s_1-d_1,\ldots,c_ks_k-d_k\,]\in M_{\ell,k}(\C G)$ with $1\le\ell\le 2k$ and $\alpha\in\C^\ell$.
+If $\rk_G(K)\notin\Z$, then~(3) already holds.
+Suppose instead that $\rk_G(K)\in\Z$; then $\rk_G([K,\alpha])\notin\Z$, and in particular $\alpha\neq 0$.
+Choose an invertible scalar matrix $E\in\GL_\ell(\C)$ such that $E\alpha=e_\ell:=(0,\ldots,0,1)^T\in\C^\ell$.
+Write
+\[EK = \begin{pmatrix} K' \\ \gamma \end{pmatrix},\qquad K'\in M_{\ell-1,k}(\C G),\quad \gamma\in M_{1,k}(\C G).\]
+Then $E[K,\alpha]=\bigl(\begin{smallmatrix} K' & 0 \\ \gamma & 1 \end{smallmatrix}\bigr)$, and column reduction by $\bigl(\begin{smallmatrix} I_k & 0 \\ -\gamma & 1 \end{smallmatrix}\bigr)\in\GL_{k+1}(\C G)\subseteq\GL_{k+1}(U)$ transforms $E[K,\alpha]$ into $\bigl(\begin{smallmatrix} K' & 0 \\ 0 & 1 \end{smallmatrix}\bigr)$.
+Hence $\rk_G([K,\alpha])=\rk_G(K')+1$.
+In particular, $\ell\ge 2$ (otherwise $\rk_G([K,\alpha])=1\in\Z$), so $1\le\ell-1<2k$, and $K'$ has the required form $K'=[\,c_1's_1-d_1',\ldots,c_k's_k-d_k'\,]$ with $\rk_G(K')=\rk_G([K,\alpha])-1\notin\Z$.
+This proves~(3).
+
+\emph{Proof of $(3)\Rightarrow(2)$ (for arbitrary $\ell\ge 1$).}
+Suppose $K=[\,c_1s_1-d_1,\ldots,c_ks_k-d_k\,]\in M_{\ell,k}(\C G)$ ($\ell\ge 1$) satisfies $\rk_G(K)\notin\Z$.
+Let $e_1,\ldots,e_\ell\in\C^\ell$ be the standard basis vectors and set $K_0:=K$ and $K_j:=[K,e_1,\ldots,e_j]\in M_{\ell,k+j}(\C G)$ for $1\le j\le\ell$.
+Since $K_\ell=[K,I_\ell]$ has range $H^\ell$, we have $\rk_G(K_\ell)=\ell\in\Z$, whereas $\rk_G(K_0)=\rk_G(K)\notin\Z$.
+Each increment $\Delta_j:=\rk_G(K_j)-\rk_G(K_{j-1})$ lies in $[0,1]$ by~\eqref{eq:rank-increment}, and $\sum_{j=1}^\ell\Delta_j=\ell-\rk_G(K)\notin\Z$.
+Hence there exists $j\in\{1,\ldots,\ell\}$ such that $0<\Delta_j<1$.
+Split $K$ horizontally into its first $j-1$ rows $K_{\mathrm{top}}$ and its remaining $\ell':=\ell-(j-1)$ rows $K_{\mathrm{bot}}\in M_{\ell',k}(\C G)$.
+Using the block column $I_{j-1}$ to clear $K_{\mathrm{top}}$ as above yields
+\[\rk_G(K_{j-1}) = (j-1) + \rk_G(K_{\mathrm{bot}}),\qquad
+\rk_G(K_j) = (j-1) + \rk_G([K_{\mathrm{bot}},e_1']),\]
+where $e_1':=(1,0,\ldots,0)^T\in\C^{\ell'}$.
+Subtracting gives $0<\rk_G([K_{\mathrm{bot}},e_1'])-\rk_G(K_{\mathrm{bot}})=\Delta_j<1$, where $K_{\mathrm{bot}}$ again has the form $[\,c_1's_1-d_1',\ldots,c_k's_k-d_k'\,]$ with $1\le\ell'\le\ell$.
+This proves~(2).
+
+\emph{Proof of $(2)\Rightarrow(1)$ (for arbitrary $\ell\ge 1$).}
+Assume $0<\rk_G([K,\alpha])-\rk_G(K)<1$ for $K=[\,c_1s_1-d_1,\ldots,c_ks_k-d_k\,]\in M_{\ell,k}(\C G)$ and $\alpha\in\C^\ell$.
+Let $P:=\pi_{\overline{\im K}}=KK^{[-1]}\in M_\ell(\cN(G))$ and $Q:=I_\ell-P\in M_\ell(\cN(G))$, so $\rk_G(Q\alpha)=\rk_G([K,\alpha])-\rk_G(K)\in(0,1)$ by~\eqref{eq:rank-increment}.
+Because $\rk_G(Q\alpha)>0$, we have $Q\alpha\neq 0$, so there exists a row index $r\in\{1,\ldots,\ell\}$ such that the $r$-th row $f=(f_1,\ldots,f_\ell):=e_r^T Q\in M_{1,\ell}(\cN(G))$ satisfies $f\alpha=(Q\alpha)_r\neq 0$; moreover, $fK=e_r^T QK=0$.
+Because $\rk_G(Q\alpha)<1$, the kernel projection $z:=\pi_{\ker(Q\alpha)}\in\cN(G)$ is nonzero and satisfies $(Q\alpha)z=0$.
+Therefore $\alpha z=P(\alpha z)=KK^{[-1]}(\alpha z)$, so setting $v:=K^{[-1]}(\alpha z)=(v_1,\ldots,v_k)^T\in U^k$ gives $Kv=\alpha z$ in $U^\ell$.
+
+By~\eqref{eq:denom-clear}, set $c:=(1+\sum_{i=1}^k v_i^*v_i)^{-1/2}\in\cN(G)$.
+Then $\ker c=\{0\}$, $v_i':=v_ic\in\cN(G)$ for each $1\le i\le k$, $z':=zc\in\cN(G)\setminus\{0\}$ (since $(zc)^*=cz^*\neq 0$), and $Kv'=\alpha z'$ in $\cN(G)^\ell$, where $v':=(v_1',\ldots,v_k')^T$.
+For each $1\le i\le k$, define $u_i:=fc_i=\sum_{m=1}^\ell f_m c_{m,i}\in\cN(G)$.
+Since $fK=0$, the $i$-th entry gives $0=f(c_i s_i - d_i)=u_i s_i - fd_i$, so $u_i s_i = fd_i = \sum_{m=1}^\ell f_m d_{m,i}$.
+Computing in $\cN(G)\otimes_{\C}\cN(G)\subseteq H\otimes_{\C} H$, we obtain
+\begin{align*}
+\sum_{i=1}^k\Psi_{s_i}(u_i\otimes_{\C} v_i')
+&= \sum_{i=1}^k\bigl((u_i s_i)\otimes_{\C} v_i' - u_i\otimes_{\C}(s_i v_i')\bigr) \\
+&= \sum_{i=1}^k\bigl((fd_i)\otimes_{\C} v_i' - (fc_i)\otimes_{\C}(s_i v_i')\bigr) \\
+&= \sum_{m=1}^\ell f_m\otimes_{\C}\Bigl(\sum_{i=1}^k(d_{m,i}-c_{m,i}s_i)v_i'\Bigr) \\
+&= \sum_{m=1}^\ell f_m\otimes_{\C}\bigl(-(Kv')_m\bigr)
+ = \sum_{m=1}^\ell f_m\otimes_{\C}(-\alpha_m z')
+ = -(f\alpha)\otimes_{\C} z'.
+\end{align*}
+Define $T_i:=\Theta(u_i\otimes_{\C} v_i')=u_i P_e v_i'\in\cB(H)$ ($1\le i\le k$), each of complex rank at most~$1$.
+By Lemma~\ref{lem:commutator-balancing},
+\[\sum_{i=1}^k[\rho_{s_i},T_i] = -(f\alpha)P_e z'.\]
+Since $f\alpha\neq 0$ and $z'\neq 0$ in $\cN(G)$, both $(f\alpha)\delta_e$ and $z'\delta_e$ are nonzero in $H$, so $\sum_{i=1}^k[\rho_{s_i},T_i]$ has complex rank~$1$.
+This establishes~(1) and completes the proof of Theorem~\ref{thm:prescribed}.
+\end{proof}
+
+\begin{remark}
+\label{rem:arbitrary-rows}
+As recorded inside the proof above, conditions~(2) and~(3) of Theorem~\ref{thm:prescribed} remain equivalent to~(1) if the row bound $\ell\le 2k$ is omitted: any linear pencil $K=[\,c_1s_1-d_1,\ldots,c_ks_k-d_k\,]\in M_{\ell,k}(\C G)$ of arbitrary row size $\ell\ge 1$ with $\rk_G(K)\notin\Z$ yields rank-at-most-$1$ operators $T_1,\ldots,T_k$ satisfying~(1), and hence also a pencil with at most $2k$ rows.
+\end{remark}
+
+\subsection{Vandermonde rank bound and proof of Corollary~\ref{cor:char-deletion}}
+\label{subsec:char-deletion}
+
+To prove Corollary~\ref{cor:char-deletion}, we first establish an elementary polynomial rank-drop inequality over $\cN(G)$.
+
+\begin{lemma}
+\label{lem:vandermonde}
+Let $P(t):=\sum_{r=0}^d A_r t^r\in M_{\ell,k}(\cN(G))[t]$ be a matrix polynomial of degree at most $d\ge 1$, and set $R:=\sup_{t\in\C}\rk_G(P(t))$.
+Then for every finite set of distinct complex numbers $t_1,\ldots,t_M\in\C$,
+\begin{equation}
+\label{eq:vandermonde-bound}
+\sum_{j=1}^M\bigl(R-\rk_G(P(t_j))\bigr)\le dR.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+If $M\le d$, then~\eqref{eq:vandermonde-bound} holds trivially because $\rk_G(P(t_j))\ge 0$ for every~$j$.
+Assume $M>d$, and fix an arbitrary $t_0\in\C$.
+Let $p_0:=\pi_{(\ker P(t_0))^\perp}\in M_k(\cN(G))$ be the initial projection of $P(t_0)$, so that $\Tr_k(p_0)=\rk_G(P(t_0))$ and $P(t_0)$ is injective on $p_0 H^k$.
+Identify the closed $\cR(G)$-invariant subspace $\mathcal W:=(p_0 H^k)^{M-d}\subseteq H^{k(M-d)}$ with vector polynomials $h(t):=\sum_{r=0}^{M-d-1}\xi_r(t-t_0)^r$ having coefficients $\xi_r\in p_0 H^k$.
+Define a bounded $\cR(G)$-equivariant linear operator
+\[\Phi:\mathcal W\longrightarrow\bigoplus_{j=1}^M\overline{\im P(t_j)},\qquad
+\Phi(h):=\bigl(P(t_j)h(t_j)\bigr)_{j=1}^M.\]
+We claim that $\ker\Phi=\{0\}$.
+Indeed, suppose $\Phi(h)=0$, and consider the vector polynomial $g(t):=P(t)h(t)\in H^\ell[t]$.
+Since $\deg P\le d$ and $\deg h\le M-d-1$, we have $\deg g\le M-1$, say $g(t)=\sum_{r=0}^{M-1}\eta_r t^r$ with $\eta_r\in H^\ell$.
+Because $g(t_j)=0$ for the $M$ distinct points $t_1,\ldots,t_M\in\C$, invertibility of the $M\times M$ scalar Vandermonde matrix $(t_j^r)_{1\le j\le M,\,0\le r\le M-1}$ forces $\eta_0=\cdots=\eta_{M-1}=0$, so $P(t)h(t)=0$ identically in $H^\ell[t]$.
+Expand $P(t)=\sum_{s=0}^d B_s(t-t_0)^s$ with $B_0=P(t_0)$.
+If $h\neq 0$, let $r_0$ be the smallest index with $\xi_{r_0}\neq 0$; then the coefficient of $(t-t_0)^{r_0}$ in $P(t)h(t)$ is $P(t_0)\xi_{r_0}=0$, contradicting $\xi_{r_0}\in p_0 H^k\setminus\{0\}$.
+Thus $h=0$, proving $\ker\Phi=\{0\}$.
+
+By the polar decomposition of $\Phi$, the initial projection of $\Phi$ equals the orthogonal projection onto $\mathcal W$, and its final projection is dominated by the orthogonal projection onto $\bigoplus_{j=1}^M\overline{\im P(t_j)}$.
+Comparing von Neumann dimensions gives
+\[(M-d)\rk_G(P(t_0)) = \dim_G(\mathcal W) \le \sum_{j=1}^M\dim_G\bigl(\overline{\im P(t_j)}\bigr) = \sum_{j=1}^M\rk_G(P(t_j)).\]
+Taking the supremum over $t_0\in\C$ yields $(M-d)R\le\sum_{j=1}^M\rk_G(P(t_j))$, which rearranges to~\eqref{eq:vandermonde-bound}.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:char-deletion}]
+Let $K=[\,c_1s_1-d_1,\ldots,c_ks_k-d_k\,]\in M_{\ell,k}(\C G)$ be a matrix with $\rk_G(K)\notin\Z$ (such a $K$ exists by Theorem~\ref{thm:prescribed} in part~(1), and is given in part~(2)).
+Write $K_0:=[\,c_1s_1-d_1,\ldots,c_{k-1}s_{k-1}-d_{k-1}\,]\in M_{\ell,k-1}(\C G)$ for the first $k-1$ columns (with the convention $\rk_G(K_0)=0$ and $Q_0:=I_\ell$ when $k=1$).
+Let $P_0:=\pi_{\overline{\im K_0}}\in M_\ell(\cN(G))$ and $Q_0:=I_\ell-P_0\in M_\ell(\cN(G))$.
+For $t\in\C$, consider the degree-at-most-$1$ matrix polynomials
+\[P(t):=[\,K_0,\; t c_k s_k - d_k\,]\in M_{\ell,k}(\C G_0)[t],\qquad
+q(t):=Q_0(t c_k s_k - d_k)\in M_{\ell,1}(\cN(G_0))[t].\]
+By~\eqref{eq:rank-increment}, we have
+\begin{equation}
+\label{eq:pt-qt}
+\rk_G(P(t)) = \rk_G(K_0) + \rk_G(q(t))\qquad (t\in\C).
+\end{equation}
+
+Define the unitary diagonal operator $U_\chi\in\cB(\ell^2(G_0))$ by $U_\chi\delta_g:=\chi(g)\delta_g$ ($g\in G_0$).
+Then $U_\chi\delta_e=\delta_e$ and $U_\chi\lambda_g U_\chi^*=\chi(g)\lambda_g$ for all $g\in G_0$, so $\alpha_\chi(x):=U_\chi x U_\chi^*$ is a trace-preserving $*$-automorphism of $\cN(G_0)$ satisfying $\alpha_\chi(s_i)=s_i$ for $1\le i\le k-1$ and $\alpha_\chi(s_k)=\omega s_k$.
+Since $\rk_G(A)=\rk_{G_0}(A)$ for every matrix $A$ over $\cN(G_0)$ and entrywise application of $\alpha_\chi^m$ preserves $\rk_{G_0}$, we have
+\[\rk_G(P(\omega^m)) = \rk_{G_0}\bigl(\alpha_\chi^m(K)\bigr) = \rk_G(K)\qquad (m\in\Z).\]
+In view of~\eqref{eq:pt-qt}, this gives $\rk_G(q(\omega^m))=\rk_G(K)-\rk_G(K_0)$ for every $m\in\Z$.
+
+Now suppose that the shorter list $s_1,\ldots,s_{k-1}$ does not satisfy the equivalent conditions of Theorem~\ref{thm:prescribed} (for $k=1$, this holds automatically).
+By Remark~\ref{rem:arbitrary-rows}, every linear pencil on $s_1,\ldots,s_{k-1}$ of any row size has integer regular rank.
+In particular, $\rk_G(K_0)\in\Z$, and moreover both $\rk_G([K_0,-d_k])\in\Z$ and $\rk_G([K_0,c_k])\in\Z$: indeed, for any $\alpha\in\C^\ell$, if $\alpha=0$ then $\rk_G([K_0,0])=\rk_G(K_0)\in\Z$, while if $\alpha\neq 0$ then the column elimination in the proof of $(2)\Rightarrow(3)$ of Theorem~\ref{thm:prescribed} gives $\rk_G([K_0,\alpha])=\rk_G(K_0')+1\in\Z$ for a linear pencil $K_0'$ on $s_1,\ldots,s_{k-1}$ with $\ell-1$ rows (or $1\in\Z$ if $\ell=1$).
+
+Set $\delta:=\rk_G(K)-\rk_G(K_0)=\rk_G(q(1))$.
+Since $\rk_G(K_0)\in\Z$, $\rk_G(K)\notin\Z$, and $0\le\rk_G(q(1))\le 1$, we have $\delta\in(0,1)$ and $\delta=\rk_G(K)-\lfloor\rk_G(K)\rfloor$.
+Look at $\rk_G(q(0))=\rk_G([K_0,-d_k])-\rk_G(K_0)\in\Z\cap[0,1]=\{0,1\}$.
+If $\rk_G(q(0))=0$, then $Q_0 d_k=0$, so $q(1)=Q_0 c_k s_k$; because $s_k$ is invertible in $\cN(G)$, this implies
+\[\delta = \rk_G(Q_0 c_k s_k) = \rk_G(Q_0 c_k) = \rk_G([K_0,c_k]) - \rk_G(K_0)\in\Z,\]
+contradicting $\delta\in(0,1)$.
+Therefore $\rk_G(q(0))=1$, which forces $R_q:=\sup_{t\in\C}\rk_G(q(t))=1$.
+
+We can now conclude both parts directly from Lemma~\ref{lem:vandermonde} applied to $q(t)$ (with $d=1$ and $R_q=1$):
+\begin{enumerate}
+\item If $\omega$ has infinite order, then $\omega^0,\omega^1,\ldots,\omega^{M-1}$ are $M$ distinct points in $\C$ for every $M\ge 1$, so~\eqref{eq:vandermonde-bound} yields $M(1-\delta)\le 1$ for all $M\ge 1$, contradicting $\delta<1$.
+Hence our assumption that $s_1,\ldots,s_{k-1}$ fails Theorem~\ref{thm:prescribed} is impossible.
+In particular $k\ge 2$, and the shorter list $s_1,\ldots,s_{k-1}$ already satisfies the equivalent conditions of Theorem~\ref{thm:prescribed}.
+(If $\phi:G_0\longrightarrow\Z$ vanishes on $s_1,\ldots,s_{k-1}$ and satisfies $\phi(s_k)\neq 0$, then choosing $\theta\in\R\setminus 2\pi\Q$ and setting $\chi(g):=e^{i\theta\phi(g)}$ supplies a character $\chi:G_0\longrightarrow\T$ with $\omega=\chi(s_k)$ of infinite order.)
+\item If $\omega$ has finite order $n\ge 2$, then $1,\omega,\ldots,\omega^{n-1}$ are $n$ distinct points in $\C$ where $\rk_G(q(\omega^m))=\delta$.
+Applying~\eqref{eq:vandermonde-bound} with $d=1$, $M=n$, and $R_q=1$ gives $n(1-\delta)\le 1$, that is,
+\[\rk_G(K)-\lfloor\rk_G(K)\rfloor = \delta \ge 1-\frac{1}{n},\]
+and hence $\operatorname{dist}(\rk_G(K),\Z)=\min(\delta,1-\delta)\le 1-\delta\le 1/n$.
+\end{enumerate}
+\end{proof}
+
+\begin{remark}
+\label{rem:sharpness}
+The bound in Corollary~\ref{cor:char-deletion}(2) is sharp for every integer $n\ge 2$: for $G=\Z/n\Z=\langle s\rangle$, $k=1$, and $K=[s-1]\in M_{1,1}(\C G)$, the character $\chi(s)=e^{2\pi i/n}$ has order $n$ and $\rk_G(K)=1-1/n$.
+\end{remark}

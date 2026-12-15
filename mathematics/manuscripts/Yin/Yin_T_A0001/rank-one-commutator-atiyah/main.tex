@@ -1,0 +1,61 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{microtype}
+\usepackage{needspace}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+
+\newcommand{\C}{\mathbb C}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\T}{\mathbb T}
+\newcommand{\cB}{\mathcal B}
+\newcommand{\cF}{\mathcal F}
+\newcommand{\cN}{\mathcal N}
+\newcommand{\cR}{\mathcal R}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\Div}{\operatorname{Div}}
+\newcommand{\Reg}{\operatorname{Reg}}
+\newcommand{\GL}{\operatorname{GL}}
+\newcommand{\id}{\operatorname{id}}
+
+\title[The strong Atiyah conjecture via rank-one commutators]{The strong Atiyah conjecture via rank-one commutators}
+\date{\today}
+\subjclass[2020]{46L10, 16S34, 20C07, 47B47}
+\keywords{Strong Atiyah conjecture, group von Neumann algebra, affiliated operator, division closure, finite-rank commutator, linear matrix pencil}
+
+\begin{document}
+\begin{abstract}
+Let $G$ be a finitely generated discrete group with a fixed finite generating set $S\subseteq G$, let $H:=\ell^2(G)$, and let $\rho_g\in\cB(H)$ denote the right regular translation by $g\in G$.
+Consider the commutator map $\partial_S:\cF(H)^S\longrightarrow\cF(H)$ on finite-rank operators given by $\partial_S(T):=\sum_{g\in S}[\rho_g,T_g]$.
+We prove that the division closure $\Div_{L^0(\cN(G))}(\C G)$ inside the algebra $L^0(\cN(G))$ of operators affiliated with the group von Neumann algebra $\cN(G)$ is a division ring if and only if $\im(\partial_S)$ contains no operator of complex rank~$1$.
+In particular, for every finitely generated torsion-free group $G$, the complex strong Atiyah conjecture holds for $G$ if and only if no finite-rank commutator sum $\sum_{g\in S}[\rho_g,T_g]$ has complex rank~$1$.
+We further refine this correspondence to an arbitrary prescribed finite list $s_1,\ldots,s_k\in G$ with each $T_i$ of complex rank at most~$1$, proving equivalence with nonintegrality of the regular rank of a linear group-ring pencil $[c_1s_1-d_1,\ldots,c_ks_k-d_k]$ having at most $2k$ rows, and deduce a character-deletion criterion and quantitative integrality-gap bound for isolated labels.
+\end{abstract}
+\maketitle
+
+\input{sections/introduction}
+\input{sections/preliminaries}
+\input{sections/proof-main}
+\input{sections/prescribed-lists}
+
+\bibliographystyle{yin-amsalpha}
+\bibliography{references}
+\end{document}

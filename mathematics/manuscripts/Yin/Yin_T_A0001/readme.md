@@ -1,0 +1,33 @@
+---
+author: Yin
+---
+
+# Yin_T_A0001: Strong Atiyah Conjecture Manuscripts and Notes
+
+Primary Task: [Yin_T_A0001](../../../tasks/Yin_T_A0001_v1.md#contract).
+This project folder collects manuscripts and standalone notes associated with `Yin_T_A0001`.
+No main Task manuscript (`paper/`) has been started yet; the folder currently holds one standalone short research note.
+
+## Documents
+
+- **The strong Atiyah conjecture via rank-one commutators** (standalone note): [TeX entry](rank-one-commutator-atiyah/main.tex) and [source and build record](rank-one-commutator-atiyah/readme.md) in `rank-one-commutator-atiyah/`.
+
+## Writing Choices and Conventions
+
+The standalone note follows Yin's [author-wide writing policy](../../../../profiles/Yin/writing/readme.md), [free-probability writing policy](../../../../profiles/Yin/writing/free_probability.md), and [terminology and notation](../../../../profiles/Yin/terminology.md).
+The primary style model is `MSY23`, supplemented by `Yin20` and the [Yin_T_F0001 manuscript](../Yin_T_F0001/paper/main.tex), with completely self-contained exposition aimed at a general professional mathematician outside geometric group theory and operator algebras.
+The bibliography follows EMS entry structure, AMS alphabetic author--year labels, and LMS initials-before-surname formatting via `rank-one-commutator-atiyah/yin-amsalpha.bst` and the synchronized subset `rank-one-commutator-atiyah/references.bib` drawn from [references.bib](../../../literature/references.bib).
+
+## Mathematical Provenance
+
+| Note result (`rank-one-commutator-atiyah/`) | Backing local or external source | Scope and verification |
+| --- | --- | --- |
+| Lemma~\ref{lem:epic-regular}, Lemma~\ref{lem:atiyah-division}, and Lemma~\ref{lem:commutator-balancing} | [JZ19/Yin_U001](../../../audits/literature/JZ19/Yin_U001.md#epic-rank-linearization), [Yin_C_A0131_v1](../../../claims/Yin_C_A0131_v1.md#argument), `MSY23`, `Luc02` | Self-contained proofs of the epic property of $\operatorname{Reg}_U(\mathbb CG)$, the division-ring formulation of complex strong Atiyah via linear representations, and the finite-rank tensor-balancing identity. |
+| Theorem~\ref{thm:main} and Example~\ref{ex:torsion} | [Yin_C_A0157_v1](../../../claims/Yin_C_A0157_v1.md#statement), `Hun74` | Equivalence between $D$ being a division ring (and complex strong Atiyah for torsion-free finitely generated $G$) and the absence of complex-rank-$1$ operators in $\operatorname{im}(\partial_S)$, plus an explicit finite-order witness. |
+| Theorem~\ref{thm:prescribed}, Lemma~\ref{lem:vandermonde}, and Corollary~\ref{cor:char-deletion} | [Yin_C_A0167_v2](../../../claims/Yin_C_A0167_v2.md#statement), [Yin_C_A0022_v1](../../../claims/Yin_C_A0022_v1.md#simultaneous-generic-rank-and-degeneration) | Prescribed-list rank-$\le 1$ commutator sums vs.\ noninteger regular rank of linear group-ring pencils with $\le 2k$ rows, self-contained Vandermonde polynomial rank-drop bound, and character-deletion / quantitative $1/n$-gap corollary. |
+
+## Definition and Citation Check
+
+A whole-note definition, citation, cross-reference, and TeX syntax check of `rank-one-commutator-atiyah/main.tex` and all four section files was completed on 2026-12-15.
+All 39 labels and every `\ref`/`\eqref` resolve without duplicates or missing targets; all 7 citations match `rank-one-commutator-atiyah/references.bib` one-to-one with zero unused entries; all definitions are introduced before use without bracketed definition titles; all TeX and BibTeX sources are ASCII-clean and sentence-oriented.
+Local PDF compilation and layout inspection were not requested in this round and remain to be run when desired.

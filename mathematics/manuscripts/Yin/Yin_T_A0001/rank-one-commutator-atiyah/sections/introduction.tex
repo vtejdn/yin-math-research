@@ -1,0 +1,87 @@
+\section{Introduction}
+\label{sec:intro}
+
+Let $G$ be a discrete group, let $H:=\ell^2(G)$ be the complex Hilbert space with canonical orthonormal basis $(\delta_g)_{g\in G}$, and let $\lambda_g,\rho_g\in\cB(H)$ be the left and right regular translation operators defined by
+\[\lambda_g\delta_h:=\delta_{gh},\qquad \rho_g\delta_h:=\delta_{hg}\qquad (g,h\in G).\]
+The group von Neumann algebra $\cN(G)\subseteq\cB(H)$ is the weak-operator closure of the complex group algebra $\C G:=\operatorname{span}_{\C}\{\lambda_g : g\in G\}$, equipped with the faithful normal tracial state $\tau_G(x):=\langle\delta_e,x\delta_e\rangle$.
+Associated with $(\cN(G),\tau_G)$ is the unital $*$-algebra $U:=L^0(\cN(G))$ of closed densely defined operators on $H$ affiliated with $\cN(G)$ (see Section~\ref{sec:prelim} for complete definitions).
+For any finite rectangular matrix $A\in M_{m,n}(\C G)$, its regular rank is the normalized von Neumann dimension of its closed range:
+\[\rk_G(A):=\Tr_m\bigl(\pi_{\overline{\im A}}\bigr)\in [0,\min(m,n)],\]
+where $\pi_{\overline{\im A}}\in M_m(\cN(G))$ is the orthogonal projection onto $\overline{A(H^n)}\subseteq H^m$ and $\Tr_m:=\sum_{r=1}^m\tau_G$ is the unnormalized matrix trace.
+
+A discrete group $G$ satisfies the complex strong Atiyah conjecture (for torsion-free $G$) if $\rk_G(A)\in\Z$ for every finite matrix $A\in M_{m,n}(\C G)$ \cite{Lin93,Luc02,JZ19}.
+Equivalently, as we recall and prove self-containedly in Lemma~\ref{lem:atiyah-division}, $\rk_G(A)\in\Z$ for all finite matrices $A$ over $\C G$ if and only if the division closure $D:=\Div_U(\C G)$---the smallest unital subring of $U$ containing $\C G$ and closed under taking inverses of elements that are invertible in $U$---is a division ring.
+Note that either condition automatically forces $G$ to be torsion-free, because an element $g\in G\setminus\{e\}$ of finite order $n\ge 2$ gives a zero divisor $(1-g)(1+g+\cdots+g^{n-1})=0$ in $\C G\subseteq D$ and satisfies $\rk_G(1-g)=(n-1)/n\notin\Z$.
+
+The purpose of this note is to give a direct, purely operator-theoretic characterization of this division-ring and strong Atiyah property in terms of finite-rank commutators with the right regular action.
+Let $\cF(H)\subseteq\cB(H)$ denote the two-sided ideal of bounded finite-rank operators on $H$.
+For a fixed finite generating set $S\subseteq G$, define the $\C$-linear commutator map
+\begin{equation}
+\label{eq:commutator-map}
+\partial_S:\cF(H)^S\longrightarrow\cF(H),\qquad
+\partial_S\bigl((T_g)_{g\in S}\bigr):=\sum_{g\in S}[\rho_g,T_g],
+\end{equation}
+where $[X,Y]:=XY-YX$.
+Our main theorem shows that the strong Atiyah conjecture is completely detected by whether the image of $\partial_S$ avoids operators of complex rank~$1$.
+
+\begin{theorem}
+\label{thm:main}
+Let $G$ be a finitely generated discrete group and let $S\subseteq G$ be a fixed finite generating set.
+The following assertions are equivalent:
+\begin{enumerate}
+\item The division closure $D:=\Div_{L^0(\cN(G))}(\C G)$ is a division ring.
+\item Every finite matrix $A\in M_{m,n}(\C G)$ satisfies $\rk_G(A)\in\Z$.
+\item The image $\im(\partial_S)\subseteq\cF(H)$ contains no operator of complex rank~$1$.
+\end{enumerate}
+In particular, if $G$ is finitely generated and torsion-free, then $G$ satisfies the complex strong Atiyah conjecture if and only if there is no tuple $(T_g)_{g\in S}\in\cF(H)^S$ such that $\sum_{g\in S}[\rho_g,T_g]$ has complex rank~$1$.
+\end{theorem}
+
+The equivalence between~(1) and~(3) requires no torsion-free assumption on $G$ and depends only on one fixed generating set $S$.
+Its mechanism is remarkably direct once $\cF(H)$ is identified with $H\otimes_{\C}H\subseteq U\otimes_{\C}U$: the commutator $[\rho_g,\cdot]$ becomes the elementary balancing operator $\Psi_g(u\otimes v):=ug\otimes v-u\otimes gv$ on $U\otimes_{\C}U$.
+When $D$ is a division ring, the map $U\otimes_{\C}U\twoheadrightarrow U\otimes_D U$ kills $\im(\partial_S)$ while sending every nonzero pure tensor $\xi\otimes\eta$ to a nonzero element, ruling out rank-$1$ images.
+Conversely, when $D$ fails to be a division ring, the $*$-regular closure $R:=\Reg_U(\C G)$ contains a nontrivial orthogonal projection $p\in R\setminus\{0,1\}$.
+The epic property of $R$ over $\C G$ \cite{JZ19}---which we prove from scratch in Lemma~\ref{lem:epic-regular}---expresses $p\otimes_{\C}1-1\otimes_{\C}p$ in $\sum_{g\in S}\im(\Psi_g)$.
+Compressing on the left by $1-p$ and on the right by $p$, and clearing denominators by bounded invertible contractions in $\cN(G)$, produces an explicit tuple $T\in\cF(H)^S$ for which $\partial_S(T)$ has complex rank~$1$.
+
+\begin{remark}
+\label{rem:cs-contrast}
+The map $\partial_S$ in~\eqref{eq:commutator-map} admits an illuminating comparison with the noncommutative $L^2$-homology of Connes and Shlyakhtenko~\cite{CS05} and the microstates-free dimension invariant $\Delta$ studied in~\cite{MSY23}.
+In that setting, the vanishing of $\ker(\partial_S)$ on finite-rank tuples---meaning that $\partial_S(T)=0$ has no nontrivial solution $T\in\cF(H)^S$, i.e., avoiding rank-$0$ commutator sums---reflects the freeness or non-vanishing $L^2$-Betti behavior of the generating set (for instance, for a free group $F_d$ on $S$, one has $\Delta(S)=d$).
+By contrast, Theorem~\ref{thm:main} shows that avoiding rank-$1$ commutator sums in $\im(\partial_S)$ is equivalent to the strong Atiyah conjecture for~$G$.
+\end{remark}
+
+In Section~\ref{sec:prescribed}, we sharpen this correspondence from a generating set $S$ and arbitrary finite-rank operators $T_g\in\cF(H)$ to an arbitrary prescribed finite list $s_1,\ldots,s_k\in G$ (allowing repetitions) and operators $T_1,\ldots,T_k\in\cB(H)$ each of complex rank at most~$1$.
+Here the commutator condition turns out to be equivalent to a finite linear matrix-pencil problem over $\C G$ with at most $2k$ rows.
+
+\begin{theorem}
+\label{thm:prescribed}
+Let $G$ be an arbitrary discrete group and let $s_1,\ldots,s_k\in G$ be a finite list of elements (repetitions allowed, $k\ge 1$).
+The following assertions are equivalent:
+\begin{enumerate}
+\item There exist operators $T_1,\ldots,T_k\in\cB(H)$ of complex rank at most~$1$ such that $\sum_{i=1}^k[\rho_{s_i},T_i]$ has complex rank~$1$.
+\item There exist an integer $1\le\ell\le 2k$ and column vectors $c_1,\ldots,c_k,d_1,\ldots,d_k,\alpha\in\C^\ell$ such that the linear group-ring pencil
+\[K:=\bigl[\,c_1s_1-d_1,\;\ldots,\;c_ks_k-d_k\,\bigr]\in M_{\ell,k}(\C G)\]
+satisfies $0<\rk_G([K,\alpha])-\rk_G(K)<1$.
+\item There exist an integer $1\le\ell\le 2k$ and column vectors $c_1,\ldots,c_k,d_1,\ldots,d_k\in\C^\ell$ such that the matrix $K:=[\,c_1s_1-d_1,\ldots,c_ks_k-d_k\,]\in M_{\ell,k}(\C G)$ satisfies $\rk_G(K)\notin\Z$.
+\end{enumerate}
+\end{theorem}
+
+Combining Theorem~\ref{thm:prescribed} with a self-contained Vandermonde polynomial rank bound (Lemma~\ref{lem:vandermonde}), we obtain a character-deletion principle for isolated list entries.
+Write $\T:=\{z\in\C : |z|=1\}$ for the unit circle.
+
+\begin{corollary}
+\label{cor:char-deletion}
+Let $G$ be a discrete group, let $s_1,\ldots,s_k\in G$ ($k\ge 1$), and let $G_0:=\langle s_1,\ldots,s_k\rangle\le G$.
+Suppose that there exists a group homomorphism $\chi:G_0\longrightarrow\T$ satisfying $\chi(s_i)=1$ for all $1\le i\le k-1$ and $\chi(s_k)=\omega\neq 1$.
+\begin{enumerate}
+\item If $\omega$ has infinite order (in particular, if there is a homomorphism $\phi:G_0\longrightarrow\Z$ with $\phi(s_i)=0$ for $1\le i\le k-1$ and $\phi(s_k)\neq 0$), and if $s_1,\ldots,s_k$ satisfy the equivalent conditions of Theorem~\ref{thm:prescribed}, then $k\ge 2$ and the shorter list $s_1,\ldots,s_{k-1}$ already satisfies those equivalent conditions.
+\item If $\omega$ has finite order $n\ge 2$ and the shorter list $s_1,\ldots,s_{k-1}$ does not satisfy the conditions of Theorem~\ref{thm:prescribed} (for $k=1$, this hypothesis is vacuous), then every matrix $K=[\,c_1s_1-d_1,\ldots,c_ks_k-d_k\,]\in M_{\ell,k}(\C G)$ with $\rk_G(K)\notin\Z$ satisfies
+\[\rk_G(K)-\lfloor\rk_G(K)\rfloor\ge 1-\frac{1}{n},\]
+and in particular $\operatorname{dist}(\rk_G(K),\Z)\le 1/n$.
+\end{enumerate}
+\end{corollary}
+
+The note is organized as follows.
+Section~\ref{sec:prelim} assembles all necessary background on $L^0(\cN(G))$, regular rank, the division and $*$-regular closures, and the tensor realization of $\cF(H)$, with complete proofs of the epic property of $\Reg_U(\C G)$, the division-ring equivalence for strong Atiyah, and the commutator-balancing identity.
+Section~\ref{sec:proof-main} proves Theorem~\ref{thm:main} and illustrates it with an explicit torsion example.
+Section~\ref{sec:prescribed} proves Theorem~\ref{thm:prescribed}, Lemma~\ref{lem:vandermonde}, and Corollary~\ref{cor:char-deletion}.

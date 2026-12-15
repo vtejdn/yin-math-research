@@ -1,0 +1,73 @@
+\section{Proof of Theorem~\ref{thm:main}}
+\label{sec:proof-main}
+
+The equivalence between~(1) and~(2) in Theorem~\ref{thm:main} is Lemma~\ref{lem:atiyah-division}.
+We now prove the equivalence between~(1) and~(3).
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Assume first that $D:=\Div_U(\C G)$ is a division ring, and suppose for contradiction that there exists a tuple $T=(T_g)_{g\in S}\in\cF(H)^S$ such that $\partial_S(T)=\sum_{g\in S}[\rho_g,T_g]$ has complex rank~$1$.
+Using the isomorphism $\Theta:H\otimes_{\C} H\xrightarrow{\;\sim\;}\cF(H)$ from Section~\ref{subsec:tensors}, write $T_g=\Theta(t_g)$ with $t_g\in H\otimes_{\C} H$ for each $g\in S$, and write $\partial_S(T)=\Theta(\xi\otimes_{\C}\eta)$ with nonzero vectors $\xi,\eta\in H\setminus\{0\}$.
+By~\eqref{eq:commutator-psi} and injectivity of $\Theta$, we have
+\[\xi\otimes_{\C}\eta = \sum_{g\in S}\Psi_g(t_g)\qquad\text{in } H\otimes_{\C} H\subseteq U\otimes_{\C} U.\]
+Consider the canonical quotient map $q_D:U\otimes_{\C} U\twoheadrightarrow U\otimes_D U$, where $U$ is viewed as a right $D$-module and a left $D$-module via $\C G\subseteq D\subseteq U$.
+Since every $g\in S$ lies in $D$, we have $q_D(\Psi_g(u\otimes_{\C} v))=ug\otimes_D v - u\otimes_D gv = 0$ for all $u,v\in U$, and therefore
+\[\xi\otimes_D \eta = q_D(\xi\otimes_{\C}\eta) = \sum_{g\in S} q_D(\Psi_g(t_g)) = 0\qquad\text{in } U\otimes_D U.\]
+On the other hand, because $D$ is a division ring and $\xi,\eta$ are nonzero elements of $H\subseteq U$, every nonzero element of a vector space over a division ring extends to a basis \cite[Theorem~IV.2.4]{Hun74}.
+Extending $\{\xi\}$ to a right $D$-basis of $U$ and $\{\eta\}$ to a left $D$-basis of $U$ yields a right $D$-linear map $\phi:U\longrightarrow D$ with $\phi(\xi)=1$ and a left $D$-linear map $\psi:U\longrightarrow D$ with $\psi(\eta)=1$.
+The bilinear map $(u,v)\longmapsto\phi(u)\psi(v)$ from $U\times U$ to $D$ is $D$-balanced: for every $u,v\in U$ and $d\in D$,
+\[\phi(ud)\psi(v) = \bigl(\phi(u)d\bigr)\psi(v) = \phi(u)\bigl(d\psi(v)\bigr) = \phi(u)\psi(dv).\]
+By the universal property of $U\otimes_D U$, it induces an additive homomorphism $\Phi:U\otimes_D U\longrightarrow D$ satisfying $\Phi(u\otimes_D v)=\phi(u)\psi(v)$.
+Hence $\Phi(\xi\otimes_D\eta)=\phi(\xi)\psi(\eta)=1\neq 0$, contradicting $\xi\otimes_D\eta=0$.
+This proves~(1)$\Rightarrow$(3).
+
+Conversely, assume that $D$ is not a division ring.
+Then there exists a nonzero element $x\in D$ that is not invertible in $D$; by the definition of division closure, $x$ is not invertible in $U$.
+Since $D\subseteq R=\Reg_U(\C G)$, the orthogonal projection $p:=\pi_{\ker x}=1-x^{[-1]}x$ belongs to $R\subseteq\cN(G)$.
+Because $x\neq 0$ and $x$ is not invertible in $U$, we have $0<\rk_G(x)<1$, so $p\neq 0$ and $q:=1-p\neq 0$.
+
+By Lemma~\ref{lem:epic-regular}, we have $p\otimes_{\C G} 1 = 1\otimes_{\C G} p$ in $U\otimes_{\C G} U$, meaning that $p\otimes_{\C} 1 - 1\otimes_{\C} p\in\ker(U\otimes_{\C} U\twoheadrightarrow U\otimes_{\C G} U)$.
+By~\eqref{eq:kernel-tensor} in Lemma~\ref{lem:commutator-balancing}, there exist tensors $d_g\in U\otimes_{\C} U$ ($g\in S$) such that
+\begin{equation}
+\label{eq:proj-balancing}
+p\otimes_{\C} 1 - 1\otimes_{\C} p = \sum_{g\in S}\Psi_g(d_g)\qquad\text{in } U\otimes_{\C} U.
+\end{equation}
+Write each $d_g$ as a finite sum $d_g=\sum_{j=1}^{m_g} a_{g,j}\otimes_{\C} b_{g,j}$ with $a_{g,j},b_{g,j}\in U$.
+Using~\eqref{eq:denom-clear}, define the positive contractions
+\[c_L:=\Bigl(1+\sum_{g\in S}\sum_{j=1}^{m_g}(qa_{g,j})(qa_{g,j})^*\Bigr)^{-1/2}\in\cN(G),\qquad
+c_R:=\Bigl(1+\sum_{g\in S}\sum_{j=1}^{m_g}(b_{g,j}p)^*(b_{g,j}p)\Bigr)^{-1/2}\in\cN(G).\]
+Then $\ker c_L=\ker c_R=\{0\}$, and for every $g\in S$ and $1\le j\le m_g$, both $c_L q a_{g,j}$ and $b_{g,j} p c_R$ belong to $\cN(G)$.
+
+Now act on~\eqref{eq:proj-balancing} in the $U$-$U$-bimodule $U\otimes_{\C} U$ on the left by $-c_L q$ and on the right by $p c_R$.
+On the left-hand side, since $qp=0$ and $p^2=p$, we obtain
+\[(-c_L q)(p\otimes_{\C} 1 - 1\otimes_{\C} p)(p c_R) = -(c_L qp)\otimes_{\C} (p c_R) + (c_L q)\otimes_{\C} (p^2 c_R) = (c_L q)\otimes_{\C} (p c_R).\]
+On the right-hand side, because each $\Psi_g$ is a $U$-$U$-bimodule endomorphism of $U\otimes_{\C} U$, we obtain
+\[(c_L q)\otimes_{\C} (p c_R) = \sum_{g\in S}\Psi_g\bigl(t_g\bigr),\qquad
+t_g:=-\sum_{j=1}^{m_g}(c_L q a_{g,j})\otimes_{\C} (b_{g,j} p c_R).\]
+Every tensor factor on both sides lies in $\cN(G)\subseteq H=L^2(\cN(G))$.
+Because $H\otimes_{\C} H\hookrightarrow U\otimes_{\C} U$ is injective, this identity holds in $H\otimes_{\C} H$.
+Applying $\Theta:H\otimes_{\C} H\xrightarrow{\;\sim\;}\cF(H)$ and using~\eqref{eq:commutator-psi}, define the finite-rank operators
+\[T_g:=\Theta(t_g) = -\sum_{j=1}^{m_g}(c_L q a_{g,j})P_e(b_{g,j} p c_R)\in\cF(H)\qquad (g\in S).\]
+Then
+\[\partial_S(T) = \sum_{g\in S}[\rho_g,T_g] = \Theta\bigl((c_L q)\delta_e\otimes_{\C}(p c_R)\delta_e\bigr) = (c_L q)P_e(p c_R).\]
+Since $q\neq 0$ and $\ker c_L=\{0\}$, we have $c_L q\neq 0$, hence $(c_L q)\delta_e\neq 0$ in $H$.
+Similarly, since $p\neq 0$ and $\ker c_R=\{0\}$, we have $(p c_R)^*=c_R p\neq 0$, hence $p c_R\neq 0$ and $(p c_R)\delta_e\neq 0$ in $H$.
+Therefore $\partial_S(T)=(c_L q)P_e(p c_R)$ is a nonzero pure tensor image under $\Theta$ and thus has complex rank~$1$.
+This proves~(3)$\Rightarrow$(1) and completes the proof of Theorem~\ref{thm:main}.
+\end{proof}
+
+\begin{example}
+\label{ex:torsion}
+To illustrate Theorem~\ref{thm:main} explicitly when $G$ has torsion, suppose $g\in S$ has finite order $n\ge 2$.
+Set $p:=\frac{1}{n}\sum_{r=0}^{n-1} g^r\in\C G$, $q:=1-p$, and $x:=\frac{1}{n}\sum_{r=0}^{n-1} r g^r\in\C G$.
+Then $p$ is a nontrivial projection with $\tau_G(p)=1/n$, $gp=p$, and
+\[x(g-1) = \frac{1}{n}\Bigl(\sum_{r=0}^{n-1} r g^{r+1} - \sum_{r=0}^{n-1} r g^r\Bigr) = \frac{1}{n}\Bigl(n - \sum_{s=0}^{n-1} g^s\Bigr) = 1-p = q.\]
+Setting $T_g:=xP_e p\in\cF(H)$ (a single operator of complex rank~$1$) and $T_h:=0$ for all $h\in S\setminus\{g\}$, we obtain
+\[\partial_S(T) = [\rho_g,xP_e p] = (xg)P_e p - xP_e(gp) = x(g-1)P_e p = qP_e p,\]
+which has complex rank~$1$.
+\end{example}
+
+\begin{remark}
+\label{rem:torsion-free-remark}
+For a general discrete group $G$ with torsion, the strong Atiyah conjecture allows denominators dividing the orders of finite subgroups \cite{Luc02}, so $\rk_G(A)\in\Z$ fails for torsion elements even when the torsion version of the Atiyah conjecture holds.
+Theorem~\ref{thm:main} characterizes the integral-rank (division-ring) property, which for torsion-free finitely generated groups coincides with the complex strong Atiyah conjecture.
+\end{remark}
