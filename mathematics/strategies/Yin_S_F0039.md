@@ -74,8 +74,19 @@ This proves [probability and mean limits](../claims/Yin_C_F0406_v2.md#classes) f
 Average approximation to signed axes works for a block inequivalent to its signed transpose.
 For other arrays a [site relation between the two kernels](../claims/Yin_C_F0408_v1.md#statement) forces a coefficient identity in mean square.
 [A single diagonal unitary](../claims/Yin_C_F0406_v3.md#statement) must approximate the signed axes of every active color on a failing block, with compatible signs on its coefficients.
-The remaining case concerns defects from this approximation.
-The [doubling proposal](../ledger/Yin_L_F0080_v2.md#doubling) first tests diagonal defects, with a separate [area argument](../ledger/Yin_L_F0080_v2.md#area) for the probability rate.
+The [probability theorem for arbitrary directions](../claims/Yin_C_F0406_v4.md#statement) resolves the remaining phase defects under logarithmic diagonal negligibility in probability.
+It covers all fixed matrix polynomials and R1, with the expectation upgrades and the slow regularization conclusions at the indicated diagonal moment bound.
+The proof tests [constraints from incident edges](../claims/Yin_C_F0409_v1.md#statement) before using [disjoint groups of columns](../claims/Yin_C_F0414_v1.md#statement) and [one common channel map](../claims/Yin_C_F0415_v1.md#statement).
+Switching a matching gives [a common real shift](../claims/Yin_C_F0412_v1.md#statement).
+The [partial doubling](../claims/Yin_C_F0413_v1.md#statement) implements the [earlier proposal](../ledger/Yin_L_F0080_v2.md#doubling) with [translated exterior tests](../claims/Yin_C_F0411_v1.md#exterior) and [restoration at a common threshold](../claims/Yin_C_F0410_v1.md#threshold).
+
+For weaker diagonal assumptions [reserving rows before elimination](../claims/Yin_C_F0416_v1.md#choice) preserves independent edges and allows a correction of unrestricted norm.
+This gives the [affine probability and mean conclusions](../claims/Yin_C_F0403_v2.md#statement) with just truncated diagonal negligibility.
+For several channels a [rank-one spike on a skew pencil](../ledger/Yin_L_F0080_v3.md#skew) can cancel the entire large singular contribution of the correction.
+Test the restored rows after adjoining the large singular directions as extra coordinates, and separate the determinant contribution of any remaining odd skew direction.
+For almost-sure convergence, the [adjugate and derivative obstruction](../ledger/Yin_L_F0080_v3.md#disk) shows why simultaneous tests on one disk need information about the principal matrix.
+The [count on successful injections](../ledger/Yin_L_F0080_v3.md#fibers) still needs a common family of constraints after reflection.
+The probability proof alone gives no summability when the number of useful changes per row tends to infinity arbitrarily slowly.
 
 For a fixed level, [sparse resampling](../claims/Yin_C_F0395_v1.md#proof) and [the inverse block estimate](../claims/Yin_C_F0396_v1.md#statement) give summable failures on the eligible dimensions under fixed laws.
 The proof uses a common bounded part of positive variance in every entry law.
