@@ -7,7 +7,7 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0007_v1](../tasks/Yin_T_A0007_v1.md#contract) | Determine whether Lück's determinant bound \(D(G)\) is preserved under central extensions with finite or locally finite center over residually finite or sofic quotients—testing in particular Burton--Juschenko's hyperlinear non-sofic dyadic de Cornulier--Thom group `BJ26`—and locate \(D(G)\) along the hyperlinear, linearly sofic, and weakly sofic hierarchy. |
+| [Yin_T_A0007_v2](../tasks/Yin_T_A0007_v2.md#contract) | Determine whether Lück's determinant bound \(D(G)\) holds or fails on explicit hyperlinear nonsofic central extensions with finite or locally finite abelian center over residually finite or sofic quotients—in particular [C467](../claims/Yin_C_A0467_v1.md#statement) and Burton–Juschenko's dyadic matrix extension `BJ26`—and locate \(D(G)\) along the hyperlinear, linearly sofic, and weakly sofic hierarchy. |
 
 ## Route
 
@@ -55,6 +55,7 @@ Keep the comparison with linear and weak soficity secondary until it furnishes a
 
 ## Scope after the determinant converse
 
-The [decision on A0007](../tasks/Yin_T_A0007_v1.md#decision-determinant-converse-fails) completes the original objective by [C495](../claims/Yin_C_A0495_v1.md#decision-reviewed-determinant-separation).
+The [decision on A0007 v1](../tasks/Yin_T_A0007_v1.md#decision-determinant-converse-fails) completes the original converse objective by [C495](../claims/Yin_C_A0495_v1.md#decision-reviewed-determinant-separation).
 The nonsofic quotient was selected from finite presentations.
 The proof does not identify it with the particular central extension studied here.
+The [upgraded contract](../tasks/Yin_T_A0007_v2.md#contract) retains this route to test \(D(G)\) directly on explicit hyperlinear nonsofic extensions.
