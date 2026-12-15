@@ -6,6 +6,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | Material | Title and scope |
 | --- | --- |
 | [HS07/Yin_U001](HS07/Yin_U001.md#hs07-u001) | Bounded triangular determinants and monic blocks in Proposition 2.24, and [affiliated fractions and multiplicativity](HS07/Yin_U001.md#affiliated-logarithms) in Lemmas 2.3–2.4 and Propositions 2.5–2.6. |
+| [BCH24/Yin_U001](BCH24/Yin_U001.md#bch24-u001) | Full arXiv v2 proof audit of Theorem 1.1 (Lindeberg's condition is necessary and sufficient for the a.s. circular law), verifying Sections 1–5 and Lemmas 1.2, 3.1–3.2, and 4.1–4.6 with external-input boundaries. |
 | [AK24/Yin source notes](AK24/readme.md) | Selected variance-profile spectrum and pseudospectrum statements; consecutive-limit scope. |
 | [Gal19/Yin source notes](Gal19/readme.md) | Selected Schur-complement passages, inspected revision and real-symmetric scope. |
 | [Sio58/Yin source notes](Sio58/readme.md) | Selected general-minimax passages as an optional contrast to ordered extrema. |
