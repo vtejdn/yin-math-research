@@ -8,7 +8,7 @@ Primary goal: [Yin_T_F0008](../../../tasks/Yin_T_F0008_v1.md#yin_t_f0008).
 The Hexagon manuscript, **A variational formula for affine semicircular determinants**, has its [TeX entry](hexagon/main.tex) and [build and writing record](hexagon/readme.md) in `hexagon/`.
 The document-local `.gitignore` keeps its generated `hexagon/main.pdf` tracked in Git.
 The [build record](hexagon/readme.md#latest-build) states the build status.
-The [new paper directory](paper/readme.md) is reserved for the next manuscript.
+The [focused paper manuscript](paper/readme.md), **A variational formula and attainment criterion for affine semicircular determinants**, has its [TeX entry](paper/main.tex) in `paper/` and centers on [Yin_C_F0126_v2](../../../claims/Yin_C_F0126_v2.md) and [Yin_C_F0127_v4](../../../claims/Yin_C_F0127_v4.md) with direct spectral consequences.
 Actual external citation uses and their source-evidence links are recorded in [citation.md](citation.md).
 
 The [Hexagon submission choices](conventions.md#hexagon-submission-choices) record the selected classifications, CC0 1.0 Universal license, and Yin's declarations about generation using OpenAI Astra and human checking and understanding.

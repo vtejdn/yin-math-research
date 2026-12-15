@@ -1,0 +1,191 @@
+\section{Attainment, critical points, and spectral consequences}\label{sec:attainment}
+
+In this section we prove Theorem~\ref{thm:attainment} and Corollary~\ref{cor:spectrum}, and we record brief remarks connecting our results to affiliated $L^2$-inverses, Brown-measure supports, and related variational formulas.
+
+\subsection{One-step trace argument at a critical point}
+Suppose $b>0$ is a critical point of the smooth function $\mathcal V$ on $\{b>0\}$.
+Abbreviate $H:=H_b=1_m+\eta(b)$, $Y:=Z_b=\mathcal T_b^{-1}(a_0)$, and $P:=H^{-1}-Yb^{-1}Y^*$.
+By \eqref{eq:inner-maximum} at $\varepsilon=1$,
+\[
+ \mathcal V(b)=\log\det H-\log\det b-m
+  +\max_{X\in M_m(\C)}\bigl\{2\operatorname{Re}\Tr_m(a_0^*X)-B_{1,b}(X)\bigr\}.
+\]
+Since the inner derivative in $X$ vanishes at $X=Y$, differentiating $\mathcal V$ in every selfadjoint matrix direction at fixed $Y$ yields the unregularized Euler--Lagrange equation (matching \eqref{eq:regularized-critical} without the $1_m$ term from $\Tr_m c$):
+\begin{equation}\label{eq:unregularized-critical}
+ b^{-1}=\eta^*(P)+b^{-1}Y^*HYb^{-1}.
+\end{equation}
+
+Define
+\[
+ U:=H^{1/2}Yb^{-1/2},\qquad
+ K:=1_m-U^*U,\qquad
+ W:=1_m-UU^*,\qquad
+ \Phi(x):=H^{-1/2}\eta(b^{1/2}xb^{1/2})H^{-1/2},
+\]
+for $x\in M_m(\C)$.
+Then $P=H^{-1/2}WH^{-1/2}$, conjugating \eqref{eq:unregularized-critical} by $b^{1/2}$ gives $K=\Phi^*(W)$, and since $H=1_m+\eta(b)\ge1_m$ we have $H^{-1}\ge\|H\|^{-1}1_m$ and therefore
+\[
+ \Phi(1_m)=H^{-1/2}\eta(b)H^{-1/2}=1_m-H^{-1}\le(1-\delta)1_m,
+ \qquad \delta:=\|H\|^{-1}\in(0,1].
+\]
+Let $e_+:=\mathbf{1}_{(0,\infty)}(K)$ and $e_-:=\mathbf{1}_{(0,\infty)}(-K)$ be the spectral projections of the selfadjoint matrix $K$ onto $(0,\infty)$ and $(-\infty,0)$, respectively.
+Then $(e_+-e_-)K=|K|$ and $-1_m\le e_+-e_-\le1_m$.
+Positivity of $\Phi$ gives
+\[
+ -(1-\delta)1_m\le-\Phi(1_m)\le\Phi(e_+-e_-)\le\Phi(1_m)\le(1-\delta)1_m,
+\]
+so $\|\Phi(e_+-e_-)\|\le1-\delta$.
+Writing $W=W_+-W_-$ with $W_\pm\ge0$ and $|W|=W_++W_-$, testing $K=\Phi^*(W)$ against $e_+-e_-$ yields
+\[
+ \Tr_m|K|
+   =\Tr_m\bigl((e_+-e_-)K\bigr)
+   =\Tr_m\bigl(\Phi(e_+-e_-)W\bigr)
+   \le\|\Phi(e_+-e_-)\|\Tr_m|W|
+   \le(1-\delta)\Tr_m|W|.
+\]
+Because $U$ is square, $U^*U$ and $UU^*$ have the same eigenvalues with multiplicities, so $K$ and $W$ are isospectral and $\Tr_m|W|=\Tr_m|K|$.
+Since $\delta>0$, the inequality $\Tr_m|K|\le(1-\delta)\Tr_m|K|$ forces $\Tr_m|K|=0$, hence $K=0$.
+Consequently $U$ is unitary, $W=0$, $P=0$, and $Y=H^{-1/2}Ub^{1/2}$ is invertible.
+Substituting $Y^*HY=b$ (equivalently $HYb^{-1}=Y^{-*}$, where $Y^{-*}:=(Y^*)^{-1}$) into the inner equation $HYb^{-1}+\rho(Y^*)=a_0$ yields the pair of matrix identities
+\begin{equation}\label{eq:boundary-identities}
+ b=Y^*(1_m+\eta(b))Y,\qquad
+ a_0=Y^{-*}+\rho(Y^*).
+\end{equation}
+
+\subsection{Explicit bounded inverse on the full Fock space}
+We now deduce from \eqref{eq:boundary-identities} that $S$ is boundedly invertible in $M_m(\M)$ and that $Y=E_m((S^*)^{-1})$ and $b=E_m((S^*S)^{-1})$.
+When $n=0$, $\eta=\rho=0$, so \eqref{eq:boundary-identities} reduces to $a_0=Y^{-*}$ and $b=Y^*Y$; this already implies that $S=a_0$ is invertible with $Y=(a_0^*)^{-1}$ and $b=(a_0^*a_0)^{-1}$.
+Assume henceforth that $n\ge1$.
+
+Set $x_j:=a_jY^*$ ($1\le j\le n$) and define the positive linear map $\Psi(x):=\sum_{j=1}^n x_jxx_j^*$ on $M_m(\C)$, whose Hilbert--Schmidt adjoint is $\Psi^*(x)=\sum_{j=1}^n x_j^*xx_j$.
+Multiplying the second identity of \eqref{eq:boundary-identities} on the right by $Y^*$ gives $a_0Y^*=1_m+\sum_{j=1}^n x_j^2$, while the first gives
+\[
+ \Psi(H)=\sum_{j=1}^n a_j(Y^*HY)a_j^*=\eta(b)=H-1_m.
+\]
+Since $1_m\le H\le\|H\|1_m$, setting $\theta:=1-\delta=1-\|H\|^{-1}\in[0,1)$ yields $\Psi(H)=H-1_m\le\theta H$.
+By positivity of $\Psi$ and induction on $k\ge0$ (with $0^0:=1$ when $\theta=0$), we obtain $0\le\Psi^k(H)\le\theta^kH$, and hence
+\begin{equation}\label{eq:fock-psi-decay}
+ 0\le\Psi^k(1_m)\le\Psi^k(H)\le\theta^kH
+ \qquad (k\ge0).
+\end{equation}
+Telescoping $1_m=H-\Psi(H)$ gives $\sum_{k=0}^N\Psi^k(1_m)=H-\Psi^{N+1}(H)\rightarrow H$ in norm as $N\rightarrow\infty$, so
+\begin{equation}\label{eq:fock-psi-sum}
+ \sum_{k=0}^\infty\Psi^k(1_m)=H.
+\end{equation}
+
+Let $\mathcal N:=W^*(s_1,\ldots,s_n)\subseteq\M$.
+Consider the full Fock space $\mathcal F:=\C\Omega\oplus\bigoplus_{k\ge1}(\C^n)^{\otimes k}$ with standard orthonormal basis $e_1,\ldots,e_n$ of $\C^n$, vacuum vector $\Omega$, and left creation operators $\ell_j\in\mathcal B(\mathcal F)$ acting by $\ell_j\Omega:=e_j$ and $\ell_j\xi:=e_j\otimes\xi$ on $(\C^n)^{\otimes k}$ ($k\ge1$), so that $\ell_j^*\ell_k=\delta_{jk}I$ and $\ell_j^*\Omega=0$.
+The operators $s_j^{\mathcal F}:=\ell_j+\ell_j^*$ have the joint free standard semicircular distribution of $s_1,\ldots,s_n$ in the vacuum state, and $\Omega$ is cyclic for $\mathcal N_{\mathcal F}:=W^*(s_1^{\mathcal F},\ldots,s_n^{\mathcal F})$ \cite[Section~2.1, pp.~3--5]{Miy22}.
+Since $\tau|_{\mathcal N}$ is faithful and normal, the map sending $p(s_1,\ldots,s_n)$ to $p(s_1^{\mathcal F},\ldots,s_n^{\mathcal F})\Omega$ extends to a unitary from $L^2(\mathcal N,\tau)$ onto $\mathcal F$, implementing a faithful normal $*$-isomorphism $\pi:\mathcal N\xrightarrow{\sim}\mathcal N_{\mathcal F}\subseteq\mathcal B(\mathcal F)$ satisfying $\pi(s_j)=\ell_j+\ell_j^*$ and $\tau(x)=\langle\Omega,\pi(x)\Omega\rangle$ for all $x\in\mathcal N$.
+
+Write $\pi_m:=\id_{M_m(\C)}\otimes\pi$, and define bounded operators on $\C^m\otimes\mathcal F$ by
+\[
+ A_{\rm ann}:=\sum_{j=1}^n x_j\otimes\ell_j^*,\qquad
+ A_{\rm cr}:=\sum_{j=1}^n x_j\otimes\ell_j,\qquad
+ F_1:=1_m\otimes I+A_{\rm ann},\qquad
+ F_2:=1_m\otimes I+A_{\rm cr}.
+\]
+Using $\ell_j^*\ell_k=\delta_{jk}I$ and $a_0Y^*=1_m+\sum_{j=1}^n x_j^2$, direct expansion produces the exact factorization
+\begin{equation}\label{eq:fock-factorization}
+ F_1F_2
+   =\Bigl(1_m+\sum_{j=1}^n x_j^2\Bigr)\otimes I
+    +\sum_{j=1}^n x_j\otimes(\ell_j^*+\ell_j)
+   =\pi_m(S)(Y^*\otimes I).
+\end{equation}
+Because $A_{\rm ann}^*=\sum_{j=1}^n x_j^*\otimes\ell_j$ and $A_{\rm cr}^*=\sum_{j=1}^n x_j^*\otimes\ell_j^*$, the isometry relations $\ell_i^*\ell_j=\delta_{ij}I$ give $A_{\rm ann}(x\otimes I)A_{\rm ann}^*=\Psi(x)\otimes I$ and $A_{\rm cr}^*(x\otimes I)A_{\rm cr}=\Psi^*(x)\otimes I$ for every $x\in M_m(\C)$.
+By induction on $k\ge0$,
+\begin{equation}\label{eq:fock-powers}
+ A_{\rm ann}^k(A_{\rm ann}^*)^k=\Psi^k(1_m)\otimes I,\qquad
+ (A_{\rm cr}^*)^kA_{\rm cr}^k=(\Psi^*)^k(1_m)\otimes I.
+\end{equation}
+Applying the $C^*$-norm identity to \eqref{eq:fock-powers} and using \eqref{eq:fock-psi-decay} gives $\|A_{\rm ann}^k\|^2=\|\Psi^k(1_m)\|\le\theta^k\|H\|$.
+Moreover, $(\Psi^*)^k(1_m)\ge0$, so its operator norm is bounded by its trace, and trace duality $(\Psi^*)^k=(\Psi^k)^*$ with \eqref{eq:fock-powers} and \eqref{eq:fock-psi-decay} yields
+\[
+ \|A_{\rm cr}^k\|^2
+   =\|(\Psi^*)^k(1_m)\|
+   \le\Tr_m\bigl((\Psi^*)^k(1_m)\bigr)
+   =\Tr_m\bigl(\Psi^k(1_m)\bigr)
+   \le\theta^k\Tr_m H.
+\]
+Hence $\|A_{\rm ann}^k\|\le\theta^{k/2}\|H\|^{1/2}$ and $\|A_{\rm cr}^k\|\le\theta^{k/2}(\Tr_m H)^{1/2}$ for all $k\ge0$.
+Because $\theta^{1/2}<1$, both series $\sum_{k=0}^\infty(-1)^kA_{\rm ann}^k$ and $\sum_{k=0}^\infty(-1)^kA_{\rm cr}^k$ converge absolutely in operator norm in $\mathcal B(\C^m\otimes\mathcal F)$.
+For either $B\in\{A_{\rm ann},A_{\rm cr}\}$, the partial sums $T_N:=\sum_{k=0}^N(-1)^kB^k$ satisfy $(1_m\otimes I+B)T_N=T_N(1_m\otimes I+B)=1_m\otimes I+(-1)^NB^{N+1}\rightarrow1_m\otimes I$ in norm, so $F_1$ and $F_2$ are invertible in $\mathcal B(\C^m\otimes\mathcal F)$ with absolutely norm-convergent inverses $F_1^{-1}=\sum_{k=0}^\infty(-1)^kA_{\rm ann}^k$ and $F_2^{-1}=\sum_{k=0}^\infty(-1)^kA_{\rm cr}^k$.
+
+By \eqref{eq:fock-factorization} and invertibility of $Y$, the operator $\pi_m(S)$ is invertible in $\mathcal B(\C^m\otimes\mathcal F)$ with
+\begin{equation}\label{eq:fock-inverse}
+ \pi_m(S)^{-1}=(Y^*\otimes I)F_2^{-1}F_1^{-1}.
+\end{equation}
+Since $M_m(\mathcal N_{\mathcal F})$ is a unital $C^*$-subalgebra of $\mathcal B(\C^m\otimes\mathcal F)$, it is inverse-closed there, so $\pi_m(S)^{-1}\in M_m(\mathcal N_{\mathcal F})$ and therefore $S^{-1}\in M_m(\mathcal N)\subseteq M_m(\M)$.
+
+Next, $\langle u,E_m(X)v\rangle=\langle u\otimes\Omega,\pi_m(X)(v\otimes\Omega)\rangle$ for all $X\in M_m(\mathcal N)$ and $u,v\in\C^m$.
+Because $\ell_j^*\Omega=0$, we have $F_1^{-1}(v\otimes\Omega)=v\otimes\Omega$, while every $k\ge1$ summand of $F_2^{-1}(v\otimes\Omega)$ lies in $\C^m\otimes(\C^n)^{\otimes k}$ and is orthogonal to $\C^m\otimes\Omega$.
+Thus \eqref{eq:fock-inverse} gives $\langle u,E_m(S^{-1})v\rangle=\langle u,Y^*v\rangle$, so $Y=E_m((S^*)^{-1})$.
+Taking adjoints in \eqref{eq:fock-inverse} yields $\pi_m((S^*)^{-1})=(F_1^{-1})^*(F_2^{-1})^*(Y\otimes I)$.
+Here $(F_2^{-1})^*(Yv\otimes\Omega)=Yv\otimes\Omega$ because $A_{\rm cr}^*=\sum_{j=1}^n x_j^*\otimes\ell_j^*$ annihilates $\C^m\otimes\Omega$, so the norm-convergent expansion of $(F_1^{-1})^*$ gives
+\[
+ \pi_m((S^*)^{-1})(v\otimes\Omega)
+   =\sum_{k=0}^\infty(-1)^k(A_{\rm ann}^*)^k(Yv\otimes\Omega).
+\]
+Since $A_{\rm ann}^*=\sum_{j=1}^n x_j^*\otimes\ell_j$ raises the tensor degree by one, the $k$-th summand lies in $\C^m\otimes(\C^n)^{\otimes k}$ (with $(\C^n)^{\otimes0}:=\C\Omega$), and these subspaces are pairwise orthogonal for distinct $k\ge0$.
+Using $(S^*S)^{-1}=((S^*)^{-1})^*(S^*)^{-1}$, norm convergence, orthogonality of the tensor levels, \eqref{eq:fock-powers}, \eqref{eq:fock-psi-sum}, and \eqref{eq:boundary-identities}, we obtain
+\[
+ \begin{split}
+ \langle u,E_m((S^*S)^{-1})v\rangle
+   &=\langle\pi_m((S^*)^{-1})(u\otimes\Omega),\,\pi_m((S^*)^{-1})(v\otimes\Omega)\rangle\\
+   &=\sum_{k=0}^\infty
+     \langle(A_{\rm ann}^*)^k(Yu\otimes\Omega),\,(A_{\rm ann}^*)^k(Yv\otimes\Omega)\rangle\\
+   &=\sum_{k=0}^\infty
+     \langle Yu\otimes\Omega,\,A_{\rm ann}^k(A_{\rm ann}^*)^k(Yv\otimes\Omega)\rangle\\
+   &=\Bigl\langle u,\,Y^*\Bigl(\sum_{k=0}^\infty\Psi^k(1_m)\Bigr)Yv\Bigr\rangle
+    =\langle u,Y^*HYv\rangle
+    =\langle u,bv\rangle.
+ \end{split}
+\]
+Therefore every critical point $b>0$ of $\mathcal V$ forces $S$ to be boundedly invertible in $M_m(\M)$ and uniquely satisfies $b=E_m((S^*S)^{-1})$ and $Z_b=E_m((S^*)^{-1})$.
+
+\begin{proof}[Completion of the proof of Theorem~\ref{thm:attainment}]
+Because the objective inside the infimum of \eqref{eq:main-determinant} is $\exp((\mathcal V(b)+m)/(2m))$, it has the same minimizers and critical points as $\mathcal V$ on the open cone $\{b>0\}$.
+Hence $\text{(i)}\Rightarrow\text{(ii)}$ holds because every interior minimizer of the smooth function $\mathcal V$ is a critical point.
+The preceding subsections prove $\text{(ii)}\Rightarrow\text{(iii)}$ together with the unique formulas \eqref{eq:main-optimizer} for every critical point.
+Finally, $\text{(iii)}\Rightarrow\text{(i)}$ was proved in \eqref{eq:bounded-limit} of Section~\ref{subsec:removal-and-recovery}.
+\end{proof}
+
+\subsection{Spectral consequences and remarks}\label{subsec:spectral-remarks}
+We first prove Corollary~\ref{cor:spectrum}, then collect three brief remarks placing Theorems~\ref{thm:determinant} and~\ref{thm:attainment} alongside recent literature.
+
+\begin{proof}[Proof of Corollary~\ref{cor:spectrum}]
+Parts~(i) and~(ii) follow immediately by applying Theorems~\ref{thm:determinant} and~\ref{thm:attainment} to the shifted pencil $S_z=a_z+\sum_{j=1}^n a_j\otimes s_j$, whose maps $\eta$ and $\rho$ are independent of $z$.
+For Part~(iii), nonnegativity of the quadratic term in \eqref{eq:inner-maximum} (at $\varepsilon=1$) gives $\operatorname{Re}\Tr_m(a_z^*Z_b(z))\ge0$ for every $b>0$ and $z\in\C$.
+Consequently, by \eqref{eq:main-determinant} and \eqref{eq:capacity-reduction},
+\[
+ \Delta(T-z1_m)
+ \ge e^{-1/2}\inf_{b>0}\left[\frac{\det(1_m+\eta(b))}{\det b}\right]^{1/(2m)}
+ =e^{-1/2}\Cap(\eta)^{1/(2m)}.
+\]
+When $\Cap(\eta)>0$, this gives the uniform lower bound $u(z)\ge-\frac12+\frac1{2m}\log\Cap(\eta)>-\infty$ for all $z\in\C$.
+Because $\mu_T$ is compactly supported, the positive part of $\log|z-w|$ is bounded on $\supp\mu_T$, so an atom of $\mu_T$ at $z$ would force $u(z)=\int_{\C}\log|z-w|\dd\mu_T(w)=-\infty$; hence $\mu_T$ has no atoms.
+\end{proof}
+
+\begin{remark}[Affiliated $L^2$-inverses and divergence of regularized minimizers]\label{rem:l2-and-divergence}
+For the shifted pencil $S_z=T-z1_m$, the canonical regularized minimizers $b_\varepsilon(z)=E_m((S_z^*S_z+\varepsilon^21_m)^{-1})$ in \eqref{eq:scaled-optimizer} satisfy
+\[
+ \tr_m b_\varepsilon(z)
+ =\varphi_m((S_z^*S_z+\varepsilon^21_m)^{-1})
+ =\int_{[0,\infty)}\frac{1}{t^2+\varepsilon^2}\dd\mu_{|S_z|}(t),
+\]
+which increases monotonically as $\varepsilon\downarrow0$ to $\int_{[0,\infty)}t^{-2}\dd\mu_{|S_z|}(t)\in(0,\infty]$.
+Thus $b_\varepsilon(z)$ remains bounded as $\varepsilon\downarrow0$ if and only if $S_z$ admits an affiliated inverse $S_z^{-1}\in L^2(M_m(\M),\varphi_m)$.
+For scalar noncommutative rational functions and polynomials in free standard semicircular operators, Miyagawa \cite[Theorem~1.1 and Corollary~1.2]{Miy26} proves that existence of an $L^2$-integrable affiliated inverse is equivalent to bounded invertibility; in that scalar case, $z\in\spec(T)$ is equivalently detected by $\|b_\varepsilon(z)\|\rightarrow\infty$ as $\varepsilon\downarrow0$.
+We do not use \cite{Miy26} in any proof of this paper.
+\end{remark}
+
+\begin{remark}[Operator spectrum versus Brown-measure support]\label{rem:brown-support}
+In Corollary~\ref{cor:spectrum}, Part~(ii) detects the full operator spectrum $\spec(T)$, whereas the Brown measure $\mu_T$ in general satisfies only $\supp\mu_T\subseteq\spec(T)$.
+For scalar noncommutative polynomials $P$ in free standard semicircular variables, the equality $\supp\mu_{P(s)}=\spec(P(s))$ is proved in \cite[Theorem~1.3]{CKMYZ26} via a harmonicity-to-invertibility rigidity theorem for holomorphic irreducible linear pencils \cite[Theorem~5.2]{CKMYZ26} (and \cite[Lemma~5.8]{CKMYZ26} independently records the regularized Dyson primitive \eqref{eq:regularized-primitive}).
+Our Corollary~\ref{cor:spectrum} does not assume or rely on $\supp\mu_T=\spec(T)$.
+\end{remark}
+
+\begin{remark}[Comparison with Hilbert--Schmidt-domain variational formulas]\label{rem:hs-comparison}
+For selfadjoint coefficient matrices $a_0,a_1,\ldots,a_n\in M_m(\C)$, Speicher's blog post \cite{Spe26} displayed a variational expression minimizing over a Hilbert--Schmidt-constrained cone in $\{c>0:\mathcal C_c-\eta\ge0\}$ (where $\mathcal C_c(x):=cxc$), and Kargin \cite[Theorems~1.1 and~1.4 and Corollary~1.5]{Kar26} independently proved a geodesically convex variational formula of this type on the closed feasible set $\{c>0:\mathcal C_c-\eta\ge0\}$, also deriving the selfadjoint case of \eqref{eq:main-determinant} from it in \cite[Section~8.2]{Kar26}.
+In contrast, Theorem~\ref{thm:determinant} treats arbitrary complex coefficient matrices directly on the unrestricted positive definite cone $\{b>0\}$ without geodesic convexity or Hilbert--Schmidt domain restrictions, and Theorem~\ref{thm:attainment} characterizes exact attainment of the infimum by bounded invertibility of $S$.
+\end{remark}

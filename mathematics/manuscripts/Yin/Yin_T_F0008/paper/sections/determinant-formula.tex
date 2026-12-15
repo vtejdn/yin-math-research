@@ -1,0 +1,248 @@
+\section{Proof of the variational determinant formula}\label{sec:determinant-formula}
+
+We retain the notation of Theorem~\ref{thm:determinant} and the block covariance in \eqref{eq:full-covariance}.
+Throughout this section, all finite-matrix traces are unnormalized, and adjoints of maps on $M_m(\C)$ are taken with respect to the Hilbert--Schmidt inner product $\langle x,y\rangle=\Tr_m(x^*y)$ unless stated otherwise.
+
+\subsection{A coercive regularization}
+Fix $\varepsilon>0$.
+Our first objective is to prove $\min_{c>0}\mathcal F_\varepsilon(c)=2m\log\Delta_\varepsilon(S)$ for the regularized functional $\mathcal F_\varepsilon$ defined below.
+Using the scaled variable $c=\varepsilon^2b$ turns the coercivity penalty $\varepsilon^2\Tr_m b$ into $\Tr_m c$.
+
+For $c>0$, define
+\[
+ C:=\varepsilon^21_m+\eta(c)>0,\qquad
+ \mathcal L_{\varepsilon,c}(Y):=CYc^{-1}+\rho(Y^*),
+ \qquad Y\in M_m(\C).
+\]
+Equip the real vector space $M_m(\C)$ with the real inner product $\langle X,Y\rangle_{\R}:=\operatorname{Re}\Tr_m(X^*Y)$.
+With respect to $\langle\cdot,\cdot\rangle_{\R}$, the real-linear map $\mathcal L_{\varepsilon,c}$ is selfadjoint: for the first term, $\Tr_m(X^*CYc^{-1})=\overline{\Tr_m(Y^*CXc^{-1})}$, while for the second term, cyclicity of the trace gives $\operatorname{Re}\Tr_m(X^*a_jY^*a_j)=\operatorname{Re}\Tr_m(Y^*a_jX^*a_j)$.
+Its real quadratic form is
+\begin{equation}\label{eq:quadratic-form}
+ B_{\varepsilon,c}(Y):=\langle Y,\mathcal L_{\varepsilon,c}(Y)\rangle_{\R}
+  =\Tr_m(Y^*CYc^{-1})+\operatorname{Re}\Tr_m(Y^*\rho(Y^*)).
+\end{equation}
+For each $1\le j\le n$, set $D_j:=c^{-1/2}Y^*a_jc^{1/2}$.
+Applying the Hilbert--Schmidt Cauchy--Schwarz inequality to $D_j^*$ and $D_j$ and using trace cyclicity yields
+\[
+ |\Tr_m(Y^*a_jY^*a_j)|
+  =|\Tr_m(D_j^2)|
+  \le\Tr_m(D_j^*D_j)
+  =\Tr_m(Y^*a_jca_j^*Yc^{-1}).
+\]
+Summing over $1\le j\le n$ and using $C=\varepsilon^21_m+\eta(c)$ gives
+\begin{equation}\label{eq:quadratic-lower-bound}
+ B_{\varepsilon,c}(Y)\ge\varepsilon^2\Tr_m(Y^*Yc^{-1})>0
+ \qquad (Y\ne0),
+\end{equation}
+which holds also when $n=0$ since then $\eta=\rho=0$ and $C=\varepsilon^21_m$.
+Hence $\mathcal L_{\varepsilon,c}$ is strictly positive and invertible as a real-linear map on $M_m(\C)$.
+Its unique solution $Y_{\varepsilon,c}:=\mathcal L_{\varepsilon,c}^{-1}(a_0)$ depends smoothly on $c>0$.
+Specializing to $\varepsilon=1$ and $c=b$ establishes the invertibility of $\mathcal T_b$ as a real-linear map on $M_m(\C)$ asserted in Theorem~\ref{thm:determinant}.
+
+Define the smooth function $\mathcal F_\varepsilon$ on $\{c>0\}$ by
+\begin{equation}\label{eq:regularized-objective}
+ \mathcal F_\varepsilon(c):=\log\det C-\log\det c
+       +\Tr_m c-m+\operatorname{Re}\Tr_m(a_0^*Y_{\varepsilon,c}).
+\end{equation}
+Completing the square in the real inner product $\langle\cdot,\cdot\rangle_{\R}$ shows that
+\begin{equation}\label{eq:inner-maximum}
+ \operatorname{Re}\Tr_m(a_0^*Y_{\varepsilon,c})
+ =\max_{Y\in M_m(\C)}\bigl\{2\operatorname{Re}\Tr_m(a_0^*Y)-B_{\varepsilon,c}(Y)\bigr\}
+ \ge0,
+\end{equation}
+where the inequality follows by testing $Y=0$ and the maximum is attained uniquely at $Y=Y_{\varepsilon,c}$.
+Since $C\ge\varepsilon^21_m$, we obtain
+\[
+ \mathcal F_\varepsilon(c)\ge m\log\varepsilon^2+\Tr_m c-\log\det c-m.
+\]
+Because $t-\log t\rightarrow+\infty$ as $t\downarrow0$ or $t\rightarrow\infty$, every sublevel set of $\mathcal F_\varepsilon$ lies in a compact box $\{\alpha1_m\le c\le\beta1_m\}$ with $0<\alpha\le\beta<\infty$.
+By continuity, $\mathcal F_\varepsilon$ attains a global minimum on $\{c>0\}$.
+
+\subsection{Critical points and the resolvent solution}
+We next identify every critical point of $\mathcal F_\varepsilon$ through a real-valued Dyson action on $2m\times2m$ block matrices.
+Set $J_{2m}:=\operatorname{diag}(1_m,-1_m)$ and consider the real subspace
+\[
+ \mathcal S:=\{\mathscr R\in M_{2m}(\C):J_{2m}\mathscr R^*J_{2m}=-\mathscr R\}.
+\]
+Writing $\mathscr R$ in $m\times m$ blocks shows that $\mathcal S$ consists precisely of the matrices
+\begin{equation}\label{eq:physical-block}
+ \mathscr R_\varepsilon(P,Y,c)
+   :=\begin{pmatrix}i\varepsilon P&Y\\Y^*&ic/\varepsilon\end{pmatrix},
+ \qquad P=P^*,\quad c=c^*,\quad Y\in M_m(\C).
+\end{equation}
+Note that $\mathcal S$ is closed under taking adjoints, since taking adjoints in $J_{2m}X^*J_{2m}=-X$ gives $J_{2m}(X^*)^*J_{2m}=-X^*$.
+
+Let $\mathcal U_\varepsilon\subset\mathcal S$ be the open subset defined by $c>0$ and $M:=P+Yc^{-1}Y^*>0$.
+The map $\Phi_\varepsilon:\{M>0\}\times M_m(\C)\times\{c>0\}\to\mathcal U_\varepsilon$ defined by $\Phi_\varepsilon(M,Y,c):=\mathscr R_\varepsilon(M-Yc^{-1}Y^*,Y,c)$ is a smooth diffeomorphism onto $\mathcal U_\varepsilon$, with inverse $\mathscr R_\varepsilon(P,Y,c)\mapsto(P+Yc^{-1}Y^*,Y,c)$.
+For $\mathscr R=\Phi_\varepsilon(M,Y,c)\in\mathcal U_\varepsilon$, the Schur complement of the $(2,2)$-block $ic/\varepsilon$ is $i\varepsilon P-Y(ic/\varepsilon)^{-1}Y^*=i\varepsilon M$, so $\det\mathscr R=(-1)^m\det M\det c\ne0$.
+Thus every $\mathscr R\in\mathcal U_\varepsilon$ is invertible and satisfies $-\log|\det\mathscr R|=-\log\det M-\log\det c$.
+
+Define the real Dyson action $\Psi_\varepsilon:\mathcal U_\varepsilon\to\R$ by
+\begin{equation}\label{eq:chiral-dyson-action}
+ \Psi_\varepsilon(\mathscr R)
+   :=-\log|\det\mathscr R|
+     -\tfrac12\operatorname{Re}\Tr_{2m}(\Theta(\mathscr R)\mathscr R)
+     +\operatorname{Re}\Tr_{2m}((A-i\varepsilon1_{2m})\mathscr R)
+     -2m.
+\end{equation}
+Direct block multiplication using \eqref{eq:full-covariance} yields
+\[
+ \operatorname{Re}\Tr_{2m}((A-i\varepsilon1_{2m})\mathscr R)
+   =2\operatorname{Re}\Tr_m(a_0^*Y)+\varepsilon^2\Tr_m P+\Tr_m c
+\]
+and
+\[
+ \tfrac12\operatorname{Re}\Tr_{2m}(\Theta(\mathscr R)\mathscr R)
+   =-\Tr_m(P\eta(c))+\operatorname{Re}\Tr_m(Y^*\rho(Y^*)).
+\]
+Grouping the $P$-terms into $\Tr_m(PC)$ and substituting $P=M-Yc^{-1}Y^*$ transforms $\widetilde\Psi_\varepsilon(M,Y,c):=\Psi_\varepsilon(\Phi_\varepsilon(M,Y,c))$ into the decoupled sum
+\begin{equation}\label{eq:decoupled-action}
+ \begin{split}
+ \widetilde\Psi_\varepsilon(M,Y,c)
+   ={}&(-\log\det M+\Tr_m(MC)-m)\\
+      &+(-\log\det c+\Tr_m c-m)\\
+      &+(2\operatorname{Re}\Tr_m(a_0^*Y)-B_{\varepsilon,c}(Y)).
+ \end{split}
+\end{equation}
+For fixed $c>0$, the variables $M>0$ and $Y\in M_m(\C)$ appear in separate summands.
+Writing $X:=C^{1/2}MC^{1/2}>0$ gives $-\log\det M+\Tr_m(MC)-m=\log\det C+(-\log\det X+\Tr_m X-m)\ge\log\det C$ by the scalar inequality $\lambda-1-\log\lambda\ge0$ applied to the eigenvalues of $X$, with unique minimizer $M=C^{-1}$.
+By \eqref{eq:inner-maximum}, the unique maximizer over $Y$ is $Y=Y_{\varepsilon,c}$ with value $\operatorname{Re}\Tr_m(a_0^*Y_{\varepsilon,c})$.
+Therefore, for every $c>0$,
+\begin{equation}\label{eq:saddle-representation}
+ \mathcal F_\varepsilon(c)
+   =\min_{M>0}\max_{Y\in M_m(\C)}\widetilde\Psi_\varepsilon(M,Y,c)
+   =\widetilde\Psi_\varepsilon(C^{-1},Y_{\varepsilon,c},c).
+\end{equation}
+
+Now let $c>0$ be any critical point of $\mathcal F_\varepsilon$, and set $Y:=Y_{\varepsilon,c}$,
+\begin{equation}\label{eq:auxiliary-P}
+ P:=C^{-1}-Yc^{-1}Y^*,
+\end{equation}
+and $\mathscr R:=\Phi_\varepsilon(C^{-1},Y,c)=\mathscr R_\varepsilon(P,Y,c)\in\mathcal U_\varepsilon$.
+At $(C^{-1},Y,c)$, the partial derivatives $\partial_M\widetilde\Psi_\varepsilon$ and $\partial_Y\widetilde\Psi_\varepsilon$ vanish by interior extremality, and differentiating \eqref{eq:saddle-representation} by the chain rule gives $\partial_c\widetilde\Psi_\varepsilon=0$.
+Because $\Phi_\varepsilon$ is a diffeomorphism onto the open subset $\mathcal U_\varepsilon\subset\mathcal S$, it follows that $d\Psi_\varepsilon(\mathscr R)[\delta\mathscr R]=0$ for every $\delta\mathscr R\in\mathcal S$.
+Differentiating \eqref{eq:chiral-dyson-action} along $\mathscr R+t\,\delta\mathscr R$ and using the bilinear trace symmetry $\Tr_{2m}(\Theta(X)Z)=\Tr_{2m}(X\Theta(Z))$ gives
+\[
+ 0=d\Psi_\varepsilon(\mathscr R)[\delta\mathscr R]
+  =\operatorname{Re}\Tr_{2m}(\mathscr G\,\delta\mathscr R),
+ \qquad
+ \mathscr G:=-\mathscr R^{-1}-\Theta(\mathscr R)+A-i\varepsilon1_{2m}.
+\]
+Every term of $\mathscr G$ belongs to $\mathcal S$: inverting $J_{2m}\mathscr R^*J_{2m}=-\mathscr R$ yields $J_{2m}(\mathscr R^{-1})^*J_{2m}=-\mathscr R^{-1}$; the identities $A^*=A$, $B_j^*=B_j$, $J_{2m}AJ_{2m}=-A$, and $J_{2m}B_jJ_{2m}=-B_j$ yield $J_{2m}A^*J_{2m}=-A$ and $J_{2m}\Theta(\mathscr R)^*J_{2m}=\sum_j(-B_j)(-\mathscr R)(-B_j)=-\Theta(\mathscr R)$; and $J_{2m}(-i\varepsilon1_{2m})^*J_{2m}=i\varepsilon1_{2m}$.
+Hence $\mathscr G\in\mathcal S$, and by adjoint closure of $\mathcal S$ also $\mathscr G^*\in\mathcal S$.
+Testing $\delta\mathscr R=\mathscr G^*$ yields $0=\operatorname{Re}\Tr_{2m}(\mathscr G\mathscr G^*)=\Tr_{2m}(\mathscr G\mathscr G^*)$, so $\mathscr G=0$, that is,
+\begin{equation}\label{eq:critical-dyson}
+ \mathscr R^{-1}=A-\Theta(\mathscr R)-i\varepsilon1_{2m}.
+\end{equation}
+
+We now show that $P>0$.
+Setting the $c$-variation $\partial_c\widetilde\Psi_\varepsilon=0$ of \eqref{eq:decoupled-action} to zero in every selfadjoint direction $k$ at fixed $(C^{-1},Y)$ gives
+\begin{equation}\label{eq:regularized-critical}
+ c^{-1}=1_m+\eta^*(P)+c^{-1}Y^*CYc^{-1}.
+\end{equation}
+Indeed, differentiating the $C$-dependent terms $\Tr_m(C^{-1}C)-\Tr_m(Y^*CYc^{-1})$ in direction $k$ gives $\Tr_m(P\eta(k))=\Tr_m(\eta^*(P)k)$, and differentiating $c^{-1}$ in $-\Tr_m(Y^*CYc^{-1})$ contributes $\Tr_m(c^{-1}Y^*CYc^{-1}k)$.
+Put
+\[
+ U:=C^{1/2}Yc^{-1/2},\qquad
+ \Phi(x):=C^{-1/2}\eta(c^{1/2}xc^{1/2})C^{-1/2},
+ \qquad x\in M_m(\C).
+\]
+Then $P=C^{-1/2}(1_m-UU^*)C^{-1/2}$, the linear map $\Phi$ is positive and satisfies
+\begin{equation}\label{eq:sign-fixed-point}
+ \Phi(1_m)=1_m-\varepsilon^2C^{-1}\le1_m,
+\end{equation}
+and conjugating \eqref{eq:regularized-critical} by $c^{1/2}$ gives $1_m-U^*U=c+\Phi^*(1_m-UU^*)$, or equivalently
+\[
+ U^*U-1_m=-c+\Phi^*(UU^*-1_m).
+\]
+Let $e:=\mathbf{1}_{[0,\infty)}(U^*U-1_m)$ be the spectral projection of the selfadjoint matrix $U^*U-1_m$ onto $[0,\infty)$, and write $X_+:=\tfrac12(|X|+X)$ for the positive part of a selfadjoint matrix $X$.
+Then $e(U^*U-1_m)=(U^*U-1_m)_+$, $UU^*-1_m\le(UU^*-1_m)_+$, and positivity of $\Phi$ together with $0\le e\le1_m$ and \eqref{eq:sign-fixed-point} gives $0\le\Phi(e)\le\Phi(1_m)\le1_m$.
+Multiplying the displayed identity by $e$ and taking the trace yields
+\[
+ \begin{split}
+ \Tr_m((U^*U-1_m)_+)
+   &=-\Tr_m(ec)+\Tr_m(\Phi(e)(UU^*-1_m))\\
+   &\le-\Tr_m(ec)+\Tr_m(\Phi(e)(UU^*-1_m)_+)\\
+   &\le-\Tr_m(ec)+\Tr_m((UU^*-1_m)_+).
+ \end{split}
+\]
+Because $U$ is square, $U^*U$ and $UU^*$ have the same eigenvalues with multiplicities, so $\Tr_m((U^*U-1_m)_+)=\Tr_m((UU^*-1_m)_+)$.
+Cancelling this finite nonnegative quantity gives $\Tr_m(c^{1/2}ec^{1/2})=\Tr_m(ec)\le0$, forcing $e=0$.
+Every eigenvalue of $U^*U-1_m$ is therefore strictly negative, so $U^*U<1_m$, hence $UU^*<1_m$ and $P>0$.
+
+Since $P>0$ and $c>0$, we have $\operatorname{Im}\mathscr R=\operatorname{diag}(\varepsilon P,c/\varepsilon)>0$.
+By \eqref{eq:critical-dyson}, $-\mathscr R$ solves the Dyson equation \eqref{eq:dyson-general} for $\mathscr H$ at $w=i\varepsilon$ with $\operatorname{Im}(-\mathscr R)<0$, so uniqueness of the resolvent solution forces $-\mathscr R=G_\varepsilon=E_{2m}((i\varepsilon1_{2m}-\mathscr H)^{-1})$, that is, $\mathscr R=E_{2m}((\mathscr H-i\varepsilon1_{2m})^{-1})$.
+Evaluating the block inverse of $\mathscr H-i\varepsilon1_{2m}=\left(\begin{smallmatrix}-i\varepsilon1_m&S\\S^*&-i\varepsilon1_m\end{smallmatrix}\right)$ gives
+\begin{equation}\label{eq:regularized-optimizer}
+ \begin{split}
+ P_\varepsilon&=E_m((SS^*+\varepsilon^21_m)^{-1}),\\
+ Y_\varepsilon&=E_m((SS^*+\varepsilon^21_m)^{-1}S),\\
+ c_\varepsilon&=\varepsilon^2E_m((S^*S+\varepsilon^21_m)^{-1}).
+ \end{split}
+\end{equation}
+Thus every critical point of $\mathcal F_\varepsilon$ equals $c_\varepsilon$.
+Since $\mathcal F_\varepsilon$ attains a global minimum, $c_\varepsilon$ is its unique minimizer and unique critical point.
+
+\subsection{Minimum value, removal of regularization, and centered recovery}\label{subsec:removal-and-recovery}
+Evaluate \eqref{eq:chiral-dyson-action} and \eqref{eq:critical-dyson} at the unique minimizer $\mathscr R=-G_\varepsilon$ determined by \eqref{eq:regularized-optimizer}.
+Multiplying \eqref{eq:critical-dyson} on the right by $\mathscr R$ and taking the real part of the trace gives
+\[
+ \operatorname{Re}\Tr_{2m}((A-i\varepsilon1_{2m})\mathscr R)-2m
+   =\operatorname{Re}\Tr_{2m}(\Theta(\mathscr R)\mathscr R).
+\]
+Substituting this into \eqref{eq:chiral-dyson-action} and applying \eqref{eq:saddle-representation} and \eqref{eq:regularized-primitive} immediately yields
+\begin{equation}\label{eq:regularized-minimum}
+ \begin{split}
+ \min_{c>0}\mathcal F_\varepsilon(c)
+   &=\mathcal F_\varepsilon(c_\varepsilon)
+    =\Psi_\varepsilon(\mathscr R)\\
+   &=-\log|\det\mathscr R|
+     +\tfrac12\operatorname{Re}\Tr_{2m}(\Theta(\mathscr R)\mathscr R)
+    =2m\log\Delta_\varepsilon(S).
+ \end{split}
+\end{equation}
+
+The rescaling $c=\varepsilon^2b$ is a bijection of $\{b>0\}$ onto $\{c>0\}$ under which $C=\varepsilon^2H_b$, $\mathcal L_{\varepsilon,c}=\mathcal T_b$, and $Y_{\varepsilon,c}=Z_b$.
+Thus \eqref{eq:regularized-minimum} becomes
+\begin{equation}\label{eq:scaled-minimum}
+ 2m\log\Delta_\varepsilon(S)
+      =\min_{b>0}\{\mathcal V(b)+\varepsilon^2\Tr_m b\},
+\end{equation}
+with unique minimizer
+\begin{equation}\label{eq:scaled-optimizer}
+ b_\varepsilon:=\varepsilon^{-2}c_\varepsilon=E_m((S^*S+\varepsilon^21_m)^{-1}).
+\end{equation}
+Let $\alpha:=\inf_{b>0}\mathcal V(b)\in[-\infty,\infty)$.
+For every $\varepsilon>0$, the right-hand side of \eqref{eq:scaled-minimum} is at least $\alpha$ since $\varepsilon^2\Tr_m b>0$.
+On the other hand, for each fixed $b>0$, it is at most $\mathcal V(b)+\varepsilon^2\Tr_m b$, so its upper limit as $\varepsilon\downarrow0$ is at most $\mathcal V(b)$; taking the infimum over $b>0$ shows that the right-hand side of \eqref{eq:scaled-minimum} converges to $\alpha$ as $\varepsilon\downarrow0$, including when $\alpha=-\infty$.
+Since $2m\log\Delta_\varepsilon(S)\downarrow2m\log\Delta(S)$, we conclude that $2m\log\Delta(S)=\inf_{b>0}\mathcal V(b)$, which proves \eqref{eq:main-log-determinant} and, upon exponentiating, \eqref{eq:main-determinant}.
+
+If $S$ has a bounded inverse in $M_m(\M)$, then $S^*S\ge\|S^{-1}\|^{-2}1_m>0$, so norm continuity of inversion gives
+\begin{equation}\label{eq:bounded-limit}
+ b_\varepsilon\rightarrow b_*:=E_m((S^*S)^{-1})>0,
+ \qquad
+ Z_{b_\varepsilon}=Y_\varepsilon\rightarrow E_m((S^*)^{-1})
+ \qquad (\varepsilon\downarrow0),
+\end{equation}
+with $\varepsilon^2\Tr_m b_\varepsilon\rightarrow0$.
+Passing to the limit in \eqref{eq:scaled-minimum} by continuity of $\mathcal V$ on $\{b>0\}$ gives $\mathcal V(b_*)=2m\log\Delta(S)$, so $b_*$ attains the infimum in \eqref{eq:main-log-determinant} and \eqref{eq:main-determinant}, and continuity of $b\mapsto\mathcal T_b^{-1}(a_0)$ yields $Z_{b_*}=E_m((S^*)^{-1})$.
+
+Finally, when $a_0=0$, uniqueness of the solution to $\mathcal T_b(Y)=0$ gives $Z_b=0$ identically for all $b>0$.
+For every $b>0$, $1_m+\eta(b)\ge\eta(b)\ge0$ implies $\det(1_m+\eta(b))\ge\det\eta(b)$, whence
+\[
+ \inf_{b>0}\frac{\det(1_m+\eta(b))}{\det b}\ge\Cap(\eta).
+\]
+Conversely, for any fixed $c>0$, substituting $b=tc$ and letting $t\rightarrow\infty$ gives
+\[
+ \frac{\det(1_m+\eta(tc))}{\det(tc)}
+   =\frac{\det(t^{-1}1_m+\eta(c))}{\det c}
+   \rightarrow\frac{\det\eta(c)}{\det c},
+\]
+including when $\eta(c)$ is singular (in which case both limits equal $0$).
+Taking the infimum over $c>0$ proves \eqref{eq:capacity-reduction}, and therefore \eqref{eq:main-determinant} directly recovers \eqref{eq:centered-capacity} at its full coefficient scope.
+This completes the proof of Theorem~\ref{thm:determinant}.
+
+\begin{remark}\label{rem:capacity-attainment}
+When $a_0=0$ and $\Cap(\eta)>0$, the homogeneous capacity infimum \eqref{eq:capacity-definition} can be attained (corresponding to exact operator scaling \cite[Theorem~4.7]{Gur04}), whereas the affine infimum \eqref{eq:main-determinant} is never attained whenever $0\in\spec(S)$, as shown by Theorem~\ref{thm:attainment}.
+Even for a single standard semicircular element $S=s$, where $\Cap(\eta)=1$ is attained at every scalar $b>0$, the affine quotient $(1+b)/b=1+b^{-1}$ approaches $1$ only as $b\rightarrow\infty$, reflecting $0\in[-2,2]=\spec(s)$.
+\end{remark}

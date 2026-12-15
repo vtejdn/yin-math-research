@@ -1,0 +1,180 @@
+\section{Introduction}\label{sec:introduction}
+
+The Fuglede--Kadison determinant extends the normalized absolute determinant of a finite matrix to bounded operators in a finite tracial von Neumann algebra \cite{FK52}.
+For a centered matrix-valued semicircular element, Mai and Speicher \cite[Theorem~1.2]{MS24} express this determinant through the capacity of a completely positive map determined by the coefficient matrices.
+Adding a deterministic matrix term alters the problem substantially: such affine pencils arise naturally when one shifts an operator $T$ to $T-z1_m$ to study its spectrum or Brown measure, and extending the centered determinant formula to arbitrary mean was highlighted as an open question in Speicher's public discussion \cite{Spe26}.
+
+In this paper we establish a variational formula for the Fuglede--Kadison determinant of an affine semicircular pencil with arbitrary complex matrix coefficients as an unrestricted infimum over positive definite matrices, and we characterize exact attainment of this infimum in terms of bounded invertibility of the pencil.
+
+\subsection{Setting and coefficient maps}
+Let $(\M,\tau)$ be a finite von Neumann algebra equipped with a faithful normal tracial state.
+Let $n\ge0$, and let $s_1,\ldots,s_n\in\M$ be freely independent standard semicircular elements, each having spectral density $(2\pi)^{-1}\sqrt{4-t^2}$ on $[-2,2]$ (allowing $n=0$ for the deterministic case).
+
+For $m\ge1$, write $\Tr_m$ for the unnormalized trace on $M_m(\C)$, $\tr_m:=\Tr_m/m$, $\varphi_m:=\tr_m\otimes\tau$, and $E_m:=\id_{M_m(\C)}\otimes\tau$.
+On $M_m(\C)$ we use the Hilbert--Schmidt inner product $\langle x,y\rangle:=\Tr_m(x^*y)$ and norm $\|x\|_{\rm HS}:=\Tr_m(x^*x)^{1/2}$.
+The notation $b>0$ means that $b\in M_m(\C)$ is positive definite, while $b\ge0$ means positive semidefinite.
+Following \cite[Section~2.2]{MS24}, we write $1_m$ for the identity matrix of size $m$.
+
+\begin{definition}\label{def:determinant-capacity}
+For $Y\in M_m(\M)$, let $\mu_{|Y|}$ denote the spectral probability measure of $|Y|:=(Y^*Y)^{1/2}$ under $\varphi_m$.
+The Fuglede--Kadison determinant of $Y$ is
+\begin{equation}\label{eq:fk-definition}
+ \Delta(Y):=\exp\left(\int_{[0,\infty)}\log t\dd\mu_{|Y|}(t)\right),
+ \qquad \log0=-\infty,\quad \exp(-\infty)=0.
+\end{equation}
+For $b\in M_m(\C)$, put $\Delta_m(b):=|\det b|^{1/m}$.
+For a completely positive map $\eta:M_m(\C)\to M_m(\C)$, its capacity is
+\begin{equation}\label{eq:capacity-definition}
+ \Cap(\eta):=\inf_{b>0}\frac{\det\eta(b)}{\det b}.
+\end{equation}
+\end{definition}
+These are the conventions of \cite[Definitions~1.1 and~2.1]{MS24}; see also \cite{FK52,Gur04}.
+Recall that a linear map on $M_m(\C)$ is completely positive if every matrix amplification preserves positivity, and maps of the form $b\mapsto\sum_j a_jba_j^*$ have this property \cite[Section~2.2]{MS24}.
+The quotient in \eqref{eq:capacity-definition} is the homogeneous form of the capacity defined over positive definite matrices of determinant one, which also connects this determinant problem to operator scaling, noncommutative rank, and geodesically convex optimization \cite[Sections~1.1--1.3]{GGOW20}, \cite[Section~1.1]{AZGL+18}.
+
+\begin{definition}\label{def:affine-pencil}
+For $n\ge0$ and $a_0,a_1,\ldots,a_n\in M_m(\C)$, an affine semicircular pencil is the operator
+\begin{equation}\label{eq:affine-pencil}
+ S:=a_0+\sum_{j=1}^n a_j\otimes s_j\in M_m(\M),
+\end{equation}
+where $a_0$ abbreviates $a_0\otimes1_{\M}$ (with the empty sum equal to $0$ when $n=0$).
+We use the same identification for other scalar matrices in $M_m(\C)$.
+Associated with the coefficients $a_1,\ldots,a_n$ are the complex-linear maps on $M_m(\C)$ defined by
+\begin{equation}\label{eq:coefficient-maps}
+ \eta(b):=\sum_{j=1}^n a_jba_j^*,\qquad
+ \rho(b):=\sum_{j=1}^n a_jba_j,
+ \qquad b\in M_m(\C).
+\end{equation}
+\end{definition}
+This terminology permits arbitrary nonselfadjoint coefficient matrices, matching the convention of \cite[p.~3]{MS24}, and the maps $\eta$ and $\rho$ follow the notation of \cite[Theorem~1.2 and Lemma~3.5(ii)]{MS24}.
+
+When $a_0=0$, the centered determinant formula of Mai and Speicher \cite[Theorem~1.2]{MS24} states that
+\begin{equation}\label{eq:centered-capacity}
+ \Delta\left(\sum_{j=1}^n a_j\otimes s_j\right)
+       =e^{-1/2}\Cap(\eta)^{1/(2m)}.
+\end{equation}
+Once $a_0$ is nonzero, however, $a_0$ and $\eta$ alone do not determine $\Delta(S)$.
+Indeed, let $s$ be standard semicircular and let $t>2$.
+The scalar pencils $t+s$ and $t+is$ share both $a_0=t$ and $\eta(b)=b$, yet
+\begin{equation}\label{eq:phase-obstruction}
+ \Delta(t+s)<t<\Delta(t+is),
+\end{equation}
+because strict concavity of the logarithm yields $\tau\log(t+s)<\log t$, whereas $\tfrac12\tau\log(t^2+s^2)>\log t$.
+Their maps $\rho$ are respectively $b\mapsto b$ and $b\mapsto-b$.
+The variational formula below retains $\rho$ directly alongside $\eta$.
+
+\subsection{Main results}
+For each positive definite matrix $b\in M_m(\C)$, define
+\begin{equation}\label{eq:inner-map}
+ H_b:=1_m+\eta(b),\qquad
+ \mathcal T_b(Y):=H_bYb^{-1}+\rho(Y^*),\quad Y\in M_m(\C).
+\end{equation}
+Viewed on the real vector space $M_m(\C)$, $\mathcal T_b$ is a real-linear map.
+Our first main theorem establishes its invertibility for every $b>0$ and expresses $\Delta(S)$ as an unrestricted infimum over the positive definite cone.
+
+% Provenance: Yin_C_F0126_v2 (chiral real Dyson-action, positive-part trace, and rescaling proof).
+\begin{theorem}\label{thm:determinant}
+Let $S$ be the affine semicircular pencil in Definition~\ref{def:affine-pencil}, with arbitrary complex coefficient matrices $a_0,a_1,\ldots,a_n\in M_m(\C)$.
+For every $b>0$, the map $\mathcal T_b$ in \eqref{eq:inner-map} is invertible as a real-linear map on $M_m(\C)$.
+Setting $Z_b:=\mathcal T_b^{-1}(a_0)$, one has
+\begin{equation}\label{eq:main-determinant}
+ \Delta(S)=e^{-1/2}\inf_{b>0}
+ \left[\frac{\det(1_m+\eta(b))}{\det b}\right]^{1/(2m)}
+ \exp\left[\frac1{2m}\operatorname{Re}\Tr_m(a_0^*Z_b)\right],
+\end{equation}
+where the infimum may vanish.
+Equivalently, with
+\begin{equation}\label{eq:main-action}
+ \mathcal V(b):=\log\det H_b-\log\det b-m
+                 +\operatorname{Re}\Tr_m(a_0^*Z_b),
+\end{equation}
+one has the extended-real identity
+\begin{equation}\label{eq:main-log-determinant}
+ \log\Delta(S)=\frac1{2m}\inf_{b>0}\mathcal V(b),
+\end{equation}
+where $-\infty$ corresponds to $\Delta(S)=0$.
+If $S$ is invertible as a bounded operator in $M_m(\M)$, then the infimum is attained at $b_*:=E_m((S^*S)^{-1})$.
+Moreover, when $a_0=0$, one has $Z_b=0$ for every $b>0$ and
+\begin{equation}\label{eq:capacity-reduction}
+ \inf_{b>0}\frac{\det(1_m+\eta(b))}{\det b}=\Cap(\eta),
+\end{equation}
+including singular outputs and zero capacity, so \eqref{eq:main-determinant} directly recovers \eqref{eq:centered-capacity}.
+\end{theorem}
+
+The quadratic term $\operatorname{Re}\Tr_m(a_0^*Z_b)$ in \eqref{eq:main-action} is always nonnegative, as it arises by maximizing a strictly concave real quadratic form over $Y\in M_m(\C)$ (see \eqref{eq:inner-maximum}).
+Every positive definite matrix $b>0$ is admissible in \eqref{eq:main-determinant}: there is no regularization parameter, no Hilbert--Schmidt feasibility constraint, and no Dyson equation imposed on the trial matrix.
+
+Our second main theorem shows that attainment of the infimum in Theorem~\ref{thm:determinant} is an exact criterion for bounded invertibility of $S$.
+
+% Provenance: Yin_C_F0127_v4 (one-step signed-projection trace and direct Fock-space power-decay factorization proof).
+\begin{theorem}\label{thm:attainment}
+Let $S$ be the affine semicircular pencil in Definition~\ref{def:affine-pencil}, and let $\mathcal V$ be the smooth function on $\{b>0\}$ defined in \eqref{eq:main-action}.
+The following conditions are equivalent:
+\begin{enumerate}
+\renewcommand{\labelenumi}{(\roman{enumi})}
+\item the infimum of $\mathcal V$ on $\{b>0\}$ (equivalently, the infimum in \eqref{eq:main-determinant}) is attained;
+\item $\mathcal V$ has a critical point in $\{b>0\}$;
+\item $S$ has a bounded inverse in $M_m(\M)$.
+\end{enumerate}
+When these conditions hold, the minimizer and critical point of $\mathcal V$ are unique and are given by
+\begin{equation}\label{eq:main-optimizer}
+ b_*=E_m((S^*S)^{-1}),\qquad Z_{b_*}=E_m((S^*)^{-1}).
+\end{equation}
+\end{theorem}
+Here a critical point means a positive definite matrix $b>0$ at which the first variation of $\mathcal V$ vanishes in every selfadjoint matrix direction.
+
+Applying Theorems~\ref{thm:determinant} and~\ref{thm:attainment} to spectral shifts $T-z1_m$ immediately yields a variational description of the logarithmic potential of the Brown measure $\mu_T$, an attainment characterization of the full operator spectrum $\spec(T):=\spec_{M_m(\M)}(T)$, and a uniform determinant lower bound.
+Recall that for $T\in M_m(\M)$, its Brown measure $\mu_T$ with respect to $\varphi_m$ is the unique compactly supported Borel probability measure on $\C$ whose logarithmic potential is $u(z):=\log\Delta(T-z1_m)=\int_{\C}\log|z-w|\dd\mu_T(w)$, and $\supp\mu_T\subseteq\spec(T)$ \cite[Chapter~11, Theorem~5, Definition~6 and (11.6)--(11.8)]{MS17}.
+
+% Provenance: direct specialization of Yin_C_F0126_v2, Yin_C_F0127_v4, and the nonnegativity of the quadratic term (Yin_C_F0172, Section 1).
+\begin{corollary}\label{cor:spectrum}
+Let $T:=a_0+\sum_{j=1}^n a_j\otimes s_j\in M_m(\M)$ be an affine semicircular pencil as in Definition~\ref{def:affine-pencil}, and for $z\in\C$ put $S_z:=T-z1_m$, $a_z:=a_0-z1_m$, $Z_b(z):=\mathcal T_b^{-1}(a_z)$, and
+\[
+ \mathcal V_z(b):=\log\det(1_m+\eta(b))-\log\det b-m
+                   +\operatorname{Re}\Tr_m(a_z^*Z_b(z)),
+ \qquad b>0.
+\]
+Then:
+\begin{enumerate}
+\renewcommand{\labelenumi}{(\roman{enumi})}
+\item for every $z\in\C$, the logarithmic potential of $\mu_T$ is
+\[
+ u(z)=\log\Delta(T-z1_m)=\frac1{2m}\inf_{b>0}\mathcal V_z(b);
+\]
+\item for every $z\in\C$,
+\[
+ z\notin\spec(T)
+ \quad\Longleftrightarrow\quad
+ \mathcal V_z\text{ has a critical point}
+ \quad\Longleftrightarrow\quad
+ \inf_{b>0}\mathcal V_z(b)\text{ is attained},
+\]
+and at every $z\notin\spec(T)$ the unique minimizer is $b_z=E_m((S_z^*S_z)^{-1})$;
+\item for every $z\in\C$,
+\[
+ \Delta(T-z1_m)\ge e^{-1/2}\Cap(\eta)^{1/(2m)},
+\]
+and in particular $\mu_T$ has no atoms whenever $\Cap(\eta)>0$.
+\end{enumerate}
+\end{corollary}
+
+\subsection{Relation to recent work and proof overview}
+Mai and Speicher prove the centered identity \eqref{eq:centered-capacity} through operator scaling of the covariance map \cite[Sections~3.2--3.4]{MS24}.
+Our proof of Theorem~\ref{thm:determinant} instead proceeds through the Dyson equation of the selfadjoint hermitization $\mathscr H:=\left(\begin{smallmatrix}0&S\\S^*&0\end{smallmatrix}\right)$ and recovers the centered identity directly by \eqref{eq:capacity-reduction}.
+
+For selfadjoint coefficients, a different variational formula minimizing over a Hilbert--Schmidt-constrained positive cone $\{c>0:\mathcal C_c-\eta\ge0\}$ (where $\mathcal C_c(x):=cxc$) was discussed on a strict domain in \cite{Spe26} and proved independently via geodesic convexity by Kargin \cite[Theorems~1.1 and~1.4 and Corollary~1.5]{Kar26}, who also treats Brown measures by hermitization and derives the selfadjoint case of \eqref{eq:main-determinant} from his closed-domain formula in \cite[Section~8.2]{Kar26}.
+By contrast, Theorem~\ref{thm:determinant} applies directly to arbitrary complex coefficient matrices on the unrestricted positive definite cone $\{b>0\}$ without geodesic convexity or selfadjointness, and Theorem~\ref{thm:attainment} gives an exact critical-point and attainment characterization of bounded invertibility.
+In another direction, Collins, Kitagawa, Miyagawa, Yuan, and Zhong \cite[Theorem~1.3]{CKMYZ26} prove $\supp\mu_{P(s)}=\spec(P(s))$ for scalar noncommutative polynomials $P$ in free semicircular variables via a linear-pencil harmonicity-to-invertibility rigidity theorem \cite[Theorem~5.2]{CKMYZ26} and also study regularized Dyson primitives \cite[Lemma~5.8]{CKMYZ26}; Corollary~\ref{cor:spectrum} instead detects the full operator spectrum $\spec(T)$ directly through variational attainment, without assuming or proving $\supp\mu_T=\spec(T)$.
+Further discussion of these comparisons appears in Section~\ref{subsec:spectral-remarks}.
+
+The proof of Theorem~\ref{thm:determinant} in Section~\ref{sec:determinant-formula} begins by adding $\varepsilon^2\Tr_m b$ to $\mathcal V(b)$ and substituting $c=\varepsilon^2 b$, which yields a coercive functional $\mathcal F_\varepsilon(c)$ with a global minimizer in $\{c>0\}$.
+We realize $\mathcal F_\varepsilon$ by minimizing and maximizing a real-valued Dyson action $\Psi_\varepsilon$ on a $2m\times2m$ chiral matrix subspace over two decoupled matrix variables, so every critical point of $\mathcal F_\varepsilon$ produces a solution $\mathscr R$ of the hermitized Dyson equation at $i\varepsilon$.
+A four-line positive-part trace inequality forces $\operatorname{Im}\mathscr R>0$, identifying $-\mathscr R$ with the unique resolvent solution of the Dyson equation.
+Tracing the Dyson equation inside $\Psi_\varepsilon(\mathscr R)$ evaluates $\min_{c>0}\mathcal F_\varepsilon(c)=2m\log\Delta_\varepsilon(S)$ directly, and letting $\varepsilon\downarrow0$ proves \eqref{eq:main-log-determinant} and \eqref{eq:main-determinant}.
+
+The proof of Theorem~\ref{thm:attainment} in Section~\ref{sec:attainment} shows that at any critical point $b>0$ of $\mathcal V$, a one-step signed-projection trace inequality forces $Z_b$ to be invertible and yields two algebraic matrix identities relating $b$, $Z_b$, and the coefficients.
+On the full Fock space realization of $s_1,\ldots,s_n$, these identities factor $S$, up to the invertible matrix $Z_b^*$, as a product of two operators of the form identity plus an annihilation or creation part.
+Geometric power decay of an associated positive linear map on $M_m(\C)$ inverts both factors by absolutely norm-convergent series, yielding $S^{-1}\in M_m(\M)$ by $C^*$-algebra inverse-closedness; computing vacuum expectations across orthogonal Fock levels then identifies $Z_b=E_m((S^*)^{-1})$ and $b=E_m((S^*S)^{-1})$ uniquely.
+
+Section~\ref{sec:dyson} collects the hermitized Dyson equation, its uniqueness proof, and the regularized logarithmic primitive.
+Section~\ref{sec:determinant-formula} proves Theorem~\ref{thm:determinant}, and Section~\ref{sec:attainment} proves Theorem~\ref{thm:attainment} and Corollary~\ref{cor:spectrum} and records remarks on the affiliated $L^2$-inverse, Brown-measure support, and related variational formulas.

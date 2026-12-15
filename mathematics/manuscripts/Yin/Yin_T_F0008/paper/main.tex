@@ -1,0 +1,49 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{mathrsfs}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\M}{\mathcal M}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Log}{\operatorname{Log}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\id}{\operatorname{id}}
+\renewcommand{\Cap}{\operatorname{cap}}
+\newcommand{\spec}{\operatorname{spec}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\dd}{\,d}
+\numberwithin{equation}{section}
+\setcounter{tocdepth}{1}
+\title[Affine semicircular determinants]{A variational formula and attainment criterion for affine semicircular determinants}
+\date{\today}
+\begin{document}
+\begin{abstract}
+We express the Fuglede--Kadison determinant of an affine semicircular pencil with arbitrary complex matrix coefficients as an infimum over all positive definite matrices.
+The objective combines a determinant quotient determined by the covariance map with a nonnegative quadratic correction obtained from a uniquely solvable real-linear matrix equation.
+At zero constant term, a scalar rescaling directly recovers the determinant-capacity identity of Mai and Speicher, including singular outputs and zero capacity.
+We further prove that the infimum is attained if and only if the objective has a critical point, if and only if the pencil is invertible as a bounded operator, in which case the minimizer and critical point are unique and given explicitly by expectations of the inverse and squared inverse.
+Applied to spectral shifts, nonattainment of the infimum over a parameter-independent positive definite cone detects the full operator spectrum, and nonnegativity of the quadratic correction yields a uniform capacity lower bound on the shifted determinants.
+\end{abstract}
+\maketitle
+\tableofcontents
+\input{sections/introduction}
+\input{sections/dyson}
+\input{sections/determinant-formula}
+\input{sections/attainment-and-spectrum}
+\bibliographystyle{yin-amsalpha}
+\bibliography{references}
+\end{document}
