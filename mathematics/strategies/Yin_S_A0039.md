@@ -78,3 +78,22 @@ Check whether the same labels yield a sharp change of dimension when the relatio
 A family allowing a bounded number of extra intervals would still have to give the meet on the specified interval.
 No detector satisfying the two estimates has been obtained.
 A separate test for computing many character values is to bound the trace cost of implementing a diagonal projection on a binary character space, using the determinant of its compression against a second basis.
+
+## Binary coordinates and arbitrary abelian groups of prime power order
+
+On 15 December 2026 [C682](../claims/Yin_C_A0682_v1.md#decision-reviewed-character-loss) and its [review](../audits/reviews/Yin_R_A0633_v1.md#finding) gave an optimal loss for one comparison between coordinate subspaces in a finite Fourier matrix.
+For a product of cyclic groups of orders \(p^{m_i}\) it is comparable, after division by the group order and averaging over the primitive central characters, to
+\(\sqrt{\sum_i m_i^2}\log p\).
+The ordering of the rows and columns uses the [cyclic elementary divisors](../literature/pdf/KW01--author.pdf#page=21).
+The calculation at a prescribed rank allows rectangular submatrices with nontrivial kernel.
+
+For \(d\) bits the useful projection on the negative central summand selects strings with strictly fewer than half their bits set.
+An approximation in rank within \(1/65536\) of the auxiliary trace \(\delta\) is enough.
+The [exterior power estimate](../claims/Yin_C_A0682_v1.md#a-positive-fraction-of-small-singular-values) prevents a small number of singular values from accounting for the whole loss.
+Either such an approximation or an exact list of free labels as in (5) there would suffice if \(\delta\sqrt d\) were unbounded.
+A single cyclic coordinate of order \(2^d\) instead needs \(\delta d\) unbounded in the exact version.
+These conditions are necessary limits on any attempt to implement the [lists in S25](Yin_S_A0025.md#trace-loss-for-layered-matrices) under universal determinant class.
+
+Test whether the binary weight comparison can be evaluated more cheaply than a list of independent output labels.
+In using an auxiliary group, check both the error in rank and the trace of the auxiliary projection before taking the product.
+The cost of realizing such a projection in a rational expression is unresolved.

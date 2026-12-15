@@ -79,3 +79,38 @@ The subgroup to which the heights apply is the complete kernel of the free quoti
 Separate the shear and linear parts of the action in finite models.
 A common invariant height on the actual subspaces would give a positive answer for this particular extension.
 Approximation of each generator using its own sequence of models would leave the simultaneous invariance condition unresolved.
+
+## What can be made invariant at the prime two
+
+The [greatest extension of a rank in C679](../claims/Yin_C_A0679_v1.md#decision-reviewed-greatest-extension) gives an exact way of passing from the kernel to the free extension.
+It is enough to start with ranks on the kernel fixed by both automorphisms.
+The [independent review](../audits/reviews/Yin_R_A0630_v1.md#finding) includes the regular trace limit, the passage to a negative central summand and preservation of the change of precision.
+The proof minimizes a difference of vertex and edge dimensions, allowing observations with auxiliary columns.
+The [comparison of the two sets of observations](../claims/Yin_C_A0679_v1.md#a-finite-comparison-of-two-lattices-of-observations) does not require the ranks to come from linear representations.
+
+For the specified dyadic group, on 15 December 2026 [C681](../claims/Yin_C_A0681_v1.md#decision-reviewed-dyadic-evaluation) gave a **simultaneously** invariant family on the kernel.
+On a central double cover a positive combination of the logarithms of modular image sizes, including all lower precisions, increases after normalization.
+The comparison between two consecutive widths of the finite central quotient then suffices for both generators.
+The [review](../audits/reviews/Yin_R_A0632_v1.md#finding) includes the extra choice of negative summand on one copy and the full rings on every direct power.
+Consequently the group and all its finite direct powers satisfy evaluation faithfulness at two and stable finiteness over the field of two elements.
+Any failure of the real logarithmic bound on these powers has to coexist with these conclusions.
+
+The argument controls the limits of the ranks, with no bound on the sum of all deficits after extension.
+The [two-by-two example after the averaging step](../claims/Yin_C_A0681_v1.md#one-choice-for-all-levels) shows why the same monotonicity cannot be assumed for other residue characteristics or for ordinary entropy.
+Test quantities on intermediate covers that retain the real logarithmic costs.
+At one fixed scale, check their changes under both actions on the very same finite list of coefficient matrices.
+
+## Comparing several actions via the same finite quotient
+
+On 15 December 2026 [C685](../claims/Yin_C_A0685_v1.md#decision-reviewed-weighted-covers) extended the cover argument to an arbitrary prime \(p\).
+A fixed positive combination of the logarithms of image sizes up to a given precision increases under any finite cover whose kernel has order a power of \(p\).
+It suffices for the actions to agree with automorphisms of a common finite quotient after such a projection of the local model.
+Taking tuples of the transformed labels yields the comparison on one group even though only the images in the quotient were known to agree.
+The [independent review](../audits/reviews/Yin_R_A0636_v1.md#finding) includes the iteration for a finite series of free quotients, finite powers and the extra sofic direct factor.
+
+For the coordinate construction with evaluation at \(p\) this gives a single family of ranks on the kernel fixed by every action of the specified matrices preserving the subgroup of relations.
+It is enough to project out the entire finite central subgroup to check equivariance.
+An important distinction for the real logarithm is that this procedure supplies the ranks at one prime.
+It gives no sign for matrices whose reductions at that prime keep full rank.
+Try to compare the same models by the heights or entropies of the integral row spaces.
+In such a comparison each loss from moving to an intermediate cover must be summed before passing to the limit.

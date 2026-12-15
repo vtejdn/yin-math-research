@@ -35,6 +35,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [MD26/Yin_U001](MD26/Yin_U001.md#md26-u001) | Section 8 proof inspection, finite support-product partitions, algebraic coefficient transfer and the limits of current graph-size estimates |
 | [Iva26 source notes](Iva26/readme.md) | ArXiv v1 and the fixed-group transfer in Section 8.3 |
 | [KLM88 source notes](KLM88/readme.md) | Publisher original and the Theorem 1.4 locator |
+| [KLM88/Yin_U001](KLM88/Yin_U001.md#klm88-u001) and [KLM88 unaudited discovery overview](KLM88/readme.md#unaudited-discovery-overview) | Right quotients, finite subgroup induction and the orbit decomposition of crossed products. |
 | [RV09/Yin_U001](RV09/Yin_U001.md#rv09-u001) | Subspace least common denominator and Theorem 4.2 distance bound; arXiv v4 statement and applicability inspection, with the local rescaling correction and no whole-proof audit |
 | [NS24](NS24/readme.md#author-manuscript) | Non-unique products of finite sets in a torsion-free group, Theorem 1.4 of the author manuscript and its computational input. |
 | [KLS17/Yin_U001](KLS17/Yin_U001.md#kls17-u001) | Complete journal-edition audit, corrected finite trace lattice, projective Artinian criterion, unresolved G-theory implication and precise quotient approximation |
@@ -431,3 +432,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Tao05/Yin_U001](Tao05/Yin_U001.md#tao05-u001) and [Tao05 unaudited discovery overview](Tao05/readme.md#unaudited-discovery-overview) | Chebotarëv's Fourier minor theorem in prime order. |
 | [CHV18 unaudited discovery overview](CHV18/readme.md#unaudited-discovery-overview) | Random order and entropy comparison for a free quotient. |
 | [PR21 unaudited discovery overview](PR21/readme.md#unaudited-discovery-overview) | The finite-dimensional analogy for algebraic subspaces of the regular representation. |
+| [Gar23 unaudited discovery overview](Gar23/readme.md#unaudited-discovery-overview) | Ordering the torsion-free nilpotent quotient in the coefficient argument. |
+| [KW01 unaudited discovery overview](KW01/readme.md#unaudited-discovery-overview) | Cyclic Fourier matrices and the valuation from the digits of the index. |
+| [RS15 unaudited discovery overview](RS15/readme.md#unaudited-discovery-overview) | Positive correlation of sublattices and normalized masses of translates. |
+| [BLLS14 unaudited discovery overview](BLLS14/readme.md#unaudited-discovery-overview) | The field case of comparison on a cover of prime power degree. |
+| [MSW03 unaudited discovery overview](MSW03/readme.md#unaudited-discovery-overview) | MSW03, Theorem 1 on replacing a cobounded quasi-action on a bounded valence bushy tree by an action. |
