@@ -89,8 +89,12 @@ The [graph proposal](../ledger/Yin_L_F0080_v4.md#extension) now gives the [proba
 The [two orientations of eliminated columns](../claims/Yin_C_F0419_v1.md#statement) enter the spread test through the actual directions of independent differences.
 The [extension of a common approximate kernel](../claims/Yin_C_F0420_v1.md#statement) and the [common gauges](../claims/Yin_C_F0421_v1.md#statement) give a [necessary odd vertical dimension](../claims/Yin_C_F0418_v2.md#obstruction) for exponential loss on the whole ordinary square.
 The [four-channel example](../ledger/Yin_L_F0080_v4.md#gauge) requires accounting for changes of channel coordinates before normalizing any residual odd skew loss.
+The [signed minor bounds](../claims/Yin_C_F0422_v1.md#statement) reduce the remaining comparison to an approximation of the graph at the actual singular scale.
+The [relative pair test](../claims/Yin_C_F0407_v2.md#statement) preserves that scale, as do the [polynomial constraints](../claims/Yin_C_F0409_v2.md#statement), [validation on separate columns](../claims/Yin_C_F0414_v2.md#statement) and [connectivity argument](../claims/Yin_C_F0415_v2.md#statement) on the indicated coefficient patches.
+Test whether [two choices of eliminated sets](../ledger/Yin_L_F0080_v5.md#relative) permit selecting the necessary physical space from the distribution of the initial scale.
 For almost-sure convergence, the [adjugate and derivative obstruction](../ledger/Yin_L_F0080_v3.md#disk) shows why simultaneous tests on one disk need information about the principal matrix.
 The [count on successful injections](../ledger/Yin_L_F0080_v3.md#fibers) still needs a common family of constraints after reflection.
+The [Krylov proposal](../ledger/Yin_L_F0080_v5.md#krylov) uses actual differences of two batches of marked positions and requires [eligible sites in a principal core](../ledger/Yin_L_F0080_v5.md#limitations).
 The probability proof alone gives no summability when the number of useful changes per row tends to infinity arbitrarily slowly.
 
 For a fixed level, [sparse resampling](../claims/Yin_C_F0395_v1.md#proof) and [the inverse block estimate](../claims/Yin_C_F0396_v1.md#statement) give summable failures on the eligible dimensions under fixed laws.
