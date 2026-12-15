@@ -41,6 +41,11 @@ For [actions on Hausdorff spaces](../claims/Yin_C_A0646_v1.md#actions-on-hausdor
 
 ### Central quotients and unitary approximations of incidence groups
 
+[The simultaneous nonidentity test](../claims/Yin_C_A0647_v1.md#a-computable-list-of-presentations) uses copies of the alternating group of degree seven with a common involution.
+[The exact regular representations](../claims/Yin_C_A0647_v1.md#a-test-with-exact-finite-group-representations) use normalized Hilbert–Schmidt distance.
+The [finite attachments and character projections](../claims/Yin_C_A0648_v1.md#packing-the-character-projections) allow unequal local group orders.
+The [matrix units](../claims/Yin_C_A0648_v1.md#prime-field-scalar-factors) keep the one-sided inverse failure visible on a finite subgroup.
+
 [Vanishing of the rational second cohomology and upper central terms](../claims/Yin_C_A0643_v1.md#statement) concerns the trivial rational action.
 [The nilpotent multiplier](../audits/literature/DG21/readme.md#unaudited-discovery-overview) has a free presentation formula used in [the relative commutator calculation](../claims/Yin_C_A0643_v1.md#the-group-of-relations).
 [The line weights](../claims/Yin_C_A0644_v1.md#statement) determine which vertex averages suffice to obstruct the integral bound.
