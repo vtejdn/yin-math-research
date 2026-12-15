@@ -2,6 +2,7 @@
 
 ## Yin
 
-The [local arXiv v1 PDF](../../../literature/pdf/BJ26.pdf) is [arXiv:2612.02968v1](https://arxiv.org/abs/2612.02968v1) (dated 2 December 2026, 8 pages).
-Printed and PDF page numbers coincide throughout pages 1--8.
-[Yin_U001](Yin_U001.md#bj26-u001) records a full-text reading of all 8 pages, covering Theorems A, B, and C, the Kazhdan-center action obstruction to soficity, hyperlinearity of \(K_\ell\) and \(P_n\), and the bibliographic caveat on de Cornulier's `Cor07` finite-presentability corrigendum.
+The [local v1](../../../literature/pdf/BJ26.pdf) of [arXiv:2612.02968](https://arxiv.org/abs/2612.02968v1) has an arXiv stamp of 2 December 2026 and a title-page date of 3 December 2026.
+Printed and PDF pages 1–8 coincide.
+[Yin_U001](Yin_U001.md#bj26-u001) covers the independent diagonal blocks and integral corner kernel, the Kazhdan subgroup criterion in Theorem B, Theorem A and its prime variant in Remark 2.3, and the rational Jacobi groups of Theorem C.
+The proof of nonsoficity compares valuations of element orders on expanding components.

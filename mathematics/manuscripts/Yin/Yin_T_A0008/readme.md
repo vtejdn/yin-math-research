@@ -4,7 +4,7 @@ author: Yin
 
 # Yin_T_A0008: Intrinsic Determinant Characterization Manuscripts and Notes
 
-Primary Task: [Yin_T_A0008](../../../tasks/Yin_T_A0008_v1.md#contract), with historical Claim provenance also touching [Yin_T_A0006](../../../tasks/Yin_T_A0006_v2.md#contract).
+Primary Task: [Yin_T_A0008](../../../tasks/Yin_T_A0008_v2.md#contract), with historical Claim provenance also touching [Yin_T_A0006](../../../tasks/Yin_T_A0006_v2.md#contract).
 This project folder collects manuscripts and standalone notes associated with `Yin_T_A0008`.
 No main Task manuscript (`paper/`) has been started yet; the folder currently holds one standalone short research note.
 

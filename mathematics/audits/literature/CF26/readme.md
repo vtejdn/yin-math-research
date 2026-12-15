@@ -2,6 +2,6 @@
 
 ## Yin
 
-The [local arXiv v1 PDF](../../../literature/pdf/CF26.pdf) is [arXiv:2609.40246v1](https://arxiv.org/abs/2609.40246v1) (dated 30 September 2026, 26 pages).
-Printed and PDF page numbers coincide throughout pages 1--26.
-[Yin_U001](Yin_U001.md#cf26-u001) records a full-text reading of Sections 1--6, covering cocycle-hyperlinearity definitions and Rădulescu-type ultraproduct equivalences, Schur-multiplier inflation on \(\operatorname{SL}_n(\mathbb Z)\), and permanence of (cocycle-)hyperlinearity under amalgamated free products and HNN extensions over amenable subgroups.
+The [local v1](../../../literature/pdf/CF26.pdf) of [arXiv:2609.40246](https://arxiv.org/abs/2609.40246v1) has an arXiv stamp of 30 September 2026 and a title-page date of 1 October 2026.
+Printed and PDF pages 1–26 coincide.
+[Yin_U001](Yin_U001.md#cf26-u001) covers all circle-valued twists, reduction on Schur multipliers in ranks at least three, the separate rank-two argument and the vertex and edge hypotheses for amalgamated products and HNN extensions.
