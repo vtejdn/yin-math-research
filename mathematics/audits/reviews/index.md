@@ -944,6 +944,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0402](Yin_R_F0402_v2.md#finding) | Principal deletion, large diagonals and the offset of planar Wigner potentials | [v1](Yin_R_F0402_v1.md), [v2](Yin_R_F0402_v2.md) |
 | [Yin_R_F0403](Yin_R_F0403_v2.md#finding) | Intermediate singular values of strict Wigner pencils under averaged and column conditions | [v1](Yin_R_F0403_v1.md), [v2](Yin_R_F0403_v2.md) |
 | [Yin_R_F0404](Yin_R_F0404_v1.md#finding) | Inverse bounds for strict Wigner pencils from mixed derivatives on planar edges | [v1](Yin_R_F0404_v1.md) |
+| [Yin_R_F0405](Yin_R_F0405_v1.md#finding) | Short deletion lists and paired approximate kernels at a random planar level | [v1](Yin_R_F0405_v1.md) |
+| [Yin_R_F0406](Yin_R_F0406_v1.md#finding) | Single and mixed differences of small row polynomials | [v1](Yin_R_F0406_v1.md) |
+| [Yin_R_F0407](Yin_R_F0407_v1.md#finding) | Weak Brown convergence in probability for unsmoothed complex affine forms | [v1](Yin_R_F0407_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

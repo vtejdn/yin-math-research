@@ -61,8 +61,11 @@ At a single level the [column variance bound](../claims/Yin_C_F0399_v2.md#statem
 Combining that count with planar edge perturbations gives [all-size prescribed limits](../claims/Yin_C_F0385_v18.md#statement) and [exact affiliated evaluations](../claims/Yin_C_F0385_v18.md#exact) at the indicated rates.
 The [three width examples](../claims/Yin_C_F0392_v2.md#statement) separate the costs of exceptional columns, the odd skew kernel and sparse components.
 The column cutoff of order \(\log\log n\) for polynomial widths is sharp up to constants in the stated setting.
-For the unsmoothed affine case first test the smallest singular value in probability at a random planar level.
-If two coefficients are linearly independent over the reals, compare changes on the same edge in the two colors and mixed changes on a third site.
+The [unsmoothed affine probability theorem](../claims/Yin_C_F0403_v1.md#statement) uses [short lists and paired approximate kernels](../claims/Yin_C_F0401_v1.md#statement) together with [conditional changes of a quadratic row polynomial](../claims/Yin_C_F0402_v1.md#statement).
+Two real-linearly independent coefficients allow a comparison of the two orientations through a third site.
+The row estimate loses the rate when useful changes are rare.
+For almost-sure convergence, test whether a positive area of failed levels forces many independent constraints on the same incident edges.
+For larger pencils the deleted determinant has higher degree, so mixed differences must be controlled beyond the quadratic terms.
 
 For a fixed level, [sparse resampling](../claims/Yin_C_F0395_v1.md#proof) and [the inverse block estimate](../claims/Yin_C_F0396_v1.md#statement) give summable failures on the eligible dimensions under fixed laws.
 The proof uses a common bounded part of positive variance in every entry law.
