@@ -95,6 +95,7 @@ The two row counts can grow.
 The link count there rules out a positive increase through bounded intermediate dimension at polynomial support costs and exponential modulus when all product graphs have no four-cycle and one side also has no eight-cycle.
 For the weaker exclusion of four-cycles it gives a restriction on the surviving rows and columns even for signed coefficients.
 Test a growing intermediate dimension with a fixed number of columns and enough shared product labels to keep a positive increase of rank.
+In parallel, test randomized sparse \(\{0,\pm 1\}\) rectangular factorizations modulo composite \(q\) whose archimedean top singular values stay \(O(1)\) (controlling \(L_+(B)\)) while tracking how the absence of four-cycles and eight-cycles imposes a Kesten–McKay-type spectral-edge damping barrier against near-zero singular-value accumulation at bounded row \(\ell^1\)-norm.
 
 ## Fourier coefficients of a specified output
 
