@@ -1,41 +1,50 @@
 ---
 author: Yin
 ---
-# Burton and Juschenko: explicit hyperlinear nonsofic central quotients of \(S\)-arithmetic and rational Jacobi groups
+# Burton and Juschenko on two families of hyperlinear nonsofic groups
 
 <a id="bj26-u001"></a>
-## Kazhdan-center nonsoficity criterion and explicit hyperlinear nonsofic matrix quotients \(K_\ell\) and \(P_n\)
+## Kazhdan subgroups and central quotients
 
-The inspected edition is [arXiv:2612.02968v1](readme.md#yin) (2 December 2026, 8 pages), read across all 8 pages on 15 December 2026 UTC at full statement, proof-step, and dependency depth.
-Page 7 carries an explicit AI-assistance acknowledgment during drafting.
-Note that the general action criterion of `BJ26` (page 7) was already used as an ingredient in the repository's reviewed Claim [C467](../../../claims/Yin_C_A0467_v1.md#statement); this unit records the source's own explicit matrix families \(K_\ell\) and \(P_n\) and their properties.
+The [eight-page v1](readme.md#yin) was inspected on 15 December 2026 UTC for the constructions, statements and proof mechanisms below.
+The external expansion, component-group and hyperlinearity theorems are used here at the scope reported by the authors.
+The preliminary machine-assisted research and formalization discussed on pp. 7–8 have not been independently checked in this inspection.
 
-### Main theorems and explicit matrix constructions
+### The two covers
 
-1. **\(p\)-adic / dyadic de Cornulier--Thom \((1,3,3,1)\)-block matrix quotient \(K_\ell\) (Theorems A and B, pp. 1--6):**
-   For any integer \(\ell\ge 2\) (with \(\ell=2\) the dyadic case), let \(R=\mathbb Z[1/\ell]\), and let \(K_0(R)\le\operatorname{GL}_8(R)\) be the group of block upper-triangular matrices with diagonal block sizes \((1,3,3,1)\) of the form
-   \[
-      \begin{pmatrix}
-         1 & u^{\mathsf T} & v^{\mathsf T} & t\\
-         0 & A & B & v'\\
-         0 & 0 & A & u'\\
-         0 & 0 & 0 & 1
-      \end{pmatrix}
-      \qquad\bigl(A\in\operatorname{SL}_3(R),\ AB^{-1}\text{ or }A^{-1}B\in\mathfrak{sl}_3(R)\text{ per eq. (2.1), pp. 2--3}\bigr),
-   \]
-   whose center contains the additive subgroup \(Z(R)=\{I_8+t E_{18}: t\in R\}\cong(R,+)\).
-   Quotienting by the discrete central subgroup \(z(\mathbb Z)=\{I_8+m E_{18}: m\in\mathbb Z\}\) yields \(K_\ell:=K_0(\mathbb Z[1/\ell])/z(\mathbb Z)\), whose center contains \(\mathbb Z[1/\ell]/\mathbb Z\) (Prüfer \(\ell\)-torsion when \(\ell\) is prime).
-   - **Finite generation and finite-presentability caveat:**
-     \(K_\ell\) is finitely generated (because \(\operatorname{SL}_3(\mathbb Z[1/\ell])\) is finitely generated and its action generates the unipotent blocks over \(\mathbb Z[1/\ell]\)).
-     As noted in `BJ26` reference `[4]` (p. 8), de Cornulier published a corrigendum withdrawing the finite-presentability claim of `Cor07` for the corresponding group, so \(K_\ell\) is treated purely as a **finitely generated** group, not finitely presented.
-   - **Hyperlinearity:**
-     By Andreas Thom's theorem (`Tho10` Proposition 3.3), \(K_0(\mathbb Z[1/\ell])\) is residually finite and the central quotient \(K_\ell=K_0(\mathbb Z[1/\ell])/z(\mathbb Z)\) embeds into a metric ultraproduct of unitary groups via root-of-unity central characters \(\mathbb Z[1/\ell]/\mathbb Z\hookrightarrow\mathbb T\), so \(K_\ell\) is **hyperlinear**.
-   - **Nonsoficity (`Theorem A` / `Theorem B`, pp. 1--6):**
-     Using Kazhdan's Property (T) on the \(\operatorname{SL}_3(\mathbb Z)\)-action on the unipotent Heisenberg/abelian layers together with non-triviality of central commutators landing in \(\frac{1}{\ell}\mathbb Z/\mathbb Z\), `BJ26` proves that any approximate permutation representation of \(K_\ell\) would force invariant subsets separating central torsion elements on which the Kazhdan action has no non-trivial finite quotient separation, contradicting soficity.
-2. **Rational Jacobi central quotients \(P_n\) (Theorem C, pp. 2, 6--7):**
-   For \(n\ge 5\), let \(G_n(\mathbb Q)=\operatorname{Sp}_{2n}(\mathbb Q)\ltimes H_{2n+1}(\mathbb Q)\) be the rational Jacobi group (semidirect product of the rational symplectic group with the \((2n+1)\)-dimensional rational Heisenberg group, whose center is \(\mathbb Q\)), and put \(P_n:=G_n(\mathbb Q)/z_n(\mathbb Z)\) (center \(\mathbb Q/\mathbb Z\)).
-   Although \(P_n\) is countably infinitely generated, every finitely generated subgroup of \(G_n(\mathbb Q)\) lies in \(G_n(\mathbb Z[1/M])\) for some \(M\ge 1\), so \(P_n\) is locally hyperlinear (hence **hyperlinear** under the contract convention of [Yin_T_A0007_v3](../../../tasks/Yin_T_A0007_v3.md#contract)), while `Theorem C` proves that \(P_n\) (and hence a sufficiently large finitely generated subgroup \(P_{n,M}\le P_n\)) is **not sofic**!
+In [§1, p. 2](../../../literature/pdf/BJ26.pdf#page=2) the blocks of \(K_0(A)\) over a commutative unital ring \(A\) have sizes \(1,3,3,1\).
+The diagonal consists of \(1,B',B,1\) with **independent** \(B',B\in\operatorname{SL}_3(A)\).
+All strictly upper off-diagonal blocks are arbitrary and the blocks below the diagonal are zero.
+The embedding \(z(t)=I_8+tE_{18}\) is central.
+For \(A=\mathbb Z[1/2]\), Theorem A gives nonsoficity of \(K=K_0(A)/z(\mathbb Z)\) and the authors cite Thom, Proposition 3.3, for hyperlinearity.
+[Remark 2.3, p. 6](../../../literature/pdf/BJ26.pdf#page=6) gives both conclusions for \(K_\ell\) obtained by replacing \(2\) by any prime \(\ell\).
+Reference [4] mentions an erratum on finite presentability.
+No finite-presentation assertion is used here.
 
-### Role in [Yin_T_A0007_v3](../../../tasks/Yin_T_A0007_v3.md#contract) and [Yin_S_A0022](../../../strategies/Yin_S_A0022.md)
+For \(V=\mathbb Q^{2n}\) with symplectic form \(\omega\), the Heisenberg law on \(H(V)=V\times\mathbb Q\) adds \(\omega(v,w)/2\) to the sum of the two scalar coordinates.
+The linear symplectic action and left translations yield a faithful rational affine action of \(J_n=\operatorname{Sp}(V)\ltimes H(V)\) on \(V\oplus\mathbb Q\).
+Thus the cover is rational linear by homogenization.
+Write \(z_n(t)=(0,t)\) in \(H(V)\).
+[Theorem C, p. 7](../../../literature/pdf/BJ26.pdf#page=7) gives hyperlinearity and nonsoficity of \(P_n=J_n/z_n(\mathbb Z)\) for \(n\ge5\).
+For hyperlinearity the proof uses residue-field reduction on finitely generated subgroups of the cover followed by Thom, Remark 3.5, on the central quotient.
+For nonsoficity the authors embed a finitely generated subgroup of \(K\) carrying the obstruction into \(P_5\), then include the symplectic summand in higher ranks.
+The map on the upper unitriangular \(1,5,1\) blocks corrects the scalar entry \(s\) to \(s-u^{\mathsf T}v/2\), so the pulled-back kernel consists precisely of the integral corner translations.
+Both rational covers have a central infinite cyclic kernel, the feature used in [C644](../../../claims/Yin_C_A0644_v1.md#statement).
 
-`BJ26` supplies two concrete, purely linear-algebraic families (\(K_\ell\) and finitely generated subgroups of \(P_n\)) of hyperlinear nonsofic central extensions with locally finite cyclic/Prüfer center \(\mathbb Z[1/\ell]/\mathbb Z\) over residually finite quotients, complementing the free-by-Kazhdan extension \(P=\Gamma\rtimes F_2\) of [C467](../../../claims/Yin_C_A0467_v1.md#statement) for testing whether Lück's integral determinant bound \(D(G)\) persists across central extensions by locally finite abelian groups.
+### The action and the proof of nonsoficity
+
+[Theorem B, p. 2](../../../literature/pdf/BJ26.pdf#page=2) assumes an infinite finitely generated Kazhdan subgroup \(\Gamma\) in a countable group \(P\).
+Take \(a,b,c,j\in Z(\Gamma)\) with \(abc=j\) of order two and \(Y,D\in N_P(\Gamma)\).
+Conjugation by \(Y\) must cycle \(a,b,c\) in that order and \(D\) must satisfy \(Da^2D^{-1}=a\), \(DbD^{-1}=b\).
+Then \(P\) is nonsofic.
+For the dyadic example [equation (1.2), p. 3](../../../literature/pdf/BJ26.pdf#page=3) supplies the seven-coordinate subgroup before quotienting.
+Its image has central columns described by affine functions modulo integral constants.
+The classes of \(x,y,1/2-x-y,1/2\) and the displayed cycle and dilation fulfill all the relations.
+[C467](../../../claims/Yin_C_A0467_v1.md#the-group) uses this action with a different group.
+
+[Lemmas 2.1–2.2, pp. 4–6](../../../literature/pdf/BJ26.pdf#page=4) recover finite groups for central words on expanding components of an alleged sofic approximation and injective pullbacks for almost matched components.
+For a uniform vertex the valuations \(p,q,r\) of the orders of the recovered elements \(a,b,c\) at \(2\) therefore obey two constraints up to errors of probability tending to zero.
+The cycle preserves the law and the dilation gives the pair \((\max(p-1,0),q)\) with the same limiting event probabilities as \((p,q)\).
+Comparison at \(p<\max(q,1)\) makes \(p=\max(q,1)\) negligible, as are its two cyclic analogues.
+On the retained components the maximum of \(p,q,r,1\) occurs at least twice by the commuting product relation, so one of these events must occur.
+The prime variant uses the \(\ell\)-valuation, \(j\) of order \(\ell\) and \(Da^\ell D^{-1}=a\).

@@ -9,14 +9,14 @@ author: Yin
 | Task | Scope |
 | --- | --- |
 | [Yin_T_A0005_v1](../tasks/Yin_T_A0005_v1.md#contract) | Decide complex strong Atiyah on discrete groups with bounded finite-subgroup orders (\(\ell(G)<\infty\)) by testing semisimple Artinian structure of \(\mathcal R_{\mathbb C,G}\), finite-subgroup \(K_0\)-induction surjectivity across finite and graph-of-groups extensions, and virtual-torsion splitting counterexample constructions. |
-| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Separate finite-subgroup averaging denominators \(\lvert F\rvert^{-1}\) producing negative integral determinants (C462) from individual determinant-class finiteness and \(\ell(G)^{-1}\mathbb Z\) rank quantization on bounded-torsion groups. |
+| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Compare the rank lattice with individual determinant-class finiteness without assuming a nonnegative logarithm. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Dedicated primary route for Yin_T_A0005_v1; test finite-extension Moody and K0-induction surjectivity on virtually torsion-free groups with bounded finite-subgroup orders in parallel with finite-projector splitting falsification probes. |
+| priority | Test the lifting of projective classes through localizations and the section obstruction for prime-power extensions. |
 
 ## Feedback and lineage
 
@@ -27,29 +27,39 @@ author: Yin
 
 ## Current question and mechanism
 
-For a discrete group \(G\) whose finite subgroups have bounded orders with least common multiple \(\ell(G)<\infty\), [Yin_T_A0005_v1](../tasks/Yin_T_A0005_v1.md#contract) asks whether \(\operatorname{rk}_G(A)\in\ell(G)^{-1}\mathbb Z\) holds for every \(A\in M_{m,k}(\mathbb CG)\).
-Unlike the torsion-free setting ([Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract)), nonzero zero divisors and nontrivial projections \(e_F=|F|^{-1}\sum_{h\in F}h\in\mathbb QG\) already exist inside \(\mathbb CG\), so \(D_{\mathbb C}(G)\) cannot be a division ring once \(\ell(G)>1\).
-The structural target ([Lin93-U001](../audits/literature/Lin93/Yin_U001.md#group-class-and-exact-theorems), [KLS17-U001](../audits/literature/KLS17/Yin_U001.md#the-projective-formulation-with-its-full-hypothesis), [L97](../ledger/Yin_L_A0097_v1.md#coset-multiplicative-unitaries-and-unbounded-affiliation)) splits into two sharply opposed directions:
-
-1. **Positive structural chain (Artinian crossed products and \(K_0\)-induction).**
-   Even when a torsion-free normal subgroup \(H\triangleleft G\) of finite index \(m=[G:H]\) is known to have \(D_{\mathbb C}(H)\) a division ring, the crossed product \(D_{\mathbb C}(G)=D_{\mathbb C}(H)*(G/H)\) is semisimple Artinian and immediately yields rank denominator \(m^{-1}\mathbb Z\) ([C399 v4](../claims/Yin_C_A0399_v4.md#decision-reviewed-regular-graph-filtrations)), whereas [Yin_T_A0005_v1](../tasks/Yin_T_A0005_v1.md#contract) demands the sharper denominator \(\ell(G)^{-1}\mathbb Z\) (which can be strictly larger in step size than \(m^{-1}\), for instance when \(G\) is torsion-free with \(\ell(G)=1<m\) as in [Yin_S_A0001](Yin_S_A0001.md#route), or when \(m\) contains primes absent from all finite subgroups of \(G\)).
-   Establishing \(\ell(G)^{-1}\mathbb Z\) requires proving that the induction map \(\bigoplus_{F\le G\text{ finite}}K_0(\mathbb CF)\rightarrow K_0(D_{\mathbb C}(G))\) is surjective (or surjective after composing with the canonical trace).
-2. **Refutation and virtual-torsion splitting probes.**
-   Test whether a virtually torsion-free group \(G\) (for instance over a non-elementary hyperbolic or CAT(0)/product-of-trees kernel \(H\triangleleft G\) where \(D_{\mathbb C}(H)\) is a division ring) admits a twisted crossed-product idempotent in \(D_{\mathbb C}(H)*(G/H)\) whose trace lies in \([G:H]^{-1}\mathbb Z\setminus\ell(G)^{-1}\mathbb Z\), refuting [Yin_T_A0005_v1](../tasks/Yin_T_A0005_v1.md#contract) while preserving complex strong Atiyah on the torsion-free subgroup \(H\).
+A torsion-free normal subgroup \(K\) of index \(m\) satisfying complex strong Atiyah gives a rank denominator dividing \(m\).
+For \(G\) the target is \(d(G)=\ell(G)\), the least common multiple of the orders of the finite subgroups.
+The [finite-index calculation of C399 v4](../claims/Yin_C_A0399_v4.md#coset-matrices-and-finite-index) leads to right dimensions over \(D_K\) of the simple modules of the actual crossed product \(D_G\).
+It need not be simple.
+The [prime-power calculation of C639](../claims/Yin_C_A0639_v1.md#homogeneous-units) gives a direct test of the smaller denominator.
+If \(G/K\) is a \(p\)-group and \(\ell(G)<m\), look for a group section in homogeneous units of matrices of size \(m/(p\ell(G))\) over \(D_K\).
+Such a section would give an actual kernel dimension \(1/(p\ell(G))\) over \(\mathbb CG\).
+For a minimal failure with quotient \(C_p\times C_p\) and \(\ell(G)=p\), every line must lift in \(G\) and the whole quotient must fail to lift in \(G\).
 
 ## Inputs and obstruction
 
-- **Established project inputs:**
-  [C399 v4](../claims/Yin_C_A0399_v4.md#decision-reviewed-regular-graph-filtrations) computes the additive rank group across graphs of virtually locally indicable groups and gives \(D_{\mathbb C}(G)=R_{\mathbb C}(G)\) under finite rank denominator; [C451](../claims/Yin_C_A0451_v1.md#decision-reviewed-determinants-and-center) proves \(D_{\mathbb C}(G)=R_{\mathbb C}(G)\) for every sofic group with finite rank denominator; [C515](../claims/Yin_C_A0515_v1.md#decision-reviewed-finite-edge-logarithms) and [C516](../claims/Yin_C_A0516_v1.md#decision-reviewed-regular-logarithms) transfer determinant class across finite-edge graphs of groups; and [Yin_S_A0024](Yin_S_A0024.md#route) with [Yin_S_A0027](Yin_S_A0027.md#mechanism) governs the orthogonal question of passing the \(\ell(G)^{-1}\mathbb Z\) rank lattice from \(\overline{\mathbb Q}G\) to \(\mathbb CG\) under determinant-class hypotheses.
-- **Central obstructions:**
-  1. As audited in [KLS17-U001](../audits/literature/KLS17/Yin_U001.md#why-condition-3-has-not-been-cleared), equality or surjectivity in \(G_0(\mathbb CG)\) does not automatically induce surjectivity on \(K_0(D_{\mathbb C}(G))\) without flatness or Artinian localization control, and finite quotients \(G/H\) can carry projective representations whose twisted group algebras split over \(D_{\mathbb C}(H)\) despite lifting to no finite subgroup \(F\le G\).
-  2. Unlike torsion-free groups where \(\mathcal P_G(B)\ge 0\) remains open, groups with bounded torsion already violate \(\mathcal P_G(B)\ge 0\) ([C462](../claims/Yin_C_A0462_v1.md#statement), where \(\ell(G_D)<\infty\) or finite-order central elements supply rational projector denominators) and fail \(\mathrm{DC}_{\mathbb C}(H)\) at matrix size two ([C634](../claims/Yin_C_A0634_v1.md#statement), [C635](../claims/Yin_C_A0635_v1.md#statement)), blocking naive Mahler-determinant positivity arguments that do not isolate torsion denominators.
+The [projective condition of KLS17](../audits/literature/KLS17/Yin_U001.md#the-projective-formulation-with-its-full-hypothesis) requires enough classes in the actual semisimple division closure.
+An ordinary induction theorem for the group algebra still needs a passage to this closure.
+For finite stabilizers in tree actions the [lifting argument in C640](../claims/Yin_C_A0640_v1.md#lifting-through-trees) uses projective summands and two counts with stabilizer weights.
+The [assembly argument](../claims/Yin_C_A0640_v1.md#two-tree-assembly) allows noncocompact actions on a product of two trees by passing to covering spaces of invariant subcomplexes with finite quotient.
+It gives no lifting theorem for an unrestricted CAT(0) action.
+
+The determinant bound and the rank lattice require separate tests.
+The wreath product in [C462](../claims/Yin_C_A0462_v1.md#statement) contains finite lamp groups of unbounded order.
+The lamplighter examples in [C634](../claims/Yin_C_A0634_v1.md#statement) and [C635](../claims/Yin_C_A0635_v1.md#statement) also have unbounded finite subgroups and use complex coefficients for divergence.
+Already [C463](../claims/Yin_C_A0463_v1.md#statement) and [C434](../claims/Yin_C_A0434_v1.md#statement) give negative finite logarithms on torsion-free groups under their stated group existence inputs.
+None of these values disproves the rank lattice.
 
 ## Next step and decision conditions
 
-1. **First discriminating probe (virtual-torsion prime mismatch):**
-   Fix a torsion-free base group \(H\) with \(D_{\mathbb C}(H)\) a known division ring (such as a congruence subgroup or two-tree lattice from [Yin_S_A0001](Yin_S_A0001.md#route)) and an extension \(1\rightarrow H\rightarrow G\rightarrow Q\rightarrow 1\) with finite quotient \(Q\) (for example \(Q=C_p\times C_p\)) in which every element outside \(H\) of prime-power order either has infinite order or order \(p\), so \(\ell(G)=p\) while \([G:H]=p^2\).
-   Test whether the central root and norm equations in \(D_{\mathbb C}(H)*Q\) ([C036 v2](../claims/Yin_C_A0036_v2.md#decision-reviewed-central-roots-and-intersections), [L03](../ledger/Yin_L_A0003_v1.md#complete-norm-criterion-and-the-half-rank-witness)) permit a simple Artinian block \(M_{p^2}(\mathcal D)\) (which would yield a projection of trace \(p^{-2}\notin\ell(G)^{-1}\mathbb Z\), refuting [Yin_T_A0005_v1](../tasks/Yin_T_A0005_v1.md#contract)) or force every simple component of \(D_{\mathbb C}(H)*Q\) to have matrix size dividing \(p=\ell(G)\).
-2. **Decision branch:**
-   - If a trace-\(p^{-2}\) projection exists in \(D_{\mathbb C}(H)*(C_p\times C_p)\) with \(\ell(G)=p\), convert it via Gram/Schur clearing into an explicit finite matrix over \(\mathbb CG\) with rank outside \(p^{-1}\mathbb Z\) to resolve [Yin_T_A0005_v1](../tasks/Yin_T_A0005_v1.md#contract) negatively.
-   - If cohomological Brauer-class obstruction forces matrix block sizes in \(D_{\mathbb C}(H)*Q\) to divide \(\ell(G)\) across finite extensions, formulate and test the general finite-extension transfer theorem from torsion-free strong-Atiyah kernels to bounded-torsion overgroups.
+The expected counterexample test on 15 December 2026 used all three lines of a quotient of order four.
+The [example in C639](../claims/Yin_C_A0639_v1.md#a-two-tree-test-with-all-three-lines-lifting) satisfies the required group splitting pattern.
+The [geometric argument of C640](../claims/Yin_C_A0640_v1.md#finite-subgroup-induction) gives the sharp denominator two and excludes the simultaneous homogeneous section.
+[R590](../audits/reviews/Yin_R_A0590_v1.md#finding) and [R591](../audits/reviews/Yin_R_A0591_v1.md#finding) independently checked both proofs.
+
+* For [S1](Yin_S_A0001.md#route) and [S2](Yin_S_A0002.md#route), test where the two-localization proof first loses finite generation with a third tree or with a vertex group whose division closure is not obtained by the same hereditary localization.
+  A new lift would also cover the torsion-free case.
+* For the opposite direction, pursue the section test on a kernel outside the proved tree criteria.
+  First rule out quotients with a torsion-free elementary amenable image of the kernel retaining the smaller finite-subgroup denominator, by [C639](../claims/Yin_C_A0639_v1.md#finite-extensions).
+  If all available quotients lose this information, test whether the supporting simple module extends from a projective complex group-ring class.
+* Keep the passage from algebraic to complex scalars in [S24](Yin_S_A0024.md#route) and [S27](Yin_S_A0027.md#mechanism) tied to the actual determinant-class hypotheses.

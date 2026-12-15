@@ -7,7 +7,7 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0007_v3](../tasks/Yin_T_A0007_v3.md#contract) | Determine whether Lück's determinant bound \(D(G)\) holds or fails on explicit hyperlinear nonsofic central extensions with finite or locally finite abelian center over residually finite or sofic quotients—in particular [C467](../claims/Yin_C_A0467_v1.md#statement) and Burton–Juschenko's \(S\)-arithmetic and rational Jacobi quotients ([BJ26/Yin_U001](../audits/literature/BJ26/Yin_U001.md#bj26-u001))—and locate \(D(G)\) along the hyperlinear, linearly sofic, and weakly sofic hierarchy. |
+| [Yin_T_A0007_v4](../tasks/Yin_T_A0007_v4.md#contract) | Determine whether Lück's determinant bound \(D(G)\) holds or fails on explicit hyperlinear nonsofic central extensions with finite or locally finite abelian center over residually finite or sofic quotients—in particular [C467](../claims/Yin_C_A0467_v1.md#statement) and Burton–Juschenko's \(S\)-arithmetic and rational Jacobi quotients ([BJ26/Yin_U001](../audits/literature/BJ26/Yin_U001.md#bj26-u001))—and locate \(D(G)\) along the hyperlinear, linearly sofic, and weakly sofic hierarchy. |
 
 ## Route
 
@@ -33,7 +33,10 @@ Permanence for either construction here would disprove the converse in A0007.
 ## Verified inputs and current obstructions
 
 The group in C467 combines the algebra of [Bur26](../literature/pdf/Bur26.pdf#page=2) with the action criterion of [BJ26/Yin_U001](../audits/literature/BJ26/Yin_U001.md#bj26-u001).
-It is distinct from the \(S\)-arithmetic \((1,3,3,1)\)-block matrix quotient \(K_\ell\) and the rational Jacobi quotient \(P_n\) of [BJ26/Yin_U001](../audits/literature/BJ26/Yin_U001.md#bj26-u001), whereas finite-order central extensions of \(\operatorname{SL}_n(\mathbb Z)\) (\(n\ge 2\)) inflate from \(\operatorname{SL}_n(\mathbb Z/4\mathbb Z)\) ([CF26/Yin_U001](../audits/literature/CF26/Yin_U001.md#cf26-u001) Theorem B) and are therefore residually finite and excluded as nonsofic test groups.
+Burton and Juschenko also study quotients of the \((1,3,3,1)\)-block groups over \(\mathbb Z[1/\ell]\) for primes \(\ell\) and the rational Jacobi groups of symplectic rank at least five.
+Finite central extensions of \(\operatorname{SL}_n(\mathbb Z)\) for \(n\ge2\) are residually finite.
+For \(n\ge3\) this uses the integral homology comparison in [CF26, Proposition 4.1](../audits/literature/CF26/Yin_U001.md#which-twists-and-which-covers) and perfectness.
+For \(n=2\) the preimage of a finite-index free subgroup is a direct product with the finite kernel.
 The [full average over conjugate monomial models](../claims/Yin_C_A0467_v1.md#what-the-full-average-does-to-the-trace) cannot converge to the regular trace of a nonsofic group.
 A selected family can have the correct trace while a fixed lifted matrix has normalized logarithms tending to negative infinity.
 These model logarithms give no violation on the limiting group.
@@ -57,4 +60,10 @@ Keep the comparison with linear and weak soficity secondary until it furnishes a
 The [decision on A0007 v1](../tasks/Yin_T_A0007_v1.md#decision-determinant-converse-fails) completes the original converse objective by [C495](../claims/Yin_C_A0495_v1.md#decision-reviewed-determinant-separation).
 The nonsofic quotient was selected from finite presentations.
 The proof does not identify it with the particular central extension studied here.
-The [upgraded contract](../tasks/Yin_T_A0007_v3.md#contract) retains this route to test \(D(G)\) directly on explicit hyperlinear nonsofic extensions.
+The [upgraded contract](../tasks/Yin_T_A0007_v4.md#contract) retains this route to test \(D(G)\) directly on explicit hyperlinear nonsofic extensions.
+
+On 15 December 2026 the [incidence quotient test](Yin_S_A0033.md#current-question-or-precise-target) led to a constraint on maps into these examples.
+The [factorization in C643](../claims/Yin_C_A0643_v1.md#decision-reviewed-central-lift) concerns maps from a group with zero rational second cohomology.
+For those sources the map to a central quotient of a group satisfying the bound already factors through a group satisfying it.
+The [common line calculation](../claims/Yin_C_A0644_v1.md#decision-reviewed-common-lines) applies to both rational covers and the group of C467.
+A direct calculation on the target would have to see a relation outside this class of source maps or give a positive estimate.

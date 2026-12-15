@@ -176,3 +176,17 @@ The group-ring application requires the stated coverage and distinctness assumpt
 In the geometry of C607 the [integer vector count of C613](../claims/Yin_C_A0613_v1.md#decision-reviewed-integer-vector-counts) limits lifting on just one side while leaving the other completely free.
 When \(\log q\) is of order \(X\) for the varying geometries there, the required number of polynomially bounded integer vectors has order \(X^7/\log X\), counting separately for each geometry.
 Investigate whether group relations between different products can reduce the cost after the interpolation, without having to shorten these lists.
+
+## One target at all powers of a prime
+
+On 15 December 2026 [C642](../claims/Yin_C_A0642_v1.md#decision-reviewed-all-precisions) established a different use of the two factors from C607.
+For \(c=1-s\) central, \(c I_t=UV+pD\) gives a factorization of \(c^a I_t\) through the same \(b<t\) columns modulo \(p^a\).
+A binomial expansion and then one HNN extension give the fixed target \(c I_t\) at all precisions.
+The [kernel calculation](../claims/Yin_C_A0642_v1.md#the-residual-and-its-positive-singular-values) gives a lower bound \(t-b\) on the mass of positive singular values below or at \(2p^{-a}\), for an integral residual with a fixed number of rows.
+
+The issue for [C616](../claims/Yin_C_A0616_v1.md#statement) is the cost of computing that integral residual.
+The [path argument](../claims/Yin_C_A0642_v1.md#exponential-support-required-before-signed-cancellations) and [right inverse argument](../claims/Yin_C_A0642_v1.md#signed-lifts-when-the-fixed-right-factor-has-a-bounded-right-inverse) give linear lower bounds on gate counts for specific lifts.
+The [independent review](../audits/reviews/Yin_R_A0593_v1.md#support-and-signed-cancellations) also checks the alternative with a square-summable right inverse and tail exponent greater than two.
+Test a right factor without the indicated decay or vary both factors.
+A successful circuit has to satisfy the small-order condition in C642, including its logarithmic terms, or use a transfer with a genuinely smaller loss.
+Increasing only the modulus is insufficient.

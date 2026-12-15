@@ -243,6 +243,11 @@ Finite-subgroup projective generation with a separately known semisimple target 
 
 The [two-tree theorem](../claims/Yin_C_A0439_v1.md#decision-reviewed-tree-exchange), with [independent review](../audits/reviews/Yin_R_A0381_v1.md#tree-exchange), excludes odd solutions in the factor exchange for locally finite trees with finite pair stabilizers and a torsion-free group.
 The corresponding denominator is one, even with infinite quotient graph.
+The [bounded-torsion extension in S36](../claims/Yin_C_A0640_v1.md#decision-reviewed-tree-induction) shows what persists for the same action without torsion-freeness.
+The lifting argument now keeps equivariant projective summands over the original group algebra.
+Finite-subgroup induction then gives the full center-valued conclusion when the orders of the pair stabilizers are uniformly bounded.
+The finite generation step uses the second tree through stabilizers with finite intersection.
+A third permuted tree would require an argument for larger intersections even when the stabilizers of triples are finite.
 For a finite extension exchanging two classes of free vertex groups with nontrivial intersection, the [working argument](../drafts/Yin_D_A0083.md#the-intended-application-to-two-classes) proposes using the intersection as coefficient subgroup.
 The [projective lifting result](../claims/Yin_C_A0440_v1.md#decision-reviewed-commensurated-vertex) supplies integrality on projectives over that intermediate ring.
 The expansion and finite generation arguments with division rings of stabilizers are unfinished, so there is no extension of the two-tree theorem to this case here.

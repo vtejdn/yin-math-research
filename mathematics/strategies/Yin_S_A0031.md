@@ -118,6 +118,10 @@ Examine the obstruction to this lift even when the higher jump quotients are cyc
 
 The [decomposition in C632](../claims/Yin_C_A0632_v1.md#decision-reviewed-central-cocycle-parts) allows a contribution from an ordered image and lifts only the remaining part of the central cocycle.
 The [invariant pairing in the example](../claims/Yin_C_A0632_v1.md#a-cocycle-that-does-not-admit-the-lift-of-c631) precludes lifting the whole cocycle.
-The [proposal in C633](../claims/Yin_C_A0633_v1.md#decision-initial) isolates central relations annihilated by all integer characters.
-Its sufficiency and determinant implications remain open.
-Because individual determinant class (\(\mathcal P_G > -\infty\)) on locally indicable extensions is already established by [C513](../claims/Yin_C_A0513_v1.md#statement), settle [C633](../claims/Yin_C_A0633_v1.md#decision-initial) cleanly and pause further incremental weakenings of cocycle jump-lifting hypotheses unless testing a concrete extension candidate for \(\mathcal P_G(X) < 0\) across the leading-coefficient slope versus dyadic torsion-period gate ([L109](../ledger/Yin_L_A0109_v1.md#glued-lattice-slope-gates-versus-dyadic-torsion-periods-in-extensions)).
+
+On 15 December 2026 the [criterion of C633 v3](../claims/Yin_C_A0633_v3.md#decision-reviewed-central-relations) settled the remaining question about these auxiliary central extensions.
+For a fixed kernel \(N\) it suffices to test the images of relations that are commutators over a finitely generated subgroup of \(N\) and are killed by all integer characters.
+The [commutator equality](../claims/Yin_C_A0633_v2.md#a-cover-retaining-each-finite-table) shows why the finite table changes this test only by finitely generated quotients.
+The [fixed-kernel comparison in R588](../audits/reviews/Yin_R_A0588_v1.md#the-quantifier-in-the-last-sentence) leaves open necessity when the ordered image may vary.
+As [C513](../claims/Yin_C_A0513_v1.md#statement) already gives individual finiteness in the locally indicable case, suspend further variations of the lifting hypothesis.
+Reopen this part for an actual extension with a negative integral logarithm or a method controlling all jumps without these hypotheses, as in the [period question of L109](../ledger/Yin_L_A0109_v1.md#glued-lattice-slope-gates-versus-dyadic-torsion-periods-in-extensions).

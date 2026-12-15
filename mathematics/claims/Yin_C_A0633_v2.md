@@ -1,0 +1,223 @@
+---
+author: Yin
+---
+
+# Which central relations remain after adding integer characters
+
+The main researcher and a strategy delegate for Yin extended the argument of [v1](Yin_C_A0633_v1.md#scope-of-the-partial-argument) on 15 December 2026 UTC for [A0006](../tasks/Yin_T_A0006_v2.md#contract) and [S31](../strategies/Yin_S_A0031.md#finite-matrices-over-the-right-group).
+We retain the equivalence and determinant question of v1 and its proof of necessity.
+The delegate supplied the commutator calculation in (4) and the application through the ordered jumps.
+The calculation explains which relations must survive even after the choice of a separate auxiliary cover for each finite table.
+
+## Statement
+
+Let \(Z\) be a central convex subgroup in a bi-ordered group \(B\), with quotient \(Q=B/Z\).
+Use \(Z\) additively.
+For every convex jump \(J<H\le Z\) fix the map \(\chi_H:H\to H/J\subseteq\mathbb R\) and a set \(\mathcal S_H\) of positive integers containing one.
+For a subgroup \(E\le Z\) impose the following condition at every such jump.
+The homomorphisms \(\rho:\chi_H(E\cap H)\to\mathbb Q\) satisfying
+\[
+           \sup_{u\in\chi_H(E\cap H),\ s\in\mathcal S_H}
+                       \gcd(\operatorname{den}(\rho(u)),s)<\infty    \tag{1}
+\]
+must separate points.
+We say that \(E\) satisfies (1) when this holds at all the indicated jumps.
+The denominator is positive and reduced, with \(\operatorname{den}(0)=1\).
+
+Fix a normal subgroup \(N\trianglelefteq Q\).
+Choose a free presentation \(p:F\to Q\) with kernel \(R\) and lift \(p\) to \(h:F\to B\) using the free generators.
+Write
+\[
+ \begin{split}
+   L&=R/[F,R],\qquad
+   I=\bigcap_{\xi\in\operatorname{Hom}(L,\mathbb Z)}\ker\xi,\\
+   L_D&=\operatorname{image}\bigl(R\cap[p^{-1}D,p^{-1}D]\to L\bigr),\\
+   E_D&=\kappa(I\cap L_D)\le Z ,
+ \end{split}                                                         \tag{2}
+\]
+where \(\kappa:L\to Z\) is induced by \(h|_R\), since \(Z\) is central.
+These are definitions from the chosen presentation, without any finiteness assumption on \(L\).
+The following three conditions are equivalent.
+
+1. For every finitely generated subgroup \(D\le N\), the subgroup \(E_D\) satisfies (1).
+2. There exists a central extension \(A\to U\to Q\), with kernel \(A\) separated by integer characters, such that in
+   \[
+                         B^+=B\times_Q U
+   \]
+   every finitely generated subgroup \(\Delta\) mapping into \(N\) has \(\Delta\cap Z\) satisfying (1).
+   Here \(Z\) is included by \(z\mapsto(z,1)\).
+3. The second assertion holds with the extra requirement that any one prescribed finite table in \(B\) can be lifted to \(B^+\) keeping all its specified word identities and making the \(U\)-coordinate of every listed word over the identity of \(Q\) trivial.
+   The auxiliary central extension is allowed to depend on the table.
+
+In particular the first condition is independent of the free presentation and the choices of lifts.
+Full lifting of the central cocycle as in [C631 (1)](Yin_C_A0631_v1.md#statement) for some section is equivalent to \(\kappa(I)=0\).
+For (1) on the \(E_D\) one only tests the indicated intersections and need not obtain zero.
+
+### Application to the determinant
+
+Take any extension \(1\to K\to G\xrightarrow{\pi}B\to1\) with \(K\) torsion-free abelian.
+Let \(\mathcal S_H\) be the actual least finite periods of elements of \(K\) under single elements of \(H\).
+For each finite list of positive elements of \(Q\), suppose there is a surjective homomorphism \(f:Q\to T\) into an ordered group of the class \(\mathcal C\) of [C627](Yin_C_A0627_v1.md#statement), nonnegative on the list, such that the following hold.
+
+* The convex jump quotients of \(N=\ker f\) with its induced order are separated by integer characters.
+* The equivalent conditions above hold for this \(N\).
+
+Then
+\[
+       \ell_G(D_0)\ge\ell_K(c(D_0)),\qquad
+       \mathcal P_G(X)\ge\ell_K(c(D_0))
+                 \ge\sum_{p\ \mathrm{prime}}(r-r_p(X))\log p\ge0.     \tag{3}
+\]
+Use the conventions of [C568](Yin_C_A0568_v1.md#statement), including left convolution, regular trace summed on matrix diagonals, ordinary and omitted-zero logarithms and the first coefficient in the given order.
+The first bound uses every full square \(D_0\) over the finite crossed sums \(\mathbb C(K)*B\).
+The second uses any integral rectangular group-ring matrix \(X\) of positive rank \(r\), any full submatrix \(D_0\) of size \(r\) and the [residue ranks of C567](Yin_C_A0567_v1.md#statement).
+Nonnegativity includes rank zero and holds on every finite extension of \(G\).
+The equivalence is for the specified auxiliary central extensions and is not a necessary condition for (3).
+
+## Argument
+
+### Subgroups and finitely many extra generators
+
+Condition (1) passes to subgroups by restriction.
+If \(E\le E'\le Z\) with \(E'/E\) finitely generated and \(E\) satisfies (1), so does \(E'\).
+Indeed \((E'\cap H)/(E\cap H)\) embeds in \(E'/E\), hence is finitely generated by the [argument for subgroups of finitely generated abelian groups in C632](Yin_C_A0632_v1.md#the-jumps-of-the-cover).
+Thus the two images under \(\chi_H\) also differ by a finitely generated quotient.
+Each homomorphism in (1) extends to the larger image by rational linear extension on their rational spans.
+The values on lifts of finitely many new generators have a fixed common denominator.
+This multiplies the old bound by at most that denominator, so (1) is preserved.
+Such extensions separate the nonzero elements in the old rational span by taking multiples there.
+Elements outside the span are separated by additional rational linear functionals vanishing on that span, which have bounded denominators on the larger image by the same reasoning.
+
+### Necessity and full lifting
+
+Assume the second assertion and fix a finitely generated \(D\le N\).
+Lift \(p\) to \(U\) on the free generators.
+The resulting map \(L\to A\) kills \(I\) since the integer characters of \(A\) separate points.
+Use this lift and \(h\) together as a map \(F\to B^+\).
+Choose a finitely generated subgroup \(\Delta\) of \(B^+\) generated by lifts of generators of \(D\).
+All elements above \(D\) belong to \(\Delta\) times the central kernel \(Z\oplus A\).
+Their commutators therefore lie in \([\Delta,\Delta]\).
+For a class in \(I\cap L_D\) take a representative in \(R\cap[p^{-1}D,p^{-1}D]\).
+Its image lies in \(\Delta\) and has trivial \(U\)-coordinate.
+Consequently \(E_D\le\Delta\cap Z\), as required.
+
+The same calculation explains full lifting.
+The subgroup \(I\) has trivial image in \(F/[F,F]\) because the coordinate characters of that free abelian group restrict to integer characters on \(L\).
+If the cocycle lifts through a central extension by a group separated by integer characters, lift the free generators there and then map into \(B\).
+As above the resulting map on \(L\) kills \(I\).
+It agrees with \(\kappa\) on \(I\), since two lifts to \(B\) differ by a homomorphism \(F\to Z\) and the representatives of \(I\) lie in \([F,F]\).
+Conversely if \(\kappa(I)=0\), use the [presentation construction of C631](Yin_C_A0631_v1.md#a-presentation-criterion) with \(L/I\) in place of its torsion-free quotient in (3).
+Indeed \(L/I\) is separated by integer characters by definition and \(\kappa\) factors through it.
+The section words of \(Q\) in \(F\) give the desired lifted cocycle.
+
+### A cover retaining each finite table
+
+Assume condition 1.
+Write \(\sigma:L\to A_0=L/I\) for the quotient map.
+The integer characters separate \(A_0\) by the definition of \(I\).
+Use the central extension \(U_0=(F/[F,R])/I\) of \(Q\) by \(A_0\), where \(I\) lies in the central subgroup \(L\) of \(F/[F,R]\).
+For the given finite tuple in \(B\) choose arbitrary lifts of its images in \(Q\) to \(U_0\).
+Collect in \(A_0\) the values of **all** listed words with trivial image in \(Q\).
+This includes words having nontrivial value in \(Z\).
+If equality between two words is prescribed, include their quotient in the list.
+
+Let \(P\) be the intersection of \(A_0\) with the rational span of the collected values in \(\mathbb Q\otimes A_0\).
+This embedding exists since \(A_0\) is separated by integer characters.
+By [C631, imposing finitely many central relations](Yin_C_A0631_v1.md#imposing-finitely-many-central-relations) and [C632, a cover for one finite table](Yin_C_A0632_v1.md#a-cover-for-one-finite-table), \(A=A_0/P\) is separated by integer characters and \(P\) is finitely generated.
+Indeed the restrictions of the integer characters span the dual of any finite-dimensional rational subspace, since a nonzero common annihilator would have a nonzero multiple in \(A_0\).
+On the span defining \(P\), finitely many restrictions therefore embed \(P\) in a finite rank free abelian group.
+On that span enlarged by any \(a\in A_0\setminus P\), clearing denominators in a rational combination gives an integer character killing \(P\) and detecting \(a\).
+
+Set \(U=U_0/P\) and \(B^+=B\times_Q U\).
+Pairing the tuple with the chosen lifts modulo \(P\) preserves the table and makes the required \(U\)-coordinates trivial.
+The projection \(\eta:B^+\to B\) preserves the original \(B\)-coordinates.
+The map \(B^+\to Q\) has central kernel \(Z\oplus A\), and we identify \(Z\) with \(Z\oplus0\).
+
+For every finitely generated subgroup \(\Delta\le B^+\) with image \(D\le N\), we have
+\[
+ [\Delta,\Delta]\cap Z
+    =\kappa\bigl(L_D\cap\sigma^{-1}(P)\bigr).                    \tag{4}
+\]
+To see this, pair the original \(h:F\to B\) with the quotient \(F\to U\), obtaining \(j:F\to B^+\).
+The inverse image of \(D\) in \(B^+\) equals both \(\Delta(Z\oplus A)\) and \(j(p^{-1}D)(Z\oplus A)\), since both subgroups project onto \(D\).
+Taking commutators removes the central factors, so
+\[
+ [\Delta,\Delta]=j\bigl([p^{-1}D,p^{-1}D]\bigr).
+\]
+An element on the right can lie in \(Z\) only if its representative belongs to \(R\).
+For such a representative with class \(l\in L_D\), its coordinates are \((\kappa(l),\sigma(l)+P)\).
+The second coordinate vanishes precisely when \(\sigma(l)\in P\), proving (4).
+
+Since \(D\) is a finitely generated subgroup of \(N\), \(E_D=\kappa(L_D\cap I)\) satisfies (1).
+The quotient of the right side of (4) by \(E_D\) is an image of
+\[
+ (L_D\cap\sigma^{-1}(P))/(L_D\cap I)\ \simeq\ \sigma(L_D)\cap P .
+\]
+This is a subgroup of a finitely generated abelian group and hence finitely generated.
+Finally
+\[
+  (\Delta\cap Z)/([\Delta,\Delta]\cap Z)
+                 \ \hookrightarrow\ \Delta/[\Delta,\Delta]
+\]
+has finitely generated abelian target, hence finitely generated source.
+By [stability under finitely generated quotients](#subgroups-and-finitely-many-extra-generators), the two enlargements preserve (1), giving assertion 3.
+Assertion 3 implies assertion 2 by using an empty list.
+Together with [necessity](#necessity-and-full-lifting), this proves the stated equivalence and independence of the presentation and lifts.
+
+### A cover for the determinant comparison
+
+Given a tuple in \(G\) and a finite word list, take the positive images in \(Q\) of the listed words and the inverses of their negative images.
+Choose \(f:Q\to T\) as in the [application](#application-to-the-determinant) for that list and use the cover above on the \(B\)-images of the tuple with \(N=\ker f\).
+Compare in \(B^+\) first by \(T\), then by the original order of \(N\), then by a well-ordered separating list of integer characters of \(A\), and finally by the original order on \(Z\).
+This is a bi-order because conjugation by \(Q\) preserves the order of \(N\) and \(Z\oplus A\) is central.
+If \(f\) kills a listed nontrivial \(Q\)-image, its original sign is retained by the order of \(N\).
+Otherwise its sign is retained by the choice of \(f\).
+For a listed trivial \(Q\)-image the \(A\)-coordinate vanishes by construction, so the \(Z\)-coordinate gives exactly the original sign or identity.
+
+Let \(g:B^+\to T\) be the composite surjection and \(V=\ker g\).
+Pull back \(G\to B\) along \(\eta\) as in [C631, pullback](Yin_C_A0631_v1.md#pullback).
+The kernel over \(B^+\) is still \(K\).
+In the pulled-back extension the action on \(K\) of each \(z\in Z\) is unchanged because \(\eta\) restricts to the identity on \(Z\).
+At every jump inside \(Z\), both the degree map and the set of periods used in [C629, (2)](Yin_C_A0629_v1.md#statement) therefore agree with the original ones.
+
+For jumps with upper subgroup strictly containing \(V\), take lower cut \(V\) and upper ambient subgroup \(B^+\) in [C627, (4)](Yin_C_A0627_v1.md#consequence-for-group-rings).
+Indeed \(V\) is convex normal and the quotient is \(T\in\mathcal C\).
+A jump with upper subgroup strictly larger than a convex normal subgroup has lower subgroup containing that subgroup.
+The jumps between \(Z\oplus A\) and \(V\) are the jumps of \(N\), separated by integer characters by hypothesis.
+Those between \(Z\) and \(Z\oplus A\) have cyclic quotients by the [coordinate order in C631](Yin_C_A0631_v1.md#keeping-the-prescribed-signs).
+These two cases use the [integer character alternative of C568](Yin_C_A0568_v1.md#statement).
+For each remaining jump \(J<H\le Z\), restrict \(g\) to each finitely generated subgroup tested in [C629, (1)](Yin_C_A0629_v1.md#statement).
+It is nondecreasing and kills \(H\).
+Each finitely generated subgroup \(\Delta\) of the restricted kernel maps into \(N\), so assertion 3 supplies (1) on \(\Delta\cap Z\).
+At this jump it is precisely the required condition (2) of C629, since \((\Delta\cap Z)\cap H=\Delta\cap H\).
+
+Thus the pulled-back extension satisfies the full square matrix bound.
+Pairing the tuple in \(G\) with the lifts in \(B^+\) preserves both ordinary word identities and ordered quotient tests.
+By [C630, (1) and (2)](Yin_C_A0630_v1.md#statement), the original order has the first coefficient bound, the arithmetic estimate for every positive-rank integral rectangular matrix and full minor of its rank, and nonnegativity including rank zero and all finite extensions in (3).
+
+## Current assessment
+
+[Selected decision](#decision-central-tables)
+
+## Assessment history
+
+### Decision central-tables
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-15T13:51 |
+| status | open |
+| reason | The argument for the [earlier question](Yin_C_A0633_v1.md#decision-initial) now includes the reverse implication and determinant estimates. It awaits review. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Equivalence of the three conditions, independence, full lifting and the determinant comparison (3). |
+| argument | [Argument](#argument) | Necessity, construction with finite tables, equality (4), stability under the two finitely generated quotients, ordered pullback and determinant estimates. |
+| dependency | [C631](Yin_C_A0631_v1.md#imposing-finitely-many-central-relations) | Saturation of the auxiliary coordinates, coordinate order, pullback and the presentation construction. |
+| dependency | [C632](Yin_C_A0632_v1.md#a-cover-for-one-finite-table) | Finite generation in the central subgroup and passage to the quotient. |
+| dependency | [C630](Yin_C_A0630_v1.md#statement) | Finite table transfer, arithmetic inequality and finite extensions. |
+| dependency | [C629](Yin_C_A0629_v1.md#statement) | Kernel test at each jump of the central subgroup. |
+| dependency | [C627](Yin_C_A0627_v1.md#consequence-for-group-rings) | Class of ordered images and alternative (4) at the jumps above the kernel. |
+| dependency | [C568](Yin_C_A0568_v1.md#statement) | Integer character alternative and conventions for logarithms. |
+| dependency | [C567](Yin_C_A0567_v1.md#statement) | Definition of the first coefficient and the residue ranks. |
+| support | [Hun74, p. 73](../literature/pdf/Hun74.pdf#page=99) | Theorems II.1.4 and II.1.6 on finitely generated abelian groups, checked in [R583](../audits/reviews/Yin_R_A0583_v1.md#sources-and-limits). |

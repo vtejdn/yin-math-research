@@ -4,7 +4,7 @@ author: Yin
 
 # Yin_T_A0007: Hyperlinear Determinant Manuscripts and Notes
 
-Primary Task: [Yin_T_A0007](../../../tasks/Yin_T_A0007_v3.md#contract).
+Primary Task: [Yin_T_A0007](../../../tasks/Yin_T_A0007_v4.md#contract).
 This project folder collects manuscripts and standalone notes associated with `Yin_T_A0007`.
 No main Task manuscript (`paper/`) has been started yet; the folder currently holds one standalone short research note.
 

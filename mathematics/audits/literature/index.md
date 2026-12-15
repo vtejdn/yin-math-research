@@ -375,6 +375,20 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Tho26/Yin_U001](Tho26/Yin_U001.md#tho26-u001) | ArXiv v1 relative Stinespring near-inclusion repair, conditional-median no-drift for infranormal Kazhdan pairs, and non-hyperlinearity of the amalgamated double. |
 | [Zen26/Yin_U001](Zen26/Yin_U001.md#zen26-u001) | ArXiv v2 torsion-free Kazhdan infranormal pair, ten-line non-hyperlinear split permutational wreath extension, and twisted crossed-product QWEP permanence. |
 | [SS26/Yin_U001](SS26/Yin_U001.md#ss26-u001) | ArXiv v2 Kazhdan Property (T) for higher Brin--Thompson groups \(nV\) and elementary matrix groups at large \(n\), and Fournier-Facio's finitely presented simple non-hyperlinear deduction. |
-| [CF26/Yin_U001](CF26/Yin_U001.md#cf26-u001) | ArXiv v1 cocycle-hyperlinearity equivalences, mod-4 Schur-multiplier inflation on \(\operatorname{SL}_n(\mathbb Z)\), and amenable-edge graph-of-groups hyperlinearity permanence. |
-| [JZ26/Yin_U001](JZ26/Yin_U001.md#jz26-u001) | ArXiv v1 CAT(-1) polygon complex \(N\) of finite abelian groups, central-\(C_\ell\) character projections, and wreath-free word-hyperbolic direct-finiteness counterexamples. |
-| [BJ26/Yin_U001](BJ26/Yin_U001.md#bj26-u001) | ArXiv v1 Kazhdan-center nonsoficity criterion and explicit hyperlinear nonsofic \(S\)-arithmetic and rational Jacobi central quotients \(K_\ell\) and \(P_n\). |
+| [CF26/Yin_U001](CF26/Yin_U001.md#cf26-u001) | Circle-valued twists, integral Schur multipliers in ranks at least three, and amalgamated products and HNN extensions over amenable groups. |
+| [JZ26/Yin_U001](JZ26/Yin_U001.md#jz26-u001) and [JZ26 unaudited discovery overview](JZ26/readme.md#unaudited-discovery-overview) | Incidence group, actual high-girth parameters, modular projection identity and the two later group extensions. |
+| [BLR08/Yin_U001](BLR08/Yin_U001.md#blr08-u001) and [BLR08 unaudited discovery overview](BLR08/readme.md#unaudited-discovery-overview) | Integral induction from finite subgroups for the ordinary group ring. |
+| [BR07/Yin_U001](BR07/Yin_U001.md#br07-u001) and [BR07 unaudited discovery overview](BR07/readme.md#unaudited-discovery-overview) | Assembly with additive categories and ordinary ring coefficients. |
+| [LR05/Yin_U001](LR05/Yin_U001.md#lr05-u001) and [LR05 unaudited discovery overview](LR05/readme.md#unaudited-discovery-overview) | Finite orbit maps and the induction argument in degree zero. |
+| [Weg12/Yin_U001](Weg12/Yin_U001.md#weg12-u001) and [Weg12 unaudited discovery overview](Weg12/readme.md#unaudited-discovery-overview) | Algebraic K-theory assembly for CAT(0) groups. |
+| [Weg15/Yin_U001](Weg15/Yin_U001.md#weg15-u001) and [Weg15 unaudited discovery overview](Weg15/readme.md#unaudited-discovery-overview) | Finite wreath products, directed colimits and finite-index overgroups. |
+| [Lea13/Yin_U001](Lea13/Yin_U001.md#lea13-u001) and [Lea13 unaudited discovery overview](Lea13/readme.md#unaudited-discovery-overview) | Flag links and CAT(0) universal covers of cube complexes. |
+| [Pas97/Yin_U001](Pas97/Yin_U001.md#pas97-u001) and [Pas97 unaudited discovery overview](Pas97/readme.md#unaudited-discovery-overview) | Semiprimitivity of group algebras of locally finite groups. |
+| [Nic13/Yin_U001](Nic13/Yin_U001.md#nic13-u001) and [Nic13 unaudited discovery overview](Nic13/readme.md#unaudited-discovery-overview) | Residual finiteness of finitely generated linear groups. |
+| [DG21 unaudited discovery overview](DG21/readme.md#unaudited-discovery-overview) | Upper central quotients and the presentation of the nilpotent multiplier. |
+| [LS08 unaudited discovery overview](LS08/readme.md#unaudited-discovery-overview) | The finite coset covering lemma for arbitrary groups. |
+| [Boy78 unaudited discovery overview](Boy78/readme.md#unaudited-discovery-overview) | The closed unit disk and the finite set of polynomials of powers. |
+| [LBMB18 unaudited discovery overview](LBMB18/readme.md#unaudited-discovery-overview) | Rigid stabilizers and micro-supported actions. |
+| [FNT20 unaudited discovery overview](FNT20/readme.md#unaudited-discovery-overview) | Infinite exponent for rigid level stabilizers. |
+| [BJ26/Yin_U001](BJ26/Yin_U001.md#bj26-u001) | Theorem B on central elements of a Kazhdan subgroup, the independent diagonal blocks for prime parameters and the rational Jacobi covers. |
+| [Pra09 unaudited discovery overview](Pra09/readme.md#unaudited-discovery-overview) | The character formula for automorphisms of a finite abelian Weyl system. |

@@ -8,7 +8,7 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0008_v1](../tasks/Yin_T_A0008_v1.md#contract) | Settle direct-product permanence \(D(G)\Longleftrightarrow D^\infty(G)\) and single-group modular stable finiteness and \(p\)-adic rational evaluation faithfulness (Branch 1 of the intrinsic characterization contract). |
+| [Yin_T_A0008_v2](../tasks/Yin_T_A0008_v2.md#contract) | Settle mixed direct-product permanence and its implication \(D(G)\Longrightarrow D^\infty(G)\) and single-group modular stable finiteness and \(p\)-adic rational evaluation faithfulness (Branch 1 of the intrinsic characterization contract). |
 | [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Determine whether the integral determinant bound on a single group \(G\) transfers to all finite direct powers \(G^b\) and mixed direct products, and characterize injectivity of the \(p\)-adic-to-analytic rational evaluation homomorphism. |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Test whether integral rank and determinant bounds on a torsion-free group persist on finite direct powers and force positive-characteristic matrix stable finiteness on \(G\) itself. |
 | [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#contract) | Decide direct-power determinant and rank stability on finitely presented torsion-free groups where positive-characteristic one-sided inverse lifts would obstruct direct-power closure. |
@@ -18,7 +18,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Unified route for single-group versus direct-power determinant permanence, p-adic completed rational evaluations, and same-group modular stable finiteness; test finitary linear actions in the witness characteristic and single-copy Witt-carry defect elimination. |
+| priority | Unified route for single-group versus direct-power determinant permanence, p-adic completed rational evaluations, and same-group modular stable finiteness; extend the centralizer argument beyond the zero-radical case and test the converse on groups with known modular rank loss. |
 
 ## Feedback and lineage
 
@@ -51,13 +51,41 @@ Three previously separate investigations reduce to one shared algebraic-analytic
   Character and commutator bounds handle finite conjugacy classes ([C592](../claims/Yin_C_A0592_v1.md#decision-reviewed-finite-orbits)), nonnormal finite subgroups of locally finite normal subgroups ([C594](../claims/Yin_C_A0594_v1.md#decision-reviewed-arbitrary-action), [C595](../claims/Yin_C_A0595_v1.md#decision-reviewed-finite-lattices)), two Prüfer factors ([C597](../claims/Yin_C_A0597_v1.md#decision-reviewed-sparse-fourier)), perfect locally finite subgroups via twisted traces ([C600](../claims/Yin_C_A0600_v1.md#decision-reviewed-diagonal-products), [C601](../claims/Yin_C_A0601_v1.md#decision-reviewed-twisted-traces)), slow-growth involutions ([C614](../claims/Yin_C_A0614_v1.md#the-two-projections-for-an-involution)), solvable-quotient separation ([C612](../claims/Yin_C_A0612_v1.md#decision-reviewed-one-copy-lattices)), large abelian-section commutator images ([C615](../claims/Yin_C_A0615_v1.md#decision-reviewed-commutator-images)), and finitary permutation or prime-to-\(p\) linear actions ([C618](../claims/Yin_C_A0618_v1.md#decision-reviewed-finitary-traces), [C619](../claims/Yin_C_A0619_v1.md#decision-reviewed-finitary-permutation-quotients)).
 - **Remaining barriers:**
   1. For a prescribed support envelope, [C603](../claims/Yin_C_A0603_v1.md#decision-reviewed-computable-rank-gap) and [C606](../claims/Yin_C_A0606_v1.md#decision-reviewed-sharp-completed-tests) reduce testing to a single computable power \(G^b\), but unbounded word-length products in [C602](../claims/Yin_C_A0602_v1.md#decision-reviewed-all-rational-relations) have no uniform power exponent \(b\), and unrestricted integer families on two Prüfer groups outside \(\mathcal E_p(G)\) evade character-fiber sums.
-  2. When \(R_{\mathrm{sof}}(G)\) acts only by **finitary linear transformations in characteristic \(p\) itself**, normalizing the vector-permutation trace introduces powers of \(p\) in denominators that spoil \(p\)-adic integrality ([C619](../claims/Yin_C_A0619_v1.md#decision-reviewed-finitary-permutation-quotients)).
+  2. On a finitary linear action in characteristic \(p\) the vector permutation trace can lose arbitrarily many powers of \(p\) in normalization.
+     The [centralizer restriction of C638](../claims/Yin_C_A0638_v1.md#decision-reviewed-centralizer-restriction) avoids that normalization when a locally finite normal subgroup has infinite nontrivial conjugacy classes and zero Jacobson radical over \(\mathbb F_p\).
+     It does not apply directly to a nontrivial locally finite \(p\)-group.
+
+## Single-group restriction by conjugation
+
+On 15 December 2026 the proposed test on \(\operatorname{SL}_{\infty}(\mathbb F_{p^h})\) led to a restriction valid even if the group containing this normal subgroup is not locally finite.
+Instead of adjoining independent copies of \(G\), [C638 (4)](../claims/Yin_C_A0638_v1.md#obtaining-one-nonzero-coefficient-modulo-the-prime) uses the positions of conjugated labels in one finite subgroup to isolate a centralizer coefficient with an integral multiplier nonzero modulo \(p\).
+An ordered product of conjugates can be injective on the chosen finite sets even when the conjugates do not commute.
+The [dimension estimate (5)](../claims/Yin_C_A0638_v1.md#large-images-for-arbitrarily-high-powers-in-one-finite-subgroup) is uniform in the power once that finite subgroup has been fixed.
+The resulting [determinant estimate](../claims/Yin_C_A0638_v1.md#the-logarithm-on-the-centralizer) transfers the full bound without a loss at the prime.
+Restrictions may be repeated along descending chains, starting with \(G\) itself or with its sofic radical.
+
+Thus the single-group bound suffices at the indicated prime for the stable special linear group as radical, and more generally when the centralizer reached this way passes the coefficient test.
+The normalization problem remains for arbitrary subgroups of a finitary linear group.
+The [augmentation ideal calculation](../claims/Yin_C_A0638_v1.md#scope-of-the-algebraic-input) shows exactly why one cannot assume (5) for locally finite \(p\)-groups.
+This separates the two characteristic-\(p\) examples in the original proposal.
 
 ## Next step and decision conditions
 
-1. **Characteristic-\(p\) finitary linear radical test (proof vs counterexample gate):**
-   Test a locally finite group \(R\) admitting a faithful finitary linear representation over \(\mathbb F_p\) (such as \(\operatorname{SL}_\infty(\mathbb F_p)\) or an infinite-dimensional transvection group embedded as the sofic radical of a finitely generated group) to determine whether single-copy \(D(G)\) forces \(\ker\mathrm{ev}_p=0\) via polynomial invariants of unipotent blocks, or whether a pair \((G_1,G_2)\) of \(D\)-positive groups can violate \(D(G_1\times G_2)\) (compare the free-product permanence probe in [Yin_S_A0034](Yin_S_A0034.md#route)).
-2. **Order-two residue exclusion on a single group:**
-   Resolve the surviving two-term residue case at \(p=2\) with relative order two in [C598](../claims/Yin_C_A0598_v1.md#decision-reviewed-singular-lifts) using only single-group determinant inequalities on \(G\).
-3. **Internal conjugate replacement for external coordinates:**
-   Test whether the independent direct-power coordinates in [C473](../claims/Yin_C_A0473_v1.md#decision-reviewed-coset-coefficients) and [C600](../claims/Yin_C_A0600_v1.md#decision-reviewed-diagonal-products) can be simulated inside a single non-abelian group \(G\) by HNN or wreath-like internal conjugates on non-commuting supports.
+1. Test whether the coefficient bound of [C615](../claims/Yin_C_A0615_v1.md#statement) rules out a nonzero family in the remaining locally finite \(p\)-groups.
+   A useful step must control all precisions with the same support envelope or exhibit a family that defeats the bound.
+2. Seek analogues of [C638](../claims/Yin_C_A0638_v1.md#statement) for infinite-order normal subgroups.
+   In particular test products of differences whose logarithm is zero, keeping the contribution on the actual support of a singular matrix.
+3. For the two-term obstruction of [C604](../claims/Yin_C_A0604_v1.md#the-case-of-an-involution), try to separate the two character components without higher direct powers, including a central involution over a radical of exponential growth.
+4. For the converse question, distinguish a modular factorization through too few columns from a one-sided inverse over the same group.
+   Test stable finiteness on the original incidence group of [JZ26](../audits/literature/JZ26/Yin_U001.md#jz26-u001) before adding stable letters, and keep the requirement on all direct powers in [A0008](../tasks/Yin_T_A0008_v2.md#contract).
+
+## Restrictions for infinite-order groups
+
+[C646](../claims/Yin_C_A0646_v1.md#decision-reviewed-multipliers) replaces a finite subgroup in the isolation step by a Følner set.
+For torsion-free elementary amenable groups the induction removes a multiplier that is nonzero modulo the prime even if the group has exponential growth.
+The [action argument](../claims/Yin_C_A0646_v1.md#actions-on-hausdorff-spaces) uses disjoint open sets to obtain internal commuting factors from rigid stabilizers.
+[R597](../audits/reviews/Yin_R_A0597_v1.md#finding) independently checked both mechanisms.
+In particular \(D(G)\) suffices for all the primewise implications if the intersection of kernels of maps to sofic groups is torsion-free elementary amenable.
+The [incidence image criterion](../claims/Yin_C_A0644_v1.md#decision-reviewed-common-lines) forces failure of evaluation faithfulness and the determinant bound together under its strict inequality.
+It leaves stable finiteness of the initial group undecided.
+For an arbitrary torsion-free amenable group, test whether the same exclusion of denominators on its integral group ring already requires the positive-characteristic domain property or whether the integral logarithm itself rules out the problematic denominators.

@@ -561,6 +561,20 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0581](Yin_R_A0581_v1.md#finding) | Determinant inequalities under finite multiplication tests in C630 | [v1](Yin_R_A0581_v1.md) |
 | [Yin_R_A0582](Yin_R_A0582_v1.md#finding) | Central covers for ordered quotients in C631 | [v1](Yin_R_A0582_v1.md) |
 | [Yin_R_A0583](Yin_R_A0583_v1.md#finding) | Decomposition of a central cocycle in C632 | [v1](Yin_R_A0583_v1.md) |
+| [Yin_R_A0584](Yin_R_A0584_v1.md#finding) | Canonical-trace divergence with complex coefficients and unitary liberation in C635 | [v1](Yin_R_A0584_v1.md) |
+| [Yin_R_A0585](Yin_R_A0585_v1.md#finding) | Block series and Diophantine convergence for the lamplighter pencil in C634 | [v1](Yin_R_A0585_v1.md) |
+| [Yin_R_A0586](Yin_R_A0586_v1.md#finding) | Random microstates and determinant estimates over CM fields in C636 | [v1](Yin_R_A0586_v1.md) |
+| [Yin_R_A0587](Yin_R_A0587_v1.md#finding) | Integral linearization and the resolvent along free unitary Brownian motion in C637 | [v1](Yin_R_A0587_v1.md) |
+| [Yin_R_A0588](Yin_R_A0588_v1.md#reinspection-of-the-sufficient-criterion) | Central relations and a sufficient criterion for determinants in [C633 v3](../../claims/Yin_C_A0633_v3.md#statement), including the [v2 scope issue](Yin_R_A0588_v1.md#finding) | [v1](Yin_R_A0588_v1.md) |
+| [Yin_R_A0589](Yin_R_A0589_v1.md#finding) | Centralizer restriction for determinants and single-group evaluation faithfulness in C638 | [v1](Yin_R_A0589_v1.md) |
+| [Yin_R_A0590](Yin_R_A0590_v1.md#finding) | Projective induction and sharp denominators through one or two trees in C640 | [v1](Yin_R_A0590_v1.md) |
+| [Yin_R_A0591](Yin_R_A0591_v1.md#finding) | Sections of all sizes and the prime-power test for finite extensions in C639 | [v1](Yin_R_A0591_v1.md) |
+| [Yin_R_A0592](Yin_R_A0592_v1.md#finding) | Singular limits and simultaneous prime bounds on unitary models in C641 | [v1](Yin_R_A0592_v1.md) |
+| [Yin_R_A0593](Yin_R_A0593_v1.md#finding) | One prime at all precisions, word length and circuit lower bounds in C642 | [v1](Yin_R_A0593_v1.md) |
+| [Yin_R_A0594](Yin_R_A0594_v1.md#finding) | Independent review of factorizations through groups satisfying the determinant bound | [v1](Yin_R_A0594_v1.md) |
+| [Yin_R_A0595](Yin_R_A0595_v1.md#finding) | Independent review of collapsed cyclic subgroups in incidence group images | [v1](Yin_R_A0595_v1.md) |
+| [Yin_R_A0596](Yin_R_A0596_v1.md#finding) | Independent review of restrictions on block and solvable unitary models | [v1](Yin_R_A0596_v1.md) |
+| [Yin_R_A0597](Yin_R_A0597_v1.md#finding) | Independent review of elementary amenable multipliers and restrictions from group actions | [v1](Yin_R_A0597_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
