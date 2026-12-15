@@ -100,6 +100,8 @@ For arbitrary drift, [strict expansion](../claims/Yin_C_F0424_v1.md#statement) a
 The [relative alignment](../claims/Yin_C_F0421_v3.md#statement) retains the loss through the [signed ratio for both parities](../claims/Yin_C_F0422_v2.md#statement).
 This yields [Brown convergence in probability for every affine realization with injective free denominator](../claims/Yin_C_F0418_v6.md#statement), on intersections with exact success and under either full-sequence regularization.
 The conditional assertion for exact evaluations requires success probabilities bounded away from zero.
+For ordinary potentials with a common inverse, [the input and inverse probes](../claims/Yin_C_F0427_v1.md#statement) reduce the whole family to diagonal logarithms and the denominator determinant on success.
+The [growth criteria](../claims/Yin_C_F0427_v1.md#growth) distinguish log powers at least one from power tests with a prescribed word length.
 For the converse, determine how independence constrains the [possible loss of large diagonal logarithms](../ledger/Yin_L_F0080_v3.md#shift) even when (L-off) is absent.
 One can test [early characteristic coefficients](../ledger/Yin_L_F0080_v6.md#early) against the effective cost of the exceptional sites.
 
@@ -111,4 +113,9 @@ The probability proof alone gives no summability when the number of useful chang
 For a fixed level, [sparse resampling](../claims/Yin_C_F0395_v1.md#proof) and [the inverse block estimate](../claims/Yin_C_F0396_v1.md#statement) give summable failures on the eligible dimensions under fixed laws.
 The proof uses a common bounded part of positive variance in every entry law.
 Triangular arrays can lose that property while meeting every fixed Lindeberg cutoff.
-Test whether [small signed minors containing the exceptional sites](../ledger/Yin_L_F0080_v6.md#local) quantify the determinant at one level, including its exact zeros and the probability of exact rational evaluation.
+The [proposal using small signed minors](../ledger/Yin_L_F0080_v6.md#local) yields [exact zero tests](../claims/Yin_C_F0425_v1.md#statement) after eliminating a possibly singular submatrix.
+Under (L-off) and (D-trunc) the [multiplicative comparison](../claims/Yin_C_F0426_v1.md#statement) has summable upper failures and vanishing lower failures.
+The [affine and scalar transfer](../claims/Yin_C_F0385_v19.md#statement) characterizes probability convergence and tests exact rational success.
+It also gives [universal upper-limit and positive moment criteria](../claims/Yin_C_F0385_v19.md#modes).
+For individual entry laws, evaluate these minima or bound them by direct information on the edges and diagonals.
+For almost-sure limits the lower estimate would still need a summability argument, even in cases when the minima are well controlled in probability.

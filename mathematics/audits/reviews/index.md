@@ -960,7 +960,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0392](Yin_R_F0392_v3.md#c-f0121-v2-finding) | Independent proof reviews of the simplified affine semicircular determinant proofs (`v2`/`v3`/`v4`) and structural-obstruction ledger (`v1`/`v2`/`v3`) | [v1](Yin_R_F0392_v1.md), [v2](Yin_R_F0392_v2.md), [v3](Yin_R_F0392_v3.md) |
 | [Yin_R_F0393](Yin_R_F0393_v1.md#pauli-fiber-finding) | Independent whole-proof findings for the exact Pauli-fiber elimination and the 16/45 positive-reference gap | [v1](Yin_R_F0393_v1.md) |
 | [Yin_R_F0394](Yin_R_F0394_v1.md#finding) | Independent whole-proof review of conditional support-equals-spectrum for matrix-valued affine elliptic and semicircular pencils (Yin_C_F0391) | [v1](Yin_R_F0394_v1.md) |
-| [Yin_R_F0395](Yin_R_F0395_v3.md#finding) | Prescribed determinants for fixed laws and smoothed arrays, with exact rational transfers | [v1](Yin_R_F0395_v1.md), [v2](Yin_R_F0395_v2.md), [v3](Yin_R_F0395_v3.md) |
+| [Yin_R_F0395](Yin_R_F0395_v4.md#finding) | Determinants, exact zeros and root moments from scaled minors | [v1](Yin_R_F0395_v1.md), [v2](Yin_R_F0395_v2.md), [v3](Yin_R_F0395_v3.md), [v4](Yin_R_F0395_v4.md) |
 | [Yin_R_F0396](Yin_R_F0396_v2.md#finding) | Losses from sparse components, marked columns, diagonal spikes and odd skew kernels | [v1](Yin_R_F0396_v1.md), [v2](Yin_R_F0396_v2.md) |
 | [Yin_R_F0397](Yin_R_F0397_v1.md#power-tests) | Sharp power tests and finite local norms of logarithmic potentials | [v1](Yin_R_F0397_v1.md) |
 | [Yin_R_F0398](Yin_R_F0398_v4.md#finding) | Brown limits for fixed Wigner laws and a planar criterion for Lindeberg arrays | [v1](Yin_R_F0398_v1.md), [v2](Yin_R_F0398_v2.md), [v3](Yin_R_F0398_v3.md), [v4](Yin_R_F0398_v4.md) |
@@ -994,6 +994,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0426](Yin_R_F0426_v2.md#finding) | Signed minor ratios and isotropic graphs in both parities | [v1](Yin_R_F0426_v1.md), [v2](Yin_R_F0426_v2.md) |
 | [Yin_R_F0427](Yin_R_F0427_v1.md#finding) | Comparing low-degree minors on algebraic branches | [v1](Yin_R_F0427_v1.md) |
 | [Yin_R_F0428](Yin_R_F0428_v1.md#finding) | Strict expansion and reflected phases for affine coefficients | [v1](Yin_R_F0428_v1.md) |
+| [Yin_R_F0429](Yin_R_F0429_v1.md#finding) | Signed bordered minors and elimination of a singular principal block | [v1](Yin_R_F0429_v1.md) |
+| [Yin_R_F0430](Yin_R_F0430_v1.md#finding) | Prescribed affine determinants as minima over bordered minors | [v1](Yin_R_F0430_v1.md) |
+| [Yin_R_F0431](Yin_R_F0431_v1.md#finding) | Ordinary potentials and unbounded tests for words with a common inverse | [v1](Yin_R_F0431_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
