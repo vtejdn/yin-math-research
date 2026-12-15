@@ -1068,6 +1068,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0470](Yin_R_F0470_v1.md#finding) | Reachable finite poles, continuous arrays and fixed mixtures without log moments of the output | [v1](Yin_R_F0470_v1.md) |
 | [Yin_R_F0471](Yin_R_F0471_v1.md#finding) | Sharp power tests at infinity for rational functions of an affine form | [v1](Yin_R_F0471_v1.md) |
 | [Yin_R_F0472](Yin_R_F0472_v1.md#finding) | Diagonal log powers, pathwise matching and convergence thresholds | [v1](Yin_R_F0472_v1.md) |
+| [Yin_R_F0473](Yin_R_F0473_v1.md#finding) | Polynomial recovery from logarithmically spaced annuli | [v1](Yin_R_F0473_v1.md) |
+| [Yin_R_F0474](Yin_R_F0474_v1.md#finding) | Regular equations for graph recovery at unrestricted thresholds | [v1](Yin_R_F0474_v1.md) |
+| [Yin_R_F0475](Yin_R_F0475_v1.md#finding) | Ordered star changes and simultaneous graph tests | [v1](Yin_R_F0475_v1.md) |
+| [Yin_R_F0476](Yin_R_F0476_v1.md#finding) | Exterior heights and singular spaces without a growth restriction | [v1](Yin_R_F0476_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
