@@ -16,8 +16,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | proposed |
-| priority | First test the matrix-polynomial extension of the existing planar proof. In parallel isolate the weakest fixed-law block estimate still short of summability. |
+| disposition | active |
+| priority | Seek summable lower tails for a single fixed-law block. Then test the triangular-array planar limit and the remaining rational domains. |
 
 ## Why split the estimates?
 
@@ -28,9 +28,10 @@ A new general fixed-level hypothesis must address concentration near singular co
 
 ## Next discriminating checks
 
-For the plane, substitute the [matrix word chains](../claims/Yin_C_F0394_v1.md#planar) into the [separation and area argument](../claims/Yin_C_F0186_v47.md#nodes).
-Verify the level polynomial, channel normalization and all-size integrated loss before using that proof outside its stated scalar setting.
-If this succeeds, test [persistent factors](../ledger/Yin_L_F0080_v1.md#operators) first under universal Hermitian invertibility.
+For fixed laws the [trace ranks](../claims/Yin_C_F0394_v2.md#rank) separate the moving classes when the denominator is invertible at zero.
+This gives [almost-sure weak convergence](../claims/Yin_C_F0394_v2.md#statement) along every exact size and the ordinary local potential limits for matrix polynomials and R1.
+The remaining level-independent constant is a finite combination of fixed determinant errors.
+Summable estimates for those errors would remove the constant and also give eventual exact evaluation in this case.
 For triangular arrays, isolate where the proof needs a common supported entry law after conditioning on a principal part.
 A typical-level estimate without summability could still supply a probability conclusion.
 Use the [tail and kernel estimates](../claims/Yin_C_F0393_v1.md#statement) at their precise weak-limit hypotheses.
