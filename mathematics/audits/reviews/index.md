@@ -1027,6 +1027,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0446](Yin_R_F0446_v1.md#finding) | Preserving marked positions on all corners of a cube | [v1](Yin_R_F0446_v1.md) |
 | [Yin_R_F0447](Yin_R_F0447_v1.md#finding) | Excluding a deterministic skew phase on compact annuli | [v1](Yin_R_F0447_v1.md) |
 | [Yin_R_F0448](Yin_R_F0448_v1.md#finding) | Choosing a deterministic disk witnessing a first singular loss | [v1](Yin_R_F0448_v1.md) |
+| [Yin_R_F0449](Yin_R_F0449_v1.md#finding) | Exterior probability on a fixed central cube | [v1](Yin_R_F0449_v1.md) |
+| [Yin_R_F0450](Yin_R_F0450_v1.md#finding) | First singular logarithm and Brown convergence of complex Wigner sums | [v1](Yin_R_F0450_v1.md) |
+| [Yin_R_F0451](Yin_R_F0451_v1.md#finding) | Failure of diagonal offset recovery by cancellation on a random star | [v1](Yin_R_F0451_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

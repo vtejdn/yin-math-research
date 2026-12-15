@@ -116,7 +116,11 @@ The [principal square](../claims/Yin_C_F0433_v1.md#row) transfers these moves to
 For the growing list, [an estimate on small disks](../claims/Yin_C_F0435_v1.md#statement) retains the entire loss scale under a small gap.
 The [reduction of variable coordinate exceptions](../claims/Yin_C_F0434_v1.md#statement) lets all those disks share a single small compression.
 Thus the [whole singular logarithm tail starting at index two](../claims/Yin_C_F0436_v1.md#statement) now has almost-sure planar control under the same truncated diagonal log hypothesis.
-At the first index, test a [cube of central row changes](../ledger/Yin_L_F0080_v8.md#cube) against exterior moves and use [two-site principal deletions](../ledger/Yin_L_F0080_v8.md#minor) if the two responses are proportional.
+At the first index, [preserving actual marked edges](../claims/Yin_C_F0442_v1.md#statement) and [the exterior test](../claims/Yin_C_F0445_v1.md#statement) let us apply [two-site cancellation](../claims/Yin_C_F0440_v1.md#statement) on the changed positions.
+The [annulus exclusion](../claims/Yin_C_F0443_v1.md#statement) then gives [almost-sure Brown convergence and the diagonal offset](../claims/Yin_C_F0446_v1.md#statement) for arbitrary coefficient directions under that truncation.
+For general diagonals a [single random edge](../claims/Yin_C_F0447_v1.md#statement) rules out the universal almost-sure diagonal formula for every noncollinear tuple.
+For weak convergence, test [the variation of the two projected losses](../ledger/Yin_L_F0080_v9.md#two).
+For matrix coefficients, investigate [observation of one rank-one color](../ledger/Yin_L_F0080_v9.md#channel).
 
 For a fixed level, [sparse resampling](../claims/Yin_C_F0395_v1.md#proof) and [the inverse block estimate](../claims/Yin_C_F0396_v1.md#statement) give summable failures on the eligible dimensions under fixed laws.
 The proof uses a common bounded part of positive variance in every entry law.
