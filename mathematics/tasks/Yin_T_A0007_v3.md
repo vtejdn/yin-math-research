@@ -41,7 +41,7 @@ and right-coset decomposition of \(\ell^2(G)\) preserves \(\mathcal P_G(A)=\math
 It therefore suffices to resolve the question for finitely generated hyperlinear groups.
 
 Groups with torsion are allowed, and the determinant threshold remains \(1\) (\(\mathcal P_G(A)\ge 0\)), including singular matrices under \(f(0)=0\).
-Whether every discrete group is hyperlinear—the group Connes embedding problem, for which autumn-2026 preprints claiming explicit non-hyperlinear groups are tracked for full-chain audit—is separated as [Yin_T_A0008](Yin_T_A0008_v2.md#contract).
+Because finitely generated non-hyperlinear groups exist ([ALT26/Yin_U001](../audits/literature/ALT26/Yin_U001.md#alt26-u001), [Zen26/Yin_U001](../audits/literature/Zen26/Yin_U001.md#zen26-u001), [SS26/Yin_U001](../audits/literature/SS26/Yin_U001.md#ss26-u001)), the class of hyperlinear groups is a proper superclass of sofic groups, and testing \(\text{hyperlinear}\Longrightarrow D(G)\) is non-vacuously separated from the general discrete-group failure in [C462](../claims/Yin_C_A0462_v1.md#statement).
 Individual \(L^2\)-determinant class finiteness \(\mathcal P_G(A)>-\infty\) and complexity-controlled lower bounds outside \(D(G)\) remain under [Yin_T_A0006](Yin_T_A0006_v2.md#contract).
 
 ### Starting evidence and decisive mechanisms
@@ -55,7 +55,7 @@ Individual \(L^2\)-determinant class finiteness \(\mathcal P_G(A)>-\infty\) and 
    By contrast, on the genuine hyperlinear nonsofic extensions \(P=\Gamma\rtimes F_2=H/\iota(\mathbb Z)\) of [C467](../claims/Yin_C_A0467_v1.md#statement) and the \(S\)-arithmetic and rational Jacobi central quotients \(K_\ell\) and \(P_n\) of [BJ26/Yin_U001](../audits/literature/BJ26/Yin_U001.md#bj26-u001), full Galois averages of finite-image monomial unitary characters always lie in the sofic trace closure and cannot approximate the group trace.
    Unitary approximations must therefore break Galois conjugacy symmetry, allowing small positive singular values to drive finite-dimensional normalized logarithmic determinants to \(-\infty\) even when the limiting determinant is positive ([C467](../claims/Yin_C_A0467_v1.md#statement), [C470](../claims/Yin_C_A0470_v1.md#statement)); testing the finite-ball regularized difference ([C481](../claims/Yin_C_A0481_v1.md#statement)) and ultraproduct singular-value tail bounds ([Yin_S_A0036](../strategies/Yin_S_A0036.md#route)) probes both positive permanence and potential counterexamples.
 3. **Open status across the 2026 literature ([Man25/Yin_U001](../audits/literature/Man25/Yin_U001.md#man25-u001), [ALT26/Yin_U001](../audits/literature/ALT26/Yin_U001.md#alt26-u001)).**
-   Whereas autumn-2026 preprints claim explicit non-hyperlinear Kazhdan-infranormal groups ([Yin_T_A0008](Yin_T_A0008_v2.md#contract))—removing any Connes-embedding barrier to a positive proof of \(\text{hyperlinear}\Longrightarrow D(G)\)—full literature search on 15 December 2026 UTC confirmed that whether the \(\{0,1\}\)-valued regular trace \(\tau_G\) of every hyperlinear discrete group satisfies \(D(G)\) remains completely open.
+   Whereas explicit Kazhdan-infranormal non-hyperlinear groups are now constructed in [ALT26/Yin_U001](../audits/literature/ALT26/Yin_U001.md#alt26-u001), [Tho26/Yin_U001](../audits/literature/Tho26/Yin_U001.md#tho26-u001), [Zen26/Yin_U001](../audits/literature/Zen26/Yin_U001.md#zen26-u001), and [SS26/Yin_U001](../audits/literature/SS26/Yin_U001.md#ss26-u001), full literature search on 15 December 2026 UTC confirmed that whether the \(\{0,1\}\)-valued regular trace \(\tau_G\) of every hyperlinear discrete group satisfies \(D(G)\) remains completely open.
 
 ### Completion criteria
 
@@ -75,13 +75,13 @@ Partial resolutions establishing or refuting \(D(G)\) on explicit hyperlinear no
 | --- | --- |
 | date | 2026-12-15T06:41 |
 | status | active |
-| authority | Yin requested a comprehensive literature search and strategy formulation for the upgraded hyperlinear determinant Task A0007 alongside Task A0008. |
-| reason | Full literature collection on 15 December 2026 UTC confirmed that hyperlinear => D(G) remains open while yielding a wreath-free reduction of positive-characteristic rank-excess determinant violation to hyperlinearity of Jaikin-Zapirain's 2-dimensional CAT(-1) finite-abelian polygon complex N (via JZ26, Ope26b, Ued08, Oza04, and CF26) and clarifying the non-hyperlinear group landscape in Yin_T_A0008_v2. |
+| authority | Yin requested a comprehensive literature search and strategy formulation for the upgraded hyperlinear determinant Task A0007. |
+| reason | Full literature collection on 15 December 2026 UTC confirmed that hyperlinear => D(G) remains open while yielding a wreath-free reduction of positive-characteristic rank-excess determinant violation to hyperlinearity of Jaikin-Zapirain's 2-dimensional CAT(-1) finite-abelian polygon complex N (via JZ26, Ope26b, Ued08, Oza04, and CF26). |
 
 | Relation | Target | Scope |
 | --- | --- | --- |
 | contract | [Contract](#contract) | Whether every hyperlinear discrete group satisfies Lück's integral determinant bound in every matrix size under the regular group trace and omitted-zero kernel convention. |
-| support | [Prior v2 upgraded contract](Yin_T_A0007_v2.md#decision-hyperlinear-determinant-bound) | Initial hyperlinear determinant contract and separation of the group Connes embedding problem into Task A0008. |
+| support | [Prior v2 upgraded contract](Yin_T_A0007_v2.md#decision-hyperlinear-determinant-bound) | Initial hyperlinear determinant contract upgrading v1. |
 | support | [Completed v1 sofic-converse refutation](Yin_T_A0007_v1.md#decision-determinant-converse-fails) | Prior audited refutation of D(G) => sofic via Yin_C_A0495_v1. |
 | support | [Discrete-group determinant counterexample](../claims/Yin_C_A0462_v1.md#decision-proved) | Audited block-shear determinant lift from rational odd-denominator projections with mod-2 rank excess. |
 | support | [Word-hyperbolic direct-finiteness counterexample inspection](../audits/literature/JZ26/Yin_U001.md#jz26-u001) | Wreath-free CAT(-1) finite-abelian polygon complex N and central-C_ell finite-subgroup multiple HNN extension G. |

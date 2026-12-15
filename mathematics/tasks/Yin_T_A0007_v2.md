@@ -41,15 +41,14 @@ and right-coset decomposition of \(\ell^2(G)\) preserves \(\mathcal P_G(A)=\math
 It therefore suffices to resolve the question for finitely generated hyperlinear groups.
 
 Groups with torsion are allowed, and the determinant threshold remains \(1\) (\(\mathcal P_G(A)\ge 0\)), including singular matrices under \(f(0)=0\).
-Whether every discrete group is hyperlinear—the group Connes embedding problem, to which the reverse implication \(D(G)\Longrightarrow\text{hyperlinear}\) is logically locked—is separated as [Yin_T_A0008](Yin_T_A0008_v1.md#contract).
 Individual \(L^2\)-determinant class finiteness \(\mathcal P_G(A)>-\infty\) and complexity-controlled lower bounds outside \(D(G)\) remain under [Yin_T_A0006](Yin_T_A0006_v2.md#contract).
 
 ### Starting evidence and decisive mechanisms
 
-1. **Asymmetry with the group Connes embedding problem and the [C462](../claims/Yin_C_A0462_v1.md#statement) dichotomy.**
+1. **The [C462](../claims/Yin_C_A0462_v1.md#statement) determinant counterexample and positive-characteristic direct-finiteness defects.**
    In [C462](../claims/Yin_C_A0462_v1.md#statement), the finitely generated group \(G_D=(\bigoplus_{h\in H_2}C_3)\rtimes H_2\) built from the characteristic-two direct-finiteness counterexample \(H_2\) of [Ope26a/Yin_U001](../audits/literature/Ope26a/Yin_U001.md#ope26a-u001) and the congruence block-shear lift of [Ope26b/Yin_U001](../audits/literature/Ope26b/Yin_U001.md#ope26b-u001) unconditionally satisfies \(\mathcal P_{G_D}(A_1)<0\).
-   Consequently, an affirmative proof of \(\text{hyperlinear}\Longrightarrow D(G)\) would immediately prove that \(G_D\) is non-hyperlinear and negatively resolve [Yin_T_A0008](Yin_T_A0008_v1.md#contract).
-   Conversely, establishing hyperlinearity of \(G_D\)—or constructing a provably hyperlinear group with a positive-characteristic direct-finiteness defect and lifting it to a negative logarithmic determinant (since embedding \(\mathcal N(G)\hookrightarrow R^\omega\) enforces direct finiteness in characteristic zero without ruling out characteristic-two defects)—suffices to refute \(\text{hyperlinear}\Longrightarrow D(G)\) independently of [Yin_T_A0008](Yin_T_A0008_v1.md#contract).
+   Consequently, an affirmative proof of \(\text{hyperlinear}\Longrightarrow D(G)\) requires \(G_D\) to be non-hyperlinear.
+   Conversely, establishing hyperlinearity of \(G_D\)—or constructing a provably hyperlinear group with a positive-characteristic direct-finiteness defect and lifting it to a negative logarithmic determinant (since embedding \(\mathcal N(G)\hookrightarrow R^\omega\) enforces direct finiteness in characteristic zero without ruling out characteristic-two defects)—suffices to refute \(\text{hyperlinear}\Longrightarrow D(G)\).
 2. **Breakdown of Galois-conjugate integrality and explicit hyperlinear nonsofic central extensions ([C467](../claims/Yin_C_A0467_v1.md#statement), [C470](../claims/Yin_C_A0470_v1.md#statement), [C481](../claims/Yin_C_A0481_v1.md#statement), [Yin_S_A0022](../strategies/Yin_S_A0022.md#route)).**
    On the explicit finitely generated hyperlinear nonsofic group \(P=\Gamma\rtimes F_2=H/\iota(\mathbb Z)\) of [C467](../claims/Yin_C_A0467_v1.md#statement) (and on Burton–Juschenko's dyadic central extension [BJ26](../literature/pdf/BJ26.pdf#page=2)), full Galois averages of normalized finite-image monomial unitary characters always lie in the sofic trace closure and cannot approximate \(\tau_P\).
    Unitary approximations to \(P\) must therefore break Galois conjugacy symmetry, and small positive singular values collapsing into the limiting kernel can send finite-dimensional normalized logarithmic determinants of lifted operators to \(-\infty\) even when the limiting value is positive ([C467](../claims/Yin_C_A0467_v1.md#statement), [C470](../claims/Yin_C_A0470_v1.md#statement)).
@@ -76,8 +75,8 @@ Partial resolutions establishing or refuting \(D(G)\) on explicit hyperlinear no
 | --- | --- |
 | date | 2026-12-15T05:49 |
 | status | active |
-| authority | Yin instructed upgrading Task A0007 to test whether Lück's integral determinant bound holds for all hyperlinear groups, while separating the group Connes embedding problem into Task A0008. |
-| reason | With the sofic converse D(G) => sofic negatively resolved in v1 by Yin_C_A0495_v1, testing whether hyperlinearity implies D(G) isolates the forward boundary of Lück's determinant bound on Connes-embeddable group von Neumann algebras without tying completion criteria to the unsolved group Connes embedding problem. |
+| authority | Yin instructed upgrading Task A0007 to test whether Lück's integral determinant bound holds for all hyperlinear groups. |
+| reason | With the sofic converse D(G) => sofic negatively resolved in v1 by Yin_C_A0495_v1 and finitely generated non-hyperlinear groups constructed in ALT26, testing whether hyperlinearity implies D(G) isolates the forward boundary of Lück's determinant bound on Connes-embeddable group von Neumann algebras. |
 
 | Relation | Target | Scope |
 | --- | --- | --- |
