@@ -577,6 +577,16 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0597](Yin_R_A0597_v1.md#finding) | Independent review of elementary amenable multipliers and restrictions from group actions | [v1](Yin_R_A0597_v1.md) |
 | [Yin_R_A0598](Yin_R_A0598_v1.md#finding) | Independent review of the determinant tests with alternating groups | [v1](Yin_R_A0598_v1.md) |
 | [Yin_R_A0599](Yin_R_A0599_v1.md#finding) | Independent review of the witnesses in every nontrivial image | [v1](Yin_R_A0599_v1.md) |
+| [Yin_R_A0600](Yin_R_A0600_v1.md#finding) | Independent review of partial detection of vanishing character coordinates | [v1](Yin_R_A0600_v1.md) |
+| [Yin_R_A0601](Yin_R_A0601_v1.md#finding) | Multiplicative extensions of projective states to Sylvester ranks on all tensor powers | [v1](Yin_R_A0601_v1.md) |
+| [Yin_R_A0602](Yin_R_A0602_v1.md#finding) | Simultaneous faithful ranks on the powers of a common group quotient | [v1](Yin_R_A0602_v1.md) |
+| [Yin_R_A0603](Yin_R_A0603_v1.md#finding) | Split inclusions on disjoint blocks and the exact ideal of a finite power defect | [v1](Yin_R_A0603_v1.md) |
+| [Yin_R_A0604](Yin_R_A0604_v1.md#finding) | Connected affine incidence groups with the strict obstruction for all nontrivial images | [v1](Yin_R_A0604_v1.md) |
+| [Yin_R_A0605](Yin_R_A0605_v1.md#finding) | An inducing subgroup for simple torsion modules over free groups | [v1](Yin_R_A0605_v1.md) |
+| [Yin_R_A0606](Yin_R_A0606_v1.md#finding) | Projective classes under simultaneous formal localization at free subgroups | [v1](Yin_R_A0606_v1.md) |
+| [Yin_R_A0607](Yin_R_A0607_v1.md#finding) | Finite extensions of graphs of virtually free groups and the pair stabilizer tests | [v1](Yin_R_A0607_v1.md) |
+| [Yin_R_A0608](Yin_R_A0608_v1.md#finding) | Embedding all the initial incidence groups by sharing their line labels | [v1](Yin_R_A0608_v1.md) |
+| [Yin_R_A0609](Yin_R_A0609_v1.md#finding) | Finite unitary groups, monomial models and the normalized rank distance | [v1](Yin_R_A0609_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

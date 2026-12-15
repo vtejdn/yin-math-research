@@ -400,3 +400,20 @@ Mathematical content, source inspections, finite computation limits and review r
 | [GH76 unaudited discovery overview](GH76/readme.md#unaudited-discovery-overview) | Ordered projective classes, state extension and the strong order unit. |
 | [Ste26 unaudited discovery overview](Ste26/readme.md#unaudited-discovery-overview) | Ordered projective states in groupoid algebras. |
 | [Web16 unaudited discovery overview](Web16/readme.md#unaudited-discovery-overview) | Simple modules, projectives and character theory in positive characteristic. |
+| [HL23 unaudited discovery overview](HL23/readme.md#unaudited-discovery-overview) | Matrix comparisons, order on the completion and the single-ring rank questions. |
+| [Vra22/Yin_U001](Vra22/Yin_U001.md#vra22-u001) and [Vra22 unaudited discovery overview](Vra22/readme.md#unaudited-discovery-overview) | Extension of spectral points from an ordered subsemiring. |
+| [Zui19 unaudited discovery overview](Zui19/readme.md#unaudited-discovery-overview) | Monotone semiring homomorphisms and asymptotic rank. |
+| [Kun13 unaudited discovery overview](Kun13/readme.md#unaudited-discovery-overview) | Large girth, expander relations and random tuple deletion. |
+| [MT10 unaudited discovery overview](MT10/readme.md#unaudited-discovery-overview) | Resampling tables, maximum depth and witness tree probabilities. |
+| [BR10b unaudited discovery overview](BR10b/readme.md#unaudited-discovery-overview) | Girth and counting non-returning paths. |
+| [Far09 unaudited discovery overview](Far09/readme.md#unaudited-discovery-overview) | Valuations in a binomial row and an exponential least common multiple bound. |
+| [Han04 unaudited discovery overview](Han04/readme.md#unaudited-discovery-overview) | Krein–Milman theorem and extreme points of a nonempty compact convex set. |
+| [AP17/Yin_U001](AP17/Yin_U001.md#ap17-u001) and [AP17 unaudited discovery overview](AP17/readme.md#unaudited-discovery-overview) | Group and algebra embeddings, tensor separation and the third summand in equation (3) of Claim 7.5. |
+| [GT12b unaudited discovery overview](GT12b/readme.md#unaudited-discovery-overview) | Finite linear groups, trace deviation and quasisimple character ratios. |
+| [DHP20 unaudited discovery overview](DHP20/readme.md#unaudited-discovery-overview) | Maximal character ratios of nonalternating quasisimple groups and minimum support. |
+| [EHST08/Yin_U001](EHST08/Yin_U001.md#ehst08-u001) and [EHST08 unaudited discovery overview](EHST08/readme.md#unaudited-discovery-overview) | Algebraic and metric ultraproducts, support size and normal generation. |
+| [Wil09 unaudited discovery overview](Wil09/readme.md#unaudited-discovery-overview) | Finite simple groups, alternating automorphisms, permutation actions, covering groups and Coxeter presentations. |
+| [Nuc18/Yin_U001](Nuc18/Yin_U001.md#nuc18-u001) and [Nuc18 unaudited discovery overview](Nuc18/readme.md#unaudited-discovery-overview) | Group cohomology, induced modules and the side conventions in Mackey decomposition. |
+| [Cor07/Yin_U001](Cor07/Yin_U001.md#cor07-u001) and [Cor07 unaudited discovery overview](Cor07/readme.md#unaudited-discovery-overview) | Arithmetic block groups, compact presentation and a weight-zero calculation. |
+| [Cor10 unaudited discovery overview](Cor10/readme.md#unaudited-discovery-overview) | The sufficient criterion in the erratum to Cor07. |
+| [JL20 unaudited discovery overview](JL20/readme.md#unaudited-discovery-overview) | Sylvester ranks on truncated polynomials and related rings. |

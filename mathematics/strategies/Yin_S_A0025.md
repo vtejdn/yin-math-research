@@ -190,3 +190,7 @@ The [independent review](../audits/reviews/Yin_R_A0593_v1.md#support-and-signed-
 Test a right factor without the indicated decay or vary both factors.
 A successful circuit has to satisfy the small-order condition in C642, including its logarithmic terms, or use a transfer with a genuinely smaller loss.
 Increasing only the modulus is insufficient.
+
+The [separate test in S39](Yin_S_A0039.md#current-question) uses a projection in two different groups to produce small singular values without evaluating this residual.
+It needs a fixed formula detecting rare character values and permits torsion.
+The central multiplier construction here retains the torsion-free question.

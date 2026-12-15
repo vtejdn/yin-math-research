@@ -61,3 +61,12 @@ The independent reviews of [C641](../audits/reviews/Yin_R_A0592_v1.md#finding) a
    For nonnegativity test a variational determinant inequality for two free summands over the finite dimensional base using [C_F0126](../claims/Yin_C_F0126_v1.md#statement) and [BMS17](../audits/literature/BMS17/Yin_U001.md#finite-dimensional-base-atom-criterion).
    Such an inequality needs a proof for these summands beyond the semicircular case.
    A negative value from two hyperlinear factors under a hyperlinearity-preserving operation would already suffice for A0007 by [CF26](../audits/literature/CF26/Yin_U001.md#cf26-u001).
+
+## Finite images and Galois averages
+
+The [two-metric comparison of C658](../claims/Yin_C_A0658_v1.md#decision-reviewed-finite-unitary) and [R609](../audits/reviews/Yin_R_A0609_v1.md#finding) extend the monomial characterization of C467 to arbitrary finite unitary images.
+A positive proportion of the embeddings suffices, even if the subset varies with the model.
+Indeed the integral norm of one minus a nontrivial root of unity controls the proportion of nonidentity eigenvalues for any such selection.
+The rank distance on a finite linear group can then be compared uniformly with a permutation action.
+This excludes recovery of the regular trace on a nonsofic group by such averaging.
+It leaves the case of a proportion tending to zero, and it does not prescribe a concentration estimate for a single chosen embedding.
