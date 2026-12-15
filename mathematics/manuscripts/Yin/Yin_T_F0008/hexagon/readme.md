@@ -1,7 +1,7 @@
 # A Variational Formula for Affine Semicircular Determinants
 
 Responsible manuscript author: Yin.
-Omit the manuscript byline and author contact details.
+The manuscript lists Sheng Yin with his affiliation and email address from his [personal profile](../../../../profiles/Yin/readme.md#author-information).
 The project [citation map](../citation.md) records current external citation uses and links to their source evidence.
 
 ## Current manuscript
