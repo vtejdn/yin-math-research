@@ -51,8 +51,10 @@ The [derivative bound](../claims/Yin_C_F0398_v1.md#derivatives) treats these at 
 For atoms, test whether varying a whole incident row can separate the two orientations without a density bound.
 For large diagonals the [offset formula](../claims/Yin_C_F0398_v2.md#statement) settles two regimes under the edge conditions.
 Without these conditions one must control the last logarithmically many values, including when a single direction accounts for the large diagonal terms.
-In general matrix polynomials, test the channel covariance after removing a common small set of sites.
-The relevant vectors may be arbitrarily large on the removed sites, since a sparse array can contain isolated vertices.
+For several channels the [common compression](../claims/Yin_C_F0399_v1.md#statement) works for every strict block.
+The [mixed derivative bound](../claims/Yin_C_F0400_v1.md#statement) controls its smallest singular value at a prescribed level when planar variation is available at sufficiently many neighbors of each site.
+Test the determinant of the entire compressed realization before integrating over the level.
+At a single level, look for a condition on individual columns that excludes concentration on the exceptional sites, since sparse arrays can contain isolated vertices.
 
 For a fixed level, [sparse resampling](../claims/Yin_C_F0395_v1.md#proof) and [the inverse block estimate](../claims/Yin_C_F0396_v1.md#statement) give summable failures on the eligible dimensions under fixed laws.
 The proof uses a common bounded part of positive variance in every entry law.

@@ -942,6 +942,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0400](Yin_R_F0400_v1.md#finding) | Small intervals for linear combinations of inverse Wigner blocks | [v1](Yin_R_F0400_v1.md) |
 | [Yin_R_F0401](Yin_R_F0401_v1.md#finding) | Lindeberg necessity for products and equivalence for cyclic and real powers | [v1](Yin_R_F0401_v1.md) |
 | [Yin_R_F0402](Yin_R_F0402_v2.md#finding) | Principal deletion, large diagonals and the offset of planar Wigner potentials | [v1](Yin_R_F0402_v1.md), [v2](Yin_R_F0402_v2.md) |
+| [Yin_R_F0403](Yin_R_F0403_v1.md#finding) | Intermediate singular values of strict Wigner pencils under averaged Lindeberg tails | [v1](Yin_R_F0403_v1.md) |
+| [Yin_R_F0404](Yin_R_F0404_v1.md#finding) | Inverse bounds for strict Wigner pencils from mixed derivatives on planar edges | [v1](Yin_R_F0404_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
