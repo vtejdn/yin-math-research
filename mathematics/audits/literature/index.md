@@ -417,3 +417,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Cor07/Yin_U001](Cor07/Yin_U001.md#cor07-u001) and [Cor07 unaudited discovery overview](Cor07/readme.md#unaudited-discovery-overview) | Arithmetic block groups, compact presentation and a weight-zero calculation. |
 | [Cor10 unaudited discovery overview](Cor10/readme.md#unaudited-discovery-overview) | The sufficient criterion in the erratum to Cor07. |
 | [JL20 unaudited discovery overview](JL20/readme.md#unaudited-discovery-overview) | Sylvester ranks on truncated polynomials and related rings. |
+| [Mil24 unaudited discovery overview](Mil24/readme.md#unaudited-discovery-overview) | Connectedness of nonsingular complex varieties and comparison of the algebraic and complex topologies. |

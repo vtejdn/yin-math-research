@@ -91,7 +91,12 @@ The [extension of a common approximate kernel](../claims/Yin_C_F0420_v1.md#state
 The [four-channel example](../ledger/Yin_L_F0080_v4.md#gauge) requires accounting for changes of channel coordinates before normalizing any residual odd skew loss.
 The [signed minor bounds](../claims/Yin_C_F0422_v1.md#statement) reduce the remaining comparison to an approximation of the graph at the actual singular scale.
 The [relative pair test](../claims/Yin_C_F0407_v2.md#statement) preserves that scale, as do the [polynomial constraints](../claims/Yin_C_F0409_v2.md#statement), [validation on separate columns](../claims/Yin_C_F0414_v2.md#statement) and [connectivity argument](../claims/Yin_C_F0415_v2.md#statement) on the indicated coefficient patches.
-Test whether [two choices of eliminated sets](../ledger/Yin_L_F0080_v5.md#relative) permit selecting the necessary physical space from the distribution of the initial scale.
+The [two choices of eliminated sets](../ledger/Yin_L_F0080_v5.md#relative) compare through the [common restriction of the inverse](../claims/Yin_C_F0418_v3.md#intersection).
+The [channel formula](../claims/Yin_C_F0421_v2.md#canonical) uses only rational operations, so the [signed minor ratio at the actual loss](../claims/Yin_C_F0418_v3.md#statement) can be evaluated with the same choices at a second level.
+The [area comparison on algebraic branches](../claims/Yin_C_F0423_v1.md#minor) then gives [weak convergence in probability and of the means](../claims/Yin_C_F0418_v4.md#statement) for every matrix polynomial and R1 under (L-off) and (D-trunc).
+Only the level with larger singular loss needs a graph estimate.
+For the converse, determine how independence constrains the [possible loss of large diagonal logarithms](../ledger/Yin_L_F0080_v3.md#shift) even when (L-off) is absent.
+
 For almost-sure convergence, the [adjugate and derivative obstruction](../ledger/Yin_L_F0080_v3.md#disk) shows why simultaneous tests on one disk need information about the principal matrix.
 The [count on successful injections](../ledger/Yin_L_F0080_v3.md#fibers) still needs a common family of constraints after reflection.
 The [Krylov proposal](../ledger/Yin_L_F0080_v5.md#krylov) uses actual differences of two batches of marked positions and requires [eligible sites in a principal core](../ledger/Yin_L_F0080_v5.md#limitations).
