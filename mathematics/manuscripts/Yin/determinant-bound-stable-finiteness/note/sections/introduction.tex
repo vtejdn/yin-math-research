@@ -1,0 +1,63 @@
+% Responsible local sources: Yin_C_A0584_v1, Yin_C_A0587_v1, Yin_C_A0591_v2.
+\section{Introduction}\label{sec:introduction}
+
+A unital ring $R$ is \emph{directly finite} if $xy=1$ implies $yx=1$ for all $x,y\in R$, and \emph{stably finite} if the matrix ring $M_n(R)$ is directly finite for every integer $n\ge 1$.
+For any discrete group $G$ and any field $k$ of characteristic zero, the group algebra $kG$ is stably finite: embedding $\C G$ into the finite tracial group von Neumann algebra $\cN(G)$ shows that $M_n(\C G)$ embeds into $M_n(\cN(G))$, which is directly finite (a classic observation of Kaplansky; see Subsection~\ref{subsec:affiliated-and-rank} below for a short proof).
+In positive characteristic $p>0$, no tracial Hilbert-space representation is available directly over $kG$, and stable finiteness of $kG$ is a much subtler property.
+Elek and Szab\'o \cite{ES05} proved that if $G$ is a sofic group, then $G$ simultaneously satisfies stable finiteness of $kG$ over every field $k$ of arbitrary characteristic and L\"uck's integral determinant bound for matrices over $\Z G$.
+On the other hand, recent constructions \cite{Ope26a,Ope26b,JZ26} show that both positive-characteristic direct finiteness and L\"uck's integral determinant bound fail for general discrete groups.
+
+This note establishes a direct, purely internal implication from L\"uck's integral determinant bound on finite direct powers of $G$ to stable finiteness of $kG$ in every positive characteristic, without assuming soficity, torsion-freeness, or any external finite-dimensional approximation.
+
+To state the main theorem, we briefly recall L\"uck's integral determinant bound; full definitions and operator-algebraic background are given in Section~\ref{sec:preliminaries}.
+Let $G$ be a discrete group with identity element $e$, let $\lambda_G$ be its left regular representation on the Hilbert space $\ell^2(G)$, and let $\cN(G):=\lambda_G(G)''\subseteq\B(\ell^2(G))$ be its group von Neumann algebra equipped with the canonical faithful normal tracial state $\tau_G(T):=\langle\delta_e,T\delta_e\rangle$.
+Write $\Tr_n$ for the usual unnormalized trace on $M_n(\C)$ with $\Tr_n(I_n)=n$, and set $\tr_G:=\Tr_n\otimes\tau_G$ on $M_n(\cN(G))$.
+For any $n\ge 1$ and any bounded matrix $A\in M_n(\cN(G))$, put $|A|:=(A^*A)^{1/2}$ and define the \emph{omitted-zero logarithmic Fuglede--Kadison determinant}
+\begin{equation}\label{eq:omitted-zero-det-intro}
+ \cP_G(A)
+ :=\int_{(0,\infty)}\log t\,d\tr_G\bigl(\mathbf 1_{[0,t]}(|A|)\bigr)\in[-\infty,\infty),
+\end{equation}
+with $\cP_G(0):=0$; see \cite[Section~3.2]{Luc02} and \cite[Appendix~14]{Luc22}.
+Identifying an integral group-ring matrix $A\in M_n(\Z G)$ with its left convolution operator $\lambda_G(A)\in M_n(\cN(G))$, we say that $G$ satisfies \emph{L\"uck's integral determinant bound}, written $D(G)$, if
+\begin{equation}\label{eq:luck-bound-intro}
+ \cP_G(A)\ge 0
+ \qquad\text{for every }n\ge 1\text{ and every }A\in M_n(\Z G).
+\end{equation}
+Notice that \eqref{eq:omitted-zero-det-intro} omits the spectral mass at $0$, so \eqref{eq:luck-bound-intro} applies to singular matrices as well as injective ones.
+
+For a group-ring element $a=\sum_{g\in G}a_g g\in kG$, its \emph{support} is the finite set $\supp(a):=\{g\in G:a_g\neq 0\}$.
+
+\Needspace{4\baselineskip}
+\begin{theorem}\label{thm:main}
+Let $G$ be a discrete group.
+If $D(G^m)$ holds for every integer $m\ge 1$, then for every field $k$ of positive characteristic, the group algebra $kG$ is stably finite.
+
+More quantitatively, if $k$ is a field of characteristic $p>0$, if $X,Y\in M_n(kG)$ ($n\ge 1$) satisfy $XY=I_n\neq YX$, and if
+\[
+ s:=\left|\bigcup_{i,j=1}^n\supp\bigl((I_n-YX)_{ij}\bigr)\right|\ge 1
+\]
+denotes the cardinality of the union of the supports of all entries of the defect $I_n-YX$, then $D(G^{b(s)})$ fails for
+\begin{equation}\label{eq:power-bound}
+ b(s):=\min\bigl\{2^{s(s-1)/2},\,s^s\bigr\}.
+\end{equation}
+\end{theorem}
+
+Let us outline the proof mechanism, which bridges characteristic-$p$ group algebras and the characteristic-zero von Neumann algebra $\cN(G)$ without any finite-dimensional model of $G$.
+Given a prime $p$, we consider the $p$-adic completed group ring
+\[
+ \B_p(G):=\varprojlim_{a\ge 1}(\Z/p^a\Z)G,
+\]
+in which the group $G$ remains discrete while the coefficients are completed $p$-adically, and its subring $R_p(G)\subseteq\B_p(G)$ consisting of scalar rational expressions $B A^{-1} C$ with $A\in M_d(\Z G)$ invertible modulo $p$.
+Assuming $D(G)$, we first prove a congruence bound for the kernel dimension of a matrix congruent modulo $p$ to a weak isomorphism (Proposition~\ref{prop:weak-iso-bound}), deduce that every mod-$p$ invertible integral matrix $A$ is invertible in the $*$-algebra $L^0(\cN(G))$ of affiliated operators (Corollary~\ref{cor:mod-p-invertible}), and construct a well-defined evaluation homomorphism $\theta_{G,p}:R_p(G)\rightarrow L^0(\cN(G))$ sending $B A^{-1}C\in\B_p(G)$ to $B\lambda_G(A)^{-1}C\in L^0(\cN(G))$ (Proposition~\ref{prop:evaluation-hom}).
+Its modulo-$p$ residue kernel $I_p(G)\subseteq\F_p G$ is a two-sided ideal that captures any failure of stable finiteness over $\F_p G$: if $XY=I_n$ over $\F_p G$ with integral lifts $X_0,Y_0$, then $A:=X_0Y_0\equiv I_n\pmod p$ is invertible in both $M_n(\B_p(G))$ and $M_n(L^0(\cN(G)))$, and direct finiteness of $M_n(L^0(\cN(G)))$ forces $I_n-Y_0A^{-1}X_0$ to lie in $M_n(\ker\theta_{G,p})$, placing every entry of the idempotent defect $E:=I_n-YX$ inside $I_p(G)$.
+
+To show that no nonzero idempotent matrix can lie in $M_n(I_p(G))$, we pass to finite direct powers $G^r$.
+In Section~\ref{sec:forest-selection} we show that if $D(G^r)$ holds, then for any $r$ finite subsets $D_1,\ldots,D_r\subseteq G$ whose normal closures fail to be torsion locally $p$-indicable groups, one can select $u_i\in D_i$ so that $\prod_{i=1}^r(1-u_i^{(i)})\notin I_p(G^r)$ (Proposition~\ref{prop:separated-products}).
+Applying this test simultaneously to all spanning forests on the support $F$ of $E$ that fail local $p$-indicability (there are at most $b(s)$ such forests) and deleting one selected edge from each yields a single normal torsion locally $p$-indicable subgroup $N\lhd G$ such that $E$ vanishes in $M_n(\F_p[G/N])$ (Proposition~\ref{prop:forest-selection}).
+Finally, in Section~\ref{sec:descent-and-main-proof} we give a self-contained finite-support descent proof that no nonzero idempotent matrix over $\F_p G$ can vanish modulo a locally $p$-indicable normal subgroup (Lemma~\ref{lem:locally-p-indicable-descent}), and reduce from an arbitrary field $k$ of characteristic $p$ to $\F_p$ without increasing the support size $s$ (Lemma~\ref{lem:field-specialization}).
+
+The remainder of the note is organized as follows.
+Section~\ref{sec:preliminaries} collects all background on group von Neumann algebras, affiliated operators, regular rank, and Fuglede--Kadison determinants, stating the two external results from \cite{FK52,HS07} in full.
+Section~\ref{sec:completed-evaluations} proves the weak-isomorphism congruence bound, the saddle block-determinant identity, and the existence of $\theta_{G,p}:R_p(G)\rightarrow L^0(\cN(G))$.
+Section~\ref{sec:forest-selection} develops separated-coordinate product tests, support interpolation, and simultaneous forest selection.
+Section~\ref{sec:descent-and-main-proof} proves locally $p$-indicable descent, field specialization, and Theorem~\ref{thm:main}, and concludes with brief remarks on sharper bounds and open questions.

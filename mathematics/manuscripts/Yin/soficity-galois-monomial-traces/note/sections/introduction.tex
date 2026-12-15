@@ -1,0 +1,85 @@
+% Responsible local source: Yin_C_A0467_v1 (Section "What the full average does to the trace").
+% External attribution: Balci--Skandalis [BS15, Proposition 3.4 and Remark 3.6].
+\section{Introduction}\label{sec:introduction}
+
+Sofic groups form a broad class of discrete groups that admits asymptotic finite-set models and contains all amenable groups and all residually finite groups; see \cite{ES05,Pes08} for foundational properties and surveys.
+A fundamental operator-algebraic reformulation due to Balci and Skandalis \cite[Proposition~3.4 and Remark~3.6]{BS15} characterizes soficity of a finitely generated group $G$ through pointwise limits of permutation traces on a free presentation $\pi:F_d\twoheadrightarrow G$.
+The purpose of this note is to show that enlarging permutation matrices to finite-image monomial unitary matrices---or, equivalently, to algebraic-integer matrices that remain unitary under every field embedding into $\C$---does not enlarge the resulting class of groups once one takes the full Galois average of the normalized trace.
+
+To state the main result precisely, we first fix notation and recall the relevant definitions so that this note may be read independently of the specialized literature.
+For an integer $k\ge 1$, let $S_k$ denote the symmetric group on $\{1,\ldots,k\}$, and equip $S_k$ with the \emph{normalized Hamming metric}
+\[
+ d_{\mathrm{Ham}}(\alpha,\beta)
+ :=\frac{1}{k}\bigl|\{i\in\{1,\ldots,k\}:\alpha(i)\neq\beta(i)\}\bigr|
+ \qquad(\alpha,\beta\in S_k).
+\]
+Notice that $d_{\mathrm{Ham}}$ is bi-invariant on $S_k$ and satisfies $d_{\mathrm{Ham}}(\alpha,\mathrm{id})=1-k^{-1}|\Fix(\alpha)|$, where $\Fix(\alpha):=\{i\in\{1,\ldots,k\}:\alpha(i)=i\}$ is the set of fixed points of $\alpha$.
+Recall that a discrete group $G$ with identity element $e$ is \emph{sofic} if for every finite subset $E\subseteq G$ and every $\varepsilon>0$, there exist an integer $k\ge 1$ and a map $\phi:G\rightarrow S_k$ (not required to be a homomorphism) such that
+\begin{enumerate}
+\item $d_{\mathrm{Ham}}(\phi(gh),\phi(g)\phi(h))<\varepsilon$ for all $g,h\in E$ with $gh\in E$,
+\item $d_{\mathrm{Ham}}(\phi(g),\mathrm{id})>1-\varepsilon$ for all $g\in E\setminus\{e\}$, and
+\item $\phi(e)=\mathrm{id}$;
+\end{enumerate}
+see, for example, \cite[Definition~2.1]{Pes08} and \cite[Section~2]{ES05}.
+Because every finite subset $E\subseteq G$ generates a finitely generated subgroup of $G$, a discrete group $G$ is sofic if and only if every finitely generated subgroup of $G$ is sofic.
+
+Let $U(k)$ be the group of $k\times k$ complex unitary matrices, and write $\Tr_k$ for the usual unnormalized matrix trace on $M_k(\C)$ with $\Tr_k(I_k)=k$, and $\tr_k:=k^{-1}\Tr_k$ for the normalized matrix trace with $\tr_k(I_k)=1$.
+We denote by $\overline{\Z}\subset\C$ the ring of \emph{algebraic integers}, that is, the set of complex roots of monic polynomials with coefficients in $\Z$.
+
+\begin{definition}\label{def:monomial-and-totally-unitary}
+Let $k\ge 1$ be an integer and let $U=(u_{ij})_{i,j=1}^k\in M_k(\C)$.
+\begin{enumerate}
+\item The matrix $U$ is a \emph{monomial unitary matrix} if $U\in U(k)$ and every row and every column of $U$ contains exactly one nonzero entry (equivalently, $U$ permutes the coordinate lines $\C e_1,\ldots,\C e_k$ of the standard orthonormal basis of $\C^k$).
+It is a \emph{root-of-unity monomial unitary matrix} if, in addition, every nonzero entry of $U$ is a complex root of unity.
+\item Suppose $U\in M_k(\overline{\Z})$.
+The matrix $U$ is \emph{totally unitary} if, for some finite number field $K\subset\C$ containing all entries of $U$ and every field embedding $\sigma:K\hookrightarrow\C$, the entrywise conjugate matrix $\sigma(U):=(\sigma(u_{ij}))_{i,j=1}^k$ belongs to $U(k)$.
+\end{enumerate}
+\end{definition}
+
+The total unitarity condition in Definition~\ref{def:monomial-and-totally-unitary}(2) does not depend on the choice of finite number field $K\subset\C$ containing the entries of $U$, because every field embedding of a subfield extends to an embedding of any larger finite extension into $\C$.
+A group homomorphism $\rho:\Gamma\rightarrow U(k)$ is called a \emph{monomial unitary representation} (respectively, a \emph{root-of-unity monomial unitary representation}) if $\rho(w)$ is a monomial unitary matrix (respectively, a root-of-unity monomial unitary matrix) for every $w\in\Gamma$; it is called a \emph{finite-image} representation if the subgroup $\rho(\Gamma)\le U(k)$ is finite.
+
+\begin{definition}\label{def:galois-average}
+Let $\Gamma$ be a group and let $\rho:\Gamma\rightarrow U(k)$ be a representation such that for every $w\in\Gamma$ the trace $\tr_k(\rho(w))$ is an algebraic number.
+For each $w\in\Gamma$, choose a finite number field $K_w\subset\C$ containing $\tr_k(\rho(w))$, and define the \emph{full Galois average} of the normalized trace of $\rho$ at $w$ by
+\begin{equation}\label{eq:galois-average-def}
+ s_\rho(w)
+ :=\frac{1}{[K_w:\Q]}\sum_{\sigma:K_w\hookrightarrow\C}\sigma\bigl(\tr_k(\rho(w))\bigr),
+\end{equation}
+where the sum runs over all $[K_w:\Q]$ field embeddings of $K_w$ into $\C$.
+\end{definition}
+
+The value $s_\rho(w)$ is independent of the choice of finite extension $K_w$ containing $\tr_k(\rho(w))$, because for any finite extension $L/K_w$ inside $\C$, every embedding $\sigma:K_w\hookrightarrow\C$ extends in exactly $[L:K_w]$ ways to an embedding $L\hookrightarrow\C$.
+In particular, if a single finite number field $K\subset\C$ contains all entries of $\rho(\Gamma)$, then
+\[
+ s_\rho(w)
+ =\frac{1}{[K:\Q]}\sum_{\sigma:K\hookrightarrow\C}\tr_k\bigl(\sigma(\rho(w))\bigr)
+ \qquad(w\in\Gamma).
+\]
+Furthermore, passing to a finite Galois closure $L/\Q$ of $K_w$ shows that $s_\rho(w)$ is invariant under $\Gal(L/\Q)$ and hence satisfies $s_\rho(w)\in\Q$ for every $w\in\Gamma$.
+Note also that every finite-image unitary representation $\rho:\Gamma\rightarrow U(k)$ has algebraic traces, since every eigenvalue of $\rho(w)$ is a root of unity of order dividing $|\rho(\Gamma)|$.
+
+For an integer $d\ge 1$, let $F_d$ denote the free group on $d$ generators $x_1,\ldots,x_d$.
+For a surjection $\pi:F_d\twoheadrightarrow G$ onto a finitely generated group $G$, write $\mathbf 1_{\ker\pi}:F_d\rightarrow\{0,1\}$ for the indicator function of $\ker\pi$, so $\mathbf 1_{\ker\pi}(w)=\tau_G(\pi(w))$ where $\tau_G(g):=\delta_{g,e}$ is the canonical group trace on $G$.
+
+\Needspace{5\baselineskip}
+\begin{theorem}\label{thm:main}
+Let $G$ be a finitely generated discrete group and let $\pi:F_d\twoheadrightarrow G$ be a surjection from a finitely generated free group $F_d$ ($d\ge 1$) onto $G$.
+Then the following conditions are equivalent:
+\begin{enumerate}
+\item\label{item:main-sofic} The group $G$ is sofic.
+\item\label{item:main-finite-monomial} There exists a sequence of finite-image monomial unitary representations $\rho_n:F_d\rightarrow U(k_n)$ ($k_n\ge 1$) such that $s_{\rho_n}(w)\rightarrow\mathbf 1_{\ker\pi}(w)$ as $n\rightarrow\infty$ for every $w\in F_d$.
+\item\label{item:main-root-monomial} There exists a sequence of root-of-unity monomial unitary representations $\rho_n:F_d\rightarrow U(k_n)$ ($k_n\ge 1$) such that $s_{\rho_n}(w)\rightarrow\mathbf 1_{\ker\pi}(w)$ as $n\rightarrow\infty$ for every $w\in F_d$.
+\item\label{item:main-totally-unitary} There exists a sequence of representations $\rho_n:F_d\rightarrow U(k_n)$ ($k_n\ge 1$) whose images consist of totally unitary matrices in $M_{k_n}(\overline{\Z})$ such that $s_{\rho_n}(w)\rightarrow\mathbf 1_{\ker\pi}(w)$ as $n\rightarrow\infty$ for every $w\in F_d$.
+\end{enumerate}
+In particular, an arbitrary discrete group is sofic if and only if every finitely generated subgroup admits a free presentation satisfying the equivalent conditions \eqref{item:main-finite-monomial}--\eqref{item:main-totally-unitary}.
+\end{theorem}
+
+The note is organized as follows.
+In Section~\ref{sec:monomial-algebraic} we establish the equivalence of conditions \eqref{item:main-finite-monomial}, \eqref{item:main-root-monomial}, and \eqref{item:main-totally-unitary}: we first show that every finite-image monomial unitary representation can be conjugated by a diagonal unitary matrix into a root-of-unity monomial representation, and then prove Kronecker's theorem and deduce that totally unitary matrices over $\overline{\Z}$ are precisely the root-of-unity monomial unitary matrices.
+In Section~\ref{sec:proof-main} we prove the cyclotomic norm inequality bounding $s_\rho$ above and below in terms of the permutation trace of $\rho$ acting on roots-of-unity translates of the standard basis, amplify this action by Cartesian powers, and combine the result with a self-contained proof of the permutation-trace criterion of Balci and Skandalis \cite[Proposition~3.4]{BS15} to complete the proof of Theorem~\ref{thm:main}.
+
+\begin{remark}\label{rem:nonsofic-hyperlinear}
+Recent constructions of Burton \cite{Bur26} and Burton and Juschenko \cite{BJ26} exhibit countable (and finitely generated) hyperlinear groups that are not sofic, built as central quotients of residually finite groups whose regular traces are approximated pointwise by normalized traces of finite-image unitary representations induced from selected root-of-unity central characters (following Thom \cite{Tho10}).
+Theorem~\ref{thm:main} shows that no such approximation by finite-image monomial unitary representations can retain full Galois conjugacy symmetry: passing from selected characters to their full Galois averages forces the limit group to be sofic.
+\end{remark}

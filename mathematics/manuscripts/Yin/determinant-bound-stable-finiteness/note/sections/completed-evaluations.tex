@@ -1,0 +1,309 @@
+% Responsible local sources: Yin_C_A0584_v1 (eq. (1)), Yin_C_A0587_v1 (Part 1),
+% and Yin_C_A0591_v2 (eqs. (2)--(3) and Section "An integral matrix for powers of a fraction").
+\section{Completed $p$-adic rational evaluations}\label{sec:completed-evaluations}
+
+Throughout this section, fix a discrete group $G$ and a prime number $p$.
+We establish two single-group determinant bounds under $D(G)$ and use them to construct the cross-characteristic rational evaluation homomorphism $\theta_{G,p}:R_p(G)\rightarrow L^0(\cN(G))$.
+
+\subsection{A congruence bound for weak isomorphisms}\label{subsec:weak-iso-bound}
+
+\begin{proposition}\label{prop:weak-iso-bound}
+Assume $D(G)$.
+Let $T,H\in M_k(\Z G)$ ($k\ge 1$) be integral matrices such that $H$ is a weak isomorphism and $T\equiv H\pmod p$ entrywise in $M_k(\Z G)$.
+Then
+\begin{equation}\label{eq:weak-iso-bound}
+ \nu_G(T)\log p\le\cP_G(H).
+\end{equation}
+\end{proposition}
+\begin{proof}
+Write $T=H-pQ$ with $Q\in M_k(\Z G)$, and set $Y:=T^*T\in M_k(\Z G)$, $E:=\ker T\subseteq\ell^2(G)^k$, $e:=\pi_E\in M_k(\cN(G))$, and $F:=E^\perp=\im(I_k-e)$.
+Then $\dim_G E=\tr_G(e)=\nu_G(T)$.
+If $E=\{0\}$, then $\nu_G(T)=0$, while $\cP_G(H)\ge 0$ by $D(G)$, so \eqref{eq:weak-iso-bound} holds trivially.
+If $F=\{0\}$, then $T=0$, so $H=pQ$; since $Q=p^{-1}H$ is a weak isomorphism, $\cP_G(Q)\ge 0$ by $D(G)$, and \eqref{eq:omitted-vs-full} yields $\cP_G(H)=k\log p+\cP_G(Q)\ge k\log p=\nu_G(T)\log p$.
+
+Assume therefore that both $E\neq\{0\}$ and $F\neq\{0\}$, so both $e$ and $I_k-e$ are nonzero projections in $M_k(\cN(G))$.
+Because $H$ is a weak isomorphism and $D(G)$ gives $\cP_G(H)\ge 0>-\infty$, equation~\eqref{eq:omitted-vs-full} and Theorem~\ref{thm:hs-multiplicativity}(2) show that $H$ is invertible in $M_k(\cN(G))^\Delta$.
+Similarly, $Y=T^*T$ vanishes on $E$ and maps $F$ injectively with dense range into $F$, so its corner restriction $Y|_F\in\M_F:=(I_k-e)M_k(\cN(G))(I_k-e)$ is a weak isomorphism on $F$ satisfying $\cP_G(Y|_F)=\cP_G(Y)\ge 0>-\infty$; hence $Y|_F$ is invertible in $\M_F^\Delta$.
+
+Put $K:=H^{-1}Q\in M_k(\cN(G))^\Delta$.
+Because $Te=0$, we have $He=pQe$, and multiplying on the left by $H^{-1}$ gives $Ke=p^{-1}e$.
+By induction on $j\ge 1$, it follows that
+\begin{equation}\label{eq:K-power-eigen}
+ K^j e=p^{-j}e\qquad(j\ge 1).
+\end{equation}
+For each integer $j\ge 1$, let $H_j\in M_{jk}(\Z G)$ be the $j\times j$ lower-bidiagonal block matrix with $H$ on the main diagonal and $-Q$ on the first subdiagonal:
+\[
+ H_j:=
+ \begin{pmatrix}
+  H & 0 & \cdots & 0\\
+  -Q & H & \cdots & 0\\
+  \vdots & \ddots & \ddots & \vdots\\
+  0 & \cdots & -Q & H
+ \end{pmatrix}.
+\]
+By iterating Lemma~\ref{lem:shears-and-infinite-order}(1) on lower-triangular block units, $H_j$ is invertible in $M_{jk}(\cN(G))^\Delta$ with
+\[
+ \cP_G(H_j)=j\cP_G(H).
+\]
+Set $L:=(0,\ldots,0,I_k)\in M_{k,jk}(\Z G)$ and $R:=(Q,0,\ldots,0)^{\mathsf t}\in M_{jk,k}(\Z G)$, and consider the integral block matrix
+\[
+ W_j:=
+ \begin{pmatrix}
+  Y & L & 0\\
+  0 & H_j & R\\
+  0 & 0 & Y
+ \end{pmatrix}
+ \in M_{(j+2)k}(\Z G).
+\]
+Solving the lower-bidiagonal system $H_j u=R$ for a block column $u=(u_1,\ldots,u_j)^{\mathsf t}$ recursively yields $u_1=H^{-1}Q=K$ and $u_m=H^{-1}Qu_{m-1}=K^m$ for $2\le m\le j$, so
+\begin{equation}\label{eq:L-Hj-inv-R}
+ L H_j^{-1} R=u_j=K^j.
+\end{equation}
+
+We compute $\cP_G(W_j)$ exactly.
+In $\ell^2(G)^{(j+2)k}=\ell^2(G)^k\oplus\ell^2(G)^{jk}\oplus\ell^2(G)^k$, write each outer $\ell^2(G)^k$ as $F\oplus E$.
+Because the first block column of $W_j$ is $(Y,0,0)^{\mathsf t}$ and $Y|_E=0$, the operator $W_j$ kills the first input summand $E$.
+Because the last block row of $W_j$ is $(0,0,Y)$ and $\im Y\subseteq F$, the range of $W_j$ is orthogonal to the last output summand $E$.
+Deleting the first input summand $E$ and the last output summand $E$ therefore preserves the positive singular-value spectral measure of $W_j$ and leaves a bounded operator
+\[
+ \widetilde W_j:F\oplus E\oplus F\oplus\ell^2(G)^{jk}
+ \longrightarrow F\oplus E\oplus F\oplus\ell^2(G)^{jk},
+\]
+where we have ordered the remaining input summands as $(F_1,E_3,F_3,\ell^2(G)^{jk})$ and the remaining output summands as $(F_1,E_1,F_3,\ell^2(G)^{jk})$ (identifying $E_3$ with $E_1$ via the identity map on $E$, which is a unitary permutation of summands inside $\ell^2(G)^{(j+2)k}$).
+Note that the ambient space $\HH_0:=F\oplus E\oplus F\oplus\ell^2(G)^{jk}$ is the range of a nonzero projection $\Pi_0\in M_{(j+2)k}(\cN(G))$ of trace $(j+2)k-\nu_G(T)$, with corner von Neumann algebra $\M_0:=\Pi_0 M_{(j+2)k}(\cN(G))\Pi_0$.
+In this block ordering, since $eY=0$, $(I_k-e)Y|_F=Y|_F$, and $Y|_E=0$, the matrix of $\widetilde W_j$ is
+\[
+ \widetilde W_j=
+ \begin{pmatrix}
+  Y|_F & 0 & 0 & (I_k-e)L\\
+  0 & 0 & 0 & eL\\
+  0 & 0 & Y|_F & 0\\
+  0 & R|_E & R|_F & H_j
+ \end{pmatrix}.
+\]
+Inside $\M_0^\Delta$, multiply $\widetilde W_j$ on the left by the upper-triangular unit shear subtracting $((I_k-e)LH_j^{-1},\,eLH_j^{-1},\,0)^{\mathsf t}$ times the fourth block row from the first three block rows, and on the right by the lower-triangular unit shear subtracting the fourth block column times $(0,\,H_j^{-1}R|_E,\,H_j^{-1}R|_F)$ from the first three block columns.
+By \eqref{eq:L-Hj-inv-R} and \eqref{eq:K-power-eigen}, we have $(I_k-e)LH_j^{-1}R|_E=(I_k-e)K^j|_E=0$ and $eLH_j^{-1}R|_E=eK^j|_E=p^{-j}I_E$, so the resulting product in $\M_0^\Delta$ is the block upper-triangular matrix
+\[
+ \widehat W_j=
+ \begin{pmatrix}
+  Y|_F & 0 & -(I_k-e)K^j|_F & 0\\
+  0 & -p^{-j}I_E & -eK^j|_F & 0\\
+  0 & 0 & Y|_F & 0\\
+  0 & 0 & 0 & H_j
+ \end{pmatrix}.
+\]
+All four diagonal blocks of $\widehat W_j$ are invertible in their respective corner logarithmic algebras: $Y|_F$ has unnormalized log determinant $\cP_G(Y)$, the scalar operator $-p^{-j}I_E$ on $E$ has unnormalized log determinant $-j\tr_G(e)\log p=-j\nu_G(T)\log p$, and $H_j$ has unnormalized log determinant $j\cP_G(H)$.
+By Lemma~\ref{lem:shears-and-infinite-order}(1) applied to both the two outer unit shears (each of determinant $1$) and the block upper-triangular matrix $\widehat W_j$, the operator $\widetilde W_j$ is invertible in $\M_0^\Delta$---in particular, $\widetilde W_j$ is a weak isomorphism on $\HH_0$, so the omitted kernel of $W_j$ was precisely the deleted summand $E$---and satisfies
+\[
+ \cP_G(W_j)=\cP_G(\widetilde W_j)=2\cP_G(Y)+j\cP_G(H)-j\nu_G(T)\log p.
+\]
+Since $W_j$ is an integral group-ring matrix, $D(G)$ gives $\cP_G(W_j)\ge 0$ for every $j\ge 1$.
+Dividing by $j$ and letting $j\rightarrow\infty$ yields $\cP_G(H)-\nu_G(T)\log p\ge 0$, proving \eqref{eq:weak-iso-bound}.
+\end{proof}
+
+\begin{corollary}\label{cor:mod-p-invertible}
+Assume $D(G)$.
+If $A\in M_n(\Z G)$ ($n\ge 1$) is invertible modulo $p$, meaning that its reduction $\bar A\in M_n(\F_p G)$ admits a two-sided inverse in $M_n(\F_p G)$, then $\lambda_G(A)$ is a weak isomorphism and hence invertible in $M_n(L^0(\cN(G)))$.
+\end{corollary}
+\begin{proof}
+Choose an integral lift $F\in M_n(\Z G)$ of $\bar A^{-1}\in M_n(\F_p G)$.
+Then $FA\equiv I_n\pmod p$.
+Applying Proposition~\ref{prop:weak-iso-bound} to $T:=FA$ and $H:=I_n$ (for which $\cP_G(I_n)=0$) gives $\nu_G(FA)\log p\le 0$, so $\nu_G(FA)=0$.
+Since $\ker A\subseteq\ker(FA)$, it follows that $\nu_G(A)=0$, so $\ker\lambda_G(A)=\{0\}$.
+By Lemma~\ref{lem:weak-iso-and-finiteness}(2), $\lambda_G(A)$ is a weak isomorphism and invertible in $M_n(L^0(\cN(G)))$.
+\end{proof}
+
+\subsection{A saddle block-determinant identity}\label{subsec:saddle}
+
+To compare rational expressions in the $p$-adic completion with their affiliated evaluations, we need one more single-group determinant identity.
+
+\begin{lemma}\label{lem:saddle-identity}
+Let $a,b,d\ge 1$ and $q\ge 2$ be integers, and let $V\in M_{b,d}(\Z G)$ and $Y\in M_{a,d}(\Z G)$ satisfy $Y\equiv MV\pmod q$ for some $M\in M_{a,b}((\Z/q\Z)G)$.
+Fix an integral lift $\widetilde M\in M_{a,b}(\Z G)$ of $M$, put $Z:=(Y-\widetilde MV)/q\in M_{a,d}(\Z G)$, and define $E:=\ker V\ominus(\ker V\cap\ker Y)\subseteq\ell^2(G)^d$ and $\delta:=\dim_G E$.
+Then
+\begin{equation}\label{eq:saddle-identity}
+ \frac{1}{2}\cP_G\begin{pmatrix}Z^*Z&V^*\\ V&0\end{pmatrix}
+ =\cP_G(V)+\cP_G(Y|_E)-\delta\log q.
+\end{equation}
+In particular, if $D(G)$ holds, then
+\begin{equation}\label{eq:saddle-bound}
+ \delta\log q\le\cP_G(V)+\cP_G(Y|_E).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Set $F:=\ker V\cap\ker Y$, $D:=(\ker V)^\perp\subseteq\ell^2(G)^d$, and $J:=\overline{\im V}\subseteq\ell^2(G)^b$, so $\ell^2(G)^d=D\oplus E\oplus F$ and $\ell^2(G)^b=J\oplus J^\perp$.
+Let $S:=\bigl(\begin{smallmatrix}Z^*Z&V^*\\ V&0\end{smallmatrix}\bigr)\in M_{d+b}(\Z G)$ act on $\ell^2(G)^d\oplus\ell^2(G)^b$.
+Because $qZ=Y-\widetilde MV$, we have $Z=q^{-1}Y$ on $\ker V=E\oplus F$; in particular, $Z|_F=0$, while $V|_{E\oplus F}=0$ and $V^*|_{J^\perp}=0$.
+Thus $S$ vanishes on $F\oplus J^\perp$, and by selfadjointness maps into $(F\oplus J^\perp)^\perp=D\oplus E\oplus J$.
+
+Let $S_0:=S|_{D\oplus E\oplus J}:D\oplus E\oplus J\rightarrow D\oplus E\oplus J$, and note that $\cP_G(S)=\cP_G(S_0)$.
+Order the input space as $(D,E,J)$ and the output space as $(J,E,D)$ (a unitary permutation of summands that preserves singular values).
+Since $V|_E=0$, $\im(V^*|_J)\subseteq(\ker V)^\perp=D$, and $Z|_E=q^{-1}Y|_E$, the operator $S_0$ takes the lower-triangular block form
+\[
+ S_0=
+ \begin{pmatrix}
+  V|_D & 0 & 0\\
+  \pi_E Z^*Z|_D & q^{-2}(Y|_E)^*(Y|_E) & 0\\
+  \pi_D Z^*Z|_D & \pi_D Z^*Z|_E & V^*|_J
+ \end{pmatrix}.
+\]
+Each diagonal block is injective with dense range between its domain and codomain: $V|_D:D\rightarrow J$ and $V^*|_J:J\rightarrow D$ are injective with dense range by definition of $D$ and $J$, and $\ker(Y|_E)=E\cap\ker Y=\{0\}$ so $(Y|_E)^*(Y|_E):E\rightarrow E$ is injective with dense range.
+In particular, the polar decomposition $V|_D=U|V|_D|$ supplies a unitary operator $U:D\rightarrow J$ in the corresponding corner of $M_{d+b}(\cN(G))$.
+If $D=\{0\}$, then $J=\{0\}$; when $E=\{0\}$ as well we have $S=0$ and \eqref{eq:saddle-identity} reduces to $0=0$, while when $E\neq\{0\}$ we have $S_0=q^{-2}(Y|_E)^*(Y|_E)$ and $\cP_G(S_0)=2\cP_G(Y|_E)-2\delta\log q$, proving \eqref{eq:saddle-identity}.
+If $D\neq\{0\}$ and $E=\{0\}$, then $\delta=0$, and multiplying $S_0$ on the left by the unitary $\operatorname{diag}(U^*,U):J\oplus D\rightarrow D\oplus J$ yields a bounded lower-triangular operator on $D\oplus J$ with diagonal blocks $|V|_D|$ and $UV^*|_J$; Theorem~\ref{thm:hs-triangular} (applied to the adjoint) gives $\cP_G(S_0)=\cP_G(|V|_D|)+\cP_G(UV^*|_J)=2\cP_G(V)$, again proving \eqref{eq:saddle-identity}.
+
+Finally, if $D\neq\{0\}$ and $E\neq\{0\}$, multiplying $S_0$ on the left by the unitary $\operatorname{diag}(U^*,I_E,U):J\oplus E\oplus D\rightarrow D\oplus E\oplus J$ produces a bounded lower-triangular operator $\widehat S_0$ in the corner von Neumann algebra $\Pi_1 M_{d+b}(\cN(G))\Pi_1$ (where $\Pi_1$ projects onto $D\oplus E\oplus J$) with the same singular values as $S_0$ and diagonal blocks $|V|_D|$, $q^{-2}(Y|_E)^*(Y|_E)$, and $UV^*|_J$.
+Because each diagonal block is injective with dense range, lower-triangular substitution shows that $\widehat S_0$ is injective and has dense range on $D\oplus E\oplus J$, so $\cP_G(S)=\cP_G(\widehat S_0)=\tr_G(\Pi_1)\log\Delta_{\sigma_{\Pi_1}}(\widehat S_0)$.
+Applying Theorem~\ref{thm:hs-triangular} twice (to $\widehat S_0^*$) and using $\cP_G(q^{-2}(Y|_E)^*(Y|_E))=2\cP_G(Y|_E)-2\delta\log q$ gives
+\[
+ \cP_G(S)=\cP_G(|V|_D|)+\bigl(2\cP_G(Y|_E)-2\delta\log q\bigr)+\cP_G(UV^*|_J)
+ =2\cP_G(V)+2\cP_G(Y|_E)-2\delta\log q,
+\]
+including when either side is $-\infty$.
+Dividing by $2$ proves \eqref{eq:saddle-identity}, and under $D(G)$ the left-hand side is nonnegative, giving \eqref{eq:saddle-bound}.
+\end{proof}
+
+\subsection{The $p$-adic completed group ring and evaluation homomorphism}\label{subsec:bp-and-theta}
+
+\begin{definition}\label{def:bp-and-rp}
+Let $G$ be a discrete group and let $p$ be a prime.
+The \emph{$p$-adic completed group ring} of $G$ is the inverse limit
+\[
+ \B_p(G):=\varprojlim_{a\ge 1}(\Z/p^a\Z)G,
+\]
+taken along the canonical coefficient-reduction homomorphisms $(\Z/p^{a+1}\Z)G\rightarrow(\Z/p^a\Z)G$.
+Equivalently, $\B_p(G)$ consists of all formal sums $\sum_{g\in G}c_g g$ with $c_g\in\Z_p$ such that for every integer $a\ge 1$, only finitely many $g\in G$ satisfy $p^a\nmid c_g$, equipped with termwise addition and convolution multiplication.
+
+Let $R_p(G)\subseteq\B_p(G)$ be the subset consisting of all scalar expressions
+\begin{equation}\label{eq:rp-element}
+ x=B A^{-1} C\in\B_p(G),
+\end{equation}
+where $d\ge 1$ is an integer, $A\in M_d(\Z G)$ is invertible modulo $p$, $B\in M_{1,d}(\Z G)$, $C\in M_{d,1}(\Z G)$, and $A^{-1}$ is taken in $M_d(\B_p(G))$.
+\end{definition}
+
+\begin{remark}\label{rem:bp-vs-iwasawa}
+In $\B_p(G)$, the group $G$ remains discrete and only the integer coefficients are completed at the ideal $(p)$: every element reduces modulo $p^a$ to an ordinary finite sum in $(\Z/p^a\Z)G$, and the canonical embedding $\Z G\hookrightarrow\B_p(G)$ is always injective, even when $G$ has no nontrivial finite quotients.
+This contrasts with the profinite completed group ring (Iwasawa algebra) $\Z_p[[G]]:=\varprojlim_{a,N}(\Z/p^a\Z)[G/N]$, in which $G$ is simultaneously completed over its finite-index normal subgroups.
+\end{remark}
+
+We check that every $A\in M_d(\Z G)$ invertible modulo $p$ is indeed invertible in $M_d(\B_p(G))$ and that $R_p(G)$ is a unital subring of $\B_p(G)$.
+Choose an integral lift $F\in M_d(\Z G)$ of $\bar A^{-1}\in M_d(\F_p G)$, and write $AF=I_d-pZ$ with $Z\in M_d(\Z G)$.
+Because $(pZ)^j\equiv 0\pmod{p^a}$ for all $j\ge a$, the partial sums $S_a:=\sum_{j=0}^{a-1}(pZ)^j\in M_d(\Z G)$ form a coherent sequence in $M_d(\B_p(G))$ converging to the two-sided inverse $(AF)^{-1}=\sum_{j=0}^\infty(pZ)^j$ in $M_d(\B_p(G))$.
+Hence $F(AF)^{-1}$ is a right inverse of $A$ in $M_d(\B_p(G))$; similarly, $(FA)^{-1}F$ is a left inverse, so the two coincide and define $A^{-1}\in M_d(\B_p(G))$.
+Moreover, replacing $(A,B,C)$ by $(AF,BF,C)$ yields the same element $B A^{-1} C=(BF)(AF)^{-1}C$ in $\B_p(G)$ (and likewise in $L^0(\cN(G))$ under $D(G)$, since $F$ is also invertible in $M_d(L^0(\cN(G)))$ by Corollary~\ref{cor:mod-p-invertible}), with normalized pivot
+\begin{equation}\label{eq:normalized-pivot}
+ A=I_d-pZ\equiv I_d\pmod p,\qquad Z\in M_d(\Z G).
+\end{equation}
+
+The set $R_p(G)$ contains $\Z G$ (take $d=1$, $A=1$, $B=x$, $C=1$), is closed under negation, and is closed under sums and products via the explicit block formulas
+\begin{align*}
+ B_1A_1^{-1}C_1+B_2A_2^{-1}C_2
+ &=\begin{pmatrix}B_1&B_2\end{pmatrix}
+   \begin{pmatrix}A_1&0\\0&A_2\end{pmatrix}^{-1}
+   \begin{pmatrix}C_1\\C_2\end{pmatrix},\\
+ (B_1A_1^{-1}C_1)(B_2A_2^{-1}C_2)
+ &=\begin{pmatrix}B_1&0\end{pmatrix}
+   \begin{pmatrix}A_1&-C_1B_2\\0&A_2\end{pmatrix}^{-1}
+   \begin{pmatrix}0\\C_2\end{pmatrix},
+\end{align*}
+whose pivots remain invertible modulo $p$ and hold identically in any ambient ring in which $A_1,A_2$ are invertible.
+Thus $R_p(G)$ is a unital subring of $\B_p(G)$, and the canonical mod-$p$ reduction $x\mapsto\bar x$ restricts to a surjective ring homomorphism $R_p(G)\twoheadrightarrow\F_p G$.
+
+\begin{proposition}\label{prop:evaluation-hom}
+Assume $D(G)$.
+For every $d\ge 1$, every $A\in M_d(\Z G)$ invertible modulo $p$, and all $B\in M_{1,d}(\Z G)$, $C\in M_{d,1}(\Z G)$,
+\[
+ B A^{-1}C=0\text{ in }\B_p(G)
+ \quad\Longrightarrow\quad
+ B\lambda_G(A)^{-1}C=0\text{ in }L^0(\cN(G)).
+\]
+Consequently, the assignment
+\begin{equation}\label{eq:theta-def}
+ \theta_{G,p}(B A^{-1}C):=B\lambda_G(A)^{-1}C
+\end{equation}
+defines a unital ring homomorphism $\theta_{G,p}:R_p(G)\longrightarrow L^0(\cN(G))$ extending $\lambda_G:\Z G\hookrightarrow L^0(\cN(G))$.
+Moreover, its modulo-$p$ residue kernel
+\begin{equation}\label{eq:residue-ideal}
+ I_p(G):=\bigl\{\bar x\in\F_p G:x\in\ker\theta_{G,p}\bigr\}
+\end{equation}
+is a two-sided ideal of $\F_p G$, and for every injective group homomorphism $\iota:H\hookrightarrow G$ the induced map $\F_p H\hookrightarrow\F_p G$ sends $I_p(H)$ into $I_p(G)$.
+\end{proposition}
+\begin{proof}
+Suppose $x_p:=B A^{-1}C=0$ in $\B_p(G)$, where by \eqref{eq:normalized-pivot} we may assume $A=I_d-pZ$ ($Z\in M_d(\Z G)$).
+By Corollary~\ref{cor:mod-p-invertible}, $\lambda_G(A)$ is invertible in $M_d(L^0(\cN(G)))$, so $x_\infty:=B\lambda_G(A)^{-1}C\in L^0(\cN(G))$ is well defined.
+Put $V:=(A\ \ C)\in M_{d,d+1}(\Z G)$ and $Y:=(B\ \ 0)\in M_{1,d+1}(\Z G)$, and for each integer $a\ge 1$ let $S_a:=\sum_{j=0}^{a-1}(pZ)^j\in M_d(\Z G)$.
+Because $S_a A=I_d-(pZ)^a\equiv I_d\pmod{p^a}$ and $B S_a C\equiv x_p=0\pmod{p^a}$, we obtain
+\[
+ B S_a V=(B S_a A\ \ B S_a C)\equiv(B\ \ 0)=Y\pmod{p^a}
+ \qquad(a\ge 1).
+\]
+Let $E:=\ker\lambda_G(V)\ominus(\ker\lambda_G(V)\cap\ker\lambda_G(Y))$ and $\delta:=\dim_G E$.
+Applying Lemma~\ref{lem:saddle-identity} (equation~\eqref{eq:saddle-bound}) with $q:=p^a$ and $M:=B S_a\bmod p^a$ yields
+\[
+ \delta\cdot a\log p\le\cP_G(V)+\cP_G(Y|_E)
+ \le\rk_G(V)\log^+\|V\|+\delta\log^+\|Y\|
+ \qquad(a\ge 1).
+\]
+Since the right-hand side is finite and independent of $a$, letting $a\rightarrow\infty$ forces $\delta=0$, and hence $\ker\lambda_G(V)\subseteq\ker\lambda_G(Y)$ in $\ell^2(G)^{d+1}$.
+
+Now put $u:=-\lambda_G(A)^{-1}\lambda_G(C)\in M_{d,1}(L^0(\cN(G)))$, and choose a scalar weak isomorphism $t:=(1+u^*u)^{-1/2}\in\cN(G)$ so that $ut\in M_{d,1}(\cN(G))$.
+Then the bounded column $w:=\binom{ut}{t}\in M_{d+1,1}(\cN(G))$ satisfies
+\[
+ \lambda_G(V)w=\lambda_G(A)(ut)+\lambda_G(C)t=\bigl(-\lambda_G(C)+\lambda_G(C)\bigr)t=0
+\]
+on $\ell^2(G)$.
+Thus $w\xi\in\ker\lambda_G(V)\subseteq\ker\lambda_G(Y)$ for every $\xi\in\ell^2(G)$, which means
+\[
+ 0=\lambda_G(Y)w=\lambda_G(B)(ut)=-\bigl(\lambda_G(B)\lambda_G(A)^{-1}\lambda_G(C)\bigr)t=-x_\infty t
+\]
+in $L^0(\cN(G))$.
+Multiplying on the right by $t^{-1}\in L^0(\cN(G))$ yields $x_\infty=0$.
+
+Because $R_p(G)$ is closed under differences, sums, and products via the same block formulas in $\B_p(G)$ and $L^0(\cN(G))$, it follows immediately that $\theta_{G,p}$ is well defined and a unital ring homomorphism extending $\lambda_G:\Z G\hookrightarrow L^0(\cN(G))$.
+Since $\ker\theta_{G,p}$ is a two-sided ideal of $R_p(G)$ and the mod-$p$ reduction $R_p(G)\twoheadrightarrow\F_p G$ is surjective, its image $I_p(G)$ is a two-sided ideal of $\F_p G$.
+Finally, for an injective group homomorphism $\iota:H\hookrightarrow G$, $D(H)$ holds by Lemma~\ref{lem:subgroup-cosets}, and $\iota$ induces ring embeddings $\B_p(H)\hookrightarrow\B_p(G)$ and $L^0(\cN(H))\hookrightarrow L^0(\cN(G))$ that preserve matrix inverses and intertwine $\theta_{H,p}$ with $\theta_{G,p}$, hence send $\ker\theta_{H,p}$ into $\ker\theta_{G,p}$ and $I_p(H)$ into $I_p(G)$.
+\end{proof}
+
+We now lift Proposition~\ref{prop:weak-iso-bound} from integral matrices to matrices over $R_p(G)$ whose mod-$p$ reductions differ from a weak isomorphism by entries in $I_p(G)$.
+
+\begin{corollary}\label{cor:residue-bound}
+Assume $D(G)$.
+Let $X\in M_n(R_p(G))$ ($n\ge 1$) and let $H\in M_n(\Z G)$ be a weak isomorphism such that $\bar X-\bar H\in M_n(I_p(G))$.
+Then
+\begin{equation}\label{eq:residue-bound}
+ \nu_G\bigl(\theta_{G,p}(X)\bigr)\log p\le\cP_G(H).
+\end{equation}
+In particular, $I_p(G)$ contains no element $1-g$ with $g\in G$ of infinite order, and $1\notin I_p(G)$.
+\end{corollary}
+\begin{proof}
+By definition of $I_p(G)$, there exists a matrix $K_0\in M_n(\ker\theta_{G,p})$ with $\overline{K_0}=\bar X-\bar H$.
+Replacing $X$ by $X':=X-K_0\in M_n(R_p(G))$ preserves $\theta_{G,p}(X')=\theta_{G,p}(X)$ and achieves $\overline{X'}=\bar H$.
+Write each entry of $X'$ in normalized form $X'_{ij}=B_{ij}A_{ij}^{-1}C_{ij}$ with $A_{ij}\in M_{d_{ij}}(\Z G)$ satisfying $A_{ij}\equiv I_{d_{ij}}\pmod p$, using \eqref{eq:normalized-pivot}.
+Setting $d:=\sum_{i,j=1}^n d_{ij}$ and assembling $A:=\bigoplus_{i,j}A_{ij}\in M_d(\Z G)$ as a block-diagonal matrix, with $B\in M_{n,d}(\Z G)$ placing $B_{ij}$ in row $i$ over the $(i,j)$-block and $C\in M_{d,n}(\Z G)$ placing $C_{ij}$ in column $j$ inside the $(i,j)$-block, we have $A\equiv I_d\pmod p$, $X'=B A^{-1}C$ in $M_n(\B_p(G))$, $\theta_{G,p}(X')=B\lambda_G(A)^{-1}C$ in $M_n(L^0(\cN(G)))$, and $\bar B\bar C=\overline{X'}=\bar H$.
+
+Consider the integral matrix $M_0:=\bigl(\begin{smallmatrix}A&C\\-B&0\end{smallmatrix}\bigr)\in M_{d+n}(\Z G)$.
+In $M_{d+n}(L^0(\cN(G)))$, multiplying $M_0$ by invertible triangular block matrices gives
+\[
+ \begin{pmatrix}I_d&0\\ B\lambda_G(A)^{-1}&I_n\end{pmatrix}
+ \begin{pmatrix}\lambda_G(A)&\lambda_G(C)\\-\lambda_G(B)&0\end{pmatrix}
+ \begin{pmatrix}I_d&-\lambda_G(A)^{-1}\lambda_G(C)\\0&I_n\end{pmatrix}
+ =\begin{pmatrix}\lambda_G(A)&0\\0&\theta_{G,p}(X)\end{pmatrix},
+\]
+whence $\nu_G(M_0)=\nu_G(\lambda_G(A))+\nu_G(\theta_{G,p}(X))=\nu_G(\theta_{G,p}(X))$ because $\lambda_G(A)$ is invertible in $M_d(L^0(\cN(G)))$.
+On the other hand, conjugating $M_0$ by the invertible integral shears $\bigl(\begin{smallmatrix}I_d&0\\B&I_n\end{smallmatrix}\bigr)$ on the left and $\bigl(\begin{smallmatrix}I_d&-C\\0&I_n\end{smallmatrix}\bigr)$ on the right produces an integral matrix
+\[
+ T:=
+ \begin{pmatrix}I_d&0\\ B&I_n\end{pmatrix}
+ \begin{pmatrix}A&C\\-B&0\end{pmatrix}
+ \begin{pmatrix}I_d&-C\\0&I_n\end{pmatrix}
+ =\begin{pmatrix}
+   A & (I_d-A)C\\
+   B(A-I_d) & BC-B(A-I_d)C
+  \end{pmatrix}
+ \in M_{d+n}(\Z G)
+\]
+with $\nu_G(T)=\nu_G(M_0)=\nu_G(\theta_{G,p}(X))$ and mod-$p$ reduction $\bar T=\operatorname{diag}(I_d,\bar H)$ (since $A\equiv I_d\pmod p$ and $\bar B\bar C=\bar H$).
+Applying Proposition~\ref{prop:weak-iso-bound} to $T$ and the weak isomorphism $\operatorname{diag}(I_d,H)$ (whose omitted-zero logarithmic determinant is $\cP_G(H)$) yields \eqref{eq:residue-bound}.
+
+Finally, taking $n=1$ and $X=0$ (so $\nu_G(\theta_{G,p}(X))=1$) shows that $I_p(G)$ cannot contain $\bar H$ for any integral weak isomorphism $H\in\Z G$ with $\cP_G(H)=0$: this excludes $H=1$ and, by Lemma~\ref{lem:shears-and-infinite-order}(2), excludes $H=1-g$ whenever $g\in G$ has infinite order.
+\end{proof}

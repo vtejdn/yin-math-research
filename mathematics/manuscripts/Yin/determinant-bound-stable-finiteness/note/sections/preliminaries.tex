@@ -1,0 +1,205 @@
+% Background on group rings, group von Neumann algebras, affiliated operators,
+% and Fuglede--Kadison determinants (explicitly stating external inputs FK52, HS07).
+\section{Preliminaries}\label{sec:preliminaries}
+
+This section gathers all definitions and operator-algebraic facts used in the proof of Theorem~\ref{thm:main}, so that the argument can be followed without specialized background in $L^2$-invariants.
+
+\subsection{Group rings and the group von Neumann algebra}\label{subsec:group-vn}
+
+Let $G$ be a discrete group with identity element $e$, and let $R$ be a unital associative ring.
+The \emph{group ring} $RG$ consists of all formal finite sums $a=\sum_{g\in G}a_g g$ with $a_g\in R$, equipped with componentwise addition and convolution multiplication $(\sum_g a_g g)(\sum_h b_h h):=\sum_{g,h}(a_g b_h)gh$.
+Its \emph{support} is $\supp(a):=\{g\in G:a_g\neq 0\}$, and the \emph{augmentation map} is the ring homomorphism $\varepsilon:RG\rightarrow R$ defined by $\varepsilon(\sum_g a_g g):=\sum_g a_g$, whose kernel $\mathfrak a(RG):=\ker\varepsilon$ is the \emph{augmentation ideal} of $RG$.
+Every group homomorphism $\phi:G\rightarrow H$ extends linearly to a unital ring homomorphism $RG\rightarrow RH$, and entrywise to matrix rings $M_{m,n}(RG)\rightarrow M_{m,n}(RH)$.
+For any ring $R$, we freely identify $M_n(RG)$ with the ring of finite sums $\sum_{g\in G}A_g g$ where $A_g\in M_n(R)$.
+
+Let $\ell^2(G)$ be the complex Hilbert space with orthonormal basis $\{\delta_g:g\in G\}$ and inner product $\langle\cdot,\cdot\rangle$ linear in the second variable.
+For each $g\in G$, define the unitary \emph{left translation operator} $\lambda_G(g)\in\B(\ell^2(G))$ by $\lambda_G(g)\delta_h:=\delta_{gh}$ ($h\in G$).
+Extending linearly gives an injective $*$-homomorphism $\lambda_G:\C G\rightarrow\B(\ell^2(G))$, where $(\sum_g c_g g)^*:=\sum_g \overline{c_g}\,g^{-1}$.
+The \emph{group von Neumann algebra} of $G$ is the bicommutant $\cN(G):=\lambda_G(G)''\subseteq\B(\ell^2(G))$, which is a finite von Neumann algebra equipped with the \emph{canonical group trace}
+\[
+ \tau_G(T):=\langle\delta_e,T\delta_e\rangle
+ \qquad(T\in\cN(G));
+\]
+see \cite[Section~1.1]{Luc02} and \cite[Section~1.3]{AP18}.
+The functional $\tau_G$ is a faithful normal tracial state on $\cN(G)$, meaning that $\tau_G(I)=1$, $\tau_G(ST)=\tau_G(TS)$, $\tau_G(T^*T)=0$ implies $T=0$, and $\tau_G$ is continuous in the ultraweak topology.
+On $\C G$, one has $\tau_G(\lambda_G(\sum_g c_g g))=c_e$.
+
+For integers $m,n\ge 1$, a matrix $A=(a_{ij})\in M_{m,n}(\cN(G))$ acts as a bounded linear operator $\ell^2(G)^n\rightarrow\ell^2(G)^m$ by matrix multiplication on column vectors, with adjoint $A^*=(a_{ji}^*)\in M_{n,m}(\cN(G))$.
+For $n\ge 1$, we equip $M_n(\cN(G))$ with the unnormalized trace $\tr_G:=\Tr_n\otimes\tau_G$, given by $\tr_G((a_{ij})):=\sum_{i=1}^n\tau_G(a_{ii})$ (so $\tr_G(I_n)=n$), and with the normalized tracial state $\sigma_n:=n^{-1}\tr_G$.
+Whenever $A\in M_{m,n}(\C G)$, we frequently write $A$ in place of $\lambda_G(A)$ when the ambient group $G$ is clear.
+
+\begin{lemma}\label{lem:subgroup-cosets}
+Let $\iota:H\hookrightarrow G$ be an injective group homomorphism.
+Then $\iota$ induces a normal faithful trace-preserving $*$-embedding $\cN(H)\hookrightarrow\cN(G)$ such that for every $m,n\ge 1$ and every $A\in M_{m,n}(\C H)$, the operator $\lambda_G(\iota(A))$ has the same spectral distribution, kernel dimension, regular rank, and omitted-zero logarithmic determinant as $\lambda_H(A)$.
+In particular, if $D(G)$ holds, then $D(H)$ holds as well; hence $D(G^m)$ implies $D(G^r)$ for all $1\le r\le m$.
+\end{lemma}
+\begin{proof}
+Identify $H$ with $\iota(H)\le G$ and choose a set $T\subseteq G$ of right-coset representatives so that $G=\bigsqcup_{t\in T}Ht$.
+The map $\delta_{ht}\mapsto\delta_h\otimes\delta_t$ defines a unitary isomorphism $\ell^2(G)\cong\ell^2(H)\bar\otimes\ell^2(T)$ intertwining $\lambda_G(h)$ with $\lambda_H(h)\otimes I_{\ell^2(T)}$ for every $h\in H$.
+Taking bicommutants extends this identification to a normal faithful $*$-embedding $\cN(H)\hookrightarrow\cN(G)$ sending $S\in\cN(H)$ to $S\otimes I_{\ell^2(T)}$.
+Taking $e\in T$ gives $\langle\delta_e,(S\otimes I_{\ell^2(T)})\delta_e\rangle=\langle\delta_e,S\delta_e\rangle$, so the embedding preserves the canonical trace and hence preserves all matrix spectral distributions, kernel projections, range projections, and logarithmic determinant integrals.
+\end{proof}
+
+\subsection{Affiliated operators, weak isomorphisms, and regular rank}\label{subsec:affiliated-and-rank}
+
+Let $(\M,\sigma)$ be a finite von Neumann algebra equipped with a faithful normal tracial state $\sigma$ and acting on a Hilbert space $\HH$.
+A closed, densely defined linear operator $T$ on $\HH$ is \emph{affiliated} with $\M$ if $UTU^*=T$ (including equality of domains) for every unitary operator $U$ in the commutant $\M'$; see \cite[Section~7.2]{AP18} and \cite[Section~5.1]{MSY23}.
+We write $L^0(\M)$ for the set of all closed, densely defined operators affiliated with $\M$.
+Because $\M$ is finite, $L^0(\M)$ is a unital $*$-algebra under the strong sum $\overline{S+T}$, strong product $\overline{ST}$, and operator adjoint $T^*$ \cite[Theorem~7.2.8]{AP18}; see also \cite[Theorem~8.22]{Luc02}.
+In particular, every element $T\in L^0(\M)$ admits a polar decomposition $T=U|T|$ with $|T|:=(T^*T)^{1/2}\in L^0(\M)$ positive selfadjoint and $U\in\M$ a partial isometry, and the spectral projections $\mathbf 1_S(|T|)$ ($S\subseteq[0,\infty)$ Borel) belong to $\M$.
+Furthermore, for every $n\ge 1$ there is a canonical $*$-algebra identification $M_n(L^0(\M))\cong L^0(M_n(\M))$, and every normal faithful trace-preserving $*$-embedding $\cN(H)\hookrightarrow\cN(G)$ as in Lemma~\ref{lem:subgroup-cosets} extends to a unital $*$-embedding $L^0(\cN(H))\hookrightarrow L^0(\cN(G))$.
+
+\begin{definition}\label{def:weak-isomorphism}
+Let $(\M,\sigma)$ be a finite tracial von Neumann algebra acting on $\HH$.
+A bounded operator $H\in\M$ is a \emph{weak isomorphism} (also called \emph{regular}) if $H$ is invertible in $L^0(\M)$; see \cite[Definition~1.12]{Luc02} and \cite[Definition~5.1]{MSY23}.
+\end{definition}
+
+We record the standard properties of weak isomorphisms and direct finiteness in $L^0(\M)$, including a brief self-contained proof.
+
+\begin{lemma}\label{lem:weak-iso-and-finiteness}
+Let $(\M,\sigma)$ be a finite tracial von Neumann algebra acting on $\HH$.
+\begin{enumerate}
+\item For any $T\in L^0(\M)$, the kernel projection $\pi_{\ker T}:=\mathbf 1_{\{0\}}(|T|)$ and the closed range projection $\pi_{\overline{\im T}}:=\mathbf 1_{(0,\infty)}(|T^*|)$ satisfy $\sigma(\pi_{\overline{\im T}})=1-\sigma(\pi_{\ker T})$.
+\item An element $T\in L^0(\M)$ is invertible in $L^0(\M)$ if and only if $\ker T=\{0\}$, and if and only if $\overline{\im T}=\HH$.
+In particular, a bounded operator $H\in\M$ is a weak isomorphism if and only if $H$ is injective on $\HH$, and if and only if $H$ has dense range in $\HH$.
+\item The $*$-algebra $L^0(\M)$ is directly finite: if $S,T\in L^0(\M)$ satisfy $ST=1$, then $TS=1$.
+In particular, $M_n(L^0(\cN(G)))$ and $M_n(\C G)$ are directly finite for every $n\ge 1$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(1) In the polar decomposition $T=U|T|$, the partial isometry $U\in\M$ satisfies $U^*U=1-\pi_{\ker T}$ and $UU^*=\pi_{\overline{\im T}}$.
+Traciality of $\sigma$ yields $\sigma(\pi_{\overline{\im T}})=\sigma(UU^*)=\sigma(U^*U)=1-\sigma(\pi_{\ker T})$.
+
+(2) Faithfulness of $\sigma$ and part (1) show that $\ker T=\{0\}$ holds if and only if $\pi_{\ker T}=0$, if and only if $\pi_{\overline{\im T}}=1$, if and only if $\overline{\im T}=\HH$.
+If $T$ is invertible in $L^0(\M)$ with inverse $T^{-1}$, then $T\pi_{\ker T}=0$ implies $\pi_{\ker T}=T^{-1}T\pi_{\ker T}=0$, so $\ker T=\{0\}$.
+Conversely, if $\ker T=\{0\}$, then $\overline{\im T}=\HH$, so the partial isometry $U\in\M$ in $T=U|T|$ satisfies $U^*U=1=UU^*$, i.e., $U$ is unitary, while the positive selfadjoint operator $|T|$ has trivial kernel and hence admits a closed densely defined inverse $|T|^{-1}\in L^0(\M)$ by Borel functional calculus; therefore $T^{-1}:=|T|^{-1}U^*\in L^0(\M)$ is a two-sided inverse of $T$ in $L^0(\M)$ (cf.\ \cite[Lemmas~5.1--5.2]{MSY23}).
+
+(3) Suppose $S,T\in L^0(\M)$ satisfy $ST=1$.
+Then $T\pi_{\ker T}=0$ implies $\pi_{\ker T}=ST\pi_{\ker T}=0$, so $\ker T=\{0\}$.
+By part (2), $T$ has a two-sided inverse $T^{-1}\in L^0(\M)$, and multiplying $ST=1$ on the right by $T^{-1}$ gives $S=T^{-1}$, whence $TS=1$.
+Applying this to the finite tracial von Neumann algebra $M_n(\cN(G))$ proves direct finiteness of $M_n(L^0(\cN(G)))$ and its subring $M_n(\C G)$.
+\end{proof}
+
+Note also that every element $u\in L^0(\M)$ admits a bounded \emph{right fraction} $u=bt^{-1}$ with $b,t\in\M$ and $t$ a weak isomorphism: indeed, by functional calculus on $|u|$, one may set $t:=(1+u^*u)^{-1/2}\in\M$ and $b:=ut\in\M$ (the same applies to rectangular matrices $u\in M_{n,1}(L^0(\cN(G)))$, where $t:=(1+u^*u)^{-1/2}\in\cN(G)$ is a scalar weak isomorphism satisfying $ut\in M_{n,1}(\cN(G))$).
+
+For a closed right-$\cN(G)$-invariant subspace $V\subseteq\ell^2(G)^k$ (meaning its orthogonal projection $\pi_V$ lies in $M_k(\cN(G))$), its \emph{von Neumann dimension} is $\dim_G V:=\tr_G(\pi_V)\in[0,k]$ \cite[Definition~1.10]{Luc02}.
+For any rectangular matrix $X\in M_{m,k}(L^0(\cN(G)))$ (which we view as a square matrix in $M_{m+k}(L^0(\cN(G)))$ by padding with zero rows or columns), its \emph{nullity} and \emph{regular rank} are defined by
+\[
+ \nu_G(X):=\tr_G\bigl(\mathbf 1_{\{0\}}(|X|)\bigr)=\dim_G(\ker X),
+ \qquad
+ \rk_G(X):=k-\nu_G(X)=\dim_G\bigl(\overline{\im X}\bigr).
+\]
+As in Lemma~\ref{lem:weak-iso-and-finiteness}(1), applying polar decomposition to the padded square matrix $\bigl(\begin{smallmatrix}0&X\\0&0\end{smallmatrix}\bigr)$ shows that $\rk_G(X)=\rk_G(X^*)$, and for composable matrices $X,Y$ over $L^0(\cN(G))$ one has $\rk_G(XY)\le\min\{\rk_G(X),\rk_G(Y)\}$, with equality when one factor is square and invertible in $L^0(\cN(G))$.
+
+\subsection{Fuglede--Kadison determinants and the logarithmic class \texorpdfstring{$\M^\Delta$}{M\textasciicircum Delta}}\label{subsec:fk-det}
+
+Let $(\M,\sigma)$ be a finite von Neumann algebra with faithful normal tracial state $\sigma$.
+Following Fuglede and Kadison \cite{FK52} and Haagerup and Schultz \cite[Definition~2.1]{HS07}, define the \emph{logarithmic class}
+\[
+ \M^\Delta:=\bigl\{T\in L^0(\M):\sigma(\log^+|T|)<\infty\bigr\},
+\]
+where $\log^+t:=\max(0,\log t)$ for $t>0$ and $\log^+0:=0$.
+For $T\in\M^\Delta$, the \emph{Fuglede--Kadison determinant} of $T$ (including spectral mass at $0$) is
+\[
+ \Delta_\sigma(T):=\exp\left(\int_{[0,\infty)}\log t\,d\sigma\bigl(\mathbf 1_{[0,t]}(|T|)\bigr)\right)\in[0,\infty),
+\]
+with the convention $\exp(-\infty):=0$.
+In particular, $\Delta_\sigma(T)=0$ whenever $\ker T\neq\{0\}$, while $\Delta_\sigma(T)>0$ implies $\ker T=\{0\}$ and hence invertibility of $T$ in $L^0(\M)$.
+
+We rely on two established theorems of Fuglede--Kadison \cite{FK52} and Haagerup--Schultz \cite{HS07} for $\M^\Delta$ and $\Delta_\sigma$, which we state explicitly here.
+
+\begin{theorem}[{\cite{FK52}; \cite[Lemmas~2.3--2.4 and Propositions~2.5--2.6]{HS07}}]\label{thm:hs-multiplicativity}
+Let $(\M,\sigma)$ be a finite von Neumann algebra with faithful normal tracial state $\sigma$.
+\begin{enumerate}
+\item The set $\M^\Delta$ is a unital $*$-subalgebra of $L^0(\M)$ containing $\M$, and $\Delta_\sigma(T^*)=\Delta_\sigma(T)$ for all $T\in\M^\Delta$.
+\item An operator $T\in\M^\Delta$ is invertible in $\M^\Delta$ if and only if $\Delta_\sigma(T)>0$, in which case $\Delta_\sigma(T^{-1})=\Delta_\sigma(T)^{-1}$.
+\item The determinant is multiplicative on $\M^\Delta$: for all $S,T\in\M^\Delta$,
+\[
+ \Delta_\sigma(ST)=\Delta_\sigma(S)\Delta_\sigma(T).
+\]
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[{\cite[Proposition~2.24, eq.~(2.60)]{HS07}}]\label{thm:hs-triangular}
+Let $(\M,\sigma)$ be a finite tracial von Neumann algebra and let $\pi\in\M$ be a projection with $0<\alpha:=\sigma(\pi)<1$.
+Equip the corner algebras $\pi\M\pi$ and $(1-\pi)\M(1-\pi)$ with the normalized faithful normal tracial states $\sigma_\pi:=\alpha^{-1}\sigma|_{\pi\M\pi}$ and $\sigma_{1-\pi}:=(1-\alpha)^{-1}\sigma|_{(1-\pi)\M(1-\pi)}$.
+If $T\in\M$ leaves $\im\pi$ invariant (i.e., $T\pi=\pi T\pi$), and we write $T=\bigl(\begin{smallmatrix}A&B\\0&D\end{smallmatrix}\bigr)$ relative to $\im\pi\oplus\im(1-\pi)$, then
+\[
+ \Delta_\sigma(T)=\Delta_{\sigma_\pi}(A)^{\alpha}\Delta_{\sigma_{1-\pi}}(D)^{1-\alpha},
+\]
+including the case where either side equals $0$.
+\end{theorem}
+
+Now specialize to $\cN(G)$ and $M_n(\cN(G))$ with unnormalized trace $\tr_G=\Tr_n\otimes\tau_G$ and normalized trace $\sigma_n=n^{-1}\tr_G$.
+More generally, if $\Pi\in M_n(\cN(G))$ is a nonzero projection with $\alpha:=\tr_G(\Pi)>0$, we equip the corner algebra $\M_\Pi:=\Pi M_n(\cN(G))\Pi$ with the normalized tracial state $\sigma_\Pi:=\alpha^{-1}\tr_G|_{\M_\Pi}$.
+For any bounded operator $A\in\M_\Pi$, the \emph{omitted-zero logarithmic determinant} is
+\[
+ \cP_G(A):=\int_{(0,\infty)}\log t\,d\tr_G\bigl(\mathbf 1_{[0,t]}(|A|)\bigr)\in[-\infty,\infty),
+\]
+which agrees with \eqref{eq:omitted-zero-det-intro} when $\Pi=I_n$, and satisfies $\cP_G(A)\le\rk_G(A)\log^+\|A\|<\infty$.
+When $A\in\M_\Pi$ is a weak isomorphism on $\im\Pi$ (so $\mathbf 1_{\{0\}}(|A|)=0$ in $\M_\Pi$), the omitted-zero and full integrals coincide, giving
+\begin{equation}\label{eq:omitted-vs-full}
+ \cP_G(A)=\alpha\log\Delta_{\sigma_\Pi}(A),
+\end{equation}
+and hence $\cP_G(A)>-\infty$ if and only if $\Delta_{\sigma_\Pi}(A)>0$, i.e., if and only if $A$ is invertible in $\M_\Pi^\Delta$ (Theorem~\ref{thm:hs-multiplicativity}(2)).
+For a rectangular matrix $A\in M_{m,k}(\cN(G))$, padding $A$ with zeros to a square matrix in $M_{\max(m,k)}(\cN(G))$ preserves the positive singular-value measure and gives $\cP_G(A)=\cP_G(A^*)=\frac{1}{2}\cP_G(A^*A)$; in particular, under $D(G)$, every rectangular integral matrix $A\in M_{m,k}(\Z G)$ also satisfies $\cP_G(A)\ge 0$.
+
+We conclude this section with two elementary computations that will be used repeatedly: block-triangular units in $\M_\Pi^\Delta$ and the logarithmic determinant of $1-g$ for an element $g\in G$ of infinite order.
+
+\begin{lemma}\label{lem:shears-and-infinite-order}
+Let $G$ be a discrete group.
+\begin{enumerate}
+\item Let $\Pi\in M_n(\cN(G))$ be a nonzero projection with orthogonal decomposition $\Pi=\Pi_1+\Pi_2$ in $\M_\Pi:=\Pi M_n(\cN(G))\Pi$, where $\Pi_1,\Pi_2\neq 0$.
+If $T=\bigl(\begin{smallmatrix}A&B\\0&D\end{smallmatrix}\bigr)\in\M_\Pi^\Delta$ is block upper triangular relative to $\Pi_1\oplus\Pi_2$, and if $A\in(\Pi_1\M_\Pi\Pi_1)^\Delta$ and $D\in(\Pi_2\M_\Pi\Pi_2)^\Delta$ are invertible in their respective corner logarithmic algebras, then $T$ is invertible in $\M_\Pi^\Delta$ and
+\begin{equation}\label{eq:triangular-log-units}
+ \tr_G(\Pi)\log\Delta_{\sigma_\Pi}(T)
+ =\tr_G(\Pi_1)\log\Delta_{\sigma_{\Pi_1}}(A)
+ +\tr_G(\Pi_2)\log\Delta_{\sigma_{\Pi_2}}(D).
+\end{equation}
+The same holds for block lower-triangular matrices.
+\item If $g\in G$ has infinite order, then $\lambda_G(1-g)\in\cN(G)$ is a weak isomorphism satisfying $\cP_G(1-g)=0$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(1) Inside $\M_\Pi^\Delta$, we have the exact factorization
+\[
+ \begin{pmatrix}A&B\\0&D\end{pmatrix}
+ =\begin{pmatrix}\Pi_1&0\\0&D\end{pmatrix}
+  \underbrace{\begin{pmatrix}\Pi_1&A^{-1}B\\0&\Pi_2\end{pmatrix}}_{V}
+  \begin{pmatrix}A&0\\0&\Pi_2\end{pmatrix}.
+\]
+Each factor belongs to $\M_\Pi^\Delta$ by Theorem~\ref{thm:hs-multiplicativity}(1), because $A^{-1}\oplus\Pi_2\in\M_\Pi^\Delta$ and $\M_\Pi^\Delta$ is closed under multiplication.
+The middle shear $V$ is invertible in $\M_\Pi^\Delta$ with inverse $V^{-1}=\bigl(\begin{smallmatrix}\Pi_1&-A^{-1}B\\0&\Pi_2\end{smallmatrix}\bigr)$.
+Setting the unitary $J:=\Pi_1-\Pi_2\in\M_\Pi$, we have $JVJ=V^{-1}$.
+By Theorem~\ref{thm:hs-multiplicativity}(3) and $\Delta_{\sigma_\Pi}(J)=1$, we obtain $\Delta_{\sigma_\Pi}(V)=\Delta_{\sigma_\Pi}(V^{-1})=\Delta_{\sigma_\Pi}(V)^{-1}>0$, so $\Delta_{\sigma_\Pi}(V)=1$.
+For the outer block-diagonal factors, spectral calculus on orthogonal summands gives
+\[
+ \tr_G(\Pi)\log\Delta_{\sigma_\Pi}\bigl(\operatorname{diag}(A,\Pi_2)\bigr)
+ =\tr_G(\Pi_1)\log\Delta_{\sigma_{\Pi_1}}(A),
+ \quad
+ \tr_G(\Pi)\log\Delta_{\sigma_\Pi}\bigl(\operatorname{diag}(\Pi_1,D)\bigr)
+ =\tr_G(\Pi_2)\log\Delta_{\sigma_{\Pi_2}}(D).
+\]
+Applying multiplicativity (Theorem~\ref{thm:hs-multiplicativity}(3)) yields \eqref{eq:triangular-log-units} and shows $\Delta_{\sigma_\Pi}(T)>0$, so $T$ is invertible in $\M_\Pi^\Delta$ by Theorem~\ref{thm:hs-multiplicativity}(2).
+The lower-triangular statement follows by taking adjoints.
+
+(2) Since $g$ has infinite order, $\langle g\rangle\cong\Z$.
+By Lemma~\ref{lem:subgroup-cosets}, we may compute in $\cN(\Z)$.
+Because $\tau_\Z(\lambda_\Z(g)^k)=\delta_{k,0}=\int_0^1 e^{2\pi\mathrm i k\theta}\,d\theta$ for all $k\in\Z$, the Fourier transform identifies the commutative von Neumann algebra $\cN(\Z)$ trace-preservingly with $L^\infty([0,1],d\theta)$ sending $\lambda_\Z(g)$ to the multiplication operator by $e^{2\pi\mathrm i\theta}$.
+Thus $\lambda_\Z(1-g)$ corresponds to multiplication by $1-e^{2\pi\mathrm i\theta}$, which vanishes only at $\theta\in\{0,1\}$ (a set of Lebesgue measure zero), so $\lambda_G(1-g)$ is injective and hence a weak isomorphism by Lemma~\ref{lem:weak-iso-and-finiteness}(2).
+Furthermore,
+\[
+ \cP_G(1-g)=\int_0^1\log|1-e^{2\pi\mathrm i\theta}|\,d\theta=:I.
+\]
+Since $|1-e^{2\pi\mathrm i\theta}|=2|\sin(\pi\theta)|\ge 4\min(\theta,1-\theta)$ on $[0,1]$, the integrand is integrable on $[0,1]$ and $I\in\R$ is finite.
+By $1$-periodicity, shifting $\theta\mapsto\theta+1/2$ gives $\int_0^1\log|1+e^{2\pi\mathrm i\theta}|\,d\theta=I$.
+Adding the two integrals and substituting $u:=2\theta\bmod 1$ yields
+\[
+ 2I
+ =\int_0^1\log\bigl|(1-e^{2\pi\mathrm i\theta})(1+e^{2\pi\mathrm i\theta})\bigr|\,d\theta
+ =\int_0^1\log|1-e^{4\pi\mathrm i\theta}|\,d\theta
+ =\int_0^1\log|1-e^{2\pi\mathrm i u}|\,du
+ =I.
+\]
+Since $I$ is finite, $2I=I$ forces $I=0$, proving $\cP_G(1-g)=0$.
+\end{proof}

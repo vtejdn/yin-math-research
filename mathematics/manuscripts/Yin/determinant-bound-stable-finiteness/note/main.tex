@@ -1,0 +1,64 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{microtype}
+\usepackage{needspace}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+
+\newcommand{\C}{\mathbb C}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\T}{\mathbb T}
+\newcommand{\B}{\mathcal B}
+\newcommand{\M}{\mathcal M}
+\newcommand{\cN}{\mathcal N}
+\newcommand{\cP}{\mathcal P}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\id}{\operatorname{id}}
+
+\title[L\"uck's determinant bound and stable finiteness]{L\"uck's determinant bound and stable finiteness}
+\author{Sheng Yin}
+\address{Institute for Advanced Study in Mathematics, Harbin Institute of Technology}
+\email{sheng.yin@hit.edu.cn}
+\date{\today}
+\subjclass[2020]{16S34, 46L10, 46L52, 20C07}
+\keywords{L\"uck's determinant conjecture, Fuglede--Kadison determinant, stably finite group ring, $p$-adic completed group ring, locally $p$-indicable group}
+
+\begin{document}
+\begin{abstract}
+Let $G$ be a discrete group.
+We prove that if every finite direct power $G^m$ ($m\ge 1$) satisfies L\"uck's integral determinant bound for matrices over $\Z[G^m]$, then the group algebra $kG$ is stably finite over every field $k$ of positive characteristic.
+More quantitatively, any failure $XY=I_n\neq YX$ over a field of characteristic $p>0$ whose defect $I_n-YX$ has combined entry support of size $s\ge 1$ forces L\"uck's integral determinant bound to fail on $G^{b(s)}$, where $b(s):=\min\{2^{s(s-1)/2},s^s\}$.
+The argument introduces a cross-characteristic rational evaluation homomorphism from a subring of the $p$-adic completed group ring $\B_p(G):=\varprojlim_{a\ge 1}(\Z/p^a\Z)G$ into the $*$-algebra $L^0(\cN(G))$ of operators affiliated with the group von Neumann algebra $\cN(G)$, and combines direct-power forest selection with finite-support descent over locally $p$-indicable normal subgroups.
+\end{abstract}
+\maketitle
+
+\input{sections/introduction}
+\input{sections/preliminaries}
+\input{sections/completed-evaluations}
+\input{sections/forest-selection}
+\input{sections/descent-and-main-proof}
+
+\bibliographystyle{yin-amsalpha}
+\bibliography{references}
+\end{document}

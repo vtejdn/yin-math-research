@@ -1,0 +1,85 @@
+% Self-contained algebraic equivalences: diagonal phase normalization (from Yin_C_A0467_v1)
+% and Kronecker's theorem characterizing totally unitary algebraic-integer matrices.
+\section{Monomial and totally unitary representations}\label{sec:monomial-algebraic}
+
+In this section we relate finite-image monomial unitary representations, root-of-unity monomial unitary representations, and totally unitary algebraic-integer representations.
+We begin by normalizing the phases of any finite-image monomial unitary representation without changing its traces.
+
+\begin{proposition}\label{prop:phase-normalization}
+Let $\Gamma$ be a group and let $\rho:\Gamma\rightarrow U(k)$ ($k\ge 1$) be a finite-image monomial unitary representation, with finite image $V:=\rho(\Gamma)\le U(k)$ of order $m:=|V|$.
+Then there exists a diagonal unitary matrix $D\in U(k)$ such that the conjugate representation $\widetilde\rho(w):=D^{-1}\rho(w)D$ ($w\in\Gamma$) is a root-of-unity monomial unitary representation whose nonzero entries are all $m$-th roots of unity.
+In particular, $\tr_k(\widetilde\rho(w))=\tr_k(\rho(w))$ and $s_{\widetilde\rho}(w)=s_\rho(w)$ for every $w\in\Gamma$.
+\end{proposition}
+\begin{proof}
+Let $e_1,\ldots,e_k$ denote the standard orthonormal basis of $\C^k$.
+Because each matrix $v\in V$ is a monomial unitary matrix, $V$ acts on the finite set of coordinate lines $\{\C e_1,\ldots,\C e_k\}$ by permutations.
+Partition $\{1,\ldots,k\}$ into its $V$-orbits, and fix one base index $i_0$ in each orbit.
+For each index $j$ in the orbit of $i_0$, choose an element $g_j\in V$ sending $\C e_{i_0}$ to $\C e_j$ (taking $g_{i_0}:=I_k$), and define the unit vector $v_j:=g_j e_{i_0}\in\C e_j$.
+Since $v_j$ is a unit vector on $\C e_j$, there exists a scalar $\theta_j\in\C$ with $|\theta_j|=1$ such that $v_j=\theta_j e_j$.
+
+Let $D:=\operatorname{diag}(\theta_1,\ldots,\theta_k)\in U(k)$, so $D e_j=v_j$ for every $j\in\{1,\ldots,k\}$.
+For any $h\in V$ and any $j\in\{1,\ldots,k\}$ belonging to the orbit of $i_0$, the vector $h v_j=h g_j e_{i_0}$ lies on $\C e_\ell$ for a unique index $\ell$ in the same orbit.
+The element $g_\ell^{-1}h g_j\in V$ therefore maps the line $\C e_{i_0}$ onto itself, so there exists a scalar $\xi\in\C$ such that $(g_\ell^{-1}h g_j)e_{i_0}=\xi e_{i_0}$.
+Because $g_\ell^{-1}h g_j$ lies in the finite group $V$ of order $m$, we have $(g_\ell^{-1}h g_j)^m=I_k$, whence $\xi^m=1$.
+Applying $g_\ell$ yields
+\[
+ h v_j=g_\ell(g_\ell^{-1}h g_j)e_{i_0}=\xi g_\ell e_{i_0}=\xi v_\ell.
+\]
+Hence $D^{-1}h D e_j=D^{-1}h v_j=\xi D^{-1}v_\ell=\xi e_\ell$.
+Thus every matrix $\widetilde\rho(w)=D^{-1}\rho(w)D$ is monomial unitary with every nonzero entry an $m$-th root of unity.
+Similarity preserves traces, so $\tr_k(\widetilde\rho(w))=\tr_k(\rho(w))$ and therefore $s_{\widetilde\rho}(w)=s_\rho(w)$ for all $w\in\Gamma$.
+\end{proof}
+
+Conversely, for a finitely generated group $\Gamma$ (such as $F_d$), any root-of-unity monomial unitary representation $\rho:\Gamma\rightarrow U(k)$ automatically has finite image: the finitely many nonzero entries appearing in the representing matrices of a finite generating set of $\Gamma$ all lie in the finite group $\mu_m:=\{\zeta\in\C:\zeta^m=1\}$ for some common integer $m\ge 1$, so $\rho(\Gamma)$ is contained in the finite group of $k\times k$ monomial matrices with nonzero entries in $\mu_m$ (of order $m^k k!$).
+
+We next record a self-contained proof of Kronecker's theorem on algebraic integers all of whose Galois conjugates lie in the closed unit disk, and use it to identify totally unitary algebraic-integer matrices.
+
+\begin{lemma}\label{lem:kronecker}
+Let $\alpha\in\overline{\Z}\setminus\{0\}$ be a nonzero algebraic integer.
+If $|\sigma(\alpha)|\le 1$ for every field embedding $\sigma:\Q(\alpha)\hookrightarrow\C$, then $\alpha$ is a root of unity.
+\end{lemma}
+\begin{proof}
+Set $r:=[\Q(\alpha):\Q]$, let $\sigma_1,\ldots,\sigma_r:\Q(\alpha)\hookrightarrow\C$ be all field embeddings of $\Q(\alpha)$ into $\C$ (with $\sigma_1$ the identity inclusion), and let $L\subset\C$ be the Galois closure of $\Q(\alpha)$ over $\Q$.
+For every integer $m\ge 1$, consider the monic polynomial
+\[
+ f_m(T):=\prod_{i=1}^r\bigl(T-\sigma_i(\alpha^m)\bigr)
+ =T^r+\sum_{j=1}^r(-1)^j c_{m,j}T^{r-j},
+\]
+where $c_{m,j}:=\sum_{1\le i_1<\cdots<i_j\le r}\sigma_{i_1}(\alpha)^m\cdots\sigma_{i_j}(\alpha)^m$.
+Every automorphism $\tau\in\Gal(L/\Q)$ permutes the set of embeddings $\{\sigma_1,\ldots,\sigma_r\}$ by left composition $\sigma_i\mapsto\tau\circ\sigma_i$, so $\tau(c_{m,j})=c_{m,j}$ for every $\tau\in\Gal(L/\Q)$, which forces $c_{m,j}\in\Q$.
+On the other hand, since $\alpha\in\overline{\Z}$, each conjugate $\sigma_i(\alpha)$ is also an algebraic integer, and hence $c_{m,j}\in\overline{\Z}\cap\Q=\Z$.
+
+By hypothesis $|\sigma_i(\alpha)|\le 1$ for every $i\in\{1,\ldots,r\}$, so the triangle inequality gives
+\[
+ |c_{m,j}|
+ \le\sum_{1\le i_1<\cdots<i_j\le r}|\sigma_{i_1}(\alpha)|^m\cdots|\sigma_{i_j}(\alpha)|^m
+ \le\binom{r}{j}
+ \qquad(1\le j\le r,\ m\ge 1).
+\]
+Consequently, there are only finitely many distinct polynomials in the family $\{f_m:m\ge 1\}\subseteq\Z[T]$.
+Because each $f_m$ has at most $r$ roots in $\C$ and $f_m(\alpha^m)=0$ for every $m\ge 1$, the set $\{\alpha^m:m\ge 1\}$ is finite.
+Hence $\alpha^{m_1}=\alpha^{m_2}$ for some integers $m_1>m_2\ge 1$.
+Since $\alpha\neq 0$, dividing by $\alpha^{m_2}$ yields $\alpha^{m_1-m_2}=1$, so $\alpha$ is a root of unity.
+\end{proof}
+
+\begin{proposition}\label{prop:totally-unitary}
+A matrix $U=(u_{ij})_{i,j=1}^k\in M_k(\overline{\Z})$ is totally unitary if and only if $U$ is a root-of-unity monomial unitary matrix.
+\end{proposition}
+\begin{proof}
+Suppose first that $U$ is a root-of-unity monomial unitary matrix, and let $K\subset\C$ be a finite number field containing all entries of $U$.
+For every embedding $\sigma:K\hookrightarrow\C$, one has $\sigma(0)=0$, and for every root of unity $\zeta\in K$, $\sigma(\zeta)$ is again a root of unity and hence satisfies $|\sigma(\zeta)|=1$.
+Thus $\sigma(U)$ has exactly one nonzero entry in each row and column, and every nonzero entry has modulus $1$, which implies $\sigma(U)^*\sigma(U)=I_k$, i.e., $\sigma(U)\in U(k)$.
+Therefore $U$ is totally unitary.
+
+Conversely, suppose that $U=(u_{ij})_{i,j=1}^k\in M_k(\overline{\Z})$ is totally unitary, and let $K\subset\C$ be a finite number field containing all entries of $U$.
+Fix indices $i,j\in\{1,\ldots,k\}$ with $u_{ij}\neq 0$.
+Every field embedding $\tau:\Q(u_{ij})\hookrightarrow\C$ extends to a field embedding $\sigma:K\hookrightarrow\C$.
+Since $\sigma(U)\in U(k)$, the $i$-th row of $\sigma(U)$ has Euclidean norm $1$, whence
+\[
+ |\tau(u_{ij})|^2=|\sigma(u_{ij})|^2\le\sum_{\ell=1}^k|\sigma(u_{i\ell})|^2=1,
+\]
+so $|\tau(u_{ij})|\le 1$ for every embedding $\tau:\Q(u_{ij})\hookrightarrow\C$.
+By Lemma~\ref{lem:kronecker}, $u_{ij}$ is a root of unity; in particular, $|u_{ij}|=1$.
+Because every nonzero entry of $U$ has modulus $1$ and $U\in U(k)$ satisfies $\sum_{\ell=1}^k|u_{i\ell}|^2=1$ for each row $i$ and $\sum_{\ell=1}^k|u_{\ell j}|^2=1$ for each column $j$, each row and each column of $U$ must contain exactly one nonzero entry.
+Thus $U$ is a root-of-unity monomial unitary matrix.
+\end{proof}

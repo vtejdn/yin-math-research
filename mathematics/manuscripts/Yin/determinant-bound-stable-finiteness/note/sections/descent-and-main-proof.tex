@@ -1,0 +1,129 @@
+% Responsible local sources: Yin_C_A0591_v2 (Sections "Injectivity over a locally
+% p-indicable subgroup" and "Idempotents and one-sided inverses") and Yin_C_A0587_v1
+% (field specialization in Section "The bordered test and stable finiteness").
+\section{Locally $p$-indicable descent and proof of the main theorem}\label{sec:descent-and-main-proof}
+
+We complete the proof of Theorem~\ref{thm:main} with two purely algebraic lemmas: a self-contained finite-support descent showing that no nonzero idempotent matrix over $\F_p G$ can vanish modulo a locally $p$-indicable normal subgroup, and a reduction from arbitrary fields of characteristic $p$ to the prime field $\F_p$.
+
+The first part of Lemma~\ref{lem:locally-p-indicable-descent} is the free-module specialization of the mod-$p$ injectivity criterion attributed to Howie and Schneebeli \cite{HS83} (see \cite[Proposition~4.11 and the following remark]{CH08}); we give a direct finite-support proof here.
+
+\begin{lemma}\label{lem:locally-p-indicable-descent}
+Let $p$ be a prime.
+\begin{enumerate}
+\item Let $N$ be a locally $p$-indicable group and let $A\in M_{m,n}(\F_p N)$ ($m,n\ge 1$).
+If the augmented scalar matrix $\varepsilon(A)\in M_{m,n}(\F_p)$ is injective on column vectors over $\F_p$, then $A$ is injective on column vectors in $M_{n,1}(\F_p N)$.
+\item Let $G$ be a discrete group and let $N\lhd G$ be a locally $p$-indicable normal subgroup.
+If $E\in M_n(\F_p G)$ ($n\ge 1$) is an idempotent matrix ($E^2=E$) whose image in $M_n(\F_p[G/N])$ is zero, then $E=0$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(1) Suppose for contradiction that there exist a locally $p$-indicable group $N$, a matrix $A\in M_{m,n}(\F_p N)$ with $\varepsilon(A)$ injective on $\F_p^n$, and a nonzero column $y=(y_1,\ldots,y_n)^{\mathsf t}\in M_{n,1}(\F_p N)$ with $Ay=0$.
+We perform descent on the nonnegative integer
+\[
+ \Sigma(y):=\sum_{i=1}^n\bigl(|\supp(y_i)|-1\bigr),
+\]
+after discarding any zero entries $y_i=0$ along with the corresponding columns of $A$ (which preserves injectivity of $\varepsilon(A)$ and ensures $|\supp(y_i)|\ge 1$ for all remaining $i$).
+Choose such a counterexample $(N,m,n,A,y)$ minimizing $\Sigma(y)$.
+
+For each $i\in\{1,\ldots,n\}$, pick an element $g_i\in\supp(y_i)$, replace $y_i$ by $g_i^{-1}y_i$, and multiply the $i$-th column of $A$ on the right by $g_i$.
+This preserves $Ay=0$, preserves $\varepsilon(A)$ (since $\varepsilon(g_i)=1$), preserves $\Sigma(y)$, and arranges $e\in\supp(y_i)$ for every $i\in\{1,\ldots,n\}$.
+If $\Sigma(y)=0$, then each $y_i$ is a nonzero scalar in $\F_p$, so $y\in\F_p^n\setminus\{0\}$ satisfies $\varepsilon(A)y=\varepsilon(Ay)=0$, contradicting injectivity of $\varepsilon(A)$.
+
+Hence $\Sigma(y)\ge 1$, so the finite set $S:=\bigcup_{i=1}^n\supp(y_i)$ contains a nonidentity element and generates a nontrivial finitely generated subgroup $B:=\langle S\rangle\le N$.
+Decompose each row $r$ of $A$ according to left cosets $uB$ ($u\in N$): write $A_{ri}=\sum_{u\in T}u A^{(u)}_{ri}$ with $A^{(u)}_{ri}\in\F_p B$ and $T$ a finite set of left-coset representatives of $B$ in $N$.
+Form the matrix $\widetilde A$ over $\F_p B$ whose rows are the rows $(A^{(u)}_{r1},\ldots,A^{(u)}_{rn})$ for all $1\le r\le m$ and $u\in T$.
+Because every $y_i$ lies in $\F_p B$, the coset terms $u\sum_i A^{(u)}_{ri}y_i$ do not mix for distinct $u\in T$, so $Ay=0$ implies $\widetilde A y=0$.
+Moreover, summing the rows of $\varepsilon(\widetilde A)$ over $u\in T$ recovers $\varepsilon(A)$, so $\ker\varepsilon(\widetilde A)\subseteq\ker\varepsilon(A)=\{0\}$; hence $\varepsilon(\widetilde A)$ is still injective over $\F_p$.
+
+Since $N$ is locally $p$-indicable, there exists a surjective homomorphism $\phi:B\twoheadrightarrow C_p=\langle c\rangle$ with kernel $B_0:=\ker\phi$, which is again locally $p$-indicable.
+We claim that the induced matrix $\phi(\widetilde A)$ over $\F_p C_p$ is left invertible.
+Indeed, because $\varepsilon(\phi(\widetilde A))=\varepsilon(\widetilde A)$ is injective over $\F_p$, there exists a scalar matrix $L\in M_{n,\tilde m}(\F_p)$ with $L\varepsilon(\phi(\widetilde A))=I_n$, so $L\phi(\widetilde A)=I_n-W$ where every entry of $W$ lies in the augmentation ideal $\mathfrak a(\F_p C_p)=(c-1)\F_p C_p$.
+Because $(c-1)^p=c^p-1=0$ in $\F_p C_p$, we have $W^p=0$, and therefore $(\sum_{j=0}^{p-1}W^j)L$ is a left inverse of $\phi(\widetilde A)$ over $\F_p C_p$.
+
+Now choose representatives $b_1,\ldots,b_p\in B$ of the $p$ left cosets of $B_0$ in $B$, writing $\F_p B=\bigoplus_{\alpha=1}^p b_\alpha\F_p B_0$ as a free right $\F_p B_0$-module of rank $p$.
+Left multiplication by $\widetilde A$ defines a right $\F_p B_0$-linear map $(\F_p B_0)^{pn}\rightarrow(\F_p B_0)^{p\tilde m}$ represented by a matrix $\widehat A\in M_{p\tilde m,pn}(\F_p B_0)$, and the column $y$ corresponds to a nonzero vector $\widehat y\in M_{pn,1}(\F_p B_0)$ satisfying $\widehat A\widehat y=0$.
+Applying the augmentation $\varepsilon_{B_0}:\F_p B_0\rightarrow\F_p$ entrywise to $\widehat A$ produces the matrix of left multiplication by $\phi(\widetilde A)$ on $(\F_p C_p)^n\rightarrow(\F_p C_p)^{\tilde m}$ in the $\F_p$-basis $\{b_1 B_0,\ldots,b_p B_0\}$ of $\F_p C_p$.
+Because $\phi(\widetilde A)$ is left invertible over $\F_p C_p$, the scalar matrix $\varepsilon_{B_0}(\widehat A)$ is injective over $\F_p$.
+Finally, each entry $y_i$ splits into $p$ components $\widehat y_{i,\alpha}\in\F_p B_0$ whose supports partition $\supp(y_i)$, so $\sum_{\alpha=1}^p|\supp(\widehat y_{i,\alpha})|=|\supp(y_i)|$.
+Because $e\in\supp(y_i)$ for all $i$ and $\bigcup_i\supp(y_i)$ generates $B$ (which maps onto $C_p$), at least one $y_i$ has support meeting at least two distinct cosets of $B_0$; therefore, after discarding all zero entries of $\widehat y$ along with the corresponding columns of $\widehat A$ (which preserves injectivity of $\varepsilon_{B_0}(\widehat A)$), the number of surviving nonzero entries strictly exceeds $n$ while the total support size is unchanged, forcing $\Sigma(\widehat y)<\Sigma(y)$.
+This contradicts the minimality of $\Sigma(y)$ and proves (1).
+
+(2) Let $E\in M_n(\F_p G)$ satisfy $E^2=E$ and suppose $E$ maps to $0$ in $M_n(\F_p[G/N])$.
+Then $A:=I_n-E\in M_n(\F_p G)$ maps to $I_n$ in $M_n(\F_p[G/N])$ and satisfies $AE=(I_n-E)E=0$.
+Let $y\in M_{n,1}(\F_p G)$ be any column of $E$; we show $y=0$.
+Fix a set $T\subseteq G$ of left-coset representatives of $N$ in $G$, writing $\F_p G=\bigoplus_{t\in T}t\F_p N$ as a free right $\F_p N$-module.
+Only finitely many cosets $T_0\subseteq T$ appear in the entries of $y$, and left multiplication by $A$ sends those cosets into a finite union of cosets $T_1\subseteq T$ (taking $T_0\subseteq T_1$).
+Writing $y$ in the basis $\{t:t\in T_0\}$ yields a column $\widetilde y\in M_{n|T_0|,1}(\F_p N)$, and restricting left multiplication by $A$ from $\bigoplus_{t\in T_0}t(\F_p N)^n$ to $\bigoplus_{t\in T_1}t(\F_p N)^n$ yields a matrix $\widetilde A\in M_{n|T_1|,n|T_0|}(\F_p N)$ with $\widetilde A\widetilde y=0$.
+Since $N\lhd G$, applying the augmentation $\varepsilon_N:\F_p N\rightarrow\F_p$ entrywise to $\widetilde A$ gives the matrix of left multiplication by the quotient image of $A$ in $M_n(\F_p[G/N])$---namely $I_n$---restricted to the basis $\{tN:t\in T_0\}\subseteq\{tN:t\in T_1\}$, which is simply the inclusion $\F_p^{n|T_0|}\hookrightarrow\F_p^{n|T_1|}$ and hence injective.
+By part (1), $\widetilde y=0$, so $y=0$.
+Since $y$ was an arbitrary column of $E$, we conclude that $E=0$.
+\end{proof}
+
+Next, we reduce any failure of stable finiteness over an arbitrary field $k$ of characteristic $p>0$ to a failure over the prime field $\F_p$ without increasing the union of defect supports.
+
+\begin{lemma}\label{lem:field-specialization}
+Let $G$ be a discrete group, let $k$ be a field of characteristic $p>0$, and suppose $X,Y\in M_n(kG)$ ($n\ge 1$) satisfy $XY=I_n\neq YX$.
+Put $F:=\bigcup_{i,j=1}^n\supp((I_n-YX)_{ij})$ and $s:=|F|\ge 1$.
+Then there exist an integer $n'\ge 1$ and matrices $X',Y'\in M_{n'}(\F_p G)$ satisfying $X'Y'=I_{n'}\neq Y'X'$ such that $\bigl|\bigcup_{i,j=1}^{n'}\supp((I_{n'}-Y'X')_{ij})\bigr|\le s$.
+\end{lemma}
+\begin{proof}
+Let $E:=I_n-YX\neq 0$, and fix an index pair $(i_0,j_0)$ and a group element $g_0\in F$ such that the coefficient $c_0\in k$ of $g_0$ in $E_{i_0j_0}$ is nonzero.
+Let $\Lambda\subseteq k$ be the unital $\F_p$-subalgebra of $k$ generated by $c_0^{-1}$ together with the finitely many nonzero coefficients in $k$ appearing in the entries of $X$ and $Y$.
+Then $\Lambda$ is a finitely generated commutative $\F_p$-algebra containing $c_0^{-1}$ (so $1\neq 0$ in $\Lambda$), and $X,Y\in M_n(\Lambda G)$.
+
+Choose a maximal ideal $\mathfrak m\subset\Lambda$ (using Zorn's lemma on proper ideals of the unital ring $\Lambda$) and form the quotient field $K:=\Lambda/\mathfrak m$, which is a finitely generated $\F_p$-algebra.
+We verify directly that $K$ is a finite field (the weak Nullstellensatz over $\F_p$).
+Choose a maximal algebraically independent subset $\{t_1,\ldots,t_d\}\subseteq K$ over $\F_p$ among the finite algebra generators of $K$.
+Each remaining generator of $K$ is algebraic over the polynomial ring $P:=\F_p[t_1,\ldots,t_d]$; clearing its leading polynomial coefficient gives a single nonzero polynomial $q\in P$ such that every algebra generator of $K$---and hence the entire field $K$---is integral over the localization $P[q^{-1}]$.
+Consequently, $P[q^{-1}]$ is itself a field: for any nonzero $a\in P[q^{-1}]$, its inverse $a^{-1}\in K$ satisfies a monic equation $a^{-m}+r_{m-1}a^{-(m-1)}+\cdots+r_0=0$ with $r_j\in P[q^{-1}]$, and multiplying by $a^{m-1}$ gives $a^{-1}=-(r_{m-1}+\cdots+r_0 a^{m-1})\in P[q^{-1}]$.
+If $d\ge 1$, then $P$ is a unique factorization domain with infinitely many non-associate irreducible polynomials (given any finite list $q_1,\ldots,q_\ell$ of irreducibles, any irreducible factor of $1+q_1\cdots q_\ell$ is new), so some irreducible $h\in P$ does not divide $q$ and hence fails to be invertible in $P[q^{-1}]$, a contradiction.
+Therefore $d=0$, so $K$ is a finite algebraic extension of $\F_p$, i.e., $K\cong\F_{p^f}$ for some integer $f\ge 1$.
+
+Let $\bar X,\bar Y\in M_n(KG)$ be the images of $X,Y$ under the quotient map $\Lambda\twoheadrightarrow K$.
+Then $\bar X\bar Y=I_n$, and the coefficient of $g_0$ in $(I_n-\bar Y\bar X)_{i_0j_0}$ is the image of $c_0$, which is invertible in $K$ (since $c_0^{-1}\in\Lambda$) and hence nonzero; moreover, every nonzero coefficient of $I_n-\bar Y\bar X$ arises from a nonzero coefficient of $E$, so $\bigcup_{i,j}\supp((I_n-\bar Y\bar X)_{ij})\subseteq F$.
+Finally, fix an $\F_p$-basis of $K$ of size $f$, and represent each element $\alpha\in K$ by the $f\times f$ matrix $\mu(\alpha)\in M_f(\F_p)$ of left multiplication by $\alpha$ on $K$.
+Extending $\mu$ entrywise defines an injective unital ring homomorphism $M_n(KG)\hookrightarrow M_{nf}(\F_p G)$ that maps each group-ring element $\sum_g\alpha_g g$ to $\sum_g\mu(\alpha_g)g$ without introducing any new group labels.
+Setting $n':=nf$, $X':=\mu(\bar X)$, and $Y':=\mu(\bar Y)$ gives $X'Y'=I_{n'}\neq Y'X'$ over $\F_p G$ with $\bigcup_{i,j}\supp((I_{n'}-Y'X')_{ij})\subseteq F$ of cardinality at most $s$.
+\end{proof}
+
+We now assemble the proof of Theorem~\ref{thm:main}.
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+The first assertion follows immediately from the quantitative assertion, so assume that $k$ is a field of characteristic $p>0$, that $X,Y\in M_n(kG)$ satisfy $XY=I_n\neq YX$, and that $s:=\bigl|\bigcup_{i,j}\supp((I_n-YX)_{ij})\bigr|\ge 1$.
+By Lemma~\ref{lem:field-specialization}, replacing $k$ by $\F_p$ and $n$ by $n'$ (and keeping the same notation $X,Y,n$) does not increase $s$, and since $b(s)$ is nondecreasing in $s$ and $D(G^m)$ passes to smaller powers by Lemma~\ref{lem:subgroup-cosets}, it suffices to assume $k=\F_p$ and deduce a contradiction from $D(G^{b(s)})$.
+
+Assume therefore that $D(G^{b(s)})$ holds.
+Because $b(s)\ge 1$, Lemma~\ref{lem:subgroup-cosets} implies $D(G)$ as well.
+Set $E:=I_n-YX\in M_n(\F_p G)$; then $E\neq 0$, $E^2=E$ (since $XY=I_n$), and all entries of $E$ are supported in the finite set $F:=\bigcup_{i,j=1}^n\supp(E_{ij})$ of size $s$.
+Choose entrywise integral lifts $X_0,Y_0\in M_n(\Z G)$ of $X,Y$, and put $A:=X_0 Y_0\in M_n(\Z G)$.
+Then $A\equiv XY=I_n\pmod p$, so $A$ is invertible in $M_n(\B_p(G))$ (Subsection~\ref{subsec:bp-and-theta}) and $\lambda_G(A)$ is invertible in $M_n(L^0(\cN(G)))$ (Corollary~\ref{cor:mod-p-invertible}).
+
+Consider the matrix
+\[
+ W:=I_n-Y_0 A^{-1}X_0\in M_n(R_p(G))\subseteq M_n(\B_p(G)).
+\]
+Its modulo-$p$ reduction is $\bar W=I_n-Y I_n^{-1}X=I_n-YX=E$.
+Applying the ring homomorphism $\theta_{G,p}:R_p(G)\rightarrow L^0(\cN(G))$ of Proposition~\ref{prop:evaluation-hom} entrywise gives
+\[
+ \theta_{G,p}(W)=I_n-\lambda_G(Y_0)\lambda_G(A)^{-1}\lambda_G(X_0)\in M_n\bigl(L^0(\cN(G))\bigr).
+\]
+In the $*$-algebra $M_n(L^0(\cN(G)))$, we have
+\[
+ \lambda_G(X_0)\bigl(\lambda_G(Y_0)\lambda_G(A)^{-1}\bigr)=\lambda_G(A)\lambda_G(A)^{-1}=I_n.
+\]
+By direct finiteness of $M_n(L^0(\cN(G)))$ (Lemma~\ref{lem:weak-iso-and-finiteness}(3)), it follows that $\bigl(\lambda_G(Y_0)\lambda_G(A)^{-1}\bigr)\lambda_G(X_0)=I_n$, and hence $\theta_{G,p}(W)=0$.
+Therefore every entry $W_{ij}$ lies in $\ker\theta_{G,p}$, which places every entry $E_{ij}=\overline{W_{ij}}$ in the residue ideal $I_p(G)$.
+
+Applying Proposition~\ref{prop:forest-selection} to the finite family $\mathcal F:=\{E_{ij}:1\le i,j\le n\}\subseteq I_p(G)$ yields a normal torsion locally $p$-indicable subgroup $N\lhd G$ such that every entry of $E$ vanishes in $\F_p[G/N]$.
+By Lemma~\ref{lem:locally-p-indicable-descent}(2), the idempotent matrix $E\in M_n(\F_p G)$ must vanish, contradicting $E\neq 0$.
+Hence $D(G^{b(s)})$ fails.
+\end{proof}
+
+\begin{remark}\label{rem:sharper-and-open}
+We conclude with two remarks on the scope of Theorem~\ref{thm:main}.
+\begin{enumerate}
+\item If the normal torsion locally $p$-indicable subgroups of $G$ admit a largest member $N_*$ (for instance, whenever $G$ has no elements of order $p$, in which case $N_*=\{e\}$), then forest selection is not needed: applying Lemma~\ref{lem:support-interpolation}(2) directly to a single entry $f$ of $E$ partitioned along one coset of $N_*$ replaces $b(s)$ by $\max(1,\lfloor t^2/4\rfloor)$, where $t:=\max_{i,j}|\supp(E_{ij})|$ is the maximum support size of an individual entry.
+In particular, when $G$ has no elements of order $p$ and $D(G^m)$ holds for all $m\ge 1$, the residue ideal $I_p(G)$ itself vanishes, so the evaluation homomorphism $\theta_{G,p}:R_p(G)\rightarrow L^0(\cN(G))$ is injective.
+\item Theorem~\ref{thm:main} raises two natural questions: first, whether L\"uck's integral determinant bound $D(G)$ on a single copy of $G$ already implies $D(G^m)$ for all $m\ge 1$ (or directly implies stable finiteness of $\F_p G$ for every prime $p$); and second, whether stable finiteness of $k[G^m]$ across all characteristics and all $m\ge 1$ conversely characterizes $D(G)$, or whether there exists a discrete group whose finite direct powers have stably finite group algebras in every characteristic yet still violates $D(G)$.
+\end{enumerate}
+\end{remark}

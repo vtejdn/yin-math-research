@@ -1,0 +1,55 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{microtype}
+\usepackage{needspace}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+
+\newcommand{\C}{\mathbb C}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Fix}{\operatorname{Fix}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\GL}{\operatorname{GL}}
+
+\title[Soficity via Galois-averaged monomial traces]{Soficity via Galois-averaged monomial traces}
+\author{Sheng Yin}
+\address{Institute for Advanced Study in Mathematics, Harbin Institute of Technology}
+\email{sheng.yin@hit.edu.cn}
+\date{\today}
+\subjclass[2020]{20F65, 22D10, 46L10, 11R18}
+\keywords{Sofic group, monomial unitary representation, Galois average, permutation trace, Kronecker's theorem}
+
+\begin{document}
+\begin{abstract}
+Let $G$ be a finitely generated discrete group and let $\pi:F_d\twoheadrightarrow G$ be a surjection from a finitely generated free group onto $G$.
+We prove that $G$ is sofic if and only if the indicator function $\mathbf 1_{\ker\pi}$ is a pointwise limit on $F_d$ of full Galois averages of normalized traces of finite-image monomial unitary representations of $F_d$.
+We also show via Kronecker's theorem that root-of-unity monomial unitary matrices coincide with algebraic-integer matrices that remain unitary under every field embedding into $\C$, yielding an equivalent arithmetic formulation.
+\end{abstract}
+\maketitle
+
+\input{sections/introduction}
+\input{sections/monomial-algebraic}
+\input{sections/proof-main}
+
+\bibliographystyle{yin-amsalpha}
+\bibliography{references}
+\end{document}
