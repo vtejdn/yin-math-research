@@ -73,3 +73,23 @@ The [independent review](../audits/reviews/Yin_R_A0607_v1.md#finding) checks exa
 The three-tree case resolves the first test above when the stabilizers of pairs are uniformly bounded and finite.
 For a bound only on triples the vertex coefficient system can itself involve a product of two free groups.
 First test whether enough simple module information survives the passage from the complex numbers to these coefficient rings.
+
+## The index of a stabilizer of classes
+
+Let \(I(G)\) denote the image of the sum of the projective class groups of the finite subgroups in \(K_0(D_G)\).
+For the chains in [C689 (3)](../claims/Yin_C_A0689_v1.md#combining-different-chains) let \(G_{\mathcal F}\) be the stabilizer of the commensurability classes of the chain, \(m_{\mathcal F}\) its index and \(c\) the gcd of these indices.
+Then
+\[
+ c K_0(D_G)\subseteq I(G),\qquad
+ \ell(G)\mid d(G)\mid\gcd_{\mathcal F} m_{\mathcal F}\ell(G_{\mathcal F}).
+\]
+The [central idempotent argument](../claims/Yin_C_A0689_v1.md#the-central-idempotents-and-the-index) checks induction component by component even for a nonnormal subgroup.
+[R640](../audits/reviews/Yin_R_A0640_v1.md#finding) covers the projective and numerical differences.
+The [chain construction in S1](Yin_S_A0001.md#a-chain-fixed-up-to-commensurability) and the [localization question in S2](Yin_S_A0002.md#taking-more-than-two-successive-trees) leave at most an extra factor of three on a product of three locally finite trees with uniformly bounded finite tuple stabilizers.
+For a transitive cyclic action the remaining case requires equal 3-parts of the finite subgroup denominators on the class stabilizer and the overgroup.
+Test whether a cyclically permuted triple can produce a projective class outside \(I(G)\) surviving this index calculation.
+
+A separate consequence of [C694](../claims/Yin_C_A0694_v1.md#consequences-for-complete-deletion) under the tail test there is that every finite-denominator group in the selected class has equal actual division and regular closures.
+Its central projections come from the torsion subgroup of the elements with finite conjugacy class.
+This comparison requires no determinant sign, but gives no bound on a matrix size inside a simple factor.
+The possible excess of \(d(G)\) over \(\ell(G)\) within such a factor remains a separate test.

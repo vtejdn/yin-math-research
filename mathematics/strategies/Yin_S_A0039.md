@@ -7,7 +7,8 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Seek an individual divergent matrix and unbounded losses at fixed complexity in the case allowing torsion. |
+| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Seek an individual divergent matrix and unbounded losses at fixed complexity, including the torsion-free case for the infinite-order phase test. |
+| [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Compare failure of deletion with the Fourier coefficient of a commuting projection and the resulting determinant obstruction. |
 
 ## Route
 
@@ -97,3 +98,18 @@ These conditions are necessary limits on any attempt to implement the [lists in 
 Test whether the binary weight comparison can be evaluated more cheaply than a list of independent output labels.
 In using an auxiliary group, check both the error in rank and the trace of the auxiliary projection before taking the product.
 The cost of realizing such a projection in a rational expression is unresolved.
+
+## Absolute phases and individual divergence
+
+A different source of intervals became available on 15 December 2026.
+Suppose a projection over the complex rank closure commutes with an infinite-order element and its trace paired with the inverse of that element is nonzero.
+The [two nested arcs in C694](../claims/Yin_C_A0694_v1.md#two-nested-arcs-from-a-finite-expression) then require only finitely many operations on the original data after passage to overgroups.
+On the integer Heisenberg group the first arc supplies a long interval of a slow rotation and the second allows a polynomial with many vanishing derivatives to give small positive singular values.
+The [review](../audits/reviews/Yin_R_A0645_v1.md#finding) includes the exclusion of the exact kernel and the integral Gram matrix with divergent negative logarithmic integral.
+The assumption on the Fourier coefficient remains open.
+The argument also works within torsion-free groups and does not construct an interval of ratios for the original finite test.
+
+The [cyclic subgroup question in S44](Yin_S_A0044.md#question-and-criterion) examines what remains when all such coefficients vanish.
+If a function of one group element occurs in the rank closure, intervals of positions can still force a large loss whenever they detect an exact rank and contain a sufficiently large space of approximate kernel vectors.
+The cost of selecting the positions enters before comparing with the lower bound on singular counts.
+For a general measurable function that rate is unknown.

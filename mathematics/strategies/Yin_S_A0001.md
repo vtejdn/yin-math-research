@@ -178,6 +178,19 @@ For one tree with virtually free vertex stabilizers, the [comparison of free sup
 Test a finitely generated nonabelian free support \(L\) whose commensurator contains an element translating on the original tree and elliptic on the conjugate tree.
 In particular separate the case in which \(L\) acts on the latter by a homomorphism to the translations of a line.
 
+## A chain fixed up to commensurability
+
+In [C689](../claims/Yin_C_A0689_v1.md#decision-reviewed-commensurability-chains) one can pass through several trees before reaching the terminal pair.
+At each preceding step require the vertex stabilizers to form one commensurability class, represented by the next group, and require the finite overgroup to preserve each such class.
+In the branching case the overgroup acts transitively on the vertices of a bounded-valence coset graph quasi-isometric to a tree.
+[Recovery of an action](../claims/Yin_C_A0689_v1.md#recovering-one-tree-in-a-finitely-generated-group) uses this graph only on finitely generated subgroups and handles a line separately.
+The [review](../audits/reviews/Yin_R_A0640_v1.md#finding) covers a terminal pair of trees of arbitrary valence.
+
+If conjugation permutes several such chains the index can remain in the denominator.
+For three trees with mutually commensurable stabilizers in each factor, test a cyclic permutation of three different classes.
+The [index comparison in S36](Yin_S_A0036.md#the-index-of-a-stabilizer-of-classes) locates the remaining prime.
+A different action or a preserved class must retain the finite stabilizers at the end of the chain.
+
 ## Decision conditions and contribution
 
 Continue if the probe produces a division criterion under weaker hypotheses than known transfer theorems, or an explicit rational obstruction in the actual analytic closure.

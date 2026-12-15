@@ -71,3 +71,9 @@ The determinant assertion even passes the prescribed tests on iterated cyclic wr
 This solves the finite presentation objective of the preceding section, allowing a new group at the selection step.
 
 The subsequent direct-power determinant permanence, single-prime \(p\)-adic completed rational evaluation kernel, and finitary sofic-radical character tests ([C591 v2](../claims/Yin_C_A0591_v2.md#statement), [C602](../claims/Yin_C_A0602_v1.md#decision-reviewed-all-rational-relations), [C603](../claims/Yin_C_A0603_v1.md#decision-reviewed-computable-rank-gap), [C606](../claims/Yin_C_A0606_v1.md#decision-reviewed-sharp-completed-tests), [C612](../claims/Yin_C_A0612_v1.md#decision-reviewed-one-copy-lattices), [C615](../claims/Yin_C_A0615_v1.md#decision-reviewed-commutator-images), [C618](../claims/Yin_C_A0618_v1.md#decision-reviewed-finitary-traces), and [C619](../claims/Yin_C_A0619_v1.md#decision-reviewed-finitary-permutation-quotients)) are consolidated and continued in [Yin_S_A0037](Yin_S_A0037.md#route).
+
+## Reuse with a hyperlinearity requirement
+
+The [separate branch in S43](Yin_S_A0043.md#the-central-line) uses the selection argument of this completed route after changing the group so that a cover and its central quotient have suitable finite models.
+The new family supplies simultaneous determinant tests on hyperlinear groups with a central involution.
+The original selection and the asserted rank conclusions here are unchanged.

@@ -192,3 +192,16 @@ For the second, try to project the finite support of a fixed column through a lo
 On the explicit nonsofic extension of [S22](Yin_S_A0022.md#what-can-be-made-invariant-at-the-prime-two) the direction of implication differs.
 One obtains the prime-two conclusions from a limit of ranks without assuming a real determinant bound on that extension.
 Thus the subgroup tests above and the limit construction give separate information about the converse problem.
+
+## Single polynomials in the support of an ideal
+
+A nonzero ideal in a subgroup algebra may be forced to meet the algebra of one finitely generated torsion-free nilpotent subgroup.
+When this holds at every finite index, [C690](../claims/Yin_C_A0690_v1.md#decision-reviewed-nilpotent-ideal-intersection) makes the first rank faithful there under the single determinant bound.
+The [review](../audits/reviews/Yin_R_A0641_v1.md#finding) covers the directed unions, the stated normal series without a nontrivial locally finite normal subgroup and the two-sided wreath product of C688.
+If the intersection of kernels of maps to sofic groups satisfies this criterion over the prime field, the evaluation conclusion follows at that prime.
+A nontrivial locally finite normal subgroup prevents the ideal criterion itself.
+Test the image of the obstruction after passage to the quotient by this subgroup.
+For an abelian kernel use a character component and track the power of the prime lost by choosing it before normalizing the rank.
+
+The [diagonal family of S43](Yin_S_A0043.md#the-central-line) supplies the simultaneous determinant and evaluation conclusions even in the presence of a central Prüfer subgroup killed by all maps to sofic groups.
+The mixed products in that family enter its defining tests, so these examples do not establish permanence for a pair chosen in advance.

@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Determine how much arithmetic control can coexist with convergence of the regular trace and test the separate logarithmic inequality for amalgams. |
+| priority | Determine how much arithmetic control can coexist with convergence of the regular trace and coordinate the separate permanence question in S42. |
 
 ## Current question and mechanism
 
@@ -58,8 +58,8 @@ The independent reviews of [C641](../audits/reviews/Yin_R_A0592_v1.md#finding) a
    A bound depending on word length does not control arbitrary bounded coefficient norms in one group.
 2. Keep the question of \(D\) under free products and amalgamation over finite groups separate.
    [C515](../claims/Yin_C_A0515_v1.md#statement) and [C516](../claims/Yin_C_A0516_v1.md#statement) supply determinant-class tests under their hypotheses.
-   For nonnegativity test a variational determinant inequality for two free summands over the finite dimensional base using [C_F0126](../claims/Yin_C_F0126_v1.md#statement) and [BMS17](../audits/literature/BMS17/Yin_U001.md#finite-dimensional-base-atom-criterion).
-   Such an inequality needs a proof for these summands beyond the semicircular case.
+   The initial test for nonnegativity was a variational determinant inequality for two free summands over the finite dimensional base using [C_F0126](../claims/Yin_C_F0126_v1.md#statement) and [BMS17](../audits/literature/BMS17/Yin_U001.md#finite-dimensional-base-atom-criterion).
+   This called for a proof beyond the semicircular case.
    A negative value from two hyperlinear factors under a hyperlinearity-preserving operation would already suffice for A0007 by [CF26](../audits/literature/CF26/Yin_U001.md#cf26-u001).
 
 ## Finite images and Galois averages
@@ -70,3 +70,11 @@ Indeed the integral norm of one minus a nontrivial root of unity controls the pr
 The rank distance on a finite linear group can then be compared uniformly with a permutation action.
 This excludes recovery of the regular trace on a nonsofic group by such averaging.
 It leaves the case of a proportion tending to zero, and it does not prescribe a concentration estimate for a single chosen embedding.
+
+## The remaining free product question
+
+The variational calculation in item 2 led on 15 December 2026 to [C691](../claims/Yin_C_A0691_v1.md#decision-reviewed-free-sum-formula).
+For group matrices the [exact criterion in C693](../claims/Yin_C_A0693_v1.md#decision-reviewed-free-products) reduces ordinary free products to adjoining a single free generator to each factor.
+The [new branch S42](Yin_S_A0042.md#question-and-criterion) takes responsibility for this implication, the entropy test on one group and the case of an amalgam not covered by [C695](../claims/Yin_C_A0695_v1.md#statement).
+These are alternatives to a lower bound obtained directly from the unitary models.
+This route retains the latter question, in particular when only a vanishing fraction of embeddings realizes the regular trace.

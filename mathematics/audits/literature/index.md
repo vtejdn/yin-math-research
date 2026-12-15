@@ -67,6 +67,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Mat16 source notes](Mat16/readme.md#flatness-scope) | Journal Theorems 2.5 and 6.4; ordinary flatness under the actual group hypotheses |
 | [DHS04 source notes](DHS04/readme.md) | Retained author manuscript and the selected Hughes uniqueness, tree-order and source-subgroup interfaces |
 | [JZ19b source notes](JZ19b/readme.md) | Retained survey manuscript; selected rational approximation, marked-group and amenable-extension interfaces |
+| [JZ19b/Yin_U001](JZ19b/Yin_U001.md#jz19b-u001) | Mass and a corrected estimate for the logarithmic integral in Proposition 10.8 |
 | [RS13 source notes](RS13/readme.md) | Retained arXiv v1; tensor-domain Lemma 1.1 inspected within JZ19's dependency audit |
 | [Vir19 source notes](Vir19/readme.md) | Retained arXiv v2 and contents; Theorem B inspected at statement and applicability depth |
 | [LNW08 source notes](LNW08/readme.md) | Extended arXiv v2 HTML and supplied contents; finite-cluster projections and arbitrary-parameter lamp construction used in the commuting-path atom comparison |
@@ -440,3 +441,15 @@ Mathematical content, source inspections, finite computation limits and review r
 | [CGK09 unaudited discovery overview](CGK09/readme.md#unaudited-discovery-overview) | Rank-one spectral averaging and Anderson eigenvalue counts. |
 | [SGY09 unaudited discovery overview](SGY09/readme.md#unaudited-discovery-overview) | Fujiwara's complex root bound in a comparison of root estimates. |
 | [BB12 unaudited discovery overview](BB12/readme.md#unaudited-discovery-overview) | Counting sign conditions using the dimension of a real algebraic variety. |
+| [HB00 unaudited discovery overview](HB00/readme.md#unaudited-discovery-overview) | HB00, indexed pages on completion and the fourth moment of Kloosterman sums, with the original retrieval limit. |
+| [AJ23 unaudited discovery overview](AJ23/readme.md#unaudited-discovery-overview) | AJ23, Theorem 1.1 in arXiv v4 for scalar logarithmic potentials and couplings. |
+| [SZ15 unaudited discovery overview](SZ15/readme.md#unaudited-discovery-overview) | SZ15, the Magnus embedding and edge flows on the quotient in arXiv v1. |
+| [Rot23 unaudited discovery overview](Rot23/readme.md#unaudited-discovery-overview) | Rot23, the quantitative conclusion and Lemma Q on a lexicographic leading monomial. |
+| [Bac13/Yin_U001](Bac13/Yin_U001.md#bac13-u001) and [Bac13 unaudited discovery overview](Bac13/readme.md#unaudited-discovery-overview) | Bac13, the greedy construction and the optimizer in Propositions 3.2–3.3. |
+| [RS24 unaudited discovery overview](RS24/readme.md#unaudited-discovery-overview) | RS24, §2.4 in arXiv v6 for stable lattices, the filtration and the boundary. |
+| [SW16b unaudited discovery overview](SW16b/readme.md#unaudited-discovery-overview) | SW16b, §5.1 and the first inequality of (5.2) for successive shortest vectors. |
+| [BF16 unaudited discovery overview](BF16/readme.md#unaudited-discovery-overview) | BF16, Theorem A, the local embedding comparison and graph product normal forms in arXiv v2. |
+| [ES10 unaudited discovery overview](ES10/readme.md#unaudited-discovery-overview) | Amalgamation over amenable subgroups and conjugacy of faithful sofic embeddings in the finitely generated amenable case. |
+| [BS22b unaudited discovery overview](BS22b/readme.md#unaudited-discovery-overview) | Unrestricted wreath products and extensions with amenable quotient for four metric approximation properties. |
+| [FF14 unaudited discovery overview](FF14/readme.md#unaudited-discovery-overview) | Hyperlinearity for graphs with amenable edge algebras, including the HNN construction. |
+| [Phu24 unaudited discovery overview](Phu24/readme.md#unaudited-discovery-overview) | Finite perturbations of convolution and the link with stable injectivity of linear cellular automata. |

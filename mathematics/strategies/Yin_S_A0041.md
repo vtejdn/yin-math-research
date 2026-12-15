@@ -63,3 +63,12 @@ A proof on the dyadic group requires either a common height on its entire kernel
 Neither conclusion alone would decide the direct product question on arbitrary groups.
 For the individual finiteness problem, track the degrees and sizes of the integral sections through each repetition.
 Nonpositivity alone gives no required control of this growth.
+
+## Extra lower bounds on the same height
+
+In the [free product problem](Yin_S_A0042.md#question-and-criterion), a height on the coefficient group must satisfy the entropy bound for every admissible subspace and every positive definite real metric.
+By [C692](../claims/Yin_C_A0692_v1.md#decision-reviewed-entropy-bound), any height restricted from the free extension satisfies it.
+For comparison with the automorphism constraints here, test a family of actions on the coefficient group that permute the subspaces in a finite obstruction.
+Requiring invariance under the actions is justified for an extension with those actions by C677.
+Requiring the entropy bound at the same time needs a free extension of that group or a separate proof.
+A contradiction obtained only with both requirements would have to be transferred to that precise extension.
