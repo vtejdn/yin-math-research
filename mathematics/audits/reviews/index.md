@@ -1010,6 +1010,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0429](Yin_R_F0429_v1.md#finding) | Signed bordered minors and elimination of a singular principal block | [v1](Yin_R_F0429_v1.md) |
 | [Yin_R_F0430](Yin_R_F0430_v1.md#finding) | Prescribed affine determinants as minima over bordered minors | [v1](Yin_R_F0430_v1.md) |
 | [Yin_R_F0431](Yin_R_F0431_v1.md#finding) | Ordinary potentials and unbounded tests for words with a common inverse | [v1](Yin_R_F0431_v1.md) |
+| [Yin_R_F0432](Yin_R_F0432_v1.md#finding) | Uniform visibility of approximate solutions on each positive fraction | [v1](Yin_R_F0432_v1.md) |
+| [Yin_R_F0433](Yin_R_F0433_v1.md#finding) | Two directed relations and joint reconstruction from polynomially many choices | [v1](Yin_R_F0433_v1.md) |
+| [Yin_R_F0434](Yin_R_F0434_v1.md#finding) | Uniform changes with a common pool and a separate graph for validation | [v1](Yin_R_F0434_v1.md) |
+| [Yin_R_F0435](Yin_R_F0435_v1.md#finding) | A fixed compression from dense tests of two analytic columns | [v1](Yin_R_F0435_v1.md) |
+| [Yin_R_F0436](Yin_R_F0436_v1.md#finding) | Normalization of two columns and unrestricted ordinary edges | [v1](Yin_R_F0436_v1.md) |
+| [Yin_R_F0437](Yin_R_F0437_v1.md#finding) | Second singular logarithm of a complex Wigner sum on the plane | [v1](Yin_R_F0437_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

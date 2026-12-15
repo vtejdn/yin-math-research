@@ -106,9 +106,15 @@ For the converse, determine how independence constrains the [possible loss of la
 One can test [early characteristic coefficients](../ledger/Yin_L_F0080_v6.md#early) against the effective cost of the exceptional sites.
 
 For almost-sure convergence, the [adjugate and derivative obstruction](../ledger/Yin_L_F0080_v3.md#disk) shows why simultaneous tests on one disk need information about the principal matrix.
-The [count on successful injections](../ledger/Yin_L_F0080_v3.md#fibers) still needs a common family of constraints after reflection.
 The [Krylov proposal](../ledger/Yin_L_F0080_v5.md#krylov) uses actual differences of two batches of marked positions and requires [eligible sites in a principal core](../ledger/Yin_L_F0080_v5.md#limitations).
 The probability proof alone gives no summability when the number of useful changes per row tends to infinity arbitrarily slowly.
+
+For a scalar affine form the [two-column proposal](../ledger/Yin_L_F0080_v7.md#goal) now gives [almost-sure disappearance of the second singular logarithm](../claims/Yin_C_F0433_v1.md#statement) under the truncated diagonal log condition there.
+The [spread estimate](../claims/Yin_C_F0428_v1.md#statement) and [normalization](../claims/Yin_C_F0432_v1.md#statement) keep both columns visible outside the reserved sites.
+Use [recovery on a sparse graph](../claims/Yin_C_F0429_v1.md#statement) to count [simultaneous moves](../claims/Yin_C_F0430_v1.md#statement).
+The [principal square](../claims/Yin_C_F0433_v1.md#row) transfers these moves to two columns and [holomorphic compression](../claims/Yin_C_F0431_v1.md#statement) puts them in one small subspace to exponential precision.
+Next test whether the same estimates can handle a growing list of indices by working on many smaller disks with one common exceptional set.
+At the first index one still needs information retained after setting a coordinate to zero.
 
 For a fixed level, [sparse resampling](../claims/Yin_C_F0395_v1.md#proof) and [the inverse block estimate](../claims/Yin_C_F0396_v1.md#statement) give summable failures on the eligible dimensions under fixed laws.
 The proof uses a common bounded part of positive variance in every entry law.
