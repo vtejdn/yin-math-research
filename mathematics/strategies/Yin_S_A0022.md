@@ -13,8 +13,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Resume the tests below if a separate objective calls for the bound on the specified hyperlinear extension or the permanence problem. |
+| disposition | active |
+| priority | Compare covolumes in different finite models of the dyadic central extension and test exact invariance on its kernel. |
 
 ## Feedback and lineage
 
@@ -28,7 +28,7 @@ Does a central extension by a locally finite abelian group preserve the integral
 The [group \(P\) of C467](../claims/Yin_C_A0467_v1.md#decision-reviewed-explicit-extension) is hyperlinear and nonsofic and has such a quotient.
 It is also a split extension of a locally embeddable Kazhdan group by a free group of rank two.
 The determinant bound holds on the Kazhdan subgroup.
-Permanence for either construction here would disprove the converse in A0007.
+Either permanence result would yield an explicit second witness to failure of the original converse in A0007.
 
 ## Verified inputs and current obstructions
 
@@ -67,3 +67,15 @@ The [factorization in C643](../claims/Yin_C_A0643_v1.md#decision-reviewed-centra
 For those sources the map to a central quotient of a group satisfying the bound already factors through a group satisfying it.
 The [common line calculation](../claims/Yin_C_A0644_v1.md#decision-reviewed-common-lines) applies to both rational covers and the group of C467.
 A direct calculation on the target would have to see a relation outside this class of source maps or give a positive estimate.
+
+## Heights on the normal subgroup
+
+On 15 December 2026 the [height problem](Yin_S_A0041.md#current-question) gave a test of the subtraction in [the earlier finite-ball formula](../claims/Yin_C_A0481_v1.md#statement).
+The two generators must preserve one choice of heights on the same subspaces.
+The [comparison on the tree](../claims/Yin_C_A0677_v1.md#the-comparison-on-the-tree) uses conditional increments at a single site.
+The [second logarithmic estimate](../claims/Yin_C_A0677_v1.md#the-two-conditional-bounds) retains the dimension of the kernel of the full operator.
+The subgroup to which the heights apply is the complete kernel of the free quotient, including the dyadic central torsion.
+
+Separate the shear and linear parts of the action in finite models.
+A common invariant height on the actual subspaces would give a positive answer for this particular extension.
+Approximation of each generator using its own sequence of models would leave the simultaneous invariance condition unresolved.

@@ -600,6 +600,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0620](Yin_R_A0620_v1.md#finding) | Independent review of the common kernel of two families of vertex localizations | [v1](Yin_R_A0620_v1.md) |
 | [Yin_R_A0621](Yin_R_A0621_v1.md#finding) | Independent review of finite extensions of groups acting on two trees | [v1](Yin_R_A0621_v1.md) |
 | [Yin_R_A0622](Yin_R_A0622_v1.md#finding) | Independent review of the nonabelian condition for one tree | [v1](Yin_R_A0622_v1.md) |
+| [Yin_R_A0623](Yin_R_A0623_v1.md#finding) | Independent review of determinant loss on a short interval of character ratios | [v1](Yin_R_A0623_v1.md) |
+| [Yin_R_A0624](Yin_R_A0624_v1.md#finding) | Independent review of additive prime contributions on the actual rational closure | [v1](Yin_R_A0624_v1.md) |
+| [Yin_R_A0625](Yin_R_A0625_v1.md#finding) | Independent review of expansion forced by concentration on character lines | [v1](Yin_R_A0625_v1.md) |
+| [Yin_R_A0626](Yin_R_A0626_v1.md#finding) | Independent review of finite sections and iterated kernel and image decompositions | [v1](Yin_R_A0626_v1.md) |
+| [Yin_R_A0627](Yin_R_A0627_v1.md#finding) | Independent review of the submodular height criterion | [v1](Yin_R_A0627_v1.md) |
+| [Yin_R_A0628](Yin_R_A0628_v1.md#finding) | Independent review of the determinant criterion for free quotients | [v1](Yin_R_A0628_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

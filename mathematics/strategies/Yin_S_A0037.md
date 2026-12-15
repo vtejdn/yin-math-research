@@ -123,3 +123,18 @@ Faithfulness at height one would suffice for the single-group implication.
 For the converse, first check preservation of stable finiteness on all powers under split extensions by free abelian groups using the augmentation filtration.
 Test whether assuming the determinant bound also for these extensions forces the correct values on all finite subgroup matrices and the cyclic quotient comparisons for locally indicable subgroups.
 A violation would separate the two properties.
+
+## Summing over the precisions
+
+For every choice of ranks in [C663](../claims/Yin_C_A0663_v1.md#statement), [C673](../claims/Yin_C_A0673_v1.md#decision-reviewed-prime-contributions) turns the cumulative loss at each prime into an additive function on the invertible matrices of the actual rational closure.
+The key identity is [the comparison at two precisions](../claims/Yin_C_A0673_v1.md#the-comparison-at-two-precisions).
+It applies even if the common corner is singular.
+The [independent review](../audits/reviews/Yin_R_A0624_v1.md#finding) covers the change of presentation and absolute convergence of the weighted prime sum.
+On integral full matrices the remaining logarithm is nonnegative, and it vanishes on invertible matrices over the rational group algebra.
+There is no established uniqueness across choices of ranks.
+
+Apply the precision comparison to a nonintegral element in the image of the completed evaluations on a sofic normal subgroup.
+Multiplication by such an element must preserve the bound even after multiplication by a fixed matrix selecting a summand of that subgroup.
+First test selecting a single character of a finite normal subgroup and then allow the finite subgroup to move.
+The issue is whether the same selector can be used at every precision without paying its denominator at each step.
+The [height strategy](Yin_S_A0041.md#route) considers a second way to control restrictions to subspaces.

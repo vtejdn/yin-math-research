@@ -427,3 +427,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [EGNO15 unaudited discovery overview](EGNO15/readme.md#unaudited-discovery-overview) | Composition factors and the Grothendieck group of an abelian length category. |
 | [KM02 unaudited discovery overview](KM02/readme.md#unaudited-discovery-overview) | Finite index of nontrivial finitely generated subgroups in their commensurators inside a free group. |
 | [dlHW14 unaudited discovery overview](dlHW14/readme.md#unaudited-discovery-overview) | Malnormality of free factors. |
+| [Bar20/Yin_U001](Bar20/Yin_U001.md#bar20-u001) and [Bar20 unaudited discovery overview](Bar20/readme.md#unaudited-discovery-overview) | Condition numbers and approximation of the exponential kernel in contiguous Fourier submatrices. |
+| [Tao05/Yin_U001](Tao05/Yin_U001.md#tao05-u001) and [Tao05 unaudited discovery overview](Tao05/readme.md#unaudited-discovery-overview) | Chebotarëv's Fourier minor theorem in prime order. |
+| [CHV18 unaudited discovery overview](CHV18/readme.md#unaudited-discovery-overview) | Random order and entropy comparison for a free quotient. |
+| [PR21 unaudited discovery overview](PR21/readme.md#unaudited-discovery-overview) | The finite-dimensional analogy for algebraic subspaces of the regular representation. |
