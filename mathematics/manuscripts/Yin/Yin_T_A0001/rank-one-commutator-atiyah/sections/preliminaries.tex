@@ -19,16 +19,10 @@ A closed densely defined linear operator $x:\operatorname{dom}(x)\longrightarrow
 We write $U:=L^0(\cN(G))$ for the set of all closed densely defined operators affiliated with $\cN(G)$.
 \end{definition}
 
-Because $(\cN(G),\tau_G)$ is a finite von Neumann algebra, the set $U=L^0(\cN(G))$ forms a unital $*$-algebra under strong sum, strong product, and operator adjoint: for any $x,y\in U$, the algebraic sum $x+y$ and composition $xy$ are densely defined and closable, and their closures belong to~$U$ (see \cite[Section~7.2 and Theorem~7.2.8]{AP18} or \cite[Theorem~8.22]{Luc02}).
+Because $(\cN(G),\tau_G)$ is a finite von Neumann algebra, the set $U=L^0(\cN(G))$ forms a unital $*$-algebra under strong sum, strong product, and operator adjoint (see \cite[Section~7.2 and Theorem~7.2.8]{AP18} or \cite[Theorem~8.22]{Luc02}).
 Every element $x\in U$ has a polar decomposition $x=v|x|$, where $|x|:=(x^*x)^{1/2}\in U$ is positive self-adjoint and $v\in\cN(G)$ is a partial isometry with initial projection $v^*v=\pi_{(\ker x)^\perp}=\pi_{\overline{\im x^*}}$ and final projection $vv^*=\pi_{\overline{\im x}}$ in $\cN(G)$.
-Moreover, for any $x\in U$ and $n\ge 1$, the spectral projection $e_n:=\mathbf 1_{[0,n]}(|x|)\in\cN(G)$ satisfies $xe_n\in\cN(G)$ and $e_n\uparrow 1$ strongly; even more directly, for any finite family $x_1,\ldots,x_m\in U$, the bounded positive operators
-\begin{equation}
-\label{eq:denom-clear}
-c_L:=\Bigl(1+\sum_{j=1}^m x_j x_j^*\Bigr)^{-1/2}\in\cN(G),\qquad
-c_R:=\Bigl(1+\sum_{j=1}^m x_j^* x_j\Bigr)^{-1/2}\in\cN(G)
-\end{equation}
-are contractions in $\cN(G)$ with trivial kernel (hence invertible in~$U$) such that $c_L x_j\in\cN(G)$ and $x_j c_R\in\cN(G)$ with operator norm at most~$1$ for every $j=1,\ldots,m$.
-Indeed, for each $j$ we have $(c_L x_j)(c_L x_j)^*=c_L(x_j x_j^*)c_L\le c_L(1+\sum_i x_i x_i^*)c_L=1$ and similarly $(x_j c_R)^*(x_j c_R)\le 1$.
+Following \cite[Section~2.3]{Yin26}, an element $s\in\cN(G)$ is called \emph{regular} if it is invertible in~$U$ (equivalently, $\ker s=\{0\}$).
+By \cite[Lemma~2.8]{Yin26}, every finite family $u_1,\ldots,u_m\in U$ admits regular common left and right denominators $s,t\in\cN(G)$ such that $su_j\in\cN(G)$ and $u_jt\in\cN(G)$ for all $1\le j\le m$.
 
 The same affiliated-operator calculus applies to matrices: for every $m\ge 1$, the matrix algebra $M_m(U)$ is naturally identified with $L^0(M_m(\cN(G)))$ acting on $H^m$, equipped with the unnormalized faithful normal trace $\Tr_m((x_{r,s})):=\sum_{r=1}^m\tau_G(x_{r,r})$ on $M_m(\cN(G))$.
 Every rectangular matrix $X\in M_{m,n}(U)$ can be viewed inside a square matrix ring $M_N(U)$ ($N:=\max(m,n)$) by padding with zeros, and thus admits a polar decomposition $X=V|X|$ with $V\in M_{m,n}(\cN(G))$ a partial isometry satisfying $V^*V=\pi_{(\ker X)^\perp}=\pi_{\overline{\im X^*}}\in M_n(\cN(G))$ and $VV^*=\pi_{\overline{\im X}}\in M_m(\cN(G))$.
@@ -180,45 +174,35 @@ This shows that $D$ is a division ring.
 \subsection{Finite-rank operators as tensors and commutator balancing}
 \label{subsec:tensors}
 
-Let $J:H\longrightarrow H$ be the canonical conjugate-linear unitary involution given by $(J\eta)(g):=\overline{\eta(g^{-1})}$, so that $J(y\delta_e)=y^*\delta_e$ for every $y\in\cN(G)$ and $J\lambda_g=\rho_{g^{-1}}J$ for every $g\in G$ (checked on basis vectors: $J\lambda_g\delta_h=J\delta_{gh}=\delta_{h^{-1}g^{-1}}=\rho_{g^{-1}}\delta_{h^{-1}}=\rho_{g^{-1}}J\delta_h$).
-For $\xi,\eta\in H$, define the rank-at-most-$1$ operator $\Theta(\xi\otimes\eta)\in\cF(H)$ by
+We recall the tensor realization of finite-rank operators from \cite[Section~2.4]{Yin26} (cf.\ \cite[Section~1.1]{CS05}), specialized to $(\cN(G),\tau_G)$ with cyclic trace vector $\delta_e$ and orthogonal projection $P_e\in\cF(H)$ onto $\C\delta_e$.
+Identifying $H=\ell^2(G)=L^2(\cN(G),\tau_G)$ with the square-integrable affiliated operators in $U=L^0(\cN(G))$ \cite[Theorem~7.3.2]{AP18}, we have $\cN(G)\subseteq H\subseteq U$, with left and right regular translations acting as $\lambda_g\xi=g\xi$ and $\rho_g\xi=\xi g$ for $g\in G$ and $\xi\in H$.
+Since tensor products over $\C$ preserve injections, this yields a $\C$-linear inclusion $H\otimes_{\C}H\hookrightarrow U\otimes_{\C}U$.
+
+Let $J:H\longrightarrow H$ be Tomita's conjugate-linear unitary involution, given on $\cN(G)\delta_e$ by $J(y\delta_e):=y^*\delta_e$.
+By \cite[Section~2.4]{Yin26}, the assignment
 \begin{equation}
 \label{eq:theta-def}
-\Theta(\xi\otimes\eta)\zeta:=\langle J\eta,\zeta\rangle\,\xi\qquad (\zeta\in H).
+\Theta(\xi\otimes_{\C}\eta)\zeta:=\langle J\eta,\zeta\rangle\,\xi\qquad (\xi,\eta,\zeta\in H)
 \end{equation}
-Because $J$ is conjugate-linear and $\langle\cdot,\zeta\rangle$ is conjugate-linear in the first slot, the map $(\xi,\eta)\longmapsto\Theta(\xi\otimes\eta)$ is $\C$-bilinear and induces a $\C$-linear isomorphism
-\[\Theta:H\otimes_{\C} H\xrightarrow{\;\sim\;}\cF(H).\]
-Let $P_e\in\cF(H)$ denote the orthogonal projection onto $\C\delta_e$.
-For $x,y\in\cN(G)$ and $\zeta\in H$, we have
-\[\Theta(x\delta_e\otimes y\delta_e)\zeta = \langle y^*\delta_e,\zeta\rangle\,x\delta_e = \langle\delta_e,y\zeta\rangle\,x\delta_e = (xP_ey)\zeta,\]
-so $\Theta(x\delta_e\otimes y\delta_e)=xP_ey$.
-Moreover, an element $t\in H\otimes_{\C} H$ has $\rank_{\C}(\Theta(t))=1$ if and only if $t$ is a nonzero pure tensor $\xi\otimes_{\C}\eta$ with $\xi,\eta\in H\setminus\{0\}$.
-
-We also embed $H$ into $U=L^0(\cN(G))$ as the standard $L^2$-subspace $L^2(\cN(G))$.
-For each $\xi\in H$, define the linear operator $L_\xi^0$ on the dense subspace $\C G\delta_e\subseteq H$ by $L_\xi^0(\sum_g a_g\delta_g):=\sum_g a_g\rho_g\xi$.
-For all $x,y\in G$, direct evaluation gives
-\[\langle L_{J\xi}^0\delta_x,\delta_y\rangle = \langle\rho_x J\xi,\delta_y\rangle = \langle J\xi,\delta_{yx^{-1}}\rangle = \xi(xy^{-1}) = (\rho_y\xi)(x) = \langle\delta_x,L_\xi^0\delta_y\rangle,\]
-so $(L_\xi^0)^*\supseteq L_{J\xi}^0$ is densely defined.
-Hence $L_\xi^0$ is closable, and since $L_\xi^0$ commutes with every $\rho_g$ on the core $\C G\delta_e$, its closure $L_\xi$ belongs to $U=L^0(\cN(G))$ and satisfies $L_\xi\delta_e=\xi$.
-Thus $\xi\longmapsto L_\xi$ is a $\C$-linear injection $H\hookrightarrow U$ extending the inclusion $\cN(G)\hookrightarrow U$ (via $x\delta_e\longmapsto x$), and satisfying
-\[L_{\lambda_g\xi} = g L_\xi,\qquad L_{\rho_g\xi} = L_\xi g\qquad (\xi\in H,\; g\in G).\]
-We henceforth identify $H$ with its image $L^2(\cN(G))\subseteq U$.
-Because tensor products over the field $\C$ preserve injections, we obtain an induced $\C$-linear inclusion $H\otimes_{\C} H\hookrightarrow U\otimes_{\C} U$.
-
-For each $g\in G$, define the $U$-$U$-bimodule endomorphism $\Psi_g:U\otimes_{\C} U\longrightarrow U\otimes_{\C} U$ by
+induces a $\C$-linear bijection $\Theta:H\otimes_{\C} H\xrightarrow{\;\sim\;}\cF(H)$ satisfying $\Theta(x\delta_e\otimes_{\C} y\delta_e)=xP_ey$ for all $x,y\in\cN(G)$, and taking nonzero pure tensors $\xi\otimes_{\C}\eta$ ($\xi,\eta\in H\setminus\{0\}$) precisely onto the operators of complex rank~$1$ in $\cF(H)$.
+Moreover, for each $g\in G$, the $U$-$U$-bimodule endomorphism $\Psi_g:U\otimes_{\C} U\longrightarrow U\otimes_{\C} U$ defined by
 \begin{equation}
 \label{eq:psi-def}
-\Psi_g(u\otimes_{\C} v):=ug\otimes_{\C} v - u\otimes_{\C} gv\qquad (u,v\in U).
+\Psi_g(u\otimes_{\C} v):=ug\otimes_{\C} v - u\otimes_{\C} gv\qquad (u,v\in U)
 \end{equation}
+(cf.\ \cite[Definition~1.3]{Yin26}, written here without opposite-algebra superscripts) leaves $H\otimes_{\C} H$ invariant and intertwines the right-translation commutator with $\Theta$:
+\begin{equation}
+\label{eq:commutator-psi}
+[\rho_g,\Theta(t)] = \Theta\bigl(\Psi_g(t)\bigr)\qquad (g\in G,\; t\in H\otimes_{\C} H),
+\end{equation}
+see \cite[Section~2.4, equations~(2.8)--(2.9)]{Yin26}.
+In addition, by \cite[Lemma~3.1]{Yin26}, every finite family $d_1,\ldots,d_m\in U\otimes_{\C} U$ admits regular elements $s,t\in\cN(G)$ such that $s d_j t\in\cN(G)\otimes_{\C}\cN(G)$ for all $1\le j\le m$.
+
+We supplement these facts from~\cite{Yin26} with the following group-generation description of the balancing kernel.
 
 \begin{lemma}
 \label{lem:commutator-balancing}
-For every $g\in G$, the operator $\Psi_g$ leaves $H\otimes_{\C} H\subseteq U\otimes_{\C} U$ invariant and satisfies
-\begin{equation}
-\label{eq:commutator-psi}
-[\rho_g,\Theta(t)] = \Theta\bigl(\Psi_g(t)\bigr)\qquad (t\in H\otimes_{\C} H).
-\end{equation}
-Moreover, if $S\subseteq G$ is any generating set of $G$, then
+If $S\subseteq G$ is any generating set of $G$, then
 \begin{equation}
 \label{eq:kernel-tensor}
 \ker\bigl(U\otimes_{\C} U\twoheadrightarrow U\otimes_{\C G} U\bigr) = \sum_{g\in S}\im(\Psi_g).
@@ -226,17 +210,7 @@ Moreover, if $S\subseteq G$ is any generating set of $G$, then
 \end{lemma}
 
 \begin{proof}
-For $\xi,\eta,\zeta\in H$ and $g\in G$, using $\rho_g^*=\rho_{g^{-1}}$ and $\rho_{g^{-1}}J=J\lambda_g$, we compute
-\begin{align*}
-[\rho_g,\Theta(\xi\otimes\eta)]\zeta
-&= \langle J\eta,\zeta\rangle\,\rho_g\xi - \langle J\eta,\rho_g\zeta\rangle\,\xi \\
-&= \langle J\eta,\zeta\rangle\,\rho_g\xi - \langle J(\lambda_g\eta),\zeta\rangle\,\xi
- = \Theta(\rho_g\xi\otimes\eta - \xi\otimes\lambda_g\eta)\zeta.
-\end{align*}
-Under the identification $H=L^2(\cN(G))\subseteq U$, we have $\rho_g\xi=\xi g$ and $\lambda_g\eta=g\eta$, so $\rho_g\xi\otimes\eta-\xi\otimes\lambda_g\eta=\Psi_g(\xi\otimes\eta)\in H\otimes_{\C} H$.
-This proves~\eqref{eq:commutator-psi} by $\C$-linearity.
-
-For~\eqref{eq:kernel-tensor}, let $W:=\sum_{g\in S}\im(\Psi_g)\subseteq U\otimes_{\C} U$.
+Let $W:=\sum_{g\in S}\im(\Psi_g)\subseteq U\otimes_{\C} U$.
 Clearly $W\subseteq\ker(U\otimes_{\C} U\twoheadrightarrow U\otimes_{\C G} U)$.
 For the reverse inclusion, the kernel of $U\otimes_{\C} U\twoheadrightarrow U\otimes_{\C G} U$ is spanned over $\C$ by all elements $\Psi_h(u\otimes v)=uh\otimes v-u\otimes hv$ with $h\in G$ and $u,v\in U$.
 Let $G_W:=\{h\in G : \im(\Psi_h)\subseteq W\}$.

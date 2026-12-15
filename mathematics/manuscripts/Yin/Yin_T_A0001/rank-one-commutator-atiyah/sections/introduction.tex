@@ -37,17 +37,18 @@ In particular, if $G$ is finitely generated and torsion-free, then $G$ satisfies
 \end{theorem}
 
 The equivalence between~(1) and~(3) requires no torsion-free assumption on $G$ and depends only on one fixed generating set $S$.
-Its mechanism is remarkably direct once $\cF(H)$ is identified with $H\otimes_{\C}H\subseteq U\otimes_{\C}U$: the commutator $[\rho_g,\cdot]$ becomes the elementary balancing operator $\Psi_g(u\otimes v):=ug\otimes v-u\otimes gv$ on $U\otimes_{\C}U$.
-When $D$ is a division ring, the map $U\otimes_{\C}U\twoheadrightarrow U\otimes_D U$ kills $\im(\partial_S)$ while sending every nonzero pure tensor $\xi\otimes\eta$ to a nonzero element, ruling out rank-$1$ images.
+Its proof reuses the tensor realization of finite-rank operators and affiliated denominator clearing developed in~\cite{Yin26}: under the bijection $\Theta:H\otimes_{\C}H\xrightarrow{\;\sim\;}\cF(H)$, the commutator $[\rho_g,\cdot]$ becomes the elementary balancing operator $\Psi_g(u\otimes v):=ug\otimes v-u\otimes gv$ on $U\otimes_{\C}U$.
+When $D$ is a division ring, the quotient map $\pi:\cF(H)\longrightarrow U\otimes_D U$ from~\cite{Yin26} kills $\im(\partial_S)$ while sending every rank-$1$ operator to a nonzero pure tensor in $U\otimes_D U$.
 Conversely, when $D$ fails to be a division ring, the $*$-regular closure $R:=\Reg_U(\C G)$ contains a nontrivial orthogonal projection $p\in R\setminus\{0,1\}$.
-The epic property of $R$ over $\C G$ \cite{JZ19}---which we prove from scratch in Lemma~\ref{lem:epic-regular}---expresses $p\otimes_{\C}1-1\otimes_{\C}p$ in $\sum_{g\in S}\im(\Psi_g)$.
-Compressing on the left by $1-p$ and on the right by $p$, and clearing denominators by bounded invertible contractions in $\cN(G)$, produces an explicit tuple $T\in\cF(H)^S$ for which $\partial_S(T)$ has complex rank~$1$.
+The epic property of $R$ over $\C G$ \cite{JZ19}---proved directly in Lemma~\ref{lem:epic-regular}---places $p\otimes_{\C}1-1\otimes_{\C}p$ in $\sum_{g\in S}\im(\Psi_g)$.
+Compressing on the left by $1-p$ and on the right by $p$, and clearing affiliated denominators via~\cite[Lemma~3.1]{Yin26}, yields an explicit tuple $T\in\cF(H)^S$ for which $\partial_S(T)$ has complex rank~$1$.
 
 \begin{remark}
 \label{rem:cs-contrast}
-The map $\partial_S$ in~\eqref{eq:commutator-map} admits an illuminating comparison with the noncommutative $L^2$-homology of Connes and Shlyakhtenko~\cite{CS05} and the microstates-free dimension invariant $\Delta$ studied in~\cite{MSY23}.
-In that setting, the vanishing of $\ker(\partial_S)$ on finite-rank tuples---meaning that $\partial_S(T)=0$ has no nontrivial solution $T\in\cF(H)^S$, i.e., avoiding rank-$0$ commutator sums---reflects the freeness or non-vanishing $L^2$-Betti behavior of the generating set (for instance, for a free group $F_d$ on $S$, one has $\Delta(S)=d$).
-By contrast, Theorem~\ref{thm:main} shows that avoiding rank-$1$ commutator sums in $\im(\partial_S)$ is equivalent to the strong Atiyah conjecture for~$G$.
+The map $\partial_S$ in~\eqref{eq:commutator-map} connects directly to both Connes--Shlyakhtenko's $L^2$-homology~\cite{CS05} (and its maximal-$\Delta$ free-field realization~\cite{MSY23}) and the rationality criteria of~\cite{Yin26}.
+In~\cite{CS05,MSY23}, maximal $\Delta$ corresponds to $\ker(\partial_S)=\{0\}$ on $\cF(H)^S$---excluding nontrivial rank-$0$ commutator sums $\partial_S(T)=0$.
+In~\cite[Theorem~1.4]{Yin26}, once $\Delta=d$ is assumed (so that $D$ is already a division ring), membership of an affiliated operator $u\in U$ in $D$ is characterized by hitting a rank-at-most-$2$ fraction commutator $\Gamma[Q,P_\Omega]$ in $\im(\partial_S)$.
+Theorem~\ref{thm:main} shows that, without any $\Delta$-hypothesis, avoiding rank-$1$ commutator sums in $\im(\partial_S)$ is equivalent to $D$ being a division ring, and hence to the complex strong Atiyah conjecture for torsion-free~$G$.
 \end{remark}
 
 In Section~\ref{sec:prescribed}, we sharpen this correspondence from a generating set $S$ and arbitrary finite-rank operators $T_g\in\cF(H)$ to an arbitrary prescribed finite list $s_1,\ldots,s_k\in G$ (allowing repetitions) and operators $T_1,\ldots,T_k\in\cB(H)$ each of complex rank at most~$1$.
@@ -82,6 +83,6 @@ and in particular $\operatorname{dist}(\rk_G(K),\Z)\le 1/n$.
 \end{corollary}
 
 The note is organized as follows.
-Section~\ref{sec:prelim} assembles all necessary background on $L^0(\cN(G))$, regular rank, the division and $*$-regular closures, and the tensor realization of $\cF(H)$, with complete proofs of the epic property of $\Reg_U(\C G)$, the division-ring equivalence for strong Atiyah, and the commutator-balancing identity.
+Section~\ref{sec:prelim} recalls the needed tools on $L^0(\cN(G))$, regular rank, and the tensor realization of $\cF(H)$ from~\cite{Yin26}, and supplies direct proofs of the epic property of $\Reg_U(\C G)$, the division-ring formulation of strong Atiyah, and the generating-set kernel description for $\Psi_g$.
 Section~\ref{sec:proof-main} proves Theorem~\ref{thm:main} and illustrates it with an explicit torsion example.
 Section~\ref{sec:prescribed} proves Theorem~\ref{thm:prescribed}, Lemma~\ref{lem:vandermonde}, and Corollary~\ref{cor:char-deletion}.
