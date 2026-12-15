@@ -269,7 +269,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Bel15 source notes](Bel15/readme.md) | Bel15: imaginary-part parametrization |
 | [Bia97 source notes](Bia97/readme.md) | Bia97: semicircular free-convolution attribution |
 | [CFM20 source notes](CFM20/readme.md) | CFM20: Existence of Free Stein Kernels |
-| [CMM+24 source notes](CMM+24/readme.md) | CMM+24: Delta Additivity and the Kolmogorov Rank Bound |
+| [CMM+24 source notes](CMM+24/readme.md) and [unaudited discovery overview](CMM+24/readme.md#unaudited-discovery-overview) | CMM+24, Delta additivity, the Kolmogorov rank bound and convergence with ordinary inverses. |
 | [Die26 source notes](Die26/readme.md) | Die26: Almost-coassociativity and the normal-tuple domain question |
 | [Dou66 source notes](Dou66/readme.md) | Dou66: bounded majorization and factorization |
 | [DM17 source notes](DM17/readme.md) | Matrix-space rank regularity over the complex numbers, inspected published edition |
@@ -453,3 +453,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [BS22b unaudited discovery overview](BS22b/readme.md#unaudited-discovery-overview) | Unrestricted wreath products and extensions with amenable quotient for four metric approximation properties. |
 | [FF14 unaudited discovery overview](FF14/readme.md#unaudited-discovery-overview) | Hyperlinearity for graphs with amenable edge algebras, including the HNN construction. |
 | [Phu24 unaudited discovery overview](Phu24/readme.md#unaudited-discovery-overview) | Finite perturbations of convolution and the link with stable injectivity of linear cellular automata. |
+| [Pen55 unaudited discovery overview](Pen55/readme.md#unaudited-discovery-overview) | Four equations and uniqueness of the generalized inverse of a finite complex matrix. |
+| [Ege56 unaudited discovery overview](Ege56/readme.md#unaudited-discovery-overview) | Generalized inverse from the two full rank factors and their Gram matrices. |
