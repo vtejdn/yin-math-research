@@ -44,6 +44,7 @@ A typical-level estimate without summability could still supply a probability co
 Use the [tail and kernel estimates](../claims/Yin_C_F0393_v1.md#statement) at their precise weak-limit hypotheses.
 In the converse direction the [comparison with independent directed entries](../claims/Yin_C_F0397_v1.md#proof) gives necessity for products of complex linear forms.
 The comparison uses the parity of the tree at zero shift.
+A [strict row inequality integrated over the weights](../claims/Yin_C_F0397_v2.md#path) extends the converse to products with positive quadratic factors, and the [offset formula](../claims/Yin_C_F0397_v2.md#offset) gives an exact prescribed-level test when every factor is bounded below.
 At nonzero shifts a traversal can switch sides at the same physical site.
 Thus the comparison does not supply general planar sufficiency.
 For scalar affine combinations the [principal deletion estimate](../claims/Yin_C_F0398_v1.md#deletion) leaves only a logarithmic number of singular values.
@@ -71,8 +72,10 @@ The [probability criterion](../claims/Yin_C_F0406_v1.md#statement) now needs at 
 [Restoring paired sites](../claims/Yin_C_F0407_v1.md#statement) puts the two ordered products in separate blocks and leaves at most one singular value for [each irreducible block](../claims/Yin_C_F0406_v2.md#statement).
 This proves [probability and mean limits](../claims/Yin_C_F0406_v2.md#classes) for exact real or imaginary axes, or with two real directions for just one active color at a good site.
 Average approximation to signed axes works for a block inequivalent to its signed transpose.
-For other arrays test whether the single old exceptional direction forces simultaneous approximation to signed axes after one diagonal unitary.
-Separately test whether the parity of the skew form survives sparse defects.
+For other arrays a [site relation between the two kernels](../claims/Yin_C_F0408_v1.md#statement) forces a coefficient identity in mean square.
+[A single diagonal unitary](../claims/Yin_C_F0406_v3.md#statement) must approximate the signed axes of every active color on a failing block, with compatible signs on its coefficients.
+The remaining case concerns defects from this approximation.
+The [doubling proposal](../ledger/Yin_L_F0080_v2.md#doubling) first tests diagonal defects, with a separate [area argument](../ledger/Yin_L_F0080_v2.md#area) for the probability rate.
 
 For a fixed level, [sparse resampling](../claims/Yin_C_F0395_v1.md#proof) and [the inverse block estimate](../claims/Yin_C_F0396_v1.md#statement) give summable failures on the eligible dimensions under fixed laws.
 The proof uses a common bounded part of positive variance in every entry law.

@@ -954,7 +954,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0398](Yin_R_F0398_v4.md#finding) | Brown limits for fixed Wigner laws and a planar criterion for Lindeberg arrays | [v1](Yin_R_F0398_v1.md), [v2](Yin_R_F0398_v2.md), [v3](Yin_R_F0398_v3.md), [v4](Yin_R_F0398_v4.md) |
 | [Yin_R_F0399](Yin_R_F0399_v1.md#finding) | Polynomial frequencies for solutions of reflected random block systems | [v1](Yin_R_F0399_v1.md) |
 | [Yin_R_F0400](Yin_R_F0400_v1.md#finding) | Small intervals for linear combinations of inverse Wigner blocks | [v1](Yin_R_F0400_v1.md) |
-| [Yin_R_F0401](Yin_R_F0401_v1.md#finding) | Lindeberg necessity for products and equivalence for cyclic and real powers | [v1](Yin_R_F0401_v1.md) |
+| [Yin_R_F0401](Yin_R_F0401_v2.md#finding) | Lindeberg necessity for positive quadratic factors and diagonal compensation | [v1](Yin_R_F0401_v1.md), [v2](Yin_R_F0401_v2.md) |
 | [Yin_R_F0402](Yin_R_F0402_v2.md#finding) | Principal deletion, large diagonals and the offset of planar Wigner potentials | [v1](Yin_R_F0402_v1.md), [v2](Yin_R_F0402_v2.md) |
 | [Yin_R_F0403](Yin_R_F0403_v2.md#finding) | Intermediate singular values of strict Wigner pencils under averaged and column conditions | [v1](Yin_R_F0403_v1.md), [v2](Yin_R_F0403_v2.md) |
 | [Yin_R_F0404](Yin_R_F0404_v1.md#finding) | Inverse bounds for strict Wigner pencils from mixed derivatives on planar edges | [v1](Yin_R_F0404_v1.md) |
@@ -963,8 +963,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0407](Yin_R_F0407_v1.md#finding) | Weak Brown convergence in probability for unsmoothed complex affine forms | [v1](Yin_R_F0407_v1.md) |
 | [Yin_R_F0408](Yin_R_F0408_v1.md#finding) | Joint spread of forced solutions for strict monic Wigner pencils | [v1](Yin_R_F0408_v1.md) |
 | [Yin_R_F0409](Yin_R_F0409_v1.md#finding) | Conditional restoration of one site with reflected entries | [v1](Yin_R_F0409_v1.md) |
-| [Yin_R_F0410](Yin_R_F0410_v2.md#finding) | Single remaining singular value, a nonzero color and transpose conditions for Brown limits | [v1](Yin_R_F0410_v1.md), [v2](Yin_R_F0410_v2.md) |
+| [Yin_R_F0410](Yin_R_F0410_v3.md#finding) | A common diagonal unitary required for failure at the last singular value | [v1](Yin_R_F0410_v1.md), [v2](Yin_R_F0410_v2.md), [v3](Yin_R_F0410_v3.md) |
 | [Yin_R_F0411](Yin_R_F0411_v1.md#finding) | Pair restoration and the possible single exceptional direction | [v1](Yin_R_F0411_v1.md) |
+| [Yin_R_F0412](Yin_R_F0412_v1.md#finding) | A common site relation for two approximate kernels and its coefficient energy | [v1](Yin_R_F0412_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
