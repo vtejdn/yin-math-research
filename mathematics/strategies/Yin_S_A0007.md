@@ -29,7 +29,7 @@ Finite jets, independent random weights and further virtually abelian examples a
 
 ## Mechanism and actual input
 
-The [21 November source and mechanism comparison](../ledger/Yin_L_A0058_v1.md#source-scope-and-surviving-use) retains relative algebraic return systems as an exploratory tool over the actual infinite-dimensional coefficient algebra.
+The [source and mechanism comparison](../ledger/Yin_L_A0058_v1.md#source-scope-and-surviving-use) retains relative algebraic return systems as an exploratory tool over the actual infinite-dimensional coefficient algebra.
 Anderson's free-variable theorem and finite-coordinate evaluation do not supply that relative theorem.
 A context-free description of the entire group word problem forces virtual freeness, while a selected weighted return function requires its own construction and specialization argument.
 The next discriminating source test is a relative system with a proved original-resolvent realization, a specified coefficient algebra and the correct left/right derivative representation.

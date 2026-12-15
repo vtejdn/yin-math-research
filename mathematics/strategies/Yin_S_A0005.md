@@ -41,7 +41,6 @@ Close that calibration and allocate no further rank-two or marked-input search w
 A new investigation on this route requires a specified original unknown-rank input and an independently justified pivot saturating its actual rank, or an exact graph-preserving transport with controlled remaining vertex ranks.
 A padding argument whose correction still contains the original unknown rank does not meet that condition.
 The [general graph formula](../claims/Yin_C_A0007_v13.md#statement) and [Hardy criterion](../claims/Yin_C_A0120_v1.md#statement) remain available at their proved scopes.
-The main agent's bounded comparison now selects among broader A0001 mechanisms using this completed calibration and the failed finite-clearing branch in S_A0004.
 The original all-group, all-matrix Task remains open.
 
 The [three-translation corner branch](Yin_S_A0012.md#current-allocation) remains deferred until a concrete missing vertex-rank premise makes it useful.
@@ -66,7 +65,7 @@ The [agent-S comparison](../ledger/Yin_L_A0069_v1.md#first-priority-for-all-matr
 
 ## Algebraically normalized affiliated frames
 
-The [21 November agent-S synthesis](../ledger/Yin_L_A0058_v1.md#first-priority-in-s_a0005) selects an enlargement of the witness class.
+The [subordination synthesis](../ledger/Yin_L_A0058_v1.md#first-priority-in-s_a0005) selects an enlargement of the witness class.
 For the free-boundary row, its affiliated graph construction and positive inverse square root give a bounded complete kernel frame even though the polynomial kernel is zero.
 The same calculation preserves the intrinsic expected-support deficit.
 This is the completed first diagnostic and the reason to pursue boundary recovery with these witnesses while retaining the support correction.

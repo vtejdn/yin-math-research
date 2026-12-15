@@ -14,8 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test singular specializations and changing eigenspaces that survive the finite-component bound, and seek a fixed positive nullity jump as an alternative. |
-| parent | [Yin_S_A0013](Yin_S_A0013.md#route) |
+| priority | Focus cyclic-extension determinant-class tests on growing-width height truncations \(Y_n=B_n\pi_{\ker D_n}\) as \(n\rightarrow\infty\) and multi-scale projection-angle summability rather than fixed rational-closure projection pairs, while testing infinite-component singular specializations in the counterexample direction. |
 
 ## Current question and mechanism
 
@@ -48,8 +47,8 @@ It differs from the group trace on a generator.
 The [limiting projections in C534](../claims/Yin_C_A0534_v1.md#decision-reviewed-cyclic-flags) separate two possible sources of loss in a cyclic pencil.
 For an injective pencil, an infinite negative logarithm for the first product of projections suffices for divergence.
 The second product can have infinite loss even for a determinant-class pencil with a faithful noncanonical trace.
-For a central variable the distinction is measured by a point mass and a punctured logarithmic integral.
-Test whether the first product can have infinite loss with the group trace.
+For a central variable the distinction is measured by a point mass and a punctured logarithmic integral; on the canonical group trace of \(H=(C_2^3)\wr\mathbb Z\), [C634](../claims/Yin_C_A0634_v1.md#decision-reviewed-exact-lamplighter-series) and [C635](../claims/Yin_C_A0635_v1.md#decision-reviewed-canonical-dichotomy-and-liberation) prove that transcendental specializations diverge on comeager dense \(G_\delta\) sets while staying finite Haar-almost everywhere on \(\mathbb T\) and Lebesgue-almost everywhere on \(\mathbb R\) and \(\mathbb C\).
+Moreover, by [C516](../claims/Yin_C_A0516_v1.md#regular-closure-and-scalar-extension) and [C534](../claims/Yin_C_A0534_v1.md#transfer-and-a-central-parameter), any fixed pair of projections \(P,Q\in M_k(R_{\mathbb Q}(K))\) already satisfies \(\mathcal P_K(P-Q)>-\infty\) whenever \(\mathrm{DC}_{\mathbb Z}(K)\) holds, so cyclic-extension divergence under \(\mathrm{DC}_{\mathbb Z}(K)\) requires non-stabilization \(r_n<r\) for all \(n\) with \(\mathcal P_K(Y_n)\rightarrow-\infty\) across growing interval widths \(kn\rightarrow\infty\) in [C509](../claims/Yin_C_A0509_v1.md#statement) display (4).
 
 In the other orientation [C508](../claims/Yin_C_A0508_v1.md#decision-reviewed-conditional-lamp-rates) bounds the excess kernel trace by the lamp degree times the expected largest conditional atom.
 For relations divisible by \(q\), regularization at \(\exp(-q)\) detects divergence even on a sequence of singular reductions.
@@ -92,8 +91,8 @@ For an infinite stabilizer [C543](../claims/Yin_C_A0543_v1.md#decision-reviewed-
 The necessary projections there lie outside the rank closure.
 The [conditional realization in C546](../claims/Yin_C_A0546_v1.md#decision-reviewed-integral-masks) puts the same kind of example in a rational rank closure on another group, still without the finite expression needed for the integral question.
 A construction must still give an integral matrix with finite support and prove injectivity for the ordinary determinant or remove the kernel for the omitted-zero logarithm.
-If a rank jump appears, first check its torsion requirements and its relevance to the other Tasks sharing S13.
-The [single-group determinant question in S17](Yin_S_A0017.md#route) supplies additional tests on the modular input.
+If a rank jump appears, first check its torsion requirements and its relevance to [Yin_S_A0013](Yin_S_A0013.md#route).
+The [direct-power and single-group modular permanence route](Yin_S_A0037.md#route) supplies additional tests on the modular input, while [L109](../ledger/Yin_L_A0109_v1.md#two-mesh-dyadic-projection-product-diagnostics-for-small-singular-value-cascades) isolates the two-mesh dyadic spectral-projection leakage identity required of any finitely supported divergence witness.
 
 ## Fixed powers and finite sections
 

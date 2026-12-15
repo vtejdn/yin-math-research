@@ -10,8 +10,7 @@ author: Yin
 | [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Test the lower bound with a constant depending on the group, linear dependence on matrix size and logarithmic dependence on the sum of absolute coefficients. Identify any forced violation from loss of rank. |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Compare ranks on a torsion-free group at complex and algebraic coefficients under the lower bound and identify what would still have to be proved for integer ranks. |
 | [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#contract) | Make the comparison on the universal finitely presented torsion-free group, preserving the fixed group in each integral determinant test. |
-| [Yin_T_A0005_v1](../tasks/Yin_T_A0005_v1.md#contract) | Test the same implication for the rank lattice with denominator given by the least common multiple of the finite subgroup orders, including groups with torsion. |
-| [Yin_T_A0007_v1](../tasks/Yin_T_A0007_v1.md#contract) | The [completed separation](../claims/Yin_C_A0495_v1.md#decision-reviewed-determinant-separation) leaves no need for a further embedding test for this Task. The remaining investigations use the other listed Tasks. |
+| [Yin_T_A0005_v1](../tasks/Yin_T_A0005_v1.md#contract) | Test the same implication for the rank lattice with denominator given by the least common multiple of the finite subgroup orders, interfacing with structural Artinian and \(K_0\)-induction tests in Yin_S_A0036. |
 
 ## Route
 
@@ -19,7 +18,6 @@ author: Yin
 | --- | --- |
 | disposition | active |
 | priority | Determine which real scalars can occur in rational division closures, and test the restrictions from the complexity of their realizations. |
-| parent | [Yin_S_A0013](Yin_S_A0013.md#route) |
 
 ## Feedback and lineage
 
@@ -86,7 +84,7 @@ It includes an example where the earlier cocycle test does not apply.
 A positive construction in this model would have to move outside that class.
 The [integral span calculation in C502](../claims/Yin_C_A0502_v1.md#decision-reviewed-integral-list) also supplies a numerical list independent of the complex input.
 The [application to A0003](../claims/Yin_C_A0503_v1.md#decision-reviewed-word-problem-recovery) belongs to S13.
-The [two graph comparisons in C516](../claims/Yin_C_A0516_v1.md#decision-reviewed-regular-logarithms) pass individual integral determinant class on one group to all coefficients algebraic over the scalar intersection of its rational regular closure.
+The [two graph comparisons in C516](../claims/Yin_C_A0516_v1.md#decision-reviewed-regular-logarithms) pass individual integral determinant class on one group to all coefficients algebraic over the scalar intersection of its rational regular closure, whereas [C634](../claims/Yin_C_A0634_v1.md#decision-reviewed-exact-lamplighter-series) and [C635](../claims/Yin_C_A0635_v1.md#decision-reviewed-canonical-dichotomy-and-liberation) show that transcendental parameters break complex determinant class at size two on \((C_2^3)\wr\mathbb Z\) precisely along an explicit exponential Diophantine locus.
 For distinct factors in a free product the exact criterion there uses the common field.
 The [reduction at a valuation in C517](../claims/Yin_C_A0517_v1.md#decision-reviewed-ordered-reduction) gives algebraic-integral eigenvalues on virtually bi-orderable groups independently of the original determinant bound.
 Test restrictions on this common field and the cost of generating its elements by actual rational expressions.

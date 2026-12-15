@@ -22,7 +22,7 @@ author: Yin
 
 ## Mechanism
 
-On 14 December 2026 UTC this route took up the transfer to torsion-free groups from [S24](Yin_S_A0024.md#route).
+This substrategy of [S24](Yin_S_A0024.md#route) transfers torsion-group determinant or rank-loss constructions to rational corners on torsion-free groups, interfacing with [S36](Yin_S_A0036.md#route) on bounded-torsion rank lattices.
 It is conditional on failure of complex strong Atiyah, equivalent to the [half projection hypothesis of C491](../claims/Yin_C_A0491_v1.md#statement).
 The parent retains the problem of producing exceptional scalars or rank losses.
 

@@ -309,8 +309,6 @@ The half-kernel parity and fixed-support gap tests below remain applicable to in
 
 ## Current structural investigation
 
-On 12 November 2026, Yin directed the work toward the full problem or its amenable case through essential algebraic and analytic structure, without exploratory tests of concrete examples.
-This supersedes the earlier immediate priority on particular trinomials, cycle classes and trial pencils; their proved mathematics remains retained below.
 The [structural reassessment](../ledger/Yin_L_A0030_v1.md) starts from the known amenable Atiyah/domain equivalence and distinguishes the completed analytic localization from the unresolved scalar algebra.
 Its [two-term index calculation](../ledger/Yin_L_A0030_v1.md#why-the-existing-finite-free-complex-has-no-usable-index) shows why the free complex defined by a scalar multiplier only cancels equal unknown kernel and cokernel masses.
 The [projective-trace comparison](../ledger/Yin_L_A0030_v1.md#what-the-known-trace-theorem-sees) locates the missing input in the principal annihilator, since the integer trace of finitely generated projectives is already established for this group class.
@@ -781,8 +779,8 @@ The exact equivalence is established source input; a new mechanism proving its d
 
 ## Source-audit findings
 
-Yin's requested audits of Ele03, JZ19, JZLA20 and Lin93 have now read their complete selected editions.
-Lin06 has the requested localization, Proposition 2.2 and Theorem 2.6 inspection, and Bar19 has the full Kielak appendix with its necessary preceding construction.
+The literature audits of Ele03, JZ19, JZLA20 and Lin93 cover their complete selected editions.
+Lin06 covers localization, Proposition 2.2 and Theorem 2.6, and Bar19 covers the full Kielak appendix with its necessary preceding construction.
 The actual source proofs, corrections, accepted foundations and unverified steps remain in their responsible units.
 
 | Source | Consequence for this route |

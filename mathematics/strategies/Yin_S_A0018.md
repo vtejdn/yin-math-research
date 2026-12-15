@@ -38,14 +38,14 @@ It does not exclude other elements of the two-sided ideal.
 
 ## Next discriminating steps and decision conditions
 
-Use [S17](Yin_S_A0017.md#route) to test arbitrary products and coset restrictions of the divided defect on the original hyperbolic group.
+Use [Yin_S_A0037](Yin_S_A0037.md#route) (absorbing the Schur realization block formula of [S17](Yin_S_A0017.md#current-question-and-mechanism)) to test arbitrary products and coset restrictions of the divided defect on the original hyperbolic group.
 The first target is a nonzero element supported on an infinite cyclic subgroup or an integral matrix with an eigenvalue forbidden by C469.
 A negative test on a restricted family will leave the full determinant question open.
 Defer the alternative of turning the invariant random subgroup of [Man25](../audits/literature/Man25/Yin_U001.md#man25-u001) into a normal subgroup until a proposed construction controls both word collisions and the new kernels in all determinant tests.
 
 ## Evidence and changes
 
-On 13 December 2026 UTC the central extension question moved to [S22](Yin_S_A0022.md#route).
+Central-extension cocycle permanence over residually finite or sofic quotients belongs to [S22](Yin_S_A0022.md#route).
 The subsequent comparison on \(N\) removes the proposed character-sector test on \(L\times F\) from the current allocation.
 
 ## Scope after the determinant converse

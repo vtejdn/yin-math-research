@@ -20,7 +20,7 @@ author: Yin
 
 ## Mechanism
 
-On 14 December 2026 UTC this route took up the comparison of leading terms raised in [S23](Yin_S_A0023.md#locally-indicable-groups).
+This route establishes the comparison of leading terms raised in [S23](Yin_S_A0023.md#locally-indicable-groups).
 The parent retains the separate questions of small singular values on random fields and subgroup extensions.
 For locally indicable groups [C513](../claims/Yin_C_A0513_v1.md#statement) and [C514](../claims/Yin_C_A0514_v1.md#statement) already give determinant class and the computable finite lower bound of A0006.
 The stronger bound here would exclude even a single negative logarithm on the indicated class of integral matrices.

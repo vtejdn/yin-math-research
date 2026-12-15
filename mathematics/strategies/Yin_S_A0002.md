@@ -10,7 +10,6 @@ author: Yin
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Establish strong-Atiyah integer matrix-rank permanence across infinite-edge amalgams, HNN extensions (including the scaling HNN test group), and subgroup extensions. |
 | [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Establish division-closure regularity and complete deletion of the local commutation condition across graphs of groups, cyclic edges, HNN extensions, and finite-index extensions. |
 | [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#contract) | Establish strong-Atiyah permanence across finite HNN and amalgamated towers building finitely presented torsion-free groups, including Chiodo's universal finitely presented torsion-free group \(U\). |
-| [Yin_T_A0005_v1](../tasks/Yin_T_A0005_v1.md#contract) | Extend graph-of-groups permanence and test finite-extension \(K_0\)-induction surjectivity (or virtual-torsion splitting counterexamples) for bounded-torsion groups with \(\ell(G)<\infty\). |
 
 ## Route
 
@@ -21,7 +20,7 @@ author: Yin
 
 ## Current allocation
 
-This main strategy governs subgroup-to-overgroup decompositions and Bass--Serre extensions (\(A*_C B\), HNN extensions \(A*_{C,\theta}\), and finite-index extensions \(H\triangleleft G\)), keeping a clear boundary from intrinsic single-group commutator and layer analysis ([Yin_S_A0013](Yin_S_A0013.md#route)) and from scalar zero-divisor normality and amenable \(C^*\)-assembly pinching ([Yin_S_A0010](Yin_S_A0010.md#route)).
+This main strategy governs torsion-free subgroup-to-overgroup decompositions and Bass--Serre extensions (\(A*_C B\), HNN extensions \(A*_{C,\theta}\), and finite-index extensions \(H\triangleleft G\)), keeping a clear boundary from intrinsic single-group commutator and layer analysis ([Yin_S_A0013](Yin_S_A0013.md#route)), from scalar zero-divisor normality and amenable \(C^*\)-assembly pinching ([Yin_S_A0010](Yin_S_A0010.md#route)), and from bounded-torsion Artinian \(K_0\)-induction and virtual-torsion splitting ([Yin_S_A0036](Yin_S_A0036.md#route)).
 
 The [amenable subgroup theorem](../claims/Yin_C_A0454_v1.md#decision-reviewed-sofic-descent), independently checked in [R396](../audits/reviews/Yin_R_A0396_v1.md#sofic-descent), gives equality of the filtrations in the rank closures at every amenable subgroup of every sofic group.
 In particular arbitrary graphs of torsion-free sofic groups satisfying complex strong Atiyah inherit it when the edges are amenable.
@@ -98,7 +97,7 @@ A group-ring kernel has no prescribed finite support in the quotient, so finite 
 
 The [finite-extension investigation](Yin_S_A0001.md#route) is active after the [central root reduction](../claims/Yin_C_A0036_v2.md#decision-reviewed-central-roots-and-intersections).
 The two paused substrategies are [Yin_S_A0005](Yin_S_A0005.md#route) on amalgamated subordination and [Yin_S_A0012](Yin_S_A0012.md#route) on unitary corner deformations.
-On 2026-12-12, [C377 v7](../claims/Yin_C_A0377_v7.md#decision-reviewed-auxiliary-quotient), independently reviewed in [R304 v7](../audits/reviews/Yin_R_A0304_v7.md#whole-finding), settled complex strong Atiyah, the domain assertion and complete deletion for \(G_{\mathrm{sc}}=\langle V,t\mid t^{-1}bt=b^2\rangle\) over \(V=\Gamma(3)\).
+[C377 v7](../claims/Yin_C_A0377_v7.md#decision-reviewed-auxiliary-quotient), independently reviewed in [R304 v7](../audits/reviews/Yin_R_A0304_v7.md#whole-finding), settled complex strong Atiyah, the domain assertion and complete deletion for \(G_{\mathrm{sc}}=\langle V,t\mid t^{-1}bt=b^2\rangle\) over \(V=\Gamma(3)\).
 This goes beyond [the abstract division embedding](../ledger/Yin_L_A0088_v2.md#abstract-division).
 The [finite residual word](../ledger/Yin_L_A0088_v1.md#every-finite-image-kills-the-same-word) still rules out separating the whole group by residually finite images.
 

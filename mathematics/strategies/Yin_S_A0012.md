@@ -48,7 +48,7 @@ No zero-parameter inverse or uniform jet bound follows from the corner proof.
 
 Use unitary representation families of the actual group to preserve the canonical trace throughout a deformation.
 At a singular parameter of the auxiliary polynomial matrix, its coefficients may simplify enough to give a regular-rank lower bound.
-The [22 November comparison with the F-series techniques](../ledger/Yin_L_A0069_v1.md#second-priority-for-an-individual-schur-complement) selected this branch to continue beyond ordinary scalar character tests and the finite-rank separator for freely placed rows.
+The [comparison with the F-series techniques](../ledger/Yin_L_A0069_v1.md#second-priority-for-an-individual-schur-complement) selects this branch beyond ordinary scalar character tests and the finite-rank separator for freely placed rows.
 The auxiliary matrices must satisfy every relator at infinitely many unitary phases.
 An arbitrary finite-dimensional evaluation carries no lower bound of this kind.
 

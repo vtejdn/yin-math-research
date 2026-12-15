@@ -11,8 +11,6 @@ author: Yin
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Prove triviality of scalar rational kernel projections and exclude rank-one right-commutator sums on a fixed finite marking, establishing that the affiliated division closure is a division ring. |
 | [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Decide how far the local commutation condition can be removed for finitely generated torsion-free groups via rational kernel-projection membership and rank-one commutator range separation. |
 | [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#contract) | Test division-closure regularity, recursive word-problem trace constraints, and conjugacy-orbit rank stability on finitely presented torsion-free groups and the single universal group \(U\). |
-| [Yin_T_A0005_v1](../tasks/Yin_T_A0005_v1.md#contract) | Test semisimple Artinian structure of \(\mathcal R_{\mathbb C,G}\), scalar equality \(D_{\mathbb C,G}=\mathcal R_{\mathbb C,G}\), and external \(M_{\ell(G)}(\mathcal D)\) inner-rank models for bounded-torsion groups. |
-| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Test individual \(L^2\)-determinant class finiteness \(\mathcal P_G(B)>-\infty\) and \(\ell^1\)-norm / fixed-template lower bounds \(\mathcal P_G(B)\ge -F(k,\|B\|_{\ell^1})>-\infty\) following the audited negative resolution of \(\mathcal P_G(B)\ge 0\) ([C462](../claims/Yin_C_A0462_v1.md#statement)). |
 
 ## Route
 
@@ -23,10 +21,8 @@ author: Yin
 
 ## Current allocation
 
-The joint [coefficient comparison in S24](Yin_S_A0024.md#route) concerns the original determinant bound and a possible weaker size-dependent hypothesis.
-It tests the transfer from algebraic to complex ranks in A0001, A0004 and A0005.
-The [simultaneous prime construction in S25](Yin_S_A0025.md#route) already rules out the proposed logarithmic scale for integral scalars with torsion.
-Rank multiplicities and logarithmic rates remain separate issues.
+This main strategy governs intrinsic affiliated-operator, rational kernel-projection, and finite-rank right-commutator analysis inside \(U_G=L^0(\mathcal N(G))\) on a fixed finitely generated torsion-free group \(G\), without assuming a graph-of-groups decomposition ([Yin_S_A0002](Yin_S_A0002.md#route)) or amenability ([Yin_S_A0010](Yin_S_A0010.md#route)).
+Bounded-torsion Artinian regular closures and \(K_0\)-induction are managed separately in [Yin_S_A0036](Yin_S_A0036.md#route), while omitted-zero determinant lower bounds, algebraic-to-complex rank-lattice comparisons, multi-prime circuit compression, free unitary liberation, and direct-power \(p\)-adic evaluation permanence proceed in the independent root routes [Yin_S_A0023](Yin_S_A0023.md#route), [Yin_S_A0024](Yin_S_A0024.md#route), [Yin_S_A0025](Yin_S_A0025.md#route), [Yin_S_A0035](Yin_S_A0035.md#route), and [Yin_S_A0037](Yin_S_A0037.md#route).
 
 For A0003 the [integral list of C502](../claims/Yin_C_A0502_v1.md#decision-reviewed-integral-list) and [the common free factor in C503](../claims/Yin_C_A0503_v1.md#decision-reviewed-word-problem-recovery) address the order of the quantifiers in the recovery question.
 A single factor can handle all the affiliated elements of a group without increasing the degree of its word problem, provided the individual integral nullities are computable in the respective word problems throughout the torsion-free class.
@@ -70,12 +66,7 @@ The [regular closure test of C516](../claims/Yin_C_A0516_v1.md#decision-reviewed
 For finite edges [C515](../claims/Yin_C_A0515_v1.md#decision-reviewed-finite-edge-logarithms) transfers complex determinant class across both kinds of graph cuts.
 The finite dimension of the edge algebra enters the choice of a critical subspace and the finite covering of the remaining directions.
 For infinite edges test whether the same estimates require uniformity in the edge projections.
-
-For [A0006 v2](../tasks/Yin_T_A0006_v2.md#contract), [S23](Yin_S_A0023.md#route) tests the new rational eigenvalue and the resampling estimate against finite and infinite random components.
-The [eigenvalue of C465](../claims/Yin_C_A0465_v1.md#decision-reviewed-rational-eigenvalue) has integer multiplicity and therefore gives no violation of A0001 on its own.
-A bounded-coefficient example with persistent loss of rank would return to the marked convergence and kernel questions below.
-
-This main strategy governs intrinsic affiliated-operator and finite-rank right-commutator analysis inside \(U_G=L^0(\mathcal N(G))\) on a fixed finitely generated torsion-free group \(G\), without assuming a graph-of-groups decomposition ([Yin_S_A0002](Yin_S_A0002.md#route)) or amenability ([Yin_S_A0010](Yin_S_A0010.md#route)).
+The [eigenvalue of C465](../claims/Yin_C_A0465_v1.md#decision-reviewed-rational-eigenvalue) studied under [Yin_S_A0023](Yin_S_A0023.md#route) has integer multiplicity and gives no violation of A0001 on its own, whereas a bounded-coefficient example with persistent loss of rank would connect directly to the marked convergence and kernel questions below.
 
 The [Fourier support theorem](../claims/Yin_C_A0451_v1.md#decision-reviewed-determinants-and-center) and [R393](../audits/reviews/Yin_R_A0393_v1.md#determinants-and-center) show that for every sofic group with finite rank denominator the division and regular closures coincide.
 For a torsion-free sofic group all center-valued ranks are constant even without a denominator bound.
@@ -154,7 +145,7 @@ The coefficient of \(z-1\) in a splitting gives an inner inverse of \(x\).
 Passing to the division closure of the product with \(\mathbb Z\) inverts \(z-1\) and loses this coefficient test.
 The scalar test with two Laurent variables in the same result detects a different obstruction, already present in rings with matrix units even when they are regular.
 
-On 2026-12-12 the [range dichotomy](../claims/Yin_C_A0248_v2.md#decision-reviewed-all-real-nullities), independently checked in [R201 v2](../audits/reviews/Yin_R_A0201_v2.md#all-real-nullities), removed the rationality restriction on the half-dimensional test.
+The [range dichotomy](../claims/Yin_C_A0248_v2.md#decision-reviewed-all-real-nullities), independently checked in [R201 v2](../audits/reviews/Yin_R_A0201_v2.md#all-real-nullities), removes the rationality restriction on the half-dimensional test.
 An initial failure of any rank gives a single finitely generated torsion-free group realizing any prescribed countable set of nonnegative nullities by positive integral matrices.
 The group can depend on that set.
 It can also supply projections of all prescribed traces in \([0,1]\) from a countable list in the rational-coefficient division closure and unital algebraic matrix units of every size there.
@@ -342,7 +333,7 @@ Scaling by \(1/256\) gives one bounded inverse on the entire ambient space, rega
 Its selected entry has nonzero length-dependent weights and the exact rational source support, so a further actual Gram inverse recovers \(c\), and the earlier endpoint formula recovers the original \(p\).
 The [native inputs and two verifiers](../computations/programs/Yin_J_A0014/readme.md) retain finite exact corroboration separately from the all-length proof.
 
-The 2 December 2026 investigation therefore gives the positive outcome of the previously posed alternative.
+This controller construction settles the previously posed matrix-lamp alternative positively.
 The specified full matrix-lamp model cannot serve as the proposed nonmembership witness, and its intersection with the binary affiliated algebra strictly exceeds the intrinsic binary division closure.
 The earlier intrinsic nonmembership and the precise height-free exclusion remain valid at their original smaller-ring scopes.
 The decisive new mechanism is finite control followed by a globally valid inverse and recovery from known source support; it does not prove regularity of the entire enlarged closure or supply a torsion-free group example.
@@ -411,7 +402,7 @@ No broader universal route emerged from that bounded comparison, and no new stra
 The general two-equal-label case, the no-character cases, unrestricted original witnesses and complete removal of the local condition remain open.
 Neither subgroup division nor shortened-list integer ranks may be inserted as a premise, and the two sets of fractions cannot be chosen independently.
 
-The amalgamated expected-support and Hardy-defect subroute now resides under [Yin_S_A0005](Yin_S_A0005.md#current-allocation) within [Yin_S_A0002](Yin_S_A0002.md#route).
+The amalgamated expected-support and Hardy-defect subroute resides under [Yin_S_A0005](Yin_S_A0005.md#current-allocation) within [Yin_S_A0002](Yin_S_A0002.md#route).
 The [layer-linearization and size-two pencil subroute](Yin_S_A0004.md#current-allocation) is coordinated under this strategy; excluding a complete traceless system establishes full division (`A0001`), whereas rational kernel-projection recovery (`A0003`) allows nontrivial projections inside \(D_G\).
 Further constant-term, moment or angular reformulations are deferred unless they construct an object missing from this argument.
 A main counterexample investigation requires an actual torsion-free candidate and a nonmembership test for its whole division closure; the retained torsion examples and conditional lamp constructions supply neither.
@@ -503,6 +494,6 @@ Without separation, [C582](../claims/Yin_C_A0582_v1.md#finite-support-in-a-rank-
 The translated kernel projections give injectivity after scalar extension for groups with infinite nonidentity conjugacy classes.
 The prime comparison in [C582 (3)](../claims/Yin_C_A0582_v1.md#the-two-conditions-used-for-modular-reduction) requires a separate argument.
 
-The [prime comparison of C602](../claims/Yin_C_A0602_v1.md#decision-reviewed-all-rational-relations) now gives C582 (3) at every prime under the original determinant bound on finite direct powers, including groups with torsion.
+The [prime comparison of C602](../claims/Yin_C_A0602_v1.md#decision-reviewed-all-rational-relations), pursued under [Yin_S_A0037](Yin_S_A0037.md#route), establishes C582 (3) at every prime under the original determinant bound on finite direct powers, including groups with torsion.
 The [finite-power test of C603](../claims/Yin_C_A0603_v1.md#decision-reviewed-computable-rank-gap) needs only a bound on the number of labels for its normalized bordered systems.
 In the reverse direction, a lower bound of order \(-\|Y\|_{\ell^1}^{\alpha}\) at every fixed size on every two-generator torsion-free group with one fixed \(0\le\alpha<1/22\) would prove complex strong Atiyah by [C608 (4)](../claims/Yin_C_A0608_v1.md#consequence-for-fixed-size-on-torsion-free-groups).

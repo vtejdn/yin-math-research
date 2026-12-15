@@ -74,7 +74,7 @@ Every nonempty effectively closed class of marked groups has a representative in
 The four-letter example excludes a general argument replacing such a representative by one with enumerable relations.
 Seek an additional property of the spectral classes in (3) there that would allow this replacement, or test directly whether the uniform moment implications of C413 have finite certificates.
 The [single-direction theorem](../claims/Yin_C_A0415_v1.md#decision-reviewed-one-dimensional-edge) and [R357](../audits/reviews/Yin_R_A0357_v1.md#one-dimensional-edge) allow the narrower orbit and integer coefficient restrictions in (9) there.
-On 2026-12-12 the [scaling HNN theorem](../claims/Yin_C_A0377_v7.md#decision-reviewed-auxiliary-quotient), independently checked in [R304 v7](../audits/reviews/Yin_R_A0304_v7.md#whole-finding), reopened this route jointly with [S_A0002](Yin_S_A0002.md#current-allocation).
+The [scaling HNN theorem](../claims/Yin_C_A0377_v7.md#decision-reviewed-auxiliary-quotient), independently checked in [R304 v7](../audits/reviews/Yin_R_A0304_v7.md#whole-finding), links this approximation route directly to [S_A0002](Yin_S_A0002.md#current-allocation).
 It establishes complex strong Atiyah for every scaling pair of nonzero exponents with equal three-adic valuations, including \(1,2\), and gives complete deletion there.
 A finite permutation representation can preserve the edge exclusions lost by the analytic coordinate on each interval.
 Only the auxiliary finite-index kernel needs a separating family with a prescribed agreement on one vertex.

@@ -14,12 +14,12 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test the first matrix constraints in the height equations after the one-dimensional defect, preserving the group products in their actual order. |
+| disposition | paused |
+| priority | Paused (together with substrategy Yin_S_A0007) while active amenable characteristic-zero work concentrates in Yin_S_A0010 and Yin_S_A0015; reopen only for a concrete non-isotropic dependent-label geometric index or kernel-specific window-cut bound below one half escaping the C014 and C394 obstructions. |
 
 ## Current allocation
 
-This main strategy owns spectral-resolvent boundary residues, Følner window-cut energy bounds, and formal recognizable radial resolvent limits ([L95](../ledger/Yin_L_A0095_v1.md#formal-noncommutative-rational-series-exploration) Proposition 3), coordinating the primitive return-word determinant substrategy [Yin_S_A0007](Yin_S_A0007.md#route).
+This main strategy owns spectral-resolvent boundary residues, Følner window-cut energy bounds, and formal recognizable radial resolvent limits ([L95](../ledger/Yin_L_A0095_v1.md#formal-noncommutative-rational-series-exploration) Proposition 3); both this route and its primitive return-word determinant substrategy [Yin_S_A0007](Yin_S_A0007.md#route) remain paused.
 
 The [edge calculation](../claims/Yin_C_A0415_v1.md#decision-reviewed-one-dimensional-edge), independently checked in [R357](../audits/reviews/Yin_R_A0357_v1.md#one-dimensional-edge), gives a finite scalar test with independent integer heights, and excludes noninteger ranks at arbitrary matrix sizes with one coefficient of rank at most four under the adjacent free pair hypothesis.
 On the twice embedded marked groups one can therefore require all three defects to be at least two for a witness of nullity strictly between zero and one.
@@ -42,7 +42,7 @@ Finite-window compression recovers the projection coefficients and the additive 
 For an arbitrary regular-closure projection even support at the identity of the second factor is insufficient when the coefficient group has torsion.
 For torsion-free coefficient groups such a failure at the identity is already equivalent, over the whole class, to failure of A0001.
 
-On 2026-12-12 the [separated band calculation](../claims/Yin_C_A0394_v1.md#decision-reviewed-band-comparison), independently checked in [R336](../audits/reviews/Yin_R_A0336_v1.md#whole-proof-finding), gave a specific projective input to this route.
+The [separated band calculation](../claims/Yin_C_A0394_v1.md#decision-reviewed-band-comparison), independently checked in [R336](../audits/reviews/Yin_R_A0336_v1.md#whole-proof-finding), gave a specific projective input to this route.
 Assuming the indicated preprint construction and estimates, the matrix projection \(p_0\) has trace \((n!)^2q^{-n-1}/(2n+1)!\).
 Its free scalar compression has no nonzero finite annihilator on either side, even in a larger group.
 The proposed finite test asked for exact rows killing the uncompressed matrix projection whose stack has rank greater than \(N-1\), equivalently a finite compression with \(d_F<1\).
@@ -114,7 +114,6 @@ It should not replace the weaker atom-only target when continuous spectrum accum
 The [positive-spectrum filter inequality](../claims/Yin_C_A0014_v2.md#a-positive-spectrum-lower-bound-at-every-polynomial-scale) supplies an additional necessary quantitative bound but does not itself rule out an atom.
 The [analytic and graph comparison](../ledger/Yin_L_A0031_v1.md) identifies the unbounded inverse gate, the rank/norm barriers, and the tied-weight cancellations that subsequent geometric tools must address.
 
-Yin's 12 November 2026 instruction prioritizes structural derivation toward the full or amenable target over trial examples.
 The [amenable reassessment](../ledger/Yin_L_A0030_v1.md) explains why complete finite-support kernel localization still does not place a nonlocal kernel projection in algebraic \(K_0(\mathbb CG)\).
 The [finite projective resolution calculation](../claims/Yin_C_A0001_v2.md#proof-of-the-homological-interface) supplies a precise interface to integer trace if that additional algebraic structure is independently obtained.
 The [two-term index cancellation](../ledger/Yin_L_A0030_v1.md#why-the-existing-finite-free-complex-has-no-usable-index) shows why the scalar multiplier's existing finite free complex cannot itself isolate the atom residue.

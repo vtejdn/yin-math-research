@@ -7,8 +7,8 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Detect failure of integrality by rational matrices on bounded direct powers of the original group. Independent work for this Task is deferred; reuse and restart conditions are stated in the current allocation. |
-| [Yin_T_A0002_v1](../tasks/Yin_T_A0002_v1.md#contract) | Test signed integral products and the alternating tensor of the left support on powers of one finite right support. Independent work for this Task is deferred; reuse and restart conditions are stated in the current allocation. |
+| [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Detect failure of integrality by rational matrices on bounded direct powers of the original group. |
+| [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#contract) | Test signed integral products, alternating tensors of left supports, and direct-power rational rank descent on finitely presented torsion-free groups. |
 
 ## Route
 
@@ -16,15 +16,14 @@ author: Yin
 | --- | --- |
 | parent | [Characteristic transfer through the integral product table](Yin_S_A0009.md#route) |
 | disposition | paused |
-| priority | Deferred under S_A0009 as an independent route for A0001 and A0002; retain alternating direct-power coefficient descent (paired with C159 and C162 in S_A0013) and original-support Gram and translate tests as tools for selected S_A0009 and S_A0010 inputs. |
+| priority | Paused under S_A0009 for A0001 and A0004; retain alternating direct-power coefficient descent (paired with C159 and C162 in S_A0013 and direct-power permanence in S_A0037) and original-support Gram and translate tests as tools for selected S_A0009 and S_A0010 inputs. |
 
 ## Current allocation
 
-This substrategy of [Yin_S_A0009](Yin_S_A0009.md#route) retains direct-power alternating-tensor coefficient descent and finite-support Gram/translate tests; both independent Task uses are deferred.
-Coefficient descent to direct powers still needs an independent rank constraint on those actual groups (compare the sofic countable integer-coefficient tests [C159](../claims/Yin_C_A0159_v1.md#statement) and [C162](../claims/Yin_C_A0162_v1.md#statement) in [Yin_S_A0013](Yin_S_A0013.md#route)); it does not supply that constraint.
+This substrategy of [Yin_S_A0009](Yin_S_A0009.md#route) retains direct-power alternating-tensor coefficient descent and finite-support Gram/translate tests while remaining paused as an independent route.
+Coefficient descent to direct powers still needs an independent rank constraint on those actual groups (compare the sofic countable integer-coefficient tests [C159](../claims/Yin_C_A0159_v1.md#statement) and [C162](../claims/Yin_C_A0162_v1.md#statement) in [Yin_S_A0013](Yin_S_A0013.md#route), and direct-power determinant permanence in [Yin_S_A0037](Yin_S_A0037.md#route)); it does not supply that constraint.
 The retained noncanonical-trace and finite-moment examples prevent replacing it by a larger finite moment list.
-Resume the A0001 use with a specific canonical-trace constraint not already equivalent to the desired integrality.
-For A0002, apply the [finite-support test](#a-finite-support-test-for-the-signed-alternating-factor) only to an actual surviving input selected in [S_A0009](Yin_S_A0009.md#current-allocation); tool reuse does not require restarting a separate campaign.
+Resume only with a specific canonical-trace constraint not already equivalent to the desired integrality, or apply the [finite-support test](#a-finite-support-test-for-the-signed-alternating-factor) to a surviving tuple selected in [S_A0009](Yin_S_A0009.md#current-allocation) or [S_A0010](Yin_S_A0010.md#route).
 
 [Alternation on direct powers](../claims/Yin_C_A0096_v1.md#statement) removes the complex coefficients in the two universal questions.
 A finite set of alternating rational expressions in the affiliated algebras is sufficient for a given complex matrix.

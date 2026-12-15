@@ -20,7 +20,7 @@ author: Yin
 
 | Relation | Source | Scope |
 | --- | --- | --- |
-| predecessor | [Yin_S_A0018](Yin_S_A0018.md#route) | Separated on 2026-12-13 UTC from S_A0018 so that central-extension Haar-Galois cocycle permanence over residually finite or sofic quotients (including the hyperlinear non-sofic group BJ26 and Deligne central extensions) and intermediate linear or weak soficity interpolation are managed independently of positive-characteristic modular-defect base groups and non-co-hyperlinear IRS derandomization. |
+| predecessor | [Yin_S_A0018](Yin_S_A0018.md#route) | Separated from S_A0018 so that central-extension Haar-Galois cocycle permanence over residually finite or sofic quotients (including the hyperlinear non-sofic group BJ26 and Deligne central extensions) and intermediate linear or weak soficity interpolation are managed independently of positive-characteristic modular-defect base groups and non-co-hyperlinear IRS derandomization. |
 
 ## Current question and mechanism
 

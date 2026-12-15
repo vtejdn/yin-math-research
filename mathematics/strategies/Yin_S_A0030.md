@@ -24,7 +24,7 @@ author: Yin
 ## Mechanism
 
 The [augmentation obstruction in C506](../claims/Yin_C_A0506_v1.md#statement) concerns stable integral equivalences of the original matrices.
-The main agent for Yin proposed on 14 December 2026 UTC to use the lifted triangle group with parameters \(2,3,7\) in place of the virtually abelian group in [C465](../claims/Yin_C_A0465_v1.md#a-rank-one-matrix-with-augmentation-four-times-the-identity).
+Use the lifted triangle group with parameters \(2,3,7\) in place of the virtually abelian group in [C465](../claims/Yin_C_A0465_v1.md#a-rank-one-matrix-with-augmentation-four-times-the-identity).
 Its relator matrix has unimodular augmentation.
 Tensoring with its kernel can keep the original small spectrum on a reducing subspace, even for an individual divergent matrix.
 Check also the complementary logarithm and the coefficient cost.

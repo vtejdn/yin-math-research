@@ -8,18 +8,18 @@ author: Yin
 | Task | Scope |
 | --- | --- |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Test whether positive-characteristic zero-divisor product tables can lift to a complex scalar zero divisor refuting integer kernel dimension, or establish fixed-group support exclusions. |
-| [Yin_T_A0002_v1](../tasks/Yin_T_A0002_v1.md#contract) | Detect a complex zero product supported on subsets of a verified product table in a torsion-free group by its geometric coefficient equations and their reductions. |
+| [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#contract) | Detect or exclude a complex zero product supported on subsets of a verified positive-characteristic product table in a finitely presented torsion-free group by its geometric coefficient equations and their reductions. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | Reserve coordinating positive-characteristic product-table transfer, characteristic-two cone lifting (S_A0008), and direct-power alternating support filters (S_A0011) until a verified collected source tuple or new actual-image bridge is available; active characteristic-zero work proceeds in S_A0010. |
+| priority | Reserve coordinating positive-characteristic product-table transfer, characteristic-two cone lifting (S_A0008), and direct-power alternating support filters (S_A0011) until a verified collected source tuple or new actual-image bridge is available; amenable zero-divisor work for Yin_T_A0002_v2 proceeds in S_A0010. |
 
 ## Current allocation
 
-This reserve main strategy coordinates positive-characteristic-to-complex counterexample transfer and product-table support elimination across A0002 and A0001, together with its two paused substrategies [Yin_S_A0008](Yin_S_A0008.md#route) (characteristic-two four-line cone lifting) and [Yin_S_A0011](Yin_S_A0011.md#route) (direct-power alternating Gram and coefficient-descent tests), while active characteristic-zero triple-commutator normality and amenable \(C^*\)-assembly pinching proceed in [Yin_S_A0010](Yin_S_A0010.md#route).
+This reserve main strategy coordinates positive-characteristic-to-complex counterexample transfer and product-table support elimination across A0001 and A0004, together with its two paused substrategies [Yin_S_A0008](Yin_S_A0008.md#route) (characteristic-two four-line cone lifting) and [Yin_S_A0011](Yin_S_A0011.md#route) (direct-power alternating Gram and coefficient-descent tests), while amenable characteristic-zero zero-divisor work ([Yin_T_A0002_v2](../tasks/Yin_T_A0002_v2.md#contract)) proceeds in [Yin_S_A0010](Yin_S_A0010.md#route).
 The [tensor argument](../claims/Yin_C_A0110_v9.md#decision-reviewed-tensor-triples), independently reviewed in [R335](../audits/reviews/Yin_R_A0335_v1.md#whole-finding), resolves the former three-label finite-annihilator question in the Gardam group, including the common kernel of the type and seven-valued characters.
 It covers all finite opposite supports on either side in characteristic zero and characteristic two.
 Its analytic rank conclusion for triples still needs a nonconstant character among the two specified there.

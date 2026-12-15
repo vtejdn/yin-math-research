@@ -22,7 +22,7 @@ author: Yin
 
 The [torsion-free separation in S28](Yin_S_A0028.md#the-torsion-free-separation) uses a free diagonal algebra acting on off-diagonal entries through matrices of unbounded dimension.
 The argument in [C428](../claims/Yin_C_A0428_v1.md#actions-on-finite-dimensional-spaces) would apply more readily to a fixed action by elementary matrices of size three and an independent permutation of the copies.
-On 14 December 2026 UTC the main agent for Yin proposed replacing the normalizer of the large Kazhdan subgroup by a family of central elements in smaller Kazhdan subgroups with common inclusions.
+Replace the normalizer of the large Kazhdan subgroup by a family of central elements in smaller Kazhdan subgroups with common inclusions.
 This leaves the shifts free to act between different copies.
 The needed comparison concerns the exponent of two in the order of the same central element, measured in two different finite groups of repaired permutations.
 

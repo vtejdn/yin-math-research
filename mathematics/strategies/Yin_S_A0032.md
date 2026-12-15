@@ -16,14 +16,14 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Determine whether the original determinant bound on one group suffices for the comparison proved on finite direct powers, or find a pair that fails the product test. |
+| disposition | completed |
+| priority | Completed finitely presented versus recursively presentable torsion-free nonsofic separation with simultaneous determinant bounds and integer ranks (C590); direct-power and mixed-product permanence obligations continue in Yin_S_A0037. |
 
 ## Mechanism
 
 The [diagonal presentation in C559](../claims/Yin_C_A0559_v1.md#statement) of [S29](Yin_S_A0029.md#mechanism) has a word surviving in a torsion-free quotient with both bounds and killed by every sofic quotient.
 It does not specify a recursive presentation of the surviving quotient.
-The main agent for Yin proposed on 14 December 2026 UTC to intersect the marked kernels of all solutions to the effectively closed tests, including solutions agreeing on a given finite pattern.
+Intersect the marked kernels of all solutions to the effectively closed tests, including solutions agreeing on a given finite pattern.
 Compactness gives an enumeration of this intersection.
 Determine whether the induced subgroup of a product retains the tests.
 
@@ -70,48 +70,4 @@ The selected mixed products retain both estimates.
 The determinant assertion even passes the prescribed tests on iterated cyclic wreath products.
 This solves the finite presentation objective of the preceding section, allowing a new group at the selection step.
 
-The [power obstruction of C591 v2](../claims/Yin_C_A0591_v2.md#statement) now gives a separate way to test closure under direct products.
-A group satisfying the original determinant bound but admitting a modular one-sided inverse with a nonzero reverse defect would disprove closure under direct powers.
-If the defect occurs over a group with no element of order \(p\), the estimate uses only the maximum support size of an entry of that defect in characteristic \(p\).
-Existence of such a group remains open.
-
-For the kernel of rational evaluation at one prime, [C594](../claims/Yin_C_A0594_v1.md#decision-reviewed-arbitrary-action) compares a matrix over the completed ring with an annihilating row over a finite subgroup.
-The [two cases of C595](../claims/Yin_C_A0595_v1.md#decision-reviewed-finite-lattices) give injectivity with some locally finite normal torsion in the sofic radical.
-These arguments still need direct powers to separate the other group labels.
-It remains to determine when the tests on those powers can be obtained from the bound on the original group.
-
-In the [finite tests of C600](../claims/Yin_C_A0600_v1.md#simultaneous-application-of-the-finite-subgroup-test), separate coordinates of a finite cyclic group put the different embeddings into one coefficient bound.
-The [twisted trace of C601](../claims/Yin_C_A0601_v1.md#word-maps-in-the-simultaneous-bounds) then tests arbitrary words in each element of a finite subgroup.
-Even a number of occurrences that grows with the length of the product is allowed.
-This explains where the assumption on unboundedly many direct powers enters that proof.
-
-The [comparison of C602](../claims/Yin_C_A0602_v1.md#decision-reviewed-all-rational-relations) gives a necessary test for closure under direct powers on arbitrary groups.
-If the rational expression with invertible reduction vanishes in the affiliated algebra but survives at some finite precision, a finite direct power must violate the determinant bound.
-The proof gives no common exponent for the powers needed over all expressions.
-It uses arbitrarily many coordinates to bound products of arbitrary length in the finite subgroup step.
-
-For a [prescribed support envelope in C603](../claims/Yin_C_A0603_v1.md#decision-reviewed-computable-rank-gap) it suffices to check a single computable finite power.
-The resulting rank gap is uniform even in the prime and in the sizes and heights of the normalized rational systems.
-For large primes the first support alone gives a quantitative result under the original bound on one group.
-Determine whether such a uniform conclusion can hold for every prime without using information about higher precision.
-
-The [equivalence of C606](../claims/Yin_C_A0606_v1.md#decision-reviewed-sharp-completed-tests) identifies the exact condition on eventual support counts for the finite tests of C603 to detect every nonzero completed family.
-For the opposite growth range an integer family on two Prüfer groups has no strict test.
-It has vanishing sums on every character fibre and lies outside the rational expressions in C602.
-A proof using only the first reduction for the rational problem must therefore use more than the existence of those tests for arbitrary completed families.
-
-The [single-copy estimate of C612](../claims/Yin_C_A0612_v1.md#decision-reviewed-one-copy-lattices) gives the comparison from the bound on the original group if the sofic radical is locally finite and the maps specified there separate points.
-In a finite image the character stabilizer reduces the derived length inside the normal subgroup.
-The cost for selecting that stabilizer is uniform at each step, but the iteration still uses a bound on the derived length in each target.
-Test which steps can be discarded when very few coefficients are visible at low precision.
-
-In [C615](../claims/Yin_C_A0615_v1.md#decision-reviewed-commutator-images) large commutator images on an abelian section permit a single character to exclude all visible labels outside a chosen subgroup while keeping a nonzero Fourier sum.
-A middle cut works for the full upper unitriangular groups over the prime field with no bound on size.
-In general a smallest subgroup on which the one-copy tests persist must meet the uniform restrictions in (4) there.
-For a locally finite \(p\)-group this puts every element of that subgroup inside a nilpotent normal subgroup.
-The latter condition alone also holds in the perfect example on the rationals, where every elementary generator has its normal closure inside an abelian rectangular block.
-
-The [character tests of C618](../claims/Yin_C_A0618_v1.md#decision-reviewed-finitary-traces) need no bound on the number of terms when the locally finite radical is separated by finitary permutations or finitary linear actions over finite fields away from the given prime.
-For finitary complex linear actions the [permutation quotients of C619](../claims/Yin_C_A0619_v1.md#decision-reviewed-finitary-permutation-quotients) leave only commuting images to test, and the growth condition for the Fourier step holds for rational expressions.
-A finitary linear action in the same characteristic as the prime still requires a different argument.
-In this case normalizing the permutation trace on the vectors of a finite dimensional space need not preserve integrality at the prime.
+The subsequent direct-power determinant permanence, single-prime \(p\)-adic completed rational evaluation kernel, and finitary sofic-radical character tests ([C591 v2](../claims/Yin_C_A0591_v2.md#statement), [C602](../claims/Yin_C_A0602_v1.md#decision-reviewed-all-rational-relations), [C603](../claims/Yin_C_A0603_v1.md#decision-reviewed-computable-rank-gap), [C606](../claims/Yin_C_A0606_v1.md#decision-reviewed-sharp-completed-tests), [C612](../claims/Yin_C_A0612_v1.md#decision-reviewed-one-copy-lattices), [C615](../claims/Yin_C_A0615_v1.md#decision-reviewed-commutator-images), [C618](../claims/Yin_C_A0618_v1.md#decision-reviewed-finitary-traces), and [C619](../claims/Yin_C_A0619_v1.md#decision-reviewed-finitary-permutation-quotients)) are consolidated and continued in [Yin_S_A0037](Yin_S_A0037.md#route).

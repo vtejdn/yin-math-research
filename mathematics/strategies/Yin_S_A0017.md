@@ -13,8 +13,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Resume the tests below if a separate objective calls for single-group stable finiteness. |
+| disposition | superseded |
+| priority | Absorbed into Yin_S_A0037 for unified management of same-group modular stable finiteness, direct-power determinant permanence, and p-adic completed rational evaluations. |
 
 ## Current question and mechanism
 
@@ -64,4 +64,4 @@ The search for a converse from arbitrary permutation separators is deferred unti
 
 The [decision on A0007](../tasks/Yin_T_A0007_v1.md#decision-determinant-converse-fails) completes the original objective by [C495](../claims/Yin_C_A0495_v1.md#decision-reviewed-determinant-separation).
 The counterexample on all finite powers rules out characterizing soficity using the determinant inequalities alone.
-The extra hypotheses needed to deduce stable finiteness on a single group are still of separate interest.
+All ongoing investigations of same-group modular stable finiteness, direct-power determinant permanence, and \(p\)-adic completed rational evaluations are superseded by [Yin_S_A0037](Yin_S_A0037.md#route).

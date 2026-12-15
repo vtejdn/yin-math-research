@@ -15,11 +15,11 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Separate the arithmetic inequality for the first coefficient in the kernel from the orbit comparisons above it. |
+| priority | Resolve or refute the single open central-relation candidate C633; curtail further incremental jump-lifting relaxations on locally indicable extensions (where individual determinant class is already covered by C513) unless testing an explicit negative-determinant counterexample candidate. |
 
 ## Mechanism
 
-On 14 December 2026 UTC the main agent for Yin proposed to extend the [bi-order theorem](../claims/Yin_C_A0551_v1.md#statement) of [S26](Yin_S_A0026.md#mechanism) to an extension of a bi-orderable group by a torsion-free abelian kernel.
+This route tests whether the [bi-order theorem](../claims/Yin_C_A0551_v1.md#statement) of [S26](Yin_S_A0026.md#mechanism) extends to an extension of a bi-orderable group by a torsion-free abelian kernel.
 An invariant order on the kernel is not assumed.
 In particular, conjugation can invert or permute its elements.
 The [locally indicable case](../claims/Yin_C_A0513_v1.md#statement) of [S23](Yin_S_A0023.md#locally-indicable-groups) already gives finite logarithms here.
@@ -120,3 +120,4 @@ The [decomposition in C632](../claims/Yin_C_A0632_v1.md#decision-reviewed-centra
 The [invariant pairing in the example](../claims/Yin_C_A0632_v1.md#a-cocycle-that-does-not-admit-the-lift-of-c631) precludes lifting the whole cocycle.
 The [proposal in C633](../claims/Yin_C_A0633_v1.md#decision-initial) isolates central relations annihilated by all integer characters.
 Its sufficiency and determinant implications remain open.
+Because individual determinant class (\(\mathcal P_G > -\infty\)) on locally indicable extensions is already established by [C513](../claims/Yin_C_A0513_v1.md#statement), settle [C633](../claims/Yin_C_A0633_v1.md#decision-initial) cleanly and pause further incremental weakenings of cocycle jump-lifting hypotheses unless testing a concrete extension candidate for \(\mathcal P_G(X) < 0\) across the leading-coefficient slope versus dyadic torsion-period gate ([L109](../ledger/Yin_L_A0109_v1.md#glued-lattice-slope-gates-versus-dyadic-torsion-periods-in-extensions)).

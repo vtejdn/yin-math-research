@@ -35,7 +35,7 @@ It permits a deformation on the simultaneous vertex localization without carryin
 If the quotient has denominator one then the extension does too.
 The argument for the quotient itself is now supplied by the two-tree result below.
 
-On 2026-12-12 UTC the [central root and conjugation theorem](../claims/Yin_C_A0036_v2.md#decision-reviewed-central-roots-and-intersections), independently checked in [R67 v2](../audits/reviews/Yin_R_A0067_v2.md#whole-finding), gave a test of the full finite-extension question.
+The [central root and conjugation theorem](../claims/Yin_C_A0036_v2.md#decision-reviewed-central-roots-and-intersections), independently checked in [R67 v2](../audits/reviews/Yin_R_A0067_v2.md#whole-finding), gives an exact test of the full finite-extension question.
 It suffices and is necessary to exclude \(x^p=h\) in \(D_H\) for each prime \(p\) and each central element \(h\) of infinite order in a torsion-free group \(H\) with integer ranks and torsion-free \(H/\langle h\rangle\).
 The root itself is allowed to be noncentral.
 When subgroup filtrations agree, a root would have to be noncentral, and (9) of that result requires pairwise minimal intersections for the specified conjugates even after an arbitrary rational change of basis.
@@ -115,7 +115,7 @@ Its orientation character cannot lift to \(\mathbb Z\), excluding the simple inv
 The [leading-coefficient calculation](../ledger/Yin_L_A0003_v1.md#a-leading-coefficient-constraint-on-every-rational-solution) uses a different cyclic quotient and forces any rational norm solution to give a solution in a free subgroup's actual division ring, where it is impossible.
 This treats every rational element, but both \(G\) and \(H\) already belong to Linnell's class \(\mathcal C\).
 Because that class is closed under elementary amenable quotients, every torsion-free finite extension of an \(H\in\mathcal C\) is already covered.
-The 11 November 2026 investigation therefore completes this calibration without establishing a new permanence theorem.
+This leading-coefficient calculation completes the index-two calibration without establishing a new permanence theorem.
 The [independent whole-argument review](../audits/reviews/Yin_R_A0005_v1.md#whole-argument-finding) found no remaining mathematical or source-applicability gap in the stated scope.
 
 ## First discriminating step

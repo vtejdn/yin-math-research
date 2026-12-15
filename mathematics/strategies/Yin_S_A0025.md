@@ -14,13 +14,13 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek fixed size on torsion-free groups and bounded support in the unrestricted case, using the size of the loss relative to the cost of each elimination. |
-| parent | [Yin_S_A0013](Yin_S_A0013.md#route) |
+| priority | Seek fixed size on torsion-free groups and bounded support in the unrestricted case via multi-prime simultaneous rank-loss compression, linear-circuit complexity, four-corner nonabelian Fourier-intertwiner tensor prices, and fixed-base dyadic Hadamard-butterfly cross-term bounds (L109); single-prime p-adic completed rational evaluation and direct-power permanence proceed in Yin_S_A0037. |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
+| predecessor | [Yin_S_A0013](Yin_S_A0013.md#route) | Promoted from a substrategy of Yin_S_A0013 to an independent root route for multi-prime simultaneous compression and linear-circuit complexity, while single-prime p-adic completion and direct-power radical character tests merge into Yin_S_A0037. |
 | feedback | [Yin_S_A0024](Yin_S_A0024.md#current-question) | Testing the dimensional constant in the proposed lower bound led to combining compression over different prime fields. |
 | feedback | [Yin_S_A0023](Yin_S_A0023.md#current-question-and-mechanism) | A spectral mass at a rational value with a large denominator can be used if the cost of realizing it at many scales is sufficiently low. |
 
@@ -111,40 +111,13 @@ This is also a quantitative restriction on an approximate output.
 
 ## Powers of the error in a modular inverse
 
-For integral lifts of a one-sided inverse, look at powers of the difference between the identity and the forward product.
-The [coset calculation of C581](../claims/Yin_C_A0581_v1.md#reduction-modulo-an-integer) rules out confinement to a virtually cyclic subgroup for any such power if the reverse product fails after reduction.
-The [larger subgroups of C582](../claims/Yin_C_A0582_v1.md#several-subgroups-in-an-arbitrary-ambient-group) include sofic groups and groups with a torsion-free abelian normal subgroup and bi-ordered quotient.
-There the restriction is on the intersections between the chosen larger subgroups after conjugating the original subgroup by the outer labels.
-It remains to handle infinite intersections of infinite index when no such larger subgroup is available.
-
-The [commuting equations in C583](../claims/Yin_C_A0583_v1.md#decision-reviewed-coset-equations) now rule out every virtually nilpotent support subgroup for the powers of the forward error.
-For the [reverse error and lifted right inverse in C584](../claims/Yin_C_A0584_v1.md#one-sided-inverses-at-increasing-precision), at least one of the specified counts grows linearly with precision even on cosets of subgroups satisfying the original determinant bound.
-The [same calculation on spectral cuts](../claims/Yin_C_A0584_v1.md#the-logarithm-on-finite-sets-of-cosets) forces many crossings for any efficient circuit producing enough small positive singular values in the simultaneous prime test.
+On spectral cuts, the [coset logarithm estimate of C584](../claims/Yin_C_A0584_v1.md#the-logarithm-on-finite-sets-of-cosets) forces linearly many crossings for any efficient linear circuit producing small positive singular values in the simultaneous prime test.
+Single-prime modular-inverse error-power coset bounds ([C581](../claims/Yin_C_A0581_v1.md#reduction-modulo-an-integer), [C582](../claims/Yin_C_A0582_v1.md#several-subgroups-in-an-arbitrary-ambient-group), [C583](../claims/Yin_C_A0583_v1.md#decision-reviewed-coset-equations), and [C584](../claims/Yin_C_A0584_v1.md#one-sided-inverses-at-increasing-precision)) and dual-weight Witt-vector carry filtrations ([L109](../ledger/Yin_L_A0109_v1.md#dual-weight-witt-vector-carry-filtration-for-p-adic-modular-inverses)) are consolidated in [Yin_S_A0037](Yin_S_A0037.md#route).
 
 ## Comparing the two evaluations
 
-For the closure of rational expressions under inverses with invertible reduction, [C587](../claims/Yin_C_A0587_v1.md#decision-reviewed-completed-ring-evaluations) gives a homomorphism from the values in the completion at a prime onto their analytic values under the original determinant bound.
-A kernel element with nonzero residue must have at least two support elements in each occupied fibre over the quotient by the sofic radical.
-The bound on either of the indicated wreath products gives injectivity.
-The problem is whether the original bound or its version on all direct powers already forces this.
-In the alternative, determine how small one can keep the norm and number of group labels in the fixed-size witnesses of C587 (3).
-
-The [single-group estimate in C591 v2](../claims/Yin_C_A0591_v2.md#a-bound-for-one-group) bounds the extra nullity by the logarithmic determinant of a weakly invertible lift divided by the logarithm of the prime.
-It implies injectivity for two nonzero terms at infinite relative order.
-The [forest selection](../claims/Yin_C_A0591_v2.md#simultaneous-selection-on-a-finite-support) gives stable finiteness in every positive characteristic from the determinant bound on direct powers.
-The general exponent uses the union of supports.
-The sharper bound for individual entries assumes a largest normal torsion locally \(p\)-indicable subgroup.
-The [first version](../audits/reviews/Yin_R_A0538_v1.md#the-missing-implication) gave no justification for existence of that largest subgroup.
-
-An obstruction to reduction for a single group must therefore contend with products of differences on independent coordinates.
-Test which of these comparisons can be implemented in the same group.
-For the original finiteness question, a negative logarithm on one of the finite powers still requires a separate amplification to give an infinite loss.
-
-The [character tests in C592](../claims/Yin_C_A0592_v1.md#decision-reviewed-finite-orbits) further restrict the coefficients on the finite residual of the remaining normal subgroup under the finite conjugacy hypothesis.
-The [matrix obstruction of C594](../claims/Yin_C_A0594_v1.md#decision-reviewed-arbitrary-action) works even for nonnormal finite subgroups of a locally finite normal subgroup and requires no orbit bound.
-In the [finite lattices of C595](../claims/Yin_C_A0595_v1.md#decision-reviewed-finite-lattices) the denominator loss for a subgroup character depends only on the index.
-For a rational expression the support at a given precision also has a growth bound from the finite lists in that expression.
-Test whether this prevents vanishing of every character sum on a product of two Prüfer groups.
+Single-prime \(p\)-adic-to-analytic rational evaluation homomorphisms, direct-power forest selections, and finite-residual character obstructions ([C587](../claims/Yin_C_A0587_v1.md#decision-reviewed-completed-ring-evaluations), [C591 v2](../claims/Yin_C_A0591_v2.md#statement), [C592](../claims/Yin_C_A0592_v1.md#decision-reviewed-finite-orbits), [C594](../claims/Yin_C_A0594_v1.md#decision-reviewed-arbitrary-action), and [C595](../claims/Yin_C_A0595_v1.md#decision-reviewed-finite-lattices)) now proceed in [Yin_S_A0037](Yin_S_A0037.md#route).
+This route retains only simultaneous multi-modulus rank-loss aggregation on a fixed integral lift and its interaction with linear-circuit gate budgets.
 
 ## Singular lifts and simultaneous diagonal copies
 
@@ -152,13 +125,8 @@ The [estimate of C598](../claims/Yin_C_A0598_v1.md#decision-reviewed-singular-li
 It adds rank losses at relatively prime moduli even when the common lift is singular.
 For polynomial matrices the costs add at distinct integer arguments with multiplicities, without a coprimality requirement.
 In particular a two-term residue in the evaluation kernel can only occur at two with relative order two.
-It remains to exclude that case on the original group alone.
-
-The [support bound of C597](../claims/Yin_C_A0597_v1.md#decision-reviewed-sparse-fourier) rules out the obstruction from two independent Prüfer groups.
-For a locally finite normal subgroup the [common products of C600](../claims/Yin_C_A0600_v1.md#decision-reviewed-diagonal-products) permit restriction to a perfect subgroup.
-The [twisted trace in C601](../claims/Yin_C_A0601_v1.md#decision-reviewed-twisted-traces) handles even that subgroup by taking commutators with a maximal abelian normal subgroup at each precision.
-The costs of the two character selections are independent of this finite subgroup.
-The next test concerns elements of arbitrarily large finite order in a finitely generated subgroup outside the locally finite part.
+To avoid coefficient explosion across distinct primes when combining placewise factorizations into a single low-\(\ell^1\)-norm operator, test fixed-base Gaussian-integer placewise splittings and dyadic Hadamard-butterfly cross-term decoupling ([L109](../ledger/Yin_L_A0109_v1.md#fixed-base-placewise-splittings-and-dyadic-hadamard-butterfly-cross-terms)).
+Prüfer-group and locally-finite normal-subgroup character tests ([C597](../claims/Yin_C_A0597_v1.md#decision-reviewed-sparse-fourier), [C600](../claims/Yin_C_A0600_v1.md#decision-reviewed-diagonal-products), and [C601](../claims/Yin_C_A0601_v1.md#decision-reviewed-twisted-traces)) are managed in [Yin_S_A0037](Yin_S_A0037.md#route).
 
 ## Trace loss for layered matrices
 
@@ -170,27 +138,12 @@ The remaining difficulty in attaining the latter bound for general permutations 
 The [selection among several translations in C616](../claims/Yin_C_A0616_v1.md#decision-reviewed-grouped-translations) uses the inner cyclic coordinate to add the candidate terms and one conjugation to select the required term for each input.
 Grouping consecutive binary switches reduces the general cost to \(O(n\log^2 n/\log\log n)\).
 For a direct representation by these lists the [count in C617](../claims/Yin_C_A0617_v1.md#decision-reviewed-three-permutations) gives a matching lower bound even with common relabelings, extra coordinates and small errors in rank and squared tracial \(L^2\)-norm.
-Try to compare the positive singular values without preserving the positions of all three matchings.
+Try to compare the positive singular values without preserving the positions of all three matchings, testing the four-corner rectangle tensor price \(P_{U_Q}(L,W)\) for nonabelian Fourier intertwiners ([L109](../ledger/Yin_L_A0109_v1.md#four-corner-rectangle-tensor-prices-for-nonabelian-fourier-intertwiners)) across the logarithmic gap between C616 and C617.
 
 ## Relations over the completion at a prime
 
-The [full comparison of C602](../claims/Yin_C_A0602_v1.md#decision-reviewed-all-rational-relations) removes the restriction on torsion from C601.
-When an excluded label generates a normal closure containing an infinite finitely generated torsion locally \(p\)-indicable group, the restricted Burnside theorem supplies elements of increasing order inside that fixed subgroup.
-Using only right multipliers for its long products preserves the lost rank.
-The singular comparison from C598 applies after multiplying on both sides to impose the same support on the two spaces.
-
-The denominator and reduction conclusions of C582 therefore hold for all moduli under the bound on finite direct powers.
-A single group without that hypothesis still has the simultaneous rank estimate of C598.
-Investigate the residues of higher precision in this estimate, beginning with an element of order two at the prime two.
-
-The [coefficient rings of C604](../claims/Yin_C_A0604_v1.md#decision-reviewed-higher-precision) retain the original determinant bound on all matrices after a restriction to the sofic radical.
-This gives stable finiteness when the radical is locally finite.
-For the remaining involution the subgroup of the radical acting by maps with finitely many commutators on the detected elementary abelian group must have an infinite finitely generated subgroup.
-The case of trivial conjugation still requires a separate argument.
-
-The [two sign sums of C614](../claims/Yin_C_A0614_v1.md#the-two-projections-for-an-involution) impose an intrinsic growth bound on that finitely generated subgroup even when the conjugation is trivial.
-Slow growth inside the radical suffices for stable finiteness.
-The stronger relative growth condition, using balls in the ambient group, gives injectivity of the comparison at all primes.
+Under determinant bounds on finite direct powers, [C602](../claims/Yin_C_A0602_v1.md#decision-reviewed-all-rational-relations) extends injectivity of single-prime completed rational evaluation to arbitrary torsion, while [C604](../claims/Yin_C_A0604_v1.md#decision-reviewed-higher-precision) and [C614](../claims/Yin_C_A0614_v1.md#the-two-projections-for-an-involution) restrict single-group higher-precision residues on the sofic radical; all ongoing single-prime completion and direct-power permanence work proceeds in [Yin_S_A0037](Yin_S_A0037.md#route).
+On a single group without direct-power assumptions, this route retains the simultaneous multi-modulus rank-loss estimate of [C598](../claims/Yin_C_A0598_v1.md#decision-reviewed-singular-lifts) for multi-prime compression.
 
 ## A common row at several moduli
 
