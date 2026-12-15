@@ -977,7 +977,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0419](Yin_R_F0419_v1.md#finding) | One channel map from approximate site maps of a signed tuple | [v1](Yin_R_F0419_v1.md) |
 | [Yin_R_F0420](Yin_R_F0420_v1.md#finding) | Negative singular logarithms and spread after eliminating a small principal block | [v1](Yin_R_F0420_v1.md) |
 | [Yin_R_F0421](Yin_R_F0421_v1.md#finding) | Schur complements with an unrestricted correction and the two tests at index one | [v1](Yin_R_F0421_v1.md) |
-| [Yin_R_F0422](Yin_R_F0422_v1.md#finding) | A two-level criterion and sufficient classes under diagonal truncation | [v1](Yin_R_F0422_v1.md) |
+| [Yin_R_F0422](Yin_R_F0422_v2.md#finding) | Two-level criterion and the necessary odd skew obstruction with truncated diagonals | [v1](Yin_R_F0422_v1.md), [v2](Yin_R_F0422_v2.md) |
+| [Yin_R_F0423](Yin_R_F0423_v1.md#finding) | Spread with both orientations of eliminated columns | [v1](Yin_R_F0423_v1.md) |
+| [Yin_R_F0424](Yin_R_F0424_v1.md#finding) | Sparse records and isotropic extension of a common pair | [v1](Yin_R_F0424_v1.md) |
+| [Yin_R_F0425](Yin_R_F0425_v1.md#finding) | Common gauges and alignment after elimination | [v1](Yin_R_F0425_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

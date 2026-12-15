@@ -85,7 +85,9 @@ This gives the [affine probability and mean conclusions](../claims/Yin_C_F0403_v
 For several channels a [rank-one spike on a skew pencil](../ledger/Yin_L_F0080_v3.md#skew) can cancel the entire large singular contribution of the correction.
 Adjoining the large singular directions gives [one remaining singular log](../claims/Yin_C_F0417_v1.md#statement).
 The [two-level criterion](../claims/Yin_C_F0418_v1.md#statement) proves weak and mean convergence in the indicated coefficient classes and for exact signed axes, including arbitrary real diagonals satisfying truncation on the symmetric colors.
-For the remaining sign defects test [the graph of the correction](../ledger/Yin_L_F0080_v4.md#extension), allowing conjugate columns in the spread estimate.
+The [graph proposal](../ledger/Yin_L_F0080_v4.md#extension) now gives the [probability and mean limits without a compatible skew form](../claims/Yin_C_F0418_v2.md#statement), in particular when all nonconstant irreducible blocks have odd size.
+The [two orientations of eliminated columns](../claims/Yin_C_F0419_v1.md#statement) enter the spread test through the actual directions of independent differences.
+The [extension of a common approximate kernel](../claims/Yin_C_F0420_v1.md#statement) and the [common gauges](../claims/Yin_C_F0421_v1.md#statement) give a [necessary odd vertical dimension](../claims/Yin_C_F0418_v2.md#obstruction) for exponential loss on the whole ordinary square.
 The [four-channel example](../ledger/Yin_L_F0080_v4.md#gauge) requires accounting for changes of channel coordinates before normalizing any residual odd skew loss.
 For almost-sure convergence, the [adjugate and derivative obstruction](../ledger/Yin_L_F0080_v3.md#disk) shows why simultaneous tests on one disk need information about the principal matrix.
 The [count on successful injections](../ledger/Yin_L_F0080_v3.md#fibers) still needs a common family of constraints after reflection.
