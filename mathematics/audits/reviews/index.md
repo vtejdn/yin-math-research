@@ -977,7 +977,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0409](Yin_R_F0409_v1.md#finding) | Conditional restoration of one site with reflected entries | [v1](Yin_R_F0409_v1.md) |
 | [Yin_R_F0410](Yin_R_F0410_v4.md#finding) | Brown limits in probability under (L-off) without entry direction restrictions | [v1](Yin_R_F0410_v1.md), [v2](Yin_R_F0410_v2.md), [v3](Yin_R_F0410_v3.md), [v4](Yin_R_F0410_v4.md) |
 | [Yin_R_F0411](Yin_R_F0411_v2.md#finding) | Two-site restoration and necessity at arbitrary positive singular scales | [v1](Yin_R_F0411_v1.md), [v2](Yin_R_F0411_v2.md) |
-| [Yin_R_F0412](Yin_R_F0412_v1.md#finding) | A common site relation for two approximate kernels and its coefficient energy | [v1](Yin_R_F0412_v1.md) |
+| [Yin_R_F0412](Yin_R_F0412_v2.md#finding) | Site relations and signed coefficients for strictly expanding affine pencils | [v1](Yin_R_F0412_v1.md), [v2](Yin_R_F0412_v2.md) |
 | [Yin_R_F0413](Yin_R_F0413_v2.md#finding) | Frozen polynomial families and simultaneous positive thresholds | [v1](Yin_R_F0413_v1.md), [v2](Yin_R_F0413_v2.md) |
 | [Yin_R_F0414](Yin_R_F0414_v1.md#finding) | Restoration with offsets and an approximate transpose identity | [v1](Yin_R_F0414_v1.md) |
 | [Yin_R_F0415](Yin_R_F0415_v1.md#finding) | Joint spread with extra coordinates and a small output space | [v1](Yin_R_F0415_v1.md) |
@@ -986,13 +986,14 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0418](Yin_R_F0418_v2.md#finding) | A common diagonal transformation with relative accuracy down to zero scale | [v1](Yin_R_F0418_v1.md), [v2](Yin_R_F0418_v2.md) |
 | [Yin_R_F0419](Yin_R_F0419_v2.md#finding) | Phase ratios and a common channel map at relative precision | [v1](Yin_R_F0419_v1.md), [v2](Yin_R_F0419_v2.md) |
 | [Yin_R_F0420](Yin_R_F0420_v1.md#finding) | Negative singular logarithms and spread after eliminating a small principal block | [v1](Yin_R_F0420_v1.md) |
-| [Yin_R_F0421](Yin_R_F0421_v1.md#finding) | Schur complements with an unrestricted correction and the two tests at index one | [v1](Yin_R_F0421_v1.md) |
-| [Yin_R_F0422](Yin_R_F0422_v4.md#finding) | Brown convergence in probability for matrix polynomials and R1 under truncated diagonal negligibility | [v1](Yin_R_F0422_v1.md), [v2](Yin_R_F0422_v2.md), [v3](Yin_R_F0422_v3.md), [v4](Yin_R_F0422_v4.md) |
+| [Yin_R_F0421](Yin_R_F0421_v2.md#finding) | Ordinary elimination and restoration with an arbitrary fixed drift | [v1](Yin_R_F0421_v1.md), [v2](Yin_R_F0421_v2.md) |
+| [Yin_R_F0422](Yin_R_F0422_v6.md#finding) | Brown convergence in probability with injective affiliated denominator | [v1](Yin_R_F0422_v1.md), [v2](Yin_R_F0422_v2.md), [v3](Yin_R_F0422_v3.md), [v4](Yin_R_F0422_v4.md), [v5](Yin_R_F0422_v5.md), [v6](Yin_R_F0422_v6.md) |
 | [Yin_R_F0423](Yin_R_F0423_v1.md#finding) | Spread with both orientations of eliminated columns | [v1](Yin_R_F0423_v1.md) |
 | [Yin_R_F0424](Yin_R_F0424_v1.md#finding) | Sparse records and isotropic extension of a common pair | [v1](Yin_R_F0424_v1.md) |
-| [Yin_R_F0425](Yin_R_F0425_v2.md#finding) | Common gauges and alignment at the achieved singular scale | [v1](Yin_R_F0425_v1.md), [v2](Yin_R_F0425_v2.md) |
-| [Yin_R_F0426](Yin_R_F0426_v1.md#finding) | Signed minor bounds for odd isotropic graphs | [v1](Yin_R_F0426_v1.md) |
+| [Yin_R_F0425](Yin_R_F0425_v3.md#finding) | Relative alignment and the last singular loss for arbitrary drift | [v1](Yin_R_F0425_v1.md), [v2](Yin_R_F0425_v2.md), [v3](Yin_R_F0425_v3.md) |
+| [Yin_R_F0426](Yin_R_F0426_v2.md#finding) | Signed minor ratios and isotropic graphs in both parities | [v1](Yin_R_F0426_v1.md), [v2](Yin_R_F0426_v2.md) |
 | [Yin_R_F0427](Yin_R_F0427_v1.md#finding) | Comparing low-degree minors on algebraic branches | [v1](Yin_R_F0427_v1.md) |
+| [Yin_R_F0428](Yin_R_F0428_v1.md#finding) | Strict expansion and reflected phases for affine coefficients | [v1](Yin_R_F0428_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

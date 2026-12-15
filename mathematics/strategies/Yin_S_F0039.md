@@ -95,7 +95,13 @@ The [two choices of eliminated sets](../ledger/Yin_L_F0080_v5.md#relative) compa
 The [channel formula](../claims/Yin_C_F0421_v2.md#canonical) uses only rational operations, so the [signed minor ratio at the actual loss](../claims/Yin_C_F0418_v3.md#statement) can be evaluated with the same choices at a second level.
 The [area comparison on algebraic branches](../claims/Yin_C_F0423_v1.md#minor) then gives [weak convergence in probability and of the means](../claims/Yin_C_F0418_v4.md#statement) for every matrix polynomial and R1 under (L-off) and (D-trunc).
 Only the level with larger singular loss needs a graph estimate.
+With [a generically invertible numerator at zero input](../claims/Yin_C_F0418_v5.md#statement) this comparison permits a singular denominator at zero and gives a projective perturbation prescription.
+For arbitrary drift, [strict expansion](../claims/Yin_C_F0424_v1.md#statement) and [two channel maps](../claims/Yin_C_F0408_v2.md#statement) allow [ordinary elimination](../claims/Yin_C_F0417_v2.md#statement) without inverting the drift.
+The [relative alignment](../claims/Yin_C_F0421_v3.md#statement) retains the loss through the [signed ratio for both parities](../claims/Yin_C_F0422_v2.md#statement).
+This yields [Brown convergence in probability for every affine realization with injective free denominator](../claims/Yin_C_F0418_v6.md#statement), on intersections with exact success and under either full-sequence regularization.
+The conditional assertion for exact evaluations requires success probabilities bounded away from zero.
 For the converse, determine how independence constrains the [possible loss of large diagonal logarithms](../ledger/Yin_L_F0080_v3.md#shift) even when (L-off) is absent.
+One can test [early characteristic coefficients](../ledger/Yin_L_F0080_v6.md#early) against the effective cost of the exceptional sites.
 
 For almost-sure convergence, the [adjugate and derivative obstruction](../ledger/Yin_L_F0080_v3.md#disk) shows why simultaneous tests on one disk need information about the principal matrix.
 The [count on successful injections](../ledger/Yin_L_F0080_v3.md#fibers) still needs a common family of constraints after reflection.
@@ -105,3 +111,4 @@ The probability proof alone gives no summability when the number of useful chang
 For a fixed level, [sparse resampling](../claims/Yin_C_F0395_v1.md#proof) and [the inverse block estimate](../claims/Yin_C_F0396_v1.md#statement) give summable failures on the eligible dimensions under fixed laws.
 The proof uses a common bounded part of positive variance in every entry law.
 Triangular arrays can lose that property while meeting every fixed Lindeberg cutoff.
+Test whether [small signed minors containing the exceptional sites](../ledger/Yin_L_F0080_v6.md#local) quantify the determinant at one level, including its exact zeros and the probability of exact rational evaluation.
