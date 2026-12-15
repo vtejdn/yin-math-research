@@ -35,7 +35,9 @@ The [all-size fixed-level theorem](../claims/Yin_C_F0385_v17.md#statement) remov
 The [affiliated Schur identity](../claims/Yin_C_F0394_v3.md#proof) now gives the R2 and R3 limits on the exact dimensions.
 A [slow deterministic regularization](../claims/Yin_C_F0394_v3.md#regularized) works also at odd singular sizes.
 The [linear middle bound](../claims/Yin_C_F0187_v32.md#statement) suffices for arbitrary finite logarithmic powers.
-For positive powers, compare the largest cofactor with the top-degree determinant coefficients on two newly drawn sites.
+The [two-site cofactor bound](../claims/Yin_C_F0187_v33.md#cofactor) compares every inverse entry with the top-degree determinant coefficients.
+It gives [positive powers](../claims/Yin_C_F0187_v33.md#powers) depending only on the denominator size.
+Sharpness at a fixed denominator size remains open.
 
 For triangular arrays, isolate where the proof needs a common supported entry law after conditioning on a principal part.
 A typical-level estimate without summability could still supply a probability conclusion.
