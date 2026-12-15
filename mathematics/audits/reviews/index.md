@@ -949,7 +949,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0407](Yin_R_F0407_v1.md#finding) | Weak Brown convergence in probability for unsmoothed complex affine forms | [v1](Yin_R_F0407_v1.md) |
 | [Yin_R_F0408](Yin_R_F0408_v1.md#finding) | Joint spread of forced solutions for strict monic Wigner pencils | [v1](Yin_R_F0408_v1.md) |
 | [Yin_R_F0409](Yin_R_F0409_v1.md#finding) | Conditional restoration of one site with reflected entries | [v1](Yin_R_F0409_v1.md) |
-| [Yin_R_F0410](Yin_R_F0410_v1.md#finding) | Brown limits in probability under a covariance condition at one site | [v1](Yin_R_F0410_v1.md) |
+| [Yin_R_F0410](Yin_R_F0410_v2.md#finding) | Single remaining singular value, a nonzero color and transpose conditions for Brown limits | [v1](Yin_R_F0410_v1.md), [v2](Yin_R_F0410_v2.md) |
+| [Yin_R_F0411](Yin_R_F0411_v1.md#finding) | Pair restoration and the possible single exceptional direction | [v1](Yin_R_F0411_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

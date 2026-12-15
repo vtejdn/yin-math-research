@@ -68,8 +68,11 @@ For almost-sure convergence, test whether a positive area of failed levels force
 For matrix polynomials and R1, [joint spread of forced solutions](../claims/Yin_C_F0404_v1.md#statement) permits choosing coefficients on disjoint site sets in the [restoration determinant](../claims/Yin_C_F0405_v1.md#statement).
 The [probability criterion](../claims/Yin_C_F0406_v1.md#statement) now needs at most \(q\) singular values per irreducible block of size \(q\).
 [Two real directions at a single site](../claims/Yin_C_F0406_v1.md#star) suffice for the probability and mean limits, including purely atomic inputs.
-To remove the last covariance condition, test simultaneous restorations on pairs of sites.
-The two ordered matrix products then occur in separate blocks, even on real supports.
+[Restoring paired sites](../claims/Yin_C_F0407_v1.md#statement) puts the two ordered products in separate blocks and leaves at most one singular value for [each irreducible block](../claims/Yin_C_F0406_v2.md#statement).
+This proves [probability and mean limits](../claims/Yin_C_F0406_v2.md#classes) for exact real or imaginary axes, or with two real directions for just one active color at a good site.
+Average approximation to signed axes works for a block inequivalent to its signed transpose.
+For other arrays test whether the single old exceptional direction forces simultaneous approximation to signed axes after one diagonal unitary.
+Separately test whether the parity of the skew form survives sparse defects.
 
 For a fixed level, [sparse resampling](../claims/Yin_C_F0395_v1.md#proof) and [the inverse block estimate](../claims/Yin_C_F0396_v1.md#statement) give summable failures on the eligible dimensions under fixed laws.
 The proof uses a common bounded part of positive variance in every entry law.
