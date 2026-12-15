@@ -1036,6 +1036,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0449](Yin_R_F0449_v1.md#finding) | Exterior probability on a fixed central cube | [v1](Yin_R_F0449_v1.md) |
 | [Yin_R_F0450](Yin_R_F0450_v1.md#finding) | First singular logarithm and Brown convergence of complex Wigner sums | [v1](Yin_R_F0450_v1.md) |
 | [Yin_R_F0451](Yin_R_F0451_v1.md#finding) | Failure of diagonal offset recovery by cancellation on a random star | [v1](Yin_R_F0451_v1.md) |
+| [Yin_R_F0452](Yin_R_F0452_v1.md#finding) | Measuring two compressions by a triangular inverse and polynomial norms | [v1](Yin_R_F0452_v1.md) |
+| [Yin_R_F0453](Yin_R_F0453_v1.md#finding) | Additive accuracy on the marked graph and the enlarged disk | [v1](Yin_R_F0453_v1.md) |
+| [Yin_R_F0454](Yin_R_F0454_v1.md#finding) | A common set of eliminated sites and the logarithmic cutoff in area | [v1](Yin_R_F0454_v1.md) |
+| [Yin_R_F0455](Yin_R_F0455_v1.md#finding) | The bordered scalar and the common disks for a Schur complement | [v1](Yin_R_F0455_v1.md) |
+| [Yin_R_F0456](Yin_R_F0456_v1.md#finding) | Recovery from the second singular logarithm | [v1](Yin_R_F0456_v1.md) |
+| [Yin_R_F0457](Yin_R_F0457_v1.md#finding) | Simultaneous row and column tests at half the determinant exponent | [v1](Yin_R_F0457_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
