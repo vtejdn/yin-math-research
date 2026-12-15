@@ -11,6 +11,7 @@ author: Yin
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Prove triviality of scalar rational kernel projections and exclude rank-one right-commutator sums on a fixed finite marking, establishing that the affiliated division closure is a division ring. |
 | [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Decide how far the local commutation condition can be removed for finitely generated torsion-free groups via rational kernel-projection membership and rank-one commutator range separation. |
 | [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#contract) | Test division-closure regularity, recursive word-problem trace constraints, and conjugacy-orbit rank stability on finitely presented torsion-free groups and the single universal group \(U\). |
+| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Detect a single integral matrix with divergent negative logarithmic integral from failure of descent or of deletion. |
 
 ## Route
 
@@ -497,3 +498,17 @@ The prime comparison in [C582 (3)](../claims/Yin_C_A0582_v1.md#the-two-condition
 The [prime comparison of C602](../claims/Yin_C_A0602_v1.md#decision-reviewed-all-rational-relations), pursued under [Yin_S_A0037](Yin_S_A0037.md#route), establishes C582 (3) at every prime under the original determinant bound on finite direct powers, including groups with torsion.
 The [finite-power test of C603](../claims/Yin_C_A0603_v1.md#decision-reviewed-computable-rank-gap) needs only a bound on the number of labels for its normalized bordered systems.
 In the reverse direction, a lower bound of order \(-\|Y\|_{\ell^1}^{\alpha}\) at every fixed size on every two-generator torsion-free group with one fixed \(0\le\alpha<1/22\) would prove complex strong Atiyah by [C608 (4)](../claims/Yin_C_A0608_v1.md#consequence-for-fixed-size-on-torsion-free-groups).
+
+## Divergence from a nonconstant cyclic trace
+
+The [new conditional obstruction in C694](../claims/Yin_C_A0694_v1.md#decision-reviewed-cyclic-trace-divergence) has a consequence for deletion without the determinant sign hypothesis.
+A single failure of deletion on a finite-denominator torsion-free group produces a finitely generated torsion-free group admitting an injective positive integral Gram matrix with at least \(c/j\) of positive singular mass below or at \(2^{-j}\) for every \(j\ge1\).
+The group can change.
+The same spectral obstruction follows from any nonzero pairing of a projection in the rank closure with a commuting nonidentity group element.
+[R645](../audits/reviews/Yin_R_A0645_v1.md#finding) checks the conditional construction and the rank denominator calculation.
+
+In the absence of that spectral behavior, a failure of deletion requires elements of unbounded nilpotence index in the regular closure.
+This statement leaves open constant nonintegral dimensions and does not exclude rank-one commutator boundaries.
+The [parallel investigation in S44](Yin_S_A0044.md#question-and-criterion) asks what can actually occur on the cyclic subgroup itself.
+It uses [absolute phases from S39](Yin_S_A0039.md#absolute-phases-and-individual-divergence), together with the two-copy formula for subgroup subspaces.
+Recovery of an element in a free extension has to be distinguished from recovery in the original group.

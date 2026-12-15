@@ -302,6 +302,15 @@ Test whether an induced module from a free subgroup \(L\) still splits when the 
 The presentation can have nontrivial stabilizer coefficients at both edges and vertices.
 The cancellation of the off-diagonal traces in [C667 (29)](../claims/Yin_C_A0667_v1.md#orthogonal-complements) must then be checked after stabilizer induction.
 
+## Taking more than two successive trees
+
+For a fixed class of commensurable vertex groups the [tree recovered in S1](Yin_S_A0001.md#a-chain-fixed-up-to-commensurability) lets the next step use the whole stabilizer of that class in the overgroup.
+This avoids assuming that each original action extends.
+[C689](../claims/Yin_C_A0689_v1.md#permutations-of-trees) gives the conclusion for a product of three trees whenever one direction is fixed and its stabilizers satisfy the comparison, allowing arbitrary valence in the other two.
+For an action transitive on all three directions test simultaneous induction from the three localizations.
+Check whether the modules supported over one pair which survive the third localization can contribute a nonzero class after cyclic induction.
+A calculation only after restriction to the subgroup preserving each tree could lose the factor of three at issue.
+
 ## Decision conditions and contribution
 
 Continue when a verifiable condition on the edge embeddings removes the identified obstruction.

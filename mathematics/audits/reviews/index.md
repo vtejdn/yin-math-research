@@ -617,6 +617,18 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0637](Yin_R_A0637_v1.md#finding) | Independent review of character selection and lifting through a locally finite kernel | [v1](Yin_R_A0637_v1.md) |
 | [Yin_R_A0638](Yin_R_A0638_v1.md#finding) | Independent review of full ranks for central locally finite extensions | [v1](Yin_R_A0638_v1.md) |
 | [Yin_R_A0639](Yin_R_A0639_v1.md#finding) | Independent review of stable finiteness through ascending normal series | [v1](Yin_R_A0639_v1.md) |
+| [Yin_R_A0640](Yin_R_A0640_v1.md#finding) | Independent review of finite overgroups preserving a chain of commensurability classes | [v1](Yin_R_A0640_v1.md) |
+| [Yin_R_A0641](Yin_R_A0641_v1.md#finding) | Independent review of ideal intersection with a torsion-free nilpotent subgroup algebra | [v1](Yin_R_A0641_v1.md) |
+| [Yin_R_A0642](Yin_R_A0642_v1.md#finding) | Independent review of the free sum formula and free unitary compressions | [v1](Yin_R_A0642_v1.md) |
+| [Yin_R_A0643](Yin_R_A0643_v1.md#finding) | Independent review of the entropy and lattice estimates for heights | [v1](Yin_R_A0643_v1.md) |
+| [Yin_R_A0644](Yin_R_A0644_v1.md#finding) | Independent review of the integral determinant test for free products | [v1](Yin_R_A0644_v1.md) |
+| [Yin_R_A0645](Yin_R_A0645_v1.md#finding) | Independent review of a zero Fuglede–Kadison determinant from a cyclic trace | [v1](Yin_R_A0645_v1.md) |
+| [Yin_R_A0646](Yin_R_A0646_v1.md#finding) | Independent review of the determinant bound across amenable edges | [v1](Yin_R_A0646_v1.md) |
+| [Yin_R_A0647](Yin_R_A0647_v1.md#finding) | Independent review of the hyperlinear nonsofic groups with simultaneous determinant bounds | [v1](Yin_R_A0647_v1.md) |
+| [Yin_R_A0648](Yin_R_A0648_v1.md#finding) | Independent review of the finite presentations with a central Prüfer subgroup | [v1](Yin_R_A0648_v1.md) |
+| [Yin_R_A0649](Yin_R_A0649_v1.md#finding) | Independent review of algebraic functions on a cyclic subgroup under determinant class | [v1](Yin_R_A0649_v1.md) |
+| [Yin_R_A0650](Yin_R_A0650_v1.md#finding) | Independent review of recovery from three copies over a subgroup | [v1](Yin_R_A0650_v1.md) |
+| [Yin_R_A0651](Yin_R_A0651_v1.md#finding) | Independent review of the torsion-free hyperlinear groups with the determinant bound | [v1](Yin_R_A0651_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

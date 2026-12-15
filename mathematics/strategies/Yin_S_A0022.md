@@ -114,3 +114,11 @@ An important distinction for the real logarithm is that this procedure supplies 
 It gives no sign for matrices whose reductions at that prime keep full rank.
 Try to compare the same models by the heights or entropies of the integral row spaces.
 In such a comparison each loss from moving to an intermediate cover must be summed before passing to the limit.
+
+## A central involution with the determinant bound
+
+The [simultaneous tests in S43](Yin_S_A0043.md#the-central-line) give a finitely presented hyperlinear group with the bound on all finite powers whose central involution dies in every sofic quotient.
+In particular they give a positive example for the question above with locally finite abelian kernel and residually finite quotient.
+The [calculation for one plus the involution](../claims/Yin_C_A0696_v1.md#scope) also shows that the finite images giving the desired moments can have unbounded logarithmic loss on a fixed matrix.
+For this reason the direct comparison on the original dyadic examples and the transfer from the new group must be tested separately.
+The branch in S43 owns the latter test and the change to a torsion-free group.

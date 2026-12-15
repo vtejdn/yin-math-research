@@ -8,3 +8,9 @@ Use an accessible author or institutional original, or obtain documentary confir
 Yin: Obtain the complete For75 original through an authorized publisher, institutional or author copy and compare the minimal-basis degree statements with the adjoint-pencil argument for A0002.
 The [publisher PDF](https://epubs.siam.org/doi/pdf/10.1137/0313029) returned HTTP 403 with a Cloudflare challenge; publisher metadata and abstract were verified, but no complete local original was obtained.
 The [source notes](audits/literature/For75/readme.md#yin-edition-and-inspection-limits) retain the inspection limit; the current argument must remain self-contained without an unverified theorem attribution.
+
+Yin: Obtain an authorized complete original of D. R. Heath-Brown, Arithmetic applications of Kloosterman sums, Nieuw Archief voor Wiskunde (5) 1 (2000), no. 4, pp. 380–384.
+The [indexed pages and use limits](audits/literature/HB00/readme.md#yin) identify (1)–(3) for the interval comparison in [S39](strategies/Yin_S_A0039.md#short-intervals-of-character-ratios).
+The old journal PDF returned HTTP 404 and the society's current public issue list omitted this issue.
+Check a publisher, author or institutional original against the passages on pp. 380–382 before recording a complete local copy.
+The mathematical estimate is to be proved directly.

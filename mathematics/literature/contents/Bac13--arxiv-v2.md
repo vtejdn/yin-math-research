@@ -1,0 +1,83 @@
+# Francis Bach, Learning with Submodular Functions
+
+The subtitle is A Convex Optimization Perspective.
+These entries reproduce the chapter and section order and printed page numbers in the [contents on printed pp. 1–3 of arXiv v2](../pdf/Bac13--arxiv-v2.pdf#page=3), PDF pp. 3–5.
+The list covers the printed contents through Appendix B.
+Stars follow the contents, and spacing and ligatures have been normalized.
+
+- 1 Introduction, p. 4
+- 2 Definitions, p. 8
+  - 2.1 Equivalent definitions of submodularity, p. 8
+  - 2.2 Associated polyhedra, p. 11
+  - 2.3 Polymatroids (non-decreasing submodular functions), p. 12
+- 3 Lovász Extension, p. 15
+  - 3.1 Definition, p. 16
+  - 3.2 Greedy algorithm, p. 20
+  - 3.3 Links between submodularity and convexity, p. 23
+- 4 Properties of Associated Polyhedra, p. 25
+  - 4.1 Support functions, p. 25
+  - 4.2 Facial structure ∗, p. 27
+  - 4.3 Positive and symmetric submodular polyhedra ∗, p. 32
+- 5 Convex Relaxation of Submodular Penalties, p. 35
+  - 5.1 Convex and concave closures of set-functions, p. 35
+  - 5.2 Structured sparsity, p. 37
+  - 5.3 Convex relaxation of combinatorial penalty, p. 38
+  - 5.4 \(\ell_q\)-relaxations of submodular penalties ∗, p. 43
+  - 5.5 Shaping level sets ∗, p. 47
+- 6 Examples and Applications of Submodularity, p. 52
+  - 6.1 Cardinality-based functions, p. 52
+  - 6.2 Cut functions, p. 53
+  - 6.3 Set covers, p. 59
+  - 6.4 Flows, p. 64
+  - 6.5 Entropies, p. 66
+  - 6.6 Spectral functions of submatrices, p. 69
+  - 6.7 Best subset selection, p. 70
+  - 6.8 Matroids, p. 71
+- 7 Non-smooth Convex Optimization, p. 74
+  - 7.1 Assumptions, p. 75
+  - 7.2 Projected subgradient descent, p. 77
+  - 7.3 Ellipsoid method, p. 78
+  - 7.4 Kelley’s method, p. 79
+  - 7.5 Analytic center cutting planes, p. 81
+  - 7.6 Mirror descent/conditional gradient, p. 82
+  - 7.7 Bundle and simplicial methods, p. 84
+  - 7.8 Dual simplicial method, p. 85
+  - 7.9 Proximal methods, p. 87
+  - 7.10 Simplex algorithm for linear programming, p. 89
+  - 7.11 Active-set methods for quadratic programming, p. 90
+  - 7.12 Active set algorithms for least-squares problems ∗, p. 92
+- 8 Separable Optimization Problems: Analysis, p. 96
+  - 8.1 Optimality conditions for base polyhedra, p. 96
+  - 8.2 Equivalence with submodular function minimization, p. 98
+  - 8.3 Quadratic optimization problems, p. 100
+  - 8.4 Separable problems on other polyhedra ∗, p. 102
+- 9 Separable Optimization Problems: Algorithms, p. 106
+  - 9.1 Divide-and-conquer algorithm for proximal problems, p. 106
+  - 9.2 Iterative algorithms - Exact minimization, p. 109
+  - 9.3 Iterative algorithms - Approximate minimization, p. 111
+  - 9.4 Extensions, p. 112
+- 10 Submodular Function Minimization, p. 115
+  - 10.1 Minimizers of submodular functions, p. 116
+  - 10.2 Combinatorial algorithms, p. 118
+  - 10.3 Minimizing symmetric posimodular functions, p. 118
+  - 10.4 Ellipsoid method, p. 119
+  - 10.5 Simplex method for submodular function minimization, p. 119
+  - 10.6 Analytic center cutting planes, p. 121
+  - 10.7 Minimum-norm point algorithm, p. 121
+  - 10.8 Approximate minimization through convex optimization, p. 122
+  - 10.9 Using special structure, p. 125
+- 11 Other Submodular Optimization Problems, p. 127
+  - 11.1 Maximization with cardinality constraints, p. 127
+  - 11.2 General submodular function maximization, p. 129
+  - 11.3 Difference of submodular functions ∗, p. 130
+- 12 Experiments, p. 133
+  - 12.1 Submodular function minimization, p. 133
+  - 12.2 Separable optimization problems, p. 137
+  - 12.3 Regularized least-squares estimation, p. 137
+  - 12.4 Graph-based structured sparsity, p. 140
+- 13 Conclusion, p. 143
+- A Review of Convex Analysis and Optimization, p. 145
+  - A.1 Convex analysis, p. 145
+  - A.2 Max-flow min-cut theorem, p. 149
+  - A.3 Pool-adjacent-violators algorithm, p. 151
+- B Operations that Preserve Submodularity, p. 153
