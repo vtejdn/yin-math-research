@@ -99,5 +99,27 @@ A state selecting only the augmentation of each group algebra does not see the r
 The first issue is to obtain a state detecting a nontrivial finite subgroup and retaining that detection in the passage to many coordinates.
 
 The [test in S40](Yin_S_A0040.md#inputs-and-obstruction) now has the bound for a projective generating the augmentation ideal and multiplicativity across all powers by [C650](../claims/Yin_C_A0650_v1.md#decision-reviewed-tensor-ranks).
-The restriction to a possible quotient and the finite subgroup comparison are being tested there.
+The [Sylow test in C661](../claims/Yin_C_A0661_v1.md#decision-reviewed-sylow-norm) and [the obstruction in C660](../claims/Yin_C_A0660_v1.md#decision-reviewed-augmentation-path) specify what is still required on the resulting quotient.
 The single-group and mixed product implications above still require separate arguments.
+
+## Compatible ranks from one determinant bound
+
+On 15 December 2026 the [shifted comparison of C662](../claims/Yin_C_A0662_v1.md#decision-reviewed-single-ring) made it possible to use the singular comparison of C598 over the original group.
+For a fixed \(G\) with \(D(G)\), [C663](../claims/Yin_C_A0663_v1.md#decision-reviewed-compatible-ranks) gives simultaneous Sylvester matrix ranks on \((\mathbb Z/p^a\mathbb Z)G\) for all prime powers.
+The unnormalized ranks at successive heights have increasing increments tending to the regular rank.
+Their total deficit summed over heights and weighted by \(\log p\) across primes is at most the logarithm of the integral matrix, including when it is singular.
+In particular each residue rank at the first level takes the full regular value on every integral matrix with logarithm zero, such as a difference from an infinite-order element.
+The [independent review](../audits/reviews/Yin_R_A0614_v1.md#finding) covers a single choice working on every matrix, the changes of height and the borderline case of vanishing common rank on a completed rational evaluation.
+
+The [coefficient criterion (13)](../claims/Yin_C_A0663_v1.md#a-formulation-using-integer-group-ring-operations) removes the analytic quantities from the statement of an equivalent condition.
+Its converse uses only dilations having zero reduction.
+This gives no proof of the required inequalities from stable finiteness or from evaluation faithfulness.
+The content for the direct-product question is the necessary rank structure.
+An approach to sufficiency by building ranks on a product must control the coefficient bound even on these dilations.
+
+The kernel of the analytic evaluation equals the common zero set of these ranks on the rational expressions at that prime.
+Test whether these ranks can be chosen to separate individual nonzero residues, beginning with a finite central subgroup of order \(p\).
+Faithfulness at height one would suffice for the single-group implication.
+For the converse, first check preservation of stable finiteness on all powers under split extensions by free abelian groups using the augmentation filtration.
+Test whether assuming the determinant bound also for these extensions forces the correct values on all finite subgroup matrices and the cyclic quotient comparisons for locally indicable subgroups.
+A violation would separate the two properties.

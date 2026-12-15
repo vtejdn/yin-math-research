@@ -587,6 +587,19 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0607](Yin_R_A0607_v1.md#finding) | Finite extensions of graphs of virtually free groups and the pair stabilizer tests | [v1](Yin_R_A0607_v1.md) |
 | [Yin_R_A0608](Yin_R_A0608_v1.md#finding) | Embedding all the initial incidence groups by sharing their line labels | [v1](Yin_R_A0608_v1.md) |
 | [Yin_R_A0609](Yin_R_A0609_v1.md#finding) | Finite unitary groups, monomial models and the normalized rank distance | [v1](Yin_R_A0609_v1.md) |
+| [Yin_R_A0610](Yin_R_A0610_v1.md#finding) | Independent review of the separation of unitary tests by alternating groups | [v1](Yin_R_A0610_v1.md) |
+| [Yin_R_A0611](Yin_R_A0611_v1.md#finding) | Independent review of the ranks from the augmentation filtration | [v1](Yin_R_A0611_v1.md) |
+| [Yin_R_A0612](Yin_R_A0612_v1.md#finding) | Independent review of the Sylow norm test for modular ranks | [v1](Yin_R_A0612_v1.md) |
+| [Yin_R_A0613](Yin_R_A0613_v1.md#finding) | Independent review of the rank condition and Sylvester matrix ranks on a single ring | [v1](Yin_R_A0613_v1.md) |
+| [Yin_R_A0614](Yin_R_A0614_v1.md#finding) | Independent review of compatible modular ranks from the determinant bound | [v1](Yin_R_A0614_v1.md) |
+| [Yin_R_A0615](Yin_R_A0615_v1.md#finding) | Independent review of products of vertex localizations | [v1](Yin_R_A0615_v1.md) |
+| [Yin_R_A0616](Yin_R_A0616_v1.md#finding) | Independent review of projective generators over a commensurator and the failure of ordinary truncations | [v1](Yin_R_A0616_v1.md) |
+| [Yin_R_A0617](Yin_R_A0617_v1.md#finding) | Independent review of induction between graph rings and vertex products | [v1](Yin_R_A0617_v1.md) |
+| [Yin_R_A0618](Yin_R_A0618_v1.md#finding) | Independent review of free subgroup induction after vertex localization | [v1](Yin_R_A0618_v1.md) |
+| [Yin_R_A0619](Yin_R_A0619_v1.md#finding) | Independent review of the matching of elliptic sets and the invariant line alternative | [v1](Yin_R_A0619_v1.md) |
+| [Yin_R_A0620](Yin_R_A0620_v1.md#finding) | Independent review of the common kernel of two families of vertex localizations | [v1](Yin_R_A0620_v1.md) |
+| [Yin_R_A0621](Yin_R_A0621_v1.md#finding) | Independent review of finite extensions of groups acting on two trees | [v1](Yin_R_A0621_v1.md) |
+| [Yin_R_A0622](Yin_R_A0622_v1.md#finding) | Independent review of the nonabelian condition for one tree | [v1](Yin_R_A0622_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

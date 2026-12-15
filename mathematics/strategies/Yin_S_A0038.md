@@ -56,10 +56,24 @@ For each of our presentations this gives a strictly positive lower bound on the 
 The [independent review](../audits/reviews/Yin_R_A0609_v1.md#finding) also covers the reduction to monomial groups and the simultaneous comparison for the normalized rank distance.
 Finite complex linear groups with the latter distance give only sofic groups in the approximation limit.
 
+## The failure of the unrestricted inference
+
+The [separation in C659](../claims/Yin_C_A0659_v1.md#decision-reviewed-table-separation) gives a finitely presented hyperlinear group on these same tables for which every homomorphism to a sofic group is trivial.
+On its presentation the finite-image infimum is strictly positive and the unrestricted infimum is zero.
+The [independent review](../audits/reviews/Yin_R_A0610_v1.md#finding) includes the finite presentation input and its application after the [degree-two calculation](../audits/literature/Cor07/Yin_U001.md#checking-the-needed-weight-directly).
+For a free product of two nontrivial groups, embeddability into the finite unitary metric ultraproducts is equivalent to soficity of both factors.
+In particular the finite models of the dyadic example in C467 do not survive taking a free product with a group of order two.
+
+For both dyadic examples the intersection of kernels of maps to sofic groups is the indicated central Prüfer group.
+Even a single map preserving its involution into a group satisfying the determinant bound suffices for the bound on the base.
+All other inequations in the one polynomial test can be preserved by adjoining a sofic direct factor.
+This uses no mixed product permanence beyond a sofic factor.
+
 ## Next step and decision conditions
 
 Determine whether the finite-image hypothesis can be removed for the presentations with a negative determinant certificate.
-First test whether the same removal is possible assuming only that the presentation has no nontrivial sofic quotient.
-A separating example would require using the determinant information itself to get from the finite-image bound to an unrestricted obstruction.
+The example above rules out using only the absence of nontrivial sofic images.
+Test what the negative certificate adds by comparing regular determinant tests on the common kernel with the behavior of the two dyadic bases.
+In particular determine whether the bound on the central summand of the involution with eigenvalue \(-1\) follows from a set of joint models with integral coefficients and controlled errors.
 In the opposite direction, a single presentation on the negative list with vanishing errors gives a counterexample without a separate lower bound on traces of other words.
 Retain the coupling of all occurrences of each generator throughout.

@@ -70,10 +70,35 @@ The [independent review](../audits/reviews/Yin_R_A0608_v1.md#finding) checks why
 The finite-power pair lives on this enlargement.
 Restricting to the original group would require new information about the entries of the pair.
 
+## The remaining test on finite subgroups
+
+On 15 December 2026 [C660](../claims/Yin_C_A0660_v1.md#decision-reviewed-augmentation-path) gave an obstruction to using only the diagonal argument.
+On a group residually a finite \(p\)-group, weight the regular matrices of finite quotients by the augmentation filtration and evaluate their diagonal exponents at a common parameter \(0<z<1\).
+The resulting ranks are faithful and multiplicative across powers.
+Every homomorphism decreases or preserves their values, with equality for every split inclusion.
+All the idempotents of finite subgroups retain their regular values.
+Yet every \(g-1\) has rank at most \(z\), with equality for the generator of the infinite cyclic group.
+The [review](../audits/reviews/Yin_R_A0611_v1.md#finding) also covers the necessary condition on the augmentations of more general matrix models.
+
+For the ranks of the quotient in C651, [C661](../claims/Yin_C_A0661_v1.md#decision-reviewed-sylow-norm) leaves exactly the tests \(r_1(\sum_{g\in U}g)=1/|U|\) for finite \(p\)-subgroups \(U\) of the quotient.
+They suffice for **all** matrices over finite subgroups of **all** powers.
+The quantitative version controls the discrepancy per row independently of matrix sizes, as checked in [R612](../audits/reviews/Yin_R_A0612_v1.md#finding).
+One still needs to choose ranks satisfying those tests.
+The examples above show why faithfulness and the projective values alone do not ensure them.
+
+## Returning to a single ring
+
+The [diagonal shift in C662](../claims/Yin_C_A0662_v1.md#decision-reviewed-single-ring) retains triangular outputs with arbitrarily many identical diagonal blocks over the original ring.
+A prescribed projective state always extends to a Sylvester rank on the ring.
+The rank condition alone suffices for existence, answering [Hung and Li's two questions](../literature/pdf/HL23--arxiv-v4.pdf#page=9) by [the independent review of the proof](../audits/reviews/Yin_R_A0613_v1.md#finding).
+Thus the lower estimate of C650 on a projective mapping onto an ideal applies to a matrix rank even under stable finiteness of just the first ring.
+To pass from this rank to the specific local dimensions one must still control the substitutions.
+In the determinant direction this shift permits a separate comparison with the ranks of all integral lifts.
+
 ## Next step and decision conditions
 
 For a possible separation, determine whether stable finiteness on every power can survive loss of rank on an element of infinite order.
 The matrix obstruction over the diffuse triangle groups in [MD26b](../audits/literature/MD26b/Yin_U001.md#md26b-u001) involves free subgroups in place of finite subgroups.
 Test the determinant comparison on the base itself, before adding any conjugating elements.
-In parallel, determine how much of the finite subgroup comparison on a quotient extends to elements in the radical of a modular group algebra.
+In parallel, test whether the normalization of the Sylow sums can be recovered by allowing matrices over a larger group with the same stable finiteness problem.
 For a proposed counterexample keep the separate test of evaluation faithfulness in view.
