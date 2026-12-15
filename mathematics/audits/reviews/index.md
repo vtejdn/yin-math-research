@@ -1092,6 +1092,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0482](Yin_R_F0482_v1.md#finding) | Independent additive colors and inverse nodes | [v1](Yin_R_F0482_v1.md) |
 | [Yin_R_F0483](Yin_R_F0483_v1.md#finding) | Comparison from shifted singular laws | [v1](Yin_R_F0483_v1.md) |
 | [Yin_R_F0484](Yin_R_F0484_v1.md#finding) | Perturbation radii at the poles of matrix rational functions | [v1](Yin_R_F0484_v1.md) |
+| [Yin_R_F0485](Yin_R_F0485_v1.md#finding) | Planar averages and inverse pole obstructions | [v1](Yin_R_F0485_v1.md) |
+| [Yin_R_F0486](Yin_R_F0486_v1.md#finding) | Determinant zeros on graphs with one cycle | [v1](Yin_R_F0486_v1.md) |
+| [Yin_R_F0487](Yin_R_F0487_v1.md#finding) | Left inverses from stopping at repeated sites | [v1](Yin_R_F0487_v1.md) |
+| [Yin_R_F0488](Yin_R_F0488_v1.md#finding) | Determinant limits despite singularity on two sites | [v1](Yin_R_F0488_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
