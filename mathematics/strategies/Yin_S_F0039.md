@@ -46,6 +46,10 @@ In the converse direction the [comparison with independent directed entries](../
 The comparison uses the parity of the tree at zero shift.
 At nonzero shifts a traversal can switch sides at the same physical site.
 Thus the comparison does not supply general planar sufficiency.
+For scalar affine combinations the [principal deletion estimate](../claims/Yin_C_F0398_v1.md#deletion) leaves only a logarithmic number of singular values.
+The [derivative bound](../claims/Yin_C_F0398_v1.md#derivatives) treats these at a sufficiently large conditional smoothing scale.
+For atoms, test whether varying a whole incident row can separate the two orientations without a density bound.
+For unrestricted diagonal spikes compare the singular and eigenvalue log tails of the small compression before estimating its integrated negative logarithms.
 
 For a fixed level, [sparse resampling](../claims/Yin_C_F0395_v1.md#proof) and [the inverse block estimate](../claims/Yin_C_F0396_v1.md#statement) give summable failures on the eligible dimensions under fixed laws.
 The proof uses a common bounded part of positive variance in every entry law.
