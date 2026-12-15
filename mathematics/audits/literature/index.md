@@ -418,3 +418,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Cor10 unaudited discovery overview](Cor10/readme.md#unaudited-discovery-overview) | The sufficient criterion in the erratum to Cor07. |
 | [JL20 unaudited discovery overview](JL20/readme.md#unaudited-discovery-overview) | Sylvester ranks on truncated polynomials and related rings. |
 | [Mil24 unaudited discovery overview](Mil24/readme.md#unaudited-discovery-overview) | Connectedness of nonsingular complex varieties and comparison of the algebraic and complex topologies. |
+| [JZS26 unaudited discovery overview](JZS26/readme.md#unaudited-discovery-overview) | Completed group algebras, pro-p approximation ranks and Sylvester domains. |
+| [MS04 unaudited discovery overview](MS04/readme.md#unaudited-discovery-overview) | Non-elementary actions on trees by irreducible lattices in products. |
+| [CDH+23/Yin_U001](CDH+23/Yin_U001.md#cdh+23-u001) and [CDH+23 unaudited discovery overview](CDH+23/readme.md#unaudited-discovery-overview) | Galois bounded sequences, the uniform orbit hypothesis and canonical group unitaries. |
+| [Vou96 unaudited discovery overview](Vou96/readme.md#unaudited-discovery-overview) | A degree-dependent lower bound for absolute logarithmic height. |
+| [Kat16 unaudited discovery overview](Kat16/readme.md#unaudited-discovery-overview) | Fixed vertices and axes for actions on trees without inversions. |
+| [EGNO15 unaudited discovery overview](EGNO15/readme.md#unaudited-discovery-overview) | Composition factors and the Grothendieck group of an abelian length category. |
+| [KM02 unaudited discovery overview](KM02/readme.md#unaudited-discovery-overview) | Finite index of nontrivial finitely generated subgroups in their commensurators inside a free group. |
+| [dlHW14 unaudited discovery overview](dlHW14/readme.md#unaudited-discovery-overview) | Malnormality of free factors. |

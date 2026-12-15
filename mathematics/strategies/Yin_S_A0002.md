@@ -10,13 +10,14 @@ author: Yin
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Establish strong-Atiyah integer matrix-rank permanence across infinite-edge amalgams, HNN extensions (including the scaling HNN test group), and subgroup extensions. |
 | [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Establish division-closure regularity and complete deletion of the local commutation condition across graphs of groups, cyclic edges, HNN extensions, and finite-index extensions. |
 | [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#contract) | Establish strong-Atiyah permanence across finite HNN and amalgamated towers building finitely presented torsion-free groups, including Chiodo's universal finitely presented torsion-free group \(U\). |
+| [Yin_T_A0005_v1](../tasks/Yin_T_A0005_v1.md#contract) | Study vertex localization, regular closure and the sharp rank denominator on groups with bounded torsion acting on products of trees and their finite extensions. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test subgroup descent when permutation models with constant subgroup coefficients are unavailable, and isolate the finite generation argument for intersecting free vertex groups. |
+| priority | Compare induced modules after vertex localization when the subgroup acts on another tree with nontrivial point stabilizers. |
 
 ## Current allocation
 
@@ -266,6 +267,40 @@ For two trees the same argument applies when the group acting on the trees has n
 The [verification](../audits/reviews/Yin_R_A0607_v1.md#finding) includes the passage to locally finite invariant subtrees and the use of the two-tree assembly result.
 A bounded finite stabilizer only for triples of vertices allows infinite two-coordinate stabilizers and does not give the required free action of each free vertex subgroup on the second tree.
 This is the case left for the comparison with nontrivial coefficient rings.
+
+## Multiplication for several vertex localizations
+
+On 15 December 2026 [C664](../claims/Yin_C_A0664_v1.md#decision-reviewed-vertex-products) gave stable flatness of each graph localization and of the formal simultaneous localization when the stabilizers of full tuples have uniformly bounded finite orders.
+For arbitrary trees the tensor kernel for two directions is the second Tor of the two quotients of \(D\) by the respective graph rings.
+For two trees all the positive Tor groups of the rings themselves already vanish.
+Neither assertion establishes multiplication injectivity.
+
+For locally finite trees the stabilizers are commensurated.
+A double coset calculation and conditional expectation identify the two-ring intersection and give injection for products of any number of vertex rings.
+The [review](../audits/reviews/Yin_R_A0615_v1.md#finding) includes the identification of the formal and actual simultaneous rings in this case.
+
+[C666](../claims/Yin_C_A0666_v1.md#decision-reviewed-graph-induction) removes local finiteness.
+In the presentation over a graph ring, the initial vertex spaces embed in the presented module.
+For induction from a subgroup, the initial spaces remain embedded because the different labels at a vertex belong to distinct double cosets.
+This gives faithful flatness for the graph ring of every subgroup and then injectivity for the multiplication by its division closure.
+The second Tor vanishes by applying this to the vertex and edge terms of the other tree.
+[R617](../audits/reviews/Yin_R_A0617_v1.md#finding) verifies the argument including infinite stabilizer indices.
+
+## Comparing supports after localization
+
+[C667](../claims/Yin_C_A0667_v1.md#decision-reviewed-free-supports) and [R618](../audits/reviews/Yin_R_A0618_v1.md#finding) compare the generators attached to free subgroups on the whole tree.
+After extension to the graph ring the induced simple modules split as finite sums of simples.
+A common summand forces commensurability up to conjugacy.
+The Fourier calculation gives a square summable family of intertwiners on the intersection.
+Taking a spectral projection above a positive threshold forces a finite quotient of the entire axis hull by that intersection.
+This step uses freeness of the inducing groups on the chosen tree, and permits arbitrary valence of the ambient tree.
+
+Together with the [common category for several pairs](Yin_S_A0001.md#a-quotient-for-several-pairs-of-trees) this gives the first projective surjection and sharp denominator for every finite overgroup in the two-tree setting with the stated bound.
+For three or more trees, vertex tuple stabilizers can be finite while all the pair stabilizers are infinite.
+For a graph of virtually free groups and one conjugated tree action, the free inducing groups need not act freely on that tree.
+Test whether an induced module from a free subgroup \(L\) still splits when the scalar presentation of the simple has to be replaced by a presentation over the graph ring for the action of \(L\).
+The presentation can have nontrivial stabilizer coefficients at both edges and vertices.
+The cancellation of the off-diagonal traces in [C667 (29)](../claims/Yin_C_A0667_v1.md#orthogonal-complements) must then be checked after stabilizer induction.
 
 ## Decision conditions and contribution
 

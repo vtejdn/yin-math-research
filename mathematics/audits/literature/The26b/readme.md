@@ -28,3 +28,10 @@ Item 00FW identifies part (1) on that page and supplies the [finite residue exte
 
 The official online Tags [00IA](https://stacks.math.columbia.edu/tag/00IA) and [0ASH](https://stacks.math.columbia.edu/tag/0ASH), read on 2 December 2026 without a pinned whole-project revision, supply the [finite-extension valuation interface](Yin_U001.md#finite-extension-valuation).
 Its existence, normalization and inspection limits are separate from the earlier local-normal-domain reading.
+
+### Quotients and left fractions
+
+On 15 December 2026 UTC I retained the sections [Quotients of triangulated categories](../../../literature/pdf/The26b/05RA--20261215.html#05RG) and [Localization in categories](../../../literature/pdf/The26b/04VB--20261215.html#04VD) from the official [05RA](https://stacks.math.columbia.edu/tag/05RA) and [04VB](https://stacks.math.columbia.edu/tag/04VB) pages.
+For [the common kernel calculation](../../../claims/Yin_C_A0669_v1.md#the-quotient-by-the-common-kernel) I used Lemma 13.6.6 and Definition 13.6.7 for the class of denominators, and Lemma 4.27.2 and its preceding construction for the roofs.
+These snapshots have no separate whole-project revision.
+I checked the statements and conventions without auditing the proofs.
