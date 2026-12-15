@@ -1055,6 +1055,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0457](Yin_R_F0457_v1.md#finding) | Simultaneous row and column tests at half the determinant exponent | [v1](Yin_R_F0457_v1.md) |
 | [Yin_R_F0458](Yin_R_F0458_v1.md#finding) | First singular directions for an isolated loss on the ordinary square | [v1](Yin_R_F0458_v1.md) |
 | [Yin_R_F0459](Yin_R_F0459_v1.md#finding) | Brown convergence and the scalar offset for complex Wigner sums | [v1](Yin_R_F0459_v1.md) |
+| [Yin_R_F0460](Yin_R_F0460_v1.md#finding) | Uniform spread with an independent matrix and a fixed residual space | [v1](Yin_R_F0460_v1.md) |
+| [Yin_R_F0461](Yin_R_F0461_v1.md#finding) | Exterior estimates and ordinary sites with an independent deformation | [v1](Yin_R_F0461_v1.md) |
+| [Yin_R_F0462](Yin_R_F0462_v2.md#finding) | Skew phases, the missing spectral terms and the corrected exceptional space | [v1](Yin_R_F0462_v1.md), [v2](Yin_R_F0462_v2.md) |
+| [Yin_R_F0463](Yin_R_F0463_v1.md#finding) | Scalar Hermitization for a bounded matrix plus an independent small-rank perturbation and Wigner noise | [v1](Yin_R_F0463_v1.md) |
+| [Yin_R_F0464](Yin_R_F0464_v1.md#finding) | Independent additive noise with a finite logarithmic moment in the limiting singular law | [v1](Yin_R_F0464_v1.md) |
+| [Yin_R_F0465](Yin_R_F0465_v1.md#finding) | Almost-sure Brown convergence with a nonlinear term independent of the additive color | [v1](Yin_R_F0465_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
