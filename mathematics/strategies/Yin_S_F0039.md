@@ -65,7 +65,11 @@ The [unsmoothed affine probability theorem](../claims/Yin_C_F0403_v1.md#statemen
 Two real-linearly independent coefficients allow a comparison of the two orientations through a third site.
 The row estimate loses the rate when useful changes are rare.
 For almost-sure convergence, test whether a positive area of failed levels forces many independent constraints on the same incident edges.
-For larger pencils the deleted determinant has higher degree, so mixed differences must be controlled beyond the quadratic terms.
+For matrix polynomials and R1, [joint spread of forced solutions](../claims/Yin_C_F0404_v1.md#statement) permits choosing coefficients on disjoint site sets in the [restoration determinant](../claims/Yin_C_F0405_v1.md#statement).
+The [probability criterion](../claims/Yin_C_F0406_v1.md#statement) now needs at most \(q\) singular values per irreducible block of size \(q\).
+[Two real directions at a single site](../claims/Yin_C_F0406_v1.md#star) suffice for the probability and mean limits, including purely atomic inputs.
+To remove the last covariance condition, test simultaneous restorations on pairs of sites.
+The two ordered matrix products then occur in separate blocks, even on real supports.
 
 For a fixed level, [sparse resampling](../claims/Yin_C_F0395_v1.md#proof) and [the inverse block estimate](../claims/Yin_C_F0396_v1.md#statement) give summable failures on the eligible dimensions under fixed laws.
 The proof uses a common bounded part of positive variance in every entry law.
