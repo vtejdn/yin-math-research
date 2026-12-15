@@ -12,7 +12,7 @@ The linked source records retain the inspected editions, passages and limits; bi
 
 ## The Affine Formula and Its Dyson Proof
 
-Locators: [introduction](paper/sections/introduction.tex), `thm:main`; [Dyson preliminaries](paper/sections/dyson.tex), `eq:primitive` and `subsec:gap-tools`.
+Locators: [introduction](hexagon/sections/introduction.tex), `thm:main`; [Dyson preliminaries](hexagon/sections/dyson.tex), `eq:primitive` and `subsec:gap-tools`.
 
 The HLN07 comparison concerns resolvent integration and finite logarithmic determinants with a covariance correction, not a minimum over arbitrary positive matrix trials.
 The [HLN07 statement and hypothesis reading](../../../audits/literature/HLN07/Yin_U001.md#published-layout-statement-and-hypotheses) preserves the published information-plus-noise assumptions and the uninspected Appendix C proof separately from the earlier arXiv locator.
@@ -32,7 +32,7 @@ A logarithmic small-spectral-mass estimate must not be presented as a spectral g
 
 ## Strict Hilbert–Schmidt Domains and Quadratic Comparisons
 
-Locators: [introduction](paper/sections/introduction.tex), `prop:hs-formula`; [Hilbert–Schmidt section](paper/sections/imaginary-hs.tex), `lem:hs-coordinates`, `prop:hs-comparison`, `lem:hs-global` and `rem:hs-objectives`; [comparison appendix](paper/sections/comparison-appendix.tex), `app:comparison`.
+Locators: [introduction](hexagon/sections/introduction.tex), `prop:hs-formula`; [Hilbert–Schmidt section](hexagon/sections/imaginary-hs.tex), `lem:hs-coordinates`, `prop:hs-comparison`, `lem:hs-global` and `rem:hs-objectives`; [comparison appendix](hexagon/sections/comparison-appendix.tex), `app:comparison`.
 
 Selected public searches on semicircular determinants, positive fixed-point equations, quadratic majorants and variational matrix inequalities did not yield verified external statements matching the full strict-domain formula, its special quadratic-energy order or the global logarithmic-determinant bound.
 General positive-cone uniqueness, geometric convexity and block elimination are contextual mechanisms, not substitutes for the complete local arguments.
@@ -49,7 +49,7 @@ No inspection of the WY63 original or nonzero-covariance extension follows from 
 
 ## Ordered Minima and Maxima
 
-Locators: [ordered min–max section](paper/sections/ordered-minmax.tex), `prop:minmax-scalar`, `prop:minmax-isotropic`, `rem:minmax-domains`, `thm:minmax-matrix` and `rem:minmax-square-completion`.
+Locators: [ordered min–max section](hexagon/sections/ordered-minmax.tex), `prop:minmax-scalar`, `prop:minmax-isotropic`, `rem:minmax-domains`, `thm:minmax-matrix` and `rem:minmax-square-completion`.
 
 The source matches for Biane's scalar boundary coordinate, the branch-restricted BCG25 formula, Belinschi's inner subordination equation and the reduced-Hessian or quadratic-conjugacy mechanisms are recorded in the [citation map](citation.md).
 None of the checked source statements was identified with the complete matrix ordered formula, including its strict Hilbert–Schmidt positivity hypothesis, boundary maximizers and attainment assertions.
@@ -62,7 +62,7 @@ Its self-contained argument does not need this extra citation merely to explain 
 
 ## Brown Atoms and Regularized Density
 
-Locators: [spectral section](paper/sections/spectral.tex), `prop:brown-atoms`, `eq:brown-kernel-limit` and `prop:brown-optimizer-density`.
+Locators: [spectral section](hexagon/sections/spectral.tex), `prop:brown-atoms`, `eq:brown-kernel-limit` and `prop:brown-optimizer-density`.
 
 The selected search did not identify an exact checked counterpart for the whole arbitrary-coefficient atom-location proposition or for the precise matrix-regularizer and inverse-Hessian density identity.
 These are bounded search findings, not originality claims.
@@ -74,7 +74,7 @@ A further citation would require matching the particular statement and operator 
 
 ## Spectral Criteria and Random-Matrix Motivation
 
-Locators: [spectral section](paper/sections/spectral.tex), `prop:brown-stable-resolvent`, `rem:brown-variance-profile` and `cor:brown-contour-mass`.
+Locators: [spectral section](hexagon/sections/spectral.tex), `prop:brown-stable-resolvent`, `rem:brown-variance-profile` and `cor:brown-contour-mass`.
 
 AK24 is an uncited random-matrix motivation for comparing a spectral criterion with limiting Brown support and pseudospectra.
 Its [selected statement reading](../../../audits/literature/AK24/readme.md) retains the independent-entry and diagonal-deformation setting, profile assumptions and consecutive-limit scope.

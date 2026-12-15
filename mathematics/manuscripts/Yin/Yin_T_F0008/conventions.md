@@ -80,7 +80,8 @@ This selection changes no fixed mathematical Claim, review, Role or completed Ta
 ### Brown Application Selection and Placement
 
 The following writing choices retain the exact source scopes and do not themselves establish independent review.
-Record open manuscript problems in the [mathematical problem list](paper/review.md) and build results in the [document README](paper/readme.md#latest-build).
+Record open problems for the Hexagon manuscript in its [mathematical problem list](hexagon/review.md) and build results in its [document README](hexagon/readme.md#latest-build).
+Keep `hexagon/main.pdf` eligible for Git tracking through the Hexagon document's `.gitignore`.
 
 | Planned subsection | Content and exposition | Responsible material and exact scope |
 | --- | --- | --- |

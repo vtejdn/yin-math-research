@@ -5,13 +5,14 @@ author: Yin
 # Yin_T_F0008: Affine Semicircular Determinant Manuscript
 
 Primary goal: [Yin_T_F0008](../../../tasks/Yin_T_F0008_v1.md#yin_t_f0008).
-Current manuscript: **A variational formula for affine semicircular determinants**, [TeX entry](paper/main.tex), [build and writing record](paper/readme.md).
-Generated PDF output belongs at `paper/main.pdf`; Git tracks it as permitted by the document `.gitignore`.
-The [build record](paper/readme.md#latest-build) states the build status.
+The Hexagon manuscript, **A variational formula for affine semicircular determinants**, has its [TeX entry](hexagon/main.tex) and [build and writing record](hexagon/readme.md) in `hexagon/`.
+The document-local `.gitignore` keeps its generated `hexagon/main.pdf` tracked in Git.
+The [build record](hexagon/readme.md#latest-build) states the build status.
+The [new paper directory](paper/readme.md) is reserved for the next manuscript.
 Actual external citation uses and their source-evidence links are recorded in [citation.md](citation.md).
 
 The [Hexagon submission choices](conventions.md#hexagon-submission-choices) record the selected classifications, CC0 1.0 Universal license, and Yin's declarations about generation using OpenAI Astra and human checking and understanding.
-These platform-specific declarations are separate from the concise, framework-level [ACME disclosure](paper/sections/introduction.tex#L261-L267) at the end of the introduction.
+These platform-specific declarations are separate from the concise, framework-level [ACME disclosure](hexagon/sections/introduction.tex#L261-L267) at the end of the introduction.
 
 The [contextual literature findings](literature-seek.md) retain the selective search scope, bounded findings and useful uncited leads beyond the indispensable proof inputs.
 The current manuscript develops Yin's authorized substantive comparisons at the corresponding definitions, proofs and nearby remarks; its bibliography uses the canonical source entries.
@@ -43,7 +44,7 @@ The [manuscript section plan](conventions.md#expanded-manuscript-selection) has 
 Yin_C_F0126/Yin_C_F0127 remain central, with Yin_C_F0121 the secondary positive-pencil result.
 
 The [selected Brown subsections and appendix placement](conventions.md#brown-application-plan) give the writing order, hypotheses and proof sources.
-The [spectral applications](paper/sections/spectral.tex) and the [comparison appendix](paper/sections/comparison-appendix.tex) contain the arguments.
+The [spectral applications](hexagon/sections/spectral.tex) and the [comparison appendix](hexagon/sections/comparison-appendix.tex) contain the arguments.
 
 | Fixed argument | Implemented use |
 | --- | --- |
@@ -73,8 +74,8 @@ Repository IDs are confined to these records and source comments; reader-facing 
 | Introduction: `cor:brown-capacity`, `prop:brown-radial`; Section 7: their proofs, `prop:brown-atoms`, `prop:brown-radial-details`, `prop:brown-stable-resolvent`, `cor:brown-contour-mass`, `lem:brown-matrix-regularizer`, `prop:brown-optimizer-density` | [C_F0169](../../../claims/Yin_C_F0169_v1.md), [C_F0170_v2](../../../claims/Yin_C_F0170_v2.md#statement), [C_F0171_v2](../../../claims/Yin_C_F0171_v2.md#statement), [C_F0172](../../../claims/Yin_C_F0172_v1.md) (preserving [C_F0170_v1](../../../claims/Yin_C_F0170_v1.md) and [C_F0171_v1](../../../claims/Yin_C_F0171_v1.md)) | [Isolated C_F0170_v2 review](../../../audits/reviews/Yin_R_F0392_v3.md#c-f0170-v2-finding) and [isolated C_F0171_v2 review](../../../audits/reviews/Yin_R_F0392_v3.md#c-f0171-v2-finding) (2026-12-11), and [project self-review for C_F0169/C_F0172](../../../audits/reviews/Yin_R_F0177_v1.md). AK20 supplies a related-work comparison under stronger flatness hypotheses. |
 | Section 7.3: `ex:brown-circular-coefficients` and the following cumulant explanation; brief mention in Introduction 1.4 | [C_F0173: complete coefficient and cumulant argument](../../../claims/Yin_C_F0173_v1.md#circular-example-statement); [DG24, Theorem 2.9 and Definition 2.10](../../../audits/literature/DG24/Yin_U001.md#dg24-u001) supplies the operator-valued circular terminology. | [Original independent coefficient/cumulant finding](../../../audits/reviews/Yin_R_F0130_v1.md#circular-example-independent-review) covers the example, complete local cumulant proof, source use and hypothesis interface. The Brown and spectral proofs retain their existing local inputs. |
 
-The [open manuscript problems](paper/review.md) concern the paper itself.
-The [document README](paper/readme.md) gives the source files and build instructions.
+The [open manuscript problems](hexagon/review.md) concern the Hexagon manuscript.
+The [document README](hexagon/readme.md) gives the source files and build instructions.
 
 The current [introduction organization](conventions.md#intro-result-organization) presents the Hilbert--Schmidt formula, positive-pencil theorem, capacity corollary and proposition on the radial Brown measure as explicit results in Subsections 1.3--1.4.
 Their proofs remain in Sections 4, 5 and 7.
@@ -88,5 +89,5 @@ The earlier mathematical inputs remain locally available.
 Public AK20 and Bia97 were acquired and statement-checked for precise related-work attribution; see their [AK20](../../../audits/literature/AK20/readme.md) and [Bia97](../../../audits/literature/Bia97/readme.md) reading records.
 No substantial source prose was reused.
 
-The current source tree contains seven included sections and one comparison appendix; its generated output location is `paper/main.pdf`.
-The [latest build record](paper/readme.md#latest-build) describes the last recorded compilation; it predates the current source edits.
+The Hexagon source tree contains seven included sections and one comparison appendix.
+The [latest build record](hexagon/readme.md#latest-build) describes the last recorded compilation, which predates the current source edits.
