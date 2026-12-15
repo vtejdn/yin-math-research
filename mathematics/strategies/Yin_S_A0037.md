@@ -8,6 +8,7 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
+| [Yin_T_A0008_v1](../tasks/Yin_T_A0008_v1.md#contract) | Settle direct-product permanence \(D(G)\Longleftrightarrow D^\infty(G)\) and single-group modular stable finiteness and \(p\)-adic rational evaluation faithfulness (Branch 1 of the intrinsic characterization contract). |
 | [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Determine whether the integral determinant bound on a single group \(G\) transfers to all finite direct powers \(G^b\) and mixed direct products, and characterize injectivity of the \(p\)-adic-to-analytic rational evaluation homomorphism. |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Test whether integral rank and determinant bounds on a torsion-free group persist on finite direct powers and force positive-characteristic matrix stable finiteness on \(G\) itself. |
 | [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#contract) | Decide direct-power determinant and rank stability on finitely presented torsion-free groups where positive-characteristic one-sided inverse lifts would obstruct direct-power closure. |
