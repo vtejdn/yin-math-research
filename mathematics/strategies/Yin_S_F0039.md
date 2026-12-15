@@ -31,14 +31,20 @@ A new general fixed-level hypothesis must address concentration near singular co
 For fixed laws the [trace ranks](../claims/Yin_C_F0394_v2.md#rank) separate the moving classes when the denominator is invertible at zero.
 This gives [almost-sure weak convergence](../claims/Yin_C_F0394_v2.md#statement) along every exact size and the ordinary local potential limits for matrix polynomials and R1.
 The remaining level-independent constant is a finite combination of fixed determinant errors.
-The [all-size fixed-level theorem](../claims/Yin_C_F0385_v17.md#statement) now removes that constant.
-Apply the same theorem to both pencils in the affiliated Schur identity, including when the denominator at zero is singular.
-For an obstructed denominator compare exact even sizes to regularized evaluations in every dimension.
+The [all-size fixed-level theorem](../claims/Yin_C_F0385_v17.md#statement) removes that constant.
+The [affiliated Schur identity](../claims/Yin_C_F0394_v3.md#proof) now gives the R2 and R3 limits on the exact dimensions.
+A [slow deterministic regularization](../claims/Yin_C_F0394_v3.md#regularized) works also at odd singular sizes.
+The [linear middle bound](../claims/Yin_C_F0187_v32.md#statement) suffices for arbitrary finite logarithmic powers.
+For positive powers, compare the largest cofactor with the top-degree determinant coefficients on two newly drawn sites.
+
 For triangular arrays, isolate where the proof needs a common supported entry law after conditioning on a principal part.
 A typical-level estimate without summability could still supply a probability conclusion.
 Use the [tail and kernel estimates](../claims/Yin_C_F0393_v1.md#statement) at their precise weak-limit hypotheses.
+In the converse direction the [comparison with independent directed entries](../claims/Yin_C_F0397_v1.md#proof) gives necessity for products of complex linear forms.
+The comparison uses the parity of the tree at zero shift.
+At nonzero shifts a traversal can switch sides at the same physical site.
+Thus the comparison does not supply general planar sufficiency.
 
 For a fixed level, [sparse resampling](../claims/Yin_C_F0395_v1.md#proof) and [the inverse block estimate](../claims/Yin_C_F0396_v1.md#statement) give summable failures on the eligible dimensions under fixed laws.
 The proof uses a common bounded part of positive variance in every entry law.
 Triangular arrays can lose that property while meeting every fixed Lindeberg cutoff.
-For stronger test functions, inspect the intermediate singular values using the retained-row kernel, then compare the highest determinant coefficients to all the cofactors of the final Schur block.
