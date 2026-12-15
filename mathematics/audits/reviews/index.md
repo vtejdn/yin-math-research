@@ -1019,6 +1019,14 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0438](Yin_R_F0438_v1.md#finding) | Reduction of coordinate exceptions over many spectral regions | [v1](Yin_R_F0438_v1.md) |
 | [Yin_R_F0439](Yin_R_F0439_v1.md#finding) | A growing list of Schur columns and row tests at the retained scale | [v1](Yin_R_F0439_v1.md) |
 | [Yin_R_F0440](Yin_R_F0440_v1.md#finding) | The whole singular logarithm tail from index two on the plane | [v1](Yin_R_F0440_v1.md) |
+| [Yin_R_F0441](Yin_R_F0441_v1.md#finding) | Two orientations of the external changes on a central cube | [v1](Yin_R_F0441_v1.md) |
+| [Yin_R_F0442](Yin_R_F0442_v1.md#finding) | Star changes on a positive fraction of rows with labeled comparisons | [v1](Yin_R_F0442_v1.md) |
+| [Yin_R_F0443](Yin_R_F0443_v1.md#finding) | Joint visibility with finitely supported forcing outside the reserved rows | [v1](Yin_R_F0443_v1.md) |
+| [Yin_R_F0444](Yin_R_F0444_v1.md#finding) | A two-site deletion test on the actual changed labels of a cube | [v1](Yin_R_F0444_v1.md) |
+| [Yin_R_F0445](Yin_R_F0445_v1.md#finding) | Variance-weighted candidates, uniform phase tests and deterministic minimizers | [v1](Yin_R_F0445_v1.md) |
+| [Yin_R_F0446](Yin_R_F0446_v1.md#finding) | Preserving marked positions on all corners of a cube | [v1](Yin_R_F0446_v1.md) |
+| [Yin_R_F0447](Yin_R_F0447_v1.md#finding) | Excluding a deterministic skew phase on compact annuli | [v1](Yin_R_F0447_v1.md) |
+| [Yin_R_F0448](Yin_R_F0448_v1.md#finding) | Choosing a deterministic disk witnessing a first singular loss | [v1](Yin_R_F0448_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

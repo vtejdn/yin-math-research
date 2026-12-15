@@ -409,6 +409,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Far09 unaudited discovery overview](Far09/readme.md#unaudited-discovery-overview) | Valuations in a binomial row and an exponential least common multiple bound. |
 | [Han04 unaudited discovery overview](Han04/readme.md#unaudited-discovery-overview) | Krein–Milman theorem and extreme points of a nonempty compact convex set. |
 | [AP17/Yin_U001](AP17/Yin_U001.md#ap17-u001) and [AP17 unaudited discovery overview](AP17/readme.md#unaudited-discovery-overview) | Group and algebra embeddings, tensor separation and the third summand in equation (3) of Claim 7.5. |
+| [GT10 unaudited discovery overview](GT10/readme.md#unaudited-discovery-overview) | Linear equations in primes and the Gowers–Cauchy–Schwarz inequality on finite products. |
 | [GT12b unaudited discovery overview](GT12b/readme.md#unaudited-discovery-overview) | Finite linear groups, trace deviation and quasisimple character ratios. |
 | [DHP20 unaudited discovery overview](DHP20/readme.md#unaudited-discovery-overview) | Maximal character ratios of nonalternating quasisimple groups and minimum support. |
 | [EHST08/Yin_U001](EHST08/Yin_U001.md#ehst08-u001) and [EHST08 unaudited discovery overview](EHST08/readme.md#unaudited-discovery-overview) | Algebraic and metric ultraproducts, support size and normal generation. |
