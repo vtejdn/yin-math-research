@@ -53,7 +53,9 @@ For large diagonals the [offset formula](../claims/Yin_C_F0398_v2.md#statement) 
 Without these conditions one must control the last logarithmically many values, including when a single direction accounts for the large diagonal terms.
 For several channels the [common compression](../claims/Yin_C_F0399_v1.md#statement) works for every strict block.
 The [mixed derivative bound](../claims/Yin_C_F0400_v1.md#statement) controls its smallest singular value at a prescribed level when planar variation is available at sufficiently many neighbors of each site.
-Test the determinant of the entire compressed realization before integrating over the level.
+The [integrated criterion for matrix polynomials and R1](../claims/Yin_C_F0394_v4.md#statement) uses one characteristic polynomial for all compressed blocks.
+This also gives [slow deterministic regularization](../claims/Yin_C_F0394_v4.md#regularized) under the stated moment and edge assumptions.
+The remaining planar test for arbitrary atoms concerns the bottom logarithmically many singular values of the output.
 At a single level, look for a condition on individual columns that excludes concentration on the exceptional sites, since sparse arrays can contain isolated vertices.
 
 For a fixed level, [sparse resampling](../claims/Yin_C_F0395_v1.md#proof) and [the inverse block estimate](../claims/Yin_C_F0396_v1.md#statement) give summable failures on the eligible dimensions under fixed laws.

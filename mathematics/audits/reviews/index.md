@@ -937,7 +937,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0395](Yin_R_F0395_v2.md#finding) | Fixed-law parity, moment and almost-sure limits for affine and scalar Wigner determinants | [v1](Yin_R_F0395_v1.md), [v2](Yin_R_F0395_v2.md) |
 | [Yin_R_F0396](Yin_R_F0396_v1.md#finding) | Isolated stars, diagonal spikes and Gaussian skew determinants | [v1](Yin_R_F0396_v1.md) |
 | [Yin_R_F0397](Yin_R_F0397_v1.md#power-tests) | Sharp power tests and finite local norms of logarithmic potentials | [v1](Yin_R_F0397_v1.md) |
-| [Yin_R_F0398](Yin_R_F0398_v3.md#finding) | Brown limits for exact and regularized fixed affine realizations | [v1](Yin_R_F0398_v1.md), [v2](Yin_R_F0398_v2.md), [v3](Yin_R_F0398_v3.md) |
+| [Yin_R_F0398](Yin_R_F0398_v4.md#finding) | Brown limits for fixed Wigner laws and a planar criterion for Lindeberg arrays | [v1](Yin_R_F0398_v1.md), [v2](Yin_R_F0398_v2.md), [v3](Yin_R_F0398_v3.md), [v4](Yin_R_F0398_v4.md) |
 | [Yin_R_F0399](Yin_R_F0399_v1.md#finding) | Polynomial frequencies for solutions of reflected random block systems | [v1](Yin_R_F0399_v1.md) |
 | [Yin_R_F0400](Yin_R_F0400_v1.md#finding) | Small intervals for linear combinations of inverse Wigner blocks | [v1](Yin_R_F0400_v1.md) |
 | [Yin_R_F0401](Yin_R_F0401_v1.md#finding) | Lindeberg necessity for products and equivalence for cyclic and real powers | [v1](Yin_R_F0401_v1.md) |
