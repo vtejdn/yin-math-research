@@ -16,7 +16,7 @@ author: Yin
 | --- | --- |
 | parent | [Graph-of-groups permanence, cyclic amalgamation, and scaling HNN localization](Yin_S_A0002.md#route) |
 | disposition | active |
-| priority | Extend the finite-index argument from two commensurability classes with trivial opposite intersections to graphs with free vertex stabilizers. |
+| priority | Extend the simultaneous localization argument to infinite commensurators of finitely generated free subgroups, with finite extensions of graphs of free groups as the main test. |
 
 ## Current allocation
 
@@ -130,6 +130,28 @@ Require any general descent to work with infinitely generated intermediate kerne
 For a distinct mechanism test, the retained [Promislow pair](../ledger/Yin_L_A0003_v1.md#retained-candidate-beyond-the-ambient-cyclic-quotient-test) has no nonzero ambient homomorphism to \(\mathbb Z\), so the successful cyclic reduction cannot be repeated directly.
 Its torsion-free virtually abelian status is already known; investigating its rational norm equation would test an additional invariant, not new group coverage.
 Do not repeat the completed crossed-product comparison or expand more cyclic examples unless a concrete new use requires them.
+
+## Localization at many free subgroups
+
+On 15 December 2026 the [restriction theorem of C655](../claims/Yin_C_A0655_v1.md#decision-reviewed-simple-restrictions) gave one inducing subgroup \(L\) for each simple torsion module over a free group.
+Every restriction of the inducing module to an infinite-index subgroup of \(L\) embeds in a vector space over the corresponding division ring.
+This rules out contributions of all double cosets except those identifying commensurable supports, by [C656](../claims/Yin_C_A0656_v1.md#which-double-cosets-can-contribute).
+When the necessary commensurators have the stated finiteness property, the maps in each class split after passing to a finite-index free subgroup and averaging.
+The [variant for the cyclic classes](../claims/Yin_C_A0656_v1.md#classes-of-cyclic-subgroups) handles the indicated virtually free abelian stabilizers.
+[R605](../audits/reviews/Yin_R_A0605_v1.md#finding) and [R606](../audits/reviews/Yin_R_A0606_v1.md#finding) cover the restriction and the formal localization separately.
+
+The resulting [finite-extension theorem](../claims/Yin_C_A0657_v1.md#decision-reviewed-graph-extensions) applies to a graph of virtually free groups with the stated tests made entirely in the original group.
+The finite-index subgroup need not be normal.
+The overgroup need not act on the graph or preserve its vertex classes.
+The projective comparison reaches the actual division closure even if the intermediate formal ring has no known embedding.
+In the torsion-free case integrality then follows from the trace theorem for projectives over the ordinary group algebra.
+The [independent review](../audits/reviews/Yin_R_A0607_v1.md#finding) includes the step from formal to actual rings.
+
+For an infinite commensurator first examine the endomorphisms of a module induced from the same support \(L\).
+The finite average in [the proof of C656](../claims/Yin_C_A0656_v1.md#splitting-the-maps-supported-on-commensurable-subgroups) is unavailable as soon as the finite list of contributing cosets generates an infinite extension of \(L\).
+Test whether the corresponding modules generate an abelian subcategory of perfect modules, with full inclusion on ordinary homomorphisms.
+In particular analyze when the stabilizer of an inducing module acts on a tree with finite vertex stabilizers after dividing by a common normal subgroup.
+The basic obstruction already occurs for a direct product of two nonabelian free groups, whose trace conclusion is known separately.
 
 ## Decision conditions and contribution
 

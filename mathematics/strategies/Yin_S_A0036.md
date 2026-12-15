@@ -63,3 +63,13 @@ The [geometric argument of C640](../claims/Yin_C_A0640_v1.md#finite-subgroup-ind
   First rule out quotients with a torsion-free elementary amenable image of the kernel retaining the smaller finite-subgroup denominator, by [C639](../claims/Yin_C_A0639_v1.md#finite-extensions).
   If all available quotients lose this information, test whether the supporting simple module extends from a projective complex group-ring class.
 * Keep the passage from algebraic to complex scalars in [S24](Yin_S_A0024.md#route) and [S27](Yin_S_A0027.md#mechanism) tied to the actual determinant-class hypotheses.
+
+## What the comparison of supports gives
+
+The [new route through S1](Yin_S_A0001.md#localization-at-many-free-subgroups) yields [surjectivity on projective classes](../claims/Yin_C_A0657_v1.md#rings-and-rank-denominators) without assuming preservation of the vertex classes.
+For bounded torsion one must still impose ordinary assembly in the general graph theorem to use the stated finite-subgroup induction.
+In all three [geometric cases](../claims/Yin_C_A0657_v1.md#geometric-consequences) assembly follows from C640, giving the center-valued assertion as well.
+The [independent review](../audits/reviews/Yin_R_A0607_v1.md#finding) checks exactly these alternatives.
+The three-tree case resolves the first test above when the stabilizers of pairs are uniformly bounded and finite.
+For a bound only on triples the vertex coefficient system can itself involve a product of two free groups.
+First test whether enough simple module information survives the passage from the complex numbers to these coefficient rings.

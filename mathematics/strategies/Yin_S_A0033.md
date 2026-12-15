@@ -76,3 +76,11 @@ A construction allowing independent approximations for different surviving lines
 For the opposite direction, extend the restrictions on relator values beyond solvability, keeping arbitrary normalized Hilbert–Schmidt errors and the actual regular trace in view.
 If the incidence test fails for all hyperlinear targets, continue the independent determinant comparisons in [S34](Yin_S_A0034.md#route) and [S22](Yin_S_A0022.md#route).
 Keep the stable-finiteness test in [S37](Yin_S_A0037.md#route) on the original group before adding the stable letters.
+
+## Every nontrivial image of selected affine examples
+
+The [connected constructions in C653](../claims/Yin_C_A0653_v1.md#decision-reviewed-affine-images) answer the question of simultaneous line detection for these examples in the following sense.
+A single surviving line in any image already forces a strict deficit.
+The finite power obstruction from [S40](Yin_S_A0040.md#an-explicit-comparison-for-incidence-groups) applies even before adjoining the stable letters.
+A nontrivial hyperlinear image of either example would refute the implication in A0007.
+For the opposite direction, a restriction to finite subgroups of the unitary groups at the approximating coordinates would still require removing that restriction.

@@ -78,3 +78,18 @@ On p. 18 the stable letters identify \(K_v\times\langle x\rangle\) with \(K_*\ti
 Only the injective local maps and the modular identity above are needed for the [two-corner comparison](../../../claims/Yin_C_A0464_v1.md#statement).
 This comparison is a project deduction.
 It does not require the scalar counterexample.
+
+### Projective and character arguments
+
+On 15 December 2026 UTC we also consulted [Propositions 2.2–2.4, pp. 3–5](../../../literature/pdf/JZ26.pdf#page=3), [Corollary 3.7, p. 15](../../../literature/pdf/JZ26.pdf#page=15) and [the proof of Lemma 3.8, p. 17](../../../literature/pdf/JZ26.pdf#page=17) for the attributions in the rank and defect arguments.
+A surjective endomorphism of a finitely generated projective has a right inverse and can be extended by the identity on a complement in a finite free module.
+A nonzero kernel then violates stable finiteness.
+The reduction to multiplication matrices for a finite field extension and the use of faithful Sylvester ranks occur in Propositions 2.3–2.4.
+The original left module surjection with at most one column per point and the decomposition by the \(R_\chi\) on the elementary abelian group are used for comparison.
+The [disjoint placements](../../../claims/Yin_C_A0652_v1.md#the-extra-coordinate) and the precise defect ideal are proved separately.
+
+The heading of [item 3.4, p. 11](../../../literature/pdf/JZ26.pdf#page=11) and that of [item 3.5, p. 13](../../../literature/pdf/JZ26.pdf#page=13) both say Lemma.
+The references in the proof of [Theorem 3.6, p. 14](../../../literature/pdf/JZ26.pdf#page=14) call them propositions.
+The polynomial sums and interpolation used in that proof identify the same two statements.
+We used the labels in the original headings for [C653](../../../claims/Yin_C_A0653_v1.md#statement).
+This discrepancy does not change the hypotheses.

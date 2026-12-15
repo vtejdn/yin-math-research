@@ -97,3 +97,7 @@ In [S33](Yin_S_A0033.md#quotients-and-the-scalar-pair) the unresolved question c
 Test the order on projective classes of all direct powers at once.
 A state selecting only the augmentation of each group algebra does not see the rank loss.
 The first issue is to obtain a state detecting a nontrivial finite subgroup and retaining that detection in the passage to many coordinates.
+
+The [test in S40](Yin_S_A0040.md#inputs-and-obstruction) now has the bound for a projective generating the augmentation ideal and multiplicativity across all powers by [C650](../claims/Yin_C_A0650_v1.md#decision-reviewed-tensor-ranks).
+The restriction to a possible quotient and the finite subgroup comparison are being tested there.
+The single-group and mixed product implications above still require separate arguments.

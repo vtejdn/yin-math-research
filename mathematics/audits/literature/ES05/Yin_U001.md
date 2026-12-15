@@ -37,3 +37,21 @@ The first condition for the zero column should read \(y\notin V_m^0\).
 The next condition \(y\in V_m^0\) selects the column defined by the local model on the good vertices, with zero elsewhere outside that column's indicated ball.
 As printed the two prescriptions overlap even for the identity operator.
 The permutation proof of the required bound in [C451](../../../claims/Yin_C_A0451_v1.md#statement) does not depend on that formula.
+
+## Normal generation in the metric quotient
+
+For the attribution in [EHST08](../EHST08/Yin_U001.md#ehst08-u001), on 15 December 2026 UTC we inspected [Definition 2.2 and Proposition 2.3, pp. 6–8 of arXiv v2](../../../literature/pdf/ES05.pdf#page=6).
+Here one kills permutations whose proportions of moved points tend to zero.
+Item 5 states simplicity of the resulting metric quotient.
+This does not by itself settle normal generation in the algebraic ultraproduct.
+
+On [p. 8](../../../literature/pdf/ES05.pdf#page=8) the finite Lemma 2.5 assumes an orbit of length two.
+In its first case the proof asks for an element moving exactly \(n-T\) points, where \(T\) is the support size of the given permutation.
+For \(n=5\) and \((12)(34)\) the hypotheses hold and \(n-T=1\), which is impossible.
+Also \(T\ge n/2\) alone does not imply the orbit bound of Lemma 2.4.
+For \(n=12\) and four disjoint transpositions, there are eight orbits and \(n-2r=-4\).
+The representative chosen at the end of the proof of Proposition 2.3(5) controls relative support but does not state the orbit condition of Lemma 2.5.
+For the metric quotient one can impose parity and a two-cycle by changing boundedly many points at large degrees.
+This observation does not fix the preceding finite argument.
+We draw no conclusion against simplicity from these proof issues.
+The separate determinant input in Section 6 uses none of these finite generation estimates.

@@ -256,6 +256,17 @@ At a cyclic arithmetic subgroup, separate this support question from rationality
 State separately whether the target is exact Tor vanishing or only vanishing of its von Neumann dimension, and verify which conclusion would imply the required rank property.
 Screen proposed examples against locally indicable, class \(\mathcal C\), virtually special and other applicable published cases.
 
+## Finite extensions without preservation of the action
+
+The [graph criterion in S1](Yin_S_A0001.md#localization-at-many-free-subgroups) now works with all conjugates of all the vertex denominator lists.
+The [geometric cases of C657](../claims/Yin_C_A0657_v1.md#geometric-consequences) use bounded finite stabilizers of pairs of vertices.
+The ambient trees may have infinite valence.
+In three directions any two of the trees suffice for the stabilizer bound needed in each local calculation, and the bound is required for every pair.
+For two trees the same argument applies when the group acting on the trees has no subgroup isomorphic to \(\mathbb Z^2\), or under the stated exclusion of a cocompact action on a product of two leafless subtrees with branching.
+The [verification](../audits/reviews/Yin_R_A0607_v1.md#finding) includes the passage to locally finite invariant subtrees and the use of the two-tree assembly result.
+A bounded finite stabilizer only for triples of vertices allows infinite two-coordinate stabilizers and does not give the required free action of each free vertex subgroup on the second tree.
+This is the case left for the comparison with nontrivial coefficient rings.
+
 ## Decision conditions and contribution
 
 Continue when a verifiable condition on the edge embeddings removes the identified obstruction.
