@@ -89,3 +89,11 @@ In particular \(D(G)\) suffices for all the primewise implications if the inters
 The [incidence image criterion](../claims/Yin_C_A0644_v1.md#decision-reviewed-common-lines) forces failure of evaluation faithfulness and the determinant bound together under its strict inequality.
 It leaves stable finiteness of the initial group undecided.
 For an arbitrary torsion-free amenable group, test whether the same exclusion of denominators on its integral group ring already requires the positive-characteristic domain property or whether the integral logarithm itself rules out the problematic denominators.
+
+## Direct powers before the finite attachments
+
+The [scalar witnesses in C648](../claims/Yin_C_A0648_v1.md#decision-reviewed-all-nontrivial-images) persist in every nontrivial image after the finite attachments.
+In [S33](Yin_S_A0033.md#quotients-and-the-scalar-pair) the unresolved question concerns the initial group, where the conjugators used to place the projectives in a common summand are unavailable.
+Test the order on projective classes of all direct powers at once.
+A state selecting only the augmentation of each group algebra does not see the rank loss.
+The first issue is to obtain a state detecting a nontrivial finite subgroup and retaining that detection in the passage to many coordinates.

@@ -58,6 +58,15 @@ Neither an HNN extension nor a regular wreath product is needed to test the nega
   The occurrences of \(u^2v\) mark the ends in every concatenation since \(\ell\ge3\).
   Thus the permutation products are distinct, as required for the regular norm calculation in C645.
 
+## Quotients and the scalar pair
+
+On 15 December 2026 [C648](../claims/Yin_C_A0648_v1.md#decision-reviewed-all-nontrivial-images) replaced the stable letters used for the character changes by finite simple attachments and an independent elementary abelian group.
+For each realizable strict pattern, a nontrivial hyperlinear image of the resulting presentation is equivalent to realization of that pattern in a hyperlinear image of \(N\).
+The same scalar pair and the negative determinant survive every nontrivial image of the larger group, by [R599](../audits/reviews/Yin_R_A0599_v1.md#finding).
+Thus even a construction detecting the lines one at a time would produce a positive-characteristic scalar counterexample on a hyperlinear group if their product satisfied the strict condition.
+The [general test in S38](Yin_S_A0038.md#current-question) uses different finite groups to cover arbitrary negative certificates.
+Here the finite vertex groups also allow a direct test of the regular values of projective classes before any enlargement.
+
 ## Next step and decision conditions
 
 Examine whether the common collapsed weight persists under a homomorphism to a group with an abelian intersection of kernels of maps to sofic groups.

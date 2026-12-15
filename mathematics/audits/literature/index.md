@@ -392,3 +392,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [FNT20 unaudited discovery overview](FNT20/readme.md#unaudited-discovery-overview) | Infinite exponent for rigid level stabilizers. |
 | [BJ26/Yin_U001](BJ26/Yin_U001.md#bj26-u001) | Theorem B on central elements of a Kazhdan subgroup, the independent diagonal blocks for prime parameters and the rational Jacobi covers. |
 | [Pra09 unaudited discovery overview](Pra09/readme.md#unaudited-discovery-overview) | The character formula for automorphisms of a finite abelian Weyl system. |
+| [Kra10 unaudited discovery overview](Kra10/readme.md#unaudited-discovery-overview) | Idempotents, finite products and disjoint unions. |
+| [Kon17 unaudited discovery overview](Kon17/readme.md#unaudited-discovery-overview) | Host–Kra face commutators and ordered coordinates. |
+| [BDJ08 unaudited discovery overview](BDJ08/readme.md#unaudited-discovery-overview) | Embeddability of a tracial amalgam over a hyperfinite algebra. |
+| [Car11 unaudited discovery overview](Car11/readme.md#unaudited-discovery-overview) | Hyperbolicity of an amalgam over a finite group. |
+| [DJ15 unaudited discovery overview](DJ15/readme.md#unaudited-discovery-overview) | Matrix corners in finite group algebras and scalar one-sided inverses. |
+| [GH76 unaudited discovery overview](GH76/readme.md#unaudited-discovery-overview) | Ordered projective classes, state extension and the strong order unit. |
+| [Ste26 unaudited discovery overview](Ste26/readme.md#unaudited-discovery-overview) | Ordered projective states in groupoid algebras. |
+| [Web16 unaudited discovery overview](Web16/readme.md#unaudited-discovery-overview) | Simple modules, projectives and character theory in positive characteristic. |

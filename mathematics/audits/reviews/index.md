@@ -575,6 +575,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0595](Yin_R_A0595_v1.md#finding) | Independent review of collapsed cyclic subgroups in incidence group images | [v1](Yin_R_A0595_v1.md) |
 | [Yin_R_A0596](Yin_R_A0596_v1.md#finding) | Independent review of restrictions on block and solvable unitary models | [v1](Yin_R_A0596_v1.md) |
 | [Yin_R_A0597](Yin_R_A0597_v1.md#finding) | Independent review of elementary amenable multipliers and restrictions from group actions | [v1](Yin_R_A0597_v1.md) |
+| [Yin_R_A0598](Yin_R_A0598_v1.md#finding) | Independent review of the determinant tests with alternating groups | [v1](Yin_R_A0598_v1.md) |
+| [Yin_R_A0599](Yin_R_A0599_v1.md#finding) | Independent review of the witnesses in every nontrivial image | [v1](Yin_R_A0599_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
