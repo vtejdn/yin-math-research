@@ -80,10 +80,12 @@ The proof tests [constraints from incident edges](../claims/Yin_C_F0409_v1.md#st
 Switching a matching gives [a common real shift](../claims/Yin_C_F0412_v1.md#statement).
 The [partial doubling](../claims/Yin_C_F0413_v1.md#statement) implements the [earlier proposal](../ledger/Yin_L_F0080_v2.md#doubling) with [translated exterior tests](../claims/Yin_C_F0411_v1.md#exterior) and [restoration at a common threshold](../claims/Yin_C_F0410_v1.md#threshold).
 
-For weaker diagonal assumptions, first test whether a small principal block containing the exceptional sites can be eliminated while retaining independent edges on the rest.
-The determinant of the eliminated block and the large singular values of the correction may supply a level-independent offset after normalization.
-The negative singular logarithms of the remaining Schur complement still require control.
-For almost-sure convergence, the [area argument](../ledger/Yin_L_F0080_v2.md#area) must use the same sample over a positive-area set of levels.
+For weaker diagonal assumptions [reserving rows before elimination](../claims/Yin_C_F0416_v1.md#choice) preserves independent edges and allows a correction of unrestricted norm.
+This gives the [affine probability and mean conclusions](../claims/Yin_C_F0403_v2.md#statement) with just truncated diagonal negligibility.
+For several channels a [rank-one spike on a skew pencil](../ledger/Yin_L_F0080_v3.md#skew) can cancel the entire large singular contribution of the correction.
+Test the restored rows after adjoining the large singular directions as extra coordinates, and separate the determinant contribution of any remaining odd skew direction.
+For almost-sure convergence, the [adjugate and derivative obstruction](../ledger/Yin_L_F0080_v3.md#disk) shows why simultaneous tests on one disk need information about the principal matrix.
+The [count on successful injections](../ledger/Yin_L_F0080_v3.md#fibers) still needs a common family of constraints after reflection.
 The probability proof alone gives no summability when the number of useful changes per row tends to infinity arbitrarily slowly.
 
 For a fixed level, [sparse resampling](../claims/Yin_C_F0395_v1.md#proof) and [the inverse block estimate](../claims/Yin_C_F0396_v1.md#statement) give summable failures on the eligible dimensions under fixed laws.
