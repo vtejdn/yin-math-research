@@ -1,0 +1,58 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{microtype}
+\usepackage{needspace}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+
+\newcommand{\C}{\mathbb C}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\T}{\mathbb T}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cB}{\mathcal B}
+\newcommand{\cG}{\mathcal G}
+\newcommand{\cM}{\mathcal M}
+\newcommand{\cN}{\mathcal N}
+\newcommand{\cR}{\mathcal R}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\Div}{\operatorname{Div}}
+\newcommand{\GL}{\operatorname{GL}}
+\newcommand{\diag}{\operatorname{diag}}
+
+\title[A half-projection criterion for the strong Atiyah conjecture]{A half-projection criterion for the strong Atiyah conjecture}
+\date{\today}
+\subjclass[2020]{46L10, 16S34, 20C07, 46L54}
+\keywords{Strong Atiyah conjecture, torsion-free group, division closure, orthogonal projection, free product, matrix units}
+
+\begin{document}
+\begin{abstract}
+For a discrete group $G$, let $U_G:=L^0(\cN(G))$ be the $*$-algebra of operators affiliated with the group von Neumann algebra $\cN(G)$, and let $D_{\Q}(G):=\Div_{U_G}(\Q G)$ be the division closure of the rational group ring $\Q G$ inside $U_G$.
+We prove that the complex strong Atiyah conjecture holds for all finitely generated torsion-free groups if and only if no finitely generated torsion-free group $P$ admits an orthogonal projection $p\in D_{\Q}(P)$ of trace $\tau_P(p)=1/2$, and equivalently if and only if no such group $P$ admits a unital ring embedding $M_2(\Q)\hookrightarrow D_{\Q}(P)$.
+The proof handles arbitrary (possibly irrational-rank and complex-coefficient) initial counterexamples while preserving torsion-freeness throughout, combining direct-power alternation, a solvable length-recording random-interval system, Kakeya's subsum criterion, and operator-valued free convolution.
+\end{abstract}
+\maketitle
+
+\input{sections/introduction}
+\input{sections/rational-reduction}
+\input{sections/solvable-half-nullity}
+\input{sections/free-half-projection}
+
+\bibliographystyle{yin-amsalpha}
+\bibliography{references}
+\end{document}

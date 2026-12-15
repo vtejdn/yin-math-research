@@ -1,0 +1,174 @@
+\section{Free scalarization, exact half-projection, and proof of Theorem~\ref{thm:main}}
+\label{sec:free-projection}
+
+To pass from the matrix $T\in M_{8m}(\cN(G_\Lambda)\cap D_{\Q}(G_\Lambda))$ of nullity~$1/2$ to a scalar projection $p\in D_{\Q}(P)$ of trace~$1/2$ and a unital copy of $M_2(\Q)$, we use free products and an amalgamated free projection intersection lemma deduced from~\cite{BBL21}.
+
+\subsection{Amalgamated free projection intersection and free row reduction}
+\label{subsec:free-intersection}
+
+Recall that in any finite tracial von Neumann algebra $(\cA,\tau)$, for any two orthogonal projections $p,q\in\cA$, the polar decomposition of $(1-p)q$ has initial projection $q-(p\wedge q)$ and final projection $(p\vee q)-p$, giving Kaplansky's dimension identity
+\begin{equation}
+\label{eq:kaplansky}
+\tau(p\vee q) + \tau(p\wedge q) = \tau(p) + \tau(q).
+\end{equation}
+
+\begin{lemma}
+\label{lem:free-meet}
+Let $(\cA,\tau)$ be a finite von Neumann algebra with a faithful normal tracial state $\tau$, let $B_0\subseteq\cA$ be a unital von Neumann subalgebra with trace-preserving conditional expectation $E_0:\cA\longrightarrow B_0$, and let $\cA_1,\cA_2\subseteq\cA$ be unital von Neumann subalgebras containing $B_0$ that are free with amalgamation over $B_0$.
+Let $e_1\in\cA_1$ and $e_2\in\cA_2$ be orthogonal projections, and put $e:=e_1\wedge e_2$.
+If the support projection $s(E_0(e)):=\pi_{\overline{\im E_0(e)}}\in B_0$ equals~$1$, then $e_1\vee e_2=1$, and hence
+\[\tau(e)=\tau(e_1)+\tau(e_2)-1.\]
+\end{lemma}
+
+\begin{proof}
+Assume first that $E_0(e)$ has a bounded inverse in $B_0$.
+Put $X_j:=1-e_j\in\cA_j$ ($j=1,2$); then $X_1,X_2$ are bounded positive operators free with amalgamation over $B_0$, and $\pi_{\ker(X_1+X_2)}=\pi_{\ker X_1\cap\ker X_2}=e_1\wedge e_2=e$.
+Applying the atom characterization for operator-valued free additive convolution \cite[Theorems~3.2 and~3.5(vii)]{BBL21} to $X_1+X_2$ at $b=0$ produces self-adjoint elements $b_1,b_2\in B_0$ with $b_1+b_2=0$ such that, setting $p_j:=\pi_{\ker(X_j-b_j)}$, one has $e=p_1\wedge p_2$ and $\tau(p_1)+\tau(p_2)=1+\tau(e)$.
+Since $e\le p_j$ and $e\le e_j=\pi_{\ker X_j}$, we have $(X_j-b_j)e=0$ and $X_j e=0$, hence $b_j e=0$.
+Applying $E_0$ gives $b_j E_0(e)=E_0(b_j e)=0$; because $E_0(e)$ is invertible in $B_0$, this forces $b_j=0$, so $p_j=e_j$.
+Therefore $\tau(e_1)+\tau(e_2)=1+\tau(e)$, which by~\eqref{eq:kaplansky} gives $\tau(e_1\vee e_2)=1$ and hence $e_1\vee e_2=1$ by faithfulness of~$\tau$.
+
+For general $E_0(e)$ with full support $s(E_0(e))=1$, fix $t\in(0,1)$ and let $h_t:=\mathbf 1_{[0,t)}(E_0(e))\in B_0$.
+Define the enlarged projections $e_{j,t}:=e_j\vee h_t\in\cA_j$ ($j=1,2$) and $e_t:=e_{1,t}\wedge e_{2,t}$.
+Because $e_t\ge e$ and $e_t\ge h_t$, spectral calculus for $E_0(e)$ gives
+\[E_0(e_t)\ge\frac{1}{2}\bigl(E_0(e)+h_t\bigr)\ge\frac{t}{2}\,1,\]
+so $E_0(e_t)$ is invertible in $B_0$.
+The first case yields $(e_1\vee e_2)\vee h_t=e_{1,t}\vee e_{2,t}=1$.
+By~\eqref{eq:kaplansky}, $\tau(1-(e_1\vee e_2))=\tau((e_1\vee e_2)\vee h_t)-\tau(e_1\vee e_2)\le\tau(h_t)$.
+Since $s(E_0(e))=1$, we have $h_t\downarrow 0$ strongly as $t\downarrow 0$, so $\tau(h_t)\rightarrow 0$ by normality, forcing $e_1\vee e_2=1$.
+The trace identity then follows from~\eqref{eq:kaplansky}.
+\end{proof}
+
+We apply Lemma~\ref{lem:free-meet} in two ways: first with $B_0=\C$ (scalar free factors), and second with $B_0=M_h(\C)$ (free cyclic row reduction).
+
+\begin{corollary}
+\label{cor:free-apps}
+\begin{enumerate}
+\item Let $G=G_1*G_2$ be a free product of discrete groups, and let $u\in\cN(G_1)$ and $v\in\cN(G_2)$ be positive operators satisfying $\rk_{G_1}(u)+\rk_{G_2}(v)\ge 1$.
+Then $\ker(u+v)=\{0\}$, so $u+v$ is invertible in $U_G$.
+\item Let $M$ be a discrete group, $h\ge 1$, $T\in M_h(\cN(M))$, and form the free product $M_1:=M*\langle w\rangle$ with a fresh infinite cyclic generator~$w$.
+For the $1\times h$ row $V:=(1,w,\ldots,w^{h-1})\in M_{1,h}(\Q M_1)$, one has
+\begin{equation}
+\label{eq:free-row-drop}
+\nu_{M_1}\binom{T}{V} = \max\bigl(0,\;\nu_M(T)-1\bigr).
+\end{equation}
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+For~(1), $\ker(u+v)=\ker u\cap\ker v$ by positivity, so $e:=\pi_{\ker(u+v)}=e_1\wedge e_2$, where $e_1:=\pi_{\ker u}\in\cN(G_1)$ and $e_2:=\pi_{\ker v}\in\cN(G_2)$ are freely independent over $B_0=\C$.
+If $e\neq 0$, then $E_0(e)=\tau_G(e)\cdot 1$ is invertible in $\C$, so Lemma~\ref{lem:free-meet} gives
+\[\tau_G(e) = \tau_G(e_1) + \tau_G(e_2) - 1 = 1 - \rk_{G_1}(u) - \rk_{G_2}(v) \le 0,\]
+contradicting $e\neq 0$.
+Thus $e=0$ and $u+v$ is invertible in $U_G$.
+
+For~(2), since $V$ has a single row, $\rk_{M_1}(V)\le 1$ (in fact $\rk_{M_1}(V)=1$ since $VV^*=h$), so $\nu_{M_1}(V)=h-1$.
+By~\eqref{eq:kaplansky} applied in $M_h(\cN(M_1))$ with the normalized trace $\frac{1}{h}\Tr_h$,
+\[\nu_{M_1}\binom{T}{V} = \Tr_h(\pi_{\ker T}\wedge\pi_{\ker V}) \ge \Tr_h(\pi_{\ker T})+\Tr_h(\pi_{\ker V})-h = \nu_M(T)-1,\]
+giving the lower bound $\nu_{M_1}\binom{T}{V}\ge\max(0,\nu_M(T)-1)$.
+
+For the reverse inequality, assume $P_0:=\pi_{\ker\binom{T}{V}}\neq 0$ in $M_h(\cN(M_1))$.
+Let $E:M_h(\cN(M_1))\longrightarrow M_h(\C)$ be the entrywise trace-preserving conditional expectation, and set $Q_0:=s(E(P_0))\in M_h(\C)$.
+Since $E$ is faithful and $P_0\neq 0$, $Q_0$ is a nonzero projection in $M_h(\C)$, and $E((I_h-Q_0)P_0(I_h-Q_0))=(I_h-Q_0)E(P_0)(I_h-Q_0)=0$ gives $P_0\le Q_0$.
+Inside $M_h(\cN(M_1))$, the matrix subalgebras $M_h(\cN(M))$ and $M_h(\cN(\langle w\rangle))$ are free with amalgamation over $B_0:=M_h(\C)$ with respect to $E$: each entry of an alternating product of $E$-centered matrices from the two subalgebras is a sum of alternating products of $\tau_{M_1}$-centered elements from the free factors $\cN(M)$ and $\cN(\langle w\rangle)$, hence has trace~$0$.
+
+Consider the projections $e_1:=\pi_{\ker(TQ_0)}\in M_h(\cN(M))$ and $e_2:=\pi_{\ker(VQ_0)}\in M_h(\cN(\langle w\rangle))$.
+Because $P_0\le Q_0$, we have $e_1\wedge e_2=P_0+(I_h-Q_0)$, whose expectation $E(P_0)+(I_h-Q_0)$ has full support $I_h$ in $M_h(\C)$.
+Applying Lemma~\ref{lem:free-meet} with $\tau=\frac{1}{h}\Tr_h$ and multiplying by $h$ yields
+\[\Tr_h(P_0) + \Tr_h(I_h-Q_0) = \Tr_h(e_1) + \Tr_h(e_2) - h = \bigl(h-\rk_M(TQ_0)\bigr) + \bigl(h-\rk_{\langle w\rangle}(VQ_0)\bigr) - h,\]
+and therefore
+\begin{equation}
+\label{eq:two-row-id}
+\nu_{M_1}\binom{T}{V} = \Tr_h(Q_0) - \rk_M(TQ_0) - \rk_{\langle w\rangle}(VQ_0).
+\end{equation}
+On the right-hand side of~\eqref{eq:two-row-id}, notice first that $e_1=(I_h-Q_0)+\pi_{\ker T\cap Q_0\ell^2(M)^h}$, so
+\[\Tr_h(Q_0)-\rk_M(TQ_0) = \Tr_h\bigl(e_1-(I_h-Q_0)\bigr) = \dim_M\bigl(\ker T\cap Q_0\ell^2(M)^h\bigr) \le \nu_M(T).\]
+Second, since $Q_0\in M_h(\C)$ is nonzero, some column $r$ of $Q_0$ is nonzero; the $r$-th entry of the $1\times h$ row $VQ_0$ is then a nonzero polynomial $\sum_{j=0}^{h-1}(Q_0)_{j,r}w^j\in\C[w]\setminus\{0\}$, which vanishes at only finitely many points of $\T$ and therefore has rank~$1$ in $\cN(\langle w\rangle)\cong L^\infty(\T)$.
+Hence $\rk_{\langle w\rangle}(VQ_0)=1$.
+Substituting these two bounds into~\eqref{eq:two-row-id} gives $\nu_{M_1}\binom{T}{V}\le\nu_M(T)-1$, proving~\eqref{eq:free-row-drop}.
+\end{proof}
+
+\subsection{Scalarization, exact half-projection, and proof of Theorem~\ref{thm:main}}
+\label{subsec:proof-main}
+
+\begin{proposition}
+\label{prop:scalar-half-proj}
+Suppose $M\in\cG_{\mathrm{tf}}$ admits a bounded matrix $T\in M_h(\cN(M)\cap D_{\Q}(M))$ ($h\ge 1$) with $\nu_M(T)=1/2$.
+Then there exists $P\in\cG_{\mathrm{tf}}$ admitting an orthogonal projection $p\in D_{\Q}(P)$ with trace $\tau_P(p)=1/2$.
+\end{proposition}
+
+\begin{proof}
+Form the free product $M_1:=M*\langle w\rangle\in\cG_{\mathrm{tf}}$ (free products of torsion-free groups are torsion-free by reduced normal form), and put $V:=(1,w,\ldots,w^{h-1})\in M_{1,h}(\Q M_1)$ and
+\[B:=T^*T+V^*V\in M_h\bigl(\cN(M_1)\cap D_{\Q}(M_1)\bigr).\]
+Since $B=\binom{T}{V}^*\binom{T}{V}$, Corollary~\ref{cor:free-apps}(2) yields $\nu_{M_1}(B)=\nu_{M_1}\binom{T}{V}=\max(0,1/2-1)=0$, so $B$ is invertible in $M_h(U_{M_1})$.
+By Lemma~\ref{lem:gram-inversion}, we have $B^{-1}\in M_h(D_{\Q}(M_1))$, so the scalar
+\[x:=1 - V B^{-1} V^*\]
+belongs to $D_{\Q}(M_1)$.
+Consider the $(h+1)\times(h+1)$ block matrix $K_0:=\bigl(\begin{smallmatrix} B & V^* \\ V & 1 \end{smallmatrix}\bigr)\in M_{h+1}(U_{M_1})$.
+Two invertible $*$-congruences in $M_{h+1}(U_{M_1})$ give
+\[\begin{pmatrix} I_h & -V^* \\ 0 & 1 \end{pmatrix} K_0 \begin{pmatrix} I_h & 0 \\ -V & 1 \end{pmatrix} = \begin{pmatrix} T^*T & 0 \\ 0 & 1 \end{pmatrix},\qquad
+\begin{pmatrix} I_h & 0 \\ -VB^{-1} & 1 \end{pmatrix} K_0 \begin{pmatrix} I_h & -B^{-1}V^* \\ 0 & 1 \end{pmatrix} = \begin{pmatrix} B & 0 \\ 0 & x \end{pmatrix}.\]
+Because invertible $*$-congruence preserves positivity and nullity, the first congruence shows $K_0\ge 0$ and $\nu_{M_1}(K_0)=\nu_{M_1}(T^*T)=\nu_M(T)=1/2$, while the second shows $x\ge 0$ and $\nu_{M_1}(x)=\nu_{M_1}(K_0)-\nu_{M_1}(B)=1/2$.
+Moreover, $VB^{-1}V^*=(B^{-1/2}V^*)^*(B^{-1/2}V^*)\ge 0$ gives $0\le x\le 1$, so $x\in\cN(M_1)\cap D_{\Q}(M_1)$ is a bounded positive contraction with $\nu_{M_1}(x)=\rk_{M_1}(x)=1/2$.
+
+Now let $M_1'$ be an isomorphic copy of $M_1$, let $y\in\cN(M_1')\cap D_{\Q}(M_1')$ be the corresponding copy of $x$ (so $0\le y\le 1$ and $\rk_{M_1'}(y)=1/2$), and form the free product $P:=M_1*M_1'\in\cG_{\mathrm{tf}}$.
+Since $\rk_{M_1}(x^2)=\rk_{M_1}(x)=1/2$ and $\rk_{M_1'}(y)=1/2$, Corollary~\ref{cor:free-apps}(1) implies that $u:=x^2+y\in\cN(P)\cap D_{\Q}(P)$ is invertible in $U_P$.
+Hence $u^{-1}\in D_{\Q}(P)$, and we define
+\begin{equation}
+\label{eq:half-proj-formula}
+p:=1 - x(x^2+y)^{-1}x\in D_{\Q}(P).
+\end{equation}
+Compare the two invertible $*$-congruences of $L_0:=\bigl(\begin{smallmatrix} x^2+y & x \\ x & 1 \end{smallmatrix}\bigr)$ in $M_2(U_P)$:
+\[\begin{pmatrix} 1 & -x \\ 0 & 1 \end{pmatrix} L_0 \begin{pmatrix} 1 & 0 \\ -x & 1 \end{pmatrix} = \begin{pmatrix} y & 0 \\ 0 & 1 \end{pmatrix},\qquad
+\begin{pmatrix} 1 & 0 \\ -xu^{-1} & 1 \end{pmatrix} L_0 \begin{pmatrix} 1 & -u^{-1}x \\ 0 & 1 \end{pmatrix} = \begin{pmatrix} u & 0 \\ 0 & p \end{pmatrix}.\]
+The first shows $L_0\ge 0$ and $\rk_P(L_0)=1+\rk_P(y)=3/2$; the second shows $p\ge 0$ (hence $0\le p\le 1$ since $xu^{-1}x\ge 0$) and $\rk_P(p)=\rk_P(L_0)-\rk_P(u)=3/2-1=1/2$.
+
+Set $e:=\pi_{\ker x}\in\cN(P)$, so $\tau_P(e)=\nu_P(x)=1/2$.
+Because $xe=0$ and $ex=(xe)^*=0$, equation~\eqref{eq:half-proj-formula} gives $pe=ep=e$, so $p-e=(1-e)p(1-e)\ge 0$ has closed range orthogonal to $e\ell^2(P)$.
+Consequently, $\frac{1}{2}=\rk_P(p)=\tau_P(e)+\rk_P(p-e)=\frac{1}{2}+\rk_P(p-e)$, forcing $\rk_P(p-e)=0$ and hence $p=e=\pi_{\ker x}$.
+Thus $p\in D_{\Q}(P)$ is an orthogonal projection with $\tau_P(p)=1/2$.
+\end{proof}
+
+We now complete the proof of Theorem~\ref{thm:main}.
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+We prove $(1)\Rightarrow(3)\Rightarrow(2)\Rightarrow(1)$.
+
+\emph{Proof of $(1)\Rightarrow(3)$.}
+Assume~(1), and let $P\in\cG_{\mathrm{tf}}$.
+By Lemma~\ref{lem:div-ring-atiyah}, $D_{\C}(P)$ is a division ring.
+Hence its subring $D_{\Q}(P)$ contains no nonzero zero divisors, so it cannot contain a unital copy of $M_2(\Q)$ (whose matrix units satisfy $e_{11}e_{22}=0$).
+This proves~(3).
+
+\emph{Proof of $(3)\Rightarrow(2)$.}
+We argue contrapositively.
+Suppose $P\in\cG_{\mathrm{tf}}$ admits an orthogonal projection $p\in D_{\Q}(P)$ with $\tau_P(p)=1/2$.
+Form the free cyclic extension $J:=P*\langle v\rangle\in\cG_{\mathrm{tf}}$ with a fresh infinite cyclic generator~$v$, and consider the column matrix
+\[C:=\begin{pmatrix} p \\ pv \end{pmatrix}\in M_{2,1}\bigl(\cN(J)\cap D_{\Q}(J)\bigr).\]
+Then $C^*C=p+v^*pv\in\cN(J)\cap D_{\Q}(J)$.
+By reduced normal form in $P*\langle v\rangle$, the subgroups $P$ and $v^{-1}Pv$ generate their free product $P*(v^{-1}Pv)\le J$, so $p\in\cN(P)$ and $v^*pv\in\cN(v^{-1}Pv)$ belong to free factors inside $\cN(J)$ with $\rk_J(p)+\rk_J(v^*pv)=1/2+1/2=1$.
+By Corollary~\ref{cor:free-apps}(1), $C^*C$ is invertible in $U_J$, so $(C^*C)^{-1}\in D_{\Q}(J)$.
+Set
+\[R:=(C^*C)^{-1}C^*\in M_{1,2}\bigl(D_{\Q}(J)\bigr).\]
+Then $RC=1$.
+Writing the polar decomposition $C=W|C|$ with $|C|=(C^*C)^{1/2}$ invertible in $U_J$ and partial isometry $W\in M_{2,1}(\cN(J))$ ($W^*W=1$, $WW^*=\pi_{\overline{\im C}}$), we have $R=|C|^{-1}W^*$ and hence $CR=WW^*=\pi_{\overline{\im C}}\in M_2(\cN(J))$.
+Since $\diag(p,p)C=C$, we have $CR\le\diag(p,p)$, while
+\[\Tr_2(CR) = \Tr_2(WW^*) = \tau_J(W^*W) = 1 = \tau_J(p)+\tau_J(p) = \Tr_2\bigl(\diag(p,p)\bigr).\]
+By faithfulness of $\Tr_2$, we conclude that $CR=\diag(p,p)=I_2\otimes p$.
+
+Now define $\Phi:M_2(\Q)\longrightarrow D_{\Q}(J)$ by
+\[\Phi(A):=R(A\otimes p)C\qquad (A\in M_2(\Q)).\]
+Then $\Phi$ is $\Q$-linear, $\Phi(I_2)=R(I_2\otimes p)C=RC=1$, and for all $A,B\in M_2(\Q)$,
+\[\Phi(A)\Phi(B) = R(A\otimes p)(CR)(B\otimes p)C = R(A\otimes p)(I_2\otimes p)(B\otimes p)C = R(AB\otimes p)C = \Phi(AB).\]
+Finally, $C\Phi(A)R=(CR)(A\otimes p)(CR)=A\otimes p$; since $p\neq 0$, $\Phi(A)=0$ implies $A=0$.
+Thus $\Phi:M_2(\Q)\hookrightarrow D_{\Q}(J)$ is a unital ring embedding, contradicting~(3).
+
+\emph{Proof of $(2)\Rightarrow(1)$.}
+Again we argue contrapositively.
+Suppose some group $G\in\cG_{\mathrm{tf}}$ fails the complex strong Atiyah conjecture.
+By Proposition~\ref{prop:complex-to-rational}, there exist $K\in\cG_{\mathrm{tf}}$ and $a\in D_{\Q}(K)\setminus\{0\}$ with $0<\nu_K(a)<1$.
+By Lemma~\ref{lem:small-scalar}, $H:=K\wr\Z\in\cG_{\mathrm{tf}}$ admits a bounded positive operator $S\in\cN(H)\cap D_{\Q}(H)$ with $0<\nu_H(S)\le 1/40$.
+By Proposition~\ref{prop:exact-half-nullity}, there exist $\Lambda\subseteq\Z$, $m\ge 1$, and a bounded matrix $T\in M_{8m}(\cN(G_\Lambda)\cap D_{\Q}(G_\Lambda))$ over $G_\Lambda:=(H\wr\Z)\times L_\Lambda\in\cG_{\mathrm{tf}}$ with $\nu_{G_\Lambda}(T)=1/2$.
+Finally, Proposition~\ref{prop:scalar-half-proj} produces $P\in\cG_{\mathrm{tf}}$ and an orthogonal projection $p\in D_{\Q}(P)$ with $\tau_P(p)=1/2$, contradicting~(2).
+This completes the proof of Theorem~\ref{thm:main}.
+\end{proof}
