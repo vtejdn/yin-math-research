@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test nonsofic extensions with a substantial overlap between a fixed projection and the event that one character coordinate vanishes. |
+| priority | Test whether a fixed expression can detect an interval of character ratios, allowing a bounded factor loss in mass. |
 
 ## Feedback and lineage
 
@@ -54,3 +54,27 @@ In a given extension, compare the kernel equations at labels differing in precis
 A construction must give the lower estimate on the meet and the upper estimate off it on the same sequence.
 A negative test should bound the meet for dense data even when the marked limit is nonamenable, or show that the extra kernel can be removed from both estimates.
 Changing the number of terms in the expression with \(p\) would lose the conclusion.
+
+## Short intervals of character ratios
+
+A second version works with \(A=C_p^2=\langle x,z\rangle\) and the event \(Q\) that \(z\ne1\) and \(x=z^i\) for \(0\le i<k\) on the character space.
+Set \(u=k/p\to0\) with \(u\log p\to\infty\).
+By [C672](../claims/Yin_C_A0672_v1.md#decision-reviewed-character-intervals) it suffices to have
+\[
+           \tau(F\wedge Q)\ge c u,\qquad \tau F\le C u
+\]
+for fixed \(c>0\) and \(C<\infty\), with no smallness requirement on their ratio.
+The [frequency estimate](../claims/Yin_C_A0672_v1.md#small-singular-values-at-many-frequencies) finds many small singular values for each of many slopes.
+The full minors of the prime Fourier matrix prevent the counted directions from being lost to the exact kernel.
+The [review](../audits/reviews/Yin_R_A0623_v1.md#finding) covers the conversion to one injective matrix conditional on this hypothesis.
+
+The [tests of C674](../claims/Yin_C_A0674_v1.md#decision-reviewed-detection-tests) require \(A\) to lie in the commutator subgroup and the labels to expand all small sets in every quotient retaining any part of \(A\).
+Their [proof on actions](../claims/Yin_C_A0674_v1.md#actions-on-sets) permits an arbitrary kernel, with a second moment of the compressed character projection controlling the intersection.
+These tests apply to arbitrary subsets of \(k\) slopes.
+The [independent review](../audits/reviews/Yin_R_A0625_v1.md#finding) includes the version with independent character coordinates.
+
+Try a presentation with \(A\) already in the commutator subgroup and with no small orbits detected by the quotient tests.
+Check whether the same labels yield a sharp change of dimension when the relation \(x=z^i\) crosses an endpoint.
+A family allowing a bounded number of extra intervals would still have to give the meet on the specified interval.
+No detector satisfying the two estimates has been obtained.
+A separate test for computing many character values is to bound the trace cost of implementing a diagonal projection on a binary character space, using the determinant of its compression against a second basis.

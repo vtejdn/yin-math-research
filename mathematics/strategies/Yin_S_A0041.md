@@ -1,0 +1,65 @@
+---
+author: Yin
+---
+# Heights of subspaces and actions on a group with the determinant bound
+
+## Task associations
+
+| Task | Scope |
+| --- | --- |
+| [Yin_T_A0007_v4](../tasks/Yin_T_A0007_v4.md#contract) | Decide the determinant bound on a hyperlinear central extension with a free quotient by detecting or excluding a finite obstruction on its normal subgroup. |
+| [Yin_T_A0008_v2](../tasks/Yin_T_A0008_v2.md#contract) | Compare heights under direct products, conditional restriction and changes of coefficients, beginning with a free second factor. |
+| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Test whether a negative total logarithm on several subspaces can be repeated at controlled integral cost, and distinguish that question from the sign of a single sum. |
+
+## Route
+
+| Field | Value |
+| --- | --- |
+| disposition | active |
+| priority | Seek a common height for the automorphisms in the dyadic example, or exhibit a finite list with negative total cost using their action. |
+
+## Feedback and lineage
+
+| Relation | Source | Scope |
+| --- | --- | --- |
+| feedback | [S22](Yin_S_A0022.md#scope-after-the-determinant-converse) | The subtraction of vertex terms from edge terms suggests preserving the contribution of the same subspace at each appearance. |
+| feedback | [S37](Yin_S_A0037.md#summing-over-the-precisions) | The prime contributions and the full logarithm both require comparisons between restrictions with a common rank. |
+| feedback | [S25](Yin_S_A0025.md#current-question) | A bound for the cost of representing a sequence of restrictions is needed to pass from a finite violation to a divergent determinant. |
+
+## Current question
+
+Suppose \(\Gamma\) satisfies \(D(\Gamma)\).
+Can one choose a single height \(h\) on the subspaces over its actual rational \(*\)-regular closure which is fixed by all automorphisms in a specified family?
+The height inequality for an integral map \(T\) on a subspace \(W\) is
+\[
+      h(\ker(T|_W))+h(TW)-h(W)\le \mathcal P_\Gamma(TP_W).
+\]
+The remaining axioms and the closure convention are in [C676](../claims/Yin_C_A0676_v1.md#statement).
+For the trivial action every height already qualifies.
+For a family generating a nonamenable group of automorphisms, compactness and convexity alone cannot supply the conclusion.
+
+## Inputs and tests
+
+On 15 December 2026 the [formal powers in C675](../claims/Yin_C_A0675_v1.md#decision-reviewed-formal-compression) gave nonnegativity for any finite list whose inputs, taken together, agree with its images and kernels up to the stated stabilization.
+The repeated integral product separates successive kernel terms by degree.
+The [construction in C676](../claims/Yin_C_A0676_v1.md#decision-reviewed-heights) uses these comparisons to solve the simultaneous height inequalities.
+It also gives an increasing submodular function at each scale.
+The independent checks cover [the boundary terms](../audits/reviews/Yin_R_A0626_v1.md#finding) and [the extension to all subspaces](../audits/reviews/Yin_R_A0627_v1.md#finding).
+
+For a free quotient, [C677](../claims/Yin_C_A0677_v1.md#decision-reviewed-free-quotient) introduces the individual automorphism relations on the summands in this test.
+The [review](../audits/reviews/Yin_R_A0628_v1.md#finding) includes the sufficiency argument and its restriction to a free second factor for the direct product question.
+Test first the action in [C467](../claims/Yin_C_A0467_v1.md#statement).
+A finite obstruction must match summands using several actions while keeping all the costs in the same trace on the kernel.
+One possible source of a common height is the logarithmic covolume in finite models.
+Another is the restriction of heights from direct powers through tensoring with a fixed auxiliary subspace.
+The latter must respect all the transports simultaneously even when the factors used for different summands are permuted.
+
+## Next step and decision conditions
+
+Try to force equality of heights under the generators at every scale on a finite collection of subspaces.
+For a negative test, seek integral maps with a strictly negative sum in the coefficient group after cancelling classes using the individual transports.
+The real costs can be tested by strict upper estimates once the subspace identities and ranks are proved.
+A proof on the dyadic group requires either a common height on its entire kernel or a finite strict violation with every class equality verified.
+Neither conclusion alone would decide the direct product question on arbitrary groups.
+For the individual finiteness problem, track the degrees and sizes of the integral sections through each repetition.
+Nonpositivity alone gives no required control of this growth.
