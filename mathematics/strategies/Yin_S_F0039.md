@@ -49,7 +49,10 @@ Thus the comparison does not supply general planar sufficiency.
 For scalar affine combinations the [principal deletion estimate](../claims/Yin_C_F0398_v1.md#deletion) leaves only a logarithmic number of singular values.
 The [derivative bound](../claims/Yin_C_F0398_v1.md#derivatives) treats these at a sufficiently large conditional smoothing scale.
 For atoms, test whether varying a whole incident row can separate the two orientations without a density bound.
-For unrestricted diagonal spikes compare the singular and eigenvalue log tails of the small compression before estimating its integrated negative logarithms.
+For large diagonals the [offset formula](../claims/Yin_C_F0398_v2.md#statement) settles two regimes under the edge conditions.
+Without these conditions one must control the last logarithmically many values, including when a single direction accounts for the large diagonal terms.
+In general matrix polynomials, test the channel covariance after removing a common small set of sites.
+The relevant vectors may be arbitrarily large on the removed sites, since a sparse array can contain isolated vertices.
 
 For a fixed level, [sparse resampling](../claims/Yin_C_F0395_v1.md#proof) and [the inverse block estimate](../claims/Yin_C_F0396_v1.md#statement) give summable failures on the eligible dimensions under fixed laws.
 The proof uses a common bounded part of positive variance in every entry law.
