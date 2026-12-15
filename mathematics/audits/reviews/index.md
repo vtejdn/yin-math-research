@@ -1061,6 +1061,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0463](Yin_R_F0463_v1.md#finding) | Scalar Hermitization for a bounded matrix plus an independent small-rank perturbation and Wigner noise | [v1](Yin_R_F0463_v1.md) |
 | [Yin_R_F0464](Yin_R_F0464_v1.md#finding) | Independent additive noise with a finite logarithmic moment in the limiting singular law | [v1](Yin_R_F0464_v1.md) |
 | [Yin_R_F0465](Yin_R_F0465_v1.md#finding) | Almost-sure Brown convergence with a nonlinear term independent of the additive color | [v1](Yin_R_F0465_v1.md) |
+| [Yin_R_F0466](Yin_R_F0466_v1.md#finding) | Isolated edges and stars in regularized and exact inverse examples | [v1](Yin_R_F0466_v1.md) |
+| [Yin_R_F0467](Yin_R_F0467_v1.md#finding) | Matrix rational functions, Drazin inversion and scalar tests at the poles | [v1](Yin_R_F0467_v1.md) |
+| [Yin_R_F0468](Yin_R_F0468_v1.md#finding) | Finite tree obstructions and arbitrarily small nonzero determinant roots | [v1](Yin_R_F0468_v1.md) |
+| [Yin_R_F0469](Yin_R_F0469_v1.md#finding) | Colored paths and prescribed determinants of polynomials of an affine form | [v1](Yin_R_F0469_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

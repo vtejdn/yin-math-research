@@ -437,3 +437,6 @@ Mathematical content, source inspections, finite computation limits and review r
 | [RS15 unaudited discovery overview](RS15/readme.md#unaudited-discovery-overview) | Positive correlation of sublattices and normalized masses of translates. |
 | [BLLS14 unaudited discovery overview](BLLS14/readme.md#unaudited-discovery-overview) | The field case of comparison on a cover of prime power degree. |
 | [MSW03 unaudited discovery overview](MSW03/readme.md#unaudited-discovery-overview) | MSW03, Theorem 1 on replacing a cobounded quasi-action on a bounded valence bushy tree by an action. |
+| [CGK09 unaudited discovery overview](CGK09/readme.md#unaudited-discovery-overview) | Rank-one spectral averaging and Anderson eigenvalue counts. |
+| [SGY09 unaudited discovery overview](SGY09/readme.md#unaudited-discovery-overview) | Fujiwara's complex root bound in a comparison of root estimates. |
+| [BB12 unaudited discovery overview](BB12/readme.md#unaudited-discovery-overview) | Counting sign conditions using the dimension of a real algebraic variety. |
