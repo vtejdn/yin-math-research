@@ -18,7 +18,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Unified route for single-group versus direct-power determinant permanence, p-adic completed rational evaluations, and same-group modular stable finiteness; extend the centralizer argument beyond the zero-radical case and test the converse on groups with known modular rank loss. |
+| priority | Use compatible ranks to test a single group beyond split extensions with a locally finite kernel. Keep the product problem and the converse separate. |
 
 ## Feedback and lineage
 
@@ -138,3 +138,57 @@ Multiplication by such an element must preserve the bound even after multiplicat
 First test selecting a single character of a finite normal subgroup and then allow the finite subgroup to move.
 The issue is whether the same selector can be used at every precision without paying its denominator at each step.
 The [height strategy](Yin_S_A0041.md#route) considers a second way to control restrictions to subspaces.
+
+## Comparing the ranks on subgroups
+
+Write \(S\) for the intersection of kernels of maps from \(G\) to sofic groups.
+Under \(D(G)\) one can put a determinant bound on a ring containing the divided lifts of restrictions to \(S\).
+The remaining issue is which nonzero coefficients can survive in the kernel of rational evaluation.
+The following comparisons of 15 December 2026 use only the single-group hypothesis.
+
+* [C678](../claims/Yin_C_A0678_v1.md#decision-reviewed-bounded-torsion) and [R629](../audits/reviews/Yin_R_A0629_v1.md#finding) give evaluation faithfulness at every prime when \(S\) is elementary amenable with bounded finite subgroup orders.
+  A choice of support avoiding the finite normal torsion permits the removal of a multiplier.
+  The denominator on the retained subgroup is independent of the precision.
+* [C680](../claims/Yin_C_A0680_v1.md#decision-reviewed-character-products) and [R631](../audits/reviews/Yin_R_A0631_v1.md#finding) show that the first rank is the Ore rank on every torsion-free elementary amenable subgroup.
+  For evaluation faithfulness one may instead cover each finite subset of \(S\) by a product of a finite abelian subgroup and a torsion-free elementary amenable subgroup.
+  A single character sum is used at arbitrarily high precisions after the finite set is fixed.
+* [C683](../claims/Yin_C_A0683_v1.md#decision-reviewed-artinian-ranks) and [R634](../audits/reviews/Yin_R_A0634_v1.md#finding) force every regular element of the group algebra of an elementary amenable subgroup of bounded finite subgroup orders to have full first rank.
+  When a finite normal subgroup gives nilpotents, one first passes to a rank on a quotient and then verifies the central scalars in each matrix factor of positive weight.
+* [C684](../claims/Yin_C_A0684_v1.md#decision-reviewed-locally-finite-kernel) and [R635](../audits/reviews/Yin_R_A0635_v1.md#finding) use this comparison to rule out nonzero fixed columns.
+  Stable finiteness follows if every finite subset of \(S\) lies in a subgroup \(L=R Q\le S\), with \(R\) locally finite and normal in \(L\) and \(Q\) elementary amenable with bounded finite subgroup orders.
+  The argument allows arbitrary intersections \(R\cap Q\) compatible with those assumptions.
+  This last conclusion alone gives no proof of evaluation faithfulness.
+
+## Quotients and normal series
+
+[C686](../claims/Yin_C_A0686_v1.md#decision-reviewed-character-selection) and [R637](../audits/reviews/Yin_R_A0637_v1.md#finding) use one test on a completed coefficient family throughout a restriction and a quotient.
+For a test at a prescribed precision one fixes a higher precision from the growth bound on the supports before choosing a finite set of conjugations.
+The cost in digits may depend on the test but is uniform in the size of the finite abelian group used for the character sum.
+A lift of a whole subgroup of the quotient is unnecessary.
+For a locally finite abelian normal subgroup and a torsion-free elementary amenable quotient, [C687](../claims/Yin_C_A0687_v1.md#decision-reviewed-central-layers) removes the finite presentation assumption as well.
+This gives evaluation faithfulness at every prime.
+The [new rank on a central quotient](../claims/Yin_C_A0687_v1.md#a-sum-over-powers-of-a-central-ideal) adds the contributions of all layers of one finite central nilpotent ideal.
+The [review](../audits/reviews/Yin_R_A0638_v1.md#finding) checks passage to the whole central subgroup and the different argument for torsion of orders prime to the characteristic.
+
+For stable finiteness fix \(p\) and let \(P\) be the largest locally finite normal \(p\)-subgroup of \(S\).
+Assume \(P\) has an increasing continuous series of \(S\)-normal subgroups with abelian factors.
+The [finite coefficient test](../claims/Yin_C_A0686_v1.md#passing-through-an-increasing-series) passes to \(S/P\).
+The resulting ideal cannot contain certain products of an idempotent and a full rank multiplier.
+To apply this test in smaller groups, distinguish passage to the image of the whole ideal from restriction to the support of a fixed column.
+A normal subgroup in the latter support group need not be normal in \(S\).
+
+[C688](../claims/Yin_C_A0688_v1.md#decision-reviewed-ascending-series) and [R639](../audits/reviews/Yin_R_A0639_v1.md#finding) pass the exclusion across a continuous increasing normal series of locally nilpotent or locally finite factors in \(S/P\).
+Only the subgroup carrying the unwanted labels and the larger subgroup containing their finitely many relevant translates enter the choice of a multiplier.
+Torsion needs to be bounded in that calculation alone.
+Thus \(D(G)\) implies \(\mathrm{SF}_+(G)\) if \(S\) is virtually solvable or hyperabelian.
+The [two-sided wreath product construction](../claims/Yin_C_A0688_v1.md#an-elementary-amenable-group-where-the-induction-cannot-start) rules out assuming that every elementary amenable group admits the required series.
+
+There are two different questions when a normal locally finite subgroup is present only in some of the groups used for the calculation.
+Can one still retain a single nonzero coefficient at sufficiently high precision, and can one exclude fixed columns using the first rank alone?
+In such a subgroup an ideal of first rank zero may be larger than the image of the obstruction to rational evaluation.
+Test the first question on groups with no locally finite normal subgroup obtained by directed unions.
+For the second, try to project the finite support of a fixed column through a locally finite normal subgroup of prime power torsion without assuming a splitting.
+
+On the explicit nonsofic extension of [S22](Yin_S_A0022.md#what-can-be-made-invariant-at-the-prime-two) the direction of implication differs.
+One obtains the prime-two conclusions from a limit of ranks without assuming a real determinant bound on that extension.
+Thus the subgroup tests above and the limit construction give separate information about the converse problem.

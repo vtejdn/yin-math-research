@@ -606,6 +606,17 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0626](Yin_R_A0626_v1.md#finding) | Independent review of finite sections and iterated kernel and image decompositions | [v1](Yin_R_A0626_v1.md) |
 | [Yin_R_A0627](Yin_R_A0627_v1.md#finding) | Independent review of the submodular height criterion | [v1](Yin_R_A0627_v1.md) |
 | [Yin_R_A0628](Yin_R_A0628_v1.md#finding) | Independent review of the determinant criterion for free quotients | [v1](Yin_R_A0628_v1.md) |
+| [Yin_R_A0629](Yin_R_A0629_v1.md#finding) | Independent review of coefficient restrictions with bounded finite subgroup orders | [v1](Yin_R_A0629_v1.md) |
+| [Yin_R_A0630](Yin_R_A0630_v1.md#finding) | Independent review of the greatest Sylvester rank extension across a free group | [v1](Yin_R_A0630_v1.md) |
+| [Yin_R_A0631](Yin_R_A0631_v1.md#finding) | Independent review of compatible ranks and character sums on products of subgroups | [v1](Yin_R_A0631_v1.md) |
+| [Yin_R_A0632](Yin_R_A0632_v1.md#finding) | Independent review of dyadic ranks and rational evaluations on powers of the nonsofic extension | [v1](Yin_R_A0632_v1.md) |
+| [Yin_R_A0633](Yin_R_A0633_v1.md#finding) | Independent review of extremal logarithmic loss for abelian character submatrices | [v1](Yin_R_A0633_v1.md) |
+| [Yin_R_A0634](Yin_R_A0634_v1.md#finding) | Independent review of regular elements and locally finite normal subgroups at a prime | [v1](Yin_R_A0634_v1.md) |
+| [Yin_R_A0635](Yin_R_A0635_v1.md#finding) | Independent review of fixed columns for locally finite normal subgroups | [v1](Yin_R_A0635_v1.md) |
+| [Yin_R_A0636](Yin_R_A0636_v1.md#finding) | Independent review of weighted image sizes on finite covers and evaluation through free quotients | [v1](Yin_R_A0636_v1.md) |
+| [Yin_R_A0637](Yin_R_A0637_v1.md#finding) | Independent review of character selection and lifting through a locally finite kernel | [v1](Yin_R_A0637_v1.md) |
+| [Yin_R_A0638](Yin_R_A0638_v1.md#finding) | Independent review of full ranks for central locally finite extensions | [v1](Yin_R_A0638_v1.md) |
+| [Yin_R_A0639](Yin_R_A0639_v1.md#finding) | Independent review of stable finiteness through ascending normal series | [v1](Yin_R_A0639_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
