@@ -4,7 +4,7 @@ Author: Yin (`Sheng Yin`).
 
 ## Purpose and Inputs
 
-This directory holds the standalone TeX note for the [Lück's Determinant Bound and Stable Finiteness project](../readme.md).
+This directory holds the standalone short note **Lück's determinant bound and stable finiteness** inside the [Yin_T_A0008 manuscript project](../readme.md).
 The entry file is [main.tex](main.tex).
 It inputs the five section files in `sections/` and the local BibTeX subset [references.bib](references.bib).
 Complete bibliographic data remains in the [canonical bibliography](../../../../literature/references.bib).

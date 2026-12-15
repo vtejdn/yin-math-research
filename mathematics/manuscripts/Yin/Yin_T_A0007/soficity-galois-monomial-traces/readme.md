@@ -4,7 +4,7 @@ Author: Yin (`Sheng Yin`).
 
 ## Purpose and Inputs
 
-This directory holds the standalone TeX note for the [Soficity via Galois-Averaged Monomial Traces project](../readme.md).
+This directory holds the standalone short note **Soficity via Galois-averaged monomial traces** inside the [Yin_T_A0007 manuscript project](../readme.md).
 The entry file is [main.tex](main.tex).
 It inputs the three section files in `sections/` and the local BibTeX subset [references.bib](references.bib).
 Complete bibliographic data remains in the [canonical bibliography](../../../../literature/references.bib).
