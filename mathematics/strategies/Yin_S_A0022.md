@@ -7,7 +7,7 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0007_v2](../tasks/Yin_T_A0007_v2.md#contract) | Determine whether Lück's determinant bound \(D(G)\) holds or fails on explicit hyperlinear nonsofic central extensions with finite or locally finite abelian center over residually finite or sofic quotients—in particular [C467](../claims/Yin_C_A0467_v1.md#statement) and Burton–Juschenko's dyadic matrix extension `BJ26`—and locate \(D(G)\) along the hyperlinear, linearly sofic, and weakly sofic hierarchy. |
+| [Yin_T_A0007_v3](../tasks/Yin_T_A0007_v3.md#contract) | Determine whether Lück's determinant bound \(D(G)\) holds or fails on explicit hyperlinear nonsofic central extensions with finite or locally finite abelian center over residually finite or sofic quotients—in particular [C467](../claims/Yin_C_A0467_v1.md#statement) and Burton–Juschenko's \(S\)-arithmetic and rational Jacobi quotients ([BJ26/Yin_U001](../audits/literature/BJ26/Yin_U001.md#bj26-u001))—and locate \(D(G)\) along the hyperlinear, linearly sofic, and weakly sofic hierarchy. |
 
 ## Route
 
@@ -32,9 +32,8 @@ Permanence for either construction here would disprove the converse in A0007.
 
 ## Verified inputs and current obstructions
 
-The group in C467 combines the algebra of [Bur26](../literature/pdf/Bur26.pdf#page=2) with the action criterion of [BJ26](../literature/pdf/BJ26.pdf#page=7).
-It is distinct from the dyadic matrix example of BJ26, whose upper triangular blocks have sizes \(1,3,3,1\) and central coordinate \(I+tE_{18}\).
-It is also distinct from the rational Jacobi example there.
+The group in C467 combines the algebra of [Bur26](../literature/pdf/Bur26.pdf#page=2) with the action criterion of [BJ26/Yin_U001](../audits/literature/BJ26/Yin_U001.md#bj26-u001).
+It is distinct from the \(S\)-arithmetic \((1,3,3,1)\)-block matrix quotient \(K_\ell\) and the rational Jacobi quotient \(P_n\) of [BJ26/Yin_U001](../audits/literature/BJ26/Yin_U001.md#bj26-u001), whereas finite-order central extensions of \(\operatorname{SL}_n(\mathbb Z)\) (\(n\ge 2\)) inflate from \(\operatorname{SL}_n(\mathbb Z/4\mathbb Z)\) ([CF26/Yin_U001](../audits/literature/CF26/Yin_U001.md#cf26-u001) Theorem B) and are therefore residually finite and excluded as nonsofic test groups.
 The [full average over conjugate monomial models](../claims/Yin_C_A0467_v1.md#what-the-full-average-does-to-the-trace) cannot converge to the regular trace of a nonsofic group.
 A selected family can have the correct trace while a fixed lifted matrix has normalized logarithms tending to negative infinity.
 These model logarithms give no violation on the limiting group.
@@ -58,4 +57,4 @@ Keep the comparison with linear and weak soficity secondary until it furnishes a
 The [decision on A0007 v1](../tasks/Yin_T_A0007_v1.md#decision-determinant-converse-fails) completes the original converse objective by [C495](../claims/Yin_C_A0495_v1.md#decision-reviewed-determinant-separation).
 The nonsofic quotient was selected from finite presentations.
 The proof does not identify it with the particular central extension studied here.
-The [upgraded contract](../tasks/Yin_T_A0007_v2.md#contract) retains this route to test \(D(G)\) directly on explicit hyperlinear nonsofic extensions.
+The [upgraded contract](../tasks/Yin_T_A0007_v3.md#contract) retains this route to test \(D(G)\) directly on explicit hyperlinear nonsofic extensions.

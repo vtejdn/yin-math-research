@@ -370,3 +370,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [MTB16/Yin_U001](MTB16/Yin_U001.md#mtb16-u001) | Root products in a binomial and three local issues in the preprint on hereditary irreducibility. |
 | [Cor06/Yin_U001](Cor06/Yin_U001.md#cor06-u001) | Graph constraints and the direction of the free subgroup conclusion in Proposition 2.10. |
 | [Wad15/Yin_U001](Wad15/Yin_U001.md#wad15-u001) | Remainder and final index in the square-free coefficient argument of Lemma 4.7. |
+| [ALT26/Yin_U001](ALT26/Yin_U001.md#alt26-u001) | ArXiv v2 quantum expander block structure, internality of spectral-gap relative commutants, non-hyperlinear Corollaries C--D, and the quantum Cheeger dependency audit. |
+| [Tho26/Yin_U001](Tho26/Yin_U001.md#tho26-u001) | ArXiv v1 relative Stinespring near-inclusion repair, conditional-median no-drift for infranormal Kazhdan pairs, and non-hyperlinearity of the amalgamated double. |
+| [Zen26/Yin_U001](Zen26/Yin_U001.md#zen26-u001) | ArXiv v2 torsion-free Kazhdan infranormal pair, ten-line non-hyperlinear split permutational wreath extension, and twisted crossed-product QWEP permanence. |
+| [SS26/Yin_U001](SS26/Yin_U001.md#ss26-u001) | ArXiv v2 Kazhdan Property (T) for higher Brin--Thompson groups \(nV\) and elementary matrix groups at large \(n\), and Fournier-Facio's finitely presented simple non-hyperlinear deduction. |
+| [CF26/Yin_U001](CF26/Yin_U001.md#cf26-u001) | ArXiv v1 cocycle-hyperlinearity equivalences, mod-4 Schur-multiplier inflation on \(\operatorname{SL}_n(\mathbb Z)\), and amenable-edge graph-of-groups hyperlinearity permanence. |
+| [JZ26/Yin_U001](JZ26/Yin_U001.md#jz26-u001) | ArXiv v1 CAT(-1) polygon complex \(N\) of finite abelian groups, central-\(C_\ell\) character projections, and wreath-free word-hyperbolic direct-finiteness counterexamples. |
+| [BJ26/Yin_U001](BJ26/Yin_U001.md#bj26-u001) | ArXiv v1 Kazhdan-center nonsoficity criterion and explicit hyperlinear nonsofic \(S\)-arithmetic and rational Jacobi central quotients \(K_\ell\) and \(P_n\). |
