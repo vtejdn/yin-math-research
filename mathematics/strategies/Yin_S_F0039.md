@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek summable lower tails for a single fixed-law block. Then test the triangular-array planar limit and the remaining rational domains. |
+| priority | Test the triangular-array planar limit and its converse. Transfer the fixed-law estimates to rational domains and identify the remaining tail losses. |
 
 ## Why split the estimates?
 
@@ -31,14 +31,14 @@ A new general fixed-level hypothesis must address concentration near singular co
 For fixed laws the [trace ranks](../claims/Yin_C_F0394_v2.md#rank) separate the moving classes when the denominator is invertible at zero.
 This gives [almost-sure weak convergence](../claims/Yin_C_F0394_v2.md#statement) along every exact size and the ordinary local potential limits for matrix polynomials and R1.
 The remaining level-independent constant is a finite combination of fixed determinant errors.
-Summable estimates for those errors would remove the constant and also give eventual exact evaluation in this case.
+The [all-size fixed-level theorem](../claims/Yin_C_F0385_v17.md#statement) now removes that constant.
+Apply the same theorem to both pencils in the affiliated Schur identity, including when the denominator at zero is singular.
+For an obstructed denominator compare exact even sizes to regularized evaluations in every dimension.
 For triangular arrays, isolate where the proof needs a common supported entry law after conditioning on a principal part.
 A typical-level estimate without summability could still supply a probability conclusion.
 Use the [tail and kernel estimates](../claims/Yin_C_F0393_v1.md#statement) at their precise weak-limit hypotheses.
 
-For a fixed level, use the [parity decomposition](../claims/Yin_C_F0385_v16.md#argument) and inspect lower-deviation probabilities block by block.
-The [coupling criterion](../claims/Yin_C_F0190_v1.md#statement) requires summability over all good dimensions.
-A dyadic argument or a bound merely tending to zero leaves this step open.
-Determine which losses arise from the typical smallest singular value and which concern exponentially small values capable of affecting the normalized logarithm.
-For a scalar transfer retain only obstructions realized on the [word-chain subclass](../claims/Yin_C_F0385_v16.md#transfer).
-The root moment range needs no extra lower-tail analysis once probability convergence and the stated row bound hold.
+For a fixed level, [sparse resampling](../claims/Yin_C_F0395_v1.md#proof) and [the inverse block estimate](../claims/Yin_C_F0396_v1.md#statement) give summable failures on the eligible dimensions under fixed laws.
+The proof uses a common bounded part of positive variance in every entry law.
+Triangular arrays can lose that property while meeting every fixed Lindeberg cutoff.
+For stronger test functions, inspect the intermediate singular values using the retained-row kernel, then compare the highest determinant coefficients to all the cofactors of the final Schur block.
