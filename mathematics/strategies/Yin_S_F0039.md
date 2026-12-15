@@ -83,7 +83,10 @@ The [partial doubling](../claims/Yin_C_F0413_v1.md#statement) implements the [ea
 For weaker diagonal assumptions [reserving rows before elimination](../claims/Yin_C_F0416_v1.md#choice) preserves independent edges and allows a correction of unrestricted norm.
 This gives the [affine probability and mean conclusions](../claims/Yin_C_F0403_v2.md#statement) with just truncated diagonal negligibility.
 For several channels a [rank-one spike on a skew pencil](../ledger/Yin_L_F0080_v3.md#skew) can cancel the entire large singular contribution of the correction.
-Test the restored rows after adjoining the large singular directions as extra coordinates, and separate the determinant contribution of any remaining odd skew direction.
+Adjoining the large singular directions gives [one remaining singular log](../claims/Yin_C_F0417_v1.md#statement).
+The [two-level criterion](../claims/Yin_C_F0418_v1.md#statement) proves weak and mean convergence in the indicated coefficient classes and for exact signed axes, including arbitrary real diagonals satisfying truncation on the symmetric colors.
+For the remaining sign defects test [the graph of the correction](../ledger/Yin_L_F0080_v4.md#extension), allowing conjugate columns in the spread estimate.
+The [four-channel example](../ledger/Yin_L_F0080_v4.md#gauge) requires accounting for changes of channel coordinates before normalizing any residual odd skew loss.
 For almost-sure convergence, the [adjugate and derivative obstruction](../ledger/Yin_L_F0080_v3.md#disk) shows why simultaneous tests on one disk need information about the principal matrix.
 The [count on successful injections](../ledger/Yin_L_F0080_v3.md#fibers) still needs a common family of constraints after reflection.
 The probability proof alone gives no summability when the number of useful changes per row tends to infinity arbitrarily slowly.
