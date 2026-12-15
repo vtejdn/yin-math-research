@@ -1016,6 +1016,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0435](Yin_R_F0435_v1.md#finding) | A fixed compression from dense tests of two analytic columns | [v1](Yin_R_F0435_v1.md) |
 | [Yin_R_F0436](Yin_R_F0436_v1.md#finding) | Normalization of two columns and unrestricted ordinary edges | [v1](Yin_R_F0436_v1.md) |
 | [Yin_R_F0437](Yin_R_F0437_v1.md#finding) | Second singular logarithm of a complex Wigner sum on the plane | [v1](Yin_R_F0437_v1.md) |
+| [Yin_R_F0438](Yin_R_F0438_v1.md#finding) | Reduction of coordinate exceptions over many spectral regions | [v1](Yin_R_F0438_v1.md) |
+| [Yin_R_F0439](Yin_R_F0439_v1.md#finding) | A growing list of Schur columns and row tests at the retained scale | [v1](Yin_R_F0439_v1.md) |
+| [Yin_R_F0440](Yin_R_F0440_v1.md#finding) | The whole singular logarithm tail from index two on the plane | [v1](Yin_R_F0440_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

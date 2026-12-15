@@ -190,6 +190,6 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_L_F0077](Yin_L_F0077_v1.md) | Common-left-factor and circular tests of bounded duals under conjugate variables | [v1](Yin_L_F0077_v1.md) |
 | [Yin_L_F0078](Yin_L_F0078_v1.md) | Quadratic adjoint estimates, spectral cuts and singular shifts at a normal coordinate | [v1](Yin_L_F0078_v1.md) |
 | [Yin_L_F0079](Yin_L_F0079_v3.md) | Proof simplifications for the affine semicircular determinant formulas and structural obstructions to further reduction | [v1](Yin_L_F0079_v1.md), [v2](Yin_L_F0079_v2.md), [v3](Yin_L_F0079_v3.md) |
-| [Yin_L_F0080](Yin_L_F0080_v7.md) | Recovering two columns from changes of reflected entries on a disk | [v1](Yin_L_F0080_v1.md), [v2](Yin_L_F0080_v2.md), [v3](Yin_L_F0080_v3.md), [v4](Yin_L_F0080_v4.md), [v5](Yin_L_F0080_v5.md), [v6](Yin_L_F0080_v6.md), [v7](Yin_L_F0080_v7.md) |
+| [Yin_L_F0080](Yin_L_F0080_v8.md) | One subspace for the growing tail and two-site tests for the first singular value | [v1](Yin_L_F0080_v1.md), [v2](Yin_L_F0080_v2.md), [v3](Yin_L_F0080_v3.md), [v4](Yin_L_F0080_v4.md), [v5](Yin_L_F0080_v5.md), [v6](Yin_L_F0080_v6.md), [v7](Yin_L_F0080_v7.md), [v8](Yin_L_F0080_v8.md) |
 | [Yin_L_G0001](Yin_L_G0001_v1.md) | G0001 exploration: integer orbit Gram determinants | [v1](Yin_L_G0001_v1.md) |
 | [Yin_L_G0002](Yin_L_G0002_v1.md) | Single-Haar weight identity, regularization and the lower-certificate boundary | [v1](Yin_L_G0002_v1.md) |

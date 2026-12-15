@@ -113,8 +113,10 @@ For a scalar affine form the [two-column proposal](../ledger/Yin_L_F0080_v7.md#g
 The [spread estimate](../claims/Yin_C_F0428_v1.md#statement) and [normalization](../claims/Yin_C_F0432_v1.md#statement) keep both columns visible outside the reserved sites.
 Use [recovery on a sparse graph](../claims/Yin_C_F0429_v1.md#statement) to count [simultaneous moves](../claims/Yin_C_F0430_v1.md#statement).
 The [principal square](../claims/Yin_C_F0433_v1.md#row) transfers these moves to two columns and [holomorphic compression](../claims/Yin_C_F0431_v1.md#statement) puts them in one small subspace to exponential precision.
-Next test whether the same estimates can handle a growing list of indices by working on many smaller disks with one common exceptional set.
-At the first index one still needs information retained after setting a coordinate to zero.
+For the growing list, [an estimate on small disks](../claims/Yin_C_F0435_v1.md#statement) retains the entire loss scale under a small gap.
+The [reduction of variable coordinate exceptions](../claims/Yin_C_F0434_v1.md#statement) lets all those disks share a single small compression.
+Thus the [whole singular logarithm tail starting at index two](../claims/Yin_C_F0436_v1.md#statement) now has almost-sure planar control under the same truncated diagonal log hypothesis.
+At the first index, test a [cube of central row changes](../ledger/Yin_L_F0080_v8.md#cube) against exterior moves and use [two-site principal deletions](../ledger/Yin_L_F0080_v8.md#minor) if the two responses are proportional.
 
 For a fixed level, [sparse resampling](../claims/Yin_C_F0395_v1.md#proof) and [the inverse block estimate](../claims/Yin_C_F0396_v1.md#statement) give summable failures on the eligible dimensions under fixed laws.
 The proof uses a common bounded part of positive variance in every entry law.
