@@ -1042,6 +1042,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0455](Yin_R_F0455_v1.md#finding) | The bordered scalar and the common disks for a Schur complement | [v1](Yin_R_F0455_v1.md) |
 | [Yin_R_F0456](Yin_R_F0456_v1.md#finding) | Recovery from the second singular logarithm | [v1](Yin_R_F0456_v1.md) |
 | [Yin_R_F0457](Yin_R_F0457_v1.md#finding) | Simultaneous row and column tests at half the determinant exponent | [v1](Yin_R_F0457_v1.md) |
+| [Yin_R_F0458](Yin_R_F0458_v1.md#finding) | First singular directions for an isolated loss on the ordinary square | [v1](Yin_R_F0458_v1.md) |
+| [Yin_R_F0459](Yin_R_F0459_v1.md#finding) | Brown convergence and the scalar offset for complex Wigner sums | [v1](Yin_R_F0459_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
