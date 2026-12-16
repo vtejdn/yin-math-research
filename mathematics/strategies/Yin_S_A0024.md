@@ -63,6 +63,17 @@ Consequently, whenever \(\operatorname{Aut}(\mathbb C/K)\) preserves all complex
 On 16 December 2026, [C726](../claims/Yin_C_A0726_v1.md#decision-reviewed-tracial-limits) ([R677](../audits/reviews/Yin_R_A0677_v1.md#finding)) proved that a uniform linear lower bound \(\mathcal P(A)\ge -Ck\) on size-\(k\) integral degree-one matrices in a generator tuple and its adjoint suffices—across arbitrary tracial states and varying model coefficient groups—for convergence of all fixed complex polynomial ranks, coordinate images, and projection intersections at any joint-moment limit.
 The [path bound C736](../claims/Yin_C_A0736_v1.md#decision-reviewed-path-bound) verifies this \(-Ck\) hypothesis uniformly on prescribed finite path lists and their models even when scalar coefficients grow, enabling rank-limit comparisons on groups where \(D(G)\ge 0\) is unknown.
 
+## Specializing from a finite denominator
+
+Take an algebraically closed conjugation-stable subfield \(k\) of \(\mathbb C\) and suppose the ranks of matrices over \(kG\) have a finite denominator.
+By [C783](../claims/Yin_C_A0783_v1.md#decision-reviewed-scalar-extension) and [R735](../audits/reviews/Yin_R_A0735_v1.md#finding), the maximum specialization formula (3) there is equivalent to two tests.
+In each block of the regular closure \(R_k\), every nonzero formal complex linear combination of \(k\)-linearly independent central elements must be a unit on that block in the affiliated algebra.
+In the complex regular closure the nilpotence indices of scalar elements must be bounded.
+The first test for an infinite conjugacy class group reduces to \(R_k\cap\mathbb C=k\).
+With the first test in hand it suffices to exclude the orthogonal projections of C783 (4) over each finitely generated coefficient extension separately.
+The rank formula gives exactly the original denominator, with no assumption on the denominator over \(\mathbb C\).
+For the closure equality see [S13](Yin_S_A0013.md#extension-from-algebraic-coefficients).
+
 ## Next discriminating steps
 
 1. **Algebraicity versus transcendence of \(F=\bigcup_{J\in\mathcal G}(D_{\mathbb Q}(J)\cap\mathbb C)\) ([C497](../claims/Yin_C_A0497_v1.md#decision-reviewed-scalar-recovery), [C725](../claims/Yin_C_A0725_v1.md#decision-reviewed-changes-of-field)).**

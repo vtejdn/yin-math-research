@@ -18,7 +18,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Coordinate active child Yin_S_A0044 on sign-free abelian-subgroup intersection descent alongside single-family range-coset elimination (C763, without determinant hypotheses), comultiplication-coupled rank-one commutator resolvent bounds (C157 v2, L97, and Yin_S_A0035), and descent from regular overgroup closures (C429, C503, and C746) to the original group. |
+| priority | At finite rank denominator test the radical in C775 on the original group. Use C778 to separate nonscalar center-valued nullities over the integers from transcendental central elements over the finite conjugacy subgroup. Continue C763 on the infinite-denominator side. |
 
 ## Current allocation
 
@@ -122,6 +122,35 @@ The comparison in [S47](Yin_S_A0047.md#the-comparison-on-the-original-subgroup) 
 \]
 Consequently, for \(u\in U_G\) the unrestricted finite-rank equations over \(G\) and over \(P\) are equivalent, and `A0003` on \(G\) reduces to whether \(P\)-rational expressions lying in \(U_G\) descend to \(G\)-rational expressions in \(D_G\).
 By the block-rank comparison criterion [C412](../claims/Yin_C_A0412_v1.md#decision-reviewed-comparison-of-block-ranks) ([R354](../audits/reviews/Yin_R_A0354_v1.md#comparison-of-block-ranks)), any finite-denominator torsion-free failure of `A0003` passes to a finite-index subgroup carrying an infinite-order central element invisible in all finite-dimensional unitary representations, so formal-support descent from \(D_P\cap U_G\) to \(D_G\) must already decide central block projections.
+
+## The radical and the smaller center
+
+Suppose the additive rank group is \(d^{-1}\mathbb Z\) for a positive integer \(d\).
+On the simple blocks of \(R_G\) normalize each rank to be one on the identity.
+Let \(q_G\) be the sum of those block identities where some group-ring matrix has strict minimum rank, and put \(c_G=1-q_G\).
+By [C775](../claims/Yin_C_A0775_v1.md#decision-reviewed-radical) and [R727](../audits/reviews/Yin_R_A0727_v1.md#finding),
+\[
+      q_GD_G=q_GR_G,\qquad \operatorname{Jac}(D_G)=D_G\cap c_GU_G.
+\]
+A single positive element of the radical has support \(c_G\).
+Thus the local condition can be deleted exactly when the radical vanishes.
+If \(c_G\ne0\), the input \(q_G\) satisfies the unrestricted equation and has optimal upper limiting contraction probability \(1/2\).
+For a commensurated coamenable subgroup \(H\), one has \(c_H=c_G\).
+For an arbitrary coamenable subgroup, \(c_G\) is bounded above by the central support of \(c_H\) in the larger von Neumann algebra.
+
+When the rational division closure equals the rational regular closure \(R_{\mathbb Q}\), take the actual scalar span \(T=\mathbb C Z(R_{\mathbb Q})\).
+By [C778](../claims/Yin_C_A0778_v1.md#decision-reviewed-central-comparison) and [R728](../audits/reviews/Yin_R_A0728_v1.md#finding), the blocks contributing to \(q_G\) have exactly the maximal vanishing ideals among the block evaluations of \(T\).
+Equivalently, deletion holds if and only if each \(z\in T\) has a \(w\in T\) with \(zw=0\) and \(z+w\) an affiliated unit.
+For torsion-free \(G\), failure with scalar center-valued dimensions for integral kernels would therefore require a central rational element transcendental over the invariant fraction field of the subgroup of finite conjugacy classes.
+Neither this alternative nor a nonconstant center-valued trace by itself gives a counterexample.
+
+## Extension from algebraic coefficients
+
+Now suppose only that the matrix ranks over \(k=\overline{\mathbb Q}\) have a finite denominator.
+By [C783](../claims/Yin_C_A0783_v1.md#decision-reviewed-scalar-extension) and [R735](../audits/reviews/Yin_R_A0735_v1.md#finding), the equivalence \(D_{\mathbb C}=R_{\mathbb C}\iff D_k=R_k\) holds if both the central test (2) there and a bound on scalar nilpotence indices in \(R_{\mathbb C}\) hold.
+If the central test holds and the two closure equalities differ in truth value, a single finitely generated coefficient extension of \(k\) already gives infinitely many pairwise orthogonal projections with a nonzero common part of their central supports.
+It remains to decide whether the group action rules out that configuration.
+The [specialization criterion in S24](Yin_S_A0024.md#specializing-from-a-finite-denominator) uses the same tests for matrix ranks.
 
 ## Next discriminating steps
 

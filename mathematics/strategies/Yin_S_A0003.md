@@ -42,6 +42,23 @@ For a marked-group or tracial-tuple approximation $G_i\rightarrow G$, transporti
 `JZ19` (with its centralizer tensor lower bound verified in [C2](../claims/Yin_C_A0002_v1.md#statement)) and [C726](../claims/Yin_C_A0726_v1.md#decision-reviewed-tracial-limits) supply rank convergence whenever the approximants are sofic or satisfy uniform linear integral determinant bounds $\mathcal P\ge -Ck$, while `JZLA20` covers virtually locally indicable targets and the [KLS17 descending-chain theorem](../audits/literature/KLS17/Yin_U001.md#precise-coefficient-approximation-and-finite-subgroup-lifting) requires torsion-free quotients with determinant bounds and algebraic coefficients.
 Without a determinant bound or soficity on the approximants, weak spectral convergence alone cannot prevent near-zero singular-value mass from collapsing into the limiting kernel.
 
+## One power for integral coefficients
+
+For a torsion-free group \(G\), [C779](../claims/Yin_C_A0779_v1.md#decision-reviewed-corner-transfer) and [R731](../audits/reviews/Yin_R_A0731_v1.md#finding) replace successive eliminations by solving against an entire invertible submatrix.
+For a nonzero \(m\)-by-\(n\) matrix with complex coefficients spanning dimension \(s+1\) over \(\mathbb Q\), integral matrix ranks on \(G^N\) suffice, where
+\[
+                        N=\binom{s\min(m,n)+1}{s}.
+\]
+Finite presentations are preserved in this reduction.
+The distinction between the full and finitely presented cases still matters, since the word problem of any finitely marked subgroup of a finitely presented group is computably enumerable by substitution of its generators.
+The [closed class in C414](../claims/Yin_C_A0414_v1.md#two-choices-of-word-problem) has no such member.
+
+For [C781](../claims/Yin_C_A0781_v1.md#decision-reviewed-fixed-sparse) and [R732](../audits/reviews/Yin_R_A0732_v1.md#finding), the sparse matrices \(A+xP+yQ\) have a signed monomial determinant when the letters commute.
+There are at most three terms in each row and column.
+On the fixed torsion-free \(J_1\), a failure of A0001 forces their nullities to be dense in the nonnegative reals.
+For A0004 the same test uses the union over odd positive distances of the pairs \(b,s^{-l}bs^l\) in \(U\).
+The groups and pairs are specified before asking whether the rank assertions hold.
+
 ## A relation whose rank changes in the limit
 
 Suppose complex strong Atiyah holds for finitely presented torsion-free groups and fails for some torsion-free group.

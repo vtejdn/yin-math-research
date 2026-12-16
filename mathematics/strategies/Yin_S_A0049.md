@@ -71,6 +71,23 @@ A bound using the lengths of the two elements in the ambient generators may stil
 For a disproof it suffices to make the negative logarithm grow faster than the number of translations weighted by the logarithms of their inverse frequencies, as in C774 (2).
 The separate linear coefficient bound needs only three-term rows and columns over the fixed group with unimodular augmentation, allowing arbitrary labels.
 
+### The cost of individual translations
+
+In the fixed finitely presented torsion-free group of [C782](../claims/Yin_C_A0782_v1.md#decision-reviewed-logarithmic-loss), reviewed in [R734](../audits/reviews/Yin_R_A0734_v1.md#finding), boundedly invertible integral matrices of size \(k\) have \(-\mathcal P\asymp k\log k\) and a computation with \(O(k)\) translations.
+The largest frequency of any one translated label is \(O(k^{1/3})\).
+Every weight \(o(\log t)\) on the inverse frequency ratio \(t\) fails in C774 (2).
+The logarithmic cost is optimal up to constants for this example if all translations are applied directly to integral scalar combinations of the original inputs.
+A computation composing translations could cost less.
+Neither coefficient norm nor matrix size is fixed in this example.
+
+### Keeping the coefficient norm fixed
+
+For every finite list of integral word matrices, [C781](../claims/Yin_C_A0781_v1.md#decision-reviewed-fixed-sparse) and [R732](../audits/reviews/Yin_R_A0732_v1.md#finding) preserve the closure of the simultaneous nullity and logarithm values on one fixed two-generator group \(J_0\) for all groups and \(J_1\) for torsion-free groups.
+Here the word variables range over all tuples in the fixed group.
+One can require any finite pattern of distinct labels, so the infima for fixed size and coefficient norm are unchanged.
+This preserves the complexity question including a possible infimum of \(-\infty\).
+It gives no individual matrix attaining such an infimum.
+
 ## Inputs and obstructions
 
 [C462](../claims/Yin_C_A0462_v1.md#statement) gives arbitrarily negative logarithms at fixed size while the coefficients or group support change.
@@ -82,8 +99,8 @@ The height above does not supply invariance under arbitrary translations when \(
 
 ## Next step and decision conditions
 
-1. Look for repeated blocks, low-rank coefficient matrices or short group words in the construction of C480.
-   Compare the total cost with the negative logarithm before concluding anything about the rate.
+1. In C782 test whether one set of group labels can serve several primes at once.
+   Compare the logarithm of their product with the full cost of the integral corrections on the lines, including translations with different labels at different primes.
 2. In the [free sum argument](../claims/Yin_C_A0691_v1.md#statement), bound the cost of intermediate subspaces without charging again for every refinement.
    Test whether the estimate can depend on the dimension on which a translation acts.
 3. For an individual injective integral Gram matrix \(A\) as in [C461](../claims/Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities), test bounded positive invertible covariances \(C\) with \(\operatorname{Tr}_G(AC)=k\).

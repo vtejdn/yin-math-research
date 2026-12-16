@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test finite-order cyclic-character complex kernel dimensions against trivial-character conical leading ranks on the property-(T) determinant level (C765 and C766), alongside prime-power section obstructions and three-tree tuple-stabilizer projective lifting. |
+| priority | Pursue the cyclic kernel dimensions one character at a time using C770 and the limits on comparing twists in C777. Test the small integral kernels of C779 on groups containing a cyclic subgroup of the full allowed order. |
 
 ## Feedback and lineage
 
@@ -150,9 +150,44 @@ The logarithm at \(s=0\) is finite and nonnegative even before any rank assertio
 The remaining question is whether the derivative divided by the displayed factor lies in \(\ell(G)^{-1}\mathbb Z\) when \(\ell(G)\) is finite.
 Finite jets away from the selected characters can be fixed independently of the kernels, so estimating those jets alone cannot resolve this question.
 
+## Which traces can be compared
+
+On the determinant component of C765, [C777](../claims/Yin_C_A0777_v1.md#decision-reviewed-common-traces) and [R730](../audits/reviews/Yin_R_A0730_v1.md#finding) rule out a finite-dimensional projective representation of any nontrivial twist, even on a finite-index subgroup.
+For a fixed bounded section the orders of the ratio subgroups allowing a common tracial state, or a faithful one, form two finite divisor-closed sets.
+Every nested pair of such sets containing one can occur upon changing the section.
+The individual twisted kernel dimensions are unchanged by the corresponding change of gauge and coefficients.
+In every tracial comparison the two different systems stay apart by the Kazhdan estimate C777 (1).
+The weak closure of their concrete joint representation contains a rectangular unitary even when the norm closure has a common faithful trace.
+These distinctions rule out inferring the individual rank lattice merely from the availability of a joint trace.
+
+## The integral gap in a cyclic corner
+
+By [C779](../claims/Yin_C_A0779_v1.md#decision-reviewed-corner-transfer) and [R731](../audits/reviews/Yin_R_A0731_v1.md#finding), it suffices throughout the bounded torsion class to exclude an integral Gram matrix with kernel dimension strictly between zero and \(1/\ell(G)\).
+One can restrict further to two-generator groups with infinite nontrivial conjugacy classes, no nontrivial finite-dimensional linear representation over any field and a cyclic subgroup of order \(\ell(G)\).
+If \(e\) averages that subgroup, the equivalent test asks whether every nonzero element in \(eD_{\mathbb Q}(G)e\) is injective there.
+It suffices to check the positive contractions obtained from a single off-diagonal entry of an inverse Gram matrix as in C779 (4).
+The reduction can replace the least common multiple \(L\) by \(L^N\) and therefore does not transfer coefficients under a hypothesis confined to one prescribed \(L>1\).
+
+## One group for each factorial
+
+The fixed two-generator group \(J_M\) of [C781](../claims/Yin_C_A0781_v1.md#decision-reviewed-fixed-sparse) and [R732](../audits/reviews/Yin_R_A0732_v1.md#finding) has \(\ell(J_M)=M\) for \(M>0\).
+Use \(M=n!\) and the integral pencils of C781 (1) with at most three terms per row and column.
+To prove A0005 it suffices to find one open interval inside \((0,1)\) omitted by their scaled nullities \(M\nu\) for infinitely many \(n\).
+If a violation exists, every such interval is met for all sufficiently large \(n\).
+The normalization uses both tensor powers and a final cyclic group, so the same implication for a fixed finite torsion bound has not been proved by this argument.
+
+## A fixed integral matrix as the group varies
+
+Apply the integral gap in C779 before the [cyclic construction of C780](../claims/Yin_C_A0780_v1.md#one-fixed-matrix-on-two-generators), checked in [R733](../audits/reviews/Yin_R_A0733_v1.md#finding).
+If A0005 fails, a single integral word matrix \(T\) in two variables has \(\ell(V_m)\nu_{V_m}(T^*T)=\beta^m\) with \(0<\beta<1\) and \(\ell(V_m)=m l^m\) for a fixed \(l\ge2\).
+Thus (1) in C780 for integral matrices already implies A0005 over the complex numbers.
+The matrices in this test are fixed as \(m\) varies, while a hypothesis bounded in \(\ell\) need not see this sequence.
+For a prescribed finite central subgroup the [other construction in C780](../claims/Yin_C_A0780_v1.md#a-prescribed-finite-central-subgroup) keeps the central order fixed and changes one scalar in a Hermitian pencil.
+Within a single twisted algebra of a mixed identity free group the [substitution argument](../claims/Yin_C_A0780_v1.md#what-substitutions-can-do-in-a-single-group) leaves open a discrete nonintegral lattice.
+
 ## Next step and decision conditions
 
 1. **Finite-order cyclic-character kernel dimensions on property-(T) central quotients.**
    Compare complex kernel dimensions at nontrivial finite-order characters of the central cyclic kernel in [C757](../claims/Yin_C_A0757_v1.md#decision-reviewed-universal-center) and [C765](../claims/Yin_C_A0765_v1.md#one-determinant-level-with-the-compression) against the trivial-character conical leading ranks of [C766](../claims/Yin_C_A0766_v1.md#setting-and-conclusions), either controlling the same minors at a finite-order character or isolating a fractional rank denominator exceeding \(\ell(G)=l\).
 2. **Three-tree cyclic-permutation lifting and prime-power homogeneous sections.**
-   Test whether a cyclically permuted three-tree action with equal \(3\)-parts of \(\ell(G_{\mathcal F})\) and \(\ell(G)\) ([C689](../claims/Yin_C_A0689_v1.md#combining-different-chains), [D088](../drafts/Yin_D_A0088.md#a-prime-cyclic-permutation-and-compatible-matrices)) or a prime-power quotient outside elementary-amenable kernel quotients ([C639](../claims/Yin_C_A0639_v1.md#finite-extensions)) admits a homogeneous unit section or projective class outside \(I(G)\), keeping algebraic-to-complex scalar lifting in [S24](Yin_S_A0024.md#route) tied to actual determinant-class hypotheses.
+   Test whether a cyclically permuted three-tree action with equal \(3\)-parts of \(\ell(G_{\mathcal F})\) and \(\ell(G)\) ([C689](../claims/Yin_C_A0689_v1.md#combining-different-chains), [D088](../drafts/Yin_D_A0088.md#a-prime-cyclic-permutation-and-compatible-matrices)) or a prime-power quotient outside elementary-amenable kernel quotients ([C639](../claims/Yin_C_A0639_v1.md#finite-extensions)) admits a homogeneous unit section or projective class outside \(I(G)\), distinguishing the fixed-group coefficient problem in [S24](Yin_S_A0024.md#route) from the class reduction in C779.

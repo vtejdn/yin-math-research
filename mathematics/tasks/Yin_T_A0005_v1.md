@@ -19,7 +19,7 @@ Determine whether every such \(G\) and \(A\) satisfy
    =(\operatorname{Tr}_n\otimes\tau_G)(p_A)
    \in\frac{1}{\ell(G)}\mathbb Z_{\ge 0},
 \]
-where \(\operatorname{Tr}_n(I_n)=n\) and \(\dim_{\mathcal N(G)}\) denotes von Neumann dimension ([Luc02](../audits/literature/Luc02/Yin_U001.md), Definition 1.10).
+where \(\operatorname{Tr}_n(I_n)=n\) and \(\dim_{\mathcal N(G)}\) denotes von Neumann dimension ([Luc02, Definition 1.10, p. 21](../literature/pdf/Luc02--book-manuscript.pdf#page=34)).
 Equivalently, determine whether the analytic matrix rank \(\operatorname{rk}_G(A):=n-\dim_{\mathcal N(G)}\ker\lambda_G(A)\) belongs to \(\ell(G)^{-1}\mathbb Z_{\ge 0}\) for every finite rectangular matrix over \(\mathbb CG\).
 
 ### Reduction to finitely generated groups and scope exclusions

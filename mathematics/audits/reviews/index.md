@@ -704,6 +704,15 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0724](Yin_R_A0724_v1.md#single-relation) | Independent review of the projective classes and marked rank losses from one relation in C772 | [v1](Yin_R_A0724_v1.md) |
 | [Yin_R_A0725](Yin_R_A0725_v1.md#finding) | Independent review of bounded inverse approximation and sparse tests in C773 | [v1](Yin_R_A0725_v1.md) |
 | [Yin_R_A0726](Yin_R_A0726_v1.md#finding) | Independent review of the uniform two-letter, orbit and sparse determinant bounds in C774 | [v1](Yin_R_A0726_v1.md) |
+| [Yin_R_A0727](Yin_R_A0727_v1.md#finding) | Independent review of the radical, coamenable subgroups and the lift at the threshold in C775 | [v1](Yin_R_A0727_v1.md) |
+| [Yin_R_A0728](Yin_R_A0728_v1.md#finding) | Independent review of central scalar specialization and comparison of block ranks in C778 | [v1](Yin_R_A0728_v1.md) |
+| [Yin_R_A0729](Yin_R_A0729_v1.md#finding) | Independent review of the periodic weights and the two-step path comparisons on Promislow powers in C776 | [v1](Yin_R_A0729_v1.md) |
+| [Yin_R_A0730](Yin_R_A0730_v1.md#finding) | Independent review of common traces, ranks and changes of section at central characters in C777 | [v1](Yin_R_A0730_v1.md) |
+| [Yin_R_A0731](Yin_R_A0731_v1.md#finding) | Independent review of the integral rank lattice tests and simultaneous block elimination in C779 | [v1](Yin_R_A0731_v1.md) |
+| [Yin_R_A0732](Yin_R_A0732_v1.md#finding) | Independent review of the fixed marked groups, spectral approximation and sparse nullity tests in C781 | [v1](Yin_R_A0732_v1.md) |
+| [Yin_R_A0733](Yin_R_A0733_v1.md#finding) | Independent review of small positive nullities at bounded torsion and in one central character in C780 | [v1](Yin_R_A0733_v1.md) |
+| [Yin_R_A0734](Yin_R_A0734_v1.md#finding) | Independent review of logarithmic loss per translation in a fixed torsion-free group in C782 | [v1](Yin_R_A0734_v1.md) |
+| [Yin_R_A0735](Yin_R_A0735_v1.md#finding) | Independent review of scalar extension from a finite denominator over an algebraically closed field in C783 | [v1](Yin_R_A0735_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

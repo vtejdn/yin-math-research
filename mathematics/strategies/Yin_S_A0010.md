@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test finite support and simultaneous cancellation in the canonical group basis, using C771 to separate them from trace agreement on a prescribed finite set and from infinite absolutely summable support. |
+| priority | Use C776 to test which supports force all weighted shifts with constant path ratios to give a twisted group algebra. For amenable groups outside the elementary amenable class, test whether the same relations already force finite-column injectivity. |
 
 ## Current allocation
 
@@ -56,6 +56,16 @@ One may prescribe a finite set of trace agreements before choosing the quotient 
 The diagonal representation detects the missing coefficients.
 In the regular representation an absolutely summable square-zero example satisfies the full group trace condition but has infinite tensor rank after applying the group diagonal.
 Neither construction gives a finite group-ring zero divisor.
+
+## Two-step paths on one explicit support
+
+For the fourteen labels of [C776](../claims/Yin_C_A0776_v1.md#decision-reviewed-path-ratios) and [R729](../audits/reviews/Yin_R_A0729_v1.md#finding), compare two paths with the same product, allowing a step equal to the identity.
+If the ratio of the products of the edge weights is independent of the starting site for every comparison, the weighted shifts define a projective representation of the Promislow group, also for the Cartesian powers of that support.
+The twisted group algebra then acts injectively for every nonzero finite convolution.
+Uniformly bounded weights bounded away from zero give limiting rank density one if the ratios approach constants in mean on the Følner sets.
+For the same support in the \(n\)-fold power, arbitrary periodic phases permit upper density at most \((47/48)^n\) even with all the diagonal unitary equivalences.
+Unique matchings alone cannot certify density above \((13/14)^n\).
+Thus this obstruction already occurs inside a virtually abelian group where the original, untwisted domain assertion holds.
 
 ## First discriminating step and decision conditions
 
