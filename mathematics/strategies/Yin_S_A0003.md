@@ -42,6 +42,17 @@ For a marked-group or tracial-tuple approximation $G_i\rightarrow G$, transporti
 `JZ19` (with its centralizer tensor lower bound verified in [C2](../claims/Yin_C_A0002_v1.md#statement)) and [C726](../claims/Yin_C_A0726_v1.md#decision-reviewed-tracial-limits) supply rank convergence whenever the approximants are sofic or satisfy uniform linear integral determinant bounds $\mathcal P\ge -Ck$, while `JZLA20` covers virtually locally indicable targets and the [KLS17 descending-chain theorem](../audits/literature/KLS17/Yin_U001.md#precise-coefficient-approximation-and-finite-subgroup-lifting) requires torsion-free quotients with determinant bounds and algebraic coefficients.
 Without a determinant bound or soficity on the approximants, weak spectral convergence alone cannot prevent near-zero singular-value mass from collapsing into the limiting kernel.
 
+## A relation whose rank changes in the limit
+
+Suppose complex strong Atiyah holds for finitely presented torsion-free groups and fails for some torsion-free group.
+By [C772](../claims/Yin_C_A0772_v1.md#decision-reviewed-dyadic-classes) and [R724](../audits/reviews/Yin_R_A0724_v1.md#single-relation), on one finitely generated torsion-free wreath product the formal localization \(B\) at the matrices invertible in the affiliated algebra has a selfadjoint element \(a\) evaluating to a projection of trace \(1/2\).
+Put \(I=B(a^2-a)B\).
+For every positive \(l\) the cokernel of \(K_0(B)\to K_0(B/I^l)\) contains a copy of \(\mathbb Z[1/2]/\mathbb Z\).
+One integral matrix encoding the defect loses one unit of rank along a marked limit.
+A faithful group representation whose trace agrees with the regular trace on an arbitrarily large prescribed ball can exhibit the same projective obstruction.
+Any exclusion by lifting classes must use more of the regular representation than such a finite trace comparison.
+The half projection already lies in the actual division closure, so it does not witness a failure of A0003.
+
 ## First discriminating step
 
 Because finite-interval and rational-conjugacy graph approximations are settled by [C377 v12](../claims/Yin_C_A0377_v12.md#decision-reviewed-rationally-conjugate-edges), active work targets the marked-continuity frontier $\mathsf C$ isolated by [C447](../claims/Yin_C_A0447_v1.md#decision-reviewed-rank-jumps), [C448](../claims/Yin_C_A0448_v1.md#decision-reviewed-injective-determinants), [C461](../claims/Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities), [C726](../claims/Yin_C_A0726_v1.md#decision-reviewed-tracial-limits), and [C727](../claims/Yin_C_A0727_v1.md#decision-reviewed-common-supremum).

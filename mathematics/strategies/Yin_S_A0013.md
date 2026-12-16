@@ -114,7 +114,9 @@ This removes all torsion-group determinant hypotheses from the graph theorem whi
 
 ## Testing the smaller division closure
 
-For any finitely generated torsion-free group \(G\) with \(d(G)<\infty\), the HNN and free-product embedding \(G\hookrightarrow P\) of [C746](../claims/Yin_C_A0746_v1.md#decision-reviewed-embedding) ([R697](../audits/reviews/Yin_R_A0697_v1.md#finding), pursued in [Yin_S_A0047](Yin_S_A0047.md#the-comparison-on-the-original-subgroup)) embeds \(G\) into a finitely presented torsion-free overgroup \(P\) with all nonidentity conjugacy classes infinite and satisfying the closure identities:
+For any countable torsion-free group \(G\) with \(d(G)<\infty\), [C746](../claims/Yin_C_A0746_v1.md#decision-reviewed-embedding) and [R697](../audits/reviews/Yin_R_A0697_v1.md#finding) give a finitely generated torsion-free overgroup \(P\) with all nonidentity conjugacy classes infinite.
+For a recursively presented input the overgroup can be taken finitely presented.
+The comparison in [S47](Yin_S_A0047.md#the-comparison-on-the-original-subgroup) uses the identities
 \[
    D_P=R_P,\qquad D_P\cap U_G=R_G.
 \]

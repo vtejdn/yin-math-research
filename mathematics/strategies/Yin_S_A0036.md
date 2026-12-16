@@ -135,6 +135,21 @@ It supplies no upper bound for rank at a particular finite-order character.
 A useful comparison would control in that character the same minors that have a nonzero leading term, or find a specific rank missing from the lattice.
 No group in this component calculation has been shown to violate the complex denominator.
 
+## A derivative detecting the finite characters
+
+For a central extension \(H\) by \(\mathbb Z^r\) with bounded section cocycle, let \(G=H/\langle z_i^{l_i}:1\le i\le r\rangle\).
+For a lift \(L\) of a complex matrix \(B\) over \(G\), [C770](../claims/Yin_C_A0770_v1.md#decision-reviewed-central-derivative) and [R722](../audits/reviews/Yin_R_A0722_v1.md#finding) give the injective positive matrix
+\[
+ A=\left((L^*L)^2+\sum_i |z_i^{l_i}-1|^2 I\right)^r,\qquad
+ \left.\frac{d}{ds}\right|_{0+}\mathcal P_H(A+s^2I)
+   =\frac{\pi\,\operatorname{vol}(B^r_1)}{(2\pi)^r}\dim_G\ker B .
+\]
+Here \(B^r_1\) is the real Euclidean unit ball.
+The factor is one for a cyclic kernel.
+The logarithm at \(s=0\) is finite and nonnegative even before any rank assertion.
+The remaining question is whether the derivative divided by the displayed factor lies in \(\ell(G)^{-1}\mathbb Z\) when \(\ell(G)\) is finite.
+Finite jets away from the selected characters can be fixed independently of the kernels, so estimating those jets alone cannot resolve this question.
+
 ## Next step and decision conditions
 
 1. **Finite-order cyclic-character kernel dimensions on property-(T) central quotients.**

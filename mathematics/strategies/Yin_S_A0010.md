@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Determine whether a scalar square-zero witness on a torsion-free amenable group outside elementary amenable nilpotent-ideal intersection (C690) can satisfy higher-order moment and C*-assembly spectral-pinch constraints after zeroth and first moments vanish. |
+| priority | Test finite support and simultaneous cancellation in the canonical group basis, using C771 to separate them from trace agreement on a prescribed finite set and from infinite absolutely summable support. |
 
 ## Current allocation
 
@@ -48,7 +48,18 @@ Within polynomial-current transformations $F=p(T_D)D$ preserving $\operatorname{
 Adopting `Ope26g` Theorem 1.1 ([R308](../audits/reviews/Yin_R_A0308_v1.md#support-theorem)), [C378 v2](../claims/Yin_C_A0378_v2.md#decision-reviewed-infinite-square-zero-orbits) ([R302 v2](../audits/reviews/Yin_R_A0302_v2.md#whole-finding)) proves that every nonzero square-zero scalar in a torsion-free group algebra generates an infinite linearly independent current orbit $\{T_D^n D\}_{n\ge 0}$ and infinite positive spectrum of $D^*D$.
 The prime augmented star-algebra controls [L87 v1](../ledger/Yin_L_A0087_v1.md#route-consequence) ([R310](../audits/reviews/Yin_R_A0310_v1.md#whole-finding)) and [L87 v2](../ledger/Yin_L_A0087_v2.md#regular-ranks) ([R310 v2](../audits/reviews/Yin_R_A0310_v2.md#whole-finding)) demonstrate that faithful finite trace, augmentation-rank idempotent integrality, and infinite current orbits coexist with a square-zero element in non-canonical representations even when the underlying torsion-free generating group embeds into a pro-$5$ analytic group satisfying strong Atiyah, so any successful amenable proof must use the canonical group basis, Følner geometry, or $C^*_r(G)$ assembly directly.
 
+## What the two square-zero examples separate
+
+On the same torsion-free virtually abelian group with finite abelianization, [C771](../claims/Yin_C_A0771_v1.md#decision-reviewed-two-models) and [R723](../audits/reviews/Yin_R_A0723_v1.md#finding) separate two requirements on a putative example.
+An integral finite sum \(D\) has nonzero square in the group ring, but its image has square zero in a prime quotient satisfying the idempotent trace and determinant tests.
+One may prescribe a finite set of trace agreements before choosing the quotient and the sum.
+The diagonal representation detects the missing coefficients.
+In the regular representation an absolutely summable square-zero example satisfies the full group trace condition but has infinite tensor rank after applying the group diagonal.
+Neither construction gives a finite group-ring zero divisor.
+
 ## First discriminating step and decision conditions
 
-Test whether a square-zero witness $D\in\mathcal O_K[G]$ on a torsion-free amenable group whose first two domain-quotient fiber moments vanish ([C425](../claims/Yin_C_A0425_v1.md#decision-reviewed-first-order-tests)) and whose support subgroup admits no nonconstant real character ([L86](../ledger/Yin_L_A0086_v1.md)) encounters a second- or higher-order obstruction in ideal quotients or violates the simultaneous $C^*_r(G)$ quarter-norm versus logarithmic Mahler-trace pinch of [L95](../ledger/Yin_L_A0095_v1.md#formal-noncommutative-rational-series-exploration) Proposition 3(2).
-Curtail abstract tracial-star-algebra current identities that fail the [L87 v1](../ledger/Yin_L_A0087_v1.md#route-consequence) control, and delegate nonamenable modular product-table or $\widetilde A_2$ building-lattice tests to [Yin_S_A0009](Yin_S_A0009.md#current-allocation).
+Test whether the exact identities on the finitely many slices of \(\Delta(D)=\sum_g D_g g\otimes g\) force a proper support reduction for a minimal square-zero element.
+Keep the relations on all equal-product classes when using the moment constraints of [C425](../claims/Yin_C_A0425_v1.md#decision-reviewed-first-order-tests).
+Discard tests that also hold for both examples without connecting the two missing requirements.
+The nonamenable product-table and building-lattice tests remain in [S9](Yin_S_A0009.md#current-allocation).
