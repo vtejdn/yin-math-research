@@ -761,6 +761,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0781](Yin_R_A0781_v1.md#finding) | Independent review of the quotient counts for triples and the forced repetition in C827. | [v1](Yin_R_A0781_v1.md) |
 | [Yin_R_A0782](Yin_R_A0782_v1.md#finding) | The second spectral calculation on matching directions and exclusion of column parts of size four. | [v1](Yin_R_A0782_v1.md) |
 | [Yin_R_A0783](Yin_R_A0783_v1.md#finding) | Five columns per part, transitive direction counts and the two triangles in C829. | [v1](Yin_R_A0783_v1.md) |
+| [Yin_R_A0784](Yin_R_A0784_v1.md#finding) | Independent review of rank approximation over ordered amenable and elementary amenable quotients. | [v1](Yin_R_A0784_v1.md) |
+| [Yin_R_A0785](Yin_R_A0785_v1.md#finding) | Partial review of rational subprojections, angular contractivity on a projection and fixed-size separation. Supporting evidence remains to be checked. | [v1](Yin_R_A0785_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

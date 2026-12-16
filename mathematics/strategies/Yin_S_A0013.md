@@ -244,6 +244,30 @@ The same projection witnesses failure on every intermediate finitely generated g
 This permits the search under bounded nilpotence to concentrate on groups with finite abelianization.
 It leaves open whether that index is bounded and whether a missing projection ever occurs for a torsion-free group.
 
+## Rank approximation and exact membership
+
+For a normal subgroup \(N\), assume the division and regular closures of \(\mathbb CN\) have the same closure in rank distance.
+In [C830](../claims/Yin_C_A0830_v1.md#decision-reviewed-ordered-approximation) and [R784](../audits/reviews/Yin_R_A0784_v1.md#finding) this passes to \(G\) for an ordered amenable quotient or an elementary amenable quotient.
+Finite-index extensions and directed unions preserve the property.
+A leading coordinate of the finite coset image gives a square unit and a relative inverse on a large part of the image.
+Thus every solution of the unrestricted equation agrees with a rational element on a projection of arbitrarily small trace deficit.
+The estimate does not give one finite image attaining the entire dimension.
+
+[C831](../claims/Yin_C_A0831_v1.md#decision-partial-review) asks when the projection can be rational and what strict angular probability on that projection implies.
+The [partial review R785](../audits/reviews/Yin_R_A0785_v1.md#finding) leaves source and dependency checks open.
+The candidate separates agreement on large projections from agreement at a bounded size of affine realization.
+It uses a descending chain of rank sublevels just above the rank of a square pivot to obtain separation at fixed size.
+No uniform bound on the sizes follows from C830.
+
+A related open test uses the relation matrix \(K\) in [C131 v4](../claims/Yin_C_A0131_v4.md#statement).
+For fixed \(u\), compare witnesses with \(\dim V_0=n\) and \(\dim_G\ker K^*\) approaching zero to witnesses allowing \(n\) to increase.
+In the first case, write the normalized row as \(w=s^{-1}v\) and choose an affine column \(F\) for the output, so that \(wK=\epsilon\) and \(wF=u\).
+The matrix with rows \([K,F]\) and last row \([\epsilon,u]\) then has rank at most \(n\).
+Test whether the generic rank on this closed parameter set gives a full row rank \(K\) by [C128](../claims/Yin_C_A0128_v1.md#statement), after clearing \(u\) by a fixed denominator.
+For growing \(n\), the proposed comparison is to impose \(v_i b_{ij}\in D_G\) with a row of multipliers \(b_{ij}\in D_G\) of rank close to one for each of finitely many entries \(v_i\in R_G\).
+The graph equations of [C399 v4](../claims/Yin_C_A0399_v4.md#dimension-groups-for-regular-closures) and the kernel columns of [C134](../claims/Yin_C_A0134_v1.md#statement) suggest these multipliers over a coamenable subgroup with regular division closure.
+The outstanding checks are to bound the full space of local maps after adjoining the rational realizations and to realize those spaces with the prescribed ranges using the relator construction of C131 v4.
+
 ## Next discriminating steps
 
 1. **Directed subtree generation for single-family range-coset elimination ([C763](../claims/Yin_C_A0763_v1.md#amenable-subgroups-and-comparison-at-an-incidence)).**
