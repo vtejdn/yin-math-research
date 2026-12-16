@@ -221,6 +221,21 @@ Consequently any graph with these products at the vertices and arbitrary amenabl
 The [independent review](../audits/reviews/Yin_R_A0679_v1.md#finding) also covers the reduction within one vertex.
 No conclusion on the determinant sign of the whole graph follows here.
 
+## The graph alternative within torsion-free groups
+
+By [C737](../claims/Yin_C_A0737_v1.md#decision-reviewed-torsion-free-descent), if a graph of torsion-free groups with integral complex ranks at the vertices and locally virtually abelian edges fails integrality, then some finitely generated torsion-free group has a positive injective integral Gram matrix of determinant zero.
+In particular the conditional transfer here needs no determinant hypothesis on any group with torsion.
+It uses the [two possible outcomes of strong Atiyah](Yin_S_A0013.md#removing-the-hypothesis-on-groups-with-torsion) and gives no assertion of the individual determinant hypothesis itself.
+
+## Integral ranks through the cyclic embeddings
+
+The [embedding in C745](../claims/Yin_C_A0745_v1.md#decision-reviewed-all-moduli) preserves integral complex ranks on all powers for a finitely generated group.
+It also preserves them for a countable restricted product of finitely generated groups when the corresponding mixed products with repetitions have integral ranks.
+For a general countable group the argument additionally requires the determinant bound on every power, to pass to the marked limits.
+The [review](../audits/reviews/Yin_R_A0696_v1.md#finding) includes the different uses of finiteness in these three cases.
+This does not treat the integrality of a new mixed product.
+A more useful test would preserve the entire rank subgroup and its restrictions when passing from one recursively presented group to a finitely presented group.
+
 ## Decision conditions and contribution
 
 Continue if the probe produces a division criterion under weaker hypotheses than known transfer theorems, or an explicit rational obstruction in the actual analytic closure.

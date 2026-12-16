@@ -109,6 +109,19 @@ In particular this gives the missing Sylow values at the first precision, on the
 A failure for even one prime at one power of a group satisfying the stable finiteness hypotheses would suffice to disprove that implication.
 For separation in A0008 retain the need to determine evaluation faithfulness on the resulting example.
 
+## Comparing tests on one ring with tests on powers
+
+For the order relation on matrix ranks, [C738](../claims/Yin_C_A0738_v1.md#decision-reviewed-modular-inverses) and [S37](Yin_S_A0037.md#a-test-using-integral-lifts) identify the exact obstruction to domination by integral lifts.
+To detect an obstruction with a specified group-ring support, [C742](../claims/Yin_C_A0742_v1.md#decision-reviewed-walk-weights) permits projection along either factor of a modular factorization.
+After diagonal changes of bases one can require that the products around closed walks in each of the two supports generate the whole group.
+The infimum of the width ratios, capped at one, is unchanged on passing to a subgroup with amenable coset action.
+
+For stable finiteness itself, [C744 v2](../claims/Yin_C_A0744_v2.md#decision-reviewed-power-tests) embeds all powers at once into a group for which stable finiteness alone is equivalent to the tests on those powers.
+Deletion of a vertex now uses a free kernel, allowing arbitrary groups at the vertices subject to the finite product tests.
+The presentation over the given vertex group requires finitely many extra generators and relations exactly when the vertex group is finitely generated.
+The [first review](../audits/reviews/Yin_R_A0695_v1.md#finding) identified the missing condition and the [second review](../audits/reviews/Yin_R_A0695_v2.md#finding) covers its necessity and sufficiency.
+This construction leaves open whether a group **itself** can have a first failure on a higher power.
+
 ## Next step and decision conditions
 
 For a possible separation, determine whether stable finiteness on every power can survive loss of rank on an element of infinite order.

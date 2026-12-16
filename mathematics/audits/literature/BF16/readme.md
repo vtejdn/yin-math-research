@@ -11,3 +11,9 @@ Theorem A requires closure under subgroups and finite direct products and residu
 Corollary B(2) concerns local embeddability into finite groups of a fixed prime power order.
 The two tests have different conclusions.
 I checked the formulations for comparison, without a separate proof audit.
+
+For the graph product kernel in [C741](../../../claims/Yin_C_A0741_v1.md#the-kernel-and-the-stable-finiteness-tests), on 16 December 2026 UTC I checked [Theorem A on p. 2](../../../literature/pdf/BF16--arxiv-v2.pdf#page=2), [Fact 2.2 on p. 4 and Lemma 3.2 and its proof on p. 5](../../../literature/pdf/BF16--arxiv-v2.pdf#page=4).
+Deleting a vertex exhibits the special amalgam over the link.
+To separate a retract, one uses the product of a finite quotient and its composite with the retraction.
+The image of the retract is diagonal, so any element whose two coordinates differ is separated.
+These are precedents for the local proof.

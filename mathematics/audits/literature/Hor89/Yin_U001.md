@@ -37,3 +37,11 @@ This source is attribution and corroboration for that standard step; it supplies
 The ordinary Frechet closed graph theorem and Baire category theorem remain standard functional-analysis inputs with their concrete applicability checked in the [historical Yin_C_F0104 review](../../reviews/Yin_R_F0114_v1.md#original-f0040-account).
 That original finding retains an unknown initial-context relationship, separately from the later isolated finding in the same review home.
 No priority claim, project Claim or Role is assigned to this known continuity theorem.
+
+## Separation from a closed convex set
+
+On 16 December 2026 UTC I checked [Theorem 2.3.2 and its proof, printed p. 28](../../../literature/pdf/Hor89.pdf#page=36) in the locally retained lectures.
+In a locally convex topological vector space a point outside a closed convex set can be separated from it by a continuous linear functional with a strictly positive lower bound on the absolute difference.
+For a real normed space, convexity gives a single sign for that difference, which can be made positive by changing the functional's sign.
+I accept this form for separating zero from the closed convex set of tuples of translation differences in [C742](../../../claims/Yin_C_A0742_v1.md#a-finite-set-in-a-coset-action).
+This later inspection leaves the earlier record of the different passage unchanged.

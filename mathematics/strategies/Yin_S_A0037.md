@@ -223,3 +223,19 @@ Other stabilizers can be tested using permutation modules over the given group.
 If the [extension in S40](Yin_S_A0040.md#stable-finiteness-on-permutation-modules) preserves the determinant bound, one can impose these inequalities at once on all subgroup pairs, including those inside the common kernel of the sofic images.
 Then on amenable subgroups even the higher-precision ranks are fixed by finite matrices on Følner sets.
 Test whether these extra comparisons follow from the single-group bound for stabilizers which cannot be reached by a map to a sofic group.
+
+## A test using integral lifts
+
+For a fixed prime \(p\), [C738](../claims/Yin_C_A0738_v1.md#decision-reviewed-modular-inverses) characterizes the existence of a single Sylvester rank on \(\mathbb F_pG\) below the regular ranks of **all** integral lifts.
+The precise condition is full regular rank for \(I+pB\) for each integral square \(B\).
+On all powers the same equivalence permits symmetry, consistency and multiplicativity across coordinates.
+The proof conditions a rank by a series of tensor products before imposing multiplicativity, so that each bound still holds after further conditioning.
+With \(D^\infty(G)\) one obtains, in addition, full rank modulo \(p\) for every integral full-rank matrix of logarithm zero, and faithfulness in the absence of elements of order \(p\).
+[R689](../audits/reviews/Yin_R_A0689_v1.md#finding) also covers the support estimates and the kernel when torsion is present.
+
+For the comparison on \(H/L\), [C739](../claims/Yin_C_A0739_v1.md#decision-reviewed-lamp-comparisons) only needs that same inverse test on **one** extension by a restricted sum of lamps.
+Using \(G\) as the set of sites already gives all locally finite \(L\), the estimate \(1/s\) for a nonzero leading digit with support size \(s\), and stable finiteness of the original group ring.
+The restriction \(D(G)\) still enters the other direction of the comparison of the two evaluations.
+[R690](../audits/reviews/Yin_R_A0690_v1.md#finding) checks the finite certificate, including the use of a torsion-free lamp.
+The [new use of diffuse groups in S46](Yin_S_A0046.md#the-size-of-the-rank-loss) distinguishes the sign on these extensions from their stable finiteness problem.
+It remains to recover the comparison from the hypothesis on the original group alone.

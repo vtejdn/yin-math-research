@@ -532,3 +532,11 @@ Use [C728 (3)](../claims/Yin_C_A0728_v1.md#decision-reviewed-sofic-kernel) and t
 Under individual determinant class throughout all groups, [C734](../claims/Yin_C_A0734_v1.md#decision-reviewed-directed-unions) allows locally virtually abelian edges with just the individual vertex denominator hypothesis.
 The least common multiple of the vertex denominators may be infinite in either argument.
 This shows why unbounded nilpotence indices, necessary for failure of deletion under the latter hypothesis, do not suffice to decide deletion in this approach.
+
+## Removing the hypothesis on groups with torsion
+
+In [C737](../claims/Yin_C_A0737_v1.md#graphs-without-a-failure-hypothesis) the graph consequence now needs individual determinant class only on torsion-free groups.
+If strong Atiyah holds there, the actual division closure on the graph group is a division ring.
+If it fails, [the torsion-free construction in S44](Yin_S_A0044.md#torsion-free-descent-by-keeping-a-single-iterate) gives comparison on the locally virtually abelian edges and C694 gives the actual vertex closure equalities under finite denominators individually.
+Thus the unrestricted finite-rank criterion holds on finitely generated graph groups under these hypotheses in either case.
+A failure under the group and graph hypotheses alone would disprove individual determinant class in the torsion-free class by an injective Gram matrix.
