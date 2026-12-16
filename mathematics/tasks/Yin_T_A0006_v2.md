@@ -21,7 +21,7 @@ The [completed v1 negative resolution](Yin_T_A0006_v1.md#decision-negative-resol
  \inf_{B\in M_n(\mathbb Z[G_D])}\mathcal P_{G_D}(B)=-\infty.
 \]
 Thus no matrix-independent constant lower bound \(\mathcal P_G(B)\ge -C(G,k)>-\infty\) can hold across \(M_k(\mathbb ZG)\).
-This upgraded contract asks whether \(\mathcal P_G(B)\) nevertheless admits a **finite lower bound** in the two remaining natural senses, tracked both for all discrete groups and for the torsion-free class central to the Atiyah conjectures:
+This upgraded contract asks whether \(\mathcal P_G(B)\) admits a finite lower bound or can diverge to \(-\infty\) (or grow unboundedly below on bounded-complexity families) at the two remaining natural levels, tracked both for all discrete groups and for the torsion-free class central to the Atiyah conjectures:
 
 1. **Individual lower bound (\(L^2\)-determinant class finiteness).**
    Determine whether every discrete group \(G\) (and, specifically, every torsion-free discrete group \(G\)), every \(k\ge 1\), and every \(B\in M_k(\mathbb ZG)\) satisfy
@@ -44,7 +44,7 @@ This upgraded contract asks whether \(\mathcal P_G(B)\) nevertheless admits a **
 Right-coset decomposition of \(\ell^2(G)\) preserves \(\mathcal P_G(B)\) upon passing to the finitely generated support subgroup \(H=\langle\bigcup_{i,j}\operatorname{supp}(B_{ij})\rangle\le G\), so both questions (1) and (2) reduce to finitely generated discrete groups.
 
 Completion of this upgraded Task requires resolving the lower-bound hierarchy with complete proofs or fully audited counterexamples and an independent full-chain review covering the exact contract:
-- Either prove individual determinant-class finiteness (1) across all discrete groups (or prove (1) for torsion-free groups while exhibiting an audited divergence \(\mathcal P_G(B)=-\infty\) with torsion) and settle whether a complexity-controlled lower bound (2) in \((k,\|B\|_{\ell^1})\) holds or fails on bounded-\(\ell^1\)-norm sequences;
+- Either prove individual determinant-class finiteness (1) across all discrete groups (or prove (1) for torsion-free groups while exhibiting an audited divergence \(\mathcal P_G(B)=-\infty\) with torsion) and decide symmetrically — by universal proof or explicit counterexample sequence — whether complexity-controlled and template-uniform lower bounds (2) in \((k,\|B\|_{\ell^1})\) hold or fail;
 - Or exhibit an explicit discrete group \(G\), an integer \(k\ge 1\), and a matrix \(B\in M_k(\mathbb ZG)\) with \(\mathcal P_G(B)=-\infty\) (\(\det_{\mathcal N(G)}^{(1)}(B)=0\)), which simultaneously refutes both (1) and (2) for that group class, and determine whether such divergence can occur on a torsion-free group.
 Partial resolutions establishing (2) for restricted group classes, sharpening the optimal growth rate of \(F(k,\|B\|_{\ell^1})\) beyond \(\log(\|B\|_{\ell^1}+1)\), or separating fixed-template lower bounds from varying-support \(\|B\|_{\ell^1}\)-bounds count as substantive progress without closing the full contract prematurely.
 

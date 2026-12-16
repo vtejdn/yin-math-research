@@ -58,8 +58,8 @@ Neither a bounded scalar affiliated output, membership in \(C^*(X)\), a norm lim
 
 | Family or mechanism | Inherited question and boundary |
 | --- | --- |
-| Holomorphic R-diagonal models | For finite free identically distributed bounded R-diagonal families, investigate actual positive-word evaluation, coefficient recognizability and bounded scalar reconstruction. The multivariable positive-word rational-to-recognizable interface remains a concrete test. Preserve the distinction between the chosen holomorphic subclass and all affiliated rational elements. |
-| Analytic free transport | For \(Y=F(S)\), with \(S\) a finite standard semicircular tuple and an invertible analytic transport, seek explicit verified hypotheses for each property separately. State the analytic inverse and perturbation range; do not infer equality of rational fields from equality of generated operator algebras. |
+| Holomorphic R-diagonal models | For finite free identically distributed bounded R-diagonal families, determine whether actual positive-word evaluation, coefficient recognizability and bounded scalar reconstruction hold on explicit nondegenerate classes or fail by counterexample. The multivariable positive-word rational-to-recognizable interface remains a concrete test. Preserve the distinction between the chosen holomorphic subclass and all affiliated rational elements. |
+| Analytic free transport | For \(Y=F(S)\), with \(S\) a finite standard semicircular tuple and an invertible analytic transport, determine separately for each property whether it holds under explicit verified analytic-transport hypotheses or fails by counterexample even under regular small-perturbation bi-analytic transport. State the analytic inverse and perturbation range; do not infer equality of rational fields from equality of generated operator algebras. |
 | Structural sufficient mechanisms | Pursue finite residual reconstruction, suitable homogeneous norm bounds, quantitative regularity and rational coordinate changes as methods for these remaining model questions. A named exact interface must justify a new test; this is not an unrestricted universal positive conjecture. |
 
 The coordinating route is [Yin_S_F0007](../strategies/Yin_S_F0007.md#s_f0007); [Yin_S_F0009](../strategies/Yin_S_F0009.md#s_f0009) and [Yin_S_F0010](../strategies/Yin_S_F0010.md#s_f0010) retain their model mechanisms and unfinished obligations.
@@ -97,8 +97,8 @@ This transfer does not authorize manuscript revision or a new main-theorem desig
 This is the inherited sufficient-condition/model exploration, not a new assertion that either displayed property holds universally.
 No exhaustive classification or deadline is imposed.
 Record the two properties separately in each assigned model family.
-A useful outcome is a precise structural sufficient theorem verified on a substantial stated family, or a rigorous counterexample/obstruction deciding a precisely identified proposed implication.
-Preserve the unresolved wider model question when an obstruction only defeats a method.
+A valid resolution of a target property on an assigned model branch is either a precise structural sufficient theorem verified on a substantial nondegenerate regime of that model, or a rigorous counterexample demonstrating failure even in the standard regular regime of that model (such as finite free identically distributed bounded R-diagonal positive-word expressions or small-perturbation invertible bi-analytic free transport), paired with any sharp subregime boundary.
+Preserve the unresolved wider model question when an obstruction only defeats an auxiliary proof method rather than the model property itself.
 
 A final completion decision needs a contract comparison covering both properties, both assigned model branches and the actual structural scope, supported by complete independent reviews of the results being accepted.
 Existing examples, literature audits, or a positive result for one property alone do not automatically close the inherited programme.

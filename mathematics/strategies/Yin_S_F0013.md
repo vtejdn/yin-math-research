@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test proposed sufficient hypotheses against simpler selfadjoint bounded-dual examples. |
+| disposition | paused |
+| priority | Paused following retirement of Yin_T_F0003_v2; reopen only if Yin reactivates a scoped bounded-closure hypothesis test or transfers the two-generator selfadjoint bounded-dual question to an active Task. |
 
 The Route section owns the current allocation.
 Dated outcomes, earlier authorizations and superseded allocations below retain their recorded scope.

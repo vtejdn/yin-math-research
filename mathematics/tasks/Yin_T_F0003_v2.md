@@ -10,7 +10,7 @@ The counterexample search is a test of candidate hypotheses for the equality, ra
 The earlier completion and its [pending independent completion-chain inspection](Yin_T_F0003_v1.md#pending-independent-completion-chain-inspection) retain their exact scope; this continuation does not claim that inspection was performed.
 
 ## Current decision
-[Selected decision](#decision-continued-with-selfadjoint-tests)
+[Selected decision](#decision-retired-2026-12-16)
 
 ## Research contract
 
@@ -79,3 +79,16 @@ The user's instruction authorizes continuing the incorporated search under the e
 | Relation | Target | Scope |
 | --- | --- | --- |
 | contract | [Research contract](#contract) | General bounded rational-closure conditions, the retained scalar problem and the incorporated selfadjoint bounded-dual test branch. |
+
+### Decision retired-2026-12-16
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-16T11:06 |
+| status | retired |
+| authority | Yin explicitly instructed closing Yin_T_F0003_v2 during the repository-wide audit of open-ended exploratory Task contracts. |
+| reason | Stop pursuing this open-ended general sufficient-condition continuation and its incorporated two-generator selfadjoint bounded-dual simplification search without asserting a mathematical resolution; the completed v1 theorems and independently reviewed or self-reviewed Claims (including Yin_C_F0087 through Yin_C_F0091, Yin_C_F0012_v3 and Yin_C_F0369_v1) remain preserved at their stated scopes, while model-specific bounded-closure questions continue in Yin_T_F0006, Yin_T_F0007 and Yin_T_F0009. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| contract | [Research contract](#contract) | Unfinished general bounded rational-closure sufficient-condition search, scalar-to-matrix comparison, two-generator selfadjoint bounded-dual simplification, and the pending independent completion-chain inspection from v1 preserved without claiming mathematical resolution. |

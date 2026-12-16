@@ -7,7 +7,7 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Common-parent contract](../tasks/Yin_T_F0018_v1.md#contract) | Test geometric partial optimization of positive scale and asymmetric variables as a route to exact common-parent reductions. |
+| [Common-parent contract](../tasks/Yin_T_F0018_v2.md#contract) | Test geometric partial optimization of positive scale and asymmetric variables either toward an exact finite-dimensional common-parent reduction or toward a class-wide impossibility obstruction. |
 
 ## Route
 
@@ -45,4 +45,4 @@ The route is paused after the authorized additional round, not declared refuted 
 Do not repeat the positive-reference fiber, stable-domain substitution or symmetry-only gauge proposal without changing the mathematical mechanism that their counterexamples address.
 A useful reconsideration would give an explicit partial-duality or repolarization map with common admissible variables and justified optimization orders, bypassing those precise obstructions.
 The existing HS-side retraction may then serve as an input, but its value inequality alone does not recover the general objective.
-Another research round requires its applicable human authorization; the owning Task remains mathematically unresolved.
+Another research round requires its applicable human authorization; the owning Task [Yin_T_F0018_v2](../tasks/Yin_T_F0018_v2.md#contract) remains mathematically unresolved under its symmetric existence-or-impossibility criteria.
