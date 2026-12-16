@@ -1109,6 +1109,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0489](Yin_R_F0489_v1.md#finding) | Stopping paths and solving local equations in previously observed entries | [v1](Yin_R_F0489_v1.md) |
 | [Yin_R_F0490](Yin_R_F0490_v1.md#finding) | Cycle rank and left inverses in stacked systems | [v1](Yin_R_F0490_v1.md) |
 | [Yin_R_F0491](Yin_R_F0491_v1.md#finding) | Sharp convergence thresholds on any set of sizes | [v1](Yin_R_F0491_v1.md) |
+| [Yin_R_F0492](Yin_R_F0492_v1.md#finding) | Simple quotients and extra rows for strictly expanding pencils | [v1](Yin_R_F0492_v1.md) |
+| [Yin_R_F0493](Yin_R_F0493_v1.md#finding) | Maps of pencil quotients and classification of separated inverses | [v1](Yin_R_F0493_v1.md) |
+| [Yin_R_F0494](Yin_R_F0494_v1.md#finding) | Uniform finite-size recovery from adaptive channel observations | [v1](Yin_R_F0494_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

@@ -50,3 +50,13 @@ On 15 December 2026 UTC I retained [Lemma 9.13.1](../../../literature/pdf/The26b
 I checked the statement for a finite set of distinct multiplicative characters of a group into the nonzero elements of a field.
 The [weighted isolation argument](../../../claims/Yin_C_A0687_v1.md#weighted-isolation-in-a-twisted-group-algebra) uses this result also for noncommutative groups and gives its own proof.
 No separate proof audit or whole-project revision is claimed.
+
+## Unaudited discovery overview
+
+For [conjugacy of full matrix algebras](../../../claims/Yin_C_F0489_v1.md#attribution), Yin's lead and independent reviewer checked [Theorem 11.6.1, Tag 074Q](https://stacks.math.columbia.edu/tag/074Q) on 2026-12-16 UTC.
+This Skolem–Noether theorem compares two algebra maps of a simple algebra into a finite central simple algebra over the same field.
+The maps are conjugate by an invertible element of the target.
+The page uses two module structures on the same vector space and their intertwiner.
+The application here uses two copies of one full matrix algebra, the identity and an automorphism, with a direct matrix-unit proof.
+This reading checks the statement without a separate proof audit or a pinned whole-project revision.
+The [earlier selections](#yin) concern other tags with their own scopes.

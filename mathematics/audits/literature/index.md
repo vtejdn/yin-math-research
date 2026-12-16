@@ -459,3 +459,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [BD10 unaudited discovery overview](BD10/readme.md#unaudited-discovery-overview) | Wronskian criterion via the leading orders of the Taylor series and the Vandermonde determinant. |
 | [BD10/Yin_U001](BD10/Yin_U001.md#bd10-u001) | Additive remainder for entries with zero differentiated leading monomial in Lemma 3 |
 | [VauND unaudited discovery overview](VauND/readme.md#unaudited-discovery-overview) | Vaughan's Chapter 3, Theorem 3.8 for the lattice volume argument. |
+| [AGM24 unaudited discovery overview](AGM24/readme.md#unaudited-discovery-overview) | Brauer–Nesbitt trace criterion in characteristic zero, Appendix, Theorem 40(b). |
+| [The26b unaudited discovery overview](The26b/readme.md#unaudited-discovery-overview) | Skolem–Noether conjugacy in Tag 074Q and navigation to earlier selected readings. |
