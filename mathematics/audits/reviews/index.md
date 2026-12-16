@@ -1135,6 +1135,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0500](Yin_R_F0500_v1.md#finding) | Polynomial constraints on grids of sums and the width of a summand | [v1](Yin_R_F0500_v1.md) |
 | [Yin_R_F0501](Yin_R_F0501_v1.md#finding) | Ordered grids in marked stars with one common set of leaves | [v1](Yin_R_F0501_v1.md) |
 | [Yin_R_F0502](Yin_R_F0502_v1.md#finding) | Common directions for disjoint tests on ordered neighbor samples | [v1](Yin_R_F0502_v1.md) |
+| [Yin_R_F0503](Yin_R_F0503_v1.md#finding) | Short lists of directions for marked pairs | [v1](Yin_R_F0503_v1.md) |
+| [Yin_R_F0504](Yin_R_F0504_v1.md#finding) | Independent review of fixed observation sets on small disks | [v1](Yin_R_F0504_v1.md) |
+| [Yin_R_F0505](Yin_R_F0505_v1.md#finding) | Scalar observations from marked differences | [v1](Yin_R_F0505_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
