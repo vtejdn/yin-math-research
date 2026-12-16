@@ -1117,6 +1117,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0497](Yin_R_F0497_v1.md#finding) | Finite equations with observations on only part of the sites | [v1](Yin_R_F0497_v1.md) |
 | [Yin_R_F0498](Yin_R_F0498_v1.md#finding) | Uniform recovery with two site types | [v1](Yin_R_F0498_v1.md) |
 | [Yin_R_F0499](Yin_R_F0499_v1.md#finding) | Recovery from a scalar observation on a positive fraction of sites | [v1](Yin_R_F0499_v1.md) |
+| [Yin_R_F0500](Yin_R_F0500_v1.md#finding) | Polynomial constraints on grids of sums and the width of a summand | [v1](Yin_R_F0500_v1.md) |
+| [Yin_R_F0501](Yin_R_F0501_v1.md#finding) | Ordered grids in marked stars with one common set of leaves | [v1](Yin_R_F0501_v1.md) |
+| [Yin_R_F0502](Yin_R_F0502_v1.md#finding) | Common directions for disjoint tests on ordered neighbor samples | [v1](Yin_R_F0502_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
