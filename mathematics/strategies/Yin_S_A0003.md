@@ -59,6 +59,15 @@ On the fixed torsion-free \(J_1\), a failure of A0001 forces their nullities to 
 For A0004 the same test uses the union over odd positive distances of the pairs \(b,s^{-l}bs^l\) in \(U\).
 The groups and pairs are specified before asking whether the rank assertions hold.
 
+## A single symmetric probability measure
+
+The [measure of C784](../claims/Yin_C_A0784_v1.md#statement), checked in [R736](../audits/reviews/Yin_R_A0736_v1.md#finding), is fixed before either rank question.
+Take \(W=H^s\rtimes F\) where \(F\) is finite and permutes the factors, and test all pairs of elements in \(W\).
+For A0001 use finitely generated torsion-free \(H\), and for A0004 use finitely presented torsion-free \(H\).
+In either case a polynomial lower bound in \(1/|F|\) for the positive kernel dimensions of this measure suffices.
+A failure would give exponentially small positive kernel dimensions along a sequence with a single \(H\) and polynomially growing \(|F|\).
+The first step up to \(H\) in this test depends on the input class.
+
 ## A relation whose rank changes in the limit
 
 Suppose complex strong Atiyah holds for finitely presented torsion-free groups and fails for some torsion-free group.

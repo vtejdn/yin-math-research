@@ -511,3 +511,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [BLS03 unaudited discovery overview](BLS03/readme.md#unaudited-discovery-overview) | Tellegen's principle and transposition in the linear register model. |
 | [Wei13 unaudited discovery overview](Wei13/readme.md#unaudited-discovery-overview) | Projectives, reduction modulo radical ideals, stable isomorphism and nilpotent lifting. |
 | [CD93 unaudited discovery overview](CD93/readme.md#unaudited-discovery-overview) | Local homomorphisms, semilocal rings and unit-reflecting subrings of semisimple Artinian rings. |
+| [AC22 unaudited discovery overview](AC22/readme.md#unaudited-discovery-overview) | Fourier comparison of regular closures and the continuous rank completion of the binary lamplighter group algebra. |
+| [NSS26 unaudited discovery overview](NSS26/readme.md#unaudited-discovery-overview) | Toom–Cook polynomial multiplication in §2.3, with the large-field specialization in C786. |

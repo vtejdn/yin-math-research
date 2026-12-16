@@ -67,6 +67,14 @@ For the same support in the \(n\)-fold power, arbitrary periodic phases permit u
 Unique matchings alone cannot certify density above \((13/14)^n\).
 Thus this obstruction already occurs inside a virtually abelian group where the original, untwisted domain assertion holds.
 
+## A single measure in amenable finite extensions
+
+The [amenable row of C784](../claims/Yin_C_A0784_v1.md#the-amenable-row), checked in [R736](../audits/reviews/Yin_R_A0736_v1.md#finding), uses only amenable groups.
+If A0002 fails, one finitely generated torsion-free amenable \(H\) gives groups \(H^s\rtimes F\) with \(F\) permuting the factors and pairs for which the same fixed measure has positive kernel dimension smaller than any inverse power of \(|F|\) along the family.
+The permutation extension can have torsion.
+The equivalence uses restriction to \(H^s\), whose finite index equals the full order of \(F\).
+A test just on torsion-free groups would lose the signed permutations carrying the list of operations.
+
 ## First discriminating step and decision conditions
 
 Test whether the exact identities on the finitely many slices of \(\Delta(D)=\sum_g D_g g\otimes g\) force a proper support reduction for a minimal square-zero element.

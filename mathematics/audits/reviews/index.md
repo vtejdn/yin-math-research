@@ -713,6 +713,15 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0733](Yin_R_A0733_v1.md#finding) | Independent review of small positive nullities at bounded torsion and in one central character in C780 | [v1](Yin_R_A0733_v1.md) |
 | [Yin_R_A0734](Yin_R_A0734_v1.md#finding) | Independent review of logarithmic loss per translation in a fixed torsion-free group in C782 | [v1](Yin_R_A0734_v1.md) |
 | [Yin_R_A0735](Yin_R_A0735_v1.md#finding) | Independent review of scalar extension from a finite denominator over an algebraically closed field in C783 | [v1](Yin_R_A0735_v1.md) |
+| [Yin_R_A0736](Yin_R_A0736_v1.md#finding) | Independent review of one probability measure on two letters for four rank questions in C784 | [v1](Yin_R_A0736_v1.md) |
+| [Yin_R_A0737](Yin_R_A0737_v1.md#finding) | Independent review of the signed recovery and simultaneous incidence graphs in C785 | [v1](Yin_R_A0737_v1.md) |
+| [Yin_R_A0738](Yin_R_A0738_v1.md#finding) | Independent review of grid identities and integral corrections shared across primes in C786 | [v1](Yin_R_A0738_v1.md) |
+| [Yin_R_A0739](Yin_R_A0739_v1.md#finding) | Independent review of the superlinear logarithmic loss on a fixed pair in C787 | [v1](Yin_R_A0739_v1.md) |
+| [Yin_R_A0740](Yin_R_A0740_v1.md#finding) | Independent review of maximal ideals, rank approximation and regularity under bounded nilpotence in C788 | [v1](Yin_R_A0740_v1.md) |
+| [Yin_R_A0741](Yin_R_A0741_v1.md#finding) | Independent review of integral detection of complex central projections and the growth tests on powers in C789 | [v1](Yin_R_A0741_v1.md) |
+| [Yin_R_A0742](Yin_R_A0742_v1.md#finding) | Independent review of finite-dimensional weights, maximal ideals and the circle tests in C790 | [v1](Yin_R_A0742_v1.md) |
+| [Yin_R_A0743](Yin_R_A0743_v1.md#finding) | Independent review of the restricted quadratic forms and the cost of the grid in C791 | [v1](Yin_R_A0743_v1.md) |
+| [Yin_R_A0744](Yin_R_A0744_v1.md#finding) | Independent review of the cost of modular factorizations with few group labels in C792 | [v1](Yin_R_A0744_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

@@ -13,3 +13,8 @@ No assertion is made that this particular copy includes the latest corrections.
 On 16 December 2026 UTC I checked the statements of [Proposition 1.26(a)](../../../literature/pdf/Hat02--author-electronic.pdf#page=59), [Proposition 1.34](../../../literature/pdf/Hat02--author-electronic.pdf#page=71), [Theorem 1.38](../../../literature/pdf/Hat02--author-electronic.pdf#page=76), [Proposition 1.39](../../../literature/pdf/Hat02--author-electronic.pdf#page=80) and [Proposition 1A.2](../../../literature/pdf/Hat02--author-electronic.pdf#page=93).
 The use in [R706](../../reviews/Yin_R_A0706_v1.md#finding) is for the maximal tree generators and attached face relations of a connected finite triangle complex, and the universal covering and deck group of that locally contractible space.
 This is a check of the cited statements and scope only.
+
+On 16 December 2026 UTC I checked [Corollary 2.11, p. 111](../../../literature/pdf/Hat02--author-electronic.pdf#page=120), [Theorem 2.35, p. 139](../../../literature/pdf/Hat02--author-electronic.pdf#page=148) and the [cellular boundary formula, p. 140](../../../literature/pdf/Hat02--author-electronic.pdf#page=149).
+On a contractible two-dimensional CW complex the cellular homology vanishes in degrees one and two, so each cellular one-cycle is the boundary of a unique finite cellular two-chain.
+For oriented triangular cells the boundary coefficients are the oriented edge incidences.
+I used these statements on the universal cover of a triangle complex and did not audit the general proofs.

@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the least linear loss on boundedly invertible pencils using C773, look for a low-cost computation of the losses in C480 using C769, and determine whether a positive finite loss passes to free products. |
+| priority | Use C787 to distinguish the failed rate with free integer operations from the linear bound in the sum of absolute coefficients. Determine whether a different Schur complement can bypass C791 and seek a single integral Gram matrix with divergent logarithmic integral. |
 
 ## Feedback and lineage
 
@@ -80,6 +80,38 @@ The logarithmic cost is optimal up to constants for this example if all translat
 A computation composing translations could cost less.
 Neither coefficient norm nor matrix size is fixed in this example.
 
+### A fixed pair with no finite rate
+
+The logarithmic weighting itself fails by [C787](../claims/Yin_C_A0787_v1.md#decision-reviewed-superlinear-loss) and [R739](../audits/reviews/Yin_R_A0739_v1.md#finding).
+The [signed recovery in C785](../claims/Yin_C_A0785_v1.md#decision-reviewed-signed-recovery), checked in [R737](../audits/reviews/Yin_R_A0737_v1.md#finding), gives joint storage of the vectors while preserving the link girths.
+The [prime grids in C786](../claims/Yin_C_A0786_v1.md#decision-reviewed-many-primes), checked in [R738](../audits/reviews/Yin_R_A0738_v1.md#finding), give integral corrections from a common set of vectors.
+Each set of translated inputs can now serve many primes.
+The central extension realizes the additional relations and the logarithm charges the product of the primes.
+After changing to fixed generators there are boundedly invertible pencils of the form C774 (1) with
+\[
+                   \mathcal P(M)\le -K^{1+10^{-11}}
+\]
+for unbounded sizes \(K\).
+This holds even at one fixed odd distance in the group \(U\), so the rate is infinite on every finite generating set of \(U\).
+The other pair generates a finitely presented torsion-free group with no nontrivial finite-dimensional linear representations.
+The construction allows arbitrary integer linear combinations of the stored vectors.
+
+### Cost of the integer coefficients
+
+The original matrix before linearization has no computation with \(o(n'\log Q)\) bounded additions, even with all individual signed translations available for free.
+By [C791](../claims/Yin_C_A0791_v1.md#decision-reviewed-cost) and [R743](../audits/reviews/Yin_R_A0743_v1.md#finding), the block \(T_aL\) alone requires that cost for every choice of integer representatives at the grid points.
+Two primes give disjoint permutation supports on the same grid.
+Comparing the squares of the input and output coordinates on a space of short lattice vectors forces a large graph volume.
+Each bounded addition can only increase its logarithm by a bounded amount.
+The determinant estimate for C787 uses its particular representatives and the other blocks too.
+A change of variables before forming the final matrix need not contain the expensive block as an input-output map.
+
+For a single prime one can also change the two lifts without prescribing the individual coefficients.
+By [C792](../claims/Yin_C_A0792_v1.md#decision-reviewed-label-cost) and [R744](../audits/reviews/Yin_R_A0744_v1.md#finding), the two blocks in C782 together still cost order at least \(k\log p\) with the given bounds on labels.
+More generally, consider \(UV=D+QZ\) with integral entries and an injective target \(D\) of nonnegative logarithm.
+If the scalar pencil of \(D\) is uniformly bounded on the torus and each column of \(U\) and each row of \(V\) uses boundedly many labels, the loss of the Schur matrix is at most linear in its size and the cost of computing the two factors.
+The argument compares a nonzero scalar minor of \(Z\) with the two heights after separating the labels.
+
 ### Keeping the coefficient norm fixed
 
 For every finite list of integral word matrices, [C781](../claims/Yin_C_A0781_v1.md#decision-reviewed-fixed-sparse) and [R732](../audits/reviews/Yin_R_A0732_v1.md#finding) preserve the closure of the simultaneous nullity and logarithm values on one fixed two-generator group \(J_0\) for all groups and \(J_1\) for torsion-free groups.
@@ -99,8 +131,10 @@ The height above does not supply invariance under arbitrary translations when \(
 
 ## Next step and decision conditions
 
-1. In C782 test whether one set of group labels can serve several primes at once.
-   Compare the logarithm of their product with the full cost of the integral corrections on the lines, including translations with different labels at different primes.
+1. Test a different factorization of the congruences in [C787 (6)](../claims/Yin_C_A0787_v1.md#the-loss-before-linearization).
+   With the same target bounds, a superlinear loss requires unboundedly many labels per column of the first factor or per row of the second, or an implementation that avoids forming the factors themselves.
+   Track the operator constants in C792 (3) as well as the cost of the pivot.
+   Any construction retaining the original grid block still pays the cost in C791.
 2. In the [free sum argument](../claims/Yin_C_A0691_v1.md#statement), bound the cost of intermediate subspaces without charging again for every refinement.
    Test whether the estimate can depend on the dimension on which a translation acts.
 3. For an individual injective integral Gram matrix \(A\) as in [C461](../claims/Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities), test bounded positive invertible covariances \(C\) with \(\operatorname{Tr}_G(AC)=k\).

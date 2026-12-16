@@ -63,6 +63,11 @@ Consequently, whenever \(\operatorname{Aut}(\mathbb C/K)\) preserves all complex
 On 16 December 2026, [C726](../claims/Yin_C_A0726_v1.md#decision-reviewed-tracial-limits) ([R677](../audits/reviews/Yin_R_A0677_v1.md#finding)) proved that a uniform linear lower bound \(\mathcal P(A)\ge -Ck\) on size-\(k\) integral degree-one matrices in a generator tuple and its adjoint suffices—across arbitrary tracial states and varying model coefficient groups—for convergence of all fixed complex polynomial ranks, coordinate images, and projection intersections at any joint-moment limit.
 The [path bound C736](../claims/Yin_C_A0736_v1.md#decision-reviewed-path-bound) verifies this \(-Ck\) hypothesis uniformly on prescribed finite path lists and their models even when scalar coefficients grow, enabling rank-limit comparisons on groups where \(D(G)\ge 0\) is unknown.
 
+The hypothesis cannot hold uniformly along any marked sequence converging to a finite generating tuple of the universal torsion-free group \(U\) of [C413](../claims/Yin_C_A0413_v1.md#two-elements-of-a-finitely-presented-group).
+In fact [C787](../claims/Yin_C_A0787_v1.md#decision-reviewed-superlinear-loss) and [R739](../audits/reviews/Yin_R_A0739_v1.md#finding) give infinite rate on every such tuple.
+For every proposed constant a single pencil violating the bound at the limit also violates it eventually along the sequence, by [upper semicontinuity in C641](../claims/Yin_C_A0641_v1.md#singular-limits).
+This leaves open complex rank convergence under bounds on a smaller set of pencils.
+
 ## Specializing from a finite denominator
 
 Take an algebraically closed conjugation-stable subfield \(k\) of \(\mathbb C\) and suppose the ranks of matrices over \(kG\) have a finite denominator.
@@ -78,5 +83,6 @@ For the closure equality see [S13](Yin_S_A0013.md#extension-from-algebraic-coeff
 
 1. **Algebraicity versus transcendence of \(F=\bigcup_{J\in\mathcal G}(D_{\mathbb Q}(J)\cap\mathbb C)\) ([C497](../claims/Yin_C_A0497_v1.md#decision-reviewed-scalar-recovery), [C725](../claims/Yin_C_A0725_v1.md#decision-reviewed-changes-of-field)).**
    Test whether nonabelian rational expressions outside the Clifford and finite-rank-perturbed permutation classes of [C504](../claims/Yin_C_A0504_v1.md#decision-reviewed-sparse-resampling) and [C522](../claims/Yin_C_A0522_v1.md#decision-reviewed-clifford-actions) can produce a scalar \(z\in D_{\mathbb Q}(J)\cap\mathbb C\) outside \(\overline{\mathbb Q}\) (which would yield an unconditional `A0006 v2` divergence witness in \(\mathcal G\) via [C497](../claims/Yin_C_A0497_v1.md#decision-reviewed-scalar-recovery)), or whether rational-tree complexity bounds restrict \(D_{\mathbb Q}(J)\cap\mathbb C\) to \(\overline{\mathbb Q}\) under determinant class.
-2. **Scope of the \(-Ck\) degree-one pencil bound beyond path models ([C726](../claims/Yin_C_A0726_v1.md#decision-reviewed-tracial-limits), [C736](../claims/Yin_C_A0736_v1.md#decision-reviewed-path-bound)).**
-   Test whether the degree-one integral-pencil bound \(\mathcal P(A)\ge -Ck\) holds along marked limits of finitely presented torsion-free groups toward the universal group \(U\) of `A0004` (where unbounded-degree word matrices violate \(-C_G k\log(2+\|A\|_{\ell^1})\) by [C480](../claims/Yin_C_A0480_v1.md#decision-reviewed-torsion-free-loss), but fixed generator tuples have bounded word length).
+2. **Restricted pencils after C787.**
+   In [C726](../claims/Yin_C_A0726_v1.md#decision-reviewed-tracial-limits), isolate the scalar matrices that arise from a fixed number field and a single sequence of coefficient approximations.
+   Test whether the necessary lower bounds on those matrices follow from the [path estimates](../claims/Yin_C_A0736_v1.md#decision-reviewed-path-bound) or from an individual determinant assumption on their coefficient group.

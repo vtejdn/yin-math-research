@@ -185,6 +185,13 @@ The matrices in this test are fixed as \(m\) varies, while a hypothesis bounded 
 For a prescribed finite central subgroup the [other construction in C780](../claims/Yin_C_A0780_v1.md#a-prescribed-finite-central-subgroup) keeps the central order fixed and changes one scalar in a Hermitian pencil.
 Within a single twisted algebra of a mixed identity free group the [substitution argument](../claims/Yin_C_A0780_v1.md#what-substitutions-can-do-in-a-single-group) leaves open a discrete nonintegral lattice.
 
+## One measure independent of the witness
+
+In [C784](../claims/Yin_C_A0784_v1.md#decision-reviewed-single-measure) and [R736](../audits/reviews/Yin_R_A0736_v1.md#finding) the fixed matrix in the preceding test is encoded by a single rational probability measure on two letters, independent even of the original witness.
+A failure forces \(L\nu=c'\beta^m\) for this measure on generating pairs with \(L=c m l^m\), where \(l\ge2\) and \(0<\beta<1\) are fixed.
+The open estimate is a lower bound \(L^{-1-\varepsilon}\) for all sufficiently large \(L\), separately for each \(\varepsilon>0\).
+The [finite permutation tests in S3](Yin_S_A0003.md#a-single-symmetric-probability-measure) use the same measure but different quantifiers on groups and pairs.
+
 ## Next step and decision conditions
 
 1. **Finite-order cyclic-character kernel dimensions on property-(T) central quotients.**
