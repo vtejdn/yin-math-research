@@ -113,6 +113,56 @@ Investigate rapidly varying phases by the images of integral two-cycles of finit
 For exact phases one needs simultaneous control of all periods in those images.
 For a general approximate solution the error can be small on many vectors without vanishing exactly on any block, so an integral cycle obstruction still needs a quantitative estimate.
 
+## Separate traces and the order of vanishing
+
+The [layer argument in C761](../claims/Yin_C_A0761_v1.md#a-bounded-central-cocycle-and-the-cost-of-a-vertical-boundary) rules out estimating both ends of a height interval by one common normalized rank on the indicated algebras.
+Two arbitrarily close twisted translation families can together generate a rectangular inverse between different free sizes.
+[R713](../audits/reviews/Yin_R_A0713_v1.md#central-layers-and-the-adjoint-requirement) also separates the single layer corner, the two-sided height algebra and the nonselfadjoint algebra at infinite order.
+The bounded section used here exists on the hyperbolic bottom group.
+The central quotient constructed from the free abelian module in C761 has no such section.
+
+The [replacement estimate in C766](../claims/Yin_C_A0766_v1.md#decision-reviewed-central-coefficients) cuts the input using the trace at zero and the output using the varying trace.
+Only the vector at the identity is compared across the two algebras.
+An expression with zero value on the quotient and the specified invertible quotient pivots is \(O(|\theta|)\) in measure in the precise sense of [the first-order estimate](../claims/Yin_C_A0766_v1.md#the-first-order-estimate).
+This gives a graded polynomial injection without a determinant hypothesis.
+Under \(\mathrm{EF}_p(Q)\) and the extra idempotence (7), completed zero is equivalent to decay at every order in measure at the trivial character.
+The [independent review](../audits/reviews/Yin_R_A0718_v1.md#finding) verifies both conditions on algebraic tensors in the filling test.
+In particular, checking the array by itself requires care when the map on tensors has a kernel.
+
+For an actual pivot a zero at the analytic evaluation now implies a zero in the completion under those two hypotheses.
+A converse still requires a way of excluding a nonzero expression that vanishes to all orders in measure.
+[The one-sided spectral tests](../claims/Yin_C_A0766_v1.md#one-side-of-the-border-suffices) isolate the case where both bordering Grams have spectrum accumulating at zero, under the additional constant rank hypothesis (12).
+For A0005 and A0001 compare this required rank constancy with [the central rank question in S36](Yin_S_A0036.md#central-cyclic-kernels-over-a-torsion-free-group).
+None of the three hypotheses is supplied by the mere existence of a bounded section.
+
+## A component with property (T)
+
+On 16 December 2026 [C765](../claims/Yin_C_A0765_v1.md#decision-reviewed-determinant-levels) separated the connected components of a tip link by determinant in the truncated matrix group.
+On a suitable level the negative logarithm persists on a diffuse hyperbolic group with property (T) and on its infinite cyclic central extension, also with property (T).
+Both have stable finiteness on every power over every stably finite coefficient ring.
+On this same level the finite cyclic quotients have the scalar and matrix distinction from C756.
+The [review](../audits/reviews/Yin_R_A0717_v1.md#finding) distinguishes the levels from their free product with additional free generators.
+
+For the full triangle group, some independent classes in the abelianization of the free kernel vanish in every rational augmentation truncation on the inverse images of finite index subgroups of the label image.
+With the residue field and the same finite levels one can detect every finite sublist at sufficiently high precision.
+Consequently the finite label maps followed only by rational augmentation truncations cannot justify scalar extension in [the filling test](../claims/Yin_C_A0766_v1.md#when-the-coefficient-extension-is-injective).
+Test the actual order of these classes in the integral abelianizations before using a characteristic-\(p\) separation to infer anything in characteristic zero.
+
+## A test of finite quotients on the full level
+
+The [finite extension in C767 v2](../claims/Yin_C_A0767_v2.md#decision-reviewed-coordinate-module) realizes a full component group as the kernel of the projection of two families of finite \(p\)-groups with specified common subgroups onto one copy.
+The representation in eight noncommuting variables detects the indicated free products inside either family separately.
+It kills explicit infinite-order elements on the level, one from adjacent copies and one from a direction missing from the line system.
+For odd characteristic even the family of all the indicated direction-preserving changes of three coordinates misses the same power from the adjacent copies.
+
+[R719](../audits/reviews/Yin_R_A0719_v1.md#the-failure-in-degree-four) disproved the auxiliary vanishing of the fourth augmentation power used in the original calculation.
+The [new calculation](../claims/Yin_C_A0767_v2.md#propagation-to-the-truncation-degree) uses the action from that counterexample to test all degrees through 50, then an involution for the last degree.
+[R720](../audits/reviews/Yin_R_A0720_v1.md#finding) checks this replacement and the two common kernel elements.
+Increasing only the precision or varying those three coordinates cannot provide separation.
+Reconsider finite quotients by this method only with maps detecting the specified power in the adjacent copies.
+This obstruction concerns the given families of maps of the full group.
+It does not exclude other finite quotients or approximate unitary representations.
+
 ## Decision conditions
 
 A negative logarithm in a hyperlinear image is sufficient for A0007, including a construction through a larger hyperlinear group if the comparison is carried out there.

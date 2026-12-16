@@ -690,6 +690,14 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0710](Yin_R_A0710_v1.md#finding) | Independent review of the Ore localization and the quotients in C758 v1 | [v1](Yin_R_A0710_v1.md) |
 | [Yin_R_A0711](Yin_R_A0711_v1.md#finding) | Independent review of the diagonal weight and the triangle tests in C759 | [v1](Yin_R_A0711_v1.md) |
 | [Yin_R_A0712](Yin_R_A0712_v1.md#finding) | Independent review of the quadratic trace estimate and multiplier obstruction in C760 | [v1](Yin_R_A0712_v1.md) |
+| [Yin_R_A0713](Yin_R_A0713_v1.md#finding) | Independent review of congruent positive matrices and central cuts in C761 v1 | [v1](Yin_R_A0713_v1.md) |
+| [Yin_R_A0714](Yin_R_A0714_v1.md#finding) | Independent review of the positive integral tests in C762 v1 | [v1](Yin_R_A0714_v1.md) |
+| [Yin_R_A0715](Yin_R_A0715_v1.md#finding) | Independent review of rational solutions on finitely many subgroup cosets | [v1](Yin_R_A0715_v1.md) |
+| [Yin_R_A0716](Yin_R_A0716_v1.md#finding) | Independent review of cyclic functions with fixed affiliated right coefficients in C764 v1 | [v1](Yin_R_A0716_v1.md) |
+| [Yin_R_A0717](Yin_R_A0717_v1.md#finding) | Independent review of the determinant levels and the label quotients in C765 v1 | [v1](Yin_R_A0717_v1.md) |
+| [Yin_R_A0718](Yin_R_A0718_v1.md#finding) | Central characters, rational zeros and the full triangle presentation | [v1](Yin_R_A0718_v1.md) |
+| [Yin_R_A0719](Yin_R_A0719_v1.md#finding) | Independent review of the matrix quotients and coordinate changes in C767 v1 | [v1](Yin_R_A0719_v1.md) |
+| [Yin_R_A0720](Yin_R_A0720_v1.md#finding) | Independent review of the finite matrix quotients and the revised coordinate bound in C767 v2 | [v1](Yin_R_A0720_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

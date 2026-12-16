@@ -560,3 +560,20 @@ The [central test in S48](Yin_S_A0048.md#the-central-quotients) is designed to r
 For such an extension the determinant hypothesis of [the closure comparison](#closure-equality-from-the-sign-on-one-group) is unavailable.
 Test the coefficient of a nonzero power of the central generator against the kernel projection of an integral matrix.
 A nonconstant trace in the character variable would give some nonzero coefficient, for which the [single divergent matrix construction](#divergence-from-a-nonconstant-cyclic-trace) applies at its stated coefficient and group scope.
+
+## A support test on just one family of ranges
+
+The [overlapping coset calculation of C763](../claims/Yin_C_A0763_v1.md#decision-reviewed-coset-elimination) gives a sufficient condition for deleting the local test on a specified tuple.
+In particular it suffices to cover the Fourier support of the ranges of all \(T_j\) by finitely many right cosets of virtually abelian groups.
+One can instead cover all the adjoint ranges.
+The subgroups may have infinite intersections of infinite index on both sides.
+The proof also works with the [finite column property](../claims/Yin_C_A0763_v1.md#statement) or, in an ordered list, with a [one-way comparison of supports of expectations](../claims/Yin_C_A0763_v1.md#using-the-support-of-a-conditional-expectation-in-place-of-denominators) under the stated incidence conditions.
+For rationality one must keep track of the coefficient ring produced at the end of the elimination.
+There is no determinant hypothesis on the ambient group.
+
+[R715](../audits/reviews/Yin_R_A0715_v1.md#finding) checks the lifting of solutions after the variables have lost their supports in the intersections.
+This removes the need to impose those intersection restrictions on **every** solution of the reduced equations.
+The unresolved issue is the existence of exact supports for the original coefficient rows.
+A small error in Hilbert space norm does not preserve a homogeneous relation.
+For a group acting on a tree, test whether the coefficient rows from a kernel projection admit a finite generating family on a finite subtree, with the comparison directed from each child to its parent as in [C763](../claims/Yin_C_A0763_v1.md#amenable-subgroups-and-comparison-at-an-incidence).
+The [full graph argument in S2](Yin_S_A0002.md#comparing-the-incidences-on-the-original-vertex) has a different hypothesis at the two ends of an edge.

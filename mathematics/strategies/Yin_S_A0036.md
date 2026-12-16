@@ -143,3 +143,16 @@ For [the one group and its finite central quotients in C757](../claims/Yin_C_A07
 Even a nontrivial character summand with the unit as a free generator can have every negative multiple of that class represented by projectives.
 These group calculations cannot be substituted for an induction theorem on the actual complex regular closure.
 Test the latter at a fixed finite-order twist and compare it with the varying infinite cyclic parameter in [S48](Yin_S_A0048.md#the-central-quotients).
+
+## The complex calculation on one determinant level
+
+For the group at the [selected determinant level](../claims/Yin_C_A0765_v1.md#one-determinant-level-with-the-compression), the full and punctured groups have property (T), as do the indicated central quotients.
+For the full and punctured complexes on that level every finite connected cover has zero real first cohomology.
+On the full complex there are independent classes of the free kernel that the rational tests miss and the residue-field tests detect at the indicated finite levels.
+[R717](../audits/reviews/Yin_R_A0717_v1.md#finding) separates the conclusions over the rationals and the residue field.
+
+Keep the test of complex kernel dimensions on the characters of a finite cyclic kernel separate from both homology calculations.
+The [conical estimate of C766](../claims/Yin_C_A0766_v1.md#setting-and-conclusions) concerns the infinite central extension and the leading term at the trivial character.
+It supplies no upper bound for rank at a particular finite-order character.
+A useful comparison would control in that character the same minors that have a nonzero leading term, or find a specific rank missing from the lattice.
+No group in this component calculation has been shown to violate the complex denominator.

@@ -507,3 +507,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [BSVX21 unaudited discovery overview](BSVX21/readme.md#unaudited-discovery-overview) | The Jacobian condition and degree product for isolated zeroes of a square system. |
 | [BW23 unaudited discovery overview](BW23/readme.md#unaudited-discovery-overview) | The real-coefficient link threshold and the qualification for disconnected links. |
 | [CLL14/Yin_U001](CLL14/Yin_U001.md#cll14-u001) and [CLL14 unaudited discovery overview](CLL14/readme.md#unaudited-discovery-overview) | The nonconstant incidence norm for the three-coordinate geometry and the zero multiplicity convention. |
+| [BHV08 unaudited discovery overview](BHV08/readme.md#unaudited-discovery-overview) | Property (T), normalized links and amenability, using the draft of 23 February 2007. |

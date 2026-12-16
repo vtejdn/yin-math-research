@@ -217,3 +217,39 @@ The initial events enter at all positions of one clock.
 Only the prefix of a prescribed length sees the carry in a second tree, and at all other lengths the event commutes with the operator used by the row of powers.
 This yields the [torsion-free variant of abelian descent](Yin_S_A0044.md#torsion-free-descent-by-keeping-a-single-iterate).
 The rank bound on the unwanted terms uses their actual ranges after cutting down to the output of the first clock.
+
+## Sharp spectral cost with growing complexity
+
+On 16 December 2026 the [common central generator in S48](Yin_S_A0048.md#a-common-word-and-the-product-question) made it possible to use all the required primes without a separate product of input groups for each precision.
+[C761](../claims/Yin_C_A0761_v1.md#decision-reviewed-congruences-and-cuts) gives positive integral tests above a prescribed lower bound.
+[C762](../claims/Yin_C_A0762_v1.md#decision-reviewed-positive-tests) attains
+\[
+  \log\delta\le\mathcal P(K)/t\le\log\delta+O_m(N^{-m}),
+       \qquad e^{-N/2}\le\delta\le1,\qquad K\equiv I_t\bmod r
+\]
+for each fixed positive integer \(m\), all sufficiently large even \(N\) and \(1\le r\le e^{N/10}\), at coefficient cost polynomial in \(N,r\).
+The torsion-free example uses a growing matrix size on one finitely presented group.
+A scalar suffices on one two-generated finitely presented group with all finite subgroups of exponent dividing four and class at most two, with unbounded orders.
+The [review](../audits/reviews/Yin_R_A0714_v1.md#finding) covers the extra modulus needed for the scalar, including the trace of the unused projection.
+For both groups every finite power has stably finite group algebra over every field.
+
+This gives the elementary lower bound up to the stated error.
+Increasing the order of accuracy leaves both the growing coefficient cost and the torsion-free matrix size issue in place.
+For a single divergent matrix the linear loss in \(N\) has to survive the loss from realizing the operations in a fixed expression.
+Keep this construction as a test of that cost and suspend further improvements in accuracy alone.
+
+## A restriction on computing the residual
+
+[C764](../claims/Yin_C_A0764_v1.md#decision-reviewed-cyclic-functions) closes the fixed-right-factor alternative for one proposed compression of [the integral residual](#one-target-at-all-powers-of-a-prime).
+For a fixed nonzero matrix \(P\) over the affiliated ring of a fixed subgroup, the denominator \(q\) in
+\[
+                          TP=q^{-1}(1-b)P
+\]
+is bounded when \(b\) has infinite order and \(T\) uses a bounded number of integer multiples of translated functions from a fixed finite list on moving infinite cyclic groups.
+This remains true up to a sufficiently small error in rank.
+The [review](../audits/reviews/Yin_R_A0716_v1.md#finding) checks arbitrary finite almost everywhere functions, including the inverse used in geometric sums.
+In particular longer geometric sums on one variable do not evade the obstruction.
+
+For that approach retain only tests that change the right factor or that genuinely multiply functions of different directions.
+The bounded number of summands in a linear combination and the common right coefficients enter both the Fourier argument and compactness.
+No lower bound for the rest of the nonzero spectrum follows from the uniform positive tail count.

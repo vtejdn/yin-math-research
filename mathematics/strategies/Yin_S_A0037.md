@@ -261,3 +261,14 @@ Every image satisfying \(D\) must kill that element, even if the image is not kn
 Hence a diagonal image into two such groups cannot retain this construction.
 To use the direct-product test one would have to split the support before the common identification, or realize the rank loss on a longer polynomial vanishing under both projections individually.
 The [central test in S48](Yin_S_A0048.md#a-common-word-and-the-product-question) keeps the former question separate from the hyperlinear one.
+
+## The two analytic evaluations near one central character
+
+For the central extensions in [S48](Yin_S_A0048.md#separate-traces-and-the-order-of-vanishing), [C766](../claims/Yin_C_A0766_v1.md#decision-reviewed-central-coefficients) compares the vanishing order at the trivial character with the filtration by powers of the central differences in the completed ring.
+One quotient hypothesis is \(\mathrm{EF}_p(Q)\), and a separate one is idempotence of the kernel of universal localization mapping to the completed image over \(Q\).
+[R718](../audits/reviews/Yin_R_A0718_v1.md#finding) verifies the separation of these hypotheses and the additional inverse requirement on the extension.
+In the full triangle example any disagreement at the first coefficient in [C766 (17)](../claims/Yin_C_A0766_v1.md#the-coefficient-of-the-central-difference-from-a-filling) under the stated evaluation assumptions would obstruct an algebraic tensor filling for a specified cycle.
+
+The [simultaneous approximation in C762](../claims/Yin_C_A0762_v1.md#simultaneous-limits) permits independent prescriptions in all completed group rings and at one real operator using a varying sequence of group polynomials.
+This leaves the question about exact zero for a **single** expression untouched.
+Give priority to the filling problem or an actual failure of the inverse test on the original extension, keeping the [cost of approximations in S25](Yin_S_A0025.md#sharp-spectral-cost-with-growing-complexity) separate.

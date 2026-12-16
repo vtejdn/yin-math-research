@@ -113,3 +113,13 @@ It also shows that a path of approximate solutions with a fixed change of marked
 At exponent one half moving one summand at a time gives such interpolation after amplification whenever suitable endpoints exist.
 The next issue is whether an approximate solution with a separated word must give a nontrivial projective obstruction on a bounded range of matrix dimensions.
 [C760 (25)](../claims/Yin_C_A0760_v1.md#a-necessary-estimate-on-the-actual-finite-quotients) specifies one sufficient condition on transported projections and explains the role of their rank.
+
+## Full complexes and the group of labels
+
+The [level calculation in S48](Yin_S_A0048.md#a-component-with-property-t) gives a new triangular test for the quantitative restrictions of C760.
+On every determinant level the norm of the normalized incidence operator off the constants is less than \(1/\sqrt8\).
+The estimate [C765 (7)](../claims/Yin_C_A0765_v1.md#the-hilbert-space-estimate) at an exact solution concerns the omitted triangles when their relations hold there as well.
+It leaves the approximation by arbitrary unitary matrices undecided.
+The new [residue-field coordinates](../claims/Yin_C_A0765_v1.md#a-cocycle-separating-the-conjugates) distinguish actual loops of the full complex.
+They cannot themselves detect the omitted words of the punctured complex, since the maps factor through the full relations.
+A test of those words still has to satisfy the unmarked relations with small error while retaining a nontrivial marked value.
