@@ -747,6 +747,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0767](Yin_R_A0767_v1.md#finding) | Independent review of the cyclic comparison of arbitrary Sylvester ranks, maximality and the finite test. | [v1](Yin_R_A0767_v1.md) |
 | [Yin_R_A0768](Yin_R_A0768_v1.md#finding) | Independent review of finite word tests for jumps, approximation from presentations and the injective minor in C815. | [v1](Yin_R_A0768_v1.md) |
 | [Yin_R_A0769](Yin_R_A0769_v1.md#finding) | Independent review of the finite logarithmic tests, local integrability and effective bounds in C816. | [v1](Yin_R_A0769_v1.md) |
+| [Yin_R_A0770](Yin_R_A0770_v1.md#finding) | Independent review of recovery of the previous index sets, polynomial growth and torsion for complete mate graphs in C817. | [v1](Yin_R_A0770_v1.md) |
+| [Yin_R_A0771](Yin_R_A0771_v1.md#finding) | Independent review of the unequal size gap and the extremal graphs for the two mate walks in C818. | [v1](Yin_R_A0771_v1.md) |
+| [Yin_R_A0772](Yin_R_A0772_v1.md#finding) | Independent review of the direction sets after removing a column part and of the support descents in C819. | [v1](Yin_R_A0772_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

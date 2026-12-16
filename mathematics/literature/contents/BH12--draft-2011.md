@@ -1,0 +1,247 @@
+# Andries E. Brouwer and Willem H. Haemers, Spectra of graphs
+
+This list follows the [author manuscript of 1 February 2011, printed pp. vii–xii](../pdf/BH12--draft-2011.pdf#page=5), PDF pp. 5–10.
+It includes all headings, levels and printed page labels on those pages, with line wraps, spacing, accents and a few mathematical subscripts and superscripts normalized.
+The first chapter starts on PDF p. 11.
+Entries refer only to this manuscript, and the pagination of the published book has not been compared.
+
+- 1 Graph spectrum, p. 1
+  - 1.1 Matrices associated to a graph, p. 1
+  - 1.2 The spectrum of a graph, p. 2
+    - 1.2.1 Characteristic polynomial, p. 3
+  - 1.3 The spectrum of an undirected graph, p. 3
+    - 1.3.1 Regular graphs, p. 4
+    - 1.3.2 Complements, p. 4
+    - 1.3.3 Walks, p. 4
+    - 1.3.4 Diameter, p. 5
+    - 1.3.5 Spanning trees, p. 5
+    - 1.3.6 Bipartite graphs, p. 6
+    - 1.3.7 Connectedness, p. 7
+  - 1.4 Spectrum of some graphs, p. 8
+    - 1.4.1 The complete graph, p. 8
+    - 1.4.2 The complete bipartite graph, p. 8
+    - 1.4.3 The cycle, p. 8
+    - 1.4.4 The path, p. 9
+    - 1.4.5 Line graphs, p. 9
+    - 1.4.6 Cartesian products, p. 10
+    - 1.4.7 Kronecker products and bipartite double, p. 10
+    - 1.4.8 Strong products, p. 11
+    - 1.4.9 Cayley graphs, p. 11
+  - 1.5 Decompositions, p. 11
+    - 1.5.1 Decomposing \(K_{10}\) into Petersen graphs, p. 12
+    - 1.5.2 Decomposing \(K_n\) into complete bipartite graphs, p. 12
+  - 1.6 Automorphisms, p. 12
+  - 1.7 Algebraic connectivity, p. 13
+  - 1.8 Cospectral graphs, p. 14
+    - 1.8.1 The 4-cube, p. 14
+    - 1.8.2 Seidel switching, p. 15
+    - 1.8.3 Godsil-McKay switching, p. 16
+    - 1.8.4 Reconstruction, p. 16
+  - 1.9 Very small graphs, p. 16
+  - 1.10 Exercises, p. 17
+- 2 Linear algebra, p. 21
+  - 2.1 Simultaneous diagonalization, p. 21
+  - 2.2 Perron-Frobenius Theory, p. 22
+  - 2.3 Equitable partitions, p. 24
+    - 2.3.1 Equitable and almost equitable partitions of graphs, p. 25
+  - 2.4 The Rayleigh quotient, p. 25
+  - 2.5 Interlacing, p. 26
+  - 2.6 Schur’s inequality, p. 28
+  - 2.7 Schur complements, p. 28
+  - 2.8 The Courant-Weyl inequalities, p. 29
+  - 2.9 Gram matrices, p. 29
+  - 2.10 Diagonally dominant matrices, p. 30
+    - 2.10.1 Geršgorin circles, p. 31
+  - 2.11 Projections, p. 31
+  - 2.12 Exercises, p. 32
+- 3 Eigenvalues and eigenvectors, p. 33
+  - 3.1 The largest eigenvalue, p. 33
+    - 3.1.1 Graphs with largest eigenvalue at most 2, p. 34
+    - 3.1.2 Subdividing an edge, p. 35
+    - 3.1.3 The Kelmans operation, p. 36
+  - 3.2 Interlacing, p. 37
+  - 3.3 Regular graphs, p. 37
+  - 3.4 Bipartite graphs, p. 38
+  - 3.5 Cliques and cocliques, p. 38
+    - 3.5.1 Using weighted adjacency matrices, p. 39
+  - 3.6 Chromatic number, p. 40
+    - 3.6.1 Using weighted adjacency matrices, p. 42
+    - 3.6.2 Rank and chromatic number, p. 42
+  - 3.7 Shannon capacity, p. 42
+    - 3.7.1 Lovász’ ϑ-function, p. 43
+    - 3.7.2 The Haemers bound on the Shannon capacity, p. 45
+  - 3.8 Classification of integral cubic graphs, p. 46
+  - 3.9 The largest Laplace eigenvalue, p. 50
+  - 3.10 Laplace eigenvalues and degrees, p. 51
+  - 3.11 The Grone-Merris Conjecture, p. 53
+    - 3.11.1 Threshold graphs, p. 53
+    - 3.11.2 Proof of the Grone-Merris Conjecture, p. 53
+  - 3.12 The Laplacian for hypergraphs, p. 56
+  - 3.13 Applications of eigenvectors, p. 58
+    - 3.13.1 Ranking, p. 59
+    - 3.13.2 Google Page rank, p. 59
+    - 3.13.3 Cutting, p. 60
+    - 3.13.4 Graph drawing, p. 61
+    - 3.13.5 Clustering, p. 61
+    - 3.13.6 Searching an eigenspace, p. 62
+  - 3.14 Stars and star complements, p. 62
+  - 3.15 Exercises, p. 63
+- 4 The second largest eigenvalue, p. 67
+  - 4.1 Bounds for the second largest eigenvalue, p. 67
+  - 4.2 Large regular subgraphs are connected, p. 68
+  - 4.3 Randomness, p. 68
+  - 4.4 Expansion, p. 69
+  - 4.5 Toughness and Hamiltonicity, p. 70
+    - 4.5.1 The Petersen graph is not Hamiltonian, p. 71
+  - 4.6 Diameter bound, p. 71
+  - 4.7 Separation, p. 72
+    - 4.7.1 Bandwidth, p. 74
+    - 4.7.2 Perfect matchings, p. 74
+  - 4.8 Block designs, p. 77
+  - 4.9 Polarities, p. 79
+  - 4.10 Exercises, p. 80
+- 5 Trees, p. 81
+  - 5.1 Characteristic polynomials of trees, p. 81
+  - 5.2 Eigenvectors and multiplicities, p. 83
+  - 5.3 Sign patterns of eigenvectors of graphs, p. 84
+  - 5.4 Sign patterns of eigenvectors of trees, p. 85
+  - 5.5 The spectral center of a tree, p. 86
+  - 5.6 Integral trees, p. 87
+  - 5.7 Exercises, p. 88
+- 6 Groups and graphs, p. 91
+  - 6.1 Γ (G, H, S), p. 91
+  - 6.2 Spectrum, p. 91
+  - 6.3 Nonabelian Cayley graphs, p. 92
+  - 6.4 Covers, p. 93
+  - 6.5 Cayley sum graphs, p. 95
+    - 6.5.1 (3,6)-fullerenes, p. 96
+  - 6.6 Exercises, p. 97
+- 7 Topology, p. 99
+  - 7.1 Embeddings, p. 99
+  - 7.2 Minors, p. 100
+  - 7.3 The Colin de Verdière invariant, p. 100
+  - 7.4 The Van der Holst-Laurent-Schrijver invariant, p. 101
+- 8 Euclidean representations, p. 103
+  - 8.1 Examples, p. 103
+  - 8.2 Euclidean representation, p. 103
+  - 8.3 Root lattices, p. 104
+  - 8.4 Cameron-Goethals-Seidel-Shult, p. 109
+  - 8.5 Exercises, p. 110
+- 9 Strongly regular graphs, p. 113
+  - 9.1 Strongly regular graphs, p. 113
+    - 9.1.1 Simple examples, p. 113
+    - 9.1.2 The Paley graphs, p. 114
+    - 9.1.3 Adjacency matrix, p. 115
+    - 9.1.4 Imprimitive graphs, p. 115
+    - 9.1.5 Parameters, p. 116
+    - 9.1.6 The half case and cyclic strongly regular graphs, p. 116
+    - 9.1.7 Strongly regular graphs without triangles, p. 117
+    - 9.1.8 Further parameter restrictions, p. 118
+    - 9.1.9 Strongly regular graphs from permutation groups, p. 119
+    - 9.1.10 Strongly regular graphs from quasisymmetric designs, p. 119
+    - 9.1.11 Symmetric 2-designs from strongly regular graphs, p. 120
+    - 9.1.12 Latin square graphs, p. 120
+    - 9.1.13 Partial Geometries, p. 122
+  - 9.2 Strongly regular graphs with eigenvalue −2, p. 122
+  - 9.3 Connectivity, p. 123
+  - 9.4 Cocliques and colorings, p. 125
+  - 9.5 Automorphisms, p. 126
+  - 9.6 Generalized quadrangles, p. 127
+    - 9.6.1 Parameters, p. 127
+    - 9.6.2 Constructions of generalized quadrangles, p. 128
+    - 9.6.3 Strongly regular graphs from generalized quadrangles, p. 129
+    - 9.6.4 Generalized quadrangles with lines of size 3, p. 130
+  - 9.7 The (81,20,1,6) strongly regular graph, p. 130
+    - 9.7.1 Descriptions, p. 131
+    - 9.7.2 Uniqueness, p. 132
+    - 9.7.3 Independence and chromatic numbers, p. 133
+  - 9.8 Strongly regular graphs and 2-weight codes, p. 134
+    - 9.8.1 Codes, graphs and projective sets, p. 134
+    - 9.8.2 The correspondence between linear codes and subsets of a projective space, p. 134
+    - 9.8.3 The correspondence between projective two-weight codes, subsets of a projective space with two intersection numbers, and affine strongly regular graphs, p. 135
+    - 9.8.4 Duality for affine strongly regular graphs, p. 137
+    - 9.8.5 Cyclotomy, p. 138
+  - 9.9 Table, p. 140
+  - 9.10 Exercises, p. 146
+- 10 Regular two-graphs, p. 149
+  - 10.1 Strong graphs, p. 149
+  - 10.2 Two-graphs, p. 151
+  - 10.3 Regular two-graphs, p. 152
+    - 10.3.1 Related strongly regular graphs, p. 153
+    - 10.3.2 The regular two-graph on 276 points, p. 154
+    - 10.3.3 Coherent subsets, p. 154
+    - 10.3.4 Completely regular two-graphs, p. 155
+  - 10.4 Conference matrices, p. 156
+  - 10.5 Hadamard matrices, p. 157
+    - 10.5.1 Constructions, p. 158
+  - 10.6 Equiangular lines, p. 159
+    - 10.6.1 Equiangular lines in \(\mathbb R^d\) and two-graphs, p. 159
+    - 10.6.2 Bounds on equiangular sets of lines in \(\mathbb R^d\) or \(\mathbb C^d\), p. 160
+    - 10.6.3 Bounds on sets of lines with few angles and sets of vectors with few distances, p. 161
+- 11 Association schemes, p. 163
+  - 11.1 Definition, p. 163
+  - 11.2 The Bose-Mesner algebra, p. 164
+  - 11.3 The Linear Programming Bound, p. 166
+  - 11.4 The Krein parameters, p. 167
+  - 11.5 Automorphisms, p. 169
+    - 11.5.1 The Moore graph on 3250 vertices, p. 169
+  - 11.6 P- and Q-polynomial association schemes, p. 170
+  - 11.7 Exercises, p. 172
+- 12 Distance regular graphs, p. 173
+  - 12.1 Parameters, p. 173
+  - 12.2 Spectrum, p. 174
+  - 12.3 Examples, p. 174
+    - 12.3.1 Hamming graphs, p. 174
+    - 12.3.2 Johnson graphs, p. 175
+    - 12.3.3 Grassmann graphs, p. 175
+    - 12.3.4 Van Dam-Koolen graphs, p. 176
+  - 12.4 Bannai-Ito conjecture, p. 176
+  - 12.5 Connectedness, p. 176
+  - 12.6 Degree of eigenvalues, p. 177
+  - 12.7 Moore graphs and generalized polygons, p. 177
+  - 12.8 Primitivity, p. 178
+  - 12.9 Euclidean representations, p. 178
+  - 12.10 Extremality, p. 179
+  - 12.11 Exercises, p. 181
+- 13 p-ranks, p. 183
+  - 13.1 Reduction mod p, p. 183
+  - 13.2 The minimal polynomial, p. 184
+  - 13.3 Bounds for the p-rank, p. 184
+  - 13.4 Interesting primes p, p. 185
+  - 13.5 Adding a multiple of J, p. 186
+  - 13.6 Paley graphs, p. 187
+  - 13.7 Strongly regular graphs, p. 188
+  - 13.8 Smith Normal Form, p. 190
+    - 13.8.1 Smith Normal Form and spectrum, p. 191
+- 14 Spectral characterizations, p. 195
+  - 14.1 Generalized adjacency matrices, p. 195
+  - 14.2 Constructing cospectral graphs, p. 196
+    - 14.2.1 Trees, p. 197
+    - 14.2.2 Partial linear spaces, p. 198
+    - 14.2.3 GM switching, p. 198
+    - 14.2.4 Sunada’s method, p. 200
+  - 14.3 Enumeration, p. 200
+    - 14.3.1 Lower bounds, p. 200
+    - 14.3.2 Computer results, p. 201
+  - 14.4 DS graphs, p. 202
+    - 14.4.1 Spectrum and structure, p. 202
+    - 14.4.2 Some DS graphs, p. 204
+    - 14.4.3 Line graphs, p. 206
+  - 14.5 Distance-regular graphs, p. 208
+    - 14.5.1 Strongly regular DS graphs, p. 209
+    - 14.5.2 Distance-regularity from the spectrum, p. 210
+    - 14.5.3 Distance-regular DS graphs, p. 211
+  - 14.6 The method of Wang & Xu, p. 213
+  - 14.7 Exercises, p. 215
+- 15 Graphs with few eigenvalues, p. 217
+  - 15.1 Regular graphs with four eigenvalues, p. 217
+  - 15.2 Three Laplace eigenvalues, p. 219
+  - 15.3 Other matrices with at most three eigenvalues, p. 220
+    - 15.3.1 Few Seidel eigenvalues, p. 220
+    - 15.3.2 Three adjacency eigenvalues, p. 221
+    - 15.3.3 Three signless Laplace eigenvalues, p. 223
+  - 15.4 Exercises, p. 223
+- References, p. 225
+  - References, p. 225
+  - Author Index, p. 239
+  - Subject Index, p. 242
