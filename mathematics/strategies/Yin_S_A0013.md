@@ -553,3 +553,10 @@ The test for \(P\) detects its own division closure.
 Complete deletion for \(G\) is precisely the issue of whether rational expressions over \(P\) lying in \(U_G\) can be replaced by rational expressions over \(G\).
 The [review of C746](../audits/reviews/Yin_R_A0697_v1.md#finding) makes explicit why subgroup restriction here gives only the regular closure.
 An approach using the formal supports of rational inverses has to work even on central block projections, since a single such projection outside \(D_G\) suffices for failure by [C412](../claims/Yin_C_A0412_v1.md#a-test-on-matrices-over-the-original-group-ring).
+
+## A cyclic coefficient without a sign assumption
+
+The [central test in S48](Yin_S_A0048.md#the-central-quotients) is designed to retain a negative logarithm on the original extension with an infinite cyclic kernel.
+For such an extension the determinant hypothesis of [the closure comparison](#closure-equality-from-the-sign-on-one-group) is unavailable.
+Test the coefficient of a nonzero power of the central generator against the kernel projection of an integral matrix.
+A nonconstant trace in the character variable would give some nonzero coefficient, for which the [single divergent matrix construction](#divergence-from-a-nonconstant-cyclic-trace) applies at its stated coefficient and group scope.

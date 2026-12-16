@@ -1,0 +1,53 @@
+# Wolfgang Lück, Survey on L²-invariants and 3-manifolds
+
+This is the complete contents list on [pp. 2–3 of arXiv v2](../pdf/Luc21--arxiv-v2.pdf#page=2), with the page labels of that version.
+Spacing and ligatures have been normalized.
+
+- 0. Introduction, p. 1
+  - 0.1. Acknowledgments, p. 2
+- 1. Brief survey on 3-manifolds, p. 3
+  - 1.1. The prime decomposition and Kneser’s Conjecture, p. 3
+  - 1.2. The Jaco-Shalen-Johannson splitting, p. 4
+  - 1.3. Thurston’s Geometrization Conjecture, p. 4
+  - 1.4. The Virtual Fibration Conjecture, p. 5
+  - 1.5. Topological rigidity, p. 5
+  - 1.6. On the fundamental groups of 3-manifolds, p. 6
+  - 1.7. The Thurston norm and the dual Thurston polytope, p. 6
+- 2. Brief survey on L²-invariants, p. 7
+  - 2.1. Group von Neumann algebras, p. 7
+  - 2.2. The von Neumann dimension, p. 7
+  - 2.3. Weak isomorphisms, p. 8
+  - 2.4. The Fuglede-Kadison determinant, p. 8
+  - 2.5. L²-Betti numbers and L²-torsion of finite Hilbert N(G)-chain complexes, p. 10
+  - 2.6. L²-Betti numbers and L²-torsion of finite based free chain complexes over group rings, p. 11
+  - 2.7. L²-Betti numbers and L²-torsion of regular coverings of finite CW-complexes, p. 11
+  - 2.8. Basic properties of L²-Betti numbers and L²-torsion of universal coverings of finite CW-complexes, p. 12
+- 3. Some open conjectures about L²-invariants, p. 15
+  - 3.1. The Atiyah Conjecture, p. 15
+  - 3.2. The Singer Conjecture, p. 17
+  - 3.3. The Determinant Conjecture, p. 17
+  - 3.4. Approximation Conjecture for L²-Betti numbers, p. 18
+  - 3.5. Approximation Conjectures for Fuglede-Kadison determinants and L²-torsion, p. 19
+  - 3.6. Homological growth and L²-torsion, p. 21
+  - 3.7. L²-invariants and the simplicial volume, p. 22
+- 4. The computation of L²-Betti numbers and L²-torsion of 3-manifolds, p. 23
+  - 4.1. L²-Betti numbers of 3-manifolds, p. 23
+  - 4.2. L²-torsion of 3-manifolds, p. 24
+- 5. The status of the conjectures about L²-invariants for 3-manifolds, p. 24
+  - 5.1. The Atiyah Conjecture, p. 24
+  - 5.2. The Singer Conjecture, p. 24
+  - 5.3. The Determinant Conjecture, p. 24
+  - 5.4. Homological growth and L²-torsion for aspherical manifolds, p. 24
+  - 5.5. L²-invariants and the simplicial volume, p. 25
+- 6. Twisting L²-invariants with finite-dimensional representations, p. 25
+- 7. Twisting L²-invariants with a homomorphism to R, p. 28
+- 8. The degree of the reduced twisted L²-torsion function and the Thurston norm, p. 30
+- 9. The universal L²-torsion and the Thurston polytope, p. 30
+  - 9.1. The weak Whitehead group, p. 30
+  - 9.2. The universal L²-torsion, p. 31
+  - 9.3. Polytopes, p. 32
+  - 9.4. The polytope homomorphism and the L²-torsion polytope, p. 33
+  - 9.5. The dual Thurston polytope and the L²-torsion polytope, p. 33
+- 10. Profinite completion of the fundamental group of a 3-manifold, p. 34
+- 11. Miscellaneous, p. 34
+- References, p. 35

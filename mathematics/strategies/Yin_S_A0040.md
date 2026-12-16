@@ -140,3 +140,11 @@ For a proposed counterexample keep the separate test of evaluation faithfulness 
 The [extension branch S46](Yin_S_A0046.md#question-and-criterion) takes up the test on the group before the shear, as well as retractions preserving stable finiteness on every power.
 Here the next step is to compare normalization on finite subgroup sums with the separate problem of choosing a rank on the original ring.
 In particular the finite-set argument in C701 determines whether a one-sided inverse failure exists without yielding a prescribed state on the finite subgroup projectives.
+
+## Stable finiteness without normalization on the chosen elements
+
+The groups of [C753](../claims/Yin_C_A0753_v1.md#decision-reviewed-stable-counterexample) and [C754](../claims/Yin_C_A0754_v1.md#decision-reviewed-free-kernel) have stable finiteness for every power with any stably finite coefficients.
+Yet the sum of the modular ranks of the differences \(1-h_i\) is at most the intermediate width, much less than the regular rank of the diagonal over the complex numbers.
+Consequently the existence of the normalized rank needed to measure **all** these differences cannot follow from stable finiteness, even with no torsion.
+The [extension argument in S46](Yin_S_A0046.md#the-counterexample-on-every-power) settles the counterexample test for A0008.
+The new comparison in [S48](Yin_S_A0048.md#the-central-quotients) asks how stable finiteness changes if those differences are identified and that central element is made periodic.

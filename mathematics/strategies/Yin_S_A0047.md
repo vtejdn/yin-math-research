@@ -91,6 +91,15 @@ Now the second HNN step can use the free product kernel, retaining the stable fi
 This construction also retains the mixed denominator tests in C749.
 The [independent review](../audits/reviews/Yin_R_A0701_v1.md#finding) includes the verification of the negative hypothesis over every field of positive characteristic for the particular inputs from [S46](Yin_S_A0046.md#simultaneous-moduli).
 
+## The mixed tests with new inputs
+
+[C755](../claims/Yin_C_A0755_v1.md#decision-reviewed-hyperbolic-examples) and [R707](../audits/reviews/Yin_R_A0707_v1.md#finding) give **unconditional** stable finiteness of every mixed product for a new family, using a free kernel and a residually finite quotient.
+The [first embedding in C750](../claims/Yin_C_A0750_v1.md#statement) now gives a single finitely presented diffuse group with stable finiteness of all its powers over every field.
+Its regular rank fractions for matrices congruent to the identity approach zero at every modulus.
+The absence of division ring embeddings in each positive characteristic persists inside this group.
+For the complex rank question, the embedding still requires the separate tests on mixed products.
+The controlled sign and the integral congruences do not supply a nonintegral complex rank.
+
 ## Decision conditions
 
 For a single direct factor \(G\) in place of its countably many copies, seek a hypothesis implying that the finite list in C749 can be empty, or an example requiring at least one entry.

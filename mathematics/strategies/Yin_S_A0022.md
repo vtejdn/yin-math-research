@@ -142,3 +142,20 @@ This proves the exclusion even for general approximations with the stated family
 The [independent review](../audits/reviews/Yin_R_A0670_v1.md#finding) checks the finite normalizer tests and the application to the distinguished central involution.
 Thus these particular groups with positive determinant tests cannot detect the original involution even by allowing errors on a vanishing fraction of labelled columns.
 The comparison of heights under the two shears remains a separate possible way to prove the sign on the original group.
+
+## A test on a single graph over the dyadic kernel
+
+For \(P=\Gamma\rtimes F_2\) in C467 write \(\Delta\) for the dilation and \(Y\) for the other given automorphism.
+The [criterion in C751 (3a)](../claims/Yin_C_A0751_v1.md#decision-reviewed-projection-graphs) gives failure of \(D(P)\) exactly when there is a graph \(X\) of an orthogonal projection over the rational regular closure such that
+\[
+             \sup_{h:\,\Delta h=h} \big(h(YX)-h(X)\big)<0
+\]
+over all invariant heights for that dilation.
+The same graph has to work throughout this compact family.
+A test only on the particular heights from finite models is necessary for failure and may miss other invariant heights.
+
+The [three-action comparison](../claims/Yin_C_A0751_v1.md#three-actions-with-simultaneous-finite-models-for-every-pair) gives two hyperlinear nonsofic subgroups of \(P\) in which any two of the three designated free generators together with \(\Gamma\) generate a sofic group.
+The sign question for one of the triples is equivalent to that for \(P\).
+For the other it suffices to compare one shear with the whole class of heights invariant under the two linear actions.
+The [review](../audits/reviews/Yin_R_A0702_v1.md#finding) distinguishes the two directions of implication and the [limitation of congruence data](Yin_S_A0041.md#positive-height-outside-the-finite-precision-terms).
+A useful next test is a single subspace involving both of the coordinates on which the dilation acts differently.

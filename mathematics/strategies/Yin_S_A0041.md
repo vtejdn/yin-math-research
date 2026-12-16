@@ -107,3 +107,15 @@ The reviews of [twists](../audits/reviews/Yin_R_A0681_v1.md#finding) and [abelia
 This gives the scalar lattice minimum simultaneously for every size, real positive definite metric and linear penalty on the dimension.
 The [free extension question](Yin_S_A0042.md#scalar-minima-and-the-cost-of-a-path) now concerns the additional entropy term.
 In trying to recover that term one must exploit the specific subspaces inside the lattice, since knowing only the values of these minima loses the required difference.
+
+## Positive height outside the finite precision terms
+
+The [height in C751](../claims/Yin_C_A0751_v1.md#decision-reviewed-projection-graphs) has compatible dyadic contributions for every integral map restricted to a subspace, even with a kernel.
+It is invariant under the indicated actions on graphs with entries in the ring generated using the full matrices whose logarithm is exhausted by the dyadic term.
+This includes the inverses of all full integral matrices of logarithm zero.
+
+For a group element \(g\) of infinite order the graph of \(1+g\) has height at least \((\log 5)/4\).
+The [finite image calculation](../claims/Yin_C_A0751_v1.md#what-the-prime-contributions-can-miss) gives zero for every fixed prime and precision in the lower bound obtained by adding that graph to its perpendicular.
+The kernel of the resulting recurrence modulo \(p^a\) has length at most \(2a\) per cycle of length tending to infinity.
+The height in this example is invariant, so this is a limitation of recovery, without providing the [strict loss needed in S22](Yin_S_A0022.md#a-test-on-a-single-graph-over-the-dyadic-kernel).
+Test the part missed by fixed precisions under conjugation by the two linear actions before using the shear.

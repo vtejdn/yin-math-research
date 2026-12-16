@@ -239,3 +239,17 @@ The restriction \(D(G)\) still enters the other direction of the comparison of t
 [R690](../audits/reviews/Yin_R_A0690_v1.md#finding) checks the finite certificate, including the use of a torsion-free lamp.
 The [new use of diffuse groups in S46](Yin_S_A0046.md#the-size-of-the-rank-loss) distinguishes the sign on these extensions from their stable finiteness problem.
 It remains to recover the comparison from the hypothesis on the original group alone.
+
+## The single copy after the counterexample
+
+The separation in [S46](Yin_S_A0046.md#the-counterexample-on-every-power) rules out deducing \(D(G)\) from stable finiteness of all powers.
+For branch (1) the opposite direction starts with the entire logarithmic bound on one copy.
+[C752](../claims/Yin_C_A0752_v1.md#decision-reviewed-short-supports) and [R703](../audits/reviews/Yin_R_A0703_v1.md#finding) exclude the first four terms in the zero ideal of the first modular rank if there is no element of order \(p\).
+They also give a uniform bound away from the listed exceptions and a recursion by subtracting a translated conjugate.
+At four terms in characteristic two the remaining infinite configuration can involve a quotient onto a wreath product with locally finite kernel.
+The normal subgroup in that analysis is normal in the group of differences of the support.
+Do not promote it to a normal subgroup of the ambient group.
+
+Test the recursion on a minimal support with at least five terms, including supports that generate groups with no abelian normal subgroup.
+On the product side, [S48](Yin_S_A0048.md#the-central-quotients) tests whether the separate quotient maps can each have an image satisfying \(D\) while retaining the whole obstruction on taking the diagonal map.
+A single quotient satisfying \(D\) need not supply the same modular rank on the shared relations as a second quotient.

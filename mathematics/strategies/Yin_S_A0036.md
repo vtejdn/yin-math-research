@@ -127,3 +127,12 @@ The class and [the argument for iteration](Yin_S_A0047.md#mixed-products-and-cha
 Each initial group must itself have integral ranks, since a single rational rank with nontrivial reduced denominator would give unbounded denominators by external tensor powers, and an irrational rank already contradicts the hypothesis.
 Torsion may remain in \(Y\).
 Determine when one can use the empty list for \(L_0\) by testing the individual primitive classes over \(Y\).
+
+## Central cyclic kernels over a torsion-free group
+
+The [line systems in S48](Yin_S_A0048.md#the-central-quotients) admit a test outside the positive determinant hypotheses.
+If the quotient by the central cyclic group is torsion-free, every finite subgroup lies in that central group.
+For central order \(l\), the bound in A0005 then asks for the sum of the \(l\) twisted regular ranks to be integral.
+With complex coefficients one may multiply by an individual central character projection.
+Thus each twist must separately have integral ranks.
+Compare these twists with the ordinary group ring of the quotient before attempting any argument by passage to the limit over the orders.
