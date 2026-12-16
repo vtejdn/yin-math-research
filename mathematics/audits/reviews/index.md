@@ -639,6 +639,21 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0659](Yin_R_A0659_v1.md#finding) | Independent review of Kazhdan groups in column approximations | [v1](Yin_R_A0659_v1.md) |
 | [Yin_R_A0660](Yin_R_A0660_v1.md#finding) | Independent review of short relations and a single integral test for abelian descent | [v1](Yin_R_A0660_v1.md) |
 | [Yin_R_A0661](Yin_R_A0661_v1.md#finding) | Independent review of rational functions on a torsion-free abelian subgroup | [v1](Yin_R_A0661_v1.md) |
+| [Yin_R_A0662](Yin_R_A0662_v1.md#finding) | Independent review of the Haar law on commuting projections under the determinant bound | [v1](Yin_R_A0662_v1.md) |
+| [Yin_R_A0663](Yin_R_A0663_v1.md#finding) | Independent review of height approximation and measurable lines | [v1](Yin_R_A0663_v1.md) |
+| [Yin_R_A0664](Yin_R_A0664_v1.md#finding) | Independent review of the center of the relative commutant of an abelian subgroup | [v1](Yin_R_A0664_v1.md) |
+| [Yin_R_A0665](Yin_R_A0665_v1.md#finding) | Independent review of the finite scalar parameters for a rank limit | [v1](Yin_R_A0665_v1.md) |
+| [Yin_R_A0666](Yin_R_A0666_v1.md#finding) | Independent review of the filtration comparison at an abelian subgroup | [v1](Yin_R_A0666_v1.md) |
+| [Yin_R_A0667](Yin_R_A0667_v1.md#finding) | Independent review of the finite-index comparison and graphs with virtually abelian edges | [v1](Yin_R_A0667_v1.md) |
+| [Yin_R_A0668](Yin_R_A0668_v1.md#finding) | Independent review of invariant approximation in a commutative rank closure | [v1](Yin_R_A0668_v1.md) |
+| [Yin_R_A0669](Yin_R_A0669_v1.md#finding) | Independent review of the finite conjugacy algebra with torsion | [v1](Yin_R_A0669_v1.md) |
+| [Yin_R_A0670](Yin_R_A0670_v1.md#finding) | Independent review of the obstruction for a free extension of a Kazhdan group | [v1](Yin_R_A0670_v1.md) |
+| [Yin_R_A0671](Yin_R_A0671_v1.md#finding) | Independent review of Fourier coefficients and kernel tests on sparse intervals | [v1](Yin_R_A0671_v1.md) |
+| [Yin_R_A0672](Yin_R_A0672_v1.md#finding) | Independent review of equal conditional weights on algebraic roots | [v1](Yin_R_A0672_v1.md) |
+| [Yin_R_A0673](Yin_R_A0673_v1.md#finding) | Independent review of an algebraic equation from a single tracial approximation | [v1](Yin_R_A0673_v1.md) |
+| [Yin_R_A0674](Yin_R_A0674_v1.md#finding) | Independent review of recovery from a fixed equation and a second approximation | [v1](Yin_R_A0674_v1.md) |
+| [Yin_R_A0675](Yin_R_A0675_v1.md#finding) | Independent review of the abelian subgroup comparison under the determinant bound | [v1](Yin_R_A0675_v1.md) |
+| [Yin_R_A0676](Yin_R_A0676_v1.md#finding) | Independent review of the change of coefficient field in the projection comparison | [v1](Yin_R_A0676_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

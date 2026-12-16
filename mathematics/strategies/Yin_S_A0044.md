@@ -131,3 +131,14 @@ An effective resolution does not follow from the coding.
 The finite formula conclusion is a more useful restriction for falsification.
 Seek a sequence with a **single** expression for which any list giving all the required quotients fails, allowing the recorded subgroup elements as arguments in each formula.
 Unbounded word lengths in an independently chosen basis alone would be insufficient.
+
+## From one equation to a rational function
+
+The [two estimates in S45](Yin_S_A0045.md#arbitrary-torsion-under-one-determinant-bound) separate algebraicity on a large set from equal weights on each irreducible equation.
+With the determinant sign, the first estimate permits an unbounded degree at a fixed rank error.
+The second uses a fixed degree but tests a growing exponential of a multiplication matrix.
+Under individual determinant class the current method does not bound the cost of those growing coefficient arrays.
+
+In the opposite direction [C720](../claims/Yin_C_A0720_v1.md#decision-reviewed-sparse-intervals) excludes several ways to select the long positions in the proposed test under individual determinant class.
+The [remaining obstruction in S39](Yin_S_A0039.md#an-obstruction-from-the-marked-limit-of-the-expression) concerns nonamenable marked limits at which the adjoint kernel is not spanned by finitely supported columns.
+Compare rates at these limits before replacing a finite expression by a sequence with unbounded coefficients.

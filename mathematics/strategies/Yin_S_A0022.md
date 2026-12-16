@@ -130,3 +130,15 @@ The [finite relations in S43](Yin_S_A0043.md#integral-ranks-and-a-limit-on-trans
 This leaves the question whether the extension by a free group can be treated by comparing labels of its normalizers.
 The obstruction concerns the maps into these specific groups.
 It gives no sign for the logarithmic determinants on either dyadic group.
+
+## The free quotient of the dyadic example
+
+In [C719](../claims/Yin_C_A0719_v1.md#decision-reviewed-free-extensions), the property (T) kernel of the semidirect product in C467 places the corresponding labels in vertex groups on most columns.
+The free quotient permits changing the labels of its generators separately.
+One can implement the two required equivariances on each double coset of the edge subgroups by a conjugation on their intersection.
+For C697, first remove the amenable loops and then compress to the two module directions used at the remaining shear.
+This proves the exclusion even for general approximations with the stated family of coefficient groups.
+
+The [independent review](../audits/reviews/Yin_R_A0670_v1.md#finding) checks the finite normalizer tests and the application to the distinguished central involution.
+Thus these particular groups with positive determinant tests cannot detect the original involution even by allowing errors on a vanishing fraction of labelled columns.
+The comparison of heights under the two shears remains a separate possible way to prove the sign on the original group.

@@ -81,6 +81,14 @@ The [vertex proof](../claims/Yin_C_A0708_v1.md#a-field-of-vertices) uses expansi
 A common level set and its center allow simultaneous changes to the labels.
 For the [free extension in S43](Yin_S_A0043.md#integral-ranks-and-a-limit-on-transfer) one must still retain the extra relations after changing the labels of its normal subgroup.
 
+## A free group of normalizing elements
+
+The [normalizer test in C719](../claims/Yin_C_A0719_v1.md#decision-reviewed-free-extensions) applies when the source has a finitely generated property (T) kernel and a free quotient of finite rank.
+In particular it decides the column approximation test for the involution of C467 with the family generated from the two coloring constructions, sofic groups and groups satisfying the indicated normalizer condition.
+The class includes the examples used in the direct product and cyclic lamp tests of C700.
+The exclusion holds at a fixed positive lower tolerance for the involution using a finite list of relations, uniformly over the coefficient groups.
+The [review](../audits/reviews/Yin_R_A0670_v1.md#finding) keeps this separate from the unrestricted finite unitary approximation and from a test of the determinant bound itself.
+
 ## Next step and decision conditions
 
 Determine whether the finite-image hypothesis can be removed for the presentations with a negative determinant certificate.

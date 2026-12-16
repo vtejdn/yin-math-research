@@ -123,3 +123,18 @@ The criterion uses an orbit of projections under a group element.
 It does not require the positions to be eigenspaces of another group element.
 This distinction matters because on a cyclic group of characters a proposed selection can itself force large logarithmic loss.
 At the original interval of ratios, first ask which kernel systems can place an excessive fraction of their trace on the interval even before imposing that the matrix coefficients be algebraic.
+
+## An obstruction from the marked limit of the expression
+
+For a cyclic sequence of \(q\) orthogonal projections conjugate by \(h\), use \(Q\) for the first \(n\), \(E\) for their total sum and \(u=n/q\).
+By [C720 (1)](../claims/Yin_C_A0720_v1.md#decision-reviewed-sparse-intervals) each Fourier coefficient of \(Q-uE\) is at most \(4u(q/n^2)^{1/3}\) in absolute value.
+Consecutive conjugates change a coefficient by at most \(2/q\).
+A large coefficient would therefore require many other large coefficients on its orbit, exceeding the squared trace norm.
+This works for projections in any group von Neumann algebra, including cycles not given by a finite group of characters.
+
+The approximation required for [C706 (7)](../claims/Yin_C_A0706_v1.md#cost-of-the-interval-projection) cannot have an amenable marked limit on the labels of its expression.
+Under individual determinant class for all groups, a fixed matrix kernel with algebraic coefficients cannot do this at all.
+For a coordinate image given by \(T x+D y=0\) the [same test](../claims/Yin_C_A0720_v1.md#coordinate-images) requires a part of \(\ker D^*\) of dimension at least \(399\alpha/400\) orthogonal to the finitely supported solutions in every marked limit.
+The [review](../audits/reviews/Yin_R_A0671_v1.md#finding) also verifies the restriction on the norms of lifts.
+It remains to handle nonamenable limits where the adjoint kernel has this defect.
+In particular the bounds on powers of a fixed Gram operator cannot just be applied to an unbounded relative inverse.

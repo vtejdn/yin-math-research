@@ -512,3 +512,15 @@ This statement leaves open constant nonintegral dimensions and does not exclude 
 The [parallel investigation in S44](Yin_S_A0044.md#question-and-criterion) asks what can actually occur on the cyclic subgroup itself.
 It uses [absolute phases from S39](Yin_S_A0039.md#absolute-phases-and-individual-divergence), together with the two-copy formula for subgroup subspaces.
 Recovery of an element in a free extension has to be distinguished from recovery in the original group.
+
+## Closure equality from the sign on one group
+
+The [single-group Fourier estimate of C711](../claims/Yin_C_A0711_v1.md#decision-reviewed-single-group-traces) requires neither a square nor an amalgam for its center-valued trace conclusion.
+Thus \(D(G)\) and finite \(d(G)\) give \(D_G=R_G=E_G\).
+If \(G\) is torsion-free with \(D(G)\), \(d(G)\) equals the supremum of the nilpotence indices of scalar elements of \(R_G\), including infinity.
+A negative instance of deletion here would have to exhibit unbounded indices.
+Having a finite index greater than one can still defeat integrality while leaving deletion affirmative.
+
+The [graph consequence of C716](../claims/Yin_C_A0716_v1.md#decision-reviewed-virtually-abelian-edges) proves deletion for a finitely generated torsion-free graph group with virtually abelian edges and vertices satisfying the determinant bound and finite rank denominators individually.
+The proof uses the vertex hypotheses before taking a least common multiple.
+A group outside this graph argument with all the expected supports in [C724](../claims/Yin_C_A0724_v1.md#statement) still presents a different question about the division closure on that group.

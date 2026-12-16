@@ -462,3 +462,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [AGM24 unaudited discovery overview](AGM24/readme.md#unaudited-discovery-overview) | Brauer–Nesbitt trace criterion in characteristic zero, Appendix, Theorem 40(b). |
 | [The26b unaudited discovery overview](The26b/readme.md#unaudited-discovery-overview) | Skolem–Noether conjugacy in Tag 074Q and navigation to earlier selected readings. |
 | [CF22 unaudited discovery overview](CF22/readme.md#unaudited-discovery-overview) | Sauer–Shelah bound in Definition 2.1 and Theorem 2.2 of the preprint. |
+| [Sim05/Yin_U001](Sim05/Yin_U001.md#sim05-u001) and [Sim05 unaudited discovery overview](Sim05/readme.md#unaudited-discovery-overview) | Finite Toeplitz determinants, strong Szegő comparison and the log mean in the proof sketch of Theorem 8.1. |
+| [BKS20 unaudited discovery overview](BKS20/readme.md#unaudited-discovery-overview) | Finite-trace rank metric and completeness cited before Proposition 2.4, for attribution. |
