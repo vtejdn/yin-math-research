@@ -1063,7 +1063,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0392](Yin_R_F0392_v3.md#c-f0121-v2-finding) | Independent proof reviews of the simplified affine semicircular determinant proofs (`v2`/`v3`/`v4`) and structural-obstruction ledger (`v1`/`v2`/`v3`) | [v1](Yin_R_F0392_v1.md), [v2](Yin_R_F0392_v2.md), [v3](Yin_R_F0392_v3.md) |
 | [Yin_R_F0393](Yin_R_F0393_v1.md#pauli-fiber-finding) | Independent whole-proof findings for the exact Pauli-fiber elimination and the 16/45 positive-reference gap | [v1](Yin_R_F0393_v1.md) |
 | [Yin_R_F0394](Yin_R_F0394_v1.md#finding) | Independent whole-proof review of conditional support-equals-spectrum for matrix-valued affine elliptic and semicircular pencils (Yin_C_F0391) | [v1](Yin_R_F0394_v1.md) |
-| [Yin_R_F0395](Yin_R_F0395_v3.md#finding) | Prescribed determinants for fixed laws and smoothed arrays, with exact rational transfers | [v1](Yin_R_F0395_v1.md), [v2](Yin_R_F0395_v2.md), [v3](Yin_R_F0395_v3.md) |
+| [Yin_R_F0395](Yin_R_F0395_v4.md#finding) | Determinants, exact zeros and root moments from scaled minors | [v1](Yin_R_F0395_v1.md), [v2](Yin_R_F0395_v2.md), [v3](Yin_R_F0395_v3.md), [v4](Yin_R_F0395_v4.md) |
 | [Yin_R_F0396](Yin_R_F0396_v2.md#finding) | Losses from sparse components, marked columns, diagonal spikes and odd skew kernels | [v1](Yin_R_F0396_v1.md), [v2](Yin_R_F0396_v2.md) |
 | [Yin_R_F0397](Yin_R_F0397_v1.md#power-tests) | Sharp power tests and finite local norms of logarithmic potentials | [v1](Yin_R_F0397_v1.md) |
 | [Yin_R_F0398](Yin_R_F0398_v4.md#finding) | Brown limits for fixed Wigner laws and a planar criterion for Lindeberg arrays | [v1](Yin_R_F0398_v1.md), [v2](Yin_R_F0398_v2.md), [v3](Yin_R_F0398_v3.md), [v4](Yin_R_F0398_v4.md) |
@@ -1080,7 +1080,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0409](Yin_R_F0409_v1.md#finding) | Conditional restoration of one site with reflected entries | [v1](Yin_R_F0409_v1.md) |
 | [Yin_R_F0410](Yin_R_F0410_v4.md#finding) | Brown limits in probability under (L-off) without entry direction restrictions | [v1](Yin_R_F0410_v1.md), [v2](Yin_R_F0410_v2.md), [v3](Yin_R_F0410_v3.md), [v4](Yin_R_F0410_v4.md) |
 | [Yin_R_F0411](Yin_R_F0411_v2.md#finding) | Two-site restoration and necessity at arbitrary positive singular scales | [v1](Yin_R_F0411_v1.md), [v2](Yin_R_F0411_v2.md) |
-| [Yin_R_F0412](Yin_R_F0412_v1.md#finding) | A common site relation for two approximate kernels and its coefficient energy | [v1](Yin_R_F0412_v1.md) |
+| [Yin_R_F0412](Yin_R_F0412_v2.md#finding) | Site relations and signed coefficients for strictly expanding affine pencils | [v1](Yin_R_F0412_v1.md), [v2](Yin_R_F0412_v2.md) |
 | [Yin_R_F0413](Yin_R_F0413_v2.md#finding) | Frozen polynomial families and simultaneous positive thresholds | [v1](Yin_R_F0413_v1.md), [v2](Yin_R_F0413_v2.md) |
 | [Yin_R_F0414](Yin_R_F0414_v1.md#finding) | Restoration with offsets and an approximate transpose identity | [v1](Yin_R_F0414_v1.md) |
 | [Yin_R_F0415](Yin_R_F0415_v1.md#finding) | Joint spread with extra coordinates and a small output space | [v1](Yin_R_F0415_v1.md) |
@@ -1089,12 +1089,120 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0418](Yin_R_F0418_v2.md#finding) | A common diagonal transformation with relative accuracy down to zero scale | [v1](Yin_R_F0418_v1.md), [v2](Yin_R_F0418_v2.md) |
 | [Yin_R_F0419](Yin_R_F0419_v2.md#finding) | Phase ratios and a common channel map at relative precision | [v1](Yin_R_F0419_v1.md), [v2](Yin_R_F0419_v2.md) |
 | [Yin_R_F0420](Yin_R_F0420_v1.md#finding) | Negative singular logarithms and spread after eliminating a small principal block | [v1](Yin_R_F0420_v1.md) |
-| [Yin_R_F0421](Yin_R_F0421_v1.md#finding) | Schur complements with an unrestricted correction and the two tests at index one | [v1](Yin_R_F0421_v1.md) |
-| [Yin_R_F0422](Yin_R_F0422_v2.md#finding) | Two-level criterion and the necessary odd skew obstruction with truncated diagonals | [v1](Yin_R_F0422_v1.md), [v2](Yin_R_F0422_v2.md) |
+| [Yin_R_F0421](Yin_R_F0421_v2.md#finding) | Ordinary elimination and restoration with an arbitrary fixed drift | [v1](Yin_R_F0421_v1.md), [v2](Yin_R_F0421_v2.md) |
+| [Yin_R_F0422](Yin_R_F0422_v6.md#finding) | Brown convergence in probability with injective affiliated denominator | [v1](Yin_R_F0422_v1.md), [v2](Yin_R_F0422_v2.md), [v3](Yin_R_F0422_v3.md), [v4](Yin_R_F0422_v4.md), [v5](Yin_R_F0422_v5.md), [v6](Yin_R_F0422_v6.md) |
 | [Yin_R_F0423](Yin_R_F0423_v1.md#finding) | Spread with both orientations of eliminated columns | [v1](Yin_R_F0423_v1.md) |
 | [Yin_R_F0424](Yin_R_F0424_v1.md#finding) | Sparse records and isotropic extension of a common pair | [v1](Yin_R_F0424_v1.md) |
-| [Yin_R_F0425](Yin_R_F0425_v1.md#finding) | Common gauges and alignment after elimination | [v1](Yin_R_F0425_v1.md) |
-| [Yin_R_F0426](Yin_R_F0426_v1.md#finding) | Signed minor bounds for odd isotropic graphs | [v1](Yin_R_F0426_v1.md) |
+| [Yin_R_F0425](Yin_R_F0425_v3.md#finding) | Relative alignment and the last singular loss for arbitrary drift | [v1](Yin_R_F0425_v1.md), [v2](Yin_R_F0425_v2.md), [v3](Yin_R_F0425_v3.md) |
+| [Yin_R_F0426](Yin_R_F0426_v2.md#finding) | Signed minor ratios and isotropic graphs in both parities | [v1](Yin_R_F0426_v1.md), [v2](Yin_R_F0426_v2.md) |
+| [Yin_R_F0427](Yin_R_F0427_v1.md#finding) | Comparing low-degree minors on algebraic branches | [v1](Yin_R_F0427_v1.md) |
+| [Yin_R_F0428](Yin_R_F0428_v1.md#finding) | Strict expansion and reflected phases for affine coefficients | [v1](Yin_R_F0428_v1.md) |
+| [Yin_R_F0429](Yin_R_F0429_v1.md#finding) | Signed bordered minors and elimination of a singular principal block | [v1](Yin_R_F0429_v1.md) |
+| [Yin_R_F0430](Yin_R_F0430_v1.md#finding) | Prescribed affine determinants as minima over bordered minors | [v1](Yin_R_F0430_v1.md) |
+| [Yin_R_F0431](Yin_R_F0431_v1.md#finding) | Ordinary potentials and unbounded tests for words with a common inverse | [v1](Yin_R_F0431_v1.md) |
+| [Yin_R_F0432](Yin_R_F0432_v1.md#finding) | Uniform visibility of approximate solutions on each positive fraction | [v1](Yin_R_F0432_v1.md) |
+| [Yin_R_F0433](Yin_R_F0433_v1.md#finding) | Two directed relations and joint reconstruction from polynomially many choices | [v1](Yin_R_F0433_v1.md) |
+| [Yin_R_F0434](Yin_R_F0434_v1.md#finding) | Uniform changes with a common pool and a separate graph for validation | [v1](Yin_R_F0434_v1.md) |
+| [Yin_R_F0435](Yin_R_F0435_v1.md#finding) | A fixed compression from dense tests of two analytic columns | [v1](Yin_R_F0435_v1.md) |
+| [Yin_R_F0436](Yin_R_F0436_v1.md#finding) | Normalization of two columns and unrestricted ordinary edges | [v1](Yin_R_F0436_v1.md) |
+| [Yin_R_F0437](Yin_R_F0437_v1.md#finding) | Second singular logarithm of a complex Wigner sum on the plane | [v1](Yin_R_F0437_v1.md) |
+| [Yin_R_F0438](Yin_R_F0438_v1.md#finding) | Reduction of coordinate exceptions over many spectral regions | [v1](Yin_R_F0438_v1.md) |
+| [Yin_R_F0439](Yin_R_F0439_v1.md#finding) | A growing list of Schur columns and row tests at the retained scale | [v1](Yin_R_F0439_v1.md) |
+| [Yin_R_F0440](Yin_R_F0440_v1.md#finding) | The whole singular logarithm tail from index two on the plane | [v1](Yin_R_F0440_v1.md) |
+| [Yin_R_F0441](Yin_R_F0441_v1.md#finding) | Two orientations of the external changes on a central cube | [v1](Yin_R_F0441_v1.md) |
+| [Yin_R_F0442](Yin_R_F0442_v1.md#finding) | Star changes on a positive fraction of rows with labeled comparisons | [v1](Yin_R_F0442_v1.md) |
+| [Yin_R_F0443](Yin_R_F0443_v1.md#finding) | Joint visibility with finitely supported forcing outside the reserved rows | [v1](Yin_R_F0443_v1.md) |
+| [Yin_R_F0444](Yin_R_F0444_v1.md#finding) | A two-site deletion test on the actual changed labels of a cube | [v1](Yin_R_F0444_v1.md) |
+| [Yin_R_F0445](Yin_R_F0445_v1.md#finding) | Variance-weighted candidates, uniform phase tests and deterministic minimizers | [v1](Yin_R_F0445_v1.md) |
+| [Yin_R_F0446](Yin_R_F0446_v1.md#finding) | Preserving marked positions on all corners of a cube | [v1](Yin_R_F0446_v1.md) |
+| [Yin_R_F0447](Yin_R_F0447_v1.md#finding) | Excluding a deterministic skew phase on compact annuli | [v1](Yin_R_F0447_v1.md) |
+| [Yin_R_F0448](Yin_R_F0448_v1.md#finding) | Choosing a deterministic disk witnessing a first singular loss | [v1](Yin_R_F0448_v1.md) |
+| [Yin_R_F0449](Yin_R_F0449_v1.md#finding) | Exterior probability on a fixed central cube | [v1](Yin_R_F0449_v1.md) |
+| [Yin_R_F0450](Yin_R_F0450_v1.md#finding) | First singular logarithm and Brown convergence of complex Wigner sums | [v1](Yin_R_F0450_v1.md) |
+| [Yin_R_F0451](Yin_R_F0451_v1.md#finding) | Failure of diagonal offset recovery by cancellation on a random star | [v1](Yin_R_F0451_v1.md) |
+| [Yin_R_F0452](Yin_R_F0452_v1.md#finding) | Measuring two compressions by a triangular inverse and polynomial norms | [v1](Yin_R_F0452_v1.md) |
+| [Yin_R_F0453](Yin_R_F0453_v1.md#finding) | Additive accuracy on the marked graph and the enlarged disk | [v1](Yin_R_F0453_v1.md) |
+| [Yin_R_F0454](Yin_R_F0454_v1.md#finding) | A common set of eliminated sites and the logarithmic cutoff in area | [v1](Yin_R_F0454_v1.md) |
+| [Yin_R_F0455](Yin_R_F0455_v1.md#finding) | The bordered scalar and the common disks for a Schur complement | [v1](Yin_R_F0455_v1.md) |
+| [Yin_R_F0456](Yin_R_F0456_v1.md#finding) | Recovery from the second singular logarithm | [v1](Yin_R_F0456_v1.md) |
+| [Yin_R_F0457](Yin_R_F0457_v1.md#finding) | Simultaneous row and column tests at half the determinant exponent | [v1](Yin_R_F0457_v1.md) |
+| [Yin_R_F0458](Yin_R_F0458_v1.md#finding) | First singular directions for an isolated loss on the ordinary square | [v1](Yin_R_F0458_v1.md) |
+| [Yin_R_F0459](Yin_R_F0459_v1.md#finding) | Brown convergence and the scalar offset for complex Wigner sums | [v1](Yin_R_F0459_v1.md) |
+| [Yin_R_F0460](Yin_R_F0460_v1.md#finding) | Uniform spread with an independent matrix and a fixed residual space | [v1](Yin_R_F0460_v1.md) |
+| [Yin_R_F0461](Yin_R_F0461_v1.md#finding) | Exterior estimates and ordinary sites with an independent deformation | [v1](Yin_R_F0461_v1.md) |
+| [Yin_R_F0462](Yin_R_F0462_v2.md#finding) | Skew phases, the missing spectral terms and the corrected exceptional space | [v1](Yin_R_F0462_v1.md), [v2](Yin_R_F0462_v2.md) |
+| [Yin_R_F0463](Yin_R_F0463_v1.md#finding) | Scalar Hermitization for a bounded matrix plus an independent small-rank perturbation and Wigner noise | [v1](Yin_R_F0463_v1.md) |
+| [Yin_R_F0464](Yin_R_F0464_v1.md#finding) | Independent additive noise with a finite logarithmic moment in the limiting singular law | [v1](Yin_R_F0464_v1.md) |
+| [Yin_R_F0465](Yin_R_F0465_v1.md#finding) | Almost-sure Brown convergence with a nonlinear term independent of the additive color | [v1](Yin_R_F0465_v1.md) |
+| [Yin_R_F0466](Yin_R_F0466_v1.md#finding) | Isolated edges and stars in regularized and exact inverse examples | [v1](Yin_R_F0466_v1.md) |
+| [Yin_R_F0467](Yin_R_F0467_v1.md#finding) | Matrix rational functions, Drazin inversion and scalar tests at the poles | [v1](Yin_R_F0467_v1.md) |
+| [Yin_R_F0468](Yin_R_F0468_v1.md#finding) | Finite tree obstructions and arbitrarily small nonzero determinant roots | [v1](Yin_R_F0468_v1.md) |
+| [Yin_R_F0469](Yin_R_F0469_v1.md#finding) | Colored paths and prescribed determinants of polynomials of an affine form | [v1](Yin_R_F0469_v1.md) |
+| [Yin_R_F0470](Yin_R_F0470_v1.md#finding) | Reachable finite poles, continuous arrays and fixed mixtures without log moments of the output | [v1](Yin_R_F0470_v1.md) |
+| [Yin_R_F0471](Yin_R_F0471_v1.md#finding) | Sharp power tests at infinity for rational functions of an affine form | [v1](Yin_R_F0471_v1.md) |
+| [Yin_R_F0472](Yin_R_F0472_v1.md#finding) | Diagonal log powers, pathwise matching and convergence thresholds | [v1](Yin_R_F0472_v1.md) |
+| [Yin_R_F0473](Yin_R_F0473_v1.md#finding) | Polynomial recovery from logarithmically spaced annuli | [v1](Yin_R_F0473_v1.md) |
+| [Yin_R_F0474](Yin_R_F0474_v1.md#finding) | Regular equations for graph recovery at unrestricted thresholds | [v1](Yin_R_F0474_v1.md) |
+| [Yin_R_F0475](Yin_R_F0475_v1.md#finding) | Ordered star changes and simultaneous graph tests | [v1](Yin_R_F0475_v1.md) |
+| [Yin_R_F0476](Yin_R_F0476_v1.md#finding) | Exterior heights and singular spaces without a growth restriction | [v1](Yin_R_F0476_v1.md) |
+| [Yin_R_F0477](Yin_R_F0477_v1.md#finding) | Uniform ordered response tests on the outer annuli | [v1](Yin_R_F0477_v1.md) |
+| [Yin_R_F0478](Yin_R_F0478_v1.md#finding) | First direction at a minimal corner and the phase exclusion | [v1](Yin_R_F0478_v1.md) |
+| [Yin_R_F0479](Yin_R_F0479_v1.md#finding) | A common centering for singular comparisons at unrestricted growth | [v1](Yin_R_F0479_v1.md) |
+| [Yin_R_F0480](Yin_R_F0480_v1.md#finding) | Resolvent comparison, Lipschitz bounds and the elliptic density estimate | [v1](Yin_R_F0480_v1.md) |
+| [Yin_R_F0481](Yin_R_F0481_v1.md#finding) | Realization and rank for nested Moore–Penrose expressions | [v1](Yin_R_F0481_v1.md) |
+| [Yin_R_F0482](Yin_R_F0482_v1.md#finding) | Independent additive colors and inverse nodes | [v1](Yin_R_F0482_v1.md) |
+| [Yin_R_F0483](Yin_R_F0483_v1.md#finding) | Comparison from shifted singular laws | [v1](Yin_R_F0483_v1.md) |
+| [Yin_R_F0484](Yin_R_F0484_v1.md#finding) | Perturbation radii at the poles of matrix rational functions | [v1](Yin_R_F0484_v1.md) |
+| [Yin_R_F0485](Yin_R_F0485_v1.md#finding) | Planar averages and inverse pole obstructions | [v1](Yin_R_F0485_v1.md) |
+| [Yin_R_F0486](Yin_R_F0486_v1.md#finding) | Determinant zeros on graphs with one cycle | [v1](Yin_R_F0486_v1.md) |
+| [Yin_R_F0487](Yin_R_F0487_v1.md#finding) | Left inverses from stopping at repeated sites | [v1](Yin_R_F0487_v1.md) |
+| [Yin_R_F0488](Yin_R_F0488_v1.md#finding) | Determinant limits despite singularity on two sites | [v1](Yin_R_F0488_v1.md) |
+| [Yin_R_F0489](Yin_R_F0489_v1.md#finding) | Stopping paths and solving local equations in previously observed entries | [v1](Yin_R_F0489_v1.md) |
+| [Yin_R_F0490](Yin_R_F0490_v1.md#finding) | Cycle rank and left inverses in stacked systems | [v1](Yin_R_F0490_v1.md) |
+| [Yin_R_F0491](Yin_R_F0491_v1.md#finding) | Sharp convergence thresholds on any set of sizes | [v1](Yin_R_F0491_v1.md) |
+| [Yin_R_F0492](Yin_R_F0492_v1.md#finding) | Simple quotients and extra rows for strictly expanding pencils | [v1](Yin_R_F0492_v1.md) |
+| [Yin_R_F0493](Yin_R_F0493_v1.md#finding) | Maps of pencil quotients and classification of separated inverses | [v1](Yin_R_F0493_v1.md) |
+| [Yin_R_F0494](Yin_R_F0494_v1.md#finding) | Uniform finite-size recovery from adaptive channel observations | [v1](Yin_R_F0494_v1.md) |
+| [Yin_R_F0495](Yin_R_F0495_v1.md#finding) | A labeled word count by polynomial comparisons and disjoint marking | [v1](Yin_R_F0495_v1.md) |
+| [Yin_R_F0496](Yin_R_F0496_v1.md#finding) | Algebraic annulus sampling and comparisons of suprema | [v1](Yin_R_F0496_v1.md) |
+| [Yin_R_F0497](Yin_R_F0497_v1.md#finding) | Finite equations with observations on only part of the sites | [v1](Yin_R_F0497_v1.md) |
+| [Yin_R_F0498](Yin_R_F0498_v1.md#finding) | Uniform recovery with two site types | [v1](Yin_R_F0498_v1.md) |
+| [Yin_R_F0499](Yin_R_F0499_v1.md#finding) | Recovery from a scalar observation on a positive fraction of sites | [v1](Yin_R_F0499_v1.md) |
+| [Yin_R_F0500](Yin_R_F0500_v1.md#finding) | Polynomial constraints on grids of sums and the width of a summand | [v1](Yin_R_F0500_v1.md) |
+| [Yin_R_F0501](Yin_R_F0501_v1.md#finding) | Ordered grids in marked stars with one common set of leaves | [v1](Yin_R_F0501_v1.md) |
+| [Yin_R_F0502](Yin_R_F0502_v1.md#finding) | Common directions for disjoint tests on ordered neighbor samples | [v1](Yin_R_F0502_v1.md) |
+| [Yin_R_F0503](Yin_R_F0503_v1.md#finding) | Short lists of directions for marked pairs | [v1](Yin_R_F0503_v1.md) |
+| [Yin_R_F0504](Yin_R_F0504_v1.md#finding) | Independent review of fixed observation sets on small disks | [v1](Yin_R_F0504_v1.md) |
+| [Yin_R_F0505](Yin_R_F0505_v1.md#finding) | Scalar observations from marked differences | [v1](Yin_R_F0505_v1.md) |
+| [Yin_R_F0506](Yin_R_F0506_v1.md#finding) | Ordinary sites and summable tail estimates for strict pencils | [v1](Yin_R_F0506_v1.md) |
+| [Yin_R_F0507](Yin_R_F0507_v1.md#finding) | Scalar observation of a frame under reflected changes | [v1](Yin_R_F0507_v1.md) |
+| [Yin_R_F0508](Yin_R_F0508_v1.md#finding) | Common subspaces for large singular losses of a strict algebraic pencil | [v1](Yin_R_F0508_v1.md) |
+| [Yin_R_F0509](Yin_R_F0509_v1.md#finding) | Determinant after compression of an inverse on two sides | [v1](Yin_R_F0509_v1.md) |
+| [Yin_R_F0510](Yin_R_F0510_v1.md#finding) | Uniform exponential area bounds on algebraic sheets | [v1](Yin_R_F0510_v1.md) |
+| [Yin_R_F0511](Yin_R_F0511_v1.md#finding) | Suppression of the inverse beyond twice an active rank minus one | [v1](Yin_R_F0511_v1.md) |
+| [Yin_R_F0512](Yin_R_F0512_v1.md#finding) | Regularization retaining independently prescribed rows and columns | [v1](Yin_R_F0512_v1.md) |
+| [Yin_R_F0513](Yin_R_F0513_v1.md#finding) | Local determinant comparison for a strict algebraic pencil | [v1](Yin_R_F0513_v1.md) |
+| [Yin_R_F0514](Yin_R_F0514_v1.md#finding) | Projected inverse losses and the almost-sure Brown criterion | [v1](Yin_R_F0514_v1.md) |
+| [Yin_R_F0515](Yin_R_F0515_v1.md#finding) | Skew pairings on compressed rank-one coefficients | [v1](Yin_R_F0515_v1.md) |
+| [Yin_R_F0516](Yin_R_F0516_v1.md#finding) | Finite word tests for alternating forms and constant classes | [v1](Yin_R_F0516_v1.md) |
+| [Yin_R_F0517](Yin_R_F0517_v1.md#finding) | Products with signed reversal symmetry | [v1](Yin_R_F0517_v1.md) |
+| [Yin_R_F0518](Yin_R_F0518_v1.md#finding) | Exterior derivatives and successive directed changes | [v1](Yin_R_F0518_v1.md) |
+| [Yin_R_F0519](Yin_R_F0519_v1.md#finding) | Sparse directions and the bottom singular values of the ordinary matrix | [v1](Yin_R_F0519_v1.md) |
+| [Yin_R_F0520](Yin_R_F0520_v1.md#finding) | Exposed rank and volume criteria for strict pencils | [v1](Yin_R_F0520_v1.md) |
+| [Yin_R_F0521](Yin_R_F0521_v1.md#finding) | Almost-sure Brown convergence with sparse directional components | [v1](Yin_R_F0521_v1.md) |
+| [Yin_R_F0522](Yin_R_F0522_v1.md#finding) | Diagonal contribution to the exposed determinant | [v1](Yin_R_F0522_v1.md) |
+| [Yin_R_F0523](Yin_R_F0523_v1.md#finding) | Logarithmic offsets and root moments for prescribed determinants | [v1](Yin_R_F0523_v1.md) |
+| [Yin_R_F0524](Yin_R_F0524_v1.md#finding) | Determinant growth under a change at one site | [v1](Yin_R_F0524_v1.md) |
+| [Yin_R_F0525](Yin_R_F0525_v1.md#finding) | Diagonal tests for ordinary logarithmic potentials | [v1](Yin_R_F0525_v1.md) |
+| [Yin_R_F0526](Yin_R_F0526_v1.md#finding) | Spread directions and simultaneous recovery of every coordinate | [v1](Yin_R_F0526_v1.md) |
+| [Yin_R_F0527](Yin_R_F0527_v1.md#finding) | Ordered alternatives and observations through one scalar channel | [v1](Yin_R_F0527_v1.md) |
+| [Yin_R_F0528](Yin_R_F0528_v1.md#finding) | Full recovery from the second singular index at rank one | [v1](Yin_R_F0528_v1.md) |
+| [Yin_R_F0529](Yin_R_F0529_v1.md#finding) | Isolated first loss and the phase alternative | [v1](Yin_R_F0529_v1.md) |
+| [Yin_R_F0530](Yin_R_F0530_v1.md#finding) | Positive rank-one energy and almost-sure Brown convergence | [v1](Yin_R_F0530_v1.md) |
+| [Yin_R_F0531](Yin_R_F0531_v1.md#finding) | One marked letter in a polynomial or rational expression | [v1](Yin_R_F0531_v1.md) |
+| [Yin_R_F0532](Yin_R_F0532_v1.md#finding) | Ordinary singular losses after logarithmically many pair changes | [v1](Yin_R_F0532_v1.md) |
+| [Yin_R_F0533](Yin_R_F0533_v1.md#finding) | Comparison by the count of successful mixture indicators | [v1](Yin_R_F0533_v1.md) |
+| [Yin_R_F0534](Yin_R_F0534_v1.md#finding) | Brown limits under a logarithmic expected number of entry changes | [v1](Yin_R_F0534_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

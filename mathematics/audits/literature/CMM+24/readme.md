@@ -4,6 +4,15 @@ author: Yin
 
 # CMM+24: Delta Additivity and the Kolmogorov Rank Bound
 
+## Unaudited discovery overview
+
+On 2026-12-15 UTC Yin's lead agent checked [CMM+24, arXiv v4, p. 3](https://arxiv.org/pdf/2103.05962v4#page=3), the introductory discussion, Theorem 1 and the accompanying proof outline.
+Collins, Mai, Miyagawa, Parraud and Yin study spectral convergence of selfadjoint noncommutative rational expressions evaluated on selfadjoint and unitary inputs.
+Theorem 1 assumes almost sure convergence in star-distribution with maximal limiting \(\Delta\), a nondegenerate expression and almost sure well-definedness at each sufficiently large size.
+The outline separates affiliated evaluation, convergence of empirical probabilities and the sufficient absolute continuity condition for finite evaluation.
+This is a comparison for ordinary inverses in [the nested inverse problem](../../../claims/Yin_C_F0477_v1.md#sources).
+This reading did not check the proof of Theorem 1 or supply a result for recursive Moore–Penrose operations.
+
 <a id="yin-source-edition"></a>
 ## Yin: inspected edition
 

@@ -269,7 +269,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Bel15 source notes](Bel15/readme.md) | Bel15: imaginary-part parametrization |
 | [Bia97 source notes](Bia97/readme.md) | Bia97: semicircular free-convolution attribution |
 | [CFM20 source notes](CFM20/readme.md) | CFM20: Existence of Free Stein Kernels |
-| [CMM+24 source notes](CMM+24/readme.md) | CMM+24: Delta Additivity and the Kolmogorov Rank Bound |
+| [CMM+24 source notes](CMM+24/readme.md) and [unaudited discovery overview](CMM+24/readme.md#unaudited-discovery-overview) | CMM+24, Delta additivity, the Kolmogorov rank bound and convergence with ordinary inverses. |
 | [Die26 source notes](Die26/readme.md) | Die26: Almost-coassociativity and the normal-tuple domain question |
 | [Dou66 source notes](Dou66/readme.md) | Dou66: bounded majorization and factorization |
 | [DM17 source notes](DM17/readme.md) | Matrix-space rank regularity over the complex numbers, inspected published edition |
@@ -411,6 +411,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Far09 unaudited discovery overview](Far09/readme.md#unaudited-discovery-overview) | Valuations in a binomial row and an exponential least common multiple bound. |
 | [Han04 unaudited discovery overview](Han04/readme.md#unaudited-discovery-overview) | Krein–Milman theorem and extreme points of a nonempty compact convex set. |
 | [AP17/Yin_U001](AP17/Yin_U001.md#ap17-u001) and [AP17 unaudited discovery overview](AP17/readme.md#unaudited-discovery-overview) | Group and algebra embeddings, tensor separation and the third summand in equation (3) of Claim 7.5. |
+| [GT10 unaudited discovery overview](GT10/readme.md#unaudited-discovery-overview) | Linear equations in primes and the Gowers–Cauchy–Schwarz inequality on finite products. |
 | [GT12b unaudited discovery overview](GT12b/readme.md#unaudited-discovery-overview) | Finite linear groups, trace deviation and quasisimple character ratios. |
 | [DHP20 unaudited discovery overview](DHP20/readme.md#unaudited-discovery-overview) | Maximal character ratios of nonalternating quasisimple groups and minimum support. |
 | [EHST08/Yin_U001](EHST08/Yin_U001.md#ehst08-u001) and [EHST08 unaudited discovery overview](EHST08/readme.md#unaudited-discovery-overview) | Algebraic and metric ultraproducts, support size and normal generation. |
@@ -419,6 +420,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Cor07/Yin_U001](Cor07/Yin_U001.md#cor07-u001) and [Cor07 unaudited discovery overview](Cor07/readme.md#unaudited-discovery-overview) | Arithmetic block groups, compact presentation and a weight-zero calculation. |
 | [Cor10 unaudited discovery overview](Cor10/readme.md#unaudited-discovery-overview) | The sufficient criterion in the erratum to Cor07. |
 | [JL20 unaudited discovery overview](JL20/readme.md#unaudited-discovery-overview) | Sylvester ranks on truncated polynomials and related rings. |
+| [Mil24 unaudited discovery overview](Mil24/readme.md#unaudited-discovery-overview) | Connectedness of nonsingular complex varieties and comparison of the algebraic and complex topologies. |
 | [JZS26 unaudited discovery overview](JZS26/readme.md#unaudited-discovery-overview) | Completed group algebras, pro-p approximation ranks and Sylvester domains. |
 | [MS04 unaudited discovery overview](MS04/readme.md#unaudited-discovery-overview) | Non-elementary actions on trees by irreducible lattices in products. |
 | [CDH+23/Yin_U001](CDH+23/Yin_U001.md#cdh+23-u001) and [CDH+23 unaudited discovery overview](CDH+23/readme.md#unaudited-discovery-overview) | Galois bounded sequences, the uniform orbit hypothesis and canonical group unitaries. |
@@ -436,6 +438,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [RS15 unaudited discovery overview](RS15/readme.md#unaudited-discovery-overview) | Positive correlation of sublattices and normalized masses of translates. |
 | [BLLS14 unaudited discovery overview](BLLS14/readme.md#unaudited-discovery-overview) | The field case of comparison on a cover of prime power degree. |
 | [MSW03 unaudited discovery overview](MSW03/readme.md#unaudited-discovery-overview) | MSW03, Theorem 1 on replacing a cobounded quasi-action on a bounded valence bushy tree by an action. |
+| [CGK09 unaudited discovery overview](CGK09/readme.md#unaudited-discovery-overview) | Rank-one spectral averaging and Anderson eigenvalue counts. |
+| [SGY09 unaudited discovery overview](SGY09/readme.md#unaudited-discovery-overview) | Fujiwara's complex root bound in a comparison of root estimates. |
+| [BB12 unaudited discovery overview](BB12/readme.md#unaudited-discovery-overview) | Counting sign conditions using the dimension of a real algebraic variety. |
 | [HB00 unaudited discovery overview](HB00/readme.md#unaudited-discovery-overview) | HB00, indexed pages on completion and the fourth moment of Kloosterman sums, with the original retrieval limit. |
 | [AJ23 unaudited discovery overview](AJ23/readme.md#unaudited-discovery-overview) | AJ23, Theorem 1.1 in arXiv v4 for scalar logarithmic potentials and couplings. |
 | [SZ15 unaudited discovery overview](SZ15/readme.md#unaudited-discovery-overview) | SZ15, the Magnus embedding and edge flows on the quotient in arXiv v1. |
@@ -448,10 +453,15 @@ Mathematical content, source inspections, finite computation limits and review r
 | [BS22b unaudited discovery overview](BS22b/readme.md#unaudited-discovery-overview) | Unrestricted wreath products and extensions with amenable quotient for four metric approximation properties. |
 | [FF14 unaudited discovery overview](FF14/readme.md#unaudited-discovery-overview) | Hyperlinearity for graphs with amenable edge algebras, including the HNN construction. |
 | [Phu24 unaudited discovery overview](Phu24/readme.md#unaudited-discovery-overview) | Finite perturbations of convolution and the link with stable injectivity of linear cellular automata. |
+| [Pen55 unaudited discovery overview](Pen55/readme.md#unaudited-discovery-overview) | Four equations and uniqueness of the generalized inverse of a finite complex matrix. |
+| [Ege56 unaudited discovery overview](Ege56/readme.md#unaudited-discovery-overview) | Generalized inverse from the two full rank factors and their Gram matrices. |
 | [BFF24 unaudited discovery overview](BFF24/readme.md#unaudited-discovery-overview) | Hopficity via matrix rings on the acting group, with the size fixed by the abelian base. |
 | [BD10 unaudited discovery overview](BD10/readme.md#unaudited-discovery-overview) | Wronskian criterion via the leading orders of the Taylor series and the Vandermonde determinant. |
 | [BD10/Yin_U001](BD10/Yin_U001.md#bd10-u001) | Additive remainder for entries with zero differentiated leading monomial in Lemma 3 |
 | [VauND unaudited discovery overview](VauND/readme.md#unaudited-discovery-overview) | Vaughan's Chapter 3, Theorem 3.8 for the lattice volume argument. |
+| [AGM24 unaudited discovery overview](AGM24/readme.md#unaudited-discovery-overview) | Brauer–Nesbitt trace criterion in characteristic zero, Appendix, Theorem 40(b). |
+| [The26b unaudited discovery overview](The26b/readme.md#unaudited-discovery-overview) | Skolem–Noether conjugacy in Tag 074Q and navigation to earlier selected readings. |
+| [CF22 unaudited discovery overview](CF22/readme.md#unaudited-discovery-overview) | Sauer–Shelah bound in Definition 2.1 and Theorem 2.2 of the preprint. |
 | [Sim05/Yin_U001](Sim05/Yin_U001.md#sim05-u001) and [Sim05 unaudited discovery overview](Sim05/readme.md#unaudited-discovery-overview) | Finite Toeplitz determinants, strong Szegő comparison and the log mean in the proof sketch of Theorem 8.1. |
 | [BKS20 unaudited discovery overview](BKS20/readme.md#unaudited-discovery-overview) | Finite-trace rank metric and completeness cited before Proposition 2.4, for attribution. |
 | [AI77/Yin_U001](AI77/Yin_U001.md#ai77-u001) and [AI77 unaudited discovery overview](AI77/readme.md#unaudited-discovery-overview) | Commuting affine maps, the Markov–Kakutani corollary and the use of cluster points. |
