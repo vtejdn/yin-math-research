@@ -665,6 +665,26 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0685](Yin_R_A0685_v1.md#finding) | Independent review of locality in the subgroup for the projection comparison | [v1](Yin_R_A0685_v1.md) |
 | [Yin_R_A0686](Yin_R_A0686_v1.md#finding) | Independent review of first returns and singular value thresholds in torsion-free groups | [v1](Yin_R_A0686_v1.md) |
 | [Yin_R_A0687](Yin_R_A0687_v1.md#finding) | Independent review of coefficient bounds for graphs of groups | [v1](Yin_R_A0687_v1.md) |
+| [Yin_R_A0688](Yin_R_A0688_v1.md#finding) | Independent review of rationality on abelian subgroups in torsion-free extensions | [v1](Yin_R_A0688_v1.md) |
+| [Yin_R_A0689](Yin_R_A0689_v1.md#finding) | Independent review of modular ranks bounded by integral lifts | [v1](Yin_R_A0689_v1.md) |
+| [Yin_R_A0690](Yin_R_A0690_v1.md#finding) | Independent review of the lamp groups for the modular inverse test | [v1](Yin_R_A0690_v1.md) |
+| [Yin_R_A0691](Yin_R_A0691_v1.md#finding) | Independent review of the deficient pivot with a left-orderable kernel | [v1](Yin_R_A0691_v1.md) |
+| [Yin_R_A0692](Yin_R_A0692_v1.md#finding) | Independent review of strict width deficits and finitely presented extensions | [v1](Yin_R_A0692_v1.md) |
+| [Yin_R_A0693](Yin_R_A0693_v1.md#finding) | Independent review of modular factorizations on weighted walks and coset spaces | [v1](Yin_R_A0693_v1.md) |
+| [Yin_R_A0694](Yin_R_A0694_v1.md#finding) | Independent review of deficient lifts on diffuse groups at a prescribed prime | [v1](Yin_R_A0694_v1.md) |
+| [Yin_R_A0695](Yin_R_A0695_v2.md#finding) | Graph products and the finite relative presentation criterion | [v1](Yin_R_A0695_v1.md), [v2](Yin_R_A0695_v2.md) |
+| [Yin_R_A0696](Yin_R_A0696_v1.md#finding) | Independent review of the two-generator embedding and small ranks for all moduli | [v1](Yin_R_A0696_v1.md) |
+| [Yin_R_A0697](Yin_R_A0697_v1.md#finding) | Independent review of the simultaneous embedding and rank denominator | [v1](Yin_R_A0697_v1.md) |
+| [Yin_R_A0698](Yin_R_A0698_v1.md#finding) | Low algebraic K-groups in positive characteristic and stabilizers on all powers | [v1](Yin_R_A0698_v1.md) |
+| [Yin_R_A0699](Yin_R_A0699_v1.md#finding) | Stable finiteness for the HNN extension and its quotient on finite powers | [v1](Yin_R_A0699_v1.md) |
+| [Yin_R_A0700](Yin_R_A0700_v1.md#finding) | Independent review of rank denominators on mixed products and overgroups | [v1](Yin_R_A0700_v1.md) |
+| [Yin_R_A0701](Yin_R_A0701_v1.md#finding) | Independent review of the simultaneous embedding and deficient lifts at all moduli | [v1](Yin_R_A0701_v1.md) |
+| [Yin_R_A0702](Yin_R_A0702_v1.md#finding) | Independent review of invariant heights and projection graphs for the dyadic extension | [v1](Yin_R_A0702_v1.md) |
+| [Yin_R_A0703](Yin_R_A0703_v1.md#finding) | Independent review of short relations in the first modular rank | [v1](Yin_R_A0703_v1.md) |
+| [Yin_R_A0704](Yin_R_A0704_v1.md#finding) | Independent review of the counterexample in branch (2) of A0008 | [v1](Yin_R_A0704_v1.md) |
+| [Yin_R_A0705](Yin_R_A0705_v1.md#finding) | Independent review of the counterexample in C753 v1 | [v1](Yin_R_A0705_v1.md) |
+| [Yin_R_A0706](Yin_R_A0706_v1.md#finding) | Independent review of the finitely presented torsion-free counterexample in C754 v1 | [v1](Yin_R_A0706_v1.md) |
+| [Yin_R_A0707](Yin_R_A0707_v1.md#finding) | Independent review of the hyperbolic diffuse examples and the common presentation in C755 v1 | [v1](Yin_R_A0707_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

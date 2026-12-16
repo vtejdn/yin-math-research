@@ -470,3 +470,32 @@ Mathematical content, source inspections, finite computation limits and review r
 | [HM13/Yin_U001](HM13/Yin_U001.md#hm13-u001) and [HM13 unaudited discovery overview](HM13/readme.md#unaudited-discovery-overview) | Basis polytope and the distinction between bounded objective and exact radial isotropic position. |
 | [PR26 unaudited discovery overview](PR26/readme.md#unaudited-discovery-overview) | Finite orbits, modular lattices, common measures and nested near minimizers in Lemma 5.1. |
 | [Mec19/Yin_U001](Mec19/Yin_U001.md#mec19-u001) | Increasing-order Cauchy interlacing and the dimension in the last extremum on p. 24. |
+| [CR16 unaudited discovery overview](CR16/readme.md#unaudited-discovery-overview) | Group orders, the Magnus expansion and topological applications. |
+| [DS20 unaudited discovery overview](DS20/readme.md#unaudited-discovery-overview) | Left orders on trees and on free products. |
+| [BSS20 unaudited discovery overview](BSS20/readme.md#unaudited-discovery-overview) | Free products of residually finite groups as used in the split link comparison. |
+| [Cor11 unaudited discovery overview](Cor11/readme.md#unaudited-discovery-overview) | Residual finiteness in semidirect products and soficity beyond amenable limits. |
+| [AM15 unaudited discovery overview](AM15/readme.md#unaudited-discovery-overview) | Graph products, retractions and the right order in Corollary 5.13. |
+| [KM16 unaudited discovery overview](KM16/readme.md#unaudited-discovery-overview) | Graph-wreath products and the finite presentation criterion. |
+| [FGS26 unaudited discovery overview](FGS26/readme.md#unaudited-discovery-overview) | Division rings for certain graphs and stable finiteness via characteristic quotients. |
+| [Ben22 unaudited discovery overview](Ben22/readme.md#unaudited-discovery-overview) | Regular tree moments and free group Fuglede–Kadison determinants. |
+| [MD26b/Yin_U002](MD26b/Yin_U002.md#md26b-u002) | Line matrices over the triangle group, the two attachments and the subgroup in Proposition 7.2. |
+| [Bar17 unaudited discovery overview](Bar17/readme.md#unaudited-discovery-overview) | Invariant means and the Følner and Reiter conditions for group actions. |
+| [MZ24 unaudited discovery overview](MZ24/readme.md#unaudited-discovery-overview) | Spanning tree normalization of labels, closed walks and the local group. |
+| [BI01 unaudited discovery overview](BI01/readme.md#unaudited-discovery-overview) | Baer’s result for countable subgroups of a countable product of infinite cyclic groups. |
+| [BV10 unaudited discovery overview](BV10/readme.md#unaudited-discovery-overview) | Generators of the fiber product of a free presentation with itself. |
+| [Chi14 unaudited discovery overview](Chi14/readme.md#unaudited-discovery-overview) | Finite presentation embeddings for recursive presentations and torsion orders. |
+| [Gar21b unaudited discovery overview](Gar21b/readme.md#unaudited-discovery-overview) | Unique products and the unit conjecture over fields. |
+| [LS16 unaudited discovery overview](LS16/readme.md#unaudited-discovery-overview) | Twisted Bass–Heller–Swan decomposition, Laurent rings, Nil terms and the Wang sequence. |
+| [Luc25 unaudited discovery overview](Luc25/readme.md#unaudited-discovery-overview) | Reduced twisted Nil terms after inverting the characteristic. |
+| [Sku20 unaudited discovery overview](Sku20/readme.md#unaudited-discovery-overview) | Coordinate criterion in the finite cyclic wreath product. |
+| [Lea18 unaudited discovery overview](Lea18/readme.md#unaudited-discovery-overview) | The two copies and elimination in the homological Higman rope trick. |
+| [BG09 unaudited discovery overview](BG09/readme.md#unaudited-discovery-overview) | Abstract-level attribution for the right-orderable embedding theorem. |
+| [Loh17 unaudited discovery overview](Loh17/readme.md#unaudited-discovery-overview) | Geometry of groups, hyperbolic plane and CAT(0) comparison. |
+| [GV25 unaudited discovery overview](GV25/readme.md#unaudited-discovery-overview) | Coset complexes, local injectivity and the positive unipotent group. |
+| [Hat02 unaudited discovery overview](Hat02/readme.md#unaudited-discovery-overview) | Finite graph presentations, faces and the universal cover in the proof reviewed in R706. |
+| [Luc21 unaudited discovery overview](Luc21/readme.md#unaudited-discovery-overview) | The amenable quotient condition in Remark 3.11(1) and the distinction from a free abelian kernel. |
+| [Vir14 unaudited discovery overview](Vir14/readme.md#unaudited-discovery-overview) | Withdrawal and the claimed crossed-product permanence contrasted with the amenable case. |
+| [JOR18 unaudited discovery overview](JOR18/readme.md#unaudited-discovery-overview) | The withdrawal notice and limits on using relative soficity as a permanence argument. |
+| [McC09 unaudited discovery overview](McC09/readme.md#unaudited-discovery-overview) | Cartan–Hadamard and Gromov's link condition at curvature bound minus one. |
+| [KW16 unaudited discovery overview](KW16/readme.md#unaudited-discovery-overview) | Spherical link and hyperbolic group tests, with the positive curvature convention specified. |
+| [NR97 unaudited discovery overview](NR97/readme.md#unaudited-discovery-overview) | Bounded cocycles on hyperbolic bases with a central infinite cyclic kernel. |

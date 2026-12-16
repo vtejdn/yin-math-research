@@ -209,3 +209,11 @@ Multiplying on the right by that square leaves a contraction on each side of the
 The [review](../audits/reviews/Yin_R_A0686_v1.md#finding) checks the correction and both size conventions.
 For \(t\) layers of individual bit translations the loss is at most \(16D t\max(d,t)\) with \(D=2^d\), where \(d\) bits suffice for the data.
 The row of \(b\) powers in [S44](Yin_S_A0044.md#descent-without-the-extra-interval-hypothesis) uses just the one period and costs at most \(4b\).
+
+## The starting position of a row
+
+The [two independent periods in C737](../claims/Yin_C_A0737_v1.md#keeping-one-term-in-the-row-of-powers) avoid the extra cost of selecting a single starting position for a long procedure.
+The initial events enter at all positions of one clock.
+Only the prefix of a prescribed length sees the carry in a second tree, and at all other lengths the event commutes with the operator used by the row of powers.
+This yields the [torsion-free variant of abelian descent](Yin_S_A0044.md#torsion-free-descent-by-keeping-a-single-iterate).
+The rank bound on the unwanted terms uses their actual ranges after cutting down to the output of the first clock.

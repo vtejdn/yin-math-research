@@ -36,3 +36,14 @@ This checks the embedding used for finite-index overgroups.
 I accept the inheritance statement and the CAT(0) example at their stated scopes.
 I did not audit the cited general inheritance arguments, the \(L\)-theory inputs or the main theorem for virtually solvable groups.
 The finite-index conclusion used here starts with FJCw, so it requires more than the ordinary assembly statement for the base group alone.
+
+## Central cyclic extensions
+
+On 16 December 2026 UTC I checked [Example 2.16 on p. 5](../../../literature/pdf/Weg15--arxiv-v3.pdf#page=5), [Example 2.18 on p. 6](../../../literature/pdf/Weg15--arxiv-v3.pdf#page=6) and [Example 2.21 and Proposition 2.22 on p. 8](../../../literature/pdf/Weg15--arxiv-v3.pdf#page=8).
+The examples cover CAT(0), abelian and hyperbolic groups, respectively, for the finite wreath product version.
+For an extension with kernel \(N\) and quotient \(Q\), the proposition requires that version for \(N\), for \(Q\) and for the preimage of **each infinite cyclic subgroup** of \(Q\).
+In a central extension by an infinite cyclic group the last preimage is free abelian of rank two.
+Indeed a lift of a generator commutes with the kernel and no nonzero power of the lift lies in the kernel.
+Thus the extension assertion covers the [full lift of the compact hyperbolic triangle group](../Mil75/Yin_U001.md#lifted-triangle-presentation).
+I accept this statement and checked the start of the proof with the induced map of finite wreath products.
+I did not audit the cited transfer machinery or the proof of FJCw for arbitrary hyperbolic groups.

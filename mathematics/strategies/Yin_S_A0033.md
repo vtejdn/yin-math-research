@@ -84,3 +84,10 @@ A single surviving line in any image already forces a strict deficit.
 The finite power obstruction from [S40](Yin_S_A0040.md#an-explicit-comparison-for-incidence-groups) applies even before adjoining the stable letters.
 A nontrivial hyperlinear image of either example would refute the implication in A0007.
 For the opposite direction, a restriction to finite subgroups of the unitary groups at the approximating coordinates would still require removing that restriction.
+
+## Testing a single omitted word
+
+The [free kernel construction in S48](Yin_S_A0048.md#the-free-kernel-and-the-labels) replaces the finite line groups by infinite-order omitted words.
+It has stable finiteness on every power despite the negative logarithm.
+This gives a second way to test simultaneous detection, now using a change of row, column and point coordinates followed by a product of the given hyperlinear image.
+For the earlier finite incidence groups retain the original tests of simultaneous line detection.

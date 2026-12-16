@@ -532,3 +532,31 @@ Use [C728 (3)](../claims/Yin_C_A0728_v1.md#decision-reviewed-sofic-kernel) and t
 Under individual determinant class throughout all groups, [C734](../claims/Yin_C_A0734_v1.md#decision-reviewed-directed-unions) allows locally virtually abelian edges with just the individual vertex denominator hypothesis.
 The least common multiple of the vertex denominators may be infinite in either argument.
 This shows why unbounded nilpotence indices, necessary for failure of deletion under the latter hypothesis, do not suffice to decide deletion in this approach.
+
+## Removing the hypothesis on groups with torsion
+
+In [C737](../claims/Yin_C_A0737_v1.md#graphs-without-a-failure-hypothesis) the graph consequence now needs individual determinant class only on torsion-free groups.
+If strong Atiyah holds there, the actual division closure on the graph group is a division ring.
+If it fails, [the torsion-free construction in S44](Yin_S_A0044.md#torsion-free-descent-by-keeping-a-single-iterate) gives comparison on the locally virtually abelian edges and C694 gives the actual vertex closure equalities under finite denominators individually.
+Thus the unrestricted finite-rank criterion holds on finitely generated graph groups under these hypotheses in either case.
+A failure under the group and graph hypotheses alone would disprove individual determinant class in the torsion-free class by an injective Gram matrix.
+
+## Testing the smaller division closure
+
+Let \(G\) be finitely generated torsion-free with \(d(G)<\infty\).
+In the [embedding of S47](Yin_S_A0047.md#the-comparison-on-the-original-subgroup) the larger group \(P\) has all nontrivial conjugacy classes infinite, and
+\[
+              D_P=R_P,\qquad D_P\cap U_G=R_G .
+\]
+Thus for \(u\in U_G\) the unrestricted equations on the two groups are equivalent, with separate witnesses allowed.
+The test for \(P\) detects its own division closure.
+Complete deletion for \(G\) is precisely the issue of whether rational expressions over \(P\) lying in \(U_G\) can be replaced by rational expressions over \(G\).
+The [review of C746](../audits/reviews/Yin_R_A0697_v1.md#finding) makes explicit why subgroup restriction here gives only the regular closure.
+An approach using the formal supports of rational inverses has to work even on central block projections, since a single such projection outside \(D_G\) suffices for failure by [C412](../claims/Yin_C_A0412_v1.md#a-test-on-matrices-over-the-original-group-ring).
+
+## A cyclic coefficient without a sign assumption
+
+The [central test in S48](Yin_S_A0048.md#the-central-quotients) is designed to retain a negative logarithm on the original extension with an infinite cyclic kernel.
+For such an extension the determinant hypothesis of [the closure comparison](#closure-equality-from-the-sign-on-one-group) is unavailable.
+Test the coefficient of a nonzero power of the central generator against the kernel projection of an integral matrix.
+A nonconstant trace in the character variable would give some nonzero coefficient, for which the [single divergent matrix construction](#divergence-from-a-nonconstant-cyclic-trace) applies at its stated coefficient and group scope.

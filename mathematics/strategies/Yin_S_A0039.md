@@ -158,3 +158,11 @@ This suffices for the [rationality question in S44](Yin_S_A0044.md#descent-witho
 It leaves the original ratio test of C672 open.
 A polynomial saving in the size of a character space is too expensive for that test, where the desired relative mass times the logarithm of the prime must diverge.
 For a direct counterexample to determinant class, look for a pair of operations with greater logarithmic loss on the sparse part or a construction that permits a much denser selection.
+
+## Selecting the position through commutation
+
+The [torsion-free argument of C737](../claims/Yin_C_A0737_v1.md#keeping-one-term-in-the-row-of-powers) gives another way of using a small subset of a long cycle.
+Only one iterate of a fixed initial event has to fail to commute with the acting letter.
+The other iterates are allowed in the input, since [their total output rank](Yin_S_A0044.md#torsion-free-descent-by-keeping-a-single-iterate) can be bounded after multiplying the rows.
+For the ratio test of C672 the corresponding question is whether unwanted terms can all be forced into ranges of dimension small compared to the mass times the logarithmic gain.
+The exact expression for a sparse set of binary characters and this estimate have different hypotheses.

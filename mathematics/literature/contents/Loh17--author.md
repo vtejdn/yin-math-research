@@ -1,0 +1,149 @@
+# Clara Löh, Geometric Group Theory, An Introduction
+
+This list follows the [author’s draft, printed pp. vii–xi](../pdf/Loh17--author.pdf#page=7), PDF pp. 7–11.
+It records the complete hierarchy and page labels from those pages, with spacing, ligatures and diacritics normalized.
+The printed references are to the draft, with the first chapter starting on PDF p. 13.
+The published edition may have different pagination.
+
+- 1 Introduction, p. 1
+- Part I Groups, p. 7
+  - 2 Generating groups, p. 9
+    - 2.1 Review of the category of groups, p. 10
+      - 2.1.1 Abstract groups: axioms, p. 10
+      - 2.1.2 Concrete groups: automorphism groups, p. 12
+      - 2.1.3 Normal subgroups and quotients, p. 16
+    - 2.2 Groups via generators and relations, p. 19
+      - 2.2.1 Generating sets of groups, p. 19
+      - 2.2.2 Free groups, p. 20
+      - 2.2.3 Generators and relations, p. 25
+      - 2.2.4 Finitely presented groups, p. 29
+    - 2.3 New groups out of old, p. 31
+      - 2.3.1 Products and extensions, p. 32
+      - 2.3.2 Free products and amalgamated free products, p. 34
+    - 2.E Exercises, p. 39
+- Part II Groups → Geometry, p. 51
+  - 3 Cayley graphs, p. 53
+    - 3.1 Review of graph notation, p. 54
+    - 3.2 Cayley graphs, p. 57
+    - 3.3 Cayley graphs of free groups, p. 61
+      - 3.3.1 Free groups and reduced words, p. 62
+      - 3.3.2 Free groups → trees, p. 65
+      - 3.3.3 Trees → free groups, p. 66
+    - 3.E Exercises, p. 68
+  - 4 Group actions, p. 75
+    - 4.1 Review of group actions, p. 76
+      - 4.1.1 Free actions, p. 77
+      - 4.1.2 Orbits and stabilisers, p. 80
+      - 4.1.3 Application: Counting via group actions, p. 83
+      - 4.1.4 Transitive actions, p. 84
+    - 4.2 Free groups and actions on trees, p. 86
+      - 4.2.1 Spanning trees for group actions, p. 87
+      - 4.2.2 Reconstructing a Cayley tree, p. 88
+      - 4.2.3 Application: Subgroups of free groups are free, p. 92
+    - 4.3 The ping-pong lemma, p. 95
+    - 4.4 Free subgroups of matrix groups, p. 97
+      - 4.4.1 Application: The group SL(2, Z) is virtually free, p. 97
+      - 4.4.2 Application: Regular graphs of large girth, p. 100
+      - 4.4.3 Application: The Tits alternative, p. 102
+    - 4.E Exercises, p. 105
+  - 5 Quasi-isometry, p. 115
+    - 5.1 Quasi-isometry types of metric spaces, p. 116
+    - 5.2 Quasi-isometry types of groups, p. 122
+      - 5.2.1 First examples, p. 125
+    - 5.3 Quasi-geodesics and quasi-geodesic spaces, p. 127
+      - 5.3.1 (Quasi-)Geodesic spaces, p. 127
+      - 5.3.2 Geodesification via geometric realisation of graphs, p. 128
+    - 5.4 The Švarc-Milnor lemma, p. 132
+      - 5.4.1 Application: (Weak) commensurability, p. 137
+      - 5.4.2 Application: Geometric structures on manifolds, p. 139
+    - 5.5 The dynamic criterion for quasi-isometry, p. 141
+      - 5.5.1 Application: Comparing uniform lattices, p. 146
+    - 5.6 Quasi-isometry invariants, p. 148
+      - 5.6.1 Quasi-isometry invariants, p. 148
+      - 5.6.2 Geometric properties of groups and rigidity, p. 150
+      - 5.6.3 Functorial quasi-isometry invariants, p. 151
+    - 5.E Exercises, p. 156
+- Part III Geometry of groups, p. 165
+  - 6 Growth types of groups, p. 167
+    - 6.1 Growth functions of finitely generated groups, p. 168
+    - 6.2 Growth types of groups, p. 170
+      - 6.2.1 Growth types, p. 171
+      - 6.2.2 Growth types and quasi-isometry, p. 172
+      - 6.2.3 Application: Volume growth of manifolds, p. 176
+    - 6.3 Groups of polynomial growth, p. 179
+      - 6.3.1 Nilpotent groups, p. 180
+      - 6.3.2 Growth of nilpotent groups, p. 181
+      - 6.3.3 Polynomial growth implies virtual nilpotence, p. 182
+      - 6.3.4 Application: Virtual nilpotence is geometric, p. 184
+      - 6.3.5 More on polynomial growth, p. 185
+      - 6.3.6 Quasi-isometry rigidity of free Abelian groups, p. 186
+      - 6.3.7 Application: Expanding maps of manifolds, p. 187
+    - 6.4 Groups of uniform exponential growth, p. 188
+      - 6.4.1 Uniform exponential growth, p. 188
+      - 6.4.2 Uniform uniform exponential growth, p. 190
+      - 6.4.3 The uniform Tits alternative, p. 190
+      - 6.4.4 Application: The Lehmer conjecture, p. 192
+    - 6.E Exercises, p. 194
+  - 7 Hyperbolic groups, p. 203
+    - 7.1 Classical curvature, intuitively, p. 204
+      - 7.1.1 Curvature of plane curves, p. 204
+      - 7.1.2 Curvature of surfaces in R³, p. 205
+    - 7.2 (Quasi-)Hyperbolic spaces, p. 208
+      - 7.2.1 Hyperbolic spaces, p. 208
+      - 7.2.2 Quasi-hyperbolic spaces, p. 210
+      - 7.2.3 Quasi-geodesics in hyperbolic spaces, p. 213
+      - 7.2.4 Hyperbolic graphs, p. 219
+    - 7.3 Hyperbolic groups, p. 220
+    - 7.4 The word problem in hyperbolic groups, p. 224
+      - 7.4.1 Application: “Solving” the word problem, p. 225
+    - 7.5 Elements of infinite order in hyperbolic groups, p. 229
+      - 7.5.1 Existence, p. 229
+      - 7.5.2 Centralisers, p. 235
+      - 7.5.3 Quasi-convexity, p. 241
+      - 7.5.4 Application: Products and negative curvature, p. 245
+    - 7.6 Non-positively curved groups, p. 246
+    - 7.E Exercises, p. 250
+  - 8 Ends and boundaries, p. 257
+    - 8.1 Geometry at infinity, p. 258
+    - 8.2 Ends, p. 259
+      - 8.2.1 Ends of geodesic spaces, p. 259
+      - 8.2.2 Ends of quasi-geodesic spaces, p. 262
+      - 8.2.3 Ends of groups, p. 264
+    - 8.3 Gromov boundary, p. 267
+      - 8.3.1 Gromov boundary of quasi-geodesic spaces, p. 267
+      - 8.3.2 Gromov boundary of hyperbolic spaces, p. 269
+      - 8.3.3 Gromov boundary of groups, p. 270
+      - 8.3.4 Application: Free subgroups of hyperbolic groups, p. 271
+    - 8.4 Application: Mostow rigidity, p. 277
+    - 8.E Exercises, p. 280
+  - 9 Amenable groups, p. 289
+    - 9.1 Amenability via means, p. 290
+      - 9.1.1 First examples of amenable groups, p. 290
+      - 9.1.2 Inheritance properties, p. 292
+    - 9.2 Further characterisations of amenability, p. 295
+      - 9.2.1 Følner sequences, p. 295
+      - 9.2.2 Paradoxical decompositions, p. 298
+      - 9.2.3 Application: The Banach-Tarski paradox, p. 300
+      - 9.2.4 (Co)Homological characterisations of amenability, p. 302
+    - 9.3 Quasi-isometry invariance of amenability, p. 304
+    - 9.4 Quasi-isometry vs. bilipschitz equivalence, p. 305
+    - 9.E Exercises, p. 309
+- Part IV Reference material, p. 317
+  - A Appendix, p. 319
+    - A.1 The fundamental group, p. 320
+      - A.1.1 Construction and examples, p. 320
+      - A.1.2 Covering theory, p. 322
+    - A.2 Group (co)homology, p. 325
+      - A.2.1 Construction, p. 325
+      - A.2.2 Applications, p. 327
+    - A.3 The hyperbolic plane, p. 329
+      - A.3.1 Construction of the hyperbolic plane, p. 329
+      - A.3.2 Length of curves, p. 330
+      - A.3.3 Symmetry and geodesics, p. 332
+      - A.3.4 Hyperbolic triangles, p. 341
+      - A.3.5 Curvature, p. 346
+      - A.3.6 Other models, p. 347
+    - A.4 An invitation to programming, p. 349
+  - Bibliography, p. 353
+  - Index of notation, p. 367
+  - Index, p. 373

@@ -349,6 +349,13 @@ For an unconditional result under signs just on the vertices, [C728](../claims/Y
 The [selected nonsofic vertices](Yin_S_A0001.md#arbitrary-amenable-edges-on-the-torsion-free-family) give one application.
 For the determinant question use [the separate path bound in S42](Yin_S_A0042.md#scalar-minima-and-the-cost-of-a-path) when the edge meets that kernel trivially.
 
+## Torsion-free graph tests
+
+For a graph of torsion-free vertex groups with finite rank denominators individually and locally virtually abelian edge groups, [C737](../claims/Yin_C_A0737_v1.md#graphs-without-a-failure-hypothesis) only requires individual determinant class on torsion-free groups.
+The conclusion includes the sum formula for the groups of nullities and equality of the two actual closures.
+This uses the [separate selector of S44](Yin_S_A0044.md#torsion-free-descent-by-keeping-a-single-iterate) if strong Atiyah fails.
+[The review](../audits/reviews/Yin_R_A0688_v1.md#finding) distinguishes this graph statement from the intersection assertion that still uses failure of strong Atiyah.
+
 ## Decision conditions and contribution
 
 Continue when a verifiable condition on the edge embeddings removes the identified obstruction.

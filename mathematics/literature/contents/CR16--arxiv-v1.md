@@ -1,0 +1,68 @@
+# Adam Clay and Dale Rolfsen, Ordered Groups and Topology
+
+The chapter and section headings below follow [arXiv v1, printed pp. vii–viii](../pdf/CR16--arxiv-v1.pdf#page=4), PDF pp. 4–5.
+The numbers refer to the printed pages of this draft.
+Spacing, diacritics and ligatures have been normalized.
+
+- Preface, p. ix
+- Chapter 1. Orderable groups and their algebraic properties, p. 1
+  - 1.1. Invariant orderings, p. 1
+  - 1.2. Examples, p. 2
+  - 1.3. Bi-orderable groups, p. 5
+  - 1.4. Positive cone, p. 5
+  - 1.5. Topology and the spaces of orderings, p. 6
+  - 1.6. Testing for orderability, p. 8
+  - 1.7. Characterization of left-orderable groups, p. 10
+  - 1.8. Group rings and zero divisors, p. 12
+  - 1.9. Torsion-free groups which are not left-orderable, p. 13
+- Chapter 2. Hölder’s theorem, convex subgroups and dynamics, p. 17
+  - 2.1. Hölder’s Theorem, p. 17
+  - 2.2. Convex subgroups, p. 19
+  - 2.3. Bi-orderable groups are locally indicable, p. 21
+  - 2.4. The dynamic realization of a left-ordering, p. 22
+- Chapter 3. Free groups, surface groups and covering spaces, p. 25
+  - 3.1. Surfaces, p. 25
+  - 3.2. Ordering free groups, p. 26
+  - 3.3. Ordering surface groups, p. 29
+  - 3.4. A theorem of Farrell, p. 31
+- Chapter 4. Knots, p. 35
+  - 4.1. Review of classical knot theory, p. 35
+  - 4.2. The Wirtinger presentation, p. 38
+  - 4.3. Knot groups are locally indicable, p. 39
+  - 4.4. Bi-ordering certain knot groups, p. 41
+  - 4.5. Crossing changes: a theorem of Smythe, p. 49
+- Chapter 5. Three-dimensional manifolds, p. 53
+  - 5.1. Ordering 3-manifold groups, p. 53
+  - 5.2. Surgery, p. 54
+  - 5.3. Branched Coverings, p. 57
+  - 5.4. Bi-orderability and surgery, p. 61
+- Chapter 6. Foliations, p. 63
+  - 6.1. Examples, p. 63
+  - 6.2. The leaf space, p. 66
+  - 6.3. Seifert fibred spaces, p. 66
+  - 6.4. R-covered foliations, p. 72
+  - 6.5. The universal circle, p. 73
+- Chapter 7. Left-orderings of the braid groups, p. 75
+  - 7.1. Orderability properties of the braid groups, p. 76
+  - 7.2. The Dehornoy ordering of B_n, p. 78
+  - 7.3. Thurston’s orderings of Bn, p. 80
+  - 7.4. Applications of the Dehornoy ordering to knot theory, p. 89
+- Chapter 8. Groups of Homeomorphisms, p. 95
+  - 8.1. Homeomorphisms of a space, p. 95
+  - 8.2. PL homeomorphisms of the cube, p. 96
+  - 8.3. Proof of Theorem 8.6, p. 97
+  - 8.4. Generalizations, p. 98
+  - 8.5. Homeomorphisms of the cube, p. 98
+- Chapter 9. Conradian left-orderings and local indicability, p. 101
+  - 9.1. The defining property of a Conradian ordering, p. 102
+  - 9.2. Characterizations of Conradian left-orderability, p. 104
+- Chapter 10. Spaces of orderings, p. 109
+  - 10.1. The natural actions on LO(G), p. 109
+  - 10.2. Orderings of Z^n and Sikora’s theorem, p. 111
+  - 10.3. Examples of groups without isolated orderings, p. 112
+  - 10.4. The space of orderings of a free product, p. 113
+  - 10.5. Examples of groups with isolated orderings, p. 115
+  - 10.6. The number of orderings of a group, p. 116
+  - 10.7. Recurrent orderings and a theorem of Witte-Morris, p. 119
+- Bibliography, p. 123
+- Index, p. 127

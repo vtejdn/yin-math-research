@@ -64,3 +64,16 @@ Neither the inspected lemmas nor the finite-index argument identifies the affili
 They also give no interchange of division closure with an infinite decreasing intersection of groups.
 The following Definition 2.10 and Theorem 2.11 concern Hughes-free fields for locally indicable groups; their hypotheses and the uniqueness statement were checked only as a boundary comparison, not adopted for the arithmetic vertex.
 A group's actual Linnell transversal independence alone is not treated as an affiliated-intersection theorem.
+
+## Closure notation and the division ring criterion
+
+On 16 December 2026 UTC I checked the definitions and Theorem 2.3(3) in [the journal edition, printed p. 42](../../../literature/pdf/LL18--journal.pdf#page=11) and [arXiv v3, pp. 9–10](../../../literature/pdf/LL18--arxiv-v3.pdf#page=9) after the [review of the torsion-free graph application](../../reviews/Yin_R_A0688_v1.md#finding).
+In the sentence immediately before the inclusion diagram the two symbols are given in reverse order compared with the names.
+In both versions the diagram, the preceding scalar and matrix comparison and Theorem 2.3(3) itself fix the intended meaning.
+Here \(D(G;F)\) is the division closure, and \(R(G;F)\) is the rational closure.
+The second symbol is not the actual regular closure appearing in the graph argument.
+
+For torsion-free \(G\) and a subfield \(F\) of the complex numbers, Definition 2.2 tests integer kernel dimensions on all finite matrices.
+Theorem 2.3(3) makes this equivalent to the division closure being a skew field, in which case the rational closure agrees with it.
+For \(F=\mathbb C\), passing from right multiplication to the left convolution convention uses inversion on the group basis and transposition of the matrix together with the induced anti-isomorphism, preserving the trace.
+This inspection covers the statement and conventions, without a new proof audit of the equivalence.

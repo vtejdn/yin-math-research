@@ -109,6 +109,26 @@ In particular this gives the missing Sylow values at the first precision, on the
 A failure for even one prime at one power of a group satisfying the stable finiteness hypotheses would suffice to disprove that implication.
 For separation in A0008 retain the need to determine evaluation faithfulness on the resulting example.
 
+## Comparing tests on one ring with tests on powers
+
+For the order relation on matrix ranks, [C738](../claims/Yin_C_A0738_v1.md#decision-reviewed-modular-inverses) and [S37](Yin_S_A0037.md#a-test-using-integral-lifts) identify the exact obstruction to domination by integral lifts.
+To detect an obstruction with a specified group-ring support, [C742](../claims/Yin_C_A0742_v1.md#decision-reviewed-walk-weights) permits projection along either factor of a modular factorization.
+After diagonal changes of bases one can require that the products around closed walks in each of the two supports generate the whole group.
+The infimum of the width ratios, capped at one, is unchanged on passing to a subgroup with amenable coset action.
+
+For stable finiteness itself, [C744 v2](../claims/Yin_C_A0744_v2.md#decision-reviewed-power-tests) embeds all powers at once into a group for which stable finiteness alone is equivalent to the tests on those powers.
+Deletion of a vertex now uses a free kernel, allowing arbitrary groups at the vertices subject to the finite product tests.
+The presentation over the given vertex group requires finitely many extra generators and relations exactly when the vertex group is finitely generated.
+The [first review](../audits/reviews/Yin_R_A0695_v1.md#finding) identified the missing condition and the [second review](../audits/reviews/Yin_R_A0695_v2.md#finding) covers its necessity and sufficiency.
+This construction leaves open whether a group **itself** can have a first failure on a higher power.
+
+## Lifting through the stabilizer
+
+For a nonsplit extension with kernel a restricted product, the [calculation in S47](Yin_S_A0047.md#lifting-an-invertible-block) treats a matrix pair successively on the restrictions to ordered tuples of sites.
+If the quotient has a finite series of free quotients, in positive characteristic the single-copy transfer only requires stable finiteness of all input powers.
+All powers of the output are covered under rational vanishing of the negative algebraic \(K\)-groups of the input powers.
+It remains to decide whether a genuine failure of stable finiteness can be detected through the image of the right-invertible matrices in \(K_1\) even if the longer list of sufficient generators does not span it.
+
 ## Next step and decision conditions
 
 For a possible separation, determine whether stable finiteness on every power can survive loss of rank on an element of infinite order.
@@ -120,3 +140,11 @@ For a proposed counterexample keep the separate test of evaluation faithfulness 
 The [extension branch S46](Yin_S_A0046.md#question-and-criterion) takes up the test on the group before the shear, as well as retractions preserving stable finiteness on every power.
 Here the next step is to compare normalization on finite subgroup sums with the separate problem of choosing a rank on the original ring.
 In particular the finite-set argument in C701 determines whether a one-sided inverse failure exists without yielding a prescribed state on the finite subgroup projectives.
+
+## Stable finiteness without normalization on the chosen elements
+
+The groups of [C753](../claims/Yin_C_A0753_v1.md#decision-reviewed-stable-counterexample) and [C754](../claims/Yin_C_A0754_v1.md#decision-reviewed-free-kernel) have stable finiteness for every power with any stably finite coefficients.
+Yet the sum of the modular ranks of the differences \(1-h_i\) is at most the intermediate width, much less than the regular rank of the diagonal over the complex numbers.
+Consequently the existence of the normalized rank needed to measure **all** these differences cannot follow from stable finiteness, even with no torsion.
+The [extension argument in S46](Yin_S_A0046.md#the-counterexample-on-every-power) settles the counterexample test for A0008.
+The new comparison in [S48](Yin_S_A0048.md#the-central-quotients) asks how stable finiteness changes if those differences are identified and that central element is made periodic.
