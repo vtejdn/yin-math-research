@@ -1114,6 +1114,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0494](Yin_R_F0494_v1.md#finding) | Uniform finite-size recovery from adaptive channel observations | [v1](Yin_R_F0494_v1.md) |
 | [Yin_R_F0495](Yin_R_F0495_v1.md#finding) | A labeled word count by polynomial comparisons and disjoint marking | [v1](Yin_R_F0495_v1.md) |
 | [Yin_R_F0496](Yin_R_F0496_v1.md#finding) | Algebraic annulus sampling and comparisons of suprema | [v1](Yin_R_F0496_v1.md) |
+| [Yin_R_F0497](Yin_R_F0497_v1.md#finding) | Finite equations with observations on only part of the sites | [v1](Yin_R_F0497_v1.md) |
+| [Yin_R_F0498](Yin_R_F0498_v1.md#finding) | Uniform recovery with two site types | [v1](Yin_R_F0498_v1.md) |
+| [Yin_R_F0499](Yin_R_F0499_v1.md#finding) | Recovery from a scalar observation on a positive fraction of sites | [v1](Yin_R_F0499_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
