@@ -513,3 +513,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [CD93 unaudited discovery overview](CD93/readme.md#unaudited-discovery-overview) | Local homomorphisms, semilocal rings and unit-reflecting subrings of semisimple Artinian rings. |
 | [AC22 unaudited discovery overview](AC22/readme.md#unaudited-discovery-overview) | Fourier comparison of regular closures and the continuous rank completion of the binary lamplighter group algebra. |
 | [NSS26 unaudited discovery overview](NSS26/readme.md#unaudited-discovery-overview) | Toom–Cook polynomial multiplication in §2.3, with the large-field specialization in C786. |
+| [Opp25 unaudited discovery overview](Opp25/readme.md#unaudited-discovery-overview) | Cosine matrices, link graph spectra and a property (T) criterion for partite complexes. |

@@ -278,7 +278,7 @@ The construction preserves torsion-freeness and finite presentability.
 For a finitely generated torsion-free amenable \(J\), use the group of all functions \(\mathbb Z\to J\) constant on each tail, with the two constants allowed to differ, extended by the forward shift \(t\).
 It is torsion-free by projection to the shifts and coordinatewise torsion-freeness.
 It is amenable since the functions map to \(J\times J\) by the two limits with kernel the restricted direct sum, a directed union of finite direct products.
-We use the [extension and directed union properties of amenability](../literature/pdf/BHV08--draft-2007.pdf#page=456) and [subgroups](../literature/pdf/BHV08--draft-2007.pdf#page=463) at the [inspected scope in R715](../audits/reviews/Yin_R_A0715_v1.md#sources-and-limits).
+We use the [extension and directed union properties of amenability](../literature/pdf/BHV08--draft-2007.pdf#page=457) and [subgroups](../literature/pdf/BHV08--draft-2007.pdf#page=463) at the [inspected scope in R715](../audits/reviews/Yin_R_A0715_v1.md#sources-and-limits).
 For each generator \(a\) of \(J\), the function \(u_a\) equal to \(a\) on nonnegative sites and identity elsewhere satisfies \([u_a,t]=a\) at zero and identity elsewhere.
 Thus a finitely generated subgroup contains \(J\) at zero with each given generator a commutator.
 

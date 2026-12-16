@@ -192,6 +192,25 @@ A failure forces \(L\nu=c'\beta^m\) for this measure on generating pairs with \(
 The open estimate is a lower bound \(L^{-1-\varepsilon}\) for all sufficiently large \(L\), separately for each \(\varepsilon>0\).
 The [finite permutation tests in S3](Yin_S_A0003.md#a-single-symmetric-probability-measure) use the same measure but different quantifiers on groups and pairs.
 
+## Keeping the order of a finite normal subgroup
+
+Suppose \(K\) is a finite normal subgroup of order \(k\).
+By [C794](../claims/Yin_C_A0794_v1.md#decision-reviewed-normal-kernel) and [R746](../audits/reviews/Yin_R_A0746_v1.md#finding) a failure transfers to a central cyclic extension of a finite-index subgroup of \(G/K\).
+One can take a cyclic kernel of order \(k\), or choose its order so that the new least common multiple is exactly \(\ell(G)\).
+The determinant of an implementing unitary is corrected using an intertwiner for the first power of the determinant character fixing the irreducible representation.
+For one particular \(G\) keep the degree of that representation in the lattice test.
+
+If \(G/K\) is torsion-free, the full assertion on the class at order \(k\) is equivalent to the integral test on central cyclic extensions at the same order.
+By [C793](../claims/Yin_C_A0793_v1.md#decision-reviewed-central-integral) and [R745](../audits/reviews/Yin_R_A0745_v1.md#finding) this integral reduction also works for each fixed finite abelian central subgroup.
+A rational projection on some central product has a nontrivial cut at a failing character.
+Multiplying copies of the projection and its complement suppresses cancellation across different characters.
+A second product with different power identifications on the center gives one common fractional nullity on a whole orbit after adjoining free letters.
+
+The [periodic test of C796](../claims/Yin_C_A0796_v1.md#decision-reviewed-periodic), checked in [R748](../audits/reviews/Yin_R_A0748_v1.md#finding), detects that failure by exponential decay for fixed entries on odd cycles, with \(\ell\) growing only linearly in the cycle length.
+This last test uses larger groups than the fixed-order integral reduction.
+For general bounded torsion the same measure still gives (4) of C796.
+For the determinant levels in C765 the first test needs only integral matrices on products with one common central subgroup, before adjoining any free letters.
+
 ## Next step and decision conditions
 
 1. **Finite-order cyclic-character kernel dimensions on property-(T) central quotients.**

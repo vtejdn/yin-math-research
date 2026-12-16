@@ -79,6 +79,14 @@ With the first test in hand it suffices to exclude the orthogonal projections of
 The rank formula gives exactly the original denominator, with no assumption on the denominator over \(\mathbb C\).
 For the closure equality see [S13](Yin_S_A0013.md#extension-from-algebraic-coefficients).
 
+## Keeping the central order during coefficient reduction
+
+For a finite central subgroup \(C\) with torsion-free quotient, [C793](../claims/Yin_C_A0793_v1.md#decision-reviewed-central-integral) and [R745](../audits/reviews/Yin_R_A0745_v1.md#finding) replace the direct power of C779 by a central product.
+For a fixed matrix with smaller dimension \(r\) and coefficient span of rational dimension \(s+1\), the integral test on \(2h\binom{sr+1}{s}\) sites with \(4^h>|C|\) gives integral normalized rank in every character.
+The least common multiple stays \(|C|\).
+The step uses positivity of the sum of the character traces of a projection times its independent complement.
+It does not identify the ranks of Galois conjugate matrices on the original group.
+
 ## Next discriminating steps
 
 1. **Algebraicity versus transcendence of \(F=\bigcup_{J\in\mathcal G}(D_{\mathbb Q}(J)\cap\mathbb C)\) ([C497](../claims/Yin_C_A0497_v1.md#decision-reviewed-scalar-recovery), [C725](../claims/Yin_C_A0725_v1.md#decision-reviewed-changes-of-field)).**

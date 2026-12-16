@@ -68,6 +68,17 @@ In either case a polynomial lower bound in \(1/|F|\) for the positive kernel dim
 A failure would give exponentially small positive kernel dimensions along a sequence with a single \(H\) and polynomially growing \(|F|\).
 The first step up to \(H\) in this test depends on the input class.
 
+## A periodic sequence with linear index
+
+By [C796](../claims/Yin_C_A0796_v1.md#decision-reviewed-periodic) and [R748](../audits/reviews/Yin_R_A0748_v1.md#finding), a different fixed measure uses just one rotation of odd order \(m\) on every layer together.
+All entries of the pair are prescribed by fixed lists at fixed positions, with positions read modulo the cycle length.
+The finite group in the extension has order \(c m\) with \(c\) independent of \(m\).
+Under a positive answer every positive kernel dimension is at least \(1/(cm)\).
+A negative answer gives \(c'\beta^m/m\) for every odd \(m\ge3\), with \(0<\beta<1\).
+It therefore suffices to preclude a strictly positive lower exponential rate along one such family.
+In a marked limit the kernel dimension can tend to zero in either case.
+A transfer proof must detect the rate or separately exclude those small kernels.
+
 ## A relation whose rank changes in the limit
 
 Suppose complex strong Atiyah holds for finitely presented torsion-free groups and fails for some torsion-free group.
