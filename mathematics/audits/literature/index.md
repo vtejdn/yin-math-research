@@ -521,3 +521,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [BV19/Yin_U001](BV19/Yin_U001.md#bv19-u001) | Local exponent error in §6.1 of arXiv v3, a sufficient replacement and the distinct cutoff in another version. |
 | [GMP21 unaudited discovery overview](GMP21/readme.md#unaudited-discovery-overview) | Resonance chambers and the restriction of the threshold arrangement. |
 | [Xie26 unaudited discovery overview](Xie26/readme.md#unaudited-discovery-overview) | Counting threshold functions and restricted arrangements using spans of random sign vectors. |
+| [LL00 unaudited discovery overview](LL00/readme.md#unaudited-discovery-overview) | Possible lengths of vanishing sums of complex roots of unity. |
+| [BG08 unaudited discovery overview](BG08/readme.md#unaudited-discovery-overview) | Free generators of uniformly bounded word length in a finitely generated linear group without a solvable subgroup of finite index. |

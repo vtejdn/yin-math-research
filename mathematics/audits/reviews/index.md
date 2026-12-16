@@ -729,6 +729,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0749](Yin_R_A0749_v1.md#finding) | Independent review of the commutator rank estimate, converse and congruence example in C797. | [v1](Yin_R_A0749_v1.md) |
 | [Yin_R_A0750](Yin_R_A0750_v1.md#finding) | Independent review of the binary displacement test, logarithmic loss, orbit growth and markings in C798. | [v1](Yin_R_A0750_v1.md) |
 | [Yin_R_A0751](Yin_R_A0751_v1.md#finding) | Independent review of the pattern count, resonance bound and tests on direct powers in C799. | [v1](Yin_R_A0751_v1.md) |
+| [Yin_R_A0752](Yin_R_A0752_v1.md#finding) | Independent review of the three character projection test and the order four classification in C800. | [v1](Yin_R_A0752_v1.md) |
+| [Yin_R_A0753](Yin_R_A0753_v1.md#finding) | Independent review of affine actions, stabilizers and a two-color descent for zero products in C801. | [v1](Yin_R_A0753_v1.md) |
+| [Yin_R_A0754](Yin_R_A0754_v1.md#finding) | Independent review of doubled edges, a twisted Laplacian and the low spectral restriction to subgroups in C802. | [v1](Yin_R_A0754_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

@@ -223,6 +223,16 @@ This last test uses larger groups than the fixed-order integral reduction.
 For general bounded torsion the same measure still gives (4) of C796.
 For the determinant levels in C765 the first test needs only integral matrices on products with one common central subgroup, before adjoining any free letters.
 
+## Three character projections
+
+Take projections \(P,Q,R\) for one-dimensional characters on finite subgroups \(H,F,K\) with \(f=|F|=\ell(G)\).
+If \(PQ,QR\ne0\) but \(PQR=0\), then the positive group-ring element \(QPQ+1-Q\) has nullity strictly between zero and \(1/f\) by [C800](../claims/Yin_C_A0800_v1.md#decision-reviewed-three-projections) and [R752](../audits/reviews/Yin_R_A0752_v1.md#finding).
+This would settle A0005 negatively with a finite certificate of the operator identities, once the subgroup orders were bounded in the realizing group.
+The test excludes prime \(f\) and \(f=4\).
+At order four the two-projection rank is at least \(1/7\), and a four-cycle in the coset graph forces the full \(1/4\).
+For general \(f\), one of the two coset graphs must have a four-cycle and, for characters of order a power of the same prime \(p\), both outer subgroups must have index over their intersection with \(F\) greater than \(p\).
+A presentation realizing the cancellations has to keep the three subgroups embedded and prevent finite subgroups of order not dividing \(f\).
+
 ## Next step and decision conditions
 
 1. **Finite-order cyclic-character kernel dimensions on property-(T) central quotients.**
