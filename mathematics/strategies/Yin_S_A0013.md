@@ -221,6 +221,14 @@ The proof of sufficiency for the whole group uses changes of coordinates commuti
 For the relative question it remains to control the rank defects if the changes commute only with the subgroup.
 The same distinction applies to the use of [C547](../claims/Yin_C_A0547_v1.md#statement) to detect nonconstant central traces.
 
+## The formal kernel seen in nearby tuples
+
+By [C810](../claims/Yin_C_A0810_v1.md#decision-reviewed-evaluation-near-the-limit), equality of the actual closures together with a nil kernel of formal evaluation implies continuity of all matrix ranks at that group.
+Any discontinuity with equal closures gives a selfadjoint element of the formal kernel whose powers persist in ranks on nearby tuples of a single finitely presented torsion-free group.
+This separates the formal radical from the actual radical studied above.
+A radical obstruction in the localization alone does not witness failure of the lift criterion.
+For the independent transfer from stabilizers see [S3](Yin_S_A0003.md#approximation-from-presentations).
+
 ## Next discriminating steps
 
 1. **Directed subtree generation for single-family range-coset elimination ([C763](../claims/Yin_C_A0763_v1.md#amenable-subgroups-and-comparison-at-an-incidence)).**

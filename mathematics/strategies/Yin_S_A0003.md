@@ -100,6 +100,32 @@ A fixed rational regular expression at rank distance at most \(\delta/16\) from 
 The two additional letters used in the proof belong to a free abelian normal subgroup.
 The [determinant estimate](Yin_S_A0049.md#which-distances-can-grow) works also for a shrinking \(\delta\).
 
+## Locality and continuity at a marking
+
+Take the formal localization at a given group \(G\), and evaluate it on all nearby tuples of Chiodo's universal group modulo families with rank tending to zero.
+In [C810](../claims/Yin_C_A0810_v1.md#decision-reviewed-evaluation-near-the-limit) and [R762](../audits/reviews/Yin_R_A0762_v1.md#finding) the image \(A\) maps onto the actual division closure at \(G\).
+The kernel lies in the Jacobson radical of \(A\).
+Locality of all such \(A\) is equivalent to A0001, even over the rationals.
+Regularity of one \(A\) is equivalent to equality of the actual closures and rank continuity there over the chosen field.
+Under A0004 regularity at one marking is equivalent to continuity there, since then continuity already gives integral ranks.
+A matrix with an inner inverse over the actual division closure gives one matrix over the kernel of formal evaluation whose upper limiting rank bounds the jump from above.
+For a division ring at the limit an invertible minor gives exact equality.
+
+In particular a positive jump from [C809](../claims/Yin_C_A0809_v1.md#decision-reviewed-original-letters) at a torsion-free limit with equal closures would give a nonnilpotent selfadjoint element in that kernel.
+The jump occurs already for a fixed matrix on the initial letters.
+The [finite-distance loss](Yin_S_A0049.md#which-distances-can-grow) also needs only the initial letters.
+
+## Approximation from presentations
+
+Suppose the limit group acts amenably on a nonempty set.
+In [C811](../claims/Yin_C_A0811_v1.md#decision-reviewed-stabilizer-jumps) and [R763](../audits/reviews/Yin_R_A0763_v1.md#finding), a positive jump transfers to a finitely generated subgroup of one point stabilizer with arbitrarily small additive loss.
+The loss can be zero at discrete rank group.
+This works even for tracial unitary approximants with convergent moments and vanishing ranks of the true relator defects.
+For passage from A0004 to A0001 it suffices instead to approximate by marked torsion-free groups mapping onto the limit and satisfying an increasing directed family of computably enumerable sets of true relators.
+This last property passes from the stabilizers too and starts with every group whose finitely generated subgroups are recursively presentable.
+If A0004 holds, look for a failure of A0001 outside the closure of this class under the operations in C811.
+A putative failure must keep an upper rank discrepancy when arbitrary computably enumerable subsets of the true relators are imposed.
+
 ## First discriminating step
 
 Because finite-interval and rational-conjugacy graph approximations are settled by [C377 v12](../claims/Yin_C_A0377_v12.md#decision-reviewed-rationally-conjugate-edges), active work targets the marked-continuity and computability questions separated by [C447](../claims/Yin_C_A0447_v1.md#decision-reviewed-rank-jumps), [C448](../claims/Yin_C_A0448_v1.md#decision-reviewed-injective-determinants), [C461](../claims/Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities), [C726](../claims/Yin_C_A0726_v1.md#decision-reviewed-tracial-limits), and [C727](../claims/Yin_C_A0727_v1.md#decision-reviewed-common-supremum).

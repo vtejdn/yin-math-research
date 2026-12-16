@@ -167,6 +167,12 @@ On torsion-free inputs the fixed-template loss stays in that class and the indiv
 The search needs varying inputs, since for fixed \(s\) the argument bounds \(L\) even with varying \(w,H,D\).
 The [marked rank question](Yin_S_A0003.md#a-relation-whose-rank-changes-in-the-limit) is relevant when \(\delta\) stays positive uniformly.
 
+The enlargement is unnecessary for detecting a loss on the given groups.
+In [C809](../claims/Yin_C_A0809_v1.md#decision-reviewed-original-letters) and [R761](../audits/reviews/Yin_R_A0761_v1.md#finding) the two graph matrices on just the original labels with input zero and output zero give a fixed integral template with logarithmic loss at least \((\delta/6)\log(1+L)-C\).
+If \(L_i\to\infty\) and \(\delta_i\to\delta>0\), a convergent sequence of original markings must have a nullity jump at least \(13\delta/16\) for the sum of the two matrices.
+By [C811](../claims/Yin_C_A0811_v1.md#decision-reviewed-stabilizer-jumps) it suffices to check rank continuity on finitely generated subgroups of all stabilizers of any one amenable action of the limit to rule this out.
+The case \(\delta_i\to0\) requires a rate or another obstruction.
+
 ## Next step and decision conditions
 
 1. Test a different factorization of the congruences in [C787 (6)](../claims/Yin_C_A0787_v1.md#the-loss-before-linearization).

@@ -738,6 +738,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0758](Yin_R_A0758_v1.md#finding) | Independent review of affine covers, conjugation and three character projections at order eight in C806. | [v1](Yin_R_A0758_v1.md) |
 | [Yin_R_A0759](Yin_R_A0759_v1.md#finding) | Independent review of kernel interpolation, one moving joint eigenspace and the subgroup and graph conclusions in C807. | [v1](Yin_R_A0759_v1.md) |
 | [Yin_R_A0760](Yin_R_A0760_v1.md#finding) | Independent review of the elementwise representation test, freeness and the finite-rank and conditional subgroup results in C808. | [v1](Yin_R_A0760_v1.md) |
+| [Yin_R_A0761](Yin_R_A0761_v1.md#finding) | Independent review of the loss and jump on the original generators in C809. | [v1](Yin_R_A0761_v1.md) |
+| [Yin_R_A0762](Yin_R_A0762_v1.md#finding) | Independent review of the localization, the continuity and locality criteria and the single defect in C810. | [v1](Yin_R_A0762_v1.md) |
+| [Yin_R_A0763](Yin_R_A0763_v1.md#finding) | Independent review of the transfers to point stabilizers and approximation by presentations in C811. | [v1](Yin_R_A0763_v1.md) |
+| [Yin_R_A0764](Yin_R_A0764_v1.md#finding) | Independent review of the complete pair table, including the failed count for four distinct colors and the support bounds that survive. | [v1](Yin_R_A0764_v1.md) |
+| [Yin_R_A0765](Yin_R_A0765_v1.md#finding) | Independent review of uniform multiplicities, the two signed Gram matrices, nine-color components and the resulting support bounds. | [v1](Yin_R_A0765_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
