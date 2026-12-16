@@ -1138,6 +1138,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0503](Yin_R_F0503_v1.md#finding) | Short lists of directions for marked pairs | [v1](Yin_R_F0503_v1.md) |
 | [Yin_R_F0504](Yin_R_F0504_v1.md#finding) | Independent review of fixed observation sets on small disks | [v1](Yin_R_F0504_v1.md) |
 | [Yin_R_F0505](Yin_R_F0505_v1.md#finding) | Scalar observations from marked differences | [v1](Yin_R_F0505_v1.md) |
+| [Yin_R_F0506](Yin_R_F0506_v1.md#finding) | Ordinary sites and summable tail estimates for strict pencils | [v1](Yin_R_F0506_v1.md) |
+| [Yin_R_F0507](Yin_R_F0507_v1.md#finding) | Scalar observation of a frame under reflected changes | [v1](Yin_R_F0507_v1.md) |
+| [Yin_R_F0508](Yin_R_F0508_v1.md#finding) | Common subspaces for large singular losses of a strict algebraic pencil | [v1](Yin_R_F0508_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
