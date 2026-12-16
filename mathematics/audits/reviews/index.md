@@ -743,6 +743,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0763](Yin_R_A0763_v1.md#finding) | Independent review of the transfers to point stabilizers and approximation by presentations in C811. | [v1](Yin_R_A0763_v1.md) |
 | [Yin_R_A0764](Yin_R_A0764_v1.md#finding) | Independent review of the complete pair table, including the failed count for four distinct colors and the support bounds that survive. | [v1](Yin_R_A0764_v1.md) |
 | [Yin_R_A0765](Yin_R_A0765_v1.md#finding) | Independent review of uniform multiplicities, the two signed Gram matrices, nine-color components and the resulting support bounds. | [v1](Yin_R_A0765_v1.md) |
+| [Yin_R_A0766](Yin_R_A0766_v1.md#finding) | Independent review of the growth estimate for complete pair tables and the exclusion of multiplicity four by polynomial growth. | [v1](Yin_R_A0766_v1.md) |
+| [Yin_R_A0767](Yin_R_A0767_v1.md#finding) | Independent review of the cyclic comparison of arbitrary Sylvester ranks, maximality and the finite test. | [v1](Yin_R_A0767_v1.md) |
+| [Yin_R_A0768](Yin_R_A0768_v1.md#finding) | Independent review of finite word tests for jumps, approximation from presentations and the injective minor in C815. | [v1](Yin_R_A0768_v1.md) |
+| [Yin_R_A0769](Yin_R_A0769_v1.md#finding) | Independent review of the finite logarithmic tests, local integrability and effective bounds in C816. | [v1](Yin_R_A0769_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

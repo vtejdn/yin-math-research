@@ -171,7 +171,26 @@ The enlargement is unnecessary for detecting a loss on the given groups.
 In [C809](../claims/Yin_C_A0809_v1.md#decision-reviewed-original-letters) and [R761](../audits/reviews/Yin_R_A0761_v1.md#finding) the two graph matrices on just the original labels with input zero and output zero give a fixed integral template with logarithmic loss at least \((\delta/6)\log(1+L)-C\).
 If \(L_i\to\infty\) and \(\delta_i\to\delta>0\), a convergent sequence of original markings must have a nullity jump at least \(13\delta/16\) for the sum of the two matrices.
 By [C811](../claims/Yin_C_A0811_v1.md#decision-reviewed-stabilizer-jumps) it suffices to check rank continuity on finitely generated subgroups of all stabilizers of any one amenable action of the limit to rule this out.
-The case \(\delta_i\to0\) requires a rate or another obstruction.
+Without a discreteness hypothesis the case \(\delta_i\to0\) still requires a rate or another obstruction.
+
+## Injective tests on subgroups with finite abelianization
+
+Suppose the original marked groups have integral rational ranks.
+In this case even \(L_i\to\infty\) with \(\delta_i\to0\) forces a jump by [C809 (3)](../claims/Yin_C_A0809_v1.md#statement).
+By [C815](../claims/Yin_C_A0815_v1.md#decision-reviewed-word-tuples) and [R768](../audits/reviews/Yin_R_A0768_v1.md#finding) one fixed tuple of words gives subgroups with finite abelianization both before and at the limit.
+After passage to a subsequence a fixed integral square matrix on the tuple is injective at each stage and has a kernel at the limit.
+The corresponding logarithms tend to minus infinity.
+
+Even without a jump, [C816](../claims/Yin_C_A0816_v1.md#decision-reviewed-finite-logarithmic-tests) and [R769](../audits/reviews/Yin_R_A0769_v1.md#finding) transfer unbounded loss to a fixed word tuple and a fixed injective matrix along a subsequence.
+The subgroups before the limit have finite abelianization.
+In this case there is no conclusion about finite abelianization at the limit.
+Given any proposed bounds on the injective tests, a finite list of them suffices for each output template.
+The list and output bound are computable relative to those proposed bounds.
+The algorithm gives no estimate for the growth rate.
+
+Thus for the fixed-template question on groups with integral ranks, test injective matrices on finitely generated groups with finite abelianization.
+In seeking a sequence with loss and no jump, allow the shortest witnesses to finite abelianization to grow.
+A finite lower bound in terms of size and coefficient sum on the injective tests passes from a normal subgroup with integral ranks to a group with locally indicable quotient, and through extensions of bounded finite index by the last part of C816.
 
 ## Next step and decision conditions
 

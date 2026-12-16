@@ -126,6 +126,24 @@ This last property passes from the stabilizers too and starts with every group w
 If A0004 holds, look for a failure of A0001 outside the closure of this class under the operations in C811.
 A putative failure must keep an upper rank discrepancy when arbitrary computably enumerable subsets of the true relators are imposed.
 
+## Subgroups with finite abelianization
+
+In [C814](../claims/Yin_C_A0814_v1.md#decision-reviewed-rank-comparison) and [R767](../audits/reviews/Yin_R_A0767_v1.md#finding) the lower rank extends naturally along a cyclic quotient of each finitely generated subgroup with infinite abelianization.
+If it is integral and agrees with a larger Sylvester rank on all finitely generated subgroups with finite abelianization, the two ranks are equal and integral.
+For locally indicable groups this gives maximality among all Sylvester ranks for every Hughes-free rank.
+It leaves incomparable ranks open.
+
+Apply this to the actual regular rank and use [C815](../claims/Yin_C_A0815_v1.md#decision-reviewed-word-tuples) and [R768](../audits/reviews/Yin_R_A0768_v1.md#finding).
+Under A0004 the class for approximation from presentations over \(\mathbb C\) is closed also under passing to a torsion-free group whenever all its finitely generated subgroups with finite abelianization already belong to the class.
+A failure of A0001 under A0004 would therefore occur on such a subgroup outside this larger class.
+For marked or tracial convergence with the relator condition of C811, the corresponding transfer assumes integrality on those subgroups, with no condition on ranks of approximants.
+For a locally indicable limit even the tracial conclusion follows.
+
+In a marked sequence with integral ranks in the approximating groups, any positive jump gives a fixed word tuple and an injective square matrix on the tuple with logarithms tending to minus infinity along a subsequence.
+The chosen subgroup has finite abelianization both before and at the limit, and the matrix acquires a kernel there.
+Here one need not assume integrality at the limit.
+Thus for [the cosets in C809](../claims/Yin_C_A0809_v1.md#statement), on such a family test for this loss on the original letters even if the ranks of the coefficients tend to zero.
+
 ## First discriminating step
 
 Because finite-interval and rational-conjugacy graph approximations are settled by [C377 v12](../claims/Yin_C_A0377_v12.md#decision-reviewed-rationally-conjugate-edges), active work targets the marked-continuity and computability questions separated by [C447](../claims/Yin_C_A0447_v1.md#decision-reviewed-rank-jumps), [C448](../claims/Yin_C_A0448_v1.md#decision-reviewed-injective-determinants), [C461](../claims/Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities), [C726](../claims/Yin_C_A0726_v1.md#decision-reviewed-tracial-limits), and [C727](../claims/Yin_C_A0727_v1.md#decision-reviewed-common-supremum).

@@ -12,3 +12,8 @@ The example states the CAT(0) comparison for the hyperbolic plane and refers to 
 This is attribution for the elementary calculation in [C750](../../../claims/Yin_C_A0750_v1.md#the-coefficient-calculation-for-the-triangle-lift).
 The local copy is the author’s draft and the [book identifier](https://doi.org/10.1007/978-3-319-72254-2) describes the published work.
 No correspondence of page numbers with the printed edition is assumed.
+
+For [C813](../../../claims/Yin_C_A0813_v1.md#counting-within-a-fixed-pair-of-sizes) on 16 December 2026 UTC I checked [Theorem 6.3.1, draft p. 179](../../../literature/pdf/Loh17--author.pdf#page=191).
+Gromov's theorem identifies polynomial growth with virtual nilpotence for finitely generated groups.
+C813 uses the implication from polynomial growth for a group with a specified finite generating set.
+I accepted the statement without auditing its proof.

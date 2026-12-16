@@ -442,6 +442,17 @@ They are source-inspection findings and local readings of the displayed proof, n
    If the inequality is strict, the simultaneous induction proves $a'$ invertible immediately; otherwise $\alpha$ is minimizing and the written source-subgroup contradiction applies.
    This supplies an omitted case distinction using the induction already stated, without an additional theorem or assumption.
 
+**Supplement on the tree product, 16 December 2026 UTC.**
+Following a question from the independent reviewer of C816, I checked [the tree definitions on pp. 20–21](../../../literature/pdf/JZLA20--arxiv-v4.pdf#page=20), [Lemma 4.3(x) on p. 22](../../../literature/pdf/JZLA20--arxiv-v4.pdf#page=22) and [its use on p. 28](../../../literature/pdf/JZLA20--arxiv-v4.pdf#page=28).
+The inequality in (x) holds, but the stated necessity for equality misses formal zero inputs.
+If \(\alpha=0\), the left side is \(-\infty\), and equality holds precisely when the tree of \(\beta\) has height at most one.
+Indeed then the largest child subtree is zero or there are no children, so the twice iterated logarithm is \(-\infty\).
+This includes \(\beta=1\) and \(\beta=0\).
+The same applies with the factors exchanged.
+For two nonzero formal factors the logarithm of the product tree is the sum of the logarithms, and taking the next logarithm gives the maximum as asserted.
+The estimate in Proposition 5.1 on p. 28 and [the coefficient calculation of C814](../../claims/Yin_C_A0814_v1.md#descent-on-a-minimal-expression) use the upper bound, without the erroneous converse.
+This supplement concerns the displayed arXiv edition and leaves the original independent inspection's scope unchanged.
+
 There are also two elementary degenerate cases in the full proof reconstruction.
 In Corollary 6.12, $G\wr\mathbb Z$ is ICC for nontrivial $G$, while for $G=1$ the tensor ring is simply the field $L$.
 In the final reduction of Theorem 7.1, $G*\mathbb Z$ is ICC for nontrivial $G$, while if $G=1$ then $M=F$ and convergence forces every finite free generator to belong to $M_i$ eventually, so eventually $M_i=F$ and rank convergence is immediate.

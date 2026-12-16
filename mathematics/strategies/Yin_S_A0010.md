@@ -110,7 +110,15 @@ For complete graphs, [C812 v2](../claims/Yin_C_A0812_v2.md#decision-reviewed-dir
 At \(n=4\) the signs inside each direction force nine-color components in the graph of the middle colors and \(36\mid m\).
 The unsigned count alone has a [five-color obstruction to the argument in v1](../audits/reviews/Yin_R_A0764_v1.md#finding).
 The resulting bounds are \(m\ge16\) and \(m\ge24\) if the individual supports are least among zero divisors in the supporting group.
-At multiplicity four, compare quotients of labels along triangles in the two complementary graphs on each component.
+
+The [growth estimate in C813](../claims/Yin_C_A0813_v1.md#decision-reviewed-growth), independently checked in [R766](../audits/reviews/Yin_R_A0766_v1.md#finding), excludes multiplicity four by a separate argument.
+In the Cayley graph for the common difference set, the numbers of row and column cliques meeting the previous sphere are nondecreasing along a shortest path from the identity.
+If all balanced classes have size four on either side, both incidence graphs in C813 have degree two, and the counts on adjacent spheres give polynomial growth.
+Thus \(n\ge8\), and on each side some balanced class has at least eight labels.
+
+For a remaining table at least one incidence graph in C813 must have a component with more edges than vertices.
+Test whether a dense set of vertices can actually occur among the incoming cliques along a long segment with both counts fixed.
+At such a step, every column clique used by the step must index an edge with both endpoints in the incoming row set, and likewise with the roles exchanged.
 
 Test the remaining case by comparing the operators on the finite sets of cosets in each double coset.
 The projection \(\alpha^*\alpha D^{-1}\) has this finite coset support since the Laplacian has no square-summable null vectors on the infinite subgroup.
