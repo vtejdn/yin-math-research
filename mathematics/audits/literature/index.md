@@ -514,3 +514,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [AC22 unaudited discovery overview](AC22/readme.md#unaudited-discovery-overview) | Fourier comparison of regular closures and the continuous rank completion of the binary lamplighter group algebra. |
 | [NSS26 unaudited discovery overview](NSS26/readme.md#unaudited-discovery-overview) | Toom–Cook polynomial multiplication in §2.3, with the large-field specialization in C786. |
 | [Opp25 unaudited discovery overview](Opp25/readme.md#unaudited-discovery-overview) | Cosine matrices, link graph spectra and a property (T) criterion for partite complexes. |
+| [LZ08 unaudited discovery overview](LZ08/readme.md#unaudited-discovery-overview) | Dimension expansion from a conjugation spectral gap in finite-dimensional irreducible representations. |
+| [LLL26 unaudited discovery overview](LLL26/readme.md#unaudited-discovery-overview) | Binary multiple-unicast coding, rational matrix distances and routing bounds. |

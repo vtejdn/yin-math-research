@@ -726,6 +726,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0746](Yin_R_A0746_v1.md#finding) | Independent review of the cyclic replacement of finite normal subgroups in C794 | [v1](Yin_R_A0746_v1.md) |
 | [Yin_R_A0747](Yin_R_A0747_v1.md#finding) | Independent review of spectral tests for amenable multiplication tables and equality in C795 | [v1](Yin_R_A0747_v1.md) |
 | [Yin_R_A0748](Yin_R_A0748_v1.md#finding) | Independent review of the fixed patterns on odd cycles and the separate bounded torsion test in C796 | [v1](Yin_R_A0748_v1.md) |
+| [Yin_R_A0749](Yin_R_A0749_v1.md#finding) | Independent review of the commutator rank estimate, converse and congruence example in C797. | [v1](Yin_R_A0749_v1.md) |
+| [Yin_R_A0750](Yin_R_A0750_v1.md#finding) | Independent review of the binary displacement test, logarithmic loss, orbit growth and markings in C798. | [v1](Yin_R_A0750_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

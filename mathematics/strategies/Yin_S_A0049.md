@@ -129,6 +129,24 @@ A larger cost for one implementation gives no lower bound on the least cost.
 The free product estimate in [C736](../claims/Yin_C_A0736_v1.md#statement) uses the sign hypothesis on the vertex groups.
 The height above does not supply invariance under arbitrary translations when \(\kappa>0\).
 
+## Testing a coset of a stabilizer
+
+The comparison of two fields in [Li, Li and Liu, §§3.2 and 4.2](../literature/pdf/LLL26--arxiv-v4.pdf#page=8) suggests the following test with complex operators and binary matrix distances.
+In [C798](../claims/Yin_C_A0798_v1.md#decision-reviewed-binary-coset) and [R750](../audits/reviews/Yin_R_A0750_v1.md#finding) the inputs to a fixed rational regular expression move zero by bounded binary rank.
+An output within relative rank error \(2^{-30}\) of a coefficient of rank \(\delta\) on a coset at binary distance \(k\) gives logarithmic loss at least \(2^{-20}\delta\sqrt k-O(1)\) for a fixed integral matrix in an overgroup.
+The coefficient need not be specified by the expression.
+A free cyclic average removes it, keeping at least half its trace.
+Unbounded values of \(\delta\sqrt k\) would decide the individual question on general groups.
+The finite groups in this construction do not give the torsion-free conclusion.
+
+The orbit balls have to grow by a factor \(1+c_P\delta\) per bounded step up to half the target distance.
+In the conjugation action, permutation matrices with a bounded block of additional operations and sparse diagonal translations force \(\delta=O(1/k)\) for the identity target.
+Lists from a single elementary group with property (T) avoid that argument by [C797](../claims/Yin_C_A0797_v1.md#decision-reviewed-rank-gap).
+They pass the complex commutator estimate in the finite image even for unrestricted intertwiners.
+A construction must still find an infinite group over that image, and the sign on its free product with an infinite cyclic group would already exclude success.
+Test in particular whether the compression groups of [C765](../claims/Yin_C_A0765_v1.md#one-determinant-level-with-the-compression) admit such coset outputs.
+A calculation only in the finite image cannot yield them with unbounded \(\delta\sqrt k\).
+
 ## Next step and decision conditions
 
 1. Test a different factorization of the congruences in [C787 (6)](../claims/Yin_C_A0787_v1.md#the-loss-before-linearization).

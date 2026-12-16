@@ -202,6 +202,20 @@ A proof by approximation still has to exclude exceptional points.
 The [circle example](../claims/Yin_C_A0790_v1.md#a-circle-algebra-with-exceptional-points) shows why translation invariance and rational ranks alone do not justify that step for an arbitrary algebra.
 Test whether finite-dimensional weights determine both endpoints for supports defined by canonical matrix kernels, or whether the failure of closedness forces a nonconstant integral kernel trace as in C789.
 
+## Rank tests in finite tracial extensions
+
+For the canonical representation of a countable group, [C797](../claims/Yin_C_A0797_v1.md#decision-reviewed-rank-gap) and [R749](../audits/reviews/Yin_R_A0749_v1.md#finding) identify precisely when every affiliated operator preserves asymptotic commutation in rank with projections in arbitrary finite tracial extensions.
+This happens exactly for groups with property (T).
+In that case the estimate is uniform and linear in the largest generator defect, even for affiliated intertwiners between two copies.
+The proof uses a change of coordinates on the graph in the commutant and a bound on the trace logarithm of two columns.
+Already for a torsion-free congruence subgroup with a division ring, the half-circle projection at a central generator passes all these tests and fails the finite complex rank equation.
+
+Thus an argument for deletion must still use information such as the actual finite-rank witness in (1).
+For a subgroup, preservation for all absolutely summable elements implies relative property (T).
+The proof of sufficiency for the whole group uses changes of coordinates commuting with every marked generator.
+For the relative question it remains to control the rank defects if the changes commute only with the subgroup.
+The same distinction applies to the use of [C547](../claims/Yin_C_A0547_v1.md#statement) to detect nonconstant central traces.
+
 ## Next discriminating steps
 
 1. **Directed subtree generation for single-family range-coset elimination ([C763](../claims/Yin_C_A0763_v1.md#amenable-subgroups-and-comparison-at-an-incidence)).**

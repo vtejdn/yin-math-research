@@ -157,6 +157,18 @@ For a fixed bounded section the orders of the ratio subgroups allowing a common 
 Every nested pair of such sets containing one can occur upon changing the section.
 The individual twisted kernel dimensions are unchanged by the corresponding change of gauge and coefficients.
 In every tracial comparison the two different systems stay apart by the Kazhdan estimate C777 (1).
+There is also a rank estimate for arbitrary intertwiners.
+Take a Kazhdan pair \((F,\kappa)\) for the central extension at the level with the compression, as in [C765](../claims/Yin_C_A0765_v1.md#property-t-and-finite-covers).
+Write \(\pi_1,\pi_2\) for the two representations of the extension in a common finite tracial algebra.
+Their central scalars are distinct, so the rank of \(\pi_1(z)T-T\pi_2(z)\) equals the rank of \(T\).
+Applying [C797 (2)](../claims/Yin_C_A0797_v1.md#a-bound-from-a-spectral-gap) and [R749](../audits/reviews/Yin_R_A0749_v1.md#finding) to the direct sum and the upper right block gives
+\[
+          \max_{s\in F}\operatorname{rk}(\pi_1(s)T-T\pi_2(s))
+                     \ge\frac{\kappa^2}{4}\operatorname{rk}T
+\]
+even for singular unbounded \(T\).
+The normalization on two copies cancels on the two sides.
+This bound does not require a bounded section or closeness to a scalar multiple of a unitary.
 The weak closure of their concrete joint representation contains a rectangular unitary even when the norm closure has a common faithful trace.
 These distinctions rule out inferring the individual rank lattice merely from the availability of a joint trace.
 
