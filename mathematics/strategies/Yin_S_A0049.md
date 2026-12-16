@@ -196,6 +196,19 @@ Thus for the fixed-template question on groups with integral ranks, test injecti
 In seeking a sequence with loss and no jump, allow the shortest witnesses to finite abelianization to grow.
 A finite lower bound in terms of size and coefficient sum on the injective tests passes from a normal subgroup with integral ranks to a group with locally indicable quotient, and through extensions of bounded finite index by the last part of C816.
 
+## A prescribed denominator
+
+For fixed \(L\), consider all groups whose complex ranks lie in \(L^{-1}\mathbb Z\).
+By [C825](../claims/Yin_C_A0825_v1.md#decision-reviewed-prescribed-denominator) and [R779](../audits/reviews/Yin_R_A0779_v1.md#finding), both individual finiteness and a uniform lower bound in terms of size and coefficient sum reduce on this class to injective integral matrices on finitely generated groups with finite abelianization.
+For \(L>1\) the testing groups may be required to contain the free product of three cyclic groups of order \(L\).
+Their least common multiple of finite subgroup orders is exactly \(L\).
+The bound is computable from any proposed integer loss on those tests, with no estimate for the growth rate.
+
+The proof also works with rational rank bounds once the row in C823 is already present.
+By [C824](../claims/Yin_C_A0824_v1.md#decision-reviewed-graded-logarithm) and [R778](../audits/reviews/Yin_R_A0778_v1.md#finding), a homogeneous generator in a division corner need not be unitary.
+Keeping the whole lowest term includes its logarithmic cost, and the bounds do not require a uniform length for a word of degree one.
+In attempting to remove the common denominator, the current proof needs it to recover the ranks from injective minors and to give division corners for the cyclic argument.
+
 ## Next step and decision conditions
 
 1. Test a different factorization of the congruences in [C787 (6)](../claims/Yin_C_A0787_v1.md#the-loss-before-linearization).
