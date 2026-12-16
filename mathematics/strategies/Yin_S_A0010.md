@@ -127,7 +127,19 @@ At \(t=2\) only \((8,10)\) and \((10,12)\) remain, and both force a zero divisor
 At \(t=3\) the four lists are uniform on a triangle.
 At \(t=4,\ k\ge4\) the same support descent works unless the lists are uniform on a regular tetrahedron with no invariant partition into two pairs.
 These reductions do not supply the support of the new annihilator.
-Test the triangle and tetrahedron cases by counting the pairs of colors with their coefficient relations, keeping the full row and column constraints simultaneously.
+
+## Transporting a single direction
+
+Under the same hypotheses with complete row graph, [C826](../claims/Yin_C_A0826_v1.md#decision-reviewed-transported-direction) and [R780](../audits/reviews/Yin_R_A0780_v1.md#finding) exclude \(t=2,3\).
+If each column part has distinct \(D\) values, restricting to one transported direction restores a common clique of each type on every edge.
+The lifted components are finite and torsion-freeness forces unique row edges on the colors.
+The only possibility left by these tests has \(k=3\) and at least two triangles, each carrying a triple of column labels after a change of representatives.
+
+In [C827](../claims/Yin_C_A0827_v1.md#decision-reviewed-triple-quotients) and [R781](../audits/reviews/Yin_R_A0781_v1.md#finding), the count of double edges forces every triple to be a progression.
+Two such triples cannot attain the required overlap.
+Consequently some column part has a repeated direction for every admissible list, so \(t\ge4\).
+For \(t=4,\ k\ge4\) the smaller support in C819 is now unconditional under these hypotheses.
+Test the table restricted to matching directions by a second spectral calculation, keeping separate sums at the different direction values.
 
 ## First discriminating step and decision conditions
 

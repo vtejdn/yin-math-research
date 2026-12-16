@@ -757,6 +757,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0777](Yin_R_A0777_v1.md#finding) | A bounded row for a prescribed denominator and a fixed injective matrix before a rank jump. | [v1](Yin_R_A0777_v1.md) |
 | [Yin_R_A0778](Yin_R_A0778_v1.md#finding) | A logarithmic estimate for two Schur matrices with homogeneous affiliated coefficients. | [v1](Yin_R_A0778_v1.md) |
 | [Yin_R_A0779](Yin_R_A0779_v1.md#finding) | Finite logarithmic tests at a prescribed denominator and two class reductions. | [v1](Yin_R_A0779_v1.md) |
+| [Yin_R_A0780](Yin_R_A0780_v1.md#finding) | Independent review of transported directions and the small column parts in C826. | [v1](Yin_R_A0780_v1.md) |
+| [Yin_R_A0781](Yin_R_A0781_v1.md#finding) | Independent review of the quotient counts for triples and the forced repetition in C827. | [v1](Yin_R_A0781_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
