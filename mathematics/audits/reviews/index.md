@@ -1161,6 +1161,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0515](Yin_R_F0515_v1.md#finding) | Skew pairings on compressed rank-one coefficients | [v1](Yin_R_F0515_v1.md) |
 | [Yin_R_F0516](Yin_R_F0516_v1.md#finding) | Finite word tests for alternating forms and constant classes | [v1](Yin_R_F0516_v1.md) |
 | [Yin_R_F0517](Yin_R_F0517_v1.md#finding) | Products with signed reversal symmetry | [v1](Yin_R_F0517_v1.md) |
+| [Yin_R_F0518](Yin_R_F0518_v1.md#finding) | Exterior derivatives and successive directed changes | [v1](Yin_R_F0518_v1.md) |
+| [Yin_R_F0519](Yin_R_F0519_v1.md#finding) | Sparse directions and the bottom singular values of the ordinary matrix | [v1](Yin_R_F0519_v1.md) |
+| [Yin_R_F0520](Yin_R_F0520_v1.md#finding) | Exposed rank and volume criteria for strict pencils | [v1](Yin_R_F0520_v1.md) |
+| [Yin_R_F0521](Yin_R_F0521_v1.md#finding) | Almost-sure Brown convergence with sparse directional components | [v1](Yin_R_F0521_v1.md) |
+| [Yin_R_F0522](Yin_R_F0522_v1.md#finding) | Diagonal contribution to the exposed determinant | [v1](Yin_R_F0522_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
