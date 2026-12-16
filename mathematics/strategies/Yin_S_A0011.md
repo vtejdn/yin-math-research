@@ -16,40 +16,21 @@ author: Yin
 | --- | --- |
 | parent | [Characteristic transfer through the integral product table](Yin_S_A0009.md#route) |
 | disposition | paused |
-| priority | Paused under S_A0009 for A0001 and A0004; retain alternating direct-power coefficient descent (paired with C159 and C162 in S_A0013 and direct-power permanence in S_A0037) and original-support Gram and translate tests as tools for selected S_A0009 and S_A0010 inputs. |
+| priority | Paused under parent Yin_S_A0009 (with no subroutes); direct-power field-of-definition and algebraic-to-complex rank comparisons under determinant bounds proceed in Yin_S_A0024 (C489, C496, and C497), direct-power determinant permanence in Yin_S_A0037, and integer-coefficient sofic tests in Yin_S_A0013, while the alternating Gram test remains a reserve filter for concrete product-table tuples. |
 
 ## Current allocation
 
-This substrategy of [Yin_S_A0009](Yin_S_A0009.md#route) retains direct-power alternating-tensor coefficient descent and finite-support Gram/translate tests while remaining paused as an independent route.
-Coefficient descent to direct powers still needs an independent rank constraint on those actual groups (compare the sofic countable integer-coefficient tests [C159](../claims/Yin_C_A0159_v1.md#statement) and [C162](../claims/Yin_C_A0162_v1.md#statement) in [Yin_S_A0013](Yin_S_A0013.md#route), and direct-power determinant permanence in [Yin_S_A0037](Yin_S_A0037.md#route)); it does not supply that constraint.
-The retained noncanonical-trace and finite-moment examples prevent replacing it by a larger finite moment list.
-Resume only with a specific canonical-trace constraint not already equivalent to the desired integrality, or apply the [finite-support test](#a-finite-support-test-for-the-signed-alternating-factor) to a surviving tuple selected in [S_A0009](Yin_S_A0009.md#current-allocation) or [S_A0010](Yin_S_A0010.md#route).
+This substrategy of [Yin_S_A0009](Yin_S_A0009.md#route) is paused with no subroutes.
+It established direct-power alternating-tensor coefficient descent from $\mathbb C$ and number fields to $\mathbb Q$ together with an explicit original-group translation-segment Gram criterion for finite zero products.
 
-[Alternation on direct powers](../claims/Yin_C_A0096_v1.md#statement) removes the complex coefficients in the two universal questions.
-A finite set of alternating rational expressions in the affiliated algebras is sufficient for a given complex matrix.
-For [number-field coefficients](../claims/Yin_C_A0097_v2.md#statement) of degree \(d\), external tensor products of two consecutive column prefixes give the coordinate count \(j=\lfloor\log_2 d\rfloor+1\) independently of size.
-At an actual number-field obstruction, among the explicitly given restriction-of-scalars matrices for some column step and some \(l\le j\), at least one has noninteger rank.
-Computing the separate conjugate ranks is unnecessary if an independent rational rank certificate is available.
-The missing input is a constraint on these particular rational ranks valid on arbitrary torsion-free direct powers.
-For a [central polynomial pencil of degree \(h\) and generic rank \(r\)](../claims/Yin_C_A0096_v2.md#statement), \(rh+1\) coordinates now control every specialization, with at most \(rh\) exceptions to the generic rank.
-Two coordinates suffice for the rank-one parameter channel and the stated diagonal factorizations.
-For a [subfield in one abelian affiliated algebra](../claims/Yin_C_A0100_v1.md#statement), the two-coordinate common-root argument admits one arbitrary scalar parameter at every polynomial degree and matrix size.
-Its tracial example preserves any prescribed finite set of group moments and still fails at a higher power with a noncanonical trace.
-To pass beyond the commuting case, an argument must control the individual deficiencies of noncommuting matrix coefficients or exploit the full canonical trace.
-For a Galois number field \(K\) and \(j\ge2\), the [matrix-unit calculation](../claims/Yin_C_A0104_v1.md#statement) gives a common denominator \(s\) with \(s^j\mid[K:K\cap D_{\mathbb Q}(G)]\).
-This gives full square-group transfer at squarefree Galois degree and isolates possible repeated prime powers in larger degrees.
-At degree \(2^j\), the [quaternion representation](../claims/Yin_C_A0102_v1.md#statement) passes all rational rank tests through power \(j\) with its own trace and has a scalar coefficient witness of rank \(1/2\).
-For the canonical group labeling the two Cayley transforms of individual group elements cannot satisfy the anticommutation identity used by this model.
-The [free word-ball construction](../ledger/Yin_L_A0065_v1.md#scope) preserves the rank tests and a fractional-rank witness while matching the canonical trace on any prescribed finite radius in a fixed five-generator marking.
-The recovered witness uses longer words as the radius increases.
-For a biquadratic field, assuming rational integrality on the square group, failure is equivalent to [two equations in the actual rational division closure](../claims/Yin_C_A0104_v2.md#statement) and gives a finite matrix of nullity \(1/2\).
-For a prescribed rational function of one group element, the [double-coset support and parity tests](../claims/Yin_C_A0104_v3.md#statement) constrain all candidate partners.
-On the Klein bottle group a bounded measurable partner exists for the indicated input although every rational partner is excluded.
-The [coproduct and augmentation tests](../ledger/Yin_L_A0066_v1.md) impose other restrictions on denominators.
-It remains open whether they control an unrestricted pair in the rational division closure.
-For the Gardam group, the [biradial rank and spectrum formulas](../claims/Yin_C_A0107_v1.md#statement) compute matrix ranks over the two spherical generators and exclude every affiliated partner for a nonconstant real affine function of the symmetric adjacency operator.
-The [finite-quotient rank comparison](../claims/Yin_C_A0109_v1.md#complex-rank-and-the-lift-of-a-character) gives lower bounds for arbitrary complex matrices from ranks over the three-element type quotient after a characteristic-two reduction and a character twist.
-It proves full regular rank for every nonzero complex scalar linear combination of the seven positive triangle generators, with unrestricted input vectors in the regular Hilbert space.
+Its retained results separate unconditional scalar-to-direct-power reductions from the surviving rational rank problem:
+- External alternation across finite direct powers $G^k$ reduces complex and degree-$d$ number-field rank integrality to rational expressions on at most $j=\lfloor\log_2 d\rfloor+1$ factors ([C96 v1](../claims/Yin_C_A0096_v1.md#statement) and [C97 v2](../claims/Yin_C_A0097_v2.md#statement)) and controls central degree-$h$, generic-rank-$r$ pencils on $rh+1$ coordinates ([C96 v2](../claims/Yin_C_A0096_v2.md#statement)), while Galois matrix-unit divisibility $s^j\mid[K:K\cap D_{\mathbb Q}(G)]$ ([C104 v1](../claims/Yin_C_A0104_v1.md#statement)), biquadratic rational-closure norm systems ([C104 v2](../claims/Yin_C_A0104_v2.md#statement)), double-coset partner exclusions ([C104 v3](../claims/Yin_C_A0104_v3.md#statement) and [L66](../ledger/Yin_L_A0066_v1.md)), and Gardam biradial/type-quotient rank bounds ([C107](../claims/Yin_C_A0107_v1.md#statement) and [C109](../claims/Yin_C_A0109_v1.md#complex-rank-and-the-lift-of-a-character)) constrain field partners on fixed powers.
+- Conversely, noncanonical-trace abelian and quaternion countermodels ([C100](../claims/Yin_C_A0100_v1.md#statement) and [C102](../claims/Yin_C_A0102_v1.md#statement)) and canonical-trace free word-ball approximations on arbitrary finite radii ([L65](../ledger/Yin_L_A0065_v1.md#scope)) prove that direct-power coefficient elimination removes complex scalars unconditionally only by transferring the full difficulty to rational rank integrality on $G^k$, which finite moment lists cannot supply.
+- Active work on the surviving direct-power and field-of-definition questions now proceeds in dedicated routes: [Yin_S_A0024](Yin_S_A0024.md#route) establishes one-parameter direct-power induction to arbitrary complex coefficients ([C489](../claims/Yin_C_A0489_v1.md#decision-reviewed-complex-induction)) and recovers minimal fields of definition of regular ranks from rational division closures on direct powers ([C496](../claims/Yin_C_A0496_v1.md#decision-reviewed-coordinate-fields) and [C497](../claims/Yin_C_A0497_v1.md#decision-reviewed-scalar-recovery)), [Yin_S_A0013](Yin_S_A0013.md#route) tracks countable integer-coefficient tests ([C159](../claims/Yin_C_A0159_v1.md#statement) and [C162](../claims/Yin_C_A0162_v1.md#statement)), and [Yin_S_A0037](Yin_S_A0037.md#route) governs direct-power determinant permanence $D(G)\Rightarrow D^\infty(G)$.
+
+The current reason for pausing is that coefficient descent onto $G^k$ supplies no independent rational rank certificate without a determinant bound (now managed in [Yin_S_A0024](Yin_S_A0024.md#route) and [Yin_S_A0037](Yin_S_A0037.md#route)), while the original-group alternating Gram filter awaits a concrete candidate support tuple from [Yin_S_A0009](Yin_S_A0009.md#current-allocation) or [Yin_S_A0010](Yin_S_A0010.md#route).
+The unfinished obligation is an unconditional canonical-trace rank constraint on $D_{\mathbb Q}(G^k)$ without assuming $D(G)$, or a concrete zero-product support table escaping the $\rho(M)\le 1$ and three-label progression exclusions below.
+Reconsideration is warranted only if a concrete candidate zero-product support tuple is isolated in [Yin_S_A0009](Yin_S_A0009.md#current-allocation) or [Yin_S_A0010](Yin_S_A0010.md#route), or if a canonical-trace obstruction distinguishes $D_{\mathbb Q}(G^k)$ from the arbitrary-radius word-ball models of [L65](../ledger/Yin_L_A0065_v1.md#scope).
 
 ## A finite-support test for the signed alternating factor
 
@@ -84,19 +65,11 @@ In particular three left labels have no such witness if each ratio has segments 
 Indeed \(M_{ij}\le1/2\) gives \(\rho(M)\le1\), and the stated pair forces strictness at equality.
 For an actual unresolved tuple, test the segment lengths and, in the equality case, the compatibility of the extremal path eigenvectors for the different ratios.
 When \(\rho(M)>1\), the displayed lower bound alone gives no exclusion.
-For three left labels the [matching argument](../claims/Yin_C_A0098_v1.md#statement) eliminates the entire case of paths of size at most two, including when all three are perfect matchings.
-In this exceptional case the two cyclic orientations would give a common finite set stabilized by all quotients of the three oriented translations.
-Torsion-freeness prevents it.
-The remaining three-label case therefore has an actual translate progression \(b,xb,x^2b\) in the right support for one left-label ratio \(x\).
-The [quantitative count](../claims/Yin_C_A0098_v2.md#statement-and-counts) forces at least two labelled progressions and bounds their density below in terms of the expansion of the specified ratio subgroup.
-The [modulus and phase tests](../claims/Yin_C_A0099_v1.md#statement) constrain the triple fibers needed by unequal moduli and give finite normalized phases when all fibers are pairs.
-The [three-row eliminant](../claims/Yin_C_A0101_v1.md#statement) bounds the actual left ratios by algebraic units and gives at most \(b^2\) projective rows even with triple fibers.
-Apply the full translation matrix to any surviving candidate since the determinant norm may have extraneous roots.
+
+For three left labels, [C98 v1](../claims/Yin_C_A0098_v1.md#statement) eliminates all cases with segment lengths at most two (including three simultaneous perfect matchings, which torsion-freeness forbids), forcing at least two three-term progressions $b,xb,x^2b$ with expansion-controlled density ([C98 v2](../claims/Yin_C_A0098_v2.md#statement-and-counts)), constrained phase/modulus fibers ([C99](../claims/Yin_C_A0099_v1.md#statement)), and at most $|B|^2$ algebraic-unit projective eliminant rows ([C101](../claims/Yin_C_A0101_v1.md#statement)) to be checked against the full translation matrix.
 
 ## Group scope
 
-For one finitely generated support group \(G\), all its finite direct powers embed as lamp subgroups of the restricted wreath product \(G\wr\mathbb Z\).
-This group is finitely generated by a generating set at one lamp and the shift.
-It is torsion-free since every torsion element projects trivially to \(\mathbb Z\) and the base is a direct sum of torsion-free groups.
-Thus one may use rational integrality on this overgroup as a sufficient input, by restriction to coordinate subgroups.
-The construction does not transfer integrality from \(G\) to the overgroup.
+For a finitely generated torsion-free group $G$, all finite direct powers $G^k$ embed simultaneously as lamp subgroups of the finitely generated torsion-free restricted wreath product $G\wr\mathbb Z$, so rational rank integrality on $G\wr\mathbb Z$ suffices for complex rank integrality on $G$ within the general torsion-free contract [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract).
+By contrast, $G\wr\mathbb Z$ is not finitely presented whenever $G$ is nontrivial, whereas each fixed finite direct power $G^k$ of a finitely presented torsion-free group remains finitely presented; consequently, bounded-power tests stay directly inside [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#contract) while passing to $G\wr\mathbb Z$ stays in `A0004` only after further recursive-presentation embedding into Chiodo's universal finitely presented torsion-free group $U$.
+In neither setting does direct-power embedding transfer integrality upward from $G$ to $G^k$ or $G\wr\mathbb Z$.

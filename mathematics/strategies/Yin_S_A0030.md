@@ -8,44 +8,32 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Compare the two lower-bound problems with tests in which the matrices become identity in all finite-dimensional representations. |
-| [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Retain the nullity of an arbitrary complex matrix under the comparison on torsion-free groups. |
-| [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Determine whether equality of the division and regular closures survives the embedding used for the finite-dimensional tests. |
-| [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#contract) | Seek a single two-generator finitely presented torsion-free test group with no nontrivial finite-dimensional linear representations. |
-| [Yin_T_A0005_v1](../tasks/Yin_T_A0005_v1.md#contract) | Preserve the least common multiple of the finite subgroup orders when making an augmentation constraint. |
+| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Reduce uniform and individual determinant-bound tests to positive integral matrices that become the identity in all finite-dimensional linear representations. |
+| [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Preserve the additive nullity group of arbitrary complex matrices when embedding torsion-free groups into two-generator representation-trivial overgroups. |
+| [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Establish the forward closure-equality transfer $D_Q=R_Q\Rightarrow D_V=R_V$ across the representation-trivial two-generator embedding $Q\hookrightarrow V(Q)$. |
+| [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#contract) | Construct a single finitely presented two-generator torsion-free universal test group $V_*$ admitting no nontrivial finite-dimensional linear representations. |
+| [Yin_T_A0005_v1](../tasks/Yin_T_A0005_v1.md#contract) | Preserve the least common multiple of finite subgroup orders across identity-augmentation and representation-trivial embeddings. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | completed |
-| priority | Recheck the reductions if an objection affects the relator matrix, edge subgroup, diagonal choice or interpretation of the traces. |
+| priority | none (completed; identity-augmentation and representation-trivial two-generator reductions proved via C560, C561, and C562) |
 
 ## Mechanism
 
-The [augmentation obstruction in C506](../claims/Yin_C_A0506_v1.md#statement) concerns stable integral equivalences of the original matrices.
-Use the lifted triangle group with parameters \(2,3,7\) in place of the virtually abelian group in [C465](../claims/Yin_C_A0465_v1.md#a-rank-one-matrix-with-augmentation-four-times-the-identity).
-Its relator matrix has unimodular augmentation.
-Tensoring with its kernel can keep the original small spectrum on a reducing subspace, even for an individual divergent matrix.
-Check also the complementary logarithm and the coefficient cost.
-
-The [diagonal machine in C559](../claims/Yin_C_A0559_v1.md#an-effective-class-and-a-diagonal-machine) permits extra conditions whenever the halting models realize them.
-Try conjugating all nonidentity elements in a countable overgroup by successive cyclic HNN extensions.
-Use a shift over this group to obtain a two-generator example in which every proper quotient is metabelian.
-Compare the same shift construction starting from groups with the [large negative logarithms of C480](../claims/Yin_C_A0480_v1.md#statement).
-Check which data from finite representations survive when the regular traces differ.
+For any discrete group \(J\), write \(U_J=L^0(\mathcal N(J))\) for its affiliated \(*\)-regular algebra and \(D_J,R_J,E_J\subseteq U_J\) for its complex division closure, \(*\)-regular closure, and rank-metric closure.
+Because the [augmentation obstruction C506](../claims/Yin_C_A0506_v1.md#statement) prevented stable integral compression of non-unimodular matrices, this route replaces the virtually abelian auxiliary group of [C465](../claims/Yin_C_A0465_v1.md#a-rank-one-matrix-with-augmentation-four-times-the-identity) by a lifted \((2,3,7)\)-triangle group relator matrix of unimodular augmentation so that tensoring preserves small positive singular values while normalizing finite-dimensional representations to the identity.
+In parallel, combining the [diagonal machine of C559](../claims/Yin_C_A0559_v1.md#an-effective-class-and-a-diagonal-machine) with iterated cyclic HNN conjugacy embeddings and wreath shifts compares groups that share identical proper quotients and finite-dimensional representations while exhibiting sharply different regular determinants ([C480](../claims/Yin_C_A0480_v1.md#statement)).
 
 ## Results of the comparison
 
-The [correction in C560](../claims/Yin_C_A0560_v1.md#decision-reviewed-identity-augmentation) doubles size, preserves nullity and preserves determinant class in both directions.
-The spectral parameter on the other summand is controlled by a square vanishing at zero and one.
-The [two-generator amalgam of C561](../claims/Yin_C_A0561_v1.md#decision-reviewed-linear-representations) retains the additive group of nullities, torsion orders and word problem degree, while every finite-dimensional linear representation is trivial.
-A single finitely presented torsion-free group of this type suffices for A0004 and for the uniform determinant question of A0006 on torsion-free markings without requiring injectivity.
-There is no implication that an unbounded negative sequence on this group produces a single divergent matrix on it.
+The [identity-augmentation doubling C560](../claims/Yin_C_A0560_v1.md#decision-reviewed-identity-augmentation) ([R505](../audits/reviews/Yin_R_A0505_v1.md#finding)) doubles matrix size while preserving regular nullity and bidirectional determinant class, and the [two-generator amalgam embedding \(Q\hookrightarrow V=V(Q)\) of C561](../claims/Yin_C_A0561_v1.md#decision-reviewed-linear-representations) ([R506](../audits/reviews/Yin_R_A0506_v1.md#finding)) embeds every finitely marked group \(Q\) into a two-generator overgroup \(V\) having only trivial finite-dimensional linear representations over every field while preserving finite/recursive presentability, word-problem Turing degree, finite subgroup orders up to conjugacy, and equation (1) of [C561](../claims/Yin_C_A0561_v1.md#statement):
+\[
+   E_V\cap U_Q=E_Q,\qquad \Lambda(V)=\Lambda(Q),\qquad D_Q=R_Q\ \Longrightarrow\ D_V=R_V.
+\]
+In particular, equation (1) yields the forward complete-deletion transfer \(D_Q=R_Q\Longrightarrow D_V=R_V\) for `A0003 v3`, and supplies a single finitely presented two-generator torsion-free representation-trivial group \(V_*\) sufficient for `A0004` and for uniform torsion-free template lower bounds in `A0006 v2` (without reducing individual determinant-class finiteness on arbitrary groups to \(V_*\)).
 
-The [conjugacy constructions in C562](../claims/Yin_C_A0562_v1.md#decision-reviewed-proper-quotients) yield a countable torsion-free simple nonsofic group satisfying the determinant bound for every normalized trace on every positive finite power.
-The separate two-generator examples have the same marked proper quotients and finite-dimensional representations.
-One has polynomial losses per coordinate on matrices equal to the identity on the other two.
-The three independent findings [R505](../audits/reviews/Yin_R_A0505_v1.md#finding), [R506](../audits/reviews/Yin_R_A0506_v1.md#finding) and [R507](../audits/reviews/Yin_R_A0507_v1.md#finding) give the proof and source limits.
-The comparison leaves the individual question open.
-The cost of obtaining a large loss in fixed size remains under [S25](Yin_S_A0025.md#next-step-and-decision-conditions).
+Finally, the [conjugacy constructions of C562](../claims/Yin_C_A0562_v1.md#decision-reviewed-proper-quotients) ([R507](../audits/reviews/Yin_R_A0507_v1.md#finding)) produce a countable torsion-free simple nonsofic group satisfying \(D\) across all normalized traces on all positive finite direct powers, alongside two-generator torsion-free groups sharing identical marked proper quotients and finite-dimensional representations whose regular determinants diverge polynomially per coordinate.
+Fixed-size torsion-free Mahler-measure compression continues in [Yin_S_A0025](Yin_S_A0025.md#route), while microstate-free operator-analytic determinant and rank bounds on representation-trivial test groups such as \(V_*\) proceed in [Yin_S_A0035](Yin_S_A0035.md#route).

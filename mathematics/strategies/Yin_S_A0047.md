@@ -19,7 +19,7 @@ author: Yin
 | --- | --- |
 | parent | [Yin_S_A0046](Yin_S_A0046.md#simultaneous-moduli) |
 | disposition | paused |
-| priority | Paused under S46 (with no subroutes) after C746, C749, C750, C755, and C757 delivered denominator-preserving and all-modulus stably finite presentations; curtail incremental weakenings of negative K-group generator lists and reopen only for single-factor reduction (L_0 empty in C749) or a concrete mixed-product separator. |
+| priority | Paused under Yin_S_A0046 (with no subroutes) after C746, C749, C750, C755, and C757 delivered denominator-preserving and all-modulus stably finite presentations; curtail incremental weakenings of negative $K$-group generator lists and reopen only for single-factor reduction ($L_0 = \varnothing$ in C749) or a concrete mixed-product separator. |
 
 ## Feedback and lineage
 
@@ -33,7 +33,7 @@ author: Yin
 
 ## Question and criterion
 
-Let \(D\) have a finite series of free quotients and take a homomorphism \(\theta:A\to G\) from a subgroup \(A\le D\).
+Let \(D\) have a finite series of free quotients and take a homomorphism \(\theta:A\rightarrow G\) from a subgroup \(A\le D\).
 In the HNN extension identifying \(a\) with \(a\theta(a)\) inside \(D\times G\), killing \(G\) gives a quotient obtained by adjoining a letter centralizing \(A\).
 The translation of the original copy of \(G\) to each vertex of the quotient tree is common to the analytic and the modular problems.
 For analytic ranks use the free product of the vertex stabilizers.
@@ -48,7 +48,7 @@ For a countable group \(G\), [C746](../claims/Yin_C_A0746_v1.md#decision-reviewe
              d(P)=d(G),\qquad \ell(P)=\ell(G),\qquad
              E_P\cap U_K=E_G\cap U_K\qquad(K\le G).
 \]
-Here \(d\) is the denominator of the group of nullities, \(\ell\) the least common multiple of orders of finite subgroups, and \(E\) the rank closure of the regular closure in the affiliated ring \(U\).
+Here \(d\) is the denominator of the group of nullities, \(\ell\) the least common multiple of orders of finite subgroups, \(U_H=L^0(\mathcal N(H))\) the affiliated \(*\)-algebra, and \(E_H\subseteq U_H\) the rank closure of the \(*\)-regular closure of \(\mathbb CH\).
 A conjugation between subgroups of \(G\) is already realized there.
 At finite denominator one copy of \(K_0(R_G)\) surjects onto \(K_0(R_P)\).
 The [independent review](../audits/reviews/Yin_R_A0697_v1.md#finding) also verifies the order hypotheses, the quotient by the free product of the vertex groups and the passage to a single matrix ring over a division ring in the final group.
@@ -100,13 +100,6 @@ The absence of division ring embeddings in each positive characteristic persists
 For the complex rank question, the embedding still requires the separate tests on mixed products.
 The controlled sign and the integral congruences do not supply a nonintegral complex rank.
 
-## Pause reason and reconsideration conditions
-
-This subroute has no subroutes and is paused after [C746](../claims/Yin_C_A0746_v1.md#decision-reviewed-embedding), [C749](../claims/Yin_C_A0749_v1.md#decision-reviewed-mixed-ranks), [C750](../claims/Yin_C_A0750_v1.md#decision-reviewed-simultaneous-presentation), [C755](../claims/Yin_C_A0755_v1.md#decision-reviewed-hyperbolic-examples), and [C757](../claims/Yin_C_A0757_v1.md#decision-reviewed-universal-center) completed all denominator-preserving and all-modulus stably finite finite-presentation embeddings required for [A0008](../tasks/Yin_T_A0008_v2.md#contract), [A0005](../tasks/Yin_T_A0005_v1.md#contract), [A0001](../tasks/Yin_T_A0001_v1.md#contract), and [A0003](../tasks/Yin_T_A0003_v3.md#contract).
-Further technical refinements to the negative algebraic \(K\)-group vanishing and \(K_1\)-generator lists of [C747](../claims/Yin_C_A0747_v1.md#decision-reviewed-relative-assembly) and [C748](../claims/Yin_C_A0748_v1.md#decision-reviewed-tuple-tests) are curtailed to avoid diminishing returns, while active post-counterexample evaluation and central-quotient tests continue in sibling route [S48](Yin_S_A0048.md#route).
-The remaining mathematical obligations are deciding when a single direct factor \(G\) suffices in place of \(G^{(\aleph_0)}\) (\(L_0=\varnothing\) in [C749](../claims/Yin_C_A0749_v1.md#statement)) and settling mixed-product stable finiteness of the original [C743](../claims/Yin_C_A0743_v1.md#statement) bases if needed independently of [C755](../claims/Yin_C_A0755_v1.md#statement).
-Reopen this subroute only when a concrete direct-product permanence or rank-denominator candidate requires testing \(L_0=\varnothing\) in C749 or lifting right-invertible matrices without rational negative \(K\)-group vanishing.
-
 ## Keeping a central element during the two embeddings
 
 It suffices in [C757 (5)](../claims/Yin_C_A0757_v1.md#keeping-the-center-through-both-hnn-extensions) to enlarge the edge group by the central cyclic subgroup.
@@ -114,3 +107,10 @@ The matrix stability theorem applies to the quotient by that subgroup after each
 Taking the unmodified HNN quotient on this bottom group leaves its assembly hypothesis intact.
 This is why the two steps can be iterated in a single presentation even though the relations are being imposed at infinitely many different primes.
 The character comparison in [S48](Yin_S_A0048.md#a-common-word-and-the-product-question) retains the distinction between that quotient and all the finite cyclic extensions of it.
+
+## Pause reason and reconsideration conditions
+
+This subroute has no subroutes and is paused after [C746](../claims/Yin_C_A0746_v1.md#decision-reviewed-embedding), [C749](../claims/Yin_C_A0749_v1.md#decision-reviewed-mixed-ranks), [C750](../claims/Yin_C_A0750_v1.md#decision-reviewed-simultaneous-presentation), [C755](../claims/Yin_C_A0755_v1.md#decision-reviewed-hyperbolic-examples), and [C757](../claims/Yin_C_A0757_v1.md#decision-reviewed-universal-center) completed all denominator-preserving and all-modulus stably finite finite-presentation embeddings required for [A0008](../tasks/Yin_T_A0008_v2.md#contract), [A0005](../tasks/Yin_T_A0005_v1.md#contract), [A0001](../tasks/Yin_T_A0001_v1.md#contract), and [A0003](../tasks/Yin_T_A0003_v3.md#contract).
+Further technical refinements to the negative algebraic \(K\)-group vanishing and \(K_1\)-generator lists of [C747](../claims/Yin_C_A0747_v1.md#decision-reviewed-relative-assembly) and [C748](../claims/Yin_C_A0748_v1.md#decision-reviewed-tuple-tests) are curtailed to avoid diminishing returns, while active post-counterexample evaluation and central-quotient tests continue in sibling route [S48](Yin_S_A0048.md#route).
+The remaining mathematical obligations are deciding when a single direct factor \(G\) suffices in place of \(G^{(\aleph_0)}\) (\(L_0=\varnothing\) in [C749](../claims/Yin_C_A0749_v1.md#statement)) and settling mixed-product stable finiteness of the original [C743](../claims/Yin_C_A0743_v1.md#statement) bases if needed independently of [C755](../claims/Yin_C_A0755_v1.md#statement).
+Reopen this subroute only when a concrete direct-product permanence or rank-denominator candidate requires testing \(L_0=\varnothing\) in C749 or lifting right-invertible matrices without rational negative \(K\)-group vanishing.

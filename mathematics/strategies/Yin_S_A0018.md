@@ -1,55 +1,33 @@
 ---
 author: Yin
 ---
+
 # Determinant-bound tests on un-enlarged modular-defect base groups and IRS derandomization
 
 ## Task associations
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0007_v1](../tasks/Yin_T_A0007_v1.md#contract) | Test whether un-enlarged modular-defect non-sofic base groups or deterministic word-problem embeddings of non-co-hyperlinear invariant random subgroups satisfy Lück's determinant bound \(D(G)\) in all matrix sizes, or already admit intrinsic negative-determinant witnesses without external group enlargement. |
+| [Yin_T_A0007_v1](../tasks/Yin_T_A0007_v1.md#contract) | Test whether un-enlarged modular-defect nonsofic base groups or deterministic word-problem embeddings of non-co-hyperlinear invariant random subgroups satisfy Lück's determinant bound $D(G)$ in all matrix sizes, or already admit intrinsic negative-determinant witnesses without external group enlargement. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Resume the tests below if a separate objective calls for an explicit base group or a torsion-free example. |
+| disposition | superseded |
+| priority | none (superseded by Yin_S_A0033, Yin_S_A0037, and Yin_S_A0048) |
 
 ## Current question and mechanism
 
-A nonsofic group with a positive-characteristic failure of stable finiteness is a candidate for A0007 only if every integral matrix still has nonnegative omitted-zero logarithm.
-A witness over a larger group has to be pulled back or replaced by an intrinsic one.
-We first test the two concrete groups before the extra generators used in [C462](../claims/Yin_C_A0462_v1.md#statement) and [C463](../claims/Yin_C_A0463_v1.md#statement).
+This strategy tested whether a nonsofic base group carrying a positive-characteristic modular defect or a non-co-hyperlinear invariant random subgroup could satisfy Lück's integral determinant bound \(D(G)\) before the external stable-letter and wreath enlargements used in [C462](../claims/Yin_C_A0462_v1.md#statement) and [C463](../claims/Yin_C_A0463_v1.md#statement).
+Any candidate for [Yin_T_A0007_v1](../tasks/Yin_T_A0007_v1.md#contract) along this path had to evade intrinsic negative-determinant witnesses on the un-enlarged base group itself.
 
 ## Verified inputs and current obstructions
 
-The [incidence calculation](../claims/Yin_C_A0464_v1.md#decision-reviewed-modular-comparison) already violates the determinant bound on the group \(N\) in the characteristic-two construction of [Ope26a](../audits/literature/Ope26a/Yin_U001.md#ope26a-u001).
-Its overgroups \(L\) and \(L\times F\) inherit the violation by the subgroup trace identity.
-This rules out all three candidates.
-The earlier concern about support in a particular central character is bypassed before that character is introduced.
-The [unused character calculation](../ledger/Yin_L_A0099_v1.md#an-unused-character-in-the-group-with-torsion) is a separate exploratory argument on the later group.
-The [enlargement in Ope26b](../audits/literature/Ope26b/Yin_U001.md#binary-defect-and-rational-projection) uses a group of order three in a wreath product.
+On the characteristic-two incidence construction of [Ope26a](../audits/literature/Ope26a/Yin_U001.md#ope26a-u001), the modular projection comparison [C464](../claims/Yin_C_A0464_v1.md#decision-reviewed-modular-comparison) already produces a negative integral logarithmic determinant on the un-enlarged base group \(N\), and its overgroups \(L\) and \(L\times F\) inherit that violation by subgroup trace preservation, bypassing the exploratory character calculation in [L99](../ledger/Yin_L_A0099_v1.md#an-unused-character-in-the-group-with-torsion) (while the separate enlargement in [Ope26b](../audits/literature/Ope26b/Yin_U001.md#binary-defect-and-rational-projection) introduces order-three wreath torsion).
+On the hyperbolic base group of [MD26](../audits/literature/MD26/Yin_U001.md#md26-u001) prior to the central cyclic factor and stable letters of [C463](../claims/Yin_C_A0463_v1.md#statement), [L99](../ledger/Yin_L_A0099_v1.md#commuting-translates-on-the-hyperbolic-base-group) identified an exploratory support obstruction to extracting a cyclic polynomial via commuting translates of the given annihilator without excluding general two-sided defect-ideal witnesses, and derandomizing the invariant random subgroup of [Man25](../audits/literature/Man25/Yin_U001.md#man25-u001) lacked simultaneous control of word collisions and kernel jumps.
 
-For [MD26](../audits/literature/MD26/Yin_U001.md#md26-u001), distinguish the original hyperbolic group from the group with a central infinite cyclic factor and the stable letters in [C463](../claims/Yin_C_A0463_v1.md#statement).
-On the original group [L99](../ledger/Yin_L_A0099_v1.md#commuting-translates-on-the-hyperbolic-base-group) finds a support obstruction to extracting a cyclic polynomial by a specified family of commuting translations of the given annihilator.
-The argument is exploratory.
-It does not exclude other elements of the two-sided ideal.
+## Supersession and successor routes
 
-## Next discriminating steps and decision conditions
-
-Use [Yin_S_A0037](Yin_S_A0037.md#route) (absorbing the Schur realization block formula of [S17](Yin_S_A0017.md#current-question-and-mechanism)) to test arbitrary products and coset restrictions of the divided defect on the original hyperbolic group.
-The first target is a nonzero element supported on an infinite cyclic subgroup or an integral matrix with an eigenvalue forbidden by C469.
-A negative test on a restricted family will leave the full determinant question open.
-Defer the alternative of turning the invariant random subgroup of [Man25](../audits/literature/Man25/Yin_U001.md#man25-u001) into a normal subgroup until a proposed construction controls both word collisions and the new kernels in all determinant tests.
-
-## Evidence and changes
-
-Central-extension cocycle permanence over residually finite or sofic quotients belongs to [S22](Yin_S_A0022.md#route).
-The subsequent comparison on \(N\) removes the proposed character-sector test on \(L\times F\) from the current allocation.
-
-## Scope after the determinant converse
-
-The [decision on A0007](../tasks/Yin_T_A0007_v1.md#decision-determinant-converse-fails) completes the original objective by [C495](../claims/Yin_C_A0495_v1.md#decision-reviewed-determinant-separation).
-The compactness argument selects a quotient with an involution.
-It does not decide the bound on the particular base groups considered here.
+Central-extension cocycle permanence over residually finite or sofic quotients was first split into [Yin_S_A0022](Yin_S_A0022.md#route), and the [completed decision on A0007 v1](../tasks/Yin_T_A0007_v1.md#decision-determinant-converse-fails) settled the original determinant-to-soficity converse negatively via [C495](../claims/Yin_C_A0495_v1.md#decision-reviewed-determinant-separation).
+All remaining finite-field incidence, triangle-building, and modular-defect mechanisms from this route have been absorbed and superseded under `A0007 v4` and `A0008 v2` by three active routes: [Yin_S_A0033](Yin_S_A0033.md#route) for hyperlinear quotient line-detection tests on incidence groups, [Yin_S_A0037](Yin_S_A0037.md#route) for same-group modular defect ideals and \(p\)-adic rational evaluations, and [Yin_S_A0048](Yin_S_A0048.md#route) through [C753](../claims/Yin_C_A0753_v1.md#decision-reviewed-stable-counterexample), [C754](../claims/Yin_C_A0754_v1.md#decision-reviewed-free-kernel), [C755](../claims/Yin_C_A0755_v1.md#decision-reviewed-hyperbolic-examples), and [C765](../claims/Yin_C_A0765_v1.md#decision-reviewed-determinant-levels), which construct finitely presented property-(T) diffuse hyperbolic triangle-complex groups satisfying all-power stable finiteness across all fields while violating \(D(G)\).

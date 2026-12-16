@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Second-priority discriminating route for A0007 and A0008; decide the C751 single-projection-graph and single-shear height inequality on the dyadic hyperlinear nonsofic group P and its three-generator subgroup P_1 by testing subspaces coupling the two dilation coordinates and the height missed by fixed finite precisions. |
+| priority | Second-priority discriminating route for A0007 and A0008; decide the C751 single-projection-graph and single-shear height inequality on the dyadic hyperlinear nonsofic group $P$ and its three-generator subgroup $P_1$ by testing subspaces coupling the two dilation coordinates and the height missed by fixed finite precisions. |
 
 ## Feedback and lineage
 
@@ -49,29 +49,17 @@ The independent checks cover [the boundary terms](../audits/reviews/Yin_R_A0626_
 For a free quotient, [C677](../claims/Yin_C_A0677_v1.md#decision-reviewed-free-quotient) introduces the individual automorphism relations on the summands in this test.
 The [review](../audits/reviews/Yin_R_A0628_v1.md#finding) includes the sufficiency argument and its restriction to a free second factor for the direct product question.
 Test first the action in [C467](../claims/Yin_C_A0467_v1.md#statement).
-A finite obstruction must match summands using several actions while keeping all the costs in the same trace on the kernel.
+A finite obstruction must match summands using several actions while keeping all the costs in the same trace on the kernel, whereas concrete finite-cover, congruence-kernel, and odd-prime central-extension height realizations on \(P\) and related groups are coordinated in [S22](Yin_S_A0022.md#heights-on-the-normal-subgroup).
 One possible source of a common height is the logarithmic covolume in finite models.
 Another is the restriction of heights from direct powers through tensoring with a fixed auxiliary subspace.
 The latter must respect all the transports simultaneously even when the factors used for different summands are permuted.
-Unreviewed working drafts analyze both sources: [finite-table rational-subspace heights and invertible-row limits](../drafts/Yin_D_A0101.md#a-test-using-heights-of-rational-subspaces) together with [lattice-Gaussian kernel masses](../drafts/Yin_D_A0111.md#a-function-of-integral-observations) on the negative central summand, and [typical-word tensor-power conditioning](../drafts/Yin_D_A0109.md#a-strict-comparison-and-its-powers) paired with [a tree-end linear-drift counterexample](../drafts/Yin_D_A0109.md#a-stationary-family-without-a-fixed-point-in-that-family) showing that factor-symmetrized stationarity on one height orbit fails without prior twist pinning or [iterated-mean interchange on the LEF tensor semigroup](../drafts/Yin_D_A0109.md#tensor-twists-on-an-exhaustion-of-finite-tables).
-
-## Next step and decision conditions
-
-Try to force equality of heights under the generators at every scale on a finite collection of subspaces.
-For a negative test, seek integral maps with a strictly negative sum in the coefficient group after cancelling classes using the individual transports.
-The real costs can be tested by strict upper estimates once the subspace identities and ranks are proved.
-A proof on the dyadic group requires either a common height on its entire kernel or a finite strict violation with every class equality verified.
-Neither conclusion alone would decide the direct product question on arbitrary groups.
-For the individual finiteness problem, track the degrees and sizes of the integral sections through each repetition.
-Nonpositivity alone gives no required control of this growth.
+Working drafts analyze both sources: [finite-table rational-subspace heights and invertible-row limits](../drafts/Yin_D_A0101.md#a-test-using-heights-of-rational-subspaces) together with [lattice-Gaussian kernel masses](../drafts/Yin_D_A0111.md#a-function-of-integral-observations) on the negative central summand, and [typical-word tensor-power conditioning](../drafts/Yin_D_A0109.md#a-strict-comparison-and-its-powers) paired with [a tree-end linear-drift counterexample](../drafts/Yin_D_A0109.md#a-stationary-family-without-a-fixed-point-in-that-family) showing that factor-symmetrized stationarity on one height orbit fails without prior twist pinning or [iterated-mean interchange on the LEF tensor semigroup](../drafts/Yin_D_A0109.md#tensor-twists-on-an-exhaustion-of-finite-tables).
 
 ## Extra lower bounds on the same height
 
 In the [free product problem](Yin_S_A0042.md#question-and-criterion), a height on the coefficient group must satisfy the entropy bound for every admissible subspace and every positive definite real metric.
 By [C692](../claims/Yin_C_A0692_v1.md#decision-reviewed-entropy-bound), any height restricted from the free extension satisfies it.
-For comparison with the automorphism constraints here, test a family of actions on the coefficient group that permute the subspaces in a finite obstruction.
-Requiring invariance under the actions is justified for an extension with those actions by C677.
-Requiring the entropy bound at the same time needs a free extension of that group or a separate proof.
+Requiring invariance under a family of actions on the coefficient group is justified for an extension with those actions by [C677](../claims/Yin_C_A0677_v1.md#statement), whereas requiring the entropy bound simultaneously needs a free extension of that group or a separate proof.
 A contradiction obtained only with both requirements would have to be transferred to that precise extension.
 
 ## Using the height to test rationality on a subgroup
@@ -79,9 +67,7 @@ A contradiction obtained only with both requirements would have to be transferre
 On 15 December 2026 the [volume argument in C710](../claims/Yin_C_A0710_v1.md#decision-reviewed-abelian-functions) gave a second application of the same height.
 A recurrence on \(d\) copies of the graph of a function measures the value of a degree \(d\) polynomial on the function, even though its coefficients can use an arbitrarily large set of frequencies on the abelian subgroup.
 This is enough to force rationality for every actual regular expression over algebraic coefficients supported on a torsion-free abelian subgroup.
-The [new branch S45](Yin_S_A0045.md#next-tests) investigates functions with transcendental coefficients and the extension of a height to rank limits.
-This branch of the height problem concerns one group.
-In the extension problem here one must still impose all the required invariances on a common height.
+Child route [S45](Yin_S_A0045.md#next-tests), now paused after [C724](../claims/Yin_C_A0724_v1.md#decision-reviewed-arbitrary-torsion) and [C728](../claims/Yin_C_A0728_v1.md#decision-reviewed-sofic-kernel) extended single-group \(D(G)\) rationality to all abelian subgroups and amenable quotients modulo \(S(G)\), records the single-group rank-limit extensions, while the extension problem here still requires simultaneous automorphism invariance on one common height.
 
 ## A height on the kernel of a recurrence
 
@@ -119,5 +105,13 @@ For a group element \(g\) of infinite order the graph of \(1+g\) has height at l
 The [finite image calculation](../claims/Yin_C_A0751_v1.md#what-the-prime-contributions-can-miss) gives zero for every fixed prime and precision in the lower bound obtained by adding that graph to its perpendicular.
 The kernel of the resulting recurrence modulo \(p^a\) has length at most \(2a\) per cycle of length tending to infinity.
 The height in this example is invariant, so this is a limitation of recovery, without providing the [strict loss needed in S22](Yin_S_A0022.md#a-test-on-a-single-graph-over-the-dyadic-kernel).
-Test the part missed by fixed precisions under conjugation by the two linear actions before using the shear.
-In [the unreviewed central-cover oscillation test](../drafts/Yin_D_A0109.md#a-necessary-oscillation-on-central-covers), any negative determinant forces linear total variation along alternating central two-group cover towers on which every fixed modular image rank from C681 has vanishing mean change.
+Moreover, [C751](../claims/Yin_C_A0751_v1.md#three-actions-with-simultaneous-finite-models-for-every-pair) isolates two three-generator hyperlinear nonsofic subgroups \(P_0,P_1\le P=\Gamma\rtimes F_2\) extending \(\Gamma\) by triples of automorphisms whose pairwise subgroups with \(\Gamma\) are sofic, with \(D(P_0)\Longleftrightarrow D(P)\) and \(D(P)\Longrightarrow D(P_1)\).
+Passing to \(P_1\) simplifies the automorphism defect to a single shear inequality on one projection graph, while the core global difficulty survives because the full three-generator action on \(\Gamma\) remains nonamenable and fixed prime-power congruence terms can vanish on subspaces of positive height.
+In [the working central-cover oscillation test](../drafts/Yin_D_A0109.md#a-necessary-oscillation-on-central-covers), any negative determinant forces linear total variation along alternating central two-group cover towers on which every fixed modular image rank from [C681](../claims/Yin_C_A0681_v1.md#statement) has vanishing mean change.
+
+## Next step and decision conditions
+
+1. **Single-projection-graph and single-shear height test on \(P\) and \(P_1\).**
+   Test the non-congruence height component missed by fixed prime precisions in [C751](../claims/Yin_C_A0751_v1.md#decision-reviewed-projection-graphs) on subspaces coupling both dilated coordinates \((2,3)\) of \(\Gamma\), either constructing a \(\Delta\)- and \(Y\)-invariant height across all rational regular subspaces of \(\Gamma\) (proving \(D(P)\)) or exhibiting one projection graph \(X=\operatorname{graph}(\pi_W)\) with strictly negative shear or \(Y\)-transport across the compact convex set \(\mathscr H_\Delta\) (refuting \(D(P_1)\) and \(D(P)\) for A0007).
+2. **Boundary with concrete cover heights and individual determinant class.**
+   Coordinate concrete central-cover covolume and Gaussian-mass probes ([D101](../drafts/Yin_D_A0101.md#a-test-using-heights-of-rational-subspaces), [D109](../drafts/Yin_D_A0109.md#a-necessary-oscillation-on-central-covers), [D111](../drafts/Yin_D_A0111.md#a-function-of-integral-observations)) with [S22](Yin_S_A0022.md#heights-on-the-normal-subgroup), and track section-degree growth across formal-power repetitions ([C675](../claims/Yin_C_A0675_v1.md#statement)) separately whenever testing unbounded fixed-complexity losses for A0006.

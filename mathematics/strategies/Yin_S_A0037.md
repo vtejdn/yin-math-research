@@ -8,9 +8,9 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0008_v2](../tasks/Yin_T_A0008_v2.md#contract) | Settle mixed direct-product permanence and its implication \(D(G)\Longrightarrow D^\infty(G)\) and single-group modular stable finiteness and \(p\)-adic rational evaluation faithfulness (Branch 1 of the intrinsic characterization contract). |
-| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Determine whether the integral determinant bound on a single group \(G\) transfers to all finite direct powers \(G^b\) and mixed direct products, and characterize injectivity of the \(p\)-adic-to-analytic rational evaluation homomorphism. |
-| [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Test whether integral rank and determinant bounds on a torsion-free group persist on finite direct powers and force positive-characteristic matrix stable finiteness on \(G\) itself. |
+| [Yin_T_A0008_v2](../tasks/Yin_T_A0008_v2.md#contract) | Settle mixed direct-product permanence and its implication $D(G)\Longrightarrow D^\infty(G)$ alongside single-group modular stable finiteness and $p$-adic rational evaluation faithfulness (Branch 1 of the intrinsic characterization contract). |
+| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Determine how single-group $p$-adic compatible-rank deficits and direct-power determinant permanence constrain individual determinant class and separate exact rational-evaluation kernels from growing-complexity approximations (C663, C673, C762). |
+| [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Test whether integral rank and determinant bounds on a torsion-free group persist on finite direct powers and force positive-characteristic matrix stable finiteness on $G$ itself. |
 | [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#contract) | Decide direct-power determinant and rank stability on finitely presented torsion-free groups where positive-characteristic one-sided inverse lifts would obstruct direct-power closure. |
 
 ## Route
@@ -18,14 +18,14 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Prioritize the C766 central-extension algebraic tensor filling test and original-extension inverse test (separating EF_p(Q) and localization-kernel idempotence from growing-complexity C762 approximations), alongside single-group compatible-rank exclusions beyond local hypercentral p-kernels and four-term supports (C752) and separate split-word direct-product tests. |
+| priority | Advance single-group $D(G)\Longrightarrow \mathrm{EF}_p(G), \mathrm{SF}_+(G)$ via compatible-rank recursion on supports of size $\ge 5$ (C752) and local normal $p$-series exclusions (D110), test split-word direct-product permanence $D(G)\Longrightarrow D^\infty(G)$, and coordinate concrete central-extension tensor-filling tests (C766) with Yin_S_A0048. |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
 | predecessor | [Yin_S_A0017](Yin_S_A0017.md#route) | Absorbs same-group modular direct-finiteness Schur elimination (C464, C469, C473, and C474) and rational determinant-majorant separation (C466). |
-| predecessor | [Yin_S_A0025](Yin_S_A0025.md#comparing-the-two-evaluations) | Carries the \(p\)-adic completed rational evaluation homomorphism, modular inverse error powers, and radical character bounds separated from multi-prime circuit compression. |
+| predecessor | [Yin_S_A0025](Yin_S_A0025.md#comparing-the-two-evaluations) | Carries the $p$-adic completed rational evaluation homomorphism, modular inverse error powers, and radical character bounds separated from multi-prime circuit compression. |
 | predecessor | [Yin_S_A0032](Yin_S_A0032.md#finite-presentations-and-the-remaining-product-question) | Carries the unfinished direct-power and mixed-product determinant and rank permanence questions after completion of the finitely presented nonsofic separation in C590. |
 
 ## Current question and mechanism
@@ -38,8 +38,10 @@ Three previously separate investigations reduce to one shared algebraic-analytic
    On \(G\) itself without passing to \(G^b\), the block Schur elimination of [C474](../claims/Yin_C_A0474_v1.md#decision-reviewed-schur-realization) and [C591 v2](../claims/Yin_C_A0591_v2.md#a-bound-for-one-group) bounds the extra nullity of a weakly invertible lift and forces \(\det_{\mathcal N(G)}(h)\ge p\) for every affiliated-invertible \(h\in\mathbb ZG\) whose mod-\(p\) reduction lies in the two-sided defect ideal \(\mathcal I=(I_r-B_0 A_0)\triangleleft\mathbb F_p G\).
 2. **Injectivity of the \(p\)-adic completed rational evaluation homomorphism.**
    Let \(\mathcal E_p(G)\) be the closure of \(\mathbb ZG\) inside the \(p\)-adic completion \(\widehat{\mathbb ZG}_{(p)}=\varprojlim_m(\mathbb Z/p^m\mathbb Z)G\) under matrix inversions whose mod-\(p\) reduction is invertible.
-   Under \(D(G)\), [C587](../claims/Yin_C_A0587_v1.md#decision-reviewed-completed-ring-evaluations) constructs a surjective homomorphism \(\mathrm{ev}_p:\mathcal E_p(G)\rightarrow\mathrm{ev}_\infty(\mathcal E_p(G))\subseteq U_G\), and [C602](../claims/Yin_C_A0602_v1.md#decision-reviewed-all-rational-relations) proves that \(\mathrm{ev}_p\) is injective at **every** prime \(p\) whenever \(D(G^b)\) holds for all \(b\ge 1\) (including groups with arbitrary torsion, discharging condition (3) of [C582](../claims/Yin_C_A0582_v1.md#the-two-conditions-used-for-modular-reduction) in [Yin_S_A0013](Yin_S_A0013.md#rational-coefficients-and-subgroup-cosets)).
+   Under \(D(G)\), writing \(U_G=L^0(\mathcal N(G))\) for the \(*\)-algebra of operators affiliated with \(\mathcal N(G)\), [C587](../claims/Yin_C_A0587_v1.md#decision-reviewed-completed-ring-evaluations) constructs a surjective homomorphism \(\mathrm{ev}_p:\mathcal E_p(G)\rightarrow\mathrm{ev}_\infty(\mathcal E_p(G))\subseteq U_G\), and [C602](../claims/Yin_C_A0602_v1.md#decision-reviewed-all-rational-relations) proves that \(\mathrm{ev}_p\) is injective at **every** prime \(p\) whenever \(D(G^b)\) holds for all \(b\ge 1\) (including groups with arbitrary torsion, discharging condition (3) of [C582](../claims/Yin_C_A0582_v1.md#the-two-conditions-used-for-modular-reduction) in [Yin_S_A0013](Yin_S_A0013.md#rational-coefficients-and-subgroup-cosets)).
    If \(\mathrm{ev}_p\) failed injectivity at finite precision on some group satisfying \(D(G)\), some finite power \(G^b\) would already violate \(D(G^b)\).
+3. **Compatible prime-power Sylvester ranks from a single-copy determinant bound.**
+   Under \(D(G)\) on one copy alone, [C663](../claims/Yin_C_A0663_v1.md#decision-reviewed-compatible-ranks), [C673](../claims/Yin_C_A0673_v1.md#decision-reviewed-prime-contributions), and [C738](../claims/Yin_C_A0738_v1.md#decision-reviewed-modular-inverses) construct compatible Sylvester matrix ranks across all \((\mathbb Z/p^a\mathbb Z)G\) whose common zero set on \(p\)-adic rational expressions equals \(\ker\mathrm{ev}_p\), while [C752](../claims/Yin_C_A0752_v1.md#decision-reviewed-short-supports) rules out nonzero zero-ideal elements of support size at most four when \(G\) has no \(p\)-torsion.
 
 ## Verified inputs and current obstructions
 
@@ -70,16 +72,6 @@ The normalization problem remains for arbitrary subgroups of a finitary linear g
 The [augmentation ideal calculation](../claims/Yin_C_A0638_v1.md#scope-of-the-algebraic-input) shows exactly why one cannot assume (5) for locally finite \(p\)-groups.
 This separates the two characteristic-\(p\) examples in the original proposal.
 
-## Next step and decision conditions
-
-1. Test whether the coefficient bound of [C615](../claims/Yin_C_A0615_v1.md#statement) rules out a nonzero family in the remaining locally finite \(p\)-groups.
-   A useful step must control all precisions with the same support envelope or exhibit a family that defeats the bound.
-2. Seek analogues of [C638](../claims/Yin_C_A0638_v1.md#statement) for infinite-order normal subgroups.
-   In particular test products of differences whose logarithm is zero, keeping the contribution on the actual support of a singular matrix.
-3. For the two-term obstruction of [C604](../claims/Yin_C_A0604_v1.md#the-case-of-an-involution), try to separate the two character components without higher direct powers, including a central involution over a radical of exponential growth.
-4. For the converse question, distinguish a modular factorization through too few columns from a one-sided inverse over the same group.
-   Test stable finiteness on the original incidence group of [JZ26](../audits/literature/JZ26/Yin_U001.md#jz26-u001) before adding stable letters, and keep the requirement on all direct powers in [A0008](../tasks/Yin_T_A0008_v2.md#contract).
-
 ## Restrictions for infinite-order groups
 
 [C646](../claims/Yin_C_A0646_v1.md#decision-reviewed-multipliers) replaces a finite subgroup in the isolation step by a Følner set.
@@ -87,17 +79,13 @@ For torsion-free elementary amenable groups the induction removes a multiplier t
 The [action argument](../claims/Yin_C_A0646_v1.md#actions-on-hausdorff-spaces) uses disjoint open sets to obtain internal commuting factors from rigid stabilizers.
 [R597](../audits/reviews/Yin_R_A0597_v1.md#finding) independently checked both mechanisms.
 In particular \(D(G)\) suffices for all the primewise implications if the intersection of kernels of maps to sofic groups is torsion-free elementary amenable.
-The [incidence image criterion](../claims/Yin_C_A0644_v1.md#decision-reviewed-common-lines) forces failure of evaluation faithfulness and the determinant bound together under its strict inequality.
-It leaves stable finiteness of the initial group undecided.
-For an arbitrary torsion-free amenable group, test whether the same exclusion of denominators on its integral group ring already requires the positive-characteristic domain property or whether the integral logarithm itself rules out the problematic denominators.
+The [incidence image criterion](../claims/Yin_C_A0644_v1.md#decision-reviewed-common-lines) forces failure of evaluation faithfulness and the determinant bound together under its strict inequality, leaving stable finiteness of the initial group undecided and motivating direct compatible-rank exclusions on general torsion-free amenable or nonsofic kernels.
 
 ## Direct powers before the finite attachments
 
 The [scalar witnesses in C648](../claims/Yin_C_A0648_v1.md#decision-reviewed-all-nontrivial-images) persist in every nontrivial image after the finite attachments.
 In [S33](Yin_S_A0033.md#quotients-and-the-scalar-pair) the unresolved question concerns the initial group, where the conjugators used to place the projectives in a common summand are unavailable.
-Test the order on projective classes of all direct powers at once.
-A state selecting only the augmentation of each group algebra does not see the rank loss.
-The first issue is to obtain a state detecting a nontrivial finite subgroup and retaining that detection in the passage to many coordinates.
+A state selecting only the augmentation of each group algebra does not see the rank loss, so any all-power projective order must detect a nontrivial finite subgroup across arbitrarily many coordinates.
 
 The [test in S40](Yin_S_A0040.md#inputs-and-obstruction) now has the bound for a projective generating the augmentation ideal and multiplicativity across all powers by [C650](../claims/Yin_C_A0650_v1.md#decision-reviewed-tensor-ranks).
 The [Sylow test in C661](../claims/Yin_C_A0661_v1.md#decision-reviewed-sylow-norm) and [the obstruction in C660](../claims/Yin_C_A0660_v1.md#decision-reviewed-augmentation-path) specify what is still required on the resulting quotient.
@@ -119,11 +107,7 @@ The content for the direct-product question is the necessary rank structure.
 An approach to sufficiency by building ranks on a product must control the coefficient bound even on these dilations.
 
 The kernel of the analytic evaluation equals the common zero set of these ranks on the rational expressions at that prime.
-Test whether these ranks can be chosen to separate individual nonzero residues, beginning with a finite central subgroup of order \(p\).
-Faithfulness at height one would suffice for the single-group implication.
-For the converse, first check preservation of stable finiteness on all powers under split extensions by free abelian groups using the augmentation filtration.
-Test whether assuming the determinant bound also for these extensions forces the correct values on all finite subgroup matrices and the cyclic quotient comparisons for locally indicable subgroups.
-A violation would separate the two properties.
+Faithfulness of the first-level rank suffices for the single-group modular stable-finiteness implication, while the converse question from all-power stable finiteness was subsequently settled negatively by [C753](../claims/Yin_C_A0753_v1.md#decision-reviewed-stable-counterexample) through [C755](../claims/Yin_C_A0755_v1.md#decision-reviewed-hyperbolic-examples) in [S46](Yin_S_A0046.md#the-counterexample-on-every-power).
 
 ## Summing over the precisions
 
@@ -134,11 +118,7 @@ The [independent review](../audits/reviews/Yin_R_A0624_v1.md#finding) covers the
 On integral full matrices the remaining logarithm is nonnegative, and it vanishes on invertible matrices over the rational group algebra.
 There is no established uniqueness across choices of ranks.
 
-Apply the precision comparison to a nonintegral element in the image of the completed evaluations on a sofic normal subgroup.
-Multiplication by such an element must preserve the bound even after multiplication by a fixed matrix selecting a summand of that subgroup.
-First test selecting a single character of a finite normal subgroup and then allow the finite subgroup to move.
-The issue is whether the same selector can be used at every precision without paying its denominator at each step.
-The [height strategy](Yin_S_A0041.md#route) considers a second way to control restrictions to subspaces.
+Applying this precision comparison to a nonintegral element in the completed evaluation image on a sofic normal subgroup requires controlling character selectors across precisions without paying the selector denominator at every step, whereas the [height strategy](Yin_S_A0041.md#route) controls subspace restrictions directly.
 
 ## Comparing the ranks on subgroups
 
@@ -186,9 +166,7 @@ The [two-sided wreath product construction](../claims/Yin_C_A0688_v1.md#an-eleme
 
 There are two different questions when a normal locally finite subgroup is present only in some of the groups used for the calculation.
 Can one still retain a single nonzero coefficient at sufficiently high precision, and can one exclude fixed columns using the first rank alone?
-In such a subgroup an ideal of first rank zero may be larger than the image of the obstruction to rational evaluation.
-Test the first question on groups with no locally finite normal subgroup obtained by directed unions.
-For the second, try to project the finite support of a fixed column through a locally finite normal subgroup of prime power torsion without assuming a splitting.
+In such a subgroup an ideal of first rank zero may be larger than the image of the obstruction to rational evaluation, motivating directed-union tests without global locally finite normal subgroups and non-split finite-support column projections across prime-power torsion.
 
 On the explicit nonsofic extension of [S22](Yin_S_A0022.md#what-can-be-made-invariant-at-the-prime-two) the direction of implication differs.
 One obtains the prime-two conclusions from a limit of ranks without assuming a real determinant bound on that extension.
@@ -200,10 +178,8 @@ A nonzero ideal in a subgroup algebra may be forced to meet the algebra of one f
 When this holds at every finite index, [C690](../claims/Yin_C_A0690_v1.md#decision-reviewed-nilpotent-ideal-intersection) makes the first rank faithful there under the single determinant bound.
 The [review](../audits/reviews/Yin_R_A0641_v1.md#finding) covers the directed unions, the stated normal series without a nontrivial locally finite normal subgroup and the two-sided wreath product of C688.
 If the intersection of kernels of maps to sofic groups satisfies this criterion over the prime field, the evaluation conclusion follows at that prime.
-A nontrivial locally finite normal subgroup prevents the ideal criterion itself.
-Test the image of the obstruction after passage to the quotient by this subgroup.
-For an abelian kernel use a character component and track the power of the prime lost by choosing it before normalizing the rank.
-The unreviewed [local-series and three-term affine obstruction draft](../drafts/Yin_D_A0110.md#a-three-term-obstruction-to-lifting-the-ideal-argument-and-a-rank-test-by-powers) develops a two-step \(O_p(\log^2(2+s))\) character selector answering [the directed-union projection question](../drafts/Yin_D_A0110.md#a-consequence-for-directed-unions) and localizing fixed-column exclusion across [central or finite-\(A\)-orbit normal \(p\)-series](../drafts/Yin_D_A0110.md#a-central-series-inside-the-local-normal-primary-subgroup), while exhibiting [a finitely generated solvable double-obstruction group](../drafts/Yin_D_A0110.md#combining-the-two-obstructions-in-one-finitely-generated-group) where both local series conditions fail.
+A nontrivial locally finite normal subgroup prevents the ideal criterion itself, requiring passage to the quotient modulo that subgroup while tracking prime-power normalization losses on abelian character components.
+The working [local-series and three-term affine obstruction draft](../drafts/Yin_D_A0110.md#a-three-term-obstruction-to-lifting-the-ideal-argument-and-a-rank-test-by-powers) develops a two-step \(O_p(\log^2(2+s))\) character selector answering [the directed-union projection question](../drafts/Yin_D_A0110.md#a-consequence-for-directed-unions) and localizing fixed-column exclusion across [central or finite-\(A\)-orbit normal \(p\)-series](../drafts/Yin_D_A0110.md#a-central-series-inside-the-local-normal-primary-subgroup), while exhibiting [a finitely generated solvable double-obstruction group](../drafts/Yin_D_A0110.md#combining-the-two-obstructions-in-one-finitely-generated-group) where both local series conditions fail.
 
 The [diagonal family of S43](Yin_S_A0043.md#the-central-line) supplies the simultaneous determinant and evaluation conclusions even in the presence of a central Prüfer subgroup killed by all maps to sofic groups.
 The mixed products in that family enter its defining tests, so these examples do not establish permanence for a pair chosen in advance.
@@ -222,9 +198,7 @@ The comparison works when the kernel on \(H\) is contained in \(L\) and the imag
 Other stabilizers can be tested using permutation modules over the given group.
 [R655](../audits/reviews/Yin_R_A0655_v1.md#finding) also verifies the additional cases using the regular wreath product and the sharper \(1/s\) lower bound for scalar evaluations with residual support of size \(s\) when the trivial stabilizer is available.
 
-If the [extension in S40](Yin_S_A0040.md#stable-finiteness-on-permutation-modules) preserves the determinant bound, one can impose these inequalities at once on all subgroup pairs, including those inside the common kernel of the sofic images.
-Then on amenable subgroups even the higher-precision ranks are fixed by finite matrices on Følner sets.
-Test whether these extra comparisons follow from the single-group bound for stabilizers which cannot be reached by a map to a sofic group.
+If the [extension in S40](Yin_S_A0040.md#stable-finiteness-on-permutation-modules) preserves the determinant bound, one can impose these inequalities at once on all subgroup pairs, including those inside the common kernel of the sofic images, fixing higher-precision ranks on amenable subgroups via Følner matrices while leaving open whether single-copy \(D(G)\) forces those comparisons on stabilizers invisible to sofic quotients.
 
 ## A test using integral lifts
 
@@ -249,12 +223,8 @@ For branch (1) the opposite direction starts with the entire logarithmic bound o
 [C752](../claims/Yin_C_A0752_v1.md#decision-reviewed-short-supports) and [R703](../audits/reviews/Yin_R_A0703_v1.md#finding) exclude the first four terms in the zero ideal of the first modular rank if there is no element of order \(p\).
 They also give a uniform bound away from the listed exceptions and a recursion by subtracting a translated conjugate.
 At four terms in characteristic two the remaining infinite configuration can involve a quotient onto a wreath product with locally finite kernel.
-The normal subgroup in that analysis is normal in the group of differences of the support.
-Do not promote it to a normal subgroup of the ambient group.
-
-Test the recursion on a minimal support with at least five terms, including supports that generate groups with no abelian normal subgroup.
-On the product side, [S48](Yin_S_A0048.md#the-central-quotients) tests whether the separate quotient maps can each have an image satisfying \(D\) while retaining the whole obstruction on taking the diagonal map.
-A single quotient satisfying \(D\) need not supply the same modular rank on the shared relations as a second quotient.
+The normal subgroup in that analysis is normal only in the group of differences of the support rather than in the ambient group.
+On the product side, [S48](Yin_S_A0048.md#the-central-quotients) tests whether separate quotient maps can each satisfy \(D\) while retaining the obstruction on their diagonal product, since two quotients satisfying \(D\) need not induce the same modular rank on shared relations.
 
 ## A quotient that loses the entire obstruction
 
@@ -272,5 +242,11 @@ One quotient hypothesis is \(\mathrm{EF}_p(Q)\), and a separate one is idempoten
 In the full triangle example any disagreement at the first coefficient in [C766 (17)](../claims/Yin_C_A0766_v1.md#the-coefficient-of-the-central-difference-from-a-filling) under the stated evaluation assumptions would obstruct an algebraic tensor filling for a specified cycle.
 
 The [simultaneous approximation in C762](../claims/Yin_C_A0762_v1.md#simultaneous-limits) permits independent prescriptions in all completed group rings and at one real operator using a varying sequence of group polynomials.
-This leaves the question about exact zero for a **single** expression untouched.
-Give priority to the filling problem or an actual failure of the inverse test on the original extension, keeping the [cost of approximations in S25](Yin_S_A0025.md#sharp-spectral-cost-with-growing-complexity) separate.
+This leaves the question about exact zero for a **single** expression untouched, separating exact single-expression kernel tests from the [growing-complexity spectral-cost regime in S25](Yin_S_A0025.md#sharp-spectral-cost-with-growing-complexity).
+
+## Next step and decision conditions
+
+1. **Single-copy compatible-rank recursion beyond four-term supports and local \(p\)-series.**
+   Extend the translated-conjugate subtraction recursion of [C752](../claims/Yin_C_A0752_v1.md#decision-reviewed-short-supports) to minimal zero-ideal supports with at least five terms (including supports generating subgroups with no abelian normal subgroup) and audit the two-step character selector and solvable double-obstruction group of [D110](../drafts/Yin_D_A0110.md#a-three-term-obstruction-to-lifting-the-ideal-argument-and-a-rank-test-by-powers) to decide whether single-copy \(D(G)\) forces \(\mathrm{EF}_p(G)\) and \(\mathrm{SF}_+(G)\) unconditionally.
+2. **Direct-product permanence and central-extension evaluation separation.**
+   Test split-word direct-product permanence \(D(G_1)\wedge D(G_2)\stackrel{?}{\Longrightarrow}D(G_1\times G_2)\) where the obstruction vanishes on each projection individually ([C757](../claims/Yin_C_A0757_v1.md#decision-reviewed-universal-center)), while coordinating concrete triangle-complex algebraic tensor filling ([C766 (17)](../claims/Yin_C_A0766_v1.md#the-coefficient-of-the-central-difference-from-a-filling)) and original-extension modular-inverse tests with [S48](Yin_S_A0048.md#separate-traces-and-the-order-of-vanishing).

@@ -8,7 +8,7 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0005_v1](../tasks/Yin_T_A0005_v1.md#contract) | Decide complex strong Atiyah on discrete groups with bounded finite-subgroup orders (\(\ell(G)<\infty\)) by testing semisimple Artinian structure of \(\mathcal R_{\mathbb C,G}\), finite-subgroup \(K_0\)-induction surjectivity across finite and graph-of-groups extensions, and virtual-torsion splitting counterexample constructions. |
+| [Yin_T_A0005_v1](../tasks/Yin_T_A0005_v1.md#contract) | Decide complex strong Atiyah on discrete groups with bounded finite-subgroup orders ($\ell(G)<\infty$) by testing semisimple Artinian structure of $\mathcal R_{\mathbb C,G}$, finite-subgroup $K_0$-induction surjectivity across finite and graph-of-groups extensions, and virtual-torsion splitting counterexample constructions. |
 | [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Compare the rank lattice with individual determinant-class finiteness without assuming a nonnegative logarithm. |
 
 ## Route
@@ -22,8 +22,8 @@ author: Yin
 
 | Relation | Source | Scope |
 | --- | --- | --- |
-| predecessor | [Yin_S_A0002](Yin_S_A0002.md#route) | Carries bounded-torsion graph-of-groups permanence, finite-extension \(K_0\)-induction surjectivity, and virtual-torsion splitting obligations separated from torsion-free Bass–Serre localization. |
-| predecessor | [Yin_S_A0013](Yin_S_A0013.md#route) | Carries semisimple Artinian regular-closure structure, scalar equality \(D_{\mathbb C,G}=\mathcal R_{\mathbb C,G}\), and external \(M_{\ell(G)}(\mathcal D)\) inner-rank comparison obligations separated from torsion-free right-commutator analysis. |
+| predecessor | [Yin_S_A0002](Yin_S_A0002.md#route) | Carries bounded-torsion graph-of-groups permanence, finite-extension $K_0$-induction surjectivity, and virtual-torsion splitting obligations separated from torsion-free Bass–Serre localization. |
+| predecessor | [Yin_S_A0013](Yin_S_A0013.md#route) | Carries semisimple Artinian regular-closure structure, scalar equality $D_{\mathbb C,G}=\mathcal R_{\mathbb C,G}$, and external $M_{\ell(G)}(\mathcal D)$ inner-rank comparison obligations separated from torsion-free right-commutator analysis. |
 
 ## Current question and mechanism
 
@@ -50,30 +50,11 @@ The lamplighter examples in [C634](../claims/Yin_C_A0634_v1.md#statement) and [C
 Already [C463](../claims/Yin_C_A0463_v1.md#statement) and [C434](../claims/Yin_C_A0434_v1.md#statement) give negative finite logarithms on torsion-free groups under their stated group existence inputs.
 None of these values disproves the rank lattice.
 
-## Next step and decision conditions
+## Two-tree sharpness and three-tree support comparison
 
-The expected counterexample test on 15 December 2026 used all three lines of a quotient of order four.
-The [example in C639](../claims/Yin_C_A0639_v1.md#a-two-tree-test-with-all-three-lines-lifting) satisfies the required group splitting pattern.
-The [geometric argument of C640](../claims/Yin_C_A0640_v1.md#finite-subgroup-induction) gives the sharp denominator two and excludes the simultaneous homogeneous section.
-[R590](../audits/reviews/Yin_R_A0590_v1.md#finding) and [R591](../audits/reviews/Yin_R_A0591_v1.md#finding) independently checked both proofs.
-
-* For [S1](Yin_S_A0001.md#route) and [S2](Yin_S_A0002.md#route), test where the two-localization proof first loses finite generation with a third tree or with a vertex group whose division closure is not obtained by the same hereditary localization.
-  The unreviewed [three-localization dual-relation-module draft](../drafts/Yin_D_A0088.md#duals-of-the-actual-relation-modules) exhibits infinite generation of the full three-dual intersection and formulates [a prime-index compatible-matrix criterion](../drafts/Yin_D_A0088.md#a-prime-cyclic-permutation-and-compatible-matrices) for cyclic permutations of three directions under bounded tuple stabilizers.
-  A new lift would also cover the torsion-free case.
-* For the opposite direction, pursue the section test on a kernel outside the proved tree criteria.
-  First rule out quotients with a torsion-free elementary amenable image of the kernel retaining the smaller finite-subgroup denominator, by [C639](../claims/Yin_C_A0639_v1.md#finite-extensions).
-  If all available quotients lose this information, test whether the supporting simple module extends from a projective complex group-ring class.
-* Keep the passage from algebraic to complex scalars in [S24](Yin_S_A0024.md#route) and [S27](Yin_S_A0027.md#mechanism) tied to the actual determinant-class hypotheses.
-
-## What the comparison of supports gives
-
-The [new route through S1](Yin_S_A0001.md#localization-at-many-free-subgroups) yields [surjectivity on projective classes](../claims/Yin_C_A0657_v1.md#rings-and-rank-denominators) without assuming preservation of the vertex classes.
-For bounded torsion one must still impose ordinary assembly in the general graph theorem to use the stated finite-subgroup induction.
-In all three [geometric cases](../claims/Yin_C_A0657_v1.md#geometric-consequences) assembly follows from C640, giving the center-valued assertion as well.
-The [independent review](../audits/reviews/Yin_R_A0607_v1.md#finding) checks exactly these alternatives.
-The three-tree case resolves the first test above when the stabilizers of pairs are uniformly bounded and finite.
-For a bound only on triples the vertex coefficient system can itself involve a product of two free groups.
-First test whether enough simple module information survives the passage from the complex numbers to these coefficient rings.
+The initial counterexample probe on 15 December 2026 tested all three lines of a quotient of order four via [C639](../claims/Yin_C_A0639_v1.md#a-two-tree-test-with-all-three-lines-lifting), and the geometric lifting proof of [C640](../claims/Yin_C_A0640_v1.md#finite-subgroup-induction) established the sharp denominator two while excluding a simultaneous homogeneous section ([R590](../audits/reviews/Yin_R_A0590_v1.md#finding), [R591](../audits/reviews/Yin_R_A0591_v1.md#finding)).
+The [localization route through S1](Yin_S_A0001.md#localization-at-many-free-subgroups) then yielded [surjectivity on projective classes](../claims/Yin_C_A0657_v1.md#rings-and-rank-denominators) without assuming preservation of the vertex classes, with ordinary assembly supplied in all three [geometric cases](../claims/Yin_C_A0657_v1.md#geometric-consequences) by [C640](../claims/Yin_C_A0640_v1.md#two-tree-assembly) ([R607](../audits/reviews/Yin_R_A0607_v1.md#finding)).
+That settles the three-tree lifting test whenever pairwise stabilizers are uniformly bounded and finite, whereas under a bound only on triple stabilizers the working [three-localization dual-relation-module draft](../drafts/Yin_D_A0088.md#duals-of-the-actual-relation-modules) exhibits infinite generation of the full three-dual intersection and formulates [a prime-index compatible-matrix criterion](../drafts/Yin_D_A0088.md#a-prime-cyclic-permutation-and-compatible-matrices) whose coefficient system over a product of two free groups remains open.
 
 ## The index of a stabilizer of classes
 
@@ -88,7 +69,6 @@ The [central idempotent argument](../claims/Yin_C_A0689_v1.md#the-central-idempo
 [R640](../audits/reviews/Yin_R_A0640_v1.md#finding) covers the projective and numerical differences.
 The [chain construction in S1](Yin_S_A0001.md#a-chain-fixed-up-to-commensurability) and the [localization question in S2](Yin_S_A0002.md#taking-more-than-two-successive-trees) leave at most an extra factor of three on a product of three locally finite trees with uniformly bounded finite tuple stabilizers.
 For a transitive cyclic action the remaining case requires equal 3-parts of the finite subgroup denominators on the class stabilizer and the overgroup.
-Test whether a cyclically permuted triple can produce a projective class outside \(I(G)\) surviving this index calculation.
 
 A separate consequence of [C694](../claims/Yin_C_A0694_v1.md#consequences-for-complete-deletion) under the tail test there is that every finite-denominator group in the selected class has equal actual division and regular closures.
 Its central projections come from the torsion subgroup of the elements with finite conjugacy class.
@@ -126,8 +106,7 @@ If these groups have a common denominator then there exists a finite product \(L
 \]
 The class and [the argument for iteration](Yin_S_A0047.md#mixed-products-and-changes-of-the-coefficient-group) concern graph products and extensions with free quotient, not arbitrary overgroups.
 Each initial group must itself have integral ranks, since a single rational rank with nontrivial reduced denominator would give unbounded denominators by external tensor powers, and an irrational rank already contradicts the hypothesis.
-Torsion may remain in \(Y\).
-Determine when one can use the empty list for \(L_0\) by testing the individual primitive classes over \(Y\).
+Torsion may remain in \(Y\), leaving open when the empty list suffices for \(L_0\) on individual primitive classes over \(Y\).
 
 ## Central cyclic kernels over a torsion-free group
 
@@ -135,15 +114,13 @@ The [line systems in S48](Yin_S_A0048.md#the-central-quotients) admit a test out
 If the quotient by the central cyclic group is torsion-free, every finite subgroup lies in that central group.
 For central order \(l\), the bound in A0005 then asks for the sum of the \(l\) twisted regular ranks to be integral.
 With complex coefficients one may multiply by an individual central character projection.
-Thus each twist must separately have integral ranks.
-Compare these twists with the ordinary group ring of the quotient before attempting any argument by passage to the limit over the orders.
+Thus each twist must separately have integral ranks, so the individual finite-order twists should be compared directly with the ordinary group ring of the quotient rather than passed to an order limit.
 
 ## Positive characteristic versus the complex rank lattice
 
 For [the one group and its finite central quotients in C757](../claims/Yin_C_A0757_v1.md#decision-reviewed-universal-center), the entire localized algebraic class group over a field of positive characteristic comes from the cyclic kernel.
 Even a nontrivial character summand with the unit as a free generator can have every negative multiple of that class represented by projectives.
-These group calculations cannot be substituted for an induction theorem on the actual complex regular closure.
-Test the latter at a fixed finite-order twist and compare it with the varying infinite cyclic parameter in [S48](Yin_S_A0048.md#the-central-quotients).
+These group calculations cannot be substituted for an induction theorem on the actual complex regular closure, where fixed finite-order twists contrast with the varying infinite cyclic parameter in [S48](Yin_S_A0048.md#the-central-quotients).
 
 ## The complex calculation on one determinant level
 
@@ -157,3 +134,10 @@ The [conical estimate of C766](../claims/Yin_C_A0766_v1.md#setting-and-conclusio
 It supplies no upper bound for rank at a particular finite-order character.
 A useful comparison would control in that character the same minors that have a nonzero leading term, or find a specific rank missing from the lattice.
 No group in this component calculation has been shown to violate the complex denominator.
+
+## Next step and decision conditions
+
+1. **Finite-order cyclic-character kernel dimensions on property-(T) central quotients.**
+   Compare complex kernel dimensions at nontrivial finite-order characters of the central cyclic kernel in [C757](../claims/Yin_C_A0757_v1.md#decision-reviewed-universal-center) and [C765](../claims/Yin_C_A0765_v1.md#one-determinant-level-with-the-compression) against the trivial-character conical leading ranks of [C766](../claims/Yin_C_A0766_v1.md#setting-and-conclusions), either controlling the same minors at a finite-order character or isolating a fractional rank denominator exceeding \(\ell(G)=l\).
+2. **Three-tree cyclic-permutation lifting and prime-power homogeneous sections.**
+   Test whether a cyclically permuted three-tree action with equal \(3\)-parts of \(\ell(G_{\mathcal F})\) and \(\ell(G)\) ([C689](../claims/Yin_C_A0689_v1.md#combining-different-chains), [D088](../drafts/Yin_D_A0088.md#a-prime-cyclic-permutation-and-compatible-matrices)) or a prime-power quotient outside elementary-amenable kernel quotients ([C639](../claims/Yin_C_A0639_v1.md#finite-extensions)) admits a homogeneous unit section or projective class outside \(I(G)\), keeping algebraic-to-complex scalar lifting in [S24](Yin_S_A0024.md#route) tied to actual determinant-class hypotheses.

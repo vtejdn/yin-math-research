@@ -8,72 +8,34 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Test the lower bound of zero on mixed direct products of groups satisfying it on all their own finite powers. |
-| [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Check whether the integral ranks on the same powers can also be retained under these products. |
-| [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#contract) | Distinguish recursively presentable witnesses, which embed into the fixed finitely presented torsion-free group, from quotients of a finite presentation. |
+| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Test the lower bound of zero on mixed direct products of groups satisfying it on all their own finite direct powers. |
+| [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Retain integral complex ranks across mixed direct products of finitely presented torsion-free nonsofic groups. |
+| [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#contract) | Upgrade recursively presentable torsion-free nonsofic witnesses (which embed into the universal group $V_*$) to explicit two-generator finite presentations with polynomial-time word algorithms. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | completed |
-| priority | Completed finitely presented versus recursively presentable torsion-free nonsofic separation with simultaneous determinant bounds and integer ranks (C590); direct-power and mixed-product permanence obligations continue in Yin_S_A0037. |
+| priority | none (completed finitely presented two-generator torsion-free nonsofic separation with simultaneous mixed-product $D^\infty$ and integer complex ranks via C590; general direct-product permanence continues in Yin_S_A0037) |
 
 ## Mechanism
 
-The [diagonal presentation in C559](../claims/Yin_C_A0559_v1.md#statement) of [S29](Yin_S_A0029.md#mechanism) has a word surviving in a torsion-free quotient with both bounds and killed by every sofic quotient.
-It does not specify a recursive presentation of the surviving quotient.
-Intersect the marked kernels of all solutions to the effectively closed tests, including solutions agreeing on a given finite pattern.
-Compactness gives an enumeration of this intersection.
-Determine whether the induced subgroup of a product retains the tests.
-
-The possible obstruction is already present in two groups.
-A failure detectable by a finite pattern involves only finitely many marked factors, and a first loss when adjoining one factor would give two groups satisfying the tests separately.
-Check whether this loss would force a large set of distinct pairs and whether it concerns determinant bounds, integral ranks or both.
-The comparison with [the fixed finitely presented group in C561](../claims/Yin_C_A0561_v1.md#the-two-universal-groups) should preserve the operators and ranks actually realized on a subgroup.
-An embedding into the universal group gives no assurance that every matrix over that group satisfies the same bounds.
+The [diagonal presentation C559](../claims/Yin_C_A0559_v1.md#statement) of [Yin_S_A0029](Yin_S_A0029.md#mechanism) produced a word surviving in a torsion-free quotient with both all-power bounds and killed by every sofic quotient, without supplying a recursive or finite presentation of that surviving quotient itself.
+Intersecting the marked kernels of all solutions to the effectively closed determinant and rank tests yields an enumerable kernel by compactness whenever finite subproducts preserve the tests, whereas any binary-product failure already appears on a pair of marked groups satisfying the tests separately (without being ruled out merely by embedding into the [universal finitely presented group of C561](../claims/Yin_C_A0561_v1.md#the-two-universal-groups)).
 
 ## A family with a common word algorithm
 
-The [intersection argument in C575](../claims/Yin_C_A0575_v1.md#statement) gives a recursively presented solution for the fixed test under a binary product hypothesis.
-In the absence of such a solution there is a Cantor set of markings on which all pairs of distinct points fail a fixed test after combining their markings.
-This alternative concerns the particular finite presentation used there.
-
-One can bypass the choice of a quotient by changing the presentation.
-The [new groups of C576](../claims/Yin_C_A0576_v1.md#the-group-and-its-marking) impose inequalities on the orders in finite components in place of exact coloring equations in the group.
-In the halting case the [finite actions of C577](../claims/Yin_C_A0577_v1.md#the-permutation-model) approximate the whole group.
-The [subgroup calculation of C578](../claims/Yin_C_A0578_v1.md#filtrations-at-the-new-incidences) gives the mixed rank assertion in that case, and the [padded positions of C579](../claims/Yin_C_A0579_v1.md#the-sparse-marking) give a polynomial word algorithm even when the preparations take arbitrarily long.
-
-The [simultaneous tests in C580](../claims/Yin_C_A0580_v1.md#testing-a-family-simultaneously) force both bounds on the selected family, including mixed products.
-In the resulting two-generator group, membership in the intersection of kernels of all maps to sofic groups is complete at the second existential level of the arithmetical hierarchy.
-The [embedding in a fixed finitely presented group](../claims/Yin_C_A0580_v1.md#complexity-of-detection-and-of-subgroup-soficity) preserves the test for soficity of subgroups.
-The embedding argument gives no extension of homomorphisms to a sofic target.
-Investigate whether the group itself can be made finitely presented while retaining the two bounds and the obstruction to soficity.
-The direct product question for arbitrary pairs also remains open.
+In [C575](../claims/Yin_C_A0575_v1.md#statement), intersecting solution kernels produces a recursively presented witness under binary-product permanence and otherwise isolates a Cantor set of pairwise incompatible markings on that specific presentation.
+Bypassing existential quotient selection, the [modified presentations of C576](../claims/Yin_C_A0576_v1.md#the-group-and-its-marking) replace exact group-level coloring equations by order inequalities on finite components: halting indices admit whole-group finite permutation approximations ([C577](../claims/Yin_C_A0577_v1.md#the-permutation-model)), mixed-product integral complex ranks follow from the incidence-filtration calculation ([C578](../claims/Yin_C_A0578_v1.md#filtrations-at-the-new-incidences)), and sparse padded markings yield a uniform polynomial-time word algorithm ([C579](../claims/Yin_C_A0579_v1.md#the-sparse-marking)).
+Applying simultaneous diagonal selection in [C580](../claims/Yin_C_A0580_v1.md#testing-a-family-simultaneously) enforces both all-power determinant bounds and mixed-product integral ranks on a recursively presented two-generator family whose [sofic-radical membership and subgroup-soficity problems](../claims/Yin_C_A0580_v1.md#complexity-of-detection-and-of-subgroup-soficity) are \(\Sigma^0_2\)-complete.
 
 ## A finitely presented replacement
 
-The old groups in C576 are [not finitely presented](../claims/Yin_C_A0586_v1.md#the-original-groups-cannot-be-finitely-presented).
-The [automorphisms in C585](../claims/Yin_C_A0585_v1.md#decision-reviewed-nielsen-action) allow a fixed finitely presented group to implement all the coloring tests.
-Instead of making all the sites commute, use only the cliques in the [finite presentation of C586](../claims/Yin_C_A0586_v1.md#a-finite-presentation).
-Its doubling letter moves the subgroups used in the test at the distinguished site.
-The [model in C588](../claims/Yin_C_A0588_v1.md#decision-reviewed-mixed-finite-graphs) treats finitely many of the translated letters at a time before adjoining the doubling letter.
-This gives the two implications needed for a new diagonal selection.
-The sparse positions of C579 suffice for two generators with a word algorithm, but a further finite presentation argument is needed to retain two generators here.
+Because the infinite-commutation groups of [C576](../claims/Yin_C_A0576_v1.md#the-group-and-its-marking) are [not finitely presented](../claims/Yin_C_A0586_v1.md#the-original-groups-cannot-be-finitely-presented), [C585](../claims/Yin_C_A0585_v1.md#decision-reviewed-nielsen-action) implements all coloring tests via Nielsen automorphisms of one fixed finitely presented group, and the [clique presentation of C586](../claims/Yin_C_A0586_v1.md#a-finite-presentation) replaces global site commutation by local cliques moved across a distinguished test site by a doubling letter.
+The [mixed finite-graph model C588](../claims/Yin_C_A0588_v1.md#decision-reviewed-mixed-finite-graphs) verifies halting soficity and mixed-product integral ranks on finitely many translated letters prior to adjoining the doubling letter, supplying both implications required for finitely presented diagonal selection.
 
 ## Finite presentations and the remaining product question
 
-The [repeated letters in C589](../claims/Yin_C_A0589_v1.md#decision-reviewed-two-generator-presentation) give a two-generator group by using finite cyclic coordinates, with surjective projections to pairs.
-The [family in C590](../claims/Yin_C_A0590_v1.md#decision-reviewed-finite-presentation-separation) has finite presentations and one polynomial word algorithm.
-The soficity test there uses the same word throughout the family, and every finite quotient kills that word.
-The selected mixed products retain both estimates.
-The determinant assertion even passes the prescribed tests on iterated cyclic wreath products.
-This solves the finite presentation objective of the preceding section, allowing a new group at the selection step.
-
-The subsequent direct-power determinant permanence, single-prime \(p\)-adic completed rational evaluation kernel, and finitary sofic-radical character tests ([C591 v2](../claims/Yin_C_A0591_v2.md#statement), [C602](../claims/Yin_C_A0602_v1.md#decision-reviewed-all-rational-relations), [C603](../claims/Yin_C_A0603_v1.md#decision-reviewed-computable-rank-gap), [C606](../claims/Yin_C_A0606_v1.md#decision-reviewed-sharp-completed-tests), [C612](../claims/Yin_C_A0612_v1.md#decision-reviewed-one-copy-lattices), [C615](../claims/Yin_C_A0615_v1.md#decision-reviewed-commutator-images), [C618](../claims/Yin_C_A0618_v1.md#decision-reviewed-finitary-traces), and [C619](../claims/Yin_C_A0619_v1.md#decision-reviewed-finitary-permutation-quotients)) are consolidated and continued in [Yin_S_A0037](Yin_S_A0037.md#route).
-
-## Reuse with a hyperlinearity requirement
-
-The [separate branch in S43](Yin_S_A0043.md#the-central-line) uses the selection argument of this completed route after changing the group so that a cover and its central quotient have suitable finite models.
-The new family supplies simultaneous determinant tests on hyperlinear groups with a central involution.
-The original selection and the asserted rank conclusions here are unchanged.
+Compressing generators through finite cyclic coordinates with pair-surjective projections in [C589](../claims/Yin_C_A0589_v1.md#decision-reviewed-two-generator-presentation), the [separation theorem C590](../claims/Yin_C_A0590_v1.md#decision-reviewed-finite-presentation-separation) constructs an explicit family of two-generator finite presentations sharing one polynomial-time word algorithm and one fixed nontrivial word killed in every finite quotient such that nonhalting members are torsion-free, nonsofic, and satisfy both complex strong Atiyah and \(D\) across all mixed direct products (and iterated cyclic wreath products for \(D\)), completing this route's deliverable.
+Unrestricted direct-product permanence (\(D(G_1)\wedge D(G_2)\stackrel{?}{\Longrightarrow}D(G_1\times G_2)\)), single-prime \(p\)-adic completed rational evaluations, and finitary sofic-radical character bounds ([C591 v2](../claims/Yin_C_A0591_v2.md#statement), [C602](../claims/Yin_C_A0602_v1.md#decision-reviewed-all-rational-relations), [C603](../claims/Yin_C_A0603_v1.md#decision-reviewed-computable-rank-gap), [C606](../claims/Yin_C_A0606_v1.md#decision-reviewed-sharp-completed-tests), [C612](../claims/Yin_C_A0612_v1.md#decision-reviewed-one-copy-lattices), [C615](../claims/Yin_C_A0615_v1.md#decision-reviewed-commutator-images), [C618](../claims/Yin_C_A0618_v1.md#decision-reviewed-finitary-traces), and [C619](../claims/Yin_C_A0619_v1.md#decision-reviewed-finitary-permutation-quotients)) continue in [Yin_S_A0037](Yin_S_A0037.md#route), while the hyperlinear central-involution and torsion-free hyperlinear adaptations ([C700](../claims/Yin_C_A0700_v1.md#decision-reviewed-torsion-free-hyperlinear-family), [C702](../claims/Yin_C_A0702_v1.md#decision-reviewed-integral-ranks)) are recorded in [Yin_S_A0043](Yin_S_A0043.md#the-central-line).

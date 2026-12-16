@@ -8,9 +8,9 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Compare regular expressions and rank limits supported on a subgroup. Distinguish expressions in the starting group from expressions in an amalgam of copies. |
-| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Construct a single divergent integral matrix from failure of descent to the rational function field, separately in the two classes. |
-| [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Identify the role of constant trace and the remaining obstruction to integrality when testing cyclic subgroups of a torsion-free group. |
+| [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Compare regular expressions and rank limits supported on abelian and locally virtually abelian subgroups in the original group versus multi-copy amalgams, extending the C733 and C737 determinant-class descent toward sign-free hypotheses. |
+| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Establish single-matrix determinant-class divergence from any failure of abelian-subgroup rational-function descent across all groups (C733) and torsion-free groups (C737). |
+| [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Test whether complex rank integrality or finite-dimensional unitary representations force rational abelian subgroup intersections without assuming universal determinant class (D132 and D133). |
 
 ## Route
 
@@ -24,35 +24,23 @@ author: Yin
 
 | Relation | Source | Scope |
 | --- | --- | --- |
-| predecessor | [Cyclic traces in S13](Yin_S_A0013.md#divergence-from-a-nonconstant-cyclic-trace) | On 15 December 2026 a single trace obstruction gave a harmonic lower bound for small singular counts. This branch tests elements that produce no such coefficient. |
+| predecessor | [Cyclic traces in S13](Yin_S_A0013.md#divergence-from-a-nonconstant-cyclic-trace) | Carries cyclic and abelian subgroup intersection descent for elements whose nonconstant Fourier coefficients vanish after the 15 December 2026 harmonic singular-count bound. |
 | feedback | [S39](Yin_S_A0039.md#absolute-phases-and-individual-divergence) | The orbit construction must retain enough positive singular mass to pay for the interval selection. |
 | feedback | [S25](Yin_S_A0025.md#trace-loss-for-layered-matrices) | Both the number of copies of an input and the trace of the corner in which it is evaluated count toward this comparison. |
 
 ## Question and criterion
 
-Let \(h\) have infinite order in a discrete group \(G\).
-Under individual determinant class throughout all groups, must every measurable function of \(h\) in the complex rank closure of \(\mathbb CG\) belong to \(\mathbb C(h)\)?
-Ask the same question for torsion-free groups under individual determinant class on that class.
-The [conclusions of C694](../claims/Yin_C_A0694_v1.md#consequences-for-complete-deletion) exclude all nonconstant characteristic functions, so the intersection is a field.
-The remaining functions are treated [below for the class of all groups](#descent-without-the-extra-interval-hypothesis).
-[C548](../claims/Yin_C_A0548_v1.md#statement) gives descent for certain actions with almost invariant vectors.
-Test the remaining groups without assuming those actions.
+Let \(h\) have infinite order in a discrete group \(G\), write \(U_H=L^0(\mathcal N(H))\) for the \(*\)-algebra of operators affiliated with \(\mathcal N(H)\) on any subgroup \(H\le G\), and let \(E_{\mathbb C}(G)\subseteq U_G\) denote the complex rank closure of the \(*\)-regular closure of \(\mathbb CG\).
+Under individual determinant class throughout all groups ([C733](../claims/Yin_C_A0733_v1.md#decision-reviewed-descent)), and under individual determinant class throughout torsion-free groups paired with failure of torsion-free strong Atiyah ([C737](../claims/Yin_C_A0737_v1.md#decision-reviewed-torsion-free-descent)), every element of \(E_{\mathbb C}(G)\cap U_{\langle h\rangle}\) (and more generally \(E_{\mathbb C}(G)\cap U_A\) for any torsion-free abelian \(A\le G\)) is now proved to lie in the rational function field \(\mathbb C(h)\) (respectively \(\operatorname{Frac}(\mathbb CA)\)), extending earlier almost-invariant-vector cases ([C548](../claims/Yin_C_A0548_v1.md#statement)) and nonconstant characteristic-function exclusions ([C694](../claims/Yin_C_A0694_v1.md#consequences-for-complete-deletion)).
+This conditional baseline simplifies abelian and locally virtually abelian edge intersections under universal determinant class, while two core difficulties survive unconditionally: first, universal individual determinant class itself remains open in A0006, and second, even complete rational descent on abelian subgroups does not by itself recover non-abelian kernel projections over the original group in A0003.
+The active question of this route is therefore whether rational descent \(R_{\mathbb C}(G)\cap U_A=\operatorname{Frac}(\mathbb CA)\) can be proved **without** universal determinant-class assumptions, under either complex rank integrality or sign-free unitary representation hypotheses ([D132](../drafts/Yin_D_A0132.md#the-coefficient-comparison-at-a-fixed-subgroup), [D133](../drafts/Yin_D_A0133.md#statement)).
 
-## Two steps
+## Mechanism of the conditional determinant-class baseline
 
-1. Obtain exact regular expressions after passage to an amalgam.
-   A positive gap for traces of nonzero projections over the subgroup intersection can be much weaker than a common denominator for the whole group.
-   Test whether it forces recovery by finitely many copies, including for subgroup expectations.
-   This would let repeated occurrences of a rank limit use the very same expression.
-2. On the cyclic orbit of length \(q\), multiplication by a function in the Fourier representation acts by its values at all \(q\)-th roots of one Haar variable.
-   Check exact independence of \(X^a f(X)^b\) on this grid.
-   For a nonrational function, the [comparison between periods](../claims/Yin_C_A0548_v1.md#passing-between-periods) supplies the case of two consecutive powers of \(f\) along a subsequence.
-   Short polynomial filters on the \(X\)-coordinate can give approximate relations without creating an exact kernel.
-   To go beyond a prescribed smoothness assumption one must retain a positive fraction of the singular values and bound every cost of evaluating larger powers and addressing their coefficient intervals.
-
-A proof for algebraic functions alone would leave the transcendental case.
-A construction under failure of torsion-free strong Atiyah must retain that hypothesis wherever it supplies a projection of trace one half.
-Even complete descent on the cyclic subgroup would leave open how to recover a kernel projection over the original group in the deletion problem.
+1. **Exact regular expressions in a multi-copy amalgam.**
+   A uniform positive trace gap \(\gamma>0\) for nonzero projections in \(E_{\mathbb C}(\Gamma_\infty)\cap U_H\) on the countable amalgam \(\Gamma_\infty\) of copies of \(G\) over \(H\) recovers exact subgroup-supported projections from rank approximants via three copies ([C699](../claims/Yin_C_A0699_v1.md#decision-reviewed-three-copies)), allowing high-degree polynomial tests to reuse a single fixed regular expression.
+2. **Grid independence and sparse period selection on cyclic orbits.**
+   On a cyclic orbit of length \(q\), multiplication in the Fourier representation acts at \(q\)-th roots of one Haar variable, where rectangular monomials \(X^a f(X)^b\) beyond [C548](../claims/Yin_C_A0548_v1.md#passing-between-periods) concentrate small singular values ([C706](../claims/Yin_C_A0706_v1.md#decision-reviewed-rectangular-monomials)) and pair with sparse character or two-tree carry selectors ([C732 v2](../claims/Yin_C_A0732_v2.md#decision-reviewed-sparse-sets), [C737](../claims/Yin_C_A0737_v1.md#decision-reviewed-torsion-free-descent)) to eliminate both algebraic and transcendental nonrational functions.
 
 ## Algebraic functions and local approximation
 
@@ -65,8 +53,7 @@ The [cost comparison](../claims/Yin_C_A0698_v1.md#cost-of-a-single-approximation
 For the rank closure over the algebraic numbers the same proof excludes nonrational functions agreeing locally on a set of positive measure with a holomorphic function.
 In the class allowing torsion a smooth function of the angle suffices.
 The analytic condition pays for the length of the list used to select positions.
-For an arbitrary measurable function the polynomial approximation may be too slow to pay that cost.
-Test larger rectangles of monomials with a growing degree in the function as well as in the circle coordinate.
+For an arbitrary measurable function the polynomial approximation may be too slow to pay that cost without rectangular monomials of growing degree in both the function and the circle coordinate.
 
 ## Exact expressions in an amalgam of three copies
 
@@ -94,8 +81,7 @@ For a fixed regular approximant with error at most a fixed \(\delta<1/2\), the s
 The length bound is uniform over the groups in the class.
 [R656](../audits/reviews/Yin_R_A0656_v1.md#finding) checks the strict threshold, the limit of one half in the class with torsion and the change of coefficients.
 One can test rational coefficients and actual expressions on finitely generated free abelian subgroups to decide the universal descent assertion.
-The unreviewed [fixed-subgroup amenable-quotient draft](../drafts/Yin_D_A0132.md#the-coefficient-comparison-at-a-fixed-subgroup) removes the extra circle variables in C705 (2) over the original torsion-free abelian subgroup \(A\) without increasing its rank.
-This leaves the issue of an exact transcendental function in a finite expression.
+The working [fixed-subgroup amenable-quotient draft](../drafts/Yin_D_A0132.md#the-coefficient-comparison-at-a-fixed-subgroup) removes the extra circle variables in C705 (2) over the original torsion-free abelian subgroup \(A\) without increasing its rank, leaving exact transcendental functions in a finite expression when determinant-class hypotheses are dropped.
 
 ## Concentration and the cost of the last row
 
@@ -106,17 +92,14 @@ The argument localizes to compact subsets on which the values of the function li
 For individual determinant class on all groups the [reviewed conditional implication](../audits/reviews/Yin_R_A0657_v1.md#finding) still requires the interval projection of (6)–(7) there.
 
 A different use of the small directions is to choose a single polynomial over a lattice in coefficient space.
-At a place where the degree in \(Y\) costs only linearly, one can take the degree in \(X\) much larger and require the other embeddings to have small coefficients as well.
-Test this first with the [height on one group](Yin_S_A0041.md#route).
-In returning to individual determinant class, the cost of the integer coefficients and the number of occurrences of labels in the last row must both be accounted for.
+At a place where the degree in \(Y\) costs only linearly, one can take the degree in \(X\) much larger and require the other embeddings to have small coefficients as well, as carried out under single-group \(D(G)\) via [heights](Yin_S_A0041.md#route), whereas under individual determinant class both the integer coefficient sizes and the number of label occurrences in the last row must be paid.
 
 ## A deduction with the integral determinant sign
 
 On a single group satisfying the integral determinant bound, [C710](../claims/Yin_C_A0710_v1.md#decision-reviewed-abelian-functions) gives rational functions for every actual regular expression over algebraic coefficients supported on a torsion-free abelian subgroup.
 The argument uses many small directions to select one polynomial with algebraic integer coefficients.
 It no longer has to realize the interval projection on the finite orbit.
-The [lattice estimates in S45](Yin_S_A0045.md#what-a-single-determinant-bound-gives) record what is needed to handle the coefficient sizes.
-For the approach here, test whether the same gain can be achieved with only a bounded number of terms in the last row, or whether the choice of a polynomial can itself be evaluated with a trace cost proportional only to its degree in the function.
+The [lattice estimates in S45](Yin_S_A0045.md#what-a-single-determinant-bound-gives) record how single-group \(D(G)\) handles coefficient sizes across arbitrary abelian subgroups ([C724](../claims/Yin_C_A0724_v1.md#decision-reviewed-arbitrary-torsion)).
 
 ## The value determined by the short words
 
@@ -129,9 +112,7 @@ If all the functions are rational, the rank gap gives a finite list of formulas 
 
 Testing on one fixed group and one fixed word matrix with a power varying in the group still requires every instance in [C709 (4)](../claims/Yin_C_A0709_v1.md#statement).
 An effective resolution does not follow from the coding.
-The finite formula conclusion is a more useful restriction for falsification.
-Seek a sequence with a **single** expression for which any list giving all the required quotients fails, allowing the recorded subgroup elements as arguments in each formula.
-Unbounded word lengths in an independently chosen basis alone would be insufficient.
+The finite formula conclusion was then proved unconditionally under the determinant-class hypotheses of [C733](../claims/Yin_C_A0733_v1.md#decision-reviewed-descent) and [C737](../claims/Yin_C_A0737_v1.md#decision-reviewed-torsion-free-descent), whereas refuting sign-free descent would require a single expression defeating every finite list of subgroup-argument formulas across quotients.
 
 ## From one equation to a rational function
 
@@ -179,5 +160,11 @@ That error is \(o(1/d)\) while the desired small singular values retain mass of 
 
 Consequently individual determinant class throughout torsion-free groups, together with failure of strong Atiyah there, yields the two field intersections on every abelian subgroup, the finite formula lists of C709 and equality of the complex filtrations at locally virtually abelian subgroups.
 The [independent review](../audits/reviews/Yin_R_A0688_v1.md#finding) also verifies the [graph consequences](Yin_S_A0002.md#torsion-free-graph-tests), where the failure hypothesis can be dropped.
-The unreviewed [adaptive bit-clock decision-tree bound](../drafts/Yin_D_A0145.md#an-obstruction-for-adaptive-observations-of-the-clock) explains why locally readable path labels on polylogarithmic-cycle bit permutations cannot substitute for this two-tree carry selector.
-For the field intersections themselves the next issue is whether an integral-rank hypothesis alone, or a sign-free representation hypothesis such as [a transcendental eigenvalue in a finite-dimensional unitary representation](../drafts/Yin_D_A0133.md#statement), lets one recover the subfield generated by the abelian subgroup in the actual division ring.
+The working [adaptive bit-clock decision-tree bound](../drafts/Yin_D_A0145.md#an-obstruction-for-adaptive-observations-of-the-clock) explains why locally readable path labels on polylogarithmic-cycle bit permutations cannot substitute for this two-tree carry selector.
+
+## Next step and decision conditions
+
+1. **Sign-free rational descent under rank integrality or unitary representations.**
+   With determinant-class descent settled across all groups ([C733](../claims/Yin_C_A0733_v1.md#decision-reviewed-descent)) and torsion-free groups ([C737](../claims/Yin_C_A0737_v1.md#decision-reviewed-torsion-free-descent)), audit and extend the fixed-subgroup amenable-quotient reduction of [D132](../drafts/Yin_D_A0132.md#the-coefficient-comparison-at-a-fixed-subgroup) and the finite-dimensional unitary transcendental-eigenvalue criterion of [D133](../drafts/Yin_D_A0133.md#statement) to test whether complex rank integrality or linear unitary representations recover \(R_{\mathbb C}(G)\cap U_A=\operatorname{Frac}(\mathbb CA)\) without any determinant-class hypothesis.
+2. **Continuation and pause gates.**
+   Continue if sign-free unitary or integral-rank hypotheses close Bass–Serre edge descent on new infinite-edge graphs in [S2](Yin_S_A0002.md#torsion-free-graph-tests); pause this subroute if removing determinant-class hypotheses reduces to the same global small-singular-value control already tracked in parent route [S13](Yin_S_A0013.md#route) and [S35](Yin_S_A0035.md#route).

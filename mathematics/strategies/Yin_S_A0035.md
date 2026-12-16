@@ -8,16 +8,16 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Establish microstate-free and order-free lower bounds and determinant-class criteria for omitted-zero logarithmic group-ring determinants by controlling the exact \(M_k(\mathbb C)\)-partial-trace free-Itô resolvent drift (C637) along left-multiplicative free unitary Brownian liberation paths from \(F_r\) to \(G\). |
+| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Establish microstate-free and order-free lower bounds and determinant-class criteria for omitted-zero logarithmic group-ring determinants by controlling the exact $M_k(\mathbb C)$-partial-trace free-Itô resolvent drift (C637) along left-multiplicative free unitary Brownian liberation paths from $F_r$ to $G$. |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Probe near-zero singular-value accumulation and rank-one right-commutator kernel defects on arbitrary torsion-free groups without finite-dimensional approximations or group orderings via free-Itô partial-trace resolvents and cross-corner two-sided pencil resolvents coupled to group comultiplication. |
-| [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#contract) | Apply microstate-free liberation drift and comultiplication resolvent bounds to finitely presented torsion-free groups admitting no nontrivial finite-dimensional linear representations and to the universal finitely presented torsion-free group \(U\). |
+| [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#contract) | Apply microstate-free liberation drift and comultiplication resolvent bounds to finitely presented torsion-free groups admitting no nontrivial finite-dimensional linear representations and to the universal finitely presented torsion-free group $U$. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Third-priority unconditional operator-analytic counterbalance for A0006, A0001, and A0004 (complementing the conditional determinant-class descent of S44 and C737); execute positive-time circle Hilbert-transform integration by parts (Voi99-U004) for t >= t_0 > 0 and short-time arithmetic boundary calibration on the proved five-term M_k(C) partial-trace free-Itô drift (C637). |
+| priority | Third-priority unconditional operator-analytic counterbalance for A0006, A0001, and A0004 (complementing the conditional determinant-class descent of S44 and C737); execute positive-time circle Hilbert-transform integration by parts (Voi99-U004) for $t \ge t_0 > 0$ and short-time arithmetic boundary calibration on the proved five-term $M_k(\mathbb C)$ partial-trace free-Itô drift (C637). |
 
 ## Current question and mechanism
 
@@ -25,7 +25,7 @@ Existing positive lower-bound mechanisms for \(\mathcal P_G(B)\) rely either on 
 
 1. **Degree-one integral companion linearization and exact five-term \(M_k(\mathbb C)\)-partial-trace free-Itô drift ([C637](../claims/Yin_C_A0637_v1.md#decision-reviewed-linearization-and-free-ito-drift)).**
    By [C637](../claims/Yin_C_A0637_v1.md#positive-generator-degree-one-integral-companion-linearization) displays (1)–(4), every square integral word matrix \(B_0\in M_{k_0}(\mathbb ZF_r)\) reduces to a positive-generator degree-one affine integral pencil \(B=A_0+\sum_{i=1}^r A_i x_i\in M_k(\mathbb ZF_r)\) (\(k\le k_0+2L(B_0)\|B_0\|_{\ell^1}\)) preserving \(\nu_G\) identically and shifting \(\mathcal P_G\) by at most an explicit group-independent constant.
-   Replacing the linear-phase arc path of [C635](../claims/Yin_C_A0635_v1.md#left-multiplicative-free-unitary-liberation-and-the-regularized-determinant-deficit) by freely independent unitary multiplicative free Brownian motions \(U_1(t),\ldots,U_r(t)\) ([Voi99-U002](../audits/literature/Voi99/Yin_U002.md#unitary-free-brownian-motion)) with \(\widetilde g_i(t)=U_i(t)\lambda_G(g_i)\), \(D_\varepsilon(t)=(B(t)^*B(t)+\varepsilon^2 I_k)^{-1}\), \(D_{*,\varepsilon}(t)=(B(t)B(t)^*+\varepsilon^2 I_k)^{-1}\), and \(E_k=\operatorname{id}_{M_k}\otimes\tau:M_k(\mathcal M)\rightarrow M_k(\mathbb C)\), [C637](../claims/Yin_C_A0637_v1.md#exact-partial-trace-free-it-resolvent-drift-along-free-unitary-brownian-liberation) display (7) proves that \(\Psi_\varepsilon(t)=\frac{1}{2}(\operatorname{Tr}_k\otimes\tau)\log(B(t)^*B(t)+\varepsilon^2 I_k)\in C^1([0,\infty))\) satisfies
+   Replacing the linear-phase arc path of [C635](../claims/Yin_C_A0635_v1.md#left-multiplicative-free-unitary-liberation-and-the-regularized-determinant-deficit) by freely independent unitary multiplicative free Brownian motions \(U_1(t),\ldots,U_r(t)\) ([Voi99-U002](../audits/literature/Voi99/Yin_U002.md#unitary-free-brownian-motion)) with \(\widetilde g_i(t)=U_i(t)\lambda_G(g_i)\), \(D_\varepsilon(t)=(B(t)^*B(t)+\varepsilon^2 I_k)^{-1}\), \(D_{*,\varepsilon}(t)=(B(t)B(t)^*+\varepsilon^2 I_k)^{-1}\), and \(E_k=\operatorname{id}_{M_k}\otimes\tau:M_k(\mathcal M)\rightarrow M_k(\mathbb C)\), [C637](../claims/Yin_C_A0637_v1.md#exact-partial-trace-free-itô-resolvent-drift-along-free-unitary-brownian-liberation) display (7) proves that \(\Psi_\varepsilon(t)=\frac{1}{2}(\operatorname{Tr}_k\otimes\tau)\log(B(t)^*B(t)+\varepsilon^2 I_k)\in C^1([0,\infty))\) satisfies
    \[
     \begin{aligned}
      \Psi_\varepsilon'(t)

@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Restrict fixed-expression rare-character and interval-ratio searches beyond fixed-right-factor cyclic sums (C764), semidirect products C_p^2 rtimes Gamma or block-Folner auxiliary systems (D114), and polylogarithmic-cycle adaptive bit-clock queries (D145) to non-solvable centralizer embeddings with nonamenable auxiliary intersections. |
+| priority | Restrict fixed-expression rare-character and interval-ratio searches beyond fixed-right-factor cyclic sums (C764), semidirect products $C_p^2 \rtimes \Gamma$ or block-Følner auxiliary systems (D114), and polylogarithmic-cycle adaptive bit-clock queries (D145) to non-solvable centralizer embeddings with nonamenable auxiliary intersections. |
 
 ## Feedback and lineage
 
@@ -25,7 +25,7 @@ author: Yin
 
 ## Current question
 
-For \(A=(C_p)^n\) and \(u=n/p\to0\) with \(u\log p\to\infty\), can one fixed rational regular expression on a varying discrete overgroup of \(A\) produce projections \(F\) satisfying
+For \(A=(C_p)^n\) and \(u=n/p\rightarrow 0\) with \(u\log p\rightarrow\infty\), can one fixed rational regular expression on a varying discrete overgroup of \(A\) produce projections \(F\) satisfying
 \[
              \theta=\tau(F\wedge Q_1)\ge c u,\qquad
              \tau(F)-\theta=o(u),
@@ -48,18 +48,10 @@ Even dense translations must pass a [local expansion test](../claims/Yin_C_A0649
 The [finite calibration](../claims/Yin_C_A0649_v1.md#a-calibration-and-the-remaining-question) shows why the two tests do not produce the projection.
 There is no established case satisfying the asymptotic hypotheses.
 
-## Next step and decision conditions
-
-Try a marked quotient acting on the characters with a fixed nonsofic kernel.
-In a given extension, compare the kernel equations at labels differing in precisely one character coordinate.
-A construction must give the lower estimate on the meet and the upper estimate off it on the same sequence.
-A negative test should bound the meet for dense data even when the marked limit is nonamenable, or show that the extra kernel can be removed from both estimates.
-Changing the number of terms in the expression with \(p\) would lose the conclusion.
-
 ## Short intervals of character ratios
 
 A second version works with \(A=C_p^2=\langle x,z\rangle\) and the event \(Q\) that \(z\ne1\) and \(x=z^i\) for \(0\le i<k\) on the character space.
-Set \(u=k/p\to0\) with \(u\log p\to\infty\).
+Set \(u=k/p\rightarrow 0\) with \(u\log p\rightarrow\infty\).
 By [C672](../claims/Yin_C_A0672_v1.md#decision-reviewed-character-intervals) it suffices to have
 \[
            \tau(F\wedge Q)\ge c u,\qquad \tau F\le C u
@@ -74,19 +66,14 @@ Their [proof on actions](../claims/Yin_C_A0674_v1.md#actions-on-sets) permits an
 These tests apply to arbitrary subsets of \(k\) slopes.
 The [independent review](../audits/reviews/Yin_R_A0625_v1.md#finding) includes the version with independent character coordinates.
 
-Try a presentation with \(A\) already in the commutator subgroup and with no small orbits detected by the quotient tests.
-Check whether the same labels yield a sharp change of dimension when the relation \(x=z^i\) crosses an endpoint.
-A family allowing a bounded number of extra intervals would still have to give the meet on the specified interval.
 No detector satisfying the two estimates has been obtained.
-The unreviewed [character-ratio kernel draft](../drafts/Yin_D_A0114.md#statement) rules out all semidirect products \(C_p^2\rtimes\Gamma\) for bounded-term direct kernels and blockwise Følner auxiliary systems (even with expanding external labels) and forces [a nullity jump on centralizers or their line quotients](../drafts/Yin_D_A0114.md#a-jump-on-centralizers-or-their-central-quotients) whenever concentration occurs over a fixed finite scalar alphabet.
-A separate test for computing many character values is to bound the trace cost of implementing a diagonal projection on a binary character space, using the determinant of its compression against a second basis.
+The working [character-ratio kernel draft](../drafts/Yin_D_A0114.md#statement) rules out all semidirect products \(C_p^2\rtimes\Gamma\) for bounded-term direct kernels and blockwise Følner auxiliary systems (even with expanding external labels) and forces [a nullity jump on centralizers or their line quotients](../drafts/Yin_D_A0114.md#a-jump-on-centralizers-or-their-central-quotients) whenever concentration occurs over a fixed finite scalar alphabet.
 
 ## Binary coordinates and arbitrary abelian groups of prime power order
 
 On 15 December 2026 [C682](../claims/Yin_C_A0682_v1.md#decision-reviewed-character-loss) and its [review](../audits/reviews/Yin_R_A0633_v1.md#finding) gave an optimal loss for one comparison between coordinate subspaces in a finite Fourier matrix.
-For a product of cyclic groups of orders \(p^{m_i}\) it is comparable, after division by the group order and averaging over the primitive central characters, to
-\(\sqrt{\sum_i m_i^2}\log p\).
-The ordering of the rows and columns uses the [cyclic elementary divisors](../literature/pdf/KW01--author.pdf#page=21).
+For a product of cyclic groups of orders \(p^{m_i}\) it is comparable, after division by the group order and averaging over the primitive central characters, to \(\sqrt{\sum_i m_i^2}\log p\).
+The ordering of the rows and columns uses the [cyclic elementary divisors audited in KW01](../audits/literature/KW01/readme.md#yin).
 The calculation at a prescribed rank allows rectangular submatrices with nontrivial kernel.
 
 For \(d\) bits the useful projection on the negative central summand selects strings with strictly fewer than half their bits set.
@@ -96,10 +83,8 @@ Either such an approximation or an exact list of free labels as in (5) there wou
 A single cyclic coordinate of order \(2^d\) instead needs \(\delta d\) unbounded in the exact version.
 These conditions are necessary limits on any attempt to implement the [lists in S25](Yin_S_A0025.md#trace-loss-for-layered-matrices) under universal determinant class.
 
-Test whether the binary weight comparison can be evaluated more cheaply than a list of independent output labels.
-In using an auxiliary group, check both the error in rank and the trace of the auxiliary projection before taking the product.
-The cost of realizing such a projection in a rational expression is unresolved.
-In the same working draft, [affine-subspace Fourier estimates](../drafts/Yin_D_A0114.md#the-binary-majority-projection) exclude fixed rational expressions with small Følner quotients modulo an abelian normal subgroup on the binary majority projection, and [blockwise grid-support bounds on prime-power abelian groups](../drafts/Yin_D_A0114.md#exact-graphs-on-all-the-prime-power-groups) require an auxiliary block subgroup \(H_j\) and input translate meeting \(A\) in at least \(c\sqrt D\) elements.
+The cost of realizing such a binary-weight projection in a fixed rational expression remains unresolved.
+In the working draft [D114](../drafts/Yin_D_A0114.md#the-binary-majority-projection), affine-subspace Fourier estimates exclude fixed rational expressions with small Følner quotients modulo an abelian normal subgroup on the binary majority projection, and [blockwise grid-support bounds on prime-power abelian groups](../drafts/Yin_D_A0114.md#exact-graphs-on-all-the-prime-power-groups) require an auxiliary block subgroup \(H_j\) and input translate meeting \(A\) in at least \(c\sqrt D\) elements.
 
 ## Absolute phases and individual divergence
 
@@ -123,8 +108,7 @@ For periods \(q\), a length \(n\) and a number \(d\) of powers as in [C706 (1)](
 The allowable rank loss of the selecting expression is a sufficiently small fixed multiple of \(1/d\).
 The criterion uses an orbit of projections under a group element.
 It does not require the positions to be eigenspaces of another group element.
-This distinction matters because on a cyclic group of characters a proposed selection can itself force large logarithmic loss.
-At the original interval of ratios, first ask which kernel systems can place an excessive fraction of their trace on the interval even before imposing that the matrix coefficients be algebraic.
+This distinction matters because on a cyclic group of characters a proposed selection can itself force large logarithmic loss, making it natural to ask first which non-algebraic kernel systems can concentrate trace on an interval.
 
 ## An obstruction from the marked limit of the expression
 
@@ -159,8 +143,7 @@ To normalize it by the trace of the interval itself one needs positive mass unif
 This suffices for the [rationality question in S44](Yin_S_A0044.md#descent-without-the-extra-interval-hypothesis).
 It leaves the original ratio test of C672 open.
 A polynomial saving in the size of a character space is too expensive for that test, where the desired relative mass times the logarithm of the prime must diverge.
-For a direct counterexample to determinant class, look for a pair of operations with greater logarithmic loss on the sparse part or a construction that permits a much denser selection.
-In infinite-order cyclic directions [C764](../claims/Yin_C_A0764_v1.md#decision-reviewed-cyclic-functions) also rules out unbounded trace compression from bounded linear combinations with fixed affiliated right factors, while the unreviewed [torsion-free half-projection selection draft](../drafts/Yin_D_A0145.md#what-survives-in-the-torsion-free-construction) pairs direct graphical-\(C(6)\) selection on free orbits with [adaptive decision-tree and fixed-bit obstructions](../drafts/Yin_D_A0145.md#an-obstruction-for-adaptive-observations-of-the-clock) on bit-permutation clocks.
+In infinite-order cyclic directions [C764](../claims/Yin_C_A0764_v1.md#decision-reviewed-cyclic-functions) also rules out unbounded trace compression from bounded linear combinations with fixed affiliated right factors, while the working [torsion-free half-projection selection draft](../drafts/Yin_D_A0145.md#what-survives-in-the-torsion-free-construction) pairs direct graphical-\(C(6)\) selection on free orbits with [adaptive decision-tree and fixed-bit obstructions](../drafts/Yin_D_A0145.md#an-obstruction-for-adaptive-observations-of-the-clock) on bit-permutation clocks.
 
 ## Selecting the position through commutation
 
@@ -169,3 +152,10 @@ Only one iterate of a fixed initial event has to fail to commute with the acting
 The other iterates are allowed in the input, since [their total output rank](Yin_S_A0044.md#torsion-free-descent-by-keeping-a-single-iterate) can be bounded after multiplying the rows.
 For the ratio test of C672 the corresponding question is whether unwanted terms can all be forced into ranges of dimension small compared to the mass times the logarithmic gain.
 The exact expression for a sparse set of binary characters and this estimate have different hypotheses.
+
+## Next step and decision conditions
+
+1. **Non-solvable centralizer embeddings for the character-ratio interval test.**
+   Because [C732 v2](../claims/Yin_C_A0732_v2.md#decision-reviewed-sparse-sets) and [C737](../claims/Yin_C_A0737_v1.md#decision-reviewed-torsion-free-descent) already discharged the sparse-selection inputs needed for determinant-class descent in [S44](Yin_S_A0044.md#descent-without-the-extra-interval-hypothesis), restrict direct counterexample searches for [C649](../claims/Yin_C_A0649_v1.md#statement) and [C672](../claims/Yin_C_A0672_v1.md#statement) to non-split overgroups where \(A=C_p^2\le [G,G]\) embeds with non-solvable centralizer quotients and nonamenable auxiliary block intersections escaping [D114](../drafts/Yin_D_A0114.md#statement).
+2. **Torsion-free phase concentration beyond fixed right factors and polylogarithmic clocks.**
+   For torsion-free divergence ([C694](../claims/Yin_C_A0694_v1.md#statement)), either construct a non-amenable marked-limit coordinate image overcoming both the fixed-right-factor cyclic bound of [C764](../claims/Yin_C_A0764_v1.md#decision-reviewed-cyclic-functions) and the adaptive bit-clock obstruction of [D145](../drafts/Yin_D_A0145.md#an-obstruction-for-adaptive-observations-of-the-clock), or prove an upper bound on dense meet concentration across arbitrary nonamenable marked limits and pause this route.
