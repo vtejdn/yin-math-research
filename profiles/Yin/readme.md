@@ -21,7 +21,7 @@ Source: the author's [English homepage](https://www.yin-sheng.xyz/) and [Chinese
 ## Personal Policies
 
 - [Execution default](execution.md): account weekly exhaustion; existing E authority and stopped periods remain binding.
-- [Research discussions](communication/readme.md) on assessing progress on the Atiyah conjectures and keeping pre-resolution writing to standalone notes.
+- [Research discussions](communication/readme.md) on assessing progress on the Atiyah conjectures, keeping pre-resolution writing to standalone notes, and keeping open-ended exploratory Task completion criteria free of one-sided conjectured outcomes.
 - [Author-wide writing](writing/readme.md): actual personal choices, models and algebra conventions.
 - [Terminology and notation](terminology.md): Yin's mathematical names and symbols, with their field and writing scope.
 - [Free-probability writing](writing/free_probability.md): applicable audience and community references.

@@ -10,3 +10,8 @@ If the original difficulty survives the reduction, describe its precise scope wi
 
 Do not evaluate, recommend or plan paper writing unless Yin explicitly asks about manuscript preparation.
 Until a research problem is completely resolved, write only standalone notes rather than full papers.
+
+## Completion criteria for open-ended exploratory Tasks
+
+Do not set a conjectured or guessed one-sided outcome as the completion criterion of an open-ended exploratory Task.
+Frame completion criteria symmetrically around resolving the mathematical question, such as proving or refuting a proposed assertion, constructing a desired object or proving an impossibility theorem within a stated admissibility class, or classifying the feasible and obstructed regimes.
