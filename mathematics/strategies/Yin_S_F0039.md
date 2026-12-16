@@ -33,8 +33,13 @@ For almost-sure weak convergence the [general comparison](../claims/Yin_C_F0510_
 Only variation with the level matters.
 The [independent additive theorem](../claims/Yin_C_F0475_v1.md#transfer) includes scalar linear forms with general diagonals.
 The [signed product theorem](../claims/Yin_C_F0513_v1.md#statement) uses pairing on the exact skew branch.
-For the remaining blocks, first test whether a rank-one coefficient allows simultaneous recovery of two columns from marked differences, then whether ordered changes at two sites recover an isolated first direction up to a phase obstruction.
-The [projection example](../ledger/Yin_L_F0080_v15.md) suggests keeping independence in this last step.
+For a rank-one coefficient the [full recovery estimate](../claims/Yin_C_F0524_v1.md#statement) reduces the missing bound to \((\ell_1-2\ell_2)^+\).
+The [phase alternative](../claims/Yin_C_F0525_v1.md#statement) then puts both first directions in small spaces to half the required exponent unless their first channels align and the input approaches a skew transpose relation.
+Hence [positive minimum energy](../claims/Yin_C_F0526_v1.md#statement) suffices even for arbitrarily sparse real input satisfying (L-off).
+The [coefficient test](../claims/Yin_C_F0527_v1.md#test) addresses blocks missing the chosen letters, including a scalar polynomial \(A(y)+B(y)xC(y)\).
+For low energy test [the aligned equations](../ledger/Yin_L_F0080_v17.md#compression) after eliminating the common color.
+For higher ranks, first check whether [eliminating the local inverse terms](../ledger/Yin_L_F0080_v16.md#elimination) recovers a homogeneous direction at the full exponent.
+The [projection example](../ledger/Yin_L_F0080_v15.md) shows the importance of the independence hypotheses.
 
 The [single-edge derivative](../claims/Yin_C_F0514_v1.md#statement) and [sparse direction test](../claims/Yin_C_F0515_v1.md#statement) give the [almost-sure rational limit](../claims/Yin_C_F0517_v1.md#statement) at sublinear logarithmic scale.
 They permit some discrete laws but do not cover arbitrary atoms.

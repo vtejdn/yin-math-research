@@ -1169,6 +1169,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0523](Yin_R_F0523_v1.md#finding) | Logarithmic offsets and root moments for prescribed determinants | [v1](Yin_R_F0523_v1.md) |
 | [Yin_R_F0524](Yin_R_F0524_v1.md#finding) | Determinant growth under a change at one site | [v1](Yin_R_F0524_v1.md) |
 | [Yin_R_F0525](Yin_R_F0525_v1.md#finding) | Diagonal tests for ordinary logarithmic potentials | [v1](Yin_R_F0525_v1.md) |
+| [Yin_R_F0526](Yin_R_F0526_v1.md#finding) | Spread directions and simultaneous recovery of every coordinate | [v1](Yin_R_F0526_v1.md) |
+| [Yin_R_F0527](Yin_R_F0527_v1.md#finding) | Ordered alternatives and observations through one scalar channel | [v1](Yin_R_F0527_v1.md) |
+| [Yin_R_F0528](Yin_R_F0528_v1.md#finding) | Full recovery from the second singular index at rank one | [v1](Yin_R_F0528_v1.md) |
+| [Yin_R_F0529](Yin_R_F0529_v1.md#finding) | Isolated first loss and the phase alternative | [v1](Yin_R_F0529_v1.md) |
+| [Yin_R_F0530](Yin_R_F0530_v1.md#finding) | Positive rank-one energy and almost-sure Brown convergence | [v1](Yin_R_F0530_v1.md) |
+| [Yin_R_F0531](Yin_R_F0531_v1.md#finding) | One marked letter in a polynomial or rational expression | [v1](Yin_R_F0531_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
