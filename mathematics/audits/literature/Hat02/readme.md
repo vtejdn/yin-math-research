@@ -3,6 +3,8 @@
 ## Unaudited discovery overview
 
 The [author's book page](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html) identifies the 2002 Cambridge edition and multiple electronic copies.
+The [preface](../../../literature/pdf/Hat02--author-electronic.pdf#page=6) explains the use of cell complexes and geometric constructions.
+After homotopy and cell attachments the chapters treat fundamental groups and coverings, homology through chains and excision, cohomology and duality, and higher homotopy groups including fibrations and obstruction theory.
 The [contents](../../../literature/contents/Hat02--author-electronic.md) and page references here follow the existing electronic copy in the shared collection.
 No assertion is made that this particular copy includes the latest corrections.
 

@@ -105,3 +105,11 @@ The controlled sign and the integral congruences do not supply a nonintegral com
 For a single direct factor \(G\) in place of its countably many copies, seek a hypothesis implying that the finite list in C749 can be empty, or an example requiring at least one entry.
 For the modular question, compare the kernel of the map on projective classes with the image of the right-invertible matrices before requiring any predetermined list of generators.
 The original decision on the stable finiteness of the mixed products remains in [S46](Yin_S_A0046.md#decision-conditions).
+
+## Keeping a central element during the two embeddings
+
+It suffices in [C757 (5)](../claims/Yin_C_A0757_v1.md#keeping-the-center-through-both-hnn-extensions) to enlarge the edge group by the central cyclic subgroup.
+The matrix stability theorem applies to the quotient by that subgroup after each step.
+Taking the unmodified HNN quotient on this bottom group leaves its assembly hypothesis intact.
+This is why the two steps can be iterated in a single presentation even though the relations are being imposed at infinitely many different primes.
+The character comparison in [S48](Yin_S_A0048.md#a-common-word-and-the-product-question) retains the distinction between that quotient and all the finite cyclic extensions of it.

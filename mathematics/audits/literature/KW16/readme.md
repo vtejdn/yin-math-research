@@ -13,3 +13,5 @@ Use comparison at curvature one only for triangles of perimeter less than \(2\pi
 The graph test also follows directly from [McCammond's statement](../../../literature/pdf/McC09--author.pdf#page=6).
 The implication for a proper cocompact isometric action in Lemma 3.9 is used only at curvature \(-1\).
 No result about existence of acute triangulations enters that argument.
+
+[The focused source check](Yin_U001.md#kw16-u001) records the positive curvature convention needed for the angular graph criterion.

@@ -487,5 +487,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Vir14 unaudited discovery overview](Vir14/readme.md#unaudited-discovery-overview) | Withdrawal and the claimed crossed-product permanence contrasted with the amenable case. |
 | [JOR18 unaudited discovery overview](JOR18/readme.md#unaudited-discovery-overview) | The withdrawal notice and limits on using relative soficity as a permanence argument. |
 | [McC09 unaudited discovery overview](McC09/readme.md#unaudited-discovery-overview) | Cartan–Hadamard and Gromov's link condition at curvature bound minus one. |
-| [KW16 unaudited discovery overview](KW16/readme.md#unaudited-discovery-overview) | Spherical link and hyperbolic group tests, with the positive curvature convention specified. |
+| [KW16/Yin_U001](KW16/Yin_U001.md#kw16-u001) and [KW16 unaudited discovery overview](KW16/readme.md#unaudited-discovery-overview) | Spherical link and hyperbolic group tests, with the positive curvature convention specified. |
 | [NR97 unaudited discovery overview](NR97/readme.md#unaudited-discovery-overview) | Bounded cocycles on hyperbolic bases with a central infinite cyclic kernel. |
+| [Cro05 unaudited discovery overview](Cro05/readme.md#unaudited-discovery-overview) | Faithful field actions and the simplicity criterion for a skew group ring. |
+| [Voi21/Yin_U001](Voi21/Yin_U001.md#voi21-u001) and [Voi21 unaudited discovery overview](Voi21/readme.md#unaudited-discovery-overview) | Elementary generation of special linear groups over Euclidean domains in Chapter 28. |
+| [Oza04 unaudited discovery overview](Oza04/readme.md#unaudited-discovery-overview) | Proposition 7.1 for countable groups, recovery of the regular trace and the distinction between local titles. |
+| [Pes08 unaudited discovery overview](Pes08/readme.md#unaudited-discovery-overview) | The countable group hypothesis and the tracial embedding formulation in Theorem 8.5. |
+| [Rad08 unaudited discovery overview](Rad08/readme.md#unaudited-discovery-overview) | The conjugacy class assumption in Proposition 2.5 and its role in the hyperlinear equivalence. |
+| [BSVX21 unaudited discovery overview](BSVX21/readme.md#unaudited-discovery-overview) | The Jacobian condition and degree product for isolated zeroes of a square system. |
+| [BW23 unaudited discovery overview](BW23/readme.md#unaudited-discovery-overview) | The real-coefficient link threshold and the qualification for disconnected links. |
+| [CLL14/Yin_U001](CLL14/Yin_U001.md#cll14-u001) and [CLL14 unaudited discovery overview](CLL14/readme.md#unaudited-discovery-overview) | The nonconstant incidence norm for the three-coordinate geometry and the zero multiplicity convention. |

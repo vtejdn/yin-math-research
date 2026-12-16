@@ -253,3 +253,11 @@ Do not promote it to a normal subgroup of the ambient group.
 Test the recursion on a minimal support with at least five terms, including supports that generate groups with no abelian normal subgroup.
 On the product side, [S48](Yin_S_A0048.md#the-central-quotients) tests whether the separate quotient maps can each have an image satisfying \(D\) while retaining the whole obstruction on taking the diagonal map.
 A single quotient satisfying \(D\) need not supply the same modular rank on the shared relations as a second quotient.
+
+## A quotient that loses the entire obstruction
+
+For the common element in [C757](../claims/Yin_C_A0757_v1.md#decision-reviewed-universal-center) the two-term bound of C752 works at a single prime and on a single copy.
+Every image satisfying \(D\) must kill that element, even if the image is not known to be sofic.
+Hence a diagonal image into two such groups cannot retain this construction.
+To use the direct-product test one would have to split the support before the common identification, or realize the rank loss on a longer polynomial vanishing under both projections individually.
+The [central test in S48](Yin_S_A0048.md#a-common-word-and-the-product-question) keeps the former question separate from the hyperlinear one.

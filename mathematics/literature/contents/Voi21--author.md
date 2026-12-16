@@ -1,0 +1,375 @@
+# John Voight, Quaternion Algebras
+
+This is the contents list of the author’s version 1.0.7u dated 5 August 2026 of Graduate Texts in Mathematics 288.
+It follows [PDF pages 11–20](../pdf/Voi21--author.pdf#page=11), printed pp. ix–xviii, with the original destination page numbers, part and chapter order, and topic markers.
+Page labels refer to this electronic version.
+The [edition note](../pdf/Voi21--author.pdf#page=3) distinguishes it from the print edition.
+Spacing, leaders and layout are normalized, and mathematical symbols in titles follow the extracted text.
+Chapter 28 starts at printed p. 465, PDF p. 485.
+
+- Contents, p. ix
+- 1 Introduction, p. 1
+  - 1.1 Hamilton’s quaternions, p. 1
+  - 1.2 Algebra after the quaternions, p. 7
+  - 1.3 Quadratic forms and arithmetic, p. 10
+  - 1.4 Modular forms and geometry, p. 11
+  - 1.5 Conclusion, p. 15
+  - Exercises, p. 16
+- I Algebra, p. 19
+  - 2 Beginnings, p. 21
+    - 2.1 ⊲ Conventions, p. 21
+    - 2.2 ⊲ Quaternion algebras, p. 22
+    - 2.3 ⊲ Matrix representations, p. 24
+    - 2.4 ⊲ Rotations, p. 26
+    - Exercises, p. 30
+  - 3 Involutions, p. 35
+    - 3.1 ⊲ Conjugation, p. 35
+    - 3.2 Involutions, p. 36
+    - 3.3 Reduced trace and reduced norm, p. 38
+    - 3.4 Uniqueness and degree, p. 39
+    - 3.5 Quaternion algebras, p. 40
+    - Exercises, p. 43
+  - 4 Quadratic forms, p. 47
+    - 4.1 ⊲ Reduced norm as quadratic form, p. 47
+    - 4.2 Basic definitions, p. 48
+    - 4.3 Discriminants, nondegeneracy, p. 52
+    - 4.4 Nondegenerate standard involutions, p. 54
+    - 4.5 Special orthogonal groups, p. 55
+    - Exercises, p. 59
+  - 5 Ternary quadratic forms, p. 63
+    - 5.1 ⊲ Reduced norm as quadratic form, p. 63
+    - 5.2 Isomorphism classes of quaternion algebras, p. 64
+    - 5.3 Clifford algebras, p. 67
+    - 5.4 Splitting, p. 71
+    - 5.5 Conics, embeddings, p. 74
+    - 5.6 Orientations, p. 75
+    - Exercises, p. 79
+  - 6 Characteristic 2, p. 83
+    - 6.1 Separability, p. 83
+    - 6.2 Quaternion algebras, p. 84
+    - 6.3 ∗ Quadratic forms, p. 85
+    - 6.4 ∗ Characterizing quaternion algebras, p. 87
+    - Exercises, p. 91
+  - 7 Simple algebras, p. 93
+    - 7.1 ⊲ Motivation and summary, p. 93
+    - 7.2 Simple modules, p. 95
+    - 7.3 Wedderburn–Artin, p. 98
+    - 7.4 Jacobson radical, p. 101
+    - 7.5 Central simple algebras, p. 103
+    - 7.6 Quaternion algebras, p. 105
+    - 7.7 The Skolem–Noether theorem, p. 107
+    - 7.8 Reduced trace and norm, universality, p. 110
+    - 7.9 Separable algebras, p. 113
+    - Exercises, p. 115
+  - 8 Simple algebras and involutions, p. 121
+    - 8.1 ⊲ The Brauer group and involutions, p. 121
+    - 8.2 Biquaternion algebras, p. 122
+    - 8.3 Brauer group, p. 125
+    - 8.4 Positive involutions, p. 126
+    - 8.5 ∗ Endomorphism algebras of abelian varieties, p. 129
+    - Exercises, p. 131
+- II Arithmetic, p. 133
+  - 9 Lattices and integral quadratic forms, p. 135
+    - 9.1 ⊲ Integral structures, p. 135
+    - 9.2 Bits of commutative algebra, p. 136
+    - 9.3 Lattices, p. 137
+    - 9.4 Localizations, p. 139
+    - 9.5 Completions, p. 142
+    - 9.6 Index, p. 143
+    - 9.7 Quadratic forms, p. 144
+    - 9.8 Normalized form, p. 147
+    - Exercises, p. 148
+  - 10 Orders, p. 151
+    - 10.1 ⊲ Lattices with multiplication, p. 151
+    - 10.2 Orders, p. 152
+    - 10.3 Integrality, p. 154
+    - 10.4 Maximal orders, p. 155
+    - 10.5 Orders in a matrix ring, p. 156
+    - Exercises, p. 157
+  - 11 The Hurwitz order, p. 159
+    - 11.1 ⊲ The Hurwitz order, p. 159
+    - 11.2 ⊲ Hurwitz units, p. 160
+    - 11.3 ⊲ Euclidean algorithm, p. 163
+    - 11.4 ⊲ Unique factorization, p. 164
+    - 11.5 Finite quaternionic unit groups, p. 166
+    - Exercises, p. 170
+  - 12 Ternary quadratic forms over local fields, p. 175
+    - 12.1 ⊲ The p-adic numbers and local quaternion algebras, p. 175
+    - 12.2 Local fields, p. 178
+    - 12.3 Classification via quadratic forms, p. 183
+    - 12.4 Hilbert symbol, p. 187
+    - Exercises, p. 190
+  - 13 Quaternion algebras over local fields, p. 195
+    - 13.1 Extending the valuation, p. 195
+    - 13.2 Valuations, p. 196
+    - 13.3 Classification via extensions of valuations, p. 199
+    - 13.4 Consequences, p. 202
+    - 13.5 Some topology, p. 204
+    - Exercises, p. 206
+  - 14 Quaternion algebras over global fields, p. 209
+    - 14.1 ⊲ Ramification, p. 209
+    - 14.2 ⊲ Hilbert reciprocity over the rationals, p. 211
+    - 14.3 ⊲ Hasse–Minkowski theorem over the rationals, p. 215
+    - 14.4 Global fields, p. 218
+    - 14.5 Ramification and discriminant, p. 221
+    - 14.6 Quaternion algebras over global fields, p. 223
+    - 14.7 Theorems on norms, p. 225
+    - Exercises, p. 227
+  - 15 Discriminants, p. 233
+    - 15.1 ⊲ Discriminantal notions, p. 233
+    - 15.2 Discriminant, p. 234
+    - 15.3 Quadratic forms, p. 237
+    - 15.4 Reduced discriminant, p. 238
+    - 15.5 Maximal orders and discriminants, p. 240
+    - 15.6 Duality, p. 241
+    - Exercises, p. 245
+  - 16 Quaternion ideals and invertibility, p. 249
+    - 16.1 ⊲ Quaternion ideals, p. 249
+    - 16.2 Locally principal, compatible lattices, p. 251
+    - 16.3 Reduced norms, p. 253
+    - 16.4 Algebra and absolute norm, p. 255
+    - 16.5 Invertible lattices, p. 257
+    - 16.6 Invertibility with a standard involution, p. 260
+    - 16.7 One-sided invertibility, p. 263
+    - 16.8 Invertibility and the codifferent, p. 265
+    - Exercises, p. 266
+  - 17 Classes of quaternion ideals, p. 269
+    - 17.1 ⊲ Ideal classes, p. 269
+    - 17.2 Matrix ring, p. 271
+    - 17.3 Classes of lattices, p. 272
+    - 17.4 Types of orders, p. 273
+    - 17.5 ⊲ Finiteness of the class set: over the integers, p. 276
+    - 17.6 ⊲ Example, p. 277
+    - 17.7 Finiteness of the class set: over number rings, p. 279
+    - 17.8 Eichler’s theorem, p. 283
+    - Exercises, p. 285
+  - 18 Picard group, p. 289
+    - 18.1 ⊲ Noncommutative Dedekind domains, p. 289
+    - 18.2 Prime ideals, p. 291
+    - 18.3 Invertibility, p. 292
+    - 18.4 Picard group, p. 295
+    - 18.5 Classes of two-sided ideals, p. 297
+    - Exercises, p. 299
+  - 19 Brandt groupoids, p. 301
+    - 19.1 ⊲ Composition laws and ideal multiplication, p. 301
+    - 19.2 Example, p. 304
+    - 19.3 Groupoid structure, p. 305
+    - 19.4 Brandt groupoid, p. 307
+    - 19.5 Brandt class groupoid, p. 308
+    - 19.6 Quadratic forms, p. 310
+    - Exercises, p. 312
+  - 20 Integral representation theory, p. 315
+    - 20.1 ⊲ Projectivity, invertibility, and representation theory, p. 315
+    - 20.2 Projective modules, p. 317
+    - 20.3 Projective modules and invertible lattices, p. 318
+    - 20.4 Jacobson radical, p. 320
+    - 20.5 Local Jacobson radical, p. 322
+    - 20.6 Integral representation theory, p. 323
+    - 20.7 ∗ Stable class group and cancellation, p. 325
+    - Exercises, p. 330
+  - 21 Hereditary and extremal orders, p. 333
+    - 21.1 ⊲ Hereditary and extremal orders, p. 333
+    - 21.2 Extremal orders, p. 334
+    - 21.3 ∗ Explicit description of extremal orders, p. 336
+    - 21.4 Hereditary orders, p. 338
+    - 21.5 ∗ Classification of local hereditary orders, p. 340
+    - Exercises, p. 341
+  - 22 Ternary quadratic forms, p. 343
+    - 22.1 ⊲ Quaternion orders and ternary quadratic forms, p. 343
+    - 22.2 Even Clifford algebras, p. 346
+    - 22.3 Even Clifford algebra of a ternary quadratic module, p. 349
+    - 22.4 Over a PID, p. 354
+    - 22.5 Twisting and final bijection, p. 358
+    - Exercises, p. 361
+  - 23 Quaternion orders, p. 365
+    - 23.1 ⊲ Highlights of quaternion orders, p. 365
+    - 23.2 Maximal orders, p. 367
+    - 23.3 Hereditary orders, p. 368
+    - 23.4 Eichler orders, p. 372
+    - 23.5 Bruhat–Tits tree, p. 376
+    - Exercises, p. 379
+  - 24 Quaternion orders: second meeting, p. 381
+    - 24.1 ⊲ Advanced quaternion orders, p. 381
+    - 24.2 Gorenstein orders, p. 382
+    - 24.3 Eichler symbol, p. 388
+    - 24.4 Chains of orders, p. 391
+    - 24.5 Bass and basic orders, p. 394
+    - 24.6 Tree of odd Bass orders, p. 397
+    - Exercises, p. 398
+- III Analysis, p. 401
+  - 25 The Eichler mass formula, p. 403
+    - 25.1 ⊲ Weighted class number formula, p. 403
+    - 25.2 ⊲ Imaginary quadratic class number formula, p. 404
+    - 25.3 ⊲ Eichler mass formula: over the rationals, p. 408
+    - 25.4 Class number one and type number one, p. 411
+    - Exercises, p. 414
+  - 26 Classical zeta functions, p. 419
+    - 26.1 ⊲ Eichler mass formula, p. 419
+    - 26.2 Analytic class number formula, p. 421
+    - 26.3 Classical zeta functions of quaternion algebras, p. 424
+    - 26.4 Counting ideals in a maximal order, p. 426
+    - 26.5 Eichler mass formula: maximal orders, p. 429
+    - 26.6 Eichler mass formula: general case, p. 432
+    - 26.7 Class number one, p. 434
+    - 26.8 Functional equation and classification, p. 435
+    - Exercises, p. 440
+  - 27 Adelic framework, p. 445
+    - 27.1 ⊲ The rational adele ring, p. 445
+    - 27.2 ⊲ The rational idele group, p. 448
+    - 27.3 ⊲ Rational quaternionic adeles and ideles, p. 450
+    - 27.4 Adeles and ideles, p. 451
+    - 27.5 Class field theory, p. 453
+    - 27.6 Noncommutative adeles, p. 456
+    - 27.7 Reduced norms, p. 461
+    - Exercises, p. 462
+  - 28 Strong approximation, p. 465
+    - 28.1 ⊲ Beginnings, p. 465
+    - 28.2 ⊲ Strong approximation for SL2(Q), p. 467
+    - 28.3 Elementary matrices, p. 470
+    - 28.4 Strong approximation and the ideal class set, p. 471
+    - 28.5 Statement and first applications, p. 473
+    - 28.6 Further applications, p. 476
+    - 28.7 First proof, p. 478
+    - 28.8 Second proof, p. 482
+    - 28.9 ∗ Normalizer groups, p. 483
+    - 28.10 ∗ Stable class group, p. 487
+    - Exercises, p. 488
+  - 29 Idelic zeta functions, p. 491
+    - 29.1 ⊲ Poisson summation and the Riemann zeta function, p. 491
+    - 29.2 ⊲ Idelic zeta functions, after Tate, p. 493
+    - 29.3 Measures, p. 496
+    - 29.4 Modulus and Fourier inversion, p. 498
+    - 29.5 Archimedean measures and zeta functions, p. 499
+    - 29.6 Local measures: commutative nonarchimedean case, p. 503
+    - 29.7 Local zeta functions: nonarchimedean case, p. 505
+    - 29.8 Idelic zeta functions, p. 509
+    - 29.9 Convergence and residue, p. 514
+    - 29.10 Main theorem, p. 516
+    - 29.11 Tamagawa numbers, p. 523
+    - Exercises, p. 525
+  - 30 Optimal embeddings, p. 529
+    - 30.1 ⊲ Representation numbers, p. 529
+    - 30.2 Sums of three squares, p. 531
+    - 30.3 Optimal embeddings, p. 533
+    - 30.4 Counting embeddings, idelically: the trace formula, p. 536
+    - 30.5 Local embedding numbers: maximal orders, p. 539
+    - 30.6 ∗ Local embedding numbers: Eichler orders, p. 542
+    - 30.7 Global embedding numbers, p. 547
+    - 30.8 Class number formula, p. 548
+    - 30.9 Type number formula, p. 551
+    - Exercises, p. 553
+  - 31 Selectivity, p. 557
+    - 31.1 Selective orders, p. 557
+    - 31.2 Selectivity conditions, p. 560
+    - 31.3 ∗ Selectivity setup, p. 561
+    - 31.4 ∗ Outer selectivity inequalities, p. 564
+    - 31.5 ∗ Middle selectivity equality, p. 566
+    - 31.6 ∗ Optimal selectivity conclusion, p. 567
+    - 31.7 ∗ Selectivity, without optimality, p. 569
+    - 31.8 ∗ Isospectral, nonisometric manifolds, p. 570
+    - Exercises, p. 573
+- IV Geometry and topology, p. 577
+  - 32 Unit groups, p. 579
+    - 32.1 ⊲ Quaternion unit groups, p. 579
+    - 32.2 Structure of units, p. 580
+    - 32.3 Units in definite quaternion orders, p. 582
+    - 32.4 Finite subgroups of quaternion unit groups, p. 584
+    - 32.5 Cyclic subgroups, p. 585
+    - 32.6 ∗ Dihedral subgroups, p. 587
+    - 32.7 ∗ Exceptional subgroups, p. 589
+    - Exercises, p. 590
+  - 33 Hyperbolic plane, p. 593
+    - 33.1 ⊲ The beginnings of hyperbolic geometry, p. 593
+    - 33.2 Geodesic spaces, p. 594
+    - 33.3 Upper half-plane, p. 596
+    - 33.4 Classification of isometries, p. 600
+    - 33.5 Geodesics, p. 603
+    - 33.6 Hyperbolic area and the Gauss–Bonnet formula, p. 604
+    - 33.7 Unit disc and Lorentz models, p. 606
+    - 33.8 Riemannian geometry, p. 609
+    - Exercises, p. 613
+  - 34 Discrete group actions, p. 617
+    - 34.1 Topological group actions, p. 617
+    - 34.2 ⊲ Summary of results, p. 620
+    - 34.3 Covering space and wandering actions, p. 620
+    - 34.4 Hausdorff quotients and proper group actions, p. 622
+    - 34.5 Proper actions on a locally compact space, p. 625
+    - 34.6 Symmetric space model, p. 627
+    - 34.7 Fuchsian groups, p. 628
+    - 34.8 Riemann uniformization and orbifolds, p. 630
+    - Exercises, p. 633
+  - 35 Classical modular group, p. 637
+    - 35.1 ⊲ The fundamental set, p. 637
+    - 35.2 Binary quadratic forms, p. 643
+    - 35.3 Moduli of lattices, p. 645
+    - 35.4 Congruence subgroups, p. 646
+    - Exercises, p. 648
+  - 36 Hyperbolic space, p. 651
+    - 36.1 Hyperbolic space, p. 651
+    - 36.2 Isometries, p. 653
+    - 36.3 Unit ball, Lorentz, and symmetric space models, p. 657
+    - 36.4 Bianchi groups and Kleinian groups, p. 659
+    - 36.5 Hyperbolic volume, p. 660
+    - 36.6 Picard modular group, p. 664
+    - Exercises, p. 668
+  - 37 Fundamental domains, p. 673
+    - 37.1 ⊲ Dirichlet domains for Fuchsian groups, p. 673
+    - 37.2 ⊲ Ford domains, p. 676
+    - 37.3 ⊲ Generators and relations, p. 678
+    - 37.4 Dirichlet domains, p. 683
+    - 37.5 Hyperbolic Dirichlet domains, p. 687
+    - 37.6 Poincare’s polyhedron theorem, p. 688
+    - 37.7 Signature of a Fuchsian group, p. 691
+    - 37.8 The (6, 4, 2)-triangle group, p. 692
+    - 37.9 Unit group for discriminant 6, p. 695
+    - Exercises, p. 700
+  - 38 Quaternionic arithmetic groups, p. 703
+    - 38.1 ⊲ Rational quaternion groups, p. 703
+    - 38.2 Isometries from quaternionic groups, p. 705
+    - 38.3 Discreteness, p. 707
+    - 38.4 Compactness and finite generation, p. 709
+    - 38.5 ∗ Arithmetic groups, more generally, p. 711
+    - 38.6 ∗ Modular curves, seen idelically, p. 712
+    - 38.7 ∗ Double cosets, p. 714
+    - Exercises, p. 717
+  - 39 Volume formula, p. 719
+    - 39.1 ⊲ Statement, p. 719
+    - 39.2 Volume setup, p. 722
+    - 39.3 Volume derivation, p. 724
+    - 39.4 Genus formula, p. 725
+    - Exercises, p. 729
+- V Arithmetic geometry, p. 731
+  - 40 Classical modular forms, p. 733
+    - 40.1 ⊲ Functions on lattices, p. 733
+    - 40.2 ⊲ Eisenstein series as modular forms, p. 737
+    - 40.3 ⊲ Classical modular forms, p. 740
+    - 40.4 Theta series, p. 743
+    - 40.5 Hecke operators, p. 744
+    - Exercises, p. 746
+  - 41 Brandt matrices, p. 749
+    - 41.1 ⊲ Brandt matrices, neighbors, and modular forms, p. 749
+    - 41.2 Brandt matrices, p. 753
+    - 41.3 Commutativity of Brandt matrices, p. 756
+    - 41.4 Semisimplicity, p. 759
+    - 41.5 Eichler trace formula, p. 761
+    - Exercises, p. 765
+  - 42 Supersingular elliptic curves, p. 769
+    - 42.1 Supersingular elliptic curves, p. 769
+    - 42.2 Supersingular isogenies, p. 773
+    - 42.3 Equivalence of categories, p. 778
+    - 42.4 Supersingular endomorphism rings, p. 780
+    - Exercises, p. 783
+  - 43 Abelian surfaces with QM, p. 785
+    - 43.1 ⊲ QM abelian surfaces, p. 785
+    - 43.2 ⊲ QM by discriminant 6, p. 788
+    - 43.3 Genus 2 curves, p. 792
+    - 43.4 Complex abelian varieties, p. 795
+    - 43.5 Complex abelian surfaces, p. 800
+    - 43.6 Abelian surfaces with QM, p. 803
+    - 43.7 Real points, CM points, p. 810
+    - 43.8 ∗ Canonical models, p. 811
+    - 43.9 ∗ Modular forms, p. 813
+    - Exercises, p. 814
+- Symbol Definition List, p. 817
+- Bibliography, p. 825
+- Index, p. 851

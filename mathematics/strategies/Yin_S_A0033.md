@@ -91,3 +91,25 @@ The [free kernel construction in S48](Yin_S_A0048.md#the-free-kernel-and-the-lab
 It has stable finiteness on every power despite the negative logarithm.
 This gives a second way to test simultaneous detection, now using a change of row, column and point coordinates followed by a product of the given hyperlinear image.
 For the earlier finite incidence groups retain the original tests of simultaneous line detection.
+
+## Translation matchings and scalar words
+
+[C759](../claims/Yin_C_A0759_v1.md#decision-reviewed-single-triangle) and [R711](../audits/reviews/Yin_R_A0711_v1.md#finding) give the full strict threshold \(\sum_i(1-1/d_i)>m\) for the diagonal test.
+Here \(d_i\) is the order in the proposed image, the middle width is \(m\), and the convention at infinite order is \(1/d_i=0\).
+The auxiliary group is hyperlinear by cyclic amalgamation when that image is hyperlinear.
+A single defect on any part of the translation matching \(v=u+t_*\) at one point over a field of size at least 4096 suffices by changing the indices in finitely many copies.
+For arbitrary permutations the diagonalization calculation still works, but this simultaneous detection proof needs the stated translation rule.
+
+In the cubic extension of a prime field with prime at least 4096, the scalar test rules out such detection by exact projective relations in the unmarked positions, even allowing the specified block exceptions with the extra scalar conditions.
+This also excludes central quotients of groups locally embeddable in finite groups for the marks treated in [the character argument](../claims/Yin_C_A0759_v1.md#central-quotients-of-groups-locally-embeddable-in-finite-groups).
+The test distinguishes the discrete scalar sequences from their ordinary circle limits.
+It leaves open the case of small errors on most vectors that never become zero as projective maps.
+The separate [common generator in S48](Yin_S_A0048.md#a-common-word-and-the-product-question) gives another way to test this last issue.
+
+## Nonconstant multipliers and paths
+
+The [unitary calculation in S48](Yin_S_A0048.md#quantitative-restrictions-on-unitary-models) excludes a construction by one fixed collection of multipliers on the specified Bernoulli and profinite actions.
+It also shows that a path of approximate solutions with a fixed change of marked trace cannot have a uniform Hölder bound with exponent greater than one half.
+At exponent one half moving one summand at a time gives such interpolation after amplification whenever suitable endpoints exist.
+The next issue is whether an approximate solution with a separated word must give a nontrivial projective obstruction on a bounded range of matrix dimensions.
+[C760 (25)](../claims/Yin_C_A0760_v1.md#a-necessary-estimate-on-the-actual-finite-quotients) specifies one sufficient condition on transported projections and explains the role of their rank.

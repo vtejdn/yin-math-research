@@ -685,6 +685,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0705](Yin_R_A0705_v1.md#finding) | Independent review of the counterexample in C753 v1 | [v1](Yin_R_A0705_v1.md) |
 | [Yin_R_A0706](Yin_R_A0706_v1.md#finding) | Independent review of the finitely presented torsion-free counterexample in C754 v1 | [v1](Yin_R_A0706_v1.md) |
 | [Yin_R_A0707](Yin_R_A0707_v1.md#finding) | Independent review of the hyperbolic diffuse examples and the common presentation in C755 v1 | [v1](Yin_R_A0707_v1.md) |
+| [Yin_R_A0708](Yin_R_A0708_v1.md#finding) | Independent review of the cyclic central quotients in C756 v1 | [v1](Yin_R_A0708_v1.md) |
+| [Yin_R_A0709](Yin_R_A0709_v1.md#finding) | Independent review of the common central element and all its cyclic quotients in C757 v1 | [v1](Yin_R_A0709_v1.md) |
+| [Yin_R_A0710](Yin_R_A0710_v1.md#finding) | Independent review of the Ore localization and the quotients in C758 v1 | [v1](Yin_R_A0710_v1.md) |
+| [Yin_R_A0711](Yin_R_A0711_v1.md#finding) | Independent review of the diagonal weight and the triangle tests in C759 | [v1](Yin_R_A0711_v1.md) |
+| [Yin_R_A0712](Yin_R_A0712_v1.md#finding) | Independent review of the quadratic trace estimate and multiplier obstruction in C760 | [v1](Yin_R_A0712_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

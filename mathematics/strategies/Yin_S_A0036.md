@@ -136,3 +136,10 @@ For central order \(l\), the bound in A0005 then asks for the sum of the \(l\) t
 With complex coefficients one may multiply by an individual central character projection.
 Thus each twist must separately have integral ranks.
 Compare these twists with the ordinary group ring of the quotient before attempting any argument by passage to the limit over the orders.
+
+## Positive characteristic versus the complex rank lattice
+
+For [the one group and its finite central quotients in C757](../claims/Yin_C_A0757_v1.md#decision-reviewed-universal-center), the entire localized algebraic class group over a field of positive characteristic comes from the cyclic kernel.
+Even a nontrivial character summand with the unit as a free generator can have every negative multiple of that class represented by projectives.
+These group calculations cannot be substituted for an induction theorem on the actual complex regular closure.
+Test the latter at a fixed finite-order twist and compare it with the varying infinite cyclic parameter in [S48](Yin_S_A0048.md#the-central-quotients).
