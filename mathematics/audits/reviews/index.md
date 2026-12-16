@@ -753,6 +753,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0773](Yin_R_A0773_v1.md#finding) | Greatest extensions of Sylvester ranks over a common scalar ring and regular ranks on complex free products. | [v1](Yin_R_A0773_v1.md) |
 | [Yin_R_A0774](Yin_R_A0774_v1.md#finding) | Rank denominators on subgroups with finite abelianization, including the scope of the cyclic extension step in C821 v1. | [v1](Yin_R_A0774_v1.md) |
 | [Yin_R_A0775](Yin_R_A0775_v1.md#finding) | Common rank denominators, larger Sylvester ranks and sequence jumps in C821 v2. | [v1](Yin_R_A0775_v1.md) |
+| [Yin_R_A0776](Yin_R_A0776_v1.md#finding) | Nilpotence and central projections for locally indicable quotients, with the same missing projection on an intermediate subgroup. | [v1](Yin_R_A0776_v1.md) |
+| [Yin_R_A0777](Yin_R_A0777_v1.md#finding) | A bounded row for a prescribed denominator and a fixed injective matrix before a rank jump. | [v1](Yin_R_A0777_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

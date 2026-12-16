@@ -181,6 +181,10 @@ By [C815](../claims/Yin_C_A0815_v1.md#decision-reviewed-word-tuples) and [R768](
 After passage to a subsequence a fixed integral square matrix on the tuple is injective at each stage and has a kernel at the limit.
 The corresponding logarithms tend to minus infinity.
 
+For a common denominator \(L\) on complex ranks, [C823](../claims/Yin_C_A0823_v1.md#decision-reviewed-bounded-row) and [R777](../audits/reviews/Yin_R_A0777_v1.md#finding) give the same consequence for the jump of C809 after adjoining three cyclic free factors of order \(L\).
+The subgroup before the limit has least common multiple of finite subgroup orders exactly \(L\).
+The estimate on the small positive spectrum uses a bounded row with entries in the rational group ring and one fixed choice of pivot rows and columns on a subsequence.
+
 Even without a jump, [C816](../claims/Yin_C_A0816_v1.md#decision-reviewed-finite-logarithmic-tests) and [R769](../audits/reviews/Yin_R_A0769_v1.md#finding) transfer unbounded loss to a fixed word tuple and a fixed injective matrix along a subsequence.
 The subgroups before the limit have finite abelianization.
 In this case there is no conclusion about finite abelianization at the limit.

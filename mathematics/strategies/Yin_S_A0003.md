@@ -146,8 +146,10 @@ Thus for [the cosets in C809](../claims/Yin_C_A0809_v1.md#statement), on such a 
 
 [C821 v2](../claims/Yin_C_A0821_v2.md#decision-reviewed-common-denominator) and [R775](../audits/reviews/Yin_R_A0775_v1.md#finding) give the same detection of marked and tracial jumps on subgroups with finite abelianization for complex ranks with a common denominator there.
 The denominator hypothesis concerns the limit, with no bound at the approximants.
-To get injective square matrices in approximating groups with a common denominator greater than one, the ordinary submatrix argument in C815 still needs a replacement.
-Test whether adjoining one fixed free factor can supply a system of matrix units that works on the whole sequence.
+When the approximants have complex ranks in \(L^{-1}\mathbb Z\), [C823](../claims/Yin_C_A0823_v1.md#decision-reviewed-bounded-row) and [R777](../audits/reviews/Yin_R_A0777_v1.md#finding) instead detect a jump by one injective square matrix in a subgroup with finite abelianization after adjoining a fixed free factor.
+There is no rank assumption on the limit in this direction.
+The row in C823 (1) suffices on the original groups if it is already available.
+For a rational jump the matrix can be integral.
 
 ## First discriminating step
 

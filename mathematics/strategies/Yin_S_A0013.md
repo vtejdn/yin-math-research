@@ -18,7 +18,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | With bounded nilpotence, test whether every central point gives a maximal ideal in C788. Use C789 to seek an integral obstruction on direct powers or rule it out. Continue C763 without the bound on nilpotence. |
+| priority | With bounded nilpotence, test maximality in C788 first on finitely generated groups with finite abelianization by C822. Use C789 to seek an integral obstruction on direct powers or rule it out. Continue C763 without the bound on nilpotence. |
 
 ## Current allocation
 
@@ -228,6 +228,21 @@ Any discontinuity with equal closures gives a selfadjoint element of the formal 
 This separates the formal radical from the actual radical studied above.
 A radical obstruction in the localization alone does not witness failure of the lift criterion.
 For the independent transfer from stabilizers see [S3](Yin_S_A0003.md#approximation-from-presentations).
+
+## The same projection in a subgroup
+
+Suppose the scalar nilpotence index of \(R_G\) is finite.
+For \(N\triangleleft G\) with locally indicable quotient, [C822](../claims/Yin_C_A0822_v1.md#decision-reviewed-central-descent) and [R776](../audits/reviews/Yin_R_A0776_v1.md#finding) put **every** central projection of \(R_G\) in \(R_N\).
+The proof first identifies the matrix blocks of the regular image for a central rank.
+Comparing two points at once separates the one set and zero set of a central projection by projections in \(R_N\).
+Finite meets and joins give the original projection.
+Thus \(D_N=R_N\) implies \(D_G=R_G\), without any hypothesis of a division ring or an amenable quotient.
+
+Use for \(N\) the union of all finitely generated subgroups with finite abelianization.
+For finitely generated \(G\), if deletion fails then some central projection missing from \(D_G\) already belongs to \(R_P\) for one such \(P\).
+The same projection witnesses failure on every intermediate finitely generated group and attains the upper angular probability \(1/2\), with no strict improvement possible.
+This permits the search under bounded nilpotence to concentrate on groups with finite abelianization.
+It leaves open whether that index is bounded and whether a missing projection ever occurs for a torsion-free group.
 
 ## Next discriminating steps
 

@@ -261,6 +261,14 @@ For a bounded torsion example one can thus include finitely many finite subgroup
 In particular look for an obstruction with the same allowed denominator and with finite abelianization throughout the search.
 The reduction alone gives no bound on the size of a violating matrix.
 
+Under bounded scalar nilpotence in \(R_G\), [C822](../claims/Yin_C_A0822_v1.md#decision-reviewed-central-descent) and [R776](../audits/reviews/Yin_R_A0776_v1.md#finding) also give
+\[
+                       \Lambda(G)=\bigcup_{P\in\mathcal F(G)}\Lambda(P).
+\]
+This equality retains individual values in the additive group even if there is no common denominator.
+In fact every matrix projection over \(R_G\) is equivalent over that ring to one of the same size over some \(R_P\).
+For extensions with locally indicable quotient, use (1) there to test the nilpotence bound entirely on the normal subgroup, taking central supports with respect to the ambient group.
+
 ## Next step and decision conditions
 
 1. **Finite-order cyclic-character kernel dimensions on property-(T) central quotients.**
