@@ -1175,6 +1175,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0529](Yin_R_F0529_v1.md#finding) | Isolated first loss and the phase alternative | [v1](Yin_R_F0529_v1.md) |
 | [Yin_R_F0530](Yin_R_F0530_v1.md#finding) | Positive rank-one energy and almost-sure Brown convergence | [v1](Yin_R_F0530_v1.md) |
 | [Yin_R_F0531](Yin_R_F0531_v1.md#finding) | One marked letter in a polynomial or rational expression | [v1](Yin_R_F0531_v1.md) |
+| [Yin_R_F0532](Yin_R_F0532_v1.md#finding) | Ordinary singular losses after logarithmically many pair changes | [v1](Yin_R_F0532_v1.md) |
+| [Yin_R_F0533](Yin_R_F0533_v1.md#finding) | Comparison by the count of successful mixture indicators | [v1](Yin_R_F0533_v1.md) |
+| [Yin_R_F0534](Yin_R_F0534_v1.md#finding) | Brown limits under a logarithmic expected number of entry changes | [v1](Yin_R_F0534_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

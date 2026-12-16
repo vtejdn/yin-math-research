@@ -43,6 +43,9 @@ The [projection example](../ledger/Yin_L_F0080_v15.md) shows the importance of t
 
 The [single-edge derivative](../claims/Yin_C_F0514_v1.md#statement) and [sparse direction test](../claims/Yin_C_F0515_v1.md#statement) give the [almost-sure rational limit](../claims/Yin_C_F0517_v1.md#statement) at sublinear logarithmic scale.
 They permit some discrete laws but do not cover arbitrary atoms.
+With a two-coordinate polynomial value test, [random pairs](../claims/Yin_C_F0528_v1.md#statement) and [comparison of component counts](../claims/Yin_C_F0529_v1.md#comparison) allow a component of weight \(K\log n/n^2\) on a positive fraction of positions at cost \(a_n=o(n/\log n)\).
+The [Brown limit](../claims/Yin_C_F0530_v1.md#statement) applies to the original mixed law.
+For arbitrary input arrays the [sparse changes](../claims/Yin_C_F0530_v1.md#changes) give a limit after modifying \(O(\log n)\) pairs, leaving the unmodified case open.
 At one fixed level, the [exposed comparison](../claims/Yin_C_F0516_v1.md#statement) under the stronger scale condition gives a summable criterion with an unsigned determinant of size \(o(n)\).
 The [column condition](../claims/Yin_C_F0518_v1.md#statement) identifies its offset, giving [all positive root moment tests](../claims/Yin_C_F0519_v1.md#column).
 The [one-site invariant directions](../claims/Yin_C_F0520_v1.md#invisible) also enter the [polynomial potential tests](../claims/Yin_C_F0521_v1.md#polynomial).
