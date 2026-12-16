@@ -18,7 +18,7 @@ author: Yin
 | --- | --- |
 | parent | [Yin_S_A0034](Yin_S_A0034.md#route) |
 | disposition | active |
-| priority | Test whether the entropy inequality for one height follows from the ordinary determinant bound. Use the independent problem of invisible edges to test where the existing transfer stops. |
+| priority | Second-priority discriminating route for A0007 and A0008; decide whether D(Gamma) implies D(Gamma * Z) by testing whether every D-positive group admits a height capturing the remaining binary-entropy gap n H(rho)/2 of C692 beyond the proved scalar determinant minimum of C731. |
 
 ## Feedback and lineage
 
@@ -60,6 +60,7 @@ The remaining gap is \(nH(\rho)/2\).
 A matrix logarithm estimate survives this gap.
 For a stack of integral rows from \(r\) distinct factors satisfying the determinant bound, [C736 (2)](../claims/Yin_C_A0736_v1.md#stacking-rows-from-several-factors) gives a loss of at most \((r-1)\log(r/(r-1))/2\) per unit of rank for \(r\ge2\).
 The common scalar flag is what allows one to sum the estimates before using the rank of the stack.
+With a single shared coordinate, the unreviewed [finite-factor metric draft](../drafts/Yin_D_A0112.md#one-shared-coordinate-with-no-loss) removes that loss completely when one factor is finite (or satisfies \(D(G_1*\mathbb Z)\) in [the asymmetric free-compression corollary](../drafts/Yin_D_A0113.md#further-consequences-of-the-diagonal-estimate)) and only \(D(G_2)\) is assumed on the second factor, while refuting [a stronger one-sided difference-metric inequality](../drafts/Yin_D_A0112.md#a-stronger-one-sided-estimate-that-fails) and retaining [an unverified rescaled boundary-metric attainment argument](../drafts/Yin_D_A0113.md#a-comparison-for-two-different-projections).
 
 For an arbitrary integral matrix on a free product, repeat its self-adjoint block along a triangular system whose kernel dimension is independent of the number of copies.
 One can then eliminate the variables for the individual syllables with bounded total loss at fixed input.
@@ -88,3 +89,4 @@ Test the missing case first at the central involution of the [family in S43](Yin
 Ordinary permutation models cannot separate this involution, but the effective simultaneous tests include wreath products over the actual groups.
 Try to retain the edge using homomorphisms from the graph group into such products, with a proof of local separation on every reduced word.
 A result under bounds at several successive wreath products still leaves open whether the bound on one group suffices.
+The unreviewed [cyclic-wreath and tree-action draft](../drafts/Yin_D_A0115.md#statement) carries out this local-embedding transfer across locally finite tree edges and constructs [finitely presented doubles and HNN extensions over undetected nonabelian free or finite \(p\)-group edges](../drafts/Yin_D_A0115.md#finitely-presented-groups-with-a-nonabelian-free-edge), while proving [a finite-conjugacy-class torsion obstruction](../drafts/Yin_D_A0115.md#finite-conjugacy-classes-and-the-dyadic-extension) showing that cyclic-wreath local embeddings from torsion-free starting groups cannot retain the central involution of C467.

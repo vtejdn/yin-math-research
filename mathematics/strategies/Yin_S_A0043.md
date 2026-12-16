@@ -18,8 +18,8 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | parent | [Yin_S_A0022](Yin_S_A0022.md#route) |
-| disposition | active |
-| priority | Recover the positive tests after lifting the involution to an infinite-order element and adding a commutator. Check how much of a prescribed central extension survives. |
+| disposition | paused |
+| priority | Paused under S22 (with no subroutes) after C700 and C702 delivered two-generator finitely presented torsion-free hyperlinear nonsofic examples with D^infinity and integral complex ranks on all mixed products and C719 excluded coloring and tree-normalizer detection of the C467 involution; direct sign tests on C467 proceed via projection-graph heights in S22 and S41. |
 
 ## Feedback and lineage
 
@@ -106,3 +106,10 @@ It leaves open the sign on C467.
 
 For a separate use of the examples, the [comparison of S45](Yin_S_A0045.md#arbitrary-torsion-under-one-determinant-bound) gives a rank lattice on graphs of these groups with virtually abelian edges even if those edges die in all sofic quotients.
 This has a different hypothesis from the detection needed to transfer a determinant bound across an edge.
+
+## Pause reason and reconsideration conditions
+
+This subroute has no subroutes and is paused after achieving both its positive construction deliverable ([C700](../claims/Yin_C_A0700_v1.md#decision-reviewed-torsion-free-hyperlinear-family) and [C702](../claims/Yin_C_A0702_v1.md#decision-reviewed-integral-ranks)) and the full normalizer exclusion ([C719](../claims/Yin_C_A0719_v1.md#decision-reviewed-free-extensions)) showing that neither coloring family nor the wider tree-normalizer coefficient class can detect the central involution of [C467](../claims/Yin_C_A0467_v1.md#statement) even up to vanishing column errors.
+Constructing further Turing-machine coloring variants or enlarging the excluded approximation class enters diminishing returns without deciding the sign of \(D(P)\) on C467, which now proceeds directly through the single-projection-graph and single-shear height criteria of [C751](../claims/Yin_C_A0751_v1.md#decision-reviewed-projection-graphs) in [S22](Yin_S_A0022.md#a-test-on-a-single-graph-over-the-dyadic-kernel) and [S41](Yin_S_A0041.md#positive-height-outside-the-finite-precision-terms).
+The unreviewed [finite-conjugacy-class torsion obstruction for cyclic-wreath local embeddings](../drafts/Yin_D_A0115.md#finite-conjugacy-classes-and-the-dyadic-extension) likewise excludes reaching C467 from torsion-free wreath towers.
+Reopen this subroute only for a concrete non-tree target mechanism capable of mapping C467 non-trivially on its central involution into a \(D\)-positive group without forcing halting-index detection, or to test finite-overgroup rank denominators on a specific new central extension in [S36](Yin_S_A0036.md#route).

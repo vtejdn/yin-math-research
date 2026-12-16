@@ -7,14 +7,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0007_v4](../tasks/Yin_T_A0007_v4.md#contract) | Determine whether Lück's determinant bound \(D(G)\) holds or fails on explicit hyperlinear nonsofic central extensions with finite or locally finite abelian center over residually finite or sofic quotients—in particular [C467](../claims/Yin_C_A0467_v1.md#statement) and Burton–Juschenko's \(S\)-arithmetic and rational Jacobi quotients ([BJ26/Yin_U001](../audits/literature/BJ26/Yin_U001.md#bj26-u001))—and locate \(D(G)\) along the hyperlinear, linearly sofic, and weakly sofic hierarchy. |
+| [Yin_T_A0007_v4](../tasks/Yin_T_A0007_v4.md#contract) | Determine whether Lück's determinant bound \(D(G)\) holds or fails on explicit hyperlinear nonsofic central extensions with finite or locally finite abelian center over residually finite or sofic quotients—in particular C467 and Burton–Juschenko's \(S\)-arithmetic and rational Jacobi quotients (BJ26)—and locate \(D(G)\) along the hyperlinear, linearly sofic, and weakly sofic hierarchy. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Compare covolumes in different finite models of the dyadic central extension and test exact invariance on its kernel. |
+| priority | Pair with S41 on the C751 single-projection-graph and single-shear height criterion for the dyadic hyperlinear nonsofic group C467 (with coloring-transfer subroute S43 paused after C700, C702, and C719). |
 
 ## Feedback and lineage
 
@@ -67,6 +67,7 @@ The [factorization in C643](../claims/Yin_C_A0643_v1.md#decision-reviewed-centra
 For those sources the map to a central quotient of a group satisfying the bound already factors through a group satisfying it.
 The [common line calculation](../claims/Yin_C_A0644_v1.md#decision-reviewed-common-lines) applies to both rational covers and the group of C467.
 A direct calculation on the target would have to see a relation outside this class of source maps or give a positive estimate.
+In the unreviewed [rational-kernel and twisted three-column draft](../drafts/Yin_D_A0098.md#a-finitely-presented-example), vanishing rational second cohomology forces every map into a hypercentral quotient of a sofic group to factor through a sofic group while [no nontrivial central character average](../drafts/Yin_D_A0098.md#which-central-character-averages-can-satisfy-the-bound) weakens the single-copy determinant question on the dyadic base.
 
 ## Heights on the normal subgroup
 
@@ -99,6 +100,7 @@ The argument controls the limits of the ranks, with no bound on the sum of all d
 The [two-by-two example after the averaging step](../claims/Yin_C_A0681_v1.md#one-choice-for-all-levels) shows why the same monotonicity cannot be assumed for other residue characteristics or for ordinary entropy.
 Test quantities on intermediate covers that retain the real logarithmic costs.
 At one fixed scale, check their changes under both actions on the very same finite list of coefficient matrices.
+Three working drafts test candidate observables on the negative central summand before review: [discrete binary Shannon entropies and rational-subspace heights with radius-independent edge differences](../drafts/Yin_D_A0101.md#a-bounded-comparison-at-each-edge) (including an unreviewed proof for cyclic extensions \(\Gamma\rtimes\mathbb Z\)), [lattice-Gaussian congruence-kernel masses](../drafts/Yin_D_A0111.md#a-determinant-criterion-using-just-congruence-kernels) (monotone on double covers at modulus two but losing single-step monotonicity [at modulus four](../drafts/Yin_D_A0111.md#what-changes-at-the-next-modulus)), and [LEF tensor-twist semigroup means together with alternating central-cover oscillation tests](../drafts/Yin_D_A0109.md#a-necessary-oscillation-on-central-covers).
 
 ## Comparing several actions via the same finite quotient
 

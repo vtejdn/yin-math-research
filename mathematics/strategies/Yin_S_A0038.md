@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Seek a homomorphic image satisfying the bound by analyzing the relative positions of finitely many exact finite group actions. |
+| disposition | paused |
+| priority | Paused (with no subroutes) after C647, C658, C659, C707, C708, and C719 settled the A_7-amalgam equivalence and finite-unitary or tree-coefficient obstructions; active hyperlinear counterexample and unitary-model tests concentrate in S48 and S33, and this route reopens only for a concrete unrestricted unitary block-decomposition bound beyond C645 and C658 or a vanishing-error witness on the C647 negative list. |
 
 ## Feedback and lineage
 
@@ -89,11 +89,10 @@ The class includes the examples used in the direct product and cyclic lamp tests
 The exclusion holds at a fixed positive lower tolerance for the involution using a finite list of relations, uniformly over the coefficient groups.
 The [review](../audits/reviews/Yin_R_A0670_v1.md#finding) keeps this separate from the unrestricted finite unitary approximation and from a test of the determinant bound itself.
 
-## Next step and decision conditions
+## Pause reason and reconsideration conditions
 
-Determine whether the finite-image hypothesis can be removed for the presentations with a negative determinant certificate.
-The example above rules out using only the absence of nontrivial sofic images.
-Test what the negative certificate adds by comparing regular determinant tests on the common kernel with the behavior of the two dyadic bases.
-In particular determine whether the bound on the central summand of the involution with eigenvalue \(-1\) follows from a set of joint models with integral coefficients and controlled errors.
-In the opposite direction, a single presentation on the negative list with vanishing errors gives a counterexample without a separate lower bound on traces of other words.
-Retain the coupling of all occurrences of each generator throughout.
+This route has no subroutes and is paused while active hyperlinear counterexample and approximate-unitary tests proceed on the concrete omitted-triangle and translation-matching presentations in [S48](Yin_S_A0048.md#quantitative-restrictions-on-unitary-models) and [S33](Yin_S_A0033.md#translation-matchings-and-scalar-words).
+Both the positive finite-unitary abelian-kernel reduction ([C658](../claims/Yin_C_A0658_v1.md#decision-reviewed-finite-unitary)) and the separation showing that absence of nontrivial sofic images cannot by itself remove the finite-image hypothesis ([C659](../claims/Yin_C_A0659_v1.md#decision-reviewed-table-separation)) are established, and further expansions of excluded tree or coloring coefficient classes beyond [C708](../claims/Yin_C_A0708_v1.md#decision-reviewed-vertex-stabilizers) and [C719](../claims/Yin_C_A0719_v1.md#decision-reviewed-free-extensions) enter diminishing returns.
+Unreviewed working drafts further exclude [rational-\(H^2\) hypercentral-sofic quotients on a twisted three-column presentation](../drafts/Yin_D_A0098.md#a-finitely-presented-example) as well as [low-minor-entropy arbitrary-field rank models and single-nilpotent-matrix number-field \(*\)-moment models](../drafts/Yin_D_A0099.md#encoding-the-tuple-in-one-nilpotent-matrix), leaving unrestricted coupled unitary blocks untouched.
+The unresolved obligation remains removing the joint finite-image hypothesis on the [C647](../claims/Yin_C_A0647_v1.md#decision-reviewed-alternating-tests) negative-certificate presentations or exhibiting one presentation on that list with vanishing relator error in unrestricted unitary groups.
+Reopen this route only when a quantitative unrestricted unitary normal-closure or central-summand bound beyond [C645](../claims/Yin_C_A0645_v1.md#decision-reviewed-unitary-blocks) and [C658](../claims/Yin_C_A0658_v1.md#decision-reviewed-finite-unitary) becomes available, or when a specific presentation on the C647 negative list admits a candidate vanishing-error unitary sequence keeping all generator occurrences coupled.

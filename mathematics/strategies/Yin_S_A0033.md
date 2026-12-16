@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek a hyperlinear image retaining enough of the cyclic subgroups, or an obstruction that applies to all such images. |
+| priority | Pair with S48 on first-priority hyperlinear counterexample and unitary-exclusion tests for A0007; decide whether unbounded-dimension non-exact Hilbert-Schmidt errors can realize the C759 single-triangle translation-matching deficit or encounter an all-dimension extension of the C760 and C765 link-spectral bounds. |
 
 ## Current question or precise target
 
@@ -71,6 +71,7 @@ Here the finite vertex groups also allow a direct test of the regular values of 
 
 Examine whether the common collapsed weight persists under a homomorphism to a group with an abelian intersection of kernels of maps to sofic groups.
 An obstruction to regular approximation of the whole group does not exclude this case.
+In the unreviewed [rational-kernel cover draft](../drafts/Yin_D_A0098.md#factoring-through-a-sofic-group), vanishing rational second cohomology of a finitely presented source already forces every homomorphism into a hypercentral quotient of a sofic group to factor through a sofic group, while the working [collapsed-line perturbation draft](../drafts/Yin_D_A0149.md#a-test-on-the-initial-incidence-group) records local finite-orbit, Property FW and [profinite bimodule-closure obstructions](../drafts/Yin_D_A0149.md#a-closure-obstruction-for-finite-group-quotients) for finitary and row-finitary integer extensions on the initial incidence group.
 Test the cyclic stabilizers and their characters for compatibility across vertices.
 A construction allowing independent approximations for different surviving lines suffices when their product meets the strict bound.
 For the opposite direction, extend the restrictions on relator values beyond solvability, keeping arbitrary normalized Hilbert–Schmidt errors and the actual regular trace in view.

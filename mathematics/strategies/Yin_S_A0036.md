@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the lifting of projective classes through localizations and the section obstruction for prime-power extensions. |
+| priority | Test finite-order cyclic-character complex kernel dimensions against trivial-character conical leading ranks on the property-(T) determinant level (C765 and C766), alongside prime-power section obstructions and three-tree tuple-stabilizer projective lifting. |
 
 ## Feedback and lineage
 
@@ -58,6 +58,7 @@ The [geometric argument of C640](../claims/Yin_C_A0640_v1.md#finite-subgroup-ind
 [R590](../audits/reviews/Yin_R_A0590_v1.md#finding) and [R591](../audits/reviews/Yin_R_A0591_v1.md#finding) independently checked both proofs.
 
 * For [S1](Yin_S_A0001.md#route) and [S2](Yin_S_A0002.md#route), test where the two-localization proof first loses finite generation with a third tree or with a vertex group whose division closure is not obtained by the same hereditary localization.
+  The unreviewed [three-localization dual-relation-module draft](../drafts/Yin_D_A0088.md#duals-of-the-actual-relation-modules) exhibits infinite generation of the full three-dual intersection and formulates [a prime-index compatible-matrix criterion](../drafts/Yin_D_A0088.md#a-prime-cyclic-permutation-and-compatible-matrices) for cyclic permutations of three directions under bounded tuple stabilizers.
   A new lift would also cover the torsion-free case.
 * For the opposite direction, pursue the section test on a kernel outside the proved tree criteria.
   First rule out quotients with a torsion-free elementary amenable image of the kernel retaining the smaller finite-subgroup denominator, by [C639](../claims/Yin_C_A0639_v1.md#finite-extensions).

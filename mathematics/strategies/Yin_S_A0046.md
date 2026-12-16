@@ -17,7 +17,7 @@ author: Yin
 | --- | --- |
 | parent | [Yin_S_A0040](Yin_S_A0040.md#route) |
 | disposition | active |
-| priority | Compute the logarithm on the earlier incidence groups without a shear, and compare the rank loss with the number and norms of the coefficients. |
+| priority | Coordinate active subroute S48 (with all-modulus presentation subroute S47 paused after C755 and C757) following the C753-C755 refutation of SF_+^infinity => D; focus remaining parent work on un-sheared base-group logarithm versus complexity scaling for A0006. |
 
 ## Feedback and lineage
 
@@ -88,10 +88,11 @@ The [new line systems in S48](Yin_S_A0048.md#the-free-kernel-and-the-labels) iso
 
 ## Decision conditions
 
-First compare the width in [C479](../claims/Yin_C_A0479_v1.md#factorization-over-the-group-algebra) with the actual regular logarithm on the group before the shear.
-Test the fold of a graph with two copies of that group and edges identifying just the off-diagonal letters.
+First compare the width in [C479](../claims/Yin_C_A0479_v1.md#factorization-over-the-group-algebra) with the actual regular logarithm on the group before the shear, as initiated in [the unreviewed regular-tree comparison](../drafts/Yin_D_A0096.md#the-regular-tree-comparison).
+Test the fold of a graph with two copies of that group and edges identifying just the off-diagonal letters, together with the Vandermonde conjugate pencil removing the factor of two in [the unreviewed free-kernel retraction draft](../drafts/Yin_D_A0100.md#retractions-with-a-free-kernel).
 Check whether the new diagonal differences give a sharper logarithm and which geometry survives.
 A failure of stable finiteness on a power of an earlier group would concern those original presentations and their retractive extensions.
+In addition, [the unreviewed tensor-power domain calibration](../drafts/Yin_D_A0149.md#what-is-lost-if-one-only-requires-domains-in-all-powers) shows why having augmented domains with scalar units on all tensor powers does not by itself force two-by-two direct finiteness.
 
 For A0006 the test is the dependence on input size, including the cost of the field degree, the shears and the number of distinct labels.
 An integral logarithm which is negative but finite does not establish an individual failure of determinant class.

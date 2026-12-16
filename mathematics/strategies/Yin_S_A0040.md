@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Determine how much regular rank can be forced by internal matrix comparisons and exploit the answer on the group before the stable letters. |
+| priority | Coordinate post-counterexample converse analysis for A0008 Branch 2 after C753-C755 separated SF_+^infinity from D and EF^infinity; isolate what positive-cone projective-class and p-adic evaluation-faithfulness hypotheses force beyond stable finiteness while prioritizing un-enlarged base-group EF_p tests in S48. |
 
 ## Feedback and lineage
 
@@ -61,6 +61,7 @@ The second uses the hole range of Proposition 4.1 of JZ26 and weights on selecte
 The [review](../audits/reviews/Yin_R_A0604_v1.md#finding) distinguishes the two comparisons.
 Thus these examples cannot separate stable finiteness of every power from the determinant bound.
 The [finite numerical test](../claims/Yin_C_A0653_v1.md#what-the-estimate-says-about-a-constant-number-of-powers) explains why allowing only a bounded number of coordinates in the same inequalities does not yet exclude stable finiteness in degree one.
+An unreviewed [projective-state conditioning draft](../drafts/Yin_D_A0091.md#a-finite-bound-for-the-incidence-test) records an alternative explicit power-exponent bound under the strict quotient hypothesis without bounding matrix witness size or replacing C652.
 
 ## Enlarging the presentation
 
@@ -102,6 +103,7 @@ The only structural condition on the groups at the sites is that one can delete 
 This includes graph products and arbitrary permutations of copies of a fixed group.
 For an untwisted restricted sum of groups locally embeddable in finite groups the property on each power is equivalent to that of the acting group on the same power.
 [R652](../audits/reviews/Yin_R_A0652_v1.md#finding) also checks the fixed-size consequence for the finite perturbations in Phung's theorem.
+For nonsplit extensions outside site deletion, including finitary symmetric and finitary linear kernels, the unreviewed [representation-perturbation and row-finitary integer draft](../drafts/Yin_D_A0149.md#stable-finiteness-via-representations-differing-by-finite-rank) develops field and [arbitrary-ring criteria](../drafts/Yin_D_A0149.md#integer-perturbations-and-arbitrary-coefficient-rings) transferring all-power stable finiteness across representations differing on locally residually finite-dimensional ideals or finitely many rows.
 
 Take infinite cyclic groups at the sites of all coset actions of the given group.
 If stable finiteness in all positive characteristics on all powers suffices for the determinant bound, [C704](../claims/Yin_C_A0704_v1.md#hypotheses-giving-the-comparisons) forces the [same rank comparisons on all coset spaces](Yin_S_A0037.md#a-single-family-on-coset-spaces).
@@ -131,15 +133,10 @@ It remains to decide whether a genuine failure of stable finiteness can be detec
 
 ## Next step and decision conditions
 
-For a possible separation, determine whether stable finiteness on every power can survive loss of rank on an element of infinite order.
-The matrix obstruction over the diffuse triangle groups in [MD26b](../audits/literature/MD26b/Yin_U001.md#md26b-u001) involves free subgroups in place of finite subgroups.
-Test the determinant comparison on the base itself, before adding any conjugating elements.
-In parallel, test whether the normalization of the Sylow sums can be recovered by allowing matrices over a larger group with the same stable finiteness problem.
-For a proposed counterexample keep the separate test of evaluation faithfulness in view.
-
-The [extension branch S46](Yin_S_A0046.md#question-and-criterion) takes up the test on the group before the shear, as well as retractions preserving stable finiteness on every power.
-Here the next step is to compare normalization on finite subgroup sums with the separate problem of choosing a rank on the original ring.
-In particular the finite-set argument in C701 determines whether a one-sided inverse failure exists without yielding a prescribed state on the finite subgroup projectives.
+Because [C753](../claims/Yin_C_A0753_v1.md#decision-reviewed-stable-counterexample), [C754](../claims/Yin_C_A0754_v1.md#decision-reviewed-free-kernel), and [C755](../claims/Yin_C_A0755_v1.md#decision-reviewed-hyperbolic-examples) prove that \(\mathrm{SF}_+^\infty(G)\) implies neither \(D(G)\) nor \(\mathrm{EF}^\infty(G)\) even on two-generated finitely presented torsion-free diffuse groups, discontinue attempts to derive normalized difference-rank sums from \(\mathrm{SF}_+^\infty(G)\) alone.
+Direct main converse effort to two remaining questions for [A0008](../tasks/Yin_T_A0008_v2.md#completion-criteria) Branch (2).
+First, test \(\mathrm{EF}_p\) and \(\mathrm{EF}^\infty\) directly on the un-enlarged negative-determinant base groups \(G,H,H_p\) in [S48](Yin_S_A0048.md#decision-conditions).
+Second, determine on a single ring what additional positive-cone projective-class or \(p\)-adic rational evaluation-faithfulness (\(\mathrm{EF}^\infty\)) conditions force the coset and Sylow rank normalizations of [C661](../claims/Yin_C_A0661_v1.md#statement) and [C704](../claims/Yin_C_A0704_v1.md#statement) without losing normalization as in [C757](../claims/Yin_C_A0757_v1.md#statement) and [C758](../claims/Yin_C_A0758_v1.md#statement).
 
 ## Stable finiteness without normalization on the chosen elements
 

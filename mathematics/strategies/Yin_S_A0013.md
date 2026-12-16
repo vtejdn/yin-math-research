@@ -18,7 +18,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether a nonintegral rank forced by finite word data would also obstruct complete deletion, and distinguish recovery in an overgroup from recovery in the original group. |
+| priority | Test whether finite-word nonintegral ranks or exact finite-coset range supports (C763, including directed subtree generation without determinant hypotheses) decide deletion of the local commutation test, while separating overgroup recovery from recovery in the original group. |
 
 ## Current allocation
 
@@ -560,6 +560,8 @@ The [central test in S48](Yin_S_A0048.md#the-central-quotients) is designed to r
 For such an extension the determinant hypothesis of [the closure comparison](#closure-equality-from-the-sign-on-one-group) is unavailable.
 Test the coefficient of a nonzero power of the central generator against the kernel projection of an integral matrix.
 A nonconstant trace in the character variable would give some nonzero coefficient, for which the [single divergent matrix construction](#divergence-from-a-nonconstant-cyclic-trace) applies at its stated coefficient and group scope.
+When a finite-dimensional unitary representation gives a transcendental eigenvalue on each nonidentity element of a torsion-free abelian subgroup, the unreviewed [algebraic-arc argument](../drafts/Yin_D_A0133.md#statement) (using the [amenable-quotient finite-coset graph step](../drafts/Yin_D_A0132.md#returning-the-coefficients-to-the-kernel-group)) proposes a sign-free proof of rational descent.
+Finite quotients alone give only roots of unity and do not supply that hypothesis on the central extensions of S48.
 
 ## A support test on just one family of ranges
 

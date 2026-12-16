@@ -21,7 +21,7 @@ author: Yin
 | --- | --- |
 | parent | [Yin_S_A0046](Yin_S_A0046.md#the-counterexample-on-every-power) |
 | disposition | active |
-| priority | Keep one omitted word in a hyperlinear image. Compare the three possible orders of its central image and the effect on regular rank and evaluation. |
+| priority | First-priority discriminating route for A0008 and A0007; test algebraic tensor fillings, all-order vanishing-in-measure exclusions, and EF_p on the property-(T) diffuse hyperbolic level and central extensions (C753-C756, C761, C765, and C766), decide hyperlinearity versus all-dimension unitary exclusion beyond the eight-variable finite-quotient kernels (C760, C765, and C767 v2), and test split omitted-word quotient pairs for direct-product permanence. |
 
 ## Feedback and lineage
 
@@ -165,8 +165,13 @@ It does not exclude other finite quotients or approximate unitary representation
 
 ## Decision conditions
 
-A negative logarithm in a hyperlinear image is sufficient for A0007, including a construction through a larger hyperlinear group if the comparison is carried out there.
-On the original groups either find a deficient integral lift or compare **both** rational zero relations after proving the inverse condition.
-To attack products of groups satisfying the bound, quotient out different subsets of the omitted words and test the hypotheses separately on both images.
-Do not infer the bound on either image from stable finiteness alone.
-For A0006 a changing family of matrices with finite negative logarithms needs control of the matrix size, coefficient norm and template, or a mechanism producing one divergent integral matrix.
+1. **Evaluation faithfulness, trivial-character vanishing order, and tensor fillings for [A0008](../tasks/Yin_T_A0008_v2.md#completion-criteria) Branch (2):**
+   On the un-enlarged base and property-\((T)\) level groups of [C753](../claims/Yin_C_A0753_v1.md#statement), [C754](../claims/Yin_C_A0754_v1.md#statement), [C755](../claims/Yin_C_A0755_v1.md#statement), and [C765](../claims/Yin_C_A0765_v1.md#statement), both \(\mathcal P<0\) and \(\mathrm{SF}_+^\infty\) hold prior to the retracting extension \(W\), while saturated mod-\(p\) minors are excluded by [C761](../claims/Yin_C_A0761_v1.md#a-saturated-minor-is-impossible) and pure localization fails direct finiteness by [C758](../claims/Yin_C_A0758_v1.md#statement).
+   Test the original-extension inverse condition, the algebraic tensor filling comparison [C766 (17)](../claims/Yin_C_A0766_v1.md#the-coefficient-of-the-central-difference-from-a-filling), and exclusion of nonzero expressions vanishing to all orders in measure near \(\theta=0\), keeping rational versus residue-field kernel homology separated as in [C765](../claims/Yin_C_A0765_v1.md#conclusions).
+   Establishing \(\mathrm{EF}^\infty\) on any of these negative-determinant bases refutes \(\mathrm{EF}^\infty\Longrightarrow D\) and completes Branch (2) of A0008.
+2. **Hyperlinear image versus all-dimension unitary exclusion for [A0007](../tasks/Yin_T_A0007_v4.md#completion-criteria):**
+   A negative logarithm in any hyperlinear image of the punctured hyperbolic or central-extension presentations in [C755](../claims/Yin_C_A0755_v1.md#statement), [C756](../claims/Yin_C_A0756_v1.md#statement), [C757](../claims/Yin_C_A0757_v1.md#statement), or the property-\((T)\) determinant level of [C765](../claims/Yin_C_A0765_v1.md#statement) suffices to resolve A0007 negatively.
+   In the opposite direction, finite-quotient maps must first detect the adjacent-copy infinite-order elements missed by [C767 v2](../claims/Yin_C_A0767_v2.md#statement), and excluding hyperlinearity requires upgrading the quadratic trace stability of [C760](../claims/Yin_C_A0760_v1.md#statement) and the \(1/\sqrt8\) link-spectral gap of [C765](../claims/Yin_C_A0765_v1.md#the-hilbert-space-estimate) to arbitrary non-exact unitary Hilbert–Schmidt errors across unbounded dimensions.
+3. **Split omitted-word quotients for [A0008](../tasks/Yin_T_A0008_v2.md#completion-criteria) Branch (1) and fixed-template complexity for [A0006](../tasks/Yin_T_A0006_v2.md#contract):**
+   To test direct-product permanence \(D(Q_1)\wedge D(Q_2)\stackrel{?}{\Longrightarrow}D(Q_1\times Q_2)\) without hitting the common-central-element kill of [C757](../claims/Yin_C_A0757_v1.md#statement), quotient out complementary subsets of omitted words before central identification and verify \(D(Q_1)\) and \(D(Q_2)\) directly rather than from stable finiteness alone.
+   For A0006, separate growing-complexity sharp spectral bounds ([C762](../claims/Yin_C_A0762_v1.md#statement)) from fixed-template unbounded loss or a single \(\mathcal P=-\infty\) integral matrix.

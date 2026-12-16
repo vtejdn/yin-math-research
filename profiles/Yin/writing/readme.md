@@ -17,6 +17,14 @@ An overview may leave secondary technical details and exact intermediate steps t
 Organize the paper around its argument rather than research-log chronology.
 Choose wording, theorem organization and proof detail for the actual paper, checking every assertion, reference and contribution claim when adapting a model.
 
+<a id="notes-before-problem-resolution"></a>
+## Notes Before Problem Resolution
+
+Scope: Yin's mathematical manuscripts and research notes associated with open research problems.
+
+Until a research problem is completely resolved, write only standalone notes rather than full papers.
+Do not evaluate, propose, or plan full-paper manuscripts for partial or intermediate research progress.
+
 <a id="revision-scope-and-existing-edits"></a>
 ## Revision Scope and Existing Edits
 

@@ -90,6 +90,7 @@ Summability of the exponential of the negative scaled squared displacement for e
 Decay of the pair probabilities alone does not give the summability used here.
 At an infinite subgroup, relative property (T) excludes both this finite-return condition and the nonzero phase tests.
 For this remaining case investigate a method using algebraic specializations of the subgroup coefficients.
+The unreviewed [transcendental-eigenvalue arc deformation](../drafts/Yin_D_A0133.md#statement) tests one such specialization in finite-dimensional unitary representations without a determinant assumption, pending verification of [its branch-selection and subgroup-return steps](../drafts/Yin_D_A0133.md#reading-one-branch-of-the-twisted-graph).
 
 For a free quotient the [simultaneous optimizer](../claims/Yin_C_A0408_v1.md#decision-reviewed-simultaneous-ranks), independently reviewed in [R350](../audits/reviews/Yin_R_A0350_v1.md#simultaneous-ranks), gives the exact expected kernel support over the normal subgroup when its dimensions in the fixed center have a common grid.
 The [nilpotence theorem](../claims/Yin_C_A0409_v1.md#decision-reviewed-nilpotence-index) and [R351](../audits/reviews/Yin_R_A0351_v1.md#nilpotence-index) identify the optimal bound on the individual denominators with the supremal nilpotence index upstairs.
@@ -301,6 +302,7 @@ For a graph of virtually free groups and one conjugated tree action, the free in
 Test whether an induced module from a free subgroup \(L\) still splits when the scalar presentation of the simple has to be replaced by a presentation over the graph ring for the action of \(L\).
 The presentation can have nontrivial stabilizer coefficients at both edges and vertices.
 The cancellation of the off-diagonal traces in [C667 (29)](../claims/Yin_C_A0667_v1.md#orthogonal-complements) must then be checked after stabilizer induction.
+The working [strict Gurvits scaling note](../drafts/Yin_D_A0097.md#an-alternative-for-a-freely-acting-subgroup) records an alternative strict inequality in the freely acting case, while the unreviewed [neighboring-map rank formula with stabilizers](../drafts/Yin_D_A0088.md#a-rank-formula-for-neighboring-maps-with-stabilizers) supplies a candidate Hall-expansion presentation criterion on locally finite trees without resolving noncommutative stabilizer scaling at arbitrary valence.
 
 ## Taking more than two successive trees
 
@@ -310,6 +312,8 @@ This avoids assuming that each original action extends.
 For an action transitive on all three directions test simultaneous induction from the three localizations.
 Check whether the modules supported over one pair which survive the third localization can contribute a nonzero class after cyclic induction.
 A calculation only after restriction to the subgroup preserving each tree could lose the factor of three at issue.
+In the unreviewed [three-localization dual-relation-module draft](../drafts/Yin_D_A0088.md#duals-of-the-actual-relation-modules), intersecting the full localized duals is infinitely generated with noninjective tensor multiplication even on [a torsion-free transitive order-three extension](../drafts/Yin_D_A0088.md#a-torsion-free-transitive-action) of denominator one, showing that three-direction descent must select a smaller compatible finite subcomplex.
+The same draft records unverified [multi-ring word intersections](../drafts/Yin_D_A0088.md#intersections-for-arbitrary-words-with-a-common-vertex-ring) for the tuple-stabilizer case.
 
 ## Separation before restoring the scaling
 

@@ -189,6 +189,7 @@ The [review](../audits/reviews/Yin_R_A0640_v1.md#finding) covers a terminal pair
 If conjugation permutes several such chains the index can remain in the denominator.
 For three trees with mutually commensurable stabilizers in each factor, test a cyclic permutation of three different classes.
 The [index comparison in S36](Yin_S_A0036.md#the-index-of-a-stabilizer-of-classes) locates the remaining prime.
+The unreviewed [prime-index compatible-matrix and outer-fraction-removal calculation](../drafts/Yin_D_A0088.md#a-prime-cyclic-permutation-and-compatible-matrices) formulates this three-direction cyclic test under bounded vertex-tuple stabilizers and computes candidate middle-ring intersections in [the locally finite tree case](../drafts/Yin_D_A0088.md#removing-outer-fractions-from-a-middle-vertex-ring).
 A different action or a preserved class must retain the finite stabilizers at the end of the chain.
 
 ## A product transfer with a free factor

@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether a fixed expression can detect an interval of character ratios, allowing a bounded factor loss in mass. |
+| priority | Restrict fixed-expression rare-character and interval-ratio searches beyond fixed-right-factor cyclic sums (C764), semidirect products C_p^2 rtimes Gamma or block-Folner auxiliary systems (D114), and polylogarithmic-cycle adaptive bit-clock queries (D145) to non-solvable centralizer embeddings with nonamenable auxiliary intersections. |
 
 ## Feedback and lineage
 
@@ -78,6 +78,7 @@ Try a presentation with \(A\) already in the commutator subgroup and with no sma
 Check whether the same labels yield a sharp change of dimension when the relation \(x=z^i\) crosses an endpoint.
 A family allowing a bounded number of extra intervals would still have to give the meet on the specified interval.
 No detector satisfying the two estimates has been obtained.
+The unreviewed [character-ratio kernel draft](../drafts/Yin_D_A0114.md#statement) rules out all semidirect products \(C_p^2\rtimes\Gamma\) for bounded-term direct kernels and blockwise Følner auxiliary systems (even with expanding external labels) and forces [a nullity jump on centralizers or their line quotients](../drafts/Yin_D_A0114.md#a-jump-on-centralizers-or-their-central-quotients) whenever concentration occurs over a fixed finite scalar alphabet.
 A separate test for computing many character values is to bound the trace cost of implementing a diagonal projection on a binary character space, using the determinant of its compression against a second basis.
 
 ## Binary coordinates and arbitrary abelian groups of prime power order
@@ -98,6 +99,7 @@ These conditions are necessary limits on any attempt to implement the [lists in 
 Test whether the binary weight comparison can be evaluated more cheaply than a list of independent output labels.
 In using an auxiliary group, check both the error in rank and the trace of the auxiliary projection before taking the product.
 The cost of realizing such a projection in a rational expression is unresolved.
+In the same working draft, [affine-subspace Fourier estimates](../drafts/Yin_D_A0114.md#the-binary-majority-projection) exclude fixed rational expressions with small Følner quotients modulo an abelian normal subgroup on the binary majority projection, and [blockwise grid-support bounds on prime-power abelian groups](../drafts/Yin_D_A0114.md#exact-graphs-on-all-the-prime-power-groups) require an auxiliary block subgroup \(H_j\) and input translate meeting \(A\) in at least \(c\sqrt D\) elements.
 
 ## Absolute phases and individual divergence
 
@@ -158,6 +160,7 @@ This suffices for the [rationality question in S44](Yin_S_A0044.md#descent-witho
 It leaves the original ratio test of C672 open.
 A polynomial saving in the size of a character space is too expensive for that test, where the desired relative mass times the logarithm of the prime must diverge.
 For a direct counterexample to determinant class, look for a pair of operations with greater logarithmic loss on the sparse part or a construction that permits a much denser selection.
+In infinite-order cyclic directions [C764](../claims/Yin_C_A0764_v1.md#decision-reviewed-cyclic-functions) also rules out unbounded trace compression from bounded linear combinations with fixed affiliated right factors, while the unreviewed [torsion-free half-projection selection draft](../drafts/Yin_D_A0145.md#what-survives-in-the-torsion-free-construction) pairs direct graphical-\(C(6)\) selection on free orbits with [adaptive decision-tree and fixed-bit obstructions](../drafts/Yin_D_A0145.md#an-obstruction-for-adaptive-observations-of-the-clock) on bit-permutation clocks.
 
 ## Selecting the position through commutation
 

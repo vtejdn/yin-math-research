@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Resolve or refute the single open central-relation candidate C633; curtail further incremental jump-lifting relaxations on locally indicable extensions (where individual determinant class is already covered by C513) unless testing an explicit negative-determinant counterexample candidate. |
+| disposition | paused |
+| priority | Paused (with no subroutes) after C633 v3 settled the auxiliary central-extension equivalence and sufficient determinant criterion; reopen only for an explicit negative-determinant counterexample candidate over a bi-ordered quotient or a jump-free global mechanism escaping the C568 and L109 period obstructions. |
 
 ## Mechanism
 

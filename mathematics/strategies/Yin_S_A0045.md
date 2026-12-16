@@ -21,7 +21,7 @@ author: Yin
 | --- | --- |
 | parent | [Yin_S_A0041](Yin_S_A0041.md#route) |
 | disposition | active |
-| priority | Test how far the subgroup comparison extends beyond virtually abelian subgroups. Compare rank and moment limits for a group mapping into a sofic group. |
+| priority | With all abelian subgroups (C724) and amenable quotients modulo S(G) (C728) settled under single-group D(G), restrict active tests strictly to nonabelian locally virtually abelian subgroups inside S(G) via directed-union rank continuity. |
 
 ## Feedback and lineage
 
@@ -106,6 +106,7 @@ It suffices for the image of \(H\) in \(G/S(G)\) to be amenable.
 In particular a virtually abelian intersection gives the answer at once.
 All these positive conclusions hold for every conjugation-stable coefficient field by [C725](../claims/Yin_C_A0725_v1.md#decision-reviewed-changes-of-field).
 The argument uses no bound on a direct power or a free extension.
+An unreviewed [direct Følner-window calculation in amenable quotients](../drafts/Yin_D_A0132.md#comparing-the-filtrations-on-finite-sets) also extracts [a finite-coset linear relation over the kernel subgroup](../drafts/Yin_D_A0132.md#a-relation-on-finitely-many-cosets) without determinant or torsion hypotheses when the subgroup intersection is already a field.
 
 The [joint trace calculation of C726](../claims/Yin_C_A0726_v1.md#decision-reviewed-tracial-limits) allows extra integral matrices in the same model, with the original labels retained.
 In [C727](../claims/Yin_C_A0727_v1.md#decision-reviewed-common-supremum), take the supremum of the intersection objective over all joint models before selecting near maximizers.

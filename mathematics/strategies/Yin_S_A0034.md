@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Determine how much arithmetic control can coexist with convergence of the regular trace and coordinate the separate permanence question in S42. |
+| priority | Verify the D99 minor-counting and vanishing-proportion Galois threshold a(c)^2 for simultaneous word-trace models, focus remaining arithmetic analysis on single-distribution models without simultaneous Galois control, and coordinate free-product permanence in S42. |
 
 ## Current question and mechanism
 
@@ -70,6 +70,8 @@ Indeed the integral norm of one minus a nontrivial root of unity controls the pr
 The rank distance on a finite linear group can then be compared uniformly with a permutation action.
 This excludes recovery of the regular trace on a nonsofic group by such averaging.
 It leaves the case of a proportion tending to zero, and it does not prescribe a concentration estimate for a single chosen embedding.
+The unreviewed [minor-counting and conjugate-clustering draft](../drafts/Yin_D_A0099.md#how-small-a-proportion-of-galois-embeddings-suffices) derives the candidate sharp vanishing-proportion threshold \(a(c)^2=(c/(1+\log(1+\log(1/c))))^2\) separating soficity from finite-unitary-model hyperlinearity, extends vanishing-proportion rank control to [infinite-image matrices over arbitrary number fields](../drafts/Yin_D_A0099.md#small-selections-over-arbitrary-number-fields) without unitarity or CM hypotheses, and treats [bounded-degree totally real or CM Galois-bounded microstates](../drafts/Yin_D_A0099.md#relation-to-galois-bounded-microstates).
+Verify this threshold and focus any further arithmetic lower-bound work on single-embedding distributions lacking simultaneous conjugate control.
 
 ## The remaining free product question
 

@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Primary microstate-free and order-free analytic route for non-sofic, non-orderable discrete groups; use the proved positive-generator degree-one linearization and five-term M_k(C) partial-trace free-Itô drift identity (C637) to test positive-time circle Hilbert-transform integration by parts (Voi99-U004) and short-time arithmetic boundary bounds. |
+| priority | Third-priority unconditional operator-analytic counterbalance for A0006, A0001, and A0004 (complementing the conditional determinant-class descent of S44 and C737); execute positive-time circle Hilbert-transform integration by parts (Voi99-U004) for t >= t_0 > 0 and short-time arithmetic boundary calibration on the proved five-term M_k(C) partial-trace free-Itô drift (C637). |
 
 ## Current question and mechanism
 

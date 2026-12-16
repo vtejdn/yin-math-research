@@ -18,7 +18,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Use compatible ranks to test a single group beyond split extensions with a locally finite kernel. Keep the product problem and the converse separate. |
+| priority | Prioritize the C766 central-extension algebraic tensor filling test and original-extension inverse test (separating EF_p(Q) and localization-kernel idempotence from growing-complexity C762 approximations), alongside single-group compatible-rank exclusions beyond local hypercentral p-kernels and four-term supports (C752) and separate split-word direct-product tests. |
 
 ## Feedback and lineage
 
@@ -54,6 +54,7 @@ Three previously separate investigations reduce to one shared algebraic-analytic
   2. On a finitary linear action in characteristic \(p\) the vector permutation trace can lose arbitrarily many powers of \(p\) in normalization.
      The [centralizer restriction of C638](../claims/Yin_C_A0638_v1.md#decision-reviewed-centralizer-restriction) avoids that normalization when a locally finite normal subgroup has infinite nontrivial conjugacy classes and zero Jacobson radical over \(\mathbb F_p\).
      It does not apply directly to a nontrivial locally finite \(p\)-group.
+     In the unreviewed [minimal-support locally finite \(p\)-group draft](../drafts/Yin_D_A0090.md#the-remaining-central-obstruction), idempotent-ultrafilter retractions force finite conjugacy orbits in bounded-exponent normal nilpotent subgroups and isolate a central element of order \(p\) in the restricted subgroup killed by all finitary complex linear representations, pending comparison with the local series conditions of C688.
 
 ## Single-group restriction by conjugation
 
@@ -202,6 +203,7 @@ If the intersection of kernels of maps to sofic groups satisfies this criterion 
 A nontrivial locally finite normal subgroup prevents the ideal criterion itself.
 Test the image of the obstruction after passage to the quotient by this subgroup.
 For an abelian kernel use a character component and track the power of the prime lost by choosing it before normalizing the rank.
+The unreviewed [local-series and three-term affine obstruction draft](../drafts/Yin_D_A0110.md#a-three-term-obstruction-to-lifting-the-ideal-argument-and-a-rank-test-by-powers) develops a two-step \(O_p(\log^2(2+s))\) character selector answering [the directed-union projection question](../drafts/Yin_D_A0110.md#a-consequence-for-directed-unions) and localizing fixed-column exclusion across [central or finite-\(A\)-orbit normal \(p\)-series](../drafts/Yin_D_A0110.md#a-central-series-inside-the-local-normal-primary-subgroup), while exhibiting [a finitely generated solvable double-obstruction group](../drafts/Yin_D_A0110.md#combining-the-two-obstructions-in-one-finitely-generated-group) where both local series conditions fail.
 
 The [diagonal family of S43](Yin_S_A0043.md#the-central-line) supplies the simultaneous determinant and evaluation conclusions even in the presence of a central Prüfer subgroup killed by all maps to sofic groups.
 The mixed products in that family enter its defining tests, so these examples do not establish permanence for a pair chosen in advance.

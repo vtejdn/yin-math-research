@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek a common height for the automorphisms in the dyadic example, or exhibit a finite list with negative total cost using their action. |
+| priority | Second-priority discriminating route for A0007 and A0008; decide the C751 single-projection-graph and single-shear height inequality on the dyadic hyperlinear nonsofic group P and its three-generator subgroup P_1 by testing subspaces coupling the two dilation coordinates and the height missed by fixed finite precisions. |
 
 ## Feedback and lineage
 
@@ -53,6 +53,7 @@ A finite obstruction must match summands using several actions while keeping all
 One possible source of a common height is the logarithmic covolume in finite models.
 Another is the restriction of heights from direct powers through tensoring with a fixed auxiliary subspace.
 The latter must respect all the transports simultaneously even when the factors used for different summands are permuted.
+Unreviewed working drafts analyze both sources: [finite-table rational-subspace heights and invertible-row limits](../drafts/Yin_D_A0101.md#a-test-using-heights-of-rational-subspaces) together with [lattice-Gaussian kernel masses](../drafts/Yin_D_A0111.md#a-function-of-integral-observations) on the negative central summand, and [typical-word tensor-power conditioning](../drafts/Yin_D_A0109.md#a-strict-comparison-and-its-powers) paired with [a tree-end linear-drift counterexample](../drafts/Yin_D_A0109.md#a-stationary-family-without-a-fixed-point-in-that-family) showing that factor-symmetrized stationarity on one height orbit fails without prior twist pinning or [iterated-mean interchange on the LEF tensor semigroup](../drafts/Yin_D_A0109.md#tensor-twists-on-an-exhaustion-of-finite-tables).
 
 ## Next step and decision conditions
 
@@ -119,3 +120,4 @@ The [finite image calculation](../claims/Yin_C_A0751_v1.md#what-the-prime-contri
 The kernel of the resulting recurrence modulo \(p^a\) has length at most \(2a\) per cycle of length tending to infinity.
 The height in this example is invariant, so this is a limitation of recovery, without providing the [strict loss needed in S22](Yin_S_A0022.md#a-test-on-a-single-graph-over-the-dyadic-kernel).
 Test the part missed by fixed precisions under conjugation by the two linear actions before using the shear.
+In [the unreviewed central-cover oscillation test](../drafts/Yin_D_A0109.md#a-necessary-oscillation-on-central-covers), any negative determinant forces linear total variation along alternating central two-group cover towers on which every fixed modular image rank from C681 has vanishing mean change.

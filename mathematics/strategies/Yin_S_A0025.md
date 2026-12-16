@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek fixed size on torsion-free groups and bounded support in the unrestricted case via multi-prime simultaneous rank-loss compression, linear-circuit complexity, four-corner nonabelian Fourier-intertwiner tensor prices, and fixed-base dyadic Hadamard-butterfly cross-term bounds (L109); single-prime p-adic completed rational evaluation and direct-power permanence proceed in Yin_S_A0037. |
+| priority | With growing-complexity spectral accuracy settled on single stably finite finitely presented groups (C761 and C762) and fixed-right-factor cyclic residual compression excluded (C764), suspend accuracy-only refinements and focus on fixed torsion-free matrix size and fixed-template loss surviving expression and circuit overhead (C482, C485, and L109). |
 
 ## Feedback and lineage
 
