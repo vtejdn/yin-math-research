@@ -10,7 +10,7 @@ author: Yin
 | --- | --- |
 | [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Determine the common scalar subfield $F=\bigcup_{J\in\mathcal G}(D_{\mathbb Q}(J)\cap\mathbb C)$ across discrete and torsion-free group classes under individual determinant class, and establish fixed-word complex rank convergence under $-Ck$ linear-pencil determinant bounds. |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Transfer closed rank lattices from algebraic to complex coefficients on torsion-free groups under individual determinant class and identify the remaining algebraic rank obligation. |
-| [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#contract) | Compare algebraic and complex matrix ranks on the universal finitely presented torsion-free group while keeping the group fixed in each integral determinant test. |
+| [Yin_T_A0004_v2](../tasks/Yin_T_A0004_v2.md#contract) | Compare algebraic and complex matrix ranks on the universal finitely presented torsion-free group while keeping the group fixed in each integral determinant test. |
 | [Yin_T_A0005_v1](../tasks/Yin_T_A0005_v1.md#contract) | Transfer the bounded-torsion rank lattice $\frac{1}{\ell(G)}\mathbb Z$ from algebraic to complex coefficients under determinant-class bounds, interfacing with Artinian and $K_0$-induction tests in Yin_S_A0036. |
 
 ## Route

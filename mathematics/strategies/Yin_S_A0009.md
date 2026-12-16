@@ -8,7 +8,7 @@ author: Yin
 | Task | Scope |
 | --- | --- |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Test whether positive-characteristic zero-divisor product tables can lift to a complex scalar zero divisor refuting integer kernel dimension, or establish fixed-group support exclusions. |
-| [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#contract) | Detect or exclude a complex zero product supported on subsets of a verified positive-characteristic product table in a finitely presented torsion-free group by its geometric coefficient equations and their reductions. |
+| [Yin_T_A0004_v2](../tasks/Yin_T_A0004_v2.md#contract) | Detect or exclude a complex zero product supported on subsets of a verified positive-characteristic product table in a finitely presented torsion-free group by its geometric coefficient equations and their reductions. |
 
 ## Route
 

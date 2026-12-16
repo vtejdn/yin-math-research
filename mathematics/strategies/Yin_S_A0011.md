@@ -8,7 +8,7 @@ author: Yin
 | Task | Scope |
 | --- | --- |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Detect failure of integrality by rational matrices on bounded direct powers of the original group. |
-| [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#contract) | Test signed integral products, alternating tensors of left supports, and direct-power rational rank descent on finitely presented torsion-free groups. |
+| [Yin_T_A0004_v2](../tasks/Yin_T_A0004_v2.md#contract) | Test signed integral products, alternating tensors of left supports, and direct-power rational rank descent on finitely presented torsion-free groups. |
 
 ## Route
 

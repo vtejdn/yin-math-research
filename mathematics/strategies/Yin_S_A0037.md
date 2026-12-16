@@ -11,7 +11,7 @@ author: Yin
 | [Yin_T_A0008_v2](../tasks/Yin_T_A0008_v2.md#contract) | Settle mixed direct-product permanence and its implication $D(G)\Longrightarrow D^\infty(G)$ alongside single-group modular stable finiteness and $p$-adic rational evaluation faithfulness (Branch 1 of the intrinsic characterization contract). |
 | [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Determine how single-group $p$-adic compatible-rank deficits and direct-power determinant permanence constrain individual determinant class and separate exact rational-evaluation kernels from growing-complexity approximations (C663, C673, C762). |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Test whether integral rank and determinant bounds on a torsion-free group persist on finite direct powers and force positive-characteristic matrix stable finiteness on $G$ itself. |
-| [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#contract) | Decide direct-power determinant and rank stability on finitely presented torsion-free groups where positive-characteristic one-sided inverse lifts would obstruct direct-power closure. |
+| [Yin_T_A0004_v2](../tasks/Yin_T_A0004_v2.md#contract) | Decide direct-power determinant and rank stability on finitely presented torsion-free groups where positive-characteristic one-sided inverse lifts would obstruct direct-power closure. |
 
 ## Route
 

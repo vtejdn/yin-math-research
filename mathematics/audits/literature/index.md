@@ -516,3 +516,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Opp25 unaudited discovery overview](Opp25/readme.md#unaudited-discovery-overview) | Cosine matrices, link graph spectra and a property (T) criterion for partite complexes. |
 | [LZ08 unaudited discovery overview](LZ08/readme.md#unaudited-discovery-overview) | Dimension expansion from a conjugation spectral gap in finite-dimensional irreducible representations. |
 | [LLL26 unaudited discovery overview](LLL26/readme.md#unaudited-discovery-overview) | Binary multiple-unicast coding, rational matrix distances and routing bounds. |
+| [Sta07 unaudited discovery overview](Sta07/readme.md#unaudited-discovery-overview) | Deletion and restriction for regions of real arrangements. |
+| [BV19 unaudited discovery overview](BV19/readme.md#unaudited-discovery-overview) | Polynomial threshold functions, random cube spans and probabilities for sums of signs. |
+| [BV19/Yin_U001](BV19/Yin_U001.md#bv19-u001) | Local exponent error in §6.1 of arXiv v3, a sufficient replacement and the distinct cutoff in another version. |
+| [GMP21 unaudited discovery overview](GMP21/readme.md#unaudited-discovery-overview) | Resonance chambers and the restriction of the threshold arrangement. |
+| [Xie26 unaudited discovery overview](Xie26/readme.md#unaudited-discovery-overview) | Counting threshold functions and restricted arrangements using spans of random sign vectors. |

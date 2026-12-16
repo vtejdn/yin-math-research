@@ -1,0 +1,85 @@
+---
+author: Yin
+---
+# The complex-coefficient strong Atiyah conjecture for finitely presented torsion-free groups
+
+## Contract
+
+### Original question
+
+Let \(G=\langle S\mid R\rangle\) (\(|S|<\infty\), \(|R|<\infty\)) range over all finitely presented torsion-free discrete groups.
+Let \(\lambda_G\) be the left regular representation of \(G\) on \(\ell^2(G)\), and equip \(\mathcal N(G)=\lambda_G(G)''\) with its group trace \(\tau_G(T)=\langle\delta_e,T\delta_e\rangle\).
+For integers \(m,n\ge 1\) and \(A\in M_{m,n}(\mathbb CG)\), let \(\lambda_G(A):\ell^2(G)^n\to\ell^2(G)^m\) act by entrywise left convolution, and let \(p_A\in M_n(\mathcal N(G))\) denote the orthogonal projection onto \(\ker\lambda_G(A)\).
+Determine whether every finitely presented torsion-free group \(G\) and every matrix \(A\in M_{m,n}(\mathbb CG)\) satisfy
+\[
+ \dim_{\mathcal N(G)}\ker\lambda_G(A)
+   =(\operatorname{Tr}_n\otimes\tau_G)(p_A)\in\mathbb Z_{\ge 0},
+\]
+where \(\operatorname{Tr}_n\) is the usual trace on \(M_n(\mathbb C)\) (\(\operatorname{Tr}_n(I_n)=n\)).
+
+### Scope boundaries and relation to the full torsion-free conjecture
+
+Denote the assertion here by \(\mathsf A_{\rm fp}\) and the assertion for all torsion-free groups in [A0001](Yin_T_A0001_v1.md#contract) by \(\mathsf A\).
+The tests include every complex matrix, without a cellular realization requirement.
+The entries use only finitely many group elements, even in the full question.
+Embedding in a finitely presented torsion-free group suffices to test a subgroup, since left convolution splits over its right cosets and its trace uses the identity coset.
+For example the word problem on a finite generating list for any subgroup of a finitely presented group is computably enumerable, as one sees by enumerating formal consequences of a presentation on fixed representatives of the list.
+Thus finite generation alone does not supply such an embedding argument.
+
+### Completion criteria
+
+Either prove \(\dim_{\mathcal N(G)}\ker\lambda_G(A)\in\mathbb Z_{\ge 0}\) for every finitely presented torsion-free group \(G\) and every finite complex group-ring matrix \(A\in M_{m,n}(\mathbb CG)\), or exhibit an explicit finitely presented torsion-free group \(G\) and a matrix \(A\in M_{m,n}(\mathbb CG)\) whose kernel has provably nonintegral von Neumann dimension.
+Completion requires a full proof or fully verified counterexample chain with no unresolved mathematical dependencies, together with an independent full-chain review covering the exact contract.
+
+## Starting evidence
+
+### One universal group and two different failures
+
+By [C413](../claims/Yin_C_A0413_v1.md#two-elements-of-a-finitely-presented-group) and [R355](../audits/reviews/Yin_R_A0355_v1.md#conjugacy-orbit), one finitely presented torsion-free group \(U\) contains every countable recursively presentable torsion-free group.
+Consequently \(\mathsf A_{\rm fp}\) is equivalent to integrality for this single group.
+By [C779](../claims/Yin_C_A0779_v1.md#a-single-direct-power) and [R731](../audits/reviews/Yin_R_A0731_v1.md#finding), one may even use only integral matrices over \(U\), since each necessary finite direct power of a finitely presented torsion-free group again embeds in \(U\).
+
+The [alternatives of C413](../claims/Yin_C_A0413_v1.md#two-ways-in-which-the-test-could-fail) concern pencils \(M_i=A_0+bA_1+s^{-i}bs^i A_2\) on this group for positive odd \(i\).
+If \(\mathsf A_{\rm fp}\) fails, one fixed integral triple has **actual** nullities dense in \([0,1]\).
+If \(\mathsf A_{\rm fp}\) holds and \(\mathsf A\) fails, there are injective samples of a fixed triple along which the logarithm of the determinant tends to \(-\infty\).
+The latter is a limiting obstruction relevant to [A0006](Yin_T_A0006_v2.md#contract).
+
+### Computability and the separate continuity condition
+
+Use \(\mathsf R\) for complete deletion in [A0003](Yin_T_A0003_v3.md#contract).
+Let \(\mathsf C\) mean that on each finitely generated torsion-free group the nullity of each integral Gram matrix is computable with the word problem of that group as oracle.
+The algorithm may depend on both the group and the matrix.
+Then [C447 (1)](../claims/Yin_C_A0447_v1.md#statement) and [R389](../audits/reviews/Yin_R_A0389_v1.md#rank-jumps) give
+\[
+    \mathsf A\iff(\mathsf A_{\rm fp}\wedge\mathsf C)
+              \iff(\mathsf A_{\rm fp}\wedge\mathsf R).
+\]
+With \(\mathsf A_{\rm fp}\), individual determinant-class finiteness for integral Gram matrices on groups of word-problem degree \(0'\) also suffices for \(\mathsf A\) by C447 (9).
+
+The continuity conclusion of C447 under \(\neg\mathsf A\) uses \(\mathsf C\) for rational matrices or \(\mathsf R\) for complex matrices.
+Continuity on marked torsion-free groups for each integral matrix also suffices together with \(\mathsf A_{\rm fp}\), by density in C413 for the two-generator test, or by the finite word tests in C447.
+Indeed the nonintegral kernel dimension of an integral matrix supplied by failure of \(\mathsf A\) in C447 would persist on a neighborhood, which has a realization in a finitely presented torsion-free group by the word-test construction there.
+These statements do not deduce marked continuity from \(\mathsf A\).
+
+## Current decision
+
+[Selected decision](#decision-corrected-evidence)
+
+## Lifecycle and completion
+
+### Decision corrected-evidence
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-16T15:31 |
+| status | active |
+| authority | Yin requested continued research on A0001 through A0006 under the framework, including this unchanged finitely presented case. |
+| reason | The two implications for the universal group and the definition of computability replace the inaccurate starting evidence of v1. The coefficient field, class, completion standard and previous authorization remain unchanged. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| contract | [Contract](#contract) | Integer von Neumann kernel dimension for all finite complex group-ring matrices over finitely presented torsion-free discrete groups. |
+| support | [Earlier decision](Yin_T_A0004_v1.md#decision-initial) | The continuing assignment and original question only. The starting evidence there conflated the two alternatives in C413 and identified computability in C447 with marked continuity. |
+| support | [C413](../claims/Yin_C_A0413_v1.md#decision-reviewed-conjugacy-orbit) | The two universal group alternatives and the density of recursive realizations. |
+| support | [C447](../claims/Yin_C_A0447_v1.md#decision-reviewed-rank-jumps) | Computability, deletion and the limiting witness, with the separate hypotheses of the continuity statements. |
+| support | [C779](../claims/Yin_C_A0779_v1.md#decision-reviewed-corner-transfer) | Integral tests on finite powers of torsion-free groups. |

@@ -10,7 +10,7 @@ author: Yin
 | --- | --- |
 | [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Establish microstate-free and order-free lower bounds and determinant-class criteria for omitted-zero logarithmic group-ring determinants by controlling the exact $M_k(\mathbb C)$-partial-trace free-Itô resolvent drift (C637) along left-multiplicative free unitary Brownian liberation paths from $F_r$ to $G$. |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Probe near-zero singular-value accumulation and rank-one right-commutator kernel defects on arbitrary torsion-free groups without finite-dimensional approximations or group orderings via free-Itô partial-trace resolvents and cross-corner two-sided pencil resolvents coupled to group comultiplication. |
-| [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#contract) | Apply microstate-free liberation drift and comultiplication resolvent bounds to finitely presented torsion-free groups admitting no nontrivial finite-dimensional linear representations and to the universal finitely presented torsion-free group $U$. |
+| [Yin_T_A0004_v2](../tasks/Yin_T_A0004_v2.md#contract) | Apply microstate-free liberation drift and comultiplication resolvent bounds to finitely presented torsion-free groups admitting no nontrivial finite-dimensional linear representations and to the universal finitely presented torsion-free group $U$. |
 
 ## Route
 

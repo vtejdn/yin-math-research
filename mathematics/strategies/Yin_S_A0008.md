@@ -8,7 +8,7 @@ author: Yin
 | Task | Scope |
 | --- | --- |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Seek a scalar counterexample over the complex numbers by lifting a fixed finite zero product in an actual torsion-free group. |
-| [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#contract) | Test whether the collected four-line supports and coefficient equations can yield a finite complex zero product in the finitely presented torsion-free cone group. |
+| [Yin_T_A0004_v2](../tasks/Yin_T_A0004_v2.md#contract) | Test whether the collected four-line supports and coefficient equations can yield a finite complex zero product in the finitely presented torsion-free cone group. |
 
 ## Route
 

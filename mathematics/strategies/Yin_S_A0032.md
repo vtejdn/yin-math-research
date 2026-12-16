@@ -10,7 +10,7 @@ author: Yin
 | --- | --- |
 | [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Test the lower bound of zero on mixed direct products of groups satisfying it on all their own finite direct powers. |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Retain integral complex ranks across mixed direct products of finitely presented torsion-free nonsofic groups. |
-| [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#contract) | Upgrade recursively presentable torsion-free nonsofic witnesses (which embed into the universal group $V_*$) to explicit two-generator finite presentations with polynomial-time word algorithms. |
+| [Yin_T_A0004_v2](../tasks/Yin_T_A0004_v2.md#contract) | Upgrade recursively presentable torsion-free nonsofic witnesses (which embed into the universal group $V_*$) to explicit two-generator finite presentations with polynomial-time word algorithms. |
 
 ## Route
 

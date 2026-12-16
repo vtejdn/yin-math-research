@@ -11,7 +11,7 @@ author: Yin
 | [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Reduce uniform and individual determinant-bound tests to positive integral matrices that become the identity in all finite-dimensional linear representations. |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Preserve the additive nullity group of arbitrary complex matrices when embedding torsion-free groups into two-generator representation-trivial overgroups. |
 | [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Establish the forward closure-equality transfer $D_Q=R_Q\Rightarrow D_V=R_V$ across the representation-trivial two-generator embedding $Q\hookrightarrow V(Q)$. |
-| [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#contract) | Construct a single finitely presented two-generator torsion-free universal test group $V_*$ admitting no nontrivial finite-dimensional linear representations. |
+| [Yin_T_A0004_v2](../tasks/Yin_T_A0004_v2.md#contract) | Construct a single finitely presented two-generator torsion-free universal test group $V_*$ admitting no nontrivial finite-dimensional linear representations. |
 | [Yin_T_A0005_v1](../tasks/Yin_T_A0005_v1.md#contract) | Preserve the least common multiple of finite subgroup orders across identity-augmentation and representation-trivial embeddings. |
 
 ## Route

@@ -13,7 +13,7 @@ author: Yin
 | [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Compare omitted-zero logarithms across central characters and coefficient norms while keeping matrix template complexity fixed. |
 | [Yin_T_A0005_v1](../tasks/Yin_T_A0005_v1.md#contract) | Recover the exact complex rank contribution of each character of a finite cyclic central kernel over a torsion-free property-(T) quotient. |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Test complex rank integrality on the torsion-free infinite cyclic central extension via the character distribution of twisted matrix ranks. |
-| [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#contract) | Test complex rank integrality on the finitely presented torsion-free property-(T) central extension (C756 and C765) whose rational and finite-quotient tests miss free-kernel homology classes. |
+| [Yin_T_A0004_v2](../tasks/Yin_T_A0004_v2.md#contract) | Test complex rank integrality on the finitely presented torsion-free property-(T) central extension (C756 and C765) whose rational and finite-quotient tests miss free-kernel homology classes. |
 | [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Test whether a rational projection over the central extension can have nonconstant fiber trace along the infinite-order central generator. |
 
 ## Route

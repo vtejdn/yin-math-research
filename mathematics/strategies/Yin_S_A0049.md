@@ -10,7 +10,7 @@ author: Yin
 | --- | --- |
 | [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Decide individual determinant-class finiteness $\mathcal P_G(B)>-\infty$, fixed-size complexity bounds, and the generator linear-pencil specific potential-entropy rate $h_{\mathrm{pot}}(G;S)>-\infty$ across discrete and torsion-free groups via Gaussian-covariance duality, planar and torus subharmonic Riesz bounds, and amortized submodular heights. |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Supply or refute microstate-free and sign-free $-C_{G,S} k$ linear-pencil logarithmic lower bounds and graph-of-groups permanence feeding complex rank continuity (C726) and algebraic-to-complex coefficient transfer (S24) on torsion-free groups. |
-| [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#contract) | Test $h_{\mathrm{pot}}(G;S)>-\infty$ and local subharmonic Riesz-mass bounds on the universal finitely presented torsion-free group $U$ and on the representation-trivial torsion-free group $V_*$ (C561). |
+| [Yin_T_A0004_v2](../tasks/Yin_T_A0004_v2.md#contract) | Test $h_{\mathrm{pot}}(G;S)>-\infty$ and local subharmonic Riesz-mass bounds on the universal finitely presented torsion-free group $U$ and on the representation-trivial torsion-free group $V_*$ (C561). |
 
 ## Route
 

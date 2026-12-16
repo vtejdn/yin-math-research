@@ -10,7 +10,7 @@ author: Yin
 | --- | --- |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Prove triviality of scalar rational kernel projections and exclude rank-one right-commutator sums on a fixed finite marking, establishing that the affiliated division closure is a division ring. |
 | [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Decide how far the local commutation condition can be removed for finitely generated torsion-free groups via rational kernel-projection membership and rank-one commutator range separation. |
-| [Yin_T_A0004_v1](../tasks/Yin_T_A0004_v1.md#contract) | Test division-closure regularity, recursive word-problem trace constraints, and conjugacy-orbit rank stability on finitely presented torsion-free groups and the single universal group $U$. |
+| [Yin_T_A0004_v2](../tasks/Yin_T_A0004_v2.md#contract) | Test division-closure regularity, recursive word-problem trace constraints, and conjugacy-orbit rank stability on finitely presented torsion-free groups and the single universal group $U$. |
 | [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Detect a single integral matrix with divergent negative logarithmic integral from failure of abelian-subgroup descent or failure of local-commutation deletion. |
 
 ## Route
@@ -182,10 +182,13 @@ This disposes of the transcendental alternative in C778 under the tests on power
 
 A necessary condition for a failure under bounded nilpotence is
 \[
-         \liminf_{j\to\infty} j^{-2}\log_2 d_{\mathbb Q}(G^j)\ge 5/8 .
+         \liminf_{j\to\infty} j^{-2}\log_2 d_{\mathbb Q}(G^j)\ge 1 .
 \]
-Here \(d_{\mathbb Q}\) uses only integral matrices, whereas the phase estimate in C455 was applied there to complex regular ranks.
-For complex coefficients even \(d(G^2)<8\) suffices for deletion by the finite estimate.
+Here \(d_{\mathbb Q}\) uses only integral matrices.
+In [C799](../claims/Yin_C_A0799_v1.md#decision-reviewed-resonance) and [R751](../audits/reviews/Yin_R_A0751_v1.md#finding), conditioning on an essential boundary point of a binary function gives at least the real resonance chamber count \(R_n\) of positive-measure patterns on \(n\) inputs.
+The coefficient one is optimal for arbitrary binary functions by the arc example.
+For complex coefficients \(d(G^n)<R_n\) for a single \(n\) suffices for deletion.
+The separate two-coordinate test \(d(G^2)<8\) in C789 can be stronger at that size.
 Neither test rules out every torsion-free group as a source of failure.
 
 ## Which maximal ideals can be missed
