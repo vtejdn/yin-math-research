@@ -244,6 +244,23 @@ Splitting along subspaces where the dimension inequality is sharp and excluding 
 For other groups of order eight the comparison of centralizers must account for noncommuting involutions.
 For larger elementary abelian groups test whether the signed cover forces a subspace where the dimension inequality becomes an equality.
 
+## Testing the same denominator inside the group
+
+For a fixed group \(G\) write \(\mathcal F(G)\) for its finitely generated subgroups with finite abelianization.
+By [C821 v2](../claims/Yin_C_A0821_v2.md#decision-reviewed-common-denominator) and [R775](../audits/reviews/Yin_R_A0775_v1.md#finding),
+\[
+               d(G)=\operatorname{lcm}_{P\in\mathcal F(G)}d(P).
+\]
+In particular a violation in \(G\) gives a complex matrix on such a \(P\) violating even the larger allowed denominator \(\ell(G)\).
+The proof uses the greatest extension of compatible Sylvester ranks from [C820](../claims/Yin_C_A0820_v1.md#decision-reviewed-coproduct-ranks) and [R773](../audits/reviews/Yin_R_A0773_v1.md#finding).
+Adjoining a free factor supplies a minimal corner while the crossed product in that corner is indexed by the original group.
+The denominator assertion follows on returning to \(G\).
+
+The family \(\mathcal F(G)\) is directed since the images of two subgroups in the abelianization of their join generate a finite abelian group.
+For a bounded torsion example one can thus include finitely many finite subgroups whose orders already have least common multiple \(\ell(G)\).
+In particular look for an obstruction with the same allowed denominator and with finite abelianization throughout the search.
+The reduction alone gives no bound on the size of a violating matrix.
+
 ## Next step and decision conditions
 
 1. **Finite-order cyclic-character kernel dimensions on property-(T) central quotients.**

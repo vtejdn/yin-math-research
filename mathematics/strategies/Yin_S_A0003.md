@@ -144,6 +144,11 @@ The chosen subgroup has finite abelianization both before and at the limit, and 
 Here one need not assume integrality at the limit.
 Thus for [the cosets in C809](../claims/Yin_C_A0809_v1.md#statement), on such a family test for this loss on the original letters even if the ranks of the coefficients tend to zero.
 
+[C821 v2](../claims/Yin_C_A0821_v2.md#decision-reviewed-common-denominator) and [R775](../audits/reviews/Yin_R_A0775_v1.md#finding) give the same detection of marked and tracial jumps on subgroups with finite abelianization for complex ranks with a common denominator there.
+The denominator hypothesis concerns the limit, with no bound at the approximants.
+To get injective square matrices in approximating groups with a common denominator greater than one, the ordinary submatrix argument in C815 still needs a replacement.
+Test whether adjoining one fixed free factor can supply a system of matrix units that works on the whole sequence.
+
 ## First discriminating step
 
 Because finite-interval and rational-conjugacy graph approximations are settled by [C377 v12](../claims/Yin_C_A0377_v12.md#decision-reviewed-rationally-conjugate-edges), active work targets the marked-continuity and computability questions separated by [C447](../claims/Yin_C_A0447_v1.md#decision-reviewed-rank-jumps), [C448](../claims/Yin_C_A0448_v1.md#decision-reviewed-injective-determinants), [C461](../claims/Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities), [C726](../claims/Yin_C_A0726_v1.md#decision-reviewed-tracial-limits), and [C727](../claims/Yin_C_A0727_v1.md#decision-reviewed-common-supremum).
