@@ -104,3 +104,11 @@ The [independent review](../audits/reviews/Yin_R_A0667_v1.md#finding) separates 
 For an edge group with torsion the passage to a finite-index abelian subgroup needs no normality.
 The column of inverse coset representatives extracts the original maximizing projection as a direct summand of the larger one.
 There is no conclusion about finite **overgroups of the graph** from this compression alone.
+
+## Testing the intersection at each incidence
+
+The [graph criterion in C728](../claims/Yin_C_A0728_v1.md#decision-reviewed-sofic-kernel) allows the incident subgroup to be larger if its image in the quotient by the common kernel of all maps to sofic groups is amenable.
+It suffices to check equality at the intersection with that kernel in the original vertex.
+For instance every amenable edge qualifies on the finite products of [C702](../claims/Yin_C_A0702_v1.md#decision-reviewed-integral-ranks).
+At a rank-closed edge use [C398 (4)](../claims/Yin_C_A0398_v1.md#conclusions) after [C417 (5)](../claims/Yin_C_A0417_v1.md#conclusions) to transfer generation of projective classes from the actual regular rings of the vertices.
+This leaves the question of classes from the subsequent finite extension.

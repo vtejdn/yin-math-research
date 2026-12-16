@@ -194,3 +194,18 @@ Increasing only the modulus is insufficient.
 The [separate test in S39](Yin_S_A0039.md#current-question) uses a projection in two different groups to produce small singular values without evaluating this residual.
 It needs a fixed formula detecting rare character values and permits torsion.
 The central multiplier construction here retains the torsion-free question.
+
+## First returns with a torsion-free coefficient group
+
+Under failure of complex strong Atiyah, [C735](../claims/Yin_C_A0735_v1.md#decision-reviewed-first-returns) improves the torsion-free loss to \(O(n\log^2(2+n))\) at the original singular threshold.
+An infinite-order shift across \(b\) sites has a fixed expression for the event that the first site alone is marked.
+On the sector with \(k\) marks, the first return followed by a shift back by \(b\) has \(k\)-th power equal to the shift by \(b(1-k)\).
+A fixed vector on the marked subspace therefore requires \(k=1\).
+Applying this twice supplies a starting projection of trace at least \(1/(4b)\) for any period.
+
+During a product in the inner coordinate the other coordinate can move backwards, so the step at which it first hits zero records its initial position.
+Finally the square of the positive contraction implementing the similarity of the bit flips is a rational expression.
+Multiplying on the right by that square leaves a contraction on each side of the desired matrix and retains its positive counts.
+The [review](../audits/reviews/Yin_R_A0686_v1.md#finding) checks the correction and both size conventions.
+For \(t\) layers of individual bit translations the loss is at most \(16D t\max(d,t)\) with \(D=2^d\), where \(d\) bits suffice for the data.
+The row of \(b\) powers in [S44](Yin_S_A0044.md#descent-without-the-extra-interval-hypothesis) uses just the one period and costs at most \(4b\).

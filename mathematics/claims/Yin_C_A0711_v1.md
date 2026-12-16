@@ -432,7 +432,7 @@ No priority claim is intended.
 
 ## Current assessment
 
-[Selected decision](#decision-reviewed-single-group-traces)
+[Selected decision](#decision-full-reviewed-scope)
 
 ## Assessment history
 
@@ -478,6 +478,41 @@ No priority claim is intended.
 
 | Relation | Target | Scope |
 | --- | --- | --- |
+| statement | [Amalgams](#a-consequence-for-all-comparisons-on-an-amalgam) | Complex filtrations, algebraic and complex rank-closure intersections, and graph consequences (13)–(14). |
+| argument | [Amalgams](#a-consequence-for-all-comparisons-on-an-amalgam) | Apply the projection conclusion on the countable amalgam and match the subgroup hypotheses for the graph. |
+| dependency | [C676](Yin_C_A0676_v1.md#statement) | Nonnegative height on rational coordinate images. |
+| dependency | [C347 v7](Yin_C_A0347_v7.md#pseudodeterminants-under-a-change-of-metric) | Change of basis on initial and final supports. |
+| dependency | [C417](Yin_C_A0417_v1.md#operations-and-limits) | Coordinate images, rank approximation, [optimizers](Yin_C_A0417_v1.md#maximization-on-a-complete-projection-lattice) and [graph consequences](Yin_C_A0417_v1.md#conclusions). |
+| dependency | [C158 v2](Yin_C_A0158_v2.md#coordinate-projections-of-finite-systems) | Coordinate images of finite systems. |
+| dependency | [C476](Yin_C_A0476_v1.md#statement) | Part 2, ranks at all coefficient embeddings on the one group, including [algebraic extensions](Yin_C_A0476_v1.md#algebraic-extensions-of-the-parameter-field). |
+| dependency | [C451](Yin_C_A0451_v1.md#sofic-groups-and-arbitrary-conjugacy-classes) | The index transfer and consequences of center-valued support, independent of the earlier direct-power hypothesis for deriving support. |
+| dependency | [C545](Yin_C_A0545_v1.md#measurable-cuts) | Transfer to the center and the comparison using the maximum over projections. |
+| support | [C454](Yin_C_A0454_v1.md#kernel-subspaces-in-a-sofic-approximation) | Two successive support approximations and the stronger sofic case. |
+| support | [C475](Yin_C_A0475_v1.md#a-multiplier-balanced-at-the-embeddings) | Uniform boxes at embeddings. |
+| support | [Vaughan](../literature/pdf/VauND.pdf#page=4) | Theorem 3.8, the lattice difference argument. |
+| dependency | [C710](Yin_C_A0710_v1.md#statement) | Equation (2), used after establishing its projection hypothesis on the countable amalgam. |
+| dependency | [C695](Yin_C_A0695_v1.md#statement) | A sufficient condition for that determinant bound using a free letter and detection of each abelian edge. |
+| dependency | [C552](Yin_C_A0552_v1.md#intersections-and-countable-groups) | Intrinsic regular closure and rank closure of a torsion-free abelian subgroup. |
+| support | [C399 v4](Yin_C_A0399_v4.md#the-two-operations) | Comparison for graphs with finite denominator at the vertices and the [finite stabilizer argument](Yin_C_A0399_v4.md#the-torsion-free-case-and-the-applications). |
+| support | [Simon](../audits/literature/Sim05/Yin_U001.md#sim05-u001) | The stronger bound from the sharp strong Szegő theorem and a mean-value misprint, for attribution of (4). |
+| support | [Bekka, de la Harpe and Valette](../literature/pdf/BHV08--draft-2007.pdf#page=399) | Fourier uniqueness in the circle argument, as checked in R662. |
+| review | [R662](../audits/reviews/Yin_R_A0662_v1.md#finding) | Independent verification of parts 1–3, (6), the specializations and the graph implications, with all assumptions and source comparisons. |
+
+### Decision full-reviewed-scope
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-16T02:07 |
+| status | proved |
+| reason | This decision restores the statement and argument links present in the initial table and covered by the same full independent finding. The proof, review, status and intended scope are unchanged. The height and weighted polynomial estimates give the Haar restriction under the determinant bound on the one group, including for rank limits. On a countable amalgam this removes the separate projection condition of C710. The graph applications use that stronger ambient hypothesis at each incidence. The C399 link in the tree argument now points to the exact passage inspected in the review. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Haar restriction to commuting projections on the specified group, center-valued trace, intersection bound and roots. |
+| argument | [Weights](#weighted-polynomials-at-the-embeddings) | Prescribing the upper envelopes at all embeddings, (3)–(5). |
+| argument | [Coordinate images](#a-subspace-given-over-a-number-field) | Height of the rationalized image and (6)–(10) with uniform rank displacement. |
+| argument | [Specialization](#passing-to-complex-coefficients-and-to-rank-limits) | Simultaneous rank upper bounds, control of the two projections and passage to the rank closure. |
+| argument | [Consequences](#consequences-on-the-same-group) | Finite conjugacy classes, filtration maximum, the field and the obstruction to an additional root. |
 | statement | [Amalgams](#a-consequence-for-all-comparisons-on-an-amalgam) | Complex filtrations, algebraic and complex rank-closure intersections, and graph consequences (13)–(14). |
 | argument | [Amalgams](#a-consequence-for-all-comparisons-on-an-amalgam) | Apply the projection conclusion on the countable amalgam and match the subgroup hypotheses for the graph. |
 | dependency | [C676](Yin_C_A0676_v1.md#statement) | Nonnegative height on rational coordinate images. |

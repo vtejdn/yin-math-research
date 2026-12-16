@@ -95,23 +95,37 @@ The independent reviews cover the [trace](../audits/reviews/Yin_R_A0662_v1.md#fi
 
 ## The remaining subgroup question
 
-The [finite-index compression](../claims/Yin_C_A0716_v1.md#decision-reviewed-virtually-abelian-edges) covers virtually abelian subgroups.
-The [change of field](../claims/Yin_C_A0725_v1.md#decision-reviewed-changes-of-field) extends this comparison to every conjugation-stable subfield.
-For any subgroup, one can interchange the two lattices.
-Thus it suffices to start with each input over \(E_G\) and to show that optimizing over all subgroup projections gives the same value as optimizing over \(E_H\).
-This permits a fixed input over a smaller field even when the subgroup projections are merely measurable.
+For an abelian subgroup the comparison is now available under either of two hypotheses.
+[C724](../claims/Yin_C_A0724_v1.md#decision-reviewed-arbitrary-torsion) uses the sign on the original group.
+The [interval comparison](Yin_S_A0044.md#descent-without-the-extra-interval-hypothesis) uses just individual determinant class but on all groups.
+In a fixed ambient group with the sign, the following reduction applies even at many nonabelian subgroups.
 
-For a nonabelian amenable subgroup \(H\), an optimizing projection for the original comparison may fail to commute with \(H\).
-First test the case where a homomorphism to a sofic group is injective on \(H\).
-Use the original group as coefficients of permutation matrices approximating that quotient.
-The finite partitions of [C454](../claims/Yin_C_A0454_v1.md#finite-partitions-along-the-subgroup) have block permutations preserving the labels after a diagonal change by members of \(H\).
-Test rank convergence at the limiting trace of the original matrices and arbitrary conjugates, which need not be a group trace.
-Then seek invariant subspaces in a finite tracial algebra under the unitaries acting within the blocks.
-For the comparison on the original group, distinguish a proof for its own intersection from a proof for the intersection on the full amalgam of copies in C417.
+Let \(S(G)\) be the intersection of the kernels of all maps from \(G\) to sofic groups.
+For \(D(G)\) and an amenable subgroup \(H\), [C728](../claims/Yin_C_A0728_v1.md#decision-reviewed-sofic-kernel) proves that the comparison at \(H\le G\) is equivalent to that at \(H\cap S(G)\le G\).
+It suffices for the image of \(H\) in \(G/S(G)\) to be amenable.
+In particular a virtually abelian intersection gives the answer at once.
+All these positive conclusions hold for every conjugation-stable coefficient field by [C725](../claims/Yin_C_A0725_v1.md#decision-reviewed-changes-of-field).
+The argument uses no bound on a direct power or a free extension.
+
+The [joint trace calculation of C726](../claims/Yin_C_A0726_v1.md#decision-reviewed-tracial-limits) allows extra integral matrices in the same model, with the original labels retained.
+In [C727](../claims/Yin_C_A0727_v1.md#decision-reviewed-common-supremum), take the supremum of the intersection objective over all joint models before selecting near maximizers.
+At a differentiability parameter, joins and meets show that any two near maximizers in the same model are close in rank.
+The enlarged model includes permutations matching positions in the finite sets for the amenable quotient.
+After passing to the joint limit, conjugation by these permutations fixes the input and preserves near optimality.
+The resulting rank estimates on finite models recover the comparison by blocks.
+The independent checks cover [the rank convergence](../audits/reviews/Yin_R_A0677_v1.md#finding), [the common supremum](../audits/reviews/Yin_R_A0678_v1.md#finding) and [the reduction](../audits/reviews/Yin_R_A0679_v1.md#finding).
+
+For approximate invariance under a full group one can alternatively use [C729](../claims/Yin_C_A0729_v1.md#decision-reviewed-minimax).
+Integrating the minimum of a submodular cost over its dimension parameter supplies invariant minimizers by completeness, without discreteness of dimensions or an amenability hypothesis.
+The [independent review](../audits/reviews/Yin_R_A0680_v1.md#finding) checks the simultaneous quantifier in this assertion.
+The application to an abelian subgroup puts a nearby projection in the center of the relative commutant when its rank displacement under all the indicated orbit sums is small.
+At a nonabelian subgroup the remaining difficulty is to get control inside the subgroup algebra itself.
 
 ## Decision conditions
 
-Test equality at amenable subgroups beyond the virtually abelian case under \(D(G)\).
+Test a nonabelian amenable subgroup inside \(S(G)\), first when every finite subset lies in a virtually abelian subgroup.
+The [directed union argument](../claims/Yin_C_A0734_v1.md#decision-reviewed-directed-unions) uses rank continuity on amalgams over the smaller subgroups.
+Test whether that continuity follows from \(D(G)\) alone on these particular models.
 An explicit failure at a virtually abelian subgroup of a hyperlinear group would disprove the proposed implication in A0007.
-For A0006 the height bound still uses the sign, while the hypothesis of individual finiteness allows a cost growing with the length and coefficients of the row.
-For A0003, recovering all these expected supports alone leaves the kernel projections on the original group to be recovered.
+For A0006 a failure of directed permanence even with agreement at each stage produces a single divergent integral logarithm.
+For A0003, recovering these expected supports alone leaves the kernel projections on the original group to be recovered.
