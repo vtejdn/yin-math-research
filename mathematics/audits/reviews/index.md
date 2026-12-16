@@ -1096,6 +1096,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0486](Yin_R_F0486_v1.md#finding) | Determinant zeros on graphs with one cycle | [v1](Yin_R_F0486_v1.md) |
 | [Yin_R_F0487](Yin_R_F0487_v1.md#finding) | Left inverses from stopping at repeated sites | [v1](Yin_R_F0487_v1.md) |
 | [Yin_R_F0488](Yin_R_F0488_v1.md#finding) | Determinant limits despite singularity on two sites | [v1](Yin_R_F0488_v1.md) |
+| [Yin_R_F0489](Yin_R_F0489_v1.md#finding) | Stopping paths and solving local equations in previously observed entries | [v1](Yin_R_F0489_v1.md) |
+| [Yin_R_F0490](Yin_R_F0490_v1.md#finding) | Cycle rank and left inverses in stacked systems | [v1](Yin_R_F0490_v1.md) |
+| [Yin_R_F0491](Yin_R_F0491_v1.md#finding) | Sharp convergence thresholds on any set of sizes | [v1](Yin_R_F0491_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
