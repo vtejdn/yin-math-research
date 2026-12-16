@@ -26,7 +26,25 @@ They also separate exact inverses, weak convergence and convergence of logarithm
 The [first comparison](../ledger/Yin_L_F0080_v1.md#split) rules out a recovery based only on faster decay at each fixed Lindeberg cutoff.
 A new general fixed-level hypothesis must address concentration near singular configurations, including those surviving continuous smoothing.
 
-## Next discriminating checks
+## Current comparison and next checks
+
+As of 2026-12-16 the [rational probability limit](../claims/Yin_C_F0418_v6.md#statement) uses only (L-off) and (D-trunc) for each fixed affine realization with injective free denominator, on the indicated exact events.
+For almost-sure weak convergence the [general comparison](../claims/Yin_C_F0510_v1.md#statement) leaves a sum of at most \(2r-1\) projected inverse logarithms per noisy strict block, with \(r\) the least active rank there.
+Only variation with the level matters.
+The [independent additive theorem](../claims/Yin_C_F0475_v1.md#transfer) includes scalar linear forms with general diagonals.
+The [signed product theorem](../claims/Yin_C_F0513_v1.md#statement) uses pairing on the exact skew branch.
+For the remaining blocks, first test whether a rank-one coefficient allows simultaneous recovery of two columns from marked differences, then whether ordered changes at two sites recover an isolated first direction up to a phase obstruction.
+The [projection example](../ledger/Yin_L_F0080_v15.md) suggests keeping independence in this last step.
+
+The [single-edge derivative](../claims/Yin_C_F0514_v1.md#statement) and [sparse direction test](../claims/Yin_C_F0515_v1.md#statement) give the [almost-sure rational limit](../claims/Yin_C_F0517_v1.md#statement) at sublinear logarithmic scale.
+They permit some discrete laws but do not cover arbitrary atoms.
+At one fixed level, the [exposed comparison](../claims/Yin_C_F0516_v1.md#statement) under the stronger scale condition gives a summable criterion with an unsigned determinant of size \(o(n)\).
+The [column condition](../claims/Yin_C_F0518_v1.md#statement) identifies its offset, giving [all positive root moment tests](../claims/Yin_C_F0519_v1.md#column).
+The [one-site invariant directions](../claims/Yin_C_F0520_v1.md#invisible) also enter the [polynomial potential tests](../claims/Yin_C_F0521_v1.md#polynomial).
+For laws outside these hypotheses the lower estimate in the general signed comparison still needs a summability test.
+Keep the converse for (L-off), the effect of near skew symmetry and the denominator moment question separate.
+
+## Earlier reductions and their scope
 
 For fixed laws the [trace ranks](../claims/Yin_C_F0394_v2.md#rank) separate the moving classes when the denominator is invertible at zero.
 This gives [almost-sure weak convergence](../claims/Yin_C_F0394_v2.md#statement) along every exact size and the ordinary local potential limits for matrix polynomials and R1.
