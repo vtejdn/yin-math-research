@@ -654,6 +654,17 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0674](Yin_R_A0674_v1.md#finding) | Independent review of recovery from a fixed equation and a second approximation | [v1](Yin_R_A0674_v1.md) |
 | [Yin_R_A0675](Yin_R_A0675_v1.md#finding) | Independent review of the abelian subgroup comparison under the determinant bound | [v1](Yin_R_A0675_v1.md) |
 | [Yin_R_A0676](Yin_R_A0676_v1.md#finding) | Independent review of the change of coefficient field in the projection comparison | [v1](Yin_R_A0676_v1.md) |
+| [Yin_R_A0677](Yin_R_A0677_v1.md#finding) | Independent review of complex ranks and coordinate images in tracial limits | [v1](Yin_R_A0677_v1.md) |
+| [Yin_R_A0678](Yin_R_A0678_v1.md#finding) | Independent review of optimization over limits of integral matrices | [v1](Yin_R_A0678_v1.md) |
+| [Yin_R_A0679](Yin_R_A0679_v1.md#finding) | Independent review of the reduction to the common kernel of sofic images | [v1](Yin_R_A0679_v1.md) |
+| [Yin_R_A0680](Yin_R_A0680_v1.md#finding) | Independent review of invariant subspaces and the minimax identity | [v1](Yin_R_A0680_v1.md) |
+| [Yin_R_A0681](Yin_R_A0681_v1.md#finding) | Independent review of scalar minimizers and the loss on shared coordinates | [v1](Yin_R_A0681_v1.md) |
+| [Yin_R_A0682](Yin_R_A0682_v1.md#finding) | Independent review of scalar minimization for arbitrary groups with the determinant bound | [v1](Yin_R_A0682_v1.md) |
+| [Yin_R_A0683](Yin_R_A0683_v2.md#finding) | Sparse binary character projections and the corrected terminal estimate | [v1](Yin_R_A0683_v1.md), [v2](Yin_R_A0683_v2.md) |
+| [Yin_R_A0684](Yin_R_A0684_v1.md#finding) | Independent review of rationality on torsion-free abelian subgroups | [v1](Yin_R_A0684_v1.md) |
+| [Yin_R_A0685](Yin_R_A0685_v1.md#finding) | Independent review of locality in the subgroup for the projection comparison | [v1](Yin_R_A0685_v1.md) |
+| [Yin_R_A0686](Yin_R_A0686_v1.md#finding) | Independent review of first returns and singular value thresholds in torsion-free groups | [v1](Yin_R_A0686_v1.md) |
+| [Yin_R_A0687](Yin_R_A0687_v1.md#finding) | Independent review of coefficient bounds for graphs of groups | [v1](Yin_R_A0687_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

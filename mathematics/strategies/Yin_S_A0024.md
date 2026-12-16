@@ -107,3 +107,15 @@ By [the symmetric projection criterion](../claims/Yin_C_A0725_v1.md#decision-rev
 The [review](../audits/reviews/Yin_R_A0676_v1.md#finding) covers the order of the two lattice comparisons.
 The fixed-field premise uses [C497](../claims/Yin_C_A0497_v1.md#statement) for the universal field or [C476](../claims/Yin_C_A0476_v1.md#statement) under the determinant sign.
 A limit of rational specializations alone need not put an element into the actual regular closure.
+
+## Limits with varying coefficient algebras
+
+On 16 December 2026 [C726](../claims/Yin_C_A0726_v1.md#decision-reviewed-tracial-limits) showed that a uniform bound \(-C k\) for integral linear matrices of size \(k\) in a tuple and its adjoint suffices for convergence of all fixed complex polynomial ranks at any limit of its joint moments.
+The trace can be arbitrary and the coefficient group of the models can vary.
+The [independent check](../audits/reviews/Yin_R_A0677_v1.md#finding) also covers coordinate images, intersections and the joint moments of their projections.
+In particular vanishing tracial norm of a fixed commutator yields convergence to zero in rank under the specified hypotheses on the tuple.
+Arbitrary coefficient automorphisms need not preserve ranks in such a trace.
+
+The [path estimate of C736](../claims/Yin_C_A0736_v1.md#decision-reviewed-path-bound) supplies the bound uniformly on the prescribed finite lists of paths and their models, allowing the scalar coefficients to grow.
+This gives a way to use the limit comparison on groups for which the determinant sign itself has not been established.
+A limit of arbitrary hyperlinear models still needs the required test or another argument.

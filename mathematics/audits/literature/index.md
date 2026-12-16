@@ -464,3 +464,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [CF22 unaudited discovery overview](CF22/readme.md#unaudited-discovery-overview) | Sauer–Shelah bound in Definition 2.1 and Theorem 2.2 of the preprint. |
 | [Sim05/Yin_U001](Sim05/Yin_U001.md#sim05-u001) and [Sim05 unaudited discovery overview](Sim05/readme.md#unaudited-discovery-overview) | Finite Toeplitz determinants, strong Szegő comparison and the log mean in the proof sketch of Theorem 8.1. |
 | [BKS20 unaudited discovery overview](BKS20/readme.md#unaudited-discovery-overview) | Finite-trace rank metric and completeness cited before Proposition 2.4, for attribution. |
+| [AI77/Yin_U001](AI77/Yin_U001.md#ai77-u001) and [AI77 unaudited discovery overview](AI77/readme.md#unaudited-discovery-overview) | Commuting affine maps, the Markov–Kakutani corollary and the use of cluster points. |
+| [BC13 unaudited discovery overview](BC13/readme.md#unaudited-discovery-overview) | Normalized Arakelov degree, invariant slopes and finite extensions in Proposition 1.2. |
+| [Gru15/Yin_U001](Gru15/Yin_U001.md#gru15-u001) and [Gru15 unaudited discovery overview](Gru15/readme.md#unaudited-discovery-overview) | Graphical small cancellation, the two notions of pieces and the component injection of Lemma 4.1. |
+| [HM13/Yin_U001](HM13/Yin_U001.md#hm13-u001) and [HM13 unaudited discovery overview](HM13/readme.md#unaudited-discovery-overview) | Basis polytope and the distinction between bounded objective and exact radial isotropic position. |
+| [PR26 unaudited discovery overview](PR26/readme.md#unaudited-discovery-overview) | Finite orbits, modular lattices, common measures and nested near minimizers in Lemma 5.1. |
+| [Mec19/Yin_U001](Mec19/Yin_U001.md#mec19-u001) | Increasing-order Cauchy interlacing and the dimension in the last extremum on p. 24. |

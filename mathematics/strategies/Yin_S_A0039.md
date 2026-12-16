@@ -136,5 +136,25 @@ The approximation required for [C706 (7)](../claims/Yin_C_A0706_v1.md#cost-of-th
 Under individual determinant class for all groups, a fixed matrix kernel with algebraic coefficients cannot do this at all.
 For a coordinate image given by \(T x+D y=0\) the [same test](../claims/Yin_C_A0720_v1.md#coordinate-images) requires a part of \(\ker D^*\) of dimension at least \(399\alpha/400\) orthogonal to the finitely supported solutions in every marked limit.
 The [review](../audits/reviews/Yin_R_A0671_v1.md#finding) also verifies the restriction on the norms of lifts.
-It remains to handle nonamenable limits where the adjoint kernel has this defect.
+The split graph construction below uses a coordinate image and so is compatible with this restriction.
 In particular the bounds on powers of a fixed Gram operator cannot just be applied to an unbounded relative inverse.
+
+## An exact expression for a sparse set of binary characters
+
+On 16 December 2026 the [construction of C732 v2](../claims/Yin_C_A0732_v2.md#decision-reviewed-sparse-sets) gave a fixed rational regular expression for any prescribed subset of at most \(N^{1-\eta}\) of the \(N\) characters of an elementary abelian two-group, for fixed \(\eta>0\).
+The overgroup and the group labels can vary.
+Two systems of equations identify vectors at the vertices of a coloured graph.
+Split a selected vertex into two, assigning one colour to each, and keep the labels determined by a fixed number of binary coordinates.
+Graphical small cancellation makes the two vertices distinct in the presented group.
+The two solutions agree elsewhere, and the closed sum of the two output images in a free product fills the selected coordinate.
+The passage to a coordinate image is essential for the comparison with C720.
+
+The [first review](../audits/reviews/Yin_R_A0683_v1.md#finding) found a missing mass hypothesis in a separate terminal estimate.
+The [second review](../audits/reviews/Yin_R_A0683_v2.md#finding) checks the correction and the entire construction.
+The estimate normalized by \(n/q\) needs no lower bound on orbit mass.
+To normalize it by the trace of the interval itself one needs positive mass uniformly, as in the actual application.
+
+This suffices for the [rationality question in S44](Yin_S_A0044.md#descent-without-the-extra-interval-hypothesis).
+It leaves the original ratio test of C672 open.
+A polynomial saving in the size of a character space is too expensive for that test, where the desired relative mass times the logarithm of the prime must diverge.
+For a direct counterexample to determinant class, look for a pair of operations with greater logarithmic loss on the sparse part or a construction that permits a much denser selection.

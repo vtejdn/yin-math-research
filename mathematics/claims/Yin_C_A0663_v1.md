@@ -400,7 +400,7 @@ The cited works were used at the indicated statements and proof steps, with no c
 
 ## Current assessment
 
-[Selected decision](#decision-reviewed-compatible-ranks)
+[Selected decision](#decision-full-reviewed-scope)
 
 ## Assessment history
 
@@ -439,6 +439,36 @@ The cited works were used at the indicated statements and proof steps, with no c
 
 | Relation | Target | Scope |
 | --- | --- | --- |
+| statement | [Coefficient test](#a-formulation-using-integer-group-ring-operations) | The exact criterion (13), with finite arithmetic on group-ring elements and the chosen ranks. |
+| argument | [Argument](#argument) | Equations (4)–(15), triangular comparison, simultaneous selection under all integral upper bounds, change of precision and the regularized converse. |
+| dependency | [C662](Yin_C_A0662_v1.md#decision-reviewed-single-ring) | Shift comparison (3), ordered group, reused stabilizer (5) and rank axioms over each ring. |
+| dependency | [C598](Yin_C_A0598_v1.md#statement) | Truncated inequality (2), (4)–(5) and the integral interpolation at pairwise coprime integers. |
+| dependency | [HS07](../audits/literature/HS07/Yin_U001.md#bounded-triangular-factorization) | Proposition 2.24 for bounded triangular logarithms on the retained support. |
+| dependency | [C650](Yin_C_A0650_v1.md#choice-and-compactness) | Compactness of the rank coordinates over arbitrary sets and the cluster point on finite lists. |
+| dependency | [Hungerford, p. 13](../literature/pdf/Hun74.pdf#page=39) | Zorn's lemma for the dominated rational-linear extension. |
+| dependency | [C587](Yin_C_A0587_v1.md#rational-operations-and-powers-of-a-prime) | Evaluation homomorphism, pivot inversion, common expressions and division by a prime. |
+| dependency | [C587, cyclic labels](Yin_C_A0587_v1.md#interpolation-with-one-infinite-cyclic-coordinate-at-every-site) | Infinite cyclic difference of rank one and logarithm zero. |
+| support | [C604](Yin_C_A0604_v1.md#precision-in-the-bordered-estimate) | Earlier bordered comparison at one modulus. |
+| support | [C466](Yin_C_A0466_v1.md#a-rational-logarithm-approximation) | Rational upper approximations to the logarithm with zero omitted. |
+| support | [Jaikin-Zapirain and López-Álvarez, Lemma 1.1](../literature/pdf/JL20--arxiv-v1.pdf#page=3) | Differences of ranks of powers. |
+| support | [Jaikin-Zapirain and Souza, Example 2.5](../literature/pdf/JZS26--published.pdf#page=9) | Comparison with rank approximation using finite group quotients. |
+| dependency | [Hungerford, III.2.25](../literature/pdf/Hun74.pdf#page=157) | Simultaneous integral lifts by the Chinese remainder theorem. |
+| dependency | [JZ19](../audits/literature/JZ19/Yin_U001.md#regular-closure-definitions) | Support projections and dimension of affiliated images in the pivot calculation. |
+| support | [Kehle, Theorem 2.22](../literature/pdf/Keh25.pdf#page=19) | Hahn–Banach domination compared with the rational extension proved here. |
+| support | [Hörmander, Theorem 2.3.5](../literature/pdf/Hor89.pdf#page=37) | Convex projection principle for the finite separation step. |
+| review | [R614](../audits/reviews/Yin_R_A0614_v1.md#finding) | All quantifiers, both implications at their stated strength, the kernel identification, and the precise use of the upper tests. |
+
+### Decision full-reviewed-scope
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-16T02:07 |
+| status | proved |
+| reason | This decision restores the statement links present in the initial table and covered by the same full independent finding. The proof, review, status and intended scope are unchanged. The independent review verifies the whole family from one determinant bound, the singular calculation and the higher-precision comparison. Condition (13) is equivalent by existence of a family. Sufficiency uses only the zero reductions and does not assert (2) for the witnesses to (13). Neither evaluation faithfulness nor stable finiteness follows here without a further hypothesis. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | A single adjoint-invariant family at all primes and heights, (1)–(3), the common kernel and the consequence of faithfulness. |
 | statement | [Coefficient test](#a-formulation-using-integer-group-ring-operations) | The exact criterion (13), with finite arithmetic on group-ring elements and the chosen ranks. |
 | argument | [Argument](#argument) | Equations (4)–(15), triangular comparison, simultaneous selection under all integral upper bounds, change of precision and the regularized converse. |
 | dependency | [C662](Yin_C_A0662_v1.md#decision-reviewed-single-ring) | Shift comparison (3), ordered group, reused stabilizer (5) and rank axioms over each ring. |

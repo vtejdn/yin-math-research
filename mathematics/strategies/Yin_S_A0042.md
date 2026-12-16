@@ -53,6 +53,24 @@ for every real positive definite \(B\) and every \(P\) on \(n\) coordinates sati
 Here \(\rho=\operatorname{tr}(P)/n\) and \(H\) is binary entropy in natural logarithms.
 The [reviews of the free sum](../audits/reviews/Yin_R_A0642_v1.md#finding), [entropy estimate](../audits/reviews/Yin_R_A0643_v1.md#finding) and [equivalence](../audits/reviews/Yin_R_A0644_v1.md#finding) cover the successive steps including singular inputs.
 
+## Scalar minima and the cost of a path
+
+The scalar determinant term in the entropy criterion is now available from [C731 (14)–(15)](../claims/Yin_C_A0731_v1.md#the-loss-in-the-entropy-test) under the sign on one group.
+The remaining gap is \(nH(\rho)/2\).
+A matrix logarithm estimate survives this gap.
+For a stack of integral rows from \(r\) distinct factors satisfying the determinant bound, [C736 (2)](../claims/Yin_C_A0736_v1.md#stacking-rows-from-several-factors) gives a loss of at most \((r-1)\log(r/(r-1))/2\) per unit of rank for \(r\ge2\).
+The common scalar flag is what allows one to sum the estimates before using the rank of the stack.
+
+For an arbitrary integral matrix on a free product, repeat its self-adjoint block along a triangular system whose kernel dimension is independent of the number of copies.
+One can then eliminate the variables for the individual syllables with bounded total loss at fixed input.
+After division by the number of copies, only the cost of the new columns remains.
+Thus for a given finite list of words the lower bound is linear in the matrix size even for arbitrarily large integer coefficients.
+On the graphs with detected amenable edges from C695 one can use the same path models, with only \(D(V)\) required at the vertices.
+Each edge costs three letters in the [bound (1)](../claims/Yin_C_A0736_v1.md#decision-reviewed-path-bound), including when the labels on individual columns all differ.
+The [independent review](../audits/reviews/Yin_R_A0687_v1.md#finding) checks this use of the models and the consequences for complex ranks and algebraic coefficients.
+The resulting bound still depends on the paths in the decomposition.
+A uniform lower bound at fixed word complexity across arbitrary markings would need to control that dependence.
+
 ## Tests for the next step
 
 Under \(D(G)\) there is a compact convex set of heights.

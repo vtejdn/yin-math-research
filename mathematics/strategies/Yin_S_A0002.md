@@ -335,6 +335,20 @@ In a new decomposition first ask if the incident subgroup intersects an appropri
 This permits nonamenable incident subgroups and different quotients at the two ends of the edge.
 The conclusion does not identify a common finite cover or a splitting of a finite extension.
 
+## Directed unions inside a fixed vertex
+
+[The parameter identity in C734](../claims/Yin_C_A0734_v1.md#realizing-the-parameter-in-an-amalgam) realizes the maximum over subgroup projections at a dyadic parameter as an actual meet in a two-vertex amalgam.
+The projection in the extra factor has trace one minus the parameter.
+For a fixed regular input, rank continuity in the class then gives a uniform radius for approximating that maximum by restricting the subgroup to the short words in the input labels.
+[Interchanging the two lattices](../claims/Yin_C_A0725_v1.md#interchanging-the-lattices) permits the input to stay over the fixed vertex group.
+This proves comparison on the directed union if it holds at every stage.
+The [review](../audits/reviews/Yin_R_A0685_v1.md#finding) covers both classes, including the half projection hypothesis when no torsion is allowed.
+
+Under individual determinant class throughout all groups, [C733](../claims/Yin_C_A0733_v1.md#decision-reviewed-descent) therefore extends to comparison at all locally virtually abelian edges.
+For an unconditional result under signs just on the vertices, [C728](../claims/Yin_C_A0728_v1.md#decision-reviewed-sofic-kernel) allows arbitrary amenable edges whose intersections with the common kernels of the sofic images are virtually abelian.
+The [selected nonsofic vertices](Yin_S_A0001.md#arbitrary-amenable-edges-on-the-torsion-free-family) give one application.
+For the determinant question use [the separate path bound in S42](Yin_S_A0042.md#scalar-minima-and-the-cost-of-a-path) when the edge meets that kernel trivially.
+
 ## Decision conditions and contribution
 
 Continue when a verifiable condition on the edge embeddings removes the identified obstruction.

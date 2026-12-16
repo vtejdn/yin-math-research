@@ -524,3 +524,11 @@ Having a finite index greater than one can still defeat integrality while leavin
 The [graph consequence of C716](../claims/Yin_C_A0716_v1.md#decision-reviewed-virtually-abelian-edges) proves deletion for a finitely generated torsion-free graph group with virtually abelian edges and vertices satisfying the determinant bound and finite rank denominators individually.
 The proof uses the vertex hypotheses before taking a least common multiple.
 A group outside this graph argument with all the expected supports in [C724](../claims/Yin_C_A0724_v1.md#statement) still presents a different question about the division closure on that group.
+
+## Closure equality on further graphs
+
+For a finitely generated torsion-free graph group whose vertices have finite denominators and satisfy the determinant sign, deletion holds when each amenable edge intersects the common kernel of the sofic images of the incident vertex in a virtually abelian group.
+Use [C728 (3)](../claims/Yin_C_A0728_v1.md#decision-reviewed-sofic-kernel) and the [criterion of C131 v1](../claims/Yin_C_A0131_v1.md#which-rationality-is-detected).
+Under individual determinant class throughout all groups, [C734](../claims/Yin_C_A0734_v1.md#decision-reviewed-directed-unions) allows locally virtually abelian edges with just the individual vertex denominator hypothesis.
+The least common multiple of the vertex denominators may be infinite in either argument.
+This shows why unbounded nilpotence indices, necessary for failure of deletion under the latter hypothesis, do not suffice to decide deletion in this approach.

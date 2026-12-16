@@ -308,7 +308,7 @@ The broadening to actions on sets uses the two trace moments in (5) directly.
 
 ## Current assessment
 
-[Selected decision](#decision-reviewed-detection-tests)
+[Selected decision](#decision-full-reviewed-scope)
 
 ## Assessment history
 
@@ -347,6 +347,35 @@ The broadening to actions on sets uses the two trace moments in (5) directly.
 
 | Relation | Target | Scope |
 | --- | --- | --- |
+| statement | [Independent coordinates](#independent-coordinates) | Estimate (8) with its own definitions, the orbit bounds and the application to surviving coordinates. |
+| argument | [Argument](#argument) | Bounded graph and commutator estimates, permutation and Gaussian representations, finite sets of cosets, and the weighted projection in (8). |
+| dependency | [C516](Yin_C_A0516_v1.md#a-single-graph-for-both-tails) | Bounded matrix and the graph of an evaluated expression in the finite algebra. |
+| dependency | [C544](Yin_C_A0544_v1.md#an-event-with-a-small-boundary) | Projection commutators and Gaussian events. |
+| dependency | [C547](Yin_C_A0547_v1.md#asymptotically-invariant-functions-on-the-circle) | Covariance, characteristic function and the rank of the product of two projections. |
+| dependency | [C540](Yin_C_A0540_v1.md#crossing-an-event-boundary) | The tracial crossed product, disagreement of events and character comparison. |
+| dependency | [Hungerford, IV.3.9](../audits/literature/Hun74/Yin_U003.md#proof-audit) | Extension of a character on a subgroup of an abelian group. |
+| dependency | [Anantharaman and Popa](../audits/literature/AP18/Yin_U002.md#statement-and-hypotheses) | Trace on the matrix amplification. |
+| dependency | [BHV08, G.5.1](../literature/pdf/BHV08--draft-2007.pdf#page=472) | Amenability and Følner sets in the marked limit. |
+| support | [C649](Yin_C_A0649_v1.md#statement) | Independent character projections and earlier comparison for a monomial action. |
+| support | [C672](Yin_C_A0672_v1.md#statement) | Interval and trace scales for the application to determinant divergence. |
+| support | [C548](Yin_C_A0548_v1.md#graphs-and-a-semicircle) | Related finite-rotation calculation. |
+| support | [Bekka, de la Harpe and Valette, Corollary E.2.6(ii)](../literature/pdf/BHV08--draft-2007.pdf#page=419) | Fell absorption and the intertwiner in the proof of Proposition E.2.5. |
+| support | [BHV08, Definition E.1.6](../literature/pdf/BHV08--draft-2007.pdf#page=416) | The induced representation convention, with the direct cocycle calculation given here. |
+| support | [Blackadar, III.2.2.32](../literature/pdf/Bla06--author-2017-02-08.pdf#page=283) | Product of normal semifinite weights, with trace verification for the group factor in R625. |
+| review | [R625](../audits/reviews/Yin_R_A0625_v1.md#finding) | Independent review of (2)–(8), including the use of the normal representation, the constants and all stated consequences. |
+
+### Decision full-reviewed-scope
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-16T02:07 |
+| status | proved |
+| reason | This decision restores the statement links present in the initial table and covered by the same full independent finding. The proof, review, status and intended scope are unchanged. I accept the independently checked tests for a scalar projection in the group von Neumann algebra. The consequence of (8) for a positive fraction of moved points retains the individual orbit intersection hypothesis preceding (8). No existence claim is made. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Any fixed label expression, every subset of character ratios of the given size and all the expansion, displacement and coset tests. |
+| statement | [Testing a compression](#testing-a-compression) | The second moment bound (5) for any finite subgroup and any represented unitary group with a faithful normal semifinite trace. |
 | statement | [Independent coordinates](#independent-coordinates) | Estimate (8) with its own definitions, the orbit bounds and the application to surviving coordinates. |
 | argument | [Argument](#argument) | Bounded graph and commutator estimates, permutation and Gaussian representations, finite sets of cosets, and the weighted projection in (8). |
 | dependency | [C516](Yin_C_A0516_v1.md#a-single-graph-for-both-tails) | Bounded matrix and the graph of an evaluated expression in the finite algebra. |

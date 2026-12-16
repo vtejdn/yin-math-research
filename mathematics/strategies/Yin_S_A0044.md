@@ -18,7 +18,7 @@ author: Yin
 | --- | --- |
 | parent | [Yin_S_A0013](Yin_S_A0013.md#route) |
 | disposition | active |
-| priority | Seek a cost bound for restricting many powers of one measurable function to intervals in a long finite orbit. |
+| priority | Test the torsion-free selection of positions after solving the comparison under individual determinant class on all groups. |
 
 ## Feedback and lineage
 
@@ -34,7 +34,7 @@ Let \(h\) have infinite order in a discrete group \(G\).
 Under individual determinant class throughout all groups, must every measurable function of \(h\) in the complex rank closure of \(\mathbb CG\) belong to \(\mathbb C(h)\)?
 Ask the same question for torsion-free groups under individual determinant class on that class.
 The [conclusions of C694](../claims/Yin_C_A0694_v1.md#consequences-for-complete-deletion) exclude all nonconstant characteristic functions, so the intersection is a field.
-They leave open what functions can generate it.
+The remaining functions are treated [below for the class of all groups](#descent-without-the-extra-interval-hypothesis).
 [C548](../claims/Yin_C_A0548_v1.md#statement) gives descent for certain actions with almost invariant vectors.
 Test the remaining groups without assuming those actions.
 
@@ -140,5 +140,27 @@ The second uses a fixed degree but tests a growing exponential of a multiplicati
 Under individual determinant class the current method does not bound the cost of those growing coefficient arrays.
 
 In the opposite direction [C720](../claims/Yin_C_A0720_v1.md#decision-reviewed-sparse-intervals) excludes several ways to select the long positions in the proposed test under individual determinant class.
-The [remaining obstruction in S39](Yin_S_A0039.md#an-obstruction-from-the-marked-limit-of-the-expression) concerns nonamenable marked limits at which the adjoint kernel is not spanned by finitely supported columns.
-Compare rates at these limits before replacing a finite expression by a sequence with unbounded coefficients.
+The [restriction in S39](Yin_S_A0039.md#an-obstruction-from-the-marked-limit-of-the-expression) concerns nonamenable marked limits at which the adjoint kernel is not spanned by finitely supported columns.
+The next argument realizes sparse selections in overgroups by a fixed expression.
+
+## Descent without the extra interval hypothesis
+
+On 16 December 2026 [C733](../claims/Yin_C_A0733_v1.md#decision-reviewed-descent) proved the rational function assertion for every torsion-free abelian subgroup of an arbitrary group under individual determinant class throughout all groups.
+The [exact selector in S39](Yin_S_A0039.md#an-exact-expression-for-a-sparse-set-of-binary-characters) suffices even though a single sequence of intervals meeting all of C706 (1) was not used.
+
+* Take the least common multiples of the periods of eight finite field actions.
+  Double the field degrees one at a time.
+  At each period \(q\), test all dyadic heights between \(q^{1/8}\) and \(q^{3/8}\).
+  Dependence at every height forces the same irreducible equation by a resultant bound.
+  The two endpoint heights then bound its two degrees separately, enough for divisibility at the next period and rigidity under rotations.
+* Alternatively use one field of period \(q=2^{2^i}-1\).
+  Translate many copies of a smaller independent rectangle, using approximate diagonal balancing to bound the rank lost in the union.
+  Impose the exceptional root conditions on the sum of evaluations only once.
+  Each retained exponent set is sparse enough for C732 v2.
+
+The [independent review](../audits/reviews/Yin_R_A0684_v1.md#finding) verifies both arguments, including the uniform directional bounds and the comparison of projections.
+The consequences now include the finite list in C709 and the [locally virtually abelian comparison](../claims/Yin_C_A0734_v1.md#decision-reviewed-directed-unions).
+These use individual finiteness on groups with torsion as well.
+In the torsion-free class under failure of strong Atiyah, [C735](../claims/Yin_C_A0735_v1.md#decision-reviewed-first-returns) supplies the required cost for evaluating powers.
+The outstanding issue is how to select the positions on the relevant orbits with the same class restriction.
+In particular permutation of the sites of independent copies of a half projection does not immediately give the finite linear action on the binary characters used in C732.
