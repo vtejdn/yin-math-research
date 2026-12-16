@@ -144,8 +144,28 @@ In the conjugation action, permutation matrices with a bounded block of addition
 Lists from a single elementary group with property (T) avoid that argument by [C797](../claims/Yin_C_A0797_v1.md#decision-reviewed-rank-gap).
 They pass the complex commutator estimate in the finite image even for unrestricted intertwiners.
 A construction must still find an infinite group over that image, and the sign on its free product with an infinite cyclic group would already exclude success.
-Test in particular whether the compression groups of [C765](../claims/Yin_C_A0765_v1.md#one-determinant-level-with-the-compression) admit such coset outputs.
+Central powers in these compression groups are ruled out by the following bound.
 A calculation only in the finite image cannot yield them with unbounded \(\delta\sqrt k\).
+
+## Which distances can grow
+
+For a finitely generated group with central element \(z\), [C803](../claims/Yin_C_A0803_v1.md#decision-reviewed-central-ranks) and [R755](../audits/reviews/Yin_R_A0755_v1.md#finding) give a complete test for bounded displacement of all powers by cocycles
+\[
+                     c(gh)=c(g)+B_g c(h)A_g^{-1}.
+\]
+A rank bound on the fixed generators gives a common rank bound on all the \(c(z^j)\), over every field and in arbitrary dimensions, exactly when \(z\) has finite order in the abelianization.
+Finite-dimensional binary tests suffice.
+A rectangular compression of \(1-z\) as in [C765](../claims/Yin_C_A0765_v1.md#one-determinant-level-with-the-compression) gives a separate linear estimate.
+Word distance can still grow in this situation.
+
+In [C805](../claims/Yin_C_A0805_v1.md#decision-reviewed-distant-cosets) and [R757](../audits/reviews/Yin_R_A0757_v1.md#finding), suppose a fixed rational regular expression \(P(s)\) differs in rank by at most \(\delta/16\) from \(wD\), where \(D\) is affiliated to a subgroup \(H\) and has rank \(\delta>0\).
+The least word length \(L\) from the marked letters to \(wH\) is finite.
+Adding two letters gives a pair of markings agreeing below length \(L\) with a nullity gap at least \(3\delta/4\) for a fixed integral matrix.
+This preserves torsion-freeness and forces logarithmic loss at least \((\delta/2)\log(1+L)-C_P\).
+Unbounded \(\delta\log(1+L)\) yields one divergent injective integral Gram matrix on a finitely generated group.
+On torsion-free inputs the fixed-template loss stays in that class and the individual conclusion there uses failure of A0001.
+The search needs varying inputs, since for fixed \(s\) the argument bounds \(L\) even with varying \(w,H,D\).
+The [marked rank question](Yin_S_A0003.md#a-relation-whose-rank-changes-in-the-limit) is relevant when \(\delta\) stays positive uniformly.
 
 ## Next step and decision conditions
 

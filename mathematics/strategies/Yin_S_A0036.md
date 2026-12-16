@@ -233,6 +233,17 @@ At order four the two-projection rank is at least \(1/7\), and a four-cycle in t
 For general \(f\), one of the two coset graphs must have a four-cycle and, for characters of order a power of the same prime \(p\), both outer subgroups must have index over their intersection with \(F\) greater than \(p\).
 A presentation realizing the cancellations has to keep the three subgroups embedded and prevent finite subgroups of order not dividing \(f\).
 
+Two restrictions narrow the search for such a presentation.
+Form triangles for *all* paths from an \(H\)-coset through an \(F\)-coset to a \(K\)-coset, identifying the edges with the same endpoints.
+By [C804](../claims/Yin_C_A0804_v1.md#decision-reviewed-angle-obstruction) and [R756](../audits/reviews/Yin_R_A0756_v1.md#finding), cancellation precludes invariant positive angles with triangle sums at most \(\pi\) and link circuits of length at least \(2\pi\).
+This rules out using a nonpositively curved triangle metric on that complex to certify the finite subgroup bound.
+A different complex or an algebraic certificate remains possible.
+
+If all finite subgroups are elementary abelian \(2\)-groups, [C806](../claims/Yin_C_A0806_v1.md#decision-reviewed-affine-covers) and [R758](../audits/reviews/Yin_R_A0758_v1.md#finding) express cancellation as a cover of \(F\) by affine subspaces with negative signs.
+Splitting along subspaces where the dimension inequality is sharp and excluding four disjoint affine lines of distinct directions settle this test at \(f=8\) under that hypothesis.
+For other groups of order eight the comparison of centralizers must account for noncommuting involutions.
+For larger elementary abelian groups test whether the signed cover forces a subspace where the dimension inequality becomes an equality.
+
 ## Next step and decision conditions
 
 1. **Finite-order cyclic-character kernel dimensions on property-(T) central quotients.**

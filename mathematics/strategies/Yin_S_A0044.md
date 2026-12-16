@@ -10,7 +10,7 @@ author: Yin
 | --- | --- |
 | [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Compare regular expressions and rank limits supported on abelian and locally virtually abelian subgroups in the original group versus multi-copy amalgams, extending the C733 and C737 determinant-class descent toward sign-free hypotheses. |
 | [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Establish single-matrix determinant-class divergence from any failure of abelian-subgroup rational-function descent across all groups (C733) and torsion-free groups (C737). |
-| [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Test whether complex rank integrality or finite-dimensional unitary representations force rational abelian subgroup intersections without assuming universal determinant class (D132 and D133). |
+| [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Determine whether complex rank integrality forces the rational subgroup intersection proved for finite-rank subgroups with transcendental eigenvalues in C808. |
 
 ## Route
 
@@ -18,7 +18,7 @@ author: Yin
 | --- | --- |
 | parent | [Yin_S_A0013](Yin_S_A0013.md#route) |
 | disposition | active |
-| priority | With abelian-subgroup descent proved under universal determinant-class hypotheses (C733 and C737), test whether integral ranks or finite-dimensional unitary transcendental eigenvalues (D133, using fixed-subgroup amenable-quotient reduction D132) recover rational abelian intersections without universal determinant-class assumptions. |
+| priority | Test whether integral ranks give rational abelian intersections and whether the eigenvalue assumption of C808 confines the support to a finitely generated subgroup without a universal determinant hypothesis. |
 
 ## Feedback and lineage
 
@@ -33,7 +33,13 @@ author: Yin
 Let \(h\) have infinite order in a discrete group \(G\), write \(U_H=L^0(\mathcal N(H))\) for the \(*\)-algebra of operators affiliated with \(\mathcal N(H)\) on any subgroup \(H\le G\), and let \(E_{\mathbb C}(G)\subseteq U_G\) denote the complex rank closure of the \(*\)-regular closure of \(\mathbb CG\).
 Under individual determinant class throughout all groups ([C733](../claims/Yin_C_A0733_v1.md#decision-reviewed-descent)), and under individual determinant class throughout torsion-free groups paired with failure of torsion-free strong Atiyah ([C737](../claims/Yin_C_A0737_v1.md#decision-reviewed-torsion-free-descent)), every element of \(E_{\mathbb C}(G)\cap U_{\langle h\rangle}\) (and more generally \(E_{\mathbb C}(G)\cap U_A\) for any torsion-free abelian \(A\le G\)) is now proved to lie in the rational function field \(\mathbb C(h)\) (respectively \(\operatorname{Frac}(\mathbb CA)\)), extending earlier almost-invariant-vector cases ([C548](../claims/Yin_C_A0548_v1.md#statement)) and nonconstant characteristic-function exclusions ([C694](../claims/Yin_C_A0694_v1.md#consequences-for-complete-deletion)).
 This conditional baseline simplifies abelian and locally virtually abelian edge intersections under universal determinant class, while two core difficulties survive unconditionally: first, universal individual determinant class itself remains open in A0006, and second, even complete rational descent on abelian subgroups does not by itself recover non-abelian kernel projections over the original group in A0003.
-The active question of this route is therefore whether rational descent \(R_{\mathbb C}(G)\cap U_A=\operatorname{Frac}(\mathbb CA)\) can be proved **without** universal determinant-class assumptions, under either complex rank integrality or sign-free unitary representation hypotheses ([D132](../drafts/Yin_D_A0132.md#the-coefficient-comparison-at-a-fixed-subgroup), [D133](../drafts/Yin_D_A0133.md#statement)).
+A determinant hypothesis is unnecessary in the following case.
+For a finitely generated ambient group suppose every nonidentity element of the abelian subgroup \(A\) has a transcendental eigenvalue in some finite-dimensional unitary representation.
+Then [C808](../claims/Yin_C_A0808_v1.md#decision-reviewed-transcendental-eigenvalues), independently checked in [R760](../audits/reviews/Yin_R_A0760_v1.md#finding), gives freeness of \(A\) and a field in the intersection.
+With finite rational rank, equivalently a uniform dimension bound under this hypothesis, the intersection equals \(\operatorname{Frac}(\mathbb C A)\).
+The same conclusion holds in groups mapping to the given one identically on \(A\).
+The [kernel interpolation proof](../claims/Yin_C_A0807_v1.md#decision-reviewed-character-arc) and [R759](../audits/reviews/Yin_R_A0759_v1.md#finding) also allow a moving positive-trace eigenspace in a finite tracial algebra.
+The [alternate multiplication matrix calculation](../drafts/Yin_D_A0133.md#the-simultaneous-system) remains unverified and is only a possible tool for the coefficient question.
 
 ## Mechanism of the conditional determinant-class baseline
 
@@ -164,7 +170,8 @@ The working [adaptive bit-clock decision-tree bound](../drafts/Yin_D_A0145.md#an
 
 ## Next step and decision conditions
 
-1. **Sign-free rational descent under rank integrality or unitary representations.**
-   With determinant-class descent settled across all groups ([C733](../claims/Yin_C_A0733_v1.md#decision-reviewed-descent)) and torsion-free groups ([C737](../claims/Yin_C_A0737_v1.md#decision-reviewed-torsion-free-descent)), audit and extend the fixed-subgroup amenable-quotient reduction of [D132](../drafts/Yin_D_A0132.md#the-coefficient-comparison-at-a-fixed-subgroup) and the finite-dimensional unitary transcendental-eigenvalue criterion of [D133](../drafts/Yin_D_A0133.md#statement) to test whether complex rank integrality or linear unitary representations recover \(R_{\mathbb C}(G)\cap U_A=\operatorname{Frac}(\mathbb CA)\) without any determinant-class hypothesis.
+1. **Support and coefficient fields.**
+   For infinite rank in C808, prove that each affiliated element of the intersection is supported on some finitely generated subgroup, or exhibit an element with no such support.
+   For an amenable quotient, check the [fixed-subgroup coefficient calculation](../drafts/Yin_D_A0132.md#the-coefficient-comparison-at-a-fixed-subgroup) and whether integral ranks suffice in place of the class hypotheses.
 2. **Continuation and pause gates.**
    Continue if sign-free unitary or integral-rank hypotheses close Bass–Serre edge descent on new infinite-edge graphs in [S2](Yin_S_A0002.md#torsion-free-graph-tests); pause this subroute if removing determinant-class hypotheses reduces to the same global small-singular-value control already tracked in parent route [S13](Yin_S_A0013.md#route) and [S35](Yin_S_A0035.md#route).

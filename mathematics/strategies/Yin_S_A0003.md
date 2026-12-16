@@ -95,6 +95,11 @@ A faithful group representation whose trace agrees with the regular trace on an 
 Any exclusion by lifting classes must use more of the regular representation than such a finite trace comparison.
 The half projection already lies in the actual division closure, so it does not witness a failure of A0003.
 
+[C805](../claims/Yin_C_A0805_v1.md#decision-reviewed-distant-cosets) gives another possible source of a jump.
+A fixed rational regular expression at rank distance at most \(\delta/16\) from a coset coefficient of rank \(\delta\) would suffice, if \(\delta\) stayed bounded below and the shortest words reaching the cosets grew without bound.
+The two additional letters used in the proof belong to a free abelian normal subgroup.
+The [determinant estimate](Yin_S_A0049.md#which-distances-can-grow) works also for a shrinking \(\delta\).
+
 ## First discriminating step
 
 Because finite-interval and rational-conjugacy graph approximations are settled by [C377 v12](../claims/Yin_C_A0377_v12.md#decision-reviewed-rationally-conjugate-edges), active work targets the marked-continuity and computability questions separated by [C447](../claims/Yin_C_A0447_v1.md#decision-reviewed-rank-jumps), [C448](../claims/Yin_C_A0448_v1.md#decision-reviewed-injective-determinants), [C461](../claims/Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities), [C726](../claims/Yin_C_A0726_v1.md#decision-reviewed-tracial-limits), and [C727](../claims/Yin_C_A0727_v1.md#decision-reviewed-common-supremum).

@@ -523,3 +523,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Xie26 unaudited discovery overview](Xie26/readme.md#unaudited-discovery-overview) | Counting threshold functions and restricted arrangements using spans of random sign vectors. |
 | [LL00 unaudited discovery overview](LL00/readme.md#unaudited-discovery-overview) | Possible lengths of vanishing sums of complex roots of unity. |
 | [BG08 unaudited discovery overview](BG08/readme.md#unaudited-discovery-overview) | Free generators of uniformly bounded word length in a finitely generated linear group without a solvable subgroup of finite index. |
+| [CVZ21 unaudited discovery overview](CVZ21/readme.md#unaudited-discovery-overview) | Computing units by divisors on the boundary of a curve and finiteness modulo constants. |
+| [CVZ21/Yin_U001](CVZ21/Yin_U001.md#cvz21-u001) | The unweighted degree condition in Definition 2.2 of arXiv v1 fails for a higher-dimensional example. |

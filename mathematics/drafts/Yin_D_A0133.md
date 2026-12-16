@@ -2,10 +2,12 @@
 author: Yin
 ---
 
-# Descent from a transcendental eigenvalue in a finite-dimensional unitary representation
+# Alternative coefficient arguments for a moving eigencharacter
 
-This working argument tests a representation hypothesis without the determinant sign used in [C724](../claims/Yin_C_A0724_v1.md#statement).
-The passage along the algebraic arc and the return to the subgroup need separate verification.
+The [moving character criterion](../claims/Yin_C_A0807_v1.md#statement) and [elementwise test](../claims/Yin_C_A0808_v1.md#statement) use kernel interpolation and factorization at algebraic parameter values.
+The alternate calculations below remain useful for the [fixed-subgroup coefficient question](Yin_D_A0132.md#the-coefficient-comparison-at-a-fixed-subgroup).
+They transport independent parameter tuples and use multiplication matrices for the algebraic branches, with a separate step returning coefficients by an amenable quotient.
+These alternatives have not been independently verified.
 
 The delegated researcher for Yin proposed deforming a simultaneous eigencharacter in a finite-dimensional representation.
 The main researcher suggested testing scalar projections first along a real algebraic arc to obtain the field property without a determinant hypothesis.

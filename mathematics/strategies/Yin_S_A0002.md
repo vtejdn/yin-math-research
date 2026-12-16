@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Decide sign-free infinite-edge Bass-Serre incidence descent via transcendental unitary specializations (D133 with S44) and test non-virtually-abelian amenable edges inside the common sofic kernel $S(V)$ (with S45). |
+| priority | Seek moving joint eigenspaces as in C807 beyond finite-dimensional detection and test amenable subgroups of the common sofic kernel \(S(V)\) beyond virtually abelian edges with S45. |
 
 ## Current allocation
 
@@ -31,7 +31,10 @@ Combining graph-cut projection integration, iterated locally indicable extension
 Amenable-action and tracial-model descent supply edge agreement across three complementary regimes:
 - On sofic vertices, [C454](../claims/Yin_C_A0454_v1.md#decision-reviewed-sofic-descent) ([R396](../audits/reviews/Yin_R_A0396_v1.md#sofic-descent)) proves rank-closure filtration equality at every amenable subgroup of every sofic group without finite-quotient separability, and [C459](../claims/Yin_C_A0459_v1.md#decision-reviewed-coefficient-descent) ([R401](../audits/reviews/Yin_R_A0401_v1.md#coefficient-descent)), [C460](../claims/Yin_C_A0460_v1.md#decision-reviewed-filtration-limits) ([R402](../audits/reviews/Yin_R_A0402_v1.md#filtration-limits)), and the common-supremum tracial limit [C727](../claims/Yin_C_A0727_v1.md#decision-reviewed-common-supremum) ([R678](../audits/reviews/Yin_R_A0678_v1.md#finding), built on [C726](../claims/Yin_C_A0726_v1.md#decision-reviewed-tracial-limits)) extend this to fixed determinant-positive coefficient groups and permutational wreath bases without amalgam-wide separation.
 - For amenable actions and invariant random partitions, [C411](../claims/Yin_C_A0411_v1.md#decision-reviewed-amenable-actions) ([R353](../audits/reviews/Yin_R_A0353_v1.md#amenable-actions)) reduces any integer-rank failure on graphs of torsion-free amenable and locally indicable groups to an amenable scalar zero product ([Yin_S_A0010](Yin_S_A0010.md#route)), [C418](../claims/Yin_C_A0418_v1.md#decision-reviewed-exact-windows) ([R360](../audits/reviews/Yin_R_A0360_v1.md#exact-windows)) returns from rank closures to regular closures under locally bounded nilpotence index, and [C419](../claims/Yin_C_A0419_v1.md#decision-reviewed-divided-differences) ([R361](../audits/reviews/Yin_R_A0361_v1.md#divided-differences)), [C421](../claims/Yin_C_A0421_v1.md#decision-reviewed-crossed-product-filtrations) ([R363](../audits/reviews/Yin_R_A0363_v1.md#crossed-product-filtrations)), and [C422](../claims/Yin_C_A0422_v1.md#decision-reviewed-invariant-partitions) ([R364](../audits/reviews/Yin_R_A0364_v1.md#invariant-partitions)) cover injective measurable cocycles and sub-Gaussian return partitions.
-- When relative property (T) blocks finite-return and phase-rotation criteria at an infinite edge, the unreviewed [transcendental-eigenvalue arc deformation](../drafts/Yin_D_A0133.md#statement) (paired with [Yin_S_A0044](Yin_S_A0044.md#route)) tests sign-free finite-dimensional unitary specializations pending verification of [its branch-selection and subgroup-return steps](../drafts/Yin_D_A0133.md#reading-one-branch-of-the-twisted-graph).
+- On a virtually abelian edge with an abelian subgroup of finite index and finite rational rank, [C808](../claims/Yin_C_A0808_v1.md#statement) gives incidence agreement if each nonidentity element of that subgroup has a transcendental eigenvalue in some finite-dimensional unitary representation of a finitely generated vertex.
+  A uniform dimension bound suffices in place of the finite-rank assumption.
+  Each incidence can use a different subgroup and different representations, also pulled back from a finitely generated group identifying the subgroup.
+  The resulting rank and closure transfer needs no determinant assumption.
   On free quotients, [C408](../claims/Yin_C_A0408_v1.md#decision-reviewed-simultaneous-ranks) ([R350](../audits/reviews/Yin_R_A0350_v1.md#simultaneous-ranks)), [C409](../claims/Yin_C_A0409_v1.md#decision-reviewed-nilpotence-index) ([R351](../audits/reviews/Yin_R_A0351_v1.md#nilpotence-index)), and [C406 v2](../claims/Yin_C_A0406_v2.md#decision-reviewed-finite-reconstruction) ([R348 v2](../audits/reviews/Yin_R_A0348_v2.md#finite-reconstruction)) control common-grid expected supports, optimal nilpotence-index denominators, and fixed-gap crossing descent.
 
 Both original infinite-edge calibration families are completely settled:
@@ -47,7 +50,9 @@ Neither the completed graph-support row family [C121 v4](../claims/Yin_C_A0121_v
 ## First discriminating step
 
 On products of trees, [C439](../claims/Yin_C_A0439_v1.md#decision-reviewed-tree-exchange) ([R381](../audits/reviews/Yin_R_A0381_v1.md#tree-exchange)) and its bounded-torsion extension [C640](../claims/Yin_C_A0640_v1.md#decision-reviewed-tree-induction) (tracked in [Yin_S_A0036](Yin_S_A0036.md#route)) establish sharp denominators for two locally finite trees with uniformly bounded finite pair stabilizers, whereas exchanging two free-vertex classes with nontrivial intersection ([D83](../drafts/Yin_D_A0083.md#the-intended-application-to-two-classes) over [C440](../claims/Yin_C_A0440_v1.md#decision-reviewed-commensurated-vertex)) or permuting three trees with infinite pair stabilizers still lacks finite projective generation.
-On single-edge Bass--Serre extensions outside soficity and locally indicable towers, the primary discriminating step is testing whether transcendental finite-dimensional unitary eigenvalues ([D133](../drafts/Yin_D_A0133.md#statement)) or fixed-subgroup automorphism invariance force edge-filtration agreement without universal determinant-class hypotheses.
+For a single edge outside soficity and locally indicable towers, test [C807](../claims/Yin_C_A0807_v1.md#decision-reviewed-character-arc) in a finite tracial algebra where no finite-dimensional detection is available.
+For each basis coordinate one positive-trace joint eigenspace moving along an algebraic arc suffices.
+In the infinite-rank case [S44](Yin_S_A0044.md#question-and-criterion) still needs a way to confine the support to a finitely generated subgroup.
 
 ## Finite extensions without preservation of the action
 
@@ -83,5 +88,5 @@ On graphs of torsion-free vertices with individually finite rank denominators an
 
 ## Decision conditions and contribution
 
-Continue when a verifiable edge-embedding or specialization criterion ([D133](../drafts/Yin_D_A0133.md#statement), non-virtually-abelian amenable edges inside $S(V)$ in [Yin_S_A0045](Yin_S_A0045.md#the-remaining-subgroup-question), or non-free second-tree stabilizer cancellation in [C667](../claims/Yin_C_A0667_v1.md#orthogonal-complements)) removes the remaining determinant-class or stabilizer-freeness hypothesis outside covered classes.
+Continue when a verifiable edge-embedding or specialization criterion ([C807](../claims/Yin_C_A0807_v1.md#statement), non-virtually-abelian amenable edges inside $S(V)$ in [Yin_S_A0045](Yin_S_A0045.md#the-remaining-subgroup-question), or non-free second-tree stabilizer cancellation in [C667](../claims/Yin_C_A0667_v1.md#orthogonal-complements)) removes the remaining determinant-class or stabilizer-freeness hypothesis outside covered classes.
 Defer reformulations on already settled analytic-double or scaling-HNN calibrations unless they yield a transferable descent lemma, noting that even universal Bass--Serre permanence leaves one-ended torsion-free groups without splittings to intrinsic routes.

@@ -732,6 +732,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0752](Yin_R_A0752_v1.md#finding) | Independent review of the three character projection test and the order four classification in C800. | [v1](Yin_R_A0752_v1.md) |
 | [Yin_R_A0753](Yin_R_A0753_v1.md#finding) | Independent review of affine actions, stabilizers and a two-color descent for zero products in C801. | [v1](Yin_R_A0753_v1.md) |
 | [Yin_R_A0754](Yin_R_A0754_v1.md#finding) | Independent review of doubled edges, a twisted Laplacian and the low spectral restriction to subgroups in C802. | [v1](Yin_R_A0754_v1.md) |
+| [Yin_R_A0755](Yin_R_A0755_v1.md#finding) | Independent review of cocycle ranks of central powers over arbitrary fields in C803. | [v1](Yin_R_A0755_v1.md) |
+| [Yin_R_A0756](Yin_R_A0756_v1.md#finding) | Independent review of the angle obstruction on the full coset path complex in C804. | [v1](Yin_R_A0756_v1.md) |
+| [Yin_R_A0757](Yin_R_A0757_v1.md#finding) | Independent review of the marked coset distance, determinant estimate and fixed-input bound in C805. | [v1](Yin_R_A0757_v1.md) |
+| [Yin_R_A0758](Yin_R_A0758_v1.md#finding) | Independent review of affine covers, conjugation and three character projections at order eight in C806. | [v1](Yin_R_A0758_v1.md) |
+| [Yin_R_A0759](Yin_R_A0759_v1.md#finding) | Independent review of kernel interpolation, one moving joint eigenspace and the subgroup and graph conclusions in C807. | [v1](Yin_R_A0759_v1.md) |
+| [Yin_R_A0760](Yin_R_A0760_v1.md#finding) | Independent review of the elementwise representation test, freeness and the finite-rank and conditional subgroup results in C808. | [v1](Yin_R_A0760_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
