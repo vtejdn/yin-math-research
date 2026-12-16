@@ -1112,6 +1112,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0492](Yin_R_F0492_v1.md#finding) | Simple quotients and extra rows for strictly expanding pencils | [v1](Yin_R_F0492_v1.md) |
 | [Yin_R_F0493](Yin_R_F0493_v1.md#finding) | Maps of pencil quotients and classification of separated inverses | [v1](Yin_R_F0493_v1.md) |
 | [Yin_R_F0494](Yin_R_F0494_v1.md#finding) | Uniform finite-size recovery from adaptive channel observations | [v1](Yin_R_F0494_v1.md) |
+| [Yin_R_F0495](Yin_R_F0495_v1.md#finding) | A labeled word count by polynomial comparisons and disjoint marking | [v1](Yin_R_F0495_v1.md) |
+| [Yin_R_F0496](Yin_R_F0496_v1.md#finding) | Algebraic annulus sampling and comparisons of suprema | [v1](Yin_R_F0496_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

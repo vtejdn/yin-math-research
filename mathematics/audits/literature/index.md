@@ -461,3 +461,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [VauND unaudited discovery overview](VauND/readme.md#unaudited-discovery-overview) | Vaughan's Chapter 3, Theorem 3.8 for the lattice volume argument. |
 | [AGM24 unaudited discovery overview](AGM24/readme.md#unaudited-discovery-overview) | Brauer–Nesbitt trace criterion in characteristic zero, Appendix, Theorem 40(b). |
 | [The26b unaudited discovery overview](The26b/readme.md#unaudited-discovery-overview) | Skolem–Noether conjugacy in Tag 074Q and navigation to earlier selected readings. |
+| [CF22 unaudited discovery overview](CF22/readme.md#unaudited-discovery-overview) | Sauer–Shelah bound in Definition 2.1 and Theorem 2.2 of the preprint. |
