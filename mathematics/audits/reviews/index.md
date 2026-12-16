@@ -674,6 +674,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0694](Yin_R_A0694_v1.md#finding) | Independent review of deficient lifts on diffuse groups at a prescribed prime | [v1](Yin_R_A0694_v1.md) |
 | [Yin_R_A0695](Yin_R_A0695_v2.md#finding) | Graph products and the finite relative presentation criterion | [v1](Yin_R_A0695_v1.md), [v2](Yin_R_A0695_v2.md) |
 | [Yin_R_A0696](Yin_R_A0696_v1.md#finding) | Independent review of the two-generator embedding and small ranks for all moduli | [v1](Yin_R_A0696_v1.md) |
+| [Yin_R_A0697](Yin_R_A0697_v1.md#finding) | Independent review of the simultaneous embedding and rank denominator | [v1](Yin_R_A0697_v1.md) |
+| [Yin_R_A0698](Yin_R_A0698_v1.md#finding) | Low algebraic K-groups in positive characteristic and stabilizers on all powers | [v1](Yin_R_A0698_v1.md) |
+| [Yin_R_A0699](Yin_R_A0699_v1.md#finding) | Stable finiteness for the HNN extension and its quotient on finite powers | [v1](Yin_R_A0699_v1.md) |
+| [Yin_R_A0700](Yin_R_A0700_v1.md#finding) | Independent review of rank denominators on mixed products and overgroups | [v1](Yin_R_A0700_v1.md) |
+| [Yin_R_A0701](Yin_R_A0701_v1.md#finding) | Independent review of the simultaneous embedding and deficient lifts at all moduli | [v1](Yin_R_A0701_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

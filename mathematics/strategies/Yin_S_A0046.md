@@ -63,8 +63,12 @@ The [graph product in S40](Yin_S_A0040.md#comparing-tests-on-one-ring-with-tests
 Every prescribed finite set of primes admits a finitely presented version.
 The [review](../audits/reviews/Yin_R_A0696_v1.md#finding) checks exactly when the embedding also preserves the determinant and the integral rank assertions on powers.
 No one-sided inverse failure on a mixed product is known here.
-To retain all primes in a finite presentation, seek a recursive embedding preserving the tests on every power.
-In this approach one must treat the kernel of the map from the extension to its acting group even when the map has no section.
+
+The [two kernels in S47](Yin_S_A0047.md#the-two-kernels-and-the-common-presentation) give a finite presentation for **one** group at all moduli.
+[C750](../claims/Yin_C_A0750_v1.md#decision-reviewed-simultaneous-presentation) retains exactly the same decision on stable finiteness, now already on that group itself over each field of positive characteristic.
+After inverting the characteristic, every subgroup of every finite power has vanishing negative \(K\)-groups, just the class of the unit freely generating degree zero, and only the scalar and group classes needed in degree one.
+None of this proves that a nonzero idempotent defect cannot have zero projective class.
+The [independent review](../audits/reviews/Yin_R_A0701_v1.md#finding) verifies the distinction between that open question and the properties actually obtained.
 
 ## Decision conditions
 

@@ -236,6 +236,18 @@ The [review](../audits/reviews/Yin_R_A0696_v1.md#finding) includes the different
 This does not treat the integrality of a new mixed product.
 A more useful test would preserve the entire rank subgroup and its restrictions when passing from one recursively presented group to a finitely presented group.
 
+## Graph products under mixed integral ranks
+
+The [comparison of C749](../claims/Yin_C_A0749_v1.md#decision-reviewed-mixed-ranks) removes the finite quotient separation condition of C702 when we impose integral ranks on \(G^r\times Y\) for **all** \(r\ge0\).
+It yields integral ranks on \((G*F_m)\times Y\) and on the cyclic extension considered there.
+More generally, assuming the mixed product tests with repetitions for an initial family, one can take graph products, subgroups, directed unions and extensions with free quotient repeatedly, keeping the same extra factor.
+The [method in S47](Yin_S_A0047.md#mixed-products-and-changes-of-the-coefficient-group) uses no determinant hypothesis.
+It also eliminates the additional sign assumption in the general countable embedding assertion above when only integral ranks on powers are to be preserved.
+The new embedding does not supply the other comparisons with hyperlinearity and determinant bounds.
+
+The sharper question under the single product hypothesis of C702 is still open without the finite quotient condition.
+For a projection over \(Y\), check whether a maximizing projection on \(G\times Y\) must be supported on \(Y\) even if some central elements in a finite-index subgroup of \(G\) are invisible in all finite images.
+
 ## Decision conditions and contribution
 
 Continue if the probe produces a division criterion under weaker hypotheses than known transfer theorems, or an explicit rational obstruction in the actual analytic closure.

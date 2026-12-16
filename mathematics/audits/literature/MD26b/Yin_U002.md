@@ -97,3 +97,12 @@ For \(Nt>\beta\) the nonembedding statement there concerns \(U_T=\langle P_T,\ga
 The proof induces a division-ring action and compresses on the identity coset, distinguishing whether \(s_i\) lies in \(U_T\).
 It leaves left orderability of the eligible \(P_T\)'s open.
 Neither the assertion on \(U_T\) nor the earlier Linnell obstruction of Proposition 7.1 is an assertion that \(P_T\) has a failure of stable finiteness.
+
+## Choosing the presentations uniformly
+
+On 16 December 2026 UTC I also checked [Section 7.1, pp. 18–19](../../../literature/pdf/MD26b.pdf#page=18).
+Use the least allowed field degree and the first irreducible polynomial and choose ordered marks and directions by the prescribed finite searches.
+The choices of the short-cycle deletion, blocks, spanning tree and line words are all made in finite combinatorial data.
+One may also test the final bounds of Lemma 4.1 directly on ordered finite choices to select an admissible configuration.
+The resulting presentations and words are computable from the prime, using the existence statement of that lemma.
+This observation requires neither a solution of a word problem in a quotient nor any feasible running time.

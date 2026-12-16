@@ -29,3 +29,16 @@ The natural orbit construction matters here, since an identification at the term
 I accept the stated specialization at the level of the source's nonconnective assembly.
 This does not replace \(K_0(RH)\) by the split Grothendieck group of free modules.
 I checked the statement, trivial-action construction and cited naturality, without auditing the nonconnective spectrum machinery, its comparison to other models or the general crossed-product construction.
+
+## Pullback of assembly and passage to subgroups
+
+On 16 December 2026 UTC I checked [Corollary 2.9 on p. 6](../../../literature/pdf/BR07--arxiv-v1.pdf#page=6) and [Remark 4.1, Proposition 4.2, Corollary 4.3 and Theorem 4.5 on pp. 7–8](../../../literature/pdf/BR07--arxiv-v1.pdf#page=7).
+For \(\Phi:K\to G\) the pulled-back action on a model for \(E_{\mathcal F}G\) has stabilizer family \(\Phi^*\mathcal F=\{H\le K:\Phi(H)\in\mathcal F\}\) in the sense of the fixed-set characterization.
+For any additive category with right \(K\)-action, Proposition 4.2 identifies its assembly over that family with assembly over \(\mathcal F\) for the category induced along \(\Phi\).
+The comparison uses natural equivalence on orbits and the balanced smash product.
+Both injectivity and surjectivity therefore pass when the hypothesis holds for all coefficient categories.
+For an inclusion, the preimage family of the virtually cyclic family is the virtually cyclic family, giving the subgroup case.
+I accept these comparisons for [the pulled-back action in C747](../../../claims/Yin_C_A0747_v1.md#pullback-of-assembly).
+For a surjection the family consists of subgroups with virtually cyclic image, which can include a large kernel.
+No homomorphic section is required.
+I did not recheck the construction of the underlying spectra.

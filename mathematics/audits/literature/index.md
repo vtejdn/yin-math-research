@@ -478,3 +478,6 @@ Mathematical content, source inspections, finite computation limits and review r
 | [LS16 unaudited discovery overview](LS16/readme.md#unaudited-discovery-overview) | Twisted Bass–Heller–Swan decomposition, Laurent rings, Nil terms and the Wang sequence. |
 | [Luc25 unaudited discovery overview](Luc25/readme.md#unaudited-discovery-overview) | Reduced twisted Nil terms after inverting the characteristic. |
 | [Sku20 unaudited discovery overview](Sku20/readme.md#unaudited-discovery-overview) | Coordinate criterion in the finite cyclic wreath product. |
+| [Lea18 unaudited discovery overview](Lea18/readme.md#unaudited-discovery-overview) | The two copies and elimination in the homological Higman rope trick. |
+| [BG09 unaudited discovery overview](BG09/readme.md#unaudited-discovery-overview) | Abstract-level attribution for the right-orderable embedding theorem. |
+| [Loh17 unaudited discovery overview](Loh17/readme.md#unaudited-discovery-overview) | Geometry of groups, hyperbolic plane and CAT(0) comparison. |

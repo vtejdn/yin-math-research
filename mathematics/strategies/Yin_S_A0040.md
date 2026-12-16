@@ -122,6 +122,13 @@ The presentation over the given vertex group requires finitely many extra genera
 The [first review](../audits/reviews/Yin_R_A0695_v1.md#finding) identified the missing condition and the [second review](../audits/reviews/Yin_R_A0695_v2.md#finding) covers its necessity and sufficiency.
 This construction leaves open whether a group **itself** can have a first failure on a higher power.
 
+## Lifting through the stabilizer
+
+For a nonsplit extension with kernel a restricted product, the [calculation in S47](Yin_S_A0047.md#lifting-an-invertible-block) treats a matrix pair successively on the restrictions to ordered tuples of sites.
+If the quotient has a finite series of free quotients, in positive characteristic the single-copy transfer only requires stable finiteness of all input powers.
+All powers of the output are covered under rational vanishing of the negative algebraic \(K\)-groups of the input powers.
+It remains to decide whether a genuine failure of stable finiteness can be detected through the image of the right-invertible matrices in \(K_1\) even if the longer list of sufficient generators does not span it.
+
 ## Next step and decision conditions
 
 For a possible separation, determine whether stable finiteness on every power can survive loss of rank on an element of infinite order.

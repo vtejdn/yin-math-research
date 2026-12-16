@@ -112,3 +112,18 @@ It suffices to check equality at the intersection with that kernel in the origin
 For instance every amenable edge qualifies on the finite products of [C702](../claims/Yin_C_A0702_v1.md#decision-reviewed-integral-ranks).
 At a rank-closed edge use [C398 (4)](../claims/Yin_C_A0398_v1.md#conclusions) after [C417 (5)](../claims/Yin_C_A0417_v1.md#conclusions) to transfer generation of projective classes from the actual regular rings of the vertices.
 This leaves the question of classes from the subsequent finite extension.
+
+## Finite products inside the enlarged group
+
+The [one-group construction in S47](Yin_S_A0047.md#the-comparison-on-the-original-subgroup) transfers generation by finite subgroup classes to a finitely presented overgroup of any recursively presented group of finite denominator.
+It keeps the actual denominator and the least common multiple of finite subgroup orders, so a discrepancy between the two also persists exactly.
+
+A different comparison in [C749](../claims/Yin_C_A0749_v1.md#a-finite-product-suffices-at-finite-denominator) starts with all finite products of a family, allowing repetitions, each multiplied by the same \(Y\).
+If these groups have a common denominator then there exists a finite product \(L_0\) in that family such that every allowed overgroup \(H\) of \(L_0\) gives
+\[
+                    K_0(R_{Y\times L_0})\simeq K_0(R_{Y\times H}).
+\]
+The class and [the argument for iteration](Yin_S_A0047.md#mixed-products-and-changes-of-the-coefficient-group) concern graph products and extensions with free quotient, not arbitrary overgroups.
+Each initial group must itself have integral ranks, since a single rational rank with nontrivial reduced denominator would give unbounded denominators by external tensor powers, and an irrational rank already contradicts the hypothesis.
+Torsion may remain in \(Y\).
+Determine when one can use the empty list for \(L_0\) by testing the individual primitive classes over \(Y\).

@@ -540,3 +540,16 @@ If strong Atiyah holds there, the actual division closure on the graph group is 
 If it fails, [the torsion-free construction in S44](Yin_S_A0044.md#torsion-free-descent-by-keeping-a-single-iterate) gives comparison on the locally virtually abelian edges and C694 gives the actual vertex closure equalities under finite denominators individually.
 Thus the unrestricted finite-rank criterion holds on finitely generated graph groups under these hypotheses in either case.
 A failure under the group and graph hypotheses alone would disprove individual determinant class in the torsion-free class by an injective Gram matrix.
+
+## Testing the smaller division closure
+
+Let \(G\) be finitely generated torsion-free with \(d(G)<\infty\).
+In the [embedding of S47](Yin_S_A0047.md#the-comparison-on-the-original-subgroup) the larger group \(P\) has all nontrivial conjugacy classes infinite, and
+\[
+              D_P=R_P,\qquad D_P\cap U_G=R_G .
+\]
+Thus for \(u\in U_G\) the unrestricted equations on the two groups are equivalent, with separate witnesses allowed.
+The test for \(P\) detects its own division closure.
+Complete deletion for \(G\) is precisely the issue of whether rational expressions over \(P\) lying in \(U_G\) can be replaced by rational expressions over \(G\).
+The [review of C746](../audits/reviews/Yin_R_A0697_v1.md#finding) makes explicit why subgroup restriction here gives only the regular closure.
+An approach using the formal supports of rational inverses has to work even on central block projections, since a single such projection outside \(D_G\) suffices for failure by [C412](../claims/Yin_C_A0412_v1.md#a-test-on-matrices-over-the-original-group-ring).
