@@ -95,6 +95,20 @@ Thus the lower estimate of C650 on a projective mapping onto an ideal applies to
 To pass from this rank to the specific local dimensions one must still control the substitutions.
 In the determinant direction this shift permits a separate comparison with the ranks of all integral lifts.
 
+## Stable finiteness on permutation modules
+
+For any group acting on any set of sites, [C701](../claims/Yin_C_A0701_v1.md#decision-reviewed-finite-sets-of-sites) reduces stable finiteness of the extension to tests on finite subsets with their pointwise stabilizers.
+The only structural condition on the groups at the sites is that one can delete the groups outside each finite subset.
+This includes graph products and arbitrary permutations of copies of a fixed group.
+For an untwisted restricted sum of groups locally embeddable in finite groups the property on each power is equivalent to that of the acting group on the same power.
+[R652](../audits/reviews/Yin_R_A0652_v1.md#finding) also checks the fixed-size consequence for the finite perturbations in Phung's theorem.
+
+Take infinite cyclic groups at the sites of all coset actions of the given group.
+If stable finiteness in all positive characteristics on all powers suffices for the determinant bound, [C704](../claims/Yin_C_A0704_v1.md#hypotheses-giving-the-comparisons) forces the [same rank comparisons on all coset spaces](Yin_S_A0037.md#a-single-family-on-coset-spaces).
+In particular this gives the missing Sylow values at the first precision, on the whole group with no quotient, together with the higher-precision values on all amenable subgroups.
+A failure for even one prime at one power of a group satisfying the stable finiteness hypotheses would suffice to disprove that implication.
+For separation in A0008 retain the need to determine evaluation faithfulness on the resulting example.
+
 ## Next step and decision conditions
 
 For a possible separation, determine whether stable finiteness on every power can survive loss of rank on an element of infinite order.
@@ -102,3 +116,7 @@ The matrix obstruction over the diffuse triangle groups in [MD26b](../audits/lit
 Test the determinant comparison on the base itself, before adding any conjugating elements.
 In parallel, test whether the normalization of the Sylow sums can be recovered by allowing matrices over a larger group with the same stable finiteness problem.
 For a proposed counterexample keep the separate test of evaluation faithfulness in view.
+
+The [extension branch S46](Yin_S_A0046.md#question-and-criterion) takes up the test on the group before the shear, as well as retractions preserving stable finiteness on every power.
+Here the next step is to compare normalization on finite subgroup sums with the separate problem of choosing a rank on the original ring.
+In particular the finite-set argument in C701 determines whether a one-sided inverse failure exists without yielding a prescribed state on the finite subgroup projectives.

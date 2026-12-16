@@ -69,6 +69,18 @@ Even a single map preserving its involution into a group satisfying the determin
 All other inequations in the one polynomial test can be preserved by adjoining a sofic direct factor.
 This uses no mixed product permanence beyond a sofic factor.
 
+## When the coefficients act on trees
+
+In [C707](../claims/Yin_C_A0707_v1.md#exact-matrix-tests) the same finite lists exclude exact unitary matrices over the integral group rings of a large class of targets, in every size.
+For approximate monomial matrices with the fraction of different columns as distance, [C708](../claims/Yin_C_A0708_v1.md#passing-to-a-vertex) gives a different obstruction.
+A finitely generated Kazhdan subgroup of the metric ultraproduct is sofic when all the coefficient groups act on trees without inversions and have sofic vertex stabilizers.
+One can also eliminate finitely generated normal subgroups of the source killed by all its maps to sofic groups for the wider coefficient families specified there.
+
+The choice of a scale in the Hilbert space argument is made after seeing the labels and the tree.
+The [vertex proof](../claims/Yin_C_A0708_v1.md#a-field-of-vertices) uses expansion on the chosen component to obtain almost everywhere a high correlation with some vertex vector.
+A common level set and its center allow simultaneous changes to the labels.
+For the [free extension in S43](Yin_S_A0043.md#integral-ranks-and-a-limit-on-transfer) one must still retain the extra relations after changing the labels of its normal subgroup.
+
 ## Next step and decision conditions
 
 Determine whether the finite-image hypothesis can be removed for the presentations with a negative determinant certificate.

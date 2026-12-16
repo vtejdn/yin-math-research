@@ -448,3 +448,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [BS22b unaudited discovery overview](BS22b/readme.md#unaudited-discovery-overview) | Unrestricted wreath products and extensions with amenable quotient for four metric approximation properties. |
 | [FF14 unaudited discovery overview](FF14/readme.md#unaudited-discovery-overview) | Hyperlinearity for graphs with amenable edge algebras, including the HNN construction. |
 | [Phu24 unaudited discovery overview](Phu24/readme.md#unaudited-discovery-overview) | Finite perturbations of convolution and the link with stable injectivity of linear cellular automata. |
+| [BFF24 unaudited discovery overview](BFF24/readme.md#unaudited-discovery-overview) | Hopficity via matrix rings on the acting group, with the size fixed by the abelian base. |
+| [BD10 unaudited discovery overview](BD10/readme.md#unaudited-discovery-overview) | Wronskian criterion via the leading orders of the Taylor series and the Vandermonde determinant. |
+| [BD10/Yin_U001](BD10/Yin_U001.md#bd10-u001) | Additive remainder for entries with zero differentiated leading monomial in Lemma 3 |
+| [VauND unaudited discovery overview](VauND/readme.md#unaudited-discovery-overview) | Vaughan's Chapter 3, Theorem 3.8 for the lattice volume argument. |

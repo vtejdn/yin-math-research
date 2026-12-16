@@ -205,3 +205,21 @@ For an abelian kernel use a character component and track the power of the prime
 
 The [diagonal family of S43](Yin_S_A0043.md#the-central-line) supplies the simultaneous determinant and evaluation conclusions even in the presence of a central Prüfer subgroup killed by all maps to sofic groups.
 The mixed products in that family enter its defining tests, so these examples do not establish permanence for a pair chosen in advance.
+
+## A single family on coset spaces
+
+For \(L\le H\le G\) take the matrix of \(A\) between finitely many input cosets \(F\) of \(H/L\) and a finite set \(E\) of output cosets containing the full image of the support times \(F\).
+Keep the coefficients in the group ring of \(L\).
+The [Vandermonde comparison in C704](../claims/Yin_C_A0704_v1.md#decision-reviewed-coset-comparisons) gives
+\[
+          |F|r(A)\le r(A_{E,F})\le |E|r(A)
+\]
+for the same ranks at each prime and each precision.
+With just \(D(G)\), choose a map into a sofic group.
+The comparison works when the kernel on \(H\) is contained in \(L\) and the image of \(L\) is locally finite.
+Other stabilizers can be tested using permutation modules over the given group.
+[R655](../audits/reviews/Yin_R_A0655_v1.md#finding) also verifies the additional cases using the regular wreath product and the sharper \(1/s\) lower bound for scalar evaluations with residual support of size \(s\) when the trivial stabilizer is available.
+
+If the [extension in S40](Yin_S_A0040.md#stable-finiteness-on-permutation-modules) preserves the determinant bound, one can impose these inequalities at once on all subgroup pairs, including those inside the common kernel of the sofic images.
+Then on amenable subgroups even the higher-precision ranks are fixed by finite matrices on Følner sets.
+Test whether these extra comparisons follow from the single-group bound for stabilizers which cannot be reached by a map to a sofic group.
