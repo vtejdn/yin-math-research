@@ -139,7 +139,19 @@ In [C827](../claims/Yin_C_A0827_v1.md#decision-reviewed-triple-quotients) and [R
 Two such triples cannot attain the required overlap.
 Consequently some column part has a repeated direction for every admissible list, so \(t\ge4\).
 For \(t=4,\ k\ge4\) the smaller support in C819 is now unconditional under these hypotheses.
-Test the table restricted to matching directions by a second spectral calculation, keeping separate sums at the different direction values.
+
+## Restricting the table a second time
+
+In [C828](../claims/Yin_C_A0828_v1.md#decision-reviewed-second-restriction) and [R782](../audits/reviews/Yin_R_A0782_v1.md#finding), restricting to matching directions at \(t=4\) gives two states at each of three positions.
+The spectral estimate with a potential at each of the six states produces new vectors on the retained table.
+They need not have unit length, but the equations across the two first states and the deletions of parts force opposite pairs.
+The graph on the four refined middle colors is then impossible.
+For \(t=5\), [C829](../claims/Yin_C_A0829_v1.md#decision-reviewed-five-columns) and [R783](../audits/reviews/Yin_R_A0783_v1.md#finding) use the zero sums on transitive sets of at most seven directions.
+In the six-point case the two triangles of directions have incompatible row and column counts.
+
+Thus with pair fibers, spectral equality, unequal sizes and completeness on the shorter side, one must have \(t\ge6\) and \(k=2,3,4\), so \(n/m\ge4/3\).
+For \(k=4\) only \(6\le t\le9\) remains.
+Test the second spectral calculation with unequal state sizes by weighting the row and column lists according to the numbers of retained cells.
 
 ## First discriminating step and decision conditions
 
