@@ -311,6 +311,18 @@ For an action transitive on all three directions test simultaneous induction fro
 Check whether the modules supported over one pair which survive the third localization can contribute a nonzero class after cyclic induction.
 A calculation only after restriction to the subgroup preserving each tree could lose the factor of three at issue.
 
+## Separation before restoring the scaling
+
+The [edge calculation in C702](../claims/Yin_C_A0702_v1.md#the-centralizing-loop-and-the-auxiliary-loops) uses an edge subgroup that is not separable in the entire vertex.
+In the vertex without the scaling action, bound the denominators of the rows and columns by \(2^m\) and those of their pairings by \(2^{2m}\).
+Restoring integral coordinates makes the central parity test a congruence modulo \(2^{2m+1}\).
+Apply the intersection ring criterion on these increasing groups, then restore the scaling where its action is used.
+The [review](../audits/reviews/Yin_R_A0653_v1.md#finding) distinguishes the two auxiliary loops with finite-index edge maps from the centralizing loop and the original loops.
+
+For a new occurrence of this issue first check that the intersection computed in a smaller group still gives the needed coefficient ring when scaling is restored.
+A compatible family of finite quotients of the whole graph would ask for more.
+The result on [the selected groups in S43](Yin_S_A0043.md#integral-ranks-and-a-limit-on-transfer) uses the determinant tests separately when passing to mixed products.
+
 ## Decision conditions and contribution
 
 Continue when a verifiable condition on the edge embeddings removes the identified obstruction.

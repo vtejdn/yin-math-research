@@ -455,3 +455,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Phu24 unaudited discovery overview](Phu24/readme.md#unaudited-discovery-overview) | Finite perturbations of convolution and the link with stable injectivity of linear cellular automata. |
 | [Pen55 unaudited discovery overview](Pen55/readme.md#unaudited-discovery-overview) | Four equations and uniqueness of the generalized inverse of a finite complex matrix. |
 | [Ege56 unaudited discovery overview](Ege56/readme.md#unaudited-discovery-overview) | Generalized inverse from the two full rank factors and their Gram matrices. |
+| [BFF24 unaudited discovery overview](BFF24/readme.md#unaudited-discovery-overview) | Hopficity via matrix rings on the acting group, with the size fixed by the abelian base. |
+| [BD10 unaudited discovery overview](BD10/readme.md#unaudited-discovery-overview) | Wronskian criterion via the leading orders of the Taylor series and the Vandermonde determinant. |
+| [BD10/Yin_U001](BD10/Yin_U001.md#bd10-u001) | Additive remainder for entries with zero differentiated leading monomial in Lemma 3 |
+| [VauND unaudited discovery overview](VauND/readme.md#unaudited-discovery-overview) | Vaughan's Chapter 3, Theorem 3.8 for the lattice volume argument. |

@@ -72,3 +72,12 @@ For comparison with the automorphism constraints here, test a family of actions 
 Requiring invariance under the actions is justified for an extension with those actions by C677.
 Requiring the entropy bound at the same time needs a free extension of that group or a separate proof.
 A contradiction obtained only with both requirements would have to be transferred to that precise extension.
+
+## Using the height to test rationality on a subgroup
+
+On 15 December 2026 the [volume argument in C710](../claims/Yin_C_A0710_v1.md#decision-reviewed-abelian-functions) gave a second application of the same height.
+A recurrence on \(d\) copies of the graph of a function measures the value of a degree \(d\) polynomial on the function, even though its coefficients can use an arbitrarily large set of frequencies on the abelian subgroup.
+This is enough to force rationality for every actual regular expression over algebraic coefficients supported on a torsion-free abelian subgroup.
+The [new branch S45](Yin_S_A0045.md#next-tests) investigates functions with transcendental coefficients and the extension of a height to rank limits.
+This branch of the height problem concerns one group.
+In the extension problem here one must still impose all the required invariances on a common height.

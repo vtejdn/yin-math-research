@@ -75,3 +75,23 @@ The determinant assertion holds on every finite power.
 For the next rank test, keep the same selected indices.
 Check the intersection rings on the nonseparable edge by first omitting the scaling and using the increasing family of integral lattices in the dyadic coordinates.
 For the transfer problem on the two original dyadic groups, test maps of their property (T) subgroups into the vertex groups at the central line.
+
+## Integral ranks and a limit on transfer
+
+On 15 December 2026 UTC [C702](../claims/Yin_C_A0702_v1.md#decision-reviewed-integral-ranks) and [R653](../audits/reviews/Yin_R_A0653_v1.md#finding) verified integral complex ranks for all mixed products of the selected torsion-free groups, even with an additional factor as specified there.
+No new test had to be built into the choice of the machines.
+For the individual congruence kernel the argument even works before that choice.
+The [increasing lattices in S2](Yin_S_A0002.md#separation-before-restoring-the-scaling) avoid the failure of separability in the entire vertex.
+
+For both original dyadic examples, [C707](../claims/Yin_C_A0707_v1.md#decision-reviewed-finite-obstruction) and [R658](../audits/reviews/Yin_R_A0658_v1.md#finding) exclude detecting the involution by even the specified finite lists of relations in the coloring groups.
+For the block group this follows from a fixed vertex and soficity of the vertex group at every index.
+For the free extension the fixed vertex only handles the normal subgroup.
+The two additive copies of the traceless matrices in that subgroup cannot retain their commutators under the projection to the star.
+This works at every finite index.
+
+The [approximation test in C708](../claims/Yin_C_A0708_v1.md#decision-reviewed-vertex-stabilizers) with [R659](../audits/reviews/Yin_R_A0659_v1.md#finding) excludes even vanishing column errors for the block group.
+The proof forces labels into vertex stabilizers without a bound on tree displacement.
+For the other dyadic group the free generators may still send the vertex to another vertex.
+Compare the labels at the two ends of the resulting path by the common edge groups on that path.
+Only the conjugation relations with the normal subgroup have to survive for the free generators.
+If this comparison also excludes detection, investigate the height on that subgroup directly in [S41](Yin_S_A0041.md#route).

@@ -191,6 +191,14 @@ For three trees with mutually commensurable stabilizers in each factor, test a c
 The [index comparison in S36](Yin_S_A0036.md#the-index-of-a-stabilizer-of-classes) locates the remaining prime.
 A different action or a preserved class must retain the finite stabilizers at the end of the chain.
 
+## A product transfer with a free factor
+
+For countable \(P,Y\) assume \(P\times Y\) has integral complex ranks and every nonidentity element of \(P\) with finite conjugacy class survives in a finite quotient.
+The [transfer in C702](../claims/Yin_C_A0702_v1.md#the-intermediate-hnn-extensions) then gives the same conclusion for \((P*F_m)\times Y\) and for \(W(P)\times Y\), with no determinant assumptions.
+It permits passage through the intermediate groups of [S43](Yin_S_A0043.md#integral-ranks-and-a-limit-on-transfer).
+In the product problem the condition concerns \(P\) alone.
+To remove it one would have to recover the needed coefficient comparison even when an element of finite conjugacy class dies in every finite quotient.
+
 ## Decision conditions and contribution
 
 Continue if the probe produces a division criterion under weaker hypotheses than known transfer theorems, or an explicit rational obstruction in the actual analytic closure.

@@ -113,3 +113,13 @@ The [cyclic subgroup question in S44](Yin_S_A0044.md#question-and-criterion) exa
 If a function of one group element occurs in the rank closure, intervals of positions can still force a large loss whenever they detect an exact rank and contain a sufficiently large space of approximate kernel vectors.
 The cost of selecting the positions enters before comparing with the lower bound on singular counts.
 For a general measurable function that rate is unknown.
+
+## Intervals for powers of one function
+
+The [rectangular array in S44](Yin_S_A0044.md#concentration-and-the-cost-of-the-last-row) supplies a different required width.
+For periods \(q\), a length \(n\) and a number \(d\) of powers as in [C706 (1)](../claims/Yin_C_A0706_v1.md#statement), one needs an interval of relative size comparable to \(1/d\).
+The allowable rank loss of the selecting expression is a sufficiently small fixed multiple of \(1/d\).
+The criterion uses an orbit of projections under a group element.
+It does not require the positions to be eigenspaces of another group element.
+This distinction matters because on a cyclic group of characters a proposed selection can itself force large logarithmic loss.
+At the original interval of ratios, first ask which kernel systems can place an excessive fraction of their trace on the interval even before imposing that the matrix coefficients be algebraic.

@@ -122,3 +122,11 @@ In particular they give a positive example for the question above with locally f
 The [calculation for one plus the involution](../claims/Yin_C_A0696_v1.md#scope) also shows that the finite images giving the desired moments can have unbounded logarithmic loss on a fixed matrix.
 For this reason the direct comparison on the original dyadic examples and the transfer from the new group must be tested separately.
 The branch in S43 owns the latter test and the change to a torsion-free group.
+
+## Detecting the two original involutions
+
+The [finite relations in S43](Yin_S_A0043.md#integral-ranks-and-a-limit-on-transfer) rule out using the newly constructed groups as exact targets for either of the two original dyadic involutions.
+[C708](../claims/Yin_C_A0708_v1.md#normal-subgroups-in-the-common-kernel) also handles vanishing column errors for the block group, even after the indicated operations on the coefficient groups.
+This leaves the question whether the extension by a free group can be treated by comparing labels of its normalizers.
+The obstruction concerns the maps into these specific groups.
+It gives no sign for the logarithmic determinants on either dyadic group.
