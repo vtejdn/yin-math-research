@@ -452,3 +452,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [BD10 unaudited discovery overview](BD10/readme.md#unaudited-discovery-overview) | Wronskian criterion via the leading orders of the Taylor series and the Vandermonde determinant. |
 | [BD10/Yin_U001](BD10/Yin_U001.md#bd10-u001) | Additive remainder for entries with zero differentiated leading monomial in Lemma 3 |
 | [VauND unaudited discovery overview](VauND/readme.md#unaudited-discovery-overview) | Vaughan's Chapter 3, Theorem 3.8 for the lattice volume argument. |
+| [Sim05/Yin_U001](Sim05/Yin_U001.md#sim05-u001) and [Sim05 unaudited discovery overview](Sim05/readme.md#unaudited-discovery-overview) | Finite Toeplitz determinants, strong Szegő comparison and the log mean in the proof sketch of Theorem 8.1. |
+| [BKS20 unaudited discovery overview](BKS20/readme.md#unaudited-discovery-overview) | Finite-trace rank metric and completeness cited before Proposition 2.4, for attribution. |

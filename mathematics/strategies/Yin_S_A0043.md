@@ -95,3 +95,14 @@ For the other dyadic group the free generators may still send the vertex to anot
 Compare the labels at the two ends of the resulting path by the common edge groups on that path.
 Only the conjugation relations with the normal subgroup have to survive for the free generators.
 If this comparison also excludes detection, investigate the height on that subgroup directly in [S41](Yin_S_A0041.md#route).
+
+## Which group in the original comparison survives
+
+The [obstruction of C719](../claims/Yin_C_A0719_v1.md#decision-reviewed-free-extensions) applies to the free extension in C467.
+One uses property (T) on the normal subgroup alone and freeness to choose the remaining labels independently on double cosets.
+Even allowing a vanishing fraction of errors in columns, the central involution cannot be detected by the two coloring families or the larger coefficient class of C719.
+The conclusion includes the mixed positive examples in C700 and C702.
+It leaves open the sign on C467.
+
+For a separate use of the examples, the [comparison of S45](Yin_S_A0045.md#arbitrary-torsion-under-one-determinant-bound) gives a rank lattice on graphs of these groups with virtually abelian edges even if those edges die in all sofic quotients.
+This has a different hypothesis from the detection needed to transfer a determinant bound across an edge.

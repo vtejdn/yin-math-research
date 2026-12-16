@@ -81,3 +81,16 @@ This is enough to force rationality for every actual regular expression over alg
 The [new branch S45](Yin_S_A0045.md#next-tests) investigates functions with transcendental coefficients and the extension of a height to rank limits.
 This branch of the height problem concerns one group.
 In the extension problem here one must still impose all the required invariances on a common height.
+
+## A height on the kernel of a recurrence
+
+The [lower semicontinuous extension in C712](../claims/Yin_C_A0712_v1.md#decision-reviewed-measurable-lines) permits invariant approximations of a graph over the rank closure.
+In [C722](../claims/Yin_C_A0722_v1.md#decision-reviewed-large-kernel), taking \(d\) copies of the approximating graph and imposing the first \(d-1\) recurrence rows gives a subspace of dimension one and height at most \(C d\).
+On one common part of codimension at most the initial rank error, the whole sequence agrees with the exact recurrence, even for an approximant that does not commute with the coefficients in the last row.
+The field change in this row affects only one output and a support of correspondingly small dimension.
+
+In [C721](../claims/Yin_C_A0721_v1.md#decision-reviewed-root-weights), the analogous integral test uses the column of the first powers of an algebraic function.
+At a root its value is a left eigenvector for the matrix of multiplication by the variable.
+The logarithmic volume of a finite matrix exponential then forces equality of the weights on all simple roots.
+Together these inequalities supply the [change of level in S45](Yin_S_A0045.md#arbitrary-torsion-under-one-determinant-bound).
+For a nonabelian subgroup the common part for all powers need not persist, even for a normal function of one operator, if the error projection fails to commute with it.

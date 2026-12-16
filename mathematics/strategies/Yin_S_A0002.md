@@ -323,6 +323,18 @@ For a new occurrence of this issue first check that the intersection computed in
 A compatible family of finite quotients of the whole graph would ask for more.
 The result on [the selected groups in S43](Yin_S_A0043.md#integral-ranks-and-a-limit-on-transfer) uses the determinant tests separately when passing to mixed products.
 
+## Comparing the incidences on the original vertex
+
+The [height calculation of S45](Yin_S_A0045.md#arbitrary-torsion-under-one-determinant-bound) removes the amalgam and all centralizer hypotheses in the comparison at an abelian subgroup, assuming \(D\) at its vertex.
+The [finite-index compression and graph transfer](../claims/Yin_C_A0716_v1.md#decision-reviewed-virtually-abelian-edges) give the expected supports, projective generation and the exact sum of rank groups for virtually abelian edges of individually bounded torsion.
+For unbounded edge torsion retain the comparison at the rank closures.
+For the original regular rings it remains necessary in this argument to have the edge rings rank closed.
+
+This also applies before passing to any of the tree hierarchies with finite extension tests in [S36](Yin_S_A0036.md#route).
+In a new decomposition first ask if the incident subgroup intersects an appropriate normal subgroup in a virtually abelian group.
+This permits nonamenable incident subgroups and different quotients at the two ends of the edge.
+The conclusion does not identify a common finite cover or a splitting of a finite extension.
+
 ## Decision conditions and contribution
 
 Continue when a verifiable condition on the edge embeddings removes the identified obstruction.

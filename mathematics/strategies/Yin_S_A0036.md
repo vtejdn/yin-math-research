@@ -93,3 +93,14 @@ A separate consequence of [C694](../claims/Yin_C_A0694_v1.md#consequences-for-co
 Its central projections come from the torsion subgroup of the elements with finite conjugacy class.
 This comparison requires no determinant sign, but gives no bound on a matrix size inside a simple factor.
 The possible excess of \(d(G)\) over \(\ell(G)\) within such a factor remains a separate test.
+
+## Projective induction along virtually abelian edges
+
+For vertices \(V\) satisfying \(D(V)\), the [comparison in C724](../claims/Yin_C_A0724_v1.md#decision-reviewed-arbitrary-torsion) and [C716](../claims/Yin_C_A0716_v1.md#decision-reviewed-virtually-abelian-edges) give the two surjections from vertex classes through the graph of regular rings to the regular closure of the graph group whenever each edge is virtually abelian with its own bound on torsion.
+Consequently generation by finite subgroup classes passes from the vertices.
+Even without this generation hypothesis the actual additive rank groups add, so for a graph with \(\ell(G)<\infty\), sharpness at all vertices implies sharpness for \(G\).
+The [independent review](../audits/reviews/Yin_R_A0667_v1.md#finding) separates the unbounded edge case from the assertion about the actual regular rings.
+
+For an edge group with torsion the passage to a finite-index abelian subgroup needs no normality.
+The column of inverse coset representatives extracts the original maximizing projection as a direct summand of the larger one.
+There is no conclusion about finite **overgroups of the graph** from this compression alone.

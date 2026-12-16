@@ -93,3 +93,17 @@ The remit for A0001, A0004 and A0005 here concerns this coefficient implication 
 
 For the [Fourier test in C570 v2](../claims/Yin_C_A0570_v2.md#scalar-tests-in-the-torsion-free-class), a scalar implementation carrying two distinct labels on nonzero projections in a torsion-free group already forces a nonintegral nullity.
 The [distance estimates of C573](../claims/Yin_C_A0573_v1.md#consequences-for-determinant-class) separate this use of two addresses from the further spectral evidence needed to infer an individual divergence.
+
+## A distance estimate for a fixed scalar field
+
+Let \(K\subseteq\mathbb C\) be conjugation-stable.
+For a family of coefficient transports of a finite system over a subgroup \(H\), the largest distance of their coordinate images from any fixed measurable projection bounds its distance from the subspaces over \(R_K(H)\), as long as all transports fixing \(K\) are included.
+This estimate [C725 (7)](../claims/Yin_C_A0725_v1.md#an-estimate-for-a-finite-system) needs no hypothesis on group-ring ranks.
+It uses the translates of one transcendence basis by rational tuples, then approximates three nullities simultaneously at rational parameters.
+The two specializations do not have to take the same individual ranks.
+
+If all complex group-ring ranks on \(G\) are preserved by the automorphisms fixing \(K\), then the fixed subring of the complex rank closure is \(E_K(G)\).
+By [the symmetric projection criterion](../claims/Yin_C_A0725_v1.md#decision-reviewed-changes-of-field), equality of filtrations for \(H\le G\) over the complex numbers passes to \(K\) as well.
+The [review](../audits/reviews/Yin_R_A0676_v1.md#finding) covers the order of the two lattice comparisons.
+The fixed-field premise uses [C497](../claims/Yin_C_A0497_v1.md#statement) for the universal field or [C476](../claims/Yin_C_A0476_v1.md#statement) under the determinant sign.
+A limit of rational specializations alone need not put an element into the actual regular closure.
