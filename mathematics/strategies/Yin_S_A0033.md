@@ -1,7 +1,6 @@
 ---
 author: Yin
 ---
-
 # Detecting the line groups in hyperlinear images of an incidence group
 
 ## Task associations
@@ -17,88 +16,29 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Pair with S48 on first-priority hyperlinear counterexample and unitary-exclusion tests for A0007; decide whether unbounded-dimension non-exact Hilbert-Schmidt errors can realize the C759 single-triangle translation-matching deficit or encounter an all-dimension extension of the C760 and C765 link-spectral bounds. |
+| priority | Pair with Yin_S_A0048 on first-priority hyperlinear counterexample versus unitary-exclusion tests for A0007 v4; decide whether unbounded-dimension non-exact Hilbert-Schmidt perturbations can realize the C644/C653 finite-line deficit or C759 single-triangle translation-matching defect. |
 
-## Current question or precise target
+## Breakthrough Target and Mechanism
 
-For two large-parameter incidence families take the [initial colimit](../audits/literature/JZ26/Yin_U001.md#the-group-before-the-stable-letters) \(N\) and its cyclic subgroups \(L_f\).
-At a vertex \(v\) the images of the incident cyclic groups run once over the lines in \(C_\ell^2\).
-Use the scalar matrices \(W_v\) summing to \(I_m\) with sum zero on each line and set \(r_v=\operatorname{rank}W_v\).
-The [projection comparison of C464](../claims/Yin_C_A0464_v1.md#statement) already treats the initial characteristic-two group.
-For a homomorphism \(\psi:N\rightarrow B\), the rank of the average of the vertex group becomes \(1/|\psi(K_v)|\).
-The [calculation in C644](../claims/Yin_C_A0644_v1.md#application-to-incidence-groups-and-their-quotients) gives the exact sign condition
-\[
-  \sum_{f:\,\psi(L_f)=1}\ \sum_{v\in f}r_v
-         < \frac{m\ell^2-\sum_v r_v}{\ell-1}.
-\]
-It counts the nonidentity elements in each vertex kernel once.
-A hyperlinear image satisfying this strict inequality would suffice even if the kernel on longer words were large.
-The minimum collapsed weight over all hyperlinear images is the weight killed by every such image, since one can take a product of finitely many separating maps.
-In parallel, [C759](../claims/Yin_C_A0759_v1.md#decision-reviewed-single-triangle) gives a single-triangle diagonal and translation-matching criterion \(\sum_i(1-1/d_i)>m\) on cyclic orders \(d_i\) in a proposed hyperlinear image, reducing strict negativity over fields of size at least \(4096\) to a single defect on a translation matching \(v=u+t_*\).
+This main strategy tests `hyperlinear => D(G)` (`A0007 v4`) on finite-line incidence colimits $N$ ([JZ26-U001](../audits/literature/JZ26/Yin_U001.md#the-group-before-the-stable-letters)) and subfield translation-matching triangle presentations without external wreath or HNN enlargements.
+On the initial incidence colimit $N$ with cyclic line groups $L_f$ and zero-line-sum vertex projections $W_v$ ($r_v=\operatorname{rank}W_v$), any hyperlinear homomorphism $\psi:N\rightarrow B$ satisfying $\sum_{f:\,\psi(L_f)=1}\sum_{v\in f}r_v<(m\ell^2-\sum_v r_v)/(\ell-1)$ yields a negative integral logarithmic determinant ([C644](../claims/Yin_C_A0644_v1.md#application-to-incidence-groups-and-their-quotients)); attaching finite simple groups makes this deficit and a positive-characteristic scalar direct-finiteness violation survive in *every* nontrivial image ([C648](../claims/Yin_C_A0648_v1.md#decision-reviewed-all-nontrivial-images), and already from a single surviving line in the connected affine presentations of [C653](../claims/Yin_C_A0653_v1.md#decision-reviewed-affine-images)).
+Complementarily, [C759](../claims/Yin_C_A0759_v1.md#decision-reviewed-single-triangle) establishes the diagonal threshold $\sum_i(1-1/d_i)>m$ on a single-triangle presentation where a single defect on the translation matching $v=u+t_*$ over a field of size at least $4096$ forces a hyperlinear counterexample to $D(G)$.
 
-## Inputs and obstruction
+## Central Obstruction and Key Open Points
 
-The source check on 15 December 2026 changed the proposed construction.
-The earlier values \(q=4,\ell=3\) fail the [parameters of JZ26, Theorem 3.6](../audits/literature/JZ26/Yin_U001.md#the-matrix-identity-and-actual-parameters).
-The source uses large powers of the characteristic.
-Its obstruction to a sofic approximation is a rank comparison in the same characteristic with prescribed values on finite groups.
-Its [single character and subsequent extensions](../audits/literature/JZ26/Yin_U001.md#the-module-surjection-and-the-scalar-counterexample) serve a different purpose.
-Neither an HNN extension nor a regular wreath product is needed to test the negative logarithm on \(N\).
+Every map from $N$ into a hypercentral quotient of a sofic group collapses enough lines to fail the strict inequality of `C644` ([C643](../claims/Yin_C_A0643_v1.md#statement), [C644](../claims/Yin_C_A0644_v1.md#a-common-family-of-lines-killed-by-approximable-quotients)), relator values in unitary approximations cannot generate solvable normal closures or concentrate on bounded-dimension permuted blocks ([C645](../claims/Yin_C_A0645_v1.md#statement), verified using alternating free-product markers $(uv)^i u^2 v$ for $\ell\ge 3$), and on cubic extensions of prime fields with $p\ge 4096$, `C759` rules out exact projective scalar defects in unmarked positions and LEF central quotients.
+What remains undecided in both directions is the regime of **unbounded-dimension unitary approximations with small non-projective Hilbert--Schmidt errors on most vectors** that never vanish as exact projective relations.
 
-[R594](../audits/reviews/Yin_R_A0594_v1.md#finding), [R595](../audits/reviews/Yin_R_A0595_v1.md#finding) and [R596](../audits/reviews/Yin_R_A0596_v1.md#finding) independently checked the factorizations, the image test and the model restrictions.
+## Next Discriminating Step and Decision Conditions
 
-* The [upper central quotient argument](../claims/Yin_C_A0643_v1.md#statement) and [common line family](../claims/Yin_C_A0644_v1.md#a-common-family-of-lines-killed-by-approximable-quotients) exclude a strict inequality for every map into a hypercentral quotient of a sofic group, including the examples in [S22](Yin_S_A0022.md#route).
-  This does not decide the integral bound on those quotient groups themselves.
-* The [projective gap calculation](../claims/Yin_C_A0644_v1.md#defects-confined-to-the-hypercenter) tests the proposed tensor products of Weyl systems using only their distance from scalar operators.
-  The [block restrictions of C645](../claims/Yin_C_A0645_v1.md#statement) address regular approximations of the entire group.
-  For both incidence families and the [torsion-free HNN group](../claims/Yin_C_A0642_v1.md#a-subgroup-of-the-single-prime-hnn-extension), the relator values cannot generate a solvable normal subgroup along any infinite subsequence.
-  In decompositions into permuted blocks the weight of all blocks of bounded dimension tends to zero.
-  For an image one must check which subgroup survives.
-  In the free product generated by \(u=a,\ v=bab^{-1}\) in (14) of C645 there is a direct choice for the alternating test, also useful in such a check.
-  For blocks of size \(d\) take the \(d^2+1\) words \((uv)^i u^2v\), \(1\le i\le d^2+1\).
-  The occurrences of \(u^2v\) mark the ends in every concatenation since \(\ell\ge3\).
-  Thus the permutation products are distinct, as required for the regular norm calculation in C645.
-
-## Quotients and the scalar pair
-
-On 15 December 2026 [C648](../claims/Yin_C_A0648_v1.md#decision-reviewed-all-nontrivial-images) replaced the stable letters used for the character changes by finite simple attachments and an independent elementary abelian group.
-For each realizable strict pattern, a nontrivial hyperlinear image of the resulting presentation is equivalent to realization of that pattern in a hyperlinear image of \(N\).
-The same scalar pair and the negative determinant survive every nontrivial image of the larger group, by [R599](../audits/reviews/Yin_R_A0599_v1.md#finding).
-Thus even a construction detecting the lines one at a time would produce a positive-characteristic scalar counterexample on a hyperlinear group if their product satisfied the strict condition.
-The [general test in S38](Yin_S_A0038.md#current-question) uses different finite groups to cover arbitrary negative certificates.
-Here the finite vertex groups also allow a direct test of the regular values of projective classes before any enlargement.
-
-## Every nontrivial image of selected affine examples
-
-The [connected constructions in C653](../claims/Yin_C_A0653_v1.md#decision-reviewed-affine-images) answer the question of simultaneous line detection for these examples in the following sense.
-A single surviving line in any image already forces a strict deficit.
-The finite power obstruction from [S40](Yin_S_A0040.md#an-explicit-comparison-for-incidence-groups) applies even before adjoining the stable letters.
-A nontrivial hyperlinear image of either example would refute the implication in A0007.
-For the opposite direction, a restriction to finite subgroups of the unitary groups at the approximating coordinates would still require removing that restriction.
-
-## Translation matchings and scalar words
-
-[C759](../claims/Yin_C_A0759_v1.md#decision-reviewed-single-triangle) and [R711](../audits/reviews/Yin_R_A0711_v1.md#finding) give the full strict threshold \(\sum_i(1-1/d_i)>m\) for the diagonal test.
-Here \(d_i\) is the order in the proposed image, the middle width is \(m\), and the convention at infinite order is \(1/d_i=0\).
-The auxiliary group is hyperlinear by cyclic amalgamation when that image is hyperlinear.
-A single defect on any part of the translation matching \(v=u+t_*\) at one point over a field of size at least \(4096\) suffices by changing the indices in finitely many copies.
-For arbitrary permutations the diagonalization calculation still works, but this simultaneous detection proof needs the stated translation rule.
-
-In the cubic extension of a prime field with prime at least \(4096\), the scalar test rules out such detection by exact projective relations in the unmarked positions, even allowing the specified block exceptions with the extra scalar conditions.
-This also excludes central quotients of groups locally embeddable in finite groups for the marks treated in [the character argument](../claims/Yin_C_A0759_v1.md#central-quotients-of-groups-locally-embeddable-in-finite-groups).
-The test distinguishes the discrete scalar sequences from their ordinary circle limits.
-It leaves open the case of small errors on most vectors that never become zero as projective maps.
-
-## Boundary with infinite-order punctured triangle complexes
-
-Infinite-order omitted words on punctured \(\widetilde A_2\) triangle complexes, their central quotients, and property-(T) determinant-level link bounds ([C756](../claims/Yin_C_A0756_v1.md#statement), [C760](../claims/Yin_C_A0760_v1.md#a-necessary-estimate-on-the-actual-finite-quotients), [C761](../claims/Yin_C_A0761_v1.md#statement), [C765](../claims/Yin_C_A0765_v1.md#the-hilbert-space-estimate)) are managed in [S48](Yin_S_A0048.md#the-free-kernel-and-the-labels).
-Those results exclude fixed-multiplier Bernoulli or profinite models and Hölder paths of exponent greater than \(1/2\) ([S48](Yin_S_A0048.md#quantitative-restrictions-on-unitary-models)) and bind the common omitted-word product question to [S48](Yin_S_A0048.md#a-common-word-and-the-product-question), while this route retains the finite-line incidence colimits \(N\) ([C644](../claims/Yin_C_A0644_v1.md#statement), [C648](../claims/Yin_C_A0648_v1.md#statement), [C653](../claims/Yin_C_A0653_v1.md#statement)) and the subfield translation-matching test of [C759](../claims/Yin_C_A0759_v1.md#decision-reviewed-single-triangle).
-
-## Next step and decision conditions
-
-1. **Non-exact Hilbert–Schmidt perturbations on finite-line colimits and translation matchings.**
-   Test whether a nontrivial collapsed weight on \(N\) or a single defect on the translation matching \(v=u+t_*\) of [C759](../claims/Yin_C_A0759_v1.md#decision-reviewed-single-triangle) can be realized by unbounded-dimension unitary approximations with small non-projective errors on most vectors, or into a group whose sofic-kernel intersection is abelian beyond the rational-cohomology factorization and finitary closure obstructions recorded in [D098](../drafts/Yin_D_A0098.md#factoring-through-a-sofic-group) and [D149](../drafts/Yin_D_A0149.md#a-test-on-the-initial-incidence-group).
-2. **All-dimension unitary exclusion beyond solvable and bounded-rank regimes.**
-   For the opposite direction, test whether the relator-value restrictions of [C645](../claims/Yin_C_A0645_v1.md#statement) and the transported-projection rank criterion of [C760 (25)](../claims/Yin_C_A0760_v1.md#a-necessary-estimate-on-the-actual-finite-quotients) extend to arbitrary normalized Hilbert–Schmidt errors without dimension or finite-subgroup restrictions.
+1. **Non-exact Hilbert--Schmidt perturbations on `C759` translation matchings and `C653` affine colimits.**
+   Test whether unbounded-dimension unitary models with non-projective Hilbert--Schmidt errors can retain one surviving line in [C653](../claims/Yin_C_A0653_v1.md#decision-reviewed-affine-images) or one translation-matching defect in [C759](../claims/Yin_C_A0759_v1.md#decision-reviewed-single-triangle) beyond the rational-$H^2$ and finitary obstructions of [D98](../drafts/Yin_D_A0098.md#factoring-through-a-sofic-group) and [D149](../drafts/Yin_D_A0149.md#a-test-on-the-initial-incidence-group).
+2. **All-dimension unitary exclusion beyond solvable and exact-projective blocks.**
+   Test whether the relator block bounds of [C645](../claims/Yin_C_A0645_v1.md#statement) and transported-projection rank inequalities of [C760](../claims/Yin_C_A0760_v1.md#a-necessary-estimate-on-the-actual-finite-quotients) (coordinated with [Yin_S_A0048](Yin_S_A0048.md#route)) force line collapse across arbitrary normalized Hilbert--Schmidt approximations.
 3. **Decision gates.**
-   A hyperlinear image meeting the strict inequality of [C644](../claims/Yin_C_A0644_v1.md#application-to-incidence-groups-and-their-quotients) or [C759](../claims/Yin_C_A0759_v1.md#decision-reviewed-single-triangle) settles the negative direction of A0007; if all hyperlinear images of these finite-line families collapse the required lines, coordinate the remaining counterexample and positive-bound tests through [S48](Yin_S_A0048.md#route), [S34](Yin_S_A0034.md#route), [S22](Yin_S_A0022.md#route), and [S37](Yin_S_A0037.md#route).
+   Any nontrivial hyperlinear image of `C648`/`C653` or single translation-matching defect in `C759` settles `A0007 v4` (`hyperlinear => D(G)`) negatively; an all-dimension unitary collapse proof redirects counterexample searches to central extensions ([Yin_S_A0022](Yin_S_A0022.md#route)) and free-kernel triangle complexes ([Yin_S_A0048](Yin_S_A0048.md#route)).
+
+## Evidence Pointers
+
+- Incidence-colimit line deficits and connected affine presentations: [C464](../claims/Yin_C_A0464_v1.md#statement), [C643](../claims/Yin_C_A0643_v1.md#statement), [C644](../claims/Yin_C_A0644_v1.md#application-to-incidence-groups-and-their-quotients) ([R595](../audits/reviews/Yin_R_A0595_v1.md#finding)), [C645](../claims/Yin_C_A0645_v1.md#statement) ([R596](../audits/reviews/Yin_R_A0596_v1.md#finding)), [C648](../claims/Yin_C_A0648_v1.md#decision-reviewed-all-nontrivial-images) ([R599](../audits/reviews/Yin_R_A0599_v1.md#finding)), [C653](../claims/Yin_C_A0653_v1.md#decision-reviewed-affine-images), and [JZ26-U001](../audits/literature/JZ26/Yin_U001.md#the-matrix-identity-and-actual-parameters).
+- Single-triangle translation-matching criterion and working unitary bounds: [C759](../claims/Yin_C_A0759_v1.md#decision-reviewed-single-triangle) ([R711](../audits/reviews/Yin_R_A0711_v1.md#finding)), [C760](../claims/Yin_C_A0760_v1.md#a-necessary-estimate-on-the-actual-finite-quotients), [D98](../drafts/Yin_D_A0098.md#factoring-through-a-sofic-group), and [D149](../drafts/Yin_D_A0149.md#a-test-on-the-initial-incidence-group).

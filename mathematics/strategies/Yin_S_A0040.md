@@ -14,137 +14,37 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Coordinate post-counterexample converse analysis for A0008 Branch 2 after C753-C755 separated $\mathrm{SF}_+^\infty$ from $D$ and $\mathrm{EF}^\infty$; isolate what positive-cone projective-class and $p$-adic evaluation-faithfulness ($\mathrm{EF}^\infty$) hypotheses force beyond stable finiteness while prioritizing un-enlarged base-group $\mathrm{EF}_p$ tests in Yin_S_A0048. |
+| priority | Coordinate post-counterexample converse analysis for A0008 v2 Branch 2 (with child Yin_S_A0046 and grandchild Yin_S_A0048) after C753-C755 refuted $\mathrm{SF}_+^\infty\Longrightarrow D, \mathrm{EF}^\infty$; test $\mathrm{EF}^\infty(G)\stackrel{?}{\Longrightarrow}D^\infty(G)$ and positive-cone projective-class normalization beyond C757 and C758. |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
-| feedback | [S37](Yin_S_A0037.md#direct-powers-before-the-finite-attachments) | The original converse test requires stable finiteness in every degree. |
-| feedback | [S33](Yin_S_A0033.md#quotients-and-the-scalar-pair) | A single finite incidence system constrains every quotient through the dimensions of finite subgroup projectives. |
+| feedback | [Yin_S_A0037](Yin_S_A0037.md#route) | The converse test to $D^\infty\Longrightarrow\mathrm{SF}_+^\infty,\mathrm{EF}^\infty$ requires compatible Sylvester ranks across all direct powers in positive characteristic. |
+| feedback | [Yin_S_A0033](Yin_S_A0033.md#route) | Finite-line incidence deficits constrain positive-characteristic quotient ranks through finite-subgroup projective dimensions. |
 
-## Current question
+<a id="current-question"></a>
+<a id="the-remaining-test-on-finite-subgroups"></a>
+## Breakthrough Target and Mechanism
 
-Suppose \(k[G^n]\) is stably finite for every \(n\), with \(k=\overline{\mathbb F}_p\).
-While [C753](../claims/Yin_C_A0753_v1.md#decision-reviewed-stable-counterexample), [C754](../claims/Yin_C_A0754_v1.md#decision-reviewed-free-kernel), and [C755](../claims/Yin_C_A0755_v1.md#decision-reviewed-hyperbolic-examples) refute the naive converse \(\mathrm{SF}_+^\infty(G)\Longrightarrow D(G)\) and \(\mathrm{SF}_+^\infty(G)\Longrightarrow\mathrm{EF}^\infty(G)\) even on two-generated finitely presented torsion-free diffuse groups, two converse questions remain for [A0008](../tasks/Yin_T_A0008_v2.md#completion-criteria) Branch (2):
-first, which additional positive-cone projective-class or \(p\)-adic evaluation-faithfulness (\(\mathrm{EF}^\infty\)) conditions recover the normalized dimensions of finite-subgroup projectives and coset matrices in one compatible Sylvester rank family across all powers; and second, whether \(\mathrm{EF}^\infty(G)\) itself implies \(D^\infty(G)\) or already fails on un-enlarged negative-determinant base groups such as the [initial incidence group of JZ26](../audits/literature/JZ26/Yin_U001.md#the-group-before-the-stable-letters) and the central extensions of [S48](Yin_S_A0048.md#the-central-quotients).
+This main strategy (coordinating active extension child [Yin_S_A0046](Yin_S_A0046.md#route) and grandchild [Yin_S_A0048](Yin_S_A0048.md#route)) governs Branch 2 of [Yin_T_A0008_v2](../tasks/Yin_T_A0008_v2.md#completion-criteria): characterizing what positive-characteristic and $p$-adic evaluation invariants force $D^\infty(G)$.
+Under $\mathrm{SF}_+^\infty(G)$, tensor-power block conditioning and diagonal shifts extend projective states to multiplicative Sylvester matrix ranks across all powers $\overline{\mathbb F}_p[G^n]$ ([C650](../claims/Yin_C_A0650_v1.md#decision-reviewed-tensor-ranks), [C651](../claims/Yin_C_A0651_v1.md#decision-reviewed-common-quotient), [C662](../claims/Yin_C_A0662_v1.md#decision-reviewed-single-ring)), exclude $\mathrm{SF}_+^\infty$ on connected affine incidence groups where strict deficits survive every nontrivial image ([C652](../claims/Yin_C_A0652_v1.md#decision-reviewed-split-inclusions)–[C654](../claims/Yin_C_A0654_v1.md#decision-reviewed-enlargement)), transfer $\mathrm{SF}_+^\infty$ across site-deletion permutation actions and single all-power test overgroups ([C701](../claims/Yin_C_A0701_v1.md#decision-reviewed-finite-sets-of-sites), [C744 v2](../claims/Yin_C_A0744_v2.md#decision-reviewed-power-tests)), and reduce full finite-subgroup and coset rank normalization to Sylow $p$-subgroup averaging tests $r_1(\sum_{g\in U}g)=1/|U|$ ([C661](../claims/Yin_C_A0661_v1.md#decision-reviewed-sylow-norm), [C704](../claims/Yin_C_A0704_v1.md#hypotheses-giving-the-comparisons)) and integral-lift domination $\operatorname{rk}_G(I+pB)=k$ ([C738](../claims/Yin_C_A0738_v1.md#decision-reviewed-modular-inverses), [C742](../claims/Yin_C_A0742_v1.md#decision-reviewed-walk-weights)).
 
-## Inputs and obstruction
+## Central Obstruction and Key Open Points
 
-On 15 December 2026 [C650](../claims/Yin_C_A0650_v1.md#decision-reviewed-tensor-ranks) gave a family of normalized Sylvester ranks compatible with all the powers and multiplicative on external tensor products.
-An upper triangular comparison for arbitrary matrices becomes an actual factorization with polynomial cost on tensor powers, by selecting row and column blocks of each fixed weight.
-For idempotents that cost disappears after taking roots.
-This permits extending prescribed projective values simultaneously.
-The [independent review](../audits/reviews/Yin_R_A0601_v1.md#finding) covers both extension arguments.
-The rank condition alone always holds on group algebras by augmentation, so existence without a further restriction gives no obstruction here.
+All-power modular stable finiteness $\mathrm{SF}_+^\infty(G)$ alone implies **neither** $D(G)$ **nor** $\mathrm{EF}^\infty(G)$:
+- Augmentation-weighted residual $p$-group ranks give $\operatorname{rk}(g-1)\le z<1$ while keeping all finite-subgroup idempotents regular ([C660](../claims/Yin_C_A0660_v1.md#decision-reviewed-augmentation-path)), and [C753](../claims/Yin_C_A0753_v1.md#decision-reviewed-stable-counterexample), [C754](../claims/Yin_C_A0754_v1.md#decision-reviewed-free-kernel), and [C755](../claims/Yin_C_A0755_v1.md#decision-reviewed-hyperbolic-examples) construct two-generator finitely presented torsion-free diffuse hyperbolic groups satisfying $\mathrm{SF}_+^\infty$ over every stably finite coefficient ring while violating $D(G)$ and $\mathrm{EF}^\infty(G)$.
+- Even localized $K_0$-freeness ($K_0(T)[1/p]\cong\mathbb Z[1/p]$) fails to prevent genuine projectives from representing negative multiples of the unit class before inverting $p$ ([C757](../claims/Yin_C_A0757_v1.md#the-projective-class-groups)), and polynomial-translate fraction localization over an abelian normal subgroup already creates properly infinite matrix units ([C758](../claims/Yin_C_A0758_v1.md#scalar-inverses-after-localization)).
 
-The lower bound on a projective mapping onto an ideal in C650 uses stable finiteness.
-For a group generated by a finite list of elements of order prime to \(p\) one may take the ideal of augmentation zero and the sum of the complements of their averaging idempotents.
-[C651](../claims/Yin_C_A0651_v1.md#decision-reviewed-common-quotient) now gives faithful ranks on all powers of a common nontrivial quotient, with the regular dimensions on the finite subgroup idempotents of the quotient.
-The kernel is contained in every finite index subgroup.
-Every asymptotic representation of one such subgroup using matrices over these quotient powers, with the specified ranks, sends its elements to the identity in the limit.
-The [independent review](../audits/reviews/Yin_R_A0602_v1.md#finding) also covers the separate proof using projective states alone.
+<a id="next-step-and-decision-conditions"></a>
+## Next Discriminating Step and Decision Conditions
 
-## An explicit comparison for incidence groups
+1. **Decide $\mathrm{EF}^\infty(G)\stackrel{?}{\Longrightarrow}D^\infty(G)$ via un-enlarged base groups ([Yin_S_A0048](Yin_S_A0048.md#route)).**
+   Curtail attempts to derive normalized difference-rank sums from $\mathrm{SF}_+^\infty$ alone, and test with `Yin_S_A0048` whether $\mathrm{EF}^\infty$ already holds on an un-enlarged negative-determinant base or Property-(T) central-extension group of `C753`–`C756` and `C765` (which would refute $\mathrm{EF}^\infty\Longrightarrow D^\infty$ and complete the separation alternative of `A0008 v2` Branch 2).
+2. **Positive-cone projective-class plus integral-lift normalization ([C738](../claims/Yin_C_A0738_v1.md#decision-reviewed-modular-inverses), [C757](../claims/Yin_C_A0757_v1.md#statement)).**
+   Determine what exact positive-cone projective-class condition combined with $\mathrm{EF}^\infty(G)$ enforces the Sylow and integral-lift rank bounds of `C661`, `C704`, and `C738` without losing difference-element normalization.
 
-The [split inclusions of C652](../claims/Yin_C_A0652_v1.md#decision-reviewed-split-inclusions) avoid the passage to a state.
-Averaging over scalar maps on the elementary abelian groups in one block gives an exact comparison on character idempotents.
-Placing the line tests in separate blocks makes them commute.
-A complementary projection in one extra position gives the upper estimate by orthogonality under permutations.
-If the strict deficit survives every nontrivial image, the result gives a finite power and a single pair with defect generating the tensor power of the augmentation ideal.
-It survives under a homomorphism precisely when every coordinate group has nontrivial image.
-[R603](../audits/reviews/Yin_R_A0603_v1.md#finding) covers the word bound and all these implications.
+## Evidence Pointers
 
-In [C653](../claims/Yin_C_A0653_v1.md#decision-reviewed-affine-images) the strict hypothesis holds in two connected affine examples for each fixed prime \(p\).
-The second uses the hole range of Proposition 4.1 of JZ26 and weights on selected slices.
-The [review](../audits/reviews/Yin_R_A0604_v1.md#finding) distinguishes the two comparisons.
-Thus these examples cannot separate stable finiteness of every power from the determinant bound.
-The [finite numerical test](../claims/Yin_C_A0653_v1.md#what-the-estimate-says-about-a-constant-number-of-powers) explains why allowing only a bounded number of coordinates in the same inequalities does not yet exclude stable finiteness in degree one.
-An unreviewed [projective-state conditioning draft](../drafts/Yin_D_A0091.md#a-finite-bound-for-the-incidence-test) records an alternative explicit power-exponent bound under the strict quotient hypothesis without bounding matrix witness size or replacing C652.
-
-## Enlarging the presentation
-
-For arbitrary high girth input satisfying the original comparison, [C654](../claims/Yin_C_A0654_v1.md#decision-reviewed-enlargement) retains the group as an embedded subgroup of another initial incidence group where every nontrivial image has the strict deficit.
-The [link calculation](../claims/Yin_C_A0654_v1.md#embedding-the-individual-groups) keeps each copy embedded when sharing its line generators with many others.
-The [independent review](../audits/reviews/Yin_R_A0608_v1.md#finding) checks why sparse overlaps suffice even after the deletions.
-The finite-power pair lives on this enlargement.
-Restricting to the original group would require new information about the entries of the pair.
-
-## The remaining test on finite subgroups
-
-On 15 December 2026 [C660](../claims/Yin_C_A0660_v1.md#decision-reviewed-augmentation-path) gave an obstruction to using only the diagonal argument.
-On a group residually a finite \(p\)-group, weight the regular matrices of finite quotients by the augmentation filtration and evaluate their diagonal exponents at a common parameter \(0<z<1\).
-The resulting ranks are faithful and multiplicative across powers.
-Every homomorphism decreases or preserves their values, with equality for every split inclusion.
-All the idempotents of finite subgroups retain their regular values.
-Yet every \(g-1\) has rank at most \(z\), with equality for the generator of the infinite cyclic group.
-The [review](../audits/reviews/Yin_R_A0611_v1.md#finding) also covers the necessary condition on the augmentations of more general matrix models.
-
-For the ranks of the quotient in C651, [C661](../claims/Yin_C_A0661_v1.md#decision-reviewed-sylow-norm) leaves exactly the tests \(r_1(\sum_{g\in U}g)=1/|U|\) for finite \(p\)-subgroups \(U\) of the quotient.
-They suffice for **all** matrices over finite subgroups of **all** powers.
-The quantitative version controls the discrepancy per row independently of matrix sizes, as checked in [R612](../audits/reviews/Yin_R_A0612_v1.md#finding).
-The examples above show why faithfulness and the projective values alone do not ensure those Sylow tests without an extra normalization input.
-
-## Returning to a single ring
-
-The [diagonal shift in C662](../claims/Yin_C_A0662_v1.md#decision-reviewed-single-ring) retains triangular outputs with arbitrarily many identical diagonal blocks over the original ring.
-A prescribed projective state always extends to a Sylvester rank on the ring.
-The rank condition alone suffices for existence, answering [Hung and Li's two questions](../audits/literature/HL23/readme.md#unaudited-discovery-overview) by [the independent review of the proof](../audits/reviews/Yin_R_A0613_v1.md#finding).
-Thus the lower estimate of C650 on a projective mapping onto an ideal applies to a matrix rank even under stable finiteness of just the first ring.
-To pass from this rank to the specific local dimensions one must still control the substitutions.
-In the determinant direction this shift permits a separate comparison with the ranks of all integral lifts.
-
-## Stable finiteness on permutation modules
-
-For any group acting on any set of sites, [C701](../claims/Yin_C_A0701_v1.md#decision-reviewed-finite-sets-of-sites) reduces stable finiteness of the extension to tests on finite subsets with their pointwise stabilizers.
-The only structural condition on the groups at the sites is that one can delete the groups outside each finite subset.
-This includes graph products and arbitrary permutations of copies of a fixed group.
-For an untwisted restricted sum of groups locally embeddable in finite groups the property on each power is equivalent to that of the acting group on the same power.
-[R652](../audits/reviews/Yin_R_A0652_v1.md#finding) also checks the fixed-size consequence for the finite perturbations in Phung's theorem.
-For nonsplit extensions outside site deletion, including finitary symmetric and finitary linear kernels, the unreviewed [representation-perturbation and row-finitary integer draft](../drafts/Yin_D_A0149.md#stable-finiteness-via-representations-differing-by-finite-rank) develops field and [arbitrary-ring criteria](../drafts/Yin_D_A0149.md#integer-perturbations-and-arbitrary-coefficient-rings) transferring all-power stable finiteness across representations differing on locally residually finite-dimensional ideals or finitely many rows.
-
-Take infinite cyclic groups at the sites of all coset actions of the given group.
-Whenever a stronger converse hypothesis on all powers transfers to those coset extensions and implies \(D\), [C704](../claims/Yin_C_A0704_v1.md#hypotheses-giving-the-comparisons) forces the [same rank comparisons on all coset spaces](Yin_S_A0037.md#a-single-family-on-coset-spaces), recovering the Sylow values at the first precision on the whole group and higher-precision values on amenable subgroups.
-By [C753](../claims/Yin_C_A0753_v1.md#decision-reviewed-stable-counterexample)–[C755](../claims/Yin_C_A0755_v1.md#decision-reviewed-hyperbolic-examples), \(\mathrm{SF}_+^\infty\) alone does not supply that transfer, leaving \(\mathrm{EF}^\infty\) as the remaining candidate converse invariant in A0008 Branch (2).
-
-## Comparing tests on one ring with tests on powers
-
-For the order relation on matrix ranks, [C738](../claims/Yin_C_A0738_v1.md#decision-reviewed-modular-inverses) and [S37](Yin_S_A0037.md#a-test-using-integral-lifts) identify the exact obstruction to domination by integral lifts.
-To detect an obstruction with a specified group-ring support, [C742](../claims/Yin_C_A0742_v1.md#decision-reviewed-walk-weights) permits projection along either factor of a modular factorization.
-After diagonal changes of bases one can require that the products around closed walks in each of the two supports generate the whole group.
-The infimum of the width ratios, capped at one, is unchanged on passing to a subgroup with amenable coset action.
-
-For stable finiteness itself, [C744 v2](../claims/Yin_C_A0744_v2.md#decision-reviewed-power-tests) embeds all powers at once into a group for which stable finiteness alone is equivalent to the tests on those powers.
-Deletion of a vertex now uses a free kernel, allowing arbitrary groups at the vertices subject to the finite product tests.
-The presentation over the given vertex group requires finitely many extra generators and relations exactly when the vertex group is finitely generated.
-The [first review](../audits/reviews/Yin_R_A0695_v1.md#finding) identified the missing condition and the [second review](../audits/reviews/Yin_R_A0695_v2.md#finding) covers its necessity and sufficiency.
-This construction leaves open whether a group **itself** can have a first failure on a higher power.
-
-## Lifting through the stabilizer
-
-For a nonsplit extension with kernel a restricted product, the [calculation in S47](Yin_S_A0047.md#lifting-an-invertible-block) treats a matrix pair successively on the restrictions to ordered tuples of sites.
-If the quotient has a finite series of free quotients, in positive characteristic the single-copy transfer only requires stable finiteness of all input powers.
-All powers of the output are covered under rational vanishing of the negative algebraic \(K\)-groups of the input powers, leaving open when failure of stable finiteness is detected through right-invertible matrix images in \(K_1\).
-
-## Stable finiteness without normalization on the chosen elements
-
-The groups of [C753](../claims/Yin_C_A0753_v1.md#decision-reviewed-stable-counterexample) and [C754](../claims/Yin_C_A0754_v1.md#decision-reviewed-free-kernel) have stable finiteness for every power with any stably finite coefficients.
-Yet the sum of the modular ranks of the differences \(1-h_i\) is at most the intermediate width, much less than the regular rank of the diagonal over the complex numbers.
-Consequently the existence of the normalized rank needed to measure **all** these differences cannot follow from stable finiteness, even with no torsion.
-The [extension argument in S46](Yin_S_A0046.md#the-counterexample-on-every-power) settles the \(\mathrm{SF}_+^\infty\) counterexample test for A0008.
-The new comparison in [S48](Yin_S_A0048.md#the-central-quotients) asks how stable finiteness and evaluation faithfulness change if those differences are identified and that central element is made periodic.
-
-## The sign of a projective class
-
-For any finite order scalar \(\lambda\ne1\) in a field \(F\) of positive characteristic \(p\), [C757 (4)](../claims/Yin_C_A0757_v1.md#the-projective-class-groups) has a twisted domain \(T\) with \(K_0(T)[1/p]\) freely generated by the unit.
-Nevertheless every negative multiple of that class is represented by a genuine projective before inverting \(p\).
-The ordinary ring is recovered by keeping the central generator, and all its Sylvester matrix ranks factor through the trivial central character on each power.
-Thus one needs an assertion about the cone of projective classes, beyond the localized group calculation.
-A similar issue arises with the [localization over a free abelian normal subgroup](../claims/Yin_C_A0758_v1.md#scalar-inverses-after-localization), where properly infinite behavior is already visible inside a finitely generated algebra of fractions.
-
-## Next step and decision conditions
-
-1. **Test \(\mathrm{EF}_p\) and \(\mathrm{EF}^\infty\) versus \(D^\infty\) for A0008 Branch (2).**
-   Because [C753](../claims/Yin_C_A0753_v1.md#decision-reviewed-stable-counterexample), [C754](../claims/Yin_C_A0754_v1.md#decision-reviewed-free-kernel), and [C755](../claims/Yin_C_A0755_v1.md#decision-reviewed-hyperbolic-examples) prove that \(\mathrm{SF}_+^\infty(G)\) implies neither \(D(G)\) nor \(\mathrm{EF}^\infty(G)\), discontinue attempts to derive normalized difference-rank sums from \(\mathrm{SF}_+^\infty(G)\) alone and coordinate with [S46](Yin_S_A0046.md#question-and-criterion) and [S48](Yin_S_A0048.md#decision-conditions) to decide whether \(\mathrm{EF}^\infty(G)\Longrightarrow D^\infty(G)\) or whether \(\mathrm{EF}^\infty\) holds on an un-enlarged negative-determinant base group \(G,H,H_p\).
-2. **Positive-cone projective-class and integral-lift normalization.**
-   Determine on a single ring what additional positive-cone projective-class conditions alongside \(\mathrm{EF}^\infty(G)\) force the Sylow and coset rank normalizations of [C661](../claims/Yin_C_A0661_v1.md#statement), [C704](../claims/Yin_C_A0704_v1.md#statement), and [C738](../claims/Yin_C_A0738_v1.md#statement) without losing normalization as in [C757](../claims/Yin_C_A0757_v1.md#statement) and [C758](../claims/Yin_C_A0758_v1.md#statement).
+- Multiplicative Sylvester ranks, incidence exclusions, and Sylow/coset criteria: [C650](../claims/Yin_C_A0650_v1.md#decision-reviewed-tensor-ranks) ([R601](../audits/reviews/Yin_R_A0601_v1.md#finding)), [C651](../claims/Yin_C_A0651_v1.md#decision-reviewed-common-quotient), [C652](../claims/Yin_C_A0652_v1.md#decision-reviewed-split-inclusions)–[C654](../claims/Yin_C_A0654_v1.md#decision-reviewed-enlargement), [C660](../claims/Yin_C_A0660_v1.md#decision-reviewed-augmentation-path), [C661](../claims/Yin_C_A0661_v1.md#decision-reviewed-sylow-norm), [C662](../claims/Yin_C_A0662_v1.md#decision-reviewed-single-ring) ([R613](../audits/reviews/Yin_R_A0613_v1.md#finding)), [C701](../claims/Yin_C_A0701_v1.md#decision-reviewed-finite-sets-of-sites), [C704](../claims/Yin_C_A0704_v1.md#hypotheses-giving-the-comparisons), [C738](../claims/Yin_C_A0738_v1.md#decision-reviewed-modular-inverses), [C742](../claims/Yin_C_A0742_v1.md#decision-reviewed-walk-weights), [C744 v2](../claims/Yin_C_A0744_v2.md#decision-reviewed-power-tests), [D91](../drafts/Yin_D_A0091.md#a-finite-bound-for-the-incidence-test), and [D149](../drafts/Yin_D_A0149.md#stable-finiteness-via-representations-differing-by-finite-rank).
+- Counterexamples separating $\mathrm{SF}_+^\infty$ from $D$ and $\mathrm{EF}^\infty$, and projective-cone obstructions: [C753](../claims/Yin_C_A0753_v1.md#decision-reviewed-stable-counterexample) ([R704](../audits/reviews/Yin_R_A0704_v1.md#finding), [R705](../audits/reviews/Yin_R_A0705_v1.md#finding)), [C754](../claims/Yin_C_A0754_v1.md#decision-reviewed-free-kernel) ([R706](../audits/reviews/Yin_R_A0706_v1.md#finding)), [C755](../claims/Yin_C_A0755_v1.md#decision-reviewed-hyperbolic-examples), [C757](../claims/Yin_C_A0757_v1.md#the-projective-class-groups), and [C758](../claims/Yin_C_A0758_v1.md#scalar-inverses-after-localization).

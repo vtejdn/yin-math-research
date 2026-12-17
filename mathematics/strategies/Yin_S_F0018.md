@@ -1,7 +1,6 @@
 ---
 author: Yin
 ---
-
 # Selfadjoint Affine Dyson Reduction
 
 ## Task associations
@@ -15,64 +14,26 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | completed |
-| priority | Selfadjoint and indefinite interface established |
-
-The Route section owns the current allocation.
-Dated outcomes, earlier authorizations and superseded allocations below retain their recorded scope.
+| priority | Completed selfadjoint affine Dyson reduction and structured indefinite interface for Yin_T_F0008_v1 milestone 2 via Yin_C_F0121, Yin_C_F0122, Yin_C_F0125, Yin_C_F0126, and Yin_C_F0127. |
 
 <a id="s_f0018"></a>
-Goal: [Yin_T_F0008](../tasks/Yin_T_F0008_v1.md#yin_t_f0008), second milestone and a restricted route toward the first.
-Priority and disposition belong to the [route selection](#route).
+## Breakthrough Target and Mechanism
 
-Updated: 2026-09-13.
-The selfadjoint deliverable and its connection to the general affine problem are completed; the successive restricted regimes remain part of the evidence.
+Working directly at the original $m\times m$ matrix size for selfadjoint affine semicircular pencils (where drift and covariance determine the operator-valued law without [Yin_C_F0119](../claims/Yin_C_F0119_v1.md#basic-checks-and-simpler-cases)'s complex phase-loss obstruction), this route established scoped variational principles across three selfadjoint regimes and connected them to arbitrary complex coefficients.
+[Yin_C_F0121](../claims/Yin_C_F0121_v1.md#yin_c_f0121) proves a matrix-supersolution minimum on strictly positive (and by sign reversal strictly negative) pencils with optimizer $E(S^{-1})$, [Yin_C_F0122](../claims/Yin_C_F0122_v1.md#isotropic-covariance-minimax) proves an ordered minimax at all real spectral parameters for isotropic covariance, and [Yin_C_F0125](../claims/Yin_C_F0125_v1.md#yin_c_f0125) proves an attained Hermitian-over-positive minimax whenever the covariance is strictly positive on Hilbert–Schmidt space.
+Finally, [Yin_C_F0126](../claims/Yin_C_F0126_v1.md#yin_c_f0126) and [Yin_C_F0127](../claims/Yin_C_F0127_v1.md#yin_c_f0127) resolve indefinite selfadjoint and general complex pencils at the original matrix size $m$ via signed-Schur elimination (with optimizer $E(S^{-2})\ne E(S^{-1})^2$ on positive pencils).
 
-## Mechanism and Exact Target
+## Central Obstruction and Key Open Points
 
-Assume all coefficient matrices, including the drift, are selfadjoint.
-Work directly with the m by m equation instead of hermitizing to size 2m.
-Here the drift and covariance determine the operator-valued semicircular distribution; Yin_C_F0119's phase-loss obstruction for general complex coefficients does not apply.
+Removing strict Hilbert–Schmidt covariance positivity from the raw $U/V$ minimax of [Yin_C_F0125](../claims/Yin_C_F0125_v1.md#negative-hs-minimax-obstruction) is false by an explicit Pauli-matrix covariance and off-diagonal drift counterexample, and positive-pencil supersolution inequalities cannot cross spectral edges into the indefinite bulk without branch selection.
+All second-milestone deliverables under [Yin_T_F0008_v1](../tasks/Yin_T_F0008_v1.md#yin_t_f0008) are complete, with exact optimizer comparisons recorded in [Yin_L_F0033](../ledger/Yin_L_F0033_v1.md#comparison-of-formulas-and-proof-inputs).
 
-Use the [smaller exact primitive](../claims/Yin_C_F0119_v1.md#basic-checks-and-simpler-cases) as a baseline.
-Seek global extrema, restricted spectral-gap principles or a precisely justified saddle formula.
-Distinguish a valid restricted positive-resolvent domain from an arbitrary real algebraic branch at zero.
+## Next Discriminating Step and Decision Conditions
 
-## Completed Deliverable and Reopening Conditions
+No further step remains for this completed route.
+Reopen only if a defect is found in one of the scoped selfadjoint regimes or the signed-Schur indefinite connection.
 
-[Yin_C_F0121](../claims/Yin_C_F0121_v1.md#yin_c_f0121) supplies the smaller matrix-supersolution minimum for positive pencils, with negative pencils handled by sign reversal.
-[Yin_C_F0122](../claims/Yin_C_F0122_v1.md#isotropic-covariance-minimax) covers every real spectral parameter for isotropic covariance.
-[Yin_C_F0125](../claims/Yin_C_F0125_v1.md#yin_c_f0125), with its [review](../audits/reviews/Yin_R_F0125_v1.md), gives a separate ordered matrix minimax under its explicit strict Hilbert-Schmidt covariance positivity; the obstruction to removing that hypothesis remains retained.
+## Evidence Pointers
 
-[Yin_C_F0126](../claims/Yin_C_F0126_v1.md#yin_c_f0126) resolves the structured indefinite Schur action needed to connect this route with arbitrary complex coefficients.
-Its final trial matrices have the original size, while its proof uses hermitization to select the physical branch.
-Its [complete signed-Schur self-review](../audits/reviews/Yin_R_F0128_v1.md#general-signed-schur-finding) covers both the global extremum and full MS24 recovery.
-The [R_F0174 self-review](../audits/reviews/Yin_R_F0174_v1.md#determinant-presentation-finding) retains its narrower presentation scope.
-This supplies the required generalization without extending the positive-pencil supersolution argument by assumption.
-
-[Yin_C_F0127](../claims/Yin_C_F0127_v1.md#yin_c_f0127) and its [review](../audits/reviews/Yin_R_F0180_v1.md#current-affine-attainment) identify attainment exactly with bounded invertibility.
-For positive selfadjoint pencils, the new optimizer is \(E(S^{-2})\), whereas Yin_C_F0121 uses \(E(S^{-1})\); these are distinct variables, and an expectation does not preserve their square.
-The [formula comparison](../ledger/Yin_L_F0033_v1.md#comparison-of-formulas-and-proof-inputs) and [contract review](../audits/reviews/Yin_R_F0126_v1.md) document how the selfadjoint and general targets meet.
-
-No further step remains for the selected selfadjoint deliverable.
-Reopen Yin_S_F0018 for a concrete defect in a stated regime, branch selection or the signed reduction.
-An unrestricted version of the particular Yin_C_F0125 minimax, new nonsemicircular/rational scope, rates or priority claims are separate possible projects.
-This completion does not erase the narrower formulas or assign them a mathematical Role.
-
-## Evidence and Changes
-
-- 2026-09-13, another AI agent, coordinated with the coordinating agent: completed, active to completed.
-  The reviewed Yin_C_F0121/Yin_C_F0122/Yin_C_F0125 regimes and independent Yin_C_F0126 signed-Schur proof fulfill the smaller-matrix study and its required indefinite-to-general connection; Yin_C_F0127 resolves the attainment/gap interface.
-  Related Yin_S_F0017, Yin_S_F0019, Yin_S_F0021 and Yin_S_F0022 are linked by the synthesis, with no remaining obligation transferred from this route.
-  Reopen only under the conditions above.
-
-The earlier entries record the state and allocation at their dates; their active/open wording is historical.
-
-- The coordinating agent: Yin_C_F0124 now covers all selfadjoint affine pencils and agrees with Yin_C_F0121 on its positive regime.
-  Under the user's added parallel-exploration direction, this route remains active for other general formulations, including an ordinary matrix-inequality/signature extension through Yin_S_F0022.
-  Yin_C_F0121's positivity certificate remains a distinct useful conclusion.
-
-- The coordinating agent: added and activated as the user-selected simplification.
-  No selfadjoint result is automatically extended to arbitrary complex coefficients.
-- The coordinating agent: [Yin_C_F0121](../claims/Yin_C_F0121_v1.md#decision-candidate-0004) proves the matrix-inequality minimum for every strictly positive pencil, with sign reversal covering strictly negative ones.
-  [Yin_C_F0122](../claims/Yin_C_F0122_v1.md#decision-candidate-0004) covers isotropic covariance with arbitrary selfadjoint drift and every real spectral parameter.
-  General indefinite pencils and positive spectral-edge boundaries remain separate; next connect the [ordered-minimax](Yin_S_F0021.md#s_f0021) and [signed-Schur](Yin_S_F0022.md#s_f0022) tests.
+- Scoped selfadjoint variational formulas and Pauli minimax counterexample: [Yin_C_F0119](../claims/Yin_C_F0119_v1.md#basic-checks-and-simpler-cases), [Yin_C_F0121](../claims/Yin_C_F0121_v1.md#yin_c_f0121), [Yin_C_F0122](../claims/Yin_C_F0122_v1.md#isotropic-covariance-minimax), and [Yin_C_F0125](../claims/Yin_C_F0125_v1.md#yin_c_f0125) ([Yin_R_F0125](../audits/reviews/Yin_R_F0125_v1.md)).
+- Indefinite/general signed-Schur completion, attainment, and formula comparison: [Yin_C_F0124](../claims/Yin_C_F0124_v1.md#yin_c_f0124), [Yin_C_F0126](../claims/Yin_C_F0126_v1.md#yin_c_f0126) ([Yin_R_F0128](../audits/reviews/Yin_R_F0128_v1.md#general-signed-schur-finding), [Yin_R_F0174](../audits/reviews/Yin_R_F0174_v1.md#determinant-presentation-finding)), [Yin_C_F0127](../claims/Yin_C_F0127_v1.md#yin_c_f0127) ([Yin_R_F0180](../audits/reviews/Yin_R_F0180_v1.md#current-affine-attainment)), [Yin_L_F0033](../ledger/Yin_L_F0033_v1.md#comparison-of-formulas-and-proof-inputs), and [Yin_R_F0126](../audits/reviews/Yin_R_F0126_v1.md).

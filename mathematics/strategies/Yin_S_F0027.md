@@ -1,7 +1,6 @@
 ---
 author: Yin
 ---
-
 # Conditional Gaussian anti-concentration after diagonalizing one GUE input
 
 ## Task associations
@@ -15,42 +14,24 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | superseded |
-| priority | The subclass convergence deliverable is absorbed by the completed general route S_F0030; the direct conditional mechanism remains retained as development evidence. |
+| priority | Superseded by the completed all-polynomial geometric-tube route Yin_S_F0030 (Yin_C_F0186_v1); direct conditional GUE calculation retained as development evidence. |
 
-## Precise target and mechanism
+## Breakthrough Target and Mechanism
 
-First assemble and check Brown-measure convergence for \(P(x,y):=xy+2yx\).
-Then extend to \(P(x,y):=q(x)+\sum_r f_r(x)y g_r(x)\) when the highest homogeneous part \(K_m\) of \(K(u,v):=\sum_r f_r(u)g_r(v)\) satisfies \(K_m(1,1)\ne0\).
-A nonzero constant \(K\) is also included.
-Condition on \(H_1\) and pass to its eigenbasis; the conjugated polynomial matrix remains jointly Gaussian in \(H_2\).
-Apply Nie22 to that matrix, not to a generally degenerate sparse linearization.
+Targeting the nonnormal linear-in-$y$ subclass $P(x,y)=q(x)+\sum_r f_r(x)y g_r(x)$ (such as $xy+2yx$) in two independent normalized GUE matrices under [Yin_T_F0012_v1](../tasks/Yin_T_F0012_v1.md#contract) when the top homogeneous part $K_m$ of $K(u,v)=\sum_r f_r(u)g_r(v)$ satisfies $K_m(1,1)\ne 0$, this route conditions on $H_1$ and conjugates into its eigenbasis so $P(H_1,H_2)-zI$ remains jointly Gaussian in $H_2$.
+Applying `Nie22` Theorem 1.6 directly to that dense conditional Gaussian matrix rather than a sparse linearization ([Yin_L_F0058](../ledger/Yin_L_F0058_v1.md#conditional-gaussian)) yields a candidate polynomial least-singular-value floor feeding the common logarithmic-potential bridge ([Yin_L_F0058](../ledger/Yin_L_F0058_v1.md#common-bridge)).
 
-The [conditional calculation](../ledger/Yin_L_F0058_v1.md#conditional-gaussian) gives the exact covariance, the trace split and the candidate polynomial least-singular-value estimate.
-For degree \(m\ge1\), the scalar trace shift bounds the minimum coefficient with failure probability \(O(N^{3-B/m})\) for \(B>3m\).
-The [common analytic bridge](../ledger/Yin_L_F0058_v1.md#common-bridge) explains why that estimate suffices.
+## Central Obstruction and Key Open Points
 
-## Inputs and remaining obligations
+Diagonalizing one GUE input neither covers kernels with vanishing diagonal weights (such as the commutator $K(u,v)=u-v$) nor supports degree induction, because eliminating one variable leaves repeated nonlinear occurrences of the remaining GUE matrices and destroys joint Gaussianity ([Yin_L_F0058 v2](../ledger/Yin_L_F0058_v2.md#covariance-boundary)).
+The unrestricted all-polynomial convergence deliverable of [Yin_T_F0012_v1](../tasks/Yin_T_F0012_v1.md#contract) was subsequently established by [Yin_S_F0030](Yin_S_F0030.md#route) ([Yin_C_F0186_v1](../claims/Yin_C_F0186_v1.md#statement)) without adopting this route's unreviewed quantitative exponents.
 
-The [general linearization analysis](../ledger/Yin_L_F0058_v2.md#covariance-boundary) explains the route's contribution to F0012.
-Success would validate a conditioning-and-elimination mechanism that creates a nondegenerate effective Gaussian noise map.
-It would not supply induction on polynomial degree: general elimination produces repeated occurrences of the remaining random input and loses joint Gaussianity.
-The full-class target is the [monic GUE-pencil estimate](../ledger/Yin_L_F0058_v2.md#monic-target), originally pursued by [S_F0028](Yin_S_F0028.md#route) and now established through [S_F0030](Yin_S_F0030.md#route).
+## Next Discriminating Step and Decision Conditions
 
-Nie22 Theorem 1.6 and the CGP22/SS15 statements were inspected at their recorded editions; their proofs are external inputs.
-The local calculation has been self-checked, but the assembled subclass result has not received a formal assessment or independent review.
-No novelty is asserted.
+Keep this subclass route superseded by [Yin_S_F0030](Yin_S_F0030.md#route) and [Yin_S_F0031](Yin_S_F0031.md#route).
+Revisit conditional eigenbasis Gaussian anti-concentration only if a future Task explicitly seeks sharp quantitative singular-value exponents on the linear-in-$H_2$ GUE subclass.
 
-The kernel hypothesis is only sufficient.
-For \(K=u-v\), diagonal weights vanish and this particular global small-ball argument fails.
-Conditioning does not leave a Gaussian matrix when the remaining input appears nonlinearly, so the route does not cover general F0012.
+## Evidence Pointers
 
-## Disposition and retained obligations
-
-The completed [S_F0030](Yin_S_F0030.md#route) covers this subclass through the reviewed [general result](../claims/Yin_C_F0186_v1.md#statement).
-The direct conditional calculation has not thereby acquired an independent review, and its particular quantitative exponents are not adopted as part of that result.
-No further subclass proof is required for F0012.
-Revisit this mechanism only for a separately justified quantitative or structural target.
-
-## Evidence
-
-[Search, calculations and remaining boundaries](../ledger/Yin_L_F0058_v1.md#source-boundary).
+- Conditional Gaussian calculation, covariance boundary, and logarithmic bridge: [Yin_L_F0058](../ledger/Yin_L_F0058_v1.md#conditional-gaussian), [Yin_L_F0058](../ledger/Yin_L_F0058_v1.md#common-bridge), and [Yin_L_F0058 v2](../ledger/Yin_L_F0058_v2.md#covariance-boundary).
+- Superseding all-polynomial GUE proof: [Yin_C_F0186_v1](../claims/Yin_C_F0186_v1.md#statement) and [Yin_S_F0030](Yin_S_F0030.md#route).

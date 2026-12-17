@@ -1,7 +1,6 @@
 ---
 author: Yin
 ---
-
 # Ordered Minimax, Scalarization and Stability
 
 ## Task associations
@@ -15,78 +14,31 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | superseded |
-| priority | General target absorbed by Yin_S_F0022 |
+| priority | Superseded for the unrestricted general variational target by Yin_S_F0022 (Yin_C_F0126) after Yin_C_F0125 proved the strictly Hilbert-Schmidt-positive covariance minimax and refuted its raw unrestricted U/V extension. |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
-| predecessor | [Yin_S_F0017](Yin_S_F0017.md#s_f0017) | Ordered-real/imaginary successor added 2026-09-12; retain its restricted result and unrestricted negative-direction obstruction. |
-
-The Route section owns the current allocation.
-Dated outcomes, earlier authorizations and superseded allocations below retain their recorded scope.
+| predecessor | [Yin_S_F0017](Yin_S_F0017.md#route) | Ordered real/imaginary minimax subroute extending Yin_C_F0122's isotropic maximization-then-minimization mechanism to matrix covariances. |
 
 <a id="s_f0021"></a>
-Goal: [Yin_T_F0008](../tasks/Yin_T_F0008_v1.md#yin_t_f0008).
-Origin: the coordinating agent added this strategy on 2026-09-12 under the authorized variational exploration.
-Priority and disposition belong to the [route selection](#route).
+## Breakthrough Target and Mechanism
 
-## Mechanism and Current Evidence
+Motivated by [Yin_C_F0122](../claims/Yin_C_F0122_v1.md) (where maximizing an imaginary-part variable first produces a strictly convex real-part objective across both sides of spectral edges for isotropic covariance), this route tested an ordered $\min_U\max_{V\ge 0}$ matrix variational principle for selfadjoint affine semicircular pencils.
+[Yin_C_F0125](../claims/Yin_C_F0125_v1.md#yin_c_f0125) ([Yin_R_F0125](../audits/reviews/Yin_R_F0125_v1.md#positive-covariance-minimax-finding)) establishes the attained Hermitian-over-positive minimax for arbitrary noncommuting selfadjoint drift and noise coefficients whenever the completely positive covariance is strictly positive as a Hilbert–Schmidt operator.
 
-The [scalar and isotropic-covariance derivation](../claims/Yin_C_F0122_v1.md) maximizes an imaginary-part variable first.
-The resulting real-part objective is strictly convex and selects the physical branch on both sides of spectral edges.
-The ordered optimizer need not be a global saddle of the unprocessed objective.
-Isotropic covariance already permits arbitrary selfadjoint drift and noncommuting noise coefficients.
+## Central Obstruction and Key Open Points
 
-The [positive real-gap formula](../claims/Yin_C_F0121_v1.md) instead uses a stable positive supersolution to select a valid matrix domain.
-These two mechanisms suggest testing positivity and stability of the reduced Hessian after an inner optimization, rather than imposing a global convex-concave assertion on the raw Dyson action.
+[Yin_C_F0125](../claims/Yin_C_F0125_v1.md#negative-hs-minimax-obstruction) also proves an explicit Pauli-conjugation covariance and off-diagonal Pauli drift counterexample where the unchanged $\min_U\max_{V\ge 0}$ value falls strictly below the true Fuglede–Kadison determinant once Hilbert–Schmidt positivity fails, while raw covariance-signature saddle repairs fail in [Yin_L_F0030](../ledger/Yin_L_F0030_v1.md).
+The unrestricted general variational obligation was instead absorbed and discharged through signed Schur variables in [Yin_S_F0022](Yin_S_F0022.md#route) ([Yin_C_F0126](../claims/Yin_C_F0126_v1.md#yin_c_f0126)), leaving a hypothetical reordered balanced-signature $U/V$ variant unproved and unneeded.
 
-## Established Scope, Failure and Successor
+## Next Discriminating Step and Decision Conditions
 
-[Yin_C_F0125](../claims/Yin_C_F0125_v1.md#yin_c_f0125) has a [complete self-reviewed finding](../audits/reviews/Yin_R_F0125_v1.md#positive-covariance-minimax-finding) for its continuation, with the preceding diagonal draft excluded.
-For selfadjoint coefficients, including an arbitrary selfadjoint mean, and a completely positive covariance that is strictly positive as a Hilbert--Schmidt operator, it gives an attained minimum over a Hermitian variable after a maximum over a positive semidefinite variable.
-The proof permits noncommuting drift and noise coefficients.
-This completes the restricted matrix minimum-maximum subproblem; it does not cover arbitrary covariance or every zero-capacity case of MS24.
+Keep this route superseded by [Yin_S_F0022](Yin_S_F0022.md#route) with [Yin_C_F0125](../claims/Yin_C_F0125_v1.md#yin_c_f0125) retained at its strictly Hilbert–Schmidt-positive scope.
+Reopen only under a deliberate new allocation that modifies the $U/V$ variables to bypass the Pauli negative-direction counterexample and reconciles scope with [Yin_C_F0126](../claims/Yin_C_F0126_v1.md#yin_c_f0126).
 
-The same review verifies an [exact counterexample](../claims/Yin_C_F0125_v1.md#negative-hs-minimax-obstruction) to removing Hilbert--Schmidt positivity from that formula: covariance conjugation by the diagonal Pauli matrix and a nonzero off-diagonal Pauli mean give a proposed value strictly below the actual determinant.
-Thus the unchanged unrestricted minimum-over-U/maximum-over-V formula is refuted.
-The [negative-direction continuation](../ledger/Yin_L_F0030_v1.md) also records failure of a raw covariance-signature saddle test.
-That local failure does not by itself refute every reordered signed value formula; the proposed balanced-signature continuation has no general proof.
+## Evidence Pointers
 
-The general-formula allocation is superseded by [Yin_S_F0022](Yin_S_F0022.md#s_f0022).
-Its [Yin_C_F0126](../claims/Yin_C_F0126_v1.md#yin_c_f0126) uses different Schur variables and a positive Stein equation to obtain the full complex coefficient formula and the full MS24 specialization.
-The C_F0126 whole signed-Schur and determinant-presentation findings are self-reviewed at their distinct scopes.
-It does not prove the failed U/V extension or the unproved balanced-signature candidate.
-The latter remains a recorded optional alternative, with global extremum ordering and degenerate-covariance cases unresolved, and is not selected for further work in this route.
-Yin_C_F0125 remains a useful independent restricted formula.
-
-Reinstating this route requires a deliberate allocation to its original ordered-real/imaginary mechanism, with a concrete change that addresses the recorded negative-direction obstruction and with ownership reconciled against Yin_S_F0022.
-General-formula obligations are already discharged by the successor; no goal-state decision is made here.
-
-## Historical Next Discriminating Steps
-
-1. Extend the scalarized proof to a covariance preserving a finite commutative matrix subalgebra, with a precise symmetric covariance matrix.
-   Check whether eliminating the positive imaginary variables makes the remaining Hessian nonnegative.
-   Separate positivity of map entries from positivity of that covariance matrix as a quadratic form.
-2. For an invertible covariance that is positive as a Hilbert-Schmidt operator, test a quadratic dual action involving its inverse and the determinant of a complex matrix.
-   This is only a candidate mechanism; prove attainment, the order of extrema and the physical-branch comparison, or record an explicit counterexample.
-3. Compare the positive-supersolution spectral-radius certificate with this reduced Hessian.
-   Seek a condition that remains meaningful in the spectral bulk and can replace the positive-resolvent interval.
-
-The scalar elliptic family in the [spectral module](../claims/Yin_C_F0123_v1.md#scalar-tests-that-preserve-the-missing-covariance) is the next nonselfadjoint consistency test.
-A valid general formula must preserve its covariance phase information and its line-supported degeneration.
-
-## Evidence and Changes
-
-- 2026-09-13, the Task-contract agent, coordinated with the coordinating agent: superseded (`active` to `superseded`) by Yin_S_F0022 for the general-formula allocation.
-  Yin_C_F0125 completes the reviewed strictly Hilbert--Schmidt-positive subproblem, while its raw unrestricted extension is refuted by the reviewed counterexample.
-  Yin_C_F0126 achieves the unrestricted target through different variables; it leaves the separate balanced-signature candidate unproved and unselected.
-  Earlier evidence is preserved.
-  The coordinating agent coordinates the route-index and lineage updates; no duplicate general exploration remains assigned to Yin_S_F0021.
-
-- The coordinating agent, earlier checkpoint: [coupled-diagonal exploration](../claims/Yin_C_F0125_v1.md) recorded a restricted matrix-covariance argument, then not yet registered or independently reviewed.
-  After Yin_C_F0124 passed review, the user required continued parallel independent exploration.
-  At that checkpoint the route remained active for a general ordered matrix minimax; inverse-M-matrix and Hilbert--Schmidt-positive restrictions were steps to examine, not replacements of the full target.
-
-- The coordinating agent: added and activated after the ordered scalar formula succeeded and the isotropic extension was derived.
-  Parent [Yin_S_F0017](Yin_S_F0017.md#s_f0017) remains the general target; [Yin_S_F0018](Yin_S_F0018.md#s_f0018) and [Yin_S_F0019](Yin_S_F0019.md#s_f0019) supply the positive-gap and spectral tests.
+- Isotropic minimax, positive-gap supersolutions, and Hilbert–Schmidt-positive minimax plus Pauli counterexample: [Yin_C_F0121](../claims/Yin_C_F0121_v1.md), [Yin_C_F0122](../claims/Yin_C_F0122_v1.md), [Yin_C_F0123](../claims/Yin_C_F0123_v1.md#scalar-tests-that-preserve-the-missing-covariance), [Yin_C_F0125](../claims/Yin_C_F0125_v1.md#yin_c_f0125) ([Yin_R_F0125](../audits/reviews/Yin_R_F0125_v1.md#positive-covariance-minimax-finding)), and [Yin_L_F0030](../ledger/Yin_L_F0030_v1.md).
+- Superseding signed-Schur general formula: [Yin_C_F0126](../claims/Yin_C_F0126_v1.md#yin_c_f0126) and [Yin_L_F0033](../ledger/Yin_L_F0033_v1.md).

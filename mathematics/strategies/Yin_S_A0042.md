@@ -1,7 +1,6 @@
 ---
 author: Yin
 ---
-
 # Heights and the determinant bound after adjoining a free generator
 
 ## Task associations
@@ -16,73 +15,36 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| parent | [Yin_S_A0034](Yin_S_A0034.md#route) |
+| parent | [Random-matrix microstate anti-concentration, CM-field S-unitary bounds, and variational free-product permanence](Yin_S_A0034.md#route) |
 | disposition | active |
-| priority | Second-priority discriminating route for A0007 and A0008; decide whether $D(\Gamma)$ implies $D(\Gamma * \mathbb Z)$ by testing whether every $D$-positive group admits a height capturing the remaining binary-entropy gap $n H(\rho)/2$ of C692 beyond the proved scalar determinant minimum of C731. |
+| priority | Decide whether $D(G)$ implies $D(G*\mathbb Z)$ by testing whether every $D$-positive group admits a subspace height capturing the binary-entropy term $\frac{n}{2}H(\rho)$ of C692 beyond the proved scalar lattice minimum $\rho\log\det B$ of C731, and test undetected-edge doubles (D115). |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
-| predecessor | [Free sums in S34](Yin_S_A0034.md#next-step-and-decision-conditions) | Carries free-generator and amalgam permanence of $D(-)$ after the 15 December 2026 variational reduction to a single-group height inequality. |
-| feedback | [S41](Yin_S_A0041.md#next-step-and-decision-conditions) | The same height has to pass all tests, including all changes of the real metric on the coordinates. |
-| feedback | [S37](Yin_S_A0037.md#compatible-ranks-from-one-determinant-bound) | A cyclic wreath product can retain more information than the initial group, so record the level of every bound. |
+| predecessor | [Yin_S_A0034](Yin_S_A0034.md#route) | Carries free-generator and amalgam permanence of $D(-)$ after the variational reduction to a single-group subspace-height entropy inequality. |
+| feedback | [Yin_S_A0041](Yin_S_A0041.md#route) | One fixed height on $R_{\mathbb Q}(G)$ must satisfy the binary-entropy lower bound simultaneously across all real positive definite coordinate metrics $B$. |
+| feedback | [Yin_S_A0037](Yin_S_A0037.md#route) | Cyclic wreath towers can retain stronger precision invariants than single-copy $D(G)$, requiring explicit tracking of single-group versus wreath hypotheses. |
 
-## Question and criterion
+## Breakthrough Target and Mechanism
 
-Does \(D(G)\) imply \(D(G*\mathbb Z)\)?
-For the negative direction in A0007 it would suffice to find a hyperlinear \(G\) with \(D(G)\) failing this implication.
-The free product is then hyperlinear by [C647](../claims/Yin_C_A0647_v1.md#embeddings-for-amalgamated-products), restricting each finite list to countable factors.
-For the positive direction this implication would only settle a permanence question.
+This substrategy of [Yin_S_A0034](Yin_S_A0034.md#route) decides free-product permanence of Lück's integral determinant bound: for nontrivial $G_1,G_2$, variational regularization of free sums ([C691](../claims/Yin_C_A0691_v1.md#decision-reviewed-free-sum-formula), [C693](../claims/Yin_C_A0693_v1.md#decision-reviewed-free-products)) proves $D(G_1*G_2)\Longleftrightarrow D(G_1*\mathbb Z)\wedge D(G_2*\mathbb Z)$, where $D(G*\mathbb Z)$ holds if and only if $G$ admits a [C676](../claims/Yin_C_A0676_v1.md#statement) height $h$ satisfying $2h(P)+\operatorname{tr}_P\log(PBP|_P)\ge\rho\log\det B+\frac{n}{2}H(\rho)$ ($\rho=\operatorname{tr}(P)/n$) for all real positive definite $B\in M_n(\mathbb R)_+$ and admissible projections $P$ ([C692](../claims/Yin_C_A0692_v1.md#decision-reviewed-entropy-bound)).
+Under single-group $D(G)$, [C731](../claims/Yin_C_A0731_v1.md#the-loss-in-the-entropy-test) already proves the scalar lattice minimum $\rho\log\det B$ simultaneously for all sizes and metrics $B$, [C736](../claims/Yin_C_A0736_v1.md#decision-reviewed-path-bound) bounds any possible per-rank deficit on $r$-factor stacks by $\frac{r-1}{2}\log\frac{r}{r-1}$ (yielding linear $-Ck$ bounds on fixed path lists independently of integer coefficient magnitudes), and [C695](../claims/Yin_C_A0695_v1.md#decision-reviewed-amenable-edges) transfers $D(-\,*\mathbb Z)$ across graphs of groups whose amenable edges inject into each vertex's maximal sofic quotient.
 
-The [infimum in C691 (5)](../claims/Yin_C_A0691_v1.md#positive-summands) gives the traced logarithm of a sum of two positive elements free over a finite-dimensional algebra.
-For a common kernel one must regularize before taking the infimum.
-The [one-sided regularization in C693](../claims/Yin_C_A0693_v1.md#the-contribution-of-a-regularized-row) leaves precisely the kernel contribution.
-For nontrivial \(G_1,G_2\) it yields
-\[
-           D(G_1*G_2)\quad\Longleftrightarrow\quad
-                    D(G_1*\mathbb Z)\ \text{and}\ D(G_2*\mathbb Z).
-\]
-The right side is a test on the individual groups.
-For each one there must be a [height](../claims/Yin_C_A0676_v1.md#statement) satisfying
-\[
-       2h(P)+\operatorname{tr}_P\log(PBP|_P)
-                    \ \ge\ \rho\log\det B+\tfrac n2 H(\rho)
-\]
-for every real positive definite \(B\) and every \(P\) on \(n\) coordinates satisfying [the scalar subspace inequalities of C692 (2)](../claims/Yin_C_A0692_v1.md#statement).
-Here \(\rho=\operatorname{tr}(P)/n\) and \(H\) is binary entropy in natural logarithms.
-The [reviews of the free sum](../audits/reviews/Yin_R_A0642_v1.md#finding), [entropy estimate](../audits/reviews/Yin_R_A0643_v1.md#finding) and [equivalence](../audits/reviews/Yin_R_A0644_v1.md#finding) cover the successive steps including singular inputs.
+## Central Obstruction and Key Open Points
 
-## Scalar minima and the cost of a path
+Closing the remaining gap $\frac{n}{2}H(\rho)$ between `C731` and `C692` from single-copy $D(G)$ alone cannot rely solely on the values of the scalar lattice minima: one must use specific coordinate-exchange subspaces over $\mathbb ZG$ while controlling any kernel of the compressed exchange (whereas one shared coordinate suffices without loss when one factor is finite or already satisfies $D(G_1*\mathbb Z)$ in [D112](../drafts/Yin_D_A0112.md#one-shared-coordinate-with-no-loss) and [D113](../drafts/Yin_D_A0113.md#further-consequences-of-the-diagonal-estimate)).
+Across amalgamated edges killed by every sofic quotient, cyclic-wreath local-embedding towers starting from torsion-free groups cannot retain finite-conjugacy-class torsion such as the central involution of `C467` ([D115](../drafts/Yin_D_A0115.md#finite-conjugacy-classes-and-the-dyadic-extension)).
 
-The scalar determinant term in the entropy criterion is now available from [C731 (14)–(15)](../claims/Yin_C_A0731_v1.md#the-loss-in-the-entropy-test) under the sign on one group.
-The remaining gap is \(nH(\rho)/2\).
-A matrix logarithm estimate survives this gap.
-For a stack of integral rows from \(r\) distinct factors satisfying the determinant bound, [C736 (2)](../claims/Yin_C_A0736_v1.md#stacking-rows-from-several-factors) gives a loss of at most \((r-1)\log(r/(r-1))/2\) per unit of rank for \(r\ge2\).
-The common scalar flag is what allows one to sum the estimates before using the rank of the stack.
-With a single shared coordinate, the working [finite-factor metric draft](../drafts/Yin_D_A0112.md#one-shared-coordinate-with-no-loss) removes that loss completely when one factor is finite (or satisfies \(D(G_1*\mathbb Z)\) in [the asymmetric free-compression corollary](../drafts/Yin_D_A0113.md#further-consequences-of-the-diagonal-estimate)) and only \(D(G_2)\) is assumed on the second factor, while refuting [a stronger one-sided difference-metric inequality](../drafts/Yin_D_A0112.md#a-stronger-one-sided-estimate-that-fails) and retaining [an unverified rescaled boundary-metric attainment argument](../drafts/Yin_D_A0113.md#a-comparison-for-two-different-projections).
+## Next Discriminating Step and Decision Conditions
 
-For an arbitrary integral matrix on a free product, repeat its self-adjoint block along a triangular system whose kernel dimension is independent of the number of copies.
-One can then eliminate the variables for the individual syllables with bounded total loss at fixed input.
-After division by the number of copies, only the cost of the new columns remains.
-Thus for a given finite list of words the lower bound is linear in the matrix size even for arbitrarily large integer coefficients.
-On the graphs with detected amenable edges from C695 one can use the same path models, with only \(D(V)\) required at the vertices.
-Each edge costs three letters in the [bound (1)](../claims/Yin_C_A0736_v1.md#decision-reviewed-path-bound), including when the labels on individual columns all differ.
-The [independent review](../audits/reviews/Yin_R_A0687_v1.md#finding) checks this use of the models and the consequences for complex ranks and algebraic coefficients.
-The resulting bound still depends on the paths in the decomposition.
-A uniform lower bound at fixed word complexity across arbitrary markings would need to control that dependence.
+1. **Test the binary-entropy gap $\frac{n}{2}H(\rho)$ on $D$-positive groups ([C692](../claims/Yin_C_A0692_v1.md#statement), [C731](../claims/Yin_C_A0731_v1.md#the-loss-in-the-entropy-test)).**
+   Test finite-dimensional incompatibility between the upper defining inequalities of $\mathscr H(G)$ and the $\frac{n}{2}H(\rho)$ lower bound—or construct an internal coordinate-exchange matrix over $\mathbb ZG$ accounting for its compressed kernel—noting that any hyperlinear $G$ with $D(G)$ and $\neg D(G*\mathbb Z)$ immediately refutes `hyperlinear => D(G)` (`A0007 v4`).
+2. **Test undetected-edge doubles ([C695](../claims/Yin_C_A0695_v1.md#decision-reviewed-amenable-edges), [D115](../drafts/Yin_D_A0115.md#finitely-presented-groups-with-a-nonabelian-free-edge)).**
+   Test whether $D(-)$ transfers across the finitely presented doubles over sofic-undetected free or finite-$p$ edges of `D115` without assuming cyclic-wreath tower bounds in advance.
 
-## Tests for the next step
+## Evidence Pointers
 
-Under \(D(G)\) there is a compact convex set of heights.
-Seek a finite incompatibility of the additional lower bounds with its defining upper bounds.
-The [diagonal estimate](../claims/Yin_C_A0692_v1.md#statement) gives a first test with a single integral matrix.
-It requires a positive cost depending on the diagonal traces of its kernel and image.
-For a positive result try first to recover the coordinate exchange argument with group entries and larger matrices over the same group.
-One must rule out a large kernel of the compressed exchange or account for that kernel in the inequality.
-A free unitary in a larger algebra alone would repeat the missing hypothesis.
-
-For a graph of groups [C695](../claims/Yin_C_A0695_v1.md#decision-reviewed-amenable-edges) transfers the free extension bound at each vertex when every edge is amenable and injects into the sofic quotient at each end.
-Here the quotient is by the intersection of kernels of all maps to sofic groups, and [R646](../audits/reviews/Yin_R_A0646_v1.md#finding) verifies the resulting normal closure formula for that intersection on the whole group.
-For edges killed by every sofic quotient, such as the central involution of the paused [Turing-coloring family in S43](Yin_S_A0043.md#the-central-line), the working [cyclic-wreath and tree-action draft](../drafts/Yin_D_A0115.md#statement) carries out local-embedding transfer across locally finite tree edges using cyclic-wreath towers and constructs [finitely presented doubles and HNN extensions over undetected nonabelian free or finite \(p\)-group edges](../drafts/Yin_D_A0115.md#finitely-presented-groups-with-a-nonabelian-free-edge), while proving [a finite-conjugacy-class torsion obstruction](../drafts/Yin_D_A0115.md#finite-conjugacy-classes-and-the-dyadic-extension) showing that cyclic-wreath local embeddings from torsion-free starting groups cannot retain the central involution of [C467](../claims/Yin_C_A0467_v1.md#statement).
-Accordingly, next steps on undetected edges must either establish single-group permanence from successive wreath-tower bounds on the finitely presented undetected-edge doubles of [D115](../drafts/Yin_D_A0115.md#finitely-presented-groups-with-a-nonabelian-free-edge) or use non-wreath height invariants directly in [S41](Yin_S_A0041.md#route).
+- Free-sum variational saddle, binary-entropy height criterion, and path bounds: [C647](../claims/Yin_C_A0647_v1.md#embeddings-for-amalgamated-products), [C676](../claims/Yin_C_A0676_v1.md#statement), [C691](../claims/Yin_C_A0691_v1.md#decision-reviewed-free-sum-formula) ([R642](../audits/reviews/Yin_R_A0642_v1.md#finding)), [C692](../claims/Yin_C_A0692_v1.md#decision-reviewed-entropy-bound) ([R643](../audits/reviews/Yin_R_A0643_v1.md#finding)), [C693](../claims/Yin_C_A0693_v1.md#decision-reviewed-free-products) ([R644](../audits/reviews/Yin_R_A0644_v1.md#finding)), [C695](../claims/Yin_C_A0695_v1.md#decision-reviewed-amenable-edges) ([R646](../audits/reviews/Yin_R_A0646_v1.md#finding)), [C731](../claims/Yin_C_A0731_v1.md#the-loss-in-the-entropy-test), and [C736](../claims/Yin_C_A0736_v1.md#decision-reviewed-path-bound) ([R687](../audits/reviews/Yin_R_A0687_v1.md#finding)).
+- Asymmetric free-compression and undetected-edge working drafts: [D112](../drafts/Yin_D_A0112.md#one-shared-coordinate-with-no-loss), [D113](../drafts/Yin_D_A0113.md#further-consequences-of-the-diagonal-estimate), and [D115](../drafts/Yin_D_A0115.md#finitely-presented-groups-with-a-nonabelian-free-edge).

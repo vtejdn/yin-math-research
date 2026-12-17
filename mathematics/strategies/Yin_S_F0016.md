@@ -1,7 +1,6 @@
 ---
 author: Yin
 ---
-
 # Bounded Rational Reconstruction in Free Products
 
 ## Task associations
@@ -15,80 +14,33 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Selected closure question |
+| priority | Primary route under Yin_T_F0007_v1 testing free-product permanence of bounded scalar rational reconstruction on proper non-star finite-dimensional subalgebras (such as UT_2) and diffuse factors. |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
-| predecessor | [Yin_S_F0013](Yin_S_F0013.md#s_f0013) | Successor for the open free-product question retained by the completed sufficient-condition route, 2026-09-11. |
-
-The Route section owns the current allocation.
-Dated outcomes, earlier authorizations and superseded allocations below retain their recorded scope.
+| predecessor | [Yin_S_F0013](Yin_S_F0013.md#route) | Active successor isolating the free-product permanence problem left open after Yin_S_F0013's finite-index and commutative bounded-closure round. |
 
 <a id="s_f0016"></a>
-Goal: [Yin_T_F0007](../tasks/Yin_T_F0007_v1.md#yin_t_f0007).
-Priority and disposition: [route selection](#route).
-Date: 2026-09-11, the coordinating agent.
+## Breakthrough Target and Mechanism
 
-## Exact Mechanism and First Tests
+This route tests whether reduced tracial free products preserve bounded scalar rational closure equality $F_X\cap M=\operatorname{Div}_M\mathbb C\langle X\rangle$ whenever each free factor satisfies that equality individually.
+On finite-dimensional star-closed and bicommutant-closed inputs, permanence is now established across successively broader classes: two and arbitrarily many free projections of arbitrary traces via end-deletion residuals and positive state-energy certificates ([Yin_C_F0100](../claims/Yin_C_F0100_v1.md#yin_c_f0100), [Yin_C_F0105](../claims/Yin_C_F0105_v1.md#yin_c_f0105), contrasting with the nonfree endpoint-atom obstruction [Yin_C_F0099](../claims/Yin_C_F0099_v1.md#yin_c_f0099)), arbitrary finite-dimensional $W^*$-factors and faithful weights via factor-block gauge estimates ([Yin_C_F0106](../claims/Yin_C_F0106_v1.md#yin_c_f0106)), arbitrary finite families of normalized $M_2$ square-zero matrix units via terminal-block commutation through affiliated operations and `DR97-U004` adjoint-free scalar elimination ([Yin_C_F0112](../claims/Yin_C_F0112_v1.md#free-square-zero-bounded-closure), [Yin_C_F0113](../claims/Yin_C_F0113_v1.md#three-square-zero-reconstruction-interface), [Yin_C_F0115](../claims/Yin_C_F0115_v1.md#decision-candidate-0002), [Yin_C_F0116](../claims/Yin_C_F0116_v1.md#decision-candidate-0002)), and finite free products of subalgebras $A_i\subseteq M_{n_i}(\mathbb C)$ satisfying the algebraic bicommutant condition $A_i=A_i''$ ([Yin_C_F0117](../claims/Yin_C_F0117_v1.md#decision-candidate-0002)).
 
-Determine whether reduced free-product structure promotes each input's bounded division-closure equality to that of the combined coordinate algebra.
-Use Yin_C_F0087 for individual bounded selfadjoint generators and Yin_C_F0089 for uniform finite-spectrum comparisons.
-A sufficient proof must reconstruct a finite bounded rational expression, not only show membership in C*(X).
+## Central Obstruction and Key Open Points
 
-First inspect existing free-product localization/permanence results and the exact role of positivity and operator norms.
-Compare the diffuse pair (h,b) from Yin_C_F0012 and pairs with nonuniform finite atomic laws.
-For each candidate transfer, separate abstract algebraic rank preservation, actual affiliated evaluation and bounded inverse control.
+Two major frontiers remain open under [Yin_T_F0007_v1](../tasks/Yin_T_F0007_v1.md#yin_t_f0007):
+First, for proper non-star finite-dimensional factors failing $A_i=A_i''$—beginning with upper-triangular matrices $A_i=\mathrm{UT}_2\subseteq M_2(\mathbb C)$—[Yin_C_F0117](../claims/Yin_C_F0117_v1.md#decision-candidate-0002) proves that every local trace-zero $A_i$-bimodule map killing $1$ vanishes identically, so terminal-block detection in [Yin_C_F0106](../claims/Yin_C_F0106_v1.md#yin_c_f0106)'s ambient $M_2$ realization cannot verify positive $A_i$-word support automatically.
+Second, for free products with diffuse factors, replacing a finite residual alphabet by conditional-expectation rational linearizations ([LS23-U001](../audits/literature/LS23/Yin_U001.md#ls23-u001)) works locally near zero without controlling continuation to affiliated evaluations whose scalar output is bounded while intermediate pencil states may fail $L^1$/$L^2$ integrability.
 
-## Evidence and Change History
+## Next Discriminating Step and Decision Conditions
 
-Final reviewed matrix continuation, 2026-09-16: [C_F0117 (recorded assessment 2)](../claims/Yin_C_F0117_v1.md#decision-candidate-0002), with [complete independent review](../audits/reviews/Yin_R_F0100_v1.md), proves bounded reconstruction for finite free products of full matrix factors with A_i=A_i'' in the algebraic commutant sense.
-It also computes the exact common kernel of all local trace-zero A_i-module maps killing 1.
-For UT2 that common kernel is all M2 and all such maps vanish.
-Thus free upper triangular inputs are a precise unresolved next test, with the input equalities automatic but this detection method unavailable.
-Diffuse inputs remain a separate open contract.
+Test two free copies of $\mathrm{UT}_2\subseteq M_2(\mathbb C)$ (where each single factor satisfies $F_{A_i}\cap M_2=A_i$ automatically) to determine whether bounded elements of $F_{\mathrm{UT}_2*\mathrm{UT}_2}\cap M$ admit an $\mathrm{UT}_2$-alphabet stable realization or yield a counterexample outside $\operatorname{Div}_M(\mathrm{UT}_2*\mathrm{UT}_2)$.
+In parallel, test the simplest mixed diffuse-plus-projection pair (a bounded diffuse selfadjoint generator with [Yin_C_F0087](../claims/Yin_C_F0087_v1.md#yin_c_f0087) free from a nontrivial projection) by checking whether affiliated minimal state vectors remain conditionally integrable onto the diffuse factor beyond the analytic near-zero regime of [LS23-U001](../audits/literature/LS23/Yin_U001.md#ls23-u001).
 
-Latest reviewed continuation, 2026-09-16: [C_F0116 (recorded assessment 2)](../claims/Yin_C_F0116_v1.md#decision-candidate-0002), with [complete independent review](../audits/reviews/Yin_R_F0097_v1.md), resolves the automatic-support question in the earlier checkpoint below for every finite number of normalized M2 square-zero inputs.
-Bounded terminal-block maps commute through all actual affiliated operations; tracial coefficient extraction and C_F0106/DR97 give bounded reconstruction in the original alphabet.
-[C_F0115 (recorded assessment 2)](../claims/Yin_C_F0115_v1.md#decision-candidate-0002) proves the sum reciprocal is affiliated but unbounded for n>=3.
-The separate [matrix bicommutant continuation](../claims/Yin_C_F0117_v1.md#matrix-bicommutant-positive-support) identifies a broader sufficient input condition and an upper-triangular method boundary.
-General T_F0007 remains open.
-Read the following C_F0113 paragraph as its historical pre-C_F0116 checkpoint.
+## Evidence Pointers
 
-2026-09-16: [Yin_C_F0113](../claims/Yin_C_F0113_v1.md#three-square-zero-reconstruction-interface), with [complete independent review](../audits/reviews/Yin_R_F0102_v1.md), isolates the three-square-zero successor.
-Its polynomial center is exactly the scalars, and the pair parameter has nonzero commutator of squared L2 norm 1/2 with the third generator, so the earlier central reduction cannot be copied.
-If a bounded affiliated rational output has only positive matrix-unit words in its L2 support, C_F0106's actual stable minimal realization loses the unwanted transitions after a unitary factorwise change of basis; DR97-U004 then reconstructs bounded scalar inverses in the prescribed original algebra.
-Automatic positive-word support remains unproved.
-This exact test belongs to the original binary Task by grouping the first two factors, whose input equality is C_F0112.
-Failure of the support condition alone would not refute the Task.
-
-2026-09-16: [Yin_C_F0112](../claims/Yin_C_F0112_v1.md#free-square-zero-bounded-closure), with [complete independent review](../audits/reviews/Yin_R_F0098_v1.md), proves bounded scalar reconstruction for the proper non-star input algebras generated by two free square-zero matrix units in normalized M2 factors.
-The entire affiliated closure is a four-dimensional algebra over the evaluated central rational field.
-Finite gauge averages and corner Bezout cancellation reconstruct all bounded outputs using scalar bounded inverses in the original algebra.
-The natural affiliated idempotent is unbounded and therefore is not a counterexample to the Task.
-The general diffuse and arbitrary proper non-star input questions remain open.
-Reuse also corrected a proposed mechanism gap: DR97-U004 Lemma 11 already supplies scalar elimination without adjoints once a stable original-alphabet realization is available; existence of that realization remains the distinct obligation for such an approach.
-
-- 2026-09-11: [Yin_C_F0100](../claims/Yin_C_F0100_v1.md#yin_c_f0100) and its independent review settle the two-free-projection test for all traces.
-  The endpoint-character formula uses actual bounded scalar inverses before reconstructing rational functions of the central parameter.
-  [Yin_C_F0099](../claims/Yin_C_F0099_v1.md#yin_c_f0099) refutes the arbitrary-two-projection strengthening: an endpoint atom can disagree with the generic limit.
-  Continue with three free projections or diffuse factors, where the one-central-parameter proof is unavailable; do not infer general permanence from Yin_C_F0100.
-
-- 2026-09-11: add active successor for the open free-product question retained by completed [Yin_S_F0013](Yin_S_F0013.md#s_f0013).
-  Group-theoretic Atiyah localization ideas may be useful, but have a different conclusion.
-
-2026-09-11: [Yin_C_F0105](../claims/Yin_C_F0105_v1.md#yin_c_f0105) and [its independent review](../audits/reviews/Yin_R_F0115_v1.md#original-f0046-account) resolve all finite arbitrary-trace free projection families.
-The route now has exact end-deletion residuals, a non-exponential homogeneous estimate, a finite positive state-energy certificate, and bounded scalar Schur reconstruction.
-Continue with higher-dimensional finite factors (multi-letter gauge and cut identities must be checked) and then diffuse marginals; these remain separate from the proved projection scope.
-
-2026-09-11: [Yin_C_F0106](../claims/Yin_C_F0106_v1.md#yin_c_f0106) and [its complete review](../audits/reviews/Yin_R_F0116_v1.md#original-f0043-account) settle the finite-dimensional successor, including noncommutative matrix factors and arbitrary faithful weights.
-The finite alphabet, same-factor zero state products and factor-block gauge estimate now supply the exact reconstruction.
-Continue with diffuse input algebras or proper non-star finite-dimensional inputs; identify a replacement for the finite residual alphabet or a valid descent to the prescribed input algebra, respectively.
-
-2026-09-11: local literature and primary searches for conditional expectation of rational functions located [LS23-U001](../audits/literature/LS23/Yin_U001.md#ls23-u001).
-Its local analytic linearization keeps a finite matrix size after integrating out free variables.
-This suggests replacing a finite scalar alphabet by finitely many marginal rational coefficient functions for diffuse factors.
-The next discriminating obligation is a controlled continuation to the actual affiliated evaluation: bounded scalar output alone does not make the original inverse pencil bounded, and conditional expectations of state vectors require their integrability first.
-The near-zero formula does not settle that obligation or Yin_T_F0007.
-No new Claim is asserted by this source lead.
+- Free-projection and finite-dimensional factor permanence: [Yin_C_F0099](../claims/Yin_C_F0099_v1.md#yin_c_f0099), [Yin_C_F0100](../claims/Yin_C_F0100_v1.md#yin_c_f0100), [Yin_C_F0105](../claims/Yin_C_F0105_v1.md#yin_c_f0105) ([Yin_R_F0115](../audits/reviews/Yin_R_F0115_v1.md#original-f0046-account)), and [Yin_C_F0106](../claims/Yin_C_F0106_v1.md#yin_c_f0106) ([Yin_R_F0116](../audits/reviews/Yin_R_F0116_v1.md#original-f0043-account)).
+- Non-star square-zero and matrix-bicommutant permanence (`UT_2` boundary): [Yin_C_F0112](../claims/Yin_C_F0112_v1.md#free-square-zero-bounded-closure) ([Yin_R_F0098](../audits/reviews/Yin_R_F0098_v1.md)), [Yin_C_F0113](../claims/Yin_C_F0113_v1.md#three-square-zero-reconstruction-interface) ([Yin_R_F0102](../audits/reviews/Yin_R_F0102_v1.md)), [Yin_C_F0115](../claims/Yin_C_F0115_v1.md#decision-candidate-0002), [Yin_C_F0116](../claims/Yin_C_F0116_v1.md#decision-candidate-0002) ([Yin_R_F0097](../audits/reviews/Yin_R_F0097_v1.md)), and [Yin_C_F0117](../claims/Yin_C_F0117_v1.md#decision-candidate-0002) ([Yin_R_F0100](../audits/reviews/Yin_R_F0100_v1.md)).
+- Diffuse conditional-expectation linearization interface and single-factor baselines: [LS23-U001](../audits/literature/LS23/Yin_U001.md#ls23-u001), [Yin_C_F0087](../claims/Yin_C_F0087_v1.md#yin_c_f0087), and [Yin_C_F0089](../claims/Yin_C_F0089_v1.md#yin_c_f0089).

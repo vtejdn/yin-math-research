@@ -1,7 +1,6 @@
 ---
 author: Yin
 ---
-
 # Trace observations after omitting irregular Wigner entries
 
 ## Task associations
@@ -16,20 +15,26 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
+| parent | [Ordinary spectral shifts of cyclic linearizations of scalar polynomials](Yin_S_F0035.md#route) |
 | disposition | completed |
-| priority | Completed for each fixed positive absolutely continuous mass in every strict upper law, with arbitrary diagonal laws in the contract. |
-| parent | [Ordinary cyclic shifts](Yin_S_F0035.md#route) |
+| priority | Completed erased-entry observation substrategy establishing all three Wigner limits whenever every strict upper law has a fixed positive absolutely continuous component and diagonals have finite variance (Yin_C_F0186_v45). |
 
-## Positive continuous components and arbitrary diagonals
+<a id="positive-continuous-components-and-arbitrary-diagonals"></a>
+## Breakthrough Target and Mechanism
 
-The initial [dimension surplus after erasure](../ledger/Yin_L_F0070_v1.md#erased) led to separate Gram operators on observed and erased sites.
-The [grouped witness](../claims/Yin_C_F0186_v44.md#witness) permits a singular original drift, and the [observed-gradient estimate](../claims/Yin_C_F0186_v44.md#floor) uses only derivatives on the retained upper edges.
-For arbitrary positive component masses the [disjoint sets of anchors](../claims/Yin_C_F0186_v45.md#robust) provide enough independent compactly supported observations at almost all outputs.
-The [rank descent](../claims/Yin_C_F0186_v45.md#peel) removes the exceptional sites whenever sufficiently many disjoint bases cannot be extracted.
-When all raw blocks satisfy the [product-measure tube hypotheses](../claims/Yin_C_F0186_v43.md#statement), the three Wigner limits already follow by repairing the kernel.
-For arbitrary fixed diagonal values, the [diagonal-preserving repair](../ledger/Yin_L_F0061_v6.md#repair) yields another test under regular upper laws.
-It requires a bound on the projection onto the span of the physical components of an approximate kernel vector.
-The [two-channel example](../ledger/Yin_L_F0061_v6.md#obstruction) distinguishes that projection from the mass of the vector at one site.
-The [polynomial localization and pointwise-to-planar argument](../ledger/Yin_L_F0070_v1.md#localization) explains why the frame can use a polynomial norm guard and shift-dependent powers of \(N\).
-A Bernoulli upper law leaves no continuous marks.
-The [spectral-parameter route](Yin_S_F0036.md#route) retains that case as a primary test.
+As the continuous-component child of [Yin_S_F0035](Yin_S_F0035.md#route), this substrategy omits irregular upper entries and arbitrary finite-variance diagonals while retaining a macroscopic set of marked strict upper edges drawn from a fixed positive absolutely continuous component in each upper law ([Yin_L_F0070 v1](../ledger/Yin_L_F0070_v1.md#erased)).
+Using grouped witnesses allowing singular drift ([Yin_C_F0186_v44](../claims/Yin_C_F0186_v44.md#witness)), observed-gradient bounds restricted to retained upper edges ([Yin_C_F0186_v44](../claims/Yin_C_F0186_v44.md#floor)), disjoint anchor extraction ([Yin_C_F0186_v45](../claims/Yin_C_F0186_v45.md#robust)), and rank-descent peeling of exceptional sites ([Yin_C_F0186_v45](../claims/Yin_C_F0186_v45.md#peel)), [Yin_C_F0186_v45](../claims/Yin_C_F0186_v45.md#statement) establishes full-sequence almost-sure Brown convergence (`F0012`) and the affine-pencil and scalar-polynomial determinant upper limits (`F0013`, `F0014`) for arbitrary finite-variance diagonals whenever every strict upper law has positive absolutely continuous mass.
+
+## Central Obstruction and Key Open Points
+
+Purely discrete upper laws (such as Bernoulli/Rademacher signs) leave zero absolutely continuous marked edges, and single-site vector mass does not control projection onto the span of physical near-kernel components in two-channel diagonal-preserving repairs ([Yin_L_F0061 v6](../ledger/Yin_L_F0061_v6.md#obstruction)).
+The complementary purely atomic/singular upper-law regime was subsequently closed by [Yin_S_F0036](Yin_S_F0036.md#route) ([Yin_C_F0186_v47](../claims/Yin_C_F0186_v47.md#statement)) and [Yin_S_F0032](Yin_S_F0032.md#route) ([Yin_C_F0385_v15](../claims/Yin_C_F0385_v15.md#statement)).
+
+## Next Discriminating Step and Decision Conditions
+
+No further obligation remains on this completed substrategy.
+Reopen only upon a concrete challenge to [Yin_C_F0186_v45](../claims/Yin_C_F0186_v45.md#statement).
+
+## Evidence Pointers
+
+- Positive continuous-component Wigner theorem, anchor extraction, and rank-descent peeling: [Yin_C_F0186_v43](../claims/Yin_C_F0186_v43.md#statement), [Yin_C_F0186_v44](../claims/Yin_C_F0186_v44.md#witness), [Yin_C_F0186_v45](../claims/Yin_C_F0186_v45.md#statement), [Yin_L_F0061 v6](../ledger/Yin_L_F0061_v6.md#repair), and [Yin_L_F0070 v1](../ledger/Yin_L_F0070_v1.md#erased).

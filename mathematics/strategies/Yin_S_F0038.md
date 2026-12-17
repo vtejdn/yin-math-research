@@ -14,35 +14,24 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | The authorized round has completed its discriminating mathematical tests; retain its partial elimination and counterexamples before considering a different bridge mechanism. |
+| priority | Paused after completing its authorized discriminating round (Yin_C_F0389 Pauli-fiber HS retraction versus Yin_C_F0390 positive-reference gap 16/45); reopen only with a new partial-duality or repolarization mechanism under human authorization. |
 
-## Current Question or Precise Target
+## Breakthrough Target and Mechanism
 
-Can positive-cone geometry or an auxiliary positive reference metric turn the general Schur action and the HS quadratic envelope into exact partial optimizations of one parent?
-One concrete candidate varies the positive white reference L in H=L+eta(b), then fixes a balanced certificate c with cbc=H and minimizes the remaining metric fiber.
-The discriminating issue is whether the resulting positive supersolution cone contains a metric that removes the quadratic response gap, or whether complete positivity supplies a counterexample.
-A complementary finite step is to determine global geodesic convexity of the strict HS domain and the regularized envelope, because pointwise curvature alone supplies no global partial-duality theorem.
-These are exploratory mechanisms, not equivalences asserted without proof.
+Under [Yin_T_F0018_v2](../tasks/Yin_T_F0018_v2.md#contract), this route tests whether positive-cone geodesic geometry (`Kar26` Section 5) or an auxiliary positive reference metric exhibits the unconstrained signed-Schur variational formula ([Yin_C_F0126](../claims/Yin_C_F0126_v1.md#yin_c_f0126)) and the Hilbert–Schmidt-constrained variational formula ([Yin_C_F0124](../claims/Yin_C_F0124_v1.md#yin_c_f0124)) as exact partial optimizations of one common finite-dimensional parent action—or exposes a class-wide impossibility obstruction.
+On the Hilbert–Schmidt side, the Pauli-fiber theorem ([Yin_C_F0389](../claims/Yin_C_F0389_v1.md#statement)) establishes an exact elimination via two finite geometric midpoint averages across the full stable quadratic envelope.
 
-## Inputs and Obstruction
+## Central Obstruction and Key Open Points
 
-The [first parent-action attempt](../drafts/Yin_D_F0001.md#8-a-parent-action-attempt-2026-12-06) retains the exact signed Schur action, polar entropy identity and regularized HS envelope.
-Its [failed Schur eliminations](../drafts/Yin_D_F0001.md#12-two-further-exact-failures-of-natural-schur-eliminations) rule out the tested direct order swaps and determinant-modulus fibers.
-Its [local curvature computation](../drafts/Yin_D_F0001.md#13-a-local-curvature-calculation-not-used-in-p11) does not establish global domain convexity or a duality theorem.
-An entropy maximum cannot simply be replaced by the outer HS minimum, and a symmetric slice is not already an elimination.
+Varying a positive white reference $L>0$ in $H=L+\eta(b)$ with balanced congruence $cbc=H$ fails to bridge the two variational actions: [Yin_C_F0390](../claims/Yin_C_F0390_v1.md#statement) constructs an explicit completely positive model whose pointwise fiber infimum is $\frac{16}{45}>0$ strictly above the Hilbert–Schmidt value $0$.
+Furthermore, direct extremum-order swaps, determinant-modulus fibers, stable-domain substitutions, and congruence-gauge normalizations fail in exact tests ([Yin_D_F0001](../drafts/Yin_D_F0001.md#12-two-further-exact-failures-of-natural-schur-eliminations), [Yin_D_F0001](../drafts/Yin_D_F0001.md#17-further-exact-domain-and-gauge-obstructions)), and local curvature alone ([Yin_D_F0001](../drafts/Yin_D_F0001.md#13-a-local-curvature-calculation-not-used-in-p11)) establishes neither global geodesic convexity of the strict Hilbert–Schmidt domain nor global minimax duality.
 
-## Results and Remaining Obstruction
+## Next Discriminating Step and Decision Conditions
 
-The [Pauli-fiber theorem](../claims/Yin_C_F0389_v1.md#statement) supplies an exact HS-side elimination by two finite geometric midpoint averages on the full stable quadratic envelope.
-The needed global cone geometry is already Kar26 Section 5; it is reused rather than registered as a new geometry result.
-The [positive-reference counterexample](../claims/Yin_C_F0390_v1.md#statement) has exact pointwise fiber infimum 16/45 above the HS value zero, so varying the tested positive white reference cannot remove the response gap.
-The [additional exact domain and gauge obstructions](../drafts/Yin_D_F0001.md#17-further-exact-domain-and-gauge-obstructions) show why stable-domain substitution and genuine congruence normalization also fail as automatic bridges.
-The fixed Claims own their actual assessments and review scope; the additional draft calculations have only their stated local-check status.
+Keep this route paused while [Yin_T_F0018_v2](../tasks/Yin_T_F0018_v2.md#contract) remains open under its symmetric existence-or-impossibility criteria; start no autonomous continuation without fresh human authorization.
+If reopened, do not retest positive-reference fibers, stable-domain substitutions, or congruence-only gauges; instead test either an explicit Legendre/repolarization parent map with common domain and proved global saddle duality, or formulate a no-go invariant proving no finite-dimensional smooth/convex parent can project to both [Yin_C_F0124](../claims/Yin_C_F0124_v1.md#yin_c_f0124) and [Yin_C_F0126](../claims/Yin_C_F0126_v1.md#yin_c_f0126).
 
-## Next Step and Decision Conditions
+## Evidence Pointers
 
-The route is paused after the authorized additional round, not declared refuted in every possible form and not treated as a completed common-parent theorem.
-Do not repeat the positive-reference fiber, stable-domain substitution or symmetry-only gauge proposal without changing the mathematical mechanism that their counterexamples address.
-A useful reconsideration would give an explicit partial-duality or repolarization map with common admissible variables and justified optimization orders, bypassing those precise obstructions.
-The existing HS-side retraction may then serve as an input, but its value inequality alone does not recover the general objective.
-Another research round requires its applicable human authorization; the owning Task [Yin_T_F0018_v2](../tasks/Yin_T_F0018_v2.md#contract) remains mathematically unresolved under its symmetric existence-or-impossibility criteria.
+- Pauli-fiber geometric-midpoint retraction and $\frac{16}{45}$ positive-reference counterexample: [Yin_C_F0389](../claims/Yin_C_F0389_v1.md#statement) and [Yin_C_F0390](../claims/Yin_C_F0390_v1.md#statement).
+- Parent-action, Schur-elimination, curvature, and gauge-obstruction calculations: [Yin_C_F0124](../claims/Yin_C_F0124_v1.md#yin_c_f0124), [Yin_C_F0126](../claims/Yin_C_F0126_v1.md#yin_c_f0126), [Yin_D_F0001](../drafts/Yin_D_F0001.md#8-a-parent-action-attempt-2026-12-06), [Yin_D_F0001](../drafts/Yin_D_F0001.md#12-two-further-exact-failures-of-natural-schur-eliminations), and [Yin_D_F0001](../drafts/Yin_D_F0001.md#17-further-exact-domain-and-gauge-obstructions).

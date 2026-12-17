@@ -1,7 +1,6 @@
 ---
 author: Yin
 ---
-
 # Planar logarithmic defects through structured GUE smoothing
 
 ## Task associations
@@ -15,45 +14,23 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | superseded |
-| priority | The F0012 convergence obligation is absorbed by completed route S_F0030; structured-refresh overlap estimates remain unproved and are no longer required for this Task. |
+| priority | Superseded by completed route Yin_S_F0030 (Yin_C_F0186_v1); structured Ornstein-Uhlenbeck GUE refresh overlap estimates remain unproved and unnecessary for Yin_T_F0012_v1. |
 
-## Precise target and mechanism
+## Breakthrough Target and Mechanism
 
-For ordinary singular values, set
-\[
- F_N^z(t):=N^{-1}\#\{j:s_j(P(H)-zI)<t\},\qquad
- D_N(K,\varepsilon):=\int_K\int_0^\varepsilon F_N^z(t)\frac{dt}{t}\,d^2z.
-\]
-For every compact \(K\) and \(\delta>0\), seek
-\[
- \lim_{\varepsilon\downarrow0}\limsup_N
- \mathbb P\{D_N(K,\varepsilon)>\delta\}=0.
-\]
-The [conditional bridge](../ledger/Yin_L_F0058_v1.md#averaged-route) explains how this yields the exact Task conclusion.
+Instead of bounding pointwise least singular values $s_{\min}(P(H)-zI)$, this route targeted vanishing planar logarithmic defects $\lim_{\varepsilon\downarrow 0}\limsup_{N\rightarrow\infty}\mathbb P\{\int_K\int_0^\varepsilon F_N^z(t)\,\frac{\mathrm dt}{t}\,\mathrm d^2z>\delta\}=0$ ([Yin_L_F0058](../ledger/Yin_L_F0058_v1.md#averaged-route)), testing whether distribution-preserving Ornstein–Uhlenbeck GUE input refreshes $H_j(t)=e^{-t/2}H_j+\sqrt{1-e^{-t}}H_j'$ yield polynomial eigenvector condition numbers ($\le N^{C_P}$) analogous to `BKMS21`'s additive Ginibre overlap bounds.
 
-One stronger sufficient target is high-probability diagonalizability with eigenvector condition number at most \(N^{C_P}\).
-It bounds the extreme-small-singular-value defect by the area of small disks around eigenvalues.
-The retained three-scale argument combines this with pointwise mesoscopic estimates; no uniform-in-\(z\) source estimate is assumed.
+## Central Obstruction and Key Open Points
 
-## Inputs and obstruction
+Output noise induced by refreshing the GUE inputs of a nonlinear polynomial $P(H)$ is structured and state-dependent rather than independent additive Ginibre noise, lacking any proved eigenvector-overlap or pseudospectral-area nondegeneracy bound, while nilpotent-shift examples refute removing external output noise by vanishing norm or planar integration alone ([Yin_L_F0058](../ledger/Yin_L_F0058_v1.md#failed-shortcuts)).
+[Yin_S_F0030](Yin_S_F0030.md#route) ([Yin_C_F0186_v1](../claims/Yin_C_F0186_v1.md#statement)) discharged [Yin_T_F0012_v1](../tasks/Yin_T_F0012_v1.md#contract) directly via pointwise algebraic-tube singular-value floors without eigenvector-overlap bounds.
 
-BKMS21 controls overlaps under independent additive Ginibre noise; this is a method model, not an applicable theorem for \(P(H)\).
-Try the distribution-preserving input refresh
-\(H_j(t):=e^{-t/2}H_j+\sqrt{1-e^{-t}}H'_j\).
-The output noise is structured and nonlinear.
-A quantitative nondegeneracy estimate for its overlaps or pseudospectral area is missing.
+## Next Discriminating Step and Decision Conditions
 
-Planar averaging alone does not remove the logarithmic defect.
-Nor can external output noise be removed using only its vanishing norm.
-The [nilpotent-shift tests](../ledger/Yin_L_F0058_v1.md#failed-shortcuts) exclude both shortcuts.
+Keep this route superseded by [Yin_S_F0030](Yin_S_F0030.md#route) and [Yin_S_F0031](Yin_S_F0031.md#route).
+Reopen only under a separate future Task specifically targeting eigenvector Chalker–Mehlig overlaps of nonnormal GUE polynomials.
 
-## Disposition and retained obligations
+## Evidence Pointers
 
-The completed [S_F0030](Yin_S_F0030.md#route) establishes the exact Task by the pointwise singular-value route and a complete logarithmic-potential argument.
-Its [reviewed conclusion](../claims/Yin_C_F0186_v1.md#statement) does not assert polynomial eigenvector conditioning or establish the proposed structured-refresh overlap mechanism.
-Those auxiliary questions remain unproved; no further work on them is required for F0012.
-A future investigation should identify a separate quantitative target before reactivating this route.
-
-## Evidence
-
-[Source inspection limits and search](../ledger/Yin_L_F0058_v1.md#source-boundary), [parameter order and localization argument](../ledger/Yin_L_F0058_v1.md#averaged-route).
+- Planar defect bridge and nilpotent-shift shortcut obstructions: [Yin_L_F0058](../ledger/Yin_L_F0058_v1.md#averaged-route), [Yin_L_F0058](../ledger/Yin_L_F0058_v1.md#failed-shortcuts), and [Yin_L_F0058](../ledger/Yin_L_F0058_v1.md#source-boundary).
+- Superseding GUE Brown-measure proof: [Yin_C_F0186_v1](../claims/Yin_C_F0186_v1.md#statement) and [Yin_S_F0030](Yin_S_F0030.md#route).

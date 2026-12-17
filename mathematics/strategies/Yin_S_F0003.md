@@ -1,59 +1,38 @@
 ---
 author: Yin
 ---
-
 # Transfer Known Criteria by Changes of Generators
 
 ## Task associations
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_F0001_v1](../tasks/Yin_T_F0001_v1.md#yin_t_f0001) | The established Yin_C_F0006 transfer families remain valid. Further model exploration is deferred because the original goal has been resolved; resumption requires an appropriate authorized follow-up scope. |
+| [Yin_T_F0001_v1](../tasks/Yin_T_F0001_v1.md#yin_t_f0001) | Transfer bounded scalar finite-rank rationality criteria across generator tuples via dual-system bijections; proved coordinatewise Möbius, polynomial-shear, and affine-linear transfers remain valid while further exploration is paused after goal resolution. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | Historical goal outcome |
-
-The Route section owns the current allocation.
-Dated outcomes, earlier authorizations and superseded allocations below retain their recorded scope.
+| priority | Paused after resolution of Yin_T_F0001_v1; proved generator-change families in Yin_C_F0006 stand as baseline special cases. |
 
 <a id="s_f0003"></a>
-Current outcome, 2026-09-09: **paused**.
-The established Yin_C_F0006 transfer families remain valid.
-Further model exploration is deferred because the original goal has been resolved; resumption requires an appropriate authorized follow-up scope.
-See [Yin_C_F0012](../claims/Yin_C_F0012_v1.md#yin_c_f0012) and the [goal completion audit](../audits/reviews/Yin_R_F0054_v1.md).
-Earlier targets and tests below are retained as the route's research history.
+## Breakthrough Target and Mechanism
 
-Goal: [Yin_T_F0001](../tasks/Yin_T_F0001_v1.md#yin_t_f0001).
-Priority and disposition: [route selection](#route), paused after Yin_T_F0001 resolution; proved transfer families retained.
-Date: 2026-09-08.
+This route transfers bounded scalar finite-rank rationality from an already verified normal tuple (such as a free semicircular system via [Miy22-U003](../audits/literature/Miy22/Yin_U003.md#miy22-u003)) to new tuples through bijections on bounded dual systems that preserve both the finite-rank commutator class and $\operatorname{Div}_M\mathbb C\langle X\rangle$.
+[Yin_C_F0006](../claims/Yin_C_F0006_v1.md#yin_c_f0006) proves exact transfer with finite right-multiplication dual formulas for coordinatewise Möbius maps with bounded inverse denominators, triangular polynomial shears, and invertible affine linear transformations, covering non-Haar Cayley unitaries $(S_j-\mathrm i)(S_j+\mathrm i)^{-1}$ and nonfree selfadjoint shears $(S_1+S_2^2-1,S_2)$.
 
-## Exact Target and Logical Role
+## Central Obstruction and Key Open Points
 
-Transfer Yin_C_F0001 from a verified tuple to another tuple through a bijection on bounded dual systems that preserves the finite-rank class and bounded scalar division closure.
-This supplies **special cases**, not a necessary condition or a reduction of every Yin_C_F0001 tuple to a known model.
+Generator-change bijections supply special cases rather than a reduction of arbitrary normal bounded-dual tuples, as confirmed by the singular-sandwich counterexample [Yin_C_F0012](../claims/Yin_C_F0012_v1.md#yin_c_f0012).
+General analytic transports or norm-convergent infinite Jacobian series need not preserve either the algebraic rational division closure or ordinary finite rank of dual commutators ([Yin_C_F0018](../claims/Yin_C_F0018_v1.md#yin_c_f0018)).
 
-## Verified Mechanism
+## Next Discriminating Step and Decision Conditions
 
-[Yin_C_F0006](../claims/Yin_C_F0006_v1.md#yin_c_f0006) proves the transfer for coordinatewise Mobius transformations with bounded inverse denominators, polynomial shears, and invertible affine linear maps, retaining normality of each transformed coordinate.
-Right multiplication coefficients are essential in the dual formulas.
+Keep this route paused unless an active model Task requires testing a concrete birational substitution whose inverse and dual Jacobian both admit bounded finite right-multiplier formulas.
+Route nonrational analytic perturbations instead through [Yin_S_F0010](Yin_S_F0010.md#route) under [Yin_T_F0009_v1](../tasks/Yin_T_F0009_v1.md#contract).
 
-Using [Miy22](../audits/literature/Miy22/Yin_U003.md#miy22-u003), this includes the non-Haar unitaries (S_j-i)(S_j+i)^{-1}, and the nonfree selfadjoint tuple (S_1+S_2^2-1,S_2).
-The proof and centered-moment witness are in Yin_C_F0006.
-These examples demonstrate progress beyond distributionally free semicircular coordinates without changing the conjecture.
+## Evidence Pointers
 
-## Next Step and Decision Conditions
-
-Following the completed MSY23 free-field and Atiyah source audit, examine a concrete rational substitution with rational inverse and a finite right-multiplier formula for its dual Jacobian.
-Continue only when both the inverse substitution and the dual map preserve the required boundedness.
-An arbitrary analytic transport or norm-convergent infinite sum need not preserve ordinary finite rank, so analytic transport alone is not a transfer result.
-
-## Resolution Decision
-
-2026-09-09, the coordinating agent: changed disposition from `active` to `paused` after independent review of Yin_C_F0012.
-The established Yin_C_F0006 transfer families remain valid.
-Further model exploration is deferred because the original goal has been resolved; resumption requires an appropriate authorized follow-up scope.
-Yin_S_F0006 emerged from Yin_S_F0005; Yin_S_F0002's coordinating bounded-descent target includes that failed universal upgrade.
+- Proved generator-change transfer families: [Yin_C_F0006](../claims/Yin_C_F0006_v1.md#yin_c_f0006) and [Miy22-U003](../audits/literature/Miy22/Yin_U003.md#miy22-u003).
+- Goal-resolution and projective-transport boundaries: [Yin_C_F0012](../claims/Yin_C_F0012_v1.md#yin_c_f0012), [Yin_C_F0018](../claims/Yin_C_F0018_v1.md#yin_c_f0018), and [Yin_R_F0054](../audits/reviews/Yin_R_F0054_v1.md).

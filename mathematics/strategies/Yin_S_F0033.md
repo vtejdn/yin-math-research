@@ -1,7 +1,6 @@
 ---
 author: Yin
 ---
-
 # Conditional complex symmetric shifts for finite-variance Wigner polynomials
 
 ## Task associations
@@ -14,30 +13,25 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
+| parent | [Finite-variance spectral controls and the planar logarithmic defect](Yin_S_F0032.md#route) |
 | disposition | completed |
-| priority | The repaired small-value input and the complete polynomial applications have independent review and adopted proved assessments. |
-| parent | [Planar defect route](Yin_S_F0032.md#route) |
+| priority | Completed conditional complex-symmetric shift substrategy resolving the two-factor Wigner product pilot and conditional-shift carrier classes via Yin_C_F0188_v2 and Yin_C_F0186_v6. |
 
-## Mechanism
+## Breakthrough Target and Mechanism
 
-Condition on \(W_2\) in
-\[
- W_1W_2-zI=(W_1-zW_2^{-1})W_2.
-\]
-For real symmetric \(W_2\), the conditional shift is complex symmetric.
-A summable polynomial least-singular-value floor for this class, together with the [reviewed intermediate estimate](../claims/Yin_C_F0187_v2.md#statement), controls the bottom singular values and their negative logarithmic sum.
-The [reviewed spectral and planar controls](../claims/Yin_C_F0186_v4.md#statement) supply the remaining convergence interfaces.
+As the initial nonnormal atomic-law pilot of [Yin_S_F0032](Yin_S_F0032.md#route), factoring $W_1W_2-zI=(W_1-zW_2^{-1})W_2$ for independent real symmetric finite-variance Wigner matrices conditions on $W_2$ to reduce bottom singular-value control to a single real symmetric Wigner matrix $W_1$ perturbed by an arbitrary deterministic complex symmetric shift $-zW_2^{-1}$.
+[Yin_C_F0188_v2](../claims/Yin_C_F0188_v2.md#decision-complex-shift-reviewed) proves an arbitrary-power summable polynomial least-singular-value floor for real finite-variance Wigner matrices with complex symmetric shifts (adapting inverse Littlewood–Offord profile ordering directly to complex shifts without citing `ORSV15` outside real shifts, [Yin_L_F0061](../ledger/Yin_L_F0061_v1.md#source-frontier)), and combining it with the intermediate singular-value bound ([Yin_C_F0187_v2](../claims/Yin_C_F0187_v2.md#statement)) and planar defect bridge ([Yin_C_F0186_v4](../claims/Yin_C_F0186_v4.md#statement)) yields full-sequence almost-sure Brown-measure convergence for $W_1W_2$ and polynomial conditional-shift classes ([Yin_C_F0186_v6](../claims/Yin_C_F0186_v6.md#decision-conditional-shift-classes-reviewed)).
 
-## Accepted conclusion and exact remaining boundary
+## Central Obstruction and Key Open Points
 
-The [complex symmetric shift theorem](../claims/Yin_C_F0188_v2.md#decision-complex-shift-reviewed) proves the required polynomial floor with arbitrarily summable failure under fixed real second moments and independent finite-variance diagonals.
-Its initial profile-order gap and the fresh independent review of the repair remain recorded at that Claim's exact versions and reviews.
-The [accepted application](../claims/Yin_C_F0186_v6.md#decision-conditional-shift-classes-reviewed) proves the two-factor pilot and extends it to the displayed polynomial conditional shifts, their single-factor class and polynomial images.
-It permits dependence between the two displayed factors while preserving the required independence of the exposed Wigner input.
-The original [source boundary](../ledger/Yin_L_F0061_v1.md#source-frontier) is unchanged: the project supplies the complex finite-variance adaptation rather than citing ORSV15 outside its hypotheses.
-No proof obligation remains for this route's displayed accepted subclasses.
+Scalar complex-symmetric shift anti-concentration does not tensorize directly to general matrix-valued linearizations or polynomials where no variable appears linearly as an isolated invertible factor (such as $xy+2yx$ or $[x,y]x$).
+Those general polynomial classes were subsequently closed in [Yin_S_F0032](Yin_S_F0032.md#route) and [Yin_S_F0035](Yin_S_F0035.md#route) ([Yin_C_F0186_v47](../claims/Yin_C_F0186_v47.md#statement)).
 
-## Relation to the full target
+## Next Discriminating Step and Decision Conditions
 
-Even a complete two-factor theorem does not settle all scalar noncommutative polynomials or matrix-coefficient pencils.
-The pilot is valuable because its shift exposes the real/atomic second-moment difficulty while the intermediate singular-value and planar interfaces are already available.
+No proof obligation remains for this completed pilot substrategy.
+Reopen only upon a concrete challenge to [Yin_C_F0188_v2](../claims/Yin_C_F0188_v2.md#decision-complex-shift-reviewed) or [Yin_C_F0186_v6](../claims/Yin_C_F0186_v6.md#decision-conditional-shift-classes-reviewed).
+
+## Evidence Pointers
+
+- Complex-symmetric Wigner shift floor and polynomial conditional-shift applications: [Yin_C_F0186_v4](../claims/Yin_C_F0186_v4.md#statement), [Yin_C_F0186_v6](../claims/Yin_C_F0186_v6.md#decision-conditional-shift-classes-reviewed), [Yin_C_F0187_v2](../claims/Yin_C_F0187_v2.md#statement), [Yin_C_F0188_v2](../claims/Yin_C_F0188_v2.md#decision-complex-shift-reviewed), and [Yin_L_F0061](../ledger/Yin_L_F0061_v1.md#source-frontier).

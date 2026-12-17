@@ -1,102 +1,47 @@
 ---
 author: Yin
 ---
-
 # Simultaneous tests for hyperlinear groups with an undetected central involution
 
 ## Task associations
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0007_v4](../tasks/Yin_T_A0007_v4.md#contract) | Construct nonsofic hyperlinear groups with the bound and test whether the same proof reaches specified central extensions or groups without a finite unitary model. |
+| [Yin_T_A0007_v4](../tasks/Yin_T_A0007_v4.md#contract) | Construct nonsofic hyperlinear groups with the determinant bound and test whether the same proof reaches specified central extensions or groups without a finite unitary model. |
 | [Yin_T_A0008_v2](../tasks/Yin_T_A0008_v2.md#contract) | Retain the determinant and evaluation tests on all mixed products in one family and compare with the intersection of kernels of maps to sofic groups. |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Establish integral complex ranks alongside $D^\infty$ on two-generator finitely presented torsion-free hyperlinear nonsofic lifts and their mixed products (completed in C700 and C702). |
-| [Yin_T_A0005_v1](../tasks/Yin_T_A0005_v1.md#contract) | Test denominators on the finite overgroups of the lift, where only the orders of the finite subgroups of that overgroup are allowed. |
+| [Yin_T_A0005_v1](../tasks/Yin_T_A0005_v1.md#contract) | Test denominators on finite overgroups of the torsion-free hyperlinear lift where only orders of finite subgroups of the overgroup are allowed. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| parent | [Yin_S_A0022](Yin_S_A0022.md#route) |
+| parent | [Central-extension cocycle permanence over sofic quotients and the hyperlinear or linear-sofic boundary](Yin_S_A0022.md#route) |
 | disposition | paused |
-| priority | Paused under Yin_S_A0022 (with no subroutes) after C700 and C702 delivered two-generator finitely presented torsion-free hyperlinear nonsofic examples with $D^\infty$ and integral complex ranks on all mixed products and C719 excluded coloring and tree-normalizer detection of the C467 involution; direct sign tests on C467 proceed via projection-graph heights in Yin_S_A0022 and Yin_S_A0041. |
+| priority | Paused under Yin_S_A0022 (with no subroutes) after C696, C697, C700, and C702 delivered finitely presented (and two-generator torsion-free) hyperlinear nonsofic groups with $D^\infty$ and mixed-product integral complex ranks while C707, C708, and C719 excluded coloring/tree-normalizer detection of the C467 involution. |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
-| predecessor | [S32](Yin_S_A0032.md#finite-presentations-and-the-remaining-product-question) | Reuses the simultaneous determinant tests and effective presentations of C590 in a hyperlinear family with a central dyadic line. |
-| feedback | [S38](Yin_S_A0038.md#exact-tests-with-joint-finite-image) | Shows that the abelian sofic-kernel restriction from finite unitary models fails for hyperlinear groups whose sofic kernel contains a nonabelian free group. |
-| feedback | [S42](Yin_S_A0042.md#tests-for-the-next-step) | Supplies examples with an amalgamated edge inside the common sofic kernel where simultaneous wreath and direct-product tests hold by construction. |
+| predecessor | [Yin_S_A0032](Yin_S_A0032.md#route) | Upgrades the finitely presented nonsofic diagonal separation of C590 to hyperlinear central-dyadic-line and torsion-free hyperlinear families. |
+| feedback | [Yin_S_A0038](Yin_S_A0038.md#route) | Demonstrates that the abelian sofic-radical restriction of finite-unitary ultraproducts fails for hyperlinear groups whose sofic radical is a nonabelian free product. |
+| feedback | [Yin_S_A0042](Yin_S_A0042.md#route) | Supplies hyperlinear examples with amalgamated edges inside the sofic radical where simultaneous wreath and direct-product determinant bounds hold by construction. |
 
-## The central line
+## Breakthrough Target and Mechanism
 
-On 15 December 2026 the [construction of C696](../claims/Yin_C_A0696_v1.md#decision-reviewed-hyperlinear-family) replaced the even subgroup test of the earlier coloring examples by an actual central involution.
-Every edge contains the entire dyadic line.
-Odd finite images before taking the central quotient and a separate model deleting that line give hyperlinearity.
-If a sofic image detects the involution, order comparisons force the coloring test to succeed.
-Conversely an exact coloring supplies finite permutation models, retaining the full row coordinate at the central site even after dropping its last coordinate from the odd image.
+This paused substrategy of [Yin_S_A0022](Yin_S_A0022.md#route) constructed explicit finitely presented hyperlinear nonsofic groups satisfying $D^\infty$ and $\mathrm{EF}_p^\infty$ with central Prüfer $2$-subgroup sofic radical ([C696](../claims/Yin_C_A0696_v1.md#decision-reviewed-hyperlinear-family), [C697](../claims/Yin_C_A0697_v1.md#decision-reviewed-finite-presentations)), and lifted them via Property-(T) central products and dyadic congruence-lattice edge separation prior to restoring scaling letters to two-generator finitely presented **torsion-free hyperlinear nonsofic** groups whose sofic radical is a finite direct product of free groups and which satisfy both $D^\infty$ and complex strong Atiyah across all mixed products ([C700](../claims/Yin_C_A0700_v1.md#decision-reviewed-torsion-free-hyperlinear-family), [C702](../claims/Yin_C_A0702_v1.md#decision-reviewed-integral-ranks)).
 
-The machine also searches for a negative omitted-zero determinant in its own family, including mixed products and cyclic wreath products.
-Any successful search would force all machines to halt, putting every tested group in the sofic class and contradicting the negative test.
-Thus every group passes the determinant tests even though soficity is equivalent to halting.
-[R647](../audits/reviews/Yin_R_A0647_v1.md#finding) checks the global quantifier in this selection and the distinction between the regular trace and the particular unitary models.
+## Central Obstruction and Key Open Points
 
-[C697](../claims/Yin_C_A0697_v1.md#decision-reviewed-finite-presentations) and [R648](../audits/reviews/Yin_R_A0648_v1.md#finding) give a new family with finite presentations of both the initial groups and their covers.
-For a nonhalting index the intersection of the kernels of maps to sofic groups is the central Prüfer group.
-The quotient by that group is residually finite.
-Although the original dyadic examples have the same kind of undetected involution, the [map required by C659](../claims/Yin_C_A0659_v1.md#the-determinant-question-on-the-common-kernel) would have to respect their other relations too.
+While `C697` and `C700` settle the positive existence side (proving $D^\infty$ and complex strong Atiyah can hold on finitely presented torsion-free hyperlinear nonsofic groups failing `C658`'s finite-unitary model criterion), homomorphisms into these coloring families or into the wider tree-normalizer coefficient class cannot detect the central involution of the explicit dyadic group $P=\Gamma\rtimes F_2$ ([C467](../claims/Yin_C_A0467_v1.md#statement)) even up to vanishing column errors ([C707](../claims/Yin_C_A0707_v1.md#decision-reviewed-finite-obstruction), [C708](../claims/Yin_C_A0708_v1.md#decision-reviewed-vertex-stabilizers), [C719](../claims/Yin_C_A0719_v1.md#decision-reviewed-free-extensions), [D115](../drafts/Yin_D_A0115.md#finite-conjugacy-classes-and-the-dyadic-extension)).
 
 <a id="next-step-and-decision-conditions"></a>
-## Torsion-free lift design and uniform relation constraints
+## Next Discriminating Step and Decision Conditions
 
-Lifting the central-line construction to torsion-free groups uses the central product of the cover with a property-(T) group, identifying the square of the lift with the central generator while allowing a letter centralizing the added group to have a nontrivial commutator with the lift.
-Preserving the halting equivalence requires both the order comparisons and the word algorithm to pass to the torsion-free subgroup, while rank integrality requires agreement of the two edge filtrations after identifying centers even where the image fails to be separable in the whole vertex group (connecting finite overgroups to [S36](Yin_S_A0036.md#the-index-of-a-stabilizer-of-classes) whenever finite subgroup orders remain bounded).
-At the same time, no fixed homomorphism into a halting-index group can preserve an involution killed by every sofic quotient, constraining any uniform transfer from the original dyadic groups of [C467](../claims/Yin_C_A0467_v1.md#statement) and motivating direct height tests in [S41](Yin_S_A0041.md#next-step-and-decision-conditions).
+Keep this subroute paused with no subroutes; curtail further Turing-machine coloring variations while direct sign tests on `C467` proceed via single-projection-graph heights in [Yin_S_A0022](Yin_S_A0022.md#route) and [Yin_S_A0041](Yin_S_A0041.md#route).
+Reopen only for a non-tree target mechanism mapping `C467` nontrivially on its central involution into a $D$-positive group without triggering halting-index collapse.
 
-## A torsion-free family
+## Evidence Pointers
 
-The [commutator test in C700](../claims/Yin_C_A0700_v1.md#decision-reviewed-torsion-free-hyperlinear-family) on 15 December 2026 gives the proposed lift with a countably generated free group as the common kernel in the nonhalting case.
-At each level of the dyadic line the smaller group centralized by the new letter contains the square of the test element.
-If the commutator survives, at least half the vertices up to an error tending to zero give an even order, which suffices to obtain the coloring.
-[R651](../audits/reviews/Yin_R_A0651_v1.md#finding) also verifies the central quotient description, finite residual and simultaneous tests.
-After passage to two generators, a fixed word has infinite order and dies in every finite quotient.
-Its survival in a sofic quotient is equivalent to halting.
-At a nonhalting index the common kernel is a finite direct product of free groups of countably infinite rank.
-It precludes the finite unitary models of [S38](Yin_S_A0038.md#exact-tests-with-joint-finite-image) while the group is hyperlinear.
-The determinant assertion holds on every finite power, leaving the nonseparable edge intersection ring to be controlled via increasing dyadic integral lattices before restoring the scaling, alongside transfer tests for the property-(T) subgroups of the two original dyadic groups.
-
-## Integral ranks and a limit on transfer
-
-On 15 December 2026 UTC [C702](../claims/Yin_C_A0702_v1.md#decision-reviewed-integral-ranks) and [R653](../audits/reviews/Yin_R_A0653_v1.md#finding) verified integral complex ranks for all mixed products of the selected torsion-free groups, even with an additional factor as specified there.
-No new test had to be built into the choice of the machines.
-For the individual congruence kernel the argument even works before that choice.
-The [increasing lattices in S2](Yin_S_A0002.md#separation-before-restoring-the-scaling) avoid the failure of separability in the entire vertex.
-
-For both original dyadic examples, [C707](../claims/Yin_C_A0707_v1.md#decision-reviewed-finite-obstruction) and [R658](../audits/reviews/Yin_R_A0658_v1.md#finding) exclude detecting the involution by even the specified finite lists of relations in the coloring groups.
-For the block group this follows from a fixed vertex and soficity of the vertex group at every index.
-For the free extension the fixed vertex only handles the normal subgroup.
-The two additive copies of the traceless matrices in that subgroup cannot retain their commutators under the projection to the star.
-This works at every finite index.
-
-The [approximation test in C708](../claims/Yin_C_A0708_v1.md#decision-reviewed-vertex-stabilizers) with [R659](../audits/reviews/Yin_R_A0659_v1.md#finding) excludes even vanishing column errors for the block group.
-The proof forces labels into vertex stabilizers without a bound on tree displacement.
-For the other dyadic group the free generators may still send the vertex to another vertex, requiring comparison across path-endpoint labels and conjugation relations with the normal subgroup before falling back to direct normal-subgroup heights in [S41](Yin_S_A0041.md#route).
-
-## Which group in the original comparison survives
-
-The [obstruction of C719](../claims/Yin_C_A0719_v1.md#decision-reviewed-free-extensions) applies to the free extension in C467.
-One uses property (T) on the normal subgroup alone and freeness to choose the remaining labels independently on double cosets.
-Even allowing a vanishing fraction of errors in columns, the central involution cannot be detected by the two coloring families or the larger coefficient class of C719.
-The conclusion includes the mixed positive examples in C700 and C702.
-It leaves open the sign on C467.
-
-For a separate use of the examples, the [comparison of S45](Yin_S_A0045.md#arbitrary-torsion-under-one-determinant-bound) gives a rank lattice on graphs of these groups with virtually abelian edges even if those edges die in all sofic quotients.
-This has a different hypothesis from the detection needed to transfer a determinant bound across an edge.
-
-## Pause reason and reconsideration conditions
-
-This subroute has no subroutes and is paused after achieving both its positive construction deliverable ([C700](../claims/Yin_C_A0700_v1.md#decision-reviewed-torsion-free-hyperlinear-family) and [C702](../claims/Yin_C_A0702_v1.md#decision-reviewed-integral-ranks)) and the full normalizer exclusion ([C719](../claims/Yin_C_A0719_v1.md#decision-reviewed-free-extensions)) showing that neither coloring family nor the wider tree-normalizer coefficient class can detect the central involution of [C467](../claims/Yin_C_A0467_v1.md#statement) even up to vanishing column errors.
-Constructing further Turing-machine coloring variants or enlarging the excluded approximation class enters diminishing returns without deciding the sign of \(D(P)\) on C467, which now proceeds directly through the single-projection-graph and single-shear height criteria of [C751](../claims/Yin_C_A0751_v1.md#decision-reviewed-projection-graphs) in [S22](Yin_S_A0022.md#a-test-on-a-single-graph-over-the-dyadic-kernel) and [S41](Yin_S_A0041.md#positive-height-outside-the-finite-precision-terms).
-The unreviewed [finite-conjugacy-class torsion obstruction for cyclic-wreath local embeddings](../drafts/Yin_D_A0115.md#finite-conjugacy-classes-and-the-dyadic-extension) likewise excludes reaching C467 from torsion-free wreath towers.
-Reopen this subroute only for a concrete non-tree target mechanism capable of mapping C467 non-trivially on its central involution into a \(D\)-positive group without forcing halting-index detection, or to test finite-overgroup rank denominators on a specific new central extension in [S36](Yin_S_A0036.md#route).
+- Finitely presented and torsion-free hyperlinear nonsofic $D^\infty$ constructions and transfer exclusions: [C696](../claims/Yin_C_A0696_v1.md#decision-reviewed-hyperlinear-family) ([R647](../audits/reviews/Yin_R_A0647_v1.md#finding)), [C697](../claims/Yin_C_A0697_v1.md#decision-reviewed-finite-presentations) ([R648](../audits/reviews/Yin_R_A0648_v1.md#finding)), [C700](../claims/Yin_C_A0700_v1.md#decision-reviewed-torsion-free-hyperlinear-family) ([R651](../audits/reviews/Yin_R_A0651_v1.md#finding)), [C702](../claims/Yin_C_A0702_v1.md#decision-reviewed-integral-ranks) ([R653](../audits/reviews/Yin_R_A0653_v1.md#finding)), [C707](../claims/Yin_C_A0707_v1.md#decision-reviewed-finite-obstruction), [C708](../claims/Yin_C_A0708_v1.md#decision-reviewed-vertex-stabilizers), [C719](../claims/Yin_C_A0719_v1.md#decision-reviewed-free-extensions) ([R670](../audits/reviews/Yin_R_A0670_v1.md#finding)), and [D115](../drafts/Yin_D_A0115.md#finite-conjugacy-classes-and-the-dyadic-extension).
