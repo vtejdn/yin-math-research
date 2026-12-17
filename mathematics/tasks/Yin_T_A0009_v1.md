@@ -81,10 +81,10 @@ Completion of this exploratory theory-building Task requires resolving the symme
 
 1. **Axiomatic realization on coupled noncommutative relations:**
    Construct and verify a well-defined, non-tautological generator-symmetric spectral framework satisfying Axioms `(A1)`–`(A6)` across tracial \(*\)-algebras \((\mathcal A,X,\tau)\), recovering commutative, free-probability, and free-algebra baselines and symmetrically resolving coupled noncommutative relations where no generator is an algebraic or spectral function of a single commutative subalgebra.
-2. **Cotangent elimination and potential–rank coupling (symmetric theorem or obstruction/separation classification):**
-   Establish the exact structural scope of coupling between the algebraic, analytic, and differential layers—either by positive characterization theorems, by rigorous impossibility/separation theorems within a precisely defined, substantively broad admissibility class of symmetric invariants built from \(\bigl(\mathcal P(\mathcal A),\mathcal P_{\tau,\varepsilon},\mathcal P_\tau,\Omega^1(\mathcal A)\bigr)\), or by a complete classification of feasible versus obstructed regimes—for:
-   - compressing two-sided finite-rank commutator and cotangent variations on presented algebras via `(A5)`; and
-   - characterizing dual variational coupling between \(\{\mathcal P_\tau(\Lambda)\}_{\Lambda\in\mathbf M(n)}\) and \(\mathcal P(\mathcal A)\), non-tautological division-ring rank quantization \(\operatorname{rk}_\tau\in\operatorname{epi\text{-}Spec}(\mathcal A)\), and boundary-residue stability across presentation limits via `(A3)`–`(A6)`.
+2. **Real-problem touchstone on [Yin_T_A0004](Yin_T_A0004_v2.md#contract) (symmetric advance or sharp structural boundary):**
+   Test the framework decisively against the finitely presented torsion-free complex strong Atiyah conjecture [Yin_T_A0004](Yin_T_A0004_v2.md#contract) (for instance on finitely presented \(\mathcal S_{\mathrm{fa}}(G)\) groups or the two-generator universal test group \(V_*\) of [C561](../claims/Yin_C_A0561_v1.md#statement)):
+   - *Either* deliver a substantive, non-tautological advance on [Yin_T_A0004](Yin_T_A0004_v2.md#contract)—resolving `Yin_T_A0004`, establishing complex strong Atiyah on a genuinely new finitely presented torsion-free class outside existing local-indicability, graph-of-groups, and residual-approximation permanence results, or proving a non-tautological spectral characterization that unconditionally removes a core structural obstruction on `Yin_T_A0004` rather than merely restating it;
+   - *Or* prove a rigorous impossibility, separation, or classification theorem within a precisely specified, substantively broad admissibility class of symmetric spectral frameworks satisfying `(A1)`–`(A6)`, delimiting exactly which regimes are resolved and where admissible symmetric invariants fail to separate integer division-ring points \(\operatorname{epi\text{-}Spec}(\mathbb CG)\) from fractional Sylvester ranks on finitely presented torsion-free test models of `Yin_T_A0004`.
 
 <a id="flexible-milestones"></a>
 ## Orientation and flexible milestones
@@ -119,7 +119,7 @@ The working milestones below sit strictly outside the fixed `## Contract` as fle
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| contract | [Contract](#contract) | Six foundational axioms (A1)–(A6), non-tautological scope boundaries, and symmetric existence-or-obstruction completion criteria for a generator-symmetric noncommutative spectral theory. |
+| contract | [Contract](#contract) | Six foundational axioms (A1)–(A6), non-tautological scope boundaries, and symmetric axiomatic-realization and A0004-touchstone completion criteria for a generator-symmetric noncommutative spectral theory. |
 | support | [C513](../claims/Yin_C_A0513_v1.md#decision-reviewed-indicable-logarithms) | Reduction of division-closure and individual determinant-class properties to finitely generated subgroups with finite abelianization. |
 | support | [C561](../claims/Yin_C_A0561_v1.md#decision-reviewed-linear-representations) | Compression of finitely presented torsion-free strong Atiyah and template determinant bounds onto the single two-generator representation-trivial group V_*. |
 | support | [C814](../claims/Yin_C_A0814_v1.md#decision-reviewed-rank-comparison) | Envelope-free Sylvester matrix-rank comparison, compactness of P(R), and maximality across cyclic natural extensions. |

@@ -7,7 +7,7 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0009_v1](../tasks/Yin_T_A0009_v1.md#contract) | Characterize potential–rank variational duality, non-tautological Zariski-boundary rank quantization $\operatorname{rk}_\tau\in\mathfrak X_{\mathrm{Zar}}(\mathcal A)=\mathcal P_{\mathbb Z}(\mathcal A)\subseteq\partial_e\mathcal P(\mathcal A)$, and presentation-limit boundary-residue stability across presented tracial *-algebras on the Berkovich–Sylvester spectrum $\mathcal P(\mathcal A)$. |
+| [Yin_T_A0009_v1](../tasks/Yin_T_A0009_v1.md#contract) | Test the `Yin_T_A0004` real-problem touchstone on the Berkovich–Sylvester spectrum $\mathcal P(\mathcal A)$ via potential–rank variational duality, non-tautological Zariski-boundary rank quantization $\operatorname{rk}_\tau\in\mathfrak X_{\mathrm{Zar}}(\mathcal A)=\mathcal P_{\mathbb Z}(\mathcal A)\subseteq\partial_e\mathcal P(\mathcal A)$ on finitely presented $\mathcal S_{\mathrm{fa}}(G)$ groups and $V_*$, and presentation-limit boundary-residue stability. |
 
 ## Route
 

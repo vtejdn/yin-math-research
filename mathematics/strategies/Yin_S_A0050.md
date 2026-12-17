@@ -7,7 +7,7 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0009_v1](../tasks/Yin_T_A0009_v1.md#contract) | Coordinate the four-layer generator-symmetric noncommutative spectral framework $\mathfrak D_4$ satisfying Axioms `(A1)`–`(A6)` and resolve the coupled cotangent-elimination and potential–rank unification questions across presented tracial *-algebras, organizing adaptable intermediate targets through the Task's flexible working milestones. |
+| [Yin_T_A0009_v1](../tasks/Yin_T_A0009_v1.md#contract) | Coordinate the four-layer generator-symmetric noncommutative spectral framework $\mathfrak D_4$ satisfying Axioms `(A1)`–`(A6)` and test it decisively against the `Yin_T_A0004` real-problem touchstone through proofs or sharp separation/classification theorems, organizing adaptable intermediate targets via the Task's flexible working milestones. |
 
 ## Route
 
