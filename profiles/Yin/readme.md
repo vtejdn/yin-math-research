@@ -20,7 +20,7 @@ Source: the author's [English homepage](https://www.yin-sheng.xyz/) and [Chinese
 
 ## Personal Policies
 
-- [Execution default](execution.md): account weekly exhaustion; existing E authority and stopped periods remain binding.
+- [Execution default](execution.md): account weekly exhaustion; existing stop conditions remain binding.
 - [Research discussions](communication/readme.md) on assessing progress on the Atiyah conjectures, keeping pre-resolution writing to standalone notes, and keeping open-ended exploratory Task completion criteria free of one-sided conjectured outcomes.
 - [Author-wide writing](writing/readme.md): actual personal choices, models and algebra conventions.
 - [Terminology and notation](terminology.md): Yin's mathematical names and symbols, with their field and writing scope.
