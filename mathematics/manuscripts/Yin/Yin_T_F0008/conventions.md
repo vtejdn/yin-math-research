@@ -48,6 +48,7 @@ Apply this preference to current Yin_T_F0008 theorem summaries and subsequent ma
 Combine Yin_C_F0126 and the attainment/unique-optimizer assertions of Yin_C_F0127 as the main theorem, present Yin_C_F0121 as the secondary theorem, put the Yin_C_F0119 explicit scalar obstruction, which shows that \(a_0\) and \(\eta\) alone do not determine the affine determinant, in the introduction to motivate rho, and present Yin_C_F0123 as an application.
 The section plan below includes the selected further results.
 The [manuscript scope and provenance](readme.md#documents-and-scope) records their actual use.
+In `hexagon/` (authorized on 2026-12-18), `Theorem~\ref{thm:main}` presents the symmetric two-positive-matrix formulation [Yin_C_F0531_v2](../../../claims/Yin_C_F0531_v2.md) over $(b_1,b_2)>0$ and $(c_1,c_2)\in\mathcal D_\eta$ with the symmetric trace term $\frac12\operatorname{Tr}_m(a_0^*h_{c_1,c_2}+h_{c_1,c_2}^*a_0)$ and all three symmetric single-equation characterizations of the $m^2$-dimensional minimizer manifold $\mathcal M_{\min}(S)$ and $\mathcal N_{\min}(S)$, while `Theorem~\ref{thm:single-matrix}` retains the single-matrix chiral reduction (`Yin_C_F0126_v2`/`Yin_C_F0127_v4`) with unique minimizer.
 This selection does not itself extract reusable project lemmas or change Claim Role fields.
 
 <a id="expanded-manuscript-selection"></a>
@@ -58,8 +59,8 @@ Organize the paper as follows:
 
 1. Introduction.
 2. Preliminaries and the Dyson equation.
-3. The general variational formula and attainment.
-4. Positive imaginary drift and the Hilbert--Schmidt formula: Yin_C_F0120, followed by the strict-domain Speicher-type formula and the direct comparison of variational objectives.
+3. Proof of the single-matrix reduction and attainment (`Yin_C_F0126_v2`, `Yin_C_F0127_v4`, and the symmetry/chiral-asymmetry analysis of `Yin_C_F0531_v2`, Part 1).
+4. Positive imaginary drift, the strict Hilbert--Schmidt formula and the symmetric main theorem: `Yin_C_F0120`, the strict-domain Speicher-type formula (`Yin_C_F0124_v2`, `Yin_C_F0182_v2`), and the block-diagonal hermitization sandwich proof of `Theorem~\ref{thm:main}` (`Yin_C_F0531_v2`, Parts 2--3).
 5. Strictly positive affine pencils: Yin_C_F0121.
 6. Ordered min--max principles: the scalar, commuting and isotropic cases of Yin_C_F0122, and the separately scoped strict-Hilbert--Schmidt-positive matrix formula Yin_C_F0125.
 7. Spectral applications: the existing Yin_C_F0123 interfaces, the full-spectrum attainment criterion, the isotropic density, and the direct Brown applications selected below.

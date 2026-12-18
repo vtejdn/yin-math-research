@@ -1,7 +1,7 @@
 \section{A variational formula for strictly positive affine pencils}\label{sec:positive}
 
 
-We prove Theorem~\ref{thm:positive} and relate its minimizer to the one in Theorem~\ref{thm:main}.
+We prove Theorem~\ref{thm:positive} and relate its minimizer to the one in Theorem~\ref{thm:single-matrix}.
 
 Throughout this section all $a_j=a_j^*$, including $a_0$, so that $S=S^*$ and $\eta(b)=\sum_j a_jba_j$.
 Recall $L(b)$, $\mathcal B$ and $\mathcal B_{\rm str}$ from Definition~\ref{def:positive-feasibility}, and put
@@ -114,7 +114,7 @@ The function $J$ in \eqref{eq:positive-objective} is the log determinant of the 
 Indeed, $\log\det P(b)=J(b)$, so $\Delta_m(P(b))=\exp(J(b)/m)$.
 
 The two variational formulas minimize different functions and have different optimizers.
-Under the present assumption that $S$ is strictly positive, Theorem~\ref{thm:main} gives $b_*=E_m(S^{-2})$ and $Z_{b_*}=q$, whereas Theorem~\ref{thm:positive} minimizes at $q$ itself.
+Under the present assumption that $S$ is strictly positive, Theorem~\ref{thm:single-matrix} gives $b_*=E_m(S^{-2})$ and $Z_{b_*}=q$, whereas Theorem~\ref{thm:positive} minimizes at $q$ itself.
 The first identity of \eqref{eq:boundary-identities}, evaluated at $Z_{b_*}=q=q^*$, relates them by
 \begin{equation}\label{eq:optimizer-relation}
  b_*=q^2+q\eta(b_*)q.
@@ -124,4 +124,4 @@ Thus the strict-positivity formula supplies an order description of the expectat
 Replacing $S$ by $-S$ treats strictly negative pencils.
 Nonstrict feasibility alone does not provide the positive gap used here.
 For example, the scalar pencil $2+s$ has the feasible trial $b=1$, but zero belongs to its spectrum, so Theorem~\ref{thm:positive} does not apply.
-The general infimum in Theorem~\ref{thm:main} continues to apply to this boundary case.
+The general infima in Theorems~\ref{thm:main} and~\ref{thm:single-matrix} continue to apply to this boundary case.

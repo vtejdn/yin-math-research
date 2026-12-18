@@ -7,7 +7,7 @@ Throughout this section let
 \]
 with arbitrary complex coefficient matrices.
 We keep the maps $\eta$ and $\rho$ from \eqref{eq:coefficient-maps}.
-Applying Theorem~\ref{thm:main} to $S_z$ gives the logarithmic potential of $\mu_T$ and characterizes $\spec(T)$.
+Applying Theorem~\ref{thm:single-matrix} (or equivalently Theorem~\ref{thm:main}) to $S_z$ gives the logarithmic potential of $\mu_T$ and characterizes $\spec(T)$; we use the single-matrix reduction below because its unique minimizer differentiates smoothly with respect to parameters.
 
 \subsection{Shifted potentials and spectral interpretation}
 For $b>0$, write $Z_b(z):=\mathcal T_b^{-1}(a_z)$ and
@@ -16,7 +16,7 @@ For $b>0$, write $Z_b(z):=\mathcal T_b^{-1}(a_z)$ and
                    +\operatorname{Re}\Tr_m(a_z^*Z_b(z)),
  \qquad H_b=1_m+\eta(b).
 \]
-Theorem~\ref{thm:main} gives
+Theorem~\ref{thm:single-matrix} gives
 \begin{equation}\label{eq:shifted-potential}
  u(z):=\log\Delta(S_z)=\frac1{2m}\inf_{b>0}\mathcal V_z(b),
 \end{equation}
@@ -85,7 +85,7 @@ The positivity established in \eqref{eq:quadratic-lower-bound}, at $\varepsilon=
  q_a(b)=\langle a,\mathcal T_b^{-1}(a)\rangle_{\R}\ge0.
 \]
 Put $T_0:=\sum_j a_j\otimes s_j$.
-Taking infima in Theorem~\ref{thm:main} gives, for every $a\in M_m(\C)$,
+Taking infima in Theorem~\ref{thm:single-matrix} gives, for every $a\in M_m(\C)$,
 \begin{equation}\label{eq:brown-capacity-lower-bound}
  \Delta(a+T_0)\ge\Delta(T_0)
                =e^{-1/2}\Cap(\eta)^{1/(2m)}.
@@ -109,7 +109,7 @@ In particular every atom of $\mu_T$ belongs to $\spec(a_0)$.
 \end{proposition}
 \begin{proof}
 Put $T_0:=\sum_j a_j\otimes s_j$, and let $u_0$ be the logarithmic potential of $\mu_{T_0}$.
-Applying Theorem~\ref{thm:main} to $T_0-re^{i\theta}1_m$ and using the real-linearity of $\mathcal T_b^{-1}$, we obtain
+Applying Theorem~\ref{thm:single-matrix} to $T_0-re^{i\theta}1_m$ and using the real-linearity of $\mathcal T_b^{-1}$, we obtain
 \begin{equation}\label{eq:brown-ray-monotonicity}
  u_0(re^{i\theta})=\frac1{2m}\inf_{b>0}
  \{A(b)+r^2q_{-e^{i\theta}1_m}(b)\},\qquad
@@ -198,7 +198,7 @@ Its only possibly nonzero cumulants are therefore
 By \cite[Theorem 2.9(b)]{DG24}, $T$ is $M_m(\C)$-valued $R$-diagonal.
 Since all cumulants of order greater than two vanish, \cite[Definition 2.10]{DG24} identifies $T$ as an $M_m(\C)$-valued circular element.
 These cumulants are unchanged when $T$ is replaced by $e^{i\theta}T$, so its $M_m(\C)$-valued $*$-distribution is rotation invariant.
-We now apply Theorem~\ref{thm:main} to $T-z1_m$ to prove Proposition~\ref{prop:brown-radial} and the following formulas for the logarithmic potential and density of $\mu_T$.
+We now apply Theorem~\ref{thm:single-matrix} to $T-z1_m$ to prove Proposition~\ref{prop:brown-radial} and the following formulas for the logarithmic potential and density of $\mu_T$.
 
 % Proof input: fixed radial deduction Yin_C_F0170_v2.
 \begin{proposition}[Radial density and minimizers]\label{prop:brown-radial-details}
@@ -271,7 +271,7 @@ For a fixed positive $s$, bound their derivatives between their left and right s
 First send $\varepsilon$ to zero, then send the secant increment to zero.
 Since $f$ is differentiable, $f_\varepsilon'(s)\rightarrow f'(s)$, proving \eqref{eq:brown-radial-optimizer}.
 
-For the spectrum, Corollary~\ref{cor:brown-contour-mass} below (whose proof uses only Theorem~\ref{thm:main} and is independent of this subsection) gives \eqref{eq:brown-affine-circular-spectrum} for arbitrary $a_0$ when $\rho=0$.
+For the spectrum, Corollary~\ref{cor:brown-contour-mass} below (whose proof uses only Theorem~\ref{thm:single-matrix} and is independent of this subsection) gives \eqref{eq:brown-affine-circular-spectrum} for arbitrary $a_0$ when $\rho=0$.
 Specializing \eqref{eq:brown-affine-circular-spectrum} to $a_0=0$, where $\spec(a_0)=\{0\}$ and $a_z^{-1}\eta(x)a_z^{-*}=|z|^{-2}\eta(x)$ for $z\ne0$, immediately yields \eqref{eq:brown-spectral-disk}.
 Finally Corollary~\ref{cor:brown-capacity} removes the origin atom when capacity is positive.
 \end{proof}
@@ -313,7 +313,7 @@ The unique minimizer is
 The strict spectral-radius condition is equivalent to the existence of a positive matrix $b$ with $b-\Psi_g(b)>0$.
 \end{proposition}
 \begin{proof}
-If $z\notin\spec(T)$, Theorem~\ref{thm:main} gives an attained minimum.
+If $z\notin\spec(T)$, Theorem~\ref{thm:single-matrix} gives an attained minimum.
 The identities \eqref{eq:boundary-identities} then give \eqref{eq:brown-stable-resolvent} with $g=Y^*$ and $b-g\eta(b)g^*=gg^*>0$.
 The positive-map estimate of Section~\ref{subsec:gap-tools} therefore gives $r(\Psi_g)<1$.
 
@@ -328,7 +328,7 @@ We have
 so $Y=\mathcal T_b^{-1}(a_z)$.
 Also $H_b^{-1}-Yb^{-1}Y^*=0$ and $Y^*H_bY=b$.
 These two identities give \eqref{eq:unregularized-critical}.
-Theorem~\ref{thm:main} therefore gives $z\notin\spec(T)$, $g=E_m(S_z^{-1})$ and $b=b_z$.
+Theorem~\ref{thm:single-matrix} therefore gives $z\notin\spec(T)$, $g=E_m(S_z^{-1})$ and $b=b_z$.
 It also proves uniqueness.
 
 The implication from $b-\Psi_g(b)>0$ to $r(\Psi_g)<1$ has already been proved.

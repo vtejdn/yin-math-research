@@ -1,6 +1,6 @@
-\section{Proof of the general formula and attainment}\label{sec:main-proof}
+\section{Proof of the single-matrix reduction and attainment}\label{sec:main-proof}
 
-We retain the notation of Theorem~\ref{thm:main} and the block covariance in \eqref{eq:full-covariance}.
+We retain the notation of Theorem~\ref{thm:single-matrix} and the block covariance in \eqref{eq:full-covariance}.
 All traces in this section are unnormalized.
 Adjoints of maps are taken for the Hilbert--Schmidt inner product unless stated otherwise.
 
@@ -208,7 +208,7 @@ The right-hand side is at least $\alpha$.
 For each fixed $b>0$ it is at most $\mathcal V(b)+\varepsilon^2\Tr_m b$, so its upper limit as $\varepsilon\downarrow0$ is at most $\mathcal V(b)$.
 Taking the infimum over fixed trials proves convergence to $\alpha$, also when $\alpha=-\infty$.
 Since the left-hand side decreases to $2m\log\Delta(S)$, we obtain $2m\log\Delta(S)=\inf_{b>0}\mathcal V(b)$.
-Exponentiating proves \eqref{eq:main-determinant}.
+Exponentiating proves \eqref{eq:single-determinant}.
 
 \subsection{A critical point forces bounded invertibility}
 Suppose now that $b>0$ is a critical point of $\mathcal V$.
@@ -345,12 +345,41 @@ Passing to the limit in \eqref{eq:scaled-minimum} and using continuity of $\math
 Continuity of $\mathcal T_b^{-1}(a_0)$ gives $Z_{b_*}=E_m((S^*)^{-1})$.
 
 Every attained minimum lies in the open positive cone and is a critical point of the smooth real function $\mathcal V$.
-The expression inside the infimum in \eqref{eq:main-determinant} is $\exp((\mathcal V(b)+m)/(2m))$, so it has exactly the same minimizers and critical points as $\mathcal V$.
+The expression inside the infimum in \eqref{eq:single-determinant} is $\exp((\mathcal V(b)+m)/(2m))$, so it has exactly the same minimizers and critical points as $\mathcal V$.
 The preceding subsection has shown that every critical point forces bounded invertibility of $S$ and uniquely satisfies $b=E_m((S^*S)^{-1})$ and $Z_b=E_m((S^*)^{-1})$.
-This proves all equivalences and the uniqueness assertion in Theorem~\ref{thm:main}.
+This proves all equivalences and the uniqueness assertion in Theorem~\ref{thm:single-matrix}, apart from the phase-invariance identity established next.
+
+% Provenance: Yin_C_F0531_v2 (Part 1).
+\subsection{Phase invariance, left-handed duality and chiral asymmetry}
+\label{subsec:chiral-symmetry}
+Write $\mathcal V_S(b)$ and $Z_b(S):=\mathcal T_{b,S}^{-1}(a_0)$ when we wish to emphasize the dependence on $S$.
+For any $\theta\in\R$, replacing $S$ by $e^{i\theta}S$ multiplies each coefficient $a_k$ ($0\le k\le n$) by $e^{i\theta}$, which leaves $\eta(b)$ and $H_b=1_m+\eta(b)$ unchanged and multiplies $\rho$ by $e^{2i\theta}$.
+Hence
+\[
+ H_b\bigl(e^{i\theta}Z_b(S)\bigr)b^{-1}+e^{2i\theta}\rho\bigl((e^{i\theta}Z_b(S))^*\bigr)
+   =e^{i\theta}\bigl(H_bZ_b(S)b^{-1}+\rho(Z_b(S)^*)\bigr)
+   =e^{i\theta}a_0.
+\]
+By uniqueness of the real-linear inverse, $Z_b(e^{i\theta}S)=e^{i\theta}Z_b(S)$, so $(e^{i\theta}a_0)^*Z_b(e^{i\theta}S)=a_0^*Z_b(S)$ and $\mathcal V_{e^{i\theta}S}(b)=\mathcal V_S(b)$ for every $b>0$.
+This completes the proof of Theorem~\ref{thm:single-matrix}.
+
+To obtain the dual left-handed single-matrix formula, set $\widetilde H_p:=1_m+\eta^*(p)$ and $\mathcal T_p^{(L)}(W):=p^{-1}W\widetilde H_p+\rho(W^*)$ for $p>0$ and $W\in M_m(\C)$.
+Taking adjoints gives $(\mathcal T_p^{(L)}(W))^*=\widetilde H_pW^*p^{-1}+\rho^*(W)=\mathcal T_{p,S^*}(W^*)$, so $\mathcal T_p^{(L)}$ is invertible on $M_m(\C)$ with unique solution $\widetilde Z_p:=(\mathcal T_p^{(L)})^{-1}(a_0)=(Z_p(S^*))^*$, and
+\[
+ \mathcal V_S^{(L)}(p)
+   :=\log\det(1_m+\eta^*(p))-\log\det p-m+\operatorname{Re}\Tr_m(a_0^*\widetilde Z_p)
+   =\mathcal V_{S^*}(p).
+\]
+Because $\Delta(S)=\Delta(S^*)$ and $S$ is boundedly invertible if and only if $S^*$ is, Theorem~\ref{thm:single-matrix} applied to $S^*$ yields $\log\Delta(S)=\frac1{2m}\inf_{p>0}\mathcal V_{S^*}(p)$, attained if and only if $S$ is invertible, with unique minimizer $p_*=E_m((SS^*)^{-1})$ and $\widetilde Z_{p_*}=E_m((S^*)^{-1})$.
+
+Decomposing $S=S_1+iS_2$ with selfadjoint pencils $S_1,S_2$ (having coefficients $r_k,t_k\in M_m(\C)_{\rm sa}$ with $a_k=r_k+it_k$) expands $\eta(b)=\sum_j(r_jbr_j+t_jbt_j+i(t_jbr_j-r_jbt_j))$ and $\eta^*(b)=\sum_j(r_jbr_j+t_jbt_j-i(t_jbr_j-r_jbt_j))$.
+Thus the transformation $S_1+iS_2\mapsto S_2+iS_1=iS^*$ preserves $\mathcal V_S$ when $m=1$ (where $\eta=\eta^*$ and $\mathcal V_{S^*}=\mathcal V_S$), giving full $O(2)$ invariance in the scalar case.
+For $m\ge2$, however, swapping $S_1$ and $S_2$ sends $\mathcal V_S$ to $\mathcal V_{S^*}$, which can differ even at $a_0=0$ (for example, $n=1$ and $a_1=E_{12}$ yields $\eta(b)=b_{22}E_{11}$ and $\eta^*(b)=b_{11}E_{22}$).
+More fundamentally, no single-matrix variational formula whose minimizer $b(S)>0$ is unique can be both adjoint-invariant ($b(S^*)=b(S)$) and covariant under independent left and right unitary transformations ($b(u_1Su_2^*)=u_2b(S)u_2^*$ for all $u_1,u_2\in U(m)$): applying both properties to $u_1Su_2^*$ gives $u_1b(S)u_1^*=b(u_2S^*u_1^*)=b((u_1Su_2^*)^*)=b(u_1Su_2^*)=u_2b(S)u_2^*$, forcing $b(S)$ to commute with every $u_1\in U(m)$ and hence to be a scalar multiple of $1_m$.
+This structural obstruction motivates the two-positive-matrix formulation of Theorem~\ref{thm:main}, whose proof is given in Subsection~\ref{subsec:symmetric-main-proof}.
 
 \begin{remark}[Capacity and attainment]\label{rem:capacity-attainment}
-Attainment of homogeneous capacity is related to exact operator scaling \cite[Theorem 4.7]{Gur04}, and is a different question from attainment in Theorem~\ref{thm:main}.
+Attainment of homogeneous capacity is related to exact operator scaling \cite[Theorem 4.7]{Gur04}, and is a different question from attainment in Theorems~\ref{thm:main} and~\ref{thm:single-matrix}.
 For $m=1$, $a_0=0$ and $\eta(b)=b$, the homogeneous quotient $\eta(b)/b$ is identically one, whereas $(1+\eta(b))/b=1+1/b$ reaches its infimum only as $b\rightarrow\infty$.
 The corresponding standard semicircular element is not invertible.
 \end{remark}
