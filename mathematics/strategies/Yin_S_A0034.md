@@ -7,7 +7,7 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Derive omitted-zero determinant lower bounds and complexity bounds on hyperlinear and linearly sofic groups via positive-probability random-matrix microstate anti-concentration and CM-field or Galois-average $S$-unitary microstate bounds (C636, C641, and C658), delegating variational free-product permanence to child route Yin_S_A0042. |
+| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Derive omitted-zero determinant lower bounds and complexity bounds on hyperlinear and linearly sofic groups via positive-probability random-matrix microstate anti-concentration and CM-field or Galois-average $S$-unitary microstate bounds (C636, C641, and C658), while microstate-free variational free-product permanence proceeds in promoted root Yin_S_A0042. |
 | [Yin_T_A0007_v4](../tasks/Yin_T_A0007_v4.md#contract) | Isolate the singular-value tail, algebraic-denominator, and Galois-conjugate proportion conditions separating Lück's integral determinant bound $D(G)$ from complexity-controlled negativity on hyperlinear unitary models. |
 
 ## Route
@@ -15,13 +15,13 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Audit the D99 minor-counting vanishing-proportion Galois threshold $a(c)^2$, focus remaining arithmetic analysis on single-embedding unitary models without conjugate trace averaging, and coordinate free-product permanence through child route Yin_S_A0042. |
+| priority | Audit the D99 minor-counting vanishing-proportion Galois threshold $a(c)^2$ and focus arithmetic analysis on single-embedding unitary models without conjugate trace averaging (with microstate-free free-product permanence promoted to independent root Yin_S_A0042). |
 
 <a id="current-question-and-mechanism"></a>
 <a id="finite-images-and-galois-averages"></a>
 ## Breakthrough Target and Mechanism
 
-This main strategy (coordinating active free-product permanence child [Yin_S_A0042](Yin_S_A0042.md#route)) derives omitted-zero determinant lower bounds on hyperlinear and linearly sofic groups by controlling small singular values of finite-dimensional unitary microstate models.
+This main strategy derives omitted-zero determinant lower bounds on hyperlinear and linearly sofic groups by controlling small singular values of finite-dimensional unitary microstate models (with microstate-free variational free-product permanence separated as independent root [Yin_S_A0042](Yin_S_A0042.md#route)).
 Upper semicontinuity of the omitted-zero logarithm on bounded intervals handles singular inputs directly without auxiliary free products ([C641](../claims/Yin_C_A0641_v1.md#singular-limits)).
 For unitary microstates defined over totally real or CM fields with generator denominator $q$, [C636](../claims/Yin_C_A0636_v1.md#statement) and [C641](../claims/Yin_C_A0641_v1.md#denominators-and-traces) prove $\mathcal P_G(B(G))\ge -r(c^{-1}L(B)\log q+(c^{-1}-1)\log^+\|B\|_{\ell^1})$ whenever a positive fraction $c>0$ of Galois embeddings recovers the regular trace on average (or controls relator rank errors via stable word length), while [C658](../claims/Yin_C_A0658_v1.md#decision-reviewed-finite-unitary) proves that averaging any fixed positive proportion of Galois embeddings across finite unitary images recovers the regular trace only on sofic groups.
 
@@ -36,9 +36,9 @@ Because `C658` rules out fixed positive Galois proportions on nonsofic finite-un
 1. **Audit the vanishing-proportion Galois threshold ([D99](../drafts/Yin_D_A0099.md#how-small-a-proportion-of-galois-embeddings-suffices), [C658](../claims/Yin_C_A0658_v1.md#decision-reviewed-finite-unitary)).**
    Verify the minor-counting and conjugate-clustering threshold $a(c)^2$ across finite-unitary and unbounded-degree number-field models, tracking explicit dependencies on field degree, word length, and denominator.
 2. **Single-embedding microstate anti-concentration without conjugate averaging.**
-   Test whether positive-probability random unitary microstates without simultaneous Galois control admit a polynomial or subexponential small-singular-value tail bound on fixed integral word matrices, coordinating free-product and amalgam permanence tests with child [Yin_S_A0042](Yin_S_A0042.md#route).
+   Test whether positive-probability random unitary microstates without simultaneous Galois control admit a polynomial or subexponential small-singular-value tail bound on fixed integral word matrices, pairing microstate bounds with the free-product and amalgam permanence criteria in [Yin_S_A0042](Yin_S_A0042.md#route).
 
 ## Evidence Pointers
 
 - Positive-probability, CM-field, and Galois-proportion microstate theorems: [C467](../claims/Yin_C_A0467_v1.md#statement), [C635](../claims/Yin_C_A0635_v1.md#canonical-trace-transcendental-divergence-versus-haar-finiteness), [C636](../claims/Yin_C_A0636_v1.md#decision-reviewed-microstate-anticoncentration-and-cm-bounds), [C641](../claims/Yin_C_A0641_v1.md#denominators-and-traces) ([R592](../audits/reviews/Yin_R_A0592_v1.md#finding)), [C642](../claims/Yin_C_A0642_v1.md#two-torsion-free-groups) ([R593](../audits/reviews/Yin_R_A0593_v1.md#finding)), [C658](../claims/Yin_C_A0658_v1.md#decision-reviewed-finite-unitary) ([R609](../audits/reviews/Yin_R_A0609_v1.md#finding)), and [D99](../drafts/Yin_D_A0099.md#how-small-a-proportion-of-galois-embeddings-suffices).
-- Free-product variational reductions delegated to [Yin_S_A0042](Yin_S_A0042.md#route): [C691](../claims/Yin_C_A0691_v1.md#decision-reviewed-free-sum-formula), [C693](../claims/Yin_C_A0693_v1.md#decision-reviewed-free-products), [C695](../claims/Yin_C_A0695_v1.md#statement), and [CF26-U001](../audits/literature/CF26/Yin_U001.md#cf26-u001).
+- Free-product variational reductions separated to independent root [Yin_S_A0042](Yin_S_A0042.md#route): [C691](../claims/Yin_C_A0691_v1.md#decision-reviewed-free-sum-formula), [C693](../claims/Yin_C_A0693_v1.md#decision-reviewed-free-products), [C695](../claims/Yin_C_A0695_v1.md#statement), and [CF26-U001](../audits/literature/CF26/Yin_U001.md#cf26-u001).

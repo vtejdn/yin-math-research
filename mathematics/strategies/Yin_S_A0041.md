@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Decide the C751 single-projection-graph and single-shear height inequality on the dyadic hyperlinear nonsofic group $P$ and its three-generator subgroup $P_1$ (with abelian-lattice child Yin_S_A0045 paused) by testing subspaces coupling both dilation coordinates beyond finite prime precisions. |
+| priority | Sole executing route for the C751 single-projection-graph and single-shear submodular height inequality (D101, D109, and D111) on the dyadic hyperlinear nonsofic group $P$ and its three-generator subgroup $P_1$ (with abelian-lattice child Yin_S_A0045 paused, while BJ26 odd-prime central-cover tests proceed in Yin_S_A0022). |
 
 ## Feedback and lineage
 

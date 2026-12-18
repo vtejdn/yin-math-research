@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Coordinate post-counterexample converse analysis for A0008 v2 Branch 2 (with child Yin_S_A0046 and grandchild Yin_S_A0048) after C753-C755 refuted $\mathrm{SF}_+^\infty\Longrightarrow D, \mathrm{EF}^\infty$; test $\mathrm{EF}^\infty(G)\stackrel{?}{\Longrightarrow}D^\infty(G)$ and positive-cone projective-class normalization beyond C757 and C758. |
+| priority | Coordinate post-counterexample converse analysis for A0008 v2 Branch 2 (with extension child Yin_S_A0046 completed after C753-C755 refuted $\mathrm{SF}_+^\infty\Longrightarrow D, \mathrm{EF}^\infty$, and un-enlarged base-group evaluation tests proceeding in promoted root Yin_S_A0048); test $\mathrm{EF}^\infty(G)\stackrel{?}{\Longrightarrow}D^\infty(G)$ and positive-cone projective-class normalization beyond C757 and C758. |
 
 ## Feedback and lineage
 
@@ -27,7 +27,7 @@ author: Yin
 <a id="the-remaining-test-on-finite-subgroups"></a>
 ## Breakthrough Target and Mechanism
 
-This main strategy (coordinating active extension child [Yin_S_A0046](Yin_S_A0046.md#route) and grandchild [Yin_S_A0048](Yin_S_A0048.md#route)) governs Branch 2 of [Yin_T_A0008_v2](../tasks/Yin_T_A0008_v2.md#completion-criteria): characterizing what positive-characteristic and $p$-adic evaluation invariants force $D^\infty(G)$.
+This main strategy (whose extension child [Yin_S_A0046](Yin_S_A0046.md#route) completed the $\mathrm{SF}_+^\infty$ separation and handed off un-enlarged base-group tests to promoted root [Yin_S_A0048](Yin_S_A0048.md#route)) governs Branch 2 of [Yin_T_A0008_v2](../tasks/Yin_T_A0008_v2.md#completion-criteria): characterizing what positive-characteristic and $p$-adic evaluation invariants force $D^\infty(G)$.
 Under $\mathrm{SF}_+^\infty(G)$, tensor-power block conditioning and diagonal shifts extend projective states to multiplicative Sylvester matrix ranks across all powers $\overline{\mathbb F}_p[G^n]$ ([C650](../claims/Yin_C_A0650_v1.md#decision-reviewed-tensor-ranks), [C651](../claims/Yin_C_A0651_v1.md#decision-reviewed-common-quotient), [C662](../claims/Yin_C_A0662_v1.md#decision-reviewed-single-ring)), exclude $\mathrm{SF}_+^\infty$ on connected affine incidence groups where strict deficits survive every nontrivial image ([C652](../claims/Yin_C_A0652_v1.md#decision-reviewed-split-inclusions)–[C654](../claims/Yin_C_A0654_v1.md#decision-reviewed-enlargement)), transfer $\mathrm{SF}_+^\infty$ across site-deletion permutation actions and single all-power test overgroups ([C701](../claims/Yin_C_A0701_v1.md#decision-reviewed-finite-sets-of-sites), [C744 v2](../claims/Yin_C_A0744_v2.md#decision-reviewed-power-tests)), and reduce full finite-subgroup and coset rank normalization to Sylow $p$-subgroup averaging tests $r_1(\sum_{g\in U}g)=1/|U|$ ([C661](../claims/Yin_C_A0661_v1.md#decision-reviewed-sylow-norm), [C704](../claims/Yin_C_A0704_v1.md#hypotheses-giving-the-comparisons)) and integral-lift domination $\operatorname{rk}_G(I+pB)=k$ ([C738](../claims/Yin_C_A0738_v1.md#decision-reviewed-modular-inverses), [C742](../claims/Yin_C_A0742_v1.md#decision-reviewed-walk-weights)).
 
 ## Central Obstruction and Key Open Points

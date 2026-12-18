@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Restrict fixed-expression rare-character and interval-ratio searches beyond fixed-right-factor cyclic sums (C764), semidirect products $C_p^2\rtimes\Gamma$ or block-Følner auxiliary systems (D114), and polylogarithmic-cycle adaptive bit-clock queries (D145) to non-solvable centralizer embeddings with nonamenable auxiliary intersections. |
+| priority | Single-step stop-gated probe on non-solvable centralizer embeddings with nonamenable auxiliary intersections beyond C764, D114, and D145; pause immediately if $(k/p)\log p=O(1)$ persists so A0006 v2 concentrates on Yin_S_A0049, Yin_S_A0035, and Yin_S_A0025. |
 
 ## Feedback and lineage
 
@@ -42,8 +42,8 @@ Furthermore, any `C672` detector forces $A\le[G,G]$ and expansion on all small s
 
 1. **Non-solvable centralizer embeddings for `C672`.**
    Test whether a non-split central or commutator embedding $C_p^2\le[G,G]$ with non-solvable centralizer quotient and nonamenable auxiliary block intersections ($\ge c\sqrt D$ overlap in [D114](../drafts/Yin_D_A0114.md#exact-graphs-on-all-the-prime-power-groups)) can concentrate a coordinate image onto $k$ character-ratio slopes with $(k/p)\log p\rightarrow\infty$.
-2. **Torsion-free nonamenable coordinate-image concentration.**
-   Either construct a nonamenable marked-limit coordinate image overcoming `C764` and `D145` to produce a nonzero Fourier pairing in `C694`, or prove an upper bound on dense meet concentration `(k/p)\log p=O(1)` across arbitrary coordinate images and pause this route.
+2. **Torsion-free nonamenable coordinate-image concentration and immediate stop gate.**
+   Either construct a nonamenable marked-limit coordinate image overcoming `C764` and `D145` to produce a nonzero Fourier pairing in `C694`, or pause this route immediately upon confirming `(k/p)\log p=O(1)` on the non-solvable centralizer test so `A0006 v2` effort concentrates on [Yin_S_A0049](Yin_S_A0049.md#route), [Yin_S_A0035](Yin_S_A0035.md#route), and [Yin_S_A0025](Yin_S_A0025.md#route).
 
 ## Evidence Pointers
 

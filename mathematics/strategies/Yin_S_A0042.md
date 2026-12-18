@@ -15,9 +15,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| parent | [Random-matrix microstate anti-concentration, CM-field S-unitary bounds, and variational free-product permanence](Yin_S_A0034.md#route) |
 | disposition | active |
-| priority | Decide whether $D(G)$ implies $D(G*\mathbb Z)$ by testing whether every $D$-positive group admits a subspace height capturing the binary-entropy term $\frac{n}{2}H(\rho)$ of C692 beyond the proved scalar lattice minimum $\rho\log\det B$ of C731, and test undetected-edge doubles (D115). |
+| priority | Independent root route (promoted from Yin_S_A0034) deciding whether $D(G)$ implies $D(G*\mathbb Z)$ across A0006–A0008 by testing whether every $D$-positive group admits a subspace height capturing the binary-entropy term $\frac{n}{2}H(\rho)$ of C692 beyond the proved scalar lattice minimum $\rho\log\det B$ of C731, and testing undetected-edge doubles (D115). |
 
 ## Feedback and lineage
 
@@ -29,7 +28,7 @@ author: Yin
 
 ## Breakthrough Target and Mechanism
 
-This substrategy of [Yin_S_A0034](Yin_S_A0034.md#route) decides free-product permanence of Lück's integral determinant bound: for nontrivial $G_1,G_2$, variational regularization of free sums ([C691](../claims/Yin_C_A0691_v1.md#decision-reviewed-free-sum-formula), [C693](../claims/Yin_C_A0693_v1.md#decision-reviewed-free-products)) proves $D(G_1*G_2)\Longleftrightarrow D(G_1*\mathbb Z)\wedge D(G_2*\mathbb Z)$, where $D(G*\mathbb Z)$ holds if and only if $G$ admits a [C676](../claims/Yin_C_A0676_v1.md#statement) height $h$ satisfying $2h(P)+\operatorname{tr}_P\log(PBP|_P)\ge\rho\log\det B+\frac{n}{2}H(\rho)$ ($\rho=\operatorname{tr}(P)/n$) for all real positive definite $B\in M_n(\mathbb R)_+$ and admissible projections $P$ ([C692](../claims/Yin_C_A0692_v1.md#decision-reviewed-entropy-bound)).
+This main strategy (promoted from [Yin_S_A0034](Yin_S_A0034.md#route) as a microstate-free root route serving `A0006`–`A0008`) decides free-product permanence of Lück's integral determinant bound: for nontrivial $G_1,G_2$, variational regularization of free sums ([C691](../claims/Yin_C_A0691_v1.md#decision-reviewed-free-sum-formula), [C693](../claims/Yin_C_A0693_v1.md#decision-reviewed-free-products)) proves $D(G_1*G_2)\Longleftrightarrow D(G_1*\mathbb Z)\wedge D(G_2*\mathbb Z)$, where $D(G*\mathbb Z)$ holds if and only if $G$ admits a [C676](../claims/Yin_C_A0676_v1.md#statement) height $h$ satisfying $2h(P)+\operatorname{tr}_P\log(PBP|_P)\ge\rho\log\det B+\frac{n}{2}H(\rho)$ ($\rho=\operatorname{tr}(P)/n$) for all real positive definite $B\in M_n(\mathbb R)_+$ and admissible projections $P$ ([C692](../claims/Yin_C_A0692_v1.md#decision-reviewed-entropy-bound)).
 Under single-group $D(G)$, [C731](../claims/Yin_C_A0731_v1.md#the-loss-in-the-entropy-test) already proves the scalar lattice minimum $\rho\log\det B$ simultaneously for all sizes and metrics $B$, [C736](../claims/Yin_C_A0736_v1.md#decision-reviewed-path-bound) bounds any possible per-rank deficit on $r$-factor stacks by $\frac{r-1}{2}\log\frac{r}{r-1}$ (yielding linear $-Ck$ bounds on fixed path lists independently of integer coefficient magnitudes), and [C695](../claims/Yin_C_A0695_v1.md#decision-reviewed-amenable-edges) transfers $D(-\,*\mathbb Z)$ across graphs of groups whose amenable edges inject into each vertex's maximal sofic quotient.
 
 ## Central Obstruction and Key Open Points

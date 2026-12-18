@@ -13,14 +13,19 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| parent | [Lower logarithmic tails from rational eigenspaces and random lamp fields](Yin_S_A0023.md#route) |
 | disposition | completed |
-| priority | Completed; Lück's integral determinant bound $\mathcal P_G(A)\ge 0$ proved unconditionally across all bi-ordered and virtually bi-orderable groups via C551. |
+| priority | Completed independent root route; Lück's integral determinant bound $\mathcal P_G(A)\ge 0$ proved unconditionally across all bi-ordered and virtually bi-orderable groups via C551. |
+
+## Feedback and lineage
+
+| Relation | Source | Scope |
+| --- | --- | --- |
+| predecessor | [Yin_S_A0023](Yin_S_A0023.md#route) | Separated from paused predecessor Yin_S_A0023 as an independent completed root route after C551 established Lück's integral determinant bound across all virtually bi-orderable groups. |
 
 <a id="mechanism"></a>
 ## Breakthrough Target and Mechanism
 
-This completed substrategy of [Yin_S_A0023](Yin_S_A0023.md#route) bounds the omitted-zero Fuglede--Kadison determinant $\exp\mathcal P_G(A)$ of any integral matrix over a bi-ordered group from below by the absolute value of its integer leading Dieudonné determinant coefficient ([C517](../claims/Yin_C_A0517_v1.md#decision-reviewed-ordered-reduction), [C521](../claims/Yin_C_A0521_v1.md#decision-reviewed-ordered-tables)).
+This completed root strategy (separated from paused predecessor [Yin_S_A0023](Yin_S_A0023.md#route)) bounds the omitted-zero Fuglede--Kadison determinant $\exp\mathcal P_G(A)$ of any integral matrix over a bi-ordered group from below by the absolute value of its integer leading Dieudonné determinant coefficient ([C517](../claims/Yin_C_A0517_v1.md#decision-reviewed-ordered-reduction), [C521](../claims/Yin_C_A0521_v1.md#decision-reviewed-ordered-tables)).
 Isolating the finitely many convex jumps contributing to pivots of a fixed matrix ([C525](../claims/Yin_C_A0525_v1.md#decision-reviewed-convex-orbits)) and tracking simple module constituents along increasing cyclic degree approximations in right Noetherian localizations across infinitely generated or divisible degree quotients ([C528](../claims/Yin_C_A0528_v1.md#decision-reviewed-abelian-divisors), [C549](../claims/Yin_C_A0549_v1.md#decision-reviewed-cyclic-counts), [C550](../claims/Yin_C_A0550_v1.md#decision-reviewed-degree-factors)) proves $\mathcal P_G(A)\ge 0$ on every virtually bi-orderable group ([C551](../claims/Yin_C_A0551_v1.md#decision-reviewed-all-biorders)).
 
 ## Central Obstruction and Key Open Points

@@ -46,7 +46,7 @@ This substrategy discharges the axiomatic consistency baseline `(A1)`–`(A6)` o
 1. **Prove injective-endomorphism ascending-HNN functoriality for `(A6)` and complete the symmetric \(\mathrm{BS}(1,2)\) / \(G_{\mathrm{sc}}\) derivation:**
    Extend the Toeplitz natural-extension rank formula of [C814](../claims/Yin_C_A0814_v1.md#a-laurent-series-realization) to injective endomorphisms \(\alpha:\mathcal B\hookrightarrow\mathcal B\) cut out by bordered relation pencils (starting with \(\rho(L_{\mathrm{BS}}^{(4)}(b,t))=3\)), and combine with amalgamated tree compatibility over \(\langle b\rangle\le V\) to place \(\operatorname{rk}_{\tau_G}\) uniquely in \(\mathfrak X_{\mathrm{Zar}}(\mathbb CG)\) with \(\mathcal U_{\operatorname{rk}_{\tau_G}}(\mathbb CG)=D_{\mathbb C}(G)=R_{\mathbb C}(G)\) on \(\mathrm{BS}(1,2)\) and \(G_{\mathrm{sc}}\).
 2. **Decision rule:**
-   Once the ascending-HNN `(A6)` verification and symmetric \(\mathrm{BS}(1,2)/G_{\mathrm{sc}}\) proof are complete, register the foundational axiomatic Claim under `Yin_T_A0009_v1`, update the [flexible milestones](../tasks/Yin_T_A0009_v1.md#flexible-milestones), and shift primary execution to [Yin_S_A0052](Yin_S_A0052.md#route) and [Yin_S_A0053](Yin_S_A0053.md#route).
+   Once the ascending-HNN `(A6)` verification and symmetric \(\mathrm{BS}(1,2)/G_{\mathrm{sc}}\) proof are complete, register the foundational axiomatic Claim under `Yin_T_A0009_v1`, update the [flexible milestones](../tasks/Yin_T_A0009_v1.md#flexible-milestones), and shift primary execution to [Yin_S_A0052](Yin_S_A0052.md#route) and [Yin_S_A0053](Yin_S_A0053.md#route) (feeding the explicit Higman–Chiodo benign-edge HNN steps of $U\hookrightarrow V_*$ staged in [Yin_S_A0014](Yin_S_A0014.md#route)).
 
 ## Evidence Pointers
 

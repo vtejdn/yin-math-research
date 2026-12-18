@@ -14,14 +14,14 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | Paused (sole child Yin_S_A0026 completed via C551); random-exponent truncations lock at positive rank distance (C507) and C611 blocks permutational-quotient realization of locally-finite lamp cascades (C596). |
+| priority | Paused (with bi-ordered leading-coefficient route Yin_S_A0026 separated as a completed root via C551); random-exponent truncations lock at positive rank distance (C507) and C611 blocks permutational-quotient realization of locally-finite lamp cascades (C596). |
 
 <a id="current-question-and-mechanism"></a>
 <a id="locally-indicable-groups"></a>
 <a id="fixed-powers-and-finite-sections"></a>
 ## Breakthrough Target and Mechanism
 
-This paused main strategy (whose sole child [Yin_S_A0026](Yin_S_A0026.md#route) is `completed` via [C551](../claims/Yin_C_A0551_v1.md#decision-reviewed-all-biorders), proving $\mathcal P_G(A)\ge 0$ on all virtually bi-orderable groups) tests whether a single integral matrix can diverge to $\mathcal P_G(A)=-\infty$ or achieve unbounded fixed-budget loss by combining modular small-eigenvalue blocks across random lamp shifts, cyclic height truncations, or lower-triangular power sections ([C563](../claims/Yin_C_A0563_v1.md#decision-reviewed-sampling-sections), [C565](../claims/Yin_C_A0565_v1.md#decision-reviewed-exponential-sections), [C574](../claims/Yin_C_A0574_v1.md#decision-reviewed-variational-fourier)).
+This paused main strategy (from which completed root [Yin_S_A0026](Yin_S_A0026.md#route) separated after [C551](../claims/Yin_C_A0551_v1.md#decision-reviewed-all-biorders) proved $\mathcal P_G(A)\ge 0$ on all virtually bi-orderable groups) tests whether a single integral matrix can diverge to $\mathcal P_G(A)=-\infty$ or achieve unbounded fixed-budget loss by combining modular small-eigenvalue blocks across random lamp shifts, cyclic height truncations, or lower-triangular power sections ([C563](../claims/Yin_C_A0563_v1.md#decision-reviewed-sampling-sections), [C565](../claims/Yin_C_A0565_v1.md#decision-reviewed-exponential-sections), [C574](../claims/Yin_C_A0574_v1.md#decision-reviewed-variational-fourier)).
 On the positive side, it establishes determinant-class transfer across finite-denominator cyclic and locally indicable extensions ([C509](../claims/Yin_C_A0509_v1.md#decision-reviewed-cyclic-logarithm), [C513](../claims/Yin_C_A0513_v1.md#decision-reviewed-indicable-logarithms), [C514](../claims/Yin_C_A0514_v1.md#decision-reviewed-uniform-indicable)) as well as conditional lamp-rate, quotient-matching, stationary-section, and Shannon mask-entropy bounds ([C508](../claims/Yin_C_A0508_v1.md#decision-reviewed-conditional-lamp-rates), [C512](../claims/Yin_C_A0512_v1.md#decision-reviewed-matching-bounds), [C519](../claims/Yin_C_A0519_v1.md#decision-reviewed-stationary-sections), [C520](../claims/Yin_C_A0520_v1.md#decision-reviewed-projection-loss), [C542](../claims/Yin_C_A0542_v1.md#decision-reviewed-mask-entropy)).
 
 <a id="successive-projections-in-a-fixed-group-trace"></a>
@@ -33,7 +33,7 @@ Every tested random-lamp and projection-cascade divergence mechanism hits a prov
 
 ## Next Discriminating Step and Decision Conditions
 
-Keep this route paused while active `A0006 v2` work proceeds in [Yin_S_A0024](Yin_S_A0024.md#route), [Yin_S_A0025](Yin_S_A0025.md#route), [Yin_S_A0035](Yin_S_A0035.md#route), [Yin_S_A0039](Yin_S_A0039.md#route), and [Yin_S_A0049](Yin_S_A0049.md#route).
+Keep this route paused while active `A0006 v2` work concentrates in [Yin_S_A0024](Yin_S_A0024.md#route), [Yin_S_A0025](Yin_S_A0025.md#route), [Yin_S_A0035](Yin_S_A0035.md#route), and [Yin_S_A0049](Yin_S_A0049.md#route).
 Reopen only if a non-permutational overgroup realization bypasses the [C611](../claims/Yin_C_A0611_v1.md#decision-reviewed-lamp-rank-changes) rank-change obstruction to produce superlinear section loss in [C563](../claims/Yin_C_A0563_v1.md#decision-reviewed-sampling-sections), or if an operator-valued anti-concentration bound proves linear section loss on growing-width truncations $Y_n=B_n\pi_{\ker D_n}$.
 
 ## Evidence Pointers

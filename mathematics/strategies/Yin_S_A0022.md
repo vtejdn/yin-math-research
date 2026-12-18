@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Pair with Yin_S_A0041 on finite-cover and congruence-kernel height tests (D101, D109, and D111) for the C751 single-projection-graph criterion on the dyadic hyperlinear nonsofic group $P$ (C467) and BJ26 odd-prime central extensions (C685), with coloring-transfer child Yin_S_A0043 paused. |
+| priority | Focus on archimedean finite-$\ell$-cover losses and cocycle lifting on BJ26 odd-prime $(1,3,3,1)$-block and rational Jacobi central extensions (C685) and C467 finite-cover HNN doubles, delegating C751 submodular subspace-height inequality tests (D101, D109, and D111) on $P=\Gamma\rtimes F_2$ to Yin_S_A0041 (with coloring-transfer child Yin_S_A0043 paused). |
 
 ## Feedback and lineage
 
@@ -41,12 +41,10 @@ Conversely, the $F_2$-invariant modular ranks of `C681` and `C685` control only 
 <a id="next-discriminating-steps-and-decision-conditions"></a>
 ## Next Discriminating Step and Decision Conditions
 
-1. **Evaluate $\sup_{\Delta h=h}(h(YX)-h(X))$ on two-coordinate projection graphs ([C751](../claims/Yin_C_A0751_v1.md#decision-reviewed-projection-graphs), [Yin_S_A0041](Yin_S_A0041.md#route)).**
-   Test rational-closure projection graphs $X$ coupling both dilation coordinates of $\Gamma$ in $P$ and its three-generator pairwise-sofic subgroup $P_1$ against discrete Shannon/rational-subspace heights ([D101](../drafts/Yin_D_A0101.md#a-bounded-comparison-at-each-edge)), central-cover oscillation criteria ([D109](../drafts/Yin_D_A0109.md#a-necessary-oscillation-on-central-covers)), and summed congruence-kernel masses ([D111](../drafts/Yin_D_A0111.md#a-determinant-criterion-using-just-congruence-kernels)).
-2. **Test archimedean cover losses on odd-prime `BJ26` extensions ([C685](../claims/Yin_C_A0685_v1.md#decision-reviewed-weighted-covers)).**
-   Compare integral row-space heights on matrices invertible modulo $\ell$ across intermediate finite $\ell$-covers of `BJ26` $(1,3,3,1)$-block quotients to test whether they separate $\mathrm{EF}_\ell^\infty$ from $D(G)$.
-3. **Decision gates.**
-   A verified strict gap $\sup_{\Delta h=h}(h(YX)-h(X))<0$ refutes `hyperlinear => D(G)` (`A0007 v4`) and separates $\mathrm{EF}_2^\infty$ from $D(P)$ (`A0008 v2`), whereas one simultaneously $(\Delta,Y)$-invariant archimedean height on $\Gamma$ proves $D(P)$ via `C679`.
+1. **Test archimedean cover losses on odd-prime `BJ26` extensions ([C685](../claims/Yin_C_A0685_v1.md#decision-reviewed-weighted-covers)) and `C467` finite-cover doubles.**
+   Compare integral row-space losses on matrices invertible modulo $\ell$ across intermediate finite $\ell$-covers of `BJ26` $(1,3,3,1)$-block and rational Jacobi quotients to test whether they separate $\mathrm{EF}_\ell^\infty$ from $D(G)$, while delegating the `C751` two-coordinate submodular projection-graph height evaluation $\sup_{\Delta h=h}(h(YX)-h(X))$ (`D101`, `D109`, `D111`) on $P$ and $P_1$ directly to [Yin_S_A0041](Yin_S_A0041.md#route) to avoid duplicate execution.
+2. **Decision gates.**
+   A verified negative determinant across `BJ26` $\ell$-covers (or a strict shear gap $\sup_{\Delta h=h}(h(YX)-h(X))<0$ returned from `Yin_S_A0041`) refutes `hyperlinear => D(G)` (`A0007 v4`) and separates $\mathrm{EF}^\infty$ from $D(G)$ (`A0008 v2`), whereas uniform finite-cover archimedean control combined with a $(\Delta,Y)$-invariant height proves $D(P)$ via `C679`.
 
 ## Evidence Pointers
 

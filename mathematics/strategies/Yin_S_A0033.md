@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Pair with Yin_S_A0048 on first-priority hyperlinear counterexample versus unitary-exclusion tests for A0007 v4; decide whether unbounded-dimension non-exact Hilbert-Schmidt perturbations can realize the C644/C653 finite-line deficit or C759 single-triangle translation-matching defect. |
+| priority | Narrowed strictly to a single discriminating probe of unbounded-dimension non-exact Hilbert-Schmidt perturbations on the C653 affine incidence colimit and C759 single-triangle translation-matching criterion (D98 and D149), delegating all free-kernel omitted-word and Property-(T) central-extension tests to root Yin_S_A0048; pause immediately if non-projective errors collapse to exact projective blocks. |
 
 ## Breakthrough Target and Mechanism
 
@@ -36,7 +36,7 @@ What remains undecided in both directions is the regime of **unbounded-dimension
 2. **All-dimension unitary exclusion beyond solvable and exact-projective blocks.**
    Test whether the relator block bounds of [C645](../claims/Yin_C_A0645_v1.md#statement) and transported-projection rank inequalities of [C760](../claims/Yin_C_A0760_v1.md#a-necessary-estimate-on-the-actual-finite-quotients) (coordinated with [Yin_S_A0048](Yin_S_A0048.md#route)) force line collapse across arbitrary normalized Hilbert--Schmidt approximations.
 3. **Decision gates.**
-   Any nontrivial hyperlinear image of `C648`/`C653` or single translation-matching defect in `C759` settles `A0007 v4` (`hyperlinear => D(G)`) negatively; an all-dimension unitary collapse proof redirects counterexample searches to central extensions ([Yin_S_A0022](Yin_S_A0022.md#route)) and free-kernel triangle complexes ([Yin_S_A0048](Yin_S_A0048.md#route)).
+   Any nontrivial hyperlinear image of `C648`/`C653` or single translation-matching defect in `C759` settles `A0007 v4` (`hyperlinear => D(G)`) negatively; if this single non-exact Hilbert--Schmidt probe forces line/matching collapse (`D98`), pause this finite-line route immediately and concentrate all remaining counterexample and unitary-collapse work in [Yin_S_A0022](Yin_S_A0022.md#route) and root [Yin_S_A0048](Yin_S_A0048.md#route).
 
 ## Evidence Pointers
 
