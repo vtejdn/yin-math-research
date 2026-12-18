@@ -54,8 +54,6 @@ Substituting $Y^*HY=b$ (equivalently $HYb^{-1}=Y^{-*}$, where $Y^{-*}:=(Y^*)^{-1
 
 \subsection{Explicit bounded inverse on the full Fock space}
 We now deduce from \eqref{eq:boundary-identities} that $S$ is boundedly invertible in $M_m(\M)$ and that $Y=E_m((S^*)^{-1})$ and $b=E_m((S^*S)^{-1})$.
-When $n=0$, $\eta=\rho=0$, so \eqref{eq:boundary-identities} reduces to $a_0=Y^{-*}$ and $b=Y^*Y$; this already implies that $S=a_0$ is invertible with $Y=(a_0^*)^{-1}$ and $b=(a_0^*a_0)^{-1}$.
-Assume henceforth that $n\ge1$.
 
 Set $x_j:=a_jY^*$ ($1\le j\le n$) and define the positive linear map $\Psi(x):=\sum_{j=1}^n x_jxx_j^*$ on $M_m(\C)$, whose Hilbert--Schmidt adjoint is $\Psi^*(x)=\sum_{j=1}^n x_j^*xx_j$.
 Multiplying the second identity of \eqref{eq:boundary-identities} on the right by $Y^*$ gives $a_0Y^*=1_m+\sum_{j=1}^n x_j^2$, while the first gives
@@ -63,7 +61,7 @@ Multiplying the second identity of \eqref{eq:boundary-identities} on the right b
  \Psi(H)=\sum_{j=1}^n a_j(Y^*HY)a_j^*=\eta(b)=H-1_m.
 \]
 Since $1_m\le H\le\|H\|1_m$, setting $\theta:=1-\delta=1-\|H\|^{-1}\in[0,1)$ yields $\Psi(H)=H-1_m\le\theta H$.
-By positivity of $\Psi$ and induction on $k\ge0$ (with $0^0:=1$ when $\theta=0$), we obtain $0\le\Psi^k(H)\le\theta^kH$, and hence
+By positivity of $\Psi$ and induction on $k\ge0$, we obtain $0\le\Psi^k(H)\le\theta^kH$, and hence
 \begin{equation}\label{eq:fock-psi-decay}
  0\le\Psi^k(1_m)\le\Psi^k(H)\le\theta^kH
  \qquad (k\ge0).

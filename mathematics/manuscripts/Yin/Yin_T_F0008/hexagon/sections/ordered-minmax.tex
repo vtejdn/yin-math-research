@@ -13,9 +13,8 @@ For $\sigma>0$ and $a\in\R$, put
  \ell_{a,\sigma}(p,q)
  :=\frac{(a-p)^2-q^2}{2\sigma}
       +\frac12\log(p^2+q^2),
- \qquad p\in\R,\quad q\ge0,
+ \qquad p\in\R,\quad q\ge0.
 \end{equation}
-with $\log0=-\infty$.
 
 \begin{proposition}\label{prop:minmax-scalar}
 For a standard semicircular element $s$,
@@ -93,7 +92,6 @@ Therefore, if all $\sigma_k>0$,
 \end{equation}
 This follows from Proposition~\ref{prop:minmax-scalar}, the block-diagonal determinant rule and separability of the successive extrema.
 When $\sigma_k=0$, replace its summand by the deterministic value $\log|a_k|$ and omit its variables.
-In particular a zero deterministic entry makes the logarithmic determinant $-\infty$.
 
 \subsection{Isotropic covariance and a scalar spectral coordinate}
 
@@ -224,9 +222,8 @@ For $u=u^*$ and $v\ge0$, define
 \begin{equation}\label{eq:minmax-matrix-action}
  \mathcal H_{a_0}(u,v)
  :=\frac12\Tr_m\bigl((a_0-u)K(a_0-u)\bigr)
-  -\frac12\Tr_m(vK(v))+\log|\det(u+iv)|,
+  -\frac12\Tr_m(vK(v))+\log|\det(u+iv)|.
 \end{equation}
-with value $-\infty$ when $u+iv$ is singular.
 For $m=1$ and $\eta=\sigma\id$ with $\sigma>0$, this action satisfies $\mathcal H_{a_0}(u,v)=\ell_{a_0,\sigma}(u,v)$.
 
 \begin{theorem}\label{thm:minmax-matrix}

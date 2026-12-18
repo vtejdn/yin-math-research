@@ -8,7 +8,7 @@ Consider first any selfadjoint affine semicircular pencil
  K:=A+\sum_{j=1}^n B_j\otimes s_j\in M_d(\M),
  \qquad A=A^*,\quad B_j=B_j^*\in M_d(\C),
 \]
-with covariance map $\Theta(b):=\sum_{j=1}^n B_jbB_j$ for $b\in M_d(\C)$ (where $\Theta=0$ when $n=0$).
+with covariance map $\Theta(b):=\sum_{j=1}^n B_jbB_j$ for $b\in M_d(\C)$.
 
 \begin{definition}\label{def:cauchy-transform}
 The matrix-valued Cauchy transform of $K$ is
@@ -25,9 +25,9 @@ where $\operatorname{Im}G:=(G-G^*)/(2i)$ and the inequality denotes negative def
 Indeed, putting $Q_k:=E_d(K^k)$ ($k\ge0$), the semicircular moment recursion reads
 \[
  Q_0=1_d,\qquad Q_k=AQ_{k-1}
-       +\sum_{\substack{r+s=k-2\\r,s\ge0}}\Theta(Q_r)Q_s
+       +\sum_{\substack{r+s=k-2\\r,s\ge0}}\Theta(Q_r)Q_s,
 \]
-(with empty sums equal to $0$), so inserting this recursion into the convergent Neumann series $G(w)=\sum_{k=0}^\infty w^{-k-1}Q_k$ proves \eqref{eq:dyson-general} for $|w|>\|K\|$, and analytic continuation extends it to the entire upper half-plane.
+so inserting this recursion into the convergent Neumann series $G(w)=\sum_{k=0}^\infty w^{-k-1}Q_k$ proves \eqref{eq:dyson-general} for $|w|>\|K\|$, and analytic continuation extends it to the entire upper half-plane.
 
 The negative-imaginary-part condition selects a unique solution at each $w$ with $\operatorname{Im}w>0$.
 Setting $\widetilde W:=iG$ and $\widetilde V:=-i(w1_d-A)$ puts \eqref{eq:dyson-general} into the positive-real-part form $\widetilde V\widetilde W+\Theta(\widetilde W)\widetilde W=1_d$ treated by holomorphic contraction in \cite[Theorem~2.1 and Section~3]{HRFS07}.
@@ -45,7 +45,7 @@ Setting
  L_j:=V_1^{-1/2}G_1B_jV_1^{1/2},\qquad
  R_j:=V_2^{1/2}B_jG_2V_2^{-1/2},
 \]
-this becomes $W=\sum_{j=1}^n L_jWR_j$ (which immediately forces $W=0$ when $n=0$).
+this becomes $W=\sum_{j=1}^n L_jWR_j$.
 By \eqref{eq:imaginary-balance} and $v>0$, we have $\sum_{j=1}^n L_jL_j^*=1_d-vV_1^{-1/2}G_1G_1^*V_1^{-1/2}<1_d$ and $\sum_{j=1}^n R_j^*R_j=1_d-vV_2^{-1/2}G_2^*G_2V_2^{-1/2}<1_d$.
 Writing $\sum_j L_jWR_j$ as a product of a row matrix, a block-diagonal copy of $W$, and a column matrix gives the operator-norm bound
 \[
@@ -118,4 +118,4 @@ Applying \eqref{eq:selfadjoint-potential} to $K=\mathscr H$ at $w=i\varepsilon$ 
  =-\frac1{2m}\log|\det G_\varepsilon|
   +\frac1{4m}\operatorname{Re}\Tr_{2m}(\Theta(G_\varepsilon)G_\varepsilon).
 \end{equation}
-By monotone convergence applied to the spectral measure $\mu_{|S|}$, we have $\log\Delta_\varepsilon(S)\downarrow\log\Delta(S)$ as $\varepsilon\downarrow0$, including when $\log\Delta(S)=-\infty$.
+By monotone convergence applied to the spectral measure $\mu_{|S|}$, we have $\log\Delta_\varepsilon(S)\downarrow\log\Delta(S)$ as $\varepsilon\downarrow0$.

@@ -32,9 +32,8 @@ Applying the Hilbert--Schmidt Cauchy--Schwarz inequality to $D_j^*$ and $D_j$ an
 Summing over $1\le j\le n$ and using $C=\varepsilon^21_m+\eta(c)$ gives
 \begin{equation}\label{eq:quadratic-lower-bound}
  B_{\varepsilon,c}(Y)\ge\varepsilon^2\Tr_m(Y^*Yc^{-1})>0
- \qquad (Y\ne0),
+ \qquad (Y\ne0).
 \end{equation}
-which holds also when $n=0$ since then $\eta=\rho=0$ and $C=\varepsilon^21_m$.
 Hence $\mathcal L_{\varepsilon,c}$ is strictly positive and invertible as a real-linear map on $M_m(\C)$.
 Its unique solution $Y_{\varepsilon,c}:=\mathcal L_{\varepsilon,c}^{-1}(a_0)$ depends smoothly on $c>0$.
 Specializing to $\varepsilon=1$ and $c=b$ establishes the invertibility of $\mathcal T_b$ as a real-linear map on $M_m(\C)$ asserted in Theorem~\ref{thm:determinant}.
@@ -212,9 +211,9 @@ with unique minimizer
 \begin{equation}\label{eq:scaled-optimizer}
  b_\varepsilon:=\varepsilon^{-2}c_\varepsilon=E_m((S^*S+\varepsilon^21_m)^{-1}).
 \end{equation}
-Let $\alpha:=\inf_{b>0}\mathcal V(b)\in[-\infty,\infty)$.
+Let $\alpha:=\inf_{b>0}\mathcal V(b)$.
 For every $\varepsilon>0$, the right-hand side of \eqref{eq:scaled-minimum} is at least $\alpha$ since $\varepsilon^2\Tr_m b>0$.
-On the other hand, for each fixed $b>0$, it is at most $\mathcal V(b)+\varepsilon^2\Tr_m b$, so its upper limit as $\varepsilon\downarrow0$ is at most $\mathcal V(b)$; taking the infimum over $b>0$ shows that the right-hand side of \eqref{eq:scaled-minimum} converges to $\alpha$ as $\varepsilon\downarrow0$, including when $\alpha=-\infty$.
+On the other hand, for each fixed $b>0$, it is at most $\mathcal V(b)+\varepsilon^2\Tr_m b$, so its upper limit as $\varepsilon\downarrow0$ is at most $\mathcal V(b)$; taking the infimum over $b>0$ shows that the right-hand side of \eqref{eq:scaled-minimum} converges to $\alpha$ as $\varepsilon\downarrow0$.
 Since $2m\log\Delta_\varepsilon(S)\downarrow2m\log\Delta(S)$, we conclude that $2m\log\Delta(S)=\inf_{b>0}\mathcal V(b)$, which proves \eqref{eq:main-log-determinant} and, upon exponentiating, \eqref{eq:main-determinant}.
 
 If $S$ has a bounded inverse in $M_m(\M)$, then $S^*S\ge\|S^{-1}\|^{-2}1_m>0$, so norm continuity of inversion gives
@@ -236,9 +235,8 @@ Conversely, for any fixed $c>0$, substituting $b=tc$ and letting $t\rightarrow\i
 \[
  \frac{\det(1_m+\eta(tc))}{\det(tc)}
    =\frac{\det(t^{-1}1_m+\eta(c))}{\det c}
-   \rightarrow\frac{\det\eta(c)}{\det c},
+   \rightarrow\frac{\det\eta(c)}{\det c}.
 \]
-including when $\eta(c)$ is singular (in which case both limits equal $0$).
 Taking the infimum over $c>0$ proves \eqref{eq:capacity-reduction}, and therefore \eqref{eq:main-determinant} directly recovers \eqref{eq:centered-capacity} at its full coefficient scope.
 This completes the proof of Theorem~\ref{thm:determinant}.
 

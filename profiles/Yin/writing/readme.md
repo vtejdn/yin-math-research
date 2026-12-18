@@ -88,6 +88,17 @@ Scope: Yin's mathematical writing.
 State explicitly the necessary hypotheses on which a conclusion depends.
 Mention special cases added to emphasize generality only when the current discussion needs them.
 
+<a id="standard-conventions-and-degenerate-cases"></a>
+## Standard Conventions and Degenerate Cases
+
+Scope: Yin's manuscript writing.
+
+Do not state standard extended-value conventions such as $\log 0=-\infty$, $\exp(-\infty)=0$, $0^0=1$ or the vanishing of an empty sum.
+Do not add remarks that an identity, infimum or limit also holds when its value is $-\infty$, when a determinant or capacity is zero, or when an output is singular, if the standard conventions already give that meaning.
+Do not include or treat separately trivial degenerate parameter cases, such as $n=0$ for a pencil without free variables; state the setting with the nondegenerate range, such as $n\ge1$.
+Keep a degenerate value only where it is the actual subject of a computation, example or counterexample, or where it changes a hypothesis or conclusion.
+This choice concerns manuscripts; research Claims and reviews keep the complete case coverage that their proofs require.
+
 <a id="supplementary-remarks"></a>
 ## Supplementary Remarks
 

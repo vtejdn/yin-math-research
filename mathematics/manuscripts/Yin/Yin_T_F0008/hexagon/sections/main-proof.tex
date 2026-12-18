@@ -195,7 +195,7 @@ Tracing $Q_1B_1+Y_\varepsilon D^*=1_m$ and $Q_2B_2+Y_\varepsilon^*D=1_m$ gives $
    =\mathcal G_\varepsilon(b_{1,\varepsilon},b_{2,\varepsilon}).
 \end{equation}
 
-Put $\alpha:=\inf_{b_1,b_2>0}\mathcal W_S(\Phi(b_1,b_2))\in[-\infty,\infty)$.
+Put $\alpha:=\inf_{b_1,b_2>0}\mathcal W_S(\Phi(b_1,b_2))$.
 For every $\varepsilon>0$, \eqref{eq:symmetric-regularized-minimum} gives $2m\log\Delta_\varepsilon(S)\ge\alpha$, while for each fixed pair $b_1,b_2>0$ it gives $2m\log\Delta_\varepsilon(S)\le\mathcal W_S(\Phi(b_1,b_2))+\frac{\varepsilon^2}{2}\Tr_m(b_1+b_2)$, whose upper limit as $\varepsilon\downarrow0$ is at most $\mathcal W_S(\Phi(b_1,b_2))$.
 Taking the infimum over $b_1,b_2>0$ and using $\log\Delta_\varepsilon(S)\downarrow\log\Delta(S)$ gives $2m\log\Delta(S)=\alpha=\inf_{(c_1,c_2)\in\mathcal D_\eta}\mathcal W_S(c_1,c_2)$, and exponentiating with \eqref{eq:symmetric-det-match} proves \eqref{eq:main-determinant}.
 
@@ -219,7 +219,7 @@ so
  \theta:=\bigl\|\mathcal C_{c_1}^{-1/2}\Psi_Y\mathcal C_{c_1}^{1/2}\bigr\|_{2\to 2}
    =\bigl\|\mathcal C_{c_1}^{-1/2}\eta\mathcal C_{c_2}^{-1/2}\bigr\|_{2\to 2}<1.
 \end{equation}
-With $\Gamma:=\mathcal C_{c_1}^{-1/2}\Psi_Y\mathcal C_{c_1}^{1/2}$, writing $\Psi_Y^k(1_m)=c_1^{1/2}\Gamma^k(c_1^{-1})c_1^{1/2}$ gives $\|\Psi_Y^k(1_m)\|\le\|c_1\|\|c_1^{-1}\|_{\rm HS}\theta^k$ and, by trace duality, $\|(\Psi_Y^*)^k(1_m)\|\le\Tr_m((\Psi_Y^*)^k(1_m))=\Tr_m(\Psi_Y^k(1_m))\le m\|c_1\|\|c_1^{-1}\|_{\rm HS}\theta^k$ for all $k\ge0$ (with $0^0:=1$ when $\theta=0$).
+With $\Gamma:=\mathcal C_{c_1}^{-1/2}\Psi_Y\mathcal C_{c_1}^{1/2}$, writing $\Psi_Y^k(1_m)=c_1^{1/2}\Gamma^k(c_1^{-1})c_1^{1/2}$ gives $\|\Psi_Y^k(1_m)\|\le\|c_1\|\|c_1^{-1}\|_{\rm HS}\theta^k$ and, by trace duality, $\|(\Psi_Y^*)^k(1_m)\|\le\Tr_m((\Psi_Y^*)^k(1_m))=\Tr_m(\Psi_Y^k(1_m))\le m\|c_1\|\|c_1^{-1}\|_{\rm HS}\theta^k$ for all $k\ge0$.
 
 Let $\mathcal N:=W^*(s_1,\ldots,s_n)\subseteq\M$.
 Consider the full Fock space $\mathcal F:=\C\Omega\oplus\bigoplus_{k\ge1}(\C^n)^{\otimes k}$ with orthonormal basis $e_1,\ldots,e_n$ of $\C^n$, vacuum vector $\Omega$, and left creation operators $\ell_j\in\mathcal B(\mathcal F)$ acting by $\ell_j\Omega:=e_j$ and $\ell_j\xi:=e_j\otimes\xi$ on $(\C^n)^{\otimes k}$ ($k\ge1$), so that $\ell_j^*\ell_k=\delta_{jk}I$ and $\ell_j^*\Omega=0$.
