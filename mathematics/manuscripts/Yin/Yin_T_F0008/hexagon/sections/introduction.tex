@@ -11,7 +11,7 @@ A deterministic term changes the question substantially.
 Such terms arise in particular when one studies the determinant of $T-z$ as a function of the parameter $z$.
 
 In this paper we express the Fuglede--Kadison determinant of an affine semicircular pencil with complex matrix coefficients as a symmetric infimum over pairs of positive definite matrices, together with a single-matrix chiral reduction.
-We prove that the infimum is attained exactly when the pencil is invertible, characterize the resulting $m^2$-dimensional minimizer manifold by three equivalent symmetric single-matrix equations, and determine the unique minimizer of the single-matrix reduction.
+We prove that the infimum is attained exactly when the pencil is invertible, characterize the resulting connected $m^2$-dimensional minimizer manifold by three equivalent symmetric single-matrix equations, and deduce the single-matrix reduction and its unique minimizer.
 
 \subsection{Setting and the coefficient maps}
 Let $(\M,\tau)$ be a finite von Neumann algebra with faithful normal tracial state.
@@ -104,10 +104,10 @@ On the unrestricted product cone $\{(b_1,b_2)\in M_m(\C)^2:b_1>0,\ b_2>0\}$, def
 \end{equation}
 For each pair $b_1,b_2>0$, once $\Phi(b_1,b_2)=(c_1,c_2)\in\mathcal D_\eta$ and invertibility of $\mathcal S_{c_1,c_2}$ are established below, we write $h_{c_1,c_2}:=\mathcal S_{c_1,c_2}^{-1}(a_0)$ and $Z_{b_1,b_2}:=h_{c_1,c_2}$.
 
-% Provenance: Yin_C_F0531_v2 (backed by Yin_C_F0126_v2, Yin_C_F0127_v4, Yin_C_F0124_v2, Yin_C_F0182_v2 and Yin_R_F0535_v2).
+% Provenance: Yin_C_F0531_v4 (direct symmetry-first geodesic-convexity proof, independently reviewed in Yin_R_F0535_v4).
 \begin{theorem}\label{thm:main}
 Let $S$ be the pencil in Definition~\ref{def:affine-pencil}, with arbitrary complex coefficient matrices.
-The map $\Phi$ in \eqref{eq:symmetric-phi} is a real-analytic diffeomorphism from $\{(b_1,b_2):b_1>0,\ b_2>0\}$ onto $\mathcal D_\eta$, whose inverse assigns to $(c_1,c_2)\in\mathcal D_\eta$ the unique solution $(b_1,b_2)$ of $c_1b_1c_1-\eta(b_2)=1_m$ and $c_2b_2c_2-\eta^*(b_1)=1_m$.
+The open domain $\mathcal D_\eta$ in \eqref{eq:symmetric-domain} is nonempty, geodesically convex and connected, and the map $\Phi$ in \eqref{eq:symmetric-phi} is a real-analytic diffeomorphism from $\{(b_1,b_2):b_1>0,\ b_2>0\}$ onto $\mathcal D_\eta$, whose inverse assigns to $(c_1,c_2)\in\mathcal D_\eta$ the unique solution $(b_1,b_2)$ of $c_1b_1c_1-\eta(b_2)=1_m$ and $c_2b_2c_2-\eta^*(b_1)=1_m$.
 For every $(c_1,c_2)\in\mathcal D_\eta$, the real-linear map $\mathcal S_{c_1,c_2}$ in \eqref{eq:symmetric-inner-map} is invertible on $M_m(\C)$.
 With $h_{c_1,c_2}:=\mathcal S_{c_1,c_2}^{-1}(a_0)$ and $Z_{b_1,b_2}:=h_{\Phi(b_1,b_2)}$,
 \begin{equation}\label{eq:main-determinant}
@@ -126,7 +126,7 @@ Define the logarithmic objective on $\mathcal D_\eta$ by
  \mathcal W_S(c_1,c_2):=
  \log\det c_1+\log\det c_2-m+\frac12\Tr_m\bigl(a_0^*h_{c_1,c_2}+h_{c_1,c_2}^*a_0\bigr).
 \end{equation}
-Then $\log\Delta(S)=\frac1{2m}\inf_{(c_1,c_2)\in\mathcal D_\eta}\mathcal W_S(c_1,c_2)=\frac1{2m}\inf_{b_1,b_2>0}\mathcal W_S(\Phi(b_1,b_2))$, and for every $\theta\in\R$ and $u_1,u_2\in U(m)$,
+Then $\mathcal W_S$ is geodesically convex on $\mathcal D_\eta$, $\log\Delta(S)=\frac1{2m}\inf_{(c_1,c_2)\in\mathcal D_\eta}\mathcal W_S(c_1,c_2)=\frac1{2m}\inf_{b_1,b_2>0}\mathcal W_S(\Phi(b_1,b_2))$, and for every $\theta\in\R$ and $u_1,u_2\in U(m)$,
 \begin{equation}\label{eq:symmetric-symmetries}
  \mathcal W_{e^{i\theta}S}(c_1,c_2)=\mathcal W_S(c_1,c_2),\qquad
  \mathcal W_{S^*}(c_2,c_1)=\mathcal W_S(c_1,c_2),\qquad
@@ -162,7 +162,7 @@ Correspondingly, the minimizer set $\mathcal N_{\min}(S):=\Phi^{-1}(\mathcal M_{
  \end{aligned}
 \end{equation}
 and equals $\{(b_1,b_2)>0:c_1^{1/2}Z_{b_1,b_2}c_2^{1/2}\in U(m)\}$ intrinsically.
-With $\Psi(x):=\eta(Z_*^*xZ_*)$, the open set $\mathcal O:=\{c_1>0:\|\mathcal C_{c_1}^{-1/2}\Psi\mathcal C_{c_1}^{1/2}\|_{2\to 2}<1\}$ is nonempty, $\mathcal M_{\min}(S)=\{(c_1,(Z_*^*c_1Z_*)^{-1}):c_1\in\mathcal O\}$ is a real-analytic embedded submanifold of $\mathcal D_\eta$ of real dimension $m^2$, and $\mathcal N_{\min}(S)$ is a real-analytic embedded submanifold of $\{b_1,b_2>0\}$ of real dimension $m^2$ containing the canonical symmetric point
+With $\Psi(x):=\eta(Z_*^*xZ_*)$, the open set $\mathcal O:=\{c_1>0:\|\mathcal C_{c_1}^{-1/2}\Psi\mathcal C_{c_1}^{1/2}\|_{2\to 2}<1\}$ is nonempty and connected, $\mathcal M_{\min}(S)=\{(c_1,(Z_*^*c_1Z_*)^{-1}):c_1\in\mathcal O\}$ is a geodesically convex, connected, real-analytic embedded submanifold of $\mathcal D_\eta$ of real dimension $m^2$, and $\mathcal N_{\min}(S)$ is a connected real-analytic embedded submanifold of $\{b_1,b_2>0\}$ of real dimension $m^2$ containing the canonical symmetric point
 \begin{equation}\label{eq:symmetric-canonical-minimizer}
  (b_{1,*},b_{2,*})=\bigl(E_m((SS^*)^{-1}),\;E_m((S^*S)^{-1})\bigr).
 \end{equation}
@@ -182,7 +182,7 @@ For each $b>0$, define
 This is a real-linear map on the real vector space of complex matrices.
 Its invertibility for every $b>0$ is part of the next theorem.
 
-% Provenance: Yin_C_F0126_v2, Yin_C_F0127_v4 and Yin_C_F0531_v2 (Part 1); the manuscript proof uses the chiral Dyson-action, signed-projection trace and direct Fock-space power-decay factorization arguments.
+% Provenance: Yin_C_F0531_v4 (Part 4.2), Yin_C_F0126_v2 and Yin_C_F0127_v4.
 \begin{theorem}[Single-matrix chiral reduction]\label{thm:single-matrix}
 Let $S$ be the pencil in Definition~\ref{def:affine-pencil}, with arbitrary complex coefficient matrices.
 For every $b>0$, the map $\mathcal T_b$ in \eqref{eq:inner-map} is invertible as a real-linear map on $M_m(\C)$.
@@ -220,11 +220,12 @@ The minimizers are the same as in \eqref{eq:single-determinant}.
 Here a critical point means that the first variation of $\mathcal V$ vanishes in every selfadjoint matrix direction.
 
 Applying Theorem~\ref{thm:single-matrix} to $S^*$ yields the dual left-handed single-matrix formula over $p>0$, with objective $\mathcal V_{S^*}(p)$, determinant ratio $\det(1_m+\eta^*(p))/\det p$, and unique minimizer $p_*=E_m((SS^*)^{-1})$ when $S$ is invertible.
-Unlike Theorem~\ref{thm:main}, the single-matrix objective $\mathcal V$ depends on the chirality choice $S^*S$ versus $SS^*$: when $m=1$ it is still fully $O(2)$-invariant, whereas for $m\ge2$ swapping real and imaginary parts $S_1+iS_2\mapsto S_2+iS_1=iS^*$ exchanges $\mathcal V_S$ with $\mathcal V_{S^*}$, and no single-matrix variational formula with a unique minimizer can be simultaneously adjoint-invariant and covariant under independent left and right unitary transformations $S\mapsto u_1Su_2^*$; see Section~\ref{subsec:chiral-symmetry}.
+Unlike Theorem~\ref{thm:main}, the single-matrix objective $\mathcal V$ depends on the chirality choice $S^*S$ versus $SS^*$: when $m=1$ it is still fully $O(2)$-invariant, whereas for $m\ge2$ swapping real and imaginary parts $S_1+iS_2\mapsto S_2+iS_1=iS^*$ exchanges $\mathcal V_S$ with $\mathcal V_{S^*}$, and any minimizer map $b(S)>0$ on invertible pencils that is both adjoint-invariant and covariant under independent left and right unitary transformations $S\mapsto u_1Su_2^*$ must be a scalar multiple of $1_m$ (so for $m\ge2$ it cannot agree with $E_m(S^{-2})$ on invertible selfadjoint pencils); see Section~\ref{subsec:chiral-symmetry}.
 
 The real-linear equation for $Z_b$ eliminates an auxiliary matrix from a strictly concave real quadratic maximization, whose value is the nonnegative correction $\operatorname{Re}\Tr_m(a_0^*Z_b)$; see \eqref{eq:inner-maximum}.
 Similarly, in Theorem~\ref{thm:main}, the correction $\frac12\Tr_m(a_0^*h_{c_1,c_2}+h_{c_1,c_2}^*a_0)$ is the maximum of a strictly concave real quadratic form on $M_m(\C)$; see \eqref{eq:symmetric-inner-maximum}.
-For each $\varepsilon>0$, adding $\varepsilon^2\Tr_m b$ to $\mathcal V(b)$ gives a coercive problem with unique minimizer $E_m((S^*S+\varepsilon^21_m)^{-1})$; see \eqref{eq:regularized-optimizer} and \eqref{eq:scaled-minimum}.
+For each $\varepsilon>0$, adding $\frac{\varepsilon^2}{2}\Tr_m(b_1+b_2)$ to $\mathcal W_S(\Phi(b_1,b_2))$ breaks the $m^2$-dimensional gauge degeneracy symmetrically and gives a strictly geodesically convex problem on $\mathcal D_\eta$ with unique minimizer $(E_m((SS^*+\varepsilon^21_m)^{-1}),E_m((S^*S+\varepsilon^21_m)^{-1}))$; see \eqref{eq:symmetric-regularized-minimum}.
+Likewise, adding $\varepsilon^2\Tr_m b$ to $\mathcal V(b)$ gives a regularized problem with unique minimizer $E_m((S^*S+\varepsilon^21_m)^{-1})$; see \eqref{eq:regularized-optimizer} and \eqref{eq:scaled-minimum}.
 
 At zero constant term, $Z_b=0$ and $Z_{b_1,b_2}=0$ for every trial, and
 \begin{equation}\label{eq:capacity-reduction}
@@ -261,7 +262,7 @@ Then
        \Delta_m(c)\exp\left(\frac1{2m}\Tr_m(a_0h_c)\right).
 \end{equation}
 \end{proposition}
-Section~\ref{sec:imaginary-hs} proves this formula, compares its trial domain and quadratic correction with those of Theorem~\ref{thm:single-matrix}, and applies it to the block hermitization $\mathscr H=\left(\begin{smallmatrix}0&S\\S^*&0\end{smallmatrix}\right)$ to establish Theorem~\ref{thm:main}.
+Section~\ref{sec:imaginary-hs} deduces this formula directly from the diagonal specialization $c_1=c_2$ of Theorem~\ref{thm:main}, compares its trial domain and quadratic correction with those of Theorem~\ref{thm:single-matrix}, and uses that pointwise comparison to derive Theorem~\ref{thm:single-matrix} from Theorem~\ref{thm:main}.
 Independently, Kargin \cite[Theorems 1.1 and 1.4 and Corollary 1.5]{Kar26} proved a geodesically convex variational formula of this type for selfadjoint coefficients on the closed feasible set $\{c>0:\mathcal C_c-\eta\ge0\}$, with the quadratic correction written as a supremum over selfadjoint matrices.
 That work also gives a direct proof of the centered Mai--Speicher identity, treats the Brown measure by hermitization, and in its Section~8.2 derives the selfadjoint case of Theorem~\ref{thm:single-matrix} from the closed-domain formula.
 
@@ -349,33 +350,31 @@ For general coefficients, Section~\ref{subsec:brown-density} computes the Laplac
 
 \subsection{Proof mechanism and organization}
 Mai and Speicher obtain the centered identity \eqref{eq:centered-capacity} through operator scaling of the covariance map \cite[Sections 3.2--3.4]{MS24}.
-Our proof of Theorem~\ref{thm:single-matrix} works instead with the Dyson equation of the selfadjoint hermitization $\mathscr H=\left(\begin{smallmatrix}0&S\\S^*&0\end{smallmatrix}\right)$ and recovers the centered case through \eqref{eq:capacity-reduction}.
+Our proof of Theorem~\ref{thm:main} works directly on the open strict Hilbert--Schmidt domain $\mathcal D_\eta$ using the Dyson equation of the selfadjoint hermitization $\mathscr H=\left(\begin{smallmatrix}0&S\\S^*&0\end{smallmatrix}\right)$, full $GL_m(\C)\times GL_m(\C)$ equivariance and geodesic convexity on the product cone of positive definite matrices.
 
-Adding $\varepsilon^2\Tr_m b$ to $\mathcal V$ and substituting $c=\varepsilon^2b$ gives a regularized objective with compact sublevel sets in the positive definite cone, so it has a global minimizer.
-This objective is obtained from a real-valued Dyson action on $2m\times2m$ block matrices by minimizing and maximizing over two of its matrix variables, so every critical point of the objective yields a solution of the Dyson equation of $\mathscr H$ at $i\varepsilon$.
-A trace inequality shows that this block solution has the sign of imaginary part that selects the resolvent solution, and uniqueness of that solution identifies it with the matrix-valued resolvent of $\mathscr H$.
-Hence the regularized objective has a unique critical point, and the trace of the Dyson equation turns its minimum into $2m\log\Delta_\varepsilon(S)$.
-The regularizer is then removed: $\varepsilon^2\Tr_m b\ge0$ gives the lower bound $\inf_{b>0}\mathcal V(b)$, testing a fixed $b>0$ gives the matching upper bound as $\varepsilon\downarrow0$, and $\log\Delta_\varepsilon(S)$ decreases to $\log\Delta(S)$.
+First, orthogonal decomposition of the hermitized covariance map into diagonal and off-diagonal blocks identifies the strict positivity condition on $\operatorname{diag}(c_1,c_2)$ with $\|\mathcal C_{c_1}^{-1/2}\eta\mathcal C_{c_2}^{-1/2}\|_{2\to 2}<1$ and yields the real-analytic geometric-mean diffeomorphism $\Phi$ from $\{b_1,b_2>0\}$ onto $\mathcal D_\eta$.
+Along any product geodesic $(c_1^{1/2}e^{tk_1}c_1^{1/2},c_2^{1/2}e^{tk_2}c_2^{1/2})$, polar unitary factorization and the maximum modulus principle on a vertical strip show that $\mathcal D_\eta$ is geodesically convex and connected.
+Equivariance of $\mathcal W_S$ under independent left and right $GL_m(\C)$ transformations reduces geodesic second derivatives at any point of $\mathcal D_\eta$ to $(1_m,1_m)$, proving that $\mathcal W_S$ is geodesically convex on $\mathcal D_\eta$ while the trace regularizer $\Tr_m(b_1+b_2)$ (viewed on $\mathcal D_\eta$ via $\Phi^{-1}$) is strictly geodesically convex.
+Consequently, for each $\varepsilon>0$, the symmetric regularized objective $\mathcal W_S(\Phi(b_1,b_2))+\frac{\varepsilon^2}{2}\Tr_m(b_1+b_2)$ needs no separate compactness argument: any critical point in $\mathcal D_\eta$ is automatically its unique global minimizer.
+The Dyson equation of $\mathscr H$ at $i\varepsilon$ directly exhibits $(b_{1,\varepsilon},b_{2,\varepsilon})=(E_m((SS^*+\varepsilon^21_m)^{-1}),E_m((S^*S+\varepsilon^21_m)^{-1}))$ as that critical point, with inner solution $E_m((SS^*+\varepsilon^21_m)^{-1}S)$ and minimum value $2m\log\Delta_\varepsilon(S)$.
+Sending $\varepsilon\downarrow0$ proves \eqref{eq:main-determinant}.
 
-For attainment, a trace inequality at a critical point $b$ of $\mathcal V$ shows that $Z_b$ is invertible and yields two matrix identities relating $b$, $Z_b$ and the coefficients.
-On the full Fock space, these identities factor $S$, up to an invertible matrix factor, into two operators of the form identity plus a creation or annihilation part.
-Geometric decay of the powers of an associated positive map inverts both factors by norm-convergent series.
-The resulting bounded inverse of $S$ identifies $b$ and $Z_b$ with $E_m((S^*S)^{-1})$ and $E_m((S^*)^{-1})$ through its vacuum coefficients.
-Conversely, if $S$ is boundedly invertible, the regularized minimizers converge to $E_m((S^*S)^{-1})$, which therefore attains the infimum.
-This proof is independent of the later Hilbert--Schmidt comparison and of the applications to Brown measure.
+For attainment in Theorem~\ref{thm:main}, geodesic convexity immediately implies that the critical-point set $\mathcal M_{\min}(S)$ of $\mathcal W_S$ coincides with its global-minimizer set and is geodesically convex in $\mathcal D_\eta$ (hence connected).
+At any critical point, the stationarity equations reduce to unitarity of $c_1^{1/2}h_{c_1,c_2}c_2^{1/2}$, which makes $h_{c_1,c_2}$ invertible and turns the strict Hilbert--Schmidt condition on $\eta$ into geometric power decay of an associated completely positive map.
+On the full Fock space, this decay inverts an exact creation--annihilation factorization of $S$ by norm-convergent series, proving bounded invertibility of $S$ and identifying $h_{c_1,c_2}$ with $Z_*=E_m((S^*)^{-1})$.
+Conversely, when $S$ is boundedly invertible, the unique regularized minimizers $(b_{1,\varepsilon},b_{2,\varepsilon})$ converge as $\varepsilon\downarrow0$ directly to the canonical symmetric minimizer $(b_{1,*},b_{2,*})\in\mathcal N_{\min}(S)$, and the three equivalent single-equation characterizations in \eqref{eq:symmetric-minimizers}--\eqref{eq:symmetric-minimizers-b} follow immediately.
 
-Proposition~\ref{prop:hs-formula} compares the two trial domains through the bijection of Lemma~\ref{lem:hs-coordinates}, which matches the determinant factors.
-A pointwise comparison of the quadratic corrections gives one inequality between the infima, and the global estimate of Lemma~\ref{lem:hs-global} gives the other.
-Applying Proposition~\ref{prop:hs-formula} and the pointwise comparison of Proposition~\ref{prop:hs-comparison} to the selfadjoint hermitization $\mathscr H=\left(\begin{smallmatrix}0&S\\S^*&0\end{smallmatrix}\right)$ at block-diagonal trials $\operatorname{diag}(b_1,b_2)$ then sandwiches the symmetric objective $\mathcal W_S(\Phi(b_1,b_2))$ between $\log\Delta(S)$ and the average of the chiral single-matrix objectives for $S^*$ and $S$, establishing Theorem~\ref{thm:main}; its attainment characterization and exact $m^2$-dimensional minimizer manifold follow by adapting the Fock-space power-decay factorization of Section~\ref{sec:main-proof} together with elementary properties of the matrix geometric mean.
+Both Proposition~\ref{prop:hs-formula} and Theorem~\ref{thm:single-matrix} then drop out as short deductions from Theorem~\ref{thm:main}.
+For selfadjoint coefficients, restricting $\mathcal D_\eta$ to the diagonal $c_1=c_2=c\in\mathcal B_\eta$ (where $(b_{1,\varepsilon},b_{2,\varepsilon})$ already lies) yields Proposition~\ref{prop:hs-formula} and Lemma~\ref{lem:hs-global} in a few lines without any separate global corner decomposition.
+Comparing $\mathcal B_\eta$ with $\{b>0\}$ through Lemma~\ref{lem:hs-coordinates} and the finite-dimensional quadratic-energy bound of Proposition~\ref{prop:hs-comparison} for $\mathscr H$ at $\operatorname{diag}(b_{1,\varepsilon},b)$ then cancels half of the symmetric regularized minimum $2m\log\Delta_\varepsilon(S)$, establishing the single-matrix regularized minimum \eqref{eq:scaled-minimum}, Theorem~\ref{thm:single-matrix} and capacity duality $\Cap(\eta^*)=\Cap(\eta)$ via \eqref{eq:capacity-reduction}.
 Theorem~\ref{thm:positive} rests on a square completion of $b^{1/2}Sb^{1/2}$ on the full Fock space.
 A Cauchy--Schwarz estimate at the vacuum vector shows that $E_m(S^{-1})$ is the least feasible matrix, and strict concavity of the derivative of $J$ along segments starting there proves its unique minimality.
 
 Section~\ref{sec:dyson} establishes the common Dyson and spectral tools.
-Section~\ref{sec:main-proof} proves Theorem~\ref{thm:single-matrix} and records its symmetry properties and chiral asymmetry.
-Section~\ref{sec:imaginary-hs} treats imaginary constant terms, proves Proposition~\ref{prop:hs-formula}, and proves Theorem~\ref{thm:main} in Subsection~\ref{subsec:symmetric-main-proof}.
+Section~\ref{sec:main-proof} gives the direct geodesic-convexity proof of Theorem~\ref{thm:main}.
+Section~\ref{sec:imaginary-hs} treats imaginary constant terms, deduces Proposition~\ref{prop:hs-formula} and Proposition~\ref{prop:hs-comparison}, and derives Theorem~\ref{thm:single-matrix} and its chiral symmetry analysis in Subsection~\ref{subsec:chiral-symmetry}.
 Section~\ref{sec:positive} proves Theorem~\ref{thm:positive}, and Section~\ref{sec:ordered-minmax} establishes the ordered min--max principles.
 Section~\ref{sec:spectral} proves Corollary~\ref{cor:brown-capacity} and Proposition~\ref{prop:brown-radial} and develops further applications to spectra and Brown measure.
-Appendix~\ref{app:comparison} proves Lemma~\ref{lem:hs-global}, the global comparison used in Section~\ref{sec:imaginary-hs}.
 
 \subsection*{Disclosure of AI Assistance}
 The author used \href{https://github.com/vtejdn/acme}{ACME}, a framework for autonomous and collaborative mathematical exploration, in this research.

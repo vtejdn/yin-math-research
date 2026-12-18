@@ -1276,7 +1276,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0532](Yin_R_F0532_v1.md#finding) | Ordinary singular losses after logarithmically many pair changes | [v1](Yin_R_F0532_v1.md) |
 | [Yin_R_F0533](Yin_R_F0533_v1.md#finding) | Comparison by the count of successful mixture indicators | [v1](Yin_R_F0533_v1.md) |
 | [Yin_R_F0534](Yin_R_F0534_v1.md#finding) | Brown limits under a logarithmic expected number of entry changes | [v1](Yin_R_F0534_v1.md) |
-| [Yin_R_F0535](Yin_R_F0535_v2.md#finding) | Isolated independent proof reviews of symmetry, strict Hilbert--Schmidt domain characterization, block-diagonal sandwich proof, attainment and symmetric single-equation minimizer-manifold characterizations for the two-positive-matrix affine semicircular determinant formula (Yin_C_F0531_v1 and Yin_C_F0531_v2) | [v1](Yin_R_F0535_v1.md), [v2](Yin_R_F0535_v2.md) |
+| [Yin_R_F0535](Yin_R_F0535_v4.md#finding) | Isolated independent proof reviews of the symmetric two-positive-matrix affine semicircular determinant theorem, direct geodesic-convexity proof, connected minimizer manifold, symmetric single-equation characterizations and direct chiral/selfadjoint reductions (Yin_C_F0531_v1--v4) | [v1](Yin_R_F0535_v1.md), [v2](Yin_R_F0535_v2.md), [v3](Yin_R_F0535_v3.md), [v4](Yin_R_F0535_v4.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

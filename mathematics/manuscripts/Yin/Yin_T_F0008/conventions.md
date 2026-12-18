@@ -48,7 +48,7 @@ Apply this preference to current Yin_T_F0008 theorem summaries and subsequent ma
 Combine Yin_C_F0126 and the attainment/unique-optimizer assertions of Yin_C_F0127 as the main theorem, present Yin_C_F0121 as the secondary theorem, put the Yin_C_F0119 explicit scalar obstruction, which shows that \(a_0\) and \(\eta\) alone do not determine the affine determinant, in the introduction to motivate rho, and present Yin_C_F0123 as an application.
 The section plan below includes the selected further results.
 The [manuscript scope and provenance](readme.md#documents-and-scope) records their actual use.
-In `hexagon/` (authorized on 2026-12-18), `Theorem~\ref{thm:main}` presents the symmetric two-positive-matrix formulation [Yin_C_F0531_v2](../../../claims/Yin_C_F0531_v2.md) over $(b_1,b_2)>0$ and $(c_1,c_2)\in\mathcal D_\eta$ with the symmetric trace term $\frac12\operatorname{Tr}_m(a_0^*h_{c_1,c_2}+h_{c_1,c_2}^*a_0)$ and all three symmetric single-equation characterizations of the $m^2$-dimensional minimizer manifold $\mathcal M_{\min}(S)$ and $\mathcal N_{\min}(S)$, while `Theorem~\ref{thm:single-matrix}` retains the single-matrix chiral reduction (`Yin_C_F0126_v2`/`Yin_C_F0127_v4`) with unique minimizer.
+In `hexagon/` (authorized on 2026-12-18), `Theorem~\ref{thm:main}` presents the symmetric two-positive-matrix formulation [Yin_C_F0531_v4](../../../claims/Yin_C_F0531_v4.md) over $(b_1,b_2)>0$ and the geodesically convex connected domain $(c_1,c_2)\in\mathcal D_\eta$ with the symmetric trace term $\frac12\operatorname{Tr}_m(a_0^*h_{c_1,c_2}+h_{c_1,c_2}^*a_0)$ and all three symmetric single-equation characterizations of the connected $m^2$-dimensional minimizer manifold $\mathcal M_{\min}(S)$ and $\mathcal N_{\min}(S)$, proved directly in Section 3 by geodesic convexity, while `Theorem~\ref{thm:single-matrix}` retains the single-matrix chiral reduction (`Yin_C_F0531_v4` Part 4.2 / `Yin_C_F0127_v4`) derived in Section 4.3, with Appendix A removed.
 This selection does not itself extract reusable project lemmas or change Claim Role fields.
 
 <a id="expanded-manuscript-selection"></a>
@@ -59,13 +59,13 @@ Organize the paper as follows:
 
 1. Introduction.
 2. Preliminaries and the Dyson equation.
-3. Proof of the single-matrix reduction and attainment (`Yin_C_F0126_v2`, `Yin_C_F0127_v4`, and the symmetry/chiral-asymmetry analysis of `Yin_C_F0531_v2`, Part 1).
-4. Positive imaginary drift, the strict Hilbert--Schmidt formula and the symmetric main theorem: `Yin_C_F0120`, the strict-domain Speicher-type formula (`Yin_C_F0124_v2`, `Yin_C_F0182_v2`), and the block-diagonal hermitization sandwich proof of `Theorem~\ref{thm:main}` (`Yin_C_F0531_v2`, Parts 2--3).
+3. Direct proof of the symmetric main theorem (`Yin_C_F0531_v4`, Parts 1--3: $GL_m\times GL_m$ and $O(2)$ symmetry, geodesic convexity of $\mathcal D_\eta$, $\mathcal W_S$ and $\operatorname{Tr}_m(b_1+b_2)$, exact symmetric regularized minimum, Fock-space power-decay attainment and connected $m^2$-dimensional minimizer manifold).
+4. Positive imaginary drift, Hilbert--Schmidt comparison and the chiral reduction: `Yin_C_F0120`, diagonal specialization to `Proposition~\ref{prop:hs-formula}` and `Lemma~\ref{lem:hs-global}` (`Yin_C_F0531_v4`, Part 4.1), pointwise quadratic comparison (`Yin_C_F0182_v2`), and the anchored $b_1=b_{1,\varepsilon}$ derivation of `Theorem~\ref{thm:single-matrix}` and its chiral symmetry analysis (`Yin_C_F0531_v4`, Part 4.2, and `Yin_C_F0127_v4`).
 5. Strictly positive affine pencils: Yin_C_F0121.
 6. Ordered min--max principles: the scalar, commuting and isotropic cases of Yin_C_F0122, and the separately scoped strict-Hilbert--Schmidt-positive matrix formula Yin_C_F0125.
 7. Spectral applications: the existing Yin_C_F0123 interfaces, the full-spectrum attainment criterion, the isotropic density, and the direct Brown applications selected below.
 
-Use Appendix A for the long global/quadratic-form comparison.
+No appendix is needed in `hexagon/`, as `Proposition~\ref{prop:hs-formula}` and `Lemma~\ref{lem:hs-global}` follow directly from `Theorem~\ref{thm:main}`.
 Keep the reduced-Hessian and matrix-regularizer/inverse-Hessian arguments in the body.
 Keep the directions of the comparison inequalities, the proof dependency chain, the extremum order and the short scope counterexamples in the main text.
 Isotropic covariance in dimension greater than one is not a special case of strict Hilbert--Schmidt-positive covariance.
@@ -93,8 +93,7 @@ Keep `hexagon/main.pdf` eligible for Git tracking through the Hexagon document's
 | 7.5. Density from the variational optimizer | Give the arbitrary positive matrix regularizer as a short lemma, prove the positive optimizer Hessian and its inverse formula, and state formulas for the derivative and Laplacian of the regularized logarithmic potential. Compare with the existing Dyson derivative system without duplicating both full calculations. | [C_F0169, Sections 1--4](../../../claims/Yin_C_F0169_v1.md), with [C_F0123](../../../claims/Yin_C_F0123_v1.md) supplying the Brown-measure normalization and weak regularization limit. Positivity is at the optimizer; no global convexity, uniform zero-regularizer stability or pointwise density limit is asserted. |
 | 7.6. Recoveries and examples | Retain selfadjoint spectral-measure recovery and the isotropic density from the ordered min--max section. Use the scalar circular law and translated deterministic point mass as short normalization checks for the new formulas. | [C_F0122](../../../claims/Yin_C_F0122_v1.md), [C_F0123](../../../claims/Yin_C_F0123_v1.md), [C_F0170, Section 6](../../../claims/Yin_C_F0170_v1.md), [C_F0169, Section 4](../../../claims/Yin_C_F0169_v1.md). Keep each example's hypotheses explicit. |
 
-Keep the short matrix-regularization and inverse-Hessian proof in the body.
-Appendix A may hold the long Hilbert--Schmidt/global quadratic-form comparison; no second appendix is planned.
+Keep the short matrix-regularization and inverse-Hessian proof in the body; no appendix is used in `hexagon/`.
 The optional residual/Dyson alternative in C_F0169 need not be repeated.
 Omit the optional circle-mean disk/atom recovery in C_F0171 and logarithmic disk-mass bound in C_F0172.
 Preserve the distinction between the trace of the kernel projection and the mass of an atom of the Brown measure next to any discussion of diverging regularized minimizers.

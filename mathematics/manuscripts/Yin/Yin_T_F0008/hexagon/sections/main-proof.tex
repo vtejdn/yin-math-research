@@ -1,268 +1,230 @@
-\section{Proof of the single-matrix reduction and attainment}\label{sec:main-proof}
+\section{Direct proof of the symmetric main theorem}\label{sec:main-proof}
 
-We retain the notation of Theorem~\ref{thm:single-matrix} and the block covariance in \eqref{eq:full-covariance}.
-All traces in this section are unnormalized.
-Adjoints of maps are taken for the Hilbert--Schmidt inner product unless stated otherwise.
+% Provenance: Yin_C_F0531_v4 (Parts 1--3), independently reviewed in Yin_R_F0535_v4.
+We retain the notation of Theorem~\ref{thm:main} and the selfadjoint hermitization $\mathscr H=\left(\begin{smallmatrix}0&S\\S^*&0\end{smallmatrix}\right)=A+\sum_{j=1}^n B_j\otimes s_j$ with block covariance $\Theta$ from \eqref{eq:hermitization} and \eqref{eq:full-covariance}.
+All traces on matrix spaces in this section are unnormalized, and adjoints of linear maps are taken with respect to the complex Hilbert--Schmidt inner product $\langle X,Y\rangle:=\Tr_d(X^*Y)$ unless stated otherwise.
+On $M_m(\C)$ we also use the real Hilbert--Schmidt inner product $\langle X,Y\rangle_{\R}:=\operatorname{Re}\Tr_m(X^*Y)$ and write $GL_m(\C)$ for the group of invertible $m\times m$ complex matrices.
 
-\subsection{A coercive regularization}
-Fix $\varepsilon>0$; our goal is the identity $\min_{c>0}\mathcal F_\varepsilon(c)=2m\log\Delta_\varepsilon(S)$, with $\mathcal F_\varepsilon$ defined below.
-We use the scaled trial $c=\varepsilon^2b$, so the added term $\varepsilon^2\Tr_m b$ becomes $\Tr_m c$ and controls escape to infinity.
-For $c>0$, put
+\subsection{Bipartite norm equality, the diffeomorphism \texorpdfstring{$\Phi$}{Phi} and symmetries}
+Fix $c_1,c_2>0$ in $M_m(\C)$, and put $c:=\operatorname{diag}(c_1,c_2)$, $\widetilde a_j:=c_1^{-1/2}a_jc_2^{-1/2}$, $\widetilde\eta:=\mathcal C_{c_1}^{-1/2}\eta\mathcal C_{c_2}^{-1/2}$ and $\widetilde B_j:=\left(\begin{smallmatrix}0&\widetilde a_j\\\widetilde a_j^*&0\end{smallmatrix}\right)$.
+Then $\widetilde\Theta(X):=\mathcal C_{c^{-1/2}}\Theta\mathcal C_{c^{-1/2}}(X)=\sum_{j=1}^n\widetilde B_jX\widetilde B_j$ is completely positive, adjoint-preserving and Hilbert--Schmidt selfadjoint on $M_{2m}(\C)$.
+The orthogonal decomposition $M_{2m}(\C)=\mathcal H_{\rm diag}\oplus\mathcal H_{\rm off}$ into block-diagonal matrices $\operatorname{diag}(X_1,X_2)$ and block-off-diagonal matrices $\left(\begin{smallmatrix}0&Y\\Z&0\end{smallmatrix}\right)$ reduces $\widetilde\Theta$.
+On $\mathcal H_{\rm diag}\cong M_m(\C)\oplus M_m(\C)$, the restriction $\widetilde\Theta|_{\mathcal H_{\rm diag}}$ has the selfadjoint block matrix $\left(\begin{smallmatrix}0&\widetilde\eta\\\widetilde\eta^*&0\end{smallmatrix}\right)$, whose spectrum is symmetric around $0$ and whose largest eigenvalue and Hilbert--Schmidt operator norm both equal $\|\widetilde\eta\|_{2\to 2}$.
+
+On $\mathcal H_{\rm off}$, consider first any selfadjoint element $X=\left(\begin{smallmatrix}0&W\\W^*&0\end{smallmatrix}\right)\in\mathcal H_{\rm off}$ and decompose $X=X_+-X_-$ with $X_\pm\ge0$ and $|X|=X_++X_-$.
+Positivity of $\widetilde\Theta$ gives $|\langle X,\widetilde\Theta(X)\rangle|\le\langle|X|,\widetilde\Theta(|X|)\rangle$.
+Because $|X|=\operatorname{diag}((WW^*)^{1/2},(W^*W)^{1/2})\in\mathcal H_{\rm diag}$, Cauchy--Schwarz yields
 \[
- C:=\varepsilon^21_m+\eta(c),\qquad
- \mathcal L_{\varepsilon,c}(Y):=CYc^{-1}+\rho(Y^*).
+ \langle|X|,\widetilde\Theta(|X|)\rangle
+   =2\Tr_m\bigl((WW^*)^{1/2}\widetilde\eta((W^*W)^{1/2})\bigr)
+   \le2\|\widetilde\eta\|_{2\to 2}\|W\|_{\rm HS}^2
+   =\|\widetilde\eta\|_{2\to 2}\|X\|_{\rm HS}^2.
 \]
-On the real vector space $M_m(\C)$ use the inner product $\langle X,Y\rangle_{\R}:=\operatorname{Re}\Tr_m(X^*Y)$.
-The map $\mathcal L_{\varepsilon,c}$ is selfadjoint for this inner product, and its quadratic form is
-\begin{equation}\label{eq:quadratic-form}
- B_{\varepsilon,c}(Y):=\Tr_m(Y^*CYc^{-1})
-             +\operatorname{Re}\Tr_m(Y^*\rho(Y^*)).
+For arbitrary $X=H_1+iH_2\in\mathcal H_{\rm off}$ with $H_1,H_2\in\mathcal H_{\rm off}$ selfadjoint, $\langle H_1,\widetilde\Theta(H_2)\rangle=\Tr_{2m}(H_1\widetilde\Theta(H_2))\in\R$ is symmetric in $H_1,H_2$, so the cross terms cancel and $|\langle X,\widetilde\Theta(X)\rangle|=|\langle H_1,\widetilde\Theta(H_1)\rangle+\langle H_2,\widetilde\Theta(H_2)\rangle|\le\|\widetilde\eta\|_{2\to 2}\|X\|_{\rm HS}^2$.
+Selfadjointness of $\widetilde\Theta|_{\mathcal H_{\rm off}}$ therefore gives $\|\widetilde\Theta|_{\mathcal H_{\rm off}}\|_{2\to 2}\le\|\widetilde\eta\|_{2\to 2}$, and consequently
+\begin{equation}\label{eq:symmetric-hs-norm}
+ \|\widetilde\Theta\|_{2\to 2}
+   =\lambda_{\max}(\widetilde\Theta)
+   =\|\widetilde\eta\|_{2\to 2}
+   =\bigl\|\mathcal C_{c_1}^{-1/2}\eta\mathcal C_{c_2}^{-1/2}\bigr\|_{2\to 2}.
 \end{equation}
-For the second summand, symmetry follows from cyclicity of the trace: $\operatorname{Re}\Tr_m(X^*a_jY^*a_j)=\operatorname{Re}\Tr_m(Y^*a_jX^*a_j)$.
-To check positivity, set $D_j:=c^{-1/2}Y^*a_jc^{1/2}$.
-Then
-\[
- |\Tr_m(D_j^2)|\le\Tr_m(D_j^*D_j)
-      =\Tr_m(Y^*a_jca_j^*Yc^{-1}).
-\]
-The inequality is the Hilbert--Schmidt Cauchy--Schwarz inequality applied to $D_j^*$ and $D_j$.
+In particular, $\operatorname{diag}(c_1,c_2)\in\mathcal B_\Theta$ if and only if $(c_1,c_2)\in\mathcal D_\eta$.
+
+Consider the linear map $\mathcal M(c_1,c_2)(x_1,x_2):=(c_1x_1c_1-\eta(x_2),\,c_2x_2c_2-\eta^*(x_1))$ on $M_m(\C)\oplus M_m(\C)$.
+On the open set $\mathcal D_\eta$, conjugating $\mathcal M(c_1,c_2)$ by $\operatorname{diag}(\mathcal C_{c_1}^{-1/2},\mathcal C_{c_2}^{-1/2})$ produces $\id-\widetilde\Theta|_{\mathcal H_{\rm diag}}$, which is invertible by \eqref{eq:symmetric-hs-norm} with convergent Neumann series $\sum_{k=0}^\infty(\widetilde\Theta|_{\mathcal H_{\rm diag}})^k$.
+Hence $\Psi_{\rm inv}(c_1,c_2):=\mathcal M(c_1,c_2)^{-1}(1_m,1_m)$ is real-analytic on $\mathcal D_\eta$; its zeroth term is $(c_1^{-2},c_2^{-2})>0$ and every higher term is positive semidefinite, so $\Psi_{\rm inv}(c_1,c_2)=(b_1,b_2)$ satisfies $b_1,b_2>0$.
+Conversely, on $\{b_1,b_2>0\}$, matrix inversion and the positive definite square root are real-analytic, so $\Phi(b_1,b_2)=(c_1,c_2)$ in \eqref{eq:symmetric-phi} is real-analytic and solves $c_1b_1c_1-\eta(b_2)=1_m$ and $c_2b_2c_2-\eta^*(b_1)=1_m$.
+Putting $W:=\operatorname{diag}(c_1^{1/2}b_1c_1^{1/2},c_2^{1/2}b_2c_2^{1/2})>0$ gives $W-\widetilde\Theta(W)=\operatorname{diag}(c_1^{-1},c_2^{-1})>0$, so the positive-map estimate of Section~\ref{subsec:gap-tools} gives $r(\widetilde\Theta)<1$.
+Since $\widetilde\Theta$ is selfadjoint, $\|\widetilde\Theta\|_{2\to 2}=r(\widetilde\Theta)<1$, so $\Phi(b_1,b_2)\in\mathcal D_\eta$ by \eqref{eq:symmetric-hs-norm}.
+Uniqueness of the linear solution and positive geometric means yields $\Psi_{\rm inv}\circ\Phi=\id$ and $\Phi\circ\Psi_{\rm inv}=\id$, proving that $\Phi:\{b_1,b_2>0\}\rightarrow\mathcal D_\eta$ is a real-analytic diffeomorphism with inverse $\Psi_{\rm inv}$, and taking determinants in $c_1b_1c_1=1_m+\eta(b_2)$ and $c_2b_2c_2=1_m+\eta^*(b_1)$ gives
+\begin{equation}\label{eq:symmetric-det-match}
+ (\det c_1)^2(\det c_2)^2
+   =\frac{\det(1_m+\eta^*(b_1))}{\det b_1}\cdot\frac{\det(1_m+\eta(b_2))}{\det b_2}.
+\end{equation}
+
+For $(c_1,c_2)\in\mathcal D_\eta$ with $\theta:=\|\widetilde\eta\|_{2\to 2}<1$, trace cyclicity shows that $\mathcal S_{c_1,c_2}$ in \eqref{eq:symmetric-inner-map} is selfadjoint for $\langle\cdot,\cdot\rangle_{\R}$.
+For $Y\in M_m(\C)$, setting $W:=c_1^{1/2}Yc_2^{1/2}$ and $X:=\left(\begin{smallmatrix}0&W\\W^*&0\end{smallmatrix}\right)\in\mathcal H_{\rm off}$ gives $\|X\|_{\rm HS}^2=2\|W\|_{\rm HS}^2$, $\frac12\Tr_m(Y^*\rho(Y^*)+Y\rho^*(Y))=\operatorname{Re}\Tr_m(Y^*\rho(Y^*))=\frac12\langle X,\widetilde\Theta(X)\rangle$ and $\langle Y,\mathcal S_{c_1,c_2}(Y)\rangle_{\R}=\frac12\langle X,(\id+\widetilde\Theta)(X)\rangle$.
+By \eqref{eq:symmetric-hs-norm} and selfadjointness of $\widetilde\Theta$,
+\begin{equation}\label{eq:symmetric-inner-bounds}
+ (1-\theta)\|c_1^{1/2}Yc_2^{1/2}\|_{\rm HS}^2
+   \le\langle Y,\mathcal S_{c_1,c_2}(Y)\rangle_{\R}
+   \le(1+\theta)\|c_1^{1/2}Yc_2^{1/2}\|_{\rm HS}^2
+ \qquad (Y\in M_m(\C)).
+\end{equation}
+Thus $\mathcal S_{c_1,c_2}$ is strictly positive definite and invertible as a real-linear map on $M_m(\C)$, and completing the square yields
+\begin{equation}\label{eq:symmetric-inner-maximum}
+ \begin{aligned}
+ \frac12\Tr_m\bigl(a_0^*h_{c_1,c_2}+h_{c_1,c_2}^*a_0\bigr)
+   =\max_{Y\in M_m(\C)}\Bigl\{&\Tr_m\bigl(a_0^*Y+Y^*a_0\bigr)-\Tr_m(Y^*c_1Yc_2)\\
+     &-\frac12\Tr_m\bigl(Y^*\rho(Y^*)+Y\rho^*(Y)\bigr)\Bigr\},
+ \end{aligned}
+\end{equation}
+attained uniquely at $Y=h_{c_1,c_2}=\mathcal S_{c_1,c_2}^{-1}(a_0)$.
+
+Note that whenever $g\in GL_m(\C)$ and $c:=gg^*>0$, the matrix $u:=g^{-1}c^{1/2}$ satisfies $uu^*=g^{-1}c(g^*)^{-1}=1_m$, so $u\in U(m)$, $c^{1/2}=gu$ and $c^{-1/2}=u^*g^{-1}=(g^*)^{-1}u$.
+Given any $g_1,g_2\in GL_m(\C)$, put $\widetilde S:=g_1Sg_2^*$ (coefficients $\widetilde a_k=g_1a_kg_2^*$) and $\widetilde c_j:=g_jc_jg_j^*=(g_jc_j^{1/2})(g_jc_j^{1/2})^*>0$ ($j=1,2$).
+With $v_j:=(g_jc_j^{1/2})^{-1}\widetilde c_j^{1/2}\in U(m)$, we have $\widetilde c_j^{-1/2}g_j=v_j^*c_j^{-1/2}$ and $g_j^*\widetilde c_j^{-1/2}=c_j^{-1/2}v_j$, so $\mathcal C_{\widetilde c_1}^{-1/2}\eta_{\widetilde S}\mathcal C_{\widetilde c_2}^{-1/2}(x)=v_1^*(\mathcal C_{c_1}^{-1/2}\eta\mathcal C_{c_2}^{-1/2}(v_2xv_2^*))v_1$ has the same Hilbert--Schmidt operator norm as $\mathcal C_{c_1}^{-1/2}\eta\mathcal C_{c_2}^{-1/2}$; hence $(c_1,c_2)\in\mathcal D_\eta$ if and only if $(\widetilde c_1,\widetilde c_2)\in\mathcal D_{\eta_{\widetilde S}}$.
+Moreover, $\widetilde Y:=g_1^{-*}h_{c_1,c_2}g_2^{-1}$ solves $\widetilde c_1\widetilde Y\widetilde c_2+\rho_{\widetilde S}(\widetilde Y^*)=g_1(c_1h_{c_1,c_2}c_2+\rho(h_{c_1,c_2}^*))g_2^*=g_1a_0g_2^*$ and satisfies $\Tr_m((g_1a_0g_2^*)^*\widetilde Y)=\Tr_m(a_0^*h_{c_1,c_2})$, proving the $GL_m(\C)\times GL_m(\C)$ transformation law
+\begin{equation}\label{eq:symmetric-gl-equivariance}
+ \mathcal W_{g_1Sg_2^*}(g_1c_1g_1^*,g_2c_2g_2^*)
+   =\mathcal W_S(c_1,c_2)+\log|\det g_1|^2+\log|\det g_2|^2.
+\end{equation}
+Specializing \eqref{eq:symmetric-gl-equivariance} to $g_1=u_1\in U(m)$ and $g_2=u_2\in U(m)$, together with $h_{c_1,c_2}(e^{i\theta}S)=e^{i\theta}h_{c_1,c_2}(S)$ ($\theta\in\R$) and $h_{c_2,c_1}(S^*)=h_{c_1,c_2}(S)^*$, proves the three symmetry identities \eqref{eq:symmetric-symmetries} (which transfer to $\mathcal W_S\circ\Phi$ by uniqueness of positive geometric means and generate full $O(2)$ invariance on $(S_1,S_2)$).
+
+\subsection{Geodesic convexity of the strict domain and regularized objective}
+Take any two points $(c_1^{(0)},c_2^{(0)}),(c_1^{(1)},c_2^{(1)})\in\mathcal D_\eta$, set $k_j:=\log((c_j^{(0)})^{-1/2}c_j^{(1)}(c_j^{(0)})^{-1/2})$ ($j=1,2$), and join them by the product positive-cone geodesic $c_j(t):=(c_j^{(0)})^{1/2}e^{tk_j}(c_j^{(0)})^{1/2}>0$ ($t\in\R$).
+Putting $g_j(t):=(c_j^{(0)})^{1/2}e^{tk_j/2}\in GL_m(\C)$ gives $c_j(t)=g_j(t)g_j(t)^*$, so $u_j(t):=g_j(t)^{-1}c_j(t)^{1/2}\in U(m)$ satisfies $c_j(t)^{-1/2}=u_j(t)^*e^{-tk_j/2}(c_j^{(0)})^{-1/2}=(c_j^{(0)})^{-1/2}e^{-tk_j/2}u_j(t)$.
 Consequently,
-\begin{equation}\label{eq:quadratic-lower-bound}
- B_{\varepsilon,c}(Y)\ge
-           \varepsilon^2\Tr_m(Y^*Yc^{-1})>0\qquad(Y\ne0).
-\end{equation}
-Thus $\mathcal L_{\varepsilon,c}$ is invertible as a real-linear map on $M_m(\C)$.
-Its unique solution $Y=Y_{\varepsilon,c}$ at right-hand side $a_0$ depends smoothly on $c$.
-In particular, $\varepsilon=1$, $c=b$ proves the asserted invertibility of $\mathcal T_b$.
-
-Define
-\begin{equation}\label{eq:regularized-objective}
- \mathcal F_\varepsilon(c):=\log\det C-\log\det c
-       +\Tr_m c-m+\operatorname{Re}\Tr_m(a_0^*Y_{\varepsilon,c}).
-\end{equation}
-Completing the square in the real inner product gives
-\begin{equation}\label{eq:inner-maximum}
- \operatorname{Re}\Tr_m(a_0^*Y_{\varepsilon,c})
- =\max_Y\{2\operatorname{Re}\Tr_m(a_0^*Y)-B_{\varepsilon,c}(Y)\}
- \ge0.
-\end{equation}
-Hence
 \[
- \mathcal F_\varepsilon(c)\ge
- m\log\varepsilon^2+\Tr_m c-\log\det c-m.
+ \mathcal C_{c_1(t)}^{-1/2}\eta\mathcal C_{c_2(t)}^{-1/2}(x)
+   =u_1(t)^*\Bigl(M(t)\bigl(u_2(t)xu_2(t)^*\bigr)\Bigr)u_1(t),
 \]
-Since $t-\log t\rightarrow+\infty$ as $t\downarrow0$ or $t\rightarrow\infty$, every sublevel set is contained in $\{\alpha 1_m\le c\le\beta 1_m\}$ for some $0<\alpha\le\beta<\infty$.
-Continuity then shows that $\mathcal F_\varepsilon$ attains a global minimum in the positive cone.
+where $\widetilde\eta_0:=\mathcal C_{c_1^{(0)}}^{-1/2}\eta\mathcal C_{c_2^{(0)}}^{-1/2}$ and $M(t)(x):=e^{-tk_1/2}\widetilde\eta_0(e^{-tk_2/2}xe^{-tk_2/2})e^{-tk_1/2}$.
+Because left multiplication $L_{k_j}(x):=k_jx$ and right multiplication $R_{k_j}(x):=xk_j$ commute and are Hilbert--Schmidt selfadjoint on $M_m(\C)$, the operator $H_j:=\frac12(L_{k_j}+R_{k_j})$ is Hilbert--Schmidt selfadjoint with $e^{-zH_j}(x)=e^{-zk_j/2}xe^{-zk_j/2}$ for all $z\in\C$, so $M(t)=e^{-tH_1}\widetilde\eta_0e^{-tH_2}$ and $\|\mathcal C_{c_1(t)}^{-1/2}\eta\mathcal C_{c_2(t)}^{-1/2}\|_{2\to 2}=\|M(t)\|_{2\to 2}$.
 
-\subsection{Critical points and the resolvent solution}
-We now identify every critical point of $\mathcal F_\varepsilon$ through a real Dyson action on block matrices.
-Put $J_{2m}:=\operatorname{diag}(1_m,-1_m)$ and define the real vector subspace
+Let $a:=\max\{\|M(0)\|_{2\to 2},\|M(1)\|_{2\to 2}\}<1$.
+If $a=0$, then $\widetilde\eta_0=0$ and $\|M(t)\|_{2\to 2}=0<1$ for all $t$.
+If $a>0$, fix unit vectors $\xi,\zeta\in(M_m(\C),\|\cdot\|_{\rm HS})$ and consider the entire function $g(z):=\langle\xi,e^{-zH_1}\widetilde\eta_0e^{-zH_2}\zeta\rangle$ ($z=x+iy$).
+Since $e^{-iyH_j}$ is unitary for all $y\in\R$, $\|e^{-(x+iy)H_1}\widetilde\eta_0e^{-(x+iy)H_2}\|_{2\to 2}=\|M(x)\|_{2\to 2}$, so $|g(x+iy)|\le K:=\sup_{0\le x\le1}\|M(x)\|_{2\to 2}<\infty$ on $0\le x\le1$ and $|g(x+iy)|\le a$ when $x\in\{0,1\}$.
+For each $\delta>0$, $g_\delta(z):=e^{\delta(z^2-1)}g(z)$ satisfies $|e^{\delta(z^2-1)}|=e^{\delta(x^2-1-y^2)}\le e^{-\delta y^2}$ on $0\le x\le1$; choosing $R>0$ with $Ke^{-\delta R^2}\le a$ and applying the maximum modulus principle on $[0,1]\times[-R,R]$ yields $|g_\delta(t)|\le a$ for all $t\in[0,1]$.
+Letting $\delta\downarrow0$ and taking the supremum over unit $\xi,\zeta$ proves $\|M(t)\|_{2\to 2}\le a<1$ for all $t\in[0,1]$.
+Thus $\mathcal D_\eta$ is geodesically convex (and hence path-connected), and it is nonempty since $(t1_m,t1_m)\in\mathcal D_\eta$ for large $t>0$.
+
+Now fix any product geodesic segment $\gamma(t)=(c_1(t),c_2(t))$ in $\mathcal D_\eta$ with $(b_1(t),b_2(t)):=\Psi_{\rm inv}(\gamma(t))$, and let $t_0$ be any point in its domain.
+Setting $g_{j,0}:=(c_j^{(0)})^{1/2}e^{t_0k_j/2}$ and $c_{j,0}:=c_j(t_0)=g_{j,0}g_{j,0}^*$, the unitary $u_{j,0}:=c_{j,0}^{-1/2}g_{j,0}\in U(m)$ and selfadjoint matrix $\tilde k_j:=u_{j,0}k_ju_{j,0}^*$ reparametrize the geodesic around $t_0$ as
 \[
- \mathcal S:=\{\mathscr R\in M_{2m}(\C):J_{2m}\mathscr R^*J_{2m}=-\mathscr R\}.
+ c_j(t_0+s)=g_{j,0}e^{sk_j}g_{j,0}^*=c_{j,0}^{1/2}u_{j,0}e^{sk_j}u_{j,0}^*c_{j,0}^{1/2}=c_{j,0}^{1/2}e^{s\tilde k_j}c_{j,0}^{1/2}
+ \qquad (s\in\R).
 \]
-Writing $\mathscr R$ in $m\times m$ blocks shows that $\mathcal S$ consists precisely of the matrices
-\begin{equation}\label{eq:physical-block}
- \mathscr R_\varepsilon(P,Y,c)
-   :=\begin{pmatrix}i\varepsilon P&Y\\Y^*&ic/\varepsilon\end{pmatrix},
- \qquad P=P^*,\quad c=c^*,\quad Y\in M_m(\C).
+By \eqref{eq:symmetric-gl-equivariance} with $g_j=c_{j,0}^{-1/2}$ ($\widetilde S:=c_{1,0}^{-1/2}Sc_{2,0}^{-1/2}$, $\theta:=\|\eta_{\widetilde S}\|_{2\to 2}<1$), $\mathcal W_S(\gamma(t_0+s))=\mathcal W_{\widetilde S}(e^{s\tilde k_1},e^{s\tilde k_2})+\log\det c_{1,0}+\log\det c_{2,0}$.
+Here $\log\det e^{s\tilde k_1}+\log\det e^{s\tilde k_2}=s\Tr_m(\tilde k_1+\tilde k_2)$ is affine in $s$, while $\mathcal S(s)(Z):=e^{s\tilde k_1}Ze^{s\tilde k_2}+\rho_{\widetilde S}(Z^*)$ satisfies $\mathcal S(0)=\mathcal S_{1,1,\widetilde S}$, $\mathcal S'(0)(Z)=\tilde k_1Z+Z\tilde k_2=:\mathcal L(Z)$ and $\mathcal S''(0)(Z)=\tilde k_1^2Z+2\tilde k_1Z\tilde k_2+Z\tilde k_2^2=\mathcal L^2(Z)$, with $\mathcal L$ selfadjoint for $\langle\cdot,\cdot\rangle_{\R}$.
+Differentiating $\mathcal S(s)\widetilde Y(s)=\widetilde a_0$ twice at $s=0$ ($\widetilde Y'(0)=-\mathcal S(0)^{-1}\mathcal L\widetilde Y(0)$ and $\mathcal S(0)\widetilde Y''(0)=(2\mathcal L\mathcal S(0)^{-1}\mathcal L-\mathcal L^2)\widetilde Y(0)$) gives, for $q(s):=\langle\widetilde a_0,\widetilde Y(s)\rangle_{\R}=\langle\mathcal S(0)\widetilde Y(0),\widetilde Y(s)\rangle_{\R}$,
+\begin{equation}\label{eq:geodesic-w-convexity}
+ \frac{d^2}{dt^2}\Big|_{t=t_0}\mathcal W_S(\gamma(t))
+   =\Bigl\langle\mathcal L\bigl(\widetilde Y(0)\bigr),\;\bigl(2\mathcal S_{1,1,\widetilde S}^{-1}-\id\bigr)\mathcal L\bigl(\widetilde Y(0)\bigr)\Bigr\rangle_{\R}
+   \ge\frac{1-\theta}{1+\theta}\bigl\|\tilde k_1\widetilde Y(0)+\widetilde Y(0)\tilde k_2\bigr\|_{\rm HS}^2\ge0,
 \end{equation}
-Notice that $\mathcal S$ is closed under taking adjoints: if $J_{2m}X^*J_{2m}=-X$, then taking adjoints gives $J_{2m}(X^*)^*J_{2m}=-X^*$.
+because $\mathcal S_{1,1,\widetilde S}\le(1+\theta)\id$ by \eqref{eq:symmetric-inner-bounds}, whence $2\mathcal S_{1,1,\widetilde S}^{-1}-\id\ge\frac{1-\theta}{1+\theta}\id>0$.
 
-Let $\mathcal U_\varepsilon\subset\mathcal S$ be the open subset defined by $c>0$ and $M:=P+Yc^{-1}Y^*>0$.
-The map $\Phi_\varepsilon:\{M>0\}\times M_m(\C)\times\{c>0\}\to\mathcal U_\varepsilon$ given by $\Phi_\varepsilon(M,Y,c):=\mathscr R_\varepsilon(M-Yc^{-1}Y^*,Y,c)$ is a smooth diffeomorphism onto $\mathcal U_\varepsilon$, with inverse $\mathscr R_\varepsilon(P,Y,c)\mapsto(P+Yc^{-1}Y^*,Y,c)$.
-For $\mathscr R=\Phi_\varepsilon(M,Y,c)\in\mathcal U_\varepsilon$, the Schur complement of $ic/\varepsilon$ is $i\varepsilon P-Y(ic/\varepsilon)^{-1}Y^*=i\varepsilon M$, so $\det\mathscr R=(-1)^m\det M\det c\ne0$.
-Hence every $\mathscr R\in\mathcal U_\varepsilon$ is invertible and satisfies $-\log|\det\mathscr R|=-\log\det M-\log\det c$.
-
-On $\mathcal U_\varepsilon$, define the real Dyson action
-\begin{equation}\label{eq:chiral-dyson-action}
- \Psi_\varepsilon(\mathscr R)
-   :=-\log|\det\mathscr R|
-     -\tfrac12\operatorname{Re}\Tr_{2m}(\Theta(\mathscr R)\mathscr R)
-     +\operatorname{Re}\Tr_{2m}((A-i\varepsilon1_{2m})\mathscr R)
-     -2m.
+In the same way, put $c_0:=\operatorname{diag}(c_{1,0},c_{2,0})$, $\tilde k:=\operatorname{diag}(\tilde k_1,\tilde k_2)$, $\widetilde\Theta_0:=\mathcal C_{c_0^{-1/2}}\Theta\mathcal C_{c_0^{-1/2}}$ ($\|\widetilde\Theta_0\|_{2\to 2}=\theta<1$) and $\widetilde b(s):=c_0^{1/2}\operatorname{diag}(b_1(t_0+s),b_2(t_0+s))c_0^{1/2}>0$.
+Conjugating $(\mathcal C_{c(t_0+s)}-\Theta)(\operatorname{diag}(b_1(t_0+s),b_2(t_0+s)))=1_{2m}$ by $\mathcal C_{c_0^{-1/2}}$ yields $\mathcal A(s)\widetilde b(s)=c_0^{-1}$, where $\mathcal A(s)(X):=e^{s\tilde k}Xe^{s\tilde k}-\widetilde\Theta_0(X)$ satisfies $\mathcal A(0)=\id-\widetilde\Theta_0\le(1+\theta)\id$, $\mathcal A'(0)(X)=\tilde kX+X\tilde k=:L_{\tilde k}(X)$ and $\mathcal A''(0)=L_{\tilde k}^2$.
+Since $\Tr_m(b_1(t_0+s)+b_2(t_0+s))=\langle c_0^{-1},\widetilde b(s)\rangle=\langle\mathcal A(0)\widetilde b(0),\widetilde b(s)\rangle$, differentiating twice at $s=0$ yields
+\begin{equation}\label{eq:geodesic-b-convexity}
+ \frac{d^2}{dt^2}\Big|_{t=t_0}\Tr_m\bigl(b_1(t)+b_2(t)\bigr)
+   =\Bigl\langle L_{\tilde k}\bigl(\widetilde b(0)\bigr),\;\bigl(2(\id-\widetilde\Theta_0)^{-1}-\id\bigr)L_{\tilde k}\bigl(\widetilde b(0)\bigr)\Bigr\rangle
+   \ge\frac{1-\theta}{1+\theta}\bigl\|\tilde k\widetilde b(0)+\widetilde b(0)\tilde k\bigr\|_{\rm HS}^2.
 \end{equation}
-Direct block multiplication with \eqref{eq:full-covariance} gives
+In an eigenbasis of $\widetilde b(0)>0$ (with positive eigenvalues $\beta_p>0$), $(\tilde k\widetilde b(0)+\widetilde b(0)\tilde k)_{pq}=(\beta_p+\beta_q)\tilde k_{pq}$, so $\tilde k\widetilde b(0)+\widetilde b(0)\tilde k=0$ if and only if $\tilde k=0$, that is, $(k_1,k_2)=(0,0)$.
+Hence $\mathcal W_S$ is geodesically convex on $\mathcal D_\eta$, and $\Tr_m(b_1+b_2)\circ\Psi_{\rm inv}$ is strictly geodesically convex on $\mathcal D_\eta$.
+
+\subsection{Resolvent stationarity and the symmetric determinant formula}
+Fix $\varepsilon>0$, and define on $\{b_1,b_2>0\}$ and on $\mathcal D_\eta$ the symmetric regularized objective
 \[
- \operatorname{Re}\Tr_{2m}((A-i\varepsilon1_{2m})\mathscr R)
-   =2\operatorname{Re}\Tr_m(a_0^*Y)+\varepsilon^2\Tr_m P+\Tr_m c
+ \mathcal G_\varepsilon(b_1,b_2):=\mathcal W_S\bigl(\Phi(b_1,b_2)\bigr)+\frac{\varepsilon^2}{2}\Tr_m(b_1+b_2),\qquad
+ \widetilde{\mathcal G}_\varepsilon(c_1,c_2):=\mathcal G_\varepsilon\bigl(\Psi_{\rm inv}(c_1,c_2)\bigr).
 \]
-and
-\[
- \tfrac12\operatorname{Re}\Tr_{2m}(\Theta(\mathscr R)\mathscr R)
-   =-\Tr_m(P\eta(c))+\operatorname{Re}\Tr_m(Y^*\rho(Y^*)).
-\]
-Combining the $P$-terms into $\Tr_m(PC)$ and substituting $P=M-Yc^{-1}Y^*$ transforms $\widetilde\Psi_\varepsilon(M,Y,c):=\Psi_\varepsilon(\Phi_\varepsilon(M,Y,c))$ into the decoupled sum
-\begin{equation}\label{eq:decoupled-action}
- \begin{split}
- \widetilde\Psi_\varepsilon(M,Y,c)
-   ={}&(-\log\det M+\Tr_m(MC)-m)\\
-      &+(-\log\det c+\Tr_m c-m)\\
-      &+(2\operatorname{Re}\Tr_m(a_0^*Y)-B_{\varepsilon,c}(Y)).
- \end{split}
+By \eqref{eq:geodesic-w-convexity} and \eqref{eq:geodesic-b-convexity}, $\widetilde{\mathcal G}_\varepsilon$ is smooth and strictly geodesically convex on the geodesically convex open set $\mathcal D_\eta$: if $(c_1^*,c_2^*)\in\mathcal D_\eta$ satisfies $D\widetilde{\mathcal G}_\varepsilon(c_1^*,c_2^*)=0$, then along the unique product geodesic $\gamma:[0,1]\rightarrow\mathcal D_\eta$ joining $(c_1^*,c_2^*)$ to any other $(c_1,c_2)\in\mathcal D_\eta$, $\phi(t):=\widetilde{\mathcal G}_\varepsilon(\gamma(t))$ satisfies $\phi'(0)=0$ and $\phi''(t)>0$ on $[0,1]$, so $\widetilde{\mathcal G}_\varepsilon(c_1,c_2)-\widetilde{\mathcal G}_\varepsilon(c_1^*,c_2^*)=\int_0^1(1-t)\phi''(t)\dd t>0$.
+Thus any critical point of $\widetilde{\mathcal G}_\varepsilon$ in $\mathcal D_\eta$ is automatically its unique global minimizer and unique critical point on $\mathcal D_\eta$.
+
+At $(c_1,c_2)\in\mathcal D_\eta$ with $Y:=h_{c_1,c_2}$ and $b:=\operatorname{diag}(b_1,b_2)=(\mathcal C_c-\Theta)^{-1}(1_{2m})$, vanishing of the inner first variation in \eqref{eq:symmetric-inner-maximum} at $Y$ gives, in arbitrary selfadjoint directions $(\delta c_1,\delta c_2)$,
+\begin{equation}\label{eq:symmetric-w-variation}
+ D\mathcal W_S(c_1,c_2)[\delta c_1,\delta c_2]
+   =\Tr_m\bigl((c_1^{-1}-Yc_2Y^*)\delta c_1\bigr)
+    +\Tr_m\bigl((c_2^{-1}-Y^*c_1Y)\delta c_2\bigr).
 \end{equation}
-For fixed $c>0$, the variables $M>0$ and $Y\in M_m(\C)$ are completely decoupled.
-Setting $X:=C^{1/2}MC^{1/2}>0$ gives $-\log\det M+\Tr_m(MC)-m=\log\det C+(-\log\det X+\Tr_m X-m)\ge\log\det C$ by the scalar inequality $\lambda-1-\log\lambda\ge0$ on the eigenvalues of $X$, with unique minimizer $M=C^{-1}$.
-By \eqref{eq:inner-maximum}, the unique maximizer over $Y$ is $Y=Y_{\varepsilon,c}$ with value $\operatorname{Re}\Tr_m(a_0^*Y_{\varepsilon,c})$.
-Therefore, for every $c>0$,
-\begin{equation}\label{eq:saddle-representation}
- \mathcal F_\varepsilon(c)
-   =\min_{M>0}\max_{Y\in M_m(\C)}\widetilde\Psi_\varepsilon(M,Y,c)
-   =\widetilde\Psi_\varepsilon(C^{-1},Y_{\varepsilon,c},c).
+Differentiating $(\mathcal C_c-\Theta)(b)=1_{2m}$ gives $(\mathcal C_c-\Theta)(\delta b)=-((\delta c)bc+cb(\delta c))$, and Hilbert--Schmidt selfadjointness of $\mathcal C_c-\Theta$ yields
+\[
+ D\Tr_m(b_1+b_2)[\delta c_1,\delta c_2]
+   =\langle 1_{2m},\delta b\rangle
+   =\bigl\langle b,(\mathcal C_c-\Theta)(\delta b)\bigr\rangle
+   =-2\Tr_m(b_1c_1b_1\delta c_1)-2\Tr_m(b_2c_2b_2\delta c_2).
+\]
+Consequently, $(c_1,c_2)\in\mathcal D_\eta$ is a critical point of $\widetilde{\mathcal G}_\varepsilon$ if and only if
+\begin{equation}\label{eq:symmetric-reg-critical}
+ c_1^{-1}=Yc_2Y^*+\varepsilon^2 b_1c_1b_1,\qquad
+ c_2^{-1}=Y^*c_1Y+\varepsilon^2 b_2c_2b_2.
 \end{equation}
 
-Now fix any critical point $c>0$ of $\mathcal F_\varepsilon$, and set $Y:=Y_{\varepsilon,c}$,
-\begin{equation}\label{eq:auxiliary-P}
- P:=C^{-1}-Yc^{-1}Y^*,
-\end{equation}
-and $\mathscr R:=\Phi_\varepsilon(C^{-1},Y,c)=\mathscr R_\varepsilon(P,Y,c)\in\mathcal U_\varepsilon$.
-At $(C^{-1},Y,c)$, the partial derivatives $\partial_M\widetilde\Psi_\varepsilon$ and $\partial_Y\widetilde\Psi_\varepsilon$ vanish by interior extremality, and differentiating \eqref{eq:saddle-representation} by the chain rule gives $\partial_c\widetilde\Psi_\varepsilon=0$.
-Because $\Phi_\varepsilon$ is a diffeomorphism onto the open subset $\mathcal U_\varepsilon\subset\mathcal S$, it follows that $d\Psi_\varepsilon(\mathscr R)[\delta\mathscr R]=0$ for every $\delta\mathscr R\in\mathcal S$.
-Differentiating \eqref{eq:chiral-dyson-action} along $\mathscr R+t\,\delta\mathscr R$ and using the bilinear trace symmetry $\Tr_{2m}(\Theta(X)Z)=\Tr_{2m}(X\Theta(Z))$ yields
-\[
- 0=d\Psi_\varepsilon(\mathscr R)[\delta\mathscr R]
-  =\operatorname{Re}\Tr_{2m}(\mathscr G\,\delta\mathscr R),
+Now form the expected resolvent $\mathscr R_\varepsilon:=-G_\varepsilon=E_{2m}((\mathscr H-i\varepsilon 1_{2m})^{-1})$.
+Because $\mathscr H^2=\operatorname{diag}(SS^*,S^*S)$ and $(\mathscr H-i\varepsilon 1_{2m})^{-1}=\mathscr H(\mathscr H^2+\varepsilon^2 1_{2m})^{-1}+i\varepsilon(\mathscr H^2+\varepsilon^2 1_{2m})^{-1}$,
+\begin{equation}\label{eq:symmetric-resolvent-blocks}
+ \mathscr R_\varepsilon=\begin{pmatrix}iQ_1&Y_\varepsilon\\Y_\varepsilon^*&iQ_2\end{pmatrix},
  \qquad
- \mathscr G:=-\mathscr R^{-1}-\Theta(\mathscr R)+A-i\varepsilon1_{2m}.
-\]
-Each term of $\mathscr G$ lies in $\mathcal S$: taking inverses in $J_{2m}\mathscr R^*J_{2m}=-\mathscr R$ gives $J_{2m}(\mathscr R^{-1})^*J_{2m}=-\mathscr R^{-1}$, the relations $A^*=A$, $B_j^*=B_j$, $J_{2m}AJ_{2m}=-A$ and $J_{2m}B_jJ_{2m}=-B_j$ give $J_{2m}A^*J_{2m}=-A$ and $J_{2m}\Theta(\mathscr R)^*J_{2m}=\sum_j(-B_j)(-\mathscr R)(-B_j)=-\Theta(\mathscr R)$, and $J_{2m}(-i\varepsilon1_{2m})^*J_{2m}=i\varepsilon1_{2m}$.
-Hence $\mathscr G\in\mathcal S$, and therefore also $\mathscr G^*\in\mathcal S$.
-Testing $\delta\mathscr R=\mathscr G^*$ gives $0=\operatorname{Re}\Tr_{2m}(\mathscr G\mathscr G^*)=\Tr_{2m}(\mathscr G\mathscr G^*)$, so $\mathscr G=0$, that is,
-\begin{equation}\label{eq:critical-dyson}
- \mathscr R^{-1}=A-\Theta(\mathscr R)-i\varepsilon1_{2m}.
+ Q_1:=\varepsilon b_{1,\varepsilon}>0,\quad
+ Q_2:=\varepsilon b_{2,\varepsilon}>0,\quad
+ Y_\varepsilon:=E_m\bigl((SS^*+\varepsilon^2 1_m)^{-1}S\bigr),
 \end{equation}
-
-We next prove that $P$ is positive definite.
-The vanishing $c$-variation $\partial_c\widetilde\Psi_\varepsilon=0$ of \eqref{eq:decoupled-action} in every selfadjoint direction at fixed $(C^{-1},Y)$ gives
-\begin{equation}\label{eq:regularized-critical}
- c^{-1}=1_m+\eta^*(P)+c^{-1}Y^*CYc^{-1}.
+where $b_{1,\varepsilon}:=E_m((SS^*+\varepsilon^2 1_m)^{-1})>0$ and $b_{2,\varepsilon}:=E_m((S^*S+\varepsilon^2 1_m)^{-1})>0$.
+By \eqref{eq:dyson-general} at $w=i\varepsilon$, $\mathscr R_\varepsilon$ solves the Dyson equation
+\begin{equation}\label{eq:symmetric-dyson-inverse}
+ \mathscr R_\varepsilon^{-1}
+   =A-\Theta(\mathscr R_\varepsilon)-i\varepsilon 1_{2m}
+   =\begin{pmatrix}-iB_1&D\\D^*&-iB_2\end{pmatrix},
 \end{equation}
-Indeed, in a selfadjoint direction $k$, the terms involving the derivative of $C$ combine to $\Tr_m(\eta^*(P)k)$, and the derivative of $c^{-1}$ in the quadratic form contributes $\Tr_m(c^{-1}Y^*CYc^{-1}k)$.
-Set
+with $B_1:=\varepsilon 1_m+\eta(Q_2)=\varepsilon(1_m+\eta(b_{2,\varepsilon}))>0$, $B_2:=\varepsilon 1_m+\eta^*(Q_1)=\varepsilon(1_m+\eta^*(b_{1,\varepsilon}))>0$ and $D:=a_0-\rho(Y_\varepsilon^*)$.
+Put $(c_{1,\varepsilon},c_{2,\varepsilon}):=\Phi(b_{1,\varepsilon},b_{2,\varepsilon})\in\mathcal D_\eta$, $P_j:=Q_j^{1/2}c_{j,\varepsilon}Q_j^{1/2}=(Q_j^{1/2}B_jQ_j^{1/2})^{1/2}>0$ ($j=1,2$) and $\widetilde Y:=Q_1^{-1/2}Y_\varepsilon Q_2^{-1/2}$.
+The $(1,2)$-blocks of $\mathscr R_\varepsilon\mathscr R_\varepsilon^{-1}=1_{2m}$ and $\mathscr R_\varepsilon^{-1}\mathscr R_\varepsilon=1_{2m}$ give $Q_1^{-1}Y_\varepsilon B_2=D=B_1Y_\varepsilon Q_2^{-1}$.
+Multiplying on the left by $Q_1^{1/2}$ and on the right by $Q_2^{1/2}$ gives $\widetilde YP_2^2=P_1^2\widetilde Y$; in orthonormal eigenbases $P_1u_p=\lambda_pu_p$ and $P_2v_q=\mu_qv_q$ ($\lambda_p,\mu_q>0$), $(\lambda_p^2-\mu_q^2)\langle u_p,\widetilde Yv_q\rangle=0$ implies $(\lambda_p-\mu_q)\langle u_p,\widetilde Yv_q\rangle=0$, so
+\begin{equation}\label{eq:symmetric-p-commutation}
+ P_1\widetilde Y=\widetilde YP_2,\qquad
+ \widetilde Y^*P_1=P_2\widetilde Y^*.
+\end{equation}
+Identity \eqref{eq:symmetric-p-commutation} yields three immediate consequences.
+First,
 \[
- U:=C^{1/2}Yc^{-1/2},\qquad
- \Phi(x):=C^{-1/2}\eta(c^{1/2}xc^{1/2})C^{-1/2}.
+ c_{1,\varepsilon}Y_\varepsilon c_{2,\varepsilon}
+   =Q_1^{-1/2}P_1\widetilde YP_2Q_2^{-1/2}
+   =Q_1^{-1/2}\widetilde YP_2^2Q_2^{-1/2}
+   =Q_1^{-1}Y_\varepsilon B_2
+   =D
+   =a_0-\rho(Y_\varepsilon^*),
 \]
-Then $P=C^{-1/2}(1_m-UU^*)C^{-1/2}$, the linear map $\Phi$ is positive and satisfies
-\begin{equation}\label{eq:sign-fixed-point}
- \Phi(1_m)=1_m-\varepsilon^2C^{-1}\le1_m,
+so $h_{c_{1,\varepsilon},c_{2,\varepsilon}}=Y_\varepsilon$.
+Second, multiplying the $(1,1)$-block $Q_1B_1+Y_\varepsilon D^*=1_m$ of $\mathscr R_\varepsilon\mathscr R_\varepsilon^{-1}=1_{2m}$ on the left by $Q_1^{-1/2}$ and on the right by $Q_1^{1/2}$ and using $D^*=Q_2^{-1/2}P_2\widetilde Y^*P_1Q_1^{-1/2}$ together with \eqref{eq:symmetric-p-commutation} gives
+\begin{equation}\label{eq:symmetric-p-unitarity}
+ P_1^2+P_1\widetilde Y\widetilde Y^*P_1=1_m,\qquad
+ P_2^2+P_2\widetilde Y^*\widetilde YP_2=1_m.
 \end{equation}
-and conjugating \eqref{eq:regularized-critical} by $c^{1/2}$ gives $1_m-U^*U=c+\Phi^*(1_m-UU^*)$, equivalently
-\[
- U^*U-1_m=-c+\Phi^*(UU^*-1_m).
-\]
-Let $e:=\mathbf{1}_{[0,\infty)}(U^*U-1_m)$ be the spectral projection of the selfadjoint matrix $U^*U-1_m$ for the closed half-line $[0,\infty)$, and write $X_+:=\tfrac12(|X|+X)$ for the positive part of a selfadjoint matrix $X$.
-Then $e(U^*U-1_m)=(U^*U-1_m)_+$, $UU^*-1_m\le(UU^*-1_m)_+$, and positivity of $\Phi$ together with $0\le e\le1_m$ and \eqref{eq:sign-fixed-point} gives $0\le\Phi(e)\le\Phi(1_m)\le1_m$.
-Multiplying the displayed identity by $e$ and taking the trace yields
-\[
- \begin{split}
- \Tr_m((U^*U-1_m)_+)
-   &=-\Tr_m(ec)+\Tr_m(\Phi(e)(UU^*-1_m))\\
-   &\le-\Tr_m(ec)+\Tr_m(\Phi(e)(UU^*-1_m)_+)\\
-   &\le-\Tr_m(ec)+\Tr_m((UU^*-1_m)_+).
- \end{split}
-\]
-Because $U$ is square, $U^*U$ and $UU^*$ have the same eigenvalues with multiplicities, so $\Tr_m((U^*U-1_m)_+)=\Tr_m((UU^*-1_m)_+)$.
-Cancelling this finite nonnegative quantity gives $\Tr_m(c^{1/2}ec^{1/2})=\Tr_m(ec)\le0$, forcing $e=0$.
-Every eigenvalue of $U^*U-1_m$ is therefore strictly negative, so $U^*U<1_m$, hence $UU^*<1_m$ and $P>0$.
-
-Since $P>0$ and $c>0$, we have $\operatorname{Im}\mathscr R=\operatorname{diag}(\varepsilon P,c/\varepsilon)>0$, so by \eqref{eq:critical-dyson}, $-\mathscr R$ is the unique resolvent solution of \eqref{eq:dyson-general} at $i\varepsilon$.
-Thus $\mathscr R=E_{2m}((\mathscr H-i\varepsilon1_{2m})^{-1})$.
-The operator block inverse yields
-\begin{equation}\label{eq:regularized-optimizer}
- \begin{split}
- P_\varepsilon&=E_m((SS^*+\varepsilon^21_m)^{-1}),\\
- Y_\varepsilon&=E_m((SS^*+\varepsilon^21_m)^{-1}S),\\
- c_\varepsilon&=\varepsilon^2E_m((S^*S+\varepsilon^21_m)^{-1}).
- \end{split}
-\end{equation}
-Every critical point therefore has the same $c=c_\varepsilon$.
-Since a minimum exists, $c_\varepsilon$ is the unique minimizer and the unique critical point of $\mathcal F_\varepsilon$.
-
-\subsection{The minimum value and removal of regularization}
-Evaluate \eqref{eq:chiral-dyson-action} and \eqref{eq:critical-dyson} at the unique minimizer \eqref{eq:regularized-optimizer}.
-Multiplying \eqref{eq:critical-dyson} on the right by $\mathscr R$ and taking the real part of the trace gives
-\[
- \operatorname{Re}\Tr_{2m}((A-i\varepsilon1_{2m})\mathscr R)-2m
-   =\operatorname{Re}\Tr_{2m}(\Theta(\mathscr R)\mathscr R).
-\]
-Substituting this identity into \eqref{eq:chiral-dyson-action} and applying \eqref{eq:saddle-representation} and \eqref{eq:regularized-primitive} to $G_\varepsilon=-\mathscr R$ immediately proves
-\begin{equation}\label{eq:regularized-minimum}
- \begin{split}
- \min_{c>0}\mathcal F_\varepsilon(c)
-   &=\mathcal F_\varepsilon(c_\varepsilon)
-    =\Psi_\varepsilon(\mathscr R)\\
-   &=-\log|\det\mathscr R|
-     +\tfrac12\operatorname{Re}\Tr_{2m}(\Theta(\mathscr R)\mathscr R)
-    =2m\log\Delta_\varepsilon(S).
- \end{split}
-\end{equation}
-
-The substitution $c=\varepsilon^2b$ is a bijection of the positive cone.
-It gives $C=\varepsilon^2H_b$ and $\mathcal L_{\varepsilon,c}=\mathcal T_b$, hence
-\begin{equation}\label{eq:scaled-minimum}
+Multiplying the first equation on the left by $P_1^{-1}$ gives $P_1^{-1}=\widetilde YP_2\widetilde Y^*+P_1$, and conjugating by $Q_1^{1/2}$ gives $c_{1,\varepsilon}^{-1}=Y_\varepsilon c_{2,\varepsilon}Y_\varepsilon^*+\varepsilon^2 b_{1,\varepsilon}c_{1,\varepsilon}b_{1,\varepsilon}$ (and symmetrically for $c_{2,\varepsilon}^{-1}$).
+Hence $(c_{1,\varepsilon},c_{2,\varepsilon})$ satisfies \eqref{eq:symmetric-reg-critical}, so it is the unique global minimizer of $\widetilde{\mathcal G}_\varepsilon$ on $\mathcal D_\eta$, and $(b_{1,\varepsilon},b_{2,\varepsilon})$ is the unique global minimizer of $\mathcal G_\varepsilon$ on $\{b_1,b_2>0\}$.
+Third, factoring $\mathscr R_\varepsilon=\operatorname{diag}(Q_1^{1/2},Q_2^{1/2})\left(\begin{smallmatrix}i1_m&\widetilde Y\\\widetilde Y^*&i1_m\end{smallmatrix}\right)\operatorname{diag}(Q_1^{1/2},Q_2^{1/2})$ gives $|\det\mathscr R_\varepsilon|=(\det Q_1)(\det Q_2)\det(1_m+\widetilde Y\widetilde Y^*)$, while \eqref{eq:symmetric-p-unitarity} gives $\det(1_m+\widetilde Y\widetilde Y^*)=(\det P_1)^{-1}(\det P_2)^{-1}$, so $-\log|\det\mathscr R_\varepsilon|=\log\det c_{1,\varepsilon}+\log\det c_{2,\varepsilon}$.
+Tracing $Q_1B_1+Y_\varepsilon D^*=1_m$ and $Q_2B_2+Y_\varepsilon^*D=1_m$ gives $\Tr_m(Q_1\eta(Q_2))+\Tr_m(Y_\varepsilon^*c_{1,\varepsilon}Y_\varepsilon c_{2,\varepsilon})=m-\frac{\varepsilon^2}{2}\Tr_m(b_{1,\varepsilon}+b_{2,\varepsilon})$, and substituting this into $\frac12\operatorname{Re}\Tr_{2m}(\Theta(\mathscr R_\varepsilon)\mathscr R_\varepsilon)=-\Tr_m(Q_1\eta(Q_2))-\Tr_m(Y_\varepsilon^*c_{1,\varepsilon}Y_\varepsilon c_{2,\varepsilon})+\frac12\Tr_m(a_0^*Y_\varepsilon+Y_\varepsilon^*a_0)$ and \eqref{eq:regularized-primitive} proves
+\begin{equation}\label{eq:symmetric-regularized-minimum}
  2m\log\Delta_\varepsilon(S)
-      =\min_{b>0}\{\mathcal V(b)+\varepsilon^2\Tr_m b\}.
+   =\min_{b_1,b_2>0}\left\{\mathcal W_S\bigl(\Phi(b_1,b_2)\bigr)+\frac{\varepsilon^2}{2}\Tr_m(b_1+b_2)\right\}
+   =\mathcal G_\varepsilon(b_{1,\varepsilon},b_{2,\varepsilon}).
 \end{equation}
-Let $\alpha:=\inf_{b>0}\mathcal V(b)\in[-\infty,\infty)$.
-The right-hand side is at least $\alpha$.
-For each fixed $b>0$ it is at most $\mathcal V(b)+\varepsilon^2\Tr_m b$, so its upper limit as $\varepsilon\downarrow0$ is at most $\mathcal V(b)$.
-Taking the infimum over fixed trials proves convergence to $\alpha$, also when $\alpha=-\infty$.
-Since the left-hand side decreases to $2m\log\Delta(S)$, we obtain $2m\log\Delta(S)=\inf_{b>0}\mathcal V(b)$.
-Exponentiating proves \eqref{eq:single-determinant}.
 
-\subsection{A critical point forces bounded invertibility}
-Suppose now that $b>0$ is a critical point of $\mathcal V$.
-Write $H:=1_m+\eta(b)$, $Y:=Z_b$, and $P:=H^{-1}-Yb^{-1}Y^*$.
-The same differentiation as above, with the term $\Tr_m c$ absent, gives
-\begin{equation}\label{eq:unregularized-critical}
- b^{-1}=\eta^*(P)+b^{-1}Y^*HYb^{-1}.
-\end{equation}
-Set $U:=H^{1/2}Yb^{-1/2}$, $K:=1_m-U^*U$, $W:=1_m-UU^*$, and $\Phi(x):=H^{-1/2}\eta(b^{1/2}xb^{1/2})H^{-1/2}$.
-Then $P=H^{-1/2}WH^{-1/2}$, conjugating \eqref{eq:unregularized-critical} by $b^{1/2}$ gives $K=\Phi^*(W)$, and because $H\ge1_m$,
-\[
- \Phi(1_m)=1_m-H^{-1}\le(1-\delta)1_m,
- \qquad \delta:=\|H\|^{-1}\in(0,1].
-\]
-Let $e_+:=\mathbf{1}_{(0,\infty)}(K)$ and $e_-:=\mathbf{1}_{(0,\infty)}(-K)$, so that $(e_+-e_-)K=|K|$ and $-1_m\le e_+-e_-\le1_m$.
-Positivity of $\Phi$ gives $-(1-\delta)1_m\le-\Phi(1_m)\le\Phi(e_+-e_-)\le\Phi(1_m)\le(1-\delta)1_m$, hence $\|\Phi(e_+-e_-)\|\le1-\delta$.
-Writing $W=W_+-W_-$ with $W_\pm\ge0$ and $|W|=W_++W_-$, testing $K=\Phi^*(W)$ against $e_+-e_-$ yields
-\[
- \Tr_m|K|
-   =\Tr_m\bigl(\Phi(e_+-e_-)W\bigr)
-   \le\|\Phi(e_+-e_-)\|\Tr_m|W|
-   \le(1-\delta)\Tr_m|W|.
-\]
-Because $U$ is square, $U^*U$ and $UU^*$ have the same eigenvalues with multiplicities, so $K$ and $W$ are isospectral and $\Tr_m|W|=\Tr_m|K|$.
-Since $\delta>0$, this forces $\Tr_m|K|=0$, hence $K=0$.
-Consequently $U$ is unitary, $W=0$, $P=0$, and $Y=H^{-1/2}Ub^{1/2}$ is invertible.
-We have proved
-\begin{equation}\label{eq:boundary-identities}
- b=Y^*(1_m+\eta(b))Y,\qquad
- a_0=Y^{-*}+\rho(Y^*),
-\end{equation}
-where $Y^{-*}:=(Y^*)^{-1}$.
+Put $\alpha:=\inf_{b_1,b_2>0}\mathcal W_S(\Phi(b_1,b_2))\in[-\infty,\infty)$.
+For every $\varepsilon>0$, \eqref{eq:symmetric-regularized-minimum} gives $2m\log\Delta_\varepsilon(S)\ge\alpha$, while for each fixed pair $b_1,b_2>0$ it gives $2m\log\Delta_\varepsilon(S)\le\mathcal W_S(\Phi(b_1,b_2))+\frac{\varepsilon^2}{2}\Tr_m(b_1+b_2)$, whose upper limit as $\varepsilon\downarrow0$ is at most $\mathcal W_S(\Phi(b_1,b_2))$.
+Taking the infimum over $b_1,b_2>0$ and using $\log\Delta_\varepsilon(S)\downarrow\log\Delta(S)$ gives $2m\log\Delta(S)=\alpha=\inf_{(c_1,c_2)\in\mathcal D_\eta}\mathcal W_S(c_1,c_2)$, and exponentiating with \eqref{eq:symmetric-det-match} proves \eqref{eq:main-determinant}.
 
-We now construct an explicit bounded inverse of $S$ on the full Fock space and identify $Y$ and $b$ from its vacuum coefficients.
-Set $x_j:=a_jY^*$ ($1\le j\le n$) and define the positive linear map $\Psi(x):=\sum_{j=1}^n x_jxx_j^*$ on $M_m(\C)$, with Hilbert--Schmidt adjoint $\Psi^*(x)=\sum_{j=1}^n x_j^*xx_j$.
-Multiplying the second identity of \eqref{eq:boundary-identities} on the right by $Y^*$ gives $a_0Y^*=1_m+\sum_{j=1}^n x_j^2$, while the first gives
-\[
- \Psi(H)=\sum_{j=1}^n a_j(Y^*HY)a_j^*=\eta(b)=H-1_m.
-\]
-Because $H=1_m+\eta(b)\ge1_m$, we have $1_m\le H\le\|H\|1_m$, so setting $\theta:=1-\delta=1-\|H\|^{-1}\in[0,1)$ yields $\Psi(H)=H-1_m\le\theta H$.
-By positivity of $\Psi$ and induction on $k\ge0$ (with $0^0:=1$ when $\theta=0$), we obtain $0\le\Psi^k(H)\le\theta^kH$, and hence
-\begin{equation}\label{eq:fock-psi-decay}
- 0\le\Psi^k(1_m)\le\Psi^k(H)\le\theta^kH
- \qquad (k\ge0).
+\subsection{Attainment and the connected minimizer manifold}
+Because $\Phi:\{b_1,b_2>0\}\rightarrow\mathcal D_\eta$ is a real-analytic diffeomorphism and $\mathcal W_S$ is smooth on the open set $\mathcal D_\eta$, condition (i) in Theorem~\ref{thm:main} implies (ii), and by \eqref{eq:symmetric-w-variation}, $(c_1,c_2)\in\mathcal D_\eta$ is a critical point of $\mathcal W_S$ if and only if $c_1^{-1}=Yc_2Y^*$ and $c_2^{-1}=Y^*c_1Y$ for $Y=h_{c_1,c_2}$.
+For the square matrix $U:=c_1^{1/2}Yc_2^{1/2}\in M_m(\C)$, these two equations read $UU^*=1_m$ and $U^*U=1_m$, each equivalent to $U\in U(m)$.
+Since $\mathcal W_S$ is geodesically convex on the geodesically convex open set $\mathcal D_\eta$ by \eqref{eq:geodesic-w-convexity}, every critical point of $\mathcal W_S$ in $\mathcal D_\eta$ is a global minimizer, and for any two global minimizers $p_0,p_1\in\mathcal M_{\min}(S)$ the product geodesic $\gamma([0,1])\subset\mathcal D_\eta$ joining them satisfies $2m\log\Delta(S)\le\mathcal W_S(\gamma(t))\le(1-t)\mathcal W_S(p_0)+t\mathcal W_S(p_1)=2m\log\Delta(S)$, so $\gamma([0,1])\subseteq\mathcal M_{\min}(S)$.
+Thus $\mathcal M_{\min}(S)$ coincides with the global-minimizer set for every pencil $S$, equals $\{(c_1,c_2)\in\mathcal D_\eta:c_1^{1/2}h_{c_1,c_2}c_2^{1/2}\in U(m)\}$, and is geodesically convex in $\mathcal D_\eta$.
+
+To prove (ii)$\Rightarrow$(iii), let $(c_1,c_2)\in\mathcal M_{\min}(S)$ with $Y=h_{c_1,c_2}$ and $U=c_1^{1/2}Yc_2^{1/2}\in U(m)$.
+Then $Y=c_1^{-1/2}Uc_2^{-1/2}$ is invertible with $c_1Yc_2=Y^{-*}$ (where $Y^{-*}:=(Y^*)^{-1}$) and $c_2=(Y^*c_1Y)^{-1}$, so $\mathcal S_{c_1,c_2}(Y)=a_0$ becomes $a_0=Y^{-*}+\rho(Y^*)$, hence $a_0Y^*=1_m+\sum_{j=1}^n x_j^2$ for $x_j:=a_jY^*$.
+Define the completely positive map $\Psi_Y(x):=\sum_{j=1}^n x_jxx_j^*=\eta(Y^*xY)$ on $M_m(\C)$, with Hilbert--Schmidt adjoint $\Psi_Y^*(x)=\sum_{j=1}^n x_j^*xx_j$.
+Using $Y^*=c_2^{-1/2}U^*c_1^{-1/2}$ gives, for every $x\in M_m(\C)$,
+\begin{equation}\label{eq:symmetric-psi-conjugation}
+ \mathcal C_{c_1}^{-1/2}\Psi_Y\mathcal C_{c_1}^{1/2}(x)
+   =c_1^{-1/2}\eta(Y^*c_1^{1/2}xc_1^{1/2}Y)c_1^{-1/2}
+   =\bigl(\mathcal C_{c_1}^{-1/2}\eta\mathcal C_{c_2}^{-1/2}\bigr)(U^*xU),
 \end{equation}
-Telescoping $1_m=H-\Psi(H)$ gives $\sum_{k=0}^N\Psi^k(1_m)=H-\Psi^{N+1}(H)\rightarrow H$ in norm as $N\rightarrow\infty$, so
-\begin{equation}\label{eq:fock-psi-sum}
- \sum_{k=0}^\infty\Psi^k(1_m)=H.
+so
+\begin{equation}\label{eq:symmetric-psi-norm}
+ \theta:=\bigl\|\mathcal C_{c_1}^{-1/2}\Psi_Y\mathcal C_{c_1}^{1/2}\bigr\|_{2\to 2}
+   =\bigl\|\mathcal C_{c_1}^{-1/2}\eta\mathcal C_{c_2}^{-1/2}\bigr\|_{2\to 2}<1.
 \end{equation}
+With $\Gamma:=\mathcal C_{c_1}^{-1/2}\Psi_Y\mathcal C_{c_1}^{1/2}$, writing $\Psi_Y^k(1_m)=c_1^{1/2}\Gamma^k(c_1^{-1})c_1^{1/2}$ gives $\|\Psi_Y^k(1_m)\|\le\|c_1\|\|c_1^{-1}\|_{\rm HS}\theta^k$ and, by trace duality, $\|(\Psi_Y^*)^k(1_m)\|\le\Tr_m((\Psi_Y^*)^k(1_m))=\Tr_m(\Psi_Y^k(1_m))\le m\|c_1\|\|c_1^{-1}\|_{\rm HS}\theta^k$ for all $k\ge0$ (with $0^0:=1$ when $\theta=0$).
 
 Let $\mathcal N:=W^*(s_1,\ldots,s_n)\subseteq\M$.
 Consider the full Fock space $\mathcal F:=\C\Omega\oplus\bigoplus_{k\ge1}(\C^n)^{\otimes k}$ with orthonormal basis $e_1,\ldots,e_n$ of $\C^n$, vacuum vector $\Omega$, and left creation operators $\ell_j\in\mathcal B(\mathcal F)$ acting by $\ell_j\Omega:=e_j$ and $\ell_j\xi:=e_j\otimes\xi$ on $(\C^n)^{\otimes k}$ ($k\ge1$), so that $\ell_j^*\ell_k=\delta_{jk}I$ and $\ell_j^*\Omega=0$.
-The operators $s_j^{\mathcal F}:=\ell_j+\ell_j^*$ have the joint semicircular distribution of $s_1,\ldots,s_n$ in the vacuum state, and the vacuum vector is cyclic for $\mathcal N_{\mathcal F}:=W^*(s_1^{\mathcal F},\ldots,s_n^{\mathcal F})$; see \cite[Section 2.1, pp.~3--5]{Miy22}.
-Since $\tau|_{\mathcal N}$ is faithful and normal, the map sending $p(s_1,\ldots,s_n)$ to $p(s_1^{\mathcal F},\ldots,s_n^{\mathcal F})\Omega$ extends to a unitary from $L^2(\mathcal N,\tau)$ onto $\mathcal F$, implementing a faithful normal $*$-isomorphism $\pi:\mathcal N\xrightarrow{\sim}\mathcal N_{\mathcal F}\subseteq\mathcal B(\mathcal F)$ with $\pi(s_j)=\ell_j+\ell_j^*$ and $\tau(x)=\langle\Omega,\pi(x)\Omega\rangle$ for all $x\in\mathcal N$.
+The operators $s_j^{\mathcal F}:=\ell_j+\ell_j^*$ have the joint semicircular distribution of $s_1,\ldots,s_n$ in the vacuum state, and $\Omega$ is cyclic for $\mathcal N_{\mathcal F}:=W^*(s_1^{\mathcal F},\ldots,s_n^{\mathcal F})$; see \cite[Section 2.1, pp.~3--5]{Miy22}.
+Since $\tau|_{\mathcal N}$ is faithful and normal, sending $p(s_1,\ldots,s_n)$ to $p(s_1^{\mathcal F},\ldots,s_n^{\mathcal F})\Omega$ extends to a unitary from $L^2(\mathcal N,\tau)$ onto $\mathcal F$, implementing a faithful normal $*$-isomorphism $\pi:\mathcal N\xrightarrow{\sim}\mathcal N_{\mathcal F}\subseteq\mathcal B(\mathcal F)$ with $\pi(s_j)=\ell_j+\ell_j^*$ and $\tau(x)=\langle\Omega,\pi(x)\Omega\rangle$ for all $x\in\mathcal N$.
 
 Write $\pi_m:=\id_{M_m(\C)}\otimes\pi$, and define operators on $\C^m\otimes\mathcal F$ by
 \[
@@ -276,107 +238,30 @@ Using $\ell_j^*\ell_k=\delta_{jk}I$ and $a_0Y^*=1_m+\sum_j x_j^2$, direct expans
  F_1F_2
    =\Bigl(1_m+\sum_{j=1}^n x_j^2\Bigr)\otimes I
     +\sum_{j=1}^n x_j\otimes(\ell_j^*+\ell_j)
-   =\pi_m(S)(Y^*\otimes I).
+   =\pi_m(S)(Y^*\otimes I),
 \end{equation}
-Since $A_{\rm ann}^*=\sum_{j=1}^n x_j^*\otimes\ell_j$ and $A_{\rm cr}^*=\sum_{j=1}^n x_j^*\otimes\ell_j^*$, the relation $\ell_i^*\ell_j=\delta_{ij}I$ gives $A_{\rm ann}(x\otimes I)A_{\rm ann}^*=\Psi(x)\otimes I$ and $A_{\rm cr}^*(x\otimes I)A_{\rm cr}=\Psi^*(x)\otimes I$ for every $x\in M_m(\C)$.
-By induction on $k\ge0$,
+and induction on $k\ge0$ gives
 \begin{equation}\label{eq:fock-powers}
- A_{\rm ann}^k(A_{\rm ann}^*)^k=\Psi^k(1_m)\otimes I,\qquad
- (A_{\rm cr}^*)^kA_{\rm cr}^k=(\Psi^*)^k(1_m)\otimes I.
+ A_{\rm ann}^k(A_{\rm ann}^*)^k=\Psi_Y^k(1_m)\otimes I,\qquad
+ (A_{\rm cr}^*)^kA_{\rm cr}^k=(\Psi_Y^*)^k(1_m)\otimes I.
 \end{equation}
-Applying the $C^*$-norm identity to \eqref{eq:fock-powers} and using \eqref{eq:fock-psi-decay} gives $\|A_{\rm ann}^k\|^2=\|\Psi^k(1_m)\|\le\theta^k\|H\|$.
-Moreover, $(\Psi^*)^k(1_m)\ge0$, so its operator norm is at most its trace, and trace duality $(\Psi^*)^k=(\Psi^k)^*$ with \eqref{eq:fock-powers} and \eqref{eq:fock-psi-decay} yields
-\[
- \|A_{\rm cr}^k\|^2
-   =\|(\Psi^*)^k(1_m)\|
-   \le\Tr_m\bigl((\Psi^*)^k(1_m)\bigr)
-   =\Tr_m\bigl(\Psi^k(1_m)\bigr)
-   \le\theta^k\Tr_m H.
-\]
-Hence $\|A_{\rm ann}^k\|\le\theta^{k/2}\|H\|^{1/2}$ and $\|A_{\rm cr}^k\|\le\theta^{k/2}(\Tr_m H)^{1/2}$ for all $k\ge0$.
-Since $\theta^{1/2}<1$, both series $\sum_{k=0}^\infty(-1)^kA_{\rm ann}^k$ and $\sum_{k=0}^\infty(-1)^kA_{\rm cr}^k$ converge absolutely in operator norm in $\mathcal B(\C^m\otimes\mathcal F)$.
-For either operator $B\in\{A_{\rm ann},A_{\rm cr}\}$, the partial sums $T_N:=\sum_{k=0}^N(-1)^kB^k$ satisfy $(1_m\otimes I+B)T_N=T_N(1_m\otimes I+B)=1_m\otimes I+(-1)^NB^{N+1}\rightarrow1_m\otimes I$ in norm, so $F_1$ and $F_2$ are invertible in $\mathcal B(\C^m\otimes\mathcal F)$ with absolutely norm-convergent inverses $F_1^{-1}=\sum_{k=0}^\infty(-1)^kA_{\rm ann}^k$ and $F_2^{-1}=\sum_{k=0}^\infty(-1)^kA_{\rm cr}^k$.
-
-By \eqref{eq:fock-factorization} and invertibility of $Y$, $\pi_m(S)$ is boundedly invertible in $\mathcal B(\C^m\otimes\mathcal F)$ with
+By the $C^*$-norm identity and the geometric power-decay bounds on $\Psi_Y^k(1_m)$ and $(\Psi_Y^*)^k(1_m)$ above, $\|A_{\rm ann}^k\|=O(\theta^{k/2})$ and $\|A_{\rm cr}^k\|=O(\theta^{k/2})$ as $k\rightarrow\infty$.
+Since $\theta^{1/2}<1$, both $F_1$ and $F_2$ are invertible in $\mathcal B(\C^m\otimes\mathcal F)$ with absolutely norm-convergent inverses $F_1^{-1}=\sum_{k=0}^\infty(-1)^kA_{\rm ann}^k$ and $F_2^{-1}=\sum_{k=0}^\infty(-1)^kA_{\rm cr}^k$, so $\pi_m(S)$ is invertible in $\mathcal B(\C^m\otimes\mathcal F)$ with
 \begin{equation}\label{eq:fock-inverse}
  \pi_m(S)^{-1}=(Y^*\otimes I)F_2^{-1}F_1^{-1}.
 \end{equation}
-Because $M_m(\mathcal N_{\mathcal F})$ is a unital $C^*$-subalgebra of $\mathcal B(\C^m\otimes\mathcal F)$, it is inverse-closed there, so $\pi_m(S)^{-1}\in M_m(\mathcal N_{\mathcal F})$ and $S^{-1}\in M_m(\mathcal N)\subseteq M_m(\M)$.
+Because $M_m(\mathcal N_{\mathcal F})$ is a unital $C^*$-subalgebra of $\mathcal B(\C^m\otimes\mathcal F)$, it is inverse-closed there, giving $S^{-1}\in M_m(\mathcal N)\subseteq M_m(\M)$ and proving (ii)$\Rightarrow$(iii).
+Moreover, since $F_1^{-1}(v\otimes\Omega)=v\otimes\Omega$ and every $k\ge1$ summand of $F_2^{-1}(v\otimes\Omega)$ is orthogonal to $\C^m\otimes\Omega$, evaluating \eqref{eq:fock-inverse} against $u\otimes\Omega$ and $v\otimes\Omega$ yields $E_m(S^{-1})=Y^*$, that is, $Y=E_m((S^*)^{-1})=Z_*$.
 
-Moreover, $\langle u,E_m(T)v\rangle=\langle u\otimes\Omega,\pi_m(T)(v\otimes\Omega)\rangle$ for all $T\in M_m(\mathcal N)$ and $u,v\in\C^m$.
-Since $\ell_j^*\Omega=0$, we have $F_1^{-1}(v\otimes\Omega)=v\otimes\Omega$, while every $k\ge1$ term of $F_2^{-1}(v\otimes\Omega)$ lies in $\C^m\otimes(\C^n)^{\otimes k}$ and is orthogonal to $\C^m\otimes\Omega$.
-Thus \eqref{eq:fock-inverse} gives $\langle u,E_m(S^{-1})v\rangle=\langle u,Y^*v\rangle$, so $Y=E_m((S^*)^{-1})$.
-Taking adjoints in \eqref{eq:fock-inverse} yields $\pi_m((S^*)^{-1})=(F_1^{-1})^*(F_2^{-1})^*(Y\otimes I)$.
-Here $(F_2^{-1})^*(Yv\otimes\Omega)=Yv\otimes\Omega$ because $A_{\rm cr}^*=\sum_{j=1}^n x_j^*\otimes\ell_j^*$ annihilates $\C^m\otimes\Omega$, and the norm-convergent expansion of $(F_1^{-1})^*$ gives
-\[
- \pi_m((S^*)^{-1})(v\otimes\Omega)
-   =\sum_{k=0}^\infty(-1)^k(A_{\rm ann}^*)^k(Yv\otimes\Omega).
-\]
-Since $A_{\rm ann}^*=\sum_{j=1}^n x_j^*\otimes\ell_j$ raises the tensor degree by one, the $k$-th summand lies in $\C^m\otimes(\C^n)^{\otimes k}$ (with $(\C^n)^{\otimes0}:=\C\Omega$), and these subspaces are pairwise orthogonal for distinct $k\ge0$.
-Using $(S^*S)^{-1}=((S^*)^{-1})^*(S^*)^{-1}$, norm convergence, orthogonality of the levels, \eqref{eq:fock-powers}, \eqref{eq:fock-psi-sum} and \eqref{eq:boundary-identities} yields
-\[
- \begin{split}
- \langle u,E_m((S^*S)^{-1})v\rangle
-   &=\langle\pi_m((S^*)^{-1})(u\otimes\Omega),\,\pi_m((S^*)^{-1})(v\otimes\Omega)\rangle\\
-   &=\sum_{k=0}^\infty
-     \langle(A_{\rm ann}^*)^k(Yu\otimes\Omega),\,(A_{\rm ann}^*)^k(Yv\otimes\Omega)\rangle\\
-   &=\sum_{k=0}^\infty
-     \langle Yu\otimes\Omega,\,A_{\rm ann}^k(A_{\rm ann}^*)^k(Yv\otimes\Omega)\rangle\\
-   &=\Bigl\langle u,\,Y^*\Bigl(\sum_{k=0}^\infty\Psi^k(1_m)\Bigr)Yv\Bigr\rangle
-    =\langle u,Y^*HYv\rangle
-    =\langle u,bv\rangle.
- \end{split}
-\]
-Therefore every critical point satisfies $Y=E_m((S^*)^{-1})$ and $b=E_m((S^*S)^{-1})$.
-
-\subsection{Attainment and the unique minimizer}
-Conversely, suppose that $S$ is boundedly invertible.
-The minimizing trial in \eqref{eq:scaled-minimum} is
-\[
- b_\varepsilon=E_m((S^*S+\varepsilon^21_m)^{-1}).
-\]
-Norm continuity of inversion in a spectral gap gives
-\[
- b_\varepsilon\rightarrow b_*=E_m((S^*S)^{-1})>0,
- \qquad Y_\varepsilon\rightarrow E_m((S^*)^{-1}).
-\]
-The matrices $b_\varepsilon$ stay bounded, so $\varepsilon^2\Tr_m b_\varepsilon\rightarrow0$.
-Passing to the limit in \eqref{eq:scaled-minimum} and using continuity of $\mathcal V$ shows that $b_*$ attains its infimum.
-Continuity of $\mathcal T_b^{-1}(a_0)$ gives $Z_{b_*}=E_m((S^*)^{-1})$.
-
-Every attained minimum lies in the open positive cone and is a critical point of the smooth real function $\mathcal V$.
-The expression inside the infimum in \eqref{eq:single-determinant} is $\exp((\mathcal V(b)+m)/(2m))$, so it has exactly the same minimizers and critical points as $\mathcal V$.
-The preceding subsection has shown that every critical point forces bounded invertibility of $S$ and uniquely satisfies $b=E_m((S^*S)^{-1})$ and $Z_b=E_m((S^*)^{-1})$.
-This proves all equivalences and the uniqueness assertion in Theorem~\ref{thm:single-matrix}, apart from the phase-invariance identity established next.
-
-% Provenance: Yin_C_F0531_v2 (Part 1).
-\subsection{Phase invariance, left-handed duality and chiral asymmetry}
-\label{subsec:chiral-symmetry}
-Write $\mathcal V_S(b)$ and $Z_b(S):=\mathcal T_{b,S}^{-1}(a_0)$ when we wish to emphasize the dependence on $S$.
-For any $\theta\in\R$, replacing $S$ by $e^{i\theta}S$ multiplies each coefficient $a_k$ ($0\le k\le n$) by $e^{i\theta}$, which leaves $\eta(b)$ and $H_b=1_m+\eta(b)$ unchanged and multiplies $\rho$ by $e^{2i\theta}$.
-Hence
-\[
- H_b\bigl(e^{i\theta}Z_b(S)\bigr)b^{-1}+e^{2i\theta}\rho\bigl((e^{i\theta}Z_b(S))^*\bigr)
-   =e^{i\theta}\bigl(H_bZ_b(S)b^{-1}+\rho(Z_b(S)^*)\bigr)
-   =e^{i\theta}a_0.
-\]
-By uniqueness of the real-linear inverse, $Z_b(e^{i\theta}S)=e^{i\theta}Z_b(S)$, so $(e^{i\theta}a_0)^*Z_b(e^{i\theta}S)=a_0^*Z_b(S)$ and $\mathcal V_{e^{i\theta}S}(b)=\mathcal V_S(b)$ for every $b>0$.
-This completes the proof of Theorem~\ref{thm:single-matrix}.
-
-To obtain the dual left-handed single-matrix formula, set $\widetilde H_p:=1_m+\eta^*(p)$ and $\mathcal T_p^{(L)}(W):=p^{-1}W\widetilde H_p+\rho(W^*)$ for $p>0$ and $W\in M_m(\C)$.
-Taking adjoints gives $(\mathcal T_p^{(L)}(W))^*=\widetilde H_pW^*p^{-1}+\rho^*(W)=\mathcal T_{p,S^*}(W^*)$, so $\mathcal T_p^{(L)}$ is invertible on $M_m(\C)$ with unique solution $\widetilde Z_p:=(\mathcal T_p^{(L)})^{-1}(a_0)=(Z_p(S^*))^*$, and
-\[
- \mathcal V_S^{(L)}(p)
-   :=\log\det(1_m+\eta^*(p))-\log\det p-m+\operatorname{Re}\Tr_m(a_0^*\widetilde Z_p)
-   =\mathcal V_{S^*}(p).
-\]
-Because $\Delta(S)=\Delta(S^*)$ and $S$ is boundedly invertible if and only if $S^*$ is, Theorem~\ref{thm:single-matrix} applied to $S^*$ yields $\log\Delta(S)=\frac1{2m}\inf_{p>0}\mathcal V_{S^*}(p)$, attained if and only if $S$ is invertible, with unique minimizer $p_*=E_m((SS^*)^{-1})$ and $\widetilde Z_{p_*}=E_m((S^*)^{-1})$.
-
-Decomposing $S=S_1+iS_2$ with selfadjoint pencils $S_1,S_2$ (having coefficients $r_k,t_k\in M_m(\C)_{\rm sa}$ with $a_k=r_k+it_k$) expands $\eta(b)=\sum_j(r_jbr_j+t_jbt_j+i(t_jbr_j-r_jbt_j))$ and $\eta^*(b)=\sum_j(r_jbr_j+t_jbt_j-i(t_jbr_j-r_jbt_j))$.
-Thus the transformation $S_1+iS_2\mapsto S_2+iS_1=iS^*$ preserves $\mathcal V_S$ when $m=1$ (where $\eta=\eta^*$ and $\mathcal V_{S^*}=\mathcal V_S$), giving full $O(2)$ invariance in the scalar case.
-For $m\ge2$, however, swapping $S_1$ and $S_2$ sends $\mathcal V_S$ to $\mathcal V_{S^*}$, which can differ even at $a_0=0$ (for example, $n=1$ and $a_1=E_{12}$ yields $\eta(b)=b_{22}E_{11}$ and $\eta^*(b)=b_{11}E_{22}$).
-More fundamentally, no single-matrix variational formula whose minimizer $b(S)>0$ is unique can be both adjoint-invariant ($b(S^*)=b(S)$) and covariant under independent left and right unitary transformations ($b(u_1Su_2^*)=u_2b(S)u_2^*$ for all $u_1,u_2\in U(m)$): applying both properties to $u_1Su_2^*$ gives $u_1b(S)u_1^*=b(u_2S^*u_1^*)=b((u_1Su_2^*)^*)=b(u_1Su_2^*)=u_2b(S)u_2^*$, forcing $b(S)$ to commute with every $u_1\in U(m)$ and hence to be a scalar multiple of $1_m$.
-This structural obstruction motivates the two-positive-matrix formulation of Theorem~\ref{thm:main}, whose proof is given in Subsection~\ref{subsec:symmetric-main-proof}.
+Conversely, suppose (iii) holds, so $S$ is boundedly invertible in $M_m(\M)$.
+As $\varepsilon\downarrow0$, norm continuity of inversion gives $(b_{1,\varepsilon},b_{2,\varepsilon})\rightarrow(b_{1,*},b_{2,*})=(E_m((SS^*)^{-1}),E_m((S^*S)^{-1}))\in\{b_1,b_2>0\}$, $(c_{1,\varepsilon},c_{2,\varepsilon})=\Phi(b_{1,\varepsilon},b_{2,\varepsilon})\rightarrow(c_{1,*},c_{2,*}):=\Phi(b_{1,*},b_{2,*})\in\mathcal D_\eta$, $Y_\varepsilon\rightarrow E_m((S^*)^{-1})=Z_*$ and $\frac{\varepsilon^2}{2}\Tr_m(b_{1,\varepsilon}+b_{2,\varepsilon})\rightarrow0$.
+Passing to the limit $\varepsilon\downarrow0$ in $h_{c_{1,\varepsilon},c_{2,\varepsilon}}=Y_\varepsilon$ and \eqref{eq:symmetric-regularized-minimum} gives $h_{c_{1,*},c_{2,*}}=Z_*$ and $\mathcal W_S(c_{1,*},c_{2,*})=2m\log\Delta(S)$.
+Thus $(c_{1,*},c_{2,*})\in\mathcal M_{\min}(S)$ and $(b_{1,*},b_{2,*})\in\mathcal N_{\min}(S)$, proving (iii)$\Rightarrow$(i) and \eqref{eq:symmetric-canonical-minimizer}.
+Since $(c_{1,*},c_{2,*})\in\mathcal M_{\min}(S)$, we have $c_{1,*}^{1/2}Z_*c_{2,*}^{1/2}\in U(m)$, so $Z_*$ is invertible and $a_0=Z_*^{-*}+\rho(Z_*^*)$.
+On $\mathcal D_\eta$, invertibility of $\mathcal S_{c_1,c_2}$ and $a_0=Z_*^{-*}+\rho(Z_*^*)$ make $c_1Z_*c_2=Z_*^{-*}$, $c_1^{1/2}Z_*c_2^{1/2}\in U(m)$, $h_{c_1,c_2}=Z_*$ and $(c_1,c_2)\in\mathcal M_{\min}(S)$ pairwise equivalent, proving \eqref{eq:symmetric-minimizers} and, via $\Phi^{-1}$, \eqref{eq:symmetric-minimizers-b}.
+Finally, for $c_1>0$ and $c_2:=(Z_*^*c_1Z_*)^{-1}$, \eqref{eq:symmetric-psi-norm} at $Y=Z_*$ gives $\|\mathcal C_{c_1}^{-1/2}\eta\mathcal C_{c_2}^{-1/2}\|_{2\to 2}=\|\mathcal C_{c_1}^{-1/2}\Psi\mathcal C_{c_1}^{1/2}\|_{2\to 2}$, identifying $\mathcal M_{\min}(S)$ as the graph of the real-analytic map $c_1\mapsto(Z_*^*c_1Z_*)^{-1}$ over the nonempty open set $\mathcal O\subset M_m(\C)_{\rm sa}$.
+Because $\mathcal M_{\min}(S)$ is nonempty and geodesically convex in $\mathcal D_\eta$, it is path-connected, so $\mathcal M_{\min}(S)$, its diffeomorphic projection $\mathcal O$, and $\mathcal N_{\min}(S)=\Phi^{-1}(\mathcal M_{\min}(S))$ are connected, and $\mathcal M_{\min}(S)$ and $\mathcal N_{\min}(S)$ are real-analytic embedded submanifolds of real dimension $m^2$.
+This completes the proof of Theorem~\ref{thm:main}.
 
 \begin{remark}[Capacity and attainment]\label{rem:capacity-attainment}
 Attainment of homogeneous capacity is related to exact operator scaling \cite[Theorem 4.7]{Gur04}, and is a different question from attainment in Theorems~\ref{thm:main} and~\ref{thm:single-matrix}.
