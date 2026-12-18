@@ -21,11 +21,11 @@ author: Yin
 
 | Relation | Source | Scope |
 | --- | --- | --- |
-| feedback | [Yin_S_A0013](Yin_S_A0013.md#route) | Identifies the finite-rank right-commutator characterization of affiliated division closures (C131 v4) and Schatten/compact relaxations (L96) with KVV upper-triangular self-intertwiners over $\mathcal B(H)/\mathcal F(H)$ (L110 v5 Proposition 2). |
+| feedback | [Yin_S_A0013](Yin_S_A0013.md#route) | Identifies the finite-rank right-commutator characterization of affiliated division closures (C131 v4) and Schatten/compact relaxations (L96) with KVV upper-triangular self-intertwiners over $\mathcal B(H)/\mathcal F(H)$ (L110 v6 Proposition 2). |
 
 ## Breakthrough Target and Mechanism
 
-This substrategy investigates the cotangent-elimination branch of `Yin_T_A0009_v1` (working milestone `(M2)` in [flexible milestones](../tasks/Yin_T_A0009_v1.md#flexible-milestones)) through the exact KVV upper-triangular tangent isomorphism of [L110 v5 Proposition 2](../ledger/Yin_L_A0110_v5.md#proposition-kvv-cotangent-identification):
+This substrategy investigates the cotangent-elimination branch of `Yin_T_A0009_v1` (working milestone `(M2)` in [flexible milestones](../tasks/Yin_T_A0009_v1.md#flexible-milestones)) through the exact KVV upper-triangular tangent isomorphism of [L110 v6 Proposition 2](../ledger/Yin_L_A0110_v6.md#proposition-kvv-cotangent-identification):
 \[
  T_{(\pi_1,\pi_2)}V_{\mathrm{nc}}(\mathcal A;\mathcal W)
  \;\cong\;
@@ -42,7 +42,7 @@ Two complementary mechanisms are tested symmetrically:
 ## Central Obstruction and Key Open Points
 
 1. **Three-tier cotangent target hierarchy (`L^0(\mathcal N(G))`, `L^0(\mathcal M\bar\otimes\mathcal M^{\mathrm{op}})`, and `\mathcal Q_{\mathrm{fin}}(\ell^2(G))`):**
-   In the one-sided affiliated compression \(Z^1(G;L^0(\mathcal N(G)))\), \(1-b\) is invertible in \(L^0(\mathcal N(G))\) ([PT11-U001](../audits/literature/PT11/Yin_U001.md#pt11-u001)); in the two-sided rational-closure bimodule \(\mathcal W=L^0(\mathcal M\bar\otimes\mathcal M^{\mathrm{op}})\) ([L110 v5 Proposition 4(4)](../ledger/Yin_L_A0110_v5.md#proposition-scaling-hnn-wstar-versus-rational-generation)), \(1\otimes b^{\mathrm{op}}-b^2\otimes 1\) is invertible because \(b^{-2}\otimes b^{\mathrm{op}}\) is a Haar unitary, preserving \(\operatorname{Der}_{\mathbb C}(\operatorname{Rat}_{L^0(\mathcal M)}(\mathcal A),\mathcal W)\cong\operatorname{Der}_{\mathbb C}(\mathcal A,\mathcal W)\) (free of rank \(N=\beta_1^{(2)}(G_{\mathrm{sc}})+1\) on \(V=F_N\), obstructing rational single generation for \(N\ge 3\), while collapsing to rank \(1\) on \(V=\Gamma(3)\le\mathrm{SL}_3(\mathbb Z)\)).
+   In the one-sided affiliated compression \(Z^1(G;L^0(\mathcal N(G)))\), \(1-b\) is invertible in \(L^0(\mathcal N(G))\) ([PT11-U001](../audits/literature/PT11/Yin_U001.md#pt11-u001)); in the two-sided rational-closure bimodule \(\mathcal W=L^0(\mathcal M\bar\otimes\mathcal M^{\mathrm{op}})\) ([L110 v6 Proposition 4(4)](../ledger/Yin_L_A0110_v6.md#proposition-scaling-hnn-wstar-versus-rational-generation)), \(1\otimes b^{\mathrm{op}}-b^2\otimes 1\) is invertible because \(b^{-2}\otimes b^{\mathrm{op}}\) is a Haar unitary, preserving \(\operatorname{Der}_{\mathbb C}(\operatorname{Rat}_{L^0(\mathcal M)}(\mathcal A),\mathcal W)\cong\operatorname{Der}_{\mathbb C}(\mathcal A,\mathcal W)\) (free of rank \(N=\beta_1^{(2)}(G_{\mathrm{sc}})+1\) on \(V=F_N\), obstructing rational single generation for \(N\ge 3\), while collapsing to rank \(1\) on \(V=\Gamma(3)\le\mathrm{SL}_3(\mathbb Z)\)).
    In the Calkin-finite-rank target \(\mathcal Q_{\mathrm{fin}}(\ell^2(G))\), by contrast, eliminating the \(b\)-commutator from \([\rho_t,T_t]+[\rho_b,T_b]\in\mathcal F(\ell^2(G))\) requires solving \(\rho_t K\rho_{t^{-1}}-\rho_b K-K\rho_b=T_b\) modulo \(\mathcal F(\ell^2(G))\), hitting continuous unit-circle spectrum where finite-rank inputs can produce infinite-rank outputs even when \(\beta_1^{(2)}(G)=0\).
 2. **Admissibility class for non-trivial negative theorems:**
    To satisfy the non-tautological scope rule of `Yin_T_A0009_v1`, any obstruction theorem must cover all bounded-approximation or spectral-calculus bimodule regularizations preserving finite-rank commutator ranges rather than merely refuting naive geometric-series truncation.
@@ -56,6 +56,6 @@ Two complementary mechanisms are tested symmetrically:
 
 ## Evidence Pointers
 
-- KVV upper-triangular difference-differential tangent isomorphism with \(\Omega^1(\mathcal A)\), \(\mathcal Q_{\mathrm{fin}}(H)\) self-intertwiners, and \(L^0(\mathcal M\bar\otimes\mathcal M^{\mathrm{op}})\) rational-closure derivation preservation: [L110 v5 Propositions 2 and 4(4)](../ledger/Yin_L_A0110_v5.md#proposition-kvv-cotangent-identification).
+- KVV upper-triangular difference-differential tangent isomorphism with \(\Omega^1(\mathcal A)\), \(\mathcal Q_{\mathrm{fin}}(H)\) self-intertwiners, and \(L^0(\mathcal M\bar\otimes\mathcal M^{\mathrm{op}})\) rational-closure derivation preservation: [L110 v6 Propositions 2 and 4(4)](../ledger/Yin_L_A0110_v6.md#proposition-kvv-cotangent-identification).
 - Affiliated first cohomology dimension \(\beta_1^{(2)}(G)\) versus amalgamated bimodule derivations: [PT11-U001](../audits/literature/PT11/Yin_U001.md#pt11-u001).
 - Finite-rank right-commutator rationality and Schatten-ideal relaxation boundaries: [C131 v4](../claims/Yin_C_A0131_v4.md#decision-prescribed-space), [C_F0067](../claims/Yin_C_F0067_v1.md#canonical-closed-dual-raw-rationality), [KV12-U001](../audits/literature/KV12/Yin_U001.md#kv12-u001), and [L96](../ledger/Yin_L_A0096_v1.md).
