@@ -73,6 +73,8 @@ Report actual results and limits proportionately.
 ## Repository work starts
 
 Use this work-start sequence for repository conversations and work, including new assignments, resumptions and each autonomous research round.
+Reuse applicable startup and synchronization results from the same session and proceed directly to the substantive work they support.
+Refresh only the affected checks when a necessary fact is missing, the scope or inputs change, an applicable daily or branch boundary is reached, or a phase needs fresh evidence.
 First establish the actual instruction, human operator, repository, explicit limits and any applicable review arrangement from the current local entrances.
 For first installation, apply the [empty-target check](../agent-actions.md#first-install-empty-target) and proceed directly to [Install the framework](../agent-actions.md#install-the-framework) after confirming the target is empty.
 
@@ -81,8 +83,6 @@ Read the [installed metadata](../version.json), apply [current-rule reading](#pr
 The responsible main agent refreshes the applicable Git branch and board topics, coordinates integration and reads affected current materials before checking the shared coordination lists. [Project update and integration](identity.md#shared-repository-updates-and-integration)
 Load applicable communication guidance and terminology for the current human under the [personal reading rules](preferences.md#reading-and-tool-boundaries).
 
-Reuse the same actual result during continuous work and delegation while it applies.
-A new branch state or a phase needing fresh facts triggers a refresh.
 Honor explicit offline, read-only or fixed-input limits and preserve protected local work.
 
 ### Isolated independent review
@@ -95,7 +95,9 @@ In a targeted recheck, consult prior findings only at the scope and stage expres
 ### Check project remote updates
 
 Use [Git target and integration rules](identity.md#shared-repository-updates-and-integration) and, for shared delivery, [push preparation](identity.md#push-preparation).
-When participation is enabled, include the relevant board topics even with an unchanged Git tip after applying the [board receiving and evidence rule](public-support.md#review-adopt-and-deliver).
+When `public_support` is enabled, read the relevant board topics as a read-only refresh even with an unchanged Git tip, within the applicable review scope.
+For read-only or unrelated assignments, surface notable unprocessed posts, reverse `trackbacks`, `addendum` updates or overdue registrations to the human.
+Use active moderation, Git adoption, takeover or cleanup only when the assignment and authority cover the operation. [Board review and moderation](public-support.md#review-adopt-and-deliver)
 
 ### Check shared coordination lists
 
@@ -181,11 +183,16 @@ Resume or renew an allowance only under applicable human authorization.
 
 ## Starting and Continuing Work
 
+Reuse confirmed [work-start results](#shared-repository-work-starts) in the same session and revisit the affected checks only for a change, missing fact or applicable day or branch boundary.
 First inspect the actual human assignment, applicable worktree, Task decision and necessary inputs.
 For research advancement, confirm prior authorization and apply the [continuous execution and stop rules](#continuous-execution-and-stop-boundaries).
-Complete or reuse the [common work-start checks](#shared-repository-work-starts).
 Before relying on a version, check applicable objections and source evidence for that use.
 Preserve concurrent work and use ordinary reading and search to locate the relevant C/T/S and actual input versions.
+
+During active exploration, carry derivations, calculations and falsification probes forward in a continuing D or existing responsible material.
+Keep minor steps together and give a separate C, L or S only to material that needs its own mathematical or coordination home.
+Retain substantive mathematics, decisive obstructions or failures, and required review or handoff evidence in the responsible C, L, R or J under the [content rule](records.md#substantive-material-retention).
+Update derived navigation when its underlying facts or locators change.
 
 1. State the next useful question, assumptions and discriminating investigation. [Exploration obligations](#work-obligations)
 2. Reuse applicable prior results and choose a justified proof, counterexample, computation or search route. [Strategy selection](strategies.md#choosing-and-revising-a-route)
@@ -291,6 +298,7 @@ Clear settled worklist entries under the [worklist disposition rule](records.md#
 
 Consolidate applicable conversation and writing guidance under the [active summarization rule](preferences.md#active-summarization-and-rolling-maintenance) before scoped Git delivery.
 Complete applicable delivery under [Git delivery](identity.md#submission-checks).
+After scoped Git delivery, when `public_support` is enabled and the round delivered a consequential public change affecting open participation, the main agent synchronizes the board within the applicable authority. [Strategy availability](public-support.md#strategy-availability-and-switching)
 Before the substantive reply, confirm or reload applicable communication choices, notes and terminology under the [personal reading rules](preferences.md#reading-and-tool-boundaries).
 
 Report what was obtained, actual checks, remaining dependencies and limits, and the next useful step.
