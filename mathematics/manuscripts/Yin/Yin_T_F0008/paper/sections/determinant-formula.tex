@@ -22,7 +22,7 @@ Its real quadratic form is
   =\Tr_m(Y^*CYc^{-1})+\operatorname{Re}\Tr_m(Y^*\rho(Y^*)).
 \end{equation}
 For each $1\le j\le n$, set $D_j:=c^{-1/2}Y^*a_jc^{1/2}$.
-Applying the Hilbert--Schmidt Cauchy--Schwarz inequality to $D_j^*$ and $D_j$ and using trace cyclicity yields
+Applying the Cauchy--Schwarz inequality for the Hilbert--Schmidt inner product to $D_j^*$ and $D_j$ and using trace cyclicity yields
 \[
  |\Tr_m(Y^*a_jY^*a_j)|
   =|\Tr_m(D_j^2)|
@@ -54,11 +54,11 @@ Since $C\ge\varepsilon^21_m$, we obtain
 \[
  \mathcal F_\varepsilon(c)\ge m\log\varepsilon^2+\Tr_m c-\log\det c-m.
 \]
-Because $t-\log t\rightarrow+\infty$ as $t\downarrow0$ or $t\rightarrow\infty$, every sublevel set of $\mathcal F_\varepsilon$ lies in a compact box $\{\alpha1_m\le c\le\beta1_m\}$ with $0<\alpha\le\beta<\infty$.
+Because $t-\log t\rightarrow+\infty$ as $t\downarrow0$ or $t\rightarrow\infty$, every sublevel set of $\mathcal F_\varepsilon$ lies in a compact set of the form $\{\alpha1_m\le c\le\beta1_m\}$ with $0<\alpha\le\beta<\infty$.
 By continuity, $\mathcal F_\varepsilon$ attains a global minimum on $\{c>0\}$.
 
-\subsection{Critical points and the resolvent solution}
-We next identify every critical point of $\mathcal F_\varepsilon$ through a real-valued Dyson action on $2m\times2m$ block matrices.
+\subsection{Critical points and the Dyson equation}
+We next identify every critical point of $\mathcal F_\varepsilon$ through a real-valued function on $2m\times2m$ block matrices whose critical points $\mathscr R$ give solutions $-\mathscr R$ of the matrix equation in \eqref{eq:dyson-general} for $\mathscr H$.
 Set $J_{2m}:=\operatorname{diag}(1_m,-1_m)$ and consider the real subspace
 \[
  \mathcal S:=\{\mathscr R\in M_{2m}(\C):J_{2m}\mathscr R^*J_{2m}=-\mathscr R\}.
@@ -76,7 +76,7 @@ The map $\Phi_\varepsilon:\{M>0\}\times M_m(\C)\times\{c>0\}\to\mathcal U_\varep
 For $\mathscr R=\Phi_\varepsilon(M,Y,c)\in\mathcal U_\varepsilon$, the Schur complement of the $(2,2)$-block $ic/\varepsilon$ is $i\varepsilon P-Y(ic/\varepsilon)^{-1}Y^*=i\varepsilon M$, so $\det\mathscr R=(-1)^m\det M\det c\ne0$.
 Thus every $\mathscr R\in\mathcal U_\varepsilon$ is invertible and satisfies $-\log|\det\mathscr R|=-\log\det M-\log\det c$.
 
-Define the real Dyson action $\Psi_\varepsilon:\mathcal U_\varepsilon\to\R$ by
+Define $\Psi_\varepsilon:\mathcal U_\varepsilon\to\R$ by
 \begin{equation}\label{eq:chiral-dyson-action}
  \Psi_\varepsilon(\mathscr R)
    :=-\log|\det\mathscr R|
@@ -118,7 +118,7 @@ Now let $c>0$ be any critical point of $\mathcal F_\varepsilon$, and set $Y:=Y_{
  P:=C^{-1}-Yc^{-1}Y^*,
 \end{equation}
 and $\mathscr R:=\Phi_\varepsilon(C^{-1},Y,c)=\mathscr R_\varepsilon(P,Y,c)\in\mathcal U_\varepsilon$.
-At $(C^{-1},Y,c)$, the partial derivatives $\partial_M\widetilde\Psi_\varepsilon$ and $\partial_Y\widetilde\Psi_\varepsilon$ vanish by interior extremality, and differentiating \eqref{eq:saddle-representation} by the chain rule gives $\partial_c\widetilde\Psi_\varepsilon=0$.
+At $(C^{-1},Y,c)$, the partial derivatives $\partial_M\widetilde\Psi_\varepsilon$ and $\partial_Y\widetilde\Psi_\varepsilon$ vanish because $M=C^{-1}$ and $Y=Y_{\varepsilon,c}$ are interior extremizers of the corresponding summands of \eqref{eq:decoupled-action}, and differentiating \eqref{eq:saddle-representation} by the chain rule gives $\partial_c\widetilde\Psi_\varepsilon=0$.
 Because $\Phi_\varepsilon$ is a diffeomorphism onto the open subset $\mathcal U_\varepsilon\subset\mathcal S$, it follows that $d\Psi_\varepsilon(\mathscr R)[\delta\mathscr R]=0$ for every $\delta\mathscr R\in\mathcal S$.
 Differentiating \eqref{eq:chiral-dyson-action} along $\mathscr R+t\,\delta\mathscr R$ and using the bilinear trace symmetry $\Tr_{2m}(\Theta(X)Z)=\Tr_{2m}(X\Theta(Z))$ gives
 \[
@@ -170,7 +170,7 @@ Cancelling this finite nonnegative quantity gives $\Tr_m(c^{1/2}ec^{1/2})=\Tr_m(
 Every eigenvalue of $U^*U-1_m$ is therefore strictly negative, so $U^*U<1_m$, hence $UU^*<1_m$ and $P>0$.
 
 Since $P>0$ and $c>0$, we have $\operatorname{Im}\mathscr R=\operatorname{diag}(\varepsilon P,c/\varepsilon)>0$.
-By \eqref{eq:critical-dyson}, $-\mathscr R$ solves the Dyson equation \eqref{eq:dyson-general} for $\mathscr H$ at $w=i\varepsilon$ with $\operatorname{Im}(-\mathscr R)<0$, so uniqueness of the resolvent solution forces $-\mathscr R=G_\varepsilon=E_{2m}((i\varepsilon1_{2m}-\mathscr H)^{-1})$, that is, $\mathscr R=E_{2m}((\mathscr H-i\varepsilon1_{2m})^{-1})$.
+By \eqref{eq:critical-dyson}, $-\mathscr R$ solves the Dyson equation \eqref{eq:dyson-general} for $\mathscr H$ at $w=i\varepsilon$ with $\operatorname{Im}(-\mathscr R)<0$, so the uniqueness proved in Section~\ref{sec:dyson} forces $-\mathscr R=G_\varepsilon=E_{2m}((i\varepsilon1_{2m}-\mathscr H)^{-1})$, that is, $\mathscr R=E_{2m}((\mathscr H-i\varepsilon1_{2m})^{-1})$.
 Evaluating the block inverse of $\mathscr H-i\varepsilon1_{2m}=\left(\begin{smallmatrix}-i\varepsilon1_m&S\\S^*&-i\varepsilon1_m\end{smallmatrix}\right)$ gives
 \begin{equation}\label{eq:regularized-optimizer}
  \begin{split}
@@ -182,8 +182,8 @@ Evaluating the block inverse of $\mathscr H-i\varepsilon1_{2m}=\left(\begin{smal
 Thus every critical point of $\mathcal F_\varepsilon$ equals $c_\varepsilon$.
 Since $\mathcal F_\varepsilon$ attains a global minimum, $c_\varepsilon$ is its unique minimizer and unique critical point.
 
-\subsection{Minimum value, removal of regularization, and centered recovery}\label{subsec:removal-and-recovery}
-Evaluate \eqref{eq:chiral-dyson-action} and \eqref{eq:critical-dyson} at the unique minimizer $\mathscr R=-G_\varepsilon$ determined by \eqref{eq:regularized-optimizer}.
+\subsection{Minimum value, removal of regularization, and the case \texorpdfstring{$a_0=0$}{a0=0}}\label{subsec:removal-and-recovery}
+Evaluate \eqref{eq:chiral-dyson-action} and \eqref{eq:critical-dyson} at $\mathscr R=-G_\varepsilon$, which corresponds to the unique minimizer $c_\varepsilon$ in \eqref{eq:regularized-optimizer}.
 Multiplying \eqref{eq:critical-dyson} on the right by $\mathscr R$ and taking the real part of the trace gives
 \[
  \operatorname{Re}\Tr_{2m}((A-i\varepsilon1_{2m})\mathscr R)-2m
@@ -237,10 +237,10 @@ Conversely, for any fixed $c>0$, substituting $b=tc$ and letting $t\rightarrow\i
    =\frac{\det(t^{-1}1_m+\eta(c))}{\det c}
    \rightarrow\frac{\det\eta(c)}{\det c}.
 \]
-Taking the infimum over $c>0$ proves \eqref{eq:capacity-reduction}, and therefore \eqref{eq:main-determinant} directly recovers \eqref{eq:centered-capacity} at its full coefficient scope.
+Taking the infimum over $c>0$ proves \eqref{eq:capacity-reduction}, and therefore \eqref{eq:main-determinant} directly recovers \eqref{eq:centered-capacity} for arbitrary $a_1,\ldots,a_n$.
 This completes the proof of Theorem~\ref{thm:determinant}.
 
 \begin{remark}\label{rem:capacity-attainment}
-When $a_0=0$ and $\Cap(\eta)>0$, the homogeneous capacity infimum \eqref{eq:capacity-definition} can be attained (corresponding to exact operator scaling \cite[Theorem~4.7]{Gur04}), whereas the affine infimum \eqref{eq:main-determinant} is never attained whenever $0\in\spec(S)$, as shown by Theorem~\ref{thm:attainment}.
-Even for a single standard semicircular element $S=s$, where $\Cap(\eta)=1$ is attained at every scalar $b>0$, the affine quotient $(1+b)/b=1+b^{-1}$ approaches $1$ only as $b\rightarrow\infty$, reflecting $0\in[-2,2]=\spec(s)$.
+When $a_0=0$ and $\Cap(\eta)>0$, the infimum in \eqref{eq:capacity-definition} can be attained (corresponding to exact operator scaling \cite[Theorem~4.7]{Gur04}), whereas the infimum in \eqref{eq:main-determinant} is never attained whenever $0\in\spec(S)$, as shown by Theorem~\ref{thm:attainment}.
+Even for a single standard semicircular element $S=s$, where $\Cap(\eta)=1$ is attained at every scalar $b>0$, the quotient $\det(1_m+\eta(b))/\det b=(1+b)/b=1+b^{-1}$ approaches $1$ only as $b\rightarrow\infty$, reflecting $0\in[-2,2]=\spec(s)$.
 \end{remark}

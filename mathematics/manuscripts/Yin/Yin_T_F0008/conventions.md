@@ -32,7 +32,7 @@ Historical research and audit artifacts retain their inspected notation and actu
 
 Scope: the Yin_T_F0008 manuscript.
 Write that `T_b is invertible as a real-linear map on M_m(C)`.
-Use the same explicit wording for the regularized inner map `L_{epsilon,c}`.
+Use the same explicit wording for the regularized map `L_{epsilon,c}`.
 This specifies both the linearity and the underlying space.
 It does not restrict the matrices to real entries or change the mathematical assertion.
 
@@ -48,7 +48,7 @@ Apply this preference to current Yin_T_F0008 theorem summaries and subsequent ma
 Combine Yin_C_F0126 and the attainment/unique-optimizer assertions of Yin_C_F0127 as the main theorem, present Yin_C_F0121 as the secondary theorem, put the Yin_C_F0119 explicit scalar obstruction, which shows that \(a_0\) and \(\eta\) alone do not determine the affine determinant, in the introduction to motivate rho, and present Yin_C_F0123 as an application.
 The section plan below includes the selected further results.
 The [manuscript scope and provenance](readme.md#documents-and-scope) records their actual use.
-In `hexagon/` (authorized on 2026-12-18), `Theorem~\ref{thm:main}` presents the symmetric two-positive-matrix formulation [Yin_C_F0531_v4](../../../claims/Yin_C_F0531_v4.md) over $(b_1,b_2)>0$ and the geodesically convex connected domain $(c_1,c_2)\in\mathcal D_\eta$ with the symmetric trace term $\frac12\operatorname{Tr}_m(a_0^*h_{c_1,c_2}+h_{c_1,c_2}^*a_0)$ and all three symmetric single-equation characterizations of the connected $m^2$-dimensional minimizer manifold $\mathcal M_{\min}(S)$ and $\mathcal N_{\min}(S)$, proved directly in Section 3 by geodesic convexity, while `Theorem~\ref{thm:single-matrix}` retains the single-matrix chiral reduction (`Yin_C_F0531_v4` Part 4.2 / `Yin_C_F0127_v4`) derived in Section 4.3, with Appendix A removed.
+In `hexagon/` (authorized on 2026-12-18), `Theorem~\ref{thm:main}` presents the formulation [Yin_C_F0531_v4](../../../claims/Yin_C_F0531_v4.md) over pairs $(b_1,b_2)>0$ and over the geodesically convex connected open set $\mathcal D_\eta$, with the trace term $\frac12\operatorname{Tr}_m(a_0^*h_{c_1,c_2}+h_{c_1,c_2}^*a_0)$ and the three equivalent descriptions of the connected $m^2$-dimensional set of minimizers $\mathcal M_{\min}(S)$ and $\mathcal N_{\min}(S)$, proved directly in Section 3 by geodesic convexity, while `Theorem~\ref{thm:single-matrix}` gives the formula over one positive definite matrix (`Yin_C_F0531_v4` Part 4.2 / `Yin_C_F0127_v4`) derived in Section 4.3, with Appendix A removed.
 This selection does not itself extract reusable project lemmas or change Claim Role fields.
 
 <a id="expanded-manuscript-selection"></a>
@@ -60,15 +60,15 @@ Organize the paper as follows:
 1. Introduction.
 2. Preliminaries and the Dyson equation.
 3. Direct proof of the symmetric main theorem (`Yin_C_F0531_v4`, Parts 1--3: $GL_m\times GL_m$ and $O(2)$ symmetry, geodesic convexity of $\mathcal D_\eta$, $\mathcal W_S$ and $\operatorname{Tr}_m(b_1+b_2)$, exact symmetric regularized minimum, Fock-space power-decay attainment and connected $m^2$-dimensional minimizer manifold).
-4. Positive imaginary drift, Hilbert--Schmidt comparison and the chiral reduction: `Yin_C_F0120`, diagonal specialization to `Proposition~\ref{prop:hs-formula}` and `Lemma~\ref{lem:hs-global}` (`Yin_C_F0531_v4`, Part 4.1), pointwise quadratic comparison (`Yin_C_F0182_v2`), and the anchored $b_1=b_{1,\varepsilon}$ derivation of `Theorem~\ref{thm:single-matrix}` and its chiral symmetry analysis (`Yin_C_F0531_v4`, Part 4.2, and `Yin_C_F0127_v4`).
+4. Positive imaginary drift, the formula over $\mathcal B_\eta$ and the proof of `Theorem~\ref{thm:single-matrix}`: `Yin_C_F0120`, the diagonal case giving `Proposition~\ref{prop:hs-formula}` and `Lemma~\ref{lem:hs-global}` (`Yin_C_F0531_v4`, Part 4.1), the pointwise comparison of quadratic terms (`Yin_C_F0182_v2`), and the derivation of `Theorem~\ref{thm:single-matrix}` with $b_1=b_{1,\varepsilon}$ fixed and its dependence on $S$ versus $S^*$ (`Yin_C_F0531_v4`, Part 4.2, and `Yin_C_F0127_v4`).
 5. Strictly positive affine pencils: Yin_C_F0121.
-6. Ordered min--max principles: the scalar, commuting and isotropic cases of Yin_C_F0122, and the separately scoped strict-Hilbert--Schmidt-positive matrix formula Yin_C_F0125.
-7. Spectral applications: the existing Yin_C_F0123 interfaces, the full-spectrum attainment criterion, the isotropic density, and the direct Brown applications selected below.
+6. Min--max formulas: the scalar and commuting cases and the covariance $\sigma\operatorname{tr}_m(\cdot)1_m$ of Yin_C_F0122, and the separately scoped formula Yin_C_F0125 for covariance maps positive definite with respect to the Hilbert--Schmidt inner product.
+7. Spectral applications: the existing Yin_C_F0123 interfaces, the characterization of the spectrum by attainment, the density for the covariance $\sigma\operatorname{tr}_m(\cdot)1_m$, and the direct Brown applications selected below.
 
 No appendix is needed in `hexagon/`, as `Proposition~\ref{prop:hs-formula}` and `Lemma~\ref{lem:hs-global}` follow directly from `Theorem~\ref{thm:main}`.
 Keep the reduced-Hessian and matrix-regularizer/inverse-Hessian arguments in the body.
 Keep the directions of the comparison inequalities, the proof dependency chain, the extremum order and the short scope counterexamples in the main text.
-Isotropic covariance in dimension greater than one is not a special case of strict Hilbert--Schmidt-positive covariance.
+In dimension greater than one, the covariance $\sigma\operatorname{tr}_m(\cdot)1_m$ is not positive definite with respect to the Hilbert--Schmidt inner product.
 
 Use the existing lowercase b family for the general positive trial, with a separately defined lowercase c for the strict-domain variable in the comparison section.
 The [fixed quadratic energy-order bridge](../../../claims/Yin_C_F0182_v1.md#quadratic-energy-order) retains its actual author self-check scope.
@@ -91,7 +91,7 @@ Keep `hexagon/main.pdf` eligible for Git tracking through the Hexagon document's
 | 7.3. Centered pencils with vanishing rho | Prove the radial proposition stated in Section 1.4: the concave squared-radius envelope, radial cumulative mass from regularized minimizers, absolute continuity away from zero, the density bound, and the exact operator spectral disk. Its positive-capacity clause uses the corollary, proved in Section 7.2, to exclude the origin atom. | [C_F0170, Sections 1--4](../../../claims/Yin_C_F0170_v1.md), using [C_F0172](../../../claims/Yin_C_F0172_v1.md) to exclude the remaining origin atom. Require zero constant term and rho=0; no flatness or irreducibility assumption. The proof does not identify the support of the Brown measure with the whole spectral disk. |
 | 7.4. An invertibility criterion and enclosed mass | Derive the finite algebraic equation plus strict CP spectral-radius condition. Under rho=0, specialize to the explicit affine spectral test and exterior determinant, then deduce the mass assigned by the Brown measure to the region enclosed by a resolvent contour from the deterministic eigenvalue count. | [C_F0171, Sections 1--3](../../../claims/Yin_C_F0171_v1.md). The general invertibility criterion permits arbitrary rho. The eigenvalue-count formula requires rho=0 and an actual contour in the resolvent set; it is not an unconditional atom-weight formula. |
 | 7.5. Density from the variational optimizer | Give the arbitrary positive matrix regularizer as a short lemma, prove the positive optimizer Hessian and its inverse formula, and state formulas for the derivative and Laplacian of the regularized logarithmic potential. Compare with the existing Dyson derivative system without duplicating both full calculations. | [C_F0169, Sections 1--4](../../../claims/Yin_C_F0169_v1.md), with [C_F0123](../../../claims/Yin_C_F0123_v1.md) supplying the Brown-measure normalization and weak regularization limit. Positivity is at the optimizer; no global convexity, uniform zero-regularizer stability or pointwise density limit is asserted. |
-| 7.6. Recoveries and examples | Retain selfadjoint spectral-measure recovery and the isotropic density from the ordered min--max section. Use the scalar circular law and translated deterministic point mass as short normalization checks for the new formulas. | [C_F0122](../../../claims/Yin_C_F0122_v1.md), [C_F0123](../../../claims/Yin_C_F0123_v1.md), [C_F0170, Section 6](../../../claims/Yin_C_F0170_v1.md), [C_F0169, Section 4](../../../claims/Yin_C_F0169_v1.md). Keep each example's hypotheses explicit. |
+| 7.6. Special cases and examples | Retain selfadjoint spectral-measure recovery and the density for the covariance $\sigma\operatorname{tr}_m(\cdot)1_m$ from the min--max section. Use the scalar circular law and translated deterministic point mass as short normalization checks for the new formulas. | [C_F0122](../../../claims/Yin_C_F0122_v1.md), [C_F0123](../../../claims/Yin_C_F0123_v1.md), [C_F0170, Section 6](../../../claims/Yin_C_F0170_v1.md), [C_F0169, Section 4](../../../claims/Yin_C_F0169_v1.md). Keep each example's hypotheses explicit. |
 
 Keep the short matrix-regularization and inverse-Hessian proof in the body; no appendix is used in `hexagon/`.
 The optional residual/Dyson alternative in C_F0169 need not be repeated.
@@ -107,16 +107,17 @@ No new Claim decision, project Role or Task completion decision is implied by th
 <a id="intro-result-organization"></a>
 ## Results in the Introduction
 
-In Subsection 1.3, state the strict Hilbert--Schmidt formula as a proposition and the strictly positive-pencil formula as the secondary theorem, including their actual trial domains and formulas.
+In Subsection 1.3, state the formula over $\mathcal B_\eta$ for selfadjoint coefficients as a proposition and the strictly positive-pencil formula as the secondary theorem, including the sets over which they minimize and their formulas.
 Introduce the positive-pencil functional J directly; leave its matrix-exponential representation P and the relation between the two minimizers in Section 5.
-Keep the imaginary-constant-term formula in Section 4 and summarize the ordered min--max results with a short forward reference.
+Keep the imaginary-constant-term formula in Section 4 and summarize the min--max results with a short forward reference.
 
 In Subsection 1.4, state the uniform capacity bound and absence of atoms of the Brown measure as a corollary, and the radial distribution of the Brown measure, absolute continuity and spectral disk as a proposition.
 Leave atom locations, the minimizer representation of radial mass, density bounds and the general Hessian formula in Section 7.
 Distinguish the introductory radial statement from the additional density and minimizer formulas in the body.
 
 Keep the complete proofs in their respective body sections and refer to the introductory statements rather than repeating them.
-Explain the difference between the two quadratic corrections and the distinction between isotropic and strictly Hilbert--Schmidt-positive covariance in remarks beside the relevant formulas and examples.
+Explain the difference between the two quadratic terms and the distinction between the covariance $\sigma\operatorname{tr}_m(\cdot)1_m$ and covariance maps positive definite with respect to the Hilbert--Schmidt inner product in remarks beside the relevant formulas and examples.
+Avoid coined terminology in both manuscripts, as required by the general [precise-object-names rule](../../../../framework/rules/writing.md#precise-object-names): for example, write "the linear map $x\mapsto cxc$" rather than naming it a congruence map, and refer to $\mathcal D_\eta$, $\mathcal B_\eta$ and Theorem `thm:single-matrix` by their symbols and numbers rather than by invented labels.
 
 ## Circular Coefficient Example
 

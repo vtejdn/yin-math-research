@@ -17,7 +17,7 @@ The matrix-valued Cauchy transform of $K$ is
 \]
 \end{definition}
 This follows the resolvent sign convention of \cite[Chapter~9, (9.5)]{MS17}.
-The operator-valued semicircular moment rule \cite[Chapter~9, Definition~10, Theorem~11 and Proposition~13]{MS17} yields the \emph{Dyson equation}
+The moment--cumulant description of operator-valued semicircular elements \cite[Chapter~9, Definition~10, Theorem~11 and Proposition~13]{MS17} yields the \emph{Dyson equation}
 \begin{equation}\label{eq:dyson-general}
  G(w)^{-1}=w1_d-A-\Theta(G(w)),\qquad \operatorname{Im}G(w)<0,
 \end{equation}
@@ -30,7 +30,7 @@ Indeed, putting $Q_k:=E_d(K^k)$ ($k\ge0$), the semicircular moment recursion rea
 so inserting this recursion into the convergent Neumann series $G(w)=\sum_{k=0}^\infty w^{-k-1}Q_k$ proves \eqref{eq:dyson-general} for $|w|>\|K\|$, and analytic continuation extends it to the entire upper half-plane.
 
 The negative-imaginary-part condition selects a unique solution at each $w$ with $\operatorname{Im}w>0$.
-Setting $\widetilde W:=iG$ and $\widetilde V:=-i(w1_d-A)$ puts \eqref{eq:dyson-general} into the positive-real-part form $\widetilde V\widetilde W+\Theta(\widetilde W)\widetilde W=1_d$ treated by holomorphic contraction in \cite[Theorem~2.1 and Section~3]{HRFS07}.
+Setting $\widetilde W:=iG$ and $\widetilde V:=-i(w1_d-A)$ puts \eqref{eq:dyson-general} into the positive-real-part form $\widetilde V\widetilde W+\Theta(\widetilde W)\widetilde W=1_d$ treated in \cite[Theorem~2.1 and Section~3]{HRFS07} via the Earle--Hamilton fixed-point theorem.
 For completeness we give a short self-contained uniqueness proof.
 Suppose $G_1,G_2\in M_d(\C)$ satisfy \eqref{eq:dyson-general} at $w$ with $v:=\operatorname{Im}w>0$, and put $V_r:=-\operatorname{Im}G_r>0$ ($r=1,2$).
 Taking imaginary parts of $G_r^{-1}=w1_d-A-\Theta(G_r)$ and conjugating by $G_r$ and $G_r^*$ gives
@@ -55,7 +55,6 @@ Writing $\sum_j L_jWR_j$ as a product of a row matrix, a block-diagonal copy of 
 \]
 unless $W=0$.
 Hence $G_1=G_2$.
-We refer to this unique solution as the \emph{resolvent solution} of \eqref{eq:dyson-general}.
 
 \subsection{Integrating the Cauchy transform}
 Because each $B_j$ is selfadjoint, $\Theta$ is symmetric for the bilinear trace pairing: $\Tr_d(\Theta(X)Y)=\Tr_d(X\Theta(Y))$ for all $X,Y\in M_d(\C)$.
@@ -80,10 +79,10 @@ Taking real parts yields
    +\frac1{2d}\operatorname{Re}\Tr_d(\Theta(G(w))G(w)),
  \qquad \operatorname{Im}w>0.
 \end{equation}
-Related finite-dimensional log-determinant expressions evaluated at deterministic resolvent solutions appear in random-matrix deterministic equivalents \cite[Theorem~4.1]{HLN07}; here \eqref{eq:selfadjoint-potential} fixes the value at the resolvent solution, while Section~\ref{sec:determinant-formula} turns it into a global minimum over arbitrary positive definite trial matrices.
+Related finite-dimensional log-determinant expressions evaluated at solutions of deterministic matrix equations appear in random-matrix deterministic equivalents \cite[Theorem~4.1]{HLN07}; here \eqref{eq:selfadjoint-potential} expresses $\log\Delta(K-w1_d)$ through $G(w)$, while Section~\ref{sec:determinant-formula} turns it into a global minimum over all positive definite matrices.
 
 \subsection{Hermitization and regularization}\label{subsec:hermitization}
-For the general affine pencil $S=a_0+\sum_{j=1}^n a_j\otimes s_j\in M_m(\M)$, define its selfadjoint hermitization of size $2m$ by
+For the general affine pencil $S=a_0+\sum_{j=1}^n a_j\otimes s_j\in M_m(\M)$, define its hermitization of size $2m$ by
 \begin{equation}\label{eq:hermitization}
  \mathscr H:=\begin{pmatrix}0&S\\S^*&0\end{pmatrix},\qquad
  A:=\begin{pmatrix}0&a_0\\a_0^*&0\end{pmatrix},\qquad
@@ -112,7 +111,7 @@ For $\varepsilon>0$, define the regularized log-determinant
 \end{equation}
 By polar decomposition and traciality of $\varphi_m$, $S^*S$ and $SS^*$ have the same spectral probability measure (including at zero).
 Because $\mathscr H^2=\operatorname{diag}(SS^*,S^*S)$, we have $\log\Delta(\mathscr H-i\varepsilon1_{2m})=\tfrac12\varphi_{2m}\log(\mathscr H^2+\varepsilon^21_{2m})=\log\Delta_\varepsilon(S)$.
-Applying \eqref{eq:selfadjoint-potential} to $K=\mathscr H$ at $w=i\varepsilon$ with resolvent $G_\varepsilon:=E_{2m}((i\varepsilon1_{2m}-\mathscr H)^{-1})$ therefore gives
+Applying \eqref{eq:selfadjoint-potential} to $K=\mathscr H$ at $w=i\varepsilon$ with $G_\varepsilon:=G(i\varepsilon)=E_{2m}((i\varepsilon1_{2m}-\mathscr H)^{-1})$ therefore gives
 \begin{equation}\label{eq:regularized-primitive}
  \log\Delta_\varepsilon(S)
  =-\frac1{2m}\log|\det G_\varepsilon|

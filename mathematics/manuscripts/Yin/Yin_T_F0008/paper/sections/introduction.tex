@@ -2,11 +2,11 @@
 
 The Fuglede--Kadison determinant extends the normalized absolute determinant of a finite matrix to bounded operators in a finite tracial von Neumann algebra \cite{FK52}.
 For a centered matrix-valued semicircular element, Mai and Speicher \cite[Theorem~1.2]{MS24} express this determinant through the capacity of a completely positive map determined by the coefficient matrices.
-Adding a deterministic matrix term alters the problem substantially: such affine pencils arise naturally when one shifts an operator $T$ to $T-z1_m$ to study its spectrum or Brown measure, and extending the centered determinant formula to arbitrary mean was highlighted as an open question in Speicher's public discussion \cite{Spe26}.
+Adding a constant matrix term alters the problem substantially: such affine pencils arise naturally when one shifts an operator $T$ to $T-z1_m$ to study its spectrum or Brown measure, and extending the centered determinant formula to arbitrary mean was highlighted as an open question in Speicher's public discussion \cite{Spe26}.
 
-In this paper we establish a variational formula for the Fuglede--Kadison determinant of an affine semicircular pencil with arbitrary complex matrix coefficients as an unrestricted infimum over positive definite matrices, and we characterize exact attainment of this infimum in terms of bounded invertibility of the pencil.
+In this paper we express the Fuglede--Kadison determinant of an affine semicircular pencil with arbitrary complex matrix coefficients as an infimum over all positive definite matrices, and we show that this infimum is attained if and only if the pencil has a bounded inverse.
 
-\subsection{Setting and coefficient maps}
+\subsection{Setting and notation}
 Let $(\M,\tau)$ be a finite von Neumann algebra equipped with a faithful normal tracial state.
 Let $n\ge1$, and let $s_1,\ldots,s_n\in\M$ be freely independent standard semicircular elements, each having spectral density $(2\pi)^{-1}\sqrt{4-t^2}$ on $[-2,2]$.
 
@@ -69,7 +69,7 @@ For each positive definite matrix $b\in M_m(\C)$, define
  \mathcal T_b(Y):=H_bYb^{-1}+\rho(Y^*),\quad Y\in M_m(\C).
 \end{equation}
 Viewed on the real vector space $M_m(\C)$, $\mathcal T_b$ is a real-linear map.
-Our first main theorem establishes its invertibility for every $b>0$ and expresses $\Delta(S)$ as an unrestricted infimum over the positive definite cone.
+Our first main theorem establishes its invertibility for every $b>0$ and expresses $\Delta(S)$ as an infimum over all $b>0$.
 
 % Provenance: Yin_C_F0126_v2 (chiral real Dyson-action, positive-part trace, and rescaling proof).
 \begin{theorem}\label{thm:determinant}
@@ -98,10 +98,10 @@ Moreover, when $a_0=0$, one has $Z_b=0$ for every $b>0$ and
 so \eqref{eq:main-determinant} directly recovers \eqref{eq:centered-capacity}.
 \end{theorem}
 
-The quadratic term $\operatorname{Re}\Tr_m(a_0^*Z_b)$ in \eqref{eq:main-action} is always nonnegative, as it arises by maximizing a strictly concave real quadratic form over $Y\in M_m(\C)$ (see \eqref{eq:inner-maximum}).
-Every positive definite matrix $b>0$ is admissible in \eqref{eq:main-determinant}: there is no regularization parameter, no Hilbert--Schmidt feasibility constraint, and no Dyson equation imposed on the trial matrix.
+The term $\operatorname{Re}\Tr_m(a_0^*Z_b)$ in \eqref{eq:main-action}, a real quadratic form in $a_0$, is always nonnegative, as it arises by maximizing a strictly concave real quadratic form over $Y\in M_m(\C)$ (see \eqref{eq:inner-maximum}).
+Every positive definite matrix $b>0$ is admissible in \eqref{eq:main-determinant}: there is no regularization parameter, no Dyson equation imposed on $b$, and no positivity constraint of the kind used in the variational formulas of \cite{Spe26,Kar26} discussed below.
 
-Our second main theorem shows that attainment of the infimum in Theorem~\ref{thm:determinant} is an exact criterion for bounded invertibility of $S$.
+Our second main theorem shows that the infimum in Theorem~\ref{thm:determinant} is attained if and only if $S$ has a bounded inverse.
 
 % Provenance: Yin_C_F0127_v4 (one-step signed-projection trace and direct Fock-space power-decay factorization proof).
 \begin{theorem}\label{thm:attainment}
@@ -120,7 +120,7 @@ When these conditions hold, the minimizer and critical point of $\mathcal V$ are
 \end{theorem}
 Here a critical point means a positive definite matrix $b>0$ at which the first variation of $\mathcal V$ vanishes in every selfadjoint matrix direction.
 
-Applying Theorems~\ref{thm:determinant} and~\ref{thm:attainment} to spectral shifts $T-z1_m$ immediately yields a variational description of the logarithmic potential of the Brown measure $\mu_T$, an attainment characterization of the full operator spectrum $\spec(T):=\spec_{M_m(\M)}(T)$, and a uniform determinant lower bound.
+Applying Theorems~\ref{thm:determinant} and~\ref{thm:attainment} to $T-z1_m$ for $z\in\C$ yields a variational formula for the logarithmic potential of the Brown measure $\mu_T$, a characterization of the spectrum $\spec(T):=\spec_{M_m(\M)}(T)$ in which $z\notin\spec(T)$ if and only if the infimum in this formula is attained, and a lower bound on $\Delta(T-z1_m)$ in terms of the capacity of $\eta$, uniform in $z$.
 Recall that for $T\in M_m(\M)$, its Brown measure $\mu_T$ with respect to $\varphi_m$ is the unique compactly supported Borel probability measure on $\C$ whose logarithmic potential is $u(z):=\log\Delta(T-z1_m)=\int_{\C}\log|z-w|\dd\mu_T(w)$, and $\supp\mu_T\subseteq\spec(T)$ \cite[Chapter~11, Theorem~5, Definition~6 and (11.6)--(11.8)]{MS17}.
 
 % Provenance: direct specialization of Yin_C_F0126_v2, Yin_C_F0127_v4, and the nonnegativity of the quadratic term (Yin_C_F0172, Section 1).
@@ -157,21 +157,28 @@ and in particular $\mu_T$ has no atoms whenever $\Cap(\eta)>0$.
 
 \subsection{Relation to recent work and proof overview}
 Mai and Speicher prove the centered identity \eqref{eq:centered-capacity} through operator scaling of the covariance map \cite[Sections~3.2--3.4]{MS24}.
-Our proof of Theorem~\ref{thm:determinant} instead proceeds through the Dyson equation of the selfadjoint hermitization $\mathscr H:=\left(\begin{smallmatrix}0&S\\S^*&0\end{smallmatrix}\right)$ and recovers the centered identity directly by \eqref{eq:capacity-reduction}.
+Our proof of Theorem~\ref{thm:determinant} instead proceeds through the Dyson equation of the hermitization $\mathscr H:=\left(\begin{smallmatrix}0&S\\S^*&0\end{smallmatrix}\right)$ and recovers the centered identity directly by \eqref{eq:capacity-reduction}.
 
-For selfadjoint coefficients, a different variational formula minimizing over a Hilbert--Schmidt-constrained positive cone $\{c>0:\mathcal C_c-\eta\ge0\}$ (where $\mathcal C_c(x):=cxc$) was discussed on a strict domain in \cite{Spe26} and proved independently via geodesic convexity by Kargin \cite[Theorems~1.1 and~1.4 and Corollary~1.5]{Kar26}, who also treats Brown measures by hermitization and derives the selfadjoint case of \eqref{eq:main-determinant} from his closed-domain formula in \cite[Section~8.2]{Kar26}.
-By contrast, Theorem~\ref{thm:determinant} applies directly to arbitrary complex coefficient matrices on the unrestricted positive definite cone $\{b>0\}$ without geodesic convexity or selfadjointness, and Theorem~\ref{thm:attainment} gives an exact critical-point and attainment characterization of bounded invertibility.
-In another direction, Collins, Kitagawa, Miyagawa, Yuan, and Zhong \cite[Theorem~1.3]{CKMYZ26} prove $\supp\mu_{P(s)}=\spec(P(s))$ for scalar noncommutative polynomials $P$ in free semicircular variables via a linear-pencil harmonicity-to-invertibility rigidity theorem \cite[Theorem~5.2]{CKMYZ26} and also study regularized Dyson primitives \cite[Lemma~5.8]{CKMYZ26}; Corollary~\ref{cor:spectrum} instead detects the full operator spectrum $\spec(T)$ directly through variational attainment, without assuming or proving $\supp\mu_T=\spec(T)$.
+For selfadjoint coefficients, a different variational formula minimizes over the set of $c>0$ for which $\mathcal C_c-\eta$, with $\mathcal C_c(x):=cxc$, is positive semidefinite as an operator on $(M_m(\C),\langle\cdot,\cdot\rangle)$.
+This formula was displayed in \cite{Spe26} and proved independently via geodesic convexity by Kargin \cite[Theorems~1.1 and~1.4 and Corollary~1.5]{Kar26}, who also treats Brown measures by hermitization and derives the selfadjoint case of \eqref{eq:main-determinant} from his formula on the closed feasible set $\{c>0:\mathcal C_c-\eta\ge0\}$ in \cite[Section~8.2]{Kar26}.
+By contrast, Theorem~\ref{thm:determinant} applies directly to arbitrary complex coefficient matrices, with the infimum taken over all $b>0$ and without geodesic convexity or selfadjointness, and Theorem~\ref{thm:attainment} shows that the infimum is attained, equivalently that $\mathcal V$ has a critical point, if and only if $S$ has a bounded inverse.
+In another direction, Collins, Kitagawa, Miyagawa, Yuan, and Zhong \cite[Theorem~1.3]{CKMYZ26} prove $\supp\mu_{P(s)}=\spec(P(s))$ for scalar noncommutative polynomials $P$ in free semicircular variables.
+Their proof uses a theorem showing that, for an irreducible holomorphic linear pencil that satisfies a no-intertwiner condition and is invertible at some point, harmonicity of its logarithmic potential on a connected open set forces invertibility on that set \cite[Theorem~5.2]{CKMYZ26}; they also record the identity \eqref{eq:regularized-primitive} \cite[Lemma~5.8]{CKMYZ26}.
+Corollary~\ref{cor:spectrum} instead characterizes $\spec(T)$ directly: $z\notin\spec(T)$ if and only if the infimum in Corollary~\ref{cor:spectrum}(i) is attained, and this characterization neither assumes nor proves $\supp\mu_T=\spec(T)$.
 Further discussion of these comparisons appears in Section~\ref{subsec:spectral-remarks}.
 
 The proof of Theorem~\ref{thm:determinant} in Section~\ref{sec:determinant-formula} begins by adding $\varepsilon^2\Tr_m b$ to $\mathcal V(b)$ and substituting $c=\varepsilon^2 b$, which yields a coercive functional $\mathcal F_\varepsilon(c)$ with a global minimizer in $\{c>0\}$.
-We realize $\mathcal F_\varepsilon$ by minimizing and maximizing a real-valued Dyson action $\Psi_\varepsilon$ on a $2m\times2m$ chiral matrix subspace over two decoupled matrix variables, so every critical point of $\mathcal F_\varepsilon$ produces a solution $\mathscr R$ of the hermitized Dyson equation at $i\varepsilon$.
-A four-line positive-part trace inequality forces $\operatorname{Im}\mathscr R>0$, identifying $-\mathscr R$ with the unique resolvent solution of the Dyson equation.
+We realize $\mathcal F_\varepsilon$ by minimizing and maximizing, over two decoupled matrix variables, a real-valued function $\Psi_\varepsilon$ on an open subset of the real subspace $\mathcal S$ of $M_{2m}(\C)$ defined by $J_{2m}\mathscr R^*J_{2m}=-\mathscr R$, where $J_{2m}:=\operatorname{diag}(1_m,-1_m)$.
+Every critical point of $\mathcal F_\varepsilon$ produces a critical point $\mathscr R$ of $\Psi_\varepsilon$, and $-\mathscr R$ then satisfies the matrix equation in \eqref{eq:dyson-general} for $\mathscr H$ at $w=i\varepsilon$.
+A trace inequality, obtained by testing the critical-point equation against the spectral projection of $U^*U-1_m$ onto $[0,\infty)$ for a matrix $U$ determined by the critical point, forces $\operatorname{Im}\mathscr R>0$.
+Hence $-\mathscr R$ is the unique solution of \eqref{eq:dyson-general} with negative definite imaginary part, namely the value at $i\varepsilon$ of the matrix-valued Cauchy transform of $\mathscr H$.
 Tracing the Dyson equation inside $\Psi_\varepsilon(\mathscr R)$ evaluates $\min_{c>0}\mathcal F_\varepsilon(c)=2m\log\Delta_\varepsilon(S)$ directly, and letting $\varepsilon\downarrow0$ proves \eqref{eq:main-log-determinant} and \eqref{eq:main-determinant}.
 
-The proof of Theorem~\ref{thm:attainment} in Section~\ref{sec:attainment} shows that at any critical point $b>0$ of $\mathcal V$, a one-step signed-projection trace inequality forces $Z_b$ to be invertible and yields two algebraic matrix identities relating $b$, $Z_b$, and the coefficients.
-On the full Fock space realization of $s_1,\ldots,s_n$, these identities factor $S$, up to the invertible matrix $Z_b^*$, as a product of two operators of the form identity plus an annihilation or creation part.
-Geometric power decay of an associated positive linear map on $M_m(\C)$ inverts both factors by absolutely norm-convergent series, yielding $S^{-1}\in M_m(\M)$ by $C^*$-algebra inverse-closedness; computing vacuum expectations across orthogonal Fock levels then identifies $Z_b=E_m((S^*)^{-1})$ and $b=E_m((S^*S)^{-1})$ uniquely.
+The proof of Theorem~\ref{thm:attainment} in Section~\ref{sec:attainment} shows that at any critical point $b>0$ of $\mathcal V$, testing the critical-point equation against the difference of the spectral projections of an associated selfadjoint matrix onto $(0,\infty)$ and $(-\infty,0)$ yields a trace inequality.
+This inequality forces $Z_b$ to be invertible and yields two algebraic matrix identities relating $b$, $Z_b$, and the coefficients.
+On the full Fock space realization of $s_1,\ldots,s_n$ with left creation operators $\ell_1,\ldots,\ell_n$, these identities factor $S$, up to the invertible matrix $Z_b^*$, as the product of $1_m\otimes I+\sum_jx_j\otimes\ell_j^*$ and $1_m\otimes I+\sum_jx_j\otimes\ell_j$, where $x_j:=a_jZ_b^*$.
+The geometric bound $\Psi^k(1_m)\le\theta^kH_b$ with $\theta<1$ on the iterates of the positive linear map $\Psi(x):=\sum_jx_jxx_j^*$ on $M_m(\C)$ inverts both factors by absolutely norm-convergent series, yielding $S^{-1}\in M_m(\M)$ by $C^*$-algebra inverse-closedness.
+Computing vacuum expectations using the mutually orthogonal subspaces $\C^m\otimes(\C^n)^{\otimes k}$ then identifies $Z_b=E_m((S^*)^{-1})$ and $b=E_m((S^*S)^{-1})$ uniquely.
 
-Section~\ref{sec:dyson} collects the hermitized Dyson equation, its uniqueness proof, and the regularized logarithmic primitive.
+Section~\ref{sec:dyson} collects the Dyson equation of the hermitization, its uniqueness proof, and the identity \eqref{eq:regularized-primitive}, which expresses $\log\Delta_\varepsilon(S)$ in terms of the matrix-valued Cauchy transform of $\mathscr H$.
 Section~\ref{sec:determinant-formula} proves Theorem~\ref{thm:determinant}, and Section~\ref{sec:attainment} proves Theorem~\ref{thm:attainment} and Corollary~\ref{cor:spectrum} and records remarks on the affiliated $L^2$-inverse, Brown-measure support, and related variational formulas.

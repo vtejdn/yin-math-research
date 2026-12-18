@@ -1,4 +1,4 @@
-\section{Imaginary constant terms, Hilbert--Schmidt comparison and the chiral reduction}
+\section{Imaginary constant terms, the formula over \texorpdfstring{$\mathcal B_\eta$}{B\_eta} and the proof of \texorpdfstring{Theorem~\ref{thm:single-matrix}}{the formula over one positive definite matrix}}
 \label{sec:imaginary-hs}
 
 In the first two subsections we assume $a_j=a_j^*$ for $1\le j\le n$ unless stated otherwise.
@@ -8,7 +8,7 @@ We write
  \eta(x)=\sum_j a_jxa_j,\qquad S=a_0+T.
 \]
 For the formula for $S=a_0+T$, we also assume $a_0=a_0^*$.
-The same positive-cone minimization will give a formula for $T-iD$, with $D>0$, and supply the global comparison needed for a strict Hilbert--Schmidt formula for $S$.
+The same positive-cone minimization will give a formula for $T-iD$, with $D>0$, and the discussion after Lemma~\ref{lem:imaginary-minimum} supplies the selfadjoint coefficient representation used in the proof of Lemma~\ref{lem:hs-global}.
 
 \subsection{A positive-cone minimum}
 For $D>0$ and $b>0$, define
@@ -51,7 +51,7 @@ This proves the critical-point equation.
 A critical point minimizes along each of these paths, which join it to every positive matrix, so it is the unique global minimizer.
 \end{proof}
 
-The lemma also applies to any completely positive map that is selfadjoint on Hilbert--Schmidt space.
+The lemma also applies to any completely positive map that is selfadjoint for the Hilbert--Schmidt inner product.
 To verify this assertion, start with a Kraus representation $\Psi(x)=\sum_j k_jxk_j^*$ and write $k_j=u_j+iv_j$ with $u_j,v_j$ selfadjoint.
 Since $\Psi=\Psi^*$,
 \[
@@ -59,13 +59,13 @@ Since $\Psi=\Psi^*$,
         =\sum_j(u_jxu_j+v_jxv_j).
 \]
 Thus $\Psi$ has the selfadjoint coefficient representation used in the proof.
-Complete positivity here does not mean positivity as a Hilbert--Schmidt operator: for $a_1=\operatorname{diag}(1,-1)$, the map $x\mapsto a_1xa_1$ sends every selfadjoint off-diagonal matrix $x$ to $-x$.
+Complete positivity here does not imply positive semidefiniteness with respect to the Hilbert--Schmidt inner product: for $a_1=\operatorname{diag}(1,-1)$, the map $x\mapsto a_1xa_1$ sends every selfadjoint off-diagonal matrix $x$ to $-x$.
 The path argument is needed precisely because ordinary linear convexity of $J_D$ can fail.
 
 \begin{remark}[Positive matrix equations and geodesic convexity]
 \label{rem:positive-cone-context}
 Equation~\eqref{eq:imaginary-critical} is a positive matrix equation of the form studied by Helton, Rashidi Far and Speicher \cite[Theorem 2.1]{HRFS07}; their result gives existence, uniqueness and a convergent fixed-point iteration.
-Under Hilbert--Schmidt selfadjointness of $\eta$, Lemma~\ref{lem:imaginary-minimum} also identifies its solution as a minimizer.
+When $\eta$ is selfadjoint for the Hilbert--Schmidt inner product, Lemma~\ref{lem:imaginary-minimum} also identifies its solution as a minimizer.
 The paths used in the proof are the positive-definite geodesics in \cite[Section 2, equation (2.2)]{SH15}.
 Thus the proof establishes strict geodesic convexity of $J_D$, meaning strict convexity along each nonconstant such path.
 \end{remark}
@@ -120,37 +120,37 @@ Scaling $b=tc$, with $\det c=1$, also gives
 For $\beta:=\Tr_m(c\eta(c))>0$, the minimum of $-m\log t+t^2\beta/2$ is $m/2+(m/2)\log(\beta/m)$; if $\beta=0$, its infimum is $-\infty$.
 This proves \eqref{eq:imaginary-homogeneous-capacity}.
 
-\begin{remark}[Capacity and common congruences]\label{rem:capacity-congruence}
+\begin{remark}[Capacity and simultaneous congruence]\label{rem:capacity-congruence}
 For selfadjoint coefficients, \eqref{eq:imaginary-homogeneous-capacity} can be written as
 \[
  m\Cap(\eta)^{1/m}
  =\inf_{\substack{c>0\\\det c=1}}
        \sum_j\|c^{1/2}a_jc^{1/2}\|_{\rm HS}^2.
 \]
-This expresses capacity through an infimum over common positive congruences of the coefficient matrices.
+This expresses capacity through an infimum over simultaneous congruences of the coefficient matrices by one positive definite matrix $c^{1/2}$ with $\det c=1$.
 It is related to the capacity and norm minimizations in operator scaling \cite{AZGL+18}, where independent left and right changes of basis are allowed.
 Here selfadjointness permits the same positive factor on both sides; the displayed identity follows directly from \eqref{eq:imaginary-homogeneous-capacity}.
 \end{remark}
 
-\subsection{The strict Hilbert--Schmidt formula}
-We now deduce Proposition~\ref{prop:hs-formula} from Theorem~\ref{thm:main} and compare its trial domain and quadratic correction with those of Theorem~\ref{thm:single-matrix}.
+\subsection{A formula over \texorpdfstring{$\mathcal B_\eta$}{B\_eta}}
+We now deduce Proposition~\ref{prop:hs-formula} from Theorem~\ref{thm:main} and compare its domain $\mathcal B_\eta$ and its quadratic term with those of Theorem~\ref{thm:single-matrix}.
 The domain $\mathcal B_\eta$ in \eqref{eq:hs-domain} is nonempty, since large scalar multiples of $1_m$ belong to it.
-The change of variables in Lemma~\ref{lem:hs-coordinates} matches the determinant factors, while Proposition~\ref{prop:hs-comparison} compares the quadratic corrections pointwise and will be used in Subsection~\ref{subsec:chiral-symmetry} to derive Theorem~\ref{thm:single-matrix} from Theorem~\ref{thm:main}.
+The change of variables in Lemma~\ref{lem:hs-coordinates} matches the determinant factors, while Proposition~\ref{prop:hs-comparison} compares the quadratic terms pointwise and will be used in Subsection~\ref{subsec:chiral-symmetry} to derive Theorem~\ref{thm:single-matrix} from Theorem~\ref{thm:main}.
 
-\begin{remark}[The strict domain]\label{rem:hs-strict-domain}
+\begin{remark}[Positivity of $\mathcal C_c-\eta$]\label{rem:hs-strict-domain}
 Speicher's public discussion \cite{Spe26} displays the affine determinant proposal and attributes both the proposal and a claimed proof to ChatGPT.
 The post gives neither a proof nor a proof link.
-Its displayed nonstrict domain can leave the inverse in the proposed expression undefined.
+Its displayed domain $\{c>0:\mathcal C_c-\eta\ge0\}$ can leave the inverse in the proposed expression undefined.
 For example, take $a_1=\operatorname{diag}(1,-1)$ and $c=1_2$.
 Then $\mathcal C_c-\eta\ge0$, but $\mathcal C_c+\eta$ vanishes on off-diagonal matrices.
-Proposition~\ref{prop:hs-formula} uses strict positivity of $\mathcal C_c-\eta$ as a Hilbert--Schmidt operator, which guarantees that the inverse exists.
+Proposition~\ref{prop:hs-formula} requires $\mathcal C_c-\eta$ to be positive definite with respect to the Hilbert--Schmidt inner product, which guarantees that the inverse exists.
 Kargin \cite[Section 1 and Theorem 8.1]{Kar26} instead retains the closed feasible set $\{c>0:\mathcal C_c-\eta\ge0\}$ and replaces the inverse term $\frac1{2m}\Tr_m(a_0(\mathcal C_c+\eta)^{-1}(a_0))$ by the extended-valued supremum $\frac1m\sup_{u=u^*}\{\Tr_m(a_0u)-\tfrac12\Tr_m(u(\mathcal C_c+\eta)(u))\}$, which can equal $+\infty$ at boundary points.
-The attribution to \cite{Spe26} concerns the candidate expression; the argument below proves its strict-domain version.
+The attribution to \cite{Spe26} concerns the candidate expression; the argument below proves its version with the strict inequality $\mathcal C_c-\eta>0$.
 \end{remark}
 
 To compare the expressions in \eqref{eq:single-determinant} and \eqref{eq:hs-determinant}, we first parameterize $\mathcal B_\eta$ by positive definite matrices.
 
-\begin{lemma}[Positive coordinates for the strict domain]
+\begin{lemma}[A parametrization of $\mathcal B_\eta$]
 \label{lem:hs-coordinates}
 For $b>0$, put $H_b:=1_m+\eta(b)$ and
 \begin{equation}\label{eq:hs-balanced-scale}
@@ -165,7 +165,7 @@ Moreover,
 \end{lemma}
 \begin{proof}
 For $c>0$, set $\Psi:=\mathcal C_{c^{-1/2}}\eta\mathcal C_{c^{-1/2}}$.
-It is completely positive and Hilbert--Schmidt selfadjoint.
+It is completely positive and selfadjoint for the Hilbert--Schmidt inner product.
 If $c\in\mathcal B_\eta$, congruence gives $\id-\Psi>0$.
 For a selfadjoint eigenmatrix $x$ of $\Psi$, positivity gives
 \[
@@ -183,16 +183,16 @@ The Neumann series for $(\id-\Psi)^{-1}$ is completely positive, and its zeroth 
 This also proves the invertibility of $\mathcal C_c+\eta$ claimed in Proposition~\ref{prop:hs-formula}.
 
 Conversely, if $cbc-\eta(b)=1_m$ with $b>0$, then $p:=c^{1/2}bc^{1/2}$ satisfies $p-\Psi(p)=c^{-1}>0$.
-The positive-map estimate of Section~\ref{subsec:gap-tools} gives $r(\Psi)<1$.
+The spectral-radius criterion of Section~\ref{subsec:gap-tools} gives $r(\Psi)<1$.
 Selfadjointness gives $\id-\Psi>0$, hence $c\in\mathcal B_\eta$.
 Finally, $cbc=H_b$ has the unique positive solution \eqref{eq:hs-balanced-scale}, by uniqueness of the positive square root of $b^{1/2}H_bb^{1/2}$.
 This proves both compositions and the determinant identity.
 \end{proof}
 
 The matrix in \eqref{eq:hs-balanced-scale} is the geometric mean $c_b=b^{-1}\#H_b$: for $A,B>0$, $A\#B$ is the unique positive solution of $XA^{-1}X=B$; see \cite[Section 2]{BJL19}.
-This identifies the explicit positive solution, while the positive-map argument above proves the bijection with the strict domain.
+This identifies the explicit positive solution, while the spectral-radius argument above proves that $b\mapsto c_b$ maps the positive definite cone onto $\mathcal B_\eta$.
 
-Before comparing the quadratic corrections, note that for arbitrary complex coefficient matrices $a_0,a_1,\ldots,a_n\in M_m(\C)$ and every $b>0$, the real-linear map $\mathcal T_b(Y)=(1_m+\eta(b))Yb^{-1}+\rho(Y^*)$ in \eqref{eq:inner-map} is selfadjoint for $\langle X,Y\rangle_{\R}:=\operatorname{Re}\Tr_m(X^*Y)$ (by trace cyclicity $\operatorname{Re}\Tr_m(X^*a_jY^*a_j)=\operatorname{Re}\Tr_m(Y^*a_jX^*a_j)$).
+Before comparing the quadratic terms, note that for arbitrary complex coefficient matrices $a_0,a_1,\ldots,a_n\in M_m(\C)$ and every $b>0$, the real-linear map $\mathcal T_b(Y)=(1_m+\eta(b))Yb^{-1}+\rho(Y^*)$ in \eqref{eq:inner-map} is selfadjoint for $\langle X,Y\rangle_{\R}:=\operatorname{Re}\Tr_m(X^*Y)$ (by trace cyclicity $\operatorname{Re}\Tr_m(X^*a_jY^*a_j)=\operatorname{Re}\Tr_m(Y^*a_jX^*a_j)$).
 Putting $D_j:=b^{-1/2}Y^*a_jb^{1/2}$, Cauchy--Schwarz $|\Tr_m(D_j^2)|\le\Tr_m(D_j^*D_j)=\Tr_m(Y^*a_jba_j^*Yb^{-1})$ gives
 \begin{equation}\label{eq:quadratic-lower-bound}
  B_b(Y):=\langle Y,\mathcal T_b(Y)\rangle_{\R}
@@ -221,7 +221,7 @@ Define
  \end{split}
 \end{equation}
 
-\begin{proposition}[Comparison of the corrections]\label{prop:hs-comparison}
+\begin{proposition}[Comparison of the quadratic terms]\label{prop:hs-comparison}
 For every $b>0$,
 \begin{equation}\label{eq:hs-energy-order}
  0\le q_{\rm HS}(b)\le q_{\rm gen}(b),\qquad
@@ -232,7 +232,7 @@ The inequality can be strict, even when $\eta=0$.
 \begin{proof}
 Fix $b>0$ and put $c:=c_b$, $p:=c^{1/2}bc^{1/2}>0$, $a:=c^{-1/2}a_0c^{-1/2}=a^*$, and $\Psi:=\mathcal C_{c^{-1/2}}\eta\mathcal C_{c^{-1/2}}$.
 On the real vector space $M_m(\C)$ use the inner product $\langle x,y\rangle_{\R}:=\operatorname{Re}\Tr_m(x^*y)$.
-By the proof of Lemma~\ref{lem:hs-coordinates}, $\Psi$ is completely positive, adjoint-preserving, Hilbert--Schmidt selfadjoint and satisfies $\|\Psi\|_{2\to2}<1$, so $\id+\Psi>0$.
+By the proof of Lemma~\ref{lem:hs-coordinates}, $\Psi$ is completely positive, adjoint-preserving, selfadjoint for the Hilbert--Schmidt inner product and satisfies $\|\Psi\|_{2\to2}<1$, so $\id+\Psi>0$.
 For $w:=c^{1/2}h_bc^{1/2}=(\id+\Psi)^{-1}(a)=w^*$, we have
 \begin{equation}\label{eq:hs-transformed-equations}
  (\id+\Psi)w=a,\qquad
@@ -277,10 +277,10 @@ In particular, since $y=0$ if and only if $[p,w]=0$ (and $w$ solves $K(w)+\Psi(w
 Together with \eqref{eq:hs-determinant-factor} and the strict $\eta=0$ example in Remark~\ref{rem:hs-objectives}, this proves the claim.
 \end{proof}
 
-The diagonal specialization $c_1=c_2$ of Theorem~\ref{thm:main} directly supplies the global upper bound $\log\Delta(S)\le\Phi_{\rm HS}(c)$ for every $c\in\mathcal B_\eta$ and proves Proposition~\ref{prop:hs-formula}.
+The diagonal specialization $c_1=c_2$ of Theorem~\ref{thm:main} directly supplies the upper bound $\log\Delta(S)\le\Phi_{\rm HS}(c)$ for every $c\in\mathcal B_\eta$ and proves Proposition~\ref{prop:hs-formula}.
 
-\begin{lemma}[Global comparison]\label{lem:hs-global}
-Let $\Psi$ be completely positive and Hilbert--Schmidt selfadjoint, with $\theta:=\|\Psi\|_{2\to2}<1$, and let $T_\Psi$ be a centered selfadjoint matrix-valued semicircular element with covariance $\Psi$.
+\begin{lemma}[An upper bound for $\log\Delta(a+T_\Psi)$]\label{lem:hs-global}
+Let $\Psi$ be completely positive and selfadjoint for the Hilbert--Schmidt inner product, with $\theta:=\|\Psi\|_{2\to2}<1$, and let $T_\Psi$ be a centered selfadjoint matrix-valued semicircular element with covariance $\Psi$.
 For every $a=a^*$,
 \begin{equation}\label{eq:hs-global-comparison}
  \log\Delta(a+T_\Psi)
@@ -308,7 +308,7 @@ Exponentiating proves \eqref{eq:hs-determinant}.
 \end{proof}
 
 \begin{remark}[Comparison under the change of variables]\label{rem:hs-objectives}
-Lemma~\ref{lem:hs-coordinates} identifies the determinant factors under its bijection of trial domains, but the inequality between the quadratic corrections in Proposition~\ref{prop:hs-comparison} can be strict.
+Lemma~\ref{lem:hs-coordinates} identifies the determinant factors under its bijection $b\mapsto c_b$ from $\{b>0\}$ onto $\mathcal B_\eta$, but the inequality between the quadratic terms in Proposition~\ref{prop:hs-comparison} can be strict.
 For example, take $\eta=0$,
 \[
  a_0=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
@@ -334,11 +334,11 @@ For scalar selfadjoint data $\eta(b)=\sigma b$, both $h_b$ and $Z_b$ are $a_0/(b
 For general selfadjoint coefficient matrices, Proposition~\ref{prop:hs-comparison} gives only $\inf_{c\in\mathcal B_\eta}\Phi_{\rm HS}(c)\le\inf_{b>0}\Phi_{\rm gen}(b)$, whereas Lemma~\ref{lem:hs-global} (obtained above from Theorem~\ref{thm:main}) supplies the reverse bound $\log\Delta(S)\le\Phi_{\rm HS}(c)$.
 \end{remark}
 
-Finally, applying Proposition~\ref{prop:hs-comparison} to the $2m\times2m$ selfadjoint hermitization $\mathscr H=\left(\begin{smallmatrix}0&S\\S^*&0\end{smallmatrix}\right)$ at block-diagonal trials $\operatorname{diag}(b_1,b_2)$ bounds $\mathcal W_S(\Phi(b_1,b_2))$ above by the average of the chiral single-matrix objectives for $S^*$ and $S$.
-Combining this bound with the symmetric regularized minimum \eqref{eq:symmetric-regularized-minimum} now yields Theorem~\ref{thm:single-matrix}.
+Finally, applying Proposition~\ref{prop:hs-comparison} to the $2m\times2m$ selfadjoint hermitization $\mathscr H=\left(\begin{smallmatrix}0&S\\S^*&0\end{smallmatrix}\right)$ at block-diagonal matrices $\operatorname{diag}(b_1,b_2)$ bounds $\mathcal W_S(\Phi(b_1,b_2))$ above by the average of the objectives $\mathcal V_{S^*}(b_1)$ and $\mathcal V_S(b_2)$.
+Combining this bound with the regularized minimum \eqref{eq:symmetric-regularized-minimum} now yields Theorem~\ref{thm:single-matrix}.
 
 % Provenance: Yin_C_F0531_v4 (Part 4.2) and Yin_C_F0127_v4, independently reviewed in Yin_R_F0535_v4 and Yin_R_F0392_v3.
-\subsection{Proof of the single-matrix chiral reduction}\label{subsec:chiral-symmetry}
+\subsection{Proof of \texorpdfstring{Theorem~\ref{thm:single-matrix}}{the formula over one positive definite matrix}}\label{subsec:chiral-symmetry}
 We now drop the selfadjointness assumption and prove Theorem~\ref{thm:single-matrix} for arbitrary complex coefficient matrices $a_0,a_1,\ldots,a_n\in M_m(\C)$.
 Real-linear invertibility of $\mathcal T_b$ for every $b>0$ has already been established in \eqref{eq:quadratic-lower-bound}--\eqref{eq:inner-maximum}.
 
@@ -361,7 +361,7 @@ Tracing $Q_1B_1+Y_\varepsilon D^*=1_m$ yields $\varepsilon^2\Tr_m b_{1,\varepsil
 \]
 
 Now apply Proposition~\ref{prop:hs-comparison} to the $2m\times2m$ selfadjoint pencil $\mathscr H$ at any block-diagonal matrix $B:=\operatorname{diag}(b_1,b_2)>0$.
-Its balanced coordinate \eqref{eq:hs-balanced-scale} is $c_B=B^{-1}\#(1_{2m}+\Theta(B))=\operatorname{diag}(\Phi(b_1,b_2))$, with $\Phi_{\rm HS}^{\mathscr H}(c_B)=\frac{1}{2m}\mathcal W_S(\Phi(b_1,b_2))$, while the inner equation $(1_{2m}+\Theta(B))XB^{-1}+\Theta(X^*)=A$ decouples on $\mathcal H_{\rm off}$ to give $Z_B^{\mathscr H}=\left(\begin{smallmatrix}0&Z_{b_2}(S)\\Z_{b_1}(S^*)&0\end{smallmatrix}\right)$ and $\Phi_{\rm gen}^{\mathscr H}(B)=\frac{1}{4m}(\mathcal V_{S^*}(b_1)+\mathcal V_S(b_2))$.
+By \eqref{eq:hs-balanced-scale}, the matrix $c_B$ of Lemma~\ref{lem:hs-coordinates} for $\mathscr H$ is $c_B=B^{-1}\#(1_{2m}+\Theta(B))=\operatorname{diag}(\Phi(b_1,b_2))$, with $\Phi_{\rm HS}^{\mathscr H}(c_B)=\frac{1}{2m}\mathcal W_S(\Phi(b_1,b_2))$, while the equation $(1_{2m}+\Theta(B))XB^{-1}+\Theta(X^*)=A$ defining $Z_B^{\mathscr H}$ decouples on $\mathcal H_{\rm off}$ to give $Z_B^{\mathscr H}=\left(\begin{smallmatrix}0&Z_{b_2}(S)\\Z_{b_1}(S^*)&0\end{smallmatrix}\right)$ and $\Phi_{\rm gen}^{\mathscr H}(B)=\frac{1}{4m}(\mathcal V_{S^*}(b_1)+\mathcal V_S(b_2))$.
 Thus Proposition~\ref{prop:hs-comparison} yields $\mathcal W_S(\Phi(b_1,b_2))\le\frac12(\mathcal V_{S^*}(b_1)+\mathcal V_S(b_2))$.
 Combining this inequality with \eqref{eq:symmetric-regularized-minimum} at $b_1:=b_{1,\varepsilon}$ and any $b_2:=b>0$ gives
 \[
@@ -378,10 +378,10 @@ Subtracting the finite real number $m\log\Delta_\varepsilon(S)$ proves
 \end{equation}
 and equality at $b>0$ forces $\mathcal G_\varepsilon(b_{1,\varepsilon},b)=2m\log\Delta_\varepsilon(S)$, so uniqueness of $(b_{1,\varepsilon},b_{2,\varepsilon})$ in \eqref{eq:symmetric-regularized-minimum} implies that $b_{2,\varepsilon}$ is the unique minimizer in \eqref{eq:scaled-minimum}.
 Sending $\varepsilon\downarrow0$ just as after \eqref{eq:symmetric-regularized-minimum} proves $2m\log\Delta(S)=\inf_{b>0}\mathcal V_S(b)$ and \eqref{eq:single-determinant}.
-In particular, at $a_0=0$, \eqref{eq:capacity-reduction} gives $e^{-1/2}\Cap(\eta)^{1/(2m)}=\Delta(S)=\Delta(S^*)=e^{-1/2}\Cap(\eta^*)^{1/(2m)}$, establishing capacity duality $\Cap(\eta^*)=\Cap(\eta)$.
+In particular, at $a_0=0$, \eqref{eq:capacity-reduction} gives $e^{-1/2}\Cap(\eta)^{1/(2m)}=\Delta(S)=\Delta(S^*)=e^{-1/2}\Cap(\eta^*)^{1/(2m)}$, establishing the identity $\Cap(\eta^*)=\Cap(\eta)$.
 
 Next suppose $b>0$ is a critical point of $\mathcal V=\mathcal V_S$, and put $H:=1_m+\eta(b)$, $Y:=Z_b(S)$ and $P:=H^{-1}-Yb^{-1}Y^*$.
-Since the inner first variation in \eqref{eq:inner-maximum} vanishes at $Y$, differentiating $\log\det H-\log\det b+2\operatorname{Re}\Tr_m(a_0^*Y)-B_b(Y)$ in every selfadjoint direction $\delta b$ at fixed $Y$ yields
+Since the first variation in $Y$ of the expression maximized in \eqref{eq:inner-maximum} vanishes at $Y$, differentiating $\log\det H-\log\det b+2\operatorname{Re}\Tr_m(a_0^*Y)-B_b(Y)$ in every selfadjoint direction $\delta b$ at fixed $Y$ yields
 \begin{equation}\label{eq:unregularized-critical}
  b^{-1}=\eta^*(P)+b^{-1}Y^*HYb^{-1}.
 \end{equation}
@@ -408,6 +408,8 @@ so every critical point of $\mathcal V_S$ forces bounded invertibility of $S$ an
 Conversely, when $S$ is boundedly invertible, $b_{2,\varepsilon}\rightarrow b_*=E_m((S^*S)^{-1})>0$ and $\varepsilon^2\Tr_m b_{2,\varepsilon}\rightarrow0$ in \eqref{eq:scaled-minimum} show that $b_*$ attains $\inf_{b>0}\mathcal V_S(b)$ with $Z_{b_*}=E_m((S^*)^{-1})$.
 
 Finally, for any $\theta\in\R$, replacing $S$ by $e^{i\theta}S$ preserves $\eta(b)$, multiplies $\rho$ by $e^{2i\theta}$, and sends $Z_b(S)$ to $e^{i\theta}Z_b(S)$ by uniqueness of $\mathcal T_b^{-1}$, giving $\mathcal V_{e^{i\theta}S}(b)=\mathcal V_S(b)$ and completing the proof of Theorem~\ref{thm:single-matrix}.
-For the left-handed dual over $p>0$, set $\widetilde H_p:=1_m+\eta^*(p)$ and $\mathcal T_p^{(L)}(W):=p^{-1}W\widetilde H_p+\rho(W^*)$; taking adjoints gives $(\mathcal T_p^{(L)}(W))^*=\mathcal T_{p,S^*}(W^*)$, so $\mathcal T_p^{(L)}$ is invertible on $M_m(\C)$ with $\widetilde Z_p:=(\mathcal T_p^{(L)})^{-1}(a_0)=(Z_p(S^*))^*$, and $\mathcal V_S^{(L)}(p):=\log\det\widetilde H_p-\log\det p-m+\operatorname{Re}\Tr_m(a_0^*\widetilde Z_p)=\mathcal V_{S^*}(p)$ has unique minimizer $p_*=E_m((SS^*)^{-1})$ when $S$ is invertible.
+For $p>0$, set $\widetilde H_p:=1_m+\eta^*(p)$ and $\mathcal T'_p(W):=p^{-1}W\widetilde H_p+\rho(W^*)$ for $W\in M_m(\C)$.
+Taking adjoints gives $(\mathcal T'_p(W))^*=\mathcal T_{p,S^*}(W^*)$, so $\mathcal T'_p$ is invertible on $M_m(\C)$ with $\widetilde Z_p:=(\mathcal T'_p)^{-1}(a_0)=(Z_p(S^*))^*$.
+Hence $\mathcal V'_S(p):=\log\det\widetilde H_p-\log\det p-m+\operatorname{Re}\Tr_m(a_0^*\widetilde Z_p)=\mathcal V_{S^*}(p)$, and applying Theorem~\ref{thm:single-matrix} to $S^*$ shows that $\mathcal V'_S$ has the unique minimizer $p_*=E_m((SS^*)^{-1})$ when $S$ is invertible.
 Decomposing $S=S_1+iS_2$ with selfadjoint coefficients $r_k,t_k$ ($a_k=r_k+it_k$) expands $\eta(b)=\sum_j(r_jbr_j+t_jbt_j+i(t_jbr_j-r_jbt_j))$ and $\eta^*(b)=\sum_j(r_jbr_j+t_jbt_j-i(t_jbr_j-r_jbt_j))$, so $S_1+iS_2\mapsto S_2+iS_1=iS^*$ preserves $\mathcal V_S$ when $m=1$ but exchanges $\mathcal V_S$ with $\mathcal V_{S^*}$ when $m\ge2$ (for instance at $a_0=0$, $n=1$, $a_1=E_{12}$).
 Moreover, if a map $S\mapsto b(S)>0$ on invertible pencils satisfies both $b(S^*)=b(S)$ and $b(u_1Su_2^*)=u_2b(S)u_2^*$ for all $u_1,u_2\in U(m)$, then $u_1b(S)u_1^*=b(u_2S^*u_1^*)=b((u_1Su_2^*)^*)=b(u_1Su_2^*)=u_2b(S)u_2^*$, so setting $u_2=1_m$ forces $b(S)$ to commute with $U(m)$ and lie in $\R_{>0}1_m$ (which for $m\ge2$ cannot agree with $E_m(S^{-2})$ on invertible selfadjoint pencils).

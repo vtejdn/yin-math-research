@@ -2,7 +2,7 @@
 
 In this section we prove Theorem~\ref{thm:attainment} and Corollary~\ref{cor:spectrum}, and we record brief remarks connecting our results to affiliated $L^2$-inverses, Brown-measure supports, and related variational formulas.
 
-\subsection{One-step trace argument at a critical point}
+\subsection{A trace inequality at a critical point}
 Suppose $b>0$ is a critical point of the smooth function $\mathcal V$ on $\{b>0\}$.
 Abbreviate $H:=H_b=1_m+\eta(b)$, $Y:=Z_b=\mathcal T_b^{-1}(a_0)$, and $P:=H^{-1}-Yb^{-1}Y^*$.
 By \eqref{eq:inner-maximum} at $\varepsilon=1$,
@@ -10,7 +10,7 @@ By \eqref{eq:inner-maximum} at $\varepsilon=1$,
  \mathcal V(b)=\log\det H-\log\det b-m
   +\max_{X\in M_m(\C)}\bigl\{2\operatorname{Re}\Tr_m(a_0^*X)-B_{1,b}(X)\bigr\}.
 \]
-Since the inner derivative in $X$ vanishes at $X=Y$, differentiating $\mathcal V$ in every selfadjoint matrix direction at fixed $Y$ yields the unregularized Euler--Lagrange equation (matching \eqref{eq:regularized-critical} without the $1_m$ term from $\Tr_m c$):
+Since the derivative in $X$ of the expression being maximized vanishes at $X=Y$, differentiating $\mathcal V$ in every selfadjoint matrix direction at fixed $Y$ yields the unregularized Euler--Lagrange equation (matching \eqref{eq:regularized-critical} without the $1_m$ term from $\Tr_m c$):
 \begin{equation}\label{eq:unregularized-critical}
  b^{-1}=\eta^*(P)+b^{-1}Y^*HYb^{-1}.
 \end{equation}
@@ -46,7 +46,7 @@ Writing $W=W_+-W_-$ with $W_\pm\ge0$ and $|W|=W_++W_-$, testing $K=\Phi^*(W)$ ag
 Because $U$ is square, $U^*U$ and $UU^*$ have the same eigenvalues with multiplicities, so $K$ and $W$ are isospectral and $\Tr_m|W|=\Tr_m|K|$.
 Since $\delta>0$, the inequality $\Tr_m|K|\le(1-\delta)\Tr_m|K|$ forces $\Tr_m|K|=0$, hence $K=0$.
 Consequently $U$ is unitary, $W=0$, $P=0$, and $Y=H^{-1/2}Ub^{1/2}$ is invertible.
-Substituting $Y^*HY=b$ (equivalently $HYb^{-1}=Y^{-*}$, where $Y^{-*}:=(Y^*)^{-1}$) into the inner equation $HYb^{-1}+\rho(Y^*)=a_0$ yields the pair of matrix identities
+Substituting $Y^*HY=b$ (equivalently $HYb^{-1}=Y^{-*}$, where $Y^{-*}:=(Y^*)^{-1}$) into the defining equation $\mathcal T_b(Y)=a_0$, that is, $HYb^{-1}+\rho(Y^*)=a_0$, yields the pair of matrix identities
 \begin{equation}\label{eq:boundary-identities}
  b=Y^*(1_m+\eta(b))Y,\qquad
  a_0=Y^{-*}+\rho(Y^*).
@@ -83,7 +83,7 @@ Write $\pi_m:=\id_{M_m(\C)}\otimes\pi$, and define bounded operators on $\C^m\ot
  F_1:=1_m\otimes I+A_{\rm ann},\qquad
  F_2:=1_m\otimes I+A_{\rm cr}.
 \]
-Using $\ell_j^*\ell_k=\delta_{jk}I$ and $a_0Y^*=1_m+\sum_{j=1}^n x_j^2$, direct expansion produces the exact factorization
+Using $\ell_j^*\ell_k=\delta_{jk}I$ and $a_0Y^*=1_m+\sum_{j=1}^n x_j^2$, direct expansion produces the factorization
 \begin{equation}\label{eq:fock-factorization}
  F_1F_2
    =\Bigl(1_m+\sum_{j=1}^n x_j^2\Bigr)\otimes I
@@ -125,7 +125,7 @@ Here $(F_2^{-1})^*(Yv\otimes\Omega)=Yv\otimes\Omega$ because $A_{\rm cr}^*=\sum_
    =\sum_{k=0}^\infty(-1)^k(A_{\rm ann}^*)^k(Yv\otimes\Omega).
 \]
 Since $A_{\rm ann}^*=\sum_{j=1}^n x_j^*\otimes\ell_j$ raises the tensor degree by one, the $k$-th summand lies in $\C^m\otimes(\C^n)^{\otimes k}$ (with $(\C^n)^{\otimes0}:=\C\Omega$), and these subspaces are pairwise orthogonal for distinct $k\ge0$.
-Using $(S^*S)^{-1}=((S^*)^{-1})^*(S^*)^{-1}$, norm convergence, orthogonality of the tensor levels, \eqref{eq:fock-powers}, \eqref{eq:fock-psi-sum}, and \eqref{eq:boundary-identities}, we obtain
+Using $(S^*S)^{-1}=((S^*)^{-1})^*(S^*)^{-1}$, norm convergence, orthogonality of the subspaces $\C^m\otimes(\C^n)^{\otimes k}$, \eqref{eq:fock-powers}, \eqref{eq:fock-psi-sum}, and \eqref{eq:boundary-identities}, we obtain
 \[
  \begin{split}
  \langle u,E_m((S^*S)^{-1})v\rangle
@@ -152,20 +152,20 @@ Finally, $\text{(iii)}\Rightarrow\text{(i)}$ was proved in \eqref{eq:bounded-lim
 We first prove Corollary~\ref{cor:spectrum}, then collect three brief remarks placing Theorems~\ref{thm:determinant} and~\ref{thm:attainment} alongside recent literature.
 
 \begin{proof}[Proof of Corollary~\ref{cor:spectrum}]
-Parts~(i) and~(ii) follow immediately by applying Theorems~\ref{thm:determinant} and~\ref{thm:attainment} to the shifted pencil $S_z=a_z+\sum_{j=1}^n a_j\otimes s_j$, whose maps $\eta$ and $\rho$ are independent of $z$.
-For Part~(iii), nonnegativity of the quadratic term in \eqref{eq:inner-maximum} (at $\varepsilon=1$) gives $\operatorname{Re}\Tr_m(a_z^*Z_b(z))\ge0$ for every $b>0$ and $z\in\C$.
+Parts~(i) and~(ii) follow immediately by applying Theorems~\ref{thm:determinant} and~\ref{thm:attainment} to the affine semicircular pencil $S_z=a_z+\sum_{j=1}^n a_j\otimes s_j$, whose maps $\eta$ and $\rho$ are independent of $z$.
+For Part~(iii), nonnegativity of the maximum in \eqref{eq:inner-maximum} (at $\varepsilon=1$ and $c=b$, with $a_z$ in place of $a_0$) gives $\operatorname{Re}\Tr_m(a_z^*Z_b(z))\ge0$ for every $b>0$ and $z\in\C$.
 Consequently, by \eqref{eq:main-determinant} and \eqref{eq:capacity-reduction},
 \[
  \Delta(T-z1_m)
  \ge e^{-1/2}\inf_{b>0}\left[\frac{\det(1_m+\eta(b))}{\det b}\right]^{1/(2m)}
  =e^{-1/2}\Cap(\eta)^{1/(2m)}.
 \]
-When $\Cap(\eta)>0$, this gives the uniform lower bound $u(z)\ge-\frac12+\frac1{2m}\log\Cap(\eta)>-\infty$ for all $z\in\C$.
+When $\Cap(\eta)>0$, this gives the lower bound $u(z)\ge-\frac12+\frac1{2m}\log\Cap(\eta)>-\infty$ for all $z\in\C$.
 Because $\mu_T$ is compactly supported, the positive part of $\log|z-w|$ is bounded on $\supp\mu_T$, so an atom of $\mu_T$ at $z$ would force $u(z)=\int_{\C}\log|z-w|\dd\mu_T(w)=-\infty$; hence $\mu_T$ has no atoms.
 \end{proof}
 
 \begin{remark}[Affiliated $L^2$-inverses and divergence of regularized minimizers]\label{rem:l2-and-divergence}
-For the shifted pencil $S_z=T-z1_m$, the canonical regularized minimizers $b_\varepsilon(z)=E_m((S_z^*S_z+\varepsilon^21_m)^{-1})$ in \eqref{eq:scaled-optimizer} satisfy
+For $S_z=T-z1_m$, the regularized minimizers $b_\varepsilon(z)=E_m((S_z^*S_z+\varepsilon^21_m)^{-1})$ in \eqref{eq:scaled-optimizer} satisfy
 \[
  \tr_m b_\varepsilon(z)
  =\varphi_m((S_z^*S_z+\varepsilon^21_m)^{-1})
@@ -178,12 +178,13 @@ We do not use \cite{Miy26} in any proof of this paper.
 \end{remark}
 
 \begin{remark}[Operator spectrum versus Brown-measure support]\label{rem:brown-support}
-In Corollary~\ref{cor:spectrum}, Part~(ii) detects the full operator spectrum $\spec(T)$, whereas the Brown measure $\mu_T$ in general satisfies only $\supp\mu_T\subseteq\spec(T)$.
-For scalar noncommutative polynomials $P$ in free standard semicircular variables, the equality $\supp\mu_{P(s)}=\spec(P(s))$ is proved in \cite[Theorem~1.3]{CKMYZ26} via a harmonicity-to-invertibility rigidity theorem for holomorphic irreducible linear pencils \cite[Theorem~5.2]{CKMYZ26} (and \cite[Lemma~5.8]{CKMYZ26} independently records the regularized Dyson primitive \eqref{eq:regularized-primitive}).
+In Corollary~\ref{cor:spectrum}, Part~(ii) characterizes the whole spectrum $\spec(T)$, whereas the Brown measure $\mu_T$ in general satisfies only $\supp\mu_T\subseteq\spec(T)$.
+For scalar noncommutative polynomials $P$ in free standard semicircular variables, the equality $\supp\mu_{P(s)}=\spec(P(s))$ is proved in \cite[Theorem~1.3]{CKMYZ26} via a theorem showing that, for an irreducible holomorphic linear pencil that satisfies a no-intertwiner condition and is invertible at some point, harmonicity of its logarithmic potential on a connected open set forces invertibility on that set \cite[Theorem~5.2]{CKMYZ26} (and \cite[Lemma~5.8]{CKMYZ26} independently records the identity \eqref{eq:regularized-primitive}).
 Our Corollary~\ref{cor:spectrum} does not assume or rely on $\supp\mu_T=\spec(T)$.
 \end{remark}
 
-\begin{remark}[Comparison with Hilbert--Schmidt-domain variational formulas]\label{rem:hs-comparison}
-For selfadjoint coefficient matrices $a_0,a_1,\ldots,a_n\in M_m(\C)$, Speicher's blog post \cite{Spe26} displayed a variational expression minimizing over a Hilbert--Schmidt-constrained cone in $\{c>0:\mathcal C_c-\eta\ge0\}$ (where $\mathcal C_c(x):=cxc$), and Kargin \cite[Theorems~1.1 and~1.4 and Corollary~1.5]{Kar26} independently proved a geodesically convex variational formula of this type on the closed feasible set $\{c>0:\mathcal C_c-\eta\ge0\}$, also deriving the selfadjoint case of \eqref{eq:main-determinant} from it in \cite[Section~8.2]{Kar26}.
-In contrast, Theorem~\ref{thm:determinant} treats arbitrary complex coefficient matrices directly on the unrestricted positive definite cone $\{b>0\}$ without geodesic convexity or Hilbert--Schmidt domain restrictions, and Theorem~\ref{thm:attainment} characterizes exact attainment of the infimum by bounded invertibility of $S$.
+\begin{remark}[Comparison with the variational formulas of Speicher and Kargin]\label{rem:hs-comparison}
+For selfadjoint coefficient matrices $a_0,a_1,\ldots,a_n\in M_m(\C)$, Speicher's blog post \cite{Spe26} displayed a variational expression minimizing over the set of $c>0$ for which $\mathcal C_c-\eta$, with $\mathcal C_c(x):=cxc$, is positive semidefinite as an operator on $(M_m(\C),\langle\cdot,\cdot\rangle)$.
+Kargin \cite[Theorems~1.1 and~1.4 and Corollary~1.5]{Kar26} independently proved a variational formula of this type whose objective is geodesically convex on the closed feasible set $\{c>0:\mathcal C_c-\eta\ge0\}$, also deriving the selfadjoint case of \eqref{eq:main-determinant} from it in \cite[Section~8.2]{Kar26}.
+In contrast, Theorem~\ref{thm:determinant} treats arbitrary complex coefficient matrices directly, with the infimum taken over all $b>0$ and without geodesic convexity or the constraint $\mathcal C_c-\eta\ge0$, and Theorem~\ref{thm:attainment} shows that the infimum is attained if and only if $S$ has a bounded inverse.
 \end{remark}

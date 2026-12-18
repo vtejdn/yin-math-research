@@ -7,7 +7,7 @@ Throughout this section let
 \]
 with arbitrary complex coefficient matrices.
 We keep the maps $\eta$ and $\rho$ from \eqref{eq:coefficient-maps}.
-Applying Theorem~\ref{thm:single-matrix} (or equivalently Theorem~\ref{thm:main}) to $S_z$ gives the logarithmic potential of $\mu_T$ and characterizes $\spec(T)$; we use the single-matrix reduction below because its unique minimizer differentiates smoothly with respect to parameters.
+Applying Theorem~\ref{thm:single-matrix} (or equivalently Theorem~\ref{thm:main}) to $S_z$ gives the logarithmic potential of $\mu_T$ and characterizes $\spec(T)$; we use Theorem~\ref{thm:single-matrix} below because its unique minimizer depends smoothly on parameters.
 
 \subsection{Shifted potentials and spectral interpretation}
 For $b>0$, write $Z_b(z):=\mathcal T_b^{-1}(a_z)$ and
@@ -54,7 +54,7 @@ For $\varepsilon>0$, set
  u_\varepsilon(z):=\tfrac12\varphi_m
                    \log(S_z^*S_z+\varepsilon^21_m).
 \end{equation}
-The rescaled minimum \eqref{eq:scaled-minimum} reads
+The regularized minimum \eqref{eq:scaled-minimum}, applied to $S_z$, reads
 \begin{equation}\label{eq:brown-regularized-minimum}
  u_\varepsilon(z)=\frac1{2m}\min_{b>0}F_\varepsilon(z,b),
  \qquad F_\varepsilon(z,b):=\mathcal V_z(b)+\varepsilon^2\Tr_m b.
@@ -226,7 +226,7 @@ where the minimizer in \eqref{eq:brown-regularized-optimizer} depends only on $s
 \ref{prop:brown-radial-details}]
 Since $\rho=0$, the solution of $\mathcal T_b(Z_b(z))=-z1_m$ is $Z_b(z)=-zH_b^{-1}b$.
 Substitution in \eqref{eq:shifted-potential} proves \eqref{eq:brown-radial-envelope}.
-Its slope at each fixed trial is positive, so $f$ is nondecreasing and concave.
+For each fixed $b>0$, the expression in braces is affine in $s$ with positive slope, so $f$ is nondecreasing and concave.
 Radiality of the potential gives rotation invariance of its distributional Laplacian.
 Let $\nu$ be the image of $\mu_T$ under $z\mapsto|z|^2$.
 Averaging the logarithmic kernel over angles yields
@@ -314,7 +314,7 @@ The strict spectral-radius condition is equivalent to the existence of a positiv
 \begin{proof}
 If $z\notin\spec(T)$, Theorem~\ref{thm:single-matrix} gives an attained minimum.
 The identities \eqref{eq:boundary-identities} then give \eqref{eq:brown-stable-resolvent} with $g=Y^*$ and $b-g\eta(b)g^*=gg^*>0$.
-The positive-map estimate of Section~\ref{subsec:gap-tools} therefore gives $r(\Psi_g)<1$.
+The spectral-radius criterion of Section~\ref{subsec:gap-tools} therefore gives $r(\Psi_g)<1$.
 
 Conversely, suppose \eqref{eq:brown-stable-resolvent} holds and define $b$ by the positive series in \eqref{eq:brown-stable-minimizer}.
 Then $b=gH_bg^*$.
@@ -372,7 +372,7 @@ If $\rho=0$, \eqref{eq:brown-stable-resolvent} forces $g_z=a_z^{-1}$.
 The equation has no solution when $a_z$ is singular.
 When $a_z$ is invertible, $r(\Psi_{g_z})<1$ holds exactly under the strict inequality complementary to \eqref{eq:brown-affine-circular-spectrum}.
 At a resolvent point, $b_z=a_z^{-1}H_{b_z}a_z^{-*}$ and $Z_{b_z}(z)=a_z^{-*}$.
-Thus $\det H_{b_z}/\det b_z=|\det a_z|^2$, while the quadratic correction equals $\operatorname{Re}\Tr_m(a_z^*a_z^{-*})=m$.
+Thus $\det H_{b_z}/\det b_z=|\det a_z|^2$, while the quadratic term equals $\operatorname{Re}\Tr_m(a_z^*a_z^{-*})=m$.
 Substitution proves \eqref{eq:brown-exterior-potential} in every resolvent component.
 Finally $-g_z=(z1_m-a_0)^{-1}$ in \eqref{eq:brown-contour-mass}, and the finite-dimensional argument principle proves \eqref{eq:brown-eigenvalue-mass}.
 \end{proof}
@@ -397,7 +397,7 @@ The elementary reduction above requires neither condition and concerns the opera
 \label{rem:brown-spectral-subspaces}
 When the ambient algebra is a $\mathrm{II}_1$-factor, Haagerup and Schultz associate to every Borel set $B$ an invariant spectral subspace whose projection has trace $\mu_T(B)$ \cite[Theorem~1.1]{HS09}.
 For a region separated by a resolvent contour, the subspace is the range of the Riesz idempotent $e_\Omega:=(2\pi i)^{-1}\int_\Gamma(z1_m-T)^{-1}\dd z$; compare \cite[Introduction, (1.3)]{HS09}.
-Thus \eqref{eq:brown-contour-mass} computes the mass of this spectral block.
+Thus \eqref{eq:brown-contour-mass} computes the trace of the projection onto the range of $e_\Omega$.
 Under $\rho=0$, the further eigenvalue-count identity follows from the finite-dimensional argument principle.
 \end{remark}
 
@@ -405,7 +405,7 @@ Under $\rho=0$, the further eigenvalue-count identity follows from the finite-di
 \label{subsec:brown-density}
 We first compute the density of the regularized Brown measure for $\varepsilon>0$; the passage to $\mu_T$ below is weak convergence.
 To differentiate the minimum value, we prove that the Hessian at the minimizer is positive definite, using a positive matrix regularizer.
-A full matrix regularizer $D>0$ allows perturbations $D+tk$ for every selfadjoint $k$ and sufficiently small real $t$, providing all directions needed to identify the inverse Hessian by differentiating stationarity.
+A positive definite matrix regularizer $D$ allows perturbations $D+tk$ for every selfadjoint $k$ and sufficiently small real $t$, providing all directions needed to identify the inverse Hessian by differentiating stationarity.
 All gradients and Hessians with respect to $b$ are taken on the real Hilbert space of selfadjoint matrices with the Hilbert--Schmidt pairing $\langle k,l\rangle=\Tr_m(kl)$.
 
 % Proof input: Yin_C_F0169_v1, Section 2.
@@ -426,14 +426,14 @@ Its inverse on selfadjoint matrices extends complex-linearly to a completely pos
 \end{lemma}
 \begin{proof}
 Apply \eqref{eq:scaled-minimum}, at $\varepsilon=1$, to $SD^{-1/2}$.
-Its coefficient maps are
+The maps $\eta$ and $\rho$ of $SD^{-1/2}$ are
 \[
  \eta_D(x):=\eta(D^{-1/2}xD^{-1/2}),\qquad
  \rho_D(x):=\sum_j a_jD^{-1/2}xa_jD^{-1/2}.
 \]
-Use the trial bijection $b':=D^{1/2}bD^{1/2}$.
+Use the bijection $b\mapsto b':=D^{1/2}bD^{1/2}$ of the positive definite cone.
 If $Z=\mathcal T_b^{-1}(a_0)$, the corresponding solution for $SD^{-1/2}$ is $Z'=ZD^{1/2}$: its equation is the old equation multiplied on the right by $D^{-1/2}$.
-The quadratic correction $\operatorname{Re}\Tr_m(a_0^*Z)$ is unchanged, the logarithm of the determinant ratio decreases by $\log\det D$, and the linear term is $\Tr_m(Db)$.
+The quadratic term $\operatorname{Re}\Tr_m(a_0^*Z)$ is unchanged, the logarithm of the determinant ratio decreases by $\log\det D$, and the linear term is $\Tr_m(Db)$.
 The same determinant term appears on the operator side: setting $Q:=S^*S+D>0$, determinant multiplicativity applied to $(SD^{-1/2})^*(SD^{-1/2})+1_m=D^{-1/2}QD^{-1/2}=(Q^{1/2}D^{-1/2})^*(Q^{1/2}D^{-1/2})$ gives
 \begin{align*}
  \tfrac12\varphi_m\log(D^{-1/2}QD^{-1/2})
@@ -503,7 +503,7 @@ It is positive, and $\beta_\varepsilon(z)\dd^2z$ converges weakly to $\mu_T$ as 
 \begin{proof}
 For fixed positive $\varepsilon$, the resolvent formulas \eqref{eq:brown-regularized-optimizer} are real analytic in $x,y$.
 At the minimizer the derivative with respect to $b$ vanishes, so differentiation of the minimum value uses only the explicit parameter derivative.
-Viewed as a function of the constant term $a\in M_m(\C)$ at fixed $b$, the quadratic correction $\operatorname{Re}\Tr_m(a^*\mathcal T_b^{-1}(a))$ has directional derivative $2\langle h,\mathcal T_b^{-1}(a)\rangle_{\R}$ in any direction $h\in M_m(\C)$.
+Viewed as a function of the constant term $a\in M_m(\C)$ at fixed $b$, the quadratic term $\operatorname{Re}\Tr_m(a^*\mathcal T_b^{-1}(a))$ has directional derivative $2\langle h,\mathcal T_b^{-1}(a)\rangle_{\R}$ in any direction $h\in M_m(\C)$.
 Since $\partial_xa_z=-1_m$ and $\partial_ya_z=-i1_m$, it follows that
 \[
  \partial_xu_\varepsilon=-\frac1m\operatorname{Re}\Tr_m Z_\varepsilon,
@@ -558,7 +558,7 @@ and
  \beta_\varepsilon=\frac1\pi\tr_mX_{21}.
 \end{equation}
 Indeed $G_{21}=-E_m(Q^{-1}S_z^*)=-Z_\varepsilon^*$ and $X=\partial_{\bar z}G$; invertibility of the linearized equation follows from the weighted contraction after \eqref{eq:imaginary-balance}.
-Neither formulation gives a uniform zero-regularizer inverse bound.
+Neither formulation gives a bound on the inverse that is uniform as $\varepsilon\downarrow0$.
 A related Dyson-equation algorithm, which computes the regularized potential and Brown density of an admissible affine linearization through two linear systems, is developed in \cite[Theorem 1.5, Lemma 5.8 and Section 7]{CKMYZ26}.
 Weak convergence permits atoms and curve-supported mass and does not justify pointwise convergence of the densities for arbitrary coefficients.
 
@@ -566,13 +566,13 @@ Weak convergence permits atoms and curve-supported mass and does not justify poi
 Writing $\mathcal C_G(X):=GXG$, the operator in \eqref{eq:linearized-dyson} is $\id-\mathcal C_G\Theta$.
 Under the convention $M=-G$, it is the stability operator studied in \cite[Section 4.2, Proposition 4.4 and Theorem 2.6]{AEK19}.
 Their quantitative estimates use a flatness assumption, and Theorem 2.6 also assumes spatial decay.
-Our block covariance does not satisfy the strictly positive lower bound in the flatness assumption: for $P>0$, \eqref{eq:full-covariance} gives
+The covariance map $\Theta$ of the hermitization does not satisfy the strictly positive lower bound in the flatness assumption: for $P>0$, \eqref{eq:full-covariance} gives
 \[
  \Theta\begin{pmatrix}P&0\\0&0\end{pmatrix}
        =\begin{pmatrix}0&0\\0&\eta^*(P)\end{pmatrix}.
 \]
 Here invertibility at positive $\varepsilon$ follows from the weighted estimate in Section~\ref{sec:dyson}.
-At a critical point of $\mathcal V$, the direct geometric power-decay bounds for $\Psi$ and $\Psi^*$ in Section~\ref{sec:main-proof} instead produce an explicit bounded inverse of $S$ on the full Fock space without inverting the real-parameter Dyson linearization.
+At a critical point of $\mathcal V$, the geometric bounds on $\Psi_Y^k(1_m)$ and $(\Psi_Y^*)^k(1_m)$ used in Section~\ref{sec:main-proof} instead produce an explicit bounded inverse of $S$ on the full Fock space without inverting the real-parameter Dyson linearization.
 \end{remark}
 
 \begin{remark}[Free circular addition and uniform density bounds]
@@ -587,8 +587,8 @@ The scalar freeness and nonzero circular variance in these results are additiona
 
 The deterministic example at the end of this section checks the normalization and both real-direction contributions in \eqref{eq:brown-hessian-density}.
 
-\subsection{Recoveries and examples}
-If $a_0,a_j$ are selfadjoint, $T=T^*$ and the smaller matrix Cauchy transform satisfies
+\subsection{Special cases and examples}
+If $a_0,a_j$ are selfadjoint, then $T=T^*$, and the $M_m(\C)$-valued Cauchy transform of $T$, rather than of its hermitization, satisfies
 \[
  g(w):=E_m((w1_m-T)^{-1}),\qquad
  g(w)^{-1}=w1_m-a_0-\eta(g(w)),\qquad
