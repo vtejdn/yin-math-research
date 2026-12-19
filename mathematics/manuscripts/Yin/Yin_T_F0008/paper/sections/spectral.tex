@@ -1,0 +1,43 @@
+\section{Spectral consequences and remarks}\label{sec:spectral}
+
+We prove Corollary~\ref{cor:spectrum} and collect three brief remarks placing the main theorems alongside recent literature.
+
+\begin{proof}[Proof of Corollary~\ref{cor:spectrum}]
+The pencil $S_z=(a_0-z1_m)+\sum_{j=1}^n a_j\otimes s_j$ has the same maps $\eta$, $\eta^*$ and $\rho$ for every $z\in\C$, so its domain $\mathcal D_\eta$ is independent of $z$.
+Parts~(i)--(iii) therefore follow by applying Theorems~\ref{thm:main}, \ref{thm:minimizers} and~\ref{thm:single-matrix} to $S_z$.
+For Part~(iv), nonnegativity of the maximum in \eqref{eq:inner-maximum}, with $a_0-z1_m$ in place of $a_0$, gives $\operatorname{Re}\Tr_m((a_0-z1_m)^*Z_b(S_z))\ge0$ for every $b>0$ and $z\in\C$.
+Consequently, by \eqref{eq:single-determinant} and \eqref{eq:capacity-reduction},
+\[
+ \Delta(T-z1_m)
+ \ge e^{-1/2}\inf_{b>0}\left[\frac{\det(1_m+\eta(b))}{\det b}\right]^{1/(2m)}
+ =e^{-1/2}\Cap(\eta)^{1/(2m)}.
+\]
+When $\Cap(\eta)>0$, this gives the lower bound $u(z)\ge-\frac12+\frac1{2m}\log\Cap(\eta)>-\infty$ for all $z\in\C$.
+Because $\mu_T$ is compactly supported, the positive part of $\log|z-w|$ is bounded on $\supp\mu_T$, so an atom of $\mu_T$ at $z$ would force $u(z)=\int_{\C}\log|z-w|\dd\mu_T(w)=-\infty$; hence $\mu_T$ has no atoms.
+\end{proof}
+
+\begin{remark}[Affiliated $L^2$-inverses and divergence of regularized minimizers]\label{rem:l2-and-divergence}
+For $S_z=T-z1_m$, the regularized minimizers $b_{2,\varepsilon}(z)=E_m((S_z^*S_z+\varepsilon^21_m)^{-1})$ in \eqref{eq:regularized-optimizer} satisfy
+\[
+ \tr_m b_{2,\varepsilon}(z)
+ =\varphi_m((S_z^*S_z+\varepsilon^21_m)^{-1})
+ =\int_{[0,\infty)}\frac{1}{t^2+\varepsilon^2}\dd\mu_{|S_z|}(t),
+\]
+which increases monotonically as $\varepsilon\downarrow0$ to $\int_{[0,\infty)}t^{-2}\dd\mu_{|S_z|}(t)\in(0,\infty]$.
+Thus $b_{2,\varepsilon}(z)$ remains bounded as $\varepsilon\downarrow0$ if and only if $S_z$ admits an affiliated inverse $S_z^{-1}\in L^2(M_m(\M),\varphi_m)$.
+For scalar noncommutative rational functions and polynomials in free standard semicircular operators, Miyagawa \cite[Theorem~1.1 and Corollary~1.2]{Miy26} proves that existence of an $L^2$-integrable affiliated inverse is equivalent to bounded invertibility; in that scalar case, $z\in\spec(T)$ is equivalently detected by $\|b_{2,\varepsilon}(z)\|\rightarrow\infty$ as $\varepsilon\downarrow0$.
+We do not use \cite{Miy26} in any proof of this paper.
+\end{remark}
+
+\begin{remark}[Operator spectrum versus Brown-measure support]\label{rem:brown-support}
+In Corollary~\ref{cor:spectrum}, Part~(ii) characterizes the whole spectrum $\spec(T)$, whereas the Brown measure $\mu_T$ in general satisfies only $\supp\mu_T\subseteq\spec(T)$.
+For scalar noncommutative polynomials $P$ in free standard semicircular variables, the equality $\supp\mu_{P(s)}=\spec(P(s))$ is proved in \cite[Theorem~1.3]{CKMYZ26} via a theorem showing that, for an irreducible holomorphic linear pencil that satisfies a no-intertwiner condition and is invertible at some point, harmonicity of its logarithmic potential on a connected open set forces invertibility on that set \cite[Theorem~5.2]{CKMYZ26} (and \cite[Lemma~5.8]{CKMYZ26} independently records the identity \eqref{eq:regularized-primitive}).
+Our Corollary~\ref{cor:spectrum} does not assume or rely on $\supp\mu_T=\spec(T)$.
+\end{remark}
+
+\begin{remark}[Comparison with the variational formulas of Speicher and Kargin]\label{rem:hs-comparison}
+For selfadjoint coefficient matrices $a_0,a_1,\ldots,a_n\in M_m(\C)$, Speicher's blog post \cite{Spe26} displayed a variational expression minimizing over the set of $c>0$ for which $\mathcal C_c-\eta$, with $\mathcal C_c(x):=cxc$, is positive semidefinite as an operator on $(M_m(\C),\langle\cdot,\cdot\rangle)$.
+Kargin \cite[Theorems~1.1 and~1.4 and Corollary~1.5]{Kar26} independently proved a variational formula of this type whose objective is geodesically convex on the closed feasible set $\{c>0:\mathcal C_c-\eta\ge0\}$, also deriving the selfadjoint case of \eqref{eq:single-determinant} from it in \cite[Section~8.2]{Kar26}.
+For selfadjoint coefficients, the diagonal $c_1=c_2=c$ of $\mathcal D_\eta$ in Theorem~\ref{thm:main} consists of the matrices $c>0$ with $\mathcal C_c-\eta$ positive definite, because the positive map \$\mathcal C_{c^{-1/2}}\eta\mathcal C_{c^{-1/2}}\$ is then selfadjoint for the Hilbert--Schmidt inner product and its norm equals its largest eigenvalue; thus the strict version of that constraint appears there as a special case.
+In contrast, Theorem~\ref{thm:main} treats arbitrary complex coefficient matrices directly, with two independent positive definite variables, and characterizes attainment by bounded invertibility of $S$.
+\end{remark}

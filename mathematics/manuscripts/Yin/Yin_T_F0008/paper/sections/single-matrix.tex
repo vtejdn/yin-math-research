@@ -1,0 +1,165 @@
+\section{The formula over one positive definite matrix}\label{sec:single-matrix}
+
+We deduce Theorem~\ref{thm:single-matrix} from Theorem~\ref{thm:main}.
+Throughout, $\mathcal V_S(b)$ and $Z_b(S):=\mathcal T_{b,S}^{-1}(a_0)$ indicate the dependence on $S$ when necessary.
+
+\subsection{The real-linear map $\mathcal T_b$}
+For arbitrary complex coefficient matrices $a_0,a_1,\ldots,a_n\in M_m(\C)$ and every $b>0$, the real-linear map $\mathcal T_b(Y)=(1_m+\eta(b))Yb^{-1}+\rho(Y^*)$ in \eqref{eq:inner-map} is selfadjoint for $\langle X,Y\rangle_{\R}:=\operatorname{Re}\Tr_m(X^*Y)$ (by trace cyclicity $\operatorname{Re}\Tr_m(X^*a_jY^*a_j)=\operatorname{Re}\Tr_m(Y^*a_jX^*a_j)$).
+Putting $D_j:=b^{-1/2}Y^*a_jb^{1/2}$, Cauchy--Schwarz $|\Tr_m(D_j^2)|\le\Tr_m(D_j^*D_j)=\Tr_m(Y^*a_jba_j^*Yb^{-1})$ gives
+\begin{equation}\label{eq:quadratic-lower-bound}
+ B_b(Y):=\langle Y,\mathcal T_b(Y)\rangle_{\R}
+   =\Tr_m(Y^*H_bYb^{-1})+\operatorname{Re}\Tr_m\bigl(Y^*\rho(Y^*)\bigr)
+   \ge\Tr_m(Y^*Yb^{-1})>0
+ \qquad (Y\ne0).
+\end{equation}
+Hence $\mathcal T_b$ is invertible as a real-linear map on $M_m(\C)$, and $Z_b:=\mathcal T_b^{-1}(a_0)$ depends smoothly on $b>0$ and satisfies
+\begin{equation}\label{eq:inner-maximum}
+ \operatorname{Re}\Tr_m(a_0^*Z_b)
+   =\max_{Y\in M_m(\C)}\bigl\{2\operatorname{Re}\Tr_m(a_0^*Y)-B_b(Y)\bigr\}\ge0.
+\end{equation}
+
+\subsection{A pointwise comparison for selfadjoint coefficients}\label{subsec:pointwise-comparison}
+In this subsection assume $a_j=a_j^*$ for $0\le j\le n$, so that $\eta=\eta^*=\rho$.
+For $b>0$, the symmetry $\eta=\eta^*$ gives $\Phi(b,b)=(c_b,c_b)$ with $c_b:=b^{-1}\#H_b$, so $c_bbc_b=H_b$ and Theorem~\ref{thm:main} gives $(c_b,c_b)\in\mathcal D_\eta$.
+For $c:=c_b$, the map $\widetilde\eta_c:=\mathcal C_{c^{-1/2}}\eta\mathcal C_{c^{-1/2}}$ is completely positive, adjoint-preserving and selfadjoint for the Hilbert--Schmidt inner product, and $\|\widetilde\eta_c\|_{2\to2}<1$; hence $\id+\widetilde\eta_c>0$ on $(M_m(\C),\langle\cdot,\cdot\rangle)$.
+Because all coefficients are selfadjoint, $\mathcal S_{c,c}(Y)^*=\mathcal S_{c,c}(Y^*)$, so uniqueness gives $h_{c,c}^*=h_{c,c}$, and $\mathcal S_{c,c}$ agrees with $Y\mapsto cYc+\eta(Y)$ on selfadjoint matrices.
+Put
+\begin{equation}\label{eq:hs-energies}
+ q_{\rm HS}(b):=\Tr_m(a_0h_{c_b,c_b}),\qquad
+ q_{\rm gen}(b):=\operatorname{Re}\Tr_m(a_0Z_b).
+\end{equation}
+
+% Provenance: Yin_C_F0182_v2 (pointwise quadratic-energy comparison), applied as in Yin_C_F0531_v5 Part 4.2.
+\begin{lemma}\label{lem:pointwise-comparison}
+Assume $a_j=a_j^*$ for $0\le j\le n$.
+For every $b>0$,
+\begin{equation}\label{eq:hs-energy-order}
+ 0\le q_{\rm HS}(b)\le q_{\rm gen}(b),\qquad
+ \mathcal W_S\bigl(\Phi(b,b)\bigr)\le\mathcal V(b).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Fix $b>0$ and put $c:=c_b$, $h:=h_{c,c}$, $p:=c^{1/2}bc^{1/2}>0$ and $a:=c^{-1/2}a_0c^{-1/2}=a^*$.
+On the real vector space $M_m(\C)$ use the inner product $\langle x,y\rangle_{\R}:=\operatorname{Re}\Tr_m(x^*y)$.
+As noted above, $\id+\widetilde\eta_c>0$.
+Since $h=h^*$ and $chc+\eta(h)=a_0$, the matrix $w:=c^{1/2}hc^{1/2}=(\id+\widetilde\eta_c)^{-1}(a)=w^*$ satisfies
+\begin{equation}\label{eq:hs-transformed-equations}
+ (\id+\widetilde\eta_c)w=a,\qquad
+ q_{\rm HS}(b)=\langle a,w\rangle_{\R}=\langle w,(\id+\widetilde\eta_c)w\rangle_{\R}\ge0.
+\end{equation}
+By $cbc=H_b$, we have $c^{-1/2}H_bc^{-1/2}=c^{1/2}bc^{1/2}=p$ and $c^{-1/2}b^{-1}c^{-1/2}=p^{-1}$.
+Under the bijection $X=c^{1/2}Yc^{1/2}$ on $M_m(\C)$, with $K(X):=pXp^{-1}$, the quadratic maximization \eqref{eq:inner-maximum} (where $\rho=\eta$) becomes
+\[
+ q_{\rm gen}(b)
+   =\max_{X\in M_m(\C)}
+    \bigl\{2\langle a,X\rangle_{\R}-\langle X,K(X)+\widetilde\eta_c(X^*)\rangle_{\R}\bigr\}.
+\]
+
+Choose an orthonormal basis of $\C^m$ in which $p=\operatorname{diag}(p_1,\ldots,p_m)$ with $p_1,\ldots,p_m>0$, and define a trial matrix $X\in M_m(\C)$ in this basis by
+\[
+ X_{jk}:=\frac{2p_k}{p_j+p_k}\,w_{jk}
+ \qquad (1\le j,k\le m).
+\]
+Since $w=w^*$, we have $(X^*)_{jk}=\overline{X_{kj}}=\frac{2p_j}{p_j+p_k}w_{jk}$, hence $X+X^*=2w$ and $K(X)=pXp^{-1}=X^*$.
+Write $X=w+iy$, where $y:=\frac{1}{2i}(X-X^*)=y^*$ has entries $y_{jk}=\frac{i(p_j-p_k)}{p_j+p_k}w_{jk}$ and $X^*=w-iy$.
+Because $a,w,y,\widetilde\eta_c(w),\widetilde\eta_c(y)$ are selfadjoint, the traces $\Tr_m(ay)$, $\Tr_m(wy)$ and $\Tr_m(w\widetilde\eta_c(y))=\Tr_m(y\widetilde\eta_c(w))$ are real, so
+\[
+ \langle a,X\rangle_{\R}=\langle a,w\rangle_{\R},\qquad
+ \langle X,K(X)\rangle_{\R}=\operatorname{Re}\Tr_m\bigl((w-iy)^2\bigr)=\Tr_m(w^2)-\Tr_m(y^2),
+\]
+and
+\[
+ \langle X,\widetilde\eta_c(X^*)\rangle_{\R}
+   =\operatorname{Re}\Tr_m\bigl((w-iy)(\widetilde\eta_c(w)-i\widetilde\eta_c(y))\bigr)
+   =\Tr_m(w\widetilde\eta_c(w))-\Tr_m(y\widetilde\eta_c(y)).
+\]
+Thus $\langle X,K(X)+\widetilde\eta_c(X^*)\rangle_{\R}=\langle w,(\id+\widetilde\eta_c)w\rangle_{\R}-\langle y,(\id+\widetilde\eta_c)y\rangle_{\R}$.
+Substituting this $X$ into the maximization formula and using \eqref{eq:hs-transformed-equations} gives
+\[
+ q_{\rm gen}(b)
+   \ge 2\langle a,w\rangle_{\R}-\langle w,(\id+\widetilde\eta_c)w\rangle_{\R}+\langle y,(\id+\widetilde\eta_c)y\rangle_{\R}
+   =q_{\rm HS}(b)+\langle y,(\id+\widetilde\eta_c)y\rangle_{\R}
+   \ge q_{\rm HS}(b)\ge0,
+\]
+since $\id+\widetilde\eta_c>0$.
+Finally, $\frac12\Tr_m(a_0^*h+h^*a_0)=q_{\rm HS}(b)$ and $2\log\det c_b=\log\det H_b-\log\det b$ give $\mathcal W_S(c_b,c_b)=\log\det H_b-\log\det b-m+q_{\rm HS}(b)\le\mathcal V(b)$.
+\end{proof}
+
+% Provenance: Yin_C_F0531_v5 (Part 4.2) and Yin_C_F0127_v4, independently reviewed in Yin_R_F0535_v5 and Yin_R_F0392_v3.
+\subsection{Proof of \texorpdfstring{Theorem~\ref{thm:single-matrix}}{the formula over one positive definite matrix}}\label{subsec:chiral-symmetry}
+We now return to arbitrary complex coefficient matrices $a_0,a_1,\ldots,a_n\in M_m(\C)$.
+Real-linear invertibility of $\mathcal T_b$ for every $b>0$ has already been established in \eqref{eq:quadratic-lower-bound}--\eqref{eq:inner-maximum}.
+
+Fix $\varepsilon>0$ and retain the expected resolvent $\mathscr R_\varepsilon=\left(\begin{smallmatrix}iQ_1&Y_\varepsilon\\Y_\varepsilon^*&iQ_2\end{smallmatrix}\right)$, Dyson equation \eqref{eq:symmetric-dyson-inverse}, and matrices $P_1,P_2,\widetilde Y$ from Section~\ref{sec:main-proof}, where
+\begin{equation}\label{eq:regularized-optimizer}
+ b_{1,\varepsilon}=E_m\bigl((SS^*+\varepsilon^2 1_m)^{-1}\bigr)>0,\quad
+ b_{2,\varepsilon}=E_m\bigl((S^*S+\varepsilon^2 1_m)^{-1}\bigr)>0,\quad
+ Y_\varepsilon=E_m\bigl((SS^*+\varepsilon^2 1_m)^{-1}S\bigr),
+\end{equation}
+$Q_1=\varepsilon b_{1,\varepsilon}$, $Q_2=\varepsilon b_{2,\varepsilon}$, $B_1=\varepsilon(1_m+\eta(b_{2,\varepsilon}))$, $B_2=\varepsilon(1_m+\eta^*(b_{1,\varepsilon}))$ and $N=a_0-\rho(Y_\varepsilon^*)$.
+By \eqref{eq:symmetric-p-unitarity}, $P_1(1_m+\widetilde Y\widetilde Y^*)P_1=1_m$ and $P_2(1_m+\widetilde Y^*\widetilde Y)P_2=1_m$, so $\det(1_m+\widetilde Y\widetilde Y^*)=\det(1_m+\widetilde Y^*\widetilde Y)$ forces $(\det P_1)^2=(\det P_2)^2$, that is, $\det(Q_1B_1)=\det(Q_2B_2)$ and hence
+\[
+ \log\det\bigl(1_m+\eta(b_{2,\varepsilon})\bigr)-\log\det b_{2,\varepsilon}
+   =\log\det\bigl(1_m+\eta^*(b_{1,\varepsilon})\bigr)-\log\det b_{1,\varepsilon}
+   =\log\det c_{1,\varepsilon}+\log\det c_{2,\varepsilon},
+\]
+where the last equality follows from \eqref{eq:symmetric-det-match}.
+Moreover, $B_1Y_\varepsilon Q_2^{-1}=N=Q_1^{-1}Y_\varepsilon B_2$ yields $Y_\varepsilon=Z_{b_{2,\varepsilon}}(S)$ and $Y_\varepsilon^*=Z_{b_{1,\varepsilon}}(S^*)$, while traciality gives $\Tr_m b_{1,\varepsilon}=m\varphi_m((SS^*+\varepsilon^2 1_m)^{-1})=m\varphi_m((S^*S+\varepsilon^2 1_m)^{-1})=\Tr_m b_{2,\varepsilon}$.
+Comparing term by term with $\mathcal G_\varepsilon(b_{1,\varepsilon},b_{2,\varepsilon})=2m\log\Delta_\varepsilon(S)$ in \eqref{eq:symmetric-regularized-minimum} gives
+\[
+ 2m\log\Delta_\varepsilon(S)
+   =\mathcal V_S(b_{2,\varepsilon})+\varepsilon^2\Tr_m b_{2,\varepsilon}
+   =\mathcal V_{S^*}(b_{1,\varepsilon})+\varepsilon^2\Tr_m b_{1,\varepsilon}.
+\]
+
+Now apply Lemma~\ref{lem:pointwise-comparison} to the $2m\times2m$ selfadjoint pencil $\mathscr H$, whose covariance map is $\Theta$, at a block-diagonal matrix $B:=\operatorname{diag}(b_1,b_2)>0$.
+Since $\Theta(B)=\operatorname{diag}(\eta(b_2),\eta^*(b_1))$ by \eqref{eq:full-covariance} and geometric means of block-diagonal matrices are computed blockwise, the map $\Phi$ of $\mathscr H$ sends $(B,B)$ to $(c,c)$ with $c:=\operatorname{diag}(c_1,c_2)$ and $(c_1,c_2):=\Phi(b_1,b_2)$.
+The equation $cXc+\Theta(X^*)=A$ is solved by the block-off-diagonal matrix $X$ with blocks $h_{c_1,c_2}$ and $h_{c_1,c_2}^*$, so $\mathcal W_{\mathscr H}(c,c)=2\mathcal W_S(c_1,c_2)$.
+Likewise the equation $(1_{2m}+\Theta(B))XB^{-1}+\Theta(X^*)=A$ defining $Z_B^{\mathscr H}$ decouples on block-off-diagonal matrices to give $Z_B^{\mathscr H}=\left(\begin{smallmatrix}0&Z_{b_2}(S)\\Z_{b_1}(S^*)&0\end{smallmatrix}\right)$, where $S^*$ has the coefficient maps $\eta^*$ and $\rho^*$, so $\mathcal V_{\mathscr H}(B)=\mathcal V_{S^*}(b_1)+\mathcal V_S(b_2)$.
+Thus Lemma~\ref{lem:pointwise-comparison} yields $\mathcal W_S(\Phi(b_1,b_2))\le\frac12(\mathcal V_{S^*}(b_1)+\mathcal V_S(b_2))$.
+Combining this inequality with \eqref{eq:symmetric-regularized-minimum} at $b_1:=b_{1,\varepsilon}$ and any $b_2:=b>0$ gives
+\[
+ 2m\log\Delta_\varepsilon(S)
+   \le\mathcal G_\varepsilon(b_{1,\varepsilon},b)
+   \le\frac12\bigl(\mathcal V_{S^*}(b_{1,\varepsilon})+\varepsilon^2\Tr_m b_{1,\varepsilon}\bigr)
+      +\frac12\bigl(\mathcal V_S(b)+\varepsilon^2\Tr_m b\bigr)
+   =m\log\Delta_\varepsilon(S)+\frac12\bigl(\mathcal V_S(b)+\varepsilon^2\Tr_m b\bigr).
+\]
+Subtracting the finite real number $m\log\Delta_\varepsilon(S)$ proves
+\begin{equation}\label{eq:scaled-minimum}
+ 2m\log\Delta_\varepsilon(S)
+   =\min_{b>0}\bigl\{\mathcal V_S(b)+\varepsilon^2\Tr_m b\bigr\},
+\end{equation}
+and equality at $b>0$ forces $\mathcal G_\varepsilon(b_{1,\varepsilon},b)=2m\log\Delta_\varepsilon(S)$, so uniqueness of $(b_{1,\varepsilon},b_{2,\varepsilon})$ in \eqref{eq:symmetric-regularized-minimum} implies that $b_{2,\varepsilon}$ is the unique minimizer in \eqref{eq:scaled-minimum}.
+Sending $\varepsilon\downarrow0$ just as after \eqref{eq:symmetric-regularized-minimum} proves $2m\log\Delta(S)=\inf_{b>0}\mathcal V_S(b)$ and \eqref{eq:single-determinant}.
+In particular, at $a_0=0$, \eqref{eq:capacity-reduction} gives $e^{-1/2}\Cap(\eta)^{1/(2m)}=\Delta(S)=\Delta(S^*)=e^{-1/2}\Cap(\eta^*)^{1/(2m)}$, establishing the identity $\Cap(\eta^*)=\Cap(\eta)$.
+
+Next suppose $b>0$ is a critical point of $\mathcal V=\mathcal V_S$, and put $H:=1_m+\eta(b)$, $Y:=Z_b(S)$ and $P:=H^{-1}-Yb^{-1}Y^*$.
+Since the first variation in $Y$ of the expression maximized in \eqref{eq:inner-maximum} vanishes at $Y$, differentiating $\log\det H-\log\det b+2\operatorname{Re}\Tr_m(a_0^*Y)-B_b(Y)$ in every selfadjoint direction $\delta b$ at fixed $Y$ yields
+\begin{equation}\label{eq:unregularized-critical}
+ b^{-1}=\eta^*(P)+b^{-1}Y^*HYb^{-1}.
+\end{equation}
+Set $U:=H^{1/2}Yb^{-1/2}$, $K:=1_m-U^*U$, $W:=1_m-UU^*$ and $\Lambda(x):=H^{-1/2}\eta(b^{1/2}xb^{1/2})H^{-1/2}$.
+Then $P=H^{-1/2}WH^{-1/2}$, conjugating \eqref{eq:unregularized-critical} by $b^{1/2}$ gives $K=\Lambda^*(W)$, and $H\ge1_m$ gives $\Lambda(1_m)=1_m-H^{-1}\le(1-\delta)1_m$ with $\delta:=\|H\|^{-1}\in(0,1]$.
+Let $e_+:=\mathbf{1}_{(0,\infty)}(K)$ and $e_-:=\mathbf{1}_{(0,\infty)}(-K)$, so $(e_+-e_-)K=|K|$ and $\|\Lambda(e_+-e_-)\|\le1-\delta$ by positivity of $\Lambda$.
+Testing $K=\Lambda^*(W)$ against $e_+-e_-$ gives $\Tr_m|K|=\Tr_m(\Lambda(e_+-e_-)W)\le(1-\delta)\Tr_m|W|=(1-\delta)\Tr_m|K|$ (as $U^*U$ and $UU^*$ are isospectral), forcing $K=0$.
+Hence $U\in U(m)$, $P=0$, $Y=H^{-1/2}Ub^{1/2}$ is invertible, and
+\begin{equation}\label{eq:boundary-identities}
+ b=Y^*(1_m+\eta(b))Y,\qquad
+ a_0=Y^{-*}+\rho(Y^*).
+\end{equation}
+Put $g:=Y^*\in GL_m(\C)$ and $\Psi_g(x):=g\eta(x)g^*$.
+Then \eqref{eq:boundary-identities} reads $a_0=g^{-1}+\rho(g)$ and $b-\Psi_g(b)=gg^*>0$, so the spectral-radius criterion of Section~\ref{subsec:gap-tools} gives $r(\Psi_g)<1$ and $b=(\id-\Psi_g)^{-1}(gg^*)$.
+Lemma~\ref{lem:fock-invertibility} therefore proves that $S$ is boundedly invertible in $M_m(\M)$, $Z_b=Y=g^*=E_m((S^*)^{-1})$, and $b=E_m((S^*S)^{-1})$.
+Conversely, when $S$ is boundedly invertible, $b_{2,\varepsilon}\rightarrow b_*=E_m((S^*S)^{-1})>0$ and $\varepsilon^2\Tr_m b_{2,\varepsilon}\rightarrow0$ in \eqref{eq:scaled-minimum} show that $b_*$ attains $\inf_{b>0}\mathcal V_S(b)$ with $Z_{b_*}=E_m((S^*)^{-1})$.
+
+Finally, for any $\vartheta\in\R$, replacing $S$ by $e^{i\vartheta}S$ preserves $\eta(b)$, multiplies $\rho$ by $e^{2i\vartheta}$, and sends $Z_b(S)$ to $e^{i\vartheta}Z_b(S)$ by uniqueness of $\mathcal T_b^{-1}$, giving $\mathcal V_{e^{i\vartheta}S}(b)=\mathcal V_S(b)$ and completing the proof of Theorem~\ref{thm:single-matrix}.
+
+\begin{remark}[Dependence on $S$ versus $S^*$]\label{rem:single-matrix-asymmetry}
+Applying Theorem~\ref{thm:single-matrix} to $S^*$ gives the formula over $p>0$ with objective $\mathcal V_{S^*}(p)$, determinant ratio $\det(1_m+\eta^*(p))/\det p$, and unique minimizer $p_*=E_m((SS^*)^{-1})$ when $S$ is invertible.
+Decomposing $S=S_1+iS_2$ with selfadjoint coefficients $r_k,t_k$ ($a_k=r_k+it_k$) expands $\eta(b)=\sum_j(r_jbr_j+t_jbt_j+i(t_jbr_j-r_jbt_j))$ and $\eta^*(b)=\sum_j(r_jbr_j+t_jbt_j-i(t_jbr_j-r_jbt_j))$.
+Hence the map $S_1+iS_2\mapsto S_2+iS_1=iS^*$, which interchanges real and imaginary parts, preserves $\mathcal V_S$ when $m=1$ (so $\mathcal V_S$ is then invariant under the full orthogonal group $O(2)$ acting on $(S_1,S_2)$), but exchanges $\mathcal V_S$ with $\mathcal V_{S^*}$ when $m\ge2$ (for instance at $a_0=0$, $n=1$, $a_1=E_{12}$).
+The following observation shows that a single positive matrix cannot carry both the $S\leftrightarrow S^*$ symmetry and the $U(m)\times U(m)$ covariance of Proposition~\ref{prop:symmetries}.
+If a map $S\mapsto b(S)>0$ on invertible pencils satisfies both $b(S^*)=b(S)$ and $b(u_1Su_2^*)=u_2b(S)u_2^*$ for all $u_1,u_2\in U(m)$, then $u_1b(S)u_1^*=b(u_2S^*u_1^*)=b((u_1Su_2^*)^*)=b(u_1Su_2^*)=u_2b(S)u_2^*$, so setting $u_2=1_m$ forces $b(S)$ to commute with $U(m)$ and lie in $\R_{>0}1_m$.
+For $m\ge2$, such a map therefore cannot agree with $E_m(S^{-2})$ on invertible selfadjoint pencils.
+\end{remark}

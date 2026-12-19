@@ -79,7 +79,7 @@ Taking real parts yields
    +\frac1{2d}\operatorname{Re}\Tr_d(\Theta(G(w))G(w)),
  \qquad \operatorname{Im}w>0.
 \end{equation}
-Related finite-dimensional log-determinant expressions evaluated at solutions of deterministic matrix equations appear in random-matrix deterministic equivalents \cite[Theorem~4.1]{HLN07}; here \eqref{eq:selfadjoint-potential} expresses $\log\Delta(K-w1_d)$ through $G(w)$, while Section~\ref{sec:determinant-formula} turns it into a global minimum over all positive definite matrices.
+Related finite-dimensional log-determinant expressions evaluated at solutions of deterministic matrix equations appear in random-matrix deterministic equivalents \cite[Theorem~4.1]{HLN07}; here \eqref{eq:selfadjoint-potential} expresses $\log\Delta(K-w1_d)$ through $G(w)$, while Section~\ref{sec:main-proof} turns it into a global minimum over pairs of positive definite matrices.
 
 \subsection{Hermitization and regularization}\label{subsec:hermitization}
 For the general affine pencil $S=a_0+\sum_{j=1}^n a_j\otimes s_j\in M_m(\M)$, define its hermitization of size $2m$ by
@@ -89,13 +89,12 @@ For the general affine pencil $S=a_0+\sum_{j=1}^n a_j\otimes s_j\in M_m(\M)$, de
  B_j:=\begin{pmatrix}0&a_j\\a_j^*&0\end{pmatrix},
 \end{equation}
 following \cite[Section~3]{MS24} and \cite[Chapter~11, Section~9]{MS17}.
-Let $\Theta(b):=\sum_{j=1}^n B_jbB_j$ on $M_{2m}(\C)$, and let
+Let $\Theta(b):=\sum_{j=1}^n B_jbB_j$ on $M_{2m}(\C)$, recall the Hilbert--Schmidt adjoint $\eta^*$ of $\eta$ from \eqref{eq:coefficient-maps}, and let
 \[
- \eta^*(b):=\sum_{j=1}^n a_j^*ba_j,\qquad
  \rho^*(b):=\sum_{j=1}^n a_j^*ba_j^*,
  \qquad b\in M_m(\C),
 \]
-denote the Hilbert--Schmidt adjoints of $\eta$ and $\rho$, in the notation of \cite[Lemma~3.5(ii)]{MS24}.
+denote the Hilbert--Schmidt adjoint of $\rho$, in the notation of \cite[Lemma~3.5(ii)]{MS24}.
 Block multiplication gives
 \begin{equation}\label{eq:full-covariance}
  \Theta\begin{pmatrix}b_{11}&b_{12}\\b_{21}&b_{22}\end{pmatrix}
@@ -118,3 +117,80 @@ Applying \eqref{eq:selfadjoint-potential} to $K=\mathscr H$ at $w=i\varepsilon$ 
   +\frac1{4m}\operatorname{Re}\Tr_{2m}(\Theta(G_\varepsilon)G_\varepsilon).
 \end{equation}
 By monotone convergence applied to the spectral measure $\mu_{|S|}$, we have $\log\Delta_\varepsilon(S)\downarrow\log\Delta(S)$ as $\varepsilon\downarrow0$.
+
+\subsection{A spectral-radius criterion for positive maps}\label{subsec:gap-tools}
+For a linear map $\Psi$ on a finite-dimensional space, write $r(\Psi)$ for its spectral radius, the largest modulus of its eigenvalues.
+Suppose $\Psi:M_m(\C)\to M_m(\C)$ is a positive linear map and $W>0$ satisfies $W-\Psi(W)>0$.
+Put $\theta:=\|W^{-1/2}\Psi(W)W^{-1/2}\|\in[0,1)$, so that $\Psi(W)\le\theta W$.
+Positivity of $\Psi$ gives $0\le\Psi^k(W)\le\theta^k W$ by induction for every $k\ge0$.
+Every selfadjoint $x\in M_m(\C)$ satisfies $-\alpha W\le x\le\alpha W$ with $\alpha:=\|W^{-1/2}xW^{-1/2}\|$, hence $-\alpha\theta^k W\le\Psi^k(x)\le\alpha\theta^k W$; splitting an arbitrary $x\in M_m(\C)$ into selfadjoint parts yields $\|\Psi^k\|=O(\theta^k)$.
+Consequently $r(\Psi)\le\theta<1$, and $(\id-\Psi)^{-1}=\sum_{k\ge0}\Psi^k$ converges in norm and preserves positivity.
+
+\subsection{The Fock-space realization and an invertibility criterion}\label{subsec:fock}
+% Provenance: Yin_C_F0531_v5 (Part 3.0), independently reviewed in Yin_R_F0535_v5.
+We write $GL_m(\C)$ for the group of invertible $m\times m$ complex matrices.
+The free semicircular elements admit the following standard concrete realization, used in Sections~\ref{sec:main-proof} and~\ref{sec:single-matrix}.
+Let $\mathcal N:=W^*(s_1,\ldots,s_n)\subseteq\M$.
+Consider the full Fock space $\mathcal F:=\C\Omega\oplus\bigoplus_{k\ge1}(\C^n)^{\otimes k}$ with orthonormal basis $e_1,\ldots,e_n$ of $\C^n$, vacuum vector $\Omega$, and left creation operators $\ell_j\in\mathcal B(\mathcal F)$ acting by $\ell_j\Omega:=e_j$ and $\ell_j\xi:=e_j\otimes\xi$ on $(\C^n)^{\otimes k}$ ($k\ge1$), so that $\ell_j^*\ell_k=\delta_{jk}I$ and $\ell_j^*\Omega=0$.
+The operators $s_j^{\mathcal F}:=\ell_j+\ell_j^*$ have the joint semicircular distribution of $s_1,\ldots,s_n$ in the vacuum state, and $\Omega$ is cyclic for $\mathcal N_{\mathcal F}:=W^*(s_1^{\mathcal F},\ldots,s_n^{\mathcal F})$; see \cite[Section 2.1, pp.~3--5]{Miy22}.
+Since $\tau|_{\mathcal N}$ is faithful and normal, sending $p(s_1,\ldots,s_n)$ to $p(s_1^{\mathcal F},\ldots,s_n^{\mathcal F})\Omega$ extends to a unitary from $L^2(\mathcal N,\tau)$ onto $\mathcal F$, implementing a faithful normal $*$-isomorphism $\pi:\mathcal N\xrightarrow{\sim}\mathcal N_{\mathcal F}\subseteq\mathcal B(\mathcal F)$ with $\pi(s_j)=\ell_j+\ell_j^*$ and $\tau(x)=\langle\Omega,\pi(x)\Omega\rangle$ for all $x\in\mathcal N$.
+
+\begin{lemma}[Fock-space invertibility criterion]\label{lem:fock-invertibility}
+Let $S$ be the pencil in Definition~\ref{def:affine-pencil}.
+For $g\in GL_m(\C)$, define the completely positive maps $\Psi_g(x):=g\eta(x)g^*$ and $\widetilde\Psi_{g^*}(x):=g^*\eta^*(x)g$ on $M_m(\C)$.
+Then $r(\Psi_g)=r(\widetilde\Psi_{g^*})$.
+If $g\in GL_m(\C)$ satisfies
+\begin{equation}\label{eq:fock-criterion}
+ a_0=g^{-1}+\rho(g),\qquad r(\Psi_g)<1,
+\end{equation}
+then $S$ is invertible in $M_m(\M)$, $E_m(S^{-1})=g$, and
+\begin{equation}\label{eq:fock-minimizer-series}
+ E_m\bigl((S^*S)^{-1}\bigr)=(\id-\Psi_g)^{-1}(gg^*)=\sum_{k=0}^\infty\Psi_g^k(gg^*),\qquad
+ E_m\bigl((SS^*)^{-1}\bigr)=(\id-\widetilde\Psi_{g^*})^{-1}(g^*g)=\sum_{k=0}^\infty\widetilde\Psi_{g^*}^k(g^*g).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Put $\Psi(x):=\eta(gxg^*)$ and $\mathcal K_g(x):=gxg^*$.
+Then $\mathcal K_g\circ\Psi=\Psi_g\circ\mathcal K_g$, and $\Psi_g^*(y)=\eta^*(g^*yg)$ satisfies $\mathcal K_{g^*}\circ\Psi_g^*=\widetilde\Psi_{g^*}\circ\mathcal K_{g^*}$, so $\Psi$, $\Psi_g$, $\Psi_g^*$ and $\widetilde\Psi_{g^*}$ share the same spectral radius $r(\Psi)=r(\Psi_g)=r(\Psi_g^*)=r(\widetilde\Psi_{g^*})$.
+
+Assume \eqref{eq:fock-criterion} and set $x_j:=a_jg$, so that $a_0g=1_m+\sum_{j=1}^n x_j^2$, $\Psi(x)=\sum_{j=1}^n x_jxx_j^*$ and $\Psi^*(x)=\sum_{j=1}^n x_j^*xx_j$.
+Choose $q\in(r(\Psi_g),1)$; by Gelfand's spectral-radius formula, $\|\Psi^k(1_m)\|=O(q^k)$ and $\|(\Psi^*)^k(1_m)\|=O(q^k)$ as $k\rightarrow\infty$.
+
+With $\pi_m:=\id_{M_m(\C)}\otimes\pi$ from the realization above, define operators on $\C^m\otimes\mathcal F$ by
+\[
+ A_{\rm ann}:=\sum_{j=1}^n x_j\otimes\ell_j^*,\qquad
+ A_{\rm cr}:=\sum_{j=1}^n x_j\otimes\ell_j,\qquad
+ F_1:=1_m\otimes I+A_{\rm ann},\qquad
+ F_2:=1_m\otimes I+A_{\rm cr}.
+\]
+Using $\ell_j^*\ell_k=\delta_{jk}I$ and $a_0g=1_m+\sum_j x_j^2$, direct expansion gives the factorization
+\begin{equation}\label{eq:fock-factorization}
+ F_1F_2
+   =\Bigl(1_m+\sum_{j=1}^n x_j^2\Bigr)\otimes I
+    +\sum_{j=1}^n x_j\otimes(\ell_j^*+\ell_j)
+   =\pi_m(S)(g\otimes I),
+\end{equation}
+and induction on $k\ge0$ gives
+\begin{equation}\label{eq:fock-powers}
+ A_{\rm ann}^k(A_{\rm ann}^*)^k=\Psi^k(1_m)\otimes I,\qquad
+ (A_{\rm cr}^*)^kA_{\rm cr}^k=(\Psi^*)^k(1_m)\otimes I.
+\end{equation}
+By the $C^*$-norm identity and the geometric bounds above, $\|A_{\rm ann}^k\|=O(q^{k/2})$ and $\|A_{\rm cr}^k\|=O(q^{k/2})$ as $k\rightarrow\infty$.
+Since $q^{1/2}<1$, both $F_1$ and $F_2$ are invertible in $\mathcal B(\C^m\otimes\mathcal F)$ with absolutely norm-convergent inverses $F_1^{-1}=\sum_{k=0}^\infty(-1)^kA_{\rm ann}^k$ and $F_2^{-1}=\sum_{k=0}^\infty(-1)^kA_{\rm cr}^k$, so $\pi_m(S)$ is invertible in $\mathcal B(\C^m\otimes\mathcal F)$ with
+\begin{equation}\label{eq:fock-inverse}
+ \pi_m(S)^{-1}=(g\otimes I)F_2^{-1}F_1^{-1}.
+\end{equation}
+Because $M_m(\mathcal N_{\mathcal F})$ is a unital $C^*$-subalgebra of $\mathcal B(\C^m\otimes\mathcal F)$, it is inverse-closed there, giving $S^{-1}\in M_m(\mathcal N)\subseteq M_m(\M)$.
+Since $F_1^{-1}(v\otimes\Omega)=v\otimes\Omega$ and every $k\ge1$ summand of $F_2^{-1}(v\otimes\Omega)$ is orthogonal to $\C^m\otimes\Omega$, evaluating \eqref{eq:fock-inverse} against $u\otimes\Omega$ and $v\otimes\Omega$ yields $E_m(S^{-1})=g$.
+
+Taking adjoints in \eqref{eq:fock-inverse} gives $\pi_m((S^*)^{-1})=(F_1^*)^{-1}(F_2^*)^{-1}(g^*\otimes I)$.
+Because $A_{\rm cr}^*=\sum_j x_j^*\otimes\ell_j^*$ annihilates $\C^m\otimes\Omega$, we have $(F_2^*)^{-1}(g^*v\otimes\Omega)=g^*v\otimes\Omega$, so $\pi_m((S^*)^{-1})(v\otimes\Omega)=\sum_{k=0}^\infty(-1)^k(A_{\rm ann}^*)^k(g^*v\otimes\Omega)$ with summands in pairwise orthogonal tensor levels.
+Using \eqref{eq:fock-powers} and $g\Psi^k(1_m)g^*=\Psi_g^k(gg^*)$, we obtain, for all $u,v\in\C^m$,
+\[
+ \langle u,E_m((S^*S)^{-1})v\rangle
+   =\sum_{k=0}^\infty\langle g^*u\otimes\Omega,A_{\rm ann}^k(A_{\rm ann}^*)^k(g^*v\otimes\Omega)\rangle
+   =\Bigl\langle u,\sum_{k=0}^\infty\Psi_g^k(gg^*)v\Bigr\rangle,
+\]
+proving the first identity in \eqref{eq:fock-minimizer-series}.
+Applying this identity to $(S^*,g^*)$ (which satisfies $a_0^*=(g^*)^{-1}+\rho^*(g^*)$ and $r(\widetilde\Psi_{g^*})=r(\Psi_g)<1$) yields the second identity in \eqref{eq:fock-minimizer-series}.
+\end{proof}

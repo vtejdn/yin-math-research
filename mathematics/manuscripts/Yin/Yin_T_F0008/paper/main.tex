@@ -32,9 +32,10 @@
 \date{\today}
 \begin{document}
 \begin{abstract}
-We express the Fuglede--Kadison determinant of an affine pencil in free semicircular operators with complex matrix coefficients as an infimum over positive definite matrices.
-When the constant term vanishes, this formula recovers the determinant formula of Mai and Speicher.
-We further prove that the infimum is attained if and only if the pencil is invertible as a bounded operator, in which case the minimizer is unique.
+We express the Fuglede--Kadison determinant of an affine pencil in free semicircular operators with complex matrix coefficients as an infimum over pairs of positive definite matrices, and equivalently as an infimum over an open set of such pairs defined by a strict norm inequality; a real-analytic diffeomorphism identifies the two domains.
+This formulation is invariant under the full orthogonal group $O(2)$ acting on the real and imaginary parts of the pencil and covariant under independent left and right unitary transformations.
+The infimum is attained if and only if the pencil is invertible as a bounded operator, in which case the minimizers form a connected, geodesically convex, $m^2$-dimensional real-analytic submanifold characterized by three equivalent matrix equations.
+We deduce a formula over a single positive definite matrix, whose minimizer is unique; when the constant term vanishes, it recovers the determinant formula of Mai and Speicher.
 For such a pencil $T$, applying these results to $T-z$ for $z\in\C$ characterizes the spectrum of $T$ and gives a lower bound on the determinant of $T-z$, uniform in $z$, in terms of the capacity of the completely positive map associated with the coefficients of the semicircular operators.
 This bound rules out atoms of the Brown measure of $T$ when the capacity is positive.
 \end{abstract}
@@ -42,8 +43,9 @@ This bound rules out atoms of the Brown measure of $T$ when the capacity is posi
 \tableofcontents
 \input{sections/introduction}
 \input{sections/dyson}
-\input{sections/determinant-formula}
-\input{sections/attainment-and-spectrum}
+\input{sections/main-proof}
+\input{sections/single-matrix}
+\input{sections/spectral}
 \bibliographystyle{yin-amsalpha}
 \bibliography{references}
 \end{document}
