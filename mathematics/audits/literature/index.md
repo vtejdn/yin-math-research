@@ -525,3 +525,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [BG08 unaudited discovery overview](BG08/readme.md#unaudited-discovery-overview) | Free generators of uniformly bounded word length in a finitely generated linear group without a solvable subgroup of finite index. |
 | [CVZ21 unaudited discovery overview](CVZ21/readme.md#unaudited-discovery-overview) | Computing units by divisors on the boundary of a curve and finiteness modulo constants. |
 | [CVZ21/Yin_U001](CVZ21/Yin_U001.md#cvz21-u001) | The unweighted degree condition in Definition 2.2 of arXiv v1 fails for a higher-dimensional example. |
+| [Gu26 unaudited discovery overview](Gu26/readme.md#unaudited-discovery-overview) | Rational projective L-theory assembly for l1 crossed products, simultaneous opposite-path Hermitian transfer, and the Novikov conjecture for discrete groups. |
