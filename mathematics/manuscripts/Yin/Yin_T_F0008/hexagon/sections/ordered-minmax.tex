@@ -209,7 +209,7 @@ Assume that the selfadjoint covariance $\eta$ is positive definite with respect 
 \begin{equation}\label{eq:minmax-hs-assumption}
  \Tr_m(x^*\eta(x))>0\qquad(x\ne0).
 \end{equation}
-Its inverse $K:=\eta^{-1}$ is a positive definite selfadjoint operator on Hilbert--Schmidt space.
+Its inverse $\eta^{-1}$ is a positive definite selfadjoint operator on Hilbert--Schmidt space.
 
 \begin{remark}[The covariance $\sigma\tr_m(\cdot)1_m$ and Hilbert--Schmidt positivity]\label{rem:minmax-domains}
 For $m>1$, the covariance $\eta(b)=\sigma\tr_m(b)1_m$ in \eqref{eq:minmax-isotropy} vanishes on every traceless matrix.
@@ -221,8 +221,8 @@ This flatness condition therefore does not imply \eqref{eq:minmax-hs-assumption}
 For $u=u^*$ and $v\ge0$, define
 \begin{equation}\label{eq:minmax-matrix-action}
  \mathcal H_{a_0}(u,v)
- :=\frac12\Tr_m\bigl((a_0-u)K(a_0-u)\bigr)
-  -\frac12\Tr_m(vK(v))+\log|\det(u+iv)|.
+ :=\frac12\Tr_m\bigl((a_0-u)\eta^{-1}(a_0-u)\bigr)
+  -\frac12\Tr_m(v\eta^{-1}(v))+\log|\det(u+iv)|.
 \end{equation}
 For $m=1$ and $\eta=\sigma\id$ with $\sigma>0$, this function satisfies $\mathcal H_{a_0}(u,v)=\ell_{a_0,\sigma}(u,v)$.
 
@@ -248,23 +248,23 @@ For $\varepsilon>0$, set
 \begin{equation}\label{eq:minmax-matrix-regularized}
 \begin{split}
  \mathcal H_{a_0,\varepsilon}(u,v)
- :={}&\frac12\Tr_m\bigl((a_0-u)K(a_0-u)\bigr)
+ :={}&\frac12\Tr_m\bigl((a_0-u)\eta^{-1}(a_0-u)\bigr)
  +\log|\det(u+iv)|\\
- &-\frac12\Tr_m\bigl((v-\varepsilon D)K(v-\varepsilon D)\bigr).
+ &-\frac12\Tr_m\bigl((v-\varepsilon D)\eta^{-1}(v-\varepsilon D)\bigr).
 \end{split}
 \end{equation}
-Since $K(D)=1_m$, its difference from \eqref{eq:minmax-matrix-action} is $\varepsilon\Tr_m v-\frac12\varepsilon^2\Tr_m D$.
+Since $\eta^{-1}(D)=1_m$, its difference from \eqref{eq:minmax-matrix-action} is $\varepsilon\Tr_m v-\frac12\varepsilon^2\Tr_m D$.
 
-For fixed $u$, strict positivity of $K$ makes the negative quadratic term in $v$ dominate the logarithmic term as $\|v\|_{\rm HS}\rightarrow\infty$.
+For fixed $u$, strict positivity of $\eta^{-1}$ makes the negative quadratic term in $v$ dominate the logarithmic term as $\|v\|_{\rm HS}\rightarrow\infty$.
 Upper semicontinuity at singular matrices, together with the finite value at $v=1_m$, gives a global maximum over $v\ge0$.
 Its maximizers are uniformly bounded for $u$ in a compact set and $0\le\varepsilon\le1$.
 
 Every maximizing $v$ is in fact positive definite if $\varepsilon>0$.
 Its determinant is nonzero; write $r:=(u+iv)^{-1}=p-iq$, where $p=p^*$ and $q\ge0$.
-The gradient in $v$ is $-K(v)+\varepsilon1_m+q$.
+The gradient in $v$ is $-\eta^{-1}(v)+\varepsilon1_m+q$.
 Testing positive directions and both radial directions at a maximum gives
 \[
- C:=K(v)-\varepsilon1_m-q\ge0,
+ C:=\eta^{-1}(v)-\varepsilon1_m-q\ge0,
  \qquad \Tr_m(Cv)=0.
 \]
 Applying the positive map $\eta$ yields $v=\eta(q)+\varepsilon D+\eta(C)\ge\varepsilon D>0$.
@@ -304,40 +304,40 @@ Here $-\operatorname{Im}(u+iv)^{-1}=(v+uv^{-1}u)^{-1}$.
 \emph{Convexity after maximizing over $v$.}
 At $v=v_\varepsilon(u)$, define operators on the real Hilbert space of selfadjoint matrices by
 \[
- \mathcal S_r(x):=\tfrac12(rxr^*+r^*xr),\qquad
- \mathcal A_r(x):=\operatorname{Re}(rxr),\qquad
- \mathcal C_r(x):=\operatorname{Im}(rxr).
+ \mathcal P_r(x):=\tfrac12(rxr^*+r^*xr),\qquad
+ \mathcal R_r(x):=\operatorname{Re}(rxr),\qquad
+ \mathcal I_r(x):=\operatorname{Im}(rxr).
 \]
 Here real and imaginary parts mean the selfadjoint parts $(X+X^*)/2$ and $(X-X^*)/(2i)$.
-The map $\mathcal S_r$ is completely positive and selfadjoint for the trace pairing, and $r^*vr=rvr^*=q$.
+The map $\mathcal P_r$ is completely positive and selfadjoint for the trace pairing, and $r^*vr=rvr^*=q$.
 Therefore
 \[
- \eta\mathcal S_r(v)=\eta(q)=v-\varepsilon D<v.
+ \eta\mathcal P_r(v)=\eta(q)=v-\varepsilon D<v.
 \]
-The spectral-radius criterion of Section~\ref{subsec:gap-tools} therefore gives $r(\eta\mathcal S_r)<1$.
-The operator $\eta^{1/2}\mathcal S_r\eta^{1/2}$, which is selfadjoint for the Hilbert--Schmidt inner product, is similar to it.
-Its spectrum lies in $(-1,1)$, which proves $K-\mathcal S_r>0$ as a quadratic form.
+The spectral-radius criterion of Section~\ref{subsec:gap-tools} therefore gives $r(\eta\mathcal P_r)<1$.
+The operator $\eta^{1/2}\mathcal P_r\eta^{1/2}$, which is selfadjoint for the Hilbert--Schmidt inner product, is similar to it.
+Its spectrum lies in $(-1,1)$, which proves $\eta^{-1}-\mathcal P_r>0$ as a quadratic form.
 The square root $\eta^{1/2}$ here is the positive square root on Hilbert--Schmidt space; no positivity as a matrix map is used.
 Since
 \[
- (\mathcal S_r-\mathcal A_r)(x)=2qxq
+ (\mathcal P_r-\mathcal R_r)(x)=2qxq
 \]
-and $x\mapsto qxq$ is positive semidefinite for the trace pairing, $B:=K-\mathcal A_r$ is positive definite.
+and $x\mapsto qxq$ is positive semidefinite for the trace pairing, $\mathcal Q_r:=\eta^{-1}-\mathcal R_r$ is positive definite.
 Direct differentiation of \eqref{eq:minmax-matrix-regularized} gives
 \[
- \mathcal H_{uu}=B,\qquad
- \mathcal H_{vv}=-B,\qquad
- \mathcal H_{uv}=\mathcal C_r.
+ \mathcal H_{uu}=\mathcal Q_r,\qquad
+ \mathcal H_{vv}=-\mathcal Q_r,\qquad
+ \mathcal H_{uv}=\mathcal I_r.
 \]
-The map $\mathcal C_r$ is selfadjoint for the real trace pairing by cyclicity.
+The map $\mathcal I_r$ is selfadjoint for the real trace pairing by cyclicity.
 The implicit-function theorem makes $v_\varepsilon(u)$ smooth, and the reduced Hessian is
 \begin{equation}\label{eq:minmax-matrix-hessian}
  D_u^2\bigl[\max_{v\ge0}\mathcal H_{a_0,\varepsilon}(u,v)\bigr]
-       =B+\mathcal C_r B^{-1}\mathcal C_r>0.
+       =\mathcal Q_r+\mathcal I_r\mathcal Q_r^{-1}\mathcal I_r>0.
 \end{equation}
 This is the Schur complement obtained by eliminating the maximizing variable; compare \cite[Appendix A.5.5]{BV04}.
 Thus $u\mapsto\max_{v\ge0}\mathcal H_{a_0,\varepsilon}(u,v)$ is strictly convex.
-Testing $v=1_m$ also bounds it below by $\frac12\Tr_m((a_0-u)K(a_0-u))-C_0$, with $C_0$ independent of $0\le\varepsilon\le1$, because $|\det(u+i1_m)|\ge1$.
+Testing $v=1_m$ also bounds it below by $\frac12\Tr_m((a_0-u)\eta^{-1}(a_0-u))-C_0$, with $C_0$ independent of $0\le\varepsilon\le1$, because $|\det(u+i1_m)|\ge1$.
 Its minimizer in $u$ exists and is unique.
 
 \emph{Identification of the global value.}
@@ -348,7 +348,7 @@ Together with \eqref{eq:minmax-matrix-inner}, it gives
  \qquad \operatorname{Im}r<0.
 \]
 The resolvent uniqueness argument identifies $r=E_m((S+i\varepsilon D)^{-1})$.
-The primitive \eqref{eq:selfadjoint-potential}, after congruence by $D^{-1/2}$, gives
+The primitive \eqref{eq:selfadjoint-potential}, after conjugating by $D^{-1/2}$, gives
 \begin{equation}\label{eq:minmax-matrix-value}
  m\log\Delta(S+i\varepsilon D)
  =-\log|\det r|
@@ -377,13 +377,13 @@ In the centered case $a_0=0$, the function $u\mapsto\max_{v\ge0}\mathcal H_0(u,v
 Consequently Theorem~\ref{thm:minmax-matrix} gives
 \begin{equation}\label{eq:minmax-matrix-centered}
 \begin{split}
- &\max_{v>0}\left\{\log\det v-\tfrac12\Tr_m(vK(v))\right\}\\
+ &\max_{v>0}\left\{\log\det v-\tfrac12\Tr_m(v\eta^{-1}(v))\right\}\\
  &\qquad=\min_{b>0}\left\{-\log\det b+\tfrac12\Tr_m(b\eta(b))\right\}-m.
 \end{split}
 \end{equation}
 Both optimizers are unique under \eqref{eq:minmax-hs-assumption}.
 Indeed the function minimized on the right is strictly convex and coercive, with stationary equation $\eta(b)=b^{-1}$.
-The function maximized on the left is strictly concave and tends to $-\infty$ at its boundary and at infinity; its stationary equation is $K(v)=v^{-1}$.
+The function maximized on the left is strictly concave and tends to $-\infty$ at its boundary and at infinity; its stationary equation is $\eta^{-1}(v)=v^{-1}$.
 The substitution $v=b^{-1}$ identifies the two optimizers and the corresponding values in \eqref{eq:minmax-matrix-centered}.
 By the centered case of Theorems~\ref{thm:main} and~\ref{thm:single-matrix}, this common value is $\frac12\log\Cap(\eta)-\frac m2$.
 Here capacity is positive and the equation $\eta(b)=b^{-1}$ has a positive definite solution; the main theorem also covers covariances without these properties.
@@ -397,7 +397,7 @@ Let
  X:=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
  \eta(b)=ZbZ,\qquad a_0=tX,\quad t>0.
 \]
-This covariance is completely positive, invertible and selfadjoint for the Hilbert--Schmidt inner product, but $K=\eta$ satisfies $K(X)=-X$.
+This covariance is completely positive, invertible and selfadjoint for the Hilbert--Schmidt inner product, but $\eta^{-1}=\eta$ satisfies $\eta^{-1}(X)=-X$.
 At $u=0$, the function $v\mapsto\mathcal H_{a_0}(0,v)$ is
 \[
  -t^2+\log\det v-\tfrac12\Tr_2(vZvZ).
@@ -414,6 +414,9 @@ In contrast, the actual pencil $S=tX+Z\otimes s$ satisfies
 The final inequality follows by comparison with $\tau\log(s^2)=-1$.
 Thus deleting \eqref{eq:minmax-hs-assumption} changes the variational value, not just the proof of convexity.
 Like the scalar formula, the matrix identity maximizes in $v$ first and then minimizes in $u$; it does not assert a global saddle point or an interchange of extrema.
+
+\subsection{A min--max form for arbitrary coefficients}\label{subsec:minmax-inverse-free}
+The following form drops both the selfadjointness assumption of this section and hypothesis \eqref{eq:minmax-hs-assumption}.
 
 % Provenance: Yin_C_F0532_v3 (Part 3.1, independently reviewed in Yin_R_F0536_v3) and Yin_C_F0164.
 \begin{remark}[A min--max form without inverting $\eta$ or $\mathcal S_{c_1,c_2}$]\label{rem:minmax-square-completion}

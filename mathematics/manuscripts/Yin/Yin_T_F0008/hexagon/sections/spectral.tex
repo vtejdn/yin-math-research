@@ -62,7 +62,7 @@ The symmetric regularized minimum \eqref{eq:symmetric-regularized-minimum}, appl
    =\frac1{2m}\min_{(c_1,c_2)\in\mathcal D_\eta}\widetilde{\mathcal G}_\varepsilon(z;c_1,c_2)
    =\frac1{2m}\min_{b_1,b_2>0}\left\{\mathcal W_z\bigl(\Phi(b_1,b_2)\bigr)+\frac{\varepsilon^2}{2}\Tr_m(b_1+b_2)\right\},
 \end{equation}
-where $\widetilde{\mathcal G}_\varepsilon(z;c_1,c_2):=\mathcal W_z(c_1,c_2)+\frac{\varepsilon^2}{2}\Tr_m(b_1+b_2)$ for $(b_1,b_2)=\Psi_{\rm inv}(c_1,c_2)$.
+where $\widetilde{\mathcal G}_\varepsilon(z;c_1,c_2):=\mathcal W_z(c_1,c_2)+\frac{\varepsilon^2}{2}\Tr_m(b_1+b_2)$ for $(b_1,b_2)=\Phi^{-1}(c_1,c_2)$.
 Its unique minimizers $(b_{1,\varepsilon}(z),b_{2,\varepsilon}(z))$ and $(c_{1,\varepsilon}(z),c_{2,\varepsilon}(z)):=\Phi(b_{1,\varepsilon}(z),b_{2,\varepsilon}(z))$, together with $Z_\varepsilon(z):=h_{c_{1,\varepsilon}(z),c_{2,\varepsilon}(z)}(z)$, are
 \begin{equation}\label{eq:brown-regularized-optimizer}
  \begin{split}
@@ -157,7 +157,7 @@ Spectral calculus gives
 \end{equation}
 This is the trace of the kernel projection of $S_z$, which need not equal $\mu_T(\{z\})$.
 More generally, the former is at most the latter; see \cite[Section~2.1, p.~12]{ACSY24} for this distinction between point-spectrum weights and atoms of the Brown measure.
-For the deterministic matrix $T=\left(\begin{smallmatrix}0&1\\0&0\end{smallmatrix}\right)$, the right side at zero is $1/2$, whereas $\mu_T=\delta_0$: indeed $\log\Delta(T-z1_2)=\log|z|$.
+For the deterministic matrix $T=\left(\begin{smallmatrix}0&1\\0&0\end{smallmatrix}\right)$ (take $n=1$ and $a_1=0$), the right side at zero is $1/2$, whereas $\mu_T=\delta_0$: indeed $\log\Delta(T-z1_2)=\log|z|$.
 Thus divergence of $(b_{1,\varepsilon}(z),b_{2,\varepsilon}(z))$ alone does not determine $\mu_T(\{z\})$.
 
 \subsection{Centered pencils with vanishing \texorpdfstring{$\rho$}{rho}}
@@ -199,7 +199,7 @@ Its only possibly nonzero cumulants are therefore
 \]
 By \cite[Theorem 2.9(b)]{DG24}, $T$ is $M_m(\C)$-valued $R$-diagonal.
 Since all cumulants of order greater than two vanish, \cite[Definition 2.10]{DG24} identifies $T$ as an $M_m(\C)$-valued circular element.
-These cumulants are unchanged when $T$ is replaced by $e^{i\theta}T$, so its $M_m(\C)$-valued $*$-distribution is rotation invariant.
+These cumulants are unchanged when $T$ is replaced by $e^{i\vartheta}T$, so its $M_m(\C)$-valued $*$-distribution is rotation invariant.
 We now apply Theorem~\ref{thm:main} to $T-z1_m$ to prove Proposition~\ref{prop:brown-radial} and the following formulas for the logarithmic potential and density of $\mu_T$.
 
 % Proof input: Yin_C_F0532_v3 (Part 4.2, independently reviewed in Yin_R_F0536_v3) and Yin_C_F0170_v2.
@@ -321,11 +321,11 @@ The strict spectral-radius condition $r(\Psi_g)<1$ is equivalent to $r(\widetild
 \begin{proof}
 For every invertible $g\in M_m(\C)$, Lemma~\ref{lem:fock-invertibility} and its proof give $r(\Psi)=r(\Psi_g)=r(\widetilde\Psi_{g^*})$ for $\Psi(x):=\eta(gxg^*)$.
 
-If $z\notin\spec(T)$, Theorem~\ref{thm:main} shows that $Z_*:=E_m((S_z^*)^{-1})$ is invertible, $g_z:=Z_*^*=E_m(S_z^{-1})$ satisfies $a_z=g_z^{-1}+\rho(g_z)$, and there exists $c_1>0$ with $\|\mathcal C_{c_1}^{-1/2}\Psi\mathcal C_{c_1}^{1/2}\|_{2\to 2}<1$, whence $r(\Psi_{g_z})=r(\Psi)=r(\mathcal C_{c_1}^{-1/2}\Psi\mathcal C_{c_1}^{1/2})\le\|\mathcal C_{c_1}^{-1/2}\Psi\mathcal C_{c_1}^{1/2}\|_{2\to 2}<1$.
+If $z\notin\spec(T)$, Theorem~\ref{thm:minimizers} shows that $Z_*:=E_m((S_z^*)^{-1})$ is invertible, $g_z:=Z_*^*=E_m(S_z^{-1})$ satisfies $a_z=g_z^{-1}+\rho(g_z)$, and there exists $c_1>0$ with $\|\mathcal C_{c_1}^{-1/2}\Psi\mathcal C_{c_1}^{1/2}\|_{2\to 2}<1$, whence $r(\Psi_{g_z})=r(\Psi)=r(\mathcal C_{c_1}^{-1/2}\Psi\mathcal C_{c_1}^{1/2})\le\|\mathcal C_{c_1}^{-1/2}\Psi\mathcal C_{c_1}^{1/2}\|_{2\to 2}<1$.
 Lemma~\ref{lem:fock-invertibility} then immediately gives \eqref{eq:brown-stable-minimizer}.
 
 Conversely, suppose an invertible $g\in M_m(\C)$ satisfies \eqref{eq:brown-stable-resolvent} (or that $c_1>0$ satisfies $\|\mathcal C_{c_1}^{-1/2}\Psi\mathcal C_{c_1}^{1/2}\|_{2\to 2}<1$, which by similarity implies $r(\Psi_g)=r(\Psi)<1$).
-Lemma~\ref{lem:fock-invertibility} proves directly that $S_z$ is invertible in $M_m(\M)$ (so $z\notin\spec(T)$), $g=E_m(S_z^{-1})=g_z$ is unique, and \eqref{eq:brown-stable-minimizer} holds; Theorem~\ref{thm:main} then guarantees that the displayed open set for $c_1$ is nonempty.
+Lemma~\ref{lem:fock-invertibility} proves directly that $S_z$ is invertible in $M_m(\M)$ (so $z\notin\spec(T)$), $g=E_m(S_z^{-1})=g_z$ is unique, and \eqref{eq:brown-stable-minimizer} holds; Theorem~\ref{thm:minimizers} then guarantees that the displayed open set for $c_1$ is nonempty.
 
 Finally, the implication from $b-\Psi_g(b)>0$ to $r(\Psi_g)<1$ follows from Section~\ref{subsec:gap-tools}, while $r(\Psi_g)<1$ makes $b:=\sum_{k\ge0}\Psi_g^k(1_m)>0$ satisfy $b-\Psi_g(b)=1_m>0$.
 \end{proof}
@@ -457,25 +457,25 @@ Differentiating stationarity gives $\partial_xp_\varepsilon=-\widetilde{\mathfra
 At fixed $p\in\mathcal D_\eta$, $\widetilde{\mathcal G}_\varepsilon(z;p)$ is a real quadratic function of $x,y$ with $(\widetilde{\mathcal G}_\varepsilon)_{xx}=2\langle1_m,\mathcal S_p^{-1}(1_m)\rangle_{\R}$ and $(\widetilde{\mathcal G}_\varepsilon)_{yy}=2\langle i1_m,\mathcal S_p^{-1}(i1_m)\rangle_{\R}$.
 Taking the normalized Laplacian proves \eqref{eq:brown-hessian-density}.
 
-For the sign, put $Q:=S_z^*S_z+\varepsilon^21_m$ and $P:=S_zS_z^*+\varepsilon^21_m$.
-Direct trace differentiation and $S_zQ^{-1}S_z^*=1_m-\varepsilon^2P^{-1}$ give
+For the sign, put $M_1:=S_zS_z^*+\varepsilon^21_m$ and $M_2:=S_z^*S_z+\varepsilon^21_m$.
+Direct trace differentiation and $S_zM_2^{-1}S_z^*=1_m-\varepsilon^2M_1^{-1}$ give
 \[
  \partial_{\bar z}\partial_z u_\varepsilon
-  =\tfrac12\varphi_m(Q^{-1}-Q^{-1}S_zQ^{-1}S_z^*)
-  =\tfrac{\varepsilon^2}{2}\varphi_m(Q^{-1}P^{-1}).
+  =\tfrac12\varphi_m(M_2^{-1}-M_2^{-1}S_zM_2^{-1}S_z^*)
+  =\tfrac{\varepsilon^2}{2}\varphi_m(M_2^{-1}M_1^{-1}).
 \]
 Thus
 \begin{equation}\label{eq:positive-density}
  \beta_\varepsilon(z)=\frac{\varepsilon^2}{\pi}
-                         \varphi_m(Q^{-1}P^{-1})>0.
+                         \varphi_m(M_2^{-1}M_1^{-1})>0.
 \end{equation}
-The trace equals that of the positive invertible operator $Q^{-1/2}P^{-1}Q^{-1/2}$; commutation is unnecessary.
+The trace equals that of the positive invertible operator $M_2^{-1/2}M_1^{-1}M_2^{-1/2}$; commutation is unnecessary.
 The weak convergence follows from \cite[Chapter 11, Section 9, (11.14)--(11.15)]{MS17}, with the normalization in \eqref{eq:brown-definition}.
 \end{proof}
 
 Formula~\eqref{eq:brown-hessian-density} uses the minimizer $p_\varepsilon(z)\in\mathcal D_\eta$, the inverse of $\mathcal S_{p_\varepsilon(z)}$, and two linear systems with the positive definite coefficient operator $\widetilde{\mathfrak H}_\varepsilon(z)$ on pairs of selfadjoint matrices.
-As $\varepsilon\downarrow0$ at a resolvent point $z\notin\spec(T)$, the unregularized Hessian $D_{(c_1,c_2)}^2\mathcal W_z$ degenerates along the $m^2$-dimensional tangent space of the minimizer submanifold $\mathcal M_{\min}(S_z)$.
 It provides another way to compute the same derivatives as the hermitized Dyson equation.
+As $\varepsilon\downarrow0$ at a resolvent point $z\notin\spec(T)$, the unregularized Hessian $D_{(c_1,c_2)}^2\mathcal W_z$ degenerates along the $m^2$-dimensional tangent space of the minimizer submanifold $\mathcal M_{\min}(S_z)$.
 To make the comparison explicit, set
 \[
  A_z:=\begin{pmatrix}0&a_z\\a_z^*&0\end{pmatrix},\qquad
@@ -491,14 +491,13 @@ and
  \partial_z u_\varepsilon=\tfrac12\tr_mG_{21},\qquad
  \beta_\varepsilon=\frac1\pi\tr_mX_{21}.
 \end{equation}
-Indeed $G_{21}=-E_m(Q^{-1}S_z^*)=-Z_\varepsilon^*$ and $X=\partial_{\bar z}G$; invertibility of the linearized equation follows from the weighted contraction after \eqref{eq:imaginary-balance}.
+Indeed $G_{21}=-E_m(M_2^{-1}S_z^*)=-Z_\varepsilon^*$ and $X=\partial_{\bar z}G$; invertibility of the linearized equation follows from the weighted contraction after \eqref{eq:imaginary-balance}.
 Neither formulation gives a bound on the inverse that is uniform as $\varepsilon\downarrow0$.
 A related Dyson-equation algorithm, which computes the regularized potential and Brown density of an admissible affine linearization through two linear systems, is developed in \cite[Theorem 1.5, Lemma 5.8 and Section 7]{CKMYZ26}.
 Weak convergence permits atoms and curve-supported mass and does not justify pointwise convergence of the densities for arbitrary coefficients.
 
 \begin{remark}[Linear stability of the Dyson equation]\label{rem:dyson-stability}
-Writing $\mathcal C_G(X):=GXG$, the operator in \eqref{eq:linearized-dyson} is $\id-\mathcal C_G\Theta$.
-Under the convention $M=-G$, it is the stability operator studied in \cite[Section 4.2, Proposition 4.4 and Theorem 2.6]{AEK19}.
+Under the convention $M=-G$, the operator $X\mapsto X-G\Theta(X)G$ in \eqref{eq:linearized-dyson} is the stability operator studied in \cite[Section 4.2, Proposition 4.4 and Theorem 2.6]{AEK19}.
 Their quantitative estimates use a flatness assumption, and Theorem 2.6 also assumes spatial decay.
 The covariance map $\Theta$ of the hermitization does not satisfy the strictly positive lower bound in the flatness assumption: for $P>0$, \eqref{eq:full-covariance} gives
 \[
@@ -551,7 +550,7 @@ If instead $T=\operatorname{diag}(c,0)$ with $c$ standard circular, the normaliz
 It gives half the circular law and half an atom at zero, illustrating the possibility allowed by \eqref{eq:brown-radial-density}.
 More generally, invariant block decompositions give weighted sums of the Brown measures of the diagonal blocks; in a $\mathrm{II}_1$-factor this is \cite[Proposition~6.5]{HS09}, with the weights given by the traces of the block projections.
 
-Finally, for the scalar deterministic pencil $T=\lambda$, we have $\mathcal D_0=(0,\infty)^2$ and
+Finally, for the scalar deterministic pencil $T=\lambda$ (take $m=n=1$ and $a_1=0$, so $\eta=\rho=0$), we have $\mathcal D_\eta=(0,\infty)^2$ and
 \[
  \widetilde{\mathcal G}_\varepsilon(z;c_1,c_2)
    =\log c_1+\log c_2-1+\frac{|\lambda-z|^2}{c_1c_2}

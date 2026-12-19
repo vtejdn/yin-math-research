@@ -102,7 +102,6 @@ On the set $\{(b_1,b_2)\in M_m(\C)^2:b_1>0,\ b_2>0\}$ of pairs of positive defin
  \Phi(b_1,b_2):=
  \bigl(b_1^{-1}\#(1_m+\eta(b_2)),\;b_2^{-1}\#(1_m+\eta^*(b_1))\bigr).
 \end{equation}
-For each pair $b_1,b_2>0$, once $\Phi(b_1,b_2)=(c_1,c_2)\in\mathcal D_\eta$ and invertibility of $\mathcal S_{c_1,c_2}$ are established below, we write $h_{c_1,c_2}:=\mathcal S_{c_1,c_2}^{-1}(a_0)$ and $Z_{b_1,b_2}:=h_{c_1,c_2}$.
 
 % Provenance: Yin_C_F0531_v5 (direct symmetry-first geodesic-convexity proof, independently reviewed in Yin_R_F0535_v5).
 \begin{theorem}\label{thm:main}
@@ -126,15 +125,15 @@ Define the logarithmic objective on $\mathcal D_\eta$ by
  \mathcal W_S(c_1,c_2):=
  \log\det c_1+\log\det c_2-m+\frac12\Tr_m\bigl(a_0^*h_{c_1,c_2}+h_{c_1,c_2}^*a_0\bigr).
 \end{equation}
-Then $\mathcal W_S$ is geodesically convex on $\mathcal D_\eta$, $\log\Delta(S)=\frac1{2m}\inf_{(c_1,c_2)\in\mathcal D_\eta}\mathcal W_S(c_1,c_2)=\frac1{2m}\inf_{b_1,b_2>0}\mathcal W_S(\Phi(b_1,b_2))$, and for every $\theta\in\R$ and $u_1,u_2\in U(m)$,
-\begin{equation}\label{eq:symmetric-symmetries}
- \mathcal W_{e^{i\theta}S}(c_1,c_2)=\mathcal W_S(c_1,c_2),\qquad
- \mathcal W_{S^*}(c_2,c_1)=\mathcal W_S(c_1,c_2),\qquad
- \mathcal W_{u_1Su_2^*}(u_1c_1u_1^*,u_2c_2u_2^*)=\mathcal W_S(c_1,c_2),
+Then $\mathcal W_S$ is geodesically convex on $\mathcal D_\eta$ and
+\[
+ \log\Delta(S)=\frac1{2m}\inf_{(c_1,c_2)\in\mathcal D_\eta}\mathcal W_S(c_1,c_2)=\frac1{2m}\inf_{b_1,b_2>0}\mathcal W_S\bigl(\Phi(b_1,b_2)\bigr).
+\]
+Let $\mathcal M_{\min}(S)$ be the set of global minimizers of $\mathcal W_S$ on $\mathcal D_\eta$, and $\mathcal N_{\min}(S):=\Phi^{-1}(\mathcal M_{\min}(S))$.
+Then $\mathcal M_{\min}(S)$ coincides with the set of critical points of $\mathcal W_S$ in $\mathcal D_\eta$, and
+\begin{equation}\label{eq:intrinsic-minimizers}
+ \mathcal M_{\min}(S)=\bigl\{(c_1,c_2)\in\mathcal D_\eta:c_1^{1/2}h_{c_1,c_2}c_2^{1/2}\in U(m)\bigr\}.
 \end{equation}
-with the same three identities holding for $\mathcal W_S\circ\Phi$ in $(b_1,b_2)$.
-In particular, writing $S=S_1+iS_2$ with selfadjoint pencils $S_1,S_2$, the variational problem is invariant under the full orthogonal group $O(2)$ acting on $(S_1,S_2)$, with $S_2+iS_1=iS^*$ interchanging $(c_1,c_2)\leftrightarrow(c_2,c_1)$ and $(b_1,b_2)\leftrightarrow(b_2,b_1)$.
-
 Moreover, the following conditions are equivalent:
 \begin{enumerate}
 \renewcommand{\labelenumi}{(\roman{enumi})}
@@ -142,37 +141,47 @@ Moreover, the following conditions are equivalent:
 \item $\mathcal W_S$ has a critical point in $\mathcal D_\eta$ (equivalently, $\mathcal W_S\circ\Phi$ has a critical point in $\{b_1,b_2>0\}$);
 \item $S$ is invertible in the bounded operator algebra $M_m(\M)$.
 \end{enumerate}
-When these conditions hold, $Z_*:=E_m((S^*)^{-1})$ is invertible, the critical-point set and global-minimizer set of $\mathcal W_S$ on $\mathcal D_\eta$ coincide and equal $\mathcal M_{\min}(S)$, and $\mathcal M_{\min}(S)$ has the three equivalent descriptions
+\end{theorem}
+
+Here a critical point of $\mathcal W_S$ means that its first variation vanishes in every pair of selfadjoint matrix directions $(\delta c_1,\delta c_2)$.
+In particular, $\mathcal M_{\min}(S)$ and $\mathcal N_{\min}(S)$ are empty when $S$ is not boundedly invertible.
+The variational problem has the following symmetries.
+
+\begin{proposition}[Symmetries]\label{prop:symmetries}
+For every $\vartheta\in\R$, $u_1,u_2\in U(m)$ and $(c_1,c_2)\in\mathcal D_\eta$,
+\begin{equation}\label{eq:symmetric-symmetries}
+ \mathcal W_{e^{i\vartheta}S}(c_1,c_2)=\mathcal W_S(c_1,c_2),\qquad
+ \mathcal W_{S^*}(c_2,c_1)=\mathcal W_S(c_1,c_2),\qquad
+ \mathcal W_{u_1Su_2^*}(u_1c_1u_1^*,u_2c_2u_2^*)=\mathcal W_S(c_1,c_2),
+\end{equation}
+and the same three identities hold for $\mathcal W_S\circ\Phi$ in $(b_1,b_2)$.
+In particular, writing $S=S_1+iS_2$ with selfadjoint pencils $S_1,S_2$, the variational problem is invariant under the full orthogonal group $O(2)$ acting on $(S_1,S_2)$, with $S_2+iS_1=iS^*$ interchanging $(c_1,c_2)\leftrightarrow(c_2,c_1)$ and $(b_1,b_2)\leftrightarrow(b_2,b_1)$.
+\end{proposition}
+
+When $S$ is invertible, the minimizers admit explicit descriptions in terms of $E_m((S^*)^{-1})$.
+
+\begin{theorem}[The set of minimizers]\label{thm:minimizers}
+Assume that $S$ is invertible in $M_m(\M)$.
+Then $Z_*:=E_m((S^*)^{-1})$ is invertible, and
 \begin{equation}\label{eq:symmetric-minimizers}
  \begin{aligned}
  \mathcal M_{\min}(S)
    &=\bigl\{(c_1,c_2)\in\mathcal D_\eta:c_1Z_*c_2=Z_*^{-*}\bigr\}\\
    &=\bigl\{(c_1,c_2)\in\mathcal D_\eta:c_1^{1/2}Z_*c_2^{1/2}\in U(m)\bigr\}\\
-   &=\bigl\{(c_1,c_2)\in\mathcal D_\eta:h_{c_1,c_2}=Z_*\bigr\},
+   &=\bigl\{(c_1,c_2)\in\mathcal D_\eta:h_{c_1,c_2}=Z_*\bigr\}.
  \end{aligned}
 \end{equation}
-and also intrinsically, without reference to $Z_*$, by $\mathcal M_{\min}(S)=\{(c_1,c_2)\in\mathcal D_\eta:c_1^{1/2}h_{c_1,c_2}c_2^{1/2}\in U(m)\}$.
-Correspondingly, the minimizer set $\mathcal N_{\min}(S):=\Phi^{-1}(\mathcal M_{\min}(S))$ of the formula over pairs $(b_1,b_2)$ admits the three equivalent descriptions (with $(c_1,c_2)=\Phi(b_1,b_2)$ and $Z_{b_1,b_2}=h_{c_1,c_2}$)
-\begin{equation}\label{eq:symmetric-minimizers-b}
- \begin{aligned}
- \mathcal N_{\min}(S)
-   &=\bigl\{(b_1,b_2)>0:c_1Z_*c_2=Z_*^{-*}\bigr\}\\
-   &=\bigl\{(b_1,b_2)>0:c_1^{1/2}Z_*c_2^{1/2}\in U(m)\bigr\}\\
-   &=\bigl\{(b_1,b_2)>0:Z_{b_1,b_2}=Z_*\bigr\},
- \end{aligned}
-\end{equation}
-and equals $\{(b_1,b_2)>0:c_1^{1/2}Z_{b_1,b_2}c_2^{1/2}\in U(m)\}$ intrinsically.
-With $\Psi(x):=\eta(Z_*^*xZ_*)$, the open set $\mathcal O:=\{c_1>0:\|\mathcal C_{c_1}^{-1/2}\Psi\mathcal C_{c_1}^{1/2}\|_{2\to 2}<1\}$ is nonempty and connected, $\mathcal M_{\min}(S)=\{(c_1,(Z_*^*c_1Z_*)^{-1}):c_1\in\mathcal O\}$ is a geodesically convex, connected, real-analytic embedded submanifold of $\mathcal D_\eta$ of real dimension $m^2$, and $\mathcal N_{\min}(S)$ is a connected real-analytic embedded submanifold of $\{b_1,b_2>0\}$ of real dimension $m^2$ containing the point
+With $\Psi_*(x):=\eta(Z_*^*xZ_*)$, the open set $\mathcal O:=\{c_1>0:\|\mathcal C_{c_1}^{-1/2}\Psi_*\mathcal C_{c_1}^{1/2}\|_{2\to 2}<1\}$ is nonempty and connected, and $\mathcal M_{\min}(S)=\{(c_1,(Z_*^*c_1Z_*)^{-1}):c_1\in\mathcal O\}$ is a geodesically convex, connected, real-analytic embedded submanifold of $\mathcal D_\eta$ of real dimension $m^2$.
+Consequently $\mathcal N_{\min}(S)$ is a connected real-analytic embedded submanifold of $\{b_1,b_2>0\}$ of real dimension $m^2$, described by the same three equations with $(c_1,c_2)=\Phi(b_1,b_2)$ and $h_{c_1,c_2}=Z_{b_1,b_2}$, and it contains the point
 \begin{equation}\label{eq:symmetric-canonical-minimizer}
  (b_{1,*},b_{2,*})=\bigl(E_m((SS^*)^{-1}),\;E_m((S^*S)^{-1})\bigr).
 \end{equation}
 \end{theorem}
 
-Here a critical point of $\mathcal W_S$ means that its first variation vanishes in every pair of selfadjoint matrix directions $(\delta c_1,\delta c_2)$.
-The intrinsic description $\{(c_1,c_2)\in\mathcal D_\eta:c_1^{1/2}h_{c_1,c_2}c_2^{1/2}\in U(m)\}$ holds for every pencil $S$, yielding the empty set when $S$ is not boundedly invertible.
-Notice that the three descriptions in \eqref{eq:symmetric-minimizers} trade external data for explicitness: the bilinear equation $c_1Z_*c_2=Z_*^{-*}$ and its polar form $c_1^{1/2}Z_*c_2^{1/2}\in U(m)$ exhibit the $O(2)$ and $U(m)\times U(m)$ symmetries directly in terms of $Z_*$, whereas $h_{c_1,c_2}=Z_*$ identifies the minimizers as the points $(c_1,c_2)\in\mathcal D_\eta$ at which $h_{c_1,c_2}$ equals $E_m((S^*)^{-1})$.
+The first two descriptions in \eqref{eq:symmetric-minimizers} are explicit equations in $(c_1,c_2)$ once $Z_*$ is known, and they display the $U(m)\times U(m)$ covariance of Proposition~\ref{prop:symmetries} directly.
+The third requires solving $\mathcal S_{c_1,c_2}(Y)=a_0$, and identifies the minimizers as the points at which this solution equals $Z_*$.
 
-Whenever $S$ is invertible, the minimizers in Theorem~\ref{thm:main} form the $m^2$-dimensional family $\mathcal M_{\min}(S)$.
+Whenever $S$ is invertible, the minimizers in Theorem~\ref{thm:main} form the $m^2$-dimensional family $\mathcal M_{\min}(S)$ of Theorem~\ref{thm:minimizers}.
 Passing to one positive definite variable gives a unique minimizer even without regularization.
 For each $b>0$, define
 \begin{equation}\label{eq:inner-map}
@@ -198,7 +207,7 @@ Define
  \mathcal V(b):=\log\det H_b-\log\det b-m
                  +\operatorname{Re}\Tr_m(a_0^*Z_b).
 \end{equation}
-Then $\mathcal V(b)$ is unchanged when $S$ is replaced by $e^{i\theta}S$ ($\theta\in\R$), and the following conditions are equivalent:
+Then $\mathcal V(b)$ is unchanged when $S$ is replaced by $e^{i\vartheta}S$ ($\vartheta\in\R$), and the following conditions are equivalent:
 \begin{enumerate}
 \renewcommand{\labelenumi}{(\roman{enumi})}
 \item the infimum in \eqref{eq:single-determinant} is attained;
@@ -219,15 +228,10 @@ Equivalently,
 The minimizers are the same as in \eqref{eq:single-determinant}.
 Here a critical point means that the first variation of $\mathcal V$ vanishes in every selfadjoint matrix direction.
 
-Applying Theorem~\ref{thm:single-matrix} to $S^*$ gives the formula over $p>0$ with objective $\mathcal V_{S^*}(p)$, determinant ratio $\det(1_m+\eta^*(p))/\det p$, and unique minimizer $p_*=E_m((SS^*)^{-1})$ when $S$ is invertible.
-Unlike $\mathcal W_S$ in Theorem~\ref{thm:main}, the objective $\mathcal V$ depends on whether the formula is applied to $S$ or to $S^*$.
-When $m=1$, it is invariant under the orthogonal group $O(2)$ acting on $(S_1,S_2)$, whereas for $m\ge2$ the map $S_1+iS_2\mapsto S_2+iS_1=iS^*$, which interchanges real and imaginary parts, exchanges $\mathcal V_S$ with $\mathcal V_{S^*}$.
-Moreover, a map $S\mapsto b(S)>0$ on invertible pencils satisfying $b(S^*)=b(S)$ and $b(u_1Su_2^*)=u_2b(S)u_2^*$ for all $u_1,u_2\in U(m)$ takes values in $\R_{>0}1_m$, so for $m\ge2$ it cannot agree with $E_m(S^{-2})$ on invertible selfadjoint pencils; see Section~\ref{subsec:chiral-symmetry}.
+Unlike $\mathcal W_S$ in Theorem~\ref{thm:main}, the objective $\mathcal V$ depends on whether the formula is applied to $S$ or to $S^*$; see Remark~\ref{rem:single-matrix-asymmetry}.
 
 The real-linear equation for $Z_b$ eliminates an auxiliary matrix from a strictly concave real quadratic maximization, whose value is the nonnegative quadratic term $\operatorname{Re}\Tr_m(a_0^*Z_b)$; see \eqref{eq:inner-maximum}.
 Similarly, in Theorem~\ref{thm:main}, the term $\frac12\Tr_m(a_0^*h_{c_1,c_2}+h_{c_1,c_2}^*a_0)$ is the maximum of a strictly concave real quadratic form on $M_m(\C)$; see \eqref{eq:symmetric-inner-maximum}.
-For each $\varepsilon>0$, adding $\frac{\varepsilon^2}{2}\Tr_m(b_1+b_2)$ to $\mathcal W_S(\Phi(b_1,b_2))$ gives a strictly geodesically convex problem on $\mathcal D_\eta$ and selects the unique minimizer $(E_m((SS^*+\varepsilon^21_m)^{-1}),E_m((S^*S+\varepsilon^21_m)^{-1}))$; see \eqref{eq:symmetric-regularized-minimum}.
-Likewise, adding $\varepsilon^2\Tr_m b$ to $\mathcal V(b)$ gives a regularized problem with unique minimizer $E_m((S^*S+\varepsilon^21_m)^{-1})$; see \eqref{eq:regularized-optimizer} and \eqref{eq:scaled-minimum}.
 
 At zero constant term, $Z_b=0$ for every $b>0$ and $Z_{b_1,b_2}=0$ for all $b_1,b_2>0$, and
 \begin{equation}\label{eq:capacity-reduction}
@@ -361,27 +365,27 @@ Consequently, for each $\varepsilon>0$, the regularized objective $\mathcal W_S(
 The Dyson equation of $\mathscr H$ at $i\varepsilon$ directly exhibits $(b_{1,\varepsilon},b_{2,\varepsilon})=(E_m((SS^*+\varepsilon^21_m)^{-1}),E_m((S^*S+\varepsilon^21_m)^{-1}))$ as that critical point, with $h_{\Phi(b_{1,\varepsilon},b_{2,\varepsilon})}=E_m((SS^*+\varepsilon^21_m)^{-1}S)$ and minimum value $2m\log\Delta_\varepsilon(S)$.
 Sending $\varepsilon\downarrow0$ proves \eqref{eq:main-determinant}.
 
-For attainment in Theorem~\ref{thm:main}, geodesic convexity immediately implies that the critical-point set $\mathcal M_{\min}(S)$ of $\mathcal W_S$ coincides with its global-minimizer set and is geodesically convex in $\mathcal D_\eta$ (hence connected).
+For attainment in Theorem~\ref{thm:main} and Theorem~\ref{thm:minimizers}, geodesic convexity immediately implies that the critical-point set $\mathcal M_{\min}(S)$ of $\mathcal W_S$ coincides with its global-minimizer set and is geodesically convex in $\mathcal D_\eta$ (hence connected).
 At any critical point, the stationarity equations reduce to unitarity of $c_1^{1/2}h_{c_1,c_2}c_2^{1/2}$, which makes $h_{c_1,c_2}$ invertible and turns the inequality $\|\mathcal C_{c_1}^{-1/2}\eta\mathcal C_{c_2}^{-1/2}\|_{2\to 2}<1$ into geometric decay of the powers of an associated completely positive map.
-On the full Fock space, $Sh_{c_1,c_2}^*$ is the product of an operator built from annihilation operators and an operator built from creation operators, and this decay inverts both factors by norm-convergent series, proving bounded invertibility of $S$ and identifying $h_{c_1,c_2}$ with $Z_*=E_m((S^*)^{-1})$.
-Conversely, when $S$ is boundedly invertible, the unique regularized minimizers $(b_{1,\varepsilon},b_{2,\varepsilon})$ converge as $\varepsilon\downarrow0$ to the point $(b_{1,*},b_{2,*})\in\mathcal N_{\min}(S)$ in \eqref{eq:symmetric-canonical-minimizer}, and the three equivalent descriptions in \eqref{eq:symmetric-minimizers}--\eqref{eq:symmetric-minimizers-b} follow.
+On the full Fock space, $Sh_{c_1,c_2}^*$ is the product of an operator built from annihilation operators and an operator built from creation operators, and this decay inverts both factors by norm-convergent series (Lemma~\ref{lem:fock-invertibility}), proving bounded invertibility of $S$ and identifying $h_{c_1,c_2}$ with $Z_*=E_m((S^*)^{-1})$.
+Conversely, when $S$ is boundedly invertible, the unique regularized minimizers $(b_{1,\varepsilon},b_{2,\varepsilon})$ converge as $\varepsilon\downarrow0$ to the point $(b_{1,*},b_{2,*})\in\mathcal N_{\min}(S)$ in \eqref{eq:symmetric-canonical-minimizer}, and the three equivalent descriptions in \eqref{eq:symmetric-minimizers} follow.
 
 Both Proposition~\ref{prop:hs-formula} and Theorem~\ref{thm:single-matrix}, together with the positive-cone minimums of Section~\ref{sec:imaginary-hs}, the inverse-free min--max formula of Section~\ref{sec:ordered-minmax} and the spectral applications of Section~\ref{sec:spectral}, then drop out as direct consequences of Theorem~\ref{thm:main} and \eqref{eq:symmetric-regularized-minimum}.
 For a centered pencil with arbitrary complex coefficients, adding a nonnegative trace-logarithm defect to \eqref{eq:symmetric-regularized-minimum} at $a_0=0$ yields a strictly geodesically convex two-variable positive-cone minimum with independent left and right positive regularizers, recovers the two-sided operator-scaling capacity identity, and specializes along the diagonal to $T-iD$ for selfadjoint coefficients.
-For selfadjoint coefficients, restricting $\Phi$ to the diagonal $c_1=c_2=c\in\mathcal B_\eta$ (where $(b_{1,\varepsilon},b_{2,\varepsilon})$ already lies) yields Lemma~\ref{lem:hs-coordinates}, Proposition~\ref{prop:hs-formula} and Lemma~\ref{lem:hs-global} in a few lines.
+For selfadjoint coefficients, restricting $\Phi$ to the diagonal $c_1=c_2=c\in\mathcal B_\eta$ (where $(b_{1,\varepsilon},b_{2,\varepsilon})$ already lies) yields Lemma~\ref{lem:hs-coordinates}, Proposition~\ref{prop:hs-formula} and the upper bound \eqref{eq:hs-global-comparison} in a few lines.
 Applying the pointwise inequality of Proposition~\ref{prop:hs-comparison} to $\mathscr H$ at $\operatorname{diag}(b_{1,\varepsilon},b)$ then cancels half of the regularized minimum $2m\log\Delta_\varepsilon(S)$ in \eqref{eq:symmetric-regularized-minimum}, establishing the regularized minimum \eqref{eq:scaled-minimum}, Theorem~\ref{thm:single-matrix} and, via \eqref{eq:capacity-reduction}, the identity $\Cap(\eta^*)=\Cap(\eta)$.
 Theorem~\ref{thm:positive} rests on a square completion of $b^{1/2}Sb^{1/2}$ on the full Fock space.
 A Cauchy--Schwarz estimate at the vacuum vector shows that $E_m(S^{-1})$ is the least feasible matrix, and strict concavity of the derivative of $J$ along segments starting there proves its unique minimality.
 
-Section~\ref{sec:dyson} establishes the common Dyson and spectral tools.
-Section~\ref{sec:main-proof} gives the direct geodesic-convexity proof of Theorem~\ref{thm:main} and notes its closed-form reductions when $\rho=0$ or $m=1$.
+Section~\ref{sec:dyson} establishes the common Dyson and spectral tools, together with the Fock-space invertibility criterion of Lemma~\ref{lem:fock-invertibility}.
+Section~\ref{sec:main-proof} gives the direct geodesic-convexity proof of Theorems~\ref{thm:main} and~\ref{thm:minimizers} and Proposition~\ref{prop:symmetries}, and notes the closed-form reductions when $\rho=0$ or $m=1$.
 Section~\ref{sec:imaginary-hs} derives the two-variable positive-cone minimum, the two-sided operator-scaling capacity identity and its selfadjoint specialization $T-iD$, deduces Lemma~\ref{lem:hs-coordinates}, Proposition~\ref{prop:hs-formula} and Proposition~\ref{prop:hs-comparison}, and proves Theorem~\ref{thm:single-matrix}, together with the dependence of $\mathcal V$ on whether the formula is applied to $S$ or to $S^*$, in Subsection~\ref{subsec:chiral-symmetry}.
 Section~\ref{sec:positive} proves Theorem~\ref{thm:positive}, and Section~\ref{sec:ordered-minmax} establishes the min--max formulas, including the general complex inverse-free min--max form obtained from Theorem~\ref{thm:main}.
 Section~\ref{sec:spectral} derives Corollary~\ref{cor:brown-capacity}, Proposition~\ref{prop:brown-radial}, the atom-location and invertibility criteria, the $\rho=0$ exterior potential and the regularized Brown density directly from Theorem~\ref{thm:main} and its regularized minimum.
 
 \subsection*{Disclosure of AI Assistance}
 The author used \href{https://github.com/vtejdn/acme}{ACME}, a framework for autonomous and collaborative mathematical exploration, in this research.
-The author set the research objectives and guided key decisions.
+The author set the research objectives, contributed mathematical insights and guided key decisions.
 Within this framework, AI agents autonomously explored possible solutions and proof strategies.
 
 The research materials and exploration records are publicly available in the author's \href{https://github.com/vtejdn/yin-math-research}{GitHub repository} under Task F0008.
