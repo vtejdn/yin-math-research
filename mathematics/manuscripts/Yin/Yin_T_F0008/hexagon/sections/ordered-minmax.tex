@@ -415,7 +415,7 @@ The final inequality follows by comparison with $\tau\log(s^2)=-1$.
 Thus deleting \eqref{eq:minmax-hs-assumption} changes the variational value, not just the proof of convexity.
 Like the scalar formula, the matrix identity maximizes in $v$ first and then minimizes in $u$; it does not assert a global saddle point or an interchange of extrema.
 
-% Provenance: Yin_C_F0532_v2 (Part 3.1, independently reviewed in Yin_R_F0536_v2) and Yin_C_F0164.
+% Provenance: Yin_C_F0532_v3 (Part 3.1, independently reviewed in Yin_R_F0536_v3) and Yin_C_F0164.
 \begin{remark}[A min--max form without inverting $\eta$ or $\mathcal S_{c_1,c_2}$]\label{rem:minmax-square-completion}
 Theorem~\ref{thm:main} also has an inverse-free min--max form, with the maximum taken first, valid for arbitrary complex coefficient matrices $a_0,a_1,\ldots,a_n\in M_m(\C)$ without inverting $\eta$, $\rho$ or $\mathcal S_{c_1,c_2}$.
 Inserting the inner quadratic maximum \eqref{eq:symmetric-inner-maximum} into Theorem~\ref{thm:main} and using \eqref{eq:symmetric-det-match} yields
@@ -433,16 +433,6 @@ Inserting the inner quadratic maximum \eqref{eq:symmetric-inner-maximum} into Th
        -\frac12\tr_m(Y^*c_1Yc_2)-\frac14\tr_m\bigl(Y^*\rho(Y^*)+Y\rho^*(Y)\bigr)\biggr\},
 \end{split}
 \end{equation}
-where $(c_1,c_2)=\Phi(b_1,b_2)$ in the second expression and the unique inner maximizer is $Y=h_{c_1,c_2}$.
-When $a_0,a_1,\ldots,a_n$ are selfadjoint, restricting to the diagonal $b_1=b_2=b$ (so $c_1=c_2=c_b\in\mathcal B_\eta$ by Lemma~\ref{lem:hs-coordinates}) and writing $Y=h+ik$ with $h,k$ selfadjoint separates the skew-Hermitian contribution $-\frac12\tr_m(k(\mathcal C_{c_b}-\eta)(k))\le0$, which vanishes uniquely at $k=0$ since $\mathcal C_{c_b}-\eta>0$.
-Maximizing over $Y$ therefore reduces to maximizing over $h=h^*$ (equivalently, taking the convex conjugate of the positive definite quadratic form $\mathcal C_{c_b}+\eta$ as in \cite[Example 3.22]{BV04}), recovering the selfadjoint formula
-\begin{equation}\label{eq:minmax-hs-square-completion}
-\begin{split}
- \log\Delta(S)=-\frac12+\inf_{b>0}\max_{h=h^*}
- \biggl\{&\frac1{2m}\log\frac{\det(1_m+\eta(b))}{\det b}
-       +\tr_m(a_0h)\\
-       &-\frac12\tr_m(hc_bhc_b+h\eta(h))\biggr\}.
-\end{split}
-\end{equation}
-Unlike \eqref{eq:minmax-matrix}, neither \eqref{eq:minmax-symmetric-square-completion} nor \eqref{eq:minmax-hs-square-completion} uses $\eta^{-1}$ or asserts attainment of the outer infimum.
+where $(c_1,c_2)=\Phi(b_1,b_2)$ in the second expression and the unique inner maximizer is $Y=h_{c_1,c_2}$ (equivalently, taking the convex conjugate of the positive definite real quadratic form $\mathcal S_{c_1,c_2}$ as in \cite[Example 3.22]{BV04}).
+Unlike \eqref{eq:minmax-matrix}, \eqref{eq:minmax-symmetric-square-completion} neither inverts $\eta$ nor asserts attainment of the outer infimum.
 \end{remark}

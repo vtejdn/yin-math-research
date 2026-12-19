@@ -104,7 +104,7 @@ On the set $\{(b_1,b_2)\in M_m(\C)^2:b_1>0,\ b_2>0\}$ of pairs of positive defin
 \end{equation}
 For each pair $b_1,b_2>0$, once $\Phi(b_1,b_2)=(c_1,c_2)\in\mathcal D_\eta$ and invertibility of $\mathcal S_{c_1,c_2}$ are established below, we write $h_{c_1,c_2}:=\mathcal S_{c_1,c_2}^{-1}(a_0)$ and $Z_{b_1,b_2}:=h_{c_1,c_2}$.
 
-% Provenance: Yin_C_F0531_v4 (direct symmetry-first geodesic-convexity proof, independently reviewed in Yin_R_F0535_v4).
+% Provenance: Yin_C_F0531_v5 (direct symmetry-first geodesic-convexity proof, independently reviewed in Yin_R_F0535_v5).
 \begin{theorem}\label{thm:main}
 Let $S$ be the pencil in Definition~\ref{def:affine-pencil}, with arbitrary complex coefficient matrices.
 The open domain $\mathcal D_\eta$ in \eqref{eq:symmetric-domain} is nonempty, geodesically convex and connected, and the map $\Phi$ in \eqref{eq:symmetric-phi} is a real-analytic diffeomorphism from $\{(b_1,b_2):b_1>0,\ b_2>0\}$ onto $\mathcal D_\eta$, whose inverse assigns to $(c_1,c_2)\in\mathcal D_\eta$ the unique solution $(b_1,b_2)$ of $c_1b_1c_1-\eta(b_2)=1_m$ and $c_2b_2c_2-\eta^*(b_1)=1_m$.
@@ -173,7 +173,7 @@ The intrinsic description $\{(c_1,c_2)\in\mathcal D_\eta:c_1^{1/2}h_{c_1,c_2}c_2
 Notice that the three descriptions in \eqref{eq:symmetric-minimizers} trade external data for explicitness: the bilinear equation $c_1Z_*c_2=Z_*^{-*}$ and its polar form $c_1^{1/2}Z_*c_2^{1/2}\in U(m)$ exhibit the $O(2)$ and $U(m)\times U(m)$ symmetries directly in terms of $Z_*$, whereas $h_{c_1,c_2}=Z_*$ identifies the minimizers as the points $(c_1,c_2)\in\mathcal D_\eta$ at which $h_{c_1,c_2}$ equals $E_m((S^*)^{-1})$.
 
 Whenever $S$ is invertible, the minimizers in Theorem~\ref{thm:main} form the $m^2$-dimensional family $\mathcal M_{\min}(S)$.
-Passing to one positive definite variable gives a unique minimizer even without regularization, which yields a nondegenerate unregularized Hessian in Section~\ref{subsec:brown-density}.
+Passing to one positive definite variable gives a unique minimizer even without regularization.
 For each $b>0$, define
 \begin{equation}\label{eq:inner-map}
  H_b:=1_m+\eta(b),\qquad
@@ -182,7 +182,7 @@ For each $b>0$, define
 This is a real-linear map on the real vector space of complex matrices.
 Its invertibility for every $b>0$ is part of the next theorem.
 
-% Provenance: Yin_C_F0531_v4 (Part 4.2), Yin_C_F0126_v2 and Yin_C_F0127_v4.
+% Provenance: Yin_C_F0531_v5 (Part 4.2), Yin_C_F0126_v2 and Yin_C_F0127_v4.
 \begin{theorem}[A formula over one positive definite matrix]\label{thm:single-matrix}
 Let $S$ be the pencil in Definition~\ref{def:affine-pencil}, with arbitrary complex coefficient matrices.
 For every $b>0$, the map $\mathcal T_b$ in \eqref{eq:inner-map} is invertible as a real-linear map on $M_m(\C)$.
@@ -310,7 +310,7 @@ Section~\ref{sec:ordered-minmax} gives min--max formulas, with the maximum taken
 \subsection{Consequences for Brown measure}
 For arbitrary complex coefficient matrices, let $T:=a_0+\sum_j a_j\otimes s_j$.
 The Brown measure $\mu_T$ is the probability measure whose logarithmic potential is $u(z):=\log\Delta(T-z1_m)$; the precise convention is recalled in Section~\ref{sec:spectral}, following \cite[Chapter 11, Section 9]{MS17}.
-Applying Theorems~\ref{thm:main} and~\ref{thm:single-matrix} to $T-z1_m$ therefore gives $u$ and the spectral criterion
+Applying Theorem~\ref{thm:main} to $T-z1_m$ therefore gives $u$ and the spectral criterion
 \[
  z\notin\spec(T)
  \quad\Longleftrightarrow\quad
@@ -355,7 +355,7 @@ Mai and Speicher obtain the centered identity \eqref{eq:centered-capacity} throu
 Our proof of Theorem~\ref{thm:main} works directly on the open set $\mathcal D_\eta$ using the Dyson equation of the selfadjoint hermitization $\mathscr H=\left(\begin{smallmatrix}0&S\\S^*&0\end{smallmatrix}\right)$, $GL_m(\C)\times GL_m(\C)$ equivariance and geodesic convexity on the set of pairs of positive definite matrices.
 
 First, the orthogonal decomposition of $M_{2m}(\C)$ into block-diagonal and block-off-diagonal matrices, which reduces the covariance map $\Theta$ of the hermitization, shows that $\mathcal C_{\operatorname{diag}(c_1,c_2)}-\Theta$ is positive definite exactly when $\|\mathcal C_{c_1}^{-1/2}\eta\mathcal C_{c_2}^{-1/2}\|_{2\to 2}<1$, and it yields the real-analytic diffeomorphism $\Phi$, defined through matrix geometric means, from $\{b_1,b_2>0\}$ onto $\mathcal D_\eta$.
-Along any product geodesic $(c_1^{1/2}e^{tk_1}c_1^{1/2},c_2^{1/2}e^{tk_2}c_2^{1/2})$, polar unitary factorization and the maximum modulus principle on a vertical strip show that $\mathcal D_\eta$ is geodesically convex and connected.
+Along any product geodesic $(c_1^{1/2}e^{tk_1}c_1^{1/2},c_2^{1/2}e^{tk_2}c_2^{1/2})$, polar unitary factorization and a midpoint spectral-radius estimate show that $\mathcal D_\eta$ is geodesically convex and connected.
 Equivariance of $\mathcal W_S$ under independent left and right $GL_m(\C)$ transformations reduces geodesic second derivatives at any point of $\mathcal D_\eta$ to $(1_m,1_m)$, proving that $\mathcal W_S$ is geodesically convex on $\mathcal D_\eta$ while the trace regularizer $\Tr_m(b_1+b_2)$ (viewed on $\mathcal D_\eta$ via $\Phi^{-1}$) is strictly geodesically convex.
 Consequently, for each $\varepsilon>0$, the regularized objective $\mathcal W_S(\Phi(b_1,b_2))+\frac{\varepsilon^2}{2}\Tr_m(b_1+b_2)$ needs no separate compactness argument: any critical point in $\mathcal D_\eta$ is automatically its unique global minimizer.
 The Dyson equation of $\mathscr H$ at $i\varepsilon$ directly exhibits $(b_{1,\varepsilon},b_{2,\varepsilon})=(E_m((SS^*+\varepsilon^21_m)^{-1}),E_m((S^*S+\varepsilon^21_m)^{-1}))$ as that critical point, with $h_{\Phi(b_{1,\varepsilon},b_{2,\varepsilon})}=E_m((SS^*+\varepsilon^21_m)^{-1}S)$ and minimum value $2m\log\Delta_\varepsilon(S)$.
@@ -366,7 +366,7 @@ At any critical point, the stationarity equations reduce to unitarity of $c_1^{1
 On the full Fock space, $Sh_{c_1,c_2}^*$ is the product of an operator built from annihilation operators and an operator built from creation operators, and this decay inverts both factors by norm-convergent series, proving bounded invertibility of $S$ and identifying $h_{c_1,c_2}$ with $Z_*=E_m((S^*)^{-1})$.
 Conversely, when $S$ is boundedly invertible, the unique regularized minimizers $(b_{1,\varepsilon},b_{2,\varepsilon})$ converge as $\varepsilon\downarrow0$ to the point $(b_{1,*},b_{2,*})\in\mathcal N_{\min}(S)$ in \eqref{eq:symmetric-canonical-minimizer}, and the three equivalent descriptions in \eqref{eq:symmetric-minimizers}--\eqref{eq:symmetric-minimizers-b} follow.
 
-Both Proposition~\ref{prop:hs-formula} and Theorem~\ref{thm:single-matrix}, together with the positive-cone minimums of Section~\ref{sec:imaginary-hs}, the inverse-free min--max formula of Section~\ref{sec:ordered-minmax} and the spectral applications of Sections~\ref{sec:spectral} (Subsections~7.1--7.4), then drop out as direct consequences of Theorem~\ref{thm:main} and \eqref{eq:symmetric-regularized-minimum}.
+Both Proposition~\ref{prop:hs-formula} and Theorem~\ref{thm:single-matrix}, together with the positive-cone minimums of Section~\ref{sec:imaginary-hs}, the inverse-free min--max formula of Section~\ref{sec:ordered-minmax} and the spectral applications of Section~\ref{sec:spectral}, then drop out as direct consequences of Theorem~\ref{thm:main} and \eqref{eq:symmetric-regularized-minimum}.
 For a centered pencil with arbitrary complex coefficients, adding a nonnegative trace-logarithm defect to \eqref{eq:symmetric-regularized-minimum} at $a_0=0$ yields a strictly geodesically convex two-variable positive-cone minimum with independent left and right positive regularizers, recovers the two-sided operator-scaling capacity identity, and specializes along the diagonal to $T-iD$ for selfadjoint coefficients.
 For selfadjoint coefficients, restricting $\Phi$ to the diagonal $c_1=c_2=c\in\mathcal B_\eta$ (where $(b_{1,\varepsilon},b_{2,\varepsilon})$ already lies) yields Lemma~\ref{lem:hs-coordinates}, Proposition~\ref{prop:hs-formula} and Lemma~\ref{lem:hs-global} in a few lines.
 Applying the pointwise inequality of Proposition~\ref{prop:hs-comparison} to $\mathscr H$ at $\operatorname{diag}(b_{1,\varepsilon},b)$ then cancels half of the regularized minimum $2m\log\Delta_\varepsilon(S)$ in \eqref{eq:symmetric-regularized-minimum}, establishing the regularized minimum \eqref{eq:scaled-minimum}, Theorem~\ref{thm:single-matrix} and, via \eqref{eq:capacity-reduction}, the identity $\Cap(\eta^*)=\Cap(\eta)$.
@@ -377,7 +377,7 @@ Section~\ref{sec:dyson} establishes the common Dyson and spectral tools.
 Section~\ref{sec:main-proof} gives the direct geodesic-convexity proof of Theorem~\ref{thm:main} and notes its closed-form reductions when $\rho=0$ or $m=1$.
 Section~\ref{sec:imaginary-hs} derives the two-variable positive-cone minimum, the two-sided operator-scaling capacity identity and its selfadjoint specialization $T-iD$, deduces Lemma~\ref{lem:hs-coordinates}, Proposition~\ref{prop:hs-formula} and Proposition~\ref{prop:hs-comparison}, and proves Theorem~\ref{thm:single-matrix}, together with the dependence of $\mathcal V$ on whether the formula is applied to $S$ or to $S^*$, in Subsection~\ref{subsec:chiral-symmetry}.
 Section~\ref{sec:positive} proves Theorem~\ref{thm:positive}, and Section~\ref{sec:ordered-minmax} establishes the min--max formulas, including the general complex inverse-free min--max form obtained from Theorem~\ref{thm:main}.
-Section~\ref{sec:spectral} derives Corollary~\ref{cor:brown-capacity}, Proposition~\ref{prop:brown-radial}, the atom-location and stable-resolvent criteria and the $\rho=0$ exterior potential directly from Theorem~\ref{thm:main}, and computes the regularized Brown density from both the single-matrix and symmetric optimizer Hessians.
+Section~\ref{sec:spectral} derives Corollary~\ref{cor:brown-capacity}, Proposition~\ref{prop:brown-radial}, the atom-location and invertibility criteria, the $\rho=0$ exterior potential and the regularized Brown density directly from Theorem~\ref{thm:main} and its regularized minimum.
 
 \subsection*{Disclosure of AI Assistance}
 The author used \href{https://github.com/vtejdn/acme}{ACME}, a framework for autonomous and collaborative mathematical exploration, in this research.

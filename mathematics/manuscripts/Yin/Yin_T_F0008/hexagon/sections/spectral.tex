@@ -7,7 +7,7 @@ Throughout this section let
 \]
 with arbitrary complex coefficient matrices.
 We keep the maps $\eta$ and $\rho$ from \eqref{eq:coefficient-maps}.
-Applying Theorem~\ref{thm:main} to $S_z$ gives the logarithmic potential of $\mu_T$, characterizes $\spec(T)$, and yields the lower bounds, atom locations, radial distribution and invertibility criterion in Subsections~7.1--7.4 directly; in Subsection~\ref{subsec:brown-density} we use Theorem~\ref{thm:single-matrix} for its nondegenerate $m^2$-dimensional inverse Hessian and also note the symmetric regularized Hessian formula on $\mathcal D_\eta$.
+Applying Theorem~\ref{thm:main} and its regularized minimum \eqref{eq:symmetric-regularized-minimum} to $S_z$ gives the logarithmic potential of $\mu_T$, characterizes $\spec(T)$, and yields the lower bounds, atom locations, radial distribution, invertibility criterion and regularized Brown density in this section directly.
 
 \subsection{Shifted potentials and spectral interpretation}
 For $(c_1,c_2)\in\mathcal D_\eta$, write $h_{c_1,c_2}(z):=\mathcal S_{c_1,c_2}^{-1}(a_z)$ and
@@ -30,7 +30,7 @@ It also gives
  \quad\Longleftrightarrow\quad
  \inf_{(c_1,c_2)\in\mathcal D_\eta}\mathcal W_z(c_1,c_2)\text{ is attained}.
 \end{equation}
-At a point of the resolvent set, the set of minimizers $\mathcal N_{\min}(S_z)$ contains the pair $(b_{1,z},b_{2,z})=(E_m((S_zS_z^*)^{-1}),E_m((S_z^*S_z)^{-1}))$, and Theorem~\ref{thm:single-matrix} gives the equivalent single-matrix formulation with $\mathcal V_z(b):=\mathcal V_{S_z}(b)$ and unique minimizer $b_z=b_{2,z}$.
+At a point of the resolvent set, the set of minimizers $\mathcal N_{\min}(S_z)$ contains the pair $(b_{1,z},b_{2,z})=(E_m((S_zS_z^*)^{-1}),E_m((S_z^*S_z)^{-1}))$.
 The criterion concerns bounded invertibility; finiteness of $u(z)$ alone does not imply it.
 
 We use the Wirtinger derivatives $\partial_z:=(\partial_x-i\partial_y)/2$ and $\partial_{\bar z}:=(\partial_x+i\partial_y)/2$, where $z=x+iy$.
@@ -71,7 +71,6 @@ Its unique minimizers $(b_{1,\varepsilon}(z),b_{2,\varepsilon}(z))$ and $(c_{1,\
  Z_\varepsilon(z)&=E_m\bigl((S_zS_z^*+\varepsilon^21_m)^{-1}S_z\bigr).
  \end{split}
 \end{equation}
-Equivalently, \eqref{eq:scaled-minimum} writes $u_\varepsilon(z)=\frac1{2m}\min_{b>0}F_\varepsilon(z,b)$ with $F_\varepsilon(z,b):=\mathcal V_z(b)+\varepsilon^2\Tr_m b$ and unique minimizer $b_\varepsilon(z):=b_{2,\varepsilon}(z)$ (with $Z_{b_\varepsilon(z)}(z)=Z_\varepsilon(z)$).
 We will use these matrices both to recover radial masses and to compute a regularized density.
 The regularized Cauchy transform and its relation to hermitization are developed in \cite[arXiv version, Sections~2.1.6 and~2.2]{BSS18}.
 Here \eqref{eq:brown-regularized-minimum} expresses the same regularized potential through a strictly geodesically convex minimum on $\mathcal D_\eta$.
@@ -81,7 +80,7 @@ Here \eqref{eq:brown-regularized-minimum} expresses the same regularized potenti
 We first prove Corollary~\ref{cor:brown-capacity}, then locate the possible atoms without assuming positive capacity.
 For $a\in M_m(\C)$ and $(c_1,c_2)\in\mathcal D_\eta$, put $q_a(c_1,c_2):=\langle a,\mathcal S_{c_1,c_2}^{-1}(a)\rangle_{\R}=\frac12\Tr_m(a^*\mathcal S_{c_1,c_2}^{-1}(a)+\mathcal S_{c_1,c_2}^{-1}(a)^*a)$.
 
-% Proof inputs: Yin_C_F0531_v4, Yin_C_F0532_v2 (Part 4.1) and Yin_C_F0172.
+% Proof inputs: Yin_C_F0531_v5, Yin_C_F0532_v3 (Part 4.1) and Yin_C_F0172.
 \begin{proof}[Proof of Corollary~\ref{cor:brown-capacity}]
 By \eqref{eq:symmetric-inner-bounds}, $\mathcal S_{c_1,c_2}$ is positive definite and selfadjoint for $\langle\cdot,\cdot\rangle_{\R}$, so
 \[
@@ -103,7 +102,7 @@ An atom at $z$ would make \eqref{eq:brown-logarithmic-potential} equal $-\infty$
 This proves the assertion about atoms.
 \end{proof}
 
-% Proof input: Yin_C_F0532_v2 (Part 4.1) and Yin_C_F0171_v2 (Section 6).
+% Proof input: Yin_C_F0532_v3 (Part 4.1) and Yin_C_F0171_v2 (Section 6).
 \begin{proposition}[Possible atom locations]\label{prop:brown-atoms}
 For every $z\in\C$,
 \begin{equation}\label{eq:brown-atom-locations}
@@ -152,14 +151,14 @@ For example, if $T=s$ is a standard selfadjoint semicircular element, then $\eta
 A second distinction concerns regularization at a fixed point.
 Spectral calculus gives
 \begin{equation}\label{eq:brown-kernel-limit}
- \lim_{\varepsilon\downarrow0}\varepsilon^2
-               \tr_m b_\varepsilon(z)
+ \lim_{\varepsilon\downarrow0}\frac{\varepsilon^2}{2}
+               \tr_m\bigl(b_{1,\varepsilon}(z)+b_{2,\varepsilon}(z)\bigr)
    =\varphi_m(\mathbf{1}_{\{0\}}(S_z^*S_z)).
 \end{equation}
 This is the trace of the kernel projection of $S_z$, which need not equal $\mu_T(\{z\})$.
 More generally, the former is at most the latter; see \cite[Section~2.1, p.~12]{ACSY24} for this distinction between point-spectrum weights and atoms of the Brown measure.
 For the deterministic matrix $T=\left(\begin{smallmatrix}0&1\\0&0\end{smallmatrix}\right)$, the right side at zero is $1/2$, whereas $\mu_T=\delta_0$: indeed $\log\Delta(T-z1_2)=\log|z|$.
-Thus divergence of $b_\varepsilon(z)$ alone does not determine $\mu_T(\{z\})$.
+Thus divergence of $(b_{1,\varepsilon}(z),b_{2,\varepsilon}(z))$ alone does not determine $\mu_T(\{z\})$.
 
 \subsection{Centered pencils with vanishing \texorpdfstring{$\rho$}{rho}}
 \label{subsec:brown-radial}
@@ -203,17 +202,13 @@ Since all cumulants of order greater than two vanish, \cite[Definition 2.10]{DG2
 These cumulants are unchanged when $T$ is replaced by $e^{i\theta}T$, so its $M_m(\C)$-valued $*$-distribution is rotation invariant.
 We now apply Theorem~\ref{thm:main} to $T-z1_m$ to prove Proposition~\ref{prop:brown-radial} and the following formulas for the logarithmic potential and density of $\mu_T$.
 
-% Proof input: Yin_C_F0532_v2 (Part 4.2, independently reviewed in Yin_R_F0536_v2) and Yin_C_F0170_v2.
+% Proof input: Yin_C_F0532_v3 (Part 4.2, independently reviewed in Yin_R_F0536_v3) and Yin_C_F0170_v2.
 \begin{proposition}[Radial density and minimizers]\label{prop:brown-radial-details}
 The function $f$ in Proposition~\ref{prop:brown-radial} is given by
 \begin{equation}\label{eq:brown-radial-envelope}
- \begin{aligned}
  f(s)
-   &=\frac1{2m}\inf_{(c_1,c_2)\in\mathcal D_\eta}
-     \bigl\{\log\det c_1+\log\det c_2-m+s\Tr_m(c_1^{-1}c_2^{-1})\bigr\}\\
-   &=\frac1{2m}\inf_{b>0}
-     \bigl\{\log\det H_b-\log\det b-m+s\Tr_m(H_b^{-1}b)\bigr\}.
- \end{aligned}
+   =\frac1{2m}\inf_{(c_1,c_2)\in\mathcal D_\eta}
+     \bigl\{\log\det c_1+\log\det c_2-m+s\Tr_m(c_1^{-1}c_2^{-1})\bigr\}.
 \end{equation}
 The radial distribution $F$ in \eqref{eq:brown-radial-cdf} is locally Lipschitz on $(0,\infty)$, and
 \begin{equation}\label{eq:brown-radial-density}
@@ -223,23 +218,15 @@ The radial distribution $F$ in \eqref{eq:brown-radial-cdf} is locally Lipschitz 
               \le\frac1{\pi|z|^2}\quad\text{a.e. }z\ne0,
 \end{equation}
 where $\alpha:=\lim_{s\downarrow0}F(s)$.
-For every $s>0$, the regularized minimizers in \eqref{eq:brown-regularized-optimizer} depend only on $s=|z|^2$, satisfy
-\begin{equation}\label{eq:brown-radial-matrix-identity}
- c_{1,\varepsilon}(s)^{-1}c_{2,\varepsilon}(s)^{-1}
-   =\bigl(1_m+\eta(b_{2,\varepsilon}(s))\bigr)^{-1}b_{2,\varepsilon}(s)
-   =b_{1,\varepsilon}(s)\bigl(1_m+\eta^*(b_{1,\varepsilon}(s))\bigr)^{-1},
-\end{equation}
-and determine $F(s)$ by
+For every $s>0$, the regularized minimizers $(c_{1,\varepsilon}(s),c_{2,\varepsilon}(s))$ in \eqref{eq:brown-regularized-optimizer} depend only on $s=|z|^2$ and determine $F(s)$ by
 \begin{equation}\label{eq:brown-radial-optimizer}
  F(s)=\frac{s}{m}\lim_{\varepsilon\downarrow0}
-   \Tr_m\bigl(c_{1,\varepsilon}(s)^{-1}c_{2,\varepsilon}(s)^{-1}\bigr)
-   =\frac{s}{m}\lim_{\varepsilon\downarrow0}
-   \Tr_m\bigl((1_m+\eta(b_{2,\varepsilon}(s)))^{-1}b_{2,\varepsilon}(s)\bigr).
+   \Tr_m\bigl(c_{1,\varepsilon}(s)^{-1}c_{2,\varepsilon}(s)^{-1}\bigr).
 \end{equation}
 \end{proposition}
 \begin{proof}[Proof of Propositions~\ref{prop:brown-radial} and
 \ref{prop:brown-radial-details}]
-Since $\rho=0$ and $a_z=-z1_m$, \eqref{eq:symmetric-rho-zero} gives $h_{c_1,c_2}(z)=-zc_1^{-1}c_2^{-1}$ and $\mathcal W_z(c_1,c_2)=\log\det c_1+\log\det c_2-m+s\Tr_m(c_1^{-1}c_2^{-1})$ with $s=|z|^2$ (while in Theorem~\ref{thm:single-matrix}, $Z_b(z)=-zH_b^{-1}b$).
+Since $\rho=0$ and $a_z=-z1_m$, \eqref{eq:symmetric-rho-zero} gives $h_{c_1,c_2}(z)=-zc_1^{-1}c_2^{-1}$ and $\mathcal W_z(c_1,c_2)=\log\det c_1+\log\det c_2-m+s\Tr_m(c_1^{-1}c_2^{-1})$ with $s=|z|^2$.
 Substitution in \eqref{eq:shifted-potential} proves \eqref{eq:brown-radial-envelope}.
 For each fixed $(c_1,c_2)\in\mathcal D_\eta$, the expression in braces is affine in $s$ with positive slope $\Tr_m(c_1^{-1}c_2^{-1})$, so $f$ is nondecreasing and concave.
 Radiality of the potential gives rotation invariance of its distributional Laplacian.
@@ -280,14 +267,6 @@ Since $D_{(c_1,c_2)}\widetilde{\mathcal G}_\varepsilon=0$ at $(c_{1,\varepsilon}
  f_\varepsilon'(s)=\frac1{2m}
           \Tr_m\bigl(c_{1,\varepsilon}(s)^{-1}c_{2,\varepsilon}(s)^{-1}\bigr).
 \]
-Moreover, in the Dyson equations of Section~\ref{sec:main-proof} at $z\ne0$ (where $D=-z1_m$, $Q_r=\varepsilon b_{r,\varepsilon}$, $B_1=\varepsilon(1_m+\eta(b_{2,\varepsilon}))$ and $B_2=\varepsilon(1_m+\eta^*(b_{1,\varepsilon}))$), the identities $c_{1,\varepsilon}Y_\varepsilon c_{2,\varepsilon}=D=B_1Y_\varepsilon Q_2^{-1}=Q_1^{-1}Y_\varepsilon B_2$ read
-\[
- c_{1,\varepsilon}Y_\varepsilon c_{2,\varepsilon}
-   =\bigl(1_m+\eta(b_{2,\varepsilon})\bigr)Y_\varepsilon b_{2,\varepsilon}^{-1}
-   =b_{1,\varepsilon}^{-1}Y_\varepsilon\bigl(1_m+\eta^*(b_{1,\varepsilon})\bigr)
-   =-z1_m;
-\]
-dividing by $-z\ne0$ proves \eqref{eq:brown-radial-matrix-identity}.
 The functions $f_\varepsilon$ are concave and decrease to $f$.
 For a fixed positive $s$, bound their derivatives between their left and right secant slopes.
 First send $\varepsilon$ to zero, then send the secant increment to zero.
@@ -321,7 +300,7 @@ For $g\in M_m(\C)$ invertible, put
  \Psi_g(x):=g\eta(x)g^*,\qquad
  \widetilde\Psi_{g^*}(x):=g^*\eta^*(x)g.
 \]
-% Proof input: Yin_C_F0532_v2 (Part 4.3, independently reviewed in Yin_R_F0536_v2) and Yin_C_F0171_v2 (Sections 1--3).
+% Proof input: Yin_C_F0532_v3 (Part 4.3, independently reviewed in Yin_R_F0536_v3), Yin_C_F0531_v5 (Part 3.0) and Yin_C_F0171_v2 (Sections 1--3).
 \begin{proposition}\label{prop:brown-stable-resolvent}
 One has $r(\Psi_g)=r(\widetilde\Psi_{g^*})$ for every invertible $g\in M_m(\C)$, and a point $z$ lies outside $\spec(T)$ if and only if there is an invertible $g\in M_m(\C)$ such that
 \begin{equation}\label{eq:brown-stable-resolvent}
@@ -340,34 +319,13 @@ Both components of the minimizer $(b_{1,z},b_{2,z})=(E_m((S_zS_z^*)^{-1}),E_m((S
 The strict spectral-radius condition $r(\Psi_g)<1$ is equivalent to $r(\widetilde\Psi_{g^*})<1$, to the existence of $b>0$ with $b-\Psi_g(b)>0$, and to nonemptiness of the open set $\{c_1>0:\|\mathcal C_{c_1}^{-1/2}\eta(g(\cdot)g^*)\mathcal C_{c_1}^{1/2}\|_{2\to 2}<1\}$.
 \end{proposition}
 \begin{proof}
-For invertible $g\in M_m(\C)$, put $\Psi(x):=\eta(gxg^*)$ and $\mathcal K_g(x):=gxg^*$.
-Then $\mathcal K_g\circ\Psi=\Psi_g\circ\mathcal K_g$ and $\mathcal K_{g^*}\circ\Psi_g^*=\widetilde\Psi_{g^*}\circ\mathcal K_{g^*}$ (since $\Psi_g^*(y)=\eta^*(g^*yg)$), so $\Psi$, $\Psi_g$, $\Psi_g^*$ and $\widetilde\Psi_{g^*}$ all share the same spectral radius $r(\Psi)=r(\Psi_g)=r(\widetilde\Psi_{g^*})$.
+For every invertible $g\in M_m(\C)$, Lemma~\ref{lem:fock-invertibility} and its proof give $r(\Psi)=r(\Psi_g)=r(\widetilde\Psi_{g^*})$ for $\Psi(x):=\eta(gxg^*)$.
 
-If $z\notin\spec(T)$, Theorem~\ref{thm:main} shows that $Z_*:=E_m((S_z^*)^{-1})$ is invertible, $g_z:=Z_*^*=E_m(S_z^{-1})$ satisfies $a_z=g_z^{-1}+\rho(g_z)$, and there exists $c_1>0$ with $\|\mathcal C_{c_1}^{-1/2}\Psi\mathcal C_{c_1}^{1/2}\|_{2\to 2}<1$.
-Similarity yields $r(\Psi_{g_z})=r(\Psi)=r(\mathcal C_{c_1}^{-1/2}\Psi\mathcal C_{c_1}^{1/2})\le\|\mathcal C_{c_1}^{-1/2}\Psi\mathcal C_{c_1}^{1/2}\|_{2\to 2}<1$, proving \eqref{eq:brown-stable-resolvent}.
-Moreover, in the Dyson equations of Section~\ref{sec:main-proof} at $\varepsilon>0$, substituting $D^*=B_2Y_\varepsilon^*Q_1^{-1}$ into the $(1,1)$-block $Q_1B_1+Y_\varepsilon D^*=1_m$ of $\mathscr R_\varepsilon\mathscr R_\varepsilon^{-1}=1_{2m}$ and multiplying on the right by $Q_1=\varepsilon b_{1,\varepsilon}$ (and symmetrically substituting $D=B_1Y_\varepsilon Q_2^{-1}$ into the $(2,2)$-block $Y_\varepsilon^*D+Q_2B_2=1_m$ and multiplying on the right by $Q_2=\varepsilon b_{2,\varepsilon}$) gives, after dividing by $\varepsilon$,
-\[
- \varepsilon^2 b_{1,\varepsilon}\bigl(1_m+\eta(b_{2,\varepsilon})\bigr)b_{1,\varepsilon}+Y_\varepsilon\bigl(1_m+\eta^*(b_{1,\varepsilon})\bigr)Y_\varepsilon^*=b_{1,\varepsilon},
-\]
-and
-\[
- Y_\varepsilon^*\bigl(1_m+\eta(b_{2,\varepsilon})\bigr)Y_\varepsilon+\varepsilon^2 b_{2,\varepsilon}\bigl(1_m+\eta^*(b_{1,\varepsilon})\bigr)b_{2,\varepsilon}=b_{2,\varepsilon}.
-\]
-Letting $\varepsilon\downarrow0$ (with $b_{r,\varepsilon}\rightarrow b_{r,z}$ and $Y_\varepsilon\rightarrow Z_*=g_z^*$) gives $b_{1,z}-\widetilde\Psi_{g_z^*}(b_{1,z})=g_z^*g_z$ and $b_{2,z}-\Psi_{g_z}(b_{2,z})=g_zg_z^*$, so inverting $\id-\widetilde\Psi_{g_z^*}$ and $\id-\Psi_{g_z}$ yields \eqref{eq:brown-stable-minimizer}.
+If $z\notin\spec(T)$, Theorem~\ref{thm:main} shows that $Z_*:=E_m((S_z^*)^{-1})$ is invertible, $g_z:=Z_*^*=E_m(S_z^{-1})$ satisfies $a_z=g_z^{-1}+\rho(g_z)$, and there exists $c_1>0$ with $\|\mathcal C_{c_1}^{-1/2}\Psi\mathcal C_{c_1}^{1/2}\|_{2\to 2}<1$, whence $r(\Psi_{g_z})=r(\Psi)=r(\mathcal C_{c_1}^{-1/2}\Psi\mathcal C_{c_1}^{1/2})\le\|\mathcal C_{c_1}^{-1/2}\Psi\mathcal C_{c_1}^{1/2}\|_{2\to 2}<1$.
+Lemma~\ref{lem:fock-invertibility} then immediately gives \eqref{eq:brown-stable-minimizer}.
 
-Conversely, suppose an invertible $g\in M_m(\C)$ satisfies \eqref{eq:brown-stable-resolvent} (or that $c_1>0$ satisfies $\|\mathcal C_{c_1}^{-1/2}\Psi\mathcal C_{c_1}^{1/2}\|_{2\to 2}<1$, which by similarity implies $r(\Psi_g)<1$).
-Then $r(\widetilde\Psi_{g^*})=r(\Psi_g)<1$, so the positive series
-\[
- b_1:=\sum_{k\ge0}\widetilde\Psi_{g^*}^k(g^*g)>0,\qquad
- b_2:=\sum_{k\ge0}\Psi_g^k(gg^*)>0
-\]
-converge and satisfy $1_m+\eta^*(b_1)=g^{-*}b_1g^{-1}$ and $1_m+\eta(b_2)=g^{-1}b_2g^{-*}$.
-Put $(c_1,c_2):=\Phi(b_1,b_2)\in\mathcal D_\eta$, so that $c_1b_1c_1=g^{-1}b_2g^{-*}$ and $c_2b_2c_2=g^{-*}b_1g^{-1}$.
-Substituting $b_2=gc_1b_1c_1g^*$ into the second equation gives $(Pc_1)b_1(c_1P)=b_1$ for $P:=g^*c_2g>0$.
-Hence $U:=b_1^{-1/2}Pc_1b_1^{1/2}$ satisfies $UU^*=1_m$ (so $U\in U(m)$) and is similar to $P^{1/2}c_1P^{1/2}>0$, so all eigenvalues of $U$ are strictly positive.
-Thus $U=1_m$, giving $Pc_1=1_m$ and hence $c_1g^*c_2=g^{-1}$.
-With $Y:=g^*$, we have $c_1Yc_2+\rho(Y^*)=g^{-1}+\rho(g)=a_z$, so $h_{c_1,c_2}=Y=g^*$ and $c_1Yc_2=Y^{-*}$.
-Theorem~\ref{thm:main} therefore places $(c_1,c_2)\in\mathcal M_{\min}(S_z)$, proving $z\notin\spec(T)$, uniqueness of $g=Y^*=g_z$, and nonemptiness of the displayed open set for $c_1$.
+Conversely, suppose an invertible $g\in M_m(\C)$ satisfies \eqref{eq:brown-stable-resolvent} (or that $c_1>0$ satisfies $\|\mathcal C_{c_1}^{-1/2}\Psi\mathcal C_{c_1}^{1/2}\|_{2\to 2}<1$, which by similarity implies $r(\Psi_g)=r(\Psi)<1$).
+Lemma~\ref{lem:fock-invertibility} proves directly that $S_z$ is invertible in $M_m(\M)$ (so $z\notin\spec(T)$), $g=E_m(S_z^{-1})=g_z$ is unique, and \eqref{eq:brown-stable-minimizer} holds; Theorem~\ref{thm:main} then guarantees that the displayed open set for $c_1$ is nonempty.
 
 Finally, the implication from $b-\Psi_g(b)>0$ to $r(\Psi_g)<1$ follows from Section~\ref{subsec:gap-tools}, while $r(\Psi_g)<1$ makes $b:=\sum_{k\ge0}\Psi_g^k(1_m)>0$ satisfy $b-\Psi_g(b)=1_m>0$.
 \end{proof}
@@ -440,125 +398,63 @@ Under $\rho=0$, the further eigenvalue-count identity follows from the finite-di
 
 \subsection{Density from the variational optimizer}
 \label{subsec:brown-density}
-We first compute the density of the regularized Brown measure for $\varepsilon>0$; the passage to $\mu_T$ below is weak convergence.
-To differentiate the minimum value, we prove that the Hessian at the minimizer is positive definite, using a positive matrix regularizer.
-A positive definite matrix regularizer $D$ allows perturbations $D+tk$ for every selfadjoint $k$ and sufficiently small real $t$, providing all directions needed to identify the inverse Hessian by differentiating stationarity.
-All gradients and Hessians with respect to $b$ are taken on the real Hilbert space of selfadjoint matrices with the Hilbert--Schmidt pairing $\langle k,l\rangle=\Tr_m(kl)$.
+We now compute the density of the regularized Brown measure for $\varepsilon>0$ directly from the symmetric regularized minimum \eqref{eq:brown-regularized-minimum}; the passage to $\mu_T$ below is weak convergence.
+All gradients and Hessians with respect to $p=(c_1,c_2)\in\mathcal D_\eta$ are taken on the $2m^2$-dimensional real Hilbert space of pairs of selfadjoint matrices with the Hilbert--Schmidt pairing $\langle(\delta c_1,\delta c_2),(\delta'c_1,\delta'c_2)\rangle:=\Tr_m(\delta c_1\,\delta'c_1+\delta c_2\,\delta'c_2)$.
 
-% Proof input: Yin_C_F0169_v1, Section 2.
-\begin{lemma}\label{lem:brown-matrix-regularizer}
-Fix an affine pencil $S$ as in Definition~\ref{def:affine-pencil}, and let $\mathcal V$ be the function in \eqref{eq:main-action}.
-For every $D\in M_m(\C)$ with $D>0$,
-\begin{equation}\label{eq:brown-matrix-regularizer}
- \tfrac12\varphi_m\log(S^*S+D)
- =\frac1{2m}\min_{b>0}\{\mathcal V(b)+\Tr_m(Db)\}.
-\end{equation}
-Its unique minimizer is $b_D=E_m((S^*S+D)^{-1})$.
-The real Hessian $\mathfrak H_D:=D_b^2\mathcal V(b_D)$ is positive definite.
-Its inverse on selfadjoint matrices extends complex-linearly to a completely positive map on $M_m(\C)$ given by
-\begin{equation}\label{eq:brown-inverse-hessian}
- \mathfrak H_D^{-1}(k)
- =E_m((S^*S+D)^{-1}k(S^*S+D)^{-1}).
-\end{equation}
-\end{lemma}
-\begin{proof}
-Apply \eqref{eq:scaled-minimum}, at $\varepsilon=1$, to $SD^{-1/2}$.
-The maps $\eta$ and $\rho$ of $SD^{-1/2}$ are
-\[
- \eta_D(x):=\eta(D^{-1/2}xD^{-1/2}),\qquad
- \rho_D(x):=\sum_j a_jD^{-1/2}xa_jD^{-1/2}.
-\]
-Use the bijection $b\mapsto b':=D^{1/2}bD^{1/2}$ of the positive definite cone.
-If $Z=\mathcal T_b^{-1}(a_0)$, the corresponding solution for $SD^{-1/2}$ is $Z'=ZD^{1/2}$: its equation is the old equation multiplied on the right by $D^{-1/2}$.
-The quadratic term $\operatorname{Re}\Tr_m(a_0^*Z)$ is unchanged, the logarithm of the determinant ratio decreases by $\log\det D$, and the linear term is $\Tr_m(Db)$.
-The same determinant term appears on the operator side: setting $Q:=S^*S+D>0$, determinant multiplicativity applied to $(SD^{-1/2})^*(SD^{-1/2})+1_m=D^{-1/2}QD^{-1/2}=(Q^{1/2}D^{-1/2})^*(Q^{1/2}D^{-1/2})$ gives
-\begin{align*}
- \tfrac12\varphi_m\log(D^{-1/2}QD^{-1/2})
-   &=\log\Delta(Q^{1/2}D^{-1/2})
-    =\log\Delta(Q^{1/2})+\log\Delta_m(D^{-1/2})\\
-   &=\tfrac12\varphi_m\log Q-\frac1{2m}\log\det D.
-\end{align*}
-This proves \eqref{eq:brown-matrix-regularizer}.
-Transforming the known unique minimizer gives $b_D$ as stated.
-
-Put $Q_D:=S^*S+D$.
-Stationarity and its derivative in a selfadjoint direction $k$ give
-\[
- \nabla\mathcal V(b_D)+D=0,\qquad
- D_Db_D[k]=-E_m(Q_D^{-1}kQ_D^{-1})=:-\mathcal A_D(k),
- \qquad \mathfrak H_D\mathcal A_D=\id.
-\]
-The map $\mathcal A_D$ is completely positive and selfadjoint for the trace pairing.
-Moreover
-\[
- \langle k,\mathcal A_D(k)\rangle
-  =(\Tr_m\otimes\tau)
-       ((Q_D^{-1/2}kQ_D^{-1/2})^2)>0
-       \qquad(k=k^*\ne0).
-\]
-Faithfulness and invertibility of $Q_D$ give strictness.
-Thus $\mathcal A_D$ is positive definite on the finite-dimensional real space, so $\mathfrak H_D=\mathcal A_D^{-1}>0$ and \eqref{eq:brown-inverse-hessian} follows.
-\end{proof}
-
-The same formula at $D=t1_m\downarrow0$ shows that, whenever $S$ is boundedly invertible, the Hessian at its unregularized minimizer is positive definite with inverse $k\mapsto E_m((S^*S)^{-1}k(S^*S)^{-1})$.
-This is a statement at the minimizer.
-It does not imply global convexity of $\mathcal V$.
-At positive regularizer one obtains the quadratic-form bounds
-\[
- \lambda_{\min}(D)^2\id\le\mathfrak H_D
-       \le(\|S\|^2+\|D\|)^2\id.
-\]
-Indeed the operator $Q_D^{-1/2}kQ_D^{-1/2}$ in the proof has Hilbert--Schmidt norm between $\|Q_D\|^{-1}\|k\|_{\rm HS}$ and $\lambda_{\min}(D)^{-1}\|k\|_{\rm HS}$.
-The lower bound can degenerate as $D$ tends to zero.
-
+% Provenance: Yin_C_F0532_v3 (Part 5, independently reviewed in Yin_R_F0536_v3) and Yin_C_F0169.
 \begin{proposition}\label{prop:brown-optimizer-density}
-For each $\varepsilon>0$, the regularized logarithmic potential satisfies
+For each $\varepsilon>0$, the regularized logarithmic potential $u_\varepsilon(z)=\frac1{2m}\min_{(c_1,c_2)\in\mathcal D_\eta}\widetilde{\mathcal G}_\varepsilon(z;c_1,c_2)$ in \eqref{eq:brown-regularized-minimum} satisfies
 \begin{equation}\label{eq:brown-envelope-transform}
  \partial_z u_\varepsilon(z)
        =-\frac1{2m}\Tr_m Z_\varepsilon(z)^*.
 \end{equation}
-Evaluate all derivatives of $F_\varepsilon$ at $(z,b_\varepsilon(z))$, and set
+At the unique minimizer $p_\varepsilon(z):=(c_{1,\varepsilon}(z),c_{2,\varepsilon}(z))\in\mathcal D_\eta$, the Euclidean Hessian $\widetilde{\mathfrak H}_\varepsilon(z):=D_{(c_1,c_2)}^2\widetilde{\mathcal G}_\varepsilon(z;p_\varepsilon(z))$ is strictly positive definite.
+Set
 \[
- \mathfrak H:=D_b^2F_\varepsilon>0,\qquad
- h_x:=\partial_x\nabla_bF_\varepsilon,
- \qquad h_y:=\partial_y\nabla_bF_\varepsilon.
+ \tilde h_x:=\partial_x\nabla_{(c_1,c_2)}\widetilde{\mathcal G}_\varepsilon\bigl(z;p_\varepsilon(z)\bigr),
+ \qquad
+ \tilde h_y:=\partial_y\nabla_{(c_1,c_2)}\widetilde{\mathcal G}_\varepsilon\bigl(z;p_\varepsilon(z)\bigr),
 \]
-Set $\beta_\varepsilon:=(2\pi)^{-1}\nabla_z^2u_\varepsilon$.
-The first two terms below give the curvature in the two real directions with $b$ held fixed; the subtracted terms correct for the movement of the optimizer:
+and $\beta_\varepsilon:=(2\pi)^{-1}\nabla_z^2u_\varepsilon$.
+The first two terms below give the curvature in the two real directions with $(c_1,c_2)$ held fixed; the subtracted terms correct for the movement of the optimizer:
 \begin{equation}\label{eq:brown-hessian-density}
  \begin{split}
  \beta_\varepsilon(z)=\frac1{4\pi m}\bigl(&
-  2\langle1_m,\mathcal T_b^{-1}(1_m)\rangle_{\R}
- +2\langle i1_m,\mathcal T_b^{-1}(i1_m)\rangle_{\R}\\
- &-\langle h_x,\mathfrak H^{-1}h_x\rangle
-  -\langle h_y,\mathfrak H^{-1}h_y\rangle\bigr),
- \qquad b=b_\varepsilon(z).
+  2\langle1_m,\mathcal S_{p_\varepsilon(z)}^{-1}(1_m)\rangle_{\R}
+ +2\langle i1_m,\mathcal S_{p_\varepsilon(z)}^{-1}(i1_m)\rangle_{\R}\\
+ &-\langle\tilde h_x,\widetilde{\mathfrak H}_\varepsilon(z)^{-1}\tilde h_x\rangle
+  -\langle\tilde h_y,\widetilde{\mathfrak H}_\varepsilon(z)^{-1}\tilde h_y\rangle\bigr).
  \end{split}
 \end{equation}
 It is positive, and $\beta_\varepsilon(z)\dd^2z$ converges weakly to $\mu_T$ as $\varepsilon\downarrow0$.
 \end{proposition}
 \begin{proof}
-For fixed positive $\varepsilon$, the resolvent formulas \eqref{eq:brown-regularized-optimizer} are real analytic in $x,y$.
-At the minimizer the derivative with respect to $b$ vanishes, so differentiation of the minimum value uses only the explicit parameter derivative.
-Viewed as a function of the constant term $a\in M_m(\C)$ at fixed $b$, the quadratic term $\operatorname{Re}\Tr_m(a^*\mathcal T_b^{-1}(a))$ has directional derivative $2\langle h,\mathcal T_b^{-1}(a)\rangle_{\R}$ in any direction $h\in M_m(\C)$.
+For fixed $\varepsilon>0$, the resolvent formulas \eqref{eq:brown-regularized-optimizer} and real-analyticity of $\Phi$ make $p_\varepsilon(z)=\Phi(b_{1,\varepsilon}(z),b_{2,\varepsilon}(z))$ real-analytic in $x,y$.
+At the minimizer $p_\varepsilon(z)$ the derivative with respect to $(c_1,c_2)$ vanishes, so differentiation of the minimum value uses only the explicit parameter derivative.
+Viewed as a function of the constant term $a\in M_m(\C)$ at fixed $p\in\mathcal D_\eta$, the quadratic term $\langle a,\mathcal S_p^{-1}(a)\rangle_{\R}$ has directional derivative $2\langle h,\mathcal S_p^{-1}(a)\rangle_{\R}$ in any direction $h\in M_m(\C)$.
 Since $\partial_xa_z=-1_m$ and $\partial_ya_z=-i1_m$, it follows that
 \[
  \partial_xu_\varepsilon=-\frac1m\operatorname{Re}\Tr_m Z_\varepsilon,
  \qquad
- \partial_yu_\varepsilon=-\frac1m\operatorname{Im}\Tr_m Z_\varepsilon.
+ \partial_yu_\varepsilon=-\frac1m\operatorname{Im}\Tr_m Z_\varepsilon,
 \]
-This is \eqref{eq:brown-envelope-transform}.
+which is \eqref{eq:brown-envelope-transform}.
 
-Lemma~\ref{lem:brown-matrix-regularizer}, with $D=\varepsilon^21_m$, proves $\mathfrak H>0$.
-Differentiating stationarity gives $\partial_xb_\varepsilon=-\mathfrak H^{-1}h_x$ and $\partial_yb_\varepsilon=-\mathfrak H^{-1}h_y$.
-Hence the real Hessian of the optimized value is the Schur complement
+To verify $\widetilde{\mathfrak H}_\varepsilon(z)>0$, take any nonzero pair $(\delta c_1,\delta c_2)$ of selfadjoint matrices, put $\tilde k_r:=c_{r,\varepsilon}(z)^{-1/2}\delta c_rc_{r,\varepsilon}(z)^{-1/2}$ ($r=1,2$), and consider the product geodesic $\gamma(t):=(c_{1,\varepsilon}(z)^{1/2}e^{t\tilde k_1}c_{1,\varepsilon}(z)^{1/2},c_{2,\varepsilon}(z)^{1/2}e^{t\tilde k_2}c_{2,\varepsilon}(z)^{1/2})$ with $\gamma(0)=p_\varepsilon(z)$ and $\gamma'(0)=(\delta c_1,\delta c_2)$.
+Because $D_{(c_1,c_2)}\widetilde{\mathcal G}_\varepsilon(z;p_\varepsilon(z))=0$, the geodesic acceleration $\gamma''(0)$ drops out of the second derivative, so \eqref{eq:geodesic-w-convexity} and \eqref{eq:geodesic-b-convexity} directly yield
+\[
+ \bigl\langle(\delta c_1,\delta c_2),\,\widetilde{\mathfrak H}_\varepsilon(z)(\delta c_1,\delta c_2)\bigr\rangle
+   =\frac{d^2}{dt^2}\Big|_{t=0}\widetilde{\mathcal G}_\varepsilon\bigl(z;\gamma(t)\bigr)>0.
+\]
+Hence $\widetilde{\mathfrak H}_\varepsilon(z)$ is strictly positive definite and invertible.
+Differentiating stationarity gives $\partial_xp_\varepsilon=-\widetilde{\mathfrak H}_\varepsilon(z)^{-1}\tilde h_x$ and $\partial_yp_\varepsilon=-\widetilde{\mathfrak H}_\varepsilon(z)^{-1}\tilde h_y$, so the real Hessian of the optimized value is the Schur complement
 \begin{equation}\label{eq:brown-value-hessian}
  \partial_{jk}u_\varepsilon
-  =\frac1{2m}\bigl(F_{jk}
-        -\langle h_j,\mathfrak H^{-1}h_k\rangle\bigr),
+  =\frac1{2m}\bigl((\widetilde{\mathcal G}_\varepsilon)_{jk}
+        -\langle\tilde h_j,\widetilde{\mathfrak H}_\varepsilon(z)^{-1}\tilde h_k\rangle\bigr),
  \qquad j,k\in\{x,y\}.
 \end{equation}
-At fixed $b$, $F_\varepsilon(z,b)$ is a real quadratic function of $x,y$, so $F_{xx}=2\langle1_m,\mathcal T_b^{-1}(1_m)\rangle_{\R}$ and $F_{yy}=2\langle i1_m,\mathcal T_b^{-1}(i1_m)\rangle_{\R}$.
+At fixed $p\in\mathcal D_\eta$, $\widetilde{\mathcal G}_\varepsilon(z;p)$ is a real quadratic function of $x,y$ with $(\widetilde{\mathcal G}_\varepsilon)_{xx}=2\langle1_m,\mathcal S_p^{-1}(1_m)\rangle_{\R}$ and $(\widetilde{\mathcal G}_\varepsilon)_{yy}=2\langle i1_m,\mathcal S_p^{-1}(i1_m)\rangle_{\R}$.
 Taking the normalized Laplacian proves \eqref{eq:brown-hessian-density}.
 
 For the sign, put $Q:=S_z^*S_z+\varepsilon^21_m$ and $P:=S_zS_z^*+\varepsilon^21_m$.
@@ -577,23 +473,8 @@ The trace equals that of the positive invertible operator $Q^{-1/2}P^{-1}Q^{-1/2
 The weak convergence follows from \cite[Chapter 11, Section 9, (11.14)--(11.15)]{MS17}, with the normalization in \eqref{eq:brown-definition}.
 \end{proof}
 
-\begin{remark}[Symmetric regularized Hessian on $\mathcal D_\eta$]\label{rem:symmetric-hessian-density}
-% Provenance: Yin_C_F0532_v2 (Part 5, independently reviewed in Yin_R_F0536_v2).
-At every $\varepsilon>0$ and $z\in\C$, the Euclidean Hessian $\widetilde{\mathfrak H}_\varepsilon(z):=D_{(c_1,c_2)}^2\widetilde{\mathcal G}_\varepsilon(z;p_\varepsilon(z))$ at the unique minimizer $p_\varepsilon(z)=(c_{1,\varepsilon}(z),c_{2,\varepsilon}(z))\in\mathcal D_\eta$ of \eqref{eq:brown-regularized-minimum} is strictly positive definite on the $2m^2$-dimensional real Hilbert space of pairs of selfadjoint matrices (with inner product $\Tr_m(\delta c_1\,\delta'c_1+\delta c_2\,\delta'c_2)$) without needing a matrix regularizer: because $D_{(c_1,c_2)}\widetilde{\mathcal G}_\varepsilon(z;p_\varepsilon(z))=0$, the geodesic acceleration cancels along $\gamma(t)=(c_{1,\varepsilon}^{1/2}e^{t\tilde k_1}c_{1,\varepsilon}^{1/2},c_{2,\varepsilon}^{1/2}e^{t\tilde k_2}c_{2,\varepsilon}^{1/2})$ ($\tilde k_r=c_{r,\varepsilon}^{-1/2}\delta c_rc_{r,\varepsilon}^{-1/2}$), so \eqref{eq:geodesic-w-convexity}--\eqref{eq:geodesic-b-convexity} directly yield $\langle(\delta c_1,\delta c_2),\widetilde{\mathfrak H}_\varepsilon(z)(\delta c_1,\delta c_2)\rangle=\frac{d^2}{dt^2}|_{t=0}\widetilde{\mathcal G}_\varepsilon(z;\gamma(t))>0$ for every nonzero $(\delta c_1,\delta c_2)$.
-The same implicit differentiation as in Proposition~\ref{prop:brown-optimizer-density} therefore gives
-\[
- \beta_\varepsilon(z)=\frac1{4\pi m}\Bigl(
-   2\langle1_m,\mathcal S_{p_\varepsilon(z)}^{-1}(1_m)\rangle_{\R}
-  +2\langle i1_m,\mathcal S_{p_\varepsilon(z)}^{-1}(i1_m)\rangle_{\R}
-  -\langle\tilde h_x,\widetilde{\mathfrak H}_\varepsilon(z)^{-1}\tilde h_x\rangle
-  -\langle\tilde h_y,\widetilde{\mathfrak H}_\varepsilon(z)^{-1}\tilde h_y\rangle
- \Bigr),
-\]
-where $\tilde h_x:=\partial_x\nabla_{(c_1,c_2)}\widetilde{\mathcal G}_\varepsilon(z;p_\varepsilon(z))$ and $\tilde h_y:=\partial_y\nabla_{(c_1,c_2)}\widetilde{\mathcal G}_\varepsilon(z;p_\varepsilon(z))$.
-As $\varepsilon\downarrow0$ at a resolvent point $z\notin\spec(T)$, however, $D_{(c_1,c_2)}^2\mathcal W_z$ degenerates along the $m^2$-dimensional tangent space of $\mathcal M_{\min}(S_z)$, whereas the half-dimensional single-matrix Hessian in Lemma~\ref{lem:brown-matrix-regularizer} stays strictly positive definite with explicit inverse $k\mapsto E_m((S_z^*S_z)^{-1}k(S_z^*S_z)^{-1})$.
-\end{remark}
-
-Formula~\eqref{eq:brown-hessian-density} uses the positive minimizer, the inverse of $\mathcal T_b$, and two linear systems with the positive definite coefficient operator $\mathfrak H$ on selfadjoint matrices.
+Formula~\eqref{eq:brown-hessian-density} uses the minimizer $p_\varepsilon(z)\in\mathcal D_\eta$, the inverse of $\mathcal S_{p_\varepsilon(z)}$, and two linear systems with the positive definite coefficient operator $\widetilde{\mathfrak H}_\varepsilon(z)$ on pairs of selfadjoint matrices.
+As $\varepsilon\downarrow0$ at a resolvent point $z\notin\spec(T)$, the unregularized Hessian $D_{(c_1,c_2)}^2\mathcal W_z$ degenerates along the $m^2$-dimensional tangent space of the minimizer submanifold $\mathcal M_{\min}(S_z)$.
 It provides another way to compute the same derivatives as the hermitized Dyson equation.
 To make the comparison explicit, set
 \[
@@ -625,7 +506,7 @@ The covariance map $\Theta$ of the hermitization does not satisfy the strictly p
        =\begin{pmatrix}0&0\\0&\eta^*(P)\end{pmatrix}.
 \]
 Here invertibility at positive $\varepsilon$ follows from the weighted estimate in Section~\ref{sec:dyson}.
-At a critical point of $\mathcal V$, the geometric bounds on $\Psi_Y^k(1_m)$ and $(\Psi_Y^*)^k(1_m)$ used in Section~\ref{sec:main-proof} instead produce an explicit bounded inverse of $S$ on the full Fock space without inverting the real-parameter Dyson linearization.
+At a critical point of $\mathcal W_z$, Lemma~\ref{lem:fock-invertibility} instead produces an explicit bounded inverse of $S_z$ on the full Fock space without inverting the real-parameter Dyson linearization.
 \end{remark}
 
 \begin{remark}[Free circular addition and uniform density bounds]
@@ -656,7 +537,7 @@ The density of the spectral measure of $T$ is $q(X^{-1}(x))/(\pi\sigma)$, as sta
 This is a spectral density on the real line, rather than a planar Brown density; the planar densities in Proposition~\ref{prop:brown-radial-details} apply under their respective hypotheses.
 
 For a scalar circular variable of variance $v>0$, put $\eta(b)=vb$ and $\rho=0$.
-In \eqref{eq:brown-radial-envelope} (or \eqref{eq:scalar-elliptic-infimum} at $\gamma=0$), setting $r=c_1c_2>v$ (equivalently $r=v+b^{-1}>v$) gives
+In \eqref{eq:brown-radial-envelope} (or \eqref{eq:scalar-elliptic-infimum} at $\gamma=0$), setting $r=c_1c_2>v$ gives
 \[
  f(s)=\frac12\inf_{r>v}\{\log r-1+s/r\}
  =\begin{cases}
@@ -670,13 +551,25 @@ If instead $T=\operatorname{diag}(c,0)$ with $c$ standard circular, the normaliz
 It gives half the circular law and half an atom at zero, illustrating the possibility allowed by \eqref{eq:brown-radial-density}.
 More generally, invariant block decompositions give weighted sums of the Brown measures of the diagonal blocks; in a $\mathrm{II}_1$-factor this is \cite[Proposition~6.5]{HS09}, with the weights given by the traces of the block projections.
 
-Finally, for the scalar deterministic pencil $T=\lambda$,
+Finally, for the scalar deterministic pencil $T=\lambda$, we have $\mathcal D_0=(0,\infty)^2$ and
 \[
- F_\varepsilon(z,b)=-\log b-1+(|\lambda-z|^2+\varepsilon^2)b,
- \qquad b_\varepsilon=(|\lambda-z|^2+\varepsilon^2)^{-1}.
+ \widetilde{\mathcal G}_\varepsilon(z;c_1,c_2)
+   =\log c_1+\log c_2-1+\frac{|\lambda-z|^2}{c_1c_2}
+    +\frac{\varepsilon^2}{2}\bigl(c_1^{-2}+c_2^{-2}\bigr),
+ \qquad p_\varepsilon(z)=(R,R),
 \]
-Its Hessian is $b_\varepsilon^{-2}$ and its mixed derivatives are $h_x=2(x-\operatorname{Re}\lambda)$, $h_y=2(y-\operatorname{Im}\lambda)$.
-Substitution into \eqref{eq:brown-hessian-density} yields
+where $R:=\sqrt{|\lambda-z|^2+\varepsilon^2}$.
+At $(R,R)$, the Euclidean Hessian and mixed derivatives are
+\[
+ \widetilde{\mathfrak H}_\varepsilon(z)
+   =R^{-4}\begin{pmatrix}|\lambda-z|^2+2\varepsilon^2&|\lambda-z|^2\\|\lambda-z|^2&|\lambda-z|^2+2\varepsilon^2\end{pmatrix},
+ \qquad
+ \tilde h_x=-\frac{2(x-\operatorname{Re}\lambda)}{R^3}\binom{1}{1},
+ \qquad
+ \tilde h_y=-\frac{2(y-\operatorname{Im}\lambda)}{R^3}\binom{1}{1},
+\]
+with $\widetilde{\mathfrak H}_\varepsilon(z)\binom{1}{1}=2R^{-2}\binom{1}{1}$ (and eigenvalue $2\varepsilon^2R^{-4}\downarrow0$ along the tangent direction $\binom{1}{-1}$ to the hyperbola $c_1c_2=|\lambda-z|^2$).
+Since $2\langle1,\mathcal S_{R,R}^{-1}(1)\rangle_{\R}+2\langle i,\mathcal S_{R,R}^{-1}(i)\rangle_{\R}=4R^{-2}$ and $\langle\tilde h_x,\widetilde{\mathfrak H}_\varepsilon(z)^{-1}\tilde h_x\rangle+\langle\tilde h_y,\widetilde{\mathfrak H}_\varepsilon(z)^{-1}\tilde h_y\rangle=4|\lambda-z|^2R^{-4}$, substitution into \eqref{eq:brown-hessian-density} yields
 \[
  \beta_\varepsilon(z)=
  \frac{\varepsilon^2}{\pi(|\lambda-z|^2+\varepsilon^2)^2}.

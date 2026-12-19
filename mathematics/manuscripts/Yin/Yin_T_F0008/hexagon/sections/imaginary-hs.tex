@@ -5,7 +5,7 @@ We first deduce from the symmetric regularized minimum \eqref{eq:symmetric-regul
 In Subsection~\ref{subsec:hs-domain} we specialize Theorem~\ref{thm:main} to selfadjoint coefficients $a_j=a_j^*$ ($0\le j\le n$) to deduce Lemma~\ref{lem:hs-coordinates}, Proposition~\ref{prop:hs-formula} and Proposition~\ref{prop:hs-comparison}; Subsection~\ref{subsec:chiral-symmetry} then drops selfadjointness and derives Theorem~\ref{thm:single-matrix}.
 The selfadjoint coefficient representation recorded after Lemma~\ref{lem:imaginary-minimum} is used in Lemma~\ref{lem:hs-global}.
 
-% Provenance: Yin_C_F0532_v2 (Part 1, independently reviewed in Yin_R_F0536_v2) and Yin_C_F0120.
+% Provenance: Yin_C_F0532_v3 (Part 1, independently reviewed in Yin_R_F0536_v3) and Yin_C_F0120.
 \subsection{A positive-cone minimum}
 Let $a_1,\ldots,a_n\in M_m(\C)$ be arbitrary complex matrices, and put $T_0:=\sum_{j=1}^n a_j\otimes s_j$, $\eta(x):=\sum_{j=1}^n a_jxa_j^*$ and $\eta^*(x):=\sum_{j=1}^n a_j^*xa_j$.
 For $D_1,D_2>0$ and $b_1,b_2>0$, define
@@ -155,28 +155,11 @@ Writing $b_1=t_1c_1$ and $b_2=t_2c_2$ with $\det c_1=\det c_2=1$, $t_1,t_2>0$ an
    =\inf_{\substack{c_1,c_2>0\\\det c_1=\det c_2=1}}
      \sum_{j=1}^n\bigl\|c_1^{1/2}a_jc_2^{1/2}\bigr\|_{\rm HS}^2.
 \end{equation}
-When $a_j=a_j^*$ ($1\le j\le n$), letting $D=\varepsilon1_m\downarrow0$ in Proposition~\ref{prop:imaginary-drift} with $J_0(b):=-\log\det b+\tfrac12\Tr_m(b\eta(b))$ likewise gives the diagonal single-matrix formulas
-\begin{equation}\label{eq:imaginary-zero}
- \Delta(T)=\exp\left(\frac{\inf_{b>0}J_0(b)-m}{m}\right),
- \qquad
- \Cap(\eta)=\exp\left(2\inf_{b>0}J_0(b)-m\right),
-\end{equation}
-and scaling $b=tc$ with $\det c=1$ yields
-\begin{equation}\label{eq:imaginary-homogeneous-capacity}
- \Cap(\eta)=\inf_{b>0}
-   \frac{\bigl(\Tr_m(b\eta(b))/m\bigr)^m}{(\det b)^2}.
-\end{equation}
-No attainment is asserted in \eqref{eq:two-sided-imaginary-zero}--\eqref{eq:imaginary-homogeneous-capacity}.
+No attainment is asserted in \eqref{eq:two-sided-imaginary-zero}--\eqref{eq:two-sided-homogeneous-capacity}.
 
 \begin{remark}[Capacity and operator scaling]\label{rem:capacity-congruence}
 The second identity in \eqref{eq:two-sided-homogeneous-capacity} expresses capacity for arbitrary complex coefficients as the infimum of the Hilbert--Schmidt energy $\sum_{j=1}^n\|c_1^{1/2}a_jc_2^{1/2}\|_{\rm HS}^2$ over independent left and right determinant-one scalings, matching the capacity and norm minimizations in operator scaling \cite{AZGL+18}.
-For selfadjoint coefficients, \eqref{eq:imaginary-homogeneous-capacity} shows that the same value is already attained on the diagonal $c_1=c_2=c$:
-\[
- m\Cap(\eta)^{1/m}
- =\inf_{\substack{c>0\\\det c=1}}
-       \sum_{j=1}^n\|c^{1/2}a_jc^{1/2}\|_{\rm HS}^2.
-\]
-Here selfadjointness permits the same positive factor on both sides.
+When the coefficients are selfadjoint, symmetry $\mathcal J_{0,0}(b_2,b_1)=\mathcal J_{0,0}(b_1,b_2)$ permits taking the same positive factor $c_1=c_2$ on both sides.
 \end{remark}
 
 \subsection{A formula over \texorpdfstring{$\mathcal B_\eta$}{B\_eta}}\label{subsec:hs-domain}
@@ -197,7 +180,7 @@ The attribution to \cite{Spe26} concerns the candidate expression; the argument 
 
 To compare the expressions in \eqref{eq:single-determinant} and \eqref{eq:hs-determinant}, we first parameterize $\mathcal B_\eta$ by positive definite matrices.
 
-% Provenance: Yin_C_F0532_v2 (Part 2, independently reviewed in Yin_R_F0536_v2) and Yin_C_F0164.
+% Provenance: Yin_C_F0532_v3 (Part 2, independently reviewed in Yin_R_F0536_v3) and Yin_C_F0164.
 \begin{lemma}[A parametrization of $\mathcal B_\eta$]
 \label{lem:hs-coordinates}
 For $b>0$, put $H_b:=1_m+\eta(b)$ and
@@ -369,27 +352,32 @@ For general selfadjoint coefficient matrices, Proposition~\ref{prop:hs-compariso
 Finally, applying Proposition~\ref{prop:hs-comparison} to the $2m\times2m$ selfadjoint hermitization $\mathscr H=\left(\begin{smallmatrix}0&S\\S^*&0\end{smallmatrix}\right)$ at block-diagonal matrices $\operatorname{diag}(b_1,b_2)$ bounds $\mathcal W_S(\Phi(b_1,b_2))$ above by the average of the objectives $\mathcal V_{S^*}(b_1)$ and $\mathcal V_S(b_2)$.
 Combining this bound with the regularized minimum \eqref{eq:symmetric-regularized-minimum} now yields Theorem~\ref{thm:single-matrix}.
 
-% Provenance: Yin_C_F0531_v4 (Part 4.2) and Yin_C_F0127_v4, independently reviewed in Yin_R_F0535_v4 and Yin_R_F0392_v3.
+% Provenance: Yin_C_F0531_v5 (Part 4.2) and Yin_C_F0127_v4, independently reviewed in Yin_R_F0535_v5 and Yin_R_F0392_v3.
 \subsection{Proof of \texorpdfstring{Theorem~\ref{thm:single-matrix}}{the formula over one positive definite matrix}}\label{subsec:chiral-symmetry}
 We now drop the selfadjointness assumption and prove Theorem~\ref{thm:single-matrix} for arbitrary complex coefficient matrices $a_0,a_1,\ldots,a_n\in M_m(\C)$.
 Real-linear invertibility of $\mathcal T_b$ for every $b>0$ has already been established in \eqref{eq:quadratic-lower-bound}--\eqref{eq:inner-maximum}.
 
-Fix $\varepsilon>0$ and retain the expected resolvent $\mathscr R_\varepsilon=\left(\begin{smallmatrix}iQ_1&Y_\varepsilon\\Y_\varepsilon^*&iQ_2\end{smallmatrix}\right)$ and Dyson equation \eqref{eq:symmetric-dyson-inverse} from Section~\ref{sec:main-proof}, where
+Fix $\varepsilon>0$ and retain the expected resolvent $\mathscr R_\varepsilon=\left(\begin{smallmatrix}iQ_1&Y_\varepsilon\\Y_\varepsilon^*&iQ_2\end{smallmatrix}\right)$, Dyson equation \eqref{eq:symmetric-dyson-inverse}, and matrices $P_1,P_2,\widetilde Y$ from Section~\ref{sec:main-proof}, where
 \begin{equation}\label{eq:regularized-optimizer}
  b_{1,\varepsilon}=E_m\bigl((SS^*+\varepsilon^2 1_m)^{-1}\bigr)>0,\quad
  b_{2,\varepsilon}=E_m\bigl((S^*S+\varepsilon^2 1_m)^{-1}\bigr)>0,\quad
  Y_\varepsilon=E_m\bigl((SS^*+\varepsilon^2 1_m)^{-1}S\bigr),
 \end{equation}
-$Q_1=\varepsilon b_{1,\varepsilon}$, $Q_2=\varepsilon b_{2,\varepsilon}$, $B_1=\varepsilon H_{b_{2,\varepsilon}}$ (with $H_{b_{2,\varepsilon}}=1_m+\eta(b_{2,\varepsilon})$) and $D=a_0-\rho(Y_\varepsilon^*)$.
+$Q_1=\varepsilon b_{1,\varepsilon}$, $Q_2=\varepsilon b_{2,\varepsilon}$, $B_1=\varepsilon(1_m+\eta(b_{2,\varepsilon}))$, $B_2=\varepsilon(1_m+\eta^*(b_{1,\varepsilon}))$ and $D=a_0-\rho(Y_\varepsilon^*)$.
 Write $\mathcal V_S(b)$ and $Z_b(S):=\mathcal T_{b,S}^{-1}(a_0)$ when indicating the dependence on $S$.
-From $D=B_1Y_\varepsilon Q_2^{-1}=H_{b_{2,\varepsilon}}Y_\varepsilon b_{2,\varepsilon}^{-1}$ we obtain $H_{b_{2,\varepsilon}}Y_\varepsilon b_{2,\varepsilon}^{-1}+\rho(Y_\varepsilon^*)=a_0$, so $Y_\varepsilon=Z_{b_{2,\varepsilon}}(S)$.
-Substituting $D^*=b_{2,\varepsilon}^{-1}Y_\varepsilon^*H_{b_{2,\varepsilon}}$ into the $(1,1)$-block $Q_1B_1+Y_\varepsilon D^*=1_m$ gives $(\varepsilon^2 b_{1,\varepsilon}+Y_\varepsilon b_{2,\varepsilon}^{-1}Y_\varepsilon^*)H_{b_{2,\varepsilon}}=1_m$.
-Hence the Schur complement of $i\varepsilon b_{2,\varepsilon}$ in $\mathscr R_\varepsilon$ is $i\varepsilon^{-1}(\varepsilon^2 b_{1,\varepsilon}+Y_\varepsilon b_{2,\varepsilon}^{-1}Y_\varepsilon^*)=i\varepsilon^{-1}H_{b_{2,\varepsilon}}^{-1}$, giving $-\log|\det\mathscr R_\varepsilon|=\log\det H_{b_{2,\varepsilon}}-\log\det b_{2,\varepsilon}$.
-Tracing $Q_1B_1+Y_\varepsilon D^*=1_m$ yields $\varepsilon^2\Tr_m b_{1,\varepsilon}+\Tr_m(Q_1\eta(Q_2))+\Tr_m(Y_\varepsilon^*H_{b_{2,\varepsilon}}Y_\varepsilon b_{2,\varepsilon}^{-1})=m$; combining this with $\operatorname{Re}\Tr_m(a_0^*Y_\varepsilon)=\Tr_m(Y_\varepsilon^*H_{b_{2,\varepsilon}}Y_\varepsilon b_{2,\varepsilon}^{-1})+\operatorname{Re}\Tr_m(Y_\varepsilon^*\rho(Y_\varepsilon^*))$ and $\Tr_m b_{1,\varepsilon}=m\varphi_m((SS^*+\varepsilon^2 1_m)^{-1})=m\varphi_m((S^*S+\varepsilon^2 1_m)^{-1})=\Tr_m b_{2,\varepsilon}$ in \eqref{eq:regularized-primitive} gives
+By \eqref{eq:symmetric-p-unitarity}, $P_1(1_m+\widetilde Y\widetilde Y^*)P_1=1_m$ and $P_2(1_m+\widetilde Y^*\widetilde Y)P_2=1_m$, so $\det(1_m+\widetilde Y\widetilde Y^*)=\det(1_m+\widetilde Y^*\widetilde Y)$ forces $(\det P_1)^2=(\det P_2)^2$, that is, $\det(Q_1B_1)=\det(Q_2B_2)$ and hence
 \[
- 2m\log\Delta_\varepsilon(S)=\mathcal V_S(b_{2,\varepsilon})+\varepsilon^2\Tr_m b_{2,\varepsilon},
- \qquad
- 2m\log\Delta_\varepsilon(S)=\mathcal V_{S^*}(b_{1,\varepsilon})+\varepsilon^2\Tr_m b_{1,\varepsilon}.
+ \log\det\bigl(1_m+\eta(b_{2,\varepsilon})\bigr)-\log\det b_{2,\varepsilon}
+   =\log\det\bigl(1_m+\eta^*(b_{1,\varepsilon})\bigr)-\log\det b_{1,\varepsilon}
+   =\log\det c_{1,\varepsilon}+\log\det c_{2,\varepsilon},
+\]
+where the last equality follows from \eqref{eq:symmetric-det-match}.
+Moreover, $B_1Y_\varepsilon Q_2^{-1}=D=Q_1^{-1}Y_\varepsilon B_2$ yields $Y_\varepsilon=Z_{b_{2,\varepsilon}}(S)$ and $Y_\varepsilon^*=Z_{b_{1,\varepsilon}}(S^*)$, while traciality gives $\Tr_m b_{1,\varepsilon}=m\varphi_m((SS^*+\varepsilon^2 1_m)^{-1})=m\varphi_m((S^*S+\varepsilon^2 1_m)^{-1})=\Tr_m b_{2,\varepsilon}$.
+Comparing term by term with $\mathcal G_\varepsilon(b_{1,\varepsilon},b_{2,\varepsilon})=2m\log\Delta_\varepsilon(S)$ in \eqref{eq:symmetric-regularized-minimum} gives
+\[
+ 2m\log\Delta_\varepsilon(S)
+   =\mathcal V_S(b_{2,\varepsilon})+\varepsilon^2\Tr_m b_{2,\varepsilon}
+   =\mathcal V_{S^*}(b_{1,\varepsilon})+\varepsilon^2\Tr_m b_{1,\varepsilon}.
 \]
 
 Now apply Proposition~\ref{prop:hs-comparison} to the $2m\times2m$ selfadjoint pencil $\mathscr H$ at any block-diagonal matrix $B:=\operatorname{diag}(b_1,b_2)>0$.
@@ -426,17 +414,9 @@ Hence $U\in U(m)$, $P=0$, $Y=H^{-1/2}Ub^{1/2}$ is invertible, and
  b=Y^*(1_m+\eta(b))Y,\qquad
  a_0=Y^{-*}+\rho(Y^*).
 \end{equation}
-With $x_j:=a_jY^*$ and $\Psi_Y(x):=\sum_{j=1}^n x_jxx_j^*$, \eqref{eq:boundary-identities} gives $a_0Y^*=1_m+\sum_j x_j^2$ and $\Psi_Y(H)=\eta(b)=H-1_m\le(1-\delta)H$, whence $0\le\Psi_Y^k(1_m)\le\Psi_Y^k(H)\le(1-\delta)^kH$ and $\sum_{k=0}^\infty\Psi_Y^k(1_m)=H$.
-Using the Fock realization $\pi_m$ and \eqref{eq:fock-factorization}--\eqref{eq:fock-inverse} from Section~\ref{sec:main-proof} (with $\theta:=1-\delta<1$), $S$ is boundedly invertible in $M_m(\M)$ with $Y=E_m((S^*)^{-1})$ and $\pi_m((S^*)^{-1})(v\otimes\Omega)=\sum_{k=0}^\infty(-1)^k(A_{\rm ann}^*)^k(Yv\otimes\Omega)$.
-Pairwise orthogonality of the tensor levels and \eqref{eq:fock-powers} then give
-\[
- \langle u,E_m((S^*S)^{-1})v\rangle
-   =\sum_{k=0}^\infty\langle Yu\otimes\Omega,A_{\rm ann}^k(A_{\rm ann}^*)^k(Yv\otimes\Omega)\rangle
-   =\Bigl\langle u,Y^*\Bigl(\sum_{k=0}^\infty\Psi_Y^k(1_m)\Bigr)Yv\Bigr\rangle
-   =\langle u,Y^*HYv\rangle
-   =\langle u,bv\rangle,
-\]
-so every critical point of $\mathcal V_S$ forces bounded invertibility of $S$ and uniquely satisfies $b=E_m((S^*S)^{-1})$ and $Z_b=E_m((S^*)^{-1})$.
+Put $g:=Y^*\in GL_m(\C)$ and $\Psi_g(x):=g\eta(x)g^*$.
+Then \eqref{eq:boundary-identities} reads $a_0=g^{-1}+\rho(g)$ and $b-\Psi_g(b)=gg^*>0$, so the spectral-radius criterion of Section~\ref{subsec:gap-tools} gives $r(\Psi_g)<1$ and $b=(\id-\Psi_g)^{-1}(gg^*)$.
+Lemma~\ref{lem:fock-invertibility} therefore proves that $S$ is boundedly invertible in $M_m(\M)$, $Z_b=Y=g^*=E_m((S^*)^{-1})$, and $b=E_m((S^*S)^{-1})$.
 Conversely, when $S$ is boundedly invertible, $b_{2,\varepsilon}\rightarrow b_*=E_m((S^*S)^{-1})>0$ and $\varepsilon^2\Tr_m b_{2,\varepsilon}\rightarrow0$ in \eqref{eq:scaled-minimum} show that $b_*$ attains $\inf_{b>0}\mathcal V_S(b)$ with $Z_{b_*}=E_m((S^*)^{-1})$.
 
 Finally, for any $\theta\in\R$, replacing $S$ by $e^{i\theta}S$ preserves $\eta(b)$, multiplies $\rho$ by $e^{2i\theta}$, and sends $Z_b(S)$ to $e^{i\theta}Z_b(S)$ by uniqueness of $\mathcal T_b^{-1}$, giving $\mathcal V_{e^{i\theta}S}(b)=\mathcal V_S(b)$ and completing the proof of Theorem~\ref{thm:single-matrix}.
