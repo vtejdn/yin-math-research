@@ -268,3 +268,22 @@ Attainment of homogeneous capacity is related to exact operator scaling \cite[Th
 For $m=1$, $a_0=0$ and $\eta(b)=b$, the homogeneous quotient $\eta(b)/b$ is identically one, whereas $(1+\eta(b))/b=1+1/b$ reaches its infimum only as $b\rightarrow\infty$.
 The corresponding standard semicircular element is not invertible.
 \end{remark}
+
+% Provenance: Yin_C_F0532_v2 (Parts 3.2--3.3), independently reviewed in Yin_R_F0536_v2.
+\begin{remark}[Closed-form reductions for \texorpdfstring{$\rho=0$}{rho=0} and \texorpdfstring{$m=1$}{m=1}]\label{rem:closed-form-reductions}
+In two natural regimes the real-linear equation $\mathcal S_{c_1,c_2}(Y)=a_0$ in Theorem~\ref{thm:main} solves explicitly without inverting a linear operator on $M_m(\C)$.
+First, when $\rho=0$ (for example, $S=a_0+\sum_{k=1}^r d_k\otimes c_k$ with free standard circular elements $c_1,\ldots,c_r$ and an arbitrary constant matrix $a_0\in M_m(\C)$), one has $\mathcal S_{c_1,c_2}(Y)=c_1Yc_2$, hence $h_{c_1,c_2}=c_1^{-1}a_0c_2^{-1}$, and
+\begin{equation}\label{eq:symmetric-rho-zero}
+ \mathcal W_S(c_1,c_2)
+   =\log\det c_1+\log\det c_2-m+\Tr_m\bigl(a_0^*c_1^{-1}a_0c_2^{-1}\bigr),
+ \qquad (c_1,c_2)\in\mathcal D_\eta,
+\end{equation}
+giving a closed-form geodesically convex infimum over $\mathcal D_\eta$ (and over $\{b_1,b_2>0\}$ via $(c_1,c_2)=\Phi(b_1,b_2)$) using only ordinary matrix operations.
+Second, when $m=1$, put $v:=\sum_{j=1}^n|a_j|^2\ge0$ and $\gamma:=\sum_{j=1}^n a_j^2\in\C$ (so $|\gamma|\le v$).
+Then $\mathcal D_\eta=\{(c_1,c_2)\in(0,\infty)^2:c_1c_2>v\}$, and for $r:=c_1c_2>v$ (so $r^2-|\gamma|^2>0$) the equation $rY+\gamma\overline Y=a_0$ has the explicit solution $h_{c_1,c_2}=(ra_0-\gamma\overline{a_0})/(r^2-|\gamma|^2)$, reducing Theorem~\ref{thm:main} to
+\begin{equation}\label{eq:scalar-elliptic-infimum}
+ \log\Delta(S)=\inf_{r>v}\left\{-\frac12+\frac12\log r
+   +\frac{r|a_0|^2-\operatorname{Re}(\overline\gamma\,a_0^2)}{2(r^2-|\gamma|^2)}\right\}.
+\end{equation}
+Here $S$ is boundedly invertible in $\M$ if and only if \eqref{eq:scalar-elliptic-infimum} is attained at a point $r_*>v$, in which case $r_*=|E_1((S^*)^{-1})|^{-2}$ is unique and the connected $1$-dimensional submanifold of minimizers is the hyperbola $\mathcal M_{\min}(S)=\{(c_1,c_2)\in(0,\infty)^2:c_1c_2=r_*\}$.
+\end{remark}

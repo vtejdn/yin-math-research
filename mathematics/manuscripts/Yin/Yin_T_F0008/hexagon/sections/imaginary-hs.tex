@@ -1,139 +1,186 @@
-\section{Imaginary constant terms, the formula over \texorpdfstring{$\mathcal B_\eta$}{B\_eta} and the proof of \texorpdfstring{Theorem~\ref{thm:single-matrix}}{the formula over one positive definite matrix}}
+\section{Positive-cone minimums, the formula over \texorpdfstring{$\mathcal B_\eta$}{B\_eta} and the proof of \texorpdfstring{Theorem~\ref{thm:single-matrix}}{the formula over one positive definite matrix}}
 \label{sec:imaginary-hs}
 
-In the first two subsections we assume $a_j=a_j^*$ for $1\le j\le n$ unless stated otherwise.
-We write
-\[
- T:=\sum_j a_j\otimes s_j=T^*,\qquad
- \eta(x)=\sum_j a_jxa_j,\qquad S=a_0+T.
-\]
-For the formula for $S=a_0+T$, we also assume $a_0=a_0^*$.
-The same positive-cone minimization will give a formula for $T-iD$, with $D>0$, and the discussion after Lemma~\ref{lem:imaginary-minimum} supplies the selfadjoint coefficient representation used in the proof of Lemma~\ref{lem:hs-global}.
+We first deduce from the symmetric regularized minimum \eqref{eq:symmetric-regularized-minimum} a two-variable positive-cone minimum for arbitrary complex centered pencils $T_0:=\sum_{j=1}^n a_j\otimes s_j$ with independent left and right positive definite regularizers $D_1,D_2>0$, recover the two-sided operator-scaling capacity identity, and specialize along the diagonal to $T-iD$ for selfadjoint coefficients.
+In Subsection~\ref{subsec:hs-domain} we specialize Theorem~\ref{thm:main} to selfadjoint coefficients $a_j=a_j^*$ ($0\le j\le n$) to deduce Lemma~\ref{lem:hs-coordinates}, Proposition~\ref{prop:hs-formula} and Proposition~\ref{prop:hs-comparison}; Subsection~\ref{subsec:chiral-symmetry} then drops selfadjointness and derives Theorem~\ref{thm:single-matrix}.
+The selfadjoint coefficient representation recorded after Lemma~\ref{lem:imaginary-minimum} is used in Lemma~\ref{lem:hs-global}.
 
+% Provenance: Yin_C_F0532_v2 (Part 1, independently reviewed in Yin_R_F0536_v2) and Yin_C_F0120.
 \subsection{A positive-cone minimum}
-For $D>0$ and $b>0$, define
+Let $a_1,\ldots,a_n\in M_m(\C)$ be arbitrary complex matrices, and put $T_0:=\sum_{j=1}^n a_j\otimes s_j$, $\eta(x):=\sum_{j=1}^n a_jxa_j^*$ and $\eta^*(x):=\sum_{j=1}^n a_j^*xa_j$.
+For $D_1,D_2>0$ and $b_1,b_2>0$, define
+\begin{equation}\label{eq:two-sided-imaginary-action}
+ \mathcal J_{D_1,D_2}(b_1,b_2)
+   :=-\log\det b_1-\log\det b_2+\Tr_m(D_1b_1+D_2b_2)+\Tr_m\bigl(b_1\eta(b_2)\bigr).
+\end{equation}
+When $a_j=a_j^*$ ($1\le j\le n$) and $D_1=D_2=D>0$, restricting to the diagonal $b_1=b_2=b$ gives twice the single-matrix functional
 \begin{equation}\label{eq:imaginary-action}
- J_D(b):=-\log\det b+\Tr_m(Db)+\tfrac12\Tr_m(b\eta(b)).
+ J_D(b):=\tfrac12\mathcal J_{D,D}(b,b)
+        =-\log\det b+\Tr_m(Db)+\tfrac12\Tr_m(b\eta(b)).
 \end{equation}
 All traces here are unnormalized.
 
 \begin{lemma}\label{lem:imaginary-minimum}
-The function $J_D$ has a unique minimizer on the positive definite cone.
-This minimizer is its only critical point and satisfies
+For arbitrary complex matrices $a_1,\ldots,a_n\in M_m(\C)$ and every $D_1,D_2>0$, the function $\mathcal J_{D_1,D_2}$ is strictly geodesically convex on $\{b_1,b_2>0\}$ and has a unique critical point, which is also its unique global minimizer.
+This minimizer is the unique positive definite solution $(b_1^*,b_2^*)$ of
+\begin{equation}\label{eq:two-sided-imaginary-critical}
+ b_1^{-1}=D_1+\eta(b_2),\qquad b_2^{-1}=D_2+\eta^*(b_1),
+\end{equation}
+is given explicitly by
+\[
+ b_1^*=E_m\bigl((T_0D_2^{-1}T_0^*+D_1)^{-1}\bigr),\qquad
+ b_2^*=E_m\bigl((T_0^*D_1^{-1}T_0+D_2)^{-1}\bigr),
+\]
+and satisfies
+\begin{equation}\label{eq:two-sided-imaginary-value}
+ \begin{aligned}
+ \min_{b_1,b_2>0}\bigl(\mathcal J_{D_1,D_2}(b_1,b_2)-2m\bigr)
+   &=\log\det D_1+m\varphi_m\log\bigl(T_0^*D_1^{-1}T_0+D_2\bigr)\\
+   &=\log\det D_2+m\varphi_m\log\bigl(T_0D_2^{-1}T_0^*+D_1\bigr).
+ \end{aligned}
+\end{equation}
+In particular, when $a_j=a_j^*$ for $1\le j\le n$ and $D>0$, the function $J_D$ in \eqref{eq:imaginary-action} is strictly geodesically convex on $\{b>0\}$ and has the unique critical point and unique global minimizer $b^*=E_m((T_0D^{-1}T_0+D)^{-1})$, which is the unique positive definite solution of
 \begin{equation}\label{eq:imaginary-critical}
  b^{-1}=D+\eta(b).
 \end{equation}
 \end{lemma}
 \begin{proof}
-If $D\ge\delta1_m$, then
+Along any product geodesic $b_r(t):=b_{r,0}^{1/2}e^{tx_r}b_{r,0}^{1/2}$ ($r=1,2$, $x_r=x_r^*$), choose orthonormal bases diagonalizing $x_1$ and $x_2$ with eigenvalues $x_{1,k}$ and $x_{2,l}$, and set $d_r:=b_{r,0}^{1/2}D_rb_{r,0}^{1/2}>0$ and $\tilde a_j:=b_{1,0}^{1/2}a_jb_{2,0}^{1/2}$.
+Then $-\log\det b_1(t)-\log\det b_2(t)$ is affine in $t$,
 \[
- J_D(b)\ge\sum_{k=1}^m(-\log\lambda_k+\delta\lambda_k),
+ \Tr_m\bigl(D_1b_1(t)+D_2b_2(t)\bigr)
+   =\sum_{k=1}^m(d_1)_{kk}e^{tx_{1,k}}+\sum_{l=1}^m(d_2)_{ll}e^{tx_{2,l}}
 \]
-where $\lambda_k>0$ are the eigenvalues of $b$.
-Indeed, $\Tr_m(ba_jba_j)=\Tr_m((b^{1/2}a_jb^{1/2})^2)\ge0$.
-Each scalar summand is bounded below and tends to infinity at both ends of $(0,\infty)$.
-Every sublevel set is therefore contained in a compact subset of the positive definite cone, and a minimum exists.
+is strictly convex whenever $(x_1,x_2)\ne(0,0)$, and
+\[
+ \Tr_m\bigl(b_1(t)\eta(b_2(t))\bigr)
+   =\sum_{j=1}^n\sum_{k,l=1}^m|(\tilde a_j)_{kl}|^2e^{t(x_{1,k}+x_{2,l})}
+\]
+is convex in $t$.
+Thus $\mathcal J_{D_1,D_2}$ is strictly geodesically convex on $\{b_1,b_2>0\}$.
+Its first variation in selfadjoint directions $(\delta b_1,\delta b_2)$ is
+\[
+ D\mathcal J_{D_1,D_2}(b_1,b_2)[\delta b_1,\delta b_2]
+   =\Tr_m\bigl((-b_1^{-1}+D_1+\eta(b_2))\delta b_1\bigr)
+    +\Tr_m\bigl((-b_2^{-1}+D_2+\eta^*(b_1))\delta b_2\bigr),
+\]
+so \eqref{eq:two-sided-imaginary-critical} is the critical-point equation, and any critical point is the unique global minimizer.
 
-To see uniqueness, join two positive matrices by $b(t):=b_0^{1/2}e^{tx}b_0^{1/2}$, where $x=x^*$.
-In a basis diagonalizing $x$, write its eigenvalues as $x_k$, and set $d:=b_0^{1/2}Db_0^{1/2}>0$, $c_j:=b_0^{1/2}a_jb_0^{1/2}=c_j^*$.
-Then
+Consider first $D_1=D_2=1_m$.
+Apply \eqref{eq:symmetric-regularized-minimum} at $\varepsilon=1$ to the centered pencil $T_0$ (where $a_0=0$ implies $Z_{b_1,b_2}=0$ identically):
 \[
- \Tr_m(Db(t))=\sum_k d_{kk}e^{tx_k},\qquad
- \Tr_m(b(t)a_jb(t)a_j)=\sum_{k,l}|(c_j)_{kl}|^2e^{t(x_k+x_l)}.
+ 2m\log\Delta_1(T_0)=\min_{b_1,b_2>0}\mathcal G_1^{T_0}(b_1,b_2),
 \]
-The second expressions are convex in $t$, the first is strictly convex if $x\ne0$, and $-\log\det b(t)$ is affine.
-Thus $J_D$ is strictly convex along every nonconstant such path.
-Finally, symmetry of $\eta$ for the trace pairing gives
+attained uniquely at $(b_{1,1},b_{2,1})=(E_m((T_0T_0^*+1_m)^{-1}),E_m((T_0^*T_0+1_m)^{-1}))$.
+For every $b_1,b_2>0$, put $X_1:=b_1^{1/2}(1_m+\eta(b_2))b_1^{1/2}>0$ and $X_2:=b_2^{1/2}(1_m+\eta^*(b_1))b_2^{1/2}>0$.
+Using $\Tr_m(b_2\eta^*(b_1))=\Tr_m(b_1\eta(b_2))$, direct addition gives
 \[
- dJ_D(b)[x]=\Tr_m((-b^{-1}+D+\eta(b))x),\qquad x=x^*.
+ \mathcal J_{1_m,1_m}(b_1,b_2)-2m
+   =\mathcal G_1^{T_0}(b_1,b_2)
+    +\tfrac12\bigl(\Tr_m X_1-\log\det X_1-m\bigr)
+    +\tfrac12\bigl(\Tr_m X_2-\log\det X_2-m\bigr).
 \]
-This proves the critical-point equation.
-A critical point minimizes along each of these paths, which join it to every positive matrix, so it is the unique global minimizer.
+Since $t-\log t-1\ge0$ for all $t>0$ with equality only at $t=1$, both defects are nonnegative and vanish precisely when $X_1=X_2=1_m$, that is, when \eqref{eq:two-sided-imaginary-critical} holds at $D_1=D_2=1_m$.
+At $(b_{1,1},b_{2,1})$ with $(c_{1,1},c_{2,1}):=\Phi(b_{1,1},b_{2,1})$, the stationarity equations \eqref{eq:symmetric-reg-critical} at $Y=0$ and $\varepsilon=1$ read $c_{r,1}^{-1}=b_{r,1}c_{r,1}b_{r,1}$ ($r=1,2$), forcing $(b_{r,1}^{1/2}c_{r,1}b_{r,1}^{1/2})^2=1_m$ and hence $c_{r,1}=b_{r,1}^{-1}$, so $b_{1,1}^{-1}=1_m+\eta(b_{2,1})$ and $b_{2,1}^{-1}=1_m+\eta^*(b_{1,1})$.
+Thus $(b_{1,1},b_{2,1})$ solves \eqref{eq:two-sided-imaginary-critical}, makes both defects vanish, and is the unique critical point and global minimizer of $\mathcal J_{1_m,1_m}$, with minimum value $\mathcal J_{1_m,1_m}(b_{1,1},b_{2,1})-2m=2m\log\Delta_1(T_0)=m\varphi_m\log(T_0^*T_0+1_m)=m\varphi_m\log(T_0T_0^*+1_m)$.
+
+For general $D_1,D_2>0$, put $\widetilde T_0:=D_1^{-1/2}T_0D_2^{-1/2}$ (covariance $\widetilde\eta(x):=D_1^{-1/2}\eta(D_2^{-1/2}xD_2^{-1/2})D_1^{-1/2}$) and $\tilde b_r:=D_r^{1/2}b_rD_r^{1/2}$ ($r=1,2$).
+Then $\mathcal J_{1_m,1_m}^{\widetilde\eta}(\tilde b_1,\tilde b_2)=\mathcal J_{D_1,D_2}^\eta(b_1,b_2)-\log\det D_1-\log\det D_2$, transforming the unique minimizer to $(b_1^*,b_2^*)=(E_m((T_0D_2^{-1}T_0^*+D_1)^{-1}),E_m((T_0^*D_1^{-1}T_0+D_2)^{-1}))$.
+With $Q_2:=T_0^*D_1^{-1}T_0+D_2>0$, determinant multiplicativity on $\widetilde T_0^*\widetilde T_0+1_m=D_2^{-1/2}Q_2D_2^{-1/2}=(Q_2^{1/2}D_2^{-1/2})^*(Q_2^{1/2}D_2^{-1/2})$ gives $2m\log\Delta_1(\widetilde T_0)=m\varphi_m\log Q_2-\log\det D_2$, proving the first equality of \eqref{eq:two-sided-imaginary-value}; the second follows symmetrically from $\widetilde T_0\widetilde T_0^*+1_m$.
+Finally, when $a_j=a_j^*$ ($1\le j\le n$) and $D_1=D_2=D>0$, symmetry $\mathcal J_{D,D}(b_2,b_1)=\mathcal J_{D,D}(b_1,b_2)$ forces $b_1^*=b_2^*=b^*$, and restricting to the diagonal $b_1=b_2=b$ proves the assertions for $J_D$.
 \end{proof}
 
-The lemma also applies to any completely positive map that is selfadjoint for the Hilbert--Schmidt inner product.
+The selfadjoint assertion of Lemma~\ref{lem:imaginary-minimum} also applies to any completely positive map $\Psi$ that is selfadjoint for the Hilbert--Schmidt inner product.
 To verify this assertion, start with a Kraus representation $\Psi(x)=\sum_j k_jxk_j^*$ and write $k_j=u_j+iv_j$ with $u_j,v_j$ selfadjoint.
 Since $\Psi=\Psi^*$,
 \[
  \Psi(x)=\tfrac12\sum_j(k_jxk_j^*+k_j^*xk_j)
         =\sum_j(u_jxu_j+v_jxv_j).
 \]
-Thus $\Psi$ has the selfadjoint coefficient representation used in the proof.
+Thus $\Psi$ has the selfadjoint coefficient representation used in the lemma.
 Complete positivity here does not imply positive semidefiniteness with respect to the Hilbert--Schmidt inner product: for $a_1=\operatorname{diag}(1,-1)$, the map $x\mapsto a_1xa_1$ sends every selfadjoint off-diagonal matrix $x$ to $-x$.
-The path argument is needed precisely because ordinary linear convexity of $J_D$ can fail.
+The geodesic argument is needed precisely because ordinary linear convexity of $J_D$ can fail.
 
 \begin{remark}[Positive matrix equations and geodesic convexity]
 \label{rem:positive-cone-context}
-Equation~\eqref{eq:imaginary-critical} is a positive matrix equation of the form studied by Helton, Rashidi Far and Speicher \cite[Theorem 2.1]{HRFS07}; their result gives existence, uniqueness and a convergent fixed-point iteration.
-When $\eta$ is selfadjoint for the Hilbert--Schmidt inner product, Lemma~\ref{lem:imaginary-minimum} also identifies its solution as a minimizer.
+Equations~\eqref{eq:two-sided-imaginary-critical} and~\eqref{eq:imaginary-critical} are positive matrix equations of the form studied by Helton, Rashidi Far and Speicher \cite[Theorem 2.1]{HRFS07}; their result gives existence, uniqueness and a convergent fixed-point iteration.
+Lemma~\ref{lem:imaginary-minimum} identifies their solutions as the unique global minimizers of $\mathcal J_{D_1,D_2}$ and $J_D$.
 The paths used in the proof are the positive-definite geodesics in \cite[Section 2, equation (2.2)]{SH15}.
-Thus the proof establishes strict geodesic convexity of $J_D$, meaning strict convexity along each nonconstant such path.
+Thus the proof establishes strict geodesic convexity of $\mathcal J_{D_1,D_2}$ and $J_D$, meaning strict convexity along each nonconstant such path.
 \end{remark}
 
 \begin{proposition}[Imaginary constant term]\label{prop:imaginary-drift}
+Assume $a_j=a_j^*$ for $1\le j\le n$, and put $T:=\sum_{j=1}^n a_j\otimes s_j=T^*$.
 For every $D>0$,
 \begin{equation}\label{eq:imaginary-determinant}
  \Delta(T-iD)=\exp\left(\frac{\min_{b>0}J_D(b)-m}{m}\right).
 \end{equation}
-The minimizer is unique and satisfies \eqref{eq:imaginary-critical}.
+The minimizer is unique, equals $E_m((TD^{-1}T+D)^{-1})$, and satisfies \eqref{eq:imaginary-critical}.
 \end{proposition}
 \begin{proof}
-First let $D=1_m$.
-The expected resolvent $G:=E_m((i1_m-T)^{-1})$ is purely imaginary, because $T$ and $-T$ have the same matrix-valued distribution.
-Its imaginary part is strictly negative, so $G=-ib$ with $b>0$.
-The Dyson equation gives $b^{-1}=1_m+\eta(b)$, and \eqref{eq:selfadjoint-potential} gives
+Since $T=T^*$ and $D=D^*$, direct expansion gives $(T-iD)D^{-1}(T+iD)=TD^{-1}T+D$ without assuming commutation of $T$ and $D$.
+Because $(T+iD)=(T-iD)^*$ has the same Fuglede--Kadison determinant as $T-iD$, determinant multiplicativity yields
 \[
- \log\Delta(T-i1_m)
-   =-\frac1m\log\det b-\frac1{2m}\Tr_m(b\eta(b)).
+ m\varphi_m\log(TD^{-1}T+D)=2m\log\Delta(T-iD)-\log\det D.
 \]
-The trace identity $m=\Tr_m b+\Tr_m(b\eta(b))$ identifies this value with $(J_{1_m}(b)-m)/m$.
-Lemma~\ref{lem:imaginary-minimum} identifies $b$ as the unique minimizer.
-
-For general $D$, put $T':=D^{-1/2}TD^{-1/2}$ and $\eta'(x):=\sum_j(D^{-1/2}a_jD^{-1/2})x(D^{-1/2}a_jD^{-1/2})$.
-The congruence $T-iD=D^{1/2}(T'-i1_m)D^{1/2}$ and determinant multiplicativity give
+Combining this identity with the diagonal case $D_1=D_2=D$ of \eqref{eq:two-sided-imaginary-value} gives
 \[
- \log\Delta(T-iD)=\frac1m\log\det D+\log\Delta(T'-i1_m).
+ \min_{b>0}\bigl(J_D(b)-m\bigr)
+   =\tfrac12\min_{b_1,b_2>0}\bigl(\mathcal J_{D,D}(b_1,b_2)-2m\bigr)
+   =m\log\Delta(T-iD).
 \]
-The positive-cone bijection $c:=D^{1/2}bD^{1/2}$ satisfies $J_{1_m}^{\eta'}(c)=J_D^\eta(b)-\log\det D$.
-This reduces the assertion to the case already proved.
+Exponentiating proves \eqref{eq:imaginary-determinant}, and Lemma~\ref{lem:imaginary-minimum} identifies the unique minimizer.
 \end{proof}
 
-Letting $D=\varepsilon1_m$ tend to zero in Proposition~\ref{prop:imaginary-drift} gives a formula for $T$.
-Put $J_0(b):=-\log\det b+\tfrac12\Tr_m(b\eta(b))$.
-Then
+Letting $D_1=D_2=\varepsilon1_m$ tend to zero in Lemma~\ref{lem:imaginary-minimum} gives a formula for arbitrary complex centered pencils $T_0$ and recovers capacity via two-sided operator scaling.
+Put $\mathcal J_{0,0}(b_1,b_2):=-\log\det b_1-\log\det b_2+\Tr_m(b_1\eta(b_2))$.
+At $D_1=D_2=\varepsilon1_m$, \eqref{eq:two-sided-imaginary-value} reads
+\[
+ \min_{b_1,b_2>0}\bigl(\mathcal J_{0,0}(b_1,b_2)+\varepsilon\Tr_m(b_1+b_2)-2m\bigr)
+   =2m\log\Delta_\varepsilon(T_0).
+\]
+Testing each fixed $(b_1,b_2)$ and using $\log\Delta_\varepsilon(T_0)\downarrow\log\Delta(T_0)$ proves
+\begin{equation}\label{eq:two-sided-imaginary-zero}
+ \Delta(T_0)=\exp\left(\frac{\inf_{b_1,b_2>0}\mathcal J_{0,0}(b_1,b_2)-2m}{2m}\right),
+ \qquad
+ \Cap(\eta)=\exp\left(\inf_{b_1,b_2>0}\mathcal J_{0,0}(b_1,b_2)-m\right),
+\end{equation}
+where the second equality uses the zero-mean identity $2m\log\Delta(T_0)=\log\Cap(\eta)-m$ established in Subsection~\ref{subsec:chiral-symmetry} (independently of this subsection).
+Writing $b_1=t_1c_1$ and $b_2=t_2c_2$ with $\det c_1=\det c_2=1$, $t_1,t_2>0$ and $t:=(t_1t_2)^{1/2}$, minimizing $-2m\log t+t^2\Tr_m(c_1\eta(c_2))-m$ over $t>0$ gives, for arbitrary complex coefficients $a_1,\ldots,a_n\in M_m(\C)$,
+\begin{equation}\label{eq:two-sided-homogeneous-capacity}
+ \Cap(\eta)=\inf_{b_1,b_2>0}
+   \frac{\bigl(\Tr_m(b_1\eta(b_2))/m\bigr)^m}{\det b_1\,\det b_2},
+ \qquad
+ m\Cap(\eta)^{1/m}
+   =\inf_{\substack{c_1,c_2>0\\\det c_1=\det c_2=1}}
+     \sum_{j=1}^n\bigl\|c_1^{1/2}a_jc_2^{1/2}\bigr\|_{\rm HS}^2.
+\end{equation}
+When $a_j=a_j^*$ ($1\le j\le n$), letting $D=\varepsilon1_m\downarrow0$ in Proposition~\ref{prop:imaginary-drift} with $J_0(b):=-\log\det b+\tfrac12\Tr_m(b\eta(b))$ likewise gives the diagonal single-matrix formulas
 \begin{equation}\label{eq:imaginary-zero}
  \Delta(T)=\exp\left(\frac{\inf_{b>0}J_0(b)-m}{m}\right),
  \qquad
- \Cap(\eta)=\exp\left(2\inf_{b>0}J_0(b)-m\right).
+ \Cap(\eta)=\exp\left(2\inf_{b>0}J_0(b)-m\right),
 \end{equation}
-No attainment is asserted.
-Indeed, $J_{\varepsilon1_m}(b)=J_0(b)+\varepsilon\Tr_m b$, and testing each fixed $b$ shows that its infima decrease to $\inf J_0$.
-On the operator side, $\log\Delta(T-i\varepsilon1_m) =\frac12\varphi_m\log(T^2+\varepsilon^21_m)$ decreases to $\log\Delta(T)$.
-This proves the first equality.
-The second follows from the zero-mean case of Theorem~\ref{thm:single-matrix}, which recovers the capacity identity in \cite[Theorem 1.2]{MS24}.
-
-Scaling $b=tc$, with $\det c=1$, also gives
+and scaling $b=tc$ with $\det c=1$ yields
 \begin{equation}\label{eq:imaginary-homogeneous-capacity}
  \Cap(\eta)=\inf_{b>0}
    \frac{\bigl(\Tr_m(b\eta(b))/m\bigr)^m}{(\det b)^2}.
 \end{equation}
-For $\beta:=\Tr_m(c\eta(c))>0$, the minimum of $-m\log t+t^2\beta/2$ is $m/2+(m/2)\log(\beta/m)$; if $\beta=0$, its infimum is $-\infty$.
-This proves \eqref{eq:imaginary-homogeneous-capacity}.
+No attainment is asserted in \eqref{eq:two-sided-imaginary-zero}--\eqref{eq:imaginary-homogeneous-capacity}.
 
-\begin{remark}[Capacity and simultaneous congruence]\label{rem:capacity-congruence}
-For selfadjoint coefficients, \eqref{eq:imaginary-homogeneous-capacity} can be written as
+\begin{remark}[Capacity and operator scaling]\label{rem:capacity-congruence}
+The second identity in \eqref{eq:two-sided-homogeneous-capacity} expresses capacity for arbitrary complex coefficients as the infimum of the Hilbert--Schmidt energy $\sum_{j=1}^n\|c_1^{1/2}a_jc_2^{1/2}\|_{\rm HS}^2$ over independent left and right determinant-one scalings, matching the capacity and norm minimizations in operator scaling \cite{AZGL+18}.
+For selfadjoint coefficients, \eqref{eq:imaginary-homogeneous-capacity} shows that the same value is already attained on the diagonal $c_1=c_2=c$:
 \[
  m\Cap(\eta)^{1/m}
  =\inf_{\substack{c>0\\\det c=1}}
-       \sum_j\|c^{1/2}a_jc^{1/2}\|_{\rm HS}^2.
+       \sum_{j=1}^n\|c^{1/2}a_jc^{1/2}\|_{\rm HS}^2.
 \]
-This expresses capacity through an infimum over simultaneous congruences of the coefficient matrices by one positive definite matrix $c^{1/2}$ with $\det c=1$.
-It is related to the capacity and norm minimizations in operator scaling \cite{AZGL+18}, where independent left and right changes of basis are allowed.
-Here selfadjointness permits the same positive factor on both sides; the displayed identity follows directly from \eqref{eq:imaginary-homogeneous-capacity}.
+Here selfadjointness permits the same positive factor on both sides.
 \end{remark}
 
-\subsection{A formula over \texorpdfstring{$\mathcal B_\eta$}{B\_eta}}
-We now deduce Proposition~\ref{prop:hs-formula} from Theorem~\ref{thm:main} and compare its domain $\mathcal B_\eta$ and its quadratic term with those of Theorem~\ref{thm:single-matrix}.
+\subsection{A formula over \texorpdfstring{$\mathcal B_\eta$}{B\_eta}}\label{subsec:hs-domain}
+In this subsection we assume $a_j=a_j^*$ for $0\le j\le n$, write $T:=\sum_{j=1}^n a_j\otimes s_j=T^*$ and $S=a_0+T$, and deduce Proposition~\ref{prop:hs-formula} from Theorem~\ref{thm:main} while comparing its domain $\mathcal B_\eta$ and its quadratic term with those of Theorem~\ref{thm:single-matrix}.
 The domain $\mathcal B_\eta$ in \eqref{eq:hs-domain} is nonempty, since large scalar multiples of $1_m$ belong to it.
 The change of variables in Lemma~\ref{lem:hs-coordinates} matches the determinant factors, while Proposition~\ref{prop:hs-comparison} compares the quadratic terms pointwise and will be used in Subsection~\ref{subsec:chiral-symmetry} to derive Theorem~\ref{thm:single-matrix} from Theorem~\ref{thm:main}.
 
@@ -150,47 +197,32 @@ The attribution to \cite{Spe26} concerns the candidate expression; the argument 
 
 To compare the expressions in \eqref{eq:single-determinant} and \eqref{eq:hs-determinant}, we first parameterize $\mathcal B_\eta$ by positive definite matrices.
 
+% Provenance: Yin_C_F0532_v2 (Part 2, independently reviewed in Yin_R_F0536_v2) and Yin_C_F0164.
 \begin{lemma}[A parametrization of $\mathcal B_\eta$]
 \label{lem:hs-coordinates}
 For $b>0$, put $H_b:=1_m+\eta(b)$ and
 \begin{equation}\label{eq:hs-balanced-scale}
- c_b:=b^{-1/2}(b^{1/2}H_bb^{1/2})^{1/2}b^{-1/2}.
+ c_b:=b^{-1/2}(b^{1/2}H_bb^{1/2})^{1/2}b^{-1/2}=b^{-1}\#H_b.
 \end{equation}
-Then $b\mapsto c_b$ is a bijection from the positive definite cone onto $\mathcal B_\eta$, with inverse $b_c:=(\mathcal C_c-\eta)^{-1}(1_m)$.
+Then $b\mapsto c_b$ is a real-analytic diffeomorphism from the positive definite cone onto $\mathcal B_\eta$, with inverse $b_c:=(\mathcal C_c-\eta)^{-1}(1_m)$.
 Moreover,
 \begin{equation}\label{eq:hs-determinant-factor}
  c_bbc_b=1_m+\eta(b),\qquad
- 2\log\det c_b=\log\det H_b-\log\det b.
+ 2\log\det c_b=\log\det H_b-\log\det b,
 \end{equation}
+and for every $c\in\mathcal B_\eta$ the complex-linear map $\mathcal C_c+\eta$ is positive definite for $\langle\cdot,\cdot\rangle$ and invertible on $M_m(\C)$ (agreeing on selfadjoint matrices with the real-linear map $\mathcal S_{c,c}$).
 \end{lemma}
 \begin{proof}
 For $c>0$, set $\Psi:=\mathcal C_{c^{-1/2}}\eta\mathcal C_{c^{-1/2}}$.
-It is completely positive and selfadjoint for the Hilbert--Schmidt inner product.
-If $c\in\mathcal B_\eta$, congruence gives $\id-\Psi>0$.
-For a selfadjoint eigenmatrix $x$ of $\Psi$, positivity gives
-\[
- |\Tr_m(x\Psi(x))|\le\Tr_m(|x|\Psi(|x|))
-       \le\lambda_{\max}(\Psi)\Tr_m(x^2).
-\]
-The first inequality follows by expanding $x=x_+-x_-$; the diagonal and mixed traces are all nonnegative.
-Every eigenvalue has a nonzero selfadjoint eigenmatrix, since $\Psi$ preserves adjoints.
-Consequently $\|\Psi\|_{2\to2}=\lambda_{\max}(\Psi)<1$.
-Both $\id-\Psi$ and $\id+\Psi$ are therefore positive definite.
-The Neumann series for $(\id-\Psi)^{-1}$ is completely positive, and its zeroth term shows that
-\[
- b_c=c^{-1/2}(\id-\Psi)^{-1}(c^{-1})c^{-1/2}>0.
-\]
-This also proves the invertibility of $\mathcal C_c+\eta$ claimed in Proposition~\ref{prop:hs-formula}.
-
-Conversely, if $cbc-\eta(b)=1_m$ with $b>0$, then $p:=c^{1/2}bc^{1/2}$ satisfies $p-\Psi(p)=c^{-1}>0$.
-The spectral-radius criterion of Section~\ref{subsec:gap-tools} gives $r(\Psi)<1$.
-Selfadjointness gives $\id-\Psi>0$, hence $c\in\mathcal B_\eta$.
-Finally, $cbc=H_b$ has the unique positive solution \eqref{eq:hs-balanced-scale}, by uniqueness of the positive square root of $b^{1/2}H_bb^{1/2}$.
-This proves both compositions and the determinant identity.
+Because $a_j=a_j^*$, $\Psi$ is completely positive, adjoint-preserving and selfadjoint for the Hilbert--Schmidt inner product.
+Every eigenvalue of $\Psi$ has a nonzero selfadjoint eigenmatrix $x=x_+-x_-$, and positivity gives $|\langle x,\Psi(x)\rangle|\le\langle|x|,\Psi(|x|)\rangle\le\lambda_{\max}(\Psi)\|x\|_{\rm HS}^2$, so $\|\Psi\|_{2\to2}=\lambda_{\max}(\Psi)$.
+Hence $c\in\mathcal B_\eta$ if and only if $\id-\Psi>0$, if and only if $\|\Psi\|_{2\to2}<1$, that is, $(c,c)\in\mathcal D_\eta$.
+Since $\eta=\eta^*$, the real-analytic diffeomorphism $\Phi:\{b_1,b_2>0\}\rightarrow\mathcal D_\eta$ of Theorem~\ref{thm:main} commutes with the interchange of the two arguments, so it restricts to a real-analytic diffeomorphism between the diagonals $\{(b,b):b>0\}$ and $\{(c,c):c\in\mathcal B_\eta\}$, giving $b\mapsto c_b=b^{-1}\#H_b$ with inverse $c\mapsto b_c=(\mathcal C_c-\eta)^{-1}(1_m)>0$ and \eqref{eq:hs-determinant-factor} from \eqref{eq:symmetric-det-match}.
+Finally, $\|\Psi\|_{2\to2}<1$ implies $\id+\Psi>0$ on $(M_m(\C),\langle\cdot,\cdot\rangle)$, so the complex-linear map $\mathcal C_c+\eta=\mathcal C_{c^{1/2}}(\id+\Psi)\mathcal C_{c^{1/2}}$ is positive definite and invertible on $M_m(\C)$, and agrees on selfadjoint matrices with $\mathcal S_{c,c}(Y)=cYc+\eta(Y^*)$.
 \end{proof}
 
 The matrix in \eqref{eq:hs-balanced-scale} is the geometric mean $c_b=b^{-1}\#H_b$: for $A,B>0$, $A\#B$ is the unique positive solution of $XA^{-1}X=B$; see \cite[Section 2]{BJL19}.
-This identifies the explicit positive solution, while the spectral-radius argument above proves that $b\mapsto c_b$ maps the positive definite cone onto $\mathcal B_\eta$.
+This identifies the explicit positive solution, while the diagonal restriction of $\Phi$ above proves that $b\mapsto c_b$ maps the positive definite cone onto $\mathcal B_\eta$.
 
 Before comparing the quadratic terms, note that for arbitrary complex coefficient matrices $a_0,a_1,\ldots,a_n\in M_m(\C)$ and every $b>0$, the real-linear map $\mathcal T_b(Y)=(1_m+\eta(b))Yb^{-1}+\rho(Y^*)$ in \eqref{eq:inner-map} is selfadjoint for $\langle X,Y\rangle_{\R}:=\operatorname{Re}\Tr_m(X^*Y)$ (by trace cyclicity $\operatorname{Re}\Tr_m(X^*a_jY^*a_j)=\operatorname{Re}\Tr_m(Y^*a_jX^*a_j)$).
 Putting $D_j:=b^{-1/2}Y^*a_jb^{1/2}$, Cauchy--Schwarz $|\Tr_m(D_j^2)|\le\Tr_m(D_j^*D_j)=\Tr_m(Y^*a_jba_j^*Yb^{-1})$ gives

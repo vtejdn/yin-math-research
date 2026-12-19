@@ -173,7 +173,7 @@ The intrinsic description $\{(c_1,c_2)\in\mathcal D_\eta:c_1^{1/2}h_{c_1,c_2}c_2
 Notice that the three descriptions in \eqref{eq:symmetric-minimizers} trade external data for explicitness: the bilinear equation $c_1Z_*c_2=Z_*^{-*}$ and its polar form $c_1^{1/2}Z_*c_2^{1/2}\in U(m)$ exhibit the $O(2)$ and $U(m)\times U(m)$ symmetries directly in terms of $Z_*$, whereas $h_{c_1,c_2}=Z_*$ identifies the minimizers as the points $(c_1,c_2)\in\mathcal D_\eta$ at which $h_{c_1,c_2}$ equals $E_m((S^*)^{-1})$.
 
 Whenever $S$ is invertible, the minimizers in Theorem~\ref{thm:main} form the $m^2$-dimensional family $\mathcal M_{\min}(S)$.
-Passing to one positive definite variable gives a unique minimizer, which is convenient for spectral applications and for differentiation with respect to parameters.
+Passing to one positive definite variable gives a unique minimizer even without regularization, which yields a nondegenerate unregularized Hessian in Section~\ref{subsec:brown-density}.
 For each $b>0$, define
 \begin{equation}\label{eq:inner-map}
  H_b:=1_m+\eta(b),\qquad
@@ -316,7 +316,7 @@ Applying Theorems~\ref{thm:main} and~\ref{thm:single-matrix} to $T-z1_m$ therefo
  \quad\Longleftrightarrow\quad
  \text{the infimum for $T-z1_m$ is attained}.
 \]
-Theorem~\ref{thm:single-matrix} and the nonnegative quadratic term in \eqref{eq:main-action} give the following consequence.
+Theorem~\ref{thm:main} and the nonnegative quadratic term in \eqref{eq:symmetric-action} give the following consequence.
 
 % Proof input: Yin_C_F0172, Sections 1--2.
 \begin{corollary}[Capacity bound and absence of atoms]\label{cor:brown-capacity}
@@ -328,7 +328,7 @@ If $\Cap(\eta)>0$, then $\mu_T$ has no atoms.
 \end{corollary}
 The proof is given in Section~\ref{subsec:brown-atoms}, where Proposition~\ref{prop:brown-atoms} also shows that every atom of $\mu_T$ lies in $\spec(a_0)$ without a capacity assumption.
 
-When both $a_0$ and $\rho$ vanish, Theorem~\ref{thm:single-matrix} determines the radial distribution and the operator spectrum.
+When both $a_0$ and $\rho$ vanish, Theorem~\ref{thm:main} determines the radial distribution and the operator spectrum.
 This includes linear combinations of free circular elements with matrix coefficients; see Example~\ref{ex:brown-circular-coefficients}.
 Write $r(\eta)$ for the spectral radius of $\eta$, the maximum modulus of its eigenvalues.
 
@@ -366,17 +366,18 @@ At any critical point, the stationarity equations reduce to unitarity of $c_1^{1
 On the full Fock space, $Sh_{c_1,c_2}^*$ is the product of an operator built from annihilation operators and an operator built from creation operators, and this decay inverts both factors by norm-convergent series, proving bounded invertibility of $S$ and identifying $h_{c_1,c_2}$ with $Z_*=E_m((S^*)^{-1})$.
 Conversely, when $S$ is boundedly invertible, the unique regularized minimizers $(b_{1,\varepsilon},b_{2,\varepsilon})$ converge as $\varepsilon\downarrow0$ to the point $(b_{1,*},b_{2,*})\in\mathcal N_{\min}(S)$ in \eqref{eq:symmetric-canonical-minimizer}, and the three equivalent descriptions in \eqref{eq:symmetric-minimizers}--\eqref{eq:symmetric-minimizers-b} follow.
 
-Both Proposition~\ref{prop:hs-formula} and Theorem~\ref{thm:single-matrix} then drop out as short deductions from Theorem~\ref{thm:main}.
-For selfadjoint coefficients, restricting $\mathcal D_\eta$ to the diagonal $c_1=c_2=c\in\mathcal B_\eta$ (where $(b_{1,\varepsilon},b_{2,\varepsilon})$ already lies) yields Proposition~\ref{prop:hs-formula} and Lemma~\ref{lem:hs-global} in a few lines.
-Comparing $\mathcal B_\eta$ with $\{b>0\}$ through Lemma~\ref{lem:hs-coordinates} and applying the inequality of Proposition~\ref{prop:hs-comparison} to $\mathscr H$ at $\operatorname{diag}(b_{1,\varepsilon},b)$ then cancels half of the regularized minimum $2m\log\Delta_\varepsilon(S)$ in \eqref{eq:symmetric-regularized-minimum}, establishing the regularized minimum \eqref{eq:scaled-minimum}, Theorem~\ref{thm:single-matrix} and, via \eqref{eq:capacity-reduction}, the identity $\Cap(\eta^*)=\Cap(\eta)$.
+Both Proposition~\ref{prop:hs-formula} and Theorem~\ref{thm:single-matrix}, together with the positive-cone minimums of Section~\ref{sec:imaginary-hs}, the inverse-free min--max formula of Section~\ref{sec:ordered-minmax} and the spectral applications of Sections~\ref{sec:spectral} (Subsections~7.1--7.4), then drop out as direct consequences of Theorem~\ref{thm:main} and \eqref{eq:symmetric-regularized-minimum}.
+For a centered pencil with arbitrary complex coefficients, adding a nonnegative trace-logarithm defect to \eqref{eq:symmetric-regularized-minimum} at $a_0=0$ yields a strictly geodesically convex two-variable positive-cone minimum with independent left and right positive regularizers, recovers the two-sided operator-scaling capacity identity, and specializes along the diagonal to $T-iD$ for selfadjoint coefficients.
+For selfadjoint coefficients, restricting $\Phi$ to the diagonal $c_1=c_2=c\in\mathcal B_\eta$ (where $(b_{1,\varepsilon},b_{2,\varepsilon})$ already lies) yields Lemma~\ref{lem:hs-coordinates}, Proposition~\ref{prop:hs-formula} and Lemma~\ref{lem:hs-global} in a few lines.
+Applying the pointwise inequality of Proposition~\ref{prop:hs-comparison} to $\mathscr H$ at $\operatorname{diag}(b_{1,\varepsilon},b)$ then cancels half of the regularized minimum $2m\log\Delta_\varepsilon(S)$ in \eqref{eq:symmetric-regularized-minimum}, establishing the regularized minimum \eqref{eq:scaled-minimum}, Theorem~\ref{thm:single-matrix} and, via \eqref{eq:capacity-reduction}, the identity $\Cap(\eta^*)=\Cap(\eta)$.
 Theorem~\ref{thm:positive} rests on a square completion of $b^{1/2}Sb^{1/2}$ on the full Fock space.
 A Cauchy--Schwarz estimate at the vacuum vector shows that $E_m(S^{-1})$ is the least feasible matrix, and strict concavity of the derivative of $J$ along segments starting there proves its unique minimality.
 
 Section~\ref{sec:dyson} establishes the common Dyson and spectral tools.
-Section~\ref{sec:main-proof} gives the direct geodesic-convexity proof of Theorem~\ref{thm:main}.
-Section~\ref{sec:imaginary-hs} treats imaginary constant terms, deduces Proposition~\ref{prop:hs-formula} and Proposition~\ref{prop:hs-comparison}, and derives Theorem~\ref{thm:single-matrix}, together with the dependence of $\mathcal V$ on whether the formula is applied to $S$ or to $S^*$, in Subsection~\ref{subsec:chiral-symmetry}.
-Section~\ref{sec:positive} proves Theorem~\ref{thm:positive}, and Section~\ref{sec:ordered-minmax} establishes the min--max formulas.
-Section~\ref{sec:spectral} proves Corollary~\ref{cor:brown-capacity} and Proposition~\ref{prop:brown-radial} and develops further applications to spectra and Brown measure.
+Section~\ref{sec:main-proof} gives the direct geodesic-convexity proof of Theorem~\ref{thm:main} and notes its closed-form reductions when $\rho=0$ or $m=1$.
+Section~\ref{sec:imaginary-hs} derives the two-variable positive-cone minimum, the two-sided operator-scaling capacity identity and its selfadjoint specialization $T-iD$, deduces Lemma~\ref{lem:hs-coordinates}, Proposition~\ref{prop:hs-formula} and Proposition~\ref{prop:hs-comparison}, and proves Theorem~\ref{thm:single-matrix}, together with the dependence of $\mathcal V$ on whether the formula is applied to $S$ or to $S^*$, in Subsection~\ref{subsec:chiral-symmetry}.
+Section~\ref{sec:positive} proves Theorem~\ref{thm:positive}, and Section~\ref{sec:ordered-minmax} establishes the min--max formulas, including the general complex inverse-free min--max form obtained from Theorem~\ref{thm:main}.
+Section~\ref{sec:spectral} derives Corollary~\ref{cor:brown-capacity}, Proposition~\ref{prop:brown-radial}, the atom-location and stable-resolvent criteria and the $\rho=0$ exterior potential directly from Theorem~\ref{thm:main}, and computes the regularized Brown density from both the single-matrix and symmetric optimizer Hessians.
 
 \subsection*{Disclosure of AI Assistance}
 The author used \href{https://github.com/vtejdn/acme}{ACME}, a framework for autonomous and collaborative mathematical exploration, in this research.

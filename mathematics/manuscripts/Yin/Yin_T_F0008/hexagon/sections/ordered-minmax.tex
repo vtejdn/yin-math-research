@@ -415,17 +415,27 @@ The final inequality follows by comparison with $\tau\log(s^2)=-1$.
 Thus deleting \eqref{eq:minmax-hs-assumption} changes the variational value, not just the proof of convexity.
 Like the scalar formula, the matrix identity maximizes in $v$ first and then minimizes in $u$; it does not assert a global saddle point or an interchange of extrema.
 
-\begin{remark}[A min--max form without inverting $\eta$]\label{rem:minmax-square-completion}
-Proposition~\ref{prop:hs-formula} also has a min--max form, with the maximum taken first, that does not require an inverse covariance.
-For $b>0$, let $c_b$ be the positive definite matrix defined in \eqref{eq:hs-balanced-scale}.
-Since $\mathcal C_{c_b}+\eta$ is positive definite on selfadjoint matrices, the formula for the convex conjugate of a positive definite quadratic form, as in \cite[Example 3.22]{BV04}, gives
-\begin{align*}
- \frac12\Tr_m\bigl(a_0(\mathcal C_{c_b}+\eta)^{-1}(a_0)\bigr)
- =\max_{h=h^*}\bigl\{\Tr_m(a_0h)
-       -\tfrac12\Tr_m(hc_bhc_b+h\eta(h))\bigr\}.
-\end{align*}
-The unique maximizer is $h=(\mathcal C_{c_b}+\eta)^{-1}(a_0)$.
-Inserting this identity in Proposition~\ref{prop:hs-formula} and using \eqref{eq:hs-determinant-factor} yields
+% Provenance: Yin_C_F0532_v2 (Part 3.1, independently reviewed in Yin_R_F0536_v2) and Yin_C_F0164.
+\begin{remark}[A min--max form without inverting $\eta$ or $\mathcal S_{c_1,c_2}$]\label{rem:minmax-square-completion}
+Theorem~\ref{thm:main} also has an inverse-free min--max form, with the maximum taken first, valid for arbitrary complex coefficient matrices $a_0,a_1,\ldots,a_n\in M_m(\C)$ without inverting $\eta$, $\rho$ or $\mathcal S_{c_1,c_2}$.
+Inserting the inner quadratic maximum \eqref{eq:symmetric-inner-maximum} into Theorem~\ref{thm:main} and using \eqref{eq:symmetric-det-match} yields
+\begin{equation}\label{eq:minmax-symmetric-square-completion}
+\begin{split}
+ \log\Delta(S)
+ &=-\frac12+\inf_{(c_1,c_2)\in\mathcal D_\eta}\max_{Y\in M_m(\C)}
+ \biggl\{\frac1{2m}\log(\det c_1\,\det c_2)+\frac12\tr_m(a_0^*Y+Y^*a_0)\\
+ &\qquad\qquad\qquad\qquad\qquad\qquad
+       -\frac12\tr_m(Y^*c_1Yc_2)-\frac14\tr_m\bigl(Y^*\rho(Y^*)+Y\rho^*(Y)\bigr)\biggr\}\\
+ &=-\frac12+\inf_{b_1,b_2>0}\max_{Y\in M_m(\C)}
+ \biggl\{\frac1{4m}\log\frac{\det(1_m+\eta^*(b_1))\,\det(1_m+\eta(b_2))}{\det b_1\,\det b_2}
+       +\frac12\tr_m(a_0^*Y+Y^*a_0)\\
+ &\qquad\qquad\qquad\qquad\qquad\qquad
+       -\frac12\tr_m(Y^*c_1Yc_2)-\frac14\tr_m\bigl(Y^*\rho(Y^*)+Y\rho^*(Y)\bigr)\biggr\},
+\end{split}
+\end{equation}
+where $(c_1,c_2)=\Phi(b_1,b_2)$ in the second expression and the unique inner maximizer is $Y=h_{c_1,c_2}$.
+When $a_0,a_1,\ldots,a_n$ are selfadjoint, restricting to the diagonal $b_1=b_2=b$ (so $c_1=c_2=c_b\in\mathcal B_\eta$ by Lemma~\ref{lem:hs-coordinates}) and writing $Y=h+ik$ with $h,k$ selfadjoint separates the skew-Hermitian contribution $-\frac12\tr_m(k(\mathcal C_{c_b}-\eta)(k))\le0$, which vanishes uniquely at $k=0$ since $\mathcal C_{c_b}-\eta>0$.
+Maximizing over $Y$ therefore reduces to maximizing over $h=h^*$ (equivalently, taking the convex conjugate of the positive definite quadratic form $\mathcal C_{c_b}+\eta$ as in \cite[Example 3.22]{BV04}), recovering the selfadjoint formula
 \begin{equation}\label{eq:minmax-hs-square-completion}
 \begin{split}
  \log\Delta(S)=-\frac12+\inf_{b>0}\max_{h=h^*}
@@ -434,6 +444,5 @@ Inserting this identity in Proposition~\ref{prop:hs-formula} and using \eqref{eq
        &-\frac12\tr_m(hc_bhc_b+h\eta(h))\biggr\}.
 \end{split}
 \end{equation}
-This identity holds for all selfadjoint coefficients and does not use $\eta^{-1}$.
-Unlike \eqref{eq:minmax-matrix}, it does not assert attainment of the infimum over $b$.
+Unlike \eqref{eq:minmax-matrix}, neither \eqref{eq:minmax-symmetric-square-completion} nor \eqref{eq:minmax-hs-square-completion} uses $\eta^{-1}$ or asserts attainment of the outer infimum.
 \end{remark}
