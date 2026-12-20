@@ -147,6 +147,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_L_A0141](Yin_L_A0141_v1.md) | Exact dimension tightness criterion for identification by uniform slope tests with adjoints, even for one contraction. | [v1](Yin_L_A0141_v1.md) |
 | [Yin_L_A0142](Yin_L_A0142_v1.md) | Pointwise ranks and slopes at an actual target imply uniformity for affiliated tuples, compact projections and local sofic comparison. | [v1](Yin_L_A0142_v1.md) |
 | [Yin_L_A0143](Yin_L_A0143_v1.md) | Simultaneous maximal ranks over a prescribed coefficient algebra and free letters with preservation of C*-generation. | [v1](Yin_L_A0143_v1.md) |
+| [Yin_L_A0144](Yin_L_A0144_v1.md) | The reduced graph rank and the greatest compatible rank on a graph of arbitrary rings. | [v1](Yin_L_A0144_v1.md) |
+| [Yin_L_A0145](Yin_L_A0145_v1.md) | Conditioning by dimensions of intersections, sharp maximal inequalities, monotone convergence and the rank gap on a graph. | [v1](Yin_L_A0145_v1.md) |
+| [Yin_L_A0146](Yin_L_A0146_v1.md) | Extreme free extensions, the full cone interval under a tracial rank and the sharp width-two competitor. | [v1](Yin_L_A0146_v1.md) |
+| [Yin_L_A0147](Yin_L_A0147_v1.md) | The earlier tensor formula, the finite versus completed detection distinction and the atomless alternative for canonical ranks. | [v1](Yin_L_A0147_v1.md) |
+| [Yin_L_A0148](Yin_L_A0148_v1.md) | The diagonal pairing for finite quivers, simultaneous splitting and the complete two-arrow rank space over any field. | [v1](Yin_L_A0148_v1.md) |
+| [Yin_L_A0149](Yin_L_A0149_v1.md) | Two fixed integral tests, all independent matrix substitutions, the diagonal Fourier class and an effective sofic radius. | [v1](Yin_L_A0149_v1.md) |
 | [Yin_L_F0001](Yin_L_F0001_v1.md) | Original normal polynomial-domain contract comparison | [v1](Yin_L_F0001_v1.md) |
 | [Yin_L_F0002](Yin_L_F0002_v1.md) | Bounded Linearization: Exploratory Evidence | [v1](Yin_L_F0002_v1.md) |
 | [Yin_L_F0003](Yin_L_F0003_v1.md) | Boundedness after the Affiliated Main Theorem | [v1](Yin_L_F0003_v1.md) |

@@ -18,3 +18,11 @@ On 16 December 2026 UTC I checked [Corollary 2.11, p. 111](../../../literature/p
 On a contractible two-dimensional CW complex the cellular homology vanishes in degrees one and two, so each cellular one-cycle is the boundary of a unique finite cellular two-chain.
 For oriented triangular cells the boundary coefficients are the oriented edge incidences.
 I used these statements on the universal cover of a triangle complex and did not audit the general proofs.
+
+On 20 December 2026 UTC I checked the covering-space description of the Reidemeister–Schreier calculation used for a finite-index subgroup in [C996](../../../claims/Yin_C_A0996_v1.md#convex-components-and-integral-witnesses).
+The construction in [Corollary 1.28](../../../literature/pdf/Hat02--author-electronic.pdf#page=61) gives the presentation complex.
+[Proposition 1.36](../../../literature/pdf/Hat02--author-electronic.pdf#page=75) realizes the subgroup and [Propositions 1.31 and 1.32](../../../literature/pdf/Hat02--author-electronic.pdf#page=70) identify it by closed lifts and give the number of sheets.
+The graph of lifts and tree generators are in [Lemma 1A.3](../../../literature/pdf/Hat02--author-electronic.pdf#page=94) and [Proposition 1A.2](../../../literature/pdf/Hat02--author-electronic.pdf#page=93).
+Each attaching disk lifts once for each lift of the marked boundary point, giving a relator for each such lift by [Proposition 1.26(a)](../../../literature/pdf/Hat02--author-electronic.pdf#page=59).
+These are statement and construction checks, without a new proof audit.
+C996 gives its own word argument for this use.

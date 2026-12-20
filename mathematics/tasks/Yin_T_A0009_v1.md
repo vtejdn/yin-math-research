@@ -188,6 +188,18 @@ On 20 December 2026 Yin authorized classical commutative spectral theorems as ea
 - **Working milestone `(M0v)` (Changing generators with the ambient algebra fixed).**
   [L143](../ledger/Yin_L_A0143_v1.md) realizes the ranks of adjoining free letters inside the given factor over the rank closure of a countably generated regular algebra.
   Even preserving the generated C*-algebra one can attain all the free ranks simultaneously by an arbitrarily small perturbation of selfadjoint or unitary generators.
+- **Working milestone `(M0w)` (Ranks on a graph).**
+  [L144](../ledger/Yin_L_A0144_v1.md) compares the optimizer for the reduced trace with the greatest extension of compatible Sylvester ranks on the same graph.
+  [L145](../ledger/Yin_L_A0145_v1.md#why-this-matters-for-the-graph-rank) bounds their difference using a single optimizer.
+- **Working milestone `(M0x)` (Conditional expectation, Doob inequalities and Lévy convergence).**
+  [L145](../ledger/Yin_L_A0145_v1.md) recovers the classical scalar tests from intersection dimensions and gives sharp maximal inequalities and convergence in both directions.
+  A three-dimensional example shows where the tower identity fails.
+- **Working milestone `(M0y)` (Extreme ranks and their components).**
+  [L146](../ledger/Yin_L_A0146_v1.md) describes the full cone interval under a tracial matrix rank and shows how a free unit makes the greatest rank extension extreme.
+  [L147](../ledger/Yin_L_A0147_v1.md) gives the alternative for the canonical rank on torsion-free groups.
+- **Working milestone `(M0z)` (Common atoms, Jordan chains and matrix pencils).**
+  [L148](../ledger/Yin_L_A0148_v1.md) extends the diagonal mass of two scalar spectral measures to a pairing on diagrams, splits off the finite constituents, and classifies all ranks of the two-arrow algebra over any field.
+  [L149](../ledger/Yin_L_A0149_v1.md) uses two fixed integral matrices to control arbitrary scalar coefficients and independent substitutions.
 - **Working milestone `(M1)` (Symmetric spectral model of two-sided scaling and HNN relations).**
   [C836](../claims/Yin_C_A0836_v1.md#decision-reviewed-two-windows), [C838](../claims/Yin_C_A0838_v1.md#decision-reviewed-relation-metrics) and [C839](../claims/Yin_C_A0839_v1.md#decision-reviewed-reduced-graph-law) treat the two output conventions, the cycle metric, natural extension and the scaling models of [L110 v6](../ledger/Yin_L_A0110_v6.md#proposition-scaling-hnn-wstar-versus-rational-generation).
   In the regular representation the ranks are integral over \(\mathbb C\) for \(\mathrm{BS}(m,2m)\), \(m\ge1\), and \(G_{\rm sc}\).

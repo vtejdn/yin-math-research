@@ -582,3 +582,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [FHS17 unaudited discovery overview](FHS17/readme.md#unaudited-discovery-overview) | The word trace criterion for simultaneous unitary similarity and its realization by a system with one vertex. |
 | [BS15b unaudited discovery overview](BS15b/readme.md#unaudited-discovery-overview) | Normalized Hilbert function bound for graded modules generated in degree zero, with the point evaluation specialization. |
 | [Myc64 unaudited discovery overview](Myc64/readme.md#unaudited-discovery-overview) | Attribution for perfect independent sets avoiding countably many meagre relations, with a direct selection proof in the application. |
+| [ABP+13 unaudited discovery overview](ABP+13/readme.md#unaudited-discovery-overview) | Classical Doob inequalities including the prescribed initial moment and the sharp logarithmic estimate. |
+| [Kni09 unaudited discovery overview](Kni09/readme.md#unaudited-discovery-overview) | Lévy upward and downward convergence theorems for conditional expectations, with Section 3.4 page checks. |
+| [LZ26 unaudited discovery overview](LZ26/readme.md#unaudited-discovery-overview) | Liu and Zhang on projected equation valuations and the Choquet simplex of normalized Sylvester ranks, with comparison to C982. |
+| [LOS78 unaudited discovery overview](LOS78/readme.md#unaudited-discovery-overview) | The metrizable Choquet simplex with dense extreme points and its affine uniqueness. |
+| [Ele17 unaudited discovery overview](Ele17/readme.md#unaudited-discovery-overview) | Normalized multiplicities and isolating pairs in the finite-dimensional rank spectrum, arXiv v1 scope. |
+| [FRS14 unaudited discovery overview](FRS14/readme.md#unaudited-discovery-overview) | The two rectangular block families and the regular part for the classical canonical form. |

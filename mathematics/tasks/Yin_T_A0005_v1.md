@@ -54,6 +54,10 @@ The integral lattice test on every power of the same group now implies the compl
 [L122](../ledger/Yin_L_A0122_v1.md) gives the comparison with the finite-power test of C779.
 It remains to bound this rate by \(\ell(G)\) or otherwise settle the original assertion.
 
+[C995](../claims/Yin_C_A0995_v1.md#consequences-at-all-powers) gives the integral test on powers of two for support of central dimensions on the largest finite normal subgroup and its powers.
+[C1001](../claims/Yin_C_A1001_v1.md#the-diagonal-of-a-group-power) preserves the diagonal conjugacy class for the uniform quantitative test.
+Neither support test supplies the denominator bound.
+
 ## Current decision
 
 [Selected decision](#decision-initial)

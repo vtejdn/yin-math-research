@@ -916,6 +916,28 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0936](Yin_R_A0936_v1.md#finding) | Independent review of simultaneous maximal ranks with preservation of the generated C*-algebra in C978. | [v1](Yin_R_A0936_v1.md) |
 | [Yin_R_A0937](Yin_R_A0937_v1.md#finding) | Independent review of joint ranks on a continuum of generating tuples, module estimates and both closures in C979. | [v1](Yin_R_A0937_v1.md) |
 | [Yin_R_A0938](Yin_R_A0938_v1.md#finding) | Independent review of compact random perturbations, joint maximal ranks and the order of quantifiers in C980. | [v1](Yin_R_A0938_v1.md) |
+| [Yin_R_A0939](Yin_R_A0939_v1.md#finding) | Independent review of the simultaneous incidence rank formula on a tracial graph and its extreme optimizers in C981. | [v1](Yin_R_A0939_v1.md) |
+| [Yin_R_A0940](Yin_R_A0940_v1.md#finding) | Independent review of projected system dimensions and the greatest Sylvester extension over any base ring in C982. | [v1](Yin_R_A0940_v1.md) |
+| [Yin_R_A0941](Yin_R_A0941_v1.md#finding) | Independent review of the incidence formula for greatest ranks on graphs of arbitrary rings in C983. | [v1](Yin_R_A0941_v1.md) |
+| [Yin_R_A0942](Yin_R_A0942_v1.md#finding) | Independent review of conditioning by spectral intersections, strict tower defect and sharp rank comparison in C984. | [v1](Yin_R_A0942_v1.md) |
+| [Yin_R_A0943](Yin_R_A0943_v1.md#finding) | Independent review of the Doob inequalities for the spectral supremum, entropy bound and scalar attainment in C985. | [v1](Yin_R_A0943_v1.md) |
+| [Yin_R_A0944](Yin_R_A0944_v1.md#finding) | Independent review of convergence of both conditional spectral envelopes and the quantitative bound in C986. | [v1](Yin_R_A0944_v1.md) |
+| [Yin_R_A0945](Yin_R_A0945_v1.md#finding) | Independent review of the analytic and algebraic graph rank comparison, quantitative defect and width-one group case in C987. | [v1](Yin_R_A0945_v1.md) |
+| [Yin_R_A0946](Yin_R_A0946_v1.md#finding) | Independent review of extremality, affine exposure and the Poulsen identification for greatest free extensions in C988. | [v1](Yin_R_A0946_v1.md) |
+| [Yin_R_A0947](Yin_R_A0947_v1.md#finding) | Independent review of the sharp reduced graph example with an extreme fractional rank at width two in C989. | [v1](Yin_R_A0947_v1.md) |
+| [Yin_R_A0948](Yin_R_A0948_v1.md#finding) | Independent review of finite indecomposable weights on arbitrary ranks, residual positivity and continuity in C990. | [v1](Yin_R_A0948_v1.md) |
+| [Yin_R_A0949](Yin_R_A0949_v1.md#finding) | Independent review of the algebraic cone interval below a tracial matrix rank and exact central comparison in C991. | [v1](Yin_R_A0949_v1.md) |
+| [Yin_R_A0950](Yin_R_A0950_v1.md#finding) | Independent review of the tensor kernel inner product and exact decomposition by consecutive powers in C992. | [v1](Yin_R_A0950_v1.md) |
+| [Yin_R_A0951](Yin_R_A0951_v1.md#finding) | Independent review of the rectangular tensor pencil, quotient and ring of definition in C993. | [v1](Yin_R_A0951_v1.md) |
+| [Yin_R_A0952](Yin_R_A0952_v1.md#finding) | Independent review of tensor detection for signed central weights in C994 and the need for the regular closure before rank completion. | [v1](Yin_R_A0952_v1.md) |
+| [Yin_R_A0953](Yin_R_A0953_v1.md#finding) | Fourier coefficients at a prescribed class, normal subgroup support and comparison inside the rational rank closure. | [v1](Yin_R_A0953_v1.md) |
+| [Yin_R_A0954](Yin_R_A0954_v1.md#finding) | Universal extremality from one positive extreme component per group in either torsion-free class. | [v1](Yin_R_A0954_v1.md) |
+| [Yin_R_A0955](Yin_R_A0955_v1.md#finding) | The trace pairing on two affiliated quiver representations and the finite indecomposable weights of their Sylvester ranks. | [v1](Yin_R_A0955_v1.md) |
+| [Yin_R_A0956](Yin_R_A0956_v1.md#finding) | All normalized Sylvester ranks on the two-arrow algebra over any field, the residual and the topology. | [v1](Yin_R_A0956_v1.md) |
+| [Yin_R_A0957](Yin_R_A0957_v1.md#finding) | Splitting the finite multiplicity modules in the original regular algebra and uniqueness of the residual. | [v1](Yin_R_A0957_v1.md) |
+| [Yin_R_A0958](Yin_R_A0958_v1.md#finding) | Two fixed systems control all independent affiliated substitutions in a rectangular pencil, with both sharp exponents. | [v1](Yin_R_A0958_v1.md) |
+| [Yin_R_A0959](Yin_R_A0959_v1.md#finding) | Two fixed integral matrices for arbitrary complex coefficients, mixed assignments and a prescribed diagonal class. | [v1](Yin_R_A0959_v1.md) |
+| [Yin_R_A0960](Yin_R_A0960_v1.md#finding) | An explicit observation radius for uniform rank estimates from local orbit patterns in sofic models. | [v1](Yin_R_A0960_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

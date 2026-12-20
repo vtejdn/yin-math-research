@@ -77,6 +77,10 @@ The smaller rank statement and its central test remain substantive conditions.
 [L133](../ledger/Yin_L_A0133_v1.md#a-necessary-condition-and-its-limit) locates the remaining obstruction on the original subgroup after a change by free letters.
 The explicit comparison with an involution prevents using the large tails of those new coefficients as an exclusion criterion.
 
+[C996](../claims/Yin_C_A0996_v1.md#two-classes-of-groups) preserves finite presentation in the alternative between universal extremality and a canonical rank with no extreme component of positive weight.
+[L149](../ledger/Yin_L_A0149_v1.md) gives the uniform coefficient test on direct powers without a nilpotence assumption.
+Extremality alone would leave the integral rank question open.
+
 ## Current decision
 
 [Selected decision](#decision-corrected-evidence)

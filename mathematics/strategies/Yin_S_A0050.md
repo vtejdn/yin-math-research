@@ -75,6 +75,10 @@ The two chosen approximations may agree asymptotically on all relative inverse r
 [L141](../ledger/Yin_L_A0141_v1.md) determines the irreducible partitions on which uniform testing guarantees a simultaneous similarity.
 [S79](Yin_S_A0079.md#route) gives [uniformity from fixed tests at an actual target](../ledger/Yin_L_A0142_v1.md).
 [S80](Yin_S_A0080.md#route) realizes [the maximal ranks with fixed coefficients and fixed generated C*-algebra](../ledger/Yin_L_A0143_v1.md).
+[S81](Yin_S_A0081.md#route) compares [the two ranks on a graph](../ledger/Yin_L_A0144_v1.md).
+[S82](Yin_S_A0082.md#route) gives [sharp inequalities for conditioning by dimensions of intersections](../ledger/Yin_L_A0145_v1.md).
+[S83](Yin_S_A0083.md#route) describes [the cone of components](../ledger/Yin_L_A0146_v1.md) and [S84](Yin_S_A0084.md#route) gives [its consequences for canonical ranks](../ledger/Yin_L_A0147_v1.md).
+[S85](Yin_S_A0085.md#route) gives [the finite splitting and the complete two-arrow rank space](../ledger/Yin_L_A0148_v1.md) and [two matrices for uniform substitution](../ledger/Yin_L_A0149_v1.md).
 Compare the conditional law of S71 with the ordinary conditional expectation onto the diagonal subgroup in a direct product.
 Determine what remains of the coarse extension before forming the affiliated tensor product.
 Keep these supplemental proofs and their reviews separate from the contract chain.

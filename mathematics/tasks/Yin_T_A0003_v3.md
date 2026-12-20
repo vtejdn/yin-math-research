@@ -154,6 +154,9 @@ These tests use no prior bound on complex nilpotence indices.
 [L121](../ledger/Yin_L_A0121_v1.md#deleting-the-local-commutation-test) explains why local discreteness suffices.
 Neither hypothesis has been established on all the groups of this Task.
 
+[L147](../ledger/Yin_L_A0147_v1.md#from-a-single-positive-component-to-the-atomless-alternative) gives an obstruction to complete deletion if universal extremality fails.
+A central projection detected only in the rank closure does not replace the finite-stage projection used in the denominator arguments.
+
 ## Current decision
 
 [Reopened research](#decision-reopened)

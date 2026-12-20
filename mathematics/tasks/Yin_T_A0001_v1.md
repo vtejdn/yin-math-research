@@ -45,6 +45,12 @@ For [the ordinary rank-one boundary](../claims/Yin_C_A0157_v1.md#rank-one-commut
 [L133](../ledger/Yin_L_A0133_v1.md) shows that the added free directions can force large tails even on a group with torsion admitting such a boundary.
 The original finite tensor equation remains open.
 
+### Extremality of the regular rank
+
+[L147](../ledger/Yin_L_A0147_v1.md#from-a-single-positive-component-to-the-atomless-alternative) gives an equivalent universal test for extremality using one component of positive weight per group.
+[L149](../ledger/Yin_L_A0149_v1.md) detects a prescribed central Fourier coefficient by fixed integral matrices on a direct power.
+The vanishing of the nonidentity coefficients would leave scalar rank integrality open.
+
 ## Current decision
 
 [Selected decision](#decision-initial)

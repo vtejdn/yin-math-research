@@ -57,6 +57,8 @@ Three coupled barriers separate the proved reductions from unconditional `A0001`
    [L131](../ledger/Yin_L_A0131_v1.md) couples the diagonal action to the same finite tuple for the rank-one problem.
    [L133](../ledger/Yin_L_A0133_v1.md) shows that the added free generators alone cannot decide it.
    The remaining coefficient question concerns the actual finite tensors on the original subgroup.
+   [S84](Yin_S_A0084.md#route) gives the [atomless alternative](../ledger/Yin_L_A0147_v1.md#from-a-single-positive-component-to-the-atomless-alternative) and [S85](Yin_S_A0085.md#route) the [two fixed tests](../claims/Yin_C_A1001_v1.md#the-diagonal-of-a-group-power) for each central Fourier coefficient.
+   The vanishing still needs a proof, and a projection in a rank closure does not automatically lie in the actual regular ring.
 
 ## Evidence Pointers
 
