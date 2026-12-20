@@ -792,6 +792,15 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0812](Yin_R_A0812_v1.md#finding) | One torsion-free finite presentation with the full regular division rank, exact vertex traces and variable Brown multiplicity in C856. | [v1](Yin_R_A0812_v1.md) |
 | [Yin_R_A0813](Yin_R_A0813_v1.md#finding) | Matrix holomorphic pushforward, a rank inequality and the complete scalar test for rank equality in C857. | [v1](Yin_R_A0813_v1.md) |
 | [Yin_R_A0814](Yin_R_A0814_v1.md#finding) | Local normality test, weighted cycles, and separation of unstarred and starred probes in C858. | [v1](Yin_R_A0814_v1.md) |
+| [Yin_R_A0815](Yin_R_A0815_v1.md#finding) | Optimal simultaneous orthogonalization of integrable idempotent resolutions, convergence of both metrics and measurable matrix ranks in C859. | [v1](Yin_R_A0815_v1.md) |
+| [Yin_R_A0816](Yin_R_A0816_v1.md#finding) | Resolvent variation, reconstruction, uniqueness, full affiliated calculus and the sharp minimum in C860. | [v1](Yin_R_A0816_v1.md) |
+| [Yin_R_A0817](Yin_R_A0817_v1.md#finding) | The two limiting measures on continuous spectrum for bounded normal similarities and the unbounded idempotent example in C861. | [v1](Yin_R_A0817_v1.md) |
+| [Yin_R_A0818](Yin_R_A0818_v1.md#finding) | One direction and the common optimal metric of a commuting tuple, including the exception set and the joint measure. | [v1](Yin_R_A0818_v1.md) |
+| [Yin_R_A0819](Yin_R_A0819_v1.md#finding) | Maximal tensor duality, attainment, metric stability and directed unions for tracial similarities. | [v1](Yin_R_A0819_v1.md) |
+| [Yin_R_A0820](Yin_R_A0820_v1.md#finding) | Mixed words, geometric and tracial finiteness tests, intrinsic metrics and limiting fidelities for any family of spectral integrals. | [v1](Yin_R_A0820_v1.md) |
+| [Yin_R_A0821](Yin_R_A0821_v1.md#finding) | Deterministic convergence, finite sublevels by linear subspaces and the sharp sum of directional losses. | [v1](Yin_R_A0821_v1.md) |
+| [Yin_R_A0822](Yin_R_A0822_v1.md#finding) | All directional similarity costs of a commuting pair, with simultaneous realizations in the hyperfinite factor. | [v1](Yin_R_A0822_v1.md) |
+| [Yin_R_A0823](Yin_R_A0823_v1.md#finding) | Sharp uniform second-moment bound for affiliated groups and simultaneous subquadratic failures on two spectral partitions. | [v1](Yin_R_A0823_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

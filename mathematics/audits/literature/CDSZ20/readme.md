@@ -1,5 +1,12 @@
 # Simultaneous upper triangular forms for commuting operators
 
+## Unaudited discovery overview
+
+Charlesworth, Dykema, Sukochev and Zanin study joint Brown measures and Haagerup–Schultz projections of commuting elements of a finite tracial von Neumann algebra.
+For a finite tuple the [ordering construction on p. 3](../../../literature/pdf/CDSZ20--arxiv-v3.pdf#page=3) uses nested invariant projections and conditional expectation to obtain a simultaneous triangular form.
+[Theorem 6.6](../../../literature/pdf/CDSZ20--arxiv-v3.pdf#page=23) gives the joint probability, and [Proposition 8.6](../../../literature/pdf/CDSZ20--arxiv-v3.pdf#page=37) locates its support in the left Harte spectrum.
+See the source record below for the inspected scope of the holomorphic pushforward and a separate argument for the scalar generated-algebra case.
+
 <a id="yin-edition"></a>
 ## Yin's inspected edition
 

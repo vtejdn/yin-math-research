@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | The concrete covariance, presentation, factorial and holomorphic rank tests are complete. The unrestricted height problem is deferred while S57 tests spectral integration. |
+| priority | The covariance, presentation, factorial and holomorphic rank tests are complete. The unrestricted height problem remains deferred. |
 | parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage

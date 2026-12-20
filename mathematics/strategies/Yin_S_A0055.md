@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | The first three classical checks are complete. S57 tests when the scalar measure lifts to spectral integration of the operator. |
+| priority | The integral and metric tests are complete under the tracial variation convention. S59 tests what survives with convergence in measure alone. |
 | parent | [S50](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
@@ -51,8 +51,8 @@ The recovered scalar measure is sufficient for a normal element.
 On a general commuting holomorphic algebra the Brown measure formulas still need an extra scalar kernel test for a rank formula.
 [S56](Yin_S_A0056.md#route) specifies precisely the multiplicity guarantees and the two failures of unrestricted singular limits.
 
-[S57](Yin_S_A0057.md#route) will test a stronger recovery requirement.
-Seek a criterion guaranteeing the Borel calculus, equality of all rank counts, and a quantitative measurement of the cost of making the decomposition orthogonal.
+[S57](Yin_S_A0057.md#route) and [S58](Yin_S_A0058.md#route) give the [one-coordinate and common metric tests](../ledger/Yin_L_A0115_v1.md).
+[S59](Yin_S_A0059.md#route) asks which parts of the Borel calculus survive at infinite cost and how to recognize an affiliated normal realization directly.
 
 ## Evidence Pointers
 

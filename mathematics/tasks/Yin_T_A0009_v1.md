@@ -108,7 +108,16 @@ On 20 December 2026 Yin authorized classical commutative spectral theorems as ea
   [C853](../claims/Yin_C_A0853_v1.md#decision-reviewed-projective-count) bounds all algebraic multiplicities by the grade times the maximum rank and retains them in every analytic limit.
   [C855](../claims/Yin_C_A0855_v1.md#decision-reviewed-all-radial-limits) and [C856](../claims/Yin_C_A0856_v1.md#decision-reviewed-fractional-mass) separate nonuniqueness of the measure from excess mass in a unique Brown measure at two different noncanonical traces.
 - **Working milestone `(M0d)` (Spectral integration for a single element).**
-  [S57](../strategies/Yin_S_A0057.md#route) asks when the Cauchy transform determines a countably additive idempotent measure integrating to the operator itself, with trace norm control.
+  [C859](../claims/Yin_C_A0859_v1.md#decision-reviewed-minimal-metric) computes the least similarity cost and the positive normalized metric.
+  [C860](../claims/Yin_C_A0860_v1.md#decision-reviewed-resolvent-variation) characterizes a first-moment resolution of finite trace norm variation by two tests on the regularized inverse.
+  [C861](../claims/Yin_C_A0861_v1.md#decision-reviewed-integrated-metric) computes the two limiting scalar estimates at bounded similarities and separates them in the unbounded case.
+- **Working milestone `(M0e)` (A common metric for spectral integration).**
+  [C862](../claims/Yin_C_A0862_v1.md#decision-reviewed-common-direction) and [C865](../claims/Yin_C_A0865_v1.md#decision-reviewed-directional-sampling) recover the common cost of commuting elements along a deterministic sequence of linear combinations.
+  [C866](../claims/Yin_C_A0866_v1.md#decision-reviewed-cost-functions) classifies all possible costs on the projective line.
+  For arbitrary families [C863](../claims/Yin_C_A0863_v1.md#decision-reviewed-trace-duality) and [C864](../claims/Yin_C_A0864_v1.md#decision-reviewed-family-integration) give the dual test by mixed words and the limiting fidelity.
+  [C867](../claims/Yin_C_A0867_v1.md#decision-reviewed-second-moment) gives a sharp sufficient second-moment bound and the obstruction for subquadratic tests.
+- **Working milestone `(M0f)` (Spectral integration in measure).**
+  [S59](../strategies/Yin_S_A0059.md#route) asks how to recognize an affiliated change to a normal family without integrability assumptions, and how to identify the resulting spectral subspaces.
 - **Working milestone `(M1)` (Symmetric spectral model of two-sided scaling and HNN relations).**
   [C836](../claims/Yin_C_A0836_v1.md#decision-reviewed-two-windows), [C838](../claims/Yin_C_A0838_v1.md#decision-reviewed-relation-metrics) and [C839](../claims/Yin_C_A0839_v1.md#decision-reviewed-reduced-graph-law) treat the two output conventions, the cycle metric, natural extension and the scaling models of [L110 v6](../ledger/Yin_L_A0110_v6.md#proposition-scaling-hnn-wstar-versus-rational-generation).
   In the regular representation the ranks are integral over \(\mathbb C\) for \(\mathrm{BS}(m,2m)\), \(m\ge1\), and \(G_{\rm sc}\).

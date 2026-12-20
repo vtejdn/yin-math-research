@@ -13,8 +13,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Seek an analytic test for a spectral resolution with integrable idempotents. |
+| disposition | completed |
+| priority | The two tests recover the first-moment resolution, optimal metric and the matrix calculus. |
 | parent | [S55](Yin_S_A0055.md#route) |
 
 ## Feedback and lineage
@@ -41,10 +41,11 @@ Equality at a point of full logarithmic data does not suffice.
 
 ## Next Discriminating Step and Decision Conditions
 
-Prove or disprove that the derivative being a distribution of order zero with a finite scalar control measure characterizes a countably additive resolution in trace norm.
-Relate this condition to a test using only positive-scale logarithms.
-Check normality, bounded similarity to normal elements, and a nonnormal example with unbounded idempotents.
-Compare its rank and functional calculus with those of the scalar holomorphic tests and with resolutions defined by invariant subspaces.
+[C859](../claims/Yin_C_A0859_v1.md#decision-reviewed-minimal-metric) identifies trace norm variation with the minimum cost of orthogonalization.
+[C860](../claims/Yin_C_A0860_v1.md#decision-reviewed-resolvent-variation) gives necessity and sufficiency of the resolvent and derivative tests, with the Brown probability as trace.
+[C861](../claims/Yin_C_A0861_v1.md#decision-reviewed-integrated-metric) computes the limiting estimates for bounded similarities and gives an integrable resolution with divergent scalar second derivative bound.
+The [comparison](../ledger/Yin_L_A0115_v1.md#what-the-spectral-integral-should-recover) explains how invariant subspaces, operator norm bounds and finite trace norm variation differ.
+[S58](Yin_S_A0058.md#route) deals with the common metric and [S59](Yin_S_A0059.md#route) treats integration without a moment bound.
 
 ## Evidence Pointers
 

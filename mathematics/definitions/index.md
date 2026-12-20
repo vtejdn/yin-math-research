@@ -24,6 +24,15 @@ The [two-copy test](../claims/Yin_C_A0849_v1.md#a-diagonal-test-of-fiber-size) u
 [C853](../claims/Yin_C_A0853_v1.md#two-measures-on-the-projective-line) gives the projective normalization, with [change of parameters and of traces](../claims/Yin_C_A0854_v2.md#change-of-parameter-and-change-of-trace).
 [C857](../claims/Yin_C_A0857_v1.md#holomorphic-matrices) uses the [CDSZ20 convention](../audits/literature/CDSZ20/Yin_U001.md#cdsz20-u001) on the generated commutative Banach algebra.
 
+### Spectral integration and the metric
+
+[C859](../claims/Yin_C_A0859_v1.md#idempotents-of-finite-variation) defines variation in trace norm and the [positive normalized metric](../claims/Yin_C_A0859_v1.md#the-unique-positive-metric).
+[C860](../claims/Yin_C_A0860_v1.md#two-tests-on-the-regularized-inverse) specifies the regularization, inverse integrability and distributional variation.
+The [two scalar densities](../claims/Yin_C_A0861_v1.md#two-densities) have distinct limits in general.
+[C863](../claims/Yin_C_A0863_v1.md#dual-formula) defines the maximal tensor test for a tracial similarity.
+[C864](../claims/Yin_C_A0864_v1.md#a-mixed-test-and-its-cost) uses the group of spectral involutions and the [truncated fidelity](../claims/Yin_C_A0864_v1.md#the-cost-from-any-auxiliary-normal-realization).
+[C865](../claims/Yin_C_A0865_v1.md#sublevel-sets-and-convergence) specifies the cost on a linear subspace, including the zero subspace.
+
 ### Truncated pencils, singular scales and group-ring test bounds
 
 [C832](../claims/Yin_C_A0832_v1.md#all-finite-orders) defines \(T_p(A)\), its nullity \(b_p\) and the closed initial space \(E_p(A)\) over a finite tracial algebra.

@@ -539,4 +539,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [BR26 unaudited discovery overview](BR26/readme.md#unaudited-discovery-overview) | The tracial simplex of a unital C*-algebra and the center-valued trace. |
 | [ISV25 unaudited discovery overview](ISV25/readme.md#unaudited-discovery-overview) | Poulsen trace spaces, factor perturbations in free products and the diffuse case. |
 | [Den11 unaudited discovery overview](Den11/readme.md#unaudited-discovery-overview) | Determinants and the Brown measure of a scalar weighted shift over an ergodic transformation. |
-| [CDSZ20/Yin_U001](CDSZ20/Yin_U001.md#cdsz20-u001) | Joint Brown probability, support and scalar holomorphic pushforward under the generated Banach algebra convention. |
+| [CDSZ20/Yin_U001](CDSZ20/Yin_U001.md#cdsz20-u001) and [CDSZ20 unaudited discovery overview](CDSZ20/readme.md#unaudited-discovery-overview) | Joint Brown probability, support and scalar holomorphic pushforward under the generated Banach algebra convention. |
+| [Sch06 unaudited discovery overview](Sch06/readme.md#unaudited-discovery-overview) | Affiliated idempotent measures from complementary invariant subspaces in a finite factor. |
+| [DKU21 unaudited discovery overview](DKU21/readme.md#unaudited-discovery-overview) | Uniformly bounded spectral measures and bounded similarity to normal operators in the scalar type case. |
+| [Nao10 unaudited discovery overview](Nao10/readme.md#unaudited-discovery-overview) | Pietsch domination on a compact norming set and the specialization to continuous functions at exponent one. |
+| [BHL21/Yin_U001](BHL21/Yin_U001.md#bhl21-u001) and [BHL21 unaudited discovery overview](BHL21/readme.md#unaudited-discovery-overview) | Complete CAT(0) metric on the positive cone with square integrable logarithm, isometric action and the truncation estimates. |
+| [Bar06 unaudited discovery overview](Bar06/readme.md#unaudited-discovery-overview) | Coxeter fixed points and the Bruhat–Tits bounded orbit criterion. |
+| [Rie11 unaudited discovery overview](Rie11/readme.md#unaudited-discovery-overview) | Leibniz seminorms, best approximation by a subalgebra and vector coefficients of bounded functionals. |
+| [FJR16 unaudited discovery overview](FJR16/readme.md#unaudited-discovery-overview) and [FJR16/Yin_U001](FJR16/Yin_U001.md#fjr16-u001) | Tracial fidelity and variational formulas for positive elements, including the distinction between (2) and (3) in the preprint. |
+| [Mig14 unaudited discovery overview](Mig14/readme.md#unaudited-discovery-overview) | Uniform operator norm bounds, geometric fixed points and unitarization inside a finite algebra. |
