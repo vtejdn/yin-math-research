@@ -599,3 +599,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Hal62 unaudited discovery overview](Hal62/readme.md#unaudited-discovery-overview) | Von Neumann’s decomposition, independent successive images and density of algebraic elements, in Halperin’s journal version. |
 | [Hal63 unaudited discovery overview](Hal63/readme.md#unaudited-discovery-overview) | Pure irreducibility on central cuts, frequencies by second differences and Halperin’s similarity theorem. |
 | [DDV15 unaudited discovery overview](DDV15/readme.md#unaudited-discovery-overview) | Index sum and inverse eigenstructure for matrix polynomials of prescribed degree over an infinite field. |
+| [BS24 unaudited discovery overview](BS24/readme.md#unaudited-discovery-overview) | Single elements of non-discrete irreducible continuous rings can be approximated in rank by elements of full matrix algebras over the center. |
+| [BS24/Yin_U001](BS24/Yin_U001.md#bs24-u001) | Check of the continuous ring hypotheses, the corner normalization and the one-element scope of Theorem 9.5 in arXiv v3. |

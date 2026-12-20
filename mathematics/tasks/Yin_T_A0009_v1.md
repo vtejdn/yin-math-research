@@ -206,6 +206,8 @@ On 20 December 2026 Yin authorized classical commutative spectral theorems as ea
 - **Working milestone `(M0ab)` (Elementary divisors and the normal spectral theorem).**
   [L152](../ledger/Yin_L_A0152_v1.md) gives the classification by central polynomials after adjoining one commuting variable.
   [L153](../ledger/Yin_L_A0153_v1.md) measures the exact distance on matrices of any prescribed degree and characterizes normal realizations on a given Borel set.
+- **Working milestone `(M0ac)` (Scalar extension and elementary divisors in every characteristic).**
+  [L154](../ledger/Yin_L_A0154_v1.md) gives affirmative answers to the polynomial and rational function extension questions for simple complete regular rings and identifies the center after arbitrary field extension.
 - **Working milestone `(M1)` (Symmetric spectral model of two-sided scaling and HNN relations).**
   [C836](../claims/Yin_C_A0836_v1.md#decision-reviewed-two-windows), [C838](../claims/Yin_C_A0838_v1.md#decision-reviewed-relation-metrics) and [C839](../claims/Yin_C_A0839_v1.md#decision-reviewed-reduced-graph-law) treat the two output conventions, the cycle metric, natural extension and the scaling models of [L110 v6](../ledger/Yin_L_A0110_v6.md#proposition-scaling-hnn-wstar-versus-rational-generation).
   In the regular representation the ranks are integral over \(\mathbb C\) for \(\mathrm{BS}(m,2m)\), \(m\ge1\), and \(G_{\rm sc}\).

@@ -956,6 +956,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0976](Yin_R_A0976_v1.md#finding) | Normal realizations and the obstruction to bounded centrality in the first version, including the forced unbounded example. | [v1](Yin_R_A0976_v1.md) |
 | [Yin_R_A0977](Yin_R_A0977_v1.md#finding) | Normal realizations on arbitrary Borel sets with central affiliation, the norm bound, and the refutation of unconditional bounded centrality. | [v1](Yin_R_A0977_v1.md) |
 | [Yin_R_A0978](Yin_R_A0978_v1.md#finding) | The attainable pairs of directed bounds, distance to all normal realizations on a spectral set and simultaneous allocation in C1019 v2. | [v1](Yin_R_A0978_v1.md) |
+| [Yin_R_A0979](Yin_R_A0979_v1.md#finding) | Extension of all central polynomial ranks in arbitrary characteristic, the two questions and the separate uses of single-element density. | [v1](Yin_R_A0979_v1.md) |
+| [Yin_R_A0980](Yin_R_A0980_v1.md#finding) | Regularity under finite extensions of the center and approximate inner inverses after a single adjunction in the non-discrete case. | [v1](Yin_R_A0980_v1.md) |
+| [Yin_R_A0981](Yin_R_A0981_v1.md#finding) | Center of the completed rational function extension, arbitrary Sylvester rank sublevels and inseparable descent. | [v1](Yin_R_A0981_v1.md) |
+| [Yin_R_A0982](Yin_R_A0982_v1.md#finding) | Unique rank over arbitrary extensions of the center, its universal complete regular ring and compatibility in towers. | [v1](Yin_R_A0982_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

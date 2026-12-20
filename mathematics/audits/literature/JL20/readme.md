@@ -31,3 +31,11 @@ On the quotient by the \(k\)-th power of the chosen ideal, the module dimension 
 The formula for the weights uses the successive decreases of the increments of these dimensions.
 This applies in particular to the polynomial and Laurent polynomial rings over the field \(Z\) when the center of the base ring in [C1016](../../../claims/Yin_C_A1016_v1.md#extreme-points) is a field.
 I checked the identification of the labels and their normalization for this comparison, without auditing the classification proof in its full generality.
+
+### The extension question
+
+On 20 December 2026 UTC I read [Question 1 on p. 2](../../../literature/pdf/JL20--arxiv-v1.pdf#page=2) and compared [Proposition 5.9 on p. 26](../../../literature/pdf/JL20--arxiv-v1.pdf#page=26) in arXiv v1.
+For a simple von Neumann regular ring complete for a faithful Sylvester rank, the question asks whether every Sylvester rank on the ordinary polynomial ring over the center has exactly one extension to the polynomial ring over the given ring.
+It imposes no representation or characteristic hypothesis.
+Proposition 5.9 proves the simple Artinian case.
+The question covers all central polynomial ranks, including those which do not factor through the rational function field.

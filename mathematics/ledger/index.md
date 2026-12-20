@@ -157,6 +157,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_L_A0151](Yin_L_A0151_v1.md) | Conditional atom order, conjugating prescribed families, and the quadratic criterion for every tuple of prescribed unitary groups. | [v1](Yin_L_A0151_v1.md) |
 | [Yin_L_A0152](Yin_L_A0152_v1.md) | Rank-controlled variations, projective elementary divisors, restriction to the center, operator realization and extreme ranks in one variable. | [v1](Yin_L_A0152_v1.md) |
 | [Yin_L_A0153](Yin_L_A0153_v1.md) | Exact rank distances at every degree and closest normal realizations on arbitrary Borel spectral sets, with the boundedness correction. | [v1](Yin_L_A0153_v1.md) |
+| [Yin_L_A0154](Yin_L_A0154_v1.md) | Polynomial restriction, unique extension over the whole center and the regular ring for arbitrary towers of fields. | [v1](Yin_L_A0154_v1.md) |
 | [Yin_L_F0001](Yin_L_F0001_v1.md) | Original normal polynomial-domain contract comparison | [v1](Yin_L_F0001_v1.md) |
 | [Yin_L_F0002](Yin_L_F0002_v1.md) | Bounded Linearization: Exploratory Evidence | [v1](Yin_L_F0002_v1.md) |
 | [Yin_L_F0003](Yin_L_F0003_v1.md) | Boundedness after the Affiliated Main Theorem | [v1](Yin_L_F0003_v1.md) |

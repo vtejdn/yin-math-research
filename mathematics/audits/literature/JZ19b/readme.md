@@ -15,3 +15,12 @@ The [JZLA20 audit](../JZLA20/Yin_U001.md#external-foundations) checks Propositio
 The survey has not received a complete proof audit or complete comparison with the published chapter.
 
 The [normalization check](Yin_U001.md#jz19b-u001) covers Lemma 10.6 and the lower bound and kernel convergence of Proposition 10.8, including a replacement for the estimate on p. 37.
+
+## Two questions on scalar extension
+
+On 20 December 2026 UTC I read the relevant part of [§8.2, pp. 28–29](../../../literature/pdf/JZ19b--author.pdf#page=28) of this author version.
+For a simple von Neumann regular ring \(U\) complete in a Sylvester rank and \(K=Z(U)\), [Question 8.7](../../../literature/pdf/JZ19b--author.pdf#page=29) asks whether the natural transcendental extension is the unique Sylvester matrix rank on \(U\otimes_K K(t)\).
+The natural extension on polynomial matrices uses the limit of restriction of scalars on the quotients by \(t^i\), divided by \(i\).
+The question is logically weaker than [JL20, Question 1](../JL20/readme.md#the-extension-question).
+Question 8.8 concerns a common construction for extending ranks over arbitrary fields.
+[Jiang and Li](../JL21/readme.md#comparison-for-field-extensions) explicitly answer that construction question.
