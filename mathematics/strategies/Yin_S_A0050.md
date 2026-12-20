@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | The original chain has its independent review. Finish the supplemental comparison at extreme ranks and test the regular trace constraints in S64. |
+| priority | The original chain and the first cohomology tests have independent reviews. Compare the augmented direction and the two regular actions at actual kernels. |
 
 ## Feedback and lineage
 
@@ -57,9 +57,13 @@ The distinction between two exact tensor measurements and the finite tests of S5
 
 At Yin's direction the supplemental checks started with [joint spectral inversion, spectral mapping and analytic multiplicity](../ledger/Yin_L_A0114_v1.md).
 The [common metric problem](../ledger/Yin_L_A0115_v1.md), [integration in measure](../ledger/Yin_L_A0116_v1.md) and [random sums](../ledger/Yin_L_A0117_v1.md) led to the [stationary method and scalar comparison](../ledger/Yin_L_A0120_v1.md).
-[S65](Yin_S_A0065.md#route) tests this comparison on tracial rank points and first derivatives.
+[S65](Yin_S_A0065.md#route) led to the [tests on the competing representations](../ledger/Yin_L_A0123_v1.md).
+[S68](Yin_S_A0068.md#route) gives [the first cohomology law](../ledger/Yin_L_A0125_v1.md) and [the polynomial column](../ledger/Yin_L_A0126_v1.md).
 The [positive-time bound and the initial singular distribution](../ledger/Yin_L_A0118_v1.md) led to the [two-corner tests](../ledger/Yin_L_A0119_v1.md) of [S64](Yin_S_A0064.md#route).
 In parallel, the [central polynomial test](../ledger/Yin_L_A0121_v1.md) removes a larger-ring hypothesis in the scalar comparison and yields the [power growth result](../ledger/Yin_L_A0122_v1.md).
+The [constraints on the regular translates](../ledger/Yin_L_A0124_v1.md) still permit the independent-coordinate relations.
+Compare (i) a derivative with augmentation on the right that acts on the entire first cohomology, and (ii) a derivative with the two regular actions at a possibly singular matrix.
+Test which statements about the exact kernels survive that change.
 Keep these supplemental proofs and their reviews separate from the contract chain.
 
 ## Evidence Pointers

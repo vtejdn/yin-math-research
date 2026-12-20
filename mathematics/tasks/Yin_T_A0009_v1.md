@@ -133,11 +133,17 @@ On 20 December 2026 Yin authorized classical commutative spectral theorems as ea
   [C896](../claims/Yin_C_A0896_v1.md#decision-reviewed-continuous-maps) recovers a normal star representation from continuity in measure.
   [C897](../claims/Yin_C_A0897_v1.md#decision-reviewed-factorial-comparison) gives total variation and absolute continuity on factorial laws by either scalar tails or regularized logarithmic derivatives.
   [L120](../ledger/Yin_L_A0120_v1.md) records the stationarity and comparison arguments.
+  [L123](../ledger/Yin_L_A0123_v1.md) distinguishes normal extension, decay on separate conjugacy classes and weak containment of the regular free pair.
 - **Working milestone `(M0i)` (Singular values of a perturbation).**
   Recover the distribution at each order as in the perturbation theory of matrices.
   [C886](../claims/Yin_C_A0886_v1.md#decision-reviewed-jet-constant) gives the constant at any positive order and [C906](../claims/Yin_C_A0906_v1.md#decision-reviewed-quantile-profiles) gives the quantile distributions and uniform regularization.
   For free perturbations [C889](../claims/Yin_C_A0889_v1.md#decision-reviewed-flag-formula) bounds the order by the free rank.
   [L118](../ledger/Yin_L_A0118_v1.md) treats the initial time in S35 and [L119](../ledger/Yin_L_A0119_v1.md) the two kernel corners.
+- **Working milestone `(M0j)` (Continuity of a derivative and first cohomology).**
+  [C914](../claims/Yin_C_A0914_v1.md#decision-reviewed-cocycle-splitting) tests possible implementers by the singular tails of a cocycle.
+  [C915](../claims/Yin_C_A0915_v1.md#decision-reviewed-central-escape) recovers the inner central summand of a star derivation from scalar tests.
+  For the augmentation on the right, [L125](../ledger/Yin_L_A0125_v1.md) relates harmonic projection, a Marchenko–Pastur limit, the actual ranks of rectangular tests and recovery of the harmonic inner products at a single scale.
+  [L126](../ledger/Yin_L_A0126_v1.md) relates the derivative graph to polynomial columns of fixed size.
 - **Working milestone `(M1)` (Symmetric spectral model of two-sided scaling and HNN relations).**
   [C836](../claims/Yin_C_A0836_v1.md#decision-reviewed-two-windows), [C838](../claims/Yin_C_A0838_v1.md#decision-reviewed-relation-metrics) and [C839](../claims/Yin_C_A0839_v1.md#decision-reviewed-reduced-graph-law) treat the two output conventions, the cycle metric, natural extension and the scaling models of [L110 v6](../ledger/Yin_L_A0110_v6.md#proposition-scaling-hnn-wstar-versus-rational-generation).
   In the regular representation the ranks are integral over \(\mathbb C\) for \(\mathrm{BS}(m,2m)\), \(m\ge1\), and \(G_{\rm sc}\).
@@ -157,6 +163,7 @@ On 20 December 2026 Yin authorized classical commutative spectral theorems as ea
   On the [fixed torsion-free amalgam](../claims/Yin_C_A0834_v1.md#statement), compare [exact observations under reduced continuity](../claims/Yin_C_A0835_v1.md#decision-reviewed-exact-observations) with the [exact joint trace test](../claims/Yin_C_A0840_v1.md#decision-reviewed-trace-test).
   For the coefficient question [L121](../ledger/Yin_L_A0121_v1.md) explains the central polynomial test and the removal of the larger nilpotence bound in C783.
   [L122](../ledger/Yin_L_A0122_v1.md) compares the growth rates of the least rank denominators on powers of a fixed group, including torsion.
+  [L124](../ledger/Yin_L_A0124_v1.md) gives conditions on every annihilating row of a smallest fractional matrix of size at least two, as well as a scalar Fourier estimate.
   A remaining challenge is integrality for the canonical trace on \(V_*\) of [C561](../claims/Yin_C_A0561_v1.md#statement).
 - **Working milestone `(M5)` (Residues in presentation limits).**
   [C845](../claims/Yin_C_A0845_v1.md#decision-reviewed-logarithm-limits) gives the separate criteria for rank convergence and convergence to a finite logarithm.

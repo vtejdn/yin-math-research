@@ -842,6 +842,21 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0862](Yin_R_A0862_v1.md#finding) | The common exponential rate of rank denominators, uniform divisibility, prime valuations and integral tests on powers of a fixed group. | [v1](Yin_R_A0862_v1.md) |
 | [Yin_R_A0863](Yin_R_A0863_v1.md#finding) | Order-by-order quantile convergence and the exact integrability criterion for a uniform logarithmic approximation. | [v1](Yin_R_A0863_v1.md) |
 | [Yin_R_A0864](Yin_R_A0864_v1.md#finding) | Uniform short-time drift, fixed integral losses and the two moving extrema at common transcendental lamplighter parameters. | [v1](Yin_R_A0864_v1.md) |
+| [Yin_R_A0865](Yin_R_A0865_v1.md#finding) | Comparison with the regular law by central conjugacy coefficients and an abelian measure, including both fixed amalgam families. | [v1](Yin_R_A0865_v1.md) |
+| [Yin_R_A0866](Yin_R_A0866_v1.md#finding) | Conjugation averages, the simultaneous normal cut and removal of inverse letters at bounded marginal densities. | [v1](Yin_R_A0866_v1.md) |
+| [Yin_R_A0867](Yin_R_A0867_v1.md#finding) | Expansion of the support of every row killing a minimal fractional kernel in size at least two, and freeness for three labels. | [v1](Yin_R_A0867_v1.md) |
+| [Yin_R_A0868](Yin_R_A0868_v1.md#finding) | Normal extension of coefficients from finite tracial representations via the subgroup of finite conjugacy classes and separate decay on each other class. | [v1](Yin_R_A0868_v1.md) |
+| [Yin_R_A0869](Yin_R_A0869_v1.md#finding) | Uniform Gram estimates on finite supports, explicit scalar constants and the simultaneous diagonal tensor powers of one projection. | [v1](Yin_R_A0869_v1.md) |
+| [Yin_R_A0870](Yin_R_A0870_v1.md#finding) | A computable free-group test of weak containment, exponential norm separation and the effect of removing inverse letters. | [v1](Yin_R_A0870_v1.md) |
+| [Yin_R_A0871](Yin_R_A0871_v1.md#finding) | Triangular representations, a simultaneous mean for all scales, joining solutions and implementation at each positive moment order. | [v1](Yin_R_A0871_v1.md) |
+| [Yin_R_A0872](Yin_R_A0872_v1.md#finding) | Recovering the largest central cut of innerness by all asymptotic maximizers of singular tails on scalar self-adjoint contractions. | [v1](Yin_R_A0872_v1.md) |
+| [Yin_R_A0873](Yin_R_A0873_v1.md#finding) | First cohomology and circular combinations in C916 v1, with the necessary canonical trace convention in the Betti number example. | [v1](Yin_R_A0873_v1.md) |
+| [Yin_R_A0874](Yin_R_A0874_v1.md#finding) | Universal contractions in the augmentation ideal and the entire rectangular test of the dimension of a family of cocycles. | [v1](Yin_R_A0874_v1.md) |
+| [Yin_R_A0875](Yin_R_A0875_v1.md#finding) | The two covariance recursions, canonical trace and reweighting, Marchenko–Pastur density and rank convergence in C916 v2. | [v1](Yin_R_A0875_v1.md) |
+| [Yin_R_A0876](Yin_R_A0876_v1.md#finding) | Inversion of the harmonic energy distribution by one rectangular aspect ratio and bounded relative logarithms at two positive scales. | [v1](Yin_R_A0876_v1.md) |
+| [Yin_R_A0877](Yin_R_A0877_v1.md#finding) | Recovering the full harmonic Gram operator at one positive scale and the compressed spectral measure of the walk increments. | [v1](Yin_R_A0877_v1.md) |
+| [Yin_R_A0878](Yin_R_A0878_v1.md#finding) | Exact graph over the right kernel ideal and two sufficient conditions for the full graph, with the sharp bound on a fixed column. | [v1](Yin_R_A0878_v1.md) |
+| [Yin_R_A0879](Yin_R_A0879_v1.md#finding) | The fixed column for all Fox derivatives, fixed rectangular dimensions, the two word norm assumptions and all right linear observations. | [v1](Yin_R_A0879_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

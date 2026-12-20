@@ -126,6 +126,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_L_A0120](Yin_L_A0120_v1.md) | Stationary means and simultaneous unitarization, one random walk, continuous homomorphisms and scalar comparison of factorial measures. | [v1](Yin_L_A0120_v1.md) |
 | [Yin_L_A0121](Yin_L_A0121_v1.md) | A finite atom test removes the larger nilpotence assumption in scalar extension and gives local discreteness for the deletion criterion. | [v1](Yin_L_A0121_v1.md) |
 | [Yin_L_A0122](Yin_L_A0122_v1.md) | Integral and complex denominators have the same exponential growth on powers of any fixed group, with the finite normal part retained. | [v1](Yin_L_A0122_v1.md) |
+| [Yin_L_A0123](Yin_L_A0123_v1.md) | Classwise decay, simultaneous extraction of a normal cut, and a computable weak containment test with two choices of marks. | [v1](Yin_L_A0123_v1.md) |
+| [Yin_L_A0124](Yin_L_A0124_v1.md) | Where finite support equations, the canonical trace and torsion-freeness enter the estimates on a smallest fractional witness. | [v1](Yin_L_A0124_v1.md) |
+| [Yin_L_A0125](Yin_L_A0125_v1.md) | Central cut for a star derivation, a rectangular Marchenko–Pastur experiment for first cohomology and the spectral measure of harmonic inner products. | [v1](Yin_L_A0125_v1.md) |
+| [Yin_L_A0126](Yin_L_A0126_v1.md) | A polynomial column recovers all harmonic directions at linear speed and identifies the closed graph on a kernel ideal. | [v1](Yin_L_A0126_v1.md) |
 | [Yin_L_F0001](Yin_L_F0001_v1.md) | Original normal polynomial-domain contract comparison | [v1](Yin_L_F0001_v1.md) |
 | [Yin_L_F0002](Yin_L_F0002_v1.md) | Bounded Linearization: Exploratory Evidence | [v1](Yin_L_F0002_v1.md) |
 | [Yin_L_F0003](Yin_L_F0003_v1.md) | Boundedness after the Affiliated Main Theorem | [v1](Yin_L_F0003_v1.md) |

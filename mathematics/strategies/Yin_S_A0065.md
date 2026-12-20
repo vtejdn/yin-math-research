@@ -13,8 +13,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Classify the observable difference of two extreme ranks and test continuity of first derivatives. |
+| disposition | completed |
+| priority | The comparison separates normal extension from weak containment. A triangular extension implements continuous derivatives and the star case gives a central projection. |
 | parent | [S60](Yin_S_A0060.md#route) |
 
 ## Feedback and lineage
@@ -42,10 +42,11 @@ The center affects all tracial weights and is invisible to an unweighted list of
 
 ## Next Discriminating Step and Decision Conditions
 
-[L120](../ledger/Yin_L_A0120_v1.md) gives the stationary method and the [one-sided scalar test](../claims/Yin_C_A0897_v1.md#decision-reviewed-factorial-comparison).
-Determine how the comparison behaves at the two extreme ranks of [C834](../claims/Yin_C_A0834_v1.md#simultaneous-alternatives) and their mixtures.
-Test upper triangular extensions by continuous homomorphisms and use the exact form of the test to distinguish inner directions from arbitrary derivations.
+[L123](../ledger/Yin_L_A0123_v1.md) separates the two changes of trace, shows the role of the marks and gives both uniform choices of polynomials.
+The group and algebra tests in [C914](../claims/Yin_C_A0914_v1.md#decision-reviewed-cocycle-splitting) and the central projection for a [star derivation](../claims/Yin_C_A0915_v1.md#decision-reviewed-central-escape) answer the continuity question.
 The scalar coefficient question led to [S66](Yin_S_A0066.md#route).
+When the two representations differ, [S68](Yin_S_A0068.md#route) studies the actual quotient of an augmented derivative.
+The comparison of two marked measures does not itself impose any integrality condition on the regular one.
 
 ## Evidence Pointers
 

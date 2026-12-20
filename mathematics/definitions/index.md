@@ -52,6 +52,26 @@ The [two scalar densities](../claims/Yin_C_A0861_v1.md#two-densities) have disti
 [C879](../claims/Yin_C_A0879_v1.md#testing-mixtures-of-lists) specifies the common density and the half sum of left and right multiplication.
 [C880](../claims/Yin_C_A0880_v1.md#two-factorizations) gives the type two, group action and factorization conventions.
 
+### Comparing the regular trace and its translates
+
+[C908](../claims/Yin_C_A0908_v1.md#two-contributions) defines the common central zero projection of the word traces outside the subgroup of finite conjugacy classes.
+[C909](../claims/Yin_C_A0909_v1.md#positive-contractions) specifies the conjugation averages, length and normalization for the uniform choice of tests.
+[C911](../claims/Yin_C_A0911_v1.md#a-coefficient-test) defines normal extension for a positive coefficient and the separate threshold sets on each class.
+[C913](../claims/Yin_C_A0913_v1.md#a-norm-dichotomy) fixes the direction of weak containment and [the two markings](../claims/Yin_C_A0913_v1.md#the-two-markings).
+[C910](../claims/Yin_C_A0910_v1.md#a-finite-dimensional-rank-test) uses the closed span of finite support solutions and a summed group trace.
+[C912](../claims/Yin_C_A0912_v1.md#a-single-family-of-translates) specifies the normalization of all Gram blocks and the order of the group quotient.
+
+### Singular tails of derivatives and harmonic energy
+
+[C914](../claims/Yin_C_A0914_v1.md#two-representations) fixes the two-sided cocycle convention and [the solution above each positive cutoff](../claims/Yin_C_A0914_v1.md#a-mean-and-an-implementer).
+[C915](../claims/Yin_C_A0915_v1.md#a-central-projection-from-scalar-tests) defines the limiting maximal tail for a star derivation.
+[C916 v2](../claims/Yin_C_A0916_v2.md#a-family-of-cocycles) defines the weighted harmonic representative and its center-valued dimension, with [the rectangular Marchenko–Pastur normalization](../claims/Yin_C_A0916_v2.md#rectangular-tests).
+[C917](../claims/Yin_C_A0917_v1.md#the-escape-of-the-derivative) specifies division by the number of input blocks in the count of escaping singular values.
+[C918](../claims/Yin_C_A0918_v1.md#the-limit-equation) uses the normalized output partial trace and the summed center-valued trace on the original cocycle columns.
+[C919](../claims/Yin_C_A0919_v1.md#a-single-positive-scale) retains the input columns, with a second description by [the increments of walk energy](../claims/Yin_C_A0919_v1.md#a-spectral-measure-for-the-increments).
+[C920](../claims/Yin_C_A0920_v1.md#two-actions-and-a-projection) uses the kernel ideal of the right action for the closure in norm and measure.
+[C921](../claims/Yin_C_A0921_v1.md#a-fixed-universal-column) specifies the full free norm and the word budget for the polynomial column.
+
 ### Truncated pencils, singular scales and group-ring test bounds
 
 [C832](../claims/Yin_C_A0832_v1.md#all-finite-orders) defines \(T_p(A)\), its nullity \(b_p\) and the closed initial space \(E_p(A)\) over a finite tracial algebra.

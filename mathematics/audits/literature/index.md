@@ -555,3 +555,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [AK21 unaudited discovery overview](AK21/readme.md#unaudited-discovery-overview) | Isomorphisms of measurable operator rings for type II₁ algebras and automatic continuity. |
 | [BCS14 unaudited discovery overview](BCS14/readme.md#unaudited-discovery-overview) | Innerness of locally measure continuous derivations on the full algebra of locally measurable operators. |
 | [Sha25 unaudited discovery overview](Sha25/readme.md#unaudited-discovery-overview) | Lebesgue decomposition and the Radon–Nikodym density, Theorem 5.42. |
+| [MP05 unaudited discovery overview](MP05/readme.md#unaudited-discovery-overview) | An infinite stationary measure bound for lazy walks by the conductance profile. |
+| [QZ19 unaudited discovery overview](QZ19/readme.md#unaudited-discovery-overview) | Bernstein's sharp uniform bound for the derivative of a trigonometric polynomial. |

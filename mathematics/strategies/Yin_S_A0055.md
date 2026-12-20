@@ -13,8 +13,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | The commuting tests and comparison of factorial measures are established. Apply the comparison on the competing tracial points in S65. |
+| disposition | completed |
+| priority | Classical tests of the definitions, including the comparison of the two tracial measures on the fixed amalgam, have the indicated proofs and limitations. |
 | parent | [S50](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
@@ -53,7 +53,9 @@ On a general commuting holomorphic algebra the Brown measure formulas still need
 
 [S57](Yin_S_A0057.md#route) and [S58](Yin_S_A0058.md#route) give the [one-coordinate and common metric tests](../ledger/Yin_L_A0115_v1.md).
 [S59](Yin_S_A0059.md#route) and [S60](Yin_S_A0060.md#route) give the tests for integration in measure, including unbounded similarities.
-[S65](Yin_S_A0065.md#route) studies the [comparison of two laws](../ledger/Yin_L_A0120_v1.md#a-scalar-formula-for-two-laws) and recovery of the normal realization from a single direction of continuity.
+[S65](Yin_S_A0065.md#route) gives the [comparison of two laws](../ledger/Yin_L_A0120_v1.md#a-scalar-formula-for-two-laws) and recovery of the normal realization from a single direction of continuity.
+[L123](../ledger/Yin_L_A0123_v1.md) compares the normal cut with subgroup decay and with a common polynomial sequence in the regular norm.
+The derivative tests continue separately in [S68](Yin_S_A0068.md#route).
 
 ## Evidence Pointers
 

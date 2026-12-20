@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Use regular Fourier coefficients of the two kernels and the common right translates to test the first-order conclusions. |
+| priority | Use the entire family of annihilating group-ring rows together with the restrictions on the projected translates. The diagonal lower bound alone survives on arbitrary scalar projections. |
 | parent | [S63](Yin_S_A0063.md#route) |
 
 ## Feedback and lineage
@@ -43,11 +43,11 @@ Torsion-freeness and the regular representation must enter any claimed exclusion
 
 ## Next Discriminating Step and Decision Conditions
 
-The [strict scaling and weak rank tests](../ledger/Yin_L_A0119_v1.md) apply in particular to the [smallest fractional witnesses](../claims/Yin_C_A0892_v1.md#decision-reviewed-minimal-fractional-matrix).
-The same restrictions occur at noncanonical faithful points of [C834](../claims/Yin_C_A0834_v1.md#simultaneous-alternatives).
-Use the minimality conclusion on images with fewer columns to test projection of finite sets supported on cyclic and abelian subgroups.
-Then compare diagonal tensor powers, with the original trace and the same projection at every position.
-Require a quantitative consequence specific to the regular representation before interpreting this as an obstruction.
+[L124](../ledger/Yin_L_A0124_v1.md) gives the finite support obstruction, the uniform Gram bound for a single projection and the distinction between the regular and substituted representations.
+A matrix of smallest size at least two must satisfy [C910](../claims/Yin_C_A0910_v1.md#decision-reviewed-finite-rows) for all annihilating rows.
+For a scalar projection [C912](../claims/Yin_C_A0912_v1.md#decision-reviewed-translate-bounds) already holds without group-ring equations.
+Determine whether additional use of the same equation at many sites can rule out a finite support pattern left open by these two tests.
+Any exclusion must retain the difference between independent tensor coordinates and the common shift on the diagonal.
 
 ## Evidence Pointers
 

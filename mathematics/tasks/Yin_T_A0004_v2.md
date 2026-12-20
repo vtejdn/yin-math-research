@@ -66,6 +66,9 @@ These statements do not deduce marked continuity from \(\mathsf A\).
 [The fixed torsion-free amalgam](../claims/Yin_C_A0834_v1.md#simultaneous-alternatives) separates bounded probes from the joint trace condition.
 [C892](../claims/Yin_C_A0892_v1.md#decision-reviewed-minimal-fractional-matrix) shows the first compressed derivative has a bounded scaling at a smallest fractional witness.
 This also holds for faithful noncanonical points, so that conclusion alone cannot prove integrality.
+[C910](../claims/Yin_C_A0910_v1.md#decision-reviewed-finite-rows) proves expansion for every annihilating row when the smallest size is at least two.
+[C912](../claims/Yin_C_A0912_v1.md#decision-reviewed-translate-bounds) gives uniform estimates for all projected translates on specified finite supports and on high diagonal powers.
+[L124](../ledger/Yin_L_A0124_v1.md) explains the use of torsion-freeness and the missing implication for relations on independent coordinates.
 At a finite smaller denominator [C900](../claims/Yin_C_A0900_v1.md#algebraically-closed-coefficients) removes the larger nilpotence hypothesis for the maximal specialization formula.
 The smaller rank statement and its central test remain substantive conditions.
 
