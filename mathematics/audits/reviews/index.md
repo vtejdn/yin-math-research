@@ -781,6 +781,17 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0801](Yin_R_A0801_v1.md#finding) | Independent check of the covariance bounds, fixed-alphabet examples and finite stopping criterion in C846. | [v1](Yin_R_A0801_v1.md) |
 | [Yin_R_A0802](Yin_R_A0802_v1.md#finding) | Joint spectral mass, metric equality, the largest abelian summand and classical inversion in C847. | [v1](Yin_R_A0802_v1.md) |
 | [Yin_R_A0803](Yin_R_A0803_v1.md#finding) | Trace-norm localization with insertions and recovery of the relative commutant by iteration in C848. | [v1](Yin_R_A0803_v1.md) |
+| [Yin_R_A0804](Yin_R_A0804_v1.md#finding) | Factorial measures from heat iterations, their transport, and shared versus independent tensor tests in C849. | [v1](Yin_R_A0804_v1.md) |
+| [Yin_R_A0805](Yin_R_A0805_v1.md#finding) | Spectral criterion for continuity of factorial measures, limit classification and exact marginal tests in C850. | [v1](Yin_R_A0805_v1.md) |
+| [Yin_R_A0806](Yin_R_A0806_v1.md#finding) | Uniform small positive singular tails and a jump of the central projection at fixed free ranks and fixed marginals in C851. | [v1](Yin_R_A0806_v1.md) |
+| [Yin_R_A0807](Yin_R_A0807_v1.md#finding) | Unconditional generic rank of a holomorphic matrix curve, the plateau test, and the argument principle in C852. | [v1](Yin_R_A0807_v1.md) |
+| [Yin_R_A0808](Yin_R_A0808_v1.md#finding) | Projective degree bound, global normalization and the common lower bound for all weak limits of the regularized measures in C853. | [v1](Yin_R_A0808_v1.md) |
+| [Yin_R_A0809](Yin_R_A0809_v1.md#finding) | Scope objection to C854 v1 on commuting coefficient entries and the check of the projective, averaging and matrix-fiber formulas. | [v1](Yin_R_A0809_v1.md) |
+| [Yin_R_A0810](Yin_R_A0810_v1.md#finding) | Full independent check of C854 v2, including the corrected scalar criterion and refutation of its unqualified v1 inclusion. | [v1](Yin_R_A0810_v1.md) |
+| [Yin_R_A0811](Yin_R_A0811_v1.md#finding) | Every rotation-invariant probability as a limit of one pencil, with the whole division rank and prescribed determinant-class approximations in C855. | [v1](Yin_R_A0811_v1.md) |
+| [Yin_R_A0812](Yin_R_A0812_v1.md#finding) | One torsion-free finite presentation with the full regular division rank, exact vertex traces and variable Brown multiplicity in C856. | [v1](Yin_R_A0812_v1.md) |
+| [Yin_R_A0813](Yin_R_A0813_v1.md#finding) | Matrix holomorphic pushforward, a rank inequality and the complete scalar test for rank equality in C857. | [v1](Yin_R_A0813_v1.md) |
+| [Yin_R_A0814](Yin_R_A0814_v1.md#finding) | Local normality test, weighted cycles, and separation of unstarred and starred probes in C858. | [v1](Yin_R_A0814_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

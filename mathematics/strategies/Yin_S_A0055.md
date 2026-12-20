@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | First tests for a proposed definition, by Yin's direction on 20 December 2026. |
+| priority | The first three classical checks are complete. S57 tests when the scalar measure lifts to spectral integration of the operator. |
 | parent | [S50](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
@@ -46,10 +46,13 @@ A small singular value may carry a large logarithmic weight even if no finite-or
 
 ## Next Discriminating Step and Decision Conditions
 
-Prove a sharp normalization and inversion theorem, including its equality and limiting cases.
-For holomorphic probes, require an example or theorem simultaneously at all matrix sizes.
-For multiplicities, identify the part counted by all finite jets, check agreement on classical fibers and determine whether any remaining mass can occur.
-Move a test to the working definition only if it yields a recovery formula, an intrinsic equality criterion or a separating example at the stated scope.
+The [comparison of the first three tests](../ledger/Yin_L_A0114_v1.md) gives the answers from [C847](../claims/Yin_C_A0847_v1.md#decision-reviewed-joint-mass) through [C858](../claims/Yin_C_A0858_v1.md#decision-reviewed-weighted-cycles).
+The recovered scalar measure is sufficient for a normal element.
+On a general commuting holomorphic algebra the Brown measure formulas still need an extra scalar kernel test for a rank formula.
+[S56](Yin_S_A0056.md#route) specifies precisely the multiplicity guarantees and the two failures of unrestricted singular limits.
+
+[S57](Yin_S_A0057.md#route) will test a stronger recovery requirement.
+Seek a criterion guaranteeing the Borel calculus, equality of all rank counts, and a quantitative measurement of the cost of making the decomposition orthogonal.
 
 ## Evidence Pointers
 

@@ -13,8 +13,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Use central traces to test spectral decomposition and use one marked generator to test primality. The fixed covariance and presentation-limit tests are complete. |
+| disposition | paused |
+| priority | The concrete covariance, presentation, factorial and holomorphic rank tests are complete. The unrestricted height problem is deferred while S57 tests spectral integration. |
 | parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
@@ -55,17 +55,16 @@ This substrategy addresses the potential–rank duality, quantization, and prese
 
 ## Next Discriminating Step and Decision Conditions
 
-On 20 December 2026 [C846](../claims/Yin_C_A0846_v1.md#decision-reviewed-covariance) settled the fixed-alphabet test.
+[C846](../claims/Yin_C_A0846_v1.md#decision-reviewed-covariance) settles the fixed-alphabet test.
 The entire rank point and all expected scalar Gram matrices on a finite alphabet can agree while the logarithm varies down to minus infinity.
-The same proof determines when the growing word spaces give a finite equality.
-[C845](../claims/Yin_C_A0845_v1.md#decision-reviewed-logarithm-limits) separates the two radial tests on increasing canonical presentations.
-Both answers require retaining the scale of the observations.
+[C845](../claims/Yin_C_A0845_v1.md#decision-reviewed-logarithm-limits) separates the radial tests on increasing canonical presentations.
+[C849](../claims/Yin_C_A0849_v1.md#decision-reviewed-factorial-resolution) and [C851](../claims/Yin_C_A0851_v1.md#decision-reviewed-free-center) show what is recovered by the trace decomposition and why it need not be continuous even at fixed division rank.
+[C857](../claims/Yin_C_A0857_v1.md#decision-reviewed-holomorphic-rank) supplies a scalar criterion for commuting arrays.
+[C858](../claims/Yin_C_A0858_v1.md#decision-reviewed-weighted-cycles) rules out using unstarred primality alone for the full marked star algebra.
 
-Together with [S55](Yin_S_A0055.md#route), determine the precise role of the center-valued trace.
-Compare the decomposition into factorial laws with the decomposition of their ranks.
-A successful duality must remember enough data for the logarithmic terms in each fiber and their integrability across fibers.
-Test whether the center and the division rank can already be read from unstarred holomorphic probes.
-None of the tests so far determines integrality on the universal group.
+Resume the height question if a proposed family controls the small positive singular tail beyond the ranks and any fixed alphabet of scalar covariances.
+The next test is the comparison in C846 for the same alphabet, followed by C855 if the proposal uses a continuous choice of logarithmic measure.
+No subordinate strategy is on hold here.
 
 ## Evidence Pointers
 

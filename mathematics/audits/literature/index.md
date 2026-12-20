@@ -536,3 +536,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [KR12b unaudited discovery overview](KR12b/readme.md#unaudited-discovery-overview) | Baumslag’s metabelian group and lamplighter subgroups of its torsion variants. |
 | [CLV23 unaudited discovery overview](CLV23/readme.md#unaudited-discovery-overview) | Quadratic gap for Hermitian matrices and the column of coordinate differences. |
 | [CLL25 unaudited discovery overview](CLL25/readme.md#unaudited-discovery-overview) | Quadratic and Clifford gaps for self-adjoint tuples in a unital C*-algebra. |
+| [BR26 unaudited discovery overview](BR26/readme.md#unaudited-discovery-overview) | The tracial simplex of a unital C*-algebra and the center-valued trace. |
+| [ISV25 unaudited discovery overview](ISV25/readme.md#unaudited-discovery-overview) | Poulsen trace spaces, factor perturbations in free products and the diffuse case. |
+| [Den11 unaudited discovery overview](Den11/readme.md#unaudited-discovery-overview) | Determinants and the Brown measure of a scalar weighted shift over an ergodic transformation. |
+| [CDSZ20/Yin_U001](CDSZ20/Yin_U001.md#cdsz20-u001) | Joint Brown probability, support and scalar holomorphic pushforward under the generated Banach algebra convention. |

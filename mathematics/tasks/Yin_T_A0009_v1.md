@@ -98,12 +98,17 @@ On 20 December 2026 Yin authorized classical commutative spectral theorems as ea
   Recover the joint projection measure, its support by approximate eigenvectors and its pushforward under continuous maps.
   [C847](../claims/Yin_C_A0847_v1.md#decision-reviewed-joint-mass) identifies the surviving mass for heat, cutoff and inverse-power tests.
   [C848](../claims/Yin_C_A0848_v1.md#decision-reviewed-localization) recovers conditional expectation and the center-valued trace by separate localization.
+  [C849](../claims/Yin_C_A0849_v1.md#decision-reviewed-factorial-resolution) resolves a trace into factorial laws, with [a continuity criterion](../claims/Yin_C_A0850_v1.md#decision-reviewed-central-continuity) and [a discontinuity at fixed free ranks](../claims/Yin_C_A0851_v1.md#decision-reviewed-free-center).
 - **Working milestone `(M0b)` (Spectral mapping and the involution).**
-  Test holomorphic and rational functional calculus against the measured spectrum of one normal generator.
-  Determine what all unstarred matrix probes can miss about normality and the division rank of the generated star algebra.
+  [C854 v2](../claims/Yin_C_A0854_v2.md#decision-reviewed-divisor) gives rational changes of parameter and normal spectral mapping.
+  [C857](../claims/Yin_C_A0857_v1.md#decision-reviewed-holomorphic-rank) treats matrices over a commuting holomorphic algebra and reduces equality of the rank integral at all sizes to scalar tests.
+  [C858](../claims/Yin_C_A0858_v1.md#decision-reviewed-weighted-cycles) detects normality by differentiation and shows what the holomorphic information can miss after adjoining adjoints.
 - **Working milestone `(M0c)` (Argument principle and multiplicity).**
-  Compare logarithmic masses, contour integrals and the multiplicities of finite jets for analytic pencils.
-  Require agreement on classical fibers and test what happens when the inverse is unbounded.
+  [C852](../claims/Yin_C_A0852_v1.md#decision-reviewed-analytic-count) gives generic rank on every disk, the contour count and an exact finite test for a prescribed generic nullity.
+  [C853](../claims/Yin_C_A0853_v1.md#decision-reviewed-projective-count) bounds all algebraic multiplicities by the grade times the maximum rank and retains them in every analytic limit.
+  [C855](../claims/Yin_C_A0855_v1.md#decision-reviewed-all-radial-limits) and [C856](../claims/Yin_C_A0856_v1.md#decision-reviewed-fractional-mass) separate nonuniqueness of the measure from excess mass in a unique Brown measure at two different noncanonical traces.
+- **Working milestone `(M0d)` (Spectral integration for a single element).**
+  [S57](../strategies/Yin_S_A0057.md#route) asks when the Cauchy transform determines a countably additive idempotent measure integrating to the operator itself, with trace norm control.
 - **Working milestone `(M1)` (Symmetric spectral model of two-sided scaling and HNN relations).**
   [C836](../claims/Yin_C_A0836_v1.md#decision-reviewed-two-windows), [C838](../claims/Yin_C_A0838_v1.md#decision-reviewed-relation-metrics) and [C839](../claims/Yin_C_A0839_v1.md#decision-reviewed-reduced-graph-law) treat the two output conventions, the cycle metric, natural extension and the scaling models of [L110 v6](../ledger/Yin_L_A0110_v6.md#proposition-scaling-hnn-wstar-versus-rational-generation).
   In the regular representation the ranks are integral over \(\mathbb C\) for \(\mathrm{BS}(m,2m)\), \(m\ge1\), and \(G_{\rm sc}\).

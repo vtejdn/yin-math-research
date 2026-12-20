@@ -16,6 +16,14 @@ The [rational charts](../claims/Yin_C_A0844_v1.md#ranks-and-rational-charts) use
 [C847](../claims/Yin_C_A0847_v1.md#integrated-heat-and-joint-spectral-mass) fixes the metric and normalization for joint spectral mass.
 [C848](../claims/Yin_C_A0848_v1.md#recovering-the-full-relative-commutant) distinguishes simultaneous localization from iterating the single-coordinate maps.
 
+### Factorial and analytic spectral measures
+
+[C849](../claims/Yin_C_A0849_v1.md#factorial-resolution-of-a-marked-law) uses the center-valued traces of words to parametrize the factorial resolution.
+The [two-copy test](../claims/Yin_C_A0849_v1.md#a-diagonal-test-of-fiber-size) uses a spatial tensor product, and the [continuity test](../claims/Yin_C_A0850_v1.md#a-criterion-for-any-convergent-sequence) uses both actions on the same tracial Hilbert space.
+[C852](../claims/Yin_C_A0852_v1.md#nullities-and-the-potential-of-a-curve) defines the adjusted logarithm of a curve and the jet count in excess of generic nullity.
+[C853](../claims/Yin_C_A0853_v1.md#two-measures-on-the-projective-line) gives the projective normalization, with [change of parameters and of traces](../claims/Yin_C_A0854_v2.md#change-of-parameter-and-change-of-trace).
+[C857](../claims/Yin_C_A0857_v1.md#holomorphic-matrices) uses the [CDSZ20 convention](../audits/literature/CDSZ20/Yin_U001.md#cdsz20-u001) on the generated commutative Banach algebra.
+
 ### Truncated pencils, singular scales and group-ring test bounds
 
 [C832](../claims/Yin_C_A0832_v1.md#all-finite-orders) defines \(T_p(A)\), its nullity \(b_p\) and the closed initial space \(E_p(A)\) over a finite tracial algebra.
