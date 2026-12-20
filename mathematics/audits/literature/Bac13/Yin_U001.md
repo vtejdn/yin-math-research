@@ -22,3 +22,13 @@ This is the greedy comparison used for the [diagonal traces in C692](../../../cl
 There the prefix bound is the trace dimension of the image on the chosen coordinates.
 The local proof uses prefix inequalities and separation directly.
 No conclusion here requires a full audit of the monograph or a claim that the same wording occurs in the journal edition.
+
+## Coordinate upper bounds
+
+On 20 December 2026 UTC I read [Proposition B.4 and its proof, printed p. 155, PDF p. 157](../../../literature/pdf/Bac13--arxiv-v2.pdf#page=157).
+For a normalized submodular function \(g\) on a finite ground set and a modular function \(h\), the minimum of \(g(J)+h(A\setminus J)\) over \(J\subseteq A\) is submodular in \(A\).
+Its submodular polyhedron consists exactly of the points in that of \(g\) subject to the additional coordinate bounds from \(h\).
+This follows by taking the union and intersection of minimizing subsets and using the modular identity, then testing the two extreme subsets in the resulting inequalities.
+With \(g\) nondecreasing and \(h\) nonnegative on singletons, the minimum is nondecreasing by intersecting candidates with a smaller set, so the greedy increments above are nonnegative.
+This is the finite pointwise formula in [C1019 v2](../../../claims/Yin_C_A1019_v2.md#allocations-with-upper-bounds).
+The argument there treats the conditional and countable versions directly.

@@ -948,6 +948,14 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0968](Yin_R_A0968_v1.md#finding) | Fixed conjugacy classes, the linear and quadratic tests for largest ranks and the criterion on full unitary groups with no abelian summands. | [v1](Yin_R_A0968_v1.md) |
 | [Yin_R_A0969](Yin_R_A0969_v1.md#finding) | Disjoint corners, simultaneous powers and alternating words in a diffuse abelian algebra, including the singular maximal abelian case and the preprint endpoint check. | [v1](Yin_R_A0969_v1.md) |
 | [Yin_R_A0970](Yin_R_A0970_v1.md#finding) | All unitary groups with prescribed commutation, the quadratic obstruction on an amplification and the sole distinction between two simultaneous tests. | [v1](Yin_R_A0970_v1.md) |
+| [Yin_R_A0971](Yin_R_A0971_v1.md#finding) | Cost of a rank variation, an invertible matrix of left multiples and the central polynomial test for arbitrary Sylvester extensions. | [v1](Yin_R_A0971_v1.md) |
+| [Yin_R_A0972](Yin_R_A0972_v1.md#finding) | Primary chains with projective multiplicities and conversion to a central companion matrix after amplification by the irreducible degree. | [v1](Yin_R_A0972_v1.md) |
+| [Yin_R_A0973](Yin_R_A0973_v1.md#finding) | The restriction homeomorphism and pointwise order on central polynomial and Laurent extensions with fixed tracial base rank. | [v1](Yin_R_A0973_v1.md) |
+| [Yin_R_A0974](Yin_R_A0974_v1.md#finding) | Operator realization of every abstract extension by a central variable, weight functions on the center, and closure of the extreme points. | [v1](Yin_R_A0974_v1.md) |
+| [Yin_R_A0975](Yin_R_A0975_v1.md#finding) | Exact signed rank differences at every degree, balanced bases over cut centers and the unrestricted supremum on individual central polynomials. | [v1](Yin_R_A0975_v1.md) |
+| [Yin_R_A0976](Yin_R_A0976_v1.md#finding) | Normal realizations and the obstruction to bounded centrality in the first version, including the forced unbounded example. | [v1](Yin_R_A0976_v1.md) |
+| [Yin_R_A0977](Yin_R_A0977_v1.md#finding) | Normal realizations on arbitrary Borel sets with central affiliation, the norm bound, and the refutation of unconditional bounded centrality. | [v1](Yin_R_A0977_v1.md) |
+| [Yin_R_A0978](Yin_R_A0978_v1.md#finding) | The attainable pairs of directed bounds, distance to all normal realizations on a spectral set and simultaneous allocation in C1019 v2. | [v1](Yin_R_A0978_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

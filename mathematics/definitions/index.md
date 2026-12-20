@@ -154,6 +154,11 @@ The [two scalar densities](../claims/Yin_C_A0861_v1.md#two-densities) have disti
 [C1007](../claims/Yin_C_A1007_v1.md#conditional-atoms) defines the largest conditional mass, and [C1008](../claims/Yin_C_A1008_v1.md#data-and-comparison) specifies the order of the scalar tests.
 [C1009](../claims/Yin_C_A1009_v1.md#internal-conjugation-and-the-reduced-evaluation) defines the active parts of conjugated families and [C1010](../claims/Yin_C_A1010_v1.md#a-criterion-with-three-conditions) prescribes the conjugacy classes.
 [C1011](../claims/Yin_C_A1011_v1.md#disjoint-corners) uses embedding through different units and [C1012](../claims/Yin_C_A1012_v1.md#prescribed-unitary-groups) states the projection test for the full unitary groups.
+[C1013](../claims/Yin_C_A1013_v1.md#rings-and-the-cost-of-a-variation) specifies the subring and rank cost of a variation.
+[C1014](../claims/Yin_C_A1014_v1.md#central-tests) uses Halperin's pure irreducibles and [C1015](../claims/Yin_C_A1015_v1.md#restriction-and-order) fixes the two spaces of extensions and their numerical order.
+[C1016](../claims/Yin_C_A1016_v1.md#rings-and-central-functions) distinguishes the two centers used in computing the weights.
+[C1017](../claims/Yin_C_A1017_v1.md#distances) fixes the normalization for the degree bounds.
+[C1018 v2](../claims/Yin_C_A1018_v2.md#admissible-spectral-values) specifies a normal realization and the available root events, and [C1019 v2](../claims/Yin_C_A1019_v2.md#four-values-from-the-root-events) uses their conditional probabilities in the distance problem.
 
 ### Truncated pencils, singular scales and group-ring test bounds
 

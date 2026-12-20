@@ -21,3 +21,13 @@ I did not recheck the full classification in Section 5 or the external module th
 [Proposition 4.3 on p. 18](../../../literature/pdf/JL20--arxiv-v1.pdf#page=18) gives rank dimension zero for a finite length module torsion-free over the center in a left Noetherian almost simple ring of left Krull dimension at least one.
 The ordinary polynomial case on [p. 26](../../../literature/pdf/JL20--arxiv-v1.pdf#page=26) also records generation of two-sided ideals by central elements.
 I checked these statements for comparison with the simple cyclic module and the degree calculation in [C898](../../claims/Yin_C_A0898_v1.md#one-variable).
+
+### Dedekind domains
+
+On 20 December 2026 UTC I read the rank labels and values on [pp. 12–14](../../../literature/pdf/JL20--arxiv-v1.pdf#page=12) and inspected [Theorem 3.5 and the coefficient computation on pp. 15–16](../../../literature/pdf/JL20--arxiv-v1.pdf#page=15) of arXiv v1.
+For a Dedekind domain that is not a field, the fraction field rank and the ranks indexed by a maximal ideal and positive integer are extreme.
+Each rank has a unique countable convex decomposition into these.
+On the quotient by the \(k\)-th power of the chosen ideal, the module dimension for label \(j\) is \(\min(j,k)/j\).
+The formula for the weights uses the successive decreases of the increments of these dimensions.
+This applies in particular to the polynomial and Laurent polynomial rings over the field \(Z\) when the center of the base ring in [C1016](../../../claims/Yin_C_A1016_v1.md#extreme-points) is a field.
+I checked the identification of the labels and their normalization for this comparison, without auditing the classification proof in its full generality.

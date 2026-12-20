@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Seek uniqueness by restriction to the polynomial ring over the affiliated center, even on a type II summand. |
+| disposition | completed |
+| priority | The central tests determine and realize all ranks, with exact distances and a criterion for normal realization. |
 | parent | [S87](Yin_S_A0087.md#route) |
 
 ## Feedback and lineage
@@ -43,9 +43,9 @@ Passing from the increasing and decreasing sequences for a pencil to a kernel in
 
 ## Next Discriminating Step and Decision Conditions
 
-Test the residual endomorphism first.
-If every central-variable kernel has dimension zero there, try to classify the remaining values by central functions and Jordan sizes and realize every admissible list.
-Keep the fixed trace restriction on the coefficients throughout.
+[S89](Yin_S_A0089.md#route) gives [the restriction result and operator realizations](../ledger/Yin_L_A0152_v1.md) over general regular subrings closed in rank.
+[L153](../ledger/Yin_L_A0153_v1.md) gives the sharp comparison on all matrices and at each degree, and both directed bounds for the closest normal realization on a prescribed set.
+The criterion for boundedness uses the corrected [C1018 v2](../claims/Yin_C_A1018_v2.md#decision-reviewed-normal-realization).
 
 ## Evidence Pointers
 

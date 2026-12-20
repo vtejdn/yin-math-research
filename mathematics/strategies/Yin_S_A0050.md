@@ -81,7 +81,8 @@ The two chosen approximations may agree asymptotically on all relative inverse r
 [S85](Yin_S_A0085.md#route) gives [the finite splitting and the complete two-arrow rank space](../ledger/Yin_L_A0148_v1.md) and [two matrices for uniform substitution](../ledger/Yin_L_A0149_v1.md).
 [S86](Yin_S_A0086.md#route) gives [the exact role of a prescribed support](../ledger/Yin_L_A0150_v1.md).
 [S87](Yin_S_A0087.md#route) gives [the conditional atom order and the quadratic test for all internal ranks](../ledger/Yin_L_A0151_v1.md).
-[S88](Yin_S_A0088.md#route) asks for the full space of extensions over a central variable.
+[S88](Yin_S_A0088.md#route) and [S89](Yin_S_A0089.md#route) give [all extensions by a central variable](../ledger/Yin_L_A0152_v1.md) and [the distance to normal realizations](../ledger/Yin_L_A0153_v1.md).
+[S90](Yin_S_A0090.md#route) tests this comparison on the field of definition of one regular group rank.
 Compare the conditional law of S71 with the ordinary conditional expectation onto the diagonal subgroup in a direct product.
 Determine what remains of the coarse extension before forming the affiliated tensor product.
 Keep these supplemental proofs and their reviews separate from the contract chain.

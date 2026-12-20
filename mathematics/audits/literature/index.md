@@ -595,3 +595,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Del20 unaudited discovery overview](Del20/readme.md#unaudited-discovery-overview) | Classical conditional atomlessness and dyadic construction of an independent uniform variable. |
 | [Pop14b unaudited discovery overview](Pop14b/readme.md#unaudited-discovery-overview) | Alternating words in singular maximal abelian subalgebras and the precise tests of Theorem 4.1(a). |
 | [Pop14b/Yin_U001](Pop14b/Yin_U001.md#pop14b-u001) | Single powers in the endpoint convention of Lemmas 4.5 and 4.7 in arXiv v3 and the different tests of Theorem 4.1(a). |
+| [DR14 unaudited discovery overview](DR14/readme.md#unaudited-discovery-overview) | Second edition, Theorem 4B.5 on Ekeland’s variational principle in a complete metric space. |
+| [Hal62 unaudited discovery overview](Hal62/readme.md#unaudited-discovery-overview) | Von Neumann’s decomposition, independent successive images and density of algebraic elements, in Halperin’s journal version. |
+| [Hal63 unaudited discovery overview](Hal63/readme.md#unaudited-discovery-overview) | Pure irreducibility on central cuts, frequencies by second differences and Halperin’s similarity theorem. |
+| [DDV15 unaudited discovery overview](DDV15/readme.md#unaudited-discovery-overview) | Index sum and inverse eigenstructure for matrix polynomials of prescribed degree over an infinite field. |
