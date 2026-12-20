@@ -114,7 +114,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_L_A0107](Yin_L_A0107_v1.md) | Failure of the maximum in the filtration argument for dyadic heights | [v1](Yin_L_A0107_v1.md) |
 | [Yin_L_A0109](Yin_L_A0109_v1.md) | Operator-closure determinant boundaries and cross-domain arithmetic, circuit, and liberation mechanisms | [v1](Yin_L_A0109_v1.md) |
 | [Yin_L_A0110](Yin_L_A0110_v6.md) | Intrinsic Sylvester–KVV spectral architecture, gauge/fiber calibrations, Chebyshev GNS vacuum recovery, and W*-packing versus rank-preserving rational transformations | [v1](Yin_L_A0110_v1.md), [v2](Yin_L_A0110_v2.md), [v3](Yin_L_A0110_v3.md), [v4](Yin_L_A0110_v4.md), [v5](Yin_L_A0110_v5.md), [v6](Yin_L_A0110_v6.md) |
-| [Yin_L_A0111](Yin_L_A0111_v1.md) | Novikov's conjecture, l1-crossed-product assembly, and exact boundaries for the A-line Atiyah and determinant problems | [v1](Yin_L_A0111_v1.md) |
+| [Yin_L_A0111](Yin_L_A0111_v2.md) | Novikov's conjecture, l1-crossed-product assembly, and exact boundaries for the A-line Atiyah and determinant problems | [v1](Yin_L_A0111_v1.md), [v2](Yin_L_A0111_v2.md) |
 | [Yin_L_A0112](Yin_L_A0112_v1.md) | Normal logarithmic coefficients, the degree test and the change to a fixed rank loss | [v1](Yin_L_A0112_v1.md) |
 | [Yin_L_A0113](Yin_L_A0113_v1.md) | Trace data, projected solution spaces, two constructions for presentation limits and classical inversion | [v1](Yin_L_A0113_v1.md) |
 | [Yin_L_A0114](Yin_L_A0114_v1.md) | Three classical tests, the projected counts, two distinct spectral obstructions and the role of the involution | [v1](Yin_L_A0114_v1.md) |
