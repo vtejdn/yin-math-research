@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Determine how much of the classification can be realized from the given matrices using only a change of vanishing relative rank. |
+| disposition | completed |
+| priority | Every lower potential with the required moment is attainable by perturbing the given matrices within their asymptotic rank class. |
 | parent | [S73](Yin_S_A0073.md#route) |
 
 ## Feedback and lineage
@@ -46,11 +46,11 @@ The compression must work on its actual Schur blocks, with norm and relative ran
 
 ## Next Discriminating Step and Decision Conditions
 
-[L135](../ledger/Yin_L_A0135_v1.md) gives all lower potentials under vanishing normalized Hilbert–Schmidt error at the prescribed sizes.
-The distinguished upper limit can always be reached by a simultaneous change of vanishing relative rank and norm.
-For an arbitrary lower limit, the chosen pair in [C950](../claims/Yin_C_A0950_v1.md#an-exact-statement-on-the-two-approximations) has the same asymptotic ranks.
-Determine whether exact relative rank control is possible from the original sequence without the initial small norm change.
-Test first a law on one circle and then a law concentrated on a thin boundary with nontrivial harmonic measure.
+[L135](../ledger/Yin_L_A0135_v1.md) and [L136](../ledger/Yin_L_A0136_v1.md) give the necessary comparison, all lower-law constructions and the critical positive logarithmic moment.
+The first grouping separates the sites before a quantitative rank-one change.
+The second groups siblings before simultaneous compressions.
+The [logarithmic version](../claims/Yin_C_A0953_v1.md#decision-reviewed-log-prescription) also records why relative rank alone fails without tail control.
+The joint problem, where one cannot change coordinates independently, continues in [S75](Yin_S_A0075.md#route).
 
 ## Evidence Pointers
 

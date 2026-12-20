@@ -105,6 +105,21 @@ The [two scalar densities](../claims/Yin_C_A0861_v1.md#two-densities) have disti
 [C948](../claims/Yin_C_A0948_v1.md#a-finite-matrix-estimate) clips just the last singular values at a given perturbation rank and norm.
 [C949](../claims/Yin_C_A0949_v1.md#two-endpoint-laws) defines the finite polygon approximations for the order of potentials.
 [C950](../claims/Yin_C_A0950_v1.md#a-complete-order-criterion) distinguishes approximation in normalized Hilbert–Schmidt norm and the comparison of two matrices by relative rank.
+[C951](../claims/Yin_C_A0951_v1.md#original-matrices-and-relative-rank) uses the rank cost from the original sequence itself.
+[C952](../claims/Yin_C_A0952_v1.md#the-logarithmic-class) defines the weighted area functional and the logarithmic moment used in [C953](../claims/Yin_C_A0953_v1.md#statement).
+[C954](../claims/Yin_C_A0954_v1.md#three-regions-of-testing) defines the order near a compact set, the polynomial hull and the rational hull, used for [the two norm conditions](../claims/Yin_C_A0955_v1.md#local-order-and-norms-with-adjoints) and [the transfer to prescribed models](../claims/Yin_C_A0956_v1.md#consequence-for-prescribed-commuting-matrices).
+
+### Comparisons of tracial models at varying coefficients
+
+[C957](../claims/Yin_C_A0957_v1.md#two-partitions-of-the-circle) distinguishes a common output rescaling from relative changes of coefficients.
+[C958](../claims/Yin_C_A0958_v1.md#a-uniform-test) specifies the uniform affine test, the alphabet and the joint projection comparisons.
+[C959](../claims/Yin_C_A0959_v1.md#two-polynomial-values) gives the common-zero convention for line projections and [C960](../claims/Yin_C_A0960_v1.md#a-probability-estimate) the mean distance after linear tests of row pairs.
+[C961](../claims/Yin_C_A0961_v1.md#equivalence-for-the-original-matrices) compares simultaneous similarity in relative rank with distance to a unitary.
+[C962](../claims/Yin_C_A0962_v1.md#disjoint-models-of-the-regular-trace) specifies the normalization on the two representation spaces.
+[C963](../claims/Yin_C_A0963_v1.md#a-regular-limiting-representation) fixes the scalar normalization of free rational expressions.
+[C964](../claims/Yin_C_A0964_v1.md#pointwise-tests-and-graphs) uses graph convergence for affiliated tuples and [C965](../claims/Yin_C_A0965_v1.md#limits-of-the-projections) specifies the scalar inverse convention on the two evaluations.
+[C966](../claims/Yin_C_A0966_v1.md#rank-defects-and-uniformity) defines the rank defect and discrepancy and uses the [finite-rank-cycle invariant](#ranks-and-delta) at bounded tuples.
+[C967](../claims/Yin_C_A0967_v1.md#a-finite-bound) counts the ordinary ranks of an intertwiner and its \(d\) errors.
 
 ### Truncated pencils, singular scales and group-ring test bounds
 

@@ -69,6 +69,9 @@ The [constraints on the regular translates](../ledger/Yin_L_A0124_v1.md) still p
 [S73](Yin_S_A0073.md#route) identifies [similarity after a change of metric](../ledger/Yin_L_A0132_v1.md) and [normality with the original involution](../ledger/Yin_L_A0134_v1.md).
 [S74](Yin_S_A0074.md#route) gives [all possible limiting eigenvalue probabilities near a given model](../ledger/Yin_L_A0135_v1.md).
 The two chosen approximations may agree asymptotically on all relative inverse ranks while their eigenvalue limits differ.
+[L136](../ledger/Yin_L_A0136_v1.md) settles the comparison from the original matrices down to the logarithmic moment, and [S75](Yin_S_A0075.md#route) gives [the joint order and its support restrictions](../ledger/Yin_L_A0137_v1.md).
+[S76](Yin_S_A0076.md#route) classifies [uniformly comparable normal matrices](../ledger/Yin_L_A0138_v1.md).
+[S78](Yin_S_A0078.md#route) identifies [the continuity points of the uniform tests](../ledger/Yin_L_A0139_v1.md), and [S77](Yin_S_A0077.md#route) distinguishes [comparison from intertwining](../ledger/Yin_L_A0140_v1.md).
 Compare this law with the ordinary conditional expectation onto the diagonal subgroup in a direct product.
 Determine what remains of the coarse extension before forming the affiliated tensor product.
 Keep these supplemental proofs and their reviews separate from the contract chain.

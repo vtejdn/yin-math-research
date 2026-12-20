@@ -139,6 +139,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_L_A0133](Yin_L_A0133_v1.md) | Deterministic coefficients, finite supports, the finite-index constraint and exact removal of the added free directions. | [v1](Yin_L_A0133_v1.md) |
 | [Yin_L_A0134](Yin_L_A0134_v1.md) | Probability from clipped singular values, exact one-scale normality tests, and the second moment identity for affiliated inputs. | [v1](Yin_L_A0134_v1.md) |
 | [Yin_L_A0135](Yin_L_A0135_v1.md) | Scale-zero density, joint rank and norm budgets, polygon approximation and all eigenvalue limits near a fixed matrix sequence. | [v1](Yin_L_A0135_v1.md) |
+| [Yin_L_A0136](Yin_L_A0136_v1.md) | Realizing lower potentials in the original rank class, convergence by one logarithmic moment and the rank-only obstruction. | [v1](Yin_L_A0136_v1.md) |
+| [Yin_L_A0137](Yin_L_A0137_v1.md) | Joint order near polynomial and rational hulls, disk models and distinct rank constraints from coalescing labels. | [v1](Yin_L_A0137_v1.md) |
+| [Yin_L_A0138](Yin_L_A0138_v1.md) | Uniform affine slopes, one common matching and the rank classification of commuting normal matrix models. | [v1](Yin_L_A0138_v1.md) |
+| [Yin_L_A0139](Yin_L_A0139_v1.md) | Convergence on affiliated graphs, normalization at a matrix center and maximal Delta as the exact continuity condition. | [v1](Yin_L_A0139_v1.md) |
+| [Yin_L_A0140](Yin_L_A0140_v1.md) | Uniform comparisons versus intertwiners for exact torsion-free representations and for free limits with exact extra observations. | [v1](Yin_L_A0140_v1.md) |
 | [Yin_L_F0001](Yin_L_F0001_v1.md) | Original normal polynomial-domain contract comparison | [v1](Yin_L_F0001_v1.md) |
 | [Yin_L_F0002](Yin_L_F0002_v1.md) | Bounded Linearization: Exploratory Evidence | [v1](Yin_L_F0002_v1.md) |
 | [Yin_L_F0003](Yin_L_F0003_v1.md) | Boundedness after the Affiliated Main Theorem | [v1](Yin_L_F0003_v1.md) |

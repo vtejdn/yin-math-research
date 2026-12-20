@@ -169,6 +169,16 @@ On 20 December 2026 Yin authorized classical commutative spectral theorems as ea
   [C948](../claims/Yin_C_A0948_v1.md#decision-reviewed-two-budgets) gives a joint rank and norm criterion for recovering Brown probability.
   [C950](../claims/Yin_C_A0950_v1.md#decision-reviewed-eigenvalue-limits) characterizes all limits under vanishing normalized Hilbert–Schmidt changes at the given sizes.
   [L135](../ledger/Yin_L_A0135_v1.md) records how the probability and rank comparisons differ.
+- **Working milestone `(M0q)` (The original matrices and exact commutation).**
+  [L136](../ledger/Yin_L_A0136_v1.md) gives the one-coordinate classification in the logarithmic class with vanishing relative rank from the given matrices.
+  [L137](../ledger/Yin_L_A0137_v1.md) identifies joint eigenvalue limits by plurisubharmonic order near the polynomial hull, including all holomorphic matrix norm tests.
+  For full star norm convergence the criterion is exact on rationally convex supports.
+- **Working milestone `(M0r)` (Comparison of normal models).**
+  [L138](../ledger/Yin_L_A0138_v1.md) gives a single matching from the projected lines of polynomial pairs and characterizes simultaneous similarity approaching a unitary in norm with errors of vanishing relative rank.
+  The affine tests use arbitrary coefficients at each fixed size.
+- **Working milestone `(M0s)` (Continuity and identification).**
+  [L139](../ledger/Yin_L_A0139_v1.md) identifies maximal \(\Delta\) of bounded tuples with continuity of that uniform comparison under convergence of joint star moments on bounded sets.
+  [L140](../ledger/Yin_L_A0140_v1.md) separates tracial comparison from approximate intertwining for a torsion-free group and for free limits.
 - **Working milestone `(M1)` (Symmetric spectral model of two-sided scaling and HNN relations).**
   [C836](../claims/Yin_C_A0836_v1.md#decision-reviewed-two-windows), [C838](../claims/Yin_C_A0838_v1.md#decision-reviewed-relation-metrics) and [C839](../claims/Yin_C_A0839_v1.md#decision-reviewed-reduced-graph-law) treat the two output conventions, the cycle metric, natural extension and the scaling models of [L110 v6](../ledger/Yin_L_A0110_v6.md#proposition-scaling-hnn-wstar-versus-rational-generation).
   In the regular representation the ranks are integral over \(\mathbb C\) for \(\mathrm{BS}(m,2m)\), \(m\ge1\), and \(G_{\rm sc}\).

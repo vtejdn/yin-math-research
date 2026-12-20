@@ -569,3 +569,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin Sni02 U001](Sni02/Yin_U001.md#the-translate-and-the-varying-cutoff) | Interval for the translated polynomial evaluation in Lemma 2 and local cutoff conventions in Lemma 8, arXiv v4. |
 | [GKL20 unaudited discovery overview](GKL20/readme.md#unaudited-discovery-overview) | Successive spherical means and separation for transport in subharmonic order. |
 | [Per03 unaudited discovery overview](Per03/readme.md#unaudited-discovery-overview) | The characteristic polynomial derivative by orthogonal compression, with trace vectors for nonnormal matrices. |
+| [MMM+21 unaudited discovery overview](MMM%2B21/readme.md#unaudited-discovery-overview) | Simple-pole assignment of eigenvalues and the rank-one determinant identity, including the zero update. |
+| [Yin HS07 U002 on Lemma 2.23](HS07/Yin_U002.md#the-unitary-in-lemma-223) | Scalar failure of an equality in the proof of (2.54) and independent verification of the estimate (2.51) used for logarithmic tails. |
+| [DK01 unaudited discovery overview](DK01/readme.md#unaudited-discovery-overview) | Theorem 4.2 (1) on a bounded ball, including the two Bergman approximation bounds for plurisubharmonic functions. |
+| [ABR01 unaudited discovery overview](ABR01/readme.md#unaudited-discovery-overview) | Harmonic Function Theory, second edition, Theorem 3.1 for a positive harmonic function on the whole plane. |
+| [DF12 unaudited discovery overview](DF12/readme.md#unaudited-discovery-overview) | Theorem 1.1 on the Poisson envelope of a bounded continuous function on an open subset of complex Euclidean space. |
+| [Hsu20 unaudited discovery overview](Hsu20/readme.md#unaudited-discovery-overview) | Sampling a proposed packing to distinguish all pairs by finitely many test values. |
+| [S13 unaudited discovery overview](S13/readme.md#unaudited-discovery-overview) | Fiedler–Pták scaling by positive vertex weights under bounds on products around directed cycles. |
+| [PV21 unaudited discovery overview](PV21/readme.md#unaudited-discovery-overview) | Matrix centers, repeated substitutions, reachable columns and products of coefficient maps in the expansion. |

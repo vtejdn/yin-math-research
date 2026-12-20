@@ -886,6 +886,23 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0906](Yin_R_A0906_v1.md#finding) | Joint rank and norm budgets for recovering Brown probabilities, with a uniform exponential bound and the repeated shifts. | [v1](Yin_R_A0906_v1.md) |
 | [Yin_R_A0907](Yin_R_A0907_v1.md#finding) | Polygonal martingales for planar logarithmic order, including exact second moment cost and strong area convergence. | [v1](Yin_R_A0907_v1.md) |
 | [Yin_R_A0908](Yin_R_A0908_v1.md#finding) | Exact order criterion for eigenvalue limits at the original sizes, compression bounds and paired relative ranks. | [v1](Yin_R_A0908_v1.md) |
+| [Yin_R_A0909](Yin_R_A0909_v1.md#finding) | Prescribed eigenvalue limits within vanishing relative rank of the original matrices, including tests in a marked tuple. | [v1](Yin_R_A0909_v1.md) |
+| [Yin_R_A0910](Yin_R_A0910_v1.md#finding) | Spherical weight on logarithmic inputs, the scale-zero measure, the one-moment test and simultaneous recovery budgets. | [v1](Yin_R_A0910_v1.md) |
+| [Yin_R_A0911](Yin_R_A0911_v1.md#finding) | Eigenvalue prescriptions with only a logarithmic moment, including order at infinity and fixed relative rank class. | [v1](Yin_R_A0911_v1.md) |
+| [Yin_R_A0912](Yin_R_A0912_v1.md#finding) | Holomorphic and rational tests, plurisubharmonic order and simultaneous disk approximation for joint laws. | [v1](Yin_R_A0912_v1.md) |
+| [Yin_R_A0913](Yin_R_A0913_v1.md#finding) | Exactly commuting matrix tuples, simultaneous holomorphic norm limits, full star tests and the rational hull. | [v1](Yin_R_A0913_v1.md) |
+| [Yin_R_A0914](Yin_R_A0914_v1.md#finding) | Simultaneous interpolation close to unitaries under weak convergence and exact mass recovery on fixed polynomial zero sets. | [v1](Yin_R_A0914_v1.md) |
+| [Yin_R_A0915](Yin_R_A0915_v1.md#finding) | Coalescing spectral labels, distinct attainable joint laws and the separate uniformity of rank and metric tests. | [v1](Yin_R_A0915_v1.md) |
+| [Yin_R_A0916](Yin_R_A0916_v1.md#finding) | Uniform affine slopes, joint projected solutions on affiliated inputs and a necessary metric comparison for matrix similarities. | [v1](Yin_R_A0916_v1.md) |
+| [Yin_R_A0917](Yin_R_A0917_v1.md#finding) | A single permutation for all projected polynomial pairs from a uniform scalar integral comparison. | [v1](Yin_R_A0917_v1.md) |
+| [Yin_R_A0918](Yin_R_A0918_v1.md#finding) | Row exchanges, two-dimensional projection tests and diagonal scaling of interpolation matrices, including the probability estimates. | [v1](Yin_R_A0918_v1.md) |
+| [Yin_R_A0919](Yin_R_A0919_v1.md#finding) | Complete uniform comparison for commuting normal matrices and transport of exactly commuting perturbations, including the scope of the norm tests. | [v1](Yin_R_A0919_v1.md) |
+| [Yin_R_A0920](Yin_R_A0920_v1.md#finding) | Uniform comparison despite a persistent Hilbert–Schmidt gap between two disjoint families of torsion-free group representations. | [v1](Yin_R_A0920_v1.md) |
+| [Yin_R_A0921](Yin_R_A0921_v1.md#finding) | A finite matrix center and bounded changes of realization after scalar normalization of varying free rational functions. | [v1](Yin_R_A0921_v1.md) |
+| [Yin_R_A0922](Yin_R_A0922_v1.md#finding) | Pointwise affine tests and graph laws for affiliated tuples, including convergence of projected systems and regular inverses. | [v1](Yin_R_A0922_v1.md) |
+| [Yin_R_A0923](Yin_R_A0923_v1.md#finding) | Uniform slope comparison and compact rational limits of projected systems at full free field realizations. | [v1](Yin_R_A0923_v1.md) |
+| [Yin_R_A0924](Yin_R_A0924_v1.md#finding) | Maximal Delta, recovery of free rank under perturbations and continuity of the uniform spectral comparison. | [v1](Yin_R_A0924_v1.md) |
+| [Yin_R_A0925](Yin_R_A0925_v1.md#finding) | Quantitative rank separation with exact smooth measurements and uniform tracial comparison, including Hermitian and unitary examples. | [v1](Yin_R_A0925_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

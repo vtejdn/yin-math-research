@@ -60,3 +60,28 @@ The factorizations of a scalar shift, a power difference and the shifted inverse
 I also checked [Lemma 2.20, p. 19](../../../literature/pdf/HS07--author.pdf#page=19), which bounds \(\int\log^+|z|\,d\mu_T(z)\) by \(\tau\log^+|T|\), and [(2.18), p. 8](../../../literature/pdf/HS07--author.pdf#page=8), which identifies the left side with the circular average of the logarithmic potential on the unit circle.
 I accept these comparisons at statement and applicability depth.
 The power test of [C927](../../../claims/Yin_C_A0927_v1.md#what-a-single-power-sequence-can-force) supplies the direct factorizations and an alternative using (2.18), independent of the proof of Lemma 2.20.
+
+## The unitary in Lemma 2.23
+
+On 20 December 2026 UTC, following the independent check for C952, I inspected [the page image in the author edition, p. 21](../../../literature/pdf/HS07--author.pdf#page=21), and compared the text of [the journal version, p. 231](https://www.mscand.dk/article/download/15023/13018#page=23).
+I searched the title with the lemma number, (2.54), the positive logarithm and errata.
+Both inspected versions use \(S^2=U|S^2|\) and then identify \(\Delta(I+|S^2|)\) with \(\Delta(S^2+U^*)\).
+This last equality fails even for \(S=e^{i\pi/4}\) and \(U=i\), when it reads \(2=0\).
+The positive block itself remains positive with the indicated entries.
+For (2.54) use the positive block with \(U+S^2\) above the diagonal and \(U^*+(S^*)^2\) below it.
+Indeed the added block with identity diagonal and upper entry \(U\) is positive by unitarity, and \(S^2+U=U(I+|S^2|)\) gives the needed determinant exactly.
+The error concerns the adjoint in that step of the auxiliary argument.
+The stated inequalities survive.
+
+For reliance on Lemma 2.20 one can dispense with Lemma 2.23 altogether.
+Take any \(S\in M^\Delta\), use \(H(S)=\tau\log^+|S|\), and use the [power calculation of C927](../../../claims/Yin_C_A0927_v1.md#what-a-single-power-sequence-can-force) **before** its convergence assumption.
+By the power law, (2.18), the singular-value displacement by a scalar of modulus one and C927 (3),
+\[
+          n\int\log^+|w|\,d\mu_S(w)
+                 \le \log 2+H(S^n)\le\log 2+nH(S).
+\]
+Divide by \(n\) and let \(n\to\infty\).
+This gives (2.51) for every \(S\), including \(T/R\) in [C952](../../../claims/Yin_C_A0952_v1.md#logarithmic-tails-on-both-laws).
+The independent argument uses the circle formula, polynomial factorization and determinant multiplicativity on the logarithmic ring.
+It needs no inference from the iteration in (2.55).
+This corroboration and the two inspected versions settle the input used here, without a claim about a correction by the authors.
