@@ -48,6 +48,8 @@ A matrix of smallest size at least two must satisfy [C910](../claims/Yin_C_A0910
 For a scalar projection [C912](../claims/Yin_C_A0912_v1.md#decision-reviewed-translate-bounds) already holds without group-ring equations.
 Determine whether additional use of the same equation at many sites can rule out a finite support pattern left open by these two tests.
 Any exclusion must retain the difference between independent tensor coordinates and the common shift on the diagonal.
+[L127](../ledger/Yin_L_A0127_v1.md#what-this-imposes-on-the-presentation) supplies a simultaneous constraint in the actual regular closure on the product group.
+Test what the [conditional operator](../claims/Yin_C_A0932_v1.md#conditional-dimensions) can detect for a tensor of projections over the diagonal subgroup.
 
 ## Evidence Pointers
 

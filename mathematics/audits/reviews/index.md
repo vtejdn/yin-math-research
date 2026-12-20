@@ -857,6 +857,19 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0877](Yin_R_A0877_v1.md#finding) | Recovering the full harmonic Gram operator at one positive scale and the compressed spectral measure of the walk increments. | [v1](Yin_R_A0877_v1.md) |
 | [Yin_R_A0878](Yin_R_A0878_v1.md#finding) | Exact graph over the right kernel ideal and two sufficient conditions for the full graph, with the sharp bound on a fixed column. | [v1](Yin_R_A0878_v1.md) |
 | [Yin_R_A0879](Yin_R_A0879_v1.md#finding) | The fixed column for all Fox derivatives, fixed rectangular dimensions, the two word norm assumptions and all right linear observations. | [v1](Yin_R_A0879_v1.md) |
+| [Yin_R_A0880](Yin_R_A0880_v1.md#finding) | Transport of rank-preserving algebra representations and derivatives through relative inverses by lifting the graph systems. | [v1](Yin_R_A0880_v1.md) |
+| [Yin_R_A0881](Yin_R_A0881_v1.md#finding) | All coarse affiliated group derivations extend through the regular closure, with exact Jacobian factorization and distinct growth in the two actions. | [v1](Yin_R_A0881_v1.md) |
+| [Yin_R_A0882](Yin_R_A0882_v1.md#finding) | A rank measure for each matrix over a central function algebra, disintegration over the germs, extremality and scalar lower semicontinuity. | [v1](Yin_R_A0882_v1.md) |
+| [Yin_R_A0883](Yin_R_A0883_v1.md#finding) | Classification on a smooth interval, finite and infinite Taylor orders, and the tests for continuous realization and polynomial growth. | [v1](Yin_R_A0883_v1.md) |
+| [Yin_R_A0884](Yin_R_A0884_v1.md#finding) | Measuring the Brown law and all matrix logarithms of an affiliated calculus by scalar ranks and compact cut projections. | [v1](Yin_R_A0884_v1.md) |
+| [Yin_R_A0885](Yin_R_A0885_v1.md#finding) | Brown spectral mapping from separate power subsequences with logarithmic integrability only at the given matrix. | [v1](Yin_R_A0885_v1.md) |
+| [Yin_R_A0886](Yin_R_A0886_v1.md#finding) | Smooth interval calculus for filtered trace-preserving representations, generalized ranks and the linear twist criterion. | [v1](Yin_R_A0886_v1.md) |
+| [Yin_R_A0887](Yin_R_A0887_v1.md#finding) | How two support projections and two graph terms change the logarithm with zero omitted. | [v1](Yin_R_A0887_v1.md) |
+| [Yin_R_A0888](Yin_R_A0888_v1.md#finding) | Two-sided regular rank comparison by a single intertwining error, including measurable affiliated fields. | [v1](Yin_R_A0888_v1.md) |
+| [Yin_R_A0889](Yin_R_A0889_v1.md#finding) | Weighted boundary infimum on changes of basis and total variation on complete flags for twisted ranks. | [v1](Yin_R_A0889_v1.md) |
+| [Yin_R_A0890](Yin_R_A0890_v1.md#finding) | The least distribution in convex order of a conditional projection, rigidity of the levels and preservation of free ranks. | [v1](Yin_R_A0890_v1.md) |
+| [Yin_R_A0891](Yin_R_A0891_v1.md#finding) | Conditional dimensions at every incidence and the equivalence between compatibility and rank preservation on the fold. | [v1](Yin_R_A0891_v1.md) |
+| [Yin_R_A0892](Yin_R_A0892_v1.md#finding) | Reduction of cocycle rank transport and the two conditional projection tests to a normal subgroup. | [v1](Yin_R_A0892_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

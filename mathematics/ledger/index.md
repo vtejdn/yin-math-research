@@ -130,6 +130,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_L_A0124](Yin_L_A0124_v1.md) | Where finite support equations, the canonical trace and torsion-freeness enter the estimates on a smallest fractional witness. | [v1](Yin_L_A0124_v1.md) |
 | [Yin_L_A0125](Yin_L_A0125_v1.md) | Central cut for a star derivation, a rectangular Marchenko–Pastur experiment for first cohomology and the spectral measure of harmonic inner products. | [v1](Yin_L_A0125_v1.md) |
 | [Yin_L_A0126](Yin_L_A0126_v1.md) | A polynomial column recovers all harmonic directions at linear speed and identifies the closed graph on a kernel ideal. | [v1](Yin_L_A0126_v1.md) |
+| [Yin_L_A0127](Yin_L_A0127_v1.md) | Transport through singular inverses, the two regular actions and the exact compressed relation at a kernel. | [v1](Yin_L_A0127_v1.md) |
+| [Yin_L_A0128](Yin_L_A0128_v1.md) | Disintegration of a rank, the exact Taylor lengths on an interval and what is retained in the Brown measure. | [v1](Yin_L_A0128_v1.md) |
+| [Yin_L_A0129](Yin_L_A0129_v1.md) | Polynomial growth, the cost of two different support spaces and a test by complete flags. | [v1](Yin_L_A0129_v1.md) |
+| [Yin_L_A0130](Yin_L_A0130_v1.md) | A conditional spectral law, free rank invariance and transport through graphs and quotient actions. | [v1](Yin_L_A0130_v1.md) |
 | [Yin_L_F0001](Yin_L_F0001_v1.md) | Original normal polynomial-domain contract comparison | [v1](Yin_L_F0001_v1.md) |
 | [Yin_L_F0002](Yin_L_F0002_v1.md) | Bounded Linearization: Exploratory Evidence | [v1](Yin_L_F0002_v1.md) |
 | [Yin_L_F0003](Yin_L_F0003_v1.md) | Boundedness after the Affiliated Main Theorem | [v1](Yin_L_F0003_v1.md) |

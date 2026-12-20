@@ -6,6 +6,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | Material | Title and scope |
 | --- | --- |
 | [HS07/Yin_U001](HS07/Yin_U001.md#hs07-u001) | Bounded triangular determinants and monic blocks in Proposition 2.24, and [affiliated fractions and multiplicativity](HS07/Yin_U001.md#affiliated-logarithms) in Lemmas 2.3–2.4 and Propositions 2.5–2.6. |
+| [HS07/Yin_U002](HS07/Yin_U002.md#hs07-u002) | Affiliated logarithmic potential and Brown probability in Theorem 2.7, and both invariant corners in Proposition 2.24. |
 | [BCH24/Yin_U001](BCH24/Yin_U001.md#bch24-u001) | Full arXiv v2 proof audit of Theorem 1.1 (Lindeberg's condition is necessary and sufficient for the a.s. circular law), verifying Sections 1–5 and Lemmas 1.2, 3.1–3.2, and 4.1–4.6 with external-input boundaries. |
 | [AK24/Yin source notes](AK24/readme.md) | Selected variance-profile spectrum and pseudospectrum statements; consecutive-limit scope. |
 | [Gal19/Yin source notes](Gal19/readme.md) | Selected Schur-complement passages, inspected revision and real-symmetric scope. |
@@ -557,3 +558,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Sha25 unaudited discovery overview](Sha25/readme.md#unaudited-discovery-overview) | Lebesgue decomposition and the Radon–Nikodym density, Theorem 5.42. |
 | [MP05 unaudited discovery overview](MP05/readme.md#unaudited-discovery-overview) | An infinite stationary measure bound for lazy walks by the conductance profile. |
 | [QZ19 unaudited discovery overview](QZ19/readme.md#unaudited-discovery-overview) | Bernstein's sharp uniform bound for the derivative of a trigonometric polynomial. |
+| [HK19 unaudited discovery overview](HK19/readme.md#unaudited-discovery-overview) | Bounded Brown measure and holomorphic moments in Proposition 2.4. |
+| [GB17 unaudited discovery overview](GB17/readme.md#unaudited-discovery-overview) | Integrated quantiles, positive-part comparisons and the convention for convex order in the conditional projection test. |

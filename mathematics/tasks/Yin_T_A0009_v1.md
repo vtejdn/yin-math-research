@@ -144,6 +144,18 @@ On 20 December 2026 Yin authorized classical commutative spectral theorems as ea
   [C915](../claims/Yin_C_A0915_v1.md#decision-reviewed-central-escape) recovers the inner central summand of a star derivation from scalar tests.
   For the augmentation on the right, [L125](../ledger/Yin_L_A0125_v1.md) relates harmonic projection, a Marchenko–Pastur limit, the actual ranks of rectangular tests and recovery of the harmonic inner products at a single scale.
   [L126](../ledger/Yin_L_A0126_v1.md) relates the derivative graph to polynomial columns of fixed size.
+- **Working milestone `(M0k)` (Germs and a smooth spectral calculus).**
+  [C924](../claims/Yin_C_A0924_v1.md#decision-reviewed-central-disintegration) recovers a central probability directly from a matrix rank.
+  [C925](../claims/Yin_C_A0925_v1.md#decision-reviewed-smooth-interval) classifies the exact Taylor orders on an interval, including the distinction between an abstract rank and its realization in tracial measure.
+  [L128](../ledger/Yin_L_A0128_v1.md) relates this to Brown spectral mapping for entire matrices of functions.
+- **Working milestone `(M0l)` (Changing representation at a singular matrix).**
+  [L127](../ledger/Yin_L_A0127_v1.md) gives the exact block obstructing a derivative and its vanishing with two regular actions.
+  [L129](../ledger/Yin_L_A0129_v1.md) compares a polynomial bound, the omitted-zero logarithm and a complete flag test.
+  The hypotheses in the three comparisons are different.
+- **Working milestone `(M0m)` (Conditional probabilities of projections).**
+  For events recover the classical conditional expectation.
+  For a projection [C932](../claims/Yin_C_A0932_v1.md#decision-reviewed-conditional-projection) gives the least spectral distribution in convex order, with equality in the quadratic comparison determining the whole resolution almost everywhere.
+  [L130](../ledger/Yin_L_A0130_v1.md) applies the levels to changes by affiliated cocycles on free pencils, graphs and quotients.
 - **Working milestone `(M1)` (Symmetric spectral model of two-sided scaling and HNN relations).**
   [C836](../claims/Yin_C_A0836_v1.md#decision-reviewed-two-windows), [C838](../claims/Yin_C_A0838_v1.md#decision-reviewed-relation-metrics) and [C839](../claims/Yin_C_A0839_v1.md#decision-reviewed-reduced-graph-law) treat the two output conventions, the cycle metric, natural extension and the scaling models of [L110 v6](../ledger/Yin_L_A0110_v6.md#proposition-scaling-hnn-wstar-versus-rational-generation).
   In the regular representation the ranks are integral over \(\mathbb C\) for \(\mathrm{BS}(m,2m)\), \(m\ge1\), and \(G_{\rm sc}\).

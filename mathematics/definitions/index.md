@@ -72,6 +72,19 @@ The [two scalar densities](../claims/Yin_C_A0861_v1.md#two-densities) have disti
 [C920](../claims/Yin_C_A0920_v1.md#two-actions-and-a-projection) uses the kernel ideal of the right action for the closure in norm and measure.
 [C921](../claims/Yin_C_A0921_v1.md#a-fixed-universal-column) specifies the full free norm and the word budget for the polynomial column.
 
+### Changing the representation and conditioning a projection
+
+[C922](../claims/Yin_C_A0922_v1.md#a-representation-without-an-involution-requirement) gives the graph convention for transporting a relative inverse.
+[C923](../claims/Yin_C_A0923_v1.md#extension) specifies the two regular actions and [the entry order in the compressed Fox matrix](../claims/Yin_C_A0923_v1.md#the-relations-of-a-finite-presentation).
+[C924](../claims/Yin_C_A0924_v1.md#central-functions) defines the localized measures of matrices and [the conditional ranks on germs](../claims/Yin_C_A0924_v1.md#ranks-on-germs).
+[C925](../claims/Yin_C_A0925_v1.md#rank-data) gives the normalization at finite and infinite Taylor lengths.
+[C926](../claims/Yin_C_A0926_v1.md#calculi-with-cutoffs) fixes the summed Brown mass and [C927](../claims/Yin_C_A0927_v1.md#statement) the power condition for each function individually.
+[C928](../claims/Yin_C_A0928_v1.md#a-filtered-algebra) specifies the common two projections at each tolerance and [the normalized internal trace](../claims/Yin_C_A0928_v1.md#twisting-a-regular-representation).
+[C929](../claims/Yin_C_A0929_v1.md#a-fully-accounted-atom) fixes the order of the input and output supports.
+[C930](../claims/Yin_C_A0930_v1.md#two-finite-projections) gives the trace convention on auxiliary projections and [C931](../claims/Yin_C_A0931_v1.md#a-compact-test) the weighted variation on complete flags.
+[C932](../claims/Yin_C_A0932_v1.md#conditional-dimensions) defines the conditional operator of a projection through the range of each idempotent.
+[C933](../claims/Yin_C_A0933_v1.md#coefficients-and-cocycles) defines the two comparisons on a subgroup and [C934](../claims/Yin_C_A0934_v1.md#reduction-to-a-normal-subgroup) specifies the quotient class.
+
 ### Truncated pencils, singular scales and group-ring test bounds
 
 [C832](../claims/Yin_C_A0832_v1.md#all-finite-orders) defines \(T_p(A)\), its nullity \(b_p\) and the closed initial space \(E_p(A)\) over a finite tracial algebra.

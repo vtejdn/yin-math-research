@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | The original chain and the first cohomology tests have independent reviews. Compare the augmented direction and the two regular actions at actual kernels. |
+| priority | The two regular actions extend through singular inverses. Test the consequences of conditioning on a diagonal subgroup and determine the exact algebraic remainder in the differential. |
 
 ## Feedback and lineage
 
@@ -62,8 +62,11 @@ The [common metric problem](../ledger/Yin_L_A0115_v1.md), [integration in measur
 The [positive-time bound and the initial singular distribution](../ledger/Yin_L_A0118_v1.md) led to the [two-corner tests](../ledger/Yin_L_A0119_v1.md) of [S64](Yin_S_A0064.md#route).
 In parallel, the [central polynomial test](../ledger/Yin_L_A0121_v1.md) removes a larger-ring hypothesis in the scalar comparison and yields the [power growth result](../ledger/Yin_L_A0122_v1.md).
 The [constraints on the regular translates](../ledger/Yin_L_A0124_v1.md) still permit the independent-coordinate relations.
-Compare (i) a derivative with augmentation on the right that acts on the entire first cohomology, and (ii) a derivative with the two regular actions at a possibly singular matrix.
-Test which statements about the exact kernels survive that change.
+[S69](Yin_S_A0069.md#route) gives [the exact derivative criterion](../ledger/Yin_L_A0127_v1.md) and [the logarithmic costs](../ledger/Yin_L_A0129_v1.md).
+[S70](Yin_S_A0070.md#route) gives [the disintegration and the smooth interval](../ledger/Yin_L_A0128_v1.md).
+[S71](Yin_S_A0071.md#route) uses the [conditional law of a projection](../ledger/Yin_L_A0130_v1.md) on the image of a lattice.
+Compare this law with the ordinary conditional expectation onto the diagonal subgroup in a direct product.
+Determine what remains of the coarse extension before forming the affiliated tensor product.
 Keep these supplemental proofs and their reviews separate from the contract chain.
 
 ## Evidence Pointers

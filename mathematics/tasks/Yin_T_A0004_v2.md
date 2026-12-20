@@ -69,6 +69,8 @@ This also holds for faithful noncanonical points, so that conclusion alone canno
 [C910](../claims/Yin_C_A0910_v1.md#decision-reviewed-finite-rows) proves expansion for every annihilating row when the smallest size is at least two.
 [C912](../claims/Yin_C_A0912_v1.md#decision-reviewed-translate-bounds) gives uniform estimates for all projected translates on specified finite supports and on high diagonal powers.
 [L124](../ledger/Yin_L_A0124_v1.md) explains the use of torsion-freeness and the missing implication for relations on independent coordinates.
+[C923](../claims/Yin_C_A0923_v1.md#the-relations-of-a-finite-presentation) gives the exact factorization of the compressed derivative through the relation Jacobian in the regular closure for the product with the opposite group.
+[L127](../ledger/Yin_L_A0127_v1.md#what-this-imposes-on-the-presentation) explains the distinction from a factorization by finite sums of elementary tensors.
 At a finite smaller denominator [C900](../claims/Yin_C_A0900_v1.md#algebraically-closed-coefficients) removes the larger nilpotence hypothesis for the maximal specialization formula.
 The smaller rank statement and its central test remain substantive conditions.
 

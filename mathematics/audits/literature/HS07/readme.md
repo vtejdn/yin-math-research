@@ -14,3 +14,5 @@ For A0009 the [affine calculation in Lemma 2.8](../../../literature/pdf/HS07--au
 The [circular mean formula in Lemma 2.12](../../../literature/pdf/HS07--author.pdf#page=12) uses the Laplacian divided by \(2\pi\).
 The project derives its own rectangular and local formulas, and uses Theorem 2.7 in the bounded square case for the Brown normalization.
 The [independent review](../../reviews/Yin_R_A0807_v1.md#finding) checks these source statements and their applicability.
+
+[U002](Yin_U002.md#hs07-u002) records the affiliated Brown probability in Theorem 2.7 and the full affiliated version of Proposition 2.24 on invariant corners.
