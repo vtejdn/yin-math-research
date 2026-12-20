@@ -61,6 +61,8 @@ For an ICC group [L157](../ledger/Yin_L_A0157_v1.md#the-canonical-rank-of-one-ic
 In the ICC case a mixed comparison with the canonical rank on a second factor tests actual equality.
 [L160](../ledger/Yin_L_A0160_v1.md#what-the-two-kernels-see) recovers the differential span of the coefficient field by linear pencils on the original group.
 Vanishing would transfer a given rank lattice from the algebraic numbers.
+[L162](../ledger/Yin_L_A0162_v1.md) detects this obstruction in ordinary finite-rank cycles even though all are approximable by finite path sums in Hilbert–Schmidt norm.
+The [exact boundary approximation](../ledger/Yin_L_A0162_v1.md#exact-boundary-equations) keeps every ordinary input and output rank on the original marking, with coefficients over the algebraic closure of the rank field.
 The field and the smaller rank lattice remain to be determined.
 
 ## Current decision

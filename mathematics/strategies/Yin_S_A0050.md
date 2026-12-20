@@ -91,6 +91,7 @@ The two chosen approximations may agree asymptotically on all relative inverse r
 [L160](../ledger/Yin_L_A0160_v1.md) gives the first-order test, the differential span and the Taylor limits.
 [S97](Yin_S_A0097.md#route) tests elementary divisors with regular noncommutative coefficients on curves.
 [L161](../ledger/Yin_L_A0161_v1.md) recovers all ranks on such curves from scalar ideal powers and proves the product formula on invertible matrices over a rational function field with arbitrary ranked coefficients.
+[S98](Yin_S_A0098.md#route) and [L162](../ledger/Yin_L_A0162_v1.md) recover the differential span from ordinary finite-rank cycles and the algebraic closure of the rank field from finite lists of vectors.
 Compare the conditional law of S71 with the ordinary conditional expectation onto the diagonal subgroup in a direct product.
 Determine what remains of the coarse extension before forming the affiliated tensor product.
 Keep these supplemental proofs and their reviews separate from the contract chain.

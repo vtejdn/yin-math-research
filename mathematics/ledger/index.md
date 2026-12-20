@@ -165,6 +165,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_L_A0159](Yin_L_A0159_v1.md) | Minimal and extreme tracial lifts, their ordinary laws and the recovery of the coefficient orbit by adjoining one free Haar unitary. | [v1](Yin_L_A0159_v1.md) |
 | [Yin_L_A0160](Yin_L_A0160_v1.md) | First-order detection of maximal lifts, the differential span of the rank field and the least denominators of extreme Taylor lifts. | [v1](Yin_L_A0160_v1.md) |
 | [Yin_L_A0161](Yin_L_A0161_v1.md) | Local multiplicities and all ranks on regular curves, the product formula for full matrices and the compact extreme boundary of field extensions in dimension at most one. | [v1](Yin_L_A0161_v1.md) |
+| [Yin_L_A0162](Yin_L_A0162_v1.md) | Scalar obstructions on finite-rank cycles, approximation by closed paths and an exact field test using finite lists of Hilbert vectors. | [v1](Yin_L_A0162_v1.md) |
 | [Yin_L_F0001](Yin_L_F0001_v1.md) | Original normal polynomial-domain contract comparison | [v1](Yin_L_F0001_v1.md) |
 | [Yin_L_F0002](Yin_L_F0002_v1.md) | Bounded Linearization: Exploratory Evidence | [v1](Yin_L_F0002_v1.md) |
 | [Yin_L_F0003](Yin_L_F0003_v1.md) | Boundedness after the Affiliated Main Theorem | [v1](Yin_L_F0003_v1.md) |

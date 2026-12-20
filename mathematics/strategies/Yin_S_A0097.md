@@ -45,6 +45,8 @@ For a finite cover one must compare the ranks obtained from different choices of
 [L161](../ledger/Yin_L_A0161_v1.md) gives the rank reconstruction, the degree bound, the product formula and the extreme boundary for the two fields.
 The degree can be negative even for a monic linear pencil.
 A separate analytic question is which spectral measure accounts for the missing mass.
+[C1058](../claims/Yin_C_A1058_v1.md#statement) compares products along a common sequence of scales when only one factor has a finite logarithm somewhere.
+[R1017](../audits/reviews/Yin_R_A1017_v1.md#finding) checks the relative estimate for both orders of the product, including the case of a second logarithm that is nowhere finite.
 
 ## Evidence Pointers
 

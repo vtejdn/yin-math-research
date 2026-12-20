@@ -990,6 +990,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1010](Yin_R_A1010_v1.md#finding) | A sharp degree bound including infinity for matrix rank losses on finite free covers of the affine line. | [v1](Yin_R_A1010_v1.md) |
 | [Yin_R_A1011](Yin_R_A1011_v1.md#finding) | Local product inequalities, additivity of divisors, weighted degree on the projective line and the generalized kernel formula. | [v1](Yin_R_A1011_v1.md) |
 | [Yin_R_A1012](Yin_R_A1012_v1.md#finding) | Rank spaces over two fields when one transcendence degree is at most one, the compact extreme boundary and all Taylor chains. | [v1](Yin_R_A1012_v1.md) |
+| [Yin_R_A1013](Yin_R_A1013_v1.md#finding) | Exact obstruction to lifting commutator cycles through the scalar diagonal and its trace image for every group. | [v1](Yin_R_A1013_v1.md) |
+| [Yin_R_A1014](Yin_R_A1014_v1.md#finding) | Vector incidence and simultaneous kernel approximation, including a uniform gap in a single coordinate. | [v1](Yin_R_A1014_v1.md) |
+| [Yin_R_A1015](Yin_R_A1015_v1.md#finding) | Closed paths in two operator norms, coefficient discontinuity and weak operator approximation of derivations. | [v1](Yin_R_A1015_v1.md) |
+| [Yin_R_A1016](Yin_R_A1016_v1.md#finding) | Common specialization for both lists of tensor factors, preserving every specified rank and the exact boundary equation. | [v1](Yin_R_A1016_v1.md) |
+| [Yin_R_A1017](Yin_R_A1017_v1.md#finding) | Additivity of projective orders and convergence of measure differences when only one logarithm is finite somewhere. | [v1](Yin_R_A1017_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

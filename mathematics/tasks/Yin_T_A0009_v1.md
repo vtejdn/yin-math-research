@@ -225,6 +225,9 @@ On 20 December 2026 Yin authorized classical commutative spectral theorems as ea
 - **Working milestone `(M0ai)` (Elementary divisors and the product formula).**
   [L161](../ledger/Yin_L_A0161_v1.md) computes all rank values on regular curves from scalar ideals, bounds total order and proves the product formula on the projective line.
   The calculation gives a compact space of all extreme lifts when the smaller transcendence degree of the two fields in characteristic zero is at most one.
+  [C1058](../claims/Yin_C_A1058_v1.md#decision-reviewed-relative-product) and [R1017](../audits/reviews/Yin_R_A1017_v1.md#finding) give additivity of these orders for square polynomial products of full generic rank and the corresponding weak difference of projective measures when just one logarithm is finite somewhere.
+- **Working milestone `(M0aj)` (Scalar differentials and incidence of vectors).**
+  [L162](../ledger/Yin_L_A0162_v1.md) identifies the first-order obstruction for finite-rank cycles and gives an equivalent test on finite lists of vectors for algebraicity of the rank field.
 - **Working milestone `(M1)` (Symmetric spectral model of two-sided scaling and HNN relations).**
   [C836](../claims/Yin_C_A0836_v1.md#decision-reviewed-two-windows), [C838](../claims/Yin_C_A0838_v1.md#decision-reviewed-relation-metrics) and [C839](../claims/Yin_C_A0839_v1.md#decision-reviewed-reduced-graph-law) treat the two output conventions, the cycle metric, natural extension and the scaling models of [L110 v6](../ledger/Yin_L_A0110_v6.md#proposition-scaling-hnn-wstar-versus-rational-generation).
   In the regular representation the ranks are integral over \(\mathbb C\) for \(\mathrm{BS}(m,2m)\), \(m\ge1\), and \(G_{\rm sc}\).

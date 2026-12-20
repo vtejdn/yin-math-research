@@ -86,6 +86,7 @@ The [two free factors of L156](../ledger/Yin_L_A0156_v1.md#two-free-factors) kee
 [L157](../ledger/Yin_L_A0157_v1.md#the-canonical-rank-of-one-icc-group) tests maximality of the canonical lift by a scalar pencil on the same ICC group.
 The [integral free product tests of L159](../ledger/Yin_L_A0159_v1.md#comparing-two-free-copies) preserve finite presentation while testing exact rank agreement up to one coefficient automorphism.
 [L160](../ledger/Yin_L_A0160_v1.md#what-the-two-kernels-see) gives the differential test for the transcendental part directly on the generators and inverses of the original presentation.
+[L162](../ledger/Yin_L_A0162_v1.md) recovers its scalar image on the same marking and gives the equivalent approximation test on individual kernel vectors.
 They do not establish this convergence or integer ranks on the approximants.
 
 ## Current decision
