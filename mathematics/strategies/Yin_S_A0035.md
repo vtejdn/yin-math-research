@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Execute positive-time circle Hilbert-transform integration by parts (Voi99-U004) on $[t_0,\infty)$ for $t_0>0$ and calibrate short-time $[0,t_0(\varepsilon)]$ arithmetic boundary behavior on the exact five-term $M_k(\mathbb C)$ partial-trace free-Itô drift (C637). |
+| priority | The signed integral at positive time is controlled. Seek arithmetic control on the punctured spectrum at the initial endpoint. |
 
 ## Breakthrough Target and Mechanism
 
@@ -26,18 +26,24 @@ Along the liberation path, $\Psi_\varepsilon(t)=\frac{1}{2}(\operatorname{Tr}_k\
 
 ## Central Obstruction and Key Open Points
 
-Two exact analytic barriers shape any bound on $\int_0^\infty\Psi_\varepsilon'(t)\,dt$:
-1. **Short-time arithmetic specificity ($t\in[0,t_0(\varepsilon)]$):** Because $\int_0^\infty\Psi_\varepsilon'(t)\,dt\rightarrow +\infty$ as $\varepsilon\downarrow 0^+$ for Baire-comeager transcendental size-two pencils on $(C_2^3)\wr\mathbb Z$ ([C634](../claims/Yin_C_A0634_v1.md#statement), [C635](../claims/Yin_C_A0635_v1.md#statement)) while Fack--Kosaki singular-number perturbation $|\mu_s(|B(t_0)|)-\mu_s(|B(0)|)|=O(\sqrt{t_0})$ is blind to scalar arithmetic, pure operator-norm bounds cannot hold down to $t=0$; integrality $A_0,A_i\in M_k(\mathbb Z)$ must enter the short-time boundary layer via static $t=0$ variational or arithmetic inputs coordinated in [Yin_S_A0049](Yin_S_A0049.md#route).
-2. **Kernel-nullity matching:** Canceling the $\log\varepsilon$ kernel divergence between $t=0$ and $t=\infty$ in `C637` without external full-matrix localization requires $\nu_G(B(G))\ge\nu_{F_r}(B)$ (satisfied automatically on templates injective over $F_r$).
+For the total integral in [C637](../claims/Yin_C_A0637_v1.md#decision-reviewed-linearization-and-free-ito-drift), the group nullity is at least the free nullity by [C883](../claims/Yin_C_A0883_v1.md#dimension-difference).
+Cancellation of the logarithmic kernel terms requires equality.
+Otherwise their contribution to the signed integral is the excess nullity times \(|\log\epsilon|\) for \(0<\epsilon<1\).
+Even with equality, transcendental lamplighter evaluations can have a divergent initial logarithm, so norm bounds alone cannot give the integral assertion.
+The argument must use the additional information available at integral coefficients.
 
 ## Next Discriminating Step and Decision Conditions
 
-1. **Positive-time circle Hilbert-transform integration by parts on $[t_0,\infty)$ ([Voi99-U002](../audits/literature/Voi99/Yin_U002.md#unitary-free-brownian-motion), [Voi99-U004](../audits/literature/Voi99/Yin_U004.md#unitary-sign-check)).**
-   Apply the smooth density $p_t$ of $U_i(t)$ and unitary derivation adjoint $d_{U_i(t):\mathbb C}^*(1\otimes 1)=-\mathrm i(Hp_t)(U_i(t))$ to test whether $\int_{t_0}^\infty\Psi_\varepsilon'(t)\,dt$ is bounded above independently of $\varepsilon\in(0,1]$ for each fixed $t_0>0$.
-2. **Short-time calibration against [C462](../claims/Yin_C_A0462_v1.md#statement) and [C634](../claims/Yin_C_A0634_v1.md#statement).**
-   Compare $\int_0^{t_0(\varepsilon)}\Psi_\varepsilon'(t)\,dt$ on the integral negative-logarithm family of `C462` versus the transcendental divergence pencil of `C634`.
-3. **Decision gates.**
-   Continue if $\int_{t_0}^\infty\Psi_\varepsilon'(t)\,dt$ is $\varepsilon$-uniformly bounded above (localizing the problem to the $t=0$ arithmetic layer shared with [Yin_S_A0049](Yin_S_A0049.md#route)); pause or redirect if the positive fourth term $\frac{\varepsilon^2}{2}\sum_i\operatorname{Tr}_k(A_i^*E_k(D_{*,\varepsilon}(t))A_i E_k(D_\varepsilon(t)))$ can blow up as $\varepsilon\downarrow 0^+$ even at fixed $t_0>0$.
+[C885](../claims/Yin_C_A0885_v1.md#decision-reviewed-positive-time) proves the uniform upper bound, and also the lower bound, for the integral from each fixed positive time to infinity.
+The fourth term separately is bounded by a constant times \(1+1/t\).
+For a fixed initial kernel of the free dimension, [C907](../claims/Yin_C_A0907_v1.md#decision-reviewed-short-time) characterizes smallness of the entire initial signed integral and gives both requested calibrations.
+See [S63](Yin_S_A0063.md#route) and [L118](../ledger/Yin_L_A0118_v1.md#calibrations-at-zero) for the calculation and its limits.
+These results concern the positive-time and calibration questions taken up under A0009.
+
+For an integral lower bound the remaining obligation is to control the initial positive singular values in the presence of the arithmetic restrictions on the coefficients.
+Keep the dependence on the template in [S49](Yin_S_A0049.md#route).
+Require an estimate that uses those restrictions and reaches the desired endpoint even when the initial nullity is larger than the free one, after subtracting the correct kernel contribution.
+No general determinant-class assertion follows from the drift estimates.
 
 ## Evidence Pointers
 

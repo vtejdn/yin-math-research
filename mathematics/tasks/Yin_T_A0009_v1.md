@@ -127,6 +127,17 @@ On 20 December 2026 Yin authorized classical commutative spectral theorems as ea
   [C879](../claims/Yin_C_A0879_v1.md#decision-reviewed-invariant-density) constructs a single invariant density for families of lists at every \(0<p<2\).
   [C880](../claims/Yin_C_A0880_v1.md#decision-reviewed-equivariant-factorization) gives the equivariant map versions, including tracial measure convergence and a test for invariant Hilbert norms.
   [L117](../ledger/Yin_L_A0117_v1.md) compares the two variance calculations and the passage to a common density.
+- **Working milestone `(M0h)` (Absolute continuity and total variation).**
+  Compare spectral realizations by convergence in measure of scalar polynomials without adjoints.
+  [C894](../claims/Yin_C_A0894_v1.md#decision-reviewed-stationary-metric) and [C895](../claims/Yin_C_A0895_v1.md#decision-reviewed-walk-test) turn individual singular tails and random products into a common metric.
+  [C896](../claims/Yin_C_A0896_v1.md#decision-reviewed-continuous-maps) recovers a normal star representation from continuity in measure.
+  [C897](../claims/Yin_C_A0897_v1.md#decision-reviewed-factorial-comparison) gives total variation and absolute continuity on factorial laws by either scalar tails or regularized logarithmic derivatives.
+  [L120](../ledger/Yin_L_A0120_v1.md) records the stationarity and comparison arguments.
+- **Working milestone `(M0i)` (Singular values of a perturbation).**
+  Recover the distribution at each order as in the perturbation theory of matrices.
+  [C886](../claims/Yin_C_A0886_v1.md#decision-reviewed-jet-constant) gives the constant at any positive order and [C906](../claims/Yin_C_A0906_v1.md#decision-reviewed-quantile-profiles) gives the quantile distributions and uniform regularization.
+  For free perturbations [C889](../claims/Yin_C_A0889_v1.md#decision-reviewed-flag-formula) bounds the order by the free rank.
+  [L118](../ledger/Yin_L_A0118_v1.md) treats the initial time in S35 and [L119](../ledger/Yin_L_A0119_v1.md) the two kernel corners.
 - **Working milestone `(M1)` (Symmetric spectral model of two-sided scaling and HNN relations).**
   [C836](../claims/Yin_C_A0836_v1.md#decision-reviewed-two-windows), [C838](../claims/Yin_C_A0838_v1.md#decision-reviewed-relation-metrics) and [C839](../claims/Yin_C_A0839_v1.md#decision-reviewed-reduced-graph-law) treat the two output conventions, the cycle metric, natural extension and the scaling models of [L110 v6](../ledger/Yin_L_A0110_v6.md#proposition-scaling-hnn-wstar-versus-rational-generation).
   In the regular representation the ranks are integral over \(\mathbb C\) for \(\mathrm{BS}(m,2m)\), \(m\ge1\), and \(G_{\rm sc}\).
@@ -139,10 +150,13 @@ On 20 December 2026 Yin authorized classical commutative spectral theorems as ea
   [C846](../claims/Yin_C_A0846_v1.md#decision-reviewed-covariance) separates scalar covariances on a fixed alphabet from growing word spaces, even with the whole rank point given.
   For centered free sums over a finite tracial coefficient algebra [C874 v2](../claims/Yin_C_A0874_v2.md#decision-reviewed-free-mixtures) gives the exact regularized minimum and both the capacity and the simultaneous attainment tests.
   [C876](../claims/Yin_C_A0876_v1.md#decision-reviewed-random-tests) converts the derivatives into a common compression at each scale.
+  [C883](../claims/Yin_C_A0883_v1.md#decision-reviewed-largest-tensor-rank) gives the greatest rank with a prescribed tracial rank on the coefficient algebra when those coefficients commute with the variables.
   The general relation problem of [S53](../strategies/Yin_S_A0053.md#route) remains distinct.
 - **Working milestone `(M4)` (Analytic tests for a division rank).**
   [S54](../strategies/Yin_S_A0054.md#route) compares [normal limits](../claims/Yin_C_A0832_v1.md#all-finite-orders) with [bounded tests on an extreme rank](../claims/Yin_C_A0833_v1.md#statement).
   On the [fixed torsion-free amalgam](../claims/Yin_C_A0834_v1.md#statement), compare [exact observations under reduced continuity](../claims/Yin_C_A0835_v1.md#decision-reviewed-exact-observations) with the [exact joint trace test](../claims/Yin_C_A0840_v1.md#decision-reviewed-trace-test).
+  For the coefficient question [L121](../ledger/Yin_L_A0121_v1.md) explains the central polynomial test and the removal of the larger nilpotence bound in C783.
+  [L122](../ledger/Yin_L_A0122_v1.md) compares the growth rates of the least rank denominators on powers of a fixed group, including torsion.
   A remaining challenge is integrality for the canonical trace on \(V_*\) of [C561](../claims/Yin_C_A0561_v1.md#statement).
 - **Working milestone `(M5)` (Residues in presentation limits).**
   [C845](../claims/Yin_C_A0845_v1.md#decision-reviewed-logarithm-limits) gives the separate criteria for rank convergence and convergence to a finite logarithm.
@@ -151,7 +165,7 @@ On 20 December 2026 Yin authorized classical commutative spectral theorems as ea
 
 ## Current decision
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-spectral-separation)
 
 ## Lifecycle and completion
 
@@ -174,3 +188,32 @@ On 20 December 2026 Yin authorized classical commutative spectral theorems as ea
 | support | [C_F0126](../claims/Yin_C_F0126_v1.md#yin_c_f0126) | Unconstrained positive-matrix variational representation of fully matricial affine semicircular logarithmic potentials. |
 | support | [PT11](../audits/literature/PT11/Yin_U001.md#pt11-u001) | Affiliated first group cohomology dimension beta_1^(2)(G), generalized Freiheitssatz free-subgroup bases, and the untwisted-cocycle versus amalgamated-bimodule split on G_sc. |
 | support | [FSP26](../audits/literature/FSP26/Yin_U001.md#fsp26-u001) | Linnell transversal independence and abstract epic division-ring embeddings versus canonical von Neumann regular ranks on graphs of groups. |
+
+### Decision reviewed-spectral-separation
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-20T08:37 |
+| status | completed |
+| authority | Yin authorized the main research agent to advance A0009 under this contract, choose flexible classical tests and take up corresponding earlier strategies on a possible substantial advance. |
+| reason | The single matrix logarithm and the geometry of the same solution systems realize all six axioms. The fixed finitely presented torsion-free amalgam gives the required separation alternative through two explicit observation classes and an exact nonlinear test. This settles both criteria of A0009. General integrality at the canonical trace in A0004 remains open. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| contract | [Contract](#contract) | All six axioms, the scope and exclusions, the baselines, the coupled example and both criteria, with criterion 2 resolved by separation. |
+| support | [C844 statement](../claims/Yin_C_A0844_v1.md#statement) | Admissibility, common spectral data, reconstruction and the six properties at their stated scopes. |
+| support | [C844 argument](../claims/Yin_C_A0844_v1.md#argument) | Whole proof including the refined topology, metric transport, exact bimodule calculations, reduced gluing and two regimes of indistinguishability. |
+| dependency | [C832](../claims/Yin_C_A0832_v1.md#decision-reviewed-normal-logarithm) | Identification of the marked law, normal measurements and bounded orders. |
+| dependency | [C833](../claims/Yin_C_A0833_v1.md#decision-reviewed-free-pair) | Free-field input and one equivariant pair meeting all the requirements of C834. |
+| dependency | [C834](../claims/Yin_C_A0834_v1.md#decision-reviewed-amalgam-tests) | Faithful extreme fractional competitors, with fixed discrepancy and both vertex laws. |
+| dependency | [C835](../claims/Yin_C_A0835_v1.md#decision-reviewed-exact-observations) | Reduced competitors with exact replies and their distinct edge and extremality conditions. |
+| dependency | [C836](../claims/Yin_C_A0836_v1.md#decision-reviewed-two-windows) | Canonical cyclic and ascending laws and the dyadic calculation with all complex coefficients. |
+| dependency | [C837](../claims/Yin_C_A0837_v1.md#decision-reviewed-projected-volumes) | The geometry and radial rank of the same projected systems in C844. |
+| dependency | [C838](../claims/Yin_C_A0838_v1.md#decision-reviewed-relation-metrics) | Ordered differentials and the normalization of the coupled example. |
+| dependency | [C839](../claims/Yin_C_A0839_v1.md#decision-reviewed-reduced-graph-law) | The reduced trace rule, limits of marginal data and the dyadic Laurent calculation. |
+| dependency | [C840](../claims/Yin_C_A0840_v1.md#decision-reviewed-trace-test) | Exact nonlinear separation at one scale, with no general inference of integrality. |
+| dependency | [C841](../claims/Yin_C_A0841_v1.md#decision-reviewed-conormal) | Fox conditions and exact commutator identities, with Hilbert space closure kept separate. |
+| dependency | [C842](../claims/Yin_C_A0842_v1.md#decision-reviewed-fox-complexes) | Dyadic coordinates and the inequivalence of exact lifts in different coefficient spaces. |
+| dependency | [C843](../claims/Yin_C_A0843_v1.md#decision-reviewed-word-criterion) | The exact retained-word obstruction in the example, confined to group elements. |
+| support | [C844](../claims/Yin_C_A0844_v1.md#decision-reviewed-spectral-model) | The combined theorem with the indicated metric, mixed-trace, subgroup and observation scopes. |
+| review | [R799](../audits/reviews/Yin_R_A0799_v1.md#finding) | Independent full-chain review of this contract and the selected inputs. Later flexible milestones have their own reviews and are outside this completion chain. |

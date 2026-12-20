@@ -61,6 +61,14 @@ Continuity on marked torsion-free groups for each integral matrix also suffices 
 Indeed the nonintegral kernel dimension of an integral matrix supplied by failure of \(\mathsf A\) in C447 would persist on a neighborhood, which has a realization in a finitely presented torsion-free group by the word-test construction there.
 These statements do not deduce marked continuity from \(\mathsf A\).
 
+## Tests from the symmetric spectral theory
+
+[The fixed torsion-free amalgam](../claims/Yin_C_A0834_v1.md#simultaneous-alternatives) separates bounded probes from the joint trace condition.
+[C892](../claims/Yin_C_A0892_v1.md#decision-reviewed-minimal-fractional-matrix) shows the first compressed derivative has a bounded scaling at a smallest fractional witness.
+This also holds for faithful noncanonical points, so that conclusion alone cannot prove integrality.
+At a finite smaller denominator [C900](../claims/Yin_C_A0900_v1.md#algebraically-closed-coefficients) removes the larger nilpotence hypothesis for the maximal specialization formula.
+The smaller rank statement and its central test remain substantive conditions.
+
 ## Current decision
 
 [Selected decision](#decision-corrected-evidence)

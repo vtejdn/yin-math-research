@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | The contract has a full independent review. Finish the classical tests of spectral integration by treating the topology in S59. |
+| priority | The original chain has its independent review. Finish the supplemental comparison at extreme ranks and test the regular trace constraints in S64. |
 
 ## Feedback and lineage
 
@@ -55,12 +55,12 @@ On 20 December 2026 [C844](../claims/Yin_C_A0844_v1.md#decision-reviewed-spectra
 The missing step for A0004 is still integrality at the regular trace on general groups in its contract.
 The distinction between two exact tensor measurements and the finite tests of S54 matters for any attempt at that step.
 
-At Yin's direction the supplemental checks started with joint spectral inversion, spectral mapping and analytic multiplicity.
-The [first three tests](../ledger/Yin_L_A0114_v1.md) led to a [criterion for spectral integration and its common metric](../ledger/Yin_L_A0115_v1.md).
-[S59](Yin_S_A0059.md#route) asks when these integrals have meaning without the tracial moment bounds.
-Require explicit recovery and failure criteria before using a classical analogy.
-In particular compare simultaneous spectral localization with separate localization of each generator and distinguish the support of a tracial measure from the set of all algebraic specializations.
-After these tests record the choices they force, distinguishing supplemental results from the fixed chain checked in R799.
+At Yin's direction the supplemental checks started with [joint spectral inversion, spectral mapping and analytic multiplicity](../ledger/Yin_L_A0114_v1.md).
+The [common metric problem](../ledger/Yin_L_A0115_v1.md), [integration in measure](../ledger/Yin_L_A0116_v1.md) and [random sums](../ledger/Yin_L_A0117_v1.md) led to the [stationary method and scalar comparison](../ledger/Yin_L_A0120_v1.md).
+[S65](Yin_S_A0065.md#route) tests this comparison on tracial rank points and first derivatives.
+The [positive-time bound and the initial singular distribution](../ledger/Yin_L_A0118_v1.md) led to the [two-corner tests](../ledger/Yin_L_A0119_v1.md) of [S64](Yin_S_A0064.md#route).
+In parallel, the [central polynomial test](../ledger/Yin_L_A0121_v1.md) removes a larger-ring hypothesis in the scalar comparison and yields the [power growth result](../ledger/Yin_L_A0122_v1.md).
+Keep these supplemental proofs and their reviews separate from the contract chain.
 
 ## Evidence Pointers
 

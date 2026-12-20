@@ -39,6 +39,9 @@ The [two scalar densities](../claims/Yin_C_A0861_v1.md#two-densities) have disti
 [C881](../claims/Yin_C_A0881_v1.md#scalar-continuity) defines the scalar polynomial test and its [matrix version with normalized traces](../claims/Yin_C_A0881_v1.md#matrix-continuity-and-individual-coordinates).
 [C872](../claims/Yin_C_A0872_v1.md#center-of-a-family-of-positive-affiliated-units) defines the relative resolvent center for a mean.
 [C873](../claims/Yin_C_A0873_v1.md#a-normalized-invariant-metric) specifies a unique invariant metric by the convex hull of those resolvents.
+[C894](../claims/Yin_C_A0894_v1.md#stationary-averages) uses right stationarity and [C895](../claims/Yin_C_A0895_v1.md#a-single-walk) specifies the coordinate order and the tail conditions on random products.
+[C896](../claims/Yin_C_A0896_v1.md#two-completions) distinguishes maps on norm and tracial measure completions.
+[C897](../claims/Yin_C_A0897_v1.md#two-scalar-observations) compares two marked factorial measures using normalized tail or logarithmic derivative observations without adjoints.
 
 ### Random sums and weights in a tracial state
 
@@ -56,6 +59,25 @@ The coefficients are taken in increasing order and the matrix trace is summed.
 The [relative logarithms](../claims/Yin_C_A0832_v1.md#a-perturbation-at-the-regularization-scale) compare perturbations at the same regularization scale.
 [C833](../claims/Yin_C_A0833_v1.md#statement) bounds both matrix dimensions and the support radius of group-ring probes, leaving all complex coefficients free.
 [C834](../claims/Yin_C_A0834_v1.md#a-boundary-for-spectral-tests) uses both conventions in its observation class.
+
+### Tensor ranks and the initial singular distribution
+
+[C883](../claims/Yin_C_A0883_v1.md#a-projection-in-the-coefficient-algebra) specifies the projection test for the greatest tensor rank and the [trace-class cycles](../claims/Yin_C_A0883_v1.md#exact-obstruction-for-a-given-tuple) attached to two kernels.
+[C884](../claims/Yin_C_A0884_v1.md#constants-and-estimate) uses the bounded dual with the generator first in the commutator.
+[C885](../claims/Yin_C_A0885_v1.md#brownian-and-angular-paths) specifies the normalization of the signed integral.
+[C886](../claims/Yin_C_A0886_v1.md#a-finite-construction) defines the ordered kernel divisions, their projection products and the injective columns at successive orders.
+[C889](../claims/Yin_C_A0889_v1.md#flags-in-the-input) uses scalar flags to compute the truncated nullities.
+[C891](../claims/Yin_C_A0891_v1.md#two-corners-and-the-scaling) specifies the two corner maps and the [capacity](../claims/Yin_C_A0891_v1.md#the-determinant), with the original trace restricted to the projections.
+[C906](../claims/Yin_C_A0906_v1.md#distributions-by-order) defines the positive input measure and quantile interval of each order.
+[C907](../claims/Yin_C_A0907_v1.md#a-uniform-test-at-the-initial-time) uses Brownian time \(h^2\) and the integrated drift with the original kernel retained.
+
+### Scalar extension and growth on powers
+
+[C899](../claims/Yin_C_A0899_v1.md#finite-sets-of-coefficients) defines the actual quotient ring of a division ring extended by a commuting field.
+[C900](../claims/Yin_C_A0900_v1.md#central-zero-sets-and-the-larger-ring) uses the supports of the actual central scalar combinations and the [rank group](../claims/Yin_C_A0900_v1.md#rank-groups) with summed trace.
+[C902](../claims/Yin_C_A0902_v1.md#statement) counts orthogonal nonzero projections in scalar matrix size.
+[C903](../claims/Yin_C_A0903_v1.md#a-field-and-independence-of-coefficients) collects the scalars obtainable on a positive projection of a finite power.
+[C905](../claims/Yin_C_A0905_v1.md#exponential-growth) defines the common exponential growth rate of the least rank denominators.
 
 ### Locally subnormal subgroups and centralizers in the determinant comparison
 

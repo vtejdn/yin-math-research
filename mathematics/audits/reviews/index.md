@@ -817,6 +817,31 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0837](Yin_R_A0837_v1.md#finding) | Equivariant Maurey–Nikishin type factorizations and invariant Hilbert norms from embeddings in tracial measurable operators in C880. | [v1](Yin_R_A0837_v1.md) |
 | [Yin_R_A0838](Yin_R_A0838_v1.md#finding) | Unstarred polynomial test in measure, exact control laws and simultaneous normal similarity in C881. | [v1](Yin_R_A0838_v1.md) |
 | [Yin_R_A0839](Yin_R_A0839_v1.md#finding) | Two-sided averages of singular tails, the exponential criterion and opposite full-sequence power limits on the circle in C882. | [v1](Yin_R_A0839_v1.md) |
+| [Yin_R_A0840](Yin_R_A0840_v1.md#finding) | Largest tensor Sylvester rank, minimal kernel support and exact trace-class obstruction for amplified pencils in C883. | [v1](Yin_R_A0840_v1.md) |
+| [Yin_R_A0841](Yin_R_A0841_v1.md#finding) | Bounded dual operators give an explicit power tail, determinant class and the partial trace estimate in C884. | [v1](Yin_R_A0841_v1.md) |
+| [Yin_R_A0842](Yin_R_A0842_v1.md#finding) | Bounded circle duals and the uniform positive-time integral and fourth-term estimates of S35 in C885. | [v1](Yin_R_A0842_v1.md) |
+| [Yin_R_A0843](Yin_R_A0843_v1.md#finding) | Full constant of the regularized matrix logarithm at any positive order, including divergent columns, in C886. | [v1](Yin_R_A0843_v1.md) |
+| [Yin_R_A0844](Yin_R_A0844_v1.md#finding) | Norm-entire realization of the time laws and bounded duals on a punctured complex disk for both unitary paths in C887. | [v1](Yin_R_A0844_v1.md) |
+| [Yin_R_A0845](Yin_R_A0845_v1.md#finding) | Finite stabilization and the full residual constant on both free paths, with the matched-family uniform tests in C888. | [v1](Yin_R_A0845_v1.md) |
+| [Yin_R_A0846](Yin_R_A0846_v1.md#finding) | Exact minimum of all truncated kernel dimensions by input flags and optimal stabilization by the free rank in C889. | [v1](Yin_R_A0846_v1.md) |
+| [Yin_R_A0847](Yin_R_A0847_v1.md#finding) | Constants at adjacent orders, the compressed derivative and stabilization of the residual in C890. | [v1](Yin_R_A0847_v1.md) |
+| [Yin_R_A0848](Yin_R_A0848_v1.md#finding) | Strict scalar dimension inequality, bounded scaling of a compressed free derivative, and its exact corner determinant in C891. | [v1](Yin_R_A0848_v1.md) |
+| [Yin_R_A0849](Yin_R_A0849_v1.md#finding) | Minimal fractional matrices, scaled first derivative and the faithful noncanonical comparison in C892. | [v1](Yin_R_A0849_v1.md) |
+| [Yin_R_A0850](Yin_R_A0850_v1.md#finding) | Rank and recursive determinant tests in the compressed derivative, with both test projections nonzero, in C893. | [v1](Yin_R_A0850_v1.md) |
+| [Yin_R_A0851](Yin_R_A0851_v1.md#finding) | Stationary means, the limiting relative resolvent and simultaneous unitarization for arbitrary groups bounded in measure. | [v1](Yin_R_A0851_v1.md) |
+| [Yin_R_A0852](Yin_R_A0852_v1.md#finding) | Averaged spectral tails for general means and the test by a single symmetric random walk. | [v1](Yin_R_A0852_v1.md) |
+| [Yin_R_A0853](Yin_R_A0853_v1.md#finding) | Continuous algebra maps on dense subalgebras, recovery of the involution and trace comparison at every matrix size. | [v1](Yin_R_A0853_v1.md) |
+| [Yin_R_A0854](Yin_R_A0854_v1.md#finding) | Comparing factorial measures by rational unstarred scalar tests, the order of both scales, and recovery of a normal realization. | [v1](Yin_R_A0854_v1.md) |
+| [Yin_R_A0855](Yin_R_A0855_v1.md#finding) | Central detection of a positive kernel in a division ring, the degree bound, the exact trace ratio and the finite atom test. | [v1](Yin_R_A0855_v1.md) |
+| [Yin_R_A0856](Yin_R_A0856_v1.md#finding) | Commuting field extensions in tracial corners, actual quotient rings and matrix sizes over finite sets of coefficients. | [v1](Yin_R_A0856_v1.md) |
+| [Yin_R_A0857](Yin_R_A0857_v1.md#finding) | Central zero sets, splitting of finite stages and scalar extension without assuming a larger nilpotence bound. | [v1](Yin_R_A0857_v1.md) |
+| [Yin_R_A0858](Yin_R_A0858_v1.md#finding) | The strict block criterion with a finite denominator over the smaller field and the integral growth test for complete deletion. | [v1](Yin_R_A0858_v1.md) |
+| [Yin_R_A0859](Yin_R_A0859_v1.md#finding) | Patterns after compression on the additional coordinates of a group power with finite torsion in the finite conjugacy subgroup. | [v1](Yin_R_A0859_v1.md) |
+| [Yin_R_A0860](Yin_R_A0860_v1.md#finding) | A field of constants carried on projections of powers, linear independence and reuse of the same projection in every tensor product. | [v1](Yin_R_A0860_v1.md) |
+| [Yin_R_A0861](Yin_R_A0861_v1.md#finding) | Finite field degree and the ranks of idempotents under restriction and scalar embeddings on powers. | [v1](Yin_R_A0861_v1.md) |
+| [Yin_R_A0862](Yin_R_A0862_v1.md#finding) | The common exponential rate of rank denominators, uniform divisibility, prime valuations and integral tests on powers of a fixed group. | [v1](Yin_R_A0862_v1.md) |
+| [Yin_R_A0863](Yin_R_A0863_v1.md#finding) | Order-by-order quantile convergence and the exact integrability criterion for a uniform logarithmic approximation. | [v1](Yin_R_A0863_v1.md) |
+| [Yin_R_A0864](Yin_R_A0864_v1.md#finding) | Uniform short-time drift, fixed integral losses and the two moving extrema at common transcendental lamplighter parameters. | [v1](Yin_R_A0864_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

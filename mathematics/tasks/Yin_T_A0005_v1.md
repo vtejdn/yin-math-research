@@ -47,6 +47,13 @@ In the freely independent setting, [ACSY24-U002](../audits/literature/ACSY24/Yin
 For sofic groups with \(\ell(G)<\infty\), [JZ19-U001](../audits/literature/JZ19/Yin_U001.md#jz19-u001) Theorem 1.1 upgrades the \(\overline{\mathbb Q}G\) conjecture to \(\mathbb CG\), and under the integral determinant property all Brown-measure atoms of matrices over \(D_{\overline{\mathbb Q},G}\) are algebraic eigenvalues quantized in \((k\ell(G))^{-1}\mathbb Z\) under the conjecture ([C347 v7](../claims/Yin_C_A0347_v7.md#statement), [L97](../ledger/Yin_L_A0097_v1.md#bounded-torsion-inner-rank-and-determinant-comparison)).
 For finite extensions \(1\to H\to G\to Q\to 1\) of torsion-free groups satisfying strong Atiyah, [LL18-U001](../audits/literature/LL18/Yin_U001.md#finite-index-closure) Lemma 2.9 already guarantees that \(D_{\mathbb C,G}=\mathcal R_{\mathbb C,G}=D_{\mathbb C,H}*Q\) is semisimple Artinian, isolating surjectivity of finite-subgroup projective induction \(\bigoplus_{F\le G\text{ finite}}K_0(\mathbb CF)\to K_0(D_{\mathbb C,G})\) ([KLS17-U001](../audits/literature/KLS17/Yin_U001.md#the-projective-formulation-with-its-full-hypothesis), [L1](../ledger/Yin_L_A0001_v1.md#coefficients-and-permanence)) as both the extension-permanence bridge and a candidate torsion counterexample mechanism.
 
+## Integral tests on powers of a fixed group
+
+[C905](../claims/Yin_C_A0905_v1.md#decision-reviewed-power-growth) proves that the exponential growth rate of the least rank denominators on the powers of \(G\) is independent of the coefficient field.
+The integral lattice test on every power of the same group now implies the complex assertion there without an auxiliary overgroup or the existence of a finite subgroup of order \(\ell(G)\).
+[L122](../ledger/Yin_L_A0122_v1.md) gives the comparison with the finite-power test of C779.
+It remains to bound this rate by \(\ell(G)\) or otherwise settle the original assertion.
+
 ## Current decision
 
 [Selected decision](#decision-initial)

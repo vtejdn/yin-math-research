@@ -121,6 +121,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_L_A0115](Yin_L_A0115_v1.md) | Spectral integration, the exact common cost, its directional classification and the sharp threshold for mixed words | [v1](Yin_L_A0115_v1.md) |
 | [Yin_L_A0116](Yin_L_A0116_v1.md) | Spectral integration in measure, unstarred polynomial control laws, relative centers and the two directions of power tests. | [v1](Yin_L_A0116_v1.md) |
 | [Yin_L_A0117](Yin_L_A0117_v1.md) | Spectral comparison of classical and free random sums, common invariant densities below one and the Hilbert norm test in measure. | [v1](Yin_L_A0117_v1.md) |
+| [Yin_L_A0118](Yin_L_A0118_v1.md) | Greatest tensor ranks, uniform positive-time drift, singular distributions by order and the two initial-time calibrations. | [v1](Yin_L_A0118_v1.md) |
+| [Yin_L_A0119](Yin_L_A0119_v1.md) | Strict and weak dimension tests for a compressed free derivative, the smallest fractional witness and the obstruction from noncanonical traces. | [v1](Yin_L_A0119_v1.md) |
+| [Yin_L_A0120](Yin_L_A0120_v1.md) | Stationary means and simultaneous unitarization, one random walk, continuous homomorphisms and scalar comparison of factorial measures. | [v1](Yin_L_A0120_v1.md) |
+| [Yin_L_A0121](Yin_L_A0121_v1.md) | A finite atom test removes the larger nilpotence assumption in scalar extension and gives local discreteness for the deletion criterion. | [v1](Yin_L_A0121_v1.md) |
+| [Yin_L_A0122](Yin_L_A0122_v1.md) | Integral and complex denominators have the same exponential growth on powers of any fixed group, with the finite normal part retained. | [v1](Yin_L_A0122_v1.md) |
 | [Yin_L_F0001](Yin_L_F0001_v1.md) | Original normal polynomial-domain contract comparison | [v1](Yin_L_F0001_v1.md) |
 | [Yin_L_F0002](Yin_L_F0002_v1.md) | Bounded Linearization: Exploratory Evidence | [v1](Yin_L_F0002_v1.md) |
 | [Yin_L_F0003](Yin_L_F0003_v1.md) | Boundedness after the Affiliated Main Theorem | [v1](Yin_L_F0003_v1.md) |

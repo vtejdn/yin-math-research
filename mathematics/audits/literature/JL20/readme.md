@@ -10,3 +10,14 @@ The [remaining sections](../../../literature/contents/JL20--arxiv-v1.md) include
 
 These locators use [arXiv:2012.15844v1](https://arxiv.org/abs/2012.15844v1).
 The one-variable formulas concern ordinary ring ranks, without a requirement of compatibility across tensor powers.
+
+On 20 December 2026 UTC I checked the statements and proof structure of [Proposition 4.2, pp. 17–18](../../../literature/pdf/JL20--arxiv-v1.pdf#page=17) and [Proposition 5.9, p. 26](../../../literature/pdf/JL20--arxiv-v1.pdf#page=26) in this edition.
+The former gives uniqueness of the normalized Sylvester rank on a simple left Noetherian ring, by passage to the classical quotient and an induction on module Krull dimension.
+The latter gives a bijection by restriction from polynomials over a simple Artinian ring to polynomials over its center, with an ordinary central variable.
+These give prior general rank results for the comparison in [S66](../../strategies/Yin_S_A0066.md#route).
+There is a direct tracial proof using finitely many copies of a right kernel in that strategy.
+I did not recheck the full classification in Section 5 or the external module theory in Section 4.
+
+[Proposition 4.3 on p. 18](../../../literature/pdf/JL20--arxiv-v1.pdf#page=18) gives rank dimension zero for a finite length module torsion-free over the center in a left Noetherian almost simple ring of left Krull dimension at least one.
+The ordinary polynomial case on [p. 26](../../../literature/pdf/JL20--arxiv-v1.pdf#page=26) also records generation of two-sided ideals by central elements.
+I checked these statements for comparison with the simple cyclic module and the degree calculation in [C898](../../claims/Yin_C_A0898_v1.md#one-variable).

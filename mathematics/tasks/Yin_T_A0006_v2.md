@@ -65,6 +65,13 @@ Partial resolutions establishing (2) for restricted group classes, sharpening th
    In the class of all finitely generated discrete groups allowing torsion (unconditionally, using the order-two averaging projection), individual determinant-class finiteness (1) already forces absence of marked-space nullity jumps and uniform template lower bounds \(\inf_Q\mathcal P_Q(Y(Q))>-\infty\) for fixed word templates; contrapositively, any marked-space nullity jump anywhere in the unrestricted class automatically produces an injective positive integral Gram matrix \(T(J)\) of determinant zero (\(\mathcal P_J(T(J))=-\infty\), [C461](../claims/Yin_C_A0461_v1.md#any-jump-and-an-injective-matrix-of-determinant-zero) eq. (1)).
    In the torsion-free class, individual determinant-class finiteness (1) on groups of word-problem degree \(0'\) combined with the finitely presented torsion-free strong Atiyah conjecture \(\mathsf A_{\mathrm{fp}}\) ([Yin_T_A0004](Yin_T_A0004_v1.md#contract)) already suffices to establish the full torsion-free strong Atiyah conjecture \(\mathsf A\) ([Yin_T_A0001](Yin_T_A0001_v1.md#contract)) without requiring the refuted \(\mathcal P_G(B)\ge 0\) inequality ([C448](../claims/Yin_C_A0448_v1.md#statement)).
 
+## The signed Brownian integral
+
+[C885](../claims/Yin_C_A0885_v1.md#decision-reviewed-positive-time) bounds the signed integral after any fixed positive time uniformly in the initial marks and regularization for a fixed pencil.
+[C907](../claims/Yin_C_A0907_v1.md#decision-reviewed-short-time) characterizes uniform smallness at zero and calibrates the fixed integral losses and the transcendental lamplighter pencil.
+[L118](../ledger/Yin_L_A0118_v1.md) distinguishes the kernel term, the positive singular values and the arithmetic input still needed at zero.
+These results do not give an unconditional bound for integral matrices at the original endpoint.
+
 ## Current decision
 
 [Selected decision](#decision-reopened-lower-bounds)

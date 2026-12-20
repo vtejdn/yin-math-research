@@ -146,6 +146,14 @@ In a cyclic quotient, the leading coefficients of longer finite truncations can 
 Demanding exact attainment at a finite truncation even on every square unit would imply the complex strong Atiyah conjecture for all finitely generated torsion-free groups. [Least-coset criterion and finite attainment](../claims/Yin_C_A0192_v1.md#statement)
 Whether arbitrary witnesses on a torsion-free group always give a lift above the half-probability threshold remains open.
 
+### Integral tests on the same group
+
+For ICC groups a finite common denominator for integral ranks implies equality of the complex division and regular closures by [C901](../claims/Yin_C_A0901_v1.md#decision-reviewed-local-deletion).
+For countable torsion-free groups it suffices that the lower limit of \(j^{-2}\log_2 d_{\mathbb Q}(G^j)\) be less than one.
+These tests use no prior bound on complex nilpotence indices.
+[L121](../ledger/Yin_L_A0121_v1.md#deleting-the-local-commutation-test) explains why local discreteness suffices.
+Neither hypothesis has been established on all the groups of this Task.
+
 ## Current decision
 
 [Reopened research](#decision-reopened)

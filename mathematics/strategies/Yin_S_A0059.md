@@ -50,7 +50,7 @@ The [common compression criterion](../claims/Yin_C_A0868_v1.md#decision-reviewed
 [C869](../claims/Yin_C_A0869_v1.md#decision-reviewed-rational-cuts) identifies the idempotents before choosing the metric.
 [C870](../claims/Yin_C_A0870_v1.md#decision-reviewed-integral-criterion) gives the two necessary and sufficient conditions and [C871](../claims/Yin_C_A0871_v1.md#decision-reviewed-cantor-obstructions) separates their failures at fixed holomorphic data.
 [C881](../claims/Yin_C_A0881_v1.md#decision-reviewed-polynomial-continuity) combines both in a scalar continuity test.
-[S60](Yin_S_A0060.md#route) retains the question about individual tail bounds for general groups.
+[S60](Yin_S_A0060.md#route) resolves the question about individual tail bounds for general groups through [the stationary metric](../claims/Yin_C_A0894_v1.md#decision-reviewed-stationary-metric).
 
 ## Evidence Pointers
 

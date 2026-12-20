@@ -13,8 +13,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Complete the rank formula and its applicability to different free tuples over a tracial coefficient algebra. |
+| disposition | completed |
+| priority | The greatest tensor rank and the variational and common compression tests are established. |
 | parent | [S50](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
@@ -46,8 +46,10 @@ Extension to arbitrary relations requires an additional argument specific to tho
 
 [C874 v2](../claims/Yin_C_A0874_v2.md#decision-reviewed-free-mixtures) gives the variational formula and [C876](../claims/Yin_C_A0876_v1.md#decision-reviewed-random-tests) the free mixture test.
 [S62](Yin_S_A0062.md#route) gives the [probability and factorization comparisons](../ledger/Yin_L_A0117_v1.md).
-Now compare the partial trace of the kernel projection to all maximizing projections for the rank problem.
-Use the bounded dual equations first and distinguish the independent tensor substitution result from the prior group computation.
+[C883](../claims/Yin_C_A0883_v1.md#decision-reviewed-largest-tensor-rank) identifies the smallest maximizing projection and the exact family of cycles tested by full tensor rank.
+[S63](Yin_S_A0063.md#route) treats the positive singular values and the initial perturbation.
+The coefficient and variable algebras commute in this tensor rank result.
+The extension to a coupled relation in [S53](Yin_S_A0053.md#route) still requires its own argument.
 
 ## Evidence Pointers
 
