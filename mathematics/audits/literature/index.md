@@ -540,6 +540,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [ISV25 unaudited discovery overview](ISV25/readme.md#unaudited-discovery-overview) | Poulsen trace spaces, factor perturbations in free products and the diffuse case. |
 | [Den11 unaudited discovery overview](Den11/readme.md#unaudited-discovery-overview) | Determinants and the Brown measure of a scalar weighted shift over an ergodic transformation. |
 | [CDSZ20/Yin_U001](CDSZ20/Yin_U001.md#cdsz20-u001) and [CDSZ20 unaudited discovery overview](CDSZ20/readme.md#unaudited-discovery-overview) | Joint Brown probability, support and scalar holomorphic pushforward under the generated Banach algebra convention. |
+| [CDSZ20/Yin_U002](CDSZ20/Yin_U002.md#cdsz20-u002) | Radial laws, joint Haagerup–Schultz projections, restriction to invariant corners and bounded similarity. |
 | [Sch06 unaudited discovery overview](Sch06/readme.md#unaudited-discovery-overview) | Affiliated idempotent measures from complementary invariant subspaces in a finite factor. |
 | [DKU21 unaudited discovery overview](DKU21/readme.md#unaudited-discovery-overview) | Uniformly bounded spectral measures and bounded similarity to normal operators in the scalar type case. |
 | [Nao10 unaudited discovery overview](Nao10/readme.md#unaudited-discovery-overview) | Pietsch domination on a compact norming set and the specialization to continuous functions at exponent one. |
@@ -548,3 +549,6 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Rie11 unaudited discovery overview](Rie11/readme.md#unaudited-discovery-overview) | Leibniz seminorms, best approximation by a subalgebra and vector coefficients of bounded functionals. |
 | [FJR16 unaudited discovery overview](FJR16/readme.md#unaudited-discovery-overview) and [FJR16/Yin_U001](FJR16/Yin_U001.md#fjr16-u001) | Tracial fidelity and variational formulas for positive elements, including the distinction between (2) and (3) in the preprint. |
 | [Mig14 unaudited discovery overview](Mig14/readme.md#unaudited-discovery-overview) | Uniform operator norm bounds, geometric fixed points and unitarization inside a finite algebra. |
+| [Pal16 unaudited discovery overview](Pal16/readme.md#unaudited-discovery-overview) | Generalized Karcher means, normalized operator monotone kernels and logarithmic determinant divergences. |
+| [AMTT20 unaudited discovery overview](AMTT20/readme.md#unaudited-discovery-overview) | Equivariant scalar weights for a Hilbert space action, and the type two comparison. |
+| [PR17 unaudited discovery overview](PR17/readme.md#unaudited-discovery-overview) | Khintchine estimates for positive exponents below one and the averaged density estimate in Theorem 3.3. |

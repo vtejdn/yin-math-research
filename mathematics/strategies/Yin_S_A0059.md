@@ -13,8 +13,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Seek an exact condition on simultaneous compressions by projections of trace close to one. |
+| disposition | completed |
+| priority | The two obstructions, the unstarred polynomial test and the extension to measurable matrices are established. |
 | parent | [S55](Yin_S_A0055.md#route) |
 
 ## Feedback and lineage
@@ -45,10 +45,12 @@ Even with a joint invariant projection lattice, a nonzero quasinilpotent part ca
 
 ## Next Discriminating Step and Decision Conditions
 
-Prove or disprove equivalence of the common compression test and unitarization in the affiliated algebra.
-Then seek a criterion for the Borel calculus that can be applied directly to the given operators.
-Specify the topology, the original trace and which star or rank statements survive without integrability.
-Test whether a nonzero quasinilpotent part and failure of simultaneous boundedness can be distinguished.
+[L116](../ledger/Yin_L_A0116_v1.md) relates the tests.
+The [common compression criterion](../claims/Yin_C_A0868_v1.md#decision-reviewed-common-compression) detects an invariant metric.
+[C869](../claims/Yin_C_A0869_v1.md#decision-reviewed-rational-cuts) identifies the idempotents before choosing the metric.
+[C870](../claims/Yin_C_A0870_v1.md#decision-reviewed-integral-criterion) gives the two necessary and sufficient conditions and [C871](../claims/Yin_C_A0871_v1.md#decision-reviewed-cantor-obstructions) separates their failures at fixed holomorphic data.
+[C881](../claims/Yin_C_A0881_v1.md#decision-reviewed-polynomial-continuity) combines both in a scalar continuity test.
+[S60](Yin_S_A0060.md#route) retains the question about individual tail bounds for general groups.
 
 ## Evidence Pointers
 

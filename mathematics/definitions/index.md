@@ -33,6 +33,22 @@ The [two scalar densities](../claims/Yin_C_A0861_v1.md#two-densities) have disti
 [C864](../claims/Yin_C_A0864_v1.md#a-mixed-test-and-its-cost) uses the group of spectral involutions and the [truncated fidelity](../claims/Yin_C_A0864_v1.md#the-cost-from-any-auxiliary-normal-realization).
 [C865](../claims/Yin_C_A0865_v1.md#sublevel-sets-and-convergence) specifies the cost on a linear subspace, including the zero subspace.
 
+[C868](../claims/Yin_C_A0868_v1.md#a-group-criterion) uses a common compression at each tolerance in tracial measure.
+[C869](../claims/Yin_C_A0869_v1.md#a-measure-with-values-in-the-affiliated-algebra) specifies the idempotent by its image and complementary kernel, including the [disk filters](../claims/Yin_C_A0869_v1.md#a-rational-cut-on-a-disk).
+[C870](../claims/Yin_C_A0870_v1.md#two-tests) separates the measure closure of the cuts and the affiliated commutant condition.
+[C881](../claims/Yin_C_A0881_v1.md#scalar-continuity) defines the scalar polynomial test and its [matrix version with normalized traces](../claims/Yin_C_A0881_v1.md#matrix-continuity-and-individual-coordinates).
+[C872](../claims/Yin_C_A0872_v1.md#center-of-a-family-of-positive-affiliated-units) defines the relative resolvent center for a mean.
+[C873](../claims/Yin_C_A0873_v1.md#a-normalized-invariant-metric) specifies a unique invariant metric by the convex hull of those resolvents.
+
+### Random sums and weights in a tracial state
+
+[C874 v2](../claims/Yin_C_A0874_v2.md#singular-law-and-saddle-point) fixes the two conditional resolvents for free mixtures and the [zero-inclusive determinant normalization](../claims/Yin_C_A0874_v2.md#determinants).
+[C875](../claims/Yin_C_A0875_v1.md#statement) gives three equivalent uniform compression conditions at a positive finite exponent.
+[C876](../claims/Yin_C_A0876_v1.md#a-test-on-an-arbitrary-family) defines the random sum test in measure, with the [fixed-list comparison](../claims/Yin_C_A0878_v1.md#statement) using the same trace defect.
+[C877](../claims/Yin_C_A0877_v1.md#increasing-cuts) uses two geometric weights on increasing projections.
+[C879](../claims/Yin_C_A0879_v1.md#testing-mixtures-of-lists) specifies the common density and the half sum of left and right multiplication.
+[C880](../claims/Yin_C_A0880_v1.md#two-factorizations) gives the type two, group action and factorization conventions.
+
 ### Truncated pencils, singular scales and group-ring test bounds
 
 [C832](../claims/Yin_C_A0832_v1.md#all-finite-orders) defines \(T_p(A)\), its nullity \(b_p\) and the closed initial space \(E_p(A)\) over a finite tracial algebra.

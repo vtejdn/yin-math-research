@@ -117,7 +117,16 @@ On 20 December 2026 Yin authorized classical commutative spectral theorems as ea
   For arbitrary families [C863](../claims/Yin_C_A0863_v1.md#decision-reviewed-trace-duality) and [C864](../claims/Yin_C_A0864_v1.md#decision-reviewed-family-integration) give the dual test by mixed words and the limiting fidelity.
   [C867](../claims/Yin_C_A0867_v1.md#decision-reviewed-second-moment) gives a sharp sufficient second-moment bound and the obstruction for subquadratic tests.
 - **Working milestone `(M0f)` (Spectral integration in measure).**
-  [S59](../strategies/Yin_S_A0059.md#route) asks how to recognize an affiliated change to a normal family without integrability assumptions, and how to identify the resulting spectral subspaces.
+  [C869](../claims/Yin_C_A0869_v1.md#decision-reviewed-rational-cuts) recovers the spectral idempotents from rational functions.
+  [C870](../claims/Yin_C_A0870_v1.md#decision-reviewed-integral-criterion) identifies two obstructions to a normal realization and [C871](../claims/Yin_C_A0871_v1.md#decision-reviewed-cantor-obstructions) separates them at identical holomorphic ranks and full logarithms.
+  [C881](../claims/Yin_C_A0881_v1.md#decision-reviewed-polynomial-continuity) gives a single unstarred continuity test, with [power tests and a one-sided obstruction](../claims/Yin_C_A0882_v1.md#statement).
+  [L116](../ledger/Yin_L_A0116_v1.md) relates these tests to the positive metric.
+- **Working milestone `(M0g)` (Spectral weights and random sums).**
+  Compare scalar and free probability at each regularization scale and require classical factorization for the resulting weights.
+  [C878](../claims/Yin_C_A0878_v1.md#decision-reviewed-pointwise-comparison) gives uniform comparisons at a fixed list.
+  [C879](../claims/Yin_C_A0879_v1.md#decision-reviewed-invariant-density) constructs a single invariant density for families of lists at every \(0<p<2\).
+  [C880](../claims/Yin_C_A0880_v1.md#decision-reviewed-equivariant-factorization) gives the equivariant map versions, including tracial measure convergence and a test for invariant Hilbert norms.
+  [L117](../ledger/Yin_L_A0117_v1.md) compares the two variance calculations and the passage to a common density.
 - **Working milestone `(M1)` (Symmetric spectral model of two-sided scaling and HNN relations).**
   [C836](../claims/Yin_C_A0836_v1.md#decision-reviewed-two-windows), [C838](../claims/Yin_C_A0838_v1.md#decision-reviewed-relation-metrics) and [C839](../claims/Yin_C_A0839_v1.md#decision-reviewed-reduced-graph-law) treat the two output conventions, the cycle metric, natural extension and the scaling models of [L110 v6](../ledger/Yin_L_A0110_v6.md#proposition-scaling-hnn-wstar-versus-rational-generation).
   In the regular representation the ranks are integral over \(\mathbb C\) for \(\mathrm{BS}(m,2m)\), \(m\ge1\), and \(G_{\rm sc}\).
@@ -128,7 +137,9 @@ On 20 December 2026 Yin authorized classical commutative spectral theorems as ea
   The corresponding general presentation problem remains open.
 - **Working milestone `(M3)` (Variational formulas for logarithms).**
   [C846](../claims/Yin_C_A0846_v1.md#decision-reviewed-covariance) separates scalar covariances on a fixed alphabet from growing word spaces, even with the whole rank point given.
-  Test what additional information a decomposition of the trace supplies for integrating logarithms, beyond the rank and height comparisons in [S53](../strategies/Yin_S_A0053.md#route).
+  For centered free sums over a finite tracial coefficient algebra [C874 v2](../claims/Yin_C_A0874_v2.md#decision-reviewed-free-mixtures) gives the exact regularized minimum and both the capacity and the simultaneous attainment tests.
+  [C876](../claims/Yin_C_A0876_v1.md#decision-reviewed-random-tests) converts the derivatives into a common compression at each scale.
+  The general relation problem of [S53](../strategies/Yin_S_A0053.md#route) remains distinct.
 - **Working milestone `(M4)` (Analytic tests for a division rank).**
   [S54](../strategies/Yin_S_A0054.md#route) compares [normal limits](../claims/Yin_C_A0832_v1.md#all-finite-orders) with [bounded tests on an extreme rank](../claims/Yin_C_A0833_v1.md#statement).
   On the [fixed torsion-free amalgam](../claims/Yin_C_A0834_v1.md#statement), compare [exact observations under reduced continuity](../claims/Yin_C_A0835_v1.md#decision-reviewed-exact-observations) with the [exact joint trace test](../claims/Yin_C_A0840_v1.md#decision-reviewed-trace-test).

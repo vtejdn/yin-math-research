@@ -119,6 +119,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_L_A0113](Yin_L_A0113_v1.md) | Trace data, projected solution spaces, two constructions for presentation limits and classical inversion | [v1](Yin_L_A0113_v1.md) |
 | [Yin_L_A0114](Yin_L_A0114_v1.md) | Three classical tests, the projected counts, two distinct spectral obstructions and the role of the involution | [v1](Yin_L_A0114_v1.md) |
 | [Yin_L_A0115](Yin_L_A0115_v1.md) | Spectral integration, the exact common cost, its directional classification and the sharp threshold for mixed words | [v1](Yin_L_A0115_v1.md) |
+| [Yin_L_A0116](Yin_L_A0116_v1.md) | Spectral integration in measure, unstarred polynomial control laws, relative centers and the two directions of power tests. | [v1](Yin_L_A0116_v1.md) |
+| [Yin_L_A0117](Yin_L_A0117_v1.md) | Spectral comparison of classical and free random sums, common invariant densities below one and the Hilbert norm test in measure. | [v1](Yin_L_A0117_v1.md) |
 | [Yin_L_F0001](Yin_L_F0001_v1.md) | Original normal polynomial-domain contract comparison | [v1](Yin_L_F0001_v1.md) |
 | [Yin_L_F0002](Yin_L_F0002_v1.md) | Bounded Linearization: Exploratory Evidence | [v1](Yin_L_F0002_v1.md) |
 | [Yin_L_F0003](Yin_L_F0003_v1.md) | Boundedness after the Affiliated Main Theorem | [v1](Yin_L_F0003_v1.md) |

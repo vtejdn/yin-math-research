@@ -100,3 +100,10 @@ The midpoint is still a midpoint by the distance equalities and satisfies the sa
 Thus the same midpoint works against every point of the ambient cone.
 These checks suffice for the bounded orbit calculation in [C864](../../../claims/Yin_C_A0864_v1.md#the-logarithm-bound), where the orbit itself can be uncountable.
 No separability of that entire orbit is asserted.
+
+## Continuous functions in measure
+
+In the further check of [Proposition 5.7(3)–(4), pp. 37–38](../../../literature/pdf/BHL21--arxiv-v2.pdf#page=37) for [C872](../../../claims/Yin_C_A0872_v1.md#decision-reviewed-resolvent-center), the tail probability below \(\epsilon\) gives \(2R\sqrt{\epsilon}\) in the final bound of (3).
+Each tail norm is the square root of an integral bounded by \(R^2\epsilon\).
+The estimate tends to zero and gives the same conclusion for continuous functional calculus in (4).
+[R828](../../reviews/Yin_R_A0828_v1.md#passage-to-the-limit-and-source-scope) records the independent scope check.

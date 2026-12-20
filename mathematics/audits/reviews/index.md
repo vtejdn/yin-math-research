@@ -801,6 +801,22 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0821](Yin_R_A0821_v1.md#finding) | Deterministic convergence, finite sublevels by linear subspaces and the sharp sum of directional losses. | [v1](Yin_R_A0821_v1.md) |
 | [Yin_R_A0822](Yin_R_A0822_v1.md#finding) | All directional similarity costs of a commuting pair, with simultaneous realizations in the hyperfinite factor. | [v1](Yin_R_A0822_v1.md) |
 | [Yin_R_A0823](Yin_R_A0823_v1.md#finding) | Sharp uniform second-moment bound for affiliated groups and simultaneous subquadratic failures on two spectral partitions. | [v1](Yin_R_A0823_v1.md) |
+| [Yin_R_A0824](Yin_R_A0824_v1.md#finding) | Common compressions, convex orbits and unitarization in the measure topology without moment assumptions. | [v1](Yin_R_A0824_v1.md) |
+| [Yin_R_A0825](Yin_R_A0825_v1.md#finding) | Canonical idempotents from rational disk cuts, root error distributions and covariance for affiliated rectangular intertwiners. | [v1](Yin_R_A0825_v1.md) |
+| [Yin_R_A0826](Yin_R_A0826_v1.md#finding) | The two intrinsic criteria for spectral integration in measure, boundedness from corners and one metric for noncommuting families. | [v1](Yin_R_A0826_v1.md) |
+| [Yin_R_A0827](Yin_R_A0827_v1.md#finding) | Atom criterion and Cantor law realizations separating commutation, common compression and the two summability thresholds. | [v1](Yin_R_A0827_v1.md) |
+| [Yin_R_A0828](Yin_R_A0828_v1.md#finding) | A generalized Karcher equation at the relative resolvent kernel under two uniform bounds in measure, for arbitrary means. | [v1](Yin_R_A0828_v1.md) |
+| [Yin_R_A0829](Yin_R_A0829_v1.md#finding) | Intrinsic resolvent normalization, tail and moment estimates, directed unions and descent of common compressions from finite lists. | [v1](Yin_R_A0829_v1.md) |
+| [Yin_R_A0830](Yin_R_A0830_v1.md#finding) | Centered free mixtures and capacity in C874 v1, with nonattainment proved for the two-variable infima only. | [v1](Yin_R_A0830_v1.md) |
+| [Yin_R_A0831](Yin_R_A0831_v1.md#finding) | Full saddle, determinant and simultaneous attainment test for centered free mixtures in C874 v2. | [v1](Yin_R_A0831_v1.md) |
+| [Yin_R_A0832](Yin_R_A0832_v1.md#finding) | Descent of common weights and finite compression tests for arbitrary families in C875. | [v1](Yin_R_A0832_v1.md) |
+| [Yin_R_A0833](Yin_R_A0833_v1.md#finding) | Classical and free random sums, two variance derivatives and common compressions in C876. | [v1](Yin_R_A0833_v1.md) |
+| [Yin_R_A0834](Yin_R_A0834_v1.md#finding) | Equivariant descent of common weights and increasing cuts in C877. | [v1](Yin_R_A0834_v1.md) |
+| [Yin_R_A0835](Yin_R_A0835_v1.md#finding) | Fixed-list estimates for the regularized singular trace, rank, logarithm and moments of random sums in C878. | [v1](Yin_R_A0835_v1.md) |
+| [Yin_R_A0836](Yin_R_A0836_v1.md#finding) | Common invariant density for families of lists, including exponents below one, and the one-list row and column comparison in C879. | [v1](Yin_R_A0836_v1.md) |
+| [Yin_R_A0837](Yin_R_A0837_v1.md#finding) | Equivariant Maurey–Nikishin type factorizations and invariant Hilbert norms from embeddings in tracial measurable operators in C880. | [v1](Yin_R_A0837_v1.md) |
+| [Yin_R_A0838](Yin_R_A0838_v1.md#finding) | Unstarred polynomial test in measure, exact control laws and simultaneous normal similarity in C881. | [v1](Yin_R_A0838_v1.md) |
+| [Yin_R_A0839](Yin_R_A0839_v1.md#finding) | Two-sided averages of singular tails, the exponential criterion and opposite full-sequence power limits on the circle in C882. | [v1](Yin_R_A0839_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
