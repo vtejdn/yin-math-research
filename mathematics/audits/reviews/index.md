@@ -763,6 +763,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0783](Yin_R_A0783_v1.md#finding) | Five columns per part, transitive direction counts and the two triangles in C829. | [v1](Yin_R_A0783_v1.md) |
 | [Yin_R_A0784](Yin_R_A0784_v1.md#finding) | Independent review of rank approximation over ordered amenable and elementary amenable quotients. | [v1](Yin_R_A0784_v1.md) |
 | [Yin_R_A0785](Yin_R_A0785_v1.md#finding) | Partial review of rational subprojections, angular contractivity on a projection and fixed-size separation. Supporting evidence remains to be checked. | [v1](Yin_R_A0785_v1.md) |
+| [Yin_R_A0786](Yin_R_A0786_v1.md#finding) | Normal logarithmic limits, ranks of truncated series, real scales, joint kernels and two reconstructions of the marked law. | [v1](Yin_R_A0786_v1.md) |
+| [Yin_R_A0787](Yin_R_A0787_v1.md#finding) | Uniform rank convergence at every fixed complexity and an extreme fractional deformation of a free pair. | [v1](Yin_R_A0787_v1.md) |
+| [Yin_R_A0788](Yin_R_A0788_v1.md#finding) | The regular rank and faithful fractional extremes on a fixed finitely presented torsion-free amalgam, including the limits of bounded observations. | [v1](Yin_R_A0788_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

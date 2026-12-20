@@ -526,3 +526,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [CVZ21 unaudited discovery overview](CVZ21/readme.md#unaudited-discovery-overview) | Computing units by divisors on the boundary of a curve and finiteness modulo constants. |
 | [CVZ21/Yin_U001](CVZ21/Yin_U001.md#cvz21-u001) | The unweighted degree condition in Definition 2.2 of arXiv v1 fails for a higher-dimensional example. |
 | [Gu26 unaudited discovery overview](Gu26/readme.md#unaudited-discovery-overview) | Rational projective L-theory assembly for l1 crossed products, simultaneous opposite-path Hermitian transfer, and the Novikov conjecture for discrete groups. |
+| [dlS10 unaudited discovery overview](dlS10/readme.md#unaudited-discovery-overview) | Reconstruction of mixed moments from matricial distributions and translated noncommutative Lp quantities. |
+| [BKKO17 unaudited discovery overview](BKKO17/readme.md#unaudited-discovery-overview) | Uniqueness of the reduced trace, the amenable radical and the Furstenberg boundary. |

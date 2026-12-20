@@ -13,8 +13,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | proposed |
-| priority | Staged under Yin_S_A0050 (tracking flexible milestone `(M2)`); activate once Yin_S_A0051 fixes the ascending-HNN baseline on $\mathrm{BS}(1,2)$ and $G_{\mathrm{sc}}$, starting with a direct Abel-damping versus rank-leakage probe on the KVV tangent fiber over $\mathcal B(\ell^2(G))/\mathcal F(\ell^2(G))$ for $tbt^{-1}=b^2$. |
+| disposition | active |
+| priority | Active alongside S51 from 2026-12-20T01:16. The single scaling relation already specifies both entries of the tangent and gauge maps, so approximation and exact elimination can be tested before resolving the general HNN problem. |
 | parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage

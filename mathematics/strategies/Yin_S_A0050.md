@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Primary coordinating route for Yin_T_A0009_v1 built on the four-layer Sylvester–KVV architecture $\mathfrak D_4$, Chebyshev vacuum-recovery dichotomy, and $W^*$-versus-rational transformation and integer-dimension embedding boundaries of L110 v6; execute substrategy Yin_S_A0051 first on symmetric scaling-HNN realizations (working milestone `(M1)`), while staging Yin_S_A0052 for KVV upper-triangular cotangent elimination and Yin_S_A0053 for Choquet/covariance duality and Zariski-boundary quantization. |
+| priority | Coordinate S51 on extension and amalgamation laws, S52 on the coupled Fox equations and S54 on normal limits and the A0004 test. Keep S53 available for potential duality and presentation limits. |
 
 ## Feedback and lineage
 
@@ -50,8 +50,10 @@ The three child substrategies align with the adaptable [flexible milestones](../
 
 1. **Execute [Yin_S_A0051](Yin_S_A0051.md#route) on axiomatic consistency `(A1)`–`(A6)` and scaling-HNN models:**
    Combine the universal stalk sheaf \(\mathcal U_\rho(\mathbb CG)\) and \(4\times 4\) pencil cutout \(\rho(L_{\mathrm{BS}}^{(4)}(b,t))=3\) of [L110 v6](../ledger/Yin_L_A0110_v6.md#candidate-definitions) to establish full `(A1)`–`(A6)` consistency and symmetric dyadic-root/skew-Laurent rank and determinant-class realization on \(\mathrm{BS}(1,2)\), \(\mathrm{BS}(m,2m)\), and \(G_{\mathrm{sc}}\).
-2. **Stage [Yin_S_A0052](Yin_S_A0052.md#route) and [Yin_S_A0053](Yin_S_A0053.md#route):**
-   Activate `Yin_S_A0052` to test Abel-damped elimination on \(T_{(\bar\rho,\bar\rho)}V_{\mathrm{nc}}(\mathbb CG^{\mathrm{op}};\mathcal Q_{\mathrm{fin}}(\ell^2(G)))\) for \(tbt^{-1}=b^2\), and activate `Yin_S_A0053` to test Schur-amplified matrix-covariance duality against Choquet/height functionals over \(\mathcal P(\mathcal A)\).
+2. **Test two further consequences in parallel.**
+   On 2026-12-20T01:16 the explicit relation and cyclic windows from L110 v6 gave enough data to test [S52](Yin_S_A0052.md#route) without waiting for the general extension theory.
+   The new [S54](Yin_S_A0054.md#route) tests what singular potentials recover and whether exact finite observations can force a division point.
+   This advances the quantization question independently of the proposed covariance duality in [S53](Yin_S_A0053.md#route).
 3. **Milestone adaptation rule:**
    Update the [flexible milestones](../tasks/Yin_T_A0009_v1.md#flexible-milestones) in place whenever a branch settles an intermediate benchmark or exposes a sharper structural boundary, without modifying the fixed Task contract.
 
