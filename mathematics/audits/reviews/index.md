@@ -967,6 +967,15 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0987](Yin_R_A0987_v1.md#finding) | Maximal extensions of arbitrary Sylvester ranks through a field extension, the closed face and the complex order criterion. | [v1](Yin_R_A0987_v1.md) |
 | [Yin_R_A0988](Yin_R_A0988_v1.md#finding) | Equivalence of two free-factor integral convergence tests with complex rank convergence, and the spatial sufficient conditions. | [v1](Yin_R_A0988_v1.md) |
 | [Yin_R_A0989](Yin_R_A0989_v1.md#finding) | Numerical rank values on one fixed enlargement, the precise algebraic multiplier and computation from one integral Gram nullity. | [v1](Yin_R_A0989_v1.md) |
+| [Yin_R_A0990](Yin_R_A0990_v1.md#finding) | Extreme lifts in finite separable extensions, Galois orbits and exact lattice contributions from disjoint summands. | [v1](Yin_R_A0990_v1.md) |
+| [Yin_R_A0991](Yin_R_A0991_v1.md#finding) | Probability measures on the inverse limit of finite sets of extreme lifts, Galois action and descent of extremality at infinite degree. | [v1](Yin_R_A0991_v1.md) |
+| [Yin_R_A0992](Yin_R_A0992_v1.md#finding) | The exact probability space of maximal lifts for an ICC group, actual scalar stabilizers, the exceptional pencil and number field denominators. | [v1](Yin_R_A0992_v1.md) |
+| [Yin_R_A0993](Yin_R_A0993_v1.md#finding) | The probability on the constructible prime spectrum, rank comparison by simultaneous generalized kernels, the closed face and the normal case. | [v1](Yin_R_A0993_v1.md) |
+| [Yin_R_A0994](Yin_R_A0994_v1.md#finding) | Directed matrix comparison by central rows and a coupling ordered by specialization. | [v1](Yin_R_A0994_v1.md) |
+| [Yin_R_A0995](Yin_R_A0995_v1.md#finding) | Countable primary decomposition on Noetherian algebras and recovery from compatible ranks on all infinitesimal neighborhoods. | [v1](Yin_R_A0995_v1.md) |
+| [Yin_R_A0996](Yin_R_A0996_v1.md#finding) | Finite length ranks over the prescribed center, realization of the ordered graph at the closed face and continuity. | [v1](Yin_R_A0996_v1.md) |
+| [Yin_R_A0997](Yin_R_A0997_v1.md#finding) | Generic comparison on polynomial localizations and at regular points of positive mass, with a choice of field for the commutative assertion. | [v1](Yin_R_A0997_v1.md) |
+| [Yin_R_A0998](Yin_R_A0998_v1.md#finding) | A singular curve and its normalization, the maximum rank in all characteristics and the exact intervals at fixed measure. | [v1](Yin_R_A0998_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

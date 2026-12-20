@@ -211,6 +211,11 @@ On 20 December 2026 Yin authorized classical commutative spectral theorems as ea
 - **Working milestone `(M0ad)` (Fields of definition and specialization).**
   [L155](../ledger/Yin_L_A0155_v1.md) identifies the smallest field governing all matrix rank loci on one group and tests it by one free letter.
   [L156](../ledger/Yin_L_A0156_v1.md) identifies every maximal extension of a given rank under change of fields, tests complex rank convergence on two free factors and gives exact numerical recovery by integral nullities.
+- **Working milestone `(M0ae)` (Galois conjugation of extreme ranks).**
+  [L157](../ledger/Yin_L_A0157_v1.md) identifies the orbits and their weights, separates the conjugate multiplicity from the rank denominator and gives the maximal boundary for an ICC group.
+- **Working milestone `(M0af)` (Joint measure, primary decomposition and specialization).**
+  [L158](../ledger/Yin_L_A0158_v1.md) derives the probability from central powers, computes the order by couplings and recovers the missing ranks from infinitesimal neighborhoods under Noetherianity.
+  It also tests the generic upper bound at regular points and computes its failure on a singular curve.
 - **Working milestone `(M1)` (Symmetric spectral model of two-sided scaling and HNN relations).**
   [C836](../claims/Yin_C_A0836_v1.md#decision-reviewed-two-windows), [C838](../claims/Yin_C_A0838_v1.md#decision-reviewed-relation-metrics) and [C839](../claims/Yin_C_A0839_v1.md#decision-reviewed-reduced-graph-law) treat the two output conventions, the cycle metric, natural extension and the scaling models of [L110 v6](../ledger/Yin_L_A0110_v6.md#proposition-scaling-hnn-wstar-versus-rational-generation).
   In the regular representation the ranks are integral over \(\mathbb C\) for \(\mathrm{BS}(m,2m)\), \(m\ge1\), and \(G_{\rm sc}\).

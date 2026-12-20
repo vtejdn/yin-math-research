@@ -76,3 +76,29 @@ The relevant locators are [Lemma 9.19.1](https://stacks.math.columbia.edu/tag/03
 The local proof and [R987](../../reviews/Yin_R_A0987_v1.md#source-coverage) give the application and its scope.
 I checked the attributions and the relevant statements, without a new proof audit of the chapter.
 The same primitive element and Vandermonde argument applies to the finite extension in [C1030](../../../claims/Yin_C_A1030_v1.md#restricting-scalars-before-specialization).
+
+## Yin on Artinian quotients
+
+In the retained 2 October 2026 chapter *Commutative Algebra* I checked [Definition 160.4 and the equicharacteristic case](../../../literature/pdf/The26b--algebra-20261002.pdf#page=437) on pp. 437–438 and [Theorem 160.8(1)](../../../literature/pdf/The26b--algebra-20261002.pdf#page=438) on pp. 438–439.
+See also the official [Tag 032A](https://stacks.math.columbia.edu/tag/032A).
+An Artinian local ring containing a field is complete for the powers of its maximal ideal.
+The coefficient ring provided here is a field mapping isomorphically to the residue field.
+The theorem does not require that it contain the originally prescribed field.
+I checked the statement and the successive lifting argument at this use, taking the formal smoothness inputs as given.
+
+I checked the statement and graded module proof of [Lemma 51.2 on p. 121](../../../literature/pdf/The26b--algebra-20261002.pdf#page=121), [Artin–Rees, Tag 00IN](https://stacks.math.columbia.edu/tag/00IN).
+For a Noetherian local domain with maximal ideal \(\mathfrak m\) the submodule \(xT\subset T\) gives \(xT\cap\mathfrak m^n\subset x\mathfrak m^{n-c}\) for all sufficiently large \(n\), with \(c\) allowed to depend on \(x\).
+These readings concern the two steps of [C1037](../../../claims/Yin_C_A1037_v1.md#argument) and do not audit the rest of the chapter.
+
+## Yin on regular parameters
+
+I checked [Krull intersection, Lemma 51.4, p. 121](../../../literature/pdf/The26b--algebra-20261002.pdf#page=121) and [the graded polynomial ring at a regular local ring, Lemma 106.1, p. 253](../../../literature/pdf/The26b--algebra-20261002.pdf#page=253), in the 2 October 2026 chapter.
+The respective stable tags are [00IP](https://stacks.math.columbia.edu/tag/00IP) and [00NO](https://stacks.math.columbia.edu/tag/00NO).
+In [C1038](../../../claims/Yin_C_A1038_v1.md#regular-parameters) the local ring is Noetherian and the ideal is its maximal ideal.
+The first result makes the completion map injective, and the second identifies the monomials of each degree in a minimal set of generators as a residue field basis of the corresponding graded piece.
+I checked the proofs at these steps and take the cited Hilbert polynomial facts as given.
+
+I also checked [Lemma 158.8 and Proposition 158.9, p. 434](../../../literature/pdf/The26b--algebra-20261002.pdf#page=434), [Tag 0322](https://stacks.math.columbia.edu/tag/0322), for formal smoothness of field extensions.
+In characteristic zero the result is unconditional.
+In characteristic \(p>0\) the condition is equivalent to reducedness after extending the base to its field of \(p\)-th roots.
+I use the statement for lifting a residue field map through successive square-zero ideals, without an audit of its homological inputs.

@@ -60,6 +60,7 @@ Neither support test supplies the denominator bound.
 
 [L155](../ledger/Yin_L_A0155_v1.md) identifies the exact field cost in the additive group of ranks after adjoining a free cyclic generator.
 [L156](../ledger/Yin_L_A0156_v1.md) keeps the common bound on torsion in the two-factor convergence tests.
+For an ICC group with finite rational rank denominator, [L157](../ledger/Yin_L_A0157_v1.md#the-canonical-rank-of-one-icc-group) bounds the remaining multiplier by the degree over the minimal rank field and computes the contribution of conjugate summands.
 The division by a finite field degree in numerical recovery does not transfer a prescribed lattice.
 
 ## Current decision

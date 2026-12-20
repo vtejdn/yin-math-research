@@ -76,3 +76,12 @@ Search stopped after obtaining the correct primary full text and enough evidence
 No claim of an exhaustive errata search is made.
 All proof coverage is tied to the retained journal artifact and the review date, 2026-09-12.
 No algorithm implementation or proof-assistant verification was performed.
+
+## Yin on an alternating pencil
+
+[Example 1.3, printed p. 227](../../../literature/pdf/GGOW20.pdf#page=5) illustrates the difference between ordinary and noncommutative rank on a three by three alternating pencil with two variables.
+The displayed entries in positions \(12,13,23\) are \(z,w,1\).
+In the order of indices \(2,3,1\), setting \(z=-e_{12}\) and \(w=-e_{21}\) gives the block matrix of [C1039](../../../claims/Yin_C_A1039_v1.md#a-bound-for-the-symmetric-matrix).
+I checked the displayed pencil and this substitution on 20 December 2026 UTC.
+The proof of invertibility for these entries in all characteristics and the use of the matrix between two copies of a symmetric matrix are in C1039.
+This is attribution of the example, with no appeal to Theorem 1.4 in arbitrary characteristic.

@@ -602,3 +602,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [BS24 unaudited discovery overview](BS24/readme.md#unaudited-discovery-overview) | Single elements of non-discrete irreducible continuous rings can be approximated in rank by elements of full matrix algebras over the center. |
 | [BS24/Yin_U001](BS24/Yin_U001.md#bs24-u001) | Check of the continuous ring hypotheses, the corner normalization and the one-element scope of Theorem 9.5 in arXiv v3. |
 | [JL21/Yin_U002](JL21/Yin_U002.md#jl21-u002) | Infimum and continuity of the field extension in arXiv v2, including the consistent degree bound in Lemma 7.4. |
+| [Fri19 unaudited discovery overview](Fri19/readme.md#unaudited-discovery-overview) | Stochastic order on Radon probabilities, its coupling formulation in Theorem 3 and the antisymmetry theorem. |
+| [Sem63 unaudited discovery overview](Sem63/readme.md#unaudited-discovery-overview) | Semadeni's survey on continuous functions and attribution of atomicity on scattered compact spaces. |

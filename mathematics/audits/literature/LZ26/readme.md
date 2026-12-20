@@ -22,3 +22,12 @@ The two coordinate intervals and the valuation identity give direct sum compatib
 The argument returns to ranks via images of matrices and applies Proposition 2.7.
 I checked the statement and its applicability to the normalized rank topology, without a new full source audit of the lattice or Choquet theory.
 No simplex conclusion about a fixed restriction fiber is inferred from Theorem C.
+
+### Recovering a summand by finite chains
+
+On 20 December 2026 UTC I checked the order and positive part in [Theorem 4.7, p. 9](../../../literature/pdf/LZ26--arxiv-v1.pdf#page=9), [Lemma 4.9, p. 10](../../../literature/pdf/LZ26--arxiv-v1.pdf#page=10) and the [proof of Theorem C, p. 13](../../../literature/pdf/LZ26--arxiv-v1.pdf#page=13) for [S93](../../strategies/Yin_S_A0093.md#route).
+For a difference \(f\) of unnormalized ranks and the signed valuation \(v_f\) of projected equations, the positive part of \(f\) on a matrix is the positive part of \(v_f\) on its image formula.
+The latter is the supremum along finite chains from zero to the image of the sum of the positive increments.
+This uses the valuation order, requiring nonnegative increments of the difference on every inclusion.
+Theorem 4.7 attributes that lattice formula to Birkhoff, Theorem 17.
+I accept the stated formula in the normalization of this paper, without auditing Birkhoff's original or the full lattice proof again.

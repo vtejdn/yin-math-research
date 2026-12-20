@@ -83,6 +83,7 @@ Extremality alone would leave the integral rank question open.
 
 [L155](../ledger/Yin_L_A0155_v1.md) determines the exact field of definition without a denominator bound.
 The [two free factors of L156](../ledger/Yin_L_A0156_v1.md#two-free-factors) keep finite presentations and torsion-freeness in the integral test of complex rank convergence.
+[L157](../ledger/Yin_L_A0157_v1.md#the-canonical-rank-of-one-icc-group) tests maximality of the canonical lift by a scalar pencil on the same ICC group.
 They do not establish this convergence or integer ranks on the approximants.
 
 ## Current decision
