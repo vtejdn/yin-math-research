@@ -200,6 +200,9 @@ On 20 December 2026 Yin authorized classical commutative spectral theorems as ea
 - **Working milestone `(M0z)` (Common atoms, Jordan chains and matrix pencils).**
   [L148](../ledger/Yin_L_A0148_v1.md) extends the diagonal mass of two scalar spectral measures to a pairing on diagrams, splits off the finite constituents, and classifies all ranks of the two-arrow algebra over any field.
   [L149](../ledger/Yin_L_A0149_v1.md) uses two fixed integral matrices to control arbitrary scalar coefficients and independent substitutions.
+- **Working milestone `(M0aa)` (Conditional atoms, independent coordinates and internal realization).**
+  [L150](../ledger/Yin_L_A0150_v1.md) identifies every asymptotically attainable support and gives its spectral optimization.
+  [L151](../ledger/Yin_L_A0151_v1.md) recovers the classical conditional uniform variable, orders reduced ranks by their conditional atoms and gives a quadratic criterion for attainment on prescribed unitary groups.
 - **Working milestone `(M1)` (Symmetric spectral model of two-sided scaling and HNN relations).**
   [C836](../claims/Yin_C_A0836_v1.md#decision-reviewed-two-windows), [C838](../claims/Yin_C_A0838_v1.md#decision-reviewed-relation-metrics) and [C839](../claims/Yin_C_A0839_v1.md#decision-reviewed-reduced-graph-law) treat the two output conventions, the cycle metric, natural extension and the scaling models of [L110 v6](../ledger/Yin_L_A0110_v6.md#proposition-scaling-hnn-wstar-versus-rational-generation).
   In the regular representation the ranks are integral over \(\mathbb C\) for \(\mathrm{BS}(m,2m)\), \(m\ge1\), and \(G_{\rm sc}\).

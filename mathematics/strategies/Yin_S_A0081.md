@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Determine when a prescribed subalgebra realizes all ranks of free letters commuting with its relative commutant. |
+| disposition | completed |
+| priority | The incidence optimization and the disjoint corner condition now give the external and internal rank comparisons. |
 | parent | [S50](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
@@ -44,9 +44,8 @@ For a perturbation restricted to a subalgebra, the polynomial identities with am
 
 [L144](../ledger/Yin_L_A0144_v1.md) gives both extreme projection families and the greatest compatible rank over arbitrary rings.
 [L145](../ledger/Yin_L_A0145_v1.md#why-this-matters-for-the-graph-rank) compares the two optimization domains.
-For loops with identical edge embeddings, test whether the same maximum is attained by unitary perturbations inside a prescribed subalgebra.
-Check necessity by looking for a matrix identity contributed by a corner embedding into its relative commutant.
-For sufficiency distinguish a supremum over the internal unitaries from simultaneous realization over an entire coefficient algebra.
+[L150](../ledger/Yin_L_A0150_v1.md) gives the single input formula for transport and the attainable supports.
+[L151](../ledger/Yin_L_A0151_v1.md#the-abelian-part-when-the-letters-can-vary-freely) gives the criterion for all prescribed unitary groups and explains which simultaneous tests can fail at a minimal projection.
 
 ## Evidence Pointers
 

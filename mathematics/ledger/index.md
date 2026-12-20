@@ -153,6 +153,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_L_A0147](Yin_L_A0147_v1.md) | The earlier tensor formula, the finite versus completed detection distinction and the atomless alternative for canonical ranks. | [v1](Yin_L_A0147_v1.md) |
 | [Yin_L_A0148](Yin_L_A0148_v1.md) | The diagonal pairing for finite quivers, simultaneous splitting and the complete two-arrow rank space over any field. | [v1](Yin_L_A0148_v1.md) |
 | [Yin_L_A0149](Yin_L_A0149_v1.md) | Two fixed integral tests, all independent matrix substitutions, the diagonal Fourier class and an effective sofic radius. | [v1](Yin_L_A0149_v1.md) |
+| [Yin_L_A0150](Yin_L_A0150_v1.md) | One projection for transports, prescribed supports, the dual spectral formula and the ultraproduct conclusion for relative independence. | [v1](Yin_L_A0150_v1.md) |
+| [Yin_L_A0151](Yin_L_A0151_v1.md) | Conditional atom order, conjugating prescribed families, and the quadratic criterion for every tuple of prescribed unitary groups. | [v1](Yin_L_A0151_v1.md) |
 | [Yin_L_F0001](Yin_L_F0001_v1.md) | Original normal polynomial-domain contract comparison | [v1](Yin_L_F0001_v1.md) |
 | [Yin_L_F0002](Yin_L_F0002_v1.md) | Bounded Linearization: Exploratory Evidence | [v1](Yin_L_F0002_v1.md) |
 | [Yin_L_F0003](Yin_L_F0003_v1.md) | Boundedness after the Affiliated Main Theorem | [v1](Yin_L_F0003_v1.md) |

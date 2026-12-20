@@ -149,6 +149,11 @@ The [two scalar densities](../claims/Yin_C_A0861_v1.md#two-densities) have disti
 [C998](../claims/Yin_C_A0998_v1.md#the-two-chain-computations) fixes the conventions for right singular blocks and regular chains.
 [C1000](../claims/Yin_C_A1000_v1.md#all-independent-pairs) normalizes the independent test by input width, and [C1001](../claims/Yin_C_A1001_v1.md#the-two-tests) uses transposed opposite copies for a diagonal group word.
 [C1002](../claims/Yin_C_A1002_v1.md#a-local-trace-comparison) defines the local discrepancy on the represented word span.
+[C1003](../claims/Yin_C_A1003_v1.md#several-transport-relations) fixes the direction of each transport and uses the least projection containing an image.
+[C1004](../claims/Yin_C_A1004_v1.md#prescribed-support) specifies the interior and outside coefficients, [C1005](../claims/Yin_C_A1005_v1.md#attainable-supports) defines the feasible effects, and [C1006](../claims/Yin_C_A1006_v1.md#algebras-and-support-constraints) specifies the two ultraproduct settings.
+[C1007](../claims/Yin_C_A1007_v1.md#conditional-atoms) defines the largest conditional mass, and [C1008](../claims/Yin_C_A1008_v1.md#data-and-comparison) specifies the order of the scalar tests.
+[C1009](../claims/Yin_C_A1009_v1.md#internal-conjugation-and-the-reduced-evaluation) defines the active parts of conjugated families and [C1010](../claims/Yin_C_A1010_v1.md#a-criterion-with-three-conditions) prescribes the conjugacy classes.
+[C1011](../claims/Yin_C_A1011_v1.md#disjoint-corners) uses embedding through different units and [C1012](../claims/Yin_C_A1012_v1.md#prescribed-unitary-groups) states the projection test for the full unitary groups.
 
 ### Truncated pencils, singular scales and group-ring test bounds
 

@@ -938,6 +938,16 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0958](Yin_R_A0958_v1.md#finding) | Two fixed systems control all independent affiliated substitutions in a rectangular pencil, with both sharp exponents. | [v1](Yin_R_A0958_v1.md) |
 | [Yin_R_A0959](Yin_R_A0959_v1.md#finding) | Two fixed integral matrices for arbitrary complex coefficients, mixed assignments and a prescribed diagonal class. | [v1](Yin_R_A0959_v1.md) |
 | [Yin_R_A0960](Yin_R_A0960_v1.md#finding) | An explicit observation radius for uniform rank estimates from local orbit patterns in sofic models. | [v1](Yin_R_A0960_v1.md) |
+| [Yin_R_A0961](Yin_R_A0961_v1.md#finding) | One input projection and two extreme optimizers for different stable letters transporting subalgebras. | [v1](Yin_R_A0961_v1.md) |
+| [Yin_R_A0962](Yin_R_A0962_v1.md#finding) | Full support and conditional centering in a corner, with separate checks of Pop14 Lemmas 3.2 and 4.5 in the second preprint text. | [v1](Yin_R_A0962_v1.md) |
+| [Yin_R_A0963](Yin_R_A0963_v1.md#finding) | The support interval, positive-part dual formula and an infinite-dimensional obstruction to exact centering by a projection. | [v1](Yin_R_A0963_v1.md) |
+| [Yin_R_A0964](Yin_R_A0964_v1.md#finding) | The sharp support formula and the recovery of Pop14 Theorem 4.3 in both ultraproduct classes. | [v1](Yin_R_A0964_v1.md) |
+| [Yin_R_A0965](Yin_R_A0965_v1.md#finding) | The largest conditional atom and the exact rank loss at a commuting unitary for arbitrary affiliated coefficients. | [v1](Yin_R_A0965_v1.md) |
+| [Yin_R_A0966](Yin_R_A0966_v1.md#finding) | Greatestness under conditional mass constraints, the order test and the sharp directed rank estimate for pencils in commuting letters adjoined freely over their subalgebras. | [v1](Yin_R_A0966_v1.md) |
+| [Yin_R_A0967](Yin_R_A0967_v1.md#finding) | Prescribed conjugation of whole operator families, the active central parts, simultaneous realization of reduced ranks and a quadratic test even on one leaf. | [v1](Yin_R_A0967_v1.md) |
+| [Yin_R_A0968](Yin_R_A0968_v1.md#finding) | Fixed conjugacy classes, the linear and quadratic tests for largest ranks and the criterion on full unitary groups with no abelian summands. | [v1](Yin_R_A0968_v1.md) |
+| [Yin_R_A0969](Yin_R_A0969_v1.md#finding) | Disjoint corners, simultaneous powers and alternating words in a diffuse abelian algebra, including the singular maximal abelian case and the preprint endpoint check. | [v1](Yin_R_A0969_v1.md) |
+| [Yin_R_A0970](Yin_R_A0970_v1.md#finding) | All unitary groups with prescribed commutation, the quadratic obstruction on an amplification and the sole distinction between two simultaneous tests. | [v1](Yin_R_A0970_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

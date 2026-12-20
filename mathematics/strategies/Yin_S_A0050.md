@@ -79,6 +79,9 @@ The two chosen approximations may agree asymptotically on all relative inverse r
 [S82](Yin_S_A0082.md#route) gives [sharp inequalities for conditioning by dimensions of intersections](../ledger/Yin_L_A0145_v1.md).
 [S83](Yin_S_A0083.md#route) describes [the cone of components](../ledger/Yin_L_A0146_v1.md) and [S84](Yin_S_A0084.md#route) gives [its consequences for canonical ranks](../ledger/Yin_L_A0147_v1.md).
 [S85](Yin_S_A0085.md#route) gives [the finite splitting and the complete two-arrow rank space](../ledger/Yin_L_A0148_v1.md) and [two matrices for uniform substitution](../ledger/Yin_L_A0149_v1.md).
+[S86](Yin_S_A0086.md#route) gives [the exact role of a prescribed support](../ledger/Yin_L_A0150_v1.md).
+[S87](Yin_S_A0087.md#route) gives [the conditional atom order and the quadratic test for all internal ranks](../ledger/Yin_L_A0151_v1.md).
+[S88](Yin_S_A0088.md#route) asks for the full space of extensions over a central variable.
 Compare the conditional law of S71 with the ordinary conditional expectation onto the diagonal subgroup in a direct product.
 Determine what remains of the coarse extension before forming the affiliated tensor product.
 Keep these supplemental proofs and their reviews separate from the contract chain.

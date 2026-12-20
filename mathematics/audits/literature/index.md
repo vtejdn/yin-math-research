@@ -588,3 +588,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [LOS78 unaudited discovery overview](LOS78/readme.md#unaudited-discovery-overview) | The metrizable Choquet simplex with dense extreme points and its affine uniqueness. |
 | [Ele17 unaudited discovery overview](Ele17/readme.md#unaudited-discovery-overview) | Normalized multiplicities and isolating pairs in the finite-dimensional rank spectrum, arXiv v1 scope. |
 | [FRS14 unaudited discovery overview](FRS14/readme.md#unaudited-discovery-overview) | The two rectangular block families and the regular part for the classical canonical form. |
+| [Pop14 unaudited discovery overview](Pop14/readme.md#unaudited-discovery-overview) | Local quantization, intertwining, and the prescribed support in the incremental construction. |
+| [Pop14/Yin_U001](Pop14/Yin_U001.md#pop14-u001) | Local compression, intertwining, and the prescribed corner obstruction in Lemmas 3.2 and 4.5. |
+| [AW03 unaudited discovery overview](AW03/readme.md#unaudited-discovery-overview) | Finite normal constraints and exact realization on projections in Theorem 3.1. |
+| [KR14b unaudited discovery overview](KR14b/readme.md#unaudited-discovery-overview) | The epsilon test for countably many simultaneous ultralimit constraints. |
+| [Del20 unaudited discovery overview](Del20/readme.md#unaudited-discovery-overview) | Classical conditional atomlessness and dyadic construction of an independent uniform variable. |
+| [Pop14b unaudited discovery overview](Pop14b/readme.md#unaudited-discovery-overview) | Alternating words in singular maximal abelian subalgebras and the precise tests of Theorem 4.1(a). |
+| [Pop14b/Yin_U001](Pop14b/Yin_U001.md#pop14b-u001) | Single powers in the endpoint convention of Lemmas 4.5 and 4.7 in arXiv v3 and the different tests of Theorem 4.1(a). |
