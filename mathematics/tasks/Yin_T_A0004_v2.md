@@ -73,6 +73,9 @@ This also holds for faithful noncanonical points, so that conclusion alone canno
 [L127](../ledger/Yin_L_A0127_v1.md#what-this-imposes-on-the-presentation) explains the distinction from a factorization by finite sums of elementary tensors.
 At a finite smaller denominator [C900](../claims/Yin_C_A0900_v1.md#algebraically-closed-coefficients) removes the larger nilpotence hypothesis for the maximal specialization formula.
 The smaller rank statement and its central test remain substantive conditions.
+[L131](../ledger/Yin_L_A0131_v1.md#orthogonality-in-the-same-equation) gives the exact rank of the differential of a complementary pair under the same Gaussian fields on all orbits.
+[L133](../ledger/Yin_L_A0133_v1.md#a-necessary-condition-and-its-limit) locates the remaining obstruction on the original subgroup after a change by free letters.
+The explicit comparison with an involution prevents using the large tails of those new coefficients as an exclusion criterion.
 
 ## Current decision
 

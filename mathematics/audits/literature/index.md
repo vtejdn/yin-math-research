@@ -560,3 +560,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [QZ19 unaudited discovery overview](QZ19/readme.md#unaudited-discovery-overview) | Bernstein's sharp uniform bound for the derivative of a trigonometric polynomial. |
 | [HK19 unaudited discovery overview](HK19/readme.md#unaudited-discovery-overview) | Bounded Brown measure and holomorphic moments in Proposition 2.4. |
 | [GB17 unaudited discovery overview](GB17/readme.md#unaudited-discovery-overview) | Integrated quantiles, positive-part comparisons and the convention for convex order in the conditional projection test. |
+| [MZ15 unaudited discovery overview](MZ15/readme.md#unaudited-discovery-overview) | Dimension of a coordinatewise product and its stabilizer in finite dimension. |
+| [BKW15 unaudited discovery overview](BKW15/readme.md#unaudited-discovery-overview) | Graph coarea and the Cheeger lower bound with the degree-four tree normalization. |
+| [BKMS21 unaudited discovery overview](BKMS21/readme.md#unaudited-discovery-overview) | Finite matrix regularization, overlap estimates and the boundary restriction for a deterministic area limit. |
+| [Kul20 unaudited discovery overview](Kul20/readme.md#unaudited-discovery-overview) | Berkeley dissertation, Chapter 2 and the boundary hypothesis in the area limit at simple eigenvalues. |
+| [Yin BKMS21 U001](BKMS21/Yin_U001.md#boundary-of-the-observation-set) | Boundary counterexample to Lemma 3.2 in arXiv v4 and the surviving lower bound at its use in Theorem 1.5. |
+| [Sni02 unaudited discovery overview](Sni02/readme.md#unaudited-discovery-overview) | Deterministic small norm approximation to the Brown probability in Theorem 7. |
+| [Yin Sni02 U001](Sni02/Yin_U001.md#the-translate-and-the-varying-cutoff) | Interval for the translated polynomial evaluation in Lemma 2 and local cutoff conventions in Lemma 8, arXiv v4. |
+| [GKL20 unaudited discovery overview](GKL20/readme.md#unaudited-discovery-overview) | Successive spherical means and separation for transport in subharmonic order. |
+| [Per03 unaudited discovery overview](Per03/readme.md#unaudited-discovery-overview) | The characteristic polynomial derivative by orthogonal compression, with trace vectors for nonnormal matrices. |

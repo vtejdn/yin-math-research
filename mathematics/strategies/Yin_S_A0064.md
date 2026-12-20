@@ -50,6 +50,9 @@ Determine whether additional use of the same equation at many sites can rule out
 Any exclusion must retain the difference between independent tensor coordinates and the common shift on the diagonal.
 [L127](../ledger/Yin_L_A0127_v1.md#what-this-imposes-on-the-presentation) supplies a simultaneous constraint in the actual regular closure on the product group.
 Test what the [conditional operator](../claims/Yin_C_A0932_v1.md#conditional-dimensions) can detect for a tensor of projections over the diagonal subgroup.
+[S72](Yin_S_A0072.md#route) gives an exact product dimension bound and the use of torsion-freeness on all common orbits in [L131](../ledger/Yin_L_A0131_v1.md).
+The [finite tensor restriction](../claims/Yin_C_A0936_v1.md#finite-rank-boundaries) survives on the original subgroup after [the free directions are removed](../claims/Yin_C_A0943_v1.md#the-equation-left-on-the-original-group).
+Require a test that uses this restriction or an actual group-ring kernel in addition to the unilateral estimates.
 
 ## Evidence Pointers
 

@@ -47,6 +47,8 @@ Higher triangular extensions and twists with unbounded coefficients do not reduc
 [S71](Yin_S_A0071.md#route) solves the comparison through the specified quotient class, allowing arbitrary affiliated cocycles there.
 Identify the kernel in the change of universal differential modules and test whether the bounded and affiliated Fox solutions detect it.
 Track the distinction between tensoring a kernel and taking the kernel after tensoring.
+The [deterministic coefficients](../ledger/Yin_L_A0133_v1.md#deterministic-rows) can be tested after all deterministic affiliated left multiples on the free directions.
+Compare these row modules with the ordinary gradients and the relation submodule of the original group.
 
 ## Evidence Pointers
 

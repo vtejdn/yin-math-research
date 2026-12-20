@@ -134,6 +134,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_L_A0128](Yin_L_A0128_v1.md) | Disintegration of a rank, the exact Taylor lengths on an interval and what is retained in the Brown measure. | [v1](Yin_L_A0128_v1.md) |
 | [Yin_L_A0129](Yin_L_A0129_v1.md) | Polynomial growth, the cost of two different support spaces and a test by complete flags. | [v1](Yin_L_A0129_v1.md) |
 | [Yin_L_A0130](Yin_L_A0130_v1.md) | A conditional spectral law, free rank invariance and transport through graphs and quotient actions. | [v1](Yin_L_A0130_v1.md) |
+| [Yin_L_A0131](Yin_L_A0131_v1.md) | Kneser inequality with a finite subgroup correction, complementary rank, and divergence with common finite tensors. | [v1](Yin_L_A0131_v1.md) |
+| [Yin_L_A0132](Yin_L_A0132_v1.md) | Planar derivative of an affiliated inverse, spectral integration on the sphere and the sharp free triangular comparison. | [v1](Yin_L_A0132_v1.md) |
+| [Yin_L_A0133](Yin_L_A0133_v1.md) | Deterministic coefficients, finite supports, the finite-index constraint and exact removal of the added free directions. | [v1](Yin_L_A0133_v1.md) |
+| [Yin_L_A0134](Yin_L_A0134_v1.md) | Probability from clipped singular values, exact one-scale normality tests, and the second moment identity for affiliated inputs. | [v1](Yin_L_A0134_v1.md) |
+| [Yin_L_A0135](Yin_L_A0135_v1.md) | Scale-zero density, joint rank and norm budgets, polygon approximation and all eigenvalue limits near a fixed matrix sequence. | [v1](Yin_L_A0135_v1.md) |
 | [Yin_L_F0001](Yin_L_F0001_v1.md) | Original normal polynomial-domain contract comparison | [v1](Yin_L_F0001_v1.md) |
 | [Yin_L_F0002](Yin_L_F0002_v1.md) | Bounded Linearization: Exploratory Evidence | [v1](Yin_L_F0002_v1.md) |
 | [Yin_L_F0003](Yin_L_F0003_v1.md) | Boundedness after the Affiliated Main Theorem | [v1](Yin_L_F0003_v1.md) |

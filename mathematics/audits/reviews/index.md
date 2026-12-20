@@ -870,6 +870,22 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0890](Yin_R_A0890_v1.md#finding) | The least distribution in convex order of a conditional projection, rigidity of the levels and preservation of free ranks. | [v1](Yin_R_A0890_v1.md) |
 | [Yin_R_A0891](Yin_R_A0891_v1.md#finding) | Conditional dimensions at every incidence and the equivalence between compatibility and rank preservation on the fold. | [v1](Yin_R_A0891_v1.md) |
 | [Yin_R_A0892](Yin_R_A0892_v1.md#finding) | Reduction of cocycle rank transport and the two conditional projection tests to a normal subgroup. | [v1](Yin_R_A0892_v1.md) |
+| [Yin_R_A0893](Yin_R_A0893_v1.md#finding) | A Kneser inequality for invariant subspaces in the regular representation, with the finite subgroup correction. | [v1](Yin_R_A0893_v1.md) |
+| [Yin_R_A0894](Yin_R_A0894_v1.md#finding) | Rank of a Gaussian differential on one common pair of fields and the finite tensor constraint on a rank-one boundary. | [v1](Yin_R_A0894_v1.md) |
+| [Yin_R_A0895](Yin_R_A0895_v1.md#finding) | Rank additivity on separated disks and a critical planar estimate for an affiliated pencil in trace norm. | [v1](Yin_R_A0895_v1.md) |
+| [Yin_R_A0896](Yin_R_A0896_v1.md#finding) | Two-chart resolvent criterion at the critical area exponent and recovery of the Borel resolution, including unbounded inputs. | [v1](Yin_R_A0896_v1.md) |
+| [Yin_R_A0897](Yin_R_A0897_v1.md#finding) | Free triangular pairs with a sharp radial criterion and arbitrarily slow excess above the critical area tail. | [v1](Yin_R_A0897_v1.md) |
+| [Yin_R_A0898](Yin_R_A0898_v1.md#finding) | An independent-copy inequality and a deterministic criterion at the critical tail for Gaussian linear rows. | [v1](Yin_R_A0898_v1.md) |
+| [Yin_R_A0899](Yin_R_A0899_v1.md#finding) | Finite tensors in the diagonal orbit of a real projection after a free conjugation and their deterministic coefficients. | [v1](Yin_R_A0899_v1.md) |
+| [Yin_R_A0900](Yin_R_A0900_v1.md#finding) | Finite-index constraint on random labels and necessary critical tails for every solution on a chosen marking. | [v1](Yin_R_A0900_v1.md) |
+| [Yin_R_A0901](Yin_R_A0901_v1.md#finding) | Forced free coefficients in a rank-one boundary, independence over affiliated coefficients, exact descent and torsion comparisons. | [v1](Yin_R_A0901_v1.md) |
+| [Yin_R_A0902](Yin_R_A0902_v1.md#finding) | Sharp logarithmic cutoffs on holomorphic matrices and probability measures for arbitrary affiliated translates. | [v1](Yin_R_A0902_v1.md) |
+| [Yin_R_A0903](Yin_R_A0903_v1.md#finding) | Normality at a single cutoff and the exact large-threshold area excess for a bounded operator. | [v1](Yin_R_A0903_v1.md) |
+| [Yin_R_A0904](Yin_R_A0904_v1.md#finding) | The exact second moment deficit for square integrable affiliated inputs and the two cutoff identities. | [v1](Yin_R_A0904_v1.md) |
+| [Yin_R_A0905](Yin_R_A0905_v1.md#finding) | Limits of translated singular laws, the scale-zero measure, the exact lost second moment and equivalent Brown convergence tests. | [v1](Yin_R_A0905_v1.md) |
+| [Yin_R_A0906](Yin_R_A0906_v1.md#finding) | Joint rank and norm budgets for recovering Brown probabilities, with a uniform exponential bound and the repeated shifts. | [v1](Yin_R_A0906_v1.md) |
+| [Yin_R_A0907](Yin_R_A0907_v1.md#finding) | Polygonal martingales for planar logarithmic order, including exact second moment cost and strong area convergence. | [v1](Yin_R_A0907_v1.md) |
+| [Yin_R_A0908](Yin_R_A0908_v1.md#finding) | Exact order criterion for eigenvalue limits at the original sizes, compression bounds and paired relative ranks. | [v1](Yin_R_A0908_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

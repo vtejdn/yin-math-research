@@ -156,6 +156,19 @@ On 20 December 2026 Yin authorized classical commutative spectral theorems as ea
   For events recover the classical conditional expectation.
   For a projection [C932](../claims/Yin_C_A0932_v1.md#decision-reviewed-conditional-projection) gives the least spectral distribution in convex order, with equality in the quadratic comparison determining the whole resolution almost everywhere.
   [L130](../ledger/Yin_L_A0130_v1.md) applies the levels to changes by affiliated cocycles on free pencils, graphs and quotients.
+- **Working milestone `(M0n)` (Support of a product).**
+  Test the interval sum bound on the dual circle and identify the finite subgroup correction for general regular representations.
+  [L131](../ledger/Yin_L_A0131_v1.md) gives the product inequality and the rank of the differential on common orbits.
+  [L133](../ledger/Yin_L_A0133_v1.md) separates the necessary tail conditions from those already forced by the added free group.
+- **Working milestone `(M0o)` (Resolvents and normality).**
+  [L132](../ledger/Yin_L_A0132_v1.md) gives the two-chart criterion for a spectral integral after an affiliated change of metric and its sharpness.
+  [C944](../claims/Yin_C_A0944_v1.md#decision-reviewed-circle-probability) recovers the normal circle averages and defines a positive-scale probability without a logarithmic moment.
+  [L134](../ledger/Yin_L_A0134_v1.md) gives one-threshold normality tests and the exact missing second moment at square integrable inputs.
+- **Working milestone `(M0p)` (Limits of eigenvalue probabilities).**
+  [C947](../claims/Yin_C_A0947_v1.md#decision-reviewed-scale-zero) gives the possible excess at scale zero.
+  [C948](../claims/Yin_C_A0948_v1.md#decision-reviewed-two-budgets) gives a joint rank and norm criterion for recovering Brown probability.
+  [C950](../claims/Yin_C_A0950_v1.md#decision-reviewed-eigenvalue-limits) characterizes all limits under vanishing normalized Hilbert–Schmidt changes at the given sizes.
+  [L135](../ledger/Yin_L_A0135_v1.md) records how the probability and rank comparisons differ.
 - **Working milestone `(M1)` (Symmetric spectral model of two-sided scaling and HNN relations).**
   [C836](../claims/Yin_C_A0836_v1.md#decision-reviewed-two-windows), [C838](../claims/Yin_C_A0838_v1.md#decision-reviewed-relation-metrics) and [C839](../claims/Yin_C_A0839_v1.md#decision-reviewed-reduced-graph-law) treat the two output conventions, the cycle metric, natural extension and the scaling models of [L110 v6](../ledger/Yin_L_A0110_v6.md#proposition-scaling-hnn-wstar-versus-rational-generation).
   In the regular representation the ranks are integral over \(\mathbb C\) for \(\mathrm{BS}(m,2m)\), \(m\ge1\), and \(G_{\rm sc}\).

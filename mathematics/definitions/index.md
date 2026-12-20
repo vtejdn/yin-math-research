@@ -85,6 +85,27 @@ The [two scalar densities](../claims/Yin_C_A0861_v1.md#two-densities) have disti
 [C932](../claims/Yin_C_A0932_v1.md#conditional-dimensions) defines the conditional operator of a projection through the range of each idempotent.
 [C933](../claims/Yin_C_A0933_v1.md#coefficients-and-cocycles) defines the two comparisons on a subgroup and [C934](../claims/Yin_C_A0934_v1.md#reduction-to-a-normal-subgroup) specifies the quotient class.
 
+### Pointwise products and shared finite tensors
+
+[C935](../claims/Yin_C_A0935_v1.md#product-and-stabilizer) defines the product of two regular subspaces, its stabilizer and the spaces obtained by splitting along right cosets.
+[C936](../claims/Yin_C_A0936_v1.md#two-gaussian-fields) gives the tracial row of the two stationary fields and [the paired algebraic tensor condition](../claims/Yin_C_A0936_v1.md#finite-rank-boundaries).
+[C940](../claims/Yin_C_A0940_v1.md#paired-rows) specifies the deterministic algebra and the two copies of a row ratio.
+[C941](../claims/Yin_C_A0941_v1.md#a-projection-and-its-translates) defines the diagonal translation operator at a real projection.
+[C942](../claims/Yin_C_A0942_v1.md#a-restriction-on-the-random-labels) selects labels by the weighted tail and [C943](../claims/Yin_C_A0943_v1.md#the-forced-terms) specifies the cut at an added generator.
+
+### Area integrals of singular values and spectral resolution
+
+[C937](../claims/Yin_C_A0937_v1.md#a-bound-in-trace-norm) fixes the planar distributional derivative, smoothing and integrated tail of the modulus above a height.
+[C938](../claims/Yin_C_A0938_v1.md#two-charts) specifies the two resolvents and the common pair of multipliers.
+[C939](../claims/Yin_C_A0939_v1.md#a-family-on-the-square) defines the radial profile in the tensor of two free uniform area laws.
+[C944](../claims/Yin_C_A0944_v1.md#holomorphic-matrices) defines the measures on segments between two squared moduli and [the centered logarithmic cutoff](../claims/Yin_C_A0944_v1.md#arbitrary-affiliated-translates).
+[C945](../claims/Yin_C_A0945_v1.md#two-tests) defines the unweighted count and the two tests with positive parts.
+[C946](../claims/Yin_C_A0946_v1.md#a-density-on-the-plane) gives the segment logarithm and the nonnegative density on the plane.
+[C947](../claims/Yin_C_A0947_v1.md#assumptions-and-the-extra-measure) retains the positive scale as a second variable and specifies normalization at zero.
+[C948](../claims/Yin_C_A0948_v1.md#a-finite-matrix-estimate) clips just the last singular values at a given perturbation rank and norm.
+[C949](../claims/Yin_C_A0949_v1.md#two-endpoint-laws) defines the finite polygon approximations for the order of potentials.
+[C950](../claims/Yin_C_A0950_v1.md#a-complete-order-criterion) distinguishes approximation in normalized Hilbert–Schmidt norm and the comparison of two matrices by relative rank.
+
 ### Truncated pencils, singular scales and group-ring test bounds
 
 [C832](../claims/Yin_C_A0832_v1.md#all-finite-orders) defines \(T_p(A)\), its nullity \(b_p\) and the closed initial space \(E_p(A)\) over a finite tracial algebra.

@@ -39,6 +39,12 @@ The [known-results synthesis](../ledger/Yin_L_A0001_v1.md) distinguishes publish
 The [research strategies](../strategies/index.md#task-yin_t_a0001) give the current mechanisms and their discriminating steps.
 The [first investigation of route four](../ledger/Yin_L_A0002_v1.md) records direct torsion-free invertibility tests and the remaining rational-kernel obstruction.
 
+### The common orbit equation
+
+For [the ordinary rank-one boundary](../claims/Yin_C_A0157_v1.md#rank-one-commutator-sums-on-one-fixed-marking), [L131](../ledger/Yin_L_A0131_v1.md) uses torsion-freeness in the dimension of a pointwise product and gives an equation with one finite tensor per generator.
+[L133](../ledger/Yin_L_A0133_v1.md) shows that the added free directions can force large tails even on a group with torsion admitting such a boundary.
+The original finite tensor equation remains open.
+
 ## Current decision
 
 [Selected decision](#decision-initial)

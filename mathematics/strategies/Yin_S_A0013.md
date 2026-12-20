@@ -54,6 +54,9 @@ Three coupled barriers separate the proved reductions from unconditional `A0001`
    Test whether kernel-projection rows on tree or complex actions admit exact finite-subtree coset generating families satisfying `C763` without $D(G)$ or $\iota(R_G)<\infty$, and test central-character fiber-trace variation on the Property-(T) infinite-cyclic central extensions of [Yin_S_A0048](Yin_S_A0048.md#route) against [C694](../claims/Yin_C_A0694_v1.md#decision-reviewed-cyclic-trace-divergence).
 3. **Decision gates.**
    Continue on steps that either eliminate $\iota(R_G)<\infty$, upgrade `C830` rank-closure equality to exact $D_G=R_G$, or couple $\partial_S K=c(1-p)P_e pc$ with canonical comultiplication $\Delta_G(\lambda_g)=\lambda_g\otimes\lambda_g$ ([L97](../ledger/Yin_L_A0097_v1.md#dual-coaction-module-lift-and-commutator-fibers), [Yin_S_A0035](Yin_S_A0035.md#route)); curtail finite-moment or asymptotic-commutation tests already passed by half-circle projections in `C389` and `C797`.
+   [L131](../ledger/Yin_L_A0131_v1.md) couples the diagonal action to the same finite tuple for the rank-one problem.
+   [L133](../ledger/Yin_L_A0133_v1.md) shows that the added free generators alone cannot decide it.
+   The remaining coefficient question concerns the actual finite tensors on the original subgroup.
 
 ## Evidence Pointers
 

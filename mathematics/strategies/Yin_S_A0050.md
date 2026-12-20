@@ -65,6 +65,10 @@ The [constraints on the regular translates](../ledger/Yin_L_A0124_v1.md) still p
 [S69](Yin_S_A0069.md#route) gives [the exact derivative criterion](../ledger/Yin_L_A0127_v1.md) and [the logarithmic costs](../ledger/Yin_L_A0129_v1.md).
 [S70](Yin_S_A0070.md#route) gives [the disintegration and the smooth interval](../ledger/Yin_L_A0128_v1.md).
 [S71](Yin_S_A0071.md#route) uses the [conditional law of a projection](../ledger/Yin_L_A0130_v1.md) on the image of a lattice.
+[S72](Yin_S_A0072.md#route) gives [the product support inequality](../ledger/Yin_L_A0131_v1.md) and [the exact effect of added free generators](../ledger/Yin_L_A0133_v1.md).
+[S73](Yin_S_A0073.md#route) identifies [similarity after a change of metric](../ledger/Yin_L_A0132_v1.md) and [normality with the original involution](../ledger/Yin_L_A0134_v1.md).
+[S74](Yin_S_A0074.md#route) gives [all possible limiting eigenvalue probabilities near a given model](../ledger/Yin_L_A0135_v1.md).
+The two chosen approximations may agree asymptotically on all relative inverse ranks while their eigenvalue limits differ.
 Compare this law with the ordinary conditional expectation onto the diagonal subgroup in a direct product.
 Determine what remains of the coarse extension before forming the affiliated tensor product.
 Keep these supplemental proofs and their reviews separate from the contract chain.
