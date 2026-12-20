@@ -62,6 +62,8 @@ Neither support test supplies the denominator bound.
 [L156](../ledger/Yin_L_A0156_v1.md) keeps the common bound on torsion in the two-factor convergence tests.
 For an ICC group with finite rational rank denominator, [L157](../ledger/Yin_L_A0157_v1.md#the-canonical-rank-of-one-icc-group) bounds the remaining multiplier by the degree over the minimal rank field and computes the contribution of conjugate summands.
 The [free generator test](../ledger/Yin_L_A0159_v1.md#comparing-two-free-copies) compares all candidate complex rank values with those of the canonical rank, preserving the common denominator whenever the test passes.
+For an ICC group [L160](../ledger/Yin_L_A0160_v1.md#a-change-in-the-denominator-at-the-same-point) identifies when all extreme lifts of the rational rank have a common finite denominator.
+The higher Taylor lifts in the transcendental case do not come from tracial star representations.
 The division by a finite field degree in numerical recovery does not transfer a prescribed lattice.
 
 ## Current decision

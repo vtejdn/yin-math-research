@@ -59,6 +59,8 @@ For an ICC group its algebraicity is equivalent to maximality of every rational 
 For an ICC group [L157](../ledger/Yin_L_A0157_v1.md#the-canonical-rank-of-one-icc-group) classifies maximal complex lifts of the rational rank and bounds the change of a finite denominator under any number field extension.
 [L159](../ledger/Yin_L_A0159_v1.md#comparing-two-free-copies) tests the entire coefficient orbit of a candidate rank on each countable subgroup by integral matrices with one extra free generator.
 In the ICC case a mixed comparison with the canonical rank on a second factor tests actual equality.
+[L160](../ledger/Yin_L_A0160_v1.md#what-the-two-kernels-see) recovers the differential span of the coefficient field by linear pencils on the original group.
+Vanishing would transfer a given rank lattice from the algebraic numbers.
 The field and the smaller rank lattice remain to be determined.
 
 ## Current decision

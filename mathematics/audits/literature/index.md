@@ -604,3 +604,6 @@ Mathematical content, source inspections, finite computation limits and review r
 | [JL21/Yin_U002](JL21/Yin_U002.md#jl21-u002) | Infimum and continuity of the field extension in arXiv v2, including the consistent degree bound in Lemma 7.4. |
 | [Fri19 unaudited discovery overview](Fri19/readme.md#unaudited-discovery-overview) | Stochastic order on Radon probabilities, its coupling formulation in Theorem 3 and the antisymmetry theorem. |
 | [Sem63 unaudited discovery overview](Sem63/readme.md#unaudited-discovery-overview) | Semadeni's survey on continuous functions and attribution of atomicity on scattered compact spaces. |
+| [Ume11 unaudited discovery overview](Ume11/readme.md#unaudited-discovery-overview) | Universal Taylor morphisms and the linear disjointness of a differential subfield and the ambient constants. |
+| [The11 unaudited discovery overview](The11/readme.md#unaudited-discovery-overview) | The CRing Project chapter on dimension theory, with §3.7 on tensor products of fields. |
+| [Sha77 unaudited discovery overview](Sha77/readme.md#unaudited-discovery-overview) | Dimension of two field extensions under tensor product, with the source scope of the attribution. |

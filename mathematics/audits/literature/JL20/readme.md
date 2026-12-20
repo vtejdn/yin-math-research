@@ -39,3 +39,12 @@ For a simple von Neumann regular ring complete for a faithful Sylvester rank, th
 It imposes no representation or characteristic hypothesis.
 Proposition 5.9 proves the simple Artinian case.
 The question covers all central polynomial ranks, including those which do not factor through the rational function field.
+
+### Matrix convention and bounds for the curve calculation
+
+For [C1050](../../../claims/Yin_C_A1050_v1.md#statement) I compared the passages flagged by [R1009](../../reviews/Yin_R_A1009_v1.md#scalar-classification-and-source-coverage).
+In the proof following Proposition 1.3, the block at the lower left of the matrix on [p. 5](../../../literature/pdf/JL20--arxiv-v1.pdf#page=5) has \(k\) rows and \(m\) columns by the adjacent blocks and the row convention.
+The printed dimensions are reversed.
+In the weight calculation of [Theorem 3.5 on p. 16](../../../literature/pdf/JL20--arxiv-v1.pdf#page=16) the relevant bound on the sum is at most one, as in the display.
+The prose uses strict inequality, but equality occurs for a rank at one maximal ideal and order.
+The matrix convention and non-strict bound suffice for the classification used here.

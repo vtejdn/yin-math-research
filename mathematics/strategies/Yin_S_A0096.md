@@ -17,8 +17,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Seek one derivation whose first-order rank test on all matrices detects precisely the maximal scalar lifts. |
+| disposition | completed |
+| priority | A single coefficient derivation gives the maximality criterion on all matrices. Its tracial defect identifies the entire space spanned by differentials of the rank field. |
 | parent | [S95](Yin_S_A0095.md#route) |
 
 ## Feedback and lineage
@@ -46,9 +46,9 @@ The test on all matrices must also apply to the matrices encoding earlier variat
 
 ## Next Discriminating Step and Decision Conditions
 
-Identify the limit and determine whether iteration of the first truncated test alone gives it.
-Then compare with tracial realizations and compute any forced change of lattice.
-Distinguish a coefficient obstruction from the underlying problem of the rank lattice on the original ring.
+[L160](../ledger/Yin_L_A0160_v1.md) gives both increasing limits and the exact denominator dichotomy for the extreme lifts.
+[S97](Yin_S_A0097.md#route) takes up the multiplicities of rank losses on regular curves.
+The field of an arbitrary group is not known here to be algebraic, nor does the test decide the canonical rank lattice over the algebraic numbers.
 
 ## Evidence Pointers
 

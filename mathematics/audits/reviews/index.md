@@ -982,6 +982,14 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1002](Yin_R_A1002_v1.md#finding) | Integral free product tests for one common coefficient automorphism, including the one-sided ICC comparison. | [v1](Yin_R_A1002_v1.md) |
 | [Yin_R_A1003](Yin_R_A1003_v1.md#finding) | The complex ranks of a marked tracial law up to coefficient change from rational tests with one free Haar unitary. | [v1](Yin_R_A1003_v1.md) |
 | [Yin_R_A1004](Yin_R_A1004_v1.md#finding) | The ordinary law of scalar embeddings, center-valued ranks on every cut and the distinction between minimal and extreme tracial lifts. | [v1](Yin_R_A1004_v1.md) |
+| [Yin_R_A1005](Yin_R_A1005_v1.md#finding) | Laurent series, terminal increments, greatestness on the scalar tensor product in every characteristic and discrete values. | [v1](Yin_R_A1005_v1.md) |
+| [Yin_R_A1006](Yin_R_A1006_v1.md#finding) | One coefficient derivation for all matrices, the first-order maximality test and both increasing limits in characteristic zero. | [v1](Yin_R_A1006_v1.md) |
+| [Yin_R_A1007](Yin_R_A1007_v1.md#finding) | Coefficient derivations through relative inverses and completion, and the exact scalar differential span from kernel vectors. | [v1](Yin_R_A1007_v1.md) |
+| [Yin_R_A1008](Yin_R_A1008_v1.md#finding) | Extreme Taylor lifts at one point, strict increase to the maximal lift and the exact least denominators. | [v1](Yin_R_A1008_v1.md) |
+| [Yin_R_A1009](Yin_R_A1009_v1.md#finding) | Scalar restriction and order, all primary multiplicities and the elementary divisor formula on a regular curve. | [v1](Yin_R_A1009_v1.md) |
+| [Yin_R_A1010](Yin_R_A1010_v1.md#finding) | A sharp degree bound including infinity for matrix rank losses on finite free covers of the affine line. | [v1](Yin_R_A1010_v1.md) |
+| [Yin_R_A1011](Yin_R_A1011_v1.md#finding) | Local product inequalities, additivity of divisors, weighted degree on the projective line and the generalized kernel formula. | [v1](Yin_R_A1011_v1.md) |
+| [Yin_R_A1012](Yin_R_A1012_v1.md#finding) | Rank spaces over two fields when one transcendence degree is at most one, the compact extreme boundary and all Taylor chains. | [v1](Yin_R_A1012_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

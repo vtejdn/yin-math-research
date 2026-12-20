@@ -88,6 +88,9 @@ The two chosen approximations may agree asymptotically on all relative inverse r
 [S95](Yin_S_A0095.md#route) tests this order for all scalar extensions of a fixed tracial rank.
 [L159](../ledger/Yin_L_A0159_v1.md) gives the minimal boundary and the free Haar test.
 [S96](Yin_S_A0096.md#route) relates maximality to singular variations under differentiation of the coefficients.
+[L160](../ledger/Yin_L_A0160_v1.md) gives the first-order test, the differential span and the Taylor limits.
+[S97](Yin_S_A0097.md#route) tests elementary divisors with regular noncommutative coefficients on curves.
+[L161](../ledger/Yin_L_A0161_v1.md) recovers all ranks on such curves from scalar ideal powers and proves the product formula on invertible matrices over a rational function field with arbitrary ranked coefficients.
 Compare the conditional law of S71 with the ordinary conditional expectation onto the diagonal subgroup in a direct product.
 Determine what remains of the coarse extension before forming the affiliated tensor product.
 Keep these supplemental proofs and their reviews separate from the contract chain.

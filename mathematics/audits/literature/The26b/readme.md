@@ -112,3 +112,35 @@ A commutative algebra having a generating set smaller than the cardinality of it
 For a countably generated algebra over an uncountable algebraically closed field, each closed point therefore assigns ground field values to all generators.
 I checked the dimension argument for a transcendental element in the residue field in this case.
 The countable family of compatible evaluations in [C1041](../../../claims/Yin_C_A1041_v1.md#statement) requires a further construction.
+
+## Yin on nilpotent operators
+
+For [the Jordan blocks in C1047](../../../claims/Yin_C_A1047_v1.md#the-first-order-operation) I checked [Lemma 126.9, p. 387](../../../literature/pdf/The26b--more-algebra-20261002.pdf#page=387) of *More on Algebra*, version `ed88ff78` of 14 July 2026, [Tag 0ASV](https://stacks.math.columbia.edu/tag/0ASV).
+Apply the structure theorem for finite modules over a principal ideal domain to \(L[s]\) with \(s\) acting by multiplication by \(u\) on the finite-dimensional scalar algebra.
+Annihilation by \(s^{l+1}\) excludes a free summand and restricts every nonzero cyclic summand to \(L[s]/(s^b)\) with \(1\le b\le l+1\).
+The basis of powers gives a Jordan block, and nonvanishing of \(s^l\) forces at least one of the largest length.
+I used this statement and checked the application, without auditing the rest of the module structure theory.
+
+## Yin on scalar differentials
+
+In *Commutative Algebra*, version `ed88ff78`, I checked [Definitions 131.1–2 and Lemma 131.3, pp. 328–329](../../../literature/pdf/The26b--algebra-20261002.pdf#page=328), [Tag 00RO](https://stacks.math.columbia.edu/tag/00RO).
+The relations in the presentation of the module of Kähler differentials express additivity, the product rule and vanishing on the base.
+The universal property identifies its linear dual over a field with scalar-valued derivations over the base field.
+[C1048](../../../claims/Yin_C_A1048_v1.md#statement) applies this with base \(\mathbb Q\) and field \(\mathbb C\).
+I checked the presentation and its universal property without auditing the entire chapter.
+
+## Yin on Artinian products
+
+In *Commutative Algebra*, version `ed88ff78`, I checked [Lemmas 53.2 and 53.6 on pp. 125–126](../../../literature/pdf/The26b--algebra-20261002.pdf#page=125), Tags [00J6](https://stacks.math.columbia.edu/tag/00J6) and [00JB](https://stacks.math.columbia.edu/tag/00JB).
+In [C1051](../../../claims/Yin_C_A1051_v1.md#statement) a nonzero polynomial cuts out a finite-dimensional algebra over the ground field.
+This is Artinian, so it is the product of its finitely many localizations at maximal ideals.
+I checked the statement and the reduction to the preceding product lemma.
+No full proof audit of the chapter is intended.
+
+## Yin on tensor products of fields
+
+I checked [Lemmas 165.1 and 165.4, pp. 457–458](../../../literature/pdf/The26b--algebra-20261002.pdf#page=457) of *Commutative Algebra*, version `ed88ff78`, Tags [037Z](https://stacks.math.columbia.edu/tag/037Z) and [0C30](https://stacks.math.columbia.edu/tag/0C30).
+A separable field extension is geometrically normal, so its tensor product with any field over the base is a normal ring.
+In characteristic zero the separability condition holds without a finite generation restriction.
+For [C1053](../../../claims/Yin_C_A1053_v1.md#statement) this gives local normal domains and reduced fibers after further extension of a field.
+I checked this use at the stated lemmas without a full review of descent of normality.
