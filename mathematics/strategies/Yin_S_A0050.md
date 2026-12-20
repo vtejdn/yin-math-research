@@ -86,6 +86,8 @@ The two chosen approximations may agree asymptotically on all relative inverse r
 [S90](Yin_S_A0090.md#route) identifies [the minimal field of one group](../ledger/Yin_L_A0155_v1.md), and [S92](Yin_S_A0092.md#route) gives [the maximal extensions, two-factor convergence and numerical recovery](../ledger/Yin_L_A0156_v1.md).
 [S93](Yin_S_A0093.md#route) gives [the Galois orbit calculation](../ledger/Yin_L_A0157_v1.md), and [S94](Yin_S_A0094.md#route) determines [the central measure and its order](../ledger/Yin_L_A0158_v1.md).
 [S95](Yin_S_A0095.md#route) tests this order for all scalar extensions of a fixed tracial rank.
+[L159](../ledger/Yin_L_A0159_v1.md) gives the minimal boundary and the free Haar test.
+[S96](Yin_S_A0096.md#route) relates maximality to singular variations under differentiation of the coefficients.
 Compare the conditional law of S71 with the ordinary conditional expectation onto the diagonal subgroup in a direct product.
 Determine what remains of the coarse extension before forming the affiliated tensor product.
 Keep these supplemental proofs and their reviews separate from the contract chain.

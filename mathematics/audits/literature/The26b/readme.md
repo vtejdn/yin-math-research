@@ -79,7 +79,8 @@ The same primitive element and Vandermonde argument applies to the finite extens
 
 ## Yin on Artinian quotients
 
-In the retained 2 October 2026 chapter *Commutative Algebra* I checked [Definition 160.4 and the equicharacteristic case](../../../literature/pdf/The26b--algebra-20261002.pdf#page=437) on pp. 437–438 and [Theorem 160.8(1)](../../../literature/pdf/The26b--algebra-20261002.pdf#page=438) on pp. 438–439.
+The retained [*Commutative Algebra* chapter](../../../literature/pdf/The26b--algebra-20261002.pdf#page=1) has the filename suffix `20261002` and identifies itself on p. 1 as version `ed88ff78`, compiled on 14 July 2026.
+I checked [Definition 160.4 and the equicharacteristic case](../../../literature/pdf/The26b--algebra-20261002.pdf#page=437) on pp. 437–438 and [Theorem 160.8(1)](../../../literature/pdf/The26b--algebra-20261002.pdf#page=438) on pp. 438–439.
 See also the official [Tag 032A](https://stacks.math.columbia.edu/tag/032A).
 An Artinian local ring containing a field is complete for the powers of its maximal ideal.
 The coefficient ring provided here is a field mapping isomorphically to the residue field.
@@ -92,7 +93,7 @@ These readings concern the two steps of [C1037](../../../claims/Yin_C_A1037_v1.m
 
 ## Yin on regular parameters
 
-I checked [Krull intersection, Lemma 51.4, p. 121](../../../literature/pdf/The26b--algebra-20261002.pdf#page=121) and [the graded polynomial ring at a regular local ring, Lemma 106.1, p. 253](../../../literature/pdf/The26b--algebra-20261002.pdf#page=253), in the 2 October 2026 chapter.
+I checked [Krull intersection, Lemma 51.4, p. 121](../../../literature/pdf/The26b--algebra-20261002.pdf#page=121) and [the graded polynomial ring at a regular local ring, Lemma 106.1, p. 253](../../../literature/pdf/The26b--algebra-20261002.pdf#page=253), in the same chapter, version `ed88ff78`.
 The respective stable tags are [00IP](https://stacks.math.columbia.edu/tag/00IP) and [00NO](https://stacks.math.columbia.edu/tag/00NO).
 In [C1038](../../../claims/Yin_C_A1038_v1.md#regular-parameters) the local ring is Noetherian and the ideal is its maximal ideal.
 The first result makes the completion map injective, and the second identifies the monomials of each degree in a minimal set of generators as a residue field basis of the corresponding graded piece.
@@ -102,3 +103,12 @@ I also checked [Lemma 158.8 and Proposition 158.9, p. 434](../../../literature/p
 In characteristic zero the result is unconditional.
 In characteristic \(p>0\) the condition is equivalent to reducedness after extending the base to its field of \(p\)-th roots.
 I use the statement for lifting a residue field map through successive square-zero ideals, without an audit of its homological inputs.
+
+## Yin on countably generated algebras
+
+In *Commutative Algebra*, version `ed88ff78`, I checked [Lemma 31.1, p. 63](../../../literature/pdf/The26b--algebra-20261002.pdf#page=63) for Noetherianity of a finite polynomial algebra over a field and its localizations.
+I also checked [Lemma 35.10 and Theorem 35.11(1), p. 71](../../../literature/pdf/The26b--algebra-20261002.pdf#page=71), [Tag 00FU](https://stacks.math.columbia.edu/tag/00FU).
+A commutative algebra having a generating set smaller than the cardinality of its ground field has algebraic residue extensions at maximal ideals.
+For a countably generated algebra over an uncountable algebraically closed field, each closed point therefore assigns ground field values to all generators.
+I checked the dimension argument for a transcendental element in the residue field in this case.
+The countable family of compatible evaluations in [C1041](../../../claims/Yin_C_A1041_v1.md#statement) requires a further construction.

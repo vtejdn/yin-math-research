@@ -216,6 +216,9 @@ On 20 December 2026 Yin authorized classical commutative spectral theorems as ea
 - **Working milestone `(M0af)` (Joint measure, primary decomposition and specialization).**
   [L158](../ledger/Yin_L_A0158_v1.md) derives the probability from central powers, computes the order by couplings and recovers the missing ranks from infinitesimal neighborhoods under Noetherianity.
   It also tests the generic upper bound at regular points and computes its failure on a singular curve.
+- **Working milestone `(M0ag)` (Scalar changes and independent copies).**
+  [L159](../ledger/Yin_L_A0159_v1.md) recovers the part of the rank determined by its measure from the minimal elements, and the whole coefficient orbit of a marked tracial rank from rational matrices with a free Haar unitary.
+  The two representations need no extra generator when both generate factors.
 - **Working milestone `(M1)` (Symmetric spectral model of two-sided scaling and HNN relations).**
   [C836](../claims/Yin_C_A0836_v1.md#decision-reviewed-two-windows), [C838](../claims/Yin_C_A0838_v1.md#decision-reviewed-relation-metrics) and [C839](../claims/Yin_C_A0839_v1.md#decision-reviewed-reduced-graph-law) treat the two output conventions, the cycle metric, natural extension and the scaling models of [L110 v6](../ledger/Yin_L_A0110_v6.md#proposition-scaling-hnn-wstar-versus-rational-generation).
   In the regular representation the ranks are integral over \(\mathbb C\) for \(\mathrm{BS}(m,2m)\), \(m\ge1\), and \(G_{\rm sc}\).

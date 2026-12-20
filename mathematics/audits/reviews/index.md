@@ -976,6 +976,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0996](Yin_R_A0996_v1.md#finding) | Finite length ranks over the prescribed center, realization of the ordered graph at the closed face and continuity. | [v1](Yin_R_A0996_v1.md) |
 | [Yin_R_A0997](Yin_R_A0997_v1.md#finding) | Generic comparison on polynomial localizations and at regular points of positive mass, with a choice of field for the commutative assertion. | [v1](Yin_R_A0997_v1.md) |
 | [Yin_R_A0998](Yin_R_A0998_v1.md#finding) | A singular curve and its normalization, the maximum rank in all characteristics and the exact intervals at fixed measure. | [v1](Yin_R_A0998_v1.md) |
+| [Yin_R_A0999](Yin_R_A0999_v1.md#finding) | Pullback through an epimorphism, finite projected equations and preservation of pointwise order after adjoining a second ring. | [v1](Yin_R_A0999_v1.md) |
+| [Yin_R_A1000](Yin_R_A1000_v1.md#finding) | Specializing arbitrary regular probabilities to closed points and reconstructing the lower rank from minimal elements. | [v1](Yin_R_A1000_v1.md) |
+| [Yin_R_A1001](Yin_R_A1001_v1.md#finding) | Minimal lifts of a tracial rank, simultaneous exact matching on countable lists and the coefficient orbit for a countable center. | [v1](Yin_R_A1001_v1.md) |
+| [Yin_R_A1002](Yin_R_A1002_v1.md#finding) | Integral free product tests for one common coefficient automorphism, including the one-sided ICC comparison. | [v1](Yin_R_A1002_v1.md) |
+| [Yin_R_A1003](Yin_R_A1003_v1.md#finding) | The complex ranks of a marked tracial law up to coefficient change from rational tests with one free Haar unitary. | [v1](Yin_R_A1003_v1.md) |
+| [Yin_R_A1004](Yin_R_A1004_v1.md#finding) | The ordinary law of scalar embeddings, center-valued ranks on every cut and the distinction between minimal and extreme tracial lifts. | [v1](Yin_R_A1004_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

@@ -162,6 +162,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_L_A0156](Yin_L_A0156_v1.md) | Maximal rank extensions, convergence by two free factors and integral recovery on one enlargement of fixed word problem degree. | [v1](Yin_L_A0156_v1.md) |
 | [Yin_L_A0157](Yin_L_A0157_v1.md) | Galois orbits of extreme ranks, the probability space of maximal lifts and the denominator remaining for an ICC group. | [v1](Yin_L_A0157_v1.md) |
 | [Yin_L_A0158](Yin_L_A0158_v1.md) | Joint measure, primary ranks on infinitesimal neighborhoods, ordered limits and sharp failure of the generic bound on a curve. | [v1](Yin_L_A0158_v1.md) |
+| [Yin_L_A0159](Yin_L_A0159_v1.md) | Minimal and extreme tracial lifts, their ordinary laws and the recovery of the coefficient orbit by adjoining one free Haar unitary. | [v1](Yin_L_A0159_v1.md) |
 | [Yin_L_F0001](Yin_L_F0001_v1.md) | Original normal polynomial-domain contract comparison | [v1](Yin_L_F0001_v1.md) |
 | [Yin_L_F0002](Yin_L_F0002_v1.md) | Bounded Linearization: Exploratory Evidence | [v1](Yin_L_F0002_v1.md) |
 | [Yin_L_F0003](Yin_L_F0003_v1.md) | Boundedness after the Affiliated Main Theorem | [v1](Yin_L_F0003_v1.md) |

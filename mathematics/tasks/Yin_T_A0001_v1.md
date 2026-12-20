@@ -57,6 +57,8 @@ The vanishing of the nonidentity coefficients would leave scalar rank integralit
 For an ICC group its algebraicity is equivalent to maximality of every rational pencil at all transcendental parameters.
 [L156](../ledger/Yin_L_A0156_v1.md) gives integral tests of complex rank convergence preserving torsion-freeness.
 For an ICC group [L157](../ledger/Yin_L_A0157_v1.md#the-canonical-rank-of-one-icc-group) classifies maximal complex lifts of the rational rank and bounds the change of a finite denominator under any number field extension.
+[L159](../ledger/Yin_L_A0159_v1.md#comparing-two-free-copies) tests the entire coefficient orbit of a candidate rank on each countable subgroup by integral matrices with one extra free generator.
+In the ICC case a mixed comparison with the canonical rank on a second factor tests actual equality.
 The field and the smaller rank lattice remain to be determined.
 
 ## Current decision

@@ -127,7 +127,7 @@ No change of the center of a general noncommutative \(E\) is used.
 
 ### Source coverage
 
-I verified the [regular parameter references](../literature/The26b/readme.md#yin-on-regular-parameters) in the 2 October 2026 chapter of the Stacks Project.
+I verified the [regular parameter references](../literature/The26b/readme.md#yin-on-regular-parameters) in the `The26b--algebra-20261002.pdf` chapter of the Stacks Project.
 I accept [Lemma 51.4, Tag 00IP](../../literature/pdf/The26b--algebra-20261002.pdf#page=121) and [Lemma 106.1, Tag 00NO](../../literature/pdf/The26b--algebra-20261002.pdf#page=253) for the Noetherian local ring and its associated graded ring as above.
 I checked the use of minimal generators in the latter proof.
 I accept [Lemma 158.8 and Proposition 158.9, Tags 0321 and 0322](../../literature/pdf/The26b--algebra-20261002.pdf#page=434) with [Definition 138.1, Tag 00TI](../../literature/pdf/The26b--algebra-20261002.pdf#page=368) for the successive lifts.

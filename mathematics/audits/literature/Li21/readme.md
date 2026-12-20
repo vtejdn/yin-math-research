@@ -16,3 +16,12 @@ Theorem 8.4 gives Schofield's extension of a Sylvester rank when every inverted 
 In the application these maps are full square matrices.
 The first part of Theorem 8.3 records Malcolmson's fraction description, for which the claim gives its own block calculation in this special case.
 I accepted the statements without auditing the external proofs.
+
+## Yin on ring epimorphisms
+
+For [C1040](../../../claims/Yin_C_A1040_v1.md#statement) I checked [Theorem 8.1 and Theorem 8.2, pp. 25–26](../../../literature/pdf/Li21--arxiv-v2.pdf#page=25) on 20 December 2026 UTC.
+Theorem 8.1 gives injectivity of pullback for every ring epimorphism.
+Its proof uses that multiplication identifies the induced module with the original module over the target.
+Theorem 8.2 describes the image via extended Sylvester map ranks, in particular by the two rank equalities in (4).
+The finite matrix comparison in C1040 uses a presentation with coefficients in the original ring, then passes to a prescribed rank closure and an arbitrary second algebra.
+I checked the statements and the proof of injectivity at this comparison, without a new audit of the extended rank construction.

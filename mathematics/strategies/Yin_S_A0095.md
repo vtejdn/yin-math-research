@@ -17,8 +17,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Transfer all competing ranks, with their order, to central parameters over a completed regular ring. |
+| disposition | completed |
+| priority | Every rank over the original tracial rank transfers with its order to the central parameters. One free unitary gives a test for a single coefficient conjugate. |
 | parent | [S94](Yin_S_A0094.md#route) |
 
 ## Feedback and lineage
@@ -46,9 +46,9 @@ Only after identifying the full comparison space can one test the effect of norm
 
 ## Next Discriminating Step and Decision Conditions
 
-First determine whether restriction from the tensor product of the completed ring is an affine order isomorphism.
-If so, identify the positions of minimal ranks and the canonical rank, and determine which prime ideals suffice in countable dimension.
-Then test the same statements against the extra requirements of a tracial realization.
+[L159](../ledger/Yin_L_A0159_v1.md) gives the order isomorphism, the integral, the minimal boundary at a countable center and the one-unitary test.
+[S96](Yin_S_A0096.md#route) tests the missing direction from a given lift to its maximal extension.
+Which ordinary laws of embeddings can arise in tracial representations remains open.
 
 ## Evidence Pointers
 

@@ -118,7 +118,7 @@ I used the [rectangular rank axioms](../literature/JZLA20/Yin_U001.md#rank-and-c
 The [Fritz](../literature/Fri19/readme.md#yin) and [Semadeni](../literature/Sem63/readme.md#yin) records give attribution for the order and atomicity arguments proved in the dependencies.
 I relied on those local arguments.
 
-I checked the [The26b record](../literature/The26b/readme.md#yin-on-artinian-quotients) against the 2 October 2026 chapter *Commutative Algebra*.
+I checked the [The26b record](../literature/The26b/readme.md#yin-on-artinian-quotients) against the `The26b--algebra-20261002.pdf` chapter *Commutative Algebra*.
 I accept [Definition 160.4 and Theorem 160.8(1), pp. 437–439](../../literature/pdf/The26b--algebra-20261002.pdf#page=437) for the coefficient field with no prescribed section on \(K\).
 I also checked [Lemmas 52.11, 52.12, 53.4 and 53.6, pp. 124–126](../../literature/pdf/The26b--algebra-20261002.pdf#page=124) for composition factors, the residue degree in the dimension comparison, nilpotence and finite length.
 In [Lemma 51.2, p. 121](../../literature/pdf/The26b--algebra-20261002.pdf#page=121) the ideal is \(\mathfrak m\) and both \(xT\) and \(T\) are finite \(T\)-modules.
