@@ -144,7 +144,7 @@ For every \(b>0\) with \(b\ge\rho\) there is a positive diagonal \(D\) with
 \[
                          |(DND^{-1})_{ik}|\le b.                   \tag{5}
 \]
-This is [Fiedler–Pták scaling](../audits/literature/S13/readme.md#yin).
+This is [Fiedler–Pták scaling](../audits/literature/Ser13/readme.md#yin).
 For a direct proof take \(D_{kk}\) to be the maximum product of the edge weights divided individually by \(b\) along paths ending at \(k\), allowing the empty path with product one.
 Deleting a cycle cannot decrease the product, since all scaled cycle products are at most one by decomposition into simple cycles.
 The maximum is thus finite and attained.
@@ -190,7 +190,7 @@ Existence in (1) is measurable, since the strict bound permits restriction to a 
 | --- | --- | --- |
 | statement | [Statement](#statement) | Quantitative failure bound on invertible mixed bases and a separate estimate for singular row choices from nonconcentration. |
 | argument | [Argument](#argument) | The two-row quotient, four independent conditioning bounds, principal minors from row exchange ratios, and scaling by cycle products controlled by principal minors. |
-| support | [S13](../audits/literature/S13/readme.md#yin) | Fiedler–Pták diagonal scaling. The needed form is proved by path products. |
+| support | [Ser13](../audits/literature/Ser13/readme.md#yin) | Fiedler–Pták diagonal scaling. The needed form is proved by path products. |
 
 ### Decision reviewed-interpolation-estimate
 
@@ -204,5 +204,5 @@ Existence in (1) is measurable, since the strict bound permits restriction to a 
 | --- | --- | --- |
 | statement | [Statement](#statement) | Quantitative failure bound on invertible mixed bases and a separate estimate for singular row choices from nonconcentration. |
 | argument | [Argument](#argument) | The two-row quotient, four independent conditioning bounds, principal minors from row exchange ratios, and scaling by cycle products controlled by principal minors. |
-| support | [S13](../audits/literature/S13/readme.md#yin) | Fiedler–Pták diagonal scaling. The needed form is proved by path products. |
+| support | [Ser13](../audits/literature/Ser13/readme.md#yin) | Fiedler–Pták diagonal scaling. The needed form is proved by path products. |
 | review | [R918](../audits/reviews/Yin_R_A0918_v1.md#finding) | Both probability bounds, quotient dependence, all coordinate choices, principal minors and cycle scaling. |

@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test a positive comparison for finite-dimensional irreducible summands of bounded size under uniform measurements with adjoints. |
+| disposition | completed |
+| priority | Tightness of the dimension distributions is exactly the condition guaranteeing identification for all realizations of prescribed irreducible partitions. |
 | parent | [S50](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
@@ -43,14 +43,15 @@ The rank condition by itself would permit highly singular changes of basis.
 
 ## Next Discriminating Step and Decision Conditions
 
-[L140](../ledger/Yin_L_A0140_v1.md) gives both negative results.
-Exact representations approaching the regular trace and ranks can have a uniform Hilbert space gap.
-At free limits the algebraic rank obstruction can even exclude arbitrary changes of basis while preserving exact supplementary observations.
-[S78](Yin_S_A0078.md#route) explains why all the tracial tests remain close in that example.
+[L140](../ledger/Yin_L_A0140_v1.md) gives the two obstructions.
+The canonical group trace permits disjoint models with a Hilbert space gap, while free limits even allow rank obstructions for arbitrary changes of basis.
+[S78](Yin_S_A0078.md#route) explains why all the tracial tests remain close in the latter example.
 
-For bounded irreducible sizes, test whether traces of short words supply enough central coordinates to repeat the commutative interpolation.
-A change of bases on simple fibres can be highly singular near a reducible tuple.
-One needs either a choice of matrix units compatible with the tracial comparison, or a method working without such a choice.
+[L141](../ledger/Yin_L_A0141_v1.md) resolves the partition question.
+Separate the dimensions algebraically, integrate over orthonormal bases and apply the commuting comparison to the scalar entry lists.
+This works for every tight pair of dimension distributions.
+Every prescribed sequence of partitions violating tightness admits counterexamples, even for one contraction with its adjoint.
+No obstruction is claimed for a particular pair from its dimensions alone.
 
 ## Evidence Pointers
 

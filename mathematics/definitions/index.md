@@ -120,6 +120,18 @@ The [two scalar densities](../claims/Yin_C_A0861_v1.md#two-densities) have disti
 [C964](../claims/Yin_C_A0964_v1.md#pointwise-tests-and-graphs) uses graph convergence for affiliated tuples and [C965](../claims/Yin_C_A0965_v1.md#limits-of-the-projections) specifies the scalar inverse convention on the two evaluations.
 [C966](../claims/Yin_C_A0966_v1.md#rank-defects-and-uniformity) defines the rank defect and discrepancy and uses the [finite-rank-cycle invariant](#ranks-and-delta) at bounded tuples.
 [C967](../claims/Yin_C_A0967_v1.md#a-finite-bound) counts the ordinary ranks of an intertwiner and its \(d\) errors.
+[C968](../claims/Yin_C_A0968_v1.md#trace-polynomials-on-one-block-size) weights irreducible copies by dimension and sets the bounds for trace polynomials.
+[C969](../claims/Yin_C_A0969_v1.md#entry-lists-at-fixed-block-size) uses orthonormal bases on each block.
+[C970](../claims/Yin_C_A0970_v1.md#uniform-comparison-and-one-similarity) includes adjoints in both the tests and the rank errors, and [C971](../claims/Yin_C_A0971_v1.md#a-criterion-for-arbitrary-prescribed-partitions) specifies the universal quantifier over tuples realizing a partition.
+[C972](../claims/Yin_C_A0972_v1.md#a-pointwise-criterion) compares to an actual affiliated target and [C973](../claims/Yin_C_A0973_v1.md#compactness-and-approximation-by-smaller-submodules) uses the rank metric on its regular closure.
+[C974](../claims/Yin_C_A0974_v1.md#models-and-measurements) fixes the trace normalization and the test parameters for the sofic models.
+
+### Maximizing ranks with prescribed coefficients
+
+[C975](../claims/Yin_C_A0975_v1.md#maximizing-all-ranks-at-once) fixes the coefficient list before choosing the maximizing tuple.
+[C976](../claims/Yin_C_A0976_v1.md#a-pencil-with-coefficients-on-the-left) defines the trial rank using a scalar subspace and [C977](../claims/Yin_C_A0977_v1.md#greatest-rank-with-the-coefficient-algebra-fixed) specifies the two coproducts and the competing ranks.
+[C978](../claims/Yin_C_A0978_v1.md#statement) imposes unital C*-generation relative to a fixed subset.
+[C979](../claims/Yin_C_A0979_v1.md#statement) uses a separate label for each coordinate of each generating tuple, and [C980](../claims/Yin_C_A0980_v1.md#statement) distinguishes the choice of a perturbation law from the subsequent choice of a representation.
 
 ### Truncated pencils, singular scales and group-ring test bounds
 

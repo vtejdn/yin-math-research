@@ -119,7 +119,7 @@ The [graph formulas](../../claims/Yin_C_A0837_v1.md#graph-coordinates) and suppo
 The [JZ19](../literature/JZ19/Yin_U001.md#regular-closure-definitions) and [FK86](../literature/FK86/Yin_U001.md#measure-topology-interface) inspections cover the conventions and continuity used in the broader C958 argument.
 The [BV19 inspection](../literature/BV19/readme.md#yin) and its [Stanley reference](../literature/Sta07/readme.md#unaudited-discovery-overview) supply the strict region bound and recurrence left for attribution in R917.
 C959 proves its count and uses [Hsu20](../literature/Hsu20/readme.md#yin) for the sampling idea and [C950](../../claims/Yin_C_A0950_v1.md#necessity-and-a-matching-observation) for matching.
-The [S13 criterion](../literature/S13/readme.md#yin) concerns the absolute edge weights in C960, where the path argument proves the needed scaling.
+The [Ser13 criterion](../literature/Ser13/readme.md#yin) concerns the absolute edge weights in C960, where the path argument proves the needed scaling.
 I used these source checks at their recorded depth without re-auditing the original publications.
 C956 supplies the degree argument only, C957 supplies the contrasting circle examples, and C955 specifies the target tests.
 The present proof needs neither a common weak limit nor the realization theorem of C955.

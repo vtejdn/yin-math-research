@@ -179,6 +179,15 @@ On 20 December 2026 Yin authorized classical commutative spectral theorems as ea
 - **Working milestone `(M0s)` (Continuity and identification).**
   [L139](../ledger/Yin_L_A0139_v1.md) identifies maximal \(\Delta\) of bounded tuples with continuity of that uniform comparison under convergence of joint star moments on bounded sets.
   [L140](../ledger/Yin_L_A0140_v1.md) separates tracial comparison from approximate intertwining for a torsion-free group and for free limits.
+- **Working milestone `(M0t)` (Spectral comparison on matrix blocks).**
+  [L141](../ledger/Yin_L_A0141_v1.md) gives the exact condition on a sequence of irreducible partitions that guarantees identification of all realizing tuples by the uniform comparisons with adjoints.
+  The dimension distributions must be tight, counting a summand by its share of total dimension.
+- **Working milestone `(M0u)` (Fixed and moving coefficients).**
+  [L142](../ledger/Yin_L_A0142_v1.md) proves that recovery of fixed slopes and fixed ranks at an actual affiliated tuple gives uniformity over all coefficients of each shape.
+  It derives compactness of solution projections and uniform sofic approximation at every fixed template.
+- **Working milestone `(M0v)` (Changing generators with the ambient algebra fixed).**
+  [L143](../ledger/Yin_L_A0143_v1.md) realizes the ranks of adjoining free letters inside the given factor over the rank closure of a countably generated regular algebra.
+  Even preserving the generated C*-algebra one can attain all the free ranks simultaneously by an arbitrarily small perturbation of selfadjoint or unitary generators.
 - **Working milestone `(M1)` (Symmetric spectral model of two-sided scaling and HNN relations).**
   [C836](../claims/Yin_C_A0836_v1.md#decision-reviewed-two-windows), [C838](../claims/Yin_C_A0838_v1.md#decision-reviewed-relation-metrics) and [C839](../claims/Yin_C_A0839_v1.md#decision-reviewed-reduced-graph-law) treat the two output conventions, the cycle metric, natural extension and the scaling models of [L110 v6](../ledger/Yin_L_A0110_v6.md#proposition-scaling-hnn-wstar-versus-rational-generation).
   In the regular representation the ranks are integral over \(\mathbb C\) for \(\mathrm{BS}(m,2m)\), \(m\ge1\), and \(G_{\rm sc}\).

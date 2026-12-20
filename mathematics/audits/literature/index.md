@@ -575,5 +575,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [ABR01 unaudited discovery overview](ABR01/readme.md#unaudited-discovery-overview) | Harmonic Function Theory, second edition, Theorem 3.1 for a positive harmonic function on the whole plane. |
 | [DF12 unaudited discovery overview](DF12/readme.md#unaudited-discovery-overview) | Theorem 1.1 on the Poisson envelope of a bounded continuous function on an open subset of complex Euclidean space. |
 | [Hsu20 unaudited discovery overview](Hsu20/readme.md#unaudited-discovery-overview) | Sampling a proposed packing to distinguish all pairs by finitely many test values. |
-| [S13 unaudited discovery overview](S13/readme.md#unaudited-discovery-overview) | Fiedler–Pták scaling by positive vertex weights under bounds on products around directed cycles. |
+| [Ser13 unaudited discovery overview](Ser13/readme.md#unaudited-discovery-overview) | Fiedler–Pták scaling by positive vertex weights under bounds on products around directed cycles. |
 | [PV21 unaudited discovery overview](PV21/readme.md#unaudited-discovery-overview) | Matrix centers, repeated substitutions, reachable columns and products of coefficient maps in the expansion. |
+| [Bel04 unaudited discovery overview](Bel04/readme.md#unaudited-discovery-overview) | The Capelli identity and Razmyslov’s trace formula in the alternation of highest nonzero order. |
+| [Pro76 unaudited discovery overview](Pro76/readme.md#unaudited-discovery-overview) | The first fundamental theorem for polynomial invariants of several matrices under simultaneous conjugation. |
+| [FHS17 unaudited discovery overview](FHS17/readme.md#unaudited-discovery-overview) | The word trace criterion for simultaneous unitary similarity and its realization by a system with one vertex. |
+| [BS15b unaudited discovery overview](BS15b/readme.md#unaudited-discovery-overview) | Normalized Hilbert function bound for graded modules generated in degree zero, with the point evaluation specialization. |
+| [Myc64 unaudited discovery overview](Myc64/readme.md#unaudited-discovery-overview) | Attribution for perfect independent sets avoiding countably many meagre relations, with a direct selection proof in the application. |

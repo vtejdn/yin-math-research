@@ -2,7 +2,7 @@
 
 ## Unaudited discovery overview
 
-Sergeev's [arXiv version](../../../literature/pdf/S13--arxiv-v1.pdf#page=1) describes Fiedler–Pták scaling for nonnegative weights on a finite directed graph.
+Sergeev's [arXiv version](../../../literature/pdf/Ser13--arxiv-v1.pdf#page=1) describes Fiedler–Pták scaling for nonnegative weights on a finite directed graph.
 Section 1 relates the existence of positive vertex weights making each scaled edge weight at most one to the upper bound one on every product around a cycle.
 
 ## Yin

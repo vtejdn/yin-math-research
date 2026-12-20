@@ -48,7 +48,7 @@ For each chosen recursion the number of factors is bounded by one plus the sum o
 Telescoping the product with moduli at most two and errors at most \(2t\) gives a uniform \(O_m(t)\) error.
 Expanding against the negative identity cancels the constant via \((1-1)^{|J|}\) for nonempty \(J\), proving (4).
 
-I checked the attribution in [S13](../literature/S13/readme.md#yin) against [Sergeev, arXiv:1110.4598v1, Section 1, page 1](https://arxiv.org/pdf/1110.4598v1#page=1).
+I checked the attribution in [Ser13](../literature/Ser13/readme.md#yin) against [Sergeev, arXiv:1110.4598v1, Section 1, page 1](https://arxiv.org/pdf/1110.4598v1#page=1).
 The non-strict criterion there applies with weights \(|N_{ik}|/b\) and potentials \(y_i=1/D_{ii}\).
 Zero edges impose no constraint.
 I checked the source statement and convention, and verified the proof of (5) directly in the Claim.
@@ -79,4 +79,4 @@ I found no unresolved proof step or missing substantive source at this scope.
 | --- | --- | --- |
 | [Finding](#finding) | [Statement](../../claims/Yin_C_A0960_v1.md#statement) | Both probability estimates for independent copies of any paired law, with the marginal hypothesis only for singular choices. |
 | [Finding](#finding) | [Argument](../../claims/Yin_C_A0960_v1.md#argument) | Whole proof, including quotient tests, conditional bounds, principal minors, cycle scaling and measurability. |
-| [Finding](#finding) | [Scaling criterion](../literature/S13/readme.md#yin) | Section 1 opening statement and reciprocal potential convention for (5), with the path proof checked locally. |
+| [Finding](#finding) | [Scaling criterion](../literature/Ser13/readme.md#yin) | Section 1 opening statement and reciprocal potential convention for (5), with the path proof checked locally. |

@@ -144,6 +144,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_L_A0138](Yin_L_A0138_v1.md) | Uniform affine slopes, one common matching and the rank classification of commuting normal matrix models. | [v1](Yin_L_A0138_v1.md) |
 | [Yin_L_A0139](Yin_L_A0139_v1.md) | Convergence on affiliated graphs, normalization at a matrix center and maximal Delta as the exact continuity condition. | [v1](Yin_L_A0139_v1.md) |
 | [Yin_L_A0140](Yin_L_A0140_v1.md) | Uniform comparisons versus intertwiners for exact torsion-free representations and for free limits with exact extra observations. | [v1](Yin_L_A0140_v1.md) |
+| [Yin_L_A0141](Yin_L_A0141_v1.md) | Exact dimension tightness criterion for identification by uniform slope tests with adjoints, even for one contraction. | [v1](Yin_L_A0141_v1.md) |
+| [Yin_L_A0142](Yin_L_A0142_v1.md) | Pointwise ranks and slopes at an actual target imply uniformity for affiliated tuples, compact projections and local sofic comparison. | [v1](Yin_L_A0142_v1.md) |
+| [Yin_L_A0143](Yin_L_A0143_v1.md) | Simultaneous maximal ranks over a prescribed coefficient algebra and free letters with preservation of C*-generation. | [v1](Yin_L_A0143_v1.md) |
 | [Yin_L_F0001](Yin_L_F0001_v1.md) | Original normal polynomial-domain contract comparison | [v1](Yin_L_F0001_v1.md) |
 | [Yin_L_F0002](Yin_L_F0002_v1.md) | Bounded Linearization: Exploratory Evidence | [v1](Yin_L_F0002_v1.md) |
 | [Yin_L_F0003](Yin_L_F0003_v1.md) | Boundedness after the Affiliated Main Theorem | [v1](Yin_L_F0003_v1.md) |

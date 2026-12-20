@@ -903,6 +903,19 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0923](Yin_R_A0923_v1.md#finding) | Uniform slope comparison and compact rational limits of projected systems at full free field realizations. | [v1](Yin_R_A0923_v1.md) |
 | [Yin_R_A0924](Yin_R_A0924_v1.md#finding) | Maximal Delta, recovery of free rank under perturbations and continuity of the uniform spectral comparison. | [v1](Yin_R_A0924_v1.md) |
 | [Yin_R_A0925](Yin_R_A0925_v1.md#finding) | Quantitative rank separation with exact smooth measurements and uniform tracial comparison, including Hermitian and unitary examples. | [v1](Yin_R_A0925_v1.md) |
+| [Yin_R_A0926](Yin_R_A0926_v1.md#finding) | Uniform trace polynomial criterion for tight distributions of irreducible matrix dimensions. | [v1](Yin_R_A0926_v1.md) |
+| [Yin_R_A0927](Yin_R_A0927_v1.md#finding) | Comparison of averaged entry ratios and selection of simultaneous orthonormal bases for a list of blocks. | [v1](Yin_R_A0927_v1.md) |
+| [Yin_R_A0928](Yin_R_A0928_v1.md#finding) | Identification and transport for arbitrary matrix tuples with tight dimension distributions, including the adjoint equations. | [v1](Yin_R_A0928_v1.md) |
+| [Yin_R_A0929](Yin_R_A0929_v1.md#finding) | Exact block dimension criterion for arbitrary prescribed partitions and the obstruction for one contraction with its adjoint. | [v1](Yin_R_A0929_v1.md) |
+| [Yin_R_A0930](Yin_R_A0930_v1.md#finding) | Pointwise rank and slope criterion for uniform comparisons, with finite rank test sizes and a large subspace of each moving graph. | [v1](Yin_R_A0930_v1.md) |
+| [Yin_R_A0931](Yin_R_A0931_v1.md#finding) | Compact closure of projected systems, inner approximation in rank, tight families of graphs and the Borel rank closure. | [v1](Yin_R_A0931_v1.md) |
+| [Yin_R_A0932](Yin_R_A0932_v1.md#finding) | Uniform sofic approximation on all coefficients, a common local radius and exact rounding for discrete rank groups. | [v1](Yin_R_A0932_v1.md) |
+| [Yin_R_A0933](Yin_R_A0933_v1.md#finding) | Generic simultaneous rank maximizers in diffuse algebras with arbitrary coefficients over a prescribed rank closure. | [v1](Yin_R_A0933_v1.md) |
+| [Yin_R_A0934](Yin_R_A0934_v1.md#finding) | Free Haar, semicircular and internal generic substitution ranks by one scalar subspace formula. | [v1](Yin_R_A0934_v1.md) |
+| [Yin_R_A0935](Yin_R_A0935_v1.md#finding) | The greatest rank on adjoining free letters, its internal realizations and both identifications of the regular and rank closures. | [v1](Yin_R_A0935_v1.md) |
+| [Yin_R_A0936](Yin_R_A0936_v1.md#finding) | Independent review of simultaneous maximal ranks with preservation of the generated C*-algebra in C978. | [v1](Yin_R_A0936_v1.md) |
+| [Yin_R_A0937](Yin_R_A0937_v1.md#finding) | Independent review of joint ranks on a continuum of generating tuples, module estimates and both closures in C979. | [v1](Yin_R_A0937_v1.md) |
+| [Yin_R_A0938](Yin_R_A0938_v1.md#finding) | Independent review of compact random perturbations, joint maximal ranks and the order of quantifiers in C980. | [v1](Yin_R_A0938_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
