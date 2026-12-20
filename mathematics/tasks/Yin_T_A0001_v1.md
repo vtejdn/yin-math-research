@@ -51,6 +51,13 @@ The original finite tensor equation remains open.
 [L149](../ledger/Yin_L_A0149_v1.md) detects a prescribed central Fourier coefficient by fixed integral matrices on a direct power.
 The vanishing of the nonidentity coefficients would leave scalar rank integrality open.
 
+### The coefficient field
+
+[L155](../ledger/Yin_L_A0155_v1.md) identifies the smallest field of definition of all polynomial rank sublevels on one group, without assuming integer ranks.
+For an ICC group its algebraicity is equivalent to maximality of every rational pencil at all transcendental parameters.
+[L156](../ledger/Yin_L_A0156_v1.md) gives integral tests of complex rank convergence preserving torsion-freeness.
+The field and the smaller rank lattice remain to be determined.
+
 ## Current decision
 
 [Selected decision](#decision-initial)

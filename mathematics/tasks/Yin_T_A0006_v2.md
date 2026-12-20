@@ -72,6 +72,12 @@ Partial resolutions establishing (2) for restricted group classes, sharpening th
 [L118](../ledger/Yin_L_A0118_v1.md) distinguishes the kernel term, the positive singular values and the arithmetic input still needed at zero.
 These results do not give an unconditional bound for integral matrices at the original endpoint.
 
+## The coefficient field in a free product
+
+[L155](../ledger/Yin_L_A0155_v1.md#a-free-letter-in-the-analytic-and-algebraic-questions) identifies individual integral determinant class on a free product of at least two nontrivial groups with determinant class at each factor over the compositum of their minimal rank fields.
+There is no torsion or integrality assumption.
+[L156](../ledger/Yin_L_A0156_v1.md) gives the separate equivalence of integral and complex rank continuity on any class closed under binary free products.
+
 ## Current decision
 
 [Selected decision](#decision-reopened-lower-bounds)

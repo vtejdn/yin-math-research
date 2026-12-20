@@ -58,6 +58,10 @@ It remains to bound this rate by \(\ell(G)\) or otherwise settle the original as
 [C1001](../claims/Yin_C_A1001_v1.md#the-diagonal-of-a-group-power) preserves the diagonal conjugacy class for the uniform quantitative test.
 Neither support test supplies the denominator bound.
 
+[L155](../ledger/Yin_L_A0155_v1.md) identifies the exact field cost in the additive group of ranks after adjoining a free cyclic generator.
+[L156](../ledger/Yin_L_A0156_v1.md) keeps the common bound on torsion in the two-factor convergence tests.
+The division by a finite field degree in numerical recovery does not transfer a prescribed lattice.
+
 ## Current decision
 
 [Selected decision](#decision-initial)

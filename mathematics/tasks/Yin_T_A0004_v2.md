@@ -81,6 +81,10 @@ The explicit comparison with an involution prevents using the large tails of tho
 [L149](../ledger/Yin_L_A0149_v1.md) gives the uniform coefficient test on direct powers without a nilpotence assumption.
 Extremality alone would leave the integral rank question open.
 
+[L155](../ledger/Yin_L_A0155_v1.md) determines the exact field of definition without a denominator bound.
+The [two free factors of L156](../ledger/Yin_L_A0156_v1.md#two-free-factors) keep finite presentations and torsion-freeness in the integral test of complex rank convergence.
+They do not establish this convergence or integer ranks on the approximants.
+
 ## Current decision
 
 [Selected decision](#decision-corrected-evidence)

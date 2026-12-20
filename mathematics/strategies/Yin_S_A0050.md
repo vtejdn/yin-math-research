@@ -82,7 +82,8 @@ The two chosen approximations may agree asymptotically on all relative inverse r
 [S86](Yin_S_A0086.md#route) gives [the exact role of a prescribed support](../ledger/Yin_L_A0150_v1.md).
 [S87](Yin_S_A0087.md#route) gives [the conditional atom order and the quadratic test for all internal ranks](../ledger/Yin_L_A0151_v1.md).
 [S88](Yin_S_A0088.md#route) and [S89](Yin_S_A0089.md#route) give [all extensions by a central variable](../ledger/Yin_L_A0152_v1.md) and [the distance to normal realizations](../ledger/Yin_L_A0153_v1.md).
-[S90](Yin_S_A0090.md#route) tests this comparison on the field of definition of one regular group rank.
+[S91](Yin_S_A0091.md#route) proves [unique extension over every field extension of the center](../ledger/Yin_L_A0154_v1.md) for a simple complete regular ring.
+[S90](Yin_S_A0090.md#route) identifies [the minimal field of one group](../ledger/Yin_L_A0155_v1.md), and [S92](Yin_S_A0092.md#route) gives [the maximal extensions, two-factor convergence and numerical recovery](../ledger/Yin_L_A0156_v1.md).
 Compare the conditional law of S71 with the ordinary conditional expectation onto the diagonal subgroup in a direct product.
 Determine what remains of the coarse extension before forming the affiliated tensor product.
 Keep these supplemental proofs and their reviews separate from the contract chain.

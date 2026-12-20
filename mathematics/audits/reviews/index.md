@@ -960,6 +960,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0980](Yin_R_A0980_v1.md#finding) | Regularity under finite extensions of the center and approximate inner inverses after a single adjunction in the non-discrete case. | [v1](Yin_R_A0980_v1.md) |
 | [Yin_R_A0981](Yin_R_A0981_v1.md#finding) | Center of the completed rational function extension, arbitrary Sylvester rank sublevels and inseparable descent. | [v1](Yin_R_A0981_v1.md) |
 | [Yin_R_A0982](Yin_R_A0982_v1.md#finding) | Unique rank over arbitrary extensions of the center, its universal complete regular ring and compatibility in towers. | [v1](Yin_R_A0982_v1.md) |
+| [Yin_R_A0983](Yin_R_A0983_v1.md#finding) | Scalar intersection, singleton rank tests and exact fields of definition for a single factor representation, including ICC groups. | [v1](Yin_R_A0983_v1.md) |
+| [Yin_R_A0984](Yin_R_A0984_v1.md#finding) | Minimal scalar field on one group, exact realization after a free extension, arbitrary finite edge graphs and finite support. | [v1](Yin_R_A0984_v1.md) |
+| [Yin_R_A0985](Yin_R_A0985_v1.md#finding) | Greatestness and exact rank groups over the field of definition, and the determinant-class criterion for arbitrary free products. | [v1](Yin_R_A0985_v1.md) |
+| [Yin_R_A0986](Yin_R_A0986_v1.md#finding) | Exact equivalence of the rank field condition with greatestness on one free cyclic extension, and one unit of discrepancy on an integral matrix. | [v1](Yin_R_A0986_v1.md) |
+| [Yin_R_A0987](Yin_R_A0987_v1.md#finding) | Maximal extensions of arbitrary Sylvester ranks through a field extension, the closed face and the complex order criterion. | [v1](Yin_R_A0987_v1.md) |
+| [Yin_R_A0988](Yin_R_A0988_v1.md#finding) | Equivalence of two free-factor integral convergence tests with complex rank convergence, and the spatial sufficient conditions. | [v1](Yin_R_A0988_v1.md) |
+| [Yin_R_A0989](Yin_R_A0989_v1.md#finding) | Numerical rank values on one fixed enlargement, the precise algebraic multiplier and computation from one integral Gram nullity. | [v1](Yin_R_A0989_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

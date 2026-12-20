@@ -19,8 +19,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test whether the scalar intersection of the rational rank closure determines all rank-preserving automorphisms in a factor, even for ranks without any finite denominator. |
+| disposition | completed |
+| priority | The minimal field is the scalar intersection on a single free extension. It gives exact criteria for rank and determinant class after adding a free letter. |
 | parent | [S24](Yin_S_A0024.md#route) |
 
 ## Feedback and lineage
@@ -53,9 +53,9 @@ A field description alone will not settle algebraicity of the field or integrali
 
 ## Next Discriminating Step and Decision Conditions
 
-Test the full scalar intersection after one transcendental adjunction using [C128](../claims/Yin_C_A0128_v1.md#statement) on the two parameters.
-If it is the ordinary rational function field, transport through a real transcendence basis and a finite separable extension.
-Check whether the same minimal field governs a free product, then compare the implications for determinant class with [C516](../claims/Yin_C_A0516_v1.md#applications-to-graphs-and-free-products).
+[L155](../ledger/Yin_L_A0155_v1.md) records the recovery with and without a factor hypothesis, the graph result and the converse criterion with an integral witness.
+[S92](Yin_S_A0092.md#route) uses the exact field in convergence and computability.
+[S24](Yin_S_A0024.md#route) retains the arithmetic problem of determining whether a transcendental scalar occurs.
 
 ## Evidence Pointers
 

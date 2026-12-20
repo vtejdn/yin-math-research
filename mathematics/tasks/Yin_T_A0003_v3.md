@@ -157,6 +157,10 @@ Neither hypothesis has been established on all the groups of this Task.
 [L147](../ledger/Yin_L_A0147_v1.md#from-a-single-positive-component-to-the-atomless-alternative) gives an obstruction to complete deletion if universal extremality fails.
 A central projection detected only in the rank closure does not replace the finite-stage projection used in the denominator arguments.
 
+[L155](../ledger/Yin_L_A0155_v1.md) recovers the field of definition by actual relative inverses in a free extension.
+[L156](../ledger/Yin_L_A0156_v1.md) reduces individual nullities on the regular closure to one integral oracle on a fixed finitely generated enlargement of the same word problem degree.
+Neither comparison puts those relative inverses in the original division closure.
+
 ## Current decision
 
 [Reopened research](#decision-reopened)

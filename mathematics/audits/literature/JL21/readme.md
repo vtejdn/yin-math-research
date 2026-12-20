@@ -25,3 +25,5 @@ The normalizing factor is the reciprocal of the degree.
 The following paragraph explicitly answers [JZ19b, Question 8.8](../JZ19b/readme.md#two-questions-on-scalar-extension).
 These identifications alone do not claim uniqueness among all ranks on the extended algebra.
 I did not recheck the full invariant dimension construction for this comparison.
+
+[Yin_U002](Yin_U002.md#jl21-u002) records the matrix orientation, normalized infimum and continuity for field extensions, with a degree correction at [Lemma 7.4](Yin_U002.md#degree-convention-in-the-tiling-argument).
