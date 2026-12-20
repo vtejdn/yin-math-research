@@ -7,6 +7,15 @@ Consumer links identify recorded statement uses, preserved proof versions or com
 
 ## Group index
 
+### Spectral data, solution spaces and localization
+
+[C844](../claims/Yin_C_A0844_v1.md#which-germs-occur) specifies the compatible germ of matrix logarithms and its markings.
+The [rational charts](../claims/Yin_C_A0844_v1.md#ranks-and-rational-charts) use the local full-matrix conditions at a rank point.
+[C837](../claims/Yin_C_A0837_v1.md#projecting-a-solution-space) treats orthogonal projections of solutions and their metric volumes, with the [operations on graphs](../claims/Yin_C_A0837_v1.md#the-algebraic-operations) in the affiliated algebra.
+[C840](../claims/Yin_C_A0840_v1.md#statement) defines the two commutator logarithms for the canonical trace test.
+[C847](../claims/Yin_C_A0847_v1.md#integrated-heat-and-joint-spectral-mass) fixes the metric and normalization for joint spectral mass.
+[C848](../claims/Yin_C_A0848_v1.md#recovering-the-full-relative-commutant) distinguishes simultaneous localization from iterating the single-coordinate maps.
+
 ### Truncated pencils, singular scales and group-ring test bounds
 
 [C832](../claims/Yin_C_A0832_v1.md#all-finite-orders) defines \(T_p(A)\), its nullity \(b_p\) and the closed initial space \(E_p(A)\) over a finite tracial algebra.

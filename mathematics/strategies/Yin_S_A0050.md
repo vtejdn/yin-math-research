@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Coordinate S51 on extension and amalgamation laws, S52 on the coupled Fox equations and S54 on normal limits and the A0004 test. Keep S53 available for potential duality and presentation limits. |
+| priority | The six axioms and both completion criteria have been reviewed. Coordinate S55 and S53 on the classical tests and their consequences for the choice of spectral data. |
 
 ## Feedback and lineage
 
@@ -35,7 +35,10 @@ This main strategy establishes the generator-symmetric noncommutative spectral p
    A tracial state \(\tau\) marks \(\operatorname{rk}_\tau\in\mathcal P(\mathcal A)\) with concrete stalk \(\mathcal U_{\operatorname{rk}_\tau}(\mathcal A)\cong\operatorname{Rat}_{L^0(\mathcal M)}(\mathcal A)=D_{\mathcal A}\) on unital \(*\)-subalgebras ([L110 v6 Proposition 1(2)](../ledger/Yin_L_A0110_v6.md#proposition-zariski-extremality-and-tracial-stalk)) and projects regularized resolvents via \(\mathbb E_k=\mathrm{id}_{M_k(\mathbb C)}\otimes\tau\) onto \(M_k(\mathbb C)\)-valued KVV NC functions \((\mathcal W_{\tau,\varepsilon}^{(k)},\Theta_{\tau,\varepsilon}^{(k)},\Pi_\tau^{(k)})\) inducing \(\Sigma_{\mathrm{aff}}(X;\tau)=\mathcal Z_{\operatorname{rk}_\tau}(X)\subseteq\Sigma_{\mathrm{pot}}(X;\tau)\subseteq\Sigma_{\mathrm{op}}(X;\mathcal M)\) (respecting the `U(k)` versus metric-transported `\mathrm{GL}_k(\mathbb C)` gauge calibration of `(A1)` and positive-singular-value fiber integral of `(A2)`).
    By [L110 v6 Proposition 3](../ledger/Yin_L_A0110_v6.md#proposition-chebyshev-gns-vacuum-recovery), naive GNS ball compressions match exact vacuum moments up to order \(r\) and recover \(\Pi_\tau^{(k)}(\Lambda)\) unconditionally along any schedule \(\varepsilon_r\downarrow 0\) with \(r\varepsilon_r\rightarrow\infty\) without boundary self-energy; by [L110 v6 Propositions 4–5](../ledger/Yin_L_A0110_v6.md#proposition-scaling-hnn-wstar-versus-rational-generation), \(W^*\)-single-generator packing relies strictly on SOT rank collapse (\(1>\operatorname{rk}_\tau(e_r)=1/n\)), raw group-ring inner rank deviates from \(\operatorname{rk}_\tau\) (`DS78`), and while explicit \(\operatorname{rk}_G\)-preserving embeddings into \(K((t;\tau))\) and \((\mathcal S_m)_{\Sigma_{\mathrm{full}}}\) constructively prove integer von Neumann dimension on \(\mathrm{BS}(m,2m)\), \(\mathrm{Hom}(V_*,\mathbb Z)=0\) collapses all external embeddings on \(V_*\) onto intrinsic Zariski-boundary membership \(\operatorname{rk}_{\tau_{V_*}}\in\mathfrak X_{\mathrm{Zar}}(\mathbb CV_*)\).
 
-The three child substrategies align with the adaptable [flexible milestones](../tasks/Yin_T_A0009_v1.md#flexible-milestones) and may be reprioritized or reshaped as exploration progresses: [Yin_S_A0051](Yin_S_A0051.md#route) owns axiomatic verification `(A1)`–`(A6)` and symmetric scaling-HNN models; [Yin_S_A0052](Yin_S_A0052.md#route) owns KVV upper-triangular cotangent elimination on \(\mathcal Q_{\mathrm{fin}}(H)=\mathcal B(H)/\mathcal F(H)\); and [Yin_S_A0053](Yin_S_A0053.md#route) owns Legendre–Choquet potential duality on \(\mathcal P(\mathcal A)\), Zariski-boundary quantization \(\operatorname{rk}_\tau\in\mathfrak X_{\mathrm{Zar}}(\mathcal A)\), and presentation-limit stability.
+The [flexible milestones](../tasks/Yin_T_A0009_v1.md#flexible-milestones) lead to five routes.
+[S51](Yin_S_A0051.md#route) treats extensions and scaling models, [S52](Yin_S_A0052.md#route) tests the two-sided Fox equations, and [S53](Yin_S_A0053.md#route) compares covariance, trace decomposition and ranks.
+[S54](Yin_S_A0054.md#route) treats normal limits and the fixed torsion-free test.
+[S55](Yin_S_A0055.md#route) tests the definitions against classical spectral theorems.
 
 ## Central Obstruction and Key Open Points
 
@@ -48,14 +51,14 @@ The three child substrategies align with the adaptable [flexible milestones](../
 
 ## Next Discriminating Step and Decision Conditions
 
-1. **Execute [Yin_S_A0051](Yin_S_A0051.md#route) on axiomatic consistency `(A1)`–`(A6)` and scaling-HNN models:**
-   Combine the universal stalk sheaf \(\mathcal U_\rho(\mathbb CG)\) and \(4\times 4\) pencil cutout \(\rho(L_{\mathrm{BS}}^{(4)}(b,t))=3\) of [L110 v6](../ledger/Yin_L_A0110_v6.md#candidate-definitions) to establish full `(A1)`–`(A6)` consistency and symmetric dyadic-root/skew-Laurent rank and determinant-class realization on \(\mathrm{BS}(1,2)\), \(\mathrm{BS}(m,2m)\), and \(G_{\mathrm{sc}}\).
-2. **Test two further consequences in parallel.**
-   On 2026-12-20T01:16 the explicit relation and cyclic windows from L110 v6 gave enough data to test [S52](Yin_S_A0052.md#route) without waiting for the general extension theory.
-   The new [S54](Yin_S_A0054.md#route) tests what singular potentials recover and whether exact finite observations can force a division point.
-   This advances the quantization question independently of the proposed covariance duality in [S53](Yin_S_A0053.md#route).
-3. **Milestone adaptation rule:**
-   Update the [flexible milestones](../tasks/Yin_T_A0009_v1.md#flexible-milestones) in place whenever a branch settles an intermediate benchmark or exposes a sharper structural boundary, without modifying the fixed Task contract.
+On 20 December 2026 [C844](../claims/Yin_C_A0844_v1.md#decision-reviewed-spectral-model) and [R799](../audits/reviews/Yin_R_A0799_v1.md#finding) verified the axioms and the separation alternative on a fixed finitely presented torsion-free amalgam.
+The missing step for A0004 is still integrality at the regular trace on general groups in its contract.
+The distinction between two exact tensor measurements and the finite tests of S54 matters for any attempt at that step.
+
+At Yin's direction the next checks start with joint spectral inversion, spectral mapping and analytic multiplicity.
+Require explicit recovery and failure criteria before using a classical analogy.
+In particular compare simultaneous spectral localization with separate localization of each generator and distinguish the support of a tracial measure from the set of all algebraic specializations.
+After these tests record the choices they force, distinguishing supplemental results from the fixed chain checked in R799.
 
 ## Evidence Pointers
 

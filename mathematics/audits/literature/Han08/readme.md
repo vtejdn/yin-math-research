@@ -17,3 +17,8 @@ Search evidence: public searches for the trace difference and Wigner–Yanase sk
 The original Wigner–Yanase PNAS article was located bibliographically, but publisher/PMC access did not yield an inspected full text.
 The citation therefore points to Hansen, whose definition was directly read; no original-source proof inspection is claimed.
 Search stopped after this adequate primary exposition and the local identity check.
+
+For A0009 the [second commutator expression on p. 3](../../../literature/pdf/Han08.pdf#page=3) supplies the name and normalization of the power-parameter family due to Dyson.
+Expansion under the trace gives the difference between the second moment and the mixed-power trace.
+Integration in the power parameter is performed in the claim.
+No convexity result for skew information is used.

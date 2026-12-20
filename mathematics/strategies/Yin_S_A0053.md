@@ -13,8 +13,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | proposed |
-| priority | Staged under Yin_S_A0050 (tracking flexible milestones `(M3)`–`(M5)`); activate after Yin_S_A0051 establishes the scaling-HNN baseline to test Schur-amplified $M_N(\mathbb C)$ covariance infima against height functionals over $\mathcal P(\mathcal A)$ and test Zariski-boundary primality of $\Sigma_{\mathrm{aff}}(X;\tau)=\mathcal Z_{\operatorname{rk}_\tau}(X)$ on $\mathcal S_{\mathrm{fa}}(G)$ and $V_*$. |
+| disposition | active |
+| priority | Use central traces to test spectral decomposition and use one marked generator to test primality. The fixed covariance and presentation-limit tests are complete. |
 | parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
@@ -34,10 +34,17 @@ This substrategy addresses the potential–rank duality, quantization, and prese
    \]
    Restricting \(C\) to scalar-matrix covariances \(C_0\otimes 1\) (\(C_0\in M_k(\mathbb C)_+^\times\), matching the metric-transported gauge covariance of `(A1)`) yields the matrix-tower operator-scaling upper envelope \(\mathcal P_\tau^{\mathrm{mat}}(\Lambda)\ge\mathcal P_\tau(\Lambda)\), while testing affine/concave envelopes over rank functions \(\rho\in\mathcal P(\mathcal A)\) and affiliated subspace heights connects free-probability positive-matrix capacity ([C_F0126](../claims/Yin_C_F0126_v1.md#yin_c_f0126)) directly to discrete-group height dualities ([C676](../claims/Yin_C_A0676_v1.md#statement), [C773](../claims/Yin_C_A0773_v1.md#statement)).
 2. **Zariski-boundary extremality and prime-matrix-ideal quantization:**
-   By [L110 v6 Proposition 1](../ledger/Yin_L_A0110_v6.md#proposition-zariski-extremality-and-tracial-stalk) (reinforced by the rational rank-granularity invariance \(\operatorname{rk}_\tau(\mathcal M(\operatorname{Rat}_{L^0(\mathcal M)}(\mathcal A)))\subseteq\operatorname{rk}_\tau(\mathcal M(\mathcal A))+\mathbb Z\) of [L110 v6 Proposition 4(3)](../ledger/Yin_L_A0110_v6.md#proposition-scaling-hnn-wstar-versus-rational-generation) and the \(\mathrm{Hom}(V_*,\mathbb Z)=0\) external-embedding collapse of [L110 v6 Proposition 5(3)–(4)](../ledger/Yin_L_A0110_v6.md#proposition-scaling-hnn-inner-rank-and-integer-dimension-embeddings)), \(\operatorname{rk}_\tau\in\operatorname{epi\text{-}Spec}(\mathcal A)\) holds if and only if the analytically marked point \(\operatorname{rk}_\tau\in\mathcal P(\mathcal A)\) lies in the NC Zariski subset \(\mathfrak X_{\mathrm{Zar}}(\mathcal A)=\mathcal P_{\mathbb Z}(\mathcal A)\subseteq\partial_e\mathcal P(\mathcal A)\), equivalently if and only if its KVV free locus \(\Sigma_{\mathrm{aff}}(X;\tau)=\mathcal Z_{\operatorname{rk}_\tau}(X)=\{\Lambda:\Pi_\tau^{(k)}(\Lambda)\ne 0\}\) is closed under Cohn determinantal sums \(\nabla\) of non-full matrices (making \(\mathcal U_{\operatorname{rk}_\tau}(\mathcal A)\cong\operatorname{Rat}_{L^0(\mathcal M)}(\mathcal A)\) a division ring equal to \(D_{\mathcal A}=R_{\mathcal A}\)).
+   In [L110 v6](../ledger/Yin_L_A0110_v6.md#proposition-zariski-extremality-and-tracial-stalk) the prime matrix ideal test concerns the rank on the whole algebra.
+   The earlier proposed use of only unstarred singular pencils needs a separate check that Schur linearization reaches that algebra.
+   For a general star generating tuple, the adjoints may be missing from the unstarred algebra.
+   Keep the algebraic alphabet explicit on every application.
    Test non-tautological analytic-differential conditions on \((\mathcal W_{\tau,\varepsilon},\Theta_{\tau,\varepsilon},\Omega^1(\mathcal A))\)—such as Choquet extremality of \(\operatorname{rk}_\tau\) coupled with vanishing KVV tangent rank-one commutator defects and uniform pencil-realization size thresholds \(\delta_n\) bridging the stalk rank-metric completion \(\overline{D_G}^{\,\mathrm{rk}}=\overline{R_G}^{\,\mathrm{rk}}\) ([C830](../claims/Yin_C_A0830_v1.md#decision-reviewed-ordered-approximation), [C831](../claims/Yin_C_A0831_v1.md#decision-partial-review)) to exact division-ring stalks \(\mathcal U_{\operatorname{rk}_\tau}(\mathcal A)=D_{\mathcal A}=R_{\mathcal A}\)—for sufficiency versus separation on \(\mathcal S_{\mathrm{fa}}(G)\), the explicit Higman–Chiodo HNN tower of [Yin_S_A0014](Yin_S_A0014.md#route), and \(V_*\).
 3. **Presentation-limit residue exactness on \(\mathcal P(\mathbb CF_n)\) ([C447](../claims/Yin_C_A0447_v1.md#statement), [C815](../claims/Yin_C_A0815_v1.md#statement)):**
-   Along presentation quotients \(\mathcal A_i=\mathbb CF_n/\mathcal I_i\rightarrow\mathcal A=\mathbb CF_n/\mathcal I\) cutting out nested compact convex subsets \(\mathcal P(\mathcal A)\subseteq\mathcal P(\mathcal A_i)\subseteq\mathcal P(\mathbb CF_n)\), upper semicontinuity gives \(\limsup_{i\rightarrow\infty}\operatorname{Tr}_k(\Pi_{\tau_i}^{(k)}(\Lambda))\le\operatorname{Tr}_k(\Pi_\tau^{(k)}(\Lambda))\), and exact convergence \(\operatorname{rk}_{\tau_i}\rightarrow\operatorname{rk}_\tau\) in \(\mathcal P(\mathbb CF_n)\) holds precisely when the `(A4)` radial integrals \(\int_0^1 u^{-1}\operatorname{Tr}_k(\mathcal W_{\tau_i,u}^{(k)}(\Lambda)-\Pi_{\tau_i}^{(k)}(\Lambda))\,\mathrm du\) are uniformly tight near \(u=0\).
+   Along increasing presentations with convergent marked traces, test a fixed matrix with its uniformly bounded norm.
+   Upper semicontinuity of nullity gives only one bound.
+   The original proposal that logarithmic tightness is necessary for rank convergence fails by [C845](../claims/Yin_C_A0845_v1.md#decision-reviewed-logarithm-limits).
+   The radial correction itself tests convergence of ranks.
+   Its integral against \(du/u\) tests convergence of logarithms when ranks converge and the limiting omitted logarithm is finite.
 
 ## Central Obstruction and Key Open Points
 
@@ -48,11 +55,17 @@ This substrategy addresses the potential–rank duality, quantization, and prese
 
 ## Next Discriminating Step and Decision Conditions
 
-1. **Test Schur-amplified matrix covariances with adjoined zero-rank relation blocks:**
-   Determine whether optimizing scalar-matrix covariances \(C_0\in M_N(\mathbb C)_+^\times\) across bordered Schur amplifications \(L_X(\Lambda)\oplus\bigoplus_q L_{\mathrm{rel},q}\) (adjoining presentation relation pencils such as \(L_{\mathrm{BS}}^{(4)}(b,t)\)) pulls \(\mathcal P_\tau^{\mathrm{mat}}\) down to \(\mathcal P_\tau(\Lambda)\) on \(\mathbb Z^2\) and \(\mathrm{BS}(1,2)\), or remains locked above free-algebra capacity and separates on \(\mathrm{BS}(1,2)\) and \(V_*\).
-2. **Decision rule:**
-   - If Schur-amplified \(M_N(\mathbb C)\) covariances remain bounded below by free-algebra capacity even when zero-rank relation blocks are adjoined, prove that exact separation theorem and refine working milestone `(M3)` in [flexible milestones](../tasks/Yin_T_A0009_v1.md#flexible-milestones) strictly around rank/height functionals on \(\mathcal P(\mathcal A)\).
-   - If adjoining relation blocks recovers \(\mathcal P_\tau(\Lambda)\) on \(\mathbb Z^2\) and \(\mathrm{BS}(1,2)\), test whether exact attainment characterizes \(\Sigma_{\mathrm{pot}}=\Sigma_{\mathrm{aff}}\) and feeds Zariski-boundary quantization.
+On 20 December 2026 [C846](../claims/Yin_C_A0846_v1.md#decision-reviewed-covariance) settled the fixed-alphabet test.
+The entire rank point and all expected scalar Gram matrices on a finite alphabet can agree while the logarithm varies down to minus infinity.
+The same proof determines when the growing word spaces give a finite equality.
+[C845](../claims/Yin_C_A0845_v1.md#decision-reviewed-logarithm-limits) separates the two radial tests on increasing canonical presentations.
+Both answers require retaining the scale of the observations.
+
+Together with [S55](Yin_S_A0055.md#route), determine the precise role of the center-valued trace.
+Compare the decomposition into factorial laws with the decomposition of their ranks.
+A successful duality must remember enough data for the logarithmic terms in each fiber and their integrability across fibers.
+Test whether the center and the division rank can already be read from unstarred holomorphic probes.
+None of the tests so far determines integrality on the universal group.
 
 ## Evidence Pointers
 

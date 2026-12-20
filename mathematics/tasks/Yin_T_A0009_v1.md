@@ -89,20 +89,40 @@ Completion of this exploratory theory-building Task requires resolving the symme
 <a id="flexible-milestones"></a>
 ## Orientation and flexible milestones
 
-The working milestones below sit strictly outside the fixed `## Contract` as flexible, mutable research guidance under [Task rules](../../framework/rules/tasks.md#task-records) and may be refined, reordered, split, or replaced in place (alongside the rolling routes under [Yin_S_A0050](../strategies/Yin_S_A0050.md#route)) as exploration uncovers better mechanisms or sharper boundaries:
+The working milestones below sit strictly outside the fixed `## Contract` as flexible, mutable research guidance under [Task rules](../../framework/rules/tasks.md#task-records) and may be refined, reordered, split, or replaced in place (alongside the rolling routes under [Yin_S_A0050](../strategies/Yin_S_A0050.md#route)) as exploration uncovers better mechanisms or sharper boundaries.
 
-- **Working milestone `(M1)` (Symmetric spectral model of two-sided scaling and HNN relations):**
-  Realize the four-layer Sylvester–KVV package \(\mathfrak D_4\) ([L110 v6](../ledger/Yin_L_A0110_v6.md#intrinsic-sylvester-kvv-architecture)) on \(\mathrm{BS}(1,2)=\langle b,t\mid tbt^{-1}=b^2\rangle\), \(\mathrm{BS}(m,2m)=\langle a,t\mid ta^m t^{-1}=a^{2m}\rangle\), and \(G_{\mathrm{sc}}=\langle V,t\mid tbt^{-1}=b^2\rangle\) (contrasting \(W^*\)-single-generator SOT packing and raw group-ring inner-rank drops against the four-tier rank-preserving transformation hierarchy and constructive \(K((t;\tau))\)/semifir integer-dimension embeddings, [L110 v6 Propositions 4–5](../ledger/Yin_L_A0110_v6.md#proposition-scaling-hnn-wstar-versus-rational-generation)), deriving the dyadic root tower \(t^{-m}bt^m=b^{2^{-m}}\), skew-Laurent degrees along \(t\), integer matrix ranks, and determinant-class finiteness symmetrically without privileging \(W^*(b)\) over \(W^*(t)\).
-- **Working milestone `(M2)` (KVV upper-triangular cotangent elimination and unit-circle spectral poles):**
-  Determine how far the KVV tangent fiber \(T_{(\bar\rho,\bar\rho)}V_{\mathrm{nc}}(\mathbb CG^{\mathrm{op}};\mathcal B(\ell^2(G))/\mathcal F(\ell^2(G)))\) compresses dependent generator variations on finitely presented group algebras toward \(\beta_1^{(2)}(G)\)-controlled cotangent rank—contrasting \(L^0(\mathcal M\bar\otimes\mathcal M^{\mathrm{op}})\) rational-closure derivations, which invert \(1\otimes b^{\mathrm{op}}-b^2\otimes 1\) and enforce right-module rank \(\beta_1^{(2)}(G_{\mathrm{sc}})+1\) ([L110 v6 Proposition 4(4)](../ledger/Yin_L_A0110_v6.md#proposition-scaling-hnn-wstar-versus-rational-generation)), against unit-circle poles of \(\mathrm{id}-\mathrm{Ad}_{\rho_g}\) on \(\mathcal B(\ell^2(G))/\mathcal F(\ell^2(G))\)—or classify the exact presentation invariants obstructing finite-rank-preserving elimination.
-- **Working milestone `(M3)` (Legendre–Choquet and matrix-covariance duality on \(\mathcal P(\mathcal A)\)):**
-  Test whether \(\{\mathcal P_\tau(\Lambda)\}_{\Lambda\in\mathbf M(n)}\) admits a dual variational representation over rank/height functionals on \(\mathcal P(\mathcal A)\) or Schur-amplified matrix covariances unifying free-probability positive-matrix capacities ([C_F0126](../claims/Yin_C_F0126_v1.md#yin_c_f0126)) with discrete-group submodular/amortized heights ([C676](../claims/Yin_C_A0676_v1.md#statement), [C773](../claims/Yin_C_A0773_v1.md#statement)) while accounting for unrestricted-pencil losses ([C787](../claims/Yin_C_A0787_v1.md#statement)).
-- **Working milestone `(M4)` (Analytic-differential quantization of the Zariski extreme boundary \(\mathfrak X_{\mathrm{Zar}}(\mathcal A)=\mathcal P_{\mathbb Z}(\mathcal A)\)):**
-  Formulate and test non-tautological analytic-differential conditions locating \(\operatorname{rk}_\tau\in\mathcal P(\mathcal A)\) inside \(\mathcal P_{\mathbb Z}(\mathcal A)\subseteq\partial_e\mathcal P(\mathcal A)\) (equivalently, primality of the KVV kernel locus \(\Sigma_{\mathrm{aff}}(X;\tau)\), onto which external rank-preserving embeddings collapse when \(\mathrm{Hom}(G,\mathbb Z)=0\), [L110 v6 Proposition 5(4)](../ledger/Yin_L_A0110_v6.md#proposition-scaling-hnn-inner-rank-and-integer-dimension-embeddings)), checking sufficiency versus separation on \(\mathcal S_{\mathrm{fa}}(G)\) and \(V_*\).
-  [S54](../strategies/Yin_S_A0054.md#route) now separates the information in [all normal limits](../claims/Yin_C_A0832_v1.md#all-finite-orders) from [bounded tests on an extreme rank](../claims/Yin_C_A0833_v1.md#statement).
-  Compare the two vertex traces, reduced continuity and the canonical joint trace on the [fixed torsion-free amalgam](../claims/Yin_C_A0834_v1.md#statement).
-- **Working milestone `(M5)` (Residue exactness along presentation limits):**
-  Characterize when increasing presentation quotients \(\mathcal A_i=\mathbb CF_n/\mathcal I_i\rightarrow\mathcal A=\mathbb CF_n/\mathcal I\) preserve `(A4)` boundary-residue exactness \(\nu_{\tau_i}(\Lambda)\rightarrow\nu_\tau(\Lambda)\) versus exhibiting near-zero singular collapse \(\mathcal P_{\tau_i}(\Lambda)\rightarrow-\infty\), connecting directly to \(\mathsf A\Longleftrightarrow(\mathsf A_{\mathrm{fp}}\wedge\mathsf R)\) ([C447](../claims/Yin_C_A0447_v1.md#statement)).
+On 20 December 2026 Yin authorized classical commutative spectral theorems as early tests of definitions.
+[S55](../strategies/Yin_S_A0055.md#route) applies the following tests before the presentation-specific milestones.
+
+- **Working milestone `(M0a)` (Joint spectral theorem and inversion).**
+  Recover the joint projection measure, its support by approximate eigenvectors and its pushforward under continuous maps.
+  [C847](../claims/Yin_C_A0847_v1.md#decision-reviewed-joint-mass) identifies the surviving mass for heat, cutoff and inverse-power tests.
+  [C848](../claims/Yin_C_A0848_v1.md#decision-reviewed-localization) recovers conditional expectation and the center-valued trace by separate localization.
+- **Working milestone `(M0b)` (Spectral mapping and the involution).**
+  Test holomorphic and rational functional calculus against the measured spectrum of one normal generator.
+  Determine what all unstarred matrix probes can miss about normality and the division rank of the generated star algebra.
+- **Working milestone `(M0c)` (Argument principle and multiplicity).**
+  Compare logarithmic masses, contour integrals and the multiplicities of finite jets for analytic pencils.
+  Require agreement on classical fibers and test what happens when the inverse is unbounded.
+- **Working milestone `(M1)` (Symmetric spectral model of two-sided scaling and HNN relations).**
+  [C836](../claims/Yin_C_A0836_v1.md#decision-reviewed-two-windows), [C838](../claims/Yin_C_A0838_v1.md#decision-reviewed-relation-metrics) and [C839](../claims/Yin_C_A0839_v1.md#decision-reviewed-reduced-graph-law) treat the two output conventions, the cycle metric, natural extension and the scaling models of [L110 v6](../ledger/Yin_L_A0110_v6.md#proposition-scaling-hnn-wstar-versus-rational-generation).
+  In the regular representation the ranks are integral over \(\mathbb C\) for \(\mathrm{BS}(m,2m)\), \(m\ge1\), and \(G_{\rm sc}\).
+  Determinant class is established for all complex coefficients on the former and for algebraic coefficients on the latter.
+- **Working milestone `(M2)` (Cotangent elimination and unit-circle spectral poles).**
+  Compare the upper-triangular tangent equations and their adjoint gauges with the affiliated Fox calculus of [C841](../claims/Yin_C_A0841_v1.md#decision-reviewed-conormal).
+  On \(\mathrm{BS}(1,2)\), [C842](../claims/Yin_C_A0842_v1.md#decision-reviewed-fox-complexes) and [C843](../claims/Yin_C_A0843_v1.md#decision-reviewed-word-criterion) settle the two complexes and classify the retained group elements for a fixed rank-one output.
+  The corresponding general presentation problem remains open.
+- **Working milestone `(M3)` (Variational formulas for logarithms).**
+  [C846](../claims/Yin_C_A0846_v1.md#decision-reviewed-covariance) separates scalar covariances on a fixed alphabet from growing word spaces, even with the whole rank point given.
+  Test what additional information a decomposition of the trace supplies for integrating logarithms, beyond the rank and height comparisons in [S53](../strategies/Yin_S_A0053.md#route).
+- **Working milestone `(M4)` (Analytic tests for a division rank).**
+  [S54](../strategies/Yin_S_A0054.md#route) compares [normal limits](../claims/Yin_C_A0832_v1.md#all-finite-orders) with [bounded tests on an extreme rank](../claims/Yin_C_A0833_v1.md#statement).
+  On the [fixed torsion-free amalgam](../claims/Yin_C_A0834_v1.md#statement), compare [exact observations under reduced continuity](../claims/Yin_C_A0835_v1.md#decision-reviewed-exact-observations) with the [exact joint trace test](../claims/Yin_C_A0840_v1.md#decision-reviewed-trace-test).
+  A remaining challenge is integrality for the canonical trace on \(V_*\) of [C561](../claims/Yin_C_A0561_v1.md#statement).
+- **Working milestone `(M5)` (Residues in presentation limits).**
+  [C845](../claims/Yin_C_A0845_v1.md#decision-reviewed-logarithm-limits) gives the separate criteria for rank convergence and convergence to a finite logarithm.
+  One fixed endomorphism and one fixed matrix separate them with unbounded torsion.
+  The torsion-free question of [C447](../claims/Yin_C_A0447_v1.md#statement) remains separate.
 
 ## Current decision
 

@@ -13,8 +13,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Primary investigation of the quantization question alongside S51 and S52. |
+| disposition | completed |
+| priority | Both negative observation tests and the exact joint trace test are proved on the selected group. |
 | parent | [S50](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
@@ -44,12 +44,16 @@ Any negative conclusion therefore needs an explicit observation class and a posi
 
 ## Next Discriminating Step and Decision Conditions
 
-On 2026-12-20T01:38 [C832](../claims/Yin_C_A0832_v1.md#decision-reviewed-normal-logarithm) and [C833](../claims/Yin_C_A0833_v1.md#decision-reviewed-free-pair) give the normal law and the free-pair comparison.
-[The fixed amalgam test](../claims/Yin_C_A0834_v1.md#statement) keeps the whole vertex data and gives up reduced continuity.
-Next require faithful reduced continuity and exact real-valued observations at any prescribed finite list of pencils.
-Test disintegration along the lattice, keeping the free subgroup fixed and varying the trace on the common edge.
-If exact observations still fail, compare the roles of the edge trace and the canonical joint trace.
-If a finite observation forces agreement, isolate the positivity or support condition responsible for it.
+The initial normal and free-pair tests were completed on 20 December 2026 at 01:38 UTC in [C832](../claims/Yin_C_A0832_v1.md#decision-reviewed-normal-logarithm) and [C833](../claims/Yin_C_A0833_v1.md#decision-reviewed-free-pair).
+[C834](../claims/Yin_C_A0834_v1.md#decision-reviewed-amalgam-tests) keeps both vertex traces and extremality.
+[C835](../claims/Yin_C_A0835_v1.md#decision-reviewed-exact-observations) retains reduced continuity and any prescribed finite list of scalar integrals, allowing the edge trace and extremality to vary.
+These are different simultaneous tests on the same presentation.
+[C840](../claims/Yin_C_A0840_v1.md#decision-reviewed-trace-test) detects the canonical trace by an exact comparison on two tensor powers.
+It supplies neither uniform precision nor an integrality theorem for general canonical group ranks.
+
+The [completion review](../audits/reviews/Yin_R_A0799_v1.md#finding) checks the two regimes in A0009.
+Reopen this route for an error in the scope of the comparison, especially if a claimed retained observation uses data outside its specified class.
+Further structural questions about trace decomposition and primality belong to [S53](Yin_S_A0053.md#route) and [S55](Yin_S_A0055.md#route).
 
 ## Evidence Pointers
 

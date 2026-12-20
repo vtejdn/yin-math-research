@@ -13,8 +13,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Active alongside S51 from 2026-12-20T01:16. The single scaling relation already specifies both entries of the tangent and gauge maps, so approximation and exact elimination can be tested before resolving the general HNN problem. |
+| disposition | paused |
+| priority | The dyadic test and the obstruction for all finite lists of group elements are settled. The general presentation question is deferred during the classical tests. |
 | parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
@@ -50,10 +50,16 @@ Two complementary mechanisms are tested symmetrically:
 
 ## Next Discriminating Step and Decision Conditions
 
-1. **Explicit two-sided Sylvester equation probe on \(\mathrm{BS}(1,2)\) and \(G_{\mathrm{sc}}\):**
-   Test \(\rho_t K\rho_{t^{-1}}-\rho_b K-K\rho_b=T_b\) against a rank-one operator \(R=\xi\otimes\zeta^*\in\mathcal F(\ell^2(G))\) when \([\rho_t,T_t]+[\rho_b,T_b]=R\): determine whether \(\operatorname{Tr}(R^*[\rho_t,\widetilde T_t])\) survives in the \(\eta\downarrow 0\) limit under Abel damping, or construct an explicit bounded pair \((T_b,T_t)\) with rank-one sum where every finite-rank-preserving elimination of \(T_b\) fails.
-2. **Decision rule:**
-   If Abel-damped pairing eliminates \(T_b\) without losing the finite-rank pairing identity, generalize to arbitrary one-relator and finitely presented Fox Jacobians; if a rank-one countermodel obstructs all bounded/compact-approximable bimodule eliminations on \(\mathrm{BS}(1,2)\), prove the general unit-circle pole obstruction theorem and update working milestone `(M2)` in [flexible milestones](../tasks/Yin_T_A0009_v1.md#flexible-milestones).
+The initial test was activated alongside S51 on 20 December 2026 at 01:16 UTC.
+[C841](../claims/Yin_C_A0841_v1.md#decision-reviewed-conormal) identifies the measured conormal and the adjoint finite-rank identities.
+[C842](../claims/Yin_C_A0842_v1.md#decision-reviewed-fox-complexes) distinguishes exact finite-rank formulas from completion and from uniform bounded approximation on \(\mathrm{BS}(1,2)\).
+[C843](../claims/Yin_C_A0843_v1.md#decision-reviewed-word-criterion) rules out elimination for a single rank-one output even allowing all bounded coefficients and bounded approximation against finite-rank tests.
+Its criterion covers every finite list of group elements and the specified Schatten exponents on this group.
+It does not classify general group-ring coefficients, arbitrary outputs or the analogous equation on \(G_{\rm sc}\).
+
+Resume the general question when a presentation admits a comparison of bounded gauges with actual, rather than closed, ranges.
+The first test would be whether a cycle for the larger vertex restricts to a lift of the same output on the edge.
+No subordinate route is on hold here.
 
 ## Evidence Pointers
 

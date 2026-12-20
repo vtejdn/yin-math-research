@@ -13,8 +13,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | First-priority execution branch under Yin_S_A0050; with GNS diagonal vacuum recovery of $\Pi_\tau^{(k)}(\Lambda)$, the $F_2$ $6$-versus-$8$ uniform-trace boundary, the $W^*$-single-generator versus rank-preserving rational boundary, and the cyclic window bound plus $K((t;\tau))$/semifir integer-dimension realizations on $\mathrm{BS}(m,2m)$ settled in L110 v6 Propositions 3–5, focus directly on full `(A1)`–`(A6)` axiomatic verification and symmetric pencil-level ascending-HNN/amalgamated derivation on $\mathrm{BS}(1,2)$ and $G_{\mathrm{sc}}$ (flexible milestone `(M1)`). |
+| disposition | completed |
+| priority | A6 and the regular scaling models are established. The determinant statement on the congruence vertex uses algebraic coefficients. |
 | parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
@@ -43,10 +43,17 @@ This substrategy discharges the axiomatic consistency baseline `(A1)`–`(A6)` o
 
 ## Next Discriminating Step and Decision Conditions
 
-1. **Prove injective-endomorphism ascending-HNN functoriality for `(A6)` and complete the symmetric \(\mathrm{BS}(1,2)\) / \(G_{\mathrm{sc}}\) derivation:**
-   Extend the Toeplitz natural-extension rank formula of [C814](../claims/Yin_C_A0814_v1.md#a-laurent-series-realization) to injective endomorphisms \(\alpha:\mathcal B\hookrightarrow\mathcal B\) cut out by bordered relation pencils (starting with \(\rho(L_{\mathrm{BS}}^{(4)}(b,t))=3\)), and combine with amalgamated tree compatibility over \(\langle b\rangle\le V\) to place \(\operatorname{rk}_{\tau_G}\) uniquely in \(\mathfrak X_{\mathrm{Zar}}(\mathbb CG)\) with \(\mathcal U_{\operatorname{rk}_{\tau_G}}(\mathbb CG)=D_{\mathbb C}(G)=R_{\mathbb C}(G)\) on \(\mathrm{BS}(1,2)\) and \(G_{\mathrm{sc}}\).
-2. **Decision rule:**
-   Once the ascending-HNN `(A6)` verification and symmetric \(\mathrm{BS}(1,2)/G_{\mathrm{sc}}\) proof are complete, register the foundational axiomatic Claim under `Yin_T_A0009_v1`, update the [flexible milestones](../tasks/Yin_T_A0009_v1.md#flexible-milestones), and shift primary execution to [Yin_S_A0052](Yin_S_A0052.md#route) and [Yin_S_A0053](Yin_S_A0053.md#route) (feeding the explicit Higman–Chiodo benign-edge HNN steps of $U\hookrightarrow V_*$ staged in [Yin_S_A0014](Yin_S_A0014.md#route)).
+On 20 December 2026 [C836](../claims/Yin_C_A0836_v1.md#decision-reviewed-two-windows) gave both sides of the extension calculation, including the distinction between incomplete and full outputs.
+[C838](../claims/Yin_C_A0838_v1.md#decision-reviewed-relation-metrics) treats the relation pencil and the cycle metric.
+[C839](../claims/Yin_C_A0839_v1.md#decision-reviewed-reduced-graph-law) gives the reduced graph, the restriction to actual images of smaller algebras and the scaling applications.
+The regular group ranks are integral over the complex numbers in all three families.
+The determinant conclusion uses arbitrary complex coefficients for \(\mathrm{BS}(m,2m)\), including \(m=1\), and algebraic coefficients for \(G_{\rm sc}\).
+The construction uses existing group results there and makes no uniqueness assertion for all division points on those presentations.
+
+[C844](../claims/Yin_C_A0844_v1.md#decision-reviewed-spectral-model) incorporates these results into the six axioms.
+The obstruction on the universal group in [S14](Yin_S_A0014.md#route) would require an additional theorem identifying the relevant regular law or rank.
+No transfer to that group is asserted.
+Reopen the present route if a specific extension, trace or coefficient-field step in this verification fails.
 
 ## Evidence Pointers
 

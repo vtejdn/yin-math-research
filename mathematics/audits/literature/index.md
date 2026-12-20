@@ -528,3 +528,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Gu26 unaudited discovery overview](Gu26/readme.md#unaudited-discovery-overview) | Rational projective L-theory assembly for l1 crossed products, simultaneous opposite-path Hermitian transfer, and the Novikov conjecture for discrete groups. |
 | [dlS10 unaudited discovery overview](dlS10/readme.md#unaudited-discovery-overview) | Reconstruction of mixed moments from matricial distributions and translated noncommutative Lp quantities. |
 | [BKKO17 unaudited discovery overview](BKKO17/readme.md#unaudited-discovery-overview) | Uniqueness of the reduced trace, the amenable radical and the Furstenberg boundary. |
+| [BT06 unaudited discovery overview](BT06/readme.md#unaudited-discovery-overview) | Exact integration of finitely many functions by positive weights in a conull set. |
+| [FST13 unaudited discovery overview](FST13/readme.md#unaudited-discovery-overview) | Idempotent states and subgroup indicators for amenable discrete group duals. |
+| [Fox53 unaudited discovery overview](Fox53/readme.md#unaudited-discovery-overview) | Augmentation, derivations and free group partial derivatives. |
+| [BD78 unaudited discovery overview](BD78/readme.md#unaudited-discovery-overview) | Differential presentations, changes of ring and the inverse rule. |
+| [Wit13 unaudited discovery overview](Wit13/readme.md#unaudited-discovery-overview) | Upper triangular groups of Abels and their finiteness lengths. |
+| [KR12b unaudited discovery overview](KR12b/readme.md#unaudited-discovery-overview) | Baumslag’s metabelian group and lamplighter subgroups of its torsion variants. |
+| [CLV23 unaudited discovery overview](CLV23/readme.md#unaudited-discovery-overview) | Quadratic gap for Hermitian matrices and the column of coordinate differences. |
+| [CLL25 unaudited discovery overview](CLL25/readme.md#unaudited-discovery-overview) | Quadratic and Clifford gaps for self-adjoint tuples in a unital C*-algebra. |

@@ -766,6 +766,21 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A0786](Yin_R_A0786_v1.md#finding) | Normal logarithmic limits, ranks of truncated series, real scales, joint kernels and two reconstructions of the marked law. | [v1](Yin_R_A0786_v1.md) |
 | [Yin_R_A0787](Yin_R_A0787_v1.md#finding) | Uniform rank convergence at every fixed complexity and an extreme fractional deformation of a free pair. | [v1](Yin_R_A0787_v1.md) |
 | [Yin_R_A0788](Yin_R_A0788_v1.md#finding) | The regular rank and faithful fractional extremes on a fixed finitely presented torsion-free amalgam, including the limits of bounded observations. | [v1](Yin_R_A0788_v1.md) |
+| [Yin_R_A0789](Yin_R_A0789_v1.md#finding) | Faithful reduced alternatives preserving exact scalar observations and all ranks over a countable subfield. | [v1](Yin_R_A0789_v1.md) |
+| [Yin_R_A0790](Yin_R_A0790_v1.md#finding) | Ascending extensions, both rank and logarithm increments, trimmed limits and relative inverses in finite windows. | [v1](Yin_R_A0790_v1.md) |
+| [Yin_R_A0791](Yin_R_A0791_v1.md#finding) | Two-scale logarithmic volumes and the algebra and convergence of projected solution spaces and unbounded graphs. | [v1](Yin_R_A0791_v1.md) |
+| [Yin_R_A0792](Yin_R_A0792_v1.md#finding) | Relation cycles, Schur kernel metrics, scaling windows and the weighted graph differential. | [v1](Yin_R_A0792_v1.md) |
+| [Yin_R_A0793](Yin_R_A0793_v1.md#finding) | Trace-preserving graph construction, HNN orientation, bounded subalgebra limits and applications to the scaling groups. | [v1](Yin_R_A0793_v1.md) |
+| [Yin_R_A0794](Yin_R_A0794_v1.md#finding) | Two diagonal logarithms characterize the canonical trace under algebraic faithfulness, with equality cases and precision limits. | [v1](Yin_R_A0794_v1.md) |
+| [Yin_R_A0795](Yin_R_A0795_v1.md#finding) | Conormal presentation, free-letter measurement, finite-rank adjunction, Fox cocycles and trace dimensions. | [v1](Yin_R_A0795_v1.md) |
+| [Yin_R_A0796](Yin_R_A0796_v1.md#finding) | Two Fox complexes for BS(1,2), exact finite-rank lifting, norm separation and the affiliated comparison. | [v1](Yin_R_A0796_v1.md) |
+| [Yin_R_A0797](Yin_R_A0797_v1.md#finding) | One fixed rank-one projection and the exact noncyclicity criterion for all finite lists and Schatten exponents. | [v1](Yin_R_A0797_v1.md) |
+| [Yin_R_A0798](Yin_R_A0798_v1.md#finding) | Spectral realization from a single logarithmic germ, all six axioms, free and coupled examples and two separation regimes. | [v1](Yin_R_A0798_v1.md) |
+| [Yin_R_A0799](Yin_R_A0799_v1.md#finding) | Full review of A0009, including all six axioms, the two observation classes and the separation alternative on the fixed torsion-free amalgam. | [v1](Yin_R_A0799_v1.md) |
+| [Yin_R_A0800](Yin_R_A0800_v1.md#finding) | Independent check of both radial tests and the single endomorphism with oscillating logarithms in C845. | [v1](Yin_R_A0800_v1.md) |
+| [Yin_R_A0801](Yin_R_A0801_v1.md#finding) | Independent check of the covariance bounds, fixed-alphabet examples and finite stopping criterion in C846. | [v1](Yin_R_A0801_v1.md) |
+| [Yin_R_A0802](Yin_R_A0802_v1.md#finding) | Joint spectral mass, metric equality, the largest abelian summand and classical inversion in C847. | [v1](Yin_R_A0802_v1.md) |
+| [Yin_R_A0803](Yin_R_A0803_v1.md#finding) | Trace-norm localization with insertions and recovery of the relative commutant by iteration in C848. | [v1](Yin_R_A0803_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
