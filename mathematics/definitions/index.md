@@ -651,6 +651,7 @@ The [sites in C586](../claims/Yin_C_A0586_v1.md#the-patterns-and-the-sites) dete
 The [completion at a prime in C587](../claims/Yin_C_A0587_v1.md#two-evaluations-of-an-inverse) requires finite supports for individual reductions, with no bound uniform in precision.
 [C1096](../claims/Yin_C_A1096_v1.md#the-exponent-and-the-inverse-test) specifies the exponent for the moment test on powers and the [two scalar closures](../claims/Yin_C_A1096_v1.md#two-scalar-closures).
 [C1097](../claims/Yin_C_A1097_v1.md#statement) tests the logarithm counting a kernel as a zero determinant on matrices congruent to the identity.
+[C1100](../claims/Yin_C_A1100_v1.md#statement) specifies the allowed triangular reductions and [localization at products of group differences](../claims/Yin_C_A1100_v1.md#clearing-denominators).
 [C1094](../claims/Yin_C_A1094_v1.md#scalar-products-and-matrix-factorizations) defines the completed twisted algebra at a unit value of a central generator.
 The [finite algebra of C588](../claims/Yin_C_A0588_v1.md#a-finite-algebra-for-the-graph-product) has zero products at each site and imposes commutation across adjacent sites.
 The [two-generator subgroup of C589](../claims/Yin_C_A0589_v1.md#a-finite-cyclic-set-of-coordinates) uses an infinite cyclic shift acting through a finite cyclic permutation.

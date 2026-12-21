@@ -1034,6 +1034,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1054](Yin_R_A1054_v1.md#finding) | Rational evaluation from one identity congruence and the triangular rank test | [v1](Yin_R_A1054_v1.md) |
 | [Yin_R_A1055](Yin_R_A1055_v1.md#finding) | Cyclic covers, finite compressions and the half-rank sign condition | [v1](Yin_R_A1055_v1.md) |
 | [Yin_R_A1056](Yin_R_A1056_v1.md#finding) | Spectral estimates over programs and extension of the rank field | [v1](Yin_R_A1056_v1.md) |
+| [Yin_R_A1057](Yin_R_A1057_v1.md#finding) | The logarithm of triangular lifts, localization and the incidence examples | [v1](Yin_R_A1057_v1.md) |
+| [Yin_R_A1058](Yin_R_A1058_v1.md#finding) | Independent review of the field of translates, joint rotation degrees, factor count and rationality by mixed differences on the sign change subgroup. | [v1](Yin_R_A1058_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

@@ -41,6 +41,9 @@ By [C1097](../claims/Yin_C_A1097_v1.md#decision-reviewed-identity-congruence) th
             \Longrightarrow\ \mathrm{SF}_+^\infty(G).
 \]
 In particular injectivity and the sign test in one identity congruence class on all powers suffice for both rational evaluation implications at every prime.
+Under \(\sigma(G)=0\), [C1100](../claims/Yin_C_A1100_v1.md#decision-reviewed-triangular-lifts) proves the ordinary determinant inequality for every integral lift of a reduction that becomes triangular with diagonal entries \(1\) or \(1-g\) for infinite-order \(g\) after the allowed operations.
+It also gives a test after localization along a normal abelian subgroup.
+Testing at a second prime shows that the original \(H_p\) of C755 has \(\sigma(H_p)>0\) even though each of its powers passes stable finiteness over every field.
 
 ## Central Obstruction and Key Open Points
 
@@ -58,7 +61,7 @@ All-power modular stable finiteness $\mathrm{SF}_+^\infty(G)$ alone implies **ne
 1. **Decide $\mathrm{EF}^\infty(G)\stackrel{?}{\Longrightarrow}D^\infty(G)$ via un-enlarged base groups ([Yin_S_A0048](Yin_S_A0048.md#route)).**
    Curtail attempts to derive normalized difference-rank sums from $\mathrm{SF}_+^\infty$ alone, and test with `Yin_S_A0048` whether $\mathrm{EF}^\infty$ already holds on an un-enlarged negative-determinant base or Property-(T) central-extension group of `C753`–`C756` and `C765` (which would refute $\mathrm{EF}^\infty\Longrightarrow D^\infty$ and complete the separation alternative of `A0008 v2` Branch 2).
    In view of C1096 and C1097, treat separately the implications from evaluation faithfulness to \(\sigma(G)=0\) and from \(\sigma(G)=0\) to \(D^\infty(G)\).
-   For the second, test whether the triangular residue argument in C1097 controls the logarithm as well as the rank.
+   For the second, test reductions beyond C1100, especially when neither a product of differences nor a kernel projection over the group ring is available.
 2. **Positive-cone projective-class plus integral-lift normalization ([C738](../claims/Yin_C_A0738_v1.md#decision-reviewed-modular-inverses), [C757](../claims/Yin_C_A0757_v1.md#statement)).**
    Determine what exact positive-cone projective-class condition combined with $\mathrm{EF}^\infty(G)$ enforces the Sylow and integral-lift rank bounds of `C661`, `C704`, and `C738` without losing difference-element normalization.
 

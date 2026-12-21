@@ -615,4 +615,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [ST14 unaudited discovery overview](ST14/readme.md#unaudited-discovery-overview) | Conjugacy lengths and normal subgroups of ultraproducts of compact simple groups. |
 | [Eti22/Yin_U001](Eti22/Yin_U001.md#eti22-u001) and [Eti22 unaudited discovery overview](Eti22/readme.md#unaudited-discovery-overview) | Compact matrix groups, simple factors, automorphisms, central covers and their finite types. |
 | [Che09b unaudited discovery overview](Che09b/readme.md#unaudited-discovery-overview) | Non-Archimedean Laurent series, multiplicative norms and zeros on annuli. |
-| [BEK99 unaudited discovery overview](BEK99/readme.md#unaudited-discovery-overview) | Polynomials with restricted coefficients and zeros of high order at one. |
+| [BEK99/Yin_U001](BEK99/Yin_U001.md#bek99-u001) and [BEK99 unaudited discovery overview](BEK99/readme.md#unaudited-discovery-overview) | Polynomials with restricted coefficients and zeros of high order at one. |
