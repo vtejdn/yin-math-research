@@ -9,7 +9,7 @@ This project directory collects manuscripts associated with `Yin_T_A0009`.
 
 ## Documents
 
-- **Noncommutative Spaces and Their Spectra** (monograph draft): [TeX entry](monograph/main.tex) and [source and build record](monograph/readme.md) in `monograph/`.
+- **Noncommutative Spaces** (monograph draft): [TeX entry](monograph/main.tex) and [source and build record](monograph/readme.md) in `monograph/`.
 
 ## Writing Choices and Conventions
 
