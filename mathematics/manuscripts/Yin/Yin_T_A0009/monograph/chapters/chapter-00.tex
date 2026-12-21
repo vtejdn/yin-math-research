@@ -1,0 +1,19 @@
+\chapter{Preliminaries}
+\label{ch:preliminaries}
+
+\begin{definition}\label{def:preorder}
+Let $X$ be a set.
+A \emph{preorder} on $X$ is a binary relation $\preceq$ on $X$ that is reflexive ($x\preceq x$ for all $x\in X$) and transitive ($x\preceq y$ and $y\preceq z$ imply $x\preceq z$ for all $x,y,z\in X$).
+A \emph{partial order} on $X$ is an antisymmetric preorder, that is, a preorder $\preceq$ such that $x\preceq y$ and $y\preceq x$ imply $x=y$ for all $x,y\in X$.
+\end{definition}
+
+\begin{definition}\label{def:star-algebra}
+A \emph{unital complex $*$-algebra} is a unital associative algebra $A$ over $\C$ equipped with an \emph{involution} $a\mapsto a^*$, meaning a conjugate-linear map $A\rightarrow A$ satisfying $(a^*)^*=a$ and $(ab)^*=b^*a^*$ for all $a,b\in A$.
+For a matrix $M=(m_{ij})\in M_{p,q}(A)$ over a unital complex $*$-algebra $A$, its \emph{adjoint} is the matrix $M^*\in M_{q,p}(A)$ defined by $(M^*)_{ij}:=m_{ji}^*$.
+\end{definition}
+
+\begin{definition}\label{def:pointwise-topology-order}
+Let $I$ be a set and let $\R^I$ denote the set of all functions $f\colon I\rightarrow\R$.
+The \emph{product topology} on $\R^I$ is the coarsest topology making the evaluation map $f\mapsto f(i)$ continuous for every $i\in I$; for any subset $E\subseteq\R^I$, the subspace topology induced from the product topology on $\R^I$ is called the \emph{pointwise topology} on $E$.
+The \emph{pointwise partial order} on $\R^I$ (and on any subset $E\subseteq\R^I$) is defined by $f\le g$ if and only if $f(i)\le g(i)$ for every $i\in I$.
+\end{definition}

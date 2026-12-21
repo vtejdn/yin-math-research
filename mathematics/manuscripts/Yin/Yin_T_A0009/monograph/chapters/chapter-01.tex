@@ -3,11 +3,11 @@
 
 \begin{definition}\label{def:noncommutative-space}
 Let $A$ be a unital associative ring.
-For integers $p,q\ge 0$, let $M_{p,q}(A)$ denote the set of $p\times q$ matrices over $A$, where an empty matrix ($p=0$ or $q=0$) represents the zero map, and set
+For integers $p,q\ge 0$, let $M_{p,q}(A)$ denote the set of $p\times q$ matrices over $A$, where for $p=0$ or $q=0$, $M_{p,q}(A)$ consists of the unique empty matrix representing the zero map $A^q\rightarrow A^p$, and set
 \[
  \Mat(A):=\bigsqcup_{p,q\ge 0} M_{p,q}(A).
 \]
-A \emph{noncommutative space} is a triple $(A,e,\preceq)$ consisting of a unital associative ring $A$, a background scalar $e\in\{0,1\}\subset A$, and a preorder $\preceq$ (a reflexive and transitive relation) defined on pairs of matrices in $\Mat(A)$ having the same number of columns.
+A \emph{noncommutative space} is a triple $(A,e,\preceq)$ consisting of a unital associative ring $A$, a background scalar $e\in\{0,1\}\subset A$, and a preorder $\preceq$ defined on pairs of matrices in $\Mat(A)$ having the same number of columns.
 
 In particular, we specify two canonical instances:
 \begin{enumerate}
@@ -17,9 +17,8 @@ In particular, we specify two canonical instances:
 \end{equation}
 \item For any unital complex $*$-algebra $A$, the \emph{quadratic-cost} noncommutative space $(A,1,\preceq)$ has $e=1$ and preorder defined for $C\in M_{p,n}(A)$ and $D\in M_{r,n}(A)$ by
 \begin{equation}\label{eq:quadratic-preorder}
- C\preceq D \iff D^*D-C^*C=Z^*Z \quad\text{for some } s\ge 0 \text{ and } Z\in M_{s,n}(A),
+ C\preceq D \iff D^*D-C^*C=Z^*Z \quad\text{for some } s\ge 0 \text{ and } Z\in M_{s,n}(A).
 \end{equation}
-where $M^*M:=0\in M_{n,n}(A)$ whenever $M\in M_{0,n}(A)$ is an empty matrix.
 \end{enumerate}
 \end{definition}
 
@@ -35,7 +34,7 @@ For a function $V\colon\Mat(A)\rightarrow\R$ and matrices $S\in M_{p,n}(A)$ and 
 \]
 A \emph{valuation} on $(A,e,\preceq)$ is a function $V\colon\Mat(A)\rightarrow\R$ satisfying the following conditions:
 \begin{enumerate}
-\item $V(M)=0$ for every zero matrix $M\in\Mat(A)$ (including all empty matrices), and $V(1)=1$ for the unit $1\in M_{1,1}(A)$;
+\item $V(M)=0$ for every zero matrix $M\in\Mat(A)$, and $V(1)=1$ for the unit $1\in M_{1,1}(A)$;
 \item $V(M\oplus N)=V(M)+V(N)$ for all $M,N\in\Mat(A)$, where $M\oplus N:=\bigl(\begin{smallmatrix}M&0\\0&N\end{smallmatrix}\bigr)$ is the block-diagonal direct sum;
 \item for all integers $n,m\ge 0$, all matrices $S,C\in\Mat(A)$ of column width $n$, all matrices $T,D\in\Mat(A)$ of column width $m$, and every matrix $X\in M_{m,n}(A)$,
 \begin{equation}\label{eq:comparison-axiom}
@@ -52,5 +51,5 @@ The \emph{spectrum} of $(A,e,\preceq)$ is the set
 \[
  \Spec(A,e,\preceq):=\{V\colon\Mat(A)\rightarrow\R \mid V \text{ is a valuation on } (A,e,\preceq)\},
 \]
-equipped with the pointwise topology induced from the product topology on $\R^{\Mat(A)}$ and the pointwise partial order defined by $V_1\le V_2$ if and only if $V_1(M)\le V_2(M)$ for every $M\in\Mat(A)$.
+equipped with the pointwise topology inherited from $\R^{\Mat(A)}$ and the pointwise partial order.
 \end{definition}
