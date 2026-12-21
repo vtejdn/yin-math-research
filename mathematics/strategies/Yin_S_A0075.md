@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Determine the remaining support restriction when all matrix norms with adjoints converge but the compact support is not rationally convex. |
+| disposition | paused |
+| priority | Paused under paused S73 and completed S74 (with child S76 completed) after L137 and L138 established plurisubharmonic joint order for holomorphic norms, full star-norm equivalence on rationally convex supports, and uniform affine rank classification of commuting normal matrices; reopen only if non-rationally-convex compact supports arise in an active touchstone test. |
 | parent | [S74](Yin_S_A0074.md#route) |
 
 ## Feedback and lineage

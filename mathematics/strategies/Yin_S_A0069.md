@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Determine which part of the exact factorization through the relation Jacobian survives with finite sums of elementary coefficients. |
+| priority | Primary active route for open milestone `(N2)` and Touchstone `T2` under Yin_S_A0050: determine which part of exact factorization through the relation Jacobian survives with finite sums of elementary coefficients, and test singular-inverse kernel transport at the first critical benign HNN edge $(G_{j_*},C_{j_*})$ of Chiodo's tower $U$ (Yin_S_A0014). |
 | parent | [S50](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
@@ -25,6 +25,7 @@ author: Yin
 | feedback | [S68](Yin_S_A0068.md#route) | A small column with zero augmentation can have nonvanishing harmonic derivative at fixed size. The two regular actions instead put different group labels in orthogonal subspaces of the coarse bimodule. |
 | feedback | [S64](Yin_S_A0064.md#route) | The common diagonal shift does not follow from independent coordinates of a tensor power. Use the actual diagonal Fox map as a source of restrictions at a fixed pair of kernels under Yin's authority to pursue a substantial lead from A0009. |
 | feedback | [S52](Yin_S_A0052.md#route) | Compare exact factorization through the relation matrix on affiliated columns with the stronger requirement of a finite-rank gauge. |
+| feedback | [S14](Yin_S_A0014.md#route) | Supplies the first explicit nonsofic/free-edge benign HNN step $(G_{j_*},C_{j_*})$ in Chiodo's finite tower for $U$ as the concrete finitely presented testbed (Touchstone `T2`). |
 
 ## Breakthrough Target and Mechanism
 
@@ -55,4 +56,5 @@ Compare these row modules with the ordinary gradients and the relation submodule
 [C837](../claims/Yin_C_A0837_v1.md#systems-on-affiliated-columns) represents the graphs on affiliated columns.
 [C841](../claims/Yin_C_A0841_v1.md#why-the-regular-trace-transfers-the-whole-fox-matrix) gives the diagonal action.
 [C921](../claims/Yin_C_A0921_v1.md#decision-reviewed-linear-fox) gives the one-sided test.
+[L163](../ledger/Yin_L_A0163_v1.md#proposition-unification-and-defect-limits) identifies square-zero graph transport with the coordinate-free upper-triangular defect $\Delta_{\mathcal V}$ and links it to Touchstone `T2`.
 [BJZ24, Conjecture 2 and Theorem 1.1](../literature/pdf/BJZ24--arxiv-v2.pdf#page=1) specify the twisted rank question and the sofic result.

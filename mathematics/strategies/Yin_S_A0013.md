@@ -59,6 +59,7 @@ Three coupled barriers separate the proved reductions from unconditional `A0001`
    [L133](../ledger/Yin_L_A0133_v1.md) shows that the added free generators alone cannot decide it.
    The remaining coefficient question concerns the actual finite tensors on the original subgroup.
    [S84](Yin_S_A0084.md#route) gives the [atomless alternative](../ledger/Yin_L_A0147_v1.md#from-a-single-positive-component-to-the-atomless-alternative) and [S85](Yin_S_A0085.md#route) the [two fixed tests](../claims/Yin_C_A1001_v1.md#the-diagonal-of-a-group-power) for each central Fourier coefficient.
+   By [C1057](../claims/Yin_C_A1057_v1.md#decision-reviewed-boundary-approximation) ([L162](../ledger/Yin_L_A0162_v1.md)), any rank-one boundary $\sum_{s\in S}[\rho_s,T_s]=F$ approximates in trace norm inside the bounded $*$-regular closure of $\overline{F(G)}G$ while preserving the exact equation, every ordinary integer rank, and zero product of the rank-one output factors (Touchstone `T4` in [L163](../ledger/Yin_L_A0163_v1.md#refined-axioms-milestones-and-touchstones), coordinated with [Yin_S_A0099](Yin_S_A0099.md#route)).
    The vanishing still needs a proof, and a projection in a rank closure does not automatically lie in the actual regular ring.
 
 ## Evidence Pointers

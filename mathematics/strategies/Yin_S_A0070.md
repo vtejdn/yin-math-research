@@ -13,8 +13,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Check which derivatives survive conditioning along a lower dimensional set in a smooth manifold. |
+| disposition | paused |
+| priority | Paused (with no subroutes) after L128 completed central disintegration, one-dimensional smooth Taylor-length classification, and local Brown spectral mapping; defer higher-dimensional transverse smooth-hypersurface refinements while A0009 concentrates on `(N1)`–`(N3)` and Touchstones `T1`–`T4` (L163). |
 | parent | [S50](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
@@ -47,6 +47,7 @@ The [polynomial application](../ledger/Yin_L_A0129_v1.md#polynomial-growth-and-t
 In more than one variable, a diffuse measure can live on a smooth hypersurface.
 Determine whether the remaining Taylor lengths on such a component are intrinsic or depend on a choice of transverse coordinate.
 Test variable coefficients before making any claim about simultaneous disintegration over uncountably many germs.
+Reopen this sideline only if a concrete group or operator presentation in Touchstones `T1`–`T4` produces a diffuse central rank measure supported on a smooth hypersurface where transverse Taylor lengths affect discrete rank quantization.
 
 ## Evidence Pointers
 

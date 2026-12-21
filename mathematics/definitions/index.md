@@ -9,6 +9,7 @@ Consumer links identify recorded statement uses, preserved proof versions or com
 
 ### Spectral data, solution spaces and localization
 
+[L163](../ledger/Yin_L_A0163_v1.md#definition-submodular-matrix-functionals) defines coordinate-free submodular and upper-triangularly superadditive functionals on finite rectangular matrices, their conditional increments and upper-triangular defects, and [the scaled tracial logarithmic family](../ledger/Yin_L_A0163_v1.md#definition-scaled-tracial-logarithmic-functionals) uniting positive-scale potentials with tracial Sylvester ranks.
 [C844](../claims/Yin_C_A0844_v1.md#which-germs-occur) specifies the compatible germ of matrix logarithms and its markings.
 The [rational charts](../claims/Yin_C_A0844_v1.md#ranks-and-rational-charts) use the local full-matrix conditions at a rank point.
 [C837](../claims/Yin_C_A0837_v1.md#projecting-a-solution-space) treats orthogonal projections of solutions and their metric volumes, with the [operations on graphs](../claims/Yin_C_A0837_v1.md#the-algebraic-operations) in the affiliated algebra.

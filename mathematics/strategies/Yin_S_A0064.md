@@ -7,23 +7,26 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [A0009](../tasks/Yin_T_A0009_v1.md#flexible-milestones) | Determine when the entire logarithmic order is already visible on the first derivative from kernel to cokernel, and identify its metric and singular law. |
+| [A0009](../tasks/Yin_T_A0009_v1.md#flexible-milestones) | Determine when the entire logarithmic order is already visible on the first derivative from kernel to cokernel, and identify its metric and singular law via the upper-triangular defect $\Delta_{\mathcal V}$ (L163). |
 | [A0004](../tasks/Yin_T_A0004_v2.md#contract) | Test the first derivative for a hypothetical smallest matrix with fractional rank at the canonical trace. Determine what specific additional condition would rule it out. |
+| [A0001](../tasks/Yin_T_A0001_v1.md#contract) | Supply annihilating-row and compressed-derivative constraints on hypothetical minimal fractional witnesses over finitely generated torsion-free $\mathcal S_{\mathrm{fa}}(G)$ groups, feeding diagonal-product tests in Yin_S_A0072. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Use the entire family of annihilating group-ring rows together with the restrictions on the projected translates. The diagonal lower bound alone survives on arbitrary scalar projections. |
-| parent | [S63](Yin_S_A0063.md#route) |
+| priority | Reparented directly under Yin_S_A0050 after completion of Yin_S_A0061 and Yin_S_A0063; use the entire family of annihilating group-ring rows with projected-translate and diagonal-shift restrictions (coordinating child Yin_S_A0072 and Yin_S_A0099 on Touchstone `T4`). |
+| parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
+| predecessor | [S63](Yin_S_A0063.md#route) | Completed positive-time and initial-time free-perturbation singular-value analysis isolating the leading kernel-to-cokernel compression block. |
 | feedback | [S35](Yin_S_A0035.md#route) | The Brownian perturbation has an explicit initial derivative in the analytic parameter. Yin authorized using relevant strategies on a possible substantial advance. The question here is whether the leading order imposes extra restrictions at a canonical trace. |
 | feedback | [S54](Yin_S_A0054.md#route) | Require a comparison with realizations having a faithful fractional tracial rank. Avoid interpreting an identity valid at both kinds of trace as quantization. |
+| feedback | [S99](Yin_S_A0099.md#route) | Couples kernel-to-cokernel upper-triangular defects $\Delta_{\mathcal V}$ (L163 Proposition 2) with C840 comultiplication balance and C1057 rank-preserving boundary approximations. |
 
 ## Breakthrough Target and Mechanism
 

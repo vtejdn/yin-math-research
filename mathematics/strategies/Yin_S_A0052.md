@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | The dyadic test and the obstruction for all finite lists of group elements are settled. The general presentation question is deferred during the classical tests. |
+| priority | Staged in reserve under Yin_S_A0050 for open milestone `(N2)` after C841–C843 settled the $\mathrm{BS}(1,2)$ Fox complexes and all finite group-element rank-one obstructions; regular-closure kernel transport proceeds in Yin_S_A0069, and this route reopens once Yin_S_A0014 isolates the explicit critical benign edge $(G_{j_*},C_{j_*})$ of Chiodo's tower $U$ (Touchstone `T2`). |
 | parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
@@ -63,6 +63,6 @@ No subordinate route is on hold here.
 
 ## Evidence Pointers
 
-- KVV upper-triangular difference-differential tangent isomorphism with \(\Omega^1(\mathcal A)\), \(\mathcal Q_{\mathrm{fin}}(H)\) self-intertwiners, and \(L^0(\mathcal M\bar\otimes\mathcal M^{\mathrm{op}})\) rational-closure derivation preservation: [L110 v6 Propositions 2 and 4(4)](../ledger/Yin_L_A0110_v6.md#proposition-kvv-cotangent-identification).
+- KVV upper-triangular difference-differential tangent isomorphism with \(\Omega^1(\mathcal A)\), \(\mathcal Q_{\mathrm{fin}}(H)\) self-intertwiners, \(L^0(\mathcal M\bar\otimes\mathcal M^{\mathrm{op}})\) rational-closure derivation preservation, and coordinate-free upper-triangular defect unification: [L110 v6 Propositions 2 and 4(4)](../ledger/Yin_L_A0110_v6.md#proposition-kvv-cotangent-identification) and [L163 Proposition 2](../ledger/Yin_L_A0163_v1.md#proposition-unification-and-defect-limits).
 - Affiliated first cohomology dimension \(\beta_1^{(2)}(G)\) versus amalgamated bimodule derivations: [PT11-U001](../audits/literature/PT11/Yin_U001.md#pt11-u001).
 - Finite-rank right-commutator rationality, ordered-amenable rank-closure subprojections, and Schatten-ideal relaxation boundaries: [C131 v4](../claims/Yin_C_A0131_v4.md#decision-prescribed-space), [C830](../claims/Yin_C_A0830_v1.md#decision-reviewed-ordered-approximation), [C831](../claims/Yin_C_A0831_v1.md#decision-partial-review), [C_F0067](../claims/Yin_C_F0067_v1.md#canonical-closed-dual-raw-rationality), [KV12-U001](../audits/literature/KV12/Yin_U001.md#kv12-u001), and [L96](../ledger/Yin_L_A0096_v1.md).

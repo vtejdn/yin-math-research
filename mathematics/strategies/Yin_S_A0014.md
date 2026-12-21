@@ -15,15 +15,16 @@ author: Yin
 | --- | --- |
 | parent | [Graph-of-groups permanence, cyclic amalgamation, and scaling HNN localization](Yin_S_A0002.md#route) |
 | disposition | proposed |
-| priority | Staged under Yin_S_A0002 for Yin_T_A0004_v2 to complement A0009 progression (Yin_S_A0051–Yin_S_A0052): locate the first explicit HNN or amalgam step in Chiodo's finite tower for $U$ (C413) where vertex soficity and finite-dimensional character detection fail, and test edge-expectation support `(H)` (C398) there using L110 v6 Chebyshev vacuum recovery and KVV bimodule derivations. |
+| priority | Staged under Yin_S_A0002 for Yin_T_A0004_v2 as Touchstone `T2` (L163): with scaling-HNN models completed in Yin_S_A0051 (C836–C839 and C844), locate the first explicit HNN or amalgam step $(G_{j_*},C_{j_*})$ in Chiodo's finite tower for $U$ (C413) escaping sofic and locally indicable edge descent, and test condition `(H)` (C398) there via L163 conditional increments $\mathcal V_\beta(C\mid S)$ and Yin_S_A0069 kernel transport. |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
 | feedback | [Yin_S_A0030](Yin_S_A0030.md#route) | C561 Theorem (2) already establishes filtration equality across the outer representation-killing amalgam $U\hookrightarrow V_*=V(U)$, localizing the entire `A0004` graph-permanence gap inside the finite HNN/amalgam tower constructing $U$. |
-| feedback | [Yin_S_A0051](Yin_S_A0051.md#route) | Supplies symmetric Sylvester–KVV stalk localizations and boundary-free Chebyshev GNS ball vacuum recovery $\Pi_\tau^{(k)}(\Lambda)$ (L110 v6 Proposition 3) without finite-dimensional vertex representations. |
-| feedback | [Yin_S_A0052](Yin_S_A0052.md#route) | Supplies KVV upper-triangular cotangent and $L^0(\mathcal M\bar\otimes\mathcal M^{\mathrm{op}})$ rational-closure derivation invariants (L110 v6 Propositions 2 and 4(4)) across HNN conjugacy relations. |
+| feedback | [Yin_S_A0051](Yin_S_A0051.md#route) | Completed symmetric ascending-HNN two-window bounds and reduced graph laws (C836, C838, and C839) together with boundary-free Chebyshev GNS ball vacuum recovery (L110 v6 Proposition 3). |
+| feedback | [Yin_S_A0069](Yin_S_A0069.md#route) | Tests singular-inverse kernel transport and relation-Jacobian factorization across $R_{\mathbb CG}$ (L127) under open milestone `(N2)`. |
+| feedback | [Yin_S_A0052](Yin_S_A0052.md#route) | Supplies KVV upper-triangular cotangent and $\mathcal B(\ell^2(G))/\mathcal F(\ell^2(G))$ Fox–Sylvester comparisons (C841–C843 and L163 Proposition 2) across HNN conjugacy relations. |
 
 ## Breakthrough Target and Mechanism
 
@@ -49,10 +50,10 @@ This substrategy of [Yin_S_A0002](Yin_S_A0002.md#route) targets the specific fin
 1. **Decompose the finite Higman–Chiodo presentation tower of $U$ into explicit `(vertex, edge)` steps.**
    Audit the exact HNN/amalgam layers of `Chi14` Theorem 3.9 (starting from [C413](../claims/Yin_C_A0413_v1.md#recursive-torsion-free-quotients-and-two-fixed-words)), classify which steps admit retractions, separable cores (`C382 v9`), or locally indicable/sofic descent (`C399`, `C454`), and write down the minimal explicit critical step $(G_{j_*},C_{j_*})$ where `(H)` is currently open.
 2. **Decision rule:**
-   Activate this subroute once [Yin_S_A0051](Yin_S_A0051.md#route) and [Yin_S_A0052](Yin_S_A0052.md#route) establish the symmetric HNN/cotangent baseline under `Yin_T_A0009_v1`, using $(G_{j_*},C_{j_*})$ as a concrete finitely presented `A0004` benchmark intermediate between $G_{\mathrm{sc}}$ and black-box $V_*$.
+   Activate this subroute directly upon resuming `A0004`/`A0009` execution (since [Yin_S_A0051](Yin_S_A0051.md#route) is now completed via `C836`–`C839` and `C844`), using $(G_{j_*},C_{j_*})$ as Touchstone `T2` ([L163](../ledger/Yin_L_A0163_v1.md#refined-axioms-milestones-and-touchstones)) intermediate between $G_{\mathrm{sc}}$ and black-box $V_*$ in coordination with [Yin_S_A0069](Yin_S_A0069.md#route).
 
 ## Evidence Pointers
 
 - Universal finitely presented torsion-free group $U$ and representation-trivial reduction $U\hookrightarrow V_*$: [C413](../claims/Yin_C_A0413_v1.md#decision-reviewed-conjugacy-orbit), [C561](../claims/Yin_C_A0561_v1.md#decision-reviewed-linear-representations), and [C590](../claims/Yin_C_A0590_v1.md#statement).
-- Graph-of-rings localization, intersection rings, and edge-filtration summation: [C382 v9](../claims/Yin_C_A0382_v9.md#decision-reviewed-separable-graph-kernel), [C398](../claims/Yin_C_A0398_v1.md#decision-reviewed-graph-localization), [C399](../claims/Yin_C_A0399_v1.md#graphs-of-groups), [C417](../claims/Yin_C_A0417_v1.md#decision-reviewed-rank-filtrations), [C454](../claims/Yin_C_A0454_v1.md#decision-reviewed-sofic-descent), and [C808](../claims/Yin_C_A0808_v1.md#statement).
-- Symmetric Sylvester–KVV stalk localizations, Chebyshev GNS ball vacuum recovery, and rational-closure bimodule derivations: [L110 v6](../ledger/Yin_L_A0110_v6.md#intrinsic-sylvester-kvv-architecture).
+- Graph-of-rings localization, intersection rings, reduced tracial graph laws, and edge-filtration summation: [C382 v9](../claims/Yin_C_A0382_v9.md#decision-reviewed-separable-graph-kernel), [C398](../claims/Yin_C_A0398_v1.md#decision-reviewed-graph-localization), [C399](../claims/Yin_C_A0399_v1.md#graphs-of-groups), [C417](../claims/Yin_C_A0417_v1.md#decision-reviewed-rank-filtrations), [C454](../claims/Yin_C_A0454_v1.md#decision-reviewed-sofic-descent), [C808](../claims/Yin_C_A0808_v1.md#statement), and [C839](../claims/Yin_C_A0839_v1.md#decision-reviewed-reduced-graph-law).
+- Coordinate-free conditional increments $\mathcal V_\beta(C\mid S)$, upper-triangular defects $\Delta_{\mathcal V}$, Chebyshev GNS ball vacuum recovery, and singular-inverse kernel transport: [L110 v6](../ledger/Yin_L_A0110_v6.md#intrinsic-sylvester-kvv-architecture), [L127](../ledger/Yin_L_A0127_v1.md), and [L163](../ledger/Yin_L_A0163_v1.md#definition-submodular-matrix-functionals).

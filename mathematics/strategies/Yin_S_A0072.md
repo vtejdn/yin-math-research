@@ -26,6 +26,7 @@ author: Yin
 | feedback | [S64](Yin_S_A0064.md#route) | [C912](../claims/Yin_C_A0912_v1.md#all-sites-at-once) gives an eventual lower bound on vectors with the same site in every tensor factor. It says little about the growth of the dimension at the first two factors. |
 | feedback | [S69](Yin_S_A0069.md#route) | Vary a stationary random diagonal operator and test the block from kernel to cokernel in the same tracial algebra. |
 | feedback | [S71](Yin_S_A0071.md#route) | Compare a projection onto a tensor product with its compression to the common diagonal. The range of the ordinary compression is the smallest diagonal subgroup subspace containing the input. |
+| feedback | [S99](Yin_S_A0099.md#route) | Combines common-orbit Kneser stabilizer bounds with C1057's exact bounded $*$-regular rank-one boundary factorization $uv=0$ over $\overline{F(G)}$ on Touchstone `T4`. |
 
 ## Breakthrough Target and Mechanism
 
@@ -57,3 +58,4 @@ For several site coordinates, determine whether the finite blocks of the product
 [L124](../ledger/Yin_L_A0124_v1.md#what-remains-missing) distinguishes joint from independent shifts.
 [C923](../claims/Yin_C_A0923_v1.md#the-two-kernel-projections) gives a differential test.
 [C930](../claims/Yin_C_A0930_v1.md#the-integral-error) supplies a covariant operator model.
+[L162](../ledger/Yin_L_A0162_v1.md) and [L163](../ledger/Yin_L_A0163_v1.md#refined-axioms-milestones-and-touchstones) connect diagonal orbit equations to ordinary-rank-preserving bounded $*$-regular commutator boundaries (`C1057`, Touchstone `T4`).

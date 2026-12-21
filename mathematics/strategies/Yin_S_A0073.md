@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Compare finite-scale area excess with its behavior at vanishing scales for arbitrary similarities. |
+| disposition | paused |
+| priority | Paused (with child S74 and grandchild S76 completed and child S75 paused) after L132–L135 settled the two-chart affiliated-similarity criterion, triangular free sharpness, single-scale normality tests, and scale-zero eigenvalue limit classification; reopen only if S72 or S69 reduces an A0004 joint-orbit right inverse (C936) to planar area integrability. |
 | parent | [S50](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
