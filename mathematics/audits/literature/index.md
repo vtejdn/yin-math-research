@@ -617,3 +617,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Che09b unaudited discovery overview](Che09b/readme.md#unaudited-discovery-overview) | Non-Archimedean Laurent series, multiplicative norms and zeros on annuli. |
 | [BEK99/Yin_U001](BEK99/Yin_U001.md#bek99-u001) and [BEK99 unaudited discovery overview](BEK99/readme.md#unaudited-discovery-overview) | Polynomials with restricted coefficients and zeros of high order at one. |
 | [HS26b unaudited discovery overview](HS26b/readme.md#unaudited-discovery-overview) | Limits of gradient descent, operator scaling, moment polytopes and flags for tuples of complex matrices. |
+| [DLSW26/Yin_U001](DLSW26/Yin_U001.md#dlsw26-u001) and [DLSW26 unaudited discovery overview](DLSW26/readme.md#unaudited-discovery-overview) | Exact tensor rank for rational matrix multiplication, shared factors, polynomial multiplication and the exponent bound. |
+| [Bar89 unaudited discovery overview](Bar89/readme.md#unaudited-discovery-overview) | Five-state permutation programs and bounded fan-in Boolean circuits. |

@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Curtail accuracy-only refinements to C762; focus on the fixed-size torsion-free Mahler-measure barrier versus scalar fields (C506, C608(4), and C762) and on two-factor circuit-complexity overhead below $O(n\log^2 n/\log\log n)$ beyond C616, C617, C735, and C764. |
+| priority | The logarithmic loss now exceeds every fixed logarithmic power times the circuit size. Resolve passage to one matrix in the torsion-free case where all group-ring matrix ranks are integral. |
 
 ## Feedback and lineage
 
@@ -31,8 +31,13 @@ author: Yin
 <a id="a-shorter-lift-using-distinct-products"></a>
 ## Breakthrough Target and Mechanism
 
-This main strategy combines rank-deficient factorizations across distinct primes $p$ (or all prime powers $p^a$ via HNN binomial lifts in [C642](../claims/Yin_C_A0642_v1.md#decision-reviewed-all-precisions)) into a single integral matrix to test fixed-size complexity scaling and single-matrix divergence ($\mathcal P_G(A)=-\infty$) for `A0006 v2`.
-Three benchmarks define the current frontier:
+The [split prime construction in C1108](../claims/Yin_C_A1108_v1.md#decision-reviewed-divergence) gives injective matrices on finitely presented torsion-free groups whose negative logarithms divided by their circuit sizes grow faster than every power of the logarithm of those sizes.
+The total logarithm of the pivots remains small because each table uses only its own primes.
+[Finite differences and binary shifts](../claims/Yin_C_A1107_v1.md#decision-reviewed-convolution) pay for the integral quotient.
+[Signed recovery with deterministic colors](../claims/Yin_C_A1110_v1.md#decision-reviewed-recovery) saves a power in the number of translations and in the additions between them.
+This resolves the unrestricted question about one matrix by [C482](../claims/Yin_C_A0482_v1.md#decision-reviewed-fixed-template).
+
+Three earlier estimates delimit the remaining torsion-free problem.
 - **Growing-complexity spectral accuracy (`C761`, `C762`):** On single finitely presented groups satisfying all-power modular stable finiteness $\mathrm{SF}_+^\infty$, positive integral matrices $K\equiv I_t\pmod r$ achieve prescribed Mahler-measure loss $\log\delta\le\mathcal P(K)/t\le\log\delta+O_m(N^{-m})$ ($e^{-N/2}\le\delta\le 1$) at polynomial coefficient cost—already at scalar size $t=1$ when torsion is allowed, and in growing matrix size $t$ on torsion-free groups ([C762](../claims/Yin_C_A0762_v1.md#decision-reviewed-positive-tests), sharpening the three-dimensional line lifts of [C607](../claims/Yin_C_A0607_v1.md#decision-reviewed-three-dimensional-lines) and [C608](../claims/Yin_C_A0608_v1.md#decision-reviewed-short-integral-lifts)).
 - **Reverse fixed-size implication to `A0001` (`C608(4)`):** Any uniform fixed-size lower bound of order $-\|Y\|_{\ell^1}^\alpha$ with fixed $0\le\alpha<1/22$ across two-generator torsion-free groups implies complex strong Atiyah (`A0001`), because failure of `A0001` supplies a half-trace projection compressing growing torsion-free losses to fixed size ([C500](../claims/Yin_C_A0500_v1.md#decision-reviewed-fixed-size-loss)).
 - **Linear-circuit divergence thresholds (`C482`, `C616`, `C735`):** Existence of a single $\mathcal P_G=-\infty$ witness reduces to a linear circuit of complexity $n$ whose negative logarithm exceeds $O(n\log^2 n/\log\log n)$ with torsion allowed ([C616](../claims/Yin_C_A0616_v1.md#decision-reviewed-grouped-translations)) or $O(n\log^2(2+n))$ in the torsion-free class under $\neg\mathsf A$ via first-return shift operators ([C735](../claims/Yin_C_A0735_v1.md#decision-reviewed-first-returns)).
@@ -45,14 +50,22 @@ Three benchmarks define the current frontier:
 ## Central Obstruction and Key Open Points
 
 On torsion-free groups without assuming $\neg\mathsf A$, mod-$2$ augmentation rules out reducing the growing-size matrices of [C480](../claims/Yin_C_A0480_v1.md#decision-reviewed-torsion-free-loss) or [C762](../claims/Yin_C_A0762_v1.md#decision-reviewed-positive-tests) to fixed size by stable integral basis changes ([C506](../claims/Yin_C_A0506_v1.md#decision-reviewed-augmentation-elimination)), four- and eight-cycle girth bounds block bounded-intermediate-width rectangular modular compression ([C564](../claims/Yin_C_A0564_v1.md#decision-reviewed-modular-products)), and common-row multi-modulus sharing is capped at $(1+o(1))\sqrt m$ ([C605](../claims/Yin_C_A0605_v1.md#decision-reviewed-common-row), [C609](../claims/Yin_C_A0609_v1.md#decision-reviewed-weighted-lines), [C610](../claims/Yin_C_A0610_v1.md#decision-reviewed-balanced-composite)).
-For single-matrix divergence, [C617](../claims/Yin_C_A0617_v1.md#decision-reviewed-three-permutations) proves a matching $\Omega(n\log^2 n/\log\log n)$ lower bound on position-preserving three-permutation circuit implementations, Fourier/coset-crossing bounds constrain sparse gates ([C570 v2](../claims/Yin_C_A0570_v2.md#decision-reviewed-active-labels), [C573](../claims/Yin_C_A0573_v1.md#decision-reviewed-fourier-loss), [C584](../claims/Yin_C_A0584_v1.md#the-logarithm-on-finite-sets-of-cosets)), and [C764](../claims/Yin_C_A0764_v1.md#decision-reviewed-cyclic-functions) rules out unbounded denominator $q$ in $TP=q^{-1}(1-b)P$ across bounded translates of fixed cyclic functions with a fixed affiliated right factor $P$.
+The obstruction from [C617](../claims/Yin_C_A0617_v1.md#decision-reviewed-three-permutations) concerns position-preserving implementations with three permutations.
+The signed recovery in C1110 instead mixes independent copies and then reconstructs each output.
+The obstruction for the final passage to one matrix is different.
+[C491](../claims/Yin_C_A0491_v1.md#decision-reviewed-torsion-free-circuit) gives that passage if complex strong Atiyah fails.
+Its exact addressing uses a projection of trace \(1/2\) in a rational division closure.
+Such a projection would itself contradict integrality.
+The [bounded translate obstruction in C764](../claims/Yin_C_A0764_v1.md#decision-reviewed-cyclic-functions) also restricts substitutes using functions of a cyclic generator.
 
 ## Next Discriminating Step and Decision Conditions
 
 1. **Fixed-size torsion-free compression versus sub-polynomial lower bound ([C506](../claims/Yin_C_A0506_v1.md#decision-reviewed-augmentation-elimination), [C608(4)](../claims/Yin_C_A0608_v1.md#consequence-for-fixed-size-on-torsion-free-groups), [C762](../claims/Yin_C_A0762_v1.md#decision-reviewed-positive-tests)).**
    Test whether a size-$1$ or size-$2$ unimodular-augmentation torsion-free matrix can absorb growing-width modular pivots without torsion idempotents, or whether fixed-size torsion-free determinants obey a sub-polynomial bound $-\|Y\|_{\ell^1}^\alpha$ ($\alpha<1/22$, which would settle `A0001`).
-2. **Non-position-preserving two-factor variation beyond `C617` and `C764`.**
-   Test whether varying both factors simultaneously in [C642](../claims/Yin_C_A0642_v1.md#decision-reviewed-all-precisions) across noncommuting cyclic directions lowers circuit gate count below $O(n\log^2 n/\log\log n)$ (`C616`); pause circuit-compression improvements if two-factor variation still incurs linear gate overhead per precision digit.
+2. **The last compression in the case of integral ranks.**
+   Separate the use of exact bit projections to encode the finite circuits from their use to place a sequence of tests in disjoint intervals.
+   A substitute for either use must retain enough positive spectral mass after the loss in scale.
+   For a proposed lower bound under integrality, check it against C1108 after linearization, since a bound linear up to logarithmic factors in the size of sparse matrices already fails on torsion-free groups.
 
 ## Evidence Pointers
 

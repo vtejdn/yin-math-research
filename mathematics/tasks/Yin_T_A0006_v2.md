@@ -48,6 +48,21 @@ Completion of this upgraded Task requires resolving the lower-bound hierarchy wi
 - Or exhibit an explicit discrete group \(G\), an integer \(k\ge 1\), and a matrix \(B\in M_k(\mathbb ZG)\) with \(\mathcal P_G(B)=-\infty\) (\(\det_{\mathcal N(G)}^{(1)}(B)=0\)), which simultaneously refutes both (1) and (2) for that group class, and determine whether such divergence can occur on a torsion-free group.
 Partial resolutions establishing (2) for restricted group classes, sharpening the optimal growth rate of \(F(k,\|B\|_{\ell^1})\) beyond \(\log(\|B\|_{\ell^1}+1)\), or separating fixed-template lower bounds from varying-support \(\|B\|_{\ell^1}\)-bounds count as substantive progress without closing the full contract prematurely.
 
+## Individual divergence on general groups
+
+[C1108](../claims/Yin_C_A1108_v1.md#decision-reviewed-divergence) gives an injective positive integral Gram matrix on a finitely generated group with \(\mathcal P_G=-\infty\).
+This disproves (1) and (2) on the unrestricted class, even with one fixed template.
+The construction first gives finite injective matrices on finitely presented torsion-free groups.
+The negative logarithmic integral grows faster than the size of the signed addition circuit times any fixed power of its logarithm.
+The power saving uses [integer division after convolution](../claims/Yin_C_A1107_v1.md#decision-reviewed-convolution) and [signed incidences](../claims/Yin_C_A1110_v1.md#decision-reviewed-recovery).
+See [R1064](../audits/reviews/Yin_R_A1064_v1.md#finding) and [R1065](../audits/reviews/Yin_R_A1065_v1.md#finding).
+
+For torsion-free groups the passage to one matrix holds if complex strong Atiyah fails.
+Thus individual determinant class throughout that class implies [A0001](Yin_T_A0001_v1.md#contract).
+Individual determinant class on the finitely presented torsion-free universal group implies [A0004](Yin_T_A0004_v2.md#contract).
+Neither implication decides the torsion-free questions when the corresponding integrality assertion holds.
+The Task remains active.
+
 ## Starting results and structural equivalences
 
 1. **Completed `v1` baseline and logarithmic \(\ell^1\)-norm calibration ([C462](../claims/Yin_C_A0462_v1.md#decision-proved), [Ope26a/Yin_U001](../audits/literature/Ope26a/Yin_U001.md#ope26a-u001), [Ope26b/Yin_U001](../audits/literature/Ope26b/Yin_U001.md#ope26b-u001), [R404](../audits/reviews/Yin_R_A0404_v1.md#c462-and-a0006-completion-finding)).**
