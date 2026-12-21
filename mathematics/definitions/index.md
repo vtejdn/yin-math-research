@@ -32,6 +32,7 @@ It gives equivalent [positive form coordinates](../claims/Yin_C_A1072_v1.md#quad
 [C1076](../claims/Yin_C_A1076_v1.md#the-space-seen-through-a-block-of-rows) specifies the projection of a singular system on affiliated columns and its [relative metric](../claims/Yin_C_A1076_v1.md#recovering-the-metric).
 [C1077](../claims/Yin_C_A1077_v1.md#coordinates-on-the-generators) uses the bounded transforms of the generators and distinguishes [matrix models with and without exact relations](../claims/Yin_C_A1077_v1.md#approximation-by-matrices).
 [C1078](../claims/Yin_C_A1078_v1.md#definition) gives the common definition and the [rule for removing a mark](../claims/Yin_C_A1078_v1.md#what-changes-when-the-rows-are-marked).
+[C1106](../claims/Yin_C_A1106_v1.md#optimal-law-and-optimal-projections) gives one spectral family for all weighted rank losses and [an iteration recovering both the law and the projections](../claims/Yin_C_A1106_v1.md#an-iteration-with-bounded-inverses).
 [C1083](../claims/Yin_C_A1083_v1.md#statement) defines the graph with a vertical subspace and [approximation in measure by families continuous at one character](../claims/Yin_C_A1083_v1.md#passing-between-measure-and-strong-convergence).
 [C1086](../claims/Yin_C_A1086_v1.md#a-condition-on-solutions) gives the condition on the generation of kernels by exact solutions and [the dimension lost by an individual system](../claims/Yin_C_A1086_v1.md#an-individual-finite-system).
 

@@ -43,7 +43,9 @@ For nonsplit extensions over sofic towers, the prime-power kernel quotient formu
 
 Test in five and six variables whether division-ring degree bounds on new kernel generators exclude the square-summable relative Betti gaps required by [C430 (3)](../claims/Yin_C_A0430_v1.md#decision-reviewed-graded-rank-tests) on actual twisted actions over group division rings.
 For the unitary case determine whether a linear form can have a higher-degree annihilator, starting with degree two.
-In arbitrary dimension compare all projection cuts of a twisted column with the full distribution of its positive trace adjoint under scaling.
+In arbitrary dimension [C1106](../claims/Yin_C_A1106_v1.md#decision-reviewed-optimal-law) identifies the distribution minimizing every continuous convex trace under scaling.
+It also recovers the optimal projections at every weight in the original algebra, unchanged in tracial ultrapowers.
+Test whether the product of two linear forms can vanish while all these cuts are compatible with the dimensions of their symmetric and alternating partners.
 A bound forcing rank at least the trace of the input projection for every column would exclude linear pairs by the exchange moment test.
 In parallel, test whether higher quotient-relation terms in nonsplit abelian towers can be controlled when the first $\operatorname{Tor}$ quotient in [C432](../claims/Yin_C_A0432_v1.md#decision-reviewed-abelian-towers) is nonzero.
 Continue if five-variable twisted actions over group division rings enforce degree bounds excluding `C430`'s gap pattern or relax `C432`'s Tor condition; pause or narrow the dimension-five branch if an actual group division-ring action realizes the `C430` gap pattern.

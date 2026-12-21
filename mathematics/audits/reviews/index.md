@@ -1040,6 +1040,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1060](Yin_R_A1060_v1.md#finding) | Independent review of the exchange moments, logarithmic variation and alternating chains of linear forms under a unitary action. | [v1](Yin_R_A1060_v1.md) |
 | [Yin_R_A1061](Yin_R_A1061_v1.md#finding) | Independent review of the exterior product cut and the exclusion of two linear factors with zero product for unitary actions in dimension five. | [v1](Yin_R_A1061_v1.md) |
 | [Yin_R_A1062](Yin_R_A1062_v1.md#finding) | Independent review of the transfer from moments to ranks and of nonvanishing through dimension six, including the group application. | [v1](Yin_R_A1062_v1.md) |
+| [Yin_R_A1063](Yin_R_A1063_v1.md#finding) | Independent review of the simultaneous spectral resolution, convex trace minima, original maximizing projections and applications to twists and incidence matrices. | [v1](Yin_R_A1063_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
