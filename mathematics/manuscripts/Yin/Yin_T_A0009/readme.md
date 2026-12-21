@@ -1,0 +1,24 @@
+---
+author: Yin
+---
+
+# Yin_T_A0009: Noncommutative Spectral Theory Manuscripts
+
+Primary Task: [Yin_T_A0009](../../../tasks/Yin_T_A0009_v2.md#contract), continuing from the completed first contract [Yin_T_A0009_v1](../../../tasks/Yin_T_A0009_v1.md#decision-reviewed-spectral-separation).
+This project directory collects manuscripts associated with `Yin_T_A0009`.
+
+## Documents
+
+- **Noncommutative Spaces and Their Spectra** (monograph draft): [TeX entry](monograph/main.tex) and [source and build record](monograph/readme.md) in `monograph/`.
+
+## Writing Choices and Conventions
+
+The monograph draft follows Yin's [author-wide writing policy](../../../../profiles/Yin/writing/readme.md) and [terminology and notation](../../../../profiles/Yin/terminology.md), subject to Yin's explicit instruction for Chapter 1 to state only the definitions of noncommutative space, valuation, and spectrum.
+The TeX entry uses `amsbook` (`11pt,reqno`), `\date{\today}`, omitted byline by default, defining equality `:=`, unboxed displayed equations, and definition environments without bracketed titles.
+No local PDF compilation or bibliography is attached yet; compilation awaits explicit authorization.
+
+## Mathematical Provenance
+
+| Manuscript item (`monograph/`) | Backing local material | Scope and verification |
+| --- | --- | --- |
+| Chapter~\ref{ch:definitions}, Definitions~\ref{def:noncommutative-space}--\ref{def:spectrum} | [Yin_C_A1059_v1](../../../claims/Yin_C_A1059_v1.md#definition-of-the-spectrum-of-finite-systems), reviewed in [Yin_R_A1018_v1](../../../audits/reviews/Yin_R_A1018_v1.md#finding) | Exact-constraint and quadratic-cost backgrounds, valuations via the single finite-system comparison, and the spectrum with pointwise topology and order, presented in the noncommutative space triple $(A,e,\preceq)$ terminology authorized by Yin. |

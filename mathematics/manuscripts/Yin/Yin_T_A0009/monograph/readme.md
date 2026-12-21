@@ -1,0 +1,26 @@
+# Monograph Source: Noncommutative Spaces and Their Spectra
+
+Author: Yin.
+
+## Purpose and Inputs
+
+This directory holds the monograph draft **Noncommutative Spaces and Their Spectra** inside the [Yin_T_A0009 manuscript project](../readme.md).
+The entry file is [main.tex](main.tex), which currently inputs [chapters/chapter-01.tex](chapters/chapter-01.tex).
+At the current stage Chapter 1 contains exclusively the definitions of a noncommutative space, a valuation, and the spectrum, following Yin's explicit instruction.
+No bibliography file, figures, or external inputs are required yet.
+
+## Build
+
+When compilation is requested, compile from this directory with pdfLaTeX:
+
+```powershell
+pdflatex -interaction=nonstopmode -halt-on-error main.tex
+pdflatex -interaction=nonstopmode -halt-on-error main.tex
+```
+
+The document uses `amsbook` (`11pt,reqno`), `fontenc`, `lmodern`, `amsmath`, `amssymb`, `mathtools`, `geometry`, `microtype`, and `hyperref`.
+
+## Verification Status
+
+TeX source syntax, macro definitions, labels, sentence-oriented layout, and writing-rule compliance for [main.tex](main.tex) and [chapters/chapter-01.tex](chapters/chapter-01.tex) were checked on 2026-12-21 UTC.
+Local PDF compilation was not requested in this round and has not been run.

@@ -1,0 +1,27 @@
+\documentclass[11pt,reqno]{amsbook}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}[chapter]
+\numberwithin{equation}{chapter}
+
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Mat}{\operatorname{Mat}}
+\newcommand{\Spec}{\operatorname{Spec}}
+
+\title[Noncommutative Spaces and Their Spectra]{Noncommutative Spaces and Their Spectra}
+\date{\today}
+
+\begin{document}
+\frontmatter
+\maketitle
+
+\mainmatter
+\input{chapters/chapter-01}
+\end{document}
