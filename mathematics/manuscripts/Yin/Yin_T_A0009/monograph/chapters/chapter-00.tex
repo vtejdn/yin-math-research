@@ -7,6 +7,15 @@ A \emph{preorder} on $X$ is a binary relation $\preceq$ on $X$ that is reflexive
 A \emph{partial order} on $X$ is an antisymmetric preorder, that is, a preorder $\preceq$ such that $x\preceq y$ and $y\preceq x$ imply $x=y$ for all $x,y\in X$.
 \end{definition}
 
+\begin{definition}\label{def:matrices-over-ring}
+Let $A$ be a unital associative ring.
+For integers $p,q\ge 0$, let $M_{p,q}(A)$ denote the set of $p\times q$ matrices over $A$, where for $p=0$ or $q=0$, $M_{p,q}(A)$ consists of the unique empty matrix representing the zero map $A^q\rightarrow A^p$, and set
+\[
+ \Mat(A):=\bigsqcup_{p,q\ge 0} M_{p,q}(A).
+\]
+For $M\in M_{p_1,q_1}(A)$ and $N\in M_{p_2,q_2}(A)$, write $M\oplus N:=\bigl(\begin{smallmatrix}M&0\\0&N\end{smallmatrix}\bigr)\in M_{p_1+p_2,q_1+q_2}(A)$ for their direct sum, and let $I_n\in M_{n,n}(A)$ denote the $n\times n$ identity matrix for each integer $n\ge 0$.
+\end{definition}
+
 \begin{definition}\label{def:star-algebra}
 A \emph{unital complex $*$-algebra} is a unital associative algebra $A$ over $\C$ equipped with an \emph{involution} $a\mapsto a^*$, meaning a conjugate-linear map $A\rightarrow A$ satisfying $(a^*)^*=a$ and $(ab)^*=b^*a^*$ for all $a,b\in A$.
 For a matrix $M=(m_{ij})\in M_{p,q}(A)$ over a unital complex $*$-algebra $A$, its \emph{adjoint} is the matrix $M^*\in M_{q,p}(A)$ defined by $(M^*)_{ij}:=m_{ji}^*$.

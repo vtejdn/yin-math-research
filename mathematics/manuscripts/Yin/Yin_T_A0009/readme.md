@@ -15,7 +15,7 @@ This project directory collects manuscripts associated with `Yin_T_A0009`.
 
 The monograph draft follows Yin's [author-wide writing policy](../../../../profiles/Yin/writing/readme.md) and [terminology and notation](../../../../profiles/Yin/terminology.md), subject to Yin's explicit instructions to collect foundational definitions in Chapter 0 and to state only the definitions of noncommutative space, valuation, and spectrum in Chapter 1.
 The designated style models for this monograph are `MSY23` ([MSY23 presentation observations](../../../audits/literature/MSY23/readme.md#presentation-observations)) and Yin's rationality-criteria manuscript for `Yin_T_F0001` ([Yin_T_F0001 manuscript](../Yin_T_F0001/paper/main.tex), *Rationality criteria of affiliated operators*).
-The TeX entry uses `amsbook` (`11pt,reqno`), `\date{\today}`, omitted byline by default, defining equality `:=`, unboxed displayed equations, and definition environments without bracketed titles.
+The TeX entry uses `amsbook` (`11pt,reqno`), `\date{\today}`, author byline for `Sheng Yin` with affiliation and email, defining equality `:=`, unboxed displayed equations, and definition environments without bracketed titles.
 No local PDF compilation or bibliography is attached yet; compilation awaits explicit authorization.
 
 ## Mathematical Provenance

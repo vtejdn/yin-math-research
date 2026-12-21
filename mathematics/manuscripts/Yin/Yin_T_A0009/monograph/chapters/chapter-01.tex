@@ -2,11 +2,6 @@
 \label{ch:definitions}
 
 \begin{definition}\label{def:noncommutative-space}
-Let $A$ be a unital associative ring.
-For integers $p,q\ge 0$, let $M_{p,q}(A)$ denote the set of $p\times q$ matrices over $A$, where for $p=0$ or $q=0$, $M_{p,q}(A)$ consists of the unique empty matrix representing the zero map $A^q\rightarrow A^p$, and set
-\[
- \Mat(A):=\bigsqcup_{p,q\ge 0} M_{p,q}(A).
-\]
 A \emph{noncommutative space} is a triple $(A,e,\preceq)$ consisting of a unital associative ring $A$, a scalar $e\in\{0,1\}\subset A$, and a preorder $\preceq$ defined on pairs of matrices in $\Mat(A)$ having the same number of columns.
 
 Two principal cases are:
@@ -24,7 +19,7 @@ Two principal cases are:
 
 \begin{definition}\label{def:valuation}
 Let $(A,e,\preceq)$ be a noncommutative space.
-For any $S\in M_{p,n}(A)$, let $I_n\in M_{n,n}(A)$ be the $n\times n$ identity matrix and set
+For any $S\in M_{p,n}(A)$, set
 \[
  S_e:=\binom{eI_n}{S}\in M_{n+p,n}(A).
 \]
@@ -35,7 +30,7 @@ For a function $V\colon\Mat(A)\rightarrow\R$ and matrices $S\in M_{p,n}(A)$ and 
 A \emph{valuation} on $(A,e,\preceq)$ is a function $V\colon\Mat(A)\rightarrow\R$ satisfying the following conditions:
 \begin{enumerate}
 \item $V(M)=0$ for every zero matrix $M\in\Mat(A)$, and $V(1)=1$ for the unit $1\in M_{1,1}(A)$;
-\item $V(M\oplus N)=V(M)+V(N)$ for all $M,N\in\Mat(A)$, where $M\oplus N:=\bigl(\begin{smallmatrix}M&0\\0&N\end{smallmatrix}\bigr)$;
+\item $V(M\oplus N)=V(M)+V(N)$ for all $M,N\in\Mat(A)$;
 \item for all integers $n,m\ge 0$, all matrices $S,C\in\Mat(A)$ with $n$ columns, all matrices $T,D\in\Mat(A)$ with $m$ columns, and every matrix $X\in M_{m,n}(A)$,
 \begin{equation}\label{eq:comparison-axiom}
  C\preceq DX \quad\text{and}\quad T_e X\preceq S_e

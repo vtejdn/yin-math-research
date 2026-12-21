@@ -1,6 +1,6 @@
 # Monograph Source: Noncommutative Spaces
 
-Author: Yin.
+Author: Yin (`Sheng Yin`).
 
 ## Purpose and Inputs
 
