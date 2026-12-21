@@ -71,6 +71,11 @@ Thus a left annihilator cannot persist under all those insertions, even in the a
 For an orthogonal action in dimension five, the projective spin representation gives a rank denominator dividing four.
 Thus neither a left nor a right annihilator is possible there, in any degree.
 The remaining five-variable test concerns actions outside the stated tensor constructions, in particular a dense special unitary action.
+For general actions [C1161](../claims/Yin_C_A1161_v1.md#decision-reviewed-graded-torsion) forces a nonintegral analytic rank to leave many elements of high torsion order in the graded cokernel.
+For every fixed \(k\) at least \(k^2\) independent torsion classes survive multiplication by degree \(k\), outside degrees with summable reciprocals.
+For a linear form \(F\) all torsion in degrees at least \(545\) must also be divisible modulo \(F\) by every independent linear form on the left.
+Test this simultaneous divisibility against the required growth by restricting to a pencil of independent forms.
+A uniform bound on torsion height already rules out a nonintegral rank.
 Test whether a nonzero annihilator for the single form would force long common intersections for some such plane.
 Test whether the complement dimensions forced by the opposite factor extend the alternating complex even when the exchange inequality in C1124 is strict.
 In higher degrees compare dimensions of new generators with the lower bound on multiplication from [C1116 (1)](../claims/Yin_C_A1116_v1.md#statement).

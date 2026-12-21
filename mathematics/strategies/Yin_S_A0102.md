@@ -61,6 +61,15 @@ The [curve criterion of C1158](../claims/Yin_C_A1158_v1.md#decision-reviewed-qua
 Test whether twisted fibers admit approximations by polynomial families in fixed tracial algebras with vanishing rank errors uniformly in the angle.
 The construction would need to go beyond the [measurable cocycle case](../claims/Yin_C_A0419_v1.md#families-of-representations).
 
+For a torsion-free hyperbolic base, [C1166](../claims/Yin_C_A1166_v1.md#decision-reviewed-twisted-polynomials) reduces the rank at every central parameter to a choice from a finite list of integer-valued polynomials on a fundamental box.
+The list is uniform in the matrix when rank and exponential decay are bounded as there.
+Any level set of positive measure has integral value.
+The remaining possibilities include a nonconstant polynomial on a ball and a switch between distinct integer values.
+A projection with exponentially decaying entries can follow a local trace polynomial, so the finite support of the input needs a separate use.
+The [shift construction of C1168](../claims/Yin_C_A1168_v1.md#decision-reviewed-hardy-dimensions) gives constancy almost everywhere for a zero-one cocycle under its partition hypothesis.
+This excludes a rank oscillation there even on the complement of the dense open set.
+For the remaining case the natural ordered kernel can fail to be trace class, so interchanging the frame sums needs a separate estimate.
+
 ## Next Discriminating Step and Decision Conditions
 
 At a two-level change with zero on one side, test for a single column in [C1086 (4)](../claims/Yin_C_A1086_v1.md#an-individual-finite-system) at arbitrarily high orders.

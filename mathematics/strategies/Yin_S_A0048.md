@@ -42,6 +42,14 @@ This main strategy (promoted from completed predecessor [Yin_S_A0046](Yin_S_A004
 - **Trivial-character vanishing versus $p$-adic completion (`C761`, `C766`):** Cutting inputs at the trivial central character $\theta=0$ and outputs at varying $\theta$ yields a graded polynomial injection without $D(H)$ and equates zero in the mod-$p$ matrix-inversion completion $\mathcal E_p$ with vanishing to all orders in measure near $\theta=0$ under quotient $\mathrm{EF}_p(Q)$ and localization-kernel idempotence ([C766](../claims/Yin_C_A0766_v1.md#decision-reviewed-central-coefficients)).
 - **Quantitative unitary trace stability (`C760`):** Across the Property-(T) omitted-word systems where every marked word dies in all sofic quotients, unmarked relator error $\eta$ and normalized Hilbert--Schmidt distance $h$ bound marked trace variation by $C_q(\eta+h^2)$ ([C760](../claims/Yin_C_A0760_v1.md#decision-reviewed-unitary-comparison)).
 
+For the ordinary complex calculation over the central quotients of [C756](../claims/Yin_C_A0756_v1.md#decision-reviewed-cyclic-separation), [C1166](../claims/Yin_C_A1166_v1.md#decision-reviewed-twisted-polynomials) leaves finitely many affine alternatives with integer slopes and intercepts at a fixed rank bound.
+The central average at order \(l\) gives a denominator dividing \(l^2\).
+A nonintegral individual rank at any such character already violates [A0005](../tasks/Yin_T_A0005_v1.md#contract) by multiplying the matrix by that central character projection.
+Test for this loss of integrality within individual characters before taking the average.
+For the infinite center, [C1168](../claims/Yin_C_A1168_v1.md#decision-reviewed-hardy-dimensions) keeps the degrees of the translations bounded after taking the closed range on the circle.
+Its ordered projection argument requires a section cocycle with values in \(\{0,1\}\).
+The bounded integral section of C756 alone gives no such normalization.
+
 For a finite central \(p\)-subgroup, [C1089](../claims/Yin_C_A1089_v1.md#decision-reviewed-central-modular) tests a modular factorization at each character with the full multiplicity in its reduced cyclotomic polynomial.
 It gives a single integral pivot congruent to the identity modulo \(p\), with simultaneous lower bounds on the kernel dimensions at those characters.
 [C1090](../claims/Yin_C_A1090_v1.md#decision-reviewed-prescribed-kernels) and [C1091](../claims/Yin_C_A1091_v1.md#decision-reviewed-line-precision) cover every nontrivial finite order of the central generator of the original examples at the construction prime, including order two in characteristic two.

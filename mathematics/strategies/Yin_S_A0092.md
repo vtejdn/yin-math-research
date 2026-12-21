@@ -50,6 +50,11 @@ A comparison for pairs of indices cannot be replaced without proof by comparing 
 
 [L156](../ledger/Yin_L_A0156_v1.md) records the maximality criterion, both mixed free product tests, the restricted spatial comparison and a fixed group for integral recovery.
 The extra factor in the convergence theorem can be removed if the rank field of the limit is algebraic.
+[C1164](../claims/Yin_C_A1164_v1.md#decision-reviewed-generic-ranks) gives a different conclusion when the approximants share a rank denominator.
+One sequence of substitutions, converging pointwise to the identity and fixing algebraic numbers, transfers every complex test eventually.
+The proof uses integral tests after adjoining two free generators, or on the original groups in the ICC case.
+It gives the prescribed denominator at a generic marked limit, including torsion-free Tarski monsters with direct finiteness failing at every positive characteristic.
+Convergence for all fixed transcendental coefficients still requires a separate argument.
 The arithmetic alternative of [S24](Yin_S_A0024.md#route) and the need for the degree multiplier in numerical recovery remain open.
 
 ## Evidence Pointers

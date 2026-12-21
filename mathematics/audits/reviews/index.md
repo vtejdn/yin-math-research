@@ -1090,6 +1090,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1110](Yin_R_A1110_v1.md#finding) | Geometric comparison and local integrability of singular value quantiles. | [v1](Yin_R_A1110_v1.md) |
 | [Yin_R_A1111](Yin_R_A1111_v1.md#finding) | Ranks from projective representations and linear factors for orthogonal actions in dimension five. | [v1](Yin_R_A1111_v1.md) |
 | [Yin_R_A1112](Yin_R_A1112_v1.md#finding) | A modular kernel invariant under endomorphisms which fails a repeated-label test. | [v1](Yin_R_A1112_v1.md) |
+| [Yin_R_A1113](Yin_R_A1113_v1.md#finding) | Necessary growth of graded torsion in five variables and simultaneous divisibility for a linear form. | [v1](Yin_R_A1113_v1.md) |
+| [Yin_R_A1114](Yin_R_A1114_v1.md#finding) | Uniform projection tests on hyperbolic graphs, the vertex metric and ordinary assembly. | [v1](Yin_R_A1114_v1.md) |
+| [Yin_R_A1115](Yin_R_A1115_v1.md#finding) | Generic marked limits, moving complex scalars, graph systems and Tarski monsters | [v1](Yin_R_A1115_v1.md) |
+| [Yin_R_A1116](Yin_R_A1116_v1.md#finding) | Uniform graph ranks, small twists and real assembly in low dimensions | [v1](Yin_R_A1116_v1.md) |
+| [Yin_R_A1117](Yin_R_A1117_v1.md#finding) | Integer-valued trace polynomials, simultaneous alternatives for twisted ranks and cyclic central quotients | [v1](Yin_R_A1117_v1.md) |
+| [Yin_R_A1118](Yin_R_A1118_v1.md#finding) | Finite portions of square complexes, cubical lifts, finite products and sharp rank denominators | [v1](Yin_R_A1118_v1.md) |
+| [Yin_R_A1119](Yin_R_A1119_v1.md#finding) | Hardy multipliers, ordered projections, a dimension comparison and failure of a uniform approximation test | [v1](Yin_R_A1119_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

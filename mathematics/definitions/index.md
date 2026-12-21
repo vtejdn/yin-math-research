@@ -75,6 +75,16 @@ Its [distribution of orders](../claims/Yin_C_A1151_v1.md#the-distribution-for-an
 [C1158](../claims/Yin_C_A1158_v1.md#trace-levels-determined-by-ranks-on-curves) defines the closed set of trace levels from Toeplitz ranks along polynomial curves.
 [C1159](../claims/Yin_C_A1159_v1.md#statement) uses the sphere rank for representations obtained from projective conjugation actions.
 [C1160](../claims/Yin_C_A1160_v1.md#statement) describes a first modular kernel by even sums on affine lines.
+[C1161](../claims/Yin_C_A1161_v1.md#statement) defines the height of torsion and the dimensions of its successive quotients in a twisted graded module.
+For a hyperbolic ambient group see the [exponential coefficient class](../audits/literature/BMM26/Yin_U001.md#bmm26-exponential-coefficients) and [extended division closure](../audits/literature/BMM26/Yin_U001.md#bmm26-extended-division-closure) of BMM26.
+[C1162](../claims/Yin_C_A1162_v1.md#statement) defines twisted ranks and decay in the orbit length of a hyperbolic graph action.
+[C1163](../claims/Yin_C_A1163_v1.md#statement) specifies the invariant metric estimates and the orbit form of rapid decay.
+[C1164](../claims/Yin_C_A1164_v1.md#marked-limits) distinguishes a common rank denominator at a marked limit from eventual equality with moving complex coefficients.
+[C1165](../claims/Yin_C_A1165_v1.md#statement) describes the multiplier distance and the restrictions on cell stabilizers for real assembly.
+[C1166](../claims/Yin_C_A1166_v1.md#statement) bounds the degrees of the trace polynomials of central twists by the cup powers of their integral cocycles.
+[C1167](../claims/Yin_C_A1167_v1.md#statement) specifies the condition on planes in a union of cube orbits and local embeddability into finite groups.
+The [group of lifts](../claims/Yin_C_A1167_v1.md#passing-to-a-group-of-lifts) compares finite sets of relations, with [specialness](../claims/Yin_C_A1167_v1.md#special-cube-complexes-and-finite-groups) as in [HW12, Definitions 2.3–2.4](../literature/pdf/HW12.pdf#page=6).
+[C1168](../claims/Yin_C_A1168_v1.md#regular-dimension-and-hardy-spaces) defines the dimension of a twisted representation in the regular representation, the Hardy multipliers and the [kernel test for dimension comparison](../claims/Yin_C_A1168_v1.md#a-kernel-test).
 [C1083](../claims/Yin_C_A1083_v1.md#statement) defines the graph with a vertical subspace and [approximation in measure by families continuous at one character](../claims/Yin_C_A1083_v1.md#passing-between-measure-and-strong-convergence).
 [C1086](../claims/Yin_C_A1086_v1.md#a-condition-on-solutions) gives the condition on the generation of kernels by exact solutions and [the dimension lost by an individual system](../claims/Yin_C_A1086_v1.md#an-individual-finite-system).
 

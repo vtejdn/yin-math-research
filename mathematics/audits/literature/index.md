@@ -640,3 +640,20 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Mus12 unaudited discovery overview](Mus12/readme.md#unaudited-discovery-overview) | Log canonical thresholds and local integrability on a complex resolution. |
 | [BR00 unaudited discovery overview](BR00/readme.md#unaudited-discovery-overview) | Five Clifford generators in the four-dimensional spin representation. |
 | [CKdR99 unaudited discovery overview](CKdR99/readme.md#unaudited-discovery-overview) | Minimum size of even intersections with flats of finite affine and projective spaces in characteristic two. |
+| [BMM26/Yin_U001](BMM26/Yin_U001.md#bmm26-u001) and [BMM26 unaudited discovery overview](BMM26/readme.md#unaudited-discovery-overview) | Exponential row decay, kernel localization and reduced group algebra projections. |
+| [CO19 unaudited discovery overview](CO19/readme.md#unaudited-discovery-overview) | Uniformly proper actions on hyperbolic spaces of bounded geometry and free vertex actions. |
+| [MY02 unaudited discovery overview](MY02/readme.md#unaudited-discovery-overview) | Strong bolicity, a hyperbolic metric construction and the Baum–Connes isomorphism. |
+| [MMS04/Yin_U001](MMS04/Yin_U001.md#mms04-u001) and [MMS04 unaudited discovery overview](MMS04/readme.md#unaudited-discovery-overview) | Homological bicombings and boundary geometry on hyperbolic graphs. |
+| [Min05 unaudited discovery overview](Min05/readme.md#unaudited-discovery-overview) | An invariant metric and estimates on pairs of geodesics in hyperbolic graphs. |
+| [CY19 unaudited discovery overview](CY19/readme.md#unaudited-discovery-overview) | Smooth deformation by two-cocycles, evaluation on K-theory and cyclic pairings. |
+| [Mat06 unaudited discovery overview](Mat06/readme.md#unaudited-discovery-overview) | Twists by real two-cocycles and ranges of the trace on K-theory. |
+| [MOW21 unaudited discovery overview](MOW21/readme.md#unaudited-discovery-overview) | Generic common quotients, quasi-isometry classes and torsion-free Tarski monsters. |
+| [KV23 unaudited discovery overview](KV23/readme.md#unaudited-discovery-overview) | Branched covers of square complexes and uniformly proper hyperbolic actions. |
+| [Laf02 unaudited discovery overview](Laf02/readme.md#unaudited-discovery-overview) | The Baum–Connes map for actions on strongly bolic spaces with rapid decay. |
+| [Sch04 unaudited discovery overview](Sch04/readme.md#unaudited-discovery-overview) | Passage between real and complex assembly. |
+| [Hug21 unaudited discovery overview](Hug21/readme.md#unaudited-discovery-overview) | Equivariant homology, real K-groups of finite stabilizers and the grading convention. |
+| [Ago13 unaudited discovery overview](Ago13/readme.md#unaudited-discovery-overview) | Virtual specialness and linearity for cubulated hyperbolic groups. |
+| [Sch14a unaudited discovery overview](Sch14a/readme.md#unaudited-discovery-overview) | Integral matrix ranks for virtually cocompact special groups. |
+| [BOT13 unaudited discovery overview](BOT13/readme.md#unaudited-discovery-overview) | Uniform perturbations of the regular representation of a free group. |
+| [BH99 unaudited discovery overview](BH99/readme.md#unaudited-discovery-overview) | CAT(0) complexes, group actions and the flat plane theorem. |
+| [HW12 unaudited discovery overview](HW12/readme.md#unaudited-discovery-overview) | Artin cube complexes, specialness and combinatorial local isometries. |
