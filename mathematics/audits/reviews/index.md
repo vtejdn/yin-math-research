@@ -1024,6 +1024,16 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1044](Yin_R_A1044_v1.md#finding) | Graph and kernel limits from approximate generation of exact solutions | [v1](Yin_R_A1044_v1.md) |
 | [Yin_R_A1045](Yin_R_A1045_v1.md#finding) | Finite replacement on a normal subgroup in compact unitary models | [v1](Yin_R_A1045_v1.md) |
 | [Yin_R_A1046](Yin_R_A1046_v1.md#finding) | Central character bounds on modular factorizations and rationally invertible negative examples | [v1](Yin_R_A1046_v1.md) |
+| [Yin_R_A1047](Yin_R_A1047_v1.md#finding) | Prescribed kernels and uniform resolvent estimates under integral congruences | [v1](Yin_R_A1047_v1.md) |
+| [Yin_R_A1048](Yin_R_A1048_v1.md#finding) | A central difference at arbitrary integral precision and the sign character | [v1](Yin_R_A1048_v1.md) |
+| [Yin_R_A1049](Yin_R_A1049_v1.md#finding) | Finite products of solutions, least support and spectral bounds | [v1](Yin_R_A1049_v1.md) |
+| [Yin_R_A1050](Yin_R_A1050_v1.md#finding) | A single positive integral matrix and small singular values on the universal torsion-free group | [v1](Yin_R_A1050_v1.md) |
+| [Yin_R_A1051](Yin_R_A1051_v1.md#finding) | Central specializations and completions over valued fields | [v1](Yin_R_A1051_v1.md) |
+| [Yin_R_A1052](Yin_R_A1052_v1.md#finding) | Conditional uniform spectral bounds on marked limits and simultaneous recovery | [v1](Yin_R_A1052_v1.md) |
+| [Yin_R_A1053](Yin_R_A1053_v1.md#finding) | The threshold for positive moments, scalar closures and simultaneous congruences | [v1](Yin_R_A1053_v1.md) |
+| [Yin_R_A1054](Yin_R_A1054_v1.md#finding) | Rational evaluation from one identity congruence and the triangular rank test | [v1](Yin_R_A1054_v1.md) |
+| [Yin_R_A1055](Yin_R_A1055_v1.md#finding) | Cyclic covers, finite compressions and the half-rank sign condition | [v1](Yin_R_A1055_v1.md) |
+| [Yin_R_A1056](Yin_R_A1056_v1.md#finding) | Spectral estimates over programs and extension of the rank field | [v1](Yin_R_A1056_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

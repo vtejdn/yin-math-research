@@ -614,3 +614,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [DT19/Yin_U001](DT19/Yin_U001.md#dt19-u001) and [DT19 unaudited discovery overview](DT19/readme.md#unaudited-discovery-overview) | Projective singular values, rotations and a check of the diagonal example in Remark 5.3. |
 | [ST14 unaudited discovery overview](ST14/readme.md#unaudited-discovery-overview) | Conjugacy lengths and normal subgroups of ultraproducts of compact simple groups. |
 | [Eti22/Yin_U001](Eti22/Yin_U001.md#eti22-u001) and [Eti22 unaudited discovery overview](Eti22/readme.md#unaudited-discovery-overview) | Compact matrix groups, simple factors, automorphisms, central covers and their finite types. |
+| [Che09b unaudited discovery overview](Che09b/readme.md#unaudited-discovery-overview) | Non-Archimedean Laurent series, multiplicative norms and zeros on annuli. |
+| [BEK99 unaudited discovery overview](BEK99/readme.md#unaudited-discovery-overview) | Polynomials with restricted coefficients and zeros of high order at one. |

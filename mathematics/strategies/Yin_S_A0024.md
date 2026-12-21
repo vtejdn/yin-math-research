@@ -38,6 +38,17 @@ At a finite denominator over an algebraically closed conjugation-stable subfield
 [S67](Yin_S_A0067.md#route) compares the [growth of the denominators](../claims/Yin_C_A0905_v1.md#decision-reviewed-power-growth) on powers of a fixed group over every coefficient field.
 [C726](../claims/Yin_C_A0726_v1.md#decision-reviewed-tracial-limits) with the path bound of [C736](../claims/Yin_C_A0736_v1.md#decision-reviewed-path-bound) proves complex polynomial rank convergence along joint moment limits under the indicated linear bound on the logarithm of degree-one integral pencils.
 
+[C1093](../claims/Yin_C_A1093_v1.md#decision-reviewed-universal-tails) bounds the positive small singular values of a rational regular expression by those of one integral system, with the original scale.
+If complex integrality fails on the finitely presented torsion-free class, then determinant class on that class is equivalent to finiteness of the negative logarithmic integral for one specified Gram matrix on the universal group \(U\).
+Under that failure and determinant class, [C1095](../claims/Yin_C_A1095_v1.md#decision-reviewed-marked-control) bounds the negative logarithmic integral by \(O(n\log^2(2n)(1+\log\log(3n))^4)\) on each of the following marked families for signed translation circuits of size \(n\), counting the inputs.
+The families are marked closures of tuples in powers of uniformly word-problem decidable torsion-free groups, with a constant allowed to depend on the sequence.
+It also gives continuity of complex ranks and convergence of solution projections there.
+
+[C1099](../claims/Yin_C_A1099_v1.md#decision-reviewed-program-weights) obtains a summable bound weighted by the length of a program for the matrix and presentation under the same two hypotheses, without a word algorithm.
+For every subgroup of \(U\), the algebraic closure of [the rank field](../claims/Yin_C_A1025_v1.md#one-group-and-one-auxiliary-group) is then linearly disjoint over \(\overline{\mathbb Q}\) from the algebraically closed field \(K\) of [the list construction](../claims/Yin_C_A1099_v1.md#scalar-fields-and-ranks), which includes all computable complex numbers.
+Determinant class on \(U\) alone suffices for equivalence of integrality over \(K\) and over \(\overline{\mathbb Q}\) on each such subgroup.
+A finite neighborhood of the presentation marking of \(U\) contains no group with decidable word problem, so the passage to limits in C1095 cannot by itself cover \(U\).
+
 ## Central Obstruction and Key Open Points
 
 Uniform logarithmic bounds $-C_G k\log(2+\|A\|_{\ell^1})$ fail polynomially in $\|A\|_{\ell^1}$ ([C478](../claims/Yin_C_A0478_v1.md#decision-reviewed-scalar-loss), [C480](../claims/Yin_C_A0480_v1.md#decision-reviewed-torsion-free-loss), [C762](../claims/Yin_C_A0762_v1.md#decision-reviewed-positive-tests)), and unrestricted-coefficient linear pencils violate $\mathcal P\ge -Ck$ at superlinear rate $-K^{1+10^{-11}}$ on every finite generating set of Chiodo's universal group $U$ ([C787](../claims/Yin_C_A0787_v1.md#decision-reviewed-superlinear-loss)).

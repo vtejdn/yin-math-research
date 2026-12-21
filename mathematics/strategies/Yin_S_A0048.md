@@ -44,8 +44,13 @@ This main strategy (promoted from completed predecessor [Yin_S_A0046](Yin_S_A004
 
 For a finite central \(p\)-subgroup, [C1089](../claims/Yin_C_A1089_v1.md#decision-reviewed-central-modular) tests a modular factorization at each character with the full multiplicity in its reduced cyclotomic polynomial.
 It gives a single integral pivot congruent to the identity modulo \(p\), with simultaneous lower bounds on the kernel dimensions at those characters.
-Thus \(H_{p^b}\) of C756 fails the inverse test whenever \(p^b>2\), although all powers pass stable finiteness in that characteristic.
-A separate higher congruence gives a rationally invertible negative example on each such group.
+[C1090](../claims/Yin_C_A1090_v1.md#decision-reviewed-prescribed-kernels) and [C1091](../claims/Yin_C_A1091_v1.md#decision-reviewed-line-precision) cover every nontrivial finite order of the central generator of the original examples at the construction prime, including order two in characteristic two.
+The grid for that prime works modulo four.
+The inverse requirement fails and there is a rationally invertible integral matrix with negative logarithm.
+With smaller grids C1091 works at arbitrary precision and produces a single finitely presented group \(P\) for every modulus.
+For that construction even one prime with the inverse requirement forces the image of the center generator to have order one or infinity.
+[C1094](../claims/Yin_C_A1094_v1.md#decision-reviewed-valued-specializations) distinguishes the rationalized completion of the restricted product \(L_0\), stably finite on all powers, from its completed specializations at unit values \(\lambda\ne1\) of the common center.
+Even faithful such specializations into complete valued algebras lose all exact points after taking the norm closure of the localization at \(1-z\).
 
 ## Central Obstruction and Key Open Points
 
@@ -58,7 +63,7 @@ A separate higher congruence gives a rationally invertible negative example on e
 1. **Test $\mathrm{EF}_p$ and algebraic tensor filling on the un-enlarged `C755`/`C765` bases (`A0008 v2` Branch 2).**
    Test the algebraic tensor-filling comparison [C766 (17)](../claims/Yin_C_A0766_v1.md#the-coefficient-of-the-central-difference-from-a-filling) and all-order vanishing-in-measure exclusion at $\theta=0$: proving $\mathrm{EF}^\infty$ on any of these $\mathcal P<0$ groups refutes $\mathrm{EF}^\infty\Longrightarrow D^\infty$, whereas exhibiting a nonzero $\ker\mathrm{ev}_p$ witness advances $\mathrm{EF}^\infty\Longrightarrow D^\infty$ with [Yin_S_A0040](Yin_S_A0040.md#route).
    The finite quotients of unbounded \(p\)-power order cannot supply a sequence of positive evaluation tests for the infinite center.
-   Distinguish the sign character at order two in characteristic two, where the difference from one vanishes in the reduced cyclotomic ring.
+   Test whether an exact point survives on the algebraic localization at \(1-z\) before the norm closure in C1094, or whether the finite modular factorizations already obstruct every such point.
 2. **Hyperlinear image versus all-dimension unitary collapse (`A0007 v4`).**
    Test finite-quotient maps detecting the adjacent-copy power missed by `C767 v2` or unbounded-dimension unitary approximations keeping $z$ nontrivial (refuting `hyperlinear => D(G)`), against an all-dimension normalized Hilbert--Schmidt collapse bound extending `C760` and `C765`.
 3. **Split omitted-word quotient pairs (`A0008 v2` Branch 1) and pre-shear logarithm scaling (`A0006 v2`).**
