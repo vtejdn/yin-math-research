@@ -1000,6 +1000,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1020](Yin_R_A1020_v1.md#finding) | Independent review of the scale invariant part, affiliated realization, recovery and examples in C1062. | [v1](Yin_R_A1020_v1.md) |
 | [Yin_R_A1021](Yin_R_A1021_v1.md#finding) | Independent review of the two incomplete coefficient algebras and the scalar oscillation formula in C1063 and C1065. | [v1](Yin_R_A1021_v1.md) |
 | [Yin_R_A1022](Yin_R_A1022_v1.md#finding) | Independent review of universal extension, topology, auxiliary variables and congruence in C1064. | [v1](Yin_R_A1022_v1.md) |
+| [Yin_R_A1023](Yin_R_A1023_v1.md#finding) | Independent review of representation on arbitrary algebras, matrix levels, topology and singular inverses in C1066. | [v1](Yin_R_A1023_v1.md) |
+| [Yin_R_A1024](Yin_R_A1024_v1.md#finding) | Independent review of degree tests, extension and approximation in C1067. | [v1](Yin_R_A1024_v1.md) |
+| [Yin_R_A1025](Yin_R_A1025_v1.md#finding) | Independent review of the interval of possible extensions in C1069. | [v1](Yin_R_A1025_v1.md) |
+| [Yin_R_A1026](Yin_R_A1026_v1.md#finding) | Independent review of marked substitution and splitting, states and the potential test in C1068. | [v1](Yin_R_A1026_v1.md) |
+| [Yin_R_A1027](Yin_R_A1027_v1.md#finding) | Independent review of the positive functional, integer growth term and scalar localization obstruction in C1070. | [v1](Yin_R_A1027_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
