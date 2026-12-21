@@ -60,6 +60,12 @@ A failure of faithfulness at the first digit can still disappear on normalizing 
 [C1148](../claims/Yin_C_A1148_v1.md#decision-reviewed-scalar-realization) realizes every such simultaneous limit with a bounded extension degree at each prescribed accuracy, uniformly over marked groups satisfying the determinant bound.
 The orders before truncation matter, and at a fixed prime one may have to clear a common denominator.
 
+[C1154](../claims/Yin_C_A1154_v1.md#decision-reviewed-greatest-valued-extensions) identifies the comparison rank at a given precision as the greatest extension of the constant rank.
+[C1151](../claims/Yin_C_A1151_v1.md#decision-reviewed-abstract-orders) determines the extension by one scalar multiplier on all residue coefficient matrices.
+[C1152](../claims/Yin_C_A1152_v1.md#decision-reviewed-moving-exact-points) specifies when changes of the constant rank allow uniform control over varying parameters.
+For marked groups with the determinant bound and one common rank lattice, [C1153](../claims/Yin_C_A1153_v1.md#decision-reviewed-finite-parameters) reduces the whole distribution for each fixed word matrix to a finite list of integer polynomial orders and word relations.
+This controls the limit at increasing primes and leaves the small fixed primes open.
+
 ## Central Obstruction and Key Open Points
 
 Three concrete gaps separate single-copy $D(G)$ from universal $D^\infty(G)$, $\mathrm{EF}_p(G)$, and $\mathrm{SF}_+(G)$:

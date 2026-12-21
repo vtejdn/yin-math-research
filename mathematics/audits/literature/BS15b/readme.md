@@ -15,3 +15,4 @@ It is a cyclic module generated in degree zero.
 Dehomogenizing at the first coordinate identifies the degree \(l\) quotient with the evaluations of polynomials through degree \(l\) on the original points.
 With \(n=s\) and \(j=m-1\) in the theorem this gives [C972, (6)](../../../claims/Yin_C_A0972_v1.md#ordering-a-finite-space-of-scalar-polynomials).
 This identifies the established estimate, which is proved independently there by counting a finite set of exponents.
+The [later check of the printed deletion map](Yin_U001.md#the-two-sets-of-pairs) records a defect in the first proof in this version and gives the marked monomial count.

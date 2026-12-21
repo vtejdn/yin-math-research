@@ -62,6 +62,13 @@ It gives equivalent [positive form coordinates](../claims/Yin_C_A1072_v1.md#quad
 [C1146](../claims/Yin_C_A1146_v1.md#a-single-logarithmic-scale) uses a logarithmic change of singular values and an integral of the quadratic observation.
 [C1147](../claims/Yin_C_A1147_v1.md#independent-centers) specifies a free product with additional commutations of the centers.
 [C1148](../claims/Yin_C_A1148_v1.md#the-compact-set-of-observations) compares sets of observations at varying scalar parameters.
+[C1149](../claims/Yin_C_A1149_v1.md#a-bound-in-transcendence-degree-one) uses the first moment of the orders of a square matrix.
+[C1150](../claims/Yin_C_A1150_v1.md#two-bounds-from-one-matrix) counts rank increments of output rows in a weighted order.
+[C1151](../claims/Yin_C_A1151_v1.md#a-single-multiplier) prescribes the rank at half the height on all constant matrices multiplied by a scalar of that order.
+Its [distribution of orders](../claims/Yin_C_A1151_v1.md#the-distribution-for-any-exact-point) applies to any normalized Sylvester rank over algebraically closed constants.
+[C1152](../claims/Yin_C_A1152_v1.md#statement) describes uniform convergence on matrices from finite coefficient spaces.
+[C1153](../claims/Yin_C_A1153_v1.md#complex-coefficients) specifies finite tests of scalar orders for the whole measure.
+[C1154](../claims/Yin_C_A1154_v1.md#statement) identifies the greatest rank over a real valuation ring and gives the effective height of a truncation.
 [C1083](../claims/Yin_C_A1083_v1.md#statement) defines the graph with a vertical subspace and [approximation in measure by families continuous at one character](../claims/Yin_C_A1083_v1.md#passing-between-measure-and-strong-convergence).
 [C1086](../claims/Yin_C_A1086_v1.md#a-condition-on-solutions) gives the condition on the generation of kernels by exact solutions and [the dimension lost by an individual system](../claims/Yin_C_A1086_v1.md#an-individual-finite-system).
 

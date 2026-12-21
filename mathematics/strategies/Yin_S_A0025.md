@@ -61,6 +61,14 @@ Its exact addressing uses a projection of trace \(1/2\) in a rational division c
 Such a projection would itself contradict integrality.
 The [bounded translate obstruction in C764](../claims/Yin_C_A0764_v1.md#decision-reviewed-cyclic-functions) also restricts substitutes using functions of a cyclic generator.
 
+[C1149](../claims/Yin_C_A1149_v1.md#decision-reviewed-interval-orders) separates two possible uses of parameter variation.
+On a curve the first moment of the orders of a full square matrix is finite.
+For a two-parameter lamplighter matrix this moment can be infinite even on a convergent arc.
+It can also stay finite on the group while its values on a nested tower of finite quotients have every cluster value from the limit group's moment to infinity.
+The example uses torsion and complex specializations.
+A rank lattice already forces the moment of a full matrix to be finite by [C1150](../claims/Yin_C_A1150_v1.md#decision-reviewed-finite-orders).
+The logarithmic integral of a single integral matrix still depends on mass below every fixed quantile.
+
 ## Next Discriminating Step and Decision Conditions
 
 1. **Fixed-size torsion-free compression versus sub-polynomial lower bound ([C506](../claims/Yin_C_A0506_v1.md#decision-reviewed-augmentation-elimination), [C608(4)](../claims/Yin_C_A0608_v1.md#consequence-for-fixed-size-on-torsion-free-groups), [C762](../claims/Yin_C_A0762_v1.md#decision-reviewed-positive-tests)).**

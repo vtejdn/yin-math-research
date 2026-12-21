@@ -1078,6 +1078,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1098](Yin_R_A1098_v1.md#finding) | Recovery of logarithmic singular value orders and the threshold law for a pencil. | [v1](Yin_R_A1098_v1.md) |
 | [Yin_R_A1099](Yin_R_A1099_v1.md#finding) | Scalar realizations and uniform comparison between complex parameters and chain rings. | [v1](Yin_R_A1099_v1.md) |
 | [Yin_R_A1100](Yin_R_A1100_v1.md#finding) | Commuting the centers in a free product and the tests on shared coordinates. | [v1](Yin_R_A1100_v1.md) |
+| [Yin_R_A1101](Yin_R_A1101_v1.md#finding) | Finite coefficient estimates and the characterization of bounded nilpotence by orders. | [v1](Yin_R_A1101_v1.md) |
+| [Yin_R_A1102](Yin_R_A1102_v1.md#finding) | First moments in transcendence degree one and the two-parameter lamplighter tower. | [v1](Yin_R_A1102_v1.md) |
+| [Yin_R_A1103](Yin_R_A1103_v1.md#finding) | Orders and the single multiplier test for abstract Sylvester ranks. | [v1](Yin_R_A1103_v1.md) |
+| [Yin_R_A1104](Yin_R_A1104_v1.md#finding) | Finite tests for complex and integer scalar orders, including uniformity for marked groups. | [v1](Yin_R_A1104_v1.md) |
+| [Yin_R_A1105](Yin_R_A1105_v1.md#finding) | Continuity of order measures and uniformity on finite-dimensional coefficient spaces. | [v1](Yin_R_A1105_v1.md) |
+| [Yin_R_A1106](Yin_R_A1106_v1.md#finding) | Greatest extensions to real valuation rings and their truncations. | [v1](Yin_R_A1106_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

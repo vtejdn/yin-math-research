@@ -88,6 +88,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [BKS97/Yin_U001](BKS97/Yin_U001.md) | BKS97-U001: The Scalar q-Hermite Spectral Law |
 | [BR10/Yin_U001](BR10/Yin_U001.md) | BR10-U001: Finite Stable Spaces and Rational Series |
 | [BR10/Yin_U002](BR10/Yin_U002.md) | BR10-U002: Series definitions, proper star, residuals and formal Hankel rank |
+| [BS15b/Yin_U001](BS15b/Yin_U001.md#the-two-sets-of-pairs) | The deletion map in the first proof of the normalized Hilbert function bound |
 | [CR94/Yin_U001](CR94/Yin_U001.md) | Minimal affine state families |
 | [Coh06/Yin_U002](Coh06/Yin_U002.md#coh06-u002) | Selected Section 5.8 Higman linearization; independently invertible elementary factors and the relations-compatible evaluation boundary |
 | [Chi21/Yin_U001](Chi21/Yin_U001.md#chi21-u001) | Lindeberg triangular arrays and inspected Gaussian swapping mechanism; scalar input and project adaptation boundary |
@@ -138,6 +139,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Lin00/Yin_U003](Lin00/Yin_U003.md) | Lin00-U003: Unbounded Domains and the Finite-Codimension Criterion |
 | [Lin00/Yin_U004](Lin00/Yin_U004.md) | Lin00-U004: External Inputs, Generator Scope, and Version Evidence |
 | [Luc02/Yin_U001](Luc02/Yin_U001.md) | Left and Right Fractions |
+| [Luc02/Yin_U002](Luc02/Yin_U002.md#example-1369) | Tail estimate in the cyclic determinant example |
 | [MS23/Yin_U001](MS23/Yin_U001.md) | MS23: Fock Conventions and the Dual-Conjugate Interface |
 | [MS23/Yin_U002](MS23/Yin_U002.md) | MS23-U002: The Multi-Variable Dual and Its Crossing Rule |
 | [MS23/Yin_U003](MS23/Yin_U003.md) | MS23-U003: Vacuum Adjoints and Norm-Convergent Conjugate Variables |
@@ -630,3 +632,6 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Hon09 unaudited discovery overview](Hon09/readme.md#unaudited-discovery-overview) | Representation of finite chain rings by Eisenstein polynomials over Galois rings. |
 | [Tem19 unaudited discovery overview](Tem19/readme.md#unaudited-discovery-overview) | Extension and conjugacy of real valuations on algebraic extensions. |
 | [HSWY16 unaudited discovery overview](HSWY16/readme.md#unaudited-discovery-overview) | Normal invariance, Fuglede–Putnam relations and commutation of affiliated operators. |
+| [Wlo05 unaudited discovery overview](Wlo05/readme.md#unaudited-discovery-overview) | Principalization and embedded resolution in characteristic zero. |
+| [dJ96 unaudited discovery overview](dJ96/readme.md#unaudited-discovery-overview) | Regular alterations with a strict normal crossings divisor in all characteristics. |
+| [CM18 unaudited discovery overview](CM18/readme.md#unaudited-discovery-overview) | Extension of sections with norm control and almost orthogonal bases over non-Archimedean fields. |
