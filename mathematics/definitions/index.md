@@ -22,6 +22,16 @@ Consumer links identify recorded statement uses, preserved proof versions or com
 [C1067](../claims/Yin_C_A1067_v1.md#definition-of-the-degree-tests) classifies scale invariant terms in one real variable by degrees.
 [C1069](../claims/Yin_C_A1069_v1.md#statement) tests their extension in a noncommutative example.
 [C1070](../claims/Yin_C_A1070_v1.md#growth-from-coefficients-of-finite-rank) constructs integer terms by [counting negative Laurent coefficients](../claims/Yin_C_A1070_v1.md#counting-the-negative-coefficients).
+[C1071](../claims/Yin_C_A1071_v1.md#definition-of-the-exchange-test) tests exchange of two marked columns in the presence of arbitrary fitting columns.
+
+[C1072](../claims/Yin_C_A1072_v1.md#definition-by-comparison-and-splitting) defines the point by comparing and splitting the contribution of rows.
+It gives equivalent [positive form coordinates](../claims/Yin_C_A1072_v1.md#quadratic-forms) and [linear measurements on directions dominated by a fixed total](../claims/Yin_C_A1072_v1.md#linear-measurements-at-a-fixed-total).
+[C1073](../claims/Yin_C_A1073_v1.md#finite-estimates-for-evaluating-an-inverse) evaluates auxiliary linear equations by two penalties.
+[C1074](../claims/Yin_C_A1074_v1.md#representation-and-topology) specifies tracial laws of affiliated operators and the [face on which given matrices are invertible](../claims/Yin_C_A1074_v1.md#spectral-measures-and-inverse-operations).
+[C1075](../claims/Yin_C_A1075_v1.md#testing-and-comparing-points) compares the order on ordinary observations with the order on all pairs.
+[C1076](../claims/Yin_C_A1076_v1.md#the-space-seen-through-a-block-of-rows) specifies the projection of a singular system on affiliated columns and its [relative metric](../claims/Yin_C_A1076_v1.md#recovering-the-metric).
+[C1077](../claims/Yin_C_A1077_v1.md#coordinates-on-the-generators) uses the bounded transforms of the generators and distinguishes [matrix models with and without exact relations](../claims/Yin_C_A1077_v1.md#approximation-by-matrices).
+[C1078](../claims/Yin_C_A1078_v1.md#definition) gives the common definition and the [rule for removing a mark](../claims/Yin_C_A1078_v1.md#what-changes-when-the-rows-are-marked).
 
 [L163 v2](../ledger/Yin_L_A0163_v2.md#algebraic-points) specifies which of the matrix inequalities apply to all ranks and when the involution restricts the class of points.
 

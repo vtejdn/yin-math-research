@@ -1005,6 +1005,14 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1025](Yin_R_A1025_v1.md#finding) | Independent review of the interval of possible extensions in C1069. | [v1](Yin_R_A1025_v1.md) |
 | [Yin_R_A1026](Yin_R_A1026_v1.md#finding) | Independent review of marked substitution and splitting, states and the potential test in C1068. | [v1](Yin_R_A1026_v1.md) |
 | [Yin_R_A1027](Yin_R_A1027_v1.md#finding) | Independent review of the positive functional, integer growth term and scalar localization obstruction in C1070. | [v1](Yin_R_A1027_v1.md) |
+| [Yin_R_A1028](Yin_R_A1028_v1.md#finding) | Independent review of integrating the marked observations for unbounded tracial laws in C1071. | [v1](Yin_R_A1028_v1.md) |
+| [Yin_R_A1029](Yin_R_A1029_v1.md#finding) | Independent review of comparison, splitting, linear measurements and the condition at zero in C1072. | [v1](Yin_R_A1029_v1.md) |
+| [Yin_R_A1030](Yin_R_A1030_v1.md#finding) | Independent review of extending relative observations in C1073 and of the rules in C1072. | [v1](Yin_R_A1030_v1.md) |
+| [Yin_R_A1031](Yin_R_A1031_v1.md#finding) | Independent review of recognition, spectral recovery and localization of all affiliated tracial laws in C1074. | [v1](Yin_R_A1031_v1.md) |
+| [Yin_R_A1032](Yin_R_A1032_v1.md#finding) | Independent review of the two-value formula and fixed-scale tests on affine pencils in C1075. | [v1](Yin_R_A1032_v1.md) |
+| [Yin_R_A1033](Yin_R_A1033_v1.md#finding) | Independent review of the two rank errors, specialization and the geometry of singular systems in C1076. | [v1](Yin_R_A1033_v1.md) |
+| [Yin_R_A1034](Yin_R_A1034_v1.md#finding) | Independent review of compactness, convergence of ranks and the two rotation models in C1077. | [v1](Yin_R_A1034_v1.md) |
+| [Yin_R_A1035](Yin_R_A1035_v1.md#finding) | Independent full-chain review of the common definition in C1078 and completion of A0009 v2. | [v1](Yin_R_A1035_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

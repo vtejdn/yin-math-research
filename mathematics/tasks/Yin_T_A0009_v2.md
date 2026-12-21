@@ -39,12 +39,12 @@ Applications to the first eight A-series Tasks retain their own criteria.
 
 [C844](../claims/Yin_C_A0844_v1.md#statement) reconstructs the marked tracial law from a formal germ with prescribed coefficients.
 [L163](../ledger/Yin_L_A0163_v1.md#definition-submodular-matrix-functionals) suggests comparing conditional increments on finite systems.
-The first question for [S100](../strategies/Yin_S_A0100.md#route) is whether a single comparison under changes of variables can characterize the possible observations without prescribing their Taylor coefficients.
+[S100](../strategies/Yin_S_A0100.md#route) leads to the [intrinsic definition](../claims/Yin_C_A1078_v1.md#definition) and the [characterization of its points](../claims/Yin_C_A1078_v1.md#what-the-points-are).
 The [earlier tests](Yin_T_A0009_v1.md#coordinate-free-common-core) are available for applications as soon as the construction supplies a mechanism for a remaining obstruction.
 
 ## Current decision
 
-[Selected decision](#decision-intrinsic-spectrum)
+[Selected decision](#decision-reviewed-intrinsic-spectrum)
 
 ## Lifecycle and completion
 
@@ -60,3 +60,30 @@ The [earlier tests](Yin_T_A0009_v1.md#coordinate-free-common-core) are available
 | Relation | Target | Scope |
 | --- | --- | --- |
 | contract | [Contract](#contract) | The common definition, representation or obstruction, comparison, geometric meaning and recovery requirements above. |
+
+### Decision reviewed-intrinsic-spectrum
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-21T11:50 |
+| status | completed |
+| authority | Yin assigned the main researcher to develop A0009. The active v2 contract and the independent full-chain assessment govern this decision. |
+| reason | A point measures the contribution of rows by comparison and splitting. The same rules recover all normalized Sylvester ranks and, with quadratic cost, arbitrary tracial laws of affiliated operators. The proof covers other states with marks, singular geometry, comparison and precise losses of information. Applications to the earlier Tasks have their own criteria. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| contract | [Contract](#contract) | All regimes, compatibility, recognition, converse, separation and independent full-chain assessment. |
+| support | [C1078 statement](../claims/Yin_C_A1078_v1.md#statement) | Common point definition and all answers within the specified scope. |
+| support | [C1078 argument](../claims/Yin_C_A1078_v1.md#argument) | Whole proof, scope of generation and metrics, recovery of the marks and the separation tests. |
+| dependency | [C1072](../claims/Yin_C_A1072_v1.md#decision-reviewed-shares) | The common definition, exact ranks, forced linear measurements and the zero condition including its necessity. |
+| dependency | [C1073](../claims/Yin_C_A1073_v1.md#decision-reviewed-relative-extension) | Extension to Gram inverses and finite estimates. |
+| dependency | [C1074](../claims/Yin_C_A1074_v1.md#decision-reviewed-affiliated-laws) | Affiliated recognition in both directions, recovery of the generated law, spectra and topology. |
+| dependency | [C1075](../claims/Yin_C_A1075_v1.md#decision-reviewed-affine-pencils) | The reduction to ordinary matrices and affine tests, matrix levels and comparisons. |
+| dependency | [C1076](../claims/Yin_C_A1076_v1.md#decision-reviewed-two-errors) | Ranks and relative geometry of all singular systems, both errors and metric transport. |
+| dependency | [C1068](../claims/Yin_C_A1068_v1.md#decision-reviewed-marked-systems) | Marked points, all bounded states, the scope for other states and exchange at the empty background under boundedness. |
+| dependency | [C1071](../claims/Yin_C_A1071_v1.md#decision-reviewed-unbounded-exchange) | Equivalence of exchange at every background with the tracial formula for all moments and uniqueness from the integrals. |
+| dependency | [C1066](../claims/Yin_C_A1066_v1.md#decision-reviewed-general-representation) | Identification and topology of the finite continuous logarithmic observations. |
+| dependency | [C844](../claims/Yin_C_A0844_v1.md#decision-reviewed-spectral-model) | Compactness of rank space, integer ranks and division rings, and commutative recovery for a finite generating tuple. |
+| dependency | [C814](../claims/Yin_C_A0814_v1.md#finite-tests) | The finite intersection property and product compactness with Keh25 as used there. |
+| dependency | [Tao11](../literature/pdf/Tao11--author-preliminary.pdf#page=216) | Theorem 1.7.15, printed pp. 200–201, for products of sigma-finite measures and nonnegative integrands, as checked in R1032. |
+| review | [R1035](../audits/reviews/Yin_R_A1035_v1.md#finding) | Independent end-to-end assessment of this contract, both parts of the synthesis and every listed mathematical input. |

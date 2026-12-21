@@ -13,8 +13,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Determine exactly when a marked point integrates to a potential without assuming bounded operators. Then assemble the common definition and the tests of its scope. |
+| disposition | completed |
+| priority | The [reviewed construction](../claims/Yin_C_A1078_v1.md#decision-reviewed-intrinsic-spectrum) settles [A0009 v2](../tasks/Yin_T_A0009_v2.md#decision-reviewed-intrinsic-spectrum). Further applications use their own Task criteria. |
 | parent | [S50](Yin_S_A0050.md#route) |
 
 ## Mechanism
@@ -45,6 +45,20 @@ Adjoint symmetry selects exactly those that extend across positive inverses in t
 For noncommuting variables it allows both a [full interval of extensions](../claims/Yin_C_A1069_v1.md#decision-reviewed-inverse-interval) and [failure of existence](../claims/Yin_C_A1070_v1.md#decision-reviewed-single-inverse).
 
 [C1068](../claims/Yin_C_A1068_v1.md#decision-reviewed-marked-systems) obtains the exact gains and the observations of a general bounded state by substitution and splitting the marks.
-Test whether exchange of individual integrated columns at arbitrary backgrounds characterizes the laws of affiliated operators with finite moments, without any bound on the action.
-The issue is to control the original marked observation at zero after recovering the integrated law.
-Test the inverse criterion of C1066 on the unresolved determinant questions when it can provide a new estimate or construction.
+[C1071](../claims/Yin_C_A1071_v1.md#decision-reviewed-unbounded-exchange) extends the exchange criterion to all fitting backgrounds and all tracial laws with finite moments, including recovery of the original marks at zero.
+
+## Measuring a block at a common total
+
+An absolute logarithmic value may diverge.
+[C1072](../claims/Yin_C_A1072_v1.md#decision-reviewed-shares) measures the block directly by comparing and splitting the contribution of the rows.
+At fixed total, this gives a linear measurement on dominated directions.
+A single normalization forces its mass at every total.
+[C1073](../claims/Yin_C_A1073_v1.md#decision-reviewed-relative-extension) extends the point by auxiliary equations.
+[C1074](../claims/Yin_C_A1074_v1.md#decision-reviewed-affiliated-laws) recognizes every tracial law of affiliated operators by the resulting bounded graph measurements.
+The zero condition excludes kernels in the bounded denominators.
+[C1075](../claims/Yin_C_A1075_v1.md#decision-reviewed-affine-pencils) eliminates the background by adjoining one identity block, and then reduces the tests to affine pencils.
+[C1076](../claims/Yin_C_A1076_v1.md#decision-reviewed-two-errors) controls the output projection by rank deficits at the equation and the stacked matrix.
+[C1077](../claims/Yin_C_A1077_v1.md#decision-reviewed-bounded-transforms) gives tightness on generators and separates convergence of the laws from convergence of the ranks by two models of an irrational rotation.
+
+[C1078](../claims/Yin_C_A1078_v1.md#statement) compares these choices of observations, including the loss at rank and the criterion for removing a mark.
+In applications distinguish the measured rank limit from attainment by rational expressions, and convergence in law from the additional tail control needed by absolute logarithms.
