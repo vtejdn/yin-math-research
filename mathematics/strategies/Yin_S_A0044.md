@@ -17,7 +17,7 @@ author: Yin
 | --- | --- |
 | parent | [Finite-rank commutators, kernel projections, and division-closure regularity](Yin_S_A0013.md#route) |
 | disposition | active |
-| priority | Test whether complex rank integrality or moving positive-trace tracial eigenspaces (C807) confine infinite-rank abelian intersection supports to finitely generated subgroups and force $E_{\mathbb C}(G)\cap U_A=\operatorname{Frac}(\mathbb CA)$ without universal determinant-class hypotheses. |
+| priority | Decide whether an infinite rational rank subgroup can satisfy the uniform bound on disagreement in [C1082 (6)](../claims/Yin_C_A1082_v1.md#descent-at-arbitrary-rational-rank) under the moving eigenvalue hypothesis. Keep the question under integer group ranks separate. |
 
 ## Feedback and lineage
 
@@ -32,9 +32,18 @@ author: Yin
 ## Breakthrough Target and Mechanism
 
 This substrategy of [Yin_S_A0013](Yin_S_A0013.md#route) determines when the complex rank closure $E_{\mathbb C}(G)\subseteq U_G=L^0(\mathcal N(G))$ intersects the affiliated algebra $U_A$ of a torsion-free abelian subgroup $A\le G$ in the rational function field $\operatorname{Frac}(\mathbb CA)$ (feeding infinite-edge Bass--Serre permanence in [Yin_S_A0002](Yin_S_A0002.md#route)).
-Two complementary baselines are now established:
+Three methods apply under different hypotheses.
 - **Conditional determinant-class descent (`C698`–`C709`, `C733`, `C734`, `C737`):** Combining three-copy amalgam exact projection recovery ([C699](../claims/Yin_C_A0699_v1.md#decision-reviewed-three-copies)), rectangular-monomial singular-value concentration ([C706](../claims/Yin_C_A0706_v1.md#decision-reviewed-rectangular-monomials)), and sparse selectors ([C732 v2](../claims/Yin_C_A0732_v2.md#decision-reviewed-sparse-sets) in general; two-tree clock carries in [C737](../claims/Yin_C_A0737_v1.md#decision-reviewed-torsion-free-descent) on torsion-free groups under $\neg\mathsf A$), individual determinant class across all groups (`C733`, `C734`)—or across torsion-free groups alone for torsion-free graph deletion (`C737`)—proves $E_{\mathbb C}(G)\cap U_A=\operatorname{Frac}(\mathbb CA)$ and locally virtually abelian edge filtration agreement.
 - **Unconditional spectral-arc and unitary-eigenvalue descent (`C807`, `C808`):** With *no* determinant hypothesis, if $G$ is finitely generated and every $1\ne a\in A$ has a transcendental eigenvalue in some finite-dimensional unitary representation of $G$ (or a moving positive-trace eigenspace along an algebraic arc in a finite tracial model in [C807](../claims/Yin_C_A0807_v1.md#decision-reviewed-character-arc)), then $E_{\mathbb C}(G)\cap U_A$ is a field, and equals $\operatorname{Frac}(\mathbb CA)$ whenever $A$ has finite rational rank or the representations have uniformly bounded dimension ([C808](../claims/Yin_C_A0808_v1.md#decision-reviewed-transcendental-eigenvalues)).
+
+### Reading the supporting subgroup
+
+On 21 December 2026 UTC [C1082](../claims/Yin_C_A1082_v1.md#decision-reviewed-support-measurement) measured the entire smallest supporting subgroup by the disagreement of two representations.
+Under failure of the relative property on each nontrivial cyclic subgroup, an approximation of rank error \(\delta<1/2\) by one finite system bounds that disagreement with loss \(1-2\delta\).
+In particular, maps to permuted direct sums bound the number of active sites.
+This reduces descent at arbitrary rank to the finite rational rank case when those tests detect every infinite rational rank subgroup.
+It also covers maps injective on the abelian subgroup into the base of a product with free group lamps and basis-preserving site isomorphisms up to signs.
+See [R1038](../audits/reviews/Yin_R_A1038_v1.md#finding).
 
 ## Central Obstruction and Key Open Points
 
@@ -44,7 +53,10 @@ Even under `C808`'s hypothesis when $A$ has infinite rational rank and represent
 ## Next Discriminating Step and Decision Conditions
 
 1. **Infinite-rank finite-support confinement in `C808` and integral-rank sufficiency ([D132](../drafts/Yin_D_A0132.md#the-coefficient-comparison-at-a-fixed-subgroup)).**
-   Test whether the short-word support confinement of [C705](../claims/Yin_C_A0705_v1.md#decision-reviewed-short-words) holds under `C808`'s transcendental-eigenvalue hypothesis without finite rational rank, and check on amenable quotients (`D132`) whether complex rank integrality on $G$ suffices in place of determinant class to force $E_{\mathbb C}(G)\cap U_A=\operatorname{Frac}(\mathbb CA)$.
+   Look for pairs of representations agreeing in rank on each fixed finite set to higher accuracy than on the proposed infinite rational rank subgroup.
+   A family giving unbounded ratios settles confinement there by C1082.
+   If a subgroup satisfies the uniform bound, test whether more general graph observations can distinguish it.
+   In parallel, retain the question in D132 whether complex rank integrality alone forces rational descent.
 2. **Decision gates.**
    Continue if sign-free tracial-arc (`C807`) or integral-rank hypotheses close new infinite-edge graphs in [Yin_S_A0002](Yin_S_A0002.md#route); pause if removing determinant-class hypotheses reduces identically to the global small-singular-value control tracked in [Yin_S_A0013](Yin_S_A0013.md#route) and [Yin_S_A0035](Yin_S_A0035.md#route).
 

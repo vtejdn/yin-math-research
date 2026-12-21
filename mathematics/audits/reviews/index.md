@@ -1013,6 +1013,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1033](Yin_R_A1033_v1.md#finding) | Independent review of the two rank errors, specialization and the geometry of singular systems in C1076. | [v1](Yin_R_A1033_v1.md) |
 | [Yin_R_A1034](Yin_R_A1034_v1.md#finding) | Independent review of compactness, convergence of ranks and the two rotation models in C1077. | [v1](Yin_R_A1034_v1.md) |
 | [Yin_R_A1035](Yin_R_A1035_v1.md#finding) | Independent full-chain review of the common definition in C1078 and completion of A0009 v2. | [v1](Yin_R_A1035_v1.md) |
+| [Yin_R_A1036](Yin_R_A1036_v1.md#finding) | Logarithms after averaging integral kernel projections and ranks of finite substitutes | [v1](Yin_R_A1036_v1.md) |
+| [Yin_R_A1037](Yin_R_A1037_v1.md#finding) | Singular values at a change of rank over a central circle | [v1](Yin_R_A1037_v1.md) |
+| [Yin_R_A1038](Yin_R_A1038_v1.md#finding) | Measuring the subgroup of an abelian function by two unitary representations | [v1](Yin_R_A1038_v1.md) |
+| [Yin_R_A1039](Yin_R_A1039_v1.md#finding) | Averaged kernel entries and polynomial rank bounds over the complex rank closure | [v1](Yin_R_A1039_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
