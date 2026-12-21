@@ -1067,6 +1067,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1087](Yin_R_A1087_v1.md#finding) | Ranks over truncated valuation rings and packing distinct values (C1136). | [v1](Yin_R_A1087_v1.md) |
 | [Yin_R_A1088](Yin_R_A1088_v1.md#finding) | A sign pair with finite products and no finite denominator (C1135). | [v1](Yin_R_A1088_v1.md) |
 | [Yin_R_A1089](Yin_R_A1089_v1.md#finding) | Uniform length ranks on sofic models over large moduli and all integer moduli for random free tests (C1137). | [v1](Yin_R_A1089_v1.md) |
+| [Yin_R_A1090](Yin_R_A1090_v1.md#finding) | Central comparison and measures for ranks on scalar extensions of rank-closed regular subrings. | [v1](Yin_R_A1090_v1.md) |
+| [Yin_R_A1091](Yin_R_A1091_v1.md#finding) | Two linear forms in five variables and uniform bounds on their relations. | [v1](Yin_R_A1091_v1.md) |
+| [Yin_R_A1092](Yin_R_A1092_v1.md#finding) | Regular group ranks over a field of characteristic zero and approximation of the rational center. | [v1](Yin_R_A1092_v1.md) |
+| [Yin_R_A1093](Yin_R_A1093_v1.md#finding) | Modular ranks over finite commutative chain rings under the determinant bound. | [v1](Yin_R_A1093_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

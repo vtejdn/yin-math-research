@@ -15,3 +15,5 @@ In [C758](../../../claims/Yin_C_A0758_v1.md#the-acting-group-and-two-commuting-s
 No strong approximation theorem about quaternion groups is being used.
 
 [The focused source check](Yin_U001.md#voi21-u001) records the signed interchange in size two and the scope of the induction.
+
+[The local field check](Yin_U002.md#voi21-u002) concerns the precision in Lemmas 12.2.17–18 on p. 182 and the norm formula of Lemma 13.2.1 on p. 196 of the same version.

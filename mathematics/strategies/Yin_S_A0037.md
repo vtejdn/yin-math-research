@@ -50,6 +50,10 @@ Its large characteristic comparison with sofic group ranks does not give a rank 
 [C1136](../claims/Yin_C_A1136_v1.md#decision-reviewed-valuation-product) controls the scalar extension to a truncated valuation ring even when the regular coefficient ring has nondiscrete rank.
 [C1137](../claims/Yin_C_A1137_v1.md#decision-reviewed-large-moduli) compares image lengths on arbitrary sofic models for every sufficiently large modulus, with all matrix coefficients chosen after the models.
 For a fixed prime this controls growing precision and the proportion of large finite orders.
+Under \(D(G)\) alone, [C1141](../claims/Yin_C_A1141_v1.md#decision-reviewed-chain-rings) gives comparison and moving coefficient limits without a sofic model, for arbitrary finite commutative chain rings of increasing characteristic.
+At each precision choose any rank satisfying the one-modulus inequalities (1) there.
+For a characteristic zero limit the tests on abelian and finite cyclic subgroups of [C1140](../claims/Yin_C_A1140_v1.md#decision-reviewed-subgroup-tests) replace the comparison with permutation models.
+In particular, at fixed support and size all rank choices over finite fields of increasing prime characteristic test the complex rank lattice.
 A failure of faithfulness at the first digit can still disappear on normalizing by precision.
 
 ## Central Obstruction and Key Open Points

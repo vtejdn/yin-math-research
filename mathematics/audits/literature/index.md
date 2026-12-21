@@ -502,6 +502,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [NR97 unaudited discovery overview](NR97/readme.md#unaudited-discovery-overview) | Bounded cocycles on hyperbolic bases with a central infinite cyclic kernel. |
 | [Cro05 unaudited discovery overview](Cro05/readme.md#unaudited-discovery-overview) | Faithful field actions and the simplicity criterion for a skew group ring. |
 | [Voi21/Yin_U001](Voi21/Yin_U001.md#voi21-u001) and [Voi21 unaudited discovery overview](Voi21/readme.md#unaudited-discovery-overview) | Elementary generation of special linear groups over Euclidean domains in Chapter 28. |
+| [Voi21/Yin_U002](Voi21/Yin_U002.md#voi21-u002) | Precision in Hensel lifting and valuation of the field norm. |
 | [Oza04 unaudited discovery overview](Oza04/readme.md#unaudited-discovery-overview) | Proposition 7.1 for countable groups, recovery of the regular trace and the distinction between local titles. |
 | [Pes08 unaudited discovery overview](Pes08/readme.md#unaudited-discovery-overview) | The countable group hypothesis and the tracial embedding formulation in Theorem 8.5. |
 | [Rad08 unaudited discovery overview](Rad08/readme.md#unaudited-discovery-overview) | The conjugacy class assumption in Proposition 2.5 and its role in the hyperlinear equivalence. |
@@ -623,3 +624,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [LPR20 unaudited discovery overview](LPR20/readme.md#unaudited-discovery-overview) and [sign certificates](LPR20/readme.md#sign-certificates) | Positivstellensatz for finite systems of real polynomial equations and strict inequalities. |
 | [Ari09 unaudited discovery overview](Ari09/readme.md#unaudited-discovery-overview) | Binary channel combining, splitting and polarization. |
 | [Von13 unaudited discovery overview](Von13/readme.md#unaudited-discovery-overview) | Bethe entropy and the expected count of configurations on finite graph covers. |
+| [Goo78 unaudited discovery overview](Goo78/readme.md#unaudited-discovery-overview) | Centers of regular self-injective rings, rank completions, commutators and ideals. |
+| [Ax70 unaudited discovery overview](Ax70/readme.md#unaudited-discovery-overview) | Galois conjugates in a local field, their diameter and approximation by elements of the base. |
+| [LB10 unaudited discovery overview](LB10/readme.md#unaudited-discovery-overview) | Optimal Ax–Sen–Tate bounds, radicals of a uniformizer and Galois cohomology. |
+| [Hon09 unaudited discovery overview](Hon09/readme.md#unaudited-discovery-overview) | Representation of finite chain rings by Eisenstein polynomials over Galois rings. |

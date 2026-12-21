@@ -52,6 +52,9 @@ It gives equivalent [positive form coordinates](../claims/Yin_C_A1072_v1.md#quad
 [C1134](../claims/Yin_C_A1134_v1.md#uniformity-before-the-coefficients-are-chosen) defines the uniform permutation test over arbitrary fields.
 [C1136](../claims/Yin_C_A1136_v1.md#scalar-extension) gives the product rank for a truncated valuation ring and a regular algebra.
 [C1137](../claims/Yin_C_A1137_v1.md#comparing-finite-permutation-models) defines the length rank on models over residue rings and compares it at varying moduli.
+[C1139](../claims/Yin_C_A1139_v1.md#central-scalars-and-rank-distance) associates to a rank a measure on the primes of the center and the greatest rank with the square identities below it.
+[C1140](../claims/Yin_C_A1140_v1.md#statement) describes three tests for the regular rank over a field of characteristic zero.
+[C1141](../claims/Yin_C_A1141_v1.md#ranks-at-one-modulus) gives normalized ranks on group rings over finite commutative chain rings from a rank at the characteristic.
 [C1083](../claims/Yin_C_A1083_v1.md#statement) defines the graph with a vertical subspace and [approximation in measure by families continuous at one character](../claims/Yin_C_A1083_v1.md#passing-between-measure-and-strong-convergence).
 [C1086](../claims/Yin_C_A1086_v1.md#a-condition-on-solutions) gives the condition on the generation of kernels by exact solutions and [the dimension lost by an individual system](../claims/Yin_C_A1086_v1.md#an-individual-finite-system).
 
