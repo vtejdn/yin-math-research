@@ -67,6 +67,10 @@ For the first possible kernel among all linear factors, [C1138 (4)](../claims/Yi
 Test the kernels of multiplication by a varying scalar linear form modulo the first factor.
 [C1143](../claims/Yin_C_A1143_v1.md#decision-reviewed-plane-test) proves full row rank for the translates by all monomials of any one sufficiently large degree on each two-plane meeting the coefficient vector.
 Thus a left annihilator cannot persist under all those insertions, even in the affiliated algebra.
+[C1159](../claims/Yin_C_A1159_v1.md#decision-reviewed-projective-sections) bounds the analytic rank defect of every nonzero linear form by \(1701/8671<1/5\).
+For an orthogonal action in dimension five, the projective spin representation gives a rank denominator dividing four.
+Thus neither a left nor a right annihilator is possible there, in any degree.
+The remaining five-variable test concerns actions outside the stated tensor constructions, in particular a dense special unitary action.
 Test whether a nonzero annihilator for the single form would force long common intersections for some such plane.
 Test whether the complement dimensions forced by the opposite factor extend the alternating complex even when the exchange inequality in C1124 is strict.
 In higher degrees compare dimensions of new generators with the lower bound on multiplication from [C1116 (1)](../claims/Yin_C_A1116_v1.md#statement).

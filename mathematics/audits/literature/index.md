@@ -635,3 +635,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Wlo05 unaudited discovery overview](Wlo05/readme.md#unaudited-discovery-overview) | Principalization and embedded resolution in characteristic zero. |
 | [dJ96 unaudited discovery overview](dJ96/readme.md#unaudited-discovery-overview) | Regular alterations with a strict normal crossings divisor in all characteristics. |
 | [CM18 unaudited discovery overview](CM18/readme.md#unaudited-discovery-overview) | Extension of sections with norm control and almost orthogonal bases over non-Archimedean fields. |
+| [DM18 unaudited discovery overview](DM18/readme.md#unaudited-discovery-overview) | Generic division algebras and divisibility of ranks of matrix substitutions. |
+| [HH21 unaudited discovery overview](HH21/readme.md#unaudited-discovery-overview) | Discrete convex optimization for noncommutative rank and scaling over the rational numbers at a prime. |
+| [Mus12 unaudited discovery overview](Mus12/readme.md#unaudited-discovery-overview) | Log canonical thresholds and local integrability on a complex resolution. |
+| [BR00 unaudited discovery overview](BR00/readme.md#unaudited-discovery-overview) | Five Clifford generators in the four-dimensional spin representation. |
+| [CKdR99 unaudited discovery overview](CKdR99/readme.md#unaudited-discovery-overview) | Minimum size of even intersections with flats of finite affine and projective spaces in characteristic two. |

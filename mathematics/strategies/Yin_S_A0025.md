@@ -68,6 +68,10 @@ It can also stay finite on the group while its values on a nested tower of finit
 The example uses torsion and complex specializations.
 A rank lattice already forces the moment of a full matrix to be finite by [C1150](../claims/Yin_C_A1150_v1.md#decision-reviewed-finite-orders).
 The logarithmic integral of a single integral matrix still depends on mass below every fixed quantile.
+[C1158](../claims/Yin_C_A1158_v1.md#decision-reviewed-quantile-geometry) gives a geometric form of this distinction.
+A fixed quantile outside the closed set of curve levels is comparable to a monomial after blowups, and its inverse has a computable local integrability threshold from those exponents.
+Even for integral ranks and bounded commuting generators the power of decay at a separating integer level can have an entire interval of cluster values.
+Controlling the contribution near the exceptional levels remains necessary.
 
 ## Next Discriminating Step and Decision Conditions
 

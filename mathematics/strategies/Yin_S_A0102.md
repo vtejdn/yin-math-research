@@ -56,6 +56,10 @@ The test is exact when the central coefficient algebra is in the regular closure
 A strict inclusion of primes in the support of the resulting measure can obstruct equality of the two closures even without a boundary of positive measure.
 For one constant affiliated tuple with varying scalars [C1145](../claims/Yin_C_A1145_v1.md#decision-reviewed-tracial-orders) and [C1146](../claims/Yin_C_A1146_v1.md#decision-reviewed-logarithmic-orders) give all the logarithmic scales.
 Applying this conclusion to changing twisted fibers would require the convergence test on fixed pencils in C1146.
+For fixed coefficients the all-scale bounds of [C1157](../claims/Yin_C_A1157_v1.md#decision-reviewed-all-scales) give a constant multiplicative comparison at each allowed error.
+The [curve criterion of C1158](../claims/Yin_C_A1158_v1.md#decision-reviewed-quantile-geometry) then gives powers for individual quantiles away from the closed set of trace levels.
+Test whether twisted fibers admit approximations by polynomial families in fixed tracial algebras with vanishing rank errors uniformly in the angle.
+The construction would need to go beyond the [measurable cocycle case](../claims/Yin_C_A0419_v1.md#families-of-representations).
 
 ## Next Discriminating Step and Decision Conditions
 

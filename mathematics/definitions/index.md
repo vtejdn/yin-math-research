@@ -69,6 +69,12 @@ Its [distribution of orders](../claims/Yin_C_A1151_v1.md#the-distribution-for-an
 [C1152](../claims/Yin_C_A1152_v1.md#statement) describes uniform convergence on matrices from finite coefficient spaces.
 [C1153](../claims/Yin_C_A1153_v1.md#complex-coefficients) specifies finite tests of scalar orders for the whole measure.
 [C1154](../claims/Yin_C_A1154_v1.md#statement) identifies the greatest rank over a real valuation ring and gives the effective height of a truncation.
+[C1155](../claims/Yin_C_A1155_v1.md#a-distribution-on-cuts) defines the distribution of orders for an arbitrary ordered abelian group by its masses on cuts.
+[C1156](../claims/Yin_C_A1156_v1.md#computing-the-greatest-rank-over-a-truncated-discrete-valuation-ring) uses substitution of generic matrices for ranks at finite precision.
+[C1157](../claims/Yin_C_A1157_v1.md#two-kinds-of-data) specifies the scalar tests and error for comparing singular values at all scales.
+[C1158](../claims/Yin_C_A1158_v1.md#trace-levels-determined-by-ranks-on-curves) defines the closed set of trace levels from Toeplitz ranks along polynomial curves.
+[C1159](../claims/Yin_C_A1159_v1.md#statement) uses the sphere rank for representations obtained from projective conjugation actions.
+[C1160](../claims/Yin_C_A1160_v1.md#statement) describes a first modular kernel by even sums on affine lines.
 [C1083](../claims/Yin_C_A1083_v1.md#statement) defines the graph with a vertical subspace and [approximation in measure by families continuous at one character](../claims/Yin_C_A1083_v1.md#passing-between-measure-and-strong-convergence).
 [C1086](../claims/Yin_C_A1086_v1.md#a-condition-on-solutions) gives the condition on the generation of kernels by exact solutions and [the dimension lost by an individual system](../claims/Yin_C_A1086_v1.md#an-individual-finite-system).
 

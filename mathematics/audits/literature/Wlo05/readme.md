@@ -17,3 +17,4 @@ For the valuation argument I use the blowups of Theorem 1.0.2 on an affine varie
 The first step uses the smoothness of the strict transform and the assertion that the centers miss the original smooth locus.
 The second uses the total transform of a principal ideal.
 I accept these statements in characteristic zero without an independent audit of the resolution algorithm.
+For the comparison of singular value quantiles I also checked Theorem 1.0.1 for a product of possibly nonprincipal ideals, including condition (a) on the successive exceptional divisors and centers and condition (b) on the total transform.

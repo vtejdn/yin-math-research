@@ -1084,6 +1084,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1104](Yin_R_A1104_v1.md#finding) | Finite tests for complex and integer scalar orders, including uniformity for marked groups. | [v1](Yin_R_A1104_v1.md) |
 | [Yin_R_A1105](Yin_R_A1105_v1.md#finding) | Continuity of order measures and uniformity on finite-dimensional coefficient spaces. | [v1](Yin_R_A1105_v1.md) |
 | [Yin_R_A1106](Yin_R_A1106_v1.md#finding) | Greatest extensions to real valuation rings and their truncations. | [v1](Yin_R_A1106_v1.md) |
+| [Yin_R_A1107](Yin_R_A1107_v1.md#finding) | Order distributions on cuts and uniform finite tables in any characteristic. | [v1](Yin_R_A1107_v1.md) |
+| [Yin_R_A1108](Yin_R_A1108_v1.md#finding) | Uniform comparison of distributions at all scales using clipped polynomial orders. | [v1](Yin_R_A1108_v1.md) |
+| [Yin_R_A1109](Yin_R_A1109_v1.md#finding) | Generic matrix substitutions at every precision and the limits of bounded tests for first-rank kernels. | [v1](Yin_R_A1109_v1.md) |
+| [Yin_R_A1110](Yin_R_A1110_v1.md#finding) | Geometric comparison and local integrability of singular value quantiles. | [v1](Yin_R_A1110_v1.md) |
+| [Yin_R_A1111](Yin_R_A1111_v1.md#finding) | Ranks from projective representations and linear factors for orthogonal actions in dimension five. | [v1](Yin_R_A1111_v1.md) |
+| [Yin_R_A1112](Yin_R_A1112_v1.md#finding) | A modular kernel invariant under endomorphisms which fails a repeated-label test. | [v1](Yin_R_A1112_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

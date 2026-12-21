@@ -65,6 +65,8 @@ The orders before truncation matter, and at a fixed prime one may have to clear 
 [C1152](../claims/Yin_C_A1152_v1.md#decision-reviewed-moving-exact-points) specifies when changes of the constant rank allow uniform control over varying parameters.
 For marked groups with the determinant bound and one common rank lattice, [C1153](../claims/Yin_C_A1153_v1.md#decision-reviewed-finite-parameters) reduces the whole distribution for each fixed word matrix to a finite list of integer polynomial orders and word relations.
 This controls the limit at increasing primes and leaves the small fixed primes open.
+[C1155](../claims/Yin_C_A1155_v1.md#decision-reviewed-ordered-groups) and [C1157](../claims/Yin_C_A1157_v1.md#decision-reviewed-all-scales) give finite tables to any specified accuracy without the common rank lattice, also at successive scales.
+At fixed precision on a free group, [C1156 (1)](../claims/Yin_C_A1156_v1.md#decision-reviewed-first-kernel) realizes the greatest rank of a pencil by generic matrices of size bounded by the largest rank of a nonconstant coefficient.
 
 ## Central Obstruction and Key Open Points
 
@@ -79,6 +81,12 @@ Three concrete gaps separate single-copy $D(G)$ from universal $D^\infty(G)$, $\
 Test whether the successive copies in [C1129 (4)](../claims/Yin_C_A1129_v1.md#linearization-at-the-identity) can separate an analytic zero with a nonzero leading digit on one group.
 Conjugation separates positions with infinite orbits, but does not give the commuting copies in the interpolation of [C591 v2](../claims/Yin_C_A0591_v2.md#interpolation-on-the-support).
 A test for arbitrary pivots over two commuting factors would address the mixed product problem.
+
+[C1156](../claims/Yin_C_A1156_v1.md#decision-reviewed-first-kernel) gives a first kernel on a free group compatible with the sharp comparisons on every prescribed coefficient rank bound, all cyclic matrices and prescribed short supports.
+The unrestricted inequalities exclude that family by Vandermonde matrices.
+Even the unrestricted inequalities and invariance under all group endomorphisms permit failure of the repeated-label test by [C1160](../claims/Yin_C_A1160_v1.md#decision-reviewed-repeated-labels).
+The examples are supported in finite normal \(2\)-subgroups.
+Test whether on the quotient by the largest locally finite normal \(p\)-subgroup any such failure forces a quantitative violation of the unrestricted comparison.
 
 1. **Extend compatible-rank zero-ideal recursion beyond four terms and audit local $p$-series ([C752](../claims/Yin_C_A0752_v1.md#decision-reviewed-short-supports), [D110](../drafts/Yin_D_A0110.md#a-three-term-obstruction-to-lifting-the-ideal-argument-and-a-rank-test-by-powers)).**
    Test translated-conjugate subtraction on minimal zero-ideal supports of size $\ge 5$ (including supports generating subgroups with no abelian normal subgroup) and audit the $O_p(\log^2(2+s))$ character selector on the solvable double-obstruction group of `D110`.
