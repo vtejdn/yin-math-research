@@ -607,3 +607,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Ume11 unaudited discovery overview](Ume11/readme.md#unaudited-discovery-overview) | Universal Taylor morphisms and the linear disjointness of a differential subfield and the ambient constants. |
 | [The11 unaudited discovery overview](The11/readme.md#unaudited-discovery-overview) | The CRing Project chapter on dimension theory, with §3.7 on tensor products of fields. |
 | [Sha77 unaudited discovery overview](Sha77/readme.md#unaudited-discovery-overview) | Dimension of two field extensions under tensor product, with the source scope of the attribution. |
+| [KSV23 unaudited discovery overview](KSV23/readme.md#unaudited-discovery-overview) | Unbounded tracial moments, hermitian squares, resolvents and commutators. |
+| [GN24 unaudited discovery overview](GN24/readme.md#unaudited-discovery-overview) | Operator quotients, closed graphs and functoriality. |

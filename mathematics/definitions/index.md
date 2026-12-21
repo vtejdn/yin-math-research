@@ -9,6 +9,12 @@ Consumer links identify recorded statement uses, preserved proof versions or com
 
 ### Spectral data, solution spaces and localization
 
+[C1059](../claims/Yin_C_A1059_v1.md#definition-of-the-spectrum-of-finite-systems) defines the spectrum by comparing gains after changes of input, with exact constraints or quadratic cost.
+[C1060](../claims/Yin_C_A1060_v1.md#definition-of-the-comparison) defines the corresponding affine comparisons with one marked column and [the square identity for their integrals](../claims/Yin_C_A1060_v1.md#integrating-the-observations).
+[C1061](../claims/Yin_C_A1061_v1.md#definition-of-the-two-limits) distinguishes solving a singular system before and after closing its relation and specifies the [stable finiteness test](../claims/Yin_C_A1061_v1.md#the-test-at-all-matrix-levels).
+
+[L163 v2](../ledger/Yin_L_A0163_v2.md#algebraic-points) specifies which of the matrix inequalities apply to all ranks and when the involution restricts the class of points.
+
 [L163](../ledger/Yin_L_A0163_v1.md#definition-submodular-matrix-functionals) defines coordinate-free submodular and upper-triangularly superadditive functionals on finite rectangular matrices, their conditional increments and upper-triangular defects, and [the scaled tracial logarithmic family](../ledger/Yin_L_A0163_v1.md#definition-scaled-tracial-logarithmic-functionals) uniting positive-scale potentials with tracial Sylvester ranks.
 [C844](../claims/Yin_C_A0844_v1.md#which-germs-occur) specifies the compatible germ of matrix logarithms and its markings.
 The [rational charts](../claims/Yin_C_A0844_v1.md#ranks-and-rational-charts) use the local full-matrix conditions at a rank point.

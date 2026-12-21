@@ -40,5 +40,4 @@ Apply the [continuous execution and stop rules](../../framework/rules/workflow.m
 ## Current Active Stops
 
 - Autonomous advancement on Tasks `Yin_T_A0001` through `Yin_T_A0006` is stopped under the 100% weekly-quota stop condition; resumption requires explicit direction from Yin and satisfaction of the applicable quota condition.
-- Further autonomous research on `Yin_T_A0009`, including its flexible milestones, is stopped under the weekly quota rule. Resumption requires explicit direction from Yin and satisfaction of the applicable quota condition.
 - Autonomous advancement on Task `Yin_T_F0012` is paused and stopped at Yin's request; resume only on Yin's explicit instruction under the applicable Task decision and the shared 100% weekly-quota threshold.

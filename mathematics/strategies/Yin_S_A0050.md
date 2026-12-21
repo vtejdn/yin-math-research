@@ -8,6 +8,7 @@ author: Yin
 | Task | Scope |
 | --- | --- |
 | [Yin_T_A0009_v1](../tasks/Yin_T_A0009_v1.md#contract) | Coordinate the coordinate-free submodular and upper-triangularly superadditive matrix-functional core (L163 and C844), organizing open structural milestones `(N1)`–`(N3)` and graded real-problem touchstones `T1`–`T4` across subroutes. |
+| [Yin_T_A0009_v2](../tasks/Yin_T_A0009_v2.md#contract) | Compare intrinsic recognition by transport of finite systems with recovery from prescribed tracial germs. |
 | [Yin_T_A0004_v2](../tasks/Yin_T_A0004_v2.md#contract) | Coordinate symmetric spectral, regular-closure kernel-transport, and comultiplication-balanced rank-quantization attacks (Touchstones `T1`, `T2`, and `T4`) on finitely presented torsion-free groups, Chiodo's tower $U$, and $V_*$. |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Coordinate first-order scalar-differential vanishing ($\mathrm dF(G)\stackrel{?}{=}0$), common-orbit product bounds, and rank-one commutator boundary exclusion (Touchstones `T1` and `T4`) on finitely generated torsion-free $\mathcal S_{\mathrm{fa}}(G)$ groups. |
 | [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Coordinate central rank decompositions, scalar-field extensions, and finite-rank commutator range separation comparing $D_G$ with $R_G$. |
@@ -18,7 +19,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Anchored on the coordinate-free submodular matrix-functional core $(\mathcal V_\beta,\mathcal V(\cdot\mid\cdot),\Delta_{\mathcal V})$ of L163 and C844 (`(C1)`–`(C5)`), focus active subroutes on `(N1)`/`T1`–`T4` comultiplication-balanced scalar-differential and rank-one quantization (Yin_S_A0099), `(N2)`/`T2` regular-closure kernel transport across relation Jacobians (Yin_S_A0069), and `T4` compressed derivatives with diagonal Kneser product bounds (Yin_S_A0064 and Yin_S_A0072), with auxiliary classical-calibration sidelines paused. |
+| priority | Give [S100](Yin_S_A0100.md#route) first priority for intrinsic recognition. Use the other branches as tests when a new comparison can address their specific unresolved steps. |
 
 ## Feedback and lineage
 
@@ -30,12 +31,18 @@ author: Yin
 
 ## Breakthrough Target and Mechanism
 
-Following completion of the fixed contract of `Yin_T_A0009_v1` in [C844](../claims/Yin_C_A0844_v1.md#decision-reviewed-spectral-model) ([R799](../audits/reviews/Yin_R_A0799_v1.md#finding)) and the thirty-six classical calibration milestones `(M0a)`–`(M0aj)` (`C847`–`C1058`, [L113](../ledger/Yin_L_A0113_v1.md)–[L162](../ledger/Yin_L_A0162_v1.md)), [L163](../ledger/Yin_L_A0163_v1.md#definition-submodular-matrix-functionals) unifies the four-layer architecture $\mathfrak D_1$–$\mathfrak D_4$ of [L110 v6](../ledger/Yin_L_A0110_v6.md#intrinsic-sylvester-kvv-architecture) into a single coordinate-free primitive on all finite rectangular matrices $\operatorname{Mat}(\mathcal A)=\bigsqcup_{p,q\ge 0}M_{p,q}(\mathcal A)$: submodular and upper-triangularly superadditive functionals $\mathcal V:\operatorname{Mat}(\mathcal A)\rightarrow[0,\infty)$ (`(S1)`–`(S4)`), realized at positive scales by $\mathcal V_\beta(M)=\frac{1}{2\beta}(\operatorname{Tr}_q\otimes\tau)\log(I_q+e^{2\beta}M^*M)$ ($\beta>0$) and governed by the five coordinate-free principles `(C1)`–`(C5)`:
-1. **Exact finite-scale conditional and upper-triangular identities ([L163 Proposition 1](../ledger/Yin_L_A0163_v1.md#proposition-exact-finite-scale-identities)):**
-   At every scale $\beta>0$, $\mathcal V_\beta(C\mid S)=\mathcal V_\beta(C(I_q+e^{2\beta}S^*S)^{-1/2})\ge 0$ and $\Delta_{\mathcal V_\beta}(M,N;B)=\mathcal V_\beta((I_{p_1}+e^{2\beta}MM^*)^{-1/2}B(I_{q_2}+e^{2\beta}N^*N)^{-1/2})\ge 0$ hold identically with full $\mathrm{Aut}_*(\mathcal A)$-invariance, reducing affine pencils $L_X(\Lambda)$ on a chosen generating set to a finite computational chart.
-2. **Scale-invariant endpoints, $R_{\mathcal A}$ relative volumes, and divergent-logarithm products ([C837](../claims/Yin_C_A0837_v1.md#projecting-a-solution-space), [C844](../claims/Yin_C_A0844_v1.md#decision-reviewed-spectral-model), [C1058](../claims/Yin_C_A1058_v1.md#decision-reviewed-relative-product), [L163 Proposition 2](../ledger/Yin_L_A0163_v1.md#proposition-unification-and-defect-limits)):**
-   Scale-invariant functionals recover $\mathcal P(\mathcal A)$ with $\mathfrak X_{\mathrm{Zar}}(\mathcal A)=\mathcal P_{\mathbb Z}(\mathcal A)\subseteq\partial_e\mathcal P(\mathcal A)$ and the open-integer-level rational stalk sheaf $\mathcal U_\rho(\mathcal A)$ ($\mathcal U_{\operatorname{rk}_\tau}(\mathcal A)\cong D_{\mathcal A}=\operatorname{Rat}_{L^0(\mathcal M)}(\mathcal A)$); as $\beta\rightarrow\infty$, $\beta\,\mathcal V_\beta(M)=\operatorname{rk}_\tau(M)\,\beta+\mathcal P_\tau(M)+o(1)$, while two-scale conditional differences keep projected solution-space volumes $V_{E_{S,C}}(G)$ finite across all of $R_{\mathcal A}$ (including $\mathcal P_\tau=-\infty$).
-3. **Threefold specialization of the upper-triangular defect ([C832](../claims/Yin_C_A0832_v1.md#decision-reviewed-normal-logarithm), [C841](../claims/Yin_C_A0841_v1.md#decision-reviewed-conormal), [C1047](../claims/Yin_C_A1047_v1.md#decision-reviewed-first-order), [L162](../ledger/Yin_L_A0162_v1.md)):**
+The [first contract](../tasks/Yin_T_A0009_v1.md#decision-reviewed-spectral-separation) was settled in [C844](../claims/Yin_C_A0844_v1.md#decision-reviewed-spectral-model) and [R799](../audits/reviews/Yin_R_A0799_v1.md#finding).
+The comparison in [L163 v2](../ledger/Yin_L_A0163_v2.md#algebraic-points) distinguishes the hypotheses needed in the algebraic and metric settings.
+Use all finite rectangular matrices to avoid choosing generators.
+1. **Conditional and triangular identities**
+   [L163 Proposition 1](../ledger/Yin_L_A0163_v1.md#proposition-exact-finite-scale-identities) expresses each increment by a change of metric on its free block.
+   An automorphism acts by pullback on the tracial law.
+2. **Rank limits and volume on a graph**
+   For all algebraic ranks impose the Sylvester product inequality and normalization without requiring adjoint symmetry.
+   The rational charts are those of [C844](../claims/Yin_C_A0844_v1.md#ranks-and-rational-charts).
+   The difference \(\beta\mathcal V_\beta(M)-\beta\operatorname{rk}_\tau(M)\) tends to \(\mathcal P_\tau(M)\), possibly \(-\infty\).
+   The two-scale differences of [C837](../claims/Yin_C_A0837_v1.md#projecting-a-solution-space) remain finite on projected solution spaces.
+3. **Upper triangular variations**
    Square-zero block evaluations of $\Delta_{\mathcal V}(M,N;B)$ unify the singular normal compression $Q_M B P_N$ ($\lim_{\beta\rightarrow\infty}\Delta_{\mathcal V_\beta}(M,N;B)=\operatorname{rk}_\tau(Q_M B P_N)$ and $\lim_{\beta\rightarrow\infty}\beta\,\Delta_{\mathcal V_\beta}(M,N;e^{-\beta}B)=\frac{1}{2}\mathrm t\log(I+|Q_M B P_N|^2)$), the Fox–Kähler cotangent sequence for $\Omega^1(\mathcal A)$ and finite-rank commutator cycles over $\mathcal B(\ell^2(G))/\mathcal F(\ell^2(G))$, and the first-order scalar-derivation maximality test $\Delta_\rho(X,X;\partial X)=0$ whose kernel pairings and cycle-lifting obstructions both span $\mathbb C\cdot\mathrm dF(G)\subseteq\Omega_{\mathbb C/\mathbb Q}$.
 
 The [flexible milestones and coordinate-free core](../tasks/Yin_T_A0009_v1.md#coordinate-free-common-core) organize active and staged subroutes around three open structural milestones `(N1)`–`(N3)` and four graded touchstones `T1`–`T4`:
@@ -94,7 +101,8 @@ The two chosen approximations may agree asymptotically on all relative inverse r
 [S97](Yin_S_A0097.md#route) tests elementary divisors with regular noncommutative coefficients on curves.
 [L161](../ledger/Yin_L_A0161_v1.md) recovers all ranks on such curves from scalar ideal powers and proves the product formula on invertible matrices over a rational function field with arbitrary ranked coefficients.
 [S98](Yin_S_A0098.md#route) and [L162](../ledger/Yin_L_A0162_v1.md) recover the differential span from ordinary finite-rank cycles and the algebraic closure of the rank field from finite lists of vectors.
-[L163](../ledger/Yin_L_A0163_v1.md#definition-submodular-matrix-functionals) consolidates these results into the coordinate-free submodular matrix-functional core (`(C1)`–`(C5)`), routing next-stage execution to [S99](Yin_S_A0099.md#route) (`(N1)`, `T1`, `T4`), [S69](Yin_S_A0069.md#route) with [S14](Yin_S_A0014.md#route) and [S52](Yin_S_A0052.md#route) (`(N2)`, `T2`), [S64](Yin_S_A0064.md#route) and [S72](Yin_S_A0072.md#route) (diagonal Kneser and conditional comparisons on `T4`), and [S42](Yin_S_A0042.md#route) and [S49](Yin_S_A0049.md#route) with [S53](Yin_S_A0053.md#route) (`(N3)`, `T3`).
+[L163](../ledger/Yin_L_A0163_v1.md#proposition-exact-finite-scale-identities) supplies a tracial calculation for [S100](Yin_S_A0100.md#route).
+The other tests concern rank quantization in [S99](Yin_S_A0099.md#route), transport of kernels in [S69](Yin_S_A0069.md#route), compressed derivatives in [S64](Yin_S_A0064.md#route) and [S72](Yin_S_A0072.md#route), and logarithmic bounds in [S42](Yin_S_A0042.md#route), [S49](Yin_S_A0049.md#route) and [S53](Yin_S_A0053.md#route).
 Keep these supplemental proofs and their reviews separate from the contract chain.
 
 ## Evidence Pointers
