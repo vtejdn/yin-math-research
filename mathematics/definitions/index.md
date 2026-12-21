@@ -710,6 +710,8 @@ The [cyclic denominators in a tree exchange](../claims/Yin_C_A0424_v1.md#two-tre
 
 For [first-order tests](../claims/Yin_C_A0425_v1.md#rings-and-tensor-powers), products of matrix entries in successive bimodules mean balanced tensors.
 The [polynomial extension with twisted coefficients](../claims/Yin_C_A0426_v1.md#the-polynomial-ring) uses monomials with the coefficients on the right, and the [ordinary homogeneous rank test](../claims/Yin_C_A0426_v1.md#a-rank-lemma-for-ordinary-polynomial-matrices) uses the model size as divisor.
+[Twisting and cutting a column](../claims/Yin_C_A1102_v1.md#twists-and-the-two-supports-of-a-column) uses the rank \(u_F(p)\) after left multiplication by the twist of \(p\).
+The [exchange compression and its two moments](../claims/Yin_C_A1102_v1.md#the-exchange-of-the-two-positions) use the trace adjoint \(T\) of this twist with summed matrix trace.
 The [Taylor representation, truncation sizes and image increments](../claims/Yin_C_A0427_v1.md#two-finite-matrices-at-each-order) are defined for rational actions of a sofic group.
 The [filtration hypothesis (F)](../claims/Yin_C_A0428_v1.md#actions-on-finite-dimensional-spaces) is imposed after complexification for rational actions.
 The [permitted inputs and operations](../claims/Yin_C_A0429_v1.md#the-permitted-inputs) for recovery from a zero mass distinguish copies of a bounded positive scalar from its internal group letters.

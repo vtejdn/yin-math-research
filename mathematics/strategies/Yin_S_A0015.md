@@ -23,6 +23,15 @@ author: Yin
 
 This main strategy transfers matrix-rank integrality and domain properties across extensions $1\rightarrow H\rightarrow G\rightarrow Q\rightarrow 1$ with abelian or unipotently represented kernels via Taylor-rank degree cutoffs on $\mathbb Q^d\rtimes Q$ ([C427](../claims/Yin_C_A0427_v1.md#decision-reviewed-taylor-ranks)), twisted-polynomial graded domains ([C426](../claims/Yin_C_A0426_v1.md#decision-reviewed-twisted-polynomials)), and nonsplit leading-term rules ([C425](../claims/Yin_C_A0425_v1.md#leading-terms-for-an-abelian-kernel)).
 Under representation condition (F) in dimension at most four, [C428](../claims/Yin_C_A0428_v1.md#decision-reviewed-unipotent-extensions) proves integer normalized limits covering all extensions with free or abelian kernel of rank $2$ through $4$ over a torsion-free sofic quotient satisfying complex strong Atiyah (reused in [C588](../claims/Yin_C_A0588_v1.md#decision-reviewed-mixed-finite-graphs) and [C702](../claims/Yin_C_A0702_v1.md#decision-reviewed-integral-ranks)).
+
+For a unitary action the [exchange moments of C1102](../claims/Yin_C_A1102_v1.md#decision-reviewed-alternating-chains) control successive pairs of linear forms whose product vanishes, without a soficity hypothesis.
+A chain with at least two members has length at most half the dimension.
+[The exterior product cut in C1104](../claims/Yin_C_A1104_v1.md#decision-reviewed-exterior-cut) excludes the remaining pair in dimension five by using both extremal eigenspaces of the exchange.
+It gives nonvanishing modulo the third power of the kernel ideal when both factors have order one, including for nonsplit extensions.
+The assumption on the quotient is that its actual division closure is a division ring.
+[Transferring a bound from the second factor in C1105](../claims/Yin_C_A1105_v1.md#decision-reviewed-transferred-cut) gives the same conclusions through dimension six.
+Both arguments allow a finite filtration by unitary representations times scalar characters.
+For division-ring coefficients one also requires the character and polynomial extensions specified in C1105.
 In arbitrary dimension, [C456](../claims/Yin_C_A0456_v1.md#statement) excludes scalar zero products whenever the action on $H^{\mathrm{ab}}\otimes\mathbb Q$ has elementary amenable image, augmentation powers separate $H$, and $d(Q)=1$ (giving integer ranks on $G$ for sofic $Q$ when split or $Z(H)=1$), [C433](../claims/Yin_C_A0433_v1.md#decision-reviewed-virtual-tree-quotients) preserves denominator divisibility for finite-image actions over virtual tree quotients, [C711](../claims/Yin_C_A0711_v1.md#decision-full-reviewed-scope) gives $D_G=R_G$ whenever $D(G)$ and $d(G)<\infty$ hold, and [C830](../claims/Yin_C_A0830_v1.md#decision-reviewed-ordered-approximation) together with [C831](../claims/Yin_C_A0831_v1.md#decision-partial-review) transfers rank-closure equality $\overline{D_G}^{\,\mathrm{rk}}=\overline{R_G}^{\,\mathrm{rk}}$ and arbitrarily small-deficit rational subprojections across right-ordered amenable and elementary amenable quotients $Q$ without dimension-$4$, nilpotence, or $\operatorname{Tor}_1$ hypotheses.
 
 ## Central Obstruction and Key Open Points
@@ -33,6 +42,9 @@ For nonsplit extensions over sofic towers, the prime-power kernel quotient formu
 ## Next Discriminating Step and Decision Conditions
 
 Test in five and six variables whether division-ring degree bounds on new kernel generators exclude the square-summable relative Betti gaps required by [C430 (3)](../claims/Yin_C_A0430_v1.md#decision-reviewed-graded-rank-tests) on actual twisted actions over group division rings.
+For the unitary case determine whether a linear form can have a higher-degree annihilator, starting with degree two.
+In arbitrary dimension compare all projection cuts of a twisted column with the full distribution of its positive trace adjoint under scaling.
+A bound forcing rank at least the trace of the input projection for every column would exclude linear pairs by the exchange moment test.
 In parallel, test whether higher quotient-relation terms in nonsplit abelian towers can be controlled when the first $\operatorname{Tor}$ quotient in [C432](../claims/Yin_C_A0432_v1.md#decision-reviewed-abelian-towers) is nonzero.
 Continue if five-variable twisted actions over group division rings enforce degree bounds excluding `C430`'s gap pattern or relax `C432`'s Tor condition; pause or narrow the dimension-five branch if an actual group division-ring action realizes the `C430` gap pattern.
 

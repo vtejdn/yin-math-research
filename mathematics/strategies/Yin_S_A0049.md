@@ -50,7 +50,11 @@ Three exact mechanisms survive after the refutation of unrestricted-coefficient 
 ## Next Discriminating Step and Decision Conditions
 
 1. **Bounded-row-sum ($\le 3$) linear pencils versus `-C\|T\|_{\ell^1}` ([C773](../claims/Yin_C_A0773_v1.md#decision-reviewed-invertible-limit), [C787](../claims/Yin_C_A0787_v1.md#the-loss-before-linearization), [C791](../claims/Yin_C_A0791_v1.md#decision-reviewed-cost), [C792](../claims/Yin_C_A0792_v1.md#decision-reviewed-label-cost)).**
-   Test whether an alternative multi-prime congruence realization avoiding explicit formation of the grid block $T_a L$ (or using unbounded labels per column/row while keeping final linearized row/column $\ell^1$-sum $\le 3$) can produce superlinear loss in $\|T\|_{\ell^1}$, or whether `C792(3)` extends to bound all row-sum-$\le 3$ invertible pencils linearly in size $k$.
+   [C1103](../claims/Yin_C_A1103_v1.md#decision-reviewed-short-factors) computes \(U,V,QI_m\) together in \(O(nP^{1-10^{-6}})\) gates with \(\log Q\asymp P\), \(m=o(n)\) and logarithmic loss of order \(nP\).
+   The infinite central case uses a lower triangular target and the order-two quotient gives a scalar diagonal target and bounded invertibility.
+   Thus the obstruction to computing either factor cheaply has been removed in this construction.
+   Test whether \(Z=(UV-D)/Q\) can be computed with a power saving as well, or whether the integral division forces the cost in [C1103 (4)–(5)](../claims/Yin_C_A1103_v1.md#statement).
+   In the boundedly invertible case a bound \(o(nP)\) already tests the linear loss question.
 2. **Dimension-weighted amortized heights in free sums ([C691](../claims/Yin_C_A0691_v1.md#statement), [C769](../claims/Yin_C_A0769_v1.md#decision-reviewed-pencil-height)).**
    Test whether charging each translation in `C691` proportionally to the active subspace trace rather than ambient width $k$ yields a finite $-C\|T\|_{\ell^1}$ bound on free products without $D(V)$ at vertices.
 3. **Gaussian-covariance test families on a single injective Gram matrix ([C461](../claims/Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities)).**

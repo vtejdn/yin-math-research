@@ -49,6 +49,11 @@ For every subgroup of \(U\), the algebraic closure of [the rank field](../claims
 Determinant class on \(U\) alone suffices for equivalence of integrality over \(K\) and over \(\overline{\mathbb Q}\) on each such subgroup.
 A finite neighborhood of the presentation marking of \(U\) contains no group with decidable word problem, so the passage to limits in C1095 cannot by itself cover \(U\).
 
+[C1103 (6)](../claims/Yin_C_A1103_v1.md#decision-reviewed-short-factors) gives the same order of bound for any certified lower estimates on a computably enumerable list under the two finitely presented hypotheses.
+The certificates need only supply correct rational lower bounds.
+The grouped prime construction there costs less than its logarithmic loss by a power of the scale for both factors and the scalar diagonal.
+The remaining cost is the [integral quotient in S49](Yin_S_A0049.md#next-discriminating-step-and-decision-conditions).
+
 ## Central Obstruction and Key Open Points
 
 Uniform logarithmic bounds $-C_G k\log(2+\|A\|_{\ell^1})$ fail polynomially in $\|A\|_{\ell^1}$ ([C478](../claims/Yin_C_A0478_v1.md#decision-reviewed-scalar-loss), [C480](../claims/Yin_C_A0480_v1.md#decision-reviewed-torsion-free-loss), [C762](../claims/Yin_C_A0762_v1.md#decision-reviewed-positive-tests)), and unrestricted-coefficient linear pencils violate $\mathcal P\ge -Ck$ at superlinear rate $-K^{1+10^{-11}}$ on every finite generating set of Chiodo's universal group $U$ ([C787](../claims/Yin_C_A0787_v1.md#decision-reviewed-superlinear-loss)).
