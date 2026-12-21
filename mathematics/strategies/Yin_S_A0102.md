@@ -46,10 +46,17 @@ Its rectangular recursion retains the old output, giving an additive estimate fo
 For an amenable quotient, even with a distorted generator, all orders and the limiting actual kernel follow from finite compressions with error independent of scale.
 For an individual system one column nonzero at the boundary with zero output there after division by the required power already contradicts the corresponding power estimate on the side where the nullity is zero.
 
+[C1115](../claims/Yin_C_A1115_v1.md#decision-reviewed-vertical-excess) identifies the largest vertical part of an inverse graph under central changes of density with the integral of the essential oscillation of the center-valued rank.
+If this is positive, an entry of a kernel projection solves the unrestricted equation but attains only the threshold \(1/2\).
+The logarithms to base two of the rational rank denominators on the \(n\)-fold powers are then at least \(2^{n-1}-O(n)\).
+The example with a positive integral of oscillation uses a different trace on the two-dimensional integer lattice.
+
 ## Next Discriminating Step and Decision Conditions
 
 At a two-level change with zero on one side, test for a single column in [C1086 (4)](../claims/Yin_C_A1086_v1.md#an-individual-finite-system) at arbitrarily high orders.
 For the reverse implication, compare the meet of the limiting horizontal projections with the actual nullity under a weaker assumption than a power estimate.
+Determine whether the regular trace permits a central rank function whose essential oscillation is positive on a set of positive measure.
+A jump at isolated boundary points alone gives zero in [C1115 (3)](../claims/Yin_C_A1115_v1.md#changing-the-trace).
 In the presence of relations modulo their squares, test whether the derivative of [C1083 (7)](../claims/Yin_C_A1083_v1.md#a-derivative-of-vanishing-rational-expressions) allows a second lift.
 A proof restricted to a direct product must improve the [existing direct-product result](../claims/Yin_C_A0132_v1.md#statement) to merit a further allocation.
 

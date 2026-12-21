@@ -32,6 +32,15 @@ The assumption on the quotient is that its actual division closure is a division
 [Transferring a bound from the second factor in C1105](../claims/Yin_C_A1105_v1.md#decision-reviewed-transferred-cut) gives the same conclusions through dimension six.
 Both arguments allow a finite filtration by unitary representations times scalar characters.
 For division-ring coefficients one also requires the character and polynomial extensions specified in C1105.
+
+[C1116](../claims/Yin_C_A1116_v1.md#decision-reviewed-equivariant-tables) proves the domain property in every degree for compatible actions with blocks of dimension at most four, including the indicated tensor constructions.
+The twist must extend to the coefficient division ring, which holds for unitary actions on a group division closure.
+Polynomial growth of tensor orbit spans forces equality of the two dimensions on each subbimodule.
+The equivariant complexes of [ES09](../audits/literature/ES09/Yin_U001.md#es09-u001) give the pure table inequalities directly over the division ring.
+These arguments require no sofic approximation.
+For unitary actions in every dimension [C1112](../claims/Yin_C_A1112_v1.md#decision-reviewed-sphere-sections) identifies the rank limit with the tracial rank on the dual sphere and approximates the graph and kernel projections.
+[C1113](../claims/Yin_C_A1113_v1.md#decision-reviewed-quadratic-partners) puts the analytic rank of any nonzero linear form in five variables above \(101/200\).
+A quadratic right annihilator would itself have to admit a quadratic right annihilator.
 In arbitrary dimension, [C456](../claims/Yin_C_A0456_v1.md#statement) excludes scalar zero products whenever the action on $H^{\mathrm{ab}}\otimes\mathbb Q$ has elementary amenable image, augmentation powers separate $H$, and $d(Q)=1$ (giving integer ranks on $G$ for sofic $Q$ when split or $Z(H)=1$), [C433](../claims/Yin_C_A0433_v1.md#decision-reviewed-virtual-tree-quotients) preserves denominator divisibility for finite-image actions over virtual tree quotients, [C711](../claims/Yin_C_A0711_v1.md#decision-full-reviewed-scope) gives $D_G=R_G$ whenever $D(G)$ and $d(G)<\infty$ hold, and [C830](../claims/Yin_C_A0830_v1.md#decision-reviewed-ordered-approximation) together with [C831](../claims/Yin_C_A0831_v1.md#decision-partial-review) transfers rank-closure equality $\overline{D_G}^{\,\mathrm{rk}}=\overline{R_G}^{\,\mathrm{rk}}$ and arbitrarily small-deficit rational subprojections across right-ordered amenable and elementary amenable quotients $Q$ without dimension-$4$, nilpotence, or $\operatorname{Tor}_1$ hypotheses.
 
 ## Central Obstruction and Key Open Points
@@ -42,7 +51,8 @@ For nonsplit extensions over sofic towers, the prime-power kernel quotient formu
 ## Next Discriminating Step and Decision Conditions
 
 Test in five and six variables whether division-ring degree bounds on new kernel generators exclude the square-summable relative Betti gaps required by [C430 (3)](../claims/Yin_C_A0430_v1.md#decision-reviewed-graded-rank-tests) on actual twisted actions over group division rings.
-For the unitary case determine whether a linear form can have a higher-degree annihilator, starting with degree two.
+In five variables test whether simultaneous kernel growth for a linear form and a quadratic right annihilator is compatible with the cuts of both forms.
+In higher degrees compare dimensions of new generators with the lower bound on multiplication from [C1116 (1)](../claims/Yin_C_A1116_v1.md#statement).
 In arbitrary dimension [C1106](../claims/Yin_C_A1106_v1.md#decision-reviewed-optimal-law) identifies the distribution minimizing every continuous convex trace under scaling.
 It also recovers the optimal projections at every weight in the original algebra, unchanged in tracial ultrapowers.
 Test whether the product of two linear forms can vanish while all these cuts are compatible with the dimensions of their symmetric and alternating partners.

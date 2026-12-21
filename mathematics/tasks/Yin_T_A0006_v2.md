@@ -57,6 +57,12 @@ The negative logarithmic integral grows faster than the size of the signed addit
 The power saving uses [integer division after convolution](../claims/Yin_C_A1107_v1.md#decision-reviewed-convolution) and [signed incidences](../claims/Yin_C_A1110_v1.md#decision-reviewed-recovery).
 See [R1064](../audits/reviews/Yin_R_A1064_v1.md#finding) and [R1065](../audits/reviews/Yin_R_A1065_v1.md#finding).
 
+[C1114](../claims/Yin_C_A1114_v1.md#decision-reviewed-scalar-tail) gives one \(x\in\mathbb Z\Gamma\) in a finitely presented group such that \(x^*x\) is injective and its spectral mass on \((0,e^{-t}]\) is at least \(a\,t^{-1+10^{-10}}\) for some \(a>0\) and every sufficiently large \(t\).
+The measure is equivalent to Lebesgue measure on its spectral interval.
+Every finite subgroup is elementary abelian of exponent dividing two.
+The supporting finitely generated subgroup has decidable word problem.
+The [review](../audits/reviews/Yin_R_A1068_v1.md#finding) also covers the corresponding tail for a matrix on a finitely generated torsion-free group conditional on failure of complex strong Atiyah.
+
 For torsion-free groups the passage to one matrix holds if complex strong Atiyah fails.
 Thus individual determinant class throughout that class implies [A0001](Yin_T_A0001_v1.md#contract).
 Individual determinant class on the finitely presented torsion-free universal group implies [A0004](Yin_T_A0004_v2.md#contract).

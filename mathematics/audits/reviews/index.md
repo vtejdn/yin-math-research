@@ -1045,6 +1045,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1065](Yin_R_A1065_v1.md#finding) | Logarithmic losses in C1108, failure of individual determinant class on general groups and the conditional torsion-free transfers. | [v1](Yin_R_A1065_v1.md) |
 | [Yin_R_A1066](Yin_R_A1066_v1.md#finding) | Symmetric multiplication, exchange moments and bounds on the quadratic annihilator space in C1109. | [v1](Yin_R_A1066_v1.md) |
 | [Yin_R_A1067](Yin_R_A1067_v1.md#finding) | Representation by graph projections, including the vertical part and inversion, in C1111. | [v1](Yin_R_A1067_v1.md) |
+| [Yin_R_A1068](Yin_R_A1068_v1.md#finding) | An injective integral group ring element with a heavy logarithmic tail | [v1](Yin_R_A1068_v1.md) |
+| [Yin_R_A1069](Yin_R_A1069_v1.md#finding) | Sphere rank comparisons and quadratic annihilators of linear forms | [v1](Yin_R_A1069_v1.md) |
+| [Yin_R_A1070](Yin_R_A1070_v1.md#finding) | Vertical parts of inverse graphs and central rank discontinuities | [v1](Yin_R_A1070_v1.md) |
+| [Yin_R_A1071](Yin_R_A1071_v1.md#finding) | Equivariant Betti inequalities and domains over division rings | [v1](Yin_R_A1071_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

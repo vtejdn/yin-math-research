@@ -36,6 +36,9 @@ The total logarithm of the pivots remains small because each table uses only its
 [Finite differences and binary shifts](../claims/Yin_C_A1107_v1.md#decision-reviewed-convolution) pay for the integral quotient.
 [Signed recovery with deterministic colors](../claims/Yin_C_A1110_v1.md#decision-reviewed-recovery) saves a power in the number of translations and in the additions between them.
 This resolves the unrestricted question about one matrix by [C482](../claims/Yin_C_A0482_v1.md#decision-reviewed-fixed-template).
+[C1114](../claims/Yin_C_A1114_v1.md#decision-reviewed-scalar-tail) preserves injectivity during the circuit comparison by imposing both first-return equations.
+On general groups this gives a scalar with an explicit tail in a finite presentation.
+The conditional torsion-free version still uses the half projection and retains a matrix.
 
 Three earlier estimates delimit the remaining torsion-free problem.
 - **Growing-complexity spectral accuracy (`C761`, `C762`):** On single finitely presented groups satisfying all-power modular stable finiteness $\mathrm{SF}_+^\infty$, positive integral matrices $K\equiv I_t\pmod r$ achieve prescribed Mahler-measure loss $\log\delta\le\mathcal P(K)/t\le\log\delta+O_m(N^{-m})$ ($e^{-N/2}\le\delta\le 1$) at polynomial coefficient cost—already at scalar size $t=1$ when torsion is allowed, and in growing matrix size $t$ on torsion-free groups ([C762](../claims/Yin_C_A0762_v1.md#decision-reviewed-positive-tests), sharpening the three-dimensional line lifts of [C607](../claims/Yin_C_A0607_v1.md#decision-reviewed-three-dimensional-lines) and [C608](../claims/Yin_C_A0608_v1.md#decision-reviewed-short-integral-lifts)).

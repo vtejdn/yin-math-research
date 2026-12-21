@@ -34,6 +34,9 @@ It gives equivalent [positive form coordinates](../claims/Yin_C_A1072_v1.md#quad
 [C1078](../claims/Yin_C_A1078_v1.md#definition) gives the common definition and the [rule for removing a mark](../claims/Yin_C_A1078_v1.md#what-changes-when-the-rows-are-marked).
 [C1106](../claims/Yin_C_A1106_v1.md#optimal-law-and-optimal-projections) gives one spectral family for all weighted rank losses and [an iteration recovering both the law and the projections](../claims/Yin_C_A1106_v1.md#an-iteration-with-bounded-inverses).
 [C1111](../claims/Yin_C_A1111_v1.md#graph-families) describes the quadratic points without the condition at zero by dimensions of graphs and their orthogonality relations, including [both endpoint masses](../claims/Yin_C_A1111_v1.md#vertical-and-horizontal-parts).
+[C1115](../claims/Yin_C_A1115_v1.md#graph-laws-on-a-regular-closure) describes these laws on a regular closure using traces on its bounded algebra and identifies [the effect of central changes of density](../claims/Yin_C_A1115_v1.md#changing-the-trace).
+[C1112](../claims/Yin_C_A1112_v1.md#polynomials-with-affiliated-coefficients) defines the sphere realization of twisted polynomials and [its rank comparison](../claims/Yin_C_A1112_v1.md#a-bound-in-each-degree).
+[C1116](../claims/Yin_C_A1116_v1.md#statement) specifies compatibility of a representation with a division ring and [the two dimensions of its subbimodules](../claims/Yin_C_A1116_v1.md#left-and-right-dimensions).
 [C1083](../claims/Yin_C_A1083_v1.md#statement) defines the graph with a vertical subspace and [approximation in measure by families continuous at one character](../claims/Yin_C_A1083_v1.md#passing-between-measure-and-strong-convergence).
 [C1086](../claims/Yin_C_A1086_v1.md#a-condition-on-solutions) gives the condition on the generation of kernels by exact solutions and [the dimension lost by an individual system](../claims/Yin_C_A1086_v1.md#an-individual-finite-system).
 
