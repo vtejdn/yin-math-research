@@ -5,9 +5,11 @@ author: Yin
 
 ## Unaudited discovery overview
 
-Eisenbud and Schreyer describe the cone of Betti tables of Cohen–Macaulay modules and a corresponding cone of cohomology tables.
-They construct pure resolutions and vector bundles with prescribed roots of the Hilbert polynomial.
-Their pairings use a resolution in one direction and a cohomology complex in the other.
+In [arXiv v3, Theorems 0.1 and 0.2, pp. 3–4](../../../literature/pdf/ES09--arxiv-v3.pdf#page=3), Eisenbud and Schreyer realize pure resolutions and decompose the Betti tables of graded Cohen–Macaulay modules over polynomial rings along chains.
+[Theorem 0.5, p. 6](../../../literature/pdf/ES09--arxiv-v3.pdf#page=6) gives a corresponding result for cohomology tables of vector bundles.
+The modified pairing of [Section 4](../../../literature/pdf/ES09--arxiv-v3.pdf#page=20) uses a minimal resolution in one direction and a free cohomology complex in the other.
+The [characteristic zero construction on p. 29](../../../literature/pdf/ES09--arxiv-v3.pdf#page=29) uses Schur functors to produce equivariant bundles with prescribed roots of the Hilbert polynomial.
+The inspection covered the abstract, these statements and the proof passages specified in the source unit.
 
 ## Yin
 
