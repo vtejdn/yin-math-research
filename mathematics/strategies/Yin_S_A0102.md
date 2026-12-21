@@ -51,6 +51,12 @@ If this is positive, an entry of a kernel projection solves the unrestricted equ
 The logarithms to base two of the rational rank denominators on the \(n\)-fold powers are then at least \(2^{n-1}-O(n)\).
 The example with a positive integral of oscillation uses a different trace on the two-dimensional integer lattice.
 
+For a common central subgroup equal to the finite conjugacy subgroup of each vertex, [C1142](../claims/Yin_C_A1142_v1.md#decision-reviewed-central-products) tests oscillation by the essential boundaries of supports of sums of products of central functions.
+The test is exact when the central coefficient algebra is in the regular closure.
+A strict inclusion of primes in the support of the resulting measure can obstruct equality of the two closures even without a boundary of positive measure.
+For one constant affiliated tuple with varying scalars [C1145](../claims/Yin_C_A1145_v1.md#decision-reviewed-tracial-orders) and [C1146](../claims/Yin_C_A1146_v1.md#decision-reviewed-logarithmic-orders) give all the logarithmic scales.
+Applying this conclusion to changing twisted fibers would require the convergence test on fixed pencils in C1146.
+
 ## Next Discriminating Step and Decision Conditions
 
 At a two-level change with zero on one side, test for a single column in [C1086 (4)](../claims/Yin_C_A1086_v1.md#an-individual-finite-system) at arbitrarily high orders.

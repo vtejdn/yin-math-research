@@ -628,3 +628,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Ax70 unaudited discovery overview](Ax70/readme.md#unaudited-discovery-overview) | Galois conjugates in a local field, their diameter and approximation by elements of the base. |
 | [LB10 unaudited discovery overview](LB10/readme.md#unaudited-discovery-overview) | Optimal Ax–Sen–Tate bounds, radicals of a uniformizer and Galois cohomology. |
 | [Hon09 unaudited discovery overview](Hon09/readme.md#unaudited-discovery-overview) | Representation of finite chain rings by Eisenstein polynomials over Galois rings. |
+| [Tem19 unaudited discovery overview](Tem19/readme.md#unaudited-discovery-overview) | Extension and conjugacy of real valuations on algebraic extensions. |
+| [HSWY16 unaudited discovery overview](HSWY16/readme.md#unaudited-discovery-overview) | Normal invariance, Fuglede–Putnam relations and commutation of affiliated operators. |

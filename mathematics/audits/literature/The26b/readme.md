@@ -144,3 +144,11 @@ A separable field extension is geometrically normal, so its tensor product with 
 In characteristic zero the separability condition holds without a finite generation restriction.
 For [C1053](../../../claims/Yin_C_A1053_v1.md#statement) this gives local normal domains and reduced fibers after further extension of a field.
 I checked this use at the stated lemmas without a full review of descent of normality.
+
+## Yin on discrete valuations at a specified center
+
+In *Commutative Algebra*, version `ed88ff78`, I inspected [Lemma 119.13, p. 287](../../../literature/pdf/The26b--algebra-20261002.pdf#page=287), [Tag 00PH](https://stacks.math.columbia.edu/tag/00PH).
+A Noetherian local domain that is not a field is dominated by a discrete valuation ring with the specified fraction field, which may be any finitely generated extension of the original fraction field.
+I read the reduction to dimension one and the argument with integral closure, Krull–Akizuki and localization.
+I have not rechecked all the cited prerequisites.
+For [C1148](../../../claims/Yin_C_A1148_v1.md#discrete-approximations) the original fraction field itself suffices.

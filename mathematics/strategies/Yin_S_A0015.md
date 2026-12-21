@@ -65,7 +65,9 @@ For a linear form in five variables the first possible degree of an annihilator 
 The integer sequences of [C1130](../claims/Yin_C_A1130_v1.md#limitation-of-the-dimension-recursion) pass the listed growth and dimension tests for a single linear relation in high degree.
 For the first possible kernel among all linear factors, [C1138 (4)](../claims/Yin_C_A1138_v1.md#statement) shows that the listed relations in that example would need further generators.
 Test the kernels of multiplication by a varying scalar linear form modulo the first factor.
-The uniform bound for each pair would need to control the common kernel as the scalar form varies.
+[C1143](../claims/Yin_C_A1143_v1.md#decision-reviewed-plane-test) proves full row rank for the translates by all monomials of any one sufficiently large degree on each two-plane meeting the coefficient vector.
+Thus a left annihilator cannot persist under all those insertions, even in the affiliated algebra.
+Test whether a nonzero annihilator for the single form would force long common intersections for some such plane.
 Test whether the complement dimensions forced by the opposite factor extend the alternating complex even when the exchange inequality in C1124 is strict.
 In higher degrees compare dimensions of new generators with the lower bound on multiplication from [C1116 (1)](../claims/Yin_C_A1116_v1.md#statement).
 In arbitrary dimension [C1106](../claims/Yin_C_A1106_v1.md#decision-reviewed-optimal-law) identifies the distribution minimizing every continuous convex trace under scaling.

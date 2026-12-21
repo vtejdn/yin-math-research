@@ -1071,6 +1071,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1091](Yin_R_A1091_v1.md#finding) | Two linear forms in five variables and uniform bounds on their relations. | [v1](Yin_R_A1091_v1.md) |
 | [Yin_R_A1092](Yin_R_A1092_v1.md#finding) | Regular group ranks over a field of characteristic zero and approximation of the rational center. | [v1](Yin_R_A1092_v1.md) |
 | [Yin_R_A1093](Yin_R_A1093_v1.md#finding) | Modular ranks over finite commutative chain rings under the determinant bound. | [v1](Yin_R_A1093_v1.md) |
+| [Yin_R_A1094](Yin_R_A1094_v1.md#finding) | A finite test for common annihilators in a five-dimensional twisted polynomial ring. | [v1](Yin_R_A1094_v1.md) |
+| [Yin_R_A1095](Yin_R_A1095_v1.md#finding) | Ranks and order distributions over valued group rings. | [v1](Yin_R_A1095_v1.md) |
+| [Yin_R_A1096](Yin_R_A1096_v1.md#finding) | Scalar orders for tracial ranks, including nondiscrete ranks. | [v1](Yin_R_A1096_v1.md) |
+| [Yin_R_A1097](Yin_R_A1097_v1.md#finding) | Central amalgams, their prime ideals and their central support projections. | [v1](Yin_R_A1097_v1.md) |
+| [Yin_R_A1098](Yin_R_A1098_v1.md#finding) | Recovery of logarithmic singular value orders and the threshold law for a pencil. | [v1](Yin_R_A1098_v1.md) |
+| [Yin_R_A1099](Yin_R_A1099_v1.md#finding) | Scalar realizations and uniform comparison between complex parameters and chain rings. | [v1](Yin_R_A1099_v1.md) |
+| [Yin_R_A1100](Yin_R_A1100_v1.md#finding) | Commuting the centers in a free product and the tests on shared coordinates. | [v1](Yin_R_A1100_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

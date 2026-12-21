@@ -43,6 +43,13 @@ One finite-index overgroup suffices for a separable subgroup at a fixed rank den
 Under the division hypothesis one can also impose finitely many intertwining equations for a given projection, including the stated centralizer cases.
 [C1128](../claims/Yin_C_A1128_v1.md#transporting-subalgebras) uses approximation of the individual optimal edge projections by finite systems to prove greatestness over the original coefficient ring.
 
+For central amalgams [C1142](../claims/Yin_C_A1142_v1.md#decision-reviewed-central-products) computes the intersection ring after adjoining all the actual central functions from the vertices.
+It decomposes the group rank into greatest ranks over the residue fields of the resulting commutative algebra.
+Testing for integer ranks now separates loss of support of a central function from splitting of a vertex division ring after extending its center.
+[C1147](../claims/Yin_C_A1147_v1.md#decision-reviewed-central-commutations) removes both obstructions when one takes the free product of finitely many countable torsion-free groups and makes the center of each vertex commute with all the others, assuming the finite conjugacy elements are central.
+Integer ranks then pass from the vertices separately.
+For finite denominators, the formula uses only those denominators and the traces of the central projections in the individual rank closures.
+
 ## Central Obstruction and Key Open Points
 
 On arbitrary nonsofic torsion-free vertices lacking a determinant bound and admitting no nontrivial finite-dimensional unitary representations (such as intermediate stages in Chiodo's universal finitely presented tower $U\hookrightarrow V_*$ of [C413](../claims/Yin_C_A0413_v1.md#recursive-torsion-free-quotients-and-two-fixed-words) and [C561](../claims/Yin_C_A0561_v1.md#statement), targeted step-by-step in child [Yin_S_A0014](Yin_S_A0014.md#route)), cyclic or benign-free affiliated intersection $D_V\cap L^0(\mathcal N(C))=D_C$ remains open without conditional determinant-class hypotheses ([C737](../claims/Yin_C_A0737_v1.md#graphs-without-a-failure-hypothesis)).

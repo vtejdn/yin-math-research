@@ -55,6 +55,13 @@ It gives equivalent [positive form coordinates](../claims/Yin_C_A1072_v1.md#quad
 [C1139](../claims/Yin_C_A1139_v1.md#central-scalars-and-rank-distance) associates to a rank a measure on the primes of the center and the greatest rank with the square identities below it.
 [C1140](../claims/Yin_C_A1140_v1.md#statement) describes three tests for the regular rank over a field of characteristic zero.
 [C1141](../claims/Yin_C_A1141_v1.md#ranks-at-one-modulus) gives normalized ranks on group rings over finite commutative chain rings from a rank at the characteristic.
+[C1142](../claims/Yin_C_A1142_v1.md#the-center-and-the-rank-formula) defines the measure of central supports for a central amalgam.
+[C1143](../claims/Yin_C_A1143_v1.md#computing-the-length) computes a length for testing common annihilators in a plane.
+[C1144](../claims/Yin_C_A1144_v1.md#the-rank-at-one-precision) uses ranks at all precisions to define a distribution of orders for matrices over valued group rings.
+[C1145](../claims/Yin_C_A1145_v1.md#a-measure-from-the-ranks) defines the order distribution for tracial ranks on complex star algebras.
+[C1146](../claims/Yin_C_A1146_v1.md#a-single-logarithmic-scale) uses a logarithmic change of singular values and an integral of the quadratic observation.
+[C1147](../claims/Yin_C_A1147_v1.md#independent-centers) specifies a free product with additional commutations of the centers.
+[C1148](../claims/Yin_C_A1148_v1.md#the-compact-set-of-observations) compares sets of observations at varying scalar parameters.
 [C1083](../claims/Yin_C_A1083_v1.md#statement) defines the graph with a vertical subspace and [approximation in measure by families continuous at one character](../claims/Yin_C_A1083_v1.md#passing-between-measure-and-strong-convergence).
 [C1086](../claims/Yin_C_A1086_v1.md#a-condition-on-solutions) gives the condition on the generation of kernels by exact solutions and [the dimension lost by an individual system](../claims/Yin_C_A1086_v1.md#an-individual-finite-system).
 

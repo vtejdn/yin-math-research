@@ -55,6 +55,10 @@ At each precision choose any rank satisfying the one-modulus inequalities (1) th
 For a characteristic zero limit the tests on abelian and finite cyclic subgroups of [C1140](../claims/Yin_C_A1140_v1.md#decision-reviewed-subgroup-tests) replace the comparison with permutation models.
 In particular, at fixed support and size all rank choices over finite fields of increasing prime characteristic test the complex rank lattice.
 A failure of faithfulness at the first digit can still disappear on normalizing by precision.
+[C1144](../claims/Yin_C_A1144_v1.md#decision-reviewed-valued-orders) computes the limiting ranks for every pattern of scalar orders, including intermediate orders.
+[C1146](../claims/Yin_C_A1146_v1.md#decision-reviewed-logarithmic-orders) recovers them by averaging the quadratic observations on a logarithmic scale.
+[C1148](../claims/Yin_C_A1148_v1.md#decision-reviewed-scalar-realization) realizes every such simultaneous limit with a bounded extension degree at each prescribed accuracy, uniformly over marked groups satisfying the determinant bound.
+The orders before truncation matter, and at a fixed prime one may have to clear a common denominator.
 
 ## Central Obstruction and Key Open Points
 

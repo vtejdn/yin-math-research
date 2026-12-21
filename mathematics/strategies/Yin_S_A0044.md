@@ -66,6 +66,13 @@ Even under `C808`'s hypothesis when $A$ has infinite rational rank and represent
 ## Next Discriminating Step and Decision Conditions
 
 1. **Infinite-rank finite-support confinement in `C808` and integral-rank sufficiency ([D132](../drafts/Yin_D_A0132.md#the-coefficient-comparison-at-a-fixed-subgroup)).**
+   [C1142 (3)](../claims/Yin_C_A1142_v1.md#oscillation-and-specialization) gives a separate way to use excess central functions.
+   Test whether two fields of such functions can satisfy a polynomial relation on a set of positive measure which fails on the whole group of characters, even though their actual generated algebra is a domain.
+   In a domain the zero prime belongs to the support of the measure since every finite product of nonzero elements has positive support.
+   A nonzero element of proper support then supplies a strictly larger prime in the support.
+   For centers that are fields, tripling the list gives the containment needed in (3).
+   [C1147](../claims/Yin_C_A1147_v1.md#decision-reviewed-central-commutations) excludes such a relation for independent coordinates and gives a sufficient test on almost all slices when part of the center is shared.
+   In particular the proposed obstruction needs more than a common field and separate fields in the remaining independent coordinates.
    Test the unscaled case by comparing the joint spectral projections of several nearby characters, allowing the joint eigenspaces to vary.
    A method based solely on a common bound for the cost in C1084 (4) and finite rank in (6) cannot resolve the case of a bounded subsequence of the multipliers.
    Test the [absolutely convergent sum in C1101](../claims/Yin_C_A1101_v1.md#scope) first.
