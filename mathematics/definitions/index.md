@@ -17,6 +17,12 @@ Consumer links identify recorded statement uses, preserved proof versions or com
 [C1063](../claims/Yin_C_A1063_v1.md#definition-of-the-coefficient-tests) separates the tests on original and completed algebras.
 [C1065](../claims/Yin_C_A1065_v1.md#definition-of-oscillation-for-a-state) measures the infinite summand of the weak closure by scalar systems over the norm closure.
 
+[C1066](../claims/Yin_C_A1066_v1.md#the-points-and-their-comparison) defines the order by all gains and gives the [extension test for singular inverses](../claims/Yin_C_A1066_v1.md#extension-across-singular-inverses).
+[C1068](../claims/Yin_C_A1068_v1.md#definition-by-substitution-and-splitting) defines marked observations for either background and the [integral that tests for a potential](../claims/Yin_C_A1068_v1.md#when-a-single-potential-suffices).
+[C1067](../claims/Yin_C_A1067_v1.md#definition-of-the-degree-tests) classifies scale invariant terms in one real variable by degrees.
+[C1069](../claims/Yin_C_A1069_v1.md#statement) tests their extension in a noncommutative example.
+[C1070](../claims/Yin_C_A1070_v1.md#growth-from-coefficients-of-finite-rank) constructs integer terms by [counting negative Laurent coefficients](../claims/Yin_C_A1070_v1.md#counting-the-negative-coefficients).
+
 [L163 v2](../ledger/Yin_L_A0163_v2.md#algebraic-points) specifies which of the matrix inequalities apply to all ranks and when the involution restricts the class of points.
 
 [L163](../ledger/Yin_L_A0163_v1.md#definition-submodular-matrix-functionals) defines coordinate-free submodular and upper-triangularly superadditive functionals on finite rectangular matrices, their conditional increments and upper-triangular defects, and [the scaled tracial logarithmic family](../ledger/Yin_L_A0163_v1.md#definition-scaled-tracial-logarithmic-functionals) uniting positive-scale potentials with tracial Sylvester ranks.

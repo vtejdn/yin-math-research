@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Put the marked and unmarked comparisons in one definition and test what each extra structure contributes. |
+| priority | Determine exactly when a marked point integrates to a potential without assuming bounded operators. Then assemble the common definition and the tests of its scope. |
 | parent | [S50](Yin_S_A0050.md#route) |
 
 ## Mechanism
@@ -39,7 +39,12 @@ Graph projections recover a tracial law of affiliated operators from the remaini
 [C1063](../claims/Yin_C_A1063_v1.md#statement) separates the tests on dense subalgebras from those after completion.
 [C1065](../claims/Yin_C_A1065_v1.md#statement) measures the infinite summand of the weak closure by scalar oscillations using coefficients in the norm closure.
 
-Use a matrix of marked columns and compare fitting problems under affine changes of variables.
-Test whether adding independent systems and splitting the marks recovers the exact gains and the observations of a general state.
-Look for an intrinsic criterion for the marked gains to come from a single potential and determine how this interacts with unbounded observations.
-Compare the costs of keeping a mark, a metric and the limit at zero through examples separating the information they carry.
+[C1066](../claims/Yin_C_A1066_v1.md#decision-reviewed-general-representation) gives the representation on arbitrary algebras, matrix amplification, the order on gains and an exact logarithmic criterion for extending a point across an inverse on the support.
+[C1067](../claims/Yin_C_A1067_v1.md#decision-reviewed-degree-tests) identifies the additional terms in one real variable.
+Adjoint symmetry selects exactly those that extend across positive inverses in this case.
+For noncommuting variables it allows both a [full interval of extensions](../claims/Yin_C_A1069_v1.md#decision-reviewed-inverse-interval) and [failure of existence](../claims/Yin_C_A1070_v1.md#decision-reviewed-single-inverse).
+
+[C1068](../claims/Yin_C_A1068_v1.md#decision-reviewed-marked-systems) obtains the exact gains and the observations of a general bounded state by substitution and splitting the marks.
+Test whether exchange of individual integrated columns at arbitrary backgrounds characterizes the laws of affiliated operators with finite moments, without any bound on the action.
+The issue is to control the original marked observation at zero after recovering the integrated law.
+Test the inverse criterion of C1066 on the unresolved determinant questions when it can provide a new estimate or construction.

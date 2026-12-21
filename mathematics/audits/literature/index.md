@@ -609,3 +609,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Sha77 unaudited discovery overview](Sha77/readme.md#unaudited-discovery-overview) | Dimension of two field extensions under tensor product, with the source scope of the attribution. |
 | [KSV23 unaudited discovery overview](KSV23/readme.md#unaudited-discovery-overview) | Unbounded tracial moments, hermitian squares, resolvents and commutators. |
 | [GN24 unaudited discovery overview](GN24/readme.md#unaudited-discovery-overview) | Operator quotients, closed graphs and functoriality. |
+| [HS19 unaudited discovery overview](HS19/readme.md#unaudited-discovery-overview) | Univariate hermitian matrix polynomials, sums of squares, pole cancellation and determinant representations. |
