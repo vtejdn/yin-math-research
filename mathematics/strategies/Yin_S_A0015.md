@@ -40,7 +40,10 @@ The equivariant complexes of [ES09](../audits/literature/ES09/Yin_U001.md#es09-u
 These arguments require no sofic approximation.
 For unitary actions in every dimension [C1112](../claims/Yin_C_A1112_v1.md#decision-reviewed-sphere-sections) identifies the rank limit with the tracial rank on the dual sphere and approximates the graph and kernel projections.
 [C1113](../claims/Yin_C_A1113_v1.md#decision-reviewed-quadratic-partners) puts the analytic rank of any nonzero linear form in five variables above \(101/200\).
-A quadratic right annihilator would itself have to admit a quadratic right annihilator.
+[C1118](../claims/Yin_C_A1118_v1.md#decision-reviewed-graded-extension) gives extension of graded maps into kernels across quotients growing more slowly than degree \(r-2\), without a domain hypothesis.
+[C1120](../claims/Yin_C_A1120_v1.md#decision-reviewed-twist-descent) brings both extreme optimal projections of every unitary twist back to the group division ring.
+It excludes a zero product of nonzero linear forms in every dimension.
+For a nonzero linear form the space of quadratic right annihilators has dimension zero in five variables and at most one in six, with the same result on the left.
 In arbitrary dimension, [C456](../claims/Yin_C_A0456_v1.md#statement) excludes scalar zero products whenever the action on $H^{\mathrm{ab}}\otimes\mathbb Q$ has elementary amenable image, augmentation powers separate $H$, and $d(Q)=1$ (giving integer ranks on $G$ for sofic $Q$ when split or $Z(H)=1$), [C433](../claims/Yin_C_A0433_v1.md#decision-reviewed-virtual-tree-quotients) preserves denominator divisibility for finite-image actions over virtual tree quotients, [C711](../claims/Yin_C_A0711_v1.md#decision-full-reviewed-scope) gives $D_G=R_G$ whenever $D(G)$ and $d(G)<\infty$ hold, and [C830](../claims/Yin_C_A0830_v1.md#decision-reviewed-ordered-approximation) together with [C831](../claims/Yin_C_A0831_v1.md#decision-partial-review) transfers rank-closure equality $\overline{D_G}^{\,\mathrm{rk}}=\overline{R_G}^{\,\mathrm{rk}}$ and arbitrarily small-deficit rational subprojections across right-ordered amenable and elementary amenable quotients $Q$ without dimension-$4$, nilpotence, or $\operatorname{Tor}_1$ hypotheses.
 
 ## Central Obstruction and Key Open Points
@@ -51,12 +54,12 @@ For nonsplit extensions over sofic towers, the prime-power kernel quotient formu
 ## Next Discriminating Step and Decision Conditions
 
 Test in five and six variables whether division-ring degree bounds on new kernel generators exclude the square-summable relative Betti gaps required by [C430 (3)](../claims/Yin_C_A0430_v1.md#decision-reviewed-graded-rank-tests) on actual twisted actions over group division rings.
-In five variables test whether simultaneous kernel growth for a linear form and a quadratic right annihilator is compatible with the cuts of both forms.
+For a linear form in five variables start the search for an annihilator at degree three and test the ranks of the successive symmetric extensions over the division ring.
 In higher degrees compare dimensions of new generators with the lower bound on multiplication from [C1116 (1)](../claims/Yin_C_A1116_v1.md#statement).
 In arbitrary dimension [C1106](../claims/Yin_C_A1106_v1.md#decision-reviewed-optimal-law) identifies the distribution minimizing every continuous convex trace under scaling.
 It also recovers the optimal projections at every weight in the original algebra, unchanged in tracial ultrapowers.
-Test whether the product of two linear forms can vanish while all these cuts are compatible with the dimensions of their symmetric and alternating partners.
-A bound forcing rank at least the trace of the input projection for every column would exclude linear pairs by the exchange moment test.
+Test whether the optimal cuts in C1120 force higher symmetric powers to have the ranks of ordinary multiplication by a nonzero polynomial.
+The estimate on negative-degree maps in C1118 gives a second test on how much of a kernel can be omitted by generators of bounded degree.
 In parallel, test whether higher quotient-relation terms in nonsplit abelian towers can be controlled when the first $\operatorname{Tor}$ quotient in [C432](../claims/Yin_C_A0432_v1.md#decision-reviewed-abelian-towers) is nonzero.
 Continue if five-variable twisted actions over group division rings enforce degree bounds excluding `C430`'s gap pattern or relax `C432`'s Tor condition; pause or narrow the dimension-five branch if an actual group division-ring action realizes the `C430` gap pattern.
 

@@ -35,8 +35,13 @@ It gives equivalent [positive form coordinates](../claims/Yin_C_A1072_v1.md#quad
 [C1106](../claims/Yin_C_A1106_v1.md#optimal-law-and-optimal-projections) gives one spectral family for all weighted rank losses and [an iteration recovering both the law and the projections](../claims/Yin_C_A1106_v1.md#an-iteration-with-bounded-inverses).
 [C1111](../claims/Yin_C_A1111_v1.md#graph-families) describes the quadratic points without the condition at zero by dimensions of graphs and their orthogonality relations, including [both endpoint masses](../claims/Yin_C_A1111_v1.md#vertical-and-horizontal-parts).
 [C1115](../claims/Yin_C_A1115_v1.md#graph-laws-on-a-regular-closure) describes these laws on a regular closure using traces on its bounded algebra and identifies [the effect of central changes of density](../claims/Yin_C_A1115_v1.md#changing-the-trace).
+[C1117](../claims/Yin_C_A1117_v1.md#statement) identifies the commutative graph spectrum with probability measures on the characters of the algebra of graph entries.
+[C1121](../claims/Yin_C_A1121_v1.md#places-and-graph-laws) identifies the laws on a division ring with integral scalar vertical dimensions by their places and residue laws.
+[C1122](../claims/Yin_C_A1122_v1.md#computing-the-valuation) computes the place for the graph observations of [a free group extension](../claims/Yin_C_A1119_v1.md#statement).
 [C1112](../claims/Yin_C_A1112_v1.md#polynomials-with-affiliated-coefficients) defines the sphere realization of twisted polynomials and [its rank comparison](../claims/Yin_C_A1112_v1.md#a-bound-in-each-degree).
 [C1116](../claims/Yin_C_A1116_v1.md#statement) specifies compatibility of a representation with a division ring and [the two dimensions of its subbimodules](../claims/Yin_C_A1116_v1.md#left-and-right-dimensions).
+[C1120](../claims/Yin_C_A1120_v1.md#matrix-substitutions) compares ranks at finite matrix substitutions with the dimensions lost by common subspaces.
+[C1123](../claims/Yin_C_A1123_v1.md#two-orders-of-conditioning) compares the conditional spectral projections before and after a unitary twist.
 [C1083](../claims/Yin_C_A1083_v1.md#statement) defines the graph with a vertical subspace and [approximation in measure by families continuous at one character](../claims/Yin_C_A1083_v1.md#passing-between-measure-and-strong-convergence).
 [C1086](../claims/Yin_C_A1086_v1.md#a-condition-on-solutions) gives the condition on the generation of kernels by exact solutions and [the dimension lost by an individual system](../claims/Yin_C_A1086_v1.md#an-individual-finite-system).
 

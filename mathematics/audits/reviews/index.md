@@ -1049,6 +1049,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1069](Yin_R_A1069_v1.md#finding) | Sphere rank comparisons and quadratic annihilators of linear forms | [v1](Yin_R_A1069_v1.md) |
 | [Yin_R_A1070](Yin_R_A1070_v1.md#finding) | Vertical parts of inverse graphs and central rank discontinuities | [v1](Yin_R_A1070_v1.md) |
 | [Yin_R_A1071](Yin_R_A1071_v1.md#finding) | Equivariant Betti inequalities and domains over division rings | [v1](Yin_R_A1071_v1.md) |
+| [Yin_R_A1072](Yin_R_A1072_v1.md#finding) | Commutative graph laws and tests of algebraicity over an abelian group | [v1](Yin_R_A1072_v1.md) |
+| [Yin_R_A1073](Yin_R_A1073_v1.md#finding) | Extension across small Hilbert differences and a boundary graph law on a free group algebra | [v1](Yin_R_A1073_v1.md) |
+| [Yin_R_A1074](Yin_R_A1074_v1.md#finding) | Optimal cuts for unitary twists and the matrix substitution formula | [v1](Yin_R_A1074_v1.md) |
+| [Yin_R_A1075](Yin_R_A1075_v1.md#finding) | Residue laws on division rings and joint graph limits of the free group sections | [v1](Yin_R_A1075_v1.md) |
+| [Yin_R_A1076](Yin_R_A1076_v1.md#finding) | Conditioning by intersections and covariance under unitary twists | [v1](Yin_R_A1076_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
