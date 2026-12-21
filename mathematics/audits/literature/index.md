@@ -611,3 +611,6 @@ Mathematical content, source inspections, finite computation limits and review r
 | [GN24 unaudited discovery overview](GN24/readme.md#unaudited-discovery-overview) | Operator quotients, closed graphs and functoriality. |
 | [HS19 unaudited discovery overview](HS19/readme.md#unaudited-discovery-overview) | Univariate hermitian matrix polynomials, sums of squares, pole cancellation and determinant representations. |
 | [FY26 unaudited discovery overview](FY26/readme.md#unaudited-discovery-overview) | Permanental roots, the rotated semicircle law and the Gaussian weighted norm criterion. |
+| [DT19/Yin_U001](DT19/Yin_U001.md#dt19-u001) and [DT19 unaudited discovery overview](DT19/readme.md#unaudited-discovery-overview) | Projective singular values, rotations and a check of the diagonal example in Remark 5.3. |
+| [ST14 unaudited discovery overview](ST14/readme.md#unaudited-discovery-overview) | Conjugacy lengths and normal subgroups of ultraproducts of compact simple groups. |
+| [Eti22/Yin_U001](Eti22/Yin_U001.md#eti22-u001) and [Eti22 unaudited discovery overview](Eti22/readme.md#unaudited-discovery-overview) | Compact matrix groups, simple factors, automorphisms, central covers and their finite types. |

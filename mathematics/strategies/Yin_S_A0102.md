@@ -15,7 +15,7 @@ author: Yin
 | --- | --- |
 | parent | [S13](Yin_S_A0013.md#route) |
 | disposition | active |
-| priority | Determine which information in the local algebra is needed to continue the first variation, and test the necessity of the positive spectral exponent for central supports. |
+| priority | Determine when the limiting horizontal solutions lift through further orders at a rank change and when vanishing to all orders forces an actual kernel. |
 
 ## Feedback and lineage
 
@@ -39,12 +39,21 @@ One suitable realization per central support suffices in the resulting rationali
 Neither the algebraic hypotheses on twisted fibers nor this choice of realization follows here from torsion-freeness.
 The assumption on nilpotence indices is needed for the reduction to such a support, independently of the local singular-value calculation.
 
+[C1083](../claims/Yin_C_A1083_v1.md#decision-reviewed-critical-graphs) gives the full limiting graph at the first power of the angular distance for an undistorted generator, including the derivative of a zero relation through an unbounded pivot.
+The local hypotheses in C1080 give all orders.
+[C1086](../claims/Yin_C_A1086_v1.md#decision-reviewed-rectangular-lifts) replaces the inner inverses by exact solutions generating each kernel up to arbitrarily small dimension loss.
+Its rectangular recursion retains the old output, giving an additive estimate for the total loss.
+For an amenable quotient, even with a distorted generator, all orders and the limiting actual kernel follow from finite compressions with error independent of scale.
+For an individual system one column nonzero at the boundary with zero output there after division by the required power already contradicts the corresponding power estimate on the side where the nullity is zero.
+
 ## Next Discriminating Step and Decision Conditions
 
-Recover the whole limiting graph at the critical scales, since only its horizontal and vertical masses enter the current estimate.
-Test whether its first derivative gives the algebraic lifting condition at the next order or identifies an obstruction in the kernel of the universal localization.
+At a two-level change with zero on one side, test for a single column in [C1086 (4)](../claims/Yin_C_A1086_v1.md#an-individual-finite-system) at arbitrarily high orders.
+For the reverse implication, compare the meet of the limiting horizontal projections with the actual nullity under a weaker assumption than a power estimate.
+In the presence of relations modulo their squares, test whether the derivative of [C1083 (7)](../claims/Yin_C_A1083_v1.md#a-derivative-of-vanishing-rational-expressions) allows a second lift.
 A proof restricted to a direct product must improve the [existing direct-product result](../claims/Yin_C_A0132_v1.md#statement) to merit a further allocation.
 
 ## Evidence Pointers
 
 [Central support obstruction](../claims/Yin_C_A0788_v1.md#decision-reviewed-maximal-ideals), [successive powers of a central difference](../claims/Yin_C_A0766_v1.md#decision-reviewed-central-coefficients), [first variation and higher scales](../claims/Yin_C_A1080_v1.md#statement) and [R1037](../audits/reviews/Yin_R_A1037_v1.md#finding).
+[Graph convergence and the derivative](../claims/Yin_C_A1083_v1.md#statement) with [R1040](../audits/reviews/Yin_R_A1040_v1.md#finding) and [finite solution systems](../claims/Yin_C_A1086_v1.md#statement) with [R1044](../audits/reviews/Yin_R_A1044_v1.md#finding).

@@ -1017,6 +1017,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1037](Yin_R_A1037_v1.md#finding) | Singular values at a change of rank over a central circle | [v1](Yin_R_A1037_v1.md) |
 | [Yin_R_A1038](Yin_R_A1038_v1.md#finding) | Measuring the subgroup of an abelian function by two unitary representations | [v1](Yin_R_A1038_v1.md) |
 | [Yin_R_A1039](Yin_R_A1039_v1.md#finding) | Averaged kernel entries and polynomial rank bounds over the complex rank closure | [v1](Yin_R_A1039_v1.md) |
+| [Yin_R_A1040](Yin_R_A1040_v1.md#finding) | Critical graph limits and a derivative for vanishing rational expressions | [v1](Yin_R_A1040_v1.md) |
+| [Yin_R_A1041](Yin_R_A1041_v1.md#finding) | Uniform rank bounds on an infinite abelian subgroup and descent by congruent characters | [v1](Yin_R_A1041_v1.md) |
+| [Yin_R_A1042](Yin_R_A1042_v1.md#finding) | Relator estimates in representations of products of unitary groups of bounded degree | [v1](Yin_R_A1042_v1.md) |
+| [Yin_R_A1043](Yin_R_A1043_v1.md#finding) | Minimum intersection of the character kernels in the sign change example | [v1](Yin_R_A1043_v1.md) |
+| [Yin_R_A1044](Yin_R_A1044_v1.md#finding) | Graph and kernel limits from approximate generation of exact solutions | [v1](Yin_R_A1044_v1.md) |
+| [Yin_R_A1045](Yin_R_A1045_v1.md#finding) | Finite replacement on a normal subgroup in compact unitary models | [v1](Yin_R_A1045_v1.md) |
+| [Yin_R_A1046](Yin_R_A1046_v1.md#finding) | Central character bounds on modular factorizations and rationally invertible negative examples | [v1](Yin_R_A1046_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
