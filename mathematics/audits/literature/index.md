@@ -666,3 +666,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Koo22 unaudited discovery overview](Koo22/readme.md#unaudited-discovery-overview) | Boundary ideals and the envelope of the minimal tensor product of operator systems. |
 | [vS26b unaudited discovery overview](vS26b/readme.md#unaudited-discovery-overview) | Gapped homotopies of operator systems with a possible zero eigenspace. |
 | [vS26c unaudited discovery overview](vS26c/readme.md#unaudited-discovery-overview) | Winding numbers at fixed size and their behavior under identity stabilization. |
+| [Rea17 unaudited discovery overview](Rea17/readme.md#unaudited-discovery-overview) | Polynomial resolutions, stable bundle classes and compactly supported Wannier functions. |
