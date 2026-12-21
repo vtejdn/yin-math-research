@@ -34,6 +34,15 @@ Agreement of the filtrations is then equivalent to \(E_G\cap L^0(\mathcal N(J))=
 This step requires neither a determinant bound nor a denominator bound.
 It leaves the intersection for each such inclusion to be verified.
 
+[C1126](../claims/Yin_C_A1126_v1.md#decision-reviewed-graph-coefficients) permits the two ends of an edge to use the same larger intersection ring.
+For doubles and extensions centralizing a subgroup the matching is automatic.
+With rank-closed vertex regular closures, support alone then yields the rank group and the transfer of equality of division and regular closures.
+Common equalizers admit an ambient group built from copies permuted by automorphisms, with a bound in terms of mixed powers.
+[C1127](../claims/Yin_C_A1127_v1.md#decision-reviewed-subgroup-tests) gives finite tests for the entire curve of optimal losses.
+One finite-index overgroup suffices for a separable subgroup at a fixed rank denominator.
+Under the division hypothesis one can also impose finitely many intertwining equations for a given projection, including the stated centralizer cases.
+[C1128](../claims/Yin_C_A1128_v1.md#transporting-subalgebras) uses approximation of the individual optimal edge projections by finite systems to prove greatestness over the original coefficient ring.
+
 ## Central Obstruction and Key Open Points
 
 On arbitrary nonsofic torsion-free vertices lacking a determinant bound and admitting no nontrivial finite-dimensional unitary representations (such as intermediate stages in Chiodo's universal finitely presented tower $U\hookrightarrow V_*$ of [C413](../claims/Yin_C_A0413_v1.md#recursive-torsion-free-quotients-and-two-fixed-words) and [C561](../claims/Yin_C_A0561_v1.md#statement), targeted step-by-step in child [Yin_S_A0014](Yin_S_A0014.md#route)), cyclic or benign-free affiliated intersection $D_V\cap L^0(\mathcal N(C))=D_C$ remains open without conditional determinant-class hypotheses ([C737](../claims/Yin_C_A0737_v1.md#graphs-without-a-failure-hypothesis)).
@@ -41,6 +50,10 @@ In the infinite-rank virtually abelian edge case of [C808](../claims/Yin_C_A0808
 On multi-tree products, off-diagonal trace cancellation when an inducing free support $L$ has nontrivial stabilizers on a conjugated tree ([C667](../claims/Yin_C_A0667_v1.md#orthogonal-complements), [D97](../drafts/Yin_D_A0097.md#an-alternative-for-a-freely-acting-subgroup)) and order-three transitive permutations of three trees ([D88](../drafts/Yin_D_A0088.md#duals-of-the-actual-relation-modules)) remain open, and one-ended groups without splittings remain outside Bass--Serre permanence altogether.
 
 ## Next Discriminating Step and Decision Conditions
+
+Test the projection comparison on the diagonal orbit of a vector in the permutation representation on the edge cosets.
+Its tensor powers have the same orbit, but the finite-dimensional bound of C1120 is unavailable for an infinite orbit.
+A comparison without that bound would remove the separation requirement in the double.
 
 Test whether finite tracial models on representation-trivial HNN or amalgam vertices admit moving positive-trace joint eigenspaces along an algebraic arc discharging [C807](../claims/Yin_C_A0807_v1.md#decision-reviewed-character-arc) without `D(V)` or individual determinant class.
 In parallel, test whether non-free second-tree stabilizer cancellation holds in [C667 (29)](../claims/Yin_C_A0667_v1.md#orthogonal-complements) beyond freely acting subgroups ([D97](../drafts/Yin_D_A0097.md#an-alternative-for-a-freely-acting-subgroup)).

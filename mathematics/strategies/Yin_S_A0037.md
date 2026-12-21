@@ -36,6 +36,14 @@ Under all-power $D^\infty(G)$, both $\mathrm{SF}_+(G^b)$ ([C473](../claims/Yin_C
 From single-copy $D(G)$ alone, [C663](../claims/Yin_C_A0663_v1.md#decision-reviewed-compatible-ranks), [C673](../claims/Yin_C_A0673_v1.md#decision-reviewed-prime-contributions), and [C738](../claims/Yin_C_A0738_v1.md#decision-reviewed-modular-inverses) construct compatible Sylvester matrix ranks across all $(\mathbb Z/p^a\mathbb Z)G$ whose cumulative prime-weighted deficit is bounded by $\mathcal P_G$ and whose common zero set on $\mathcal E_p(G)$ equals $\ker\mathrm{ev}_p$.
 Using conjugation isolation, Følner multipliers, Vandermonde coset bounds, and nilpotent ideal intersections ([C638](../claims/Yin_C_A0638_v1.md#decision-reviewed-centralizer-restriction), [C646](../claims/Yin_C_A0646_v1.md#decision-reviewed-multipliers), [C678](../claims/Yin_C_A0678_v1.md#decision-reviewed-bounded-torsion)–[C690](../claims/Yin_C_A0690_v1.md#decision-reviewed-nilpotent-ideal-intersection), [C704](../claims/Yin_C_A0704_v1.md#decision-reviewed-coset-comparisons), [C739](../claims/Yin_C_A0739_v1.md#decision-reviewed-lamp-comparisons)), single-copy $D(G)$ already proves $\mathrm{EF}_p(G)$ when the sofic radical $S(G)$ is torsion-free elementary amenable (or bounded-torsion elementary amenable / locally finite abelian-by-torsion-free elementary amenable), proves $\mathrm{SF}_+(G)$ when $S(G)$ is virtually solvable or hyperabelian, and excludes all nonzero zero-ideal elements of support size at most four when $G$ has no $p$-torsion ([C752](../claims/Yin_C_A0752_v1.md#decision-reviewed-short-supports)).
 
+[C1125](../claims/Yin_C_A1125_v1.md#decision-reviewed-finite-tests) constructs uniform finite group evaluations for free letters commuting with any ranked coefficient ring.
+[C1128](../claims/Yin_C_A1128_v1.md#decision-reviewed-relative-continuity) identifies this greatest extension with the tracial tensor product, including for varying unbounded coefficients.
+[C1129](../claims/Yin_C_A1129_v1.md#decision-reviewed-triangular-tests) shows that the modular inverse assertion alone passes to every HNN extension centralizing a subgroup.
+The two implications between rational evaluations each pass from one copy to its product with a free group, and also to free products with a free group under the stated conjugacy or finite separation conditions.
+On all powers they pass to graph products with no separation hypothesis when the required mixed products have the property.
+The common test in (4) uses only products of rational values from successive copies.
+An arbitrary pivot coupling those copies is outside this calculation.
+
 ## Central Obstruction and Key Open Points
 
 Three concrete gaps separate single-copy $D(G)$ from universal $D^\infty(G)$, $\mathrm{EF}_p(G)$, and $\mathrm{SF}_+(G)$:
@@ -45,6 +53,10 @@ Three concrete gaps separate single-copy $D(G)$ from universal $D^\infty(G)$, $\
 
 <a id="next-step-and-decision-conditions"></a>
 ## Next Discriminating Step and Decision Conditions
+
+Test whether the successive copies in [C1129 (4)](../claims/Yin_C_A1129_v1.md#linearization-at-the-identity) can separate an analytic zero with a nonzero leading digit on one group.
+Conjugation separates positions with infinite orbits, but does not give the commuting copies in the interpolation of [C591 v2](../claims/Yin_C_A0591_v2.md#interpolation-on-the-support).
+A test for arbitrary pivots over two commuting factors would address the mixed product problem.
 
 1. **Extend compatible-rank zero-ideal recursion beyond four terms and audit local $p$-series ([C752](../claims/Yin_C_A0752_v1.md#decision-reviewed-short-supports), [D110](../drafts/Yin_D_A0110.md#a-three-term-obstruction-to-lifting-the-ideal-argument-and-a-rank-test-by-powers)).**
    Test translated-conjugate subtraction on minimal zero-ideal supports of size $\ge 5$ (including supports generating subgroups with no abelian normal subgroup) and audit the $O_p(\log^2(2+s))$ character selector on the solvable double-obstruction group of `D110`.

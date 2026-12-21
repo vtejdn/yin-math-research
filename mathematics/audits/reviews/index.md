@@ -1054,6 +1054,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1074](Yin_R_A1074_v1.md#finding) | Optimal cuts for unitary twists and the matrix substitution formula | [v1](Yin_R_A1074_v1.md) |
 | [Yin_R_A1075](Yin_R_A1075_v1.md#finding) | Residue laws on division rings and joint graph limits of the free group sections | [v1](Yin_R_A1075_v1.md) |
 | [Yin_R_A1076](Yin_R_A1076_v1.md#finding) | Conditioning by intersections and covariance under unitary twists | [v1](Yin_R_A1076_v1.md) |
+| [Yin_R_A1077](Yin_R_A1077_v1.md#finding) | Equality in symmetric extension and the five- and six-variable exclusions (C1124). | [v1](Yin_R_A1077_v1.md) |
+| [Yin_R_A1078](Yin_R_A1078_v1.md#finding) | Uniform triangular and finite group evaluations of free variables for arbitrary ranks (C1125). | [v1](Yin_R_A1078_v1.md) |
+| [Yin_R_A1079](Yin_R_A1079_v1.md#finding) | Subgroup support, matching graph coefficients and finite tests for optimal projections (C1126 and C1127). | [v1](Yin_R_A1079_v1.md) |
+| [Yin_R_A1080](Yin_R_A1080_v1.md#finding) | Relative rank convergence, the tracial tensor law and transport comparisons (C1128). | [v1](Yin_R_A1080_v1.md) |
+| [Yin_R_A1081](Yin_R_A1081_v1.md#finding) | Rational identities in both evaluations on centralizing extensions and graph products (C1129). | [v1](Yin_R_A1081_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

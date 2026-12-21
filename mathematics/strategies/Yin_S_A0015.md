@@ -43,7 +43,9 @@ For unitary actions in every dimension [C1112](../claims/Yin_C_A1112_v1.md#decis
 [C1118](../claims/Yin_C_A1118_v1.md#decision-reviewed-graded-extension) gives extension of graded maps into kernels across quotients growing more slowly than degree \(r-2\), without a domain hypothesis.
 [C1120](../claims/Yin_C_A1120_v1.md#decision-reviewed-twist-descent) brings both extreme optimal projections of every unitary twist back to the group division ring.
 It excludes a zero product of nonzero linear forms in every dimension.
-For a nonzero linear form the space of quadratic right annihilators has dimension zero in five variables and at most one in six, with the same result on the left.
+[C1124](../claims/Yin_C_A1124_v1.md#decision-reviewed-symmetric-growth) propagates equality under symmetric extension and forces binomial divisibility of the starting dimension.
+A nonzero linear form has no homogeneous annihilator on either side through degree five in five variables or degree two in six variables.
+In dimension six the last exclusion uses a forced alternating chain whose seventh term cannot occur in a minimal resolution of the truncated module.
 In arbitrary dimension, [C456](../claims/Yin_C_A0456_v1.md#statement) excludes scalar zero products whenever the action on $H^{\mathrm{ab}}\otimes\mathbb Q$ has elementary amenable image, augmentation powers separate $H$, and $d(Q)=1$ (giving integer ranks on $G$ for sofic $Q$ when split or $Z(H)=1$), [C433](../claims/Yin_C_A0433_v1.md#decision-reviewed-virtual-tree-quotients) preserves denominator divisibility for finite-image actions over virtual tree quotients, [C711](../claims/Yin_C_A0711_v1.md#decision-full-reviewed-scope) gives $D_G=R_G$ whenever $D(G)$ and $d(G)<\infty$ hold, and [C830](../claims/Yin_C_A0830_v1.md#decision-reviewed-ordered-approximation) together with [C831](../claims/Yin_C_A0831_v1.md#decision-partial-review) transfers rank-closure equality $\overline{D_G}^{\,\mathrm{rk}}=\overline{R_G}^{\,\mathrm{rk}}$ and arbitrarily small-deficit rational subprojections across right-ordered amenable and elementary amenable quotients $Q$ without dimension-$4$, nilpotence, or $\operatorname{Tor}_1$ hypotheses.
 
 ## Central Obstruction and Key Open Points
@@ -54,7 +56,8 @@ For nonsplit extensions over sofic towers, the prime-power kernel quotient formu
 ## Next Discriminating Step and Decision Conditions
 
 Test in five and six variables whether division-ring degree bounds on new kernel generators exclude the square-summable relative Betti gaps required by [C430 (3)](../claims/Yin_C_A0430_v1.md#decision-reviewed-graded-rank-tests) on actual twisted actions over group division rings.
-For a linear form in five variables start the search for an annihilator at degree three and test the ranks of the successive symmetric extensions over the division ring.
+For a linear form in five variables the first possible degree of an annihilator is now six.
+Test whether the complement dimensions forced by the opposite factor extend the alternating complex even when the exchange inequality in C1124 is strict.
 In higher degrees compare dimensions of new generators with the lower bound on multiplication from [C1116 (1)](../claims/Yin_C_A1116_v1.md#statement).
 In arbitrary dimension [C1106](../claims/Yin_C_A1106_v1.md#decision-reviewed-optimal-law) identifies the distribution minimizing every continuous convex trace under scaling.
 It also recovers the optimal projections at every weight in the original algebra, unchanged in tracial ultrapowers.

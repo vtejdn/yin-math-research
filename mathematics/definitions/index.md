@@ -42,6 +42,11 @@ It gives equivalent [positive form coordinates](../claims/Yin_C_A1072_v1.md#quad
 [C1116](../claims/Yin_C_A1116_v1.md#statement) specifies compatibility of a representation with a division ring and [the two dimensions of its subbimodules](../claims/Yin_C_A1116_v1.md#left-and-right-dimensions).
 [C1120](../claims/Yin_C_A1120_v1.md#matrix-substitutions) compares ranks at finite matrix substitutions with the dimensions lost by common subspaces.
 [C1123](../claims/Yin_C_A1123_v1.md#two-orders-of-conditioning) compares the conditional spectral projections before and after a unitary twist.
+[C1124](../claims/Yin_C_A1124_v1.md#statement) describes equality and divisibility in the growth of a symmetric extension of a column space.
+[C1125](../claims/Yin_C_A1125_v1.md#uniform-finite-tests) constructs uniform finite group tests of the greatest extension of a rank to free letters commuting with the coefficients.
+[C1126](../claims/Yin_C_A1126_v1.md#support-in-a-subgroup) defines the subgroup support property for conditional projections and the common coefficient ring on an edge.
+[C1127](../claims/Yin_C_A1127_v1.md#the-whole-family-from-one-denominator) gives finite tests for the full optimization curve.
+[C1128](../claims/Yin_C_A1128_v1.md#a-relative-continuity-criterion) relates convergence of ranks to greatestness over a fixed restriction and [identifies the tensor law](../claims/Yin_C_A1128_v1.md#tensor-products-with-free-groups).
 [C1083](../claims/Yin_C_A1083_v1.md#statement) defines the graph with a vertical subspace and [approximation in measure by families continuous at one character](../claims/Yin_C_A1083_v1.md#passing-between-measure-and-strong-convergence).
 [C1086](../claims/Yin_C_A1086_v1.md#a-condition-on-solutions) gives the condition on the generation of kernels by exact solutions and [the dimension lost by an individual system](../claims/Yin_C_A1086_v1.md#an-individual-finite-system).
 
