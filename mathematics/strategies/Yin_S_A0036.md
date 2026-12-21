@@ -42,6 +42,12 @@ For groups in \(\mathcal P_0\), [S103](Yin_S_A0103.md#route) separates the reali
 The [square complex construction of C1167](../claims/Yin_C_A1167_v1.md#decision-reviewed-square-actions) gives the sharp denominator even for the branching prime two in the groups of Kropholler and Vankov.
 It preserves the finite-subgroup bound by lifting just the required finite relations.
 This argument applies to finite group-ring matrices on all finite powers.
+[C1177](../claims/Yin_C_A1177_v1.md#decision-reviewed-special-twists) gives the exact answer for every multiplier on a virtually compact special group.
+It also covers a good normal subgroup of finite index of finite classifying type with the specified elementary amenable kernel and outer action over a compact special group.
+One must preserve projective dimensions on finite \(p\)-subgroups when passing to elementary amenable quotients.
+[C1174](../claims/Yin_C_A1174_v1.md#decision-reviewed-extension-descent) keeps the entire coefficient kernel in that passage, and [C1175](../claims/Yin_C_A1175_v1.md#decision-reviewed-twisted-transfer) recovers the twisted regular ranks.
+The [examples in C1173](../claims/Yin_C_A1173_v1.md#decision-reviewed-cyclic-tests) give every divisor of \(d\) as the ratio of the two sharp denominators for spectral cuts and finite support, already in dimension two.
+Thus even a sharp bound on the assembly trace can leave all the excess to eliminate.
 For the cyclic quotients of [C756](../claims/Yin_C_A0756_v1.md#decision-reviewed-cyclic-separation), [C1166](../claims/Yin_C_A1166_v1.md#decision-reviewed-twisted-polynomials) bounds the denominator at each character by its order.
 A nonconstant affine alternative realized on an open interval would give a counterexample at every sufficiently large prime order by taking a character projection and a parameter strictly inside that interval.
 The remaining issue is realization by a finite group-ring matrix.

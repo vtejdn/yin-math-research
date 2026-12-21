@@ -653,7 +653,16 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Sch04 unaudited discovery overview](Sch04/readme.md#unaudited-discovery-overview) | Passage between real and complex assembly. |
 | [Hug21 unaudited discovery overview](Hug21/readme.md#unaudited-discovery-overview) | Equivariant homology, real K-groups of finite stabilizers and the grading convention. |
 | [Ago13 unaudited discovery overview](Ago13/readme.md#unaudited-discovery-overview) | Virtual specialness and linearity for cubulated hyperbolic groups. |
-| [Sch14a unaudited discovery overview](Sch14a/readme.md#unaudited-discovery-overview) | Integral matrix ranks for virtually cocompact special groups. |
+| [Sch14b unaudited discovery overview](Sch14b/readme.md#unaudited-discovery-overview) | Integral matrix ranks for virtually cocompact special groups. |
 | [BOT13 unaudited discovery overview](BOT13/readme.md#unaudited-discovery-overview) | Uniform perturbations of the regular representation of a free group. |
 | [BH99 unaudited discovery overview](BH99/readme.md#unaudited-discovery-overview) | CAT(0) complexes, group actions and the flat plane theorem. |
 | [HW12 unaudited discovery overview](HW12/readme.md#unaudited-discovery-overview) | Artin cube complexes, specialness and combinatorial local isometries. |
+| [MM99b/Yin_U001](MM99b/Yin_U001.md#mm99b-u001) and [MM99b unaudited discovery overview](MM99b/readme.md#unaudited-discovery-overview) | Orbifold multipliers, the untwisted comparison at a cone of order two and the spin obstruction. |
+| [Lan15 unaudited discovery overview](Lan15/readme.md#unaudited-discovery-overview) | Index, descent and the comparison of analytical assembly maps. |
+| [Sch05b unaudited discovery overview](Sch05b/readme.md#unaudited-discovery-overview) | Index pairings of vector bundles with trace coefficients. |
+| [vS24 unaudited discovery overview](vS24/readme.md#unaudited-discovery-overview) | Hermitian forms, the envelope and stabilization of operator systems. |
+| [vS26 unaudited discovery overview](vS26/readme.md#unaudited-discovery-overview) | Small operator systems and homotopy at a fixed matrix size. |
+| [Kav14 unaudited discovery overview](Kav14/readme.md#unaudited-discovery-overview) | Unitaries generating the ambient algebra and the envelope. |
+| [Koo22 unaudited discovery overview](Koo22/readme.md#unaudited-discovery-overview) | Boundary ideals and the envelope of the minimal tensor product of operator systems. |
+| [vS26b unaudited discovery overview](vS26b/readme.md#unaudited-discovery-overview) | Gapped homotopies of operator systems with a possible zero eigenspace. |
+| [vS26c unaudited discovery overview](vS26c/readme.md#unaudited-discovery-overview) | Winding numbers at fixed size and their behavior under identity stabilization. |

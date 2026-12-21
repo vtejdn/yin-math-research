@@ -216,8 +216,8 @@ Suppose \(d<\infty\).
 Least common multiples multiply on finite direct products with bounded torsion.
 Each finite subgroup embeds in the product of its projections, and products of finite subgroups attain the required valuations prime by prime.
 In particular \(\ell(P_R^j)\) divides \(d^j\), since finite subgroups of \(P_R\) embed in \(G\).
-[Schreve's Theorem 1.2](../literature/pdf/Sch14a--arxiv-v2.pdf#page=2) applies to every \(P_R^j\).
-In the [integral formulation on p. 1](../literature/pdf/Sch14a--arxiv-v2.pdf#page=1) this gives the kernel lattice with denominator \(\ell(P_R)^j\).
+[Schreve's Theorem 1.2](../literature/pdf/Sch14b--arxiv-v2.pdf#page=2) applies to every \(P_R^j\).
+In the [integral formulation on p. 1](../literature/pdf/Sch14b--arxiv-v2.pdf#page=1) this gives the kernel lattice with denominator \(\ell(P_R)^j\).
 Padding a rectangular matrix to square adds only an integer to the kernel dimension.
 Subtracting the kernel dimension from the input width gives the same lattice for ranks.
 On \(P_R\), [C905](Yin_C_A0905_v1.md#decision-reviewed-power-growth) thus gives the complex rank lattice with denominator \(\ell(P_R)\) and hence also with denominator \(d\).
@@ -241,7 +241,7 @@ The computation of the denominator uses no periodicity of the branch set.
 
 I checked the cited link and topology results in Leary's [arXiv v3](../audits/literature/Lea13/readme.md#yin), including the use of the CW topology without local finiteness, and the statement of the Flat Plane Theorem on printed p. 400 of Bridson and Haefliger.
 I checked the proper-action and quasi-isometry hypotheses in Corollaries 5.4.2 and 7.2.13 of Löh's author draft and the two separate hypotheses on p. 1 of [Agol's arXiv v1](../audits/literature/Ago13/readme.md#yin).
-I used [Schreve's arXiv v2](../audits/literature/Sch14a/readme.md#yin) for the integral matrix statement and the published definitions of Haglund and Wise for products.
+I used [Schreve's arXiv v2](../audits/literature/Sch14b/readme.md#yin) for the integral matrix statement and the published definitions of Haglund and Wise for products.
 I checked the description of \(Y_W\) and the stabilizers against printed pp. 105–107 of Kropholler and Vankov.
 I use the external theorems at the level of their statements and the specified application checks, without a new audit of their proofs.
 
@@ -270,7 +270,7 @@ I use the external theorems at the level of their statements and the specified a
 | dependency | [Ago13](../literature/pdf/Ago13--arxiv.pdf#page=1) | Theorem 1.1 on a free action and Corollary 1.2 in the non-elementary case. |
 | dependency | [Nic13](../audits/literature/Nic13/Yin_U001.md#nic13-u001) | Residual finiteness of finitely generated linear groups. |
 | dependency | [HW12](../literature/pdf/HW12.pdf#page=6) | Definitions 2.3 and 2.4 in the product construction. |
-| dependency | [Sch14a](../literature/pdf/Sch14a--arxiv-v2.pdf#page=2) | Theorem 1.2 in the integral matrix formulation on p. 1. |
+| dependency | [Sch14b](../literature/pdf/Sch14b--arxiv-v2.pdf#page=2) | Theorem 1.2 in the integral matrix formulation on p. 1. |
 | dependency | [C476](Yin_C_A0476_v1.md#decision-reviewed-complex-ranks) | Fixed complex word matrices in marked groups with uniform determinant bound. |
 | dependency | [C905](Yin_C_A0905_v1.md#decision-reviewed-power-growth) | Integral tests on all powers, complex rank denominators and equality of the two actual closures. |
 | dependency | [KV23](../literature/pdf/KV23.pdf#page=5) | Section 4, including the space and the proof of Lemma 4.1. |
@@ -295,7 +295,7 @@ I use the external theorems at the level of their statements and the specified a
 | dependency | [Ago13](../literature/pdf/Ago13--arxiv.pdf#page=1) | Theorem 1.1 on a free action and Corollary 1.2 in the non-elementary case. |
 | dependency | [Nic13](../audits/literature/Nic13/Yin_U001.md#nic13-u001) | Residual finiteness of finitely generated linear groups. |
 | dependency | [HW12](../literature/pdf/HW12.pdf#page=6) | Definitions 2.3 and 2.4 in the product construction. |
-| dependency | [Sch14a](../literature/pdf/Sch14a--arxiv-v2.pdf#page=2) | Theorem 1.2 in the integral matrix formulation on p. 1. |
+| dependency | [Sch14b](../literature/pdf/Sch14b--arxiv-v2.pdf#page=2) | Theorem 1.2 in the integral matrix formulation on p. 1. |
 | dependency | [C476](Yin_C_A0476_v1.md#decision-reviewed-complex-ranks) | Fixed complex word matrices in marked groups with uniform determinant bound. |
 | dependency | [C905](Yin_C_A0905_v1.md#decision-reviewed-power-growth) | Integral tests on all powers, complex rank denominators and equality of the two actual closures. |
 | dependency | [KV23](../literature/pdf/KV23.pdf#page=5) | Section 4, including the space and the proof of Lemma 4.1. |

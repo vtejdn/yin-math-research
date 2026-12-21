@@ -49,6 +49,9 @@ Test for this loss of integrality within individual characters before taking the
 For the infinite center, [C1168](../claims/Yin_C_A1168_v1.md#decision-reviewed-hardy-dimensions) keeps the degrees of the translations bounded after taking the closed range on the circle.
 Its ordered projection argument requires a section cocycle with values in \(\{0,1\}\).
 The bounded integral section of C756 alone gives no such normalization.
+For comparison, [C1177](../claims/Yin_C_A1177_v1.md#decision-reviewed-special-twists) gives integrality at every character of a torsion-free virtually compact special base.
+There a quotient preserving the integral cocycle has elementary amenable image and the kernel has an ordinary approximation by groups satisfying the determinant bound.
+A base with no nontrivial elementary amenable quotient cannot use this step for a nonzero extension class.
 
 For a finite central \(p\)-subgroup, [C1089](../claims/Yin_C_A1089_v1.md#decision-reviewed-central-modular) tests a modular factorization at each character with the full multiplicity in its reduced cyclotomic polynomial.
 It gives a single integral pivot congruent to the identity modulo \(p\), with simultaneous lower bounds on the kernel dimensions at those characters.

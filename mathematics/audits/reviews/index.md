@@ -1097,6 +1097,17 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1117](Yin_R_A1117_v1.md#finding) | Integer-valued trace polynomials, simultaneous alternatives for twisted ranks and cyclic central quotients | [v1](Yin_R_A1117_v1.md) |
 | [Yin_R_A1118](Yin_R_A1118_v1.md#finding) | Finite portions of square complexes, cubical lifts, finite products and sharp rank denominators | [v1](Yin_R_A1118_v1.md) |
 | [Yin_R_A1119](Yin_R_A1119_v1.md#finding) | Hardy multipliers, ordered projections, a dimension comparison and failure of a uniform approximation test | [v1](Yin_R_A1119_v1.md) |
+| [Yin_R_A1120](Yin_R_A1120_v1.md#finding) | Skew matrices for relations, determinant characters, scalar projection and the exact factor of two | [v1](Yin_R_A1120_v1.md) |
+| [Yin_R_A1121](Yin_R_A1121_v1.md#finding) | Twisted Fuchsian trace group, Bergman projections, period of the relation parameter and the even-order discrepancy | [v1](Yin_R_A1121_v1.md) |
+| [Yin_R_A1122](Yin_R_A1122_v1.md#finding) | Determinant character criterion for the index through dimension three with free open two-cells | [v1](Yin_R_A1122_v1.md) |
+| [Yin_R_A1123](Yin_R_A1123_v1.md#finding) | Uniform finite interval, exceptional central characters and the exact Fuchsian denominator for finite support | [v1](Yin_R_A1123_v1.md) |
+| [Yin_R_A1124](Yin_R_A1124_v1.md#finding) | Descent of extensions along torsion-free elementary amenable quotients and compatibility over finite index | [v1](Yin_R_A1124_v1.md) |
+| [Yin_R_A1125](Yin_R_A1125_v1.md#finding) | Cyclic fixed sets, exact trace denominators through dimension three and examples for every divisor | [v1](Yin_R_A1125_v1.md) |
+| [Yin_R_A1126](Yin_R_A1126_v1.md#finding) | Twisted regular rank transfer, projective representation denominators and approximation over an amenable quotient | [v1](Yin_R_A1126_v1.md) |
+| [Yin_R_A1127](Yin_R_A1127_v1.md#finding) | Stable Hermitian pencils, the envelope, compact families, quantitative spectral cuts and denominator examples | [v1](Yin_R_A1127_v1.md) |
+| [Yin_R_A1128](Yin_R_A1128_v1.md#finding) | Sharp projective denominators, fixed ordinary windows and algebraic exceptional sets for virtually compact special groups and extensions | [v1](Yin_R_A1128_v1.md) |
+| [Yin_R_A1129](Yin_R_A1129_v1.md#finding) | Algebraic projection classes, elimination preserving closed range and the quotient detected by the two trace groups | [v1](Yin_R_A1129_v1.md) |
+| [Yin_R_A1130](Yin_R_A1130_v1.md#finding) | Stable gap groups from the sign projection and algebraic kernel class, including the Clifford index convention | [v1](Yin_R_A1130_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

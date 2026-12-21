@@ -112,7 +112,7 @@ I checked the external statements and their applicability in the cited editions,
 | [Finding](#finding) | [Ago13](../../literature/pdf/Ago13--arxiv.pdf#page=1) | Theorem 1.1 for the free action and Corollary 1.2 for non-elementary groups. |
 | [Finding](#finding) | [Nic13](../literature/Nic13/Yin_U001.md#nic13-u001) | Malcev's theorem for finitely generated linear groups, v1, p. 1. |
 | [Finding](#finding) | [HW12](../../literature/pdf/HW12.pdf#page=6) | Definitions 2.3 and 2.4 for compact special products via graph joins. |
-| [Finding](#finding) | [Sch14a](../../literature/pdf/Sch14a--arxiv-v2.pdf#page=2) | Theorem 1.2 and the integral kernel trace convention on p. 1, applied on every power. |
+| [Finding](#finding) | [Sch14b](../../literature/pdf/Sch14b--arxiv-v2.pdf#page=2) | Theorem 1.2 and the integral kernel trace convention on p. 1, applied on every power. |
 | [Finding](#finding) | [C476](../../claims/Yin_C_A0476_v1.md#decision-reviewed-complex-ranks) | Part 3 for fixed rectangular complex word matrices with common determinant constant zero. |
 | [Finding](#finding) | [C905](../../claims/Yin_C_A0905_v1.md#decision-reviewed-power-growth) | Integral tests on all powers, complex rank lattice, finite growth and equality of the actual closures. |
 | [Finding](#finding) | [KV23](../../literature/pdf/KV23.pdf#page=5) | Section 4, pp. 105–107, completed complex, hyperbolicity in Lemma 4.1 and the loop of Lemma 4.2. |

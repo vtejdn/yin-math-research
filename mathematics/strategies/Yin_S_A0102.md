@@ -69,6 +69,11 @@ A projection with exponentially decaying entries can follow a local trace polyno
 The [shift construction of C1168](../claims/Yin_C_A1168_v1.md#decision-reviewed-hardy-dimensions) gives constancy almost everywhere for a zero-one cocycle under its partition hypothesis.
 This excludes a rank oscillation there even on the complement of the dense open set.
 For the remaining case the natural ordered kernel can fail to be trace class, so interchanging the frame sums needs a separate estimate.
+There is a separate exclusion for all bases in [C1177](../claims/Yin_C_A1177_v1.md#decision-reviewed-special-twists), including every virtually compact special group.
+For any finite support one ordinary finite matrix computes all ranks for the integral central parameters by rounding.
+The resulting sublevels are algebraic, so the exceptional fibers in one variable are finite even for expressions with relative inverses.
+The [interval argument of C1172](../claims/Yin_C_A1172_v1.md#decision-reviewed-interval-twists) gives this last conclusion also for a virtually free-by-cyclic base with a possibly infinitely generated free kernel.
+Any example based on essential oscillation must leave these classes.
 
 ## Next Discriminating Step and Decision Conditions
 
