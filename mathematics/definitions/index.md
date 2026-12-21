@@ -12,6 +12,10 @@ Consumer links identify recorded statement uses, preserved proof versions or com
 [C1059](../claims/Yin_C_A1059_v1.md#definition-of-the-spectrum-of-finite-systems) defines the spectrum by comparing gains after changes of input, with exact constraints or quadratic cost.
 [C1060](../claims/Yin_C_A1060_v1.md#definition-of-the-comparison) defines the corresponding affine comparisons with one marked column and [the square identity for their integrals](../claims/Yin_C_A1060_v1.md#integrating-the-observations).
 [C1061](../claims/Yin_C_A1061_v1.md#definition-of-the-two-limits) distinguishes solving a singular system before and after closing its relation and specifies the [stable finiteness test](../claims/Yin_C_A1061_v1.md#the-test-at-all-matrix-levels).
+[C1062](../claims/Yin_C_A1062_v1.md#the-limit-at-zero) defines continuity at zero and the scale invariant term in the comparison.
+[C1064](../claims/Yin_C_A1064_v1.md#definition-of-the-extensions-and-continuity-at-scale-zero) describes the universal extensions for matrices bounded below in the order of sums of squares.
+[C1063](../claims/Yin_C_A1063_v1.md#definition-of-the-coefficient-tests) separates the tests on original and completed algebras.
+[C1065](../claims/Yin_C_A1065_v1.md#definition-of-oscillation-for-a-state) measures the infinite summand of the weak closure by scalar systems over the norm closure.
 
 [L163 v2](../ledger/Yin_L_A0163_v2.md#algebraic-points) specifies which of the matrix inequalities apply to all ranks and when the involution restricts the class of points.
 

@@ -51,3 +51,18 @@ The surrounding convention is the same general finite-tracial standard represent
 [Yin_C_F0038](../../../claims/Yin_C_F0038_v1.md#yin_c_f0038) applies the norm identity and completeness to an explicit Cauchy sequence of L2 densities.
 Thus normality is obtained by constructing the L1 limit; it is not inferred from an unverified topology characterization.
 Only these established statements and their applicability were checked, without a new audit of the original Lp construction or theorem proofs.
+
+<a id="polar-commutation"></a>
+## Commutation with polar factors
+
+During the [inspection of C1062](../../reviews/Yin_R_A1020_v1.md#finding) on 21 December 2026 UTC, the reviewer identified a problem with the remark immediately preceding §7.2.2 on [p. 103 of the same draft](../../../literature/pdf/AP18.pdf#page=109).
+I rechecked the text, the counterexample and the use of Proposition 7.2.3.
+Commutation of a bounded \(y\) with \(x\) alone need not imply commutation with the factors of \(x=u|x|\).
+Take \(x=y=e_{12}\) in \(M_2(\mathbb C)\).
+Then \(|x|=e_{22}\), so \(y|x|=e_{12}\) and \(|x|y=0\).
+
+For a unitary \(y\), equality \(yxy^*=x\) including domains implies \(yuy^*=u\) and \(y|x|y^*=|x|\) by uniqueness of the polar decomposition with the prescribed initial support.
+Conversely these two equalities give back \(yxy^*=x\).
+Thus the unitary test for affiliation in Definition 7.2.2 suffices for Proposition 7.2.3 by the spectral theorem and the bicommutant theorem.
+For general members of the commutant the consequence obtained by linear combinations of unitaries is invariance of the domain and commutation on it.
+The observation does not change the affiliated algebra input in [C1062](../../../claims/Yin_C_A1062_v1.md#sources-and-scope).

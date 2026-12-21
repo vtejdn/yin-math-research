@@ -997,6 +997,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1017](Yin_R_A1017_v1.md#finding) | Additivity of projective orders and convergence of measure differences when only one logarithm is finite somewhere. | [v1](Yin_R_A1017_v1.md) |
 | [Yin_R_A1018](Yin_R_A1018_v1.md#finding) | Independent review of the finite-system comparison in C1059 and [the scope corrections in L163 v2](Yin_R_A1018_v1.md#scope-of-l163). | [v1](Yin_R_A1018_v1.md) |
 | [Yin_R_A1019](Yin_R_A1019_v1.md#finding) | Independent review of affine comparisons, integrability and stable finiteness through singular limits in C1060 and C1061. | [v1](Yin_R_A1019_v1.md) |
+| [Yin_R_A1020](Yin_R_A1020_v1.md#finding) | Independent review of the scale invariant part, affiliated realization, recovery and examples in C1062. | [v1](Yin_R_A1020_v1.md) |
+| [Yin_R_A1021](Yin_R_A1021_v1.md#finding) | Independent review of the two incomplete coefficient algebras and the scalar oscillation formula in C1063 and C1065. | [v1](Yin_R_A1021_v1.md) |
+| [Yin_R_A1022](Yin_R_A1022_v1.md#finding) | Independent review of universal extension, topology, auxiliary variables and congruence in C1064. | [v1](Yin_R_A1022_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
