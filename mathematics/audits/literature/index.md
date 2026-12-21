@@ -621,3 +621,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Bar89 unaudited discovery overview](Bar89/readme.md#unaudited-discovery-overview) | Five-state permutation programs and bounded fan-in Boolean circuits. |
 | [ES09/Yin_U001](ES09/Yin_U001.md#es09-u001) and [ES09 unaudited discovery overview](ES09/readme.md#unaudited-discovery-overview) | Equivariant supernatural bundles, linear cohomology complexes and the modified pairing on Betti tables. |
 | [LPR20 unaudited discovery overview](LPR20/readme.md#unaudited-discovery-overview) and [sign certificates](LPR20/readme.md#sign-certificates) | Positivstellensatz for finite systems of real polynomial equations and strict inequalities. |
+| [Ari09 unaudited discovery overview](Ari09/readme.md#unaudited-discovery-overview) | Binary channel combining, splitting and polarization. |
+| [Von13 unaudited discovery overview](Von13/readme.md#unaudited-discovery-overview) | Bethe entropy and the expected count of configurations on finite graph covers. |

@@ -1059,6 +1059,14 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1079](Yin_R_A1079_v1.md#finding) | Subgroup support, matching graph coefficients and finite tests for optimal projections (C1126 and C1127). | [v1](Yin_R_A1079_v1.md) |
 | [Yin_R_A1080](Yin_R_A1080_v1.md#finding) | Relative rank convergence, the tracial tensor law and transport comparisons (C1128). | [v1](Yin_R_A1080_v1.md) |
 | [Yin_R_A1081](Yin_R_A1081_v1.md#finding) | Rational identities in both evaluations on centralizing extensions and graph products (C1129). | [v1](Yin_R_A1081_v1.md) |
+| [Yin_R_A1082](Yin_R_A1082_v1.md#finding) | Entropy maximum and finite group constraints on random graph covers (C1132). | [v1](Yin_R_A1082_v1.md) |
+| [Yin_R_A1083](Yin_R_A1083_v1.md#finding) | Symmetric growth from three columns and annihilators in five variables (C1130). | [v1](Yin_R_A1083_v1.md) |
+| [Yin_R_A1084](Yin_R_A1084_v1.md#finding) | Quasi-regular twists, coset support and the tensor kernel threshold (C1131). | [v1](Yin_R_A1084_v1.md) |
+| [Yin_R_A1085](Yin_R_A1085_v1.md#finding) | Permutation ranks over varying fields and specialization in fixed characteristic (C1134). | [v1](Yin_R_A1085_v1.md) |
+| [Yin_R_A1086](Yin_R_A1086_v1.md#finding) | First variations and deletion of one product in a minimal table (C1133). | [v1](Yin_R_A1086_v1.md) |
+| [Yin_R_A1087](Yin_R_A1087_v1.md#finding) | Ranks over truncated valuation rings and packing distinct values (C1136). | [v1](Yin_R_A1087_v1.md) |
+| [Yin_R_A1088](Yin_R_A1088_v1.md#finding) | A sign pair with finite products and no finite denominator (C1135). | [v1](Yin_R_A1088_v1.md) |
+| [Yin_R_A1089](Yin_R_A1089_v1.md#finding) | Uniform length ranks on sofic models over large moduli and all integer moduli for random free tests (C1137). | [v1](Yin_R_A1089_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

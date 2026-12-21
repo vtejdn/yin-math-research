@@ -44,6 +44,14 @@ On all powers they pass to graph products with no separation hypothesis when the
 The common test in (4) uses only products of rational values from successive copies.
 An arbitrary pivot coupling those copies is outside this calculation.
 
+For free variables, [C1132](../claims/Yin_C_A1132_v1.md#decision-reviewed-subgroup-counts) computes the greatest rank over a finite module by counting solutions on random covers.
+[C1134](../claims/Yin_C_A1134_v1.md#decision-reviewed-field-uniformity) allows the field and the coefficients to be chosen after the permutations.
+Its large characteristic comparison with sofic group ranks does not give a rank on each fixed small prime field for an arbitrary group.
+[C1136](../claims/Yin_C_A1136_v1.md#decision-reviewed-valuation-product) controls the scalar extension to a truncated valuation ring even when the regular coefficient ring has nondiscrete rank.
+[C1137](../claims/Yin_C_A1137_v1.md#decision-reviewed-large-moduli) compares image lengths on arbitrary sofic models for every sufficiently large modulus, with all matrix coefficients chosen after the models.
+For a fixed prime this controls growing precision and the proportion of large finite orders.
+A failure of faithfulness at the first digit can still disappear on normalizing by precision.
+
 ## Central Obstruction and Key Open Points
 
 Three concrete gaps separate single-copy $D(G)$ from universal $D^\infty(G)$, $\mathrm{EF}_p(G)$, and $\mathrm{SF}_+(G)$:
