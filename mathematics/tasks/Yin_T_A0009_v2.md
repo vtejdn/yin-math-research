@@ -42,6 +42,24 @@ Applications to the first eight A-series Tasks retain their own criteria.
 [S100](../strategies/Yin_S_A0100.md#route) leads to the [intrinsic definition](../claims/Yin_C_A1078_v1.md#definition) and the [characterization of its points](../claims/Yin_C_A1078_v1.md#what-the-points-are).
 The [earlier tests](Yin_T_A0009_v1.md#coordinate-free-common-core) are available for applications as soon as the construction supplies a mechanism for a remaining obstruction.
 
+### Flexible milestones for calibration
+
+Yin specified these five tests on 22 December 2026 UTC.
+They guide further investigation and leave the reviewed v2 contract and verdict unchanged.
+For each test, identify the observations that determine a point, prove a converse where possible, and give a separating example wherever a proposed identification fails.
+Track the [working tests in S100](../strategies/Yin_S_A0100.md#calibration-on-further-classes).
+
+1. **Infinite measure and weights.** Test local finite observations and extended values on infinite measures, semifinite traces including type \(\mathrm{II}_\infty\), and general weights including the type \(\mathrm{III}\) case.
+   Determine which normality, domain and compatibility data replace unit mass.
+2. **Real algebras and orderings.** Test the real sums of squares preorders, recovery of the two actions and trace detection without complex polarization.
+   Distinguish the information about skew-adjoint elements from the signs and orderings needed for the real spectrum.
+3. **Non-Archimedean geometry.** Seek direct matrix comparisons and splitting rules for multiplicative seminorms, Berkovich points and \(p\)-adic valuations.
+   Test whether one point retains all scales and the topology, including at a nonzero kernel.
+4. **Banach and operator space geometry.** Test \(L^p\) for \(p\ne2\) and general matrix norms.
+   Determine which substitutions and decompositions survive, and locate any requirement of Hilbert geometry in the axioms.
+5. **Differential and homological data.** Test whether one valuation can record derivations, gradings and higher differentials compatibly with products and coordinate changes.
+   Compare universal one-forms and Fox derivatives with spectral triples and their Dirac operators, including what can be recovered beyond commutators.
+
 ## Current decision
 
 [Selected decision](#decision-reviewed-intrinsic-spectrum)

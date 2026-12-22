@@ -63,3 +63,47 @@ The zero condition excludes kernels in the bounded denominators.
 [C1078](../claims/Yin_C_A1078_v1.md#statement) compares these choices of observations, including the loss at rank and the criterion for removing a mark.
 [C1186 v2](../claims/Yin_C_A1186_v2.md#decision-reviewed-symmetric-spaces-and-valuations) formulates noncommutative spaces symmetrically with column and row preorders, couples left and right marked valuations intrinsically via central contractions and square-matrix differences without requiring an involution on the space, establishes unilateral equivalence for tracial valuations, and proves pairing rigidity of \(e\in\{0,1\}\).
 In applications distinguish the measured rank limit from attainment by rational expressions, and convergence in law from the additional tail control needed by absolute logarithms.
+
+## Calibration on further classes
+
+These tests implement the [flexible milestones](../tasks/Yin_T_A0009_v2.md#flexible-milestones-for-calibration) given by Yin.
+Use the [two valuation definitions of C1186 v2](../claims/Yin_C_A1186_v2.md#bilateral-valuations-and-the-spectrum) and keep their conclusions separate from the [bounded measurements of C1078](../claims/Yin_C_A1078_v1.md#definition).
+A success in one model should say which inputs are needed in that model.
+An obstruction should identify the exact rule that fails and what information the surviving rules can still recover.
+
+### Infinite measure and weights
+
+Compare counting measure, the usual trace on \(\mathcal B(\ell^2)\), and a finite factor tensored with \(\mathcal B(\ell^2)\).
+Test compatibility on finite corners with their masses retained, independence of the exhaustion, and monotone convergence without taking a difference of two infinite values.
+For a normal semifinite weight test the comparison on its finite left ideal, the effect of taking adjoints, and whether a family of dominated bounded functionals reconstructs one weight.
+Separate the absence of a semifinite trace in type \(\mathrm{III}\) from the existence of normal weights.
+Test which extra data distinguish a nontracial weight from its centralizer restriction.
+
+### Real algebras and orderings
+
+Recheck [C1060](../claims/Yin_C_A1060_v1.md#definition-of-the-comparison) and the [coupling in C1186 v2](../claims/Yin_C_A1186_v2.md#quadratic-bilateral-valuations-and-central-contractions) on a real star algebra.
+Test the symmetric part of a real positive functional, the information carried by mixed products of skew-adjoint elements and the use of real matrix amplification in place of multiplication by \(\mathrm i\).
+Use real matrices, complex scalars viewed as a real algebra, and quaternions as controls.
+On a commutative real algebra compare real-valued characters with prime cones and orderings of residue fields, including infinitesimals.
+
+### Non-Archimedean geometry
+
+Compare the scalar extension in [C1154](../claims/Yin_C_A1154_v1.md#statement) and the [geometric points in C1218](../claims/Yin_C_A1218_v1.md#the-geometric-points-and-the-matrix-law) with direct pointwise tests.
+Test ultrametric domination on a repeated unit row before assuming either splitting law.
+On an integral model compare the values on scalars and on minors with all finite orders, including mixed characteristic, the Gauss seminorm and specializations with kernel.
+Determine what is lost upon passing to the full field or keeping just one cutoff.
+
+### Banach and operator space geometry
+
+Start with two vectors in \(\ell^p_2\), duplicating one coordinate and changing to sums and differences.
+Test the implications of additivity and the admitted contractions for the parallelogram law.
+Compare these with \(p\)-power sums on disjoint supports, quotient distances for singular systems and the maximum rule on direct sums of matrix norms.
+Check rectangular substitutions at every matrix size before claiming recovery of an operator space.
+
+### Differential and homological data
+
+Start with [the differential of a presentation in C844](../claims/Yin_C_A0844_v1.md#the-differential-of-a-presentation).
+Test a single point on a graded algebra or a triangular matrix algebra against the Leibniz rule, \(d^2=0\), relations, the chain rule, and recovery of homology of a finite complex.
+Compare first variations with Fox derivatives and the universal bimodule of one-forms.
+For a spectral triple test whether the same observations distinguish operators with identical commutators but different resolvents, domains or grading.
+Specify which spectral and summability data must be retained for that distinction.
