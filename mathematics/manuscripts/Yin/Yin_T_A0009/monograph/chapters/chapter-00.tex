@@ -8,12 +8,17 @@ A \emph{partial order} on $X$ is an antisymmetric preorder, that is, a preorder 
 \end{definition}
 
 \begin{definition}\label{def:matrices-over-ring}
-Let $A$ be a unital associative ring.
+Let $A$ be a unital associative ring, and write
+\[
+ Z(A):=\{z\in A\mid za=az \text{ for all } a\in A\}
+\]
+for the \emph{center} of $A$.
 For integers $p,q\ge 0$, let $M_{p,q}(A)$ denote the set of $p\times q$ matrices over $A$, where for $p=0$ or $q=0$, $M_{p,q}(A)$ consists of the unique empty matrix representing the zero map $A^q\rightarrow A^p$, and set
 \[
  \Mat(A):=\bigsqcup_{p,q\ge 0} M_{p,q}(A).
 \]
 For $M\in M_{p_1,q_1}(A)$ and $N\in M_{p_2,q_2}(A)$, write $M\oplus N:=\bigl(\begin{smallmatrix}M&0\\0&N\end{smallmatrix}\bigr)\in M_{p_1+p_2,q_1+q_2}(A)$ for their \emph{direct sum}, and let $I_n\in M_{n,n}(A)$ denote the $n\times n$ identity matrix for each integer $n\ge 0$.
+For $M\in M_{p,q_1}(A)$ and $N\in M_{p,q_2}(A)$, write $(M\ \,N)\in M_{p,q_1+q_2}(A)$ for the block matrix formed by juxtaposing $M$ and $N$ horizontally; for $M\in M_{p_1,q}(A)$ and $N\in M_{p_2,q}(A)$, write $\binom{M}{N}\in M_{p_1+p_2,q}(A)$ for the block matrix formed by stacking $M$ above $N$.
 \end{definition}
 
 \begin{definition}\label{def:star-algebra}

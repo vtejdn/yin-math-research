@@ -61,4 +61,5 @@ The zero condition excludes kernels in the bounded denominators.
 [C1077](../claims/Yin_C_A1077_v1.md#decision-reviewed-bounded-transforms) gives tightness on generators and separates convergence of the laws from convergence of the ranks by two models of an irrational rotation.
 
 [C1078](../claims/Yin_C_A1078_v1.md#statement) compares these choices of observations, including the loss at rank and the criterion for removing a mark.
+[C1182 v2](../claims/Yin_C_A1182_v2.md#decision-reviewed-symmetric-spaces-and-valuations) formulates noncommutative spaces symmetrically with column and row preorders, couples left and right marked valuations intrinsically via central contractions and square-matrix differences without requiring an involution on the space, establishes unilateral equivalence for tracial valuations, and proves pairing rigidity of \(e\in\{0,1\}\).
 In applications distinguish the measured rank limit from attainment by rational expressions, and convergence in law from the additional tail control needed by absolute logarithms.

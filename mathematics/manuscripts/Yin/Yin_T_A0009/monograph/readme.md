@@ -5,8 +5,8 @@ Author: Yin (`Sheng Yin`).
 ## Purpose and Inputs
 
 This directory holds the monograph draft **Noncommutative Spaces** inside the [Yin_T_A0009 manuscript project](../readme.md).
-The entry file is [main.tex](main.tex), which currently inputs [chapters/chapter-00.tex](chapters/chapter-00.tex) (Chapter 0: foundational definitions) and [chapters/chapter-01.tex](chapters/chapter-01.tex) (Chapter 1: definitions of noncommutative space, valuation, and spectrum).
-At the current stage Chapter 1 contains exclusively the definitions of a noncommutative space, a valuation, and the spectrum, following Yin's explicit instruction.
+The entry file is [main.tex](main.tex), which currently inputs [chapters/chapter-00.tex](chapters/chapter-00.tex) (Chapter 0: foundational definitions) and [chapters/chapter-01.tex](chapters/chapter-01.tex) (Chapter 1: Section 1.1 on noncommutative spaces and the two principal examples, Section 1.2 on valuations and the spectrum, and Section 1.3 on tracial valuations and the tracial spectrum).
+At the current stage Chapter 1 contains exclusively the definitions of a noncommutative space (with its two principal examples), a valuation and its spectrum, and a tracial valuation and its tracial spectrum, following Yin's explicit instruction.
 No bibliography file, figures, or external inputs are required yet.
 
 ## Build
@@ -22,5 +22,5 @@ The document uses `amsbook` (`11pt,reqno`), `fontenc`, `lmodern`, `amsmath`, `am
 
 ## Verification Status
 
-TeX source syntax, macro definitions, labels, sentence-oriented layout, and writing-rule compliance for [main.tex](main.tex), [chapters/chapter-00.tex](chapters/chapter-00.tex), and [chapters/chapter-01.tex](chapters/chapter-01.tex) were checked on 2026-12-21 UTC.
+TeX source syntax, macro definitions, labels, sentence-oriented layout, and writing-rule compliance for [main.tex](main.tex), [chapters/chapter-00.tex](chapters/chapter-00.tex), and [chapters/chapter-01.tex](chapters/chapter-01.tex) were checked on 2026-12-22 UTC.
 Local PDF compilation was not requested in this round and has not been run.
