@@ -17,11 +17,17 @@ for all integers $p,n,m\ge 0$, all $A\in M_{p,n}(\cA)$, and all $B\in M_{n,m}(\c
 
 For every non-empty compact Hausdorff topological space $X$, the algebra $C(X)$ of Definition~\ref{def:continuous-and-affine-functions} is a commutative unital $C^*$-algebra.
 
-\begin{proposition}\label{prop:cstar-matrix-normed-space}
+\begin{lemma}\label{lem:cstar-matrix-normed-algebra}
 Let $\cA$ be a unital $C^*$-algebra.
 For every integer $n\ge 1$, the unital complex $*$-algebra $M_{n,n}(\cA)$ admits a unique norm $\|\cdot\|$ making $M_{n,n}(\cA)$ a unital $C^*$-algebra, coinciding at $n=1$ with the given norm on $\cA$.
 Defining $\|A\|:=\|A^*A\|^{1/2}$ for $A\in M_{p,n}(\cA)$ when $p,n\ge 1$ and $\|A\|:=0$ when $p=0$ or $n=0$ equips $\cA$ with the structure of a matrix-normed algebra in the sense of Definition~\ref{def:matrix-normed-algebra}.
-With respect to these canonical matrix $C^*$-norms, the unit-scale noncommutative space $(\cA,1,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})$ of Example~\ref{ex:quadratic-space} is characterized by norm compatibility in the following equivalent ways:
+\end{lemma}
+
+We refer to the matrix norms of Lemma~\ref{lem:cstar-matrix-normed-algebra} as the \emph{canonical matrix $C^*$-norms} on $\cA$.
+
+\begin{proposition}\label{prop:cstar-matrix-normed-space}
+Let $\cA$ be a unital $C^*$-algebra equipped with its canonical matrix $C^*$-norms.
+Then the unit-scale noncommutative space $(\cA,1,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})$ of Example~\ref{ex:quadratic-space} is characterized by norm compatibility in the following equivalent ways:
 \begin{enumerate}
 \item[\textup{(1)}] for all integers $p,n,m\ge 0$ and all $A\in M_{p,n}(\cA)$, $B\in M_{p,m}(\cA)$,
 \[
