@@ -708,3 +708,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Hia20/Yin_U002](Hia20/Yin_U002.md#hia20-u002) | Relative modular operators, the cocycle convention and the two exponents on p. 64. |
 | [Hia20/Yin_U003](Hia20/Yin_U003.md#hia20-u003) | Trace scaling on the continuous core, Lemma 11.2 and Haagerup \(L^p\) spectral tails. |
 | [Hia20/Yin_U004](Hia20/Yin_U004.md#hia20-u004) | Haagerup standard form, relative modular powers for nonfaithful functionals and the shift in Remark 11.9. |
+| [Bic69 unaudited discovery overview](Bic69/readme.md#unaudited-discovery-overview) | Non-separable Takesaki duality via continuous admissible operator fields and affine function identification on the quasi-state space. |
