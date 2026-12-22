@@ -76,6 +76,12 @@ For a commutative parameter algebra over a fixed finite factor one can test the 
 For arbitrary affine parameters with involution, [C1218](../claims/Yin_C_A1218_v1.md#decision-reviewed-scalar-kernels) describes all simultaneous limits in this factor setting by a single scalar kernel.
 Here the scales come from ordinary real logarithms.
 Passage to a fixed small prime remains a separate problem.
+[C1219](../claims/Yin_C_A1219_v1.md#decision-reviewed-central-tests) now handles an arbitrary fixed finite tracial coefficient algebra with its prescribed trace.
+Putting the center inside the scalar polynomials suffices.
+With diffuse center one can realize all limits without adjoining any copies.
+For noncommuting parameters, [C1221](../claims/Yin_C_A1221_v1.md#decision-reviewed-three-layers) gives a complete test for modules of dimension at most five killed by the third power of the augmentation ideal.
+Two generators already give a five-dimensional failure of realization despite every weighted product test there.
+A test of arbitrary ranks must also handle sums in which a nonrealizable constituent occurs together with a trivial summand.
 
 [C1203](../claims/Yin_C_A1203_v1.md#decision-reviewed-integral-frames) tests the desired bound by comparing the integer energies of two finite lists of columns over the product with the constraint \(VV^*=cI\).
 [C1204](../claims/Yin_C_A1204_v1.md#decision-reviewed-integral-substitutions) rules out a general transfer by replacing each label in a test by the same integral matrix wherever it occurs, even if the substitution can be chosen anew for each test.

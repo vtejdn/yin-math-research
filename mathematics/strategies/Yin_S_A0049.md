@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | With unrestricted-coefficient linear-pencil rate finiteness $h_{\mathrm{pot}}(G;S)>-\infty$ refuted by C787 and fixed-denominator compactness reductions (C816, C824, and C825) curtailed, focus strictly on bounded-row-sum ($\le 3$) invertible pencils (C773, equivalent to $-C\|T\|_{\ell^1}$) bypassing C791/C792, dimension-weighted free-sum subspace heights (C691), and single-matrix Gaussian-covariance duality (C461). |
+| priority | The linear bound fails even on sparse boundedly invertible pencils with a fixed pair of labels. Test the cost of representing a prescribed singular tail in fixed size and the transfer of determinant lower estimates that depend on the input groups. |
 
 ## Feedback and lineage
 
@@ -31,9 +31,14 @@ author: Yin
 <a id="current-question-and-mechanism"></a>
 ## Breakthrough Target and Mechanism
 
-This main strategy develops a non-sofic, non-hyperlinear signed logarithmic-potential and variational duality framework for `A0006 v2` that equals the omitted-zero Fuglede--Kadison logarithm $\mathcal P_G$ on discrete groups without assuming $D(G)\ge 0$.
-Three exact mechanisms survive after the refutation of unrestricted-coefficient pencil rates below:
-1. **Bounded-row-sum invertible linear pencils (`C769`, `C773`, `C774`, `C781`):** While charging only translation width $c_S(T)$ with free arbitrary integer combinations ([C769](../claims/Yin_C_A0769_v1.md#decision-reviewed-pencil-height)) fails, [C773](../claims/Yin_C_A0773_v1.md#decision-reviewed-invertible-limit) proves—both for all discrete groups and within torsion-free groups—that a uniform linear $\ell^1$-bound $\mathcal P_G(T)\ge -C\|T\|_{\ell^1}$ is equivalent up to constants to $\mathcal P\ge -C'k$ on boundedly invertible integer pencils having **absolute coefficient sum at most $3$ in each row and column** (realized over one universal two-generator group $J_0$ or torsion-free $J_1$ with unimodular augmentation in `C774` and `C781`).
+The signed potential is the omitted-zero Fuglede–Kadison logarithm \(\mathcal P_G\) on a discrete group.
+The variational tests below remain available when the determinant inequality fails.
+
+1. **Cost of linearization.**
+   [C773](../claims/Yin_C_A0773_v1.md#decision-reviewed-invertible-limit) equates a uniform lower bound \(-C\|T\|_{\ell^1}\) with a bound \(-C'k\) on boundedly invertible integer pencils of size \(k\) having absolute coefficient sum at most three in each row and column.
+   The equivalence holds for all groups and separately for torsion-free groups.
+   [C1222](../claims/Yin_C_A1222_v1.md#decision-reviewed-prescribed-depths) refutes both estimates in both classes.
+   The growth in \(k\) still matters when trying to retain the loss in a single operator.
 2. **Distant-coset and binary-stabilizer divergence gates (`C798`, `C803`, `C805`, `C809`, `C815`):** Approximating a rank-$\delta$ coset coefficient $wD$ at word distance $L$ by a fixed rational regular expression on the original letters forces logarithmic loss $\ge(\delta/6)\log(1+L)-C$ ([C809](../claims/Yin_C_A0809_v1.md#decision-reviewed-original-letters); or $\ge 2^{-20}\delta\sqrt k-O(1)$ at binary matrix distance $k$ in [C798](../claims/Yin_C_A0798_v1.md#decision-reviewed-binary-coset)), yielding a single $\mathcal P=-\infty$ matrix if $\delta\log(1+L)$ or $\delta\sqrt k$ is unbounded, and localizing any marked rank jump or unbounded fixed-template loss at bounded rank denominator $L$ onto injective integral matrices over $\mathcal S_{\mathrm{fa}}(G)$-subgroups ([C815](../claims/Yin_C_A0815_v1.md#decision-reviewed-word-tuples), [C816](../claims/Yin_C_A0816_v1.md#decision-reviewed-finite-logarithmic-tests), [C825](../claims/Yin_C_A0825_v1.md#decision-reviewed-prescribed-denominator)).
 3. **Single-matrix Gaussian-covariance variational duality (`C461`):** For any injective positive integral Gram matrix $A\in M_k(\mathbb ZG)$, strict concavity of $\operatorname{Tr}_G\log$ gives
    \[
@@ -49,14 +54,15 @@ Three exact mechanisms survive after the refutation of unrestricted-coefficient 
 
 ## Next Discriminating Step and Decision Conditions
 
-1. **Bounded-row-sum ($\le 3$) linear pencils versus `-C\|T\|_{\ell^1}` ([C773](../claims/Yin_C_A0773_v1.md#decision-reviewed-invertible-limit), [C787](../claims/Yin_C_A0787_v1.md#the-loss-before-linearization), [C791](../claims/Yin_C_A0791_v1.md#decision-reviewed-cost), [C792](../claims/Yin_C_A0792_v1.md#decision-reviewed-label-cost)).**
-   [C1103](../claims/Yin_C_A1103_v1.md#decision-reviewed-short-factors) computes \(U,V,QI_m\) together in \(O(nP^{1-10^{-6}})\) gates with \(\log Q\asymp P\), \(m=o(n)\) and logarithmic loss of order \(nP\).
-   The infinite central case uses a lower triangular target and the order-two quotient gives a scalar diagonal target and bounded invertibility.
-   Thus the obstruction to computing either factor cheaply has been removed in this construction.
-   Test whether \(Z=(UV-D)/Q\) can be computed with a power saving as well, or whether the integral division forces the cost in [C1103 (4)–(5)](../claims/Yin_C_A1103_v1.md#statement).
-   In the boundedly invertible case a bound \(o(nP)\) already tests the linear loss question.
-2. **Dimension-weighted amortized heights in free sums ([C691](../claims/Yin_C_A0691_v1.md#statement), [C769](../claims/Yin_C_A0769_v1.md#decision-reviewed-pencil-height)).**
-   Test whether charging each translation in `C691` proportionally to the active subspace trace rather than ambient width $k$ yields a finite $-C\|T\|_{\ell^1}$ bound on free products without $D(V)$ at vertices.
+1. **The loss in fixed size.**
+   [C1108](../claims/Yin_C_A1108_v1.md#decision-reviewed-divergence) obtains the power saving by using different prime sets at different pivots, with a common triangular computation of the integral divisions.
+   [C1222](../claims/Yin_C_A1222_v1.md#decision-reviewed-prescribed-depths) gives a negative answer to the bounded-row and bounded-column question even on \(V_*\) with a fixed pair of labels, bounded invertibility and monomial commuting determinant.
+   Its step function example gives one depth at which the rescaled negative logarithms concentrate in integral.
+   A fixed-size torsion-free construction must retain enough of the small singular subspace when the auxiliary coordinates are removed.
+   Test whether that loss can be retained using a bounded number of group labels and a growing word radius.
+2. **Dimension costs in free products.**
+   A universal linear bound without any assumption at the vertices is impossible, since each factor embeds with its regular spectral measures preserved.
+   For [C691](../claims/Yin_C_A0691_v1.md#statement) test estimates retaining the actual negative logarithms at the vertices.
 3. **Gaussian-covariance test families on a single injective Gram matrix ([C461](../claims/Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities)).**
    Test explicit sequences of bounded positive covariances $C_m\in M_k(\mathcal N(G))_+^\times$ normalized by $\operatorname{Tr}_G(AC_m)=k$ on candidate $\mathcal S_{\mathrm{fa}}(G)$ injective Gram matrices (pairing with $t=0$ short-time liberation bounds in [Yin_S_A0035](Yin_S_A0035.md#route)).
 

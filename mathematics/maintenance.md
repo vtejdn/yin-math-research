@@ -14,3 +14,8 @@ The [indexed pages and use limits](audits/literature/HB00/readme.md#yin) identif
 The old journal PDF returned HTTP 404 and the society's current public issue list omitted this issue.
 Check a publisher, author or institutional original against the passages on pp. 380–382 before recording a complete local copy.
 The mathematical estimate is to be proved directly.
+
+Yin needs a local copy of [Kevei's lecture notes dated 8 April 2019](https://www.math.u-szeged.hu/~kevei/tanitas/1819regvar/RegVar_notes.pdf).
+[The relevant passages](audits/literature/Kev19/readme.md#yin) were inspected online for attribution in C1220.
+Direct retrieval from the university host failed during TLS negotiation.
+When a complete authorized copy is available, check the date and [contents](literature/contents/Kev19.md), retain it as `Kev19.pdf` and update the local locator.

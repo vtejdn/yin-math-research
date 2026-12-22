@@ -40,6 +40,20 @@ This resolves the unrestricted question about one matrix by [C482](../claims/Yin
 On general groups this gives a scalar with an explicit tail in a finite presentation.
 The conditional torsion-free version still uses the half projection and retains a matrix.
 
+[C1222](../claims/Yin_C_A1222_v1.md#decision-reviewed-prescribed-depths) removes the singular central pivot using two free copies.
+On one fixed finitely presented torsion-free group, the smallest singular values of sparse boundedly invertible pencils can have any prescribed decreasing integrable list of logarithmic depths in the rescaling there.
+This removes a possible restriction on the shape of the loss in growing matrix sizes.
+It leaves the problem of implementing a sequence of such pencils in one matrix.
+
+There is a separate source of heavy tails even with determinant one.
+[C1220](../claims/Yin_C_A1220_v1.md#decision-reviewed-wreath-tails) sends a centered logarithm with negative tail \(c/t^2\) to one with tail asymptotic to \(c\log(t)/t^2\) by a single wreath product.
+The coefficient for an asymmetric stable law in the associated walk requires the order of the beta factors in [C1224](../claims/Yin_C_A1224_v1.md#decision-reviewed-asymmetric-loss).
+[C1223](../claims/Yin_C_A1223_v1.md#decision-reviewed-wreath-depth) puts every finite depth in one two-generator torsion-free elementary amenable group and evaluates the logarithmic loss as the depth grows.
+At depth \(N\) the mean negative logarithm is asymptotic to \((\log N)/2\).
+A geometric mixture with ratio \(\sin(\pi a)/(\pi a)\) has critical order \(1+a\), with divergence at equality for every \(0<a<1\).
+Seek a realization of the mixed tail by one integral operator.
+Any promotion to the torsion-free case has to account for the projections used to count or delimit the depth.
+
 Three earlier estimates delimit the remaining torsion-free problem.
 - **Growing-complexity spectral accuracy (`C761`, `C762`):** On single finitely presented groups satisfying all-power modular stable finiteness $\mathrm{SF}_+^\infty$, positive integral matrices $K\equiv I_t\pmod r$ achieve prescribed Mahler-measure loss $\log\delta\le\mathcal P(K)/t\le\log\delta+O_m(N^{-m})$ ($e^{-N/2}\le\delta\le 1$) at polynomial coefficient cost—already at scalar size $t=1$ when torsion is allowed, and in growing matrix size $t$ on torsion-free groups ([C762](../claims/Yin_C_A0762_v1.md#decision-reviewed-positive-tests), sharpening the three-dimensional line lifts of [C607](../claims/Yin_C_A0607_v1.md#decision-reviewed-three-dimensional-lines) and [C608](../claims/Yin_C_A0608_v1.md#decision-reviewed-short-integral-lifts)).
 - **Reverse fixed-size implication to `A0001` (`C608(4)`):** Any uniform fixed-size lower bound of order $-\|Y\|_{\ell^1}^\alpha$ with fixed $0\le\alpha<1/22$ across two-generator torsion-free groups implies complex strong Atiyah (`A0001`), because failure of `A0001` supplies a half-trace projection compressing growing torsion-free losses to fixed size ([C500](../claims/Yin_C_A0500_v1.md#decision-reviewed-fixed-size-loss)).

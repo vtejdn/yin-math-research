@@ -1147,6 +1147,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1167](Yin_R_A1167_v1.md#finding) | The variance law, determinant errors and critical logarithmic moments for two-term lamp operators. | [v1](Yin_R_A1167_v1.md) |
 | [Yin_R_A1168](Yin_R_A1168_v1.md#finding) | The five-dimensional module obstruction beyond the iterated product inequalities. | [v1](Yin_R_A1168_v1.md) |
 | [Yin_R_A1169](Yin_R_A1169_v1.md#finding) | Recovery of all matrix limits from scalar kernels over finite factors. | [v1](Yin_R_A1169_v1.md) |
+| [Yin_R_A1170](Yin_R_A1170_v1.md#finding) | Central scalar tests, the prescribed marginal, realization by equally weighted copies and arbitrary coefficient matrices. | [v1](Yin_R_A1170_v1.md) |
+| [Yin_R_A1171](Yin_R_A1171_v1.md#finding) | Three layers at augmentation, recognition through dimension five and the two-generator obstruction. | [v1](Yin_R_A1171_v1.md) |
+| [Yin_R_A1172](Yin_R_A1172_v1.md#finding) | Wreath products, clipping estimates, critical spectral tails and moment comparisons at fixed depth. | [v1](Yin_R_A1172_v1.md) |
+| [Yin_R_A1173](Yin_R_A1173_v1.md#finding) | Prescribed logarithmic depths in sparse boundedly invertible pencils on fixed torsion-free groups. | [v1](Yin_R_A1173_v1.md) |
+| [Yin_R_A1174](Yin_R_A1174_v1.md#finding) | Asymmetric stationary loss for centered walks and the compound Poisson coefficient. | [v1](Yin_R_A1174_v1.md) |
+| [Yin_R_A1175](Yin_R_A1175_v1.md#finding) | Logarithmic spectral tails at growing wreath depth, from the common torsion-free group through critical moments and geometric mixtures. | [v1](Yin_R_A1175_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

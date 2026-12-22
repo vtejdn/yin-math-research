@@ -681,3 +681,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [JSY22 unaudited discovery overview](JSY22/readme.md#unaudited-discovery-overview) | Signed seminorms and real tropicalizations of semialgebraic sets. |
 | [Ale13 unaudited discovery overview](Ale13/readme.md#unaudited-discovery-overview) | Logarithmic limit sets in the positive orthant. |
 | [AS21 unaudited discovery overview](AS21/readme.md#unaudited-discovery-overview) | Lyapunov exponents and spectral radius in independent matrix products. |
+| [KB21 unaudited discovery overview](KB21/readme.md#unaudited-discovery-overview) | Random hopping, infinite logarithmic variance and the exponent of the integrated density of states at zero. |
+| [AAGP15/Yin_U001](AAGP15/Yin_U001.md#aagp15-u001) and [AAGP15 unaudited discovery overview](AAGP15/readme.md#unaudited-discovery-overview) | Two-sided reflection, upper loss rates and the asymmetric coefficient in Theorem 12.1(b). |
+| [Rog72/Yin_U001](Rog72/Yin_U001.md#rog72-u001) and [Rog72 unaudited discovery overview](Rog72/readme.md#unaudited-discovery-overview) | Exit from an interval for stable processes, beta parameters and the endpoint atom. |
+| [Kyp06/Yin_U001](Kyp06/Yin_U001.md#kyp06-u001) and [Kyp06 unaudited discovery overview](Kyp06/readme.md#unaudited-discovery-overview) | First passage for reflection in the running maximum and the weights for the two exits. |
+| [KW14 unaudited discovery overview](KW14/readme.md#unaudited-discovery-overview) | Potentials for stable processes and the correction in Rogozin's Lemma 3. |
+| [LM13 unaudited discovery overview](LM13/readme.md#unaudited-discovery-overview) | Upward truncated variation of paths and the two signs of increments. |
+| [Kev19 unaudited discovery overview](Kev19/readme.md#unaudited-discovery-overview) | Potter bounds, Karamata integration and monotone densities in regular variation. |
