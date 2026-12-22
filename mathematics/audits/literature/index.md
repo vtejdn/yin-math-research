@@ -719,3 +719,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [GN43 source notes](GN43/readme.md) | Math-Net.Ru 1943 journal original of Gelfand–Neumark, confirming Theorem 1 and Lemma 1 on pp. 197–199. |
 | [Sti55 source notes](Sti55/readme.md) | Crossref-verified metadata for Stinespring (1955) and record of AMS automated-access gate. |
 | [Seg47 source notes](Seg47/readme.md) | Crossref-verified metadata for Segal (1947) and record of AMS/Project Euclid automated-access gates. |
+| [Fry14 unaudited discovery overview](Fry14/readme.md#unaudited-discovery-overview) | Fixed division rings, the finite automorphism bound on p. 11 of arXiv v1 and the thesis contents. |

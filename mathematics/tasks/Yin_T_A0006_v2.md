@@ -123,6 +123,17 @@ A violation forces a rank jump and unbounded loss on a fixed integral template o
 [R1223](../audits/reviews/Yin_R_A1223_v1.md#finding) checks this implication.
 The test gives no instance of such a violation.
 
+## Growth at a jump of matrix rank
+
+Assume the integrated distance bound of [C1193](../claims/Yin_C_A1193_v1.md#decision-reviewed-ray-test) on all torsion-free marked groups over the rational numbers.
+A failure of the uniform logarithmic bounds would then force a rank jump and a valuation by logarithmic means modulo bounded sequences.
+[C1277](../claims/Yin_C_A1277_v1.md#decision-reviewed-central-values) and [C1278](../claims/Yin_C_A1278_v1.md#decision-reviewed-orbit-field) locate the possible faster growth relative to any coamenable commensurated subgroup \(H\) of the marked limit.
+If the approximants are ICC and the displacement closure of \(H\) has finite index, the absolute logarithmic mean of each nonzero expression is bounded up to an additive constant along the ultrafilter by one on \(H\).
+In general a finite direct power of \(H\) suffices under the same integrated distance hypothesis.
+The subgroup words are evaluated at the moving markings.
+These comparisons neither establish the integrated distance bound nor produce a jump.
+See [R1228](../audits/reviews/Yin_R_A1228_v1.md#finding) for the central field and [R1229](../audits/reviews/Yin_R_A1229_v1.md#finding) for the nonnormal case.
+
 ## The signed Brownian integral
 
 [C885](../claims/Yin_C_A0885_v1.md#decision-reviewed-positive-time) bounds the signed integral after any fixed positive time uniformly in the initial marks and regularization for a fixed pencil.
