@@ -669,3 +669,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Rea17 unaudited discovery overview](Rea17/readme.md#unaudited-discovery-overview) | Polynomial resolutions, stable bundle classes and compactly supported Wannier functions. |
 | [Gup16 unaudited discovery overview](Gup16/readme.md#unaudited-discovery-overview) | Global dimension, commuting subgroups and tensor products of algebraic quantum tori. |
 | [Mal66 unaudited discovery overview](Mal66/readme.md#unaudited-discovery-overview) | Smooth germs, formal membership in analytic ideals and flatness. |
+| [BM18 unaudited discovery overview](BM18/readme.md#unaudited-discovery-overview) | Magnetic gap labelling and the trace group of a noncommutative torus. |
+| [Rie81 unaudited discovery overview](Rie81/readme.md#unaudited-discovery-overview) | Projections of prescribed trace for an irrational rotation. |
