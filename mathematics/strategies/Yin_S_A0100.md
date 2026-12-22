@@ -118,6 +118,8 @@ The same error is the supremum over unitarily conjugate projections.
 [C1266](../claims/Yin_C_A1266_v1.md#decision-reviewed-orbit-supremum) gives a dual geometric description for selfadjoint functionals on a unital \(C^*\)-algebra or in a von Neumann predual.
 The supremal distance between their unitary orbits is the least sum of distances to one tracial selfadjoint functional.
 For positive inputs the minimizer can be taken positive, with unrestricted mass.
+For related single-input norm formulas see [Ber, Huang and Sukochev](../audits/literature/BHS23/readme.md#unaudited-discovery-overview).
+For comparison with generalized derivations into symmetric spaces see [Huang, Pliev, Sukochev and Xu, Theorems 1.2–1.3](../audits/literature/HPSX26/readme.md#unaudited-discovery-overview).
 [C1267](../claims/Yin_C_A1267_v1.md#decision-reviewed-factor-tests) gives the density test on a semifinite factor at infinite mass.
 Both tails \((A-b)_+\) and \((a-A)_+\) must be integrable for some \(0<a\le b<\infty\).
 In type \(\mathrm{II}_\infty\) the density and its inverse can both be unbounded.
@@ -161,6 +163,19 @@ Check rectangular substitutions at every matrix size before claiming recovery of
 The coordinates are uniformly continuous in both directions on bounded sets, at every matrix level.
 Changing \(p\) while keeping the same partial isometry gives the Mazur map.
 The coordinates do not preserve ordinary addition on a nonzero space.
+[C1268](../claims/Yin_C_A1268_v1.md#decision-reviewed-gauge-rigidity) classifies all compatible scalar comparisons by homogeneous gauges applied pointwise to inputs.
+The two gauges must be powers \(p,q\), with the maximum allowed.
+The bilateral spectrum exists exactly at \(p=q<\infty\), where the single point sums the \(p\)-th powers of graph distances.
+A tracial potential exists only at \(p=q=2\), and even the one-sided comparison forces the exponent two in its own direction.
+Thus the stabilized operator norms on \(\ell^p\), which use the conjugate exponent on rows, give empty spectra away from two.
+[C1269](../claims/Yin_C_A1269_v1.md#decision-reviewed-matrix-powers) gives all points for these power comparisons on \(M_d(\mathbb C)\).
+At finite \(p=q\ne2\) a probability vector on the \(d\) coordinate labels determines every fit.
+At two one obtains the full space of density matrices.
+The strict scalar inequalities are [Lamperti's Lemma 2.1](../audits/literature/Lam58/readme.md#unaudited-discovery-overview).
+[C1270](../claims/Yin_C_A1270_v1.md#decision-reviewed-cyclic-extension) gives the greatest extension of prescribed empty observations when units acting isometrically span each algebra and the two actions agree on which central matrices are contractions after transposition.
+On the cyclic group of order four at every finite positive exponent other than two, even an exposed pair of empty observations admits at least four extreme extensions.
+Thus fixing all measurements without fitting variables can still leave the fitted values undetermined.
+For general operator spaces the remaining question is which matrix norms the comparisons and decompositions recover at every rectangular size.
 
 ### Differential and homological data
 
@@ -169,3 +184,10 @@ Test a single point on a graded algebra or a triangular matrix algebra against t
 Compare first variations with Fox derivatives and the universal bimodule of one-forms.
 For a spectral triple test whether the same observations distinguish operators with identical commutators but different resolvents, domains or grading.
 Specify which spectral and summability data must be retained for that distinction.
+
+### Scope of the calibration
+
+These tests leave the [reviewed A0009 v2 decision](../tasks/Yin_T_A0009_v2.md#decision-reviewed-intrinsic-spectrum) unchanged.
+The results distinguish what the comparisons force, what the marks record and when restriction to finite corners loses information.
+For an ungraded spectral triple, a concrete open test is to encode enough data in a single valuation to distinguish \(D\) from \(D+cI\) for real \(c\ne0\), since their commutators agree.
+The [execution record](../../profiles/Yin/execution.md#current-active-stops) governs the pause requested by Yin after this round.

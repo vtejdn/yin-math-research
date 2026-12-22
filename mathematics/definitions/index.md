@@ -54,6 +54,9 @@ It gives equivalent [positive form coordinates](../claims/Yin_C_A1072_v1.md#quad
 [C1265](../claims/Yin_C_A1265_v1.md#two-weights-and-an-intervening-trace) defines the additive error of comparison on contractions and computes it via a trace.
 [C1266](../claims/Yin_C_A1266_v1.md#orbit-separation-and-the-commutator) gives the variational formula for the supremal distance between two unitary orbits of selfadjoint functionals.
 [C1267](../claims/Yin_C_A1267_v1.md#a-scalar-minimization-and-the-factor-tests) records the scalar threshold and the two integrable tails for factors.
+[C1268](../claims/Yin_C_A1268_v1.md#gauges-and-matrix-comparison) classifies scalar pointwise comparisons and distinguishes the two spectra by their exponents.
+[C1269](../claims/Yin_C_A1269_v1.md#coordinate-powers-on-a-full-matrix-algebra) identifies the bilateral spectrum of a matrix algebra with a simplex or a density matrix space.
+[C1270](../claims/Yin_C_A1270_v1.md#two-actions-and-their-empty-measurements) describes the admissible empty observations for two actions and their greatest extension by cyclic modules.
 [C1106](../claims/Yin_C_A1106_v1.md#optimal-law-and-optimal-projections) gives one spectral family for all weighted rank losses and [an iteration recovering both the law and the projections](../claims/Yin_C_A1106_v1.md#an-iteration-with-bounded-inverses).
 [C1111](../claims/Yin_C_A1111_v1.md#graph-families) describes the quadratic points without the condition at zero by dimensions of graphs and their orthogonality relations, including [both endpoint masses](../claims/Yin_C_A1111_v1.md#vertical-and-horizontal-parts).
 [C1115](../claims/Yin_C_A1115_v1.md#graph-laws-on-a-regular-closure) describes these laws on a regular closure using traces on its bounded algebra and identifies [the effect of central changes of density](../claims/Yin_C_A1115_v1.md#changing-the-trace).

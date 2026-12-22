@@ -1196,6 +1196,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1216](Yin_R_A1216_v1.md#finding) | Exact comparison of two normal weights through a trace, optimal correction masses and unitary projection tests in C1265 v1. | [v1](Yin_R_A1216_v1.md) |
 | [Yin_R_A1217](Yin_R_A1217_v1.md#finding) | Supremum of distances between two unitary orbits, tracial minimizer, commutators and the complex obstruction in C1266 v1. | [v1](Yin_R_A1217_v1.md) |
 | [Yin_R_A1218](Yin_R_A1218_v1.md#finding) | Finite corner tests and their limits for types I, II and III, counting measure and convergence on projections in C1267 v1. | [v1](Yin_R_A1218_v1.md) |
+| [Yin_R_A1219](Yin_R_A1219_v1.md#finding) | Scalar gauges determined by direct sums, matching powers for marked fits and Hilbert rigidity of unmarked potentials in C1268 v1. | [v1](Yin_R_A1219_v1.md) |
+| [Yin_R_A1220](Yin_R_A1220_v1.md#finding) | Full matrix algebras with power comparisons, the probability simplex away from two and both lower bound arguments in C1269 v1. | [v1](Yin_R_A1220_v1.md) |
+| [Yin_R_A1221](Yin_R_A1221_v1.md#finding) | The greatest cyclic extension of empty power observations and distinct extreme points over one exposed pair on the cyclic group of order four in C1270 v1. | [v1](Yin_R_A1221_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

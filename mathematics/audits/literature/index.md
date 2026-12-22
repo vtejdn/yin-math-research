@@ -701,6 +701,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [HKZ91 unaudited discovery overview](HKZ91/readme.md#unaudited-discovery-overview) | Finite-weight projection lattices for faithful normal semifinite weights and the distinction from two-sided ideals. |
 | [MMPZ08 unaudited discovery overview](MMPZ08/readme.md#unaudited-discovery-overview) | Finite-dimensional trace distances between unitary orbits and the factor of one half. |
 | [BHS23 unaudited discovery overview](BHS23/readme.md#unaudited-discovery-overview) | Published abstract on the norm of predual-valued derivations in the semifinite case. |
+| [AN11 unaudited discovery overview](AN11/readme.md#unaudited-discovery-overview) | Multiplicative permutation-invariant norms on real sequences, compared with grouping under direct sums. |
+| [HPSX26 unaudited discovery overview](HPSX26/readme.md#unaudited-discovery-overview) | Norm of a generalized derivation into a symmetric space for an infinite semifinite factor or positive inputs on a properly infinite semifinite algebra. |
+| [Lam58 unaudited discovery overview](Lam58/readme.md#unaudited-discovery-overview) | Scalar power inequalities and detection of disjoint supports in both exponent ranges. |
 | [Hia20/Yin_U001](Hia20/Yin_U001.md#hia20-u001) | Normal weights, Haagerup's characterization and examples in arXiv v1. |
 | [Hia20/Yin_U002](Hia20/Yin_U002.md#hia20-u002) | Relative modular operators, the cocycle convention and the two exponents on p. 64. |
 | [Hia20/Yin_U003](Hia20/Yin_U003.md#hia20-u003) | Trace scaling on the continuous core, Lemma 11.2 and Haagerup \(L^p\) spectral tails. |
