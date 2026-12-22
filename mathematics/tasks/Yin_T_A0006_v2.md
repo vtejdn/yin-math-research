@@ -95,6 +95,16 @@ For a family of groups with integral rational ranks, a faster loss with a bounde
 The proof gives no estimate uniform in the number of positions.
 See [R1222](../audits/reviews/Yin_R_A1222_v1.md#finding).
 
+## When the size of the multiplier can be ignored
+
+In a congruence \(MV=Y\bmod q\), assume appending \(Y\) to \(V\) increases regular rank.
+For each output row, bound the number of times two left terms or two right terms meet at the same product.
+Also bound the number of six-cycles through each edge on at least one of the two incidence graphs.
+At fixed intermediate width [C1273](../claims/Yin_C_A1273_v1.md#decision-reviewed-two-incidence-graphs) then bounds \(q\) by a computable power of \(2+\|V\|_{\ell^1}+\|Y\|_\infty\), independently of the size and coefficients of \(M\).
+The estimate limits the gain from one factor \(1/q\).
+It does not control the sum of an unbounded number of losses.
+See [R1224](../audits/reviews/Yin_R_A1224_v1.md#finding).
+
 ## A test using denominators
 
 [C1272](../claims/Yin_C_A1272_v1.md#decision-reviewed-congruence-test) gives an arithmetic way to disprove uniformity.

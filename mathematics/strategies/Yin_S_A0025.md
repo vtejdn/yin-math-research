@@ -151,6 +151,9 @@ For the torsion-free family a promising test of a proposed finite-list estimate 
    At a fixed positive rank gap, seek moduli whose least common multiple grows faster than every power of the height of the right factor and target plus two.
    In particular test products of long sums on different variables in the all-precision construction of [C642](../claims/Yin_C_A0642_v1.md#the-residual-and-its-positive-singular-values).
    A successful test would disprove uniformity even if the residual coefficients were too large for the direct determinant estimate.
+   [C1273](../claims/Yin_C_A1273_v1.md#decision-reviewed-two-incidence-graphs) excludes a single such modulus with integral data of small coefficient norm at bounded intermediate width when both pair multiplicities and the number of six-cycles through each edge on one side stay bounded.
+   Arbitrarily long multipliers cannot change that restriction.
+   In particular the next construction must allow repeated pairs on at least one side or many six-cycles on both, or must combine different multipliers in the least common multiple test.
 2. **The last compression in the case of integral ranks.**
    Separate the use of exact bit projections to encode the finite circuits from their use to place a sequence of tests in disjoint intervals.
    A substitute for either use must retain enough positive spectral mass after the loss in scale.
