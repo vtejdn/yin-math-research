@@ -95,6 +95,17 @@ For a family of groups with integral rational ranks, a faster loss with a bounde
 The proof gives no estimate uniform in the number of positions.
 See [R1222](../audits/reviews/Yin_R_A1222_v1.md#finding).
 
+## A test using denominators
+
+[C1272](../claims/Yin_C_A1272_v1.md#decision-reviewed-congruence-test) gives an arithmetic way to disprove uniformity.
+For example it would suffice to find, at fixed size and with a bounded number of occupied positions on torsion-free groups, rational eigenvalues of integral matrices with unbounded denominators and eigenspaces of dimension bounded below by a positive constant.
+The integer coefficients can be arbitrarily large.
+More generally, compare two ranks at congruent tuples in (2)–(3) there.
+For a fixed positive rank gap only the coefficients on the higher rank side enter the bound on the least common multiple of the moduli.
+A violation forces a rank jump and unbounded loss on a fixed integral template on free products of pairs.
+[R1223](../audits/reviews/Yin_R_A1223_v1.md#finding) checks this implication.
+The test gives no instance of such a violation.
+
 ## The signed Brownian integral
 
 [C885](../claims/Yin_C_A0885_v1.md#decision-reviewed-positive-time) bounds the signed integral after any fixed positive time uniformly in the initial marks and regularization for a fixed pencil.

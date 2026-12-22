@@ -147,6 +147,10 @@ For the torsion-free family a promising test of a proposed finite-list estimate 
 
 1. **Fixed-size torsion-free compression versus sub-polynomial lower bound ([C506](../claims/Yin_C_A0506_v1.md#decision-reviewed-augmentation-elimination), [C608(4)](../claims/Yin_C_A0608_v1.md#consequence-for-fixed-size-on-torsion-free-groups), [C762](../claims/Yin_C_A0762_v1.md#decision-reviewed-positive-tests)).**
    Test whether a size-$1$ or size-$2$ unimodular-augmentation torsion-free matrix can absorb growing-width modular pivots without torsion idempotents, or whether fixed-size torsion-free determinants obey a sub-polynomial bound $-\|Y\|_{\ell^1}^\alpha$ ($\alpha<1/22$, which would settle `A0001`).
+   The [congruence test of C1272](../claims/Yin_C_A1272_v1.md#decision-reviewed-congruence-test) removes the cost of the multiplier in [C564](../claims/Yin_C_A0564_v1.md#statement) when the residual is a linear combination of a fixed list of regular expressions.
+   At a fixed positive rank gap, seek moduli whose least common multiple grows faster than every power of the height of the right factor and target plus two.
+   In particular test products of long sums on different variables in the all-precision construction of [C642](../claims/Yin_C_A0642_v1.md#the-residual-and-its-positive-singular-values).
+   A successful test would disprove uniformity even if the residual coefficients were too large for the direct determinant estimate.
 2. **The last compression in the case of integral ranks.**
    Separate the use of exact bit projections to encode the finite circuits from their use to place a sequence of tests in disjoint intervals.
    A substitute for either use must retain enough positive spectral mass after the loss in scale.
