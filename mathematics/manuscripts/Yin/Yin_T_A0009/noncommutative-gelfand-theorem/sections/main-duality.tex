@@ -1,0 +1,200 @@
+% Responsible local source: Yin_C_A1281_v2 (Theorem 1, Theorem 2).
+\section{The noncommutative Gelfand theorem and intrinsic duality}\label{sec:main-duality}
+
+Throughout what follows, a \emph{unital $C^*$-algebra} means a unital complex $*$-algebra $\cA$ equipped with a complete norm $\|\cdot\|\colon\cA\rightarrow[0,\infty)$ satisfying $\|1\|=1$ (in particular $1\ne 0$ and $\cA\ne\{0\}$), $\|ab\|\le\|a\|\,\|b\|$, and $\|a^*a\|=\|a\|^2$ for all $a,b\in\cA$, with self-adjoint part $\cA_{\mathrm{sa}}:=\{a\in\cA\mid a^*=a\}$ and positive cone $\cA_+:=\{b^*b\mid b\in\cA\}$ \cite[Chapter~VIII]{Con90}.
+For each integer $n\ge 1$, write $M_n(\cA)_+:=\{D^*D\mid D\in M_n(\cA)\}$.
+
+\begin{definition}\label{def:cstar-bloch-probes}
+Let $\cA$ be a unital $C^*$-algebra.
+The \emph{state space} of $\cA$ is the set $S(\cA)$ of all complex-linear functionals $\varphi\colon\cA\rightarrow\C$ satisfying $\varphi(1)=1$ and $\varphi(a)\ge 0$ for all $a\in\cA_+$ \cite[Definition~VIII.5.10]{Con90}, equipped with the pointwise (weak$^*$) topology inherited from the real locally convex Hausdorff dual space $(\cA^*)_{\R}$.
+We denote by $S_2(\cA)$ the set of all \emph{unital $2$-positive} complex-linear maps $\Phi\colon\cA\rightarrow M_2(\C)$, meaning complex-linear maps satisfying $\Phi(1)=I_2$ and
+\[
+ \Phi_2(A):=\begin{pmatrix}\Phi(a_{11})&\Phi(a_{12})\\\Phi(a_{21})&\Phi(a_{22})\end{pmatrix}\in M_4(\C)_+
+ \qquad\text{for all }A=(a_{ij})_{i,j=1}^2\in M_2(\cA)_+.
+\]
+For each $\Phi\in S_2(\cA)$ and $\rho\in B^3$, define the linear functional $\gamma_\Phi(\rho)\colon\cA\rightarrow\C$ by $\gamma_\Phi(\rho)(a):=\Tr_2(\rho\,\Phi(a))$ ($a\in\cA$), set
+\begin{equation}\label{eq:canonical-bloch-bundle}
+ \cG(\cA):=\bigl\{\gamma_\Phi\;\big|\;\Phi\in S_2(\cA)\bigr\},
+\end{equation}
+and define the evaluation transform $\Gamma\colon\cA\rightarrow\Aff(S(\cA))$ by $\Gamma(a)(\varphi):=\varphi(a)$ ($a\in\cA$, $\varphi\in S(\cA)$); compare Kadison's function representation on $\cA_{\mathrm{sa}}$ \cite{Kad51}.
+\end{definition}
+
+By \cite[Proposition~VIII.5.15]{Con90}, $S(\cA)$ is a compact convex space, and by \cite[Theorem~6.1]{Pau02}, $S_2(\cA)$ coincides with the set of all unital completely positive linear maps $\cA\rightarrow M_2(\C)$.
+For every $\Phi\in S_2(\cA)$ and $a\in\cA_+$, $\operatorname{diag}(a,0)\in M_2(\cA)_+$ implies $\Phi(a)\in M_2(\C)_+$, so $\gamma_\Phi(\rho)(a)=\Tr_2(\rho^{1/2}\Phi(a)\rho^{1/2})\ge 0$ and $\gamma_\Phi(\rho)(1)=\Tr_2(\rho)=1$; hence $\gamma_\Phi\in\Aff(B^3,S(\cA))$ and $\cG(\cA)\subseteq\Aff(B^3,S(\cA))$.
+To keep the argument self-contained, we next record a direct Hahn--Banach proof of the linear bijection $\Gamma(\cA)=\Aff(S(\cA))$.
+
+\begin{lemma}\label{lem:kadison-surjectivity}
+For every unital $C^*$-algebra $\cA$, the map $\Gamma\colon\cA\rightarrow\Aff(S(\cA))$ is an involution-preserving complex-linear bijection whose restriction $\Gamma\colon\cA_{\mathrm{sa}}\rightarrow\Aff_{\R}(S(\cA))$ satisfies $\|\Gamma(h)\|_\infty=\|h\|$ for all $h\in\cA_{\mathrm{sa}}$.
+\end{lemma}
+
+\begin{proof}
+Let $h\in\cA_{\mathrm{sa}}$.
+By the commutative Gelfand--Naimark theorem \cite[Theorem~VIII.2.1]{Con90} applied to the unital abelian $C^*$-subalgebra $\cC:=C^*(1,h)\subseteq\cA$, $\|h\|=\sup_\chi|\chi(h)|$ over multiplicative characters $\chi$ of $\cC$; every such character is a state on $\cC$ and extends to a state $\varphi\in S(\cA)$ \cite[Proposition~VIII.5.16]{Con90}, while every $\varphi\in S(\cA)$ satisfies $\varphi(h)\in\R$ (as $\|h\|1\pm h\in\cA_+$ \cite[Theorem~VIII.3.6]{Con90}) and $|\varphi(h)|\le\|h\|$ \cite[Corollary~VIII.5.12]{Con90}.
+Thus $\Gamma\colon\cA_{\mathrm{sa}}\rightarrow\Aff_{\R}(S(\cA))$ is a real-linear isometry onto a closed subspace of $\Aff_{\R}(S(\cA))$, and complexifying $\cA=\cA_{\mathrm{sa}}\oplus\mathrm{i}\cA_{\mathrm{sa}}$ shows that $\Gamma\colon\cA\rightarrow\Aff(S(\cA))$ is injective and preserves the involution.
+
+To prove surjectivity onto $\Aff_{\R}(S(\cA))$, let $f\in\Aff_{\R}(S(\cA))$ and $0<\varepsilon\le 1$, and regard $S(\cA)$ via restriction to $\cA_{\mathrm{sa}}$ as a compact convex subset of the weak$^*$-topologized real dual $E:=(\cA_{\mathrm{sa}}^*,\mathrm{wk}^*)$, for which $E^*=\cA_{\mathrm{sa}}$ \cite[Theorem~V.1.3]{Con90}.
+In $E\times\R$, the sets
+\[
+ H_-:=\bigl\{(\varphi,t)\in S(\cA)\times\R\;\big|\;-\|f\|_\infty-1\le t\le f(\varphi)-\varepsilon\bigr\},
+ \qquad
+ H_+:=\bigl\{(\varphi,t)\in S(\cA)\times\R\;\big|\;f(\varphi)\le t\le\|f\|_\infty+1\bigr\}
+\]
+are disjoint, non-empty, convex (since $f$ is affine), and closed in the compact space $S(\cA)\times[-\|f\|_\infty-1,\|f\|_\infty+1]$, hence compact.
+By Hahn--Banach separation \cite[Theorem~IV.3.9]{Con90}, there exist $h_0\in\cA_{\mathrm{sa}}$ and $c,\alpha\in\R$ such that $\varphi(h_0)+ct_-<\alpha<\psi(h_0)+ct_+$ for all $(\varphi,t_-)\in H_-$ and $(\psi,t_+)\in H_+$.
+Specializing to $\psi=\varphi\in S(\cA)$, $t_-=f(\varphi)-\varepsilon$, and $t_+=f(\varphi)$ gives $\varphi(h_0)+c(f(\varphi)-\varepsilon)<\alpha<\varphi(h_0)+cf(\varphi)$ for all $\varphi\in S(\cA)$, forcing $c>0$ and $\|f-\Gamma(a_\varepsilon)\|_\infty\le\varepsilon$ for $a_\varepsilon:=c^{-1}(\alpha 1-h_0)\in\cA_{\mathrm{sa}}$.
+Closedness of $\Gamma(\cA_{\mathrm{sa}})$ yields $\Gamma(\cA_{\mathrm{sa}})=\Aff_{\R}(S(\cA))$ and hence $\Gamma(\cA)=\Aff(S(\cA))$.
+\end{proof}
+
+\Needspace{4\baselineskip}
+\begin{theorem}[Noncommutative Gelfand theorem]\label{thm:forward-nc-gelfand}
+Let $\cA$ be a unital $C^*$-algebra.
+Then $(S(\cA),\cG(\cA))$ is a Bloch-probed compact convex space satisfying \textup{(G1)} and \textup{(G2)}, $(\Aff(S(\cA)),+,\star,*,\|\cdot\|_{\cG(\cA)})$ is a unital $C^*$-algebra, and the evaluation transform $\Gamma\colon\cA\rightarrow\Aff(S(\cA))$ is an isometric $*$-isomorphism of unital $C^*$-algebras satisfying $\gamma_\Phi^\#(\Gamma(a))=\Phi(a)$ and $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)$ for all $a\in\cA$ and $\Phi\in S_2(\cA)$.
+\end{theorem}
+
+\begin{proof}
+For any $\Phi\in S_2(\cA)$ and $a\in\cA$, $\Gamma(a)(\gamma_\Phi(\rho))=\Tr_2(\rho\,\Phi(a))$ ($\rho\in B^3$) gives $\gamma_\Phi^\#(\Gamma(a))=\Phi(a)$ by Lemma~\ref{lem:bloch-pullback}.
+For each $\varphi\in S(\cA)$, $\Phi_\varphi(a):=\varphi(a)I_2$ belongs to $S_2(\cA)$ because for any $D=(d_{pq})_{p,q=1}^2\in M_2(\cA)$ and $\xi=(u_{1,1},u_{1,2},u_{2,1},u_{2,2})^{\mathsf{T}}\in\C^4$,
+\[
+ \xi^*(\Phi_\varphi)_2(D^*D)\xi
+ =\sum_{r=1}^2\sum_{k=1}^2\varphi\Biggl(\biggl(\sum_{q=1}^2 d_{rq}u_{q,k}\biggr)^*\biggl(\sum_{q=1}^2 d_{rq}u_{q,k}\biggr)\Biggr)\ge 0,
+\]
+so $\gamma_\varphi=\gamma_{\Phi_\varphi}\in\cG(\cA)$.
+Whenever $\Phi_1,\dots,\Phi_r\in S_2(\cA)$ and $\sum_{j=1}^r W_j^*W_j=I_2$, $\Phi(a):=\sum_{j=1}^r W_j^*\Phi_j(a)W_j$ satisfies $\Phi_2(A)=\sum_{j=1}^r\operatorname{diag}(W_j,W_j)^*(\Phi_j)_2(A)\operatorname{diag}(W_j,W_j)\in M_4(\C)_+$ for all $A\in M_2(\cA)_+$, so $\cC_{(W_1,\dots,W_r)}(\gamma_{\Phi_1},\dots,\gamma_{\Phi_r})=\gamma_\Phi\in\cG(\cA)$ by \eqref{eq:m2-convex-pullback} and Lemma~\ref{lem:kadison-surjectivity}.
+Pointwise closedness of $\cG(\cA)$ in $\Aff(B^3,S(\cA))$ follows from continuity of $\gamma\mapsto\gamma^\#(\Gamma(a))$ (Lemma~\ref{lem:bloch-pullback}) and closedness of $M_4(\C)_+$, establishing \textup{(G1)}.
+
+We next establish \textup{(G2)} and $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)$ for every $a\in\cA$.
+First, for any $\Phi\in S_2(\cA)$, $\bigl(\begin{smallmatrix}1&a\\a^*&a^*a\end{smallmatrix}\bigr)=\bigl(\begin{smallmatrix}1&a\\0&0\end{smallmatrix}\bigr)^*\bigl(\begin{smallmatrix}1&a\\0&0\end{smallmatrix}\bigr)\in M_2(\cA)_+$ implies $\bigl(\begin{smallmatrix}I_2&\Phi(a)\\\Phi(a)^*&\Phi(a^*a)\end{smallmatrix}\bigr)\in M_4(\C)_+$; testing against $\binom{-\Phi(a)u}{u}\in\C^4$ for any $u\in\C^2$ gives
+\[
+ 0\le\begin{pmatrix}-\Phi(a)u\\u\end{pmatrix}^*\begin{pmatrix}I_2&\Phi(a)\\\Phi(a)^*&\Phi(a^*a)\end{pmatrix}\begin{pmatrix}-\Phi(a)u\\u\end{pmatrix}
+ =u^*\bigl(\Phi(a^*a)-\Phi(a)^*\Phi(a)\bigr)u,
+\]
+yielding Choi's $2$-positive operator Schwarz inequality $\Phi(a^*a)\ge\Phi(a)^*\Phi(a)$ \cite{Cho74} (see \cite[Chapter~3, Exercise~3.4]{Pau02}) and hence $\Gamma(a^*a)\in\cU_{\cG(\cA)}(\Gamma(a))$.
+
+Second, let $h=\Gamma(c)\in\cU_{\cG(\cA)}(\Gamma(a))$ ($c\in\cA_{\mathrm{sa}}$) and fix an arbitrary state $\varphi\in S(\cA)$.
+The positive semidefinite sesquilinear form $[x,y]_\varphi:=\varphi(x^*y)$ on $\cA$ satisfies $|[x,y]_\varphi|^2\le[x,x]_\varphi[y,y]_\varphi$ \cite[Proposition~VIII.5.11]{Con90} and $[1,1]_\varphi=1$.
+Put $\alpha:=\varphi(a)=[1,a]_\varphi$ and $y_0:=a-\alpha 1$, so $[1,y_0]_\varphi=0$ and $\beta:=[y_0,y_0]_\varphi^{1/2}=(\varphi(a^*a)-|\varphi(a)|^2)^{1/2}\ge 0$.
+If $\beta=0$, testing $h\in\cU_{\cG(\cA)}(\Gamma(a))$ at $\gamma_\varphi\in\cG(\cA)$ gives $h(\varphi)I_2\ge|\varphi(a)|^2 I_2=\varphi(a^*a)I_2$, so $h(\varphi)\ge\varphi(a^*a)$.
+If $\beta>0$, set $x_1:=1$ and $x_2:=\beta^{-1}y_0$, so $[x_i,x_j]_\varphi=\delta_{ij}$ ($i,j\in\{1,2\}$) and $a=\alpha x_1+\beta x_2$, and define $\Phi\colon\cA\rightarrow M_2(\C)$ by $\Phi(b):=(\varphi(x_i^*bx_j))_{i,j=1}^2$.
+Then $\Phi(1)=I_2$, and for every $D=(d_{pq})_{p,q=1}^2\in M_2(\cA)$ and $\xi=(u_{1,1},u_{1,2},u_{2,1},u_{2,2})^{\mathsf{T}}\in\C^4$,
+\[
+ \xi^*\Phi_2(D^*D)\xi
+ =\sum_{r=1}^2\varphi\Biggl(\biggl(\sum_{q,j=1}^2 d_{rq}x_j u_{q,j}\biggr)^*\biggl(\sum_{q,j=1}^2 d_{rq}x_j u_{q,j}\biggr)\Biggr)\ge 0,
+\]
+so $\Phi\in S_2(\cA)$ and $\gamma_\Phi\in\cG(\cA)$.
+Since $\Phi(a)e_1=\binom{[x_1,a]_\varphi}{[x_2,a]_\varphi}=\binom{\alpha}{\beta}$, evaluating $\Phi(c)\ge\Phi(a)^*\Phi(a)$ on $e_1$ yields
+\[
+ h(\varphi)=\varphi(x_1^*cx_1)=e_1^*\Phi(c)e_1\ge e_1^*\Phi(a)^*\Phi(a)e_1=|\alpha|^2+\beta^2=\varphi(a^*a)=\Gamma(a^*a)(\varphi).
+\]
+As $\varphi\in S(\cA)$ was arbitrary, \textup{(G2)} holds with $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)$.
+
+By polarization $\frac{1}{4}\sum_{k=0}^3\mathrm{i}^k(b+\mathrm{i}^k a^*)^*(b+\mathrm{i}^k a^*)=ab$ in $\cA$, \eqref{eq:polarized-product} and linearity of $\Gamma$ give $\Gamma(a)\star\Gamma(b)=\Gamma(ab)$ for all $a,b\in\cA$.
+Finally, \eqref{eq:automatic-cstar-identity} and \cite[Proposition~VIII.5.15]{Con90} yield $\|\Gamma(a)\|_{\cG(\cA)}^2=\|\Gamma(a^*a)\|_\infty=\sup_{\varphi\in S(\cA)}\varphi(a^*a)=\|a^*a\|=\|a\|^2$, so $(\Aff(S(\cA)),+,\star,*,\|\cdot\|_{\cG(\cA)})$ is a unital $C^*$-algebra and $\Gamma$ is an isometric $*$-isomorphism.
+\end{proof}
+
+\begin{corollary}\label{cor:commutative-collapse}
+Let $\cA$ be a unital $C^*$-algebra.
+The following conditions are equivalent:
+\begin{enumerate}
+\item $\cA$ is commutative;
+\item $f\star g=g\star f$ for all $f,g\in\Aff(S(\cA))$;
+\item $\cQ_{\cG(\cA)}(f)=\cQ_{\cG(\cA)}(f^*)$ for all $f\in\Aff(S(\cA))$;
+\item $\cG(\cA)=\cG_{\mathrm{min}}(S(\cA))$.
+\end{enumerate}
+Whenever \textup{(1)}--\textup{(4)} hold, $X:=\partial_{\mathrm{e}}S(\cA)$ is a non-empty closed (hence compact Hausdorff) subset of $S(\cA)$, $\|f\|_{\cG(\cA)}=\|f\|_\infty$ for all $f\in\Aff(S(\cA))$, and the restriction map $f\mapsto f|_X$ is an isometric $*$-isomorphism from $(\Aff(S(\cA)),+,\star,*,\|\cdot\|_{\cG(\cA)})$ onto $(C(X),+,\cdot,\overline{\,\cdot\,},\|\cdot\|_\infty)$.
+\end{corollary}
+
+\begin{proof}
+By Theorem~\ref{thm:forward-nc-gelfand}, \textup{(1)} $\Longleftrightarrow$ \textup{(2)} and \textup{(1)} $\Longrightarrow$ \textup{(3)} are immediate.
+If \textup{(3)} holds, then $a^*a=aa^*$ for every $a\in\cA$; expanding $(h+\mathrm{i}k)^*(h+\mathrm{i}k)=(h+\mathrm{i}k)(h+\mathrm{i}k)^*$ for $h,k\in\cA_{\mathrm{sa}}$ gives $hk=kh$, proving \textup{(3)} $\Longrightarrow$ \textup{(1)}.
+If \textup{(4)} holds, Proposition~\ref{prop:g1-consequences}(4) implies $\cU_{\cG(\cA)}(f)=\cU_{\cG(\cA)}(f^*)$ since $|f(\varphi)|^2=|f^*(\varphi)|^2$, yielding \textup{(3)}.
+
+Now assume \textup{(1)} and identify $\cA$ with $C(\Sigma)$ on a non-empty compact Hausdorff space $\Sigma$ \cite[Theorem~VIII.2.1]{Con90}.
+For each $\chi\in\Sigma$, if $\delta_\chi(g):=g(\chi)$ satisfies $\delta_\chi=\frac{1}{2}\varphi_1+\frac{1}{2}\varphi_2$ in $S(C(\Sigma))$, applying this to $u^*u$ for $u:=g-g(\chi)1$ forces $\varphi_i(u^*u)=0$ and hence $\varphi_i(u)=0$ by Cauchy--Schwarz, so $\delta_\chi\in\partial_{\mathrm{e}}S(C(\Sigma))$.
+Conversely, for any $\varphi\in\partial_{\mathrm{e}}S(C(\Sigma))$, compactness of $\Sigma$ selects $\chi_0\in\Sigma$ such that $\varphi(u)>0$ whenever $u\in C_{\R}(\Sigma)$ satisfies $u\ge 0$ and $u(\chi_0)>0$.
+No point $\chi_1\ne\chi_0$ can share this property: otherwise normality of $\Sigma$ and Urysohn's lemma \cite[Theorems~32.3 and 33.1]{Mun00} yield $w_0,w_1\colon\Sigma\rightarrow[0,1]$ in $C_{\R}(\Sigma)$ with $w_0(\chi_0)=1$, $w_1(\chi_1)=1$, and $w_0w_1=0$, so $t:=\varphi(w_0)\in(0,1)$ (as $1-t=\varphi(1-w_0)\ge\varphi(w_1)>0$) splits $\varphi=t\varphi_1+(1-t)\varphi_2$ with $\varphi_1(g):=t^{-1}\varphi(w_0 g)$ and $\varphi_2(g):=(1-t)^{-1}\varphi((1-w_0)g)$, forcing $\varphi_1=\varphi$ and $0=t^{-1}\varphi(w_0w_1)=\varphi(w_1)>0$, a contradiction.
+Covering $\{\chi\in\Sigma\mid|g(\chi)-g(\chi_0)|\ge\varepsilon\}$ for any $g\in C(\Sigma)$ and $\varepsilon>0$ by finitely many open sets $\{v_j>0\}$ with $v_j\ge 0$ and $\varphi(v_j)=0$ gives $v:=\sum_j v_j\ge\eta>0$ there with $\varphi(v)=0$, so $|g-g(\chi_0)1|^2\le\varepsilon^2 1+(4\|g\|_\infty^2/\eta)v$ yields $|\varphi(g)-g(\chi_0)|\le\varepsilon$ and hence $\varphi=\delta_{\chi_0}$.
+Thus $X=\partial_{\mathrm{e}}S(C(\Sigma))=\{\delta_\chi\mid\chi\in\Sigma\}$ is homeomorphic to $\Sigma$ and closed in $S(C(\Sigma))$ \cite[Theorem~26.6]{Mun00}.
+
+Finally, to prove \textup{(4)}, let $\Phi\in S_2(C(\Sigma))$, $g_1,\dots,g_m\in C(\Sigma)$, and $\varepsilon>0$.
+Choose a finite open cover $\{U_1,\dots,U_r\}$ of $\Sigma$ and points $\chi_j\in U_j$ with $|g_\ell(\chi)-g_\ell(\chi_j)|<\varepsilon$ on $U_j$ ($1\le j\le r$, $1\le\ell\le m$), and let $\{u_1,\dots,u_r\}\subseteq C_{\R}(\Sigma)$ be a subordinate partition of unity \cite[Theorems~32.3 and 36.1]{Mun00}.
+Setting $P_j:=\Phi(u_j)\in M_2(\C)_+$ and $W_j:=P_j^{1/2}\in M_2(\C)_+$ \cite[Proposition~VIII.3.5]{Con90} gives $\sum_{j=1}^r W_j^*W_j=I_2$ and $\gamma':=\cC_{(W_1,\dots,W_r)}(\gamma_{\delta_{\chi_1}},\dots,\gamma_{\delta_{\chi_r}})\in\cG_0(S(C(\Sigma)))$ with $(\gamma')^\#(\Gamma(g))=\sum_{j=1}^r g(\chi_j)P_j$; decomposing each $g_\ell$ into real and imaginary parts gives $\|\Phi(g_\ell)-(\gamma')^\#(\Gamma(g_\ell))\|\le 2\varepsilon$, whence $\gamma_\Phi\in\cG_{\mathrm{min}}(S(C(\Sigma)))$.
+Proposition~\ref{prop:g1-consequences}(2) then gives $\|f\|_{\cG(\cA)}=\|f\|_\infty$, and restriction $f\mapsto f|_X$ matches $\Gamma^{-1}$ under $X\cong\Sigma$.
+\end{proof}
+
+We now turn to the intrinsic converse characterization of Bloch-probed compact convex spaces arising from unital $C^*$-algebras.
+
+\begin{definition}\label{def:g3-axioms}
+Let $(K,\cG)$ be a Bloch-probed compact convex space satisfying \textup{(G2)}, with polarized envelope product $\star$ defined by \eqref{eq:polarized-product}.
+Consider the following conditions:
+\begin{enumerate}
+\item[\textup{(G3a)}] $\star$ is complex-bilinear and associative on $\Aff(K)$;
+\item[\textup{(G3b)}] a map $\gamma\in\Aff(B^3,K)$ belongs to $\cG$ if and only if for all $f_1,f_2\in\Aff(K)$ the block matrix
+\begin{equation}\label{eq:g3b-block-positivity}
+ \begin{pmatrix}
+  \gamma^\#(f_1^*\star f_1) & \gamma^\#(f_1^*\star f_2) \\
+  \gamma^\#(f_2^*\star f_1) & \gamma^\#(f_2^*\star f_2)
+ \end{pmatrix}\in M_4(\C)
+\end{equation}
+belongs to $M_4(\C)_+$.
+\end{enumerate}
+\end{definition}
+
+\begin{theorem}\label{thm:intrinsic-converse}
+Let $(K,\cG)$ be a Bloch-probed compact convex space satisfying \textup{(G1)}, \textup{(G2)}, and \textup{(G3a)}.
+Then norm submultiplicativity $\|f\star g\|_{\cG}\le\|f\|_{\cG}\,\|g\|_{\cG}$ holds automatically for all $f,g\in\Aff(K)$, $\cA_K:=(\Aff(K),+,\star,*,\|\cdot\|_{\cG})$ is a unital $C^*$-algebra whose positive cone is
+\begin{equation}\label{eq:converse-positive-cone}
+ (\cA_K)_+
+ =\{u^*\star u\mid u\in\cA_K\}
+ =\bigl\{h\in\Aff_{\R}(K)\;\big|\;h(x)\ge 0\text{ for all }x\in K\bigr\},
+\end{equation}
+and the point-evaluation map $\ev\colon K\rightarrow S(\cA_K)$ defined by $\ev_x(f):=f(x)$ ($x\in K$, $f\in\cA_K$) is an affine homeomorphism onto $S(\cA_K)$.
+If \textup{(G3b)} also holds, then $\ev_*(\cG):=\{\ev\circ\gamma\mid\gamma\in\cG\}=\cG(\cA_K)$, and conversely $(S(\cA),\cG(\cA))$ satisfies \textup{(G1)}, \textup{(G2)}, \textup{(G3a)}, and \textup{(G3b)} for every unital $C^*$-algebra $\cA$.
+\end{theorem}
+
+\begin{proof}
+By Propositions~\ref{prop:g1-consequences} and \ref{prop:g2-identities} together with \textup{(G3a)}, $\cA_K$ is a unital complex $*$-algebra that is complete under $\|\cdot\|_{\cG}$ and satisfies $\|1\|_{\cG}=1$ and $\|u^*\star u\|_{\cG}=\|u\|_{\cG}^2$ for all $u\in\cA_K$.
+Observe first that the global product $\star$ of \eqref{eq:polarized-product} is jointly bounded on $\cA_K\times\cA_K$: for any $u,v\in\cA_K$ with $\|u\|_{\cG}=\|v\|_{\cG}=1$, \eqref{eq:polarized-product} and \eqref{eq:automatic-cstar-identity} give $\|u\star v\|_{\cG}\le\frac{1}{4}\sum_{k=0}^3\|\cQ_{\cG}(v+\mathrm{i}^k u^*)\|_{\cG}=\frac{1}{4}\sum_{k=0}^3\|v+\mathrm{i}^k u^*\|_{\cG}^2\le 4$, so complex-bilinearity \textup{(G3a)} yields $\|u\star v\|_{\cG}\le 4\|u\|_{\cG}\|v\|_{\cG}$ for all $u,v\in\cA_K$, making $\star$ jointly norm-continuous on $\cA_K$.
+On any commutative $*$-subalgebra $\cC_0\subseteq\cA_K$, any two self-adjoint elements $a=a^*,b=b^*\in\cC_0$ satisfy $4a\star b=(a+b)^{\star 2}-(a-b)^{\star 2}$ and hence $4\|a\star b\|_{\cG}\le\|a+b\|_{\cG}^2+\|a-b\|_{\cG}^2\le 2(\|a\|_{\cG}+\|b\|_{\cG})^2$, which rescales to $\|a\star b\|_{\cG}\le 2\|a\|_{\cG}\|b\|_{\cG}$; applying this bound to $a^{\star 2^m}$ and $b^{\star 2^m}$ gives $\|a\star b\|_{\cG}^{2^m}=\|(a\star b)^{\star 2^m}\|_{\cG}\le 2\|a\|_{\cG}^{2^m}\|b\|_{\cG}^{2^m}$, and taking $2^m$-th roots as $m\rightarrow\infty$ gives $\|a\star b\|_{\cG}\le\|a\|_{\cG}\|b\|_{\cG}$, whence $\|u\star v\|_{\cG}^2=\|(u^*\star u)\star(v^*\star v)\|_{\cG}\le\|u\|_{\cG}^2\|v\|_{\cG}^2$ for all $u,v\in\cC_0$.
+In particular, for every $h=h^*\in\Aff_{\R}(K)$, one has $\|h^{\star n}\|_{\cG}\le\|h\|_{\cG}^n$ for all $n\ge 0$, and by joint global continuity of $\star$ the closure $\overline{\C[h]}^{\|\cdot\|_{\cG}}\subseteq\cA_K$ is a commutative Banach $*$-subalgebra of $\cA_K$ under the global product $\star$.
+
+Now let $f,g\in\cA_K$ with $f\ne 0$, set $h:=\|f\|_{\cG}^{-2}(f^*\star f)\in\Aff_{\R}(K)$ ($h^*=h$, $\|h\|_{\cG}=1$), and write $c_n:=\frac{(2n-2)!}{2^{2n-1}n!(n-1)!}>0$ ($n\ge 1$, $\sum_{n=1}^\infty c_n=1$) for the Taylor coefficients of $1-(1-z)^{1/2}$.
+For each $t\in(0,1)$, the series $w_t:=1-\sum_{n=1}^\infty c_n t^n h^{\star n}$ converges absolutely in $\overline{\C[h]}^{\|\cdot\|_{\cG}}\subseteq\cA_K$, and joint global continuity of $\star$ yields $w_t^*=w_t$ and $w_t\star w_t=1-th$.
+By \textup{(G3a)} and \eqref{eq:star-unit-involution},
+\[
+ \cQ_{\cG}(g)-t\|f\|_{\cG}^{-2}\cQ_{\cG}(f\star g)
+ =g^*\star(1-th)\star g
+ =(w_t\star g)^*\star(w_t\star g)
+ =\cQ_{\cG}(w_t\star g)\ge 0
+\]
+pointwise on $K$, so $t\|f\|_{\cG}^{-2}\cQ_{\cG}(f\star g)(x)\le\|g\|_{\cG}^2$ for all $x\in K$ and $t\in(0,1)$; letting $t\uparrow 1$ and using \eqref{eq:automatic-cstar-identity} proves $\|f\star g\|_{\cG}\le\|f\|_{\cG}\|g\|_{\cG}$, making $\cA_K$ a unital $C^*$-algebra.
+
+Every $u^*\star u=\cQ_{\cG}(u)$ is nonnegative on $K$ by \eqref{eq:star-unit-involution}.
+Conversely, if $h\in\Aff_{\R}(K)$ satisfies $h\ge 0$ on $K$, then for every $\varepsilon>0$ setting $h_\varepsilon:=h+\varepsilon 1$ and $M_\varepsilon:=\|h_\varepsilon\|_\infty=\|h_\varepsilon\|_{\cG}\ge\varepsilon$ gives $\|1-M_\varepsilon^{-1}h_\varepsilon\|_{\cG}=\|1-M_\varepsilon^{-1}h_\varepsilon\|_\infty\le 1-M_\varepsilon^{-1}\varepsilon<1$, so $w_\varepsilon:=M_\varepsilon^{1/2}\bigl(1-\sum_{n=1}^\infty c_n(1-M_\varepsilon^{-1}h_\varepsilon)^{\star n}\bigr)\in(\cA_K)_{\mathrm{sa}}$ satisfies $w_\varepsilon^*\star w_\varepsilon=h+\varepsilon 1\in(\cA_K)_+$; sending $\varepsilon\downarrow 0$ and using norm closedness of $(\cA_K)_+$ \cite[Proposition~VIII.3.7]{Con90} establishes \eqref{eq:converse-positive-cone}.
+
+By \eqref{eq:converse-positive-cone}, $\ev_x\in S(\cA_K)$ for every $x\in K$, and $\ev\colon K\rightarrow S(\cA_K)$ is affine, continuous, and injective (as $\Aff_{\R}(K)$ separates points of $K$ \cite[Theorem~IV.3.9]{Con90}), hence a homeomorphism onto a compact convex subset $\ev(K)\subseteq S(\cA_K)$ \cite[Theorems~26.5 and 26.6]{Mun00}.
+If some $\varphi_0\in S(\cA_K)\setminus\ev(K)$ existed, Hahn--Banach separation in $((\cA_K)_{\mathrm{sa}}^*,\mathrm{wk}^*)$ \cite[Theorems~IV.3.9 and V.1.3]{Con90} would yield $h\in\Aff_{\R}(K)$ and $\alpha\in\R$ with $\varphi_0(h)<\alpha<h(x)$ for all $x\in K$, contradicting $h-\alpha 1\in(\cA_K)_+$ and $\varphi_0(h-\alpha 1)\ge 0$; thus $\ev\colon K\rightarrow S(\cA_K)$ is an affine homeomorphism.
+Finally, because every $D=(d_{pq})_{p,q=1}^2\in M_2(\cA_K)$ satisfies $D^*\star D=(d_{1p}^*\star d_{1q})_{p,q=1}^2+(d_{2p}^*\star d_{2q})_{p,q=1}^2$, condition \eqref{eq:g3b-block-positivity} holds for $\gamma\in\Aff(B^3,K)$ if and only if $\Phi_\gamma(f):=\gamma^\#(f)$ belongs to $S_2(\cA_K)$ (and likewise on $(S(\cA),\cG(\cA))$ via Theorem~\ref{thm:forward-nc-gelfand}), proving both $\ev_*(\cG)=\cG(\cA_K)$ under \textup{(G3b)} and the satisfaction of \textup{(G3a)}--\textup{(G3b)} on $(S(\cA),\cG(\cA))$.
+\end{proof}
+
+\begin{theorem}\label{thm:functoriality}
+Let $(K_1,\cG_1)$ and $(K_2,\cG_2)$ be Bloch-probed compact convex spaces satisfying \textup{(G1)}, \textup{(G2)}, \textup{(G3a)}, and \textup{(G3b)}.
+\begin{enumerate}
+\item A continuous affine map $\psi\colon K_2\rightarrow K_1$ satisfies $\psi\circ\gamma\in\cG_1$ for every $\gamma\in\cG_2$ if and only if its pullback $\psi^*\colon\cA_{K_1}\rightarrow\cA_{K_2}$, $(\psi^*f)(y):=f(\psi(y))$, is a unital $2$-positive complex-linear map, and $\psi\mapsto\psi^*$ is a bijection onto the set of all unital $2$-positive complex-linear maps $\cA_{K_1}\rightarrow\cA_{K_2}$.
+\item A continuous affine map $\psi\colon K_2\rightarrow K_1$ satisfies $\psi^*(\cQ_{\cG_1}(f))=\cQ_{\cG_2}(\psi^*f)$ for every $f\in\Aff(K_1)$ if and only if $\psi^*\colon\cA_{K_1}\rightarrow\cA_{K_2}$ is a unital $*$-homomorphism; every such map automatically satisfies $\psi\circ\cG_2\subseteq\cG_1$, and the assignments $\cA\mapsto(S(\cA),\cG(\cA))$ and $(K,\cG)\mapsto\cA_K$ establish a contravariant equivalence between the category of unital $C^*$-algebras with unital $*$-homomorphisms and the category of Bloch-probed compact convex spaces satisfying \textup{(G1)}, \textup{(G2)}, \textup{(G3a)}, and \textup{(G3b)} with envelope-preserving continuous affine maps.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(1) By \eqref{eq:converse-positive-cone}, Theorem~\ref{thm:intrinsic-converse}, and Lemma~\ref{lem:kadison-surjectivity}, $\psi\mapsto\psi^*$ bijects continuous affine maps $K_2\rightarrow K_1$ onto unital positive complex-linear maps $\cA_{K_1}\rightarrow\cA_{K_2}$.
+Since $(\psi\circ\gamma)^\#(f)=\gamma^\#(\psi^*f)$ for all $\gamma\in\Aff(B^3,K_2)$ and $f\in\cA_{K_1}$, \textup{(G3b)} implies that $\psi\circ\cG_2\subseteq\cG_1$ holds if and only if $\Theta\circ\psi^*\in S_2(\cA_{K_1})$ for every $\Theta\in S_2(\cA_{K_2})$.
+The "if" direction is immediate from $(\Theta\circ\psi^*)_2=\Theta_2\circ(\psi^*)_2$.
+Conversely, assume $\Theta\circ\psi^*\in S_2(\cA_{K_1})$ for all $\Theta\in S_2(\cA_{K_2})$ and let $A\in M_2(\cA_{K_1})_+$.
+Take a faithful unital $*$-representation $\pi_0\colon\cA_{K_2}\rightarrow\cB(\cH_0)$ on a Hilbert space $\cH_0$ \cite[Theorem~VIII.5.17]{Con90}; since $\|1\|_{\cG_2}=1\ne 0$ and $\pi_0(1)=I_{\cH_0}$, one has $\dim\cH_0\ge 1$, so setting $\cH:=\cH_0\oplus\cH_0$ and $\pi(b):=\pi_0(b)\oplus\pi_0(b)\in\cB(\cH)$ gives a faithful unital $*$-representation on a Hilbert space $\cH$ of dimension at least $2$, whose image $\pi(\cA_{K_2})$ is a norm-closed unital $C^*$-subalgebra of $\cB(\cH)$ \cite[Theorem~VIII.4.8]{Con90}.
+Define the injective unital $*$-algebra homomorphism $\pi_2\colon M_2(\cA_{K_2})\rightarrow\cB(\cH\oplus\cH)$ by $\pi_2((b_{pq})_{p,q=1}^2)(\xi_1\oplus\xi_2):=(\pi(b_{11})\xi_1+\pi(b_{12})\xi_2)\oplus(\pi(b_{21})\xi_1+\pi(b_{22})\xi_2)$, and write $J_1(\xi):=\xi\oplus 0$ and $J_2(\xi):=0\oplus\xi$ for the coordinate inclusions $\cH\rightarrow\cH\oplus\cH$; because $T\in\cB(\cH\oplus\cH)$ belongs to $\cB_2:=\pi_2(M_2(\cA_{K_2}))$ if and only if $J_p^*TJ_q\in\pi(\cA_{K_2})$ for all $p,q\in\{1,2\}$ and $\|J_p^*TJ_q\|\le\|T\|$, $\cB_2$ is a norm-closed unital $C^*$-subalgebra of $\cB(\cH\oplus\cH)$.
+For any vectors $\xi_1,\xi_2\in\cH$, choose an orthonormal pair $\{u_1,u_2\}\subseteq\cH$ whose span contains $\xi_1$ and $\xi_2$, write $\xi_q=c_{1q}u_1+c_{2q}u_2$ ($q=1,2$), and define the isometric linear operator $V\colon\C^2\rightarrow\cH$ by $V(\alpha_1,\alpha_2)^{\mathsf{T}}:=\alpha_1 u_1+\alpha_2 u_2$; then $\Theta(b):=V^*\pi(b)V$ belongs to $S_2(\cA_{K_2})$, and evaluating $(\Theta\circ\psi^*)_2(A)\in M_4(\C)_+$ on $(c_{11},c_{21},c_{12},c_{22})^{\mathsf{T}}\in\C^4$ gives $\langle\pi_2((\psi^*)_2(A))(\xi_1\oplus\xi_2),\xi_1\oplus\xi_2\rangle\ge 0$.
+Hence $\pi_2((\psi^*)_2(A))\in\cB(\cH\oplus\cH)_+$ \cite[Theorem~VIII.3.8]{Con90}, so $\pi_2((\psi^*)_2(A))=\widetilde{D}^*\widetilde{D}$ for some $\widetilde{D}=\pi_2(D)\in\cB_2$ \cite[Definition~VIII.3.1, Proposition~VIII.1.14, and Theorem~VIII.3.6]{Con90}, and injectivity of $\pi_2$ gives $(\psi^*)_2(A)=D^*\star_2 D\in M_2(\cA_{K_2})_+$.
+
+(2) Every continuous affine map $\psi\colon K_2\rightarrow K_1$ satisfies $\psi^*(1)=1$ and $\psi^*(f^*)=(\psi^*f)^*$.
+If $\psi^*(\cQ_{\cG_1}(f))=\cQ_{\cG_2}(\psi^*f)$ for all $f\in\Aff(K_1)$, applying $\psi^*$ to \eqref{eq:polarized-product} gives $\psi^*(f\star_1 g)=(\psi^*f)\star_2(\psi^*g)$, so $\psi^*$ is a unital $*$-homomorphism (hence $2$-positive, with $\psi\circ\cG_2\subseteq\cG_1$ by (1)); conversely, any unital $*$-homomorphism $\psi^*$ satisfies $\psi^*(\cQ_{\cG_1}(f))=\psi^*(f^*\star_1 f)=(\psi^*f)^*\star_2(\psi^*f)=\cQ_{\cG_2}(\psi^*f)$.
+Combining this bijection with the natural isomorphisms $\Gamma_{\cA}\colon\cA\xrightarrow{\sim}\cA_{S(\cA)}$ (Theorem~\ref{thm:forward-nc-gelfand}) and $\ev\colon(K,\cG)\xrightarrow{\sim}(S(\cA_K),\cG(\cA_K))$ (Theorem~\ref{thm:intrinsic-converse}) yields the contravariant equivalence of categories.
+\end{proof}

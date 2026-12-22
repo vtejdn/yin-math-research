@@ -1,0 +1,65 @@
+% Responsible local source: Yin_C_A1281_v2 (Proposition 1).
+\section{Obstruction to bounded bilinear-kernel products}\label{sec:kernel-obstruction}
+
+Let $X$ be a non-empty compact Hausdorff space, and write $C(X)$ (respectively, $C_{\R}(X)$) for the Banach space of continuous complex-valued (respectively, real-valued) functions on $X$ with supremum norm $\|f\|_\infty:=\sup_{x\in X}|f(x)|$.
+For $f,g\in C(X)$, define $f\boxtimes g\in C(X\times X)$ by $(f\boxtimes g)(y,z):=f(y)g(z)$ for all $(y,z)\in X\times X$, and write $C(X\times X)^*$ for the Banach dual space of bounded complex-linear functionals $\Lambda\colon C(X\times X)\rightarrow\C$ equipped with the dual norm $\|\Lambda\|_{C(X\times X)^*}:=\sup_{\|F\|_\infty\le 1}|\Lambda(F)|$.
+For each integer $N\ge 1$, identify $\C^N$ with the space $M_{N,1}(\C)$ of column vectors under the Euclidean norm $\|u\|_2:=(u^*u)^{1/2}$, equip the $N\times N$ matrix algebra $M_N(\C)$ with the operator norm $\|A\|:=\sup_{\|u\|_2\le 1}\|Au\|_2$, and denote by $\{E_{ij}\}_{i,j=1}^N$ the standard matrix units of $M_N(\C)$.
+
+\begin{proposition}\label{prop:kernel-obstruction}
+Let $X$ be a non-empty compact Hausdorff space, let $N\ge 1$ be an integer, and let $\iota\colon M_N(\C)\rightarrow C(X)$ be a complex-linear map satisfying
+\begin{equation}\label{eq:embedding-bounds}
+ \|\iota(A)\|_\infty\le c_1\|A\|
+ \quad\text{and}\quad
+ \|A\|\le c_2\|\iota(A)\|_\infty
+ \qquad\bigl(A\in M_N(\C)\bigr)
+\end{equation}
+for positive constants $c_1,c_2>0$.
+If $(\Lambda_x)_{x\in X}\subseteq C(X\times X)^*$ is a family of bounded complex-linear functionals satisfying
+\begin{equation}\label{eq:kernel-product}
+ \iota(AB)(x)=\Lambda_x\bigl(\iota(A)\boxtimes\iota(B)\bigr)
+ \qquad\bigl(A,B\in M_N(\C),\ x\in X\bigr),
+\end{equation}
+then
+\begin{equation}\label{eq:kernel-lower-bound}
+ \sup_{x\in X}\|\Lambda_x\|_{C(X\times X)^*}\ge\frac{N}{c_1^2 c_2}.
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Because $\|E_{11}\|=1$, the lower bound in \eqref{eq:embedding-bounds} gives $\|\iota(E_{11})\|_\infty\ge c_2^{-1}$, and compactness of $X$ \cite[Theorem~27.4]{Mun00} yields a point $x_0\in X$ with $|\iota(E_{11})(x_0)|=\|\iota(E_{11})\|_\infty\ge c_2^{-1}$.
+Using the matrix-unit identity $\sum_{k=1}^N E_{1k}E_{k1}=NE_{11}$ together with linearity of $\iota$ and $\Lambda_{x_0}$ and \eqref{eq:kernel-product}, we obtain
+\begin{equation}\label{eq:e11-trace-expansion}
+ N c_2^{-1}
+ \le N|\iota(E_{11})(x_0)|
+ =\biggl|\Lambda_{x_0}\biggl(\sum_{k=1}^N\iota(E_{1k})\boxtimes\iota(E_{k1})\biggr)\biggr|
+ \le\|\Lambda_{x_0}\|_{C(X\times X)^*}\sup_{(y,z)\in X\times X}\biggl|\sum_{k=1}^N\iota(E_{1k})(y)\,\iota(E_{k1})(z)\biggr|.
+\end{equation}
+Fix $(y,z)\in X\times X$, and set $u_k:=\overline{\iota(E_{1k})(y)}$ and $v_k:=\overline{\iota(E_{k1})(z)}$ for $1\le k\le N$.
+The row matrix $A:=\sum_{k=1}^N u_k E_{1k}\in M_N(\C)$ satisfies $AA^*=\bigl(\sum_{k=1}^N|u_k|^2\bigr)E_{11}$ and therefore $\|A\|=\bigl(\sum_{k=1}^N|u_k|^2\bigr)^{1/2}$, so the upper bound in \eqref{eq:embedding-bounds} gives
+\[
+ \sum_{k=1}^N|\iota(E_{1k})(y)|^2
+ =\iota(A)(y)\le\|\iota(A)\|_\infty\le c_1\|A\|=c_1\Biggl(\sum_{k=1}^N|\iota(E_{1k})(y)|^2\Biggr)^{1/2},
+\]
+whence $\bigl(\sum_{k=1}^N|\iota(E_{1k})(y)|^2\bigr)^{1/2}\le c_1$.
+Similarly, the column matrix $B:=\sum_{k=1}^N v_k E_{k1}\in M_N(\C)$ satisfies $B^*B=\bigl(\sum_{k=1}^N|v_k|^2\bigr)E_{11}$ and $\|B\|=\bigl(\sum_{k=1}^N|v_k|^2\bigr)^{1/2}$, so $\sum_{k=1}^N|\iota(E_{k1})(z)|^2=\iota(B)(z)\le c_1\|B\|$ yields $\bigl(\sum_{k=1}^N|\iota(E_{k1})(z)|^2\bigr)^{1/2}\le c_1$.
+Applying the Cauchy--Schwarz inequality on $\C^N$ gives
+\[
+ \biggl|\sum_{k=1}^N\iota(E_{1k})(y)\,\iota(E_{k1})(z)\biggr|
+ \le\Biggl(\sum_{k=1}^N|\iota(E_{1k})(y)|^2\Biggr)^{1/2}\Biggl(\sum_{k=1}^N|\iota(E_{k1})(z)|^2\Biggr)^{1/2}
+ \le c_1^2
+\]
+for all $(y,z)\in X\times X$.
+Combining this estimate with \eqref{eq:e11-trace-expansion} proves $\|\Lambda_{x_0}\|_{C(X\times X)^*}\ge N/(c_1^2 c_2)$, which yields \eqref{eq:kernel-lower-bound}.
+\end{proof}
+
+\begin{corollary}\label{cor:infinite-matrix-obstruction}
+Let $\cA$ be a $C^*$-algebra that contains $*$-subalgebras $*$-isomorphic to $M_N(\C)$ for arbitrarily large integers $N\ge 1$.
+Then there exists no non-empty compact Hausdorff space $X$, bounded complex-linear map $\iota\colon\cA\rightarrow C(X)$ bounded below on $\cA$ (meaning $\|a\|\le c_2\|\iota(a)\|_\infty$ for all $a\in\cA$ and some constant $c_2>0$), and family $(\Lambda_x)_{x\in X}\subseteq C(X\times X)^*$ satisfying $\sup_{x\in X}\|\Lambda_x\|_{C(X\times X)^*}<\infty$ and $\iota(ab)(x)=\Lambda_x(\iota(a)\boxtimes\iota(b))$ for all $a,b\in\cA$ and $x\in X$.
+In particular, no such embedding can represent the multiplication of $\cA$ via integration against complex Borel measures $(\mu_x)_{x\in X}$ on $X\times X$ of uniformly bounded total variation $\sup_{x\in X}\|\mu_x\|_{\TV}<\infty$.
+\end{corollary}
+
+\begin{proof}
+Suppose $\iota\colon\cA\rightarrow C(X)$ satisfies $\|\iota(a)\|_\infty\le c_1\|a\|$ and $\|a\|\le c_2\|\iota(a)\|_\infty$ for all $a\in\cA$ with $c_1,c_2>0$.
+For each integer $N$ such that $\cA$ contains an injective $*$-homomorphic image $\pi_N\colon M_N(\C)\rightarrow\cA$, $\pi_N$ is isometric \cite[Theorem~VIII.4.8]{Con90}, so $\iota\circ\pi_N\colon M_N(\C)\rightarrow C(X)$ satisfies \eqref{eq:embedding-bounds} with the same constants $c_1,c_2$.
+Proposition~\ref{prop:kernel-obstruction} then forces $\sup_{x\in X}\|\Lambda_x\|_{C(X\times X)^*}\ge N/(c_1^2 c_2)$ for arbitrarily large $N$, contradicting uniform boundedness; the measure statement follows since $\|\Lambda_x\|_{C(X\times X)^*}\le|\mu_x|(X\times X)$ whenever $\Lambda_x(F)=\int_{X\times X}F\,\mathrm{d}\mu_x$.
+\end{proof}

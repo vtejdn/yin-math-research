@@ -1,0 +1,81 @@
+% Responsible local source: Yin_C_A1281_v2 (Proposition 3).
+\section{Minimal probes, orientation sensitivity, and sharpness examples}\label{sec:minimal-probes-and-examples}
+
+When a compact convex space $K$ carries its minimal Bloch-probe bundle $\cG_{\mathrm{min}}(K)$, condition \textup{(G2)} alone forces $K$ to be a Bauer simplex (see \cite{Alf71} for the classical theory of Bauer simplices) and implies both \textup{(G3a)} and \textup{(G3b)} automatically.
+
+\begin{proposition}\label{prop:bauer-simplex}
+Let $K\subseteq E$ be a compact convex space equipped with its minimal Bloch-probe bundle $\cG_{\mathrm{min}}(K)$.
+The following conditions are equivalent:
+\begin{enumerate}
+\item $(K,\cG_{\mathrm{min}}(K))$ satisfies \textup{(G2)};
+\item for every $g\in\Aff_{\R}(K)$, the set $\{h\in\Aff_{\R}(K)\mid h(x)\ge g(x)^2\text{ for all }x\in K\}$ possesses a pointwise least element;
+\item the extreme boundary $X:=\partial_{\mathrm{e}}K$ is closed in $K$ (hence non-empty compact Hausdorff) and the restriction map $R\colon\Aff(K)\rightarrow C(X)$, $R(f):=f|_X$, is a complex-linear bijection.
+\end{enumerate}
+Whenever \textup{(1)}--\textup{(3)} hold, $(K,\cG_{\mathrm{min}}(K))$ automatically satisfies \textup{(G3a)} and \textup{(G3b)}, and $R$ is an isometric $*$-isomorphism from $(\Aff(K),+,\star,*,\|\cdot\|_{\cG_{\mathrm{min}}(K)})$ onto $(C(X),+,\cdot,\overline{\,\cdot\,},\|\cdot\|_\infty)$.
+\end{proposition}
+
+\begin{proof}
+By Proposition~\ref{prop:g1-consequences}(4), \textup{(1)} implies \textup{(2)} by restricting $f$ to $\Aff_{\R}(K)$.
+Assume \textup{(2)}, and write $S(g)\in\Aff_{\R}(K)$ for the pointwise least continuous affine majorant of $g^2$ on $K$ ($g\in\Aff_{\R}(K)$).
+Fix an extreme point $e\in\partial_{\mathrm{e}}K$ (note $\partial_{\mathrm{e}}K\ne\varnothing$ by the Krein--Milman theorem \cite[Theorem~V.7.4]{Con90}), $g\in\Aff_{\R}(K)$, and $\varepsilon>0$, put $f_0:=g^2\in C_{\R}(K)$, and form in $E\times\R$ the compact convex closed hull
+\[
+ C_-:=\overline{\co}\bigl(\bigl\{(x,s)\in K\times\R\;\big|\;-\|f_0\|_\infty-1\le s\le f_0(x)\bigr\}\bigr)\subseteq K\times\bigl[-\|f_0\|_\infty-1,\|f_0\|_\infty\bigr].
+\]
+For any $(e,t)\in C_-$ and $\delta>0$, choose a relatively open neighborhood $U$ of $e$ in $K$ with $f_0(x)\le f_0(e)+\delta$ on $U$.
+The compact convex set $C_U:=\overline{\co}(K\setminus U)\subseteq K$ cannot contain $e$: otherwise $e\in\partial_{\mathrm{e}}K$ would be an extreme point of $C_U$, and Milman's theorem \cite[Theorem~V.7.8]{Con90} would force $e\in K\setminus U$.
+Along any net of convex combinations $\sum_{i=1}^{m_\alpha}\lambda_{\alpha,i}(x_{\alpha,i},s_{\alpha,i})\rightarrow(e,t)$ with $s_{\alpha,i}\le f_0(x_{\alpha,i})$, the outer weight $\Lambda_\alpha:=\sum_{i:\,x_{\alpha,i}\notin U}\lambda_{\alpha,i}$ must converge to $0$ (otherwise a subnet with $\Lambda_\beta\rightarrow\Lambda\in(0,1]$ would decompose $e=\Lambda y+(1-\Lambda)z$ with $y\in C_U\not\ni e$ and $z\in K$, contradicting $e\in\partial_{\mathrm{e}}K$), whence $t\le f_0(e)+\delta$ for every $\delta>0$ and therefore $(e,f_0(e)+\varepsilon)\notin C_-$.
+Hahn--Banach separation \cite[Theorem~IV.3.9]{Con90} then yields $\ell\in E^*$ and $c,\alpha\in\R$ with $\ell(x)+cs<\alpha<\ell(e)+c(f_0(e)+\varepsilon)$ on $C_-$; evaluating at $(e,f_0(e))\in C_-$ gives $c>0$, so $h_\varepsilon(x):=c^{-1}(\alpha-\ell(x))\in\Aff_{\R}(K)$ satisfies $h_\varepsilon>g^2$ on $K$ and $h_\varepsilon(e)<g(e)^2+\varepsilon$, proving $S(g)(e)=g(e)^2$.
+
+Put $Y:=\overline{\partial_{\mathrm{e}}K}\subseteq K$.
+Continuity of $S(g)$ and $g$ extends $S(g)(y)=g(y)^2$ to all $y\in Y$, while $K=\overline{\co}(\partial_{\mathrm{e}}K)$ \cite[Theorem~V.7.4]{Con90} ensures that restriction $R_Y\colon\Aff_{\R}(K)\rightarrow C_{\R}(Y)$, $R_Y(h):=h|_Y$, is a real-linear isometry onto a closed subspace containing $1$ and separating points of $Y$.
+For $g_1,g_2\in\Aff_{\R}(K)$, the element $\frac{1}{4}(S(g_1+g_2)-S(g_1-g_2))\in\Aff_{\R}(K)$ restricts to $g_1|_Y g_2|_Y$ on $Y$, so $R_Y(\Aff_{\R}(K))=C_{\R}(Y)$ by the Stone--Weierstrass theorem \cite[Theorem~V.8.1 and Corollary~V.8.2]{Con90}.
+Moreover, if $y=\frac{1}{2}x_1+\frac{1}{2}x_2$ with $y\in Y$ and $x_1,x_2\in K$, then for every $g\in\Aff_{\R}(K)$ one has
+\[
+ 0=S(g)(y)-g(y)^2
+ =\frac{1}{2}\bigl(S(g)(x_1)-g(x_1)^2\bigr)+\frac{1}{2}\bigl(S(g)(x_2)-g(x_2)^2\bigr)+\frac{1}{4}\bigl(g(x_1)-g(x_2)\bigr)^2
+ \ge\frac{1}{4}\bigl(g(x_1)-g(x_2)\bigr)^2,
+\]
+forcing $g(x_1)=g(x_2)$ for all $g\in\Aff_{\R}(K)$ and hence $x_1=x_2=y$; thus $Y=\partial_{\mathrm{e}}K$ is closed in $K$, and complexifying $R_Y$ gives \textup{(3)}.
+
+Finally, assume \textup{(3)} with $X:=\partial_{\mathrm{e}}K$ closed.
+Since $K=\overline{\co}(X)$ and $z\mapsto|z|^2$ is convex on $\C$, $h_0:=R^{-1}(|R(f)|^2)\in\Aff_{\R}(K)$ satisfies $h_0(x)\ge|f(x)|^2$ on $K$, while every $h\in\cU_{\cG_{\mathrm{min}}(K)}(f)$ satisfies $(h-h_0)|_X\ge 0$ by Proposition~\ref{prop:g1-consequences}(4) and hence $h\ge h_0$ on $K$, proving \textup{(1)} with $\cQ_{\cG_{\mathrm{min}}(K)}(f)=R^{-1}(|R(f)|^2)$.
+Polarization \eqref{eq:polarized-product} then yields $R(f\star g)=R(f)R(g)$, so $R$ is an isometric $*$-isomorphism onto $C(X)$ by Proposition~\ref{prop:g1-consequences}(2), \textup{(G3a)} holds automatically, and combining $\ev\colon K\xrightarrow{\sim}S(\cA_K)$ (Theorem~\ref{thm:intrinsic-converse}) with Corollary~\ref{cor:commutative-collapse}\textup{(4)} on $\cA_K\cong C(X)$ gives \textup{(G3b)} automatically as well.
+\end{proof}
+
+Three $2\times 2$ matrix examples clarify the roles of \textup{(G2)} and \textup{(G3b)} outside the commutative setting.
+
+\begin{example}[Failure of \textup{(G2)} on the symmetric $2\times 2$ operator system]\label{ex:symmetric-spin-factor}
+Consider the symmetric state space $K_{\mathrm{sym}}:=\{\rho\in B^3\mid\rho^{\mathsf{T}}=\rho\}=\{\frac{1}{2}(I_2+r_1\sigma_1+r_3\sigma_3)\mid r_1^2+r_3^2\le 1\}$, and let $\cG_{\mathrm{sym}}\subseteq\Aff(B^3,K_{\mathrm{sym}})$ be the pointwise closure of all $M_2$-convex combinations \eqref{eq:m2-convex-map} of $\gamma_{\mathrm{inc}}(\rho):=\frac{1}{2}(\rho+\rho^{\mathsf{T}})$ and the constant probes $\{\gamma_\rho\mid\rho\in K_{\mathrm{sym}}\}$, which satisfies \textup{(G1)}.
+Every $h\in\Aff_{\R}(K_{\mathrm{sym}})$ has the form $h_C(\rho):=\Tr_2(\rho C)$ for a unique symmetric Hermitian matrix $C=c_0 I_2+c_1\sigma_1+c_3\sigma_3$ ($c_0,c_1,c_3\in\R$) with $\gamma_{\mathrm{inc}}^\#(h_C)=C$.
+For $A_0:=\sigma_1+\mathrm{i}\sigma_3$ ($A_0^{\mathsf{T}}=A_0$, $f_0(\rho):=\Tr_2(\rho A_0)$), one has $A_0^*A_0=2I_2+2\sigma_2$.
+Testing at $\gamma_{\mathrm{inc}}$ requires $C-A_0^*A_0=(c_0-2)I_2+c_1\sigma_1-2\sigma_2+c_3\sigma_3\ge 0$, i.e., $c_0-2\ge\sqrt{c_1^2+4+c_3^2}$ (in particular $c_0\ge 4$), and conversely any such $C$ satisfies $h_C\in\cU_{\cG_{\mathrm{sym}}}(f_0)$ by Cauchy--Schwarz at constant probes and the block-isometry inequality of Proposition~\ref{prop:g1-consequences}(4).
+If a pointwise least element $h_{C_*}\in\cU_{\cG_{\mathrm{sym}}}(f_0)$ existed, taking $c_1=0,c_3=\mp t$ as $t\rightarrow\infty$ at $\rho_3^\pm\in K_{\mathrm{sym}}$ would force $h_{C_*}(\rho_3^\pm)\le\inf_{t>0}(2+\sqrt{4+t^2}-t)=2$ and hence $c_{*,0}=h_{C_*}(\rho_0)=\frac{1}{2}(h_{C_*}(\rho_3^+)+h_{C_*}(\rho_3^-))\le 2$, contradicting $c_{*,0}\ge 4$.
+\end{example}
+
+\begin{example}[Orientation sensitivity on $B^3$]\label{ex:unoriented-bloch-ball}
+On $K=B^3=S(M_2(\C))$, let $\cG_{\mathrm{unor}}\subseteq\Aff(B^3,B^3)$ be the pointwise closure of all $M_2$-convex combinations \eqref{eq:m2-convex-map} of $\gamma_{\mathrm{id}}(\rho):=\rho$, transposition $\gamma_\tau(\rho):=\rho^{\mathsf{T}}$ (the canonical probe of the opposite algebra $M_2(\C)^{\mathrm{op}}$ with reversed multiplication $A\cdot_{\mathrm{op}} B:=BA$), and the constant probes $\{\gamma_\rho\mid\rho\in B^3\}$.
+Then $(B^3,\cG_{\mathrm{unor}})$ satisfies \textup{(G1)}, yet \textup{(G2)} fails at $f_1(\rho):=\Tr_2(\rho E_{12})$.
+Indeed, writing $h_C(\rho):=\Tr_2(\rho C)$ ($C\in M_2(\C)_{\mathrm{sa}}$), testing at $\gamma_{\mathrm{id}}$ and $\gamma_\tau$ requires $C\ge E_{12}^*E_{12}=E_{22}$ and $C^{\mathsf{T}}\ge(E_{12}^{\mathsf{T}})^*(E_{12}^{\mathsf{T}})=E_{11}$ (hence $C\ge E_{11}$), while for every $t>0$ the matrix
+\[
+ C_t:=\begin{pmatrix}1+t&-\sqrt{t(1+t)}\\-\sqrt{t(1+t)}&1+t\end{pmatrix}\in M_2(\C)_{\mathrm{sa}}
+\]
+satisfies $C_t\ge E_{11}$, $C_t\ge E_{22}$, and $C_t\ge(1+t-\sqrt{t(1+t)})I_2>\frac{1}{2}I_2\ge|\Tr_2(\rho E_{12})|^2 I_2$ for all $\rho\in B^3$, so $h_{C_t}\in\cU_{\cG_{\mathrm{unor}}}(f_1)$.
+Any pointwise least element $h_{C_*}\in\cU_{\cG_{\mathrm{unor}}}(f_1)$ would satisfy $E_{11}\le C_*\le\lim_{t\downarrow 0}C_t=I_2$ and $E_{22}\le C_*\le I_2$, forcing $C_*=I_2$, whereas at $\rho_1^+=\frac{1}{2}(I_2+\sigma_1)$ one has $h_{I_2}(\rho_1^+)=1>2-\sqrt{2}=h_{C_1}(\rho_1^+)$.
+Thus \textup{(G2)} directly enforces the choice of a single coherent orientation on $B^3$ without separate Jordan-dynamical axioms (compare \cite{AS01}).
+\end{example}
+
+\begin{example}[Independence of \textup{(G3b)} from \textup{(G1)}, \textup{(G2)}, and \textup{(G3a)}]\label{ex:schwarz-non-2-positive}
+On $K=B^3=S(M_2(\C))$, let $\cG_{\mathrm{Sch}}(M_2(\C))\subseteq\Aff(B^3,B^3)$ consist of all maps $\gamma_\Phi$ induced by unital complex-linear maps $\Phi\colon M_2(\C)\rightarrow M_2(\C)$ satisfying the operator Schwarz inequality $\Phi(A^*A)\ge\Phi(A)^*\Phi(A)$ for all $A\in M_2(\C)$ (compare \cite{Cho80}).
+Then $\cG(M_2(\C))\subseteq\cG_{\mathrm{Sch}}(M_2(\C))$, and $(B^3,\cG_{\mathrm{Sch}}(M_2(\C)))$ satisfies \textup{(G1)}, \textup{(G2)}, and \textup{(G3a)} with the exact same quadratic lower envelope $\cQ_{\cG_{\mathrm{Sch}}(M_2(\C))}(\Gamma(A))=\Gamma(A^*A)$, product $\star$, and norm as $(B^3,\cG(M_2(\C)))$.
+However, for $\Phi_{1/2}(A):=\frac{1}{4}\Tr_2(A)I_2+\frac{1}{2}A^{\mathsf{T}}$, writing $A=\frac{1}{2}\Tr_2(A)I_2+B$ with $\Tr_2(B)=0$ gives
+\[
+ \Phi_{1/2}(A^*A)-\Phi_{1/2}(A)^*\Phi_{1/2}(A)
+ =\frac{1}{4}\bigl(\Tr_2(B^*B)I_2-(BB^*)^{\mathsf{T}}\bigr)+\frac{1}{2}(B^*B)^{\mathsf{T}}\ge 0,
+\]
+so $\gamma_{\Phi_{1/2}}\in\cG_{\mathrm{Sch}}(M_2(\C))$, whereas evaluating \eqref{eq:g3b-block-positivity} on $f_1:=\Gamma(E_{11})$ and $f_2:=\Gamma(E_{12})$ produces a $4\times 4$ matrix whose central $2\times 2$ principal minor is $\det\bigl(\begin{smallmatrix}1/4&1/2\\1/2&1/4\end{smallmatrix}\bigr)=-3/16<0$, violating \textup{(G3b)}.
+\end{example}
+
+\begin{remark}\label{rem:open-associativity}
+Proposition~\ref{prop:bauer-simplex} shows that when $\cG=\cG_{\mathrm{min}}(K)$, conditions \textup{(G1)} and \textup{(G2)} alone imply \textup{(G3a)} without assuming bilinearity or associativity of $\star$, while Examples~\ref{ex:symmetric-spin-factor} and \ref{ex:unoriented-bloch-ball} show that \textup{(G2)} already excludes non-$C^*$ operator systems and mixed opposite orientations on $2\times 2$ matrices.
+It remains an open question whether \textup{(G1)} and \textup{(G2)} alone imply \textup{(G3a)}---that is, whether existence of the pointwise quadratic lower envelope $\cQ_{\cG}(f)$ on an arbitrary Bloch-probed compact convex space $(K,\cG)$ forces the polarized operation $\star$ in \eqref{eq:polarized-product} to be complex-bilinear and associative.
+\end{remark}

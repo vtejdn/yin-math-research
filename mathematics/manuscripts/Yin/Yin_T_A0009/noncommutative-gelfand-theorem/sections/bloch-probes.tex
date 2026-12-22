@@ -1,0 +1,186 @@
+% Responsible local source: Yin_C_A1281_v2 (Lemma 1, Definition 1, Proposition 2).
+\section{Bloch-probed compact convex spaces and quadratic envelopes}\label{sec:bloch-probes}
+
+Write $\Tr_2\colon M_2(\C)\rightarrow\C$ for the unnormalized trace on $2\times 2$ complex matrices ($\Tr_2(I_2)=2$), set $M_2(\C)_{\mathrm{sa}}:=\{M\in M_2(\C)\mid M^*=M\}$ and $M_2(\C)_+:=\{D^*D\mid D\in M_2(\C)\}$, and write $M\le N$ (or $N\ge M$) for $M,N\in M_2(\C)_{\mathrm{sa}}$ when $N-M\in M_2(\C)_+$.
+
+\begin{definition}\label{def:compact-convex-aff}
+A \emph{compact convex space} is a non-empty compact convex subset $K$ of a real locally convex Hausdorff topological vector space $E$, equipped with the subspace topology inherited from $E$ (see \cite{Alf71} and \cite[Chapters~IV--V]{Con90}).
+A point $e\in K$ is an \emph{extreme point} of $K$ if $e=\frac{1}{2}x_1+\frac{1}{2}x_2$ with $x_1,x_2\in K$ implies $x_1=x_2=e$, and we write $\partial_{\mathrm{e}}K$ for the set of all extreme points of $K$.
+We denote by $\Aff(K)$ (respectively, $\Aff_{\R}(K)$) the complex (respectively, real) vector space of all continuous affine maps $f\colon K\rightarrow\C$ (respectively, $f\colon K\rightarrow\R$, meaning $f(tx+(1-t)y)=tf(x)+(1-t)f(y)$ for all $x,y\in K$ and $t\in[0,1]$), equipped with the constant unit function $1(x):=1$ ($x\in K$), the conjugate-linear involution $f^*(x):=\overline{f(x)}$ ($x\in K$), and the uniform norm $\|f\|_\infty:=\sup_{x\in K}|f(x)|$.
+The \emph{Bloch ball} is the compact convex space
+\begin{equation}\label{eq:bloch-ball}
+ B^3:=\bigl\{\rho\in M_2(\C)_+\;\big|\;\Tr_2(\rho)=1\bigr\}\subseteq M_2(\C)_{\mathrm{sa}},
+\end{equation}
+equipped with the subspace topology inherited from the operator-norm topology on $M_2(\C)_{\mathrm{sa}}$.
+For any compact convex space $K$, we equip the set $\Aff(B^3,K)$ of all continuous affine maps $\gamma\colon B^3\rightarrow K$ with the pointwise topology inherited from the product topology on $K^{B^3}$ \cite[\S\S19, 46]{Mun00}, and for each $x\in K$ we define the constant probe $\gamma_x\in\Aff(B^3,K)$ by $\gamma_x(\rho):=x$ ($\rho\in B^3$).
+\end{definition}
+
+Set $\rho_0:=\frac{1}{2}I_2\in B^3$, define the Pauli matrices
+\[
+ \sigma_1:=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
+ \sigma_2:=\begin{pmatrix}0&-\mathrm{i}\\\mathrm{i}&0\end{pmatrix},\qquad
+ \sigma_3:=\begin{pmatrix}1&0\\0&-1\end{pmatrix},
+\]
+and put $\rho_k^\pm:=\frac{1}{2}(I_2\pm\sigma_k)\in B^3$ for $k\in\{1,2,3\}$.
+
+\begin{lemma}\label{lem:bloch-pullback}
+Every affine map $\alpha\colon B^3\rightarrow\C$ is uniquely represented in the form $\alpha(\rho)=\Tr_2(\rho M)$ ($\rho\in B^3$) for a unique matrix $M\in M_2(\C)$, given by
+\begin{equation}\label{eq:pauli-pullback}
+ M=\alpha(\rho_0)I_2+\frac{1}{2}\sum_{k=1}^3\bigl(\alpha(\rho_k^+)-\alpha(\rho_k^-)\bigr)\sigma_k.
+\end{equation}
+In particular, for any compact convex space $K$, every $\gamma\in\Aff(B^3,K)$ and every $f\in\Aff(K)$ determine a unique matrix $\gamma^\#(f)\in M_2(\C)$ satisfying
+\begin{equation}\label{eq:matrix-pullback}
+ f\bigl(\gamma(\rho)\bigr)=\Tr_2\bigl(\rho\,\gamma^\#(f)\bigr)
+ \qquad(\rho\in B^3).
+\end{equation}
+The assignment $f\mapsto\gamma^\#(f)$ is complex-linear with $\gamma^\#(1)=I_2$, $\gamma^\#(f^*)=\gamma^\#(f)^*$, and $\gamma_x^\#(f)=f(x)I_2$ ($x\in K$), and for each fixed $f\in\Aff(K)$ the map $\gamma\mapsto\gamma^\#(f)$ is continuous from $\Aff(B^3,K)$ to $M_2(\C)$.
+\end{lemma}
+
+\begin{proof}
+The matrices $\{I_2,\sigma_1,\sigma_2,\sigma_3\}$ form a complex basis of $M_2(\C)$ and a real basis of $M_2(\C)_{\mathrm{sa}}$ satisfying $\Tr_2(\sigma_k)=0$ and $\Tr_2(\sigma_j\sigma_k)=2\delta_{jk}$ ($1\le j,k\le 3$).
+Hence every $\rho\in M_2(\C)_{\mathrm{sa}}$ with $\Tr_2(\rho)=1$ expands uniquely as $\rho=\frac{1}{2}\bigl(I_2+\sum_{k=1}^3 r_k\sigma_k\bigr)$ with $r_k:=\Tr_2(\rho\sigma_k)\in\R$, and since this $2\times 2$ Hermitian matrix has trace $1$ and determinant $\frac{1}{4}(1-r_1^2-r_2^2-r_3^2)$, one has $\rho\in B^3$ if and only if $r_1^2+r_2^2+r_3^2\le 1$.
+In particular, $\rho_0\in B^3$, $\rho_k^\pm\in B^3$, and $\frac{1}{2}\rho_k^++\frac{1}{2}\rho_k^-=\rho_0$ for $k\in\{1,2,3\}$.
+
+Let $\alpha\colon B^3\rightarrow\C$ be affine, and set $c_k:=\frac{1}{2}(\alpha(\rho_k^+)-\alpha(\rho_k^-))=\alpha(\rho_k^+)-\alpha(\rho_0)$ for $1\le k\le 3$.
+Whenever $\rho=\frac{1}{2}\bigl(I_2+\sum_{k=1}^3 r_k\sigma_k\bigr)\in B^3$ satisfies $s:=|r_1|+|r_2|+|r_3|\le 1$, choosing signs $\varepsilon_k\in\{+1,-1\}$ with $r_k=\varepsilon_k|r_k|$ writes $\rho=(1-s)\rho_0+\sum_{k=1}^3|r_k|\rho_k^{\varepsilon_k}$ as a convex combination in $B^3$, so affinity of $\alpha$ yields $\alpha(\rho)=(1-s)\alpha(\rho_0)+\sum_{k=1}^3|r_k|(\alpha(\rho_0)+\varepsilon_k c_k)=\alpha(\rho_0)+\sum_{k=1}^3 r_k c_k$.
+For an arbitrary $\rho\in B^3$, Cauchy--Schwarz gives $|r_1|+|r_2|+|r_3|\le\sqrt{3}(r_1^2+r_2^2+r_3^2)^{1/2}\le\sqrt{3}<2$, so $\tilde{\rho}:=\frac{1}{2}\rho_0+\frac{1}{2}\rho\in B^3$ has coordinates $\tilde{r}_k=\frac{1}{2}r_k$ satisfying $|\tilde{r}_1|+|\tilde{r}_2|+|\tilde{r}_3|<1$; applying the preceding identity to $\tilde{\rho}$ and using $\alpha(\tilde{\rho})=\frac{1}{2}\alpha(\rho_0)+\frac{1}{2}\alpha(\rho)$ gives $\alpha(\rho)=\alpha(\rho_0)+\sum_{k=1}^3 r_k c_k$ for all $\rho\in B^3$.
+Defining $M$ by \eqref{eq:pauli-pullback} therefore yields $\Tr_2(\rho M)=\alpha(\rho)$ on $B^3$, and uniqueness follows because evaluating $\Tr_2(\rho M')$ at $\rho_0$ and $\rho_k^\pm$ determines $\Tr_2(M')$ and $\Tr_2(\sigma_k M')$ ($1\le k\le 3$).
+Applying this representation to $\alpha:=f\circ\gamma$ establishes \eqref{eq:matrix-pullback} and all stated properties of $\gamma^\#(f)$.
+\end{proof}
+
+\begin{lemma}\label{lem:m2-convex-combination}
+Let $K\subseteq E$ be a compact convex space, let $r\ge 1$ be an integer, let $\gamma_1,\dots,\gamma_r\in\Aff(B^3,K)$, and let $W_1,\dots,W_r\in M_2(\C)$ satisfy $\sum_{j=1}^r W_j^*W_j=I_2$.
+Setting $t_j(\rho):=\Tr_2(W_j\rho W_j^*)\ge 0$ ($\rho\in B^3$), the formula
+\begin{equation}\label{eq:m2-convex-map}
+ \cC_{(W_1,\dots,W_r)}(\gamma_1,\dots,\gamma_r)(\rho)
+ :=\sum_{j:\,t_j(\rho)>0} t_j(\rho)\,\gamma_j\bigl(t_j(\rho)^{-1}W_j\rho W_j^*\bigr)
+ \qquad(\rho\in B^3)
+\end{equation}
+defines a continuous affine map $\gamma:=\cC_{(W_1,\dots,W_r)}(\gamma_1,\dots,\gamma_r)\in\Aff(B^3,K)$ satisfying
+\begin{equation}\label{eq:m2-convex-pullback}
+ \gamma^\#(f)=\sum_{j=1}^r W_j^*\gamma_j^\#(f)W_j
+ \qquad\bigl(f\in\Aff(K)\bigr),
+\end{equation}
+and for fixed $(W_1,\dots,W_r)$ the map $(\gamma_1,\dots,\gamma_r)\mapsto\cC_{(W_1,\dots,W_r)}(\gamma_1,\dots,\gamma_r)$ is continuous for the pointwise topology on $\Aff(B^3,K)$.
+\end{lemma}
+
+\begin{proof}
+For each $\rho\in B^3$ and $1\le j\le r$, $W_j\rho W_j^*=(W_j\rho^{1/2})(W_j\rho^{1/2})^*\in M_2(\C)_+$ has trace $t_j(\rho)\ge 0$ with $\sum_{j=1}^r t_j(\rho)=\Tr_2\bigl(\rho\sum_{j=1}^r W_j^*W_j\bigr)=1$; when $t_j(\rho)=0$, the positive matrix $W_j\rho W_j^*$ has trace $0$ and therefore vanishes, whereas when $t_j(\rho)>0$, $t_j(\rho)^{-1}W_j\rho W_j^*\in B^3$.
+Convexity of $K$ places $\gamma(\rho)$ in $K$.
+If $\rho=\lambda\rho_1+(1-\lambda)\rho_2$ with $\rho_1,\rho_2\in B^3$ and $\lambda\in(0,1)$, then $t_j(\rho)=\lambda t_j(\rho_1)+(1-\lambda)t_j(\rho_2)$ vanishes if and only if $t_j(\rho_1)=t_j(\rho_2)=0$; when both $t_j(\rho_1)$ and $t_j(\rho_2)$ are positive, affinity of $\gamma_j$ splits the $j$-th term of $\gamma(\rho)$ into $\lambda t_j(\rho_1)\gamma_j(t_j(\rho_1)^{-1}W_j\rho_1 W_j^*)+(1-\lambda)t_j(\rho_2)\gamma_j(t_j(\rho_2)^{-1}W_j\rho_2 W_j^*)$, while if $t_j(\rho_1)=0<t_j(\rho_2)$, then $W_j\rho_1 W_j^*=0$ gives $t_j(\rho)=(1-\lambda)t_j(\rho_2)$ and $t_j(\rho)^{-1}W_j\rho W_j^*=t_j(\rho_2)^{-1}W_j\rho_2 W_j^*$, yielding the same relation.
+Summing over $j$ shows that $\gamma$ is affine on $B^3$.
+
+To verify continuity of $\gamma\colon B^3\rightarrow K\subseteq E$ at $\rho\in B^3$, fix $x_0\in K$ and any continuous seminorm $p$ on $E$, so $M_p:=\sup_{x\in K}p(x)<\infty$ by compactness of $K$ \cite[Theorems~26.5 and 27.4]{Mun00}.
+For $\rho'\in B^3$ sufficiently close to $\rho$ that $t_j(\rho')>0$ whenever $t_j(\rho)>0$, using $\sum_{j=1}^r t_j(\rho')=1=\sum_{j:\,t_j(\rho)>0}t_j(\rho)$ gives
+\begin{align*}
+ \gamma(\rho')-\gamma(\rho)
+ &=\sum_{j:\,t_j(\rho)>0}\Bigl[t_j(\rho)\Bigl(\gamma_j\bigl(t_j(\rho')^{-1}W_j\rho'W_j^*\bigr)-\gamma_j\bigl(t_j(\rho)^{-1}W_j\rho W_j^*\bigr)\Bigr) \\
+ &\qquad\qquad\qquad+\bigl(t_j(\rho')-t_j(\rho)\bigr)\Bigl(\gamma_j\bigl(t_j(\rho')^{-1}W_j\rho'W_j^*\bigr)-x_0\Bigr)\Bigr] \\
+ &\quad+\sum_{j:\,t_j(\rho)=0,\ t_j(\rho')>0} t_j(\rho')\Bigl(\gamma_j\bigl(t_j(\rho')^{-1}W_j\rho'W_j^*\bigr)-x_0\Bigr),
+\end{align*}
+so $p(\gamma_j(\cdot)-x_0)\le 2M_p$ and continuity of $\gamma_j$ and $t_j$ imply $p(\gamma(\rho')-\gamma(\rho))\rightarrow 0$ as $\rho'\rightarrow\rho$.
+For every $f\in\Aff(K)$ and $\rho\in B^3$, $f(\gamma(\rho))=\sum_{j:\,t_j(\rho)>0}\Tr_2(W_j\rho W_j^*\gamma_j^\#(f))=\Tr_2\bigl(\rho\sum_{j=1}^r W_j^*\gamma_j^\#(f)W_j\bigr)$, proving \eqref{eq:m2-convex-pullback} by Lemma~\ref{lem:bloch-pullback}.
+Pointwise continuity in $(\gamma_1,\dots,\gamma_r)$ for fixed $(W_1,\dots,W_r)$ holds because at each $\rho\in B^3$ the arguments $t_j(\rho)^{-1}W_j\rho W_j^*\in B^3$ ($t_j(\rho)>0$) are fixed.
+\end{proof}
+
+\begin{definition}\label{def:bloch-probe-bundle}
+Let $K$ be a compact convex space.
+A \emph{Bloch-probe bundle} on $K$ is a subset $\cG\subseteq\Aff(B^3,K)$ satisfying the following closure condition (compare the matrix-convexity operation across all matrix sizes in \cite{EW97,WW99}):
+\begin{enumerate}
+\item[\textup{(G1)}] $\cG$ is closed in $\Aff(B^3,K)$ for the pointwise topology, $\gamma_x\in\cG$ for every $x\in K$, and $\cC_{(W_1,\dots,W_r)}(\gamma_1,\dots,\gamma_r)\in\cG$ whenever $r\ge 1$, $\gamma_1,\dots,\gamma_r\in\cG$, and $W_1,\dots,W_r\in M_2(\C)$ satisfy $\sum_{j=1}^r W_j^*W_j=I_2$.
+\end{enumerate}
+A pair $(K,\cG)$ where $\cG$ is a Bloch-probe bundle on $K$ is called a \emph{Bloch-probed compact convex space}.
+Given $(K,\cG)$, we define the \emph{probe norm} on $\Aff(K)$ by
+\begin{equation}\label{eq:probe-norm}
+ \|f\|_{\cG}:=\sup_{\gamma\in\cG}\|\gamma^\#(f)\|
+ \qquad\bigl(f\in\Aff(K)\bigr),
+\end{equation}
+and we denote by $\Aff_{M_2}(\cG)$ the complex vector space of all maps $F\colon\cG\rightarrow M_2(\C)$ that are continuous for the pointwise topology on $\cG$ and satisfy $F(\cC_{(W_1,\dots,W_r)}(\gamma_1,\dots,\gamma_r))=\sum_{j=1}^r W_j^*F(\gamma_j)W_j$ whenever $r\ge 1$, $\gamma_1,\dots,\gamma_r\in\cG$, and $\sum_{j=1}^r W_j^*W_j=I_2$, equipped with involution $F^*(\gamma):=F(\gamma)^*$ and supremum norm $\|F\|_\infty:=\sup_{\gamma\in\cG}\|F(\gamma)\|$.
+We also define $\cG_{\mathrm{min}}(K)\subseteq\Aff(B^3,K)$ to be the pointwise closure of the set
+\[
+ \cG_0(K):=\biggl\{\cC_{(W_1,\dots,W_r)}(\gamma_{y_1},\dots,\gamma_{y_r})\;\Big|\;r\ge 1,\ y_1,\dots,y_r\in K,\ W_1,\dots,W_r\in M_2(\C),\ \sum_{j=1}^r W_j^*W_j=I_2\biggr\}.
+\]
+\end{definition}
+
+\begin{proposition}\label{prop:g1-consequences}
+Let $(K,\cG)$ be a Bloch-probed compact convex space.
+\begin{enumerate}
+\item $\cG$ is a non-empty compact Hausdorff space in the pointwise topology, and $\cG_{\mathrm{min}}(K)$ is the smallest Bloch-probe bundle on $K$ (so $\cG_{\mathrm{min}}(K)\subseteq\cG$).
+\item For every $f\in\Aff(K)$,
+\begin{equation}\label{eq:probe-norm-equivalence}
+ \|f\|_\infty\le\|f\|_{\cG}\le 2\|f\|_\infty,\qquad
+ \|f^*\|_{\cG}=\|f\|_{\cG},\qquad
+ \|1\|_{\cG}=1,
+\end{equation}
+with $\|h\|_{\cG}=\|h\|_\infty$ whenever $h=h^*\in\Aff_{\R}(K)$ and $\|f\|_{\cG_{\mathrm{min}}(K)}=\|f\|_\infty$ for all $f\in\Aff(K)$; consequently, $(\Aff(K),\|\cdot\|_{\cG})$ is a Banach space.
+\item The map $\Psi\colon\Aff(K)\rightarrow\Aff_{M_2}(\cG)$ defined by $\Psi(f)(\gamma):=\gamma^\#(f)$ is a complex-linear involution-preserving isometric bijection from $(\Aff(K),\|\cdot\|_{\cG})$ onto $(\Aff_{M_2}(\cG),\|\cdot\|_\infty)$.
+\item For every $f\in\Aff(K)$ and $h\in\Aff_{\R}(K)$, one has $\gamma^\#(h)\ge\gamma^\#(f)^*\gamma^\#(f)$ in $M_2(\C)$ for all $\gamma\in\cG_{\mathrm{min}}(K)$ if and only if $h(x)\ge|f(x)|^2$ for all $x\in K$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(1) By Tychonoff's theorem \cite[Theorem~37.3]{Mun00}, $K^{B^3}$ is compact Hausdorff.
+Every algebraically affine map $\gamma\colon B^3\rightarrow K\subseteq E$ is automatically continuous: setting $v_k:=\frac{1}{2}(\gamma(\rho_k^+)-\gamma(\rho_k^-))=\gamma(\rho_k^+)-\gamma(\rho_0)\in E$ ($1\le k\le 3$), the two-step octahedral convex-combination expansion in the proof of Lemma~\ref{lem:bloch-pullback} carried out in $E$ yields $\gamma(\rho)=\gamma(\rho_0)+\sum_{k=1}^3\Tr_2(\rho\sigma_k)v_k$ for all $\rho\in B^3$, which is continuous into the topological vector space $E$.
+Hence $\Aff(B^3,K)=\bigcap_{\rho_1,\rho_2\in B^3,\,\lambda\in[0,1]}\{\gamma\in K^{B^3}\mid\gamma(\lambda\rho_1+(1-\lambda)\rho_2)=\lambda\gamma(\rho_1)+(1-\lambda)\gamma(\rho_2)\}$ is closed in $K^{B^3}$, since $\gamma\mapsto\gamma(\lambda\rho_1+(1-\lambda)\rho_2)$ and $\gamma\mapsto\lambda\gamma(\rho_1)+(1-\lambda)\gamma(\rho_2)$ are continuous maps from $K^{B^3}$ into the Hausdorff space $E$.
+Thus $\cG$ is closed in the compact space $\Aff(B^3,K)$ and contains $\gamma_x$ ($x\in K$), making $\cG$ non-empty and compact Hausdorff \cite[Theorem~26.2]{Mun00}.
+Composing two operations of the form \eqref{eq:m2-convex-map} on constant probes replaces weights $(U_{m,\ell})$ and $(V_m)$ by $(U_{m,\ell}V_m)$ with $\sum_{m,\ell}V_m^*U_{m,\ell}^*U_{m,\ell}V_m=I_2$ (verified via \eqref{eq:m2-convex-pullback} and point separation of $\Aff_{\R}(K)$ on $K$ \cite[Theorem~IV.3.9]{Con90}), so $\cG_0(K)$ is closed under $\cC_{(V_1,\dots,V_r)}$; joint pointwise continuity in Lemma~\ref{lem:m2-convex-combination} implies that $\cG_{\mathrm{min}}(K)=\overline{\cG_0(K)}$ satisfies \textup{(G1)} and lies inside every Bloch-probe bundle on $K$.
+
+(2) For $h=h^*\in\Aff_{\R}(K)$ and $\gamma\in\cG$, the Hermitian matrix $\gamma^\#(h)$ satisfies $\|\gamma^\#(h)\|=\max_{\|u\|_2=1}|u^*\gamma^\#(h)u|=\max_{\|u\|_2=1}|h(\gamma(uu^*))|\le\|h\|_\infty$.
+Splitting $f=h_1+\mathrm{i}h_2$ with $h_1:=\frac{1}{2}(f+f^*)\in\Aff_{\R}(K)$ and $h_2:=\frac{1}{2\mathrm{i}}(f-f^*)\in\Aff_{\R}(K)$ ($\|h_i\|_\infty\le\|f\|_\infty$) yields $\|\gamma^\#(f)\|\le\|\gamma^\#(h_1)\|+\|\gamma^\#(h_2)\|\le 2\|f\|_\infty$, while $\sup_{x\in K}\|\gamma_x^\#(f)\|=\|f\|_\infty$, proving \eqref{eq:probe-norm-equivalence} and $\|h\|_{\cG}=\|h\|_\infty$.
+Because $\Aff(K)$ is a closed subspace of the Banach space $(C(K),\|\cdot\|_\infty)$, \eqref{eq:probe-norm-equivalence} ensures completeness of $(\Aff(K),\|\cdot\|_{\cG})$.
+
+For (4) and the remaining equality in (2), let $\gamma=\cC_{(W_1,\dots,W_r)}(\gamma_{y_1},\dots,\gamma_{y_r})\in\cG_0(K)$, form the block column isometry $V:=(W_1^*\ \,\cdots\ \,W_r^*)^*\in M_{2r,2}(\C)$ ($V^*V=I_2$, so $I_{2r}-VV^*=(I_{2r}-VV^*)^*(I_{2r}-VV^*)\in M_{2r}(\C)_+$), and put $Z_f:=\bigoplus_{j=1}^r f(y_j)I_2\in M_{2r}(\C)$.
+By \eqref{eq:m2-convex-pullback}, $\gamma^\#(f)=V^*Z_f V$, so $\|\gamma^\#(f)\|\le\|Z_f\|\le\|f\|_\infty$ on $\cG_0(K)$ and hence on $\cG_{\mathrm{min}}(K)$ by continuity in Lemma~\ref{lem:bloch-pullback}, giving $\|f\|_{\cG_{\mathrm{min}}(K)}=\|f\|_\infty$.
+If $h\in\Aff_{\R}(K)$ satisfies $h(x)\ge|f(x)|^2$ on $K$, then $Z_h\ge Z_f^*Z_f$ in $M_{2r}(\C)$ and therefore $\gamma^\#(h)-\gamma^\#(f)^*\gamma^\#(f)=V^*Z_h V-V^*Z_f^*VV^*Z_f V\ge V^*Z_f^*(I_{2r}-VV^*)Z_f V\ge 0$ for all $\gamma\in\cG_0(K)$ and hence by continuity for all $\gamma\in\cG_{\mathrm{min}}(K)$; testing $\gamma_x$ gives the converse in (4).
+
+(3) By Lemma~\ref{lem:bloch-pullback} and \eqref{eq:probe-norm}, $\Psi$ is a complex-linear involution-preserving isometry into $\Aff_{M_2}(\cG)$.
+To prove surjectivity, let $F\in\Aff_{M_2}(\cG)$.
+For each $x\in K$ and unitary matrix $U\in M_2(\C)$ ($U^*U=I_2$), $\cC_{(U)}(\gamma_x)=\gamma_x$ gives $F(\gamma_x)=U^*F(\gamma_x)U$; testing $U=\operatorname{diag}(1,-1)$ and $U=\sigma_1$ shows $F(\gamma_x)=f(x)I_2$ for a unique scalar $f(x)\in\C$.
+Using $\cC_{(\sqrt{t}\,I_2,\sqrt{1-t}\,I_2)}(\gamma_{x_1},\gamma_{x_2})=\gamma_{tx_1+(1-t)x_2}$ ($t\in[0,1]$) and continuity of $x\mapsto\gamma_x\in\cG$ shows that $f\in\Aff(K)$.
+Fix any $\gamma\in\cG$ and unit vector $u\in\C^2$, set $x:=\gamma(uu^*)\in K$, and define $W_1:=ue_1^*$ and $W_2:=ue_2^*$, where $\{e_1,e_2\}$ is the standard basis of $\C^2$.
+Then $W_1^*W_1+W_2^*W_2=I_2$ and $W_j\rho W_j^*=(e_j^*\rho e_j)uu^*$ ($\rho\in B^3$), so $\cC_{(W_1,W_2)}(\gamma,\gamma)=\gamma_x$ and hence $f(x)I_2=F(\gamma_x)=W_1^*F(\gamma)W_1+W_2^*F(\gamma)W_2=(u^*F(\gamma)u)I_2$.
+Thus $u^*F(\gamma)u=f(\gamma(uu^*))=u^*\gamma^\#(f)u$ for every unit vector $u\in\C^2$, and sesquilinear polarization on $\C^2$ gives $F(\gamma)=\gamma^\#(f)$.
+\end{proof}
+
+\begin{definition}\label{def:quadratic-envelope}
+Let $(K,\cG)$ be a Bloch-probed compact convex space.
+For each $f\in\Aff(K)$, define its \emph{quadratic majorant set} by
+\begin{equation}\label{eq:upper-bound-set}
+ \cU_{\cG}(f)
+ :=\bigl\{h\in\Aff_{\R}(K)\;\big|\;\gamma^\#(h)\ge\gamma^\#(f)^*\gamma^\#(f)\text{ in }M_2(\C)\text{ for all }\gamma\in\cG\bigr\}.
+\end{equation}
+We say that $(K,\cG)$ admits \emph{quadratic lower envelopes} if the following condition holds:
+\begin{enumerate}
+\item[\textup{(G2)}] For every $f\in\Aff(K)$, the set $\cU_{\cG}(f)$ possesses a pointwise least element $\cQ_{\cG}(f)\in\cU_{\cG}(f)$, meaning that $\cQ_{\cG}(f)(x)\le h(x)$ for all $x\in K$ and all $h\in\cU_{\cG}(f)$.
+\end{enumerate}
+Whenever \textup{(G2)} holds, we call $\cQ_{\cG}(f)$ the \emph{quadratic lower envelope} of $f$ and define the \emph{polarized envelope product} $\star\colon\Aff(K)\times\Aff(K)\rightarrow\Aff(K)$ by
+\begin{equation}\label{eq:polarized-product}
+ f\star g:=\frac{1}{4}\sum_{k=0}^3\mathrm{i}^k\,\cQ_{\cG}\bigl(g+\mathrm{i}^k f^*\bigr)
+ \qquad\bigl(f,g\in\Aff(K)\bigr).
+\end{equation}
+\end{definition}
+
+\begin{proposition}\label{prop:g2-identities}
+Let $(K,\cG)$ be a Bloch-probed compact convex space satisfying \textup{(G2)}.
+For all $f,g\in\Aff(K)$ and $\lambda\in\C$, one has
+\begin{align}
+ \cQ_{\cG}(\lambda f)&=|\lambda|^2\cQ_{\cG}(f), &
+ \cQ_{\cG}(g+\lambda 1)&=\cQ_{\cG}(g)+\bar{\lambda}g+\lambda g^*+|\lambda|^2 1, \label{eq:q-covariance} \\
+ f^*\star f&=\cQ_{\cG}(f)\ge 0\text{ on }K, &
+ 1\star f&=f=f\star 1,\qquad (f\star g)^*=g^*\star f^*, \label{eq:star-unit-involution}
+\end{align}
+and the $C^*$-norm identity holds unconditionally:
+\begin{equation}\label{eq:automatic-cstar-identity}
+ \|f^*\star f\|_{\cG}=\|\cQ_{\cG}(f)\|_\infty=\|f\|_{\cG}^2.
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Because $0\in\cU_{\cG}(0)$ and every $h\in\cU_{\cG}(0)$ satisfies $h(x)I_2=\gamma_x^\#(h)\ge 0$ on $K$, one has $\cQ_{\cG}(0)=0$; for $\lambda\in\C\setminus\{0\}$, $h\in\cU_{\cG}(\lambda f)$ if and only if $|\lambda|^{-2}h\in\cU_{\cG}(f)$, giving the first identity in \eqref{eq:q-covariance}.
+Expanding $\gamma^\#(g+\lambda 1)^*\gamma^\#(g+\lambda 1)=\gamma^\#(g)^*\gamma^\#(g)+\gamma^\#(\bar{\lambda}g+\lambda g^*+|\lambda|^2 1)$ for every $\gamma\in\cG$ shows that $h\in\cU_{\cG}(g+\lambda 1)$ if and only if $h-(\bar{\lambda}g+\lambda g^*+|\lambda|^2 1)\in\cU_{\cG}(g)$, giving the second identity in \eqref{eq:q-covariance}.
+
+Substituting $(f^*,f)$ into \eqref{eq:polarized-product} and applying the first identity in \eqref{eq:q-covariance} yields $f^*\star f=\frac{1}{4}\sum_{k=0}^3\mathrm{i}^k|1+\mathrm{i}^k|^2\cQ_{\cG}(f)=\cQ_{\cG}(f)$, while testing $\cQ_{\cG}(f)\in\cU_{\cG}(f)$ at $\gamma_x$ gives $\cQ_{\cG}(f)(x)\ge|f(x)|^2\ge 0$ on $K$.
+Applying the second identity in \eqref{eq:q-covariance} with $\lambda=\mathrm{i}^k$ in \eqref{eq:polarized-product} gives $1\star f=f$ via $\sum_{k=0}^3\mathrm{i}^k=0=\sum_{k=0}^3\mathrm{i}^{2k}$.
+Since $\cQ_{\cG}$ takes real values and $|\mathrm{i}^{-k}|=1$, $\cQ_{\cG}(g+\mathrm{i}^k f^*)=\cQ_{\cG}(\mathrm{i}^{-k}(g+\mathrm{i}^k f^*))=\cQ_{\cG}(f^*+\mathrm{i}^{-k}g)$, so re-indexing $m\equiv -k\pmod{4}$ in $(f\star g)^*$ yields $(f\star g)^*=g^*\star f^*$, and taking $g=1$ gives $f\star 1=(1\star f^*)^*=f$, establishing \eqref{eq:star-unit-involution}.
+Finally, $\|f\|_{\cG}^2 1\in\cU_{\cG}(f)$ implies $\|\cQ_{\cG}(f)\|_\infty\le\|f\|_{\cG}^2$, whereas for every $\gamma\in\cG$ and unit vector $u\in\C^2$, $\|\gamma^\#(f)u\|_2^2\le u^*\gamma^\#(\cQ_{\cG}(f))u\le\|\gamma^\#(\cQ_{\cG}(f))\|\le\|\cQ_{\cG}(f)\|_\infty$ by Proposition~\ref{prop:g1-consequences}(2); taking the supremum over $u$ and $\gamma$ proves \eqref{eq:automatic-cstar-identity}.
+\end{proof}

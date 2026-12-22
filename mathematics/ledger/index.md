@@ -169,6 +169,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_L_A0163](Yin_L_A0163_v2.md) | Conditional increments and triangular defects. The revised scope separates all ranks from adjoint-invariant ranks, uses support elimination and specifies the logarithmic limits. | [v1](Yin_L_A0163_v1.md), [v2](Yin_L_A0163_v2.md) |
 | [Yin_L_A0164](Yin_L_A0164_v2.md) | Scale-one noncommutative spaces for complex algebras without involution and compatible matrix-normed algebras, two unstabilized counterexamples, universal star-envelope restriction, matrix-level injectivity, C*-coincidence, and Shilov-boundary localization. | [v1](Yin_L_A0164_v1.md), [v2](Yin_L_A0164_v2.md) |
 | [Yin_L_A0165](Yin_L_A0165_v2.md) | Modular C*-algebra representations, matrix state space structure, matrix-affine norms, and operator-field space over Spec(A) | [v1](Yin_L_A0165_v1.md), [v2](Yin_L_A0165_v2.md) |
+| [Yin_L_A0166](Yin_L_A0166_v1.md) | Removing the ring index set from valuation spectra: combinatorial-point obstructions, opposite invariance of Goodearl–Handelman monoids, and the cross-scale dichotomy | [v1](Yin_L_A0166_v1.md) |
 | [Yin_L_F0001](Yin_L_F0001_v1.md) | Original normal polynomial-domain contract comparison | [v1](Yin_L_F0001_v1.md) |
 | [Yin_L_F0002](Yin_L_F0002_v1.md) | Bounded Linearization: Exploratory Evidence | [v1](Yin_L_F0002_v1.md) |
 | [Yin_L_F0003](Yin_L_F0003_v1.md) | Boundedness after the Affiliated Main Theorem | [v1](Yin_L_F0003_v1.md) |
