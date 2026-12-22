@@ -5,30 +5,30 @@
 \label{sec:noncommutative-spaces}
 
 \begin{definition}\label{def:noncommutative-space}
-A \emph{noncommutative space} is a quadruple $(A,e,\preceq_{\mathrm{c}},\preceq_{\mathrm{r}})$ consisting of a unital associative ring $A$, a scalar $e\in\{0,1\}\subset A$, for each integer $n\ge 0$ a preorder $\preceq_{\mathrm{c}}$ on $\bigsqcup_{p\ge 0} M_{p,n}(A)$, and for each integer $p\ge 0$ a preorder $\preceq_{\mathrm{r}}$ on $\bigsqcup_{n\ge 0} M_{p,n}(A)$.
+A \emph{noncommutative space} is a quadruple $(\cR,e,\preceq_{\mathrm{c}},\preceq_{\mathrm{r}})$ consisting of a unital associative ring $\cR$, a scalar $e\in\{0,1\}\subset\cR$, for each integer $n\ge 0$ a preorder $\preceq_{\mathrm{c}}$ on $\bigsqcup_{p\ge 0} M_{p,n}(\cR)$, and for each integer $p\ge 0$ a preorder $\preceq_{\mathrm{r}}$ on $\bigsqcup_{n\ge 0} M_{p,n}(\cR)$.
 \end{definition}
 
 We record two principal examples of noncommutative spaces.
 
 \begin{example}\label{ex:exact-space}
-For any unital associative ring $A$, take $e=0$, define the preorder $\preceq_{\mathrm{c}}$ on $\bigsqcup_{p\ge 0} M_{p,n}(A)$ ($n\ge 0$) by setting, for $C\in M_{p,n}(A)$ and $D\in M_{q,n}(A)$,
+For any unital associative ring $\cR$, take $e=0$, define the preorder $\preceq_{\mathrm{c}}$ on $\bigsqcup_{p\ge 0} M_{p,n}(\cR)$ ($n\ge 0$) by setting, for $A\in M_{p,n}(\cR)$ and $B\in M_{q,n}(\cR)$,
 \begin{equation}\label{eq:exact-column-preorder}
- C\preceq_{\mathrm{c}} D \iff C=UD \quad\text{for some } U\in M_{p,q}(A),
+ A\preceq_{\mathrm{c}} B \iff A=UB \quad\text{for some } U\in M_{p,q}(\cR),
 \end{equation}
-and define the preorder $\preceq_{\mathrm{r}}$ on $\bigsqcup_{n\ge 0} M_{p,n}(A)$ ($p\ge 0$) by setting, for $C\in M_{p,n}(A)$ and $D\in M_{p,m}(A)$,
+and define the preorder $\preceq_{\mathrm{r}}$ on $\bigsqcup_{n\ge 0} M_{p,n}(\cR)$ ($p\ge 0$) by setting, for $A\in M_{p,n}(\cR)$ and $B\in M_{p,m}(\cR)$,
 \begin{equation}\label{eq:exact-row-preorder}
- C\preceq_{\mathrm{r}} D \iff C=DW \quad\text{for some } W\in M_{m,n}(A).
+ A\preceq_{\mathrm{r}} B \iff A=BW \quad\text{for some } W\in M_{m,n}(\cR).
 \end{equation}
 \end{example}
 
 \begin{example}\label{ex:quadratic-space}
-For any unital complex $*$-algebra $A$, take $e=1$, define the preorder $\preceq_{\mathrm{c}}$ on $\bigsqcup_{p\ge 0} M_{p,n}(A)$ ($n\ge 0$) by setting, for $C\in M_{p,n}(A)$ and $D\in M_{q,n}(A)$,
+For any unital complex $*$-algebra $\cA$, take $e=1$, define the preorder $\preceq_{\mathrm{c}}$ on $\bigsqcup_{p\ge 0} M_{p,n}(\cA)$ ($n\ge 0$) by setting, for $A\in M_{p,n}(\cA)$ and $B\in M_{q,n}(\cA)$,
 \begin{equation}\label{eq:quadratic-column-preorder}
- C\preceq_{\mathrm{c}} D \iff D^*D-C^*C=Z^*Z \quad\text{for some } s\ge 0 \text{ and } Z\in M_{s,n}(A),
+ A\preceq_{\mathrm{c}} B \iff B^*B-A^*A=Z^*Z \quad\text{for some } s\ge 0 \text{ and } Z\in M_{s,n}(\cA),
 \end{equation}
-and define the preorder $\preceq_{\mathrm{r}}$ on $\bigsqcup_{n\ge 0} M_{p,n}(A)$ ($p\ge 0$) by setting, for $C\in M_{p,n}(A)$ and $D\in M_{p,m}(A)$,
+and define the preorder $\preceq_{\mathrm{r}}$ on $\bigsqcup_{n\ge 0} M_{p,n}(\cA)$ ($p\ge 0$) by setting, for $A\in M_{p,n}(\cA)$ and $B\in M_{p,m}(\cA)$,
 \begin{equation}\label{eq:quadratic-row-preorder}
- C\preceq_{\mathrm{r}} D \iff DD^*-CC^*=WW^* \quad\text{for some } s\ge 0 \text{ and } W\in M_{p,s}(A).
+ A\preceq_{\mathrm{r}} B \iff BB^*-AA^*=WW^* \quad\text{for some } s\ge 0 \text{ and } W\in M_{p,s}(\cA).
 \end{equation}
 \end{example}
 
@@ -36,103 +36,103 @@ and define the preorder $\preceq_{\mathrm{r}}$ on $\bigsqcup_{n\ge 0} M_{p,n}(A)
 \label{sec:valuations}
 
 \begin{definition}\label{def:valuation}
-Let $(A,e,\preceq_{\mathrm{c}},\preceq_{\mathrm{r}})$ be a noncommutative space.
+Let $(\cR,e,\preceq_{\mathrm{c}},\preceq_{\mathrm{r}})$ be a noncommutative space.
 Set
 \[
- \mathcal{D}_{\mathrm{L}}(A):=\bigsqcup_{p,n,k\ge 0}\bigl(M_{p,n}(A)\times M_{p,k}(A)\bigr),
+ \mathcal{D}_{\mathrm{L}}(\cR):=\bigsqcup_{p,n,k\ge 0}\bigl(M_{p,n}(\cR)\times M_{p,k}(\cR)\bigr),
  \qquad
- \mathcal{D}_{\mathrm{R}}(A):=\bigsqcup_{p,n,k\ge 0}\bigl(M_{p,n}(A)\times M_{k,n}(A)\bigr).
+ \mathcal{D}_{\mathrm{R}}(\cR):=\bigsqcup_{p,n,k\ge 0}\bigl(M_{p,n}(\cR)\times M_{k,n}(\cR)\bigr).
 \]
-For $(B,C)\in M_{p,n}(A)\times M_{p,k}(A)$ and $(B',C')\in M_{p,n}(A)\times M_{k,n}(A)$, set
+For $(A,B)\in M_{p,n}(\cR)\times M_{p,k}(\cR)$ and $(A',B')\in M_{p,n}(\cR)\times M_{k,n}(\cR)$, set
 \[
- D_{\mathrm{L}}(B,C):=\begin{pmatrix}-B&C\\eI_n&0\end{pmatrix}\in M_{p+n,n+k}(A),
+ S_{\mathrm{L}}(A,B):=\begin{pmatrix}-A&B\\eI_n&0\end{pmatrix}\in M_{p+n,n+k}(\cR),
  \qquad
- D_{\mathrm{R}}(B',C'):=\begin{pmatrix}-B'&eI_p\\C'&0\end{pmatrix}\in M_{p+k,n+p}(A).
+ S_{\mathrm{R}}(A',B'):=\begin{pmatrix}-A'&eI_p\\B'&0\end{pmatrix}\in M_{p+k,n+p}(\cR).
 \]
-A \emph{valuation} on $(A,e,\preceq_{\mathrm{c}},\preceq_{\mathrm{r}})$ is a pair $V=(V_{\mathrm{L}},V_{\mathrm{R}})$ of functions $V_{\mathrm{L}}\colon\mathcal{D}_{\mathrm{L}}(A)\rightarrow\R$ and $V_{\mathrm{R}}\colon\mathcal{D}_{\mathrm{R}}(A)\rightarrow\R$ satisfying the following conditions:
+A \emph{valuation} on $(\cR,e,\preceq_{\mathrm{c}},\preceq_{\mathrm{r}})$ is a pair $V=(V_{\mathrm{L}},V_{\mathrm{R}})$ of functions $V_{\mathrm{L}}\colon\mathcal{D}_{\mathrm{L}}(\cR)\rightarrow\R$ and $V_{\mathrm{R}}\colon\mathcal{D}_{\mathrm{R}}(\cR)\rightarrow\R$ satisfying the following conditions:
 \begin{enumerate}
-\item $V_{\mathrm{L}}(\varnothing,1)=1$ for the empty matrix $\varnothing\in M_{1,0}(A)$ and the unit $1\in M_{1,1}(A)$, and $V_{\mathrm{R}}(\varnothing,1)=1$ for the empty matrix $\varnothing\in M_{0,1}(A)$ and the unit $1\in M_{1,1}(A)$;
-\item for all integers $p,q,n,m,k,\ell\ge 0$, all $B\in M_{p,n}(A)$, $C\in M_{p,k}(A)$, $F\in M_{q,m}(A)$, $G\in M_{q,\ell}(A)$, $T\in M_{n,m}(A)$, $L\in M_{n,k}(A)$, and $U\in M_{\ell,k}(Z(A))$ with $U\preceq_{\mathrm{r}} I_\ell$,
+\item $V_{\mathrm{L}}(\varnothing,1)=1$ for the empty matrix $\varnothing\in M_{1,0}(\cR)$ and the unit $1\in M_{1,1}(\cR)$, and $V_{\mathrm{R}}(\varnothing,1)=1$ for the empty matrix $\varnothing\in M_{0,1}(\cR)$ and the unit $1\in M_{1,1}(\cR)$;
+\item for all integers $p,q,n,m,k,\ell\ge 0$, all $A\in M_{p,n}(\cR)$, $B\in M_{p,k}(\cR)$, $C\in M_{q,m}(\cR)$, $D\in M_{q,\ell}(\cR)$, $T\in M_{n,m}(\cR)$, $L\in M_{n,k}(\cR)$, and $U\in M_{\ell,k}(Z(\cR))$ with $U\preceq_{\mathrm{r}} I_\ell$,
 \begin{equation}\label{eq:left-valuation-comparison}
- D_{\mathrm{L}}(B,C)\begin{pmatrix}T&L\\0&I_k\end{pmatrix}
+ S_{\mathrm{L}}(A,B)\begin{pmatrix}T&L\\0&I_k\end{pmatrix}
  \preceq_{\mathrm{c}}
- D_{\mathrm{L}}(F,G)\begin{pmatrix}I_m&0\\0&U\end{pmatrix}
+ S_{\mathrm{L}}(C,D)\begin{pmatrix}I_m&0\\0&U\end{pmatrix}
  \quad\Longrightarrow\quad
- V_{\mathrm{L}}(B,C)\le V_{\mathrm{L}}(F,G),
+ V_{\mathrm{L}}(A,B)\le V_{\mathrm{L}}(C,D),
 \end{equation}
-and for all $B\in M_{p,n}(A)$, $C\in M_{k,n}(A)$, $F\in M_{q,m}(A)$, $G\in M_{\ell,m}(A)$, $T\in M_{q,p}(A)$, $L\in M_{k,p}(A)$, and $U\in M_{k,\ell}(Z(A))$ with $U\preceq_{\mathrm{c}} I_\ell$,
+and for all $A\in M_{p,n}(\cR)$, $B\in M_{k,n}(\cR)$, $C\in M_{q,m}(\cR)$, $D\in M_{\ell,m}(\cR)$, $T\in M_{q,p}(\cR)$, $L\in M_{k,p}(\cR)$, and $U\in M_{k,\ell}(Z(\cR))$ with $U\preceq_{\mathrm{c}} I_\ell$,
 \begin{equation}\label{eq:right-valuation-comparison}
- \begin{pmatrix}T&0\\L&I_k\end{pmatrix}D_{\mathrm{R}}(B,C)
+ \begin{pmatrix}T&0\\L&I_k\end{pmatrix}S_{\mathrm{R}}(A,B)
  \preceq_{\mathrm{r}}
- \begin{pmatrix}I_q&0\\0&U\end{pmatrix}D_{\mathrm{R}}(F,G)
+ \begin{pmatrix}I_q&0\\0&U\end{pmatrix}S_{\mathrm{R}}(C,D)
  \quad\Longrightarrow\quad
- V_{\mathrm{R}}(B,C)\le V_{\mathrm{R}}(F,G);
+ V_{\mathrm{R}}(A,B)\le V_{\mathrm{R}}(C,D);
 \end{equation}
-\item for all integers $p,n,k_1,k_2\ge 0$, all $B\in M_{p,n}(A)$, $C\in M_{p,k_1}(A)$, and $D\in M_{p,k_2}(A)$,
+\item for all integers $p,n,k_1,k_2\ge 0$, all $A\in M_{p,n}(\cR)$, $B\in M_{p,k_1}(\cR)$, and $C\in M_{p,k_2}(\cR)$,
 \begin{equation}\label{eq:left-valuation-splitting}
- V_{\mathrm{L}}\bigl(B,(C\ \,D)\bigr)
- =V_{\mathrm{L}}(B,C)+V_{\mathrm{L}}\bigl((B\ \,(1-e)C),D\bigr),
+ V_{\mathrm{L}}\bigl(A,(B\ \,C)\bigr)
+ =V_{\mathrm{L}}(A,B)+V_{\mathrm{L}}\bigl((A\ \,(1-e)B),C\bigr),
 \end{equation}
-and for all $B\in M_{p,n}(A)$, $C\in M_{k_1,n}(A)$, and $D\in M_{k_2,n}(A)$,
+and for all $A\in M_{p,n}(\cR)$, $B\in M_{k_1,n}(\cR)$, and $C\in M_{k_2,n}(\cR)$,
 \begin{equation}\label{eq:right-valuation-splitting}
- V_{\mathrm{R}}\Bigl(B,\binom{C}{D}\Bigr)
- =V_{\mathrm{R}}(B,C)+V_{\mathrm{R}}\Bigl(\binom{B}{(1-e)C},D\Bigr);
+ V_{\mathrm{R}}\Bigl(A,\binom{B}{C}\Bigr)
+ =V_{\mathrm{R}}(A,B)+V_{\mathrm{R}}\Bigl(\binom{A}{(1-e)B},C\Bigr);
 \end{equation}
-\item for every integer $n\ge 0$ and every $M\in M_{n,n}(A)$,
+\item for every integer $n\ge 0$ and every $A\in M_{n,n}(\cR)$,
 \begin{equation}\label{eq:valuation-coupling}
- V_{\mathrm{L}}(\varnothing,I_n+M)-V_{\mathrm{L}}(\varnothing,M)
- =V_{\mathrm{R}}(\varnothing,I_n+M)-V_{\mathrm{R}}(\varnothing,M),
+ V_{\mathrm{L}}(\varnothing,I_n+A)-V_{\mathrm{L}}(\varnothing,A)
+ =V_{\mathrm{R}}(\varnothing,I_n+A)-V_{\mathrm{R}}(\varnothing,A),
 \end{equation}
-where $\varnothing$ denotes the empty matrix in $M_{n,0}(A)$ on the left-hand side and in $M_{0,n}(A)$ on the right-hand side.
+where $\varnothing$ denotes the empty matrix in $M_{n,0}(\cR)$ on the left-hand side and in $M_{0,n}(\cR)$ on the right-hand side.
 \end{enumerate}
 \end{definition}
 
 \begin{definition}\label{def:spectrum}
-Let $(A,e,\preceq_{\mathrm{c}},\preceq_{\mathrm{r}})$ be a noncommutative space.
-The \emph{spectrum} of $(A,e,\preceq_{\mathrm{c}},\preceq_{\mathrm{r}})$ is the set
+Let $(\cR,e,\preceq_{\mathrm{c}},\preceq_{\mathrm{r}})$ be a noncommutative space.
+The \emph{spectrum} of $(\cR,e,\preceq_{\mathrm{c}},\preceq_{\mathrm{r}})$ is the set
 \[
- \Spec(A,e,\preceq_{\mathrm{c}},\preceq_{\mathrm{r}})
- :=\bigl\{V=(V_{\mathrm{L}},V_{\mathrm{R}})\mid V \text{ is a valuation on } (A,e,\preceq_{\mathrm{c}},\preceq_{\mathrm{r}})\bigr\},
+ \Spec(\cR,e,\preceq_{\mathrm{c}},\preceq_{\mathrm{r}})
+ :=\bigl\{V=(V_{\mathrm{L}},V_{\mathrm{R}})\mid V \text{ is a valuation on } (\cR,e,\preceq_{\mathrm{c}},\preceq_{\mathrm{r}})\bigr\},
 \]
-identifying each pair $(V_{\mathrm{L}},V_{\mathrm{R}})$ with the corresponding function $\mathcal{D}_{\mathrm{L}}(A)\sqcup\mathcal{D}_{\mathrm{R}}(A)\rightarrow\R$, equipped with the pointwise topology inherited from $\R^{\mathcal{D}_{\mathrm{L}}(A)\sqcup\mathcal{D}_{\mathrm{R}}(A)}$ and the pointwise partial order.
+identifying each pair $(V_{\mathrm{L}},V_{\mathrm{R}})$ with the corresponding function $\mathcal{D}_{\mathrm{L}}(\cR)\sqcup\mathcal{D}_{\mathrm{R}}(\cR)\rightarrow\R$, equipped with the pointwise topology inherited from $\R^{\mathcal{D}_{\mathrm{L}}(\cR)\sqcup\mathcal{D}_{\mathrm{R}}(\cR)}$ and the pointwise partial order.
 \end{definition}
 
 \section{Tracial Valuations}
 \label{sec:tracial-valuations}
 
 \begin{definition}\label{def:tracial-valuation}
-Let $(A,e,\preceq_{\mathrm{c}},\preceq_{\mathrm{r}})$ be a noncommutative space.
-For any $S\in M_{p,n}(A)$, set
+Let $(\cR,e,\preceq_{\mathrm{c}},\preceq_{\mathrm{r}})$ be a noncommutative space.
+For any $A\in M_{p,n}(\cR)$, set
 \[
- S_e^{\mathrm{c}}:=\binom{eI_n}{S}\in M_{n+p,n}(A),
+ A_e^{\mathrm{c}}:=\binom{eI_n}{A}\in M_{n+p,n}(\cR),
  \qquad
- S_e^{\mathrm{r}}:=(eI_p\ \,S)\in M_{p,p+n}(A).
+ A_e^{\mathrm{r}}:=(eI_p\ \,A)\in M_{p,p+n}(\cR).
 \]
-A \emph{tracial valuation} on $(A,e,\preceq_{\mathrm{c}},\preceq_{\mathrm{r}})$ is a function $V\colon\Mat(A)\rightarrow\R$ satisfying the following conditions:
+A \emph{tracial valuation} on $(\cR,e,\preceq_{\mathrm{c}},\preceq_{\mathrm{r}})$ is a function $V\colon\Mat(\cR)\rightarrow\R$ satisfying the following conditions:
 \begin{enumerate}
-\item $V(M)=0$ for every zero matrix $M\in\Mat(A)$, and $V(1)=1$ for the unit $1\in M_{1,1}(A)$;
-\item $V(M\oplus N)=V(M)+V(N)$ for all $M,N\in\Mat(A)$;
-\item for all integers $n,m\ge 0$, all matrices $S,C\in\bigsqcup_{p\ge 0} M_{p,n}(A)$, all matrices $T,D\in\bigsqcup_{q\ge 0} M_{q,m}(A)$, and every matrix $X\in M_{m,n}(A)$,
+\item $V(A)=0$ for every zero matrix $A\in\Mat(\cR)$, and $V(1)=1$ for the unit $1\in M_{1,1}(\cR)$;
+\item $V(A\oplus B)=V(A)+V(B)$ for all $A,B\in\Mat(\cR)$;
+\item for all integers $n,m\ge 0$, all matrices $A,B\in\bigsqcup_{p\ge 0} M_{p,n}(\cR)$, all matrices $C,D\in\bigsqcup_{q\ge 0} M_{q,m}(\cR)$, and every matrix $X\in M_{m,n}(\cR)$,
 \begin{equation}\label{eq:tracial-column-comparison}
- C\preceq_{\mathrm{c}} DX \quad\text{and}\quad T_e^{\mathrm{c}} X\preceq_{\mathrm{c}} S_e^{\mathrm{c}}
+ B\preceq_{\mathrm{c}} DX \quad\text{and}\quad C_e^{\mathrm{c}} X\preceq_{\mathrm{c}} A_e^{\mathrm{c}}
  \quad\Longrightarrow\quad
- V\binom{S}{C}-V(S)\le V\binom{T}{D}-V(T);
+ V\binom{A}{B}-V(A)\le V\binom{C}{D}-V(C);
 \end{equation}
-\item for all integers $p,q\ge 0$, all matrices $S,C\in\bigsqcup_{n\ge 0} M_{p,n}(A)$, all matrices $T,D\in\bigsqcup_{m\ge 0} M_{q,m}(A)$, and every matrix $Y\in M_{p,q}(A)$,
+\item for all integers $p,q\ge 0$, all matrices $A,B\in\bigsqcup_{n\ge 0} M_{p,n}(\cR)$, all matrices $C,D\in\bigsqcup_{m\ge 0} M_{q,m}(\cR)$, and every matrix $Y\in M_{p,q}(\cR)$,
 \begin{equation}\label{eq:tracial-row-comparison}
- C\preceq_{\mathrm{r}} YD \quad\text{and}\quad Y T_e^{\mathrm{r}}\preceq_{\mathrm{r}} S_e^{\mathrm{r}}
+ B\preceq_{\mathrm{r}} YD \quad\text{and}\quad Y C_e^{\mathrm{r}}\preceq_{\mathrm{r}} A_e^{\mathrm{r}}
  \quad\Longrightarrow\quad
- V(S\ \,C)-V(S)\le V(T\ \,D)-V(T).
+ V(A\ \,B)-V(A)\le V(C\ \,D)-V(C).
 \end{equation}
 \end{enumerate}
 \end{definition}
 
 \begin{definition}\label{def:tracial-spectrum}
-Let $(A,e,\preceq_{\mathrm{c}},\preceq_{\mathrm{r}})$ be a noncommutative space.
-The \emph{tracial spectrum} of $(A,e,\preceq_{\mathrm{c}},\preceq_{\mathrm{r}})$ is the set
+Let $(\cR,e,\preceq_{\mathrm{c}},\preceq_{\mathrm{r}})$ be a noncommutative space.
+The \emph{tracial spectrum} of $(\cR,e,\preceq_{\mathrm{c}},\preceq_{\mathrm{r}})$ is the set
 \[
- \Spec_{\mathrm{tr}}(A,e,\preceq_{\mathrm{c}},\preceq_{\mathrm{r}})
- :=\bigl\{V\colon\Mat(A)\rightarrow\R\mid V \text{ is a tracial valuation on } (A,e,\preceq_{\mathrm{c}},\preceq_{\mathrm{r}})\bigr\},
+ \Spec_{\mathrm{tr}}(\cR,e,\preceq_{\mathrm{c}},\preceq_{\mathrm{r}})
+ :=\bigl\{V\colon\Mat(\cR)\rightarrow\R\mid V \text{ is a tracial valuation on } (\cR,e,\preceq_{\mathrm{c}},\preceq_{\mathrm{r}})\bigr\},
 \]
-equipped with the pointwise topology inherited from $\R^{\Mat(A)}$ and the pointwise partial order.
+equipped with the pointwise topology inherited from $\R^{\Mat(\cR)}$ and the pointwise partial order.
 \end{definition}

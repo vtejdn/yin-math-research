@@ -7,7 +7,7 @@ Author: Yin (`Sheng Yin`).
 This directory holds the monograph draft **Noncommutative Spaces** inside the [Yin_T_A0009 manuscript project](../readme.md).
 The entry file is [main.tex](main.tex), which currently inputs [chapters/chapter-00.tex](chapters/chapter-00.tex) (Chapter 0: foundational definitions) and [chapters/chapter-01.tex](chapters/chapter-01.tex) (Chapter 1: Section 1.1 on noncommutative spaces and the two principal examples, Section 1.2 on valuations and the spectrum, and Section 1.3 on tracial valuations and the tracial spectrum).
 At the current stage Chapter 1 contains exclusively the definitions of a noncommutative space (with its two principal examples), a valuation and its spectrum, and a tracial valuation and its tracial spectrum, following Yin's explicit instruction.
-Matrix dimensions in this monograph use $p,q$ for row counts and $n,m$ for column counts by default.
+Calligraphic letters denote ambient rings and algebras ($\mathcal{R},\mathcal{S}$ for general unital associative rings, $\mathcal{A},\mathcal{B}$ for unital complex $*$-algebras, and $\mathcal{M},\mathcal{N}$ for von Neumann algebras), uppercase Roman letters $A,B,C,D$ are reserved for matrices, and matrix dimensions use $p,q$ for row counts and $n,m$ for column counts by default.
 No bibliography file, figures, or external inputs are required yet.
 
 ## Build

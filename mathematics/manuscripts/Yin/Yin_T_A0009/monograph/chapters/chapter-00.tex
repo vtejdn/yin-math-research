@@ -8,26 +8,26 @@ A \emph{partial order} on $X$ is an antisymmetric preorder, that is, a preorder 
 \end{definition}
 
 \begin{definition}\label{def:center-of-ring}
-Let $A$ be a unital associative ring.
-The \emph{center} of $A$ is the set
+Let $\cR$ be a unital associative ring.
+The \emph{center} of $\cR$ is the set
 \[
- Z(A):=\{z\in A\mid za=az \text{ for all } a\in A\}.
+ Z(\cR):=\{z\in\cR\mid zr=rz \text{ for all } r\in\cR\}.
 \]
 \end{definition}
 
 \begin{definition}\label{def:matrices-over-ring}
-Let $A$ be a unital associative ring.
-For integers $p,n\ge 0$, let $M_{p,n}(A)$ denote the set of $p\times n$ matrices over $A$, where for $p=0$ or $n=0$, $M_{p,n}(A)$ consists of the unique empty matrix representing the zero map $A^n\rightarrow A^p$, and set
+Let $\cR$ be a unital associative ring.
+For integers $p,n\ge 0$, let $M_{p,n}(\cR)$ denote the set of $p\times n$ matrices over $\cR$, where for $p=0$ or $n=0$, $M_{p,n}(\cR)$ consists of the unique empty matrix representing the zero map $\cR^n\rightarrow\cR^p$, and set
 \[
- \Mat(A):=\bigsqcup_{p,n\ge 0} M_{p,n}(A).
+ \Mat(\cR):=\bigsqcup_{p,n\ge 0} M_{p,n}(\cR).
 \]
-For $M\in M_{p,n}(A)$ and $N\in M_{q,m}(A)$, write $M\oplus N:=\bigl(\begin{smallmatrix}M&0\\0&N\end{smallmatrix}\bigr)\in M_{p+q,n+m}(A)$ for their \emph{direct sum}, and let $I_n\in M_{n,n}(A)$ denote the $n\times n$ identity matrix for each integer $n\ge 0$.
-For $M\in M_{p,n}(A)$ and $N\in M_{p,m}(A)$, write $(M\ \,N)\in M_{p,n+m}(A)$ for the block matrix formed by juxtaposing $M$ and $N$ horizontally; for $M\in M_{p,n}(A)$ and $N\in M_{q,n}(A)$, write $\binom{M}{N}\in M_{p+q,n}(A)$ for the block matrix formed by stacking $M$ above $N$.
+For $A\in M_{p,n}(\cR)$ and $B\in M_{q,m}(\cR)$, write $A\oplus B:=\bigl(\begin{smallmatrix}A&0\\0&B\end{smallmatrix}\bigr)\in M_{p+q,n+m}(\cR)$ for their \emph{direct sum}, and let $I_n\in M_{n,n}(\cR)$ denote the $n\times n$ identity matrix for each integer $n\ge 0$.
+For $A\in M_{p,n}(\cR)$ and $B\in M_{p,m}(\cR)$, write $(A\ \,B)\in M_{p,n+m}(\cR)$ for the block matrix formed by juxtaposing $A$ and $B$ horizontally; for $A\in M_{p,n}(\cR)$ and $B\in M_{q,n}(\cR)$, write $\binom{A}{B}\in M_{p+q,n}(\cR)$ for the block matrix formed by stacking $A$ above $B$.
 \end{definition}
 
 \begin{definition}\label{def:star-algebra}
-A \emph{unital complex $*$-algebra} is a unital associative algebra $A$ over $\C$ equipped with an \emph{involution} $a\mapsto a^*$, meaning a conjugate-linear map $A\rightarrow A$ satisfying $(a^*)^*=a$ and $(ab)^*=b^*a^*$ for all $a,b\in A$.
-For a matrix $M=(m_{ij})\in M_{p,n}(A)$ over a unital complex $*$-algebra $A$, its \emph{adjoint} is the matrix $M^*\in M_{n,p}(A)$ defined by $(M^*)_{ij}:=m_{ji}^*$.
+A \emph{unital complex $*$-algebra} is a unital associative algebra $\cA$ over $\C$ equipped with an \emph{involution} $a\mapsto a^*$, meaning a conjugate-linear map $\cA\rightarrow\cA$ satisfying $(a^*)^*=a$ and $(ab)^*=b^*a^*$ for all $a,b\in\cA$.
+For a matrix $A=(a_{ij})\in M_{p,n}(\cA)$ over a unital complex $*$-algebra $\cA$, its \emph{adjoint} is the matrix $A^*\in M_{n,p}(\cA)$ defined by $(A^*)_{ij}:=a_{ji}^*$.
 \end{definition}
 
 \begin{definition}\label{def:pointwise-topology-order}
