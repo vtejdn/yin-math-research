@@ -1,2 +1,107 @@
 \chapter{Noncommutative Algebraic Spaces}
 \label{ch:algebraic-spaces}
+
+\section{Minimal Partial-Permutation Bootstrap at Zero Scale}
+\label{sec:minimal-partial-permutation-bootstrap}
+
+At zero scale $s=0$, every unital associative ring $\cR$ carries the exact factorization preorders of Example~\ref{ex:exact-space}, which we denote here by $(\preceq_{\mathrm{r}}^{\mathrm{ex}},\preceq_{\mathrm{c}}^{\mathrm{ex}})$.
+The main result of this section shows that the valuation spectrum and the tracial spectrum at zero scale do not depend on prescribing general matrix factorization inside the space preorders: any compatible pair of preorders lying between the minimal $\{0,1\}$-partial-permutation preorders and $(\preceq_{\mathrm{r}}^{\mathrm{ex}},\preceq_{\mathrm{c}}^{\mathrm{ex}})$ already recovers the entire space of normalized Sylvester matrix ranks on $\cR$.
+
+\begin{definition}\label{def:sylvester-matrix-rank}
+Let $\cR$ be a unital associative ring, and for integers $p,n\ge 0$ let $0_{p,n}\in M_{p,n}(\cR)$ denote the zero matrix (which is the unique empty matrix when $p=0$ or $n=0$).
+A \emph{normalized Sylvester matrix rank} on $\cR$ is a function $r\colon\Mat(\cR)\rightarrow[0,\infty)$ satisfying the following conditions (compare \cite[Section~2.4]{JZLA20}, extended by zero on empty matrices):
+\begin{enumerate}
+\item $r(0_{p,n})=0$ for all integers $p,n\ge 0$, and $r(1)=1$ for the unit $1\in M_{1,1}(\cR)$;
+\item $r(AB)\le\min\{r(A),r(B)\}$ for all integers $p,n,m\ge 0$, all $A\in M_{p,n}(\cR)$, and all $B\in M_{n,m}(\cR)$;
+\item $r(A\oplus B)=r(A)+r(B)$ for all $A,B\in\Mat(\cR)$;
+\item $r\bigl(\begin{smallmatrix}A&C\\0&B\end{smallmatrix}\bigr)\ge r(A)+r(B)$ for all integers $p_1,p_2,n_1,n_2\ge 0$, all $A\in M_{p_1,n_1}(\cR)$, all $B\in M_{p_2,n_2}(\cR)$, and all $C\in M_{p_1,n_2}(\cR)$.
+\end{enumerate}
+We denote by $\mathbb{P}(\cR)\subseteq\R^{\Mat(\cR)}$ the set of all normalized Sylvester matrix ranks on $\cR$, equipped with the pointwise topology and the pointwise partial order of Definition~\ref{def:pointwise-topology-order}.
+\end{definition}
+
+\begin{definition}\label{def:minimal-partial-permutation-preorders}
+Let $\cR$ be a unital associative ring.
+The \emph{minimal partial-permutation preorders} $(\preceq_{\mathrm{r}}^0,\preceq_{\mathrm{c}}^0)$ on $\Mat(\cR)$ are defined as follows:
+\begin{enumerate}[align=left,leftmargin=3.4em,labelwidth=2.9em,labelsep=0.5em]
+\item[\textup{(r)}] for each integer $p\ge 0$ and all $A\in M_{p,n}(\cR)$, $B\in M_{p,m}(\cR)$ ($n,m\ge 0$),
+\begin{equation}\label{eq:minimal-row-preorder}
+ A\preceq_{\mathrm{r}}^0 B \iff A=B\Pi \quad\text{for some partial permutation matrix } \Pi\in M_{m,n}(\cR);
+\end{equation}
+\item[\textup{(c)}] for each integer $n\ge 0$ and all $A\in M_{p,n}(\cR)$, $B\in M_{q,n}(\cR)$ ($p,q\ge 0$),
+\begin{equation}\label{eq:minimal-column-preorder}
+ A\preceq_{\mathrm{c}}^0 B \iff A=\Pi B \quad\text{for some partial permutation matrix } \Pi\in M_{p,q}(\cR).
+\end{equation}
+\end{enumerate}
+\end{definition}
+
+\begin{proposition}\label{prop:smallest-noncommutative-space}
+Let $\cR$ be a unital associative ring and let $s\in\{0,1\}$.
+Then $(\cR,s,\preceq_{\mathrm{r}}^0,\preceq_{\mathrm{c}}^0)$ is the smallest noncommutative space on $\cR$ at scale $s$: it is a noncommutative space in the sense of Definition~\ref{def:noncommutative-space}, and every noncommutative space $(\cR,s,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})$ satisfies
+\[
+ A\preceq_{\mathrm{r}}^0 B \implies A\preceq_{\mathrm{r}} B
+ \qquad\text{and}\qquad
+ A\preceq_{\mathrm{c}}^0 B \implies A\preceq_{\mathrm{c}} B
+\]
+for all matrices $A,B\in\Mat(\cR)$ with the same number of rows and with the same number of columns, respectively.
+\end{proposition}
+
+Before stating the bootstrap theorem, we record the identification of both spectra for the exact factorization space $(\cR,0,\preceq_{\mathrm{r}}^{\mathrm{ex}},\preceq_{\mathrm{c}}^{\mathrm{ex}})$ of Example~\ref{ex:exact-space}.
+
+\begin{theorem}[Exact zero-scale spectra and Sylvester matrix ranks]\label{thm:exact-spectrum-sylvester-ranks}
+Let $\cR$ be a unital associative ring.
+Then the following assertions hold for the zero-scale noncommutative space $(\cR,0,\preceq_{\mathrm{r}}^{\mathrm{ex}},\preceq_{\mathrm{c}}^{\mathrm{ex}})$:
+\begin{enumerate}
+\item assigning to each $r\in\mathbb{P}(\cR)$ the pair $V^{(r)}=(V_{\mathrm{r}}^{(r)},V_{\mathrm{c}}^{(r)})$ defined by
+\begin{equation}\label{eq:rank-to-exact-valuation}
+ V_{\mathrm{r}}^{(r)}(A,B):=r\binom{A}{B}-r(A) \qquad\bigl((A,B)\in\mathcal{D}_{\mathrm{r}}(\cR)\bigr)
+\end{equation}
+and
+\begin{equation}\label{eq:rank-to-exact-column-valuation}
+ V_{\mathrm{c}}^{(r)}(A',B'):=r(A'\ \,B')-r(A') \qquad\bigl((A',B')\in\mathcal{D}_{\mathrm{c}}(\cR)\bigr)
+\end{equation}
+gives an affine homeomorphism from $\mathbb{P}(\cR)$ onto $\Spec(\cR,0,\preceq_{\mathrm{r}}^{\mathrm{ex}},\preceq_{\mathrm{c}}^{\mathrm{ex}})$, with inverse given by $r(A)=V_{\mathrm{r}}(\varnothing,A)=V_{\mathrm{c}}(\varnothing,A)$ for every $A\in M_{p,n}(\cR)$ (where $\varnothing\in M_{0,n}(\cR)$ in $V_{\mathrm{r}}(\varnothing,A)$ and $\varnothing\in M_{p,0}(\cR)$ in $V_{\mathrm{c}}(\varnothing,A)$);
+\item under the bijection of \textup{(1)}, the pointwise partial order on $\mathbb{P}(\cR)$ corresponds to pointwise comparison on empty-background evaluations $V_{\mathrm{r}}(\varnothing,\cdot)$ (equivalently $V_{\mathrm{c}}(\varnothing,\cdot)$), whereas the full pointwise partial order on $\Spec(\cR,0,\preceq_{\mathrm{r}}^{\mathrm{ex}},\preceq_{\mathrm{c}}^{\mathrm{ex}})$ is discrete;
+\item as ordered topological spaces, $\Spec_{\mathrm{tr}}(\cR,0,\preceq_{\mathrm{r}}^{\mathrm{ex}},\preceq_{\mathrm{c}}^{\mathrm{ex}})=\mathbb{P}(\cR)$.
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[Minimal partial-permutation bootstrap at zero scale]\label{thm:minimal-partial-permutation-bootstrap}
+Let $\cR$ be a unital associative ring, and let $(\cR,0,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})$ be a zero-scale noncommutative space satisfying
+\[
+ A\preceq_{\mathrm{r}}^0 B \implies A\preceq_{\mathrm{r}} B \implies A\preceq_{\mathrm{r}}^{\mathrm{ex}} B
+\]
+for all $A,B\in\Mat(\cR)$ with the same number of rows, and
+\[
+ A\preceq_{\mathrm{c}}^0 B \implies A\preceq_{\mathrm{c}} B \implies A\preceq_{\mathrm{c}}^{\mathrm{ex}} B
+\]
+for all $A,B\in\Mat(\cR)$ with the same number of columns.
+Then
+\begin{equation}\label{eq:zero-scale-bootstrap}
+ \Spec(\cR,0,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})
+ =\Spec(\cR,0,\preceq_{\mathrm{r}}^{\mathrm{ex}},\preceq_{\mathrm{c}}^{\mathrm{ex}})
+ \qquad\text{and}\qquad
+ \Spec_{\mathrm{tr}}(\cR,0,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})
+ =\Spec_{\mathrm{tr}}(\cR,0,\preceq_{\mathrm{r}}^{\mathrm{ex}},\preceq_{\mathrm{c}}^{\mathrm{ex}})
+\end{equation}
+as ordered topological spaces.
+In particular, both $\Spec(\cR,0,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})$ and $\Spec_{\mathrm{tr}}(\cR,0,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})$ are canonically identified with $\mathbb{P}(\cR)$ via Theorem~\ref{thm:exact-spectrum-sylvester-ranks}.
+\end{theorem}
+
+Denote by $(\preceq_{\mathrm{r}}^{\mathrm{sc}},\preceq_{\mathrm{c}}^{\mathrm{sc}})$ the complex-scalar contraction preorders of Example~\ref{ex:complex-algebra-space} on a unital complex algebra $\cA$.
+Because every complex scalar matrix acts by left or right multiplication over $\cA$ while every partial permutation matrix is a complex scalar contraction, Theorem~\ref{thm:minimal-partial-permutation-bootstrap} yields the following immediate consequence.
+
+\begin{corollary}\label{cor:scalar-contraction-zero-scale}
+For every unital complex algebra $\cA$, the quadruple $(\cA,0,\preceq_{\mathrm{r}}^{\mathrm{sc}},\preceq_{\mathrm{c}}^{\mathrm{sc}})$ is a zero-scale noncommutative space satisfying
+\[
+ \Spec(\cA,0,\preceq_{\mathrm{r}}^{\mathrm{sc}},\preceq_{\mathrm{c}}^{\mathrm{sc}})
+ =\Spec(\cA,0,\preceq_{\mathrm{r}}^{\mathrm{ex}},\preceq_{\mathrm{c}}^{\mathrm{ex}})
+ \qquad\text{and}\qquad
+ \Spec_{\mathrm{tr}}(\cA,0,\preceq_{\mathrm{r}}^{\mathrm{sc}},\preceq_{\mathrm{c}}^{\mathrm{sc}})
+ =\mathbb{P}(\cA).
+\]
+\end{corollary}
+
+\begin{remark}\label{rem:bootstrap-scale-one-contrast}
+The bootstrap in Theorem~\ref{thm:minimal-partial-permutation-bootstrap} is specific to zero scale.
+At unit scale $s=1$, any noncommutative space $(\cR,1,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})$ satisfying $(1\ \,1)\preceq_{\mathrm{r}} 1$ or $\binom{1}{1}\preceq_{\mathrm{c}} 1$ has $\Spec(\cR,1,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})=\varnothing$ and $\Spec_{\mathrm{tr}}(\cR,1,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})=\varnothing$; in particular, pairing $(\preceq_{\mathrm{r}}^{\mathrm{ex}},\preceq_{\mathrm{c}}^{\mathrm{ex}})$ with unit scale $s=1$ collapses both spectra to the empty set.
+\end{remark}
