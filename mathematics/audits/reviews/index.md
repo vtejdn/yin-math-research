@@ -1254,6 +1254,14 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1274](Yin_R_A1274_v1.md#finding) | Determinant descent by individual column operations | [v1](Yin_R_A1274_v1.md) |
 | [Yin_R_A1275](Yin_R_A1275_v1.md#finding) | A moving column and the sum of squared correlations | [v1](Yin_R_A1275_v1.md) |
 | [Yin_R_A1276](Yin_R_A1276_v1.md#finding) | Integral binomial products and the exact coefficient norm cap | [v1](Yin_R_A1276_v1.md) |
+| [Yin_R_A1277](Yin_R_A1277_v1.md#finding) | Regular logarithms from the bounded part of the ordered determinant classes | [v1](Yin_R_A1277_v1.md) |
+| [Yin_R_A1278](Yin_R_A1278_v1.md#finding) | Products in division rings for the two torsion-free determinant questions | [v1](Yin_R_A1278_v1.md) |
+| [Yin_R_A1279](Yin_R_A1279_v1.md#finding) | Excluding the augmentation component of every bounded logarithmic functional in C1326 | [v1](Yin_R_A1279_v1.md) |
+| [Yin_R_A1280](Yin_R_A1280_v1.md#finding) | Sharp cutoff bounds and a necessary overlap of small singular tails in C1327 | [v1](Yin_R_A1280_v1.md) |
+| [Yin_R_A1281](Yin_R_A1281_v1.md#finding) | Complementary logarithmic losses with a fixed scalar commutator in C1328 | [v1](Yin_R_A1281_v1.md) |
+| [Yin_R_A1282](Yin_R_A1282_v1.md#finding) | Common division ring with prescribed complementary growth and five unitaries in C1329 | [v1](Yin_R_A1282_v1.md) |
+| [Yin_R_A1283](Yin_R_A1283_v1.md#finding) | Faithful complex free group algebras with integral ranks and two divergent determinants in C1330 | [v1](Yin_R_A1283_v1.md) |
+| [Yin_R_A1284](Yin_R_A1284_v1.md#finding) | Prescribed regular restrictions of nonregular traces and the commutator lift in C1331 | [v1](Yin_R_A1284_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
