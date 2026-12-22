@@ -112,6 +112,16 @@ On the same two lists with \(m\) letters, even varying the right coefficients am
 [R1227](../audits/reviews/Yin_R_A1227_v1.md#finding) checks the conditional application, including one common exceptional pair.
 This leaves open the case of very unequal frequencies and changes of the lists.
 
+## Cyclic polynomials at high prime powers
+
+For the fixed-size congruences of [C642](../claims/Yin_C_A0642_v1.md#raising-the-precision), even the projection equation on the kernel of the right factor can require many terms.
+[C1297](../claims/Yin_C_A1297_v1.md#decision-reviewed-prefix-count) gives a fixed lift on the original group where the integral residual at precision \(p^a\) needs \(\Omega(a/\log(2+a))\) gates even allowing arbitrary cyclic polynomials with integer coefficients.
+This remains true in any overgroup extending the indicated homomorphism.
+For a different lift [C1298](../claims/Yin_C_A1298_v1.md#decision-reviewed-two-abelian-factors) excludes a bounded number of translated products of two abelian subgroups covering a residual diagonal with bounded coefficients, in arbitrary overgroups.
+It also excludes such covers for every multiplier row without a coefficient bound.
+See [R1248](../audits/reviews/Yin_R_A1248_v1.md#finding) and [R1249](../audits/reviews/Yin_R_A1249_v1.md#finding).
+These choices leave open the compression cost for the best lift.
+
 ## A test using denominators
 
 [C1272](../claims/Yin_C_A1272_v1.md#decision-reviewed-congruence-test) gives an arithmetic way to disprove uniformity.

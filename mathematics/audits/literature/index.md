@@ -720,3 +720,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Sti55 source notes](Sti55/readme.md) | Crossref-verified metadata for Stinespring (1955) and record of AMS automated-access gate. |
 | [Seg47 source notes](Seg47/readme.md) | Crossref-verified metadata for Segal (1947) and record of AMS/Project Euclid automated-access gates. |
 | [Fry14 unaudited discovery overview](Fry14/readme.md#unaudited-discovery-overview) | Fixed division rings, the finite automorphism bound on p. 11 of arXiv v1 and the thesis contents. |
+| [Sha24 unaudited discovery overview](Sha24/readme.md#unaudited-discovery-overview) | Conjugating mixed commutators and Itô's theorem on the product of two abelian subgroups. |

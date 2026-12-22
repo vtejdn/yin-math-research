@@ -151,6 +151,11 @@ For the torsion-free family a promising test of a proposed finite-list estimate 
    At a fixed positive rank gap, seek moduli whose least common multiple grows faster than every power of the height of the right factor and target plus two.
    In particular test products of long sums on different variables in the all-precision construction of [C642](../claims/Yin_C_A0642_v1.md#the-residual-and-its-positive-singular-values).
    A successful test would disprove uniformity even if the residual coefficients were too large for the direct determinant estimate.
+   [C1297](../claims/Yin_C_A1297_v1.md#decision-reviewed-prefix-count) forces all binary prefixes of length \(a-1\) for one fixed lift at precision \(p^a\).
+   Even a gate that sums two translates after arbitrary cyclic polynomials needs a circuit of size \(\Omega(a/\log(2+a))\) when the marking extends.
+   [C1298](../claims/Yin_C_A1298_v1.md#decision-reviewed-two-abelian-factors) uses a different lift to exclude bounded covers by translated products of two abelian subgroups in arbitrary overgroups, for every multiplier row and for each residual diagonal with bounded coefficients.
+   Both examples insert a fixed factor congruent to the identity.
+   Check whether the original two rows of blocks in [C607 (8)](../claims/Yin_C_A0607_v1.md#interpolation-and-the-common-binomial) force growth along the stable letters without such an insertion, or allow the residual to concentrate along just a few directions.
    [C1273](../claims/Yin_C_A1273_v1.md#decision-reviewed-two-incidence-graphs) excludes a single such modulus with integral data of small coefficient norm at bounded intermediate width when both pair multiplicities and the number of six-cycles through each edge on one side stay bounded.
    Arbitrarily long multipliers cannot change that restriction.
    For the simultaneous steps of [C605](../claims/Yin_C_A0605_v1.md#application-to-signed-cancellations-and-limits), [C1276](../claims/Yin_C_A1276_v1.md#decision-reviewed-vertex-weights) allows arbitrary weights on the outgoing edges of each left vertex.
