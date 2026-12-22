@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Single-step stop-gated probe on non-solvable centralizer embeddings with nonamenable auxiliary intersections beyond C764, D114, and D145; pause immediately if $(k/p)\log p=O(1)$ persists so A0006 v2 concentrates on Yin_S_A0049, Yin_S_A0035, and Yin_S_A0025. |
+| disposition | paused |
+| priority | Paused (with no subroutes) after C1108 and C1114 settled general-group $\mathcal P_G=-\infty$ divergence unconditionally in Yin_S_A0025 while torsion-free cyclic-translate and adaptive-clock selectors hit the $(k/p)\log p=O(1)$ finite-quotient separation barriers of C764, D114, and D145; C694 remains available as a proved Fourier-arc divergence lemma for Yin_S_A0013, Yin_S_A0048, and Yin_S_A0102, and this route reopens only for a concrete nonamenable torsion-free coordinate image bypassing C764 and D145. |
 
 ## Feedback and lineage
 
@@ -40,10 +40,8 @@ Furthermore, any `C672` detector forces $A\le[G,G]$ and expansion on all small s
 
 ## Next Discriminating Step and Decision Conditions
 
-1. **Non-solvable centralizer embeddings for `C672`.**
-   Test whether a non-split central or commutator embedding $C_p^2\le[G,G]$ with non-solvable centralizer quotient and nonamenable auxiliary block intersections ($\ge c\sqrt D$ overlap in [D114](../drafts/Yin_D_A0114.md#exact-graphs-on-all-the-prime-power-groups)) can concentrate a coordinate image onto $k$ character-ratio slopes with $(k/p)\log p\rightarrow\infty$.
-2. **Torsion-free nonamenable coordinate-image concentration and immediate stop gate.**
-   Either construct a nonamenable marked-limit coordinate image overcoming `C764` and `D145` to produce a nonzero Fourier pairing in `C694`, or pause this route immediately upon confirming `(k/p)\log p=O(1)` on the non-solvable centralizer test so `A0006 v2` effort concentrates on [Yin_S_A0049](Yin_S_A0049.md#route), [Yin_S_A0035](Yin_S_A0035.md#route), and [Yin_S_A0025](Yin_S_A0025.md#route).
+Keep this route paused (with no subroutes) while `A0006 v2` concentrates on fixed-size torsion-free compression and singular-tail bounds in [Yin_S_A0025](Yin_S_A0025.md#route) and [Yin_S_A0049](Yin_S_A0049.md#route) (general-group $\mathcal P_G=-\infty$ divergence having been established unconditionally via [C1108](../claims/Yin_C_A1108_v1.md#decision-reviewed-divergence) and [C1114](../claims/Yin_C_A1114_v1.md#decision-reviewed-scalar-tail)).
+Retain [C694](../claims/Yin_C_A0694_v1.md#two-nested-arcs-from-a-finite-expression), [C732 v2](../claims/Yin_C_A0732_v2.md#decision-reviewed-sparse-sets), and [C737](../claims/Yin_C_A0737_v1.md#keeping-one-term-in-the-row-of-powers) as proved tools for [Yin_S_A0013](Yin_S_A0013.md#route), [Yin_S_A0044](Yin_S_A0044.md#route), [Yin_S_A0048](Yin_S_A0048.md#route), and [Yin_S_A0102](Yin_S_A0102.md#route); reopen only if a concrete nonamenable torsion-free coordinate image bypasses the finite-quotient separation barriers of `C764`, `D114`, and `D145` to produce a nonzero infinite-order Fourier pairing in `C694`.
 
 ## Evidence Pointers
 

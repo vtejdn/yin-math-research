@@ -15,8 +15,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Reparented directly under Yin_S_A0050 after completion of Yin_S_A0061 and Yin_S_A0063; use the entire family of annihilating group-ring rows with projected-translate and diagonal-shift restrictions (coordinating child Yin_S_A0072 and Yin_S_A0099 on Touchstone `T4`). |
+| disposition | superseded |
+| priority | Superseded under Yin_S_A0050 via absorption into direct sibling Yin_S_A0072: after L119, L124, C889, and C890 settled the `A0009 v1` leading kernel-to-cokernel compressed-derivative order, all surviving `A0001`/`A0004` minimal-fractional-witness annihilating-row, projected-translate, and diagonal-shift obligations (C910, C912, C932, C936, and C943; Touchstone `T4`) are consolidated in Yin_S_A0072 alongside Yin_S_A0099. |
 | parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
@@ -55,7 +55,7 @@ Any exclusion must retain the difference between independent tensor coordinates 
 Test what the [conditional operator](../claims/Yin_C_A0932_v1.md#conditional-dimensions) can detect for a tensor of projections over the diagonal subgroup.
 [S72](Yin_S_A0072.md#route) gives an exact product dimension bound and the use of torsion-freeness on all common orbits in [L131](../ledger/Yin_L_A0131_v1.md).
 The [finite tensor restriction](../claims/Yin_C_A0936_v1.md#finite-rank-boundaries) survives on the original subgroup after [the free directions are removed](../claims/Yin_C_A0943_v1.md#the-equation-left-on-the-original-group).
-Require a test that uses this restriction or an actual group-ring kernel in addition to the unilateral estimates.
+Do not reopen this superseded route separately; all surviving `A0001` and `A0004` multi-site annihilating-row (`C910`), projected-translate (`C912`), conditional diagonal-tensor (`C932`), and common-orbit rank-one boundary obligations proceed in direct successor [Yin_S_A0072](Yin_S_A0072.md#route) together with [Yin_S_A0099](Yin_S_A0099.md#route).
 
 ## Evidence Pointers
 

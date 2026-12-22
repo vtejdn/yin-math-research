@@ -16,8 +16,8 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | parent | [Graph-of-groups permanence, cyclic amalgamation, and scaling HNN localization](Yin_S_A0002.md#route) |
-| disposition | active |
-| priority | Decide prime-index crossed-product rational norm criteria outside Linnell's class, non-commensurated two-tree stabilizer intersections (D83), and three-direction cyclic-permutation cocycle lifting (D88). |
+| disposition | paused |
+| priority | Paused under parent Yin_S_A0002 (with no subroutes) after Yin_S_A0103 (C1167 and C1177) established sharp rank denominators on CAT(0) square-complex actions (including the Kropholler–Vankov branching prime two) and virtually compact special twists while non-commensurated two-tree stabilizer intersections (D83) stalled; the residual factor-of-three cyclic three-tree lifting test (D88) is tracked in Yin_S_A0036, and this route reopens only for a concrete prime-index norm candidate outside Linnell's class $\mathcal C$ or a finite-subcomplex criterion resolving D83. |
 
 <a id="current-allocation"></a>
 <a id="mechanism-and-missing-bridge"></a>
@@ -37,9 +37,8 @@ On products of trees, three concrete gaps survive: comparing conjugate trees whe
 
 ## Next Discriminating Step and Decision Conditions
 
-Test whether a finitely generated nonabelian free support $L$ whose commensurator contains an element hyperbolic on one tree and elliptic on a conjugate tree satisfies off-diagonal trace cancellation ([D83](../drafts/Yin_D_A0083.md#the-intended-application-to-two-classes)), and test outer-fraction removal on middle vertex rings for order-three cyclic tree permutations ([D88](../drafts/Yin_D_A0088.md#removing-outer-fractions-from-a-middle-vertex-ring)).
-In parallel, screen candidate prime-index extensions outside Linnell's class $\mathcal C$ first by the abelianized norm class of [C36 v1](../claims/Yin_C_A0036_v1.md#an-abelianized-norm-obstruction-and-the-limit-of-integer-valuations) before testing $x^p=h$ in $D_H$.
-Continue when a criterion controls projective-class surjectivity in the actual overgroup outside class $\mathcal C$; pause any tree-permutation subbranch whose dual relation modules require infinitely generated intersections without a compatible finite subcomplex, and note that a rational norm solution would still require extracting an explicit finite group-ring matrix to refute `A0001`.
+Keep this route paused under [Yin_S_A0002](Yin_S_A0002.md#route) (with no subroutes) while active graph-of-groups work in `Yin_S_A0002` concentrates on Chiodo's finite benign-edge tower ([Yin_S_A0014](Yin_S_A0014.md#route)) and edge-coset Gram comparisons ([C1131](../claims/Yin_C_A1131_v1.md#decision-reviewed-coset-comparison)), and while the residual factor-of-three cyclic three-tree denominator test ([D88](../drafts/Yin_D_A0088.md#removing-outer-fractions-from-a-middle-vertex-ring)) is tracked in [Yin_S_A0036](Yin_S_A0036.md#route) alongside [Yin_S_A0103](Yin_S_A0103.md#route).
+Reopen only if a finite-subcomplex or commensurator criterion resolves off-diagonal trace cancellation for nonabelian free supports acting with nontrivial vertex and edge stabilizers on a conjugate tree ([D83](../drafts/Yin_D_A0083.md#the-intended-application-to-two-classes)), or if a concrete prime-index extension outside Linnell's class $\mathcal C$ passes the abelianized norm screen of [C36 v1](../claims/Yin_C_A0036_v1.md#an-abelianized-norm-obstruction-and-the-limit-of-integer-valuations) and admits an executable test for $x^p=h$ in $D_H$.
 
 ## Evidence Pointers
 

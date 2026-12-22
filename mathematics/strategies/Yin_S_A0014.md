@@ -14,8 +14,8 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | parent | [Graph-of-groups permanence, cyclic amalgamation, and scaling HNN localization](Yin_S_A0002.md#route) |
-| disposition | proposed |
-| priority | Staged under Yin_S_A0002 for Yin_T_A0004_v2 as Touchstone `T2` (L163): with scaling-HNN models completed in Yin_S_A0051 (C836–C839 and C844), locate the first explicit HNN or amalgam step $(G_{j_*},C_{j_*})$ in Chiodo's finite tower for $U$ (C413) escaping sofic and locally indicable edge descent, and test condition `(H)` (C398) there via L163 conditional increments $\mathcal V_\beta(C\mid S)$ and Yin_S_A0069 kernel transport. |
+| disposition | active |
+| priority | Active primary `A0004` subroute under Yin_S_A0002 (paired with Yin_S_A0069 on Touchstone `T2` of L163 after completion of Yin_S_A0051): decompose Chiodo's finite HNN and amalgam tower for $U$ (`Chi14` Theorem 3.9 and C413) to isolate the first non-retractive benign free-edge step $(G_{j_*},C_{j_*})$ escaping C454, C399, and C382 v9, and test condition `(H)` (C398) there via C1131 coset Gram comparisons, L163 conditional increments $\mathcal V_\beta(C\mid S)$, and Yin_S_A0069 coarse relation-Jacobian kernel transport. |
 
 ## Feedback and lineage
 
@@ -49,8 +49,8 @@ This substrategy of [Yin_S_A0002](Yin_S_A0002.md#route) targets the specific fin
 
 1. **Decompose the finite Higman–Chiodo presentation tower of $U$ into explicit `(vertex, edge)` steps.**
    Audit the exact HNN/amalgam layers of `Chi14` Theorem 3.9 (starting from [C413](../claims/Yin_C_A0413_v1.md#recursive-torsion-free-quotients-and-two-fixed-words)), classify which steps admit retractions, separable cores (`C382 v9`), or locally indicable/sofic descent (`C399`, `C454`), and write down the minimal explicit critical step $(G_{j_*},C_{j_*})$ where `(H)` is currently open.
-2. **Decision rule:**
-   Activate this subroute directly upon resuming `A0004`/`A0009` execution (since [Yin_S_A0051](Yin_S_A0051.md#route) is now completed via `C836`–`C839` and `C844`), using $(G_{j_*},C_{j_*})$ as Touchstone `T2` ([L163](../ledger/Yin_L_A0163_v1.md#refined-axioms-milestones-and-touchstones)) intermediate between $G_{\mathrm{sc}}$ and black-box $V_*$ in coordination with [Yin_S_A0069](Yin_S_A0069.md#route).
+2. **Test condition `(H)` on $(G_{j_*},C_{j_*})$ with [Yin_S_A0069](Yin_S_A0069.md#route) and `C1131`:**
+   With [Yin_S_A0051](Yin_S_A0051.md#route) completed (`C836`–`C839` and `C844`), use $(G_{j_*},C_{j_*})$ directly as Touchstone `T2` ([L163](../ledger/Yin_L_A0163_v1.md#refined-axioms-milestones-and-touchstones)) intermediate between $G_{\mathrm{sc}}$ and black-box $V_*$, coupling edge-coset column Gram comparisons ([C1131](../claims/Yin_C_A1131_v1.md#decision-reviewed-coset-comparison) in [Yin_S_A0002](Yin_S_A0002.md#route)) with coarse relation-Jacobian kernel transport in [Yin_S_A0069](Yin_S_A0069.md#route); pause or narrow only if $(G_{j_*},C_{j_*})$ reduces without structural simplification to a representation-trivial black-box vertex equivalent to $V_*$.
 
 ## Evidence Pointers
 

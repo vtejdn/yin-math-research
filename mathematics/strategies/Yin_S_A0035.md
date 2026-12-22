@@ -15,8 +15,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | The signed integral at positive time is controlled. Seek arithmetic control on the punctured spectrum at the initial endpoint. |
+| disposition | paused |
+| priority | Paused (with no subroutes; positive-time liberation drift on $[t_0,\infty)$ and short-time free-rank calibrations completed via C885, C907, and Yin_S_A0063) while static $t=0$ arithmetic and Gaussian-covariance singular-tail control proceeds in independent root routes Yin_S_A0049 and Yin_S_A0025; reopen only if an arithmetic discrete-group identity directly couples $t\downarrow 0^+$ free-Itô drift terms across excess initial nullities. |
 
 ## Breakthrough Target and Mechanism
 
@@ -40,10 +40,8 @@ For a fixed initial kernel of the free dimension, [C907](../claims/Yin_C_A0907_v
 See [S63](Yin_S_A0063.md#route) and [L118](../ledger/Yin_L_A0118_v1.md#calibrations-at-zero) for the calculation and its limits.
 These results concern the positive-time and calibration questions taken up under A0009.
 
-For an integral lower bound the remaining obligation is to control the initial positive singular values in the presence of the arithmetic restrictions on the coefficients.
-Keep the dependence on the template in [S49](Yin_S_A0049.md#route).
-Require an estimate that uses those restrictions and reaches the desired endpoint even when the initial nullity is larger than the free one, after subtracting the correct kernel contribution.
-No general determinant-class assertion follows from the drift estimates.
+Keep this route paused (with no subroutes) now that the positive-time liberation estimates and short-time free-rank calibrations are established (`C885`, `C907`, and completed [S63](Yin_S_A0063.md#route)), and consolidate all static $t=0$ arithmetic singular-tail, integral-frame, and Gaussian-covariance obligations in independent root routes [Yin_S_A0049](Yin_S_A0049.md#route) and [Yin_S_A0025](Yin_S_A0025.md#route).
+Reopen only if a specifically arithmetic group-ring identity directly controls the $t\downarrow 0^+$ free-Itô drift integral after subtracting excess initial nullity beyond `C883` and `C907`.
 
 ## Evidence Pointers
 

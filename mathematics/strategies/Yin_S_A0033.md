@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Narrowed strictly to a single discriminating probe of unbounded-dimension non-exact Hilbert-Schmidt perturbations on the C653 affine incidence colimit and C759 single-triangle translation-matching criterion (D98 and D149), delegating all free-kernel omitted-word and Property-(T) central-extension tests to root Yin_S_A0048; pause immediately if non-projective errors collapse to exact projective blocks. |
+| priority | Narrowed strictly (after C1085 and C1088 excluded bounded-ideal-orbit disconnected compact models) to a single discriminating probe of unbounded-dimension non-exact Hilbert-Schmidt perturbations violating spectral spread on the C653 affine incidence colimit and C759 single-triangle translation-matching criterion (D98 and D149), delegating all free-kernel omitted-word and Property-(T) central-extension tests to root Yin_S_A0048; pause immediately if non-projective errors collapse to exact projective blocks. |
 
 ## Breakthrough Target and Mechanism
 

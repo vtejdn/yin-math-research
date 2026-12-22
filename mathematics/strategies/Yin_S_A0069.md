@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Primary active route for open milestone `(N2)` and Touchstone `T2` under Yin_S_A0050: determine which part of exact factorization through the relation Jacobian survives with finite sums of elementary coefficients, and test singular-inverse kernel transport at the first critical benign HNN edge $(G_{j_*},C_{j_*})$ of Chiodo's tower $U$ (Yin_S_A0014). |
+| priority | Primary active route for open milestone `(N2)` and Touchstone `T2` under Yin_S_A0050 (paired directly with active Yin_S_A0014): determine which part of exact factorization through the relation Jacobian survives with finite sums of elementary coefficients, and test singular-inverse kernel transport alongside C1131 edge-coset Gram comparisons at the first critical benign HNN edge $(G_{j_*},C_{j_*})$ of Chiodo's tower $U$. |
 | parent | [S50](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
@@ -23,7 +23,7 @@ author: Yin
 | Relation | Source | Scope |
 | --- | --- | --- |
 | feedback | [S68](Yin_S_A0068.md#route) | A small column with zero augmentation can have nonvanishing harmonic derivative at fixed size. The two regular actions instead put different group labels in orthogonal subspaces of the coarse bimodule. |
-| feedback | [S64](Yin_S_A0064.md#route) | The common diagonal shift does not follow from independent coordinates of a tensor power. Use the actual diagonal Fox map as a source of restrictions at a fixed pair of kernels under Yin's authority to pursue a substantial lead from A0009. |
+| feedback | [S64](Yin_S_A0064.md#route) | The common diagonal shift does not follow from independent coordinates of a tensor power; use the actual diagonal Fox map as a source of restrictions at a fixed pair of kernels (now consolidated with common-orbit product bounds in sibling [S72](Yin_S_A0072.md#route)). |
 | feedback | [S52](Yin_S_A0052.md#route) | Compare exact factorization through the relation matrix on affiliated columns with the stronger requirement of a finite-rank gauge. |
 | feedback | [S14](Yin_S_A0014.md#route) | Supplies the first explicit nonsofic/free-edge benign HNN step $(G_{j_*},C_{j_*})$ in Chiodo's finite tower for $U$ as the concrete finitely presented testbed (Touchstone `T2`). |
 

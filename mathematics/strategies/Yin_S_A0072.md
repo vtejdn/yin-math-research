@@ -16,14 +16,14 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Determine how much of a common finite tensor equation is seen on the original group after the free directions have been removed. |
-| parent | [S64](Yin_S_A0064.md#route) |
+| priority | Direct active subroute under Yin_S_A0050 for Touchstone `T4` (absorbing superseded predecessor Yin_S_A0064): combine multi-site annihilating-row and conditional diagonal-tensor constraints at a hypothetical minimal fractional witness (C910, C912, C932, C936, and C943) with common-orbit Kneser product-support bounds on the original group after stripping free directions (L131 and L133) and C1057 rank-one boundary quantization (with Yin_S_A0099). |
+| parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
-| feedback | [S64](Yin_S_A0064.md#route) | [C912](../claims/Yin_C_A0912_v1.md#all-sites-at-once) gives an eventual lower bound on vectors with the same site in every tensor factor. It says little about the growth of the dimension at the first two factors. |
+| predecessor | [S64](Yin_S_A0064.md#route) | Absorbs the surviving `A0001`/`A0004` minimal-fractional-witness annihilating-row (C910), single-projection translate (C912), conditional diagonal-tensor (C932), and stripped-free-direction joint-orbit equations (C936 and C943; L124) after `A0009 v1` compressed-derivative orders settled. |
 | feedback | [S69](Yin_S_A0069.md#route) | Vary a stationary random diagonal operator and test the block from kernel to cokernel in the same tracial algebra. |
 | feedback | [S71](Yin_S_A0071.md#route) | Compare a projection onto a tensor product with its compression to the common diagonal. The range of the ordinary compression is the smallest diagonal subgroup subspace containing the input. |
 | feedback | [S99](Yin_S_A0099.md#route) | Combines common-orbit Kneser stabilizer bounds with C1057's exact bounded $*$-regular rank-one boundary factorization $uv=0$ over $\overline{F(G)}$ on Touchstone `T4`. |
@@ -48,14 +48,14 @@ Any argument discarding that obstruction before using torsion-freeness would be 
 ## Next Discriminating Step and Decision Conditions
 
 [L131](../ledger/Yin_L_A0131_v1.md) gives the finite subgroup correction for scalar products and the exact complementary differential rank.
-[L133](../ledger/Yin_L_A0133_v1.md) proves a finite support theorem on the changed marking and identifies the contribution of the free directions.
-The torsion comparison passes that test, so any obstruction must use the original equations.
+[L133](../ledger/Yin_L_A0133_v1.md) proves a finite support theorem on the changed marking and identifies the contribution of the free directions ([C936](../claims/Yin_C_A0936_v1.md#finite-rank-boundaries), [C943](../claims/Yin_C_A0943_v1.md#the-equation-left-on-the-original-group)).
+The torsion comparison passes that test, so any obstruction must use the original group-ring annihilating-row family ([C910](../claims/Yin_C_A0910_v1.md#decision-reviewed-finite-rows)) and diagonal conditional operator ([C932](../claims/Yin_C_A0932_v1.md#conditional-dimensions)) beyond unilateral scalar-projection bounds ([C912](../claims/Yin_C_A0912_v1.md#decision-reviewed-translate-bounds)).
 Test whether pairing the undetermined coefficients with harmonic gradients gives a lower bound involving the original first cohomology.
 For several site coordinates, determine whether the finite blocks of the product space account for the entire correction, and whether a strict excess of dimensions yields a bounded inverse.
 
 ## Evidence Pointers
 
-[L124](../ledger/Yin_L_A0124_v1.md#what-remains-missing) distinguishes joint from independent shifts.
+[L124](../ledger/Yin_L_A0124_v1.md#what-remains-missing) and [L127](../ledger/Yin_L_A0127_v1.md#what-this-imposes-on-the-presentation) distinguish joint diagonal shifts from independent tensor coordinates across annihilating rows ([C910](../claims/Yin_C_A0910_v1.md#decision-reviewed-finite-rows), [C912](../claims/Yin_C_A0912_v1.md#decision-reviewed-translate-bounds), [C932](../claims/Yin_C_A0932_v1.md#conditional-dimensions)).
 [C923](../claims/Yin_C_A0923_v1.md#the-two-kernel-projections) gives a differential test.
-[C930](../claims/Yin_C_A0930_v1.md#the-integral-error) supplies a covariant operator model.
+[C930](../claims/Yin_C_A0930_v1.md#the-integral-error) supplies a covariant operator model, and [C936](../claims/Yin_C_A0936_v1.md#finite-rank-boundaries) with [C943](../claims/Yin_C_A0943_v1.md#the-equation-left-on-the-original-group) records the equation surviving on the original subgroup after removing free directions.
 [L162](../ledger/Yin_L_A0162_v1.md) and [L163](../ledger/Yin_L_A0163_v1.md#refined-axioms-milestones-and-touchstones) connect diagonal orbit equations to ordinary-rank-preserving bounded $*$-regular commutator boundaries (`C1057`, Touchstone `T4`).

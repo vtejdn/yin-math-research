@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Audit the D99 minor-counting vanishing-proportion Galois threshold $a(c)^2$ and focus arithmetic analysis on single-embedding unitary models without conjugate trace averaging (with microstate-free free-product permanence promoted to independent root Yin_S_A0042). |
+| disposition | paused |
+| priority | Paused (with no subroutes; variational free-product permanence promoted to active root Yin_S_A0042) after C658 excluded fixed positive Galois-conjugate proportions outside sofic groups and C1108 with C1114 settled general-group determinant-class failure; reopen only when a concrete hyperlinear candidate in A0007 v4 presents an explicit CM-field $S$-unitary or vanishing-proportion Galois microstate model (D99). |
 
 <a id="current-question-and-mechanism"></a>
 <a id="finite-images-and-galois-averages"></a>
@@ -33,10 +33,8 @@ Because `C658` rules out fixed positive Galois proportions on nonsofic finite-un
 <a id="next-step-and-decision-conditions"></a>
 ## Next Discriminating Step and Decision Conditions
 
-1. **Audit the vanishing-proportion Galois threshold ([D99](../drafts/Yin_D_A0099.md#how-small-a-proportion-of-galois-embeddings-suffices), [C658](../claims/Yin_C_A0658_v1.md#decision-reviewed-finite-unitary)).**
-   Verify the minor-counting and conjugate-clustering threshold $a(c)^2$ across finite-unitary and unbounded-degree number-field models, tracking explicit dependencies on field degree, word length, and denominator.
-2. **Single-embedding microstate anti-concentration without conjugate averaging.**
-   Test whether positive-probability random unitary microstates without simultaneous Galois control admit a polynomial or subexponential small-singular-value tail bound on fixed integral word matrices, pairing microstate bounds with the free-product and amalgam permanence criteria in [Yin_S_A0042](Yin_S_A0042.md#route).
+Keep this route paused (with no subroutes) while microstate-free subspace-height and free-product permanence analyses proceed in [Yin_S_A0041](Yin_S_A0041.md#route) and [Yin_S_A0042](Yin_S_A0042.md#route) and fixed-size torsion-free determinant tests proceed in [Yin_S_A0025](Yin_S_A0025.md#route) and [Yin_S_A0049](Yin_S_A0049.md#route).
+Reopen only when a concrete hyperlinear group candidate in `A0007 v4` admits an explicit CM-field $S$-unitary microstate family at vanishing Galois proportion testing the threshold $a(c)^2$ of [D99](../drafts/Yin_D_A0099.md#how-small-a-proportion-of-galois-embeddings-suffices) beyond [C658](../claims/Yin_C_A0658_v1.md#decision-reviewed-finite-unitary), or a positive-probability random-unitary anti-concentration mechanism without conjugate averaging.
 
 ## Evidence Pointers
 

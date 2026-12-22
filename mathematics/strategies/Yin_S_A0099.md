@@ -17,7 +17,7 @@ author: Yin
 | --- | --- |
 | parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 | disposition | active |
-| priority | Primary active subroute under Yin_S_A0050 for open milestone `(N1)` and Touchstones `T1` and `T4`: test whether the coarse-versus-diagonal comultiplication identity $\mathcal V_\beta^{\mathrm{coarse}}=\mathcal V_\beta^{\mathrm{diag}}$ (C840) forces $\Delta_{\operatorname{rk}_{\tau_G}}(X,X;\partial X)=0$ ($F(G)\subseteq\overline{\mathbb Q}$ via C1047 and C1055) and combines with ordinary-rank-preserving bounded $*$-regular boundary approximation (C1057) to exclude rank-one right-commutator outputs on torsion-free $\mathcal S_{\mathrm{fa}}(G)$ groups. |
+| priority | Primary active subroute under Yin_S_A0050 for open milestone `(N1)` and Touchstones `T1` (consolidated here after Yin_S_A0024 paused) and `T4` (paired directly with sibling Yin_S_A0072): test whether the coarse-versus-diagonal comultiplication identity $\mathcal V_\beta^{\mathrm{coarse}}=\mathcal V_\beta^{\mathrm{diag}}$ (C840) forces $\Delta_{\operatorname{rk}_{\tau_G}}(X,X;\partial X)=0$ ($F(G)\subseteq\overline{\mathbb Q}$ via C1047 and C1055) and combines with ordinary-rank-preserving bounded $*$-regular boundary approximation (C1057) to exclude rank-one right-commutator outputs on torsion-free $\mathcal S_{\mathrm{fa}}(G)$ groups. |
 
 ## Feedback and lineage
 
@@ -25,7 +25,7 @@ author: Yin
 | --- | --- | --- |
 | feedback | [Yin_S_A0054](Yin_S_A0054.md#route) | C834 and C835 prove that bounded-complexity rank and vertex-trace tests admit fractional extreme alternative traces, whereas C840 locks uniquely onto the canonical group trace $\tau_G$ via a single positive-scale equality between coarse and diagonal tensor representations. |
 | feedback | [Yin_S_A0098](Yin_S_A0098.md#route) | C1054–C1057 identify the first-order scalar lifting obstruction of finite-rank commutator cycles with $\mathbb C\cdot\mathrm dF(G)$ and approximate any boundary $\sum_s[\rho_s,T_s]=F$ in trace norm inside the bounded $*$-regular closure of $\overline{F(G)}G$ while preserving every ordinary integer rank. |
-| feedback | [Yin_S_A0024](Yin_S_A0024.md#route) | Connects vanishing of $\mathrm dF(G)$ ($F(G)\subseteq\overline{\mathbb Q}$) directly to $\overline{\mathbb Q}\rightarrow\mathbb C$ transfer of strong-Atiyah rank lattices without assuming Lück's determinant bound $D(G)$. |
+| feedback | [Yin_S_A0024](Yin_S_A0024.md#route) | Consolidates determinant-free single-group tests of $\mathrm dF(G)=0$ ($F(G)\subseteq\overline{\mathbb Q}$, feeding $\overline{\mathbb Q}\rightarrow\mathbb C$ transfer of strong-Atiyah rank lattices without Lück's determinant bound $D(G)$) following the pause of Yin_S_A0024. |
 | feedback | [Yin_S_A0013](Yin_S_A0013.md#route) | Supplies the equivalence between division-ring structure of $D_G$ and absence of rank-one right-commutator sums $\sum_{s\in S}[\rho_s,T_s]=\xi\otimes\bar\eta$ on a fixed finite marking (C131 v4 and C157 v1). |
 
 ## Breakthrough Target and Mechanism
