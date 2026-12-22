@@ -199,6 +199,20 @@ Here [C1305](../claims/Yin_C_A1305_v1.md#decision-reviewed-free-contraction) des
 Even without the distance bound, a rank loss and finite generation force separated singular intervals on some fixed product of the approximants and the limit when all finite powers of the limit have the division property.
 See [R1256](../audits/reviews/Yin_R_A1256_v1.md#finding) and [R1257](../audits/reviews/Yin_R_A1257_v1.md#finding).
 
+## Subtracting terms that separate off one coordinate
+
+Let \(x=B^\dagger\) and repeat each group element in all \(h\ge2\) coordinates.
+In each entry of \(\Delta_h x\) subtract at most \(r\) products of an arbitrary affiliated operator on one coordinate and one on the remaining coordinates.
+Even if the subtractions vary with the group and truncation height, a uniform bound on the resulting truncated positive logarithmic integral implies the same bound for \(x\), up to a fixed factor and additive constant.
+This [estimate for generalized inverses](../claims/Yin_C_A1309_v2.md#decision-reviewed-diagonal-stability) uses only the fixed lists of coefficients and sizes, with no rank condition.
+Indeed a tight scaled diagonal approximable by \(r\) such terms in measure must come from an operator approximable by \(r\) Fourier terms.
+The finite coefficient maps of \(B\) and the projection off its kernel exclude that approximation at a diverging quantile of \(B^\dagger\).
+
+If \(x\) is uniformly tight, [C1308](../claims/Yin_C_A1308_v1.md#decision-reviewed-slice-tails) shows that the residual retains at least the full leading logarithmic loss when that loss diverges.
+Both assertions apply also when the mass causing divergence tends to zero.
+They give no such residual with controlled integral.
+See [R1259](../audits/reviews/Yin_R_A1259_v1.md#finding) and [R1261](../audits/reviews/Yin_R_A1261_v1.md#finding).
+
 ## The signed Brownian integral
 
 [C885](../claims/Yin_C_A0885_v1.md#decision-reviewed-positive-time) bounds the signed integral after any fixed positive time uniformly in the initial marks and regularization for a fixed pencil.

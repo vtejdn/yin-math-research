@@ -93,6 +93,14 @@ Under the scalar and rank hypotheses above, a loss of rank forces a radical whic
 One site for each test suffices to realize the separate and paired markings all in a single sequence.
 With just division at the limiting finite powers, finite generation would force the separated singular intervals of C1304 at some fixed finite product.
 
+For a finite number of terms separating off one coordinate, the [array projection of C1308](../claims/Yin_C_A1308_v1.md#decision-reviewed-slice-tails) eliminates all terms at once, including unbounded factors.
+The singular mass lost by projecting a diagonal on this array is controlled by the original tail itself times the relative trace cost in a single coordinate.
+This gives a logarithmic comparison with coefficient one up to an integral of a higher power of the tail.
+[C1309 v2](../claims/Yin_C_A1309_v2.md#decision-reviewed-diagonal-stability) also controls the case of a moving positive quantile for the generalized inverse of a fixed matrix, using its equation to exclude concentration on finitely many Fourier labels.
+The weighted estimate (6) repairs the [rate gap in the first version](../audits/reviews/Yin_R_A1260_v1.md#finding).
+For a varying finite span on one coordinate, [C1307](../claims/Yin_C_A1307_v1.md#decision-reviewed-uniform-basis) gives a bounded basis with uniform lower Gram bound after one right multiplication of arbitrarily small prescribed trace loss.
+Low support directions may disappear in this normalization.
+
 [C1208](../claims/Yin_C_A1208_v1.md#decision-reviewed-lamp-approximation) establishes rank stabilization and uniform logarithmic integrability for arbitrary fixed complex matrices when a line of free abelian lamps is made periodic while retaining the infinite cyclic shift.
 The essential comparison is the [closing estimate for matrix products with overlapping inputs](../claims/Yin_C_A1207_v1.md#decision-reviewed-cyclic-products).
 The estimate compares the modulus of eigenvalues on a circle to singular values on the line.
