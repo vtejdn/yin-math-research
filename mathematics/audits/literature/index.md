@@ -679,6 +679,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [KV17/Yin_U001](KV17/Yin_U001.md#kv17-u001) and [KV17 unaudited discovery overview](KV17/readme.md#unaudited-discovery-overview) | Transfer matrices, Dyson's spike, Novikov–Shubin invariants and the counting bound for one deleted bond. |
 | [DSS23 unaudited discovery overview](DSS23/readme.md#unaudited-discovery-overview) | One-sided coefficient at a phase boundary in a disordered chiral chain. |
 | [JSY22 unaudited discovery overview](JSY22/readme.md#unaudited-discovery-overview) | Signed seminorms and real tropicalizations of semialgebraic sets. |
+| [JSY22/Yin_U001](JSY22/Yin_U001.md#jsy22-u001) | Orderings, ordinary and signed seminorms, and the three topologies in arXiv v2. |
 | [Ale13 unaudited discovery overview](Ale13/readme.md#unaudited-discovery-overview) | Logarithmic limit sets in the positive orthant. |
 | [AS21 unaudited discovery overview](AS21/readme.md#unaudited-discovery-overview) | Lyapunov exponents and spectral radius in independent matrix products. |
 | [KB21 unaudited discovery overview](KB21/readme.md#unaudited-discovery-overview) | Random hopping, infinite logarithmic variance and the exponent of the integrated density of states at zero. |
@@ -689,3 +690,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [LM13 unaudited discovery overview](LM13/readme.md#unaudited-discovery-overview) | Upward truncated variation of paths and the two signs of increments. |
 | [Kev19 unaudited discovery overview](Kev19/readme.md#unaudited-discovery-overview) | Potter bounds, Karamata integration and monotone densities in regular variation. |
 | [Gra15 unaudited discovery overview](Gra15/readme.md#unaudited-discovery-overview) | Small singular values, the carry algorithm, and Theorem 2 and Conjecture 3 on spectral mass near zero. |
+| [Thu11 unaudited discovery overview](Thu11/readme.md#unaudited-discovery-overview) | The Gauss section and the retraction of the analytification of a torus. |

@@ -87,6 +87,10 @@ Use real matrices, complex scalars viewed as a real algebra, and quaternions as 
 [C1249](../claims/Yin_C_A1249_v1.md#decision-reviewed-real-points) resolves these tests by real polarization and restriction from the points fixed by conjugation on the complexification.
 It identifies the trace test on both lists of squares and shows how a nonsymmetric real functional can evade it even in size two.
 On a commutative real algebra compare real-valued characters with prime cones and orderings of residue fields, including infinitesimals.
+[C1252](../claims/Yin_C_A1252_v1.md#decision-reviewed-positive-parts) adds formal positive parts and compares the positive part of a sum with the column of the two parts.
+This recovers signed Berkovich points with their topology and identifies orderings by integer ranks.
+Strict positive tests give the Harrison topology, while keeping all the integer evaluations continuous gives the constructible topology.
+The two infinitesimal directions at zero agree on the original matrix ranks.
 
 ### Non-Archimedean geometry
 
@@ -94,6 +98,14 @@ Compare the scalar extension in [C1154](../claims/Yin_C_A1154_v1.md#statement) a
 Test ultrametric domination on a repeated unit row before assuming either splitting law.
 On an integral model compare the values on scalars and on minors with all finite orders, including mixed characteristic, the Gauss seminorm and specializations with kernel.
 Determine what is lost upon passing to the full field or keeping just one cutoff.
+[C1250](../claims/Yin_C_A1250_v1.md#decision-reviewed-multiplicative-ranks) identifies the points satisfying \(r(X\otimes Y)=r(X)r(Y)\) with the multiplicative seminorms bounded by one on a commutative ring.
+The formula by minors works for both spectra with \(e=0\) and for the stronger comparisons by powers of row forms.
+It includes every finite precision in the \(p\)-adic example.
+Scalar multiplicativity alone leaves different values even on a row of length two.
+[C1251](../claims/Yin_C_A1251_v1.md#decision-reviewed-all-scales) proves that no choice of preorders at \(e=0\) can distinguish units by their tracial scalar value.
+The unit ball suffices for norm-bounded points over a nontrivially valued field.
+For arbitrary affine points homogeneous coordinates give a single bounded matrix rank on an auxiliary ring.
+A deformation preserving all scalar ratios retracts the space of choices to the Gauss section.
 
 ### Banach and operator space geometry
 

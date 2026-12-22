@@ -1178,6 +1178,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1198](Yin_R_A1198_v1.md#finding) | Verified uniseriality, the classification for distinct cyclic dimensions and the full test for modules with at most two generators. | [v1](Yin_R_A1198_v1.md) |
 | [Yin_R_A1199](Yin_R_A1199_v1.md#finding) | Verified the classification on arbitrary sums of cyclic modules, including repeated dimensions and the example of compensating multiplicities. | [v1](Yin_R_A1199_v1.md) |
 | [Yin_R_A1200](Yin_R_A1200_v1.md#finding) | Real quadratic observations, symmetric states, complexification and the trace test in C1249. | [v1](Yin_R_A1200_v1.md) |
+| [Yin_R_A1201](Yin_R_A1201_v1.md#finding) | Multiplicative matrix ranks and bounded non-Archimedean seminorms on commutative rings in C1250. | [v1](Yin_R_A1201_v1.md) |
+| [Yin_R_A1202](Yin_R_A1202_v1.md#finding) | One bounded matrix rank for all scales, the Gauss section and the obstruction on a field in C1251. | [v1](Yin_R_A1202_v1.md) |
+| [Yin_R_A1203](Yin_R_A1203_v1.md#finding) | Positive parts, signed seminorms, integer orderings and Harrison tests in C1252. | [v1](Yin_R_A1203_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
