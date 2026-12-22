@@ -92,6 +92,14 @@ For a direct search, [C1203](../claims/Yin_C_A1203_v1.md#decision-reviewed-integ
 For a frame to give a value below \(-T\) in size \(n\), at least one column must have squared coefficient norm above \(e^{2T/n}\), since every nonzero output has integer energy at least one and the weights \(d_i/(nc)\) sum to one.
 Seek such frames with a fixed tested matrix while allowing the auxiliary columns to grow.
 
+[C1209](../claims/Yin_C_A1209_v1.md#decision-reviewed-marked-states) separates three targets on a compact family of marked groups.
+For a lower bound on each integral template it suffices to control the measured cost and second moments of any prescribed finite list of regular expressions, with the choice of states and bounds depending on the list.
+One choice for all lists would force continuity of every determinant.
+Even for groups satisfying the integral bound, [C1205](../claims/Yin_C_A1205_v1.md#decision-reviewed-odd-levels) and [C1210](../claims/Yin_C_A1210_v1.md#decision-reviewed-constrained-cost) give a positive cost per inverse power along prime-power Heisenberg quotients.
+The infinite group has [a sharp inverse-square logarithmic tail](../claims/Yin_C_A1206_v1.md#decision-reviewed-rotation-tail).
+The mass producing discontinuity on the quotients is only the reciprocal of the level.
+For the torsion-free family a promising test of a proposed finite-list estimate is whether the argument inadvertently gives a common bound for all powers by rescaling their coefficients.
+
 ## Next Discriminating Step and Decision Conditions
 
 1. **Fixed-size torsion-free compression versus sub-polynomial lower bound ([C506](../claims/Yin_C_A0506_v1.md#decision-reviewed-augmentation-elimination), [C608(4)](../claims/Yin_C_A0608_v1.md#consequence-for-fixed-size-on-torsion-free-groups), [C762](../claims/Yin_C_A0762_v1.md#decision-reviewed-positive-tests)).**

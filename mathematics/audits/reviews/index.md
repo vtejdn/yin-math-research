@@ -1133,6 +1133,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1153](Yin_R_A1153_v1.md#finding) | The cost of a state, the fraction of energy and the graph observation. | [v1](Yin_R_A1153_v1.md) |
 | [Yin_R_A1154](Yin_R_A1154_v1.md#finding) | Integral frames, omitted kernels and the prime weights of Gram pairings. | [v1](Yin_R_A1154_v1.md) |
 | [Yin_R_A1155](Yin_R_A1155_v1.md#finding) | Obstructions to transferring frame tests by substitutions on individual labels. | [v1](Yin_R_A1155_v1.md) |
+| [Yin_R_A1156](Yin_R_A1156_v1.md#finding) | Logarithmic determinants and the singular values carrying the loss at odd Heisenberg levels | [v1](Yin_R_A1156_v1.md) |
+| [Yin_R_A1157](Yin_R_A1157_v1.md#finding) | Exact small singular tail for a weighted shift on the integral Heisenberg group | [v1](Yin_R_A1157_v1.md) |
+| [Yin_R_A1158](Yin_R_A1158_v1.md#finding) | Exterior powers and eigenvalues of rational matrix products on overlapping cyclic windows | [v1](Yin_R_A1158_v1.md) |
+| [Yin_R_A1159](Yin_R_A1159_v1.md#finding) | Determinant approximation with periodic free abelian lamps and infinite height | [v1](Yin_R_A1159_v1.md) |
+| [Yin_R_A1160](Yin_R_A1160_v1.md#finding) | Simultaneous choices of states and the uniform cost of the missing tail | [v1](Yin_R_A1160_v1.md) |
+| [Yin_R_A1161](Yin_R_A1161_v1.md#finding) | Constrained costs on the Heisenberg group and its principal quotients | [v1](Yin_R_A1161_v1.md) |
+| [Yin_R_A1162](Yin_R_A1162_v1.md#finding) | A logarithmic loss along descending free abelian kernels from a nonintegral rank | [v1](Yin_R_A1162_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

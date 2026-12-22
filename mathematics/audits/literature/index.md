@@ -319,7 +319,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [BHNY08 source notes](BHNY08/readme.md) | Fixed-point CUE logarithm moments |
 | [HKOS00 source notes](HKOS00/readme.md) | Permutation characteristic-polynomial finite-type CLT |
 | [Zei13 source notes](Zei13/readme.md) | Cycle products and finite-type angle convention |
-| [Kam26 source notes](Kam26/readme.md) | Heisenberg finite-quotient determinant counterexample |
+| [Kam26 unaudited discovery overview](Kam26/readme.md#unaudited-discovery-overview) | Heisenberg finite-quotient determinant counterexample. |
+| [Bos24/Yin_U001](Bos24/Yin_U001.md#bos24-u001) and [Bos24 unaudited discovery overview](Bos24/readme.md#unaudited-discovery-overview) | Brown measure, residual chains and the corrected scalar power in a finite Heisenberg representation. |
 | [Tao08 source notes](Tao08/readme.md) | Simultaneous torus returns with bounded gaps |
 | [Tao08b source notes](Tao08b/readme.md) | Hilbert norm convergence of unitary ergodic averages to the fixed-space projection |
 | [Tao09 source notes](Tao09/readme.md) | The Riemann–Lebesgue lemma for integrable densities and decay of Fourier coefficients on the circle |
@@ -675,3 +676,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Val73 unaudited discovery overview](Val73/readme.md#unaudited-discovery-overview) | Common quantiles and the area between distribution functions on the line. |
 | [BL07 unaudited discovery overview](BL07/readme.md#unaudited-discovery-overview) | Variational formula for the Fuglede–Kadison determinant and noncommutative Szegő theory. |
 | [BFT17 unaudited discovery overview](BFT17/readme.md#unaudited-discovery-overview) | Projective measurements and measured relative entropy in finite dimensions. |
+| [KV17 unaudited discovery overview](KV17/readme.md#unaudited-discovery-overview) | Transfer matrices, Dyson's spike and Novikov–Shubin invariants. |
+| [AS21 unaudited discovery overview](AS21/readme.md#unaudited-discovery-overview) | Lyapunov exponents and spectral radius in independent matrix products. |

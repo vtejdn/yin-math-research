@@ -19,3 +19,7 @@ The bounded-weight theorem alone does not address these simultaneous divergences
 [Proposition 5, (27)](../../../literature/pdf/Den11--arxiv-v2.pdf#page=8) on pp. 8–9 gives the maximum of the two mean logarithms for nonvanishing continuous weights on a uniquely ergodic compact system.
 This is the classical two-weight comparison for [C855, (2)](../../../claims/Yin_C_A0855_v1.md#an-integrable-comparison).
 The project uses the logarithm of the ratio in \(L^2\) there, and separately constructs the law for which both means are minus infinity.
+
+For the Heisenberg example of [Kam26](../Kam26/readme.md#unaudited-discovery-overview) I also checked [Theorem 11(a), equation (44)](../../../literature/pdf/Den11--arxiv-v2.pdf#page=20).
+It integrates the positive part of the mean logarithm of a Laurent polynomial weight over the central circle.
+The example uses a change of generators so that \(a-b=(1-ba^{-1})a\).

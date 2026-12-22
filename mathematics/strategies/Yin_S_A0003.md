@@ -38,6 +38,16 @@ The [rank limit of regular expressions](../claims/Yin_C_A1191_v1.md#decision-rev
 The [unit intervals of trace](../claims/Yin_C_A1192_v1.md#decision-reviewed-unit-intervals) give all its nonzero singular scales in integral mean.
 This use of near-zero tails does not assume that the limit has integral ranks.
 
+[C1208](../claims/Yin_C_A1208_v1.md#decision-reviewed-lamp-approximation) establishes rank stabilization and uniform logarithmic integrability for arbitrary fixed complex matrices when a line of free abelian lamps is made periodic while retaining the infinite cyclic shift.
+The essential comparison is the [closing estimate for matrix products with overlapping inputs](../claims/Yin_C_A1207_v1.md#decision-reviewed-cyclic-products).
+The estimate compares the modulus of eigenvalues on a circle to singular values on the line.
+[C1211](../claims/Yin_C_A1211_v1.md#decision-reviewed-abelian-kernels) gives an obstruction for two successive shifts when a coefficient group admits a projection of intermediate trace in its rational regular closure.
+If complex strong Atiyah fails on torsion-free sofic groups, some two-generator group in the same class has a descending chain of normal subgroups inside a free abelian subgroup with trivial intersection, torsion-free sofic quotients and an exact logarithmic loss on an injective positive integral matrix.
+This implication uses no approximation by finite quotient groups.
+The unconditional construction uses torsion.
+To obtain a positive rank result this way one must control small singular values uniformly for those two shifts.
+The single shift result above only covers free abelian lamps.
+
 ## Next Discriminating Step and Decision Conditions
 
 Test on a concrete non-residually-finite $\mathcal S_{\mathrm{fa}}(G)$ family outside the c.e.-relator and amenable-stabilizer closure of [C811](../claims/Yin_C_A0811_v1.md#decision-reviewed-stabilizer-jumps) and [C815](../claims/Yin_C_A0815_v1.md#decision-reviewed-word-tuples) whether imposing increasing computably enumerable subsets of true relators can maintain a persistent upper rank discrepancy without producing a finite-word witness on $U$ ([C413](../claims/Yin_C_A0413_v1.md#decision-reviewed-conjugacy-orbit)).
