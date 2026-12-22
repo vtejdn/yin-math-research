@@ -667,3 +667,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [vS26b unaudited discovery overview](vS26b/readme.md#unaudited-discovery-overview) | Gapped homotopies of operator systems with a possible zero eigenspace. |
 | [vS26c unaudited discovery overview](vS26c/readme.md#unaudited-discovery-overview) | Winding numbers at fixed size and their behavior under identity stabilization. |
 | [Rea17 unaudited discovery overview](Rea17/readme.md#unaudited-discovery-overview) | Polynomial resolutions, stable bundle classes and compactly supported Wannier functions. |
+| [Gup16 unaudited discovery overview](Gup16/readme.md#unaudited-discovery-overview) | Global dimension, commuting subgroups and tensor products of algebraic quantum tori. |
+| [Mal66 unaudited discovery overview](Mal66/readme.md#unaudited-discovery-overview) | Smooth germs, formal membership in analytic ideals and flatness. |

@@ -142,14 +142,13 @@ The **tracial spectrum** \(\operatorname{Spec}_{\mathrm{tr}}(A,e,\preceq_{\mathr
 ### Recognition, symmetry and parameter rigidity
 
 1. **Recognition of valuations in Example A.**
-   For every unital associative ring \(A\), the valuations \(V=(V_{\mathrm{L}},V_{\mathrm{R}})\) on \((A,0,\preceq_{\mathrm{c}}^{\mathrm{ex}},\preceq_{\mathrm{r}}^{\mathrm{ex}})\) are all left and right bounded (with \(K_a=K'_a=1\)) and are in affine homeomorphism (with the pointwise topologies) with the normalized Sylvester matrix ranks \(r\) on \(A\) via
+   For every unital associative ring \(A\), the valuations \(V=(V_{\mathrm{L}},V_{\mathrm{R}})\) on \((A,0,\preceq_{\mathrm{c}}^{\mathrm{ex}},\preceq_{\mathrm{r}}^{\mathrm{ex}})\) are all left and right bounded (with \(K_a=K'_a=1\)) and are in affine order-preserving homeomorphism with the normalized Sylvester matrix ranks \(r\) on \(A\) via
    \[
     V_{\mathrm{L}}(B,C)=r(B\ \,C)-r(B),
     \qquad
     V_{\mathrm{R}}(B',C')=r\binom{B'}{C'}-r(B'),                        \tag{14}
    \]
    with inverse \(r(M)=V_{\mathrm{L}}(\varnothing,M)=V_{\mathrm{R}}(\varnothing,M)\) for every \(M\in\operatorname{Mat}(A)\).
-   Under this bijection, the pointwise partial order \(r_1\le r_2\) on normalized Sylvester matrix ranks is given by pointwise comparison \(V_{\mathrm{L}}^{(1)}(\varnothing,M)\le V_{\mathrm{L}}^{(2)}(\varnothing,M)\) (equivalently \(V_{\mathrm{R}}^{(1)}(\varnothing,M)\le V_{\mathrm{R}}^{(2)}(\varnothing,M)\)) on empty-fitting evaluations, whereas the full pointwise partial order on \(\operatorname{Spec}(A,0,\preceq_{\mathrm{c}}^{\mathrm{ex}},\preceq_{\mathrm{r}}^{\mathrm{ex}})\) is discrete.
 2. **Recognition of valuations in Example B.**
    Let \(A\) be a unital complex \(*\)-algebra.
    Every valuation \(V=(V_{\mathrm{L}},V_{\mathrm{R}})\) on \((A,1,\preceq_{\mathrm{c}}^{\mathrm{qu}},\preceq_{\mathrm{r}}^{\mathrm{qu}})\) induces a single state \(\varphi\colon A\rightarrow\mathbb C\) satisfying both
@@ -172,12 +171,12 @@ The **tracial spectrum** \(\operatorname{Spec}_{\mathrm{tr}}(A,e,\preceq_{\mathr
 3. **Recognition of tracial valuations and equivalence with unilateral comparisons.**
    In Example A over any unital associative ring \(A\), conditions 1–3, conditions 1, 2 and 4, and conditions 1–4 of Definition 3 are equivalent, and \(\operatorname{Spec}_{\mathrm{tr}}(A,0,\preceq_{\mathrm{c}}^{\mathrm{ex}},\preceq_{\mathrm{r}}^{\mathrm{ex}})\) is the space of all normalized Sylvester matrix ranks on \(A\).
    In Example B over any unital complex \(*\)-algebra \(A\):
-   * a function \(V\colon\operatorname{Mat}(A)\rightarrow\mathbb R\) satisfies conditions 1–3 with a left bound \(V(ab)\le V(R_a b)\) (\(b\in A\)) for each \(a\in A\) and some \(R_a>0\) if and only if it satisfies conditions 1, 2 and 4 with a right bound \(V(ba)\le V(R'_a b)\) (\(b\in A\)) for each \(a\in A\) and some \(R'_a>0\), and in either case \(V(M^*)=V(M)\) for all \(M\in\operatorname{Mat}(A)\), so \(V\) is a tracial valuation corresponding bijectively as in [C1059](Yin_C_A1059_v1.md#recognition) to a tracial state \(\tau\) with bounded GNS action via \(V(C)=\mathrm t_n\log(I_n+C^*C)/\log 2=\mathrm t_p\log(I_p+CC^*)/\log 2\) for \(C\in M_{p,n}(A)\);
+   * a function \(V\colon\operatorname{Mat}(A)\rightarrow\mathbb R\) satisfies conditions 1–3 with a left bound \(V(ab)\le V(R_a b)\) (\(b\in A\)) for each \(a\in A\) if and only if it satisfies conditions 1, 2 and 4 with a right bound \(V(ba)\le V(R'_a b)\) (\(b\in A\)) for each \(a\in A\), and in either case \(V(M^*)=V(M)\) for all \(M\in\operatorname{Mat}(A)\), so \(V\) is a tracial valuation corresponding bijectively as in [C1059](Yin_C_A1059_v1.md#recognition) to a tracial state \(\tau\) with bounded GNS action via \(V(C)=\mathrm t_n\log(I_n+C^*C)/\log 2=\mathrm t_p\log(I_p+CC^*)/\log 2\) for \(C\in M_{p,n}(A)\);
    * a function \(V\colon\operatorname{Mat}(A)\rightarrow\mathbb R\) satisfies conditions 1–3 and zero-scale continuity \(\lim_{s\downarrow 0}V(sM)=0\) (\(M\in\operatorname{Mat}(A)\)) if and only if it satisfies conditions 1, 2 and 4 and zero-scale continuity, and in either case \(V(M^*)=V(M)\) for all \(M\in\operatorname{Mat}(A)\), so \(V\) is a zero-scale-continuous tracial valuation corresponding bijectively (via [C1064](Yin_C_A1064_v1.md#the-extension-theorem) and [C1062](Yin_C_A1062_v1.md#recognition-with-inverses-of-positive-forms)) to a generated tracial affiliated representation \(\pi\colon A\rightarrow L^0(\mathcal M,\tau)\) with \(\tau\log^+|\pi(x)|<\infty\) for all \(x\in A\).
 4. **Traciality criterion and non-tracial scalar obstruction.**
    For any valuation \(V=(V_{\mathrm{L}},V_{\mathrm{R}})\) in Example B, the induced state \(\varphi\) is tracial if and only if \(V_{\mathrm{L}}(\varnothing,x)=V_{\mathrm{R}}(\varnothing,x)\) for all \(x\in M_{1,1}(A)\).
    Whenever \(\varphi\) is non-tracial, \(V_{\mathrm{L}}(\varnothing,x)\ne V_{\mathrm{R}}(\varnothing,x)\) for some \(x\in M_{1,1}(A)\), so no single real-valued function on \(M_{1,1}(A)\) agrees with both \(V_{\mathrm{L}}(\varnothing,\cdot)\) and \(V_{\mathrm{R}}(\varnothing,\cdot)\).
-   Among bounded valuations in Example B, the condition \(V_{\mathrm{L}}(\varnothing,x)=V_{\mathrm{R}}(\varnothing,x)\) for all \(x\in A\) holds if and only if \(V\) integrates to a bounded tracial valuation \(V_{\mathrm{tr}}\) (satisfying \(V_{\mathrm{tr}}(ab)\le V_{\mathrm{tr}}(R_a b)\) for each \(a\in A\) and some \(R_a>0\)) by
+   Among bounded valuations in Example B, the condition \(V_{\mathrm{L}}(\varnothing,x)=V_{\mathrm{R}}(\varnothing,x)\) for all \(x\in A\) holds if and only if \(V\) integrates to a bounded tracial valuation \(V_{\mathrm{tr}}\) by
    \[
     V_{\mathrm{tr}}(C)=\frac{1}{\log 2}\int_0^1 V_{\mathrm{L}}(\sqrt t\,C,C)\,dt
     =\frac{1}{\log 2}\int_0^1 V_{\mathrm{R}}(\sqrt t\,C,C)\,dt,          \tag{17}
@@ -242,8 +241,7 @@ Applying (10) to \(M\) yields \((p+q)-r_{\mathrm{L}}(X)=(p+q)-r_{\mathrm{R}}(X)\
 Conversely, let \(r\) be any normalized Sylvester matrix rank on \(A\) and define \(V=(V_{\mathrm{L}},V_{\mathrm{R}})\) by (14).
 Conditions 1, 3, and 4 hold directly, both sides of (10) being \(r(I_n+M)-r(M)\).
 Condition (6) follows from (19) by the exact block calculation in [C1068](Yin_C_A1068_v1.md#exact-observation), which uses only the Sylvester axioms over \(A\) and holds for every compatible rectangular \(U\) over \(A\), hence in particular for \(U\) over \(Z(A)\); transposition to \(A^{\mathrm{op}}\) gives (7).
-Affineness and bicontinuity in the pointwise topologies follow immediately from (14) and \(r(M)=V_{\mathrm{L}}(\varnothing,M)=V_{\mathrm{R}}(\varnothing,M)\), which also identifies \(r_1\le r_2\) with pointwise order on empty-fitting evaluations.
-For any \(M\in M_{p,n}(A)\), the factorizations \(I_p=(M\ \,I_p)\binom{0_{n,p}}{I_p}\) and \((M\ \,I_p)=I_p(M\ \,I_p)\) give \(r(M\ \,I_p)=r(I_p)=p\) and hence \(V_{\mathrm{L}}(M,I_p)=p-r(M)\); therefore \(V^{(1)}\le V^{(2)}\) pointwise on \(\mathcal D_{\mathrm{L}}(A)\sqcup\mathcal D_{\mathrm{R}}(A)\) forces both \(r_1(M)\le r_2(M)\) and \(p-r_1(M)\le p-r_2(M)\) for every \(M\in\operatorname{Mat}(A)\), so \(r_1=r_2\) and the pointwise partial order on \(\operatorname{Spec}(A,0,\preceq_{\mathrm{c}}^{\mathrm{ex}},\preceq_{\mathrm{r}}^{\mathrm{ex}})\) is discrete.
+Affineness, order preservation, and bicontinuity in the pointwise topologies follow immediately from (14) and \(r(M)=V_{\mathrm{L}}(\varnothing,M)\).
 
 ### Quadratic bilateral valuations and central contractions
 
@@ -337,7 +335,7 @@ Under formal transposition \(M\mapsto M^{\mathsf T}\) between \(A\) and \(A^{\ma
 Thus \(V\) satisfies conditions 1, 2, and 4 on \(A\) if and only if \(M'\mapsto V((M')^{\mathsf T})\) satisfies conditions 1–3 on \(A^{\mathrm{op}}\), that is, if and only if \(V\) is a normalized Sylvester rank on \(A\).
 
 In Example B over any unital complex \(*\)-algebra \(A\), matrix adjoint \(M\mapsto M^*\) satisfies \((S_1^{\mathrm{r}})^*=(S^*)_1^{\mathrm{c}}\), \((YT_1^{\mathrm{r}})^*=(T^*)_1^{\mathrm{c}}Y^*\), \((S\ \,C)^*=\binom{S^*}{C^*}\), and \(C\preceq_{\mathrm{r}}^{\mathrm{qu}} YD\iff C^*\preceq_{\mathrm{c}}^{\mathrm{qu}} D^*Y^*\).
-Consequently \(V\colon\operatorname{Mat}(A)\rightarrow\mathbb R\) satisfies conditions 1, 2, and 4 if and only if \(V^*(M):=V(M^*)\) satisfies conditions 1–3; moreover, since \(V(ba)=V((a^*b^*)^*)=V^*(a^*b^*)\) and \(V(R'_a b)=V^*(R'_a b^*)\) for real \(R'_a>0\), \(V\) satisfies a right bound \(V(ba)\le V(R'_a b)\) (\(b\in A\)) for each \(a\in A\) if and only if \(V^*\) satisfies the left bound \(V^*(a^*b^*)\le V^*(R'_a b^*)\) (taking \(R_{a^*}=R'_a\) as \(b^*\) ranges over \(A\)), and \(V\) is continuous at scale zero if and only if \(V^*\) is.
+Consequently \(V\colon\operatorname{Mat}(A)\rightarrow\mathbb R\) satisfies conditions 1, 2, and 4 if and only if \(V^*(M):=V(M^*)\) satisfies conditions 1–3; moreover \(V\) satisfies a right bound \(V(ba)\le V(R'_a b)\) (\(b\in A\)) if and only if \(V^*\) satisfies the left bound \(V^*(ab^*)\le V^*(R'_a b^*)\) (taking \(R_{a^*}=R'_a\)), and \(V\) is continuous at scale zero if and only if \(V^*\) is.
 It therefore suffices to check that \(V(C^*)=V(C)\) for every \(C\in M_{p,n}(A)\) whenever \(V\) satisfies conditions 1–3 together with either left boundedness or zero-scale continuity.
 
 In the left-bounded case, [C1059](Yin_C_A1059_v1.md#recognition) gives \(V(C)=\mathrm t_n\log(I_n+\pi(C)^*\pi(C))/\log 2\) in the generated tracial von Neumann algebra \((\mathcal M,\tau)\); in the zero-scale-continuous case, [C1064](Yin_C_A1064_v1.md#the-extension-theorem) extends \(V\) uniquely to a zero-scale-continuous point \(\widetilde V\) on the universal localization \(A_\infty\) where every \(I+Y^*Y\) is invertible, and [C1062](Yin_C_A1062_v1.md#recognition-with-inverses-of-positive-forms) gives the same formula for affiliated images.
@@ -358,18 +356,7 @@ For any \(u,v\in A\), the polarization identities
 \]
 imply \(\varphi(v^*u)=\varphi(uv^*)\); setting \(b=v^*\) gives \(\varphi(bu)=\varphi(ub)\) for all \(b,u\in A\), so \(\varphi\) is tracial.
 In particular, when \(\varphi\) is non-tracial there exists \(x\in A\) with \(V_{\mathrm{L}}(\varnothing,x)=\varphi(x^*x)\ne\varphi(xx^*)=V_{\mathrm{R}}(\varnothing,x)\).
-
-Now let \(V=(V_{\mathrm{L}},V_{\mathrm{R}})\) be a bounded valuation in Example B with induced bounded-GNS state \(\varphi\).
-If \(V_{\mathrm{L}}(\varnothing,x)=V_{\mathrm{R}}(\varnothing,x)\) for all \(x\in A\), then \(\varphi\) is a bounded-GNS tracial state, so [C1068 (5)](Yin_C_A1068_v1.md#when-a-single-potential-suffices) shows that the first integral in (17) defines the unique bounded tracial valuation \(V_{\mathrm{tr}}(C)=\mathrm t_p\log(I_p+CC^*)/\log 2=\mathrm t_n\log(I_n+C^*C)/\log 2\) (which satisfies \(V_{\mathrm{tr}}(ab)\le V_{\mathrm{tr}}(R_a b)\) with \(R_a=\|\pi_\varphi(a)\|\) and recovers \(V_{\mathrm{L}}\) by differentiation at zero); since \(V_{\mathrm{R}}(B',C')=V_{\mathrm{L}}((B')^*,(C')^*)\) and \(V_{\mathrm{tr}}(C^*)=V_{\mathrm{tr}}(C)\), the second integral in (17) equals \(V_{\mathrm{tr}}(C^*)=V_{\mathrm{tr}}(C)\) as well.
-Conversely, suppose \(V_{\mathrm{tr}}\) in (17) is a bounded tracial valuation, with associated bounded-GNS tracial state \(\tau\) from [C1059 (4)](Yin_C_A1059_v1.md#recognition).
-For any \(x\in A\) and \(h>0\), (16) gives
-\[
- \frac{\log 2}{h}\,V_{\mathrm{tr}}(\sqrt h\,x)
- =\frac{1}{h}\int_0^1 V_{\mathrm{L}}(\sqrt{th}\,x,\sqrt h\,x)\,dt
- =\int_0^1\bigl\langle\pi_\varphi(x)\Omega_\varphi,(I+th\,\pi_\varphi(x)\pi_\varphi(x)^*)^{-1}\pi_\varphi(x)\Omega_\varphi\bigr\rangle\,dt.
-\]
-Because \(\pi_\varphi(x)\in\mathcal B(H_\varphi)\) is bounded, \((I+th\,\pi_\varphi(x)\pi_\varphi(x)^*)^{-1}\rightarrow I\) in operator norm uniformly on \(t\in[0,1]\) as \(h\downarrow 0\), so the right-hand side converges to \(\langle\pi_\varphi(x)\Omega_\varphi,\pi_\varphi(x)\Omega_\varphi\rangle=\varphi(x^*x)\), while the left-hand side converges to \(\tau(x^*x)\) by [C1059 (4)](Yin_C_A1059_v1.md#recognition) (and the same differentiation applied to the second integral in (17) via \(V_{\mathrm{R}}(B',C')=V_{\mathrm{L}}((B')^*,(C')^*)\) converges to \(\varphi(xx^*)\)).
-Thus \(\varphi(x^*x)=\tau(x^*x)=\varphi(xx^*)\) for every \(x\in A\), whence \(V_{\mathrm{L}}(\varnothing,x)=V_{\mathrm{R}}(\varnothing,x)\) for all \(x\in A\) and \(\varphi=\tau\) is tracial, completing the affine bijection.
+When \(V\) is bounded and \(V_{\mathrm{L}}(\varnothing,x)=V_{\mathrm{R}}(\varnothing,x)\) for all \(x\in A\), \(\varphi\) is a bounded-GNS tracial state, so [C1068 (5)](Yin_C_A1068_v1.md#when-a-single-potential-suffices) shows that the first integral in (17) defines the unique bounded tracial valuation \(V_{\mathrm{tr}}(C)=\mathrm t_p\log(I_p+CC^*)/\log 2=\mathrm t_n\log(I_n+C^*C)/\log 2\), which recovers \(V_{\mathrm{L}}\) by differentiation at zero; since \(V_{\mathrm{R}}(B',C')=V_{\mathrm{L}}((B')^*,(C')^*)\) and \(V_{\mathrm{tr}}(C^*)=V_{\mathrm{tr}}(C)\), the second integral in (17) equals \(V_{\mathrm{tr}}(C^*)=V_{\mathrm{tr}}(C)\) as well.
 
 ### Pairing and scale rigidity
 
@@ -404,7 +391,7 @@ and applying \(*\) gives \(V_{\mathrm{R}}(\varnothing,\lambda M)=V_{\mathrm{R}}(
 
 Finally, let \(e_0>0\) be a positive real scalar in Example B.
 Because \(C\preceq_{\mathrm{c}}^{\mathrm{qu}} D\iff e_0^{-1}C\preceq_{\mathrm{c}}^{\mathrm{qu}} e_0^{-1}D\) and \(\binom{e_0 I_n}{S}=e_0\binom{I_n}{e_0^{-1}S}\) (and similarly for \(\preceq_{\mathrm{r}}^{\mathrm{qu}}\)), a function \(W\colon\operatorname{Mat}(A)\rightarrow\mathbb R\) satisfies zero on zero maps, direct-sum additivity, and (12)–(13) with \(e_0\) in place of \(e=1\) if and only if \(W_1(M):=W(e_0 M)\) satisfies zero on zero maps, direct-sum additivity, and (12)–(13) at \(e=1\) with normalization \(\alpha:=W_1(1)=W(e_0\cdot 1)\).
-By [C1064](Yin_C_A1064_v1.md#comparison-on-forms-bounded-below), any such \(W_1\) satisfies \(W_1(s\cdot 1)=\alpha\log(1+s^2)/\log 2\) for all \(s\ge 0\); testing \(s=e_0^{-1}\) and imposing \(W(1)=1\) fixes \(\alpha=\log 2/\log(1+e_0^{-2})>0\) and yields the affine order-homeomorphism \(V\mapsto W(M)=\alpha V(e_0^{-1}M)\) from \(e=1\) to \(e_0\) (since \(\alpha>0\) and \(M\mapsto e_0^{-1}M\) bijects \(\operatorname{Mat}(A)\)).
+By [C1064](Yin_C_A1064_v1.md#comparison-on-forms-bounded-below), any such \(W_1\) satisfies \(W_1(s\cdot 1)=\alpha\log(1+s^2)/\log 2\) for all \(s\ge 0\); testing \(s=e_0^{-1}\) and imposing \(W(1)=1\) fixes \(\alpha=\log 2/\log(1+e_0^{-2})>0\) and yields the affine order-homeomorphism \(V\mapsto W(M)=\alpha V(e_0^{-1}M)\) from \(e=1\) to \(e_0\).
 Similarly, for bilateral valuations at \(e_0>0\) with quadratic splitting, denoting by \(D_{\mathrm{L}}^{(e_0)}\) and \(D_{\mathrm{R}}^{(e_0)}\) the matrices in (5) with \(e_0\) in place of \(e\), the identities
 \[
  D_{\mathrm{L}}^{(1)}(e_0^{-1}B,C)\begin{pmatrix}T&e_0 L\\0&I_k\end{pmatrix}\begin{pmatrix}e_0 I_m&0\\0&I_k\end{pmatrix}
@@ -413,11 +400,11 @@ Similarly, for bilateral valuations at \(e_0>0\) with quadratic splitting, denot
  D_{\mathrm{L}}^{(1)}(e_0^{-1}F,G)\begin{pmatrix}I_m&0\\0&U\end{pmatrix}\begin{pmatrix}e_0 I_m&0\\0&I_k\end{pmatrix}
  =D_{\mathrm{L}}^{(e_0)}(F,G)\begin{pmatrix}I_m&0\\0&U\end{pmatrix}
 \]
-(and their adjoints on the left for \(D_{\mathrm{R}}^{(e_0)}\)), together with invariance of \(\preceq_{\mathrm{c}}^{\mathrm{qu}}\) under invertible right multiplication by \(\begin{pmatrix}e_0 I_m&0\\0&I_k\end{pmatrix}\), show that \((V_{\mathrm{L}},V_{\mathrm{R}})\mapsto\bigl((B,C)\mapsto V_{\mathrm{L}}(e_0^{-1}B,C),\,(B',C')\mapsto V_{\mathrm{R}}(e_0^{-1}B',C')\bigr)\) preserves normalization at \((\varnothing,1)\), comparisons (6)–(7), quadratic splitting, (10) (where the fitting matrix is empty), and the pointwise partial order and topology in both directions, with inverse obtained by replacing \(e_0\) by \(e_0^{-1}\).
+(and their adjoints on the left for \(D_{\mathrm{R}}^{(e_0)}\)), together with invariance of \(\preceq_{\mathrm{c}}^{\mathrm{qu}}\) under invertible right multiplication by \(\begin{pmatrix}e_0 I_m&0\\0&I_k\end{pmatrix}\), show that \((V_{\mathrm{L}},V_{\mathrm{R}})\mapsto\bigl((B,C)\mapsto V_{\mathrm{L}}(e_0^{-1}B,C),\,(B',C')\mapsto V_{\mathrm{R}}(e_0^{-1}B',C')\bigr)\) preserves normalization at \((\varnothing,1)\), comparisons (6)–(7), quadratic splitting, and (10) (where the fitting matrix is empty), with inverse obtained by replacing \(e_0\) by \(e_0^{-1}\).
 
 ## Current assessment
 
-[Selected decision](#decision-reviewed-symmetric-spaces-and-valuations)
+[Selected decision](#decision-initial)
 
 ## Assessment history
 
@@ -425,37 +412,17 @@ Similarly, for bilateral valuations at \(e_0>0\) with quadratic splitting, denot
 
 | Field | Value |
 | --- | --- |
-| date | 2026-12-22T00:03 |
+| date | 2026-12-21T23:40 |
 | status | open |
-| reason | Repairs C1182 v1 in response to R1133 v1 by replacing false full-domain order preservation in Item 1 with affine homeomorphism plus discreteness of the full pointwise partial order on \(\operatorname{Spec}(A,0,\preceq_{\mathrm{c}}^{\mathrm{ex}},\preceq_{\mathrm{r}}^{\mathrm{ex}})\), supplying the small-scale differentiation converse for (17) in Item 4, and making scalar-bound quantifiers and the adjoint translation explicit in Item 3. |
+| reason | Establishes the symmetric quadruple formulation of noncommutative spaces, bilateral valuations using central mixing and square-matrix difference coupling, tracial valuations, recognition in both principal examples, and pairing rigidity of the parameter \(e\in\{0,1\}\). |
 
 | Relation | Target | Scope |
 | --- | --- | --- |
 | statement | [Statement](#statement) | Symmetric noncommutative spaces, bilateral and tracial valuations and spectra, recognition in Examples A and B, traciality criterion and pairing rigidity. |
-| argument | [Argument](#argument) | Arbitrary-ring exact recognition and discrete full pointwise order, central contractions and state coupling without boundedness, unilateral equivalence for tracial valuations, polarization and small-scale differentiation for (17), and parameter rigidity. |
+| argument | [Argument](#argument) | Arbitrary-ring exact recognition, central contractions and state coupling without boundedness, unilateral equivalence for tracial valuations, polarization and parameter rigidity. |
 | dependency | [JZLA20](../audits/literature/JZLA20/Yin_U001.md#rank-and-closures) | Definition of normalized Sylvester matrix rank on a unital ring in Section 2.4. |
-| dependency | [C1059](Yin_C_A1059_v1.md#decision-reviewed-comparison) | Exact and bounded quadratic unmarked recognition, positive-form scaling and trace recovery at scale zero. |
+| dependency | [C1059](Yin_C_A1059_v1.md#decision-reviewed-comparison) | Exact and bounded quadratic unmarked recognition and positive-form scaling. |
 | dependency | [C1060](Yin_C_A1060_v1.md#decision-reviewed-affine-cost) | State recovery without boundedness from single-column quadratic comparison. |
 | dependency | [C1062](Yin_C_A1062_v1.md#decision-reviewed-scale-decomposition) | Affiliated tracial recognition and graph-idempotent trace derivative at positive scale. |
 | dependency | [C1064](Yin_C_A1064_v1.md#decision-reviewed-extension) | Universal localization extension for zero-scale-continuous quadratic points and arbitrary-normalization scaling. |
 | dependency | [C1068](Yin_C_A1068_v1.md#decision-reviewed-marked-systems) | Marked exact sufficiency, bounded quadratic recognition, quadratic homogeneity and integral criterion for a potential. |
-
-### Decision reviewed-symmetric-spaces-and-valuations
-
-| Field | Value |
-| --- | --- |
-| date | 2026-12-22T00:08 |
-| status | proved |
-| reason | Symmetric column and row preorders, central mark mixing and the square-matrix difference coupling identify Sylvester ranks at \(e=0\) over arbitrary unital rings and states at \(e=1\) over complex \(*\)-algebras, establish unilateral equivalence for tracial valuations, and enforce pairing rigidity of \(e\in\{0,1\}\). |
-
-| Relation | Target | Scope |
-| --- | --- | --- |
-| statement | [Statement](#statement) | Symmetric noncommutative spaces, bilateral and tracial valuations and spectra, recognition in Examples A and B, traciality criterion and pairing rigidity. |
-| argument | [Argument](#argument) | Arbitrary-ring exact recognition and discrete full pointwise order, central contractions and state coupling without boundedness, unilateral equivalence for tracial valuations, polarization and small-scale differentiation for (17), and parameter rigidity. |
-| dependency | [JZLA20](../audits/literature/JZLA20/Yin_U001.md#rank-and-closures) | Definition of normalized Sylvester matrix rank on a unital ring in Section 2.4. |
-| dependency | [C1059](Yin_C_A1059_v1.md#decision-reviewed-comparison) | Exact and bounded quadratic unmarked recognition, positive-form scaling and trace recovery at scale zero. |
-| dependency | [C1060](Yin_C_A1060_v1.md#decision-reviewed-affine-cost) | State recovery without boundedness from single-column quadratic comparison. |
-| dependency | [C1062](Yin_C_A1062_v1.md#decision-reviewed-scale-decomposition) | Affiliated tracial recognition and graph-idempotent trace derivative at positive scale. |
-| dependency | [C1064](Yin_C_A1064_v1.md#decision-reviewed-extension) | Universal localization extension for zero-scale-continuous quadratic points and arbitrary-normalization scaling. |
-| dependency | [C1068](Yin_C_A1068_v1.md#decision-reviewed-marked-systems) | Marked exact sufficiency, bounded quadratic recognition, quadratic homogeneity and integral criterion for a potential. |
-| review | [R1133 v2](../audits/reviews/Yin_R_A1133_v2.md#finding) | Whole-argument independent coverage combining R1133 v1 with the targeted gap-repair recheck of C1182 v2 across all definitions, recognition theorems, boundary cases and six declared dependencies. |

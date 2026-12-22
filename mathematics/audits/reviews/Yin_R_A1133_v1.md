@@ -1,101 +1,69 @@
 ---
 author: Yin
 ---
-
-# Independent review of symmetric noncommutative spaces, bilateral valuations and tracial valuations
+# Split resolutions over a torus and descent through a faithful block representation
 
 ## Finding
 
-At 2026-12-22T00:00 UTC I reviewed [C1182 v1](../../claims/Yin_C_A1182_v1.md#statement) and its [argument](../../claims/Yin_C_A1182_v1.md#argument) at Git blob `aa1906cae0055844ced839044d3d28ffd8fc329d`.
-The Claim cannot be accepted as `proved` in `v1` because Item 1 of the statement asserts an order-preserving homeomorphism between \(\operatorname{Spec}(A,0,\preceq_{\mathrm{c}}^{\mathrm{ex}},\preceq_{\mathrm{r}}^{\mathrm{ex}})\) and the normalized Sylvester matrix ranks on \(A\), whereas the map \(r\mapsto V\) in (14) fails to preserve the pointwise partial order whenever \(A\) admits two comparable distinct normalized Sylvester ranks, and the argument in Item 4 omits the converse differentiation step for the empty-fitting-matrix integral (17).
-All remaining assertions and proof steps in Definitions 1–3 and Items 1–5 are mathematically valid at their stated generality, including empty-matrix and zero-ring boundary cases, arbitrary-ring exact recognition as an affine homeomorphism, unbounded quadratic state coupling and central contractions over \(Z(A)\), unilateral equivalence and adjoint invariance for tracial valuations, the scalar traciality test, and pairing and positive-scale rigidity.
-This finding concerns C1182 v1 alone and makes no completion claim for any Task.
+At 2026-12-21T23:47 UTC I independently checked both parts of [C1182](../../claims/Yin_C_A1182_v1.md#statement) for Yin at Git blob `521e736553602b779763231d6d73f9dc698f94b8`.
+I worked in an isolated agent context and took no part in developing the proof.
+I formed my findings from the statement, argument and mathematical inputs before reading assessments or prior reviews.
+I then consulted the relevant parts of [R1129](Yin_R_A1129_v1.md#finding) for the closed range and projection conventions.
+Both assertions follow under the stated hypotheses.
+This review covers the claim alone.
 
-I performed this review for Yin in an isolated agent context and took no part in developing or repairing the proof.
-I received the review assignment, the fixed target Claim, its six declared mathematical dependencies, and the governing framework rules, and skipped automatic loading of profile guidance, terminology and shared coordination lists.
-I formed all initial mathematical findings directly from `## Statement` and `## Argument` of C1182 v1 and the mathematical texts of [JZLA20](../literature/JZLA20/Yin_U001.md#rank-and-closures), [C1059](../../claims/Yin_C_A1059_v1.md#statement), [C1060](../../claims/Yin_C_A1060_v1.md#statement), [C1062](../../claims/Yin_C_A1062_v1.md#statement), [C1064](../../claims/Yin_C_A1064_v1.md#statement) and [C1068](../../claims/Yin_C_A1068_v1.md#statement) before reading any assessment rows or consulting the earlier reviews [R1018](Yin_R_A1018_v1.md#finding), [R1019](Yin_R_A1019_v1.md#finding), [R1020](Yin_R_A1020_v1.md#finding), [R1022](Yin_R_A1022_v1.md#finding) and [R1026](Yin_R_A1026_v1.md#finding).
-No proof-development dialogue, author defense or prior verdict on C1182 was supplied.
+### Completion and loss of one degree
 
-### Order-preservation failure in Item 1 and missing converse step in Item 4
+Right ideals of leading coefficients stabilize because the indeterminate is central and the coefficient algebra is right Noetherian.
+Clearing central denominators therefore gives the same finiteness for the Laurent ring.
+The Rees ring is again right Noetherian since each generator \((z_j-\lambda_j)v\) commutes with the coefficients and the other generators.
+A homogeneous generator of degree \(b\le c\) in the intersection module contributes in degree \(a\ge c\) only elements of \(J I^{a-b}\subseteq J I^{a-c}\).
+This verifies (5) with the multiplication on the required side.
 
-1. **Failure of order preservation for \(r\mapsto V\) in Example A (Statement Item 1 and end of first proof subsection).**
-   Definition 2 equips \(\operatorname{Spec}(A,0,\preceq_{\mathrm{c}}^{\mathrm{ex}},\preceq_{\mathrm{r}}^{\mathrm{ex}})\) with the pointwise partial order inherited from \(\mathbb R^{\mathcal D_{\mathrm{L}}(A)\sqcup\mathcal D_{\mathrm{R}}(A)}\), while normalized Sylvester matrix ranks on \(A\) carry the pointwise partial order \(r_1\le r_2\iff r_1(M)\le r_2(M)\) for all \(M\in\operatorname{Mat}(A)\).
-   For any unital associative ring \(A\), any normalized Sylvester matrix rank \(r\) on \(A\), and any \(M\in M_{p,n}(A)\), the horizontal block \((M\ \,I_p)\in M_{p,n+p}(A)\) satisfies \(I_p=(M\ \,I_p)\binom{0_{n,p}}{I_p}\) and \((M\ \,I_p)=I_p(M\ \,I_p)\), so \(r(M\ \,I_p)=r(I_p)=p\).
-   Under (14), \(V_{\mathrm{L}}(\varnothing,M)=r(M)\) whereas \(V_{\mathrm{L}}(M,I_p)=r(M\ \,I_p)-r(M)=p-r(M)\).
-   Consequently, \(V^{(1)}\le V^{(2)}\) in \(\operatorname{Spec}(A,0,\preceq_{\mathrm{c}}^{\mathrm{ex}},\preceq_{\mathrm{r}}^{\mathrm{ex}})\) forces both \(r_1(M)\le r_2(M)\) and \(p-r_1(M)\le p-r_2(M)\) for every \(M\in M_{p,n}(A)\), hence \(r_1=r_2\) and \(V^{(1)}=V^{(2)}\), so the pointwise partial order on \(\operatorname{Spec}(A,0,\preceq_{\mathrm{c}}^{\mathrm{ex}},\preceq_{\mathrm{r}}^{\mathrm{ex}})\) is discrete.
-   Explicitly, on \(A=\mathbb Z\) with \(r_1(M)=\operatorname{rk}_{\mathbb F_2}(M\bmod 2)\) and \(r_2(M)=\operatorname{rk}_{\mathbb Q}(M)\) (or on the unital complex \(*\)-algebra \(A=\mathbb C[x]\), \(x=x^*\), with \(r_1(M)=\operatorname{rk}_{\mathbb C}(M(0))\) and \(r_2(M)=\operatorname{rk}_{\mathbb C(x)}(M)\)), nonvanishing of minors gives \(r_1\le r_2\) pointwise on \(\operatorname{Mat}(A)\) with \(r_1(2)=0<1=r_2(2)\) (respectively \(r_1(x)=0<1=r_2(x)\)), yet at \((B,C)=((2),(1))\) (respectively \(((x),(1))\)) equation (14) gives
-   \[
-    V_{\mathrm{L}}^{(1)}(B,C)=r_1(B\ \,C)-r_1(B)=1-0=1>0=1-1=r_2(B\ \,C)-r_2(B)=V_{\mathrm{L}}^{(2)}(B,C).
-   \]
-   Thus (14) and \(r(M)=V_{\mathrm{L}}(\varnothing,M)=V_{\mathrm{R}}(\varnothing,M)\) define an affine homeomorphism in the pointwise topologies, not an order-preserving homeomorphism.
-2. **Omitted converse direction for (17) in Item 4.**
-   Item 4 asserts that among bounded valuations \(V\) in Example B, \(V_{\mathrm{L}}(\varnothing,x)=V_{\mathrm{R}}(\varnothing,x)\) for all \(x\in A\) holds if and only if \(V\) integrates to a bounded tracial valuation \(V_{\mathrm{tr}}\) via (17).
-   The proof in the fourth subsection assumes \(V_{\mathrm{L}}(\varnothing,x)=V_{\mathrm{R}}(\varnothing,x)\) for all \(x\in A\), deduces that \(\varphi\) is tracial, and invokes [C1068 (5)](../../claims/Yin_C_A1068_v1.md#when-a-single-potential-suffices) to establish (17) and recovery of \(V_{\mathrm{L}}\), without writing out the reverse implication from (17) to \(V_{\mathrm{L}}(\varnothing,x)=V_{\mathrm{R}}(\varnothing,x)\).
-   In C1068, Condition 1 assumes \(J(B,C)=V([B,C])-V(B)\) across all fitting matrices \(B\) in order to derive the two-column square identity \(J(\varnothing,c)+J(c,d)=J(\varnothing,d)+J(d,c)\), whereas (17) restricts the fitting matrix to \(B=\varnothing\) at scale zero.
-   The stated converse in Item 4 is true, since for any bounded valuation \(V\) with state \(\varphi\) formula (16) gives \(\lim_{h\downarrow 0}h^{-1}\int_0^1 V_{\mathrm{L}}(\sqrt{th}\,x,\sqrt h\,x)\,dt=\varphi(x^*x)=V_{\mathrm{L}}(\varnothing,x)\) and \(\lim_{h\downarrow 0}h^{-1}\int_0^1 V_{\mathrm{R}}(\sqrt{th}\,x,\sqrt h\,x)\,dt=\varphi(xx^*)=V_{\mathrm{R}}(\varnothing,x)\), while \((\log 2)\lim_{h\downarrow 0}h^{-1}V_{\mathrm{tr}}(\sqrt h\,x)\) recovers a tracial state \(\tau\) by [C1059 (4)](../../claims/Yin_C_A1059_v1.md#recognition), but that differentiation step needs to be supplied in the argument.
-3. **Minor local notation points in Item 3.**
-   In the first Example B bullet of Item 3, the left and right scalar bounds \(V(ab)\le V(R_a b)\) and \(V(ba)\le V(R'_a b)\) should state explicitly that for each \(a\in A\) there exists a real scalar \(R_a>0\) (respectively \(R'_a>0\)), matching [C1059 (3)](../../claims/Yin_C_A1059_v1.md#definition-of-the-spectrum-of-finite-systems).
-   In the second paragraph of the third proof subsection, since \(V^*(M):=V(M^*)\) satisfies \(V^*(a^*b^*)=V(ba)\) whereas \(V^*(ab^*)=V(ba^*)\), the translated inequality with \(R_{a^*}=R'_a\) should read \(V^*(a^*b^*)\le V^*(R'_a b^*)\) rather than \(V^*(ab^*)\le V^*(R'_a b^*)\).
+Flatness over \(D\) preserves the intersection of the boundary module with each filtration term and the injection into the ambient module.
+The truncated substitutions identify the filtration kernels exactly, since each \(\lambda_j\) is nonzero.
+Thus the first application of (5) corrects a lift of a jet to an actual cycle with a bounded loss of order.
+The second application gives primitives of successive differences with orders tending to infinity.
+Their sum converges coefficientwise, and at the top all the corrected cycles vanish.
+This checks (4) without a finiteness assumption on \(L\).
+In (1) formal series preserve exactness coefficientwise.
+Lifting a cycle in degree \(i\) uses vanishing in degrees \(i-1\) for \(L_1\) and \(i\) for \(L_0\).
+For \(i=2\) this uses exactness at \(F_1\), with no corresponding claim over \(C\) at \(F_1\).
 
-### Definitions, matrix conventions and boundary cases
+### The gap, specialization and descent
 
-I checked all block dimensions and empty-matrix conventions across Definitions 1–3.
-In (5), \(D_{\mathrm{L}}(B,C)\in M_{p+n,n+k}(A)\) and \(D_{\mathrm{R}}(B',C')\in M_{n+k,p+n}(A)\) match the inner dimensions of the upper-triangular and diagonal block multipliers in (6)–(7), producing column-comparable matrices of width \(m+k\) in (6) with \(U\in M_{\ell,k}(Z(A))\) of row height \(\ell\), and row-comparable matrices of height \(m+k\) in (7) with \(U\in M_{k,\ell}(Z(A))\) of column width \(\ell\).
-Equations (8)–(9) use \((B\ \,(1-e)C)\in M_{p,n+k_1}(A)\) and \(\binom{B}{(1-e)C}\in M_{n+k_1,p}(A)\) uniformly for \(e\in\{0,1\}\subset A\), and (10) compares \((\varnothing,I_n+M)\) and \((\varnothing,M)\) with \(\varnothing\in M_{n,0}(A)\) on the left and \(\varnothing\in M_{0,n}(A)\) on the right, including \(n=0\).
-In Definition 3, \(S_e^{\mathrm{c}}\in M_{n+p,n}(A)\) and \(S_e^{\mathrm{r}}\in M_{p,p+n}(A)\) match the column width \(n\) in (12) and row height \(p\) in (13), and \(V(\varnothing)=0\) holds both because empty matrices represent zero maps and by direct-sum additivity with \(0\oplus\varnothing=0\).
-When \(A\) is the zero ring (\(1_A=0_A\)), the normalization \(1=0\) rules out bilateral valuations in Examples A and B, tracial valuations, normalized Sylvester ranks, states, and unital affiliated representations into \(L^0(\mathcal M,\tau)\) simultaneously, so every bijection holds vacuously as \(\varnothing\leftrightarrow\varnothing\).
+The inverse between the fixed support corners at \(\lambda\) persists holomorphically because the perturbation is small in norm.
+The triangular changes and their inverses are locally bounded, so the gap supplies a bounded inner inverse for the transformed matrix on the nearby torus.
+Its lower block gives \(WYW=W\), hence \(\|W\|\le\|Y\|\|W\|^2\).
+Continuity at the zero value forces vanishing on a product of arcs.
+Scalar testing and successive one-variable uniqueness give the zero Taylor series.
+This also covers a zero support corner.
+For \(k=0\) the gap gives the splitting directly.
+The formal image is a direct summand in the first module, so the split resolution from (6) specializes with this inclusion intact.
 
-### Exact bilateral recognition over arbitrary unital rings
+The fiber contraction yields
+\[
+ \|\xi\|^2\le
+ \big(\|s_i\|^2+\|s_{i+1}\|^2\big)
+ \langle\Delta_i\xi,\xi\rangle
+\]
+by Cauchy–Schwarz, taking the absent top term as zero.
+This suffices for invertibility in each nonzero fiber module, including the case \(h=2\).
+Continuity of inversion and compactness give global inverses without requiring continuous choices of the contractions.
+Faithfulness and unitality give spectral permanence for the amplified positive matrices, including \(X^*X\).
+The two orthogonal summands of \(\Delta_i\) commute with its inverse, so their products with the inverse are complementary projections.
+The second maps into \(\operatorname{im}d_{i+1}\) and fixes \(\ker d_i\).
+The split summands therefore telescope in \(K_0\), starting with the positive degree-two term.
+Over \(A\) this calculation uses the original free ranks \(m_i\) and needs no cancellation of the block size.
 
-Over an arbitrary unital associative ring \(A\) at \(e=0\), every \(U\in M_{\ell,k}(Z(A))\) satisfies \(U=I_\ell U\preceq_{\mathrm{r}}^{\mathrm{ex}} I_\ell\) and every \(U\in M_{k,\ell}(Z(A))\) satisfies \(U=U I_\ell\preceq_{\mathrm{c}}^{\mathrm{ex}} I_\ell\), including \(\ell=0\) and \(k=0\).
-Vanishing of the lower block rows reduces the \(\preceq_{\mathrm{c}}^{\mathrm{ex}}\) premise of (6) exactly to the existence of \(K_1\in M_{p,q}(A)\) satisfying (19), namely \(BT=K_1 F\) and \(C=BL+K_1 GU\).
-Splitting empty marks and applying (19) with empty \(U\) prove \(V_{\mathrm{L}}(B,\varnothing)=0\), \(V_{\mathrm{L}}(F,G)\ge 0\), and \(V_{\mathrm{L}}(B,0_{p,k})=0\) without complex scalars.
-From (8) at \(e=0\), \(V_{\mathrm{L}}(B,C)=r_{\mathrm{L}}(B\ \,C)-r_{\mathrm{L}}(B)\) for \(r_{\mathrm{L}}(C):=V_{\mathrm{L}}(\varnothing,C)\).
-Permutation matrices have entries in \(\{0,1\}\subseteq Z(A)\), giving column-permutation invariance of \(r_{\mathrm{L}}\); combining \(V_{\mathrm{L}}(B,BX)=0\) with block-column swap proves \(r_{\mathrm{L}}(BX)\le r_{\mathrm{L}}(B)\) alongside \(r_{\mathrm{L}}(K_1 C)\le r_{\mathrm{L}}(C)\), hence \(K_a=1\).
-The comparisons for \(\begin{pmatrix}C_1&H\\0&C_2\end{pmatrix}\) and \(C_1\oplus C_2\), together with \(X_1+X_2=(I_p\ \,I_p)(X_1\oplus X_2)\binom{I_k}{I_k}\), verify all [normalized Sylvester matrix rank axioms](../literature/JZLA20/Yin_U001.md#rank-and-closures).
+### Source scope
 
-Formal transposition \(M\mapsto M^{\mathsf T}\in M_{q,p}(A^{\mathrm{op}})\) reverses multiplication order via \((XY)^{\mathsf T}=Y^{\mathsf T}\cdot_{\mathrm{op}} X^{\mathsf T}\), preserves \(Z(A)\), swaps \(\preceq_{\mathrm{c}}^{\mathrm{ex}}\) and \(\preceq_{\mathrm{r}}^{\mathrm{ex}}\), carries \(D_{\mathrm{R}}(B',C')^{\mathsf T}\) to \(D_{\mathrm{L}}((B')^{\mathsf T},(C')^{\mathsf T})\) over \(A^{\mathrm{op}}\), and conjugate-reverses upper-triangular blocks by permutation matrices, yielding a unique normalized Sylvester rank \(r_{\mathrm{R}}\) on \(A\) with \(V_{\mathrm{R}}(B',C')=r_{\mathrm{R}}\binom{B'}{C'}-r_{\mathrm{R}}(B')\) and \(K'_a=1\).
-For \(X\in M_{p,q}(A)\) and \(M=\begin{pmatrix}0_{p,p}&X\\0_{q,p}&0_{q,q}\end{pmatrix}\in M_{p+q,p+q}(A)\), the unitriangular matrix \(I_{p+q}+M\) has explicit two-sided inverse \(\begin{pmatrix}I_p&-X\\0&I_q\end{pmatrix}\) over \(A\), so \(r(I_{p+q}+M)=p+q\), while the block factorizations \(M=\binom{I_p}{0_{q,p}}X(0_{q,p}\ \,I_q)\) and \(X=(I_p\ \,0_{p,q})M\binom{0_{p,q}}{I_q}\) give \(r(M)=r(X)\); (10) therefore forces \(r_{\mathrm{L}}(X)=r_{\mathrm{R}}(X)\).
-Conversely, for any normalized Sylvester rank \(r\) on \(A\), the invertible unitriangular and block-permutation calculation of [C1068](../../claims/Yin_C_A1068_v1.md#exact-observation) uses only the Sylvester axioms over \(A\) and applies to arbitrary rectangular \(U\), establishing (6) and, by transposition to \(A^{\mathrm{op}}\), (7).
-Affineness and bicontinuity in the pointwise topologies follow directly from (14) and \(r(M)=V_{\mathrm{L}}(\varnothing,M)\), subject to the order-preservation exception above.
-
-### Quadratic bilateral recognition and central contractions
-
-In Example B (\(e=1\)) over a unital complex \(*\)-algebra \(A\), the two comparisons between \(((B\ \,0_{p,k_1}),D)\) and \((B,D)\) produce identical Gram matrices in one direction and the residual \(Z^*Z\) for \(Z=(0_{k_1,n}\ \,I_{k_1}\ \,0_{k_1,k_2})\) in the other, reducing (8) to \(V_{\mathrm{L}}(B,(C\ \,D))=V_{\mathrm{L}}(B,C)+V_{\mathrm{L}}(B,D)\).
-Every complex scalar contraction \(U_0\in M_{\ell,k}(\mathbb C)\) maps into \(M_{\ell,k}(Z(A))\) with \(I_\ell-UU^*=WW^*\) via \(W_0=(I_\ell-U_0 U_0^*)^{1/2}\).
-Since \(Z(A)\) is \(*\)-invariant, \(X\preceq_{\mathrm{c}}^{\mathrm{qu}} Y\iff X^*\preceq_{\mathrm{r}}^{\mathrm{qu}} Y^*\), and \(D_{\mathrm{L}}(B,C)^*=D_{\mathrm{R}}(B^*,C^*)\), the functional \(\widetilde V_{\mathrm{L}}(B,C):=V_{\mathrm{R}}(B^*,C^*)\) satisfies the same left axioms as \(V_{\mathrm{L}}\).
-By [C1068](../../claims/Yin_C_A1068_v1.md#quadratic-observation) and the unbounded state-recovery step of [C1060](../../claims/Yin_C_A1060_v1.md#recovering-the-state), \(V_{\mathrm{L}}\) and \(\widetilde V_{\mathrm{L}}\) induce unique states \(\varphi_{\mathrm{L}}\) and \(\varphi_{\mathrm{R}}\) on \(A\) with \(\varphi_{\mathrm{L}}(x^*x)=V_{\mathrm{L}}(\varnothing,x)\) and \(\varphi_{\mathrm{R}}(xx^*)=V_{\mathrm{R}}(\varnothing,x)\).
-Evaluating (10) at \(n=1\) gives \(1+\varphi_{\mathrm{L}}(M)+\varphi_{\mathrm{L}}(M^*)=1+\varphi_{\mathrm{R}}(M)+\varphi_{\mathrm{R}}(M^*)\), so \(\varphi_{\mathrm{L}}\) and \(\varphi_{\mathrm{R}}\) agree on selfadjoint elements and hence on \(A\), proving (15).
-Under (15), substitution of \(y=x^*\) and \(b=a^*\) identifies left boundedness with right boundedness at \(K'_b=K_{b^*}\), and in the bounded case uniqueness of (16) in [C1068](../../claims/Yin_C_A1068_v1.md#recognition) forces \(\widetilde V_{\mathrm{L}}=V_{\mathrm{L}}\), i.e., \(V_{\mathrm{R}}(B',C')=V_{\mathrm{L}}((B')^*,(C')^*)\), together with the fixed-bound affine homeomorphism onto the corresponding state space.
-
-For the converse at an arbitrary (possibly unbounded) state \(\varphi\), \(N_\varphi=\{x\in A\mid\varphi(x^*x)=0\}\) is a left ideal by Cauchy–Schwarz, so (20) and \(V_{\mathrm{R}}(B',C'):=V_{\mathrm{L}}((B')^*,(C')^*)\) are well defined without operator bounds.
-Empty fitting blocks reduce \(V_{\mathrm{L}}(\varnothing,K)\) and \(V_{\mathrm{R}}(\varnothing,K)\) for \(K\in M_{m,m}(A)\) to \((\operatorname{Tr}_m\otimes\varphi)(K^*K)\) and \((\operatorname{Tr}_m\otimes\varphi)(KK^*)\), and \((I_m+M^*)(I_m+M)-M^*M=I_m+M+M^*=(I_m+M)(I_m+M^*)-MM^*\) verifies (10) for all \(m\ge 0\).
-For any \(U=(U_{sr})\in M_{\ell,k}(Z(A))\) with \(I_\ell-UU^*=WW^*\) (\(W\in M_{\ell,s_0}(A)\)), centrality and \(*\)-invariance of \(Z(A)\) turn the \((s,s)\) diagonal entry compressed by \(y\in A\) into \(y^*y-\sum_{r=1}^k(U_{sr}y)^*(U_{sr}y)=\sum_{j=1}^{s_0}(W_{sj}^*y)^*(W_{sj}^*y)\), showing that each \(U_{sr}\) acts on \(H_\varphi\) as a bounded normal contraction \(\pi(U_{sr})\) with \(\pi(U_{sr})^*=\pi(U_{sr}^*)\), generating a commutative unital \(C^*\)-subalgebra \(\mathcal Z\subseteq\mathcal B(H_\varphi)\).
-On \((A/N_\varphi)^\ell\), \(\|\xi\|^2-\|\pi(U)^*\xi\|^2=\sum_{j=1}^{s_0}\bigl\|\sum_{s=1}^\ell[W_{sj}^*y_s]\bigr\|_{H_\varphi}^2\ge 0\), so \(0\le X=\pi(U)\pi(U)^*\le I_\ell\) in \(M_\ell(\mathcal Z)\) by density.
-Uniform convergence of the binomial series for \((1-t)^{1/2}\) on \([0,1]\) produces \(R\in M_\ell(\mathcal Z)\) with \(I_\ell-\pi(U)\pi(U)^*=R^*R\), and commutativity of \(\mathcal Z\) yields the entrywise transpose identity (21) for \((\widetilde R)_{m,s}:=R_{ms}^*\), matching the inner-product linearity convention on \(H_\varphi\).
-Testing the \(\preceq_{\mathrm{c}}^{\mathrm{qu}}\) witness in (6) on \(\binom{y}{e_r}\in A^{m+k}\) bounds \(V_{\mathrm{L}}(B,C)\) by \(\sum_{r=1}^k\|P_F^\perp(((GU)_r\Omega_\varphi,0))\|_{H_\varphi^{q+m}}^2\); centrality of \(U_{sr}\) and \(U_{sr}^*\) implies that \(\pi(U_{sr})\otimes I_{q+m}\) leaves \(\mathcal S_F\) and its orthogonal complement invariant and satisfies \((GU)_r\Omega_\varphi=\sum_{s=1}^\ell(\pi(U_{sr})\otimes I_q)(g_s\Omega_\varphi)\), whence (21) gives \(V_{\mathrm{L}}(B,C)\le V_{\mathrm{L}}(F,G)\).
-
-### Tracial valuations, traciality criterion and pairing rigidity
-
-In Example A, Conditions 1–3 of Definition 3 coincide with the exact comparison of [C1059](../../claims/Yin_C_A1059_v1.md#recognition) over any unital associative ring \(A\), and transposition to \(A^{\mathrm{op}}\) identifies Conditions 1, 2 and 4 with Conditions 1–3 on \(A^{\mathrm{op}}\), making all three axiom sets equivalent to normalized Sylvester matrix ranks on \(A\).
-In Example B, matrix adjoint \(M\mapsto M^*\) identifies Conditions 1, 2 and 4 for \(V\) with Conditions 1–3 for \(V^*(M):=V(M^*)\), preserves zero-scale continuity, and exchanges right bounds with left bounds via \(R_{a^*}=R'_a\).
-When \(V\) satisfies Conditions 1–3 and zero-scale continuity (which includes every left-bounded \(V\) since \(V(sa)\le\log(1+s^2 R_a^2)/\log 2\rightarrow 0\) on entries extends to all matrices), [C1064](../../claims/Yin_C_A1064_v1.md#the-extension-theorem) extends \(V\) uniquely to \(\widetilde V\) on \(A_\infty\).
-Over the bounded subalgebra \(B\subseteq A_\infty\) of [C1062](../../claims/Yin_C_A1062_v1.md#the-bounded-subalgebra-and-the-graph), \(C J_s=K_s C\) for \(J_s=(I_n+sC^*C)^{-1}\) and \(K_s=(I_p+sCC^*)^{-1}\) gives lower-right block \(s C J_s C^*=I_p-K_s\) in the selfadjoint graph idempotent \(\Pi=\binom{I_n}{\sqrt s\,C}J_s(I_n\ \,\sqrt s\,C^*)\), so \(n=\theta_{n+p}(\Pi)=\theta_n(J_s)+p-\theta_p(K_s)\) equates the positive-scale derivatives \((n-\theta_n(J_s))/s=(p-\theta_p(K_s))/s\) and integrates to \(V(C)=\widetilde V(C)=\widetilde V(C^*)=V(C^*)\).
-Moreover, any generated tracial affiliated representation \(\pi\colon A\rightarrow L^0(\mathcal M,\tau)\) with \(\tau\log^+|\pi(x)|<\infty\) extends uniquely along \(A\rightarrow A_\infty\) because every \((I_n+Y^*Y)^{-1}\) in \(M_n(L^0(\mathcal M))\) is a bounded contraction in \(M_n(\mathcal M)\) (hence has zero \(\log^+\) and preserves the \(\log^+\)-integrable \(*\)-subalgebra and the generated von Neumann algebra \(\mathcal M\)), confirming the stated bijection via C1064 and C1062.
-
-In Item 4, the four-term polarization identities for \((u+\mathrm i^r v)^*(u+\mathrm i^r v)\) and \((u+\mathrm i^r v)(u+\mathrm i^r v)^*\) verify that \(\varphi(x^*x)=\varphi(xx^*)\) for all \(x\in A\) holds if and only if \(\varphi\) is tracial, giving the non-tracial scalar obstruction \(V_{\mathrm{L}}(\varnothing,x)\ne V_{\mathrm{R}}(\varnothing,x)\).
-When \(V\) is bounded and \(V_{\mathrm{L}}(\varnothing,x)=V_{\mathrm{R}}(\varnothing,x)\) on \(A\), [C1068 (5)](../../claims/Yin_C_A1068_v1.md#when-a-single-potential-suffices) together with \(V_{\mathrm{R}}(B',C')=V_{\mathrm{L}}((B')^*,(C')^*)\) and \(V_{\mathrm{tr}}(C^*)=V_{\mathrm{tr}}(C)\) establishes both equalities in (17) and the affine bijection, apart from the omitted reverse implication noted above.
-
-In Item 5, pairing \(e=1\) with \((\preceq_{\mathrm{c}}^{\mathrm{ex}},\preceq_{\mathrm{r}}^{\mathrm{ex}})\) over any unital associative ring \(A\) yields \(2\le V\binom{1}{1}\le 1\) in (12) and \(2\le V_{\mathrm{L}}(\varnothing,(1\ \,1))\le 1\) in (6) and (8), proving (18).
-Pairing \(e=0\) with \((\preceq_{\mathrm{c}}^{\mathrm{qu}},\preceq_{\mathrm{r}}^{\mathrm{qu}})\) over any unital complex \(*\)-algebra \(A\) gives \(V(\lambda M)=V(M)\) for \(\lambda\in\mathbb C\setminus\{0\}\) by \(X=\lambda I_n\) in (12), while in the bilateral case \(D_{\mathrm{L}}(\lambda M,M)\binom{\lambda^{-1}I_n}{I_n}=0_{p+n,n}\) has zero Gram matrix, forcing \(V_{\mathrm{L}}(\lambda M,M)=V_{\mathrm{L}}(M,\lambda M)=0\) and hence \(V_{\mathrm{L}}(\varnothing,\lambda M)=V_{\mathrm{L}}(\varnothing,M)\) and \(V_{\mathrm{R}}(\varnothing,\lambda M)=V_{\mathrm{R}}(\varnothing,M)\) via (8) at \(e=0\) and the central unitary swap \(\begin{pmatrix}0&I_n\\ I_n&0\end{pmatrix}\).
-Finally, for any real \(e_0>0\) in Example B, rescaling \(W_1(M):=W(e_0 M)\) reduces tracial valuations at \(e_0\) to \(e=1\) with normalization \(\alpha=W_1(1)\), where [C1064](../../claims/Yin_C_A1064_v1.md#comparison-on-forms-bounded-below) fixes \(W_1(s\cdot 1)=\alpha\log(1+s^2)/\log 2\) and hence \(\alpha=\log 2/\log(1+e_0^{-2})>0\); for bilateral valuations with quadratic splitting, right multiplication by \(\begin{pmatrix}e_0 I_m&0\\0&I_k\end{pmatrix}\) and its left adjoint verify the identities for \(D_{\mathrm{L}}^{(e_0)}\) and \(D_{\mathrm{R}}^{(e_0)}\).
-Unlike (14) in Item 1, both maps \(V\mapsto W(M)=\alpha V(e_0^{-1}M)\) (since \(\alpha>0\)) and \((V_{\mathrm{L}},V_{\mathrm{R}})\mapsto\bigl(V_{\mathrm{L}}(e_0^{-1}\cdot,\cdot),V_{\mathrm{R}}(e_0^{-1}\cdot,\cdot)\bigr)\) (since rescaling the fitting block by \(e_0^{-1}\) permutes the index sets \(\mathcal D_{\mathrm{L}}(A)\) and \(\mathcal D_{\mathrm{R}}(A)\)) preserve the pointwise partial orders in both directions and are genuine affine order-homeomorphisms.
-
-### Dependency verification
-
-I checked all six declared dependencies directly at their invoked interfaces and verified that their adopted independent reviews [R1018](Yin_R_A1018_v1.md#finding), [R1019](Yin_R_A1019_v1.md#finding), [R1020](Yin_R_A1020_v1.md#finding), [R1022](Yin_R_A1022_v1.md#finding) and [R1026](Yin_R_A1026_v1.md#finding) cover the unchanged fixed Claim versions used here.
-For the normalized rectangular Sylvester matrix rank definition in [JZLA20, §2.4](../literature/JZLA20/Yin_U001.md#rank-and-closures), I reused the source unit's direct inspection of arXiv:1810.12135v4, pp. 8–11; only the definition and elementary consequences of the axioms are used in C1182, with no reliance on external theorems from JZLA20.
-For bounded functional calculus, affiliated tracial algebras, logarithmic integrability and universal matrix localization underlying C1059, C1060, C1062 and C1064, the external-source boundaries recorded in those Claims and reviews remain unchanged.
+I checked the commutative leading coefficient argument and graded proof of Artin–Rees in the Stacks Project, *Commutative Algebra*, revision `ed88ff78`, [Lemma 31.1](../../literature/pdf/The26b--algebra-20261002.pdf#page=63) and [Lemma 51.2](../../literature/pdf/The26b--algebra-20261002.pdf#page=121).
+They supply comparisons only.
+The argument above checks the right module version used here.
+In Blackadar's author revision of 8 February 2017 I checked [spectral permanence](../../literature/pdf/Bla06--author-2017-02-08.pdf#page=68), [supports and inner inverses](../../literature/pdf/Bla06--author-2017-02-08.pdf#page=79), [faithful representation](../../literature/pdf/Bla06--author-2017-02-08.pdf#page=124) and [projection classes](../../literature/pdf/Bla06--author-2017-02-08.pdf#page=427).
+I accept these statements at their stated scope without a full review of their proofs.
+The rectangular matrices are corners, the gap bound on \(X^*X\) is \(g^2\), and both coefficient algebras for the class calculation are unital.
 
 ## Review relationships
 
@@ -107,11 +75,8 @@ For bounded functional calculus, affiliated tracial algebras, logarithmic integr
 
 | Review | Target | Scope |
 | --- | --- | --- |
-| [Finding](#finding) | [Statement](../../claims/Yin_C_A1182_v1.md#statement) | Definitions 1–3 and Items 1–5 inspected in full; all statements verified except the false order-preserving assertion for \(r\mapsto V\) in Item 1 (and with explicit scalar-bound quantification noted for Item 3). |
-| [Finding](#finding) | [Argument](../../claims/Yin_C_A1182_v1.md#argument) | Whole proof inspected at blob `aa1906cae0055844ced839044d3d28ffd8fc329d`; all steps verified except order preservation in Item 1, the omitted reverse differentiation step for (17) in Item 4, and the minor missing-adjoint typo in Item 3. |
-| [Finding](#finding) | [JZLA20](../literature/JZLA20/Yin_U001.md#rank-and-closures) | Definition of normalized rectangular Sylvester matrix rank on a unital ring in Section 2.4. |
-| [Finding](#finding) | [C1059](../../claims/Yin_C_A1059_v1.md#decision-reviewed-comparison) | Exact and bounded quadratic unmarked recognition, positive-form scaling and trace recovery at scale zero. |
-| [Finding](#finding) | [C1060](../../claims/Yin_C_A1060_v1.md#decision-reviewed-affine-cost) | State recovery on the cone of Hermitian squares without boundedness and bounded single-column GNS least squares. |
-| [Finding](#finding) | [C1062](../../claims/Yin_C_A1062_v1.md#decision-reviewed-scale-decomposition) | Bounded subalgebra, graph-idempotent trace derivative at positive scale, and generated affiliated tracial recognition. |
-| [Finding](#finding) | [C1064](../../claims/Yin_C_A1064_v1.md#decision-reviewed-extension) | Arbitrary-normalization positive-form scaling and unique zero-scale-continuous extension to \(A_\infty\). |
-| [Finding](#finding) | [C1068](../../claims/Yin_C_A1068_v1.md#decision-reviewed-marked-systems) | Exact block elimination, quadratic single-mark reduction, bounded recognition and fixed-bound topology, and tracial integration. |
+| [Finding](#finding) | [Statement](../../claims/Yin_C_A1182_v1.md#statement) | Both split resolutions and both class formulas for all stated \(k\) and \(h\). |
+| [Finding](#finding) | [Argument](../../claims/Yin_C_A1182_v1.md#argument) | All steps from (5) and flat coefficients through specialization, global splitting and descent. |
+| [Finding](#finding) | [C1178](../../claims/Yin_C_A1178_v1.md#closed-range-and-elementary-elimination) | Gap on the absolute value, Moore–Penrose inverse, support projections and invertible coordinate changes. |
+| [Finding](#finding) | [The26b](../literature/The26b/readme.md#yin-on-artinian-quotients) | Comparison with the graded argument of Lemma 51.2, Tag 00IN, and the limit of its commutative scope. |
+| [Finding](#finding) | [Blackadar](../../literature/pdf/Bla06--author-2017-02-08.pdf#page=68) | II.1.6.7, II.3.2.8–10, II.6.4.10 and V.1.1.4–5, 13–15 for spectral permanence, supports, representation and \(K_0\). |

@@ -1110,7 +1110,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1130](Yin_R_A1130_v1.md#finding) | Stable gap groups from the sign projection and algebraic kernel class, including the Clifford index convention | [v1](Yin_R_A1130_v1.md) |
 | [Yin_R_A1131](Yin_R_A1131_v1.md#finding) | Exterior powers, equivariant resolutions and kernel classes on compact spaces with prescribed projections | [v1](Yin_R_A1131_v1.md) |
 | [Yin_R_A1132](Yin_R_A1132_v1.md#finding) | One common exact rank, variable groups of gapped kernels, prescribed Haar restrictions and short moments | [v1](Yin_R_A1132_v1.md) |
-| [Yin_R_A1133](Yin_R_A1133_v2.md#finding) | Symmetric noncommutative spaces, bilateral valuations with central contractions, tracial valuations and parameter pairing rigidity | [v1](Yin_R_A1133_v1.md), [v2](Yin_R_A1133_v2.md) |
+| [Yin_R_A1133](Yin_R_A1133_v1.md#finding) | Split resolutions of gapped images over a torus of central parameters and descent from block matrices | [v1](Yin_R_A1133_v1.md) |
+| [Yin_R_A1134](Yin_R_A1134_v1.md#finding) | Saturated algebraic images, global dimension and stable classes of kernels on twisted tori | [v1](Yin_R_A1134_v1.md) |
+| [Yin_R_A1135](Yin_R_A1135_v1.md#finding) | Smooth flatness on adjoining a lattice direction and the formal injectivity test with central parameters | [v1](Yin_R_A1135_v1.md) |
+| [Yin_R_A1136](Yin_R_A1136_v1.md#finding) | Gapped kernel classes under complementary rank bounds and stable groups for all twists in dimensions at most five | [v1](Yin_R_A1136_v1.md) |
+| [Yin_R_A1137](Yin_R_A1137_v2.md#finding) | Symmetric noncommutative spaces, bilateral valuations with central contractions, tracial valuations and parameter pairing rigidity | [v1](Yin_R_A1137_v1.md), [v2](Yin_R_A1137_v2.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
