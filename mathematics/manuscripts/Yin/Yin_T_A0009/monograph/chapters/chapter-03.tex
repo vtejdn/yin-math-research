@@ -13,13 +13,13 @@ for all integers $p,k,n\ge 0$, all $A\in M_{p,k}(\cA)$, and all $B\in M_{k,n}(\c
 \end{definition}
 
 \begin{example}\label{ex:matrix-normed-space}
-For any matrix-normed algebra $\cA$, take $s=1$, define the preorder $\preceq_{\mathrm{c}}$ on $\bigsqcup_{p\ge 0} M_{p,n}(\cA)$ ($n\ge 0$) by setting, for $A\in M_{p,n}(\cA)$ and $B\in M_{q,n}(\cA)$,
-\begin{equation}\label{eq:normed-column-preorder}
- A\preceq_{\mathrm{c}} B \iff \|(A\oplus I_r)X\|\le\|(B\oplus I_r)X\| \quad\text{for all } r,k\ge 0 \text{ and } X\in M_{n+r,k}(\cA),
-\end{equation}
-and define the preorder $\preceq_{\mathrm{r}}$ on $\bigsqcup_{n\ge 0} M_{p,n}(\cA)$ ($p\ge 0$) by setting, for $A\in M_{p,n}(\cA)$ and $B\in M_{p,m}(\cA)$,
+For any matrix-normed algebra $\cA$, take $s=1$, define the row preorder $\preceq_{\mathrm{r}}$ on $\bigsqcup_{n\ge 0} M_{p,n}(\cA)$ ($p\ge 0$) by setting, for $A\in M_{p,n}(\cA)$ and $B\in M_{p,m}(\cA)$,
 \begin{equation}\label{eq:normed-row-preorder}
- A\preceq_{\mathrm{r}} B \iff \|Y(A\oplus I_r)\|\le\|Y(B\oplus I_r)\| \quad\text{for all } r,k\ge 0 \text{ and } Y\in M_{k,p+r}(\cA).
+ A\preceq_{\mathrm{r}} B \iff \|Y(A\oplus I_r)\|\le\|Y(B\oplus I_r)\| \quad\text{for all } r,k\ge 0 \text{ and } Y\in M_{k,p+r}(\cA),
+\end{equation}
+and define the column preorder $\preceq_{\mathrm{c}}$ on $\bigsqcup_{p\ge 0} M_{p,n}(\cA)$ ($n\ge 0$) by setting, for $A\in M_{p,n}(\cA)$ and $B\in M_{q,n}(\cA)$,
+\begin{equation}\label{eq:normed-column-preorder}
+ A\preceq_{\mathrm{c}} B \iff \|(A\oplus I_r)X\|\le\|(B\oplus I_r)X\| \quad\text{for all } r,k\ge 0 \text{ and } X\in M_{n+r,k}(\cA).
 \end{equation}
 \end{example}
 
@@ -42,12 +42,12 @@ For every non-empty compact Hausdorff topological space $X$, the algebra $C(X)$ 
 Let $\cA$ be a unital $C^*$-algebra.
 For every integer $n\ge 1$, the unital complex $*$-algebra $M_{n,n}(\cA)$ admits a unique norm $\|\cdot\|$ making $M_{n,n}(\cA)$ a unital $C^*$-algebra, coinciding at $n=1$ with the given norm on $\cA$.
 Defining $\|A\|:=\|A^*A\|^{1/2}$ for $A\in M_{p,n}(\cA)$ when $p,n\ge 1$ and $\|A\|:=0$ when $p=0$ or $n=0$ equips $\cA$ with the structure of a matrix-normed algebra in the sense of Definition~\ref{def:matrix-normed-algebra}.
-With respect to these canonical matrix $C^*$-norms, the unit-scale noncommutative space $(\cA,1,\preceq_{\mathrm{c}},\preceq_{\mathrm{r}})$ of Example~\ref{ex:matrix-normed-space} coincides with the unit-scale noncommutative space of Example~\ref{ex:quadratic-space}.
+With respect to these canonical matrix $C^*$-norms, the unit-scale noncommutative space $(\cA,1,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})$ of Example~\ref{ex:matrix-normed-space} coincides with the unit-scale noncommutative space of Example~\ref{ex:quadratic-space}.
 \end{proposition}
 
-For a unital $C^*$-algebra $\cA$, we denote by $(\cA,1,\preceq_{\mathrm{c}},\preceq_{\mathrm{r}})$ the common unit-scale noncommutative space of Proposition~\ref{prop:cstar-matrix-normed-space} and set
+For a unital $C^*$-algebra $\cA$, we denote by $(\cA,1,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})$ the common unit-scale noncommutative space of Proposition~\ref{prop:cstar-matrix-normed-space} and set
 \[
- \Spec(\cA):=\Spec(\cA,1,\preceq_{\mathrm{c}},\preceq_{\mathrm{r}}).
+ \Spec(\cA):=\Spec(\cA,1,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}}).
 \]
 
 \begin{theorem}[Noncommutative Gelfand theorem]\label{thm:noncommutative-gelfand}
