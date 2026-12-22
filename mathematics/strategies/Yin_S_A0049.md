@@ -59,7 +59,9 @@ The variational tests below remain available when the determinant inequality fai
    [C1222](../claims/Yin_C_A1222_v1.md#decision-reviewed-prescribed-depths) gives a negative answer to the bounded-row and bounded-column question even on \(V_*\) with a fixed pair of labels, bounded invertibility and monomial commuting determinant.
    Its step function example gives one depth at which the rescaled negative logarithms concentrate in integral.
    A fixed-size torsion-free construction must retain enough of the small singular subspace when the auxiliary coordinates are removed.
-   Test whether that loss can be retained using a bounded number of group labels and a growing word radius.
+   With a bounded number of occupied entry and label pairs, [C1271](../claims/Yin_C_A1271_v1.md#decision-reviewed-coefficient-heights) limits the loss to a computable multiple of the logarithm of the coefficient norm plus two on groups with a locally indicable subgroup of bounded index.
+   In a family of integral ranks a faster loss at bounded support forces the same failure on injective matrices on finitely generated subgroups with finite abelianization.
+   Test whether these subgroups permit an unbounded denominator at bounded support, including when the coefficients on only one side are bounded.
 2. **Dimension costs in free products.**
    A universal linear bound without any assumption at the vertices is impossible, since each factor embeds with its regular spectral measures preserved.
    For [C691](../claims/Yin_C_A0691_v1.md#statement) test estimates retaining the actual negative logarithms at the vertices.

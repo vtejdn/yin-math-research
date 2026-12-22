@@ -86,6 +86,15 @@ The Task remains active.
    In the class of all finitely generated discrete groups allowing torsion (unconditionally, using the order-two averaging projection), individual determinant-class finiteness (1) already forces absence of marked-space nullity jumps and uniform template lower bounds \(\inf_Q\mathcal P_Q(Y(Q))>-\infty\) for fixed word templates; contrapositively, any marked-space nullity jump anywhere in the unrestricted class automatically produces an injective positive integral Gram matrix \(T(J)\) of determinant zero (\(\mathcal P_J(T(J))=-\infty\), [C461](../claims/Yin_C_A0461_v1.md#any-jump-and-an-injective-matrix-of-determinant-zero) eq. (1)).
    In the torsion-free class, individual determinant-class finiteness (1) on groups of word-problem degree \(0'\) combined with the finitely presented torsion-free strong Atiyah conjecture \(\mathsf A_{\mathrm{fp}}\) ([Yin_T_A0004](Yin_T_A0004_v1.md#contract)) already suffices to establish the full torsion-free strong Atiyah conjecture \(\mathsf A\) ([Yin_T_A0001](Yin_T_A0001_v1.md#contract)) without requiring the refuted \(\mathcal P_G(B)\ge 0\) inequality ([C448](../claims/Yin_C_A0448_v1.md#statement)).
 
+## Changing the integer coefficients at fixed support
+
+Fix the matrix shape and an upper bound on the number of nonzero entry and group label pairs.
+[C1271](../claims/Yin_C_A1271_v1.md#decision-reviewed-coefficient-heights) gives a computable logarithmic lower bound in the coefficient norm on all groups with a locally indicable subgroup of prescribed bounded index.
+It controls complex specializations by finitely many polynomial values and bounds the average loss over the embeddings of a number field in terms of height.
+For a family of groups with integral rational ranks, a faster loss with a bounded number of occupied positions passes to injective square matrices on nontrivial finitely generated subgroups with finite abelianization.
+The proof gives no estimate uniform in the number of positions.
+See [R1222](../audits/reviews/Yin_R_A1222_v1.md#finding).
+
 ## The signed Brownian integral
 
 [C885](../claims/Yin_C_A0885_v1.md#decision-reviewed-positive-time) bounds the signed integral after any fixed positive time uniformly in the initial marks and regularization for a fixed pencil.
