@@ -74,7 +74,7 @@ A \emph{state} on $\cA$ is a complex-linear functional $\varphi\colon\cA\rightar
 The \emph{state space} of $\cA$ is the set $S(\cA)$ of all states on $\cA$, equipped with the coarsest topology making the evaluation map $\varphi\mapsto\varphi(a)$ continuous for every $a\in\cA$.
 \end{definition}
 
-\begin{proposition}\label{prop:cstar-spectrum-state-space}
+\begin{theorem}[Spectrum and state space]\label{thm:cstar-spectrum-state-space}
 Let $\cA$ be a unital $C^*$-algebra.
 Then $\Spec(\cA)$ is a non-empty compact Hausdorff topological space and a convex subset of $\R^{\mathcal{D}_{\mathrm{r}}(\cA)\sqcup\mathcal{D}_{\mathrm{c}}(\cA)}$.
 Moreover, for each $V=(V_{\mathrm{r}},V_{\mathrm{c}})\in\Spec(\cA)$, the formula
@@ -85,22 +85,30 @@ Moreover, for each $V=(V_{\mathrm{r}},V_{\mathrm{c}})\in\Spec(\cA)$, the formula
  \end{aligned}
 \end{equation}
 for $a\in\cA$, where $\varnothing\in M_{0,1}(\cA)$, defines a state $\varphi_V\in S(\cA)$ satisfying $V_{\mathrm{r}}(\varnothing,a)=\varphi_V(aa^*)$ and $V_{\mathrm{c}}(\varnothing,a)=\varphi_V(a^*a)$ for all $a\in\cA$ (with $\varnothing\in M_{1,0}(\cA)$ in $V_{\mathrm{c}}(\varnothing,a)$), and the map $V\mapsto\varphi_V$ is an affine homeomorphism from $\Spec(\cA)$ onto $S(\cA)$.
-\end{proposition}
+\end{theorem}
 
-\begin{theorem}[Noncommutative Gelfand theorem]\label{thm:noncommutative-gelfand}
+\begin{theorem}[Kadison's function representation theorem, {\cite{Kad51}}]\label{thm:kadison-representation}
+Let $\cA$ be a unital $C^*$-algebra, and for each $a\in\cA$ define $\widetilde{a}\colon S(\cA)\rightarrow\C$ by $\widetilde{a}(\varphi):=\varphi(a)$ ($\varphi\in S(\cA)$).
+Then the map $a\mapsto\widetilde{a}$ restricts to an isometric real-linear bijection from $\cA_{\mathrm{sa}}$ onto $\Aff_{\R}(S(\cA))$ sending $1$ to $1$ and mapping $\cA_+$ onto $\{f\in\Aff_{\R}(S(\cA))\mid f(\varphi)\ge 0 \text{ for all } \varphi\in S(\cA)\}$.
+Consequently, $a\mapsto\widetilde{a}$ is an involution-preserving complex-linear bijection from $\cA$ onto $\Aff(S(\cA))$ sending $1$ to $1$.
+\end{theorem}
+
+Combining Theorems~\ref{thm:cstar-spectrum-state-space} and \ref{thm:kadison-representation} yields the affine function representation of $\cA$ on $\Spec(\cA)$, together with its commutative specialization on the extreme boundary $\partial_{\mathrm{e}}\Spec(\cA)$.
+
+\begin{corollary}[Affine function representation]\label{cor:affine-representation}
 Let $\cA$ be a unital $C^*$-algebra, and for each $a\in\cA$ define $\Gamma(a)\colon\Spec(\cA)\rightarrow\C$ by
-\begin{equation}\label{eq:nc-gelfand-transform}
+\begin{equation}\label{eq:affine-transform}
  \Gamma(a)(V):=\varphi_V(a)
  \qquad\bigl(V\in\Spec(\cA)\bigr),
 \end{equation}
-where $\varphi_V\in S(\cA)$ is the state of Proposition~\ref{prop:cstar-spectrum-state-space}.
+where $\varphi_V\in S(\cA)$ is the state of Theorem~\ref{thm:cstar-spectrum-state-space}.
 Then the following assertions hold:
 \begin{enumerate}
 \item $\Gamma$ maps $\cA$ into $\Aff(\Spec(\cA))$ and is a complex-linear bijection $\Gamma\colon\cA\rightarrow\Aff(\Spec(\cA))$ satisfying $\Gamma(1)=1$ and $\Gamma(a^*)=\Gamma(a)^*$ for all $a\in\cA$;
 \item for every $a\in\cA$, one has $a\in\cA_{\mathrm{sa}}$ if and only if $\Gamma(a)\in\Aff_{\R}(\Spec(\cA))$, and the restriction $\Gamma|_{\cA_{\mathrm{sa}}}\colon\cA_{\mathrm{sa}}\rightarrow\Aff_{\R}(\Spec(\cA))$ is an isometric real-linear bijection;
 \item for every $a\in\cA$, one has $a\in\cA_+$ if and only if $\Gamma(a)(V)\ge 0$ for all $V\in\Spec(\cA)$;
 \item for every $a\in\cA$,
-\begin{equation}\label{eq:nc-gelfand-norm}
+\begin{equation}\label{eq:affine-norm}
  \|a\|=\sup_{V\in\Spec(\cA)} V_{\mathrm{r}}(\varnothing,a)^{1/2}=\sup_{V\in\Spec(\cA)} V_{\mathrm{c}}(\varnothing,a)^{1/2}=\bigl\|\Gamma(a^*a)\bigr\|_\infty^{1/2};
 \end{equation}
 \item $\cA$ is commutative if and only if $V_{\mathrm{r}}(\varnothing,a)=V_{\mathrm{c}}(\varnothing,a)$ for all $V\in\Spec(\cA)$ and $a\in\cA$, in which case $\partial_{\mathrm{e}}\Spec(\cA)$ is a non-empty compact Hausdorff subspace of $\Spec(\cA)$ and the map
@@ -111,9 +119,9 @@ Then the following assertions hold:
 \]
 is an isometric $*$-isomorphism onto the commutative unital $C^*$-algebra $C\bigl(\partial_{\mathrm{e}}\Spec(\cA)\bigr)$.
 \end{enumerate}
-\end{theorem}
+\end{corollary}
 
-We next record three companion representations of a unital $C^*$-algebra at matrix levels, as operator fields over $\Spec(\cA)$, and on a Hilbert space.
+Lifting the scalar affine representation to matrix levels yields a completely isometric representation of $\cA$ on its matrix state space.
 
 \begin{definition}\label{def:matrix-state-space}
 Let $\cA$ and $\cB$ be unital $C^*$-algebras.
@@ -127,7 +135,7 @@ Let $\cA$ be a unital $C^*$-algebra equipped with its canonical matrix $C^*$-nor
 Then the following assertions hold:
 \begin{enumerate}
 \item for every integer $k\ge 1$, a unital complex-linear map $\Phi\colon\cA\rightarrow M_{k,k}(\C)$ belongs to $S_k(\cA)$ if and only if $\Phi$ is completely contractive with respect to the canonical matrix $C^*$-norms on $\cA$ and $M_{k,k}(\C)$;
-\item for every integer $k\ge 1$, $S_k(\cA)$ is a non-empty compact Hausdorff topological space and a convex subset of the complex vector space of linear maps $\cA\rightarrow M_{k,k}(\C)$, and at $k=1$ one has $S_1(\cA)=S(\cA)$ (hence $S_1(\cA)$ is affinely homeomorphic to $\Spec(\cA)$ by Proposition~\ref{prop:cstar-spectrum-state-space});
+\item for every integer $k\ge 1$, $S_k(\cA)$ is a non-empty compact Hausdorff topological space and a convex subset of the complex vector space of linear maps $\cA\rightarrow M_{k,k}(\C)$, and at $k=1$ one has $S_1(\cA)=S(\cA)$ (hence $S_1(\cA)$ is affinely homeomorphic to $\Spec(\cA)$ by Theorem~\ref{thm:cstar-spectrum-state-space});
 \item $\mathbf{S}(\cA)$ is closed under \emph{matrix convex combinations}, meaning that for all integers $r,m,k_1,\dots,k_r\ge 1$, all $\Phi_j\in S_{k_j}(\cA)$, and all $W_j\in M_{k_j,m}(\C)$ with $\sum_{j=1}^r W_j^*W_j=I_m$, the map $a\mapsto\sum_{j=1}^r W_j^*\Phi_j(a)W_j$ belongs to $S_m(\cA)$.
 \end{enumerate}
 \end{proposition}
@@ -158,15 +166,17 @@ is finite, where $M_{p,n}(M_{k,k}(\C))$ is identified with $M_{pk,nk}(\C)$ under
 \end{enumerate}
 \end{proposition}
 
-\begin{theorem}[Matrix-affine representation]\label{thm:matrix-affine-gelfand}
+\begin{corollary}[Matrix-affine representation]\label{cor:matrix-affine-representation}
 Let $\cA$ be a unital $C^*$-algebra equipped with its canonical matrix $C^*$-norms.
 For each $a\in\cA$, define $\widehat{a}=(\widehat{a}_k)_{k\ge 1}\in\Aff_{\mathrm{mat}}(\mathbf{S}(\cA))$ by $\widehat{a}_k(\Phi):=\Phi(a)$ ($k\ge 1$, $\Phi\in S_k(\cA)$).
 Then the map $a\mapsto\widehat{a}$ is a completely isometric, involution-preserving complex-linear bijection from $\cA$ onto $\Aff_{\mathrm{mat}}(\mathbf{S}(\cA))$ sending $1$ to $(I_k)_{k\ge 1}$.
-\end{theorem}
+\end{corollary}
+
+While the affine and matrix-affine representations preserve only the linear, order, involution, and matrix-norm structures, realizing $\cA$ as a $C^*$-algebra of operator fields over $\Spec(\cA)$ yields a multiplicative isometric $*$-isomorphism.
 
 \begin{definition}\label{def:operator-field-space}
 Let $\cA$ be a unital $C^*$-algebra.
-For each $V\in\Spec(\cA)$, let $(\cH_V,\pi_V,\Omega_V)$ be the Gelfand--Naimark--Segal cyclic Hilbert-space representation of $\cA$ associated with the state $\varphi_V\in S(\cA)$ of Proposition~\ref{prop:cstar-spectrum-state-space}, so that $\pi_V\colon\cA\rightarrow\cB(\cH_V)$ is a unital $*$-homomorphism, $\Omega_V\in\cH_V$ is a unit vector with $\overline{\pi_V(\cA)\Omega_V}=\cH_V$, and $\langle\pi_V(a)\Omega_V,\Omega_V\rangle=\varphi_V(a)$ for all $a\in\cA$.
+For each $V\in\Spec(\cA)$, let $(\cH_V,\pi_V,\Omega_V)$ be the Gelfand--Naimark--Segal cyclic Hilbert-space representation of $\cA$ associated with the state $\varphi_V\in S(\cA)$ of Theorem~\ref{thm:cstar-spectrum-state-space}, so that $\pi_V\colon\cA\rightarrow\cB(\cH_V)$ is a unital $*$-homomorphism, $\Omega_V\in\cH_V$ is a unit vector with $\overline{\pi_V(\cA)\Omega_V}=\cH_V$, and $\langle\pi_V(a)\Omega_V,\Omega_V\rangle=\varphi_V(a)$ for all $a\in\cA$.
 We denote by $\mathcal{F}(\Spec(\cA))$ the set of all operator families $T=(T_V)_{V\in\Spec(\cA)}\in\prod_{V\in\Spec(\cA)}\cB(\cH_V)$ satisfying the following conditions:
 \begin{enumerate}
 \item $\sup_{V\in\Spec(\cA)}\|T_V\|_{\cB(\cH_V)}<\infty$;
@@ -176,7 +186,7 @@ We denote by $\mathcal{F}(\Spec(\cA))$ the set of all operator families $T=(T_V)
 and for $T\in\mathcal{F}(\Spec(\cA))$ we set $\|T\|:=\sup_{V\in\Spec(\cA)}\|T_V\|_{\cB(\cH_V)}$.
 \end{definition}
 
-\begin{theorem}[Operator-field representation]\label{thm:operator-field-gelfand}
+\begin{theorem}[Noncommutative Gelfand theorem]\label{thm:noncommutative-gelfand}
 Let $\cA$ be a unital $C^*$-algebra.
 Then $\mathcal{F}(\Spec(\cA))$ is a unital $C^*$-algebra under pointwise addition, scalar multiplication, operator composition, operator adjoint, and the norm $\|\cdot\|$ of Definition~\ref{def:operator-field-space}, and the map
 \[
