@@ -19,7 +19,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Give [S100](Yin_S_A0100.md#route) first priority for intrinsic recognition. Use the other branches as tests when a new comparison can address their specific unresolved steps. |
+| priority | With [A0009 v2](../tasks/Yin_T_A0009_v2.md#decision-reviewed-intrinsic-spectrum) completed via [S100](Yin_S_A0100.md#route) and space-to-ring spectral duality for [A0009 v3](../tasks/Yin_T_A0009_v3.md#contract) organized in independent root [S104](Yin_S_A0104.md#route), focus this tree on the `A0001`–`A0005` group-ring touchstone subroutes ([S99](Yin_S_A0099.md#route), [S69](Yin_S_A0069.md#route), and [S64](Yin_S_A0064.md#route)) once the active execution pause in `profiles/Yin/execution.md` is lifted. |
 
 ## Feedback and lineage
 

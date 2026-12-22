@@ -190,4 +190,5 @@ Specify which spectral and summability data must be retained for that distinctio
 These tests leave the [reviewed A0009 v2 decision](../tasks/Yin_T_A0009_v2.md#decision-reviewed-intrinsic-spectrum) unchanged.
 The results distinguish what the comparisons force, what the marks record and when restriction to finite corners loses information.
 For an ungraded spectral triple, a concrete open test is to encode enough data in a single valuation to distinguish \(D\) from \(D+cI\) for real \(c\ne0\), since their commutators agree.
+Space-to-ring isomorphic section reconstruction, minimal auxiliary spectral structures, and the remaining differential and spectral-triple duality questions continue under [A0009 v3](../tasks/Yin_T_A0009_v3.md#contract) in root strategy [S104](Yin_S_A0104.md#route) and its modular regime subroutes [S105](Yin_S_A0105.md#route)–[S108](Yin_S_A0108.md#route).
 The [execution record](../../profiles/Yin/execution.md#current-active-stops) governs the pause requested by Yin after this round.
