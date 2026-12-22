@@ -76,6 +76,14 @@ The variational tests below remain available when the determinant inequality fai
    [C1289](../claims/Yin_C_A1289_v1.md#decision-reviewed-index-cost) induces the metric to a finite-index subgroup and pays at most half the logarithm of each index per traversal.
    For an arbitrary cyclic subgroup in a torsion-free vertex, the case still to test is that of unbounded sizes of finite conjugacy orbits.
    Determine whether an estimate independent of the indices can be proved, or whether the dependence on them can lower the determinant without bound for a single fixed word matrix.
+   With [C1292](../claims/Yin_C_A1292_v1.md#decision-reviewed-change-of-inputs) one can compare a free sum over any base to a matrix with a change of inputs commuting with the base.
+   A finite list of free letters suffices to make the nullities agree under the commutant and rank assumptions.
+   [C1293](../claims/Yin_C_A1293_v1.md#decision-reviewed-centralizer-edges) uses this for nonabelian edge groups identified by centralizers.
+   [C1294](../claims/Yin_C_A1294_v1.md#decision-reviewed-graph-products) transfers division and determinant class from direct products to graph products, with a uniform test for bounded numbers of vertex letters.
+   Test whether the number of copies of a vertex group can be bounded independently of the matrix when automorphisms have finite orbits off the identity.
+   For an arbitrary amalgam the remaining difficulty is to make the two embeddings compatible inside a group where selected logarithms are already controlled.
+   [C1295](../claims/Yin_C_A1295_v1.md#decision-reviewed-compatible-heights) gives the coefficient-independent cost for compatible groups satisfying the sign and its orbit conditions.
+   [C1296](../claims/Yin_C_A1296_v1.md#decision-reviewed-mixed-logarithms) gives the iteration with a fixed factor and a single two-generator test of individual finiteness under the mixed division assumption.
 3. **Gaussian-covariance test families on a single injective Gram matrix ([C461](../claims/Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities)).**
    Test explicit sequences of bounded positive covariances $C_m\in M_k(\mathcal N(G))_+^\times$ normalized by $\operatorname{Tr}_G(AC_m)=k$ on candidate $\mathcal S_{\mathrm{fa}}(G)$ injective Gram matrices, incorporating the `C907` short-time calibrations from paused predecessor [Yin_S_A0035](Yin_S_A0035.md#route) and the integral-frame infimum ([C1203](../claims/Yin_C_A1203_v1.md#decision-reviewed-integral-frames)) in [Yin_S_A0025](Yin_S_A0025.md#route).
 

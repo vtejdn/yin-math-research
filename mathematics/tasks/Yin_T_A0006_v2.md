@@ -222,6 +222,36 @@ They leave open the sign on mixed matrices and a uniform bound when the number o
 Replace the cost \(\log 2\) of each traversal by \(\log 2+\tfrac12\log(q_0q_1)\), with the same coefficient rank.
 By [R1240](../audits/reviews/Yin_R_A1240_v1.md#finding), for a finitely generated abelian edge in a torsion-free vertex it suffices to bound just the finite orbit sizes for conjugation by the edge image.
 
+## Nonabelian edges and graph products
+
+The [free sum comparison of C1292](../claims/Yin_C_A1292_v1.md#decision-reviewed-change-of-inputs) permits separate embeddings of the two algebras in a common one that agree on the base.
+It compares the logarithm with that of a stack in the second realization after a single change of inputs commuting with the base.
+At integral ranks, with the indicated commutant test, at most \(n(n+1)/2\) terms with free group coefficients suffice to preserve the nullity on \(n\) inputs.
+[R1243](../audits/reviews/Yin_R_A1243_v1.md#finding) checks the selection and comparison.
+
+Call integral ranks on all matrices over the given coefficient field the division property.
+[C1293](../claims/Yin_C_A1293_v1.md#decision-reviewed-centralizer-edges) transfers the division property and determinant class from a group with compatible embeddings of the vertices, when the edge images are detected by the stated commutation test.
+The edge groups need not be abelian.
+With the finite orbit condition there are uniform loss estimates using bounded lists of additional group elements at fixed traversal lengths, as checked in [R1244](../audits/reviews/Yin_R_A1244_v1.md#finding).
+
+For a graph product on a finite graph, [C1294](../claims/Yin_C_A1294_v1.md#decision-reviewed-graph-products) shows that the two properties on the direct product suffice when every nonidentity element of each vertex group has infinite automorphism orbit.
+This includes ICC vertex groups.
+For arbitrary groups one can assume the two properties on all finite direct products with repetitions.
+In the rational and complex cases uniform lower bounds at fixed size and bounded coefficient sum transfer to bounded numbers of vertex letters.
+The [review](../audits/reviews/Yin_R_A1245_v1.md#finding) checks in particular where repeated copies are needed.
+
+If the compatible embeddings are into one group satisfying the determinant sign, [C1295](../claims/Yin_C_A1295_v1.md#decision-reviewed-compatible-heights) instead gives the cost \(\log 2\) per traversal and coefficient rank under its orbit and permutation condition.
+This includes the centralizer test in C1293.
+No rank lattice is needed there.
+For example it applies to \(Y\times(*_i J_i)\) when \(Y\) times each finite direct product of the \(J_i\) with repetitions satisfies the sign.
+[R1246](../audits/reviews/Yin_R_A1246_v1.md#finding) checks why only the minimizing projection has to pass between the two realizations.
+
+[C1296](../claims/Yin_C_A1296_v1.md#decision-reviewed-mixed-logarithms) allows iteration of the determinant class and division transfers while keeping one additional direct factor fixed.
+For countably many countable input groups, one two-generated overgroup of their repeated restricted product has both properties exactly when all their mixed finite products with repetitions have both.
+This remains true after multiplying every test by the same arbitrary group.
+The overgroup can be finitely presented if the original restricted product has a countably generated recursive presentation.
+[R1247](../audits/reviews/Yin_R_A1247_v1.md#finding) covers the construction and the individual, simultaneous comparison.
+
 ## Current decision
 
 [Selected decision](#decision-reopened-lower-bounds)

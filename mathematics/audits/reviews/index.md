@@ -1220,6 +1220,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1240](Yin_R_A1240_v1.md#finding) | Cost of restricting scalars at the two ends of an abelian edge | [v1](Yin_R_A1240_v1.md) |
 | [Yin_R_A1241](Yin_R_A1241_v1.md#finding) | Independent diagonal relations for pairs of coordinates and the integer line | [v1](Yin_R_A1241_v1.md) |
 | [Yin_R_A1242](Yin_R_A1242_v1.md#finding) | A radical that cannot be finitely generated at a wreath product | [v1](Yin_R_A1242_v1.md) |
+| [Yin_R_A1243](Yin_R_A1243_v1.md#finding) | Free sums compared by a single change of inputs and equal kernel dimensions | [v1](Yin_R_A1243_v1.md) |
+| [Yin_R_A1244](Yin_R_A1244_v1.md#finding) | Division and determinant class along edge groups given by centralizers | [v1](Yin_R_A1244_v1.md) |
+| [Yin_R_A1245](Yin_R_A1245_v1.md#finding) | Graph products and their uniform comparisons with direct products | [v1](Yin_R_A1245_v1.md) |
+| [Yin_R_A1246](Yin_R_A1246_v1.md#finding) | Traversal cost without rank assumptions under compatible embeddings | [v1](Yin_R_A1246_v1.md) |
+| [Yin_R_A1247](Yin_R_A1247_v1.md#finding) | Determinant class with one fixed factor and one two-generator overgroup | [v1](Yin_R_A1247_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
