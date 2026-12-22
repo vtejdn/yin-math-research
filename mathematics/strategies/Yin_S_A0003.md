@@ -71,6 +71,12 @@ If a least positive order exists on the square, the first self-Tor of the divisi
 [C1291](../claims/Yin_C_A1291_v1.md#decision-reviewed-wreath-radical) tests all these relations at the wreath product of the limit with the integers.
 Its localization radical cannot be finitely generated as a two-sided ideal.
 Periodic assignments on the base would turn a finite generating list into a least order, at which the two positions can be chosen farther apart than the supports of the proposed generators.
+[C1301](../claims/Yin_C_A1301_v1.md#decision-reviewed-all-diagonals) now gives \(2^n-1\) independent classes on \(n\) copies, one for each nonempty subset.
+A diagonal on all selected blocks cannot be generated at its order by classes each missing some selected block, even with arbitrary two-sided coefficients and further positions.
+On a direct sum of countably many copies no fixed number of positions suffices, even allowing all permutations.
+The [simultaneous comparison of C1299](../claims/Yin_C_A1299_v1.md#decision-reviewed-simultaneous-inclusions) places all the assignments in one tracial algebra while retaining the whole ultraproduct on unchanged positions.
+The alternating difference of the proposed expansion would vanish.
+[C1300](../claims/Yin_C_A1300_v1.md#decision-reviewed-subset-differences) excludes this for a common nonzero singular law using only its finite positive logarithmic moment.
 
 [C1208](../claims/Yin_C_A1208_v1.md#decision-reviewed-lamp-approximation) establishes rank stabilization and uniform logarithmic integrability for arbitrary fixed complex matrices when a line of free abelian lamps is made periodic while retaining the infinite cyclic shift.
 The essential comparison is the [closing estimate for matrix products with overlapping inputs](../claims/Yin_C_A1207_v1.md#decision-reviewed-cyclic-products).
@@ -99,6 +105,8 @@ For coamenable subgroups without commensuration, the shortening argument in (7) 
 In seeking a proof by derivations, establish descent to the conormal module and the factor set equation separately, or construct the lifts required in the Kazhdan case of C1239.
 For the diagonal test, determine whether the tensor product localization of C1280 has nonzero radical or admits expansions of all diagonal relations with no finite list closed under the expansions.
 In the latter case the issue is the possible infinite descent of positive orders.
+For the higher diagonals, decide whether the logarithmic moment of a leading coefficient can be eliminated by conditioning its large singular projections on the group diagonal.
+Test whether the obstruction even under all permutations yields a finitely presented example with the same failure of finite generation when the limit is finitely presented.
 Test first whether projection to the two factors can control cancellations of terms of smaller order in the expansion of a given relation.
 For the wreath product obstruction test whether finite generation follows from the localization on the original group or its finite powers, possibly after taking the quotient by the intersection of the kernels of the periodic tests.
 A proof only for the conormal module must also handle the possibility of no least positive order.

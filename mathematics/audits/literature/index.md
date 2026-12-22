@@ -721,3 +721,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Seg47 source notes](Seg47/readme.md) | Crossref-verified metadata for Segal (1947) and record of AMS/Project Euclid automated-access gates. |
 | [Fry14 unaudited discovery overview](Fry14/readme.md#unaudited-discovery-overview) | Fixed division rings, the finite automorphism bound on p. 11 of arXiv v1 and the thesis contents. |
 | [Sha24 unaudited discovery overview](Sha24/readme.md#unaudited-discovery-overview) | Conjugating mixed commutators and Itô's theorem on the product of two abelian subgroups. |
+| [GY19 unaudited discovery overview](GY19/readme.md#unaudited-discovery-overview) | Appendix A of arXiv v1 on amalgamated free products with faithful normal expectations, with no separability hypothesis. |

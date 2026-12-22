@@ -160,6 +160,12 @@ A class at a fixed positive order gives at least \(\binom n2\) independent class
 On \(G^{(\mathbb Z)}\), where \(G\) is the marked limit, no fixed interval length suffices to generate the relations at that order.
 The [review](../audits/reviews/Yin_R_A1241_v1.md#finding) checks the persistence of the two-position obstruction in the presence of the other coordinates.
 
+In fact [C1301](../claims/Yin_C_A1301_v1.md#decision-reviewed-all-diagonals) gives \(2^n-1\) independent classes, one for every nonempty subset.
+Even with arbitrary outside multipliers, each full diagonal needs relations involving all the selected positions at once if only that order and higher ones are used.
+Thus no bound on the number of positions suffices on the direct sum, even allowing arbitrary permutations.
+The proof uses [simultaneous embeddings of tracial ultraproducts](../claims/Yin_C_A1299_v1.md#decision-reviewed-simultaneous-inclusions) and a [bound for functions of bounded degree on subsets](../claims/Yin_C_A1300_v1.md#decision-reviewed-subset-differences).
+See [R1250](../audits/reviews/Yin_R_A1250_v1.md#finding), [R1251](../audits/reviews/Yin_R_A1251_v1.md#finding) and [R1252](../audits/reviews/Yin_R_A1252_v1.md#finding).
+
 As a result, under the same integrated distance assumption and failure of the uniform bounds, [C1291](../claims/Yin_C_A1291_v1.md#decision-reviewed-wreath-radical) forces a failure of finite generation on a single finitely generated torsion-free group \(W=G\wr\mathbb Z\).
 The universal localization of \(\mathbb QW\) at matrices invertible over the actual rational division closure \(D_W\) has a radical that is not finitely generated as a two-sided ideal.
 No least order is needed.
