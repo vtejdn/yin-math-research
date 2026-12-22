@@ -12,7 +12,7 @@ A \emph{matrix-normed algebra} is a unital complex algebra $\cA$ equipped with a
 for all integers $p,n,m\ge 0$, all $A\in M_{p,n}(\cA)$, and all $B\in M_{n,m}(\cA)$ (compare the operator-algebra matrix-norm axioms in \cite{ER00,Pau02,BLM04}).
 \end{definition}
 
-\section{$C^*$-Algebras and the Noncommutative Gelfand Theorem}
+\section{$C^*$-Algebras and state spaces}
 \label{sec:cstar-gelfand}
 
 \begin{lemma}\label{lem:cstar-matrix-normed-algebra}
@@ -58,7 +58,9 @@ for all such $A,B\in\Mat(\cA)$.
 
 For a unital $C^*$-algebra $\cA$, we denote by $(\cA,1,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})$ the unit-scale noncommutative space of Example~\ref{ex:quadratic-space} (characterized by Proposition~\ref{prop:cstar-matrix-normed-space}) and set
 \[
- \Spec(\cA):=\Spec(\cA,1,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}}).
+ \Spec(\cA):=\Spec(\cA,1,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}}),
+ \qquad
+ \Spec_{\mathrm{tr}}(\cA):=\Spec_{\mathrm{tr}}(\cA,1,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}}).
 \]
 
 \begin{proposition}\label{prop:cstar-commutativity}
@@ -77,4 +79,26 @@ Moreover, for each $V=(V_{\mathrm{r}},V_{\mathrm{c}})\in\Spec(\cA)$, the formula
  \end{aligned}
 \end{equation}
 for $a\in\cA$, where $\varnothing\in M_{0,1}(\cA)$, defines a state $\varphi_V\in S(\cA)$ satisfying $V_{\mathrm{r}}(\varnothing,a)=\varphi_V(aa^*)$ and $V_{\mathrm{c}}(\varnothing,a)=\varphi_V(a^*a)$ for all $a\in\cA$ (with $\varnothing\in M_{1,0}(\cA)$ in $V_{\mathrm{c}}(\varnothing,a)$), and the map $V\mapsto\varphi_V$ is an affine homeomorphism from $\Spec(\cA)$ onto $S(\cA)$.
+\end{theorem}
+
+\begin{theorem}[Tracial spectrum and tracial state space]\label{thm:cstar-tracial-spectrum}
+Let $\cA$ be a unital $C^*$-algebra.
+Then the following assertions hold:
+\begin{enumerate}
+\item for every $V=(V_{\mathrm{r}},V_{\mathrm{c}})\in\Spec(\cA)$, the associated state $\varphi_V\in S(\cA)$ of Theorem~\ref{thm:cstar-spectrum-state-space} belongs to $T(\cA)$ if and only if $V_{\mathrm{r}}(\varnothing,a)=V_{\mathrm{c}}(\varnothing,a)$ for all $a\in\cA$;
+\item $\Spec_{\mathrm{tr}}(\cA)$ is a compact Hausdorff topological space and a convex subset of $\R^{\Mat(\cA)}$ on which the pointwise partial order is discrete ($V_1\le V_2\implies V_1=V_2$);
+\item the map $\tau\mapsto V_\tau$ defined by
+\begin{equation}\label{eq:tracial-state-to-valuation}
+ V_\tau(A)
+ :=\sum_{i=1}^n \tau\bigl(\bigl(\log_2(I_n+A^*A)\bigr)_{ii}\bigr)
+ =\sum_{j=1}^p \tau\bigl(\bigl(\log_2(I_p+AA^*)\bigr)_{jj}\bigr)
+\end{equation}
+for $A\in M_{p,n}(\cA)$ ($p,n\ge 1$, with $\log_2$ taken via the continuous functional calculus in the unital $C^*$-algebras $M_{n,n}(\cA)$ and $M_{p,p}(\cA)$) and $V_\tau(A):=0$ when $p=0$ or $n=0$ is an affine homeomorphism from $T(\cA)$ onto $\Spec_{\mathrm{tr}}(\cA)$, and for every $V=(V_{\mathrm{r}},V_{\mathrm{c}})\in\Spec(\cA)$ with $\varphi_V\in T(\cA)$ one has
+\begin{equation}\label{eq:valuation-to-tracial-valuation}
+ V_{\varphi_V}(A)
+ =\frac{1}{\log 2}\int_0^1 V_{\mathrm{r}}\bigl(\sqrt{t}\,A,A\bigr)\,dt
+ =\frac{1}{\log 2}\int_0^1 V_{\mathrm{c}}\bigl(\sqrt{t}\,A,A\bigr)\,dt
+\end{equation}
+for all $A\in\Mat(\cA)$.
+\end{enumerate}
 \end{theorem}
