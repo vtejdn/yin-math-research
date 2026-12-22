@@ -85,6 +85,15 @@ One increasing net of finite normal observations recovers every normal weight si
 [C1254](../claims/Yin_C_A1254_v1.md#decision-reviewed-finite-corners) decides when compatible finite corner data have a normal extension and describes all extensions using the commutant.
 For local traces there is exactly one normal extension, even among weights.
 General finite data can fail to extend or admit different faithful normal semifinite extensions.
+[C1255](../claims/Yin_C_A1255_v1.md#decision-reviewed-bounded-weight) recovers any normal weight from one bounded quadratic form relative to a faithful normal semifinite reference.
+For a faithful normal semifinite target the same form gives the relative modular operator and Connes' cocycle derivative.
+The resulting weak operator topology and pointwise convergence on positive elements can differ in either direction.
+[C1256](../claims/Yin_C_A1256_v1.md#decision-reviewed-bounded-densities) gives an order-isomorphism with the positive contractions in the algebra when the reference is a trace.
+The mass at zero detects failure of faithfulness and the mass at one detects failure of semifiniteness.
+[C1257](../claims/Yin_C_A1257_v1.md#decision-reviewed-decreasing-projection) needs only one projection \(\pi\) in the continuous core with \(\theta_t(\pi)\le\pi\) for \(t\ge0\).
+The formula \(\psi(h)=\tau(\pi h\pi)\) represents every normal weight, including on type \(\mathrm{III}\) algebras.
+Its finite left ideal is ultraweakly dense exactly when the translates have zero intersection.
+To test order use the associated positive contraction, since inclusion of the projections is too strong.
 
 ### Real algebras and orderings
 
@@ -120,6 +129,10 @@ Start with two vectors in \(\ell^p_2\), duplicating one coordinate and changing 
 Test the implications of additivity and the admitted contractions for the parallelogram law.
 Compare these with \(p\)-power sums on disjoint supports, quotient distances for singular systems and the maximum rule on direct sums of matrix norms.
 Check rectangular substitutions at every matrix size before claiming recovery of an operator space.
+[C1259](../claims/Yin_C_A1259_v1.md#decision-reviewed-partial-isometries) represents all Haagerup \(L^p\) spaces for \(0<p<\infty\) by the same set of partial isometries ordered by restriction under the dual action.
+The coordinates are uniformly continuous in both directions on bounded sets, at every matrix level.
+Changing \(p\) while keeping the same partial isometry gives the Mazur map.
+The coordinates do not preserve ordinary addition on a nonzero space.
 
 ### Differential and homological data
 

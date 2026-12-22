@@ -1183,6 +1183,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1203](Yin_R_A1203_v1.md#finding) | Positive parts, signed seminorms, integer orderings and Harrison tests in C1252. | [v1](Yin_R_A1203_v1.md) |
 | [Yin_R_A1204](Yin_R_A1204_v1.md#finding) | Extended quadratic observations of weights, their finite domains and normal approximation in C1253. | [v1](Yin_R_A1204_v1.md) |
 | [Yin_R_A1205](Yin_R_A1205_v1.md#finding) | Existence and uniqueness tests for normal weights on an increasing family of corners in C1254. | [v1](Yin_R_A1205_v1.md) |
+| [Yin_R_A1206](Yin_R_A1206_v1.md#finding) | Bounded quadratic coordinates for normal weights, the inverse, modular operators and the row criterion in C1255. | [v1](Yin_R_A1206_v1.md) |
+| [Yin_R_A1207](Yin_R_A1207_v1.md#finding) | Bounded densities for arbitrary normal weights relative to a semifinite trace, with their two endpoint tests. | [v1](Yin_R_A1207_v1.md) |
+| [Yin_R_A1208](Yin_R_A1208_v1.md#finding) | A decreasing projection in the continuous core for every normal weight, with both endpoint tests and the order comparison. | [v1](Yin_R_A1208_v1.md) |
+| [Yin_R_A1210](Yin_R_A1210_v1.md#finding) | One set of partial isometries representing all Haagerup spaces of finite exponent, uniformly in both directions on bounded sets. | [v1](Yin_R_A1210_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

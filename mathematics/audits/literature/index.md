@@ -692,4 +692,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Gra15 unaudited discovery overview](Gra15/readme.md#unaudited-discovery-overview) | Small singular values, the carry algorithm, and Theorem 2 and Conjecture 3 on spectral mass near zero. |
 | [Thu11 unaudited discovery overview](Thu11/readme.md#unaudited-discovery-overview) | The Gauss section and the retraction of the analytification of a torus. |
 | [Hia20 unaudited discovery overview](Hia20/readme.md#unaudited-discovery-overview) | Normal weights, dominated functionals and types of von Neumann algebras. |
+| [Hia18 unaudited discovery overview](Hia18/readme.md#unaudited-discovery-overview) | Two quadratic costs in the variational description of standard divergences. |
+| [HS90 unaudited discovery overview](HS90/readme.md#unaudited-discovery-overview) | The range of the projection of a normal positive functional and the central invariant of unitary orbit closures. |
+| [Ric15 unaudited discovery overview](Ric15/readme.md#unaudited-discovery-overview) | Hölder regularity of Mazur maps on noncommutative Banach spaces of integrable operators. |
 | [Hia20/Yin_U001](Hia20/Yin_U001.md#hia20-u001) | Normal weights, Haagerup's characterization and examples in arXiv v1. |
+| [Hia20/Yin_U002](Hia20/Yin_U002.md#hia20-u002) | Relative modular operators, the cocycle convention and the two exponents on p. 64. |
+| [Hia20/Yin_U003](Hia20/Yin_U003.md#hia20-u003) | Trace scaling on the continuous core, Lemma 11.2 and Haagerup \(L^p\) spectral tails. |
+| [Hia20/Yin_U004](Hia20/Yin_U004.md#hia20-u004) | Haagerup standard form, relative modular powers for nonfaithful functionals and the shift in Remark 11.9. |

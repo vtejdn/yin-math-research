@@ -32,6 +32,11 @@ In [Theorem 7.2 (i), (iv) and (v), pp. 63–64](../../../literature/pdf/Hia20--a
 Here \(\mathcal M_*^+\) consists of the bounded normal positive functionals and domination is tested on all positive elements.
 Equivalently \(\varphi\) is the sum of some family of such functionals on the positive cone.
 This sum is the supremum of finite subsums and need not be countable.
+On 22 December 2026 UTC I also inspected (iii) and (vi) in the same display.
+For a von Neumann algebra acting on a Hilbert space \(K\), normality is equivalent to \(\sigma\)-weak lower semicontinuity on the positive cone.
+It is also equivalent to the existence of vectors \(\zeta_j\in K\) such that \(\varphi(h)=\sum_j\langle \zeta_j,h\zeta_j\rangle\) for \(h\ge0\), using the convention that the inner product is linear in its second variable.
+Definition 7.1(c) gives, for a normal semifinite weight, an increasing net of positive elements \(u_i\) of finite weight with supremum one.
+These need not be projections.
 No faithfulness, traciality or semifiniteness is assumed.
 The text attributes the theorem to Haagerup [19], crediting the passage from (iv) to (v) to Pedersen and Takesaki [45, Theorem 7.2].
 The explicit positivity of the functionals matters for reconstructing observations from below.

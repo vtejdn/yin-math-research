@@ -39,8 +39,13 @@ It gives equivalent [positive form coordinates](../claims/Yin_C_A1072_v1.md#quad
 [C1251](../claims/Yin_C_A1251_v1.md#a-ring-for-all-scales) defines the homogeneous coordinates, the Gauss section and the matrix comparisons for ordinary seminorms taking arbitrary nonnegative real values.
 [C1252](../claims/Yin_C_A1252_v1.md#signs-and-marks) defines formal positive parts, their sum comparisons and signed seminorms on a general commutative ring.
 [Hia20, Yin U001](../audits/literature/Hia20/Yin_U001.md#hia20-u001) records the conventions for weights on a von Neumann algebra, the finite ideals, normality, semifiniteness, faithfulness and the trace test.
+[Hia20, Yin U002](../audits/literature/Hia20/Yin_U002.md#hia20-u002) specifies the order of the two weights in the relative modular operator and Connes' cocycle derivative.
 [C1253](../claims/Yin_C_A1253_v1.md#extended-quadratic-observations) extends bilateral quadratic observations to arbitrary weights by permitting infinite values and coupling the two sides at positive marks.
 [C1254](../claims/Yin_C_A1254_v1.md#data-and-the-mass-test) gives the finite corner data, the mass test and the corresponding commutant description of extensions.
+[C1255](../claims/Yin_C_A1255_v1.md#a-reference-weight-and-two-opposite-squares) gives the single fitting function relative to a faithful normal semifinite reference weight and its [row test](../claims/Yin_C_A1255_v1.md#which-functions-occur).
+[C1256](../claims/Yin_C_A1256_v1.md#bounded-density-coordinates) identifies the bounded form relative to a trace with a positive contraction in the algebra.
+[C1257](../claims/Yin_C_A1257_v1.md#a-projection-and-its-translates) gives the projection and flow coordinates for all normal weights on a fixed algebra.
+[C1259](../claims/Yin_C_A1259_v1.md#partial-isometries-ordered-by-restriction) records Haagerup \(L^p\) elements by partial isometries in the continuous core.
 [C1106](../claims/Yin_C_A1106_v1.md#optimal-law-and-optimal-projections) gives one spectral family for all weighted rank losses and [an iteration recovering both the law and the projections](../claims/Yin_C_A1106_v1.md#an-iteration-with-bounded-inverses).
 [C1111](../claims/Yin_C_A1111_v1.md#graph-families) describes the quadratic points without the condition at zero by dimensions of graphs and their orthogonality relations, including [both endpoint masses](../claims/Yin_C_A1111_v1.md#vertical-and-horizontal-parts).
 [C1115](../claims/Yin_C_A1115_v1.md#graph-laws-on-a-regular-closure) describes these laws on a regular closure using traces on its bounded algebra and identifies [the effect of central changes of density](../claims/Yin_C_A1115_v1.md#changing-the-trace).
