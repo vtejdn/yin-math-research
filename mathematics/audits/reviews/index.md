@@ -1207,6 +1207,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1227](Yin_R_A1227_v1.md#finding) | A divisor at each left vertex and the common modulus for arbitrary outgoing weights | [v1](Yin_R_A1227_v1.md) |
 | [Yin_R_A1228](Yin_R_A1228_v1.md#finding) | Central fields and logarithmic scales for commensurated and normal subgroups | [v1](Yin_R_A1228_v1.md) |
 | [Yin_R_A1229](Yin_R_A1229_v1.md#finding) | Finite orbits under conjugation and comparison with finite powers of a commensurated subgroup | [v1](Yin_R_A1229_v1.md) |
+| [Yin_R_A1230](Yin_R_A1230_v1.md#finding) | Partial sums and the diagonal with a shared quotient | [v1](Yin_R_A1230_v1.md) |
+| [Yin_R_A1231](Yin_R_A1231_v1.md#finding) | New relations on the group diagonal at every positive order | [v1](Yin_R_A1231_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
