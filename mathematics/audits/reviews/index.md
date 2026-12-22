@@ -1122,6 +1122,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1142](Yin_R_A1142_v1.md#finding) | A valuation at a loss of rank and the joint tracial law of leading coefficients. | [v1](Yin_R_A1142_v1.md) |
 | [Yin_R_A1143](Yin_R_A1143_v1.md#finding) | Approximating logarithmic singular values on intervals of unit trace by the pivot algorithm. | [v1](Yin_R_A1143_v1.md) |
 | [Yin_R_A1144](Yin_R_A1144_v1.md#finding) | Integrated distance from the integers on the quadratic spectrum, independent powers and weighted borders. | [v1](Yin_R_A1144_v1.md) |
+| [Yin_R_A1145](Yin_R_A1145_v1.md#finding) | States and quadratic bilateral valuations on the bounded part and their extensions to affiliated fractions. | [v1](Yin_R_A1145_v1.md) |
+| [Yin_R_A1146](Yin_R_A1146_v1.md#finding) | First variations at a faithful trace and separation by finitely supported vectors. | [v1](Yin_R_A1146_v1.md) |
+| [Yin_R_A1147](Yin_R_A1147_v1.md#finding) | One real analytic ray for a regular graph and the sharp cofinality for eventual exact agreement. | [v1](Yin_R_A1147_v1.md) |
+| [Yin_R_A1148](Yin_R_A1148_v1.md#finding) | Gapped inverse extensions, the two types of spectra and all interior rational lamplighter atoms. | [v1](Yin_R_A1148_v1.md) |
+| [Yin_R_A1149](Yin_R_A1149_v1.md#finding) | Inverse moment conditions, positive weights of states and the two closures of one selfadjoint operator. | [v1](Yin_R_A1149_v1.md) |
+| [Yin_R_A1150](Yin_R_A1150_v1.md#finding) | Exact ranks, affiliated laws, logarithmic integrals and marked states at an atom. | [v1](Yin_R_A1150_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
