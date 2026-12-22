@@ -64,7 +64,10 @@ The variational tests below remain available when the determinant inequality fai
    Test whether these subgroups permit an unbounded denominator at bounded support, including when the coefficients on only one side are bounded.
 2. **Dimension costs in free products.**
    A universal linear bound without any assumption at the vertices is impossible, since each factor embeds with its regular spectral measures preserved.
-   For [C691](../claims/Yin_C_A0691_v1.md#statement) test estimates retaining the actual negative logarithms at the vertices.
+   [C1274](../claims/Yin_C_A1274_v1.md#decision-reviewed-free-cuts) separates the exact logarithmic costs of projected rows on the factors from a continuous remainder under stabilization of ranks on a finite flag.
+   [C1275](../claims/Yin_C_A1275_v1.md#decision-reviewed-uniform-products) compares the whole positive tail with finitely many vertex tests for a fixed graph with finite edge groups, and uniformly on families with locally constant ranks over the indicated field.
+   With finitely many rank values per test, decide whether the field in C1275 can force an extra loss at one factor, or whether the separated markings can be replaced by words of growing syllable length.
+   Under this hypothesis and algebraicity of all the limit fields, failure on a fixed mixed word matrix in the separate markings already requires failure on a fixed integral test at a vertex.
 3. **Gaussian-covariance test families on a single injective Gram matrix ([C461](../claims/Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities)).**
    Test explicit sequences of bounded positive covariances $C_m\in M_k(\mathcal N(G))_+^\times$ normalized by $\operatorname{Tr}_G(AC_m)=k$ on candidate $\mathcal S_{\mathrm{fa}}(G)$ injective Gram matrices, incorporating the `C907` short-time calibrations from paused predecessor [Yin_S_A0035](Yin_S_A0035.md#route) and the integral-frame infimum ([C1203](../claims/Yin_C_A1203_v1.md#decision-reviewed-integral-frames)) in [Yin_S_A0025](Yin_S_A0025.md#route).
 

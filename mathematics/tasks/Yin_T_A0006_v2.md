@@ -129,6 +129,17 @@ These results do not give an unconditional bound for integral matrices at the or
 There is no torsion or integrality assumption.
 [L156](../ledger/Yin_L_A0156_v1.md) gives the separate equivalence of integral and complex rank continuity on any class closed under binary free products.
 
+[C1274](../claims/Yin_C_A1274_v1.md#decision-reviewed-free-cuts) and [C1275](../claims/Yin_C_A1275_v1.md#decision-reviewed-uniform-products) treat changing factors.
+For a family of marked groups let \(K\) be the compositum of the minimal rank fields of all its marked limits, including the members themselves.
+Suppose each fixed word matrix over \(K\) has only finitely many ranks on the family, as happens under a common denominator for complex ranks.
+Then uniform integral bounds on every fixed list of independently chosen free factors with their separate markings are equivalent to uniform bounds over \(K\) on individual members.
+The implication to the individual members needs no rank condition.
+When these fields are algebraic, integral tests suffice on the members.
+The same comparisons hold for uniform integrability of negative logarithms and power bounds on the positive singular mass near zero.
+The [first review](../audits/reviews/Yin_R_A1225_v1.md#finding) checks the continuous remainder and power estimates on the individual blocks.
+The [second review](../audits/reviews/Yin_R_A1226_v1.md#finding) checks the uniform criterion and the single-graph comparison with finitely many vertex tests without a rank condition.
+The lengths of mixed words in the separate markings are fixed in the uniform test.
+
 ## Current decision
 
 [Selected decision](#decision-reopened-lower-bounds)
