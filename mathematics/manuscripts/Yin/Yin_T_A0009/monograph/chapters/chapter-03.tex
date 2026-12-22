@@ -117,8 +117,7 @@ Then $\cA$ is commutative if and only if $V_{\mathrm{r}}(\varnothing,a)=V_{\math
 
 \begin{theorem}[Spectrum and state space]\label{thm:cstar-spectrum-state-space}
 Let $\cA$ be a unital $C^*$-algebra.
-Then $\Spec(\cA)$ is a non-empty compact Hausdorff topological space and a convex subset of $\R^{\mathcal{D}_{\mathrm{r}}(\cA)\sqcup\mathcal{D}_{\mathrm{c}}(\cA)}$.
-Moreover, for each $V=(V_{\mathrm{r}},V_{\mathrm{c}})\in\Spec(\cA)$, the formula
+For each $V=(V_{\mathrm{r}},V_{\mathrm{c}})\in\Spec(\cA)$, the formula
 \begin{equation}\label{eq:valuation-to-state}
  \begin{aligned}
   \varphi_V(a):={}&\frac{1}{2}\bigl(V_{\mathrm{r}}(\varnothing,1+a)-V_{\mathrm{r}}(\varnothing,a)-1\bigr)\\
@@ -127,6 +126,10 @@ Moreover, for each $V=(V_{\mathrm{r}},V_{\mathrm{c}})\in\Spec(\cA)$, the formula
 \end{equation}
 for $a\in\cA$, where $\varnothing\in M_{0,1}(\cA)$, defines a state $\varphi_V\in S(\cA)$ satisfying $V_{\mathrm{r}}(\varnothing,a)=\varphi_V(aa^*)$ and $V_{\mathrm{c}}(\varnothing,a)=\varphi_V(a^*a)$ for all $a\in\cA$ (with $\varnothing\in M_{1,0}(\cA)$ in $V_{\mathrm{c}}(\varnothing,a)$), and the map $V\mapsto\varphi_V$ is an affine homeomorphism from $\Spec(\cA)$ onto $S(\cA)$.
 \end{theorem}
+
+\begin{remark}\label{rem:cstar-spectrum-compact-convex}
+By Theorem~\ref{thm:cstar-spectrum-state-space}, $\Spec(\cA)$ is a non-empty compact Hausdorff topological space and a convex subset of $\R^{\mathcal{D}_{\mathrm{r}}(\cA)\sqcup\mathcal{D}_{\mathrm{c}}(\cA)}$.
+\end{remark}
 
 \begin{theorem}[Tracial spectrum and tracial state space]\label{thm:cstar-tracial-spectrum}
 Let $\cA$ be a unital $C^*$-algebra.
