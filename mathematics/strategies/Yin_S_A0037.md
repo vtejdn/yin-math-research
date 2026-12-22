@@ -93,6 +93,11 @@ In the latter case one scalar arc must work.
 [C1247](../claims/Yin_C_A1247_v1.md#decision-reviewed-cyclic-summands) completes the test for all modules at the trivial character with top dimension at most two.
 For any sum of cyclic modules the first layer that branches violates one of the Gram rank symmetries.
 Distinct dimensions then force separate scalar arcs.
+[C1248](../claims/Yin_C_A1248_v1.md#decision-reviewed-chain-classification) treats arbitrary multiplicities.
+Within each length the modules obtained by removing the first and last layers must have the same multiplicities.
+Odd lengths require selfduality on each chain and even lengths require it after removing the last layer.
+Together with uniseriality and conjugate duality of the full list this suffices.
+The proof compares equal widths at the ends of spectral intervals even after splitting off one summand of a system of equations.
 Test whether a version with powers of a prime in place of the real scalars gives extra inequalities for the compatible ranks of C663.
 
 [C1203](../claims/Yin_C_A1203_v1.md#decision-reviewed-integral-frames) tests the desired bound by comparing the integer energies of two finite lists of columns over the product with the constraint \(VV^*=cI\).
