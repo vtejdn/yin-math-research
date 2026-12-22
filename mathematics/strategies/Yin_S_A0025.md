@@ -58,6 +58,20 @@ It uses one commutator to test how many of the sampled positions are allowed.
 The associated walk has a stationary potential even for asymmetric inputs, including the two endpoints of the exponent interval, by [C1227](../claims/Yin_C_A1227_v1.md#decision-reviewed-reflected-potential).
 [C1231](../claims/Yin_C_A1231_v1.md#decision-reviewed-counter) reaches critical order one with a finite logarithmic integral by making the length of the interval exponential in a binary string length.
 The counter needs both the independent bit projections and a reversible update.
+[C1232](../claims/Yin_C_A1232_v1.md#decision-reviewed-depth-recovery) identifies all bounded local limits of the rescaled mixture at growing wreath depth.
+The Gaussian convolution is injective on its admissible measures, so even the amplitude of a possible oscillation is constrained by the distribution of depths.
+
+A second construction fixes the integral word and varies periods.
+[C1233](../claims/Yin_C_A1233_v1.md#decision-reviewed-computable-rates) gives arbitrarily slow decay of \(tF_B(t)\) along a sequence even in solvable groups separated by finite \(2\)-groups.
+Here \(F_B(t)\) is the mass of \((0,e^{-t})\) for the integral Gram element \(B\).
+[C1234](../claims/Yin_C_A1234_v1.md#decision-reviewed-tunable-loss) produces an exponential law on the scale of a first return, with a choice of two periods that tunes its rate to any small positive target up to vanishing relative error.
+[C1235](../claims/Yin_C_A1235_v1.md#decision-reviewed-coded-periods) allows a different pair for each binary string.
+Infinite periods can change the logarithmic determinant, with an explicit interval of values in the single-coordinate case.
+Using only finite periods keeps that determinant constant.
+For a geometric length and independent fair bits [C1236](../claims/Yin_C_A1236_v1.md#statement) tests the desired tail \(f(t)\) by counting the large terms of \(e^j f(e^j)\).
+Every decreasing regularly varying tail with index below \(-1\) is possible and conditioning on the small spectrum recovers a gamma law for the rate.
+For index \(-1\) the count can exclude integrable tails in this family.
+The first issue for more general mixtures is whether the length needed to distinguish rare labels can itself contribute to the size of the logarithm.
 Any promotion to the torsion-free case has to account for the projections used to count or delimit the depth.
 
 Three earlier estimates delimit the remaining torsion-free problem.

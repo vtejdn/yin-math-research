@@ -1160,6 +1160,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1180](Yin_R_A1180_v1.md#finding) | A stationary potential for two-sided reflection, optimal bounds, the two beta parameters and the logarithmic endpoint. | [v1](Yin_R_A1180_v1.md) |
 | [Yin_R_A1181](Yin_R_A1181_v1.md#finding) | Algebraic states and bounded quadratic valuations across projections on lamplighter cells. | [v1](Yin_R_A1181_v1.md) |
 | [Yin_R_A1182](Yin_R_A1182_v1.md#finding) | A critical logarithmic moment of order one via reversible counting and the integrated spectral tail at all thresholds. | [v1](Yin_R_A1182_v1.md) |
+| [Yin_R_A1183](Yin_R_A1183_v1.md#finding) | Slow spectral mass in solvable groups separated by finite 2-groups and the Turing degree of a finite determinant. | [v1](Yin_R_A1183_v1.md) |
+| [Yin_R_A1184](Yin_R_A1184_v1.md#finding) | An exponential law for the lost logarithm with two independently variable periods. | [v1](Yin_R_A1184_v1.md) |
+| [Yin_R_A1185](Yin_R_A1185_v1.md#finding) | Recovering scaled wreath depths by Gaussian convolution and realizing prescribed measures, including atomic limits. | [v1](Yin_R_A1185_v1.md) |
+| [Yin_R_A1186](Yin_R_A1186_v1.md#finding) | Checked the simultaneous determinant and period constructions, including the word problem and both binary expansions at a dyadic value. | [v1](Yin_R_A1186_v1.md) |
+| [Yin_R_A1187](Yin_R_A1187_v1.md#finding) | Verified the exact criterion for regularly varying tails from two periods and the joint conditional limit of spectral depth and rate. | [v1](Yin_R_A1187_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

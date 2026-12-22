@@ -1,0 +1,378 @@
+---
+author: Yin
+---
+# Slow logarithmic tails and noncomputable determinants in residually finite solvable groups
+
+For an injective positive operator of determinant class, the spectral mass below \(e^{-t}\) is \(o(1/t)\).
+Even on finitely generated solvable groups separated by finite \(2\)-group quotients, the factor tending to zero can decay arbitrarily slowly along a subsequence.
+For a computable prescribed rate the group can have a decidable word problem while the finite logarithmic determinant has any prescribed computably enumerable Turing degree.
+
+This is a project deduction for Yin in [A0006](../tasks/Yin_T_A0006_v2.md#contract), developed by a delegated researcher on 22 December 2026 UTC.
+The rate question is [Grabowski, arXiv v3, Conjecture 3, pp. 2–3](../literature/pdf/Gra15--arxiv-v3.pdf#page=2).
+For unrestricted groups [C1114 (1)](Yin_C_A1114_v1.md#statement) already gives a stronger lower bound at every large \(t\), using a logarithmic determinant of \(-\infty\).
+Indeed one may apply its closed endpoint bound at \(t+1\) for the open endpoint at \(t\).
+Here the examples have finite determinants and the estimates concern a subsequence as in the conjecture.
+
+The mechanism uses the [cyclic shift at a primitive central character in C1205](Yin_C_A1205_v1.md#a-cyclic-matrix-for-each-character) and [random intervals in C1228](Yin_C_A1228_v1.md#intervals-with-independent-bits).
+The interval length selects the order of a commutator.
+This order can be much larger than the interval, and controls how small the singular values become.
+An infinite order is also allowed.
+It will represent failure of a computation to halt.
+
+## Statement
+
+Let \(g:(0,\infty)\rightarrow(0,\infty)\) tend to zero at zero.
+There is a finitely generated solvable group \(G\) of derived length at most three, separated by its finite \(2\)-group quotients, and \(x\in\mathbb ZG\) such that \(B:=x^*x\) is injective.
+Every finite subgroup of \(G\) is an abelian \(2\)-group.
+Write
+\[
+       D:=\tau_G\log B,\qquad
+       F_B(t):=\tau_G\mathbf1_{(0,e^{-t})}(B).
+\]
+Then
+\[
+       0\le D<\infty,\qquad tF_B(t)\longrightarrow0,\qquad
+       \limsup_{t\rightarrow\infty}\frac{tF_B(t)}{g(e^{-t})}=\infty.   \tag{1}
+\]
+The word \(x\), meaning an integral group ring element of a free group on a fixed number of generators evaluated at the indicated marking, is independent of \(g\).
+
+Suppose the values of \(g\) at positive rational inputs can be approximated uniformly by an algorithm to any specified rational accuracy.
+This includes the continuous computable functions in Conjecture 3.
+For **each** computably enumerable set \(E\subseteq\mathbb N\) one can choose \(G\) in (1), with the same word \(x\), so that
+
+- the word problem of \(G\) is decidable and a separating family of finite \(2\)-group quotients is effective,
+- \(D\) and its exponential, the Fuglede–Kadison determinant of \(B\), have exactly the Turing degree of \(E\).
+
+The degree assertion means membership in \(E\) suffices to approximate the real to arbitrary prescribed accuracy, and conversely such approximations suffice to decide membership in \(E\).
+In particular, for a noncomputable \(E\) there is no computable modulus for \(t F_B(t)\rightarrow0\), meaning an algorithm returning for each \(h\) a threshold beyond which \(t F_B(t)<2^{-h}\).
+No single example is asserted to work for all \(g\).
+
+## Argument
+
+### Prescribing orders in a solvable group
+
+Let \(M_k\), \(k\ge0\), each be a power of two at least two or \(\infty\).
+For \(j\in\mathbb Z\) set
+\[
+             m_0:=2,\qquad
+             m_j:=M_{\nu_2(j)}\quad(j\ne0),
+\]
+where \(\nu_2(j)\) is the highest exponent of two dividing \(j\).
+Use \(\mathcal R_m:=\mathbb Z/m\mathbb Z\) for finite \(m\), and \(\mathcal R_\infty:=\mathbb Z\).
+Take finitely supported coordinates
+\[
+     A_i,H_i,C_j\in\mathbb Z,\qquad
+     P_{ij},Z_{ij}\in \mathcal R_{m_{j-i}}\qquad(i,j\in\mathbb Z).
+\]
+Multiply two lists by adding all coordinates and including the extra terms
+\[
+        A_i C'_j\quad\text{in } P_{ij},
+        \qquad H_i C'_j\quad\text{in } Z_{ij},
+\]
+with primes for the second list.
+Bilinearity gives associativity, and inversion is obtained by first negating the integer coordinates and solving for the remaining ones.
+The resulting group has nilpotency class at most two.
+
+Extend by commuting infinite cyclic generators \(d,w\).
+Conjugation by \(d\) translates both indices by one, and conjugation by \(w\) acts by
+\[
+                      H\longmapsto H+A,\qquad Z\longmapsto Z+P
+\]
+on the lists, leaving the other coordinates unchanged.
+These are commuting automorphisms since the extra term in \(Z\) transforms to \((H_i+A_i)C'_j\).
+Call the extension \(J\).
+Write \(a_i,c_j,b_{ij},z_{ij}\) for the unit entries in \(A_i,C_j,P_{ij},Z_{ij}\), respectively.
+With \([r,s]:=rsr^{-1}s^{-1}\),
+\[
+             [a_i,c_j]=b_{ij},\qquad [w,b_{ij}]=z_{ij}.
+\]
+The unit entries in \(H_i\) are \([w,a_i]\).
+Thus \(J\) is generated by \(a_0,c_0,d,w\), has derived length at most three and has torsion-free quotient by the abelian normal subgroup of the \(P,Z\) coordinates.
+All its finite subgroups are therefore abelian \(2\)-groups.
+
+### Finite quotients and effectivity
+
+For \(R,D_0\ge1\) fold both indices modulo \(2^R\).
+On the folded arrays take the three integer coordinates modulo \(2^{D_0}\).
+For a difference class \(h\) take the folded orders
+\[
+       \bar m_0:=2,\qquad
+       \bar m_h:=\min(M_{\nu_2(h)},2^{D_0})\quad(h\ne0\bmod 2^R).
+\]
+In the second formula the valuation is well defined and less than \(R\).
+Each folded order divides every original order over that class, with infinite order allowing all finite factors.
+Use the same multiplication and actions with \(d\) of order \(2^R\) and \(w\) of order \(2^{D_0}\).
+The actions have periods dividing these orders.
+
+Send each coordinate array to its sums in the indicated residue classes and reduce modulo the new orders.
+This is a homomorphism, since the double sums of \(A_i C'_j\) and \(H_i C'_j\) are the products of the folded sums and all output moduli divide \(2^{D_0}\).
+It is onto by lifting individual coordinates and the two shifts.
+The finite target has order a power of two.
+For any nonidentity element choose \(R\) large so distinct indices in its finite support stay distinct and all nonzero differences in the support remain nonzero.
+A nonzero \(d\)-exponent can also be detected by increasing \(R\).
+Increasing \(D_0\) detects every nonzero remaining coordinate and any nonzero \(w\)-exponent.
+This proves separation.
+
+For the effective versions it will suffice that divisibility of a given integer by \(M_k\) is decidable uniformly in \(k\), with divisibility by \(\infty\) meaning equality to zero.
+Lists can be computed without reducing their \(P,Z\) entries until testing for zero.
+The divisibility test also determines the folded orders, by testing successive powers of two up to \(2^{D_0}\).
+
+### The commutator and a cyclic matrix
+
+At a fixed \(j\ge0\), abbreviate
+\[
+           b:=[a_0,d^j c_0 d^{-j}]=b_{0j},\qquad z:=z_{0j},\qquad
+           m:=m_j,\qquad T_j:=1-2(1-b)w .
+\]
+In the subgroup generated by \(b,w\), the elements \(b,z\) generate a copy of \(\mathcal R_m^2\) and \(w\) acts by \(b\mapsto zb,\ z\mapsto z\).
+There are no further relations, by the list coordinates and the infinite cyclic quotient.
+The spectral law passes unchanged to \(J\) by right cosets.
+We claim that \(T_j\) is injective, with
+\[
+                    \tau_J\log|T_j|=L_m,\qquad 0\le L_m\le\log 4 ,
+                                                                         \tag{2}
+\]
+where \(L_\infty=\log 2\).
+For \(m<\infty\), writing \(\mu_m\) for the \(m\)-th roots of unity and \(d_\zeta\) for the order of \(\zeta\), the formula is
+\[
+        L_m=\frac1{m^2}\sum_{\zeta,\lambda\in\mu_m}
+                 \left(\log 2+\frac{\log|1-\lambda^{d_\zeta}|}
+                                            {d_\zeta}\right)_+.        \tag{3}
+\]
+At a zero inside the logarithm the summand means zero.
+In addition
+\[
+    \tau_J\mathbf1_{(0,\,2^{1-m}/m]}(|T_j|)\ge\frac1{2m}
+                                                         \quad(m<\infty). \tag{4}
+\]
+
+For \(m=\infty\) the subgroup is the integral Heisenberg group.
+Conjugating \(T_j\) by \(w\) gives \(1-2w(1-b)\).
+Use [C1206, the weight \(2(1-u)\)](Yin_C_A1206_v1.md#three-asymptotics) with the translating generator \(w\) and the circle generator \(b\).
+This gives injectivity and the asserted logarithm.
+
+For finite \(m\) average the normalized trace of matrices of size \(m\) over independent uniform \(\zeta,\lambda\in\mu_m\) and a Haar phase \(\eta\) on the unit circle.
+Take \(z=\zeta\), \(b\) diagonal with entries \(\lambda\zeta^{-i}\) at \(0\le i<m\), and \(w\) the forward shift with wrap coefficient \(\eta\).
+These matrices satisfy the relations.
+The averaged trace of \(b^r z^s w^k\) vanishes for \(k\ne0\) by the shift or integration in \(\eta\).
+For \(k=0\) averaging in \(\lambda,\zeta\) leaves exactly the identity coefficient.
+Thus the averaged traces give the group trace and the same holds for the spectral measures by polynomial approximation.
+
+The ordinary matrix determinant of \(T_j\) is
+\[
+        1-\eta\, 2^m\prod_{i=0}^{m-1}(1-\lambda\zeta^{-i})
+              =1-\eta\, 2^m(1-\lambda^{d_\zeta})^{m/d_\zeta}.
+\]
+It is nonzero for almost every \(\eta\), proving injectivity.
+The mean logarithm of \(|1-\eta c|\) for a fixed complex \(c\) is \(\log^+|c|\), taken as zero at \(c=0\).
+For \(|c|<1\) use the logarithm series and for \(|c|>1\) factor out the modulus.
+At equality use the limit from inside, dominated for the negative part by \(\log^-|\sin\theta|\) after rotating the argument to \(c\ge0,\ \eta=e^{\mathrm i\theta}\).
+Dividing by \(m\) and averaging gives (3).
+All singular values are at most five, so the determinant calculation also gives a finite integral of their negative logarithms.
+For \(m\ge4\), half the characters \(\zeta\) are primitive and give zero summands.
+Among the rest all with \(d_\zeta\ge2\) give at most \((3/2)\log2\), and \(d_\zeta=1\) gives at most \(2\log2\).
+In particular \(L_m\le(3/4+1/(2m))\log2\) for \(m\ge4\).
+
+For primitive \(\zeta\) the weights of \(2(1-b)w\) have exactly one zero.
+It is a nilpotent shift with the product of the moduli of the other weights equal to
+\[
+           2^{m-1}\prod_{\xi\in\mu_m\setminus\{1\}}|1-\xi|
+                      =2^{m-1}m ,
+\]
+using the derivative of \(x^m-1\) at one.
+The inverse of \(T_j\) is the sum of the powers of that shift through degree \(m-1\).
+Its entry from the first to the last vertex after cutting at the zero weight has this product as modulus.
+The smallest singular value is therefore at most \(2^{1-m}/m\).
+Its trace weight is at least \(1/m\) in each such matrix, proving (4) after averaging.
+
+### Selecting the index by a finite interval
+
+Adjoin a direct factor \(C_2\wr\mathbb Z\), with shift \(S\).
+Take the trace-\(1/2\) start projection \(e\) for a positive sign at the origin and use
+\[
+                   L:=(1-e)S,\qquad f:=1-L^*L .
+\]
+By the [interval trace of C1228 (8)](Yin_C_A1228_v1.md#intervals-with-independent-bits), \(L\) is the forward shift on intervals of length \(j+1\), killed at the last site, and \(e,f\) respectively mark the first and last sites.
+The trace is the sum of the interval traces with weights \(2^{-j-2}\), \(j\ge0\), with no division by the interval length.
+
+Use the [transfer in C1228](Yin_C_A1228_v1.md#the-three-transfers) on these finite intervals to form
+\[
+     V:=e(1-L^*)^{-1}f(1-dL)^{-1}e,\qquad
+     P:=V c_0 V^*,\qquad Q:= e a_0 P a_0^{-1} P^* e .
+\]
+The entry of \(V\) on the start corner is \(d^j\), since exactly \(j\) forward steps are required, followed by \(j\) backward steps.
+Thus \(P\) gives \(d^j c_0 d^{-j}\) and \(Q\) gives \(b_{0j}\) there.
+These transfers vanish off the start corner.
+It follows that the interval expression
+\[
+                          W:=1-2(e-Q)w
+\]
+is the direct sum of \(T_j\) on that corner and identities elsewhere.
+
+Eliminate the inverses by the [register construction of C1228 (10)](Yin_C_A1228_v1.md#elimination-and-the-price-in-singular-values).
+This gives a single square matrix \(M\) of fixed size \(l\) over the rational group ring of \(J\times(C_2\wr\mathbb Z)\).
+On each interval it has the form
+\[
+            M_j=\begin{pmatrix} R&H_1\\H_2&H_3\end{pmatrix},\qquad
+            H_3-H_2R^{-1}H_1=W .
+\]
+Here \(R\) is invertible and block triangular, with diagonal entries identities or unit triangular interval matrices for the successive inverse applications.
+This follows by imposing each partial product in a new register, with the input variable last and the final output the sum of the completed words.
+All entries of \(M\) use the same formal expressions for every choice of orders.
+
+The matrix \(M_j\) is injective by elimination.
+For the summed trace on the interval and registers, the logarithmic determinant is exactly \(L_{m_j}\).
+Indeed use [bounded determinant multiplicativity](../audits/literature/FK52/Yin_U001.md#bounded-multiplicativity-and-the-finite-tracial-adaptation) on this finite matrix algebra over \(\mathcal N(J)\), multiplying logarithms by the matrix size to undo normalization.
+The row and column shears reducing \(M_j\) to \(R\oplus W\) have logarithmic determinant zero.
+Each shear is unitarily conjugate to its inverse by a change of sign on one block.
+Also \(R\) is a product of such shears, by eliminating its off-diagonal blocks and factoring each unit triangular diagonal block.
+Thus only the start entry contributes.
+The positive logarithmic integral of \(M_j\) is at most \(C l(j+1)\), since the entries of the fixed matrix \(M\) have a common norm bound on every interval.
+The negative integral in absolute value satisfies the same bound by (2).
+This justifies summation of the logarithms over \(j\), and the trace decomposition proves injectivity of \(M\).
+
+The small singular values of \(W\) survive without increasing the threshold in \(M_j\).
+On any input \(v\) the vector \((-R^{-1}H_1 v,v)\) has norm at least \(\|v\|\) and is sent to \((0,Wv)\).
+The image of a closed spectral subspace by this graph map is closed and has the same trace dimension by polar decomposition.
+When \(\|Wv\|\le\delta\|v\|\) on that space, projection of the graph onto the spectral subspace of \(|M_j|\) below any strict threshold greater than \(\delta\) is injective there, by the spectral theorem.
+Polar decomposition again gives the trace lower bound.
+
+### The fixed word and the two estimates
+
+Take
+\[
+           G:=J\times(C_2\wr\mathbb Z)\times(C_2\wr\mathbb Z).
+\]
+Use the last factor for [the matrix units of C1228 (11)](Yin_C_A1228_v1.md#one-integral-group-ring-element).
+For a projection of trace \(2^{-l}\) prescribing a one and then \(l-1\) zeros, its first \(l\) translates are disjoint.
+Use \(M\) in the associated rational matrix units and the identity on the complement, then multiply by a fixed positive integer \(h_0\) clearing the denominators.
+This defines \(x\) by a single integral group ring word and gives an injective \(B=x^*x\).
+The trace of a matrix expression in the units is \(2^{-l}\) times its summed trace.
+Consequently
+\[
+                    D=2\log h_0+2^{1-l}
+                               \sum_{j\ge0}2^{-j-2}L_{m_j}.            \tag{5}
+\]
+This is finite and nonnegative.
+Finiteness implies \(tF_B(t)\rightarrow0\), since \(tF_B(t)\) is bounded by the integral of the negative logarithm on \((0,e^{-t})\).
+
+Fix an integer \(m_*\) large enough that
+\[
+                 (h_0\, 2^{1-m}/m)^2<2^{-m}\quad(m\ge m_*).
+\]
+For instance \(m_*:=4h_0+4\) suffices.
+Applying (4) and the graph comparison at any \(j\) with \(m_*\le m_j<\infty\) gives
+\[
+          m_j F_B(m_j\log 2)\ge 2^{-l-j-3}.                           \tag{6}
+\]
+All the factors here are fixed independently of the orders except for the index weight.
+
+Both extra wreath factors are metabelian with finite subgroups inside the elementary abelian lamp group.
+Folding the lamp indices modulo \(2^R\) by sums and taking the shift modulo \(2^R\) gives separating finite \(2\)-group quotients for them.
+The finite lists of lamps and the shift exponent decide their word problems.
+Thus \(G\) has all the group properties claimed whenever the divisibility test above is effective, and the algebraic properties hold for every sequence of orders.
+
+### The prescribed rate
+
+Use the even indices \(k\) in the sequence \(M_k\).
+For \(j:=2^k\) choose a power of two \(M_k\ge \max(m_*,j^2)\) with
+\[
+                              g(2^{-M_k})<2^{-2j}.
+\]
+This is possible since \(g\) tends to zero.
+When the rational input values are computable, the choices can be made effectively by trying powers of two in increasing order and using an error smaller than \(2^{-2j-2}\) in testing the displayed strict bound.
+Accept when the computed upper bound is strictly below \(2^{-2j}\).
+Every sufficiently large candidate passes.
+These indices have \(m_j=M_k\).
+The ratio in (1) at \(t=m_j\log 2\) is at least \((\log 2)2^{j-l-3}\) by (6), and these thresholds tend to infinity.
+This proves (1), with the odd indices free so far.
+
+### Encoding a computably enumerable set
+
+Assume now that the rational input values of \(g\) are computable and fix an enumeration of \(E\) by a program.
+Use the odd index \(k=2e+1\) for each \(e\in\mathbb N=\{0,1,\ldots\}\).
+If \(e\) is first enumerated at step \(T\), take \(M_k\) to be the least power of two at least \(\max(m_*,T)\).
+Otherwise take \(M_k=\infty\).
+Divisibility of a nonzero integer \(r\) by \(M_k\) is decidable by running the enumeration for \(|r|\) steps.
+If \(e\) has not yet appeared, every possible order is larger than \(|r|\).
+Zero is always divisible.
+This proves the claimed effectivity of the group operations and finite quotients.
+
+Given membership in \(E\), compute each order or identify it as infinite.
+For finite \(m\), (3) is computable by finite summation.
+The zero inside a logarithm is recognized by divisibility of integer root indices, and all other terms use elementary functions at nonzero moduli.
+For infinite order use \(L_\infty=\log 2\).
+Thus the bound (2) gives an effective geometric remainder in (5), proving that \(D\) is computable from \(E\).
+
+Conversely, an oracle for \(D\) supplies a computable bound relative to that oracle on the decay of the small spectral tail.
+For integers \(r\ge1\) put
+\[
+        D_r:=\tau_G\log_2\max(B,2^{-r}),\qquad D_\infty:=D/\log 2.
+\]
+Then \(D_r\downarrow D_\infty\) by monotone convergence after subtracting from a constant.
+Each finite \(D_r\) is computable without the oracle.
+Indeed an integer \(K\ge1\) bounding \(\|B\|\) follows from the fixed coefficients.
+On \([0,K]\) the truncated base-two logarithm has Lipschitz constant at most \(2^{r+1}\).
+Its Bernstein polynomial of degree \(n\), after rescaling the interval, has uniform error at most \(2^r K/\sqrt n\) by the binomial variance bound.
+The sampled values can be approximated rationally to arbitrary precision, adding at most their maximal error because the Bernstein weights are nonnegative and sum to one.
+Traces of rational polynomials are computed by expanding at the identity using the decidable word problem.
+
+For \(m\ge2r\) one has
+\[
+                     m F_B(m\log 2)\le2(D_r-D_\infty),                \tag{7}
+\]
+since on the spectral interval \((0,2^{-m})\) the truncated base-two logarithm exceeds the logarithm by at least \(m-r\).
+To test \(e\in E\) take \(k=2e+1,\ j=2^k\).
+Using the oracle search for \(r\) with \(D_r-D_\infty<2^{-l-j-5}\).
+Strict comparisons can be certified by refining approximations, testing the indices in parallel.
+If \(e\) is ever enumerated then (6) and (7) force \(m_j<2r\), so its enumeration step \(T\) is less than \(2r\).
+Run the program for \(2r\) steps to decide membership.
+A computable modulus for \(tF_B(t)\rightarrow0\) would give the same decision without the oracle.
+Indeed (6) gives \(tF_B(t)\ge(\log 2)2^{-l-j-3}\) at \(t=m_j\log 2\) for a finite row, so twice the threshold for \(h=l+j+5\) bounds every possible enumeration step.
+This proves the lower degree bound and the assertion about moduli.
+Finally the exponential and logarithm on positive inputs preserve computability relative to an oracle, so the determinant itself has the same degree.
+
+## Current assessment
+
+[Selected decision](#decision-reviewed-computable-rates)
+
+## Assessment history
+
+### Decision initial
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-22T05:00 |
+| status | open |
+| reason | The proposed construction needs review of the folded quotients, interval trace, primitive and imprimitive characters and the two computability reductions. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Arbitrary prescribed rate, separating finite \(2\)-group quotients, fixed word, computably enumerable degrees and effectivity. |
+| argument | [Argument](#argument) | Commutator orders, cyclic matrices, selection by finite intervals, (5)–(7) and the enumeration argument. |
+| dependency | [C1206](Yin_C_A1206_v1.md#decision-reviewed-rotation-tail) | Injectivity and logarithmic determinant at infinite order for the Heisenberg weight \(2(1-u)\). |
+| dependency | [C1228](Yin_C_A1228_v1.md#decision-reviewed-prescribed-tails) | Summed trace on intervals, both finite transfers, elimination registers and scalar realization by matrix units. |
+| dependency | [FK52](../audits/literature/FK52/Yin_U001.md#bounded-multiplicativity-and-the-finite-tracial-adaptation) | Product formula for bounded operators under a finite trace, including noninvertible factors, at each fixed interval. |
+| support | [C1205](Yin_C_A1205_v1.md#a-cyclic-matrix-for-each-character) | Comparison with the cyclic calculation in odd finite Heisenberg quotients. |
+| support | [C1114](Yin_C_A1114_v1.md#decision-reviewed-scalar-tail) | Comparison with the unrestricted lower bound (1). |
+| support | [Gra15](../literature/pdf/Gra15--arxiv-v3.pdf#page=2) | The rate question in Conjecture 3 on pp. 2–3 of arXiv v3, including the subsequence and computability qualifications. |
+
+### Decision reviewed-computable-rates
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-22T05:09 |
+| status | proved |
+| reason | The coordinate folding separates the normal forms. The primitive sectors supply the strict subsequence bound, while the full cyclic formula gives the determinant. The cutoff comparison recovers a time bound for the enumeration and proves the converse reduction. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Arbitrary prescribed rate, separating finite \(2\)-group quotients, fixed word, computably enumerable degrees and effectivity. |
+| argument | [Argument](#argument) | Commutator orders, cyclic matrices, selection by finite intervals, (5)–(7) and the enumeration argument. |
+| dependency | [C1206](Yin_C_A1206_v1.md#decision-reviewed-rotation-tail) | Injectivity and logarithmic determinant at infinite order for the Heisenberg weight \(2(1-u)\). |
+| dependency | [C1228](Yin_C_A1228_v1.md#decision-reviewed-prescribed-tails) | Summed trace on intervals, both finite transfers, elimination registers and scalar realization by matrix units. |
+| dependency | [FK52](../audits/literature/FK52/Yin_U001.md#bounded-multiplicativity-and-the-finite-tracial-adaptation) | Product formula for bounded operators under a finite trace, including noninvertible factors, at each fixed interval. |
+| support | [C1205](Yin_C_A1205_v1.md#a-cyclic-matrix-for-each-character) | Comparison with the cyclic calculation in odd finite Heisenberg quotients. |
+| support | [C1114](Yin_C_A1114_v1.md#decision-reviewed-scalar-tail) | Comparison with the unrestricted lower bound (1). |
+| support | [Gra15](../literature/pdf/Gra15--arxiv-v3.pdf#page=2) | The rate question in Conjecture 3 on pp. 2–3 of arXiv v3, including the subsequence and computability qualifications. |
+| review | [R1183](../audits/reviews/Yin_R_A1183_v1.md#finding) | The fixed word, all group and algorithmic assertions, finite and infinite orders, rate comparison, both reductions and cited evidence. |
