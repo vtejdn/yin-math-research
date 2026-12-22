@@ -722,3 +722,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Fry14 unaudited discovery overview](Fry14/readme.md#unaudited-discovery-overview) | Fixed division rings, the finite automorphism bound on p. 11 of arXiv v1 and the thesis contents. |
 | [Sha24 unaudited discovery overview](Sha24/readme.md#unaudited-discovery-overview) | Conjugating mixed commutators and Itô's theorem on the product of two abelian subgroups. |
 | [GY19 unaudited discovery overview](GY19/readme.md#unaudited-discovery-overview) | Appendix A of arXiv v1 on amalgamated free products with faithful normal expectations, with no separability hypothesis. |
+| [HW08 unaudited discovery overview](HW08/readme.md#unaudited-discovery-overview) | Thin VH-complexes, virtual specialness and the Rips construction in the author edition. |
+| [HL22 unaudited discovery overview](HL22/readme.md#unaudited-discovery-overview) | Crossed products, universal localization and Hughes-free division rings in arXiv v2. |

@@ -86,6 +86,13 @@ The proof conditions large projections on a common subalgebra using [C1302](../c
 At a division limit with rank loss, if no scale gives a nonzero class at one position, a single polynomial matrix on the approximant times the paired group has positive singular mass in arbitrarily many intervals tending to zero with diverging logarithmic gaps.
 The lower mass bound depends on the interval.
 
+[C1305](../claims/Yin_C_A1305_v1.md#decision-reviewed-free-contraction) contracts any proposed bimodule generation modulo the square of the radical through a finite series of free quotients.
+The original relations in the contracted span are exactly the combinations of the specified base relations and their conjugates.
+[C1306](../claims/Yin_C_A1306_v1.md#decision-reviewed-permutational-test) uses a fixed action with finitely many orbits on pairs, adjoining the acting group to a restricted sum of copies of \(G\times G\).
+Under the scalar and rank hypotheses above, a loss of rank forces a radical which is not finitely generated at the resulting group, finitely presented if \(G\) is.
+One site for each test suffices to realize the separate and paired markings all in a single sequence.
+With just division at the limiting finite powers, finite generation would force the separated singular intervals of C1304 at some fixed finite product.
+
 [C1208](../claims/Yin_C_A1208_v1.md#decision-reviewed-lamp-approximation) establishes rank stabilization and uniform logarithmic integrability for arbitrary fixed complex matrices when a line of free abelian lamps is made periodic while retaining the infinite cyclic shift.
 The essential comparison is the [closing estimate for matrix products with overlapping inputs](../claims/Yin_C_A1207_v1.md#decision-reviewed-cyclic-products).
 The estimate compares the modulus of eigenvalues on a circle to singular values on the line.
@@ -115,7 +122,8 @@ For the diagonal test, determine whether the tensor product localization of C128
 In the latter case the issue is the possible infinite descent of positive orders.
 For the higher diagonals, test whether the second alternative of C1304 can occur when the first one fails.
 In particular, can a finite family of generators of the localization radical have no largest scale visible on a nonvanishing proportion of the singular law?
-Test whether the obstruction even under all permutations yields a finitely presented example with the same failure of finite generation when the limit is finitely presented.
+For the permutation action of C1306 test whether a finite presentation can imply finite generation of the bimodule of relations modulo squares.
+Even a positive answer there must address the case without a minimum.
 Test first whether projection to the two factors can control cancellations of terms of smaller order in the expansion of a given relation.
 For the wreath product obstruction test whether finite generation follows from the localization on the original group or its finite powers, possibly after taking the quotient by the intersection of the kernels of the periodic tests.
 A proof only for the conormal module must also handle the possibility of no least positive order.

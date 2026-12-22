@@ -187,6 +187,18 @@ For rational coefficients the matrix can be integral.
 These tests leave open an unbounded negative logarithmic moment carried by a vanishing amount of trace without rank loss.
 See [R1253](../audits/reviews/Yin_R_A1253_v1.md#finding), [R1254](../audits/reviews/Yin_R_A1254_v1.md#finding) and [R1255](../audits/reviews/Yin_R_A1255_v1.md#finding).
 
+### Testing finite generation at a finitely presented limit
+
+For a fixed finitely presented group \(Q\) acting transitively on an infinite set \(\Omega\), take
+\[
+                       W=(G\times G)^{(\Omega)}\rtimes Q .
+\]
+The action in [C1306](../claims/Yin_C_A1306_v1.md#decision-reviewed-permutational-test) has finitely many orbits on pairs and gives a finitely presented torsion-free \(W\) for each finitely presented torsion-free \(G\).
+Under the integrated distance bound on the rational torsion-free family, failure of a fixed template bound along torsion-free approximants converging to such a \(G\) forces the localization radical at \(W\) to require infinitely many generators as a two-sided ideal.
+Here [C1305](../claims/Yin_C_A1305_v1.md#decision-reviewed-free-contraction) descends generation modulo squares to the base, allowing all conjugates by the larger group.
+Even without the distance bound, a rank loss and finite generation force separated singular intervals on some fixed product of the approximants and the limit when all finite powers of the limit have the division property.
+See [R1256](../audits/reviews/Yin_R_A1256_v1.md#finding) and [R1257](../audits/reviews/Yin_R_A1257_v1.md#finding).
+
 ## The signed Brownian integral
 
 [C885](../claims/Yin_C_A0885_v1.md#decision-reviewed-positive-time) bounds the signed integral after any fixed positive time uniformly in the initial marks and regularization for a fixed pencil.
