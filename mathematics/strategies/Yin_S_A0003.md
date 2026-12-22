@@ -78,6 +78,14 @@ The [simultaneous comparison of C1299](../claims/Yin_C_A1299_v1.md#decision-revi
 The alternating difference of the proposed expansion would vanish.
 [C1300](../claims/Yin_C_A1300_v1.md#decision-reviewed-subset-differences) excludes this for a common nonzero singular law using only its finite positive logarithmic moment.
 
+[C1304](../claims/Yin_C_A1304_v1.md#decision-reviewed-tight-scale) removes the moment hypotheses from the higher diagonal obstruction.
+For any scalar sequence tending to infinity, use the ideal of relations whose scaled evaluations have tight singular laws under all the assignments and quotient by those tending to zero in measure.
+The whole diagonal still gives an injection modulo contributions missing a selected block, without assuming any ranks integral.
+The proof conditions large projections on a common subalgebra using [C1302](../claims/Yin_C_A1302_v1.md#decision-reviewed-conditional-normalization).
+[C1303](../claims/Yin_C_A1303_v1.md#decision-reviewed-diagonal-expectations) finds pairwise orthogonality over the standard diagonal in the successive free products.
+At a division limit with rank loss, if no scale gives a nonzero class at one position, a single polynomial matrix on the approximant times the paired group has positive singular mass in arbitrarily many intervals tending to zero with diverging logarithmic gaps.
+The lower mass bound depends on the interval.
+
 [C1208](../claims/Yin_C_A1208_v1.md#decision-reviewed-lamp-approximation) establishes rank stabilization and uniform logarithmic integrability for arbitrary fixed complex matrices when a line of free abelian lamps is made periodic while retaining the infinite cyclic shift.
 The essential comparison is the [closing estimate for matrix products with overlapping inputs](../claims/Yin_C_A1207_v1.md#decision-reviewed-cyclic-products).
 The estimate compares the modulus of eigenvalues on a circle to singular values on the line.
@@ -105,7 +113,8 @@ For coamenable subgroups without commensuration, the shortening argument in (7) 
 In seeking a proof by derivations, establish descent to the conormal module and the factor set equation separately, or construct the lifts required in the Kazhdan case of C1239.
 For the diagonal test, determine whether the tensor product localization of C1280 has nonzero radical or admits expansions of all diagonal relations with no finite list closed under the expansions.
 In the latter case the issue is the possible infinite descent of positive orders.
-For the higher diagonals, decide whether the logarithmic moment of a leading coefficient can be eliminated by conditioning its large singular projections on the group diagonal.
+For the higher diagonals, test whether the second alternative of C1304 can occur when the first one fails.
+In particular, can a finite family of generators of the localization radical have no largest scale visible on a nonvanishing proportion of the singular law?
 Test whether the obstruction even under all permutations yields a finitely presented example with the same failure of finite generation when the limit is finitely presented.
 Test first whether projection to the two factors can control cancellations of terms of smaller order in the expansion of a given relation.
 For the wreath product obstruction test whether finite generation follows from the localization on the original group or its finite powers, possibly after taking the quotient by the intersection of the kernels of the periodic tests.

@@ -1230,6 +1230,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1250](Yin_R_A1250_v1.md#finding) | Simultaneous tracial embeddings for all choices in C1299 | [v1](Yin_R_A1250_v1.md) |
 | [Yin_R_A1251](Yin_R_A1251_v1.md#finding) | Bounded degree and a common tail for affiliated operators in C1300 | [v1](Yin_R_A1251_v1.md) |
 | [Yin_R_A1252](Yin_R_A1252_v1.md#finding) | Diagonal classes on all nonempty subsets in C1301 | [v1](Yin_R_A1252_v1.md) |
+| [Yin_R_A1253](Yin_R_A1253_v1.md#finding) | Conditional spectral cuts and cancellation of affiliated sums in C1302 | [v1](Yin_R_A1253_v1.md) |
+| [Yin_R_A1254](Yin_R_A1254_v1.md#finding) | Conditional orthogonality for all the diagonals in C1303 | [v1](Yin_R_A1254_v1.md) |
+| [Yin_R_A1255](Yin_R_A1255_v1.md#finding) | Diagonal injection and separated singular intervals in C1304 | [v1](Yin_R_A1255_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

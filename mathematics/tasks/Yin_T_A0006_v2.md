@@ -173,6 +173,20 @@ If there is a least finite order on the base radical, \(\operatorname{Tor}_1^{\m
 [R1242](../audits/reviews/Yin_R_A1242_v1.md#finding) checks both arguments.
 The finite generation needed to exclude this alternative is still open.
 
+### What can be detected without dispersion bounds
+
+The higher diagonal injection holds at any scale on which the rescaled relations are tight in singular law, modulo those tending to zero in measure.
+[C1302](../claims/Yin_C_A1302_v1.md#decision-reviewed-conditional-normalization) excludes cancellation of unbounded summands from subalgebras orthogonal off a common part.
+[C1303](../claims/Yin_C_A1303_v1.md#decision-reviewed-diagonal-expectations) applies this to the simultaneous diagonals.
+Neither requires any moment of the summands.
+
+If the image of the localization at the limit is a division ring, [C1304](../claims/Yin_C_A1304_v1.md#decision-reviewed-tight-scale) gives an alternative at a rank loss.
+Either a nonzero class is detected at some such scale, or a single polynomial matrix on the approximant times the paired group has positive mass on arbitrarily many singular intervals tending to zero with gaps diverging on the logarithmic axis.
+The masses can decrease with the interval index.
+For rational coefficients the matrix can be integral.
+These tests leave open an unbounded negative logarithmic moment carried by a vanishing amount of trace without rank loss.
+See [R1253](../audits/reviews/Yin_R_A1253_v1.md#finding), [R1254](../audits/reviews/Yin_R_A1254_v1.md#finding) and [R1255](../audits/reviews/Yin_R_A1255_v1.md#finding).
+
 ## The signed Brownian integral
 
 [C885](../claims/Yin_C_A0885_v1.md#decision-reviewed-positive-time) bounds the signed integral after any fixed positive time uniformly in the initial marks and regularization for a fixed pencil.
