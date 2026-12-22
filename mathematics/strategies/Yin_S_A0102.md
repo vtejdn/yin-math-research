@@ -74,6 +74,10 @@ For any finite support one ordinary finite matrix computes all ranks for the int
 The resulting sublevels are algebraic, so the exceptional fibers in one variable are finite even for expressions with relative inverses.
 The [interval argument of C1172](../claims/Yin_C_A1172_v1.md#decision-reviewed-interval-twists) gives this last conclusion also for a virtually free-by-cyclic base with a possibly infinitely generated free kernel.
 Any example based on essential oscillation must leave these classes.
+[C1189](../claims/Yin_C_A1189_v1.md#decision-reviewed-central-displacement) controls positive singular values below a fixed cut at a point of rank continuity where the initial matrix has a gap at zero.
+If central displacements of closed words of length \(m\) are \(O(m\log(2+m))\), a gap persists provided an interval about the cut stays free of spectrum.
+For quadratic displacement the second moment below the cut is exponentially small in the reciprocal distance.
+This leaves open changes of rank at points without a gap or without rank continuity.
 
 ## Next Discriminating Step and Decision Conditions
 
@@ -88,3 +92,4 @@ A proof restricted to a direct product must improve the [existing direct-product
 
 [Central support obstruction](../claims/Yin_C_A0788_v1.md#decision-reviewed-maximal-ideals), [successive powers of a central difference](../claims/Yin_C_A0766_v1.md#decision-reviewed-central-coefficients), [first variation and higher scales](../claims/Yin_C_A1080_v1.md#statement) and [R1037](../audits/reviews/Yin_R_A1037_v1.md#finding).
 [Graph convergence and the derivative](../claims/Yin_C_A1083_v1.md#statement) with [R1040](../audits/reviews/Yin_R_A1040_v1.md#finding) and [finite solution systems](../claims/Yin_C_A1086_v1.md#statement) with [R1044](../audits/reviews/Yin_R_A1044_v1.md#finding).
+[R1140](../audits/reviews/Yin_R_A1140_v1.md#finding) checks the displacement estimates and the conditional lower bound for logarithmic tails.

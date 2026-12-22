@@ -1117,6 +1117,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1137](Yin_R_A1137_v2.md#finding) | Symmetric noncommutative spaces, bilateral valuations with central contractions, tracial valuations and parameter pairing rigidity | [v1](Yin_R_A1137_v1.md), [v2](Yin_R_A1137_v2.md) |
 | [Yin_R_A1138](Yin_R_A1138_v1.md#finding) | Trace polynomials of projection classes by rational grids. | [v1](Yin_R_A1138_v1.md) |
 | [Yin_R_A1139](Yin_R_A1139_v1.md#finding) | Stable classes from deformations of finite Laurent matrices. | [v1](Yin_R_A1139_v1.md) |
+| [Yin_R_A1140](Yin_R_A1140_v1.md#finding) | Central displacement, persistence of a spectral gap and logarithmic moments. | [v1](Yin_R_A1140_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

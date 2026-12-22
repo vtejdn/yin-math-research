@@ -671,3 +671,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Mal66 unaudited discovery overview](Mal66/readme.md#unaudited-discovery-overview) | Smooth germs, formal membership in analytic ideals and flatness. |
 | [BM18 unaudited discovery overview](BM18/readme.md#unaudited-discovery-overview) | Magnetic gap labelling and the trace group of a noncommutative torus. |
 | [Rie81 unaudited discovery overview](Rie81/readme.md#unaudited-discovery-overview) | Projections of prescribed trace for an irrational rotation. |
+| [NSV04 unaudited discovery overview](NSV04/readme.md#unaudited-discovery-overview) | Growth of normalized derivatives and quasianalyticity. |
