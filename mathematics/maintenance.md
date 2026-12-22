@@ -19,3 +19,11 @@ Yin needs a local copy of [Kevei's lecture notes dated 8 April 2019](https://www
 [The relevant passages](audits/literature/Kev19/readme.md#yin) were inspected online for attribution in C1220.
 Direct retrieval from the university host failed during TLS negotiation.
 When a complete authorized copy is available, check the date and [contents](literature/contents/Kev19.md), retain it as `Kev19.pdf` and update the local locator.
+
+Yin: Obtain authorized complete local originals of `ER00` (Effros and Ruan, *Operator Spaces*, Oxford University Press, 2000) and `BLM04` (Blecher and Le Merdy, *Operator Algebras and Their Modules*, Oxford University Press, 2004; official OUP Chapter 1 sample already retained as `BLM04--oup-chapter1.pdf`).
+Both monographs are closed-access under Oxford University Press copyright, so no complete legal public PDF was available.
+The [ER00 source notes](audits/literature/ER00/readme.md) and [BLM04 source notes](audits/literature/BLM04/readme.md) retain the verified metadata and current inspection limits; citations in `Yin_T_A0009` remain at book level (or within Chapter 1 for `BLM04`) until complete copies are available.
+
+Yin: Save local copies of the open-access AMS papers `Sti55` ([Proc. Amer. Math. Soc. 6 (1955), no. 2, 211–216](https://www.ams.org/journals/proc/1955-006-02/S0002-9939-1955-0069403-4/)) and `Seg47` ([Bull. Amer. Math. Soc. 53 (1947), no. 2, 73–88](https://www.ams.org/journals/bull/1947-053-02/S0002-9904-1947-08742-5/)) as `Sti55.pdf` and `Seg47.pdf` in `mathematics/literature/pdf/`.
+Both papers are open access on AMS, but automated retrieval encountered anti-bot verification gates on AMS and Project Euclid.
+The [Sti55 source notes](audits/literature/Sti55/readme.md) and [Seg47 source notes](audits/literature/Seg47/readme.md) record the Crossref-verified metadata and inspection limits until local copies are saved.

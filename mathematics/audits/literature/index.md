@@ -710,3 +710,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Hia20/Yin_U004](Hia20/Yin_U004.md#hia20-u004) | Haagerup standard form, relative modular powers for nonfaithful functionals and the shift in Remark 11.9. |
 | [Bic69 unaudited discovery overview](Bic69/readme.md#unaudited-discovery-overview) | Non-separable Takesaki duality via continuous admissible operator fields and affine function identification on the quasi-state space. |
 | [CF13b unaudited discovery overview](CF13b/readme.md#unaudited-discovery-overview) | Triangle removal and the Ruzsa–Szemerédi theorem, with the ordinary graph removal statement and proof approaches in arXiv v1. |
+| [Mun00 source notes](Mun00/readme.md) | 2nd edition topology textbook, product and subspace topologies, and the pointwise convergence topology on $Y^X$ in §46. |
+| [Con90 source notes](Con90/readme.md) | 2nd edition functional analysis textbook, normed, Banach, and Hilbert spaces, bounded operators, adjoints, convexity, and $C^*$-algebras. |
+| [Pau02 source notes](Pau02/readme.md) | Matrix amplifications, completely positive and completely contractive maps in Chapter 3, and rectangular matrix-normed spaces in Chapter 13. |
+| [KR92 source notes](KR92/readme.md) | Identification of the retained local PDF as Kadison–Ringrose Volume IV (exercises for Chapters 6–14), not Volume I. |
+| [BLM04 source notes](BLM04/readme.md) | Crossref-verified metadata and the retained official OUP Chapter 1 sample covering operator spaces, amplifications, and completely positive maps. |
+| [ER00 source notes](ER00/readme.md) | Verified bibliographic metadata for Effros–Ruan (2000) and record of missing local full copy. |
+| [GN43 source notes](GN43/readme.md) | Math-Net.Ru 1943 journal original of Gelfand–Neumark, confirming Theorem 1 and Lemma 1 on pp. 197–199. |
+| [Sti55 source notes](Sti55/readme.md) | Crossref-verified metadata for Stinespring (1955) and record of AMS automated-access gate. |
+| [Seg47 source notes](Seg47/readme.md) | Crossref-verified metadata for Segal (1947) and record of AMS/Project Euclid automated-access gates. |

@@ -8,13 +8,13 @@
 Let $X$ be a set.
 A \emph{preorder} on $X$ is a binary relation $\preceq$ on $X$ that is reflexive ($x\preceq x$ for all $x\in X$) and transitive ($x\preceq y$ and $y\preceq z$ imply $x\preceq z$ for all $x,y,z\in X$).
 When $x\preceq y$, we say that $x$ \emph{precedes} $y$ and that $y$ \emph{dominates} $x$ (or that $x$ is \emph{dominated} by $y$).
-A \emph{partial order} on $X$ is an antisymmetric preorder, that is, a preorder $\preceq$ such that $x\preceq y$ and $y\preceq x$ imply $x=y$ for all $x,y\in X$.
+A \emph{partial order} on $X$ is an antisymmetric preorder, that is, a preorder $\preceq$ such that $x\preceq y$ and $y\preceq x$ imply $x=y$ for all $x,y\in X$ (for partial orders, see \cite{Hun74}).
 \end{definition}
 
 \begin{definition}\label{def:pointwise-topology-order}
-Let $I$ be a set and let $\R^I$ denote the set of all functions $f\colon I\rightarrow\R$.
-The \emph{product topology} on $\R^I$ is the coarsest topology making the evaluation map $f\mapsto f(i)$ continuous for every $i\in I$; for any subset $E\subseteq\R^I$, the subspace topology induced from the product topology on $\R^I$ is called the \emph{pointwise topology} on $E$.
-The \emph{pointwise partial order} on $\R^I$ (and on any subset $E\subseteq\R^I$) is defined by $f\le g$ if and only if $f(i)\le g(i)$ for every $i\in I$.
+Let $I$ be a set and let $Y$ be a topological space, and denote by $Y^I$ the set of all functions $f\colon I\rightarrow Y$.
+The \emph{product topology} on $Y^I$ is the coarsest topology making the evaluation map $f\mapsto f(i)$ continuous for every $i\in I$; for any subset $E\subseteq Y^I$, the subspace topology induced from the product topology on $Y^I$ is called the \emph{pointwise topology} on $E$ (see \cite{Mun00}).
+When $Y=\R$, the \emph{pointwise partial order} on $\R^I$ (and on any subset $E\subseteq\R^I$) is defined by $f\le g$ if and only if $f(i)\le g(i)$ for every $i\in I$.
 \end{definition}
 
 \section{Rings, Matrices, and Algebras}
@@ -22,7 +22,7 @@ The \emph{pointwise partial order} on $\R^I$ (and on any subset $E\subseteq\R^I$
 
 \begin{definition}\label{def:center-of-ring}
 Let $\cR$ be a unital associative ring.
-The \emph{center} of $\cR$ is the set
+The \emph{center} of $\cR$ (see \cite{Hun74}) is the set
 \[
  Z(\cR):=\{z\in\cR\mid zr=rz \text{ for all } r\in\cR\}.
 \]
@@ -30,7 +30,7 @@ The \emph{center} of $\cR$ is the set
 
 \begin{definition}\label{def:matrices-over-ring}
 Let $\cR$ be a unital associative ring.
-For integers $p,n\ge 0$, let $M_{p,n}(\cR)$ denote the set of $p\times n$ matrices over $\cR$, where for $p=0$ or $n=0$, $M_{p,n}(\cR)$ consists of the unique empty matrix representing the zero map $\cR^n\rightarrow\cR^p$, and set
+For integers $p,n\ge 0$, let $M_{p,n}(\cR)$ denote the set of $p\times n$ matrices over $\cR$ (see \cite{Hun74}), where for $p=0$ or $n=0$, $M_{p,n}(\cR)$ consists of the unique empty matrix representing the zero map $\cR^n\rightarrow\cR^p$, and set
 \[
  \Mat(\cR):=\bigsqcup_{p,n\ge 0} M_{p,n}(\cR).
 \]
@@ -44,11 +44,17 @@ A \emph{partial permutation matrix} in $M_{p,n}(\cR)$ is a matrix $\Pi=(\pi_{ij}
 \end{definition}
 
 \begin{definition}\label{def:complex-algebra}
-A \emph{unital complex algebra} is a complex vector space $\cA$ equipped with an associative bilinear multiplication $\cA\times\cA\rightarrow\cA$ and a multiplicative identity $1\in\cA$, so that $\cA$ is a unital associative ring with $\lambda a=(\lambda 1)a=a(\lambda 1)$ for all $\lambda\in\C$ and $a\in\cA$.
+A \emph{unital complex algebra} is a complex vector space $\cA$ equipped with an associative bilinear multiplication $\cA\times\cA\rightarrow\cA$ and a multiplicative identity $1\in\cA$, so that $\cA$ is a unital associative ring with $\lambda a=(\lambda 1)a=a(\lambda 1)$ for all $\lambda\in\C$ and $a\in\cA$ (see \cite{Hun74}).
+\end{definition}
+
+\begin{definition}\label{def:matrix-amplification}
+Let $X$ be a complex vector space.
+For integers $p,n\ge 0$, let $M_{p,n}(X)$ denote the complex vector space of $p\times n$ matrices with entries in $X$, where $M_{p,n}(X):=\{0\}$ when $p=0$ or $n=0$.
+For a complex-linear map $\Phi\colon X\rightarrow Y$ between complex vector spaces and integers $p,n\ge 0$, its \emph{$(p,n)$-amplification} is the complex-linear map $\Phi_{p,n}\colon M_{p,n}(X)\rightarrow M_{p,n}(Y)$ defined entrywise by $\Phi_{p,n}((x_{ij})):=(\Phi(x_{ij}))$ when $p,n\ge 1$ and $\Phi_{p,n}(0):=0$ when $p=0$ or $n=0$ (see \cite{ER00,Pau02,BLM04}).
 \end{definition}
 
 \begin{definition}\label{def:star-algebra}
-A \emph{unital complex $*$-algebra} is a unital complex algebra $\cA$ equipped with an \emph{involution} $a\mapsto a^*$, meaning a conjugate-linear map $\cA\rightarrow\cA$ satisfying $(a^*)^*=a$ and $(ab)^*=b^*a^*$ for all $a,b\in\cA$; in particular, $\C$ is a unital complex $*$-algebra under complex conjugation $\lambda^*:=\bar{\lambda}$.
+A \emph{unital complex $*$-algebra} is a unital complex algebra $\cA$ equipped with an \emph{involution} $a\mapsto a^*$, meaning a conjugate-linear map $\cA\rightarrow\cA$ satisfying $(a^*)^*=a$ and $(ab)^*=b^*a^*$ for all $a,b\in\cA$; in particular, $\C$ is a unital complex $*$-algebra under complex conjugation $\lambda^*:=\bar{\lambda}$ (see \cite{Con90,Bla06}).
 For a matrix $A=(a_{ij})\in M_{p,n}(\cA)$ over a unital complex $*$-algebra $\cA$, its \emph{adjoint} is the matrix $A^*\in M_{n,p}(\cA)$ defined by $(A^*)_{ij}:=a_{ji}^*$.
 \end{definition}
 
@@ -58,16 +64,16 @@ An element $a\in\cA$ is \emph{selfadjoint} if $a^*=a$, and we set
 \[
  \cA_{\mathrm{sa}}:=\{a\in\cA\mid a^*=a\}.
 \]
-A \emph{unital $*$-homomorphism} from $\cA$ to $\cB$ is a complex-linear map $\pi\colon\cA\rightarrow\cB$ satisfying $\pi(1)=1$, $\pi(ab)=\pi(a)\pi(b)$, and $\pi(a^*)=\pi(a)^*$ for all $a,b\in\cA$.
+A \emph{unital $*$-homomorphism} from $\cA$ to $\cB$ is a complex-linear map $\pi\colon\cA\rightarrow\cB$ satisfying $\pi(1)=1$, $\pi(ab)=\pi(a)\pi(b)$, and $\pi(a^*)=\pi(a)^*$ for all $a,b\in\cA$ (see \cite{Con90,Bla06}).
 A bijective unital $*$-homomorphism is called a \emph{$*$-isomorphism}.
 \end{definition}
 
-\section{Normed Spaces, Banach Spaces, Hilbert Spaces, and $C^*$-Algebras}
-\label{sec:normed-banach-cstar}
+\section{Normed, Banach, and Hilbert Spaces}
+\label{sec:normed-banach-hilbert}
 
 \begin{definition}\label{def:norm}
 Let $X$ be a complex vector space.
-A \emph{norm} on $X$ is a function $\|\cdot\|\colon X\rightarrow[0,\infty)$ satisfying the following conditions:
+A \emph{norm} on $X$ is a function $\|\cdot\|\colon X\rightarrow[0,\infty)$ satisfying the following conditions (see \cite{Con90}):
 \begin{enumerate}
 \item $\|x\|=0$ if and only if $x=0$;
 \item $\|\lambda x\|=|\lambda|\,\|x\|$ for all $\lambda\in\C$ and $x\in X$;
@@ -78,12 +84,12 @@ A \emph{norm} on $X$ is a function $\|\cdot\|\colon X\rightarrow[0,\infty)$ sati
 \begin{definition}\label{def:banach-space}
 Let $X$ be a complex (or real) vector space equipped with a norm $\|\cdot\|$, where a norm on a real vector space satisfies conditions (1)--(3) of Definition~\ref{def:norm} for real scalars $\lambda\in\R$.
 A sequence $(x_k)_{k\ge 1}$ in $X$ \emph{converges} to $x\in X$ if $\lim_{k\rightarrow\infty}\|x_k-x\|=0$, and is a \emph{Cauchy sequence} if for every $\varepsilon>0$ there exists an integer $N\ge 1$ such that $\|x_k-x_\ell\|<\varepsilon$ for all $k,\ell\ge N$.
-The norm $\|\cdot\|$ is \emph{complete}, and $(X,\|\cdot\|)$ is called a \emph{Banach space}, if every Cauchy sequence in $X$ converges to some element of $X$.
+The norm $\|\cdot\|$ is \emph{complete}, and $(X,\|\cdot\|)$ is called a \emph{Banach space}, if every Cauchy sequence in $X$ converges to some element of $X$ (see \cite{Con90}).
 A map $\Phi\colon X\rightarrow Y$ between normed vector spaces is \emph{isometric} (or an \emph{isometry}) if $\|\Phi(x)-\Phi(y)\|=\|x-y\|$ for all $x,y\in X$.
 \end{definition}
 
 \begin{definition}\label{def:hilbert-space}
-A complex \emph{Hilbert space} is a complex vector space $\cH$ equipped with an inner product $\langle\cdot,\cdot\rangle\colon\cH\times\cH\rightarrow\C$, linear in the first variable and conjugate-linear in the second, that is complete with respect to the induced norm $\|x\|:=\langle x,x\rangle^{1/2}$.
+A complex \emph{Hilbert space} is a complex vector space $\cH$ equipped with an inner product $\langle\cdot,\cdot\rangle\colon\cH\times\cH\rightarrow\C$, linear in the first variable and conjugate-linear in the second, that is complete with respect to the induced norm $\|x\|:=\langle x,x\rangle^{1/2}$ (see \cite{Con90,Bla06}).
 For complex Hilbert spaces $\cH_1$ and $\cH_2$, let $\cB(\cH_1,\cH_2)$ denote the complex vector space of bounded linear operators $T\colon\cH_1\rightarrow\cH_2$, equipped with the operator norm
 \[
  \|T\|_{\cB(\cH_1,\cH_2)}:=\sup\{\|Tx\|\mid x\in\cH_1,\ \|x\|\le 1\},
@@ -92,14 +98,41 @@ write $T^*\in\cB(\cH_2,\cH_1)$ for the \emph{adjoint} of $T$ determined by $\lan
 Given a family $(\cH_i)_{i\in I}$ of complex Hilbert spaces, its \emph{Hilbert-space direct sum} $\bigoplus_{i\in I}\cH_i$ is the Hilbert space of families $x=(x_i)_{i\in I}\in\prod_{i\in I}\cH_i$ satisfying $\sum_{i\in I}\|x_i\|^2<\infty$, with inner product $\langle x,y\rangle:=\sum_{i\in I}\langle x_i,y_i\rangle$.
 \end{definition}
 
+\section{Matrix-Normed Spaces}
+\label{sec:matrix-normed-spaces}
+
+\begin{definition}\label{def:matrix-normed-space}
+A \emph{matrix-normed space} is a complex vector space $X$ equipped, for each pair of integers $p,n\ge 0$, with a norm $\|\cdot\|$ on the matrix space $M_{p,n}(X)$ of Definition~\ref{def:matrix-amplification}; it is \emph{complete} if $M_{p,n}(X)$ is a Banach space for all $p,n\ge 0$ (for matrix-normed and operator spaces with additional compatibility axioms, see \cite{ER00,Pau02,BLM04}).
+\end{definition}
+
+\begin{definition}\label{def:complete-contraction-isometry}
+Let $X$ and $Y$ be matrix-normed spaces and let $\Phi\colon X\rightarrow Y$ be a complex-linear map, with $(p,n)$-amplifications $\Phi_{p,n}\colon M_{p,n}(X)\rightarrow M_{p,n}(Y)$ as in Definition~\ref{def:matrix-amplification}.
+We say that $\Phi$ is \emph{completely contractive} if $\|\Phi_{p,n}(A)\|\le\|A\|$ for all $p,n\ge 0$ and $A\in M_{p,n}(X)$, and \emph{completely isometric} if $\|\Phi_{p,n}(A)\|=\|A\|$ for all $p,n\ge 0$ and $A\in M_{p,n}(X)$ (see \cite{ER00,Pau02,BLM04}).
+\end{definition}
+
+\section{$C^*$-Algebras, States, and Completely Positive Maps}
+\label{sec:cstar-states-cp}
+
 \begin{definition}\label{def:cstar-algebra}
 A \emph{unital $C^*$-algebra} is a unital complex $*$-algebra $\cA$ equipped with a complete norm $\|\cdot\|\colon\cA\rightarrow[0,\infty)$ satisfying $\|1\|=1$, $\|ab\|\le\|a\|\,\|b\|$, and
 \[
  \|a^*a\|=\|a\|^2
 \]
-for all $a,b\in\cA$.
+for all $a,b\in\cA$ (see \cite{GN43,Con90,Bla06}).
 An element $a$ of a unital $C^*$-algebra $\cA$ is \emph{positive} if $a=b^*b$ for some $b\in\cA$, and we set $\cA_+:=\{b^*b\mid b\in\cA\}$.
 A unital $C^*$-algebra $\cA$ is \emph{commutative} if $ab=ba$ for all $a,b\in\cA$.
+\end{definition}
+
+\begin{definition}\label{def:state-space}
+Let $\cA$ be a unital $C^*$-algebra.
+A \emph{state} on $\cA$ is a complex-linear functional $\varphi\colon\cA\rightarrow\C$ satisfying $\varphi(1)=1$ and $\varphi(a)\ge 0$ for all $a\in\cA_+$.
+The \emph{state space} of $\cA$ is the set $S(\cA)$ of all states on $\cA$, regarded as a subset of $\C^{\cA}$ equipped with the pointwise topology of Definition~\ref{def:pointwise-topology-order}, where $\C$ carries its usual norm topology (see \cite{Seg47,Con90,Bla06,AS01}).
+\end{definition}
+
+\begin{definition}\label{def:completely-positive-map}
+Let $\cA$ and $\cB$ be unital $C^*$-algebras.
+For each integer $n\ge 1$, set $M_{n,n}(\cA)_+:=\{B^*B\mid B\in M_{n,n}(\cA)\}$ and $M_{n,n}(\cB)_+:=\{C^*C\mid C\in M_{n,n}(\cB)\}$.
+A complex-linear map $\Phi\colon\cA\rightarrow\cB$ is \emph{completely positive} if its $(n,n)$-amplification $\Phi_{n,n}$ of Definition~\ref{def:matrix-amplification} satisfies $\Phi_{n,n}(A)\in M_{n,n}(\cB)_+$ for every integer $n\ge 1$ and every $A\in M_{n,n}(\cA)_+$, and \emph{unital completely positive} if in addition $\Phi(1)=1$ (see \cite{Sti55,Pau02,Bla06,BLM04}).
 \end{definition}
 
 \section{Convexity and Spaces of Continuous Functions}
@@ -108,17 +141,17 @@ A unital $C^*$-algebra $\cA$ is \emph{commutative} if $ab=ba$ for all $a,b\in\cA
 \begin{definition}\label{def:convex-affine}
 Let $E$ be a real vector space.
 A subset $K\subseteq E$ is \emph{convex} if $tx+(1-t)y\in K$ for all $x,y\in K$ and $t\in[0,1]$.
-An element $x\in K$ of a convex set $K\subseteq E$ is an \emph{extreme point} of $K$ if whenever $x=ty+(1-t)z$ with $y,z\in K$ and $t\in(0,1)$, one has $y=z=x$; the set of all extreme points of $K$ is denoted by $\partial_{\mathrm{e}} K$.
+An element $x\in K$ of a convex set $K\subseteq E$ is an \emph{extreme point} of $K$ if whenever $x=ty+(1-t)z$ with $y,z\in K$ and $t\in(0,1)$, one has $y=z=x$; the set of all extreme points of $K$ is denoted by $\partial_{\mathrm{e}} K$ (see \cite{Alf71,Con90}).
 Given a convex set $K\subseteq E$ and a real or complex vector space $F$, a map $f\colon K\rightarrow F$ is \emph{affine} if
 \[
  f\bigl(tx+(1-t)y\bigr)=tf(x)+(1-t)f(y)
 \]
-for all $x,y\in K$ and $t\in[0,1]$.
+for all $x,y\in K$ and $t\in[0,1]$ (see \cite{Alf71}).
 \end{definition}
 
 \begin{definition}\label{def:continuous-and-affine-functions}
 Let $X$ be a non-empty compact Hausdorff topological space.
-We denote by $C(X)$ the set of all continuous functions $f\colon X\rightarrow\C$ (where $\C$ carries its usual Euclidean norm topology), equipped with pointwise addition, scalar multiplication, multiplication, multiplicative identity $1(x):=1$, involution $f^*(x):=\overline{f(x)}$ ($x\in X$), and the \emph{supremum norm}
+We denote by $C(X)$ the set of all continuous functions $f\colon X\rightarrow\C$ (where $\C$ carries its usual Euclidean norm topology), equipped with pointwise addition, scalar multiplication, multiplication, multiplicative identity $1(x):=1$, involution $f^*(x):=\overline{f(x)}$ ($x\in X$), and the \emph{supremum norm} (see \cite{Con90,Bla06})
 \[
  \|f\|_\infty:=\sup_{x\in X}|f(x)|.
 \]
@@ -126,7 +159,7 @@ When $K$ is a non-empty convex subset of a real vector space equipped with a com
 \[
  \Aff(K):=\bigl\{f\in C(K)\mid f \text{ is affine}\bigr\}
 \]
-the complex vector space of continuous complex-valued affine functions on $K$, equipped with the restriction of the involution $f\mapsto f^*$ and the supremum norm $\|\cdot\|_\infty$, and set
+the complex vector space of continuous complex-valued affine functions on $K$ (see \cite{Alf71,AS01}), equipped with the restriction of the involution $f\mapsto f^*$ and the supremum norm $\|\cdot\|_\infty$, and set
 \[
  \Aff_{\R}(K):=\bigl\{f\in\Aff(K)\mid f(x)\in\R \text{ for all } x\in K\bigr\}.
 \]
