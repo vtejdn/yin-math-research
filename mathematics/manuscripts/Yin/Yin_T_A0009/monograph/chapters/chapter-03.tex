@@ -12,29 +12,8 @@ A \emph{matrix-normed algebra} is a unital complex algebra $\cA$ equipped, for e
 for all integers $p,n,m\ge 0$, all $A\in M_{p,n}(\cA)$, and all $B\in M_{n,m}(\cA)$.
 \end{definition}
 
-\begin{example}\label{ex:matrix-normed-space}
-For any matrix-normed algebra $\cA$, take $s=1$, define the row domination $\preceq_{\mathrm{r}}$ on $\bigsqcup_{n\ge 0} M_{p,n}(\cA)$ ($p\ge 0$) by setting, for $A\in M_{p,n}(\cA)$ and $B\in M_{p,m}(\cA)$,
-\begin{equation}\label{eq:normed-row-preorder}
- A\preceq_{\mathrm{r}} B \iff \|Y(A\oplus I_r)\|\le\|Y(B\oplus I_r)\| \quad\text{for all } q,r\ge 0 \text{ and } Y\in M_{q,p+r}(\cA),
-\end{equation}
-and define the column domination $\preceq_{\mathrm{c}}$ on $\bigsqcup_{p\ge 0} M_{p,n}(\cA)$ ($n\ge 0$) by setting, for $A\in M_{p,n}(\cA)$ and $B\in M_{q,n}(\cA)$,
-\begin{equation}\label{eq:normed-column-preorder}
- A\preceq_{\mathrm{c}} B \iff \|(A\oplus I_r)X\|\le\|(B\oplus I_r)X\| \quad\text{for all } m,r\ge 0 \text{ and } X\in M_{n+r,m}(\cA).
-\end{equation}
-\end{example}
-
 \section{$C^*$-Algebras and the Noncommutative Gelfand Theorem}
 \label{sec:cstar-gelfand}
-
-\begin{definition}\label{def:cstar-algebra}
-A \emph{unital $C^*$-algebra} is a unital complex $*$-algebra $\cA$ equipped with a complete norm $\|\cdot\|\colon\cA\rightarrow[0,\infty)$ satisfying $\|1\|=1$, $\|ab\|\le\|a\|\,\|b\|$, and
-\[
- \|a^*a\|=\|a\|^2
-\]
-for all $a,b\in\cA$.
-An element $a$ of a unital $C^*$-algebra $\cA$ is \emph{positive} if $a=b^*b$ for some $b\in\cA$, and we set $\cA_+:=\{b^*b\mid b\in\cA\}$.
-A unital $C^*$-algebra $\cA$ is \emph{commutative} if $ab=ba$ for all $a,b\in\cA$.
-\end{definition}
 
 For every non-empty compact Hausdorff topological space $X$, the algebra $C(X)$ of Definition~\ref{def:continuous-and-affine-functions} is a commutative unital $C^*$-algebra.
 
@@ -42,10 +21,25 @@ For every non-empty compact Hausdorff topological space $X$, the algebra $C(X)$ 
 Let $\cA$ be a unital $C^*$-algebra.
 For every integer $n\ge 1$, the unital complex $*$-algebra $M_{n,n}(\cA)$ admits a unique norm $\|\cdot\|$ making $M_{n,n}(\cA)$ a unital $C^*$-algebra, coinciding at $n=1$ with the given norm on $\cA$.
 Defining $\|A\|:=\|A^*A\|^{1/2}$ for $A\in M_{p,n}(\cA)$ when $p,n\ge 1$ and $\|A\|:=0$ when $p=0$ or $n=0$ equips $\cA$ with the structure of a matrix-normed algebra in the sense of Definition~\ref{def:matrix-normed-algebra}.
-With respect to these canonical matrix $C^*$-norms, the unit-scale noncommutative space $(\cA,1,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})$ of Example~\ref{ex:matrix-normed-space} coincides with the unit-scale noncommutative space of Example~\ref{ex:quadratic-space}.
+With respect to these canonical matrix $C^*$-norms, the unit-scale noncommutative space $(\cA,1,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})$ of Example~\ref{ex:quadratic-space} is characterized by norm compatibility in the following equivalent ways:
+\begin{enumerate}
+\item[\textup{(1)}] for all integers $p,n,m\ge 0$ and all $A\in M_{p,n}(\cA)$, $B\in M_{p,m}(\cA)$,
+\[
+ A\preceq_{\mathrm{r}} B
+ \iff
+ \|YA\|\le\|YB\| \quad\text{for all } q\ge 0 \text{ and } Y\in M_{q,p}(\cA),
+\]
+and for all integers $p,q,n\ge 0$ and all $A\in M_{p,n}(\cA)$, $B\in M_{q,n}(\cA)$,
+\[
+ A\preceq_{\mathrm{c}} B
+ \iff
+ \|AX\|\le\|BX\| \quad\text{for all } m\ge 0 \text{ and } X\in M_{n,m}(\cA);
+\]
+\item[\textup{(2)}] $(\cA,1,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})$ is the largest (with respect to inclusion of relations) unit-scale noncommutative space structure on $\cA$ whose row and column dominations are compatible with the canonical matrix $C^*$-norms in the sense that $A\preceq_{\mathrm{r}} B\implies\|A\|\le\|B\|$ and $A\preceq_{\mathrm{c}} B\implies\|A\|\le\|B\|$ for all comparable matrices $A,B\in\Mat(\cA)$.
+\end{enumerate}
 \end{proposition}
 
-For a unital $C^*$-algebra $\cA$, we denote by $(\cA,1,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})$ the common unit-scale noncommutative space of Proposition~\ref{prop:cstar-matrix-normed-space} and set
+For a unital $C^*$-algebra $\cA$, we denote by $(\cA,1,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})$ the unit-scale noncommutative space of Example~\ref{ex:quadratic-space} (characterized by Proposition~\ref{prop:cstar-matrix-normed-space}) and set
 \[
  \Spec(\cA):=\Spec(\cA,1,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}}).
 \]

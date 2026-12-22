@@ -62,8 +62,8 @@ A \emph{unital $*$-homomorphism} from $\cA$ to $\cB$ is a complex-linear map $\p
 A bijective unital $*$-homomorphism is called a \emph{$*$-isomorphism}.
 \end{definition}
 
-\section{Normed and Banach Spaces}
-\label{sec:normed-banach-spaces}
+\section{Normed Spaces, Banach Spaces, and $C^*$-Algebras}
+\label{sec:normed-banach-cstar}
 
 \begin{definition}\label{def:norm}
 Let $X$ be a complex vector space.
@@ -80,6 +80,16 @@ Let $X$ be a complex (or real) vector space equipped with a norm $\|\cdot\|$, wh
 A sequence $(x_k)_{k\ge 1}$ in $X$ \emph{converges} to $x\in X$ if $\lim_{k\rightarrow\infty}\|x_k-x\|=0$, and is a \emph{Cauchy sequence} if for every $\varepsilon>0$ there exists an integer $N\ge 1$ such that $\|x_k-x_\ell\|<\varepsilon$ for all $k,\ell\ge N$.
 The norm $\|\cdot\|$ is \emph{complete}, and $(X,\|\cdot\|)$ is called a \emph{Banach space}, if every Cauchy sequence in $X$ converges to some element of $X$.
 A map $\Phi\colon X\rightarrow Y$ between normed vector spaces is \emph{isometric} (or an \emph{isometry}) if $\|\Phi(x)-\Phi(y)\|=\|x-y\|$ for all $x,y\in X$.
+\end{definition}
+
+\begin{definition}\label{def:cstar-algebra}
+A \emph{unital $C^*$-algebra} is a unital complex $*$-algebra $\cA$ equipped with a complete norm $\|\cdot\|\colon\cA\rightarrow[0,\infty)$ satisfying $\|1\|=1$, $\|ab\|\le\|a\|\,\|b\|$, and
+\[
+ \|a^*a\|=\|a\|^2
+\]
+for all $a,b\in\cA$.
+An element $a$ of a unital $C^*$-algebra $\cA$ is \emph{positive} if $a=b^*b$ for some $b\in\cA$, and we set $\cA_+:=\{b^*b\mid b\in\cA\}$.
+A unital $C^*$-algebra $\cA$ is \emph{commutative} if $ab=ba$ for all $a,b\in\cA$.
 \end{definition}
 
 \section{Convexity and Spaces of Continuous Functions}
