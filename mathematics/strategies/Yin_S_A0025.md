@@ -153,7 +153,10 @@ For the torsion-free family a promising test of a proposed finite-list estimate 
    A successful test would disprove uniformity even if the residual coefficients were too large for the direct determinant estimate.
    [C1273](../claims/Yin_C_A1273_v1.md#decision-reviewed-two-incidence-graphs) excludes a single such modulus with integral data of small coefficient norm at bounded intermediate width when both pair multiplicities and the number of six-cycles through each edge on one side stay bounded.
    Arbitrarily long multipliers cannot change that restriction.
-   In particular the next construction must allow repeated pairs on at least one side or many six-cycles on both, or must combine different multipliers in the least common multiple test.
+   For the simultaneous steps of [C605](../claims/Yin_C_A0605_v1.md#application-to-signed-cancellations-and-limits), [C1276](../claims/Yin_C_A1276_v1.md#decision-reviewed-vertex-weights) allows arbitrary weights on the outgoing edges of each left vertex.
+   With the same two balanced lists, unit coefficients on the right, and units on a positive fraction on the left at every modulus, varying the active vertices cannot give a superpolynomial least common multiple in the alphabet size.
+   Test whether rare letters can carry the needed corrections on both sides while preserving the strict spectral inequalities and the group realization, or whether the different moduli can use genuinely different lists with the same collected right side.
+   The size target remains [C605 (3)](../claims/Yin_C_A0605_v1.md#a-common-row) before attempting to put an unbounded sequence of losses into one matrix.
 2. **The last compression in the case of integral ranks.**
    Separate the use of exact bit projections to encode the finite circuits from their use to place a sequence of tests in disjoint intervals.
    A substitute for either use must retain enough positive spectral mass after the loss in scale.

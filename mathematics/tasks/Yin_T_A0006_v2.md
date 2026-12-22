@@ -105,6 +105,13 @@ The estimate limits the gain from one factor \(1/q\).
 It does not control the sum of an unbounded number of losses.
 See [R1224](../audits/reviews/Yin_R_A1224_v1.md#finding).
 
+For the paired steps of [C605](../claims/Yin_C_A0605_v1.md#application-to-signed-cancellations-and-limits), allow the weight to vary over all the outgoing edges at each left vertex.
+Under the balanced incidence hypotheses of [C1276](../claims/Yin_C_A1276_v1.md#decision-reviewed-vertex-weights), fix an integral right target of height \(H\) nonzero on a fixed positive fraction of the right vertices.
+For each \(\epsilon>0\) and all sufficiently large alphabet sizes \(m\), outside left vertices of probability at most \(\epsilon\), the possible additive orders at each vertex divide a common integer of size \(O_\epsilon(H\sqrt m)\) for that vertex across all moduli.
+On the same two lists with \(m\) letters, even varying the right coefficients among units gives a polynomial bound in \(m\) on the least common multiple if at least a fixed positive fraction of left vertices use units at each modulus.
+[R1227](../audits/reviews/Yin_R_A1227_v1.md#finding) checks the conditional application, including one common exceptional pair.
+This leaves open the case of very unequal frequencies and changes of the lists.
+
 ## A test using denominators
 
 [C1272](../claims/Yin_C_A1272_v1.md#decision-reviewed-congruence-test) gives an arithmetic way to disprove uniformity.
