@@ -1172,6 +1172,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1192](Yin_R_A1192_v1.md#finding) | Verified descent of the value group to separated cosets, including simultaneous denominators and leading coefficients. | [v1](Yin_R_A1192_v1.md) |
 | [Yin_R_A1193](Yin_R_A1193_v1.md#finding) | Verified the counter elimination on both sides of the inverse and the squared norm estimate averaged over positions. | [v1](Yin_R_A1193_v1.md) |
 | [Yin_R_A1194](Yin_R_A1194_v1.md#finding) | Verified the realization of integrable tails with bounded threshold shifts and exponentially small errors on solvable groups. | [v1](Yin_R_A1194_v1.md) |
+| [Yin_R_A1195](Yin_R_A1195_v1.md#finding) | Verified the shift and positivity criterion at all finite orders and the necessary condition on invariant subspaces. | [v1](Yin_R_A1195_v1.md) |
+| [Yin_R_A1196](Yin_R_A1196_v1.md#finding) | Verified the two possible orders for layers of size two and the forced subdivision for the indicated indecomposables at odd orders. | [v1](Yin_R_A1196_v1.md) |
+| [Yin_R_A1197](Yin_R_A1197_v1.md#finding) | Verified the complete classification of indecomposable modules with two-dimensional top at arbitrary finite order. | [v1](Yin_R_A1197_v1.md) |
+| [Yin_R_A1198](Yin_R_A1198_v1.md#finding) | Verified uniseriality, the classification for distinct cyclic dimensions and the full test for modules with at most two generators. | [v1](Yin_R_A1198_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

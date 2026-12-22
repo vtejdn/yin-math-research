@@ -85,6 +85,14 @@ Two generators already give a five-dimensional failure of realization despite ev
 It is \(5/6\), attained by adjoining a trivial summand.
 Six matrix ranks bound the coefficient even if the remaining rank is arbitrary.
 The same argument for longer chains estimates the dimensions of images after taking a quotient by a solution space.
+[C1244](../claims/Yin_C_A1244_v1.md#decision-reviewed-positive-layer) uses a scalar that varies with the observation scale to identify the powers of the augmentation ideal at either extremal dimension.
+It tests realizability by a shift and positivity on one layer when the endomorphism algebra acts completely reducibly there.
+[C1245](../claims/Yin_C_A1245_v1.md#decision-reviewed-doubled-order) allows a second subdivision when that action has a nilpotent ideal.
+For an indecomposable module with a two-dimensional top at order \(q\), [C1246](../claims/Yin_C_A1246_v1.md#decision-reviewed-top-two) leaves only dimensions \(2q\) and \(2q-1\).
+In the latter case one scalar arc must work.
+[C1247](../claims/Yin_C_A1247_v1.md#decision-reviewed-cyclic-summands) completes the test for all modules at the trivial character with top dimension at most two.
+For any sum of cyclic modules the first layer that branches violates one of the Gram rank symmetries.
+Distinct dimensions then force separate scalar arcs.
 Test whether a version with powers of a prime in place of the real scalars gives extra inequalities for the compatible ranks of C663.
 
 [C1203](../claims/Yin_C_A1203_v1.md#decision-reviewed-integral-frames) tests the desired bound by comparing the integer energies of two finite lists of columns over the product with the constraint \(VV^*=cI\).
