@@ -16,6 +16,7 @@ This project directory collects manuscripts associated with `Yin_T_A0009`.
 The monograph draft follows Yin's [author-wide writing policy](../../../../profiles/Yin/writing/readme.md) and [terminology and notation](../../../../profiles/Yin/terminology.md), subject to Yin's explicit instructions to collect foundational definitions in Chapter 0 and to state only the definitions of noncommutative spaces (with the two principal examples), valuations and spectra, and tracial valuations and tracial spectra across Sections 1.1--1.3 of Chapter 1.
 The designated style models for this monograph are `MSY23` ([MSY23 presentation observations](../../../audits/literature/MSY23/readme.md#presentation-observations)) and Yin's rationality-criteria manuscript for `Yin_T_F0001` ([Yin_T_F0001 manuscript](../Yin_T_F0001/paper/main.tex), *Rationality criteria of affiliated operators*).
 The TeX entry uses `amsbook` (`11pt,reqno`), `\date{\today}`, author byline for `Sheng Yin` with affiliation and email, defining equality `:=`, unboxed displayed equations, and definition environments without bracketed titles.
+By default throughout this monograph, $p,q$ denote matrix row counts and $n,m$ denote matrix column counts (as in $M_{p,n}(A)$ and $M_{q,m}(A)$).
 No local PDF compilation or bibliography is attached yet; compilation awaits explicit authorization.
 
 ## Mathematical Provenance
