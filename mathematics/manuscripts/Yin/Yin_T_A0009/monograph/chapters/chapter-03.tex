@@ -1,0 +1,24 @@
+\chapter{Noncommutative Analytic Spaces}
+\label{ch:analytic-spaces}
+
+\section{Matrix-Normed Algebras}
+\label{sec:matrix-normed-algebras}
+
+\begin{definition}\label{def:matrix-normed-algebra}
+A \emph{matrix-normed algebra} is a unital complex algebra $\cA$ equipped, for each pair of integers $p,n\ge 0$, with a norm $\|\cdot\|$ on the complex vector space $M_{p,n}(\cA)$ satisfying $\|1\|=1$ for the unit $1\in M_{1,1}(\cA)$ and
+\[
+ \|AB\|\le\|A\|\,\|B\|
+\]
+for all integers $p,k,n\ge 0$, all $A\in M_{p,k}(\cA)$, and all $B\in M_{k,n}(\cA)$.
+\end{definition}
+
+\begin{example}\label{ex:matrix-normed-space}
+For any matrix-normed algebra $\cA$, take $e=1$, define the preorder $\preceq_{\mathrm{c}}$ on $\bigsqcup_{p\ge 0} M_{p,n}(\cA)$ ($n\ge 0$) by setting, for $A\in M_{p,n}(\cA)$ and $B\in M_{q,n}(\cA)$,
+\begin{equation}\label{eq:normed-column-preorder}
+ A\preceq_{\mathrm{c}} B \iff \|AX\|\le\|BX\| \quad\text{for all } k\ge 0 \text{ and } X\in M_{n,k}(\cA),
+\end{equation}
+and define the preorder $\preceq_{\mathrm{r}}$ on $\bigsqcup_{n\ge 0} M_{p,n}(\cA)$ ($p\ge 0$) by setting, for $A\in M_{p,n}(\cA)$ and $B\in M_{p,m}(\cA)$,
+\begin{equation}\label{eq:normed-row-preorder}
+ A\preceq_{\mathrm{r}} B \iff \|YA\|\le\|YB\| \quad\text{for all } k\ge 0 \text{ and } Y\in M_{k,p}(\cA).
+\end{equation}
+\end{example}

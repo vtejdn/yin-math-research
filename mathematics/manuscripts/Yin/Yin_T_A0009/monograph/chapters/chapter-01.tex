@@ -8,7 +8,7 @@
 A \emph{noncommutative space} is a quadruple $(\cR,e,\preceq_{\mathrm{c}},\preceq_{\mathrm{r}})$ consisting of a unital associative ring $\cR$, a scalar $e\in\{0,1\}\subset\cR$, for each integer $n\ge 0$ a preorder $\preceq_{\mathrm{c}}$ on $\bigsqcup_{p\ge 0} M_{p,n}(\cR)$, and for each integer $p\ge 0$ a preorder $\preceq_{\mathrm{r}}$ on $\bigsqcup_{n\ge 0} M_{p,n}(\cR)$.
 \end{definition}
 
-We record two principal examples of noncommutative spaces.
+We record three basic examples of noncommutative spaces.
 
 \begin{example}\label{ex:exact-space}
 For any unital associative ring $\cR$, take $e=0$, define the preorder $\preceq_{\mathrm{c}}$ on $\bigsqcup_{p\ge 0} M_{p,n}(\cR)$ ($n\ge 0$) by setting, for $A\in M_{p,n}(\cR)$ and $B\in M_{q,n}(\cR)$,
@@ -29,6 +29,23 @@ For any unital complex $*$-algebra $\cA$, take $e=1$, define the preorder $\prec
 and define the preorder $\preceq_{\mathrm{r}}$ on $\bigsqcup_{n\ge 0} M_{p,n}(\cA)$ ($p\ge 0$) by setting, for $A\in M_{p,n}(\cA)$ and $B\in M_{p,m}(\cA)$,
 \begin{equation}\label{eq:quadratic-row-preorder}
  A\preceq_{\mathrm{r}} B \iff BB^*-AA^*=WW^* \quad\text{for some } s\ge 0 \text{ and } W\in M_{p,s}(\cA).
+\end{equation}
+\end{example}
+
+\begin{example}\label{ex:complex-algebra-space}
+For any unital complex algebra $\cA$, take $e=1$, define the preorder $\preceq_{\mathrm{c}}$ on $\bigsqcup_{p\ge 0} M_{p,n}(\cA)$ ($n\ge 0$) by setting, for $A\in M_{p,n}(\cA)$ and $B\in M_{q,n}(\cA)$,
+\begin{equation}\label{eq:complex-algebra-column-preorder}
+ \begin{aligned}
+  A\preceq_{\mathrm{c}} B \iff A=UB \quad&\text{for some } U\in M_{p,q}(\C),\ s\ge 0,\\
+  &\text{and } Z\in M_{s,q}(\C) \text{ with } I_q-U^*U=Z^*Z,
+ \end{aligned}
+\end{equation}
+and define the preorder $\preceq_{\mathrm{r}}$ on $\bigsqcup_{n\ge 0} M_{p,n}(\cA)$ ($p\ge 0$) by setting, for $A\in M_{p,n}(\cA)$ and $B\in M_{p,m}(\cA)$,
+\begin{equation}\label{eq:complex-algebra-row-preorder}
+ \begin{aligned}
+  A\preceq_{\mathrm{r}} B \iff A=BW \quad&\text{for some } W\in M_{m,n}(\C),\ s\ge 0,\\
+  &\text{and } Z\in M_{m,s}(\C) \text{ with } I_m-WW^*=ZZ^*.
+ \end{aligned}
 \end{equation}
 \end{example}
 

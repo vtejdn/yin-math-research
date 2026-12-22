@@ -5,9 +5,9 @@ Author: Yin (`Sheng Yin`).
 ## Purpose and Inputs
 
 This directory holds the monograph draft **Noncommutative Spaces** inside the [Yin_T_A0009 manuscript project](../readme.md).
-The entry file is [main.tex](main.tex), which currently inputs [chapters/chapter-00.tex](chapters/chapter-00.tex) (Chapter 0: foundational definitions) and [chapters/chapter-01.tex](chapters/chapter-01.tex) (Chapter 1: Section 1.1 on noncommutative spaces and the two principal examples, Section 1.2 on valuations and the spectrum, and Section 1.3 on tracial valuations and the tracial spectrum).
-At the current stage Chapter 1 contains exclusively the definitions of a noncommutative space (with its two principal examples), a valuation and its spectrum, and a tracial valuation and its tracial spectrum, following Yin's explicit instruction.
-Calligraphic letters denote ambient rings and algebras ($\mathcal{R},\mathcal{S}$ for general unital associative rings, $\mathcal{A},\mathcal{B}$ for unital complex $*$-algebras, and $\mathcal{M},\mathcal{N}$ for von Neumann algebras), uppercase Roman letters $A,B,C,D$ are reserved for matrices, and matrix dimensions use $p,q$ for row counts and $n,m$ for column counts by default.
+The entry file is [main.tex](main.tex), which inputs [chapters/chapter-00.tex](chapters/chapter-00.tex) (Chapter 0: foundational definitions), [chapters/chapter-01.tex](chapters/chapter-01.tex) (Chapter 1: Section 1.1 on noncommutative spaces and the three basic examples, Section 1.2 on valuations and the spectrum, and Section 1.3 on tracial valuations and the tracial spectrum), [chapters/chapter-02.tex](chapters/chapter-02.tex) (Chapter 2: Noncommutative Algebraic Spaces), [chapters/chapter-03.tex](chapters/chapter-03.tex) (Chapter 3: Noncommutative Analytic Spaces, with Section 3.1 on matrix-normed algebras and their multiplier-norm noncommutative space example), [chapters/chapter-04.tex](chapters/chapter-04.tex) (Chapter 4: Noncommutative Probability Spaces), and [chapters/chapter-05.tex](chapters/chapter-05.tex) (Chapter 5: Noncommutative Geometric Spaces).
+At the current stage Chapters 1--5 contain exclusively the authorized definitions, basic examples, chapter headings, and Section 3.1's matrix-normed algebra definition and example, following Yin's explicit instructions.
+Calligraphic letters denote ambient rings and algebras ($\mathcal{R},\mathcal{S}$ for general unital associative rings, $\mathcal{A},\mathcal{B}$ for unital complex algebras, $*$-algebras, and matrix-normed algebras, and $\mathcal{M},\mathcal{N}$ for von Neumann algebras), uppercase Roman letters $A,B,C,D$ are reserved for matrices, and matrix dimensions use $p,q$ for row counts and $n,m$ for column counts by default.
 No bibliography file, figures, or external inputs are required yet.
 
 ## Build
@@ -23,5 +23,5 @@ The document uses `amsbook` (`11pt,reqno`), `fontenc`, `lmodern`, `amsmath`, `am
 
 ## Verification Status
 
-TeX source syntax, macro definitions, labels, sentence-oriented layout, and writing-rule compliance for [main.tex](main.tex), [chapters/chapter-00.tex](chapters/chapter-00.tex), and [chapters/chapter-01.tex](chapters/chapter-01.tex) were checked on 2026-12-22 UTC.
+TeX source syntax, macro definitions, labels, sentence-oriented layout, and writing-rule compliance for [main.tex](main.tex) and [chapters/chapter-00.tex](chapters/chapter-00.tex)--[chapters/chapter-05.tex](chapters/chapter-05.tex) were checked on 2026-12-22 UTC.
 Local PDF compilation was not requested in this round and has not been run.
