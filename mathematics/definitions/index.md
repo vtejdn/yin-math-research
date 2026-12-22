@@ -50,6 +50,10 @@ It gives equivalent [positive form coordinates](../claims/Yin_C_A1072_v1.md#quad
 [C1261](../claims/Yin_C_A1261_v1.md#predual-distance-and-projection-distance) compares the predual and projection distances and defines the extremal function for matrix states.
 [C1262](../claims/Yin_C_A1262_v1.md#two-tests-for-subhomogeneity) relates attainment and the modulus on a fixed algebra to the largest size of its matrix units.
 [C1263](../claims/Yin_C_A1263_v1.md#a-single-test-and-all-costs) gives the finite decomposition test for arbitrary marks and the measure on the compact ratio interval.
+[C1264](../claims/Yin_C_A1264_v1.md#three-tests-with-finite-corners) distinguishes convergence along every exhaustion by projections of finite weight from monotone recovery.
+[C1265](../claims/Yin_C_A1265_v1.md#two-weights-and-an-intervening-trace) defines the additive error of comparison on contractions and computes it via a trace.
+[C1266](../claims/Yin_C_A1266_v1.md#orbit-separation-and-the-commutator) gives the variational formula for the supremal distance between two unitary orbits of selfadjoint functionals.
+[C1267](../claims/Yin_C_A1267_v1.md#a-scalar-minimization-and-the-factor-tests) records the scalar threshold and the two integrable tails for factors.
 [C1106](../claims/Yin_C_A1106_v1.md#optimal-law-and-optimal-projections) gives one spectral family for all weighted rank losses and [an iteration recovering both the law and the projections](../claims/Yin_C_A1106_v1.md#an-iteration-with-bounded-inverses).
 [C1111](../claims/Yin_C_A1111_v1.md#graph-families) describes the quadratic points without the condition at zero by dimensions of graphs and their orthogonality relations, including [both endpoint masses](../claims/Yin_C_A1111_v1.md#vertical-and-horizontal-parts).
 [C1115](../claims/Yin_C_A1115_v1.md#graph-laws-on-a-regular-closure) describes these laws on a regular closure using traces on its bounded algebra and identifies [the effect of central changes of density](../claims/Yin_C_A1115_v1.md#changing-the-trace).

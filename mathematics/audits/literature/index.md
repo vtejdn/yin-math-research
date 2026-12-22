@@ -698,6 +698,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [AJ24 unaudited discovery overview](AJ24/readme.md#unaudited-discovery-overview) | Nussbaum–Szkoła distributions, quantum divergences and the total variation convention. |
 | [Tar15 unaudited discovery overview](Tar15/readme.md#unaudited-discovery-overview) | Parallel sum on a common form domain via orthogonal projection and the distinction between the quadratic form and its square root. |
 | [MV74 unaudited discovery overview](MV74/readme.md#unaudited-discovery-overview) | Hilbert's inequality, the off-diagonal matrix and Schur's constant. |
+| [HKZ91 unaudited discovery overview](HKZ91/readme.md#unaudited-discovery-overview) | Finite-weight projection lattices for faithful normal semifinite weights and the distinction from two-sided ideals. |
+| [MMPZ08 unaudited discovery overview](MMPZ08/readme.md#unaudited-discovery-overview) | Finite-dimensional trace distances between unitary orbits and the factor of one half. |
+| [BHS23 unaudited discovery overview](BHS23/readme.md#unaudited-discovery-overview) | Published abstract on the norm of predual-valued derivations in the semifinite case. |
 | [Hia20/Yin_U001](Hia20/Yin_U001.md#hia20-u001) | Normal weights, Haagerup's characterization and examples in arXiv v1. |
 | [Hia20/Yin_U002](Hia20/Yin_U002.md#hia20-u002) | Relative modular operators, the cocycle convention and the two exponents on p. 64. |
 | [Hia20/Yin_U003](Hia20/Yin_U003.md#hia20-u003) | Trace scaling on the continuous core, Lemma 11.2 and Haagerup \(L^p\) spectral tails. |

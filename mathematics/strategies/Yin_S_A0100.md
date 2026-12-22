@@ -107,6 +107,21 @@ Failure of attainment is possible even with one faithful state on a product of m
 [C1263](../claims/Yin_C_A1263_v1.md#decision-reviewed-single-overlap) removes both finiteness hypotheses on the separate costs of the mark.
 A single overlap in the trace Hilbert space tests whether a finite decomposition exists.
 All approximate fits of a prescribed relative accuracy can be sought in a common norm ball, which also gives continuity of the infimum under increasing nets of weight pairs.
+[C1264](../claims/Yin_C_A1264_v1.md#decision-reviewed-corner-convergence) resolves independence of the exhaustion for any normal semifinite weight.
+Every finite-corner approximation recovers all marked fits exactly when the two finite ideals agree.
+Even eventual boundedness at each finite scalar mark suffices.
+Monotone recovery of the original positive elements is stronger and characterizes traces.
+[C1265](../claims/Yin_C_A1265_v1.md#decision-reviewed-trace-comparison) identifies the two-sided finite ideals in this test precisely as finite ideals of normal semifinite traces, allowing zero on a central summand.
+In type III this permits arbitrary exhaustions only at finite mass.
+For two arbitrary normal weights, the optimal additive comparison error on contractions is the least total mass of two bounded positive corrections permitting an intervening trace.
+The same error is the supremum over unitarily conjugate projections.
+[C1266](../claims/Yin_C_A1266_v1.md#decision-reviewed-orbit-supremum) gives a dual geometric description for selfadjoint functionals on a unital \(C^*\)-algebra or in a von Neumann predual.
+The supremal distance between their unitary orbits is the least sum of distances to one tracial selfadjoint functional.
+For positive inputs the minimizer can be taken positive, with unrestricted mass.
+[C1267](../claims/Yin_C_A1267_v1.md#decision-reviewed-factor-tests) gives the density test on a semifinite factor at infinite mass.
+Both tails \((A-b)_+\) and \((a-A)_+\) must be integrable for some \(0<a\le b<\infty\).
+In type \(\mathrm{II}_\infty\) the density and its inverse can both be unbounded.
+Even for counting measure, convergence of normal weights on every projection need not give convergence on every positive element.
 
 ### Real algebras and orderings
 

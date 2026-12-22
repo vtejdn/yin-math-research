@@ -1192,6 +1192,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1212](Yin_R_A1212_v1.md#finding) | Projection distance between normal states, a sharp lower bound and matching logarithmic orders in matrix size and predual distance. | [v1](Yin_R_A1212_v1.md) |
 | [Yin_R_A1213](Yin_R_A1213_v1.md#finding) | Bounded matrix size characterized by attainment of opposite-square fits or a linear bound on squared projection distances. | [v1](Yin_R_A1213_v1.md) |
 | [Yin_R_A1214](Yin_R_A1214_v1.md#finding) | One overlap for finite decomposability under two arbitrary normal weights, the intrinsic measure and uniform approximate fits in C1263 v1. | [v1](Yin_R_A1214_v1.md) |
+| [Yin_R_A1215](Yin_R_A1215_v1.md#finding) | Recovery by finite corners, two-sided ideals, strong* continuity and the stronger monotone test for a trace in C1264 v1. | [v1](Yin_R_A1215_v1.md) |
+| [Yin_R_A1216](Yin_R_A1216_v1.md#finding) | Exact comparison of two normal weights through a trace, optimal correction masses and unitary projection tests in C1265 v1. | [v1](Yin_R_A1216_v1.md) |
+| [Yin_R_A1217](Yin_R_A1217_v1.md#finding) | Supremum of distances between two unitary orbits, tracial minimizer, commutators and the complex obstruction in C1266 v1. | [v1](Yin_R_A1217_v1.md) |
+| [Yin_R_A1218](Yin_R_A1218_v1.md#finding) | Finite corner tests and their limits for types I, II and III, counting measure and convergence on projections in C1267 v1. | [v1](Yin_R_A1218_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
