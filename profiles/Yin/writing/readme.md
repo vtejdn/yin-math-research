@@ -128,6 +128,7 @@ Such omissions must preserve the validity of the argument and keep hypotheses, d
 Scope: Yin's manuscript writing.
 
 Use an appropriate theorem, proposition, lemma or corollary environment for a result with independent mathematical content and explicit hypotheses and conclusions, or one that needs repeated reference later.
+State definition, theorem, proposition, lemma and corollary environments clearly, keeping their setup, hypotheses and conclusions explicit and focused.
 Keep background, motivation and transitions in ordinary prose; explanations, comparisons and limitations of results may be organized as remarks.
 When a result is already stated fully in the introduction, refer to that statement when presenting its proof in the body and avoid unnecessary repetition.
 
@@ -257,7 +258,7 @@ The existing [background exemptions](../../../framework/rules/preferences.md#sco
 - Ordinary local notation, brief background explanations and auxiliary notions used only locally may remain in prose.
   Permission to explain a simple notion briefly is not a reason to put every definition in ordinary paragraphs.
 - Choose the environment independently of whether the concept is new or established; neither a new name nor a numbered definition implies originality.
-  Closely related definitions may be organized together.
+  Closely related definitions may be organized together, but do not mix unrelated definitions into a single definition environment.
   Follow the document's existing numbering and [semantic-label convention](../../../framework/rules/writing.md#citations-notation-and-versions), using labels such as `def:main-concept`.
 - Write a definition environment without a bracketed optional title: use `\begin{definition}` with its semantic label, not `\begin{definition}[Name]`.
   The name and notation being defined are introduced inside the statement, as [required below](#definition-statements).
@@ -271,7 +272,7 @@ For Yin's manuscripts, apply these presentation choices when drafting definition
 
 - State the objects, ambient structures, parameters, quantifiers and necessary conditions, together with the name and notation being introduced.
   A definition may refer explicitly to a standing setup; do not mechanically repeat assumptions that are already unambiguous there.
-- Keep the defining statement focused.
+- Keep the defining statement clear and focused, without combining unrelated definitions in one definition environment.
   Motivation may precede it; examples, comparisons between conventions and explanations of scope may follow it in prose or a remark.
 - Distinguish the defining conditions from assertions about the resulting objects.
   Existence, well-definedness, equivalence and independence claims that require justification need an argument or a precise applicable citation; placing them in a definition does not establish them.

@@ -7,12 +7,16 @@ A \emph{preorder} on $X$ is a binary relation $\preceq$ on $X$ that is reflexive
 A \emph{partial order} on $X$ is an antisymmetric preorder, that is, a preorder $\preceq$ such that $x\preceq y$ and $y\preceq x$ imply $x=y$ for all $x,y\in X$.
 \end{definition}
 
-\begin{definition}\label{def:matrices-over-ring}
-Let $A$ be a unital associative ring, and write
+\begin{definition}\label{def:center-of-ring}
+Let $A$ be a unital associative ring.
+The \emph{center} of $A$ is the set
 \[
- Z(A):=\{z\in A\mid za=az \text{ for all } a\in A\}
+ Z(A):=\{z\in A\mid za=az \text{ for all } a\in A\}.
 \]
-for the \emph{center} of $A$.
+\end{definition}
+
+\begin{definition}\label{def:matrices-over-ring}
+Let $A$ be a unital associative ring.
 For integers $p,n\ge 0$, let $M_{p,n}(A)$ denote the set of $p\times n$ matrices over $A$, where for $p=0$ or $n=0$, $M_{p,n}(A)$ consists of the unique empty matrix representing the zero map $A^n\rightarrow A^p$, and set
 \[
  \Mat(A):=\bigsqcup_{p,n\ge 0} M_{p,n}(A).
