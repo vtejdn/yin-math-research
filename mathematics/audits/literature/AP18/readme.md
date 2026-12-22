@@ -57,3 +57,10 @@ On 22 December 2026 UTC I checked [Definition 9.1.5 and Proposition 9.1.6, print
 The trace-preserving conditional expectation onto the center is the normal center-valued trace.
 The exercise asks for its characterization using the \(L^2\)-closed convex hull of unitary conjugates.
 [C1219](../../../claims/Yin_C_A1219_v1.md#conditioning-a-matrix-observation) gives the averaging argument used there.
+
+### Expectation as orthogonal projection
+
+On 22 December 2026 UTC I checked the definition, statement and projection argument in [§9.1, Theorem 9.1.2 and Remark 9.1.3, printed pp. 139–140](../../../literature/pdf/AP18.pdf#page=146).
+For a unital von Neumann subalgebra in a tracial von Neumann algebra the unique trace-preserving conditional expectation is the restriction to bounded elements of the orthogonal projection onto the trace square space of the subalgebra.
+This identifies bounded elements in that closed space in [C1290 (4)](../../../claims/Yin_C_A1290_v1.md#keeping-all-other-coordinates-in-the-coefficients).
+I used the theorem with faithful normal tracial states, accepting the projection of the positive cone and the normality criterion used in the proof without checking their proofs anew.

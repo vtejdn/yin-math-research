@@ -1218,6 +1218,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1238](Yin_R_A1238_v1.md#finding) | Logarithmic loss per edge traversal with abelian edge images | [v1](Yin_R_A1238_v1.md) |
 | [Yin_R_A1239](Yin_R_A1239_v1.md#finding) | Finitely presented graph examples with all edge images killed in sofic quotients | [v1](Yin_R_A1239_v1.md) |
 | [Yin_R_A1240](Yin_R_A1240_v1.md#finding) | Cost of restricting scalars at the two ends of an abelian edge | [v1](Yin_R_A1240_v1.md) |
+| [Yin_R_A1241](Yin_R_A1241_v1.md#finding) | Independent diagonal relations for pairs of coordinates and the integer line | [v1](Yin_R_A1241_v1.md) |
+| [Yin_R_A1242](Yin_R_A1242_v1.md#finding) | A radical that cannot be finitely generated at a wreath product | [v1](Yin_R_A1242_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
