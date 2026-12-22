@@ -1243,6 +1243,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1263](Yin_R_A1263_v1.md#finding) | Quantitative conditional cancellation and the corrected family assertion in C1310 v2 | [v1](Yin_R_A1263_v1.md) |
 | [Yin_R_A1264](Yin_R_A1264_v1.md#finding) | Coset subtractions for a minimal failure of a logarithmic bound | [v1](Yin_R_A1264_v1.md) |
 | [Yin_R_A1265](Yin_R_A1265_v1.md#finding) | Common singular tails on the terms of a minimal equation | [v1](Yin_R_A1265_v1.md) |
+| [Yin_R_A1266](Yin_R_A1266_v1.md#finding) | Vertex-injective homomorphisms, the logarithmic cost and passage to intersections | [v1](Yin_R_A1266_v1.md) |
+| [Yin_R_A1267](Yin_R_A1267_v1.md#finding) | Combining centralizers and finite quotient tests at an incidence | [v1](Yin_R_A1267_v1.md) |
+| [Yin_R_A1268](Yin_R_A1268_v1.md#finding) | Simultaneous finite-index, orbit and homomorphism tests at all edges | [v1](Yin_R_A1268_v1.md) |
+| [Yin_R_A1269](Yin_R_A1269_v1.md#finding) | Free groups on permutation sets, quotient tests and their iteration | [v1](Yin_R_A1269_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

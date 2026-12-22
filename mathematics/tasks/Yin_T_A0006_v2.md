@@ -326,6 +326,29 @@ This remains true after multiplying every test by the same arbitrary group.
 The overgroup can be finitely presented if the original restricted product has a countably generated recursive presentation.
 [R1247](../audits/reviews/Yin_R_A1247_v1.md#finding) covers the construction and the individual, simultaneous comparison.
 
+## Homomorphisms faithful on the vertices
+
+For any homomorphism of a graph group injective on each vertex, the [comparison of C1313](../claims/Yin_C_A1313_v1.md#decision-reviewed-vertex-comparison) gives
+\[
+  \operatorname{rk} B\ge\operatorname{rk}\rho B,\qquad
+  \operatorname{rk} B=\operatorname{rk}\rho B
+     \ \Longrightarrow\
+  \mathcal P(B)\ge\mathcal P(\rho B)-(\log 2)\sum_\alpha s_\alpha r_\alpha .
+\]
+Here \(s_\alpha\) counts the edge traversals in a loop and \(r_\alpha\) is the rank of its coefficient matrix.
+The constant is sharp already on the circle.
+A net of such maps eventually separating every finite set gives rank convergence.
+With a common rank denominator on the targets, one sufficiently late image with finite logarithm for each matrix suffices for determinant class.
+This applies in particular to decreasing families of edge groups.
+
+For compatible vertex embeddings into a common group, [C1314](../claims/Yin_C_A1314_v1.md#decision-reviewed-finite-quotients) adds finite quotient tests to the centralizer criterion for transfer of integral ranks and determinant class.
+The quantitative version retains the quotient size bound.
+For individual finiteness [C1315](../claims/Yin_C_A1315_v1.md#decision-reviewed-simultaneous-edges) allows intersections of arbitrarily many finite-index subgroups, and also pairs of homomorphisms agreeing at an edge under the stated mixed product assumptions.
+With complex integral ranks, [C1316](../claims/Yin_C_A1316_v1.md#decision-reviewed-orbit-quotients) allows arbitrary subgroup tests in images built by successive finite and locally indicable quotients and directed unions, including elementary amenable images.
+No product assumption on these images is needed, and the logarithmic assertion can still use rational coefficients.
+The vertex compatibility and both incidence intersections remain essential to the argument.
+See [R1266](../audits/reviews/Yin_R_A1266_v1.md#finding), [R1267](../audits/reviews/Yin_R_A1267_v1.md#finding), [R1268](../audits/reviews/Yin_R_A1268_v1.md#finding) and [R1269](../audits/reviews/Yin_R_A1269_v1.md#finding).
+
 ## Current decision
 
 [Selected decision](#decision-reopened-lower-bounds)

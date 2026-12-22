@@ -84,6 +84,11 @@ The variational tests below remain available when the determinant inequality fai
    For an arbitrary amalgam the remaining difficulty is to make the two embeddings compatible inside a group where selected logarithms are already controlled.
    [C1295](../claims/Yin_C_A1295_v1.md#decision-reviewed-compatible-heights) gives the coefficient-independent cost for compatible groups satisfying the sign and its orbit conditions.
    [C1296](../claims/Yin_C_A1296_v1.md#decision-reviewed-mixed-logarithms) gives the iteration with a fixed factor and a single two-generator test of individual finiteness under the mixed division assumption.
+   [C1313](../claims/Yin_C_A1313_v1.md#decision-reviewed-vertex-comparison) compares to any homomorphism injective on the vertices when the rank is retained, and gives a passage to intersections with a common rank denominator on the approximating graphs.
+   [C1314](../claims/Yin_C_A1314_v1.md#decision-reviewed-finite-quotients) recovers the original rank after a finite quotient twist by combining right translation symmetry with the Fourier supports at each new matrix position.
+   [C1315](../claims/Yin_C_A1315_v1.md#decision-reviewed-simultaneous-edges) permits arbitrary intersections and equalizers under the simultaneous hypotheses there.
+   With complex rank integrality the [free group on a permutation set in C1316](../claims/Yin_C_A1316_v1.md#decision-reviewed-orbit-quotients) extends the tests to all subgroups in elementary amenable images and in the larger class specified there.
+   For an edge with no compatible ambient realization, test whether trivial intersections of distinct conjugates suffice to control the small spectral cuts of each individual row.
 3. **Gaussian-covariance test families on a single injective Gram matrix ([C461](../claims/Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities)).**
    Test explicit sequences of bounded positive covariances $C_m\in M_k(\mathcal N(G))_+^\times$ normalized by $\operatorname{Tr}_G(AC_m)=k$ on candidate $\mathcal S_{\mathrm{fa}}(G)$ injective Gram matrices, incorporating the `C907` short-time calibrations from paused predecessor [Yin_S_A0035](Yin_S_A0035.md#route) and the integral-frame infimum ([C1203](../claims/Yin_C_A1203_v1.md#decision-reviewed-integral-frames)) in [Yin_S_A0025](Yin_S_A0025.md#route).
 
