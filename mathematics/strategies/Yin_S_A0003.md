@@ -101,6 +101,19 @@ The weighted estimate (6) repairs the [rate gap in the first version](../audits/
 For a varying finite span on one coordinate, [C1307](../claims/Yin_C_A1307_v1.md#decision-reviewed-uniform-basis) gives a bounded basis with uniform lower Gram bound after one right multiplication of arbitrarily small prescribed trace loss.
 Low support directions may disappear in this normalization.
 
+[C1310 v2](../claims/Yin_C_A1310_v2.md#decision-reviewed-conditional-tails) treats cancellation among terms in subalgebras pairwise orthogonal off a common part.
+One can subtract corrections in the common algebra summing to zero, with the same choices controlling all logarithmic truncations.
+The variational argument minimizes over both translations in the common algebra and a shared right multiplier.
+For the uniform bound on powers of the positive logarithm under rescaling of the traces, the extra control in v2 is needed in view of the [two-projection obstruction](../audits/reviews/Yin_R_A1262_v1.md#obstruction-for-varying-total-trace).
+The homogeneous truncated estimates apply with arbitrary finite traces.
+
+For either an individual failure or a failure of uniform bounds, [C1311](../claims/Yin_C_A1311_v1.md#decision-reviewed-coset-minimality) takes a minimal matrix by the sum of excess degrees over rows and columns, breaking ties by the number of terms.
+Any genuine splitting of a row by cosets lowers this pair.
+Every column of the inverse on the supports must retain the loss after arbitrary subtraction on one left coset per entry of a common subgroup, unless all cosets contain the whole normalized group.
+[C1312](../claims/Yin_C_A1312_v1.md#decision-reviewed-minimal-tails) compares the singular tails themselves up to bounded absolute error in integral.
+Under integral ranks, shorter nonzero row tests recover the entire tail and have inverses of bounded positive logarithmic integral.
+The resulting independence excludes a fixed rational relation among the terms of a row evaluated on the corresponding inverse column, eventually for each relation along a sequence.
+
 [C1208](../claims/Yin_C_A1208_v1.md#decision-reviewed-lamp-approximation) establishes rank stabilization and uniform logarithmic integrability for arbitrary fixed complex matrices when a line of free abelian lamps is made periodic while retaining the infinite cyclic shift.
 The essential comparison is the [closing estimate for matrix products with overlapping inputs](../claims/Yin_C_A1207_v1.md#decision-reviewed-cyclic-products).
 The estimate compares the modulus of eigenvalues on a circle to singular values on the line.
@@ -130,6 +143,8 @@ For the diagonal test, determine whether the tensor product localization of C128
 In the latter case the issue is the possible infinite descent of positive orders.
 For the higher diagonals, test whether the second alternative of C1304 can occur when the first one fails.
 In particular, can a finite family of generators of the localization radical have no largest scale visible on a nonvanishing proportion of the singular law?
+For the tail left by C1312, test whether the same inverse can satisfy these integral comparisons after changing the row and after repeating the group element on several coordinates.
+In particular, try to combine the bounds on ratios in both directions with the common matrix equations and the group trace.
 For the permutation action of C1306 test whether a finite presentation can imply finite generation of the bimodule of relations modulo squares.
 Even a positive answer there must address the case without a minimum.
 Test first whether projection to the two factors can control cancellations of terms of smaller order in the expansion of a given relation.
