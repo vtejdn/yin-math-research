@@ -1,8 +1,15 @@
 \chapter{Noncommutative Analytic Spaces}
 \label{ch:analytic-spaces}
 
-\section{Matrix-Normed Algebras}
+\section{Matrix-Normed Spaces and Algebras}
 \label{sec:matrix-normed-algebras}
+
+\begin{definition}\label{def:matrix-normed-space}
+Let $X$ be a complex vector space, and for integers $p,n\ge 0$ let $M_{p,n}(X)$ denote the complex vector space of $p\times n$ matrices with entries in $X$, where $M_{p,n}(X):=\{0\}$ when $p=0$ or $n=0$.
+A \emph{matrix-normed space} is a complex vector space $X$ equipped, for each pair of integers $p,n\ge 0$, with a norm $\|\cdot\|$ on $M_{p,n}(X)$; it is \emph{complete} if $M_{p,n}(X)$ is a Banach space for all $p,n\ge 0$.
+For a complex-linear map $\Phi\colon X\rightarrow Y$ between matrix-normed spaces and integers $p,n\ge 0$, its \emph{$(p,n)$-amplification} is the linear map $\Phi_{p,n}\colon M_{p,n}(X)\rightarrow M_{p,n}(Y)$ defined entrywise by $\Phi_{p,n}((x_{ij})):=(\Phi(x_{ij}))$ when $p,n\ge 1$ and $\Phi_{p,n}(0):=0$ when $p=0$ or $n=0$.
+We say that $\Phi$ is \emph{completely contractive} if $\|\Phi_{p,n}(A)\|\le\|A\|$ for all $p,n\ge 0$ and $A\in M_{p,n}(X)$, and \emph{completely isometric} if $\|\Phi_{p,n}(A)\|=\|A\|$ for all $p,n\ge 0$ and $A\in M_{p,n}(X)$.
+\end{definition}
 
 \begin{definition}\label{def:matrix-normed-algebra}
 A \emph{matrix-normed algebra} is a unital complex algebra $\cA$ equipped, for each pair of integers $p,n\ge 0$, with a norm $\|\cdot\|$ on the complex vector space $M_{p,n}(\cA)$ satisfying $\|1\|=1$ for the unit $1\in M_{1,1}(\cA)$, $\|\Pi\|\le 1$ for every partial permutation matrix $\Pi\in\Mat(\cA)$, and
@@ -14,8 +21,6 @@ for all integers $p,n,m\ge 0$, all $A\in M_{p,n}(\cA)$, and all $B\in M_{n,m}(\c
 
 \section{$C^*$-Algebras and the Noncommutative Gelfand Theorem}
 \label{sec:cstar-gelfand}
-
-For every non-empty compact Hausdorff topological space $X$, the algebra $C(X)$ of Definition~\ref{def:continuous-and-affine-functions} is a commutative unital $C^*$-algebra.
 
 \begin{lemma}\label{lem:cstar-matrix-normed-algebra}
 Let $\cA$ be a unital $C^*$-algebra.
@@ -63,23 +68,38 @@ For a unital $C^*$-algebra $\cA$, we denote by $(\cA,1,\preceq_{\mathrm{r}},\pre
  \Spec(\cA):=\Spec(\cA,1,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}}).
 \]
 
-\begin{theorem}[Noncommutative Gelfand theorem]\label{thm:noncommutative-gelfand}
+\begin{definition}\label{def:state-space}
+Let $\cA$ be a unital $C^*$-algebra.
+A \emph{state} on $\cA$ is a complex-linear functional $\varphi\colon\cA\rightarrow\C$ satisfying $\varphi(1)=1$ and $\varphi(a)\ge 0$ for all $a\in\cA_+$.
+The \emph{state space} of $\cA$ is the set $S(\cA)$ of all states on $\cA$, equipped with the coarsest topology making the evaluation map $\varphi\mapsto\varphi(a)$ continuous for every $a\in\cA$.
+\end{definition}
+
+\begin{proposition}\label{prop:cstar-spectrum-state-space}
 Let $\cA$ be a unital $C^*$-algebra.
 Then $\Spec(\cA)$ is a non-empty compact Hausdorff topological space and a convex subset of $\R^{\mathcal{D}_{\mathrm{r}}(\cA)\sqcup\mathcal{D}_{\mathrm{c}}(\cA)}$.
-For each $a\in\cA$, define $\Gamma(a)\colon\Spec(\cA)\rightarrow\C$ by
-\begin{equation}\label{eq:nc-gelfand-transform}
+Moreover, for each $V=(V_{\mathrm{r}},V_{\mathrm{c}})\in\Spec(\cA)$, the formula
+\begin{equation}\label{eq:valuation-to-state}
  \begin{aligned}
-  \Gamma(a)(V):={}&\frac{1}{2}\bigl(V_{\mathrm{r}}(\varnothing,1+a)-V_{\mathrm{r}}(\varnothing,a)-1\bigr)\\
+  \varphi_V(a):={}&\frac{1}{2}\bigl(V_{\mathrm{r}}(\varnothing,1+a)-V_{\mathrm{r}}(\varnothing,a)-1\bigr)\\
   &+\frac{\mathrm{i}}{2}\bigl(V_{\mathrm{r}}(\varnothing,1-\mathrm{i}a)-V_{\mathrm{r}}(\varnothing,-\mathrm{i}a)-1\bigr)
  \end{aligned}
 \end{equation}
-for $V=(V_{\mathrm{r}},V_{\mathrm{c}})\in\Spec(\cA)$, where $\varnothing\in M_{0,1}(\cA)$.
+for $a\in\cA$, where $\varnothing\in M_{0,1}(\cA)$, defines a state $\varphi_V\in S(\cA)$ satisfying $V_{\mathrm{r}}(\varnothing,a)=\varphi_V(aa^*)$ and $V_{\mathrm{c}}(\varnothing,a)=\varphi_V(a^*a)$ for all $a\in\cA$ (with $\varnothing\in M_{1,0}(\cA)$ in $V_{\mathrm{c}}(\varnothing,a)$), and the map $V\mapsto\varphi_V$ is an affine homeomorphism from $\Spec(\cA)$ onto $S(\cA)$.
+\end{proposition}
+
+\begin{theorem}[Noncommutative Gelfand theorem]\label{thm:noncommutative-gelfand}
+Let $\cA$ be a unital $C^*$-algebra, and for each $a\in\cA$ define $\Gamma(a)\colon\Spec(\cA)\rightarrow\C$ by
+\begin{equation}\label{eq:nc-gelfand-transform}
+ \Gamma(a)(V):=\varphi_V(a)
+ \qquad\bigl(V\in\Spec(\cA)\bigr),
+\end{equation}
+where $\varphi_V\in S(\cA)$ is the state of Proposition~\ref{prop:cstar-spectrum-state-space}.
 Then the following assertions hold:
 \begin{enumerate}
 \item $\Gamma$ maps $\cA$ into $\Aff(\Spec(\cA))$ and is a complex-linear bijection $\Gamma\colon\cA\rightarrow\Aff(\Spec(\cA))$ satisfying $\Gamma(1)=1$ and $\Gamma(a^*)=\Gamma(a)^*$ for all $a\in\cA$;
 \item for every $a\in\cA$, one has $a\in\cA_{\mathrm{sa}}$ if and only if $\Gamma(a)\in\Aff_{\R}(\Spec(\cA))$, and the restriction $\Gamma|_{\cA_{\mathrm{sa}}}\colon\cA_{\mathrm{sa}}\rightarrow\Aff_{\R}(\Spec(\cA))$ is an isometric real-linear bijection;
 \item for every $a\in\cA$, one has $a\in\cA_+$ if and only if $\Gamma(a)(V)\ge 0$ for all $V\in\Spec(\cA)$;
-\item for every $a\in\cA$, one has $V_{\mathrm{r}}(\varnothing,a)=\Gamma(aa^*)(V)\ge 0$ and $V_{\mathrm{c}}(\varnothing,a)=\Gamma(a^*a)(V)\ge 0$ for all $V\in\Spec(\cA)$ (with $\varnothing\in M_{1,0}(\cA)$ in $V_{\mathrm{c}}(\varnothing,a)$), yielding
+\item for every $a\in\cA$,
 \begin{equation}\label{eq:nc-gelfand-norm}
  \|a\|=\sup_{V\in\Spec(\cA)} V_{\mathrm{r}}(\varnothing,a)^{1/2}=\sup_{V\in\Spec(\cA)} V_{\mathrm{c}}(\varnothing,a)^{1/2}=\bigl\|\Gamma(a^*a)\bigr\|_\infty^{1/2};
 \end{equation}
@@ -93,35 +113,72 @@ is an isometric $*$-isomorphism onto the commutative unital $C^*$-algebra $C\big
 \end{enumerate}
 \end{theorem}
 
-We also record three companion representations of a unital $C^*$-algebra at matrix levels, as operator fields over $\Spec(\cA)$, and on a Hilbert space.
+We next record three companion representations of a unital $C^*$-algebra at matrix levels, as operator fields over $\Spec(\cA)$, and on a Hilbert space.
 
-\begin{theorem}[Matrix-affine function representation]\label{thm:matrix-affine-gelfand}
+\begin{definition}\label{def:matrix-state-space}
+Let $\cA$ and $\cB$ be unital $C^*$-algebras.
+A complex-linear map $\Phi\colon\cA\rightarrow\cB$ is \emph{completely positive} if $\Phi_{n,n}(A)\in M_{n,n}(\cB)_+$ for every integer $n\ge 1$ and every $A\in M_{n,n}(\cA)_+$ (with respect to the unique $C^*$-algebra structures of Lemma~\ref{lem:cstar-matrix-normed-algebra}), and \emph{unital completely positive} if in addition $\Phi(1)=1$.
+For each integer $k\ge 1$, the \emph{$k$-th matrix state space} of $\cA$ is the set $S_k(\cA)$ of all unital completely positive maps $\Phi\colon\cA\rightarrow M_{k,k}(\C)$, equipped with the coarsest topology making the evaluation map $\Phi\mapsto\Phi(a)\in M_{k,k}(\C)$ continuous for every $a\in\cA$.
+The sequence $\mathbf{S}(\cA):=(S_k(\cA))_{k\ge 1}$ is called the \emph{matrix state space} of $\cA$.
+\end{definition}
+
+\begin{proposition}\label{prop:matrix-state-space-structure}
 Let $\cA$ be a unital $C^*$-algebra equipped with its canonical matrix $C^*$-norms.
-For each integer $k\ge 1$, let $S_k(\cA)$ denote the compact convex space of all unital completely positive maps $\Phi\colon\cA\rightarrow M_{k,k}(\C)$ equipped with the pointwise topology, and let $\MAff(\mathbf{S}(\cA))$ denote the complex vector space of all sequences $F=(F_k)_{k\ge 1}$ of continuous maps $F_k\colon S_k(\cA)\rightarrow M_{k,k}(\C)$ satisfying
-\[
+Then the following assertions hold:
+\begin{enumerate}
+\item for every integer $k\ge 1$, a unital complex-linear map $\Phi\colon\cA\rightarrow M_{k,k}(\C)$ belongs to $S_k(\cA)$ if and only if $\Phi$ is completely contractive with respect to the canonical matrix $C^*$-norms on $\cA$ and $M_{k,k}(\C)$;
+\item for every integer $k\ge 1$, $S_k(\cA)$ is a non-empty compact Hausdorff topological space and a convex subset of the complex vector space of linear maps $\cA\rightarrow M_{k,k}(\C)$, and at $k=1$ one has $S_1(\cA)=S(\cA)$ (hence $S_1(\cA)$ is affinely homeomorphic to $\Spec(\cA)$ by Proposition~\ref{prop:cstar-spectrum-state-space});
+\item $\mathbf{S}(\cA)$ is closed under \emph{matrix convex combinations}, meaning that for all integers $r,m,k_1,\dots,k_r\ge 1$, all $\Phi_j\in S_{k_j}(\cA)$, and all $W_j\in M_{k_j,m}(\C)$ with $\sum_{j=1}^r W_j^*W_j=I_m$, the map $a\mapsto\sum_{j=1}^r W_j^*\Phi_j(a)W_j$ belongs to $S_m(\cA)$.
+\end{enumerate}
+\end{proposition}
+
+\begin{definition}\label{def:matrix-affine-functions}
+Let $\cA$ be a unital $C^*$-algebra.
+A \emph{continuous matrix-affine function} on $\mathbf{S}(\cA)$ is a sequence $F=(F_k)_{k\ge 1}$ of continuous maps $F_k\colon S_k(\cA)\rightarrow M_{k,k}(\C)$ satisfying
+\begin{equation}\label{eq:matrix-affine-condition}
  F_m\!\left(\sum_{j=1}^r W_j^*\Phi_j(\cdot)W_j\right)=\sum_{j=1}^r W_j^* F_{k_j}(\Phi_j)W_j
-\]
-for all integers $r,m,k_1,\dots,k_r\ge 1$, all $\Phi_j\in S_{k_j}(\cA)$, and all $W_j\in M_{k_j,m}(\C)$ with $\sum_{j=1}^r W_j^*W_j=I_m$, equipped with the involution $(F^*)_k(\Phi):=F_k(\Phi)^*$ and the matrix norms defined for $F=(F^{(ij)})\in M_{p,n}(\MAff(\mathbf{S}(\cA)))$ by
+\end{equation}
+for all integers $r,m,k_1,\dots,k_r\ge 1$, all $\Phi_j\in S_{k_j}(\cA)$, and all $W_j\in M_{k_j,m}(\C)$ with $\sum_{j=1}^r W_j^*W_j=I_m$.
+We denote by $\Aff_{\mathrm{mat}}(\mathbf{S}(\cA))$ the complex vector space of all continuous matrix-affine functions on $\mathbf{S}(\cA)$ under pointwise addition and scalar multiplication, equipped with the involution $(F^*)_k(\Phi):=F_k(\Phi)^*$.
+\end{definition}
+
+\begin{proposition}\label{prop:matrix-affine-matrix-norms}
+Let $\cA$ be a unital $C^*$-algebra.
+Then the following assertions hold:
+\begin{enumerate}
+\item for every $F=(F_k)_{k\ge 1}\in\Aff_{\mathrm{mat}}(\mathbf{S}(\cA))$, one has $F_1\in\Aff(S_1(\cA))$, the map $F\mapsto F_1$ is injective, and
 \[
+ \sup_{k\ge 1}\,\sup_{\Phi\in S_k(\cA)}\|F_k(\Phi)\|_{M_{k,k}(\C)}\le 2\|F_1\|_\infty<\infty;
+\]
+\item for all integers $p,n\ge 1$ and every $F=(F^{(ij)})\in M_{p,n}(\Aff_{\mathrm{mat}}(\mathbf{S}(\cA)))$, the supremum
+\begin{equation}\label{eq:matrix-affine-norm}
  \|F\|:=\sup_{k\ge 1}\,\sup_{\Phi\in S_k(\cA)}\bigl\|\bigl(F_k^{(ij)}(\Phi)\bigr)_{1\le i\le p,\,1\le j\le n}\bigr\|_{M_{pk,nk}(\C)}
-\]
-when $p,n\ge 1$ (identifying $M_{p,n}(M_{k,k}(\C))$ with $M_{pk,nk}(\C)$ under its canonical matrix $C^*$-norm) and $\|F\|:=0$ when $p=0$ or $n=0$.
-Then the map $a\mapsto\widehat{a}$ defined by $\widehat{a}_k(\Phi):=\Phi(a)$ ($k\ge 1$, $\Phi\in S_k(\cA)$) is a unital, involution-preserving, completely isometric complex-linear bijection from $\cA$ onto $\MAff(\mathbf{S}(\cA))$, satisfying
-\[
- \bigl\|\bigl(\widehat{a}_{ij}\bigr)\bigr\|=\|A\|
-\]
-for all integers $p,n\ge 0$ and every $A=(a_{ij})\in M_{p,n}(\cA)$.
+\end{equation}
+is finite, where $M_{p,n}(M_{k,k}(\C))$ is identified with $M_{pk,nk}(\C)$ under its canonical matrix $C^*$-norm; setting $\|F\|:=0$ when $p=0$ or $n=0$ equips $\Aff_{\mathrm{mat}}(\mathbf{S}(\cA))$ with the structure of a complete matrix-normed space.
+\end{enumerate}
+\end{proposition}
+
+\begin{theorem}[Matrix-affine representation]\label{thm:matrix-affine-gelfand}
+Let $\cA$ be a unital $C^*$-algebra equipped with its canonical matrix $C^*$-norms.
+For each $a\in\cA$, define $\widehat{a}=(\widehat{a}_k)_{k\ge 1}\in\Aff_{\mathrm{mat}}(\mathbf{S}(\cA))$ by $\widehat{a}_k(\Phi):=\Phi(a)$ ($k\ge 1$, $\Phi\in S_k(\cA)$).
+Then the map $a\mapsto\widehat{a}$ is a completely isometric, involution-preserving complex-linear bijection from $\cA$ onto $\Aff_{\mathrm{mat}}(\mathbf{S}(\cA))$ sending $1$ to $(I_k)_{k\ge 1}$.
 \end{theorem}
 
-\begin{theorem}[Operator-field representation over the spectrum]\label{thm:operator-field-gelfand}
-Let $\cA$ be a unital $C^*$-algebra, and for each $V\in\Spec(\cA)$ let $(\cH_V,\pi_V,\Omega_V)$ be the Gelfand--Naimark--Segal cyclic Hilbert-space representation of $\cA$ associated with the state $\varphi_V:=\Gamma(\cdot)(V)$, so that $\langle\pi_V(a)\Omega_V,\Omega_V\rangle=\varphi_V(a)$ for all $a\in\cA$.
-Let $\mathcal{F}(\Spec(\cA))$ denote the set of all operator families $T=(T_V)_{V\in\Spec(\cA)}\in\prod_{V\in\Spec(\cA)}\cB(\cH_V)$ satisfying the following conditions:
+\begin{definition}\label{def:operator-field-space}
+Let $\cA$ be a unital $C^*$-algebra.
+For each $V\in\Spec(\cA)$, let $(\cH_V,\pi_V,\Omega_V)$ be the Gelfand--Naimark--Segal cyclic Hilbert-space representation of $\cA$ associated with the state $\varphi_V\in S(\cA)$ of Proposition~\ref{prop:cstar-spectrum-state-space}, so that $\pi_V\colon\cA\rightarrow\cB(\cH_V)$ is a unital $*$-homomorphism, $\Omega_V\in\cH_V$ is a unit vector with $\overline{\pi_V(\cA)\Omega_V}=\cH_V$, and $\langle\pi_V(a)\Omega_V,\Omega_V\rangle=\varphi_V(a)$ for all $a\in\cA$.
+We denote by $\mathcal{F}(\Spec(\cA))$ the set of all operator families $T=(T_V)_{V\in\Spec(\cA)}\in\prod_{V\in\Spec(\cA)}\cB(\cH_V)$ satisfying the following conditions:
 \begin{enumerate}
 \item $\sup_{V\in\Spec(\cA)}\|T_V\|_{\cB(\cH_V)}<\infty$;
-\item $ST_V=T_W S$ for all $V,W\in\Spec(\cA)$ and every bounded linear operator $S\colon\cH_V\rightarrow\cH_W$ satisfying $S\pi_V(b)=\pi_W(b)S$ for all $b\in\cA$;
-\item the function $V\mapsto\langle T_V\Omega_V,\Omega_V\rangle$ is continuous on $\Spec(\cA)$.
+\item $ST_V=T_W S$ for all $V,W\in\Spec(\cA)$ and every bounded linear operator $S\in\cB(\cH_V,\cH_W)$ satisfying $S\pi_V(b)=\pi_W(b)S$ for all $b\in\cA$;
+\item the function $V\mapsto\langle T_V\Omega_V,\Omega_V\rangle$ is continuous on $\Spec(\cA)$;
 \end{enumerate}
-Then $\mathcal{F}(\Spec(\cA))$ is a unital $C^*$-algebra under pointwise addition, scalar multiplication, operator composition, operator adjoint, and norm $\|T\|:=\sup_{V\in\Spec(\cA)}\|T_V\|_{\cB(\cH_V)}$, and the map
+and for $T\in\mathcal{F}(\Spec(\cA))$ we set $\|T\|:=\sup_{V\in\Spec(\cA)}\|T_V\|_{\cB(\cH_V)}$.
+\end{definition}
+
+\begin{theorem}[Operator-field representation]\label{thm:operator-field-gelfand}
+Let $\cA$ be a unital $C^*$-algebra.
+Then $\mathcal{F}(\Spec(\cA))$ is a unital $C^*$-algebra under pointwise addition, scalar multiplication, operator composition, operator adjoint, and the norm $\|\cdot\|$ of Definition~\ref{def:operator-field-space}, and the map
 \[
  \Pi\colon\cA\rightarrow\mathcal{F}(\Spec(\cA)),
  \qquad
@@ -130,9 +187,9 @@ Then $\mathcal{F}(\Spec(\cA))$ is a unital $C^*$-algebra under pointwise additio
 is an isometric $*$-isomorphism of unital $C^*$-algebras.
 \end{theorem}
 
-\begin{theorem}[Gelfand--Naimark representation theorem]\label{thm:gelfand-naimark}
+\begin{theorem}[Gelfand--Naimark theorem]\label{thm:gelfand-naimark}
 Every unital $C^*$-algebra $\cA$ is isometrically $*$-isomorphic to a norm-closed unital $*$-subalgebra of $\cB(\cH)$ for some complex Hilbert space $\cH$.
-Specifically, in the notation of Theorem~\ref{thm:operator-field-gelfand}, let $\cH:=\bigoplus_{V\in\Spec(\cA)}\cH_V$ be the Hilbert-space direct sum of the cyclic representation spaces indexed by $\Spec(\cA)$; then
+Specifically, in the notation of Definition~\ref{def:operator-field-space}, let $\cH:=\bigoplus_{V\in\Spec(\cA)}\cH_V$ be the Hilbert-space direct sum of the cyclic representation spaces indexed by $\Spec(\cA)$; then
 \[
  \pi_{\mathrm{u}}\colon\cA\rightarrow\cB(\cH),
  \qquad

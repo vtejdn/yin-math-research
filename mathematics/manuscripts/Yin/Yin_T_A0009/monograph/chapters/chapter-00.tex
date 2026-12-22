@@ -62,7 +62,7 @@ A \emph{unital $*$-homomorphism} from $\cA$ to $\cB$ is a complex-linear map $\p
 A bijective unital $*$-homomorphism is called a \emph{$*$-isomorphism}.
 \end{definition}
 
-\section{Normed Spaces, Banach Spaces, and $C^*$-Algebras}
+\section{Normed Spaces, Banach Spaces, Hilbert Spaces, and $C^*$-Algebras}
 \label{sec:normed-banach-cstar}
 
 \begin{definition}\label{def:norm}
@@ -80,6 +80,16 @@ Let $X$ be a complex (or real) vector space equipped with a norm $\|\cdot\|$, wh
 A sequence $(x_k)_{k\ge 1}$ in $X$ \emph{converges} to $x\in X$ if $\lim_{k\rightarrow\infty}\|x_k-x\|=0$, and is a \emph{Cauchy sequence} if for every $\varepsilon>0$ there exists an integer $N\ge 1$ such that $\|x_k-x_\ell\|<\varepsilon$ for all $k,\ell\ge N$.
 The norm $\|\cdot\|$ is \emph{complete}, and $(X,\|\cdot\|)$ is called a \emph{Banach space}, if every Cauchy sequence in $X$ converges to some element of $X$.
 A map $\Phi\colon X\rightarrow Y$ between normed vector spaces is \emph{isometric} (or an \emph{isometry}) if $\|\Phi(x)-\Phi(y)\|=\|x-y\|$ for all $x,y\in X$.
+\end{definition}
+
+\begin{definition}\label{def:hilbert-space}
+A complex \emph{Hilbert space} is a complex vector space $\cH$ equipped with an inner product $\langle\cdot,\cdot\rangle\colon\cH\times\cH\rightarrow\C$, linear in the first variable and conjugate-linear in the second, that is complete with respect to the induced norm $\|x\|:=\langle x,x\rangle^{1/2}$.
+For complex Hilbert spaces $\cH_1$ and $\cH_2$, let $\cB(\cH_1,\cH_2)$ denote the complex vector space of bounded linear operators $T\colon\cH_1\rightarrow\cH_2$, equipped with the operator norm
+\[
+ \|T\|_{\cB(\cH_1,\cH_2)}:=\sup\{\|Tx\|\mid x\in\cH_1,\ \|x\|\le 1\},
+\]
+write $T^*\in\cB(\cH_2,\cH_1)$ for the \emph{adjoint} of $T$ determined by $\langle Tx,y\rangle=\langle x,T^*y\rangle$ ($x\in\cH_1$, $y\in\cH_2$), and set $\cB(\cH):=\cB(\cH,\cH)$ with identity operator $I_{\cH}\in\cB(\cH)$.
+Given a family $(\cH_i)_{i\in I}$ of complex Hilbert spaces, its \emph{Hilbert-space direct sum} $\bigoplus_{i\in I}\cH_i$ is the Hilbert space of families $x=(x_i)_{i\in I}\in\prod_{i\in I}\cH_i$ satisfying $\sum_{i\in I}\|x_i\|^2<\infty$, with inner product $\langle x,y\rangle:=\sum_{i\in I}\langle x_i,y_i\rangle$.
 \end{definition}
 
 \begin{definition}\label{def:cstar-algebra}
