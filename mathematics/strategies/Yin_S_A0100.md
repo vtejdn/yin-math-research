@@ -84,6 +84,8 @@ Test which extra data distinguish a nontracial weight from its centralizer restr
 Recheck [C1060](../claims/Yin_C_A1060_v1.md#definition-of-the-comparison) and the [coupling in C1186 v2](../claims/Yin_C_A1186_v2.md#quadratic-bilateral-valuations-and-central-contractions) on a real star algebra.
 Test the symmetric part of a real positive functional, the information carried by mixed products of skew-adjoint elements and the use of real matrix amplification in place of multiplication by \(\mathrm i\).
 Use real matrices, complex scalars viewed as a real algebra, and quaternions as controls.
+[C1249](../claims/Yin_C_A1249_v1.md#decision-reviewed-real-points) resolves these tests by real polarization and restriction from the points fixed by conjugation on the complexification.
+It identifies the trace test on both lists of squares and shows how a nonsymmetric real functional can evade it even in size two.
 On a commutative real algebra compare real-valued characters with prime cones and orderings of residue fields, including infinitesimals.
 
 ### Non-Archimedean geometry
