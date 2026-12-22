@@ -46,6 +46,10 @@ It gives equivalent [positive form coordinates](../claims/Yin_C_A1072_v1.md#quad
 [C1256](../claims/Yin_C_A1256_v1.md#bounded-density-coordinates) identifies the bounded form relative to a trace with a positive contraction in the algebra.
 [C1257](../claims/Yin_C_A1257_v1.md#a-projection-and-its-translates) gives the projection and flow coordinates for all normal weights on a fixed algebra.
 [C1259](../claims/Yin_C_A1259_v1.md#partial-isometries-ordered-by-restriction) records Haagerup \(L^p\) elements by partial isometries in the continuous core.
+[C1260](../claims/Yin_C_A1260_v1.md#two-weights-and-one-mark) defines the overlap and opposite-square fit for a pair of normal weights, with one mark of finite reference cost.
+[C1261](../claims/Yin_C_A1261_v1.md#predual-distance-and-projection-distance) compares the predual and projection distances and defines the extremal function for matrix states.
+[C1262](../claims/Yin_C_A1262_v1.md#two-tests-for-subhomogeneity) relates attainment and the modulus on a fixed algebra to the largest size of its matrix units.
+[C1263](../claims/Yin_C_A1263_v1.md#a-single-test-and-all-costs) gives the finite decomposition test for arbitrary marks and the measure on the compact ratio interval.
 [C1106](../claims/Yin_C_A1106_v1.md#optimal-law-and-optimal-projections) gives one spectral family for all weighted rank losses and [an iteration recovering both the law and the projections](../claims/Yin_C_A1106_v1.md#an-iteration-with-bounded-inverses).
 [C1111](../claims/Yin_C_A1111_v1.md#graph-families) describes the quadratic points without the condition at zero by dimensions of graphs and their orthogonality relations, including [both endpoint masses](../claims/Yin_C_A1111_v1.md#vertical-and-horizontal-parts).
 [C1115](../claims/Yin_C_A1115_v1.md#graph-laws-on-a-regular-closure) describes these laws on a regular closure using traces on its bounded algebra and identifies [the effect of central changes of density](../claims/Yin_C_A1115_v1.md#changing-the-trace).

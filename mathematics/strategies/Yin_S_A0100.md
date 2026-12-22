@@ -94,6 +94,18 @@ The mass at zero detects failure of faithfulness and the mass at one detects fai
 The formula \(\psi(h)=\tau(\pi h\pi)\) represents every normal weight, including on type \(\mathrm{III}\) algebras.
 Its finite left ideal is ultraweakly dense exactly when the translates have zero intersection.
 To test order use the associated positive contraction, since inclusion of the projections is too strong.
+[C1260](../claims/Yin_C_A1260_v1.md#decision-reviewed-overlap-formula) converts the overlap of two projections at all relative scales into the infimum for fitting two opposite squares.
+On the finite left ideal of the reference weight, either family and the reference mass recover the same measure on \([0,\infty]\).
+For bounded functionals it is the relative modular spectral distribution at the marked vector.
+[C1261](../claims/Yin_C_A1261_v1.md#decision-reviewed-logarithmic-modulus) determines how far apart the projections of two states can lie at a given predual distance \(\delta\).
+The smallest possible squared distance is \(\delta^2/2\), attained on pure states.
+The largest in \(M_d(\mathbb C)\), \(d\ge2\), has order \(\delta(1+\log\min(d,2/\delta))\), as witnessed at small distances by interlacing spectra.
+[C1262](../claims/Yin_C_A1262_v1.md#decision-reviewed-subhomogeneity) shows that the largest size of matrix units controls two different tests on one algebra.
+It is bounded exactly when the squared projection distance is bounded by a constant times predual distance, and exactly when every opposite-square fit of finite infimum attains it.
+Failure of attainment is possible even with one faithful state on a product of matrix algebras.
+[C1263](../claims/Yin_C_A1263_v1.md#decision-reviewed-single-overlap) removes both finiteness hypotheses on the separate costs of the mark.
+A single overlap in the trace Hilbert space tests whether a finite decomposition exists.
+All approximate fits of a prescribed relative accuracy can be sought in a common norm ball, which also gives continuity of the infimum under increasing nets of weight pairs.
 
 ### Real algebras and orderings
 

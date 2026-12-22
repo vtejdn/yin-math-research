@@ -1187,6 +1187,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1207](Yin_R_A1207_v1.md#finding) | Bounded densities for arbitrary normal weights relative to a semifinite trace, with their two endpoint tests. | [v1](Yin_R_A1207_v1.md) |
 | [Yin_R_A1208](Yin_R_A1208_v1.md#finding) | A decreasing projection in the continuous core for every normal weight, with both endpoint tests and the order comparison. | [v1](Yin_R_A1208_v1.md) |
 | [Yin_R_A1210](Yin_R_A1210_v1.md#finding) | One set of partial isometries representing all Haagerup spaces of finite exponent, uniformly in both directions on bounded sets. | [v1](Yin_R_A1210_v1.md) |
+| [Yin_R_A1211](Yin_R_A1211_v1.md#finding) | Overlaps, both scalar transforms, endpoint contributions for arbitrary weights and relative modular distributions for bounded functionals. | [v1](Yin_R_A1211_v1.md) |
+| [Yin_R_A1212](Yin_R_A1212_v1.md#finding) | Projection distance between normal states, a sharp lower bound and matching logarithmic orders in matrix size and predual distance. | [v1](Yin_R_A1212_v1.md) |
+| [Yin_R_A1213](Yin_R_A1213_v1.md#finding) | Bounded matrix size characterized by attainment of opposite-square fits or a linear bound on squared projection distances. | [v1](Yin_R_A1213_v1.md) |
+| [Yin_R_A1214](Yin_R_A1214_v1.md#finding) | One overlap for finite decomposability under two arbitrary normal weights, the intrinsic measure and uniform approximate fits in C1263 v1. | [v1](Yin_R_A1214_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
