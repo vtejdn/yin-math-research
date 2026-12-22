@@ -349,6 +349,24 @@ No product assumption on these images is needed, and the logarithmic assertion c
 The vertex compatibility and both incidence intersections remain essential to the argument.
 See [R1266](../audits/reviews/Yin_R_A1266_v1.md#finding), [R1267](../audits/reviews/Yin_R_A1267_v1.md#finding), [R1268](../audits/reviews/Yin_R_A1268_v1.md#finding) and [R1269](../audits/reviews/Yin_R_A1269_v1.md#finding).
 
+## A spectral test without a common realization
+
+For free projections over any tracial von Neumann subalgebra, with traces adding to one, [C1317](../claims/Yin_C_A1317_v1.md#decision-reviewed-two-tails) gives a power bound at zero for the sum from two strict dimension inequalities at a fixed positive singular threshold.
+They test a projection over the base of trace at most one half against the given projections and their complements.
+If the inequalities hold with errors depending on the threshold, the logarithmic moments of the errors pass to the sum.
+
+For \(J_1 *_H J_2\), take \(g\in J_1\setminus H\) with \(H\cap g H g^{-1}=\{e\}\) and \(g^{-1}\notin H g H\).
+For any \(h\in J_2\setminus H\) and \(b_0\in\mathcal N(H)\) with bounded norm, [C1318](../claims/Yin_C_A1318_v1.md#decision-reviewed-amalgam-tails) gives
+\[
+             \tau\mathbf1_{[0,t]}(|g+h+b_0-z|)\le C t^\gamma
+\]
+uniformly on bounded sets of \(z\in\mathbb C\), with \(\gamma>0\).
+No determinant or rank assumption is needed on the two vertices.
+For more cosets on the second side one sufficient additional condition is injectivity of the difference of the two copies of that side's element in the double over \(H\).
+The general bound then uses the two columns of exterior coefficients over \(H\) and requires both to be injective.
+It transfers each positive logarithmic moment, and gives a power when both columns are bounded below.
+See [R1270](../audits/reviews/Yin_R_A1270_v1.md#finding) and [R1271](../audits/reviews/Yin_R_A1271_v1.md#finding).
+
 ## Current decision
 
 [Selected decision](#decision-reopened-lower-bounds)
