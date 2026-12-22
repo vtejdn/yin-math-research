@@ -676,5 +676,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Val73 unaudited discovery overview](Val73/readme.md#unaudited-discovery-overview) | Common quantiles and the area between distribution functions on the line. |
 | [BL07 unaudited discovery overview](BL07/readme.md#unaudited-discovery-overview) | Variational formula for the Fuglede–Kadison determinant and noncommutative Szegő theory. |
 | [BFT17 unaudited discovery overview](BFT17/readme.md#unaudited-discovery-overview) | Projective measurements and measured relative entropy in finite dimensions. |
-| [KV17 unaudited discovery overview](KV17/readme.md#unaudited-discovery-overview) | Transfer matrices, Dyson's spike and Novikov–Shubin invariants. |
+| [KV17/Yin_U001](KV17/Yin_U001.md#kv17-u001) and [KV17 unaudited discovery overview](KV17/readme.md#unaudited-discovery-overview) | Transfer matrices, Dyson's spike, Novikov–Shubin invariants and the counting bound for one deleted bond. |
+| [DSS23 unaudited discovery overview](DSS23/readme.md#unaudited-discovery-overview) | One-sided coefficient at a phase boundary in a disordered chiral chain. |
+| [JSY22 unaudited discovery overview](JSY22/readme.md#unaudited-discovery-overview) | Signed seminorms and real tropicalizations of semialgebraic sets. |
+| [Ale13 unaudited discovery overview](Ale13/readme.md#unaudited-discovery-overview) | Logarithmic limit sets in the positive orthant. |
 | [AS21 unaudited discovery overview](AS21/readme.md#unaudited-discovery-overview) | Lyapunov exponents and spectral radius in independent matrix products. |

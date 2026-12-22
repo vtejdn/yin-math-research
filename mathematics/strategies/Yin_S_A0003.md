@@ -47,6 +47,11 @@ This implication uses no approximation by finite quotient groups.
 The unconditional construction uses torsion.
 To obtain a positive rank result this way one must control small singular values uniformly for those two shifts.
 The single shift result above only covers free abelian lamps.
+For those lamps with a fixed free abelian factor, [C1215](../claims/Yin_C_A1215_v1.md#decision-reviewed-lamp-rates) gives a uniform \(C/(1+t)^2\) bound on the mass of \((0,e^{-t}]\) and a determinant error of order at most \(n^{-1/2}\).
+Both orders are attained by scalar two-term expressions in [C1216](../claims/Yin_C_A1216_v1.md#decision-reviewed-lamp-thresholds).
+For those expressions without the fixed factor, zero drift and positive long-run variance give the inverse square tail, while the other cases give exponential decay.
+Fixed commuting coordinates suffice to realize every rational critical logarithmic moment at least two.
+Test which of the estimates survive when a single free abelian lamp is replaced by a group admitting small singular values with an inverse square logarithmic tail.
 
 ## Next Discriminating Step and Decision Conditions
 

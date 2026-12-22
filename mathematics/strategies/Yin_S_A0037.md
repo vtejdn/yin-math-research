@@ -68,6 +68,15 @@ This controls the limit at increasing primes and leaves the small fixed primes o
 [C1155](../claims/Yin_C_A1155_v1.md#decision-reviewed-ordered-groups) and [C1157](../claims/Yin_C_A1157_v1.md#decision-reviewed-all-scales) give finite tables to any specified accuracy without the common rank lattice, also at successive scales.
 At fixed precision on a free group, [C1156 (1)](../claims/Yin_C_A1156_v1.md#decision-reviewed-first-kernel) realizes the greatest rank of a pencil by generic matrices of size bounded by the largest rank of a nonconstant coefficient.
 
+At characteristic zero the candidate limit must give the same rank to matrices with the same column Gram matrix and likewise for row Gram matrices, by [C1212](../claims/Yin_C_A1212_v1.md#decision-reviewed-zero-cost-comparison).
+This still allows every rank pulled back from a truncated augmentation algebra of a free group by [C1213](../claims/Yin_C_A1213_v1.md#decision-reviewed-free-group-jets).
+Even all the iterated product inequalities there leave a [finite obstruction in dimension five](../claims/Yin_C_A1217_v1.md#decision-reviewed-fifteen-tests).
+Thus a transfer from an abstract rank on the coefficient algebra to a logarithmic limit needs extra restrictions.
+For a commutative parameter algebra over a fixed finite factor one can test the family at all scales on ideal rows on a smooth curve by [C1214](../claims/Yin_C_A1214_v1.md#decision-reviewed-real-curve-scales).
+For arbitrary affine parameters with involution, [C1218](../claims/Yin_C_A1218_v1.md#decision-reviewed-scalar-kernels) describes all simultaneous limits in this factor setting by a single scalar kernel.
+Here the scales come from ordinary real logarithms.
+Passage to a fixed small prime remains a separate problem.
+
 [C1203](../claims/Yin_C_A1203_v1.md#decision-reviewed-integral-frames) tests the desired bound by comparing the integer energies of two finite lists of columns over the product with the constraint \(VV^*=cI\).
 [C1204](../claims/Yin_C_A1204_v1.md#decision-reviewed-integral-substitutions) rules out a general transfer by replacing each label in a test by the same integral matrix wherever it occurs, even if the substitution can be chosen anew for each test.
 Keeping the first finitely generated group fixed in these substitutions forces the second group to be sofic.

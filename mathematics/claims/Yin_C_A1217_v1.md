@@ -1,0 +1,311 @@
+---
+author: Yin
+---
+# A five-dimensional module separating iterated product tests from logarithmic limits
+
+The [product inequality of C1212](Yin_C_A1212_v1.md#a-necessary-inequality-for-logarithmic-limits) tests two factors at a time.
+Even imposing it at every successive halving of the logarithmic scale leaves a gap.
+Three rank-one maps can each force decay on the same spectral subspace faster than their linear combination permits.
+
+I developed this example for Yin on 22 December 2026 UTC in the comparison of logarithmic precision and algebraic ranks for [A0006](../tasks/Yin_T_A0006_v2.md#contract) and [A0008](../tasks/Yin_T_A0008_v2.md#contract).
+For nonzero finite-dimensional modules killed by the square of the augmentation ideal, [C1213](Yin_C_A1213_v1.md#finite-orders-at-the-trivial-character) gives a logarithmic realization from adjoint symmetry alone.
+Its four-dimensional example at the next order violates the first product inequality.
+The example below passes that test on matrices of every size and has a realizable first iterate.
+It concerns the full rank space of the free group algebra, with no assertion about the determinant at the regular representation.
+
+## Statement
+
+Let \(A=\mathbb C F_3\) have free generators \(u_1,u_2,u_3\), involution \(u_j^*=u_j^{-1}\) and augmentation ideal \(J\).
+Write
+\[
+             (t,y,z)=(h_1,h_2,h_3),\qquad h_j=(u_j-u_j^{-1})/(2\mathrm i).
+\]
+On a complex vector space \(M\) with basis \(a,b,c,a',b'\), prescribe the nonzero actions
+\[
+   N_t a=c,\quad N_t c=a',\qquad
+   N_y a=b',\quad N_y b=a',\qquad N_z b=b'.
+\]
+Make \(M\) a left module by sending the respective generators to
+\(I+\mathrm iN-N^2/2\) for \(N=N_t,N_y,N_z\).
+Let \(r(X)=\operatorname{rank}_{\mathbb C} X(M)/5\) for every rectangular matrix over \(A\).
+Define \(r_0=r\) and \(r_{j+1}(X)=r_j(X^*X)\).
+
+Use [C1212, (1)–(4)](Yin_C_A1212_v1.md#statement) for the comparison by Hermitian squares at zero cost and the logarithmic limits.
+Thus \(\mathcal L\) consists of all pointwise limits of \(X\mapsto B_L(X(U))\) along nets with \(L\rightarrow\infty\), where \(U\) ranges over unitary triples in arbitrary finite von Neumann algebras with faithful normal tracial states.
+Here \(B_L\) integrates \((1-L^{-1}\log^-s)_+\) against the singular value law with summed trace on the input diagonal.
+The growth assumption there is automatic for unitary triples.
+
+1. \(M\) is indecomposable, \(J^3M=0\) and \(J^2M\ne0\).
+   The point \(r\) is exposed among all normalized Sylvester matrix ranks on \(A\).
+   Every \(r_j\) is a normalized Sylvester rank satisfying both comparisons by Hermitian squares and
+   \[
+        r_j(X^*)=r_j(X),\qquad
+        2r_j(XY)\le r_j(X^*X)+r_j(YY^*)                              \tag{1}
+   \]
+   for all composable matrices.
+   In fact \(r_1\in\mathcal L\) and \(r_j\) is the augmentation rank for \(j\ge2\).
+
+2. Put
+   \[
+       \mathcal B=\{z,t^2+y+z,t^2-y+z\},\qquad
+       \mathcal F=\{t,t^2,t^3\}\ \cup
+             \bigcup_{d\in\mathcal B}\{d,d^2,td,(t\ \ d)\}.
+   \]
+   For every \(L>0\) and every \(U\) as above,
+   \[
+        \frac1L+\max_{X\in\mathcal F}|B_L(X(U))-r(X)|
+                          \ \ge\ \frac{1}{200000}.                  \tag{2}
+   \]
+   Consequently the [indecomposable weight of C990](Yin_C_A0990_v1.md#a-weight-exposed-by-finitely-many-matrices) satisfies
+   \[
+              w_M(s)\le 1-\frac{1}{200000}
+                   \qquad(s\in\overline{\operatorname{conv}}\mathcal L) .  \tag{3}
+   \]
+   In particular even this pointwise closed convex hull excludes \(r\).
+
+## Argument
+
+### The module and its weight
+
+All products of three \(N\)'s vanish.
+The inverse of \(I+\mathrm iN-N^2/2\) is \(I-\mathrm iN-N^2/2\), so \(t,y,z\) act by their prescribed \(N\)'s and the only nonzero quadratic product is \(N_t^2\).
+Consequently \(J^3M=0\) and \(J^2M=\mathbb C a'\).
+The matrix of the Hermitian form that pairs \(a,b\) with \(a',b'\), respectively, and has value one on \((c,c)\) is
+\[
+                \begin{pmatrix}0&0&I_2\\0&1&0\\I_2&0&0\end{pmatrix}
+\]
+in block sizes \(2,1,2\).
+All three \(N\)'s are selfadjoint for this form.
+Thus the generators preserve it, and on sums of copies of \(M\) the action of \(X^*\) is the adjoint of that of \(X\) for these nondegenerate forms.
+This gives adjoint symmetry of \(r\).
+
+An endomorphism preserves \(JM=\langle c,a',b'\rangle\) and the common kernel \(K=\langle a',b'\rangle\) of \(J\).
+Let \(R,S\) be its matrices on \(M/JM\) and \(K\), respectively.
+The maps \(t^2,z,y\) from \(M/JM\) to \(K\) give \(SH=HR\) for \(H=E_{11},E_{22},E_{12}+E_{21}\), using the indicated bases and matrix units.
+Thus \(S=R\) is scalar.
+The map induced by \(t\) from \(M/JM\) onto \(JM/K\) forces the same scalar there.
+For an idempotent the scalar is zero or one.
+In the first case the idempotent lowers the filtration \(M\supset JM\supset K\supset0\), hence vanishes.
+In the second case its complement vanishes.
+This proves indecomposability.
+Since the algebra is finitely generated by the generators and their inverses, [C990, items 1–2](Yin_C_A0990_v1.md#a-weight-exposed-by-finitely-many-matrices) applies and \(w_M\) exposes \(r\).
+
+### All product tests
+
+Ordinary matrix rank on \(M\), normalized by five, gives a Sylvester rank factoring through \(A/J^3\).
+Hence [C1213, (1)](Yin_C_A1213_v1.md#finite-orders-at-the-trivial-character) gives the two comparisons on \(A\).
+
+The action of any matrix \(X\) is uniquely given entrywise by a scalar part \(P\) and coefficients of \(t,y,z,t^2\), since their actions together with the identity are linearly independent and span the image algebra.
+Let \(D\) denote the coefficient of \(t\).
+Set
+\[
+       p_X=\operatorname{rank}P,\qquad
+       k_X=\operatorname{rank}\big(\ker P\xrightarrow{D}
+                                     \mathbb C^{m}\rightarrow\operatorname{coker}P\big)
+\]
+for \(m\) rows.
+Both numbers agree for \(X\) and \(X^*\), by identifying cokernels with orthogonal complements of ranges in the scalar coordinate spaces.
+We claim that
+\[
+              5r(X^*X)=5r(XX^*)=5p_X+k_X .                         \tag{4}
+\]
+By constant unitary changes put \(X=\left(\begin{smallmatrix}P_0+A_0&B\\ C&F\end{smallmatrix}\right)\), where \(P_0\) is invertible of size \(p_X\) and the other four matrices have entries in the image of \(J\).
+The first diagonal block of \(X^*X\) is invertible, since its constant term is \(P_0^*P_0\) and all cubic products of radical entries vanish.
+In its Schur complement the subtracted term is exactly
+\(B^*P_0(P_0^*P_0)^{-1}P_0^*B=B^*B\), as every further term is at least cubic.
+The remaining block is \(F^*F\).
+Only the \(t\)-coefficient \(D_F\) of \(F\) contributes, giving \(D_F^*D_F\) times \(t^2\).
+This has rank \(k_X\) on the module.
+The same computation with \(X^*\) proves (4), also when there is no constant pivot.
+
+For a composable pair \(X,Y\), the projection of the image of \(Y\) to the top \(M/JM\) in each coordinate has dimension \(2p_Y\).
+The rank of \(X\) restricted to copies of \(JM\) is \(3p_X+k_X\).
+Indeed the diagonal actions on the middle and bottom layers are \(P\) and \(P\otimes I_2\), and the extra image from the kernel on the middle layer modulo the bottom range comes from \(D\) in the \(a'\) coordinate.
+Therefore
+\[
+            5r(XY)\le 2p_Y+3p_X+k_X .
+\]
+Apply this also to \(Y^*X^*\) and add, using (4) and adjoint symmetry.
+This proves (1) at \(j=0\).
+
+On \(\mathbb C[s]/(s^2)\) take the regular module with \(u_1\) acting by \(1+\mathrm i s\) and the other two generators acting trivially.
+Its unnormalized matrix rank on \(X\) is \(2p_X+k_X\), by the same kernel and cokernel calculation on the two layers.
+Adjoin three copies of the trivial module.
+The normalized rank of the resulting direct sum is \(p_X+k_X/5=r_1(X)\).
+The sum has adjoint-symmetric rank and is killed by \(J^2\), so [the square-zero case of C1213](Yin_C_A1213_v1.md#an-explicit-limit-when-the-square-of-augmentation-acts-by-zero) realizes it as a logarithmic limit.
+For \(X^*X\) the linear coefficient is \(P^*D+D^*P\), whose compression from \(\ker P\) to \(\ker P\) vanishes.
+Thus \(r_2(X)=p_X\), which is unchanged by further iterations and comes from the constant trivial representation.
+Now [C1212](Yin_C_A1212_v1.md#a-necessary-inequality-for-logarithmic-limits) gives the remaining assertions about \(r_j\).
+
+### The spectral subspace forced by the first three tests
+
+The target values in (2) are
+\[
+  \begin{split}
+        &r(t)=2/5,\quad r(t^2)=1/5,\quad r(t^3)=0,\\
+        &r(d)=1/5,\quad r(d^2)=r(td)=0,\quad r(t\ \ d)=3/5
+                                              \qquad(d\in\mathcal B).
+  \end{split}                                                        \tag{5}
+\]
+Indeed the three maps \(d\) have matrices \(E_{22}\) and
+\(\left(\begin{smallmatrix}1&\pm1\\\pm1&1\end{smallmatrix}\right)\) from the top to the bottom.
+Each has rank one with range disjoint from \(\langle c,a'\rangle\).
+Yet
+\[
+                t^2=\tfrac12(t^2+y+z)+\tfrac12(t^2-y+z)-z             \tag{6}
+\]
+in the algebra itself.
+
+Fix \(U,L\), write \(T=t(U)\) and, for \(d\in\mathcal B\), write \(H=d(U)\).
+Both \(T\) and \(H\) are selfadjoint.
+Denote by \(\epsilon\) the maximum in (2), and put \(E=\epsilon+1/L\).
+Use the tracial state \(\tau\) for scalar operators.
+Write \(\operatorname{rk}\) for the trace of the range projection, with summed trace in matrix sizes.
+We use the [tail comparisons of C1146, (9)](Yin_C_A1146_v1.md#tail-comparisons-and-quadratic-observation).
+With \(N_Z(x)\) the trace of the spectral projection of \(|Z|\) for \((e^{-xL},\infty)\), they give
+\[
+                B_L(Z)=\int_0^1 N_Z(x)\,dx .
+\]
+Changing \(Z\) by an operator of rank at most \(h\) changes \(B_L\) by at most \(h\).
+For a matrix with one row, taking adjoints leaves all positive tails unchanged and makes their upper bound one.
+Thus a threshold change by a factor of two costs at most \((\log 2)/L\) in this integral, by shifting the variable.
+In particular for two matrices of the same size with one row,
+\[
+      B_L(V+W)\le B_L(V)+B_L(W)+2(\log 2)/L
+\]
+by splitting each threshold in half.
+
+Choose the exponents
+\[
+      \delta=1/100,\qquad
+      \alpha=1/3+\delta,\qquad \beta=1/2+\delta,\qquad \gamma=1-\delta .
+\]
+Put \(\pi=\mathbf1_{[e^{-\alpha L},\infty)}(|T|)\) and \(Q=I-\pi\).
+Then
+\[
+                    |\tau(\pi)-3/5|\le 200E .                        \tag{7}
+\]
+To see this, integrate over the law of \(x=L^{-1}\log^-|T|\), including order infinity on the kernel.
+Write \(\phi_j(x)=(1-jx)_+\).
+The first three tests of (5) imply that the integral of
+\(g=\phi_1-2\phi_2+2\phi_3\) is at most \(5\epsilon\).
+On \(0\le x\le1/2\) it equals \(|1-3x|\), and above \(1/2\) it equals \(\phi_1\).
+Hence everywhere
+\[
+             \big|\phi_1(x)-\tfrac23\mathbf1_{[0,\alpha]}(x)\big|\le22g(x).
+\]
+On \((\alpha,1/2]\) this uses \((1-\alpha)/(3\alpha-1)<22\).
+Integration and the test for \(t\) give (7).
+
+### What each rank-one map forces
+
+We first show that each \(H\) contributes almost its entire logarithmic integral on the complementary output space \(Q\).
+Since \(B_L(TH)\le\epsilon\), cutting \(TH\) at singular values greater than \(e^{-\gamma L}\) removes rank at most \(100\epsilon\).
+Indeed the integrand there is at least \(1-\gamma\).
+Multiplying the part retained by the inverse of \(T\) on \(\pi\), extended by zero on \(Q\), gives
+\[
+      \pi H=V+R,\qquad
+      \|V\|\le e^{-(\gamma-\alpha)L},\quad
+      \pi V=V,\quad \operatorname{rk}R\le100\epsilon .                \tag{8}
+\]
+We have \(V=TW\) with \(\|W\|\le e^{-(\gamma-2\alpha)L}\le1\) by a second application of that inverse.
+The row \((T\ \ V)=T(I\ \ W)\) therefore has \(B_L\) at most \(B_L(T)+(\log 2)/L\), since the second factor has norm at most \(\sqrt2\).
+Use \((T\ \ H)=(T\ \ V)+(0\ \ QH)+(0\ \ R)\) and (5) to obtain
+\[
+            B_L(QH)\ge 1/5-102\epsilon-3(\log 2)/L\ge 1/5-105E .     \tag{9}
+\]
+
+Now \(N_{QH}(x)\le\min(\tau(Q),N_H(x))\).
+Also \(\int_0^{1/2}N_H(x)\,dx=B_L(H^2)/2\le\epsilon/2\) by selfadjointness.
+The upper bound \(\tau(Q)\) on the other half of the integration interval is nearly attained by (7) and (9).
+More precisely,
+\[
+  \begin{split}
+    \int_{1/2}^1(\tau(Q)-N_{QH}(x))\,dx
+               &\le \tfrac12\tau(Q)-B_L(QH)+\epsilon/2\le210E,\\
+    \int_0^1(N_H(x)-N_{QH}(x))\,dx
+               &=B_L(H)-B_L(QH)\le106E .
+  \end{split}
+\]
+By monotonicity on \([1/2,\beta]\), the first estimate gives \(N_H(\beta)\ge N_{QH}(\beta)\ge\tau(Q)-210E/\delta\).
+On \([\gamma,1]\) the bound \(N_{QH}\le\tau(Q)\) and the second estimate give \(N_H(\gamma)\le\tau(Q)+106E/\delta\).
+Consequently
+\[
+                     N_H(\gamma)-N_H(\beta)\le31600E .             \tag{10}
+\]
+
+To compress \(H\) on both sides by \(\pi\), let \(D\) be the spectral inverse of \(H\) on \(\{|H|>e^{-\beta L}\}\), zero elsewhere.
+We have \(\|D\|\le e^{\beta L}\).
+The operator \(H-HDH\) is a sum of a term of norm at most \(e^{-\gamma L}\) and a term of rank at most \(31600E\), by (10).
+By (8),
+\[
+                \pi HDH\pi=(V+R)D(V+R)^* .
+\]
+Subtracting \(VDV^*\) leaves rank at most \(200\epsilon\), by grouping the difference as \(RD(V+R)^*+VDR^*\).
+It follows that \(\pi H\pi\) is a sum of a term of rank at most \(32000E\) and a term of norm at most \(2e^{-\lambda L}\), where
+\[
+             \lambda=2(\gamma-\alpha)-\beta=5/6-5\delta,\qquad
+                           2\alpha<\lambda<\gamma .
+\]
+
+### The incompatible compression and convex separation
+
+Equation (6) makes \(\pi T^2\pi\) a sum of a term of rank at most \(96000E\) and one of norm at most \(4e^{-\lambda L}\).
+For \(L\ge20\) this norm is strictly below \(e^{-2\alpha L}\), while \(\pi T^2\pi\ge e^{-2\alpha L}\pi\).
+The kernel of the term of rank at most \(96000E\) therefore has zero intersection with the range of \(\pi\).
+Thus \(\tau(\pi)\le96000E\).
+Together with (7) this yields \(3/5\le96200E\), proving (2).
+For \(L<20\) the \(1/L\) term suffices.
+
+Every \(s\in\mathcal L\) is a normalized Sylvester rank by [C1212](Yin_C_A1212_v1.md#a-necessary-inequality-for-logarithmic-limits).
+The finite maximum in (2) passes to its limit along the defining net.
+By [C990, item 1](Yin_C_A0990_v1.md#a-weight-exposed-by-finitely-many-matrices), \(s-w_M(s)r\) is an unnormalized rank of mass \(1-w_M(s)\).
+Every matrix in \(\mathcal F\) has just one row.
+The residual rank and \((1-w_M(s))r\) thus both take values between zero and \(1-w_M(s)\) on these tests.
+Consequently
+\[
+             \frac1{200000}\le\max_{X\in\mathcal F}|s(X)-r(X)|
+                                    \le1-w_M(s).
+\]
+The continuous affine weight gives (3) on the entire closed convex hull, whereas \(w_M(r)=1\).
+
+## Current assessment
+
+[Selected decision](#decision-reviewed-fifteen-tests)
+
+## Assessment history
+
+### Decision initial
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-22T03:31 |
+| status | open |
+| reason | I submit the product bounds, the explicit finite obstruction and the weight estimate for independent review. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | A five-dimensional exposed rank satisfying all iterated comparisons, the finite logarithmic bound and exclusion from the closed convex hull. |
+| argument | [Argument](#argument) | Three-layer rank calculation, common spectral compression and the weight bound. |
+| dependency | [C1212](Yin_C_A1212_v1.md#statement) | The two spectra at zero cost and the necessary conditions on all logarithmic limits, including the iterates used here. |
+| dependency | [C1213](Yin_C_A1213_v1.md#statement) | Comparison on the free group algebra for ranks factoring through a truncated augmentation algebra and realization of the first iterate. |
+| dependency | [C1146](Yin_C_A1146_v1.md#decision-reviewed-logarithmic-orders) | Tail integral, projection comparison, rank perturbations and bounded products. |
+| dependency | [C990](Yin_C_A0990_v1.md#decision-reviewed-finite-weights) | Exposure by a continuous affine weight and positivity of the residual rank. |
+
+### Decision reviewed-fifteen-tests
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-22T03:44 |
+| status | proved |
+| reason | I accept the rank calculations and the quantitative spectral compression. All iterated product inequalities hold, while the finite list and the exposed weight separate the module from logarithmic limits and their closed convex hull. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | A five-dimensional exposed rank satisfying all iterated comparisons, the finite logarithmic bound and exclusion from the closed convex hull. |
+| argument | [Argument](#argument) | Three-layer rank calculation, common spectral compression and the weight bound. |
+| dependency | [C1212](Yin_C_A1212_v1.md#statement) | The two spectra at zero cost and the necessary conditions on all logarithmic limits, including the iterates used here. |
+| dependency | [C1213](Yin_C_A1213_v1.md#statement) | Comparison on the free group algebra for ranks factoring through a truncated augmentation algebra and realization of the first iterate. |
+| dependency | [C1146](Yin_C_A1146_v1.md#decision-reviewed-logarithmic-orders) | Tail integral, projection comparison, rank perturbations and bounded products. |
+| dependency | [C990](Yin_C_A0990_v1.md#decision-reviewed-finite-weights) | Exposure by a continuous affine weight and positivity of the residual rank. |
+| review | [R1168](../audits/reviews/Yin_R_A1168_v1.md#finding) | Whole proof and statement, including the constants, affine weight and four declared inputs. |

@@ -1140,6 +1140,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1160](Yin_R_A1160_v1.md#finding) | Simultaneous choices of states and the uniform cost of the missing tail | [v1](Yin_R_A1160_v1.md) |
 | [Yin_R_A1161](Yin_R_A1161_v1.md#finding) | Constrained costs on the Heisenberg group and its principal quotients | [v1](Yin_R_A1161_v1.md) |
 | [Yin_R_A1162](Yin_R_A1162_v1.md#finding) | A logarithmic loss along descending free abelian kernels from a nonintegral rank | [v1](Yin_R_A1162_v1.md) |
+| [Yin_R_A1163](Yin_R_A1163_v1.md#finding) | Gram comparison at zero cost and the necessary conditions on logarithmic limits. | [v1](Yin_R_A1163_v1.md) |
+| [Yin_R_A1164](Yin_R_A1164_v1.md#finding) | Ranks near augmentation and logarithmic realization through the square of the augmentation ideal. | [v1](Yin_R_A1164_v1.md) |
+| [Yin_R_A1165](Yin_R_A1165_v1.md#finding) | Rank profiles and all logarithmic scales on a real curve with factor coefficients. | [v1](Yin_R_A1165_v1.md) |
+| [Yin_R_A1166](Yin_R_A1166_v1.md#finding) | Uniform logarithmic tails and finite-period approximations for free abelian lamps. | [v1](Yin_R_A1166_v1.md) |
+| [Yin_R_A1167](Yin_R_A1167_v1.md#finding) | The variance law, determinant errors and critical logarithmic moments for two-term lamp operators. | [v1](Yin_R_A1167_v1.md) |
+| [Yin_R_A1168](Yin_R_A1168_v1.md#finding) | The five-dimensional module obstruction beyond the iterated product inequalities. | [v1](Yin_R_A1168_v1.md) |
+| [Yin_R_A1169](Yin_R_A1169_v1.md#finding) | Recovery of all matrix limits from scalar kernels over finite factors. | [v1](Yin_R_A1169_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
