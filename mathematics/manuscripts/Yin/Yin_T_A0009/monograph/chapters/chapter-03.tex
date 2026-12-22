@@ -78,31 +78,3 @@ Moreover, for each $V=(V_{\mathrm{r}},V_{\mathrm{c}})\in\Spec(\cA)$, the formula
 \end{equation}
 for $a\in\cA$, where $\varnothing\in M_{0,1}(\cA)$, defines a state $\varphi_V\in S(\cA)$ satisfying $V_{\mathrm{r}}(\varnothing,a)=\varphi_V(aa^*)$ and $V_{\mathrm{c}}(\varnothing,a)=\varphi_V(a^*a)$ for all $a\in\cA$ (with $\varnothing\in M_{1,0}(\cA)$ in $V_{\mathrm{c}}(\varnothing,a)$), and the map $V\mapsto\varphi_V$ is an affine homeomorphism from $\Spec(\cA)$ onto $S(\cA)$.
 \end{theorem}
-
-\begin{definition}\label{def:matrix-state-space}
-Let $\cA$ be a unital $C^*$-algebra.
-For each integer $k\ge 1$, the \emph{$k$-th matrix state space} of $\cA$ is the set $S_k(\cA)$ of all unital completely positive maps $\Phi\colon\cA\rightarrow M_{k,k}(\C)$ in the sense of Definition~\ref{def:completely-positive-map}, regarded as a subset of $M_{k,k}(\C)^{\cA}$ equipped with the pointwise topology of Definition~\ref{def:pointwise-topology-order}, where $M_{k,k}(\C)$ carries its canonical $C^*$-norm topology.
-The sequence $\mathbf{S}(\cA):=(S_k(\cA))_{k\ge 1}$ is called the \emph{matrix state space} of $\cA$ (see \cite{EW97,WW99}).
-\end{definition}
-
-\begin{definition}\label{def:matrix-affine-functions}
-Let $\cA$ be a unital $C^*$-algebra.
-A \emph{continuous matrix-affine function} on $\mathbf{S}(\cA)$ (see \cite{Wit84,EW97,WW99}) is a sequence $F=(F_k)_{k\ge 1}$ of continuous maps $F_k\colon S_k(\cA)\rightarrow M_{k,k}(\C)$ satisfying
-\begin{equation}\label{eq:matrix-affine-condition}
- F_m\!\left(\sum_{j=1}^r W_j^*\Phi_j(\cdot)W_j\right)=\sum_{j=1}^r W_j^* F_{k_j}(\Phi_j)W_j
-\end{equation}
-for all integers $r,m,k_1,\dots,k_r\ge 1$, all $\Phi_j\in S_{k_j}(\cA)$, and all $W_j\in M_{k_j,m}(\C)$ with $\sum_{j=1}^r W_j^*W_j=I_m$.
-We denote by $\Aff_{\mathrm{mat}}(\mathbf{S}(\cA))$ the complex vector space of all continuous matrix-affine functions on $\mathbf{S}(\cA)$ under pointwise addition and scalar multiplication, equipped with the involution $(F^*)_k(\Phi):=F_k(\Phi)^*$.
-\end{definition}
-
-\begin{definition}\label{def:operator-field-space}
-Let $\cA$ be a unital $C^*$-algebra.
-For each $V\in\Spec(\cA)$, let $(\cH_V,\pi_V,\Omega_V)$ be the Gelfand--Naimark--Segal cyclic Hilbert-space representation of $\cA$ associated with the state $\varphi_V\in S(\cA)$ of Theorem~\ref{thm:cstar-spectrum-state-space} (see \cite{GN43,Seg47,Con90,Bla06}), so that $\pi_V\colon\cA\rightarrow\cB(\cH_V)$ is a unital $*$-homomorphism, $\Omega_V\in\cH_V$ is a unit vector with $\overline{\pi_V(\cA)\Omega_V}=\cH_V$, and $\langle\pi_V(a)\Omega_V,\Omega_V\rangle=\varphi_V(a)$ for all $a\in\cA$.
-We denote by $\mathcal{F}(\Spec(\cA))$ the set of all operator families $T=(T_V)_{V\in\Spec(\cA)}\in\prod_{V\in\Spec(\cA)}\cB(\cH_V)$ satisfying the following conditions (compare the admissible operator fields of \cite{Tak67,Bic69}):
-\begin{enumerate}
-\item $\sup_{V\in\Spec(\cA)}\|T_V\|_{\cB(\cH_V)}<\infty$;
-\item $ST_V=T_W S$ for all $V,W\in\Spec(\cA)$ and every bounded linear operator $S\in\cB(\cH_V,\cH_W)$ satisfying $S\pi_V(b)=\pi_W(b)S$ for all $b\in\cA$;
-\item the function $V\mapsto\langle T_V\Omega_V,\Omega_V\rangle$ is continuous on $\Spec(\cA)$;
-\end{enumerate}
-and for $T\in\mathcal{F}(\Spec(\cA))$ we set $\|T\|:=\sup_{V\in\Spec(\cA)}\|T_V\|_{\cB(\cH_V)}$.
-\end{definition}
