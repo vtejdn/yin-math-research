@@ -68,6 +68,12 @@ This controls the limit at increasing primes and leaves the small fixed primes o
 [C1155](../claims/Yin_C_A1155_v1.md#decision-reviewed-ordered-groups) and [C1157](../claims/Yin_C_A1157_v1.md#decision-reviewed-all-scales) give finite tables to any specified accuracy without the common rank lattice, also at successive scales.
 At fixed precision on a free group, [C1156 (1)](../claims/Yin_C_A1156_v1.md#decision-reviewed-first-kernel) realizes the greatest rank of a pencil by generic matrices of size bounded by the largest rank of a nonconstant coefficient.
 
+[C1203](../claims/Yin_C_A1203_v1.md#decision-reviewed-integral-frames) tests the desired bound by comparing the integer energies of two finite lists of columns over the product with the constraint \(VV^*=cI\).
+[C1204](../claims/Yin_C_A1204_v1.md#decision-reviewed-integral-substitutions) rules out a general transfer by replacing each label in a test by the same integral matrix wherever it occurs, even if the substitution can be chosen anew for each test.
+Keeping the first finitely generated group fixed in these substitutions forces the second group to be sofic.
+Without this restriction a test realizing the infimum on a positive matrix with just two spectral values still gives an obstruction on powers of C696, where all determinant bounds hold.
+Seek a comparison using only negative tests or changing the family of columns as a whole.
+
 ## Central Obstruction and Key Open Points
 
 Three concrete gaps separate single-copy $D(G)$ from universal $D^\infty(G)$, $\mathrm{EF}_p(G)$, and $\mathrm{SF}_+(G)$:

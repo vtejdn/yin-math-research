@@ -1128,6 +1128,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1148](Yin_R_A1148_v1.md#finding) | Gapped inverse extensions, the two types of spectra and all interior rational lamplighter atoms. | [v1](Yin_R_A1148_v1.md) |
 | [Yin_R_A1149](Yin_R_A1149_v1.md#finding) | Inverse moment conditions, positive weights of states and the two closures of one selfadjoint operator. | [v1](Yin_R_A1149_v1.md) |
 | [Yin_R_A1150](Yin_R_A1150_v1.md#finding) | Exact ranks, affiliated laws, logarithmic integrals and marked states at an atom. | [v1](Yin_R_A1150_v1.md) |
+| [Yin_R_A1151](Yin_R_A1151_v1.md#finding) | Extension to a prescribed family of relative inverses and common vector cutoffs. | [v1](Yin_R_A1151_v1.md) |
+| [Yin_R_A1152](Yin_R_A1152_v1.md#finding) | Measured relative entropy and the determinant-class extension test. | [v1](Yin_R_A1152_v1.md) |
+| [Yin_R_A1153](Yin_R_A1153_v1.md#finding) | The cost of a state, the fraction of energy and the graph observation. | [v1](Yin_R_A1153_v1.md) |
+| [Yin_R_A1154](Yin_R_A1154_v1.md#finding) | Integral frames, omitted kernels and the prime weights of Gram pairings. | [v1](Yin_R_A1154_v1.md) |
+| [Yin_R_A1155](Yin_R_A1155_v1.md#finding) | Obstructions to transferring frame tests by substitutions on individual labels. | [v1](Yin_R_A1155_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

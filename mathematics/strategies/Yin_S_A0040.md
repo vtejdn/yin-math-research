@@ -45,6 +45,14 @@ Under \(\sigma(G)=0\), [C1100](../claims/Yin_C_A1100_v1.md#decision-reviewed-tri
 It also gives a test after localization along a normal abelian subgroup.
 Testing at a second prime shows that the original \(H_p\) of C755 has \(\sigma(H_p)>0\) even though each of its powers passes stable finiteness over every field.
 
+[C1203](../claims/Yin_C_A1203_v1.md#decision-reviewed-integral-frames) gives an exact multi-prime rank-loss condition for the determinant inequality, on one group or on all powers.
+For each tight family of finite coefficient subspaces, compare their integral Gram pairings with the output pairings of \((v,w)\mapsto(Bv,v-B^*w)\).
+Add the dimensions of the first kernels lifting to each precision, weighting by \(\log p\).
+The infimum of the normalized difference is exactly the omitted-zero logarithm.
+This comparison is intrinsic to the group ring and its reductions and needs no approximating models.
+C755 rules out deriving it from all-power stable finiteness.
+The remaining converse from evaluation faithfulness asks whether that qualitative condition forces the combined inequality on these finite pairings.
+
 ## Central Obstruction and Key Open Points
 
 All-power modular stable finiteness $\mathrm{SF}_+^\infty(G)$ alone implies **neither** $D(G)$ **nor** $\mathrm{EF}^\infty(G)$:

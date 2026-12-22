@@ -85,6 +85,13 @@ Under this bound, failure of the uniform determinant bound would force integral 
 [C1191](../claims/Yin_C_A1191_v1.md#decision-reviewed-valuation-at-rank-loss) then gives a nontrivial valuation, and [C1192](../claims/Yin_C_A1192_v1.md#decision-reviewed-unit-intervals) describes every logarithmic singular distribution up to bounded absolute error in integral.
 These results do not give a dispersion bound for the torsion-free family.
 
+[C1201](../claims/Yin_C_A1201_v1.md#decision-reviewed-measured-cost) identifies individual determinant class for countable groups with a single state of finite measured cost admitting the relative inverses of all integral group matrices.
+Faithful approximations in norm alone always exist by [C1200](../claims/Yin_C_A1200_v1.md#decision-reviewed-common-domains).
+[C1202](../claims/Yin_C_A1202_v1.md#decision-reviewed-energy-ratios) recovers the logarithmic optimization and gives a uniform error bound for each fraction of the energy.
+For a direct search, [C1203](../claims/Yin_C_A1203_v1.md#decision-reviewed-integral-frames) computes the determinant as an infimum using integral columns and group multiplication alone.
+For a frame to give a value below \(-T\) in size \(n\), at least one column must have squared coefficient norm above \(e^{2T/n}\), since every nonzero output has integer energy at least one and the weights \(d_i/(nc)\) sum to one.
+Seek such frames with a fixed tested matrix while allowing the auxiliary columns to grow.
+
 ## Next Discriminating Step and Decision Conditions
 
 1. **Fixed-size torsion-free compression versus sub-polynomial lower bound ([C506](../claims/Yin_C_A0506_v1.md#decision-reviewed-augmentation-elimination), [C608(4)](../claims/Yin_C_A0608_v1.md#consequence-for-fixed-size-on-torsion-free-groups), [C762](../claims/Yin_C_A0762_v1.md#decision-reviewed-positive-tests)).**

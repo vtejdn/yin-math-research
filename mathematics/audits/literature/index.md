@@ -673,3 +673,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Rie81 unaudited discovery overview](Rie81/readme.md#unaudited-discovery-overview) | Projections of prescribed trace for an irrational rotation. |
 | [NSV04 unaudited discovery overview](NSV04/readme.md#unaudited-discovery-overview) | Growth of normalized derivatives and quasianalyticity. |
 | [Val73 unaudited discovery overview](Val73/readme.md#unaudited-discovery-overview) | Common quantiles and the area between distribution functions on the line. |
+| [BL07 unaudited discovery overview](BL07/readme.md#unaudited-discovery-overview) | Variational formula for the Fuglede–Kadison determinant and noncommutative Szegő theory. |
+| [BFT17 unaudited discovery overview](BFT17/readme.md#unaudited-discovery-overview) | Projective measurements and measured relative entropy in finite dimensions. |
