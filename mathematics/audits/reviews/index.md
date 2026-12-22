@@ -1186,6 +1186,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1206](Yin_R_A1206_v1.md#finding) | Bounded quadratic coordinates for normal weights, the inverse, modular operators and the row criterion in C1255. | [v1](Yin_R_A1206_v1.md) |
 | [Yin_R_A1207](Yin_R_A1207_v1.md#finding) | Bounded densities for arbitrary normal weights relative to a semifinite trace, with their two endpoint tests. | [v1](Yin_R_A1207_v1.md) |
 | [Yin_R_A1208](Yin_R_A1208_v1.md#finding) | A decreasing projection in the continuous core for every normal weight, with both endpoint tests and the order comparison. | [v1](Yin_R_A1208_v1.md) |
+| [Yin_R_A1209](Yin_R_A1209_v2.md#finding) | Compatible noncommutative spaces, minimal valuation axioms, scale-zero bootstrap, complementarity defect, sharpness counterexamples and ordered-monoid state duality in C1258. | [v1](Yin_R_A1209_v1.md), [v2](Yin_R_A1209_v2.md) |
 | [Yin_R_A1210](Yin_R_A1210_v1.md#finding) | One set of partial isometries representing all Haagerup spaces of finite exponent, uniformly in both directions on bounded sets. | [v1](Yin_R_A1210_v1.md) |
 | [Yin_R_A1211](Yin_R_A1211_v1.md#finding) | Overlaps, both scalar transforms, endpoint contributions for arbitrary weights and relative modular distributions for bounded functionals. | [v1](Yin_R_A1211_v1.md) |
 | [Yin_R_A1212](Yin_R_A1212_v1.md#finding) | Projection distance between normal states, a sharp lower bound and matching logarithmic orders in matrix size and predual distance. | [v1](Yin_R_A1212_v1.md) |

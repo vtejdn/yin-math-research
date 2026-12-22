@@ -10,4 +10,4 @@ A nonzero projective has positive class, which alone does not force a strictly p
 ## Yin
 
 The [journal version](https://doi.org/10.1016/0022-4049(76)90032-3) has printed pp. 195–216 corresponding to [PDF pp. 1–22](../../../literature/pdf/GH76.pdf).
-The inspection concerns the initial comparison and the order and extension arguments through §3.
+The audited unit [Yin_U001](Yin_U001.md#gh76-u001) inspects the partially ordered abelian group definitions, one-element allowable-interval extension, Zorn existence theorem, and evaluation-interval characterization across §§2–4 (printed pp. 198, 200–204 / PDF pp. 4, 6–10).

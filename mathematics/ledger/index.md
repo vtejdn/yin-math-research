@@ -167,7 +167,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_L_A0161](Yin_L_A0161_v1.md) | Local multiplicities and all ranks on regular curves, the product formula for full matrices and the compact extreme boundary of field extensions in dimension at most one. | [v1](Yin_L_A0161_v1.md) |
 | [Yin_L_A0162](Yin_L_A0162_v1.md) | Scalar obstructions on finite-rank cycles, approximation by closed paths and an exact field test using finite lists of Hilbert vectors. | [v1](Yin_L_A0162_v1.md) |
 | [Yin_L_A0163](Yin_L_A0163_v2.md) | Conditional increments and triangular defects. The revised scope separates all ranks from adjoint-invariant ranks, uses support elimination and specifies the logarithmic limits. | [v1](Yin_L_A0163_v1.md), [v2](Yin_L_A0163_v2.md) |
-| [Yin_L_A0164](Yin_L_A0164_v1.md) | Scale-one noncommutative spaces for complex algebras without involution and matrix-normed algebras, universal star-envelope restriction, matrix-level injectivity, C*-coincidence, and Shilov-boundary localization. | [v1](Yin_L_A0164_v1.md) |
+| [Yin_L_A0164](Yin_L_A0164_v2.md) | Scale-one noncommutative spaces for complex algebras without involution and compatible matrix-normed algebras, two unstabilized counterexamples, universal star-envelope restriction, matrix-level injectivity, C*-coincidence, and Shilov-boundary localization. | [v1](Yin_L_A0164_v1.md), [v2](Yin_L_A0164_v2.md) |
 | [Yin_L_F0001](Yin_L_F0001_v1.md) | Original normal polynomial-domain contract comparison | [v1](Yin_L_F0001_v1.md) |
 | [Yin_L_F0002](Yin_L_F0002_v1.md) | Bounded Linearization: Exploratory Evidence | [v1](Yin_L_F0002_v1.md) |
 | [Yin_L_F0003](Yin_L_F0003_v1.md) | Boundedness after the Affiliated Main Theorem | [v1](Yin_L_F0003_v1.md) |

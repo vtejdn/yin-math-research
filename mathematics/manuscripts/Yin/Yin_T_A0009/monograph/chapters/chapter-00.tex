@@ -23,6 +23,7 @@ For integers $p,n\ge 0$, let $M_{p,n}(\cR)$ denote the set of $p\times n$ matric
 \]
 For $A\in M_{p,n}(\cR)$ and $B\in M_{q,m}(\cR)$, write $A\oplus B:=\bigl(\begin{smallmatrix}A&0\\0&B\end{smallmatrix}\bigr)\in M_{p+q,n+m}(\cR)$ for their \emph{direct sum}, and let $I_n\in M_{n,n}(\cR)$ denote the $n\times n$ identity matrix for each integer $n\ge 0$.
 For $A\in M_{p,n}(\cR)$ and $B\in M_{p,m}(\cR)$, write $(A\ \,B)\in M_{p,n+m}(\cR)$ for the block matrix formed by juxtaposing $A$ and $B$ horizontally; for $A\in M_{p,n}(\cR)$ and $B\in M_{q,n}(\cR)$, write $\binom{A}{B}\in M_{p+q,n}(\cR)$ for the block matrix formed by stacking $A$ above $B$.
+A \emph{partial permutation matrix} in $M_{p,q}(\cR)$ is a matrix $\Pi=(\pi_{ij})\in M_{p,q}(\cR)$ determined by a subset $S\subseteq\{1,\dots,p\}\times\{1,\dots,q\}$ containing at most one pair in each row and at most one pair in each column via $\pi_{ij}:=1$ for $(i,j)\in S$ and $\pi_{ij}:=0$ otherwise.
 \end{definition}
 
 \begin{definition}\label{def:complex-algebra}
@@ -32,6 +33,16 @@ A \emph{unital complex algebra} is a complex vector space $\cA$ equipped with an
 \begin{definition}\label{def:star-algebra}
 A \emph{unital complex $*$-algebra} is a unital complex algebra $\cA$ equipped with an \emph{involution} $a\mapsto a^*$, meaning a conjugate-linear map $\cA\rightarrow\cA$ satisfying $(a^*)^*=a$ and $(ab)^*=b^*a^*$ for all $a,b\in\cA$; in particular, $\C$ is a unital complex $*$-algebra under complex conjugation $\lambda^*:=\bar{\lambda}$.
 For a matrix $A=(a_{ij})\in M_{p,n}(\cA)$ over a unital complex $*$-algebra $\cA$, its \emph{adjoint} is the matrix $A^*\in M_{n,p}(\cA)$ defined by $(A^*)_{ij}:=a_{ji}^*$.
+\end{definition}
+
+\begin{definition}\label{def:star-homomorphism}
+Let $\cA$ and $\cB$ be unital complex $*$-algebras.
+An element $a\in\cA$ is \emph{selfadjoint} if $a^*=a$, and we set
+\[
+ \cA_{\mathrm{sa}}:=\{a\in\cA\mid a^*=a\}.
+\]
+A \emph{unital $*$-homomorphism} from $\cA$ to $\cB$ is a complex-linear map $\pi\colon\cA\rightarrow\cB$ satisfying $\pi(1)=1$, $\pi(ab)=\pi(a)\pi(b)$, and $\pi(a^*)=\pi(a)^*$ for all $a,b\in\cA$.
+A bijective unital $*$-homomorphism is called a \emph{$*$-isomorphism}.
 \end{definition}
 
 \begin{definition}\label{def:norm}
@@ -44,8 +55,42 @@ A \emph{norm} on $X$ is a function $\|\cdot\|\colon X\rightarrow[0,\infty)$ sati
 \end{enumerate}
 \end{definition}
 
+\begin{definition}\label{def:banach-space}
+Let $X$ be a complex (or real) vector space equipped with a norm $\|\cdot\|$, where a norm on a real vector space satisfies conditions (1)--(3) of Definition~\ref{def:norm} for real scalars $\lambda\in\R$.
+A sequence $(x_k)_{k\ge 1}$ in $X$ \emph{converges} to $x\in X$ if $\lim_{k\rightarrow\infty}\|x_k-x\|=0$, and is a \emph{Cauchy sequence} if for every $\varepsilon>0$ there exists an integer $N\ge 1$ such that $\|x_k-x_\ell\|<\varepsilon$ for all $k,\ell\ge N$.
+The norm $\|\cdot\|$ is \emph{complete}, and $(X,\|\cdot\|)$ is called a \emph{Banach space}, if every Cauchy sequence in $X$ converges to some element of $X$.
+A map $\Phi\colon X\rightarrow Y$ between normed vector spaces is \emph{isometric} (or an \emph{isometry}) if $\|\Phi(x)-\Phi(y)\|=\|x-y\|$ for all $x,y\in X$.
+\end{definition}
+
 \begin{definition}\label{def:pointwise-topology-order}
 Let $I$ be a set and let $\R^I$ denote the set of all functions $f\colon I\rightarrow\R$.
 The \emph{product topology} on $\R^I$ is the coarsest topology making the evaluation map $f\mapsto f(i)$ continuous for every $i\in I$; for any subset $E\subseteq\R^I$, the subspace topology induced from the product topology on $\R^I$ is called the \emph{pointwise topology} on $E$.
 The \emph{pointwise partial order} on $\R^I$ (and on any subset $E\subseteq\R^I$) is defined by $f\le g$ if and only if $f(i)\le g(i)$ for every $i\in I$.
+\end{definition}
+
+\begin{definition}\label{def:convex-affine}
+Let $E$ be a real vector space.
+A subset $K\subseteq E$ is \emph{convex} if $tx+(1-t)y\in K$ for all $x,y\in K$ and $t\in[0,1]$.
+An element $x\in K$ of a convex set $K\subseteq E$ is an \emph{extreme point} of $K$ if whenever $x=ty+(1-t)z$ with $y,z\in K$ and $t\in(0,1)$, one has $y=z=x$; the set of all extreme points of $K$ is denoted by $\partial_{\mathrm{e}} K$.
+Given a convex set $K\subseteq E$ and a real or complex vector space $F$, a map $f\colon K\rightarrow F$ is \emph{affine} if
+\[
+ f\bigl(tx+(1-t)y\bigr)=tf(x)+(1-t)f(y)
+\]
+for all $x,y\in K$ and $t\in[0,1]$.
+\end{definition}
+
+\begin{definition}\label{def:continuous-and-affine-functions}
+Let $X$ be a non-empty compact Hausdorff topological space.
+We denote by $C(X)$ the set of all continuous functions $f\colon X\rightarrow\C$ (where $\C$ carries its usual Euclidean norm topology), equipped with pointwise addition, scalar multiplication, multiplication, multiplicative identity $1(x):=1$, involution $f^*(x):=\overline{f(x)}$ ($x\in X$), and the \emph{supremum norm}
+\[
+ \|f\|_\infty:=\sup_{x\in X}|f(x)|.
+\]
+When $K$ is a non-empty convex subset of a real vector space equipped with a compact Hausdorff topology, we denote by
+\[
+ \Aff(K):=\bigl\{f\in C(K)\mid f \text{ is affine}\bigr\}
+\]
+the complex vector space of continuous complex-valued affine functions on $K$, equipped with the restriction of the involution $f\mapsto f^*$ and the supremum norm $\|\cdot\|_\infty$, and set
+\[
+ \Aff_{\R}(K):=\bigl\{f\in\Aff(K)\mid f(x)\in\R \text{ for all } x\in K\bigr\}.
+\]
 \end{definition}

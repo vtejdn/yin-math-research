@@ -403,7 +403,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [BDJ08 unaudited discovery overview](BDJ08/readme.md#unaudited-discovery-overview) | Embeddability of a tracial amalgam over a hyperfinite algebra. |
 | [Car11 unaudited discovery overview](Car11/readme.md#unaudited-discovery-overview) | Hyperbolicity of an amalgam over a finite group. |
 | [DJ15 unaudited discovery overview](DJ15/readme.md#unaudited-discovery-overview) | Matrix corners in finite group algebras and scalar one-sided inverses. |
-| [GH76 unaudited discovery overview](GH76/readme.md#unaudited-discovery-overview) | Ordered projective classes, state extension and the strong order unit. |
+| [GH76/Yin_U001](GH76/Yin_U001.md#gh76-u001) and [GH76 unaudited discovery overview](GH76/readme.md#unaudited-discovery-overview) | Directed partially ordered abelian groups with strong unit, normalized functional extension across allowable intervals and evaluation-interval duality. |
 | [Ste26 unaudited discovery overview](Ste26/readme.md#unaudited-discovery-overview) | Ordered projective states in groupoid algebras. |
 | [Web16 unaudited discovery overview](Web16/readme.md#unaudited-discovery-overview) | Simple modules, projectives and character theory in positive characteristic. |
 | [HL23 unaudited discovery overview](HL23/readme.md#unaudited-discovery-overview) | Matrix comparisons, order on the completion and the single-ring rank questions. |

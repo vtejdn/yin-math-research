@@ -23,5 +23,5 @@ The document uses `amsbook` (`11pt,reqno`), `fontenc`, `lmodern`, `amsmath`, `am
 
 ## Verification Status
 
-TeX source syntax, macro definitions, labels, sentence-oriented layout, and writing-rule compliance for [main.tex](main.tex) and [chapters/chapter-00.tex](chapters/chapter-00.tex)--[chapters/chapter-05.tex](chapters/chapter-05.tex) were checked on 2026-12-22 UTC.
+TeX source syntax, macro definitions, labels, sentence-oriented layout, compatibility of Definitions 0.3, 1.1, 1.2, 1.4, and 3.1 and Example 3.1 with [Yin_C_A1258_v2](../../../../claims/Yin_C_A1258_v2.md#decision-reviewed-compatible-spaces-and-minimal-valuations) and [Yin_L_A0164_v2](../../../../ledger/Yin_L_A0164_v2.md), and writing-rule compliance for [main.tex](main.tex) and [chapters/chapter-00.tex](chapters/chapter-00.tex)--[chapters/chapter-05.tex](chapters/chapter-05.tex) were re-checked on 2026-12-22 UTC.
 Local PDF compilation was not requested in this round and has not been run.
