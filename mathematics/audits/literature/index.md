@@ -724,3 +724,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [GY19 unaudited discovery overview](GY19/readme.md#unaudited-discovery-overview) | Appendix A of arXiv v1 on amalgamated free products with faithful normal expectations, with no separability hypothesis. |
 | [HW08 unaudited discovery overview](HW08/readme.md#unaudited-discovery-overview) | Thin VH-complexes, virtual specialness and the Rips construction in the author edition. |
 | [HL22 unaudited discovery overview](HL22/readme.md#unaudited-discovery-overview) | Crossed products, universal localization and Hughes-free division rings in arXiv v2. |
+| [Ope26ac unaudited discovery overview](Ope26ac/readme.md#unaudited-discovery-overview) | One-sided inverses from simultaneous steps in characteristic two, the October construction on a torsion-free group. |

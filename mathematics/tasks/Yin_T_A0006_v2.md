@@ -367,6 +367,29 @@ The general bound then uses the two columns of exterior coefficients over \(H\) 
 It transfers each positive logarithmic moment, and gives a power when both columns are bounded below.
 See [R1270](../audits/reviews/Yin_R_A1270_v1.md#finding) and [R1271](../audits/reviews/Yin_R_A1271_v1.md#finding).
 
+## Reversible operations and a single moving column
+
+After adding two free letters, [C1319](../claims/Yin_C_A1319_v1.md#decision-reviewed-reversible-orbit) computes the determinant by three reversible operations on the columns.
+For a corrected matrix \(F=(A\,;\,\pi_{\ker A})\) and width \(n\ge2\), the infimum of \(\|F U\|\) over all such words \(U\) is \(\exp(\mathcal P_G(A)/n)\).
+If it vanishes, one infinite word satisfies \(\|F U_j\|\to0\) along all its prefixes \(U_j\), necessarily subexponentially in the number of scaling steps.
+With \(\|U_j\|\le L\) at each prefix, the best norm across a marked family for a fixed integral template is
+\[
+                            L^{-D/(n-D)+o(1)} ,
+\]
+where \(D\) is the largest possible loss of rank in the sense of [C1320](../claims/Yin_C_A1320_v1.md#decision-reviewed-contraction-rate).
+Thus the zero exponent still permits decay with continuous ranks.
+
+On a torsion-free group [C1321](../claims/Yin_C_A1321_v1.md#decision-reviewed-correlation-descent) gives a different procedure in which the sum of squares of coefficients never increases.
+In [C1322](../claims/Yin_C_A1322_v1.md#decision-reviewed-single-column) each trial moves just one column \(x\).
+For a translate \(w\) of a fixed column or a nonidentity translate of \(x\), subtract a fraction \(0<\lambda\le1/2\) of the projection of \(x\) on \(w\).
+Write \(\rho\) for the normalized inner product before the move.
+Individual failure is equivalent to an infinite path with \(\sum\lambda\rho^2=\infty\).
+Failure of a fixed-template lower bound is equivalent to unbounded such sums on finite paths over the family.
+The fixed columns account for the kernel by group ring arithmetic.
+[C1323](../claims/Yin_C_A1323_v1.md#decision-reviewed-binomial-products) gives an equivalent integer test using products of \(M\pm g\) and an exact formula at a cap on the squared coefficient norm.
+None of these tests gives an upper bound on the accumulated cost for general torsion-free groups.
+See [R1272](../audits/reviews/Yin_R_A1272_v1.md#finding), [R1273](../audits/reviews/Yin_R_A1273_v1.md#finding), [R1274](../audits/reviews/Yin_R_A1274_v1.md#finding), [R1275](../audits/reviews/Yin_R_A1275_v1.md#finding) and [R1276](../audits/reviews/Yin_R_A1276_v1.md#finding).
+
 ## Current decision
 
 [Selected decision](#decision-reopened-lower-bounds)

@@ -1249,6 +1249,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1269](Yin_R_A1269_v1.md#finding) | Free groups on permutation sets, quotient tests and their iteration | [v1](Yin_R_A1269_v1.md) |
 | [Yin_R_A1270](Yin_R_A1270_v1.md#finding) | Small singular values of a free sum over an arbitrary tracial base | [v1](Yin_R_A1270_v1.md) |
 | [Yin_R_A1271](Yin_R_A1271_v1.md#finding) | Small singular values across an amalgamated product | [v1](Yin_R_A1271_v1.md) |
+| [Yin_R_A1272](Yin_R_A1272_v1.md#finding) | Reversible column operations and their infinite trajectories | [v1](Yin_R_A1272_v1.md) |
+| [Yin_R_A1273](Yin_R_A1273_v1.md#finding) | Contraction under a cap and loss of rank in marked limits | [v1](Yin_R_A1273_v1.md) |
+| [Yin_R_A1274](Yin_R_A1274_v1.md#finding) | Determinant descent by individual column operations | [v1](Yin_R_A1274_v1.md) |
+| [Yin_R_A1275](Yin_R_A1275_v1.md#finding) | A moving column and the sum of squared correlations | [v1](Yin_R_A1275_v1.md) |
+| [Yin_R_A1276](Yin_R_A1276_v1.md#finding) | Integral binomial products and the exact coefficient norm cap | [v1](Yin_R_A1276_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
