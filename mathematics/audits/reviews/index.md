@@ -1153,6 +1153,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1173](Yin_R_A1173_v1.md#finding) | Prescribed logarithmic depths in sparse boundedly invertible pencils on fixed torsion-free groups. | [v1](Yin_R_A1173_v1.md) |
 | [Yin_R_A1174](Yin_R_A1174_v1.md#finding) | Asymmetric stationary loss for centered walks and the compound Poisson coefficient. | [v1](Yin_R_A1174_v1.md) |
 | [Yin_R_A1175](Yin_R_A1175_v1.md#finding) | Logarithmic spectral tails at growing wreath depth, from the common torsion-free group through critical moments and geometric mixtures. | [v1](Yin_R_A1175_v1.md) |
+| [Yin_R_A1176](Yin_R_A1176_v1.md#finding) | The logarithmic power at positive slopes, the two-sided moment estimate and the critical order of geometric mixtures. | [v1](Yin_R_A1176_v1.md) |
+| [Yin_R_A1177](Yin_R_A1177_v1.md#finding) | Sharp bounds for the coefficient of a finite module in a logarithmic limit and their attainment in dimension two. | [v1](Yin_R_A1177_v1.md) |
+| [Yin_R_A1178](Yin_R_A1178_v1.md#finding) | Prescribing critical orders and logarithmic factors for integral elements of finitely generated elementary amenable groups. | [v1](Yin_R_A1178_v1.md) |
+| [Yin_R_A1179](Yin_R_A1179_v1.md#finding) | The limiting amplitude at growing depth and the joint normal and Pareto limit conditional on a small singular value. | [v1](Yin_R_A1179_v1.md) |
+| [Yin_R_A1180](Yin_R_A1180_v1.md#finding) | A stationary potential for two-sided reflection, optimal bounds, the two beta parameters and the logarithmic endpoint. | [v1](Yin_R_A1180_v1.md) |
+| [Yin_R_A1181](Yin_R_A1181_v1.md#finding) | Algebraic states and bounded quadratic valuations across projections on lamplighter cells. | [v1](Yin_R_A1181_v1.md) |
+| [Yin_R_A1182](Yin_R_A1182_v1.md#finding) | A critical logarithmic moment of order one via reversible counting and the integrated spectral tail at all thresholds. | [v1](Yin_R_A1182_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

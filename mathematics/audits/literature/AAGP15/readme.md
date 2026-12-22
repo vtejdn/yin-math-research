@@ -16,3 +16,7 @@ The authors use scaling limits to Brownian motion or a stable process and contin
 ## Yin
 
 See [U001](Yin_U001.md#aagp15-u001) before using the coefficient for asymmetric tails in Theorem 12.1(b).
+[C1227](../../../claims/Yin_C_A1227_v1.md#decision-reviewed-reflected-potential) derives the corrected loss under the full centered Lévy input used there and checks the stationary density of Example 8.8 on [p. 115](../../../literature/pdf/AAGP15.pdf#page=49).
+At scaled position \(x\), the exponent at zero is \(\alpha\rho-1\) and that at one is \(\alpha(1-\rho)-1\), in the notation of the example.
+The independent proof uses the change of a positive part, averaged over its threshold.
+For comparison [§15, pp. 172–173](../../../literature/pdf/AAGP15.pdf#page=106) uses test functions and stationarity with the continuous parts of both regulators.

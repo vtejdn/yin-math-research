@@ -688,3 +688,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [KW14 unaudited discovery overview](KW14/readme.md#unaudited-discovery-overview) | Potentials for stable processes and the correction in Rogozin's Lemma 3. |
 | [LM13 unaudited discovery overview](LM13/readme.md#unaudited-discovery-overview) | Upward truncated variation of paths and the two signs of increments. |
 | [Kev19 unaudited discovery overview](Kev19/readme.md#unaudited-discovery-overview) | Potter bounds, Karamata integration and monotone densities in regular variation. |
+| [Gra15 unaudited discovery overview](Gra15/readme.md#unaudited-discovery-overview) | Small singular values, the carry algorithm, and Theorem 2 and Conjecture 3 on spectral mass near zero. |

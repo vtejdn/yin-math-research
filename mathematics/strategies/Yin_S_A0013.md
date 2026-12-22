@@ -56,6 +56,11 @@ If the closures differ, exact separation by nets of normal states has least cofi
 [C1197](../claims/Yin_C_A1197_v1.md#decision-reviewed-gapped-extension) tests ordinary states on the binary lamplighter.
 All the interior rational atoms of the cell contraction are kernels of gapped elements of the bounded division closure, and adjoining the corresponding relative inverses leaves the full space of marked states unchanged.
 Each atom still attains only the half-probability threshold.
+[C1230](../claims/Yin_C_A1230_v1.md#decision-reviewed-cell-states) gives the same failure for algebraic states of a single finitely generated algebra inside the division closure.
+One unbounded operator, sending a start to the constant column on its cell, controls the error in all finite truncations.
+Adjoining an interior atom induces an affine homeomorphism on the spaces of algebraic states and also on the spaces of bounded quadratic bilateral valuations.
+The argument for algebraic states includes unbounded actions.
+It does not classify the valuations over an unbounded action.
 The example uses torsion.
 On the commutative spectral corner, [C1198](../claims/Yin_C_A1198_v1.md#decision-reviewed-scattered-weights) and [C1199](../claims/Yin_C_A1199_v1.md#decision-reviewed-observations-at-atoms) distinguish the restrictions coming from exact ranks, affiliated laws, logarithmic potentials and marked states.
 In particular the first variations retain algebraic information which continuity of a state in the operator norm can lose.

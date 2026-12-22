@@ -51,7 +51,13 @@ The coefficient for an asymmetric stable law in the associated walk requires the
 [C1223](../claims/Yin_C_A1223_v1.md#decision-reviewed-wreath-depth) puts every finite depth in one two-generator torsion-free elementary amenable group and evaluates the logarithmic loss as the depth grows.
 At depth \(N\) the mean negative logarithm is asymptotic to \((\log N)/2\).
 A geometric mixture with ratio \(\sin(\pi a)/(\pi a)\) has critical order \(1+a\), with divergence at equality for every \(0<a<1\).
-Seek a realization of the mixed tail by one integral operator.
+[C1226](../claims/Yin_C_A1226_v1.md#decision-reviewed-logarithmic-power) computes the correction by a power of \(\log t\).
+[C1229](../claims/Yin_C_A1229_v1.md#decision-reviewed-amplitude) gives the exact leading coefficient and shows that the conditional depth of a singular value below \(e^{-t}\) has normal fluctuations of size \(\sqrt{\log t}\).
+[C1228](../claims/Yin_C_A1228_v1.md#decision-reviewed-prescribed-tails) realizes the critical exponent with any prescribed power of \(\log t\) up to constant factors by a single integral element of an elementary amenable group.
+It uses one commutator to test how many of the sampled positions are allowed.
+The associated walk has a stationary potential even for asymmetric inputs, including the two endpoints of the exponent interval, by [C1227](../claims/Yin_C_A1227_v1.md#decision-reviewed-reflected-potential).
+[C1231](../claims/Yin_C_A1231_v1.md#decision-reviewed-counter) reaches critical order one with a finite logarithmic integral by making the length of the interval exponential in a binary string length.
+The counter needs both the independent bit projections and a reversible update.
 Any promotion to the torsion-free case has to account for the projections used to count or delimit the depth.
 
 Three earlier estimates delimit the remaining torsion-free problem.
