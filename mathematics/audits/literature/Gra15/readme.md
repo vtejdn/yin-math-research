@@ -25,5 +25,7 @@ It gives a finite first logarithmic moment and no higher positive logarithmic mo
 One may keep a decidable word problem and prescribe a computably enumerable Turing degree for the determinant.
 The finite subgroups in this construction have unbounded exponent.
 [C1235](../../../claims/Yin_C_A1235_v1.md#decision-reviewed-coded-periods) and [C1236](../../../claims/Yin_C_A1236_v1.md#statement) concern different solvable examples with elementary abelian finite subgroups and an asymptotic equivalent at every threshold for the indicated class of regularly varying functions.
+[C1237](../../../claims/Yin_C_A1237_v1.md#decision-reviewed-critical-tails) reaches all integrable regularly varying tails of index \(-1\), including those excluded by the length distribution in C1236.
+This uses a carry with a separately chosen number of digits, determined by a prefix on another sequence of bits.
 These comparisons concern the stated page ranges of the preprint.
 I did not audit the proof of Theorem 2 or check a separate edition.

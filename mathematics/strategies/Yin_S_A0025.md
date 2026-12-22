@@ -71,7 +71,12 @@ Using only finite periods keeps that determinant constant.
 For a geometric length and independent fair bits [C1236](../claims/Yin_C_A1236_v1.md#statement) tests the desired tail \(f(t)\) by counting the large terms of \(e^j f(e^j)\).
 Every decreasing regularly varying tail with index below \(-1\) is possible and conditioning on the small spectrum recovers a gamma law for the rate.
 For index \(-1\) the count can exclude integrable tails in this family.
-The first issue for more general mixtures is whether the length needed to distinguish rare labels can itself contribute to the size of the logarithm.
+[C1237](../claims/Yin_C_A1237_v1.md#decision-reviewed-critical-tails) removes that restriction for index \(-1\).
+Every eventually decreasing integrable target of that index occurs with a common word and constant logarithmic determinant.
+A prefix specifies the number of digits of a counter, while each carry needs to read only a prefix of geometrically distributed length.
+The growth of the mean logarithm with the length of an interval cancels the reciprocal length in its start weight.
+The resulting counts are mixtures of exponentials.
+For tails without regular variation, test whether one can concentrate the leading singular value at a prescribed depth while keeping the remaining count exponentially small.
 Any promotion to the torsion-free case has to account for the projections used to count or delimit the depth.
 
 Three earlier estimates delimit the remaining torsion-free problem.

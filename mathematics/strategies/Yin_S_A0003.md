@@ -38,6 +38,23 @@ The [rank limit of regular expressions](../claims/Yin_C_A1191_v1.md#decision-rev
 The [unit intervals of trace](../claims/Yin_C_A1192_v1.md#decision-reviewed-unit-intervals) give all its nonzero singular scales in integral mean.
 This use of near-zero tails does not assume that the limit has integral ranks.
 
+[C1238](../claims/Yin_C_A1238_v1.md#decision-reviewed-coset-scales) compares mixed moments of the bounded graph observations at arbitrary moving scales when the left cosets of a subgroup are separated by Hilbert space displacements.
+This includes the rank endpoint and gives a per-coset estimate on the jump.
+For this comparison it is enough that each coset outside the subgroup escapes every uniform displacement bound from a fixed finite list in the subgroup.
+The earlier [stabilizer transfer](../claims/Yin_C_A0811_v1.md#statement) does not require this hypothesis and only needs the endpoint.
+Under bounded scalar dispersion [C1240](../claims/Yin_C_A1240_v1.md#statement) gives equality of the value groups for separated coamenable subgroups.
+The [partial group diagonal](../claims/Yin_C_A1241_v1.md#statement) removes the separation condition for an upper bound when the quotient is cyclic.
+If the scalar hypothesis holds on the marked sequence and its direct square, each absolute value in the ordered group of rates is bounded above by one arising on the direct square of the kernel.
+Here the absolute value of a rate \(\gamma\) means \(\max(\gamma,-\gamma)\).
+A uniform bound on the integral of the tail would still require an estimate at the subgroups.
+
+[C1239](../claims/Yin_C_A1239_v1.md#statement) gives a separate restriction at a loss of rank.
+A minimum positive value on the radical gives a nonzero bimodule map from the first Tor group, and an explicit factor set tests extension to a derivation.
+The example there has tracial leading coefficients but an idempotent radical and no such minimum.
+It leaves the group case open.
+For a Kazhdan limit and discrete ranks at the approximants every unitary lift satisfying the group relations preserves the leading coefficients.
+In this case a star section of the localization map onto the division closure precludes rank loss.
+
 [C1208](../claims/Yin_C_A1208_v1.md#decision-reviewed-lamp-approximation) establishes rank stabilization and uniform logarithmic integrability for arbitrary fixed complex matrices when a line of free abelian lamps is made periodic while retaining the infinite cyclic shift.
 The essential comparison is the [closing estimate for matrix products with overlapping inputs](../claims/Yin_C_A1207_v1.md#decision-reviewed-cyclic-products).
 The estimate compares the modulus of eigenvalues on a circle to singular values on the line.
@@ -59,6 +76,8 @@ Test on a concrete non-residually-finite $\mathcal S_{\mathrm{fa}}(G)$ family ou
 For jumps with bounded logarithmic dispersion, test whether the radical of the [localization at the limit](../claims/Yin_C_A0810_v1.md#statement) can have nonzero image of strictly positive value.
 A proof must preserve the valuation when changing groups or exhibit an algebraic obstruction at the given limit.
 A general example of valued division rings would not supply the required regular group traces.
+In seeking faster orders than those on subgroups, test a cyclic quotient against the direct square of its kernel as in C1241.
+In seeking a proof by derivations, establish descent to the conormal module and the factor set equation separately, or construct the lifts required in the Kazhdan case of C1239.
 In parallel, test whether restricted number-field linear pencils arising from a fixed complex matrix satisfy the $-Ck$ hypothesis of [C726](../claims/Yin_C_A0726_v1.md#decision-reviewed-tracial-limits) despite the unrestricted superlinear loss of `C787` (coordinated with [Yin_S_A0024](Yin_S_A0024.md#route) and [Yin_S_A0049](Yin_S_A0049.md#route)).
 Continue only on investigations controlling near-zero singular tails or testing $\mathcal S_{\mathrm{fa}}(G)$ marked-jump-to-determinant-collapse witnesses; reject weak-convergence or growing-denominator finite-quotient reformulations.
 

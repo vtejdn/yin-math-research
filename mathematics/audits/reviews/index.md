@@ -1165,6 +1165,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1185](Yin_R_A1185_v1.md#finding) | Recovering scaled wreath depths by Gaussian convolution and realizing prescribed measures, including atomic limits. | [v1](Yin_R_A1185_v1.md) |
 | [Yin_R_A1186](Yin_R_A1186_v1.md#finding) | Checked the simultaneous determinant and period constructions, including the word problem and both binary expansions at a dyadic value. | [v1](Yin_R_A1186_v1.md) |
 | [Yin_R_A1187](Yin_R_A1187_v1.md#finding) | Verified the exact criterion for regularly varying tails from two periods and the joint conditional limit of spectral depth and rate. | [v1](Yin_R_A1187_v1.md) |
+| [Yin_R_A1188](Yin_R_A1188_v1.md#finding) | Checked the subgroup condition, graph inclusion, one-sided trace estimates and mixed products on finite coset sets at arbitrary scales. | [v1](Yin_R_A1188_v1.md) |
+| [Yin_R_A1189](Yin_R_A1189_v1.md#finding) | Verified the realization of every integrable regularly varying tail of index minus one on a solvable group, with the same word and logarithmic determinant. | [v1](Yin_R_A1189_v1.md) |
+| [Yin_R_A1190](Yin_R_A1190_v1.md#finding) | Checked the conormal obstruction, rigidity of unitary lifts at a Kazhdan group and an example with an idempotent radical and tracial coefficients. | [v1](Yin_R_A1190_v1.md) |
+| [Yin_R_A1191](Yin_R_A1191_v1.md#finding) | Verified the full and partial diagonal tests on logarithmic scales and their consequences for cyclic quotients. | [v1](Yin_R_A1191_v1.md) |
+| [Yin_R_A1192](Yin_R_A1192_v1.md#finding) | Verified descent of the value group to separated cosets, including simultaneous denominators and leading coefficients. | [v1](Yin_R_A1192_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
