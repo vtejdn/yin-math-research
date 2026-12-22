@@ -125,24 +125,24 @@ Lifting the scalar affine representation to matrix levels yields a completely is
 
 \begin{definition}\label{def:matrix-state-space}
 Let $\cA$ and $\cB$ be unital $C^*$-algebras.
-A complex-linear map $\Phi\colon\cA\rightarrow\cB$ is \emph{completely positive} if $\Phi_{n,n}(A)\in M_{n,n}(\cB)_+$ for every integer $n\ge 1$ and every $A\in M_{n,n}(\cA)_+$ (with respect to the unique $C^*$-algebra structures of Lemma~\ref{lem:cstar-matrix-normed-algebra}), and \emph{unital completely positive} if in addition $\Phi(1)=1$.
+A complex-linear map $\Phi\colon\cA\rightarrow\cB$ is \emph{completely positive} (see \cite{Paul02}) if $\Phi_{n,n}(A)\in M_{n,n}(\cB)_+$ for every integer $n\ge 1$ and every $A\in M_{n,n}(\cA)_+$ (with respect to the unique $C^*$-algebra structures of Lemma~\ref{lem:cstar-matrix-normed-algebra}), and \emph{unital completely positive} if in addition $\Phi(1)=1$.
 For each integer $k\ge 1$, the \emph{$k$-th matrix state space} of $\cA$ is the set $S_k(\cA)$ of all unital completely positive maps $\Phi\colon\cA\rightarrow M_{k,k}(\C)$, equipped with the coarsest topology making the evaluation map $\Phi\mapsto\Phi(a)\in M_{k,k}(\C)$ continuous for every $a\in\cA$.
-The sequence $\mathbf{S}(\cA):=(S_k(\cA))_{k\ge 1}$ is called the \emph{matrix state space} of $\cA$.
+The sequence $\mathbf{S}(\cA):=(S_k(\cA))_{k\ge 1}$ is called the \emph{matrix state space} of $\cA$ (see \cite{EW97,WW99}).
 \end{definition}
 
 \begin{proposition}\label{prop:matrix-state-space-structure}
 Let $\cA$ be a unital $C^*$-algebra equipped with its canonical matrix $C^*$-norms.
 Then the following assertions hold:
 \begin{enumerate}
-\item for every integer $k\ge 1$, a unital complex-linear map $\Phi\colon\cA\rightarrow M_{k,k}(\C)$ belongs to $S_k(\cA)$ if and only if $\Phi$ is completely contractive with respect to the canonical matrix $C^*$-norms on $\cA$ and $M_{k,k}(\C)$;
+\item for every integer $k\ge 1$, a unital complex-linear map $\Phi\colon\cA\rightarrow M_{k,k}(\C)$ belongs to $S_k(\cA)$ if and only if $\Phi$ is completely contractive with respect to the canonical matrix $C^*$-norms on $\cA$ and $M_{k,k}(\C)$ (see \cite{Arv69,Paul02});
 \item for every integer $k\ge 1$, $S_k(\cA)$ is a non-empty compact Hausdorff topological space and a convex subset of the complex vector space of linear maps $\cA\rightarrow M_{k,k}(\C)$, and at $k=1$ one has $S_1(\cA)=S(\cA)$ (hence $S_1(\cA)$ is affinely homeomorphic to $\Spec(\cA)$ by Theorem~\ref{thm:cstar-spectrum-state-space});
-\item $\mathbf{S}(\cA)$ is closed under \emph{matrix convex combinations}, meaning that for all integers $r,m,k_1,\dots,k_r\ge 1$, all $\Phi_j\in S_{k_j}(\cA)$, and all $W_j\in M_{k_j,m}(\C)$ with $\sum_{j=1}^r W_j^*W_j=I_m$, the map $a\mapsto\sum_{j=1}^r W_j^*\Phi_j(a)W_j$ belongs to $S_m(\cA)$.
+\item $\mathbf{S}(\cA)$ is closed under \emph{matrix convex combinations} (see \cite{Wit84,EW97,WW99}), meaning that for all integers $r,m,k_1,\dots,k_r\ge 1$, all $\Phi_j\in S_{k_j}(\cA)$, and all $W_j\in M_{k_j,m}(\C)$ with $\sum_{j=1}^r W_j^*W_j=I_m$, the map $a\mapsto\sum_{j=1}^r W_j^*\Phi_j(a)W_j$ belongs to $S_m(\cA)$.
 \end{enumerate}
 \end{proposition}
 
 \begin{definition}\label{def:matrix-affine-functions}
 Let $\cA$ be a unital $C^*$-algebra.
-A \emph{continuous matrix-affine function} on $\mathbf{S}(\cA)$ is a sequence $F=(F_k)_{k\ge 1}$ of continuous maps $F_k\colon S_k(\cA)\rightarrow M_{k,k}(\C)$ satisfying
+A \emph{continuous matrix-affine function} on $\mathbf{S}(\cA)$ (see \cite{Wit84,EW97,WW99}) is a sequence $F=(F_k)_{k\ge 1}$ of continuous maps $F_k\colon S_k(\cA)\rightarrow M_{k,k}(\C)$ satisfying
 \begin{equation}\label{eq:matrix-affine-condition}
  F_m\!\left(\sum_{j=1}^r W_j^*\Phi_j(\cdot)W_j\right)=\sum_{j=1}^r W_j^* F_{k_j}(\Phi_j)W_j
 \end{equation}
@@ -166,7 +166,7 @@ is finite, where $M_{p,n}(M_{k,k}(\C))$ is identified with $M_{pk,nk}(\C)$ under
 \end{enumerate}
 \end{proposition}
 
-\begin{corollary}[Matrix-affine representation]\label{cor:matrix-affine-representation}
+\begin{corollary}[Matrix-affine representation; {see \cite{EW97,WW99}}]\label{cor:matrix-affine-representation}
 Let $\cA$ be a unital $C^*$-algebra equipped with its canonical matrix $C^*$-norms.
 For each $a\in\cA$, define $\widehat{a}=(\widehat{a}_k)_{k\ge 1}\in\Aff_{\mathrm{mat}}(\mathbf{S}(\cA))$ by $\widehat{a}_k(\Phi):=\Phi(a)$ ($k\ge 1$, $\Phi\in S_k(\cA)$).
 Then the map $a\mapsto\widehat{a}$ is a completely isometric, involution-preserving complex-linear bijection from $\cA$ onto $\Aff_{\mathrm{mat}}(\mathbf{S}(\cA))$ sending $1$ to $(I_k)_{k\ge 1}$.

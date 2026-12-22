@@ -132,6 +132,20 @@ State definition, theorem, proposition, lemma and corollary environments clearly
 Keep background, motivation and transitions in ordinary prose; explanations, comparisons and limitations of results may be organized as remarks.
 When a result is already stated fully in the introduction, refer to that statement when presenting its proof in the body and avoid unnecessary repetition.
 
+<a id="modular-statements-and-hierarchy"></a>
+### Modular Statements, Environment Hierarchy, and Naming
+
+Scope: Yin's manuscript writing.
+
+- Separate definitions strictly from theorems and propositions: introduce every new object, space, topology, norm, or class of maps in a preceding `Definition` environment (placing cross-chapter background in preliminaries and chapter-specific notions at first use) rather than building them inside a theorem statement.
+- Separate well-definedness and basic structural properties (such as non-emptiness, compactness, convexity, closure under operations, finiteness or completeness of norms, and preliminary equivalences) into preceding `Lemma` or `Proposition` environments rather than bundling them into a principal representation or characterization theorem.
+  Retain a structural property inside the principal theorem only when establishing it genuinely depends on the theorem's own conclusion.
+- Keep each environment focused on a single responsibility: one core concept (with closely coupled notation) per `Definition`, and one principal conclusion per `Theorem` or `Corollary` (typically three to six sentences).
+  Whenever a draft theorem combines extended setup with more than three or four heterogeneous numbered clauses, review it for splitting into preceding definitions and propositions, a concise principal theorem, and corollaries.
+- Match the environment hierarchy to source and logical status: state cited classical theorems explicitly as attributed `Theorem` environments rather than hiding them inside repackaged results, use `Corollary` for direct consequences of established or main theorems, and reserve `Theorem` for core structural bridges and principal isomorphisms.
+- Match theorem titles faithfully to the mathematical structure preserved by the result (for example, reserving multiplicative-algebra names such as Gelfand-type theorems for $*$-homomorphisms or $*$-isomorphisms, while naming linear, order, or matrix-norm bijections accordingly), and check new symbols against the manuscript's existing alphabet and operator conventions instead of introducing ad hoc abbreviations.
+- Outline the section skeleton (`Definition -> Lemma/Proposition -> Theorem -> Corollary`) and its dependency chain before drafting dense TeX sections so statement granularity stays balanced.
+
 ## Progress Reports
 
 Scope: mathematical progress reports written for Yin, including standalone progress manuscripts.
