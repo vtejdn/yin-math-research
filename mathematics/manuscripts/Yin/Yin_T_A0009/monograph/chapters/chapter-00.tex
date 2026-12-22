@@ -1,12 +1,24 @@
 \chapter{Preliminaries}
 \label{ch:preliminaries}
 
+\section{Order and Topology}
+\label{sec:order-and-topology}
+
 \begin{definition}\label{def:preorder}
 Let $X$ be a set.
 A \emph{preorder} on $X$ is a binary relation $\preceq$ on $X$ that is reflexive ($x\preceq x$ for all $x\in X$) and transitive ($x\preceq y$ and $y\preceq z$ imply $x\preceq z$ for all $x,y,z\in X$).
 When $x\preceq y$, we say that $x$ \emph{precedes} $y$ and that $y$ \emph{dominates} $x$ (or that $x$ is \emph{dominated} by $y$).
 A \emph{partial order} on $X$ is an antisymmetric preorder, that is, a preorder $\preceq$ such that $x\preceq y$ and $y\preceq x$ imply $x=y$ for all $x,y\in X$.
 \end{definition}
+
+\begin{definition}\label{def:pointwise-topology-order}
+Let $I$ be a set and let $\R^I$ denote the set of all functions $f\colon I\rightarrow\R$.
+The \emph{product topology} on $\R^I$ is the coarsest topology making the evaluation map $f\mapsto f(i)$ continuous for every $i\in I$; for any subset $E\subseteq\R^I$, the subspace topology induced from the product topology on $\R^I$ is called the \emph{pointwise topology} on $E$.
+The \emph{pointwise partial order} on $\R^I$ (and on any subset $E\subseteq\R^I$) is defined by $f\le g$ if and only if $f(i)\le g(i)$ for every $i\in I$.
+\end{definition}
+
+\section{Rings, Matrices, and Algebras}
+\label{sec:rings-matrices-algebras}
 
 \begin{definition}\label{def:center-of-ring}
 Let $\cR$ be a unital associative ring.
@@ -50,6 +62,9 @@ A \emph{unital $*$-homomorphism} from $\cA$ to $\cB$ is a complex-linear map $\p
 A bijective unital $*$-homomorphism is called a \emph{$*$-isomorphism}.
 \end{definition}
 
+\section{Normed and Banach Spaces}
+\label{sec:normed-banach-spaces}
+
 \begin{definition}\label{def:norm}
 Let $X$ be a complex vector space.
 A \emph{norm} on $X$ is a function $\|\cdot\|\colon X\rightarrow[0,\infty)$ satisfying the following conditions:
@@ -67,11 +82,8 @@ The norm $\|\cdot\|$ is \emph{complete}, and $(X,\|\cdot\|)$ is called a \emph{B
 A map $\Phi\colon X\rightarrow Y$ between normed vector spaces is \emph{isometric} (or an \emph{isometry}) if $\|\Phi(x)-\Phi(y)\|=\|x-y\|$ for all $x,y\in X$.
 \end{definition}
 
-\begin{definition}\label{def:pointwise-topology-order}
-Let $I$ be a set and let $\R^I$ denote the set of all functions $f\colon I\rightarrow\R$.
-The \emph{product topology} on $\R^I$ is the coarsest topology making the evaluation map $f\mapsto f(i)$ continuous for every $i\in I$; for any subset $E\subseteq\R^I$, the subspace topology induced from the product topology on $\R^I$ is called the \emph{pointwise topology} on $E$.
-The \emph{pointwise partial order} on $\R^I$ (and on any subset $E\subseteq\R^I$) is defined by $f\le g$ if and only if $f(i)\le g(i)$ for every $i\in I$.
-\end{definition}
+\section{Convexity and Spaces of Continuous Functions}
+\label{sec:convexity-continuous-functions}
 
 \begin{definition}\label{def:convex-affine}
 Let $E$ be a real vector space.
