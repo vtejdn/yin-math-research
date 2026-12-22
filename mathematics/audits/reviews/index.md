@@ -1209,7 +1209,15 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1229](Yin_R_A1229_v1.md#finding) | Finite orbits under conjugation and comparison with finite powers of a commensurated subgroup | [v1](Yin_R_A1229_v1.md) |
 | [Yin_R_A1230](Yin_R_A1230_v1.md#finding) | Partial sums and the diagonal with a shared quotient | [v1](Yin_R_A1230_v1.md) |
 | [Yin_R_A1231](Yin_R_A1231_v1.md#finding) | New relations on the group diagonal at every positive order | [v1](Yin_R_A1231_v1.md) |
+| [Yin_R_A1232](Yin_R_A1232_v1.md#finding) | Free rows on a moving flag at logarithmic scales | [v1](Yin_R_A1232_v1.md) |
+| [Yin_R_A1233](Yin_R_A1233_v1.md#finding) | Uniform comparison for free rows under changes of scalar representation | [v1](Yin_R_A1233_v1.md) |
+| [Yin_R_A1234](Yin_R_A1234_v1.md#finding) | Small positive singular values in a central amalgam | [v1](Yin_R_A1234_v1.md) |
 | [Yin_R_A1235](Yin_R_A1235_v2.md#finding) | Tensor-norm obstruction to bilinear-kernel products on C(X), Bloch-ball noncommutative Gelfand theorem, intrinsic converse C*-duality, Bauer-simplex automatic associativity, and 2x2 sharpness examples in C1281 | [v1](Yin_R_A1235_v1.md), [v2](Yin_R_A1235_v2.md) |
+| [Yin_R_A1236](Yin_R_A1236_v1.md#finding) | Uniform comparison in central free products by using commuting copies | [v1](Yin_R_A1236_v1.md) |
+| [Yin_R_A1237](Yin_R_A1237_v1.md#finding) | Uniqueness of heights on torsion-free abelian subgroups and metric minimizers | [v1](Yin_R_A1237_v1.md) |
+| [Yin_R_A1238](Yin_R_A1238_v1.md#finding) | Logarithmic loss per edge traversal with abelian edge images | [v1](Yin_R_A1238_v1.md) |
+| [Yin_R_A1239](Yin_R_A1239_v1.md#finding) | Finitely presented graph examples with all edge images killed in sofic quotients | [v1](Yin_R_A1239_v1.md) |
+| [Yin_R_A1240](Yin_R_A1240_v1.md#finding) | Cost of restricting scalars at the two ends of an abelian edge | [v1](Yin_R_A1240_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

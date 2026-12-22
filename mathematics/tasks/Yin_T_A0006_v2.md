@@ -169,6 +169,47 @@ The [first review](../audits/reviews/Yin_R_A1225_v1.md#finding) checks the conti
 The [second review](../audits/reviews/Yin_R_A1226_v1.md#finding) checks the uniform criterion and the single-graph comparison with finitely many vertex tests without a rank condition.
 The lengths of mixed words in the separate markings are fixed in the uniform test.
 
+## A common central subgroup of arbitrary size
+
+[C1284](../claims/Yin_C_A1284_v1.md#decision-reviewed-central-small-spectrum) compares the positive small singular mass of each fixed integral matrix in a central amalgam with a power and the small singular masses of finitely many matrices over the individual vertices with the indicated central coefficients.
+For instance suppose that the elements of finite conjugacy class of a group are central and rational matrix ranks have a common denominator.
+Taking free products of copies of the group over its center then preserves individual determinant class in both directions.
+No change of coefficient field is required in this example.
+The proof uses [free rows with varying scalar representations](../claims/Yin_C_A1283_v1.md#decision-reviewed-uniform-representations) and the [estimate at a moving scale](../claims/Yin_C_A1282_v1.md#decision-reviewed-moving-scales).
+See [R1232](../audits/reviews/Yin_R_A1232_v1.md#finding), [R1233](../audits/reviews/Yin_R_A1233_v1.md#finding) and [R1234](../audits/reviews/Yin_R_A1234_v1.md#finding).
+
+[C1285](../claims/Yin_C_A1285_v1.md#decision-reviewed-commuting-copies) instead uses commuting copies of the vertices with the given central subgroup identified throughout.
+For fixed input words the comparison is uniform over the groups and identifications, even at almost every character before integration.
+It applies when the common rank denominators on these products have subexponential growth along a subsequence in the number of copies, with no bound common to the family.
+It transfers uniform negative logarithmic moments, their uniform integrability and power bounds.
+If the vertices and their quotients by the identified subgroup are torsion-free, failure of this denominator condition would itself imply a divergent matrix on some torsion-free group by C1114.
+The [review](../audits/reviews/Yin_R_A1236_v1.md#finding) includes the role of the two scalar fields and the return to fixed integral templates.
+Lower bounds on the commuting products are still needed to obtain lower bounds this way.
+
+## A bound counting just the edge traversals
+
+Assume the original determinant sign at the vertices of a graph of groups, with torsion-free abelian edge groups.
+If every element with finite conjugacy orbit under each nontrivial incidence image commutes with it, and the subgroup of elements of finite conjugacy class in its centralizer is torsion-free, [C1287](../claims/Yin_C_A1287_v1.md#decision-reviewed-path-bound) gives
+\[
+  \mathcal P_G\left(B_0+\sum_\alpha A_\alpha w_\alpha\right)
+           \ \ge\ -(\log 2)\sum_\alpha s_\alpha\operatorname{rank}_{\mathbb Q}A_\alpha .
+\]
+Here \(B_0\) is any integral matrix over the base vertex, \(A_\alpha\) are integer matrices and \(w_\alpha\) are loops based there with \(s_\alpha\) edge traversals.
+In particular central or isolated incidences in torsion-free vertices suffice.
+The [height calculation](../claims/Yin_C_A1286_v1.md#decision-reviewed-abelian-metrics) gives common minimizing subspaces for metrics over the edges.
+It uses the integral of the logarithm of the Euclidean norm of a primitive exterior vector, without any visibility requirement in sofic quotients.
+See [R1237](../audits/reviews/Yin_R_A1237_v1.md#finding) and [R1238](../audits/reviews/Yin_R_A1238_v1.md#finding).
+
+In the [finitely presented torsion-free examples of C1288](../claims/Yin_C_A1288_v1.md#decision-reviewed-invisible-edges), every sofic quotient kills every edge group.
+The bound is uniform even in the two nonzero exponents in \(t c^r t^{-1}=c^s\) at the specified vertex and word \(c\).
+These groups also have integral complex ranks, by the [reviewed argument](../audits/reviews/Yin_R_A1239_v1.md#finding).
+These estimates establish individual determinant class also for algebraic coefficients.
+They leave open the sign on mixed matrices and a uniform bound when the number of traversals grows.
+
+[C1289](../claims/Yin_C_A1289_v1.md#decision-reviewed-index-cost) extends the bound when the incidence hypotheses hold on subgroups of finite indices \(q_0,q_1\) at the two ends of each edge.
+Replace the cost \(\log 2\) of each traversal by \(\log 2+\tfrac12\log(q_0q_1)\), with the same coefficient rank.
+By [R1240](../audits/reviews/Yin_R_A1240_v1.md#finding), for a finitely generated abelian edge in a torsion-free vertex it suffices to bound just the finite orbit sizes for conjugation by the edge image.
+
 ## Current decision
 
 [Selected decision](#decision-reopened-lower-bounds)

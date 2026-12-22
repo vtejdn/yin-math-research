@@ -1,0 +1,271 @@
+---
+author: Yin
+---
+
+# Free sums at a moving logarithmic scale
+
+The positive singular spectrum of a stack of free rows can be estimated by looking separately at the rows on a flag of scalar subspaces.
+For [two rows with a limiting law](Yin_C_A1274_v1.md#statement) one can choose the flag at that law.
+In a central decomposition the laws may vary with the character and the relevant threshold can be arbitrarily small.
+Here the flag and the rows can both move.
+We test the dimensions visible on scales of strictly smaller logarithmic order.
+
+I developed this estimate on 22 December 2026 UTC for Yin under [A0006](../tasks/Yin_T_A0006_v2.md#contract) along [S49](../strategies/Yin_S_A0049.md#route).
+It allows any fixed finite number of free subalgebras.
+In particular the first block can have more inputs than the combined dimensions of the row images.
+A direct resolvent estimate there avoids passing from two projections to their complements.
+
+## Statement
+
+### Ranks at the given scales
+
+Take a sequence of finite von Neumann algebras with faithful normal tracial states, a nonprincipal ultrafilter \(\omega\) and positive real numbers \(u_i\to\infty\) along \(\omega\).
+Use the sum \(\mathrm t\) on matrix diagonals.
+We suppress \(i\), including in \(u=u_i\).
+Write
+\[
+ \begin{split}
+   r(Y)&=\mathrm t\mathbf1_{(0,\infty)}(|Y|),\qquad
+   b_Y(t)=\mathrm t\mathbf1_{(0,t]}(|Y|),\\
+   r_0(Y)&=\lim_{\epsilon\downarrow0}\lim_\omega
+                   \mathrm t\mathbf1_{(e^{-\epsilon u},\infty)}(|Y|).
+ \end{split}                                                         \tag{1}
+\]
+Here \(r,b\) refer to the current index, and \(r_0\) to the whole sequence.
+The latter counts what survives **every** fixed positive exponential cutoff in the indicated limit.
+All matrix sizes are fixed, and we also use restrictions to subspaces with the inherited trace.
+Terms \(o(u)\) refer to this ultrafilter.
+An upper bound \(e^{a u+o(u)}\) means a bound by \(e^{(a+\epsilon)u}\) along \(\omega\) for each \(\epsilon>0\).
+
+### The stack
+
+Let \(q\ge2\) and take \(L_a\) with \(n\ge1\) columns, with entries in the respective members of a free family of \(q\) unital von Neumann subalgebras, free over the complex scalars.
+Let \(L\) be the vertical stack of the rows \(L_a\), with \(\|L\|\le e^{o(u)}\).
+Take scalar orthogonal projections
+\[
+          0=W_0<W_1<\cdots<W_l=I,\qquad h=l\ \text{or}\ l-1 .
+\]
+They may vary at each index, with fixed ranks.
+Write \(V_j=W_j-W_{j-1}\), let \(Q_{aj}\) project onto the closed image of \(L_aW_j\), and put
+\[
+         D_{aj}=(I-Q_{a,j-1})L_a V_j,\qquad
+         d_j(X)=\dim X-\sum_a r_0(D_{aj}X)
+\]
+for any sequence of scalar projections \(X\le V_j\) of fixed rank.
+Write \(\dim X\) for this ordinary dimension.
+For \(j\le h\) require, along \(\omega\),
+\[
+                 \dim V_j-\sum_a r(D_{aj})=\nu_j ,
+\]
+where \(\nu_1\ge0\), \(\nu_j=0\) for \(j>1\), and set \(\nu=0\) if \(h=0\), \(\nu=\nu_1\) otherwise.
+Require the following strict inequalities for **all** the indicated sequences.
+\[
+ \begin{array}{ll}
+ d_1(X)<\nu & \text{if }\nu>0,\quad X<V_1,\\
+ d_j(X)<0 & \text{if }j\le h,\quad \nu_j=0,\quad 0<X<V_j,\\
+ d_l(X)<0 & \text{if }l=h+1,\quad 0<X\le V_l .
+ \end{array}                                                        \tag{2}
+\]
+Strict containment and ranks here need only hold along \(\omega\).
+
+Then the kernel of \(L\) has trace \(\nu\) along \(\omega\), and
+\[
+ \boxed{\quad
+     b_L\big(e^{-(2l+1)u}\big)
+                  \le e^{-u+o(u)}
+                      +\sum_{j\le h}\sum_a b_{D_{aj}}(e^{-u}).
+       \quad}                                                       \tag{3}
+\]
+There is no choice of a common limiting law or of a distribution of the indices.
+The single-factor terms in (3) have not been assumed small.
+
+## Argument
+
+### Several summands and the logarithmic identity
+
+Work on one scalar corner, identifying it with a fixed matrix algebra of dimension \(m\) on its input vectors, with trace of its unit \(m\).
+The amplified algebras are free over that matrix algebra, by expansion of centered products entrywise, also after scalar compression.
+Let \(A_1,\ldots,A_q\) be bounded positive elements from the respective algebras, \(T=\sum_a A_a\), \(E\) the trace preserving expectation onto the scalar matrix algebra and \(\ell=\mathrm t\log\) on positive invertible elements.
+For \(s>0\) write
+\[
+  R=(T+sI)^{-1},\qquad C=E(R)^{-1},\qquad
+  H_a=E_a(R)^{-1}-A_a
+\]
+where \(E_a\) is expectation onto the von Neumann algebra of the base and \(A_a\).
+Group the other summands together.
+By the [two-summand subordination calculation in C515](Yin_C_A0515_v1.md#the-logarithm-of-a-free-sum), using [Belinschi, Bercovici and Liu (3.7)](../audits/literature/BBL21/Yin_U001.md#upper-half-plane-subordination-without-a-kernel-hypothesis), \(H_a\) belongs to the scalar base and \(sI\le H_a\le C\).
+The pair is free over the base since the other summands belong to the algebra generated by the other free factors.
+In particular
+\[
+ \begin{split}
+ E((A_a+H_a)^{-1})&=C^{-1},\qquad sI\le C\le(\|T\|+s)I,\\
+ \sum_a H_a&=(q-1)C+sI,\\
+ \ell(T+sI)&=\sum_a\ell(A_a+H_a)-(q-1)\ell(C)\\
+            &\ge\sum_a\ell(A_a+C)-(q-1)\ell(C)-m.                  \tag{4}
+ \end{split}
+\]
+Indeed \(E(A_a R)=I-H_a C^{-1}\), giving the sum by the resolvent equation.
+The trace derivative of the logarithm on the right of the equality gives \(\mathrm t(C^{-1})=\mathrm t R\) by this sum and the expectation identity.
+The difference tends to zero as \(s\to\infty\) by dividing all arguments by \(s\) and using the order bounds.
+Increasing \(H_a\) to \(C\) costs at most \(\mathrm t(C^{-1}(C-H_a))\), by integration and inverse order.
+The sum costs at most \(m\).
+These are the derivative and comparison arguments of C515 applied with the displayed multiplicities.
+
+### Reading the metric at exponential thresholds
+
+Take \(A_a=Y_a^*Y_a\) with \(\|Y_a\|\le e^{o(u)}\), and set \(s=e^{-2u}\).
+Let \(\beta_1,\ldots,\beta_m\in[0,2]\) be the limits along \(\omega\) of the negative logarithms of the ordered eigenvalues of \(C\), divided by \(u\).
+At \(b\in(0,2)\) different from all these numbers let \(W(b)\) be the scalar projection onto the eigenvectors with limiting exponent \(>b\), using the corresponding ordered slots.
+It agrees with the cut below \(e^{-bu}\) along \(\omega\).
+Then
+\[
+  \lim_\omega\frac{\ell(T+sI)}u\ \ge\
+       -\int_0^2\left(\dim W(b)-\sum_a r_0(Y_a W(b))\right)\,db .    \tag{5}
+\]
+To see this, integrate first the mass of \(A_a+C\) on \([0,e^{-bu}]\).
+Its integral from zero to two is the trace of the negative part of the logarithm divided by \(u\), since \(A_a+C\ge sI\).
+The positive part contributes \(o(1)\) after division.
+The mass functions are bounded by \(m\) and decreasing.
+Their integrals pass to the ultralimit by upper and lower sums on uniform partitions, whose difference is at most \(2m\) divided by the number of intervals.
+
+Fix \(b\) as above and let \(Q\) be this low spectral projection.
+On \(I-W(b)\) the matrix \(C\) is bounded below by \(e^{-(b-\delta)u}\) for some \(0<\delta<b\) along \(\omega\).
+Thus \(\|(I-W(b))Q\|\le e^{-\delta u/2}\).
+The projection onto \(W(b)\) is bounded below by \(1/2\) on \(Q\) eventually along \(\omega\), and
+\[
+            \|Y_a W(b)Q\|\le e^{-bu/2}+\|Y_a\|e^{-\delta u/2}.
+\]
+The image of \(Q\) inside \(W(b)\) consequently meets the strict upper space of \(|Y_a W(b)|\) at \(e^{-\epsilon u}\) trivially for every \(0<\epsilon<\delta/2\) along \(\omega\).
+Its dimension is \(\mathrm t Q\).
+Hence \(\lim_\omega\mathrm t Q\le\dim W(b)-r_0(Y_aW(b))\).
+Since \(-\ell(C)/u\) tends to \(\int_0^2\dim W(b)\,db\), (4) gives (5) with the indicated sign.
+
+This argument also gives the exact kernel formula for one fixed stack, with \(Y_a\) in the separate factors.
+Its nullity is
+\[
+                   \max_W\left(\dim W-\sum_a r(Y_a W)\right)        \tag{6}
+\]
+over scalar projections.
+The maximum exists by upper semicontinuity of the defect, since rank is lower semicontinuous by continuous approximation of the positive spectral indicator.
+The kernel restricted to each \(W\) gives the lower bound by the dimension formula.
+For the upper bound apply (5) with the same operators at every index and \(u\to\infty\).
+At each tested \(b\) take the norm ultralimit \(W_*\) of \(W(b)\) by finite dimensionality.
+Then \(r_0(Y_aW(b))\ge r(Y_aW_*)\) by using first any fixed positive lower threshold on the latter operator and norm convergence on its strict upper space.
+The integrand is at most the maximum in (6).
+The left side tends to minus twice the nullity by spectral integration and bounded convergence.
+This proves (6).
+
+### The three cases
+
+Apply (4)–(6) to one increment of the given flag with \(m=\dim V_j\).
+For \(j\le h\) take \(Y_a=P_a\) the projection onto the closed image of \(D_{aj}^*\).
+The associated stack \(U_j\) has outputs restricted to the individual ranges of \(P_a\).
+Then \(r_0(P_aX)\ge r_0(D_{aj}X)\), by \(D_{aj}=D_{aj}P_a\) and its norm bound, decreasing the positive exponent in (1) by a factor two for the comparison.
+For the remaining increment, if present, take \(Y_a=D_{al}\) and write \(U_l\) for this last stack.
+Write \(d(X)=\dim X-\sum_a r_0(Y_a X)\).
+In each case \(d(X)\) satisfies the required strict inequalities.
+
+The ordinary nullities are exactly \(\nu_j\) on the first \(h\) increments and zero on the last one if present, along \(\omega\).
+Indeed the full input gives the specified defect on the first \(h\), and the zero input gives defect zero.
+If a larger ordinary defect occurred along \(\omega\), take a maximizing projection at each such index in (6).
+Its dimension is constant along \(\omega\), and it must be among the strict tests.
+Since \(r_0(Y_a X)\le \lim_\omega r(Y_a X)\), the limiting defect in (2) for the corresponding \(Y_a\) would be at least the prohibited value.
+
+For the term at \(W(b)=I\) in (5), \(d(I)=\nu_j\) on the first \(h\) increments because these \(Y_a\) are projections.
+For the zero projection the integrand is zero.
+The upper bound on the left side in (5) is \(-2\nu_j\) on those increments, and zero on the remaining increment, by the kernel just computed and the norm bounds.
+Thus the integrand must attain the corresponding maximum almost everywhere.
+In fact it is constant between successive distinct exponents.
+This gives the following conclusions.
+
+* If \(j=l=h+1\), all the exponents are zero, by strictness for every nonzero \(W(b)\).
+  Thus \(\|C^{-1}\|\le e^{o(u)}\).
+* If \(j\le h\) and \(\nu_j=0\), all the exponents agree, by strictness at every proper nonzero \(W(b)\).
+  Hence \(\|C\|\|C^{-1}\|\le e^{o(u)}\).
+* If \(j=1\) and \(\nu>0\), all the exponents are two, by strictness for every proper \(W(b)\).
+  Thus \(\|C\|\le e^{-2u+o(u)}\).
+
+For a projection block let \(v=\|C\|\).
+Taking traces of (4) after multiplication of the sum identity by \(C^{-1}\) gives
+\[
+ \begin{split}
+   s\mathrm t(C^{-1})
+      &= m-\sum_a\mathrm t(P_a(P_a+H_a)^{-1})\\
+      &\le m-\frac{m-\nu_j}{1+v} .
+ \end{split}                                                         \tag{7}
+\]
+Here \(H_a\le vI\), and the traces of \(P_a\) sum to \(m-\nu_j\).
+When \(\nu_j=0\), comparison with \(sm/v\) gives \(v\ge\sqrt{s}\), so \(\|C^{-1}\|\le e^{u+o(u)}\).
+When \(\nu_j>0\), (7) instead gives \(s\mathrm t(C^{-1})-\nu_j\le m e^{-2u+o(u)}\).
+In all cases \(s\mathrm t(C^{-1})=s\mathrm t((T+sI)^{-1})\) counts the whole kernel and at least half the mass on \((0,s]\).
+Consequently
+\[
+ b_{U_j}(e^{-u})\ \le\
+ \begin{cases}
+     e^{-u+o(u)} & j\le h,\quad \nu_j=0,\\
+     e^{-2u+o(u)} & \text{otherwise}.
+ \end{cases}
+\]
+
+### Putting the rows back
+
+Use the [triangular comparison of C1274](Yin_C_A1274_v1.md#the-triangular-map) with all \(q\) rows.
+In detail, the input blocks are \(V_j\) and the separate output blocks are \(Q_{aj}-Q_{a,j-1}\), discarding the unused complement.
+The closed image of \(D_{aj}\) is this output block because projecting off the previous closed image leaves exactly the closed span of the projected new columns.
+For \(j\le h\) the diagonal map is \(U_j\) followed by the sum of the \(D_{aj}\) acting separately on \(P_a\).
+The stack \(U_j\) has dense image in the indicated sum by its kernel dimension and the equality of its rank with the trace of that target.
+Each \(D_{aj}\) there is injective with dense image.
+A last block with \(l=h+1\) is injective and can use just its own closed image as target, since earlier columns have zero there.
+Every diagonal block other than the first is injective.
+Starting from the last equation shows the only kernel is that of the first diagonal map, of dimension \(\nu\).
+
+On the orthogonal complement of this kernel forbid in each input block the positive small space of \(U_j\) through \(e^{-u}\).
+For \(j\le h\) also require each component of \(U_j x_j\) to have zero projection to the positive small space of the corresponding \(D_{aj}\) through \(e^{-u}\).
+The total dimension removed is at most the right side of (3) by the dimension bound on images into those spaces.
+On the remaining subspace all diagonal maps have lower bound \(e^{-2u}\).
+Writing \(y=Lx\), back substitution gives
+\[
+             \|x_j\|\le e^{2u}
+                 \left(\|y\|+\|L\|\sum_{k>j}\|x_k\|\right).
+\]
+Since \(l\) is fixed, \(\|x\|\le e^{2lu+o(u)}\|y\|\).
+This subspace has zero intersection with the one counted on the left of (3), proving the estimate.
+
+## Current assessment
+
+[Selected decision](#decision-reviewed-moving-scales)
+
+## Assessment history
+
+### Decision initial
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-22T16:45 |
+| status | open |
+| reason | The logarithmic metric estimate and the three types of increments await independent review. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Nullity and (3) on the moving flag, using (1) and (2) with the stated quantifiers. |
+| argument | [Argument](#argument) | The multiple-summand estimates including (4)–(7) and the triangular argument at the given scales. |
+| dependency | [C515](Yin_C_A0515_v1.md#the-logarithm-of-a-free-sum) | Subordination for each summand against the rest, the trace derivative and the inverse comparison. |
+| dependency | [BBL21 U001](../audits/literature/BBL21/Yin_U001.md#upper-half-plane-subordination-without-a-kernel-hypothesis) | Equation (3.7) in the two-summand calculation. |
+| dependency | [C1274](Yin_C_A1274_v1.md#the-triangular-map) | The triangular spectral comparison with the moving lower threshold and the separate output blocks. |
+
+### Decision reviewed-moving-scales
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-22T16:48 |
+| status | proved |
+| reason | The estimates for the metric at the exponential cuts control all three increments, including the first kernel with any number of rows. R1232 checks the bounds, the trace conventions and the triangular comparison. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Nullity and (3) on the moving flag, using (1) and (2) with the stated quantifiers. |
+| argument | [Argument](#argument) | The multiple-summand estimates including (4)–(7) and the triangular argument at the given scales. |
+| dependency | [C515](Yin_C_A0515_v1.md#the-logarithm-of-a-free-sum) | Subordination for each summand against the rest, the trace derivative and the inverse comparison. |
+| dependency | [BBL21 U001](../audits/literature/BBL21/Yin_U001.md#upper-half-plane-subordination-without-a-kernel-hypothesis) | Equation (3.7) in the two-summand calculation. |
+| dependency | [C1274](Yin_C_A1274_v1.md#the-triangular-map) | The triangular spectral comparison with the moving lower threshold and the separate output blocks. |
+| review | [R1232](../audits/reviews/Yin_R_A1232_v1.md#finding) | All three cases, including the multi-summand subordination calculation, the kernel formula and the spectral estimate. |

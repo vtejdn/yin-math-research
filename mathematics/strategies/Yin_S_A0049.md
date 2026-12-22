@@ -68,6 +68,14 @@ The variational tests below remain available when the determinant inequality fai
    [C1275](../claims/Yin_C_A1275_v1.md#decision-reviewed-uniform-products) compares the whole positive tail with finitely many vertex tests for a fixed graph with finite edge groups, and uniformly on families with locally constant ranks over the indicated field.
    With finitely many rank values per test, decide whether the field in C1275 can force an extra loss at one factor, or whether the separated markings can be replaced by words of growing syllable length.
    Under this hypothesis and algebraicity of all the limit fields, failure on a fixed mixed word matrix in the separate markings already requires failure on a fixed integral test at a vertex.
+   For an arbitrary common central subgroup the [single amalgam comparison of C1284](../claims/Yin_C_A1284_v1.md#decision-reviewed-central-small-spectrum) uses products of the vertex centers as measurable functions.
+   [C1285](../claims/Yin_C_A1285_v1.md#decision-reviewed-commuting-copies) gives a different uniform comparison with commuting copies, by testing linear independence at both ordinary and exponential cutoffs.
+   [C1286](../claims/Yin_C_A1286_v1.md#decision-reviewed-abelian-metrics) determines every height on a torsion-free abelian subgroup from primitive exterior coordinates and supplies common minimizers when the two centralizer conditions hold.
+   [C1287](../claims/Yin_C_A1287_v1.md#decision-reviewed-path-bound) charges just the coefficient ranks and edge traversals in this case, under the determinant sign at the vertices.
+   [C1288](../claims/Yin_C_A1288_v1.md#decision-reviewed-invisible-edges) includes embeddings invisible to all sofic quotients.
+   [C1289](../claims/Yin_C_A1289_v1.md#decision-reviewed-index-cost) induces the metric to a finite-index subgroup and pays at most half the logarithm of each index per traversal.
+   For an arbitrary cyclic subgroup in a torsion-free vertex, the case still to test is that of unbounded sizes of finite conjugacy orbits.
+   Determine whether an estimate independent of the indices can be proved, or whether the dependence on them can lower the determinant without bound for a single fixed word matrix.
 3. **Gaussian-covariance test families on a single injective Gram matrix ([C461](../claims/Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities)).**
    Test explicit sequences of bounded positive covariances $C_m\in M_k(\mathcal N(G))_+^\times$ normalized by $\operatorname{Tr}_G(AC_m)=k$ on candidate $\mathcal S_{\mathrm{fa}}(G)$ injective Gram matrices, incorporating the `C907` short-time calibrations from paused predecessor [Yin_S_A0035](Yin_S_A0035.md#route) and the integral-frame infimum ([C1203](../claims/Yin_C_A1203_v1.md#decision-reviewed-integral-frames)) in [Yin_S_A0025](Yin_S_A0025.md#route).
 
