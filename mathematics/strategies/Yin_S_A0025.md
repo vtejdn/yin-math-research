@@ -73,6 +73,18 @@ A fixed quantile outside the closed set of curve levels is comparable to a monom
 Even for integral ranks and bounded commuting generators the power of decay at a separating integer level can have an entire interval of cluster values.
 Controlling the contribution near the exceptional levels remains necessary.
 
+[C1190](../claims/Yin_C_A1190_v1.md#decision-reviewed-logarithmic-gaps) shows that in the integral rank case even approximate matrix units of order greater than the available width already give an injective small singular value test.
+The joint error must be small on a space of sufficient dimension before a circuit is run.
+Conversely an infinite logarithmic moment on one group yields approximate units of every fixed order on a torsion-free extension when the starting group is torsion-free.
+Only two independent copies are needed for order two.
+The error measures dispersion of the scalar logarithm and is insensitive to translation of that logarithm.
+
+For uniform bounds one must also account for a whole unit of trace moving to zero.
+[C1193](../claims/Yin_C_A1193_v1.md#decision-reviewed-ray-test) identifies scalar dispersion with the integrated distance to the nearest integer of the small singular mass of each fixed affine pencil.
+Under this bound, failure of the uniform determinant bound would force integral matrix ranks in the family and all its limits.
+[C1191](../claims/Yin_C_A1191_v1.md#decision-reviewed-valuation-at-rank-loss) then gives a nontrivial valuation, and [C1192](../claims/Yin_C_A1192_v1.md#decision-reviewed-unit-intervals) describes every logarithmic singular distribution up to bounded absolute error in integral.
+These results do not give a dispersion bound for the torsion-free family.
+
 ## Next Discriminating Step and Decision Conditions
 
 1. **Fixed-size torsion-free compression versus sub-polynomial lower bound ([C506](../claims/Yin_C_A0506_v1.md#decision-reviewed-augmentation-elimination), [C608(4)](../claims/Yin_C_A0608_v1.md#consequence-for-fixed-size-on-torsion-free-groups), [C762](../claims/Yin_C_A0762_v1.md#decision-reviewed-positive-tests)).**
@@ -81,6 +93,10 @@ Controlling the contribution near the exceptional levels remains necessary.
    Separate the use of exact bit projections to encode the finite circuits from their use to place a sequence of tests in disjoint intervals.
    A substitute for either use must retain enough positive spectral mass after the loss in scale.
    For a proposed lower bound under integrality, check it against C1108 after linearization, since a bound linear up to logarithmic factors in the size of sparse matrices already fails on torsion-free groups.
+3. **Test the error before counting gates.**
+   For a proposed approximate implementation, estimate the joint kernel and small spectrum of the matrix unit relations first.
+   A fixed list with errors at most \(e^{-P}\) on a common subspace of dimension \(a\) and unbounded \(Pa\) already disproves uniformity under integral ranks.
+   For a lower bound, separate the dispersion estimate from the [remaining rank loss](Yin_S_A0003.md#next-discriminating-step-and-decision-conditions).
 
 ## Evidence Pointers
 

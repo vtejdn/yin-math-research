@@ -672,3 +672,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [BM18 unaudited discovery overview](BM18/readme.md#unaudited-discovery-overview) | Magnetic gap labelling and the trace group of a noncommutative torus. |
 | [Rie81 unaudited discovery overview](Rie81/readme.md#unaudited-discovery-overview) | Projections of prescribed trace for an irrational rotation. |
 | [NSV04 unaudited discovery overview](NSV04/readme.md#unaudited-discovery-overview) | Growth of normalized derivatives and quasianalyticity. |
+| [Val73 unaudited discovery overview](Val73/readme.md#unaudited-discovery-overview) | Common quantiles and the area between distribution functions on the line. |

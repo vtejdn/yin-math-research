@@ -1118,6 +1118,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1138](Yin_R_A1138_v1.md#finding) | Trace polynomials of projection classes by rational grids. | [v1](Yin_R_A1138_v1.md) |
 | [Yin_R_A1139](Yin_R_A1139_v1.md#finding) | Stable classes from deformations of finite Laurent matrices. | [v1](Yin_R_A1139_v1.md) |
 | [Yin_R_A1140](Yin_R_A1140_v1.md#finding) | Central displacement, persistence of a spectral gap and logarithmic moments. | [v1](Yin_R_A1140_v1.md) |
+| [Yin_R_A1141](Yin_R_A1141_v1.md#finding) | Approximate matrix units, the two extreme gaps and logarithmic integrability. | [v1](Yin_R_A1141_v1.md) |
+| [Yin_R_A1142](Yin_R_A1142_v1.md#finding) | A valuation at a loss of rank and the joint tracial law of leading coefficients. | [v1](Yin_R_A1142_v1.md) |
+| [Yin_R_A1143](Yin_R_A1143_v1.md#finding) | Approximating logarithmic singular values on intervals of unit trace by the pivot algorithm. | [v1](Yin_R_A1143_v1.md) |
+| [Yin_R_A1144](Yin_R_A1144_v1.md#finding) | Integrated distance from the integers on the quadratic spectrum, independent powers and weighted borders. | [v1](Yin_R_A1144_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

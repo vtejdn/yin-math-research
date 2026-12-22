@@ -33,9 +33,17 @@ Without soficity or a uniform linear-pencil lower bound $\mathcal P\ge -Ck$ (whi
 Finite-ball trace agreements can already replicate the half-trace $K_0$-obstruction of [C772](../claims/Yin_C_A0772_v1.md#decision-reviewed-dyadic-classes), while distant-coset rank approximations on the initial letters force jumps whenever $\delta_i$ stays positive or approximants have integer ranks ([C805](../claims/Yin_C_A0805_v1.md#decision-reviewed-distant-cosets), [C809](../claims/Yin_C_A0809_v1.md#decision-reviewed-original-letters)).
 Further witness-independent single-measure, periodic-rotation, and sparse-pencil reformulations ([C781](../claims/Yin_C_A0781_v1.md#decision-reviewed-fixed-sparse), [C784](../claims/Yin_C_A0784_v1.md#statement), [C796](../claims/Yin_C_A0796_v1.md#decision-reviewed-periodic)) repackage class-wide failure without crossing this singular-tail barrier and are therefore curtailed.
 
+Under a uniform bound on [integrated distance to the integers](../claims/Yin_C_A1193_v1.md#decision-reviewed-ray-test) the surviving jump has a more specific form.
+The [rank limit of regular expressions](../claims/Yin_C_A1191_v1.md#decision-reviewed-valuation-at-rank-loss) is then a valued division ring, trivial in value on the nonzero elements of the marked group algebra, with the actual division ring of the limit in its residue.
+The [unit intervals of trace](../claims/Yin_C_A1192_v1.md#decision-reviewed-unit-intervals) give all its nonzero singular scales in integral mean.
+This use of near-zero tails does not assume that the limit has integral ranks.
+
 ## Next Discriminating Step and Decision Conditions
 
 Test on a concrete non-residually-finite $\mathcal S_{\mathrm{fa}}(G)$ family outside the c.e.-relator and amenable-stabilizer closure of [C811](../claims/Yin_C_A0811_v1.md#decision-reviewed-stabilizer-jumps) and [C815](../claims/Yin_C_A0815_v1.md#decision-reviewed-word-tuples) whether imposing increasing computably enumerable subsets of true relators can maintain a persistent upper rank discrepancy without producing a finite-word witness on $U$ ([C413](../claims/Yin_C_A0413_v1.md#decision-reviewed-conjugacy-orbit)).
+For jumps with bounded logarithmic dispersion, test whether the radical of the [localization at the limit](../claims/Yin_C_A0810_v1.md#statement) can have nonzero image of strictly positive value.
+A proof must preserve the valuation when changing groups or exhibit an algebraic obstruction at the given limit.
+A general example of valued division rings would not supply the required regular group traces.
 In parallel, test whether restricted number-field linear pencils arising from a fixed complex matrix satisfy the $-Ck$ hypothesis of [C726](../claims/Yin_C_A0726_v1.md#decision-reviewed-tracial-limits) despite the unrestricted superlinear loss of `C787` (coordinated with [Yin_S_A0024](Yin_S_A0024.md#route) and [Yin_S_A0049](Yin_S_A0049.md#route)).
 Continue only on investigations controlling near-zero singular tails or testing $\mathcal S_{\mathrm{fa}}(G)$ marked-jump-to-determinant-collapse witnesses; reject weak-convergence or growing-denominator finite-quotient reformulations.
 
