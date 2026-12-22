@@ -24,6 +24,10 @@ For integers $p,n\ge 0$, let $M_{p,n}(\cR)$ denote the set of $p\times n$ matric
 \]
 For $A\in M_{p,n}(\cR)$ and $B\in M_{q,m}(\cR)$, write $A\oplus B:=\bigl(\begin{smallmatrix}A&0\\0&B\end{smallmatrix}\bigr)\in M_{p+q,n+m}(\cR)$ for their \emph{direct sum}, and let $I_n\in M_{n,n}(\cR)$ denote the $n\times n$ identity matrix for each integer $n\ge 0$.
 For $A\in M_{p,n}(\cR)$ and $B\in M_{p,m}(\cR)$, write $(A\ \,B)\in M_{p,n+m}(\cR)$ for the block matrix formed by juxtaposing $A$ and $B$ horizontally; for $A\in M_{p,n}(\cR)$ and $B\in M_{q,n}(\cR)$, write $\binom{A}{B}\in M_{p+q,n}(\cR)$ for the block matrix formed by stacking $A$ above $B$.
+\end{definition}
+
+\begin{definition}\label{def:partial-permutation-matrix}
+Let $\cR$ be a unital associative ring and let $p,n\ge 0$ be integers.
 A \emph{partial permutation matrix} in $M_{p,n}(\cR)$ is a matrix $\Pi=(\pi_{ij})\in M_{p,n}(\cR)$ determined by a subset $S\subseteq\{1,\dots,p\}\times\{1,\dots,n\}$ containing at most one pair in each row and at most one pair in each column via $\pi_{ij}:=1$ for $(i,j)\in S$ and $\pi_{ij}:=0$ otherwise.
 \end{definition}
 
