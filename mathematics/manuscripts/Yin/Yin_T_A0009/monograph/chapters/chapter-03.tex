@@ -61,6 +61,11 @@ For a unital $C^*$-algebra $\cA$, we denote by $(\cA,1,\preceq_{\mathrm{r}},\pre
  \Spec(\cA):=\Spec(\cA,1,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}}).
 \]
 
+\begin{proposition}\label{prop:cstar-commutativity}
+Let $\cA$ be a unital $C^*$-algebra.
+Then $\cA$ is commutative if and only if $V_{\mathrm{r}}(\varnothing,a)=V_{\mathrm{c}}(\varnothing,a)$ for all $V=(V_{\mathrm{r}},V_{\mathrm{c}})\in\Spec(\cA)$ and all $a\in\cA$ (where $\varnothing\in M_{0,1}(\cA)$ in $V_{\mathrm{r}}(\varnothing,a)$ and $\varnothing\in M_{1,0}(\cA)$ in $V_{\mathrm{c}}(\varnothing,a)$).
+\end{proposition}
+
 \begin{theorem}[Spectrum and state space]\label{thm:cstar-spectrum-state-space}
 Let $\cA$ be a unital $C^*$-algebra.
 Then $\Spec(\cA)$ is a non-empty compact Hausdorff topological space and a convex subset of $\R^{\mathcal{D}_{\mathrm{r}}(\cA)\sqcup\mathcal{D}_{\mathrm{c}}(\cA)}$.
@@ -74,57 +79,11 @@ Moreover, for each $V=(V_{\mathrm{r}},V_{\mathrm{c}})\in\Spec(\cA)$, the formula
 for $a\in\cA$, where $\varnothing\in M_{0,1}(\cA)$, defines a state $\varphi_V\in S(\cA)$ satisfying $V_{\mathrm{r}}(\varnothing,a)=\varphi_V(aa^*)$ and $V_{\mathrm{c}}(\varnothing,a)=\varphi_V(a^*a)$ for all $a\in\cA$ (with $\varnothing\in M_{1,0}(\cA)$ in $V_{\mathrm{c}}(\varnothing,a)$), and the map $V\mapsto\varphi_V$ is an affine homeomorphism from $\Spec(\cA)$ onto $S(\cA)$.
 \end{theorem}
 
-\begin{theorem}[Kadison's function representation theorem, {\cite{Kad51}}]\label{thm:kadison-representation}
-Let $\cA$ be a unital $C^*$-algebra, and for each $a\in\cA$ define $\widetilde{a}\colon S(\cA)\rightarrow\C$ by $\widetilde{a}(\varphi):=\varphi(a)$ ($\varphi\in S(\cA)$).
-Then the map $a\mapsto\widetilde{a}$ restricts to an isometric real-linear bijection from $\cA_{\mathrm{sa}}$ onto $\Aff_{\R}(S(\cA))$ sending $1$ to $1$ and mapping $\cA_+$ onto $\{f\in\Aff_{\R}(S(\cA))\mid f(\varphi)\ge 0 \text{ for all } \varphi\in S(\cA)\}$.
-Consequently, $a\mapsto\widetilde{a}$ is an involution-preserving complex-linear bijection from $\cA$ onto $\Aff(S(\cA))$ sending $1$ to $1$.
-\end{theorem}
-
-Combining Theorems~\ref{thm:cstar-spectrum-state-space} and \ref{thm:kadison-representation} yields the affine function representation of $\cA$ on $\Spec(\cA)$, together with its commutative specialization on the extreme boundary $\partial_{\mathrm{e}}\Spec(\cA)$.
-
-\begin{corollary}[Affine function representation]\label{cor:affine-representation}
-Let $\cA$ be a unital $C^*$-algebra, and for each $a\in\cA$ define $\Gamma(a)\colon\Spec(\cA)\rightarrow\C$ by
-\begin{equation}\label{eq:affine-transform}
- \Gamma(a)(V):=\varphi_V(a)
- \qquad\bigl(V\in\Spec(\cA)\bigr),
-\end{equation}
-where $\varphi_V\in S(\cA)$ is the state of Theorem~\ref{thm:cstar-spectrum-state-space}.
-Then the following assertions hold:
-\begin{enumerate}
-\item $\Gamma$ maps $\cA$ into $\Aff(\Spec(\cA))$ and is a complex-linear bijection $\Gamma\colon\cA\rightarrow\Aff(\Spec(\cA))$ satisfying $\Gamma(1)=1$ and $\Gamma(a^*)=\Gamma(a)^*$ for all $a\in\cA$;
-\item for every $a\in\cA$, one has $a\in\cA_{\mathrm{sa}}$ if and only if $\Gamma(a)\in\Aff_{\R}(\Spec(\cA))$, and the restriction $\Gamma|_{\cA_{\mathrm{sa}}}\colon\cA_{\mathrm{sa}}\rightarrow\Aff_{\R}(\Spec(\cA))$ is an isometric real-linear bijection;
-\item for every $a\in\cA$, one has $a\in\cA_+$ if and only if $\Gamma(a)(V)\ge 0$ for all $V\in\Spec(\cA)$;
-\item for every $a\in\cA$,
-\begin{equation}\label{eq:affine-norm}
- \|a\|=\sup_{V\in\Spec(\cA)} V_{\mathrm{r}}(\varnothing,a)^{1/2}=\sup_{V\in\Spec(\cA)} V_{\mathrm{c}}(\varnothing,a)^{1/2}=\bigl\|\Gamma(a^*a)\bigr\|_\infty^{1/2};
-\end{equation}
-\item $\cA$ is commutative if and only if $V_{\mathrm{r}}(\varnothing,a)=V_{\mathrm{c}}(\varnothing,a)$ for all $V\in\Spec(\cA)$ and $a\in\cA$, in which case $\partial_{\mathrm{e}}\Spec(\cA)$ is a non-empty compact Hausdorff subspace of $\Spec(\cA)$ and the map
-\[
- \Gamma_0\colon\cA\rightarrow C\bigl(\partial_{\mathrm{e}}\Spec(\cA)\bigr),
- \qquad
- \Gamma_0(a):=\Gamma(a)\big|_{\partial_{\mathrm{e}}\Spec(\cA)},
-\]
-is an isometric $*$-isomorphism onto the commutative unital $C^*$-algebra $C\bigl(\partial_{\mathrm{e}}\Spec(\cA)\bigr)$.
-\end{enumerate}
-\end{corollary}
-
-Lifting the scalar affine representation to matrix levels yields a completely isometric representation of $\cA$ on its matrix state space.
-
 \begin{definition}\label{def:matrix-state-space}
 Let $\cA$ be a unital $C^*$-algebra.
 For each integer $k\ge 1$, the \emph{$k$-th matrix state space} of $\cA$ is the set $S_k(\cA)$ of all unital completely positive maps $\Phi\colon\cA\rightarrow M_{k,k}(\C)$ in the sense of Definition~\ref{def:completely-positive-map}, regarded as a subset of $M_{k,k}(\C)^{\cA}$ equipped with the pointwise topology of Definition~\ref{def:pointwise-topology-order}, where $M_{k,k}(\C)$ carries its canonical $C^*$-norm topology.
 The sequence $\mathbf{S}(\cA):=(S_k(\cA))_{k\ge 1}$ is called the \emph{matrix state space} of $\cA$ (see \cite{EW97,WW99}).
 \end{definition}
-
-\begin{proposition}\label{prop:matrix-state-space-structure}
-Let $\cA$ be a unital $C^*$-algebra equipped with its canonical matrix $C^*$-norms.
-Then the following assertions hold:
-\begin{enumerate}
-\item for every integer $k\ge 1$, a unital complex-linear map $\Phi\colon\cA\rightarrow M_{k,k}(\C)$ belongs to $S_k(\cA)$ if and only if $\Phi$ is completely contractive with respect to the canonical matrix $C^*$-norms on $\cA$ and $M_{k,k}(\C)$ (see \cite{Arv69,Pau02});
-\item for every integer $k\ge 1$, $S_k(\cA)$ is a non-empty compact Hausdorff topological space and a convex subset of the complex vector space of linear maps $\cA\rightarrow M_{k,k}(\C)$, and at $k=1$ one has $S_1(\cA)=S(\cA)$ (hence $S_1(\cA)$ is affinely homeomorphic to $\Spec(\cA)$ by Theorem~\ref{thm:cstar-spectrum-state-space});
-\item $\mathbf{S}(\cA)$ is closed under \emph{matrix convex combinations} (see \cite{Wit84,EW97,WW99}), meaning that for all integers $r,m,k_1,\dots,k_r\ge 1$, all $\Phi_j\in S_{k_j}(\cA)$, and all $W_j\in M_{k_j,m}(\C)$ with $\sum_{j=1}^r W_j^*W_j=I_m$, the map $a\mapsto\sum_{j=1}^r W_j^*\Phi_j(a)W_j$ belongs to $S_m(\cA)$.
-\end{enumerate}
-\end{proposition}
 
 \begin{definition}\label{def:matrix-affine-functions}
 Let $\cA$ be a unital $C^*$-algebra.
@@ -135,30 +94,6 @@ A \emph{continuous matrix-affine function} on $\mathbf{S}(\cA)$ (see \cite{Wit84
 for all integers $r,m,k_1,\dots,k_r\ge 1$, all $\Phi_j\in S_{k_j}(\cA)$, and all $W_j\in M_{k_j,m}(\C)$ with $\sum_{j=1}^r W_j^*W_j=I_m$.
 We denote by $\Aff_{\mathrm{mat}}(\mathbf{S}(\cA))$ the complex vector space of all continuous matrix-affine functions on $\mathbf{S}(\cA)$ under pointwise addition and scalar multiplication, equipped with the involution $(F^*)_k(\Phi):=F_k(\Phi)^*$.
 \end{definition}
-
-\begin{proposition}\label{prop:matrix-affine-matrix-norms}
-Let $\cA$ be a unital $C^*$-algebra.
-Then the following assertions hold:
-\begin{enumerate}
-\item for every $F=(F_k)_{k\ge 1}\in\Aff_{\mathrm{mat}}(\mathbf{S}(\cA))$, one has $F_1\in\Aff(S_1(\cA))$, the map $F\mapsto F_1$ is injective, and
-\[
- \sup_{k\ge 1}\,\sup_{\Phi\in S_k(\cA)}\|F_k(\Phi)\|_{M_{k,k}(\C)}\le 2\|F_1\|_\infty<\infty;
-\]
-\item for all integers $p,n\ge 1$ and every $F=(F^{(ij)})\in M_{p,n}(\Aff_{\mathrm{mat}}(\mathbf{S}(\cA)))$, the supremum
-\begin{equation}\label{eq:matrix-affine-norm}
- \|F\|:=\sup_{k\ge 1}\,\sup_{\Phi\in S_k(\cA)}\bigl\|\bigl(F_k^{(ij)}(\Phi)\bigr)_{1\le i\le p,\,1\le j\le n}\bigr\|_{M_{pk,nk}(\C)}
-\end{equation}
-is finite, where $M_{p,n}(M_{k,k}(\C))$ is identified with $M_{pk,nk}(\C)$ under its canonical matrix $C^*$-norm; setting $\|F\|:=0$ when $p=0$ or $n=0$ equips $\Aff_{\mathrm{mat}}(\mathbf{S}(\cA))$ with the structure of a complete matrix-normed space.
-\end{enumerate}
-\end{proposition}
-
-\begin{corollary}[Matrix-affine representation; {see \cite{EW97,WW99}}]\label{cor:matrix-affine-representation}
-Let $\cA$ be a unital $C^*$-algebra equipped with its canonical matrix $C^*$-norms.
-For each $a\in\cA$, define $\widehat{a}=(\widehat{a}_k)_{k\ge 1}\in\Aff_{\mathrm{mat}}(\mathbf{S}(\cA))$ by $\widehat{a}_k(\Phi):=\Phi(a)$ ($k\ge 1$, $\Phi\in S_k(\cA)$).
-Then the map $a\mapsto\widehat{a}$ is a completely isometric, involution-preserving complex-linear bijection from $\cA$ onto $\Aff_{\mathrm{mat}}(\mathbf{S}(\cA))$ sending $1$ to $(I_k)_{k\ge 1}$.
-\end{corollary}
-
-While the affine and matrix-affine representations preserve only the linear, order, involution, and matrix-norm structures, realizing $\cA$ as a $C^*$-algebra of operator fields over $\Spec(\cA)$ yields a multiplicative isometric $*$-isomorphism.
 
 \begin{definition}\label{def:operator-field-space}
 Let $\cA$ be a unital $C^*$-algebra.
@@ -171,25 +106,3 @@ We denote by $\mathcal{F}(\Spec(\cA))$ the set of all operator families $T=(T_V)
 \end{enumerate}
 and for $T\in\mathcal{F}(\Spec(\cA))$ we set $\|T\|:=\sup_{V\in\Spec(\cA)}\|T_V\|_{\cB(\cH_V)}$.
 \end{definition}
-
-\begin{theorem}[Noncommutative Gelfand theorem]\label{thm:noncommutative-gelfand}
-Let $\cA$ be a unital $C^*$-algebra.
-Then $\mathcal{F}(\Spec(\cA))$ is a unital $C^*$-algebra under pointwise addition, scalar multiplication, operator composition, operator adjoint, and the norm $\|\cdot\|$ of Definition~\ref{def:operator-field-space}, and the map
-\[
- \Pi\colon\cA\rightarrow\mathcal{F}(\Spec(\cA)),
- \qquad
- \Pi(a):=\bigl(\pi_V(a)\bigr)_{V\in\Spec(\cA)},
-\]
-is an isometric $*$-isomorphism of unital $C^*$-algebras.
-\end{theorem}
-
-\begin{theorem}[Gelfand--Naimark theorem, {\cite{GN43,Seg47}}]\label{thm:gelfand-naimark}
-Every unital $C^*$-algebra $\cA$ is isometrically $*$-isomorphic to a norm-closed unital $*$-subalgebra of $\cB(\cH)$ for some complex Hilbert space $\cH$.
-Specifically, in the notation of Definition~\ref{def:operator-field-space}, let $\cH:=\bigoplus_{V\in\Spec(\cA)}\cH_V$ be the Hilbert-space direct sum of the cyclic representation spaces indexed by $\Spec(\cA)$; then
-\[
- \pi_{\mathrm{u}}\colon\cA\rightarrow\cB(\cH),
- \qquad
- \pi_{\mathrm{u}}(a):=\bigoplus_{V\in\Spec(\cA)}\pi_V(a),
-\]
-is an isometric unital $*$-homomorphism onto a norm-closed unital $*$-subalgebra of $\cB(\cH)$.
-\end{theorem}
