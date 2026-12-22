@@ -1170,6 +1170,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1190](Yin_R_A1190_v1.md#finding) | Checked the conormal obstruction, rigidity of unitary lifts at a Kazhdan group and an example with an idempotent radical and tracial coefficients. | [v1](Yin_R_A1190_v1.md) |
 | [Yin_R_A1191](Yin_R_A1191_v1.md#finding) | Verified the full and partial diagonal tests on logarithmic scales and their consequences for cyclic quotients. | [v1](Yin_R_A1191_v1.md) |
 | [Yin_R_A1192](Yin_R_A1192_v1.md#finding) | Verified descent of the value group to separated cosets, including simultaneous denominators and leading coefficients. | [v1](Yin_R_A1192_v1.md) |
+| [Yin_R_A1193](Yin_R_A1193_v1.md#finding) | Verified the counter elimination on both sides of the inverse and the squared norm estimate averaged over positions. | [v1](Yin_R_A1193_v1.md) |
+| [Yin_R_A1194](Yin_R_A1194_v1.md#finding) | Verified the realization of integrable tails with bounded threshold shifts and exponentially small errors on solvable groups. | [v1](Yin_R_A1194_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

@@ -76,7 +76,11 @@ Every eventually decreasing integrable target of that index occurs with a common
 A prefix specifies the number of digits of a counter, while each carry needs to read only a prefix of geometrically distributed length.
 The growth of the mean logarithm with the length of an interval cancels the reciprocal length in its start weight.
 The resulting counts are mixtures of exponentials.
-For tails without regular variation, test whether one can concentrate the leading singular value at a prescribed depth while keeping the remaining count exponentially small.
+[C1243](../claims/Yin_C_A1243_v1.md#decision-reviewed-threshold-shift) selects one position in each interval and concentrates the large part of the inverse on one column times one row.
+The two column estimates in [C1242](../claims/Yin_C_A1242_v1.md#decision-reviewed-counter-graphs) keep the displacement of the logarithmic threshold bounded in passing to a group ring element.
+Every eventually nonincreasing nonnegative integrable tail occurs up to that displacement and an exponentially small error in mass.
+In particular the equivalent \(F_B(t)\sim f(t)\) holds whenever \(f(t+1)/f(t)\rightarrow1\).
+For tails with jumps it remains to determine how accurately one can place the jumps themselves.
 Any promotion to the torsion-free case has to account for the projections used to count or delimit the depth.
 
 Three earlier estimates delimit the remaining torsion-free problem.
