@@ -95,6 +95,9 @@ The [group of lifts](../claims/Yin_C_A1167_v1.md#passing-to-a-group-of-lifts) co
 [C1179](../claims/Yin_C_A1179_v1.md#statement) distinguishes the two gap conventions, the two types of pencils and the [Clifford indices](../claims/Yin_C_A1179_v1.md#source-conventions).
 [C1180](../claims/Yin_C_A1180_v1.md#statement) specifies the exterior power convention for subrings of \(K^0(X)\) and the polynomial tests on clopen sets.
 [C1181](../claims/Yin_C_A1181_v1.md#statement) uses a common exact rank with the exceptional null set allowed to depend on the input.
+[C1182](../claims/Yin_C_A1182_v1.md#statement) fixes the side of flat dimension in the test with central parameters.
+[C1183](../claims/Yin_C_A1183_v1.md#statement) specifies the central lattice and commuting rank of a twisted free abelian group, and [C1184](../claims/Yin_C_A1184_v1.md#statement) defines its rapidly decreasing algebra.
+[C1185](../claims/Yin_C_A1185_v1.md#statement) combines the central lattice rank and commuting codimension for gapped kernel classes.
 [C1083](../claims/Yin_C_A1083_v1.md#statement) defines the graph with a vertical subspace and [approximation in measure by families continuous at one character](../claims/Yin_C_A1083_v1.md#passing-between-measure-and-strong-convergence).
 [C1086](../claims/Yin_C_A1086_v1.md#a-condition-on-solutions) gives the condition on the generation of kernels by exact solutions and [the dimension lost by an individual system](../claims/Yin_C_A1086_v1.md#an-individual-finite-system).
 
