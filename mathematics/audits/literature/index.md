@@ -691,3 +691,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Kev19 unaudited discovery overview](Kev19/readme.md#unaudited-discovery-overview) | Potter bounds, Karamata integration and monotone densities in regular variation. |
 | [Gra15 unaudited discovery overview](Gra15/readme.md#unaudited-discovery-overview) | Small singular values, the carry algorithm, and Theorem 2 and Conjecture 3 on spectral mass near zero. |
 | [Thu11 unaudited discovery overview](Thu11/readme.md#unaudited-discovery-overview) | The Gauss section and the retraction of the analytification of a torus. |
+| [Hia20 unaudited discovery overview](Hia20/readme.md#unaudited-discovery-overview) | Normal weights, dominated functionals and types of von Neumann algebras. |
+| [Hia20/Yin_U001](Hia20/Yin_U001.md#hia20-u001) | Normal weights, Haagerup's characterization and examples in arXiv v1. |

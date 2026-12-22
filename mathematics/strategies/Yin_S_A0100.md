@@ -78,6 +78,13 @@ Test compatibility on finite corners with their masses retained, independence of
 For a normal semifinite weight test the comparison on its finite left ideal, the effect of taking adjoints, and whether a family of dominated bounded functionals reconstructs one weight.
 Separate the absence of a semifinite trace in type \(\mathrm{III}\) from the existence of normal weights.
 Test which extra data distinguish a nontracial weight from its centralizer restriction.
+[C1253](../claims/Yin_C_A1253_v1.md#decision-reviewed-weights) identifies the extended pairs with all weights on unital \(C^*\)-algebras, without assuming semifiniteness.
+At infinite mass the old cross-added coupling can fail to detect different counting weights.
+Positive marks suffice to couple the two orientations, and projections suffice in the presence of normality.
+One increasing net of finite normal observations recovers every normal weight simultaneously on all systems.
+[C1254](../claims/Yin_C_A1254_v1.md#decision-reviewed-finite-corners) decides when compatible finite corner data have a normal extension and describes all extensions using the commutant.
+For local traces there is exactly one normal extension, even among weights.
+General finite data can fail to extend or admit different faithful normal semifinite extensions.
 
 ### Real algebras and orderings
 
