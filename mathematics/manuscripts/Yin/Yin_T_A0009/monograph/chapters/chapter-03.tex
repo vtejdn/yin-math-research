@@ -9,17 +9,17 @@ A \emph{matrix-normed algebra} is a unital complex algebra $\cA$ equipped, for e
 \[
  \|AB\|\le\|A\|\,\|B\|
 \]
-for all integers $p,k,n\ge 0$, all $A\in M_{p,k}(\cA)$, and all $B\in M_{k,n}(\cA)$.
+for all integers $p,n,m\ge 0$, all $A\in M_{p,n}(\cA)$, and all $B\in M_{n,m}(\cA)$.
 \end{definition}
 
 \begin{example}\label{ex:matrix-normed-space}
-For any matrix-normed algebra $\cA$, take $s=1$, define the row preorder $\preceq_{\mathrm{r}}$ on $\bigsqcup_{n\ge 0} M_{p,n}(\cA)$ ($p\ge 0$) by setting, for $A\in M_{p,n}(\cA)$ and $B\in M_{p,m}(\cA)$,
+For any matrix-normed algebra $\cA$, take $s=1$, define the row domination $\preceq_{\mathrm{r}}$ on $\bigsqcup_{n\ge 0} M_{p,n}(\cA)$ ($p\ge 0$) by setting, for $A\in M_{p,n}(\cA)$ and $B\in M_{p,m}(\cA)$,
 \begin{equation}\label{eq:normed-row-preorder}
- A\preceq_{\mathrm{r}} B \iff \|Y(A\oplus I_r)\|\le\|Y(B\oplus I_r)\| \quad\text{for all } r,k\ge 0 \text{ and } Y\in M_{k,p+r}(\cA),
+ A\preceq_{\mathrm{r}} B \iff \|Y(A\oplus I_r)\|\le\|Y(B\oplus I_r)\| \quad\text{for all } q,r\ge 0 \text{ and } Y\in M_{q,p+r}(\cA),
 \end{equation}
-and define the column preorder $\preceq_{\mathrm{c}}$ on $\bigsqcup_{p\ge 0} M_{p,n}(\cA)$ ($n\ge 0$) by setting, for $A\in M_{p,n}(\cA)$ and $B\in M_{q,n}(\cA)$,
+and define the column domination $\preceq_{\mathrm{c}}$ on $\bigsqcup_{p\ge 0} M_{p,n}(\cA)$ ($n\ge 0$) by setting, for $A\in M_{p,n}(\cA)$ and $B\in M_{q,n}(\cA)$,
 \begin{equation}\label{eq:normed-column-preorder}
- A\preceq_{\mathrm{c}} B \iff \|(A\oplus I_r)X\|\le\|(B\oplus I_r)X\| \quad\text{for all } r,k\ge 0 \text{ and } X\in M_{n+r,k}(\cA).
+ A\preceq_{\mathrm{c}} B \iff \|(A\oplus I_r)X\|\le\|(B\oplus I_r)X\| \quad\text{for all } m,r\ge 0 \text{ and } X\in M_{n+r,m}(\cA).
 \end{equation}
 \end{example}
 
@@ -52,23 +52,23 @@ For a unital $C^*$-algebra $\cA$, we denote by $(\cA,1,\preceq_{\mathrm{r}},\pre
 
 \begin{theorem}[Noncommutative Gelfand theorem]\label{thm:noncommutative-gelfand}
 Let $\cA$ be a unital $C^*$-algebra.
-Then $\Spec(\cA)$ is a non-empty compact Hausdorff topological space and a convex subset of $\R^{\mathcal{D}_{\mathrm{L}}(\cA)\sqcup\mathcal{D}_{\mathrm{R}}(\cA)}$.
+Then $\Spec(\cA)$ is a non-empty compact Hausdorff topological space and a convex subset of $\R^{\mathcal{D}_{\mathrm{r}}(\cA)\sqcup\mathcal{D}_{\mathrm{c}}(\cA)}$.
 For each $a\in\cA$, define $\Gamma(a)\colon\Spec(\cA)\rightarrow\C$ by
 \begin{equation}\label{eq:nc-gelfand-transform}
  \begin{aligned}
-  \Gamma(a)(V):={}&\frac{1}{2}\bigl(V_{\mathrm{L}}(\varnothing,1+a)-V_{\mathrm{L}}(\varnothing,a)-1\bigr)\\
-  &+\frac{\mathrm{i}}{2}\bigl(V_{\mathrm{L}}(\varnothing,1-\mathrm{i}a)-V_{\mathrm{L}}(\varnothing,-\mathrm{i}a)-1\bigr)
+  \Gamma(a)(V):={}&\frac{1}{2}\bigl(V_{\mathrm{r}}(\varnothing,1+a)-V_{\mathrm{r}}(\varnothing,a)-1\bigr)\\
+  &+\frac{\mathrm{i}}{2}\bigl(V_{\mathrm{r}}(\varnothing,1-\mathrm{i}a)-V_{\mathrm{r}}(\varnothing,-\mathrm{i}a)-1\bigr)
  \end{aligned}
 \end{equation}
-for $V=(V_{\mathrm{L}},V_{\mathrm{R}})\in\Spec(\cA)$, where $\varnothing\in M_{1,0}(\cA)$.
+for $V=(V_{\mathrm{r}},V_{\mathrm{c}})\in\Spec(\cA)$, where $\varnothing\in M_{0,1}(\cA)$.
 Then the following assertions hold:
 \begin{enumerate}
 \item $\Gamma$ maps $\cA$ into $\Aff(\Spec(\cA))$ and is a complex-linear bijection $\Gamma\colon\cA\rightarrow\Aff(\Spec(\cA))$ satisfying $\Gamma(1)=1$ and $\Gamma(a^*)=\Gamma(a)^*$ for all $a\in\cA$;
-\item for every $a\in\cA$, one has $a\in\cA_{\mathrm{sa}}$ if and only if $\Gamma(a)\in\Aff_{\R}(\Spec(\cA))$, the restriction $\Gamma|_{\cA_{\mathrm{sa}}}\colon\cA_{\mathrm{sa}}\rightarrow\Aff_{\R}(\Spec(\cA))$ is an isometric real-linear bijection, $a\in\cA_+$ if and only if $\Gamma(a)(V)\ge 0$ for all $V\in\Spec(\cA)$, and for every $V\in\Spec(\cA)$ one has $V_{\mathrm{L}}(\varnothing,a)=\Gamma(a^*a)(V)\ge 0$ and $V_{\mathrm{R}}(\varnothing,a)=\Gamma(aa^*)(V)\ge 0$ (with $\varnothing\in M_{0,1}(\cA)$ in $V_{\mathrm{R}}(\varnothing,a)$), yielding
+\item for every $a\in\cA$, one has $a\in\cA_{\mathrm{sa}}$ if and only if $\Gamma(a)\in\Aff_{\R}(\Spec(\cA))$, the restriction $\Gamma|_{\cA_{\mathrm{sa}}}\colon\cA_{\mathrm{sa}}\rightarrow\Aff_{\R}(\Spec(\cA))$ is an isometric real-linear bijection, $a\in\cA_+$ if and only if $\Gamma(a)(V)\ge 0$ for all $V\in\Spec(\cA)$, and for every $V\in\Spec(\cA)$ one has $V_{\mathrm{r}}(\varnothing,a)=\Gamma(aa^*)(V)\ge 0$ and $V_{\mathrm{c}}(\varnothing,a)=\Gamma(a^*a)(V)\ge 0$ (with $\varnothing\in M_{1,0}(\cA)$ in $V_{\mathrm{c}}(\varnothing,a)$), yielding
 \begin{equation}\label{eq:nc-gelfand-norm}
- \|a\|=\sup_{V\in\Spec(\cA)} V_{\mathrm{L}}(\varnothing,a)^{1/2}=\sup_{V\in\Spec(\cA)} V_{\mathrm{R}}(\varnothing,a)^{1/2}=\bigl\|\Gamma(a^*a)\bigr\|_\infty^{1/2};
+ \|a\|=\sup_{V\in\Spec(\cA)} V_{\mathrm{r}}(\varnothing,a)^{1/2}=\sup_{V\in\Spec(\cA)} V_{\mathrm{c}}(\varnothing,a)^{1/2}=\bigl\|\Gamma(a^*a)\bigr\|_\infty^{1/2};
 \end{equation}
-\item $\cA$ is commutative if and only if $V_{\mathrm{L}}(\varnothing,a)=V_{\mathrm{R}}(\varnothing,a)$ for all $V\in\Spec(\cA)$ and $a\in\cA$, in which case $\partial_{\mathrm{e}}\Spec(\cA)$ is a non-empty compact Hausdorff subspace of $\Spec(\cA)$ and the map
+\item $\cA$ is commutative if and only if $V_{\mathrm{r}}(\varnothing,a)=V_{\mathrm{c}}(\varnothing,a)$ for all $V\in\Spec(\cA)$ and $a\in\cA$, in which case $\partial_{\mathrm{e}}\Spec(\cA)$ is a non-empty compact Hausdorff subspace of $\Spec(\cA)$ and the map
 \[
  \Gamma_0\colon\cA\rightarrow C\bigl(\partial_{\mathrm{e}}\Spec(\cA)\bigr),
  \qquad

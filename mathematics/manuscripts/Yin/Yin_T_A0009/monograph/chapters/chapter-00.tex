@@ -4,6 +4,7 @@
 \begin{definition}\label{def:preorder}
 Let $X$ be a set.
 A \emph{preorder} on $X$ is a binary relation $\preceq$ on $X$ that is reflexive ($x\preceq x$ for all $x\in X$) and transitive ($x\preceq y$ and $y\preceq z$ imply $x\preceq z$ for all $x,y,z\in X$).
+When $x\preceq y$, we say that $x$ \emph{precedes} $y$ and that $y$ \emph{dominates} $x$ (or that $x$ is \emph{dominated} by $y$).
 A \emph{partial order} on $X$ is an antisymmetric preorder, that is, a preorder $\preceq$ such that $x\preceq y$ and $y\preceq x$ imply $x=y$ for all $x,y\in X$.
 \end{definition}
 
@@ -23,7 +24,7 @@ For integers $p,n\ge 0$, let $M_{p,n}(\cR)$ denote the set of $p\times n$ matric
 \]
 For $A\in M_{p,n}(\cR)$ and $B\in M_{q,m}(\cR)$, write $A\oplus B:=\bigl(\begin{smallmatrix}A&0\\0&B\end{smallmatrix}\bigr)\in M_{p+q,n+m}(\cR)$ for their \emph{direct sum}, and let $I_n\in M_{n,n}(\cR)$ denote the $n\times n$ identity matrix for each integer $n\ge 0$.
 For $A\in M_{p,n}(\cR)$ and $B\in M_{p,m}(\cR)$, write $(A\ \,B)\in M_{p,n+m}(\cR)$ for the block matrix formed by juxtaposing $A$ and $B$ horizontally; for $A\in M_{p,n}(\cR)$ and $B\in M_{q,n}(\cR)$, write $\binom{A}{B}\in M_{p+q,n}(\cR)$ for the block matrix formed by stacking $A$ above $B$.
-A \emph{partial permutation matrix} in $M_{p,q}(\cR)$ is a matrix $\Pi=(\pi_{ij})\in M_{p,q}(\cR)$ determined by a subset $S\subseteq\{1,\dots,p\}\times\{1,\dots,q\}$ containing at most one pair in each row and at most one pair in each column via $\pi_{ij}:=1$ for $(i,j)\in S$ and $\pi_{ij}:=0$ otherwise.
+A \emph{partial permutation matrix} in $M_{p,n}(\cR)$ is a matrix $\Pi=(\pi_{ij})\in M_{p,n}(\cR)$ determined by a subset $S\subseteq\{1,\dots,p\}\times\{1,\dots,n\}$ containing at most one pair in each row and at most one pair in each column via $\pi_{ij}:=1$ for $(i,j)\in S$ and $\pi_{ij}:=0$ otherwise.
 \end{definition}
 
 \begin{definition}\label{def:complex-algebra}

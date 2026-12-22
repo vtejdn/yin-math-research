@@ -9,8 +9,8 @@ A \emph{noncommutative space} is a unital associative ring $\cR$ equipped with t
 {\setlength{\leftmargini}{3.4em}
 \begin{enumerate}
 \item[\textup{(1)}] a scalar $s\in\{0,1\}\subset\cR$, called the \emph{scale} of the space;
-\item[\textup{(2-r)}] a \emph{row preorder} $\preceq_{\mathrm{r}}$, namely, for each integer $p\ge 0$, a preorder on $\bigsqcup_{n\ge 0} M_{p,n}(\cR)$;
-\item[\textup{(2-c)}] a \emph{column preorder} $\preceq_{\mathrm{c}}$, namely, for each integer $n\ge 0$, a preorder on $\bigsqcup_{p\ge 0} M_{p,n}(\cR)$;
+\item[\textup{(2-r)}] for each integer $p\ge 0$, a preorder $\preceq_{\mathrm{r}}$ on $\bigsqcup_{n\ge 0} M_{p,n}(\cR)$, called \emph{row domination};
+\item[\textup{(2-c)}] for each integer $n\ge 0$, a preorder $\preceq_{\mathrm{c}}$ on $\bigsqcup_{p\ge 0} M_{p,n}(\cR)$, called \emph{column domination};
 \end{enumerate}}
 satisfying the following compatibility axioms:
 {\setlength{\leftmargini}{3.4em}
@@ -28,36 +28,36 @@ We write such a noncommutative space as a quadruple $(\cR,s,\preceq_{\mathrm{r}}
 We record three basic examples of noncommutative spaces.
 
 \begin{example}\label{ex:exact-space}
-For any unital associative ring $\cR$, take $s=0$, define the row preorder $\preceq_{\mathrm{r}}$ on $\bigsqcup_{n\ge 0} M_{p,n}(\cR)$ ($p\ge 0$) by setting, for $A\in M_{p,n}(\cR)$ and $B\in M_{p,m}(\cR)$,
+For any unital associative ring $\cR$, take $s=0$, define the row domination $\preceq_{\mathrm{r}}$ on $\bigsqcup_{n\ge 0} M_{p,n}(\cR)$ ($p\ge 0$) by setting, for $A\in M_{p,n}(\cR)$ and $B\in M_{p,m}(\cR)$,
 \begin{equation}\label{eq:exact-row-preorder}
  A\preceq_{\mathrm{r}} B \iff A=BW \quad\text{for some } W\in M_{m,n}(\cR),
 \end{equation}
-and define the column preorder $\preceq_{\mathrm{c}}$ on $\bigsqcup_{p\ge 0} M_{p,n}(\cR)$ ($n\ge 0$) by setting, for $A\in M_{p,n}(\cR)$ and $B\in M_{q,n}(\cR)$,
+and define the column domination $\preceq_{\mathrm{c}}$ on $\bigsqcup_{p\ge 0} M_{p,n}(\cR)$ ($n\ge 0$) by setting, for $A\in M_{p,n}(\cR)$ and $B\in M_{q,n}(\cR)$,
 \begin{equation}\label{eq:exact-column-preorder}
  A\preceq_{\mathrm{c}} B \iff A=UB \quad\text{for some } U\in M_{p,q}(\cR).
 \end{equation}
 \end{example}
 
 \begin{example}\label{ex:quadratic-space}
-For any unital complex $*$-algebra $\cA$, take $s=1$, define the row preorder $\preceq_{\mathrm{r}}$ on $\bigsqcup_{n\ge 0} M_{p,n}(\cA)$ ($p\ge 0$) by setting, for $A\in M_{p,n}(\cA)$ and $B\in M_{p,m}(\cA)$,
+For any unital complex $*$-algebra $\cA$, take $s=1$, define the row domination $\preceq_{\mathrm{r}}$ on $\bigsqcup_{n\ge 0} M_{p,n}(\cA)$ ($p\ge 0$) by setting, for $A\in M_{p,n}(\cA)$ and $B\in M_{p,m}(\cA)$,
 \begin{equation}\label{eq:quadratic-row-preorder}
- A\preceq_{\mathrm{r}} B \iff BB^*-AA^*=WW^* \quad\text{for some } r\ge 0 \text{ and } W\in M_{p,r}(\cA),
+ A\preceq_{\mathrm{r}} B \iff BB^*-AA^*=WW^* \quad\text{for some } k\ge 0 \text{ and } W\in M_{p,k}(\cA),
 \end{equation}
-and define the column preorder $\preceq_{\mathrm{c}}$ on $\bigsqcup_{p\ge 0} M_{p,n}(\cA)$ ($n\ge 0$) by setting, for $A\in M_{p,n}(\cA)$ and $B\in M_{q,n}(\cA)$,
+and define the column domination $\preceq_{\mathrm{c}}$ on $\bigsqcup_{p\ge 0} M_{p,n}(\cA)$ ($n\ge 0$) by setting, for $A\in M_{p,n}(\cA)$ and $B\in M_{q,n}(\cA)$,
 \begin{equation}\label{eq:quadratic-column-preorder}
  A\preceq_{\mathrm{c}} B \iff B^*B-A^*A=Z^*Z \quad\text{for some } r\ge 0 \text{ and } Z\in M_{r,n}(\cA).
 \end{equation}
 \end{example}
 
 \begin{example}\label{ex:complex-algebra-space}
-For any unital complex algebra $\cA$, take $s=1$, define the row preorder $\preceq_{\mathrm{r}}$ on $\bigsqcup_{n\ge 0} M_{p,n}(\cA)$ ($p\ge 0$) by setting, for $A\in M_{p,n}(\cA)$ and $B\in M_{p,m}(\cA)$,
+For any unital complex algebra $\cA$, take $s=1$, define the row domination $\preceq_{\mathrm{r}}$ on $\bigsqcup_{n\ge 0} M_{p,n}(\cA)$ ($p\ge 0$) by setting, for $A\in M_{p,n}(\cA)$ and $B\in M_{p,m}(\cA)$,
 \begin{equation}\label{eq:complex-algebra-row-preorder}
  \begin{aligned}
-  A\preceq_{\mathrm{r}} B \iff A=BW \quad&\text{for some } W\in M_{m,n}(\C),\ r\ge 0,\\
-  &\text{and } Z\in M_{m,r}(\C) \text{ with } I_m-WW^*=ZZ^*,
+  A\preceq_{\mathrm{r}} B \iff A=BW \quad&\text{for some } W\in M_{m,n}(\C),\ k\ge 0,\\
+  &\text{and } Z\in M_{m,k}(\C) \text{ with } I_m-WW^*=ZZ^*,
  \end{aligned}
 \end{equation}
-and define the column preorder $\preceq_{\mathrm{c}}$ on $\bigsqcup_{p\ge 0} M_{p,n}(\cA)$ ($n\ge 0$) by setting, for $A\in M_{p,n}(\cA)$ and $B\in M_{q,n}(\cA)$,
+and define the column domination $\preceq_{\mathrm{c}}$ on $\bigsqcup_{p\ge 0} M_{p,n}(\cA)$ ($n\ge 0$) by setting, for $A\in M_{p,n}(\cA)$ and $B\in M_{q,n}(\cA)$,
 \begin{equation}\label{eq:complex-algebra-column-preorder}
  \begin{aligned}
   A\preceq_{\mathrm{c}} B \iff A=UB \quad&\text{for some } U\in M_{p,q}(\C),\ r\ge 0,\\
@@ -71,68 +71,72 @@ and define the column preorder $\preceq_{\mathrm{c}}$ on $\bigsqcup_{p\ge 0} M_{
 
 \begin{definition}\label{def:valuation}
 Let $(\cR,s,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})$ be a noncommutative space.
-A \emph{valuation} on $(\cR,s,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})$ is a pair $V=(V_{\mathrm{L}},V_{\mathrm{R}})$ consisting of the following two functions:
+A \emph{valuation} on $(\cR,s,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})$ is a pair $V=(V_{\mathrm{r}},V_{\mathrm{c}})$ consisting of the following two functions:
 {\setlength{\leftmargini}{3.4em}
 \begin{enumerate}
-\item[\textup{(1-L)}] a function $V_{\mathrm{L}}\colon\mathcal{D}_{\mathrm{L}}(\cR)\rightarrow\R$ on
+\item[\textup{(1-r)}] a function $V_{\mathrm{r}}\colon\mathcal{D}_{\mathrm{r}}(\cR)\rightarrow\R$ on
 \[
- \mathcal{D}_{\mathrm{L}}(\cR):=\bigsqcup_{p,n,k\ge 0}\bigl(M_{p,n}(\cR)\times M_{p,k}(\cR)\bigr);
+ \mathcal{D}_{\mathrm{r}}(\cR):=\bigsqcup_{p,q,n\ge 0}\bigl(M_{p,n}(\cR)\times M_{q,n}(\cR)\bigr);
 \]
-\item[\textup{(1-R)}] a function $V_{\mathrm{R}}\colon\mathcal{D}_{\mathrm{R}}(\cR)\rightarrow\R$ on
+\item[\textup{(1-c)}] a function $V_{\mathrm{c}}\colon\mathcal{D}_{\mathrm{c}}(\cR)\rightarrow\R$ on
 \[
- \mathcal{D}_{\mathrm{R}}(\cR):=\bigsqcup_{p,n,k\ge 0}\bigl(M_{p,n}(\cR)\times M_{k,n}(\cR)\bigr);
+ \mathcal{D}_{\mathrm{c}}(\cR):=\bigsqcup_{p,n,m\ge 0}\bigl(M_{p,n}(\cR)\times M_{p,m}(\cR)\bigr);
 \]
 \end{enumerate}}
 satisfying, with
 \[
- S_{\mathrm{L}}(A,B):=\begin{pmatrix}sI_n&0\\A&B\end{pmatrix}\in M_{n+p,n+k}(\cR),
- \qquad
- S_{\mathrm{R}}(A',B'):=\begin{pmatrix}sI_p&A'\\0&B'\end{pmatrix}\in M_{p+k,p+n}(\cR)
+ S_{\mathrm{r}}(A,B):=\begin{pmatrix}sI_p&A\\0&B\end{pmatrix}\in M_{p+q,p+n}(\cR)
+ \qquad\bigl((A,B)\in M_{p,n}(\cR)\times M_{q,n}(\cR)\bigr)
 \]
-for $(A,B)\in M_{p,n}(\cR)\times M_{p,k}(\cR)$ and $(A',B')\in M_{p,n}(\cR)\times M_{k,n}(\cR)$, the following axioms:
+and
+\[
+ S_{\mathrm{c}}(A,B):=\begin{pmatrix}sI_n&0\\A&B\end{pmatrix}\in M_{n+p,n+m}(\cR)
+ \qquad\bigl((A,B)\in M_{p,n}(\cR)\times M_{p,m}(\cR)\bigr),
+\]
+the following axioms:
 {\setlength{\leftmargini}{3.4em}
 \begin{enumerate}
-\item[\textup{(i)}] $V_{\mathrm{L}}(\varnothing,1)=1$ for the empty matrix $\varnothing\in M_{1,0}(\cR)$ and the unit $1\in M_{1,1}(\cR)$;
-\item[\textup{(ii-L)}] for all integers $p,q,n,m,k\ge 0$, all $A\in M_{p,n}(\cR)$, $B\in M_{p,k}(\cR)$, $C\in M_{q,m}(\cR)$, $D\in M_{q,k}(\cR)$, $T\in M_{n,m}(\cR)$, and $L\in M_{n,k}(\cR)$,
-\begin{equation}\label{eq:left-valuation-substitution}
- S_{\mathrm{L}}(A,B)\begin{pmatrix}T&L\\0&I_k\end{pmatrix}\preceq_{\mathrm{c}} S_{\mathrm{L}}(C,D)
+\item[\textup{(i)}] $V_{\mathrm{r}}(\varnothing,1)=1$ for the empty matrix $\varnothing\in M_{0,1}(\cR)$ and the unit $1\in M_{1,1}(\cR)$;
+\item[\textup{(ii-r)}] for all integers $p_1,p_2,q,n,m\ge 0$, all $A\in M_{p_1,n}(\cR)$, $B\in M_{q,n}(\cR)$, $C\in M_{p_2,m}(\cR)$, $D\in M_{q,m}(\cR)$, $T\in M_{p_2,p_1}(\cR)$, and $L\in M_{q,p_1}(\cR)$,
+\begin{equation}\label{eq:row-valuation-substitution}
+ \begin{pmatrix}T&0\\L&I_q\end{pmatrix}S_{\mathrm{r}}(A,B)\preceq_{\mathrm{r}} S_{\mathrm{r}}(C,D)
  \quad\Longrightarrow\quad
- V_{\mathrm{L}}(A,B)\le V_{\mathrm{L}}(C,D);
+ V_{\mathrm{r}}(A,B)\le V_{\mathrm{r}}(C,D);
 \end{equation}
-\item[\textup{(ii-R)}] for all integers $p,q,n,m,k\ge 0$, all $A\in M_{p,n}(\cR)$, $B\in M_{k,n}(\cR)$, $C\in M_{q,m}(\cR)$, $D\in M_{k,m}(\cR)$, $T\in M_{q,p}(\cR)$, and $L\in M_{k,p}(\cR)$,
-\begin{equation}\label{eq:right-valuation-substitution}
- \begin{pmatrix}T&0\\L&I_k\end{pmatrix}S_{\mathrm{R}}(A,B)\preceq_{\mathrm{r}} S_{\mathrm{R}}(C,D)
+\item[\textup{(ii-c)}] for all integers $p,q,n_1,n_2,m\ge 0$, all $A\in M_{p,n_1}(\cR)$, $B\in M_{p,m}(\cR)$, $C\in M_{q,n_2}(\cR)$, $D\in M_{q,m}(\cR)$, $T\in M_{n_1,n_2}(\cR)$, and $L\in M_{n_1,m}(\cR)$,
+\begin{equation}\label{eq:column-valuation-substitution}
+ S_{\mathrm{c}}(A,B)\begin{pmatrix}T&L\\0&I_m\end{pmatrix}\preceq_{\mathrm{c}} S_{\mathrm{c}}(C,D)
  \quad\Longrightarrow\quad
- V_{\mathrm{R}}(A,B)\le V_{\mathrm{R}}(C,D);
+ V_{\mathrm{c}}(A,B)\le V_{\mathrm{c}}(C,D);
 \end{equation}
-\item[\textup{(iii-L)}] for all integers $p,n,k,\ell\ge 0$, all $A\in M_{p,n}(\cR)$, $B\in M_{p,k}(\cR)$, and $U\in M_{k,\ell}(Z(\cR))$,
-\begin{equation}\label{eq:left-valuation-contraction}
- U\preceq_{\mathrm{r}} I_k
+\item[\textup{(iii-r)}] for all integers $p,q_1,q_2,n\ge 0$, all $A\in M_{p,n}(\cR)$, $B\in M_{q_1,n}(\cR)$, and $U\in M_{q_2,q_1}(Z(\cR))$,
+\begin{equation}\label{eq:row-valuation-contraction}
+ U\preceq_{\mathrm{c}} I_{q_1}
  \quad\Longrightarrow\quad
- V_{\mathrm{L}}(A,BU)\le V_{\mathrm{L}}(A,B);
+ V_{\mathrm{r}}(A,UB)\le V_{\mathrm{r}}(A,B);
 \end{equation}
-\item[\textup{(iii-R)}] for all integers $p,n,k,\ell\ge 0$, all $A\in M_{p,n}(\cR)$, $B\in M_{k,n}(\cR)$, and $U\in M_{\ell,k}(Z(\cR))$,
-\begin{equation}\label{eq:right-valuation-contraction}
- U\preceq_{\mathrm{c}} I_k
+\item[\textup{(iii-c)}] for all integers $p,n,m_1,m_2\ge 0$, all $A\in M_{p,n}(\cR)$, $B\in M_{p,m_1}(\cR)$, and $U\in M_{m_1,m_2}(Z(\cR))$,
+\begin{equation}\label{eq:column-valuation-contraction}
+ U\preceq_{\mathrm{r}} I_{m_1}
  \quad\Longrightarrow\quad
- V_{\mathrm{R}}(A,UB)\le V_{\mathrm{R}}(A,B);
+ V_{\mathrm{c}}(A,BU)\le V_{\mathrm{c}}(A,B);
 \end{equation}
-\item[\textup{(iv-L)}] for all integers $p,n,k_1,k_2\ge 0$, all $A\in M_{p,n}(\cR)$, $B\in M_{p,k_1}(\cR)$, and $C\in M_{p,k_2}(\cR)$,
-\begin{equation}\label{eq:left-valuation-splitting}
- V_{\mathrm{L}}\bigl(A,(B\ \,C)\bigr)
- =V_{\mathrm{L}}(A,B)+V_{\mathrm{L}}\bigl((A\ \,(1-s)B),C\bigr);
+\item[\textup{(iv-r)}] for all integers $p,q_1,q_2,n\ge 0$, all $A\in M_{p,n}(\cR)$, $B\in M_{q_1,n}(\cR)$, and $C\in M_{q_2,n}(\cR)$,
+\begin{equation}\label{eq:row-valuation-splitting}
+ V_{\mathrm{r}}\Bigl(A,\binom{B}{C}\Bigr)
+ =V_{\mathrm{r}}(A,B)+V_{\mathrm{r}}\Bigl(\binom{A}{(1-s)B},C\Bigr);
 \end{equation}
-\item[\textup{(iv-R)}] for all integers $p,n,k_1,k_2\ge 0$, all $A\in M_{p,n}(\cR)$, $B\in M_{k_1,n}(\cR)$, and $C\in M_{k_2,n}(\cR)$,
-\begin{equation}\label{eq:right-valuation-splitting}
- V_{\mathrm{R}}\Bigl(A,\binom{B}{C}\Bigr)
- =V_{\mathrm{R}}(A,B)+V_{\mathrm{R}}\Bigl(\binom{A}{(1-s)B},C\Bigr);
+\item[\textup{(iv-c)}] for all integers $p,n,m_1,m_2\ge 0$, all $A\in M_{p,n}(\cR)$, $B\in M_{p,m_1}(\cR)$, and $C\in M_{p,m_2}(\cR)$,
+\begin{equation}\label{eq:column-valuation-splitting}
+ V_{\mathrm{c}}\bigl(A,(B\ \,C)\bigr)
+ =V_{\mathrm{c}}(A,B)+V_{\mathrm{c}}\bigl((A\ \,(1-s)B),C\bigr);
 \end{equation}
 \item[\textup{(v)}] for every integer $n\ge 0$ and every $A\in M_{n,n}(\cR)$,
 \begin{equation}\label{eq:valuation-coupling}
- V_{\mathrm{L}}(\varnothing,I_n+A)-V_{\mathrm{L}}(\varnothing,A)
- =V_{\mathrm{R}}(\varnothing,I_n+A)-V_{\mathrm{R}}(\varnothing,A),
+ V_{\mathrm{r}}(\varnothing,I_n+A)-V_{\mathrm{r}}(\varnothing,A)
+ =V_{\mathrm{c}}(\varnothing,I_n+A)-V_{\mathrm{c}}(\varnothing,A),
 \end{equation}
-where $\varnothing$ denotes the empty matrix in $M_{n,0}(\cR)$ on the left-hand side and in $M_{0,n}(\cR)$ on the right-hand side.
+where $\varnothing$ denotes the empty matrix in $M_{0,n}(\cR)$ on the left-hand side and in $M_{n,0}(\cR)$ on the right-hand side.
 \end{enumerate}}
 \end{definition}
 
@@ -141,9 +145,9 @@ Let $(\cR,s,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})$ be a noncommutative spac
 The \emph{spectrum} of $(\cR,s,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})$ is the set
 \[
  \Spec(\cR,s,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})
- :=\bigl\{V=(V_{\mathrm{L}},V_{\mathrm{R}})\mid V \text{ is a valuation on } (\cR,s,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})\bigr\},
+ :=\bigl\{V=(V_{\mathrm{r}},V_{\mathrm{c}})\mid V \text{ is a valuation on } (\cR,s,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})\bigr\},
 \]
-identifying each pair $(V_{\mathrm{L}},V_{\mathrm{R}})$ with the corresponding function $\mathcal{D}_{\mathrm{L}}(\cR)\sqcup\mathcal{D}_{\mathrm{R}}(\cR)\rightarrow\R$, equipped with the pointwise topology inherited from $\R^{\mathcal{D}_{\mathrm{L}}(\cR)\sqcup\mathcal{D}_{\mathrm{R}}(\cR)}$ and the pointwise partial order.
+identifying each pair $(V_{\mathrm{r}},V_{\mathrm{c}})$ with the corresponding function $\mathcal{D}_{\mathrm{r}}(\cR)\sqcup\mathcal{D}_{\mathrm{c}}(\cR)\rightarrow\R$, equipped with the pointwise topology inherited from $\R^{\mathcal{D}_{\mathrm{r}}(\cR)\sqcup\mathcal{D}_{\mathrm{c}}(\cR)}$ and the pointwise partial order.
 \end{definition}
 
 \section{Tracial Valuations}
@@ -152,9 +156,9 @@ identifying each pair $(V_{\mathrm{L}},V_{\mathrm{R}})$ with the corresponding f
 \begin{definition}\label{def:tracial-valuation}
 Let $(\cR,s,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})$ be a noncommutative space, and for any $A\in M_{p,n}(\cR)$ set
 \[
- A_s^{\mathrm{r}}:=S_{\mathrm{R}}(A,\varnothing)=(sI_p\ \,A)\in M_{p,p+n}(\cR),
+ A_s^{\mathrm{r}}:=S_{\mathrm{r}}(A,\varnothing)=(sI_p\ \,A)\in M_{p,p+n}(\cR),
  \qquad
- A_s^{\mathrm{c}}:=S_{\mathrm{L}}(A,\varnothing)=\binom{sI_n}{A}\in M_{n+p,n}(\cR).
+ A_s^{\mathrm{c}}:=S_{\mathrm{c}}(A,\varnothing)=\binom{sI_n}{A}\in M_{n+p,n}(\cR).
 \]
 A \emph{tracial valuation} on $(\cR,s,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})$ is a function $V\colon\Mat(\cR)\rightarrow\R$ satisfying the following axioms:
 {\setlength{\leftmargini}{3.4em}
