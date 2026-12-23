@@ -1302,6 +1302,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1322](Yin_R_A1322_v1.md#finding) | Boundary maps and the sharp rank denominator in C1366 | [v1](Yin_R_A1322_v1.md) |
 | [Yin_R_A1323](Yin_R_A1323_v1.md#finding) | Rotations of cyclic coefficients and the rank lattice in C1367 | [v1](Yin_R_A1323_v1.md) |
 | [Yin_R_A1324](Yin_R_A1324_v1.md#finding) | Sharp denominators for graphs with virtually cyclic edges in C1368 | [v1](Yin_R_A1324_v1.md) |
+| [Yin_R_A1325](Yin_R_A1325_v1.md#finding) | Measurable coefficients in dependent abelian directions in C1369 | [v1](Yin_R_A1325_v1.md) |
+| [Yin_R_A1326](Yin_R_A1326_v1.md#finding) | Successive products and total errors in C1370 | [v1](Yin_R_A1326_v1.md) |
+| [Yin_R_A1327](Yin_R_A1327_v1.md#finding) | The output error of a single group list in C1371 | [v1](Yin_R_A1327_v1.md) |
+| [Yin_R_A1328](Yin_R_A1328_v1.md#finding) | Joint commutator ranks, Gaussian widths and the two exclusions in C1372 | [v1](Yin_R_A1328_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

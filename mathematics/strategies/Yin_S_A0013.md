@@ -89,7 +89,8 @@ Three coupled barriers separate the proved reductions from unconditional `A0001`
 ## Next Discriminating Step and Decision Conditions
 
 [C1368](../claims/Yin_C_A1368_v1.md#statement) gives equality of the closures on all torsion-free subgroups of the specified graphs with virtually cyclic edges.
-The remaining question on this route is to extend the cyclic coefficient rings to further vertices without introducing new ranks.
+[C1369](../claims/Yin_C_A1369_v1.md#graphs-with-abelian-directions) adds torsion-free abelian vertices and simultaneous dependent directions.
+For further finite extensions, the remaining issue for this proof by integrality is the possible growth of the rank denominator over the enlarged coefficient field.
 
 1. **Test `Y=X` inside $\mathcal S_{\mathrm{fa}}(G)$ and direct-power integral central detection ([C788](../claims/Yin_C_A0788_v1.md#decision-reviewed-maximal-ideals), [C789](../claims/Yin_C_A0789_v1.md#decision-reviewed-integral-detection), [C822](../claims/Yin_C_A0822_v1.md#decision-reviewed-central-descent), [C830](../claims/Yin_C_A0830_v1.md#decision-reviewed-ordered-approximation)).**
    Determine whether the regular trace excludes nonmaximal points of measure zero when the two rank closures agree.

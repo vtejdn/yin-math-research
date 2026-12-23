@@ -591,12 +591,15 @@ For [quasiconvex edge images and acylindricity on lifted finite subtrees](../cla
 [C1359 v2](../claims/Yin_C_A1359_v2.md#target-groups) defines property (FA) and the target class \(\mathcal X\) closed under tree actions and finite multiplication tables.
 [C1366](../claims/Yin_C_A1366_v1.md#two-types-of-vertices) specifies the auxiliary trees and their admissible elements.
 [C1367](../claims/Yin_C_A1367_v1.md#allowed-coefficients) defines the rotated cyclic functions and their successive regular closures, used in the [common field on the rational line](../claims/Yin_C_A1368_v1.md#one-field-on-the-rational-line).
+[C1369](../claims/Yin_C_A1369_v1.md#directional-coefficients) gives the common field \(B_A\) on a torsion-free abelian group and the [index bound](../claims/Yin_C_A1369_v1.md#graphs-with-abelian-directions) for a finite extension.
 [C1357](../claims/Yin_C_A1357_v1.md#finite-sets-and-the-rank-of-the-exterior-block) defines the exterior block rank \(\lambda(E)\) for finite subsets and the [parity subgroups](../claims/Yin_C_A1357_v1.md#the-half-rank-sign-case) of a minimizing set.
 [C1361](../claims/Yin_C_A1361_v1.md#a-weight-and-the-exterior-rank) specifies the compatibility of a real weight with signed differences.
+[C1372](../claims/Yin_C_A1372_v1.md#two-bounds-on-every-central-summand) defines joint commutator dimensions for a cut and the [width of a finite set for a Hilbert space cocycle](../claims/Yin_C_A1372_v1.md#hilbert-space-cocycles).
 [C1358](../claims/Yin_C_A1358_v1.md#the-estimate-on-the-legs) specifies the twisted leg matrices and the [order of lifting the interpolation factors](../claims/Yin_C_A1358_v1.md#integral-lifts-and-their-ranks).
 [C1360](../claims/Yin_C_A1360_v1.md#the-full-complex-and-the-matrices) gives the full complex matrices with prescribed marks and [C1363](../claims/Yin_C_A1363_v1.md#points-marks-and-zero-columns) defines the missing columns on individual levels.
 [C1362](../claims/Yin_C_A1362_v1.md#binary-tests-and-errors) defines separated binary tests, exact addresses and weighted errors.
 [C1364](../claims/Yin_C_A1364_v1.md#a-single-rational-operator) also uses the norm of the original residual on each assigned subspace.
+[C1370](../claims/Yin_C_A1370_v1.md#errors-on-the-original-input-and-along-the-tree) measures all competing prefix products, and [C1371](../claims/Yin_C_A1371_v1.md#a-list-and-its-inputs) specifies the list and the separation condition for its address pairs.
 The [countably generated integral Heisenberg group \(N\) and family \(\mathcal A\)](../claims/Yin_C_A0248_v4.md#a-fixed-group-and-its-actions) fix the kernel in the cyclic action test.
 For the comparison using involutory generators see [Erschler and Zheng, Example 3.1](../literature/pdf/EZ20.pdf#page=16).
 

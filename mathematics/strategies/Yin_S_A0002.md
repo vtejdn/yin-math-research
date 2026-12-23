@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Extend the common cyclic coefficient field of C1367 and C1368 beyond subgroups of torsion-free hyperbolic groups and virtually cyclic groups. Test commutative vertex rings and twisted ranks first. Compare edge-coset columns in C1131 for larger edge groups. |
+| priority | Extend the coefficient fields of C1367–C1369 to further vertices and test the crossed product for finite extensions of torsion-free abelian groups. Compare edge-coset columns in C1131 for larger edge groups. |
 
 <a id="current-allocation"></a>
 <a id="comparing-supports-after-localization"></a>
@@ -77,9 +77,9 @@ Test whether the special column form gives a direct comparison of its Gram matri
 
 Test whether finite tracial models on representation-trivial HNN or amalgam vertices admit moving positive-trace joint eigenspaces along an algebraic arc discharging [C807](../claims/Yin_C_A0807_v1.md#decision-reviewed-character-arc) without `D(V)` or individual determinant class.
 In parallel, test whether non-free second-tree stabilizer cancellation holds in [C667 (29)](../claims/Yin_C_A0667_v1.md#orthogonal-complements) beyond freely acting subgroups ([D97](../drafts/Yin_D_A0097.md#an-alternative-for-a-freely-acting-subgroup)).
-Test whether the common cyclic field remains a field after substituting characters along distinct directions of a free abelian vertex.
-A measurable relation on a set of positive measure need not restrict to the chosen one-dimensional subtori.
-Use the rotations along the rational points to compare the possible zero sets.
+[C1369](../claims/Yin_C_A1369_v1.md#eliminating-a-direction-from-a-partial-relation) proves the field property for arbitrary torsion-free abelian vertices, including simultaneous dependent directions.
+Small torsion translations reduce any partial relation to one on a single circle, where continuity in measure allows a test by restriction.
+For a finite extension, test whether the [crossed product](../claims/Yin_C_A1369_v1.md#finite-extensions) retains the ranks obtained with just rational functions on the torus.
 For vertices with torsion, test whether the trace calculation in C1366 survives a nontrivial kernel of the free to proper map on the first K-homology of a vertex.
 The question for a universal group needs an input outside [the excluded class](../claims/Yin_C_A1359_v2.md#target-groups).
 

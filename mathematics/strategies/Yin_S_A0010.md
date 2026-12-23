@@ -60,6 +60,8 @@ In [the half-rank sign case](../claims/Yin_C_A1357_v1.md#the-half-rank-sign-case
 Test the exact twisted orthogonality at all differences, including those outside the vanishing region.
 If a minimum of \(m-2\) is forced, it still takes a separate argument to rule out equality on the original support.
 
+[C1372](../claims/Yin_C_A1372_v1.md#the-sign-example-and-the-square-zero-series) rules out the C1135 projection and the infinite series projection of C771 by infinite rank on a cut from a finite-index subgroup.
+Test the [joint rank and Gaussian width bounds](../claims/Yin_C_A1372_v1.md#two-bounds-on-every-central-summand) on the support of a genuine zero product, including groups without any such height.
 In the half-rank sign case, test whether the states in [C1133 (2)](../claims/Yin_C_A1133_v1.md#variations-of-a-zero-product) can be coupled using the two finite supports.
 The example of C1135 rules out an argument relying only on the finite part of the product ideal and the diagonal spectral bounds.
 
