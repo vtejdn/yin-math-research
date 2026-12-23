@@ -44,6 +44,16 @@ Within the coordinate-free matrix-functional core of [L163](../ledger/Yin_L_A016
    In [C840](../claims/Yin_C_A0840_v1.md#decision-reviewed-trace-test), exact equality $\mathcal V_\beta^{\mathrm{coarse}}=\mathcal V_\beta^{\mathrm{diag}}$ characterizes $\tau_G$, whereas finite-precision approximations admit exponentially small word-weight deviations realized by `C834` and `C835`; extracting an exact constraint on $\langle A_i\xi,\eta\rangle$ requires differentiating or pairing at the exact regular Hilbert-space level rather than passing through bounded-complexity moment truncations.
 2. **Discontinuity of first-order scalar derivations in Hilbert–Schmidt topology:**
    By [C1056](../claims/Yin_C_A1056_v1.md#decision-reviewed-orbit-cycles), trace-class commutator cycles are Hilbert–Schmidt limits of finite complex combinations of closed site-pair paths that lift trivially before the first-order scalar quotient, so any nontrivial $\mathrm dF(G)$ obstruction lives strictly in the algebraic/trace-norm gap and cannot be bounded by Hilbert–Schmidt continuity alone.
+3. **The weight in the adjoint estimate and the trace of a boundary.**
+   [C1352](../claims/Yin_C_A1352_v1.md#decision-reviewed-weighted-translations) adapts [BMM26, §4](../audits/literature/BMM26/Yin_U001.md#the-variational-argument-in-4) at a large exponent.
+   The weighted conjugations of right translations agree after compression by the extremal map.
+   The weighted trace of a boundary vanishes if the ranges of every input and its adjoint lie in the range of the optimizing operator.
+   C1057 gives no such inclusion.
+   The ordinary trace pairing with equivariant tests vanishes on all boundaries, even a hypothetical rank-one boundary.
+   On the original marking of \(V_*\), [C1354](../claims/Yin_C_A1354_v1.md#decision-reviewed-universal-cutoff) forces two local eigenvalues of \(1/2\) and an exponentially growing scalar cutoff error for all optimal choices in one example.
+   With the reciprocal squared weight, the array of independently translated trace tests determines the boundary.
+   [C1353](../claims/Yin_C_A1353_v1.md#decision-reviewed-weighted-arrays) shows why summing on an infinite cyclic subgroup loses finite rank even for a single rank-one output.
+   Adding a cycle to the tuple preserves that output.
 
 ## Next Discriminating Step and Decision Conditions
 
@@ -51,6 +61,15 @@ Within the coordinate-free matrix-functional core of [L163](../ledger/Yin_L_A016
    Take a minimal rational-pencil kernel pair $(\xi,\eta)\in\ker X\times\ker X^*$ over $\mathbb CG$ ($X=\sum_i A_i c_i$, $A_i$ over $\mathbb QG$) and test whether the coarse-versus-diagonal group action forces $\sum_i\langle A_i\xi,\eta\rangle\,\mathrm dc_i=0$ on torsion-free (or general discrete) groups, or construct an explicit group presentation where a coordinate of $\xi$ stays at positive distance from all nearby $\overline{\mathbb Q}$-parameter solutions (`C1055`).
 2. **Test zero-product output factors of `C1057` on torsion-free $\mathcal S_{\mathrm{fa}}(G)$ groups (`T4`).**
    Combine the exact bounded $*$-regular tensor boundary $\sum_{s\in S}[\rho_s,T_s]=u\otimes v$ ($uv=0$ over $k=\overline{F(G)}$) of `C1057` with the common-orbit Kneser stabilizer correction of [Yin_S_A0072](Yin_S_A0072.md#route) ([L131](../ledger/Yin_L_A0131_v1.md)) and the amenable $C^*_r(G)$-assembly pinch of [Yin_S_A0010](Yin_S_A0010.md#route).
+3. **Correct the local compression by a boundary.**
+   For the range projection \(P\) and the projection \(e_J\) onto the identity site, seek a finite-rank orthogonal projection \(L\) and a finite \(b\) such that
+   \[
+        |\operatorname{Tr}(A(Pe_JP-L))|\le b\max_s\|[A,\rho_s]\|
+   \]
+   for every finite-rank \(A\).
+   [C1355](../claims/Yin_C_A1355_v1.md#decision-reviewed-local-correction) gives an exact trace-class correction under this condition and a finite-rank correction on the examples of C1354.
+   Can the finite equations defining the original kernel give \(L\) and this bound without a prior orthonormal basis of translates?
+   For a group factor the unrestricted distance to rank \(n\) modulo boundaries is exactly \(|\tau(P)-n|\), so a change of topology alone supplies no rank estimate.
 
 ## Evidence Pointers
 

@@ -45,6 +45,15 @@ For [the ordinary rank-one boundary](../claims/Yin_C_A0157_v1.md#rank-one-commut
 [L133](../ledger/Yin_L_A0133_v1.md) shows that the added free directions can force large tails even on a group with torsion admitting such a boundary.
 The original finite tensor equation remains open.
 
+### The trace at a single site
+
+The weighted selection in [C1352](../claims/Yin_C_A1352_v1.md#decision-reviewed-weighted-translations) gives a positive trace-class contraction with trace equal to the group rank on every finitely generated group.
+It need not be a projection, and the large weight can force exponential growth of the scalar cutoff error even on [the original marking of \(V_*\)](../claims/Yin_C_A1354_v1.md#decision-reviewed-universal-cutoff).
+The [damped trace tests](../claims/Yin_C_A1353_v1.md#decision-reviewed-weighted-arrays) distinguish the boundary from zero, but geometric damping along a single infinite cyclic direction sends rank one to infinite rank.
+A [correction by commutators](../claims/Yin_C_A1355_v1.md#decision-reviewed-local-correction) succeeds for those cutoff examples.
+Obtaining it in general without assuming a basis of translates remains open.
+See [S99](../strategies/Yin_S_A0099.md#next-discriminating-step-and-decision-conditions) and the independent checks [R1307](../audits/reviews/Yin_R_A1307_v1.md#finding), [R1308](../audits/reviews/Yin_R_A1308_v1.md#finding), [R1309](../audits/reviews/Yin_R_A1309_v1.md#finding) and [R1310](../audits/reviews/Yin_R_A1310_v1.md#finding).
+
 ### Extremality of the regular rank
 
 [L147](../ledger/Yin_L_A0147_v1.md#from-a-single-positive-component-to-the-atomless-alternative) gives an equivalent universal test for extremality using one component of positive weight per group.

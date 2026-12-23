@@ -1284,6 +1284,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1304](Yin_R_A1304_v1.md#finding) | Transport of the regular closure by finite equations with moving coefficients in C1349 | [v1](Yin_R_A1304_v1.md) |
 | [Yin_R_A1305](Yin_R_A1305_v1.md#finding) | Agreement of subgroup metrics and the entries between different points in C1350 | [v1](Yin_R_A1305_v1.md) |
 | [Yin_R_A1306](Yin_R_A1306_v1.md#finding) | Uniform logarithmic bounds at bounded displacements on products of trees in C1351 | [v1](Yin_R_A1306_v1.md) |
+| [Yin_R_A1307](Yin_R_A1307_v1.md#finding) | Weighted translation identities, scalar compression and the example for every optimal realization in C1352 | [v1](Yin_R_A1307_v1.md) |
+| [Yin_R_A1308](Yin_R_A1308_v1.md#finding) | Recovering a boundary from damped traces and losing finite rank along a cyclic subgroup in C1353 | [v1](Yin_R_A1308_v1.md) |
+| [Yin_R_A1309](Yin_R_A1309_v1.md#finding) | Forced local eigenvalues and growth of the scalar cutoff error on the universal group in C1354 | [v1](Yin_R_A1309_v1.md) |
+| [Yin_R_A1310](Yin_R_A1310_v1.md#finding) | Trace norm distance to an ordinary projection modulo boundaries and exact corrections in C1355 | [v1](Yin_R_A1310_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
