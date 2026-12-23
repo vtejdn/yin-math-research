@@ -1336,6 +1336,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1356](Yin_R_A1356_v1.md#finding) | Scalar ranks and logarithmic tests | [v1](Yin_R_A1356_v1.md) |
 | [Yin_R_A1357](Yin_R_A1357_v1.md#finding) | Preserving regular rank under two-sided \(\ell^p\) injectivity | [v1](Yin_R_A1357_v1.md) |
 | [Yin_R_A1358](Yin_R_A1358_v1.md#finding) | Scalar kernel dimensions on height intervals | [v1](Yin_R_A1358_v1.md) |
+| [Yin_R_A1359](Yin_R_A1359_v1.md#finding) | Gram criterion, trace-class corrections and an integral factor example excluding bounded input ranks in C1405 | [v1](Yin_R_A1359_v1.md) |
+| [Yin_R_A1360](Yin_R_A1360_v1.md#finding) | Assembly denominator in every dimension and the uniform graph rank bound of C1403 | [v1](Yin_R_A1360_v1.md) |
+| [Yin_R_A1361](Yin_R_A1361_v1.md#finding) | Hyperbolization, integral top pairing and exact trace and rank denominators in C1404 | [v1](Yin_R_A1361_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

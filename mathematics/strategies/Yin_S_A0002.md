@@ -60,6 +60,10 @@ Testing for integer ranks now separates loss of support of a central function fr
 Integer ranks then pass from the vertices separately.
 For finite denominators, the formula uses only those denominators and the traces of the central projections in the individual rank closures.
 
+[C1403](../claims/Yin_C_A1403_v1.md#decision-reviewed-assembly-bound) gives a finite denominator in every dimension for each subgroup of a word-hyperbolic vertex, even with torsion.
+To apply it uniformly to [C1356](../claims/Yin_C_A1356_v1.md#conclusions-for-all-subgroups), use proper models assembled from the original vertex and edge spaces on the finite subtrees.
+The hyperbolicity constants of the new ambient groups need not stay bounded.
+
 ## Central Obstruction and Key Open Points
 
 For general torsion-free vertices without a determinant bound or nontrivial finite-dimensional unitary representations, the cyclic or free subgroup identity \(D_V\cap L^0(\mathcal N(C))=D_C\) remains open beyond the hypotheses in [C737](../claims/Yin_C_A0737_v1.md#graphs-without-a-failure-hypothesis).

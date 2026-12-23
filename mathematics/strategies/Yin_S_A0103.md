@@ -74,6 +74,9 @@ Use finite support to test whether a diffuse part can remain after splitting off
 Uniform approximation on group elements alone fails even for two different multiplicities of the free group's regular representation.
 A positive result must still address residual sets missed by the open arcs.
 The exponential coefficient obstruction is realized in [C1173](../claims/Yin_C_A1173_v1.md#all-divisors-occur).
+In every dimension \(n\), [C1403](../claims/Yin_C_A1403_v1.md#decision-reviewed-assembly-bound) bounds the assembly denominator by \(d^{m+1}\prod_{p\mid d}p^{v_p(m!)}\) with \(m=\lfloor n/2\rfloor\).
+[C1404](../claims/Yin_C_A1404_v1.md#decision-reviewed-optimal-denominator) attains this denominator for exponential decay even when the finite-support denominator is \(d\).
+The remaining finite-support test continues in [S48](Yin_S_A0048.md#next-discriminating-step-and-decision-conditions).
 By [C1176](../claims/Yin_C_A1176_v1.md#decision-reviewed-stable-pencils) all ordinary \(K_0\) classes can be tested using invertible Hermitian pencils in the original generating space.
 For the same space [C1178](../claims/Yin_C_A1178_v1.md#decision-reviewed-gapped-kernels) identifies the kernel subgroup with the image of algebraic \(K_0\) after adjoining just the relative inverses with closed range.
 In the surface extensions this image misses the whole extra cyclic quotient detected by the trace.

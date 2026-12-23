@@ -48,7 +48,10 @@ author: Yin
 ## Next Discriminating Step and Decision Conditions
 
 1. Test relator-coupled damped arrays on [C1353](../claims/Yin_C_A1353_v1.md#statement) across a finite presentation \(G=\langle S\mid\mathcal{R}_0\rangle\) (`A0004`): compute the exact defect \((\text{relator Fox identity at }z<1)\) for \(F=\sum_{s\in S}[\rho_s,T_s]=\xi\otimes\bar{\eta}\) with \(T_s\in\mathcal{F}(\ell^2(G))\) (where each \(T_s\) has finite rank and can be approximated inside the bounded \(*\)-regular closure of \(\overline{F(G)}G\) by [C1057](../claims/Yin_C_A1057_v1.md#decision-reviewed-boundary-approximation)), and determine whether taking \(z\rightarrow 1^-\) yields a non-zero residue \(\operatorname{Tr}(F)=\langle\xi,\eta\rangle\) or an exact boundary cancellation even on arbitrary torsion-free presentations.
-2. In parallel, test non-scalar input-adapted observables \(A\in\mathcal{B}(\ell^2(G))\) in the [C1355, Item 3](../claims/Yin_C_A1355_v1.md#statement) dual pairing \(\lvert\operatorname{Tr}(A(P e_J P-L))\rvert\le b\max_{s\in S}\lVert [A,\rho_s]\rVert\): check on \(G=\mathbb{Z}\) first (where scalar cutoffs already fail in [C1352](../claims/Yin_C_A1352_v1.md#an-integral-example-forcing-the-defect-for-all-choices)!) whether coupling \(A\) to left-multiplication resolvents of \(B\in M_n(\mathbb{Z}[G])\) recovers an exact integer index without hyperbolic Gromov-product cuts, and if it fails on \(\mathbb{Z}\) or \(F_2\), prove a sharp impossibility theorem classifying the dual norm \(\lVert P e_J P-L\rVert_{\partial,\operatorname{Tr}}\) across all operator test classes.
+2. Use the criterion in [C1355, part 4](../claims/Yin_C_A1355_v1.md#statement) with finite-rank observables that also depend on the input matrix.
+   [C1405](../claims/Yin_C_A1405_v1.md#decision-reviewed-gram-obstruction) separates the ordinary ranks of correcting inputs from their trace costs on a torsion-free amenable factor.
+   Its valuation excludes every bound on those ranks for one matrix, while the inverse first moment of a generating column gives a finite trace cost for that same matrix.
+   Test whether the dual estimate holds for a general finite matrix kernel with integer dimension when no choice of generating columns has this moment bound.
 
 ## Evidence Pointers
 

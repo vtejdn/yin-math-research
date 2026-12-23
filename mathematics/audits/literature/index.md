@@ -736,3 +736,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Dah03 unaudited discovery overview](Dah03/readme.md#unaudited-discovery-overview) | Hyperbolicity of acylindrical graphs of groups, quasiconvex edge groups and a boundary construction. |
 | [Tro12 unaudited discovery overview](Tro12/readme.md#unaudited-discovery-overview) | Matrix Laplace transforms and Chernoff bounds for sums of independent positive semidefinite random matrices. |
 | [Sta80 unaudited discovery overview](Sta80/readme.md#unaudited-discovery-overview) | D-finite complex series, P-recursive sequences and algebraic power series. |
+| [LO01 unaudited discovery overview](LO01/readme.md#unaudited-discovery-overview) | Complex vector bundles on finite proper complexes, exactness and Bott periodicity. |
+| [LO01b unaudited discovery overview](LO01b/readme.md#unaudited-discovery-overview) | Chern characters, representation rings and Bredon cohomology. |
+| [AAS20 unaudited discovery overview](AAS20/readme.md#unaudited-discovery-overview) | The group trace as a central idempotent and its descent to crossed products. |
+| [AW21 unaudited discovery overview](AW21/readme.md#unaudited-discovery-overview) | The topological period-index bound in each even dimension. |
+| [BRR26 unaudited discovery overview](BRR26/readme.md#unaudited-discovery-overview) | Stable tangent bundles, degree-one maps and hyperbolizing pieces from principal congruence lattices. |
+| [LR24 unaudited discovery overview](LR24/readme.md#unaudited-discovery-overview) | Virtual compact specialness for strict hyperbolization, including the lattice hypotheses. |
