@@ -69,13 +69,20 @@ For undistorted cyclic subgroups [phase-dependent choices](../claims/Yin_C_A1381
 Its [linear bound](../claims/Yin_C_A1392_v1.md#adding-sparse-equations) can coexist with the prescribed spectral profiles of C1222.
 Test whether a cut can be taken after eliminating auxiliary equations, with a bound on the cost of the pivot in terms of the original size and coefficient sum.
 [C1394](../claims/Yin_C_A1394_v1.md#statement) transfers failure of the rank lattice for a finite normal subgroup and torsion-free quotient to divergence with a central cyclic subgroup of exactly the same order.
-The [two half projections](../claims/Yin_C_A1394_v1.md#an-actual-half-projection) separate the injective test from the recursively presented test.
-Try to retain injectivity in finite presentations using endpoint masses of a contraction, without computing the common dimension.
+[C1396](../claims/Yin_C_A1396_v1.md#statement) gives an injective witness even for a finitely presented input, with every fixed exponent \(\gamma<10^{-9}\) in its range.
+Its [circuit estimate](../claims/Yin_C_A1396_v1.md#a-circuit-estimate) uses a positive contraction with two endpoint atoms, constant weight address blocks and equations eliminating every defective interval.
+[C1397](../claims/Yin_C_A1397_v1.md#statement) reduces both determinant questions for that torsion class to injective Gram matrices on two-generator groups, by adding short rows simultaneously at the selected central characters when the rank lattice holds.
+Try to realize the small spaces of C1396 without endpoint atoms, charging the error at the end of the circuit instead of at every address digit.
 Test cancellation after combining lists, or addressing with repeated labels that do not separate the reduced differences.
 
 [C1359 v2](../claims/Yin_C_A1359_v2.md#consequences) preserves the individual and uniform tests on quotients of one group with (FA).
-Its fixed finitely presented torsion-free quotient suffices for the uniform question on torsion-free groups, with the original matrix size and coefficient sum.
+[C1397, (2)](../claims/Yin_C_A1397_v1.md#no-size-loss-for-the-torsion-free-uniform-question) permits the restriction to injective square matrices on its fixed finitely presented torsion-free group for the uniform question, without increasing the input size and coefficient sum bounds.
 The equality of infima there leaves open whether a single matrix realizes a divergent logarithm.
+For scalars [C1400](../claims/Yin_C_A1400_v1.md#the-two-determinant-questions-for-scalars) keeps the size equal to one, even with zero augmentation and a single integral square.
+Its [column compression](../claims/Yin_C_A1400_v1.md#compression-on-both-sides-of-the-threshold) needs a nonzero scalar with nontrivial kernel.
+Test whether one can retain a fixed fraction of a logarithmic tail when the only available kernel has several input coordinates.
+[C1401, (1)](../claims/Yin_C_A1401_v1.md#statement) makes both directions injective on \(\ell^p\) for any prescribed \(1\le p<2\), with arbitrarily small distortion of the positive singular values after scaling.
+This leaves the multiplicity at zero unchanged and rules out a general reduction based just on finding kernel vectors in one such sequence space.
 For that question test how much of the construction in [C1108](../claims/Yin_C_A1108_v1.md#statement) survives when exact projections from growing finite subgroups are unavailable.
 
 1. **The loss in fixed size.**

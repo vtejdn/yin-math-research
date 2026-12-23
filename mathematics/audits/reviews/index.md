@@ -1328,6 +1328,14 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1348](Yin_R_A1348_v1.md#finding) | A logarithmic threshold for integral ranks and the Klein bottle example | [v1](Yin_R_A1348_v1.md) |
 | [Yin_R_A1349](Yin_R_A1349_v1.md#finding) | A determinant gap in the half-rank sign case | [v1](Yin_R_A1349_v1.md) |
 | [Yin_R_A1350](Yin_R_A1350_v1.md#finding) | Divergent logarithmic integral with one prescribed finite central subgroup | [v1](Yin_R_A1350_v1.md) |
+| [Yin_R_A1351](Yin_R_A1351_v1.md#finding) | Endpoint tests and injective integral matrices in finite presentations | [v1](Yin_R_A1351_v1.md) |
+| [Yin_R_A1352](Yin_R_A1352_v1.md#finding) | Injective determinant tests with a prescribed finite subgroup order | [v1](Yin_R_A1352_v1.md) |
+| [Yin_R_A1353](Yin_R_A1353_v1.md#finding) | Observed kernel planes and necessary neighbors at width four | [v1](Yin_R_A1353_v1.md) |
+| [Yin_R_A1354](Yin_R_A1354_v1.md#finding) | One spectral quantile for complex marked rank continuity | [v1](Yin_R_A1354_v1.md) |
+| [Yin_R_A1355](Yin_R_A1355_v1.md#finding) | Linear relations on a shortest support and deletion of products | [v1](Yin_R_A1355_v1.md) |
+| [Yin_R_A1356](Yin_R_A1356_v1.md#finding) | Scalar ranks and logarithmic tests | [v1](Yin_R_A1356_v1.md) |
+| [Yin_R_A1357](Yin_R_A1357_v1.md#finding) | Preserving regular rank under two-sided \(\ell^p\) injectivity | [v1](Yin_R_A1357_v1.md) |
+| [Yin_R_A1358](Yin_R_A1358_v1.md#finding) | Scalar kernel dimensions on height intervals | [v1](Yin_R_A1358_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

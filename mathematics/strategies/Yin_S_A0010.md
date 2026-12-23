@@ -57,10 +57,18 @@ For a least-support zero divisor of size \(m\), [C1357](../claims/Yin_C_A1357_v1
 In [the half-rank sign case](../claims/Yin_C_A1357_v1.md#the-half-rank-sign-case) the original support gives \(m-2\).
 [C1361](../claims/Yin_C_A1361_v1.md#a-weight-and-the-exterior-rank) forces a smaller minimum to be at least \(\lceil(7m-4)/8\rceil\) with \(m\ge20\) if a compatible weight varies within one parity, in particular if the sign kernel maps onto \(\mathbb Z\).
 [C1365](../claims/Yin_C_A1365_v1.md#scope) allows small nonzero products vanishing on large balls with no such weight and with a smaller minimum in the finite model.
+For rank at most one half, [C1399](../claims/Yin_C_A1399_v1.md#quotients-by-relations-on-one-support) forces every plane spanned by the images of one vector under the shortest support to be invariant under the group it generates.
+The [deletion test](../claims/Yin_C_A1399_v1.md#deleting-products-from-the-two-supports) describes exactly when deleting \(m\) products still generates the augmentation ideal.
+Test whether an exceptional character cocycle can be forced by the equality of the two support restrictions, beyond the sign direction already available in the half-rank sign case.
 [C1377](../claims/Yin_C_A1377_v1.md#divisibility-at-two) forces divisibility by two for the sum of the diagonal identity coefficients of every integral matrix satisfying the sign zero product, even over ramified fields.
 [C1380](../claims/Yin_C_A1380_v1.md#the-half-rank-application) gives one algebraic integer solution for all finite vectors in the corner, and every square-summable solution with zero identity coefficient has odd part of norm at least one half.
 Test whether the finite vector equations force an even solution with a uniform square norm bound over increasing finite sets.
 The integral solution alone has no size bound.
+By [C1400](../claims/Yin_C_A1400_v1.md#a-scalar-with-a-divergent-logarithm), individual logarithmic integrability on injective integral scalar squares of augmentation zero in the fixed universal finitely presented torsion-free group would rule out every algebraic zero product in the class, even without amenability.
+The proof uses free products and gives no such integrability test confined to amenable groups.
+Inside the amenable class [C1402](../claims/Yin_C_A1402_v1.md#the-amenable-question) realizes simultaneous orthogonal scalar ranks with sum below one if A0002 fails.
+Each annihilator ideal in that construction has no element attaining its supremal rank, with an explicit positive loss at every finite height width.
+A proof of attainment on scalar squares of rank one half would suffice for the Task.
 [C1391](../claims/Yin_C_A1391_v1.md#integral-denominators) forces the determinant of either parity part above \(9/8\) for integral pairs over the integers and charges the common rank losses at every prime power.
 Test upper bounds for a denominator chosen among all finite vectors in the same graph, comparing its determinant to the least absolute norms of nonzero maximal minors on Følner sets.
 The [small determinant alternative](../claims/Yin_C_A1391_v1.md#application-to-a-least-support-zero-divisor) also makes denominators with integral even part and nonintegral odd part relevant.

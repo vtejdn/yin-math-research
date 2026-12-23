@@ -35,5 +35,7 @@ The [embedding consequence](../claims/Yin_C_A1376_v1.md#clearing-denominators) p
 In that example the kernel still has one freely chosen input at every position.
 [C1383](../claims/Yin_C_A1383_v1.md#overlapping-sets) resolves that example by splitting the observations and lifting each tuple with zero at all the other changed entries.
 For a [single term of width four](../claims/Yin_C_A1383_v1.md#one-term-of-width-four), a rank outside the proposed formula requires a dependence among at most five lines on two cyclic cosets, on both sides.
-Test whether these dependencies can persist along translates without forcing a different decomposition or a rank defect on the acting group itself.
+[C1395](../claims/Yin_C_A1395_v1.md#statement) now forces dependence on at least six neighboring variables for a nonintegral rank if the acting group has integer ranks.
+For graphs with no short cycles the local equations on each orientation give a pencil with deficient row rank at every constant value.
+Test whether both pencils can be singular under the orthogonality of their edge equations, and whether triangles or intersections sharing a line at a four-cycle corner permit a joint normalization.
 Even full transfer would leave acting groups with an original rank defect and general extensions to be addressed.

@@ -133,7 +133,15 @@ Test which of the estimates survive when a single free abelian lamp is replaced 
 
 [C1359 v2](../claims/Yin_C_A1359_v2.md#consequences) keeps the rank-jump alternative of C447 on quotients of one torsion-free finitely presented group with property (FA), preserving word problem degree \(0'\) in the obstruction to detection.
 Passing to these quotients prevents approximation by the [specified target class](../claims/Yin_C_A1359_v2.md#target-groups).
-The case of a failure already on a finite presentation remains separate.
+[C1396](../claims/Yin_C_A1396_v1.md#statement) shows that failure on a finite presentation gives an injective integral Gram matrix with divergent logarithmic integral already on the universal finitely presented torsion-free group.
+[C1398](../claims/Yin_C_A1398_v1.md#statement) tests marked rank continuity for all complex matrices by one spectral quantile on injective integral Gram matrices of identity augmentation in that same group.
+Any jump permits the proportion near zero to approach one across the family of tests.
+With the [individual logarithmic moment condition](../claims/Yin_C_A1398_v1.md#consequences-for-integrality) at an exponent strictly between \(1-10^{-9}\) and one, the quantile bound would imply A0001.
+[C1400](../claims/Yin_C_A1400_v1.md#a-scalar-quantile) gives the parallel scalar criterion, which also detects matrix discontinuity if a scalar defect exists on a finitely presented group.
+The missing direction is to detect a matrix failure when every nonzero scalar on every finitely presented torsion-free group is injective.
+[C1401](../claims/Yin_C_A1401_v1.md#statement) preserves every nonzero matrix rank while both directions are injective on any one fixed \(\ell^p\) with \(1\le p<2\).
+A test using decay of kernel vectors must therefore reach beyond any fixed such exponent.
+Test concentration near zero on matrices of identity augmentation that also become the identity under every finite-dimensional representation.
 Test whether such a failure can produce a projection outside the division closure over an overgroup of controlled word problem degree, without assuming integrality on finite presentations.
 
 Test on a concrete non-residually-finite $\mathcal S_{\mathrm{fa}}(G)$ family outside the c.e.-relator and amenable-stabilizer closure of [C811](../claims/Yin_C_A0811_v1.md#decision-reviewed-stabilizer-jumps) and [C815](../claims/Yin_C_A0815_v1.md#decision-reviewed-word-tuples) whether imposing increasing computably enumerable subsets of true relators can maintain a persistent upper rank discrepancy without producing a finite-word witness on $U$ ([C413](../claims/Yin_C_A0413_v1.md#decision-reviewed-conjugacy-orbit)).

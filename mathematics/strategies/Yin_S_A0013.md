@@ -101,6 +101,8 @@ This gives the descent of C1374 from moving atoms, but the path can exist even i
 Test the rank transport on other meromorphic functions whose dilates have no fixed recurrence, or on graphs for which relative property (T) holds.
 
 [C1384](../claims/Yin_C_A1384_v1.md#restriction-and-cyclic-intervals) forces excess of a graph law to persist on every coamenable subgroup, with linear growth along cyclic intervals for some twist exactly when the limiting excess per height is positive.
+The [scalar height construction in C1402](../claims/Yin_C_A1402_v1.md#the-analytic-question) under a scalar defect gives strict loss from every finite interval even for a projection expressible by two scalar inversions.
+Persistence of this interval loss alone cannot distinguish the regular closure from the division closure.
 [Compression to almost invariant projections](../claims/Yin_C_A1384_v1.md#laws-from-compression) detects an obstruction to deletion if normalized ranks jump while moments stay canonical.
 A conjugation gap reduces this test to central changes of density.
 Test groups without that gap, avoiding the [wreath shifts](../claims/Yin_C_A1384_v1.md#application-to-wreath-products) where the finite powers already exclude the needed law.
