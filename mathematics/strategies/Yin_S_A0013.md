@@ -96,6 +96,11 @@ For the abelian intersection test, [C1374](../claims/Yin_C_A1374_v1.md#statement
 The same hypothesis excludes [one-sided holonomic ratios](../claims/Yin_C_A1373_v1.md#statement) on the circle unless they are rational.
 It remains to control more general transcendental elements and directions with relative property (T).
 
+[C1384](../claims/Yin_C_A1384_v1.md#restriction-and-cyclic-intervals) forces excess of a graph law to persist on every coamenable subgroup, with linear growth along cyclic intervals for some twist exactly when the limiting excess per height is positive.
+[Compression to almost invariant projections](../claims/Yin_C_A1384_v1.md#laws-from-compression) detects an obstruction to deletion if normalized ranks jump while moments stay canonical.
+A conjugation gap reduces this test to central changes of density.
+Test groups without that gap, avoiding the [wreath shifts](../claims/Yin_C_A1384_v1.md#application-to-wreath-products) where the finite powers already exclude the needed law.
+
 1. **Test `Y=X` inside $\mathcal S_{\mathrm{fa}}(G)$ and direct-power integral central detection ([C788](../claims/Yin_C_A0788_v1.md#decision-reviewed-maximal-ideals), [C789](../claims/Yin_C_A0789_v1.md#decision-reviewed-integral-detection), [C822](../claims/Yin_C_A0822_v1.md#decision-reviewed-central-descent), [C830](../claims/Yin_C_A0830_v1.md#decision-reviewed-ordered-approximation)).**
    Determine whether the regular trace excludes nonmaximal points of measure zero when the two rank closures agree.
    Under failure of deletion, test the necessary lower bound of one for the lower quadratic coefficient of \(\log_2 d_{\mathbb Q}(G^j)\) from C901.

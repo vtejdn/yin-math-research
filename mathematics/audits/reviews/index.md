@@ -1314,6 +1314,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1334](Yin_R_A1334_v1.md#finding) | Fixed and phase-dependent cyclic coset supports for high precision. | [v1](Yin_R_A1334_v1.md) |
 | [Yin_R_A1335](Yin_R_A1335_v1.md#finding) | Finite partitions of lamp variables, block widths and an infinite component in both orientations. | [v1](Yin_R_A1335_v1.md) |
 | [Yin_R_A1336](Yin_R_A1336_v1.md#finding) | Integral simultaneous sign equations, interpolation on disjoint translates and the sharp odd norm bound. | [v1](Yin_R_A1336_v1.md) |
+| [Yin_R_A1337](Yin_R_A1337_v1.md#finding) | Leakage through weighted coset windows, heavy tails and cyclic positions chosen after observing the phase. | [v1](Yin_R_A1337_v1.md) |
+| [Yin_R_A1338](Yin_R_A1338_v1.md#finding) | A norm of the Klein bottle translation over a directional coefficient field and the obstruction for meromorphic functions. | [v1](Yin_R_A1338_v1.md) |
+| [Yin_R_A1339](Yin_R_A1339_v1.md#finding) | Overlapping sets of lamp variables and the necessary short dependence for one width-four term. | [v1](Yin_R_A1339_v1.md) |
+| [Yin_R_A1340](Yin_R_A1340_v1.md#finding) | Coamenable restriction, cyclic windows, invariant compression laws and the spectral gap for conjugation. | [v1](Yin_R_A1340_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

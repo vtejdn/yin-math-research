@@ -82,7 +82,10 @@ Small torsion translations reduce any partial relation to one on a single circle
 Under failure of relative property (T) on every cyclic direction, [C1374](../claims/Yin_C_A1374_v1.md#statement) excludes all nonrational algebraic elements in the abelian intersection and permits scalar extension to measurable algebraic functions.
 [C1373](../claims/Yin_C_A1373_v1.md#statement) also excludes nonrational one-sided holonomic ratios on a circle.
 Test whether transport around loops still forces rationality for transcendental meromorphic germs.
-For a finite extension, test whether the [crossed product](../claims/Yin_C_A1369_v1.md#finite-extensions) retains the ranks obtained with just rational functions on the torus.
+For a finite extension, [C1382](../claims/Yin_C_A1382_v1.md#statement) produces a rank of one half on the Klein bottle group over an enlarged directional field satisfying the general hypotheses of C1369.
+The example even has relative algebraic closure and rationality of one-sided quotients.
+It leaves the particular fields in C1367 and C1368 open.
+Test those fields against meromorphic functions on annuli and restrict the directions enlarged at a vertex to those needed by the incident subgroups.
 For vertices with torsion, test whether the trace calculation in C1366 survives a nontrivial kernel of the free to proper map on the first K-homology of a vertex.
 The question for a universal group needs an input outside [the excluded class](../claims/Yin_C_A1359_v2.md#target-groups).
 

@@ -33,6 +33,7 @@ The [embedding consequence](../claims/Yin_C_A1376_v1.md#clearing-denominators) p
 
 [Two terms of width three](../claims/Yin_C_A1379_v1.md#an-infinite-component-with-two-terms-of-width-three) already connect infinitely many observations in both orientations for one displayed factorization.
 In that example the kernel still has one freely chosen input at every position.
-Test whether one can split the observed rows so that changing a variable shared by several sets of rows admits a lift vanishing on the other affected rows.
-Then test whether the rational dependence of each finite image forces such a decomposition after adding auxiliary equations.
+[C1383](../claims/Yin_C_A1383_v1.md#overlapping-sets) resolves that example by splitting the observations and lifting each tuple with zero at all the other changed entries.
+For a [single term of width four](../claims/Yin_C_A1383_v1.md#one-term-of-width-four), a rank outside the proposed formula requires a dependence among at most five lines on two cyclic cosets, on both sides.
+Test whether these dependencies can persist along translates without forcing a different decomposition or a rank defect on the acting group itself.
 Even full transfer would leave acting groups with an original rank defect and general extensions to be addressed.
