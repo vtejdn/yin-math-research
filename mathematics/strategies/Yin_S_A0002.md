@@ -64,6 +64,12 @@ For finite denominators, the formula uses only those denominators and the traces
 To apply it uniformly to [C1356](../claims/Yin_C_A1356_v1.md#conclusions-for-all-subgroups), use proper models assembled from the original vertex and edge spaces on the finite subtrees.
 The hyperbolicity constants of the new ambient groups need not stay bounded.
 
+[C1406](../claims/Yin_C_A1406_v1.md#decision-reviewed-permutation-bound) gives a sharper bound when the nonfree orbits lie on a graph or admit the indicated permutation covering.
+[C1407](../claims/Yin_C_A1407_v1.md#decision-reviewed-link-covers) realizes arbitrary finite principal link coverings at the vertices of a real moment-angle complex for a flag triangulation.
+Cutting along successive coordinates gives sharp finite-support denominators, equality of the two closures and individual logarithmic finiteness throughout the subgroup and finite product construction.
+[C1408](../claims/Yin_C_A1408_v1.md#decision-reviewed-single-vertex) attains the full permutation bound on assembly at a single vertex while preserving the sharp finite-support denominator on every power.
+For trees with large finite-by-cyclic auxiliary vertices, test whether the large orders can contribute only a single factor to the denominator when all higher cell stabilizers stay bounded.
+
 ## Central Obstruction and Key Open Points
 
 For general torsion-free vertices without a determinant bound or nontrivial finite-dimensional unitary representations, the cyclic or free subgroup identity \(D_V\cap L^0(\mathcal N(C))=D_C\) remains open beyond the hypotheses in [C737](../claims/Yin_C_A0737_v1.md#graphs-without-a-failure-hypothesis).
