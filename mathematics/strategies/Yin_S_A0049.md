@@ -96,7 +96,10 @@ The union of the cancelling matchings has trivial label on all its cycles.
 [C1420](../claims/Yin_C_A1420_v1.md#statement) gives both determinant bounds of A0006 when deleting one row and one column leaves abelian blocks up to translations and permutations.
 The integer coefficient loss is at most logarithmic in the largest coefficient at fixed size and number of terms.
 Full-rank block minors with the indicated binomial factors give the nonnegative bound.
-Test noncommuting supports by cutting a formal solution to a single right division at a prescribed level, then check whether the resulting identities give actual operator identities.
+[C1421](../claims/Yin_C_A1421_v1.md#statement) cuts a right quotient by a finite decomposition of the division equation.
+It extends the comparison and the zero test to sums of translated fractions from different Ore domains, including group algebras of amenable subgroups.
+[C1422](../claims/Yin_C_A1422_v1.md#statement) therefore gives individual finiteness for the same border around amenable blocks and a computable uniform bound for blocks of bounded derived length.
+Test whether one needs common denominators only for the portions of the supports that cancel, for example on pairwise intersections of the denominator subgroups.
 For [the sparse pencils](../claims/Yin_C_A1222_v1.md#statement), [C1416](../claims/Yin_C_A1416_v1.md#statement) excludes a bounded number of types on full coset restrictions and on the specified windows even with the stated errors.
 A construction allowing changes of basis beyond permutations and translations, or using only a part of an invariant space, remains possible.
 

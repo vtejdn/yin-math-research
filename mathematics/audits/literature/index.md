@@ -746,3 +746,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Lok08 unaudited discovery overview](Lok08/readme.md#unaudited-discovery-overview) | Volume bounds for linear circuits with bounded coefficients. |
 | [Jan06 unaudited discovery overview](Jan06/readme.md#unaudited-discovery-overview) | Determinant lower bounds and wire counts for linear circuits. |
 | [Goe07 unaudited discovery overview](Goe07/readme.md#unaudited-discovery-overview) | Alternating paths and minimum vertex covers for bipartite graphs. |
+| [Ber19 unaudited discovery overview](Ber19/readme.md#unaudited-discovery-overview) | Actions on ordered series, Dubrovin's theorem and Bergman's two-column questions. |
