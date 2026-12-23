@@ -106,6 +106,12 @@ For two by two matrices [C1424](../claims/Yin_C_A1424_v1.md#decision-reviewed-tw
 [C1427](../claims/Yin_C_A1427_v1.md#decision-reviewed-quotient-matrices) tests the three matrix forms in the quotient and charges the logarithmic loss to finitely many matrices over the kernel.
 At bounded derived length of the required quotient subgroups or intersections, [C1428](../claims/Yin_C_A1428_v1.md#decision-reviewed-finite-kernel-tests) gives a computable bound on the sizes and coefficient sums needed for the rank and logarithm tests there.
 Can one obtain a finite lower bound in the whole right-orderable case by handling a zero retained determinant when division uses nonamenable intersections?
+
+For a Hughes-free division ring on a locally indicable group, [C1432](../claims/Yin_C_A1432_v1.md#decision-reviewed-double-cosets) resolves exact linear relations between two subgroup division rings by balancing over the intersection on each double coset.
+The [descent with arbitrary coefficients in C1433](../claims/Yin_C_A1433_v1.md#decision-reviewed-diagonal-flatness) also detects each vector separately under the diagonal action.
+For the [marked losses of C1239](../claims/Yin_C_A1239_v1.md#the-conormal-module-and-the-individual-values), [C1434](../claims/Yin_C_A1434_v1.md#decision-reviewed-normal-tor) identifies the first self-Tor with scalar extension from any normal subgroup having locally indicable quotient.
+Can one obtain lower bounds for the singular values in these comparisons, including when a relation approaches zero without vanishing?
+
 For [the sparse pencils](../claims/Yin_C_A1222_v1.md#statement), [C1416](../claims/Yin_C_A1416_v1.md#statement) excludes a bounded number of types on full coset restrictions and on the specified windows even with the stated errors.
 A construction allowing changes of basis beyond permutations and translations, or using only a part of an invariant space, remains possible.
 

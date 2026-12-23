@@ -57,7 +57,11 @@ A uniform bound on the integral of the tail would still require an estimate at t
 [C1239](../claims/Yin_C_A1239_v1.md#statement) gives a separate restriction at a loss of rank.
 A minimum positive value on the radical gives a nonzero bimodule map from the first Tor group, and an explicit factor set tests extension to a derivation.
 The example there has tracial leading coefficients but an idempotent radical and no such minimum.
-It leaves the group case open.
+The group case is subject to an additional restriction.
+For an actual division closure, [C1430](../claims/Yin_C_A1430_v1.md#decision-reviewed-bar-heights) and [C1431](../claims/Yin_C_A1431_v1.md#decision-reviewed-positive-tor) trace every positive self-Tor group to finitely generated subgroups with finite abelianization.
+For a locally indicable quotient each such Tor group is obtained from the corresponding Tor group of the kernel by faithfully flat scalar extension, with simultaneous conjugation on the bar complex, by [C1433](../claims/Yin_C_A1433_v1.md#decision-reviewed-diagonal-flatness) and [C1434](../claims/Yin_C_A1434_v1.md#decision-reviewed-normal-tor).
+In particular when the kernel has vanishing first self-Tor the radical equals its square, so the least positive value above is impossible.
+This does not decide whether the radical itself vanishes.
 For a Kazhdan limit and discrete ranks at the approximants every unitary lift satisfying the group relations preserves the leading coefficients.
 In this case a star section of the localization map onto the division closure precludes rank loss.
 

@@ -522,6 +522,12 @@ Recorded consumer navigation: [Yin_C_F0008's recorded uses](../ledger/Yin_L_F000
 Exact definition home and source convention: [NR01 Definition 0.1 and the higher-Tor boundary](../audits/literature/NR01/Yin_U001.md#higher-tor-boundary).
 This condition includes every positive Tor degree; the first self-Tor vanishing of a universal localization does not by itself establish it.
 
+The [vertex colors and heights of C1430](../claims/Yin_C_A1430_v1.md#bar-chains-with-vertex-labels) record cancellations of individual faces in the relative bar complex.
+For a cyclic quotient use [total degree and the height at each vertex](../claims/Yin_C_A1430_v1.md#a-cyclic-quotient).
+The [formal label set and tree of an expression](../claims/Yin_C_A1431_v1.md#trees-and-finite-sets-of-labels) determine the data for the [weight of a presentation](../claims/Yin_C_A1431_v1.md#a-least-cycle-and-its-vertices).
+In the [diagonal crossed product of C1433](../claims/Yin_C_A1433_v1.md#statement), the two coefficient factors are independent.
+The [total degree for this action](../claims/Yin_C_A1433_v1.md#vertex-labels-and-endpoint-degrees) sums only the two degrees in the first factor of the bar complex.
+
 ### Center-valued dimensions and finite-subgroup trace lattices
 
 Exact source homes: [center-valued trace and unnormalized matrix dimension](../audits/literature/KLS17/Yin_U001.md#center-valued-trace-and-dimension), [finite conjugacy center and maximal finite normal subgroup](../audits/literature/KLS17/Yin_U001.md#finite-conjugacy-center-and-finite-normal-subgroup), and [the trace lattice and center-valued Atiyah conjecture](../audits/literature/KLS17/Yin_U001.md#the-permitted-trace-lattice-and-the-conjecture).

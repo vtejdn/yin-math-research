@@ -1363,6 +1363,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1383](Yin_R_A1383_v1.md#finding) | Matrix tests in a right-orderable quotient | [v1](Yin_R_A1383_v1.md) |
 | [Yin_R_A1384](Yin_R_A1384_v1.md#finding) | Finite transfer to a normal subgroup by tests on kernel expressions | [v1](Yin_R_A1384_v1.md) |
 | [Yin_R_A1385](Yin_R_A1385_v1.md#finding) | Rank approximation by tests of corank one over the kernel | [v1](Yin_R_A1385_v1.md) |
+| [Yin_R_A1386](Yin_R_A1386_v1.md#finding) | Independent review of bar cycles with vertex heights | [v1](Yin_R_A1386_v1.md) |
+| [Yin_R_A1387](Yin_R_A1387_v1.md#finding) | Positive self-Tor by descent of colored bar cycles | [v1](Yin_R_A1387_v1.md) |
+| [Yin_R_A1388](Yin_R_A1388_v1.md#finding) | Double cosets, multiplication and positive Tor for two subgroup division rings | [v1](Yin_R_A1388_v1.md) |
+| [Yin_R_A1389](Yin_R_A1389_v1.md#finding) | Faithful flatness along the diagonal with arbitrary coefficients | [v1](Yin_R_A1389_v1.md) |
+| [Yin_R_A1390](Yin_R_A1390_v1.md#finding) | Recovering Tor from the normal subgroup | [v1](Yin_R_A1390_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
