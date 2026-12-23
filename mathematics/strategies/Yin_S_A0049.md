@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Primary active root for A0006 v2 torsion-free individual determinant class and fixed-size singular-tail bounds (consolidating active torsion-free fixed-size testing from paused Yin_S_A0025 and paired with Yin_S_A0003): combine bilateral-valuation measured-relative-entropy state extensions $H_{\mathbb C[G]}(\tau_G\mid\varphi)<\epsilon$ (C1201–C1202), integral-frame infima (C1203 and C1343), binomial-multiplier range corrections (C1323), and reversible single-column squared-correlation paths (C1319–C1322) to decide fixed-size torsion-free determinant losses after C1222 refuted `-C'k` on sparse pencils over $V_*$, alongside removing displacement and conjugacy-index bounds on free products and trees (C1289 and C1351). |
+| priority | First priority for the A0001 through A0006 assignment is the torsion-free case of A0006. Test whether a genuinely equivariant realization can transfer the logarithmic loss of C1222 to fixed size without the exact addresses of C1396. In parallel test lower bounds for injective integral matrices using C1201–C1203, C1319–C1323 and C1343, and the subgroup estimates of C1289 and C1351. |
 
 ## Feedback and lineage
 

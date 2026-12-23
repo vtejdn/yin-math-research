@@ -37,6 +37,11 @@ Within Codex, this default applies to autonomous Task advancement, not ordinary 
 A later explicit usage instruction may override it.
 Apply the [continuous execution and stop rules](../../framework/rules/workflow.md#continuous-execution-and-stop-boundaries).
 
+## Priorities for the A0001 through A0006 assignment
+
+For the main agent responsible for Yin's Tasks A0001 through A0006, give first priority to the torsion-free part of [A0006](../../mathematics/tasks/Yin_T_A0006_v2.md#contract), second to [A0004](../../mathematics/tasks/Yin_T_A0004_v2.md#contract) and third to [A0003](../../mathematics/tasks/Yin_T_A0003_v3.md#contract).
+This order applies within the current assignment and leaves the individual Task decisions and the separate stops below in force.
+
 ## Current Active Stops
 
 - Autonomous advancement on Task `Yin_T_F0012` is paused and stopped at Yin's request; resume only on Yin's explicit instruction under the applicable Task decision and the shared 100% weekly-quota threshold.

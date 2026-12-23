@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Active marked-limit root bridging A0004 ($\mathsf A_{\mathrm{fp}}$) and A0001 ($\mathsf A$) with Yin_S_A0049 (after Yin_S_A0025 paused): test valued-division-ring radical positivity and rate-group bounds at bounded-dispersion marked rank jumps (C1191, C1239–C1241, and C1277–C1278), multi-diagonal non-finitely-generated localization-radical obstructions (C1280, C1291, and C1301–C1312), and determinant-zero injective Gram collapse on $\mathcal S_{\mathrm{fa}}(G)$ word tuples (C448, C461, and C810–C821 v2), restricting C726 linear-pencil continuity bounds to fixed-path-list (C736) or single-matrix number-field specialization families after C1222 refuted general sparse-pencil bounds (C773). |
+| priority | Work with S49 on torsion-free A0006, concentrating on the smallest possible failures in C1311–C1312. For the second priority, A0004, test the fixed finitely presented group in C1396 and C1398. For the third, A0003, test the regularity of evaluation at a limit in C810 using the diagonal constraints of C1301–C1306. Retain the comparison with A0001 in C447. |
 
 <a id="current-allocation"></a>
 ## Breakthrough Target and Mechanism
