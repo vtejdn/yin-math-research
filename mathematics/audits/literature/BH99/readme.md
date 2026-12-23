@@ -34,3 +34,7 @@ The further conclusion stated there for finite local groups is outside this use.
 On 23 December 2026 UTC I checked [III.Γ.3.6(2) and III.Γ.3.10(1)](../../../literature/pdf/BH99.pdf#page=484) on printed pp. 461–462.
 In a word-hyperbolic group the integer powers of an infinite-order element form a quasi-geodesic, and a finitely generated subgroup is quasiconvex precisely when its inclusion is a quasi-isometric embedding.
 I accept these statements for the commensurator calculation in [C1410](../../../claims/Yin_C_A1410_v1.md#the-elementary-subgroups), without a review of the full hyperbolic geometry background.
+
+On 23 December 2026 UTC I checked the statement of [Theorem III.H.1.7](../../../literature/pdf/BH99.pdf#page=424), printed p. 401.
+In a hyperbolic geodesic space quasi-geodesic segments stay at bounded Hausdorff distance from geodesics between the same endpoints, uniformly in the hyperbolicity and quasi-geodesic constants.
+I accept this use for the unit-edge path metrics in C1411 without an audit of its proof.

@@ -1344,6 +1344,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1364](Yin_R_A1364_v1.md#finding) | Optimal trace denominators from one nonfree vertex in C1408 | [v1](Yin_R_A1364_v1.md) |
 | [Yin_R_A1365](Yin_R_A1365_v1.md#finding) | Linear dependence on the finite subgroup orders at auxiliary vertices and the even cell estimate in C1409 | [v1](Yin_R_A1365_v1.md) |
 | [Yin_R_A1366](Yin_R_A1366_v1.md#finding) | The common cyclic coefficient field in C1410 | [v1](Yin_R_A1366_v1.md) |
+| [Yin_R_A1367](Yin_R_A1367_v1.md#finding) | One-sided amalgamation on hyperbolic graphs and the rank consequences | [v1](Yin_R_A1367_v1.md) |
+| [Yin_R_A1368](Yin_R_A1368_v1.md#finding) | Simultaneous cyclic and malnormal quasiconvex coefficients | [v1](Yin_R_A1368_v1.md) |
+| [Yin_R_A1369](Yin_R_A1369_v1.md#finding) | Invariant division coefficients over a normal subgroup | [v1](Yin_R_A1369_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

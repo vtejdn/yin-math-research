@@ -742,3 +742,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [AW21 unaudited discovery overview](AW21/readme.md#unaudited-discovery-overview) | The topological period-index bound in each even dimension. |
 | [BRR26 unaudited discovery overview](BRR26/readme.md#unaudited-discovery-overview) | Stable tangent bundles, degree-one maps and hyperbolizing pieces from principal congruence lattices. |
 | [LR24 unaudited discovery overview](LR24/readme.md#unaudited-discovery-overview) | Virtual compact specialness for strict hyperbolization, including the lattice hypotheses. |
+| [Bow14 unaudited discovery overview](Bow14/readme.md#unaudited-discovery-overview) | Hyperbolicity and geodesic tracking from connected subgraphs with slim triangles. |
