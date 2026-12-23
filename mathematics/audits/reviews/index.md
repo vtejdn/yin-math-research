@@ -1408,6 +1408,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1428](Yin_R_A1428_v1.md#finding) | Passing logarithmic integrability through ordered quotients, C1471 v2 | [v1](Yin_R_A1428_v1.md) |
 | [Yin_R_A1429](Yin_R_A1429_v1.md#finding) | Labeled matrices and the universal localization of an ordered crossed product | [v1](Yin_R_A1429_v1.md) |
 | [Yin_R_A1430](Yin_R_A1430_v1.md#finding) | Finite kernel tests for the logarithmic loss near compact ordered quotients | [v1](Yin_R_A1430_v1.md) |
+| [Yin_R_A1431](Yin_R_A1431_v1.md#finding) | Finite coset sections and two Sylvester ranks | [v1](Yin_R_A1431_v1.md) |
+| [Yin_R_A1432](Yin_R_A1432_v1.md#finding) | Approximate kernel ranks and singular tails for locally indicable quotients | [v1](Yin_R_A1432_v1.md) |
+| [Yin_R_A1433](Yin_R_A1433_v1.md#finding) | A Szegő formula at the mass of the positive spectrum | [v1](Yin_R_A1433_v1.md) |
+| [Yin_R_A1434](Yin_R_A1434_v1.md#finding) | Sharp logarithmic bounds on a whole row section | [v1](Yin_R_A1434_v1.md) |
+| [Yin_R_A1435](Yin_R_A1435_v1.md#finding) | Every lower limit for one gapped integral matrix on a torsion-free group | [v1](Yin_R_A1435_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

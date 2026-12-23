@@ -192,6 +192,11 @@ There every rational zero transfers and the actual division and star-regular clo
 [C1471 v2](../claims/Yin_C_A1471_v2.md#decision-reviewed-projected-comparison) preserves any finite kernel rank denominator in the ordered case with amenable cut stabilizers.
 [C1472](../claims/Yin_C_A1472_v1.md#decision-reviewed-labeled-localization) generates the localization at the matrices nonsingular in the series division ring by tests of labeled polynomial matrices.
 [C1473](../claims/Yin_C_A1473_v1.md#decision-reviewed-nearby-kernel-tests) gives an arbitrarily fine one-sided approximation to the analytic rank on a neighborhood of a compact family of such marked quotients using only finitely many kernel rank tests.
+[C1474](../claims/Yin_C_A1474_v1.md#decision-reviewed-scaled-sections) gives a Sylvester rank by evaluating the regularized logarithm along increasing scales.
+It has the same two compression bounds as the ordinary rank.
+[C1475](../claims/Yin_C_A1475_v1.md#decision-reviewed-approximate-kernel-ranks) uses the two ranks to give finite tests for distance to a rank grid on every locally indicable extension.
+A prescribed accuracy in the extension requires only sufficiently accurate agreement with the grid on the used kernel matrices.
+Can exact agreement on a finite list force exact agreement for one chosen matrix in the extension without knowing the denominator on the whole kernel?
 Can the rank comparison be reversed for all subgroups of the universal covering group of the real projective group?
 Can one reduce the singular tests to relators beyond the Ore case by controlling the radical of the formal localization?
 [C1400](../claims/Yin_C_A1400_v1.md#a-scalar-quantile) gives the parallel scalar criterion, which also detects matrix discontinuity if a scalar defect exists on a finitely presented group.

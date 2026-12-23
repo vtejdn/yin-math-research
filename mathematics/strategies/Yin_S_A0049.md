@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | First priority for the A0001 through A0006 assignment is the torsion-free case of A0006. Test the effect of cancellation in C1418 and the logarithmic cost of predicting columns from their predecessors in C1414. For counterexamples seek a realization of C1222 surviving the coset obstruction of C1416 without the exact addresses of C1396. |
+| priority | First priority for the A0001 through A0006 assignment is the torsion-free case of A0006. Test the cost of predicting columns from their predecessors in C1414. For counterexamples determine whether the loss in C1478 can survive in the predicted rank instead of the excess rank, without the exact addresses of C1396. |
 
 ## Feedback and lineage
 
@@ -155,7 +155,16 @@ Its row projections also prove the equal-level comparison for arbitrary affiliat
 [C1473](../claims/Yin_C_A1473_v1.md#decision-reviewed-nearby-kernel-tests) gives a uniform estimate on extensions with the same marked ordered quotient, or a compact family of them, when the kernel ranks have a common denominator.
 In a neighborhood it controls all but an arbitrarily small part of the positive mass using that denominator only on finitely many kernel matrices.
 It controls all positive mass if the tested matrix itself has that denominator.
-Can the same finite restriction on ranks be obtained uniformly on all locally indicable quotients by using the nondecreasing characters of C1451?
+[C1474](../claims/Yin_C_A1474_v1.md#decision-reviewed-scaled-sections) gives two finite section inequalities for a regularized logarithm and a Sylvester rank at increasing logarithmic scales.
+[C1475](../claims/Yin_C_A1475_v1.md#decision-reviewed-approximate-kernel-ranks) now obtains the partial bound uniformly on all locally indicable quotients.
+Even approximate agreement of the tested kernel ranks with the prescribed grid suffices.
+Control of the omitted logarithmic integral still requires more information.
+
+[C1476](../claims/Yin_C_A1476_v1.md#decision-reviewed-positive-mass) recovers the full omitted-zero integral of a bounded positive operator by taking the top mass predicted by its rank in relative Følner sections.
+This works even if the normalized ranks of the sections do not converge to that rank.
+[C1477](../claims/Yin_C_A1477_v1.md#decision-reviewed-sharp-sections) bounds the error in the lower comparison by half the excess rank for singular values of a whole row section.
+For the opposite comparison the logarithmic integral on the full section gives a lower bound on the integral on the corresponding covered mass of the original matrix.
+If these masses approach the original rank, a uniform normalized lower bound on the sections transfers without a Følner hypothesis.
 
 For a Hughes-free division ring on a locally indicable group, [C1432](../claims/Yin_C_A1432_v1.md#decision-reviewed-double-cosets) resolves exact linear relations between two subgroup division rings by balancing over the intersection on each double coset.
 The [descent with arbitrary coefficients in C1433](../claims/Yin_C_A1433_v1.md#decision-reviewed-diagonal-flatness) also detects each vector separately under the diagonal action.
@@ -171,7 +180,12 @@ The uniform question is therefore equivalent for these families and their kernel
 Can one eliminate the common rank denominator on unused parts of the kernel?
 
 For [the sparse pencils](../claims/Yin_C_A1222_v1.md#statement), [C1416](../claims/Yin_C_A1416_v1.md#statement) excludes a bounded number of types on full coset restrictions and on the specified windows even with the stated errors.
-A construction allowing changes of basis beyond permutations and translations, or using only a part of an invariant space, remains possible.
+[C1478](../claims/Yin_C_A1478_v1.md#decision-reviewed-prescribed-section-limits) realizes those losses by routing the sparse matrices in a fixed solvable torsion-free quotient and using a boundary of two adjacent levels.
+A single gapped integral column on a finitely presented torsion-free group has every normalized logarithmic limit up to its global value along increasing exhaustive Følner sequences over an infinite subgroup.
+The whole loss beyond that global value occurs on the smallest excess mass of C1477.
+Thus no control of the uncut logarithm follows even from a gap and a fixed template.
+Can a comparable loss be forced on the predicted mass, for instance by an invariant choice of rows and columns?
+Which hypotheses on the kernel guarantee that the excess mass has negligible negative logarithm?
 
 1. **The loss in fixed size.**
    [C1108](../claims/Yin_C_A1108_v1.md#decision-reviewed-divergence) obtains the power saving by using different prime sets at different pivots, with a common triangular computation of the integral divisions.
