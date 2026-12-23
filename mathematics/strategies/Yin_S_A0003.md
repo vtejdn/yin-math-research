@@ -217,7 +217,9 @@ Can the single diagonal be recovered by rational operations using its equations 
 Failure of A0004 would give constant nullities dense in the nonnegative reals across such sequences on one finitely presented torsion-free group.
 [C1489](../claims/Yin_C_A1489_v1.md#decision-reviewed-inverse-realization) realizes every rational array whose column triples sum to the corresponding coordinate vectors.
 Thus no additional restriction on this array follows from requiring a simple cubic base of large girth.
-Can one rule out a fractional kernel for just one triple or can a general failure be transferred to it?
+For one column [C1495](../claims/Yin_C_A1495_v1.md#decision-reviewed-metabelian-quotient) excludes a kernel whenever the three surviving labels after right translation generate a torsion-free group with infinite metabelianization.
+The two-label case follows from the [binomial computation](../claims/Yin_C_A1491_v2.md#extreme-products).
+Can one exclude a fractional kernel for the triples with finite metabelianization, or transfer a general failure to one such triple?
 
 Can the rank comparison be reversed for all subgroups of the universal covering group of the real projective group?
 Can one reduce the singular tests to relators beyond the Ore case by controlling the radical of the formal localization?

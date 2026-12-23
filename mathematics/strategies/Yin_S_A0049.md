@@ -209,7 +209,15 @@ Fixing the labels as well tests the individual assertion for finitely presented 
 [C1489](../claims/Yin_C_A1489_v1.md#decision-reviewed-inverse-realization) shows that the triple sum identities are the only restrictions on these rational entries.
 [C1490](../claims/Yin_C_A1490_v1.md#decision-reviewed-height-and-size) identifies linear loss at boundedly many variable edges with the logarithmic height estimate at fixed support.
 The first new obstruction already involves a rational linear combination of three group elements.
-Test the contribution of the two order comparisons at each translate of such a triple using C1414.
+[C1491 v2](../claims/Yin_C_A1491_v2.md#decision-reviewed-extreme-products) handles the case of two coincident residues when the kernel acts nontrivially by increasing bijections.
+It factors the whole extreme product coefficient, with [the constant coset included](../claims/Yin_C_A1491_v2.md#why-the-identity-coset-enters-the-comparison).
+[C1492](../claims/Yin_C_A1492_v1.md#decision-reviewed-odd-abelian-covers) realizes three sets of scores by a character on a finite abelian cover.
+[C1493](../claims/Yin_C_A1493_v1.md#decision-reviewed-optimal-permutations) retains exactly the union of optimal permutations and [C1494](../claims/Yin_C_A1494_v1.md#decision-reviewed-generating-difference) deals with the even orders having a generating difference up to one marking.
+[C1495](../claims/Yin_C_A1495_v1.md#decision-reviewed-metabelian-quotient) resolves the cancellation there by a weighted common power identity.
+Thus a trinomial whose normalized labels generate a torsion-free group with infinite metabelianization is injective with nonnegative logarithm for Gaussian integer coefficients.
+In the one-column case of C1488 this controls the logarithm directly after clearing denominators by the ordinary determinant.
+Can one obtain a comparable selection from a nonabelian finite cover with a real character on its kernel?
+For a direct order argument, the required invariant extension cannot be assumed even for a deterministic partial order on a free group, as illustrated in [Alp26](../audits/literature/Alp26/readme.md#unaudited-discovery-overview) building on [GLM24](../audits/literature/GLM24/readme.md#unaudited-discovery-overview).
 
 1. **The loss in fixed size.**
    [C1108](../claims/Yin_C_A1108_v1.md#decision-reviewed-divergence) obtains the power saving by using different prime sets at different pivots, with a common triangular computation of the integral divisions.

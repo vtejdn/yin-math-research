@@ -1426,6 +1426,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1446](Yin_R_A1446_v1.md#finding) | Prescribing inverse entries at distinguished cubic vertices | [v1](Yin_R_A1446_v1.md) |
 | [Yin_R_A1447](Yin_R_A1447_v1.md#finding) | Coefficient height and linear loss on cubic covers | [v1](Yin_R_A1447_v1.md) |
 | [Yin_R_A1448](Yin_R_A1448_v1.md#finding) | Realizing prescribed entries of an inverse cubic biadjacency | [v1](Yin_R_A1448_v1.md) |
+| [Yin_R_A1449](Yin_R_A1449_v1.md#finding) | The constant coset in the product and cyclic trinomial bounds | [v1](Yin_R_A1449_v1.md) |
+| [Yin_R_A1450](Yin_R_A1450_v1.md#finding) | An odd abelian cover and the cyclic gap criterion for trinomials | [v1](Yin_R_A1450_v1.md) |
+| [Yin_R_A1451](Yin_R_A1451_v1.md#finding) | Extreme cosets for a product of binomials and the cyclic trinomial bound | [v1](Yin_R_A1451_v1.md) |
+| [Yin_R_A1452](Yin_R_A1452_v1.md#finding) | Optimal matchings for three distinct cyclic residues | [v1](Yin_R_A1452_v1.md) |
+| [Yin_R_A1453](Yin_R_A1453_v1.md#finding) | Optimal matchings for three shifts with a generating difference | [v1](Yin_R_A1453_v1.md) |
+| [Yin_R_A1454](Yin_R_A1454_v1.md#finding) | Trinomials with infinite metabelianization and the order-six cancellation | [v1](Yin_R_A1454_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

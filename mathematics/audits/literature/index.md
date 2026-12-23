@@ -756,3 +756,6 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Gur08 unaudited discovery overview](Gur08/readme.md#unaudited-discovery-overview) | Capacity of stable homogeneous polynomials and the Schrijver bound for perfect matchings. |
 | [AGV16 unaudited discovery overview](AGV16/readme.md#unaudited-discovery-overview) | Short cycles, Benjamini–Schramm convergence and the Kesten–McKay law. |
 | [Kar91 unaudited discovery overview](Kar91/readme.md#unaudited-discovery-overview) | Randomized algorithms and the Godsil–Gutman second moment for permanents. |
+| [GLM24 unaudited discovery overview](GLM24/readme.md#unaudited-discovery-overview) | Obstruction to extending a partial order on the integral special linear group and invariant random orders. |
+| [Alp26 unaudited discovery overview](Alp26/readme.md#unaudited-discovery-overview) | Amenability and invariant extensions, including an obstruction on a free group. |
+| [DS26 unaudited discovery overview](DS26/readme.md#unaudited-discovery-overview) | Exactly the pairs in optimal matchings as tight pairs of a relative interior dual optimum. |
