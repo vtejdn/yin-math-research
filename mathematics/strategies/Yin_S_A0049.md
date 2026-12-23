@@ -148,7 +148,14 @@ This includes the real projective group acting on the projective line, with the 
 [C1469](../claims/Yin_C_A1469_v1.md#decision-reviewed-twisted-cut-comparison) gives the analytic comparison and explicit logarithmic bounds over a division ring on a normal subgroup.
 Only the quotient is ordered, and recurrence of every finite set of comparisons at both ends suffices in place of cofinal order-preserving translations.
 On the class of C1466 this gives individual determinant class for the group if the kernel has integral ranks and determinant class.
-Can one obtain a uniform estimate on extensions with the same marked quotient and a common rank denominator on the kernel?
+[C1470](../claims/Yin_C_A1470_v1.md#decision-reviewed-affiliated-recognition) handles rank comparison in the minimal corners using only the indicated abstract division rings on the class.
+[C1471 v2](../claims/Yin_C_A1471_v2.md#decision-reviewed-projected-comparison) passes determinant class from the kernel to the group with a finite denominator on the kernel and both order conditions on the quotient.
+Its row projections also prove the equal-level comparison for arbitrary affiliated coefficients, even when the regularized integrals are infinite.
+[C1472](../claims/Yin_C_A1472_v1.md#decision-reviewed-labeled-localization) gives finite proofs of invertibility from the same labeled matrices that control the logarithm.
+[C1473](../claims/Yin_C_A1473_v1.md#decision-reviewed-nearby-kernel-tests) gives a uniform estimate on extensions with the same marked ordered quotient, or a compact family of them, when the kernel ranks have a common denominator.
+In a neighborhood it controls all but an arbitrarily small part of the positive mass using that denominator only on finitely many kernel matrices.
+It controls all positive mass if the tested matrix itself has that denominator.
+Can the same finite restriction on ranks be obtained uniformly on all locally indicable quotients by using the nondecreasing characters of C1451?
 
 For a Hughes-free division ring on a locally indicable group, [C1432](../claims/Yin_C_A1432_v1.md#decision-reviewed-double-cosets) resolves exact linear relations between two subgroup division rings by balancing over the intersection on each double coset.
 The [descent with arbitrary coefficients in C1433](../claims/Yin_C_A1433_v1.md#decision-reviewed-diagonal-flatness) also detects each vector separately under the diagonal action.
