@@ -212,6 +212,13 @@ For A0003 it suffices to test a single diagonal with these restrictions.
 The denominator in the quotient can have unbounded inverse, so control of the seven individual norms cannot by itself justify division.
 Can the single diagonal be recovered by rational operations using its equations on the finite graph before taking the zero spectral projection?
 
+[C1487](../claims/Yin_C_A1487_v1.md#decision-reviewed-ordinary-columns) computes the exact nullity after eliminating any number of ordinary columns.
+[C1488](../claims/Yin_C_A1488_v1.md#decision-reviewed-fixed-inverse) keeps all the relevant entries of the ordinary inverse fixed while the girth tends to infinity and the ordinary normalized logarithm tends to the cubic tree value.
+Failure of A0004 would give constant nullities dense in the nonnegative reals across such sequences on one finitely presented torsion-free group.
+[C1489](../claims/Yin_C_A1489_v1.md#decision-reviewed-inverse-realization) realizes every rational array whose column triples sum to the corresponding coordinate vectors.
+Thus no additional restriction on this array follows from requiring a simple cubic base of large girth.
+Can one rule out a fractional kernel for just one triple or can a general failure be transferred to it?
+
 Can the rank comparison be reversed for all subgroups of the universal covering group of the real projective group?
 Can one reduce the singular tests to relators beyond the Ore case by controlling the radical of the formal localization?
 [C1400](../claims/Yin_C_A1400_v1.md#a-scalar-quantile) gives the parallel scalar criterion, which also detects matrix discontinuity if a scalar defect exists on a finitely presented group.

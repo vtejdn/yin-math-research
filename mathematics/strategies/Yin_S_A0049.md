@@ -202,7 +202,14 @@ Can a uniform lower bound be obtained from the two fixed endpoint maps after rem
 [C1485](../claims/Yin_C_A1485_v1.md#decision-reviewed-cubic-limits) realizes every limit up to the tree value, including negative infinity, on the same sequence of bases with one finitely presented torsion-free deck group.
 The nonidentity labels can be confined to a fixed set of at most \(N^{1-\delta}\) positions for some \(\delta>0\), where \(N\) counts vertices on one side.
 The exact short return probabilities and the vanishing proportion of labeled edges therefore give no lower bound for the normalized logarithm.
-Determine what remains when the number of such edges stays bounded, using the coefficient height estimate of C1271 after eliminating the scalar part.
+[C1487](../claims/Yin_C_A1487_v1.md#decision-reviewed-ordinary-columns) eliminates the ordinary columns and controls the residual coefficients by the denominator of a projection restricted to the affected rows.
+In particular the loss is at most linear in graph size for a bounded number of exceptional columns on groups with a locally indicable subgroup of bounded index.
+[C1488](../claims/Yin_C_A1488_v1.md#decision-reviewed-fixed-inverse) identifies the uniform assertion for torsion-free groups with convergence to the tree value for ordinary bases approaching that value, keeping the inverse entries at the chosen edges fixed while the labels vary.
+Fixing the labels as well tests the individual assertion for finitely presented torsion-free groups.
+[C1489](../claims/Yin_C_A1489_v1.md#decision-reviewed-inverse-realization) shows that the triple sum identities are the only restrictions on these rational entries.
+[C1490](../claims/Yin_C_A1490_v1.md#decision-reviewed-height-and-size) identifies linear loss at boundedly many variable edges with the logarithmic height estimate at fixed support.
+The first new obstruction already involves a rational linear combination of three group elements.
+Test the contribution of the two order comparisons at each translate of such a triple using C1414.
 
 1. **The loss in fixed size.**
    [C1108](../claims/Yin_C_A1108_v1.md#decision-reviewed-divergence) obtains the power saving by using different prime sets at different pivots, with a common triangular computation of the integral divisions.
