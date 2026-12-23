@@ -725,3 +725,6 @@ Mathematical content, source inspections, finite computation limits and review r
 | [HW08 unaudited discovery overview](HW08/readme.md#unaudited-discovery-overview) | Thin VH-complexes, virtual specialness and the Rips construction in the author edition. |
 | [HL22 unaudited discovery overview](HL22/readme.md#unaudited-discovery-overview) | Crossed products, universal localization and Hughes-free division rings in arXiv v2. |
 | [Ope26ac unaudited discovery overview](Ope26ac/readme.md#unaudited-discovery-overview) | One-sided inverses from simultaneous steps in characteristic two, the October construction on a torsion-free group. |
+| [TW26 unaudited discovery overview](TW26/readme.md#unaudited-discovery-overview) | Identity commutator and the Weyl division ring via dyadic matrix models, arXiv v3. |
+| [Nay20 unaudited discovery overview](Nay20/readme.md#unaudited-discovery-overview) | Positive logarithms and scalar shifts for the Heisenberg relation in a finite factor. |
+| [GZ98 unaudited discovery overview](GZ98/readme.md#unaudited-discovery-overview) | Exponential deformation by commuting primitive actions, arXiv v1, Theorem 2.1. |

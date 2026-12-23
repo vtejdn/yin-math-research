@@ -1262,6 +1262,15 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1282](Yin_R_A1282_v1.md#finding) | Common division ring with prescribed complementary growth and five unitaries in C1329 | [v1](Yin_R_A1282_v1.md) |
 | [Yin_R_A1283](Yin_R_A1283_v1.md#finding) | Faithful complex free group algebras with integral ranks and two divergent determinants in C1330 | [v1](Yin_R_A1283_v1.md) |
 | [Yin_R_A1284](Yin_R_A1284_v1.md#finding) | Prescribed regular restrictions of nonregular traces and the commutator lift in C1331 | [v1](Yin_R_A1284_v1.md) |
+| [Yin_R_A1285](Yin_R_A1285_v1.md#finding) | Lower bounds on truncated losses for positive maps in C1332 | [v1](Yin_R_A1285_v1.md) |
+| [Yin_R_A1286](Yin_R_A1286_v1.md#finding) | Products over intermediate subgroups and losses on double cosets in C1333 | [v1](Yin_R_A1286_v1.md) |
+| [Yin_R_A1287](Yin_R_A1287_v1.md#finding) | Root of unity obstruction for exchanges on balanced pairs in C1334 | [v1](Yin_R_A1287_v1.md) |
+| [Yin_R_A1288](Yin_R_A1288_v1.md#finding) | A quantitative obstruction for the Heisenberg relation over division rings and tracial algebras in C1335 | [v1](Yin_R_A1288_v1.md) |
+| [Yin_R_A1289](Yin_R_A1289_v1.md#finding) | Logarithmic tails of the entire Weyl division ring in the dyadic representation in C1336 | [v1](Yin_R_A1289_v1.md) |
+| [Yin_R_A1290](Yin_R_A1290_v1.md#finding) | Adjoining adjoints by free similarity and controlling the resulting singular tails in C1337 | [v1](Yin_R_A1290_v1.md) |
+| [Yin_R_A1291](Yin_R_A1291_v1.md#finding) | Attainment of a scalar defect after reduction and a lifted rank formula in C1338 | [v1](Yin_R_A1291_v1.md) |
+| [Yin_R_A1292](Yin_R_A1292_v1.md#finding) | Formal valuation and comparison of the two product conditions for a Weyl pair in C1339 | [v1](Yin_R_A1292_v1.md) |
+| [Yin_R_A1293](Yin_R_A1293_v1.md#finding) | Separation of the two product conditions in the same represented free group algebra in C1340 | [v1](Yin_R_A1293_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

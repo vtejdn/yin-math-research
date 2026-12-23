@@ -74,6 +74,14 @@ The variational tests below remain available when the determinant inequality fai
    [C1330](../claims/Yin_C_A1330_v1.md#decision-reviewed-faithful-algebras) and [C1331](../claims/Yin_C_A1331_v1.md#decision-reviewed-prescribed-subgroups) show why integral matrix ranks, faithfulness on the complex group algebra and exact trace tests on finitely many prescribed infinite-index subgroups do not rule this out.
    Determine which consequences of the regular trace prevent scalar commutators for fractions and more general products, or construct an actual group with the required relation.
    For products with separate identifications of the marginal laws use also [the sharp overlap condition](../claims/Yin_C_A1327_v1.md#decision-reviewed-log-cutoffs).
+   With the common subgroup in [C1333](../claims/Yin_C_A1333_v1.md#decision-reviewed-intermediate-groups), the stronger [positive map estimate](../claims/Yin_C_A1332_v1.md#decision-reviewed-positive-maps) applies even after selecting injective double coset parts.
+   [C1334](../claims/Yin_C_A1334_v1.md#decision-reviewed-balanced-products) rules out a nonunit modulus for all finite supports under the indicated support and injection conditions.
+   For an additive commutator equal to the identity, [C1335](../claims/Yin_C_A1335_v1.md#decision-reviewed-heisenberg-cost) forces an infinite product supremum with at least logarithmic growth of the total loss in logarithmic depth.
+   [C1336](../claims/Yin_C_A1336_v1.md#decision-reviewed-weyl-division-ring) attains this order for the two operators together.
+   Even excluding the product at one in a tracial division ring does not suffice in [C1340](../claims/Yin_C_A1340_v1.md#decision-reviewed-separated-products).
+   Its valuation detects a nonzero element of negative value.
+   Test whether every such loss in an abstract embedding admitting the scalar exclusion can be detected by a valuation or a smaller rank while keeping a faithful group action on reduction.
+   In particular distinguish the effect of the two conjugacy classes on a residue trace from their effect on the original ranks.
 2. **Dimension costs in free products.**
    A universal linear bound without any assumption at the vertices is impossible, since each factor embeds with its regular spectral measures preserved.
    [C1274](../claims/Yin_C_A1274_v1.md#decision-reviewed-free-cuts) separates the exact logarithmic costs of projected rows on the factors from a continuous remainder under stabilization of ranks on a finite flag.

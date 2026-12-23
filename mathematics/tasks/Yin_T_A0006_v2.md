@@ -429,6 +429,36 @@ These examples have nonregular trace on the full group.
 They separate local trace and global integrality tests from the trace requirement in both open questions.
 See [R1280](../audits/reviews/Yin_R_A1280_v1.md#finding), [R1281](../audits/reviews/Yin_R_A1281_v1.md#finding), [R1282](../audits/reviews/Yin_R_A1282_v1.md#finding), [R1283](../audits/reviews/Yin_R_A1283_v1.md#finding) and [R1284](../audits/reviews/Yin_R_A1284_v1.md#finding).
 
+## Multiplicative and additive commutators
+
+For a discrepancy \(A_0 B_1=\lambda B_0 A_1\) between two embedded copies of each factor, [C1333](../claims/Yin_C_A1333_v1.md#decision-reviewed-intermediate-groups) uses the two intermediate intersections and the four copies of the same subgroup.
+At \(|\lambda|\ne1\) the [positive map bound of C1332](../claims/Yin_C_A1332_v1.md#decision-reviewed-positive-maps) forces the product of truncated negative logarithmic losses to be at least linear in depth for every pair of injective parts on the respective double cosets.
+This applies to injective bounded factors and also under the specified bounds on subgroup columns for square-integrable factors.
+For finite supports [C1334](../claims/Yin_C_A1334_v1.md#decision-reviewed-balanced-products) rules out any scalar other than a root of unity, even over \(\mathbb C\), assuming only the two finite column injections and the support conditions.
+The proof exchanges adjacent pairs of labels on a rectangle without requiring a simultaneous embedding of all the copies.
+See [R1285](../audits/reviews/Yin_R_A1285_v1.md#finding), [R1286](../audits/reviews/Yin_R_A1286_v1.md#finding) and [R1287](../audits/reviews/Yin_R_A1287_v1.md#finding).
+
+For the additive relation \(AB-BA=I\) in any finite tracial algebra of affiliated operators, [C1335](../claims/Yin_C_A1335_v1.md#decision-reviewed-heisenberg-cost) gives
+\[
+        \tau\min(R,\log^+|A|)+\tau\min(R,\log^+|B|)
+                \ge\tfrac14\log(R/\log R)-C
+\]
+for a tracial state and \(R\ge3\).
+In the actual rational regular closure this would give a single integral matrix with divergent negative logarithm.
+In an abstract division ring with the specified involution the same shift calculation gives an infinite product supremum directly.
+[C1336](../claims/Yin_C_A1336_v1.md#decision-reviewed-weyl-division-ring) attains the logarithmic order on the dyadic pair of [Thom and Wang](../audits/literature/TW26/readme.md#unaudited-discovery-overview) and bounds both logarithmic tails by \(O(1/R)\) on each nonzero element of their Weyl division ring.
+See [R1288](../audits/reviews/Yin_R_A1288_v1.md#finding) and [R1289](../audits/reviews/Yin_R_A1289_v1.md#finding).
+
+There is a strict distinction between the two product tests in general tracial division rings.
+[C1337](../claims/Yin_C_A1337_v1.md#decision-reviewed-free-adjoints) adjoins adjoints by one bounded similarity and controls both tails on the resulting division ring.
+[C1338](../claims/Yin_C_A1338_v1.md#decision-reviewed-residue-lift) lifts the formula for ranks of stacked matrices over division rings from a common residue setting, with completeness needed only in the scalar field.
+[C1339](../claims/Yin_C_A1339_v1.md#decision-reviewed-weyl-valuation) uses this to embed the Weyl pair with its adjoints into a formal deformation with a valuation.
+[C1340](../claims/Yin_C_A1340_v1.md#decision-reviewed-separated-products) gives a faithful complex free group algebra with integral ranks in which the division closure excludes every positive exponent at the identity, yet a single other element has unbounded product ratios.
+Each matrix has finite absolute logarithmic moments below order one off the kernel, and one injective integral matrix has loss of order \(\log R\) up to depth \(R\).
+The trace is nonregular.
+The separation under the full two-conjugacy-class hypotheses and both original torsion-free questions remain open.
+See [R1290](../audits/reviews/Yin_R_A1290_v1.md#finding), [R1291](../audits/reviews/Yin_R_A1291_v1.md#finding), [R1292](../audits/reviews/Yin_R_A1292_v1.md#finding) and [R1293](../audits/reviews/Yin_R_A1293_v1.md#finding).
+
 ## Current decision
 
 [Selected decision](#decision-reopened-lower-bounds)
