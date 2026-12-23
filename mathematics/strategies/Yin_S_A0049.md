@@ -114,6 +114,8 @@ For a trivial stabilizer and integer entries, [C1449](../claims/Yin_C_A1449_v1.m
 For a loss in its last scalar determinant some prime must occur at least to the third power in a multiplier denominator, and the points using that prime must escape every single coset of an amenable subgroup.
 By [C1453](../claims/Yin_C_A1453_v1.md#decision-reviewed-valuation-lift), a Hughes-free division ring over the residue group algebra of a locally indicable group lifts through every discrete valuation with that residue field.
 [C1454](../claims/Yin_C_A1454_v1.md#decision-reviewed-subgroup-lengths) excludes all powers of a prime when the affected points lie on one subgroup coset, the order is Conradian on every conjugate and the subgroup has that division ring over the prime field.
+At fixed matrix size and number of group terms [C1455](../claims/Yin_C_A1455_v1.md#decision-reviewed-uniform-valuations) gives a single integer of polynomial size in the coefficient norm controlling the entire torsion length at all such primes on a locally indicable group.
+[C1456](../claims/Yin_C_A1456_v1.md#decision-reviewed-hughes-tests) gives finite tests for subgroup identities and leading expressions, including when both the group and the field vary.
 Can the loss at higher prime powers occur without these subgroup hypotheses?
 
 [C1450](../claims/Yin_C_A1450_v1.md#decision-reviewed-coset-recovery) handles infinite cancellation when the shared terms lie on finitely many right cosets of one subgroup on which the order is two-sided.
@@ -121,6 +123,9 @@ Different subgroups suffice when their contributions after multiplying back the 
 [C1451](../claims/Yin_C_A1451_v1.md#decision-reviewed-conradian-cuts) obtains rational interval restrictions and finite expressions for prescribed leading labels in a Conradian order.
 [C1452](../claims/Yin_C_A1452_v1.md#decision-reviewed-conradian-subgroups) thus permits Conradian restrictions on the subgroups used in C1450.
 With the order hypothesis on all their conjugates, finitely many decompositions also exclude every gap in the image of the leading map.
+[C1457](../claims/Yin_C_A1457_v1.md#decision-reviewed-mixed-borders) gives a computable lower bound logarithmic in the coefficient norm for bordered matrices combining arbitrary scalar denominators and blocks from such subgroups.
+The support differences of each pair of denominators must generate groups whose intersection lies in the prescribed family, with distinct members intersecting trivially.
+One can ask whether a rational series supported on a union of cosets admits a sum of rational expressions on those cosets even when their subgroups have large intersections.
 The remaining question over arbitrary right orders includes shared supports with no such covering.
 
 For a Hughes-free division ring on a locally indicable group, [C1432](../claims/Yin_C_A1432_v1.md#decision-reviewed-double-cosets) resolves exact linear relations between two subgroup division rings by balancing over the intersection on each double coset.

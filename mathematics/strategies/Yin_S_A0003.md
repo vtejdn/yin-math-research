@@ -170,6 +170,10 @@ Thus a fixed bound on the number of common positions gives a fixed size of the n
 [C1451](../claims/Yin_C_A1451_v1.md#decision-reviewed-conradian-cuts) and [C1452](../claims/Yin_C_A1452_v1.md#decision-reviewed-conradian-subgroups) extend this support test to Conradian restrictions and give the zero or bijective alternative on series under the indicated conjugate conditions.
 [C1453](../claims/Yin_C_A1453_v1.md#decision-reviewed-valuation-lift) uses first self-Tor vanishing to lift a Hughes-free division ring from a residue field, with rank in that field bounded by the lifted rank.
 For ordered entries [C1454](../claims/Yin_C_A1454_v1.md#decision-reviewed-subgroup-lengths) controls all lengths of subgroup relations at finite precision by a single scalar matrix.
+[C1455](../claims/Yin_C_A1455_v1.md#decision-reviewed-uniform-valuations) bounds the total modular rank loss with all higher exponents and the denominators of the inverse on its support, at primes with the indicated residue division rings.
+[C1456](../claims/Yin_C_A1456_v1.md#decision-reviewed-hughes-tests) makes the existence assumption closed under marked limits for locally indicable groups and fields varying together.
+On this class rank and rational identity tests use just finitely many group relations and scalar polynomial tests.
+[C1457](../claims/Yin_C_A1457_v1.md#decision-reviewed-mixed-borders) obtains this finite rank determination for mixed borders on right-ordered groups under the stated overlap condition, with the Moore–Penrose inverse and projections in the actual division closure.
 Can one reduce the singular tests to relators beyond the Ore case by controlling the radical of the formal localization?
 [C1400](../claims/Yin_C_A1400_v1.md#a-scalar-quantile) gives the parallel scalar criterion, which also detects matrix discontinuity if a scalar defect exists on a finitely presented group.
 The missing direction is to detect a matrix failure when every nonzero scalar on every finitely presented torsion-free group is injective.

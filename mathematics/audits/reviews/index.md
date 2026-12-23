@@ -1388,6 +1388,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1408](Yin_R_A1408_v1.md#finding) | Conradian subgroup actions and finite leading decompositions | [v1](Yin_R_A1408_v1.md) |
 | [Yin_R_A1409](Yin_R_A1409_v1.md#finding) | Lifting Hughes-free division rings through discrete valuations | [v1](Yin_R_A1409_v1.md) |
 | [Yin_R_A1410](Yin_R_A1410_v1.md#finding) | Subgroup coefficient lengths and primes in two-row cancellation | [v1](Yin_R_A1410_v1.md) |
+| [Yin_R_A1411](Yin_R_A1411_v1.md#finding) | Uniform valuation bounds and modular torsion lengths | [v1](Yin_R_A1411_v1.md) |
+| [Yin_R_A1412](Yin_R_A1412_v1.md#finding) | Finite tests for Hughes-free division rings in varying characteristic | [v1](Yin_R_A1412_v1.md) |
+| [Yin_R_A1413](Yin_R_A1413_v1.md#finding) | Logarithmic bounds for mixed scalar sums and bordered matrices | [v1](Yin_R_A1413_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
