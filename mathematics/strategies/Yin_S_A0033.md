@@ -15,8 +15,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Narrowed strictly (after C1085 and C1088 excluded bounded-ideal-orbit disconnected compact models) to a single discriminating probe of unbounded-dimension non-exact Hilbert-Schmidt perturbations violating spectral spread on the C653 affine incidence colimit and C759 single-triangle translation-matching criterion (D98 and D149), delegating all free-kernel omitted-word and Property-(T) central-extension tests to root Yin_S_A0048; pause immediately if non-projective errors collapse to exact projective blocks. |
+| disposition | paused |
+| priority | Paused as an independent root route (with no subroutes) at its scheduled decision gate after C643–C645, C759, C1085, and C1088 excluded hypercentral-sofic, solvable or bounded-block, exact-projective, and bounded-ideal-orbit disconnected compact models on JZ26, C648, and C653 incidence colimits and single-triangle translation matchings; surviving unbounded-dimension non-projective Hilbert-Schmidt unitary perturbation tests violating C1088(4) spectral spread are consolidated in active root Yin_S_A0048, and this route reopens only for an incidence-specific unitary construction not reducible to the single central omitted-triangle test of Yin_S_A0048. |
 
 ## Breakthrough Target and Mechanism
 
@@ -45,7 +45,8 @@ The same replacement works at arbitrary rank when each required correction has a
    In particular distinguish the finite monomial problem on triangles from a sequence violating the spectral spread hypothesis in [C1088 (4)](../claims/Yin_C_A1088_v1.md#a-spectral-test-in-arbitrary-rank).
    In the latter case test if the corrections can be decomposed into several smaller ones at successively smaller scales without accumulating a macroscopic error.
 3. **Decision gates.**
-   Any nontrivial hyperlinear image of `C648`/`C653` or single translation-matching defect in `C759` settles `A0007 v4` (`hyperlinear => D(G)`) negatively; if this single non-exact Hilbert--Schmidt probe forces line/matching collapse (`D98`), pause this finite-line route immediately and concentrate all remaining counterexample and unitary-collapse work in [Yin_S_A0022](Yin_S_A0022.md#route) and root [Yin_S_A0048](Yin_S_A0048.md#route).
+   Keep this finite-line incidence route paused with no subroutes after `C1085` and `C1088` closed bounded-degree and bounded-ideal-orbit compact models, consolidating the remaining unbounded-dimension non-projective Hilbert--Schmidt unitary perturbation probe (`C760` and violations of `C1088(4)` spectral spread) into active root [Yin_S_A0048](Yin_S_A0048.md#route) alongside archimedean central-extension height tests in [Yin_S_A0041](Yin_S_A0041.md#route).
+   Reopen only if an incidence-colimit or translation-matching construction yields a non-projective unitary approximation on `C653` or `C759` that has no analogue on the single central omitted-triangle extension of `Yin_S_A0048`.
 
 ## Evidence Pointers
 

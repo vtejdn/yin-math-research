@@ -15,8 +15,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Having excluded linear zero products in all dimensions (C1120), quadratic pairs and degree-$\le 5$ linear-form annihilators in dimension five (C1124 and C1130), and all annihilators in five-dimensional orthogonal actions (C1159), test simultaneous multi-form divisibility of high-order graded cokernel torsion in degree $\ge 6$ on dense five-dimensional $\mathrm{SU}(5)$ actions (C1161) alongside localized nonsplit abelian-tower integrality beyond the first-Tor idempotent-ideal hypothesis of C432. |
+| disposition | paused |
+| priority | Paused as an independent root route (with no subroutes) after C428, C1116, C1120, and C1159 established degree-cutoff unipotent-extension integrality in dimension at most four, linear zero-product exclusion in all dimensions, and all-degree annihilator exclusion on five-dimensional orthogonal actions, while degree-$\ge 545$ graded-cokernel torsion casework on dense five-dimensional $\mathrm{SU}(5)$ actions (C1161) entered diminishing returns for global A0001–A0003; reopen only for a uniform arbitrary-dimension mechanism bypassing C430 or a nonsplit abelian-tower reduction removing the first-Tor idempotent-ideal hypothesis of C432. |
 
 <a id="current-allocation"></a>
 ## Breakthrough Target and Mechanism
@@ -84,7 +84,8 @@ It also recovers the optimal projections at every weight in the original algebra
 Test whether the optimal cuts in C1120 force higher symmetric powers to have the ranks of ordinary multiplication by a nonzero polynomial.
 The estimate on negative-degree maps in C1118 gives a second test on how much of a kernel can be omitted by generators of bounded degree.
 In parallel, test whether higher quotient-relation terms in nonsplit abelian towers can be controlled when the first $\operatorname{Tor}$ quotient in [C432](../claims/Yin_C_A0432_v1.md#decision-reviewed-abelian-towers) is nonzero.
-Continue if five-variable twisted actions over group division rings enforce degree bounds excluding `C430`'s gap pattern or relax `C432`'s Tor condition; pause or narrow the dimension-five branch if an actual group division-ring action realizes the `C430` gap pattern.
+Keep this route paused with no subroutes while active amenable and division-closure work concentrates in [Yin_S_A0010](Yin_S_A0010.md#route) and [Yin_S_A0013](Yin_S_A0013.md#route), as further degree-by-degree five-variable $\mathrm{SU}(5)$ Hilbert-function and degree-$\ge 545$ torsion exclusions (C1138 and C1161) enter diminishing returns toward unrestricted group extensions.
+Reopen only when a general dimension-independent argument bypasses the five- and seven-variable graded-Betti countermodels of [C430](../claims/Yin_C_A0430_v1.md#decision-reviewed-graded-rank-tests) or removes the idempotent-ideal first-$\operatorname{Tor}$ hypothesis on nonsplit abelian towers in [C432](../claims/Yin_C_A0432_v1.md#decision-reviewed-abelian-towers).
 
 ## Evidence Pointers
 

@@ -14,8 +14,8 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | parent | [S13](Yin_S_A0013.md#route) |
-| disposition | active |
-| priority | Determine when the limiting horizontal solutions lift through further orders at a rank change and when vanishing to all orders forces an actual kernel. |
+| disposition | paused |
+| priority | Paused under parent Yin_S_A0013 (with no subroutes) after C1080–C1086 established all-order amenable central-character kernel lifts, C1115 and C1142 characterized vertical excess via positive-measure essential oscillation, C1168, C1172, and C1177 excluded positive-measure rank oscillation across zero-one-cocycle hyperbolic, virtually free-by-cyclic, and virtually compact special twists, and C1189 proved gap persistence under $O(m\log(2+m))$ central displacement; the surviving finite-support realization test for nonconstant affine central-arc branches (C1166) is consolidated in active roots Yin_S_A0036 and Yin_S_A0048, and this route reopens only if a torsion-free group without bounded scalar nilpotence exhibits positive-measure essential central rank oscillation. |
 
 ## Feedback and lineage
 
@@ -87,6 +87,8 @@ Determine whether the regular trace permits a central rank function whose essent
 A jump at isolated boundary points alone gives zero in [C1115 (3)](../claims/Yin_C_A1115_v1.md#changing-the-trace).
 In the presence of relations modulo their squares, test whether the derivative of [C1083 (7)](../claims/Yin_C_A1083_v1.md#a-derivative-of-vanishing-rational-expressions) allows a second lift.
 A proof restricted to a direct product must improve the [existing direct-product result](../claims/Yin_C_A0132_v1.md#statement) to merit a further allocation.
+Keep this substrategy paused under [S13](Yin_S_A0013.md#route) with no subroutes to avoid duplicate central-character rank-variation execution, consolidating finite-support realization tests for nonconstant affine central-arc branches (`C1166`) into active roots [Yin_S_A0036](Yin_S_A0036.md#route) and [Yin_S_A0048](Yin_S_A0048.md#route).
+Reopen only when a torsion-free candidate outside bounded scalar nilpotence or `C1168`/`C1172`/`C1177` exhibits positive-measure essential central rank oscillation under the regular trace.
 
 ## Evidence Pointers
 

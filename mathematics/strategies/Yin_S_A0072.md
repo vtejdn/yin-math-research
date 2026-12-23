@@ -16,13 +16,13 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Direct active subroute under Yin_S_A0050 for Touchstone `T4` (absorbing superseded predecessor Yin_S_A0064): combine multi-site annihilating-row and conditional diagonal-tensor constraints at a hypothetical minimal fractional witness (C910, C912, C932, C936, and C943) with common-orbit Kneser product-support bounds on the original group after stripping free directions (L131 and L133) and C1057 rank-one boundary quantization (with Yin_S_A0099). |
-| parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
+| priority | Independent root route (promoted from paused Yin_S_A0050 and absorbing superseded Yin_S_A0064) owning Touchstone `T4` and L167 Amplification Architecture II (paired with promoted root Yin_S_A0099): intertwine the regular Kneser diagonal comultiplication isometry $D_0(\delta_g)=\delta_g\otimes\delta_g$ (C935) with simultaneous left-right internal $GL_n(\mathbb C)$ operator scaling (GGOW20-U001) on the stripped-free-direction algebraic-tensor boundary system (L131, L133, C910, C932, C936, and C943) to exclude multi-column rank-one commutator boundaries (C1057) on torsion-free $\mathcal S_{\mathrm{fa}}(G)$ groups. |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
+| predecessor | [Yin_S_A0050](Yin_S_A0050.md#route) | Promoted to an independent root route carrying Touchstone `T4`, common-orbit regular Kneser product growth, and operator-scaled multi-column fractional-witness exclusion (L167 Amplification Architecture II) after Yin_S_A0050 paused. |
 | predecessor | [S64](Yin_S_A0064.md#route) | Absorbs the surviving `A0001`/`A0004` minimal-fractional-witness annihilating-row (C910), single-projection translate (C912), conditional diagonal-tensor (C932), and stripped-free-direction joint-orbit equations (C936 and C943; L124) after `A0009 v1` compressed-derivative orders settled. |
 | feedback | [S69](Yin_S_A0069.md#route) | Vary a stationary random diagonal operator and test the block from kernel to cokernel in the same tracial algebra. |
 | feedback | [S71](Yin_S_A0071.md#route) | Compare a projection onto a tensor product with its compression to the common diagonal. The range of the ordinary compression is the smallest diagonal subgroup subspace containing the input. |
@@ -47,15 +47,15 @@ Any argument discarding that obstruction before using torsion-freeness would be 
 
 ## Next Discriminating Step and Decision Conditions
 
-[L131](../ledger/Yin_L_A0131_v1.md) gives the finite subgroup correction for scalar products and the exact complementary differential rank.
+[L131](../ledger/Yin_L_A0131_v1.md) gives the finite subgroup correction for scalar products ([C935](../claims/Yin_C_A0935_v1.md#a-torsion-free-group)) and the exact complementary differential rank.
 [L133](../ledger/Yin_L_A0133_v1.md) proves a finite support theorem on the changed marking and identifies the contribution of the free directions ([C936](../claims/Yin_C_A0936_v1.md#finite-rank-boundaries), [C943](../claims/Yin_C_A0943_v1.md#the-equation-left-on-the-original-group)).
 The torsion comparison passes that test, so any obstruction must use the original group-ring annihilating-row family ([C910](../claims/Yin_C_A0910_v1.md#decision-reviewed-finite-rows)) and diagonal conditional operator ([C932](../claims/Yin_C_A0932_v1.md#conditional-dimensions)) beyond unilateral scalar-projection bounds ([C912](../claims/Yin_C_A0912_v1.md#decision-reviewed-translate-bounds)).
-Test whether pairing the undetermined coefficients with harmonic gradients gives a lower bound involving the original first cohomology.
-For several site coordinates, determine whether the finite blocks of the product space account for the entire correction, and whether a strict excess of dimensions yields a bounded inverse.
+Following Amplification Architecture II of [L167](../ledger/Yin_L_A0167_v1.md#cross-disciplinary-survey-and-evaluation-of-1d-to-higher-d-localization-and-amplification-mechanisms), intertwine the diagonal comultiplication isometry $D_0(\delta_g)=\delta_g\otimes\delta_g$ of `C935` with simultaneous left-right internal $GL_n(\mathbb C)$ operator scaling ([GGOW20-U001](../audits/literature/GGOW20/Yin_U001.md#ggow20-u001)) on the shared algebraic-tensor boundary system of `L131`, `L133`, and `C1057` so that multi-column internal matrix cancellations cannot hide behind coset-free support growth.
+Test whether pairing the undetermined coefficients with harmonic gradients gives a lower bound involving the original first cohomology, and whether a strict excess of slice dimensions across site coordinates yields a bounded inverse excluding a minimal fractional witness.
 
 ## Evidence Pointers
 
 [L124](../ledger/Yin_L_A0124_v1.md#what-remains-missing) and [L127](../ledger/Yin_L_A0127_v1.md#what-this-imposes-on-the-presentation) distinguish joint diagonal shifts from independent tensor coordinates across annihilating rows ([C910](../claims/Yin_C_A0910_v1.md#decision-reviewed-finite-rows), [C912](../claims/Yin_C_A0912_v1.md#decision-reviewed-translate-bounds), [C932](../claims/Yin_C_A0932_v1.md#conditional-dimensions)).
-[C923](../claims/Yin_C_A0923_v1.md#the-two-kernel-projections) gives a differential test.
+[C923](../claims/Yin_C_A0923_v1.md#the-two-kernel-projections) gives a differential test, and [C935](../claims/Yin_C_A0935_v1.md#statement) establishes the regular Kneser inequality via the diagonal isometry $D_0$.
 [C930](../claims/Yin_C_A0930_v1.md#the-integral-error) supplies a covariant operator model, and [C936](../claims/Yin_C_A0936_v1.md#finite-rank-boundaries) with [C943](../claims/Yin_C_A0943_v1.md#the-equation-left-on-the-original-group) records the equation surviving on the original subgroup after removing free directions.
-[L162](../ledger/Yin_L_A0162_v1.md) and [L163](../ledger/Yin_L_A0163_v1.md#refined-axioms-milestones-and-touchstones) connect diagonal orbit equations to ordinary-rank-preserving bounded $*$-regular commutator boundaries (`C1057`, Touchstone `T4`).
+[L162](../ledger/Yin_L_A0162_v1.md), [L163](../ledger/Yin_L_A0163_v1.md#refined-axioms-milestones-and-touchstones), [GGOW20-U001](../audits/literature/GGOW20/Yin_U001.md#ggow20-u001), and [L167](../ledger/Yin_L_A0167_v1.md#cross-disciplinary-survey-and-evaluation-of-1d-to-higher-d-localization-and-amplification-mechanisms) connect diagonal orbit equations and simultaneous $GL_n(\mathbb C)$ operator scaling to ordinary-rank-preserving bounded $*$-regular commutator boundaries (`C1057`, Touchstone `T4`).

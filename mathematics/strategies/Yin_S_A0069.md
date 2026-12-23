@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Primary active route for open milestone `(N2)` and Touchstone `T2` under Yin_S_A0050 (paired directly with active Yin_S_A0014): determine which part of exact factorization through the relation Jacobian survives with finite sums of elementary coefficients, and test singular-inverse kernel transport alongside C1131 edge-coset Gram comparisons at the first critical benign HNN edge $(G_{j_*},C_{j_*})$ of Chiodo's tower $U$. |
+| disposition | paused |
+| priority | Paused in reserve under paused parent Yin_S_A0050 (with child Yin_S_A0071 completed) after L127, L129, C921, and C923 established the two-sided coarse relation-Jacobian lifting criterion for arbitrary groups while showing that coarse factorization over $R_{G\times G^{\mathrm{op}}}$ uses no torsion-freeness hypothesis and finite-elementary-tensor compression hits the unit-circle continuous-spectrum barrier (C842–C843); reopen once active Yin_S_A0014 explicitly extracts the first non-retractive benign free-edge HNN step $(G_{j_*},C_{j_*})$ of Chiodo's tower $U$ as a concrete presentation testbed for Touchstone `T2`. |
 | parent | [S50](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
@@ -50,6 +50,7 @@ Identify the kernel in the change of universal differential modules and test whe
 Track the distinction between tensoring a kernel and taking the kernel after tensoring.
 The [deterministic coefficients](../ledger/Yin_L_A0133_v1.md#deterministic-rows) can be tested after all deterministic affiliated left multiples on the free directions.
 Compare these row modules with the ordinary gradients and the relation submodule of the original group.
+Keep this route paused in reserve (with child `S71` completed) alongside [S52](Yin_S_A0052.md#route) while active [S14](Yin_S_A0014.md#route) decomposes Chiodo's finite presentation tower $U$, and reopen once `S14` writes down the explicit critical benign HNN step $(G_{j_*},C_{j_*})$ on which finite-elementary-tensor relation-Jacobian transport can be tested against `C1131`.
 
 ## Evidence Pointers
 

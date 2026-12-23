@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Curtail witness-independent single-measure or factorial-group class equivalences (C780, C781, C784, and C796) and settled CAT(0) square-complex or virtually compact special denominator cases (C1167 and C1177 in Yin_S_A0103); focus inside $\mathcal S_{\mathrm{fa}}(G)$ (C821 v2) on whether finite group-ring matrices over individual finite-order central-character quotients of Property-(T) extensions (C756, C757, C765, and C770) can realize a nonconstant affine rank branch of C1166, alongside non-CAT(0) three-projection cancellation tests (C800, C804, and C806) and factor-of-three cyclic three-tree permutation lifting (C689 and D88, carried from paused Yin_S_A0001). |
+| priority | Primary active root for A0005 bounded-torsion denominator sharpness $d(G)\stackrel{?}{=}\ell(G)$ (consolidating positive finite-support central-arc constancy tests from paused Yin_S_A0103 and Yin_S_A0102 after C1167 and C1177 settled CAT(0) square-complex and virtually compact special cases, while curtailing witness-independent C780, C781, C784, and C796): focus inside $\mathcal S_{\mathrm{fa}}(G)$ (C821 v2) on whether finite group-ring matrices over finite-order central-character quotients of Property-(T) extensions (C756, C757, C765, and C770, coordinated with Yin_S_A0048) stay constant across C1166 affine rank branches or realize a denominator exceeding $\ell(G)$ (C1173), alongside non-CAT(0) three-projection cancellation tests (C800, C804, and C806) and factor-of-three cyclic three-tree permutation lifting (C689 and D88). |
 
 ## Feedback and lineage
 
@@ -23,7 +23,7 @@ author: Yin
 | --- | --- | --- |
 | predecessor | [Yin_S_A0002](Yin_S_A0002.md#route) | Carries bounded-torsion graph-of-groups permanence, finite-extension $K_0$-induction surjectivity, and virtual-torsion splitting obligations separated from torsion-free Bass–Serre localization. |
 | predecessor | [Yin_S_A0013](Yin_S_A0013.md#route) | Carries semisimple Artinian regular-closure structure and finite-subgroup denominator sharpness $d(G)=\ell(G)$ separated from torsion-free right-commutator analysis. |
-| feedback | [Yin_S_A0103](Yin_S_A0103.md#route) | Separates assembly-trace denominators on hyperbolic graphs, CAT(0) square complexes (C1167), and virtually compact special twists (C1177) from finite-support realization of nonconstant affine central-twist branches (C1166). |
+| feedback | [Yin_S_A0103](Yin_S_A0103.md#route) | Consolidates the surviving finite-support versus $\mathcal E(G)$-cut realization test for nonconstant affine central-twist branches (C1166 and C1173) after Yin_S_A0103 and Yin_S_A0102 paused following completion of hyperbolic-graph (C1162–C1163), CAT(0) square-complex (C1167), and virtually compact special (C1177) denominator bounds. |
 | feedback | [Yin_S_A0001](Yin_S_A0001.md#route) | Carries the residual factor-of-three cyclic three-tree permutation denominator test (D88) while finite-extension multi-tree intersection subbranches remain paused. |
 
 ## Breakthrough Target and Mechanism

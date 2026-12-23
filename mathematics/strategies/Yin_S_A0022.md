@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Focus on archimedean finite-$\ell$-cover losses and cocycle lifting on BJ26 odd-prime $(1,3,3,1)$-block and rational Jacobi central extensions (C685) and C467 finite-cover HNN doubles, delegating C751 submodular subspace-height inequality tests (D101, D109, and D111) on $P=\Gamma\rtimes F_2$ to Yin_S_A0041 (with coloring-transfer child Yin_S_A0043 paused). |
+| disposition | paused |
+| priority | Paused (with coloring-transfer child Yin_S_A0043 remaining paused) after C470, C681, and C685 established central-summand reductions and all-power $2$-adic and $\ell$-adic evaluation faithfulness on the C467 dyadic extension $P=\Gamma\rtimes F_2$ and BJ26 odd-prime central extensions while C708 and C719 excluded Turing-coloring detection of the central involution; all remaining non-congruence archimedean projection-graph and finite-$\ell$-cover subspace-height evaluations (C751) are consolidated in active root Yin_S_A0041, and this route reopens only if a hyperlinear central-extension mechanism arises outside the C751 subspace-height reduction. |
 
 ## Feedback and lineage
 
@@ -41,10 +41,11 @@ Conversely, the $F_2$-invariant modular ranks of `C681` and `C685` control only 
 <a id="next-discriminating-steps-and-decision-conditions"></a>
 ## Next Discriminating Step and Decision Conditions
 
-1. **Test archimedean cover losses on odd-prime `BJ26` extensions ([C685](../claims/Yin_C_A0685_v1.md#decision-reviewed-weighted-covers)) and `C467` finite-cover doubles.**
-   Compare integral row-space losses on matrices invertible modulo $\ell$ across intermediate finite $\ell$-covers of `BJ26` $(1,3,3,1)$-block and rational Jacobi quotients to test whether they separate $\mathrm{EF}_\ell^\infty$ from $D(G)$, while delegating the `C751` two-coordinate submodular projection-graph height evaluation $\sup_{\Delta h=h}(h(YX)-h(X))$ (`D101`, `D109`, `D111`) on $P$ and $P_1$ directly to [Yin_S_A0041](Yin_S_A0041.md#route) to avoid duplicate execution.
-2. **Decision gates.**
-   A verified negative determinant across `BJ26` $\ell$-covers (or a strict shear gap $\sup_{\Delta h=h}(h(YX)-h(X))<0$ returned from `Yin_S_A0041`) refutes `hyperlinear => D(G)` (`A0007 v4`) and separates $\mathrm{EF}^\infty$ from $D(G)$ (`A0008 v2`), whereas uniform finite-cover archimedean control combined with a $(\Delta,Y)$-invariant height proves $D(P)$ via `C679`.
+Keep this route paused (together with paused child [Yin_S_A0043](Yin_S_A0043.md#route)) to eliminate dual-root overlap on central-extension subspace-height evaluations.
+1. **Consolidated archimedean cover and projection-graph tests in [Yin_S_A0041](Yin_S_A0041.md#route).**
+   Both the `C751` two-coordinate submodular projection-graph height evaluation $\sup_{\Delta h=h}(h(YX)-h(X))$ (`D101`, `D109`, `D111`) on $P$ and $P_1$ and the archimedean row-space loss comparison across intermediate finite $\ell$-covers of `BJ26` odd-prime $(1,3,3,1)$-block and rational Jacobi central extensions ([C685](../claims/Yin_C_A0685_v1.md#decision-reviewed-weighted-covers)) proceed in active root [Yin_S_A0041](Yin_S_A0041.md#route).
+2. **Reconsideration gate.**
+   Reopen this route only if a new hyperlinear nonsofic central extension or cocycle-lifting invariant arises whose determinant decision does not factor through the subspace-height framework of `C676`, `C679`, and `C751` in `Yin_S_A0041`.
 
 ## Evidence Pointers
 

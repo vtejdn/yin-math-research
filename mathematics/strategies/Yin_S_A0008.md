@@ -16,7 +16,7 @@ author: Yin
 | --- | --- |
 | parent | [Characteristic transfer through the integral product table](Yin_S_A0009.md#route) |
 | disposition | paused |
-| priority | Paused under parent Yin_S_A0009 (with no subroutes) after MD26-U001 confirmed that the published characteristic-two package supplies no explicit collected tuple and C91 v2 with C92 v1 reduced full color erasure to bounding minimal label supports across the cone-covering family below $\rho$. |
+| priority | Paused under parent Yin_S_A0009 (with no subroutes) after MD26-U001 confirmed that the published characteristic-two package supplies no explicit collected tuple, C91 v2 with C92 v1 reduced full color erasure to bounding minimal label supports across the cone-covering family below $\rho$, and BMM26-U001 ruled out complex zero-divisor lifting on all torsion-free subgroups of word-hyperbolic groups. |
 
 ## Breakthrough Target and Mechanism
 
@@ -27,12 +27,12 @@ Under full color erasure, neutral-alphabet subsampling of $62$ out of $8252$ inv
 ## Central Obstruction and Key Open Points
 
 In generic original, balanced, and four-line random matchings, at least $c n^2$ product fibers stay nonzero over $\mathbb C$ ([C50](../claims/Yin_C_A0050_v1.md#positive-density-for-the-actual-collected-supports)), while the published `MD26` proof is purely probabilistic and provides no concrete collected four-line tuple ([MD26-U001](../audits/literature/MD26/Yin_U001.md#bounded-check-for-a-directly-executable-source-tuple)).
-Fourteen-color perfect-kernel models evade all prescribed finite-quotient parity screens ([C54](../claims/Yin_C_A0054_v1.md#excluding-all-orders-with-prescribed-simple-composition-factors), [C63](../claims/Yin_C_A0063_v1.md#evaluating-an-equality-certificate)), and four-cone free-group configurations in [C91 v2](../claims/Yin_C_A0091_v2.md#statement) produce nonzero sparse outputs despite vanishing on every two- and three-cone subfamily, blocking promotion of small-cone contact checks to an ensemble-wide exclusion.
+Fourteen-color perfect-kernel models evade all prescribed finite-quotient parity screens ([C54](../claims/Yin_C_A0054_v1.md#excluding-all-orders-with-prescribed-simple-composition-factors), [C63](../claims/Yin_C_A0063_v1.md#evaluating-an-equality-certificate)), four-cone free-group configurations in [C91 v2](../claims/Yin_C_A0091_v2.md#statement) produce nonzero sparse outputs despite vanishing on every two- and three-cone subfamily, blocking promotion of small-cone contact checks to an ensemble-wide exclusion, and [BMM26-U001](../audits/literature/BMM26/Yin_U001.md#bmm26-u001) establishes complex strong Atiyah (and hence absence of complex scalar zero divisors) on all torsion-free word-hyperbolic groups under its reduced-assembly inputs, ruling out complex lifting on word-hyperbolic cone presentations.
 
 ## Next Discriminating Step and Decision Conditions
 
 Keep this route paused with no subroutes; curtail further finite-quotient parity or small-cone enumerations.
-Reopen only when an explicit collected four-line torsion-free tuple is supplied or when an a priori four-line geometric invariant bounds minimal-support antichains across the full $K_n$-cone family of [C92 v1](../claims/Yin_C_A0092_v1.md#the-number-of-cones-required-at-the-c_a0091-scale) strictly below $\rho$.
+Reopen only when a non-hyperbolic explicit collected four-line torsion-free tuple is supplied or when an a priori four-line geometric invariant bounds minimal-support antichains across the full $K_n$-cone family of [C92 v1](../claims/Yin_C_A0092_v1.md#the-number-of-cones-required-at-the-c_a0091-scale) strictly below $\rho$.
 
 ## Evidence Pointers
 

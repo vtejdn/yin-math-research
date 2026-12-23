@@ -16,8 +16,8 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | parent | [Finite-rank commutators, kernel projections, and division-closure regularity](Yin_S_A0013.md#route) |
-| disposition | active |
-| priority | Test descent beyond the uniform disagreement bound and the congruent character criterion, particularly on the unscaled subgroup of C1084. Keep integer group ranks as a separate hypothesis. |
+| disposition | paused |
+| priority | Paused under parent Yin_S_A0013 (with no subroutes) after C733 and C737 settled conditional determinant-class abelian descent and C807, C808, C1082, C1084, C1087, C1101, and C1147 settled bounded-dimension unitary, finite-disagreement, and independent-coordinate central descent while isolating representation-trivial vacuity on $V(Q)$ and the unscaled infinite-rank convergent-sum barrier (C1084 and C1101); reopen only when active Yin_S_A0014 isolates a concrete infinite-rank abelian edge in a finitely presented tower where character-projection rotation escapes C1101. |
 
 ## Feedback and lineage
 
@@ -79,7 +79,8 @@ Even under `C808`'s hypothesis when $A$ has infinite rational rank and represent
    Determine which consequences of a finite system for its graph can exclude that sum even when all individual rotation responses are quadratic in the inverse parameters.
    In parallel, retain the question in D132 whether complex rank integrality alone forces rational descent.
 2. **Decision gates.**
-   Continue if sign-free tracial-arc (`C807`) or integral-rank hypotheses close new infinite-edge graphs in [Yin_S_A0002](Yin_S_A0002.md#route); pause if removing determinant-class hypotheses reduces identically to the global small-singular-value control tracked in [Yin_S_A0013](Yin_S_A0013.md#route) and [Yin_S_A0035](Yin_S_A0035.md#route).
+   Keep this substrategy paused under [Yin_S_A0013](Yin_S_A0013.md#route) with no subroutes because removing determinant-class hypotheses beyond `C807`, `C808`, and `C1082` reduces to the unscaled infinite-rank convergent-sum barrier (`C1084` and `C1101`) and the global rank-closure-to-exact-membership problem tracked directly in `Yin_S_A0013` and [Yin_S_A0049](Yin_S_A0049.md#route).
+   Reopen when [Yin_S_A0014](Yin_S_A0014.md#route) or [Yin_S_A0002](Yin_S_A0002.md#route) isolates a concrete infinite-rank abelian edge in a finitely presented tower whose ambient finite systems exclude the convergent single-coordinate sum of `C1101`.
 
 ## Evidence Pointers
 

@@ -13,8 +13,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | The logarithmic loss now exceeds every fixed logarithmic power times the circuit size. Resolve passage to one matrix in the torsion-free case where all group-ring matrix ranks are integral. |
+| disposition | paused |
+| priority | Paused as an independent root route (with no subroutes) after C1108 and C1114 refuted universal single-matrix determinant class on finitely presented groups with torsion, C1222 realized arbitrary decreasing integrable logarithmic singular-value depth lists on sparse boundedly invertible pencils over $V_*$, and C1273, C1276, C1297, and C1298 exposed bounded-girth and binary-prefix complexity barriers to multi-prime rectangular compression; remaining torsion-free fixed-size singular-tail lower-bound and counterexample tests (C1201–C1203 and C1323) are consolidated in active root Yin_S_A0049, and this route reopens only for a bit-projection-free addressing mechanism compressing growing-width modular pivots into fixed matrix size under integral ranks. |
 
 ## Feedback and lineage
 
@@ -177,6 +177,9 @@ For the torsion-free family a promising test of a proposed finite-list estimate 
    For a proposed approximate implementation, estimate the joint kernel and small spectrum of the matrix unit relations first.
    A fixed list with errors at most \(e^{-P}\) on a common subspace of dimension \(a\) and unbounded \(Pa\) already disproves uniformity under integral ranks.
    For a lower bound, separate the dispersion estimate from the [remaining rank loss](Yin_S_A0003.md#next-discriminating-step-and-decision-conditions).
+4. **Pause and consolidation gate.**
+   Keep this multi-prime circuit-compression route paused with no subroutes after bounded-girth incidence and prefix-count searches (`C1273`, `C1276`, `C1297`, `C1298`) entered diminishing returns, consolidating all active torsion-free fixed-size singular-tail state-cost (`C1201`–`C1202`), integral-frame (`C1203`), and binomial-multiplier (`C1323`) tests into active root [Yin_S_A0049](Yin_S_A0049.md#route) (coordinated with [Yin_S_A0003](Yin_S_A0003.md#route)).
+   Reopen this route only when an explicit bit-projection-free addressing mechanism arises that compresses growing-width modular circuits into fixed matrix size without rational half-trace idempotents.
 
 ## Evidence Pointers
 

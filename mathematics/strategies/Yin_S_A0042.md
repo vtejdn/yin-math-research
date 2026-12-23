@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Independent root route (promoted from Yin_S_A0034) deciding whether $D(G)$ implies $D(G*\mathbb Z)$ across A0006–A0008 by testing whether every $D$-positive group admits a subspace height capturing the binary-entropy term $\frac{n}{2}H(\rho)$ of C692 beyond the proved scalar lattice minimum $\rho\log\det B$ of C731, and testing undetected-edge doubles (D115). |
+| priority | Independent root route (promoted from Yin_S_A0034 and paired with Yin_S_A0049 while Yin_S_A0050 and Yin_S_A0053 remain paused) deciding whether $D(G)$ implies $D(G*\mathbb Z)$ across A0006–A0008: test whether every $D$-positive group admits a C676 subspace height capturing the binary-entropy term $\frac{n}{2}H(\rho)$ of C692 beyond the proved scalar lattice minimum $\rho\log\det B$ of C731, and test permanence across sofic-undetected free or finite-$p$ edge doubles (C1288 and D115). |
 
 ## Feedback and lineage
 
@@ -41,8 +41,8 @@ Across amalgamated edges killed by every sofic quotient, cyclic-wreath local-emb
 
 1. **Test the binary-entropy gap $\frac{n}{2}H(\rho)$ on $D$-positive groups ([C692](../claims/Yin_C_A0692_v1.md#statement), [C731](../claims/Yin_C_A0731_v1.md#the-loss-in-the-entropy-test)).**
    Test finite-dimensional incompatibility between the upper defining inequalities of $\mathscr H(G)$ and the $\frac{n}{2}H(\rho)$ lower bound—or construct an internal coordinate-exchange matrix over $\mathbb ZG$ accounting for its compressed kernel—noting that any hyperlinear $G$ with $D(G)$ and $\neg D(G*\mathbb Z)$ immediately refutes `hyperlinear => D(G)` (`A0007 v4`).
-2. **Test undetected-edge doubles ([C695](../claims/Yin_C_A0695_v1.md#decision-reviewed-amenable-edges), [D115](../drafts/Yin_D_A0115.md#finitely-presented-groups-with-a-nonabelian-free-edge)).**
-   Test whether $D(-)$ transfers across the finitely presented doubles over sofic-undetected free or finite-$p$ edges of `D115` without assuming cyclic-wreath tower bounds in advance.
+2. **Test undetected-edge doubles ([C695](../claims/Yin_C_A0695_v1.md#decision-reviewed-amenable-edges), [C1288](../claims/Yin_C_A1288_v1.md#decision-reviewed-invisible-edges), [D115](../drafts/Yin_D_A0115.md#finitely-presented-groups-with-a-nonabelian-free-edge)).**
+   Test whether $D(-)$ transfers across the finitely presented doubles over sofic-undetected nonabelian free or finite-$p$ edges of `D115` beyond the torsion-free abelian centralizer setting of `C1287`–`C1288` (coordinated with [Yin_S_A0049](Yin_S_A0049.md#route)) without assuming cyclic-wreath tower bounds in advance.
 
 ## Evidence Pointers
 

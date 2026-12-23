@@ -15,14 +15,14 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 | disposition | active |
-| priority | Primary active subroute under Yin_S_A0050 for open milestone `(N1)` and Touchstones `T1` (consolidated here after Yin_S_A0024 paused) and `T4` (paired directly with sibling Yin_S_A0072): test whether the coarse-versus-diagonal comultiplication identity $\mathcal V_\beta^{\mathrm{coarse}}=\mathcal V_\beta^{\mathrm{diag}}$ (C840) forces $\Delta_{\operatorname{rk}_{\tau_G}}(X,X;\partial X)=0$ ($F(G)\subseteq\overline{\mathbb Q}$ via C1047 and C1055) and combines with ordinary-rank-preserving bounded $*$-regular boundary approximation (C1057) to exclude rank-one right-commutator outputs on torsion-free $\mathcal S_{\mathrm{fa}}(G)$ groups. |
+| priority | Independent root route (promoted from paused Yin_S_A0050) owning open milestone `(N1)`, Touchstones `T1` and `T4`, and L167 Amplification Architecture I (paired with promoted root Yin_S_A0072): after C1352–C1355 and L167 showed that unconstrained factor trace-norm corrections $\inf_K\lVert P e_J P-L-\partial K\rVert_1=\lvert r-n\rvert$ cannot force integrality alone, test input-controlled trace-norm and ordinary-rank boundary budgets $\lvert\operatorname{Tr}(A(P e_J P-L))\rvert\le b\max_{s\in S}\lVert [A,\rho_s]\rVert$ (C1355(3)–(4)), relator-coupled damped cyclic trace arrays $\Phi_w(F), L_z(F), H_z(F)$ (C1353) on C1057 rank-one boundaries, and C840 comultiplication balance forcing $\Delta_{\operatorname{rk}_{\tau_G}}(X,X;\partial X)=0$ ($F(G)\subseteq\overline{\mathbb Q}$ via C1047 and C1055). |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
+| predecessor | [Yin_S_A0050](Yin_S_A0050.md#route) | Promoted to an independent root route carrying Touchstones `T1` and `T4`, comultiplication-balanced scalar-derivation vanishing, and quantized Fox-commutator boundary exclusion (L167 Amplification Architecture I) after Yin_S_A0050 paused following completion of A0009 v1 and v2. |
 | feedback | [Yin_S_A0054](Yin_S_A0054.md#route) | C834 and C835 prove that bounded-complexity rank and vertex-trace tests admit fractional extreme alternative traces, whereas C840 locks uniquely onto the canonical group trace $\tau_G$ via a single positive-scale equality between coarse and diagonal tensor representations. |
 | feedback | [Yin_S_A0098](Yin_S_A0098.md#route) | C1054–C1057 identify the first-order scalar lifting obstruction of finite-rank commutator cycles with $\mathbb C\cdot\mathrm dF(G)$ and approximate any boundary $\sum_s[\rho_s,T_s]=F$ in trace norm inside the bounded $*$-regular closure of $\overline{F(G)}G$ while preserving every ordinary integer rank. |
 | feedback | [Yin_S_A0024](Yin_S_A0024.md#route) | Consolidates determinant-free single-group tests of $\mathrm dF(G)=0$ ($F(G)\subseteq\overline{\mathbb Q}$, feeding $\overline{\mathbb Q}\rightarrow\mathbb C$ transfer of strong-Atiyah rank lattices without Lück's determinant bound $D(G)$) following the pause of Yin_S_A0024. |
@@ -68,11 +68,10 @@ Within the coordinate-free matrix-functional core of [L163](../ledger/Yin_L_A016
    \]
    for every finite-rank \(A\).
    [C1355](../claims/Yin_C_A1355_v1.md#decision-reviewed-local-correction) gives an exact trace-class correction under this condition and a finite-rank correction on the examples of C1354.
-   Can the finite equations defining the original kernel give \(L\) and this bound without a prior orthonormal basis of translates?
-   For a group factor the unrestricted distance to rank \(n\) modulo boundaries is exactly \(|\tau(P)-n|\), so a change of topology alone supplies no rank estimate.
+   As synthesized in Amplification Architecture I of [L167](../ledger/Yin_L_A0167_v1.md#cross-disciplinary-survey-and-evaluation-of-1d-to-higher-d-localization-and-amplification-mechanisms), for a group factor the unrestricted distance to rank \(n\) modulo boundaries is exactly \(|\tau(P)-n|\) (`C1355(2)`), so changing topology alone supplies no rank estimate; test whether the finite group-ring equations defining the original kernel enforce a quantitative trace-norm or ordinary-rank budget $\sum_{s\in S}\|K_s\|_1\le b$ (`C1355(3)–(4)`) without a prior orthonormal basis of translates, and test relator-coupled cancellation of the infinite-rank damped cyclic arrays $\Phi_w(F), L_z(F), H_z(F)$ (`C1353`) on `C1057` rank-one boundaries.
 
 ## Evidence Pointers
 
-- Coordinate-free submodular matrix functionals, upper-triangular defect limits, and graded touchstones `T1`/`T4`: [L163](../ledger/Yin_L_A0163_v1.md#definition-submodular-matrix-functionals).
+- Coordinate-free submodular matrix functionals, upper-triangular defect limits, graded touchstones `T1`/`T4`, and bounded-cost Fox-commutator amplification (Architecture I): [L163](../ledger/Yin_L_A0163_v1.md#definition-submodular-matrix-functionals) and [L167](../ledger/Yin_L_A0167_v1.md#cross-disciplinary-survey-and-evaluation-of-1d-to-higher-d-localization-and-amplification-mechanisms).
 - First-order scalar-derivation maximality, kernel differential span $\mathrm dF(G)$, finite-rank cycle lifting, and ordinary-rank-preserving boundary approximation: [C1047](../claims/Yin_C_A1047_v1.md#decision-reviewed-first-order)–[C1049](../claims/Yin_C_A1049_v1.md#decision-reviewed-extreme-chain) ([L160](../ledger/Yin_L_A0160_v1.md)) and [C1054](../claims/Yin_C_A1054_v1.md#decision-reviewed-cycle-differentials)–[C1057](../claims/Yin_C_A1057_v1.md#decision-reviewed-boundary-approximation) ([L162](../ledger/Yin_L_A0162_v1.md)).
 - Two-tensor canonical-trace test versus fractional extreme amalgam competitors and rank-one commutator criteria: [C131 v4](../claims/Yin_C_A0131_v4.md#statement), [C157 v1](../claims/Yin_C_A0157_v1.md#separating-the-ranges-and-excluding-rank-one), [C834](../claims/Yin_C_A0834_v1.md#decision-reviewed-amalgam-tests), [C835](../claims/Yin_C_A0835_v1.md#decision-reviewed-exact-observations), and [C840](../claims/Yin_C_A0840_v1.md#decision-reviewed-trace-test).
