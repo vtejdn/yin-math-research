@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | First priority for the A0001 through A0006 assignment is the torsion-free case of A0006. Test whether a genuinely equivariant realization can transfer the logarithmic loss of C1222 to fixed size without the exact addresses of C1396. In parallel test lower bounds for injective integral matrices using C1201–C1203, C1319–C1323 and C1343, and the subgroup estimates of C1289 and C1351. |
+| priority | First priority for the A0001 through A0006 assignment is the torsion-free case of A0006. Test the effect of cancellation in C1418 and the logarithmic cost of predicting columns from their predecessors in C1414. For counterexamples seek a realization of C1222 surviving the coset obstruction of C1416 without the exact addresses of C1396. |
 
 ## Feedback and lineage
 
@@ -84,6 +84,17 @@ Test whether one can retain a fixed fraction of a logarithmic tail when the only
 [C1401, (1)](../claims/Yin_C_A1401_v1.md#statement) makes both directions injective on \(\ell^p\) for any prescribed \(1\le p<2\), with arbitrarily small distortion of the positive singular values after scaling.
 This leaves the multiplicity at zero unchanged and rules out a general reduction based just on finding kernel vectors in one such sequence space.
 For that question test how much of the construction in [C1108](../claims/Yin_C_A1108_v1.md#statement) survives when exact projections from growing finite subgroups are unavailable.
+
+[C1414](../claims/Yin_C_A1414_v1.md#statement) expresses the logarithmic integral of an injective contraction as a sum of expected costs of predicting columns from their predecessors in an invariant order.
+Weighting this cost by a positive power of the fraction still to be revealed tests a power of the small spectral tail.
+[C1417](../claims/Yin_C_A1417_v1.md#statement) preserves the unweighted test after adjoining a free tree boundary and independently erasing output coordinates at fixed density, even though finitely supported integral vectors now span the kernel after closure.
+Compare the costs for deleting inputs and outputs, taking the new atom at zero into account.
+
+For right-orderable groups [C1418](../claims/Yin_C_A1418_v1.md#statement) forces a cancellation among perfect matchings on every maximum square of a negative example.
+The union of the cancelling matchings has trivial label on all its cycles.
+Test whether one can perform integral elimination on such a union while retaining enough of the ordered comparison to control the next determinant.
+For [the sparse pencils](../claims/Yin_C_A1222_v1.md#statement), [C1416](../claims/Yin_C_A1416_v1.md#statement) excludes a bounded number of types on full coset restrictions and on the specified windows even with the stated errors.
+A construction allowing changes of basis beyond permutations and translations, or using only a part of an invariant space, remains possible.
 
 1. **The loss in fixed size.**
    [C1108](../claims/Yin_C_A1108_v1.md#decision-reviewed-divergence) obtains the power saving by using different prime sets at different pivots, with a common triangular computation of the integral divisions.

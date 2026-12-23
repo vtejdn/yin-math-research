@@ -1,0 +1,270 @@
+---
+author: Yin
+---
+# A matching of leading terms on a right-orderable group
+
+Given equally many rows and columns, assume the nonempty entries admit a perfect matching.
+One can select a subset of terms which still admits a perfect matching and reduces to a scalar matrix by translating whole rows and columns.
+For a right-orderable group this selection gives a lower bound for the regularized determinant, simultaneously for every choice of complex coefficients at the given positions.
+The selection need not be a single permutation, so cancellation in an ordinary determinant remains possible.
+A sufficient condition for the sign bound on integral matrices uses only simple alternating cycles in the finite support graph.
+
+I developed this argument for Yin on 23 December 2026 UTC for [A0006](../tasks/Yin_T_A0006_v2.md#contract) along [S49](../strategies/Yin_S_A0049.md#route).
+In [C551](Yin_C_A0551_v1.md#statement) a two-sided order controls all integral matrices.
+Here different row types can use different points of a line on which the group acts.
+One needs neither a two-sided order nor a character of the group.
+The analytic step uses the [distance formula of C1414](Yin_C_A1414_v1.md#distances).
+
+## Statement
+
+### A selection independent of the coefficients
+
+Let \(G\) be a group admitting a total order invariant under right multiplication.
+Use left convolution with the sum \(\mathrm t\) of the regular traces on the diagonal.
+Give a finite bipartite graph on row and column types a label \(g_e\in G\) on each edge \(e=(i,j)\), with \(i\) a row and \(j\) a column.
+Require distinct labels on parallel edges.
+Write
+\[
+        A_{ij}=\sum_{e=(i,j)} z_e g_e,\qquad
+        \Phi_A(t)=\mathrm t\log(I+t A^*A)\quad(t>0)
+\]
+for arbitrary \(z_e\in\mathbb C\), including zero.
+The number \(r\) is the maximum size of a matching in the specified graph, even if some coefficients are specialized to zero.
+Assume \(r>0\).
+
+Choose **any** \(r\) rows and \(r\) columns on which there is a perfect matching.
+Among the edges there is a subset \(D\) on these types such that the following hold.
+
+1. \(D\) still contains a perfect matching.
+   There exist group elements \(p_i,h_j\) such that
+   \[
+                         p_i g_e h_j=1\qquad (e=(i,j)\in D).
+   \]
+   In particular at most one edge in \(D\) occupies each entry.
+   Define the ordinary \(r\)-square matrix \(C_D\) by putting \(z_e\) at its entry for \(e\in D\) and zero elsewhere.
+2. For all \(t>0\) and all the coefficients, the same choice gives
+   \[
+               \boxed{\quad
+               \Phi_A(t)\ \ge\ \log\det(I_r+t C_D^*C_D).
+               \quad}                                               \tag{1}
+   \]
+   The regular rank of \(A\) is between \(\operatorname{rank}_{\mathbb C} C_D\) and \(r\).
+   Whenever \(\det C_D\ne0\),
+   \[
+                  \operatorname{rk} A=r,\qquad
+                  \mathcal P_G(A)\ge\log|\det C_D|,                 \tag{2}
+   \]
+   where \(\mathcal P_G\) omits zero and uses the same trace.
+
+In fact it suffices that on the chosen square graph each group of closed path labels based at a vertex be right-orderable.
+For a path use \(g_e\) going from column to row and \(g_e^{-1}\) going back, multiplying successive labels on the left.
+A change of base vertex in a connected graph gives a conjugate group.
+
+### Consequences
+
+The determinant in (2) is a nonzero polynomial in the separate variables of the graph.
+Thus at fixed matrix size and fixed number of terms a finite list of nonzero polynomials with integer coefficients, independent of \(G\), suffices for (2) outside the union of their zero sets.
+In particular the rank there is the matching size and individual logarithmic finiteness holds with a uniform lower bound for fixed coefficients.
+
+For a matching use its signed monomial in the ordinary determinant expansion, including the sign of the permutation.
+Suppose all coefficients on a chosen square graph are nonzero and no nonempty family of distinct perfect matchings whose union satisfies part 1 has a vanishing sum of signed monomials.
+Then (2) applies, giving \(\mathcal P_G(A)\ge0\) for integral coefficients.
+One simple sufficient condition, valid for arbitrary nonzero coefficients on that square, is that **no simple cycle in it has label one**.
+In that case \(D\) has exactly one perfect matching and the bound in (2) is the sum of the logarithms of the absolute coefficients on that matching.
+Here a pair of parallel edges counts as a cycle.
+
+Conversely, an integral matrix with negative omitted-zero logarithm over a right-orderable group must admit a cancellation as above on **every** maximum square with a matching in its actual support.
+A failure of full matching rank requires the same cancellation for general complex coefficients.
+The assertion makes no deduction of rank loss from a cancellation alone.
+
+## Argument
+
+### Keeping only terms at equal levels
+
+We may restrict any matrix to the subgroup generated by its finitely many labels.
+Indeed the right cosets give copies of its regular representation with the same trace at the identity.
+Deleting rows or columns cannot increase \(\Phi\).
+For rows this follows from the order on the two positive Grams and the resulting order of their upper spectral tails, by intersection of the high and low spectral subspaces as in [C1192 (4)](Yin_C_A1192_v1.md#expansion-in-a-positive-direction).
+For columns pass to adjoints since zero has weight zero in the logarithm defining \(\Phi\).
+We can thus work on the chosen square.
+
+We use the following deletion rule on a countable group.
+Assign real levels to all row and column sites, including their translates, respecting the right action in the sense that all comparisons are unchanged by simultaneous right translation.
+For each occurrence the corresponding entries of the operator connect
+\[
+                       (j,u)\longrightarrow(i,g_e u)
+                             \qquad(u\in G).
+\]
+Suppose the level at the row is always at most that at the column.
+Keep just those occurrences with equal levels and call the resulting matrix \(A_0\).
+Then
+\[
+                            \Phi_A(t)\ge\Phi_{A_0}(t).              \tag{3}
+\]
+
+Indeed, order all column sites by increasing level, breaking ties by independent continuous uniform labels.
+This order has invariant law.
+Apply [C1414 (1)](Yin_C_A1414_v1.md#distances) to the injective stack of \(\sqrt t A\) and the identity, with a common scalar normalization to contractions for the two matrices.
+The normalization adds the same logarithmic term on each side.
+For a given current column, keep in its output and in each preceding output only the coordinates at the current level, including the copies in the identity block with the corresponding column levels.
+The current column becomes the corresponding one for the equal-level stack.
+Every strictly lower column vanishes, and each preceding column at the same level becomes the corresponding column for the equal-level stack.
+Projecting cannot increase the distance to the preceding columns.
+For the equal-level stack strictly lower columns are orthogonal to the whole current level, so ignoring them leaves its distance unchanged.
+Taking logarithms, expectations and the sum over root types proves (3).
+
+Multiplying rows on the left and columns on the right by group elements also preserves \(\Phi\), by unitarity.
+In each connected component normalize a spanning tree to identity labels by such translations, successively along its edges.
+In fact if \(w_v\) is the path label from a root to \(v\) along the tree, take the normalized edge label \(w_i^{-1}g_e w_j\).
+These labels generate the group of closed path labels at the root, since the tree edges are now trivial and path products telescope.
+The matrix on this component can henceforth be evaluated over this group.
+For a subgraph followed by another normalization the new group is a subgroup of the current group, so right-orderability persists.
+
+### A matching at the maximum in each column
+
+Consider a square graph on \(l\) rows and \(l\) columns, having a perfect matching and satisfying
+\[
+       |N(S)|>|S|\quad
+          \text{for every nonempty proper subset of rows }S,         \tag{4}
+\]
+where \(N(S)\) denotes the set of neighboring columns.
+Give each edge an increasing homeomorphism \(f_e\) of the real line.
+We claim that one can choose real \(x_i\) so there is a perfect matching among the edges attaining
+\[
+                     y_j=\max_{e=(i,j)} f_e(x_i).                  \tag{5}
+\]
+This holds also for \(l=1\).
+
+For a positive integer \(m\), let \(w=(w_i)\) range over the probability simplex on the rows.
+Use \(x_i=\log(w_i+1/m)\).
+Divide one unit in column \(j\) between its edges in proportion to \(\exp(m f_e(x_i))\), writing \(s_i\) for the total share received by row \(i\) across all columns.
+Consider the continuous self-map of the simplex obtained by normalizing the numbers
+\[
+                       (w_i+(1-s_i)/l)_+ .
+\]
+Their sum is at least one.
+At a fixed point every row with \(w_i>0\) has \(s_i\le1\), by the normalization factor.
+
+Here is the elementary fixed point argument.
+For a continuous self-map \(F\), on each successive barycentric subdivision label each vertex \(w\) by an index with \(w_i>F_i(w)\), stopping if there is already equality in every coordinate.
+Labels belong to the face containing the vertex.
+There are an odd number of simplices with every label, by induction on the dimension starting at a point.
+Indeed count incidences of top simplices with facets carrying all labels except the last.
+Internal facets count twice and boundary facets give an odd count on the face opposite the last vertex by induction.
+A top simplex contributes one for all labels, two when just the last is absent and every other label occurs, and zero otherwise.
+The diameters go to zero, since two barycenters of nested faces are at distance at most \((l-1)/l\) times the current diameter.
+A subsequential limit of simplices with all labels has \(w_i\ge F_i(w)\) for every \(i\), giving equality by summation.
+
+Take a convergent subsequence of fixed points and all shares as \(m\to\infty\).
+Let \(S\) be the nonempty set of rows with positive limiting coordinate.
+Every column incident to \(S\) sends all its limiting mass to \(S\), since the other \(x_i\) tend to \(-\infty\) and there are only finitely many edges.
+Thus \(|N(S)|\le |S|\) by the fixed point inequality.
+Condition (4) makes \(S\) the whole set.
+Consequently all row sums in the limit are one, and the shares are supported on (5) with \(x_i\) the logarithms of the positive limiting coordinates.
+In fact a fixed positive gap at the limit forces decay of the share to zero.
+The supported edges admit a perfect matching since their row and column sums are one, which implies Hall's inequalities by summing over any subset of rows.
+We use the [augmenting path proof in C607](Yin_C_A0607_v1.md#lines-and-distinct-marks).
+
+### Deleting an edge while keeping a matching
+
+We now argue by induction on the number of edges of a square graph having a perfect matching.
+If (4) fails then some nonempty proper subset of rows and its neighbors have the same size, by the matching.
+Give those rows and columns the higher of two constant levels and the remaining ones the lower level.
+No high row meets a low column.
+By (3) we can discard all cross terms for a lower bound.
+Each of the two square parts still has a perfect matching, and we use induction separately, adding the two logarithms.
+The same reasoning applies to disconnected graphs.
+Each part has strictly fewer edges.
+
+Otherwise the graph is connected.
+Normalize its spanning tree and pass to the countable right-orderable group \(J\) generated by the normalized labels, as above.
+If \(J\) is trivial, use every remaining edge.
+The resulting graph already has scalar entries.
+If \(J\) is nontrivial, give it an action on the right on the real line by increasing homeomorphisms with no common fixed point.
+For completeness, take the lexicographic order on \(J\times\mathbb Q\) using a right-invariant order in the first position.
+It is countable, dense and without endpoints.
+Identify it with the rationals by alternately extending a finite order isomorphism to cover the next unused element on each side, possible by density and the absence of endpoints.
+Right multiplication on the first coordinate extends uniquely to increasing homeomorphisms of the completion \(\mathbb R\) by taking cuts.
+The extensions still compose as a right action by density.
+Every rational orbit in this realization is unbounded on both sides, since the nontrivial ordered group has no endpoints and acts transitively on its first coordinates.
+This excludes a common real fixed point.
+
+Use \(f_e(x)=x\cdot g_e\) for the normalized labels in (5).
+Put row levels \(x_i\cdot u\) at \((i,u)\) and column levels \(y_j\cdot u\) at \((j,u)\).
+Then the comparison required in (3) follows from
+\[
+             x_i\cdot(g_e u)=(x_i\cdot g_e)\cdot u
+                              \le y_j\cdot u .
+\]
+The edges with equality have a perfect matching by (5).
+At least one edge is discarded, since otherwise the normalized spanning tree makes all \(x_i,y_j\) equal, and the common value would be fixed by all the generators.
+This proves the induction step by (3).
+All choices so far are independent of \(t\) and of the coefficients.
+The successive row and column translations compose to translations of the original rows and columns on the surviving edges, proving part 1 and (1).
+
+### Rank and the possible cancellations
+
+The regular rank is at most \(r\).
+For a maximum matching, start at all unmatched rows, follow unchosen edges to columns and chosen edges back to rows, and let \(S\) be the reached rows.
+Every reached column is matched, by maximality, and the reached columns are precisely \(N(S)\).
+Each matched row in \(S\) is paired with a reached column and conversely.
+Thus the unreached rows and reached columns form a cover of the edges with \(r\) vertices.
+The columns in the cover contribute at most their number to rank, and the remaining columns take values in the rows of the cover.
+
+For a bounded matrix \(\Phi_A(t)/\log t\) tends to its rank as \(t\to\infty\), by bounded convergence on the squared singular spectrum.
+This proves the other rank inequality.
+When the rank is \(r\), subtracting \(r\log t\) from \(\Phi_A(t)\) leaves the integral of \(\log(\lambda+1/t)\) over the positive squared singular spectrum.
+It decreases to \(2\mathcal P_G(A)\) by monotone convergence with a fixed upper bound for \(t\ge1\).
+This gives (2) when the selected ordinary determinant is nonzero.
+
+There are only finitely many possible choices of a square and a subset of its edge positions at fixed size and term count.
+In the determinant for a selected subset each matching has a distinct monomial in the separate variables, so no formal cancellation occurs.
+At numerical coefficients a zero determinant requires the stated vanishing sum.
+Two distinct perfect matchings differ along a union of alternating simple cycles.
+All cycles in the selected graph have label one by the translations in part 1.
+Thus under the simple cycle hypothesis there is just one matching in the selected graph, proving the last assertions.
+
+## Current assessment
+
+[Selected decision](#decision-reviewed-ordered-matchings)
+
+## Assessment history
+
+### Decision initial
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-23T13:42 |
+| status | open |
+| reason | The ordered comparison, the matching selection and the scope of the coefficient tests await independent review. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Choice of a scalar matrix for every coefficient specialization, regularized comparison, matching rank and the necessary cancellations. |
+| argument | [Argument](#argument) | Ordered deletion by prediction, a simplex argument for increasing homeomorphisms, iteration on the support and extraction of the bounds. |
+| dependency | [C1414](Yin_C_A1414_v1.md#decision-reviewed-random-past) | Distance formula for the regularized stack under the invariant order with random tie breaks. |
+| dependency | [C1192](Yin_C_A1192_v1.md#expansion-in-a-positive-direction) | Comparison of spectral masses by intersection with a high space. |
+| dependency | [C607](Yin_C_A0607_v1.md#lines-and-distinct-marks) | Augmenting path proof of Hall's criterion. |
+| support | [C551](Yin_C_A0551_v1.md#decision-reviewed-all-biorders) | The sign bound with a two-sided order for comparison. |
+
+### Decision reviewed-ordered-matchings
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-23T13:54 |
+| status | proved |
+| reason | I accept the proof after R1374. A subset may contain every term of the chosen square, as clarified in the introduction. The rank and sign conclusions use the stated noncancellation hypotheses. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Choice of a scalar matrix for every coefficient specialization, regularized comparison, matching rank and the necessary cancellations. |
+| argument | [Argument](#argument) | Ordered deletion by prediction, a simplex argument for increasing homeomorphisms, iteration on the support and extraction of the bounds. |
+| dependency | [C1414](Yin_C_A1414_v1.md#decision-reviewed-random-past) | Distance formula for the regularized stack under the invariant order with random tie breaks. |
+| dependency | [C1192](Yin_C_A1192_v1.md#expansion-in-a-positive-direction) | Comparison of spectral masses by intersection with a high space. |
+| dependency | [C607](Yin_C_A0607_v1.md#lines-and-distinct-marks) | Augmenting path proof of Hall's criterion. |
+| support | [C551](Yin_C_A0551_v1.md#decision-reviewed-all-biorders) | The sign bound with a two-sided order for comparison. |
+| support | [BL00](../literature/pdf/BL00--ucf.pdf#page=205) | Borwein and Lewis, Theorem 8.1.3, p. 205, for Brouwer's theorem on a finite-dimensional compact convex set. |
+| support | [Sources for the parity count](../audits/reviews/Yin_R_A1374_v1.md#source-scope) | [Wil16](https://www.maths.tcd.ie/~dwilkins/Courses/MA3486/MA3486_Hil2016_CourseNotes/MA3486_Hil2016_PartII.pdf#page=22), Wilkins, MA3486, Part II, Lemma 7.1, pp. 92–93, for the parity form of Sperner's lemma. See also [DS18](https://discretemath.imp.fu-berlin.de/DMII-2019-20/Sperner.pdf#page=9), Das and Szabó, proof of Theorem 3.4, for the induction starting in dimension one. The count is included here. |
+| support | [CR16](../literature/pdf/CR16--arxiv-v1.pdf#page=29) | Clay and Rolfsen, arXiv v1, §2.4, Theorems 2.22–2.23 and Problem 2.24, pp. 22–23, for the back-and-forth construction and the action on the line, applied to the opposite group. Here the absence of a common fixed point is proved directly. |
+| support | [Goe07](../literature/pdf/Goe07--handout-3.pdf#page=4) | Goemans, MIT 18.433, Handout 3, Theorem 1 and Claim 4, pp. 2 and 4, for the matching cover. |
+| review | [R1374](../audits/reviews/Yin_R_A1374_v1.md#finding) | Independent inspection of the regularized inequality for all specializations, the selection and normalization argument and all consequences. |

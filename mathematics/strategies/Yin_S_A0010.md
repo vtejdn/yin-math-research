@@ -59,6 +59,9 @@ In [the half-rank sign case](../claims/Yin_C_A1357_v1.md#the-half-rank-sign-case
 [C1365](../claims/Yin_C_A1365_v1.md#scope) allows small nonzero products vanishing on large balls with no such weight and with a smaller minimum in the finite model.
 For rank at most one half, [C1399](../claims/Yin_C_A1399_v1.md#quotients-by-relations-on-one-support) forces every plane spanned by the images of one vector under the shortest support to be invariant under the group it generates.
 The [deletion test](../claims/Yin_C_A1399_v1.md#deleting-products-from-the-two-supports) describes exactly when deleting \(m\) products still generates the augmentation ideal.
+[C1415](../claims/Yin_C_A1415_v1.md#statement) takes adjoint relations from both the range and the orthogonal complement and permits a small perturbation of one family.
+On each cyclic coset the resulting module has independent translates of the cyclic vector, while their dimension on inverse Følner sets has density zero.
+The simultaneous unitary equations need not retain the algebraic independence conclusion.
 Test whether an exceptional character cocycle can be forced by the equality of the two support restrictions, beyond the sign direction already available in the half-rank sign case.
 [C1377](../claims/Yin_C_A1377_v1.md#divisibility-at-two) forces divisibility by two for the sum of the diagonal identity coefficients of every integral matrix satisfying the sign zero product, even over ramified fields.
 [C1380](../claims/Yin_C_A1380_v1.md#the-half-rank-application) gives one algebraic integer solution for all finite vectors in the corner, and every square-summable solution with zero identity coefficient has odd part of norm at least one half.

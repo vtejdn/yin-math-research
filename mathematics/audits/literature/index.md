@@ -743,3 +743,6 @@ Mathematical content, source inspections, finite computation limits and review r
 | [BRR26 unaudited discovery overview](BRR26/readme.md#unaudited-discovery-overview) | Stable tangent bundles, degree-one maps and hyperbolizing pieces from principal congruence lattices. |
 | [LR24 unaudited discovery overview](LR24/readme.md#unaudited-discovery-overview) | Virtual compact specialness for strict hyperbolization, including the lattice hypotheses. |
 | [Bow14 unaudited discovery overview](Bow14/readme.md#unaudited-discovery-overview) | Hyperbolicity and geodesic tracking from connected subgraphs with slim triangles. |
+| [Lok08 unaudited discovery overview](Lok08/readme.md#unaudited-discovery-overview) | Volume bounds for linear circuits with bounded coefficients. |
+| [Jan06 unaudited discovery overview](Jan06/readme.md#unaudited-discovery-overview) | Determinant lower bounds and wire counts for linear circuits. |
+| [Goe07 unaudited discovery overview](Goe07/readme.md#unaudited-discovery-overview) | Alternating paths and minimum vertex covers for bipartite graphs. |

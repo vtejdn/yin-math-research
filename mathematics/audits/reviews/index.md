@@ -1347,6 +1347,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1367](Yin_R_A1367_v1.md#finding) | One-sided amalgamation on hyperbolic graphs and the rank consequences | [v1](Yin_R_A1367_v1.md) |
 | [Yin_R_A1368](Yin_R_A1368_v1.md#finding) | Simultaneous cyclic and malnormal quasiconvex coefficients | [v1](Yin_R_A1368_v1.md) |
 | [Yin_R_A1369](Yin_R_A1369_v1.md#finding) | Invariant division coefficients over a normal subgroup | [v1](Yin_R_A1369_v1.md) |
+| [Yin_R_A1370](Yin_R_A1370_v1.md#finding) | Cyclic cosets and simultaneous relations for a perturbed projection | [v1](Yin_R_A1370_v1.md) |
+| [Yin_R_A1371](Yin_R_A1371_v1.md#finding) | Independent review of the positive singular tail after erasures on a tree | [v1](Yin_R_A1371_v1.md) |
+| [Yin_R_A1372](Yin_R_A1372_v1.md#finding) | Random past distances and logarithmic loss after thinning | [v1](Yin_R_A1372_v1.md) |
+| [Yin_R_A1373](Yin_R_A1373_v1.md#finding) | Independent review of lower bounds for coset realizations of sparse pencils | [v1](Yin_R_A1373_v1.md) |
+| [Yin_R_A1374](Yin_R_A1374_v1.md#finding) | Independent review of the matching of leading terms | [v1](Yin_R_A1374_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

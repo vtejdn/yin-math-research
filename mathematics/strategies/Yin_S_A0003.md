@@ -137,6 +137,9 @@ Passing to these quotients prevents approximation by the [specified target class
 [C1398](../claims/Yin_C_A1398_v1.md#statement) tests marked rank continuity for all complex matrices by one spectral quantile on injective integral Gram matrices of identity augmentation in that same group.
 Any jump permits the proportion near zero to approach one across the family of tests.
 With the [individual logarithmic moment condition](../claims/Yin_C_A1398_v1.md#consequences-for-integrality) at an exponent strictly between \(1-10^{-9}\) and one, the quantile bound would imply A0001.
+[C1414](../claims/Yin_C_A1414_v1.md#tests-for-torsion-free-groups) gives both tests in terms of randomly ordered columns.
+For A0004 a sufficiently small fixed positive exponent in its weighted estimate suffices on the single finitely presented group.
+The additional uniform test for A0001 may erase a fixed positive fraction of the columns independently.
 [C1400](../claims/Yin_C_A1400_v1.md#a-scalar-quantile) gives the parallel scalar criterion, which also detects matrix discontinuity if a scalar defect exists on a finitely presented group.
 The missing direction is to detect a matrix failure when every nonzero scalar on every finitely presented torsion-free group is injective.
 [C1401](../claims/Yin_C_A1401_v1.md#statement) preserves every nonzero matrix rank while both directions are injective on any one fixed \(\ell^p\) with \(1\le p<2\).
