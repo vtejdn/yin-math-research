@@ -68,7 +68,7 @@ The division by a finite field degree in numerical recovery does not transfer a 
 
 ## Current decision
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-temporary-retirement)
 
 ## Lifecycle and completion
 
@@ -84,3 +84,16 @@ The division by a finite field degree in numerical recovery does not transfer a 
 | Relation | Target | Scope |
 | --- | --- | --- |
 | contract | [Contract](#contract) | Bounded-torsion complex-coefficient strong Atiyah conjecture over all discrete groups with finite lcm of finite-subgroup orders, with the stated trace normalization and completion criteria. |
+
+### Decision temporary-retirement
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-23T12:32 |
+| status | retired |
+| authority | Yin explicitly requested temporary retirement of A0005. |
+| reason | Set aside the bounded-torsion problem for now. Its general assertion remains open. Retain the results and their reviews at their established scopes. Pursuit of this Task requires an explicit instruction from Yin to reactivate it. The separate torsion-free Task [A0001](Yin_T_A0001_v1.md#contract) continues. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| contract | [Contract](#contract) | A proof of the full complex rank lattice or an example with bounded finite-subgroup orders and a kernel dimension outside that lattice remains due, together with independent review of the entire chain. |

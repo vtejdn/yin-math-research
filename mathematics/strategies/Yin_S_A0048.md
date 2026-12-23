@@ -10,7 +10,7 @@ author: Yin
 | [Yin_T_A0007_v4](../tasks/Yin_T_A0007_v4.md#contract) | Produce a hyperlinear image retaining an omitted triangle word, or show that arbitrary unbounded-dimension approximate unitary representations must collapse it. |
 | [Yin_T_A0008_v2](../tasks/Yin_T_A0008_v2.md#contract) | Test split omitted-word quotient pairs for direct-product permanence in Branch 1 and decide $\mathrm{EF}^\infty$ versus $D^\infty$ on un-enlarged negative-determinant base and central-extension groups in Branch 2. |
 | [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Compare omitted-zero logarithms across central characters, coefficient norms, and pre-shear hyperbolic base groups (D96 and D100) while keeping matrix template complexity fixed. |
-| [Yin_T_A0005_v1](../tasks/Yin_T_A0005_v1.md#contract) | Recover the exact complex rank contribution of each character of a finite cyclic central kernel over a torsion-free Property-(T) quotient. |
+| [Yin_T_A0005_v1](../tasks/Yin_T_A0005_v1.md#contract) | The test at individual finite-order characters is on hold under the [retirement decision](../tasks/Yin_T_A0005_v1.md#decision-temporary-retirement). |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Test complex rank integrality on the torsion-free infinite cyclic central extension via the character distribution of twisted matrix ranks. |
 | [Yin_T_A0004_v2](../tasks/Yin_T_A0004_v2.md#contract) | Test complex rank integrality on the finitely presented torsion-free Property-(T) central extension (C756 and C765) whose rational and finite-quotient tests miss free-kernel homology classes. |
 | [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Test whether a rational projection over the central extension can have nonconstant fiber trace along the infinite-order central generator. |
@@ -20,7 +20,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Primary active discriminating root for A0008 v2, A0007 v4, and counterexample-side A0005 (consolidating unbounded-dimension non-projective unitary tests from paused Yin_S_A0033 and finite-support central-arc realization tests from paused Yin_S_A0102 and Yin_S_A0103, after BMM26-U001 settled complex strong Atiyah on the torsion-free hyperbolic base C755): (1) test $\mathrm{EF}_p$, C1094 algebraic $(1-z)$-localization exact points, and C766 all-order vanishing at $\theta=0$ on C755 and C765 (Branch 2 with Yin_S_A0040); (2) decide unbounded-dimension non-projective unitary approximations violating C1088(4) spectral spread beyond C760 and C767 v2 (A0007 v4, informed by L167 Proposition 1); (3) test finite-support realization of nonconstant affine central-arc branches (C1166) on C756 and C765 (with Yin_S_A0036); and (4) test split omitted-word pairs $(Q_1,Q_2)$ for direct-product permanence (Branch 1 with Yin_S_A0037). |
+| priority | Test \(\mathrm{EF}_p\), C1094 localization and C766 vanishing on C755 and C765 with S40, and compare the unbounded-dimensional tests with the spread in C1088(4) for A0007 v4. For A0008 v2 test the split quotient pairs with S37. The central-arc test continues for the torsion-free extensions and the logarithmic comparison. |
 
 ## Feedback and lineage
 
@@ -83,12 +83,13 @@ Even faithful such specializations into complete valued algebras lose all exact 
    Test whether an exact point survives on the algebraic localization at \(1-z\) before the norm closure in C1094, or whether the finite modular factorizations already obstruct every such point.
 2. **Hyperlinear image versus all-dimension unitary collapse (`A0007 v4`, consolidating paused [Yin_S_A0033](Yin_S_A0033.md#route)).**
    Test finite-quotient maps detecting the adjacent-copy power missed by `C767 v2` or unbounded-dimension non-projective unitary approximations violating `C1088(4)` spectral spread while keeping $z$ nontrivial (necessarily carrying uniform diagonal-intertwining defect $\varepsilon(U_s)>0$ by [L167 Proposition 1](../ledger/Yin_L_A0167_v1.md#structural-blind-spots-of-bare-noncommutative-spaces-on-discrete-group-rings-and-quantitative-diagonal-intertwining-separation-of-soficity), which would refute `hyperlinear => D(G)`), against an all-dimension normalized Hilbert--Schmidt collapse bound extending `C760` and `C765`.
-3. **Finite-support central-arc realization (`A0005`/`A0004`, with [Yin_S_A0036](Yin_S_A0036.md#route)), split omitted-word quotient pairs (`A0008 v2` Branch 1, with [Yin_S_A0037](Yin_S_A0037.md#route)), and pre-shear logarithm scaling (`A0006 v2`).**
+3. **Finite-support central-arc realization (`A0004`), split omitted-word quotient pairs (`A0008 v2` Branch 1, with [Yin_S_A0037](Yin_S_A0037.md#route)), and pre-shear logarithm scaling (`A0006 v2`).**
    Test on `C756` and `C765` whether a finite group-ring matrix can realize a nonconstant affine central-arc branch of `C1166`, quotient out complementary subsets of omitted triangle words prior to central identification to test $D(Q_1)\wedge D(Q_2)$ while $Q_1\times Q_2$ retains the combined deficit, and compare the pre-shear regular logarithm on punctured hyperbolic base groups against [C479](../claims/Yin_C_A0479_v1.md#factorization-over-the-group-algebra) via two-copy graph folds and Vandermonde conjugate retractions ([D96](../drafts/Yin_D_A0096.md#the-regular-tree-comparison), [D100](../drafts/Yin_D_A0100.md#retractions-with-a-free-kernel)).
    For A0005, [C1403](../claims/Yin_C_A1403_v1.md#decision-reviewed-assembly-bound) bounds the denominator uniformly for each dimension and torsion bound.
    [C1404](../claims/Yin_C_A1404_v1.md#decision-reviewed-optimal-denominator) attains it on cyclic central extensions with finite-support denominator exactly the central order.
    Thus even arbitrarily large prime exponents in projection traces can disappear at finite support.
-   Test whether clearing the denominator on the regular closure forces a finite-support character space to have constant rank outside an algebraic subset.
+   Test constancy outside an algebraic subset for the torsion-free extension.
+   The individual finite-order denominator question stays with paused [S36](Yin_S_A0036.md#route).
 
 ## Evidence Pointers
 

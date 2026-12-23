@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Primary active root for A0005 bounded-torsion denominator sharpness $d(G)\stackrel{?}{=}\ell(G)$ (consolidating positive finite-support central-arc constancy tests from paused Yin_S_A0103 and Yin_S_A0102 after C1167 and C1177 settled CAT(0) square-complex and virtually compact special cases, while curtailing witness-independent C780, C781, C784, and C796): focus inside $\mathcal S_{\mathrm{fa}}(G)$ (C821 v2) on whether finite group-ring matrices over finite-order central-character quotients of Property-(T) extensions (C756, C757, C765, and C770, coordinated with Yin_S_A0048) stay constant across C1166 affine rank branches or realize a denominator exceeding $\ell(G)$ (C1173), alongside non-CAT(0) three-projection cancellation tests (C800, C804, and C806) and factor-of-three cyclic three-tree permutation lifting (C689 and D88). |
+| disposition | paused |
+| priority | Paused with no subroutes on the temporary retirement of A0005. The central-character, three-projection and three-tree tests remain unresolved. Reconsider them after explicit reactivation of A0005. The independent logarithmic tests of A0006 continue on their own routes. |
 
 ## Feedback and lineage
 
@@ -28,7 +28,7 @@ author: Yin
 
 ## Breakthrough Target and Mechanism
 
-This main strategy decides whether the complex matrix-rank denominator $d(G)$ equals the least common multiple $\ell(G)$ of finite-subgroup orders across all groups with $\ell(G)<\infty$ (`A0005`).
+The question here is whether the complex matrix-rank denominator \(d(G)\) equals the least common multiple \(\ell(G)\) of finite-subgroup orders whenever \(\ell(G)<\infty\).
 Four reductions sharpen the problem to concrete algebraic and analytic tests:
 - **Subgroup reduction to $\mathcal S_{\mathrm{fa}}(G)$ and cyclic central kernels:** By greatest coproduct Sylvester ranks ([C820](../claims/Yin_C_A0820_v1.md#decision-reviewed-coproduct-ranks)) and free-factor corner cutting, [C821 v2](../claims/Yin_C_A0821_v2.md#decision-reviewed-common-denominator) proves $d(G)=\operatorname{lcm}_{P\in\mathcal S_{\mathrm{fa}}(G)}d(P)$ unconditionally across all groups (and $\Lambda(G)=\bigcup_{P\in\mathcal S_{\mathrm{fa}}(G)}\Lambda(P)$ under $\iota(R_G)<\infty$ in [C822](../claims/Yin_C_A0822_v1.md#decision-reviewed-central-descent)), so any violation occurs on a finitely generated group with finite abelianization retaining $\ell(P)=\ell(G)$.
   Across finite normal subgroups $K\triangleleft G$, any failure transfers to a central cyclic extension of a finite-index subgroup of $G/K$ keeping $\ell(G)$ ([C794](../claims/Yin_C_A0794_v1.md#decision-reviewed-normal-kernel)), where fixed-matrix complex rank integrality reduces to integral tests on central products ([C793](../claims/Yin_C_A0793_v1.md#decision-reviewed-central-integral)) or cyclic corners $eD_{\mathbb Q}(G)e$ of representation-trivial two-generator groups ([C779](../claims/Yin_C_A0779_v1.md#decision-reviewed-corner-transfer)).
@@ -70,6 +70,9 @@ On the three-projection counterexample route (`C800`), prime $f$ and $f=4$ are i
 Meanwhile, witness-independent single-measure, factorial-group, and periodic-cycle reformulations ([C780](../claims/Yin_C_A0780_v1.md#one-fixed-matrix-on-two-generators), [C781](../claims/Yin_C_A0781_v1.md#decision-reviewed-fixed-sparse), [C784](../claims/Yin_C_A0784_v1.md#decision-reviewed-single-measure), [C796](../claims/Yin_C_A0796_v1.md#decision-reviewed-periodic)) add no leverage at fixed $\ell(G)$ and are curtailed.
 
 ## Next Discriminating Step and Decision Conditions
+
+The following tests are held under the [retirement decision](../tasks/Yin_T_A0005_v1.md#decision-temporary-retirement).
+The separate logarithmic comparison for A0006 remains available in [S48](Yin_S_A0048.md#route).
 
 1. **Nontrivial character ranks and affine-branch realization on Property-(T) central cyclic quotients ([C756](../claims/Yin_C_A0756_v1.md#decision-reviewed-cyclic-separation), [C757](../claims/Yin_C_A0757_v1.md#decision-reviewed-universal-center), [C765](../claims/Yin_C_A0765_v1.md#one-determinant-level-with-the-compression), [C1166](../claims/Yin_C_A1166_v1.md#decision-reviewed-twisted-polynomials)).**
    Test integral matrices on central products ([C793](../claims/Yin_C_A0793_v1.md#decision-reviewed-central-integral)) and individual nontrivial central-character twists of the `C756`/`C765` quotients to decide whether a finite group-ring matrix can realize a nonconstant affine rank branch of `C1166` (yielding a fractional nullity denominator exceeding $\ell(G)=l$) or whether `C766` minors stay integral at every finite-order character.

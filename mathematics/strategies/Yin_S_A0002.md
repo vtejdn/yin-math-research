@@ -10,14 +10,14 @@ author: Yin
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Establish strong-Atiyah integer matrix-rank permanence across infinite-edge amalgams, HNN extensions (including the scaling HNN test group), and subgroup extensions. |
 | [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Establish division-closure regularity and complete deletion of the local commutation condition across graphs of groups, cyclic edges, HNN extensions, and finite-index extensions. |
 | [Yin_T_A0004_v2](../tasks/Yin_T_A0004_v2.md#contract) | Establish integral ranks on finitely presented torsion-free graphs of groups and determine the scope of this approach to universal groups. |
-| [Yin_T_A0005_v1](../tasks/Yin_T_A0005_v1.md#contract) | Study vertex localization, regular closure, and the sharp rank denominator on groups with bounded torsion acting on products of trees and their finite extensions. |
+| [Yin_T_A0005_v1](../tasks/Yin_T_A0005_v1.md#contract) | The bounded-torsion denominator branch is on hold under the [retirement decision](../tasks/Yin_T_A0005_v1.md#decision-temporary-retirement). |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Extend the coefficient fields of C1367–C1369 to further vertices and test the crossed product for finite extensions of torsion-free abelian groups. Compare edge-coset columns in C1131 for larger edge groups. |
+| priority | Extend the cyclic gluing argument to torsion-free vertex groups acting freely on bounded-valence hyperbolic graphs. Test the edge-coset comparison of C1131 for larger subgroups. |
 
 <a id="current-allocation"></a>
 <a id="comparing-supports-after-localization"></a>
@@ -68,7 +68,8 @@ The hyperbolicity constants of the new ambient groups need not stay bounded.
 [C1407](../claims/Yin_C_A1407_v1.md#decision-reviewed-link-covers) realizes arbitrary finite principal link coverings at the vertices of a real moment-angle complex for a flag triangulation.
 Cutting along successive coordinates gives sharp finite-support denominators, equality of the two closures and individual logarithmic finiteness throughout the subgroup and finite product construction.
 [C1408](../claims/Yin_C_A1408_v1.md#decision-reviewed-single-vertex) attains the full permutation bound on assembly at a single vertex while preserving the sharp finite-support denominator on every power.
-For trees with large finite-by-cyclic auxiliary vertices, test whether the large orders can contribute only a single factor to the denominator when all higher cell stabilizers stay bounded.
+[C1409](../claims/Yin_C_A1409_v1.md#decision-reviewed-even-cell-bound) limits the cost of the large auxiliary stabilizers to a single factor when the positive even cells have bounded stabilizer orders.
+[C1410](../claims/Yin_C_A1410_v1.md#decision-reviewed-common-field) uses this bound and two consecutive representation dimensions to extract the individual coefficients at all cyclic indices in one common field.
 
 ## Central Obstruction and Key Open Points
 
@@ -106,8 +107,8 @@ Mere smoothness of field generators and differentiation closure allow the exampl
 For torsion, [C1388](../claims/Yin_C_A1388_v1.md#keeping-the-center-fixed) shows that even Gaussian decay can attain the larger abelian index bound with fixed finite subgroup orders.
 The [central attachments](../claims/Yin_C_A1388_v1.md#realizing-cyclic-coefficients-on-a-central-projection) convert a violation over the original fields into a group-ring violation.
 [C1390](../claims/Yin_C_A1390_v1.md#statement) forces a finitely generated witness of relative property (T) on the relevant cyclic subgroup for \(\Theta_{\pi/4}\) to occur in a group rank closure.
-Test this remaining case and the passage to the larger fields in C1368, where the ambient rank closure need not contain the new coefficients.
-For vertices with torsion, test whether the trace calculation in C1366 survives a nontrivial kernel of the free to proper map on the first K-homology of a vertex.
+The possible passage of such a coefficient to the larger fields in C1368 remains open.
+Defer the bounded-torsion tests under [A0005](../tasks/Yin_T_A0005_v1.md#decision-temporary-retirement), including the effect of a kernel on first K-homology in the comparison between free and proper actions.
 The question for a universal group needs an input outside [the excluded class](../claims/Yin_C_A1359_v2.md#target-groups).
 
 ## Evidence Pointers

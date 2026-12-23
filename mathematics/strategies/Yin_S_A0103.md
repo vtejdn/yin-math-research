@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | Paused as an independent root route (with no subroutes) after C1162 and C1163 proved complex rank integrality on torsion-free groups in $\mathcal P_0$ (alongside BMM26-U001 on all torsion-free subgroups of word-hyperbolic groups), C1167 proved sharp rank denominators on CAT(0) square-complex actions settling the Kropholler–Vankov branching prime two, C1177 settled all multipliers on virtually compact special groups, and C1178–C1188 proved constant stable kernel classes on twisted $\mathbb Z^d$ ($d\le 5$) and off null sets on rational multiplier spaces; the surviving finite-support realization test for nonconstant affine central-arc branches (C1166 and C1173) is consolidated in active roots Yin_S_A0036 and Yin_S_A0048, and this route reopens only for higher-dimensional CAT(0) cube-complex actions with unfilled link simplices escaping C1167. |
+| priority | Paused as an independent root route (with no subroutes) after C1162 and C1163 proved complex rank integrality on torsion-free groups in $\mathcal P_0$ (alongside BMM26-U001 on all torsion-free subgroups of word-hyperbolic groups), C1167 proved sharp rank denominators on CAT(0) square-complex actions settling the Kropholler–Vankov branching prime two, C1177 settled all multipliers on virtually compact special groups, and C1178–C1188 proved constant stable kernel classes on twisted $\mathbb Z^d$ ($d\le 5$) and off null sets on rational multiplier spaces. The torsion-free central-arc test belongs to Yin_S_A0048. Reopen this route only for higher-dimensional CAT(0) cube-complex actions with unfilled link simplices escaping C1167. |
 
 ## Feedback and lineage
 
@@ -110,7 +110,8 @@ Continue toward a counterexample to the group-ring statement only if the constru
 This settles the even branching prime for the group-ring ranks in the branched covers of Kropholler and Vankov.
 The construction passes to groups of lifts of finite portions and uses virtual specialness on each approximation.
 Check the obstruction to the same procedure in higher dimensions at links with unfilled simplices.
-Keep this geometric projection-trace route paused with no subroutes after `C1162`, `C1163`, `C1167`, `C1177`, and `C1178`–`C1188` closed hyperbolic-graph, CAT(0) square-complex, virtually compact special, and rank-$\le 5$ twisted-abelian classes, consolidating all surviving finite-support realization tests for nonconstant affine central-arc branches (`C1166` and `C1173`) on Property-(T) central extensions into active roots [Yin_S_A0036](Yin_S_A0036.md#route) and [Yin_S_A0048](Yin_S_A0048.md#route).
+This route remains paused with no subroutes.
+The finite-support tests for nonconstant central-arc branches stay with [S48](Yin_S_A0048.md#route) for torsion-free extensions and with paused [S36](Yin_S_A0036.md#route) for the individual finite-order characters.
 Reopen only when a higher-dimensional CAT(0) cube-complex action with unfilled link simplices requires lifting finite portions beyond `C1167`.
 
 ## Evidence Pointers

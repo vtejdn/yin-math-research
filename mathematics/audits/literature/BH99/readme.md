@@ -30,3 +30,7 @@ See [the sign correction in II.12.29](Yin_U001.md#bh99-u001) for the derivation 
 In particular the local groups inject in the direct limit.
 I accept this first conclusion of Theorem II.12.28 at its statement, without reviewing its proof in Part III.
 The further conclusion stated there for finite local groups is outside this use.
+
+On 23 December 2026 UTC I checked [III.Γ.3.6(2) and III.Γ.3.10(1)](../../../literature/pdf/BH99.pdf#page=484) on printed pp. 461–462.
+In a word-hyperbolic group the integer powers of an infinite-order element form a quasi-geodesic, and a finitely generated subgroup is quasiconvex precisely when its inclusion is a quasi-isometric embedding.
+I accept these statements for the commensurator calculation in [C1410](../../../claims/Yin_C_A1410_v1.md#the-elementary-subgroups), without a review of the full hyperbolic geometry background.
