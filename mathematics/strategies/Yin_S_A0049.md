@@ -101,7 +101,11 @@ It extends the comparison and the zero test to sums of translated fractions from
 [C1422](../claims/Yin_C_A1422_v1.md#statement) therefore gives individual finiteness for the same border around amenable blocks and a computable uniform bound for blocks of bounded derived length.
 [C1423](../claims/Yin_C_A1423_v1.md#decision-reviewed-support-intersections) needs common denominators only on the pairwise overlaps that carry the cancelled parts.
 For two by two matrices [C1424](../claims/Yin_C_A1424_v1.md#decision-reviewed-two-columns) needs just one amenable intersection of two support difference groups in a row or column.
-Test whether one can order a quotient and keep division coefficients over the kernel, including the logarithmic estimates.
+[C1425](../claims/Yin_C_A1425_v1.md#decision-reviewed-ordered-cosets) permits ordered cosets and reduces the joint full-rank and lower-bound problem for scalars to finitely generated subgroups without any nontrivial right-orderable image.
+[C1426](../claims/Yin_C_A1426_v1.md#decision-reviewed-division-coefficients) proves the intersection comparison over a right-orderable quotient with division coefficients on the kernel.
+[C1427](../claims/Yin_C_A1427_v1.md#decision-reviewed-quotient-matrices) tests the three matrix forms in the quotient and charges the logarithmic loss to finitely many matrices over the kernel.
+At bounded derived length of the required quotient subgroups or intersections, [C1428](../claims/Yin_C_A1428_v1.md#decision-reviewed-finite-kernel-tests) gives a computable bound on the sizes and coefficient sums needed for the rank and logarithm tests there.
+Can one obtain a finite lower bound in the whole right-orderable case by handling a zero retained determinant when division uses nonamenable intersections?
 For [the sparse pencils](../claims/Yin_C_A1222_v1.md#statement), [C1416](../claims/Yin_C_A1416_v1.md#statement) excludes a bounded number of types on full coset restrictions and on the specified windows even with the stated errors.
 A construction allowing changes of basis beyond permutations and translations, or using only a part of an invariant space, remains possible.
 
