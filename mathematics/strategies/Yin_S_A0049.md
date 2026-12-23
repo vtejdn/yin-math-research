@@ -87,6 +87,9 @@ For that question test how much of the construction in [C1108](../claims/Yin_C_A
 
 [C1414](../claims/Yin_C_A1414_v1.md#statement) expresses the logarithmic integral of an injective contraction as a sum of expected costs of predicting columns from their predecessors in an invariant order.
 [C1447](../claims/Yin_C_A1447_v1.md#decision-reviewed-window-increments) recovers the regularized determinant on any group by finite sets of rows, with an explicit error depending only on the norm bound, column count, radius and regularization.
+[C1461](../claims/Yin_C_A1461_v1.md#decision-reviewed-deletion-moments) gives a bounded error down to reciprocal radius for local choices of subsets matching a finite list of trace moments.
+With a uniform positive lower bound on the selected distances to spans at every degree it excludes a kernel and bounds the ordinary logarithm.
+A kernel or a strict logarithmic loss produces a finite polynomial obstruction, though an obstruction need not imply loss.
 The missing uniformity as the regularization vanishes concerns the dependence on the radius.
 Weighting this cost by a positive power of the fraction still to be revealed tests a power of the small spectral tail.
 [C1417](../claims/Yin_C_A1417_v1.md#statement) preserves the unweighted test after adjoining a free tree boundary and independently erasing output coordinates at fixed density, even though finitely supported integral vectors now span the kernel after closure.
@@ -111,7 +114,8 @@ At bounded derived length of the required quotient subgroups or intersections, [
 [C1446](../claims/Yin_C_A1446_v1.md#decision-reviewed-coset-cancellation) handles finite cancellation on ordered cosets without requiring the stabilizer to be normal.
 [C1448](../claims/Yin_C_A1448_v1.md#decision-reviewed-single-window) bounds the logarithmic loss for two rows by a single stabilizer determinant and a choice of one scalar cost per subtraction.
 For a trivial stabilizer and integer entries, [C1449](../claims/Yin_C_A1449_v1.md#decision-reviewed-prime-divisibility) gives a nonnegative bound after at most two subtractions followed by separation.
-For a loss in its last scalar determinant some prime must occur at least to the third power in a multiplier denominator, and the points using that prime must escape every single coset of an amenable subgroup.
+By [C1462](../claims/Yin_C_A1462_v1.md#decision-reviewed-divided-row), for a loss in its last scalar determinant some prime must occur at least to the fourth power in a multiplier denominator, and the points using that prime must escape every single coset of an amenable subgroup.
+One divided row supported on the negative cone with an invertible constant can suffice at every precision.
 By [C1453](../claims/Yin_C_A1453_v1.md#decision-reviewed-valuation-lift), a Hughes-free division ring over the residue group algebra of a locally indicable group lifts through every discrete valuation with that residue field.
 [C1454](../claims/Yin_C_A1454_v1.md#decision-reviewed-subgroup-lengths) excludes all powers of a prime when the affected points lie on one subgroup coset, the order is Conradian on every conjugate and the subgroup has that division ring over the prime field.
 At fixed matrix size and number of group terms [C1455](../claims/Yin_C_A1455_v1.md#decision-reviewed-uniform-valuations) gives a single integer of polynomial size in the coefficient norm controlling the entire torsion length at all such primes on a locally indicable group.

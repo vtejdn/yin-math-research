@@ -1394,6 +1394,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1414](Yin_R_A1414_v1.md#finding) | Independence with arbitrary series on a subgroup | [v1](Yin_R_A1414_v1.md) |
 | [Yin_R_A1415](Yin_R_A1415_v1.md#finding) | Compatible projections and recovery on intersecting cosets | [v1](Yin_R_A1415_v1.md) |
 | [Yin_R_A1416](Yin_R_A1416_v1.md#finding) | Common reachable positions and logarithmic bounds | [v1](Yin_R_A1416_v1.md) |
+| [Yin_R_A1417](Yin_R_A1417_v1.md#finding) | Local deletion moments and logarithmic determinants | [v1](Yin_R_A1417_v1.md) |
+| [Yin_R_A1418](Yin_R_A1418_v1.md#finding) | Third-power divisibility and the divided-row test | [v1](Yin_R_A1418_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

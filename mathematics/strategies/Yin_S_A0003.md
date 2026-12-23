@@ -151,6 +151,9 @@ Passing to these quotients prevents approximation by the [specified target class
 Any jump permits the proportion near zero to approach one across the family of tests.
 With the [individual logarithmic moment condition](../claims/Yin_C_A1398_v1.md#consequences-for-integrality) at an exponent strictly between \(1-10^{-9}\) and one, the quantile bound would imply A0001.
 [C1414](../claims/Yin_C_A1414_v1.md#tests-for-torsion-free-groups) gives both tests in terms of randomly ordered columns.
+[C1461](../claims/Yin_C_A1461_v1.md#decision-reviewed-deletion-moments) bounds the truncated logarithmic moment using one linear equation per degree on distributions of local column sets, without consistency with any global order.
+A fixed positive lower bound on the distance to the chosen columns at every depth suffices for the ordinary logarithmic bound on an injective input.
+Its failure in this test alone does not force spectral loss.
 For A0004 a sufficiently small fixed positive exponent in its weighted estimate suffices on the single finitely presented group.
 The additional uniform test for A0001 may erase a fixed positive fraction of the columns independently.
 
