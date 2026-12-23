@@ -219,7 +219,10 @@ Failure of A0004 would give constant nullities dense in the nonnegative reals ac
 Thus no additional restriction on this array follows from requiring a simple cubic base of large girth.
 For one column [C1495](../claims/Yin_C_A1495_v1.md#decision-reviewed-metabelian-quotient) excludes a kernel whenever the three surviving labels after right translation generate a torsion-free group with infinite metabelianization.
 The two-label case follows from the [binomial computation](../claims/Yin_C_A1491_v2.md#extreme-products).
-Can one exclude a fractional kernel for the triples with finite metabelianization, or transfer a general failure to one such triple?
+[C1497](../claims/Yin_C_A1497_v1.md#decision-reviewed-dihedral-covers) and [C1498](../claims/Yin_C_A1498_v1.md#decision-reviewed-planar-images) extend this exclusion to infinite planar isometry images.
+The highest-level argument in C1498 also rules out algebraic annihilators of a three-term element over any division ring in a crossed product under this hypothesis.
+With a normal subgroup and three occupied cosets in a quotient of this kind, [C1500](../claims/Yin_C_A1500_v1.md#decision-reviewed-three-cosets) forces a fractional kernel already on a scalar or a four by four matrix over the subgroup if the original scalar has a nonzero kernel.
+Can one exclude a fractional kernel for triples without any infinite planar isometry image?
 
 Can the rank comparison be reversed for all subgroups of the universal covering group of the real projective group?
 Can one reduce the singular tests to relators beyond the Ore case by controlling the radical of the formal localization?

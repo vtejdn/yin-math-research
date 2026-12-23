@@ -216,7 +216,12 @@ It factors the whole extreme product coefficient, with [the constant coset inclu
 [C1495](../claims/Yin_C_A1495_v1.md#decision-reviewed-metabelian-quotient) resolves the cancellation there by a weighted common power identity.
 Thus a trinomial whose normalized labels generate a torsion-free group with infinite metabelianization is injective with nonnegative logarithm for Gaussian integer coefficients.
 In the one-column case of C1488 this controls the logarithm directly after clearing denominators by the ordinary determinant.
-Can one obtain a comparable selection from a nonabelian finite cover with a real character on its kernel?
+[C1496](../claims/Yin_C_A1496_v1.md#decision-reviewed-finite-cover-assignments) compares with optimal assignments on any finite cover and evaluates components with vertex degrees at most two.
+For dihedral quotients [C1497](../claims/Yin_C_A1497_v1.md#decision-reviewed-dihedral-covers) forces precisely such components by ruling out even alternating ties.
+The abelian and dihedral hypotheses together amount to an infinite planar isometry image by [C1498](../claims/Yin_C_A1498_v1.md#decision-reviewed-planar-images).
+[C1499](../claims/Yin_C_A1499_v1.md#decision-reviewed-homogeneous-blocks) lifts the selection to three homogeneous blocks with invertible affiliated coefficients over a normal subgroup.
+For integral scalar inputs meeting three cosets, [C1500](../claims/Yin_C_A1500_v1.md#decision-reviewed-three-cosets) transfers a lower bound from size four over that subgroup, assuming integral ranks at the same size, with at most triple the coefficient sum.
+Can one obtain equally small components for a finite cover with a real character when all infinite planar isometry images are excluded?
 For a direct order argument, the required invariant extension cannot be assumed even for a deterministic partial order on a free group, as illustrated in [Alp26](../audits/literature/Alp26/readme.md#unaudited-discovery-overview) building on [GLM24](../audits/literature/GLM24/readme.md#unaudited-discovery-overview).
 
 1. **The loss in fixed size.**

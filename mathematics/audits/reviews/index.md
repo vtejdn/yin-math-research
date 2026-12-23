@@ -1432,6 +1432,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1452](Yin_R_A1452_v1.md#finding) | Optimal matchings for three distinct cyclic residues | [v1](Yin_R_A1452_v1.md) |
 | [Yin_R_A1453](Yin_R_A1453_v1.md#finding) | Optimal matchings for three shifts with a generating difference | [v1](Yin_R_A1453_v1.md) |
 | [Yin_R_A1454](Yin_R_A1454_v1.md#finding) | Trinomials with infinite metabelianization and the order-six cancellation | [v1](Yin_R_A1454_v1.md) |
+| [Yin_R_A1455](Yin_R_A1455_v1.md#finding) | Optimal assignments on a finite cover and the logarithm of a cycle | [v1](Yin_R_A1455_v1.md) |
+| [Yin_R_A1456](Yin_R_A1456_v1.md#finding) | Independent review of the trinomial bound on a dihedral cover | [v1](Yin_R_A1456_v1.md) |
+| [Yin_R_A1457](Yin_R_A1457_v1.md#finding) | Planar images and three homogeneous terms in a crossed product | [v1](Yin_R_A1457_v1.md) |
+| [Yin_R_A1458](Yin_R_A1458_v1.md#finding) | Three homogeneous blocks over a normal subgroup | [v1](Yin_R_A1458_v1.md) |
+| [Yin_R_A1459](Yin_R_A1459_v1.md#finding) | The four by four test for three cosets | [v1](Yin_R_A1459_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
