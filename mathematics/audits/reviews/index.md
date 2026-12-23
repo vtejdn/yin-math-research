@@ -1375,6 +1375,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1395](Yin_R_A1395_v1.md#finding) | Finite rank tables and leading terms in affiliated corners | [v1](Yin_R_A1395_v1.md) |
 | [Yin_R_A1396](Yin_R_A1396_v1.md#finding) | Finite kernel tests for logarithmic loss over locally indicable quotients | [v1](Yin_R_A1396_v1.md) |
 | [Yin_R_A1397](Yin_R_A1397_v1.md#finding) | A cyclic denominator after two projection cuts | [v1](Yin_R_A1397_v1.md) |
+| [Yin_R_A1398](Yin_R_A1398_v1.md#finding) | Relative stable flatness across a tree and extension of derivations | [v1](Yin_R_A1398_v1.md) |
+| [Yin_R_A1399](Yin_R_A1399_v1.md#finding) | Subgroup filtrations and relative stable flatness over iterated graph quotients | [v1](Yin_R_A1399_v1.md) |
+| [Yin_R_A1400](Yin_R_A1400_v1.md#finding) | Determinant class and logarithmic filtrations over graph quotients | [v1](Yin_R_A1400_v1.md) |
+| [Yin_R_A1401](Yin_R_A1401_v1.md#finding) | Rank groups from finite subgroup preimages | [v1](Yin_R_A1401_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

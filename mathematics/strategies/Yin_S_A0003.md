@@ -65,7 +65,12 @@ This does not decide whether the radical itself vanishes.
 For arbitrary subgroups of a locally indicable group, [C1435](../claims/Yin_C_A1435_v1.md#decision-reviewed-pure-double-cosets) preserves independence on all double cosets after tensoring with any module for the diagonal action.
 For a locally indicable quotient with finite rank denominator on the kernel, [C1436](../claims/Yin_C_A1436_v1.md#decision-reviewed-finite-denominator) preserves that denominator exactly and transfers equality of the division and regular closures.
 Its intermediate crossed product maps stably flatly to the regular closure.
-Test extension of derivations through this map in the argument with permuted copies of a group.
+[C1442](../claims/Yin_C_A1442_v1.md#decision-reviewed-relative-flatness) extends derivations across this map and compares the two graph resolutions.
+For quotients built from locally indicable and finite groups by extensions, graphs and directed unions, [C1443](../claims/Yin_C_A1443_v1.md#decision-reviewed-quotient-filtrations) obtains relative stable flatness, closure ascent and both directions of filtration agreement at a finite denominator on the total group.
+In this hierarchy, [C1444](../claims/Yin_C_A1444_v1.md#decision-reviewed-local-denominators) obtains closure equality and stable flatness of the complex group algebra map when each finitely generated subgroup has a finite rank denominator.
+[C1445](../claims/Yin_C_A1445_v1.md#decision-reviewed-finite-preimages) computes the denominator from the preimages of finite subgroups for the specified subclass, including extensions over torsion-free members with no new denominator.
+For the remaining finite presentation problem, these bounds leave open whether the denominator can increase at all in a torsion-free finite extension of an integer-rank group.
+Test whether self-Tor at all positive degrees detects a restriction on such a multiplication or whether a separate integrality argument is essential.
 For a Kazhdan limit and discrete ranks at the approximants every unitary lift satisfying the group relations preserves the leading coefficients.
 In this case a star section of the localization map onto the division closure precludes rank loss.
 
