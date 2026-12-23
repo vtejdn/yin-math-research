@@ -47,6 +47,9 @@ For the ordinary complex calculation over the central quotients of [C756](../cla
 The central average at order \(l\) gives a denominator dividing \(l^2\).
 A nonintegral individual rank at any such character already violates [A0005](../tasks/Yin_T_A0005_v1.md#contract) by multiplying the matrix by that central character projection.
 Test for this loss of integrality within individual characters before taking the average.
+[C1358](../claims/Yin_C_A1358_v1.md#the-estimate-on-the-legs) gives a sufficient bound on the leg coefficients line by line, uniform even for arbitrary unitary multipliers.
+For its [integral lifts](../claims/Yin_C_A1358_v1.md#integral-lifts-and-their-ranks) the intermediate width \(am\) is the complex rank at every character.
+Separate the test on the entrywise lifts of the original coefficients from the test on the integral correction after subtracting \((1-\zeta)I\) and dividing by \(p\).
 For the infinite center, [C1168](../claims/Yin_C_A1168_v1.md#decision-reviewed-hardy-dimensions) keeps the degrees of the translations bounded after taking the closed range on the circle.
 Its ordered projection argument requires a section cocycle with values in \(\{0,1\}\).
 The bounded integral section of C756 alone gives no such normalization.

@@ -131,6 +131,11 @@ Test which of the estimates survive when a single free abelian lamp is replaced 
 
 ## Next Discriminating Step and Decision Conditions
 
+[C1359 v2](../claims/Yin_C_A1359_v2.md#consequences) keeps the rank-jump alternative of C447 on quotients of one torsion-free finitely presented group with property (FA), preserving word problem degree \(0'\) in the obstruction to detection.
+Passing to these quotients prevents approximation by the [specified target class](../claims/Yin_C_A1359_v2.md#target-groups).
+The case of a failure already on a finite presentation remains separate.
+Test whether such a failure can produce a projection outside the division closure over an overgroup of controlled word problem degree, without assuming integrality on finite presentations.
+
 Test on a concrete non-residually-finite $\mathcal S_{\mathrm{fa}}(G)$ family outside the c.e.-relator and amenable-stabilizer closure of [C811](../claims/Yin_C_A0811_v1.md#decision-reviewed-stabilizer-jumps) and [C815](../claims/Yin_C_A0815_v1.md#decision-reviewed-word-tuples) whether imposing increasing computably enumerable subsets of true relators can maintain a persistent upper rank discrepancy without producing a finite-word witness on $U$ ([C413](../claims/Yin_C_A0413_v1.md#decision-reviewed-conjugacy-orbit)).
 For jumps with bounded logarithmic dispersion, test whether the radical of the [localization at the limit](../claims/Yin_C_A0810_v1.md#statement) can have nonzero image of strictly positive value.
 A proof must preserve the valuation when changing groups or exhibit an algebraic obstruction at the given limit.

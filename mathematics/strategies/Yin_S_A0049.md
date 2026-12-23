@@ -55,6 +55,11 @@ The variational tests below remain available when the determinant inequality fai
 
 ## Next Discriminating Step and Decision Conditions
 
+[C1359 v2](../claims/Yin_C_A1359_v2.md#consequences) preserves the individual and uniform tests on quotients of one group with (FA).
+Its fixed finitely presented torsion-free quotient suffices for the uniform question on torsion-free groups, with the original matrix size and coefficient sum.
+The equality of infima there leaves open whether a single matrix realizes a divergent logarithm.
+For that question test how much of the construction in [C1108](../claims/Yin_C_A1108_v1.md#statement) survives when exact projections from growing finite subgroups are unavailable.
+
 1. **The loss in fixed size.**
    [C1108](../claims/Yin_C_A1108_v1.md#decision-reviewed-divergence) obtains the power saving by using different prime sets at different pivots, with a common triangular computation of the integral divisions.
    [C1222](../claims/Yin_C_A1222_v1.md#decision-reviewed-prescribed-depths) gives a negative answer to the bounded-row and bounded-column question even on \(V_*\) with a fixed pair of labels, bounded invertibility and monomial commuting determinant.

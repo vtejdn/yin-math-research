@@ -1288,6 +1288,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1308](Yin_R_A1308_v1.md#finding) | Recovering a boundary from damped traces and losing finite rank along a cyclic subgroup in C1353 | [v1](Yin_R_A1308_v1.md) |
 | [Yin_R_A1309](Yin_R_A1309_v1.md#finding) | Forced local eigenvalues and growth of the scalar cutoff error on the universal group in C1354 | [v1](Yin_R_A1309_v1.md) |
 | [Yin_R_A1310](Yin_R_A1310_v1.md#finding) | Trace norm distance to an ordinary projection modulo boundaries and exact corrections in C1355 | [v1](Yin_R_A1310_v1.md) |
+| [Yin_R_A1311](Yin_R_A1311_v1.md#finding) | Rank denominators and determinant class from the lifted finite subtrees in C1356 | [v1](Yin_R_A1311_v1.md) |
+| [Yin_R_A1312](Yin_R_A1312_v1.md#finding) | Exterior ranks of least-support zero divisors and deletion of coordinates in C1357 | [v1](Yin_R_A1312_v1.md) |
+| [Yin_R_A1313](Yin_R_A1313_v1.md#finding) | Geometric line estimates, corrected integral lifts and uniform spectral gaps over the central characters in C1358 | [v1](Yin_R_A1313_v1.md) |
+| [Yin_R_A1314](Yin_R_A1314_v1.md#finding) | Failed retraction and the scope of the unaffected arguments in the first version of C1359 | [v1](Yin_R_A1314_v1.md) |
+| [Yin_R_A1315](Yin_R_A1315_v1.md#finding) | Independent review of the six-generator triangle by local development, the target groups and the quotient tests. | [v1](Yin_R_A1315_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

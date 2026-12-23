@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | Paused in reserve under paused parent Yin_S_A0050 (with child Yin_S_A0071 completed) after L127, L129, C921, and C923 established the two-sided coarse relation-Jacobian lifting criterion for arbitrary groups while showing that coarse factorization over $R_{G\times G^{\mathrm{op}}}$ uses no torsion-freeness hypothesis and finite-elementary-tensor compression hits the unit-circle continuous-spectrum barrier (C842–C843); reopen once active Yin_S_A0014 explicitly extracts the first non-retractive benign free-edge HNN step $(G_{j_*},C_{j_*})$ of Chiodo's tower $U$ as a concrete presentation testbed for Touchstone `T2`. |
+| priority | Paused in reserve under paused parent Yin_S_A0050 (with child Yin_S_A0071 completed) after L127, L129, C921, and C923 established the two-sided coarse relation-Jacobian lifting criterion for arbitrary groups while showing that coarse factorization over $R_{G\times G^{\mathrm{op}}}$ uses no torsion-freeness hypothesis and finite-elementary-tensor compression hits the unit-circle continuous-spectrum barrier (C842–C843). Reopen when a concrete presentation gives an unresolved edge comparison to which the relation-Jacobian test applies. |
 | parent | [S50](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
@@ -25,7 +25,7 @@ author: Yin
 | feedback | [S68](Yin_S_A0068.md#route) | A small column with zero augmentation can have nonvanishing harmonic derivative at fixed size. The two regular actions instead put different group labels in orthogonal subspaces of the coarse bimodule. |
 | feedback | [S64](Yin_S_A0064.md#route) | The common diagonal shift does not follow from independent coordinates of a tensor power; use the actual diagonal Fox map as a source of restrictions at a fixed pair of kernels (now consolidated with common-orbit product bounds in sibling [S72](Yin_S_A0072.md#route)). |
 | feedback | [S52](Yin_S_A0052.md#route) | Compare exact factorization through the relation matrix on affiliated columns with the stronger requirement of a finite-rank gauge. |
-| feedback | [S14](Yin_S_A0014.md#route) | Supplies the first explicit nonsofic/free-edge benign HNN step $(G_{j_*},C_{j_*})$ in Chiodo's finite tower for $U$ as the concrete finitely presented testbed (Touchstone `T2`). |
+| feedback | [S14](Yin_S_A0014.md#route) | The refuted tower supplies no test relation. |
 
 ## Breakthrough Target and Mechanism
 
@@ -50,7 +50,7 @@ Identify the kernel in the change of universal differential modules and test whe
 Track the distinction between tensoring a kernel and taking the kernel after tensoring.
 The [deterministic coefficients](../ledger/Yin_L_A0133_v1.md#deterministic-rows) can be tested after all deterministic affiliated left multiples on the free directions.
 Compare these row modules with the ordinary gradients and the relation submodule of the original group.
-Keep this route paused in reserve (with child `S71` completed) alongside [S52](Yin_S_A0052.md#route) while active [S14](Yin_S_A0014.md#route) decomposes Chiodo's finite presentation tower $U$, and reopen once `S14` writes down the explicit critical benign HNN step $(G_{j_*},C_{j_*})$ on which finite-elementary-tensor relation-Jacobian transport can be tested against `C1131`.
+Keep this route paused alongside [S52](Yin_S_A0052.md#route) until a concrete edge comparison admits a finite elementary tensor test of the relation Jacobian against [C1131](../claims/Yin_C_A1131_v1.md#decision-reviewed-coset-comparison).
 
 ## Evidence Pointers
 

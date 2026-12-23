@@ -53,6 +53,11 @@ On minimal multiplicity-two pair tables at spectral equality with unequal sides 
 
 ## Next Discriminating Step and Decision Conditions
 
+For a least-support zero divisor of size \(m\), [C1357](../claims/Yin_C_A1357_v1.md#finite-sets-and-the-rank-of-the-exterior-block) forces exterior block rank at least \(\lceil(2m-1)/3\rceil\) on every finite set supporting a nonzero vector on either side of the range projection.
+In [the half-rank sign case](../claims/Yin_C_A1357_v1.md#the-half-rank-sign-case) the original support gives \(m-2\).
+Test whether a smaller minimum can accommodate both the repeated overlaps in (3) and the parity restrictions in (6).
+If a minimum of \(m-2\) is forced, it still takes a separate argument to rule out equality on the original support.
+
 In the half-rank sign case, test whether the states in [C1133 (2)](../claims/Yin_C_A1133_v1.md#variations-of-a-zero-product) can be coupled using the two finite supports.
 The example of C1135 rules out an argument relying only on the finite part of the product ideal and the diagonal spectral bounds.
 

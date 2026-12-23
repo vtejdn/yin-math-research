@@ -51,7 +51,7 @@ The determinant conclusion uses arbitrary complex coefficients for \(\mathrm{BS}
 The construction uses existing group results there and makes no uniqueness assertion for all division points on those presentations.
 
 [C844](../claims/Yin_C_A0844_v1.md#decision-reviewed-spectral-model) incorporates these results into the six axioms.
-The obstruction on the universal group in [S14](Yin_S_A0014.md#route) would require an additional theorem identifying the relevant regular law or rank.
+[S14](Yin_S_A0014.md#route) rules out the proposed construction of the universal group. Its rank still requires a separate argument.
 No transfer to that group is asserted.
 Reopen the present route if a specific extension, trace or coefficient-field step in this verification fails.
 

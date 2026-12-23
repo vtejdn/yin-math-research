@@ -9,7 +9,7 @@ author: Yin
 | --- | --- |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Establish strong-Atiyah integer matrix-rank permanence across infinite-edge amalgams, HNN extensions (including the scaling HNN test group), and subgroup extensions. |
 | [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Establish division-closure regularity and complete deletion of the local commutation condition across graphs of groups, cyclic edges, HNN extensions, and finite-index extensions. |
-| [Yin_T_A0004_v2](../tasks/Yin_T_A0004_v2.md#contract) | Establish strong-Atiyah permanence across finite HNN and amalgamated towers building finitely presented torsion-free groups, including Chiodo's universal finitely presented torsion-free group $U$. |
+| [Yin_T_A0004_v2](../tasks/Yin_T_A0004_v2.md#contract) | Establish integral ranks on finitely presented torsion-free graphs of groups and determine the scope of this approach to universal groups. |
 | [Yin_T_A0005_v1](../tasks/Yin_T_A0005_v1.md#contract) | Study vertex localization, regular closure, and the sharp rank denominator on groups with bounded torsion acting on products of trees and their finite extensions. |
 
 ## Route
@@ -17,13 +17,19 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Coordinating root for Bass–Serre permanence with sole active child Yin_S_A0014 (while children Yin_S_A0001, Yin_S_A0005, and Yin_S_A0012 and reserve partner Yin_S_A0069 remain paused): extract the first non-retractive benign free-edge HNN step $(G_{j_*},C_{j_*})$ of Chiodo's universal finitely presented tower $U$ escaping C454 and C1347 v2 in Yin_S_A0014, test edge-coset column Gram comparisons without substitution kernels (C1131), and test moving positive-trace joint eigenspaces in finite tracial models (C807) where finite-dimensional unitary detection (C808 and C1123) is unavailable. |
+| priority | Test cyclic identifications of two proper powers outside C1356, compare edge-coset columns without substitution kernels using C1131 and test the finite tracial models of C807 when finite-dimensional unitary detection fails. C1359 v2 refutes the proposed tower in Yin_S_A0014. |
 
 <a id="current-allocation"></a>
 <a id="comparing-supports-after-localization"></a>
 ## Breakthrough Target and Mechanism
 
-This main strategy governs Bass--Serre amalgamated free products $A*_C B$ and HNN extensions $A*_{C,\theta}$, coordinating sole active Higman–Chiodo HNN-tower child [Yin_S_A0014](Yin_S_A0014.md#route) (with Touchstone-`T2` Jacobian-transport partner [Yin_S_A0069](Yin_S_A0069.md#route) staged in reserve) and paused children [Yin_S_A0001](Yin_S_A0001.md#route), [Yin_S_A0005](Yin_S_A0005.md#route), and [Yin_S_A0012](Yin_S_A0012.md#route).
+This route concerns Bass–Serre amalgams \(A*_C B\) and HNN extensions \(A*_{C,\theta}\).
+[S1](Yin_S_A0001.md#route), [S5](Yin_S_A0005.md#route), [S12](Yin_S_A0012.md#route) and the related [S69](Yin_S_A0069.md#route) are paused.
+The proposed construction of a universal group in [S14](Yin_S_A0014.md#route) is refuted.
+
+[C1356](../claims/Yin_C_A1356_v1.md#conclusions-for-all-subgroups) reduces both denominators to finite subtrees of the ordinary covering graph for hyperbolic vertex groups with quasiconvex incident images and acylindrical actions for those finite trees.
+Each finite stage embeds in a hyperbolic group, even when the full group has distorted cyclic subgroups.
+The [one-sided power relation](../claims/Yin_C_A1356_v1.md#a-scaling-relation) gives integral ranks for every torsion-free hyperbolic vertex with the indicated primitive cyclic subgroup, including vertices without finite quotient detection.
 By universal localization of graphs of regular rings ([C398](../claims/Yin_C_A0398_v1.md#decision-reviewed-graph-localization)) and rank-filtration summation ([C399 v4](../claims/Yin_C_A0399_v4.md#decision-reviewed-regular-graph-filtrations), [C417](../claims/Yin_C_A0417_v1.md#decision-reviewed-rank-filtrations)), incident edge-filtration agreement in $L^0(\mathcal N(C))$ yields $\operatorname{Tor}_1$ vanishing, exact additive nullity groups, and division-closure regularity across the graph.
 Edge-filtration agreement is established unconditionally on sofic vertices at amenable edges ([C454](../claims/Yin_C_A0454_v1.md#decision-reviewed-sofic-descent)), across locally indicable towers ([C158 v3](../claims/Yin_C_A0158_v3.md#decision-reviewed-locally-indicable-quotients)), on vertices satisfying $D(V)$ at amenable edges meeting the sofic radical $S(V)$ in a virtually abelian subgroup ([C716](../claims/Yin_C_A0716_v1.md#decision-reviewed-virtually-abelian-edges), [C724](../claims/Yin_C_A0724_v1.md#decision-reviewed-arbitrary-torsion), [C728](../claims/Yin_C_A0728_v1.md#decision-reviewed-sofic-kernel)), and sign-freely whenever each nonidentity element of a finite-rank abelian core of $C$ has a transcendental eigenvalue in some finite-dimensional unitary representation of the vertex ([C808](../claims/Yin_C_A0808_v1.md#statement)) or a moving positive-trace joint eigenspace along an algebraic arc in a finite tracial model ([C807](../claims/Yin_C_A0807_v1.md#decision-reviewed-character-arc)).
 These mechanisms completely settle complex strong Atiyah and complete deletion on both the congruence double $\Gamma(3)*_{\langle c\rangle}\Gamma(3)$ and all scaling/rationally conjugate HNN families $G_{\mathrm{sc}}$ ([C370 v4](../claims/Yin_C_A0370_v4.md#statement), [C377 v12](../claims/Yin_C_A0377_v12.md#decision-reviewed-rationally-conjugate-edges), [C382 v9](../claims/Yin_C_A0382_v9.md#decision-reviewed-separable-graph-kernel)), as well as faithfulness and simple-module splitting across multi-tree localizations ([C664](../claims/Yin_C_A0664_v1.md#decision-reviewed-vertex-products), [C666](../claims/Yin_C_A0666_v1.md#decision-reviewed-graph-induction), [C667](../claims/Yin_C_A0667_v1.md#decision-reviewed-free-supports)).
@@ -52,7 +58,8 @@ For finite denominators, the formula uses only those denominators and the traces
 
 ## Central Obstruction and Key Open Points
 
-On arbitrary nonsofic torsion-free vertices lacking a determinant bound and admitting no nontrivial finite-dimensional unitary representations (such as intermediate stages in Chiodo's universal finitely presented tower $U\hookrightarrow V_*$ of [C413](../claims/Yin_C_A0413_v1.md#recursive-torsion-free-quotients-and-two-fixed-words) and [C561](../claims/Yin_C_A0561_v1.md#statement), targeted step-by-step in child [Yin_S_A0014](Yin_S_A0014.md#route)), cyclic or benign-free affiliated intersection $D_V\cap L^0(\mathcal N(C))=D_C$ remains open without conditional determinant-class hypotheses ([C737](../claims/Yin_C_A0737_v1.md#graphs-without-a-failure-hypothesis)).
+For general torsion-free vertices without a determinant bound or nontrivial finite-dimensional unitary representations, the cyclic or free subgroup identity \(D_V\cap L^0(\mathcal N(C))=D_C\) remains open beyond the hypotheses in [C737](../claims/Yin_C_A0737_v1.md#graphs-without-a-failure-hypothesis).
+[C1359 v2](../claims/Yin_C_A1359_v2.md#what-changes-in-the-universal-embedding) also excludes building the universal finitely presented torsion-free group by the proposed tower, irrespective of how much edge descent is available.
 In the infinite-rank virtually abelian edge case of [C808](../claims/Yin_C_A0808_v1.md#statement) without a uniform representation-dimension bound, confining affiliated intersection elements to finitely generated subgroups remains unresolved (with [Yin_S_A0044](Yin_S_A0044.md#route) paused at the `C1084`/`C1101` convergent-sum barrier until a concrete tower edge requires it), while graphs of virtually locally indicable groups already achieve incident logarithmic subspace agreement via [C1347 v2](../claims/Yin_C_A1347_v2.md#decision-reviewed-tree-products).
 On multi-tree products, off-diagonal trace cancellation when an inducing free support $L$ has nontrivial stabilizers on a conjugated tree ([C667](../claims/Yin_C_A0667_v1.md#orthogonal-complements), [D97](../drafts/Yin_D_A0097.md#an-alternative-for-a-freely-acting-subgroup)) and order-three transitive permutations of three trees ([D88](../drafts/Yin_D_A0088.md#duals-of-the-actual-relation-modules)) remain open, and one-ended groups without splittings remain outside Bass--Serre permanence altogether.
 
@@ -66,7 +73,11 @@ Test whether the special column form gives a direct comparison of its Gram matri
 
 Test whether finite tracial models on representation-trivial HNN or amalgam vertices admit moving positive-trace joint eigenspaces along an algebraic arc discharging [C807](../claims/Yin_C_A0807_v1.md#decision-reviewed-character-arc) without `D(V)` or individual determinant class.
 In parallel, test whether non-free second-tree stabilizer cancellation holds in [C667 (29)](../claims/Yin_C_A0667_v1.md#orthogonal-complements) beyond freely acting subgroups ([D97](../drafts/Yin_D_A0097.md#an-alternative-for-a-freely-acting-subgroup)).
-Curtail further reformulations of the already settled congruence-double and scaling-HNN calibrations; continue this route only on steps isolating the first non-retractive benign edge of Chiodo's tower $U$ in [Yin_S_A0014](Yin_S_A0014.md#route), removing determinant-class or finite-dimensional representation premises on unseparated infinite edges (via `C1131` and `C807`), or testing second-tree stabilizer cancellation (`D97`).
+Test the relation \(tz^mt^{-1}=z^n\) for the vertices in C1356 when both exponents have absolute value greater than one.
+Already in the two-vertex tree the common edge group is central in the amalgam of the two cyclic root groups.
+The latter has arbitrarily long reduced alternating words, so the common infinite group fixes arbitrarily long segments.
+Look for a comparison over the root groups that works without acylindricity or detection of \(z\) in finite quotients.
+The question for a universal group needs an input outside [the excluded class](../claims/Yin_C_A1359_v2.md#target-groups).
 
 ## Evidence Pointers
 

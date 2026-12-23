@@ -587,6 +587,10 @@ At a separable incidence the [intersection ring \(E_A(C)\)](../claims/Yin_C_A038
 ### Subgroups and cyclic actions
 
 The [almost malnormal condition](../claims/Yin_C_A0036_v2.md#statement) is used both in the ambient group and modulo a specified central subgroup.
+For [quasiconvex edge images and acylindricity on lifted finite subtrees](../claims/Yin_C_A1356_v1.md#two-trees-and-a-sufficient-condition) the segment length is allowed to depend on the subtree.
+[C1359 v2](../claims/Yin_C_A1359_v2.md#target-groups) defines property (FA) and the target class \(\mathcal X\) closed under tree actions and finite multiplication tables.
+[C1357](../claims/Yin_C_A1357_v1.md#finite-sets-and-the-rank-of-the-exterior-block) defines the exterior block rank \(\lambda(E)\) for finite subsets and the [parity subgroups](../claims/Yin_C_A1357_v1.md#the-half-rank-sign-case) of a minimizing set.
+[C1358](../claims/Yin_C_A1358_v1.md#the-estimate-on-the-legs) specifies the twisted leg matrices and the [order of lifting the interpolation factors](../claims/Yin_C_A1358_v1.md#integral-lifts-and-their-ranks).
 The [countably generated integral Heisenberg group \(N\) and family \(\mathcal A\)](../claims/Yin_C_A0248_v4.md#a-fixed-group-and-its-actions) fix the kernel in the cyclic action test.
 For the comparison using involutory generators see [Erschler and Zheng, Example 3.1](../literature/pdf/EZ20.pdf#page=16).
 

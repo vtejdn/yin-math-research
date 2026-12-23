@@ -656,7 +656,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Ago13 unaudited discovery overview](Ago13/readme.md#unaudited-discovery-overview) | Virtual specialness and linearity for cubulated hyperbolic groups. |
 | [Sch14b unaudited discovery overview](Sch14b/readme.md#unaudited-discovery-overview) | Integral matrix ranks for virtually cocompact special groups. |
 | [BOT13 unaudited discovery overview](BOT13/readme.md#unaudited-discovery-overview) | Uniform perturbations of the regular representation of a free group. |
-| [BH99 unaudited discovery overview](BH99/readme.md#unaudited-discovery-overview) | CAT(0) complexes, group actions and the flat plane theorem. |
+| [BH99/Yin_U001](BH99/Yin_U001.md#bh99-u001) and [BH99 unaudited discovery overview](BH99/readme.md#unaudited-discovery-overview) | Angle and girth in II.12.29 with the reversed inequality on p. 390, CAT(0) complexes and the flat plane theorem. |
 | [HW12 unaudited discovery overview](HW12/readme.md#unaudited-discovery-overview) | Artin cube complexes, specialness and combinatorial local isometries. |
 | [MM99b/Yin_U001](MM99b/Yin_U001.md#mm99b-u001) and [MM99b unaudited discovery overview](MM99b/readme.md#unaudited-discovery-overview) | Orbifold multipliers, the untwisted comparison at a cone of order two and the spin obstruction. |
 | [Lan15 unaudited discovery overview](Lan15/readme.md#unaudited-discovery-overview) | Index, descent and the comparison of analytical assembly maps. |
@@ -728,3 +728,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [TW26 unaudited discovery overview](TW26/readme.md#unaudited-discovery-overview) | Identity commutator and the Weyl division ring via dyadic matrix models, arXiv v3. |
 | [Nay20 unaudited discovery overview](Nay20/readme.md#unaudited-discovery-overview) | Positive logarithms and scalar shifts for the Heisenberg relation in a finite factor. |
 | [GZ98 unaudited discovery overview](GZ98/readme.md#unaudited-discovery-overview) | Exponential deformation by commuting primitive actions, arXiv v1, Theorem 2.1. |
+| [Dah03 unaudited discovery overview](Dah03/readme.md#unaudited-discovery-overview) | Hyperbolicity of acylindrical graphs of groups, quasiconvex edge groups and a boundary construction. |
+| [Tro12 unaudited discovery overview](Tro12/readme.md#unaudited-discovery-overview) | Matrix Laplace transforms and Chernoff bounds for sums of independent positive semidefinite random matrices. |

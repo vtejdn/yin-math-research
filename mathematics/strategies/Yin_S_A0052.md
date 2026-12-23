@@ -14,7 +14,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | Staged in reserve under Yin_S_A0050 for open milestone `(N2)` after C841–C843 settled the $\mathrm{BS}(1,2)$ Fox complexes and all finite group-element rank-one obstructions; regular-closure kernel transport proceeds in Yin_S_A0069, and this route reopens once Yin_S_A0014 isolates the explicit critical benign edge $(G_{j_*},C_{j_*})$ of Chiodo's tower $U$ (Touchstone `T2`). |
+| priority | Paused under Yin_S_A0050 after C841–C843 settled the Baumslag–Solitar test and all finite group-element rank-one obstructions. Reopen for a concrete relation with an unresolved cotangent comparison in Yin_S_A0069. |
 | parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
@@ -22,7 +22,7 @@ author: Yin
 | Relation | Source | Scope |
 | --- | --- | --- |
 | feedback | [Yin_S_A0013](Yin_S_A0013.md#route) | Identifies the finite-rank right-commutator characterization of affiliated division closures (C131 v4), Schatten/compact relaxations (L96), and large-subspace rational subprojection / formal $z$-lift angular contractivity bounds (C830 and C831) with KVV upper-triangular self-intertwiners over $\mathcal B(H)/\mathcal F(H)$ (L110 v6 Proposition 2). |
-| feedback | [Yin_S_A0014](Yin_S_A0014.md#route) | Tests KVV cotangent and rational-closure bimodule derivation invariants on the first critical benign-edge HNN step of Chiodo's universal finitely presented tower $U\hookrightarrow V_*$. |
+| feedback | [Yin_S_A0014](Yin_S_A0014.md#route) | The proposed HNN tower does not exist, so it supplies no test relation. |
 
 ## Breakthrough Target and Mechanism
 
