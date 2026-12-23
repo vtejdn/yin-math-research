@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test cyclic identifications of two proper powers outside C1356, compare edge-coset columns without substitution kernels using C1131 and test the finite tracial models of C807 when finite-dimensional unitary detection fails. C1359 v2 refutes the proposed tower in Yin_S_A0014. |
+| priority | Extend the common cyclic coefficient field of C1367 and C1368 beyond subgroups of torsion-free hyperbolic groups and virtually cyclic groups. Test commutative vertex rings and twisted ranks first. Compare edge-coset columns in C1131 for larger edge groups. |
 
 <a id="current-allocation"></a>
 <a id="comparing-supports-after-localization"></a>
@@ -29,7 +29,11 @@ The proposed construction of a universal group in [S14](Yin_S_A0014.md#route) is
 
 [C1356](../claims/Yin_C_A1356_v1.md#conclusions-for-all-subgroups) reduces both denominators to finite subtrees of the ordinary covering graph for hyperbolic vertex groups with quasiconvex incident images and acylindrical actions for those finite trees.
 Each finite stage embeds in a hyperbolic group, even when the full group has distorted cyclic subgroups.
-The [one-sided power relation](../claims/Yin_C_A1356_v1.md#a-scaling-relation) gives integral ranks for every torsion-free hyperbolic vertex with the indicated primitive cyclic subgroup, including vertices without finite quotient detection.
+[C1368](../claims/Yin_C_A1368_v1.md#statement) gives the sharp denominator for every subgroup of a graph of subgroups of torsion-free hyperbolic groups and virtually cyclic groups with arbitrary virtually cyclic edges.
+In particular the scaling HNN relation and the identification of powers of two different elements allow any two nonzero exponents.
+[C1366](../claims/Yin_C_A1366_v1.md#the-edge-boundary) bounds the denominators on auxiliary trees by comparing the boundaries for free and proper actions.
+[C1367](../claims/Yin_C_A1367_v1.md#the-endpoint-and-the-field) tests an endpoint slope on two consecutive representation dimensions and thereby permits rotations by roots of unity.
+The resulting [common edge field](../claims/Yin_C_A1368_v1.md#one-field-on-the-rational-line) avoids computing the intersection of each original division ring with the cyclic algebra.
 By universal localization of graphs of regular rings ([C398](../claims/Yin_C_A0398_v1.md#decision-reviewed-graph-localization)) and rank-filtration summation ([C399 v4](../claims/Yin_C_A0399_v4.md#decision-reviewed-regular-graph-filtrations), [C417](../claims/Yin_C_A0417_v1.md#decision-reviewed-rank-filtrations)), incident edge-filtration agreement in $L^0(\mathcal N(C))$ yields $\operatorname{Tor}_1$ vanishing, exact additive nullity groups, and division-closure regularity across the graph.
 Edge-filtration agreement is established unconditionally on sofic vertices at amenable edges ([C454](../claims/Yin_C_A0454_v1.md#decision-reviewed-sofic-descent)), across locally indicable towers ([C158 v3](../claims/Yin_C_A0158_v3.md#decision-reviewed-locally-indicable-quotients)), on vertices satisfying $D(V)$ at amenable edges meeting the sofic radical $S(V)$ in a virtually abelian subgroup ([C716](../claims/Yin_C_A0716_v1.md#decision-reviewed-virtually-abelian-edges), [C724](../claims/Yin_C_A0724_v1.md#decision-reviewed-arbitrary-torsion), [C728](../claims/Yin_C_A0728_v1.md#decision-reviewed-sofic-kernel)), and sign-freely whenever each nonidentity element of a finite-rank abelian core of $C$ has a transcendental eigenvalue in some finite-dimensional unitary representation of the vertex ([C808](../claims/Yin_C_A0808_v1.md#statement)) or a moving positive-trace joint eigenspace along an algebraic arc in a finite tracial model ([C807](../claims/Yin_C_A0807_v1.md#decision-reviewed-character-arc)).
 These mechanisms completely settle complex strong Atiyah and complete deletion on both the congruence double $\Gamma(3)*_{\langle c\rangle}\Gamma(3)$ and all scaling/rationally conjugate HNN families $G_{\mathrm{sc}}$ ([C370 v4](../claims/Yin_C_A0370_v4.md#statement), [C377 v12](../claims/Yin_C_A0377_v12.md#decision-reviewed-rationally-conjugate-edges), [C382 v9](../claims/Yin_C_A0382_v9.md#decision-reviewed-separable-graph-kernel)), as well as faithfulness and simple-module splitting across multi-tree localizations ([C664](../claims/Yin_C_A0664_v1.md#decision-reviewed-vertex-products), [C666](../claims/Yin_C_A0666_v1.md#decision-reviewed-graph-induction), [C667](../claims/Yin_C_A0667_v1.md#decision-reviewed-free-supports)).
@@ -73,10 +77,10 @@ Test whether the special column form gives a direct comparison of its Gram matri
 
 Test whether finite tracial models on representation-trivial HNN or amalgam vertices admit moving positive-trace joint eigenspaces along an algebraic arc discharging [C807](../claims/Yin_C_A0807_v1.md#decision-reviewed-character-arc) without `D(V)` or individual determinant class.
 In parallel, test whether non-free second-tree stabilizer cancellation holds in [C667 (29)](../claims/Yin_C_A0667_v1.md#orthogonal-complements) beyond freely acting subgroups ([D97](../drafts/Yin_D_A0097.md#an-alternative-for-a-freely-acting-subgroup)).
-Test the relation \(tz^mt^{-1}=z^n\) for the vertices in C1356 when both exponents have absolute value greater than one.
-Already in the two-vertex tree the common edge group is central in the amalgam of the two cyclic root groups.
-The latter has arbitrarily long reduced alternating words, so the common infinite group fixes arbitrarily long segments.
-Look for a comparison over the root groups that works without acylindricity or detection of \(z\) in finite quotients.
+Test whether the common cyclic field remains a field after substituting characters along distinct directions of a free abelian vertex.
+A measurable relation on a set of positive measure need not restrict to the chosen one-dimensional subtori.
+Use the rotations along the rational points to compare the possible zero sets.
+For vertices with torsion, test whether the trace calculation in C1366 survives a nontrivial kernel of the free to proper map on the first K-homology of a vertex.
 The question for a universal group needs an input outside [the excluded class](../claims/Yin_C_A1359_v2.md#target-groups).
 
 ## Evidence Pointers

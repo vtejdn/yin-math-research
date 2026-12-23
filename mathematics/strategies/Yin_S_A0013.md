@@ -88,6 +88,9 @@ Three coupled barriers separate the proved reductions from unconditional `A0001`
 
 ## Next Discriminating Step and Decision Conditions
 
+[C1368](../claims/Yin_C_A1368_v1.md#statement) gives equality of the closures on all torsion-free subgroups of the specified graphs with virtually cyclic edges.
+The remaining question on this route is to extend the cyclic coefficient rings to further vertices without introducing new ranks.
+
 1. **Test `Y=X` inside $\mathcal S_{\mathrm{fa}}(G)$ and direct-power integral central detection ([C788](../claims/Yin_C_A0788_v1.md#decision-reviewed-maximal-ideals), [C789](../claims/Yin_C_A0789_v1.md#decision-reviewed-integral-detection), [C822](../claims/Yin_C_A0822_v1.md#decision-reviewed-central-descent), [C830](../claims/Yin_C_A0830_v1.md#decision-reviewed-ordered-approximation)).**
    Determine whether the regular trace excludes nonmaximal points of measure zero when the two rank closures agree.
    Under failure of deletion, test the necessary lower bound of one for the lower quadratic coefficient of \(\log_2 d_{\mathbb Q}(G^j)\) from C901.

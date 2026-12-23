@@ -1293,6 +1293,15 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1313](Yin_R_A1313_v1.md#finding) | Geometric line estimates, corrected integral lifts and uniform spectral gaps over the central characters in C1358 | [v1](Yin_R_A1313_v1.md) |
 | [Yin_R_A1314](Yin_R_A1314_v1.md#finding) | Failed retraction and the scope of the unaffected arguments in the first version of C1359 | [v1](Yin_R_A1314_v1.md) |
 | [Yin_R_A1315](Yin_R_A1315_v1.md#finding) | Independent review of the six-generator triangle by local development, the target groups and the quotient tests. | [v1](Yin_R_A1315_v1.md) |
+| [Yin_R_A1316](Yin_R_A1316_v1.md#finding) | Full rank for generic lifts with prescribed marks in C1360 | [v1](Yin_R_A1316_v1.md) |
+| [Yin_R_A1317](Yin_R_A1317_v1.md#finding) | Extreme difference levels and the sign case in C1361 | [v1](Yin_R_A1317_v1.md) |
+| [Yin_R_A1318](Yin_R_A1318_v1.md#finding) | Accuracy bounds for adaptive binary addresses in C1362 | [v1](Yin_R_A1318_v1.md) |
+| [Yin_R_A1319](Yin_R_A1319_v1.md#finding) | Missing columns on determinant levels in C1363 | [v1](Yin_R_A1319_v1.md) |
+| [Yin_R_A1320](Yin_R_A1320_v1.md#finding) | Unbounded readings on the circle in C1364 | [v1](Yin_R_A1320_v1.md) |
+| [Yin_R_A1321](Yin_R_A1321_v1.md#finding) | Local orthogonality and small nonzero twisted products in C1365 | [v1](Yin_R_A1321_v1.md) |
+| [Yin_R_A1322](Yin_R_A1322_v1.md#finding) | Boundary maps and the sharp rank denominator in C1366 | [v1](Yin_R_A1322_v1.md) |
+| [Yin_R_A1323](Yin_R_A1323_v1.md#finding) | Rotations of cyclic coefficients and the rank lattice in C1367 | [v1](Yin_R_A1323_v1.md) |
+| [Yin_R_A1324](Yin_R_A1324_v1.md#finding) | Sharp denominators for graphs with virtually cyclic edges in C1368 | [v1](Yin_R_A1324_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

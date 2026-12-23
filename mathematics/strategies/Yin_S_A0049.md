@@ -55,6 +55,10 @@ The variational tests below remain available when the determinant inequality fai
 
 ## Next Discriminating Step and Decision Conditions
 
+[C1362](../claims/Yin_C_A1362_v1.md#uniform-bounds-and-the-finite-tests-that-suffice) bounds the total logarithmic accuracy of inexact addresses independently of length for separated individual tests with rank denominators and logarithmic tails controlled.
+For unbounded idempotents [C1364](../claims/Yin_C_A1364_v1.md#what-the-readings-do-not-implement) allows infinite total accuracy while the corresponding successive products vanish.
+Test what accuracy can survive along the successive products of a fixed rational template.
+
 [C1359 v2](../claims/Yin_C_A1359_v2.md#consequences) preserves the individual and uniform tests on quotients of one group with (FA).
 Its fixed finitely presented torsion-free quotient suffices for the uniform question on torsion-free groups, with the original matrix size and coefficient sum.
 The equality of infima there leaves open whether a single matrix realizes a divergent logarithm.

@@ -56,8 +56,11 @@ The remaining issue is realization by a finite group-ring matrix.
 
 [C1358](../claims/Yin_C_A1358_v1.md#integral-lifts-and-their-ranks) rules out this realization by the indicated integral products obtained by changing the interpolation basis before lifting.
 Both rectangular factors have full intermediate rank and a uniform gap above zero over all central characters.
-Test the square correction after subtracting the central scalar, for which the two separate bounds do not control cancellation.
+[C1360](../claims/Yin_C_A1360_v1.md#the-coefficient-condition-and-the-ranks) gives full rank for the shifted correction at all nontrivial central characters for generic lifts on the full complex.
+[C1363](../claims/Yin_C_A1363_v1.md#consequences-at-the-central-characters) detects a different loss, from missing columns on individual levels in the original arrays.
+Test the shifted correction on the surviving coordinates with the original representatives fixed.
 [C1356](../claims/Yin_C_A1356_v1.md#conclusions-for-all-subgroups) transfers the denominator question to subgroups of hyperbolic groups in the indicated graphs of groups.
+[C1368](../claims/Yin_C_A1368_v1.md#statement) settles sharpness for arbitrary virtually cyclic edges with the indicated vertices, even for subgroups and without acylindricity.
 [C1359 v2](../claims/Yin_C_A1359_v2.md#consequences) preserves and amplifies any excess denominator on quotients with no nontrivial homomorphisms to the indicated target class.
 
 On the Property-(T) central cyclic quotients of [C757](../claims/Yin_C_A0757_v1.md#decision-reviewed-universal-center) and [C765](../claims/Yin_C_A0765_v1.md#one-determinant-level-with-the-compression), positive-characteristic $K_0$ projectives represent negative multiples of the unit class and trivial-character conical leading ranks ([C766](../claims/Yin_C_A0766_v1.md#setting-and-conclusions)) give no upper bound at a nontrivial finite-order central character; moreover, nontrivial twists admit no finite-dimensional projective representations and any affiliated intertwiner $T$ between distinct central-character representations $\pi_1,\pi_2$ satisfies $\max_{s\in F}\operatorname{rk}(\pi_1(s)T-T\pi_2(s))\ge(\kappa^2/4)\operatorname{rk}T$ by [C777](../claims/Yin_C_A0777_v1.md#decision-reviewed-common-traces) and [C797 (2)](../claims/Yin_C_A0797_v1.md#a-bound-from-a-spectral-gap), preventing rank transfer from joint traces alone.

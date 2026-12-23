@@ -589,8 +589,14 @@ At a separable incidence the [intersection ring \(E_A(C)\)](../claims/Yin_C_A038
 The [almost malnormal condition](../claims/Yin_C_A0036_v2.md#statement) is used both in the ambient group and modulo a specified central subgroup.
 For [quasiconvex edge images and acylindricity on lifted finite subtrees](../claims/Yin_C_A1356_v1.md#two-trees-and-a-sufficient-condition) the segment length is allowed to depend on the subtree.
 [C1359 v2](../claims/Yin_C_A1359_v2.md#target-groups) defines property (FA) and the target class \(\mathcal X\) closed under tree actions and finite multiplication tables.
+[C1366](../claims/Yin_C_A1366_v1.md#two-types-of-vertices) specifies the auxiliary trees and their admissible elements.
+[C1367](../claims/Yin_C_A1367_v1.md#allowed-coefficients) defines the rotated cyclic functions and their successive regular closures, used in the [common field on the rational line](../claims/Yin_C_A1368_v1.md#one-field-on-the-rational-line).
 [C1357](../claims/Yin_C_A1357_v1.md#finite-sets-and-the-rank-of-the-exterior-block) defines the exterior block rank \(\lambda(E)\) for finite subsets and the [parity subgroups](../claims/Yin_C_A1357_v1.md#the-half-rank-sign-case) of a minimizing set.
+[C1361](../claims/Yin_C_A1361_v1.md#a-weight-and-the-exterior-rank) specifies the compatibility of a real weight with signed differences.
 [C1358](../claims/Yin_C_A1358_v1.md#the-estimate-on-the-legs) specifies the twisted leg matrices and the [order of lifting the interpolation factors](../claims/Yin_C_A1358_v1.md#integral-lifts-and-their-ranks).
+[C1360](../claims/Yin_C_A1360_v1.md#the-full-complex-and-the-matrices) gives the full complex matrices with prescribed marks and [C1363](../claims/Yin_C_A1363_v1.md#points-marks-and-zero-columns) defines the missing columns on individual levels.
+[C1362](../claims/Yin_C_A1362_v1.md#binary-tests-and-errors) defines separated binary tests, exact addresses and weighted errors.
+[C1364](../claims/Yin_C_A1364_v1.md#a-single-rational-operator) also uses the norm of the original residual on each assigned subspace.
 The [countably generated integral Heisenberg group \(N\) and family \(\mathcal A\)](../claims/Yin_C_A0248_v4.md#a-fixed-group-and-its-actions) fix the kernel in the cyclic action test.
 For the comparison using involutory generators see [Erschler and Zheng, Example 3.1](../literature/pdf/EZ20.pdf#page=16).
 

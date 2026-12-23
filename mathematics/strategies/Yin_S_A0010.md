@@ -55,7 +55,9 @@ On minimal multiplicity-two pair tables at spectral equality with unequal sides 
 
 For a least-support zero divisor of size \(m\), [C1357](../claims/Yin_C_A1357_v1.md#finite-sets-and-the-rank-of-the-exterior-block) forces exterior block rank at least \(\lceil(2m-1)/3\rceil\) on every finite set supporting a nonzero vector on either side of the range projection.
 In [the half-rank sign case](../claims/Yin_C_A1357_v1.md#the-half-rank-sign-case) the original support gives \(m-2\).
-Test whether a smaller minimum can accommodate both the repeated overlaps in (3) and the parity restrictions in (6).
+[C1361](../claims/Yin_C_A1361_v1.md#a-weight-and-the-exterior-rank) forces a smaller minimum to be at least \(\lceil(7m-4)/8\rceil\) with \(m\ge20\) if a compatible weight varies within one parity, in particular if the sign kernel maps onto \(\mathbb Z\).
+[C1365](../claims/Yin_C_A1365_v1.md#scope) allows small nonzero products vanishing on large balls with no such weight and with a smaller minimum in the finite model.
+Test the exact twisted orthogonality at all differences, including those outside the vanishing region.
 If a minimum of \(m-2\) is forced, it still takes a separate argument to rule out equality on the original support.
 
 In the half-rank sign case, test whether the states in [C1133 (2)](../claims/Yin_C_A1133_v1.md#variations-of-a-zero-product) can be coupled using the two finite supports.
