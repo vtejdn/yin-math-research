@@ -167,6 +167,9 @@ For ordered cosets of a possibly nonnormal subgroup, [C1446](../claims/Yin_C_A14
 [C1448](../claims/Yin_C_A1448_v1.md#decision-reviewed-single-window) tests each comparison of two columns by scalar ranks and one square rank on the subgroup, with one additional row per earlier subtraction.
 Thus a fixed bound on the number of common positions gives a fixed size of the necessary tests.
 [C1450](../claims/Yin_C_A1450_v1.md#decision-reviewed-coset-recovery) gives the rank and projection conclusions even with infinitely many cancellations on the specified cosets of subgroups with a two-sided order.
+[C1451](../claims/Yin_C_A1451_v1.md#decision-reviewed-conradian-cuts) and [C1452](../claims/Yin_C_A1452_v1.md#decision-reviewed-conradian-subgroups) extend this support test to Conradian restrictions and give the zero or bijective alternative on series under the indicated conjugate conditions.
+[C1453](../claims/Yin_C_A1453_v1.md#decision-reviewed-valuation-lift) uses first self-Tor vanishing to lift a Hughes-free division ring from a residue field, with rank in that field bounded by the lifted rank.
+For ordered entries [C1454](../claims/Yin_C_A1454_v1.md#decision-reviewed-subgroup-lengths) controls all lengths of subgroup relations at finite precision by a single scalar matrix.
 Can one reduce the singular tests to relators beyond the Ore case by controlling the radical of the formal localization?
 [C1400](../claims/Yin_C_A1400_v1.md#a-scalar-quantile) gives the parallel scalar criterion, which also detects matrix discontinuity if a scalar defect exists on a finitely presented group.
 The missing direction is to detect a matrix failure when every nonzero scalar on every finitely presented torsion-free group is injective.

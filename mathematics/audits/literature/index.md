@@ -747,3 +747,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Jan06 unaudited discovery overview](Jan06/readme.md#unaudited-discovery-overview) | Determinant lower bounds and wire counts for linear circuits. |
 | [Goe07 unaudited discovery overview](Goe07/readme.md#unaudited-discovery-overview) | Alternating paths and minimum vertex covers for bipartite graphs. |
 | [Ber19 unaudited discovery overview](Ber19/readme.md#unaudited-discovery-overview) | Actions on ordered series, Dubrovin's theorem and Bergman's two-column questions. |
+| [Gra20 unaudited discovery overview](Gra20/readme.md#unaudited-discovery-overview) | Conradian orders and free division rings of fractions of crossed products. |
+| [Gra20/Yin_U001](Gra20/Yin_U001.md#gra20-u001) | Dubrovin's action on series, Hughes-freeness and passage to the opposite group. |
