@@ -163,6 +163,10 @@ By [C1424](../claims/Yin_C_A1424_v1.md#decision-reviewed-two-columns), a two by 
 [C1427](../claims/Yin_C_A1427_v1.md#decision-reviewed-quotient-matrices) imposes this restriction even in a right-orderable quotient with division closure a division ring on the kernel.
 [C1428](../claims/Yin_C_A1428_v1.md#decision-reviewed-finite-kernel-tests) needs only finitely many kernel rank tests when the required intersections have bounded derived length.
 [C1429](../claims/Yin_C_A1429_v1.md#decision-reviewed-corank-one) bounds the entire rank error on any second tuple by rank excesses on kernel matrices of corank one and nullities on full squares over the group.
+For ordered cosets of a possibly nonnormal subgroup, [C1446](../claims/Yin_C_A1446_v1.md#decision-reviewed-coset-cancellation) needs division only on that subgroup when the common reachable positions force termination.
+[C1448](../claims/Yin_C_A1448_v1.md#decision-reviewed-single-window) tests each comparison of two columns by scalar ranks and one square rank on the subgroup, with one additional row per earlier subtraction.
+Thus a fixed bound on the number of common positions gives a fixed size of the necessary tests.
+[C1450](../claims/Yin_C_A1450_v1.md#decision-reviewed-coset-recovery) gives the rank and projection conclusions even with infinitely many cancellations on the specified cosets of subgroups with a two-sided order.
 Can one reduce the singular tests to relators beyond the Ore case by controlling the radical of the formal localization?
 [C1400](../claims/Yin_C_A1400_v1.md#a-scalar-quantile) gives the parallel scalar criterion, which also detects matrix discontinuity if a scalar defect exists on a finitely presented group.
 The missing direction is to detect a matrix failure when every nonzero scalar on every finitely presented torsion-free group is injective.

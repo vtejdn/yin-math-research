@@ -86,6 +86,8 @@ This leaves the multiplicity at zero unchanged and rules out a general reduction
 For that question test how much of the construction in [C1108](../claims/Yin_C_A1108_v1.md#statement) survives when exact projections from growing finite subgroups are unavailable.
 
 [C1414](../claims/Yin_C_A1414_v1.md#statement) expresses the logarithmic integral of an injective contraction as a sum of expected costs of predicting columns from their predecessors in an invariant order.
+[C1447](../claims/Yin_C_A1447_v1.md#decision-reviewed-window-increments) recovers the regularized determinant on any group by finite sets of rows, with an explicit error depending only on the norm bound, column count, radius and regularization.
+The missing uniformity as the regularization vanishes concerns the dependence on the radius.
 Weighting this cost by a positive power of the fraction still to be revealed tests a power of the small spectral tail.
 [C1417](../claims/Yin_C_A1417_v1.md#statement) preserves the unweighted test after adjoining a free tree boundary and independently erasing output coordinates at fixed density, even though finitely supported integral vectors now span the kernel after closure.
 Compare the costs for deleting inputs and outputs, taking the new atom at zero into account.
@@ -105,7 +107,17 @@ For two by two matrices [C1424](../claims/Yin_C_A1424_v1.md#decision-reviewed-tw
 [C1426](../claims/Yin_C_A1426_v1.md#decision-reviewed-division-coefficients) proves the intersection comparison over a right-orderable quotient with division coefficients on the kernel.
 [C1427](../claims/Yin_C_A1427_v1.md#decision-reviewed-quotient-matrices) tests the three matrix forms in the quotient and charges the logarithmic loss to finitely many matrices over the kernel.
 At bounded derived length of the required quotient subgroups or intersections, [C1428](../claims/Yin_C_A1428_v1.md#decision-reviewed-finite-kernel-tests) gives a computable bound on the sizes and coefficient sums needed for the rank and logarithm tests there.
-Can one obtain a finite lower bound in the whole right-orderable case by handling a zero retained determinant when division uses nonamenable intersections?
+
+[C1446](../claims/Yin_C_A1446_v1.md#decision-reviewed-coset-cancellation) handles finite cancellation on ordered cosets without requiring the stabilizer to be normal.
+[C1448](../claims/Yin_C_A1448_v1.md#decision-reviewed-single-window) bounds the logarithmic loss for two rows by a single stabilizer determinant and a choice of one scalar cost per subtraction.
+For a trivial stabilizer and integer entries, [C1449](../claims/Yin_C_A1449_v1.md#decision-reviewed-prime-divisibility) gives a nonnegative bound after at most two subtractions followed by separation.
+For a loss in its last scalar determinant some prime must occur at least to the third power in a multiplier denominator, and the points using that prime must escape every single coset of an amenable subgroup.
+Can the loss at higher prime powers occur?
+
+[C1450](../claims/Yin_C_A1450_v1.md#decision-reviewed-coset-recovery) handles infinite cancellation when the shared terms lie on finitely many right cosets of one subgroup on which the order is two-sided.
+Different subgroups suffice when their contributions after multiplying back the denominators overlap only finitely above the cut.
+Can one recover the series and realize their leading terms under a Conradian order on these subgroups?
+The remaining question over arbitrary right orders includes shared supports with no such covering.
 
 For a Hughes-free division ring on a locally indicable group, [C1432](../claims/Yin_C_A1432_v1.md#decision-reviewed-double-cosets) resolves exact linear relations between two subgroup division rings by balancing over the intersection on each double coset.
 The [descent with arbitrary coefficients in C1433](../claims/Yin_C_A1433_v1.md#decision-reviewed-diagonal-flatness) also detects each vector separately under the diagonal action.

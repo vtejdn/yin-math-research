@@ -1379,6 +1379,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1399](Yin_R_A1399_v1.md#finding) | Subgroup filtrations and relative stable flatness over iterated graph quotients | [v1](Yin_R_A1399_v1.md) |
 | [Yin_R_A1400](Yin_R_A1400_v1.md#finding) | Determinant class and logarithmic filtrations over graph quotients | [v1](Yin_R_A1400_v1.md) |
 | [Yin_R_A1401](Yin_R_A1401_v1.md#finding) | Rank groups from finite subgroup preimages | [v1](Yin_R_A1401_v1.md) |
+| [Yin_R_A1402](Yin_R_A1402_v1.md#finding) | Cancellation on ordered cosets | [v1](Yin_R_A1402_v1.md) |
+| [Yin_R_A1403](Yin_R_A1403_v1.md#finding) | Finite sets of rows and subgroup determinant increments | [v1](Yin_R_A1403_v1.md) |
+| [Yin_R_A1404](Yin_R_A1404_v1.md#finding) | Single stabilizer matrix after two-column cancellation | [v1](Yin_R_A1404_v1.md) |
+| [Yin_R_A1405](Yin_R_A1405_v1.md#finding) | Prime divisibility after ordered two-row elimination | [v1](Yin_R_A1405_v1.md) |
+| [Yin_R_A1406](Yin_R_A1406_v1.md#finding) | Infinite cancellation over ordered or Ore subgroups | [v1](Yin_R_A1406_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
