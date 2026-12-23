@@ -104,7 +104,7 @@ The variational tests below remain available when the determinant inequality fai
    [C1293](../claims/Yin_C_A1293_v1.md#decision-reviewed-centralizer-edges) uses this for nonabelian edge groups identified by centralizers.
    [C1294](../claims/Yin_C_A1294_v1.md#decision-reviewed-graph-products) transfers division and determinant class from direct products to graph products, with a uniform test for bounded numbers of vertex letters.
    Test whether the number of copies of a vertex group can be bounded independently of the matrix when automorphisms have finite orbits off the identity.
-   For an arbitrary amalgam the remaining difficulty is to make the two embeddings compatible inside a group where selected logarithms are already controlled.
+   In this approach to an arbitrary amalgam one still needs compatible embeddings in a group where selected logarithms are already controlled.
    [C1295](../claims/Yin_C_A1295_v1.md#decision-reviewed-compatible-heights) gives the coefficient-independent cost for compatible groups satisfying the sign and its orbit conditions.
    [C1296](../claims/Yin_C_A1296_v1.md#decision-reviewed-mixed-logarithms) gives the iteration with a fixed factor and a single two-generator test of individual finiteness under the mixed division assumption.
    [C1313](../claims/Yin_C_A1313_v1.md#decision-reviewed-vertex-comparison) compares to any homomorphism injective on the vertices when the rank is retained, and gives a passage to intersections with a common rank denominator on the approximating graphs.
@@ -114,6 +114,11 @@ The variational tests below remain available when the determinant inequality fai
    With no compatible ambient realization [C1317](../claims/Yin_C_A1317_v1.md#decision-reviewed-two-tails) gives power and logarithmic bounds from two dimension inequalities over the entire base algebra.
    [C1318](../claims/Yin_C_A1318_v1.md#decision-reviewed-amalgam-tails) verifies them for a sum across an edge with one trivial conjugate intersection and a distinct inverse double coset, using one of three tests on the remaining data.
    Determine whether, when every edge subgroup is malnormal in each adjacent vertex, separating the subspaces of equality in the rank formula for a general stack leaves the required strict excess on small and intermediate projections.
+   [C1344](../claims/Yin_C_A1344_v1.md#decision-reviewed-ordered-volumes) gives a different test using logarithmic volumes modulo bounded errors and a finite list of possible dimensions.
+   [C1345 v2](../claims/Yin_C_A1345_v2.md#decision-reviewed-logarithmic-incidences) requires agreement of the optimizing subspaces only at each incidence.
+   With complex coefficients [C1346](../claims/Yin_C_A1346_v1.md#decision-reviewed-logarithmic-extensions) establishes this agreement using copies and a fold through a quotient, and [C1347 v2](../claims/Yin_C_A1347_v2.md#decision-reviewed-tree-products) applies it to arbitrary graphs of virtually locally indicable groups.
+   Test uniform bounds by comparing rational subspaces over moving groups to those over their algebraic ultraproduct.
+   The comparison must preserve the edge ring when the coefficients move and account for the logarithms of all addition maps on the trials.
 3. **Gaussian-covariance test families on a single injective Gram matrix ([C461](../claims/Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities)).**
    Test explicit sequences of bounded positive covariances $C_m\in M_k(\mathcal N(G))_+^\times$ normalized by $\operatorname{Tr}_G(AC_m)=k$ on candidate $\mathcal S_{\mathrm{fa}}(G)$ injective Gram matrices, incorporating the `C907` short-time calibrations from paused predecessor [Yin_S_A0035](Yin_S_A0035.md#route) and the integral-frame infimum ([C1203](../claims/Yin_C_A1203_v1.md#decision-reviewed-integral-frames)) in [Yin_S_A0025](Yin_S_A0025.md#route).
 

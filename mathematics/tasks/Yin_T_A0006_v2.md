@@ -487,6 +487,31 @@ If the bound fails then the infimum of the ratio to \(h^2 4^m\) is zero for ever
 This gives a finite trial for a failure at each fixed \(h\), leaving the quantifier over \(h\) and both torsion-free questions unresolved.
 See [R1296](../audits/reviews/Yin_R_A1296_v1.md#finding).
 
+## Arbitrary edge groups in a hierarchy of extensions
+
+For a sequence of positive metrics, compare logarithms of compressed volumes modulo bounded sequences.
+Even though the resulting ordered group need not be complete, [C1344](../claims/Yin_C_A1344_v1.md#decision-reviewed-ordered-volumes) gives a finite flag of maximizing subspaces whenever the possible dimensions form a finite list and the addition maps have bounded logarithmic costs.
+For each measurement the weighted sum of its ranks on that flag bounds its gain in logarithmic volume from below.
+[C1345 v2](../claims/Yin_C_A1345_v2.md#decision-reviewed-logarithmic-incidences) uses the flags to prove determinant class for graphs whenever the filtrations agree at the incidences and each vertex has determinant class and a rank denominator.
+Neither a common ambient realization nor the determinant sign is needed.
+The sequence version requires every label sequence in the designated vertex ring, including on paths of length zero.
+See [R1297](../audits/reviews/Yin_R_A1297_v1.md#finding), [R1299](../audits/reviews/Yin_R_A1299_v1.md#finding) and [the obstruction to dropping this requirement](../audits/reviews/Yin_R_A1298_v1.md#a-necessary-qualification-in-the-moving-assertion).
+
+Use complex coefficients.
+Let \(\mathcal R\) be generated from locally indicable groups and finite groups by graphs of groups with arbitrary injective edge maps, directed unions of subgroups and extensions.
+In an exact sequence with quotient in \(\mathcal R\) and integral ranks on the total group, [C1346](../claims/Yin_C_A1346_v1.md#decision-reviewed-logarithmic-extensions) proves that determinant class on the kernel is sufficient and necessary.
+Agreement at a subgroup then holds exactly when it holds at its intersection with the normal kernel inside that kernel.
+If one starts the quotient construction with locally indicable and torsion-free elementary amenable groups instead, integral ranks on the kernel suffice for both conclusions.
+This includes the entire resulting class by taking the kernel trivial.
+See [R1300](../audits/reviews/Yin_R_A1300_v1.md#finding).
+
+[C1347 v2](../claims/Yin_C_A1347_v2.md#decision-reviewed-tree-products) gives individual determinant class for arbitrary graphs of virtually locally indicable groups, even with no common bound on the indices.
+It also gives this for actions on finite products of trees with uniformly bounded finite tuple stabilizers, including permutations of the factors.
+The [more general hypotheses](../claims/Yin_C_A1347_v2.md#statement) allow infinite stabilizers and a denominator bound varying with the vertex of the first tree.
+A common multiple used to bound denominators must be positive.
+See [R1302](../audits/reviews/Yin_R_A1302_v1.md#finding) and [the cyclic free product in R1301](../audits/reviews/Yin_R_A1301_v1.md#the-common-multiple-in-conclusion-3).
+These results leave the individual question on general torsion-free groups open.
+
 ## Current decision
 
 [Selected decision](#decision-reopened-lower-bounds)

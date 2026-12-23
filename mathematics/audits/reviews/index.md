@@ -1274,6 +1274,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1294](Yin_R_A1294_v1.md#finding) | Least and unique ranks from bounded inverse tests with free letters in C1341 | [v1](Yin_R_A1294_v1.md) |
 | [Yin_R_A1295](Yin_R_A1295_v1.md#finding) | Escaping logarithmic integrals and the largest atom for geometric sums of free inverses in C1342 | [v1](Yin_R_A1295_v1.md) |
 | [Yin_R_A1296](Yin_R_A1296_v1.md#finding) | Repeated pairs of integral columns for the two determinant questions in C1343 | [v1](Yin_R_A1296_v1.md) |
+| [Yin_R_A1297](Yin_R_A1297_v1.md#finding) | Logarithmic volumes modulo a convex subgroup and the measurement inequality in C1344 | [v1](Yin_R_A1297_v1.md) |
+| [Yin_R_A1298](Yin_R_A1298_v1.md#finding) | Fixed and moving graphs and the counterexample to unrestricted moving labels in C1345 v1 | [v1](Yin_R_A1298_v1.md) |
+| [Yin_R_A1299](Yin_R_A1299_v1.md#finding) | Logarithmic filtrations at incidences with all path entries in the designated rings in C1345 v2 | [v1](Yin_R_A1299_v1.md) |
+| [Yin_R_A1300](Yin_R_A1300_v1.md#finding) | Determinant class and logarithmic agreement relative to the kernel of an extension in C1346 | [v1](Yin_R_A1300_v1.md) |
+| [Yin_R_A1301](Yin_R_A1301_v1.md#finding) | Hierarchy, graph and tree applications with the common multiple qualification in C1347 v1 | [v1](Yin_R_A1301_v1.md) |
+| [Yin_R_A1302](Yin_R_A1302_v1.md#finding) | Determinant class on graphs and products of trees under global or local positive denominator bounds in C1347 v2 | [v1](Yin_R_A1302_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
