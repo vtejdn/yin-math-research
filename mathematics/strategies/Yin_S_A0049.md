@@ -65,7 +65,12 @@ The positions may depend on the phase, at an [information cost](../claims/Yin_C_
 [C1381](../claims/Yin_C_A1381_v1.md#leakage-at-all-depths) bounds the logarithmic precision even when each portion of the small spectral subspace gets its own weighted list of cosets and subgroups satisfying the determinant bound.
 The heavy tails of C1114 force leakage even along sparse sequences of depths.
 For undistorted cyclic subgroups [phase-dependent choices](../claims/Yin_C_A1381_v1.md#choosing-positions-after-observing-a-cyclic-phase) on polynomial mass need at least order \(P^{2/3}\) positions for exponential accuracy.
-Test whether divergence on torsion-free groups must leave some small subspace accessible to such accurate cuts, or can stay dispersed at every depth.
+[C1392](../claims/Yin_C_A1392_v1.md#consequences-for-torsion-free-groups-and-divergence) reduces both determinant questions to sparse matrices with a common positive lower bound on the leakage at small scales.
+Its [linear bound](../claims/Yin_C_A1392_v1.md#adding-sparse-equations) can coexist with the prescribed spectral profiles of C1222.
+Test whether a cut can be taken after eliminating auxiliary equations, with a bound on the cost of the pivot in terms of the original size and coefficient sum.
+[C1394](../claims/Yin_C_A1394_v1.md#statement) transfers failure of the rank lattice for a finite normal subgroup and torsion-free quotient to divergence with a central cyclic subgroup of exactly the same order.
+The [two half projections](../claims/Yin_C_A1394_v1.md#an-actual-half-projection) separate the injective test from the recursively presented test.
+Try to retain injectivity in finite presentations using endpoint masses of a contraction, without computing the common dimension.
 Test cancellation after combining lists, or addressing with repeated labels that do not separate the reduced differences.
 
 [C1359 v2](../claims/Yin_C_A1359_v2.md#consequences) preserves the individual and uniform tests on quotients of one group with (FA).

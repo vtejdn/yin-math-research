@@ -97,7 +97,8 @@ For the abelian intersection test, [C1374](../claims/Yin_C_A1374_v1.md#statement
 The same hypothesis excludes [one-sided holonomic ratios](../claims/Yin_C_A1373_v1.md#statement) on the circle unless they are rational.
 [C1387](../claims/Yin_C_A1387_v1.md#paths-when-the-relative-property-fails) identifies failure of relative property (T) on a countable list of subgroups by a common path of regular representations.
 This gives the descent of C1374 from moving atoms, but the path can exist even if no atom moves.
-Test whether [cyclic Gaussian coefficients](../claims/Yin_C_A1388_v1.md#implications-for-group-rings) and other transcendental functions admit such a path on their graphs.
+[C1390](../claims/Yin_C_A1390_v1.md#statement) excludes the [cyclic Gaussian coefficients](../claims/Yin_C_A1388_v1.md#implications-for-group-rings) and all nonrational meromorphic solutions of linear \(q\)-difference equations for \(|q|\ne1\) and \(q\ne0\) under the cyclic hypothesis.
+Test the rank transport on other meromorphic functions whose dilates have no fixed recurrence, or on graphs for which relative property (T) holds.
 
 [C1384](../claims/Yin_C_A1384_v1.md#restriction-and-cyclic-intervals) forces excess of a graph law to persist on every coamenable subgroup, with linear growth along cyclic intervals for some twist exactly when the limiting excess per height is positive.
 [Compression to almost invariant projections](../claims/Yin_C_A1384_v1.md#laws-from-compression) detects an obstruction to deletion if normalized ranks jump while moments stay canonical.

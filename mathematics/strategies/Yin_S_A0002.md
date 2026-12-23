@@ -89,10 +89,14 @@ The example even has relative algebraic closure and rationality of one-sided quo
 This covers all meromorphic annular coefficients and has a further extension of coprime degree.
 [C1385](../claims/Yin_C_A1385_v1.md#graphs) gives the sharp denominator for mixed graphs with elementary amenable vertices under the two alternatives on the specified normal abelian subgroups.
 The [two choices for the Klein bottle group](../claims/Yin_C_A1385_v1.md#which-directions-can-be-used-together) allow each of its two generators separately.
+[C1393](../claims/Yin_C_A1393_v1.md#the-integral-range) extends integrality to decay of order \(\exp(-cn/\log(e+n))\).
+Its [Klein bottle example](../claims/Yin_C_A1393_v1.md#fields-beyond-the-integral-range) has rank one half for all larger powers of the logarithm simultaneously, even with compatible fields containing the endpoint class.
 Test the original cyclic fields for an expansion at the identity, or a substitute comparing lifts of finite-order elements on the homology in C1389.
+Mere smoothness of field generators and differentiation closure allow the example.
 For torsion, [C1388](../claims/Yin_C_A1388_v1.md#keeping-the-center-fixed) shows that even Gaussian decay can attain the larger abelian index bound with fixed finite subgroup orders.
 The [central attachments](../claims/Yin_C_A1388_v1.md#realizing-cyclic-coefficients-on-a-central-projection) convert a violation over the original fields into a group-ring violation.
-Test whether a single function \(\Theta_{\pi/4}\) can occur there or in the rank closure of any group with bounded torsion.
+[C1390](../claims/Yin_C_A1390_v1.md#statement) forces a finitely generated witness of relative property (T) on the relevant cyclic subgroup for \(\Theta_{\pi/4}\) to occur in a group rank closure.
+Test this remaining case and the passage to the larger fields in C1368, where the ambient rank closure need not contain the new coefficients.
 For vertices with torsion, test whether the trace calculation in C1366 survives a nontrivial kernel of the free to proper map on the first K-homology of a vertex.
 The question for a universal group needs an input outside [the excluded class](../claims/Yin_C_A1359_v2.md#target-groups).
 

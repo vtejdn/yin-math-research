@@ -1323,6 +1323,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1343](Yin_R_A1343_v1.md#finding) | Relative property (T), separability on a subgroup, rank-continuous paths and spectral atoms. | [v1](Yin_R_A1343_v1.md) |
 | [Yin_R_A1344](Yin_R_A1344_v1.md#finding) | A cyclic Gaussian test for bounded torsion, finite central realization and the original directional fields. | [v1](Yin_R_A1344_v1.md) |
 | [Yin_R_A1345](Yin_R_A1345_v1.md#finding) | Torus expansions, homology on an invariant line and integer ranks for torsion-free virtually abelian groups. | [v1](Yin_R_A1345_v1.md) |
+| [Yin_R_A1346](Yin_R_A1346_v1.md#finding) | Rationality under a linear q-difference equation | [v1](Yin_R_A1346_v1.md) |
+| [Yin_R_A1347](Yin_R_A1347_v1.md#finding) | Sparse determinant tests and coset leakage | [v1](Yin_R_A1347_v1.md) |
+| [Yin_R_A1348](Yin_R_A1348_v1.md#finding) | A logarithmic threshold for integral ranks and the Klein bottle example | [v1](Yin_R_A1348_v1.md) |
+| [Yin_R_A1349](Yin_R_A1349_v1.md#finding) | A determinant gap in the half-rank sign case | [v1](Yin_R_A1349_v1.md) |
+| [Yin_R_A1350](Yin_R_A1350_v1.md#finding) | Divergent logarithmic integral with one prescribed finite central subgroup | [v1](Yin_R_A1350_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

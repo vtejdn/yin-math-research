@@ -61,6 +61,9 @@ In [the half-rank sign case](../claims/Yin_C_A1357_v1.md#the-half-rank-sign-case
 [C1380](../claims/Yin_C_A1380_v1.md#the-half-rank-application) gives one algebraic integer solution for all finite vectors in the corner, and every square-summable solution with zero identity coefficient has odd part of norm at least one half.
 Test whether the finite vector equations force an even solution with a uniform square norm bound over increasing finite sets.
 The integral solution alone has no size bound.
+[C1391](../claims/Yin_C_A1391_v1.md#integral-denominators) forces the determinant of either parity part above \(9/8\) for integral pairs over the integers and charges the common rank losses at every prime power.
+Test upper bounds for a denominator chosen among all finite vectors in the same graph, comparing its determinant to the least absolute norms of nonzero maximal minors on Følner sets.
+The [small determinant alternative](../claims/Yin_C_A1391_v1.md#application-to-a-least-support-zero-divisor) also makes denominators with integral even part and nonintegral odd part relevant.
 Test the exact twisted orthogonality at all differences, including those outside the vanishing region.
 If a minimum of \(m-2\) is forced, it still takes a separate argument to rule out equality on the original support.
 
