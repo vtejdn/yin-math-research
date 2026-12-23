@@ -90,11 +90,14 @@ Three coupled barriers separate the proved reductions from unconditional `A0001`
 
 [C1368](../claims/Yin_C_A1368_v1.md#statement) gives equality of the closures on all torsion-free subgroups of the specified graphs with virtually cyclic edges.
 [C1369](../claims/Yin_C_A1369_v1.md#graphs-with-abelian-directions) adds torsion-free abelian vertices and simultaneous dependent directions.
+[C1385](../claims/Yin_C_A1385_v1.md#graphs) also handles elementary amenable vertices with the prescribed intersections, and [the comparison of projections](../claims/Yin_C_A1385_v1.md#two-transfer-statements) uses only amenability of the quotient.
 For further finite extensions, the remaining issue for this proof by integrality is the possible growth of the rank denominator over the enlarged coefficient field.
 
 For the abelian intersection test, [C1374](../claims/Yin_C_A1374_v1.md#statement) rules out any nonrational algebraic element if relative property (T) fails on each nontrivial cyclic direction.
 The same hypothesis excludes [one-sided holonomic ratios](../claims/Yin_C_A1373_v1.md#statement) on the circle unless they are rational.
-It remains to control more general transcendental elements and directions with relative property (T).
+[C1387](../claims/Yin_C_A1387_v1.md#paths-when-the-relative-property-fails) identifies failure of relative property (T) on a countable list of subgroups by a common path of regular representations.
+This gives the descent of C1374 from moving atoms, but the path can exist even if no atom moves.
+Test whether [cyclic Gaussian coefficients](../claims/Yin_C_A1388_v1.md#implications-for-group-rings) and other transcendental functions admit such a path on their graphs.
 
 [C1384](../claims/Yin_C_A1384_v1.md#restriction-and-cyclic-intervals) forces excess of a graph law to persist on every coamenable subgroup, with linear growth along cyclic intervals for some twist exactly when the limiting excess per height is positive.
 [Compression to almost invariant projections](../claims/Yin_C_A1384_v1.md#laws-from-compression) detects an obstruction to deletion if normalized ranks jump while moments stay canonical.

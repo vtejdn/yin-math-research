@@ -320,6 +320,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [HKOS00 source notes](HKOS00/readme.md) | Permutation characteristic-polynomial finite-type CLT |
 | [Zei13 source notes](Zei13/readme.md) | Cycle products and finite-type angle convention |
 | [Kam26 unaudited discovery overview](Kam26/readme.md#unaudited-discovery-overview) | Heisenberg finite-quotient determinant counterexample. |
+| [Boc99/Yin_U001](Boc99/Yin_U001.md#boc99-u001) and [Boc99 unaudited discovery overview](Boc99/readme.md#unaudited-discovery-overview) | Gaussian coefficients, the rotation convention and theta formulas for projections at reciprocal integers. |
 | [Bos24/Yin_U001](Bos24/Yin_U001.md#bos24-u001) and [Bos24 unaudited discovery overview](Bos24/readme.md#unaudited-discovery-overview) | Brown measure, residual chains and the corrected scalar power in a finite Heisenberg representation. |
 | [Tao08 source notes](Tao08/readme.md) | Simultaneous torus returns with bounded gaps |
 | [Tao08b source notes](Tao08b/readme.md) | Hilbert norm convergence of unitary ergodic averages to the fixed-space projection |

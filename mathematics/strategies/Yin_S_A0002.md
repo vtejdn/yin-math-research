@@ -84,8 +84,15 @@ Under failure of relative property (T) on every cyclic direction, [C1374](../cla
 Test whether transport around loops still forces rationality for transcendental meromorphic germs.
 For a finite extension, [C1382](../claims/Yin_C_A1382_v1.md#statement) produces a rank of one half on the Klein bottle group over an enlarged directional field satisfying the general hypotheses of C1369.
 The example even has relative algebraic closure and rationality of one-sided quotients.
-It leaves the particular fields in C1367 and C1368 open.
-Test those fields against meromorphic functions on annuli and restrict the directions enlarged at a vertex to those needed by the incident subgroups.
+[C1386](../claims/Yin_C_A1386_v1.md#radicals) excludes the discontinuous square root used in C1382 from both of the original cyclic fields.
+[C1389](../claims/Yin_C_A1389_v1.md#coefficients-and-ranks) proves integrality over torsion-free virtually abelian vertices when the directional field admits a compatible formal Laurent expansion with the derivative condition.
+This covers all meromorphic annular coefficients and has a further extension of coprime degree.
+[C1385](../claims/Yin_C_A1385_v1.md#graphs) gives the sharp denominator for mixed graphs with elementary amenable vertices under the two alternatives on the specified normal abelian subgroups.
+The [two choices for the Klein bottle group](../claims/Yin_C_A1385_v1.md#which-directions-can-be-used-together) allow each of its two generators separately.
+Test the original cyclic fields for an expansion at the identity, or a substitute comparing lifts of finite-order elements on the homology in C1389.
+For torsion, [C1388](../claims/Yin_C_A1388_v1.md#keeping-the-center-fixed) shows that even Gaussian decay can attain the larger abelian index bound with fixed finite subgroup orders.
+The [central attachments](../claims/Yin_C_A1388_v1.md#realizing-cyclic-coefficients-on-a-central-projection) convert a violation over the original fields into a group-ring violation.
+Test whether a single function \(\Theta_{\pi/4}\) can occur there or in the rank closure of any group with bounded torsion.
 For vertices with torsion, test whether the trace calculation in C1366 survives a nontrivial kernel of the free to proper map on the first K-homology of a vertex.
 The question for a universal group needs an input outside [the excluded class](../claims/Yin_C_A1359_v2.md#target-groups).
 
