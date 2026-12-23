@@ -706,6 +706,7 @@ The [two tails of a regular expression](../claims/Yin_C_A0516_v1.md#statement) a
 The [Malcev–Neumann and Dieudonné determinant conventions](../claims/Yin_C_A0517_v1.md#statement) specify the leading coefficient used for reduction at a valuation.
 The [expansion on abelian cosets of C1419](../claims/Yin_C_A1419_v1.md#definition-of-the-expansion-on-each-coset) uses the reverse order inside each subgroup and right translation of its series.
 The [right series action in C1421](../claims/Yin_C_A1421_v1.md#definition-of-the-series-action-and-its-leading-label) follows [Bergman, §§6–8](../audits/literature/Ber19/readme.md#yin), taking the largest label by reversing the order.
+The [intersection condition of C1423](../claims/Yin_C_A1423_v1.md#the-hypothesis-on-intersections) concerns the sets of possible labels of the individual summands.
 The [finite height sets](../claims/Yin_C_A0518_v1.md#finite-sets-in-the-quotient) depend on the pivot position and allow real heights.
 The [quotient graph in C519](../claims/Yin_C_A0519_v1.md#definition-of-the-random-graph) uses the central supports of the entries.
 The [stationary projections in C520](../claims/Yin_C_A0520_v1.md#stationary-families-of-projections) separate the full crossing rank and the internal rank.

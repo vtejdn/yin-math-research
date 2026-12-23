@@ -146,6 +146,8 @@ The finite tests there give local constancy in the marked group without requirin
 [C1422](../claims/Yin_C_A1422_v1.md#statement) extends the rank and projection assertions to amenable blocks and permits arbitrary marked approximants with error \(o(1/\log R)\) at word agreement through length \(R\).
 The [finite factorization](../claims/Yin_C_A1422_v1.md#rank-error-from-the-scalar-inverse-rules) bounds the upward error by kernel dimensions of finitely many scalar denominators on the approximants.
 The marking of the limit supplies both the factorization and logarithmic integrability of its pivots.
+By [C1424](../claims/Yin_C_A1424_v1.md#decision-reviewed-two-columns), a two by two matrix of noninteger rank over a right-orderable group would need nonamenable intersections in all four row and column tests.
+Determine whether this restriction can be imposed after passing to a right-orderable quotient whose kernel has integral ranks.
 [C1400](../claims/Yin_C_A1400_v1.md#a-scalar-quantile) gives the parallel scalar criterion, which also detects matrix discontinuity if a scalar defect exists on a finitely presented group.
 The missing direction is to detect a matrix failure when every nonzero scalar on every finitely presented torsion-free group is injective.
 [C1401](../claims/Yin_C_A1401_v1.md#statement) preserves every nonzero matrix rank while both directions are injective on any one fixed \(\ell^p\) with \(1\le p<2\).

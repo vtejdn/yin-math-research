@@ -1356,6 +1356,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1376](Yin_R_A1376_v1.md#finding) | One unrestricted row and column around abelian blocks | [v1](Yin_R_A1376_v1.md) |
 | [Yin_R_A1377](Yin_R_A1377_v1.md#finding) | Independent review of sums of fractions on subgroup cosets | [v1](Yin_R_A1377_v1.md) |
 | [Yin_R_A1378](Yin_R_A1378_v1.md#finding) | Amenable blocks, finite tests and approximation of rank | [v1](Yin_R_A1378_v1.md) |
+| [Yin_R_A1379](Yin_R_A1379_v1.md#finding) | Cancellation on intersections of supports in ordered division | [v1](Yin_R_A1379_v1.md) |
+| [Yin_R_A1380](Yin_R_A1380_v1.md#finding) | Two columns and diagonal pivots with amenable intersections | [v1](Yin_R_A1380_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

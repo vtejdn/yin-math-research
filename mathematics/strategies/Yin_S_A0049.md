@@ -99,7 +99,9 @@ Full-rank block minors with the indicated binomial factors give the nonnegative 
 [C1421](../claims/Yin_C_A1421_v1.md#statement) cuts a right quotient by a finite decomposition of the division equation.
 It extends the comparison and the zero test to sums of translated fractions from different Ore domains, including group algebras of amenable subgroups.
 [C1422](../claims/Yin_C_A1422_v1.md#statement) therefore gives individual finiteness for the same border around amenable blocks and a computable uniform bound for blocks of bounded derived length.
-Test whether one needs common denominators only for the portions of the supports that cancel, for example on pairwise intersections of the denominator subgroups.
+[C1423](../claims/Yin_C_A1423_v1.md#decision-reviewed-support-intersections) needs common denominators only on the pairwise overlaps that carry the cancelled parts.
+For two by two matrices [C1424](../claims/Yin_C_A1424_v1.md#decision-reviewed-two-columns) needs just one amenable intersection of two support difference groups in a row or column.
+Test whether one can order a quotient and keep division coefficients over the kernel, including the logarithmic estimates.
 For [the sparse pencils](../claims/Yin_C_A1222_v1.md#statement), [C1416](../claims/Yin_C_A1416_v1.md#statement) excludes a bounded number of types on full coset restrictions and on the specified windows even with the stated errors.
 A construction allowing changes of basis beyond permutations and translations, or using only a part of an invariant space, remains possible.
 
