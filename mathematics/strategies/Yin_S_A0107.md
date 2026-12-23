@@ -13,8 +13,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Modular probabilistic branch under [S104](Yin_S_A0104.md#route): construct intrinsic measurable section reconstructions of \((\mathcal{M},\tau)\) and \(L^0(\mathcal{M})\) with central factorial disintegration, organize normal weight and modular invariants into a global weight-duality theorem across types \(\mathrm{II}_\infty\) and \(\mathrm{III}\), and test intrinsic spectral separation of \(\mathcal{A}\subseteq D_{\mathcal{A}}\subseteq R_{\mathcal{A}}\subseteq L^0(\mathcal{M})\) across \(s=1\rightarrow 0\). |
+| disposition | superseded |
+| priority | Superseded on 23 December 2026 under superseded parent [S104](Yin_S_A0104.md#route) by [S110](Yin_S_A0110.md#route) and [S112](Yin_S_A0112.md#route) under [S109](Yin_S_A0109.md#route) ([A0009 v4](../tasks/Yin_T_A0009_v4.md#contract)): pure measurable Gelfand and type-\(\mathrm{III}\) weight section-duality reconstructions are retired, while cross-scale affiliated-tower cutting \(\mathcal{A}\subseteq D_{\mathcal{A}}\subseteq R_{\mathcal{A}}\subseteq L^0(\mathcal{M})\) proceeds with first-variation and relative-entropy couplings in [S110](Yin_S_A0110.md#route) and semifinite ideal-trace valuations [C1253](../claims/Yin_C_A1253_v1.md#decision-reviewed-weights)–[C1265](../claims/Yin_C_A1265_v1.md#decision-reviewed-trace-comparison) are redeployed in dual-valuation trace-quantization pairs \((V_\tau,V_{\operatorname{Tr}},\partial)\) in [S112](Yin_S_A0112.md#route). |
 | parent | [Yin_S_A0104](Yin_S_A0104.md#route) |
 
 ## Feedback and lineage
@@ -46,9 +46,7 @@ author: Yin
 
 ## Next Discriminating Step and Decision Conditions
 
-1. Formulate and prove the tracial \(W^*\) and \(L^0\) measurable Gelfand duality theorem: characterize the face \(F_\tau:=\{V\in\operatorname{Spec}(\mathcal{M}):V\ll V_\tau\}\) of normal states dominated in the sense of Radon–Nikodym boundedness by \(V_\tau\), prove \(\mathcal{M}\xrightarrow{\sim}\operatorname{Aff}_{\mathrm{bdd}}(F_\tau)\) and \(L^0(\mathcal{M})\xrightarrow{\sim}\Gamma_{\mathrm{meas}}(F_\tau,V_\tau)\) with an intrinsic converse criterion on \((F_\tau,V_\tau)\).
-2. Assemble the pairwise relative modular forms of [C1255](../claims/Yin_C_A1255_v1.md#decision-reviewed-bounded-weight) and [C1260](../claims/Yin_C_A1260_v1.md#decision-reviewed-overlap-formula) over the cone of faithful normal extended valuations to reconstruct \((\mathcal{M},\psi,\sigma^\psi_t)\) in type \(\mathrm{III}\) and identify the exact information lost on passing to the centralizer or to finite corners.
-3. Test on commutative polynomial versus trigonometric subalgebras of \(L^\infty([0,1],\mathrm{d}x)\) and on free-group \(*\)-algebras \(\mathbb{C}[F_2]\subset L(F_2)\) whether global compatibility across all points of \(\operatorname{Spec}(\mathcal{A},0)\) and \(\operatorname{Spec}(\mathcal{A},1)\) cuts out \(D_{\mathcal{A}}\) and \(R_{\mathcal{A}}\) inside \(L^0(\mathcal{M})\), or exhibit an explicit separating pair sharing identical ambient tracial data.
+Superseded on 23 December 2026 in the redirection from [A0009 v3](../tasks/Yin_T_A0009_v3.md#contract) to [A0009 v4](../tasks/Yin_T_A0009_v4.md#contract): standalone \(W^*\) and type-\(\mathrm{III}\) section-recovery dualities are dropped, cross-scale separation of \(\mathcal{A}\subseteq D_{\mathcal{A}}\subseteq R_{\mathcal{A}}\subseteq L^0(\mathcal{M})\) is carried in [S110](Yin_S_A0110.md#route) (paired with `A0003`/[S13](Yin_S_A0013.md#route) and `A0006`/[S49](Yin_S_A0049.md#route)), and semifinite corner-trace valuations are carried in [S112](Yin_S_A0112.md#route) (paired with `A0001`+`A0004`/[S99](Yin_S_A0099.md#route)).
 
 ## Evidence Pointers
 

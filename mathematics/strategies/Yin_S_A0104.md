@@ -13,8 +13,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Coordinate the four jointly needed modular regime subroutes [S105](Yin_S_A0105.md#route) (`(WM1)` bare algebraic spaces), [S106](Yin_S_A0106.md#route) (`(WM2)` analytic spaces), [S107](Yin_S_A0107.md#route) (`(WM3)` probabilistic spaces), and [S108](Yin_S_A0108.md#route) (`(WM4)` geometric spaces), prioritizing [S105](Yin_S_A0105.md#route) and [S106](Yin_S_A0106.md#route) first once the active execution pause in `profiles/Yin/execution.md` is lifted. |
+| disposition | superseded |
+| priority | Superseded on 23 December 2026 by coordinating root [S109](Yin_S_A0109.md#route) and its four enriched-structure pillar subroutes [S110](Yin_S_A0110.md#route)–[S113](Yin_S_A0113.md#route) under [A0009 v4](../tasks/Yin_T_A0009_v4.md#contract): after [C1281 v2](../claims/Yin_C_A1281_v2.md#statement), [L166](../ledger/Yin_L_A0166_v1.md), [L167](../ledger/Yin_L_A0167_v1.md), and \(\mathbb{C}\langle u,u^*\rangle/(1+u^*u)\) demonstrated that bare valuation spectra are too coarse and pure space-to-ring global-section reconstruction does not generate new tools beyond classical dualities, all surviving non-tautological obligations are carried forward in [S109](Yin_S_A0109.md#route) while preserving the autonomous-execution pause in `profiles/Yin/execution.md`. |
 
 ## Feedback and lineage
 
@@ -46,9 +46,9 @@ The four child routes [S105](Yin_S_A0105.md#route)–[S108](Yin_S_A0108.md#route
 
 ## Next Discriminating Step and Decision Conditions
 
-Maintain the active autonomous-execution pause recorded in [execution policy](../../profiles/Yin/execution.md#current-active-stops) until Yin explicitly resumes execution or assigns a targeted round.
-Upon resumption, execute the first discriminating probes in [S105](Yin_S_A0105.md#route) (testing convex face-specialization stalk limits \(\varprojlim U_\rho\) against Cohn localizations \(\mathcal{R}_{\Sigma_\rho}\) at \(s=0\) and unbounded left-ideal valuations on bare complex \(*\)-algebras at \(s=1\)) and [S106](Yin_S_A0106.md#route) (proving intrinsic \(C^*\)-product and rectangular matrix-norm recovery on \(\operatorname{Aff}(\operatorname{Spec}(\mathcal{A}))\) from \((V_{\mathrm{r}},V_{\mathrm{c}})\)), while staging [S107](Yin_S_A0107.md#route) and [S108](Yin_S_A0108.md#route) as parallel modular branches.
-Complete this coordinating route only when all four regime branches establish their symmetric reconstruction-or-obstruction theorems, converse characterizations, and cross-scale interfaces under independent full-chain review.
+On 23 December 2026 UTC Yin redirected `A0009` from pure space-to-ring global-section reconstruction ([A0009 v3](../tasks/Yin_T_A0009_v3.md#contract)) to compatible structural enrichments, coupled multi-trace/comultiplicative/homological/modular tools, and larger ambient tool spaces ([A0009 v4](../tasks/Yin_T_A0009_v4.md#contract)).
+Pure isomorphic section recovery of the unenriched input ring is dropped as an independent objective (with the unital \(C^*\) Bloch-ball duality already fixed in [C1281 v2](../claims/Yin_C_A1281_v2.md#decision-reviewed-bloch-ball-noncommutative-gelfand)), while every surviving non-tautological structural and tool-building obligation is carried by [S109](Yin_S_A0109.md#route) and its subroutes [S110](Yin_S_A0110.md#route)–[S113](Yin_S_A0113.md#route) (including the diagonal-intertwining Frobenius rounding theorem [L167 Proposition 1](../ledger/Yin_L_A0167_v1.md#structural-blind-spots-of-bare-noncommutative-spaces-on-discrete-group-rings-and-quantitative-diagonal-intertwining-separation-of-soficity) in [S111](Yin_S_A0111.md#route)).
+Do not reopen this superseded `A0009 v3` coordinating route unless Yin explicitly restores the standalone section-duality contract.
 
 ## Evidence Pointers
 

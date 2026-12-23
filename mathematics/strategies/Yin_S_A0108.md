@@ -13,8 +13,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Modular geometric branch under [S104](Yin_S_A0104.md#route): upgrade the Berkovich ([C1250](../claims/Yin_C_A1250_v1.md#decision-reviewed-multiplicative-ranks)–[C1251](../claims/Yin_C_A1251_v1.md#decision-reviewed-all-scales)) and real/signed Berkovich ([C1249](../claims/Yin_C_A1249_v1.md#decision-reviewed-real-points), [C1252](../claims/Yin_C_A1252_v1.md#decision-reviewed-positive-parts)) point-space identifications to structure-sheaf and function-ring reconstructions, and settle differential/homological block-defect recovery alongside shift-sensitive valuation encodings of spectral triples \((\mathcal{A},\mathcal{H},D)\). |
+| disposition | superseded |
+| priority | Superseded on 23 December 2026 under superseded parent [S104](Yin_S_A0104.md#route) by [S112](Yin_S_A0112.md#route), [S113](Yin_S_A0113.md#route), and [S110](Yin_S_A0110.md#route) under [S109](Yin_S_A0109.md#route) ([A0009 v4](../tasks/Yin_T_A0009_v4.md#contract)): pure commutative affinoid/semialgebraic sheaf reconstructions are dropped, while multi-step staircase cotangent/Fox calculi and shift-sensitive spectral-triple graph-pencil couplings proceed in [S112](Yin_S_A0112.md#route), noncommutative \(p\)-adic rational evaluations and canonical-basis modular reductions proceed in [S113](Yin_S_A0113.md#route), and signed/indefinite involutive structures proceed in [S110](Yin_S_A0110.md#route). |
 | parent | [Yin_S_A0104](Yin_S_A0104.md#route) |
 
 ## Feedback and lineage
@@ -47,8 +47,7 @@ author: Yin
 
 ## Next Discriminating Step and Decision Conditions
 
-1. Settle Calibration 5 first (the sole calibration block left without a Claim in [S100](Yin_S_A0100.md#differential-and-homological-data)): prove exact recovery of derivations, \(\Omega^1(\mathcal{R})\), Fox derivatives, and chain-homotopy-invariant homology ranks/logarithmic torsions of finite complexes from staircase pencils, and construct a minimal compatible unit-scale space and valuation family for spectral triples \((\mathcal{A},\mathcal{H},D)\) that recovers Connes' metric and separates \(D\) from \(D+cI\) (\(c\in\mathbb{R}\setminus\{0\}\)), or prove a sharp impossibility boundary for unaugmented \(\mathcal{A}\)-valuations.
-2. Upgrade [C1250](../claims/Yin_C_A1250_v1.md#decision-reviewed-multiplicative-ranks)–[C1251](../claims/Yin_C_A1251_v1.md#decision-reviewed-all-scales) and [C1249](../claims/Yin_C_A1249_v1.md#decision-reviewed-real-points), [C1252](../claims/Yin_C_A1252_v1.md#decision-reviewed-positive-parts) to sheaf/section reconstruction theorems on commutative affinoid/valuation rings and real semialgebraic rings, characterizing the exact integral-closure and radical kernel and testing noncommutative division/order extensions (quaternions, \(p\)-adic matrix orders, and bi-ordered group rings).
+Superseded on 23 December 2026 in the redirection from [A0009 v3](../tasks/Yin_T_A0009_v3.md#contract) to [A0009 v4](../tasks/Yin_T_A0009_v4.md#contract): the Calibration-5 staircase differential/Fox/homology and shift-sensitive spectral-triple \(D\mapsto D+cI\) obligations are carried in [S112](Yin_S_A0112.md#route) alongside dual-valuation trace quantization, noncommutative \(p\)-adic valuation extensions are carried in [S113](Yin_S_A0113.md#route), and signed/indefinite structures are carried in [S110](Yin_S_A0110.md#route).
 
 ## Evidence Pointers
 

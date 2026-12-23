@@ -19,7 +19,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | Paused as an umbrella root route (with all remaining children completed, superseded, or paused after promoting active A0001 and A0004 touchstone routes Yin_S_A0099 and Yin_S_A0072 to independent roots and pausing Yin_S_A0069 in reserve): A0009 v1 (C844) and A0009 v2 (Yin_S_A0100) coordination are complete, A0009 v3 space-to-ring spectral duality proceeds in independent root Yin_S_A0104, and active group-ring attacks on Touchstones T1–T4 proceed directly in roots Yin_S_A0099, Yin_S_A0072, Yin_S_A0049, Yin_S_A0042, and Yin_S_A0002 (via child Yin_S_A0014); reopen only if cross-scale matrix-functional synthesis requires a shared umbrella outside those roots. |
+| priority | Paused as an umbrella root route (with all remaining children completed, superseded, or paused after promoting active A0001 and A0004 touchstone routes Yin_S_A0099 and Yin_S_A0072 to independent roots and pausing Yin_S_A0069 in reserve): A0009 v1 (C844) and A0009 v2 (Yin_S_A0100) coordination are complete, A0009 v4 compatible enriched structures and coupled tool spaces proceed in independent root Yin_S_A0109 (superseding A0009 v3 root Yin_S_A0104), and active group-ring attacks on Touchstones T1–T4 proceed directly in roots Yin_S_A0099, Yin_S_A0072, Yin_S_A0049, Yin_S_A0042, and Yin_S_A0002 (via child Yin_S_A0014); reopen only if cross-scale matrix-functional synthesis requires a shared umbrella outside those roots. |
 
 ## Feedback and lineage
 
@@ -103,7 +103,7 @@ The two chosen approximations may agree asymptotically on all relative inverse r
 [S98](Yin_S_A0098.md#route) and [L162](../ledger/Yin_L_A0162_v1.md) recover the differential span from ordinary finite-rank cycles and the algebraic closure of the rank field from finite lists of vectors.
 [L163](../ledger/Yin_L_A0163_v1.md#proposition-exact-finite-scale-identities) supplies a tracial calculation for [S100](Yin_S_A0100.md#route).
 The other tests proceed directly in promoted roots [S99](Yin_S_A0099.md#route) (rank quantization and damped commutator arrays) and [S72](Yin_S_A0072.md#route) (absorbing [S64](Yin_S_A0064.md#route) for common-orbit Kneser growth and operator scaling), in [S14](Yin_S_A0014.md#route) (with [S69](Yin_S_A0069.md#route) paused in reserve for benign-edge kernel transport), and in [S42](Yin_S_A0042.md#route) and [S49](Yin_S_A0049.md#route) (with [S53](Yin_S_A0053.md#route) in reserve for logarithmic bounds).
-Keep this coordinating umbrella paused (with all remaining children completed, superseded, or paused) and reopen it only if a cross-scale matrix-functional synthesis requires unified management outside [S104](Yin_S_A0104.md#route), `S99`, and `S72`; keep these supplemental proofs and their reviews separate from the contract chain.
+Keep this coordinating umbrella paused (with all remaining children completed, superseded, or paused) and reopen it only if a cross-scale matrix-functional synthesis requires unified management outside [S109](Yin_S_A0109.md#route) (superseding [S104](Yin_S_A0104.md#route)), `S99`, and `S72`; keep these supplemental proofs and their reviews separate from the contract chain.
 
 ## Evidence Pointers
 

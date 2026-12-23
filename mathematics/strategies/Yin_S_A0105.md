@@ -13,8 +13,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Primary algebraic branch under [S104](Yin_S_A0104.md#route): classify global-section reconstruction \(\mathcal{R}\xrightarrow{\sim}\varprojlim U_\rho\) versus Cohn localizations \(\mathcal{R}_{\Sigma_\rho}\) and explicit separating counterexamples at \(s=0\), and determine how unbounded bilateral valuations and Positivstellensatz or growth data reconstruct bare complex algebras and bare complex \(*\)-algebras at \(s=1\). |
+| disposition | superseded |
+| priority | Superseded on 23 December 2026 under superseded parent [S104](Yin_S_A0104.md#route) by [S110](Yin_S_A0110.md#route) and [S113](Yin_S_A0113.md#route) under [S109](Yin_S_A0109.md#route) ([A0009 v4](../tasks/Yin_T_A0009_v4.md#contract)): pure bare-ring global-section reconstruction \(\mathcal{R}\xrightarrow{\sim}\varprojlim U_\rho\) is superseded after [L166](../ledger/Yin_L_A0166_v1.md) and \(\mathbb{C}\langle u,u^*\rangle/(1+u^*u)\) isolated zero-scale and unit-scale bare-spectrum coarseness, with indefinite/non-stably-finite and ambient localization obligations carried in [S110](Yin_S_A0110.md#route) and characteristic/integral-basis obligations carried in [S113](Yin_S_A0113.md#route). |
 | parent | [Yin_S_A0104](Yin_S_A0104.md#route) |
 
 ## Feedback and lineage
@@ -47,9 +47,7 @@ author: Yin
 
 ## Next Discriminating Step and Decision Conditions
 
-1. Prove the exact commutative and free-algebra baseline theorem at \(s=0\): determine whether \(\mathcal{R}\xrightarrow{\sim}\varprojlim_{(\mathcal{P}(\mathcal{R}),\trianglelefteq)} U_\rho\) holds for every commutative integrally closed (or Noetherian) ring and for free algebras \(\mathbb{C}\langle x_1,\dots,x_g\rangle\), while recording the explicit verified separating pairs \((R_1,R_2)\) (for \(U_\rho\) versus \(\mathcal{R}_{\Sigma_\rho}\)) and \((A_1(\mathbb{C}),D_1(\mathbb{C}))\) (for all \(s=0\) Sylvester-rank invariants).
-2. At \(s=1\), test unbounded bilateral valuations on bare finitely generated complex \(*\)-algebras (starting with \(\mathbb{C}[x]\), universal unitary/polynomial \(*\)-algebras, and the CCR/Weyl \(*\)-algebra) to determine whether sections continuous and polynomially bounded across all GNS valuations reconstruct \(\mathcal{A}/\operatorname{rad}_*(\mathcal{A})\) and separate \(A_1(\mathbb{C})\) from \(D_1(\mathbb{C})\), and decide whether every bounded tracial valuation on \((\mathcal{A},1,\preceq_{\mathrm{r}}^{\mathrm{sc}},\preceq_{\mathrm{c}}^{\mathrm{sc}})\) extends to \(\mathcal{A}_{\mathrm{u}}^*\).
-3. Compare \((s=0,s=1)\) jointly on \(\mathbb{C}\langle u,u^*\rangle/(1+u^*u)\) and \(A_1(\mathbb{C})\) to establish bidirectionally irreducible separation between zero-scale and unit-scale bare-algebra spectra.
+Superseded on 23 December 2026 in the redirection from [A0009 v3](../tasks/Yin_T_A0009_v3.md#contract) to [A0009 v4](../tasks/Yin_T_A0009_v4.md#contract): the diagnostic countermodels (\(\mathbb{C}\langle u,u^*\rangle/(1+u^*u)\), \(A_1(\mathbb{C})\subsetneq D_1(\mathbb{C})\), \((R_1,R_2)\), and characteristic blindness \(K(\mathbb{C}[t])\cong K(\mathbb{K}_2[t])\) in [L166](../ledger/Yin_L_A0166_v1.md)) remain preserved here and in `L166`, while signed/Fredholm enrichments and ambient localization towers proceed in [S110](Yin_S_A0110.md#route) and canonical-basis integral/modular enrichments proceed in [S113](Yin_S_A0113.md#route).
 
 ## Evidence Pointers
 
