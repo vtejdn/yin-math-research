@@ -203,6 +203,15 @@ Can exact agreement on a finite list force exact agreement for one chosen matrix
 The first test uses the exact zero modes.
 The second test counts only the positive singular values below a constant times the reciprocal path length.
 Can one separate these two parts uniformly using the two equations at the ends of the path?
+
+[C1483](../claims/Yin_C_A1483_v1.md#decision-reviewed-cubic-covers) realizes the exact nullity of an integral square matrix as the nullity of a cubic biadjacency.
+[C1486](../claims/Yin_C_A1486_v1.md#decision-reviewed-seven-diagonals) works on the original group with phases arbitrarily close to one.
+Every element of the regular closure is a quotient of linear combinations of seven vertex diagonal entries of the same zero spectral projection.
+Each of those positive entries can be arbitrarily close in relative norm to the same small scalar.
+For A0003 it suffices to test a single diagonal with these restrictions.
+The denominator in the quotient can have unbounded inverse, so control of the seven individual norms cannot by itself justify division.
+Can the single diagonal be recovered by rational operations using its equations on the finite graph before taking the zero spectral projection?
+
 Can the rank comparison be reversed for all subgroups of the universal covering group of the real projective group?
 Can one reduce the singular tests to relators beyond the Ore case by controlling the radical of the formal localization?
 [C1400](../claims/Yin_C_A1400_v1.md#a-scalar-quantile) gives the parallel scalar criterion, which also detects matrix discontinuity if a scalar defect exists on a finitely presented group.

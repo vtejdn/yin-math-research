@@ -752,3 +752,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Siq18 unaudited discovery overview](Siq18/readme.md#unaudited-discovery-overview) | Multiplication defects and lifting obstructions for modules. |
 | [LT14 unaudited discovery overview](LT14/readme.md#unaudited-discovery-overview) | Entropy, \(L^2\)-torsion and Szegő approximation with zero included. |
 | [LS11b unaudited discovery overview](LS11b/readme.md#unaudited-discovery-overview) | Diagonal equivalence over two-sided Euclidean domains and Jacobson normal form. |
+| [AGS12 unaudited discovery overview](AGS12/readme.md#unaudited-discovery-overview) | Iterated mod-two homology covers, wall metrics and coarse embedding of a box space. |
+| [Gur08 unaudited discovery overview](Gur08/readme.md#unaudited-discovery-overview) | Capacity of stable homogeneous polynomials and the Schrijver bound for perfect matchings. |
+| [AGV16 unaudited discovery overview](AGV16/readme.md#unaudited-discovery-overview) | Short cycles, Benjamini–Schramm convergence and the Kesten–McKay law. |
+| [Kar91 unaudited discovery overview](Kar91/readme.md#unaudited-discovery-overview) | Randomized algorithms and the Godsil–Gutman second moment for permanents. |

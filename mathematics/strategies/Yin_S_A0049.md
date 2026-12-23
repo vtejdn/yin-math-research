@@ -197,6 +197,13 @@ The tested mass stays bounded and the extra sites beyond a single interval have 
 A bound on the loss divided by the number of sites would therefore still miss the required estimate.
 Can a uniform lower bound be obtained from the two fixed endpoint maps after removing the unitary transport?
 
+[C1483](../claims/Yin_C_A1483_v1.md#decision-reviewed-cubic-covers) replaces a sparse square matrix by the unweighted biadjacency of a connected cubic cover at linear cost for any fixed prescribed girth.
+[C1484](../claims/Yin_C_A1484_v1.md#decision-reviewed-logarithmic-girth) retains the full scaled logarithmic profile of C1222 with girth proportional to the logarithm of the number of vertex types.
+[C1485](../claims/Yin_C_A1485_v1.md#decision-reviewed-cubic-limits) realizes every limit up to the tree value, including negative infinity, on the same sequence of bases with one finitely presented torsion-free deck group.
+The nonidentity labels can be confined to a fixed set of at most \(N^{1-\delta}\) positions for some \(\delta>0\), where \(N\) counts vertices on one side.
+The exact short return probabilities and the vanishing proportion of labeled edges therefore give no lower bound for the normalized logarithm.
+Determine what remains when the number of such edges stays bounded, using the coefficient height estimate of C1271 after eliminating the scalar part.
+
 1. **The loss in fixed size.**
    [C1108](../claims/Yin_C_A1108_v1.md#decision-reviewed-divergence) obtains the power saving by using different prime sets at different pivots, with a common triangular computation of the integral divisions.
    [C1222](../claims/Yin_C_A1222_v1.md#decision-reviewed-prescribed-depths) gives a negative answer to the bounded-row and bounded-column question even on \(V_*\) with a fixed pair of labels, bounded invertibility and monomial commuting determinant.
