@@ -135,6 +135,12 @@ By [C1458](../claims/Yin_C_A1458_v1.md#decision-reviewed-series-independence), o
 For any number of subgroups, can simultaneous projections be extended when two incomparable proper intersections inside one member have no common normal subgroup with amenable quotient?
 The remaining question over arbitrary right orders includes shared supports with no such covering.
 
+[C1463](../claims/Yin_C_A1463_v1.md#decision-reviewed-bounded-replacements) controls infinite cancellation above any fixed label by grouping series tails at their lower cuts.
+It needs common denominators only for the stabilizers of nonempty proper cuts.
+With cofinal order-preserving left translations, [C1464](../claims/Yin_C_A1464_v1.md#decision-reviewed-division-at-cuts) obtains division on series through arbitrary nested inversions and a finite logarithmic bound for every matrix of full row or column rank there.
+For a deficient matrix the remaining obstruction is the analytic value of the block that vanishes on series.
+Can the replacement argument survive division by powers of a prime, and can it transfer analytic vanishing when the support extends below every label?
+
 For a Hughes-free division ring on a locally indicable group, [C1432](../claims/Yin_C_A1432_v1.md#decision-reviewed-double-cosets) resolves exact linear relations between two subgroup division rings by balancing over the intersection on each double coset.
 The [descent with arbitrary coefficients in C1433](../claims/Yin_C_A1433_v1.md#decision-reviewed-diagonal-flatness) also detects each vector separately under the diagonal action.
 [C1435](../claims/Yin_C_A1435_v1.md#decision-reviewed-pure-double-cosets) gives simultaneous independence on all double cosets with arbitrary module coefficients.
