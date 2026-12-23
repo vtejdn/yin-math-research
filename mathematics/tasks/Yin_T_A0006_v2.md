@@ -512,6 +512,28 @@ A common multiple used to bound denominators must be positive.
 See [R1302](../audits/reviews/Yin_R_A1302_v1.md#finding) and [the cyclic free product in R1301](../audits/reviews/Yin_R_A1301_v1.md#the-common-multiple-in-conclusion-3).
 These results leave the individual question on general torsion-free groups open.
 
+## Uniform bounds on products of trees
+
+[C1351](../claims/Yin_C_A1351_v1.md#decision-reviewed-bounded-displacements) gives a uniform lower bound while the groups, trees, labels and coefficients vary.
+Let \(G\) act on a product of \(l\) simplicial trees by isomorphisms and permutations of the factors, with a locally indicable subgroup of index at most \(d\) in each vertex tuple stabilizer.
+Give each row and column of \(B\in M_k(\mathbb ZG)\) points \(y_a\) and \(x_b\) in the product so that every support label \(g\) at \((a,b)\) satisfies \(\operatorname{dist}(y_a,g x_b)\le D\) in the sum metric.
+For at most \(u\) occupied pairs of positions and labels,
+\[
+                 \mathcal P_G(B)\ge -C_{l,d,k,u,D}\log(2+\|B\|_{\ell^1}).
+\]
+In a graph of groups with this index bound at the vertices, it suffices to bound the number of edge traversals in each based loop.
+There is no bound required on the vertex letters or restriction on the injective edge homomorphisms.
+The constant is existential and may depend on \(D\).
+See [R1306](../audits/reviews/Yin_R_A1306_v1.md#finding).
+
+For complex coefficients the cost includes the absolute logarithms of the nonzero values of finitely many integer polynomials in the real and imaginary parts.
+[C1348](../claims/Yin_C_A1348_v1.md#decision-reviewed-uniform-rank-loci) turns such estimates into finitely many algebraic tests for rank drops.
+[C1349](../claims/Yin_C_A1349_v1.md#decision-reviewed-moving-regular-ring) then transports regular rings and their subgroup rings with moving coefficients.
+[C1350](../claims/Yin_C_A1350_v1.md#decision-reviewed-point-subgroups) forces the maximizing subspaces at each incidence to agree over the edge even when each coordinate has its own point.
+This allows induction on the number of factors since one representative for a vertex in the first tree can move points arbitrarily far in another tree.
+See [R1303](../audits/reviews/Yin_R_A1303_v1.md#finding), [R1304](../audits/reviews/Yin_R_A1304_v1.md#finding) and [R1305](../audits/reviews/Yin_R_A1305_v1.md#finding).
+Both questions for arbitrary torsion-free groups remain open.
+
 ## Current decision
 
 [Selected decision](#decision-reopened-lower-bounds)

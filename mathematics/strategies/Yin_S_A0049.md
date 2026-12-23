@@ -117,8 +117,10 @@ The variational tests below remain available when the determinant inequality fai
    [C1344](../claims/Yin_C_A1344_v1.md#decision-reviewed-ordered-volumes) gives a different test using logarithmic volumes modulo bounded errors and a finite list of possible dimensions.
    [C1345 v2](../claims/Yin_C_A1345_v2.md#decision-reviewed-logarithmic-incidences) requires agreement of the optimizing subspaces only at each incidence.
    With complex coefficients [C1346](../claims/Yin_C_A1346_v1.md#decision-reviewed-logarithmic-extensions) establishes this agreement using copies and a fold through a quotient, and [C1347 v2](../claims/Yin_C_A1347_v2.md#decision-reviewed-tree-products) applies it to arbitrary graphs of virtually locally indicable groups.
-   Test uniform bounds by comparing rational subspaces over moving groups to those over their algebraic ultraproduct.
-   The comparison must preserve the edge ring when the coefficients move and account for the logarithms of all addition maps on the trials.
+   [C1348](../claims/Yin_C_A1348_v1.md#decision-reviewed-uniform-rank-loci) and [C1349](../claims/Yin_C_A1349_v1.md#decision-reviewed-moving-regular-ring) identify the ranks and subgroup rings in the algebraic ultraproduct even with moving coefficients under the polynomial estimates.
+   [C1350](../claims/Yin_C_A1350_v1.md#decision-reviewed-point-subgroups) permits different points at successive crossings and controls the logarithms for the addition maps.
+   This gives [a uniform logarithmic bound](../claims/Yin_C_A1351_v1.md#decision-reviewed-bounded-displacements) on products of trees at bounded displacements and bounded indices of locally indicable subgroups in tuple stabilizers.
+   Already for one tree and a fixed integral template, can the displacement bound be dropped, or can longer paths force unbounded losses?
 3. **Gaussian-covariance test families on a single injective Gram matrix ([C461](../claims/Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities)).**
    Test explicit sequences of bounded positive covariances $C_m\in M_k(\mathcal N(G))_+^\times$ normalized by $\operatorname{Tr}_G(AC_m)=k$ on candidate $\mathcal S_{\mathrm{fa}}(G)$ injective Gram matrices, incorporating the `C907` short-time calibrations from paused predecessor [Yin_S_A0035](Yin_S_A0035.md#route) and the integral-frame infimum ([C1203](../claims/Yin_C_A1203_v1.md#decision-reviewed-integral-frames)) in [Yin_S_A0025](Yin_S_A0025.md#route).
 

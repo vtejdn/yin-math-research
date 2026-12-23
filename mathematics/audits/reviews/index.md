@@ -1280,6 +1280,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1300](Yin_R_A1300_v1.md#finding) | Determinant class and logarithmic agreement relative to the kernel of an extension in C1346 | [v1](Yin_R_A1300_v1.md) |
 | [Yin_R_A1301](Yin_R_A1301_v1.md#finding) | Hierarchy, graph and tree applications with the common multiple qualification in C1347 v1 | [v1](Yin_R_A1301_v1.md) |
 | [Yin_R_A1302](Yin_R_A1302_v1.md#finding) | Determinant class on graphs and products of trees under global or local positive denominator bounds in C1347 v2 | [v1](Yin_R_A1302_v1.md) |
+| [Yin_R_A1303](Yin_R_A1303_v1.md#finding) | Finite algebraic rank tests and transfer at moving coefficients in C1348 | [v1](Yin_R_A1303_v1.md) |
+| [Yin_R_A1304](Yin_R_A1304_v1.md#finding) | Transport of the regular closure by finite equations with moving coefficients in C1349 | [v1](Yin_R_A1304_v1.md) |
+| [Yin_R_A1305](Yin_R_A1305_v1.md#finding) | Agreement of subgroup metrics and the entries between different points in C1350 | [v1](Yin_R_A1305_v1.md) |
+| [Yin_R_A1306](Yin_R_A1306_v1.md#finding) | Uniform logarithmic bounds at bounded displacements on products of trees in C1351 | [v1](Yin_R_A1306_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

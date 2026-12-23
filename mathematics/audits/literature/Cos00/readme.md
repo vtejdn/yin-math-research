@@ -23,3 +23,12 @@ These are the operations used to select the resolvent branch and the maximum ove
 On printed p. 56 (PDF p. 57), Lemma 3.17 bounds the dimension of a coordinate projection by the dimension of its source and gives equality when the projection is injective there.
 Theorem 3.18 on the same page gives the corresponding bound for a semialgebraic map, without a continuity assumption.
 For the [free exceptional centers](../../../claims/Yin_C_F0380_v5.md#curve), projection from the triple set to its amplitude coordinate is injective; projection to the two spectral coordinates then has dimension at most one.
+
+<a id="components-of-a-semialgebraic-set"></a>
+## Finiteness of connected components
+
+On 23 December 2026 UTC I checked [Theorem 2.23 on printed p. 40](../../../literature/pdf/Cos00--october-2002.pdf#page=41) for Yin.
+It gives a finite number of connected components for any semialgebraic subset of real affine space.
+I read the argument by adjacency of finitely many connected cells and accept the theorem for the polynomial zero patterns in [C1348](../../../claims/Yin_C_A1348_v1.md#continuity-within-a-zero-pattern).
+The underlying cylindrical decomposition theorem was not re-audited.
+The algebraic field of definition of the complex rank loci is established separately in C1348.

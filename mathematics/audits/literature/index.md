@@ -350,7 +350,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Saf10 source notes](Saf10/readme.md) | Logarithmic capacity and polar sets |
 | [Cha08 source notes](Cha08/readme.md) | Compact-support lower-envelope theorem in the 2008 single-author manuscript |
 | [KPV17 source notes](KPV17/readme.md) | Free ellipticity and the finite test for full column rank on Hermitian tuples |
-| [Cos00 source notes](Cos00/readme.md#ordered-real-field) | Tarski–Seidenberg for first-order formulas over the reals in Coste’s October 2002 text |
+| [Cos00 source notes](Cos00/readme.md#ordered-real-field) | Tarski–Seidenberg, [dimension under projection](Cos00/readme.md#dimension-under-projection) and [finiteness of connected components](Cos00/readme.md#components-of-a-semialgebraic-set) in Coste’s October 2002 text |
 | [Nic76/Yin_U001](Nic76/Yin_U001.md#nic76-u001) | Semiregularity modulo the Jacobson radical |
 | [Ued08/Yin_U001](Ued08/Yin_U001.md#ued08-u001) | The amplified HNN model in Proposition 2.1 |
 | [You13/Yin_U001](You13/Yin_U001.md#you13-u001) | Six elementary generators in the presentation of the integral special linear group |
