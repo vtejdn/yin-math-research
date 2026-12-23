@@ -185,6 +185,10 @@ With cofinal order-preserving left translations, [C1464](../claims/Yin_C_A1464_v
 [C1465](../claims/Yin_C_A1465_v1.md#decision-reviewed-valuation-at-cuts) lifts this construction from a residue field at the cost of allowing a larger residue division ring.
 [C1466](../claims/Yin_C_A1466_v1.md#decision-reviewed-subgroup-ranks) shows that the lower rank is maximal on a class containing the amenable and locally indicable groups and closed under extensions.
 There every rational zero transfers and the actual division and star-regular closures coincide, also for the full lift of the perfect triangle group.
+[C1467](../claims/Yin_C_A1467_v1.md#decision-reviewed-normal-coset-uniqueness) uses only independence for normal subgroups inside subgroups to prove uniqueness of a generated division ring and vanishing of every positive self-Tor group on that class.
+[C1468](../claims/Yin_C_A1468_v1.md#decision-reviewed-two-degree-lift) uses the first two degrees to lift such a residue division ring through any discrete valuation ring, without ordering the group.
+[C1469](../claims/Yin_C_A1469_v1.md#decision-reviewed-twisted-cut-comparison) passes rank integrality and closure equality through an ordered quotient in this class when the kernel has integral ranks and the stated cut and recurrence conditions hold.
+Can the actual rank be identified from strong Hughes freeness on the whole class without an order, including for the minimal corners of C1436?
 Can the rank comparison be reversed for all subgroups of the universal covering group of the real projective group?
 Can one reduce the singular tests to relators beyond the Ore case by controlling the radical of the formal localization?
 [C1400](../claims/Yin_C_A1400_v1.md#a-scalar-quantile) gives the parallel scalar criterion, which also detects matrix discontinuity if a scalar defect exists on a finitely presented group.

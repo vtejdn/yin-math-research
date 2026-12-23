@@ -1400,6 +1400,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1420](Yin_R_A1420_v1.md#finding) | Division on ordered series and the comparison of regular ranks | [v1](Yin_R_A1420_v1.md) |
 | [Yin_R_A1421](Yin_R_A1421_v1.md#finding) | Valuation lifts at proper cuts and the length bound | [v1](Yin_R_A1421_v1.md) |
 | [Yin_R_A1422](Yin_R_A1422_v1.md#finding) | Subgroup ranks, actual closures and lifted circle actions | [v1](Yin_R_A1422_v1.md) |
+| [Yin_R_A1423](Yin_R_A1423_v1.md#finding) | Uniqueness, maximality and stable flatness under strong Hughes freeness | [v1](Yin_R_A1423_v1.md) |
+| [Yin_R_A1424](Yin_R_A1424_v1.md#finding) | Lifting division rings from vanishing in two homological degrees | [v1](Yin_R_A1424_v1.md) |
+| [Yin_R_A1425](Yin_R_A1425_v1.md#finding) | Division on ordered quotients with twisted coefficients | [v1](Yin_R_A1425_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

@@ -143,7 +143,12 @@ For a deficient matrix the remaining obstruction is the analytic value of the bl
 [C1466](../claims/Yin_C_A1466_v1.md#decision-reviewed-subgroup-ranks) identifies the analytic rank on the indicated class of subgroups by maximality of the series rank.
 Full lifts of circle groups with amenable right-orderable point stabilizers supply the orders.
 This includes the real projective group acting on the projective line, with the equality of ranks so far obtained on the stated subclass of subgroups.
-Can the same comparison work over a division ring on a normal subgroup?
+[C1467](../claims/Yin_C_A1467_v1.md#decision-reviewed-normal-coset-uniqueness) proves uniqueness and stable flatness of a strongly Hughes-free division ring on that class.
+[C1468](../claims/Yin_C_A1468_v1.md#decision-reviewed-two-degree-lift) recovers the exact residue division ring using the first two homological degrees, even without an order.
+[C1469](../claims/Yin_C_A1469_v1.md#decision-reviewed-twisted-cut-comparison) gives the analytic comparison and explicit logarithmic bounds over a division ring on a normal subgroup.
+Only the quotient is ordered, and recurrence of every finite set of comparisons at both ends suffices in place of cofinal order-preserving translations.
+On the class of C1466 this gives individual determinant class for the group if the kernel has integral ranks and determinant class.
+Can one obtain a uniform estimate on extensions with the same marked quotient and a common rank denominator on the kernel?
 
 For a Hughes-free division ring on a locally indicable group, [C1432](../claims/Yin_C_A1432_v1.md#decision-reviewed-double-cosets) resolves exact linear relations between two subgroup division rings by balancing over the intersection on each double coset.
 The [descent with arbitrary coefficients in C1433](../claims/Yin_C_A1433_v1.md#decision-reviewed-diagonal-flatness) also detects each vector separately under the diagonal action.

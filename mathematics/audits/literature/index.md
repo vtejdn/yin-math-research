@@ -749,3 +749,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Ber19 unaudited discovery overview](Ber19/readme.md#unaudited-discovery-overview) | Actions on ordered series, Dubrovin's theorem and Bergman's two-column questions. |
 | [Gra20 unaudited discovery overview](Gra20/readme.md#unaudited-discovery-overview) | Conradian orders and free division rings of fractions of crossed products. |
 | [Gra20/Yin_U001](Gra20/Yin_U001.md#gra20-u001) | Dubrovin's action on series, Hughes-freeness and passage to the opposite group. |
+| [Siq18 unaudited discovery overview](Siq18/readme.md#unaudited-discovery-overview) | Multiplication defects and lifting obstructions for modules. |
