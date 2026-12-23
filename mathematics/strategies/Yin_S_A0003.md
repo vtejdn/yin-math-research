@@ -182,7 +182,10 @@ On this class rank and rational identity tests use just finitely many group rela
 
 [C1463](../claims/Yin_C_A1463_v1.md#decision-reviewed-bounded-replacements) preserves any finite list of linear identities on bounded ordered series by rational expressions when the stabilizers of nonempty proper cuts have right Ore group algebras.
 With cofinal order-preserving left translations, [C1464](../claims/Yin_C_A1464_v1.md#decision-reviewed-division-at-cuts) constructs a division ring on all series and gives a lower bound for regular rank by rank over this division ring.
-To get integer rank and regularity for every matrix, test whether every zero rational relation on series is zero under the same arithmetic in affiliated operators.
+[C1465](../claims/Yin_C_A1465_v1.md#decision-reviewed-valuation-at-cuts) lifts this construction from a residue field at the cost of allowing a larger residue division ring.
+[C1466](../claims/Yin_C_A1466_v1.md#decision-reviewed-subgroup-ranks) shows that the lower rank is maximal on a class containing the amenable and locally indicable groups and closed under extensions.
+There every rational zero transfers and the actual division and star-regular closures coincide, also for the full lift of the perfect triangle group.
+Can the rank comparison be reversed for all subgroups of the universal covering group of the real projective group?
 Can one reduce the singular tests to relators beyond the Ore case by controlling the radical of the formal localization?
 [C1400](../claims/Yin_C_A1400_v1.md#a-scalar-quantile) gives the parallel scalar criterion, which also detects matrix discontinuity if a scalar defect exists on a finitely presented group.
 The missing direction is to detect a matrix failure when every nonzero scalar on every finitely presented torsion-free group is injective.

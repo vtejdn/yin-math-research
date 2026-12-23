@@ -139,7 +139,11 @@ The remaining question over arbitrary right orders includes shared supports with
 It needs common denominators only for the stabilizers of nonempty proper cuts.
 With cofinal order-preserving left translations, [C1464](../claims/Yin_C_A1464_v1.md#decision-reviewed-division-at-cuts) obtains division on series through arbitrary nested inversions and a finite logarithmic bound for every matrix of full row or column rank there.
 For a deficient matrix the remaining obstruction is the analytic value of the block that vanishes on series.
-Can the replacement argument survive division by powers of a prime, and can it transfer analytic vanishing when the support extends below every label?
+[C1465](../claims/Yin_C_A1465_v1.md#decision-reviewed-valuation-at-cuts) gives all prime powers for the two-row sign test under the same translation condition and amenability at all nonempty proper cuts.
+[C1466](../claims/Yin_C_A1466_v1.md#decision-reviewed-subgroup-ranks) identifies the analytic rank on the indicated class of subgroups by maximality of the series rank.
+Full lifts of circle groups with amenable right-orderable point stabilizers supply the orders.
+This includes the real projective group acting on the projective line, with the equality of ranks so far obtained on the stated subclass of subgroups.
+Can the same comparison work over a division ring on a normal subgroup?
 
 For a Hughes-free division ring on a locally indicable group, [C1432](../claims/Yin_C_A1432_v1.md#decision-reviewed-double-cosets) resolves exact linear relations between two subgroup division rings by balancing over the intersection on each double coset.
 The [descent with arbitrary coefficients in C1433](../claims/Yin_C_A1433_v1.md#decision-reviewed-diagonal-flatness) also detects each vector separately under the diagonal action.
