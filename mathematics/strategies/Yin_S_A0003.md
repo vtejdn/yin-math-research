@@ -197,6 +197,12 @@ It has the same two compression bounds as the ordinary rank.
 [C1475](../claims/Yin_C_A1475_v1.md#decision-reviewed-approximate-kernel-ranks) uses the two ranks to give finite tests for distance to a rank grid on every locally indicable extension.
 A prescribed accuracy in the extension requires only sufficiently accurate agreement with the grid on the used kernel matrices.
 Can exact agreement on a finite list force exact agreement for one chosen matrix in the extension without knowing the denominator on the whole kernel?
+
+[C1480](../claims/Yin_C_A1480_v1.md#decision-reviewed-cyclic-sections) identifies the interval convergence assertion for all finite presentations that would imply A0004 via C1396.
+[C1482](../claims/Yin_C_A1482_v1.md#decision-reviewed-path-tests) tests the ranks in A0004 and the uniform logarithmic assertion for torsion-free groups on the same sequence of sections of gapped matrices.
+The first test uses the exact zero modes.
+The second test counts only the positive singular values below a constant times the reciprocal path length.
+Can one separate these two parts uniformly using the two equations at the ends of the path?
 Can the rank comparison be reversed for all subgroups of the universal covering group of the real projective group?
 Can one reduce the singular tests to relators beyond the Ore case by controlling the radical of the formal localization?
 [C1400](../claims/Yin_C_A1400_v1.md#a-scalar-quantile) gives the parallel scalar criterion, which also detects matrix discontinuity if a scalar defect exists on a finitely presented group.

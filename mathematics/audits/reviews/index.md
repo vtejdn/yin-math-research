@@ -1413,6 +1413,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1433](Yin_R_A1433_v1.md#finding) | A Szegő formula at the mass of the positive spectrum | [v1](Yin_R_A1433_v1.md) |
 | [Yin_R_A1434](Yin_R_A1434_v1.md#finding) | Sharp logarithmic bounds on a whole row section | [v1](Yin_R_A1434_v1.md) |
 | [Yin_R_A1435](Yin_R_A1435_v1.md#finding) | Every lower limit for one gapped integral matrix on a torsion-free group | [v1](Yin_R_A1435_v1.md) |
+| [Yin_R_A1436](Yin_R_A1436_v1.md#finding) | A boundary criterion for convergence of the uncut logarithm | [v1](Yin_R_A1436_v1.md) |
+| [Yin_R_A1437](Yin_R_A1437_v1.md#finding) | Uncut sections over a cyclic quotient and the cost of arbitrary finite sets | [v1](Yin_R_A1437_v1.md) |
+| [Yin_R_A1438](Yin_R_A1438_v1.md#finding) | A Chebyshev test for all finite sets on the line | [v1](Yin_R_A1438_v1.md) |
+| [Yin_R_A1439](Yin_R_A1439_v1.md#finding) | A fixed sequence of sections testing torsion-free logarithms and ranks | [v1](Yin_R_A1439_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

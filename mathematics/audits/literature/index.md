@@ -751,3 +751,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Gra20/Yin_U001](Gra20/Yin_U001.md#gra20-u001) | Dubrovin's action on series, Hughes-freeness and passage to the opposite group. |
 | [Siq18 unaudited discovery overview](Siq18/readme.md#unaudited-discovery-overview) | Multiplication defects and lifting obstructions for modules. |
 | [LT14 unaudited discovery overview](LT14/readme.md#unaudited-discovery-overview) | Entropy, \(L^2\)-torsion and Szegő approximation with zero included. |
+| [LS11b unaudited discovery overview](LS11b/readme.md#unaudited-discovery-overview) | Diagonal equivalence over two-sided Euclidean domains and Jacobson normal form. |

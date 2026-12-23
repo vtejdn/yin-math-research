@@ -185,7 +185,17 @@ A single gapped integral column on a finitely presented torsion-free group has e
 The whole loss beyond that global value occurs on the smallest excess mass of C1477.
 Thus no control of the uncut logarithm follows even from a gap and a fixed template.
 Can a comparable loss be forced on the predicted mass, for instance by an invariant choice of rows and columns?
-Which hypotheses on the kernel guarantee that the excess mass has negligible negative logarithm?
+[C1479](../claims/Yin_C_A1479_v1.md#decision-reviewed-boundary-test) gives an exact boundary test for complementary idempotents of finite propagation.
+[C1480](../claims/Yin_C_A1480_v1.md#decision-reviewed-cyclic-sections) gives convergence for every group-ring matrix along intervals in a cyclic quotient when the kernel has a finite rank denominator and determinant class.
+Allowing all Følner sequences then asks for a linear lower bound on sections of every fixed matrix over all finite subsets of the line.
+[C1481](../claims/Yin_C_A1481_v1.md#decision-reviewed-chebyshev-sections) expresses this obstruction in one family by the sum of logarithmic integrals at the eigenvalues of a finite path.
+Even ordinary compressions can fail with real coefficients, with arithmetic determining convergence for the scalar family.
+
+[C1482](../claims/Yin_C_A1482_v1.md#decision-reviewed-path-tests) puts the uniform problem over all torsion-free markings on one specific sequence of sets on the line for matrices over the group of C413 times a cyclic group.
+The unnormalized loss below a constant times reciprocal path length is equivalent up to a bounded additive error to the loss on the original conjugacy orbit.
+The tested mass stays bounded and the extra sites beyond a single interval have vanishing density.
+A bound on the loss divided by the number of sites would therefore still miss the required estimate.
+Can a uniform lower bound be obtained from the two fixed endpoint maps after removing the unitary transport?
 
 1. **The loss in fixed size.**
    [C1108](../claims/Yin_C_A1108_v1.md#decision-reviewed-divergence) obtains the power saving by using different prime sets at different pivots, with a common triangular computation of the integral divisions.
