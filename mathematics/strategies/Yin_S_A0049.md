@@ -82,6 +82,9 @@ The variational tests below remain available when the determinant inequality fai
    Its valuation detects a nonzero element of negative value.
    Test whether every such loss in an abstract embedding admitting the scalar exclusion can be detected by a valuation or a smaller rank while keeping a faithful group action on reduction.
    In particular distinguish the effect of the two conjugacy classes on a residue trace from their effect on the original ranks.
+   With extra free letters, [C1341](../claims/Yin_C_A1341_v1.md#decision-reviewed-bounded-rank) rules out any smaller normalized matrix rank already on the bounded part of the actual regular closure.
+   In particular no nontrivial valuation of a division closure can stay nonnegative on that entire part.
+   The nonregular example continues to have divergent logarithmic integral under these restrictions.
 2. **Dimension costs in free products.**
    A universal linear bound without any assumption at the vertices is impossible, since each factor embeds with its regular spectral measures preserved.
    [C1274](../claims/Yin_C_A1274_v1.md#decision-reviewed-free-cuts) separates the exact logarithmic costs of projected rows on the factors from a continuous remainder under stabilization of ranks on a finite flag.
@@ -113,6 +116,11 @@ The variational tests below remain available when the determinant inequality fai
    Determine whether, when every edge subgroup is malnormal in each adjacent vertex, separating the subspaces of equality in the rank formula for a general stack leaves the required strict excess on small and intermediate projections.
 3. **Gaussian-covariance test families on a single injective Gram matrix ([C461](../claims/Yin_C_A0461_v1.md#decision-reviewed-uniform-nullities)).**
    Test explicit sequences of bounded positive covariances $C_m\in M_k(\mathcal N(G))_+^\times$ normalized by $\operatorname{Tr}_G(AC_m)=k$ on candidate $\mathcal S_{\mathrm{fa}}(G)$ injective Gram matrices, incorporating the `C907` short-time calibrations from paused predecessor [Yin_S_A0035](Yin_S_A0035.md#route) and the integral-frame infimum ([C1203](../claims/Yin_C_A1203_v1.md#decision-reviewed-integral-frames)) in [Yin_S_A0025](Yin_S_A0025.md#route).
+
+   [C1342](../claims/Yin_C_A1342_v1.md#decision-reviewed-free-geometric-sums) recovers the escaping logarithmic integral from the limiting mass at zero after summing freely independent copies of the inverse with geometric weights and inverting again.
+   [C1343](../claims/Yin_C_A1343_v1.md#decision-reviewed-integer-columns) gives a finite column test for the resulting trace using a single power of two as the spacing parameter.
+   Seek an arithmetic lower bound on the energy at one such spacing or construct integral columns whose endpoint is large relative to the output at every spacing.
+   A fixed trial compares only one finite inverse sum.
 
 ## Evidence Pointers
 

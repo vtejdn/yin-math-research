@@ -459,6 +459,34 @@ The trace is nonregular.
 The separation under the full two-conjugacy-class hypotheses and both original torsion-free questions remain open.
 See [R1290](../audits/reviews/Yin_R_A1290_v1.md#finding), [R1291](../audits/reviews/Yin_R_A1291_v1.md#finding), [R1292](../audits/reviews/Yin_R_A1292_v1.md#finding) and [R1293](../audits/reviews/Yin_R_A1293_v1.md#finding).
 
+## Bounded inverses and geometric sums
+
+When every finite set has available arbitrarily many free Haar unitaries free from it, [C1341](../claims/Yin_C_A1341_v1.md#decision-reviewed-bounded-rank) shows that the regular rank is the least normalized Sylvester matrix rank giving full rank to the matrices with bounded inverses.
+On the bounded part of the actual regular closure the rank is unique.
+Every ring from there to the full regular closure is simple and still has this uniqueness.
+A nonregular example retains all three properties with an infinite negative logarithmic integral for one injective integral matrix.
+Thus a smaller rank on the bounded part need not detect that loss.
+See [R1294](../audits/reviews/Yin_R_A1294_v1.md#finding).
+
+For a family of bounded positive injective \(A\) with common norm bound and tracial states, put
+\[
+  \Delta=\lim_{s\to\infty}\sup_A\tau(\log^- A-s)_+ .
+\]
+For \(a>0\) the inverses of sums of \(N\) free copies of \(A^{-1}\) with weights \(1,e^{-a},\ldots,e^{-a(N-1)}\) are bounded.
+By [C1342](../claims/Yin_C_A1342_v1.md#decision-reviewed-free-geometric-sums) the largest atom at zero in a limiting law with \(N\to\infty\) and varying input is exactly \(\min(1,\Delta/a)\).
+For a single \(A\), the inverses tend to zero in norm if the negative logarithmic integral is infinite and have an injective strong limit otherwise.
+Equivalently the equation \(Y-e^{-a}UYU^*=A^{-1}\) has an affiliated solution exactly in the finite case when \(U\) is a free Haar letter.
+See [R1295](../audits/reviews/Yin_R_A1295_v1.md#finding).
+
+[C1343](../claims/Yin_C_A1343_v1.md#decision-reviewed-integer-columns) realizes the free mixing with a dyadic matrix on two extra letters.
+For an integral test \(B\) pad the input size to a power of four by an identity block and call the result \(C\).
+At each time take \(L_j=hP_j-U P_{j+1}\) with \(P_0=2^m I,\ P_N=0\).
+Over all integral \(P_j,Q_j\) on the enlarged group, use the sum of the squared coefficient norms of \(CL_j\) and \(L_j-C^* Q_j\).
+A uniform lower bound for \(\mathcal P(B)\) at fixed size and bounded coefficient sum holds exactly when some power of two \(h\ge2\) forces this sum to be at least \(h^2 4^m/2\) over the family at every length and every \(m\ge0\).
+If the bound fails then the infimum of the ratio to \(h^2 4^m\) is zero for every \(h\).
+This gives a finite trial for a failure at each fixed \(h\), leaving the quantifier over \(h\) and both torsion-free questions unresolved.
+See [R1296](../audits/reviews/Yin_R_A1296_v1.md#finding).
+
 ## Current decision
 
 [Selected decision](#decision-reopened-lower-bounds)

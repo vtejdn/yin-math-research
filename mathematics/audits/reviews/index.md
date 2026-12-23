@@ -1271,6 +1271,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1291](Yin_R_A1291_v1.md#finding) | Attainment of a scalar defect after reduction and a lifted rank formula in C1338 | [v1](Yin_R_A1291_v1.md) |
 | [Yin_R_A1292](Yin_R_A1292_v1.md#finding) | Formal valuation and comparison of the two product conditions for a Weyl pair in C1339 | [v1](Yin_R_A1292_v1.md) |
 | [Yin_R_A1293](Yin_R_A1293_v1.md#finding) | Separation of the two product conditions in the same represented free group algebra in C1340 | [v1](Yin_R_A1293_v1.md) |
+| [Yin_R_A1294](Yin_R_A1294_v1.md#finding) | Least and unique ranks from bounded inverse tests with free letters in C1341 | [v1](Yin_R_A1294_v1.md) |
+| [Yin_R_A1295](Yin_R_A1295_v1.md#finding) | Escaping logarithmic integrals and the largest atom for geometric sums of free inverses in C1342 | [v1](Yin_R_A1295_v1.md) |
+| [Yin_R_A1296](Yin_R_A1296_v1.md#finding) | Repeated pairs of integral columns for the two determinant questions in C1343 | [v1](Yin_R_A1296_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
