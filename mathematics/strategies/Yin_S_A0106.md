@@ -13,8 +13,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Primary analytic branch under [S104](Yin_S_A0104.md#route): recover the associative noncommutative product and all rectangular matrix norms on \(\operatorname{Aff}(\operatorname{Spec}(\mathcal{A}))\) intrinsically from \((V_{\mathrm{r}},V_{\mathrm{c}})\) with a converse characterization of \(C^*\)-spectra, then classify complete isometric reconstruction on stabilized matrix-normed operator algebras and rectangular norm recovery on operator spaces. |
+| disposition | superseded |
+| priority | Superseded on 23 December 2026 under superseded parent [S104](Yin_S_A0104.md#route) by [S110](Yin_S_A0110.md#route) and [S111](Yin_S_A0111.md#route) under [S109](Yin_S_A0109.md#route) ([A0009 v4](../tasks/Yin_T_A0009_v4.md#contract)): after [C1281 v2](../claims/Yin_C_A1281_v2.md#decision-reviewed-bloch-ball-noncommutative-gelfand) settled the \(\mathcal{A}\)-index-free Bloch-ball \(C^*\) noncommutative Gelfand equivalence, standalone operator-algebra section-duality extensions are retired while non-selfadjoint shift/Fredholm asymmetry proceeds in [S110](Yin_S_A0110.md#route) and \(p=2\) versus \(p\neq 2\) symmetry-breaking mechanisms proceed via diagonal intertwining in [S111](Yin_S_A0111.md#route). |
 | parent | [Yin_S_A0104](Yin_S_A0104.md#route) |
 
 ## Feedback and lineage
@@ -44,8 +44,7 @@ author: Yin
 
 ## Next Discriminating Step and Decision Conditions
 
-1. With the \(\mathcal{A}\)-index-free Bloch-ball noncommutative Gelfand duality and intrinsic converse categorical equivalence for unital \(C^*\)-algebras established in [C1281 v2](../claims/Yin_C_A1281_v2.md#decision-reviewed-bloch-ball-noncommutative-gelfand), test whether `(G1)+(G2)` implies `(G3a)` on low-dimensional non-simplex compact convex sets (such as ellipsoids \(B^d\) for \(d\ge 4\) or Jordan state spaces of spin factors) or admits a counterexample whose polarized envelope product \(\star\) is non-associative.
-2. Test \((\mathcal{A},1,\preceq_{\mathrm{r}}^{\mathrm{nm}},\preceq_{\mathrm{c}}^{\mathrm{nm}})\) on the upper-triangular matrix algebra \(\mathcal{T}_2(\mathbb{C})\), the disc algebra \(A(\mathbb{D})\), and a non-operator Banach algebra (such as \(\ell^1(\mathbb{Z}_3)\) or a Pisier/blecher-fail finite-dimensional matrix-normed algebra) to determine whether supremal valuation bounds recover all rectangular matrix norms if and only if \(\mathcal{A}\) is completely isometric to a unital operator algebra.
+Superseded on 23 December 2026 in the redirection from [A0009 v3](../tasks/Yin_T_A0009_v3.md#contract) to [A0009 v4](../tasks/Yin_T_A0009_v4.md#contract): the \(\mathcal{A}\)-index-free Bloch-ball \(C^*\)-duality stands fixed and independently reviewed in [C1281 v2](../claims/Yin_C_A1281_v2.md#decision-reviewed-bloch-ball-noncommutative-gelfand) ([R1235 v2](../audits/reviews/Yin_R_A1235_v2.md#finding)), standalone BRS/operator-space section-duality is dropped, non-stably-finite contraction/Fredholm index enrichments are carried in [S110](Yin_S_A0110.md#route), and Hilbertian \(U(N)\)-to-\(\operatorname{Sym}(N)\) symmetry breaking is carried in [S111](Yin_S_A0111.md#route).
 
 ## Evidence Pointers
 

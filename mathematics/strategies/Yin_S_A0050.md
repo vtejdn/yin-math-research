@@ -19,7 +19,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | Paused as an umbrella root route (with all remaining children completed, superseded, or paused after promoting active A0001 and A0004 touchstone routes Yin_S_A0099 and Yin_S_A0072 to independent roots and pausing Yin_S_A0069 in reserve). A0009 v1 (C844) and A0009 v2 (Yin_S_A0100) coordination are complete, A0009 v3 space-to-ring spectral duality proceeds in independent root Yin_S_A0104, and active group-ring attacks on Touchstones T1–T4 proceed directly in roots Yin_S_A0099, Yin_S_A0072, Yin_S_A0049, Yin_S_A0042, and Yin_S_A0002. Reopen only if cross-scale matrix-functional synthesis requires a shared umbrella outside those roots. |
+| priority | Paused as an umbrella root route (with all remaining children completed, superseded, or paused after promoting active A0001 and A0004 touchstone routes Yin_S_A0099 and Yin_S_A0072 to independent roots and pausing Yin_S_A0069 in reserve). A0009 v1 (C844) and A0009 v2 (Yin_S_A0100) coordination are complete, A0009 v4 compatible enriched structures and coupled tool spaces proceed in independent root Yin_S_A0109 (superseding A0009 v3 root Yin_S_A0104), and active group-ring attacks on Touchstones T1–T4 proceed directly in roots Yin_S_A0099, Yin_S_A0072, Yin_S_A0049, Yin_S_A0042, and Yin_S_A0002. Reopen only if cross-scale matrix-functional synthesis requires a shared umbrella outside those roots. |
 
 ## Feedback and lineage
 
@@ -47,7 +47,10 @@ Use all finite rectangular matrices to avoid choosing generators.
 
 The [flexible milestones and coordinate-free core](../tasks/Yin_T_A0009_v1.md#coordinate-free-common-core) organize active and staged subroutes around three open structural milestones `(N1)`–`(N3)` and four graded touchstones `T1`–`T4`:
 - **Promoted independent active touchstone roots:** [S99](Yin_S_A0099.md#route) is promoted to an independent root route owning `(N1)`, Touchstones `T1`/`T4`, and Amplification Architecture I of [L167](../ledger/Yin_L_A0167_v1.md#cross-disciplinary-survey-and-evaluation-of-1d-to-higher-d-localization-and-amplification-mechanisms); [S72](Yin_S_A0072.md#route) (absorbing superseded [S64](Yin_S_A0064.md#route)) is promoted to an independent root route owning Touchstone `T4` and Amplification Architecture II of `L167`.
-- **Paused/staged, superseded, and completed child routes:** All remaining child routes under `S50` are now `completed`, `superseded`, or `paused`: [S51](Yin_S_A0051.md#route), [S54](Yin_S_A0054.md#route), [S55](Yin_S_A0055.md#route), [S61](Yin_S_A0061.md#route), and [S77](Yin_S_A0077.md#route)–[S98](Yin_S_A0098.md#route) are completed and [S64](Yin_S_A0064.md#route) is superseded by [S72](Yin_S_A0072.md#route). [S69](Yin_S_A0069.md#route) (with child [S71](Yin_S_A0071.md#route) completed) and [S52](Yin_S_A0052.md#route) are paused in reserve for `(N2)`/`T2` pending an independently specified edge problem. [S53](Yin_S_A0053.md#route) remains staged in reserve for `(N3)`/`T3` alongside active roots [S42](Yin_S_A0042.md#route) and [S49](Yin_S_A0049.md#route), while classical smooth-localization and planar-area sidelines [S70](Yin_S_A0070.md#route) and [S73](Yin_S_A0073.md#route) (with [S75](Yin_S_A0075.md#route)) remain paused after completing `L128` and `L132`–`L138`.
+All remaining child routes under `S50` are now `completed`, `superseded`, or `paused`.
+  [S51](Yin_S_A0051.md#route), [S54](Yin_S_A0054.md#route), [S55](Yin_S_A0055.md#route), [S61](Yin_S_A0061.md#route), and [S77](Yin_S_A0077.md#route)–[S98](Yin_S_A0098.md#route) are completed and [S64](Yin_S_A0064.md#route) is superseded by [S72](Yin_S_A0072.md#route).
+  [S69](Yin_S_A0069.md#route) (with child [S71](Yin_S_A0071.md#route) completed) and [S52](Yin_S_A0052.md#route) are paused in reserve for `(N2)`/`T2` pending an independently specified edge problem.
+  [S53](Yin_S_A0053.md#route) remains staged in reserve for `(N3)`/`T3` alongside active roots [S42](Yin_S_A0042.md#route) and [S49](Yin_S_A0049.md#route), while classical smooth-localization and planar-area sidelines [S70](Yin_S_A0070.md#route) and [S73](Yin_S_A0073.md#route) (with [S75](Yin_S_A0075.md#route)) remain paused after completing `L128` and `L132`–`L138`.
 
 ## Central Obstruction and Key Open Points
 
@@ -104,7 +107,8 @@ The two chosen approximations may agree asymptotically on all relative inverse r
 [S98](Yin_S_A0098.md#route) and [L162](../ledger/Yin_L_A0162_v1.md) recover the differential span from ordinary finite-rank cycles and the algebraic closure of the rank field from finite lists of vectors.
 [L163](../ledger/Yin_L_A0163_v1.md#proposition-exact-finite-scale-identities) supplies a tracial calculation for [S100](Yin_S_A0100.md#route).
 The other tests proceed directly in promoted roots [S99](Yin_S_A0099.md#route) (rank quantization and damped commutator arrays) and [S72](Yin_S_A0072.md#route) (absorbing [S64](Yin_S_A0064.md#route) for common-orbit Kneser growth and operator scaling), in [S2](Yin_S_A0002.md#route) (with [S69](Yin_S_A0069.md#route) paused in reserve for kernel transport), and in [S42](Yin_S_A0042.md#route) and [S49](Yin_S_A0049.md#route) (with [S53](Yin_S_A0053.md#route) in reserve for logarithmic bounds).
-Keep this coordinating umbrella paused (with all remaining children completed, superseded, or paused) and reopen it only if a cross-scale matrix-functional synthesis requires unified management outside [S104](Yin_S_A0104.md#route), `S99`, and `S72`; keep these supplemental proofs and their reviews separate from the contract chain.
+Keep this coordinating umbrella paused (with all remaining children completed, superseded, or paused) and reopen it only if a cross-scale matrix-functional synthesis requires unified management outside [S109](Yin_S_A0109.md#route) (superseding [S104](Yin_S_A0104.md#route)), `S99`, and `S72`.
+Keep these supplemental proofs and their reviews separate from the contract chain.
 
 ## Evidence Pointers
 
