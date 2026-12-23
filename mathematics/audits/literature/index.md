@@ -730,3 +730,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [GZ98 unaudited discovery overview](GZ98/readme.md#unaudited-discovery-overview) | Exponential deformation by commuting primitive actions, arXiv v1, Theorem 2.1. |
 | [Dah03 unaudited discovery overview](Dah03/readme.md#unaudited-discovery-overview) | Hyperbolicity of acylindrical graphs of groups, quasiconvex edge groups and a boundary construction. |
 | [Tro12 unaudited discovery overview](Tro12/readme.md#unaudited-discovery-overview) | Matrix Laplace transforms and Chernoff bounds for sums of independent positive semidefinite random matrices. |
+| [Sta80 unaudited discovery overview](Sta80/readme.md#unaudited-discovery-overview) | D-finite complex series, P-recursive sequences and algebraic power series. |

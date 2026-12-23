@@ -1306,6 +1306,14 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1326](Yin_R_A1326_v1.md#finding) | Successive products and total errors in C1370 | [v1](Yin_R_A1326_v1.md) |
 | [Yin_R_A1327](Yin_R_A1327_v1.md#finding) | The output error of a single group list in C1371 | [v1](Yin_R_A1327_v1.md) |
 | [Yin_R_A1328](Yin_R_A1328_v1.md#finding) | Joint commutator ranks, Gaussian widths and the two exclusions in C1372 | [v1](Yin_R_A1328_v1.md) |
+| [Yin_R_A1329](Yin_R_A1329_v1.md#finding) | Cyclic rationality for one-sided holonomic quotients and the rank of finite sections. | [v1](Yin_R_A1329_v1.md) |
+| [Yin_R_A1330](Yin_R_A1330_v1.md#finding) | Relative algebraic closure, continuation of measurable roots and scalar extension over abelian subgroups. | [v1](Yin_R_A1330_v1.md) |
+| [Yin_R_A1331](Yin_R_A1331_v1.md#finding) | Information bound and a matching adaptive list for integer polynomials on the circle. | [v1](Yin_R_A1331_v1.md) |
+| [Yin_R_A1332](Yin_R_A1332_v1.md#finding) | Ranks on a regular lamp orbit, the law criterion and finite dependence of observations. | [v1](Yin_R_A1332_v1.md) |
+| [Yin_R_A1333](Yin_R_A1333_v1.md#finding) | Dyadic divisibility, simultaneous coefficient equations and the half-rank sign condition. | [v1](Yin_R_A1333_v1.md) |
+| [Yin_R_A1334](Yin_R_A1334_v1.md#finding) | Fixed and phase-dependent cyclic coset supports for high precision. | [v1](Yin_R_A1334_v1.md) |
+| [Yin_R_A1335](Yin_R_A1335_v1.md#finding) | Finite partitions of lamp variables, block widths and an infinite component in both orientations. | [v1](Yin_R_A1335_v1.md) |
+| [Yin_R_A1336](Yin_R_A1336_v1.md#finding) | Integral simultaneous sign equations, interpolation on disjoint translates and the sharp odd norm bound. | [v1](Yin_R_A1336_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

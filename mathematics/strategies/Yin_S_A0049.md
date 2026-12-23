@@ -60,6 +60,9 @@ For unbounded idempotents [C1364](../claims/Yin_C_A1364_v1.md#what-the-readings-
 [C1370](../claims/Yin_C_A1370_v1.md#infinite-and-finite-trees) preserves that divergence for all prefix products at once, even charging the sum of the norms along competing paths.
 Depth still matters for exponential precision.
 [C1371](../claims/Yin_C_A1371_v1.md#output-estimate) rules out short trees for a whole list at that precision under the separation of label and word pairs and the indicated determinant control.
+For integral matrices over a group with an undistorted cyclic subgroup, [C1378](../claims/Yin_C_A1378_v1.md#a-choice-of-the-input-positions-at-each-phase) charges at least order \((pP^2)^{1/3}\) positions to a rooted residual of size \(e^{-P}\) on mass \(p\) when the root occurs in no finite kernel vector.
+The positions may depend on the phase, at an [information cost](../claims/Yin_C_A1375_v1.md#statement) that is sharp for general integer polynomials.
+Test whether compressing a small spectral projection to a fixed finite set of cosets gives an analogous cost for vectors with infinite support.
 Test cancellation after combining lists, or addressing with repeated labels that do not separate the reduced differences.
 
 [C1359 v2](../claims/Yin_C_A1359_v2.md#consequences) preserves the individual and uniform tests on quotients of one group with (FA).

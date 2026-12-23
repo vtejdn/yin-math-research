@@ -57,6 +57,10 @@ For a least-support zero divisor of size \(m\), [C1357](../claims/Yin_C_A1357_v1
 In [the half-rank sign case](../claims/Yin_C_A1357_v1.md#the-half-rank-sign-case) the original support gives \(m-2\).
 [C1361](../claims/Yin_C_A1361_v1.md#a-weight-and-the-exterior-rank) forces a smaller minimum to be at least \(\lceil(7m-4)/8\rceil\) with \(m\ge20\) if a compatible weight varies within one parity, in particular if the sign kernel maps onto \(\mathbb Z\).
 [C1365](../claims/Yin_C_A1365_v1.md#scope) allows small nonzero products vanishing on large balls with no such weight and with a smaller minimum in the finite model.
+[C1377](../claims/Yin_C_A1377_v1.md#divisibility-at-two) forces divisibility by two for the sum of the diagonal identity coefficients of every integral matrix satisfying the sign zero product, even over ramified fields.
+[C1380](../claims/Yin_C_A1380_v1.md#the-half-rank-application) gives one algebraic integer solution for all finite vectors in the corner, and every square-summable solution with zero identity coefficient has odd part of norm at least one half.
+Test whether the finite vector equations force an even solution with a uniform square norm bound over increasing finite sets.
+The integral solution alone has no size bound.
 Test the exact twisted orthogonality at all differences, including those outside the vanishing region.
 If a minimum of \(m-2\) is forced, it still takes a separate argument to rule out equality on the original support.
 

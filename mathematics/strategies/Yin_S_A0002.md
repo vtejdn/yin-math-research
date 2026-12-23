@@ -79,6 +79,9 @@ Test whether finite tracial models on representation-trivial HNN or amalgam vert
 In parallel, test whether non-free second-tree stabilizer cancellation holds in [C667 (29)](../claims/Yin_C_A0667_v1.md#orthogonal-complements) beyond freely acting subgroups ([D97](../drafts/Yin_D_A0097.md#an-alternative-for-a-freely-acting-subgroup)).
 [C1369](../claims/Yin_C_A1369_v1.md#eliminating-a-direction-from-a-partial-relation) proves the field property for arbitrary torsion-free abelian vertices, including simultaneous dependent directions.
 Small torsion translations reduce any partial relation to one on a single circle, where continuity in measure allows a test by restriction.
+Under failure of relative property (T) on every cyclic direction, [C1374](../claims/Yin_C_A1374_v1.md#statement) excludes all nonrational algebraic elements in the abelian intersection and permits scalar extension to measurable algebraic functions.
+[C1373](../claims/Yin_C_A1373_v1.md#statement) also excludes nonrational one-sided holonomic ratios on a circle.
+Test whether transport around loops still forces rationality for transcendental meromorphic germs.
 For a finite extension, test whether the [crossed product](../claims/Yin_C_A1369_v1.md#finite-extensions) retains the ranks obtained with just rational functions on the torus.
 For vertices with torsion, test whether the trace calculation in C1366 survives a nontrivial kernel of the free to proper map on the first K-homology of a vertex.
 The question for a universal group needs an input outside [the excluded class](../claims/Yin_C_A1359_v2.md#target-groups).

@@ -423,6 +423,8 @@ The [bounded Cayley convention and actual inverse-difference array](../claims/Yi
 The [polynomial kernel witness and expected Gram](../claims/Yin_C_A0007_v1.md#recovery-from-polynomial-kernel-columns) specify \(W,C,N_j\), actual conditional expectation, and the distinct full-support and bounded-below conditions used for boundary recovery.
 The [cyclic coefficient-module normalization](../claims/Yin_C_A0007_v2.md#polynomial-normalization-over-the-cyclic-edge) uses those conventions with explicit cosets \(Hu_s\), a polynomial right inverse and a nullity-preserving affiliated congruence; it changes the realization rather than identifying full support with a bounded inverse.
 The [identity-expectation finite kernel witness](../claims/Yin_C_A0007_v3.md#an-identity-expectation-kernel-matrix-and-finite-boundary-values) fixes the ordered product \(X_0=W_0\sum u_\alpha^{-1}S_\alpha\), distinguishing the actual finite Laurent boundary values from merely rational recovery.
+The [ring of measurable algebraic functions](../claims/Yin_C_A1374_v1.md#statement) on the dual of a torsion-free abelian group uses polynomial equations over the fraction field of its complex group algebra and includes every measurable indicator.
+The [rooted residuals on cyclic cosets](../claims/Yin_C_A1378_v1.md#a-choice-of-the-input-positions-at-each-phase) fix one input value and bound either the allowed set of positions or its cardinality separately at each phase.
 The [normal zero-potential encoding](../claims/Yin_C_A0011_v1.md#statement) specifies the finite matrix \(M\), bounded rational frame, normal hopping defect and exact all-matrix nullity correction, with unnormalized traces and closed affiliated saddle operations.
 The [rectangular coset normalization](../claims/Yin_C_A0007_v4.md#statement) defines the finite edge synthesis matrix \(D\), stacked-coset witness \(W_0\), enlarged size \(N\) and exact nullity correction \(N-n\), without restricting the edge group to a cyclic group.
 The [compatible-specialization criterion](../claims/Yin_C_A0012_v1.md#statement) distinguishes defined rational inverse gates at auxiliary identity from point evaluation of a measurable operator or of the canonical trace.
@@ -441,6 +443,7 @@ The [finite free resolution](../ledger/Yin_L_A0017_v1.md#finite-support-euler) s
 The [projection determinantal process and matching measure](../ledger/Yin_L_A0017_v1.md#matching-measure-boundary) have distinct constructions and are identified with adjacency atoms only at the stated tree scope.
 The [positive-definite word kernel](../ledger/Yin_L_A0017_v1.md#positive-definite-word-kernels) keeps IS05's subgroup-indicator compatibility distinct from positive scalar moments.
 The [cogrowth and D-finite conventions](../ledger/Yin_L_A0017_v1.md#regularity-obstructions) concern full-alphabet identity-word counts and linear differential equations with polynomial coefficients.
+The [P-recursive coefficient condition](../claims/Yin_C_A1373_v1.md#statement) uses an eventual recurrence, with the [index convention and source match](../audits/literature/Sta80/readme.md#yin) for complex formal power series.
 The remaining entries serve the S_A0006/S_A0007 literature comparison; their actual mathematical use and source scope remain at the linked homes.
 
 ### Word lengths and spherical operators for Gardam's group
@@ -1082,6 +1085,7 @@ Its [radial-potential consumer](../claims/Yin_C_F0170_v1.md#argument) uses the v
 Exact source home and conventions: [Den09's logarithmic and exponentiated measures](../audits/literature/Den09/Yin_U001.md#mahler-measure), with normalized Haar probability, natural logarithms and the stated zero and integrability cases.
 
 Recorded consumer navigation: [C_G0002's single-Haar formulation](../claims/Yin_C_G0002_v1.md#single-haar-formulation) uses the Den09 Fourier/Jensen interface at its recorded scope.
+The [choice of an integer Laurent polynomial at a Haar phase](../claims/Yin_C_A1375_v1.md#statement) uses mutual information with natural logarithms and a weight combining the exponent span and logarithmic Mahler measure.
 
 ### Finite trajectories and algebraic entropy
 

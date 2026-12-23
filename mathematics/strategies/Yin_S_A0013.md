@@ -92,6 +92,10 @@ Three coupled barriers separate the proved reductions from unconditional `A0001`
 [C1369](../claims/Yin_C_A1369_v1.md#graphs-with-abelian-directions) adds torsion-free abelian vertices and simultaneous dependent directions.
 For further finite extensions, the remaining issue for this proof by integrality is the possible growth of the rank denominator over the enlarged coefficient field.
 
+For the abelian intersection test, [C1374](../claims/Yin_C_A1374_v1.md#statement) rules out any nonrational algebraic element if relative property (T) fails on each nontrivial cyclic direction.
+The same hypothesis excludes [one-sided holonomic ratios](../claims/Yin_C_A1373_v1.md#statement) on the circle unless they are rational.
+It remains to control more general transcendental elements and directions with relative property (T).
+
 1. **Test `Y=X` inside $\mathcal S_{\mathrm{fa}}(G)$ and direct-power integral central detection ([C788](../claims/Yin_C_A0788_v1.md#decision-reviewed-maximal-ideals), [C789](../claims/Yin_C_A0789_v1.md#decision-reviewed-integral-detection), [C822](../claims/Yin_C_A0822_v1.md#decision-reviewed-central-descent), [C830](../claims/Yin_C_A0830_v1.md#decision-reviewed-ordered-approximation)).**
    Determine whether the regular trace excludes nonmaximal points of measure zero when the two rank closures agree.
    Under failure of deletion, test the necessary lower bound of one for the lower quadratic coefficient of \(\log_2 d_{\mathbb Q}(G^j)\) from C901.

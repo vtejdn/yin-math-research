@@ -32,3 +32,14 @@ It gives a finite number of connected components for any semialgebraic subset of
 I read the argument by adjacency of finitely many connected cells and accept the theorem for the polynomial zero patterns in [C1348](../../../claims/Yin_C_A1348_v1.md#continuity-within-a-zero-pattern).
 The underlying cylindrical decomposition theorem was not re-audited.
 The algebraic field of definition of the complex rank loci is established separately in C1348.
+
+## Resultant and discriminant for an arbitrary leading coefficient
+
+On 23 December 2026 UTC I checked the [Newton sums on printed p. 17](../../../literature/pdf/Cos00--october-2002.pdf#page=18) and the [Sylvester determinant and Proposition 1.20 on pp. 21–22](../../../literature/pdf/Cos00--october-2002.pdf#page=22) for Yin.
+For a real polynomial of degree \(d\ge2\) with leading coefficient \(a_0\ne0\), the proposition at \(j=d\) identifies the resultant with its derivative, in the author's row order, as \(a_0^{2d-1}\det H(P)\).
+The Newton sums give \(H(P)=VV^{\mathsf T}\), where the columns of \(V\) are the powers from zero through \(d-1\) of each complex root, with multiplicity.
+Thus division by \(a_0\) gives \(a_0^{2d-2}\prod_{i<j}(\alpha_i-\alpha_j)^2\).
+For integer coefficients the top-degree column of the Sylvester matrix is divisible by \(a_0\), proving integrality in this normalization.
+This identifies the classical identity proved directly in [C1375](../../../claims/Yin_C_A1375_v1.md#roots-of-one-irreducible-factor).
+The sign under reordering plays no role there and degree one is immediate.
+I checked the statement and its specialization without relying on the general proof for smaller principal minors.
