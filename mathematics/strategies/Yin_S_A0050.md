@@ -19,7 +19,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | Paused as an umbrella root route (with all remaining children completed, superseded, or paused after promoting active A0001 and A0004 touchstone routes Yin_S_A0099 and Yin_S_A0072 to independent roots and pausing Yin_S_A0069 in reserve). A0009 v1 (C844) and A0009 v2 (Yin_S_A0100) coordination are complete, A0009 v5 adaptable base frameworks and coupled Atiyah-targeted tool spaces proceed in independent root Yin_S_A0109 (superseding A0009 v3 root Yin_S_A0104), and active group-ring attacks on Touchstones T1–T4 proceed directly in roots Yin_S_A0099, Yin_S_A0072, Yin_S_A0049, Yin_S_A0042, and Yin_S_A0002. Reopen only if cross-scale matrix-functional synthesis requires a shared umbrella outside those roots. |
+| priority | Paused as an umbrella root route (with all remaining children completed, superseded, or paused after promoting active A0001 and A0004 touchstone routes Yin_S_A0099 and Yin_S_A0072 to independent roots and pausing Yin_S_A0069 in reserve). A0009 v1 (C844) and A0009 v2 (Yin_S_A0100) coordination are complete, A0009 v4 adaptable base frameworks and coupled Atiyah-targeted tool spaces proceed in independent root Yin_S_A0109 (superseding A0009 v3 root Yin_S_A0104), and active group-ring attacks on Touchstones T1–T4 proceed directly in roots Yin_S_A0099, Yin_S_A0072, Yin_S_A0049, Yin_S_A0042, and Yin_S_A0002. Reopen only if cross-scale matrix-functional synthesis requires a shared umbrella outside those roots. |
 
 ## Feedback and lineage
 

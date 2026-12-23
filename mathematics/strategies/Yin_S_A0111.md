@@ -7,7 +7,7 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0009_v5](../tasks/Yin_T_A0009_v5.md#contract) | Advance `(WM2)` directly on core touchstones `Yin_T_A0001` and `Yin_T_A0004` (with secondary spillover to `Yin_T_A0002` and `Yin_T_A0007`): modify the base space axioms on tensor-doubled group-ring matrix spaces to couple group comultiplication \(\Delta(g)=g\otimes g\) and diagonal Kneser isometries \(D_0\) with non-convex internal \(GL_n(\mathbb{C})\) operator-scaling capacities without requiring general bialgebra unification. |
+| [Yin_T_A0009_v4](../tasks/Yin_T_A0009_v4.md#contract) | Advance `(WM2)` directly on core touchstones `Yin_T_A0001` and `Yin_T_A0004` (with secondary spillover to `Yin_T_A0002` and `Yin_T_A0007`): modify the base space axioms on tensor-doubled group-ring matrix spaces to couple group comultiplication \(\Delta(g)=g\otimes g\) and diagonal Kneser isometries \(D_0\) with non-convex internal \(GL_n(\mathbb{C})\) operator-scaling capacities without requiring general bialgebra unification. |
 
 ## Route
 
@@ -21,7 +21,7 @@ author: Yin
 
 | Relation | Source | Scope |
 | --- | --- | --- |
-| predecessor | [Yin_S_A0104](Yin_S_A0104.md#route) | Carries forward the 23 December 2026 comultiplication and diagonal-intertwining rigidification analysis ([L167](../ledger/Yin_L_A0167_v1.md)), refocused under [A0009 v5](../tasks/Yin_T_A0009_v5.md#contract) on on-demand base modifications serving `Yin_T_A0001` and `Yin_T_A0004` rather than abstract bialgebra duality. |
+| predecessor | [Yin_S_A0104](Yin_S_A0104.md#route) | Carries forward the 23 December 2026 comultiplication and diagonal-intertwining rigidification analysis ([L167](../ledger/Yin_L_A0167_v1.md)), refocused under [A0009 v4](../tasks/Yin_T_A0009_v4.md#contract) on on-demand base modifications serving `Yin_T_A0001` and `Yin_T_A0004` rather than abstract bialgebra duality. |
 | feedback | [Yin_S_A0072](Yin_S_A0072.md#route) | Supplies 1D torsion-free regular Kneser product-dimension growth via \(D_0(\delta_g)=\delta_g\otimes\delta_g\) ([C935](../claims/Yin_C_A0935_v1.md#a-torsion-free-group)) and the stripped-free-direction multi-column minimal-witness boundary system ([L131](../ledger/Yin_L_A0131_v1.md#orthogonality-in-the-same-equation), [L133](../ledger/Yin_L_A0133_v1.md#a-necessary-condition-and-its-limit), [C936](../claims/Yin_C_A0936_v1.md#statement)). |
 | feedback | [Yin_S_A0010](Yin_S_A0010.md#route) | Supplies two-support half-rank amenable zero-divisor models and comultiplication slice identities \(\Delta(D)\) ([C771](../claims/Yin_C_A0771_v1.md#statement), [C1092](../claims/Yin_C_A1092_v1.md#statement)) where \(n=1\) scalar domain structure already tests `A0001` on torsion-free amenable groups (`A0002`). |
 | feedback | [Yin_S_A0048](Yin_S_A0048.md#route) | Consumes presentation-level diagonal-intertwining stability \(\varepsilon(U)\) ([L167 Proposition 1](../ledger/Yin_L_A0167_v1.md#structural-blind-spots-of-bare-noncommutative-spaces-on-discrete-group-rings-and-quantitative-diagonal-intertwining-separation-of-soficity)) and projection-graph shears ([C751](../claims/Yin_C_A0751_v1.md#statement) with [S41](Yin_S_A0041.md#route)) as secondary spillover tools on hyperlinear central quotients (`A0007`). |
