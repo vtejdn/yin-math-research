@@ -92,7 +92,11 @@ Compare the costs for deleting inputs and outputs, taking the new atom at zero i
 
 For right-orderable groups [C1418](../claims/Yin_C_A1418_v1.md#statement) forces a cancellation among perfect matchings on every maximum square of a negative example.
 The union of the cancelling matchings has trivial label on all its cycles.
-Test whether one can perform integral elimination on such a union while retaining enough of the ordered comparison to control the next determinant.
+[C1419](../claims/Yin_C_A1419_v1.md#statement) resolves cancellation in sums of rational functions on abelian cosets by compatible projections to the fraction fields and finite truncation identities.
+[C1420](../claims/Yin_C_A1420_v1.md#statement) gives both determinant bounds of A0006 when deleting one row and one column leaves abelian blocks up to translations and permutations.
+The integer coefficient loss is at most logarithmic in the largest coefficient at fixed size and number of terms.
+Full-rank block minors with the indicated binomial factors give the nonnegative bound.
+Test noncommuting supports by cutting a formal solution to a single right division at a prescribed level, then check whether the resulting identities give actual operator identities.
 For [the sparse pencils](../claims/Yin_C_A1222_v1.md#statement), [C1416](../claims/Yin_C_A1416_v1.md#statement) excludes a bounded number of types on full coset restrictions and on the specified windows even with the stated errors.
 A construction allowing changes of basis beyond permutations and translations, or using only a part of an invariant space, remains possible.
 
