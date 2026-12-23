@@ -62,6 +62,10 @@ For an actual division closure, [C1430](../claims/Yin_C_A1430_v1.md#decision-rev
 For a locally indicable quotient each such Tor group is obtained from the corresponding Tor group of the kernel by faithfully flat scalar extension, with simultaneous conjugation on the bar complex, by [C1433](../claims/Yin_C_A1433_v1.md#decision-reviewed-diagonal-flatness) and [C1434](../claims/Yin_C_A1434_v1.md#decision-reviewed-normal-tor).
 In particular when the kernel has vanishing first self-Tor the radical equals its square, so the least positive value above is impossible.
 This does not decide whether the radical itself vanishes.
+For arbitrary subgroups of a locally indicable group, [C1435](../claims/Yin_C_A1435_v1.md#decision-reviewed-pure-double-cosets) preserves independence on all double cosets after tensoring with any module for the diagonal action.
+For a locally indicable quotient with finite rank denominator on the kernel, [C1436](../claims/Yin_C_A1436_v1.md#decision-reviewed-finite-denominator) preserves that denominator exactly and transfers equality of the division and regular closures.
+Its intermediate crossed product maps stably flatly to the regular closure.
+Test extension of derivations through this map in the argument with permuted copies of a group.
 For a Kazhdan limit and discrete ranks at the approximants every unitary lift satisfying the group relations preserves the leading coefficients.
 In this case a star section of the localization map onto the division closure precludes rank loss.
 

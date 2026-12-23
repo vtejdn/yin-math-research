@@ -1368,6 +1368,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1388](Yin_R_A1388_v1.md#finding) | Double cosets, multiplication and positive Tor for two subgroup division rings | [v1](Yin_R_A1388_v1.md) |
 | [Yin_R_A1389](Yin_R_A1389_v1.md#finding) | Faithful flatness along the diagonal with arbitrary coefficients | [v1](Yin_R_A1389_v1.md) |
 | [Yin_R_A1390](Yin_R_A1390_v1.md#finding) | Recovering Tor from the normal subgroup | [v1](Yin_R_A1390_v1.md) |
+| [Yin_R_A1391](Yin_R_A1391_v1.md#finding) | Purity under the diagonal action and simultaneous double coset independence | [v1](Yin_R_A1391_v1.md) |
+| [Yin_R_A1392](Yin_R_A1392_v1.md#finding) | Finite rank denominators and stable flatness over a locally indicable quotient | [v1](Yin_R_A1392_v1.md) |
+| [Yin_R_A1393](Yin_R_A1393_v1.md#finding) | Leading terms for nonunitary lifts and determinant class in group extensions | [v1](Yin_R_A1393_v1.md) |
+| [Yin_R_A1394](Yin_R_A1394_v1.md#finding) | Minimal corners and cyclic rank extensions for moving kernels | [v1](Yin_R_A1394_v1.md) |
+| [Yin_R_A1395](Yin_R_A1395_v1.md#finding) | Finite rank tables and leading terms in affiliated corners | [v1](Yin_R_A1395_v1.md) |
+| [Yin_R_A1396](Yin_R_A1396_v1.md#finding) | Finite kernel tests for logarithmic loss over locally indicable quotients | [v1](Yin_R_A1396_v1.md) |
+| [Yin_R_A1397](Yin_R_A1397_v1.md#finding) | A cyclic denominator after two projection cuts | [v1](Yin_R_A1397_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

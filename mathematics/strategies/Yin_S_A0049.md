@@ -109,8 +109,16 @@ Can one obtain a finite lower bound in the whole right-orderable case by handlin
 
 For a Hughes-free division ring on a locally indicable group, [C1432](../claims/Yin_C_A1432_v1.md#decision-reviewed-double-cosets) resolves exact linear relations between two subgroup division rings by balancing over the intersection on each double coset.
 The [descent with arbitrary coefficients in C1433](../claims/Yin_C_A1433_v1.md#decision-reviewed-diagonal-flatness) also detects each vector separately under the diagonal action.
+[C1435](../claims/Yin_C_A1435_v1.md#decision-reviewed-pure-double-cosets) gives simultaneous independence on all double cosets with arbitrary module coefficients.
 For the [marked losses of C1239](../claims/Yin_C_A1239_v1.md#the-conormal-module-and-the-individual-values), [C1434](../claims/Yin_C_A1434_v1.md#decision-reviewed-normal-tor) identifies the first self-Tor with scalar extension from any normal subgroup having locally indicable quotient.
 Can one obtain lower bounds for the singular values in these comparisons, including when a relation approaches zero without vanishing?
+
+For a locally indicable quotient, [C1436](../claims/Yin_C_A1436_v1.md#decision-reviewed-finite-denominator) preserves the finite rank denominator of the kernel.
+[C1437](../claims/Yin_C_A1437_v1.md#decision-reviewed-corner-logarithms) proves that determinant class on the kernel then suffices for determinant class on the group, with no division hypothesis on the kernel.
+At a common denominator across a family, [C1438](../claims/Yin_C_A1438_v1.md#decision-reviewed-moving-corners) compares ranks using two orders of compression, and [C1439](../claims/Yin_C_A1439_v1.md#decision-reviewed-corner-tables) gives finite tests for leading terms even at changing cyclic quotients.
+This gives [a computable list of kernel matrices in C1440](../claims/Yin_C_A1440_v1.md#decision-reviewed-uniform-kernel) controlling the entire negative logarithmic integral of any one word matrix, including with moving complex coefficients.
+The uniform question is therefore equivalent for these families and their kernels.
+Can one eliminate the common rank denominator on unused parts of the kernel?
 
 For [the sparse pencils](../claims/Yin_C_A1222_v1.md#statement), [C1416](../claims/Yin_C_A1416_v1.md#statement) excludes a bounded number of types on full coset restrictions and on the specified windows even with the stated errors.
 A construction allowing changes of basis beyond permutations and translations, or using only a part of an invariant space, remains possible.
@@ -146,6 +154,10 @@ A construction allowing changes of basis beyond permutations and translations, o
    With extra free letters, [C1341](../claims/Yin_C_A1341_v1.md#decision-reviewed-bounded-rank) rules out any smaller normalized matrix rank already on the bounded part of the actual regular closure.
    In particular no nontrivial valuation of a division closure can stay nonnegative on that entire part.
    The nonregular example continues to have divergent logarithmic integral under these restrictions.
+   [C1441](../claims/Yin_C_A1441_v1.md#decision-reviewed-cyclic-cut) detects the full logarithmic obstruction on the original group by a first Tor over a single cyclic shift on a wreath product.
+   At depth \(R\), a geometric sum of length \(\lceil R\rceil+4\) retains the loss even after separate large projection cuts on its two factors.
+   The cyclic algebra acts freely on the coefficient algebra, but unrestricted affiliated coefficients can still give nonzero Tor.
+   Can the rationality of the input move the cyclic denominator past the separated coefficients into the logarithmic ring?
 2. **Dimension costs in free products.**
    A universal linear bound without any assumption at the vertices is impossible, since each factor embeds with its regular spectral measures preserved.
    [C1274](../claims/Yin_C_A1274_v1.md#decision-reviewed-free-cuts) separates the exact logarithmic costs of projected rows on the factors from a continuous remainder under stabilization of ranks on a finite flag.
@@ -178,6 +190,7 @@ A construction allowing changes of basis beyond permutations and translations, o
    [C1344](../claims/Yin_C_A1344_v1.md#decision-reviewed-ordered-volumes) gives a different test using logarithmic volumes modulo bounded errors and a finite list of possible dimensions.
    [C1345 v2](../claims/Yin_C_A1345_v2.md#decision-reviewed-logarithmic-incidences) requires agreement of the optimizing subspaces only at each incidence.
    With complex coefficients [C1346](../claims/Yin_C_A1346_v1.md#decision-reviewed-logarithmic-extensions) establishes this agreement using copies and a fold through a quotient, and [C1347 v2](../claims/Yin_C_A1347_v2.md#decision-reviewed-tree-products) applies it to arbitrary graphs of virtually locally indicable groups.
+Test whether [the intermediate map of C1436](../claims/Yin_C_A1436_v1.md#statement) lets the copies argument work with an arbitrary finite rank denominator on the total group.
    [C1348](../claims/Yin_C_A1348_v1.md#decision-reviewed-uniform-rank-loci) and [C1349](../claims/Yin_C_A1349_v1.md#decision-reviewed-moving-regular-ring) identify the ranks and subgroup rings in the algebraic ultraproduct even with moving coefficients under the polynomial estimates.
    [C1350](../claims/Yin_C_A1350_v1.md#decision-reviewed-point-subgroups) permits different points at successive crossings and controls the logarithms for the addition maps.
    This gives [a uniform logarithmic bound](../claims/Yin_C_A1351_v1.md#decision-reviewed-bounded-displacements) on products of trees at bounded displacements and bounded indices of locally indicable subgroups in tuple stabilizers.

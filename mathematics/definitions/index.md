@@ -527,6 +527,11 @@ For a cyclic quotient use [total degree and the height at each vertex](../claims
 The [formal label set and tree of an expression](../claims/Yin_C_A1431_v1.md#trees-and-finite-sets-of-labels) determine the data for the [weight of a presentation](../claims/Yin_C_A1431_v1.md#a-least-cycle-and-its-vertices).
 In the [diagonal crossed product of C1433](../claims/Yin_C_A1433_v1.md#statement), the two coefficient factors are independent.
 The [total degree for this action](../claims/Yin_C_A1433_v1.md#vertex-labels-and-endpoint-degrees) sums only the two degrees in the first factor of the bar complex.
+For its right modules use [purity in C1435](../claims/Yin_C_A1435_v1.md#statement), tested on all left modules.
+
+The [rank denominator and matrix corners of C1436](../claims/Yin_C_A1436_v1.md#statement) use a specified unital conjugation-stable coefficient subring.
+In [the formal logarithmic test of C1437](../claims/Yin_C_A1437_v1.md#a-test-on-a-formal-series), the whole leading operator includes the power of the degree-one lift.
+The [tables in C1439](../claims/Yin_C_A1439_v1.md#table-conditions) use the [ordered degrees of C1438](../claims/Yin_C_A1438_v1.md#the-degrees-for-finite-tuples) and rank conditions on finite compressions.
 
 ### Center-valued dimensions and finite-subgroup trace lattices
 
