@@ -174,6 +174,8 @@ For ordered entries [C1454](../claims/Yin_C_A1454_v1.md#decision-reviewed-subgro
 [C1456](../claims/Yin_C_A1456_v1.md#decision-reviewed-hughes-tests) makes the existence assumption closed under marked limits for locally indicable groups and fields varying together.
 On this class rank and rational identity tests use just finitely many group relations and scalar polynomial tests.
 [C1457](../claims/Yin_C_A1457_v1.md#decision-reviewed-mixed-borders) obtains this finite rank determination for mixed borders on right-ordered groups under the stated overlap condition, with the Moore–Penrose inverse and projections in the actual division closure.
+[C1458](../claims/Yin_C_A1458_v1.md#decision-reviewed-series-independence) preserves subgroup independence when the coefficients are allowed to be arbitrary ordered series on the subgroup.
+[C1459](../claims/Yin_C_A1459_v1.md#decision-reviewed-compatible-projections) and [C1460](../claims/Yin_C_A1460_v1.md#decision-reviewed-reachable-bounds) then allow a pair of conjugate subgroups with arbitrary intersection in the two-row rank, projection and finite test conclusions.
 Can one reduce the singular tests to relators beyond the Ore case by controlling the radical of the formal localization?
 [C1400](../claims/Yin_C_A1400_v1.md#a-scalar-quantile) gives the parallel scalar criterion, which also detects matrix discontinuity if a scalar defect exists on a finitely presented group.
 The missing direction is to detect a matrix failure when every nonzero scalar on every finitely presented torsion-free group is injective.

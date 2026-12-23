@@ -125,7 +125,10 @@ Different subgroups suffice when their contributions after multiplying back the 
 With the order hypothesis on all their conjugates, finitely many decompositions also exclude every gap in the image of the leading map.
 [C1457](../claims/Yin_C_A1457_v1.md#decision-reviewed-mixed-borders) gives a computable lower bound logarithmic in the coefficient norm for bordered matrices combining arbitrary scalar denominators and blocks from such subgroups.
 The support differences of each pair of denominators must generate groups whose intersection lies in the prescribed family, with distinct members intersecting trivially.
-One can ask whether a rational series supported on a union of cosets admits a sum of rational expressions on those cosets even when their subgroups have large intersections.
+By [C1458](../claims/Yin_C_A1458_v1.md#decision-reviewed-series-independence), on a Conradian group a rational series supported on finitely many right cosets of one subgroup is rational on each coset.
+[C1459](../claims/Yin_C_A1459_v1.md#decision-reviewed-compatible-projections) uses independence over arbitrary series of a subgroup to construct compatible projections, in particular on any two subgroups with Conradian restrictions.
+[C1460](../claims/Yin_C_A1460_v1.md#decision-reviewed-reachable-bounds) now gives uniform logarithmic control for a covering of common reachable positions, with two subgroups permitted to have arbitrary intersection.
+For any number of subgroups, can simultaneous projections be extended when two incomparable proper intersections inside one member have no common normal subgroup with amenable quotient?
 The remaining question over arbitrary right orders includes shared supports with no such covering.
 
 For a Hughes-free division ring on a locally indicable group, [C1432](../claims/Yin_C_A1432_v1.md#decision-reviewed-double-cosets) resolves exact linear relations between two subgroup division rings by balancing over the intersection on each double coset.
