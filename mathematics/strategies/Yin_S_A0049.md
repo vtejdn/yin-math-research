@@ -221,7 +221,11 @@ For dihedral quotients [C1497](../claims/Yin_C_A1497_v1.md#decision-reviewed-dih
 The abelian and dihedral hypotheses together amount to an infinite planar isometry image by [C1498](../claims/Yin_C_A1498_v1.md#decision-reviewed-planar-images).
 [C1499](../claims/Yin_C_A1499_v1.md#decision-reviewed-homogeneous-blocks) lifts the selection to three homogeneous blocks with invertible affiliated coefficients over a normal subgroup.
 For integral scalar inputs meeting three cosets, [C1500](../claims/Yin_C_A1500_v1.md#decision-reviewed-three-cosets) transfers a lower bound from size four over that subgroup, assuming integral ranks at the same size, with at most triple the coefficient sum.
-Can one obtain equally small components for a finite cover with a real character when all infinite planar isometry images are excluded?
+[C1501](../claims/Yin_C_A1501_v1.md#decision-reviewed-small-covers) now needs only a nonzero real character on a subgroup of index at most four, and [J15](../computations/programs/Yin_J_A0015/readme.md) leaves four lines at index five.
+On each line [C1502](../claims/Yin_C_A1502_v1.md#decision-reviewed-three-paths) retains three paths and compares a new triple at exactly the same regularization.
+The total absolute value of the individual logarithms grows by a factor at most three against a trace factor of at least five.
+Hence [C1503](../claims/Yin_C_A1503_v1.md#decision-reviewed-three-term-descent) gives the nonnegative integral bound for three terms whenever every nontrivial two-generator subgroup has such a small cover or a nontrivial ordered coset set.
+For larger covers test how the comparison behaves when two branch columns share a row of degree two or an entire alternating cycle has identity return.
 For a direct order argument, the required invariant extension cannot be assumed even for a deterministic partial order on a free group, as illustrated in [Alp26](../audits/literature/Alp26/readme.md#unaudited-discovery-overview) building on [GLM24](../audits/literature/GLM24/readme.md#unaudited-discovery-overview).
 
 1. **The loss in fixed size.**

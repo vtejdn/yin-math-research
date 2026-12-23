@@ -222,7 +222,10 @@ The two-label case follows from the [binomial computation](../claims/Yin_C_A1491
 [C1497](../claims/Yin_C_A1497_v1.md#decision-reviewed-dihedral-covers) and [C1498](../claims/Yin_C_A1498_v1.md#decision-reviewed-planar-images) extend this exclusion to infinite planar isometry images.
 The highest-level argument in C1498 also rules out algebraic annihilators of a three-term element over any division ring in a crossed product under this hypothesis.
 With a normal subgroup and three occupied cosets in a quotient of this kind, [C1500](../claims/Yin_C_A1500_v1.md#decision-reviewed-three-cosets) forces a fractional kernel already on a scalar or a four by four matrix over the subgroup if the original scalar has a nonzero kernel.
-Can one exclude a fractional kernel for triples without any infinite planar isometry image?
+[C1501](../claims/Yin_C_A1501_v1.md#decision-reviewed-small-covers) covers every nonzero real character on a subgroup of index at most four, with just four possible lines at index five after normalization.
+On those lines [C1502](../claims/Yin_C_A1502_v1.md#decision-reviewed-three-paths) multiplies any positive kernel dimension by at least five on another triple with the same block size.
+Thus [C1503](../claims/Yin_C_A1503_v1.md#decision-reviewed-three-term-descent) excludes a kernel when each two-generator subgroup has such a small cover or a nontrivial ordered coset set.
+Can one obtain a fractional kernel test of bounded size over a subgroup of arbitrary finite index using a cover with a real character?
 
 Can the rank comparison be reversed for all subgroups of the universal covering group of the real projective group?
 Can one reduce the singular tests to relators beyond the Ore case by controlling the radical of the formal localization?

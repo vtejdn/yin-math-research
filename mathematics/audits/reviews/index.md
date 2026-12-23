@@ -1437,6 +1437,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1457](Yin_R_A1457_v1.md#finding) | Planar images and three homogeneous terms in a crossed product | [v1](Yin_R_A1457_v1.md) |
 | [Yin_R_A1458](Yin_R_A1458_v1.md#finding) | Three homogeneous blocks over a normal subgroup | [v1](Yin_R_A1458_v1.md) |
 | [Yin_R_A1459](Yin_R_A1459_v1.md#finding) | The four by four test for three cosets | [v1](Yin_R_A1459_v1.md) |
+| [Yin_R_A1460](Yin_R_A1460_v1.md#finding) | Character covers through degree five and the exact assignment tests of J15 | [v1](Yin_R_A1460_v1.md) |
+| [Yin_R_A1461](Yin_R_A1461_v1.md#finding) | Three-path elimination and fixed regularization on the four degree-five lines | [v1](Yin_R_A1461_v1.md) |
+| [Yin_R_A1462](Yin_R_A1462_v1.md#finding) | Three-term descent under local conditions on two-generator subgroups | [v1](Yin_R_A1462_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
