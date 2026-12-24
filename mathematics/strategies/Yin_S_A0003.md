@@ -331,6 +331,10 @@ With a normal subgroup and three occupied cosets in a quotient of this kind, [C1
 [C1501](../claims/Yin_C_A1501_v1.md#decision-reviewed-small-covers) covers every nonzero real character on a subgroup of index at most four, with just four possible lines at index five after normalization.
 On those lines [C1502](../claims/Yin_C_A1502_v1.md#decision-reviewed-three-paths) multiplies any positive kernel dimension by at least five on another triple with the same block size.
 Thus [C1503](../claims/Yin_C_A1503_v1.md#decision-reviewed-three-term-descent) excludes a kernel when each two-generator subgroup has such a small cover or a nontrivial ordered coset set.
+[C1731](../claims/Yin_C_A1731_v1.md#decision-reviewed-local-motions) also allows infinite three-dimensional motion images with finite linear part in this local test for scalar injectivity.
+The block test gives kernel dimension at most one sixth of the size.
+[C1732](../claims/Yin_C_A1732_v1.md#decision-reviewed-marked-orders) excludes even a block kernel when all three differences have infinite order in a single such image.
+[C1733](../claims/Yin_C_A1733_v1.md#decision-reviewed-perfect-lifts) realizes this situation in torsion-free hyperbolic groups without nonzero real characters on covers of degree at most five or infinite planar motion images.
 [C1605](../claims/Yin_C_A1605_v1.md#decision-reviewed-relator-flows) permits arbitrary square supports when the relator flows in a large cover have sufficiently small dimension, even for torsion-free degree groups with all subgroups of prescribed bounded index having finite abelianization.
 [C1606](../claims/Yin_C_A1606_v1.md#decision-reviewed-triangle-quotients) gives unique products and affiliated invertibility for every triple with infinite order differences mapping to the standard marking of a Euclidean or hyperbolic triangle group.
 [C1526](../claims/Yin_C_A1526_v1.md#decision-reviewed-fixed-weights) extends invertibility to a sum of successive ordered products of varying homogeneous pairs in the same two quotient degrees.

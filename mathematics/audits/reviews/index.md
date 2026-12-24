@@ -1665,6 +1665,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1685](Yin_R_A1685_v1.md#finding) | Branch count and exact cost of deterministic paths | [v1](Yin_R_A1685_v1.md) |
 | [Yin_R_A1686](Yin_R_A1686_v1.md#finding) | Growth dichotomy on one fixed pair | [v1](Yin_R_A1686_v1.md) |
 | [Yin_R_A1687](Yin_R_A1687_v1.md#finding) | The first growth interval and trinomial tests | [v1](Yin_R_A1687_v1.md) |
+| [Yin_R_A1688](Yin_R_A1688_v1.md#finding) | Finite three-dimensional motion models and the exceptional score lines | [v1](Yin_R_A1688_v1.md) |
+| [Yin_R_A1689](Yin_R_A1689_v1.md#finding) | Complementary covers and the corrected braid expansion on three lines | [v1](Yin_R_A1689_v1.md) |
+| [Yin_R_A1690](Yin_R_A1690_v1.md#finding) | Single and simultaneous square reductions on five motion lines | [v1](Yin_R_A1690_v1.md) |
+| [Yin_R_A1691](Yin_R_A1691_v1.md#finding) | Trinomials under local motion tests and simultaneous descent over embeddings | [v1](Yin_R_A1691_v1.md) |
+| [Yin_R_A1692](Yin_R_A1692_v1.md#finding) | Three motion orders, cocycle dimension and an explicit quotient | [v1](Yin_R_A1692_v1.md) |
+| [Yin_R_A1693](Yin_R_A1693_v1.md#finding) | Perfect kernels on torsion-free lifts with prescribed finite actions | [v1](Yin_R_A1693_v1.md) |
+| [Yin_R_A1694](Yin_R_A1694_v1.md#finding) | Normal subgroup tests for three-dimensional motion images | [v1](Yin_R_A1694_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

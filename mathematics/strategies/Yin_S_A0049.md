@@ -203,7 +203,9 @@ On strongly connected graphs [C1725](../claims/Yin_C_A1725_v1.md#decision-review
 With \(\beta^N\) bounded, [C1726](../claims/Yin_C_A1726_v1.md#decision-reviewed-growth-dichotomy) shows that even a linear bound for injective tests on each fixed pair would imply full template uniformity.
 Failure would give every prescribed rate of loss on an arithmetic progression of sizes, with a single pair for the whole progression.
 For any fixed upper bound strictly between two and three, [C1727](../claims/Yin_C_A1727_v1.md#decision-reviewed-trinomial-interval) identifies the first interval with the question for \(1-u-v\).
-Can the signed trinomial be controlled when the two returns have height zero and the subgroup they generate has no known ordered coset action?
+[C1732](../claims/Yin_C_A1732_v1.md#decision-reviewed-marked-orders) gives a nonnegative logarithm when \(u,v,v^{-1}u\) have at least two infinite orders in one three-dimensional motion image with finite linear part.
+Even when no order is assumed, [C1731](../claims/Yin_C_A1731_v1.md#decision-reviewed-local-motions) gives the bound when the motion criterion or the earlier local tests apply in every nontrivial subgroup on at most two generators.
+Can this be proved for every torsion-free marked pair with an infinite virtually abelian image, without conditions on other subgroups?
 
 [C1447](../claims/Yin_C_A1447_v1.md#decision-reviewed-window-increments) recovers the regularized determinant on any group by finite sets of rows, with an explicit error depending only on the norm bound, column count, radius and regularization.
 [C1461](../claims/Yin_C_A1461_v1.md#decision-reviewed-deletion-moments) gives a bounded error down to reciprocal radius for local choices of subsets matching a finite list of trace moments.
@@ -416,6 +418,11 @@ For integral scalar inputs meeting three cosets, [C1500](../claims/Yin_C_A1500_v
 On each line [C1502](../claims/Yin_C_A1502_v1.md#decision-reviewed-three-paths) retains three paths and compares a new triple at exactly the same regularization.
 The total absolute value of the individual logarithms grows by a factor at most three against a trace factor of at least five.
 Hence [C1503](../claims/Yin_C_A1503_v1.md#decision-reviewed-three-term-descent) gives the nonnegative integral bound for three terms whenever every nontrivial two-generator subgroup has such a small cover or a nontrivial ordered coset set.
+For an irreducible three-dimensional action [C1728](../claims/Yin_C_A1728_v1.md#decision-reviewed-solid-motions) and [J16](../computations/programs/Yin_J_A0016/readme.md) reduce finite linear images to eight lines.
+[C1729](../claims/Yin_C_A1729_v1.md#decision-reviewed-complementary-covers) resolves three for scalar coefficients by a braid identity and a second cover when a five-column cycle cancels.
+On the other five [C1730](../claims/Yin_C_A1730_v1.md#decision-reviewed-square-descent) replaces one or both normalized generators by their squares, possibly retaining two triples.
+[C1731](../claims/Yin_C_A1731_v1.md#decision-reviewed-local-motions) uses separate regularization parameters at the embeddings so the nonzero integer norm of the pivot product controls every branch.
+[C1734](../claims/Yin_C_A1734_v1.md#decision-reviewed-normal-criteria) applies this to low-rank virtually abelian images and certain finite extensions of locally indicable groups.
 For arbitrary square supports [C1605](../claims/Yin_C_A1605_v1.md#decision-reviewed-relator-flows) gives a sufficient bound on the relator flows in a single cover to retain a matching after few changes.
 It suffices to control the flows with few negative entries off the initial matching.
 [C1606](../claims/Yin_C_A1606_v1.md#decision-reviewed-triangle-quotients) gives a positive circulation after deletion of isolated edges and parallel pairs for every Euclidean or hyperbolic triangle quotient with its standard marking.
