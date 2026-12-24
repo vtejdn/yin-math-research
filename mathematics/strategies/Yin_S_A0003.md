@@ -290,6 +290,8 @@ For rank tests on freely extended equations, [C1613](../claims/Yin_C_A1613_v1.md
 Only finitely many short relations in the specified torsion-free abelian markings are needed, but the word pattern of the remaining factors is fixed.
 For torsion-free groups and nonzero coefficients of modulus at least one after collection, [C1762](../claims/Yin_C_A1762_v1.md#decision-reviewed-norm-threshold) gives integer ranks at regular norm at most \(3/\sqrt2\) by reducing each translated block to cyclic labels.
 At any strictly larger fixed cap on the full norm, [C1764](../claims/Yin_C_A1764_v1.md#decision-reviewed-full-norm-tests) still tests all of A0004 on square matrices with only positive group labels.
+At square size \(N\) and nonnegative coefficients, the [first interval in C1771](../claims/Yin_C_A1771_v1.md#decision-reviewed-first-exponents) identifies rank integrality at norm excess at most \(2^{-\alpha N}\) with injectivity of signed scalar trinomials when \(1/6<\alpha\le1/3\).
+[The possible rates in C1770](../claims/Yin_C_A1770_v1.md#decision-reviewed-discrete-rates) are determined by the least number of branches carrying a fractional rank in a signed graph.
 Can one bound these deficits away from the half-atom obstruction in C1608 using the original integral rows?
 [C1697](../claims/Yin_C_A1697_v1.md#decision-reviewed-surjective-coordinate) locates the possible fractional rank in a single coordinate of a surjective system with nullity one.
 By [C1700](../claims/Yin_C_A1700_v1.md#decision-reviewed-dyadic-rows) the same test for A0004 applies to integral systems with nearly orthogonal rows on the fixed group.

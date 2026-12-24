@@ -1703,6 +1703,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1723](Yin_R_A1723_v1.md#finding) | Odd subdivisions, kernel metrics and transformed singular counts | [v1](Yin_R_A1723_v1.md) |
 | [Yin_R_A1724](Yin_R_A1724_v1.md#finding) | Restricted rank and determinant tests with a small full norm and connected base | [v1](Yin_R_A1724_v1.md) |
 | [Yin_R_A1725](Yin_R_A1725_v1.md#finding) | Sharp operator norm threshold and quantitative examples at every sufficiently large size | [v1](Yin_R_A1725_v1.md) |
+| [Yin_R_A1726](Yin_R_A1726_v1.md#finding) | Disjoint long chains leaving finite components after single-edge cuts | [v1](Yin_R_A1726_v1.md) |
+| [Yin_R_A1727](Yin_R_A1727_v1.md#finding) | Concentration on degree-two columns and the exact projected logarithm | [v1](Yin_R_A1727_v1.md) |
+| [Yin_R_A1728](Yin_R_A1728_v1.md#finding) | Two branch vertices and sharp mean length bound for positive labels | [v1](Yin_R_A1728_v1.md) |
+| [Yin_R_A1729](Yin_R_A1729_v1.md#finding) | Bounded signed graphs for positive labels and quantitative reverse subdivision | [v1](Yin_R_A1729_v1.md) |
+| [Yin_R_A1730](Yin_R_A1730_v1.md#finding) | Six discrete rates of approach to the norm threshold and the uniform lower bound test | [v1](Yin_R_A1730_v1.md) |
+| [Yin_R_A1731](Yin_R_A1731_v1.md#finding) | The first interval of exponents and the signed scalar trinomial tests | [v1](Yin_R_A1731_v1.md) |
+| [Yin_R_A1732](Yin_R_A1732_v1.md#finding) | Leading norm correction on the branch vertices and two sharp mean-length bounds | [v1](Yin_R_A1732_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

@@ -235,7 +235,15 @@ In the regular operator norm, [C1761](../claims/Yin_C_A1761_v1.md#decision-revie
 Consequently [C1762](../claims/Yin_C_A1762_v1.md#decision-reviewed-norm-threshold) gives nonnegative logarithms over all groups and a finite list of integral singular laws at fixed size over torsion-free groups.
 [Odd subdivisions](../claims/Yin_C_A1763_v1.md#decision-reviewed-odd-subdivision) give [the unrestricted tests](../claims/Yin_C_A1764_v1.md#decision-reviewed-full-norm-tests) at every larger fixed bound even in the full norm.
 At square size \(N\) the [smallest excess for a negative logarithm](../claims/Yin_C_A1765_v1.md#decision-reviewed-critical-norm) lies between two exponentials in \(-N\).
-Can an excess at most \(e^{-cN}\) for arbitrary fixed \(c>0\) force the part of the graph responsible for negative logarithms to have bounded size after eliminating its long paths?
+The [successive cuts of C1766](../claims/Yin_C_A1766_v1.md#decision-reviewed-long-chains) and [projection formula of C1767](../claims/Yin_C_A1767_v1.md#decision-reviewed-concentration) reduce the possible loss at excess at most \(e^{-cN}\) over torsion-free groups to a bounded size and support with at most exponential coefficient sum for each fixed \(c>0\).
+For signed inputs, how much can the denominator of the projection grow at fixed branch separation?
+
+For nonnegative inputs [C1768](../claims/Yin_C_A1768_v1.md#decision-reviewed-two-branches) bounds separation of all surviving branches from below and [C1769](../claims/Yin_C_A1769_v1.md#decision-reviewed-short-shapes) leaves a bounded number of signed terms without a denominator.
+The [six rates in C1770](../claims/Yin_C_A1770_v1.md#decision-reviewed-discrete-rates) distinguish negative logarithms that persist at large size from a single negative logarithm at a matrix with kernel.
+In particular the uniform question on torsion-free groups is equivalent to a constant lower bound for each exponential cap at sufficiently large sizes.
+At excess \(2^{-\alpha N}\) with \(1/6<\alpha\le1/3\), [C1771](../claims/Yin_C_A1771_v1.md#decision-reviewed-first-exponents) reduces the question exactly to signed scalar trinomials.
+The [leading norm correction of C1772](../claims/Yin_C_A1772_v1.md#decision-reviewed-spectral-edge) gives a chain of length \(l\) the weight \(2^{-l/2}\).
+Can one obtain a lower bound for all signed trinomials without the local quotient assumptions in C1731?
 
 [C1447](../claims/Yin_C_A1447_v1.md#decision-reviewed-window-increments) recovers the regularized determinant on any group by finite sets of rows, with an explicit error depending only on the norm bound, column count, radius and regularization.
 [C1461](../claims/Yin_C_A1461_v1.md#decision-reviewed-deletion-moments) gives a bounded error down to reciprocal radius for local choices of subsets matching a finite list of trace moments.
