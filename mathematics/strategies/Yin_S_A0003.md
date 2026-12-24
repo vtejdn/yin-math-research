@@ -220,6 +220,10 @@ For arbitrary locally indicable limiting quotients [C1588](../claims/Yin_C_A1588
 This increment can be made arbitrarily small with a longer list of kernel tests.
 Can exact gaps on a fixed finite list already force it to vanish?
 In the rank closure [C1589](../claims/Yin_C_A1589_v1.md#decision-reviewed-projection-traces) gives equality of the sets of projection traces in each size with those in the kernel, even without any gaps.
+[C1590](../claims/Yin_C_A1590_v1.md#decision-reviewed-conditional-comparisons) gives the finite comparisons on an arbitrary central algebra in the kernel.
+Under bounded scalar nilpotence [C1591](../claims/Yin_C_A1591_v1.md#decision-reviewed-central-word-ball) computes the central rank and a conjugate projection over a subgroup of finite abelianization generated in a computably bounded ball.
+For arbitrary groups [C1593](../claims/Yin_C_A1593_v1.md#decision-reviewed-one-row-radius) uses a positive lower bound for the nonzero increments on a fixed list of one-row tests to choose the radius for exact grid transfer.
+Can the remaining small positive increments be detected on uniformly short tuples with finite abelianization?
 
 [C1480](../claims/Yin_C_A1480_v1.md#decision-reviewed-cyclic-sections) identifies the interval convergence assertion for all finite presentations that would imply A0004 via C1396.
 [C1482](../claims/Yin_C_A1482_v1.md#decision-reviewed-path-tests) tests the ranks in A0004 and the uniform logarithmic assertion for torsion-free groups on the same sequence of sections of gapped matrices.

@@ -1527,6 +1527,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1547](Yin_R_A1547_v1.md#finding) | Linear rank errors and simultaneous logarithmic bounds | [v1](Yin_R_A1547_v1.md) |
 | [Yin_R_A1548](Yin_R_A1548_v1.md#finding) | Fixed logarithmic tests for locally indicable extensions | [v1](Yin_R_A1548_v1.md) |
 | [Yin_R_A1549](Yin_R_A1549_v1.md#finding) | Projection traces and estimates on central summands in a locally indicable extension | [v1](Yin_R_A1549_v1.md) |
+| [Yin_R_A1550](Yin_R_A1550_v1.md#finding) | Conditional logarithmic estimates and transfer of the rank gap | [v1](Yin_R_A1550_v1.md) |
+| [Yin_R_A1551](Yin_R_A1551_v1.md#finding) | Central supports and projection representatives in a bounded word ball | [v1](Yin_R_A1551_v1.md) |
+| [Yin_R_A1552](Yin_R_A1552_v1.md#finding) | Clipped logarithms on subgroups generated in a bounded word ball | [v1](Yin_R_A1552_v1.md) |
+| [Yin_R_A1553](Yin_R_A1553_v1.md#finding) | Finite tests and a radius from one-row rank increments | [v1](Yin_R_A1553_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

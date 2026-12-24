@@ -202,7 +202,14 @@ At a common denominator across a family, [C1438](../claims/Yin_C_A1438_v1.md#dec
 This gives [a computable list of kernel matrices in C1440](../claims/Yin_C_A1440_v1.md#decision-reviewed-uniform-kernel) controlling the entire negative logarithmic integral of any one word matrix, including with moving complex coefficients.
 The uniform question is therefore equivalent for these families and their kernels.
 [C1589](../claims/Yin_C_A1589_v1.md#decision-reviewed-projection-traces) replaces the common denominator by a lower bound for relative ranks on central summands of the rank closure of the kernel.
-Can we do this over a diffuse central algebra without assuming that each central cut belongs to the rank closure?
+[C1590](../claims/Yin_C_A1590_v1.md#decision-reviewed-conditional-comparisons) extends the estimates to conditional ranks on any central algebra contained in the kernel algebra.
+The same tests and constants apply on a diffuse center.
+In particular a uniform bound on the scalar nilpotence index of the complex regular closure suffices.
+Under this bound [C1591](../claims/Yin_C_A1591_v1.md#decision-reviewed-central-word-ball) puts the required central supports in one subgroup of finite abelianization with computably bounded generating words.
+[C1592](../claims/Yin_C_A1592_v1.md#decision-reviewed-bounded-subgroups) then compares the clipped integrals with a finite list on such a subgroup, even controlling moments of order below one.
+Without this hypothesis [C1593](../claims/Yin_C_A1593_v1.md#decision-reviewed-one-row-radius) uses approximate grid tests there for a prescribed mass loss.
+Its fixed one-row increments can be measured first to choose the radius for full transfer from exact grid tests.
+Can the radius in that assertion be bounded without these measurements?
 
 For [the sparse pencils](../claims/Yin_C_A1222_v1.md#statement), [C1416](../claims/Yin_C_A1416_v1.md#statement) excludes a bounded number of types on full coset restrictions and on the specified windows even with the stated errors.
 [C1478](../claims/Yin_C_A1478_v1.md#decision-reviewed-prescribed-section-limits) realizes those losses by routing the sparse matrices in a fixed solvable torsion-free quotient and using a boundary of two adjacent levels.
