@@ -350,7 +350,10 @@ For a direct order argument, the required invariant extension cannot be assumed 
    For a polynomial over the kernel evaluated at \(\alpha g+\beta h\) with the same conjugation action on the kernel, [C1534](../claims/Yin_C_A1534_v1.md#decision-reviewed-common-action) therefore allows singular endpoints.
    Under its hypotheses the loss is at most the degree times the smaller matrix dimension times \(\log(|\alpha|+|\beta|)\), independent of the order of the common cyclic degree.
    The loss vanishes when the common degree has infinite order or a square submatrix attains the entire rank with full rank.
-   Test whether it vanishes without a full submatrix by using a cyclic extension of the coefficient group, and whether one can control two different conjugation actions.
+   [C1535](../claims/Yin_C_A1535_v1.md#decision-reviewed-fixed-relations) removes the loss when the action fixes every lifted relator value, in particular when the kernel is centerless.
+   It realizes the common action by a cyclic generator commuting with both lifts.
+   When the action moves a lifted relator value this realization is impossible.
+   Test whether estimates on the individual central parts can remove the loss in this case, and whether one can control two different conjugation actions.
    A general group matrix still lacks a decomposition into such independent variables.
 
 ## Evidence Pointers

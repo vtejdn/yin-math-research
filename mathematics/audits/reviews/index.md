@@ -1471,6 +1471,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1491](Yin_R_A1491_v1.md#finding) | Logarithmic loss at a triangular boundary under a diagonal change of basis | [v1](Yin_R_A1491_v1.md) |
 | [Yin_R_A1492](Yin_R_A1492_v1.md#finding) | Generic polynomial and rational ranks for commuting copies over the coefficient center | [v1](Yin_R_A1492_v1.md) |
 | [Yin_R_A1493](Yin_R_A1493_v1.md#finding) | Rank and logarithm under substitution of two equally acting lifts | [v1](Yin_R_A1493_v1.md) |
+| [Yin_R_A1494](Yin_R_A1494_v1.md#finding) | Nonnegative logarithms when the action fixes the relation values | [v1](Yin_R_A1494_v1.md) |
+| [Yin_R_A1495](Yin_R_A1495_v1.md#finding) | The regular ring detected by a common witness on two lifts | [v1](Yin_R_A1495_v1.md) |
+| [Yin_R_A1496](Yin_R_A1496_v1.md#finding) | The equalizer of one affiliated operator and the finite-rank equation | [v1](Yin_R_A1496_v1.md) |
+| [Yin_R_A1497](Yin_R_A1497_v1.md#finding) | Rationality tests with one finite-rank commutator | [v1](Yin_R_A1497_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

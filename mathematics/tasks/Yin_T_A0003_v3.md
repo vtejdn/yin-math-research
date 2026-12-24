@@ -161,6 +161,11 @@ A central projection detected only in the rank closure does not replace the fini
 [L156](../ledger/Yin_L_A0156_v1.md) reduces individual nullities on the regular closure to one integral oracle on a fixed finitely generated enlargement of the same word problem degree.
 Neither comparison puts those relative inverses in the original division closure.
 
+If all witnesses in (1) are multiples of a common operator, the attainable set is a union of commutative algebras described by [Drazin inverses of shifts](../claims/Yin_C_A1537_v1.md#statement).
+For this restriction over all finite markings, the implication to \(D_G\) is equivalent to rationality of the kernel projection of each group-ring scalar.
+It suffices to test a selfadjoint common witness of rank at most two.
+For complete deletion the same rank bound works with a single bounded positive rational contraction as multiplier, or with positive group-ring matrices at all sizes. [Rank two criteria](../claims/Yin_C_A1538_v1.md#statement)
+
 ## Current decision
 
 [Reopened research](#decision-reopened)

@@ -231,6 +231,12 @@ Only the constant and last coefficient matrices over the kernel must be invertib
 For two group lifts inducing the same automorphism of the kernel, [C1534](../claims/Yin_C_A1534_v1.md#decision-reviewed-common-action) replaces their weighted sum by a single cyclic generator implementing that automorphism, with no arithmetic or endpoint assumption.
 This applies to arbitrary affiliated coefficients under the stated quotient hypotheses.
 The argument uses a common action at every step and leaves open the case of two unrelated automorphisms.
+[C1536](../claims/Yin_C_A1536_v1.md#decision-reviewed-coupled-witnesses) identifies the regular closure detected when the two witnesses on the lifts are proportional and all kernel witnesses are free.
+If the common degree has positive order and the kernel division closure is regular, this implies rationality of the output and of kernel projections over the image division closure.
+[C1537](../claims/Yin_C_A1537_v1.md#decision-reviewed-drazin-equalizer) identifies the outputs of a single commutator for any bounded operator by Drazin inverses of shifts whose powers have stabilizing kernels.
+[C1538](../claims/Yin_C_A1538_v1.md#decision-reviewed-rank-two-tests) reduces the implication for proportional witnesses over all markings to testing a common selfadjoint witness of rank at most two.
+This tests group-ring scalar kernels, while the full implication allows bounded positive rational contractions as multipliers in the same rank two test.
+Can the divisions in these multipliers be removed without matrix amplification for a torsion-free group?
 Can one obtain a fractional kernel test of bounded size over a subgroup of arbitrary finite index using a cover with a real character?
 
 Can the rank comparison be reversed for all subgroups of the universal covering group of the real projective group?
