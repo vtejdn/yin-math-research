@@ -369,7 +369,13 @@ For a direct order argument, the required invariant extension cannot be assumed 
    For the ordered products \(u^i v^j\) of a torsion-free pair with independent heights and no commuting nonzero powers, [C1550](../claims/Yin_C_A1550_v1.md#decision-reviewed-ordered-rank-two) gives the integral sign up to rank two of either coefficient array.
    [C1551](../claims/Yin_C_A1551_v1.md#decision-reviewed-fixed-exponents) keeps both exponents in \([-2,2]\) by controlling all partial exponents of each marked word.
    [C1552](../claims/Yin_C_A1552_v1.md#decision-reviewed-sixteen-translates) reduces both questions to injective \(I+A D\) of commuting determinant one, with \(\operatorname{rank}A\ge3\), entries of \(A\) in \(\{0,\pm1\}\) and sixteen choices of translates of \((u-1)(v-1)\) on the diagonal of \(D\).
-   For rank three try to bound the three leading rows after the first height shift, when two rows use different conjugates of the same generator and their leading coefficients are dependent.
+   With a quotient onto \(\mathbb Z\wr\mathbb Z\) sending \(u\) to the origin and \(v\) to the shift, [C1553](../claims/Yin_C_A1553_v1.md#decision-reviewed-successive-variables) permits separate heights for the conjugates of \(u\).
+   [C1554](../claims/Yin_C_A1554_v1.md#decision-reviewed-first-weight) keeps only the one-variable costs in the first coefficient on the quotient.
+   [C1555](../claims/Yin_C_A1555_v1.md#decision-reviewed-factor-costs) recovers them in the original group on ordered fractions and successive row or column variables.
+   [C1556](../claims/Yin_C_A1556_v1.md#decision-reviewed-ordered-three) therefore gives the integral sign up to size three even when two leading rows lie in a common constant line.
+   [C1557](../claims/Yin_C_A1557_v1.md#decision-reviewed-three-coordinates) removes \(h=3\) in the preceding tests while retaining this quotient.
+   [C1558](../claims/Yin_C_A1558_v1.md#decision-reviewed-truncated-equations) and [C1559](../claims/Yin_C_A1559_v1.md#decision-reviewed-ordered-equalizers) give individual finiteness for all matrices over the algebra from one ordered multiplier of size at most three.
+   Can the comparison with the first coefficient on the quotient also give the arithmetic sign for powers or polynomial matrices in that multiplier?
 
 ## Evidence Pointers
 

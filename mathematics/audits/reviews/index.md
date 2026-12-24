@@ -1489,6 +1489,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1509](Yin_R_A1509_v1.md#finding) | Rank and logarithm of ordered matrices through rank two | [v1](Yin_R_A1509_v1.md) |
 | [Yin_R_A1510](Yin_R_A1510_v1.md#finding) | Independent review of the ordered matrix on a fixed square of exponents | [v1](Yin_R_A1510_v1.md) |
 | [Yin_R_A1511](Yin_R_A1511_v1.md#finding) | Sixteen translates and the rank of the coefficient matrix | [v1](Yin_R_A1511_v1.md) |
+| [Yin_R_A1512](Yin_R_A1512_v1.md#finding) | Successive row or column variables and the logarithm of a maximal minor | [v1](Yin_R_A1512_v1.md) |
+| [Yin_R_A1513](Yin_R_A1513_v1.md#finding) | Independent review of the one-variable weight of a first coefficient | [v1](Yin_R_A1513_v1.md) |
+| [Yin_R_A1514](Yin_R_A1514_v1.md#finding) | Recovering one-variable factors in the full logarithmic determinant | [v1](Yin_R_A1514_v1.md) |
+| [Yin_R_A1515](Yin_R_A1515_v1.md#finding) | Rank and logarithmic determinant of ordered matrices of size three | [v1](Yin_R_A1515_v1.md) |
+| [Yin_R_A1516](Yin_R_A1516_v1.md#finding) | Ordered submatrices of rank at most three and the sixteen translates | [v1](Yin_R_A1516_v1.md) |
+| [Yin_R_A1517](Yin_R_A1517_v1.md#finding) | Kernel increments and pole order for truncated ordered equations | [v1](Yin_R_A1517_v1.md) |
+| [Yin_R_A1518](Yin_R_A1518_v1.md#finding) | Independent review of the algebra of one ordered multiplier | [v1](Yin_R_A1518_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

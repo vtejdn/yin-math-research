@@ -166,6 +166,12 @@ For this restriction over all finite markings, the implication to \(D_G\) is equ
 It suffices to test a selfadjoint common witness of rank at most two.
 For complete deletion the same rank bound works with a single bounded positive rational contraction as multiplier, or with positive group-ring matrices at all sizes. [Rank two criteria](../claims/Yin_C_A1538_v1.md#statement)
 
+For a torsion-free pair group with the specified quotient onto \(\mathbb Z\wr\mathbb Z\), let \(X\) be an ordered matrix of size at most three as in [C1559](../claims/Yin_C_A1559_v1.md#statement).
+[C1558](../claims/Yin_C_A1558_v1.md#statement) computes kernel increments for the truncated equations of each scalar shift.
+Every matrix assembled from the algebra detected by one such \(X\) has rational kernel and range projections and integer rank.
+For each bounded square \(Y\) over that algebra the one-commutator equation with multiplier \(Y\) already implies rationality.
+This keeps a common \(X\) throughout.
+
 ## Current decision
 
 [Reopened research](#decision-reopened)

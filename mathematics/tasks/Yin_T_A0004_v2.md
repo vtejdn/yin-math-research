@@ -106,7 +106,9 @@ This covers all two by two inputs, including singular commuting determinants.
 In the preceding fixed-group test one can replace C1544 by [C1551](../claims/Yin_C_A1551_v1.md#statement) and the [adjacent differences in C1552](../claims/Yin_C_A1552_v1.md#expanding-adjacent-differences).
 This gives one fixed finitely presented pair group of the indicated kind and integral matrices \(I+A D\) of commuting determinant one.
 The diagonal entries of \(D\) are among sixteen translates of \((u-1)(v-1)\) and the entries of \(A\) belong to \(\{0,\pm1\}\).
-A kernel of dimension strictly between zero and one requires \(\operatorname{rank} A\ge3\).
+In this test one may further require the marked quotient onto \(\mathbb Z\wr\mathbb Z\), by [C1557](../claims/Yin_C_A1557_v1.md#keeping-the-quotient-in-the-tests).
+[C1556](../claims/Yin_C_A1556_v1.md#statement) then characterizes singularity in size three by separate rational row and column changes, including the case of two full coefficient ranks.
+A kernel of dimension strictly between zero and one in the indicated test requires \(\operatorname{rank} A\ge4\).
 
 ## Current decision
 

@@ -559,7 +559,10 @@ Suppose a torsion-free pair \(u,v\) has independent heights to \(\mathbb Z^2\) a
 For matrices on \(u^i v^j\), [C1550](../claims/Yin_C_A1550_v1.md#statement) proves both finiteness and the integral sign whenever the smaller of the two one-variable coefficient ranks is at most two, including arbitrary two by two matrices.
 [C1551](../claims/Yin_C_A1551_v1.md#statement) embeds arbitrary inputs of identity augmentation into the exponent square \([-2,2]^2\) with both coordinate restrictions equal to the identity and commuting determinant one.
 By [C1552](../claims/Yin_C_A1552_v1.md#statement) it suffices to test injective matrices \(I+A D\) with that determinant, where \(A\) has entries \(0,\pm1\) and \(D\) is diagonal with entries among sixteen translates of \((u-1)(v-1)\).
-The coefficient rank \(\operatorname{rank}A\) must reach three for either failure, and there is no bound yet on how large it must be.
+For the further marked quotient onto \(\mathbb Z\wr\mathbb Z\), [C1556](../claims/Yin_C_A1556_v1.md#statement) proves the integral sign on ordered matrices of size three.
+[C1557](../claims/Yin_C_A1557_v1.md#statement) preserves this quotient in the tests and removes all coefficient ranks \(\operatorname{rank} A\le3\).
+[C1559](../claims/Yin_C_A1559_v1.md#statement) also gives finiteness of the integral off zero for all polynomial matrices in one such ordered matrix, including singular evaluations.
+This last assertion concerns finiteness without a uniform bound.
 The general torsion-free questions remain open.
 
 ## Current decision
