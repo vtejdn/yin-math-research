@@ -206,7 +206,15 @@ It has the same two compression bounds as the ordinary rank.
 A prescribed accuracy in the extension requires only sufficiently accurate agreement with the grid on the used kernel matrices.
 For a free quotient with bounded word lengths in a free basis, [C1577](../claims/Yin_C_A1577_v1.md#decision-reviewed-free-coefficient-tests) gets exact agreement on a chosen matrix from exact agreement on a finite list in the kernel.
 The nullity is a maximum of integer affine functions of finitely many kernel ranks, even under the weaker gaps on designated rank differences in (2).
-For unbounded lengths, test whether relations giving zero in a limiting division ring already give exact zero in the algebraic ultraproduct of the affiliated rings.
+The [leading coefficient induction of C1578](../claims/Yin_C_A1578_v1.md#decision-reviewed-moving-leading-terms) handles directions moving at several different scales.
+By [C1579](../claims/Yin_C_A1579_v1.md#decision-reviewed-upper-bound-transfer), exact zero on successful rational expressions suffices for exact agreement, including the existence of the other inverses.
+For [the hierarchy of C1580](../claims/Yin_C_A1580_v1.md#decision-reviewed-tree-evaluations) the requisite zeros follow by factoring the bordered matrices over graphs of division rings.
+[C1581](../claims/Yin_C_A1581_v1.md#decision-reviewed-partial-leading-data) gives finite rules for the leading coefficients and a uniqueness criterion for the division rings.
+This yields [exact rank formulas in C1582](../claims/Yin_C_A1582_v1.md#decision-reviewed-exact-kernel-tests) in a neighborhood of each compact part of this hierarchy.
+There is no bound on word length in an auxiliary free basis.
+[C1583](../claims/Yin_C_A1583_v1.md#decision-reviewed-finite-full-integral) restricts the relative inverses in the chosen formulas to the kernel and removes all of them at gaps greater than one half.
+[C1584](../claims/Yin_C_A1584_v1.md#decision-reviewed-residual-series) covers arbitrary products of free groups and bounded series of residually acting factors.
+For arbitrary locally indicable limiting quotients can one force exact zero in C1579 by a finite factorization that does not require the hierarchy?
 
 [C1480](../claims/Yin_C_A1480_v1.md#decision-reviewed-cyclic-sections) identifies the interval convergence assertion for all finite presentations that would imply A0004 via C1396.
 [C1482](../claims/Yin_C_A1482_v1.md#decision-reviewed-path-tests) tests the ranks in A0004 and the uniform logarithmic assertion for torsion-free groups on the same sequence of sections of gapped matrices.

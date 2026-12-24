@@ -1515,6 +1515,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1535](Yin_R_A1535_v1.md#finding) | Finite tests for simultaneous filtrations on lattices with dimension gaps | [v1](Yin_R_A1535_v1.md) |
 | [Yin_R_A1536](Yin_R_A1536_v1.md#finding) | Exact nullities and truncated logarithms for a stack of free measurements | [v1](Yin_R_A1536_v1.md) |
 | [Yin_R_A1537](Yin_R_A1537_v1.md#finding) | Free crossed products from finitely many coefficient tests | [v1](Yin_R_A1537_v1.md) |
+| [Yin_R_A1538](Yin_R_A1538_v1.md#finding) | Leading terms under moving integral degrees and smaller tree tests | [v1](Yin_R_A1538_v1.md) |
+| [Yin_R_A1539](Yin_R_A1539_v1.md#finding) | Exact rank and logarithmic estimates from one-sided control in moving locally indicable extensions | [v1](Yin_R_A1539_v1.md) |
+| [Yin_R_A1540](Yin_R_A1540_v1.md#finding) | Crossed product evaluations along a hierarchy of tree actions | [v1](Yin_R_A1540_v1.md) |
+| [Yin_R_A1541](Yin_R_A1541_v1.md#finding) | Partial leading coefficients and uniqueness of the division ring | [v1](Yin_R_A1541_v1.md) |
+| [Yin_R_A1542](Yin_R_A1542_v1.md#finding) | Exact rank formulas on a neighborhood from finite tests in the kernel | [v1](Yin_R_A1542_v1.md) |
+| [Yin_R_A1543](Yin_R_A1543_v1.md#finding) | All positive singular values and rational formulas from a finite list in the kernel | [v1](Yin_R_A1543_v1.md) |
+| [Yin_R_A1544](Yin_R_A1544_v1.md#finding) | Uniform kernel tests for series with residually acting factors | [v1](Yin_R_A1544_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

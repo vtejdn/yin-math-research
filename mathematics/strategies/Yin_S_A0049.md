@@ -170,7 +170,14 @@ For bounded word lengths in a free basis of a free quotient we can now control t
 [C1575](../claims/Yin_C_A1575_v1.md#decision-reviewed-finite-filtrations) confines the necessary dimension gaps to a computable list, even for real dimensions.
 [C1576](../claims/Yin_C_A1576_v1.md#decision-reviewed-stack-depths) bounds the negative logarithmic integral of a free stack simultaneously at every truncation depth.
 [C1577](../claims/Yin_C_A1577_v1.md#decision-reviewed-free-coefficient-tests) therefore gives the entire bound and the exact rank using finitely many kernel matrices, with no denominator hypothesis on the remaining kernel matrices.
-For unbounded word lengths, distinguish the lower bound for full matrices from exact vanishing of the complementary Schur blocks.
+For unbounded lengths the [moving leading coefficients of C1578](../claims/Yin_C_A1578_v1.md#decision-reviewed-moving-leading-terms) reduce this problem to [exact vanishing of the complementary Schur blocks in C1579](../claims/Yin_C_A1579_v1.md#decision-reviewed-upper-bound-transfer).
+[C1580](../claims/Yin_C_A1580_v1.md#decision-reviewed-tree-evaluations) proves vanishing when the limiting quotient is built from amenable groups by tree actions and directed unions.
+[C1581](../claims/Yin_C_A1581_v1.md#decision-reviewed-partial-leading-data) gives algebraic conditions on leading coefficients sufficient for the argument.
+[C1582](../claims/Yin_C_A1582_v1.md#decision-reviewed-exact-kernel-tests) computes the exact rank from finitely many kernel ranks in a neighborhood of any effectively closed family in this class.
+Under the same type of finite rank gap assumptions, [C1583](../claims/Yin_C_A1583_v1.md#decision-reviewed-finite-full-integral) bounds both logarithmic tails on the whole positive spectrum.
+The bound uses the untruncated negative logarithmic integrals in the kernel.
+[C1584](../claims/Yin_C_A1584_v1.md#decision-reviewed-residual-series) covers arbitrary products of free groups, and products of right-angled Artin groups with a common bound on the number of colors.
+Can one obtain comparisons at every truncation depth or dispense with the hierarchy of the limiting quotient?
 
 [C1476](../claims/Yin_C_A1476_v1.md#decision-reviewed-positive-mass) recovers the full omitted-zero integral of a bounded positive operator by taking the top mass predicted by its rank in relative Følner sections.
 This works even if the normalized ranks of the sections do not converge to that rank.
@@ -189,7 +196,7 @@ For a locally indicable quotient, [C1436](../claims/Yin_C_A1436_v1.md#decision-r
 At a common denominator across a family, [C1438](../claims/Yin_C_A1438_v1.md#decision-reviewed-moving-corners) compares ranks using two orders of compression, and [C1439](../claims/Yin_C_A1439_v1.md#decision-reviewed-corner-tables) gives finite tests for leading terms even at changing cyclic quotients.
 This gives [a computable list of kernel matrices in C1440](../claims/Yin_C_A1440_v1.md#decision-reviewed-uniform-kernel) controlling the entire negative logarithmic integral of any one word matrix, including with moving complex coefficients.
 The uniform question is therefore equivalent for these families and their kernels.
-Can one eliminate the common rank denominator on unused parts of the kernel?
+The elimination of the common denominator in C1583 presently uses the restriction on the limiting marked quotients.
 
 For [the sparse pencils](../claims/Yin_C_A1222_v1.md#statement), [C1416](../claims/Yin_C_A1416_v1.md#statement) excludes a bounded number of types on full coset restrictions and on the specified windows even with the stated errors.
 [C1478](../claims/Yin_C_A1478_v1.md#decision-reviewed-prescribed-section-limits) realizes those losses by routing the sparse matrices in a fixed solvable torsion-free quotient and using a boundary of two adjacent levels.

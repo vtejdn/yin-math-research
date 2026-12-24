@@ -584,6 +584,20 @@ Here \(a\) is the rank of the first stack and \(b\) is bounded by the input widt
 [C1573](../claims/Yin_C_A1573_v1.md#statement) keeps the original coefficient entries in this selection.
 The entries can still be complicated products, and the argument does not estimate an input already involving the stable letter.
 
+## Finite tests in the kernel
+
+Take an extension by a subgroup of an arbitrary product of free groups.
+For a fixed matrix expression \(X\) and a positive rational \(\delta\), [C1582](../claims/Yin_C_A1582_v1.md#decision-reviewed-exact-kernel-tests) and [C1583](../claims/Yin_C_A1583_v1.md#decision-reviewed-finite-full-integral) give a computable list of kernel matrices \(T\) and a constant \(C\).
+Use only tests whose displayed words all belong to the kernel.
+If the positive rank differences for the designated pairs of used matrices are at least \(\delta\), the rank of \(X\) is given by the finite rule there and
+\[
+        L_+(X)+L_-(X)\le C\left(1+\sum_{T\ {\rm used}} L_-(T)\right).
+\]
+There is no rank hypothesis on the target and no global denominator required on the kernel.
+[C1584](../claims/Yin_C_A1584_v1.md#decision-reviewed-residual-series) supplies the effective compact family, also for subgroups of products of right-angled Artin groups with a given color bound.
+For integral input of bounded size and coefficient sum, a grid and a uniform lower logarithmic bound on the used tests suffice for the corresponding uniform bounds in the extension.
+For a free quotient with bounded lengths in a free basis, [C1577](../claims/Yin_C_A1577_v1.md#decision-reviewed-free-coefficient-tests) also gives the comparison of negative logarithms truncated at a common depth.
+
 ## Current decision
 
 [Selected decision](#decision-reopened-lower-bounds)

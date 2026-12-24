@@ -761,3 +761,6 @@ Mathematical content, source inspections, finite computation limits and review r
 | [DS26 unaudited discovery overview](DS26/readme.md#unaudited-discovery-overview) | Exactly the pairs in optimal matchings as tight pairs of a relative interior dual optimum. |
 | [DSZ17 unaudited discovery overview](DSZ17/readme.md#unaudited-discovery-overview) | Brown measure, invariant projections and triangular decompositions for unbounded operators. |
 | [ConNDb unaudited discovery overview](ConNDb/readme.md#unaudited-discovery-overview) | Dirichlet's unit theorem for orders and the lattice of logarithms of units. |
+| [Gui04 unaudited discovery overview](Gui04/readme.md#unaudited-discovery-overview) | Free actions on Bruhat–Tits trees, limit groups and successive cyclic splittings. |
+| [Gui04 U1](Gui04/Yin_U001.md#gui04-u001) | Markings, trace valuations and the group hierarchy from a free action. |
+| [HS07b unaudited discovery overview](HS07b/readme.md#unaudited-discovery-overview) | Poly-free series for right-angled Artin groups and graph colorings. |
