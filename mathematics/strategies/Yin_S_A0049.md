@@ -134,7 +134,10 @@ The corresponding independent restrictions have explicit exterior inverse bounds
 [C1659](../claims/Yin_C_A1659_v1.md#decision-reviewed-free-sum-nullity) gives the same answer by maximizing over a single parameter.
 [C1660](../claims/Yin_C_A1660_v1.md#decision-reviewed-retention-threshold) obtains an injectivity threshold from the two support traces, with equality for subgroup averages and a strict gain on torsion-free groups below total trace one by [C1661](../claims/Yin_C_A1661_v1.md#decision-reviewed-cubic-nullity).
 [C1662](../claims/Yin_C_A1662_v1.md#decision-reviewed-subcritical-inverse) gives finite inverse trace and all moments of the inverse diagonal below the exact threshold, in particular at every retention probability below one when the traces sum to one.
-Test whether these diagonal bounds control the full inverse moments after any additional positive deletion.
+[C1663](../claims/Yin_C_A1663_v1.md#decision-reviewed-inverse-transfer) transfers the inverse diagonal moments to the spectral measure after any further independent deletion of positive probability.
+By [C1664](../claims/Yin_C_A1664_v1.md#decision-reviewed-spectral-transfer) all negative moments are therefore finite on the entire open interval of injective retention for two free factors.
+The spectral exponent obtained from a stretched exponential bound on the inverse diagonal is sharp even on the integers.
+[C1668](../claims/Yin_C_A1668_v1.md#decision-reviewed-abelian-sampling) gives the two individual nullity functions exactly for torsion-free abelian factors.
 The dependence on the deletion probability is still needed for the unweighted integral.
 
 [C1447](../claims/Yin_C_A1447_v1.md#decision-reviewed-window-increments) recovers the regularized determinant on any group by finite sets of rows, with an explicit error depending only on the norm bound, column count, radius and regularization.

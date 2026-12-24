@@ -779,3 +779,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [FSS21 unaudited discovery overview](FSS21/readme.md#unaudited-discovery-overview) | Mean inverse formula for finite determinantal sampling in kernel methods. |
 | [Fre12 unaudited discovery overview](Fre12/readme.md#unaudited-discovery-overview) | Subgroup conclusion when a finite product set grows by a factor strictly below three halves. |
 | [Mes13 unaudited discovery overview](Mes13/readme.md#unaudited-discovery-overview) | A pair of invariant binary labelings with a monotone coupling but no invariant one. |
+| [Fur10 unaudited discovery overview](Fur10/readme.md#unaudited-discovery-overview) | Secondary statement of the Löwner–Heinz inequality for bounded positive operators. |
+| [DodND unaudited discovery overview](DodND/readme.md#unaudited-discovery-overview) | Jensen's formula and the integrated zero count for a holomorphic function in a disk. |

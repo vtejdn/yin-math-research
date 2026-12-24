@@ -155,3 +155,10 @@ A Noetherian local domain that is not a field is dominated by a discrete valuati
 I read the reduction to dimension one and the argument with integral closure, Krull–Akizuki and localization.
 I have not rechecked all the cited prerequisites.
 For [C1148](../../../claims/Yin_C_A1148_v1.md#discrete-approximations) the original fraction field itself suffices.
+
+## Yin on finitely generated torsion-free abelian groups
+
+On 24 December 2026 UTC I read and retained [Lemma 15.22.11, part (3)](../../../literature/pdf/The26b/0AUW--20261224.html#0AUW) from the [official Tag 0AUW](https://stacks.math.columbia.edu/tag/0AUW).
+I checked its statement and the induction on the number of ambient free coordinates, without auditing the preceding embedding lemma.
+For [C1668](../../../claims/Yin_C_A1668_v1.md#general-projections) the coefficient domain is the integers and the group is a finitely generated torsion-free module.
+The source is an individual tag snapshot without a pinned whole-project revision.

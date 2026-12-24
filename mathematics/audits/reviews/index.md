@@ -1600,6 +1600,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1620](Yin_R_A1620_v1.md#finding) | Retention threshold for two free factors | [v1](Yin_R_A1620_v1.md) |
 | [Yin_R_A1621](Yin_R_A1621_v1.md#finding) | Sparse nullity and the strict retention gain on a torsion-free factor | [v1](Yin_R_A1621_v1.md) |
 | [Yin_R_A1622](Yin_R_A1622_v1.md#finding) | Inverse diagonals under strictly subcritical Bernoulli restriction | [v1](Yin_R_A1622_v1.md) |
+| [Yin_R_A1623](Yin_R_A1623_v1.md#finding) | Inverse moments under further independent erasure | [v1](Yin_R_A1623_v1.md) |
+| [Yin_R_A1624](Yin_R_A1624_v1.md#finding) | Spectral tails after thinning and optimal exponents on the integers | [v1](Yin_R_A1624_v1.md) |
+| [Yin_R_A1625](Yin_R_A1625_v1.md#finding) | Bernoulli sampling of scalar projections on the integers | [v1](Yin_R_A1625_v1.md) |
+| [Yin_R_A1626](Yin_R_A1626_v1.md#finding) | Trace rank losses for entire operator families | [v1](Yin_R_A1626_v1.md) |
+| [Yin_R_A1627](Yin_R_A1627_v1.md#finding) | Deterministic closures of analytic images of Bernoulli intersections | [v1](Yin_R_A1627_v1.md) |
+| [Yin_R_A1628](Yin_R_A1628_v1.md#finding) | Bernoulli rank for torsion-free abelian groups and exponential systems in positive dimension | [v1](Yin_R_A1628_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

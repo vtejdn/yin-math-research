@@ -171,7 +171,12 @@ For a scalar projection [C1657](../claims/Yin_C_A1657_v1.md#decision-reviewed-sa
 [C1661](../claims/Yin_C_A1661_v1.md#decision-reviewed-cubic-nullity) removes the quadratic contribution on a torsion-free group with a uniform cubic remainder at fixed trace.
 The left and right derivatives of this dimension distinguish square summable relations from membership in the closed span by [C1659 (1)](../claims/Yin_C_A1659_v1.md#both-derivatives).
 Its [exact formula for two factors](../claims/Yin_C_A1659_v1.md#decision-reviewed-free-sum-nullity) reduces the entire nullity function of their positive sum to a maximum involving the two individual functions.
-Can independent restrictions of a projection coming from a matrix of hypothetical fractional rank have a jump in the probability of a relation below full retention?
+On the integers [C1665](../claims/Yin_C_A1665_v1.md#decision-reviewed-integer-frequencies) gives a single jump at the trace for any nontrivial scalar projection.
+[C1666](../claims/Yin_C_A1666_v1.md#decision-reviewed-entire-rank) counts the trace rank lost by an analytic family at every integer.
+[C1667](../claims/Yin_C_A1667_v1.md#decision-reviewed-transverse-images) identifies its generic Bernoulli image by controlling the rank change on finitely many layers.
+These arguments yield [the maximum possible sampled rank on all countable torsion-free abelian groups](../claims/Yin_C_A1668_v1.md#decision-reviewed-abelian-sampling).
+For the corresponding conclusion on a general torsion-free group, a finite column relation annihilating the projection is already an obstruction at every positive retention probability.
+Determine what this rank test would imply for zero divisors and matrices of fractional rank, and which properties survive taking free sums.
 If every selected component is finite, [C1645](../claims/Yin_C_A1645_v1.md#decision-reviewed-graph-cuts) now gives finite relations for all omissions and finite preimages of finitely supported vectors in the closed range.
 A uniform component bound gives a group-ring inner inverse and puts the orthogonal kernel projection in the division closure.
 When the range is dense, solving for the root coordinates already gives a group-ring right inverse without the uniform bound.
