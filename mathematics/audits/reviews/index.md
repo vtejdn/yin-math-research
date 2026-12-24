@@ -1672,6 +1672,14 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1692](Yin_R_A1692_v1.md#finding) | Three motion orders, cocycle dimension and an explicit quotient | [v1](Yin_R_A1692_v1.md) |
 | [Yin_R_A1693](Yin_R_A1693_v1.md#finding) | Perfect kernels on torsion-free lifts with prescribed finite actions | [v1](Yin_R_A1693_v1.md) |
 | [Yin_R_A1694](Yin_R_A1694_v1.md#finding) | Normal subgroup tests for three-dimensional motion images | [v1](Yin_R_A1694_v1.md) |
+| [Yin_R_A1695](Yin_R_A1695_v1.md#finding) | Small singular values under the two path conditions | [v1](Yin_R_A1695_v1.md) |
+| [Yin_R_A1696](Yin_R_A1696_v1.md#finding) | Logarithmic accuracy of the free color comparison | [v1](Yin_R_A1696_v1.md) |
+| [Yin_R_A1697](Yin_R_A1697_v1.md#finding) | Linear matrix inequalities and the least maximizer of deficiency | [v1](Yin_R_A1697_v1.md) |
+| [Yin_R_A1698](Yin_R_A1698_v1.md#finding) | Power estimates for matrix coefficients on colored graphs and free groups | [v1](Yin_R_A1698_v1.md) |
+| [Yin_R_A1699](Yin_R_A1699_v1.md#finding) | Counting blocks without algebraic inverses by word length | [v1](Yin_R_A1699_v1.md) |
+| [Yin_R_A1700](Yin_R_A1700_v1.md#finding) | Sharp singular mass exponents in terms of rank and word length | [v1](Yin_R_A1700_v1.md) |
+| [Yin_R_A1701](Yin_R_A1701_v1.md#finding) | Rank of a perturbation and diameter bounds for the polynomial index | [v1](Yin_R_A1701_v1.md) |
+| [Yin_R_A1702](Yin_R_A1702_v1.md#finding) | Sharp bounds on spectral intervals over a free group | [v1](Yin_R_A1702_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

@@ -786,3 +786,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Sim17 unaudited discovery overview](Sim17/readme.md#unaudited-discovery-overview) | Kato's formula for a unitary intertwining two nearby projections and a criterion for interchanging them. |
 | [Kar26d unaudited discovery overview](Kar26d/readme.md#unaudited-discovery-overview) | S-transform in a free compression with the normalized corner trace. |
 | [Eti09 unaudited discovery overview](Eti09/readme.md#unaudited-discovery-overview) | Pole orbits and stabilizer orders for finite rotation groups in three dimensions. |
+| [Sau02 unaudited discovery overview](Sau02/readme.md#unaudited-discovery-overview) | Trace of rational series, algebraic Cauchy transforms and Novikov–Shubin invariants for virtually free groups. |

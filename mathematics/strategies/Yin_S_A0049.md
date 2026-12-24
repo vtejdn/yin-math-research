@@ -184,6 +184,16 @@ Using the [tail estimate for alternating products](../claims/Yin_C_A1708_v1.md#d
 At radius one [C1710](../claims/Yin_C_A1710_v1.md#decision-reviewed-critical-words) pairs an unbounded transition with the inverse of the preceding diagonal block.
 For the two-factor data [C1711](../claims/Yin_C_A1711_v1.md#decision-reviewed-critical-factors) gives the same determinant formula, a sharp power bound and failure of the inverse second moment.
 
+For free generators the [linear matrix inequalities of C1737](../claims/Yin_C_A1737_v1.md#decision-reviewed-deficiency-test) find the least subspace of maximum deficiency by repeated restriction to a kernel.
+On a strict square block [C1738](../claims/Yin_C_A1738_v1.md#decision-reviewed-matrix-paths) gives a linear bound for small singular mass.
+After linearization only the blocks without algebraic inverse can cost a power in this estimate.
+The [two-by-two shear in C1739](../claims/Yin_C_A1739_v1.md#decision-reviewed-word-index) bounds their number even for words of both signs.
+Thus [C1740](../claims/Yin_C_A1740_v1.md#decision-reviewed-sharp-exponents) gives optimal exponents \(1/(2rD)\) and \(1/(rD)\) at rank \(r\) and length \(D\) in the general and positive-word cases, respectively.
+[C1741](../claims/Yin_C_A1741_v1.md#decision-reviewed-support-diameter) also permits sums of support diameters.
+[C1742](../claims/Yin_C_A1742_v1.md#decision-reviewed-uniform-intervals) gives uniform interval bounds after deleting atoms, with the same optimal exponent for selfadjoint matrices and the optimal exponent \(1/(4rD)\) along the full singular value axis.
+These exponents control a fixed matrix and do not give a lower bound uniform in arbitrary word lengths.
+Test whether a power depending only on the number of terms is possible, and how the coefficient test behaves on products of free groups.
+
 For integral pencils the size of the language of nonzero coefficient products gives a different test, independent of relations among the group labels.
 Subexponential growth forces the [rational cycles of C1712](../claims/Yin_C_A1712_v1.md#decision-reviewed-coefficient-cycles), including the case of integral normalized coefficients at covariance radius one.
 For any group [C1713](../claims/Yin_C_A1713_v1.md#decision-reviewed-cycle-determinant) gives a nonnegative logarithm at injectivity by separating the denominators of the cycles.
@@ -395,6 +405,10 @@ Can one transfer the small spectrum of the unaugmented system by allowing a boun
 [C1485](../claims/Yin_C_A1485_v1.md#decision-reviewed-cubic-limits) realizes every limit up to the tree value, including negative infinity, on the same sequence of bases with one finitely presented torsion-free deck group.
 The nonidentity labels can be confined to a fixed set of at most \(N^{1-\delta}\) positions for some \(\delta>0\), where \(N\) counts vertices on one side.
 The exact short return probabilities and the vanishing proportion of labeled edges therefore give no lower bound for the normalized logarithm.
+For a whole column section with one color per term and full incidence at each column, [C1735](../claims/Yin_C_A1735_v1.md#decision-reviewed-color-paths) bounds the normalized small singular mass by \(10s\) at threshold \(s\) for scalar coefficients of square sum one when endpoints determine short paths and the color sequences repeat sufficiently little.
+[C1736](../claims/Yin_C_A1736_v1.md#decision-reviewed-free-colors) bounds the loss from the free comparison by a constant times the reciprocal path length.
+[C1738](../claims/Yin_C_A1738_v1.md#decision-reviewed-matrix-paths) allows matrix coefficients with no shrunk subspace and a stronger condition on repetitions.
+Thus a compression using such paths needs repeated readings, short cycles or a failure of the coefficient condition.
 [C1487](../claims/Yin_C_A1487_v1.md#decision-reviewed-ordinary-columns) eliminates the ordinary columns and controls the residual coefficients by the denominator of a projection restricted to the affected rows.
 In particular the loss is at most linear in graph size for a bounded number of exceptional columns on groups with a locally indicable subgroup of bounded index.
 [C1488](../claims/Yin_C_A1488_v1.md#decision-reviewed-fixed-inverse) identifies the uniform assertion for torsion-free groups with convergence to the tree value for ordinary bases approaching that value, keeping the inverse entries at the chosen edges fixed while the labels vary.
