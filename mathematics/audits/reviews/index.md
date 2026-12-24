@@ -1506,6 +1506,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1526](Yin_R_A1526_v1.md#finding) | Lower bound by primitive Smith factors, with the two paired flags and the limit of their compressions | [v1](Yin_R_A1526_v1.md) |
 | [Yin_R_A1527](Yin_R_A1527_v1.md#finding) | Sharp infima and the arithmetic criterion from two by two polynomial matrices | [v1](Yin_R_A1527_v1.md) |
 | [Yin_R_A1528](Yin_R_A1528_v1.md#finding) | Integral polynomial matrices of arbitrary dimensions in the ordered and diagonal product cases | [v1](Yin_R_A1528_v1.md) |
+| [Yin_R_A1529](Yin_R_A1529_v1.md#finding) | Balancing a projection and bounding common coordinate ranks | [v1](Yin_R_A1529_v1.md) |
+| [Yin_R_A1530](Yin_R_A1530_v1.md#finding) | Balancing whole blocks by free unitary tests | [v1](Yin_R_A1530_v1.md) |
+| [Yin_R_A1531](Yin_R_A1531_v1.md#finding) | Dimension sums for intersections with orthogonal translates | [v1](Yin_R_A1531_v1.md) |
+| [Yin_R_A1532](Yin_R_A1532_v1.md#finding) | Counting the active addresses of several lists after cancellation | [v1](Yin_R_A1532_v1.md) |
+| [Yin_R_A1533](Yin_R_A1533_v1.md#finding) | Selecting small free pencils without increasing the logarithm | [v1](Yin_R_A1533_v1.md) |
+| [Yin_R_A1534](Yin_R_A1534_v1.md#finding) | One spectral cut for the output of lists with repeated labels | [v1](Yin_R_A1534_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

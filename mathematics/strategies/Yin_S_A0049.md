@@ -73,7 +73,14 @@ Test whether a cut can be taken after eliminating auxiliary equations, with a bo
 Its [circuit estimate](../claims/Yin_C_A1396_v1.md#a-circuit-estimate) uses a positive contraction with two endpoint atoms, constant weight address blocks and equations eliminating every defective interval.
 [C1397](../claims/Yin_C_A1397_v1.md#statement) reduces both determinant questions for that torsion class to injective Gram matrices on two-generator groups, by adding short rows simultaneously at the selected central characters when the rank lattice holds.
 Try to realize the small spaces of C1396 without endpoint atoms, charging the error at the end of the circuit instead of at every address digit.
-Test cancellation after combining lists, or addressing with repeated labels that do not separate the reduced differences.
+For combinations of lists with a common input, [C1572](../claims/Yin_C_A1572_v1.md#decision-reviewed-active-count) allows all repetitions of labels and all coincidences of address differences.
+At integer ranks the number of active addresses is at most \(a(1+b)\), with \(a\) the rank of the first stack and \(b\) the excess dimension of the least coefficient projection carrying the kernel.
+The ordered bound is sharp, and the [weighted intersection estimate](../claims/Yin_C_A1571_v1.md#decision-reviewed-translated-intersections) supplies a second proof without an order under the additional scalar rank condition.
+[C1573](../claims/Yin_C_A1573_v1.md#decision-reviewed-pencil-selection) retains rank without increasing the logarithm on a free pencil with bounded numbers of rows, columns and letters at fixed rank and rank denominator.
+[C1574](../claims/Yin_C_A1574_v1.md#statement) uses a single spectral cut after separating cosets of the input label subgroup.
+With the input width and rank denominator fixed, the required exponential accuracy on the indicated mass would force large negative logarithms on matrices of bounded size made from original coefficient products.
+Products with the simultaneous group factorization in (6) there cannot do this at the stated cost.
+Test an input involving the stable letter itself, or estimate the logarithms when the selected products are formed along long paths of fixed width.
 
 [C1359 v2](../claims/Yin_C_A1359_v2.md#consequences) preserves the individual and uniform tests on quotients of one group with (FA).
 [C1397, (2)](../claims/Yin_C_A1397_v1.md#no-size-loss-for-the-torsion-free-uniform-question) permits the restriction to injective square matrices on its fixed finitely presented torsion-free group for the uniform question, without increasing the input size and coefficient sum bounds.

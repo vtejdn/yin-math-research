@@ -157,6 +157,14 @@ Its failure in this test alone does not force spectral loss.
 For A0004 a sufficiently small fixed positive exponent in its weighted estimate suffices on the single finitely presented group.
 The additional uniform test for A0001 may erase a fixed positive fraction of the columns independently.
 
+Translated intersections supply a test for scalar zero divisors without an order on the group.
+[C1569](../claims/Yin_C_A1569_v1.md#decision-reviewed-common-coordinates) balances scalar coordinates over a finite tracial algebra when their restriction ranks are integers.
+[C1570](../claims/Yin_C_A1570_v1.md#decision-reviewed-block-balancing) gives the condition for whole blocks by injectivity of one free unitary pencil at rational weights, even when its logarithm is infinite in absolute value.
+Consequently [C1571](../claims/Yin_C_A1571_v1.md#decision-reviewed-translated-intersections) bounds the sum of the dimensions of \(X\cap Yg\) over all right shifts by \(\dim X\dim Y\) if every nonzero column in an intersection has rank one.
+Violation for complex group algebra spaces would give a scalar of rank strictly between zero and one.
+The weighted form with actual lower ranks holds unconditionally and permits modules over discrete-rank coefficients under the stated normalization and orthogonality hypotheses.
+Test this bound for families of translated relations in a smallest matrix of noninteger rank, where a single dependence among translates of an affiliated column may already force nonintegrality.
+
 On right-orderable groups [C1420](../claims/Yin_C_A1420_v1.md#statement) gives integral ranks and rational kernel projections for arbitrary complex coefficients when deleting a row and a column leaves blocks over abelian subgroups after translations and permutations.
 The finite tests there give local constancy in the marked group without requiring an order as input.
 [C1422](../claims/Yin_C_A1422_v1.md#statement) extends the rank and projection assertions to amenable blocks and permits arbitrary marked approximants with error \(o(1/\log R)\) at word agreement through length \(R\).

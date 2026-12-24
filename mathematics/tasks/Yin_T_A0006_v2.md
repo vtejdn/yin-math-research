@@ -575,6 +575,15 @@ If these matrices have a common finite lower bound, the infimum over all rectang
 The [normal example](../claims/Yin_C_A1567_v1.md#scalar-tests-do-not-suffice) separates the uniform scalar and matrix bounds for general \(X\).
 These tests concern a single operator and do not compare unrelated group generators.
 
+## Cancellation in group lists
+
+For several lists with a common input over the base of an HNN extension, [C1572](../claims/Yin_C_A1572_v1.md#statement) bounds the number of active addresses even when labels and address differences repeat.
+In the integer rank case the bound is \(a(1+b)\) under either the order condition or the full scalar rank condition there.
+Here \(a\) is the rank of the first stack and \(b\) is bounded by the input width.
+[C1574](../claims/Yin_C_A1574_v1.md#spread-over-label-cosets) shows that the specified exponential precision on a target spread over many cosets would force a large negative logarithm on a free pencil with bounded numbers of rows, columns and letters.
+[C1573](../claims/Yin_C_A1573_v1.md#statement) keeps the original coefficient entries in this selection.
+The entries can still be complicated products, and the argument does not estimate an input already involving the stable letter.
+
 ## Current decision
 
 [Selected decision](#decision-reopened-lower-bounds)
