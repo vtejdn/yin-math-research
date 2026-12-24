@@ -760,3 +760,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Alp26 unaudited discovery overview](Alp26/readme.md#unaudited-discovery-overview) | Amenability and invariant extensions, including an obstruction on a free group. |
 | [DS26 unaudited discovery overview](DS26/readme.md#unaudited-discovery-overview) | Exactly the pairs in optimal matchings as tight pairs of a relative interior dual optimum. |
 | [DSZ17 unaudited discovery overview](DSZ17/readme.md#unaudited-discovery-overview) | Brown measure, invariant projections and triangular decompositions for unbounded operators. |
+| [ConNDb unaudited discovery overview](ConNDb/readme.md#unaudited-discovery-overview) | Dirichlet's unit theorem for orders and the lattice of logarithms of units. |

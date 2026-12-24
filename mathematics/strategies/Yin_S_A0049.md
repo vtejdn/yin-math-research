@@ -380,7 +380,13 @@ For a direct order argument, the required invariant extension cannot be assumed 
    [C1562](../claims/Yin_C_A1562_v1.md#decision-reviewed-stabilized-comparison) uses unimodular column changes to retain that comparison on stabilized images.
    [C1563](../claims/Yin_C_A1563_v1.md#decision-reviewed-polynomial-images) clears fixed denominators for every iterate on a polynomial image.
    Together these give the sign for all scalar Gaussian integer polynomials in that multiplier by [C1564](../claims/Yin_C_A1564_v1.md#decision-reviewed-all-polynomials), including incomplete chains.
-   For a rectangular polynomial matrix, can one recover the full cost of a nilpotent restriction by comparing the kernel and image before and after splitting off another scalar root?
+   [C1565](../claims/Yin_C_A1565_v1.md#decision-reviewed-power-masses) removes all polynomial roots using the growth of the positive logarithms of powers.
+   [C1566](../claims/Yin_C_A1566_v1.md#decision-reviewed-smith-inequality) pairs the two Smith changes on the nested images of the successive divisors.
+   Under a uniform scalar bound the remaining conditions are integrality of eigenvalues and equality of power nullities at conjugates.
+   [C1567](../claims/Yin_C_A1567_v1.md#decision-reviewed-two-by-two-tests) detects these by two by two polynomial matrices and gives exact infima at each polynomial rank.
+   [C1568](../claims/Yin_C_A1568_v1.md#decision-reviewed-polynomial-matrices) proves the sign for every rectangular polynomial matrix in one ordered matrix through size three and for the sixteen translates through constant rank three.
+   The argument leaves products of unrelated ordered matrices uncontrolled.
+   In the higher rank tests, which configurations of dependent leading rows require these products even after changing the order of the quotient coordinates?
 
 ## Evidence Pointers
 

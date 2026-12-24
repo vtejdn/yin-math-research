@@ -1502,6 +1502,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1522](Yin_R_A1522_v1.md#finding) | Determinant bound for a polynomial invertible on a polynomial image | [v1](Yin_R_A1522_v1.md) |
 | [Yin_R_A1523](Yin_R_A1523_v1.md#finding) | Averaged comparison over number fields including the shift denominator cost | [v1](Yin_R_A1523_v1.md) |
 | [Yin_R_A1524](Yin_R_A1524_v1.md#finding) | Nonnegative logarithmic integral for every scalar integral polynomial in an ordered matrix through size three | [v1](Yin_R_A1524_v1.md) |
+| [Yin_R_A1525](Yin_R_A1525_v1.md#finding) | Algebraic Brown atoms and residual logarithms from bounds along powers | [v1](Yin_R_A1525_v1.md) |
+| [Yin_R_A1526](Yin_R_A1526_v1.md#finding) | Lower bound by primitive Smith factors, with the two paired flags and the limit of their compressions | [v1](Yin_R_A1526_v1.md) |
+| [Yin_R_A1527](Yin_R_A1527_v1.md#finding) | Sharp infima and the arithmetic criterion from two by two polynomial matrices | [v1](Yin_R_A1527_v1.md) |
+| [Yin_R_A1528](Yin_R_A1528_v1.md#finding) | Integral polynomial matrices of arbitrary dimensions in the ordered and diagonal product cases | [v1](Yin_R_A1528_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

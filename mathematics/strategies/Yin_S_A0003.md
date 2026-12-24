@@ -249,6 +249,7 @@ If the pair maps onto \(\mathbb Z\wr\mathbb Z\) with \(u\) at the origin and \(v
 For rank deficiency \(d\) at size \(n\le3\), a zero rectangle with side lengths summing to \(n+d\) exists after separate rational changes in the two variables.
 [C1558](../claims/Yin_C_A1558_v1.md#decision-reviewed-truncated-equations) removes one level from the corresponding truncated equations with exactly \(d\) free variables.
 By [C1559](../claims/Yin_C_A1559_v1.md#decision-reviewed-ordered-equalizers) every matrix over the equalizer of one such ordered matrix has rational support projections and integer rank.
+[C1568](../claims/Yin_C_A1568_v1.md#decision-reviewed-polynomial-matrices) gives integer rank for arbitrary Gaussian integer polynomial matrices of the sixteen translate test through constant rank three, including singular polynomials.
 Does the same rationality persist for a multiplier using two different ordered matrices when the truncations of the combined equations have no such zero rectangle?
 Can one obtain a fractional kernel test of bounded size over a subgroup of arbitrary finite index using a cover with a real character?
 

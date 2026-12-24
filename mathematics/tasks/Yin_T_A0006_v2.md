@@ -564,8 +564,16 @@ For the further marked quotient onto \(\mathbb Z\wr\mathbb Z\), [C1556](../claim
 [C1559](../claims/Yin_C_A1559_v1.md#statement) also gives finiteness of the integral off zero for all polynomial matrices in one such ordered matrix, including singular evaluations.
 [C1563](../claims/Yin_C_A1563_v1.md#statement) proves the sign for a Gaussian integer polynomial acting injectively on the image of another polynomial.
 [C1564](../claims/Yin_C_A1564_v1.md#statement) gives the uniform bound zero for all scalar Gaussian integer polynomials of that matrix, including roots cutting through a Jordan chain.
-This last assertion concerns finiteness without a uniform bound.
+[C1568](../claims/Yin_C_A1568_v1.md#statement) proves the same bound for every rectangular Gaussian integer polynomial matrix in this one matrix, and for polynomial matrices in \(I+A D\) above through constant rank three.
 The general torsion-free questions remain open.
+
+## All polynomial matrices in one operator
+
+For \(X\) in the logarithmic ring of a finite tracial algebra, [C1566](../claims/Yin_C_A1566_v1.md#statement) gives finiteness of the integral off zero for all Gaussian integer polynomial matrices in \(X\) exactly when it holds for scalar polynomials.
+For a uniform bound without any restriction on the coefficients or degrees, [C1567](../claims/Yin_C_A1567_v1.md#statement) gives an exact two by two test.
+If these matrices have a common finite lower bound, the infimum over all rectangular matrices of rank \(q\) before evaluation is \(q\) times the scalar infimum.
+The [normal example](../claims/Yin_C_A1567_v1.md#scalar-tests-do-not-suffice) separates the uniform scalar and matrix bounds for general \(X\).
+These tests concern a single operator and do not compare unrelated group generators.
 
 ## Current decision
 
