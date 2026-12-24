@@ -1594,6 +1594,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1614](Yin_R_A1614_v1.md#finding) | Bernoulli lower bounds and small spectral values on the free group | [v1](Yin_R_A1614_v1.md) |
 | [Yin_R_A1615](Yin_R_A1615_v1.md#finding) | Invariant product lower probabilities, integral columns and inverse moments | [v1](Yin_R_A1615_v1.md) |
 | [Yin_R_A1616](Yin_R_A1616_v1.md#finding) | Inverse diagonal moments on Bernoulli sites of two free factors | [v1](Yin_R_A1616_v1.md) |
+| [Yin_R_A1617](Yin_R_A1617_v1.md#finding) | Sharp expected rank bound for sampled translates | [v1](Yin_R_A1617_v1.md) |
+| [Yin_R_A1618](Yin_R_A1618_v1.md#finding) | Kernel dimension after independent erasure on a free product | [v1](Yin_R_A1618_v1.md) |
+| [Yin_R_A1619](Yin_R_A1619_v1.md#finding) | Variational formula for sampled nullity on a free product | [v1](Yin_R_A1619_v1.md) |
+| [Yin_R_A1620](Yin_R_A1620_v1.md#finding) | Retention threshold for two free factors | [v1](Yin_R_A1620_v1.md) |
+| [Yin_R_A1621](Yin_R_A1621_v1.md#finding) | Sparse nullity and the strict retention gain on a torsion-free factor | [v1](Yin_R_A1621_v1.md) |
+| [Yin_R_A1622](Yin_R_A1622_v1.md#finding) | Inverse diagonals under strictly subcritical Bernoulli restriction | [v1](Yin_R_A1622_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

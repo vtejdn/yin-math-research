@@ -167,6 +167,11 @@ The [conditional Gram matrix of C1644](../claims/Yin_C_A1644_v1.md#conditional-l
 For integral matrices [C1655](../claims/Yin_C_A1655_v1.md#decision-reviewed-percolation-bound) identifies existence of an invariant independent sample of positive probability inside the selection with absence of finite column relations.
 The row of two free differences meets that test while its Hilbert kernel has trace one.
 Thus even quantitative control of inverse moments on small independent samples leaves open the transition to the full input.
+For a scalar projection [C1657](../claims/Yin_C_A1657_v1.md#decision-reviewed-sampled-rank) bounds the expected dimension lost to dependencies, with equality at interior probabilities only for parallel classes on finite cosets.
+[C1661](../claims/Yin_C_A1661_v1.md#decision-reviewed-cubic-nullity) removes the quadratic contribution on a torsion-free group with a uniform cubic remainder at fixed trace.
+The left and right derivatives of this dimension distinguish square summable relations from membership in the closed span by [C1659 (1)](../claims/Yin_C_A1659_v1.md#both-derivatives).
+Its [exact formula for two factors](../claims/Yin_C_A1659_v1.md#decision-reviewed-free-sum-nullity) reduces the entire nullity function of their positive sum to a maximum involving the two individual functions.
+Can independent restrictions of a projection coming from a matrix of hypothetical fractional rank have a jump in the probability of a relation below full retention?
 If every selected component is finite, [C1645](../claims/Yin_C_A1645_v1.md#decision-reviewed-graph-cuts) now gives finite relations for all omissions and finite preimages of finitely supported vectors in the closed range.
 A uniform component bound gives a group-ring inner inverse and puts the orthogonal kernel projection in the division closure.
 When the range is dense, solving for the root coordinates already gives a group-ring right inverse without the uniform bound.

@@ -130,8 +130,12 @@ The optimal invariant lower probability can still be positive by the [two free f
 Its finite propagation variant has rational coefficients needing denominators.
 For integral columns [C1655](../claims/Yin_C_A1655_v1.md#decision-reviewed-percolation-bound) gives a positive invariant lower probability on every finite scale in the absence of finite relations.
 The corresponding independent restrictions have explicit exterior inverse bounds, while [C1656](../claims/Yin_C_A1656_v1.md#decision-reviewed-branch-energies) gives power bounds below the geometric mean of the support traces for two free factors even without finite propagation.
-Determine whether such powers persist up to every retention probability below one when the two support traces sum to one.
-The dependence on the deletion probability would still be needed for the unweighted integral.
+[C1657](../claims/Yin_C_A1657_v1.md#decision-reviewed-sampled-rank) bounds the sampled rank sharply by the trace, and [C1658](../claims/Yin_C_A1658_v1.md#decision-reviewed-branch-nullity) evaluates the nullity of the free sum at the actual probabilities of zero energy on the two branches.
+[C1659](../claims/Yin_C_A1659_v1.md#decision-reviewed-free-sum-nullity) gives the same answer by maximizing over a single parameter.
+[C1660](../claims/Yin_C_A1660_v1.md#decision-reviewed-retention-threshold) obtains an injectivity threshold from the two support traces, with equality for subgroup averages and a strict gain on torsion-free groups below total trace one by [C1661](../claims/Yin_C_A1661_v1.md#decision-reviewed-cubic-nullity).
+[C1662](../claims/Yin_C_A1662_v1.md#decision-reviewed-subcritical-inverse) gives finite inverse trace and all moments of the inverse diagonal below the exact threshold, in particular at every retention probability below one when the traces sum to one.
+Test whether these diagonal bounds control the full inverse moments after any additional positive deletion.
+The dependence on the deletion probability is still needed for the unweighted integral.
 
 [C1447](../claims/Yin_C_A1447_v1.md#decision-reviewed-window-increments) recovers the regularized determinant on any group by finite sets of rows, with an explicit error depending only on the norm bound, column count, radius and regularization.
 [C1461](../claims/Yin_C_A1461_v1.md#decision-reviewed-deletion-moments) gives a bounded error down to reciprocal radius for local choices of subsets matching a finite list of trace moments.
