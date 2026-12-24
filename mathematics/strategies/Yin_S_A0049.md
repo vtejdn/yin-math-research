@@ -314,6 +314,14 @@ For a direct order argument, the required invariant extension cannot be assumed 
    Seek an arithmetic lower bound on the energy at one such spacing or construct integral columns whose endpoint is large relative to the output at every spacing.
    A fixed trial compares only one finite inverse sum.
 
+   [C1504](../claims/Yin_C_A1504_v1.md#decision-reviewed-affiliated-similarity) permits arbitrary affiliated changes of basis between elements of the logarithmic ring.
+   [C1505](../claims/Yin_C_A1505_v1.md#decision-reviewed-inverse-gram) constructs all Brown projections in the original algebra, and [C1506](../claims/Yin_C_A1506_v1.md#decision-reviewed-power-spaces) proves invariance of both power growth spaces even without a logarithmic hypothesis.
+   For an extension of a unitary by a scaled copy, [C1507](../claims/Yin_C_A1507_v1.md#decision-reviewed-growth-obstruction) detects divergence by coincidence of these spaces throughout the radial gap.
+   This rules out every affiliated similarity to a logarithmically integrable operator in that case, even after trace-preserving enlargement.
+   Uniform bounds require a common scaling for which the two projections stay apart in operator norm.
+   The decisive issue is whether an integral Gram inverse on a torsion-free group forces such separation for the dyadic free unitary.
+   The two diagonal blocks by themselves cannot ensure it.
+
 ## Evidence Pointers
 
 - Amortized pencil heights, row-sum-$\le 3$ invertible equivalence, and unrestricted / sparse-pencil refutations: [C769](../claims/Yin_C_A0769_v1.md#decision-reviewed-pencil-height) ([R721](../audits/reviews/Yin_R_A0721_v1.md#finding)), [C773](../claims/Yin_C_A0773_v1.md#decision-reviewed-invertible-limit) ([R725](../audits/reviews/Yin_R_A0725_v1.md#finding)), [C774](../claims/Yin_C_A0774_v1.md#decision-reviewed-uniform-tests), [C781](../claims/Yin_C_A0781_v1.md#decision-reviewed-fixed-sparse), [C782](../claims/Yin_C_A0782_v1.md#decision-reviewed-logarithmic-loss), [C785](../claims/Yin_C_A0785_v1.md#decision-reviewed-signed-recovery), [C786](../claims/Yin_C_A0786_v1.md#decision-reviewed-many-primes), [C787](../claims/Yin_C_A0787_v1.md#decision-reviewed-superlinear-loss) ([R739](../audits/reviews/Yin_R_A0739_v1.md#finding)), [C791](../claims/Yin_C_A0791_v1.md#decision-reviewed-cost) ([R743](../audits/reviews/Yin_R_A0743_v1.md#finding)), [C792](../claims/Yin_C_A0792_v1.md#decision-reviewed-label-cost) ([R744](../audits/reviews/Yin_R_A0744_v1.md#finding)), [C1108](../claims/Yin_C_A1108_v1.md#decision-reviewed-divergence), [C1203](../claims/Yin_C_A1203_v1.md#decision-reviewed-integral-frames), and [C1222](../claims/Yin_C_A1222_v1.md#decision-reviewed-prescribed-depths).

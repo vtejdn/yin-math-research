@@ -58,6 +58,10 @@ The trace-preserving conditional expectation onto the center is the normal cente
 The exercise asks for its characterization using the \(L^2\)-closed convex hull of unitary conjugates.
 [C1219](../../../claims/Yin_C_A1219_v1.md#conditioning-a-matrix-observation) gives the averaging argument used there.
 
+On 23 December 2026 UTC I checked the statement of [Remark 9.1.7 on p. 142](../../../literature/pdf/AP18.pdf#page=148) on the existence of a faithful normal center-valued trace in every finite von Neumann algebra.
+This statement permits reduction to central summands with faithful normal tracial states even when the algebra has no such state.
+I did not inspect the further reference for its proof.
+
 ### Expectation as orthogonal projection
 
 On 22 December 2026 UTC I checked the definition, statement and projection argument in [§9.1, Theorem 9.1.2 and Remark 9.1.3, printed pp. 139–140](../../../literature/pdf/AP18.pdf#page=146).
