@@ -101,10 +101,14 @@ This gives a linear small singular mass bound for the projection restriction in 
 The integral of the excess small singular counts from restricting both sides at full rank is exactly half the sum of the two entropies, even for a divergent original logarithm.
 [C1633](../claims/Yin_C_A1633_v1.md#decision-reviewed-variational-minors) gives a variational formula for every smaller dimension, but the constant controlling the small singular mass grows with the parameter.
 [C1634](../claims/Yin_C_A1634_v1.md#decision-reviewed-entropy-rigidity) and [C1635](../claims/Yin_C_A1635_v1.md#decision-reviewed-conditional-minors) determine the optimal law from the equality case with independent uniform priorities, including the column selection given the rows.
-Can one make these optimal submatrices nested in the dimension and bound the logarithmic loss when more rows and columns enter?
+For the comparison between dimensions the required order is simultaneous inclusion of the input and output selections.
 [C1636](../claims/Yin_C_A1636_v1.md#decision-reviewed-single-site-rates) and [C1637](../claims/Yin_C_A1637_v1.md#decision-reviewed-clock-stabilization) compare conditional update rates and stabilize the finite evolutions at each site.
 [C1638](../claims/Yin_C_A1638_v1.md#decision-reviewed-invariant-coupling) now gives an invariant coupling with disagreement bounded by the trace norm, hence a monotone coupling when the kernels are ordered.
-Apply this once to the row kernels and again to the conditional column projections, and test whether the resulting order controls the logarithmic loss.
+[C1639](../claims/Yin_C_A1639_v1.md#decision-reviewed-conditional-deletions) and [C1640](../claims/Yin_C_A1640_v1.md#decision-reviewed-invariant-product-comparison) realize the Bernoulli lower and upper comparisons at the full determinant parameters on any countable group.
+A zero lower parameter alone supplies no control on the deleted mass.
+[C1641](../claims/Yin_C_A1641_v1.md#decision-reviewed-entropy-modulus) and [C1642](../claims/Yin_C_A1642_v1.md#decision-reviewed-increasing-minors) give the simultaneous order, with logarithmic loss given by the inverse dimension integral up to an explicit entropy error.
+For a single selected side [C1643](../claims/Yin_C_A1643_v1.md#stationary-equality-and-the-small-singular-values) improves the bound for the small singular mass to quadratic at finite scale.
+Test whether the [conditional insertion formula](../claims/Yin_C_A1644_v1.md#conditional-law) yields an arithmetic bound on this loss as the remaining sites enter.
 At full rank test first the case in which the selected submatrix has only finite connected components.
 
 [C1447](../claims/Yin_C_A1447_v1.md#decision-reviewed-window-increments) recovers the regularized determinant on any group by finite sets of rows, with an explicit error depending only on the norm bound, column count, radius and regularization.

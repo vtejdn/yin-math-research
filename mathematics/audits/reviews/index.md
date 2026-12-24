@@ -1576,6 +1576,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1596](Yin_R_A1596_v1.md#finding) | Single site rates and comparison under changes to the observed set | [v1](Yin_R_A1596_v1.md) |
 | [Yin_R_A1597](Yin_R_A1597_v1.md#finding) | Simultaneous stabilization of finite clock evolutions | [v1](Yin_R_A1597_v1.md) |
 | [Yin_R_A1598](Yin_R_A1598_v1.md#finding) | Conditional disagreement and the trace norm for invariant determinantal couplings | [v1](Yin_R_A1598_v1.md) |
+| [Yin_R_A1599](Yin_R_A1599_v1.md#finding) | Deletion rates for a normalized change of a determinantal kernel | [v1](Yin_R_A1599_v1.md) |
+| [Yin_R_A1600](Yin_R_A1600_v1.md#finding) | Invariant Bernoulli comparisons along a weighted resolvent | [v1](Yin_R_A1600_v1.md) |
+| [Yin_R_A1601](Yin_R_A1601_v1.md#finding) | Entropy comparison by ordering disagreements last | [v1](Yin_R_A1601_v1.md) |
+| [Yin_R_A1602](Yin_R_A1602_v1.md#finding) | Increasing optimal submatrices and their logarithms | [v1](Yin_R_A1602_v1.md) |
+| [Yin_R_A1603](Yin_R_A1603_v1.md#finding) | Inverse moments of determinantal column samples | [v1](Yin_R_A1603_v1.md) |
+| [Yin_R_A1604](Yin_R_A1604_v1.md#finding) | Conditional column distances and exterior moments of the sampled inverse | [v1](Yin_R_A1604_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

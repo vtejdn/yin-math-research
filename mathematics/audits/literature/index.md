@@ -773,3 +773,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Can22 unaudited discovery overview](Can22/readme.md#unaudited-discovery-overview) | The Bernoulli form of Pinsker's inequality with natural logarithms. |
 | [LT16 unaudited discovery overview](LT16/readme.md#unaudited-discovery-overview) | Monotone invariant couplings of determinantal processes on sofic groups and the trace norm question. |
 | [LP17b unaudited discovery overview](LP17b/readme.md#unaudited-discovery-overview) | Single and multiple point insertion for Poisson processes. |
+| [Che26b unaudited discovery overview](Che26b/readme.md#unaudited-discovery-overview) | Bernoulli domination by finite inclusion tests and invariant couplings at the determinant parameters on sofic groups. |
+| [MDK20 unaudited discovery overview](MDK20/readme.md#unaudited-discovery-overview) | Mean of the extended inverse of a sampled positive definite principal matrix. |
+| [GY05 unaudited discovery overview](GY05/readme.md#unaudited-discovery-overview) | Conditional intensities of determinantal processes and limits under exterior observations. |
+| [FSS21 unaudited discovery overview](FSS21/readme.md#unaudited-discovery-overview) | Mean inverse formula for finite determinantal sampling in kernel methods. |

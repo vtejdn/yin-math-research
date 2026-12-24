@@ -161,6 +161,9 @@ Can the probabilities of such relations be bounded through the dimensions on fin
 [C1632](../claims/Yin_C_A1632_v1.md#decision-reviewed-exact-rank-sampling) restricts both the inputs and outputs to random sets of trace dimension equal to the rank.
 The restricted operator is injective with dense range.
 The [graph selections of C1633](../claims/Yin_C_A1633_v1.md#decision-reviewed-variational-minors) realize all smaller dimensions with marginals defined by regularized support projections.
+[C1642](../claims/Yin_C_A1642_v1.md#decision-reviewed-increasing-minors) realizes all these choices by increasing selections.
+At finite parameter [C1643](../claims/Yin_C_A1643_v1.md#stationary-equality-and-the-small-singular-values) controls the trace of the inverse on the selected domain.
+The [conditional Gram matrix of C1644](../claims/Yin_C_A1644_v1.md#conditional-law) tests whether adding omitted sites gives an actual square summable relation.
 For a finite presentation, test whether the unselected columns can be expressed by finite relations once one controls the connected components on the selected sites.
 Such expressions could separate an algebraic kernel from a loss of rank visible only after taking the closure.
 [C1461](../claims/Yin_C_A1461_v1.md#decision-reviewed-deletion-moments) bounds the truncated logarithmic moment using one linear equation per degree on distributions of local column sets, without consistency with any global order.

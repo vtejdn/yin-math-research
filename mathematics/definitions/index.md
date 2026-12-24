@@ -15,6 +15,10 @@ Consumer links identify recorded statement uses, preserved proof versions or com
 [C1634](../claims/Yin_C_A1634_v1.md#statement) uses independent uniform priorities for the equality test and [C1635](../claims/Yin_C_A1635_v1.md#the-full-rank) defines the relative cost at full rank.
 [C1636](../claims/Yin_C_A1636_v1.md#statement) gives the single site rates for a change on a finite block and the inverse controlling their dependence on observations.
 [C1637](../claims/Yin_C_A1637_v1.md#statement) specifies the weighted comparison of finite evolutions, and [C1638](../claims/Yin_C_A1638_v1.md#statement) uses the sum of disagreement probabilities at orbit representatives for an invariant coupling.
+[C1639](../claims/Yin_C_A1639_v1.md#statement) defines the normalized direction of the kernel change in the [weighted resolvent of C1640](../claims/Yin_C_A1640_v1.md#statement).
+[C1641](../claims/Yin_C_A1641_v1.md#statement) uses conditional error probabilities to compare entropies, and [C1642](../claims/Yin_C_A1642_v1.md#statement) parametrizes the joint increasing sample by trace dimension.
+[C1643](../claims/Yin_C_A1643_v1.md#inverse-forms) defines the sampled inverse form and its exterior matrices.
+[C1644](../claims/Yin_C_A1644_v1.md#conditional-law) specifies the Gram matrix after removing the closed span of the selected exterior columns.
 
 ### Ends and free products
 
