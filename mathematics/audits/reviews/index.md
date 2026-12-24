@@ -1475,6 +1475,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1495](Yin_R_A1495_v1.md#finding) | The regular ring detected by a common witness on two lifts | [v1](Yin_R_A1495_v1.md) |
 | [Yin_R_A1496](Yin_R_A1496_v1.md#finding) | The equalizer of one affiliated operator and the finite-rank equation | [v1](Yin_R_A1496_v1.md) |
 | [Yin_R_A1497](Yin_R_A1497_v1.md#finding) | Rationality tests with one finite-rank commutator | [v1](Yin_R_A1497_v1.md) |
+| [Yin_R_A1498](Yin_R_A1498_v1.md#finding) | Independent review of ordered block selection and alternating sections | [v1](Yin_R_A1498_v1.md) |
+| [Yin_R_A1499](Yin_R_A1499_v1.md#finding) | Arithmetic bounds for ordered block selections in C1540 | [v1](Yin_R_A1499_v1.md) |
+| [Yin_R_A1500](Yin_R_A1500_v1.md#finding) | Independent review of diagonal changes at a commuting substitution | [v1](Yin_R_A1500_v1.md) |
+| [Yin_R_A1501](Yin_R_A1501_v1.md#finding) | Logarithmic bounds for a cyclic array of pairs of lifts | [v1](Yin_R_A1501_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

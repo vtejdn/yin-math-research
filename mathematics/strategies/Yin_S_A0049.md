@@ -353,7 +353,13 @@ For a direct order argument, the required invariant extension cannot be assumed 
    [C1535](../claims/Yin_C_A1535_v1.md#decision-reviewed-fixed-relations) removes the loss when the action fixes every lifted relator value, in particular when the kernel is centerless.
    It realizes the common action by a cyclic generator commuting with both lifts.
    When the action moves a lifted relator value this realization is impossible.
-   Test whether estimates on the individual central parts can remove the loss in this case, and whether one can control two different conjugation actions.
+   [C1539](../claims/Yin_C_A1539_v1.md#decision-reviewed-ordered-selection) selects the first independent row and column parts in any orders.
+   [C1540](../claims/Yin_C_A1540_v1.md#decision-reviewed-selected-logarithms) proves the same arithmetic lower bound on that compression by estimating sections of alternating products.
+   [C1541](../claims/Yin_C_A1541_v1.md#decision-reviewed-diagonal-comparison) charges a diagonal change of basis only the mean logarithms paired with the successive rank increments.
+   [C1542](../claims/Yin_C_A1542_v1.md#decision-reviewed-cycle-sign) therefore removes the entire loss in C1534, even for moved relation values.
+   It allows different actions on successive edges of a cycle with inner total action, keeping the same action for the two lifts at each edge.
+   Paths with the same starting and ending vertices occupy one matrix block.
+   Test whether allowing two different final vertices in one block already captures unrestricted determinants.
    A general group matrix still lacks a decomposition into such independent variables.
 
 ## Evidence Pointers
