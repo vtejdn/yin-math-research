@@ -265,8 +265,11 @@ For a torsion-free abelian kernel and at most \(s\ge2\) terms per level, [C1790]
 For fixed labels and action, [C1791](../claims/Yin_C_A1791_v1.md#decision-reviewed-orbit-count) gives every order below two.
 [C1792](../claims/Yin_C_A1792_v1.md#decision-reviewed-local-levels) bounds the logarithmic determinant error from relations of length at most \(R\) by \(C_s R^{-1/(2(s-1)^2)}\), with optimal order for \(s=2\).
 [C1798](../claims/Yin_C_A1798_v1.md#decision-reviewed-log-coupling) constructs common trigonometric approximations of sparse logarithms on subgroups with matching short relations.
-For monomial substitutions [C1799](../claims/Yin_C_A1799_v1.md#decision-reviewed-mahler-power) gives an error in logarithmic Mahler measure of order at most \(\log^2(2t)/t\), with \(t\) the ratio of shortest new relation to support diameter.
-The power is sharp even with three fixed exponents and varying integral coefficients.
+[C1802](../claims/Yin_C_A1802_v1.md#decision-reviewed-relative-translations) gives a sharp relative small-value estimate under a short translation.
+[C1803](../claims/Yin_C_A1803_v1.md#decision-reviewed-conditional-drift) uses symmetric differences to bound the absolute conditional drift in mean by the reciprocal of the tested length.
+For monomial substitutions [C1799 v2](../claims/Yin_C_A1799_v2.md#decision-reviewed-sharp-mahler) gives an error in logarithmic Mahler measure of order at most \(1/t\), with \(t\) the ratio of shortest new relation to support diameter.
+The same order works for convex Lipschitz tests of several logarithms, although the mean absolute change of two logarithms under any joint coupling can cost an additional factor \(\log t\).
+A trinomial with three fixed exponents and varying integral coefficients forces the order \(1/t\) for the mean.
 [C1800](../claims/Yin_C_A1800_v1.md#decision-reviewed-uniform-orbits) bounds the number of distinct orbit points in a box of \(r\) arbitrary labels by \(O_r(M^{r-1}\log(2M))\) for radius \(M\).
 Together these estimates give [C1801](../claims/Yin_C_A1801_v1.md#decision-reviewed-three-per-level), with uniform moments of every order below \(1/(1-1/(2(s-2)))\) for \(s\ge3\) and determinant error of order at most \(R^{-1/(2(s-2))}\) up to logarithms.
 For three terms per level the supremum of the uniform moment orders is exactly two.
