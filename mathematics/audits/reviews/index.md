@@ -1612,6 +1612,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1632](Yin_R_A1632_v1.md#finding) | Logarithmic deficit and negative moments for a Fourier interval | [v1](Yin_R_A1632_v1.md) |
 | [Yin_R_A1633](Yin_R_A1633_v1.md#finding) | Correction of a regularized interpolant by interval enlargement | [v1](Yin_R_A1633_v1.md) |
 | [Yin_R_A1634](Yin_R_A1634_v1.md#finding) | Spectral mass through critical sampling of an interval | [v1](Yin_R_A1634_v1.md) |
+| [Yin_R_A1635](Yin_R_A1635_v1.md#finding) | Resolvent and logarithm identities for free product compression | [v1](Yin_R_A1635_v1.md) |
+| [Yin_R_A1636](Yin_R_A1636_v1.md#finding) | A common scale at critical sampling on a free product | [v1](Yin_R_A1636_v1.md) |
+| [Yin_R_A1637](Yin_R_A1637_v1.md#finding) | Median scale and critical resolvent traces | [v1](Yin_R_A1637_v1.md) |
+| [Yin_R_A1638](Yin_R_A1638_v1.md#finding) | Critical negative and logarithmic moments under the change of shift | [v1](Yin_R_A1638_v1.md) |
+| [Yin_R_A1639](Yin_R_A1639_v1.md#finding) | Critical sampling for sums of interval projections on free generators | [v1](Yin_R_A1639_v1.md) |
+| [Yin_R_A1640](Yin_R_A1640_v1.md#finding) | Exact critical loss for positive interval multipliers | [v1](Yin_R_A1640_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

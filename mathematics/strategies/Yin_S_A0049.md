@@ -143,8 +143,13 @@ With only one frequency interval on the integer line [C1670](../claims/Yin_C_A16
 The [simultaneous interpolation bound](../claims/Yin_C_A1671_v1.md#decision-reviewed-simultaneous-interpolation) and [C1672](../claims/Yin_C_A1672_v1.md#decision-reviewed-logarithm-and-moments) give logarithmic growth of the deficit in the reciprocal density gap on both sides.
 [C1673](../claims/Yin_C_A1673_v1.md#decision-reviewed-interpolation-correction) permits correction of a regularized interpolant by enlarging the interval, and [C1674](../claims/Yin_C_A1674_v1.md#decision-reviewed-interval-spectrum) gives spectral mass of order \(1/T\) below \(e^{-T}\) at equality.
 These examples concern random restrictions of projections outside the integral group ring.
-For a sum from two factors, test whether the critical logarithm is finite after accounting for the individual losses on their ranges at the combined density.
-In particular determine whether the two branch energies at a small positive shift concentrate on a common scale and how that scale depends on the individual spectra.
+For two free factors [C1675](../claims/Yin_C_A1675_v1.md#decision-reviewed-free-compression-traces) expresses the regularized dimension and logarithm by two traces on the cosets and a shared site term.
+Under strict inequalities inside both nullity formulas, [C1676](../claims/Yin_C_A1676_v1.md#decision-reviewed-common-scale) puts the logarithms of the two incoming weights within a tight family about the logarithm of their common median.
+When one factor has no parallel root column [C1677](../claims/Yin_C_A1677_v1.md#decision-reviewed-critical-resolvent) controls the lower tails on that scale and [C1678](../claims/Yin_C_A1678_v1.md#decision-reviewed-critical-moments) transfers moment tests from the two individual range spaces.
+For at least two intervals on distinct free generators [C1679](../claims/Yin_C_A1679_v1.md#decision-reviewed-free-intervals) gives a finite negative moment of some positive order at the sum of their lengths.
+The critical logarithm for arbitrary multipliers with those supports is [the sum of the individual logarithms and the finite contribution for the weighted projections](../claims/Yin_C_A1680_v1.md#decision-reviewed-weighted-intervals).
+Test whether the relative change of the logarithm can be controlled as an operator even when the two individual traces are infinite.
+For integral columns this would measure the cost of changing their metric without any assumption that the unknown logarithm is integrable.
 
 [C1447](../claims/Yin_C_A1447_v1.md#decision-reviewed-window-increments) recovers the regularized determinant on any group by finite sets of rows, with an explicit error depending only on the norm bound, column count, radius and regularization.
 [C1461](../claims/Yin_C_A1461_v1.md#decision-reviewed-deletion-moments) gives a bounded error down to reciprocal radius for local choices of subsets matching a finite list of trace moments.

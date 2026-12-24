@@ -178,6 +178,7 @@ These arguments yield [the maximum possible sampled rank on all countable torsio
 For the corresponding conclusion on a general torsion-free group, a finite column relation annihilating the projection is already an obstruction at every positive retention probability.
 For positive sums on free products of countable torsion-free abelian groups [C1669](../claims/Yin_C_A1669_v1.md#decision-reviewed-abelian-free-sums) gives the maximum sampled rank for every probability, even with countably many summands.
 At total support trace below one, the critical restriction is injective with infinite inverse diagonal almost surely on every retained site.
+More generally [C1676](../claims/Yin_C_A1676_v1.md#decision-reviewed-common-scale) shows that the absence of an interior maximizer in either of the two nullity formulas at the sum of the support traces forces tightness of the logarithms of both branch weights about a common median.
 Determine what the maximum sampled rank test for arbitrary scalar projections would imply for zero divisors and matrices of fractional rank.
 If every selected component is finite, [C1645](../claims/Yin_C_A1645_v1.md#decision-reviewed-graph-cuts) now gives finite relations for all omissions and finite preimages of finitely supported vectors in the closed range.
 A uniform component bound gives a group-ring inner inverse and puts the orthogonal kernel projection in the division closure.
