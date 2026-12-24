@@ -789,3 +789,6 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Sau02 unaudited discovery overview](Sau02/readme.md#unaudited-discovery-overview) | Trace of rational series, algebraic Cauchy transforms and Novikov–Shubin invariants for virtually free groups. |
 | [KMPZ25 unaudited discovery overview](KMPZ25/readme.md#unaudited-discovery-overview) | Limiting adjacency eigenvalues of finite graphs under repeated edge subdivision. |
 | [WZ22 unaudited discovery overview](WZ22/readme.md#unaudited-discovery-overview) | Weighted spectral radius on balls of a universal covering tree and tests on nonbacktracking walks. |
+| [Kra99 unaudited discovery overview](Kra99/readme.md#unaudited-discovery-overview) | The Desnanot–Jacobi identity and condensation for ordinary determinants. |
+| [Naz93 unaudited discovery overview](Naz93/readme.md#unaudited-discovery-overview) | The Turán–Nazarov inequality on measurable sets and its circle specialization. |
+| [Dam01 unaudited discovery overview](Dam01/readme.md#unaudited-discovery-overview) | Kronecker's theorem on monic polynomials and the powers of their roots. |

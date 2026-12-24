@@ -1728,6 +1728,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1748](Yin_R_A1748_v1.md#finding) | The two circulation bounds under half-turn exchange | [v1](Yin_R_A1748_v1.md) |
 | [Yin_R_A1749](Yin_R_A1749_v1.md#finding) | Two optimal circulations outside four cyclic markings | [v1](Yin_R_A1749_v1.md) |
 | [Yin_R_A1750](Yin_R_A1750_v1.md#finding) | Reduction at the four exceptions to two inverse pairs | [v1](Yin_R_A1750_v1.md) |
+| [Yin_R_A1751](Yin_R_A1751_v1.md#finding) | Stationary weights and uniform logarithmic tails | [v1](Yin_R_A1751_v1.md) |
+| [Yin_R_A1752](Yin_R_A1752_v1.md#finding) | Uniform logarithmic tails on two cyclic levels | [v1](Yin_R_A1752_v1.md) |
+| [Yin_R_A1753](Yin_R_A1753_v1.md#finding) | Linear orbit counts and logarithmic moments below two | [v1](Yin_R_A1753_v1.md) |
+| [Yin_R_A1754](Yin_R_A1754_v1.md#finding) | Polynomial accuracy of the logarithm on two cyclic levels | [v1](Yin_R_A1754_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

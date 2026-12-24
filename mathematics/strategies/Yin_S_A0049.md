@@ -260,6 +260,11 @@ At girth ten this holds with four free cyclic classes at perimeter ten or four a
 For every torsion-free group [C9 v9](../claims/Yin_C_A0009_v9.md#decision-reviewed-one-fifth) bounds the mass of the closed singular interval \([0,1/100]\) by strictly less than one fifth for every signed trinomial.
 Can one obtain a logarithmic lower bound on the remaining markings, particularly \(b^2=a^3\) for \(1+a\pm b\), where the central estimate still allows a kernel of trace \(1/6\)?
 
+[C1789](../claims/Yin_C_A1789_v1.md#decision-reviewed-stationary-blocks) identifies the logarithm for stationary scalar weights on two levels of an infinite cyclic quotient and transfers fluctuation bounds to the small singular values.
+For a torsion-free abelian kernel and at most \(s\ge2\) terms per level, [C1790](../claims/Yin_C_A1790_v1.md#decision-reviewed-uniform-levels) gives uniform logarithmic moments of every order below \(1/(1-1/(2(s-1)^2))\).
+For fixed labels and action, [C1791](../claims/Yin_C_A1791_v1.md#decision-reviewed-orbit-count) gives every order below two.
+[C1792](../claims/Yin_C_A1792_v1.md#decision-reviewed-local-levels) bounds the logarithmic determinant error from relations of length at most \(R\) by \(C_s R^{-1/(2(s-1)^2)}\), with optimal order for \(s=2\).
+For a finite cyclic quotient the boundary phase may depend on the weights, so it remains to control cancellation of the two products.
 [C1447](../claims/Yin_C_A1447_v1.md#decision-reviewed-window-increments) recovers the regularized determinant on any group by finite sets of rows, with an explicit error depending only on the norm bound, column count, radius and regularization.
 [C1461](../claims/Yin_C_A1461_v1.md#decision-reviewed-deletion-moments) gives a bounded error down to reciprocal radius for local choices of subsets matching a finite list of trace moments.
 With a uniform positive lower bound on the selected distances to spans at every degree it excludes a kernel and bounds the ordinary logarithm.
