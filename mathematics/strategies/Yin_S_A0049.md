@@ -326,8 +326,14 @@ For a direct order argument, the required invariant extension cannot be assumed 
    [C1509](../claims/Yin_C_A1509_v1.md#decision-reviewed-flag-translation) translates Brown laws by arbitrary logarithmically integrable diagonal functions, giving [C1510](../claims/Yin_C_A1510_v1.md#decision-reviewed-joint-flags) on simultaneous triangular forms of commuting logarithmic operators in the original algebra.
    [C1511](../claims/Yin_C_A1511_v1.md#decision-reviewed-matrix-substitution) transfers full logarithms and inverse tests to the normal diagonal at every matrix size.
    The omitted-zero comparison requires equality of ranks, since even a square-zero operator can hide an infinite integral in the excess rank.
-   Test whether an independent coefficient algebra permits one nonnormal group variable with the three-term potential bound of C1503 to replace a central scalar in integral matrix polynomials.
-   Control the generic rank from above as well as below, especially with a common nonzero kernel at the two ends.
+   [C1512](../claims/Yin_C_A1512_v1.md#decision-reviewed-tensor-ranks) gives generic rank at nonnormal tensor variables when the joint Brown probability charges no proper algebraic hypersurface.
+   [C1513](../claims/Yin_C_A1513_v1.md#decision-reviewed-tensor-cost) computes the exact one-point logarithmic cost, and [C1514](../claims/Yin_C_A1514_v1.md#decision-reviewed-substitution-sections) removes the limiting nullity of the triangular sections even when it is never attained.
+   [C1515](../claims/Yin_C_A1515_v1.md#decision-reviewed-square-test) turns rectangular inputs into a square test by multiplying on both sides by the adjoint of one independent Haar evaluation.
+   [C1516](../claims/Yin_C_A1516_v1.md#decision-reviewed-weighted-centers) allows several test points, and [C1517](../claims/Yin_C_A1517_v1.md#decision-reviewed-signed-points) gives up to three Gaussian integer points at cost \(\log 2\) for the signed two-term sums, including the cyclic sixfold exception.
+   [C1518](../claims/Yin_C_A1518_v1.md#decision-reviewed-signed-polynomials) gives the full generic rank and an explicit omitted-zero bound for arbitrary matrix polynomials in one such sum over an independent group satisfying the determinant inequality.
+   In the one-point cases a constant coefficient of maximal rank instead permits an arbitrary coefficient group, with loss at most the degree times the rank times \(\log 2\) from that coefficient.
+   For several independent signed pairs, test different rates of approach to their scalar centers to avoid paying for a new rectangular compression at every step.
+   A general group matrix still lacks a decomposition into such independent variables.
 
 ## Evidence Pointers
 

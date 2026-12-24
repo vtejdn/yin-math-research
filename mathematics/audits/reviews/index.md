@@ -1448,6 +1448,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1468](Yin_R_A1468_v1.md#finding) | Translation of the Brown law along a triangular flag | [v1](Yin_R_A1468_v1.md) |
 | [Yin_R_A1469](Yin_R_A1469_v1.md#finding) | Simultaneous triangular forms of commuting logarithmically integrable operators | [v1](Yin_R_A1469_v1.md) |
 | [Yin_R_A1470](Yin_R_A1470_v1.md#finding) | Matrix rational substitution and the joint projections of scalar outputs | [v1](Yin_R_A1470_v1.md) |
+| [Yin_R_A1471](Yin_R_A1471_v1.md#finding) | Generic rank at nonnormal tensor variables | [v1](Yin_R_A1471_v1.md) |
+| [Yin_R_A1472](Yin_R_A1472_v1.md#finding) | Optimal logarithmic cost of substitution by an independent variable | [v1](Yin_R_A1472_v1.md) |
+| [Yin_R_A1473](Yin_R_A1473_v1.md#finding) | Finite sections and the mass at a singular substitution point | [v1](Yin_R_A1473_v1.md) |
+| [Yin_R_A1474](Yin_R_A1474_v1.md#finding) | A square test for rectangular substitutions over a group | [v1](Yin_R_A1474_v1.md) |
+| [Yin_R_A1475](Yin_R_A1475_v1.md#finding) | Finite scalar tests and substitution at several centers | [v1](Yin_R_A1475_v1.md) |
+| [Yin_R_A1476](Yin_R_A1476_v1.md#finding) | Scalar test points for a sum of two group elements | [v1](Yin_R_A1476_v1.md) |
+| [Yin_R_A1477](Yin_R_A1477_v1.md#finding) | Rank and determinant estimates for polynomials in a signed pair | [v1](Yin_R_A1477_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
