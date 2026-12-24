@@ -7,6 +7,13 @@ Consumer links identify recorded statement uses, preserved proof versions or com
 
 ## Group index
 
+### Kernel coordinates and finite covers
+
+[C1600](../claims/Yin_C_A1600_v1.md#statement) defines the row circuits, their displacement and the affine derivative on a kernel.
+[C1602](../claims/Yin_C_A1602_v1.md#tests-on-direct-powers) gives the alternating tensors detecting independence and [C1604](../claims/Yin_C_A1604_v1.md#trace-of-a-kernel-and-trace-of-a-coordinate) specifies the separate gaps for a whole kernel and one coordinate.
+[C1605](../claims/Yin_C_A1605_v1.md#supports-and-flows) defines relator flows and the selection of a matching by scores on a finite cover.
+[C1606](../claims/Yin_C_A1606_v1.md#colored-edges-and-circulations) gives the colored faces and circulation rule for a marked triangle quotient.
+
 ### Cosets and subgroup expectations
 
 [C1594](../claims/Yin_C_A1594_v1.md#statement) defines \(D[C]\) and the least coset of a nonzero rational element.

@@ -229,6 +229,15 @@ Under bounded scalar nilpotence [C1591](../claims/Yin_C_A1591_v1.md#decision-rev
 For arbitrary groups [C1593](../claims/Yin_C_A1593_v1.md#decision-reviewed-one-row-radius) uses a positive lower bound for the nonzero increments on a fixed list of one-row tests to choose the radius for exact grid transfer.
 Can the remaining small positive increments be detected on uniformly short tuples with finite abelianization?
 
+For A0004 [C1603](../claims/Yin_C_A1603_v1.md#decision-reviewed-single-moving-power) reduces the obstruction to one moving entry on a fixed finitely presented torsion-free group.
+Failure gives nullities \(\theta^{n+1}\) on replacing that entry by a signed \(n\)-th power of a fixed shift.
+Only equalities among the first three values are needed in the opposite direction.
+The obstruction is simultaneous agreement of a single rational contraction with several powers on nonzero subspaces, even though changing the phase removes every agreement.
+Can the geometry of the equality subspaces force an actual projection of fractional trace in the division closure without a computability hypothesis on that trace?
+[C1604](../claims/Yin_C_A1604_v1.md#decision-reviewed-two-coordinate-tests) separates the gap for total nullity, equivalent to A0004, from the gap for a coordinate on kernels of dimension one with an injective square complement, equivalent to marked rank continuity.
+The latter test only needs operator norm and a pair of conjugates of one large spectral projection.
+Both gaps follow from the gap on all individual coordinate traces and together imply A0003.
+
 [C1480](../claims/Yin_C_A1480_v1.md#decision-reviewed-cyclic-sections) identifies the interval convergence assertion for all finite presentations that would imply A0004 via C1396.
 [C1482](../claims/Yin_C_A1482_v1.md#decision-reviewed-path-tests) tests the ranks in A0004 and the uniform logarithmic assertion for torsion-free groups on the same sequence of sections of gapped matrices.
 The first test uses the exact zero modes.
@@ -256,6 +265,8 @@ With a normal subgroup and three occupied cosets in a quotient of this kind, [C1
 [C1501](../claims/Yin_C_A1501_v1.md#decision-reviewed-small-covers) covers every nonzero real character on a subgroup of index at most four, with just four possible lines at index five after normalization.
 On those lines [C1502](../claims/Yin_C_A1502_v1.md#decision-reviewed-three-paths) multiplies any positive kernel dimension by at least five on another triple with the same block size.
 Thus [C1503](../claims/Yin_C_A1503_v1.md#decision-reviewed-three-term-descent) excludes a kernel when each two-generator subgroup has such a small cover or a nontrivial ordered coset set.
+[C1605](../claims/Yin_C_A1605_v1.md#decision-reviewed-relator-flows) permits arbitrary square supports when the relator flows in a large cover have sufficiently small dimension, even for torsion-free degree groups with all subgroups of prescribed bounded index having finite abelianization.
+[C1606](../claims/Yin_C_A1606_v1.md#decision-reviewed-triangle-quotients) gives unique products and affiliated invertibility for every triple with infinite order differences mapping to the standard marking of a Euclidean or hyperbolic triangle group.
 [C1526](../claims/Yin_C_A1526_v1.md#decision-reviewed-fixed-weights) extends invertibility to a sum of successive ordered products of varying homogeneous pairs in the same two quotient degrees.
 Only the constant and last coefficient matrices over the kernel must be invertible, while the two blocks making up each pair must be homogeneous units.
 [C1533](../claims/Yin_C_A1533_v1.md#decision-reviewed-central-ranks) evaluates polynomial and rational ranks for commuting variables with uniformly diffuse Brown laws on the central parts of the coefficient algebra.

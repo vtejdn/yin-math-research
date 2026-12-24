@@ -633,6 +633,18 @@ For arbitrary groups [C1599](../claims/Yin_C_A1599_v1.md#decision-reviewed-negat
 At each positive scale where the specified negative pairings fail to generate the full input groupoid, the spectral mass is controlled by one of finitely many positive matrices with fewer terms.
 Both questions reduce to the integral on the scales with full generation.
 
+For exact kernels [C1600](../claims/Yin_C_A1600_v1.md#decision-reviewed-affine-kernels) compares a signed sum of squared affine displacements with the displacements in the row circuits.
+[C1602](../claims/Yin_C_A1602_v1.md#decision-reviewed-circuit-quantiles) gives constants from fixed spectral quantiles, polynomial in the coefficient height for locally indicable groups.
+By [C1604](../claims/Yin_C_A1604_v1.md#decision-reviewed-two-coordinate-tests) uniformity over torsion-free groups is equivalent to the conjunction of integer ranks in finite presentations and marked rank continuity.
+This is necessary for the uniform logarithmic assertion.
+
+## Selection in large finite covers
+
+[C1605](../claims/Yin_C_A1605_v1.md#decision-reviewed-relator-flows) gives a logarithmic lower bound with arbitrary invertible homogeneous blocks of integrable logarithm under a dimension hypothesis on the relator flows of one cover.
+The examples include torsion-free groups for which the least index of a subgroup admitting a nonzero character grows without bound.
+[C1606](../claims/Yin_C_A1606_v1.md#decision-reviewed-triangle-quotients) gives a lower bound for three homogeneous terms with pairwise differences of infinite order whose normalized degrees map to the standard pair of any triangle group with \(1/p+1/q+1/r\le1\).
+In particular this gives the nonnegative full logarithm for scalar trinomials with nonzero Gaussian integer coefficients in that class.
+
 ## Current decision
 
 [Selected decision](#decision-reopened-lower-bounds)

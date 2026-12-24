@@ -1537,6 +1537,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1557](Yin_R_A1557_v1.md#finding) | Uniform logarithmic bounds after subgroup expectations and positive elimination | [v1](Yin_R_A1557_v1.md) |
 | [Yin_R_A1558](Yin_R_A1558_v1.md#finding) | Computing the least coset without a named representative | [v1](Yin_R_A1558_v1.md) |
 | [Yin_R_A1559](Yin_R_A1559_v1.md#finding) | Kernel support and scales of logarithmic loss from negative coefficient pairings | [v1](Yin_R_A1559_v1.md) |
+| [Yin_R_A1560](Yin_R_A1560_v1.md#finding) | Affine displacements on the kernel of a finite system | [v1](Yin_R_A1560_v1.md) |
+| [Yin_R_A1561](Yin_R_A1561_v1.md#finding) | Optimal displacement for the three markings of C1601 | [v1](Yin_R_A1561_v1.md) |
+| [Yin_R_A1562](Yin_R_A1562_v1.md#finding) | Fixed spectral quantiles and displacement estimates | [v1](Yin_R_A1562_v1.md) |
+| [Yin_R_A1563](Yin_R_A1563_v1.md#finding) | A single moving power and the integer rank tests | [v1](Yin_R_A1563_v1.md) |
+| [Yin_R_A1564](Yin_R_A1564_v1.md#finding) | The two kernel projection gaps and uniform affine comparison | [v1](Yin_R_A1564_v1.md) |
+| [Yin_R_A1565](Yin_R_A1565_v1.md#finding) | Relator flows, matching selection and alternating quotients | [v1](Yin_R_A1565_v1.md) |
+| [Yin_R_A1566](Yin_R_A1566_v1.md#finding) | Three terms over a marked triangle quotient | [v1](Yin_R_A1566_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

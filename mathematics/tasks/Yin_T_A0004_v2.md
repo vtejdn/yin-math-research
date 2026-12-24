@@ -110,6 +110,19 @@ In this test one may further require the marked quotient onto \(\mathbb Z\wr\mat
 [C1556](../claims/Yin_C_A1556_v1.md#statement) then characterizes singularity in size three by separate rational row and column changes, including the case of two full coefficient ranks.
 A kernel of dimension strictly between zero and one in the indicated test requires \(\operatorname{rank} A\ge4\).
 
+## A single varying power
+
+Fix the universal finitely presented torsion-free group in [C413](../claims/Yin_C_A0413_v1.md#two-elements-of-a-finitely-presented-group).
+By [C1603](../claims/Yin_C_A1603_v1.md#decision-reviewed-single-moving-power) the question is equivalent to requiring that among
+\[
+          \nu(B-E_{ij}v),\quad \nu(B-E_{ij}v^2),\quad \nu(B-E_{ij}v^3)
+\]
+at least two values coincide for every integral square matrix \(B\), position \((i,j)\) and nonidentity group element \(v\) there.
+Here \(\nu\) is the summed kernel trace.
+Failure would give fixed data with \(\nu(B-E_{ij}v^n)=\theta^{n+1}\) for all \(n\ge1\) and some \(0<\theta<1/2\), even with at most three terms per row and column.
+Thus a gap above zero in the total kernel trace at each fixed integral complexity is equivalent to the question.
+[C1604](../claims/Yin_C_A1604_v1.md#decision-reviewed-two-coordinate-tests) separates this gap from the one for a coordinate on kernels of dimension one with an injective complement, which detects continuity on all torsion-free marked groups.
+
 ## Current decision
 
 [Selected decision](#decision-corrected-evidence)
