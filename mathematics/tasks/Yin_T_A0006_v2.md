@@ -622,6 +622,17 @@ The logarithmic list stays fixed, though the tests used from it can change with 
 A positive lower bound for the nonzero increments on a fixed list of one-row rank tests on the input group determines a radius where exact agreement on the subgroup tests gives the full integral bound.
 No such uniform positive lower bound has been shown for all torsion-free markings.
 
+## Subgroup expectations and Fourier coefficients
+
+For a locally indicable quotient and a subgroup containing its kernel, [C1596](../claims/Yin_C_A1596_v1.md#decision-reviewed-finite-support-formulas) computes the support of an expected range projection by a finite join.
+Under a fixed bound on scalar nilpotence, [C1597](../claims/Yin_C_A1597_v1.md#decision-reviewed-positive-expectations) gives a computable finite list of kernel tests controlling negative logarithmic integrals after repeated subgroup expectations, positive sums and Schur complements.
+In particular for locally indicable groups and Gaussian integer parameters the loss is at most logarithmic in the parameter bound for a fixed construction.
+[C1598](../claims/Yin_C_A1598_v1.md#decision-reviewed-computable-least-cosets) computes the least quotient coset of a bounded transform by finitely many kernel tests without taking any Fourier coefficients as input.
+
+For arbitrary groups [C1599](../claims/Yin_C_A1599_v1.md#decision-reviewed-negative-arrows) detects the groupoid of the kernel projection using only negative Fourier pairings on the support of a positive input.
+At each positive scale where the specified negative pairings fail to generate the full input groupoid, the spectral mass is controlled by one of finitely many positive matrices with fewer terms.
+Both questions reduce to the integral on the scales with full generation.
+
 ## Current decision
 
 [Selected decision](#decision-reopened-lower-bounds)

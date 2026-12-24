@@ -1531,6 +1531,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1551](Yin_R_A1551_v1.md#finding) | Central supports and projection representatives in a bounded word ball | [v1](Yin_R_A1551_v1.md) |
 | [Yin_R_A1552](Yin_R_A1552_v1.md#finding) | Clipped logarithms on subgroups generated in a bounded word ball | [v1](Yin_R_A1552_v1.md) |
 | [Yin_R_A1553](Yin_R_A1553_v1.md#finding) | Finite tests and a radius from one-row rank increments | [v1](Yin_R_A1553_v1.md) |
+| [Yin_R_A1554](Yin_R_A1554_v1.md#finding) | Least cosets under arbitrary intersections and extensions | [v1](Yin_R_A1554_v1.md) |
+| [Yin_R_A1555](Yin_R_A1555_v1.md#finding) | Double cosets and coset intersections with semisimple coefficients | [v1](Yin_R_A1555_v1.md) |
+| [Yin_R_A1556](Yin_R_A1556_v1.md#finding) | Finite formulas for the support of a subgroup expectation | [v1](Yin_R_A1556_v1.md) |
+| [Yin_R_A1557](Yin_R_A1557_v1.md#finding) | Uniform logarithmic bounds after subgroup expectations and positive elimination | [v1](Yin_R_A1557_v1.md) |
+| [Yin_R_A1558](Yin_R_A1558_v1.md#finding) | Computing the least coset without a named representative | [v1](Yin_R_A1558_v1.md) |
+| [Yin_R_A1559](Yin_R_A1559_v1.md#finding) | Kernel support and scales of logarithmic loss from negative coefficient pairings | [v1](Yin_R_A1559_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

@@ -65,6 +65,10 @@ This does not decide whether the radical itself vanishes.
 For arbitrary subgroups of a locally indicable group, [C1435](../claims/Yin_C_A1435_v1.md#decision-reviewed-pure-double-cosets) preserves independence on all double cosets after tensoring with any module for the diagonal action.
 For a locally indicable quotient with finite rank denominator on the kernel, [C1436](../claims/Yin_C_A1436_v1.md#decision-reviewed-finite-denominator) preserves that denominator exactly and transfers equality of the division and regular closures.
 Its intermediate crossed product maps stably flatly to the regular closure.
+[C1594](../claims/Yin_C_A1594_v1.md#decision-reviewed-least-cosets) gives a least supporting coset in each Hughes-free division ring on a locally indicable group, unchanged by a compatible coefficient extension.
+[C1595](../claims/Yin_C_A1595_v1.md#decision-reviewed-semisimple-cosets) gives the double coset injection, higher Tor vanishing and arbitrary intersections on the semisimple blocks of C1436.
+Under bounded scalar nilpotence [C1596](../claims/Yin_C_A1596_v1.md#decision-reviewed-finite-support-formulas) proves intersection and injective multiplication with the affiliated algebra for every subgroup containing the kernel.
+[C1598](../claims/Yin_C_A1598_v1.md#decision-reviewed-computable-least-cosets) computes a least quotient coset and an expression over its translate from finitely many kernel tests.
 [C1442](../claims/Yin_C_A1442_v1.md#decision-reviewed-relative-flatness) extends derivations across this map and compares the two graph resolutions.
 For quotients built from locally indicable and finite groups by extensions, graphs and directed unions, [C1443](../claims/Yin_C_A1443_v1.md#decision-reviewed-quotient-filtrations) obtains relative stable flatness, closure ascent and both directions of filtration agreement at a finite denominator on the total group.
 In this hierarchy, [C1444](../claims/Yin_C_A1444_v1.md#decision-reviewed-local-denominators) obtains closure equality and stable flatness of the complex group algebra map when each finitely generated subgroup has a finite rank denominator.
