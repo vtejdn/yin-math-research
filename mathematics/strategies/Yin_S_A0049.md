@@ -194,6 +194,12 @@ Thus [C1740](../claims/Yin_C_A1740_v1.md#decision-reviewed-sharp-exponents) give
 These exponents control a fixed matrix and do not give a lower bound uniform in arbitrary word lengths.
 Test whether a power depending only on the number of terms is possible, and how the coefficient test behaves on products of free groups.
 
+The free group [edge determinant formula in C1743](../claims/Yin_C_A1743_v1.md#decision-reviewed-edge-quotient) gives [effective semialgebraic tests in C1744](../claims/Yin_C_A1744_v1.md#decision-reviewed-exact-determinants) for both determinants of rational matrices.
+[C1745](../claims/Yin_C_A1745_v1.md#decision-reviewed-weighted-powers) controls both singular tails using only the nonzero values of finitely many polynomial tests for domain and rank.
+Consequently [C1746](../claims/Yin_C_A1746_v1.md#decision-reviewed-central-markings) permits arbitrary additional torsion-free abelian markings in a direct factor, with uniform powers independent of their lengths.
+For algebraic input [C1747](../claims/Yin_C_A1747_v1.md#decision-reviewed-central-extrema) computes the optimal bound over these markings to any prescribed precision by testing cyclic markings.
+The remaining product question includes replacing this central factor by a second nonabelian free group.
+
 For integral pencils the size of the language of nonzero coefficient products gives a different test, independent of relations among the group labels.
 Subexponential growth forces the [rational cycles of C1712](../claims/Yin_C_A1712_v1.md#decision-reviewed-coefficient-cycles), including the case of integral normalized coefficients at covariance radius one.
 For any group [C1713](../claims/Yin_C_A1713_v1.md#decision-reviewed-cycle-determinant) gives a nonnegative logarithm at injectivity by separating the denominators of the cycles.
@@ -550,6 +556,9 @@ For a direct order argument, the required invariant extension cannot be assumed 
    The omitted-zero comparison requires equality of ranks, since even a square-zero operator can hide an infinite integral in the excess rank.
    [C1512](../claims/Yin_C_A1512_v1.md#decision-reviewed-tensor-ranks) gives generic rank at nonnormal tensor variables when the joint Brown probability charges no proper algebraic hypersurface.
    [C1513](../claims/Yin_C_A1513_v1.md#decision-reviewed-tensor-cost) computes the exact one-point logarithmic cost, and [C1514](../claims/Yin_C_A1514_v1.md#decision-reviewed-substitution-sections) removes the limiting nullity of the triangular sections even when it is never attained.
+   For any rational matrix over a free group [C1748](../claims/Yin_C_A1748_v1.md#decision-reviewed-free-tensor-costs) gives the finite cost test and effective optimization after exponentiation.
+   Only an eigenvalue away from the test point forces infinite cost.
+   [C1749](../claims/Yin_C_A1749_v1.md#decision-reviewed-brown-densities) describes the Brown laws in the comparison by atoms and densities on the plane and on finitely many real algebraic arcs.
    [C1515](../claims/Yin_C_A1515_v1.md#decision-reviewed-square-test) turns rectangular inputs into a square test by multiplying on both sides by the adjoint of one independent Haar evaluation.
    [C1516](../claims/Yin_C_A1516_v1.md#decision-reviewed-weighted-centers) allows several test points, and [C1517](../claims/Yin_C_A1517_v1.md#decision-reviewed-signed-points) gives up to three Gaussian integer points at cost \(\log 2\) for the signed two-term sums, including the cyclic sixfold exception.
    [C1518](../claims/Yin_C_A1518_v1.md#decision-reviewed-signed-polynomials) gives the full generic rank and an explicit omitted-zero bound for arbitrary matrix polynomials in one such sum over an independent group satisfying the determinant inequality.

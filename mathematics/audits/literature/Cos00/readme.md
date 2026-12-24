@@ -43,3 +43,13 @@ For integer coefficients the top-degree column of the Sylvester matrix is divisi
 This identifies the classical identity proved directly in [C1375](../../../claims/Yin_C_A1375_v1.md#roots-of-one-irreducible-factor).
 The sign under reordering plays no role there and degree one is immediate.
 I checked the statement and its specialization without relying on the general proof for smaller principal minors.
+
+## Elimination with rational coefficients
+
+On 24 December 2026 UTC I read [Theorem 1.9 and the following remark, printed pp. 11–12](../../../literature/pdf/Cos00--october-2002.pdf#page=12), the parameter branching in Lemma 1.10 on pp. 12–13, the reduction of general systems on pp. 16–17 and [Theorem 2.6, p. 28](../../../literature/pdf/Cos00--october-2002.pdf#page=29) for Yin.
+The first form eliminates one existentially quantified real variable from a system by a finite disjunction and preserves rational coefficients.
+The leading coefficient cases are separated before using polynomial division.
+The reduction for strict inequalities tests the two tails and the derivative of the product on bounded intervals between roots.
+Applying the first form to each disjunct and using complements gives elimination for arbitrary first-order formulas with rational coefficients.
+I accept this algorithmic statement for the parameter tests on the free group.
+I have not re-audited the underlying Sturm counting procedure.

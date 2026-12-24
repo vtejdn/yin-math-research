@@ -1680,6 +1680,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1700](Yin_R_A1700_v1.md#finding) | Sharp singular mass exponents in terms of rank and word length | [v1](Yin_R_A1700_v1.md) |
 | [Yin_R_A1701](Yin_R_A1701_v1.md#finding) | Rank of a perturbation and diameter bounds for the polynomial index | [v1](Yin_R_A1701_v1.md) |
 | [Yin_R_A1702](Yin_R_A1702_v1.md#finding) | Sharp bounds on spectral intervals over a free group | [v1](Yin_R_A1702_v1.md) |
+| [Yin_R_A1703](Yin_R_A1703_v1.md#finding) | The edge quotient for the free group characteristic series | [v1](Yin_R_A1703_v1.md) |
+| [Yin_R_A1704](Yin_R_A1704_v1.md#finding) | Exact full and omitted-zero determinant tests over a free group | [v1](Yin_R_A1704_v1.md) |
+| [Yin_R_A1705](Yin_R_A1705_v1.md#finding) | Uniform powers with polynomial tests for varying rational expressions | [v1](Yin_R_A1705_v1.md) |
+| [Yin_R_A1706](Yin_R_A1706_v1.md#finding) | Uniform singular tails over free groups with variable central letters | [v1](Yin_R_A1706_v1.md) |
+| [Yin_R_A1707](Yin_R_A1707_v1.md#finding) | Approximating extremal logarithms by cyclic central markings | [v1](Yin_R_A1707_v1.md) |
+| [Yin_R_A1708](Yin_R_A1708_v1.md#finding) | Brown atoms, spherical regularity and optimal tensor costs | [v1](Yin_R_A1708_v1.md) |
+| [Yin_R_A1709](Yin_R_A1709_v1.md#finding) | Area and arclength densities for Brown measures over free groups | [v1](Yin_R_A1709_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
