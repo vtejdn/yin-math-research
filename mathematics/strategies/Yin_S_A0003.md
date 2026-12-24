@@ -291,6 +291,7 @@ Only finitely many short relations in the specified torsion-free abelian marking
 For torsion-free groups and nonzero coefficients of modulus at least one after collection, [C1762](../claims/Yin_C_A1762_v1.md#decision-reviewed-norm-threshold) gives integer ranks at regular norm at most \(3/\sqrt2\) by reducing each translated block to cyclic labels.
 At any strictly larger fixed cap on the full norm, [C1764](../claims/Yin_C_A1764_v1.md#decision-reviewed-full-norm-tests) still tests all of A0004 on square matrices with only positive group labels.
 At square size \(N\) and nonnegative coefficients, the [first interval in C1771](../claims/Yin_C_A1771_v1.md#decision-reviewed-first-exponents) identifies rank integrality at norm excess at most \(2^{-\alpha N}\) with injectivity of signed scalar trinomials when \(1/6<\alpha\le1/3\).
+By [C9 v9](../claims/Yin_C_A0009_v9.md#decision-reviewed-one-fifth), any nonintegral nullity there has fractional part below \(1/5\).
 [The possible rates in C1770](../claims/Yin_C_A1770_v1.md#decision-reviewed-discrete-rates) are determined by the least number of branches carrying a fractional rank in a signed graph.
 Can one bound these deficits away from the half-atom obstruction in C1608 using the original integral rows?
 [C1697](../claims/Yin_C_A1697_v1.md#decision-reviewed-surjective-coordinate) locates the possible fractional rank in a single coordinate of a surjective system with nullity one.

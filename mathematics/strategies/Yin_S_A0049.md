@@ -243,7 +243,10 @@ The [six rates in C1770](../claims/Yin_C_A1770_v1.md#decision-reviewed-discrete-
 In particular the uniform question on torsion-free groups is equivalent to a constant lower bound for each exponential cap at sufficiently large sizes.
 At excess \(2^{-\alpha N}\) with \(1/6<\alpha\le1/3\), [C1771](../claims/Yin_C_A1771_v1.md#decision-reviewed-first-exponents) reduces the question exactly to signed scalar trinomials.
 The [leading norm correction of C1772](../claims/Yin_C_A1772_v1.md#decision-reviewed-spectral-edge) gives a chain of length \(l\) the weight \(2^{-l/2}\).
-Can one obtain a lower bound for all signed trinomials without the local quotient assumptions in C1731?
+The [short relation tests in C1773](../claims/Yin_C_A1773_v1.md#decision-reviewed-short-relations) force an infinite metabelian quotient when too many short cycles coexist.
+At girth ten this holds with four free cyclic classes at perimeter ten or four at perimeter twelve.
+For every torsion-free group [C9 v9](../claims/Yin_C_A0009_v9.md#decision-reviewed-one-fifth) bounds the mass of the closed singular interval \([0,1/100]\) by strictly less than one fifth for every signed trinomial.
+Can one obtain a logarithmic lower bound on the remaining markings, particularly \(b^2=a^3\) for \(1+a\pm b\), where the central estimate still allows a kernel of trace \(1/6\)?
 
 [C1447](../claims/Yin_C_A1447_v1.md#decision-reviewed-window-increments) recovers the regularized determinant on any group by finite sets of rows, with an explicit error depending only on the norm bound, column count, radius and regularization.
 [C1461](../claims/Yin_C_A1461_v1.md#decision-reviewed-deletion-moments) gives a bounded error down to reciprocal radius for local choices of subsets matching a finite list of trace moments.
