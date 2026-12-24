@@ -293,6 +293,8 @@ At any strictly larger fixed cap on the full norm, [C1764](../claims/Yin_C_A1764
 At square size \(N\) and nonnegative coefficients, the [first interval in C1771](../claims/Yin_C_A1771_v1.md#decision-reviewed-first-exponents) identifies rank integrality at norm excess at most \(2^{-\alpha N}\) with injectivity of signed scalar trinomials when \(1/6<\alpha\le1/3\).
 By [C9 v9](../claims/Yin_C_A0009_v9.md#decision-reviewed-one-fifth), any nonintegral nullity there has fractional part below \(1/5\).
 [The possible rates in C1770](../claims/Yin_C_A1770_v1.md#decision-reviewed-discrete-rates) are determined by the least number of branches carrying a fractional rank in a signed graph.
+For signed inputs [C1775](../claims/Yin_C_A1775_v1.md#decision-reviewed-two-returns) gives a lower bound of order \(2^{-N/2}\) for the norm excess needed by a noncyclic closed walk group.
+At excess \(2^{-\alpha N}\) for \(\alpha>1/3\), [C1777](../claims/Yin_C_A1777_v1.md#decision-reviewed-two-ratios) locates every fractional rank in a scalar with four nonzero terms and coefficient ratio \(-1\) or \(2\).
 Can one bound these deficits away from the half-atom obstruction in C1608 using the original integral rows?
 [C1697](../claims/Yin_C_A1697_v1.md#decision-reviewed-surjective-coordinate) locates the possible fractional rank in a single coordinate of a surjective system with nullity one.
 By [C1700](../claims/Yin_C_A1700_v1.md#decision-reviewed-dyadic-rows) the same test for A0004 applies to integral systems with nearly orthogonal rows on the fixed group.

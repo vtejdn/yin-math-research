@@ -1712,6 +1712,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1732](Yin_R_A1732_v1.md#finding) | Leading norm correction on the branch vertices and two sharp mean-length bounds | [v1](Yin_R_A1732_v1.md) |
 | [Yin_R_A1733](Yin_R_A1733_v1.md#finding) | Short cycles and the metabelian quotient of a two-generator group | [v1](Yin_R_A1733_v1.md) |
 | [Yin_R_A1734](Yin_R_A1734_v1.md#finding) | The one-fifth bound for signed trinomials | [v1](Yin_R_A1734_v1.md) |
+| [Yin_R_A1735](Yin_R_A1735_v1.md#finding) | A shorter tree after changing the triple of rays | [v1](Yin_R_A1735_v1.md) |
+| [Yin_R_A1736](Yin_R_A1736_v1.md#finding) | Four long paths in a signed graph at the critical norm | [v1](Yin_R_A1736_v1.md) |
+| [Yin_R_A1737](Yin_R_A1737_v1.md#finding) | Two returning graphs and the sharp signed norm exponent | [v1](Yin_R_A1737_v1.md) |
+| [Yin_R_A1738](Yin_R_A1738_v1.md#finding) | An ordinary minor and one scalar for two group labels | [v1](Yin_R_A1738_v1.md) |
+| [Yin_R_A1739](Yin_R_A1739_v1.md#finding) | The two coefficient ratios at the first signed norm scale | [v1](Yin_R_A1739_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

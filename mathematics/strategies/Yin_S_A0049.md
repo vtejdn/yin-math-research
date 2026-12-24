@@ -236,7 +236,11 @@ Consequently [C1762](../claims/Yin_C_A1762_v1.md#decision-reviewed-norm-threshol
 [Odd subdivisions](../claims/Yin_C_A1763_v1.md#decision-reviewed-odd-subdivision) give [the unrestricted tests](../claims/Yin_C_A1764_v1.md#decision-reviewed-full-norm-tests) at every larger fixed bound even in the full norm.
 At square size \(N\) the [smallest excess for a negative logarithm](../claims/Yin_C_A1765_v1.md#decision-reviewed-critical-norm) lies between two exponentials in \(-N\).
 The [successive cuts of C1766](../claims/Yin_C_A1766_v1.md#decision-reviewed-long-chains) and [projection formula of C1767](../claims/Yin_C_A1767_v1.md#decision-reviewed-concentration) reduce the possible loss at excess at most \(e^{-cN}\) over torsion-free groups to a bounded size and support with at most exponential coefficient sum for each fixed \(c>0\).
-For signed inputs, how much can the denominator of the projection grow at fixed branch separation?
+For signed inputs the least norm excess with noncyclic closed walk group is of order \(2^{-N/2}\) by [C1775](../claims/Yin_C_A1775_v1.md#decision-reviewed-two-returns).
+Its [four-port classification](../claims/Yin_C_A1774_v2.md#decision-reviewed-four-ports) leaves three possible central graphs.
+By the [two-label comparison of C1776](../claims/Yin_C_A1776_v1.md#decision-reviewed-two-terms) and the [matching tables of C1777](../claims/Yin_C_A1777_v1.md#decision-reviewed-two-ratios), at excess at most \(2^{-\alpha N}\) with \(\alpha>1/3\) only the negative square can give a loss.
+The scalar \(u+va+wb+zab\) then has \(uz/(vw)=-1\) or \(2\), and the list of coefficient choices is bounded at excess \(O(2^{-N/2})\).
+Determine which ratios of matching sums can occur on the two returning graphs and which scalar losses persist under subdivision.
 
 For nonnegative inputs [C1768](../claims/Yin_C_A1768_v1.md#decision-reviewed-two-branches) bounds separation of all surviving branches from below and [C1769](../claims/Yin_C_A1769_v1.md#decision-reviewed-short-shapes) leaves a bounded number of signed terms without a denominator.
 The [six rates in C1770](../claims/Yin_C_A1770_v1.md#decision-reviewed-discrete-rates) distinguish negative logarithms that persist at large size from a single negative logarithm at a matrix with kernel.
