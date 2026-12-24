@@ -176,6 +176,13 @@ For a uniform bound [C1701](../claims/Yin_C_A1701_v1.md#decision-reviewed-two-co
 By [C1702](../claims/Yin_C_A1702_v1.md#decision-reviewed-quantile-separation) one can separate a single quantile for the two coordinates from the logarithmic integral for one.
 Can the integrality of the rows prevent concentration of a full unit of mass near zero in that principal block?
 
+For a sum on two free factors [C1703](../claims/Yin_C_A1703_v1.md#decision-reviewed-factor-domain) gives an integer dimension for the closure of the inverse domain on each factor.
+If one domain is dense, [C1704](../claims/Yin_C_A1704_v1.md#decision-reviewed-factor-spectrum) transfers every logarithmic moment to one affine matrix on that side.
+[C1706](../claims/Yin_C_A1706_v1.md#decision-reviewed-two-domains) matches the two solution spaces at the identity, and [C1707](../claims/Yin_C_A1707_v1.md#decision-reviewed-factor-determinant) gives the finite nonnegative correction from the other factor.
+The constants can be complex even for integral inputs.
+Using the [tail estimate for alternating products](../claims/Yin_C_A1708_v1.md#decision-reviewed-alternating-tail), [C1709](../claims/Yin_C_A1709_v1.md#decision-reviewed-factor-tests) gives an exact two-factor test for every inverse moment from order two through bounded invertibility.
+What remains of the determinant and the power bounds when the covariance map has spectral radius exactly one?
+
 [C1447](../claims/Yin_C_A1447_v1.md#decision-reviewed-window-increments) recovers the regularized determinant on any group by finite sets of rows, with an explicit error depending only on the norm bound, column count, radius and regularization.
 [C1461](../claims/Yin_C_A1461_v1.md#decision-reviewed-deletion-moments) gives a bounded error down to reciprocal radius for local choices of subsets matching a finite list of trace moments.
 With a uniform positive lower bound on the selected distances to spans at every degree it excludes a kernel and bounds the ordinary logarithm.

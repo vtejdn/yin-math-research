@@ -1640,6 +1640,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1660](Yin_R_A1660_v1.md#finding) | Dyadic integral row normalization with a fixed kernel | [v1](Yin_R_A1660_v1.md) |
 | [Yin_R_A1661](Yin_R_A1661_v1.md#finding) | Uniform determinant bounds from two kernel coordinates | [v1](Yin_R_A1661_v1.md) |
 | [Yin_R_A1662](Yin_R_A1662_v1.md#finding) | Marked continuity from a two-coordinate quantile and uniform determinants with one further coordinate | [v1](Yin_R_A1662_v1.md) |
+| [Yin_R_A1663](Yin_R_A1663_v1.md#finding) | The inverse domain on a free factor and the isometric lift of solutions | [v1](Yin_R_A1663_v1.md) |
+| [Yin_R_A1664](Yin_R_A1664_v1.md#finding) | Small singular values compared with the matrix on a free factor | [v1](Yin_R_A1664_v1.md) |
+| [Yin_R_A1665](Yin_R_A1665_v1.md#finding) | Free factor expectation and descent through a dense domain | [v1](Yin_R_A1665_v1.md) |
+| [Yin_R_A1666](Yin_R_A1666_v1.md#finding) | Matching two factor domains for the square integrability of an inverse | [v1](Yin_R_A1666_v1.md) |
+| [Yin_R_A1667](Yin_R_A1667_v1.md#finding) | Exact determinant formula for a sum with dense inverse domain on one factor | [v1](Yin_R_A1667_v1.md) |
+| [Yin_R_A1668](Yin_R_A1668_v1.md#finding) | Upper tail of an alternating block inverse | [v1](Yin_R_A1668_v1.md) |
+| [Yin_R_A1669](Yin_R_A1669_v1.md#finding) | Separate tests on two free factors for inverse moments and bounded inversion | [v1](Yin_R_A1669_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
