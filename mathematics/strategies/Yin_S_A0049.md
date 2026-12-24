@@ -231,6 +231,12 @@ For any fixed upper bound strictly between two and three, [C1727](../claims/Yin_
 Even when no order is assumed, [C1731](../claims/Yin_C_A1731_v1.md#decision-reviewed-local-motions) gives the bound when the motion criterion or the earlier local tests apply in every nontrivial subgroup on at most two generators.
 Can this be proved for every torsion-free marked pair with an infinite virtually abelian image, without conditions on other subgroups?
 
+In the regular operator norm, [C1761](../claims/Yin_C_A1761_v1.md#decision-reviewed-branching-bound) rules out a branch going far from a line when the norm is at most \(3/\sqrt2\).
+Consequently [C1762](../claims/Yin_C_A1762_v1.md#decision-reviewed-norm-threshold) gives nonnegative logarithms over all groups and a finite list of integral singular laws at fixed size over torsion-free groups.
+[Odd subdivisions](../claims/Yin_C_A1763_v1.md#decision-reviewed-odd-subdivision) give [the unrestricted tests](../claims/Yin_C_A1764_v1.md#decision-reviewed-full-norm-tests) at every larger fixed bound even in the full norm.
+At square size \(N\) the [smallest excess for a negative logarithm](../claims/Yin_C_A1765_v1.md#decision-reviewed-critical-norm) lies between two exponentials in \(-N\).
+Can an excess at most \(e^{-cN}\) for arbitrary fixed \(c>0\) force the part of the graph responsible for negative logarithms to have bounded size after eliminating its long paths?
+
 [C1447](../claims/Yin_C_A1447_v1.md#decision-reviewed-window-increments) recovers the regularized determinant on any group by finite sets of rows, with an explicit error depending only on the norm bound, column count, radius and regularization.
 [C1461](../claims/Yin_C_A1461_v1.md#decision-reviewed-deletion-moments) gives a bounded error down to reciprocal radius for local choices of subsets matching a finite list of trace moments.
 With a uniform positive lower bound on the selected distances to spans at every degree it excludes a kernel and bounds the ordinary logarithm.
@@ -377,6 +383,9 @@ For the exact kernel [C1600](../claims/Yin_C_A1600_v1.md#decision-reviewed-affin
 Uniform comparison is equivalent by [C1604](../claims/Yin_C_A1604_v1.md#decision-reviewed-two-coordinate-tests) to both integrality in finite presentations and marked rank continuity.
 [C1603](../claims/Yin_C_A1603_v1.md#decision-reviewed-single-moving-power) isolates failure of the first by geometric nullities on a fixed matrix with just one moving power.
 [C1608](../claims/Yin_C_A1608_v1.md#decision-reviewed-free-coordinate) gives the two tests by individual and uniform logarithmic bounds on injective differences of a kernel coordinate and its free conjugate.
+The [two-column formula in C1759](../claims/Yin_C_A1759_v1.md#decision-reviewed-two-columns) transfers divergent truncated logarithmic moments of an injective weight with leading factor \(4\nu(A)-1\) when the summed nullity of the first input is strictly between one quarter and one half.
+For injective tests on the universal group [C1760](../claims/Yin_C_A1760_v1.md#decision-reviewed-gap-equivalence) identifies A0004 with individual determinant class on that family, or with a gap at zero for just the cyclic weight.
+Uniform lower bounds per column of the weight at bounded complexity of the first input also give marked continuity.
 [C1611](../claims/Yin_C_A1611_v1.md#decision-reviewed-atomless-replacement) obstructs recovering projections from the moving power alone after preserving its geometric nullities.
 For independent lamps with free shifts [C1610](../claims/Yin_C_A1610_v1.md#decision-reviewed-independent-lamps) gives an additive logarithmic bound, with an exact correction by the projection model when the sum of the lamp ranks is at most one.
 For arbitrary shifts and one matrix at each site, [C1625](../claims/Yin_C_A1625_v1.md#decision-reviewed-single-site-cost) identifies the optimal comparison cost with that of a family of ordinary determinants.

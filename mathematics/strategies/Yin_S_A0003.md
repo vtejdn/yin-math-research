@@ -281,10 +281,15 @@ The latter test only needs operator norm and a pair of conjugates of one large s
 Both gaps follow from the gap on all individual coordinate traces and together imply A0003.
 By [C1608](../claims/Yin_C_A1608_v1.md#decision-reviewed-free-coordinate), finiteness of the negative logarithmic integral for each injective difference of a coordinate and its free conjugate detects A0004 on the same fixed group.
 Uniformity in the input size and coefficient sum detects marked rank continuity as well.
+The [two integral columns in C1759](../claims/Yin_C_A1759_v1.md#decision-reviewed-two-columns) give the tests directly on Gram matrices of identity augmentation.
+By [C1760](../claims/Yin_C_A1760_v1.md#decision-reviewed-gap-equivalence) a gap at zero on injective tests with a fixed cyclic weight is equivalent to A0004 on the universal group.
+A uniform gap at bounded complexity of the first input also detects marked continuity, hence implies A0003.
 For rank tests on freely extended equations, [C1613](../claims/Yin_C_A1613_v1.md#decision-reviewed-free-thresholds) and [C1615](../claims/Yin_C_A1615_v1.md#decision-reviewed-free-subspaces) give finite-dimensional subspace maxima with an error of power order at positive thresholds.
 [C1751](../claims/Yin_C_A1751_v1.md#decision-reviewed-free-products) permits rank changes on the trial subspaces and preserves a common denominator over a finite-dimensional base when its minimal traces have that denominator.
 [C1754](../claims/Yin_C_A1754_v1.md#decision-reviewed-iterated-powers) gives finite tests for scalar division formulas even with nested relative inverses in iterated free and central products.
 Only finitely many short relations in the specified torsion-free abelian markings are needed, but the word pattern of the remaining factors is fixed.
+For torsion-free groups and nonzero coefficients of modulus at least one after collection, [C1762](../claims/Yin_C_A1762_v1.md#decision-reviewed-norm-threshold) gives integer ranks at regular norm at most \(3/\sqrt2\) by reducing each translated block to cyclic labels.
+At any strictly larger fixed cap on the full norm, [C1764](../claims/Yin_C_A1764_v1.md#decision-reviewed-full-norm-tests) still tests all of A0004 on square matrices with only positive group labels.
 Can one bound these deficits away from the half-atom obstruction in C1608 using the original integral rows?
 [C1697](../claims/Yin_C_A1697_v1.md#decision-reviewed-surjective-coordinate) locates the possible fractional rank in a single coordinate of a surjective system with nullity one.
 By [C1700](../claims/Yin_C_A1700_v1.md#decision-reviewed-dyadic-rows) the same test for A0004 applies to integral systems with nearly orthogonal rows on the fixed group.

@@ -787,3 +787,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Kar26d unaudited discovery overview](Kar26d/readme.md#unaudited-discovery-overview) | S-transform in a free compression with the normalized corner trace. |
 | [Eti09 unaudited discovery overview](Eti09/readme.md#unaudited-discovery-overview) | Pole orbits and stabilizer orders for finite rotation groups in three dimensions. |
 | [Sau02 unaudited discovery overview](Sau02/readme.md#unaudited-discovery-overview) | Trace of rational series, algebraic Cauchy transforms and Novikov–Shubin invariants for virtually free groups. |
+| [KMPZ25 unaudited discovery overview](KMPZ25/readme.md#unaudited-discovery-overview) | Limiting adjacency eigenvalues of finite graphs under repeated edge subdivision. |

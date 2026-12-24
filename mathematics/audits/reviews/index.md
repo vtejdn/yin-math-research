@@ -1696,6 +1696,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1716](Yin_R_A1716_v1.md#finding) | Computing determinant ranges on iterated products | [v1](Yin_R_A1716_v1.md) |
 | [Yin_R_A1717](Yin_R_A1717_v1.md#finding) | An exact series of local squared norms for the omitted-zero determinant | [v1](Yin_R_A1717_v1.md) |
 | [Yin_R_A1718](Yin_R_A1718_v1.md#finding) | Guaranteed rank under free substitutions | [v1](Yin_R_A1718_v1.md) |
+| [Yin_R_A1719](Yin_R_A1719_v1.md#finding) | Free columns and two spectral limits | [v1](Yin_R_A1719_v1.md) |
+| [Yin_R_A1720](Yin_R_A1720_v1.md#finding) | Gap and determinant tests equivalent to complex strong Atiyah | [v1](Yin_R_A1720_v1.md) |
+| [Yin_R_A1721](Yin_R_A1721_v1.md#finding) | Strict norm estimate at a second branch and a cyclic subgroup with bounded orbit count | [v1](Yin_R_A1721_v1.md) |
+| [Yin_R_A1722](Yin_R_A1722_v1.md#finding) | Small regular norm, cyclic symbols and nonnegative logarithms | [v1](Yin_R_A1722_v1.md) |
+| [Yin_R_A1723](Yin_R_A1723_v1.md#finding) | Odd subdivisions, kernel metrics and transformed singular counts | [v1](Yin_R_A1723_v1.md) |
+| [Yin_R_A1724](Yin_R_A1724_v1.md#finding) | Restricted rank and determinant tests with a small full norm and connected base | [v1](Yin_R_A1724_v1.md) |
+| [Yin_R_A1725](Yin_R_A1725_v1.md#finding) | Sharp operator norm threshold and quantitative examples at every sufficiently large size | [v1](Yin_R_A1725_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
