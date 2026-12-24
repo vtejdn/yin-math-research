@@ -1636,6 +1636,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1656](Yin_R_A1656_v1.md#finding) | Negative moments of a critical free Schur complement | [v1](Yin_R_A1656_v1.md) |
 | [Yin_R_A1657](Yin_R_A1657_v1.md#finding) | Rank and determinant questions on a single coordinate of a surjective system | [v1](Yin_R_A1657_v1.md) |
 | [Yin_R_A1658](Yin_R_A1658_v1.md#finding) | One possibly unbounded scalar inverse for the regular closure | [v1](Yin_R_A1658_v1.md) |
+| [Yin_R_A1659](Yin_R_A1659_v1.md#finding) | Free columns and principal blocks of the kernel projection | [v1](Yin_R_A1659_v1.md) |
+| [Yin_R_A1660](Yin_R_A1660_v1.md#finding) | Dyadic integral row normalization with a fixed kernel | [v1](Yin_R_A1660_v1.md) |
+| [Yin_R_A1661](Yin_R_A1661_v1.md#finding) | Uniform determinant bounds from two kernel coordinates | [v1](Yin_R_A1661_v1.md) |
+| [Yin_R_A1662](Yin_R_A1662_v1.md#finding) | Marked continuity from a two-coordinate quantile and uniform determinants with one further coordinate | [v1](Yin_R_A1662_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

@@ -284,6 +284,8 @@ Uniformity in the input size and coefficient sum detects marked rank continuity 
 For rank tests on freely extended equations, [C1613](../claims/Yin_C_A1613_v1.md#decision-reviewed-free-thresholds) and [C1615](../claims/Yin_C_A1615_v1.md#decision-reviewed-free-subspaces) give finite-dimensional subspace maxima with an error of power order at positive thresholds.
 Can one bound these deficits away from the half-atom obstruction in C1608 using the original integral rows?
 [C1697](../claims/Yin_C_A1697_v1.md#decision-reviewed-surjective-coordinate) locates the possible fractional rank in a single coordinate of a surjective system with nullity one.
+By [C1700](../claims/Yin_C_A1700_v1.md#decision-reviewed-dyadic-rows) the same test for A0004 applies to integral systems with nearly orthogonal rows on the fixed group.
+For marked continuity [C1702](../claims/Yin_C_A1702_v1.md#decision-reviewed-quantile-separation) gives the threshold of one unit of spectral mass on two coordinates of such a system, with nullity two.
 [C1698](../claims/Yin_C_A1698_v1.md#decision-reviewed-single-inverse) represents every matrix over the regular closure after a free extension using bounded rational coefficients and one possibly unbounded inverse of such a coordinate.
 Can one descend these expressions to the original division closure, starting with the case of one additional free cyclic factor?
 

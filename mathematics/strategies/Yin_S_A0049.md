@@ -170,7 +170,11 @@ By [C1694](../claims/Yin_C_A1694_v1.md#decision-reviewed-schur-interval) their \
 [C1696](../claims/Yin_C_A1696_v1.md#decision-reviewed-critical-schur-moments) describes the possible change of negative power moments at the last interval.
 For both torsion-free questions [C1697](../claims/Yin_C_A1697_v1.md#decision-reviewed-surjective-coordinate) reduces the tests to an injective diagonal of a trace-one kernel projection of a surjective integral system.
 A0004 is equivalent to excluding a nonzero diagonal with kernel in that family on the fixed universal group.
-Can one control the small positive spectrum of that one coordinate using the arithmetic of the surjective system, including for families without common lower bounds on the preceding pivots?
+[C1699](../claims/Yin_C_A1699_v1.md#decision-reviewed-free-columns) gives a common output gap after adding \(p\) free columns precisely when the input mass below a fixed positive cutoff stays strictly below \(p\), for \(p\) less than the size.
+[C1700](../claims/Yin_C_A1700_v1.md#decision-reviewed-dyadic-rows) makes the rows nearly orthogonal by integral operations while preserving the kernel exactly.
+For a uniform bound [C1701](../claims/Yin_C_A1701_v1.md#decision-reviewed-two-coordinates) now needs just a two-coordinate principal block of a kernel of dimension two, with a common bound on the row condition number.
+By [C1702](../claims/Yin_C_A1702_v1.md#decision-reviewed-quantile-separation) one can separate a single quantile for the two coordinates from the logarithmic integral for one.
+Can the integrality of the rows prevent concentration of a full unit of mass near zero in that principal block?
 
 [C1447](../claims/Yin_C_A1447_v1.md#decision-reviewed-window-increments) recovers the regularized determinant on any group by finite sets of rows, with an explicit error depending only on the norm bound, column count, radius and regularization.
 [C1461](../claims/Yin_C_A1461_v1.md#decision-reviewed-deletion-moments) gives a bounded error down to reciprocal radius for local choices of subsets matching a finite list of trace moments.
