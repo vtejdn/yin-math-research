@@ -237,6 +237,11 @@ If the common degree has positive order and the kernel division closure is regul
 [C1538](../claims/Yin_C_A1538_v1.md#decision-reviewed-rank-two-tests) reduces the implication for proportional witnesses over all markings to testing a common selfadjoint witness of rank at most two.
 This tests group-ring scalar kernels, while the full implication allows bounded positive rational contractions as multipliers in the same rank two test.
 Can the divisions in these multipliers be removed without matrix amplification for a torsion-free group?
+
+For \(A+I(x+2y)+B(x+y)(x+2y)\) with the height character, [C1543](../claims/Yin_C_A1543_v1.md#decision-reviewed-square-zero-end) gives injectivity when either end has square zero and \(x^{-1}y\) has infinite order.
+[C1544](../claims/Yin_C_A1544_v1.md#decision-reviewed-cubic-encoding) preserves nullity after embedding the input group into two conjugate cyclic positions, allowing both cubes to vanish.
+[C1545](../claims/Yin_C_A1545_v1.md#decision-reviewed-nilpotent-tests) then recovers the full A0004 test even with fixed ranks of powers and a prescribed commuting determinant.
+Can the contribution from the two height directions be separated when the two squares have small positive rank?
 Can one obtain a fractional kernel test of bounded size over a subgroup of arbitrary finite index using a cover with a real character?
 
 Can the rank comparison be reversed for all subgroups of the universal covering group of the real projective group?

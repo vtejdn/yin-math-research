@@ -1479,6 +1479,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1499](Yin_R_A1499_v1.md#finding) | Arithmetic bounds for ordered block selections in C1540 | [v1](Yin_R_A1499_v1.md) |
 | [Yin_R_A1500](Yin_R_A1500_v1.md#finding) | Independent review of diagonal changes at a commuting substitution | [v1](Yin_R_A1500_v1.md) |
 | [Yin_R_A1501](Yin_R_A1501_v1.md#finding) | Logarithmic bounds for a cyclic array of pairs of lifts | [v1](Yin_R_A1501_v1.md) |
+| [Yin_R_A1502](Yin_R_A1502_v1.md#finding) | The logarithmic bound for a quadratic expression with a square-zero end coefficient | [v1](Yin_R_A1502_v1.md) |
+| [Yin_R_A1503](Yin_R_A1503_v1.md#finding) | Independent review of the quadratic encoding with two nilpotent coefficients | [v1](Yin_R_A1503_v1.md) |
+| [Yin_R_A1504](Yin_R_A1504_v1.md#finding) | Independent review of the cube-zero rank and determinant tests | [v1](Yin_R_A1504_v1.md) |
+| [Yin_R_A1505](Yin_R_A1505_v1.md#finding) | Logarithmic profiles under the quadratic encoding | [v1](Yin_R_A1505_v1.md) |
+| [Yin_R_A1506](Yin_R_A1506_v1.md#finding) | Logarithmic loss under a perturbation of the second binomial | [v1](Yin_R_A1506_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

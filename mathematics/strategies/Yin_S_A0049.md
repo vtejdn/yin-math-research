@@ -359,8 +359,14 @@ For a direct order argument, the required invariant extension cannot be assumed 
    [C1542](../claims/Yin_C_A1542_v1.md#decision-reviewed-cycle-sign) therefore removes the entire loss in C1534, even for moved relation values.
    It allows different actions on successive edges of a cycle with inner total action, keeping the same action for the two lifts at each edge.
    Paths with the same starting and ending vertices occupy one matrix block.
-   Test whether allowing two different final vertices in one block already captures unrestricted determinants.
-   A general group matrix still lacks a decomposition into such independent variables.
+   In one block put \(A+I(x+2y)+B(x+y)(x+2y)\) with the same height on the two generators and \(x^{-1}y\) of infinite order.
+   [C1543](../claims/Yin_C_A1543_v1.md#decision-reviewed-square-zero-end) gives the optimal integral lower bound when either end coefficient has square zero.
+   With both cubes zero, [C1544](../claims/Yin_C_A1544_v1.md#decision-reviewed-cubic-encoding) encodes matrices of identity augmentation and [C1545](../claims/Yin_C_A1545_v1.md#decision-reviewed-nilpotent-tests) recovers both torsion-free determinant questions even for injective inputs and a prescribed commuting determinant.
+   [C1546](../claims/Yin_C_A1546_v1.md#decision-reviewed-quadratic-profiles) retains the arbitrary logarithmic profiles of C1222 with a fixed pair and increasing sizes.
+   [C1547](../claims/Yin_C_A1547_v1.md#decision-reviewed-close-binomials) gets unbounded negative logarithms per coordinate even under exponentially small algebraic changes of the second binomial from equality.
+   Its perturbed weights need not be integral.
+   Test whether just one independent return through a repeated height direction permits a uniform bound when both end squares are nonzero.
+   The uniform question for integral input still requires a size bound.
 
 ## Evidence Pointers
 

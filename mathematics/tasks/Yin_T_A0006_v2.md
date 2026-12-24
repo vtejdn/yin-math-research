@@ -546,6 +546,11 @@ For arbitrary rectangular Gaussian integer group matrices \(A_s\) over \(K\) and
 [C1534](../claims/Yin_C_A1534_v1.md#decision-reviewed-common-action) computes the rank by cyclic substitution.
 [C1542](../claims/Yin_C_A1542_v1.md#decision-reviewed-cycle-sign) proves the sign and a version with varying actions along a cycle.
 The [choice of row and column parts](../claims/Yin_C_A1540_v1.md#statement) and [diagonal comparison](../claims/Yin_C_A1541_v1.md#statement) allow singular coefficients and fractional ranks.
+
+Putting paths of lengths zero, one and two in one block with distinct successive binomials gives a different result.
+For \(A+I(x+2y)+B(x+y)(x+2y)\) on a pair mapping to the standard basis of \(\mathbb Z^2\), [C1543](../claims/Yin_C_A1543_v1.md#statement) gives a sharp positive logarithmic lower bound if the integral end coefficients satisfy \(A^2=0\) or \(B^2=0\).
+With \(A^3=B^3=0\), [C1545](../claims/Yin_C_A1545_v1.md#statement) shows that testing injective instances with the specified commuting determinant and entries of \(A,B\) bounded by three suffices for both torsion-free questions.
+[C1546](../claims/Yin_C_A1546_v1.md#statement) realizes arbitrary scaled negative logarithm profiles with one fixed pair and bounded row and column sums, at increasing matrix sizes.
 The general torsion-free questions remain open.
 
 ## Current decision

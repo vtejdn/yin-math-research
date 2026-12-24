@@ -89,6 +89,15 @@ The [integral free product tests of L159](../ledger/Yin_L_A0159_v1.md#comparing-
 [L162](../ledger/Yin_L_A0162_v1.md) recovers its scalar image on the same marking and gives the equivalent approximation test on individual kernel vectors.
 They do not establish this convergence or integer ranks on the approximants.
 
+## Two nilpotent coefficients
+
+For the ordered quadratic matrix \(A+I(x+2y)+B(x+y)(x+2y)\), either \(A^2=0\) or \(B^2=0\) gives injectivity on pairs with the indicated height and infinite order condition by [C1543](../claims/Yin_C_A1543_v1.md#statement).
+With \(A^3=B^3=0\), [C1545](../claims/Yin_C_A1545_v1.md#statement) recovers the entire complex rank question, even with prescribed ranks of the two matrices and their squares and a fixed commuting determinant in each size.
+To test for nullity strictly between zero and one it suffices to keep the integral coefficients of modulus at most three in this family on one fixed finitely presented torsion-free pair group.
+Indeed [C779 (3)](../claims/Yin_C_A0779_v1.md#three-equivalent-tests) supplies an integral square input with such a nullity in case of failure.
+Embed its group in the fixed universal group above and use [C560](../claims/Yin_C_A0560_v1.md#statement) at multiplier two followed by [C1544](../claims/Yin_C_A1544_v1.md#statement) on the same marked product for every input.
+Both steps preserve the exact nullity, with no bound on the resulting size.
+
 ## Current decision
 
 [Selected decision](#decision-corrected-evidence)
