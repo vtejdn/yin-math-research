@@ -1465,6 +1465,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1485](Yin_R_A1485_v1.md#finding) | Fixed weights and ordered products of varying homogeneous pairs | [v1](Yin_R_A1485_v1.md) |
 | [Yin_R_A1486](Yin_R_A1486_v1.md#finding) | Tests with a nonmonic polynomial of degree below the fiber size | [v1](Yin_R_A1486_v1.md) |
 | [Yin_R_A1487](Yin_R_A1487_v1.md#finding) | Nonnegative logarithms for independent weighted pairs and block inputs | [v1](Yin_R_A1487_v1.md) |
+| [Yin_R_A1488](Yin_R_A1488_v1.md#finding) | Different product laws under a single set of directional bounds | [v1](Yin_R_A1488_v1.md) |
+| [Yin_R_A1489](Yin_R_A1489_v1.md#finding) | Conditional independence and common central potential tests | [v1](Yin_R_A1489_v1.md) |
+| [Yin_R_A1490](Yin_R_A1490_v1.md#finding) | Fixed weights on coefficient projections and a power of a sum of lifts | [v1](Yin_R_A1490_v1.md) |
+| [Yin_R_A1491](Yin_R_A1491_v1.md#finding) | Logarithmic loss at a triangular boundary under a diagonal change of basis | [v1](Yin_R_A1491_v1.md) |
+| [Yin_R_A1492](Yin_R_A1492_v1.md#finding) | Generic polynomial and rational ranks for commuting copies over the coefficient center | [v1](Yin_R_A1492_v1.md) |
+| [Yin_R_A1493](Yin_R_A1493_v1.md#finding) | Rank and logarithm under substitution of two equally acting lifts | [v1](Yin_R_A1493_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

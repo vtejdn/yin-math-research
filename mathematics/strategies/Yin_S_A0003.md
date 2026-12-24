@@ -227,7 +227,10 @@ On those lines [C1502](../claims/Yin_C_A1502_v1.md#decision-reviewed-three-paths
 Thus [C1503](../claims/Yin_C_A1503_v1.md#decision-reviewed-three-term-descent) excludes a kernel when each two-generator subgroup has such a small cover or a nontrivial ordered coset set.
 [C1526](../claims/Yin_C_A1526_v1.md#decision-reviewed-fixed-weights) extends invertibility to a sum of successive ordered products of varying homogeneous pairs in the same two quotient degrees.
 Only the constant and last coefficient matrices over the kernel must be invertible, while the two blocks making up each pair must be homogeneous units.
-This handles a family with arbitrarily many occupied cosets but leaves the case of singular endpoint coefficients.
+[C1533](../claims/Yin_C_A1533_v1.md#decision-reviewed-central-ranks) evaluates polynomial and rational ranks for commuting variables with uniformly diffuse Brown laws on the central parts of the coefficient algebra.
+For two group lifts inducing the same automorphism of the kernel, [C1534](../claims/Yin_C_A1534_v1.md#decision-reviewed-common-action) replaces their weighted sum by a single cyclic generator implementing that automorphism, with no arithmetic or endpoint assumption.
+This applies to arbitrary affiliated coefficients under the stated quotient hypotheses.
+The argument uses a common action at every step and leaves open the case of two unrelated automorphisms.
 Can one obtain a fractional kernel test of bounded size over a subgroup of arbitrary finite index using a cover with a real character?
 
 Can the rank comparison be reversed for all subgroups of the universal covering group of the real projective group?

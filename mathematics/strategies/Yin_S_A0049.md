@@ -343,7 +343,14 @@ For a direct order argument, the required invariant extension cannot be assumed 
    [C1527](../claims/Yin_C_A1527_v1.md#decision-reviewed-nonmonic-tests) gives an additional test for a nonmonic factor with a prescribed value at its roots.
    [C1528](../claims/Yin_C_A1528_v1.md#decision-reviewed-weighted-pairs) thus removes the full degree loss for independent pairs with nonzero Gaussian integer weights, including the cyclic sixfold case.
    Under the fixed weight hypothesis this works even for homogeneous blocks of nonnegative full logarithm in separate tensor positions.
-   Test whether one can handle singular endpoints in the ordered products without tensor independence by reducing the leading and trailing blocks simultaneously.
+   [C1529](../claims/Yin_C_A1529_v1.md#decision-reviewed-summed-means) separates the first reduced values over a finite central partition while imposing the directional bounds only on their sum.
+   [C1530](../claims/Yin_C_A1530_v1.md#decision-reviewed-central-tests) thus allows the potential laws to depend on the coefficient center, and [C1531](../claims/Yin_C_A1531_v1.md#decision-reviewed-corner-weights) obtains the required bounds for a translated power of two equally acting lifts.
+   [C1532](../claims/Yin_C_A1532_v1.md#decision-reviewed-boundary-logarithm) counts only the rows crossing a cyclic boundary in a diagonal change of basis.
+   [C1533](../claims/Yin_C_A1533_v1.md#decision-reviewed-central-ranks) gives generic ranks independently of integrality.
+   For a polynomial over the kernel evaluated at \(\alpha g+\beta h\) with the same conjugation action on the kernel, [C1534](../claims/Yin_C_A1534_v1.md#decision-reviewed-common-action) therefore allows singular endpoints.
+   Under its hypotheses the loss is at most the degree times the smaller matrix dimension times \(\log(|\alpha|+|\beta|)\), independent of the order of the common cyclic degree.
+   The loss vanishes when the common degree has infinite order or a square submatrix attains the entire rank with full rank.
+   Test whether it vanishes without a full submatrix by using a cyclic extension of the coefficient group, and whether one can control two different conjugation actions.
    A general group matrix still lacks a decomposition into such independent variables.
 
 ## Evidence Pointers
