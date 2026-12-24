@@ -96,7 +96,17 @@ For that question test how much of the construction in [C1108](../claims/Yin_C_A
 [C1414](../claims/Yin_C_A1414_v1.md#statement) expresses the logarithmic integral of an injective contraction as a sum of expected costs of predicting columns from their predecessors in an invariant order.
 For arbitrary kernels [C1630](../claims/Yin_C_A1630_v1.md#decision-reviewed-support-ratio) divides each surviving distance by the corresponding distance for the input support projection.
 Taking the ratio before the logarithm works even if neither logarithm is separately integrable.
-Can one choose a random set of the full support dimension for which the cost of the projection itself is uniformly integrable?
+[C1631](../claims/Yin_C_A1631_v1.md#decision-reviewed-determinantal-entropy) computes the entropy of conditional determinantal sampling by the logarithm of its pattern matrix for any independent invariant order.
+This gives a linear small singular mass bound for the projection restriction in [C1632](../claims/Yin_C_A1632_v1.md#decision-reviewed-exact-rank-sampling).
+The integral of the excess small singular counts from restricting both sides at full rank is exactly half the sum of the two entropies, even for a divergent original logarithm.
+[C1633](../claims/Yin_C_A1633_v1.md#decision-reviewed-variational-minors) gives a variational formula for every smaller dimension, but the constant controlling the small singular mass grows with the parameter.
+[C1634](../claims/Yin_C_A1634_v1.md#decision-reviewed-entropy-rigidity) and [C1635](../claims/Yin_C_A1635_v1.md#decision-reviewed-conditional-minors) determine the optimal law from the equality case with independent uniform priorities, including the column selection given the rows.
+Can one make these optimal submatrices nested in the dimension and bound the logarithmic loss when more rows and columns enter?
+[C1636](../claims/Yin_C_A1636_v1.md#decision-reviewed-single-site-rates) and [C1637](../claims/Yin_C_A1637_v1.md#decision-reviewed-clock-stabilization) compare conditional update rates and stabilize the finite evolutions at each site.
+[C1638](../claims/Yin_C_A1638_v1.md#decision-reviewed-invariant-coupling) now gives an invariant coupling with disagreement bounded by the trace norm, hence a monotone coupling when the kernels are ordered.
+Apply this once to the row kernels and again to the conditional column projections, and test whether the resulting order controls the logarithmic loss.
+At full rank test first the case in which the selected submatrix has only finite connected components.
+
 [C1447](../claims/Yin_C_A1447_v1.md#decision-reviewed-window-increments) recovers the regularized determinant on any group by finite sets of rows, with an explicit error depending only on the norm bound, column count, radius and regularization.
 [C1461](../claims/Yin_C_A1461_v1.md#decision-reviewed-deletion-moments) gives a bounded error down to reciprocal radius for local choices of subsets matching a finite list of trace moments.
 With a uniform positive lower bound on the selected distances to spans at every degree it excludes a kernel and bounds the ordinary logarithm.

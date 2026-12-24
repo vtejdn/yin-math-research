@@ -7,6 +7,15 @@ Consumer links identify recorded statement uses, preserved proof versions or com
 
 ## Group index
 
+### Conditional determinant laws and submatrix selection
+
+[C1631](../claims/Yin_C_A1631_v1.md#law-order-and-pattern-matrix) defines the conditional determinantal law, the choice of one column per bit and the entropy in an invariant order.
+[C1632](../claims/Yin_C_A1632_v1.md#a-submatrix-on-the-support-dimension) specifies sampling at the full trace rank and the integrated change of the positive singular counts.
+[C1633](../claims/Yin_C_A1633_v1.md#a-prescribed-dimension) defines admissible row and column selections, their dimension and the variational value.
+[C1634](../claims/Yin_C_A1634_v1.md#statement) uses independent uniform priorities for the equality test and [C1635](../claims/Yin_C_A1635_v1.md#the-full-rank) defines the relative cost at full rank.
+[C1636](../claims/Yin_C_A1636_v1.md#statement) gives the single site rates for a change on a finite block and the inverse controlling their dependence on observations.
+[C1637](../claims/Yin_C_A1637_v1.md#statement) specifies the weighted comparison of finite evolutions, and [C1638](../claims/Yin_C_A1638_v1.md#statement) uses the sum of disagreement probabilities at orbit representatives for an invariant coupling.
+
 ### Ends and free products
 
 [Sta71 U1](../audits/literature/Sta71/Yin_U001.md#ends) gives the Boolean algebra of ends and its finite-index invariance.

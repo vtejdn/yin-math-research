@@ -1568,6 +1568,14 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1588](Yin_R_A1588_v1.md#finding) | Common small subspaces of sparse systems and coset windows | [v1](Yin_R_A1588_v1.md) |
 | [Yin_R_A1589](Yin_R_A1589_v1.md#finding) | Successive support projections and the logarithms of grouped columns and rows | [v1](Yin_R_A1589_v1.md) |
 | [Yin_R_A1590](Yin_R_A1590_v1.md#finding) | The random support basis and the omitted-zero logarithm | [v1](Yin_R_A1590_v1.md) |
+| [Yin_R_A1591](Yin_R_A1591_v1.md#finding) | Entropy of a determinantal process in an invariant order | [v1](Yin_R_A1591_v1.md) |
+| [Yin_R_A1592](Yin_R_A1592_v1.md#finding) | Exact-rank sampling and the integrated singular count | [v1](Yin_R_A1592_v1.md) |
+| [Yin_R_A1593](Yin_R_A1593_v1.md#finding) | Prescribed trace dimension in the variational Cauchy–Binet formula | [v1](Yin_R_A1593_v1.md) |
+| [Yin_R_A1594](Yin_R_A1594_v1.md#finding) | Equality and stability for the determinantal entropy bound | [v1](Yin_R_A1594_v1.md) |
+| [Yin_R_A1595](Yin_R_A1595_v1.md#finding) | Uniqueness, stability and conditional sampling of optimal submatrices | [v1](Yin_R_A1595_v1.md) |
+| [Yin_R_A1596](Yin_R_A1596_v1.md#finding) | Single site rates and comparison under changes to the observed set | [v1](Yin_R_A1596_v1.md) |
+| [Yin_R_A1597](Yin_R_A1597_v1.md#finding) | Simultaneous stabilization of finite clock evolutions | [v1](Yin_R_A1597_v1.md) |
+| [Yin_R_A1598](Yin_R_A1598_v1.md#finding) | Conditional disagreement and the trace norm for invariant determinantal couplings | [v1](Yin_R_A1598_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

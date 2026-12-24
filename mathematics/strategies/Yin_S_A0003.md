@@ -158,6 +158,11 @@ With the [individual logarithmic moment condition](../claims/Yin_C_A1398_v1.md#c
 Under independent uniform priorities [C1630](../claims/Yin_C_A1630_v1.md#decision-reviewed-support-ratio) identifies rank with the expected number of root columns outside the closed span of their predecessors.
 Whenever a column lies in the span closure it admits an exact square summable relation using just those predecessors, almost surely.
 Can the probabilities of such relations be bounded through the dimensions on finite sets of earlier columns?
+[C1632](../claims/Yin_C_A1632_v1.md#decision-reviewed-exact-rank-sampling) restricts both the inputs and outputs to random sets of trace dimension equal to the rank.
+The restricted operator is injective with dense range.
+The [graph selections of C1633](../claims/Yin_C_A1633_v1.md#decision-reviewed-variational-minors) realize all smaller dimensions with marginals defined by regularized support projections.
+For a finite presentation, test whether the unselected columns can be expressed by finite relations once one controls the connected components on the selected sites.
+Such expressions could separate an algebraic kernel from a loss of rank visible only after taking the closure.
 [C1461](../claims/Yin_C_A1461_v1.md#decision-reviewed-deletion-moments) bounds the truncated logarithmic moment using one linear equation per degree on distributions of local column sets, without consistency with any global order.
 A fixed positive lower bound on the distance to the chosen columns at every depth suffices for the ordinary logarithmic bound on an injective input.
 Its failure in this test alone does not force spectral loss.
