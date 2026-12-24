@@ -322,6 +322,13 @@ For a direct order argument, the required invariant extension cannot be assumed 
    The decisive issue is whether an integral Gram inverse on a torsion-free group forces such separation for the dyadic free unitary.
    The two diagonal blocks by themselves cannot ensure it.
 
+   [C1508](../claims/Yin_C_A1508_v1.md#decision-reviewed-triangular-ideal) discards errors whose successive triangular diagonal compressions tend to zero in measure.
+   [C1509](../claims/Yin_C_A1509_v1.md#decision-reviewed-flag-translation) translates Brown laws by arbitrary logarithmically integrable diagonal functions, giving [C1510](../claims/Yin_C_A1510_v1.md#decision-reviewed-joint-flags) on simultaneous triangular forms of commuting logarithmic operators in the original algebra.
+   [C1511](../claims/Yin_C_A1511_v1.md#decision-reviewed-matrix-substitution) transfers full logarithms and inverse tests to the normal diagonal at every matrix size.
+   The omitted-zero comparison requires equality of ranks, since even a square-zero operator can hide an infinite integral in the excess rank.
+   Test whether an independent coefficient algebra permits one nonnormal group variable with the three-term potential bound of C1503 to replace a central scalar in integral matrix polynomials.
+   Control the generic rank from above as well as below, especially with a common nonzero kernel at the two ends.
+
 ## Evidence Pointers
 
 - Amortized pencil heights, row-sum-$\le 3$ invertible equivalence, and unrestricted / sparse-pencil refutations: [C769](../claims/Yin_C_A0769_v1.md#decision-reviewed-pencil-height) ([R721](../audits/reviews/Yin_R_A0721_v1.md#finding)), [C773](../claims/Yin_C_A0773_v1.md#decision-reviewed-invertible-limit) ([R725](../audits/reviews/Yin_R_A0725_v1.md#finding)), [C774](../claims/Yin_C_A0774_v1.md#decision-reviewed-uniform-tests), [C781](../claims/Yin_C_A0781_v1.md#decision-reviewed-fixed-sparse), [C782](../claims/Yin_C_A0782_v1.md#decision-reviewed-logarithmic-loss), [C785](../claims/Yin_C_A0785_v1.md#decision-reviewed-signed-recovery), [C786](../claims/Yin_C_A0786_v1.md#decision-reviewed-many-primes), [C787](../claims/Yin_C_A0787_v1.md#decision-reviewed-superlinear-loss) ([R739](../audits/reviews/Yin_R_A0739_v1.md#finding)), [C791](../claims/Yin_C_A0791_v1.md#decision-reviewed-cost) ([R743](../audits/reviews/Yin_R_A0743_v1.md#finding)), [C792](../claims/Yin_C_A0792_v1.md#decision-reviewed-label-cost) ([R744](../audits/reviews/Yin_R_A0744_v1.md#finding)), [C1108](../claims/Yin_C_A1108_v1.md#decision-reviewed-divergence), [C1203](../claims/Yin_C_A1203_v1.md#decision-reviewed-integral-frames), and [C1222](../claims/Yin_C_A1222_v1.md#decision-reviewed-prescribed-depths).

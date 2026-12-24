@@ -19,6 +19,11 @@ The projections can be taken increasing under inclusion of sets.
 The specified enlargement is an ultrapower of a free product.
 The opening of [Appendix A, p. 43](../../../literature/pdf/DSZ17--arxiv-v1.pdf#page=43) compares this statement to the bounded case where the projections lie in the original algebra, are unique and have a Hilbert space hyperinvariance property.
 
+On 24 December 2026 UTC I also inspected [Theorem 1.2 on p. 2](../../../literature/pdf/DSZ17--arxiv-v1.pdf#page=2) and the [construction and proof opening on pp. 35–36](../../../literature/pdf/DSZ17--arxiv-v1.pdf#page=35).
+For separable predual and \(T\in L_{\log}\) the statement gives \(T=N+Q\) in a larger tracial algebra, with \(N,Q\) in its logarithmic ring, \(N\) normal with Brown law \(\mu_T\), and \(\mu_Q=\delta_0\).
+The argument uses a second enlargement containing the image of the sequence of diagonal block compressions.
+I use this result only for comparison and have not audited its proof.
+
 ## Powers on the Hilbert space
 
 For a closed densely defined \(T\) on a Hilbert space \(\mathcal H\), a bounded \(S\) permutes with \(T\) when \(S\operatorname{dom}T\subseteq\operatorname{dom}T\) and \(TS\xi=ST\xi\) there.

@@ -1444,6 +1444,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1464](Yin_R_A1464_v1.md#finding) | Brown projections in the original algebra from inverse Gram sums | [v1](Yin_R_A1464_v1.md) |
 | [Yin_R_A1465](Yin_R_A1465_v1.md#finding) | Invariance of the two power growth spaces and convergence of the positive roots | [v1](Yin_R_A1465_v1.md) |
 | [Yin_R_A1466](Yin_R_A1466_v1.md#finding) | Growth subspaces and similarity obstructions for geometrically weighted free sums | [v1](Yin_R_A1466_v1.md) |
+| [Yin_R_A1467](Yin_R_A1467_v1.md#finding) | Full logarithms and Brown measures modulo a triangular ideal | [v1](Yin_R_A1467_v1.md) |
+| [Yin_R_A1468](Yin_R_A1468_v1.md#finding) | Translation of the Brown law along a triangular flag | [v1](Yin_R_A1468_v1.md) |
+| [Yin_R_A1469](Yin_R_A1469_v1.md#finding) | Simultaneous triangular forms of commuting logarithmically integrable operators | [v1](Yin_R_A1469_v1.md) |
+| [Yin_R_A1470](Yin_R_A1470_v1.md#finding) | Matrix rational substitution and the joint projections of scalar outputs | [v1](Yin_R_A1470_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

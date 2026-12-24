@@ -15,5 +15,5 @@ Theorem 1.3 concerns traces on bimodules closed under logarithmic submajorizatio
 
 The [48-page arXiv v1](https://arxiv.org/abs/1509.03358v1) of 10 September 2015 uses the same printed and PDF page numbers.
 The [published article](https://doi.org/10.1007/s11856-017-1603-y) appeared in 2017 on pp. 645–709.
-The [inspection of the projection statement and the growth spaces](Yin_U001.md#dsz17-u001) concerns the preprint.
+The [inspection of the two decomposition statements and the growth spaces](Yin_U001.md#dsz17-u001) concerns the preprint.
 I did not compare the two full texts.
