@@ -1717,6 +1717,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1737](Yin_R_A1737_v1.md#finding) | Two returning graphs and the sharp signed norm exponent | [v1](Yin_R_A1737_v1.md) |
 | [Yin_R_A1738](Yin_R_A1738_v1.md#finding) | An ordinary minor and one scalar for two group labels | [v1](Yin_R_A1738_v1.md) |
 | [Yin_R_A1739](Yin_R_A1739_v1.md#finding) | The two coefficient ratios at the first signed norm scale | [v1](Yin_R_A1739_v1.md) |
+| [Yin_R_A1740](Yin_R_A1740_v1.md#finding) | The distance layers of a signed block between two rays | [v1](Yin_R_A1740_v1.md) |
+| [Yin_R_A1741](Yin_R_A1741_v1.md#finding) | Prime factors of the two endpoint determinants | [v1](Yin_R_A1741_v1.md) |
+| [Yin_R_A1742](Yin_R_A1742_v1.md#finding) | Stability of the two endpoint determinants at the critical norm | [v1](Yin_R_A1742_v1.md) |
+| [Yin_R_A1743](Yin_R_A1743_v1.md#finding) | Prime factors in the four-term tests near the first signed norm threshold | [v1](Yin_R_A1743_v1.md) |
+| [Yin_R_A1744](Yin_R_A1744_v1.md#finding) | The kernel estimates at a negative square | [v1](Yin_R_A1744_v1.md) |
+| [Yin_R_A1745](Yin_R_A1745_v1.md#finding) | Realization of the signed coefficient tables with uniform kernel bounds | [v1](Yin_R_A1745_v1.md) |
+| [Yin_R_A1746](Yin_R_A1746_v1.md#finding) | The first signed interval and its two scalar coefficient tables | [v1](Yin_R_A1746_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

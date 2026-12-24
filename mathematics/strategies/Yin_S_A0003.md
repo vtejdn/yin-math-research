@@ -295,6 +295,8 @@ By [C9 v9](../claims/Yin_C_A0009_v9.md#decision-reviewed-one-fifth), any noninte
 [The possible rates in C1770](../claims/Yin_C_A1770_v1.md#decision-reviewed-discrete-rates) are determined by the least number of branches carrying a fractional rank in a signed graph.
 For signed inputs [C1775](../claims/Yin_C_A1775_v1.md#decision-reviewed-two-returns) gives a lower bound of order \(2^{-N/2}\) for the norm excess needed by a noncyclic closed walk group.
 At excess \(2^{-\alpha N}\) for \(\alpha>1/3\), [C1777](../claims/Yin_C_A1777_v1.md#decision-reviewed-two-ratios) locates every fractional rank in a scalar with four nonzero terms and coefficient ratio \(-1\) or \(2\).
+In the interval \(1/3<\alpha<1/2\) the converse holds for the two tables scaled by coprime pairs of signed powers of two and three by [C1784](../claims/Yin_C_A1784_v1.md#decision-reviewed-first-signed).
+Thus even with the finitely presented restriction, failure of rank integrality in this interval is equivalent to failure of scalar injectivity on those tables over the same family.
 Can one bound these deficits away from the half-atom obstruction in C1608 using the original integral rows?
 [C1697](../claims/Yin_C_A1697_v1.md#decision-reviewed-surjective-coordinate) locates the possible fractional rank in a single coordinate of a surjective system with nullity one.
 By [C1700](../claims/Yin_C_A1700_v1.md#decision-reviewed-dyadic-rows) the same test for A0004 applies to integral systems with nearly orthogonal rows on the fixed group.

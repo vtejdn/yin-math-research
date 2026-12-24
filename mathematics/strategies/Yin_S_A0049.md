@@ -240,7 +240,12 @@ For signed inputs the least norm excess with noncyclic closed walk group is of o
 Its [four-port classification](../claims/Yin_C_A1774_v2.md#decision-reviewed-four-ports) leaves three possible central graphs.
 By the [two-label comparison of C1776](../claims/Yin_C_A1776_v1.md#decision-reviewed-two-terms) and the [matching tables of C1777](../claims/Yin_C_A1777_v1.md#decision-reviewed-two-ratios), at excess at most \(2^{-\alpha N}\) with \(\alpha>1/3\) only the negative square can give a loss.
 The scalar \(u+va+wb+zab\) then has \(uz/(vw)=-1\) or \(2\), and the list of coefficient choices is bounded at excess \(O(2^{-N/2})\).
-Determine which ratios of matching sums can occur on the two returning graphs and which scalar losses persist under subdivision.
+The [two-vertex layers in C1778](../claims/Yin_C_A1778_v1.md#decision-reviewed-two-layers) give [exactly the primes two and three in C1779](../claims/Yin_C_A1779_v1.md#decision-reviewed-two-primes).
+The [stability argument of C1780](../claims/Yin_C_A1780_v1.md#decision-reviewed-stable-pairs) and the [exclusion in C1781](../claims/Yin_C_A1781_v1.md#decision-reviewed-prime-factors) keep this restriction for finite attachments.
+[C1782](../claims/Yin_C_A1782_v1.md#decision-reviewed-kernel-price) and [C1783](../claims/Yin_C_A1783_v1.md#decision-reviewed-realization) give the lower bound and matching realizations including the logarithmic cost of the kernel.
+Throughout \(1/3<\alpha<1/2\), [C1784](../claims/Yin_C_A1784_v1.md#decision-reviewed-first-signed) reduces the determinant tests in both directions to two tables scaled by coprime pairs of signed integers supported on these primes.
+A linear lower bound in the size is equivalent to a logarithmic lower bound in the coefficient height.
+Test these scalars by factoring out a binomial in one generator and by passing to abelian quotients of finite index subgroups.
 
 For nonnegative inputs [C1768](../claims/Yin_C_A1768_v1.md#decision-reviewed-two-branches) bounds separation of all surviving branches from below and [C1769](../claims/Yin_C_A1769_v1.md#decision-reviewed-short-shapes) leaves a bounded number of signed terms without a denominator.
 The [six rates in C1770](../claims/Yin_C_A1770_v1.md#decision-reviewed-discrete-rates) distinguish negative logarithms that persist at large size from a single negative logarithm at a matrix with kernel.
