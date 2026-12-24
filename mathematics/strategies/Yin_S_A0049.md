@@ -184,6 +184,16 @@ For every locally indicable quotient [C1588](../claims/Yin_C_A1588_v1.md#decisio
 Only the extra rank tests and their tolerance depend on the desired accuracy.
 Can we remove all extra tests when the initial rank hypotheses hold exactly?
 
+A different test for free inputs keeps all subspaces of a finite-dimensional base.
+[C1607](../claims/Yin_C_A1607_v1.md#decision-reviewed-free-concentration) compares small singular counts of arbitrary free sums with those of the summands at compatible scalar centers.
+For a stack of free measurements [C1613](../claims/Yin_C_A1613_v1.md#decision-reviewed-free-thresholds) compares every count with the largest dimension deficit of their restrictions to a common subspace.
+[C1616](../claims/Yin_C_A1616_v1.md#decision-reviewed-fixed-integrals) permits fixing the subspace throughout a truncated logarithmic integral, and over arbitrary bases gives a positive form test with bounded additive cost.
+[C1609](../claims/Yin_C_A1609_v1.md#decision-reviewed-free-graphs) preserves the infimum of the full logarithm on replacing an arbitrary free graph by a graph over the base.
+[C1612](../claims/Yin_C_A1612_v1.md#decision-reviewed-product-loss) controls the cost of products even when the right factor has a kernel.
+[C1615](../claims/Yin_C_A1615_v1.md#decision-reviewed-free-subspaces) transfers power decay at arbitrary input dimension and on a fixed graph ball.
+For coefficients in a torsion-free abelian group [C1614](../claims/Yin_C_A1614_v1.md#decision-reviewed-sparse-minors) gives uniform criteria through finite patterns of coefficients of ordinary minors.
+Can the same tests give power bounds on the positive spectrum after allowing rank loss in some of the ordinary minors?
+
 [C1476](../claims/Yin_C_A1476_v1.md#decision-reviewed-positive-mass) recovers the full omitted-zero integral of a bounded positive operator by taking the top mass predicted by its rank in relative Følner sections.
 This works even if the normalized ranks of the sections do not converge to that rank.
 [C1477](../claims/Yin_C_A1477_v1.md#decision-reviewed-sharp-sections) bounds the error in the lower comparison by half the excess rank for singular values of a whole row section.
@@ -226,6 +236,9 @@ For the exact kernel [C1600](../claims/Yin_C_A1600_v1.md#decision-reviewed-affin
 [C1602](../claims/Yin_C_A1602_v1.md#decision-reviewed-circuit-quantiles) bounds its constants by fixed spectral quantiles on direct powers, polynomially in height for locally indicable groups.
 Uniform comparison is equivalent by [C1604](../claims/Yin_C_A1604_v1.md#decision-reviewed-two-coordinate-tests) to both integrality in finite presentations and marked rank continuity.
 [C1603](../claims/Yin_C_A1603_v1.md#decision-reviewed-single-moving-power) isolates failure of the first by geometric nullities on a fixed matrix with just one moving power.
+[C1608](../claims/Yin_C_A1608_v1.md#decision-reviewed-free-coordinate) gives the two tests by individual and uniform logarithmic bounds on injective differences of a kernel coordinate and its free conjugate.
+[C1611](../claims/Yin_C_A1611_v1.md#decision-reviewed-atomless-replacement) obstructs recovering projections from the moving power alone after preserving its geometric nullities.
+For independent lamps with free shifts [C1610](../claims/Yin_C_A1610_v1.md#decision-reviewed-independent-lamps) gives an additive logarithmic bound, with an exact correction by the projection model when the sum of the lamp ranks is at most one.
 On positive spectral scales, can one use affine displacements to rule out slow decay when the large negative pairings already generate the full groupoid?
 
 For [the sparse pencils](../claims/Yin_C_A1222_v1.md#statement), [C1416](../claims/Yin_C_A1416_v1.md#statement) excludes a bounded number of types on full coset restrictions and on the specified windows even with the stated errors.

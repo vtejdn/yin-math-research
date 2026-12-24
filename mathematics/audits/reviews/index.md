@@ -1544,6 +1544,16 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1564](Yin_R_A1564_v1.md#finding) | The two kernel projection gaps and uniform affine comparison | [v1](Yin_R_A1564_v1.md) |
 | [Yin_R_A1565](Yin_R_A1565_v1.md#finding) | Relator flows, matching selection and alternating quotients | [v1](Yin_R_A1565_v1.md) |
 | [Yin_R_A1566](Yin_R_A1566_v1.md#finding) | Three terms over a marked triangle quotient | [v1](Yin_R_A1566_v1.md) |
+| [Yin_R_A1567](Yin_R_A1567_v1.md#finding) | Singular concentration for free sums of affiliated operators | [v1](Yin_R_A1567_v1.md) |
+| [Yin_R_A1568](Yin_R_A1568_v1.md#finding) | Independent review of the free difference of a kernel coordinate | [v1](Yin_R_A1568_v1.md) |
+| [Yin_R_A1569](Yin_R_A1569_v1.md#finding) | Logarithmic determinants on free graphs and subspaces | [v1](Yin_R_A1569_v1.md) |
+| [Yin_R_A1570](Yin_R_A1570_v1.md#finding) | Independent review of rank, logarithms and projection recovery for independent lamps | [v1](Yin_R_A1570_v1.md) |
+| [Yin_R_A1571](Yin_R_A1571_v1.md#finding) | Rational identities under atomless replacement of an infinite-support lamp | [v1](Yin_R_A1571_v1.md) |
+| [Yin_R_A1572](Yin_R_A1572_v1.md#finding) | Rank loss and truncated logarithms for two free factors | [v1](Yin_R_A1572_v1.md) |
+| [Yin_R_A1573](Yin_R_A1573_v1.md#finding) | Small singular values of free equations at every threshold | [v1](Yin_R_A1573_v1.md) |
+| [Yin_R_A1574](Yin_R_A1574_v1.md#finding) | Sparse abelian minors for products and graphs with free coefficients | [v1](Yin_R_A1574_v1.md) |
+| [Yin_R_A1575](Yin_R_A1575_v1.md#finding) | Extremal small singular counts on free subspaces and bounded graphs | [v1](Yin_R_A1575_v1.md) |
+| [Yin_R_A1576](Yin_R_A1576_v1.md#finding) | Determinant class from one fixed projection per integral | [v1](Yin_R_A1576_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

@@ -1133,6 +1133,7 @@ Exact source home and conventions: [Den09's logarithmic and exponentiated measur
 
 Recorded consumer navigation: [C_G0002's single-Haar formulation](../claims/Yin_C_G0002_v1.md#single-haar-formulation) uses the Den09 Fourier/Jensen interface at its recorded scope.
 The [choice of an integer Laurent polynomial at a Haar phase](../claims/Yin_C_A1375_v1.md#statement) uses mutual information with natural logarithms and a weight combining the exponent span and logarithmic Mahler measure.
+The [sparse coefficient estimate in C1614](../claims/Yin_C_A1614_v1.md#sparse-coefficients) uses the exponentiated normalization of [AV19](../audits/literature/AV19/readme.md#yin) to control matrix minors independently of their exponent spans.
 
 ### Finite trajectories and algebraic entropy
 

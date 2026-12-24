@@ -233,10 +233,19 @@ For A0004 [C1603](../claims/Yin_C_A1603_v1.md#decision-reviewed-single-moving-po
 Failure gives nullities \(\theta^{n+1}\) on replacing that entry by a signed \(n\)-th power of a fixed shift.
 Only equalities among the first three values are needed in the opposite direction.
 The obstruction is simultaneous agreement of a single rational contraction with several powers on nonzero subspaces, even though changing the phase removes every agreement.
-Can the geometry of the equality subspaces force an actual projection of fractional trace in the division closure without a computability hypothesis on that trace?
+[C1611](../claims/Yin_C_A1611_v1.md#decision-reviewed-atomless-replacement) rules out rational recovery of the coincidence projections from the contraction and shift alone after making the lamp support infinite while preserving the endpoint atoms.
+For amenable shifts rational identities survive replacement of the lamp by an atomless one, including identities using adjoints.
+[C1610](../claims/Yin_C_A1610_v1.md#decision-reviewed-independent-lamps) recovers the individual range projections using free shifts when the ranks of independent lamps add to one.
+All translated kernel projections of the lamps can still commute.
+Can one force this exact sum using further group letters in the presence of a noncomputable fractional nullity?
+
 [C1604](../claims/Yin_C_A1604_v1.md#decision-reviewed-two-coordinate-tests) separates the gap for total nullity, equivalent to A0004, from the gap for a coordinate on kernels of dimension one with an injective square complement, equivalent to marked rank continuity.
 The latter test only needs operator norm and a pair of conjugates of one large spectral projection.
 Both gaps follow from the gap on all individual coordinate traces and together imply A0003.
+By [C1608](../claims/Yin_C_A1608_v1.md#decision-reviewed-free-coordinate), finiteness of the negative logarithmic integral for each injective difference of a coordinate and its free conjugate detects A0004 on the same fixed group.
+Uniformity in the input size and coefficient sum detects marked rank continuity as well.
+For rank tests on freely extended equations, [C1613](../claims/Yin_C_A1613_v1.md#decision-reviewed-free-thresholds) and [C1615](../claims/Yin_C_A1615_v1.md#decision-reviewed-free-subspaces) give finite-dimensional subspace maxima with an error of power order at positive thresholds.
+Can one bound these deficits away from the half-atom obstruction in C1608 using the original integral rows?
 
 [C1480](../claims/Yin_C_A1480_v1.md#decision-reviewed-cyclic-sections) identifies the interval convergence assertion for all finite presentations that would imply A0004 via C1396.
 [C1482](../claims/Yin_C_A1482_v1.md#decision-reviewed-path-tests) tests the ranks in A0004 and the uniform logarithmic assertion for torsion-free groups on the same sequence of sections of gapped matrices.

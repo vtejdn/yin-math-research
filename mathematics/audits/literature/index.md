@@ -764,3 +764,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Gui04 unaudited discovery overview](Gui04/readme.md#unaudited-discovery-overview) | Free actions on Bruhat–Tits trees, limit groups and successive cyclic splittings. |
 | [Gui04 U1](Gui04/Yin_U001.md#gui04-u001) | Markings, trace valuations and the group hierarchy from a free action. |
 | [HS07b unaudited discovery overview](HS07b/readme.md#unaudited-discovery-overview) | Poly-free series for right-angled Artin groups and graph colorings. |
+| [AV19 unaudited discovery overview](AV19/readme.md#unaudited-discovery-overview) | Bounding coefficients of a Laurent polynomial by its Mahler measure and the number of monomials. |
