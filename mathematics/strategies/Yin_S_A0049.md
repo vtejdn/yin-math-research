@@ -193,8 +193,17 @@ The [two-sided word count in C1715](../claims/Yin_C_A1715_v1.md#decision-reviewe
 Below two such orbits [C1718](../claims/Yin_C_A1718_v1.md#decision-reviewed-one-orbit) gives an explicit power of the threshold, with exponent the reciprocal of the positive rank.
 At exactly two, even with just two letters and exactly twice the length in surviving words, [C1720](../claims/Yin_C_A1720_v1.md#decision-reviewed-two-orbits) includes the general questions by [embedding with inverse cubes](../claims/Yin_C_A1719_v1.md#decision-reviewed-inverse-cubes).
 The last construction needs a zero summand.
-Can sparse partial permutation coefficients force another label to be spent on the constant part of the residual pencil?
-For injective matrices, how close to growth rate one can a universal encoding come?
+If each periodic return is semisimple at one, [C1721](../claims/Yin_C_A1721_v1.md#decision-reviewed-periodic-semisimplicity) removes the extra constant from the residual pencil.
+Two orbits still give the power bound for partial permutations.
+At three orbits [C1722](../claims/Yin_C_A1722_v1.md#decision-reviewed-three-orbits) includes the general determinant questions with two nonnegative partial permutation matrices satisfying \(P^2=Q^3=0\).
+
+For injective matrices [C1723](../claims/Yin_C_A1723_v1.md#decision-reviewed-sparse-rate) gives the same sparsity at exponential word growth with rate \(\beta\) arbitrarily close to one.
+[C1724](../claims/Yin_C_A1724_v1.md#decision-reviewed-superlinear-rate) has superlinear loss on one fixed pair with \(\beta-1\) decreasing at a power rate in size \(N\).
+On strongly connected graphs [C1725](../claims/Yin_C_A1725_v1.md#decision-reviewed-branch-cost) bounds the number of branching vertices by \(\beta^N-1\) and computes the two kernel corrections for removing the other vertices.
+With \(\beta^N\) bounded, [C1726](../claims/Yin_C_A1726_v1.md#decision-reviewed-growth-dichotomy) shows that even a linear bound for injective tests on each fixed pair would imply full template uniformity.
+Failure would give every prescribed rate of loss on an arithmetic progression of sizes, with a single pair for the whole progression.
+For any fixed upper bound strictly between two and three, [C1727](../claims/Yin_C_A1727_v1.md#decision-reviewed-trinomial-interval) identifies the first interval with the question for \(1-u-v\).
+Can the signed trinomial be controlled when the two returns have height zero and the subgroup they generate has no known ordered coset action?
 
 [C1447](../claims/Yin_C_A1447_v1.md#decision-reviewed-window-increments) recovers the regularized determinant on any group by finite sets of rows, with an explicit error depending only on the norm bound, column count, radius and regularization.
 [C1461](../claims/Yin_C_A1461_v1.md#decision-reviewed-deletion-moments) gives a bounded error down to reciprocal radius for local choices of subsets matching a finite list of trace moments.

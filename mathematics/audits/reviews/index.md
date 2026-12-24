@@ -1658,6 +1658,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1678](Yin_R_A1678_v1.md#finding) | Integer rank and a sharp power bound below two nonperiodic orbits | [v1](Yin_R_A1678_v1.md) |
 | [Yin_R_A1679](Yin_R_A1679_v1.md#finding) | Marked embedding on two generators with inverse cubes | [v1](Yin_R_A1679_v1.md) |
 | [Yin_R_A1680](Yin_R_A1680_v1.md#finding) | Universal tests at two nonperiodic orbits | [v1](Yin_R_A1680_v1.md) |
+| [Yin_R_A1681](Yin_R_A1681_v1.md#finding) | Semisimple periodic products and the two-orbit bound | [v1](Yin_R_A1681_v1.md) |
+| [Yin_R_A1682](Yin_R_A1682_v1.md#finding) | Three-orbit tests on two nilpotent partial permutations | [v1](Yin_R_A1682_v1.md) |
+| [Yin_R_A1683](Yin_R_A1683_v1.md#finding) | Near-critical growth with nullity and determinant preserved | [v1](Yin_R_A1683_v1.md) |
+| [Yin_R_A1684](Yin_R_A1684_v1.md#finding) | Superlinear determinant loss at rates approaching one | [v1](Yin_R_A1684_v1.md) |
+| [Yin_R_A1685](Yin_R_A1685_v1.md#finding) | Branch count and exact cost of deterministic paths | [v1](Yin_R_A1685_v1.md) |
+| [Yin_R_A1686](Yin_R_A1686_v1.md#finding) | Growth dichotomy on one fixed pair | [v1](Yin_R_A1686_v1.md) |
+| [Yin_R_A1687](Yin_R_A1687_v1.md#finding) | The first growth interval and trinomial tests | [v1](Yin_R_A1687_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
