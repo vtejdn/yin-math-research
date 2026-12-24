@@ -332,7 +332,12 @@ For a direct order argument, the required invariant extension cannot be assumed 
    [C1516](../claims/Yin_C_A1516_v1.md#decision-reviewed-weighted-centers) allows several test points, and [C1517](../claims/Yin_C_A1517_v1.md#decision-reviewed-signed-points) gives up to three Gaussian integer points at cost \(\log 2\) for the signed two-term sums, including the cyclic sixfold exception.
    [C1518](../claims/Yin_C_A1518_v1.md#decision-reviewed-signed-polynomials) gives the full generic rank and an explicit omitted-zero bound for arbitrary matrix polynomials in one such sum over an independent group satisfying the determinant inequality.
    In the one-point cases a constant coefficient of maximal rank instead permits an arbitrary coefficient group, with loss at most the degree times the rank times \(\log 2\) from that coefficient.
-   For several independent signed pairs, test different rates of approach to their scalar centers to avoid paying for a new rectangular compression at every step.
+   [C1519](../claims/Yin_C_A1519_v1.md#decision-reviewed-reduced-potentials) and [C1520](../claims/Yin_C_A1520_v1.md#decision-reviewed-successive-tests) pass from all integral directions at a grid of points to successive removal of the logarithmic masses.
+   [C1521](../claims/Yin_C_A1521_v1.md#decision-reviewed-directional-sections) gives exact integration of full logarithms and the corresponding section criterion with independent operator coefficients.
+   [C1522](../claims/Yin_C_A1522_v1.md#decision-reviewed-degree-costs) adds the losses for several independent signed pairs, with one rectangular compression.
+   [C1523](../claims/Yin_C_A1523_v1.md#decision-reviewed-alternating-products) removes the cost of that compression by repeating a polynomial and its reflected adjoint at two independent tuples.
+   For an arbitrary rectangular polynomial of multidegree bounded by \((d_i)_i\) over an independent group satisfying the determinant inequality, the resulting rank is its maximum scalar rank \(\rho\) and its omitted-zero logarithm is at least \(-\rho(\sum_i d_i)\log 2\).
+   To seek a nonnegative bound, keep the proportions of the three labels in a fixed matching, allow a test at infinity and combine the roots of a vanishing matching coefficient in a single test.
    A general group matrix still lacks a decomposition into such independent variables.
 
 ## Evidence Pointers

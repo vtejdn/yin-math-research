@@ -1455,6 +1455,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1475](Yin_R_A1475_v1.md#finding) | Finite scalar tests and substitution at several centers | [v1](Yin_R_A1475_v1.md) |
 | [Yin_R_A1476](Yin_R_A1476_v1.md#finding) | Scalar test points for a sum of two group elements | [v1](Yin_R_A1476_v1.md) |
 | [Yin_R_A1477](Yin_R_A1477_v1.md#finding) | Rank and determinant estimates for polynomials in a signed pair | [v1](Yin_R_A1477_v1.md) |
+| [Yin_R_A1478](Yin_R_A1478_v1.md#finding) | Closure of logarithmic potentials and integration of their reduced values | [v1](Yin_R_A1478_v1.md) |
+| [Yin_R_A1479](Yin_R_A1479_v1.md#finding) | From simultaneous integral directions to successive scalar tests | [v1](Yin_R_A1479_v1.md) |
+| [Yin_R_A1480](Yin_R_A1480_v1.md#finding) | Tensor coefficients and directional Toeplitz sections | [v1](Yin_R_A1480_v1.md) |
+| [Yin_R_A1481](Yin_R_A1481_v1.md#finding) | Additive degree costs for independent signed sums over determinant and sofic groups | [v1](Yin_R_A1481_v1.md) |
+| [Yin_R_A1482](Yin_R_A1482_v1.md#finding) | Removing the cost of the rectangular compression with alternating products | [v1](Yin_R_A1482_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
