@@ -1562,6 +1562,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1582](Yin_R_A1582_v1.md#finding) | Independent review of the perfect virtually abelian group and weighted substitution | [v1](Yin_R_A1582_v1.md) |
 | [Yin_R_A1583](Yin_R_A1583_v1.md#finding) | Independent review of unimodular pencils with inverses at growing weights | [v1](Yin_R_A1583_v1.md) |
 | [Yin_R_A1584](Yin_R_A1584_v1.md#finding) | Full norm neighborhoods of restrictions and regular inverses | [v1](Yin_R_A1584_v1.md) |
+| [Yin_R_A1585](Yin_R_A1585_v1.md#finding) | The optimal cost of replacing matrix marks | [v1](Yin_R_A1585_v1.md) |
+| [Yin_R_A1586](Yin_R_A1586_v1.md#finding) | Rational lamp comparisons and the cost for monomials | [v1](Yin_R_A1586_v1.md) |
+| [Yin_R_A1587](Yin_R_A1587_v1.md#finding) | An exposed border for a homogeneous sum | [v1](Yin_R_A1587_v1.md) |
+| [Yin_R_A1588](Yin_R_A1588_v1.md#finding) | Common small subspaces of sparse systems and coset windows | [v1](Yin_R_A1588_v1.md) |
+| [Yin_R_A1589](Yin_R_A1589_v1.md#finding) | Successive support projections and the logarithms of grouped columns and rows | [v1](Yin_R_A1589_v1.md) |
+| [Yin_R_A1590](Yin_R_A1590_v1.md#finding) | The random support basis and the omitted-zero logarithm | [v1](Yin_R_A1590_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

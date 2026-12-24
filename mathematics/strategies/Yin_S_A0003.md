@@ -155,6 +155,9 @@ Passing to these quotients prevents approximation by the [specified target class
 Any jump permits the proportion near zero to approach one across the family of tests.
 With the [individual logarithmic moment condition](../claims/Yin_C_A1398_v1.md#consequences-for-integrality) at an exponent strictly between \(1-10^{-9}\) and one, the quantile bound would imply A0001.
 [C1414](../claims/Yin_C_A1414_v1.md#tests-for-torsion-free-groups) gives both tests in terms of randomly ordered columns.
+Under independent uniform priorities [C1630](../claims/Yin_C_A1630_v1.md#decision-reviewed-support-ratio) identifies rank with the expected number of root columns outside the closed span of their predecessors.
+Whenever a column lies in the span closure it admits an exact square summable relation using just those predecessors, almost surely.
+Can the probabilities of such relations be bounded through the dimensions on finite sets of earlier columns?
 [C1461](../claims/Yin_C_A1461_v1.md#decision-reviewed-deletion-moments) bounds the truncated logarithmic moment using one linear equation per degree on distributions of local column sets, without consistency with any global order.
 A fixed positive lower bound on the distance to the chosen columns at every depth suffices for the ordinary logarithmic bound on an injective input.
 Its failure in this test alone does not force spectral loss.
@@ -238,6 +241,10 @@ For amenable shifts rational identities survive replacement of the lamp by an at
 [C1610](../claims/Yin_C_A1610_v1.md#decision-reviewed-independent-lamps) recovers the individual range projections using free shifts when the ranks of independent lamps add to one.
 All translated kernel projections of the lamps can still commute.
 Can one force this exact sum using further group letters in the presence of a noncomputable fractional nullity?
+
+With one column and row for each of several rational functions of a torus lamp, [C1626](../claims/Yin_C_A1626_v1.md#decision-reviewed-rational-lamps) proves that the universal rank test is already equivalent to bounded logarithmic differences after clearing the denominators.
+For homogeneous terms [C1627](../claims/Yin_C_A1627_v1.md#decision-reviewed-exposed-border) needs just finitely many integer ranks and a unique extremal sum of degrees to recover the exact rank.
+Can the integer rank tests be reduced further when the only repeated degrees occur inside one block of [C1629](../claims/Yin_C_A1629_v1.md#decision-reviewed-successive-supports)?
 
 [C1604](../claims/Yin_C_A1604_v1.md#decision-reviewed-two-coordinate-tests) separates the gap for total nullity, equivalent to A0004, from the gap for a coordinate on kernels of dimension one with an injective square complement, equivalent to marked rank continuity.
 The latter test only needs operator norm and a pair of conjugates of one large spectral projection.

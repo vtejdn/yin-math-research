@@ -94,6 +94,9 @@ This leaves the multiplicity at zero unchanged and rules out a general reduction
 For that question test how much of the construction in [C1108](../claims/Yin_C_A1108_v1.md#statement) survives when exact projections from growing finite subgroups are unavailable.
 
 [C1414](../claims/Yin_C_A1414_v1.md#statement) expresses the logarithmic integral of an injective contraction as a sum of expected costs of predicting columns from their predecessors in an invariant order.
+For arbitrary kernels [C1630](../claims/Yin_C_A1630_v1.md#decision-reviewed-support-ratio) divides each surviving distance by the corresponding distance for the input support projection.
+Taking the ratio before the logarithm works even if neither logarithm is separately integrable.
+Can one choose a random set of the full support dimension for which the cost of the projection itself is uniformly integrable?
 [C1447](../claims/Yin_C_A1447_v1.md#decision-reviewed-window-increments) recovers the regularized determinant on any group by finite sets of rows, with an explicit error depending only on the norm bound, column count, radius and regularization.
 [C1461](../claims/Yin_C_A1461_v1.md#decision-reviewed-deletion-moments) gives a bounded error down to reciprocal radius for local choices of subsets matching a finite list of trace moments.
 With a uniform positive lower bound on the selected distances to spans at every degree it excludes a kernel and bounds the ordinary logarithm.
@@ -239,6 +242,11 @@ Uniform comparison is equivalent by [C1604](../claims/Yin_C_A1604_v1.md#decision
 [C1608](../claims/Yin_C_A1608_v1.md#decision-reviewed-free-coordinate) gives the two tests by individual and uniform logarithmic bounds on injective differences of a kernel coordinate and its free conjugate.
 [C1611](../claims/Yin_C_A1611_v1.md#decision-reviewed-atomless-replacement) obstructs recovering projections from the moving power alone after preserving its geometric nullities.
 For independent lamps with free shifts [C1610](../claims/Yin_C_A1610_v1.md#decision-reviewed-independent-lamps) gives an additive logarithmic bound, with an exact correction by the projection model when the sum of the lamp ranks is at most one.
+For arbitrary shifts and one matrix at each site, [C1625](../claims/Yin_C_A1625_v1.md#decision-reviewed-single-site-cost) identifies the optimal comparison cost with that of a family of ordinary determinants.
+For rational torus lamps [C1626](../claims/Yin_C_A1626_v1.md#decision-reviewed-rational-lamps) gives uniformity even in the exponents at fixed coefficients, provided the universal rank test holds.
+For homogeneous units with a unique extremal sum of degrees, [C1627](../claims/Yin_C_A1627_v1.md#decision-reviewed-exposed-border) bounds the full integral from below by one bordered determinant and the selected unit logarithms when the fixed table has integral ranks.
+The [successive projections of C1629](../claims/Yin_C_A1629_v1.md#decision-reviewed-successive-supports) give a comparison at every threshold without integrality, paying for any missing rank times the truncation depth.
+Can a sequence of projections achieve bounded total cost when no single choice gives the whole rank?
 On positive spectral scales [C1618](../claims/Yin_C_A1618_v1.md#decision-reviewed-compressed-derivatives) bounds the squared norm of the compressed derivative by the threshold times the trace norm of the squared displacement multiplier.
 [C1619](../claims/Yin_C_A1619_v1.md#decision-reviewed-betti-mass) uses all independent translates on the small singular space and the dimension of regular cocycles to bound its trace.
 Two distinct nonidentity marks give a power bound above half the rank of the relation matrix.
@@ -270,7 +278,9 @@ Can a uniform lower bound be obtained from the two fixed endpoint maps after rem
 [C1483](../claims/Yin_C_A1483_v1.md#decision-reviewed-cubic-covers) replaces a sparse square matrix by the unweighted biadjacency of a connected cubic cover at linear cost for any fixed prescribed girth.
 [C1621](../claims/Yin_C_A1621_v1.md#decision-reviewed-full-restrictions) detects the group of return labels in every exact full restriction by testing one eigenspace in all representations.
 The examples of [C1624](../claims/Yin_C_A1624_v1.md#decision-reviewed-norm-restrictions) have superlinear logarithmic losses, inverses on every regular \(\ell^p\) space with \(1<p<\infty\), and no such restriction of index greater than one throughout a full norm neighborhood, even after fixed invertible changes and stabilization.
-Can a part of the small spectrum of the input be transported without preserving that eigenspace?
+For the augmented systems of [C1628](../claims/Yin_C_A1628_v1.md#decision-reviewed-common-spaces), injectivity of nonzero integral scalars on torsion-free groups prevents transport of any fixed positive proportion of the small space to a window of bounded complexity under the specified coordinate changes.
+With suitable identity summands even the common loss per coordinate tends to zero while that of the source tends to infinity.
+Can one transfer the small spectrum of the unaugmented system by allowing a bounded sum of translations on each input?
 [C1484](../claims/Yin_C_A1484_v1.md#decision-reviewed-logarithmic-girth) retains the full scaled logarithmic profile of C1222 with girth proportional to the logarithm of the number of vertex types.
 [C1485](../claims/Yin_C_A1485_v1.md#decision-reviewed-cubic-limits) realizes every limit up to the tree value, including negative infinity, on the same sequence of bases with one finitely presented torsion-free deck group.
 The nonidentity labels can be confined to a fixed set of at most \(N^{1-\delta}\) positions for some \(\delta>0\), where \(N\) counts vertices on one side.

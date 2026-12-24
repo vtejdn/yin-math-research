@@ -718,6 +718,9 @@ The [uniform moment estimate](../claims/Yin_C_A0461_v1.md#from-individual-comput
 The [determinant and sofic radicals](../claims/Yin_C_A0466_v1.md#statement) are intersections of kernels over the indicated classes of quotients of a free group.
 A [local embedding into finite groups](../claims/Yin_C_A0467_v1.md#finite-local-models-of-the-kernel) is required only on the chosen finite set and its indicated products.
 The [lamp degree and regularized logarithm](../claims/Yin_C_A0468_v1.md#statement) are defined for a transitive set of coordinates and an invariant field law.
+The [matrix law and logarithmic comparison cost](../claims/Yin_C_A1625_v1.md#single-site-comparison) use unnormalized column traces, with [rational lamps](../claims/Yin_C_A1626_v1.md#two-choices-of-lamp-functions) tested also in equations retaining the denominators.
+The [exposed border](../claims/Yin_C_A1627_v1.md#degrees-and-bordered-matrices) uses the sum of the degrees on feasible subsets, while the [successive supports](../claims/Yin_C_A1629_v1.md#two-increasing-families) use the spans of earlier ranges on both sides.
+The [column distances and the selected sites](../claims/Yin_C_A1630_v1.md#distances-and-exact-relations) use opposite orders for the input support and the kernel, with [logarithms of the ratios](../claims/Yin_C_A1630_v1.md#logarithmic-identity-and-comparison) taken on selected sites only.
 The [negative central summand](../claims/Yin_C_A0470_v1.md#statement) uses a normalized group trace on the summand and the sum of the matrix diagonal traces.
 The [summed proximity of an algebraic tuple](../claims/Yin_C_A0472_v1.md#statement) counts every field embedding and uses the index of the common denominator ideal.
 The [coset coefficient of a reverse defect](../claims/Yin_C_A0473_v1.md#statement) depends on the specified quotient and its approximation over the prime field.

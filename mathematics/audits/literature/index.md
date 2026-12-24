@@ -767,3 +767,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [AV19 unaudited discovery overview](AV19/readme.md#unaudited-discovery-overview) | Bounding coefficients of a Laurent polynomial by its Mahler measure and the number of monomials. |
 | [Sta71 unaudited discovery overview](Sta71/readme.md#unaudited-discovery-overview) | Generator counts for free products and splitting of groups with infinitely many ends. |
 | [Sta71 U1](Sta71/Yin_U001.md#sta71-u001) | Finite-index invariance of ends, the torsion-free splitting theorem and Grushko's rank formula. |
+| [LS09 unaudited discovery overview](LS09/readme.md#unaudited-discovery-overview) | Closedness of the principal minor image and coordinates for the projective version. |
