@@ -1687,6 +1687,15 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1707](Yin_R_A1707_v1.md#finding) | Approximating extremal logarithms by cyclic central markings | [v1](Yin_R_A1707_v1.md) |
 | [Yin_R_A1708](Yin_R_A1708_v1.md#finding) | Brown atoms, spherical regularity and optimal tensor costs | [v1](Yin_R_A1708_v1.md) |
 | [Yin_R_A1709](Yin_R_A1709_v1.md#finding) | Area and arclength densities for Brown measures over free groups | [v1](Yin_R_A1709_v1.md) |
+| [Yin_R_A1710](Yin_R_A1710_v1.md#finding) | Semialgebraic lower estimates for counts under coefficient changes | [v1](Yin_R_A1710_v1.md) |
+| [Yin_R_A1711](Yin_R_A1711_v1.md#finding) | Power bounds through free products over a finite-dimensional algebra | [v1](Yin_R_A1711_v1.md) |
+| [Yin_R_A1712](Yin_R_A1712_v1.md#finding) | Power estimates with a varying independent torus | [v1](Yin_R_A1712_v1.md) |
+| [Yin_R_A1713](Yin_R_A1713_v1.md#finding) | Sparse graph determinants and positive regularizations | [v1](Yin_R_A1713_v1.md) |
+| [Yin_R_A1714](Yin_R_A1714_v1.md#finding) | Rank tests and two tails on iterated free and central products | [v1](Yin_R_A1714_v1.md) |
+| [Yin_R_A1715](Yin_R_A1715_v1.md#finding) | Sharp determinant bounds from a finite list of moments | [v1](Yin_R_A1715_v1.md) |
+| [Yin_R_A1716](Yin_R_A1716_v1.md#finding) | Computing determinant ranges on iterated products | [v1](Yin_R_A1716_v1.md) |
+| [Yin_R_A1717](Yin_R_A1717_v1.md#finding) | An exact series of local squared norms for the omitted-zero determinant | [v1](Yin_R_A1717_v1.md) |
+| [Yin_R_A1718](Yin_R_A1718_v1.md#finding) | Guaranteed rank under free substitutions | [v1](Yin_R_A1718_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

@@ -93,6 +93,11 @@ Test whether one can retain a fixed fraction of a logarithmic tail when the only
 This leaves the multiplicity at zero unchanged and rules out a general reduction based just on finding kernel vectors in one such sequence space.
 For that question test how much of the construction in [C1108](../claims/Yin_C_A1108_v1.md#statement) survives when exact projections from growing finite subgroups are unavailable.
 
+[C1755](../claims/Yin_C_A1755_v1.md#decision-reviewed-sharp-moments) controls the largest possible omitted-zero logarithm at fixed moments with the same power as the positive singular tail when the kernel is known.
+A logarithmic loss is necessary for general laws with unknown kernel.
+For any group [C1757](../claims/Yin_C_A1757_v1.md#decision-reviewed-local-squares) gives an exact series of local squared norms, with weights comparable to the reciprocals of the odd parts of the indices at fixed norm bound.
+Can relations inside successive balls force large coefficients on enough scales to make that series diverge on a torsion-free group?
+
 [C1414](../claims/Yin_C_A1414_v1.md#statement) expresses the logarithmic integral of an injective contraction as a sum of expected costs of predicting columns from their predecessors in an invariant order.
 For arbitrary kernels [C1630](../claims/Yin_C_A1630_v1.md#decision-reviewed-support-ratio) divides each surviving distance by the corresponding distance for the input support projection.
 Taking the ratio before the logarithm works even if neither logarithm is separately integrable.
@@ -198,6 +203,9 @@ The free group [edge determinant formula in C1743](../claims/Yin_C_A1743_v1.md#d
 [C1745](../claims/Yin_C_A1745_v1.md#decision-reviewed-weighted-powers) controls both singular tails using only the nonzero values of finitely many polynomial tests for domain and rank.
 Consequently [C1746](../claims/Yin_C_A1746_v1.md#decision-reviewed-central-markings) permits arbitrary additional torsion-free abelian markings in a direct factor, with uniform powers independent of their lengths.
 For algebraic input [C1747](../claims/Yin_C_A1747_v1.md#decision-reviewed-central-extrema) computes the optimal bound over these markings to any prescribed precision by testing cyclic markings.
+[C1752](../claims/Yin_C_A1752_v1.md#decision-reviewed-central-transfer) permits iterating the central step with free products.
+This gives [two uniform powers in C1754](../claims/Yin_C_A1754_v1.md#decision-reviewed-iterated-powers) even for relative inverses and [effective approximation of the whole range in C1756](../claims/Yin_C_A1756_v1.md#decision-reviewed-iterated-extrema) on coefficient sets specified by a fixed lower bound on the weight.
+The [exact difference in C1753](../claims/Yin_C_A1753_v1.md#decision-reviewed-sparse-difference) evaluates the logarithm by two sparse matrices sharing both kernel and range projection when either logarithm is finite.
 The remaining product question includes replacing this central factor by a second nonabelian free group.
 
 For integral pencils the size of the language of nonzero coefficient products gives a different test, independent of relations among the group labels.
@@ -321,7 +329,10 @@ For a stack of free measurements [C1613](../claims/Yin_C_A1613_v1.md#decision-re
 [C1612](../claims/Yin_C_A1612_v1.md#decision-reviewed-product-loss) controls the cost of products even when the right factor has a kernel.
 [C1615](../claims/Yin_C_A1615_v1.md#decision-reviewed-free-subspaces) transfers power decay at arbitrary input dimension and on a fixed graph ball.
 For coefficients in a torsion-free abelian group [C1614](../claims/Yin_C_A1614_v1.md#decision-reviewed-sparse-minors) gives uniform criteria through finite patterns of coefficients of ordinary minors.
-Can the same tests give power bounds on the positive spectrum after allowing rank loss in some of the ordinary minors?
+The [lower semicontinuous count estimates in C1750](../claims/Yin_C_A1750_v1.md#decision-reviewed-lower-counts) allow the ranks of individual trials to drop.
+[C1751](../claims/Yin_C_A1751_v1.md#decision-reviewed-free-products) then controls the entire positive spectrum for free products of inputs satisfying those estimates.
+For a completely arbitrary free substitution [C1758](../claims/Yin_C_A1758_v1.md#decision-reviewed-free-guarantees) controls the top mass given by the minimum base rank, charging one upper tail of the substitution.
+Test how much of the remaining positive spectrum can be controlled from the ranks and small singular values of linear tests on the substitution.
 
 [C1476](../claims/Yin_C_A1476_v1.md#decision-reviewed-positive-mass) recovers the full omitted-zero integral of a bounded positive operator by taking the top mass predicted by its rank in relative Følner sections.
 This works even if the normalized ranks of the sections do not converge to that rank.
