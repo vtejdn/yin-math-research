@@ -1522,6 +1522,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1542](Yin_R_A1542_v1.md#finding) | Exact rank formulas on a neighborhood from finite tests in the kernel | [v1](Yin_R_A1542_v1.md) |
 | [Yin_R_A1543](Yin_R_A1543_v1.md#finding) | All positive singular values and rational formulas from a finite list in the kernel | [v1](Yin_R_A1543_v1.md) |
 | [Yin_R_A1544](Yin_R_A1544_v1.md#finding) | Uniform kernel tests for series with residually acting factors | [v1](Yin_R_A1544_v1.md) |
+| [Yin_R_A1545](Yin_R_A1545_v1.md#finding) | A circle estimate for rational operations with defective inverses | [v1](Yin_R_A1545_v1.md) |
+| [Yin_R_A1546](Yin_R_A1546_v1.md#finding) | Finite downward shifts and the two inverse criteria | [v1](Yin_R_A1546_v1.md) |
+| [Yin_R_A1547](Yin_R_A1547_v1.md#finding) | Linear rank errors and simultaneous logarithmic bounds | [v1](Yin_R_A1547_v1.md) |
+| [Yin_R_A1548](Yin_R_A1548_v1.md#finding) | Fixed logarithmic tests for locally indicable extensions | [v1](Yin_R_A1548_v1.md) |
+| [Yin_R_A1549](Yin_R_A1549_v1.md#finding) | Projection traces and estimates on central summands in a locally indicable extension | [v1](Yin_R_A1549_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

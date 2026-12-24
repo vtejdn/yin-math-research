@@ -214,7 +214,12 @@ This yields [exact rank formulas in C1582](../claims/Yin_C_A1582_v1.md#decision-
 There is no bound on word length in an auxiliary free basis.
 [C1583](../claims/Yin_C_A1583_v1.md#decision-reviewed-finite-full-integral) restricts the relative inverses in the chosen formulas to the kernel and removes all of them at gaps greater than one half.
 [C1584](../claims/Yin_C_A1584_v1.md#decision-reviewed-residual-series) covers arbitrary products of free groups and bounded series of residually acting factors.
-For arbitrary locally indicable limiting quotients can one force exact zero in C1579 by a finite factorization that does not require the hierarchy?
+The [circle calculation of C1585](../claims/Yin_C_A1585_v1.md#decision-reviewed-circle-defects) allows input ranks to have small defects, and [C1586](../claims/Yin_C_A1586_v1.md#decision-reviewed-downward-shifts) supplies those calculations from the ordered leading terms.
+By [C1587](../claims/Yin_C_A1587_v1.md#decision-reviewed-linear-loss) the rank formula here has error at most a fixed multiple of the error on the kernel differences.
+For arbitrary locally indicable limiting quotients [C1588](../claims/Yin_C_A1588_v1.md#decision-reviewed-fixed-logarithmic-tests) gives an additional error controlled by a single rank increment on the whole group.
+This increment can be made arbitrarily small with a longer list of kernel tests.
+Can exact gaps on a fixed finite list already force it to vanish?
+In the rank closure [C1589](../claims/Yin_C_A1589_v1.md#decision-reviewed-projection-traces) gives equality of the sets of projection traces in each size with those in the kernel, even without any gaps.
 
 [C1480](../claims/Yin_C_A1480_v1.md#decision-reviewed-cyclic-sections) identifies the interval convergence assertion for all finite presentations that would imply A0004 via C1396.
 [C1482](../claims/Yin_C_A1482_v1.md#decision-reviewed-path-tests) tests the ranks in A0004 and the uniform logarithmic assertion for torsion-free groups on the same sequence of sections of gapped matrices.

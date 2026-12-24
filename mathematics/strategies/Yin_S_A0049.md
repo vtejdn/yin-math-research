@@ -177,7 +177,12 @@ For unbounded lengths the [moving leading coefficients of C1578](../claims/Yin_C
 Under the same type of finite rank gap assumptions, [C1583](../claims/Yin_C_A1583_v1.md#decision-reviewed-finite-full-integral) bounds both logarithmic tails on the whole positive spectrum.
 The bound uses the untruncated negative logarithmic integrals in the kernel.
 [C1584](../claims/Yin_C_A1584_v1.md#decision-reviewed-residual-series) covers arbitrary products of free groups, and products of right-angled Artin groups with a common bound on the number of colors.
-Can one obtain comparisons at every truncation depth or dispense with the hierarchy of the limiting quotient?
+[C1585](../claims/Yin_C_A1585_v1.md#decision-reviewed-circle-defects) compares the clipped integrals by allowing singular inputs to inversion and charging their rank defects.
+[C1586](../claims/Yin_C_A1586_v1.md#decision-reviewed-downward-shifts) encodes the descent at several degree scales in finite calculations to which this comparison applies.
+[C1587](../claims/Yin_C_A1587_v1.md#decision-reviewed-linear-loss) therefore gives the comparison at every common truncation depth, with a linear cost in discarded mass for rank errors on the finite list.
+For every locally indicable quotient [C1588](../claims/Yin_C_A1588_v1.md#decision-reviewed-fixed-logarithmic-tests) keeps the constant and logarithmic tests fixed at arbitrarily high accuracy.
+Only the extra rank tests and their tolerance depend on the desired accuracy.
+Can we remove all extra tests when the initial rank hypotheses hold exactly?
 
 [C1476](../claims/Yin_C_A1476_v1.md#decision-reviewed-positive-mass) recovers the full omitted-zero integral of a bounded positive operator by taking the top mass predicted by its rank in relative Følner sections.
 This works even if the normalized ranks of the sections do not converge to that rank.
@@ -196,7 +201,8 @@ For a locally indicable quotient, [C1436](../claims/Yin_C_A1436_v1.md#decision-r
 At a common denominator across a family, [C1438](../claims/Yin_C_A1438_v1.md#decision-reviewed-moving-corners) compares ranks using two orders of compression, and [C1439](../claims/Yin_C_A1439_v1.md#decision-reviewed-corner-tables) gives finite tests for leading terms even at changing cyclic quotients.
 This gives [a computable list of kernel matrices in C1440](../claims/Yin_C_A1440_v1.md#decision-reviewed-uniform-kernel) controlling the entire negative logarithmic integral of any one word matrix, including with moving complex coefficients.
 The uniform question is therefore equivalent for these families and their kernels.
-The elimination of the common denominator in C1583 presently uses the restriction on the limiting marked quotients.
+[C1589](../claims/Yin_C_A1589_v1.md#decision-reviewed-projection-traces) replaces the common denominator by a lower bound for relative ranks on central summands of the rank closure of the kernel.
+Can we do this over a diffuse central algebra without assuming that each central cut belongs to the rank closure?
 
 For [the sparse pencils](../claims/Yin_C_A1222_v1.md#statement), [C1416](../claims/Yin_C_A1416_v1.md#statement) excludes a bounded number of types on full coset restrictions and on the specified windows even with the stated errors.
 [C1478](../claims/Yin_C_A1478_v1.md#decision-reviewed-prescribed-section-limits) realizes those losses by routing the sparse matrices in a fixed solvable torsion-free quotient and using a boundary of two adjacent levels.

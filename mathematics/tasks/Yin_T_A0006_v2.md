@@ -596,7 +596,15 @@ If the positive rank differences for the designated pairs of used matrices are a
 There is no rank hypothesis on the target and no global denominator required on the kernel.
 [C1584](../claims/Yin_C_A1584_v1.md#decision-reviewed-residual-series) supplies the effective compact family, also for subgroups of products of right-angled Artin groups with a given color bound.
 For integral input of bounded size and coefficient sum, a grid and a uniform lower logarithmic bound on the used tests suffice for the corresponding uniform bounds in the extension.
-For a free quotient with bounded lengths in a free basis, [C1577](../claims/Yin_C_A1577_v1.md#decision-reviewed-free-coefficient-tests) also gives the comparison of negative logarithms truncated at a common depth.
+For a free quotient with bounded lengths in a free basis, [C1577](../claims/Yin_C_A1577_v1.md#decision-reviewed-free-coefficient-tests) gives the comparison of negative logarithms truncated at a common depth.
+[C1587](../claims/Yin_C_A1587_v1.md#decision-reviewed-linear-loss) gives the comparison at every common depth throughout the families above.
+If the used differences below \(\delta\) are at most \(e\), the rank error and the mass to discard from the largest absolute logarithms are both at most \(Ce\), after choosing the list and constant there.
+
+For arbitrary locally indicable quotients [C1588](../claims/Yin_C_A1588_v1.md#decision-reviewed-fixed-logarithmic-tests) gives the comparison at every depth with fixed logarithmic tests and an additional loss controlled by one rank difference on the whole group.
+Increasing only the kernel rank tests and tightening their tolerance forces this loss below any prescribed positive accuracy.
+With a common denominator throughout the kernel the loss vanishes.
+[C1589](../claims/Yin_C_A1589_v1.md#decision-reviewed-projection-traces) also gives the whole integral on central summands of the rank closure of the kernel where every nonzero scalar projection has relative trace at least \(\delta\).
+The same constant and tests apply to the sum of those summands, independently of their weights and number.
 
 ## Current decision
 
