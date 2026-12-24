@@ -1618,6 +1618,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1638](Yin_R_A1638_v1.md#finding) | Critical negative and logarithmic moments under the change of shift | [v1](Yin_R_A1638_v1.md) |
 | [Yin_R_A1639](Yin_R_A1639_v1.md#finding) | Critical sampling for sums of interval projections on free generators | [v1](Yin_R_A1639_v1.md) |
 | [Yin_R_A1640](Yin_R_A1640_v1.md#finding) | Exact critical loss for positive interval multipliers | [v1](Yin_R_A1640_v1.md) |
+| [Yin_R_A1641](Yin_R_A1641_v1.md#finding) | Relative logarithms with arbitrary affiliated right factor | [v1](Yin_R_A1641_v1.md) |
+| [Yin_R_A1642](Yin_R_A1642_v1.md#finding) | Dimension-free approximation of the relative logarithm by a constant | [v1](Yin_R_A1642_v1.md) |
+| [Yin_R_A1643](Yin_R_A1643_v1.md#finding) | Logarithmic shifts in a diffuse finite factor | [v1](Yin_R_A1643_v1.md) |
+| [Yin_R_A1644](Yin_R_A1644_v1.md#finding) | Universal column for spectral support and quantitative unitary completion | [v1](Yin_R_A1644_v1.md) |
+| [Yin_R_A1645](Yin_R_A1645_v1.md#finding) | Simultaneous spectral comparison in the reduced group algebra | [v1](Yin_R_A1645_v1.md) |
+| [Yin_R_A1646](Yin_R_A1646_v1.md#finding) | Integral right multipliers for the omitted-zero logarithm | [v1](Yin_R_A1646_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

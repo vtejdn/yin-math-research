@@ -781,3 +781,6 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Mes13 unaudited discovery overview](Mes13/readme.md#unaudited-discovery-overview) | A pair of invariant binary labelings with a monotone coupling but no invariant one. |
 | [Fur10 unaudited discovery overview](Fur10/readme.md#unaudited-discovery-overview) | Secondary statement of the Löwner–Heinz inequality for bounded positive operators. |
 | [DodND unaudited discovery overview](DodND/readme.md#unaudited-discovery-overview) | Jensen's formula and the integrated zero count for a holomorphic function in a disk. |
+| [CL10 unaudited discovery overview](CL10/readme.md#unaudited-discovery-overview) | Logarithmic coordinates and distances on the positive invertible cone of a finite algebra. |
+| [JHL05 unaudited discovery overview](JHL05/readme.md#unaudited-discovery-overview) | Upper triangular decomposition with the geometric mean of the singular values on the diagonal. |
+| [Sim17 unaudited discovery overview](Sim17/readme.md#unaudited-discovery-overview) | Kato's formula for a unitary intertwining two nearby projections and a criterion for interchanging them. |

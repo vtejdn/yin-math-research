@@ -148,8 +148,16 @@ Under strict inequalities inside both nullity formulas, [C1676](../claims/Yin_C_
 When one factor has no parallel root column [C1677](../claims/Yin_C_A1677_v1.md#decision-reviewed-critical-resolvent) controls the lower tails on that scale and [C1678](../claims/Yin_C_A1678_v1.md#decision-reviewed-critical-moments) transfers moment tests from the two individual range spaces.
 For at least two intervals on distinct free generators [C1679](../claims/Yin_C_A1679_v1.md#decision-reviewed-free-intervals) gives a finite negative moment of some positive order at the sum of their lengths.
 The critical logarithm for arbitrary multipliers with those supports is [the sum of the individual logarithms and the finite contribution for the weighted projections](../claims/Yin_C_A1680_v1.md#decision-reviewed-weighted-intervals).
-Test whether the relative change of the logarithm can be controlled as an operator even when the two individual traces are infinite.
-For integral columns this would measure the cost of changing their metric without any assumption that the unknown logarithm is integrable.
+[C1681](../claims/Yin_C_A1681_v1.md#decision-reviewed-relative-logarithm) controls each integrated tail of the relative logarithm \(\log|XY|-\log|Y|\) by the corresponding tail of \(\log|X|\), including for arbitrary affiliated units \(Y\).
+Its trace recovers the extended trace of \(\log|X|\) whenever that trace is defined.
+[C1682](../claims/Yin_C_A1682_v1.md#decision-reviewed-geometric-spacing) uses a geometric diagonal to make the difference almost scalar with an error bound independent of matrix size.
+For an injective contraction in a diffuse finite factor, [C1683](../claims/Yin_C_A1683_v1.md#decision-reviewed-logarithmic-shift) recovers the negative trace logarithm as the largest downward shift in operator order, taking a supremum.
+[C1684](../claims/Yin_C_A1684_v1.md#decision-reviewed-free-column) gives a fixed first column whose compression detects any prescribed spectral projection of summed trace strictly larger than one after a free extension.
+[C1685](../claims/Yin_C_A1685_v1.md#decision-reviewed-ordered-spectra) uses successive such columns inside the reduced group algebra to place a nested family of coordinate spaces in upper spectral spaces.
+[C1686](../claims/Yin_C_A1686_v1.md#decision-reviewed-integral-shifts) then tests the exact omitted-zero loss by strict logarithmic order inequalities with integral right multipliers over the free product with two additional generators.
+For a normalized Gram matrix \(A\), the polynomial \(A+(I-A)^M\) makes the kernel contribute zero at every stage.
+Can one require the right multiplier to be a product of an integral block shear with its adjoint, so that its inverse is also integral?
+The two complementary diagonal blocks in its elimination give reciprocal metrics, which would both have to force the same shift.
 
 [C1447](../claims/Yin_C_A1447_v1.md#decision-reviewed-window-increments) recovers the regularized determinant on any group by finite sets of rows, with an explicit error depending only on the norm bound, column count, radius and regularization.
 [C1461](../claims/Yin_C_A1461_v1.md#decision-reviewed-deletion-moments) gives a bounded error down to reciprocal radius for local choices of subsets matching a finite list of trace moments.
