@@ -365,8 +365,11 @@ For a direct order argument, the required invariant extension cannot be assumed 
    [C1546](../claims/Yin_C_A1546_v1.md#decision-reviewed-quadratic-profiles) retains the arbitrary logarithmic profiles of C1222 with a fixed pair and increasing sizes.
    [C1547](../claims/Yin_C_A1547_v1.md#decision-reviewed-close-binomials) gets unbounded negative logarithms per coordinate even under exponentially small algebraic changes of the second binomial from equality.
    Its perturbed weights need not be integral.
-   Test whether just one independent return through a repeated height direction permits a uniform bound when both end squares are nonzero.
-   The uniform question for integral input still requires a size bound.
+   With independent subgroup heights on \(x^{-1}y,yx^{-1}\), [C1549](../claims/Yin_C_A1549_v1.md#decision-reviewed-rank-one-square) gives the sign for a cubic nilpotent with square of rank one by the [ordered block determinant in C1548](../claims/Yin_C_A1548_v1.md#decision-reviewed-ordered-blocks).
+   For the ordered products \(u^i v^j\) of a torsion-free pair with independent heights and no commuting nonzero powers, [C1550](../claims/Yin_C_A1550_v1.md#decision-reviewed-ordered-rank-two) gives the integral sign up to rank two of either coefficient array.
+   [C1551](../claims/Yin_C_A1551_v1.md#decision-reviewed-fixed-exponents) keeps both exponents in \([-2,2]\) by controlling all partial exponents of each marked word.
+   [C1552](../claims/Yin_C_A1552_v1.md#decision-reviewed-sixteen-translates) reduces both questions to injective \(I+A D\) of commuting determinant one, with \(\operatorname{rank}A\ge3\), entries of \(A\) in \(\{0,\pm1\}\) and sixteen choices of translates of \((u-1)(v-1)\) on the diagonal of \(D\).
+   For rank three try to bound the three leading rows after the first height shift, when two rows use different conjugates of the same generator and their leading coefficients are dependent.
 
 ## Evidence Pointers
 

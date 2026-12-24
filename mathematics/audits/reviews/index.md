@@ -1484,6 +1484,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1504](Yin_R_A1504_v1.md#finding) | Independent review of the cube-zero rank and determinant tests | [v1](Yin_R_A1504_v1.md) |
 | [Yin_R_A1505](Yin_R_A1505_v1.md#finding) | Logarithmic profiles under the quadratic encoding | [v1](Yin_R_A1505_v1.md) |
 | [Yin_R_A1506](Yin_R_A1506_v1.md#finding) | Logarithmic loss under a perturbation of the second binomial | [v1](Yin_R_A1506_v1.md) |
+| [Yin_R_A1507](Yin_R_A1507_v1.md#finding) | Ordered evaluation of a block determinant with a fixed off-diagonal line | [v1](Yin_R_A1507_v1.md) |
+| [Yin_R_A1508](Yin_R_A1508_v1.md#finding) | The two height reductions for a coefficient with cube zero | [v1](Yin_R_A1508_v1.md) |
+| [Yin_R_A1509](Yin_R_A1509_v1.md#finding) | Rank and logarithm of ordered matrices through rank two | [v1](Yin_R_A1509_v1.md) |
+| [Yin_R_A1510](Yin_R_A1510_v1.md#finding) | Independent review of the ordered matrix on a fixed square of exponents | [v1](Yin_R_A1510_v1.md) |
+| [Yin_R_A1511](Yin_R_A1511_v1.md#finding) | Sixteen translates and the rank of the coefficient matrix | [v1](Yin_R_A1511_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

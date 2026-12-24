@@ -98,6 +98,16 @@ Indeed [C779 (3)](../claims/Yin_C_A0779_v1.md#three-equivalent-tests) supplies a
 Embed its group in the fixed universal group above and use [C560](../claims/Yin_C_A0560_v1.md#statement) at multiplier two followed by [C1544](../claims/Yin_C_A1544_v1.md#statement) on the same marked product for every input.
 Both steps preserve the exact nullity, with no bound on the resulting size.
 
+## Ordered powers of two generators
+
+Take a torsion-free pair group with independent heights onto \(\mathbb Z^2\) and no commuting nonzero powers of its two generators \(u,v\).
+For matrices supported on \(u^i v^j\), [C1550](../claims/Yin_C_A1550_v1.md#statement) gives the exact regular rank whenever the smaller of the two one-variable coefficient ranks is at most two.
+This covers all two by two inputs, including singular commuting determinants.
+In the preceding fixed-group test one can replace C1544 by [C1551](../claims/Yin_C_A1551_v1.md#statement) and the [adjacent differences in C1552](../claims/Yin_C_A1552_v1.md#expanding-adjacent-differences).
+This gives one fixed finitely presented pair group of the indicated kind and integral matrices \(I+A D\) of commuting determinant one.
+The diagonal entries of \(D\) are among sixteen translates of \((u-1)(v-1)\) and the entries of \(A\) belong to \(\{0,\pm1\}\).
+A kernel of dimension strictly between zero and one requires \(\operatorname{rank} A\ge3\).
+
 ## Current decision
 
 [Selected decision](#decision-corrected-evidence)
