@@ -1732,6 +1732,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1752](Yin_R_A1752_v1.md#finding) | Uniform logarithmic tails on two cyclic levels | [v1](Yin_R_A1752_v1.md) |
 | [Yin_R_A1753](Yin_R_A1753_v1.md#finding) | Linear orbit counts and logarithmic moments below two | [v1](Yin_R_A1753_v1.md) |
 | [Yin_R_A1754](Yin_R_A1754_v1.md#finding) | Polynomial accuracy of the logarithm on two cyclic levels | [v1](Yin_R_A1754_v1.md) |
+| [Yin_R_A1755](Yin_R_A1755_v1.md#finding) | Uniform cancellation estimates for a nonzero winding exponent | [v1](Yin_R_A1755_v1.md) |
+| [Yin_R_A1756](Yin_R_A1756_v1.md#finding) | Uniform logarithmic moments with cyclic quotient of any order | [v1](Yin_R_A1756_v1.md) |
+| [Yin_R_A1757](Yin_R_A1757_v1.md#finding) | Short relations and logarithmic determinants for commuting conjugates | [v1](Yin_R_A1757_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
