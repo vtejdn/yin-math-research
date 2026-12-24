@@ -225,6 +225,8 @@ For integral scalar inputs meeting three cosets, [C1500](../claims/Yin_C_A1500_v
 On each line [C1502](../claims/Yin_C_A1502_v1.md#decision-reviewed-three-paths) retains three paths and compares a new triple at exactly the same regularization.
 The total absolute value of the individual logarithms grows by a factor at most three against a trace factor of at least five.
 Hence [C1503](../claims/Yin_C_A1503_v1.md#decision-reviewed-three-term-descent) gives the nonnegative integral bound for three terms whenever every nontrivial two-generator subgroup has such a small cover or a nontrivial ordered coset set.
+[C1526](../claims/Yin_C_A1526_v1.md#decision-reviewed-fixed-weights) chooses one probability vector on the three labels for every coefficient choice, using maps of the simplex with Lipschitz constant at most \(3/5\) in each replacement.
+For sums of ordered products of varying pairs the cost involves only the two endpoint coefficients and the individual homogeneous terms, even when they do not commute.
 For larger covers test how the comparison behaves when two branch columns share a row of degree two or an entire alternating cycle has identity return.
 For a direct order argument, the required invariant extension cannot be assumed even for a deterministic partial order on a free group, as illustrated in [Alp26](../audits/literature/Alp26/readme.md#unaudited-discovery-overview) building on [GLM24](../audits/literature/GLM24/readme.md#unaudited-discovery-overview).
 
@@ -337,7 +339,11 @@ For a direct order argument, the required invariant extension cannot be assumed 
    [C1522](../claims/Yin_C_A1522_v1.md#decision-reviewed-degree-costs) adds the losses for several independent signed pairs, with one rectangular compression.
    [C1523](../claims/Yin_C_A1523_v1.md#decision-reviewed-alternating-products) removes the cost of that compression by repeating a polynomial and its reflected adjoint at two independent tuples.
    For an arbitrary rectangular polynomial of multidegree bounded by \((d_i)_i\) over an independent group satisfying the determinant inequality, the resulting rank is its maximum scalar rank \(\rho\) and its omitted-zero logarithm is at least \(-\rho(\sum_i d_i)\log 2\).
-   To seek a nonnegative bound, keep the proportions of the three labels in a fixed matching, allow a test at infinity and combine the roots of a vanishing matching coefficient in a single test.
+   [C1524](../claims/Yin_C_A1524_v1.md#decision-reviewed-polynomial-means) and [C1525](../claims/Yin_C_A1525_v1.md#decision-reviewed-polynomial-tests) allow a monic polynomial to treat all its roots together and an expanding circle to account for the unused weight.
+   [C1527](../claims/Yin_C_A1527_v1.md#decision-reviewed-nonmonic-tests) gives an additional test for a nonmonic factor with a prescribed value at its roots.
+   [C1528](../claims/Yin_C_A1528_v1.md#decision-reviewed-weighted-pairs) thus removes the full degree loss for independent pairs with nonzero Gaussian integer weights, including the cyclic sixfold case.
+   Under the fixed weight hypothesis this works even for homogeneous blocks of nonnegative full logarithm in separate tensor positions.
+   Test whether one can handle singular endpoints in the ordered products without tensor independence by reducing the leading and trailing blocks simultaneously.
    A general group matrix still lacks a decomposition into such independent variables.
 
 ## Evidence Pointers

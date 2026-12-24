@@ -1460,6 +1460,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1480](Yin_R_A1480_v1.md#finding) | Tensor coefficients and directional Toeplitz sections | [v1](Yin_R_A1480_v1.md) |
 | [Yin_R_A1481](Yin_R_A1481_v1.md#finding) | Additive degree costs for independent signed sums over determinant and sofic groups | [v1](Yin_R_A1481_v1.md) |
 | [Yin_R_A1482](Yin_R_A1482_v1.md#finding) | Removing the cost of the rectangular compression with alternating products | [v1](Yin_R_A1482_v1.md) |
+| [Yin_R_A1483](Yin_R_A1483_v1.md#finding) | Integration by monic polynomial tests and the point at infinity | [v1](Yin_R_A1483_v1.md) |
+| [Yin_R_A1484](Yin_R_A1484_v1.md#finding) | Preservation of determinant bounds by polynomial tests on Brown potentials | [v1](Yin_R_A1484_v1.md) |
+| [Yin_R_A1485](Yin_R_A1485_v1.md#finding) | Fixed weights and ordered products of varying homogeneous pairs | [v1](Yin_R_A1485_v1.md) |
+| [Yin_R_A1486](Yin_R_A1486_v1.md#finding) | Tests with a nonmonic polynomial of degree below the fiber size | [v1](Yin_R_A1486_v1.md) |
+| [Yin_R_A1487](Yin_R_A1487_v1.md#finding) | Nonnegative logarithms for independent weighted pairs and block inputs | [v1](Yin_R_A1487_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
