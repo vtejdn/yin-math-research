@@ -765,3 +765,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Gui04 U1](Gui04/Yin_U001.md#gui04-u001) | Markings, trace valuations and the group hierarchy from a free action. |
 | [HS07b unaudited discovery overview](HS07b/readme.md#unaudited-discovery-overview) | Poly-free series for right-angled Artin groups and graph colorings. |
 | [AV19 unaudited discovery overview](AV19/readme.md#unaudited-discovery-overview) | Bounding coefficients of a Laurent polynomial by its Mahler measure and the number of monomials. |
+| [Sta71 unaudited discovery overview](Sta71/readme.md#unaudited-discovery-overview) | Generator counts for free products and splitting of groups with infinitely many ends. |
+| [Sta71 U1](Sta71/Yin_U001.md#sta71-u001) | Finite-index invariance of ends, the torsion-free splitting theorem and Grushko's rank formula. |

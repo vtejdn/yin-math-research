@@ -7,9 +7,22 @@ Consumer links identify recorded statement uses, preserved proof versions or com
 
 ## Group index
 
+### Ends and free products
+
+[Sta71 U1](../audits/literature/Sta71/Yin_U001.md#ends) gives the Boolean algebra of ends and its finite-index invariance.
+The [generator rank of a free product](../audits/literature/Sta71/Yin_U001.md#number-of-generators) is used in the [index bound of C1621](../claims/Yin_C_A1621_v1.md#the-index-bound).
+[C1621](../claims/Yin_C_A1621_v1.md#full-restrictions-and-the-spectral-test) specifies full restriction, the allowed changes on the coset coordinates and the eigenspace condition in all unitary representations.
+
+### Stable letters and exponential weights
+
+[C1617](../claims/Yin_C_A1617_v1.md#statement) fixes the reduced word condition, the two edge resolvents and the comparison of small singular spaces after identifying the edges.
+[C1620](../claims/Yin_C_A1620_v1.md#statement) defines the weighted inverse norms and [C1622](../claims/Yin_C_A1622_v1.md#weighted-substitution) specifies the version with Banach algebra coefficients and lengths taken in an overgroup.
+
 ### Kernel coordinates and finite covers
 
 [C1600](../claims/Yin_C_A1600_v1.md#statement) defines the row circuits, their displacement and the affine derivative on a kernel.
+[C1618](../claims/Yin_C_A1618_v1.md#statement) defines the squared displacement multiplier and the two small singular projections, with the [averaged interval measure](../claims/Yin_C_A1618_v1.md#averaging-over-an-interval) in the selfadjoint calculation.
+[C1619](../claims/Yin_C_A1619_v1.md#statement) uses the one-sided relation rank and the least singular value of a sublist of translates on the small spectral projection.
 [C1602](../claims/Yin_C_A1602_v1.md#tests-on-direct-powers) gives the alternating tensors detecting independence and [C1604](../claims/Yin_C_A1604_v1.md#trace-of-a-kernel-and-trace-of-a-coordinate) specifies the separate gaps for a whole kernel and one coordinate.
 [C1605](../claims/Yin_C_A1605_v1.md#supports-and-flows) defines relator flows and the selection of a matching by scores on a finite cover.
 [C1606](../claims/Yin_C_A1606_v1.md#colored-edges-and-circulations) gives the colored faces and circulation rule for a marked triangle quotient.

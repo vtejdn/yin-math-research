@@ -239,10 +239,18 @@ Uniform comparison is equivalent by [C1604](../claims/Yin_C_A1604_v1.md#decision
 [C1608](../claims/Yin_C_A1608_v1.md#decision-reviewed-free-coordinate) gives the two tests by individual and uniform logarithmic bounds on injective differences of a kernel coordinate and its free conjugate.
 [C1611](../claims/Yin_C_A1611_v1.md#decision-reviewed-atomless-replacement) obstructs recovering projections from the moving power alone after preserving its geometric nullities.
 For independent lamps with free shifts [C1610](../claims/Yin_C_A1610_v1.md#decision-reviewed-independent-lamps) gives an additive logarithmic bound, with an exact correction by the projection model when the sum of the lamp ranks is at most one.
-On positive spectral scales, can one use affine displacements to rule out slow decay when the large negative pairings already generate the full groupoid?
+On positive spectral scales [C1618](../claims/Yin_C_A1618_v1.md#decision-reviewed-compressed-derivatives) bounds the squared norm of the compressed derivative by the threshold times the trace norm of the squared displacement multiplier.
+[C1619](../claims/Yin_C_A1619_v1.md#decision-reviewed-betti-mass) uses all independent translates on the small singular space and the dimension of regular cocycles to bound its trace.
+Two distinct nonidentity marks give a power bound above half the rank of the relation matrix.
+Can one improve this to control the integral below that mass when the large negative pairings already generate the full groupoid?
 
 For [the sparse pencils](../claims/Yin_C_A1222_v1.md#statement), [C1416](../claims/Yin_C_A1416_v1.md#statement) excludes a bounded number of types on full coset restrictions and on the specified windows even with the stated errors.
-[C1478](../claims/Yin_C_A1478_v1.md#decision-reviewed-prescribed-section-limits) realizes those losses by routing the sparse matrices in a fixed solvable torsion-free quotient and using a boundary of two adjacent levels.
+[C1620](../claims/Yin_C_A1620_v1.md#decision-reviewed-weighted-inverses) gives loss growing faster than the total coefficient sum with inverses absolutely summable at every exponential word weight.
+The [perfect virtually abelian group of C1622](../claims/Yin_C_A1622_v1.md#decision-reviewed-weighted-substitution) allows a different perturbation on the two diagonal blocks.
+Thus [C1623](../claims/Yin_C_A1623_v1.md#decision-reviewed-unimodular-weights) imposes a signed monomial as the commuting determinant while retaining inverses at all weights up to a power of the size.
+Can the loss be realized with a finite group-ring inverse over the rationals?
+
+[C1478](../claims/Yin_C_A1478_v1.md#decision-reviewed-prescribed-section-limits) realizes the losses of C1222 by routing the sparse matrices in a fixed solvable torsion-free quotient and using a boundary of two adjacent levels.
 A single gapped integral column on a finitely presented torsion-free group has every normalized logarithmic limit up to its global value along increasing exhaustive Følner sequences over an infinite subgroup.
 The whole loss beyond that global value occurs on the smallest excess mass of C1477.
 Thus no control of the uncut logarithm follows even from a gap and a fixed template.
@@ -260,6 +268,9 @@ A bound on the loss divided by the number of sites would therefore still miss th
 Can a uniform lower bound be obtained from the two fixed endpoint maps after removing the unitary transport?
 
 [C1483](../claims/Yin_C_A1483_v1.md#decision-reviewed-cubic-covers) replaces a sparse square matrix by the unweighted biadjacency of a connected cubic cover at linear cost for any fixed prescribed girth.
+[C1621](../claims/Yin_C_A1621_v1.md#decision-reviewed-full-restrictions) detects the group of return labels in every exact full restriction by testing one eigenspace in all representations.
+The examples of [C1624](../claims/Yin_C_A1624_v1.md#decision-reviewed-norm-restrictions) have superlinear logarithmic losses, inverses on every regular \(\ell^p\) space with \(1<p<\infty\), and no such restriction of index greater than one throughout a full norm neighborhood, even after fixed invertible changes and stabilization.
+Can a part of the small spectrum of the input be transported without preserving that eigenspace?
 [C1484](../claims/Yin_C_A1484_v1.md#decision-reviewed-logarithmic-girth) retains the full scaled logarithmic profile of C1222 with girth proportional to the logarithm of the number of vertex types.
 [C1485](../claims/Yin_C_A1485_v1.md#decision-reviewed-cubic-limits) realizes every limit up to the tree value, including negative infinity, on the same sequence of bases with one finitely presented torsion-free deck group.
 The nonidentity labels can be confined to a fixed set of at most \(N^{1-\delta}\) positions for some \(\delta>0\), where \(N\) counts vertices on one side.
@@ -360,6 +371,9 @@ For a direct order argument, the required invariant extension cannot be assumed 
    With complex rank integrality the [free group on a permutation set in C1316](../claims/Yin_C_A1316_v1.md#decision-reviewed-orbit-quotients) extends the tests to all subgroups in elementary amenable images and in the larger class specified there.
    With no compatible ambient realization [C1317](../claims/Yin_C_A1317_v1.md#decision-reviewed-two-tails) gives power and logarithmic bounds from two dimension inequalities over the entire base algebra.
    [C1318](../claims/Yin_C_A1318_v1.md#decision-reviewed-amalgam-tails) verifies them for a sum across an edge with one trivial conjugate intersection and a distinct inverse double coset, using one of three tests on the remaining data.
+   For a stable letter plus any vertex operator, [C1617](../claims/Yin_C_A1617_v1.md#decision-reviewed-stable-letter) separates the two small singular spaces after conditional expectation onto the edge.
+   A reversing symmetry gives a sharp resolvent bound and linear spectral decay even for arbitrary edge algebras.
+   Can one iterate the separation estimate across different subspaces of the edge in the absence of symmetry?
    Determine whether, when every edge subgroup is malnormal in each adjacent vertex, separating the subspaces of equality in the rank formula for a general stack leaves the required strict excess on small and intermediate projections.
    [C1344](../claims/Yin_C_A1344_v1.md#decision-reviewed-ordered-volumes) gives a different test using logarithmic volumes modulo bounded errors and a finite list of possible dimensions.
    [C1345 v2](../claims/Yin_C_A1345_v2.md#decision-reviewed-logarithmic-incidences) requires agreement of the optimizing subspaces only at each incidence.

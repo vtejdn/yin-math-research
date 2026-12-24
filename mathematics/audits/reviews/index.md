@@ -1554,6 +1554,14 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1574](Yin_R_A1574_v1.md#finding) | Sparse abelian minors for products and graphs with free coefficients | [v1](Yin_R_A1574_v1.md) |
 | [Yin_R_A1575](Yin_R_A1575_v1.md#finding) | Extremal small singular counts on free subspaces and bounded graphs | [v1](Yin_R_A1575_v1.md) |
 | [Yin_R_A1576](Yin_R_A1576_v1.md#finding) | Determinant class from one fixed projection per integral | [v1](Yin_R_A1576_v1.md) |
+| [Yin_R_A1577](Yin_R_A1577_v1.md#finding) | The two edge resolvents of a stable letter | [v1](Yin_R_A1577_v1.md) |
+| [Yin_R_A1578](Yin_R_A1578_v1.md#finding) | Small singular spaces for affine derivatives and the relation Jacobian | [v1](Yin_R_A1578_v1.md) |
+| [Yin_R_A1579](Yin_R_A1579_v1.md#finding) | First Betti number and the singular mass of a group-ring element | [v1](Yin_R_A1579_v1.md) |
+| [Yin_R_A1580](Yin_R_A1580_v1.md#finding) | Inverses at every exponential weight and superlinear logarithmic loss | [v1](Yin_R_A1580_v1.md) |
+| [Yin_R_A1581](Yin_R_A1581_v1.md#finding) | Independent review of the finite-index obstruction and the cubic examples | [v1](Yin_R_A1581_v1.md) |
+| [Yin_R_A1582](Yin_R_A1582_v1.md#finding) | Independent review of the perfect virtually abelian group and weighted substitution | [v1](Yin_R_A1582_v1.md) |
+| [Yin_R_A1583](Yin_R_A1583_v1.md#finding) | Independent review of unimodular pencils with inverses at growing weights | [v1](Yin_R_A1583_v1.md) |
+| [Yin_R_A1584](Yin_R_A1584_v1.md#finding) | Full norm neighborhoods of restrictions and regular inverses | [v1](Yin_R_A1584_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
