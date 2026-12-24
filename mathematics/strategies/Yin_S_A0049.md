@@ -188,8 +188,13 @@ For integral pencils the size of the language of nonzero coefficient products gi
 Subexponential growth forces the [rational cycles of C1712](../claims/Yin_C_A1712_v1.md#decision-reviewed-coefficient-cycles), including the case of integral normalized coefficients at covariance radius one.
 For any group [C1713](../claims/Yin_C_A1713_v1.md#decision-reviewed-cycle-determinant) gives a nonnegative logarithm at injectivity by separating the denominators of the cycles.
 In torsion-free groups [C1714](../claims/Yin_C_A1714_v1.md#decision-reviewed-singular-cycles) isolates all excess rank and all possible logarithmic loss beyond a constant in the interactions between singular cycles.
-How many distinct long coefficient words does such an interaction require?
-Can one determine a sharp linear growth threshold below which the remaining matrix still has a uniform estimate?
+The [two-sided word count in C1715](../claims/Yin_C_A1715_v1.md#decision-reviewed-orbit-count) has linear slope equal to the number of nonperiodic orbits when this number is finite.
+[C1716](../claims/Yin_C_A1716_v1.md#decision-reviewed-orbit-separation) separates the orbits by polynomial changes, and [C1717](../claims/Yin_C_A1717_v1.md#decision-reviewed-crossing-pencil) reduces the singular part to an affine pencil with one label per nonperiodic orbit.
+Below two such orbits [C1718](../claims/Yin_C_A1718_v1.md#decision-reviewed-one-orbit) gives an explicit power of the threshold, with exponent the reciprocal of the positive rank.
+At exactly two, even with just two letters and exactly twice the length in surviving words, [C1720](../claims/Yin_C_A1720_v1.md#decision-reviewed-two-orbits) includes the general questions by [embedding with inverse cubes](../claims/Yin_C_A1719_v1.md#decision-reviewed-inverse-cubes).
+The last construction needs a zero summand.
+Can sparse partial permutation coefficients force another label to be spent on the constant part of the residual pencil?
+For injective matrices, how close to growth rate one can a universal encoding come?
 
 [C1447](../claims/Yin_C_A1447_v1.md#decision-reviewed-window-increments) recovers the regularized determinant on any group by finite sets of rows, with an explicit error depending only on the norm bound, column count, radius and regularization.
 [C1461](../claims/Yin_C_A1461_v1.md#decision-reviewed-deletion-moments) gives a bounded error down to reciprocal radius for local choices of subsets matching a finite list of trace moments.

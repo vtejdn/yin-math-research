@@ -1652,6 +1652,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1672](Yin_R_A1672_v1.md#finding) | Growth gap for coefficient words and periodic returns | [v1](Yin_R_A1672_v1.md) |
 | [Yin_R_A1673](Yin_R_A1673_v1.md#finding) | Determinants and power bounds from coefficient cycles | [v1](Yin_R_A1673_v1.md) |
 | [Yin_R_A1674](Yin_R_A1674_v1.md#finding) | Singular cycles, remaining rank and logarithmic error | [v1](Yin_R_A1674_v1.md) |
+| [Yin_R_A1675](Yin_R_A1675_v1.md#finding) | Counting nonperiodic orbits in coefficient words | [v1](Yin_R_A1675_v1.md) |
+| [Yin_R_A1676](Yin_R_A1676_v1.md#finding) | Polynomial separation of periodic and nonperiodic words | [v1](Yin_R_A1676_v1.md) |
+| [Yin_R_A1677](Yin_R_A1677_v1.md#finding) | A residual affine pencil with one label per nonperiodic orbit | [v1](Yin_R_A1677_v1.md) |
+| [Yin_R_A1678](Yin_R_A1678_v1.md#finding) | Integer rank and a sharp power bound below two nonperiodic orbits | [v1](Yin_R_A1678_v1.md) |
+| [Yin_R_A1679](Yin_R_A1679_v1.md#finding) | Marked embedding on two generators with inverse cubes | [v1](Yin_R_A1679_v1.md) |
+| [Yin_R_A1680](Yin_R_A1680_v1.md#finding) | Universal tests at two nonperiodic orbits | [v1](Yin_R_A1680_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
