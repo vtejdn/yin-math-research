@@ -108,8 +108,21 @@ For the comparison between dimensions the required order is simultaneous inclusi
 A zero lower parameter alone supplies no control on the deleted mass.
 [C1641](../claims/Yin_C_A1641_v1.md#decision-reviewed-entropy-modulus) and [C1642](../claims/Yin_C_A1642_v1.md#decision-reviewed-increasing-minors) give the simultaneous order, with logarithmic loss given by the inverse dimension integral up to an explicit entropy error.
 For a single selected side [C1643](../claims/Yin_C_A1643_v1.md#stationary-equality-and-the-small-singular-values) improves the bound for the small singular mass to quadratic at finite scale.
-Test whether the [conditional insertion formula](../claims/Yin_C_A1644_v1.md#conditional-law) yields an arithmetic bound on this loss as the remaining sites enter.
-At full rank test first the case in which the selected submatrix has only finite connected components.
+The [conditional insertion formula](../claims/Yin_C_A1644_v1.md#conditional-law) gives the exact dependence event for a missing inverse minor.
+At full rank [C1645](../claims/Yin_C_A1645_v1.md#decision-reviewed-graph-cuts) gives a lower bound by half the two marginal entropies if arbitrarily small stationary deletions suffice to leave only finite components.
+For finite components before deletion, tightness of their sizes even gives uniform logarithmic integrability.
+The [torsion-free entropy gap of C1646](../claims/Yin_C_A1646_v1.md#decision-reviewed-entropy-gap) then bounds the distance of the rank to an integer.
+Under bounded integral local approximation, [C1647](../claims/Yin_C_A1647_v1.md#decision-reviewed-information-concentration) and [C1648](../claims/Yin_C_A1648_v1.md#decision-reviewed-typical-minors) separate entropy from the logarithm of the typical absolute minor at any prescribed dimension below rank.
+The entropy still converges at rank, where the residual bound also controls the greatest common divisor of maximal minors.
+Neither type of approximation is assumed for the torsion-free tests in general.
+
+[C1649](../claims/Yin_C_A1649_v1.md#decision-reviewed-entry-times) gives an order by entry times with an additive cost at most the number of input types times \(\log 2\) for the integral of the logarithmic tail through any depth.
+Its comparison also works for powers of the tail in the [criterion of C1414](../claims/Yin_C_A1414_v1.md#tests-for-torsion-free-groups).
+In the resulting basis, [C1650](../claims/Yin_C_A1650_v1.md#decision-reviewed-diagonal-logarithm) gives the full logarithm on the output support with negative sign as the diagonal times plus a centered error with a uniform exponential tail.
+The conditional variance remains finite even when the logarithm itself is not integrable.
+This leaves the mean positive time to be bounded.
+Test whether a law of independent bits below a finite-time selection admits an invariant coupling at the best probability allowed by finite sets.
+For injective matrices the product of the root lower probabilities from the full logarithm in C1640 vanishes precisely when the original logarithm diverges.
 
 [C1447](../claims/Yin_C_A1447_v1.md#decision-reviewed-window-increments) recovers the regularized determinant on any group by finite sets of rows, with an explicit error depending only on the norm bound, column count, radius and regularization.
 [C1461](../claims/Yin_C_A1461_v1.md#decision-reviewed-deletion-moments) gives a bounded error down to reciprocal radius for local choices of subsets matching a finite list of trace moments.

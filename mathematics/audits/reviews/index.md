@@ -1582,6 +1582,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1602](Yin_R_A1602_v1.md#finding) | Increasing optimal submatrices and their logarithms | [v1](Yin_R_A1602_v1.md) |
 | [Yin_R_A1603](Yin_R_A1603_v1.md#finding) | Inverse moments of determinantal column samples | [v1](Yin_R_A1603_v1.md) |
 | [Yin_R_A1604](Yin_R_A1604_v1.md#finding) | Conditional column distances and exterior moments of the sampled inverse | [v1](Yin_R_A1604_v1.md) |
+| [Yin_R_A1605](Yin_R_A1605_v1.md#finding) | Cutting the sampled graph and lifting finite right sides | [v1](Yin_R_A1605_v1.md) |
+| [Yin_R_A1606](Yin_R_A1606_v1.md#finding) | A linear entropy gap on torsion-free groups | [v1](Yin_R_A1606_v1.md) |
+| [Yin_R_A1607](Yin_R_A1607_v1.md#finding) | Information concentration under conditioning on the size of a minor | [v1](Yin_R_A1607_v1.md) |
+| [Yin_R_A1608](Yin_R_A1608_v1.md#finding) | Local limits of prescribed integer minors and their common divisors | [v1](Yin_R_A1608_v1.md) |
+| [Yin_R_A1609](Yin_R_A1609_v1.md#finding) | Entry times, entropy splitting and comparison of logarithmic tails | [v1](Yin_R_A1609_v1.md) |
+| [Yin_R_A1610](Yin_R_A1610_v1.md#finding) | Difference bounds from spectral projections and a random diagonal logarithm | [v1](Yin_R_A1610_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

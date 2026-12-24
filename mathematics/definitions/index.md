@@ -19,6 +19,10 @@ Consumer links identify recorded statement uses, preserved proof versions or com
 [C1641](../claims/Yin_C_A1641_v1.md#statement) uses conditional error probabilities to compare entropies, and [C1642](../claims/Yin_C_A1642_v1.md#statement) parametrizes the joint increasing sample by trace dimension.
 [C1643](../claims/Yin_C_A1643_v1.md#inverse-forms) defines the sampled inverse form and its exterior matrices.
 [C1644](../claims/Yin_C_A1644_v1.md#conditional-law) specifies the Gram matrix after removing the closed span of the selected exterior columns.
+[C1645](../claims/Yin_C_A1645_v1.md#graph-and-determinant) defines the selected graph and the density of cuts, and [C1646](../claims/Yin_C_A1646_v1.md#statement) compares projection entropy with the distance of its trace from the integers.
+[C1647](../claims/Yin_C_A1647_v1.md#a-prescribed-size) specifies sampling at an exact size, used with the [local models and limiting functions in C1648](../claims/Yin_C_A1648_v1.md#local-models-and-the-limiting-functions).
+[C1649](../claims/Yin_C_A1649_v1.md#a-basis-indexed-by-time) defines the column entry order, its residual basis and the joint measure of times and logarithmic costs.
+[C1650](../claims/Yin_C_A1650_v1.md#statement) uses the spectral coupling of two selfadjoint affiliated operators and the diagonal operator of entry times on the output support.
 
 ### Ends and free products
 

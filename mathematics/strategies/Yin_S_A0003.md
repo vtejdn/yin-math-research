@@ -164,8 +164,14 @@ The [graph selections of C1633](../claims/Yin_C_A1633_v1.md#decision-reviewed-va
 [C1642](../claims/Yin_C_A1642_v1.md#decision-reviewed-increasing-minors) realizes all these choices by increasing selections.
 At finite parameter [C1643](../claims/Yin_C_A1643_v1.md#stationary-equality-and-the-small-singular-values) controls the trace of the inverse on the selected domain.
 The [conditional Gram matrix of C1644](../claims/Yin_C_A1644_v1.md#conditional-law) tests whether adding omitted sites gives an actual square summable relation.
-For a finite presentation, test whether the unselected columns can be expressed by finite relations once one controls the connected components on the selected sites.
-Such expressions could separate an algebraic kernel from a loss of rank visible only after taking the closure.
+If every selected component is finite, [C1645](../claims/Yin_C_A1645_v1.md#decision-reviewed-graph-cuts) now gives finite relations for all omissions and finite preimages of finitely supported vectors in the closed range.
+A uniform component bound gives a group-ring inner inverse and puts the orthogonal kernel projection in the division closure.
+When the range is dense, solving for the root coordinates already gives a group-ring right inverse without the uniform bound.
+On any torsion-free group [C1646](../claims/Yin_C_A1646_v1.md#decision-reviewed-entropy-gap) gives a positive entropy gap at fractional rank depending only on the distance to the integers.
+For integral matrices with finite local models [C1648 (4)](../claims/Yin_C_A1648_v1.md#arithmetic-at-the-endpoint) transfers this gap to the logarithm in addition to the contribution of the common divisor of maximal minors.
+These bounds alone allow nonintegral rank at positive logarithm.
+Test whether a rank failure can be realized by a matrix on which the entropy term would exhaust the logarithm.
+
 [C1461](../claims/Yin_C_A1461_v1.md#decision-reviewed-deletion-moments) bounds the truncated logarithmic moment using one linear equation per degree on distributions of local column sets, without consistency with any global order.
 A fixed positive lower bound on the distance to the chosen columns at every depth suffices for the ordinary logarithmic bound on an injective input.
 Its failure in this test alone does not force spectral loss.
