@@ -164,6 +164,9 @@ The [graph selections of C1633](../claims/Yin_C_A1633_v1.md#decision-reviewed-va
 [C1642](../claims/Yin_C_A1642_v1.md#decision-reviewed-increasing-minors) realizes all these choices by increasing selections.
 At finite parameter [C1643](../claims/Yin_C_A1643_v1.md#stationary-equality-and-the-small-singular-values) controls the trace of the inverse on the selected domain.
 The [conditional Gram matrix of C1644](../claims/Yin_C_A1644_v1.md#conditional-law) tests whether adding omitted sites gives an actual square summable relation.
+For integral matrices [C1655](../claims/Yin_C_A1655_v1.md#decision-reviewed-percolation-bound) identifies existence of an invariant independent sample of positive probability inside the selection with absence of finite column relations.
+The row of two free differences meets that test while its Hilbert kernel has trace one.
+Thus even quantitative control of inverse moments on small independent samples leaves open the transition to the full input.
 If every selected component is finite, [C1645](../claims/Yin_C_A1645_v1.md#decision-reviewed-graph-cuts) now gives finite relations for all omissions and finite preimages of finitely supported vectors in the closed range.
 A uniform component bound gives a group-ring inner inverse and puts the orthogonal kernel projection in the division closure.
 When the range is dense, solving for the root coordinates already gives a group-ring right inverse without the uniform bound.

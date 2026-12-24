@@ -121,8 +121,17 @@ Its comparison also works for powers of the tail in the [criterion of C1414](../
 In the resulting basis, [C1650](../claims/Yin_C_A1650_v1.md#decision-reviewed-diagonal-logarithm) gives the full logarithm on the output support with negative sign as the diagonal times plus a centered error with a uniform exponential tail.
 The conditional variance remains finite even when the logarithm itself is not integrable.
 This leaves the mean positive time to be bounded.
-Test whether a law of independent bits below a finite-time selection admits an invariant coupling at the best probability allowed by finite sets.
+[C1651](../claims/Yin_C_A1651_v1.md#decision-reviewed-log-deficits) optimizes the weighted product construction over all stationary diagonal parameters by testing logarithms of compressions.
+[C1652](../claims/Yin_C_A1652_v1.md#decision-reviewed-invariant-gap) separates ordinary and invariant product comparisons at second order on the two-generator free group.
+Universal agreement for deterministic group kernels is equivalent to amenability.
 For injective matrices the product of the root lower probabilities from the full logarithm in C1640 vanishes precisely when the original logarithm diverges.
+The optimal invariant lower probability can still be positive by the [two free factor comparison](../claims/Yin_C_A1653_v1.md#decision-reviewed-free-factor-comparison).
+[C1654](../claims/Yin_C_A1654_v1.md#decision-reviewed-free-group-examples) realizes the separation on the free group even for smooth injective convolution with prescribed lower bounds on the spectral tail.
+Its finite propagation variant has rational coefficients needing denominators.
+For integral columns [C1655](../claims/Yin_C_A1655_v1.md#decision-reviewed-percolation-bound) gives a positive invariant lower probability on every finite scale in the absence of finite relations.
+The corresponding independent restrictions have explicit exterior inverse bounds, while [C1656](../claims/Yin_C_A1656_v1.md#decision-reviewed-branch-energies) gives power bounds below the geometric mean of the support traces for two free factors even without finite propagation.
+Determine whether such powers persist up to every retention probability below one when the two support traces sum to one.
+The dependence on the deletion probability would still be needed for the unweighted integral.
 
 [C1447](../claims/Yin_C_A1447_v1.md#decision-reviewed-window-increments) recovers the regularized determinant on any group by finite sets of rows, with an explicit error depending only on the norm bound, column count, radius and regularization.
 [C1461](../claims/Yin_C_A1461_v1.md#decision-reviewed-deletion-moments) gives a bounded error down to reciprocal radius for local choices of subsets matching a finite list of trace moments.

@@ -1588,6 +1588,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1608](Yin_R_A1608_v1.md#finding) | Local limits of prescribed integer minors and their common divisors | [v1](Yin_R_A1608_v1.md) |
 | [Yin_R_A1609](Yin_R_A1609_v1.md#finding) | Entry times, entropy splitting and comparison of logarithmic tails | [v1](Yin_R_A1609_v1.md) |
 | [Yin_R_A1610](Yin_R_A1610_v1.md#finding) | Difference bounds from spectral projections and a random diagonal logarithm | [v1](Yin_R_A1610_v1.md) |
+| [Yin_R_A1611](Yin_R_A1611_v1.md#finding) | Duality for logarithmic deficits and stationary product comparisons | [v1](Yin_R_A1611_v1.md) |
+| [Yin_R_A1612](Yin_R_A1612_v1.md#finding) | Bernoulli thresholds and the minimum violation under invariant couplings | [v1](Yin_R_A1612_v1.md) |
+| [Yin_R_A1613](Yin_R_A1613_v1.md#finding) | Invariant Bernoulli lower bounds for two free factors | [v1](Yin_R_A1613_v1.md) |
+| [Yin_R_A1614](Yin_R_A1614_v1.md#finding) | Bernoulli lower bounds and small spectral values on the free group | [v1](Yin_R_A1614_v1.md) |
+| [Yin_R_A1615](Yin_R_A1615_v1.md#finding) | Invariant product lower probabilities, integral columns and inverse moments | [v1](Yin_R_A1615_v1.md) |
+| [Yin_R_A1616](Yin_R_A1616_v1.md#finding) | Inverse diagonal moments on Bernoulli sites of two free factors | [v1](Yin_R_A1616_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
