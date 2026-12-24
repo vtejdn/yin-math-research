@@ -375,7 +375,12 @@ For a direct order argument, the required invariant extension cannot be assumed 
    [C1556](../claims/Yin_C_A1556_v1.md#decision-reviewed-ordered-three) therefore gives the integral sign up to size three even when two leading rows lie in a common constant line.
    [C1557](../claims/Yin_C_A1557_v1.md#decision-reviewed-three-coordinates) removes \(h=3\) in the preceding tests while retaining this quotient.
    [C1558](../claims/Yin_C_A1558_v1.md#decision-reviewed-truncated-equations) and [C1559](../claims/Yin_C_A1559_v1.md#decision-reviewed-ordered-equalizers) give individual finiteness for all matrices over the algebra from one ordered multiplier of size at most three.
-   Can the comparison with the first coefficient on the quotient also give the arithmetic sign for powers or polynomial matrices in that multiplier?
+   [C1560](../claims/Yin_C_A1560_v1.md#decision-reviewed-four-powers) gives the sign on four alternating powers at rank one.
+   [C1561 v2](../claims/Yin_C_A1561_v2.md#decision-reviewed-averaged-comparison) averages the first coefficient bound over the embeddings of a number field, accounting for the [cost of clearing shift denominators](../claims/Yin_C_A1561_v2.md#the-cost-of-the-shift-denominator).
+   [C1562](../claims/Yin_C_A1562_v1.md#decision-reviewed-stabilized-comparison) uses unimodular column changes to retain that comparison on stabilized images.
+   [C1563](../claims/Yin_C_A1563_v1.md#decision-reviewed-polynomial-images) clears fixed denominators for every iterate on a polynomial image.
+   Together these give the sign for all scalar Gaussian integer polynomials in that multiplier by [C1564](../claims/Yin_C_A1564_v1.md#decision-reviewed-all-polynomials), including incomplete chains.
+   For a rectangular polynomial matrix, can one recover the full cost of a nilpotent restriction by comparing the kernel and image before and after splitting off another scalar root?
 
 ## Evidence Pointers
 

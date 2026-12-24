@@ -1496,6 +1496,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1516](Yin_R_A1516_v1.md#finding) | Ordered submatrices of rank at most three and the sixteen translates | [v1](Yin_R_A1516_v1.md) |
 | [Yin_R_A1517](Yin_R_A1517_v1.md#finding) | Kernel increments and pole order for truncated ordered equations | [v1](Yin_R_A1517_v1.md) |
 | [Yin_R_A1518](Yin_R_A1518_v1.md#finding) | Independent review of the algebra of one ordered multiplier | [v1](Yin_R_A1518_v1.md) |
+| [Yin_R_A1519](Yin_R_A1519_v1.md#finding) | Four alternating powers and the square when \(X^3=0\) | [v1](Yin_R_A1519_v1.md) |
+| [Yin_R_A1520](Yin_R_A1520_v1.md#finding) | Counterexample to the uncorrected averaged comparison for a rational shift denominator | [v1](Yin_R_A1520_v1.md) |
+| [Yin_R_A1521](Yin_R_A1521_v1.md#finding) | Ranks of powers and the determinant comparison on the stabilized image | [v1](Yin_R_A1521_v1.md) |
+| [Yin_R_A1522](Yin_R_A1522_v1.md#finding) | Determinant bound for a polynomial invertible on a polynomial image | [v1](Yin_R_A1522_v1.md) |
+| [Yin_R_A1523](Yin_R_A1523_v1.md#finding) | Averaged comparison over number fields including the shift denominator cost | [v1](Yin_R_A1523_v1.md) |
+| [Yin_R_A1524](Yin_R_A1524_v1.md#finding) | Nonnegative logarithmic integral for every scalar integral polynomial in an ordered matrix through size three | [v1](Yin_R_A1524_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

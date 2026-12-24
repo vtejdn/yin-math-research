@@ -562,6 +562,8 @@ By [C1552](../claims/Yin_C_A1552_v1.md#statement) it suffices to test injective 
 For the further marked quotient onto \(\mathbb Z\wr\mathbb Z\), [C1556](../claims/Yin_C_A1556_v1.md#statement) proves the integral sign on ordered matrices of size three.
 [C1557](../claims/Yin_C_A1557_v1.md#statement) preserves this quotient in the tests and removes all coefficient ranks \(\operatorname{rank} A\le3\).
 [C1559](../claims/Yin_C_A1559_v1.md#statement) also gives finiteness of the integral off zero for all polynomial matrices in one such ordered matrix, including singular evaluations.
+[C1563](../claims/Yin_C_A1563_v1.md#statement) proves the sign for a Gaussian integer polynomial acting injectively on the image of another polynomial.
+[C1564](../claims/Yin_C_A1564_v1.md#statement) gives the uniform bound zero for all scalar Gaussian integer polynomials of that matrix, including roots cutting through a Jordan chain.
 This last assertion concerns finiteness without a uniform bound.
 The general torsion-free questions remain open.
 
