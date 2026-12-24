@@ -1512,6 +1512,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1532](Yin_R_A1532_v1.md#finding) | Counting the active addresses of several lists after cancellation | [v1](Yin_R_A1532_v1.md) |
 | [Yin_R_A1533](Yin_R_A1533_v1.md#finding) | Selecting small free pencils without increasing the logarithm | [v1](Yin_R_A1533_v1.md) |
 | [Yin_R_A1534](Yin_R_A1534_v1.md#finding) | One spectral cut for the output of lists with repeated labels | [v1](Yin_R_A1534_v1.md) |
+| [Yin_R_A1535](Yin_R_A1535_v1.md#finding) | Finite tests for simultaneous filtrations on lattices with dimension gaps | [v1](Yin_R_A1535_v1.md) |
+| [Yin_R_A1536](Yin_R_A1536_v1.md#finding) | Exact nullities and truncated logarithms for a stack of free measurements | [v1](Yin_R_A1536_v1.md) |
+| [Yin_R_A1537](Yin_R_A1537_v1.md#finding) | Free crossed products from finitely many coefficient tests | [v1](Yin_R_A1537_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

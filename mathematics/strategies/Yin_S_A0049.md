@@ -80,6 +80,7 @@ The ordered bound is sharp, and the [weighted intersection estimate](../claims/Y
 [C1574](../claims/Yin_C_A1574_v1.md#statement) uses a single spectral cut after separating cosets of the input label subgroup.
 With the input width and rank denominator fixed, the required exponential accuracy on the indicated mass would force large negative logarithms on matrices of bounded size made from original coefficient products.
 Products with the simultaneous group factorization in (6) there cannot do this at the stated cost.
+At bounded pencil size [C1577](../claims/Yin_C_A1577_v1.md#decision-reviewed-free-coefficient-tests) also forces a comparable loss on a bounded list of matrices over the coefficient algebra alone, provided their designated rank differences have the stated gaps.
 Test an input involving the stable letter itself, or estimate the logarithms when the selected products are formed along long paths of fixed width.
 
 [C1359 v2](../claims/Yin_C_A1359_v2.md#consequences) preserves the individual and uniform tests on quotients of one group with (FA).
@@ -165,7 +166,11 @@ It controls all positive mass if the tested matrix itself has that denominator.
 [C1474](../claims/Yin_C_A1474_v1.md#decision-reviewed-scaled-sections) gives two finite section inequalities for a regularized logarithm and a Sylvester rank at increasing logarithmic scales.
 [C1475](../claims/Yin_C_A1475_v1.md#decision-reviewed-approximate-kernel-ranks) now obtains the partial bound uniformly on all locally indicable quotients.
 Even approximate agreement of the tested kernel ranks with the prescribed grid suffices.
-Control of the omitted logarithmic integral still requires more information.
+For bounded word lengths in a free basis of a free quotient we can now control the whole integral.
+[C1575](../claims/Yin_C_A1575_v1.md#decision-reviewed-finite-filtrations) confines the necessary dimension gaps to a computable list, even for real dimensions.
+[C1576](../claims/Yin_C_A1576_v1.md#decision-reviewed-stack-depths) bounds the negative logarithmic integral of a free stack simultaneously at every truncation depth.
+[C1577](../claims/Yin_C_A1577_v1.md#decision-reviewed-free-coefficient-tests) therefore gives the entire bound and the exact rank using finitely many kernel matrices, with no denominator hypothesis on the remaining kernel matrices.
+For unbounded word lengths, distinguish the lower bound for full matrices from exact vanishing of the complementary Schur blocks.
 
 [C1476](../claims/Yin_C_A1476_v1.md#decision-reviewed-positive-mass) recovers the full omitted-zero integral of a bounded positive operator by taking the top mass predicted by its rank in relative Følner sections.
 This works even if the normalized ranks of the sections do not converge to that rank.

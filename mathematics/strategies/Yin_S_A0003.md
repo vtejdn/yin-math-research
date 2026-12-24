@@ -204,7 +204,9 @@ There every rational zero transfers and the actual division and star-regular clo
 It has the same two compression bounds as the ordinary rank.
 [C1475](../claims/Yin_C_A1475_v1.md#decision-reviewed-approximate-kernel-ranks) uses the two ranks to give finite tests for distance to a rank grid on every locally indicable extension.
 A prescribed accuracy in the extension requires only sufficiently accurate agreement with the grid on the used kernel matrices.
-Can exact agreement on a finite list force exact agreement for one chosen matrix in the extension without knowing the denominator on the whole kernel?
+For a free quotient with bounded word lengths in a free basis, [C1577](../claims/Yin_C_A1577_v1.md#decision-reviewed-free-coefficient-tests) gets exact agreement on a chosen matrix from exact agreement on a finite list in the kernel.
+The nullity is a maximum of integer affine functions of finitely many kernel ranks, even under the weaker gaps on designated rank differences in (2).
+For unbounded lengths, test whether relations giving zero in a limiting division ring already give exact zero in the algebraic ultraproduct of the affiliated rings.
 
 [C1480](../claims/Yin_C_A1480_v1.md#decision-reviewed-cyclic-sections) identifies the interval convergence assertion for all finite presentations that would imply A0004 via C1396.
 [C1482](../claims/Yin_C_A1482_v1.md#decision-reviewed-path-tests) tests the ranks in A0004 and the uniform logarithmic assertion for torsion-free groups on the same sequence of sections of gapped matrices.
