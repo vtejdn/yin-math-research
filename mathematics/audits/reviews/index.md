@@ -1630,6 +1630,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1650](Yin_R_A1650_v1.md#finding) | Two-sided norm approximation of the trace logarithm | [v1](Yin_R_A1650_v1.md) |
 | [Yin_R_A1651](Yin_R_A1651_v1.md#finding) | Choosing nearly equal logarithmic pivots continuously and uniformly | [v1](Yin_R_A1651_v1.md) |
 | [Yin_R_A1652](Yin_R_A1652_v1.md#finding) | Uniform integral polynomial shears for the trace logarithm | [v1](Yin_R_A1652_v1.md) |
+| [Yin_R_A1653](Yin_R_A1653_v1.md#finding) | Fixed matrix conjugation and joint freeness of Schur pivot families | [v1](Yin_R_A1653_v1.md) |
+| [Yin_R_A1654](Yin_R_A1654_v1.md#finding) | Free Schur complementation restricts the S-transform to an interval | [v1](Yin_R_A1654_v1.md) |
+| [Yin_R_A1655](Yin_R_A1655_v1.md#finding) | Free scalar pivots and logarithmic spectra on unit trace intervals | [v1](Yin_R_A1655_v1.md) |
+| [Yin_R_A1656](Yin_R_A1656_v1.md#finding) | Negative moments of a critical free Schur complement | [v1](Yin_R_A1656_v1.md) |
+| [Yin_R_A1657](Yin_R_A1657_v1.md#finding) | Rank and determinant questions on a single coordinate of a surjective system | [v1](Yin_R_A1657_v1.md) |
+| [Yin_R_A1658](Yin_R_A1658_v1.md#finding) | One possibly unbounded scalar inverse for the regular closure | [v1](Yin_R_A1658_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

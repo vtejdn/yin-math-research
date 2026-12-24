@@ -164,8 +164,13 @@ Reversing the geometric sequence of eigenvalues makes the two reciprocal metrics
 [C1691](../claims/Yin_C_A1691_v1.md#decision-reviewed-continuous-pivots) chooses bases with nearly equal logarithmic pivots continuously for all the inputs at fixed spectral bounds.
 [C1692](../claims/Yin_C_A1692_v1.md#decision-reviewed-universal-shears) replaces the trace inputs by averages over fresh generators and gives one integral polynomial shear working for all groups at a fixed regularization and tolerance.
 The size of the formula depends on the cutoff.
-Test whether a single coordinate Schur complement can carry the full loss with the other pivots bounded below independently of the cutoff.
-The scalar test would then involve only one matrix inverse with a spectral gap, even if the input has an unbounded inverse.
+[C1693](../claims/Yin_C_A1693_v1.md#decision-reviewed-free-basis) gives a fixed group ring basis with free scalar pivots.
+By [C1694](../claims/Yin_C_A1694_v1.md#decision-reviewed-schur-interval) their \(S\)-transforms occupy successive intervals of the original transform.
+[C1695](../claims/Yin_C_A1695_v1.md#decision-reviewed-logarithmic-pivots) concentrates any divergent logarithmic moment on the last pivot with all earlier inverse bounds independent of the cutoff.
+[C1696](../claims/Yin_C_A1696_v1.md#decision-reviewed-critical-schur-moments) describes the possible change of negative power moments at the last interval.
+For both torsion-free questions [C1697](../claims/Yin_C_A1697_v1.md#decision-reviewed-surjective-coordinate) reduces the tests to an injective diagonal of a trace-one kernel projection of a surjective integral system.
+A0004 is equivalent to excluding a nonzero diagonal with kernel in that family on the fixed universal group.
+Can one control the small positive spectrum of that one coordinate using the arithmetic of the surjective system, including for families without common lower bounds on the preceding pivots?
 
 [C1447](../claims/Yin_C_A1447_v1.md#decision-reviewed-window-increments) recovers the regularized determinant on any group by finite sets of rows, with an explicit error depending only on the norm bound, column count, radius and regularization.
 [C1461](../claims/Yin_C_A1461_v1.md#decision-reviewed-deletion-moments) gives a bounded error down to reciprocal radius for local choices of subsets matching a finite list of trace moments.

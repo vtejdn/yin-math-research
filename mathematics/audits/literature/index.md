@@ -784,3 +784,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [CL10 unaudited discovery overview](CL10/readme.md#unaudited-discovery-overview) | Logarithmic coordinates and distances on the positive invertible cone of a finite algebra. |
 | [JHL05 unaudited discovery overview](JHL05/readme.md#unaudited-discovery-overview) | Upper triangular decomposition with the geometric mean of the singular values on the diagonal. |
 | [Sim17 unaudited discovery overview](Sim17/readme.md#unaudited-discovery-overview) | Kato's formula for a unitary intertwining two nearby projections and a criterion for interchanging them. |
+| [Kar26d unaudited discovery overview](Kar26d/readme.md#unaudited-discovery-overview) | S-transform in a free compression with the normalized corner trace. |
