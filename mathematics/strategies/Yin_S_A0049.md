@@ -138,7 +138,13 @@ The corresponding independent restrictions have explicit exterior inverse bounds
 By [C1664](../claims/Yin_C_A1664_v1.md#decision-reviewed-spectral-transfer) all negative moments are therefore finite on the entire open interval of injective retention for two free factors.
 The spectral exponent obtained from a stretched exponential bound on the inverse diagonal is sharp even on the integers.
 [C1668](../claims/Yin_C_A1668_v1.md#decision-reviewed-abelian-sampling) gives the two individual nullity functions exactly for torsion-free abelian factors.
-The dependence on the deletion probability is still needed for the unweighted integral.
+Their combination gives [the exact threshold for any finite or countable positive sum on distinct such factors](../claims/Yin_C_A1669_v1.md#decision-reviewed-abelian-free-sums).
+With only one frequency interval on the integer line [C1670](../claims/Yin_C_A1670_v1.md#decision-reviewed-critical-logarithm) gives a divergent omitted-zero logarithm at the threshold despite injectivity.
+The [simultaneous interpolation bound](../claims/Yin_C_A1671_v1.md#decision-reviewed-simultaneous-interpolation) and [C1672](../claims/Yin_C_A1672_v1.md#decision-reviewed-logarithm-and-moments) give logarithmic growth of the deficit in the reciprocal density gap on both sides.
+[C1673](../claims/Yin_C_A1673_v1.md#decision-reviewed-interpolation-correction) permits correction of a regularized interpolant by enlarging the interval, and [C1674](../claims/Yin_C_A1674_v1.md#decision-reviewed-interval-spectrum) gives spectral mass of order \(1/T\) below \(e^{-T}\) at equality.
+These examples concern random restrictions of projections outside the integral group ring.
+For a sum from two factors, test whether the critical logarithm is finite after accounting for the individual losses on their ranges at the combined density.
+In particular determine whether the two branch energies at a small positive shift concentrate on a common scale and how that scale depends on the individual spectra.
 
 [C1447](../claims/Yin_C_A1447_v1.md#decision-reviewed-window-increments) recovers the regularized determinant on any group by finite sets of rows, with an explicit error depending only on the norm bound, column count, radius and regularization.
 [C1461](../claims/Yin_C_A1461_v1.md#decision-reviewed-deletion-moments) gives a bounded error down to reciprocal radius for local choices of subsets matching a finite list of trace moments.

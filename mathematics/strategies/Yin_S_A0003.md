@@ -176,7 +176,9 @@ On the integers [C1665](../claims/Yin_C_A1665_v1.md#decision-reviewed-integer-fr
 [C1667](../claims/Yin_C_A1667_v1.md#decision-reviewed-transverse-images) identifies its generic Bernoulli image by controlling the rank change on finitely many layers.
 These arguments yield [the maximum possible sampled rank on all countable torsion-free abelian groups](../claims/Yin_C_A1668_v1.md#decision-reviewed-abelian-sampling).
 For the corresponding conclusion on a general torsion-free group, a finite column relation annihilating the projection is already an obstruction at every positive retention probability.
-Determine what this rank test would imply for zero divisors and matrices of fractional rank, and which properties survive taking free sums.
+For positive sums on free products of countable torsion-free abelian groups [C1669](../claims/Yin_C_A1669_v1.md#decision-reviewed-abelian-free-sums) gives the maximum sampled rank for every probability, even with countably many summands.
+At total support trace below one, the critical restriction is injective with infinite inverse diagonal almost surely on every retained site.
+Determine what the maximum sampled rank test for arbitrary scalar projections would imply for zero divisors and matrices of fractional rank.
 If every selected component is finite, [C1645](../claims/Yin_C_A1645_v1.md#decision-reviewed-graph-cuts) now gives finite relations for all omissions and finite preimages of finitely supported vectors in the closed range.
 A uniform component bound gives a group-ring inner inverse and puts the orthogonal kernel projection in the division closure.
 When the range is dense, solving for the root coordinates already gives a group-ring right inverse without the uniform bound.
