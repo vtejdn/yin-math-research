@@ -267,8 +267,9 @@ For fixed labels and action, [C1791](../claims/Yin_C_A1791_v1.md#decision-review
 For finite cyclic quotients [C1793](../claims/Yin_C_A1793_v1.md#decision-reviewed-winding) controls cancellation of the two products when their ratio on a circle has nonzero winding exponent and the remaining factors have no zeros or poles in the open disk.
 For any torsion-free marking \((u,x)\) with pairwise commuting \(u\)-conjugates of \(x\), [C1794](../claims/Yin_C_A1794_v1.md#decision-reviewed-cyclic-moments) therefore gives all uniform normalized logarithmic moments below two on three distinct labels \(1,u,ux\).
 [C1795](../claims/Yin_C_A1795_v1.md#decision-reviewed-cyclic-locality) preserves the sharp \(R^{-1/2}\) rate with no hypothesis on the order of the cyclic quotient.
-For more general weights the zeros and poles can lie on both sides of the unit circle.
-Can the logarithmic derivative still be controlled in this case?
+[C1796](../claims/Yin_C_A1796_v1.md#decision-reviewed-orbit-separation) separates a single orbit point with \(O(1+\log d)\) derivatives for a period \(d\), permitting zeros and poles on both sides of the unit circle.
+Consequently [C1797](../claims/Yin_C_A1797_v1.md#decision-reviewed-arbitrary-polynomials) gives the same moments and rate for arbitrary \(f(x)-u g(x)\) of bounded degree with commuting conjugates of \(x\).
+Can orbit separation handle two different labels with relations between their conjugates?
 [C1447](../claims/Yin_C_A1447_v1.md#decision-reviewed-window-increments) recovers the regularized determinant on any group by finite sets of rows, with an explicit error depending only on the norm bound, column count, radius and regularization.
 [C1461](../claims/Yin_C_A1461_v1.md#decision-reviewed-deletion-moments) gives a bounded error down to reciprocal radius for local choices of subsets matching a finite list of trace moments.
 With a uniform positive lower bound on the selected distances to spans at every degree it excludes a kernel and bounds the ordinary logarithm.

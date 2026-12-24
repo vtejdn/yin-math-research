@@ -792,3 +792,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Kra99 unaudited discovery overview](Kra99/readme.md#unaudited-discovery-overview) | The Desnanot–Jacobi identity and condensation for ordinary determinants. |
 | [Naz93 unaudited discovery overview](Naz93/readme.md#unaudited-discovery-overview) | The Turán–Nazarov inequality on measurable sets and its circle specialization. |
 | [Dam01 unaudited discovery overview](Dam01/readme.md#unaudited-discovery-overview) | Kronecker's theorem on monic polynomials and the powers of their roots. |
+| [DLMF unaudited discovery overview](DLMF/readme.md#unaudited-discovery-overview) | The argument principle for meromorphic functions and the mean of a rational logarithmic derivative. |
