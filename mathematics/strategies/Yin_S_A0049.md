@@ -156,8 +156,16 @@ For an injective contraction in a diffuse finite factor, [C1683](../claims/Yin_C
 [C1685](../claims/Yin_C_A1685_v1.md#decision-reviewed-ordered-spectra) uses successive such columns inside the reduced group algebra to place a nested family of coordinate spaces in upper spectral spaces.
 [C1686](../claims/Yin_C_A1686_v1.md#decision-reviewed-integral-shifts) then tests the exact omitted-zero loss by strict logarithmic order inequalities with integral right multipliers over the free product with two additional generators.
 For a normalized Gram matrix \(A\), the polynomial \(A+(I-A)^M\) makes the kernel contribute zero at every stage.
-Can one require the right multiplier to be a product of an integral block shear with its adjoint, so that its inverse is also integral?
-The two complementary diagonal blocks in its elimination give reciprocal metrics, which would both have to force the same shift.
+[C1687](../claims/Yin_C_A1687_v1.md#decision-reviewed-block-pivots) estimates the change under perturbations of the multiplier and the error on replacing the relative logarithm by logarithms of block Schur pivots.
+[C1688](../claims/Yin_C_A1688_v1.md#decision-reviewed-integral-shears) shows that one integral block shear, or its product with its adjoint, suffices for the supremum.
+Reversing the geometric sequence of eigenvalues makes the two reciprocal metrics give the same shift.
+[C1689](../claims/Yin_C_A1689_v1.md#decision-reviewed-bounded-remainder) gives a two-sided spectral approximation with an exceptional corner of bounded size after taking copies.
+[C1690](../claims/Yin_C_A1690_v1.md#decision-reviewed-norm-approximation) distributes that corner among repeated scalar blocks and approximates the half trace logarithm in operator norm for positive boundedly invertible inputs.
+[C1691](../claims/Yin_C_A1691_v1.md#decision-reviewed-continuous-pivots) chooses bases with nearly equal logarithmic pivots continuously for all the inputs at fixed spectral bounds.
+[C1692](../claims/Yin_C_A1692_v1.md#decision-reviewed-universal-shears) replaces the trace inputs by averages over fresh generators and gives one integral polynomial shear working for all groups at a fixed regularization and tolerance.
+The size of the formula depends on the cutoff.
+Test whether a single coordinate Schur complement can carry the full loss with the other pivots bounded below independently of the cutoff.
+The scalar test would then involve only one matrix inverse with a spectral gap, even if the input has an unbounded inverse.
 
 [C1447](../claims/Yin_C_A1447_v1.md#decision-reviewed-window-increments) recovers the regularized determinant on any group by finite sets of rows, with an explicit error depending only on the norm bound, column count, radius and regularization.
 [C1461](../claims/Yin_C_A1461_v1.md#decision-reviewed-deletion-moments) gives a bounded error down to reciprocal radius for local choices of subsets matching a finite list of trace moments.

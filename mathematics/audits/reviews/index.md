@@ -1624,6 +1624,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1644](Yin_R_A1644_v1.md#finding) | Universal column for spectral support and quantitative unitary completion | [v1](Yin_R_A1644_v1.md) |
 | [Yin_R_A1645](Yin_R_A1645_v1.md#finding) | Simultaneous spectral comparison in the reduced group algebra | [v1](Yin_R_A1645_v1.md) |
 | [Yin_R_A1646](Yin_R_A1646_v1.md#finding) | Integral right multipliers for the omitted-zero logarithm | [v1](Yin_R_A1646_v1.md) |
+| [Yin_R_A1647](Yin_R_A1647_v1.md#finding) | Perturbation of relative logarithms and convergence to block pivots | [v1](Yin_R_A1647_v1.md) |
+| [Yin_R_A1648](Yin_R_A1648_v1.md#finding) | Integral shears and their positive products for the logarithmic shift | [v1](Yin_R_A1648_v1.md) |
+| [Yin_R_A1649](Yin_R_A1649_v1.md#finding) | Scalar spectral approximation with bounded remainder | [v1](Yin_R_A1649_v1.md) |
+| [Yin_R_A1650](Yin_R_A1650_v1.md#finding) | Two-sided norm approximation of the trace logarithm | [v1](Yin_R_A1650_v1.md) |
+| [Yin_R_A1651](Yin_R_A1651_v1.md#finding) | Choosing nearly equal logarithmic pivots continuously and uniformly | [v1](Yin_R_A1651_v1.md) |
+| [Yin_R_A1652](Yin_R_A1652_v1.md#finding) | Uniform integral polynomial shears for the trace logarithm | [v1](Yin_R_A1652_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
