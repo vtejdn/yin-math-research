@@ -1647,6 +1647,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1667](Yin_R_A1667_v1.md#finding) | Exact determinant formula for a sum with dense inverse domain on one factor | [v1](Yin_R_A1667_v1.md) |
 | [Yin_R_A1668](Yin_R_A1668_v1.md#finding) | Upper tail of an alternating block inverse | [v1](Yin_R_A1668_v1.md) |
 | [Yin_R_A1669](Yin_R_A1669_v1.md#finding) | Separate tests on two free factors for inverse moments and bounded inversion | [v1](Yin_R_A1669_v1.md) |
+| [Yin_R_A1670](Yin_R_A1670_v1.md#finding) | Critical free monoid pencils and one terminal letter | [v1](Yin_R_A1670_v1.md) |
+| [Yin_R_A1671](Yin_R_A1671_v1.md#finding) | Critical two-factor determinant and sharp inverse tail | [v1](Yin_R_A1671_v1.md) |
+| [Yin_R_A1672](Yin_R_A1672_v1.md#finding) | Growth gap for coefficient words and periodic returns | [v1](Yin_R_A1672_v1.md) |
+| [Yin_R_A1673](Yin_R_A1673_v1.md#finding) | Determinants and power bounds from coefficient cycles | [v1](Yin_R_A1673_v1.md) |
+| [Yin_R_A1674](Yin_R_A1674_v1.md#finding) | Singular cycles, remaining rank and logarithmic error | [v1](Yin_R_A1674_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

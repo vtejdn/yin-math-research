@@ -181,7 +181,15 @@ If one domain is dense, [C1704](../claims/Yin_C_A1704_v1.md#decision-reviewed-fa
 [C1706](../claims/Yin_C_A1706_v1.md#decision-reviewed-two-domains) matches the two solution spaces at the identity, and [C1707](../claims/Yin_C_A1707_v1.md#decision-reviewed-factor-determinant) gives the finite nonnegative correction from the other factor.
 The constants can be complex even for integral inputs.
 Using the [tail estimate for alternating products](../claims/Yin_C_A1708_v1.md#decision-reviewed-alternating-tail), [C1709](../claims/Yin_C_A1709_v1.md#decision-reviewed-factor-tests) gives an exact two-factor test for every inverse moment from order two through bounded invertibility.
-What remains of the determinant and the power bounds when the covariance map has spectral radius exactly one?
+At radius one [C1710](../claims/Yin_C_A1710_v1.md#decision-reviewed-critical-words) pairs an unbounded transition with the inverse of the preceding diagonal block.
+For the two-factor data [C1711](../claims/Yin_C_A1711_v1.md#decision-reviewed-critical-factors) gives the same determinant formula, a sharp power bound and failure of the inverse second moment.
+
+For integral pencils the size of the language of nonzero coefficient products gives a different test, independent of relations among the group labels.
+Subexponential growth forces the [rational cycles of C1712](../claims/Yin_C_A1712_v1.md#decision-reviewed-coefficient-cycles), including the case of integral normalized coefficients at covariance radius one.
+For any group [C1713](../claims/Yin_C_A1713_v1.md#decision-reviewed-cycle-determinant) gives a nonnegative logarithm at injectivity by separating the denominators of the cycles.
+In torsion-free groups [C1714](../claims/Yin_C_A1714_v1.md#decision-reviewed-singular-cycles) isolates all excess rank and all possible logarithmic loss beyond a constant in the interactions between singular cycles.
+How many distinct long coefficient words does such an interaction require?
+Can one determine a sharp linear growth threshold below which the remaining matrix still has a uniform estimate?
 
 [C1447](../claims/Yin_C_A1447_v1.md#decision-reviewed-window-increments) recovers the regularized determinant on any group by finite sets of rows, with an explicit error depending only on the norm bound, column count, radius and regularization.
 [C1461](../claims/Yin_C_A1461_v1.md#decision-reviewed-deletion-moments) gives a bounded error down to reciprocal radius for local choices of subsets matching a finite list of trace moments.
