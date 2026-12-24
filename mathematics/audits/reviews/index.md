@@ -1737,6 +1737,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1757](Yin_R_A1757_v1.md#finding) | Short relations and logarithmic determinants for commuting conjugates | [v1](Yin_R_A1757_v1.md) |
 | [Yin_R_A1758](Yin_R_A1758_v1.md#finding) | Separation by logarithmic derivatives over a periodic orbit | [v1](Yin_R_A1758_v1.md) |
 | [Yin_R_A1759](Yin_R_A1759_v1.md#finding) | Arbitrary polynomial weights on two levels with commuting conjugates | [v1](Yin_R_A1759_v1.md) |
+| [Yin_R_A1760](Yin_R_A1760_v1.md#finding) | Common trigonometric approximations of sparse logarithms | [v1](Yin_R_A1760_v1.md) |
+| [Yin_R_A1761](Yin_R_A1761_v1.md#finding) | Mahler measure under monomial substitution and the limits of the exponent | [v1](Yin_R_A1761_v1.md) |
+| [Yin_R_A1762](Yin_R_A1762_v1.md#finding) | Uniform orbit counts for arbitrary abelian labels | [v1](Yin_R_A1762_v1.md) |
+| [Yin_R_A1763](Yin_R_A1763_v1.md#finding) | Uniform logarithmic moments and agreement of short relations | [v1](Yin_R_A1763_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

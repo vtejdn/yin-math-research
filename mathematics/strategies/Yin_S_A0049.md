@@ -264,6 +264,13 @@ Can one obtain a logarithmic lower bound on the remaining markings, particularly
 For a torsion-free abelian kernel and at most \(s\ge2\) terms per level, [C1790](../claims/Yin_C_A1790_v1.md#decision-reviewed-uniform-levels) gives uniform logarithmic moments of every order below \(1/(1-1/(2(s-1)^2))\).
 For fixed labels and action, [C1791](../claims/Yin_C_A1791_v1.md#decision-reviewed-orbit-count) gives every order below two.
 [C1792](../claims/Yin_C_A1792_v1.md#decision-reviewed-local-levels) bounds the logarithmic determinant error from relations of length at most \(R\) by \(C_s R^{-1/(2(s-1)^2)}\), with optimal order for \(s=2\).
+[C1798](../claims/Yin_C_A1798_v1.md#decision-reviewed-log-coupling) constructs common trigonometric approximations of sparse logarithms on subgroups with matching short relations.
+For monomial substitutions [C1799](../claims/Yin_C_A1799_v1.md#decision-reviewed-mahler-power) gives an error in logarithmic Mahler measure of order at most \(\log^2(2t)/t\), with \(t\) the ratio of shortest new relation to support diameter.
+The power is sharp even with three fixed exponents and varying integral coefficients.
+[C1800](../claims/Yin_C_A1800_v1.md#decision-reviewed-uniform-orbits) bounds the number of distinct orbit points in a box of \(r\) arbitrary labels by \(O_r(M^{r-1}\log(2M))\) for radius \(M\).
+Together these estimates give [C1801](../claims/Yin_C_A1801_v1.md#decision-reviewed-three-per-level), with uniform moments of every order below \(1/(1-1/(2(s-2)))\) for \(s\ge3\) and determinant error of order at most \(R^{-1/(2(s-2))}\) up to logarithms.
+For three terms per level the supremum of the uniform moment orders is exactly two.
+Can a bound on the Fourier coefficients within one orbit give this same supremum for all fixed term counts?
 For finite cyclic quotients [C1793](../claims/Yin_C_A1793_v1.md#decision-reviewed-winding) controls cancellation of the two products when their ratio on a circle has nonzero winding exponent and the remaining factors have no zeros or poles in the open disk.
 For any torsion-free marking \((u,x)\) with pairwise commuting \(u\)-conjugates of \(x\), [C1794](../claims/Yin_C_A1794_v1.md#decision-reviewed-cyclic-moments) therefore gives all uniform normalized logarithmic moments below two on three distinct labels \(1,u,ux\).
 [C1795](../claims/Yin_C_A1795_v1.md#decision-reviewed-cyclic-locality) preserves the sharp \(R^{-1/2}\) rate with no hypothesis on the order of the cyclic quotient.
