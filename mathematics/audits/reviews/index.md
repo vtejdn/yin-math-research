@@ -1807,6 +1807,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1827](Yin_R_A1827_v1.md#finding) | Sharpness of the exponents from averaged powers | [v1](Yin_R_A1827_v1.md) |
 | [Yin_R_A1828](Yin_R_A1828_v1.md#finding) | Radial logarithm and integrated tail using a weighted metric | [v1](Yin_R_A1828_v1.md) |
 | [Yin_R_A1829](Yin_R_A1829_v1.md#finding) | Sharp logarithmic tails for stretched exponential power growth | [v1](Yin_R_A1829_v1.md) |
+| [Yin_R_A1830](Yin_R_A1830_v1.md#finding) | Uniform logarithmic tails for a circle pencil | [v1](Yin_R_A1830_v1.md) |
+| [Yin_R_A1831](Yin_R_A1831_v1.md#finding) | Logarithmic tails at prescribed angles | [v1](Yin_R_A1831_v1.md) |
+| [Yin_R_A1832](Yin_R_A1832_v1.md#finding) | Sharpness of the angular exponent for bounded operators | [v1](Yin_R_A1832_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
