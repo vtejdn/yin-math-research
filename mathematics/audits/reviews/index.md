@@ -1810,6 +1810,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1830](Yin_R_A1830_v1.md#finding) | Uniform logarithmic tails for a circle pencil | [v1](Yin_R_A1830_v1.md) |
 | [Yin_R_A1831](Yin_R_A1831_v1.md#finding) | Logarithmic tails at prescribed angles | [v1](Yin_R_A1831_v1.md) |
 | [Yin_R_A1832](Yin_R_A1832_v1.md#finding) | Sharpness of the angular exponent for bounded operators | [v1](Yin_R_A1832_v1.md) |
+| [Yin_R_A1833](Yin_R_A1833_v1.md#finding) | Differences of two matrix polynomials at a common power | [v1](Yin_R_A1833_v1.md) |
+| [Yin_R_A1834](Yin_R_A1834_v1.md#finding) | Weighted geometric sums and the two word conditions | [v1](Yin_R_A1834_v1.md) |
+| [Yin_R_A1835](Yin_R_A1835_v1.md#finding) | Returning terms and the kernel correction | [v1](Yin_R_A1835_v1.md) |
+| [Yin_R_A1836](Yin_R_A1836_v1.md#finding) | Signed permutation inverse differences | [v1](Yin_R_A1836_v1.md) |
+| [Yin_R_A1837](Yin_R_A1837_v1.md#finding) | Integral coefficient test at a common power | [v1](Yin_R_A1837_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

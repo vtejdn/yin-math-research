@@ -298,7 +298,12 @@ For varying real coefficients, [C1861](../claims/Yin_C_A1861_v1.md#decision-revi
 [C1862](../claims/Yin_C_A1862_v1.md#decision-reviewed-coefficient-regions) gives the exact coefficient regions of full angular exclusion inside the strict triangle for the two markings under its hypotheses.
 With a common cube and square the resulting lower bound is the logarithm of the coefficient norm minus 22.
 In the second marking the loss can also depend logarithmically on the ratio between the least coefficient modulus and the difference between the two coefficients on adjacent powers.
-What can replace the missing imaginary-part constraint when these coefficients coincide?
+When they coincide, [C1871](../claims/Yin_C_A1871_v1.md#decision-reviewed-weighted-sums) gives the exact logarithm of \(1+a-t b\) under two separate tests for returns, both valid in the presentation with the single relation \((ba)^2=a^3\).
+For a difference of two matrix polynomials [C1870](../claims/Yin_C_A1870_v1.md#decision-reviewed-unitary-comparison) checks positivity at roots of unity and compares the difference with one unitary minus the identity.
+If only words in a subgroup can return, [C1872](../claims/Yin_C_A1872_v1.md#decision-reviewed-return-subgroup) keeps the terms there and bounds the correction on the kernel.
+For signed permutation matrices with Haar laws, [C1873](../claims/Yin_C_A1873_v1.md#decision-reviewed-inverse-binomials) gets an exact incidence Gram formula for the difference of two inverse binomials on torsion-free groups.
+Thus [C1874](../claims/Yin_C_A1874_v1.md#decision-reviewed-integral-coefficients) removes the word test entirely for integral coefficients with positive root values, giving a nonnegative omitted logarithm on torsion-free groups and a square root bound independent of the sizes and degrees.
+Can the cycle calculation also control two paths with endpoints when the matrices of the two steps are only partial permutations?
 
 [C1789](../claims/Yin_C_A1789_v1.md#decision-reviewed-stationary-blocks) identifies the logarithm for stationary scalar weights on two levels of an infinite cyclic quotient and transfers fluctuation bounds to the small singular values.
 For a torsion-free abelian kernel and at most \(s\ge2\) terms per level, [C1790](../claims/Yin_C_A1790_v1.md#decision-reviewed-uniform-levels) gives uniform logarithmic moments of every order below \(1/(1-1/(2(s-1)^2))\).

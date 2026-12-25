@@ -304,6 +304,8 @@ By [C9 v9](../claims/Yin_C_A0009_v9.md#decision-reviewed-one-fifth), any noninte
 When the scalar obstruction is \(1+a\pm b\) with \(a^3=b^2\), [C1860](../claims/Yin_C_A1860_v1.md#decision-reviewed-common-power-mass) lowers the possible fractional nullity to less than \(253/10000\).
 This uses conditional orthogonality in the unknown quotient and needs no rank assumption on that quotient.
 For real coefficients in the strict triangle, [C1862](../claims/Yin_C_A1862_v1.md#decision-reviewed-coefficient-regions) excludes a kernel in explicit regions for both common-power markings, even with no quotient assumption.
+For two signed permutation steps with Haar laws, the [inverse difference formula of C1873](../claims/Yin_C_A1873_v1.md#decision-reviewed-inverse-binomials) gives the kernel projection in the division closure and counts its trace by cycles on torsion-free groups.
+[C1874](../claims/Yin_C_A1874_v1.md#decision-reviewed-integral-coefficients) detects the resulting integral polynomials by finitely many group equalities and obtains the same kernel conclusion without a grading.
 [The possible rates in C1770](../claims/Yin_C_A1770_v1.md#decision-reviewed-discrete-rates) are determined by the least number of branches carrying a fractional rank in a signed graph.
 For signed inputs [C1775](../claims/Yin_C_A1775_v1.md#decision-reviewed-two-returns) gives a lower bound of order \(2^{-N/2}\) for the norm excess needed by a noncyclic closed walk group.
 At excess \(2^{-\alpha N}\) for \(\alpha>1/3\), [C1777](../claims/Yin_C_A1777_v1.md#decision-reviewed-two-ratios) locates every fractional rank in a scalar with four nonzero terms and coefficient ratio \(-1\) or \(2\).
