@@ -801,3 +801,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Len99 unaudited discovery overview](Len99/readme.md#unaudited-discovery-overview) | Gaps between exponents and factors of sparse polynomials over number fields. |
 | [CC13 unaudited discovery overview](CC13/readme.md#unaudited-discovery-overview) | Cumulants and central limit theorems for commuting endomorphisms of compact abelian groups. |
 | [CM11 unaudited discovery overview](CM11/readme.md#unaudited-discovery-overview) | Constructible functions and stability under parameterized Lebesgue integration. |
+| [KZ01 unaudited discovery overview](KZ01/readme.md#unaudited-discovery-overview) | Periods as absolutely convergent integrals on rational semialgebraic sets. |
+| [Lin82 unaudited discovery overview](Lin82/readme.md#unaudited-discovery-overview) | The transcendence of the circle constant in the original opening page. |
