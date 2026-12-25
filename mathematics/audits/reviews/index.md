@@ -1766,6 +1766,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1786](Yin_R_A1786_v1.md#finding) | Free operator chains and comparison with a scalar shift | [v1](Yin_R_A1786_v1.md) |
 | [Yin_R_A1787](Yin_R_A1787_v1.md#finding) | Two operator weights and an affiliated quotient on a free orbit | [v1](Yin_R_A1787_v1.md) |
 | [Yin_R_A1788](Yin_R_A1788_v1.md#finding) | Logarithmic moments with two free group algebra weights | [v1](Yin_R_A1788_v1.md) |
+| [Yin_R_A1789](Yin_R_A1789_v1.md#finding) | Classification of automorphism orbit counts in boxes | [v1](Yin_R_A1789_v1.md) |
+| [Yin_R_A1790](Yin_R_A1790_v1.md#finding) | Exponent patterns for short relations at algebraic units | [v1](Yin_R_A1790_v1.md) |
+| [Yin_R_A1791](Yin_R_A1791_v1.md#finding) | Short relations along abelian actions and time differences | [v1](Yin_R_A1791_v1.md) |
+| [Yin_R_A1792](Yin_R_A1792_v1.md#finding) | Absolute sums of cumulants and limits for weighted sums along abelian automorphisms | [v1](Yin_R_A1792_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

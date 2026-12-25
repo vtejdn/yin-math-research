@@ -796,3 +796,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [BGMP24 unaudited discovery overview](BGMP24/readme.md#unaudited-discovery-overview) | Monomial substitutions and quantitative convergence of logarithmic Mahler measures. |
 | [BV93 unaudited discovery overview](BV93/readme.md#unaudited-discovery-overview) | Free convolution of unbounded laws, common compressions and uniform distances between distribution functions. |
 | [HM13b unaudited discovery overview](HM13b/readme.md#unaudited-discovery-overview) | Free multiplicative law of large numbers and the resolvent identity for convolution powers. |
+| [Bil97 unaudited discovery overview](Bil97/readme.md#unaudited-discovery-overview) | Equidistribution of small points on algebraic tori and the discriminant argument. |
+| [Dim19 unaudited discovery overview](Dim19/readme.md#unaudited-discovery-overview) | The Schinzel–Zassenhaus bound for conjugates of algebraic integers. |
+| [Len99 unaudited discovery overview](Len99/readme.md#unaudited-discovery-overview) | Gaps between exponents and factors of sparse polynomials over number fields. |
+| [CC13 unaudited discovery overview](CC13/readme.md#unaudited-discovery-overview) | Cumulants and central limit theorems for commuting endomorphisms of compact abelian groups. |

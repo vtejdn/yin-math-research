@@ -307,6 +307,12 @@ A trinomial with three fixed exponents and varying integral coefficients forces 
 [C1800](../claims/Yin_C_A1800_v1.md#decision-reviewed-uniform-orbits) bounds the number of distinct orbit points in a box of \(r\) arbitrary labels by \(O_r(M^{r-1}\log(2M))\) for radius \(M\).
 Together these estimates give [C1801](../claims/Yin_C_A1801_v1.md#decision-reviewed-three-per-level), with uniform moments of every order below \(1/(1-1/(2(s-2)))\) for \(s\ge3\) and determinant error of order at most \(R^{-1/(2(s-2))}\) up to logarithms.
 For three terms per level the supremum of the uniform moment orders is exactly two.
+[C1826](../claims/Yin_C_A1826_v1.md#decision-reviewed-orbit-degrees) improves the orbit bound to \(O_r(M^{r-1})\) for \(r\ge2\).
+Outside the subgroup \(P=\bigcup_{k,m\ge1}\ker(\alpha^m-I)^k\) the count is only logarithmic.
+[C1827](../claims/Yin_C_A1827_v1.md#decision-reviewed-exponent-patterns) gives the sharp uniform bound of order \((1+\log M)^{s-1}\) on normalized minimal exponent patterns of length \(s\ge3\) at algebraic units of infinite order.
+[C1828](../claims/Yin_C_A1828_v1.md#decision-reviewed-short-relations) then bounds the number of ordered minimal time patterns modulo \(P\) by a polynomial in \(1+\log M\), for each fixed relation length and generator count.
+For \(P=0\), [C1829](../claims/Yin_C_A1829_v1.md#decision-reviewed-cumulant-sums) gives uniform summability of cumulants of every order under power approximation by Fourier polynomials in these boxes.
+It gives diffusive moment bounds even for varying actions, and independent Gaussian block limits for a fixed action and observable.
 Can a bound on the Fourier coefficients within one orbit give this same supremum for all fixed term counts?
 For finite cyclic quotients [C1793](../claims/Yin_C_A1793_v1.md#decision-reviewed-winding) controls cancellation of the two products when their ratio on a circle has nonzero winding exponent and the remaining factors have no zeros or poles in the open disk.
 For any torsion-free marking \((u,x)\) with pairwise commuting \(u\)-conjugates of \(x\), [C1794](../claims/Yin_C_A1794_v1.md#decision-reviewed-cyclic-moments) therefore gives all uniform normalized logarithmic moments below two on three distinct labels \(1,u,ux\).
