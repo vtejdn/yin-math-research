@@ -1826,6 +1826,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1846](Yin_R_A1846_v1.md#finding) | Removing directed edges at constant logarithmic determinant | [v1](Yin_R_A1846_v1.md) |
 | [Yin_R_A1847](Yin_R_A1847_v1.md#finding) | Directed walks at the regular spectral radius | [v1](Yin_R_A1847_v1.md) |
 | [Yin_R_A1848](Yin_R_A1848_v1.md#finding) | Sharp resolvent comparison with the line and the matrix spectral bound | [v1](Yin_R_A1848_v1.md) |
+| [Yin_R_A1849](Yin_R_A1849_v1.md#finding) | Logarithmic return bound by exits from finite walks | [v1](Yin_R_A1849_v1.md) |
+| [Yin_R_A1850](Yin_R_A1850_v1.md#finding) | Full logarithms and finite critical components for directed walks | [v1](Yin_R_A1850_v1.md) |
+| [Yin_R_A1851](Yin_R_A1851_v1.md#finding) | Critical return growth on the wreath product with uniform disk estimates | [v1](Yin_R_A1851_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

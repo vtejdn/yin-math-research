@@ -323,7 +323,11 @@ At radius at most one this gives a lower bound from cycles of infinite order ret
 On torsion-free groups [C1884](../claims/Yin_C_A1884_v1.md#decision-reviewed-critical-walks) obtains a nonnegative omitted logarithm for integral weights when no singular component reaches another, including every strongly connected graph.
 Two levels of singular components can realize every integral matrix.
 [C1885](../claims/Yin_C_A1885_v1.md#decision-reviewed-line-bound) compares the self-adjoint inverse trace with the integer line using just one nonzero entry at an infinite order group element and gives a square root bound at the edge for multiple types.
-Can the cycle argument work under a bound only on the traces of returning walks, and how much additional control is needed to recover the full logarithm?
+[C1886](../claims/Yin_C_A1886_v1.md#decision-reviewed-logarithmic-returns) counts exits along the lift to bound the logarithmic return series on every group under just the exponential bound on closed walks.
+The only divergence comes from finite strongly connected components with eigenvalue one.
+[C1887](../claims/Yin_C_A1887_v1.md#decision-reviewed-return-growth) identifies the full logarithm under sublinear positive logarithmic growth of powers of the actual matrix and extends the omitted bound under the radius condition to arbitrary groups.
+[C1888](../claims/Yin_C_A1888_v1.md#decision-reviewed-critical-examples) realizes the return threshold and sublinear logarithmic growth together with arbitrarily large operator spectral radius and one uniform power estimate on the disk.
+Can the power hypothesis be removed for the full logarithm if there is no critical finite component, or can the Brown measure outside the disk make the estimate fail?
 
 [C1789](../claims/Yin_C_A1789_v1.md#decision-reviewed-stationary-blocks) identifies the logarithm for stationary scalar weights on two levels of an infinite cyclic quotient and transfers fluctuation bounds to the small singular values.
 For a torsion-free abelian kernel and at most \(s\ge2\) terms per level, [C1790](../claims/Yin_C_A1790_v1.md#decision-reviewed-uniform-levels) gives uniform logarithmic moments of every order below \(1/(1-1/(2(s-1)^2))\).

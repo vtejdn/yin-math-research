@@ -314,6 +314,7 @@ Changing the last coefficient by an arbitrarily small nonzero scalar recovers th
 [C1882](../claims/Yin_C_A1882_v1.md#decision-reviewed-incidence-quotients) also obtains the projection and nullity for quotients of signed incidence matrices with the stated row bounds.
 At regular spectral radius at most one for a nonnegative majorant, [C1884](../claims/Yin_C_A1884_v1.md#decision-reviewed-critical-walks) proves integral nullity and both projection assertions if no two distinct singular components are joined by a directed path.
 Within the same radius bound two levels of singular components already contain the general rank and projection questions.
+[C1887](../claims/Yin_C_A1887_v1.md#decision-reviewed-return-growth) obtains the same projection statements on arbitrary groups under the radius and path conditions, with trace denominators from the finite component stabilizers in the lift.
 [The possible rates in C1770](../claims/Yin_C_A1770_v1.md#decision-reviewed-discrete-rates) are determined by the least number of branches carrying a fractional rank in a signed graph.
 For signed inputs [C1775](../claims/Yin_C_A1775_v1.md#decision-reviewed-two-returns) gives a lower bound of order \(2^{-N/2}\) for the norm excess needed by a noncyclic closed walk group.
 At excess \(2^{-\alpha N}\) for \(\alpha>1/3\), [C1777](../claims/Yin_C_A1777_v1.md#decision-reviewed-two-ratios) locates every fractional rank in a scalar with four nonzero terms and coefficient ratio \(-1\) or \(2\).
