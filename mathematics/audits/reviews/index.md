@@ -1744,6 +1744,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1764](Yin_R_A1764_v1.md#finding) | Relative changes of sparse character sums under short translations | [v1](Yin_R_A1764_v1.md) |
 | [Yin_R_A1765](Yin_R_A1765_v1.md#finding) | Conditional drift and common approximation of sparse logarithms | [v1](Yin_R_A1765_v1.md) |
 | [Yin_R_A1766](Yin_R_A1766_v1.md#finding) | Sharp Mahler measure bounds and the cost of coupling joint logarithms | [v1](Yin_R_A1766_v1.md) |
+| [Yin_R_A1767](Yin_R_A1767_v1.md#finding) | Uniform sign comparisons on connected torus subgroups | [v1](Yin_R_A1767_v1.md) |
+| [Yin_R_A1768](Yin_R_A1768_v1.md#finding) | Spectral phases and exact half-line comparisons over free groups | [v1](Yin_R_A1768_v1.md) |
+| [Yin_R_A1769](Yin_R_A1769_v1.md#finding) | Determinant comparison with ordinary substitutions of a free pencil | [v1](Yin_R_A1769_v1.md) |
+| [Yin_R_A1770](Yin_R_A1770_v1.md#finding) | Uniform spectral comparison under short central relations | [v1](Yin_R_A1770_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

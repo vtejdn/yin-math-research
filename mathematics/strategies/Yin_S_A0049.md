@@ -203,6 +203,10 @@ The free group [edge determinant formula in C1743](../claims/Yin_C_A1743_v1.md#d
 [C1745](../claims/Yin_C_A1745_v1.md#decision-reviewed-weighted-powers) controls both singular tails using only the nonzero values of finitely many polynomial tests for domain and rank.
 Consequently [C1746](../claims/Yin_C_A1746_v1.md#decision-reviewed-central-markings) permits arbitrary additional torsion-free abelian markings in a direct factor, with uniform powers independent of their lengths.
 For algebraic input [C1747](../claims/Yin_C_A1747_v1.md#decision-reviewed-central-extrema) computes the optimal bound over these markings to any prescribed precision by testing cyclic markings.
+[C1804](../claims/Yin_C_A1804_v1.md#decision-reviewed-sign-comparison) compares sign probabilities on the central tori with error of order at most \(1/R\) for agreement through length \(R\).
+[C1805](../claims/Yin_C_A1805_v1.md#decision-reviewed-spectral-phase) recovers half-line mass comparisons by keeping the individual phases in the tree formula.
+[C1806](../claims/Yin_C_A1806_v1.md#decision-reviewed-free-comparison) separates the unbounded part of a free determinant logarithm into two polynomial logarithms using ordinary matrix substitutions.
+Together they give [C1807](../claims/Yin_C_A1807_v1.md#decision-reviewed-central-rate), with sharp \(O(1/R)\) bounds for logarithmic determinants and singular distribution functions independent of all scalar coefficients, and identical Brown atoms.
 [C1752](../claims/Yin_C_A1752_v1.md#decision-reviewed-central-transfer) permits iterating the central step with free products.
 This gives [two uniform powers in C1754](../claims/Yin_C_A1754_v1.md#decision-reviewed-iterated-powers) even for relative inverses and [effective approximation of the whole range in C1756](../claims/Yin_C_A1756_v1.md#decision-reviewed-iterated-extrema) on coefficient sets specified by a fixed lower bound on the weight.
 The [exact difference in C1753](../claims/Yin_C_A1753_v1.md#decision-reviewed-sparse-difference) evaluates the logarithm by two sparse matrices sharing both kernel and range projection when either logarithm is finite.
