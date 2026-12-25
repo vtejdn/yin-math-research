@@ -1789,6 +1789,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1809](Yin_R_A1809_v1.md#finding) | Small values of rational means with exponents algebraic over the field of real periods. | [v1](Yin_R_A1809_v1.md) |
 | [Yin_R_A1810](Yin_R_A1810_v1.md#finding) | Integral realizations and transcendental critical orders on one fixed torsion-free metabelian group. | [v1](Yin_R_A1810_v1.md) |
 | [Yin_R_A1811](Yin_R_A1811_v1.md#finding) | Independent main and logarithmic exponents, product tails and the truncated critical moment. | [v1](Yin_R_A1811_v1.md) |
+| [Yin_R_A1812](Yin_R_A1812_v1.md#finding) | Relative overshoot bounds and an integrable singular mass error for a moving lamp. | [v1](Yin_R_A1812_v1.md) |
+| [Yin_R_A1813](Yin_R_A1813_v1.md#finding) | Recovery of the kernel and omitted logarithm from an injective pencil of determinant one. | [v1](Yin_R_A1813_v1.md) |
+| [Yin_R_A1814](Yin_R_A1814_v1.md#finding) | Uniform recovery of an omitted logarithm and the sparse examples. | [v1](Yin_R_A1814_v1.md) |
+| [Yin_R_A1815](Yin_R_A1815_v1.md#finding) | Individual limits and a sharp uniform test for the conjugacy orbit. | [v1](Yin_R_A1815_v1.md) |
+| [Yin_R_A1816](Yin_R_A1816_v1.md#finding) | Two-way transfer of regular variation and integral examples at the inverse square threshold. | [v1](Yin_R_A1816_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

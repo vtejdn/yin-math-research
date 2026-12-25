@@ -284,6 +284,10 @@ Uniformity in the input size and coefficient sum detects marked rank continuity 
 The [two integral columns in C1759](../claims/Yin_C_A1759_v1.md#decision-reviewed-two-columns) give the tests directly on Gram matrices of identity augmentation.
 By [C1760](../claims/Yin_C_A1760_v1.md#decision-reviewed-gap-equivalence) a gap at zero on injective tests with a fixed cyclic weight is equivalent to A0004 on the universal group.
 A uniform gap at bounded complexity of the first input also detects marked continuity, hence implies A0003.
+[C1852](../claims/Yin_C_A1852_v1.md#decision-reviewed-transient-coefficients) separates the two questions on injective matrices of known determinant on one finitely presented torsion-free group.
+Individual inverse square coefficients are integral exactly under A0004.
+Given this integrality, complete deletion in A0003 is equivalent to uniform decay after a cutoff on the coefficient at one earlier depth.
+If deletion fails under this hypothesis, one triple attains the full cutoff in the successive limits for every cutoff in \((0,1)\).
 For rank tests on freely extended equations, [C1613](../claims/Yin_C_A1613_v1.md#decision-reviewed-free-thresholds) and [C1615](../claims/Yin_C_A1615_v1.md#decision-reviewed-free-subspaces) give finite-dimensional subspace maxima with an error of power order at positive thresholds.
 [C1751](../claims/Yin_C_A1751_v1.md#decision-reviewed-free-products) permits rank changes on the trial subspaces and preserves a common denominator over a finite-dimensional base when its minimal traces have that denominator.
 [C1754](../claims/Yin_C_A1754_v1.md#decision-reviewed-iterated-powers) gives finite tests for scalar division formulas even with nested relative inverses in iterated free and central products.
