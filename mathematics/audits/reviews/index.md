@@ -1774,6 +1774,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1794](Yin_R_A1794_v1.md#finding) | An inverse square bound with ergodic action and arbitrary abelian labels | [v1](Yin_R_A1794_v1.md) |
 | [Yin_R_A1795](Yin_R_A1795_v1.md#finding) | Endpoint slopes of mean logarithmic quantiles and block limits | [v1](Yin_R_A1795_v1.md) |
 | [Yin_R_A1796](Yin_R_A1796_v1.md#finding) | The inverse cube singular law in a Brown annulus and at its boundary | [v1](Yin_R_A1796_v1.md) |
+| [Yin_R_A1797](Yin_R_A1797_v1.md#finding) | Time spans and finite moments of the transfer function at zero variance | [v1](Yin_R_A1797_v1.md) |
+| [Yin_R_A1798](Yin_R_A1798_v1.md#finding) | Logarithmic moment criterion using variance and the logarithmic Brown radius | [v1](Yin_R_A1798_v1.md) |
+| [Yin_R_A1799](Yin_R_A1799_v1.md#finding) | Leading volume of a semialgebraic section by successive rearrangements | [v1](Yin_R_A1799_v1.md) |
+| [Yin_R_A1800](Yin_R_A1800_v1.md#finding) | Power and logarithmic degree of the singular tail at a Brown endpoint | [v1](Yin_R_A1800_v1.md) |
+| [Yin_R_A1801](Yin_R_A1801_v1.md#finding) | All logarithmic boundary exponents on one finitely presented torsion-free group | [v1](Yin_R_A1801_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

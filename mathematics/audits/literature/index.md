@@ -800,3 +800,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Dim19 unaudited discovery overview](Dim19/readme.md#unaudited-discovery-overview) | The Schinzel–Zassenhaus bound for conjugates of algebraic integers. |
 | [Len99 unaudited discovery overview](Len99/readme.md#unaudited-discovery-overview) | Gaps between exponents and factors of sparse polynomials over number fields. |
 | [CC13 unaudited discovery overview](CC13/readme.md#unaudited-discovery-overview) | Cumulants and central limit theorems for commuting endomorphisms of compact abelian groups. |
+| [CM11 unaudited discovery overview](CM11/readme.md#unaudited-discovery-overview) | Constructible functions and stability under parameterized Lebesgue integration. |

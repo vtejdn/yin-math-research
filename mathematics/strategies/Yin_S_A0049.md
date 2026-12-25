@@ -320,6 +320,12 @@ For fixed weights and action the leading coefficient is half the integral of the
 [C1833](../claims/Yin_C_A1833_v1.md#decision-reviewed-inverse-cube) gives an inverse cube law for these weights, uniform over the relative scaling for the fixed pair.
 At interior logarithmic radius \(u\) the coefficient is \(\pi^2 V^2/(6h)\) with \(V\) the asymptotic variance and \(1/h\) the logarithmic radial Brown density.
 The integral example \(1-(1-x)U(v_1+v_2)\) has coefficient \(\pi^6/972\).
+At fixed labels the logarithmic time span bound of [C1834](../claims/Yin_C_A1834_v1.md#decision-reviewed-zero-variance) gives a transfer function with all finite moments whenever the variance vanishes.
+[C1835](../claims/Yin_C_A1835_v1.md#decision-reviewed-moment-test) then gives all logarithmic moments at that drift.
+With positive variance the test for order \(k>2\) is integrability of \(|y-u|^{2-k}\) for the logarithmic Brown radius \(y\).
+[C1836](../claims/Yin_C_A1836_v1.md#decision-reviewed-volume-leading-term) obtains the leading term of a one-parameter semialgebraic volume by rearrangements and minimizing faces.
+At each finite logarithmic boundary with positive variance, [C1837](../claims/Yin_C_A1837_v1.md#decision-reviewed-boundary-asymptotics) gives a positive constant times \(t^{-2-\beta}(\log t)^{-m\beta}\) to leading order, with rational \(\beta\ge1\) and integer \(m\ge0\).
+[C1838](../claims/Yin_C_A1838_v1.md#decision-reviewed-realized-boundaries) realizes every pair on a fixed finitely presented torsion-free group, with either behavior at every rational critical order at least three.
 For general actions can one attain the same uniform supremum of moment orders as for \(P=0\) by controlling Fourier coefficients along the remaining polynomial orbits?
 For finite cyclic quotients [C1793](../claims/Yin_C_A1793_v1.md#decision-reviewed-winding) controls cancellation of the two products when their ratio on a circle has nonzero winding exponent and the remaining factors have no zeros or poles in the open disk.
 For any torsion-free marking \((u,x)\) with pairwise commuting \(u\)-conjugates of \(x\), [C1794](../claims/Yin_C_A1794_v1.md#decision-reviewed-cyclic-moments) therefore gives all uniform normalized logarithmic moments below two on three distinct labels \(1,u,ux\).
