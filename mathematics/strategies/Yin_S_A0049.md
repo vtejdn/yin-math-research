@@ -207,6 +207,12 @@ For algebraic input [C1747](../claims/Yin_C_A1747_v1.md#decision-reviewed-centra
 [C1805](../claims/Yin_C_A1805_v1.md#decision-reviewed-spectral-phase) recovers half-line mass comparisons by keeping the individual phases in the tree formula.
 [C1806](../claims/Yin_C_A1806_v1.md#decision-reviewed-free-comparison) separates the unbounded part of a free determinant logarithm into two polynomial logarithms using ordinary matrix substitutions.
 Together they give [C1807](../claims/Yin_C_A1807_v1.md#decision-reviewed-central-rate), with sharp \(O(1/R)\) bounds for logarithmic determinants and singular distribution functions independent of all scalar coefficients, and identical Brown atoms.
+[C1808](../claims/Yin_C_A1808_v1.md#decision-reviewed-free-interpolation) compares two free sums by averaging the differences of the input logarithms over selfadjoint shifts from the base.
+Via the graph equations [C1809](../claims/Yin_C_A1809_v1.md#decision-reviewed-free-affine-tests) transfers this comparison to every logarithmic interval and to whole distribution functions even for nested relative inverses.
+The Brown measures agree on polar sets when the positive logarithms are integrable.
+This gives [sharp estimates in C1810](../claims/Yin_C_A1810_v1.md#decision-reviewed-graph-markings) for changing virtually abelian markings in free products and at vertices with the prescribed clique of neighbors.
+The argument needs a bound on the matrix size in the decomposition of the neighbor algebra.
+Test whether one can control just the shifts selected by subordination, or compare the phase averages before taking free products.
 [C1752](../claims/Yin_C_A1752_v1.md#decision-reviewed-central-transfer) permits iterating the central step with free products.
 This gives [two uniform powers in C1754](../claims/Yin_C_A1754_v1.md#decision-reviewed-iterated-powers) even for relative inverses and [effective approximation of the whole range in C1756](../claims/Yin_C_A1756_v1.md#decision-reviewed-iterated-extrema) on coefficient sets specified by a fixed lower bound on the weight.
 The [exact difference in C1753](../claims/Yin_C_A1753_v1.md#decision-reviewed-sparse-difference) evaluates the logarithm by two sparse matrices sharing both kernel and range projection when either logarithm is finite.

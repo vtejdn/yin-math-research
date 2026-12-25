@@ -794,3 +794,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Dam01 unaudited discovery overview](Dam01/readme.md#unaudited-discovery-overview) | Kronecker's theorem on monic polynomials and the powers of their roots. |
 | [DLMF unaudited discovery overview](DLMF/readme.md#unaudited-discovery-overview) | The argument principle, the mean of a rational logarithmic derivative and the tree function series. |
 | [BGMP24 unaudited discovery overview](BGMP24/readme.md#unaudited-discovery-overview) | Monomial substitutions and quantitative convergence of logarithmic Mahler measures. |
+| [BV93 unaudited discovery overview](BV93/readme.md#unaudited-discovery-overview) | Free convolution of unbounded laws, common compressions and uniform distances between distribution functions. |
