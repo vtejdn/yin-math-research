@@ -18,3 +18,18 @@ In a finite faithful tracial setting, for u Haar unitary and h>=0 star-free from
 Scalar R-diagonality is not implied by vanishing operator-valued pseudo-covariance alone.
 The theorem proof, Proposition 4.6 and a complete comparison with the journal version were not newly audited.
 No source prose was reused.
+
+## The comparison law in Example 5.5
+
+On 25 December 2026 UTC I read the rendered [printed and PDF pp. 28–29](../../../literature/pdf/HL00.pdf#page=28) of the retained MaPhySto preprint for Yin.
+Example 5.5 computes the Brown probability of a sum of free Haar generators and also displays the radial law for a family with a real parameter \(c>1\) on p. 29 after (5.6).
+For the latter law, dividing the variable by \(c\) gives density
+\[
+          \frac{c-1}{\pi(1-|z|^2)^2}
+                       \mathbf1_{\{|z|<1/\sqrt c\}}
+\]
+with respect to planar area.
+This follows by substituting \(s=c|z|\) in the displayed density and multiplying by \(c^2\).
+I use this comparison for attribution of the reference probability.
+The evaluation for operator coefficients and the extremal inequality are proved separately.
+This reading checks the formulas and normalization without auditing the proof of Theorem 4.4.

@@ -1759,6 +1759,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1779](Yin_R_A1779_v1.md#finding) | Exact determinant formulas for two positive free variables over arbitrary tracial bases | [v1](Yin_R_A1779_v1.md) |
 | [Yin_R_A1780](Yin_R_A1780_v1.md#finding) | Variational formulas for free Haar pencils and the entropy cost on the joint support | [v1](Yin_R_A1780_v1.md) |
 | [Yin_R_A1781](Yin_R_A1781_v1.md#finding) | Sharp resolvent bounds from a positive direction of a free Haar pencil | [v1](Yin_R_A1781_v1.md) |
+| [Yin_R_A1782](Yin_R_A1782_v1.md#finding) | Outer Brown radius for matrix coefficients and selfadjoint covariance | [v1](Yin_R_A1782_v1.md) |
+| [Yin_R_A1783](Yin_R_A1783_v1.md#finding) | Extremal Brown probability for free Haar pencils with positive coefficients | [v1](Yin_R_A1783_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

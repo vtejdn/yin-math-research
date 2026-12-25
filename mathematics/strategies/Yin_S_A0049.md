@@ -228,7 +228,11 @@ This gives [an exact formula in the coefficient algebra in C1817](../claims/Yin_
 For positive coefficients, the pencil and their sum have the same kernel and their logarithms differ by at most half the total binary entropy of the normalized coefficients.
 For coefficients invariant under adjoints up to phases and permutation, [C1818](../claims/Yin_C_A1818_v1.md#decision-reviewed-sharp-resolvent) gives a linear bound on small singular mass if a positive direction dominates the identity, with a sharp resolvent estimate in terms of the rank sum.
 This removes any need for power estimates in the other direct factor under that direction condition.
-Test what survives at complex shifts and when no such direction exists.
+At arbitrary shifts in the coefficient algebra [C1819](../claims/Yin_C_A1819_v1.md#decision-reviewed-outer-radius) orders the potentials by replacing one free letter at a time.
+When the covariance is selfadjoint on the trace Hilbert space or the coefficients are finite matrices, the outer Brown radius is the square root of the covariance spectral radius.
+For positive coefficients summing to the identity, [C1820](../claims/Yin_C_A1820_v1.md#decision-reviewed-extremal-brown) gives the sharp radial lower potential at fixed sum of support traces whenever equally scaled projections realize that sum.
+Equality of a single positive radial moment forces that form.
+Investigate nonselfadjoint covariance and the small singular values at a shift on a moving abelian base.
 
 For integral pencils the size of the language of nonzero coefficient products gives a different test, independent of relations among the group labels.
 Subexponential growth forces the [rational cycles of C1712](../claims/Yin_C_A1712_v1.md#decision-reviewed-coefficient-cycles), including the case of integral normalized coefficients at covariance radius one.
