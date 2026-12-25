@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Pursue elimination for repeated variables first. The finite dependence of each observed kernel supplies an unconditional input even for acting groups with no known approximation. |
+| disposition | paused |
+| priority | Paused (with no subroutes) at the [C1359 v2](../claims/Yin_C_A1359_v2.md#consequences) `(FA)` / non-wreath downstream barrier after [C1376](../claims/Yin_C_A1376_v1.md#finite-dimensional-images-of-the-kernel), [C1379](../claims/Yin_C_A1379_v1.md#a-fixed-linear-subspace-for-each-orbit-of-parts), [C1383](../claims/Yin_C_A1383_v1.md#overlapping-sets), and [C1395](../claims/Yin_C_A1395_v1.md#statement) pushed local abelian-lamp elimination to six neighboring variables: even full wreath-product transfer $G\mapsto G\wr\mathbb Z^d$ requires integer ranks on the acting group $G$ and a $\mathbb Z^d$-quotient absent on universal `(FA)` and representation-trivial groups ($P_{\mathrm{fp}}$, $U$, and $V_*$). Reconsider only if an overgroup construction reduces `(FA)` / non-splitting torsion-free test groups to restricted wreath products over integer-rank acting bases. |
 
 ## Mechanism
 

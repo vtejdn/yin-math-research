@@ -16,8 +16,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test whether the natural ring of C1412 descends to noncyclic finite-index subgroups of a malnormal quasiconvex subgroup. Compare edge-coset columns in C1131 when the subgroup is neither cyclic nor malnormal. |
+| disposition | paused |
+| priority | Paused at the [C1359 v2](../claims/Yin_C_A1359_v2.md#consequences) `(FA)` / non-splitting universal-group downstream barrier (with child routes [S1](Yin_S_A0001.md#route), [S5](Yin_S_A0005.md#route), and [S12](Yin_S_A0012.md#route) remaining paused, [S14](Yin_S_A0014.md#route) refuted, and `A0005` retired) after [C1368](../claims/Yin_C_A1368_v1.md#statement), [C1369](../claims/Yin_C_A1369_v1.md#statement), [C1385](../claims/Yin_C_A1385_v1.md#graphs), and [C1406](../claims/Yin_C_A1406_v1.md#decision-reviewed-permutation-bound)–[C1413](../claims/Yin_C_A1413_v1.md#decision-reviewed-invariant-division-rings) settled hyperbolic/quasiconvex, virtually cyclic, and elementary amenable graph-of-groups permanence while `C1359 v2` proved that the universal finitely presented torsion-free `(FA)` group $P_{\mathrm{fp}}$ carrying `A0001`, `A0004`, and `A0003` admits no nontrivial Bass–Serre splittings or class-$\mathcal X$ quotients. Reconsider only if an intrinsic overgroup or functorial construction reduces `(FA)` / one-ended barrier-bearing torsion-free groups to nontrivial Bass–Serre splittings while preserving regular matrix ranks. |
 
 <a id="current-allocation"></a>
 <a id="comparing-supports-after-localization"></a>
