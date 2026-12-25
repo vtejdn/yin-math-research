@@ -1779,6 +1779,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1799](Yin_R_A1799_v1.md#finding) | Leading volume of a semialgebraic section by successive rearrangements | [v1](Yin_R_A1799_v1.md) |
 | [Yin_R_A1800](Yin_R_A1800_v1.md#finding) | Power and logarithmic degree of the singular tail at a Brown endpoint | [v1](Yin_R_A1800_v1.md) |
 | [Yin_R_A1801](Yin_R_A1801_v1.md#finding) | All logarithmic boundary exponents on one finitely presented torsion-free group | [v1](Yin_R_A1801_v1.md) |
+| [Yin_R_A1802](Yin_R_A1802_v1.md#finding) | Conditional cumulants, moment estimates and Gaussian block limits on the factor of polynomial orbits. | [v1](Yin_R_A1802_v1.md) |
+| [Yin_R_A1803](Yin_R_A1803_v1.md#finding) | Two-sided interval comparison on the polynomial factor and the periodic zero drift limit. | [v1](Yin_R_A1803_v1.md) |
+| [Yin_R_A1804](Yin_R_A1804_v1.md#finding) | Cumulant rates, two cost allocations and a uniform gain limit at polynomially small variance. | [v1](Yin_R_A1804_v1.md) |
+| [Yin_R_A1805](Yin_R_A1805_v1.md#finding) | Drift and variance on the stationary components, gain approximation and all logarithmic moments. | [v1](Yin_R_A1805_v1.md) |
+| [Yin_R_A1806](Yin_R_A1806_v1.md#finding) | Recovery of the weighted drift distribution from logarithmic singular tails at every regular variation exponent. | [v1](Yin_R_A1806_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
