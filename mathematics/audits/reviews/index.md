@@ -1754,6 +1754,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1774](Yin_R_A1774_v1.md#finding) | Rank distance and logarithmic comparison for marked abelian groups | [v1](Yin_R_A1774_v1.md) |
 | [Yin_R_A1775](Yin_R_A1775_v1.md#finding) | Rank and spectral comparison for graph products with a permutation action | [v1](Yin_R_A1775_v1.md) |
 | [Yin_R_A1776](Yin_R_A1776_v1.md#finding) | Upper determinant comparison by a single graph product for each pattern of short relations | [v1](Yin_R_A1776_v1.md) |
+| [Yin_R_A1777](Yin_R_A1777_v1.md#finding) | Regularized comparison of free Haar and circular pencils with tracial coefficients | [v1](Yin_R_A1777_v1.md) |
+| [Yin_R_A1778](Yin_R_A1778_v1.md#finding) | Sharp capacity bounds and equality examples for free Haar pencils | [v1](Yin_R_A1778_v1.md) |
+| [Yin_R_A1779](Yin_R_A1779_v1.md#finding) | Exact determinant formulas for two positive free variables over arbitrary tracial bases | [v1](Yin_R_A1779_v1.md) |
+| [Yin_R_A1780](Yin_R_A1780_v1.md#finding) | Variational formulas for free Haar pencils and the entropy cost on the joint support | [v1](Yin_R_A1780_v1.md) |
+| [Yin_R_A1781](Yin_R_A1781_v1.md#finding) | Sharp resolvent bounds from a positive direction of a free Haar pencil | [v1](Yin_R_A1781_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

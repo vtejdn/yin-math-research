@@ -221,6 +221,15 @@ This gives [two uniform powers in C1754](../claims/Yin_C_A1754_v1.md#decision-re
 The [exact difference in C1753](../claims/Yin_C_A1753_v1.md#decision-reviewed-sparse-difference) evaluates the logarithm by two sparse matrices sharing both kernel and range projection when either logarithm is finite.
 The remaining product question includes replacing this central factor by a second nonabelian free group.
 
+For a linear pencil of free Haar generators in a direct factor, [C1814](../claims/Yin_C_A1814_v1.md#decision-reviewed-haar-circular) compares the whole regularized logarithm with a circular one.
+[C1815](../claims/Yin_C_A1815_v1.md#decision-reviewed-sharp-capacity) gives a sharp lower bound for the squared determinant as a fraction of the capacity, also controlling the gain under rank-preserving orthonormal substitutions.
+The [two positive optimizations of C1816](../claims/Yin_C_A1816_v1.md#decision-reviewed-general-base) work over arbitrary tracial bases by clipping and comparison with order contractions.
+This gives [an exact formula in the coefficient algebra in C1817](../claims/Yin_C_A1817_v1.md#decision-reviewed-haar-variational).
+For positive coefficients, the pencil and their sum have the same kernel and their logarithms differ by at most half the total binary entropy of the normalized coefficients.
+For coefficients invariant under adjoints up to phases and permutation, [C1818](../claims/Yin_C_A1818_v1.md#decision-reviewed-sharp-resolvent) gives a linear bound on small singular mass if a positive direction dominates the identity, with a sharp resolvent estimate in terms of the rank sum.
+This removes any need for power estimates in the other direct factor under that direction condition.
+Test what survives at complex shifts and when no such direction exists.
+
 For integral pencils the size of the language of nonzero coefficient products gives a different test, independent of relations among the group labels.
 Subexponential growth forces the [rational cycles of C1712](../claims/Yin_C_A1712_v1.md#decision-reviewed-coefficient-cycles), including the case of integral normalized coefficients at covariance radius one.
 For any group [C1713](../claims/Yin_C_A1713_v1.md#decision-reviewed-cycle-determinant) gives a nonnegative logarithm at injectivity by separating the denominators of the cycles.
