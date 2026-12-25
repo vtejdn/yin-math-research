@@ -1796,6 +1796,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1816](Yin_R_A1816_v1.md#finding) | Two-way transfer of regular variation and integral examples at the inverse square threshold. | [v1](Yin_R_A1816_v1.md) |
 | [Yin_R_A1817](Yin_R_A1817_v1.md#finding) | Orbit sums for linear motion with arbitrary periodic coefficients. | [v1](Yin_R_A1817_v1.md) |
 | [Yin_R_A1818](Yin_R_A1818_v1.md#finding) | Uniform moments and short relation comparison for four terms per level. | [v1](Yin_R_A1818_v1.md) |
+| [Yin_R_A1819](Yin_R_A1819_v1.md#finding) | Separate Fourier maxima for a smooth test on five rotating vectors. | [v1](Yin_R_A1819_v1.md) |
+| [Yin_R_A1820](Yin_R_A1820_v1.md#finding) | The sharp uniform moment supremum for five terms of comparable size per level. | [v1](Yin_R_A1820_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

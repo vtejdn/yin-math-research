@@ -310,7 +310,10 @@ For three terms per level the supremum of the uniform moment orders is exactly t
 [C1854](../claims/Yin_C_A1854_v1.md#decision-reviewed-periodic-coefficients) bounds orbit sums for linear motion with arbitrary periodic coefficients by counting the possible periods in a subspace of bounded dimension.
 [C1855](../claims/Yin_C_A1855_v1.md#decision-reviewed-four-per-level) combines this with a four-phase estimate before specializing the labels.
 For four terms per level the supremum of uniform logarithmic moment orders is also two, and agreement through length \(R\) controls the determinant logarithm to \(O(R^{-1/2}(1+\log R)^{5/2})\).
-Can the four-phase bound also handle five terms when the images of their difference labels modulo the periodic subgroup are all proportional?
+For a smooth test at scale \(s\) on five rotating vectors with lengths in a fixed positive interval, [C1856](../claims/Yin_C_A1856_v1.md#decision-reviewed-five-phase-maxima) bounds the sum of squared Fourier maxima over separate phase choices by \(O((1+\log(1/s))^3)\) when at least three speeds occur.
+The angular Jacobian loss is offset by narrowing the Fourier box in directions perpendicular to two signed coefficient vectors.
+Consequently [C1857](../claims/Yin_C_A1857_v1.md#decision-reviewed-five-per-level) gives the supremum two with five terms when the ratio of coefficient moduli within each five-term weight is bounded.
+Can one keep the exponent with arbitrarily small coefficients on the fastest moving characters?
 [C1826](../claims/Yin_C_A1826_v1.md#decision-reviewed-orbit-degrees) improves the orbit bound to \(O_r(M^{r-1})\) for \(r\ge2\).
 Outside the subgroup \(P=\bigcup_{k,m\ge1}\ker(\alpha^m-I)^k\) the count is only logarithmic.
 [C1827](../claims/Yin_C_A1827_v1.md#decision-reviewed-exponent-patterns) gives the sharp uniform bound of order \((1+\log M)^{s-1}\) on normalized minimal exponent patterns of length \(s\ge3\) at algebraic units of infinite order.
