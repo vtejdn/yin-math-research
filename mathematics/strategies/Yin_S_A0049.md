@@ -232,7 +232,13 @@ At arbitrary shifts in the coefficient algebra [C1819](../claims/Yin_C_A1819_v1.
 When the covariance is selfadjoint on the trace Hilbert space or the coefficients are finite matrices, the outer Brown radius is the square root of the covariance spectral radius.
 For positive coefficients summing to the identity, [C1820](../claims/Yin_C_A1820_v1.md#decision-reviewed-extremal-brown) gives the sharp radial lower potential at fixed sum of support traces whenever equally scaled projections realize that sum.
 Equality of a single positive radial moment forces that form.
-Investigate nonselfadjoint covariance and the small singular values at a shift on a moving abelian base.
+For freely independent factors \(X_j\), [C1821](../claims/Yin_C_A1821_v1.md#decision-reviewed-log-quantiles) approximates the decreasing singular logarithms of the product by \(-\tfrac12\sum_j\log S_{X_j^*X_j}(-p)\) off their common zero part.
+The sharp mean absolute error bound is one for every number of factors.
+For a common translation with a free Haar letter, [C1822](../claims/Yin_C_A1822_v1.md#decision-reviewed-free-orbit) obtains the Brown law from conditional geometric means along the orbit.
+The covariance radius test can fail by an unbounded factor even with integral coefficients in a fixed torsion-free group.
+[C1823](../claims/Yin_C_A1823_v1.md#decision-reviewed-free-chain) gives an exact finite variational formula and compares the logarithmic singular tail at the identity with that of a scalar shift.
+[C1824](../claims/Yin_C_A1824_v1.md#decision-reviewed-free-quotient) allows two operator weights with an unbounded quotient and controls small singular mass by orbit fluctuations.
+Test how far the scalar comparison extends when the two weights use the translating free letter itself.
 
 For integral pencils the size of the language of nonzero coefficient products gives a different test, independent of relations among the group labels.
 Subexponential growth forces the [rational cycles of C1712](../claims/Yin_C_A1712_v1.md#decision-reviewed-coefficient-cycles), including the case of integral normalized coefficients at covariance radius one.
@@ -289,6 +295,8 @@ Can one obtain a logarithmic lower bound on the remaining markings, particularly
 [C1789](../claims/Yin_C_A1789_v1.md#decision-reviewed-stationary-blocks) identifies the logarithm for stationary scalar weights on two levels of an infinite cyclic quotient and transfers fluctuation bounds to the small singular values.
 For a torsion-free abelian kernel and at most \(s\ge2\) terms per level, [C1790](../claims/Yin_C_A1790_v1.md#decision-reviewed-uniform-levels) gives uniform logarithmic moments of every order below \(1/(1-1/(2(s-1)^2))\).
 For fixed labels and action, [C1791](../claims/Yin_C_A1791_v1.md#decision-reviewed-orbit-count) gives every order below two.
+With two arbitrary free group polynomial weights and a separate free letter on the translating edge, [C1825](../claims/Yin_C_A1825_v1.md#decision-reviewed-free-weights) gives the same supremum for fixed labels and action.
+For varying abelian labels and action a uniform moment strictly above one survives with fixed word bounds, by semialgebraic tests on the resolvent of the quotient.
 [C1792](../claims/Yin_C_A1792_v1.md#decision-reviewed-local-levels) bounds the logarithmic determinant error from relations of length at most \(R\) by \(C_s R^{-1/(2(s-1)^2)}\), with optimal order for \(s=2\).
 [C1798](../claims/Yin_C_A1798_v1.md#decision-reviewed-log-coupling) constructs common trigonometric approximations of sparse logarithms on subgroups with matching short relations.
 [C1802](../claims/Yin_C_A1802_v1.md#decision-reviewed-relative-translations) gives a sharp relative small-value estimate under a short translation.

@@ -1761,6 +1761,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1781](Yin_R_A1781_v1.md#finding) | Sharp resolvent bounds from a positive direction of a free Haar pencil | [v1](Yin_R_A1781_v1.md) |
 | [Yin_R_A1782](Yin_R_A1782_v1.md#finding) | Outer Brown radius for matrix coefficients and selfadjoint covariance | [v1](Yin_R_A1782_v1.md) |
 | [Yin_R_A1783](Yin_R_A1783_v1.md#finding) | Extremal Brown probability for free Haar pencils with positive coefficients | [v1](Yin_R_A1783_v1.md) |
+| [Yin_R_A1784](Yin_R_A1784_v1.md#finding) | Sharp logarithmic errors for finite products of free variables | [v1](Yin_R_A1784_v1.md) |
+| [Yin_R_A1785](Yin_R_A1785_v1.md#finding) | Brown law for free products along a stationary orbit | [v1](Yin_R_A1785_v1.md) |
+| [Yin_R_A1786](Yin_R_A1786_v1.md#finding) | Free operator chains and comparison with a scalar shift | [v1](Yin_R_A1786_v1.md) |
+| [Yin_R_A1787](Yin_R_A1787_v1.md#finding) | Two operator weights and an affiliated quotient on a free orbit | [v1](Yin_R_A1787_v1.md) |
+| [Yin_R_A1788](Yin_R_A1788_v1.md#finding) | Logarithmic moments with two free group algebra weights | [v1](Yin_R_A1788_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

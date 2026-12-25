@@ -795,3 +795,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [DLMF unaudited discovery overview](DLMF/readme.md#unaudited-discovery-overview) | The argument principle, the mean of a rational logarithmic derivative and the tree function series. |
 | [BGMP24 unaudited discovery overview](BGMP24/readme.md#unaudited-discovery-overview) | Monomial substitutions and quantitative convergence of logarithmic Mahler measures. |
 | [BV93 unaudited discovery overview](BV93/readme.md#unaudited-discovery-overview) | Free convolution of unbounded laws, common compressions and uniform distances between distribution functions. |
+| [HM13b unaudited discovery overview](HM13b/readme.md#unaudited-discovery-overview) | Free multiplicative law of large numbers and the resolvent identity for convolution powers. |
