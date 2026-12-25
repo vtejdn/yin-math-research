@@ -307,6 +307,10 @@ A trinomial with three fixed exponents and varying integral coefficients forces 
 [C1800](../claims/Yin_C_A1800_v1.md#decision-reviewed-uniform-orbits) bounds the number of distinct orbit points in a box of \(r\) arbitrary labels by \(O_r(M^{r-1}\log(2M))\) for radius \(M\).
 Together these estimates give [C1801](../claims/Yin_C_A1801_v1.md#decision-reviewed-three-per-level), with uniform moments of every order below \(1/(1-1/(2(s-2)))\) for \(s\ge3\) and determinant error of order at most \(R^{-1/(2(s-2))}\) up to logarithms.
 For three terms per level the supremum of the uniform moment orders is exactly two.
+[C1854](../claims/Yin_C_A1854_v1.md#decision-reviewed-periodic-coefficients) bounds orbit sums for linear motion with arbitrary periodic coefficients by counting the possible periods in a subspace of bounded dimension.
+[C1855](../claims/Yin_C_A1855_v1.md#decision-reviewed-four-per-level) combines this with a four-phase estimate before specializing the labels.
+For four terms per level the supremum of uniform logarithmic moment orders is also two, and agreement through length \(R\) controls the determinant logarithm to \(O(R^{-1/2}(1+\log R)^{5/2})\).
+Can the four-phase bound also handle five terms when the images of their difference labels modulo the periodic subgroup are all proportional?
 [C1826](../claims/Yin_C_A1826_v1.md#decision-reviewed-orbit-degrees) improves the orbit bound to \(O_r(M^{r-1})\) for \(r\ge2\).
 Outside the subgroup \(P=\bigcup_{k,m\ge1}\ker(\alpha^m-I)^k\) the count is only logarithmic.
 [C1827](../claims/Yin_C_A1827_v1.md#decision-reviewed-exponent-patterns) gives the sharp uniform bound of order \((1+\log M)^{s-1}\) on normalized minimal exponent patterns of length \(s\ge3\) at algebraic units of infinite order.
