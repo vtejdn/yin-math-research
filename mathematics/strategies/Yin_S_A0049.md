@@ -318,6 +318,13 @@ Among sums of two path polynomials with the same constant and linear terms, [C18
 One sequence of signed pairs suffices for superlinear loss at every other real choice.
 Can one still classify the possibilities when the polynomial includes mixed words in the two steps?
 
+For a directed walk with nonnegative weights, [C1883](../claims/Yin_C_A1883_v1.md#decision-reviewed-directed-edges) decreases chosen edges while lowering the initial diagonals at constant full logarithm below the regular spectral radius threshold.
+At radius at most one this gives a lower bound from cycles of infinite order return.
+On torsion-free groups [C1884](../claims/Yin_C_A1884_v1.md#decision-reviewed-critical-walks) obtains a nonnegative omitted logarithm for integral weights when no singular component reaches another, including every strongly connected graph.
+Two levels of singular components can realize every integral matrix.
+[C1885](../claims/Yin_C_A1885_v1.md#decision-reviewed-line-bound) compares the self-adjoint inverse trace with the integer line using just one nonzero entry at an infinite order group element and gives a square root bound at the edge for multiple types.
+Can the cycle argument work under a bound only on the traces of returning walks, and how much additional control is needed to recover the full logarithm?
+
 [C1789](../claims/Yin_C_A1789_v1.md#decision-reviewed-stationary-blocks) identifies the logarithm for stationary scalar weights on two levels of an infinite cyclic quotient and transfers fluctuation bounds to the small singular values.
 For a torsion-free abelian kernel and at most \(s\ge2\) terms per level, [C1790](../claims/Yin_C_A1790_v1.md#decision-reviewed-uniform-levels) gives uniform logarithmic moments of every order below \(1/(1-1/(2(s-1)^2))\).
 For fixed labels and action, [C1791](../claims/Yin_C_A1791_v1.md#decision-reviewed-orbit-count) gives every order below two.
