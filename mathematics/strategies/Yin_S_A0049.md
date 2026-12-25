@@ -323,10 +323,16 @@ At radius at most one this gives a lower bound from cycles of infinite order ret
 On torsion-free groups [C1884](../claims/Yin_C_A1884_v1.md#decision-reviewed-critical-walks) obtains a nonnegative omitted logarithm for integral weights when no singular component reaches another, including every strongly connected graph.
 Two levels of singular components can realize every integral matrix.
 [C1885](../claims/Yin_C_A1885_v1.md#decision-reviewed-line-bound) compares the self-adjoint inverse trace with the integer line using just one nonzero entry at an infinite order group element and gives a square root bound at the edge for multiple types.
+[C1889](../claims/Yin_C_A1889_v1.md#decision-reviewed-noncyclic-edge) gives a linear bound for noncyclic torsion-free returns, also for singular values via comparison of the real part.
+At a critical scalar matrix the degree \(k-1\) in the largest diagonal entry is sharp for \(k\) types.
 [C1886](../claims/Yin_C_A1886_v1.md#decision-reviewed-logarithmic-returns) counts exits along the lift to bound the logarithmic return series on every group under just the exponential bound on closed walks.
 The only divergence comes from finite strongly connected components with eigenvalue one.
 [C1887](../claims/Yin_C_A1887_v1.md#decision-reviewed-return-growth) identifies the full logarithm under sublinear positive logarithmic growth of powers of the actual matrix and extends the omitted bound under the radius condition to arbitrary groups.
 [C1888](../claims/Yin_C_A1888_v1.md#decision-reviewed-critical-examples) realizes the return threshold and sublinear logarithmic growth together with arbitrarily large operator spectral radius and one uniform power estimate on the disk.
+[C1890](../claims/Yin_C_A1890_v1.md#decision-reviewed-directed-returns) bounds the partial sums of directed returns off critical finite components by a constant times the square root of the length under the closed walk growth condition alone.
+For torsion-free groups the optimal power of the diagonal product is one half at fixed size and edge count.
+[C1891](../claims/Yin_C_A1891_v1.md#decision-initial) proposes a lower bound from changes of weights by a potential, with a construction of the potential at recurrence when all edges inside type components are returnable.
+The convexity and recurrence arguments await independent inspection.
 Can the power hypothesis be removed for the full logarithm if there is no critical finite component, or can the Brown measure outside the disk make the estimate fail?
 
 [C1789](../claims/Yin_C_A1789_v1.md#decision-reviewed-stationary-blocks) identifies the logarithm for stationary scalar weights on two levels of an infinite cyclic quotient and transfers fluctuation bounds to the small singular values.
