@@ -313,7 +313,14 @@ Outside the subgroup \(P=\bigcup_{k,m\ge1}\ker(\alpha^m-I)^k\) the count is only
 [C1828](../claims/Yin_C_A1828_v1.md#decision-reviewed-short-relations) then bounds the number of ordered minimal time patterns modulo \(P\) by a polynomial in \(1+\log M\), for each fixed relation length and generator count.
 For \(P=0\), [C1829](../claims/Yin_C_A1829_v1.md#decision-reviewed-cumulant-sums) gives uniform summability of cumulants of every order under power approximation by Fourier polynomials in these boxes.
 It gives diffusive moment bounds even for varying actions, and independent Gaussian block limits for a fixed action and observable.
-Can a bound on the Fourier coefficients within one orbit give this same supremum for all fixed term counts?
+[C1830](../claims/Yin_C_A1830_v1.md#decision-reviewed-interval-gain) distributes the interval penalty across lengths and gives the exact small drift limit from Gaussian block limits.
+Consequently [C1831](../claims/Yin_C_A1831_v1.md#decision-reviewed-inverse-square) gives the sharp uniform inverse square bound with no logarithmic loss for \(P=0\) in the two-level family of C1825, including scalar weights.
+For fixed weights and action the leading coefficient is half the integral of the asymptotic variance over quantiles of zero drift.
+[C1832](../claims/Yin_C_A1832_v1.md#decision-reviewed-endpoint-slopes) computes the endpoint slopes of the mean logarithmic quantile for nonscalar quotient modulus.
+[C1833](../claims/Yin_C_A1833_v1.md#decision-reviewed-inverse-cube) gives an inverse cube law for these weights, uniform over the relative scaling for the fixed pair.
+At interior logarithmic radius \(u\) the coefficient is \(\pi^2 V^2/(6h)\) with \(V\) the asymptotic variance and \(1/h\) the logarithmic radial Brown density.
+The integral example \(1-(1-x)U(v_1+v_2)\) has coefficient \(\pi^6/972\).
+For general actions can one attain the same uniform supremum of moment orders as for \(P=0\) by controlling Fourier coefficients along the remaining polynomial orbits?
 For finite cyclic quotients [C1793](../claims/Yin_C_A1793_v1.md#decision-reviewed-winding) controls cancellation of the two products when their ratio on a circle has nonzero winding exponent and the remaining factors have no zeros or poles in the open disk.
 For any torsion-free marking \((u,x)\) with pairwise commuting \(u\)-conjugates of \(x\), [C1794](../claims/Yin_C_A1794_v1.md#decision-reviewed-cyclic-moments) therefore gives all uniform normalized logarithmic moments below two on three distinct labels \(1,u,ux\).
 [C1795](../claims/Yin_C_A1795_v1.md#decision-reviewed-cyclic-locality) preserves the sharp \(R^{-1/2}\) rate with no hypothesis on the order of the cyclic quotient.
