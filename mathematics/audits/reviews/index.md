@@ -1801,6 +1801,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1821](Yin_R_A1821_v1.md#finding) | Separation of 120 words modulo the common power | [v1](Yin_R_A1821_v1.md) |
 | [Yin_R_A1822](Yin_R_A1822_v1.md#finding) | Nine simultaneous conditional Bessel inequalities | [v1](Yin_R_A1822_v1.md) |
 | [Yin_R_A1823](Yin_R_A1823_v1.md#finding) | Mass near zero for a common central power | [v1](Yin_R_A1823_v1.md) |
+| [Yin_R_A1824](Yin_R_A1824_v1.md#finding) | Angular test and power bound for real coefficients | [v1](Yin_R_A1824_v1.md) |
+| [Yin_R_A1825](Yin_R_A1825_v1.md#finding) | Coefficient regions for the two common-power markings | [v1](Yin_R_A1825_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

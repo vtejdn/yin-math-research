@@ -294,6 +294,11 @@ When \(a^3=b^2\) and \(T=1+a\pm b\), [C1858](../claims/Yin_C_A1858_v1.md#decisio
 In the latter case the [nine Bessel bounds of C1859](../claims/Yin_C_A1859_v1.md#decision-reviewed-nine-tests) share thirteen scalar parameters.
 [C1860](../claims/Yin_C_A1860_v1.md#decision-reviewed-common-power-mass) bounds the kernel by less than \(253/10000\) and the mass on \([0,10^{-10}]\) by less than \(1/39\).
 Can the exchange forced at the ends of words control the integral of the small positive tail when longer words may represent the same coset?
+For varying real coefficients, [C1861](../claims/Yin_C_A1861_v1.md#decision-reviewed-angular-criterion) bounds the mass at angles where the compression cannot assign strictly positive weights to all three roots.
+[C1862](../claims/Yin_C_A1862_v1.md#decision-reviewed-coefficient-regions) gives the exact coefficient regions of full angular exclusion inside the strict triangle for the two markings under its hypotheses.
+With a common cube and square the resulting lower bound is the logarithm of the coefficient norm minus 22.
+In the second marking the loss can also depend logarithmically on the ratio between the least coefficient modulus and the difference between the two coefficients on adjacent powers.
+What can replace the missing imaginary-part constraint when these coefficients coincide?
 
 [C1789](../claims/Yin_C_A1789_v1.md#decision-reviewed-stationary-blocks) identifies the logarithm for stationary scalar weights on two levels of an infinite cyclic quotient and transfers fluctuation bounds to the small singular values.
 For a torsion-free abelian kernel and at most \(s\ge2\) terms per level, [C1790](../claims/Yin_C_A1790_v1.md#decision-reviewed-uniform-levels) gives uniform logarithmic moments of every order below \(1/(1-1/(2(s-1)^2))\).
