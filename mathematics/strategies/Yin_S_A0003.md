@@ -288,6 +288,9 @@ For rank tests on freely extended equations, [C1613](../claims/Yin_C_A1613_v1.md
 [C1751](../claims/Yin_C_A1751_v1.md#decision-reviewed-free-products) permits rank changes on the trial subspaces and preserves a common denominator over a finite-dimensional base when its minimal traces have that denominator.
 [C1754](../claims/Yin_C_A1754_v1.md#decision-reviewed-iterated-powers) gives finite tests for scalar division formulas even with nested relative inverses in iterated free and central products.
 Only finitely many short relations in the specified torsion-free abelian markings are needed, but the word pattern of the remaining factors is fixed.
+[C1812](../claims/Yin_C_A1812_v1.md#decision-reviewed-graph-coupling) gives an explicit length for all graphs of torsion-free virtually abelian groups of bounded index and generator count, even with a torsion-free elementary amenable group permuting the copies.
+The length for rank equality is linear in the letter count with each enclosing relative inverse charging a factor of three.
+The estimate uses integrality on these groups and leaves open the case of arbitrary torsion-free presentations.
 For torsion-free groups and nonzero coefficients of modulus at least one after collection, [C1762](../claims/Yin_C_A1762_v1.md#decision-reviewed-norm-threshold) gives integer ranks at regular norm at most \(3/\sqrt2\) by reducing each translated block to cyclic labels.
 At any strictly larger fixed cap on the full norm, [C1764](../claims/Yin_C_A1764_v1.md#decision-reviewed-full-norm-tests) still tests all of A0004 on square matrices with only positive group labels.
 At square size \(N\) and nonnegative coefficients, the [first interval in C1771](../claims/Yin_C_A1771_v1.md#decision-reviewed-first-exponents) identifies rank integrality at norm excess at most \(2^{-\alpha N}\) with injectivity of signed scalar trinomials when \(1/6<\alpha\le1/3\).

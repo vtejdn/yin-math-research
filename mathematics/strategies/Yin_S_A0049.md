@@ -211,8 +211,11 @@ Together they give [C1807](../claims/Yin_C_A1807_v1.md#decision-reviewed-central
 Via the graph equations [C1809](../claims/Yin_C_A1809_v1.md#decision-reviewed-free-affine-tests) transfers this comparison to every logarithmic interval and to whole distribution functions even for nested relative inverses.
 The Brown measures agree on polar sets when the positive logarithms are integrable.
 This gives [sharp estimates in C1810](../claims/Yin_C_A1810_v1.md#decision-reviewed-graph-markings) for changing virtually abelian markings in free products and at vertices with the prescribed clique of neighbors.
-The argument needs a bound on the matrix size in the decomposition of the neighbor algebra.
-Test whether one can control just the shifts selected by subordination, or compare the phase averages before taking free products.
+The two-sided logarithmic comparison there needs a bound on the matrix size in the decomposition of the neighbor algebra.
+[C1811](../claims/Yin_C_A1811_v1.md#decision-reviewed-rank-coupling) realizes abelian markings at rank distance comparable to the reciprocal of the first distinguishing length.
+This gives [sharp distribution estimates in C1812](../claims/Yin_C_A1812_v1.md#decision-reviewed-graph-coupling) for arbitrary links, even under a permutation action, and [an upper estimate in C1813](../claims/Yin_C_A1813_v1.md#decision-reviewed-graph-upper) for the logarithmic determinant on the graph product by one marked cover per pattern of short relations.
+The cyclic matrices in C1811 rule out the reverse estimate with arbitrary operator coefficients, even at full rank.
+Test whether one can control the loss for fixed group-ring coefficients using information on the small positive singular values in the links.
 [C1752](../claims/Yin_C_A1752_v1.md#decision-reviewed-central-transfer) permits iterating the central step with free products.
 This gives [two uniform powers in C1754](../claims/Yin_C_A1754_v1.md#decision-reviewed-iterated-powers) even for relative inverses and [effective approximation of the whole range in C1756](../claims/Yin_C_A1756_v1.md#decision-reviewed-iterated-extrema) on coefficient sets specified by a fixed lower bound on the weight.
 The [exact difference in C1753](../claims/Yin_C_A1753_v1.md#decision-reviewed-sparse-difference) evaluates the logarithm by two sparse matrices sharing both kernel and range projection when either logarithm is finite.

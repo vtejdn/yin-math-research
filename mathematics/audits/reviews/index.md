@@ -1751,6 +1751,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1771](Yin_R_A1771_v1.md#finding) | Averaging logarithms and positive spectral masses under free addition | [v1](Yin_R_A1771_v1.md) |
 | [Yin_R_A1772](Yin_R_A1772_v1.md#finding) | Uniform logarithmic and spectral comparison from separate affine tests | [v1](Yin_R_A1772_v1.md) |
 | [Yin_R_A1773](Yin_R_A1773_v1.md#finding) | Spectral comparison under changes of virtually abelian markings | [v1](Yin_R_A1773_v1.md) |
+| [Yin_R_A1774](Yin_R_A1774_v1.md#finding) | Rank distance and logarithmic comparison for marked abelian groups | [v1](Yin_R_A1774_v1.md) |
+| [Yin_R_A1775](Yin_R_A1775_v1.md#finding) | Rank and spectral comparison for graph products with a permutation action | [v1](Yin_R_A1775_v1.md) |
+| [Yin_R_A1776](Yin_R_A1776_v1.md#finding) | Upper determinant comparison by a single graph product for each pattern of short relations | [v1](Yin_R_A1776_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
