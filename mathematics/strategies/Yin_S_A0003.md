@@ -309,6 +309,9 @@ For two signed permutation steps with Haar laws, the [inverse difference formula
 For \(I-P-Q+Q^2\) with \(P^2=Q^3=0\), [C1875](../claims/Yin_C_A1875_v1.md#decision-reviewed-quadratic-concentration) even gives the kernel projection over the rational group ring.
 Changing the last coefficient by an arbitrarily small nonzero scalar recovers the full rank and projection questions by [C1876](../claims/Yin_C_A1876_v1.md#decision-reviewed-polynomial-splitting), allowing complex weights for A0003.
 [C1877](../claims/Yin_C_A1877_v1.md#decision-reviewed-two-regularizations) tests the two questions by a logarithmic slope and the strong limit of regularized inverses, respectively.
+[C1879](../claims/Yin_C_A1879_v1.md#decision-reviewed-sharp-geometric) extends the geometric case to arbitrary path lengths, giving the kernel projection in the division closure and the nullity by cycles.
+[C1880](../claims/Yin_C_A1880_v1.md#decision-reviewed-path-coefficients) recovers both full tests at every other choice of higher coefficients.
+[C1882](../claims/Yin_C_A1882_v1.md#decision-reviewed-incidence-quotients) also obtains the projection and nullity for quotients of signed incidence matrices with the stated row bounds.
 [The possible rates in C1770](../claims/Yin_C_A1770_v1.md#decision-reviewed-discrete-rates) are determined by the least number of branches carrying a fractional rank in a signed graph.
 For signed inputs [C1775](../claims/Yin_C_A1775_v1.md#decision-reviewed-two-returns) gives a lower bound of order \(2^{-N/2}\) for the norm excess needed by a noncyclic closed walk group.
 At excess \(2^{-\alpha N}\) for \(\alpha>1/3\), [C1777](../claims/Yin_C_A1777_v1.md#decision-reviewed-two-ratios) locates every fractional rank in a scalar with four nonzero terms and coefficient ratio \(-1\) or \(2\).

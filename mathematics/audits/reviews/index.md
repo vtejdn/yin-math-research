@@ -1819,6 +1819,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1839](Yin_R_A1839_v1.md#finding) | Polynomial construction at a quadratic splitting | [v1](Yin_R_A1839_v1.md) |
 | [Yin_R_A1840](Yin_R_A1840_v1.md#finding) | Two positive regularizations at a gapped coefficient | [v1](Yin_R_A1840_v1.md) |
 | [Yin_R_A1841](Yin_R_A1841_v1.md#finding) | Superlinear determinant loss near a uniformly gapped singular matrix | [v1](Yin_R_A1841_v1.md) |
+| [Yin_R_A1842](Yin_R_A1842_v1.md#finding) | Sharp logarithmic lower bound for two geometric sums | [v1](Yin_R_A1842_v1.md) |
+| [Yin_R_A1843](Yin_R_A1843_v1.md#finding) | Coefficient classification on two nilpotent paths | [v1](Yin_R_A1843_v1.md) |
+| [Yin_R_A1844](Yin_R_A1844_v1.md#finding) | Signed incidence estimates with finite stabilizers | [v1](Yin_R_A1844_v1.md) |
+| [Yin_R_A1845](Yin_R_A1845_v1.md#finding) | Determinant corrections for quotients of signed incidence matrices | [v1](Yin_R_A1845_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
