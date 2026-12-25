@@ -1815,6 +1815,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1835](Yin_R_A1835_v1.md#finding) | Returning terms and the kernel correction | [v1](Yin_R_A1835_v1.md) |
 | [Yin_R_A1836](Yin_R_A1836_v1.md#finding) | Signed permutation inverse differences | [v1](Yin_R_A1836_v1.md) |
 | [Yin_R_A1837](Yin_R_A1837_v1.md#finding) | Integral coefficient test at a common power | [v1](Yin_R_A1837_v1.md) |
+| [Yin_R_A1838](Yin_R_A1838_v1.md#finding) | Determinant and quadratic concentration for two partial permutations | [v1](Yin_R_A1838_v1.md) |
+| [Yin_R_A1839](Yin_R_A1839_v1.md#finding) | Polynomial construction at a quadratic splitting | [v1](Yin_R_A1839_v1.md) |
+| [Yin_R_A1840](Yin_R_A1840_v1.md#finding) | Two positive regularizations at a gapped coefficient | [v1](Yin_R_A1840_v1.md) |
+| [Yin_R_A1841](Yin_R_A1841_v1.md#finding) | Superlinear determinant loss near a uniformly gapped singular matrix | [v1](Yin_R_A1841_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

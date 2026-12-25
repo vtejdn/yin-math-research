@@ -303,7 +303,15 @@ For a difference of two matrix polynomials [C1870](../claims/Yin_C_A1870_v1.md#d
 If only words in a subgroup can return, [C1872](../claims/Yin_C_A1872_v1.md#decision-reviewed-return-subgroup) keeps the terms there and bounds the correction on the kernel.
 For signed permutation matrices with Haar laws, [C1873](../claims/Yin_C_A1873_v1.md#decision-reviewed-inverse-binomials) gets an exact incidence Gram formula for the difference of two inverse binomials on torsion-free groups.
 Thus [C1874](../claims/Yin_C_A1874_v1.md#decision-reviewed-integral-coefficients) removes the word test entirely for integral coefficients with positive root values, giving a nonnegative omitted logarithm on torsion-free groups and a square root bound independent of the sizes and degrees.
-Can the cycle calculation also control two paths with endpoints when the matrices of the two steps are only partial permutations?
+Can one still control the difference of inverse binomials when both steps are partial permutations with endpoints?
+
+For signed partial permutations with \(P^2=Q^3=0\), [C1875](../claims/Yin_C_A1875_v1.md#decision-reviewed-quadratic-concentration) proves a nonnegative omitted logarithm and a uniform linear bound off zero for \(I-P-Q+Q^2\).
+A change by \(u\) in the last coefficient moves the kernel at most quadratically in the presence of a gap, with a distribution estimate even without a gap.
+[C1876](../claims/Yin_C_A1876_v1.md#decision-reviewed-polynomial-splitting) realizes \(u^2B(u)\) for every integral matrix polynomial as the exact Schur complement, with a uniform gap at zero for bounded term counts per row and column.
+[Two regularizations in C1877](../claims/Yin_C_A1877_v1.md#decision-reviewed-two-regularizations) recover the omitted logarithm and its infimum per coordinate over any family by a limit using only positive definite inputs.
+[C1878](../claims/Yin_C_A1878_v1.md#decision-reviewed-small-coefficient) gives superlinear loss on a fixed finitely presented torsion-free group after changing the scalar coefficient by \(\exp(-\Theta(M^\gamma))\) for some \(\gamma>0\) at size comparable to \(M\), even after clearing the denominator on the entire matrix.
+The sizes still grow.
+Which coefficients on longer paths allow a uniform linear estimate off the kernel?
 
 [C1789](../claims/Yin_C_A1789_v1.md#decision-reviewed-stationary-blocks) identifies the logarithm for stationary scalar weights on two levels of an infinite cyclic quotient and transfers fluctuation bounds to the small singular values.
 For a torsion-free abelian kernel and at most \(s\ge2\) terms per level, [C1790](../claims/Yin_C_A1790_v1.md#decision-reviewed-uniform-levels) gives uniform logarithmic moments of every order below \(1/(1-1/(2(s-1)^2))\).
