@@ -290,7 +290,10 @@ The [leading norm correction of C1772](../claims/Yin_C_A1772_v1.md#decision-revi
 The [short relation tests in C1773](../claims/Yin_C_A1773_v1.md#decision-reviewed-short-relations) force an infinite metabelian quotient when too many short cycles coexist.
 At girth ten this holds with four free cyclic classes at perimeter ten or four at perimeter twelve.
 For every torsion-free group [C9 v9](../claims/Yin_C_A0009_v9.md#decision-reviewed-one-fifth) bounds the mass of the closed singular interval \([0,1/100]\) by strictly less than one fifth for every signed trinomial.
-Can one obtain a logarithmic lower bound on the remaining markings, particularly \(b^2=a^3\) for \(1+a\pm b\), where the central estimate still allows a kernel of trace \(1/6\)?
+When \(a^3=b^2\) and \(T=1+a\pm b\), [C1858](../claims/Yin_C_A1858_v1.md#decision-reviewed-central-words) gives either a nonnegative ordinary logarithm or 120 distinct words modulo the common power.
+In the latter case the [nine Bessel bounds of C1859](../claims/Yin_C_A1859_v1.md#decision-reviewed-nine-tests) share thirteen scalar parameters.
+[C1860](../claims/Yin_C_A1860_v1.md#decision-reviewed-common-power-mass) bounds the kernel by less than \(253/10000\) and the mass on \([0,10^{-10}]\) by less than \(1/39\).
+Can the exchange forced at the ends of words control the integral of the small positive tail when longer words may represent the same coset?
 
 [C1789](../claims/Yin_C_A1789_v1.md#decision-reviewed-stationary-blocks) identifies the logarithm for stationary scalar weights on two levels of an infinite cyclic quotient and transfers fluctuation bounds to the small singular values.
 For a torsion-free abelian kernel and at most \(s\ge2\) terms per level, [C1790](../claims/Yin_C_A1790_v1.md#decision-reviewed-uniform-levels) gives uniform logarithmic moments of every order below \(1/(1-1/(2(s-1)^2))\).

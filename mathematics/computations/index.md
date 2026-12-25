@@ -22,6 +22,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_J_A0015](programs/Yin_J_A0015/readme.md) | Exact assignment cones and return words for three labels on covers of degrees four and five |  |
 | [Yin_J_A0016](programs/Yin_J_A0016/readme.md) | Exact assignment cones for three-dimensional motions with finite linear part |  |
 | [Yin_J_A0017](programs/Yin_J_A0017/readme.md) | Simultaneous relations through perimeter twelve and signed cycle counts | [C1773](../claims/Yin_C_A1773_v1.md#argument) |
+| [Yin_J_A0018](programs/Yin_J_A0018/readme.md) | Alternating relations of orders three and two through eight occurrences of the involution | [C1858](../claims/Yin_C_A1858_v1.md#argument) |
+| [Yin_J_A0019](programs/Yin_J_A0019/readme.md) | Integer enclosures for the angular integral of nine simultaneous Bessel bounds | [C1860](../claims/Yin_C_A1860_v1.md#argument) |
 | [Yin_J_F0001](programs/Yin_J_F0001/readme.md) | dr97-tree-commutator — finite free-group endpoint/suffix and auxiliary scalar-column comparisons |  |
 | [Yin_J_F0002](programs/Yin_J_F0002/readme.md) | miy22-commutators — finite exact Fock word-action and adjoint-sign comparisons |  |
 | [Yin_J_F0003](programs/Yin_J_F0003/readme.md) | ms23-dual-combinatorics — finite exact q-polynomial dual, crossing and one-variable checks |  |
