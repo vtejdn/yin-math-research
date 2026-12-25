@@ -359,6 +359,12 @@ On the conjugacy orbit of C413 the [cutoff test in C1852](../claims/Yin_C_A1852_
 The [two-way transfer in C1853](../claims/Yin_C_A1853_v1.md#decision-reviewed-inverse-square-transfer) gives the leading constant for regularly varying tails.
 It yields a finite second logarithmic moment at threshold two already on the metabelian group of C1847 and examples with arbitrary finite strings of iterated logarithms in a fixed finitely presented torsion-free group.
 Can the uniform estimate for every \(\rho<2\) be obtained when the conditional mean includes nonconstant polynomial motion?
+
+For a general bounded \(X\), [C1863](../claims/Yin_C_A1863_v1.md#decision-reviewed-averaged-powers) estimates the small singular mass of \(I-X\) by the large values of a weighted sum of squares and a positive trace series.
+[C1864](../claims/Yin_C_A1864_v1.md#decision-reviewed-critical-power-exponents) proves sharpness for polynomial growth, including cyclic integral realizations at selected exponents.
+Under sublinear growth of the positive logarithms of powers, [C1865](../claims/Yin_C_A1865_v1.md#decision-reviewed-integrated-tail) gives the boundary logarithm from power traces and a separate estimate for its tail integral.
+With vanishing positive power traces and square norm growth at most \(C\exp(C n^\beta)\), \(0<\beta<1\), [C1866](../claims/Yin_C_A1866_v1.md#decision-reviewed-stretched-exponential) obtains the sharp logarithmic tail order \(t^{-1/\beta}\).
+Can one use positive logarithms of powers in place of square norms to give uniform estimates under rotation of the argument?
 For finite cyclic quotients [C1793](../claims/Yin_C_A1793_v1.md#decision-reviewed-winding) controls cancellation of the two products when their ratio on a circle has nonzero winding exponent and the remaining factors have no zeros or poles in the open disk.
 For any torsion-free marking \((u,x)\) with pairwise commuting \(u\)-conjugates of \(x\), [C1794](../claims/Yin_C_A1794_v1.md#decision-reviewed-cyclic-moments) therefore gives all uniform normalized logarithmic moments below two on three distinct labels \(1,u,ux\).
 [C1795](../claims/Yin_C_A1795_v1.md#decision-reviewed-cyclic-locality) preserves the sharp \(R^{-1/2}\) rate with no hypothesis on the order of the cyclic quotient.

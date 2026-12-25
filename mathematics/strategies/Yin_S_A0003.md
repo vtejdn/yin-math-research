@@ -288,6 +288,8 @@ A uniform gap at bounded complexity of the first input also detects marked conti
 Individual inverse square coefficients are integral exactly under A0004.
 Given this integrality, complete deletion in A0003 is equivalent to uniform decay after a cutoff on the coefficient at one earlier depth.
 If deletion fails under this hypothesis, one triple attains the full cutoff in the successive limits for every cutoff in \((0,1)\).
+For a square pencil \(I-X\), [C1863](../claims/Yin_C_A1863_v1.md#decision-reviewed-averaged-powers) gives injectivity if the powers of \(X\) have polynomially bounded square norms and the trace series has growth strictly below a simple pole.
+This criterion applies without a bound on the operator norms of the powers.
 For rank tests on freely extended equations, [C1613](../claims/Yin_C_A1613_v1.md#decision-reviewed-free-thresholds) and [C1615](../claims/Yin_C_A1615_v1.md#decision-reviewed-free-subspaces) give finite-dimensional subspace maxima with an error of power order at positive thresholds.
 [C1751](../claims/Yin_C_A1751_v1.md#decision-reviewed-free-products) permits rank changes on the trial subspaces and preserves a common denominator over a finite-dimensional base when its minimal traces have that denominator.
 [C1754](../claims/Yin_C_A1754_v1.md#decision-reviewed-iterated-powers) gives finite tests for scalar division formulas even with nested relative inverses in iterated free and central products.
