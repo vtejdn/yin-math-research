@@ -83,7 +83,7 @@ The comparison uses local oscillations after centering.
 Under [separation from signed transposes](../claims/Yin_C_F0561_v1.md#statement), this now yields [all-size convergence in probability](../claims/Yin_C_F0633_v1.md#statement) in this regime.
 If at least one active letter is absent from the denominator, the [mixed derivative argument](../claims/Yin_C_F0637_v1.md#statement) now gives almost sure convergence in the same regime.
 With the same absent letter, [a compatible signed transpose](../claims/Yin_C_F0638_v1.md#statement) also gives the almost sure conclusion on the sizes satisfying both identities.
-For arbitrary flags test [the common determinant after a logarithmic rank reduction](../claims/Yin_C_F0632_v1.md#statement), which retains cancellations between equivalent factors.
+For arbitrary flags test [the common determinant after a fixed rank reduction](../claims/Yin_C_F0639_v1.md#statement), which retains cancellations between equivalent factors and strengthens the [logarithmic rank reduction](../claims/Yin_C_F0632_v1.md#statement).
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.
 Curtail restricted mixture and logarithmically modified input cases while working on the original laws.

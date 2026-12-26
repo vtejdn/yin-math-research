@@ -109,6 +109,8 @@ With a [signed channel equivalence compatible with the two kernels](../claims/Yi
 The [two-site minor estimate](../claims/Yin_C_F0638_v1.md#sites) retains every linear combination, and [the paired cancellation](../claims/Yin_C_F0638_v1.md#recovery) leaves one scalar observation.
 The [independent review](../audits/reviews/Yin_R_F0642_v1.md#finding) checks both signs, with the size indicator and no conditioning on success.
 Test the original system and its transpose together when the kernel identity fails, allowing the two physical solutions to differ even for matched sources.
+The [Gaussian tests for an inverse with no prescribed symmetry](../claims/Yin_C_F0640_v1.md#statement) give the operator norm bound for the positive sign and the skew determinant and second singular value bounds for the negative sign, conditional on their bilinear estimates.
+The [independent review](../audits/reviews/Yin_R_F0644_v1.md#finding) also explains why the final projections must be orthogonal.
 When every active letter occurs in the denominator the matching conditions must also account for the paired denominator equations.
 In both cases retain the original arrays and the Moore–Penrose convention at every size.
 
@@ -126,5 +128,7 @@ The [simultaneous channel actions](../claims/Yin_C_F0628_v1.md#actions) realize 
 The [multiplicity space argument](../claims/Yin_C_F0632_v1.md#statement) minimizes over similarities separately for each singular index and reduces the common rank to \(O(\log n)\).
 The [independent review](../audits/reviews/Yin_R_F0636_v1.md#finding) checks the deletion test uniformly over unbounded similarities.
 Its [successive tests](../claims/Yin_C_F0632_v1.md#bounded) use the updated inverse at each step, while [the bounded-order calculation on the initial inverse](../claims/Yin_C_F0632_v1.md#initial) only detects large absolute values.
-Determine whether another common projection can leave a fixed number of ranks here.
-The oscillation estimate for that determinant and the first direction on one strict block remain separate questions.
+A [further common projection](../claims/Yin_C_F0639_v1.md#statement) now reduces the rank to \(M(d_0-1)\) per type for fixed channel counts.
+It uses the same left estimate for all multiplicity matrices and bounds the remaining projection on the range of a low-rank approximation.
+The [independent review](../audits/reviews/Yin_R_F0643_v1.md#finding) also verifies the order of selection for the projection and the repeated probes.
+Control the oscillation of this joint determinant while retaining the signed sums of minors.
