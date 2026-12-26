@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test summability for the original arrays at the shorter cutoff in Yin_C_F0540_v1, concentrating on the first r directions and on simultaneous near-skew signs after Yin_C_F0536_v1. Keep restricted-law and modified-entry branches curtailed. The criterion in Yin_C_F0538_v1 covers selfadjoint polynomial necessity. F0013 v3 and F0014 v3 remain completed. |
+| priority | Test summability for the original arrays after the cutoff in Yin_C_F0542_v1. Concentrate on a smaller singular plane than the active rank and on simultaneous near-skew signs after Yin_C_F0536_v1. Check whether atomic experiments characterize the unrestricted polynomial converse without changing the array hypotheses. F0013 v3 and F0014 v3 remain completed. |
 
 <a id="structural-separation-of-planar-and-prescribed-level-problems"></a>
 <a id="settled-baselines-across-the-three-contracts"></a>
@@ -31,8 +31,10 @@ On triangular arrays, [Yin_C_F0418_v6](../claims/Yin_C_F0418_v6.md#statement) es
 
 The [polynomial site estimate](../claims/Yin_C_F0539_v1.md#statement), independently checked in [Yin_R_F0542_v1](../audits/reviews/Yin_R_F0542_v1.md#finding), detects arbitrary fixed-degree homogeneous polynomials of an entire fixed frame on almost all ordinary sites.
 The [full projection from index r+1](../claims/Yin_C_F0540_v1.md#ordinary), checked in [Yin_R_F0543_v1](../audits/reviews/Yin_R_F0543_v1.md#finding), reduces the [summability test](../claims/Yin_C_F0540_v1.md#statement) to the first r terms per strict block, with r the least active noise rank.
+The [second set of star changes](../claims/Yin_C_F0542_v1.md#statement), independently checked in [Yin_R_F0545_v1](../audits/reviews/Yin_R_F0545_v1.md#twostars), further reduces the cutoff to the larger of one and r minus one, with both additional inclusions.
+This uses the [two matrix response tests](../claims/Yin_C_F0541_v2.md#statement) in the version with [separate transpose force conditions](../audits/reviews/Yin_R_F0544_v2.md#finding).
 The following two questions control the present allocation for [F0012 v4](../tasks/Yin_T_F0012_v4.md#contract).
-First, between universal probability convergence ([Yin_C_F0418_v6](../claims/Yin_C_F0418_v6.md#statement)) and arbitrary-coupling almost-sure convergence ([Yin_C_F0540_v1](../claims/Yin_C_F0540_v1.md#criterion)), partial almost-sure closures on additive/nested inverses ([Yin_C_F0478_v1](../claims/Yin_C_F0478_v1.md#statement)), reversal-symmetric products ([Yin_C_F0513_v1](../claims/Yin_C_F0513_v1.md#statement)), sparse directional mixtures ([Yin_C_F0517_v1](../claims/Yin_C_F0517_v1.md#statement)), marked-letter/rank-one positive phase energy ([Yin_C_F0526_v1](../claims/Yin_C_F0526_v1.md#statement), [Yin_C_F0527_v1](../claims/Yin_C_F0527_v1.md#statement)), and $O(\log n)$-modified arrays ([Yin_C_F0530_v1](../claims/Yin_C_F0530_v1.md#changes)) do not decide whether **unmodified** qualitative `(L-off)+(D-trunc)` with arbitrarily slow decay forces summable single-$n$ disk oscillation probabilities for $\mathcal R_n$ (subject also to the measurability/independence boundary in [Yin_L_F0080_v15](../ledger/Yin_L_F0080_v15.md)).
+First, between universal probability convergence ([Yin_C_F0418_v6](../claims/Yin_C_F0418_v6.md#statement)) and arbitrary-coupling almost-sure convergence ([Yin_C_F0542_v1](../claims/Yin_C_F0542_v1.md#area)), partial almost-sure closures on additive/nested inverses ([Yin_C_F0478_v1](../claims/Yin_C_F0478_v1.md#statement)), reversal-symmetric products ([Yin_C_F0513_v1](../claims/Yin_C_F0513_v1.md#statement)), sparse directional mixtures ([Yin_C_F0517_v1](../claims/Yin_C_F0517_v1.md#statement)), marked-letter/rank-one positive phase energy ([Yin_C_F0526_v1](../claims/Yin_C_F0526_v1.md#statement), [Yin_C_F0527_v1](../claims/Yin_C_F0527_v1.md#statement)), and $O(\log n)$-modified arrays ([Yin_C_F0530_v1](../claims/Yin_C_F0530_v1.md#changes)) do not decide whether **unmodified** qualitative `(L-off)+(D-trunc)` with arbitrarily slow decay forces summable single-$n$ disk oscillation probabilities for $\mathcal R_n$ (subject also to the measurability/independence boundary in [Yin_L_F0080_v15](../ledger/Yin_L_F0080_v15.md)).
 Second, the necessity question now has both positive and negative answers for genuinely active scalar polynomials.
 [Yin_C_F0397_v2](../claims/Yin_C_F0397_v2.md#exact) gives converses for products of linear and positive quadratic factors.
 [Yin_C_F0535_v1](../claims/Yin_C_F0535_v1.md#statement), checked in [Yin_R_F0538_v1](../audits/reviews/Yin_R_F0538_v1.md#profile), gives scalar examples of every degree at least three, already a selfadjoint cubic with both colors changing the target and both violating the condition.
@@ -46,16 +48,19 @@ The remaining necessity question includes nonnormal outputs.
 ## Next Discriminating Step and Decision Conditions
 
 Enforce strict branch curtailment: pause adding further restricted entry-mixture hypotheses or artificial $O(\log n)$ perturbations along `C_F0514`–`C_F0530`, and confront unmodified `(L-off)+(D-trunc)` in [Yin_C_F0510_v1](../claims/Yin_C_F0510_v1.md#statement) bidirectionally:
-1. *Slow-decay falsification probe (priority test):* evaluate a nonnormal quadratic or two-channel polynomial on unmodified `(L-off)+(D-trunc)` arrays whose effective symmetry-breaking or active support size $m_n\rightarrow\infty$ satisfies $\sum_n e^{-cm_n}=\infty$, testing whether single-size planar failure probabilities decay non-summably under independent/adversarial cross-size couplings.
+1. *Slow-decay falsification probe:* the [conditional product test](../ledger/Yin_L_F0080_v18.md#product) excludes a fixed positive conditional failure probability from the mere absence of a sparse prescribed support.
+   Test whether an event constraining many entries jointly can instead produce nonsummable positive-area failures, or whether the conditional probabilities admit a sufficiently strong bound when the trigger itself is rare.
 2. *Rate-free proof test:* [Yin_C_F0536_v1](../claims/Yin_C_F0536_v1.md#statement), checked in [Yin_R_F0539_v1](../audits/reviews/Yin_R_F0539_v1.md#finding), resolves the [one-channel proposal](../ledger/Yin_L_F0080_v17.md#target).
    In a block with a rank-one noise coefficient, persistent alignment requires negative transpose signs for the entire pencil with the same site phases on every active input.
    For a marked polynomial the necessary algebraic identities include all the words tested in [the contraction argument](../claims/Yin_C_F0536_v1.md#letter).
    Compare the residual in the compatible case to the signed minors of [Yin_C_F0422_v2](../claims/Yin_C_F0422_v2.md#statement), allowing arbitrarily small input defects and odd ordinary dimensions.
-   For higher rank test the first remaining index r by deleting all r marked coordinates at a central site and using the matrix of right and left responses to simultaneous star changes.
+   For higher rank the next case has fewer small directions than the active rank.
+   Deleting that many channels leaves the central star in the remaining matrix, so the common linear response used at equal rank no longer follows.
    The local minor estimates now apply to any fixed number of forced columns whose forcing sites are outside the reserved interval and whose normalized residuals vanish elsewhere.
-   Determine whether the matrix identity from two successful stars forces an observable linear relation or a genuine simultaneous symmetry, keeping the precision relative to the measured loss.
-3. *Planar necessity by polynomial:* test which nonnormal outputs permit exact transport of the [signed half-line counts](../claims/Yin_C_F0538_v1.md#limit) through Hermitian representations.
-   A product with a reversed product given by a polynomial of a selfadjoint matrix permits a spectral pushforward and a deterministic mass at zero.
+   Test whether the constraints from many central configurations still force a common observation by keeping the remaining inverse entries as variables, and measure the cost relative to the singular gap.
+3. *Planar necessity by polynomial:* test an exact reduction to bounded support per upper entry and coefficient tests of the Brown target for all fixed, possibly nonnormal, polynomials.
+   Check the diagonal cost and the positive log moment separately in the ordinary potential version.
+   For nonnormal products with a Hermitian representation the [signed half-line counts](../claims/Yin_C_F0538_v1.md#limit) also suggest a test using only tree weights.
    A general nonnormal output has no direct Hermitian inertia count for its eigenvalues.
 
 Give the summability problem first priority.
