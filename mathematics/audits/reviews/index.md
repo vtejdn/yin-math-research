@@ -1835,6 +1835,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1856](Yin_R_A1856_v1.md#finding) | Independent review of the one-vertex reduction and finite determination of a scalar kernel projection | [v1](Yin_R_A1856_v1.md) |
 | [Yin_R_A1857](Yin_R_A1857_v1.md#finding) | Independent review of uniform spectral bounds for diagonal products at complementary traces | [v1](Yin_R_A1857_v1.md) |
 | [Yin_R_A1858](Yin_R_A1858_v1.md#finding) | Independent review of integral Gram frames, translates and weighted circle measures | [v1](Yin_R_A1858_v1.md) |
+| [Yin_R_A1859](Yin_R_A1859_v1.md#finding) | Independent review of inverse moments for a full kernel and outside exceptional scales | [v1](Yin_R_A1859_v1.md) |
+| [Yin_R_A1860](Yin_R_A1860_v1.md#finding) | Independent review of compression, simplicity and ranks for iterated wreath products | [v1](Yin_R_A1860_v1.md) |
+| [Yin_R_A1861](Yin_R_A1861_v1.md#finding) | Independent review of recovery from full complementary projections | [v1](Yin_R_A1861_v1.md) |
+| [Yin_R_A1862](Yin_R_A1862_v1.md#finding) | Independent review of paths with two terms at each step of a fixed convolution matrix | [v1](Yin_R_A1862_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

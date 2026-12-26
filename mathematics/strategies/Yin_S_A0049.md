@@ -7,7 +7,7 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Decide individual determinant class and bounds at fixed size and coefficient sum on torsion-free groups. C1894 rules out controlling all translated frames or using only Gram integrality, integral ranks and trace congruences. Seek a restriction on the small spectral projections from the actual group action. Keep the unweighted terminal loss as a second test. |
+| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Decide individual determinant class and bounds at fixed size and coefficient sum on torsion-free groups. C1894 rules out controlling all translated frames or using only Gram integrality, integral ranks and trace congruences. C1895 bounds the cost of the exceptional scales and C1898 removes the parts admitting long paths with two active terms. Test cancellations on the remaining quotient and the unweighted terminal loss. |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | After C1222 refuted `-C'k` on general boundedly invertible row/column-sum-$\le 3$ pencils over $V_*$ (C773), test fixed-size singular-tail lower bounds (C608(4)) and restricted fixed-path-list (C736) or single-matrix number-field specialization pencil bounds feeding complex rank continuity (C726, with Yin_S_A0003). |
 | [Yin_T_A0004_v2](../tasks/Yin_T_A0004_v2.md#contract) | Test fixed-size singular-tail costs, single-matrix Gaussian-covariance duality (C461 and C1203), single-moving-power geometric-nullity witnesses (C1603), and fixed-determinant inverse-square tail coefficients (C1852) on Chiodo's universal group $U$ and the representation-trivial torsion-free group $V_*$ (C561 and C1222). |
 
@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | For torsion-free A0006 test the low singular spaces of a fixed integral template against the group translations of their Fourier coefficients. Return to the Gram frame approach only with a selection principle exploiting convolution. The unweighted terminal loss in C1414 remains an alternative. For A0001 compare the diagonal product on an actual kernel with its relative inverse on S72. The separate A0004 objective and its allocation are unchanged. |
+| priority | For torsion-free A0006 test the unweighted terminal loss in C1414 on the remaining templates of C1898. Use the summed estimate (7) to distinguish constraints on the third and later terms from changes to the lengths of paths. Return to Gram frames only with a selection principle exploiting convolution. For A0001 compare the diagonal product on an actual kernel with its relative inverse on S72. The separate A0004 objective and its allocation are unchanged. |
 
 ## Feedback and lineage
 
@@ -78,7 +78,14 @@ Concentrate work strictly on tests that operate on arbitrary torsion-free groups
    On a group containing a nonabelian free subgroup, changing a frame without changing its value can make that upper bound arbitrarily large.
    The [weighted circle model](../claims/Yin_C_A1894_v1.md#a-model-with-ordinary-integer-gram-matrices) also allows divergence with integral ranks, simultaneous integer Gram realizations and trace congruences for all square matrices.
    It lacks the action by right translations on the integer coordinates.
-   To exploit this difference, test whether the small spectral projections can concentrate their Fourier mass on a subgroup with known bounds, using [C1893](../claims/Yin_C_A1893_v1.md#decision-reviewed-diagonal-products) to measure their variation.
+   In [C1895 (2)](../claims/Yin_C_A1895_v1.md#decision-reviewed-inverse-moments) the scales at which the large negative pairings generate a virtually nilpotent subgroup have uniformly bounded total logarithmic cost.
+   On the other scales all inverse moments of the diagonal product satisfy the displayed bounds.
+   This positive-spectrum argument uses no integrality of nullities, since the low positive projection is orthogonal to the restricted kernel.
+   In particular the ball estimate there needs no exclusion of torsion when the generated subgroup has superpolynomial growth.
+   The same positive-spectrum argument thus allows the divergent example of [C1114](../claims/Yin_C_A1114_v1.md#decision-reviewed-scalar-tail) and needs an additional constraint to decide the torsion-free case.
+   On 26 December 2026 [C1898](../claims/Yin_C_A1898_v1.md#decision-reviewed-two-term-paths) separated all long paths with two active terms in a fixed injective template into integral triangular blocks with nonnegative logarithm.
+   For an input of norm one and small output, the remaining quotient must have a definite total squared norm beyond its two largest terms at input or output sites.
+   This permits cancellation involving three or more terms and gives no bound by itself in the scalar case with three terms.
    Reopen the direct lattice estimate only with a way to select frames of controlled cost independently of \(c\).
 2. **Terminal prediction-distance arithmetic versus fixed-size excess-rank collapse (`C1414`, `C1477`–`C1478`, `C1649`–`C1650`).**
    For fixed-size injective integral matrices on $U$ test integrability of the unweighted terminal loss $W_0$ in [C1414](../claims/Yin_C_A1414_v1.md#distances), or seek an example carrying the excess-rank loss of [C1477](../claims/Yin_C_A1477_v1.md#decision-reviewed-sharp-sections)–[C1478](../claims/Yin_C_A1478_v1.md#decision-reviewed-prescribed-section-limits) on the predicted rank at fixed width.

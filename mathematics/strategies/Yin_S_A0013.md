@@ -8,7 +8,7 @@ author: Yin
 | Task | Scope |
 | --- | --- |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Prove triviality of scalar rational kernel projections and exclude rank-one right-commutator sums on a fixed finite marking, establishing that the affiliated division closure is a division ring. |
-| [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Decide complete deletion for finitely generated torsion-free groups. C1892 identifies a single remaining scalar support even at a vertex with invertible near-scalar compression. Defer graph simplifications until an independent constraint on this support is available. Test failure by a nonrational kernel on an enlargement, taking account of C176 and C447. |
+| [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Decide complete deletion for finitely generated torsion-free groups. C1892 identifies a single remaining scalar support even at a vertex with invertible near-scalar compression. Defer graph simplifications until an independent constraint on this support is available. C1896 and C1897 rule out the two-run projections as witnesses when both symbols are full. Test whether a nonfull symbol is possible for a rational projection on the original group. |
 | [Yin_T_A0004_v2](../tasks/Yin_T_A0004_v2.md#contract) | Test division-closure regularity and the separation between $\mathsf A_{\mathrm{fp}}$ and $\mathsf R$ (C447 and C1852) on finitely presented torsion-free groups without class-$\mathcal X$ quotients ($U$ and $V_*$). |
 | [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Detect a single integral matrix with divergent negative logarithmic integral from failure of abelian-subgroup descent or nonconstant cyclic projection traces (C694). |
 
@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | For A0003 test whether the rationality of the kernel projection can fail without a discontinuity of marked ranks. A successful construction would have to survive the larger division closure of the ambient group. S4, S44 and S102 remain paused. The separate uses of this route are unchanged. |
+| priority | For A0003 test fullness of rational projections in the original group, focusing on the lack of a finite family of translates spanning the entire space. Keep the distinction between the larger division closure and the binary one. S4, S44 and S102 remain paused. The separate uses of this route are unchanged. |
 
 <a id="current-allocation"></a>
 <a id="rational-coefficients-and-subgroup-cosets"></a>
@@ -53,8 +53,11 @@ On any finite marking $S$ of $G$, `A0001` ($D_G$ a division ring) is equivalent 
 1. **Rationality in a larger group.**
    On 26 December 2026 the [local equations in C1892](../claims/Yin_C_A1892_v1.md#what-the-local-equations-force) left the freedom to add \(zp_{\ker x}\) in one coordinate.
    Resume this local argument only with a constraint on all such changes from the actual group-ring relations.
-   For a different test, suppose a torsion-free group has a rational half-trace projection.
-   Determine whether one can obstruct rationality in the entire lamp group using the [two runs of C173](../claims/Yin_C_A0173_v1.md#statement), without specializing arbitrary denominators at a periodic word ([C176](../claims/Yin_C_A0176_v1.md#statement)) or assuming an existing rank jump ([C447](../claims/Yin_C_A0447_v1.md#statement)).
+   The [block construction of C1897](../claims/Yin_C_A1897_v1.md#decision-reviewed-full-symbols) shows that the [two runs of C173](../claims/Yin_C_A0173_v1.md#statement) give rational projections in the ambient closure whenever both symbols are full, including for all nontrivial observations after the [extensions of C1896](../claims/Yin_C_A1896_v1.md#decision-reviewed-compressions).
+   This resolves that test on these groups without assuming regularity in a lamp, and rules out using nonmembership in the smaller binary closure on its own.
+   Test whether every nontrivial rational projection on the original group has a finite collection of translates with full join, taking account of the [measurable example in L93](../ledger/Yin_L_A0093_v1.md#canonical-torsion-free-trace-alone-does-not-give-finite-conjugate-coverage).
+   Failure of this condition alone would not prove nonfullness or a failure of deletion.
+   Resume the specific two-run construction only with an obstruction in the full ambient ring, respecting [C176](../claims/Yin_C_A0176_v1.md#statement) and [C447](../claims/Yin_C_A0447_v1.md#statement).
 2. **Test post-cutoff $t^{-2}$-tail decay (`C1852`) and rank-one boundary range separation (`C1057`; joint with [Yin_S_A0099](Yin_S_A0099.md#route) and [Yin_S_A0003](Yin_S_A0003.md#route)).**
    Combine `C1057`'s ordinary-rank-preserving bounded $*$-regular boundary approximation ($uv=0$ over $\overline{F(G)}$) with `C1852`'s post-cutoff uniform decay criterion and `C694` short-interval cyclic-trace divergence bounds on torsion-free $\mathcal S_{\mathrm{fa}}(G)$ groups outside class $\mathcal X$.
    Curtail sequential normal-state tests (`C1196`), finite-moment tests (`C389`, `C797`), $\mathcal S_1$-continuous spatial/cone/Hadamard relaxations and gapless `C1700`-compression substitutions ([L168](../ledger/Yin_L_A0168_v1.md#schwartz-rank-one-boundary)), and class-$\mathcal X$ graph-of-groups subcases (`C1368`–`C1369`, `C1385`).
