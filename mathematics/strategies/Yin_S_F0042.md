@@ -149,3 +149,13 @@ A [further common projection](../claims/Yin_C_F0639_v1.md#statement) now reduces
 It uses the same left estimate for all multiplicity matrices and bounds the remaining projection on the range of a low-rank approximation.
 The [independent review](../audits/reviews/Yin_R_F0643_v1.md#finding) also verifies the order of selection for the projection and the repeated probes.
 Control the oscillation of this joint determinant while retaining the signed sums of minors.
+
+The [prescribed column estimate](../claims/Yin_C_F0647_v1.md#statement) proves almost sure convergence for distinct nonconstant types under pairwise separation and the indicated action on the marked letters outside the denominator.
+It estimates each column relative to its own unprojected size and measures all components of the response in their respective column norms.
+The [independent review](../audits/reviews/Yin_R_F0651_v1.md#finding) also covers the [extension to prescribed frames](../claims/Yin_C_F0647_v1.md#frames) and the [example with growing nullity](../claims/Yin_C_F0647_v1.md#example).
+With repetitions the best input directions can move with the sample and level.
+Seek a test invariant under the changes of basis on the copies.
+
+For a single type occurring twice the [trace criterion](../claims/Yin_C_F0646_v1.md#statement) bounds the fixed common determinant once the first trace and four derivatives of the bordered trace are controlled.
+The [independent review](../audits/reviews/Yin_R_F0650_v1.md#finding) verifies the width selection, the formula for recovering the unmodified derivative and the two-dimensional trace identities.
+To apply the criterion, use the same physical perturbation in every copy of a system with additional Gaussian columns and test its projected inverse on the enlarged space.
