@@ -816,3 +816,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [KPS01 unaudited discovery overview](KPS01/readme.md#unaudited-discovery-overview) | Arithmetic Nullstellensatz, degree and height of an integer certificate, and sparse systems. |
 | [EGH+11 unaudited discovery overview](EGH+11/readme.md#unaudited-discovery-overview) | Representation theory, finite groups, quivers and reflection functors. |
 | [EGH+11/Yin_U001](EGH+11/Yin_U001.md#egh11-u001) | McKay graph exercises, the singular case of the diagram test, density and the sum of squares. |
+| [WW17 unaudited discovery overview](WW17/readme.md#unaudited-discovery-overview) | Extremal volume and lower bounds on the number of Auerbach bases. |
+| [WW17/Yin_U001](WW17/Yin_U001.md#ww17-u001) | Definition for real and complex spaces and the construction recalled in the introduction. |

@@ -2526,6 +2526,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0630](Yin_R_F0630_v1.md#finding) | Independent review of the single-orientation prescription with arbitrarily large auxiliary components, including its directional interpolation bound and prescribed extra rows. | [v1](Yin_R_F0630_v1.md) |
 | [Yin_R_F0631](Yin_R_F0631_v1.md#finding) | Independent review of successive inverse tests and the example with two equivalent factors for each fixed flag. | [v1](Yin_R_F0631_v1.md) |
 | [Yin_R_F0632](Yin_R_F0632_v1.md#finding) | Independent review of common perturbations on equivalent factors, successive Gaussian additions and simultaneous channel actions. | [v1](Yin_R_F0632_v1.md) |
+| [Yin_R_F0633](Yin_R_F0633_v1.md#finding) | Independent review of the sparse two-direction comparison in probability and almost surely, including its singular products. | [v1](Yin_R_F0633_v1.md) |
+| [Yin_R_F0634](Yin_R_F0634_v1.md#finding) | Independent review of weighted reverse exchanges, positive-probability grids and a counting obstruction for rare events. | [v1](Yin_R_F0634_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

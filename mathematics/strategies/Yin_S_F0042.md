@@ -78,6 +78,20 @@ Actual ordered comparisons use changes chosen after observing the array.
 Resolve this quantifier and the simultaneous prescription on both orientations, including the case of an almost exact transpose relation.
 A [same-column cancellation](../ledger/Yin_L_F0080_v24.md#alternating) limits the use of just one bilinear test even at growing nullity.
 
+## Testing the leading inverse term
+
+There is now a [two-direction sufficient condition](../claims/Yin_C_F0629_v1.md#statement), independently checked in [R633](../audits/reviews/Yin_R_F0633_v1.md#finding).
+On one active color each direction needs a mixture weight of only a sufficiently large constant divided by \(n\) on a positive fraction of the positions.
+A largest inverse entry forces many large first derivatives, and conditioning along the two directions tests a linear number of them.
+The threshold in (1) there gives almost sure convergence when the concentration errors are summable, and convergence in probability when they tend to zero.
+[The singular product example](../claims/Yin_C_F0629_v1.md#example) permits a prescribed growing nullity and discrete testing components.
+
+For entries with arbitrary atoms, [the return estimate](../claims/Yin_C_F0630_v1.md#returns), checked in [R634](../audits/reviews/Yin_R_F0634_v1.md#finding), permits using the extra rows on actual changes under a positive average return hypothesis.
+In particular an event of probability bounded below can retain that property after [choosing the primary cube](../claims/Yin_C_F0630_v1.md#grids).
+Use a fixed number of independent probes to avoid choosing among \(n\) columns before this step.
+[An additive counting obstruction](../claims/Yin_C_F0630_v1.md#obstruction) shows that the return argument for rare events needs further information from the inverse equations.
+It does not give a failure of spectral convergence.
+
 ## Repeated factors in a reducible numerator
 
 The [successive Gaussian comparison](../claims/Yin_C_F0627_v1.md#statement) permits an arbitrary strict flag and singular constant blocks.
