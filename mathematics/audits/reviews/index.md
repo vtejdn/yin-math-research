@@ -2385,6 +2385,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0552](Yin_R_F0552_v1.md#finding) | Independent review of scalar observations with independent matrix coefficients and prescribed translations. | [v1](Yin_R_F0552_v1.md) |
 | [Yin_R_F0553](Yin_R_F0553_v1.md#finding) | Independent review of first-coordinate comparison with one skew noise and a level-independent auxiliary pencil. | [v1](Yin_R_F0553_v1.md) |
 | [Yin_R_F0554](Yin_R_F0554_v1.md#finding) | Independent review of the top coefficient criterion and arbitrary polynomial factors surrounding one skew input. | [v1](Yin_R_F0554_v1.md) |
+| [Yin_R_F0555](Yin_R_F0555_v1.md#finding) | Independent review of the simultaneous frozen rank test with linearly many parameters. | [v1](Yin_R_F0555_v1.md) |
+| [Yin_R_F0556](Yin_R_F0556_v1.md#finding) | Independent review of numerical uniqueness of a right diagonal on a wide translated rectangle. | [v1](Yin_R_F0556_v1.md) |
+| [Yin_R_F0557](Yin_R_F0557_v1.md#finding) | Independent review of phase fitting on separate rectangles with a diagonal selected from the full sample. | [v1](Yin_R_F0557_v1.md) |
+| [Yin_R_F0558](Yin_R_F0558_v1.md#finding) | Independent review of the two-output scalar enlargement and candidate graph for general complex entries. | [v1](Yin_R_F0558_v1.md) |
+| [Yin_R_F0559](Yin_R_F0559_v2.md#finding) | Numerical transpose bound from simultaneous column agreement. The [first finding](Yin_R_F0559_v1.md#finding) gives a counterexample under pointwise measurability alone. The recheck uses joint measurability. | [v1](Yin_R_F0559_v1.md), [v2](Yin_R_F0559_v2.md) |
+| [Yin_R_F0560](Yin_R_F0560_v1.md#finding) | Independent review of Brown convergence for one factorized occurrence under arbitrary upper laws. | [v1](Yin_R_F0560_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

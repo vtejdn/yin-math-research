@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Resolve the remaining arbitrary-law case of the rank-one top coefficient test in Yin_C_F0551_v1, especially nonconstant phases with vanishing discrepancy. Continue the single small direction test at active rank two. F0013 v3 and F0014 v3 remain completed.
+| priority | Extend Yin_C_F0557_v1 beyond a projectively constant auxiliary determinant by lifting a scalar numerical rank bound through the other channels. For higher rank, continue the single small direction test at active rank two. F0013 v3 and F0014 v3 remain completed.
 
 <a id="structural-separation-of-planar-and-prescribed-level-problems"></a>
 <a id="settled-baselines-across-the-three-contracts"></a>
@@ -69,9 +69,14 @@ Enforce strict branch curtailment: pause adding further restricted entry-mixture
    Its [lifting step](../claims/Yin_C_F0550_v1.md#lifting) compares the two projected norms without a bound on the auxiliary inverse.
    The [top coefficient criterion](../claims/Yin_C_F0551_v1.md#criterion), independently checked in [Yin_R_F0554_v1](../audits/reviews/Yin_R_F0554_v1.md#finding), extends this to auxiliary blocks with projectively constant generic determinants.
    In particular the [single occurrence result](../claims/Yin_C_F0551_v1.md#statement) now allows arbitrary surrounding polynomials under the stated independent skew component condition.
-   For an arbitrary upper law, test many simultaneous forced columns against the frozen row constraints with a separate unknown scalar on every site.
-   Determine whether the phases can be identified on independent rectangles at the same exponential precision.
-   The comparison must tolerate exceptional axes and cannot assume independence of a fitted phase from the observed sample.
+   The [many-parameter estimate](../claims/Yin_C_F0552_v1.md#statement), checked in [Yin_R_F0555_v1](../audits/reviews/Yin_R_F0555_v1.md#finding), charges a fraction of the rank per simultaneous column for a diagonal fitted to the entire sample.
+   [Uniqueness on a wide rectangle](../claims/Yin_C_F0553_v1.md#statement), checked in [Yin_R_F0556_v1](../audits/reviews/Yin_R_F0556_v1.md#finding), permits [phase fitting on disjoint data](../claims/Yin_C_F0554_v1.md#statement), checked in [Yin_R_F0557_v1](../audits/reviews/Yin_R_F0557_v1.md#finding).
+   The [complex-entry preparation](../claims/Yin_C_F0555_v1.md#statement), checked in [Yin_R_F0558_v1](../audits/reviews/Yin_R_F0558_v1.md#finding), and the [simultaneous column test](../claims/Yin_C_F0556_v2.md#statement), checked in [Yin_R_F0559_v2](../audits/reviews/Yin_R_F0559_v2.md#finding), now give complementary bounds at the sample scale.
+   Use the jointly measurable version for the area assertion.
+   The [single factorized occurrence theorem](../claims/Yin_C_F0557_v1.md#statement), independently checked in [Yin_R_F0560_v1](../audits/reviews/Yin_R_F0560_v1.md#finding), proves almost-sure weak convergence for every fixed scalar polynomial of the form \(A(y)+B(y)xC(y)\) with nonzero \(B,C\), for arbitrary input directions.
+   Its [strict comparison](../claims/Yin_C_F0557_v1.md#strict) still requires the auxiliary determinant property.
+   The [first experiment](../claims/Yin_C_F0557_v1.md#columns) now supplies agreement of the first scalar equations at a relative numerical threshold.
+   For a level-dependent auxiliary inverse the signed small minors in the existing scalar calculation may have degree of order the matrix size.
    For a general discrepancy the [three boundary samples](../drafts/Yin_D_F0050.md#three) are a possible way to pass from the first channel back to the full block.
    This transfer and its [probability estimates](../drafts/Yin_D_F0050.md#limits) are still under investigation.
    For higher rank the next case has fewer small directions than the active rank.
