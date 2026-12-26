@@ -75,7 +75,9 @@ The [square projection system and its derivative](../claims/Yin_C_F0624_v1.md#st
 The [single orientation result](../claims/Yin_C_F0626_v1.md#statement), checked in [R630](../audits/reviews/Yin_R_F0630_v1.md#finding), permits unbounded auxiliary coordinates.
 Its [extra rows](../claims/Yin_C_F0626_v1.md#changes) must come from prescribed families with at most exponential total size or satisfy the stated averaged interpretation.
 Actual ordered comparisons use changes chosen after observing the array.
-Resolve this quantifier and the simultaneous prescription on both orientations, including the case of an almost exact transpose relation.
+The [simultaneous response estimate](../claims/Yin_C_F0631_v1.md#statement), checked in [R635](../audits/reviews/Yin_R_F0635_v1.md#finding), treats both orientations on common axes when the active numerator is separated from signed transpose equivalences.
+It retains the restriction on the extra rows.
+The case of an almost exact transpose relation needs a separate analysis.
 A [same-column cancellation](../ledger/Yin_L_F0080_v24.md#alternating) limits the use of just one bilinear test even at growing nullity.
 
 ## Testing the leading inverse term
@@ -88,9 +90,15 @@ The threshold in (1) there gives almost sure convergence when the concentration 
 
 For entries with arbitrary atoms, [the return estimate](../claims/Yin_C_F0630_v1.md#returns), checked in [R634](../audits/reviews/Yin_R_F0634_v1.md#finding), permits using the extra rows on actual changes under a positive average return hypothesis.
 In particular an event of probability bounded below can retain that property after [choosing the primary cube](../claims/Yin_C_F0630_v1.md#grids).
-Use a fixed number of independent probes to avoid choosing among \(n\) columns before this step.
+A fixed number of independent probes avoids choosing among \(n\) columns before this step.
+This now gives [convergence in probability on the full sequence](../claims/Yin_C_F0633_v1.md#statement) for nonconstant strict numerators under the signed separation hypothesis, including unrestricted atoms and singular sizes.
+The [independent review](../audits/reviews/Yin_R_F0637_v1.md#finding) also verifies the passage from one probe to the final operator estimate.
 [An additive counting obstruction](../claims/Yin_C_F0630_v1.md#obstruction) shows that the return argument for rare events needs further information from the inverse equations.
 It does not give a failure of spectral convergence.
+
+For a rank-one letter absent from the denominator, the [mixed derivative](../claims/Yin_C_F0634_v1.md#statement) removes both unspecified responses involving changed leaves.
+This uses the two matching equations at the original member, as verified in [R638](../audits/reviews/Yin_R_F0638_v1.md#finding).
+Test the ratios of the two pivot coordinates to their full observed norms, the recovery of the original coordinate after the extra directions and the possibility of larger channel rank.
 
 ## Repeated factors in a reducible numerator
 
@@ -103,5 +111,8 @@ Use [a common perturbation on all copies of each type](../claims/Yin_C_F0628_v1.
 It combines the signed minors before taking the norm, and [removes the entire spike](../claims/Yin_C_F0628_v1.md#example) in that example.
 The [independent review](../audits/reviews/Yin_R_F0632_v1.md#finding) covers both the maximum over perturbations and the successive Gaussian form.
 The [simultaneous channel actions](../claims/Yin_C_F0628_v1.md#actions) realize the common elementary directions even in a nonsplit extension.
-Determine how a large joint determinant can be detected through these directions if the leading left and right columns of the inverse have zero pairing.
+The [multiplicity space argument](../claims/Yin_C_F0632_v1.md#statement) minimizes over similarities separately for each singular index and reduces the common rank to \(O(\log n)\).
+The [independent review](../audits/reviews/Yin_R_F0636_v1.md#finding) checks the deletion test uniformly over unbounded similarities.
+Its [successive tests](../claims/Yin_C_F0632_v1.md#bounded) use the updated inverse at each step, while [the bounded-order calculation on the initial inverse](../claims/Yin_C_F0632_v1.md#initial) only detects large absolute values.
+Determine whether another common projection can leave a fixed number of ranks here.
 The oscillation estimate for that determinant and the first direction on one strict block remain separate questions.
