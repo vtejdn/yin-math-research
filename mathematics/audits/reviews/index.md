@@ -2479,6 +2479,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0602](Yin_R_F0602_v1.md#finding) | Affine edge variables on sparse graphs, deletion tolerance, rank and the sharp fixed multiple for atomless line mixtures. | [v1](Yin_R_F0602_v1.md) |
 | [Yin_R_F0603](Yin_R_F0603_v1.md#finding) | Moore–Penrose spectra on all dimensions for the indicated fixed line or plane laws and zero diagonals. | [v1](Yin_R_F0603_v1.md) |
 | [Yin_R_F0604](Yin_R_F0604_v1.md#finding) | Singularity probabilities from arbitrary marginals and the sparse criterion with unrestricted atomless components. | [v1](Yin_R_F0604_v1.md) |
+| [Yin_R_F0605](Yin_R_F0605_v1.md#finding) | Affine pencils with a growing border, exact constant relations on the kernel and constrained alternation. | [v1](Yin_R_F0605_v1.md) |
+| [Yin_R_F0606](Yin_R_F0606_v1.md#finding) | Infinite supports with a border and a common set meeting every identically singular attachment outside the odd alternating case. | [v1](Yin_R_F0606_v1.md) |
+| [Yin_R_F0607](Yin_R_F0607_v1.md#finding) | Singularity probability and the sharp series for every-coupling exactness at arbitrary atomless mass lower bounds. | [v1](Yin_R_F0607_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

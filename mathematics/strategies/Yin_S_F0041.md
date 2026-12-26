@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Determine whether isolated sites alone govern the summability threshold when the atomless mass varies near the critical scale. |
+| priority | Decide the universal guarantee for some coupling when the expected number of isolated sites stays bounded away from zero and infinity. |
 | parent | [Planar convergence and the prescribed-level obstruction](Yin_S_F0039.md#structural-separation-of-planar-and-prescribed-level-problems) |
 
 ## Mechanism
@@ -44,10 +44,15 @@ It gives eventual exactness under every coupling when the free inverse is bounde
 The [isolated-site example](../claims/Yin_C_F0598_v1.md#sharp) attains the endpoint obstruction.
 For a specified sequence of independent entry laws, the [marginal decomposition](../claims/Yin_C_F0600_v1.md#marginals) gives exact probabilities including purely atomic laws.
 
-For a varying lower bound \(p_n\), compare the singularity probabilities in the bounded free tier with \(n(1-p_n)^{n-1}\).
-Near the critical scale one vertex may have a few neighbors in one color while the other graphs still have large degrees.
-Partition off this vertex and a selected neighbor.
-Keep their equations as constraints on the other sites and test whether the space of possible kernel vectors has any further constant linear relation.
-If the resulting alternating forms agree for several choices of neighbor, test the rank of the symmetric part on the common sites.
+The [bordered calculation](../claims/Yin_C_F0601_v1.md#statement), independently checked in [Yin_R_F0605_v1](../audits/reviews/Yin_R_F0605_v1.md#finding), finds every constant relation on the projected kernel after isolating sites of low degree.
+The [common set of neighbors](../claims/Yin_C_F0602_v1.md#attachments), independently checked in [Yin_R_F0606_v1](../audits/reviews/Yin_R_F0606_v1.md#finding), works simultaneously for the possible singular extensions of a given regular graph outside the odd alternating case.
+The [sharp series](../claims/Yin_C_F0603_v1.md#statement), independently checked in [Yin_R_F0607_v1](../audits/reviews/Yin_R_F0607_v1.md#finding), results by conditioning on the regular graph before disclosing the incident masks.
+For a lower bound \(p_n\) on every atomless mass, summability of \(\theta_n=n(1-p_n)^{n-1}\) characterizes the universal guarantee of eventual exactness under every coupling in the bounded free tier under diagonal truncation.
+This settles even irregular lower bounds for that guarantee.
+For the existence of some coupling, \(\theta_n\to0\) suffices.
+If \(\theta_n\) is unbounded, take the isolated-site example on a subsequence and let the fraction of exceptional diagonals vanish sufficiently slowly to keep the isolation probability bounded below.
+The critical test for this second question is therefore a bounded expected count of isolated sites that does not tend to zero.
+Study a site isolated in just one color, keeping its diagonal close to the unshifted drift.
+Compare the parity after eliminating that site with the transpose signs on the remaining graph.
 The within-size data determine the singularity probabilities.
 Keep the distinction between an independent choice across sizes, a prescribed coupling and the existence of some coupling.
