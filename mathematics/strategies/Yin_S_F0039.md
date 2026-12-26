@@ -62,8 +62,11 @@ Enforce strict branch curtailment: pause adding further restricted entry-mixture
    The [numerical bound](../claims/Yin_C_F0546_v1.md#quantitative) still permits a large product of approximation error and ordinary inverse norm.
    For a color on an exact signed line, freeze the other colors and use the same zero-diagonal noise in the two scalar Schur equations.
    The [joint observation and numerical rank theorem](../claims/Yin_C_F0547_v1.md#statement), independently checked in [Yin_R_F0550_v1](../audits/reviews/Yin_R_F0550_v1.md#finding), now gives such a relative bound for the two scalar equations with the same noise and arbitrary bounded frozen matrices.
-   Test its application to strict blocks by eliminating the other channels, keeping both arbitrary auxiliary kernels and the original order of revelation.
-   In particular a diagonal of unrestricted rank in a marked color can defeat exact skewness while leaving the other channels unchanged.
+   The [unrestricted diagonal theorem](../claims/Yin_C_F0548_v1.md#statement), independently checked in [Yin_R_F0551_v1](../audits/reviews/Yin_R_F0551_v1.md#finding), handles a full diagonal of defects on the marked channel.
+   It also permits an arbitrary diagonal in [one marked factor](../claims/Yin_C_F0548_v1.md#products) under the original diagonal truncation hypothesis.
+   The [scalar observation theorem](../claims/Yin_C_F0549_v1.md#statement), checked in [Yin_R_F0552_v1](../audits/reviews/Yin_R_F0552_v1.md#finding), allows arbitrary independent coefficient matrices with tight singular laws and additional prescribed output directions.
+   Test whether an auxiliary block independent of the spectral level permits both the signed determinant comparison and the pivot estimates entirely on the first coordinates.
+   Check the transfer to the full projection when that auxiliary block is singular.
    For a general discrepancy the [three boundary samples](../drafts/Yin_D_F0050.md#three) are a possible way to pass from the first channel back to the full block.
    This transfer and its [probability estimates](../drafts/Yin_D_F0050.md#limits) are still under investigation.
    For higher rank the next case has fewer small directions than the active rank.
