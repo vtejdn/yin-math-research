@@ -9,7 +9,7 @@ author: Yin
 | --- | --- |
 | [Yin_T_A0009_v1](../tasks/Yin_T_A0009_v1.md#coordinate-free-common-core) | Retain the completed `A0009 v1` milestone `(N1)` lineage while advancing strictly $\mathcal{S}_1$-discontinuous two-trace Fox quantization, `*`-regular zero-product boundary exclusion (`C1057`), and free-field scalar-derivation vanishing (`C1055`–`C1056`) under [Yin_T_A0009_v4](../tasks/Yin_T_A0009_v4.md#contract) and [Yin_S_A0112](Yin_S_A0112.md#route) post-[L168](../ledger/Yin_L_A0168_v1.md#schwartz-rank-one-boundary). |
 | [Yin_T_A0004_v2](../tasks/Yin_T_A0004_v2.md#contract) | Test Touchstones `T1` ($F(G)\subseteq\overline{\mathbb{Q}}$) and `T4` ($*$-regular zero-product rank-one boundary exclusion $uv=0$ over $\overline{F(G)}$) coupled with `C1603(9)` base-linearization equations and `C935(3)` cross-corner comultiplication injectivity on $U$, $P_{\mathrm{fp}}$, and $V_*$. |
-| [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Test whether canonical group-basis comultiplication (`C840`, `C935`), finite group-ring relative-inverse equations, and torsion-freeness force vanishing of $\mathrm{d}F(G)$ and exclude rank-one commutator boundaries $\sum_s[\rho_s,T_s]=\xi\otimes\bar{\eta}$ ($T_s\in\mathcal{F}(\ell^2(G))$) on finitely generated torsion-free $\mathcal{S}_{\mathrm{fa}}(G)$ groups. C1964 classifies finite rank after varying all the coefficients on their original positions in the chosen full Schur tensors. |
+| [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Test whether canonical group-basis comultiplication (`C840`, `C935`), finite group-ring relative-inverse equations, and torsion-freeness force vanishing of $\mathrm{d}F(G)$ and exclude rank-one commutator boundaries $\sum_s[\rho_s,T_s]=\xi\otimes\bar{\eta}$ ($T_s\in\mathcal{F}(\ell^2(G))$) on finitely generated torsion-free $\mathcal{S}_{\mathrm{fa}}(G)$ groups. C1964 classifies finite rank after varying all the coefficients on their original positions in the chosen full Schur tensors. C1971 tests a whole row of coefficients at once on a direct power and separates the contributions of its exceptional directions. |
 
 ## Route
 
@@ -57,6 +57,12 @@ author: Yin
    On the original group the simultaneous exclusion for functions vanishing at infinity uses an absolutely summable multiplier whose membership in the regular closure is unresolved.
    Curtail the search for cancellations restoring finite rank by varying relative position alone on the specified support.
    Test whether an operation using the actual finite pencil forces a nonzero function outside the finite-dimensional class while preserving the finite rank of the sum, or whether the algebraic restrictions on the full kernel can be transferred back from the product.
+   [C1971](../claims/Yin_C_A1971_v1.md#decision-reviewed-row-directions) uses the unique relation on each row to remove all coefficients of that row from a sequence of direct power tests.
+   At length \(k\) of the row, the first test with \(k\) copies detects the existence of any positive nullity on that support.
+   Higher powers recover the largest possible nullity and its limiting coefficient via a commuting tuple.
+   For a scalar even without minimality the test is equivalent to a kernel of one signed alternating sum of group elements.
+   Test whether those particular alternating elements can have a kernel under the additional relations from the group basis, or whether the direction projections force an obstruction at saturation of the sum in (2).
+   A decreasing sequence of positive nullities is consistent with the estimate, and the degree bound is relative to the remaining rows.
 2. **Test `C1055`–`C1056` algebraic-parameter vector approximation against `C840` diagonal invariance (`T1`; joint with [Yin_S_A0112](Yin_S_A0112.md#route)).**
    Test whether exact coarse-versus-diagonal group action ([C840](../claims/Yin_C_A0840_v1.md#decision-reviewed-trace-test)) forces $\sum_i\langle A_i\xi,\eta\rangle\,\mathrm{d}c_i=0$ on minimal rational-pencil kernel pairs $(\xi,\eta)\in\ker X\times\ker X^*$.
 
