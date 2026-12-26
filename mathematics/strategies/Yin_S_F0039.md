@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test unmodified almost-sure convergence beyond the sublinear transpose rank result of Yin_C_F0546_v1. Prioritize a quantitative alignment test using one channel and the case of one small direction at active rank two. F0013 v3 and F0014 v3 remain completed.
+| priority | Resolve the remaining arbitrary-law case of the rank-one top coefficient test in Yin_C_F0551_v1, especially nonconstant phases with vanishing discrepancy. Continue the single small direction test at active rank two. F0013 v3 and F0014 v3 remain completed.
 
 <a id="structural-separation-of-planar-and-prescribed-level-problems"></a>
 <a id="settled-baselines-across-the-three-contracts"></a>
@@ -65,8 +65,13 @@ Enforce strict branch curtailment: pause adding further restricted entry-mixture
    The [unrestricted diagonal theorem](../claims/Yin_C_F0548_v1.md#statement), independently checked in [Yin_R_F0551_v1](../audits/reviews/Yin_R_F0551_v1.md#finding), handles a full diagonal of defects on the marked channel.
    It also permits an arbitrary diagonal in [one marked factor](../claims/Yin_C_F0548_v1.md#products) under the original diagonal truncation hypothesis.
    The [scalar observation theorem](../claims/Yin_C_F0549_v1.md#statement), checked in [Yin_R_F0552_v1](../audits/reviews/Yin_R_F0552_v1.md#finding), allows arbitrary independent coefficient matrices with tight singular laws and additional prescribed output directions.
-   Test whether an auxiliary block independent of the spectral level permits both the signed determinant comparison and the pivot estimates entirely on the first coordinates.
-   Check the transfer to the full projection when that auxiliary block is singular.
+   The [first-channel proof](../claims/Yin_C_F0550_v1.md#statement), independently checked in [Yin_R_F0553_v1](../audits/reviews/Yin_R_F0553_v1.md#finding), carries both pivots and the parity test through arbitrary other colors with a level-independent auxiliary block.
+   Its [lifting step](../claims/Yin_C_F0550_v1.md#lifting) compares the two projected norms without a bound on the auxiliary inverse.
+   The [top coefficient criterion](../claims/Yin_C_F0551_v1.md#criterion), independently checked in [Yin_R_F0554_v1](../audits/reviews/Yin_R_F0554_v1.md#finding), extends this to auxiliary blocks with projectively constant generic determinants.
+   In particular the [single occurrence result](../claims/Yin_C_F0551_v1.md#statement) now allows arbitrary surrounding polynomials under the stated independent skew component condition.
+   For an arbitrary upper law, test many simultaneous forced columns against the frozen row constraints with a separate unknown scalar on every site.
+   Determine whether the phases can be identified on independent rectangles at the same exponential precision.
+   The comparison must tolerate exceptional axes and cannot assume independence of a fitted phase from the observed sample.
    For a general discrepancy the [three boundary samples](../drafts/Yin_D_F0050.md#three) are a possible way to pass from the first channel back to the full block.
    This transfer and its [probability estimates](../drafts/Yin_D_F0050.md#limits) are still under investigation.
    For higher rank the next case has fewer small directions than the active rank.

@@ -2380,6 +2380,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0550](Yin_R_F0550_v1.md#finding) | Independent review of joint scalar observations for two frozen matrices sharing the same noise. | [v1](Yin_R_F0550_v1.md) |
 | [Yin_R_F0551](Yin_R_F0551_v1.md#finding) | Independent review of planar comparison with a diagonal in one skew channel and the signed product consequences. | [v1](Yin_R_F0551_v1.md) |
 | [Yin_R_F0552](Yin_R_F0552_v1.md#finding) | Independent review of scalar observations with independent matrix coefficients and prescribed translations. | [v1](Yin_R_F0552_v1.md) |
+| [Yin_R_F0553](Yin_R_F0553_v1.md#finding) | Independent review of first-coordinate comparison with one skew noise and a level-independent auxiliary pencil. | [v1](Yin_R_F0553_v1.md) |
+| [Yin_R_F0554](Yin_R_F0554_v1.md#finding) | Independent review of the top coefficient criterion and arbitrary polynomial factors surrounding one skew input. | [v1](Yin_R_F0554_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
