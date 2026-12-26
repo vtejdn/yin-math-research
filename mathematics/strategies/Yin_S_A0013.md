@@ -8,7 +8,7 @@ author: Yin
 | Task | Scope |
 | --- | --- |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Prove triviality of scalar rational kernel projections and exclude rank-one right-commutator sums on a fixed finite marking, establishing that the affiliated division closure is a division ring. |
-| [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Decide complete deletion for finitely generated torsion-free groups. C1892 identifies a single remaining scalar support even at a vertex with invertible near-scalar compression. Defer graph simplifications until an independent constraint on this support is available. C1913–C1915 recover the whole regular closure of a shift of full finite observations and specified commuting tuples in the ambient division closure. C1900 and C1904 restrict a nonfull symbol under finite-index transfer to an equivariant root with a nontrivial power invisible in every finite-dimensional unitary representation. |
+| [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Decide complete deletion for finitely generated torsion-free groups. C1892 identifies a single remaining scalar support even at a vertex with invertible near-scalar compression. Defer graph simplifications until an independent constraint on this support is available. C1913–C1916 recover the whole regular closure of the indicated finite, commuting and return-time observations with their shift in the ambient division closure. C1900 and C1904 restrict a nonfull symbol under finite-index transfer to an equivariant root with a nontrivial power invisible in every finite-dimensional unitary representation. |
 | [Yin_T_A0004_v2](../tasks/Yin_T_A0004_v2.md#contract) | Test division-closure regularity and the separation between $\mathsf A_{\mathrm{fp}}$ and $\mathsf R$ (C447 and C1852) on finitely presented torsion-free groups without class-$\mathcal X$ quotients ($U$ and $V_*$). |
 | [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Detect a single integral matrix with divergent negative logarithmic integral from failure of abelian-subgroup descent or nonconstant cyclic projection traces (C694). |
 
@@ -61,7 +61,10 @@ On any finite marking $S$ of $G$, `A0001` ($D_G$ a division ring) is equivalent 
    This permits selecting precisely the dependent columns using finite ranks.
    [C1915](../claims/Yin_C_A1915_v1.md#decision-reviewed-commuting-parts) extends the argument to commuting observations with a finite full partition on whose parts each polynomial vanishes with probability zero or one.
    In particular the infinite-support obstruction to intrinsic rationality in [C1611](../claims/Yin_C_A1611_v1.md#the-geometric-coincidences) does not survive in the ambient ring for the indicated full endpoint and atomless pieces.
-   A remaining test needs nonfull symbols, observations outside this partition condition or genuinely noncommuting lamp coefficients.
+   [C1916](../claims/Yin_C_A1916_v1.md#decision-reviewed-return-alphabet) also gives ambient recovery for the infinitely many reciprocal return times of a fair bit in a second shift when the two bit projections are equivalent in the first division closure.
+   The lengths of the runs provide space for the computation, which uses both shifts.
+   This does not treat arbitrary countably many atoms at a given lamp.
+   A remaining test needs nonfull symbols, observations outside the preceding recovery mechanisms or genuinely noncommuting lamp coefficients.
    On the original group [C1900](../claims/Yin_C_A1900_v1.md#decision-reviewed-finite-joins) transfers coverage by finitely many conjugates across an amenable quotient acting by outer automorphisms on the base regular closure.
    At finite index with every nonzero scalar covered in the base division closure, coverage and fullness coincide upstairs.
    In the torsion-free case a nonfull rational symbol there would force [a root of a group element in the base](../claims/Yin_C_A1900_v1.md#a-root-in-the-subgroup) that does not exist in the abelian subgroup itself.

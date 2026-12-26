@@ -1857,6 +1857,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1878](Yin_R_A1878_v1.md#finding) | Independent review of finite word tests with one full marker | [v1](Yin_R_A1878_v1.md) |
 | [Yin_R_A1879](Yin_R_A1879_v1.md#finding) | Recovery of the regular closure for a shift of full finite observations | [v1](Yin_R_A1879_v1.md) |
 | [Yin_R_A1880](Yin_R_A1880_v1.md#finding) | Independent review of commuting observations with a finite partition of their laws | [v1](Yin_R_A1880_v1.md) |
+| [Yin_R_A1881](Yin_R_A1881_v1.md#finding) | Independent review of recovery for the countable return-time observation | [v1](Yin_R_A1881_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
