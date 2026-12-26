@@ -1873,6 +1873,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1894](Yin_R_A1894_v1.md#finding) | Independent review of simultaneous approximation by lists of cosets with finite common part | [v1](Yin_R_A1894_v1.md) |
 | [Yin_R_A1895](Yin_R_A1895_v1.md#finding) | Independent review of interpolation and character orders at the critical length | [v1](Yin_R_A1895_v1.md) |
 | [Yin_R_A1896](Yin_R_A1896_v1.md#finding) | Independent review of the positive equation on two subgroup intersections | [v1](Yin_R_A1896_v1.md) |
+| [Yin_R_A1897](Yin_R_A1897_v1.md#finding) | Independent review of the simultaneous estimates on commensurate cosets and the rank approximation test | [v1](Yin_R_A1897_v1.md) |
+| [Yin_R_A1898](Yin_R_A1898_v1.md#finding) | Independent review and counterexample for intermediate subgroups in the finite-orbit test | [v1](Yin_R_A1898_v1.md) |
+| [Yin_R_A1899](Yin_R_A1899_v1.md#finding) | Independent review of recovery and finite action for nonnormal support groups | [v1](Yin_R_A1899_v1.md) |
+| [Yin_R_A1900](Yin_R_A1900_v1.md#finding) | Independent review of the restricted action criterion with nested subgroups and the counterexample | [v1](Yin_R_A1900_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
