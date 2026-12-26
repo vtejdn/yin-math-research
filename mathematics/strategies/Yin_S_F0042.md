@@ -190,5 +190,17 @@ The test uses the [stable power of the noise ideal](../claims/Yin_C_F0657_v1.md#
 The [independent review](../audits/reviews/Yin_R_F0661_v1.md#finding) covers the single-site and larger sparse supports and the submean estimate on the chosen columns.
 The [resulting convergence theorem](../claims/Yin_C_F0659_v1.md#statement) works through noiseless factors without a channel identity, for all fixed multiplicities under the indicated separation or signing.
 The [independent review](../audits/reviews/Yin_R_F0663_v1.md#finding) verifies both orientations on the common pool and the probability and area bounds.
-Investigate changes of variables on the two kernel equations when this concentration condition fails.
+For a strict numerator [stable input and output maps](../claims/Yin_C_F0661_v1.md#statement) give a direct proof with an [initial singular index bound](../claims/Yin_C_F0661_v1.md#cutoff).
+The [independent review](../audits/reviews/Yin_R_F0665_v1.md#finding) checks the order of the kernel exclusions and the explicit signed quotient.
+With [two triangular changes on the small border](../claims/Yin_C_F0660_v1.md#statement) the determinant is unchanged, and the difference of the middle inverses vanishes on the final compression.
+The [independent review](../audits/reviews/Yin_R_F0664_v1.md#finding) covers the common flag and indicator version.
+Test the rank or action on the changed tuple, counting all active auxiliary letters for the sign condition.
+For [the nineteen-letter realization](../claims/Yin_C_F0663_v1.md#shearexample), one such change gives convergence even when the [original matching fails on actual samples](../claims/Yin_C_F0663_v1.md#dynamic) for every fixed pair of literal representations.
+The [independent review](../audits/reviews/Yin_R_F0667_v1.md#finding) also covers the isolated-site endpoint at twice the logarithmic scale, the cost of a large diagonal and a small radius, and the positive example with two sparsely supported letters.
+The endpoint concerns the first equations in that implementation.
+
+The [quadratic invariant on a secondary star](../claims/Yin_C_F0662_v1.md#statement) obstructs a deduction of two vanishing responses from rank and prescribed assignments alone.
+The [independent review](../audits/reviews/Yin_R_F0666_v1.md#finding) checks the embedding at a constant triangular block, outside the target on a nonconstant type.
+For convergence in probability use positive returns and the paired polynomial tests, without a first matching.
+For almost sure convergence examine the actual prescriptions on nonconstant types for events of small probability.
 Further problems include nearly signed entries and phase relations holding on only some of the colors.

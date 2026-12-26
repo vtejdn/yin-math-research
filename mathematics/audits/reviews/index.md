@@ -2586,6 +2586,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0661](Yin_R_F0661_v1.md#finding) | Independent review of marked column reproduction, the aggregate concentration condition and the sparse estimates on all sites. | [v1](Yin_R_F0661_v1.md) |
 | [Yin_R_F0662](Yin_R_F0662_v1.md#finding) | Independent review of the derivative of a bordered partial trace and the two-copy application. | [v1](Yin_R_F0662_v1.md) |
 | [Yin_R_F0663](Yin_R_F0663_v1.md#finding) | Independent review of convergence through noiseless triangular factors under the concentration tests. | [v1](Yin_R_F0663_v1.md) |
+| [Yin_R_F0664](Yin_R_F0664_v1.md#finding) | Independent review of the two triangular changes in the bordered equations and all stated variants. | [v1](Yin_R_F0664_v1.md) |
+| [Yin_R_F0665](Yin_R_F0665_v1.md#finding) | Independent review of the stable maps, singular index bound and signed quotient for a single strict numerator. | [v1](Yin_R_F0665_v1.md) |
+| [Yin_R_F0666](Yin_R_F0666_v1.md#finding) | Independent review of the quadratic obstruction to vanishing on adaptively chosen alternatives. | [v1](Yin_R_F0666_v1.md) |
+| [Yin_R_F0667](Yin_R_F0667_v1.md#finding) | Independent review of the three matching obstructions, the changed border application and the concentration examples. | [v1](Yin_R_F0667_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
