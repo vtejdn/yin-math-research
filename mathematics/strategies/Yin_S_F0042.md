@@ -201,6 +201,8 @@ The endpoint concerns the first equations in that implementation.
 
 The [quadratic invariant on a secondary star](../claims/Yin_C_F0662_v1.md#statement) obstructs a deduction of two vanishing responses from rank and prescribed assignments alone.
 The [independent review](../audits/reviews/Yin_R_F0666_v1.md#finding) checks the embedding at a constant triangular block, outside the target on a nonconstant type.
-For convergence in probability use positive returns and the paired polynomial tests, without a first matching.
+The [positive return comparison](../claims/Yin_C_F0664_v1.md#statement) now gives convergence in probability through all fixed extensions without first matching, under either pairwise separation on the nonconstant types or the indicated signs on all active letters.
+The extra two leaf equations use a reverse exchange at the alternative.
+The [independent review](../audits/reviews/Yin_R_F0668_v1.md#finding) checks both the uniform average over these exchanges and the transfer using an arbitrary successful half of the probe tuples.
 For almost sure convergence examine the actual prescriptions on nonconstant types for events of small probability.
 Further problems include nearly signed entries and phase relations holding on only some of the colors.

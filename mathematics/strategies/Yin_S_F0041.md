@@ -54,7 +54,10 @@ One test uses generic nullity on the core, the other uses the same border after 
 The [one-size bound](../claims/Yin_C_F0606_v1.md#statement), independently checked in [Yin_R_F0610_v1](../audits/reviews/Yin_R_F0610_v1.md#finding), resolves the universal guarantee for some coupling with centered unit-variance uppers.
 It requires exactly \(\theta_n=O(1)\) with bare diagonal truncation.
 With an average raw diagonal second moment bound, the threshold for every coupling at fixed multiples of \(\log n/n\) is strictly above one.
-For varying bounds at this endpoint, determine how much of the loss in the graph error can be eliminated.
-Use pairs isolated in two colors and nearby low sites as tests before treating a one-color obstruction as decisive.
+The [two-term bound](../claims/Yin_C_F0665_v1.md#statement) now resolves the varying endpoint.
+For any deterministic \(u_n\to0\) bounding \(\Delta_n\) up to a constant, summability of \(\theta_nu_n+\theta_n^2/n\) is necessary and sufficient for the every-coupling guarantee over the stated class.
+At \(np_n=\log n+c\log\log n\) this gives \(c>1\) for bounded average raw diagonal second moments and \(c>1/2\) for zero diagonals.
+The [independent review](../audits/reviews/Yin_R_F0669_v1.md#finding) checks the conditional count on the core, the two parity tests and the single-color examples for both obstructions.
+The [single isolated edge](../claims/Yin_C_F0665_v1.md#sharp) gives the second obstruction even under (L-off).
 The within-size data determine the singularity probabilities.
 Keep the distinction between an independent choice across sizes, a prescribed coupling and the existence of some coupling.

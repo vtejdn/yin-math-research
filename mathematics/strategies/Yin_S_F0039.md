@@ -74,6 +74,7 @@ Keep the earlier slow-decay probe in reserve only if a new objection arises.
 
 On 2026-12-26 the split between convergence and existence of an ordinary inverse led to two separate investigations.
 The [entry support route](Yin_S_F0041.md#route) tests which input laws force singularity on a sequence of sizes, including odd blocks and sparse variable entries.
+For bounded free inverses the [sharp series with a diagonal rate](../claims/Yin_C_F0665_v1.md#statement) now gives the universal guarantee under every coupling, including different thresholds for zero diagonals and bounded average raw diagonal second moments.
 The [enlarged inverse route](Yin_S_F0042.md#route) gives [all-size Moore–Penrose convergence](../claims/Yin_C_F0614_v1.md#statement) for fixed entry laws by the [positive singular products](../claims/Yin_C_F0614_v1.md#argument).
 The [nested theorem](../claims/Yin_C_F0619_v1.md#statement) covers even rectangular inverse nodes with a free kernel.
 It computes two ranks of affine systems before passing to the logarithms.
@@ -95,6 +96,7 @@ For transposed factors use [the constrained comparison](../claims/Yin_C_F0651_v1
 The [joint signed comparison](../claims/Yin_C_F0655_v1.md#statement) now gives the almost sure conclusion for arbitrary fixed multiplicities under the exact off-diagonal signs, with the specified diagonal exceptions and the action or noise condition.
 The [test on the actual columns](../claims/Yin_C_F0657_v1.md#statement) gives [almost sure convergence through noiseless extensions](../claims/Yin_C_F0659_v1.md#statement) under the stated concentration and phase hypotheses.
 The [changes of the two kernel equations](../claims/Yin_C_F0660_v1.md#statement) allow a further test even when [every literal affine representation fails](../claims/Yin_C_F0663_v1.md#obstruction) the static identity.
+The [positive mass argument on the full flag](../claims/Yin_C_F0664_v1.md#statement) gives convergence in probability without an action or concentration condition under either stated phase hypothesis.
 Keep the [unrestricted problem on singular samples](Yin_S_F0042.md#noiseless) active.
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.
