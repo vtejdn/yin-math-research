@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test summability for the original arrays after the cutoff in Yin_C_F0542_v1. Concentrate on a smaller singular plane than the active rank and on simultaneous near-skew signs after Yin_C_F0536_v1. Check whether atomic experiments characterize the unrestricted polynomial converse without changing the array hypotheses. F0013 v3 and F0014 v3 remain completed. |
+| priority | Test summability for the original arrays after the cutoff in Yin_C_F0542_v1. Concentrate on a smaller singular plane than the active rank and on simultaneous near-skew signs after Yin_C_F0536_v1. Use the four-point reduction in Yin_C_F0543_v1 to test slow-decay mechanisms. F0013 v3 and F0014 v3 remain completed.
 
 <a id="structural-separation-of-planar-and-prescribed-level-problems"></a>
 <a id="settled-baselines-across-the-three-contracts"></a>
@@ -43,7 +43,9 @@ The construction uses exact entry variances and works in every coupling.
 This locates the first failure at degree three in two selfadjoint variables with a selfadjoint scalar output.
 [Yin_C_F0538_v1](../claims/Yin_C_F0538_v1.md#statement), checked in [Yin_R_F0541_v1](../audits/reviews/Yin_R_F0541_v1.md#finding), gives an exact per-letter criterion for every selfadjoint matrix polynomial by a countable hierarchy of finite polynomial systems.
 No stopping bound for this hierarchy is known here.
-The remaining necessity question includes nonnormal outputs.
+[Yin_C_F0543_v1](../claims/Yin_C_F0543_v1.md#statement), checked in [Yin_R_F0546_v1](../audits/reviews/Yin_R_F0546_v1.md#finding), extends the coefficient classification to every fixed nonnormal matrix or scalar polynomial, allowing an unbounded search over sizes at each tolerance.
+It treats the weak and ordinary converse separately under diagonal truncation and identifies them under bounded raw diagonal second moments on average.
+For each fixed realization the [summability criterion](../claims/Yin_C_F0543_v1.md#summability) also gives independent-size counterexamples with deterministic diagonals and at most four values per strict upper entry whenever arbitrary-coupling weak convergence fails.
 
 ## Next Discriminating Step and Decision Conditions
 
@@ -58,8 +60,10 @@ Enforce strict branch curtailment: pause adding further restricted entry-mixture
    Deleting that many channels leaves the central star in the remaining matrix, so the common linear response used at equal rank no longer follows.
    The local minor estimates now apply to any fixed number of forced columns whose forcing sites are outside the reserved interval and whose normalized residuals vanish elsewhere.
    Test whether the constraints from many central configurations still force a common observation by keeping the remaining inverse entries as variables, and measure the cost relative to the singular gap.
-3. *Planar necessity by polynomial:* test an exact reduction to bounded support per upper entry and coefficient tests of the Brown target for all fixed, possibly nonnormal, polynomials.
-   Check the diagonal cost and the positive log moment separately in the ordinary potential version.
+3. *Finite experiments.* The coefficient hierarchy now covers the nonnormal converse as well.
+   Curtail further reformulations of that hierarchy.
+   Use [the four-point witnesses](../claims/Yin_C_F0543_v1.md#uniform) to test whether rare events survive a reduction of the number of admissible values without losses depending exponentially on the size.
+   A bound uniform over each fixed small loss tolerance would suffice if it were summable over sizes.
    For nonnormal products with a Hermitian representation the [signed half-line counts](../claims/Yin_C_F0538_v1.md#limit) also suggest a test using only tree weights.
    A general nonnormal output has no direct Hermitian inertia count for its eigenvalues.
 
