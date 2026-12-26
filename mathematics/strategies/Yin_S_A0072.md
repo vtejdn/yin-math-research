@@ -64,6 +64,9 @@ Because $P^{(p)}<\pi_{\ker T}$ violates **kernel maximality** $I_n-ZT=P$, this r
    Outside any cyclic subgroup the complete tensors recover a full kernel vector, even using just the identity row for the witnesses constructed at the end of C1945.
    In particular the uncorrected truncation error cannot be negligible relative to the constant for the same finite set in that construction.
    Curtail estimates on individual displacements or direct truncation of these tensors unless there is a bound on the error after cancellation in the commutator sum.
+   On 26 December 2026 [C1964](../claims/Yin_C_A1964_v1.md#decision-reviewed-finite-coefficients) on [S99](Yin_S_A0099.md#next-discriminating-step-and-decision-conditions) uses ordinary rank **after** summation.
+   Even allowing independent matrix entries and adjoint terms, nonzero changes vanishing at infinity give infinite ordinary rank for the indicated witnesses on the product group.
+   The rescalings in that proof leave the question of the norm after cancellation open.
    A separate comparison in [C1948](../claims/Yin_C_A1948_v1.md#decision-reviewed-net-transport) uses the sum over all relative positions of the difference of the two local parity traces.
    The least net transport in (1) is the entire kernel trace whenever the coefficient matrices have no common constant kernel.
    This holds even at integral trace one, for example on the kernel of a row with entries a negative group element and the identity.
