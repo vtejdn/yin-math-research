@@ -2423,6 +2423,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0573](Yin_R_F0573_v1.md#finding) | Independent review of the derivative estimate from Boolean values and the joint and signed cofactor tests. | [v1](Yin_R_F0573_v1.md) |
 | [Yin_R_F0574](Yin_R_F0574_v1.md#finding) | Independent review of every leading-plane estimate and the centered comparison under separation or exact ordinary symmetry. | [v1](Yin_R_F0574_v1.md) |
 | [Yin_R_F0575](Yin_R_F0575_v1.md#finding) | Independent review of even principal deletions, paired changes and preservation of alternation at the ordinary sites. | [v1](Yin_R_F0575_v1.md) |
+| [Yin_R_F0576](Yin_R_F0576_v1.md#finding) | Independent review of the sharp diagonal upper bound, Gaussian equality case, criteria and product example. | [v1](Yin_R_F0576_v1.md) |
+| [Yin_R_F0577](Yin_R_F0577_v1.md#finding) | Independent review of the centered comparison on exact symmetric and alternating sizes at every active rank. | [v1](Yin_R_F0577_v1.md) |
+| [Yin_R_F0578](Yin_R_F0578_v1.md#finding) | Independent review of the matrix polynomial log-power thresholds, one-site and cycle examples and second-moment obstruction. | [v1](Yin_R_F0578_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
