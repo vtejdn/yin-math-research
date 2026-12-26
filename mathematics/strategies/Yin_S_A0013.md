@@ -8,7 +8,7 @@ author: Yin
 | Task | Scope |
 | --- | --- |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Prove triviality of scalar rational kernel projections and exclude rank-one right-commutator sums on a fixed finite marking, establishing that the affiliated division closure is a division ring. |
-| [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Decide complete deletion for finitely generated torsion-free groups. C1892 identifies a single remaining scalar support even at a vertex with invertible near-scalar compression. Defer graph simplifications until an independent constraint on this support is available. C1896 and C1897 rule out the two-run projections as witnesses when both symbols are full. C1900 identifies the equivariant root required for a nonfull symbol under finite-index transfer. |
+| [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Decide complete deletion for finitely generated torsion-free groups. C1892 identifies a single remaining scalar support even at a vertex with invertible near-scalar compression. Defer graph simplifications until an independent constraint on this support is available. C1896 and C1897 rule out the two-run projections as witnesses when both symbols are full. C1900 and C1904 restrict a nonfull symbol under finite-index transfer to an equivariant root with a nontrivial power invisible in every finite-dimensional unitary representation. |
 | [Yin_T_A0004_v2](../tasks/Yin_T_A0004_v2.md#contract) | Test division-closure regularity and the separation between $\mathsf A_{\mathrm{fp}}$ and $\mathsf R$ (C447 and C1852) on finitely presented torsion-free groups without class-$\mathcal X$ quotients ($U$ and $V_*$). |
 | [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Detect a single integral matrix with divergent negative logarithmic integral from failure of abelian-subgroup descent or nonconstant cyclic projection traces (C694). |
 
@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | For A0003 test the extra root in C1900 on the original subgroup, including the case of relative property (T) where C1374 does not apply. Check both equivariance and membership in the actual division or regular closure. S4, S44 and S102 remain paused. The separate uses of this route are unchanged. |
+| priority | For A0003 test the extra root in C1900 on the subgroup left by C1904. Here the cyclic direction has relative property (T) and a nonzero power is invisible to every finite-dimensional unitary representation. S4, S44 and S102 remain paused. The separate uses of this route are unchanged. |
 
 <a id="current-allocation"></a>
 <a id="rational-coefficients-and-subgroup-cosets"></a>
@@ -59,9 +59,16 @@ On any finite marking $S$ of $G$, `A0001` ($D_G$ a division ring) is equivalent 
    At finite index with every nonzero scalar covered in the base division closure, coverage and fullness coincide upstairs.
    In the torsion-free case a nonfull rational symbol there would force [a root of a group element in the base](../claims/Yin_C_A1900_v1.md#a-root-in-the-subgroup) that does not exist in the abelian subgroup itself.
    In the more general reduction, failure of right strong primeness on an amenable subgroup is an additional possibility.
-   Check whether the equivariance in (8) rules out this root when the [relative property (T) exclusion of C1374](../claims/Yin_C_A1374_v1.md#decision-reviewed-algebraic-transport) is unavailable.
-   Such a root in the regular closure alone, outside the division closure, would directly disprove complete deletion.
-   A root in the division closure gives a nonfull symbol on an extension but leaves deletion open.
+   By [C1904](../claims/Yin_C_A1904_v1.md#decision-reviewed-equivariant-roots), each occupied Fourier label gives an infinite cyclic direction with relative property (T).
+   In the absence of central projections other than zero and one in the base ring, a single nonzero power is killed by all finite-dimensional unitary representations of its centralizer.
+   The exponent is bounded by the size of the conjugacy class.
+   This excludes the root under separation just on the relative property (T) subgroup of the FC subgroup.
+   The test still needed concerns a cyclic direction invisible after taking this power.
+   Seek a constraint on the actual root in the centralizer that survives when the character rotations in C1904 all fix that power.
+   A root in the regular closure alone, outside the division closure, would directly disprove complete deletion in the cyclic extension.
+   Even if the root is in the division closure, the resulting nontrivial central projection in the regular closure would disprove universal deletion via [C541](../claims/Yin_C_A0541_v1.md#decision-reviewed-central-descent), allowing a different torsion-free group.
+   The [conjugate projections in C1907](../claims/Yin_C_A1907_v1.md#decision-reviewed-conjugate-involutions) recover rationality of the original kernel in both directions.
+   Since they use a finite normal subgroup and require the original kernel for their own recovery, use them to test proposed criteria without inferring deletion from this scalar representation.
    Resume the specific two-run construction only with an obstruction in the full ambient ring, respecting [C176](../claims/Yin_C_A0176_v1.md#statement) and [C447](../claims/Yin_C_A0447_v1.md#statement).
 2. **Test post-cutoff $t^{-2}$-tail decay (`C1852`) and rank-one boundary range separation (`C1057`; joint with [Yin_S_A0099](Yin_S_A0099.md#route) and [Yin_S_A0003](Yin_S_A0003.md#route)).**
    Combine `C1057`'s ordinary-rank-preserving bounded $*$-regular boundary approximation ($uv=0$ over $\overline{F(G)}$) with `C1852`'s post-cutoff uniform decay criterion and `C694` short-interval cyclic-trace divergence bounds on torsion-free $\mathcal S_{\mathrm{fa}}(G)$ groups outside class $\mathcal X$.

@@ -1844,6 +1844,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1865](Yin_R_A1865_v1.md#finding) | Independent review of concentration and logarithmic loss after deletion | [v1](Yin_R_A1865_v1.md) |
 | [Yin_R_A1866](Yin_R_A1866_v1.md#finding) | Independent review of ordered interpolation after independent deletion | [v1](Yin_R_A1866_v1.md) |
 | [Yin_R_A1867](Yin_R_A1867_v1.md#finding) | Inverse moments and the logarithmic loss for restricted radial operators | [v1](Yin_R_A1867_v1.md) |
+| [Yin_R_A1868](Yin_R_A1868_v1.md#finding) | Independent review of equivariant roots on the FC subgroup and the common exponent | [v1](Yin_R_A1868_v1.md) |
+| [Yin_R_A1869](Yin_R_A1869_v1.md#finding) | Independent review of logarithmic comparison for permuted graph products | [v1](Yin_R_A1869_v1.md) |
+| [Yin_R_A1870](Yin_R_A1870_v1.md#finding) | The constant-term gap in the second inverse of the lifted marker computation | [v1](Yin_R_A1870_v1.md) |
+| [Yin_R_A1871](Yin_R_A1871_v1.md#finding) | Independent review of the revised determinant bound for lifts of the two marker computations | [v1](Yin_R_A1871_v1.md) |
+| [Yin_R_A1872](Yin_R_A1872_v1.md#finding) | Independent review of the exact matrix tests by conjugate involutions | [v1](Yin_R_A1872_v1.md) |
+| [Yin_R_A1873](Yin_R_A1873_v1.md#finding) | Independent review of the three heights and arbitrary torsion-free lifts | [v1](Yin_R_A1873_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
