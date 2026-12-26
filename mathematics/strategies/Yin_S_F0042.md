@@ -78,5 +78,16 @@ Actual ordered comparisons use changes chosen after observing the array.
 Resolve this quantifier and the simultaneous prescription on both orientations, including the case of an almost exact transpose relation.
 A [same-column cancellation](../ledger/Yin_L_F0080_v24.md#alternating) limits the use of just one bilinear test even at growing nullity.
 
-For a reducible numerator determine which of these observations can be made on an individual strict factor before comparing the whole determinant.
-Keep this question separate from the first direction on one strict block.
+## Repeated factors in a reducible numerator
+
+The [successive Gaussian comparison](../claims/Yin_C_F0627_v1.md#statement) permits an arbitrary strict flag and singular constant blocks.
+The [two-copy example](../claims/Yin_C_F0627_v1.md#repetition) prevents a direct use of the uncentered tail estimate on its individual inverse tests.
+For each fixed flag and test order the first inverse test can have at least \(\lfloor\sqrt n/3\rfloor\) singular logarithms above \(n\) on a disk up to vanishing area along a subsequence.
+The [independent review](../audits/reviews/Yin_R_F0631_v1.md#finding) checks the order of the flag, projection and level quantifiers.
+
+Use [a common perturbation on all copies of each type](../claims/Yin_C_F0628_v1.md#statement).
+It combines the signed minors before taking the norm, and [removes the entire spike](../claims/Yin_C_F0628_v1.md#example) in that example.
+The [independent review](../audits/reviews/Yin_R_F0632_v1.md#finding) covers both the maximum over perturbations and the successive Gaussian form.
+The [simultaneous channel actions](../claims/Yin_C_F0628_v1.md#actions) realize the common elementary directions even in a nonsplit extension.
+Determine how a large joint determinant can be detected through these directions if the leading left and right columns of the inverse have zero pairing.
+The oscillation estimate for that determinant and the first direction on one strict block remain separate questions.
