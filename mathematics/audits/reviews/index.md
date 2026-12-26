@@ -1880,6 +1880,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1901](Yin_R_A1901_v1.md#finding) | Independent review of mixed differences and exact cancellation on two classes of subgroup cosets | [v1](Yin_R_A1901_v1.md) |
 | [Yin_R_A1902](Yin_R_A1902_v1.md#finding) | Independent review of positive definite forms and low-dimensional singular substitutions at a minimum | [v1](Yin_R_A1902_v1.md) |
 | [Yin_R_A1903](Yin_R_A1903_v1.md#finding) | Independent review of additive decomposition on ordered coset lists by commuting differences | [v1](Yin_R_A1903_v1.md) |
+| [Yin_R_A1904](Yin_R_A1904_v1.md#finding) | Independent review of least supporting cosets and the three-letter extension | [v1](Yin_R_A1904_v1.md) |
+| [Yin_R_A1905](Yin_R_A1905_v1.md#finding) | Independent review of rational factorization in an exact three-factor product | [v1](Yin_R_A1905_v1.md) |
+| [Yin_R_A1906](Yin_R_A1906_v1.md#finding) | Independent review of finite matrix tests on amalgams of the adjacent subgroups | [v1](Yin_R_A1906_v1.md) |
+| [Yin_R_A1907](Yin_R_A1907_v1.md#finding) | Independent review of reductions of finite tensor intersections to graph and intertwining equations | [v1](Yin_R_A1907_v1.md) |
+| [Yin_R_A1908](Yin_R_A1908_v1.md#finding) | Independent review of the sharp exponential order with two common coordinates | [v1](Yin_R_A1908_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
