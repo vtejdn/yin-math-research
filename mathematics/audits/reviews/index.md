@@ -2542,6 +2542,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0639](Yin_R_F0639_v1.md#finding) | Independent review of the prescribed coordinate from level-dependent kernels on marked pairs. | [v1](Yin_R_F0639_v1.md) |
 | [Yin_R_F0640](Yin_R_F0640_v1.md#finding) | Independent review of the mixed derivative at arbitrary rank with factorwise complex linearity and finite polynomial choices. | [v1](Yin_R_F0640_v1.md) |
 | [Yin_R_F0641](Yin_R_F0641_v1.md#finding) | Independent review of almost sure convergence with a marked letter of any rank outside the denominator. | [v1](Yin_R_F0641_v1.md) |
+| [Yin_R_F0642](Yin_R_F0642_v1.md#finding) | Independent review of convergence under the two signed identities on singular and nonsingular sizes. | [v1](Yin_R_F0642_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

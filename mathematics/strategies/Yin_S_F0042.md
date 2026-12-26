@@ -105,8 +105,10 @@ The directions can have zero first coordinate provided every row normalized on t
 Together with the [relative bounds on both observed vectors](../claims/Yin_C_F0637_v1.md#relative) this gives [almost sure convergence on the full sequence](../claims/Yin_C_F0637_v1.md#statement) for the separated strict numerator when at least one active letter is absent from the denominator.
 The [independent review](../audits/reviews/Yin_R_F0641_v1.md#finding) also verifies the dimension and area estimates for the final passage from the scalar probes to convergence.
 
-For transposition with a fixed sign, test one common source in the symmetric case and two independent sources in the alternating case.
-The latter requires comparing two columns on two sites to the full observed columns.
+With a [signed channel equivalence compatible with the two kernels](../claims/Yin_C_F0638_v1.md#statement), use one source for the symmetric form and two independent sources for the alternating form.
+The [two-site minor estimate](../claims/Yin_C_F0638_v1.md#sites) retains every linear combination, and [the paired cancellation](../claims/Yin_C_F0638_v1.md#recovery) leaves one scalar observation.
+The [independent review](../audits/reviews/Yin_R_F0642_v1.md#finding) checks both signs, with the size indicator and no conditioning on success.
+Test the original system and its transpose together when the kernel identity fails, allowing the two physical solutions to differ even for matched sources.
 When every active letter occurs in the denominator the matching conditions must also account for the paired denominator equations.
 In both cases retain the original arrays and the Moore–Penrose convention at every size.
 
