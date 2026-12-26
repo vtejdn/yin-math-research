@@ -117,8 +117,17 @@ It assumes exact signed off-diagonal parts after the site gauge, with nonzero di
 The [independent review](../audits/reviews/Yin_R_F0646_v1.md#finding) includes the [alternating example](../claims/Yin_C_F0642_v1.md#example), where the earlier kernel condition fails at each singular size and the number of isolated sites divided by \(\sqrt n\) tends to one in probability.
 The proof estimates a two-plane determinant with an error proportional to the skew part of the projected inverse.
 The resulting signed ratio uses only minors of sublinear order in the completed matrix.
-When every active letter occurs in the denominator the matching conditions must also account for the paired denominator equations.
-In both cases retain the original arrays and the Moore–Penrose convention at every size.
+When every active letter occurs in the denominator the [matching argument on several sites](../claims/Yin_C_F0643_v1.md#statement) now gives the almost sure conclusion for a separated numerator under either of two further phase hypotheses and a condition on the action of the noisy factors.
+The [independent review](../audits/reviews/Yin_R_F0647_v1.md#finding) also verifies the [change of the two kernel representations](../claims/Yin_C_F0643_v1.md#reduction).
+The first group of changes can reproduce arbitrarily large physical solution values from a fixed number of sites with controlled coefficients.
+Only the prescription for that group works under exact phases without separation of the numerator.
+
+A [different sufficient condition](../claims/Yin_C_F0644_v1.md#statement) works in both the separated and signed regimes when a marked coefficient annihilates the corresponding two kernel components at a positive fraction of sites.
+The [index labels](../claims/Yin_C_F0644_v1.md#labels) determine all admissible sites from the fixed exterior.
+The [independent review](../audits/reviews/Yin_R_F0648_v1.md#finding) checks that the condition is applied at each configuration and that the projection columns are retained on their full original ranges.
+The [growing-kernel example](../claims/Yin_C_F0644_v1.md#example) has neither phase property on the denominator.
+The remaining moving-kernel questions include nearly signed constant factors and the contribution from constant triangular layers on which the prescribed actions vanish.
+Retain the original arrays and the Moore–Penrose convention at every size.
 
 ## Repeated factors in a reducible numerator
 
