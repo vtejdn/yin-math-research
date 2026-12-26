@@ -99,6 +99,8 @@ The [changes of the two kernel equations](../claims/Yin_C_F0660_v1.md#statement)
 The [positive mass argument on the full flag](../claims/Yin_C_F0664_v1.md#statement) gives convergence in probability without an action or concentration condition under either stated phase hypothesis.
 Keep the [unrestricted problem on singular samples](Yin_S_F0042.md#noiseless) active.
 For nearly signed entries the [comparison with separate weights](../claims/Yin_C_F0666_v1.md#statement) and [mixed derivative criterion](../claims/Yin_C_F0667_v1.md#statement) reduce the next estimate to paired and weighted individual directions tested on the same inverse.
+[Sparse conditional laws on the marked positions](../claims/Yin_C_F0668_v1.md#statement) give almost sure convergence on the entire flag under summable errors, using two separated directions in general or one under exact signing.
+For a strict numerator, [a quantitative sample defect](../claims/Yin_C_F0671_v1.md#statement) gives [a probability test](../claims/Yin_C_F0671_v1.md#limit) when the off-diagonal phase distance vanishes.
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.
 Curtail restricted mixture and logarithmically modified input cases while working on the original laws.

@@ -2601,6 +2601,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0669](Yin_R_F0669_v1.md#finding) | Independent review of the sharp atomless series with prescribed diagonal rates and its two logarithmic thresholds. | [v1](Yin_R_F0669_v1.md) |
 | [Yin_R_F0670](Yin_R_F0670_v1.md#finding) | Independent review of the joint potential comparison with orbit-dependent transpose defects. | [v1](Yin_R_F0670_v1.md) |
 | [Yin_R_F0671](Yin_R_F0671_v1.md#finding) | Independent review of the determinant bound from first variations of different weights on one initial matrix. | [v1](Yin_R_F0671_v1.md) |
+| [Yin_R_F0672](Yin_R_F0672_v1.md#finding) | Independent review of sparse derivative tests for arbitrary flags in the one- and two-direction cases. | [v1](Yin_R_F0672_v1.md) |
+| [Yin_R_F0673](Yin_R_F0673_v2.md#finding) | Independent recheck of all-site spread with sparse forcing and the cost of a varying output idempotent. | [v1](Yin_R_F0673_v1.md), [v2](Yin_R_F0673_v2.md) |
+| [Yin_R_F0674](Yin_R_F0674_v1.md#finding) | Independent review of joint observations at the scale of actual solution columns. | [v1](Yin_R_F0674_v1.md) |
+| [Yin_R_F0675](Yin_R_F0675_v1.md#finding) | Independent review of quantitative transpose defects and the strict probability criterion. | [v1](Yin_R_F0675_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
