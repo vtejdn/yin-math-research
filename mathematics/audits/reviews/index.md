@@ -2466,6 +2466,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0593](Yin_R_F0593_v1.md#finding) | Distinct colors, coefficient and exterior power bounds, all seven growth tests and the diagonal criteria. | [v1](Yin_R_F0593_v1.md) |
 | [Yin_R_F0594](Yin_R_F0594_v2.md#finding) | Re-review of the finite spectral test and rational tail comparison with the corrected Schur identity. | [v1](Yin_R_F0594_v1.md), [v2](Yin_R_F0594_v2.md) |
 | [Yin_R_F0595](Yin_R_F0595_v1.md#finding) | General planar theorem, arbitrary cross-size couplings, exact and projective events, regularizations, local norms and fixed-tolerance summability. | [v1](Yin_R_F0595_v1.md) |
+| [Yin_R_F0596](Yin_R_F0596_v1.md#finding) | Joint independent audit of both signed proofs and their use for the polynomial limit, with upstream inputs at the specified interfaces. | [v1](Yin_R_F0596_v1.md) |
+| [Yin_R_F0597](Yin_R_F0597_v1.md#finding) | Local moment equivalences and growth envelopes for rational outputs on exact events and under the Taylor conventions. | [v1](Yin_R_F0597_v1.md) |
+| [Yin_R_F0598](Yin_R_F0598_v1.md#finding) | Diagonal truncation and positive logarithms, marginal tests and distinct almost-sure regimes for equal one-size laws. | [v1](Yin_R_F0598_v1.md) |
+| [Yin_R_F0599](Yin_R_F0599_v1.md#finding) | Generic rank, sitewise alternating forms, kernel labels, conditional probabilities and bounded free inversion. | [v1](Yin_R_F0599_v1.md) |
+| [Yin_R_F0600](Yin_R_F0600_v1.md#finding) | Affine edge offsets, omissions, bounded-rank uniqueness, generic nullity and restoration of all fixed entries. | [v1](Yin_R_F0600_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

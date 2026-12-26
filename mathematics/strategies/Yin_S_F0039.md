@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test how to recover a nonnormal Moore–Penrose output on singular sizes and which diagonal controls remain necessary for ordinary potentials. Verify the joint signed proof and keep exact and regularized domains distinct. |
+| priority | Classify the exact domain by entry supports and parity. Test a least norm solution on singular sizes and which growth hypotheses survive on each domain. |
 
 <a id="structural-separation-of-planar-and-prescribed-level-problems"></a>
 <a id="settled-baselines-across-the-three-contracts"></a>
@@ -67,23 +67,16 @@ It proves [summability at each fixed tolerance](../claims/Yin_C_F0592_v1.md#unif
 There is no further rate or coupling problem for this weak limit.
 The argument uses exact sizes and nonzero numerator events separately, and allows both full-sequence prescriptions in the theorem.
 The same reasoning does not test a single prescribed shift.
-Keep the earlier slow-decay probe in reserve only if the joint proof fails an independent check.
+The [joint independent audit](../audits/reviews/Yin_R_F0596_v1.md#finding) also verifies the simultaneous choices and losses through both signed proofs and the polynomial consequence, with the other inputs checked at their uses.
+Keep the earlier slow-decay probe in reserve only if a new objection arises.
 
 ## Next discriminating steps
 
-For exact denominators separate a law-specific test for eventual invertibility from guarantees uniform over admissible laws.
-Test whether one can detect singularity by the atoms of the independent entries and the algebraic curves charged by their continuous parts.
-The [stacked examples](../claims/Yin_C_F0487_v1.md#statement) show that the existence of a single singular Hermitian evaluation is insufficient for classifying this probability.
-For regularization compare a slow positive denominator parameter with the [input perturbations and Taylor limits](../claims/Yin_C_F0592_v1.md#regularization).
-
-On singular sizes the [nullity estimates](../claims/Yin_C_F0477_v1.md#statement) control a fraction of dimensions.
-They do not control eigenvalues of a general nonnormal output.
-The [independent additive result](../claims/Yin_C_F0478_v1.md#statement) uses a separate color.
-A fixed rank across the star changes alone allows a moving kernel.
-Test whether an enlarged system for the least norm solution can keep its small corrections on fixed sites.
-In that test one must control couplings between the otherwise triangular blocks of the numerator.
-
-Keep the [growth and ordinary potential route](Yin_S_F0040.md#route) separate from the issue of existence of the weak limit.
+On 2026-12-26 the split between convergence and existence of an ordinary inverse led to two separate investigations.
+The [entry support route](Yin_S_F0041.md#route) tests which input laws force singularity on a sequence of sizes, including odd blocks and sparse variable entries.
+The [enlarged inverse route](Yin_S_F0042.md#route) tests nonnormal Moore–Penrose spectra on those singular sizes.
+The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
+For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.
 Curtail restricted mixture and logarithmically modified input cases while working on the original laws.
 The [single-vector alternative](../drafts/Yin_D_F0050.md#limits), [bordered test](../drafts/Yin_D_F0049.md#limits) and [correlated error test](../drafts/Yin_D_F0052.md#relative) are reserve calculations for failures of simultaneous columns, the first direction or matching the leaf observations.
 The [geometric example](../ledger/Yin_L_F0080_v19.md#separated-scales) and [one-factorization counterexample](../ledger/Yin_L_F0080_v20.md#single) still limit the respective earlier approaches.

@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Use the exact-domain spectral test for mean potentials of rational functions. Test which diagonal controls are necessary at a fixed input law and how their almost-sure and mean versions separate. |
+| priority | Determine how singular denominators and diagonal spikes affect the almost-sure and mean test classes beyond the bounded second moment estimates. |
 | parent | [Planar convergence and the prescribed-level obstruction](Yin_S_F0039.md#structural-separation-of-planar-and-prescribed-level-problems) |
 
 ## Mechanism and scope
@@ -52,8 +52,13 @@ The [independent product classification](../claims/Yin_C_F0590_v1.md#statement),
 For every number of distinct factors, the product admits all continuous tests in probability and up to quadratic growth in mean.
 The [rational spectral test](../claims/Yin_C_F0591_v2.md#statement) uses a bounded number of physical sites and controls eigenvalue tails without controlling the inverse norm.
 The [independent re-review](../audits/reviews/Yin_R_F0594_v2.md#finding) checks the corrected Schur identity after the [objection to the initial proof](../audits/reviews/Yin_R_F0594_v1.md#finding).
-Use bounded tuples with unbounded output spectra to test failure of all positive moments on exact samples with densities.
-For bounded growth on bounded tuples test passage to the conditional Taylor probabilities on singular sizes.
-For the diagonal criteria test whether the original one-color input laws already distinguish all necessary conditions, including rare coincidences of moderate spikes.
+The [mean potential criterion](../claims/Yin_C_F0593_v1.md#statement), independently checked in [Yin_R_F0597_v1](../audits/reviews/Yin_R_F0597_v1.md#finding), uses boundedness of the spectral radii on each bounded exact input set, across sizes.
+This characterizes all positive finite disk moments under the given second moment assumptions and supplies sharp power and continuous envelope guarantees by spectral exponent.
+Fixed input laws with densities can give infinite moments even with all raw moments finite.
+
+The [diagonal criteria](../claims/Yin_C_F0594_v1.md#statement), independently checked in [Yin_R_F0598_v1](../audits/reviews/Yin_R_F0598_v1.md#finding), give necessary and sufficient conditions on a given array for every polynomial.
+The [three couplings](../claims/Yin_C_F0594_v1.md#example) show why the single-site exceedance series alone does not determine the almost-sure ordinary potential limit.
+For rational functions under (D-trunc) without moment bounds, test whether spectral growth can be bounded independently of the size of the diagonal.
+Use bounded strict upper inputs first to distinguish growth on orbit directions from growth already detected by commuting tuples.
 For rational functions keep the [reachable pole test](../claims/Yin_C_F0466_v1.md#statement) in view before transferring any upper growth argument.
 For power growth distinguish the [degree bounds](../claims/Yin_C_F0393_v1.md#statement) from the [characteristic exponent of one affine form](../claims/Yin_C_F0467_v1.md#statement).
