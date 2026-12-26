@@ -299,8 +299,8 @@ This proves both assertions.
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Derivative estimate](#statement) | Common prescribed directions, uniformity and linear loss. |
-| statement | [Response estimate](#response) | All fixed degrees and both joint and signed versions of (4). |
+| statement | [Derivative estimate](#statement) | Common prescribed directions, uniformity and linear loss. This includes both forms of the cofactor response bound (4) below. |
+| support | [Response estimate](#response) | All fixed degrees and both joint and signed versions of (4). |
 | argument | [Simultaneous interpolation](#argument) | Whole argument starting with the simultaneous interpolation bound. |
 | support | [Highest weight](#homogeneous) | Square-free derivatives, repeated entries and completion. |
 | support | [Descent](#lower) | New diagonal directions at each lower weight. |
@@ -320,8 +320,8 @@ This proves both assertions.
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Derivative estimate](#statement) | Common prescribed directions, uniformity and linear loss. |
-| statement | [Response estimate](#response) | All fixed degrees and both joint and signed versions of (4). |
+| statement | [Derivative estimate](#statement) | Common prescribed directions, uniformity and linear loss. This includes both forms of the cofactor response bound (4) below. |
+| support | [Response estimate](#response) | All fixed degrees and both joint and signed versions of (4). |
 | argument | [Simultaneous interpolation](#argument) | Whole argument starting with the simultaneous interpolation bound. |
 | support | [Highest weight](#homogeneous) | Square-free derivatives, repeated entries and completion. |
 | support | [Descent](#lower) | New diagonal directions at each lower weight. |

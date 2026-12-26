@@ -296,8 +296,8 @@ The necessary eigenvalue count follows on that same subsequence.
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Test exponents](#statement) | All stated ranges and failures, including the conditional pathwise assertions and the potential consequences. |
-| statement | [Second-moment obstruction](#remaining) | Necessary features of a pathwise failure below one half. |
+| statement | [Test exponents](#statement) | All stated ranges and failures, including the conditional pathwise assertions and the potential consequences. This includes the necessary features of a counterexample at the second logarithmic moment below. |
+| support | [Second-moment obstruction](#remaining) | Necessary features of a pathwise failure below one half. |
 | argument | [Weak limits and invariance](#weak) | Full proof including the projected assumptions and the normal case. |
 | support | [Tails](#transfer) | Singular values, absolute eigenvalues and integrals. |
 | support | [One very large eigenvalue](#spike) | One-site trace witness for each visible matrix polynomial. |
@@ -331,8 +331,8 @@ The necessary eigenvalue count follows on that same subsequence.
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Test exponents](#statement) | All stated ranges and failures, including the conditional pathwise assertions and the potential consequences. |
-| statement | [Second-moment obstruction](#remaining) | Necessary features of a pathwise failure below one half. |
+| statement | [Test exponents](#statement) | All stated ranges and failures, including the conditional pathwise assertions and the potential consequences. This includes the necessary features of a counterexample at the second logarithmic moment below. |
+| support | [Second-moment obstruction](#remaining) | Necessary features of a pathwise failure below one half. |
 | argument | [Weak limits and invariance](#weak) | Full proof including the projected assumptions and the normal case. |
 | support | [Tails](#transfer) | Singular values, absolute eigenvalues and integrals. |
 | support | [One very large eigenvalue](#spike) | One-site trace witness for each visible matrix polynomial. |

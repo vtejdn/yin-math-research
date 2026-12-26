@@ -255,9 +255,9 @@ This gives every value between zero and the sharp upper limit without changing a
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Sharp upper bound](#statement) | All matrix polynomials, unrestricted off-diagonal directions and the Gaussian equality case. |
-| statement | [Exact guarantees](#criteria) | Vanishing criteria uniform over the allowed upper laws with fixed diagonal laws. |
-| statement | [Product example](#example) | An interval of scalar offsets with unchanged diagonal laws. |
+| statement | [Sharp upper bound](#statement) | All matrix polynomials, unrestricted off-diagonal directions and the Gaussian equality case. This includes the exact guarantees and interval of offsets below. |
+| support | [Exact guarantees](#criteria) | Vanishing criteria uniform over the allowed upper laws with fixed diagonal laws. |
+| support | [Product example](#example) | An interval of scalar offsets with unchanged diagonal laws. |
 | argument | [Recentering](#argument) | Whole proof including removal of invisible directions. |
 | support | [Circle estimate](#upper) | Scaling at one level, upper tails and integration. |
 | support | [Sharpness](#attain) | Gaussian reference and the probability, moment and coupling implications. |
@@ -291,9 +291,9 @@ This gives every value between zero and the sharp upper limit without changing a
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Sharp upper bound](#statement) | All matrix polynomials, unrestricted off-diagonal directions and the Gaussian equality case. |
-| statement | [Exact guarantees](#criteria) | Vanishing criteria uniform over the allowed upper laws with fixed diagonal laws. |
-| statement | [Product example](#example) | An interval of scalar offsets with unchanged diagonal laws. |
+| statement | [Sharp upper bound](#statement) | All matrix polynomials, unrestricted off-diagonal directions and the Gaussian equality case. This includes the exact guarantees and interval of offsets below. |
+| support | [Exact guarantees](#criteria) | Vanishing criteria uniform over the allowed upper laws with fixed diagonal laws. |
+| support | [Product example](#example) | An interval of scalar offsets with unchanged diagonal laws. |
 | argument | [Recentering](#argument) | Whole proof including removal of invisible directions. |
 | support | [Circle estimate](#upper) | Scaling at one level, upper tails and integration. |
 | support | [Sharpness](#attain) | Gaussian reference and the probability, moment and coupling implications. |

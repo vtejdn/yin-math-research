@@ -269,8 +269,8 @@ This proves (3).
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Preparation](#statement) | Common scale, channel transform, independent enlarged space and marked graph. |
-| statement | [Comparison](#comparison) | Almost-sure uniform comparison with arbitrary fitted channel matrices in area. |
+| statement | [Preparation](#statement) | Common scale, channel transform, independent enlarged space and marked graph. This includes the full comparison with arbitrary fitted channel matrices below. |
+| support | [Comparison](#comparison) | Almost-sure uniform comparison with arbitrary fitted channel matrices in area. |
 | argument | [Switches](#argument) | Constant channel quotients and rectangular matching. |
 | support | [Shifts](#shifts) | Median fit, real compression, norm cutoff and independent sites. |
 | support | [System](#system) | Square fit, residual coefficients and transformed defect. |
@@ -298,8 +298,8 @@ This proves (3).
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Preparation](#statement) | Common scale, channel transform, enlarged output with an independent auxiliary span and marked graph. |
-| statement | [Comparison](#comparison) | Almost-sure uniform comparison with arbitrary fitted channel matrices in area. |
+| statement | [Preparation](#statement) | Common scale, channel transform, enlarged output with an independent auxiliary span and marked graph. This includes the full comparison with arbitrary fitted channel matrices below. |
+| support | [Comparison](#comparison) | Almost-sure uniform comparison with arbitrary fitted channel matrices in area. |
 | argument | [Switches](#argument) | Full proof through the shift fit, channel system and area comparison, beginning with constant channel quotients and rectangular matching. |
 | support | [Shifts](#shifts) | Median fit, real compression, norm cutoff and independent sites. |
 | support | [System](#system) | Square fit, residual coefficients and transformed defect. |

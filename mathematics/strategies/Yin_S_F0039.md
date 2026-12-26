@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | After [the exact transpose comparison](../claims/Yin_C_F0574_v1.md#statement), test common prescriptions for the two frames when only the ordinary input has a transpose sign. Seek principal deletions with the full exterior scale for an unrestricted correction and distinguish both signs at the last direction. Keep the unmodified laws. |
+| priority | Use the [nonprincipal exterior bound](../claims/Yin_C_F0579_v1.md#different) with [two dependent response frames](../claims/Yin_C_F0576_v1.md#statement). Test the common active slots for a transpose defect of sublinear rank, then at its actual numerical precision. Distinguish the two signs at the last singular direction. |
 
 <a id="structural-separation-of-planar-and-prescribed-level-problems"></a>
 <a id="settled-baselines-across-the-three-contracts"></a>
@@ -114,9 +114,17 @@ Enforce strict branch curtailment: pause adding further restricted entry-mixture
    Where separation fails and those arguments do not suffice, the [bordered calculation](../drafts/Yin_D_F0049.md#border) and [square-zero multiplication test](../drafts/Yin_D_F0049.md#multiplication) remain possible ways to detect the transpose obstruction.
    Resolve the [remaining direction and precision issues](../drafts/Yin_D_F0049.md#limits) before using these tests for the first singular direction.
    The [single factorization counterexample](../ledger/Yin_L_F0080_v20.md#single) motivates using both orders of the resolvent identity.
-   In the [common observation test](../drafts/Yin_D_F0052.md#near) try keeping two separate error coefficient lists and using a common prescribed value for the two auxiliary responses.
+   The [common prescription test](../claims/Yin_C_F0576_v1.md#statement), independently checked in [Yin_R_F0579_v1](../audits/reviews/Yin_R_F0579_v1.md#finding), keeps the two error coefficient lists separately.
+   In particular the [exterior derivative](../claims/Yin_C_F0576_v1.md#change) needs common values only at the tested center.
+   Retain the [correlated error test](../drafts/Yin_D_F0052.md#relative) as an alternative if the leaf observations themselves can be matched.
    In particular distinguish the final index for the two possible signs.
-   When a small-rank correction destroys exact symmetry, test the principal deletion at the full exterior scale and the direction test on the combined span separately.
+   The [two different auxiliary sites](../claims/Yin_C_F0579_v1.md#different), independently checked in [Yin_R_F0582_v1](../audits/reviews/Yin_R_F0582_v1.md#finding), preserve the full exterior product without a signed identity or a joint test.
+   The [deterministic obstruction](../ledger/Yin_L_F0080_v21.md#limit) allows a fixed principal order to miss this product even with many local tests.
+   It leaves the original product law open.
+   Test whether every observable cofactor can be chosen using only active slots, with the remaining columns of the two padded lists held fixed.
+   If a regularized exterior product supplies relative bounds, normalize it on finer disks where the true data still have polynomial degree.
+   For the positive sign, compare the two leading directions through their angle.
+   For the negative sign, test how the [signed inverse criterion](../claims/Yin_C_F0544_v1.md#statement) uses cancellation when that angle is small.
    For [ordinary potentials and unbounded tests](Yin_S_F0040.md#route), distinguish control of the scalar part from the almost-sure weak premise.
 3. *Finite experiments.* The coefficient hierarchy now covers the nonnormal converse as well.
    Curtail further reformulations of that hierarchy.

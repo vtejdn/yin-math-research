@@ -491,10 +491,10 @@ They leave the last projected logarithms and the unmodified Brown convergence pr
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Principal deletion](#statement) | Paired central sites at every active rank and one additional coordinate at odd rank. |
-| statement | [Ordinary transfer](#ordinary) | Parity adjustment, principal approximation and auxiliary estimates in the alternating setting. |
-| statement | [Trial cube](#primary) | Subsequent two-site changes and remaining exterior product. |
-| statement | [All intermediate heights](#heights) | Comparison and grouping at each minor order. |
+| statement | [Principal deletion](#statement) | Paired central sites at every active rank and one additional coordinate at odd rank. This includes parity transfer, both trials and the intermediate heights below. |
+| support | [Ordinary transfer](#ordinary) | Parity adjustment, principal approximation and auxiliary estimates in the alternating setting. |
+| support | [Trial cube](#primary) | Subsequent two-site changes and remaining exterior product. |
+| support | [All intermediate heights](#heights) | Comparison and grouping at each minor order. |
 | argument | [Ordinary construction](#argument) | Whole proof including the parity modification. |
 | support | [One or two stars](#cube) | Common exterior probability and disjoint leaf supports. |
 | support | [Two-site observations](#tests) | Bihomogeneous site bound and designation. |
@@ -550,10 +550,10 @@ They leave the last projected logarithms and the unmodified Brown convergence pr
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Principal deletion](#statement) | Paired central sites at every active rank and one additional coordinate at odd rank. |
-| statement | [Ordinary transfer](#ordinary) | Parity adjustment, principal approximation and auxiliary estimates in the alternating setting. |
-| statement | [Trial cube](#primary) | Subsequent two-site changes and remaining exterior product. |
-| statement | [All intermediate heights](#heights) | Comparison and grouping at each minor order. |
+| statement | [Principal deletion](#statement) | Paired central sites at every active rank and one additional coordinate at odd rank. This includes parity transfer, both trials and the intermediate heights below. |
+| support | [Ordinary transfer](#ordinary) | Parity adjustment, principal approximation and auxiliary estimates in the alternating setting. |
+| support | [Trial cube](#primary) | Subsequent two-site changes and remaining exterior product. |
+| support | [All intermediate heights](#heights) | Comparison and grouping at each minor order. |
 | argument | [Ordinary construction](#argument) | Whole proof including the parity modification. |
 | support | [One or two stars](#cube) | Common exterior probability and disjoint leaf supports. |
 | support | [Two-site observations](#tests) | Bihomogeneous site bound and designation. |

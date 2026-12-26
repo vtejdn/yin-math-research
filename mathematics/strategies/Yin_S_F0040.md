@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether a single diagonal entry can prescribe a growing set of eigenvalues at the second logarithmic moment. For higher moments seek a sharp integral condition on the maximum of a test over expanding disks. |
+| priority | Test exact growth envelopes under bounded average raw second moments, including the critical scale for arbitrary couplings, then separate one-variable spectral growth from effects requiring more than one rare entry. |
 | parent | [Planar convergence and the prescribed-level obstruction](Yin_S_F0039.md#structural-separation-of-planar-and-prescribed-level-problems) |
 
 ## Mechanism and scope
@@ -32,11 +32,13 @@ The [reflection cycle](../claims/Yin_C_F0575_v1.md#cycle) gives a stronger obstr
 
 ## Next discriminating steps
 
-For the [remaining second moment range](../claims/Yin_C_F0575_v1.md#remaining), test interpolation on distinct bounded diagonal values with extremely small connections to a single center.
-Check the full characteristic polynomial, independence and variance at the original normalization, and almost-sure weak convergence along the same exceptional sizes.
-If this permits arbitrary repeated roots, test the exact growth class for individual functions, including the conjugation symmetry of a product of two Hermitian matrices.
+The [prescribed spectral block](../claims/Yin_C_F0577_v1.md#statement), independently checked in [Yin_R_F0580_v1](../audits/reviews/Yin_R_F0580_v1.md#finding), gives a counterexample throughout the [remaining second moment range](../claims/Yin_C_F0575_v1.md#remaining).
+It classifies individual almost-sure tests for the two indicated products and includes [probability failures below the first moment](../claims/Yin_C_F0577_v1.md#lower).
+The [growth envelope table](../claims/Yin_C_F0578_v2.md#individual) now distinguishes cancellation on a finite spectrum from integrability against the mean probabilities.
+Its [corrected case](../claims/Yin_C_F0578_v2.md#mean) allows an exceptional diagonal with undefined expectation, as permitted by the stated diagonal log moment condition.
 
-For higher moments compare a necessary summability condition from one large eigenvalue with the cost of a convex majorant of the test as a function of log radius.
-Determine whether the majorant can be chosen without changing that condition.
+For higher moments the [integral criterion](../claims/Yin_C_F0578_v2.md#statement) is sharp for each matrix polynomial with a visible direction, with the almost-sure weak premise where indicated.
+The [independent re-review](../audits/reviews/Yin_R_F0581_v2.md#finding) confirms the full scope and resolves the [original objections](../audits/reviews/Yin_R_F0581_v1.md#finding).
+For bounded raw second moments, test a majorant that is concave in the squared singular value and comparable to a convex function of its logarithm.
 For rational functions keep the [reachable pole test](../claims/Yin_C_F0466_v1.md#statement) in view before transferring any upper growth argument.
 For power growth distinguish the [degree bounds](../claims/Yin_C_F0393_v1.md#statement) from the [characteristic exponent of one affine form](../claims/Yin_C_F0467_v1.md#statement).

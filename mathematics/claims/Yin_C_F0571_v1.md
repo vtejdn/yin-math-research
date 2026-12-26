@@ -464,8 +464,8 @@ No persistence of exact symmetry under Gaussian perturbation is asserted.
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [All indices](#statement) | Strict comparison and full projected exponents under either hypothesis. |
-| statement | [Application](#assembly) | Exact, nonzero projective and perturbation conclusions under the indicated block tests. |
+| statement | [All indices](#statement) | Strict comparison and full projected exponents under either hypothesis. This includes the realization consequences below. |
+| support | [Application](#assembly) | Exact, nonzero projective and perturbation conclusions under the indicated block tests. |
 | argument | [Descending induction](#argument) | Whole proof including both choices of coordinates and all disk tests. |
 | support | [Cofactors](#disk) | Disk criterion, gradient and two groups of coordinates. |
 | support | [Primary event](#primary) | Member hypotheses, exterior scales and common pivot. |
@@ -524,8 +524,8 @@ No persistence of exact symmetry under Gaussian perturbation is asserted.
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [All indices](#statement) | Strict comparison and full projected exponents under either hypothesis. |
-| statement | [Application](#assembly) | Exact, nonzero projective and perturbation conclusions under the indicated block tests. |
+| statement | [All indices](#statement) | Strict comparison and full projected exponents under either hypothesis. This includes the realization consequences below. |
+| support | [Application](#assembly) | Exact, nonzero projective and perturbation conclusions under the indicated block tests. |
 | argument | [Descending induction](#argument) | Whole proof including both choices of coordinates and all disk tests. |
 | support | [Cofactors](#disk) | Disk criterion, gradient and two groups of coordinates. |
 | support | [Primary event](#primary) | Member hypotheses, exterior scales and common pivot. |

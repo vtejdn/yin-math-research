@@ -555,9 +555,9 @@ No energy lower bound on the other marked letters enters this argument.
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Strict comparison](#statement) | All invertible sizes at minimum active rank one. |
-| statement | [Realizations](#assembly) | Affine consequences and marked matrix expressions. |
-| statement | [Common divisors](#generic) | Generic coefficient criterion. |
+| statement | [Strict comparison](#statement) | All invertible sizes at minimum active rank one. This includes the realization consequences and generic coefficient criterion below. |
+| support | [Realizations](#assembly) | Affine consequences and marked matrix expressions. |
+| support | [Common divisors](#generic) | Generic coefficient criterion. |
 | argument | [Coordinates](#argument) | Whole proof from the sign reduction through the common divisor argument. |
 | support | [Elimination](#scalar) | Single-point Moore–Penrose equations. |
 | support | [Scales](#schedule) | Simultaneous thresholds and order of all schedules. |
@@ -624,9 +624,9 @@ No energy lower bound on the other marked letters enters this argument.
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Strict comparison](#statement) | All invertible sizes at minimum active rank one. |
-| statement | [Realizations](#assembly) | Affine consequences and marked matrix expressions. |
-| statement | [Common divisors](#generic) | Generic coefficient criterion. |
+| statement | [Strict comparison](#statement) | All invertible sizes at minimum active rank one. This includes the realization consequences and generic coefficient criterion below. |
+| support | [Realizations](#assembly) | Affine consequences and marked matrix expressions. |
+| support | [Common divisors](#generic) | Generic coefficient criterion. |
 | argument | [Coordinates](#argument) | Whole proof from the sign reduction through the common divisor argument. |
 | support | [Elimination](#scalar) | Single-point Moore–Penrose equations. |
 | support | [Scales](#schedule) | Simultaneous thresholds and order of all schedules. |
