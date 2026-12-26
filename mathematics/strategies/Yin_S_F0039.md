@@ -55,7 +55,11 @@ Enforce strict branch curtailment: pause adding further restricted entry-mixture
 2. *Rate-free proof test:* [Yin_C_F0536_v1](../claims/Yin_C_F0536_v1.md#statement), checked in [Yin_R_F0539_v1](../audits/reviews/Yin_R_F0539_v1.md#finding), resolves the [one-channel proposal](../ledger/Yin_L_F0080_v17.md#target).
    In a block with a rank-one noise coefficient, persistent alignment requires negative transpose signs for the entire pencil with the same site phases on every active input.
    For a marked polynomial the necessary algebraic identities include all the words tested in [the contraction argument](../claims/Yin_C_F0536_v1.md#letter).
-   Compare the residual in the compatible case to the signed minors of [Yin_C_F0422_v2](../claims/Yin_C_F0422_v2.md#statement), allowing arbitrarily small input defects and odd ordinary dimensions.
+   The [bounded-rank skew determinant comparison](../claims/Yin_C_F0544_v1.md#statement), checked in [Yin_R_F0547_v1](../audits/reviews/Yin_R_F0547_v1.md#finding), removes the parity factor by signed minors, even across a singular principal block.
+   For ranks one and two the remaining test consists of a skew pairing and a directional principal minor of order two.
+   The [numerical preparation](../claims/Yin_C_F0545_v1.md#statement), checked in [Yin_R_F0548_v1](../audits/reviews/Yin_R_F0548_v1.md#finding), permits joint estimation of ordinary and transpose responses at an arbitrary defect scale, subject to the residual bound in a common orientation.
+   Test the skew pairing by comparing pivot columns and the principal minors by transporting a symmetric inverse column between two pivots.
+   Both estimates must retain the scale of the defect even when it is arbitrarily small.
    For higher rank the next case has fewer small directions than the active rank.
    Deleting that many channels leaves the central star in the remaining matrix, so the common linear response used at equal rank no longer follows.
    The local minor estimates now apply to any fixed number of forced columns whose forcing sites are outside the reserved interval and whose normalized residuals vanish elsewhere.
