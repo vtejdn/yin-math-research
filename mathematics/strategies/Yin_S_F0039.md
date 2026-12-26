@@ -81,6 +81,7 @@ Its central remaining question concerns nonnormal outputs on singular samples of
 For the original realization with a nonconstant strict numerator, [the middle comparison](../claims/Yin_C_F0621_v1.md#statement) and [the fixed cutoff](../claims/Yin_C_F0625_v1.md#statement) reduce this question to a fixed number of singular logarithms even with unbounded sublinear nullity.
 The comparison uses local oscillations after centering.
 Under [separation from signed transposes](../claims/Yin_C_F0561_v1.md#statement), this now yields [all-size convergence in probability](../claims/Yin_C_F0633_v1.md#statement) in this regime.
+If at least one active letter is absent from the denominator, the [mixed derivative argument](../claims/Yin_C_F0637_v1.md#statement) now gives almost sure convergence in the same regime.
 For arbitrary flags test [the common determinant after a logarithmic rank reduction](../claims/Yin_C_F0632_v1.md#statement), which retains cancellations between equivalent factors.
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.

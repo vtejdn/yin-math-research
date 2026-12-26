@@ -98,7 +98,17 @@ It does not give a failure of spectral convergence.
 
 For a rank-one letter absent from the denominator, the [mixed derivative](../claims/Yin_C_F0634_v1.md#statement) removes both unspecified responses involving changed leaves.
 This uses the two matching equations at the original member, as verified in [R638](../audits/reviews/Yin_R_F0638_v1.md#finding).
-Test the ratios of the two pivot coordinates to their full observed norms, the recovery of the original coordinate after the extra directions and the possibility of larger channel rank.
+The [higher rank formula](../claims/Yin_C_F0636_v1.md#statement), checked in [R640](../audits/reviews/Yin_R_F0640_v1.md#finding), preserves this cancellation at any fixed rank.
+Both factors depending on the edge weights must be complex linear separately.
+The [prescribed-coordinate estimate](../claims/Yin_C_F0635_v1.md#statement), checked in [R639](../audits/reviews/Yin_R_F0639_v1.md#finding), allows the matching directions at one center to fill a subspace.
+The directions can have zero first coordinate provided every row normalized on that coordinate has a sufficiently large restriction at most centers.
+Together with the [relative bounds on both observed vectors](../claims/Yin_C_F0637_v1.md#relative) this gives [almost sure convergence on the full sequence](../claims/Yin_C_F0637_v1.md#statement) for the separated strict numerator when at least one active letter is absent from the denominator.
+The [independent review](../audits/reviews/Yin_R_F0641_v1.md#finding) also verifies the dimension and area estimates for the final passage from the scalar probes to convergence.
+
+For transposition with a fixed sign, test one common source in the symmetric case and two independent sources in the alternating case.
+The latter requires comparing two columns on two sites to the full observed columns.
+When every active letter occurs in the denominator the matching conditions must also account for the paired denominator equations.
+In both cases retain the original arrays and the Moore–Penrose convention at every size.
 
 ## Repeated factors in a reducible numerator
 

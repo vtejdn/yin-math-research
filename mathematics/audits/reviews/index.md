@@ -2536,6 +2536,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0636](Yin_R_F0636_v1.md#finding) | Independent review of the logarithmic cutoff with equivalent factors, successive bounded-order tests and absolute detection. | [v1](Yin_R_F0636_v1.md) |
 | [Yin_R_F0637](Yin_R_F0637_v1.md#finding) | Independent review of convergence in probability for separated single-block numerators on all singular and exact array sizes. | [v1](Yin_R_F0637_v1.md) |
 | [Yin_R_F0638](Yin_R_F0638_v1.md#finding) | Independent review of the mixed derivative for a marked coefficient of rank one and the estimate on the first coordinate. | [v1](Yin_R_F0638_v1.md) |
+| [Yin_R_F0639](Yin_R_F0639_v1.md#finding) | Independent review of the prescribed coordinate from level-dependent kernels on marked pairs. | [v1](Yin_R_F0639_v1.md) |
+| [Yin_R_F0640](Yin_R_F0640_v1.md#finding) | Independent review of the mixed derivative at arbitrary rank with factorwise complex linearity and finite polynomial choices. | [v1](Yin_R_F0640_v1.md) |
+| [Yin_R_F0641](Yin_R_F0641_v1.md#finding) | Independent review of almost sure convergence with a marked letter of any rank outside the denominator. | [v1](Yin_R_F0641_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
