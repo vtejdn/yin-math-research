@@ -58,7 +58,21 @@ Fixed input laws with densities can give infinite moments even with all raw mome
 
 The [diagonal criteria](../claims/Yin_C_F0594_v1.md#statement), independently checked in [Yin_R_F0598_v1](../audits/reviews/Yin_R_F0598_v1.md#finding), give necessary and sufficient conditions on a given array for every polynomial.
 The [three couplings](../claims/Yin_C_F0594_v1.md#example) show why the single-site exceedance series alone does not determine the almost-sure ordinary potential limit.
-For rational functions under (D-trunc) without moment bounds, test whether spectral growth can be bounded independently of the size of the diagonal.
-Use bounded strict upper inputs first to distinguish growth on orbit directions from growth already detected by commuting tuples.
+For rational functions under (D-trunc) without diagonal moment bounds, the [commuting part test](../claims/Yin_C_F0611_v1.md#statement), independently reviewed in [Yin_R_F0613_v1](../audits/reviews/Yin_R_F0613_v1.md#finding), allows the whole diagonal to be arbitrarily large.
+A bounded number of auxiliary sites per large perturbation eigenvalue controls the denominator along the [interpolation](../claims/Yin_C_F0611_v1.md#step).
+The [resulting moment criterion](../claims/Yin_C_F0613_v1.md#statement), independently reviewed in [Yin_R_F0616_v1](../audits/reviews/Yin_R_F0616_v1.md#finding), applies to exact successes and both Taylor prescriptions.
+The test is necessary even with a common upper law and deterministic diagonals.
+An [example at every rational exponent](../claims/Yin_C_F0613_v1.md#sharpness) uses two colors, so the resulting table gives sharp guarantees by exponent even when admissible growth must be independent of all commuting inputs.
+At a singular denominator the Moore–Penrose convention can have different spectra from all nearby exact evaluations.
+The [action equations for a fixed expression](../claims/Yin_C_F0615_v1.md#statement), independently reviewed in [R617](../audits/reviews/Yin_R_F0617_v1.md#finding), test all ranks including singular samples at bounded sizes.
+For fixed laws this gives the [necessary and sufficient disk moment test](../claims/Yin_C_F0616_v1.md#statement) for a single prescribed denominator, independently checked in [R622](../audits/reviews/Yin_R_F0622_v1.md#finding).
+The [exact zero example](../claims/Yin_C_F0616_v1.md#difference) fails this test on a bounded set of singular inputs in both free inverse regimes.
+The [maximal rank increase](../claims/Yin_C_F0618_v1.md#gain) allows a common coefficient in determinant interpolation even when a direct perturbation changes the rank.
+The [resulting bound](../claims/Yin_C_F0618_v1.md#statement), independently reviewed in [R620](../audits/reviews/Yin_R_F0620_v1.md#finding), uses the perturbation singular values alone at every exponent admissible for the radius, including the least one.
+The [grid obstruction](../claims/Yin_C_F0611_v1.md#obstruction) concerns many simultaneous actions, so the final comparison in this interpolation uses successive rank-one changes.
+The [nested criterion](../claims/Yin_C_F0620_v1.md#statement), independently reviewed in [R624](../audits/reviews/Yin_R_F0624_v1.md#finding), applies this estimate through the system of equations for any given expression.
+This closes the disk moment test under fixed input laws.
+For arrays, the all-rank radius test together with weak convergence in probability is equivalent to the universal disk moment guarantee.
+The separate weak question on singular samples belongs to the [enlarged inverse route](Yin_S_F0042.md#remaining-array-question).
 For rational functions keep the [reachable pole test](../claims/Yin_C_F0466_v1.md#statement) in view before transferring any upper growth argument.
 For power growth distinguish the [degree bounds](../claims/Yin_C_F0393_v1.md#statement) from the [characteristic exponent of one affine form](../claims/Yin_C_F0467_v1.md#statement).

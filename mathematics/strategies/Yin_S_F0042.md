@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Determine how to recover the decisive bordered determinant for atomic laws and for variable nullity. |
+| priority | Control the determinant on singular samples in heterogeneous arrays when the kernel moves and the nullity may grow. |
 | parent | [Planar convergence and the prescribed-level obstruction](Yin_S_F0039.md#structural-separation-of-planar-and-prescribed-level-problems) |
 
 ## Why the singular sizes require a separate comparison
@@ -41,10 +41,31 @@ It uses one fixed odd tuple of minimum nullity and an [even principal matrix wit
 A [conditional sublevel bound](../claims/Yin_C_F0599_v1.md#substitution) transfers the disconnected lower bound to the actual stars for both determinants.
 The odd-dimensional projected volumes then have sublinear logarithmic loss.
 For atoms the determinant can vanish on the product of the available outcomes even if the disconnected value is nonzero.
-The [fixed-index estimate](../claims/Yin_C_F0604_v1.md#statement), independently checked in [Yin_R_F0608_v1](../audits/reviews/Yin_R_F0608_v1.md#finding), gives a polynomial inverse bound at the even prefix and the exact positive singular count on a single obstructed strict block at odd sizes.
-For several interacting singular factors, test maximal minors of the last-site Schur complement.
-Separate the polynomial functions of the old inputs before applying small interval estimates.
-The relevant rank may be tested with arbitrarily long products only if shorter observations do not affect the maximal rank on their translates.
-For atoms and unrestricted arrays keep the [middle prescription](../drafts/Yin_D_F0063.md#direct) as a distinct way to test the same enlarged system.
-It requires simultaneous selection of the relevant minors and a loss estimate at the actual nullity, which need not be bounded.
-Check these conditions before using any singular-size argument as a general theorem.
+The [fixed-index estimate](../claims/Yin_C_F0604_v1.md#statement), independently checked in [Yin_R_F0608_v1](../audits/reviews/Yin_R_F0608_v1.md#finding), bounds the inverse on the even prefix at the original normalization.
+
+## Fixed entry laws including atoms
+
+The proof for multiple singular factors uses the last Schur complement.
+The [inverse block decomposition](../claims/Yin_C_F0607_v1.md#statement) separates polynomial entries and the first variation from imaginary letters with random diagonals.
+The [interval tests](../claims/Yin_C_F0608_v1.md#statement) and [frequency bound](../claims/Yin_C_F0609_v1.md#statement) then apply mixed differences to remove the polynomial terms.
+The independent checks are [R611](../audits/reviews/Yin_R_F0611_v1.md#finding), [R612](../audits/reviews/Yin_R_F0612_v1.md#finding) and [R615](../audits/reviews/Yin_R_F0615_v1.md#finding).
+The [finite odd minimum](../claims/Yin_C_F0612_v1.md#statement) is taken over real spans, so attaining it on actual samples requires the separate [probability argument](../claims/Yin_C_F0610_v1.md#statement).
+These steps passed independent review in [R614](../audits/reviews/Yin_R_F0614_v1.md#finding) and [R618](../audits/reviews/Yin_R_F0618_v1.md#finding).
+
+For each fixed realization with injective free denominator, the [all-size theorem](../claims/Yin_C_F0614_v1.md#statement) now gives the ordinary potential and Brown limit under the full fixed laws, including singular odd samples.
+The [independent review](../audits/reviews/Yin_R_F0619_v1.md#finding) verifies both nullities and the identity using products of positive singular values.
+The [rectangular reduction](../claims/Yin_C_F0617_v1.md#statement), checked in [R621](../audits/reviews/Yin_R_F0621_v1.md#finding), preserves rank even if a positive fraction of the singular values vanish.
+The [finite equations for nested expressions](../claims/Yin_C_F0619_v1.md#argument) reduce rank and positive logarithms to two rectangular systems without taking ordinary inverses at any node.
+The [full fixed-law conclusion](../claims/Yin_C_F0619_v1.md#statement), checked in [R623](../audits/reviews/Yin_R_F0623_v1.md#finding), includes nonnormal square outputs and singular inputs to each inverse even on the free side.
+Odd finitary rank corrections may have either sign because the two square rank losses are subtracted.
+
+## Remaining array question
+
+A growing nullity and singular vectors that move with each star can occur in the same calculation.
+The [coordinate comparison](../drafts/Yin_D_F0063.md#coordinates) gives a sublinear loss on any single sample.
+The [middle prescription](../drafts/Yin_D_F0063.md#direct) would also need control of minors across the selected alternatives.
+First reduce the number of positive inverse logarithms that need this control.
+Test projected inverse equations with independent Gaussian sources by keeping the equations for both kernel projections during each row exposure.
+For a nonconstant strict numerator a controlled observation must retain the middle coordinates despite arbitrarily large constant-channel solutions.
+For a reducible numerator determine which of these observations can be made on an individual strict factor before comparing the whole determinant.
+Keep these as separate tests until the estimates and their joint exceptional sets are established.

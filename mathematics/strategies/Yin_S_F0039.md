@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Classify the exact domain by entry supports and parity. Test a least norm solution on singular sizes and which growth hypotheses survive on each domain. |
+| priority | Determine weak convergence on singular heterogeneous samples and compare ordinary moments under the exact and Moore–Penrose conventions. |
 
 <a id="structural-separation-of-planar-and-prescribed-level-problems"></a>
 <a id="settled-baselines-across-the-three-contracts"></a>
@@ -74,7 +74,10 @@ Keep the earlier slow-decay probe in reserve only if a new objection arises.
 
 On 2026-12-26 the split between convergence and existence of an ordinary inverse led to two separate investigations.
 The [entry support route](Yin_S_F0041.md#route) tests which input laws force singularity on a sequence of sizes, including odd blocks and sparse variable entries.
-The [enlarged inverse route](Yin_S_F0042.md#route) tests nonnormal Moore–Penrose spectra on those singular sizes.
+The [enlarged inverse route](Yin_S_F0042.md#route) gives [all-size Moore–Penrose convergence](../claims/Yin_C_F0614_v1.md#statement) for fixed entry laws by the [positive singular products](../claims/Yin_C_F0614_v1.md#argument).
+The [nested theorem](../claims/Yin_C_F0619_v1.md#statement) covers even rectangular inverse nodes with a free kernel.
+It computes two ranks of affine systems before passing to the logarithms.
+Its central remaining question concerns nonnormal outputs on singular samples of heterogeneous arrays.
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.
 Curtail restricted mixture and logarithmically modified input cases while working on the original laws.

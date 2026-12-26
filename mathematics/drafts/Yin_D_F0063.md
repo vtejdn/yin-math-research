@@ -720,3 +720,46 @@ In particular (4) starts only once the leaf observation is available and does no
 For a reducible numerator one must also identify enough observed quotients to control all moving blocks.
 Finally the losses must be summed at the actual cutoff of (3) or that cutoff reduced, with summable failure at fixed tolerance to permit every coupling.
 These limitations leave the general weak convergence question open and give no counterexample to it.
+
+<a id="coordinates"></a>
+## Comparing coordinate borders with moving kernels
+
+The [positive product identity](../claims/Yin_C_F0614_v1.md#argument) permits a further test of these deletions.
+Here we compare two coordinate minors on the same sample.
+This is an exploratory alternative, including the last-site calculation from the fixed-law investigation of 2026-12-26.
+The [reviewed fixed-law proof](../claims/Yin_C_F0614_v1.md#comparison) uses the singular products directly.
+
+In (1) choose \(U,V\) to be coordinate isometries on lists \(I,J\) of \(k\) coordinates each.
+Use \(A_E,H_E\) in the order of the [two affine matrices](../claims/Yin_C_F0599_v1.md#border).
+Write \(U_K,U_L\) for isometries onto \(K,L\).
+For \(P=A_0,H_0(z)\), at levels with \(R-z\) invertible, write \(P_E\) for the corresponding bordered matrix.
+Then
+\[
+           |\det P_E|= d_+(P)\,
+             |\det(U_K^*U)|\,|\det(V^*U_L)| ,                         \tag{15}
+\]
+where \(d_+(P)\) is the product over positive singular values.
+Indeed the left and right kernels of \(P\) are exactly \(K,L\) in the first and last groups.
+Use singular bases of \(P\).
+A determinant term using fewer than \(k\) border columns vanishes by rank, and one using more vanishes by the rank of the border.
+In the term using \(k\), all the other columns must come from the positive singular values.
+The remaining determinant is that of \(U_K^*U V^*U_L\).
+In the coordinate bases the same expansion shows that the bordered determinant equals up to sign the full minor deleting the specified rows and columns.
+Thus the **same** coordinate lists optimize both moduli at every such level.
+They also work at all other levels in the polynomial identity (8) of the cited calculation when transverse.
+By Cauchy–Binet the squares of the first factor after \(d_+(P)\) sum to one over row lists, and likewise for the second over column lists, each in increasing order.
+Consequently the optimal loss in the logarithm is at most \(\log\binom{qn}{k}=o(n)\) when \(k=o(n)\).
+
+In the fixed-law case, consider the odd sizes and one nonshrunk level with a witness in the [odd test](../claims/Yin_C_F0614_v1.md#exceptional).
+Use \(N\) for full size and \(W\) for the even prefix at its ambient normalization.
+The [last-site lower bound](../claims/Yin_C_F0610_v1.md#statement) for each unbordered pencil gives an order-\((p'-k)\) minor of its last Schur complement of modulus at least \(N^{-C}\), where \(p'\) is its order in channels.
+It extends to a full minor retaining all old rows and columns of modulus at least \(N^{-C}|\det P(W)|\).
+The \(k\) deleted rows and columns must lie in the two kernel groups, since deletion restricts injectively on the two kernels and these have dimension \(k\).
+By (15) one can use the best lists restricted to those groups at the last site for both comparisons.
+Every such bordered determinant is bounded above by \(N^C|\det P(W)|\) eventually, since the prefix inverse and hence the final Schur complement have polynomial norms.
+Alternatively one can use the numerator's own lower bound with the denominator's upper bound at that choice of border, and exchange the roles for the other inequality.
+Triangularity cancels both copies of the adjoint determinant, giving the logarithmic error in (2) of the fixed-law theorem.
+
+For triangular arrays the full coordinate choice in (15) can depend on all entries.
+A maximizer at one sample need not be transverse after a change of stars.
+The calculation alone does not give a predetermined coordinate set or a rate uniform over the needed product of alternatives.

@@ -2497,6 +2497,20 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0608](Yin_R_F0608_v1.md#finding) | Polynomial inverse bounds at the original normalization and the one-coordinate deletion at odd strict alternating blocks. | [v1](Yin_R_F0608_v1.md) |
 | [Yin_R_F0609](Yin_R_F0609_v1.md#finding) | Isolated colors with small diagonals, uniform pivot maps and the two parity tests at a growing border. | [v1](Yin_R_F0609_v1.md) |
 | [Yin_R_F0610](Yin_R_F0610_v1.md#finding) | Bounded isolation count for some coupling, the diagonal contribution to singularity and sharp thresholds for fixed decay rates. | [v1](Yin_R_F0610_v1.md) |
+| [Yin_R_F0611](Yin_R_F0611_v1.md#finding) | Paired products at the last site, polynomial and specialized row reductions and the scaled quotient observation. | [v1](Yin_R_F0611_v1.md) |
+| [Yin_R_F0612](Yin_R_F0612_v1.md#finding) | Independent review of the two scaled inverse observations, polynomial bounds and small singular counts. | [v1](Yin_R_F0612_v1.md) |
+| [Yin_R_F0613](Yin_R_F0613_v1.md#finding) | Independent review of the commuting perturbation test, spectral tail estimate and grid obstruction. | [v1](Yin_R_F0613_v1.md) |
+| [Yin_R_F0614](Yin_R_F0614_v1.md#finding) | Independent review of the finite algebraic test for the smallest odd nullity. | [v1](Yin_R_F0614_v1.md) |
+| [Yin_R_F0615](Yin_R_F0615_v1.md#finding) | Independent review of the simultaneous frequency estimate with two orientations, mixed differences and polynomial terms. | [v1](Yin_R_F0615_v1.md) |
+| [Yin_R_F0616](Yin_R_F0616_v1.md#finding) | Independent review of the universal mean potential test under diagonal truncation, including the growth bounds and sharpness. | [v1](Yin_R_F0616_v1.md) |
+| [Yin_R_F0617](Yin_R_F0617_v1.md#finding) | Independent review of the finite spectral tests and tails for nested Moore–Penrose expressions. | [v1](Yin_R_F0617_v1.md) |
+| [Yin_R_F0618](Yin_R_F0618_v1.md#finding) | Independent review of almost sure minimum nullity and logarithms of all positive singular values in the fixed-law model. | [v1](Yin_R_F0618_v1.md) |
+| [Yin_R_F0619](Yin_R_F0619_v1.md#finding) | Independent review of the all-size Moore–Penrose Brown theorem for a fixed affine realization at fixed laws. | [v1](Yin_R_F0619_v1.md) |
+| [Yin_R_F0620](Yin_R_F0620_v1.md#finding) | Independent review of spectral tails for a rectangular Moore–Penrose realization under commuting perturbations. | [v1](Yin_R_F0620_v1.md) |
+| [Yin_R_F0621](Yin_R_F0621_v1.md#finding) | Independent review of the rectangular rank formula, finite odd test and positive singular logarithms. | [v1](Yin_R_F0621_v1.md) |
+| [Yin_R_F0622](Yin_R_F0622_v1.md#finding) | Independent review of the fixed-law criterion for Moore–Penrose disk moments and the common atomic counterexamples. | [v1](Yin_R_F0622_v1.md) |
+| [Yin_R_F0623](Yin_R_F0623_v1.md#finding) | Independent review of all-size Brown convergence, signed rank corrections and fixed levels for nested expressions. | [v1](Yin_R_F0623_v1.md) |
+| [Yin_R_F0624](Yin_R_F0624_v1.md#finding) | Independent review of nested disk moments and growth classes with the separate weak convergence hypothesis on arrays. | [v1](Yin_R_F0624_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
