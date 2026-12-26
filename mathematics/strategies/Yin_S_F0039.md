@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Check the last negative direction by testing two pivot columns against extra sources. Assemble all signed and separated cases on the original arrays, and test regularizations at singular denominators. |
+| priority | Test how to recover a nonnormal Moore–Penrose output on singular sizes and which diagonal controls remain necessary for ordinary potentials. Verify the joint signed proof and keep exact and regularized domains distinct. |
 
 <a id="structural-separation-of-planar-and-prescribed-level-problems"></a>
 <a id="settled-baselines-across-the-three-contracts"></a>
@@ -29,14 +29,14 @@ On triangular arrays, [Yin_C_F0418_v6](../claims/Yin_C_F0418_v6.md#statement) es
 
 ## Central obstruction and test
 
-For the unmodified arrays the remaining comparison concerns a strictly expanding diagonal block of the numerator over a finite extension of \(\mathbb C(z)\).
+For the unmodified arrays the decisive comparison concerns a strictly expanding diagonal block of the numerator over a finite extension of \(\mathbb C(z)\).
 At field-invertible sizes its log determinant divided by \(n\), less its free counterpart with the same channel weight, must be independent of the level and the sheet up to vanishing local norm error.
 A scalar of arbitrary size is harmless for the roots.
 The [original summability test](../claims/Yin_C_F0510_v1.md#statement) expresses the obstruction by a small number of inverse singular logarithms.
 One cannot conclude from a small one-size probability alone.
 The [conditional product test](../ledger/Yin_L_F0080_v18.md#product) rules out one simple sparse trigger.
 
-The [full rank-one theorem](../claims/Yin_C_F0560_v1.md#statement), independently checked in [Yin_R_F0563_v1](../audits/reviews/Yin_R_F0563_v1.md#finding), proves this comparison whenever a noise coefficient has rank one for every choice of auxiliary coefficients and entry directions.
+The [full rank-one theorem](../claims/Yin_C_F0560_v1.md#statement), independently checked in [Yin_R_F0563_v1](../audits/reviews/Yin_R_F0563_v1.md#finding), proves this comparison whenever a noise coefficient has rank one, with arbitrary choices of auxiliary coefficients and entry directions.
 The [first derivative bound](../claims/Yin_C_F0570_v1.md#statement), independently checked in [Yin_R_F0573_v1](../audits/reviews/Yin_R_F0573_v1.md#finding), controls a derivative at the precision of the original corner bound with the excluded forms fixed before the linear data.
 Its [response consequence](../claims/Yin_C_F0570_v1.md#response) differentiates with respect to extra coordinates, using the two orders of the resolvent identity, and leaves the original member's observations in both slots of the quotient.
 The [full projection in descending order](../claims/Yin_C_F0571_v1.md#statement), independently checked in [Yin_R_F0574_v1](../audits/reviews/Yin_R_F0574_v1.md#finding), verifies all auxiliary surjections on one member and removes every term under separation or exact ordinary symmetry with the stated coordinates.
@@ -60,22 +60,28 @@ At the first index a linear combination depending on the Boolean variables can e
 The positive sign then gives the full centered comparison even for arbitrarily slow approach to the signed laws.
 At the negative sign two nearly equal leading columns can cancel in the available test.
 
+The [negative comparison](../claims/Yin_C_F0589_v1.md#statement), independently checked in [Yin_R_F0592_v1](../audits/reviews/Yin_R_F0592_v1.md#finding), differentiates the difference of the two normalized pivot columns against extra sources.
+Estimating the coefficients on a common kernel and then recovering the full residual avoids the extra inverse norm in the [capped alternative](../ledger/Yin_L_F0080_v23.md#cap).
+The [planar theorem](../claims/Yin_C_F0592_v1.md#statement), independently checked in [Yin_R_F0595_v1](../audits/reviews/Yin_R_F0595_v1.md#finding), combines the cases by deterministic intervals, for every fixed matrix polynomial and all the indicated affine realizations.
+It proves [summability at each fixed tolerance](../claims/Yin_C_F0592_v1.md#uniform) on the original input arrays under qualitative decay.
+There is no further rate or coupling problem for this weak limit.
+The argument uses exact sizes and nonzero numerator events separately, and allows both full-sequence prescriptions in the theorem.
+The same reasoning does not test a single prescribed shift.
+Keep the earlier slow-decay probe in reserve only if the joint proof fails an independent check.
+
 ## Next discriminating steps
 
-For that remaining sign, differentiate the difference of the two normalized pivot columns against extra sources.
-Check the rank estimates first on the subspace where the desired functional and the central observations vanish.
-The decisive issue is whether one can recover one prescribed combination with costs independent of the norm of the deleted inverse.
-A positive answer should give the [signed inverse test](../claims/Yin_C_F0544_v1.md#statement), then the strict comparison.
-Check this argument independently before using it in the full assembly.
-For the assembly, treat subsequences of positive phase distance and of distance tending to zero, and use [deterministic intervals](../claims/Yin_C_F0557_v1.md#argument) to avoid a choice depending on the sample.
-A universal pathwise result would imply summability at each fixed tolerance by choosing independent sizes.
+For exact denominators separate a law-specific test for eventual invertibility from guarantees uniform over admissible laws.
+Test whether one can detect singularity by the atoms of the independent entries and the algebraic curves charged by their continuous parts.
+The [stacked examples](../claims/Yin_C_F0487_v1.md#statement) show that the existence of a single singular Hermitian evaluation is insufficient for classifying this probability.
+For regularization compare a slow positive denominator parameter with the [input perturbations and Taylor limits](../claims/Yin_C_F0592_v1.md#regularization).
 
-For denominators retain the exact, projective and regularized domains of the [realization theorem](../claims/Yin_C_F0418_v6.md#statement).
-On singular sizes test whether changes on finitely many stars can keep the denominator rank and allow comparison of the first surviving determinant coefficient in a positive regularization parameter.
-The [nullity estimates](../claims/Yin_C_F0477_v1.md#statement) by themselves control a fraction of dimensions.
+On singular sizes the [nullity estimates](../claims/Yin_C_F0477_v1.md#statement) control a fraction of dimensions.
 They do not control eigenvalues of a general nonnormal output.
 The [independent additive result](../claims/Yin_C_F0478_v1.md#statement) uses a separate color.
-If rank preservation fails, identify which regularization can use the full strict comparison without conditioning on a kernel.
+A fixed rank across the star changes alone allows a moving kernel.
+Test whether an enlarged system for the least norm solution can keep its small corrections on fixed sites.
+In that test one must control couplings between the otherwise triangular blocks of the numerator.
 
 Keep the [growth and ordinary potential route](Yin_S_F0040.md#route) separate from the issue of existence of the weak limit.
 Curtail restricted mixture and logarithmically modified input cases while working on the original laws.

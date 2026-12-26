@@ -2458,6 +2458,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0589](Yin_R_F0589_v1.md#finding) | Independent review of the signed field preparation and the exact common values at every numerical scale. | [v1](Yin_R_F0589_v1.md) |
 | [Yin_R_F0590](Yin_R_F0590_v1.md#finding) | Independent review of the descending projections with exact common observations and the positive signed limit. | [v1](Yin_R_F0590_v1.md) |
 | [Yin_R_F0591](Yin_R_F0591_v1.md#finding) | Spectral exponent, rank interpolation, stable witnesses and envelope tests under the stated weak hypotheses. | [v1](Yin_R_F0591_v1.md) |
+| [Yin_R_F0592](Yin_R_F0592_v1.md#finding) | Negative signed projection, two pivot tests and centered determinant comparison at every qualifying size. | [v1](Yin_R_F0592_v1.md) |
+| [Yin_R_F0593](Yin_R_F0593_v1.md#finding) | Distinct colors, coefficient and exterior power bounds, all seven growth tests and the diagonal criteria. | [v1](Yin_R_F0593_v1.md) |
+| [Yin_R_F0594](Yin_R_F0594_v2.md#finding) | Re-review of the finite spectral test and rational tail comparison with the corrected Schur identity. | [v1](Yin_R_F0594_v1.md), [v2](Yin_R_F0594_v2.md) |
+| [Yin_R_F0595](Yin_R_F0595_v1.md#finding) | General planar theorem, arbitrary cross-size couplings, exact and projective events, regularizations, local norms and fixed-tolerance summability. | [v1](Yin_R_F0595_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

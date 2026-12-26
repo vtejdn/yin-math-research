@@ -15,16 +15,17 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Compare the deterministic spectral exponent with rare events in independent colors. Test the distinction between eigenvalues and squared singular values of a product, then the effects of rational poles. |
+| priority | Use the exact-domain spectral test for mean potentials of rational functions. Test which diagonal controls are necessary at a fixed input law and how their almost-sure and mean versions separate. |
 | parent | [Planar convergence and the prescribed-level obstruction](Yin_S_F0039.md#structural-separation-of-planar-and-prescribed-level-problems) |
 
 ## Mechanism and scope
 
-The [probability limit](../claims/Yin_C_F0418_v6.md#statement) and each applicable [almost-sure weak limit](../claims/Yin_C_F0571_v1.md#assembly) already control the centered potential.
+The [almost-sure planar theorem](../claims/Yin_C_F0592_v1.md#statement) supplies the weak hypothesis for every fixed matrix polynomial under (L-off) and (D-trunc).
+The [removal of invisible directions](../claims/Yin_C_F0521_v1.md#remove) gives the same conclusion under the corresponding projected truncation.
 For polynomials the remaining scalar has a [sharp diagonal upper bound](../claims/Yin_C_F0573_v1.md#statement), independently checked in [Yin_R_F0576_v1](../audits/reviews/Yin_R_F0576_v1.md#finding).
 Its [vanishing criteria](../claims/Yin_C_F0573_v1.md#criteria) quantify over all admissible upper laws with the diagonal laws fixed.
 The [interval of offsets](../claims/Yin_C_F0573_v1.md#example) precludes imposing the corresponding equality on each array.
-Keep the almost-sure weak premise explicit whenever a tail implication uses it.
+For exact rational outputs on success events, retain the event convention throughout.
 
 The [logarithmic powers](../claims/Yin_C_F0575_v1.md#statement), independently checked in [Yin_R_F0578_v1](../audits/reviews/Yin_R_F0578_v1.md#finding), distinguish one large eigenvalue from a growing collection produced by a single spike.
 The [visible-direction trace argument](../claims/Yin_C_F0575_v1.md#spike) works for each matrix polynomial whose finite characteristic polynomial depends on the inputs.
@@ -47,7 +48,12 @@ The [finite spectral exponent](../claims/Yin_C_F0588_v1.md#statement), independe
 Its [stable finite witness](../claims/Yin_C_F0588_v1.md#spike) allows an arbitrary background of small relative norm.
 The sharpness proof for one large input uses a scalar direction attaining the exponent in one color.
 For mixed words the same witness may require several large entries in particular positions.
-Compare the characteristic coefficients of a product of distinct colors with the exterior powers controlling its squared singular values.
-A sharp separation would test whether the spectral exponent alone can be necessary for a particular product.
+The [independent product classification](../claims/Yin_C_F0590_v1.md#statement), independently checked in [Yin_R_F0593_v1](../audits/reviews/Yin_R_F0593_v1.md#finding), separates powers of the eigenvalues from powers of the singular values even for two colors.
+For every number of distinct factors, the product admits all continuous tests in probability and up to quadratic growth in mean.
+The [rational spectral test](../claims/Yin_C_F0591_v2.md#statement) uses a bounded number of physical sites and controls eigenvalue tails without controlling the inverse norm.
+The [independent re-review](../audits/reviews/Yin_R_F0594_v2.md#finding) checks the corrected Schur identity after the [objection to the initial proof](../audits/reviews/Yin_R_F0594_v1.md#finding).
+Use bounded tuples with unbounded output spectra to test failure of all positive moments on exact samples with densities.
+For bounded growth on bounded tuples test passage to the conditional Taylor probabilities on singular sizes.
+For the diagonal criteria test whether the original one-color input laws already distinguish all necessary conditions, including rare coincidences of moderate spikes.
 For rational functions keep the [reachable pole test](../claims/Yin_C_F0466_v1.md#statement) in view before transferring any upper growth argument.
 For power growth distinguish the [degree bounds](../claims/Yin_C_F0393_v1.md#statement) from the [characteristic exponent of one affine form](../claims/Yin_C_F0467_v1.md#statement).
