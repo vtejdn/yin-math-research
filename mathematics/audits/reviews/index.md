@@ -1920,6 +1920,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1941](Yin_R_A1941_v1.md#finding) | Independent review of rational kernels in one copy and in repeated copies | [v1](Yin_R_A1941_v1.md) |
 | [Yin_R_A1942](Yin_R_A1942_v1.md#finding) | Independent review of saturation in the direction count and the four exceptional points | [v1](Yin_R_A1942_v1.md) |
 | [Yin_R_A1943](Yin_R_A1943_v1.md#finding) | Independent review of the spans of powers on both sides of one fraction | [v1](Yin_R_A1943_v1.md) |
+| [Yin_R_A1944](Yin_R_A1944_v1.md#finding) | Independent review of a common denominator and the quotient degree tests | [v1](Yin_R_A1944_v1.md) |
+| [Yin_R_A1945](Yin_R_A1945_v1.md#finding) | Independent review of small singular spaces and recovery of the vertex orbits | [v1](Yin_R_A1945_v1.md) |
+| [Yin_R_A1946](Yin_R_A1946_v1.md#finding) | Independent review of central characters and finite subspaces | [v1](Yin_R_A1946_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
