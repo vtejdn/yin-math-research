@@ -16,9 +16,10 @@ Here the two principal deletion sizes lead to different tests.
   With three nondegenerate directions and a joint surjectivity test they give an observation at half the original logarithmic height.
   The unforced column is the coefficient of a pure cube in the product of a linear response and a quadratic matrix.
 
-The [joint observation theorem](../claims/Yin_C_F0561_v1.md#statement) and [full exterior product estimate](../claims/Yin_C_F0563_v2.md#statement) now supply new inputs in the absence of all compatible signed transposes.
+The [joint observation theorem](../claims/Yin_C_F0561_v1.md#statement) and [full exterior product estimate](../claims/Yin_C_F0563_v2.md#statement) are now inputs in the absence of all compatible signed transposes.
 In that case (17) below can use bounded responses at almost all available centers at a specified point, with the subexponential costs there.
-The earlier small deletion investigation remains relevant when the two orientations fail the separation test.
+For the exact-form cases of the [single-frame estimate](../claims/Yin_C_F0567_v1.md#statement) the principal bound is available, without the joint tests.
+The earlier small deletion investigation remains relevant where separation and the available exact-form hypotheses both fail.
 The calculations in this draft are unreviewed conditional arguments.
 The tests for the two branches, their quantitative precision and the unresolved passage to the [planar comparison](../claims/Yin_C_F0542_v1.md#area) are detailed below.
 In particular, bounds on inverse norms in a selected configuration are hypotheses of the relevant calculations.
@@ -996,274 +997,18 @@ After (22) the \(L_0\) values on any retained triple differ by \(O_*(h)\) from t
 The common-line outcome in this section only gives an unspecified exponential accuracy.
 An estimate with exponent \(t/2\) does not follow from the field calculation.
 
-<a id="example"></a>
-## A separated rank-two test case
-
-The strategy comparison suggested the following matrix polynomial and a test of rigidity on the cube.
-Use real symmetric inputs with the original array hypotheses and put
-\[
-           P=\begin{pmatrix}x_1&x_2+x_3\\ x_2-x_3&-x_1\end{pmatrix}.
-\]
-It is nonnormal already at the scalar values \(1,0,1\).
-The three coefficients have rank two.
-At a nonzero spectral parameter the drift is scalar and invertible, so strict expansion follows because the diagonal coefficient of \(x_1\) and the interchange matrix of \(x_2\) have no common invariant line.
-The only pattern near the physical phases is the all-positive one.
-Indeed an attempted negative sign gives average defect tending to at least one by expanding the sum of the squared modulus of the sum of the phases.
-For the positive pattern the drift gives a common intertwiner on the two sides.
-It must commute with the first two matrices, so is scalar.
-The last matrix is skew-symmetric, forcing that scalar to vanish.
-Thus the [joint site test](../claims/Yin_C_F0561_v1.md#statement) applies, and the [principal minors](../claims/Yin_C_F0563_v2.md#statement) may be used without the assumption on the second inverse norm in (2) above.
-This makes the example useful for the common-kernel and common-image alternatives in (17).
-The coefficient calculation alone does not give the planar answer.
-
 <a id="transfer"></a>
-## Comparing the kernel directions on an annulus
+## Which estimates require a replacement on a signed line
 
-The [corner quotient argument](../claims/Yin_C_F0564_v1.md#statement) tests the two Schur matrices in (17) on the full cube at a specified point, with no bound on conditioning of their entry spans.
-For the next step it matters that the bases of those entry spans can change with the spectral parameter.
-The desired consequence is an estimate on a single projected inverse logarithm.
-The following is a proposed passage beyond the pointwise argument.
+The [separated example and its proof](../claims/Yin_C_F0566_v1.md#assembly) and the [whole disk argument](../claims/Yin_C_F0566_v1.md#argument) now use the [two order-two errors](../claims/Yin_C_F0565_v1.md#statement).
+The [geometric boundary example](../ledger/Yin_L_F0080_v19.md#separated-scales) explains the use of non-Boolean tests for the normalized completion.
+For the remaining case we need a substitute for the [mixed determinant tests](../claims/Yin_C_F0566_v1.md#mixed), since a symmetric full pencil can have identical padded response lists in the two orientations.
+In particular the [single-frame estimates](../claims/Yin_C_F0539_v1.md#statement) do not supply joint surjectivity of the two lists at the same member.
 
-### Permitted pairs with a set of parameters of positive measure
-
-Use a probability measure on the parameter space.
-At a fixed center call a member available at a parameter if its pointwise tests are valid there, including its diagonal polynomial bound for the matrix of pair tests.
-Suppose each qualifying member is available on a set of measure at least \(\beta>0\).
-On each parameter use a matrix of rank at most \(d\) between the available members, with uniform subexponential upper bounds and reciprocal diagonal bounds.
-No algebraic degree bound in the parameter is needed for this matrix.
-Require measurability and order by one score per member independent of the parameter.
-
-For a fixed \(\delta>0\) allow comparison to a weakly higher member when both are available and the modulus of the mixed entry exceeds \(e^{-\delta n}\) on a set of measure at least
-\[
-                        c=\frac{\beta}{4L^2},\qquad L>4(d+1)/\beta .
-\]
-Here \(L\) is a fixed integer.
-In any \(L\) draws of qualifying members with repetitions, the mean count of available draws is at least \(\beta L\).
-On a set of measure at least \(\beta/2\) it exceeds \(\beta L/2\).
-At each such parameter some strictly forward pair in score order passes the pointwise threshold by the [determinant argument](../claims/Yin_C_F0562_v1.md#argument).
-One fixed ordered pair therefore passes on measure at least \(c\).
-Consequently under every probability law on this fiber the mass of members with permitted weakly higher mass less than \(\alpha>0\) is at most \(L(L-1)\alpha\).
-Indeed condition all draws on such members and apply the union bound on their possible pairs.
-This is the input used in the one-packet selection proof.
-The comparison sets can vary with each alternative from a given member.
-
-Take as parameter law the [annulus measure](../claims/Yin_C_F0492_v1.md#statement) from \(D_1\) to \(D^+\) in the [usual grid](../claims/Yin_C_F0542_v1.md#disk).
-An exceptional set of area \(o(1)\) on the chart has weighted mean annulus probability \(o(1)\) over the grid disks with weights their areas.
-For each fixed annulus radius \(R\) the grid centers within \(2R\) of any point number at most \(C(R/r_D)^2\) with \(r_D\) the original grid radius.
-Each center contributes density at most \(C r_D^2/R^2\) after weighting.
-Averaging over the radii preserves the bound.
-Thus one can impose the joint test at most annulus parameters on each original member outside disks of vanishing total area.
-After choosing a primary cube on the exterior product, use just its base member for these tests.
-At a fixed good parameter the fraction of excluded centers can be made arbitrarily small at the fixed choices.
-Averaging over the parameters gives a fixed positive fraction of eligible centers of each member with the needed allowance.
-Any further imposed condition on a positive fraction of parameters must still leave that fraction after the losses.
-These are member tests, with no claim of independence under conditioning on them.
-
-### A possible test of the common right kernel at the actual height
-
-Use a disk at rank two with \(t=v_1-v_0,\ u=(v_2-v_1)^+\) satisfying \(t>2u+100\alpha n\), and \(\alpha>0\) small and fixed.
-Use the paired leading vectors and their regular first coordinate at the central site \(j\).
-In the primary cube use a common pivot where [the full principal bound](../claims/Yin_C_F0563_v2.md#statement) holds at the specified good point for every corner.
-The first two channels are deleted at \(j\).
-Since the deleted determinant is common, its scaled log at that point is within \(O(w+b^4)\) of the second height of every corner, with \(w=n^{1-1/1000},\ b=\log n\).
-Here \(v_2\) uses the minor of order \(N-2\).
-The exterior product without truncating singular values below one in the inverse is bounded above by the product in the principal estimate.
-The reverse comparison up to \(\exp(O(b^4))\) follows since the tested principal minor is at most the unrestricted exterior norm.
-In particular \(v_2-v_1\ge-O(w+b^4)\).
-Use the corner minimizing \(t\) as base and write \(d_*\) for its scaled deletion as in [the common central calculation](../claims/Yin_C_F0542_v1.md#central).
-The scaled responses \(d_* f,d_*g\) have subexponential suprema on \(D^+\) by Cramer's rule, without a gap at the second index.
-
-Put
-\[
-                 a(z)=e^u\operatorname{adj}(d_* S(0))e_j'
-\]
-for a chosen one of the two coordinate columns \(e_j'\), using \(0\) for the base corner.
-The entries are scaled bordered minors because the adjugate here is linear.
-Their suprema on \(D^+\) are at most \(e^{O(w+b^4)}\).
-At the specified point one column has norm at least \(e^{-O(w+b^4)}\), since a first cofactor on the two central coordinates attains the first height up to this loss by the gap and pivot regularity.
-Also
-\[
-           S(0)a=e^u d_*\det(S(0))e_j' .
-\]
-Multiplying by \(d_*\) gives the scaled full determinant times \(e^u\), with the corresponding two powers of the height normalization, bounded above by \(e^{-t+O(w+b^4)}\).
-More explicitly, writing \(H\) for the changed omitted determinant factor, \(d_*=e^{-v_2}H\det D\), the modulus of the product is \(e^{u-2v_2}|H\det D|\ |H\det L(0)|\).
-
-Test whether for a fixed positive proportion of the annulus parameters
-\[
-                   \max_x\|S(x)a(z)\|\le e^{-t+\alpha n},             \tag{29}
-\]
-with \(x\) ranging over corners.
-For the members passing this test, retain that set of parameters in the availability requirement above.
-Use the entry list of the corner quotient, also requiring the mixed coefficient determinants for the subsequent polarization.
-At these parameters both scaled deleted denominators have reciprocal \(e^{o(n)}\) outside vanishing probability by the annulus lower bound applied to each fixed member.
-The permitted pairs would give (2) of the corner quotient at cost \(e^{\alpha n}\) beyond (29) on parameter mass bounded below for each comparison.
-No comparison of the bases at different parameters is proposed.
-For any four retained primary axes and axis zero the maximal minors of the coefficient table of \(d_*F_i\) give a kernel direction \(a_i\).
-The test becomes an upper bound \(e^{-t+2\alpha n+o(n)}\) on
-\[
-                          \|u_0(d_* f)(a_i)a(z)\|
-\]
-for the packet row change \(u_0\).
-Only a fixed number of axis deletion choices occur.
-One choice works on a set of fixed positive annulus probability for each comparison by averaging.
-All expressions in this last norm are polynomial in the fixed field generators of degree \(O(n)\).
-Thus the annulus transfer applies to them independently of the choice of the quotient bases.
-As in the [full exponent recovery](../claims/Yin_C_F0562_v1.md#recovery), the two alternatives at each mark can then be subtracted on common surviving axes.
-
-The observed vectors in that recovery are now the first coordinates of the columns \(d_* f^p a(z)\) at the leaves, with \(p\) running over the five axes including zero.
-The directions \(a_i\) use the original full ten-column test before multiplication by \(a(z)\).
-Their spread therefore does not require the two entries of \(a(z)\) to be independent.
-The full unforced column \(d_*\binom{I_2}{f^0}a(z)\) has small residual and its norm is bounded below using \(|d_*|\) and \(\|a(z)\|\) on the submean set.
-The [full one-sided estimates](../claims/Yin_C_F0562_v1.md#statement) at index two and beyond would then allow projection of the first singular direction to accuracy \(e^{-t+O(\alpha n)}\), using just one orientation.
-The transpose case uses common left kernels and reversed weights.
-
-The decisive unverified premise is the availability of (29) or a comparable implication at the required precision on sufficiently many members.
-Small determinant at every corner does not force that premise for a general quadratic matrix function.
-For instance \((1,x_1)^{\mathsf T}(1,x_2)\) has rank one everywhere, but among the four corners both the image and the kernel vary.
-This example tests the algebra only, since it is not shown to come from an admissible pencil and exterior product.
-The next calculation should use the higher-degree comparisons on the Schur entries and the disjoint primary forces to handle such variation.
-One also needs a full conditional disk argument with the individual probability and area losses before drawing a conclusion on the projected logarithm.
-
-<a id="product"></a>
-### Splitting a product bound between the orientations
-
-There is a less restrictive test than (29).
-Write \(E_R(z)\) for its left side and \(E_L(z)\) for the corresponding maximum using a column of the transposed adjugate, again selected at the specified point.
-Ask for
-\[
-                        E_R(z) E_L(z)\le e^{-t+\alpha n}               \tag{30}
-\]
-on a set of fixed positive annulus probability at the member.
-The maxima are over the whole cube separately, so a product bound for each individual corner need not suffice.
-
-Here is a way to split the precision without a union over an unbounded interval of exponents.
-Restrict to the set in (30), also imposing the separate regularity tests and a reciprocal subexponential bound on the scaled deleted determinant.
-This gives \(E_R,E_L\le e^{o(n)}\) there by the scaled bordered formulas.
-Use a median \(M\) of \(E_R\) on this set.
-On at least half the conditional mass \(E_R\le M\).
-On at least half the conditional mass \(E_L\le e^{-t+\alpha n}/M\) when \(M>0\).
-If \(M=0\) the second bound may be replaced by the original subexponential bound.
-Cap both bounds above by the subexponential bound and raise either smaller bound to \(e^{-t}\).
-Writing the resulting two bounds as \(e^{-m_R},e^{-m_L}\), we have
-\[
-                  m_R+m_L\ge t-\alpha n-o(n),\qquad
-                  -o(n)\le m_R,m_L\le t .
-\]
-The product after raising the lower cutoff is at most the maximum of the original product bound and \(e^{-t+o(n)}\).
-The medians and thresholds are attached to a member before comparing it with any alternative.
-
-Use the positive-measure comparison separately for these two availability sets.
-Take the fraction of excluded centers small enough that each orientation still supplies the required positive proportion of centers at each qualifying member.
-The estimates from [the one-packet rule](../claims/Yin_C_F0562_v1.md#argument) would give both certificates at one base by a union bound, using a sufficiently large exponent relative to the probability of the exterior event.
-The comparisons, directions, deletions and observation sets need not agree across orientations.
-In each direction the definition of the qualifying fiber must include the availability condition of that direction for the ordered pair argument.
-The preceding proposed recovery now has desired errors \(e^{-m_R+O(\alpha n)}\) and \(e^{-m_L+O(\alpha n)}\).
-Even when one error is trivial the product would cancel the leading inverse term up to the chosen tolerance.
-The projected trailing terms would be treated by the full one-sided estimates from index two.
-This remains a proposed reduction pending a proof of the complete disk implication and of the required frequency of (30).
-
-For discriminating the next branch, write a normalized order-two Schur matrix in bases adapted to its largest base entry.
-The two tests see the second column and second row if the base has kernel and cokernel equal to the second axis.
-The family
-\[
-   S(x)=\binom{1}{\lambda x_1}(1,\mu x_2)
-\]
-has those directions at zero and zero determinant at every corner.
-The product in these tests has size at least \(|\lambda\mu|\), with no lower restriction from the determinant error.
-Both parameters can tend to zero exponentially without satisfying (30).
-This leaves a range between common directions at the required precision and the uniformly well-conditioned Gram hypotheses in (24).
-A useful next test is to normalize the two variations separately, using the ordered preservation of all linear combinations of the four entries to compare the normalizations between members.
-The precision of the recovered right and left columns must still be estimated after undoing those normalizations.
-
-<a id="balance"></a>
-### Testing separate angular scales in the Gram argument
-
-The following conditional calculation concerns the range left by (30).
-It uses the precision convention of (17)–(26) at a single point.
-Make unitary changes of the two central bases so that \(S(0)=\operatorname{diag}(a,\nu)\), \(a\ge|\nu|\) and \(a>0\).
-Here zero denotes the base corner.
-Suppose
-\[
- \max_x\|S(x)\|\lesssim_* a,\qquad
- \max_x |\det S(x)|\lesssim_* a\epsilon,\qquad
-                  |\nu|\lesssim_* \epsilon ,
-\]
-where \(\lesssim_*\) allows a subexponential multiplier, \(\epsilon=e^{-t}\), and maxima are over the corners.
-Let \(b,c\) be upper bounds for the second column and second row respectively, between zero and \(a\), both strictly positive.
-Consider the range
-\[
-     \eta=\frac{a\epsilon}{bc}\le e^{-\tau n},\qquad \tau>0 .
-\]
-If all upper left entries have modulus at least \(a e^{-o(n)}\), expanding each determinant gives \(|S_{22}(x)|\lesssim_* bc/a\).
-This last entry bound by itself is sufficient.
-Set
-\[
-         D=\operatorname{diag}(1,a/c),\quad E=\operatorname{diag}(1,a/b),
-       \qquad \widehat S=D S E/a,\qquad \widehat S'=D S' E/a .
-\]
-Then \(\|\widehat S(x)\|\lesssim_*1\) and \(|\det\widehat S(x)|\lesssim_*\eta\).
-For a comparison with [the simultaneous corner test](../claims/Yin_C_F0564_v1.md#statement) for all entries and the determinant, these two bounds pass to the second member with its prescribed exponential allowance.
-This uses the original unscaled entries in a fixed basis as the list and subsequent linear combinations for the basis changes and scalings.
-The determinant is included separately at weight four.
-At a fixed positive allowance this is not yet a subexponential bound.
-The calculation below assumes the two displayed estimates with subexponential multipliers on both members, for instance in a sequence with the allowances decreasing sufficiently slowly.
-
-Write (17) in the form
-\[
-         \widehat S'-\widehat S
-                     =D Y \widehat U+\widehat V F E,\qquad
-               \widehat U=U E/a,\qquad \widehat V=D V/a ,
-\]
-absorbing the unitary changes in the unscaled factors.
-Assume (24) for these normalized matrices, with \(\varepsilon=\eta,\ h=\sqrt\eta\) in that formula.
-Use the original unscaled \(F,Y\) for the right inverse in (25).
-Assume the three Gram witnesses of (24) can be taken with upper left entries of modulus at least \(e^{-o(n)}\).
-The completion at zero must retain the actual normalized value there.
-These hypotheses require verification after the deletions and any low-rank interpolation.
-
-On \(\ker F\) the scaled difference is \(DY\widehat U\).
-Use the same section \(x=z+J_0 W,\ W=Y(x)\) with \(F(z)=Y(z)=0\).
-The difference \(D W(\widehat U_z+T(W))\) is bounded in coefficient norm by \(e^{o(n)}\) under the bounds on the completed polynomials in (24).
-This bound uses the identity on the retained linear space, so it requires controlling the diagonal terms hidden on the cube.
-Since \(\|D^{-1}\|\le1\), setting \(W=I\) in the term linear in \(W\) bounds \(\widehat U_z\) by \(e^{o(n)}\) for bounded \(z\).
-The linear coefficient of the determinant comparison yields
-\[
-              \widehat U_z\operatorname{adj} S_z\,D=O_*(\eta)
-\]
-where \(S_z\) is the value of the normalized completion \(L\) at \(z\) in (24).
-Thus \(\widehat U_z\operatorname{adj} S_z=O_*(\eta)\) as well.
-At the three test points moved by the section into the common kernel, the upper left entry of \(S_z\) is still at least \(e^{-o(n)}\) in modulus.
-Consequently
-\(\|\operatorname{adj} S_z\, D\|\ge e^{-o(n)}a/c\).
-Multiplying the first linear estimate by \(\operatorname{adj}\widehat U_z\) now gives
-\[
-                      |\det D\,\det\widehat U_z|\lesssim_* \eta .
-\]
-This cancels the large factor in the quadratic coefficient exactly in order of magnitude.
-The term involving \(D_1(W)\) in the notation of (24) costs \(O_*(\sqrt\eta)\) by the bound on \(D W\widehat U_z\).
-Thus the three quadratic tests give \(D W T(W)=\lambda R_*+O_*(\sqrt\eta)\).
-The fourth-degree estimate bounds
-\[
-           \det(D W T(W))+[D_2(W),D W T(W)]=O_*(\eta).
-\]
-Since the complementary line has \(|\det R_*|\ge e^{-o(n)}\), one obtains \(|\lambda|\lesssim_*\sqrt\eta\) on a fixed basis of invertible \(W\)'s.
-Multiplication by \(W^{-1} D^{-1}\) gives \(T=O_*(\sqrt\eta)\).
-As in (26), this yields
-\[
-              \widehat U(x)\operatorname{adj} L_0(x)=O_*(\sqrt\eta)
-                                 \quad(x\in\ker F,\ \|x\|\le1).
-\]
-Only the final observation is multiplied by \(b\).
-Its unforced coefficient is the forced-row observation of the original second column, since \((b/a)E\operatorname{adj}\widehat S(0)e_2=e_2\).
-The resulting target error in (27) is \(O_*(b\sqrt\eta)\), and applying the transposed argument with the roles of the two directions exchanged would give \(O_*(c\sqrt\eta)\).
-Their product is \(O_*(a\epsilon)\), sufficient at the level of exponents for bounded \(a\).
-Using an unscaled Gram bound alone would lose the ratio of the two angular scales in this argument.
-
-This calculation does not justify choosing the unitary changes, the two scales and the completions independently at every point in a disk recovery.
-It also requires the mixed tests in both orientations at the appropriate members.
-In particular a lower bound at three points away from the zero corner, survival of those witnesses under all required bounded deletions, and the absence of a common upper left pivot at other corners are live issues.
-The ordered preservation of fixed polynomials on the cube only controls their norms over the cube.
-It supplies no lower bound for a specified entry at each separate corner.
+The following alternative for handling a small upper left entry remains available for an argument with fewer mixed tests.
+It was proposed for matrices \(S\) of degree two on the cube, with \(S(0)=\operatorname{diag}(a,\nu)\), \(\max\|S\|\lesssim_*a,\ \max|\det S|\lesssim_*a\epsilon\), where \(a>0,\ |\nu|\lesssim_*\epsilon\).
+Write \(b,c\) in this test for bounds on the second column and second row respectively, between \(\epsilon\) and \(a\).
+Use \(\lesssim_*\) for a factor \(e^{o(n)}\) in an upper bound.
 
 <a id="pivot-scale"></a>
 ### Testing the upper left entry without lower bounds on all corners
@@ -1314,56 +1059,19 @@ This assigns the scales \(b,c\) from before those deletions.
 Losing the witnesses attaining either angular scale can still prevent the three normalized Gram tests.
 The remaining issue is to order the deletions and normalization so that both the product estimate and the witnesses needed for it survive, or to obtain a different bound for the resulting restricted family.
 
-<a id="separated-scales"></a>
-### A boundary test for selecting the Gram witnesses by deletions alone
-
-The following example is on the Boolean cube, without claiming realization by an ordinary random pencil.
-Fix any number \(m\) of positive axes, put
-\[
-  \epsilon=e^{-n^2},\qquad f(x)=\sum_{j=1}^m e^{-jn} x_j,\qquad
-                   S(x)=\begin{pmatrix}1&f(x)\\ f(x)&f(x)^2+\epsilon\end{pmatrix}.
-\]
-It is a quadratic matrix before Boolean restriction, with determinant \(\epsilon\) at every corner and base singular values \(1,\epsilon\).
-After any deletions retaining at least one axis let \(k\) be the least retained index.
-Both variations have size comparable with \(e^{-kn}\).
-Their product is much larger than \(\epsilon e^{C n}\) for every fixed \(C\).
-The upper left entry never degenerates.
-
-Even recomputing the two angular scales on every remaining cube, the three normalized Gram witnesses need not exist.
-Take \(a=1\) and \(b=c=e^{-kn}\) up to bounded factors as in the scaling calculation.
-On taking these exact scales the normalized values are within \(O_m(e^{-n})\) of just
-\[
-                      \begin{pmatrix}1&0\\0&0\end{pmatrix},
-                \qquad\begin{pmatrix}1&1\\1&1\end{pmatrix}.
-\]
-Indeed \(e^{kn}f(x)=x_k+O_m(e^{-n})\) and \(e^{2kn}\epsilon\le e^{-n}\) eventually.
-Any triple therefore has Gram determinant \(O_m(e^{-n})\) by multilinearity and bounded entries.
-The conclusion persists under bounded rescaling, and under any choices for which both normalized off-diagonal entries are bounded by \(e^{o(n)}\), with error \(e^{-n+o(n)}\).
-This also applies to the Gram matrices of three coefficient matrices of the multilinear representative, since to leading order it depends only on \(1,x_k\).
-Thus the upper left test, bounded deletion and separate rescaling alone do not supply a dichotomy between the required product precision and the three Gram witnesses at subexponential cost.
-The example uses a hierarchy of angular sizes and a first inverse height growing faster than every constant times \(n\).
-The next test should use the ordered changes and the actual disjoint forces in (17), or preserve the absolute errors of the next smaller angular scale in the two-dimensional Gram calculation.
-
 <a id="limits"></a>
 ## What remains to test
 
-The reduction to one logarithm per rank-two block remains the [established cutoff](../claims/Yin_C_F0542_v1.md#statement).
-This draft has not established its disappearance or exhibited a counterexample to almost-sure convergence under the original assumptions.
+The [one logarithm per rank-two block](../claims/Yin_C_F0542_v1.md#statement) still needs control without signed separation when it is not already covered by an exact comparison.
 
-1. Outside the scope of the [principal deletion bound](../claims/Yin_C_F0563_v2.md#statement), the calculation with \(E^{-1}\) currently pays the cost \(s_2^{-1}\).
-   The [existing gap estimate](../claims/Yin_C_F0542_v1.md#gap) controls projected directions at index two.
-   It does not imply a subexponential bound on the unprojected second inverse singular value.
-   The normalization and force tests in this draft require further work at large second heights.
-2. The simultaneous small-deletion test leads to (15) with a possible transpose.
-   A useful next test is to propagate the transpose alternative through simultaneous changes at several centers and compare its site factors with the signed transposition in [the one-channel problem](../claims/Yin_C_F0536_v1.md#statement).
-   In particular the two kinds in (15) cannot be exchanged in (16).
-3. For the direct deletion, the rank of the pair of forms at a common site after annihilating the displayed linear features is the missing input in (25) and its variant when no joint test applies.
-   Under separation one can choose eight directions in the kernel of the common features on the base.
-   Use [the mixed determinant selection](../claims/Yin_C_F0562_v1.md#mixed) on this list, with its row choice depending on the base member and with the ordinary fixed-width tests applied before changing members.
-   In this way the determinants for the two different configurations retain any prescribed small exponential cost, provided the lists were fixed before testing sites.
-   There are only boundedly many axis deletions in the indicated calculations, but the selected functions must also be suitable for the annulus transfer.
-   The individual polynomial site estimates do not rule out \(Y_i=F_i^{\mathsf T}\), for example.
-   The common-image and common-kernel cases in the preceding section also require an argument at the actual height.
-4. The estimates on a selected point still need to hold in comparisons on a disk with the appropriate exceptional probabilities and areas.
-   The low-rank completions in particular must be made compatible with the scaled polynomial expressions of [the marked graph observation](../claims/Yin_C_F0522_v1.md#statement).
-   The proof of (26) is designed to keep the exponent during this step, but it does not supply these analytic and selection hypotheses.
+1. With only approximate symmetry, determine whether the third-coordinate test isolates a common channel map without paying for the second inverse norm.
+   The result for separated blocks does not supply that input.
+2. In (15), test the transpose alternative under simultaneous changes at several centers.
+   The two kinds cannot be exchanged in (16).
+   An exact form should be compared with the permitted physical signs, and a limiting form still needs a numerical estimate at the actual singular scale.
+3. For an exactly symmetric ordinary pencil the issue in (17) is the joint rank of the two different members' response coefficients.
+   The right inverse tests in the [two-error estimate](../claims/Yin_C_F0565_v1.md#statement) require variation on the linear constraints of the base even after the indicated axis deletions.
+   Where this fails, inspect the smaller image calculation and determine which failures force an alternative observation from the changed leaves.
+   The recovery requires a direction depending only on the base, common to all alternatives at the center.
+4. Any comparison retaining interpolated entries in the final observation requires a separate analytic argument.
+   The [cubic quotient method](../claims/Yin_C_F0566_v1.md#directions) avoids that issue when the hypotheses of the two-error estimate are met.

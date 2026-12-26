@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | At rank two test the variations of the left and right kernels of the central Schur matrices after the [corner comparisons](../claims/Yin_C_F0564_v1.md#statement). Relate the two directional accuracies to the first inverse logarithm. Keep the signed case and rare joint failures in view. |
+| priority | After [the separated rank-two comparison](../claims/Yin_C_F0566_v1.md#statement), test whether the same two by two minors recover the first \(r-1\) directions at every noise rank \(r\). For signed alignment, compare the actual row and transpose responses under a change at the second center. Keep the unmodified array laws. |
 
 <a id="structural-separation-of-planar-and-prescribed-level-problems"></a>
 <a id="settled-baselines-across-the-three-contracts"></a>
@@ -91,15 +91,16 @@ Enforce strict branch curtailment: pause adding further restricted entry-mixture
    In [Yin_C_F0564_v1](../claims/Yin_C_F0564_v1.md#statement), independently checked in [Yin_R_F0567_v1](../audits/reviews/Yin_R_F0567_v1.md#finding), bounded-degree relations on the whole central cube are preserved by ordered comparisons at a specified point, with arbitrarily small losses in the normalized logarithm.
    For a prescribed finite list of relations this allows all subsequent linear combinations.
    The [kernel consequence](../claims/Yin_C_F0564_v1.md#kernel) applies at the precision of a common right or left kernel on all corners.
-   In [the annulus proposal](../drafts/Yin_D_F0049.md#transfer) test [the product of the two directional errors](../drafts/Yin_D_F0049.md#product).
-   The proposed median split would allow separate observation sets without partitioning an unbounded range of exponents.
-   Separate cornerwise singularity is insufficient, as illustrated by the rank-one matrix function there.
-   In the [direct deletion calculation](../drafts/Yin_D_F0049.md#quantitative), test [separate normalization of the two angular scales](../drafts/Yin_D_F0049.md#balance) on the [separated matrix example](../drafts/Yin_D_F0049.md#example).
-   The conditional Gram calculation predicts a product of errors of order the determinant scale provided the normalized tests have three surviving witnesses and the mixed maps admit the stated sections.
-   The [bounded deletion proposal](../drafts/Yin_D_F0049.md#pivot-scale) addresses small upper left entries using the constant corner and low-degree Boolean functions.
-   The [geometric sequence of angles](../drafts/Yin_D_F0049.md#separated-scales) defeats the proposed dichotomy on quadratic Boolean matrices alone, even after recomputing the two scales on each retained subcube.
-   Test whether the disjoint forces and second-star identities exclude that behavior in the actual experiment, or retain the next angular scale when the three witnesses are ill-conditioned.
-   Where separation fails, the [bordered calculation](../drafts/Yin_D_F0049.md#border) and [square-zero multiplication test](../drafts/Yin_D_F0049.md#multiplication) remain possible ways to detect the transpose obstruction.
+   The [geometric hierarchy](../ledger/Yin_L_F0080_v19.md#separated-scales) defeats the earlier test of finding three well-conditioned witnesses on the Boolean cube, even after deleting axes.
+   The [two-error estimate](../claims/Yin_C_F0565_v1.md#statement), independently checked in [Yin_R_F0568_v1](../audits/reviews/Yin_R_F0568_v1.md#finding), uses three arguments on a linear space instead and gives a product bound for the original cubic functions modulo the four observed entries.
+   The [separated rank-two comparison](../claims/Yin_C_F0566_v1.md#statement), independently checked in [Yin_R_F0569_v1](../audits/reviews/Yin_R_F0569_v1.md#finding), removes the last projected logarithm in this regime.
+   The two medians in [the parameter argument](../claims/Yin_C_F0566_v1.md#parameters) allow different parameter sets for the two orientations and different surviving axes per comparison.
+   Test whether every ordered pair of rows and columns around one maximal entry of the central matrix admits the same product estimate with its original higher-dimensional forces.
+   Simultaneous bounds on all such pairs could detect the first \(r-1\) singular directions of a rank \(r\) perturbation with an isolated group at that index.
+   With an exact symmetric ordinary matrix, or an exact skew ordinary matrix and even marked rank, the [single-frame elimination](../claims/Yin_C_F0567_v1.md#statement) now gives the same principal deletion estimate.
+   The [paired inverse comparison](../claims/Yin_C_F0567_v1.md#skew) removes the last loss at rank two in the indicated true inverse skew setting, regardless of the changed principal block.
+   Both are independently checked in [Yin_R_F0570_v1](../audits/reviews/Yin_R_F0570_v1.md#finding).
+   Where separation fails and those arguments do not suffice, the [bordered calculation](../drafts/Yin_D_F0049.md#border) and [square-zero multiplication test](../drafts/Yin_D_F0049.md#multiplication) remain possible ways to detect the transpose obstruction.
    Resolve the [remaining direction and precision issues](../drafts/Yin_D_F0049.md#limits) before using these tests for the first singular direction.
 3. *Finite experiments.* The coefficient hierarchy now covers the nonnormal converse as well.
    Curtail further reformulations of that hierarchy.
