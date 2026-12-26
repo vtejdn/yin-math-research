@@ -1865,6 +1865,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1886](Yin_R_A1886_v1.md#finding) | Independent review of matrix multiplication at the sites of a smallest fractional kernel | [v1](Yin_R_A1886_v1.md) |
 | [Yin_R_A1887](Yin_R_A1887_v1.md#finding) | Periodic automorphisms, logarithmic tails and modular factorizations | [v1](Yin_R_A1887_v1.md) |
 | [Yin_R_A1888](Yin_R_A1888_v1.md#finding) | Independent review of the sharp mean intersection bound and its strict improvement for tensor arrays | [v1](Yin_R_A1888_v1.md) |
+| [Yin_R_A1889](Yin_R_A1889_v1.md#finding) | Independent review of local uniqueness, movable commutator terms and the first possible rank of a failure | [v1](Yin_R_A1889_v1.md) |
+| [Yin_R_A1890](Yin_R_A1890_v1.md#finding) | Independent review identifying the reversed cyclic generator in the six-entry test | [v1](Yin_R_A1890_v1.md) |
+| [Yin_R_A1891](Yin_R_A1891_v1.md#finding) | Independent review of the cyclic quotient bound and projection transfer with the revised substitution | [v1](Yin_R_A1891_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
