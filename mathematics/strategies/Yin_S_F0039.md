@@ -61,12 +61,16 @@ Enforce strict branch curtailment: pause adding further restricted entry-mixture
    The [two pivot comparisons](../claims/Yin_C_F0546_v1.md#statement), independently checked in [Yin_R_F0549_v1](../audits/reviews/Yin_R_F0549_v1.md#finding), now settle the rank-one case when the transpose defect has sublinear rank, without a bound on its magnitude.
    The [numerical bound](../claims/Yin_C_F0546_v1.md#quantitative) still permits a large product of approximation error and ordinary inverse norm.
    For a color on an exact signed line, freeze the other colors and use the same zero-diagonal noise in the two scalar Schur equations.
-   Test whether every quadratic observation of their joint columns survives at its own scale after discarding a small fraction of sites, and whether loss of a wedge forces low numerical rank of the difference of the two frozen operators.
-   The inverse implication must be quantitative and must cover the changing auxiliary coordinates.
+   The [joint observation and numerical rank theorem](../claims/Yin_C_F0547_v1.md#statement), independently checked in [Yin_R_F0550_v1](../audits/reviews/Yin_R_F0550_v1.md#finding), now gives such a relative bound for the two scalar equations with the same noise and arbitrary bounded frozen matrices.
+   Test its application to strict blocks by eliminating the other channels, keeping both arbitrary auxiliary kernels and the original order of revelation.
+   In particular a diagonal of unrestricted rank in a marked color can defeat exact skewness while leaving the other channels unchanged.
+   For a general discrepancy the [three boundary samples](../drafts/Yin_D_F0050.md#three) are a possible way to pass from the first channel back to the full block.
+   This transfer and its [probability estimates](../drafts/Yin_D_F0050.md#limits) are still under investigation.
    For higher rank the next case has fewer small directions than the active rank.
    Deleting that many channels leaves the central star in the remaining matrix, so the common linear response used at equal rank no longer follows.
    The local minor estimates now apply to any fixed number of forced columns whose forcing sites are outside the reserved interval and whose normalized residuals vanish elsewhere.
-   Test whether the constraints from many central configurations still force a common observation by keeping the remaining inverse entries as variables, and measure the cost relative to the singular gap.
+   The [bordered calculation](../drafts/Yin_D_F0049.md#border) and [square-zero multiplication test](../drafts/Yin_D_F0049.md#multiplication) give two approaches to comparing the orientations.
+   Resolve the [transpose possibility and the second inverse height cost](../drafts/Yin_D_F0049.md#limits) before using the proposed angular tests as estimates.
 3. *Finite experiments.* The coefficient hierarchy now covers the nonnormal converse as well.
    Curtail further reformulations of that hierarchy.
    Use [the four-point witnesses](../claims/Yin_C_F0543_v1.md#uniform) to test whether rare events survive a reduction of the number of admissible values without losses depending exponentially on the size.

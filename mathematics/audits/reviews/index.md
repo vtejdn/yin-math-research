@@ -2371,6 +2371,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0547](Yin_R_F0547_v1.md#finding) | Independent review of the skew determinant tests and the projected Brown comparison. | [v1](Yin_R_F0547_v1.md) |
 | [Yin_R_F0548](Yin_R_F0548_v1.md#finding) | Independent review of numerical transpose defect preparation and polynomial observations. | [v1](Yin_R_F0548_v1.md) |
 | [Yin_R_F0549](Yin_R_F0549_v1.md#finding) | Independent review of the sublinear transpose rank theorem and the numerical skew determinant bound. | [v1](Yin_R_F0549_v1.md) |
+| [Yin_R_F0550](Yin_R_F0550_v1.md#finding) | Independent review of joint scalar observations for two frozen matrices sharing the same noise. | [v1](Yin_R_F0550_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
