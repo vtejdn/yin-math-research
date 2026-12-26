@@ -1955,6 +1955,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1976](Yin_R_A1976_v1.md#finding) | Independent review of exact comparison on a direct product with a free product | [v1](Yin_R_A1976_v1.md) |
 | [Yin_R_A1977](Yin_R_A1977_v1.md#finding) | Independent review of comparison in a centralizer extension and graph products with a cyclic vertex | [v1](Yin_R_A1977_v1.md) |
 | [Yin_R_A1978](Yin_R_A1978_v1.md#finding) | Independent review of opposite rank residues from polynomial relations and derivations | [v1](Yin_R_A1978_v1.md) |
+| [Yin_R_A1979](Yin_R_A1979_v1.md#finding) | Independent review of exact division and bounded integral representatives on distant shells | [v1](Yin_R_A1979_v1.md) |
+| [Yin_R_A1980](Yin_R_A1980_v1.md#finding) | Independent review of one extra coordinate for simultaneous identity augmentation and congruence | [v1](Yin_R_A1980_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
