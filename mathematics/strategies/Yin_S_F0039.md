@@ -85,6 +85,7 @@ If at least one active letter is absent from the denominator, the [mixed derivat
 With the same absent letter, [a compatible signed transpose](../claims/Yin_C_F0638_v1.md#statement) also gives the almost sure conclusion on the sizes satisfying both identities.
 For [exact off-diagonal signs with the matching channel equivalence](../claims/Yin_C_F0642_v1.md#statement), one can drop the equality of kernel spaces if the nonzero diagonals on negative-sign letters occupy only a sublinear number of sites.
 Even when every active letter enters the denominator, [matching several actual solution columns](../claims/Yin_C_F0643_v1.md#statement) and [preserving the two kernels at selected sites](../claims/Yin_C_F0644_v1.md#statement) give two further sufficient conditions.
+For a matching signed numerator and input, [two linked channel actions](../claims/Yin_C_F0645_v1.md#statement) now suffice whenever each strict denominator factor carries noise.
 For arbitrary flags test [the common determinant after a fixed rank reduction](../claims/Yin_C_F0639_v1.md#statement), which retains cancellations between equivalent factors and strengthens the [logarithmic rank reduction](../claims/Yin_C_F0632_v1.md#statement).
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.

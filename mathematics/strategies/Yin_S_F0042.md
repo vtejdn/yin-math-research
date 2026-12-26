@@ -126,6 +126,8 @@ A [different sufficient condition](../claims/Yin_C_F0644_v1.md#statement) works 
 The [index labels](../claims/Yin_C_F0644_v1.md#labels) determine all admissible sites from the fixed exterior.
 The [independent review](../audits/reviews/Yin_R_F0648_v1.md#finding) checks that the condition is applied at each configuration and that the projection columns are retained on their full original ranges.
 The [growing-kernel example](../claims/Yin_C_F0644_v1.md#example) has neither phase property on the denominator.
+For exact input signs and a matching channel form, [the linked actions](../claims/Yin_C_F0645_v1.md#lifts) give [the full limit](../claims/Yin_C_F0645_v1.md#statement) if all strict denominator factors carry noise, or more generally under (4) there.
+The [independent review](../audits/reviews/Yin_R_F0649_v1.md#finding) covers the order of the four factors and the mixed subtraction, including [a denominator with full kernel support at every odd size](../claims/Yin_C_F0645_v1.md#example).
 The remaining moving-kernel questions include nearly signed constant factors and the contribution from constant triangular layers on which the prescribed actions vanish.
 Retain the original arrays and the Moore–Penrose convention at every size.
 
