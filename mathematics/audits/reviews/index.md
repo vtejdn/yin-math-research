@@ -1916,6 +1916,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1937](Yin_R_A1937_v1.md#finding) | Independent review of exact input loss for rectangular relative inverses and the coset limit. | [v1](Yin_R_A1937_v1.md) |
 | [Yin_R_A1938](Yin_R_A1938_v1.md#finding) | Independent review of exceptional row directions from equations on direct powers. | [v1](Yin_R_A1938_v1.md) |
 | [Yin_R_A1939](Yin_R_A1939_v1.md#finding) | Independent review of the classification of single fractions after adjoining two free groups. | [v1](Yin_R_A1939_v1.md) |
+| [Yin_R_A1940](Yin_R_A1940_v1.md#finding) | Independent review of logarithmic loss on each double coset of an intertwiner | [v1](Yin_R_A1940_v1.md) |
+| [Yin_R_A1941](Yin_R_A1941_v1.md#finding) | Independent review of rational kernels in one copy and in repeated copies | [v1](Yin_R_A1941_v1.md) |
+| [Yin_R_A1942](Yin_R_A1942_v1.md#finding) | Independent review of saturation in the direction count and the four exceptional points | [v1](Yin_R_A1942_v1.md) |
+| [Yin_R_A1943](Yin_R_A1943_v1.md#finding) | Independent review of the spans of powers on both sides of one fraction | [v1](Yin_R_A1943_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
