@@ -3,6 +3,13 @@
 The entries below locate reusable definitions and conventions, including those used in the [definition-use record](../ledger/Yin_L_F0004_v1.md#claim-definition-uses).
 The linked responsible materials retain the complete formulations, source editions, passages, adaptations and inspection limits.
 Grouping related entries supplies navigation without identifying their constructions or normalizations.
+### Negative logarithms and the dilation test
+
+[C1987](../claims/Yin_C_A1987_v1.md#six-pairs-of-directions) fixes the truncated logarithms for arbitrary columns and the cyclic ordering of the six monomials.
+[C1988](../claims/Yin_C_A1988_v1.md#the-dichotomy) defines the complementary idempotents by convergence in measure.
+[C1990](../claims/Yin_C_A1990_v1.md#the-six-summands) uses their joint products in the order-six case.
+[C1989](../claims/Yin_C_A1989_v1.md#a-list-and-a-single-matrix) specifies the inverse norms recovering the negative logarithmic integral with zero omitted.
+
 Consumer links identify recorded statement uses, preserved proof versions or comparisons; the actual consuming statements and proofs determine applicability and current proof selection.
 
 ## Group index

@@ -1930,6 +1930,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1951](Yin_R_A1951_v1.md#finding) | Independent review of the rank threshold for a pencil and rigidity at equality | [v1](Yin_R_A1951_v1.md) |
 | [Yin_R_A1952](Yin_R_A1952_v1.md#finding) | Independent review of rationality in a free product and the intersection with one factor | [v1](Yin_R_A1952_v1.md) |
 | [Yin_R_A1953](Yin_R_A1953_v1.md#finding) | Independent review of two bounds for removing scalar parameters | [v1](Yin_R_A1953_v1.md) |
+| [Yin_R_A1954](Yin_R_A1954_v1.md#finding) | Independent review of logarithmic bounds for adjacent coefficients | [v1](Yin_R_A1954_v1.md) |
+| [Yin_R_A1955](Yin_R_A1955_v1.md#finding) | Independent review of resolvents under affiliated dilation | [v1](Yin_R_A1955_v1.md) |
+| [Yin_R_A1956](Yin_R_A1956_v1.md#finding) | Independent review of the inverse norms recovering the negative logarithmic integral | [v1](Yin_R_A1956_v1.md) |
+| [Yin_R_A1957](Yin_R_A1957_v1.md#finding) | Independent review of six invariant summands and an integral pencil for the order-six test in C1990. | [v1](Yin_R_A1957_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
