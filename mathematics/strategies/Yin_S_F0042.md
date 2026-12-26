@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Control the determinant on singular samples in heterogeneous arrays when the kernel moves and the nullity may grow. |
+| priority | Remove the fixed number of remaining inverse logarithms for a nonconstant strict numerator and test coupled factors on singular array samples. |
 | parent | [Planar convergence and the prescribed-level obstruction](Yin_S_F0039.md#structural-separation-of-planar-and-prescribed-level-problems) |
 
 ## Why the singular sizes require a separate comparison
@@ -27,10 +27,10 @@ A negligible rank fraction at all inverse nodes by itself gives no general nonno
 
 On 2026-12-26 the [moving kernel example](../drafts/Yin_D_F0062.md#exterior) exposed the problem with restricting the original trial to constant nullity.
 The kernel line can move at each switch and the [extracted coefficients](../drafts/Yin_D_F0062.md#minors) can fail the complementary minor identity.
-The [enlarged inverse calculation](../drafts/Yin_D_F0063.md#border) uses fixed border axes transverse to the kernel and cokernel.
+The [enlarged inverse calculation](../claims/Yin_C_F0621_v1.md#border) uses fixed border axes transverse to the kernel and cokernel.
 It permits a moving kernel and restores the determinant identities.
-The [remaining comparison](../drafts/Yin_D_F0063.md#criterion) asks for control on the middle inverse only.
-These are exploratory inputs.
+The [remaining comparison](../claims/Yin_C_F0621_v1.md#statement) asks for control on the middle inverse only.
+The [independent review](../audits/reviews/Yin_R_F0625_v1.md#finding) checks the comparison for arbitrary sublinear nullity and level-independent projections of sublinear codimension.
 
 ## Next discriminating steps
 
@@ -64,8 +64,19 @@ Odd finitary rank corrections may have either sign because the two square rank l
 A growing nullity and singular vectors that move with each star can occur in the same calculation.
 The [coordinate comparison](../drafts/Yin_D_F0063.md#coordinates) gives a sublinear loss on any single sample.
 The [middle prescription](../drafts/Yin_D_F0063.md#direct) would also need control of minors across the selected alternatives.
-First reduce the number of positive inverse logarithms that need this control.
-Test projected inverse equations with independent Gaussian sources by keeping the equations for both kernel projections during each row exposure.
-For a nonconstant strict numerator a controlled observation must retain the middle coordinates despite arbitrarily large constant-channel solutions.
+The [reconstruction from one observation](../claims/Yin_C_F0622_v1.md#statement) retains the required middle coordinates even when other components are arbitrarily large.
+The [logarithmic cutoff](../claims/Yin_C_F0623_v1.md#statement) uses independent Gaussian sources with the two projection constraints included as additional equations.
+The [fixed cutoff](../claims/Yin_C_F0625_v1.md#statement) then uses several columns on an ordered grid and one common projection across the level disks.
+The checks are [R626](../audits/reviews/Yin_R_F0626_v1.md#finding), [R627](../audits/reviews/Yin_R_F0627_v1.md#finding) and [R629](../audits/reviews/Yin_R_F0629_v1.md#finding).
+For a nonconstant strictly expanding numerator of order \(p=m+q\) it remains to control the centered sum of the first \(2(p+2q+2p q^2)\) positive singular logarithms after projection.
+This number does not depend on the nullity.
+
+The [square projection system and its derivative](../claims/Yin_C_F0624_v1.md#statement), checked in [R628](../audits/reviews/Yin_R_F0628_v1.md#finding), let one test a single column if two simultaneous responses at a second center are available.
+The [single orientation result](../claims/Yin_C_F0626_v1.md#statement), checked in [R630](../audits/reviews/Yin_R_F0630_v1.md#finding), permits unbounded auxiliary coordinates.
+Its [extra rows](../claims/Yin_C_F0626_v1.md#changes) must come from prescribed families with at most exponential total size or satisfy the stated averaged interpretation.
+Actual ordered comparisons use changes chosen after observing the array.
+Resolve this quantifier and the simultaneous prescription on both orientations, including the case of an almost exact transpose relation.
+A [same-column cancellation](../ledger/Yin_L_F0080_v24.md#alternating) limits the use of just one bilinear test even at growing nullity.
+
 For a reducible numerator determine which of these observations can be made on an individual strict factor before comparing the whole determinant.
-Keep these as separate tests until the estimates and their joint exceptional sets are established.
+Keep this question separate from the first direction on one strict block.

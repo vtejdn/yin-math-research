@@ -2515,6 +2515,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0622](Yin_R_F0622_v1.md#finding) | Independent review of the fixed-law criterion for Moore–Penrose disk moments and the common atomic counterexamples. | [v1](Yin_R_F0622_v1.md) |
 | [Yin_R_F0623](Yin_R_F0623_v1.md#finding) | Independent review of all-size Brown convergence, signed rank corrections and fixed levels for nested expressions. | [v1](Yin_R_F0623_v1.md) |
 | [Yin_R_F0624](Yin_R_F0624_v1.md#finding) | Independent review of nested disk moments and growth classes with the separate weak convergence hypothesis on arrays. | [v1](Yin_R_F0624_v1.md) |
+| [Yin_R_F0625](Yin_R_F0625_v1.md#finding) | Independent review of the middle inverse criterion, its two cutoffs, the pathwise quantifier and constant flag case. | [v1](Yin_R_F0625_v1.md) |
+| [Yin_R_F0626](Yin_R_F0626_v1.md#finding) | Independent review of recovery from a fixed scalar observation for an affine system with additional channels. | [v1](Yin_R_F0626_v1.md) |
+| [Yin_R_F0627](Yin_R_F0627_v1.md#finding) | Independent review of the logarithmic cutoff independent of the nullity for a nonconstant strict numerator. | [v1](Yin_R_F0627_v1.md) |
+| [Yin_R_F0628](Yin_R_F0628_v1.md#finding) | Independent review of the fixed projection probes, determinant and cofactor estimates and grouping of the two heights. | [v1](Yin_R_F0628_v1.md) |
+| [Yin_R_F0629](Yin_R_F0629_v1.md#finding) | Independent review of the fixed cutoff for the strict nonconstant numerator with a moving singular denominator. | [v1](Yin_R_F0629_v1.md) |
+| [Yin_R_F0630](Yin_R_F0630_v1.md#finding) | Independent review of the single-orientation prescription with arbitrarily large auxiliary components, including its directional interpolation bound and prescribed extra rows. | [v1](Yin_R_F0630_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

@@ -78,6 +78,8 @@ The [enlarged inverse route](Yin_S_F0042.md#route) gives [all-size Moore–Penro
 The [nested theorem](../claims/Yin_C_F0619_v1.md#statement) covers even rectangular inverse nodes with a free kernel.
 It computes two ranks of affine systems before passing to the logarithms.
 Its central remaining question concerns nonnormal outputs on singular samples of heterogeneous arrays.
+For the original realization with a nonconstant strict numerator, [the middle comparison](../claims/Yin_C_F0621_v1.md#statement) and [the fixed cutoff](../claims/Yin_C_F0625_v1.md#statement) reduce this question to a fixed number of singular logarithms even with unbounded sublinear nullity.
+The comparison uses local oscillations after centering.
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.
 Curtail restricted mixture and logarithmically modified input cases while working on the original laws.
