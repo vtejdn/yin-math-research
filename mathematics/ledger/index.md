@@ -173,6 +173,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_L_A0167](Yin_L_A0167_v1.md) | Rigidifying noncommutative spaces on discrete group rings: diagonal-intertwining stability for soficity, Euler–Gauss–Witt trace congruences and their commutative-lattice barrier, and higher-dimensional amplification architectures | [v1](Yin_L_A0167_v1.md) |
 | [Yin_L_A0168](Yin_L_A0168_v1.md) | Five-route boundary falsifications and rigidity barriers: Schwartz trace-class rank-one boundaries, zero-scale subprojection inheritance, mod-p^k bordered-pencil inversions, first-cohomology vanishing on universal (FA) groups, and single-letter free-Haar variational reduction | [v1](Yin_L_A0168_v1.md) |
 | [Yin_L_A0169](Yin_L_A0169_v1.md) | Free-product unitary dual-group symmetries on G*Z: exact subordination collapse of L168 Proposition 5 to a single-parameter integer-Gram pencil on G, base-blindness barriers, and two-comultiplication scalar nilpotent witnesses | [v1](Yin_L_A0169_v1.md) |
+| [Yin_L_A0170](Yin_L_A0170_v1.md) | Large tensor intersections without a vector of bounded slice rank | [v1](Yin_L_A0170_v1.md) |
 | [Yin_L_F0001](Yin_L_F0001_v1.md) | Original normal polynomial-domain contract comparison | [v1](Yin_L_F0001_v1.md) |
 | [Yin_L_F0002](Yin_L_F0002_v1.md) | Bounded Linearization: Exploratory Evidence | [v1](Yin_L_F0002_v1.md) |
 | [Yin_L_F0003](Yin_L_F0003_v1.md) | Boundedness after the Affiliated Main Theorem | [v1](Yin_L_F0003_v1.md) |

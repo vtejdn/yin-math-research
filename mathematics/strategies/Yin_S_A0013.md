@@ -7,8 +7,8 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Prove triviality of scalar rational kernel projections and exclude rank-one right-commutator sums on a fixed finite marking, establishing that the affiliated division closure is a division ring. |
-| [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Decide complete deletion for finitely generated torsion-free groups. C1892 identifies a single remaining scalar support even at a vertex with invertible near-scalar compression. Defer graph simplifications until an independent constraint on this support is available. C1913–C1916 recover the whole regular closure of the indicated finite, commuting and return-time observations with their shift in the ambient division closure. C1900 and C1904 restrict a nonfull symbol under finite-index transfer to an equivariant root with a nontrivial power invisible in every finite-dimensional unitary representation. |
+| [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Prove triviality of scalar rational kernel projections and exclude rank-one right-commutator sums on a fixed finite marking, establishing that the affiliated division closure is a division ring. C1917 restricts both sides of each nontrivially labeled cycle in a smallest rank failure. |
+| [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Decide complete deletion for finitely generated torsion-free groups. C1892 identifies a single remaining scalar support even at a vertex with invertible near-scalar compression. Defer graph simplifications until an independent constraint on this support is available. C1913–C1916 recover the whole regular closure of the indicated finite, commuting and return-time observations with their shift in the ambient division closure. C1900 and C1904 restrict a nonfull symbol under finite-index transfer to an equivariant root with a nontrivial power invisible in every finite-dimensional unitary representation. C1918 treats the commuting intersection test with a uniform matrix size bound on one side up to small rank error. |
 | [Yin_T_A0004_v2](../tasks/Yin_T_A0004_v2.md#contract) | Test division-closure regularity and the separation between $\mathsf A_{\mathrm{fp}}$ and $\mathsf R$ (C447 and C1852) on finitely presented torsion-free groups without class-$\mathcal X$ quotients ($U$ and $V_*$). |
 | [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Detect a single integral matrix with divergent negative logarithmic integral from failure of abelian-subgroup descent or nonconstant cyclic projection traces (C694). |
 
@@ -83,6 +83,13 @@ On any finite marking $S$ of $G$, `A0001` ($D_G$ a division ring) is equivalent 
    At most two incident faces per edge give a group-ring kernel projection on a torsion-free group.
    With three incident faces [C1911](../claims/Yin_C_A1911_v1.md#decision-reviewed-two-probabilities) gives the analytic limit test but no rational expression for that limit.
    Any use of this test to prove deletion needs exact recovery at the third order.
+   In a smallest failure of deletion or of integral rank, [C1917](../claims/Yin_C_A1917_v1.md#decision-reviewed-cycle-constraints) forces every cycle with nonidentity label to visit both a row and a column with three pairwise independent projected vectors.
+   On each side the remaining equations admit simultaneous reduction to independent scalar equations with a kernel vector of full support.
+   The two reductions can have different components and changes of representatives.
+   In the ordinary tensor comparison left open by C541, [C1918](../claims/Yin_C_A1918_v1.md#decision-reviewed-tensor-intersections) bounds the number of indices when just one side admits approximation in summed rank by matrix fibers of bounded size.
+   This permits a gap above a positive diagonal.
+   [L170](../ledger/Yin_L_A0170_v1.md#limits-of-this-obstruction) records why a large intersection alone cannot be expected to supply even one tensor of bounded slice rank.
+   For unbounded sizes on both sides, test the excess over the intersection forced by scalar coordinate subspaces.
    Resume the specific two-run construction only with an obstruction in the full ambient ring, respecting [C176](../claims/Yin_C_A0176_v1.md#statement) and [C447](../claims/Yin_C_A0447_v1.md#statement).
 2. **Test post-cutoff $t^{-2}$-tail decay (`C1852`) and rank-one boundary range separation (`C1057`; joint with [Yin_S_A0099](Yin_S_A0099.md#route) and [Yin_S_A0003](Yin_S_A0003.md#route)).**
    Combine `C1057`'s ordinary-rank-preserving bounded $*$-regular boundary approximation ($uv=0$ over $\overline{F(G)}$) with `C1852`'s post-cutoff uniform decay criterion and `C694` short-interval cyclic-trace divergence bounds on torsion-free $\mathcal S_{\mathrm{fa}}(G)$ groups outside class $\mathcal X$.
