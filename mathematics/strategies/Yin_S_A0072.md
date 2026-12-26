@@ -9,14 +9,14 @@ author: Yin
 | --- | --- |
 | [A0009](../tasks/Yin_T_A0009_v4.md#contract) | Couple 1D regular Kneser diagonal comultiplication $D_0(\delta_g)=\delta_g\otimes\delta_g$ (`C935(3)` $\ker(p\odot(1-p))=\{0\}$) and balanced matrix frames directly with kernel-maximality relative inverses ($I_n-ZT=P$ and `C1057` $uv=0$) under [Yin_S_A0111](Yin_S_A0111.md#route) (`(WM2)`) after [L168 Propositions 2–3](../ledger/Yin_L_A0168_v1.md#subprojection-inheritance) resolved the Step-2 Decision Gate. |
 | [A0004](../tasks/Yin_T_A0004_v2.md#contract) | Exclude minimal fractional matrix witnesses over finitely presented torsion-free groups without class-$\mathcal{X}$ quotients ($U$, $P_{\mathrm{fp}}$, and $V_*$) by coupling cross-corner comultiplication injectivity with explicit relative-inverse / base-block equations (`C157 v2`, `C1057`, `C1603(9)`). |
-| [A0001](../tasks/Yin_T_A0001_v1.md#contract) | Exclude minimal fractional matrix witnesses and rank-one commutator boundaries (C157 v1–v2 and C1057) across finitely generated torsion-free $\mathcal{S}_{\mathrm{fa}}(G)$ groups by coupling comultiplicative product growth with relative-inverse kernel maximality. |
+| [A0001](../tasks/Yin_T_A0001_v1.md#contract) | For a fractional kernel projection, use C1893 to measure the spectrum of its diagonal product with its complement. Test the stronger restriction that the projection is the full kernel of a fixed group-ring matrix. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Independent root route (promoted from paused Yin_S_A0050 and absorbing superseded Yin_S_A0064) paired with [Yin_S_A0111](Yin_S_A0111.md#route) and [Yin_S_A0099](Yin_S_A0099.md#route)/[Yin_S_A0112](Yin_S_A0112.md#route) on second-priority `A0004` and `A0001` (`L167` Architecture II): execute the Step-2 Decision Gate redirection ([L168 Propositions 2–3](../ledger/Yin_L_A0168_v1.md#subprojection-inheritance)), curtailing standalone zero-scale ($s=0$) homogeneous matrix `C1619` + `C910` + $GL_n(\mathbb{C})$ tests omitting kernel maximality, and couple doubly balanced frames and cross-corner comultiplication injectivity $\ker(p\odot(1-p))=\{0\}$ ([C935 (3)](../claims/Yin_C_A0935_v1.md#a-torsion-free-group)) directly with explicit affiliated relative inverses $I_n-ZT=P$ ([C157 v2](../claims/Yin_C_A0157_v2.md#statement), [C1057](../claims/Yin_C_A1057_v1.md#the-commutator-equation), [C1603 (9)](../claims/Yin_C_A1603_v1.md#fixing-every-other-entry)). |
+| priority | For A0001 compare the whole kernel with the kernel of its equations restricted to a subgroup, using the displacement in C1893. The homogeneous tests omitting kernel maximality remain curtailed by L168. Retain the distinct uses with S99, S111 and S112 and the lineage from S50 and S64. |
 
 ## Feedback and lineage
 
@@ -45,8 +45,11 @@ Because $P^{(p)}<\pi_{\ker T}$ violates **kernel maximality** $I_n-ZT=P$, this r
 
 ## Next Discriminating Step and Decision Conditions
 
-1. **Couple `C935(3)` cross-corner comultiplication injectivity ($\ker(p\odot(1-p))=\{0\}$) with `C157 v2` / `C1057` cleared relative-inverse and zero-product equations (joint with [Yin_S_A0111](Yin_S_A0111.md#route) and [Yin_S_A0099](Yin_S_A0099.md#route)/[Yin_S_A0112](Yin_S_A0112.md#route)).**
-   In rolling `D`, apply $D_0$ directly to the doubly balanced simultaneous left-right relative-inverse system $(c\tilde{u}L=\zeta_{\mathrm{out}}\alpha,\ L\tilde{v}c=\beta cp,\ cp\cdot qc=0)$ ([C157 v2](../claims/Yin_C_A0157_v2.md#statement), [C1057](../claims/Yin_C_A1057_v1.md#statement)), to [C1603 (9)](../claims/Yin_C_A1603_v1.md#fixing-every-other-entry) base equations, and—for rational fractional ranks $\rho=p/q$—to the bounded scalar square-zero witness $g_{12}^2=0\in\mathcal{N}(G*\mathbb{Z})\cap D_{L+1}(G*\mathbb{Z})$ under $(\Delta_0,\tilde{\partial}_u)$ ([C242](../claims/Yin_C_A0242_v1.md#statement)–[C243](../claims/Yin_C_A0243_v1.md#statement), [L169 Proposition 2](../ledger/Yin_L_A0169_v1.md#base-blindness-and-two-comultiplications)) on $U$, $P_{\mathrm{fp}}$, and $V_*$ to test whether finite-support rational pencil propagation contradicts $\ker(p\odot(1-p))=\{0\}$.
+1. **Quantitative comparison for a full kernel.**
+   For an actual projection \(P=I-T^\dagger T\), the complementary product in [C1893](../claims/Yin_C_A1893_v1.md#decision-reviewed-diagonal-products) has a linear spectral mass bound when the trace of \(P\) is nonintegral.
+   The bound established on 26 December 2026 applies even to positive contractions and cannot by itself rule out the [fractional subprojections of L168](../ledger/Yin_L_A0168_v1.md#subprojection-inheritance).
+   Test whether an unusually large mass at a small threshold forces the coefficients of \(P\) into a subgroup of polynomial growth, and whether the finite system then forces an actual kernel over that subgroup.
+   In this last step the whole kernel matters, since the rank of the subgroup kernel is bounded by the trace of the whole kernel and need not be bounded by that of an arbitrary subprojection.
 2. **Retain $n=1$ scalar `C1619(5)` for torsion-free amenable zero-divisor exclusions (`A0002`; joint with [Yin_S_A0010](Yin_S_A0010.md#route)).**
    Apply [C1619 (5)](../claims/Yin_C_A1619_v1.md#statement) directly at $n=1$ (where subprojection inheritance is absent) to tighten minimal-support bounds on [C1092](../claims/Yin_C_A1092_v1.md#statement) half-rank amenable models.
 

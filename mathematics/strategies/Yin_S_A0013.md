@@ -8,7 +8,7 @@ author: Yin
 | Task | Scope |
 | --- | --- |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Prove triviality of scalar rational kernel projections and exclude rank-one right-commutator sums on a fixed finite marking, establishing that the affiliated division closure is a division ring. |
-| [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Decide complete deletion $D_G=R_G$ on finitely generated torsion-free groups via norm-near-scalar single-vertex cubic-cover projections (C1486), finite-list first-variation separation (C1195), post-cutoff $t^{-2}$-tail decay (C1852), and rank-one commutator range separation (C131 v4 and C157 v1). |
+| [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Decide complete deletion for finitely generated torsion-free groups. C1892 identifies a single remaining scalar support even at a vertex with invertible near-scalar compression. Defer graph simplifications until an independent constraint on this support is available. Test failure by a nonrational kernel on an enlargement, taking account of C176 and C447. |
 | [Yin_T_A0004_v2](../tasks/Yin_T_A0004_v2.md#contract) | Test division-closure regularity and the separation between $\mathsf A_{\mathrm{fp}}$ and $\mathsf R$ (C447 and C1852) on finitely presented torsion-free groups without class-$\mathcal X$ quotients ($U$ and $V_*$). |
 | [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Detect a single integral matrix with divergent negative logarithmic integral from failure of abelian-subgroup descent or nonconstant cyclic projection traces (C694). |
 
@@ -17,7 +17,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Primary active root for third-priority `A0003` ($D_G=R_G$) and Stage 1 of `L167` Amplification Architecture III paired with [Yin_S_A0110](Yin_S_A0110.md#route) (with children Yin_S_A0004, Yin_S_A0044, and Yin_S_A0102 paused): apply C1195 four-reading bilateral first-variation separation and C131 v4 relation-matrix injectivity $\ker(KK^*)=0$ directly to C1486's norm-near-scalar single-vertex cubic-cover projection $q(v)$ ($\lVert r^{-1}q(v)-I\rVert<\epsilon$, eliminating unbounded denominators) to bridge $\overline{D_G}^{\,\mathrm{rk}}=\overline{R_G}^{\,\mathrm{rk}}$ (C830) to exact $D_G=R_G$ inside $\mathcal S_{\mathrm{fa}}(G)$ without $\iota(R_G)<\infty$, alongside C1852's post-cutoff uniform $t^{-2}$-tail decay criterion. Class-$\mathcal X$ graph-of-groups closure extensions (C1368–C1369 and C1385) are curtailed for universal `(FA)` groups under C1359 v2. |
+| priority | For A0003 test whether the rationality of the kernel projection can fail without a discontinuity of marked ranks. A successful construction would have to survive the larger division closure of the ambient group. S4, S44 and S102 remain paused. The separate uses of this route are unchanged. |
 
 <a id="current-allocation"></a>
 <a id="rational-coefficients-and-subgroup-cosets"></a>
@@ -40,14 +40,21 @@ On any finite marking $S$ of $G$, `A0001` ($D_G$ a division ring) is equivalent 
 ## Central Obstruction and Key Open Points
 
 1. **Rank-closure approximation versus exact membership without $\iota(R_G)<\infty$ (`C788`, `C830`, `C1196`, `C1359 v2`):**
-   While graph-of-groups closure equality holds across hyperbolic, virtually cyclic, and elementary amenable vertices ([C1368](../claims/Yin_C_A1368_v1.md#statement)–[C1369](../claims/Yin_C_A1369_v1.md#statement), [C1385](../claims/Yin_C_A1385_v1.md#graphs)), `(FA)` universal groups $P_{\mathrm{fp}},U$ and $V_*$ lie outside class $\mathcal X$ ([C1359 v2](../claims/Yin_C_A1359_v2.md#consequences)), and `C1196` rules out sequential normal-state separation, leaving finite determining-list extraction on `C1486`'s near-scalar $q(v)$ (where graph size $N$ remains unbounded) as the decisive open bridge.
+   [C1359 v2](../claims/Yin_C_A1359_v2.md#consequences) permits the finitely presented test group \(P_{\rm fp}\) to have (FA) and no nontrivial homomorphism to \(\mathcal X\).
+   The sequential normal-state test fails by [C1196](../claims/Yin_C_A1196_v1.md#decision-reviewed-cofinality).
+   On the graphs of [C1892](../claims/Yin_C_A1892_v1.md#decision-reviewed-one-vertex), a single vertex reading suffices for the test even at the original marking.
+   A finite determining list exists exactly when the original scalar kernel projection is rational.
+   Removing the vertex leaves a kernel of precisely that projection's trace, although the visible diagonal can be bounded away from zero.
 2. **Canonical-basis specificity and external rank $\ge 4$ (`C157 v2`, `C389`, `C797`):**
    Noncanonical tracial models matching $\tau_G$ on arbitrary balls ([C140](../claims/Yin_C_A0140_v1.md#statement), [C389](../claims/Yin_C_A0389_v1.md#decision-reviewed-noncanonical-singular-control)) and Property-(T) asymptotic commutation tests ([C797](../claims/Yin_C_A0797_v1.md#decision-reviewed-rank-gap)) still admit nonrational projections, while $\partial_S K=c(1-p)P_e pc$ ([C157 v2](../claims/Yin_C_A0157_v2.md#statement)) has external rank $\ge 4$.
 
 ## Next Discriminating Step and Decision Conditions
 
-1. **Pair `C1195` finite-list first variations and `C131 v4` $\ker(KK^*)=0$ on `C1486` near-scalar cubic-vertex projections (joint with [Yin_S_A0110](Yin_S_A0110.md#route)).**
-   Apply `C1195` four-reading first variations directly to $q(v)=e_v^*p_{\ker B}e_v$ satisfying $\lVert r^{-1}q(v)-I\rVert<\epsilon$ and trivial $m$-ball neighborhood in `C1486` (avoiding unbounded denominators $H^{-1}$ and $0\in\sigma(c)$) to test whether the finite cubic-graph equations enforce a finite determining list of old readings proving $q(v)\in D_G$ without $\iota(R_G)<\infty$.
+1. **Rationality in a larger group.**
+   On 26 December 2026 the [local equations in C1892](../claims/Yin_C_A1892_v1.md#what-the-local-equations-force) left the freedom to add \(zp_{\ker x}\) in one coordinate.
+   Resume this local argument only with a constraint on all such changes from the actual group-ring relations.
+   For a different test, suppose a torsion-free group has a rational half-trace projection.
+   Determine whether one can obstruct rationality in the entire lamp group using the [two runs of C173](../claims/Yin_C_A0173_v1.md#statement), without specializing arbitrary denominators at a periodic word ([C176](../claims/Yin_C_A0176_v1.md#statement)) or assuming an existing rank jump ([C447](../claims/Yin_C_A0447_v1.md#statement)).
 2. **Test post-cutoff $t^{-2}$-tail decay (`C1852`) and rank-one boundary range separation (`C1057`; joint with [Yin_S_A0099](Yin_S_A0099.md#route) and [Yin_S_A0003](Yin_S_A0003.md#route)).**
    Combine `C1057`'s ordinary-rank-preserving bounded $*$-regular boundary approximation ($uv=0$ over $\overline{F(G)}$) with `C1852`'s post-cutoff uniform decay criterion and `C694` short-interval cyclic-trace divergence bounds on torsion-free $\mathcal S_{\mathrm{fa}}(G)$ groups outside class $\mathcal X$.
    Curtail sequential normal-state tests (`C1196`), finite-moment tests (`C389`, `C797`), $\mathcal S_1$-continuous spatial/cone/Hadamard relaxations and gapless `C1700`-compression substitutions ([L168](../ledger/Yin_L_A0168_v1.md#schwartz-rank-one-boundary)), and class-$\mathcal X$ graph-of-groups subcases (`C1368`–`C1369`, `C1385`).

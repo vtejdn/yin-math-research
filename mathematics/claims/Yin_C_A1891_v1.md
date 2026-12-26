@@ -171,7 +171,7 @@ Adding block logarithms and power traces proves (4) as stated.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-potentials)
 
 ## Assessment history
 
@@ -192,3 +192,22 @@ Adding block logarithms and power traces proves (4) as stated.
 | dependency | [C513](Yin_C_A0513_v1.md#decision-reviewed-indicable-logarithms) | Logarithmic ring, products and shears. |
 | dependency | [C1886](Yin_C_A1886_v1.md#decision-reviewed-logarithmic-returns) | Return series bound, component decomposition and finite restrictions. |
 | dependency | [C1890](Yin_C_A1890_v1.md#decision-reviewed-directed-returns) | The first visit product estimate at an edge, including its limit when the return series diverges. |
+
+### Decision reviewed-potentials
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-26T02:42 |
+| status | proved |
+| reason | I accept the convexity and recurrence arguments after the independent check in R1855. The minimizing potentials in the recurrence conclusion are chosen separately on the diagonal components. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | The radial minimum, boundary comparison, integral majorant and recurrent component conclusions. |
+| argument | [Argument](#argument) | Damped convexity, first visits, recurrence and triangular elimination. |
+| dependency | [C468](Yin_C_A0468_v1.md#decision-reviewed-lamp-comparison) | Subharmonicity of the regularized logarithms. |
+| dependency | [C1865](Yin_C_A1865_v1.md#decision-reviewed-integrated-tail) | Trace bound and radial formula after normalization. |
+| dependency | [C513](Yin_C_A0513_v1.md#decision-reviewed-indicable-logarithms) | Logarithmic ring, products and shears. |
+| dependency | [C1886](Yin_C_A1886_v1.md#decision-reviewed-logarithmic-returns) | Absolute summation, components and finite restrictions. |
+| dependency | [C1890](Yin_C_A1890_v1.md#decision-reviewed-directed-returns) | First visit inequality and edge estimate at recurrence. |
+| review | [R1855](../audits/reviews/Yin_R_A1855_v1.md#finding) | Independent whole-proof review including the five interfaces and the scope of attainment. |

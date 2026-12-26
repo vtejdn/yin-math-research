@@ -803,3 +803,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [CM11 unaudited discovery overview](CM11/readme.md#unaudited-discovery-overview) | Constructible functions and stability under parameterized Lebesgue integration. |
 | [KZ01 unaudited discovery overview](KZ01/readme.md#unaudited-discovery-overview) | Periods as absolutely convergent integrals on rational semialgebraic sets. |
 | [Lin82 unaudited discovery overview](Lin82/readme.md#unaudited-discovery-overview) | The transcendence of the circle constant in the original opening page. |
+| [TT20 unaudited discovery overview](TT20/readme.md#unaudited-discovery-overview) | Uniform growth of balls, isoperimetry, resistance and escape on vertex-transitive graphs. |
