@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test summability for the original arrays in Yin_C_F0510_v1, concentrating on repeated star comparisons and the near-skew obstruction. Keep the restricted-law and modified-entry branches curtailed. The negative universal converse in Yin_C_F0535_v1 leaves an individual-polynomial classification in F0012 v4. F0013 v3 and F0014 v3 remain completed. |
+| priority | Test summability for the original arrays in Yin_C_F0510_v1, concentrating on simultaneous near-skew signs after Yin_C_F0536_v1 and higher-rank star comparisons. Keep restricted-law and modified-entry branches curtailed. The negative universal converse in Yin_C_F0535_v1 leaves an individual-polynomial classification in F0012 v4. F0013 v3 and F0014 v3 remain completed. |
 
 <a id="structural-separation-of-planar-and-prescribed-level-problems"></a>
 <a id="settled-baselines-across-the-three-contracts"></a>
@@ -41,11 +41,15 @@ The remaining question concerns the boundary for individual polynomials.
 
 Enforce strict branch curtailment: pause adding further restricted entry-mixture hypotheses or artificial $O(\log n)$ perturbations along `C_F0514`–`C_F0530`, and confront unmodified `(L-off)+(D-trunc)` in [Yin_C_F0510_v1](../claims/Yin_C_F0510_v1.md#statement) bidirectionally:
 1. *Slow-decay falsification probe (priority test):* evaluate a nonnormal quadratic or two-channel polynomial on unmodified `(L-off)+(D-trunc)` arrays whose effective symmetry-breaking or active support size $m_n\rightarrow\infty$ satisfies $\sum_n e^{-cm_n}=\infty$, testing whether single-size planar failure probabilities decay non-summably under independent/adversarial cross-size couplings.
-2. *Rate-free proof test:* test whether rank-one near-skew phase alignment ([Yin_C_F0525_v1](../claims/Yin_C_F0525_v1.md#statement), [Yin_L_F0080_v17](../ledger/Yin_L_F0080_v17.md#compression)) and higher-rank local-inverse elimination ([Yin_L_F0080_v16](../ledger/Yin_L_F0080_v16.md#test)) produce single-size planar failure bounds summable in $n$ independently of the `(L-off)` decay rate.
+2. *Rate-free proof test:* [Yin_C_F0536_v1](../claims/Yin_C_F0536_v1.md#statement), checked in [Yin_R_F0539_v1](../audits/reviews/Yin_R_F0539_v1.md#finding), resolves the [one-channel proposal](../ledger/Yin_L_F0080_v17.md#target).
+   In a block with a rank-one noise coefficient, persistent alignment requires negative transpose signs for the entire pencil with the same site phases on every active input.
+   For a marked polynomial the necessary algebraic identities include all the words tested in [the contraction argument](../claims/Yin_C_F0536_v1.md#letter).
+   Compare the residual in the compatible case to the signed minors of [Yin_C_F0422_v2](../claims/Yin_C_F0422_v2.md#statement), allowing arbitrarily small input defects and odd ordinary dimensions.
+   For higher rank first test the two orientations of a common star when more near-kernel vectors are visible than the rank of the noise coefficient.
 3. *Planar necessity by polynomial:* compare the loss of variance visible to a low-degree polynomial with the law reproduced by [conditioning on one spectrum](../claims/Yin_C_F0535_v1.md#spectrum). First test genuinely mixed quadratics, where the reproducing polynomial kernel would have to be affine and cannot have a strict interior maximum of its modulus. This restriction applies only to that construction.
 
 Give the summability problem first priority.
-Test whether a common exterior change at several central configurations yields a level-independent linear observation or forces an algebraic symmetry of the entire strict pencil.
+When the two orientations give no gain, test whether a common exterior change at several central configurations yields a level-independent linear observation as proposed in [Yin_L_F0080_v16](../ledger/Yin_L_F0080_v16.md#test).
 A common symmetry of one input alone does not supply such an identity.
 A second test looks for a slowly decaying failure with positive-area effect under independence within each size.
 Retain a failure of these tests as a limitation of the corresponding mechanism, without inferring the opposite conclusion.
