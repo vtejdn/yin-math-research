@@ -205,4 +205,15 @@ The [positive return comparison](../claims/Yin_C_F0664_v1.md#statement) now give
 The extra two leaf equations use a reverse exchange at the alternative.
 The [independent review](../audits/reviews/Yin_R_F0668_v1.md#finding) checks both the uniform average over these exchanges and the transfer using an arbitrary successful half of the probe tuples.
 For almost sure convergence examine the actual prescriptions on nonconstant types for events of small probability.
-Further problems include nearly signed entries and phase relations holding on only some of the colors.
+
+<a id="weights"></a>
+## Different scales of departure from exact transposition
+
+The [weighted determinant comparison](../claims/Yin_C_F0666_v1.md#statement) allows the free diagonal squares in each paired or self-paired class to obey their transpose identities up to a separate scale.
+First reduce rank while retaining both projections of every perturbation.
+For the [lower estimate](../claims/Yin_C_F0666_v1.md#lower) translate in the inverse variables and control the defect after inverting again.
+The [independent review](../audits/reviews/Yin_R_F0670_v1.md#finding) checks the two tail truncations and the effect of zero or very small positive weights.
+The [mixed derivative criterion](../claims/Yin_C_F0667_v1.md#statement) only requires the separate directions multiplied by the corresponding weights in addition to the paired directions on the same initial inverse.
+The [independent review](../audits/reviews/Yin_R_F0671_v1.md#finding) checks the freely completed determinant and the joint power traces.
+Keep the same probe identifications and norm even for the separate directions.
+The next step is to estimate these derivatives on actual arrays with nearly signed entries or phase identities holding on only some of the colors.

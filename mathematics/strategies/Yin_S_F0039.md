@@ -98,6 +98,7 @@ The [test on the actual columns](../claims/Yin_C_F0657_v1.md#statement) gives [a
 The [changes of the two kernel equations](../claims/Yin_C_F0660_v1.md#statement) allow a further test even when [every literal affine representation fails](../claims/Yin_C_F0663_v1.md#obstruction) the static identity.
 The [positive mass argument on the full flag](../claims/Yin_C_F0664_v1.md#statement) gives convergence in probability without an action or concentration condition under either stated phase hypothesis.
 Keep the [unrestricted problem on singular samples](Yin_S_F0042.md#noiseless) active.
+For nearly signed entries the [comparison with separate weights](../claims/Yin_C_F0666_v1.md#statement) and [mixed derivative criterion](../claims/Yin_C_F0667_v1.md#statement) reduce the next estimate to paired and weighted individual directions tested on the same inverse.
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.
 Curtail restricted mixture and logarithmically modified input cases while working on the original laws.
