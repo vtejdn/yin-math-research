@@ -69,6 +69,10 @@ On any finite marking $S$ of $G$, `A0001` ($D_G$ a division ring) is equivalent 
    Even if the root is in the division closure, the resulting nontrivial central projection in the regular closure would disprove universal deletion via [C541](../claims/Yin_C_A0541_v1.md#decision-reviewed-central-descent), allowing a different torsion-free group.
    The [conjugate projections in C1907](../claims/Yin_C_A1907_v1.md#decision-reviewed-conjugate-involutions) recover rationality of the original kernel in both directions.
    Since they use a finite normal subgroup and require the original kernel for their own recovery, use them to test proposed criteria without inferring deletion from this scalar representation.
+   On the original group [C1910 (1)](../claims/Yin_C_A1910_v1.md#decision-reviewed-all-triangles) preserves the kernel test using all triangles of a graph of bounded degree with complex edge phases.
+   At most two incident faces per edge give a group-ring kernel projection on a torsion-free group.
+   With three incident faces [C1911](../claims/Yin_C_A1911_v1.md#decision-reviewed-two-probabilities) gives the analytic limit test but no rational expression for that limit.
+   Any use of this test to prove deletion needs exact recovery at the third order.
    Resume the specific two-run construction only with an obstruction in the full ambient ring, respecting [C176](../claims/Yin_C_A0176_v1.md#statement) and [C447](../claims/Yin_C_A0447_v1.md#statement).
 2. **Test post-cutoff $t^{-2}$-tail decay (`C1852`) and rank-one boundary range separation (`C1057`; joint with [Yin_S_A0099](Yin_S_A0099.md#route) and [Yin_S_A0003](Yin_S_A0003.md#route)).**
    Combine `C1057`'s ordinary-rank-preserving bounded $*$-regular boundary approximation ($uv=0$ over $\overline{F(G)}$) with `C1852`'s post-cutoff uniform decay criterion and `C694` short-interval cyclic-trace divergence bounds on torsion-free $\mathcal S_{\mathrm{fa}}(G)$ groups outside class $\mathcal X$.

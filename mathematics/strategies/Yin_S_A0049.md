@@ -7,7 +7,7 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Decide individual determinant class and bounds at fixed size and coefficient sum on torsion-free groups. C1894 rules out controlling all translated frames or using only Gram integrality, integral ranks and trace congruences. C1895 bounds the cost of the exceptional scales and C1898 removes the parts admitting long paths with two active terms. C1901–C1903 separate fixed independent deletion from the full logarithmic loss. C1906 v2 and C1908 bound the logarithmic loss after lifting the indicated formulas or collected terms. Test whether finite integral equations control the dependence on the deletion probability. |
+| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Decide individual determinant class and bounds at fixed size and coefficient sum on torsion-free groups. C1894 rules out controlling all translated frames or using only Gram integrality, integral ranks and trace congruences. C1895 bounds the cost of the exceptional scales and C1898 removes the parts admitting long paths with two active terms. C1901–C1903 separate fixed independent deletion from the full logarithmic loss. C1906 v2 and C1908 bound the logarithmic loss after lifting the indicated formulas or collected terms. C1909–C1911 isolate the first uncontrolled order in the mean kernel projection at small retention. The three-site test uses the original group. |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | After C1222 refuted `-C'k` on general boundedly invertible row/column-sum-$\le 3$ pencils over $V_*$ (C773), test fixed-size singular-tail lower bounds (C608(4)) and restricted fixed-path-list (C736) or single-matrix number-field specialization pencil bounds feeding complex rank continuity (C726, with Yin_S_A0003). |
 | [Yin_T_A0004_v2](../tasks/Yin_T_A0004_v2.md#contract) | Test fixed-size singular-tail costs, single-matrix Gaussian-covariance duality (C461 and C1203), single-moving-power geometric-nullity witnesses (C1603), and fixed-determinant inverse-square tail coefficients (C1852) on Chiodo's universal group $U$ and the representation-trivial torsion-free group $V_*$ (C561 and C1222). |
 
@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | For torsion-free A0006 test whether integral group-ring arithmetic bounds the cost of the ordered interpolation in C1902 at small errors or excludes the rapid endpoint growth in C1903. Keep the remaining cancellations in C1898 in scope. For A0001 the single diagonal on S72 has reached the obstruction of C1899. The separate A0004 objective and its allocation are unchanged. |
+| priority | For torsion-free A0006 test the square integral of C1911 at order three where three triangles meet an edge. Compare with the bound two in C1910. Keep the remaining cancellations in C1898 and the arithmetic cost in C1902 in scope. For A0001 the single diagonal on S72 has reached the obstruction of C1899. The separate A0004 objective and its allocation are unchanged. |
 
 ## Feedback and lineage
 
@@ -98,6 +98,15 @@ Concentrate work strictly on tests that operate on arbitrary torsion-free groups
    Its losses can grow faster than any prescribed rate as the deletion probability tends to zero.
    Thus further bounds with uncontrolled dependence on that probability cannot decide the original question.
    Test whether the cost in C1902 (2) is constrained by integral coefficients on a fixed group-ring matrix or whether the measured loss can be large despite this additional restriction.
+   A different use of independent deletion measures the **mean kernel projection** as retention tends to zero.
+   On 26 December 2026 [C1909](../claims/Yin_C_A1909_v1.md#decision-reviewed-small-retention) identified every fixed order of this mean in operator norm, including a uniform estimate for sufficiently small positive thresholds.
+   [C1911 (1)](../claims/Yin_C_A1911_v1.md#decision-reviewed-two-probabilities) compares the regularized means at retention \(p\) and \(p^2\) by a square integral that needs no prior value of the limiting projection.
+   Orders one and two have a bounded integral.
+   At order three [C1910](../claims/Yin_C_A1910_v1.md#decision-reviewed-all-triangles) uses a graph on the original group with at most three triangles at each edge.
+   Two triangles per edge suffice for a lower bound by zero on the ordinary boundary logarithm, whereas three permit divergence on a group with torsion.
+   The trace of the mean has integral Taylor coefficients in the torsion-free case but its third operator coefficient retains the full small singular value problem.
+   Test whether the constraints from the edges in exactly three triangles can coexist with a nonintegrable comparison in C1911.
+   In particular distinguish the parts carried by equations with only two incident faces from those on which three faces must cancel.
    A separate test on 26 December 2026 concerned transferring the negative result of C1114 to a torsion-free group.
    [C1905](../claims/Yin_C_A1905_v1.md#decision-reviewed-orbit-logarithms) bounds the loss per occurrence for specialization in a graph product even under arbitrary permutation actions.
    [C1906 v2](../claims/Yin_C_A1906_v2.md#decision-reviewed-marker-heights) rules out retaining the unbounded logarithmic losses of the family with two marker computations under any torsion-free lift of the letters in the indicated formulas before the Gram product.

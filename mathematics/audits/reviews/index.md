@@ -1850,6 +1850,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1871](Yin_R_A1871_v1.md#finding) | Independent review of the revised determinant bound for lifts of the two marker computations | [v1](Yin_R_A1871_v1.md) |
 | [Yin_R_A1872](Yin_R_A1872_v1.md#finding) | Independent review of the exact matrix tests by conjugate involutions | [v1](Yin_R_A1872_v1.md) |
 | [Yin_R_A1873](Yin_R_A1873_v1.md#finding) | Independent review of the three heights and arbitrary torsion-free lifts | [v1](Yin_R_A1873_v1.md) |
+| [Yin_R_A1874](Yin_R_A1874_v1.md#finding) | Independent review of the finite orders at zero retention | [v1](Yin_R_A1874_v1.md) |
+| [Yin_R_A1875](Yin_R_A1875_v1.md#finding) | Independent review of matrix realization by all triangles in a graph of bounded degree | [v1](Yin_R_A1875_v1.md) |
+| [Yin_R_A1876](Yin_R_A1876_v1.md#finding) | Independent review of the comparison at two probabilities and the third-order graph tests | [v1](Yin_R_A1876_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
