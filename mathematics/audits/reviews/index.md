@@ -1885,6 +1885,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1906](Yin_R_A1906_v1.md#finding) | Independent review of finite matrix tests on amalgams of the adjacent subgroups | [v1](Yin_R_A1906_v1.md) |
 | [Yin_R_A1907](Yin_R_A1907_v1.md#finding) | Independent review of reductions of finite tensor intersections to graph and intertwining equations | [v1](Yin_R_A1907_v1.md) |
 | [Yin_R_A1908](Yin_R_A1908_v1.md#finding) | Independent review of the sharp exponential order with two common coordinates | [v1](Yin_R_A1908_v1.md) |
+| [Yin_R_A1909](Yin_R_A1909_v1.md#finding) | Independent review of the tracial cut and the three-coordinate reduction | [v1](Yin_R_A1909_v1.md) |
+| [Yin_R_A1910](Yin_R_A1910_v1.md#finding) | Independent review of the group element in the least coset for the periodic equation | [v1](Yin_R_A1910_v1.md) |
+| [Yin_R_A1911](Yin_R_A1911_v1.md#finding) | Independent review of two translations with prescribed cyclic laws at a strict crossing | [v1](Yin_R_A1911_v1.md) |
+| [Yin_R_A1912](Yin_R_A1912_v1.md#finding) | Independent review of finite displacements and recovery from Schur tensors | [v1](Yin_R_A1912_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
