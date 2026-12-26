@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test summability for the original arrays after the cutoff in Yin_C_F0542_v1. Concentrate on a smaller singular plane than the active rank and on simultaneous near-skew signs after Yin_C_F0536_v1. Use the four-point reduction in Yin_C_F0543_v1 to test slow-decay mechanisms. F0013 v3 and F0014 v3 remain completed.
+| priority | Test unmodified almost-sure convergence beyond the sublinear transpose rank result of Yin_C_F0546_v1. Prioritize a quantitative alignment test using one channel and the case of one small direction at active rank two. F0013 v3 and F0014 v3 remain completed.
 
 <a id="structural-separation-of-planar-and-prescribed-level-problems"></a>
 <a id="settled-baselines-across-the-three-contracts"></a>
@@ -58,8 +58,11 @@ Enforce strict branch curtailment: pause adding further restricted entry-mixture
    The [bounded-rank skew determinant comparison](../claims/Yin_C_F0544_v1.md#statement), checked in [Yin_R_F0547_v1](../audits/reviews/Yin_R_F0547_v1.md#finding), removes the parity factor by signed minors, even across a singular principal block.
    For ranks one and two the remaining test consists of a skew pairing and a directional principal minor of order two.
    The [numerical preparation](../claims/Yin_C_F0545_v1.md#statement), checked in [Yin_R_F0548_v1](../audits/reviews/Yin_R_F0548_v1.md#finding), permits joint estimation of ordinary and transpose responses at an arbitrary defect scale, subject to the residual bound in a common orientation.
-   Test the skew pairing by comparing pivot columns and the principal minors by transporting a symmetric inverse column between two pivots.
-   Both estimates must retain the scale of the defect even when it is arbitrarily small.
+   The [two pivot comparisons](../claims/Yin_C_F0546_v1.md#statement), independently checked in [Yin_R_F0549_v1](../audits/reviews/Yin_R_F0549_v1.md#finding), now settle the rank-one case when the transpose defect has sublinear rank, without a bound on its magnitude.
+   The [numerical bound](../claims/Yin_C_F0546_v1.md#quantitative) still permits a large product of approximation error and ordinary inverse norm.
+   For a color on an exact signed line, freeze the other colors and use the same zero-diagonal noise in the two scalar Schur equations.
+   Test whether every quadratic observation of their joint columns survives at its own scale after discarding a small fraction of sites, and whether loss of a wedge forces low numerical rank of the difference of the two frozen operators.
+   The inverse implication must be quantitative and must cover the changing auxiliary coordinates.
    For higher rank the next case has fewer small directions than the active rank.
    Deleting that many channels leaves the central star in the remaining matrix, so the common linear response used at equal rank no longer follows.
    The local minor estimates now apply to any fixed number of forced columns whose forcing sites are outside the reserved interval and whose normalized residuals vanish elsewhere.
