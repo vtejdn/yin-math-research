@@ -1314,6 +1314,36 @@ This assigns the scales \(b,c\) from before those deletions.
 Losing the witnesses attaining either angular scale can still prevent the three normalized Gram tests.
 The remaining issue is to order the deletions and normalization so that both the product estimate and the witnesses needed for it survive, or to obtain a different bound for the resulting restricted family.
 
+<a id="separated-scales"></a>
+### A boundary test for selecting the Gram witnesses by deletions alone
+
+The following example is on the Boolean cube, without claiming realization by an ordinary random pencil.
+Fix any number \(m\) of positive axes, put
+\[
+  \epsilon=e^{-n^2},\qquad f(x)=\sum_{j=1}^m e^{-jn} x_j,\qquad
+                   S(x)=\begin{pmatrix}1&f(x)\\ f(x)&f(x)^2+\epsilon\end{pmatrix}.
+\]
+It is a quadratic matrix before Boolean restriction, with determinant \(\epsilon\) at every corner and base singular values \(1,\epsilon\).
+After any deletions retaining at least one axis let \(k\) be the least retained index.
+Both variations have size comparable with \(e^{-kn}\).
+Their product is much larger than \(\epsilon e^{C n}\) for every fixed \(C\).
+The upper left entry never degenerates.
+
+Even recomputing the two angular scales on every remaining cube, the three normalized Gram witnesses need not exist.
+Take \(a=1\) and \(b=c=e^{-kn}\) up to bounded factors as in the scaling calculation.
+On taking these exact scales the normalized values are within \(O_m(e^{-n})\) of just
+\[
+                      \begin{pmatrix}1&0\\0&0\end{pmatrix},
+                \qquad\begin{pmatrix}1&1\\1&1\end{pmatrix}.
+\]
+Indeed \(e^{kn}f(x)=x_k+O_m(e^{-n})\) and \(e^{2kn}\epsilon\le e^{-n}\) eventually.
+Any triple therefore has Gram determinant \(O_m(e^{-n})\) by multilinearity and bounded entries.
+The conclusion persists under bounded rescaling, and under any choices for which both normalized off-diagonal entries are bounded by \(e^{o(n)}\), with error \(e^{-n+o(n)}\).
+This also applies to the Gram matrices of three coefficient matrices of the multilinear representative, since to leading order it depends only on \(1,x_k\).
+Thus the upper left test, bounded deletion and separate rescaling alone do not supply a dichotomy between the required product precision and the three Gram witnesses at subexponential cost.
+The example uses a hierarchy of angular sizes and a first inverse height growing faster than every constant times \(n\).
+The next test should use the ordered changes and the actual disjoint forces in (17), or preserve the absolute errors of the next smaller angular scale in the two-dimensional Gram calculation.
+
 <a id="limits"></a>
 ## What remains to test
 

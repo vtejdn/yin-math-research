@@ -97,7 +97,8 @@ Enforce strict branch curtailment: pause adding further restricted entry-mixture
    In the [direct deletion calculation](../drafts/Yin_D_F0049.md#quantitative), test [separate normalization of the two angular scales](../drafts/Yin_D_F0049.md#balance) on the [separated matrix example](../drafts/Yin_D_F0049.md#example).
    The conditional Gram calculation predicts a product of errors of order the determinant scale provided the normalized tests have three surviving witnesses and the mixed maps admit the stated sections.
    The [bounded deletion proposal](../drafts/Yin_D_F0049.md#pivot-scale) addresses small upper left entries using the constant corner and low-degree Boolean functions.
-   Determine which configurations lose their angular witnesses after the deletions and whether the normalization can be used in the disk argument.
+   The [geometric sequence of angles](../drafts/Yin_D_F0049.md#separated-scales) defeats the proposed dichotomy on quadratic Boolean matrices alone, even after recomputing the two scales on each retained subcube.
+   Test whether the disjoint forces and second-star identities exclude that behavior in the actual experiment, or retain the next angular scale when the three witnesses are ill-conditioned.
    Where separation fails, the [bordered calculation](../drafts/Yin_D_F0049.md#border) and [square-zero multiplication test](../drafts/Yin_D_F0049.md#multiplication) remain possible ways to detect the transpose obstruction.
    Resolve the [remaining direction and precision issues](../drafts/Yin_D_F0049.md#limits) before using these tests for the first singular direction.
 3. *Finite experiments.* The coefficient hierarchy now covers the nonnormal converse as well.
