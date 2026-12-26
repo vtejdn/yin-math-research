@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether deleting a bounded set of whole stars gives a lower bound for the enlarged determinant in the odd fixed-law case. Compare this with control of the inverse on the middle channels. |
+| priority | Determine how to recover the decisive bordered determinant for atomic laws and for variable nullity. |
 | parent | [Planar convergence and the prescribed-level obstruction](Yin_S_F0039.md#structural-separation-of-planar-and-prescribed-level-problems) |
 
 ## Why the singular sizes require a separate comparison
@@ -36,8 +36,12 @@ These are exploratory inputs.
 
 In the [odd alternating test](../drafts/Yin_D_F0064.md#derivative) differentiating in a combination of two colors fixes the denominator and detects the alternating part of the shifted inverse.
 That particular direction need not exist in general.
-For fixed laws with quantitative concentration bounds, try instead evaluating the enlarged determinant after setting a bounded group of stars to a fixed isolated tuple witnessing the generic rank.
-If the even complement has the right log limit at its actual scaling, the comparison to coefficients of the star polynomial should test the whole determinant.
+The [disconnected evaluation](../claims/Yin_C_F0599_v1.md#statement), independently checked in [Yin_R_F0603_v1](../audits/reviews/Yin_R_F0603_v1.md#finding), works for the stated fixed line and plane laws with zero diagonals.
+It uses one fixed odd tuple of minimum nullity and an [even principal matrix with the actual normalization](../claims/Yin_C_F0599_v1.md#prefix).
+A [conditional sublevel bound](../claims/Yin_C_F0599_v1.md#substitution) transfers the disconnected lower bound to the actual stars for both determinants.
+The odd-dimensional projected volumes then have sublinear logarithmic loss.
+For atoms the determinant can vanish on the product of the available outcomes even if the disconnected value is nonzero.
+Test whether independent panels can replace the sublevel bound, keeping track of the actual attainable nullity.
 For atoms and unrestricted arrays keep the [middle prescription](../drafts/Yin_D_F0063.md#direct) as a distinct way to test the same enlarged system.
 It requires simultaneous selection of the relevant minors and a loss estimate at the actual nullity, which need not be bounded.
 Check these conditions before using any singular-size argument as a general theorem.

@@ -2475,6 +2475,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0598](Yin_R_F0598_v1.md#finding) | Diagonal truncation and positive logarithms, marginal tests and distinct almost-sure regimes for equal one-size laws. | [v1](Yin_R_F0598_v1.md) |
 | [Yin_R_F0599](Yin_R_F0599_v1.md#finding) | Generic rank, sitewise alternating forms, kernel labels, conditional probabilities and bounded free inversion. | [v1](Yin_R_F0599_v1.md) |
 | [Yin_R_F0600](Yin_R_F0600_v1.md#finding) | Affine edge offsets, omissions, bounded-rank uniqueness, generic nullity and restoration of all fixed entries. | [v1](Yin_R_F0600_v1.md) |
+| [Yin_R_F0601](Yin_R_F0601_v1.md#finding) | Singularity on products of infinite supports with missing entries and the rank on the original product. | [v1](Yin_R_F0601_v1.md) |
+| [Yin_R_F0602](Yin_R_F0602_v1.md#finding) | Affine edge variables on sparse graphs, deletion tolerance, rank and the sharp fixed multiple for atomless line mixtures. | [v1](Yin_R_F0602_v1.md) |
+| [Yin_R_F0603](Yin_R_F0603_v1.md#finding) | Moore–Penrose spectra on all dimensions for the indicated fixed line or plane laws and zero diagonals. | [v1](Yin_R_F0603_v1.md) |
+| [Yin_R_F0604](Yin_R_F0604_v1.md#finding) | Singularity probabilities from arbitrary marginals and the sparse criterion with unrestricted atomless components. | [v1](Yin_R_F0604_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

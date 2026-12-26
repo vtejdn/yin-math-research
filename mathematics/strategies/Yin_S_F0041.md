@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether a nonlinear support at even one independent edge precludes an identically singular strict block. Determine how many other edges can be fixed. |
+| priority | Determine whether isolated sites alone govern the summability threshold when the atomless mass varies near the critical scale. |
 | parent | [Planar convergence and the prescribed-level obstruction](Yin_S_F0039.md#structural-separation-of-planar-and-prescribed-level-problems) |
 
 ## Mechanism
@@ -37,13 +37,17 @@ For affine offsets, a single gradient equation can involve many sites.
 The [bounded-rank argument](../claims/Yin_C_F0596_v1.md#statement), independently checked in [Yin_R_F0600_v1](../audits/reviews/Yin_R_F0600_v1.md#finding), treats arbitrary shifts and up to \(n/20\) omitted edge variables.
 The comparison of two matrices with a small symmetric part supplies uniqueness on the sites away from the omissions.
 The absence of any constant linear relation on a generic kernel vector then restores all the fixed entries.
-For genuinely curved supports, the reverse derivative can vary independently from edge to edge.
-Compare the number of such parameters with the dimensions of the two kernel vectors and their differential ranks.
-Bound the number of nonlinear edge parameters left after removing those with a vanishing action on the kernel.
-At a fixed size, atoms and the algebraic sets charged by the other entry laws should give a separate test even without any generic directions.
+The [analytic argument](../claims/Yin_C_F0597_v1.md#statement), independently checked in [Yin_R_F0601_v1](../audits/reviews/Yin_R_F0601_v1.md#finding), detects even one point off an infinite subset on a line.
+The [sparse graph criterion](../claims/Yin_C_F0598_v1.md#statement), independently checked in [Yin_R_F0602_v1](../audits/reviews/Yin_R_F0602_v1.md#finding), controls the affine system with many positions fixed.
+The [test for arbitrary atomless components](../claims/Yin_C_F0600_v1.md#statement), independently checked in [Yin_R_F0604_v1](../audits/reviews/Yin_R_F0604_v1.md#finding), bounds the number of varying slopes by using the annihilator of just the affine columns.
+It gives eventual exactness under every coupling when the free inverse is bounded, diagonal truncation holds and every retained upper position has atomless mass at least \(\lambda\log n/n\) with \(\lambda>2\).
+The [isolated-site example](../claims/Yin_C_F0598_v1.md#sharp) attains the endpoint obstruction.
+For a specified sequence of independent entry laws, the [marginal decomposition](../claims/Yin_C_F0600_v1.md#marginals) gives exact probabilities including purely atomic laws.
 
-For mixed atomic and atomless inputs, test how the rank counts depend on the graph of variable positions.
-Use the ability of neighbors to span all channel directions as the discriminating property.
-A singularity caused by isolated vertices would instead require an explicit bound on the chance of those vertices.
+For a varying lower bound \(p_n\), compare the singularity probabilities in the bounded free tier with \(n(1-p_n)^{n-1}\).
+Near the critical scale one vertex may have a few neighbors in one color while the other graphs still have large degrees.
+Partition off this vertex and a selected neighbor.
+Keep their equations as constraints on the other sites and test whether the space of possible kernel vectors has any further constant linear relation.
+If the resulting alternating forms agree for several choices of neighbor, test the rank of the symmetric part on the common sites.
 The within-size data determine the singularity probabilities.
 Keep the distinction between an independent choice across sizes, a prescribed coupling and the existence of some coupling.
