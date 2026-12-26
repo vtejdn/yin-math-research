@@ -7,7 +7,10 @@ author: Yin
 This continuing argument for the [unmodified array question](../tasks/Yin_T_F0012_v4.md#axis-a-lindeberg) uses the [Boolean derivative estimate](../claims/Yin_C_F0570_v1.md#statement).
 It concerns the regime beyond the [separated recovery](../claims/Yin_C_F0571_v1.md#statement) and [exact signed comparison](../claims/Yin_C_F0574_v1.md#statement).
 The [single-factorization example](../ledger/Yin_L_F0080_v20.md#single) explains the use of two orders of the resolvent identity.
-The tests here have no independent assessment.
+The algebraic alternatives in this draft have no independent assessment.
+The [regularized prescription](../claims/Yin_C_F0580_v1.md#statement) and [full weighted test](../claims/Yin_C_F0586_v1.md#test) now treat the common observation by other means.
+Use the [signed projection proof](../claims/Yin_C_F0587_v1.md#statement) for the actual positive sign.
+The correlated bound below and the version of partial recovery with an extra output space remain separate tests.
 Keep the numbering of the calculations below for the continuing investigation.
 
 For the [rectangular change](../claims/Yin_C_F0574_v1.md#change), write \(R\) for the number of central coordinates, \(r\) for the number of marked channels at one exterior center, and use \(x\) for the observed axes and \(y\) for the auxiliary axes.
@@ -254,7 +257,7 @@ At least two independent observed central rows are needed for the two-line test.
 Uniform use across the observed corners would require imposing the corresponding leading-plane restrictions by designation in the primary cube, with sufficiently small area losses for every corner.
 
 <a id="continuation"></a>
-## What still needs to be proved for approximate signs
+## Limitations of the correlated argument and a recovery variant
 
 The algebra above separates three requirements.
 
@@ -308,4 +311,4 @@ It does not supply these missing implications for the positive sign.
 For \(\sigma=-1\) and just one remaining coordinate, (16) can fail already when \(A=A^{\mathsf T}\) and \(X A\ne Y A\) at that corner.
 Then the central difference is zero although the lifted difference can be large.
 The off-diagonal argument requires another remaining coordinate.
-This leaves the approximate signed cases open under the original array hypotheses.
+These are limitations of the correlated argument under the original array hypotheses.

@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test how the power envelopes change when every highest-degree word uses several colors. Separate one rare entry from effects requiring a second large factor and check rational pole obstructions. |
+| priority | Compare the deterministic spectral exponent with rare events in independent colors. Test the distinction between eigenvalues and squared singular values of a product, then the effects of rational poles. |
 | parent | [Planar convergence and the prescribed-level obstruction](Yin_S_F0039.md#structural-separation-of-planar-and-prescribed-level-problems) |
 
 ## Mechanism and scope
@@ -43,6 +43,11 @@ For bounded average raw diagonal second moments the [exact envelope table](../cl
 The dyadic integral in the almost-sure row distinguishes arbitrary arrays from fixed laws.
 The mean and probability rows use no almost-sure weak premise.
 The [leading coefficient argument](../claims/Yin_C_F0581_v1.md#edge) applies separately to every polynomial with a pure highest-degree word having a coefficient with a nonzero eigenvalue.
-For mixed words test the need for a second large entry before using the same exponents as necessary for an individual polynomial.
+The [finite spectral exponent](../claims/Yin_C_F0588_v1.md#statement), independently checked in [Yin_R_F0591_v1](../audits/reviews/Yin_R_F0591_v1.md#finding), improves the degree test when the auxiliary channels lower the growth of the eigenvalues.
+Its [stable finite witness](../claims/Yin_C_F0588_v1.md#spike) allows an arbitrary background of small relative norm.
+The sharpness proof for one large input uses a scalar direction attaining the exponent in one color.
+For mixed words the same witness may require several large entries in particular positions.
+Compare the characteristic coefficients of a product of distinct colors with the exterior powers controlling its squared singular values.
+A sharp separation would test whether the spectral exponent alone can be necessary for a particular product.
 For rational functions keep the [reachable pole test](../claims/Yin_C_F0466_v1.md#statement) in view before transferring any upper growth argument.
 For power growth distinguish the [degree bounds](../claims/Yin_C_F0393_v1.md#statement) from the [characteristic exponent of one affine form](../claims/Yin_C_F0467_v1.md#statement).
