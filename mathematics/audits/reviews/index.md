@@ -2548,6 +2548,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0642](Yin_R_F0642_v1.md#finding) | Independent review of convergence under the two signed identities on singular and nonsingular sizes. | [v1](Yin_R_F0642_v1.md) |
 | [Yin_R_F0643](Yin_R_F0643_v1.md#finding) | Independent review of the fixed common rank for repeated nonconstant types and its centered criterion. | [v1](Yin_R_F0643_v1.md) |
 | [Yin_R_F0644](Yin_R_F0644_v1.md#finding) | Independent review of the adaptive orthogonal projection tests for the two leading directions. | [v1](Yin_R_F0644_v1.md) |
+| [Yin_R_F0645](Yin_R_F0645_v1.md#finding) | Independent review of the two tests with unequal denominator constraints and the order of projection choices. | [v1](Yin_R_F0645_v1.md) |
+| [Yin_R_F0646](Yin_R_F0646_v1.md#finding) | Independent review of convergence under the input signs without requiring equality of the two kernel positions. | [v1](Yin_R_F0646_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

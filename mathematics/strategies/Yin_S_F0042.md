@@ -108,9 +108,15 @@ The [independent review](../audits/reviews/Yin_R_F0641_v1.md#finding) also verif
 With a [signed channel equivalence compatible with the two kernels](../claims/Yin_C_F0638_v1.md#statement), use one source for the symmetric form and two independent sources for the alternating form.
 The [two-site minor estimate](../claims/Yin_C_F0638_v1.md#sites) retains every linear combination, and [the paired cancellation](../claims/Yin_C_F0638_v1.md#recovery) leaves one scalar observation.
 The [independent review](../audits/reviews/Yin_R_F0642_v1.md#finding) checks both signs, with the size indicator and no conditioning on success.
-Test the original system and its transpose together when the kernel identity fails, allowing the two physical solutions to differ even for matched sources.
+For exact input signs, the [two projected tests](../claims/Yin_C_F0641_v1.md#statement) now allow the two physical solutions to differ even under the same forcing.
+The [independent review](../audits/reviews/Yin_R_F0645_v1.md#finding) checks the cancellation of the later probes from the second forcing.
 The [Gaussian tests for an inverse with no prescribed symmetry](../claims/Yin_C_F0640_v1.md#statement) give the operator norm bound for the positive sign and the skew determinant and second singular value bounds for the negative sign, conditional on their bilinear estimates.
 The [independent review](../audits/reviews/Yin_R_F0644_v1.md#finding) also explains why the final projections must be orthogonal.
+The [signed convergence theorem](../claims/Yin_C_F0642_v1.md#statement) combines the two results for either sign of the channel form.
+It assumes exact signed off-diagonal parts after the site gauge, with nonzero diagonals in negative-sign letters on at most \(o(n)\) sites, and still uses a marked letter absent from the denominator.
+The [independent review](../audits/reviews/Yin_R_F0646_v1.md#finding) includes the [alternating example](../claims/Yin_C_F0642_v1.md#example), where the earlier kernel condition fails at each singular size and the number of isolated sites divided by \(\sqrt n\) tends to one in probability.
+The proof estimates a two-plane determinant with an error proportional to the skew part of the projected inverse.
+The resulting signed ratio uses only minors of sublinear order in the completed matrix.
 When every active letter occurs in the denominator the matching conditions must also account for the paired denominator equations.
 In both cases retain the original arrays and the Moore–Penrose convention at every size.
 
