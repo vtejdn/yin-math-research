@@ -172,6 +172,17 @@ Every matrix assembled from the algebra detected by one such \(X\) has rational 
 For each bounded square \(Y\) over that algebra the one-commutator equation with multiplier \(Y\) already implies rationality.
 This keeps a common \(X\) throughout.
 
+For the original equation, [C1924](../claims/Yin_C_A1924_v1.md#decision-reviewed-critical-lists) proves rationality whenever the sum of input ranks does not exceed the smallest such sum producing a commutator sum of rank one on the same marking.
+For arbitrary inputs [C2000 (2)](../claims/Yin_C_A2000_v1.md#decision-reviewed-two-ranges) gives a different test using one positive denominator and one finite-rank tuple.
+It checks both ranges of the projected commutator sum against the input, the ranges of the tuple and powers of one fixed operator chosen before the input.
+This eliminates the local map test and the auxiliary relation matrix, allowing higher rank of the sum.
+
+For any group in this Task, complete deletion is equivalent to the following two conditions together.
+The ranks of complex group-ring matrices taken modulo the integers form a subgroup of \(\mathbb R/\mathbb Z\), and every group-ring matrix of integer rank has its kernel projection over the division closure.
+On a nontrivial free product only the subgroup condition is needed, and it suffices that every matrix rank in each factor be rational as a real number. [Free product test](../claims/Yin_C_A1985_v1.md#decision-reviewed-free-factor-residues)
+For a free product with an infinite cyclic factor, one may replace full row rank in the relation matrix criterion for (1) by rationality of the rank as a number. [Marked equation](../claims/Yin_C_A1980_v1.md#decision-reviewed-free-cyclic-ranks)
+The two conditions remain unproved for general torsion-free groups.
+
 ## Current decision
 
 [Reopened research](#decision-reopened)

@@ -1941,6 +1941,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1962](Yin_R_A1962_v1.md#finding) | Independent review of compatible fields with integral ranks and dilating shifts in C1995. | [v1](Yin_R_A1962_v1.md) |
 | [Yin_R_A1963](Yin_R_A1963_v1.md#finding) | Independent review of small acting algebras with two arbitrary finite tracial factors in C1996. | [v1](Yin_R_A1963_v1.md) |
 | [Yin_R_A1964](Yin_R_A1964_v1.md#finding) | Independent review of traces on arbitrary words in a formal inverse and its adjoint in C1997. | [v1](Yin_R_A1964_v1.md) |
+| [Yin_R_A1965](Yin_R_A1965_v1.md#finding) | Independent review of the common algebra determined by the off-diagonal kernels and simultaneous inversion in C1998. | [v1](Yin_R_A1965_v1.md) |
+| [Yin_R_A1966](Yin_R_A1966_v1.md#finding) | Independent review of the size obstruction for the singular law of cubic covers. | [v1](Yin_R_A1966_v1.md) |
+| [Yin_R_A1967](Yin_R_A1967_v1.md#finding) | Independent review of the rank estimate and the two range tests. | [v1](Yin_R_A1967_v1.md) |
+| [Yin_R_A1968](Yin_R_A1968_v1.md#finding) | Independent review of the positivity test and the radial limit under one commutator. | [v1](Yin_R_A1968_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
