@@ -100,6 +100,8 @@ The [positive mass argument on the full flag](../claims/Yin_C_F0664_v1.md#statem
 Keep the [unrestricted problem on singular samples](Yin_S_F0042.md#noiseless) active.
 For nearly signed entries the [comparison with separate weights](../claims/Yin_C_F0666_v1.md#statement) and [mixed derivative criterion](../claims/Yin_C_F0667_v1.md#statement) reduce the next estimate to paired and weighted individual directions tested on the same inverse.
 [Sparse conditional laws on the marked positions](../claims/Yin_C_F0668_v1.md#statement) give almost sure convergence on the entire flag under summable errors, using two separated directions in general or one under exact signing.
+The [one-direction version](../claims/Yin_C_F0673_v1.md#statement) for separated nonconstant types uses almost all positions of the marked letters.
+For [nearly signed arrays](../claims/Yin_C_F0672_v1.md#statement) the permitted angle can decay as fast as the transpose error under the stated concentration and growth conditions.
 For a strict numerator, [a quantitative sample defect](../claims/Yin_C_F0671_v1.md#statement) gives [a probability test](../claims/Yin_C_F0671_v1.md#limit) when the off-diagonal phase distance vanishes.
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.
