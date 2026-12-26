@@ -1889,6 +1889,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1910](Yin_R_A1910_v1.md#finding) | Independent review of the group element in the least coset for the periodic equation | [v1](Yin_R_A1910_v1.md) |
 | [Yin_R_A1911](Yin_R_A1911_v1.md#finding) | Independent review of two translations with prescribed cyclic laws at a strict crossing | [v1](Yin_R_A1911_v1.md) |
 | [Yin_R_A1912](Yin_R_A1912_v1.md#finding) | Independent review of finite displacements and recovery from Schur tensors | [v1](Yin_R_A1912_v1.md) |
+| [Yin_R_A1913](Yin_R_A1913_v1.md#finding) | Independent review of the two periods, the common center for two directions and the periodic cosets in C1946. | [v1](Yin_R_A1913_v1.md) |
+| [Yin_R_A1914](Yin_R_A1914_v1.md#finding) | Independent review of the one-output estimates and the obstruction for the signed cubic matrices in C1947. | [v1](Yin_R_A1914_v1.md) |
+| [Yin_R_A1915](Yin_R_A1915_v1.md#finding) | Independent review of the exact net transport between the two parities of a tensor square in C1948. | [v1](Yin_R_A1915_v1.md) |
+| [Yin_R_A1916](Yin_R_A1916_v1.md#finding) | Independent review of the two tail conditions, parity interchange and the two ICC embeddings in C1949. | [v1](Yin_R_A1916_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

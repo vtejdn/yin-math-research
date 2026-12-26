@@ -9,7 +9,7 @@ author: Yin
 | --- | --- |
 | [A0009](../tasks/Yin_T_A0009_v4.md#contract) | Couple 1D regular Kneser diagonal comultiplication $D_0(\delta_g)=\delta_g\otimes\delta_g$ (`C935(3)` $\ker(p\odot(1-p))=\{0\}$) and balanced matrix frames directly with kernel-maximality relative inverses ($I_n-ZT=P$ and `C1057` $uv=0$) under [Yin_S_A0111](Yin_S_A0111.md#route) (`(WM2)`) after [L168 Propositions 2–3](../ledger/Yin_L_A0168_v1.md#subprojection-inheritance) resolved the Step-2 Decision Gate. |
 | [A0004](../tasks/Yin_T_A0004_v2.md#contract) | Exclude minimal fractional matrix witnesses over finitely presented torsion-free groups without class-$\mathcal{X}$ quotients ($U$, $P_{\mathrm{fp}}$, and $V_*$) by coupling cross-corner comultiplication injectivity with explicit relative-inverse / base-block equations (`C157 v2`, `C1057`, `C1603(9)`). |
-| [A0001](../tasks/Yin_T_A0001_v1.md#contract) | C1895 gives all inverse moments on a full fractional kernel with a fixed coefficient pattern. C1899 shows why solving the diagonal equation cannot force the ranks of the complete tensors. C1921 tests matrix fields with a whole family of simultaneous displacements and detects finite rank for a common change of coordinates. C1945 gives a finite matrix test on all finite sets and lower bounds on the joint truncation errors for complete Schur tensors. |
+| [A0001](../tasks/Yin_T_A0001_v1.md#contract) | C1895 gives all inverse moments on a full fractional kernel with a fixed coefficient pattern. C1899 shows why solving the diagonal equation cannot force the ranks of the complete tensors. C1921 tests matrix fields with a whole family of simultaneous displacements and detects finite rank for a common change of coordinates. C1945 gives a finite matrix test on all finite sets and lower bounds on the joint truncation errors for complete Schur tensors. C1948 computes the minimum net transport in a comparison of the two parities of the full tensor square. C1949 characterizes interchange on the ambient space for two uniform tail conditions. |
 
 ## Route
 
@@ -64,6 +64,14 @@ Because $P^{(p)}<\pi_{\ker T}$ violates **kernel maximality** $I_n-ZT=P$, this r
    Outside any cyclic subgroup the complete tensors recover a full kernel vector, even using just the identity row for the witnesses constructed at the end of C1945.
    In particular the uncorrected truncation error cannot be negligible relative to the constant for the same finite set in that construction.
    Curtail estimates on individual displacements or direct truncation of these tensors unless there is a bound on the error after cancellation in the commutator sum.
+   A separate comparison in [C1948](../claims/Yin_C_A1948_v1.md#decision-reviewed-net-transport) uses the sum over all relative positions of the difference of the two local parity traces.
+   The least net transport in (1) is the entire kernel trace whenever the coefficient matrices have no common constant kernel.
+   This holds even at integral trace one, for example on the kernel of a row with entries a negative group element and the identity.
+   An exclusion through nonpositive transport requires a construction specific to the additional equations of a least nonintegral failure.
+   The proposed preliminary construction of an operator interchanging ambient parities and asymptotically commuting with the individual translations is also obstructed.
+   On the ICC groups of [C1949](../claims/Yin_C_A1949_v1.md#decision-reviewed-ambient-parity), even uniform control of square tails forces a diagonal action up to a vanishing column error.
+   Infinitely many square roots of a common element or a sufficiently large free abelian subgroup then rule out the construction, including on the fixed finitely presented test group.
+   Curtail the parity comparison unless one can use cancellation for the actual pair of kernel equations and also control the net transport, without imposing these ambient hypotheses.
 2. **Retain $n=1$ scalar `C1619(5)` for torsion-free amenable zero-divisor exclusions (`A0002`; joint with [Yin_S_A0010](Yin_S_A0010.md#route)).**
    Apply [C1619 (5)](../claims/Yin_C_A1619_v1.md#statement) directly at $n=1$ (where subprojection inheritance is absent) to tighten minimal-support bounds on [C1092](../claims/Yin_C_A1092_v1.md#statement) half-rank amenable models.
 
