@@ -9,7 +9,7 @@ author: Yin
 | --- | --- |
 | [Yin_T_A0009_v1](../tasks/Yin_T_A0009_v1.md#coordinate-free-common-core) | Retain the completed `A0009 v1` milestone `(N1)` lineage while advancing strictly $\mathcal{S}_1$-discontinuous two-trace Fox quantization, `*`-regular zero-product boundary exclusion (`C1057`), and free-field scalar-derivation vanishing (`C1055`–`C1056`) under [Yin_T_A0009_v4](../tasks/Yin_T_A0009_v4.md#contract) and [Yin_S_A0112](Yin_S_A0112.md#route) post-[L168](../ledger/Yin_L_A0168_v1.md#schwartz-rank-one-boundary). |
 | [Yin_T_A0004_v2](../tasks/Yin_T_A0004_v2.md#contract) | Test Touchstones `T1` ($F(G)\subseteq\overline{\mathbb{Q}}$) and `T4` ($*$-regular zero-product rank-one boundary exclusion $uv=0$ over $\overline{F(G)}$) coupled with `C1603(9)` base-linearization equations and `C935(3)` cross-corner comultiplication injectivity on $U$, $P_{\mathrm{fp}}$, and $V_*$. |
-| [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Test whether canonical group-basis comultiplication (`C840`, `C935`), finite group-ring relative-inverse equations, and torsion-freeness force vanishing of $\mathrm{d}F(G)$ and exclude rank-one commutator boundaries $\sum_s[\rho_s,T_s]=\xi\otimes\bar{\eta}$ ($T_s\in\mathcal{F}(\ell^2(G))$) on finitely generated torsion-free $\mathcal{S}_{\mathrm{fa}}(G)$ groups. C1964 classifies finite rank after varying all the coefficients on their original positions in the chosen full Schur tensors. C1971 tests a whole row of coefficients at once on a direct power and separates the contributions of its exceptional directions. C1975 forces a single orbit at equality and restricts the case of four exceptional directions by a fractional linear involution. |
+| [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Test whether canonical group-basis comultiplication (`C840`, `C935`), finite group-ring relative-inverse equations, and torsion-freeness force vanishing of $\mathrm{d}F(G)$ and exclude rank-one commutator boundaries $\sum_s[\rho_s,T_s]=\xi\otimes\bar{\eta}$ ($T_s\in\mathcal{F}(\ell^2(G))$) on finitely generated torsion-free $\mathcal{S}_{\mathrm{fa}}(G)$ groups. C1964 classifies finite rank after varying all the coefficients on their original positions in the chosen full Schur tensors. C1971 tests a whole row of coefficients at once on a direct power and separates the contributions of its exceptional directions. C1975 forces a single orbit at equality and restricts the case of four exceptional directions by a fractional linear involution. C1984 gives the power threshold for one pencil and excludes equality for actual rational group-ring endomorphisms. C1986 removes any fixed number of scalar parameters with a power bound polynomial in the logarithm of the matrix size. |
 
 ## Route
 
@@ -68,6 +68,14 @@ author: Yin
    Test whether the full diagonal restrictions conflict with the field action or a centralizer obstruction applies to the actual Schur ratios.
    Numerical saturation alone occurs with a different trace.
    A decreasing sequence of positive nullities is consistent with the estimate, and the degree bound is relative to the remaining rows.
+   [C1984](../claims/Yin_C_A1984_v1.md#decision-reviewed-logarithmic-powers) forces a varying coefficient of rank at least \(2^{m-1}\) under rational integrality on \(m\ge2\) independent copies.
+   Equality requires \(2^m\) half-dimensional eigenmodules and no longer chains.
+   Augmentation excludes this case for a rational group-ring endomorphism, but need not extend across the inverses of a general pencil.
+   [C1986](../claims/Yin_C_A1986_v1.md#decision-reviewed-several-parameters) works through the other scalar parameters without division over them.
+   Its recursion uses only the coordinate copies of the given labels and has exponent at most \((2+\log_2 n)^{2^s-1}\) for \(s\) affine parameters on matrices with smaller side \(n\).
+   The separate monomial argument also covers coefficients in the rational division closure of the group.
+   Curtail improving the exponent alone.
+   Test for a contradiction involving the original group trace on the resulting rational matrices, including those with no varying scalar at all.
 2. **Test `C1055`–`C1056` algebraic-parameter vector approximation against `C840` diagonal invariance (`T1`; joint with [Yin_S_A0112](Yin_S_A0112.md#route)).**
    Test whether exact coarse-versus-diagonal group action ([C840](../claims/Yin_C_A0840_v1.md#decision-reviewed-trace-test)) forces $\sum_i\langle A_i\xi,\eta\rangle\,\mathrm{d}c_i=0$ on minimal rational-pencil kernel pairs $(\xi,\eta)\in\ker X\times\ker X^*$.
 
