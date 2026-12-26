@@ -2573,6 +2573,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0652](Yin_R_F0652_v1.md#finding) | Independent review of the exterior and polynomial derivative estimates for common variations and the moving line example. | [v1](Yin_R_F0652_v1.md) |
 | [Yin_R_F0653](Yin_R_F0653_v1.md#finding) | Independent review of the two extensions of the joint derivative and convergence tests to marks in the denominator. | [v1](Yin_R_F0653_v1.md) |
 | [Yin_R_F0654](Yin_R_F0654_v1.md#finding) | Independent review of the induction through higher common derivatives and convergence for arbitrary fixed multiplicities under the separated marking hypotheses. | [v1](Yin_R_F0654_v1.md) |
+| [Yin_R_F0655](Yin_R_F0655_v1.md#finding) | Independent review of the common determinant comparison with symmetric, alternating and transposed perturbations. | [v1](Yin_R_F0655_v1.md) |
+| [Yin_R_F0656](Yin_R_F0656_v1.md#finding) | Independent review of convergence for every fixed multiplicity under the two denominator tests and the one-site example. | [v1](Yin_R_F0656_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

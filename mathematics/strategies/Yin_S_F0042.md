@@ -164,8 +164,12 @@ For each fixed derivative order, take minors in the two physical arguments of on
 By [the cofactor expansion](../claims/Yin_C_F0650_v1.md#restriction) one can absorb the possibly large pivot using a lower derivative with one unrestricted endpoint.
 The [trace powers](../claims/Yin_C_F0650_v1.md#trace) reconstruct the determinant of the same perturbation on all copies.
 The [independent review](../audits/reviews/Yin_R_F0654_v1.md#finding) checks the finite list, the vanishing higher minors in the derivative calculation and the rank used on the arrays.
+Under either set of [hypotheses with the marks in the denominator](../claims/Yin_C_F0652_v1.md#statement), use the same finite list at all multiplicities.
+The [independent review](../audits/reviews/Yin_R_F0656_v1.md#finding) also covers the [one-site example](../claims/Yin_C_F0652_v1.md#example) missing both earlier column criteria.
 
 For a single type occurring twice the [trace criterion](../claims/Yin_C_F0646_v1.md#statement) bounds the fixed common determinant once the first trace and four derivatives of the bordered trace are controlled.
 The [independent review](../audits/reviews/Yin_R_F0650_v1.md#finding) verifies the width selection, the formula for recovering the unmodified derivative and the two-dimensional trace identities.
 The higher derivative argument also covers this case directly.
-For a signed transpose, preserve the paired variations through the determinant expansion and allow the same physical variable in a row and a column of the initial test.
+For signed transposes the [constrained comparison](../claims/Yin_C_F0651_v1.md#statement) preserves the paired perturbations through the determinant expansion and rank reduction, even for unequal multiplicities.
+The [independent review](../audits/reviews/Yin_R_F0655_v1.md#finding) verifies both bounds with this restricted coefficient norm and the fixed rank on both sides.
+Test the same physical variable in a row and a column of the initial inverse to recover the two terms in a paired trace.

@@ -90,6 +90,8 @@ For arbitrary flags test [the common determinant after a fixed rank reduction](.
 Under pairwise separation and the marked-letter hypotheses outside the denominator, [the common derivative induction](../claims/Yin_C_F0650_v1.md#statement) now gives almost sure convergence at every fixed multiplicity.
 The [weighted estimate](../claims/Yin_C_F0647_v1.md#frames) gives an earlier sufficient test for repetitions if prescribed directions give well conditioned frames in the varying column norms.
 The [relative derivative on polynomials](../claims/Yin_C_F0648_v1.md#polynomials) and [its two extensions to moving or locally fixed kernels](../claims/Yin_C_F0649_v1.md#statement) supply a common test independent of the conditioning of those frames.
+The [joint convergence theorem with the marked letters in the denominator](../claims/Yin_C_F0652_v1.md#statement) now applies at every fixed multiplicity under either set of hypotheses, with the size indicator in the local version.
+For transposed factors use [the constrained comparison](../claims/Yin_C_F0651_v1.md#statement) with equal physical perturbations on equivalent copies and transposed perturbations on the partners.
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.
 Curtail restricted mixture and logarithmically modified input cases while working on the original laws.
