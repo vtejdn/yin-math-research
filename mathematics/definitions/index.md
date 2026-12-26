@@ -7,6 +7,12 @@ Consumer links identify recorded statement uses, preserved proof versions or com
 
 ## Group index
 
+### Comparison of positive matrices and the group trace
+
+[AGKP25, arXiv v4, §1.1](../audits/literature/AGKP25/Yin_U001.md#agkp25-u001) gives Cuntz subequivalence, the dimension function and strict comparison in the stated unique trace setting.
+[C1981 (1)](../claims/Yin_C_A1981_v1.md#statement) uses only the finite matrix implication with the group trace.
+[C1982](../claims/Yin_C_A1982_v1.md#statement) specifies the disjoint translated subsets used for that implication on permutation extensions.
+
 ### Auerbach bases
 
 [WW17, arXiv v2, §1, p. 1](../audits/literature/WW17/Yin_U001.md#ww17-u001) gives the finite-dimensional real and complex convention.
@@ -707,6 +713,9 @@ The [first moment criterion](../claims/Yin_C_A0402_v1.md#first-moment-test) uses
 The [two tree models](../claims/Yin_C_A0402_v1.md#tree-tests), [one-dimensional first returns and orthogonal pair](../claims/Yin_C_A0403_v1.md#two-scalar-tests) and [planar contours](../claims/Yin_C_A0405_v1.md#the-local-permutation) specify different coordinates retained by their expectations.
 
 ### Rank denominators and the regular closure
+
+[The monoid of rank residues in C1980](../claims/Yin_C_A1980_v1.md#the-arithmetic-and-the-finite-rank-test) uses individual group-ring ranks modulo the integers and block sums.
+[The errors in C1981](../claims/Yin_C_A1981_v1.md#the-two-errors) use a strict operator norm bound and either rank distance or exact agreement on a kernel.
 
 The [simultaneous ring and the size test](../claims/Yin_C_A0407_v1.md#a-formula-for-the-denominator) use vertex stabilizers and their conjugates in a finite extension.
 The [arithmetic construction](../claims/Yin_C_A0410_v1.md#construction) specifies the factor exchange for the two equal-valency trees and the quotient of order four.

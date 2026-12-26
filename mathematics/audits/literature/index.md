@@ -818,3 +818,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [EGH+11/Yin_U001](EGH+11/Yin_U001.md#egh11-u001) | McKay graph exercises, the singular case of the diagram test, density and the sum of squares. |
 | [WW17 unaudited discovery overview](WW17/readme.md#unaudited-discovery-overview) | Extremal volume and lower bounds on the number of Auerbach bases. |
 | [WW17/Yin_U001](WW17/Yin_U001.md#ww17-u001) | Definition for real and complex spaces and the construction recalled in the introduction. |
+| [AGKP25 unaudited discovery overview](AGKP25/readme.md#unaudited-discovery-overview) | Strict comparison, selflessness, rapid decay and norm ultrapowers of reduced group algebras. |
+| [AGKP25/Yin_U001](AGKP25/Yin_U001.md#agkp25-u001) | Cuntz subequivalence, trace dimensions and the scope of Theorems A and B. |
