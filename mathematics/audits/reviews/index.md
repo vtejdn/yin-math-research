@@ -2414,6 +2414,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0569](Yin_R_F0569_v1.md#finding) | Independent review of almost-sure planar comparison for separated rank-two blocks, with realization applications. | [v1](Yin_R_F0569_v1.md) |
 | [Yin_R_F0570](Yin_R_F0570_v1.md#finding) | Independent review of exact transpose principal deletions and the skew projection at even least rank. | [v1](Yin_R_F0570_v1.md) |
 | [Yin_R_F0571](Yin_R_F0571_v1.md#finding) | Independent review of the cutoff at r minus two for separated strict blocks of least active rank at least three. | [v1](Yin_R_F0571_v1.md) |
+| [Yin_R_F0572](Yin_R_F0572_v1.md#finding) | Independent review of the centered comparison and full second projection for exactly symmetric ordinary matrices at rank two. | [v1](Yin_R_F0572_v1.md) |
+| [Yin_R_F0573](Yin_R_F0573_v1.md#finding) | Independent review of the derivative estimate from Boolean values and the joint and signed cofactor tests. | [v1](Yin_R_F0573_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

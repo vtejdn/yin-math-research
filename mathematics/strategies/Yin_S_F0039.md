@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | At [the cutoff \(r-2\)](../claims/Yin_C_F0568_v1.md#statement) decide whether the last term at separated rank three can be removed by testing the second cofactors and their changes. Test symmetric and skew constraints on the same observations for signed alignment. Keep the unmodified array laws. |
+| priority | Use the [Boolean derivative estimate](../claims/Yin_C_F0570_v1.md#response) on extra axes for cofactors of every order. Test one-sided recovery at each small singular index under separation and for exact symmetric forms. For skew forms test even primary deletions, including two centers if needed. Keep the unmodified array laws. |
 
 <a id="structural-separation-of-planar-and-prescribed-level-problems"></a>
 <a id="settled-baselines-across-the-three-contracts"></a>
@@ -97,12 +97,16 @@ Enforce strict branch curtailment: pause adding further restricted entry-mixture
    The two medians in [the parameter argument](../claims/Yin_C_F0566_v1.md#parameters) allow different parameter sets for the two orientations and different surviving axes per comparison.
    [Simultaneous estimates around one entry](../claims/Yin_C_F0568_v1.md#simultaneous) now give one pair of rates for all minors through that entry.
    The [resulting comparison](../claims/Yin_C_F0568_v1.md#statement), independently checked in [Yin_R_F0571_v1](../audits/reviews/Yin_R_F0571_v1.md#finding), leaves \(r-2\) logarithms with both inclusions for separated blocks of least active rank \(r\ge3\).
-   At rank three, test whether the smallness of the order-three determinant survives on a linear space of arguments with control relative to a largest order-two cofactor.
-   In parallel test the formal implication for the two projected errors, including the obstruction where both Schur matrices are skew.
-   If a skew restriction defeats the pointwise test, use actual changes of the two opposite frames on several sites to check whether the restriction forces a common signed transpose.
+   The [first derivative bound](../claims/Yin_C_F0570_v1.md#statement), independently checked in [Yin_R_F0573_v1](../audits/reviews/Yin_R_F0573_v1.md#finding), controls a derivative at the precision of the original corner bound with the excluded forms fixed before the linear data.
+   Its [response consequence](../claims/Yin_C_F0570_v1.md#response) differentiates with respect to extra coordinates, using the two orders of the resolvent identity, and leaves the original member's observations in both slots of the quotient.
+   Test the required surjections after every allowed deletion on the alternative member alone, then recover the leading planes in descending order of their dimensions.
+   For an exact skew form test the Pfaffian in the same argument.
+   Check whether an even deletion at two primary sites can handle odd ranks without a parity change in the true inverse.
    With an exact symmetric ordinary matrix, or an exact skew ordinary matrix and even marked rank, the [single-frame elimination](../claims/Yin_C_F0567_v1.md#statement) now gives the same principal deletion estimate.
    The [paired inverse comparison](../claims/Yin_C_F0567_v1.md#skew) removes the last loss at rank two in the indicated true inverse skew setting, regardless of the changed principal block.
    Both are independently checked in [Yin_R_F0570_v1](../audits/reviews/Yin_R_F0570_v1.md#finding).
+   For exactly symmetric ordinary matrices the [scalar polarization](../claims/Yin_C_F0569_v1.md#statement), independently checked in [Yin_R_F0572_v1](../audits/reviews/Yin_R_F0572_v1.md#finding), gives the full second projection and the centered comparison at rank two under its field inverse and principal approximation hypotheses.
+   Applying it to a perturbed input requires checking the symmetry again.
    Where separation fails and those arguments do not suffice, the [bordered calculation](../drafts/Yin_D_F0049.md#border) and [square-zero multiplication test](../drafts/Yin_D_F0049.md#multiplication) remain possible ways to detect the transpose obstruction.
    Resolve the [remaining direction and precision issues](../drafts/Yin_D_F0049.md#limits) before using these tests for the first singular direction.
 3. *Finite experiments.* The coefficient hierarchy now covers the nonnormal converse as well.
