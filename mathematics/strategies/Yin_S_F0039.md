@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | After [the separated rank-two comparison](../claims/Yin_C_F0566_v1.md#statement), test whether the same two by two minors recover the first \(r-1\) directions at every noise rank \(r\). For signed alignment, compare the actual row and transpose responses under a change at the second center. Keep the unmodified array laws. |
+| priority | At [the cutoff \(r-2\)](../claims/Yin_C_F0568_v1.md#statement) decide whether the last term at separated rank three can be removed by testing the second cofactors and their changes. Test symmetric and skew constraints on the same observations for signed alignment. Keep the unmodified array laws. |
 
 <a id="structural-separation-of-planar-and-prescribed-level-problems"></a>
 <a id="settled-baselines-across-the-three-contracts"></a>
@@ -95,8 +95,11 @@ Enforce strict branch curtailment: pause adding further restricted entry-mixture
    The [two-error estimate](../claims/Yin_C_F0565_v1.md#statement), independently checked in [Yin_R_F0568_v1](../audits/reviews/Yin_R_F0568_v1.md#finding), uses three arguments on a linear space instead and gives a product bound for the original cubic functions modulo the four observed entries.
    The [separated rank-two comparison](../claims/Yin_C_F0566_v1.md#statement), independently checked in [Yin_R_F0569_v1](../audits/reviews/Yin_R_F0569_v1.md#finding), removes the last projected logarithm in this regime.
    The two medians in [the parameter argument](../claims/Yin_C_F0566_v1.md#parameters) allow different parameter sets for the two orientations and different surviving axes per comparison.
-   Test whether every ordered pair of rows and columns around one maximal entry of the central matrix admits the same product estimate with its original higher-dimensional forces.
-   Simultaneous bounds on all such pairs could detect the first \(r-1\) singular directions of a rank \(r\) perturbation with an isolated group at that index.
+   [Simultaneous estimates around one entry](../claims/Yin_C_F0568_v1.md#simultaneous) now give one pair of rates for all minors through that entry.
+   The [resulting comparison](../claims/Yin_C_F0568_v1.md#statement), independently checked in [Yin_R_F0571_v1](../audits/reviews/Yin_R_F0571_v1.md#finding), leaves \(r-2\) logarithms with both inclusions for separated blocks of least active rank \(r\ge3\).
+   At rank three, test whether the smallness of the order-three determinant survives on a linear space of arguments with control relative to a largest order-two cofactor.
+   In parallel test the formal implication for the two projected errors, including the obstruction where both Schur matrices are skew.
+   If a skew restriction defeats the pointwise test, use actual changes of the two opposite frames on several sites to check whether the restriction forces a common signed transpose.
    With an exact symmetric ordinary matrix, or an exact skew ordinary matrix and even marked rank, the [single-frame elimination](../claims/Yin_C_F0567_v1.md#statement) now gives the same principal deletion estimate.
    The [paired inverse comparison](../claims/Yin_C_F0567_v1.md#skew) removes the last loss at rank two in the indicated true inverse skew setting, regardless of the changed principal block.
    Both are independently checked in [Yin_R_F0570_v1](../audits/reviews/Yin_R_F0570_v1.md#finding).
