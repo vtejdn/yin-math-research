@@ -44,7 +44,6 @@ This order applies within the current assignment and leaves the individual Task 
 
 ## Current Active Stops
 
-- Autonomous advancement on Task `Yin_T_F0012` is paused and stopped at Yin's request; resume only on Yin's explicit instruction under the applicable Task decision and the shared 100% weekly-quota threshold.
 - At Yin's request, pause the autonomous research run centered on `Yin_T_A0009` after the current round, including its work on `Yin_T_A0001` through `Yin_T_A0008` and their strategies.
   Resume only on Yin's explicit instruction under the applicable Task decisions and execution limits.
   This stop leaves the Task decisions and separately authorized work unchanged.

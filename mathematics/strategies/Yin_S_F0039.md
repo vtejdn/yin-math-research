@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Curtail restricted-law and modified-entry sub-branches (C_F0514–C_F0530); confront unmodified (L-off)+(D-trunc) almost-sure summability in Yin_C_F0510_v1 bidirectionally and classify planar (L-off) necessity for Yin_T_F0012_v4, with Yin_T_F0013_v3 and Yin_T_F0014_v3 completed by Yin_C_F0385_v20. |
+| priority | Test summability for the original arrays in Yin_C_F0510_v1, concentrating on repeated star comparisons and the near-skew obstruction. Keep the restricted-law and modified-entry branches curtailed. The negative universal converse in Yin_C_F0535_v1 leaves an individual-polynomial classification in F0012 v4. F0013 v3 and F0014 v3 remain completed. |
 
 <a id="structural-separation-of-planar-and-prescribed-level-problems"></a>
 <a id="settled-baselines-across-the-three-contracts"></a>
@@ -29,16 +29,26 @@ On triangular arrays, [Yin_C_F0418_v6](../claims/Yin_C_F0418_v6.md#statement) es
 
 ## Central Obstruction and Key Open Points
 
-Two exact gaps block closing [Yin_T_F0012_v4](../tasks/Yin_T_F0012_v4.md#contract):
+The following two questions control the present allocation for [F0012 v4](../tasks/Yin_T_F0012_v4.md#contract).
 First, between universal probability convergence ([Yin_C_F0418_v6](../claims/Yin_C_F0418_v6.md#statement)) and arbitrary-coupling almost-sure convergence ([Yin_C_F0510_v1](../claims/Yin_C_F0510_v1.md#statement) eq. (2)), partial almost-sure closures on additive/nested inverses ([Yin_C_F0478_v1](../claims/Yin_C_F0478_v1.md#statement)), reversal-symmetric products ([Yin_C_F0513_v1](../claims/Yin_C_F0513_v1.md#statement)), sparse directional mixtures ([Yin_C_F0517_v1](../claims/Yin_C_F0517_v1.md#statement)), marked-letter/rank-one positive phase energy ([Yin_C_F0526_v1](../claims/Yin_C_F0526_v1.md#statement), [Yin_C_F0527_v1](../claims/Yin_C_F0527_v1.md#statement)), and $O(\log n)$-modified arrays ([Yin_C_F0530_v1](../claims/Yin_C_F0530_v1.md#changes)) do not decide whether **unmodified** qualitative `(L-off)+(D-trunc)` with arbitrarily slow decay forces summable single-$n$ disk oscillation probabilities for $\mathcal R_n$ (subject also to the measurability/independence boundary in [Yin_L_F0080_v15](../ledger/Yin_L_F0080_v15.md)).
-Second, for planar `(L-off)` necessity (`Axis A.1`), [Yin_C_F0397_v2](../claims/Yin_C_F0397_v2.md#exact) proves necessity for products of linear and positive quadratic factors while nilpotent matrix degeneracies such as $\bigl(\begin{smallmatrix}0&x\\0&0\end{smallmatrix}\bigr)$ are insensitive to `(L-off)` and multi-color cancellation for general nonconstant scalar polynomials remains unclassified.
+Second, the necessity question now has both positive and negative answers for genuinely active scalar polynomials.
+[Yin_C_F0397_v2](../claims/Yin_C_F0397_v2.md#exact) gives converses for products of linear and positive quadratic factors.
+[Yin_C_F0535_v1](../claims/Yin_C_F0535_v1.md#statement), checked in [Yin_R_F0538_v1](../audits/reviews/Yin_R_F0538_v1.md#profile), gives scalar examples of every degree at least three, already a selfadjoint cubic with both colors changing the target and both violating the condition.
+The construction uses exact entry variances and works in every coupling.
+The remaining question concerns the boundary for individual polynomials.
 
 ## Next Discriminating Step and Decision Conditions
 
 Enforce strict branch curtailment: pause adding further restricted entry-mixture hypotheses or artificial $O(\log n)$ perturbations along `C_F0514`–`C_F0530`, and confront unmodified `(L-off)+(D-trunc)` in [Yin_C_F0510_v1](../claims/Yin_C_F0510_v1.md#statement) bidirectionally:
 1. *Slow-decay falsification probe (priority test):* evaluate a nonnormal quadratic or two-channel polynomial on unmodified `(L-off)+(D-trunc)` arrays whose effective symmetry-breaking or active support size $m_n\rightarrow\infty$ satisfies $\sum_n e^{-cm_n}=\infty$, testing whether single-size planar failure probabilities decay non-summably under independent/adversarial cross-size couplings.
 2. *Rate-free proof test:* test whether rank-one near-skew phase alignment ([Yin_C_F0525_v1](../claims/Yin_C_F0525_v1.md#statement), [Yin_L_F0080_v17](../ledger/Yin_L_F0080_v17.md#compression)) and higher-rank local-inverse elimination ([Yin_L_F0080_v16](../ledger/Yin_L_F0080_v16.md#test)) produce single-size planar failure bounds summable in $n$ independently of the `(L-off)` decay rate.
-3. *Planar `(L-off)` necessity classification:* decide whether `(L-off)` on every active color is universally necessary for $\mu_{P(W^{(N)})}\Rightarrow\mu_{P(s)}^{\mathrm{Br}}$ across all nonconstant scalar polynomials $P$ or admits multi-color cancellation counterexamples.
+3. *Planar necessity by polynomial:* compare the loss of variance visible to a low-degree polynomial with the law reproduced by [conditioning on one spectrum](../claims/Yin_C_F0535_v1.md#spectrum). First test genuinely mixed quadratics, where the reproducing polynomial kernel would have to be affine and cannot have a strict interior maximum of its modulus. This restriction applies only to that construction.
+
+Give the summability problem first priority.
+Test whether a common exterior change at several central configurations yields a level-independent linear observation or forces an algebraic symmetry of the entire strict pencil.
+A common symmetry of one input alone does not supply such an identity.
+A second test looks for a slowly decaying failure with positive-area effect under independence within each size.
+Retain a failure of these tests as a limitation of the corresponding mechanism, without inferring the opposite conclusion.
 
 ## Evidence Pointers
 
