@@ -35,7 +35,11 @@ Second, the necessity question now has both positive and negative answers for ge
 [Yin_C_F0397_v2](../claims/Yin_C_F0397_v2.md#exact) gives converses for products of linear and positive quadratic factors.
 [Yin_C_F0535_v1](../claims/Yin_C_F0535_v1.md#statement), checked in [Yin_R_F0538_v1](../audits/reviews/Yin_R_F0538_v1.md#profile), gives scalar examples of every degree at least three, already a selfadjoint cubic with both colors changing the target and both violating the condition.
 The construction uses exact entry variances and works in every coupling.
-The remaining question concerns the boundary for individual polynomials.
+[Yin_C_F0537_v1](../claims/Yin_C_F0537_v1.md#statement), checked in [Yin_R_F0540_v1](../audits/reviews/Yin_R_F0540_v1.md#finding), proves necessity in all two-variable selfadjoint quadratics and in the larger class given by its subset inequalities.
+This locates the first failure at degree three in two selfadjoint variables with a selfadjoint scalar output.
+[Yin_C_F0538_v1](../claims/Yin_C_F0538_v1.md#statement), checked in [Yin_R_F0541_v1](../audits/reviews/Yin_R_F0541_v1.md#finding), gives an exact per-letter criterion for every selfadjoint matrix polynomial by a countable hierarchy of finite polynomial systems.
+No stopping bound for this hierarchy is known here.
+The remaining necessity question includes nonnormal outputs.
 
 ## Next Discriminating Step and Decision Conditions
 
@@ -45,8 +49,11 @@ Enforce strict branch curtailment: pause adding further restricted entry-mixture
    In a block with a rank-one noise coefficient, persistent alignment requires negative transpose signs for the entire pencil with the same site phases on every active input.
    For a marked polynomial the necessary algebraic identities include all the words tested in [the contraction argument](../claims/Yin_C_F0536_v1.md#letter).
    Compare the residual in the compatible case to the signed minors of [Yin_C_F0422_v2](../claims/Yin_C_F0422_v2.md#statement), allowing arbitrarily small input defects and odd ordinary dimensions.
-   For higher rank first test the two orientations of a common star when more near-kernel vectors are visible than the rank of the noise coefficient.
-3. *Planar necessity by polynomial:* compare the loss of variance visible to a low-degree polynomial with the law reproduced by [conditioning on one spectrum](../claims/Yin_C_F0535_v1.md#spectrum). First test genuinely mixed quadratics, where the reproducing polynomial kernel would have to be affine and cannot have a strict interior maximum of its modulus. This restriction applies only to that construction.
+   For higher rank test local minors of near-kernel frames by comparing fresh rows to neighborhoods of lower-dimensional complex polynomial images, including real Gaussian supports.
+   Use any resulting rank bound on the reflected star changes.
+3. *Planar necessity by polynomial:* test which nonnormal outputs permit exact transport of the [signed half-line counts](../claims/Yin_C_F0538_v1.md#limit) through Hermitian representations.
+   A product with a reversed product given by a polynomial of a selfadjoint matrix permits a spectral pushforward and a deterministic mass at zero.
+   A general nonnormal output has no direct Hermitian inertia count for its eigenvalues.
 
 Give the summability problem first priority.
 When the two orientations give no gain, test whether a common exterior change at several central configurations yields a level-independent linear observation as proposed in [Yin_L_F0080_v16](../ledger/Yin_L_F0080_v16.md#test).

@@ -802,5 +802,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [CC13 unaudited discovery overview](CC13/readme.md#unaudited-discovery-overview) | Cumulants and central limit theorems for commuting endomorphisms of compact abelian groups. |
 | [CM11 unaudited discovery overview](CM11/readme.md#unaudited-discovery-overview) | Constructible functions and stability under parameterized Lebesgue integration. |
 | [KZ01 unaudited discovery overview](KZ01/readme.md#unaudited-discovery-overview) | Periods as absolutely convergent integrals on rational semialgebraic sets. |
+| [Mal17 unaudited discovery overview](Mal17/readme.md#unaudited-discovery-overview) | Heavy Wigner families, traffic limits and colored tree walks for joint moments. |
+| [Mal17/Yin_U001](Mal17/Yin_U001.md#mal17-u001) | Definition 2.5 in arXiv v1 and the length-two endpoint of the colored tree count. |
+| [BSSS22 unaudited discovery overview](BSSS22/readme.md#unaudited-discovery-overview) | Heterogeneous symmetric arrays, special symmetric words and generalized tree densities. |
+| [dJ03 unaudited discovery overview](dJ03/readme.md#unaudited-discovery-overview) | Extended Carleman theorem and polynomial density in finite powers. |
 | [Lin82 unaudited discovery overview](Lin82/readme.md#unaudited-discovery-overview) | The transcendence of the circle constant in the original opening page. |
 | [TT20 unaudited discovery overview](TT20/readme.md#unaudited-discovery-overview) | Uniform growth of balls, isoperimetry, resistance and escape on vertex-transitive graphs. |
