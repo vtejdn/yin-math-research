@@ -326,6 +326,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Boc99/Yin_U001](Boc99/Yin_U001.md#boc99-u001) and [Boc99 unaudited discovery overview](Boc99/readme.md#unaudited-discovery-overview) | Gaussian coefficients, the rotation convention and theta formulas for projections at reciprocal integers. |
 | [Bos24/Yin_U001](Bos24/Yin_U001.md#bos24-u001) and [Bos24 unaudited discovery overview](Bos24/readme.md#unaudited-discovery-overview) | Brown measure, residual chains and the corrected scalar power in a finite Heisenberg representation. |
 | [Tao08 source notes](Tao08/readme.md) | Simultaneous torus returns with bounded gaps |
+| [Tao07/Yin_U001](Tao07/Yin_U001.md#tao07-u001) and [Tao07 unaudited discovery overview](Tao07/readme.md#unaudited-discovery-overview) | Stationary phase decay orders and a two-dimensional check of the leading coefficients. |
 | [Tao08b source notes](Tao08b/readme.md) | Hilbert norm convergence of unitary ergodic averages to the fixed-space projection |
 | [Tao09 source notes](Tao09/readme.md) | The Riemann–Lebesgue lemma for integrable densities and decay of Fourier coefficients on the circle |
 | [AP25/Yin_U001](AP25/Yin_U001.md#measurable-schur-factorization) | Measurable Schur multipliers, operator-norm characterization and factorization with pointwise square-sum bounds |

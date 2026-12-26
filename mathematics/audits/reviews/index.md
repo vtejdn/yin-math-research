@@ -1893,6 +1893,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1914](Yin_R_A1914_v1.md#finding) | Independent review of the one-output estimates and the obstruction for the signed cubic matrices in C1947. | [v1](Yin_R_A1914_v1.md) |
 | [Yin_R_A1915](Yin_R_A1915_v1.md#finding) | Independent review of the exact net transport between the two parities of a tensor square in C1948. | [v1](Yin_R_A1915_v1.md) |
 | [Yin_R_A1916](Yin_R_A1916_v1.md#finding) | Independent review of the two tail conditions, parity interchange and the two ICC embeddings in C1949. | [v1](Yin_R_A1916_v1.md) |
+| [Yin_R_A1917](Yin_R_A1917_v1.md#finding) | Independent review of the exact subgroup domains and regularized norms of the free compression to integral rank in C1950. | [v1](Yin_R_A1917_v1.md) |
+| [Yin_R_A1918](Yin_R_A1918_v1.md#finding) | Independent review of the Fourier bounds with a fixed number of commuting labels in C1951. | [v1](Yin_R_A1918_v1.md) |
+| [Yin_R_A1919](Yin_R_A1919_v1.md#finding) | Independent review of a first logarithmic failure at each length under a change of trace in C1952. | [v1](Yin_R_A1919_v1.md) |
+| [Yin_R_A1920](Yin_R_A1920_v1.md#finding) | Independent review of the possible closed input domains and the least loss for an inverse over a free product in C1953. | [v1](Yin_R_A1920_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
