@@ -1897,6 +1897,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1918](Yin_R_A1918_v1.md#finding) | Independent review of the Fourier bounds with a fixed number of commuting labels in C1951. | [v1](Yin_R_A1918_v1.md) |
 | [Yin_R_A1919](Yin_R_A1919_v1.md#finding) | Independent review of a first logarithmic failure at each length under a change of trace in C1952. | [v1](Yin_R_A1919_v1.md) |
 | [Yin_R_A1920](Yin_R_A1920_v1.md#finding) | Independent review of the possible closed input domains and the least loss for an inverse over a free product in C1953. | [v1](Yin_R_A1920_v1.md) |
+| [Yin_R_A1921](Yin_R_A1921_v1.md#finding) | Independent review of C1954 v1 on partial input domains over the center | [v1](Yin_R_A1921_v1.md) |
+| [Yin_R_A1922](Yin_R_A1922_v1.md#finding) | Independent review of C1955 v1 on rank changes and local positive spectrum | [v1](Yin_R_A1922_v1.md) |
+| [Yin_R_A1923](Yin_R_A1923_v1.md#finding) | Independent review of C1956 v1 on graph systems for a central root | [v1](Yin_R_A1923_v1.md) |
+| [Yin_R_A1924](Yin_R_A1924_v1.md#finding) | Independent review of C1957 v1 on a fixed central quotient and the sign of a change of slope | [v1](Yin_R_A1924_v1.md) |
+| [Yin_R_A1925](Yin_R_A1925_v1.md#finding) | Independent review of C1958 v1 on orbit frames and continuation of a central rank | [v1](Yin_R_A1925_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

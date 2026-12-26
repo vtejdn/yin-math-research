@@ -20,7 +20,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test \(\mathrm{EF}_p\), C1094 localization and C766 vanishing on C755 and C765 with S40, and compare the unbounded-dimensional tests with the spread in C1088(4) for A0007 v4. For A0008 v2 test the split quotient pairs with S37. The central-arc test continues for the torsion-free extensions and the logarithmic comparison. |
+| priority | Test \(\mathrm{EF}_p\), C1094 localization and C766 vanishing on C755 and C765 with S40, and compare the unbounded-dimensional tests with the spread in C1088(4) for A0007 v4. For A0008 v2 test the split quotient pairs with S37. For torsion-free A0006 and A0001 test the loss of closed range at decreasing slopes in C1957 and the common failure of orbit frames in C1958. |
 
 ## Feedback and lineage
 
@@ -88,7 +88,15 @@ Even faithful such specializations into complete valued algebras lose all exact 
    For A0005, [C1403](../claims/Yin_C_A1403_v1.md#decision-reviewed-assembly-bound) bounds the denominator uniformly for each dimension and torsion bound.
    [C1404](../claims/Yin_C_A1404_v1.md#decision-reviewed-optimal-denominator) attains it on cyclic central extensions with finite-support denominator exactly the central order.
    Thus even arbitrarily large prime exponents in projection traces can disappear at finite support.
-   Test constancy outside an algebraic subset for the torsion-free extension.
+   For the torsion-free extension, on 26 December 2026 [C1955](../claims/Yin_C_A1955_v1.md#decision-reviewed-local-positive-spectrum) reduced variation under \(\liminf b(s)/s<\infty\) to a continuous piecewise polynomial profile with finitely many alternatives after capping the rank.
+   Changing the derivative of order \(j\) forces positive singular mass in windows around the change, with positive upper limit after division by \(s^{j+1}\).
+   In the affine case [C1957](../claims/Yin_C_A1957_v1.md#decision-reviewed-single-quotient) forces a nonclosed range at a rational point where the slope decreases.
+   Closed range on one quotient of the center, with the order fixed at a given column bound, suffices for integral group rank under that same linear bound.
+   The linear bound itself can fail for a power of a central difference.
+   Test whether one can preserve the ranks almost everywhere while replacing the matrix by one with this bound, or obtain the sign restriction for families with slower decay.
+   Without a gap assumption [C1958](../claims/Yin_C_A1958_v1.md#decision-reviewed-orbit-frames) requires a single character where every admissible list fails the lower frame bound if the rank varies essentially.
+   Test this simultaneous failure using the finite group supports of the original columns.
+   Curtail continuation of the displayed outer inverse alone and of single diagonal coefficients, since the finite two-by-two example obstructs both arguments even with constant total rank.
    The individual finite-order denominator question stays with paused [S36](Yin_S_A0036.md#route).
 
 ## Evidence Pointers
