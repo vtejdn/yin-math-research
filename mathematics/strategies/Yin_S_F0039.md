@@ -103,6 +103,7 @@ For nearly signed entries the [comparison with separate weights](../claims/Yin_C
 The [one-direction version](../claims/Yin_C_F0673_v1.md#statement) for separated nonconstant types uses almost all positions of the marked letters.
 For [nearly signed arrays](../claims/Yin_C_F0672_v1.md#statement) the permitted angle can decay as fast as the transpose error under the stated concentration and growth conditions.
 For a strict numerator, [a quantitative sample defect](../claims/Yin_C_F0671_v1.md#statement) gives [a probability test](../claims/Yin_C_F0671_v1.md#limit) when the off-diagonal phase distance vanishes.
+The [selection of a signed pair from a flag](../claims/Yin_C_F0674_v1.md#statement) now gives [two quantitative measurements](../claims/Yin_C_F0675_v1.md#statement) for systems with repetitions and arbitrary triangular extensions.
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.
 Curtail restricted mixture and logarithmically modified input cases while working on the original laws.

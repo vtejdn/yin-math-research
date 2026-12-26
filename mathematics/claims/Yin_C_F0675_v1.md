@@ -1,0 +1,342 @@
+---
+author: Yin
+---
+
+# Quantitative joint observations and prescriptions at arbitrary multiplicities
+
+<a id="statement"></a>
+## Two uses of the same sample defect
+
+Use the [independent arrays and the tests on strict pairs](Yin_C_F0674_v1.md#statement) for [singular evaluations](../tasks/Yin_T_F0012_v4.md#axis-b-operators).
+Keep (L-off), (D-trunc) and arbitrary couplings over sizes.
+Use a finite extension of the level field, the indicated strict flags and invertible substitutions, with compact regular chart regions and finite further exclusions as below.
+The following estimates replace a positive lower bound on the phase distance by a sample quantity.
+There is no lower bound required on the rate at which a positive value of that quantity can go to zero.
+
+For two fixed tuples \(A,B\) on \(W,\bar W\), respectively, choose first types \(T\) on the flag of \(A\).
+Take the minimum
+\[
+           d=d_{n,\alpha}(z)=\min_{T,\sigma}d_{n,\alpha}(T,\sigma),
+                  \qquad 0<\alpha<1,                                 \tag{1}
+\]
+over the [tests (1)](Yin_C_F0674_v1.md#statement) with these first types, using every type of \(B\) for the opposite flag.
+Thus a signing contributes only if \(T^\sigma\) is equivalent by two channel changes to a type on that flag.
+Use one for the empty minimum.
+Make the stated deterministic gauge choices once.
+For \(B=A^{\mathsf T}\), the two orientations below use the same selected types with transpose in the second and the conjugate gauges for the reversed comparison.
+
+Write \(h=(\log n)^3\).
+For each fixed data set below one can take
+\[
+           L=2(N+1)^2,\qquad \delta=d^L,                            \tag{2}
+\]
+where \(N\ge1\) bounds the orders of the restricted and opposite tuples in the scalar proof, including their copies.
+For example one may take the sum of the two squared channel orders multiplied by one plus the total number of columns in the two lists being tested, counting all axes.
+Take any fixed \(\alpha\) in (1).
+
+1. Use [the actual solution lists](Yin_C_F0670_v1.md#statement) for \(A,B\), without their phase separation hypothesis.
+   Take the selected first type \(a\) there, and use (1) with just that first type.
+   Put \(H_\rho=\max_{l\in O,\,R\in\mathcal B}|\rho R x_l|\) for the indicated basis of the input ideal of \(a\), with channel maps repeated on the columns.
+   For some fixed \(\beta>0\), almost surely eventually
+   \[
+        \#\{i\in O_1:|\rho x_i+p_i\upsilon y_i|
+                          \ge e^{-4096h}\delta H_\rho\}\ge\beta n .    \tag{3}
+   \]
+   The test is simultaneous in the solutions, rows, levels and the prescribed polynomial lists of unit phases, including the permitted lists using the records incident to one prescribed site.
+   The forces can be arbitrarily large on their bounded supports and in the omitted ranges, as there.
+2. Take \(B=A^{\mathsf T}\) and use the [two orientations of the identity drive](Yin_C_F0643_v1.md#prescription) with their ordinary and available sites and the permitted [Gaussian enlargement](Yin_C_F0631_v1.md#gaussian).
+   In each orientation use the [target from a selected ideal](Yin_C_F0643_v1.md#fewer), as specified below.
+   No separation hypothesis or matching identity is used.
+   At a level with \(d>0\), almost surely eventually the simultaneous targets on the two lists can be prescribed at cost
+   \[
+                                e^{2^{20}h}/\delta .                   \tag{4}
+   \]
+   Take the [axes, common conditions and deletions](Yin_C_F0631_v1.md#statement) of the simultaneous prescription and its [additional vanishing rows](Yin_C_F0631_v1.md#changes), with \(A\) in place of its physical pencil and the full identity drives.
+   Thus for channel order \(q\) one may take at least \(4q^2+s_0+m_0+s_1\) axes for \(s_0\) common conditions, \(m_0\) deletions and \(s_1\) additional rows.
+   The estimate holds outside an arbitrarily small fixed positive fraction of sites, for the same lists and restrictions on assignments as in those results.
+   This includes the [averaged reverse exchanges](Yin_C_F0664_v1.md#exchange) with the two leaf conditions and cost (4), for the three-group pencil used there.
+   In this last statement failures count only at nonsingular levels of the bordered inverse with \(d>0\).
+
+In the second assertion take a fixed two-sided idempotent ideal in the stable power of the normalized input noise ideal for each orientation.
+Here idempotent means that the span of its products equals the ideal.
+The target consists of the channel blocks of this ideal multiplied on the right by the inverse of the invertible substitution, taking the product before extracting the blocks as in [the definition of the stable action](Yin_C_F0643_v1.md#actions).
+Select every simple type on which this ideal acts nontrivially, taking the union over both orientations after transposing back.
+Use bases and ideals over the field with the same specialization convention there.
+In particular one can use the ideals generated by any selected noisy types or the whole stable power, in the latter case selecting all noisy strict types, including noisy constant ones.
+For the first assertion the only selected type is nonconstant.
+
+All estimates on the actual arrays are uniform in the indicated data.
+In the interpolation proof of the second assertion the bound for a single prescribed assignment in the relaxed experiment still has any desired fixed exponential rate, conditional on the old data.
+This does not give a union over all possible assignments selected after inspecting the fresh entries.
+At zero defect (3) is vacuous and (4) makes no assertion.
+
+<a id="argument"></a>
+<a id="inputs"></a>
+## Restricted and opposite tuples
+
+First note that the [row and column selection](Yin_C_F0674_v1.md#layers) in the strict pair test applies with designated **noisy** simple quotients, whether constant or nonconstant.
+Use the same definition of the list and include every such quotient, testing also the noisy constant layers of the opposite flag when compatible.
+Indeed [the strict row proof](Yin_C_F0674_v1.md#sites) needs full noise image on the first tuple and at least one noisy tuple in (5).
+It excludes a noiseless opposite factor on the first selection, so the second selection has a noisy strict row as required.
+The only exclusion by nonconstancy there prevents a signed match with a constant on the opposite side.
+For a noisy constant first quotient the same linear equivalence test allows precisely those constant pairs that match.
+The [phase synchronization](Yin_C_F0674_v1.md#compare) uses two noise margins, strict expansion and bounded bases, which apply to each such pair.
+Hence the conclusion (4) there holds with this choice of list, including [the reversed test](Yin_C_F0674_v1.md#reverse).
+
+We prove (3) and an intermediate bound for the second assertion.
+In that assertion stack all columns on all axes as \(x\) on the first side, \(y\) on the second.
+Use in place of \(H_\rho\) the quantity
+\[
+           H=\max\big(\|\rho|_{\mathcal P_+}\|,
+                               \|\upsilon|_{\mathcal P_-}\|\big),      \tag{5}
+\]
+where \(\mathcal P_\pm\) are the respective stacked targets over the axes in [the joint scalar test](Yin_C_F0631_v1.md#row), now with the selected ideals and identity drives.
+We show the same count (3) for this \(H\).
+When (5) is positive, exchange the two lists if necessary, inverting the phases, so the first restriction attains the maximum.
+In (3) keep the original order.
+In either case assume the right side threshold is positive and normalize both rows by the corresponding \(H\) or \(H_\rho\).
+The zero cases are immediate.
+
+Here are the first tuples \(P\) to be used in (3) of the strict pair test.
+
+* In (3) use [the fixed ideal as the input](Yin_C_F0670_v1.md#module), with \(P_jR=A_jR\), output the span of \(P_j\) on the ideal for \(j>0\), and
+  \[
+                   J_x(R)=R x_{l_0},\qquad K_x(M)=M x_{l_0}
+  \]
+  at a site attaining the maximum.
+  The row \(s=\rho J_x\) after normalization has norm bounded above and below by fixed positive constants in fixed bases.
+  The repeated \(A_j\) satisfy \(A_jJ_x=K_xP_j\).
+  The tuple \(P\) has an invertible substitution, full noise image and all simple quotients of type \(a\).
+  These facts hold independently of the size and kernel of the evaluation maps.
+* For (5) restrict the stacked tuple in the first orientation to the target on every axis and its noise image span as in [the identity drive proof](Yin_C_F0643_v1.md#prescription).
+  The row \(s\) is the corresponding restriction, bounded above and below as before.
+  The calculation there and the [idempotent ideal restriction](Yin_C_F0643_v1.md#fewer) give invertible substitution and full noise image span, with every simple quotient seen by the chosen ideal.
+  Indeed that ideal acting on the restricted amplified inputs spans them, and hence spans the quotient as well.
+  It cannot act nontrivially on a simple layer without noise.
+  For the full stable power it sees every noisy simple type since the image of the noise ideal on the full simple matrix algebra is nonzero and hence full, and the same holds for all its powers.
+  The [ordinary scalar estimate (5)](Yin_C_F0626_v1.md#linear) with these targets uses precisely the source stretch, availability and bounded supports of the identity drive proof.
+  The maps playing the role of \(J_x,K_x\) in this case are fixed inclusions.
+
+Choose the opposite quotient \(V,t\) from the second row by [the bounded realization](Yin_C_F0631_v1.md#balanced) of the corresponding stacked second tuple.
+A zero second row is covered directly by the one-sided estimates, using [the input count](Yin_C_F0670_v1.md#count) for (3).
+The coefficients, substitution, inverse substitution and \(t\) are bounded in the realization.
+Its limiting minimality gives the [localized source estimate](Yin_C_F0631_v1.md#observability).
+The [bounded flag calculation](Yin_C_F0671_v1.md#layers) gives the diagonal representatives and bounded coordinates for the second tuple.
+In this use intersect or project the strict flags on repeated copies of the given tuples.
+The calculation only uses the invertible substitution for each equal pair and bounded word expressions for the amplified matrix units of the strict layers.
+It is unchanged for the fixed restricted system \(P\) and for several different types in the second quotient, including constant types.
+For \(P\) make these choices over the field.
+Take the fixed finite exclusions for coefficient ranks, word bases, compact charts, simple quotients and the strict pair tests.
+As in the actual-column estimate, use the additional exclusions for a fixed sufficiently small fraction in the scalar recovery after fixing the compact set for the localized source estimate.
+
+<a id="transfer"></a>
+## Passing the small scale to the site relation
+
+Suppose along a sequence the count divided by \(n\) tends to zero after the stated normalization, using
+\[
+           \theta=e^{-4096h}\delta,\qquad
+                  u_0=\theta e^{1024h},\qquad u=\theta e^{1032h}.
+\]
+Take growing finite lists of the simultaneous tests at fixed rational tolerances on this sequence, as in [the quantitative transfers](Yin_C_F0671_v1.md#transport).
+This is permitted in a contradiction to an eventual deterministic positive fraction.
+The zero and positive cases of \(d\) and its numerical value are measurable by [the real quantifier convention](Yin_C_F0583_v1.md#convention).
+We detail the combination of the two scalar arguments, since the maps \(J_x,K_x\) in the first case could be larger than any reciprocal power of \(\theta\).
+
+In [the source comparison](Yin_C_F0631_v1.md#transport) write \(G_+,G_-\) for the repaired inverses of \(P(W),V(\bar W)\) in the chosen order.
+For every set \(H_1\) at the small fixed fractions in that proof use \(E_{H_1}\) projecting off the second source range and the permitted additional errors in the observation.
+These errors are the exceptional and omitted axes and the ranges coming from the missing equations and omitted forces.
+The projection uses no entries inside \(H_1\).
+The observed vector has projected norm at most \(\sqrt n\theta\).
+The argument gives
+\[
+                  E_{H_1}s(G_+)_{:,H_1}\equiv_{u_0}0                 \tag{6}
+\]
+in the rank and norm notation of the strict pair test.
+
+To verify (6), if a positive fraction of singular values exceeded \(u_0\), restrict the abstract sources off the repair error and require the abstract inverse images to vanish on the omitted and fresh columns.
+This still leaves a positive fraction for sufficiently few fresh columns, by the dimension count of [the exact variation](Yin_C_F0670_v1.md#transport).
+Choose a smaller positive fraction of coordinate rows by maximum volume, paying at most \(n^{O(1)}/u_0\) in the abstract source norm.
+The resulting exact correction to the observations costs \(n^{O(1)}e^{-1024h}\) in that norm.
+In (3) the old equations of the actual first system change on the tested rows by \(K_x\) applied to this correction, with the original \(K_x\) kept fixed throughout.
+Every coefficient of that change in the designated list of images of the abstract basis is below \(e^{-512h}\) in modulus.
+Neither the new solution nor its image needs a norm estimate.
+The nodes on the fresh columns are unchanged.
+The same reasoning for (5) uses the inclusions, and allows [the additional Gaussian source ranges](Yin_C_F0631_v1.md#gaussian).
+The one-sided counts have threshold at least \(e^{-2h}\) for the lists of directions, from the input count or the identity drive estimate.
+Consequently [the interpolation count](Yin_C_F0670_v1.md#interpolation) applies with derivative exponent \(32h\).
+It uses the original direction lists as parameters and only existence of the small correction, without any minors at precision \(\theta\) among those parameters.
+This proves (6) with no dependence on the lower size of positive \(\delta\).
+
+For the remaining source comparison, the [input comparison](Yin_C_F0631_v1.md#inputs) and the precision change, all objects are now on \(P,V,s,t\).
+There is no multiplication of an error by \(J_x\) or \(K_x\).
+Apply steps 1–3 of the quantitative transfers with this (6).
+Specifically the inverse on singular values above \(1/n\) and the subset comparisons preserve the bound at \(u_0\) up to polynomial factors and rank \(o(n)\).
+The filter with regularizer \(u_0\) adds one real parameter, is bounded by \(n\) after the same truncation, and has error at most \(n^2u_0\) there after composition with the tested map.
+The disjoint cut estimate at \(u\) produces a lower scale \(u e^{-3h}\) in the rectangle test if the diagonal reduction fails.
+This dominates \(u_0\) times any fixed polynomial.
+These arguments need the localized estimate for \(V,t\), bounded \(s\), tight inverse repairs and the fixed-parameter rational families after replacing complementary inverse repairs up to sublinear rank.
+All are available on the two systems above, just as in [the comparison on the abstract system](Yin_C_F0670_v1.md#graph) or the [multiple-type prescription](Yin_C_F0647_v1.md#prescription).
+The regularizer is the only further parameter, even when it depends on every entry.
+In particular the large solution columns never enter the rectangle families.
+
+We conclude that there are site-diagonal maps with
+\[
+                 V(\bar W)R\equiv_u D P(W),\qquad
+                       s\equiv_u\operatorname{diag}(p_i)tR           \tag{7}
+\]
+in the chosen order.
+The second equation, bounded \(t\), and the fixed lower bound on \(\|s\|\) force \(\|R_i\|\) bounded below on all but \(o(n)\) sites, since the error is site diagonal.
+Apply the strict pair test, in the reversed order with the conjugate gauges if required.
+For some eligible first type and signing along a subsequence,
+\[
+           d\le u^{1/L}
+              = e^{-(4096-1032)h/L}\,d < d .
+\]
+An empty list already contradicts (7).
+This proves (3) and its version (5).
+As in the joint scalar test the fraction may be chosen before the laws of additional one-site records, since their conditional estimates are uniform after removing the incident site.
+
+<a id="prescription"></a>
+## Prescribing on the common axes
+
+Apply the count just proved to the rows on the two orientations obtained after each noise coefficient in [the fresh row test (13)](Yin_C_F0631_v1.md#fresh).
+These are the restrictions (5).
+The two records of a candidate difference in this test differ by the unit phase \(\bar d_{il,j}/d_{il,j}\), using only incident data.
+The nonzero increments have modulus at least \(1/(2n)\).
+The noise images span the two restricted output spaces and the drift images are bounded combinations of their fixed bases.
+Thus (13) there holds at lower scale
+\[
+                        e^{-8192h}\delta
+\]
+relative to the full list of coefficient images on the targets, including the drift.
+All widths and all homogeneous equations on the axes are as in the identity drive estimates.
+
+Use [interpolation at a sample-dependent scale](Yin_C_F0671_v1.md#prescription) with \(\delta\) in place of its positive scale.
+Indeed, for \(d>0\), multiplying the derivative directions by \(\delta\) preserves the spans in [the common column selection](Yin_C_F0631_v1.md#pilot).
+The threshold for the relative count on these scaled directions after sampling is \(e^{-8192h}/2\).
+Use derivative exponent \(2^{16}h\).
+In [the adaptive table estimate](Yin_C_F0631_v1.md#tables) keep just one additional real parameter for the common \(\delta\), allowing any value in \((0,1]\).
+The derivatives gain only fixed powers of this variable.
+After clearing denominators the table and cardinal expressions still have bounded degree per row in this extra variable, at fixed interpolation degree and dimensions.
+The log dimension cost is \(O(\log n)\).
+In particular no bound on the complexity or the conditional law of (1) is needed.
+
+Failure of (4) gives an [exact change on the target coordinates](Yin_C_F0626_v1.md#failure) of size at most \(C\delta e^{-2^{20}h}\) on each selected axis.
+The old equation changes therefore have coefficients at most \(e^{-2^{19}h}\) in the scaled directions, by the polynomial bound on ordinary entries.
+The complementary equations are unchanged.
+This verifies [the interpolation rank test](Yin_C_F0631_v1.md#rank) with the original number of old variables and at least one saved per selected site, including the \(s_1\) additional rows whose leaves are avoided by the corrections.
+The conditional bound with any desired fixed exponential rate follows as there.
+The stated width has slack for the two identity drives.
+In particular the two leaf conditions permit [the reverse exchange averaging](Yin_C_F0664_v1.md#exchange).
+For each prescribed row assignment the required present mark and the sampling weight cost at most \(n^2(b_n/n)C/(nb_n)=C\) per selected row, with the mark probability \(b_n/n\) of that argument.
+Test only the event of cost exceeding (4) where \(d>0\), dropping the actual computation of \(\delta\) in the relaxed experiment.
+The same exponential margin pays for this cost and the row choices.
+The exceptional levels where the relevant bordered inverse is singular are omitted in the area integral.
+This proves the claimed scope of (4).
+
+## Current assessment
+
+[Selected decision](#decision-targets-reviewed)
+
+## Assessment history
+
+### Decision targets-candidate
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-26T22:00 |
+| status | open |
+| reason | The proposed simultaneous observations and the scaled interpolation for the identity drive require independent review. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Quantitative observations and prescriptions](#statement) | Both scalar bounds and the cost of the independent targets for the given positive minimum, including the scope for prescribed assignments. |
+| argument | [Restricted inputs](#argument) | Whole proof for actual columns and for the two identity drives. |
+| support | [The scale in the transfer](#transfer) | Abstract source correction followed by the two site projections and the defect bound. |
+| support | [Prescribing on common axes](#prescription) | Interpolation at the scaled derivative directions and the additional exchange rows. |
+| dependency | [tests (1)](Yin_C_F0674_v1.md#statement) | Array assumptions, finite list of signings and the sample defect. |
+| support | [singular evaluations](../tasks/Yin_T_F0012_v4.md#axis-b-operators) | Singular affine realizations. |
+| dependency | [the actual solution lists](Yin_C_F0670_v1.md#statement) | Scale on the actual columns and support conventions. |
+| dependency | [the identity drive proof](Yin_C_F0643_v1.md#prescription) | Identity drives and their target spaces. |
+| dependency | [the additional Gaussian source ranges](Yin_C_F0631_v1.md#gaussian) | Allowed Gaussian source ranges in scalar tests. |
+| dependency | [idempotent ideal restriction](Yin_C_F0643_v1.md#fewer) | Restriction to an idempotent ideal and simple quotients. |
+| dependency | [axes, common conditions and deletions](Yin_C_F0631_v1.md#statement) | Two simultaneous prescriptions on one list of axes. |
+| dependency | [additional vanishing rows](Yin_C_F0631_v1.md#changes) | Fixed support menus and additional rows. |
+| dependency | [the reverse exchange averaging](Yin_C_F0664_v1.md#exchange) | Averaging prescribed orders and mark weights. |
+| dependency | [the definition of the stable action](Yin_C_F0643_v1.md#actions) | Stable power and output-to-input actions. |
+| dependency | [row and column selection](Yin_C_F0674_v1.md#layers) | Two successive selections and the power of the threshold. |
+| dependency | [the strict row proof](Yin_C_F0674_v1.md#sites) | Use with a noisy constant first quotient. |
+| dependency | [phase synchronization](Yin_C_F0674_v1.md#compare) | Bipartite phase comparison for the selected pair. |
+| dependency | [the reversed test](Yin_C_F0674_v1.md#reverse) | Returning to the first orientation after exchange. |
+| dependency | [the joint scalar test](Yin_C_F0631_v1.md#row) | Restriction norms, incident phases and fraction selection. |
+| dependency | [the fixed ideal as the input](Yin_C_F0670_v1.md#module) | Fixed input tuple on the ideal evaluated at one actual site. |
+| dependency | [ordinary scalar estimate (5)](Yin_C_F0626_v1.md#linear) | Scalar estimate on one orientation with a lower stretch on the drives. |
+| dependency | [the bounded realization](Yin_C_F0631_v1.md#balanced) | Opposite tuple and compact limiting rows. |
+| dependency | [the input count](Yin_C_F0670_v1.md#count) | One-sided fresh counts with arbitrary magnitudes. |
+| dependency | [localized source estimate](Yin_C_F0631_v1.md#observability) | Source bound and change to the small source set. |
+| dependency | [bounded flag calculation](Yin_C_F0671_v1.md#layers) | Uniformly bounded coordinates for strict layers. |
+| dependency | [the quantitative transfers](Yin_C_F0671_v1.md#transport) | Precisions in the two transfers, including the filter and the disjoint cuts. |
+| dependency | [the real quantifier convention](Yin_C_F0583_v1.md#convention) | Measurable choices in testing the thresholds. |
+| dependency | [the source comparison](Yin_C_F0631_v1.md#transport) | Initial source projection and source transfer. |
+| dependency | [the exact variation](Yin_C_F0670_v1.md#transport) | Taking corrections through a fixed, possibly unbounded image of the abstract tuple. |
+| dependency | [the interpolation count](Yin_C_F0670_v1.md#interpolation) | Directional changes with fixed lists and the earlier rank contradiction. |
+| dependency | [input comparison](Yin_C_F0631_v1.md#inputs) | Transfer to site-diagonal lifts of the inputs. |
+| dependency | [the comparison on the abstract system](Yin_C_F0670_v1.md#graph) | Control of the constant-parameter families on the abstract system. |
+| dependency | [multiple-type prescription](Yin_C_F0647_v1.md#prescription) | Extension of the transfers to several nonconstant types and fixed extensions. |
+| dependency | [the fresh row test (13)](Yin_C_F0631_v1.md#fresh) | Uniform lower counts for fresh directions. |
+| dependency | [interpolation at a sample-dependent scale](Yin_C_F0671_v1.md#prescription) | Scaled interpolation and the extra parameter. |
+| dependency | [the common column selection](Yin_C_F0631_v1.md#pilot) | Choosing the column lists with controlled span. |
+| dependency | [the adaptive table estimate](Yin_C_F0631_v1.md#tables) | Extra monomial degree and the conditional table estimate. |
+| dependency | [exact change on the target coordinates](Yin_C_F0626_v1.md#failure) | Size of the correction following failure of the prescription. |
+| dependency | [the interpolation rank test](Yin_C_F0631_v1.md#rank) | Exact complementary equations and row variable counts. |
+
+### Decision targets-reviewed
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-26T22:09 |
+| status | proved |
+| reason | The independent review verifies the two normalizations, the site transfer on noisy simple quotients, the power in (2), and the adaptive interpolation and reverse exchange bounds. The exchange bound concerns its specified average. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Quantitative observations and prescriptions](#statement) | Both scalar bounds and the cost of the independent targets for the given positive minimum, including the scope for prescribed assignments. |
+| argument | [Restricted inputs](#argument) | Whole proof for actual columns and for the two identity drives. |
+| support | [The scale in the transfer](#transfer) | Abstract source correction followed by the two site projections and the defect bound. |
+| support | [Prescribing on common axes](#prescription) | Interpolation at the scaled derivative directions and the additional exchange rows. |
+| dependency | [tests (1)](Yin_C_F0674_v1.md#statement) | Array assumptions, finite list of signings and the sample defect. |
+| support | [singular evaluations](../tasks/Yin_T_F0012_v4.md#axis-b-operators) | Singular affine realizations. |
+| dependency | [the actual solution lists](Yin_C_F0670_v1.md#statement) | Scale on the actual columns and support conventions. |
+| dependency | [the identity drive proof](Yin_C_F0643_v1.md#prescription) | Identity drives and their target spaces. |
+| dependency | [the additional Gaussian source ranges](Yin_C_F0631_v1.md#gaussian) | Allowed Gaussian source ranges in scalar tests. |
+| dependency | [idempotent ideal restriction](Yin_C_F0643_v1.md#fewer) | Restriction to an idempotent ideal and simple quotients. |
+| dependency | [axes, common conditions and deletions](Yin_C_F0631_v1.md#statement) | Two simultaneous prescriptions on one list of axes. |
+| dependency | [additional vanishing rows](Yin_C_F0631_v1.md#changes) | Fixed support menus and additional rows. |
+| dependency | [the reverse exchange averaging](Yin_C_F0664_v1.md#exchange) | Averaging prescribed orders and mark weights. |
+| dependency | [the definition of the stable action](Yin_C_F0643_v1.md#actions) | Stable power and output-to-input actions. |
+| dependency | [row and column selection](Yin_C_F0674_v1.md#layers) | Two successive selections and the power of the threshold. |
+| dependency | [the strict row proof](Yin_C_F0674_v1.md#sites) | Use with a noisy constant first quotient. |
+| dependency | [phase synchronization](Yin_C_F0674_v1.md#compare) | Bipartite phase comparison for the selected pair. |
+| dependency | [the reversed test](Yin_C_F0674_v1.md#reverse) | Returning to the first orientation after exchange. |
+| dependency | [the joint scalar test](Yin_C_F0631_v1.md#row) | Restriction norms, incident phases and fraction selection. |
+| dependency | [the fixed ideal as the input](Yin_C_F0670_v1.md#module) | Fixed input tuple on the ideal evaluated at one actual site. |
+| dependency | [ordinary scalar estimate (5)](Yin_C_F0626_v1.md#linear) | Scalar estimate on one orientation with a lower stretch on the drives. |
+| dependency | [the bounded realization](Yin_C_F0631_v1.md#balanced) | Opposite tuple and compact limiting rows. |
+| dependency | [the input count](Yin_C_F0670_v1.md#count) | One-sided fresh counts with arbitrary magnitudes. |
+| dependency | [localized source estimate](Yin_C_F0631_v1.md#observability) | Source bound and change to the small source set. |
+| dependency | [bounded flag calculation](Yin_C_F0671_v1.md#layers) | Uniformly bounded coordinates for strict layers. |
+| dependency | [the quantitative transfers](Yin_C_F0671_v1.md#transport) | Precisions in the two transfers, including the filter and the disjoint cuts. |
+| dependency | [the real quantifier convention](Yin_C_F0583_v1.md#convention) | Measurable choices in testing the thresholds. |
+| dependency | [the source comparison](Yin_C_F0631_v1.md#transport) | Initial source projection and source transfer. |
+| dependency | [the exact variation](Yin_C_F0670_v1.md#transport) | Taking corrections through a fixed, possibly unbounded image of the abstract tuple. |
+| dependency | [the interpolation count](Yin_C_F0670_v1.md#interpolation) | Directional changes with fixed lists and the earlier rank contradiction. |
+| dependency | [input comparison](Yin_C_F0631_v1.md#inputs) | Transfer to site-diagonal lifts of the inputs. |
+| dependency | [the comparison on the abstract system](Yin_C_F0670_v1.md#graph) | Control of the constant-parameter families on the abstract system. |
+| dependency | [multiple-type prescription](Yin_C_F0647_v1.md#prescription) | Extension of the transfers to several nonconstant types and fixed extensions. |
+| dependency | [the fresh row test (13)](Yin_C_F0631_v1.md#fresh) | Uniform lower counts for fresh directions. |
+| dependency | [interpolation at a sample-dependent scale](Yin_C_F0671_v1.md#prescription) | Scaled interpolation and the extra parameter. |
+| dependency | [the common column selection](Yin_C_F0631_v1.md#pilot) | Choosing the column lists with controlled span. |
+| dependency | [the adaptive table estimate](Yin_C_F0631_v1.md#tables) | Extra monomial degree and the conditional table estimate. |
+| dependency | [exact change on the target coordinates](Yin_C_F0626_v1.md#failure) | Size of the correction following failure of the prescription. |
+| dependency | [the interpolation rank test](Yin_C_F0631_v1.md#rank) | Exact complementary equations and row variable counts. |
+| review | [Independent review](../audits/reviews/Yin_R_F0679_v1.md#finding) | Independent review of joint observations and prescriptions at the power of the sample defect. |

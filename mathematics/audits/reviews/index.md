@@ -2610,6 +2610,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0675](Yin_R_F0675_v1.md#finding) | Independent review of quantitative transpose defects and the strict probability criterion. | [v1](Yin_R_F0675_v1.md) |
 | [Yin_R_F0676](Yin_R_F0676_v1.md#finding) | Independent review of convergence at angles controlled by the transpose defect. | [v1](Yin_R_F0676_v1.md) |
 | [Yin_R_F0677](Yin_R_F0677_v1.md#finding) | Independent review of the single conditional direction for separated nonconstant types. | [v1](Yin_R_F0677_v1.md) |
+| [Yin_R_F0678](Yin_R_F0678_v1.md#finding) | Independent review of the reduction from a triangular system to one signed pair. | [v1](Yin_R_F0678_v1.md) |
+| [Yin_R_F0679](Yin_R_F0679_v1.md#finding) | Independent review of joint observations and prescriptions at the power of the sample defect. | [v1](Yin_R_F0679_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
