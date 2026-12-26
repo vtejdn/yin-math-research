@@ -2404,6 +2404,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0564](Yin_R_F0564_v1.md#finding) | Independent review of joint polynomial observations outside simultaneous signed transpose symmetry. | [v1](Yin_R_F0564_v1.md) |
 | [Yin_R_F0565](Yin_R_F0565_v1.md#finding) | Independent review of the full one-sided projection bound at the noise rank under separation from signed transposes. | [v1](Yin_R_F0565_v1.md) |
 | [Yin_R_F0566](Yin_R_F0566_v2.md#finding) | Independent reviews of the [smaller isolated group](Yin_R_F0566_v1.md#finding) including the specified singular cases, and of the full exterior product and response bounds at invertible evaluations. | [v1](Yin_R_F0566_v1.md), [v2](Yin_R_F0566_v2.md) |
+| [Yin_R_F0567](Yin_R_F0567_v1.md#finding) | Independent review of the finite polynomial comparison and the transfer of common kernel estimates across ordered changes. | [v1](Yin_R_F0567_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

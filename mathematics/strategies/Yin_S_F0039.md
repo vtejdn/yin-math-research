@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Use the [full exterior deletion estimate](../claims/Yin_C_F0563_v2.md#statement) for blocks separated from both signed transposes. Test whether changes at a second center recover the leading column at rank two even if the central Schur matrices have a common kernel or image. Keep the signed case and rare joint failures in view. |
+| priority | At rank two test the variations of the left and right kernels of the central Schur matrices after the [corner comparisons](../claims/Yin_C_F0564_v1.md#statement). Relate the two directional accuracies to the first inverse logarithm. Keep the signed case and rare joint failures in view. |
 
 <a id="structural-separation-of-planar-and-prescribed-level-problems"></a>
 <a id="settled-baselines-across-the-three-contracts"></a>
@@ -88,7 +88,13 @@ Enforce strict branch curtailment: pause adding further restricted entry-mixture
    The [bordered elimination](../claims/Yin_C_F0563_v1.md#elimination), independently checked in [Yin_R_F0566_v1](../audits/reviews/Yin_R_F0566_v1.md#finding), gives a principal deletion lower bound even at the specified singular evaluations.
    The [full exterior product](../claims/Yin_C_F0563_v2.md#statement), independently checked in [Yin_R_F0566_v2](../audits/reviews/Yin_R_F0566_v2.md#finding), gives a stronger bound at every invertible evaluation in its pointwise or area convention.
    It removes the second inverse norm cost for the central response matrices without requiring a singular gap.
-   Use the [direct deletion calculation](../drafts/Yin_D_F0049.md#quantitative) in this separated case and test what happens to fixed linear combinations of the Schur entries across different members.
+   In [Yin_C_F0564_v1](../claims/Yin_C_F0564_v1.md#statement), independently checked in [Yin_R_F0567_v1](../audits/reviews/Yin_R_F0567_v1.md#finding), bounded-degree relations on the whole central cube are preserved by ordered comparisons at a specified point, with arbitrarily small losses in the normalized logarithm.
+   For a prescribed finite list of relations this allows all subsequent linear combinations.
+   The [kernel consequence](../claims/Yin_C_F0564_v1.md#kernel) applies at the precision of a common right or left kernel on all corners.
+   In [the annulus proposal](../drafts/Yin_D_F0049.md#transfer) test [the product of the two directional errors](../drafts/Yin_D_F0049.md#product).
+   The proposed median split would allow separate observation sets without partitioning an unbounded range of exponents.
+   Separate cornerwise singularity is insufficient, as illustrated by the rank-one matrix function there.
+   In the [direct deletion calculation](../drafts/Yin_D_F0049.md#quantitative), compare the scales of the two angular variations and test recovery using both orientations on the [separated matrix example](../drafts/Yin_D_F0049.md#example).
    Where separation fails, the [bordered calculation](../drafts/Yin_D_F0049.md#border) and [square-zero multiplication test](../drafts/Yin_D_F0049.md#multiplication) remain possible ways to detect the transpose obstruction.
    Resolve the [remaining direction and precision issues](../drafts/Yin_D_F0049.md#limits) before using these tests for the first singular direction.
 3. *Finite experiments.* The coefficient hierarchy now covers the nonnormal converse as well.

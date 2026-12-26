@@ -1017,31 +1017,163 @@ This makes the example useful for the common-kernel and common-image alternative
 The coefficient calculation alone does not give the planar answer.
 
 <a id="transfer"></a>
-## Testing the whole Schur matrix on the corners
+## Comparing the kernel directions on an annulus
 
-Use (17) for two members at a center.
-The difference of any two corresponding entries of their Schur matrices belongs to the space of functions on the Boolean cube spanned by the eight scalar forms of \(F,Y\) multiplied by arbitrary affine forms.
-Take \(x_0=1\) here.
-If the quotient by this space is bounded below on the span of the four entries of the second Schur matrix, then
+The [corner quotient argument](../claims/Yin_C_F0564_v1.md#statement) tests the two Schur matrices in (17) on the full cube at a specified point, with no bound on conditioning of their entry spans.
+For the next step it matters that the bases of those entry spans can change with the spectral parameter.
+The desired consequence is an estimate on a single projected inverse logarithm.
+The following is a proposed passage beyond the pointwise argument.
+
+### Permitted pairs with a set of parameters of positive measure
+
+Use a probability measure on the parameter space.
+At a fixed center call a member available at a parameter if its pointwise tests are valid there, including its diagonal polynomial bound for the matrix of pair tests.
+Suppose each qualifying member is available on a set of measure at least \(\beta>0\).
+On each parameter use a matrix of rank at most \(d\) between the available members, with uniform subexponential upper bounds and reciprocal diagonal bounds.
+No algebraic degree bound in the parameter is needed for this matrix.
+Require measurability and order by one score per member independent of the parameter.
+
+For a fixed \(\delta>0\) allow comparison to a weakly higher member when both are available and the modulus of the mixed entry exceeds \(e^{-\delta n}\) on a set of measure at least
 \[
-                 \|S'(\cdot)v\|_{\rm cube}\le C\|S(\cdot)v\|_{\rm cube}
+                        c=\frac{\beta}{4L^2},\qquad L>4(d+1)/\beta .
 \]
-for every fixed \(v\), where \(C\) is the inverse lower bound up to a dimension factor.
-Indeed each component has the same quotient as the corresponding first component.
-If a single \(v\) nearly kills every value of \(S\), the difference therefore kills it up to that same loss.
-The [polarization step](../claims/Yin_C_F0562_v1.md#division) would then control \(U(\cdot)v\) on the kernel of \(F\) without a square root loss.
-The transpose calculation concerns a common left kernel.
+Here \(L\) is a fixed integer.
+In any \(L\) draws of qualifying members with repetitions, the mean count of available draws is at least \(\beta L\).
+On a set of measure at least \(\beta/2\) it exceeds \(\beta L/2\).
+At each such parameter some strictly forward pair in score order passes the pointwise threshold by the [determinant argument](../claims/Yin_C_F0562_v1.md#argument).
+One fixed ordered pair therefore passes on measure at least \(c\).
+Consequently under every probability law on this fiber the mass of members with permitted weakly higher mass less than \(\alpha>0\) is at most \(L(L-1)\alpha\).
+Indeed condition all draws on such members and apply the union bound on their possible pairs.
+This is the input used in the one-packet selection proof.
+The comparison sets can vary with each alternative from a given member.
 
-The matrix of the products of eight forms by the \(m+1\) coordinates has rank at most \(8(m+1)-28\) when the forms are independent, by the pairwise commutativity relations.
-For the specific forms \(x_j+x_{j+8}\), \(1\le j\le8\), on a cube of dimension at least sixteen, this upper bound is attained.
-Indeed any vanishing homogeneous quadratic on the corners is a combination of \(x_a^2-x_0 x_a\) over the positive indices.
-After setting \(x_{j+8}=-x_j\), testing the square and mixed coefficients with \(x_0\) kills each pair of those coefficients, and the unpaired coefficients vanish as well.
-Thus a relation is a polynomial identity in ordinary variables before restriction to the cube.
-Completing the eight forms to a basis shows that only the skew coefficient matrix gives these identities.
-A function not vanishing at zero lies outside this particular product span.
-For a fixed finite-dimensional space of functions, one could use several evaluation points separating the functions, keeping the sixteen variables disjoint from their supports.
-The mixed comparison between a member and an alternative must preserve the bound at the appropriate scale with the direction fixed in the base.
-A lower bound on the joint determinant of eight forms by itself does not ensure the required rank of this product span.
+Take as parameter law the [annulus measure](../claims/Yin_C_F0492_v1.md#statement) from \(D_1\) to \(D^+\) in the [usual grid](../claims/Yin_C_F0542_v1.md#disk).
+An exceptional set of area \(o(1)\) on the chart has weighted mean annulus probability \(o(1)\) over the grid disks with weights their areas.
+For each fixed annulus radius \(R\) the grid centers within \(2R\) of any point number at most \(C(R/r_D)^2\) with \(r_D\) the original grid radius.
+Each center contributes density at most \(C r_D^2/R^2\) after weighting.
+Averaging over the radii preserves the bound.
+Thus one can impose the joint test at most annulus parameters on each original member outside disks of vanishing total area.
+After choosing a primary cube on the exterior product, use just its base member for these tests.
+At a fixed good parameter the fraction of excluded centers can be made arbitrarily small at the fixed choices.
+Averaging over the parameters gives a fixed positive fraction of eligible centers of each member with the needed allowance.
+Any further imposed condition on a positive fraction of parameters must still leave that fraction after the losses.
+These are member tests, with no claim of independence under conditioning on them.
+
+### A possible test of the common right kernel at the actual height
+
+Use a disk at rank two with \(t=v_1-v_0,\ u=(v_2-v_1)^+\) satisfying \(t>2u+100\alpha n\), and \(\alpha>0\) small and fixed.
+Use the paired leading vectors and their regular first coordinate at the central site \(j\).
+In the primary cube use a common pivot where [the full principal bound](../claims/Yin_C_F0563_v2.md#statement) holds at the specified good point for every corner.
+The first two channels are deleted at \(j\).
+Since the deleted determinant is common, its scaled log at that point is within \(O(w+b^4)\) of the second height of every corner, with \(w=n^{1-1/1000},\ b=\log n\).
+Here \(v_2\) uses the minor of order \(N-2\).
+The exterior product without truncating singular values below one in the inverse is bounded above by the product in the principal estimate.
+The reverse comparison up to \(\exp(O(b^4))\) follows since the tested principal minor is at most the unrestricted exterior norm.
+In particular \(v_2-v_1\ge-O(w+b^4)\).
+Use the corner minimizing \(t\) as base and write \(d_*\) for its scaled deletion as in [the common central calculation](../claims/Yin_C_F0542_v1.md#central).
+The scaled responses \(d_* f,d_*g\) have subexponential suprema on \(D^+\) by Cramer's rule, without a gap at the second index.
+
+Put
+\[
+                 a(z)=e^u\operatorname{adj}(d_* S(0))e_j'
+\]
+for a chosen one of the two coordinate columns \(e_j'\), using \(0\) for the base corner.
+The entries are scaled bordered minors because the adjugate here is linear.
+Their suprema on \(D^+\) are at most \(e^{O(w+b^4)}\).
+At the specified point one column has norm at least \(e^{-O(w+b^4)}\), since a first cofactor on the two central coordinates attains the first height up to this loss by the gap and pivot regularity.
+Also
+\[
+           S(0)a=e^u d_*\det(S(0))e_j' .
+\]
+Multiplying by \(d_*\) gives the scaled full determinant times \(e^u\), with the corresponding two powers of the height normalization, bounded above by \(e^{-t+O(w+b^4)}\).
+More explicitly, writing \(H\) for the changed omitted determinant factor, \(d_*=e^{-v_2}H\det D\), the modulus of the product is \(e^{u-2v_2}|H\det D|\ |H\det L(0)|\).
+
+Test whether for a fixed positive proportion of the annulus parameters
+\[
+                   \max_x\|S(x)a(z)\|\le e^{-t+\alpha n},             \tag{29}
+\]
+with \(x\) ranging over corners.
+For the members passing this test, retain that set of parameters in the availability requirement above.
+Use the entry list of the corner quotient, also requiring the mixed coefficient determinants for the subsequent polarization.
+At these parameters both scaled deleted denominators have reciprocal \(e^{o(n)}\) outside vanishing probability by the annulus lower bound applied to each fixed member.
+The permitted pairs would give (2) of the corner quotient at cost \(e^{\alpha n}\) beyond (29) on parameter mass bounded below for each comparison.
+No comparison of the bases at different parameters is proposed.
+For any four retained primary axes and axis zero the maximal minors of the coefficient table of \(d_*F_i\) give a kernel direction \(a_i\).
+The test becomes an upper bound \(e^{-t+2\alpha n+o(n)}\) on
+\[
+                          \|u_0(d_* f)(a_i)a(z)\|
+\]
+for the packet row change \(u_0\).
+Only a fixed number of axis deletion choices occur.
+One choice works on a set of fixed positive annulus probability for each comparison by averaging.
+All expressions in this last norm are polynomial in the fixed field generators of degree \(O(n)\).
+Thus the annulus transfer applies to them independently of the choice of the quotient bases.
+As in the [full exponent recovery](../claims/Yin_C_F0562_v1.md#recovery), the two alternatives at each mark can then be subtracted on common surviving axes.
+
+The observed vectors in that recovery are now the first coordinates of the columns \(d_* f^p a(z)\) at the leaves, with \(p\) running over the five axes including zero.
+The directions \(a_i\) use the original full ten-column test before multiplication by \(a(z)\).
+Their spread therefore does not require the two entries of \(a(z)\) to be independent.
+The full unforced column \(d_*\binom{I_2}{f^0}a(z)\) has small residual and its norm is bounded below using \(|d_*|\) and \(\|a(z)\|\) on the submean set.
+The [full one-sided estimates](../claims/Yin_C_F0562_v1.md#statement) at index two and beyond would then allow projection of the first singular direction to accuracy \(e^{-t+O(\alpha n)}\), using just one orientation.
+The transpose case uses common left kernels and reversed weights.
+
+The decisive unverified premise is the availability of (29) or a comparable implication at the required precision on sufficiently many members.
+Small determinant at every corner does not force that premise for a general quadratic matrix function.
+For instance \((1,x_1)^{\mathsf T}(1,x_2)\) has rank one everywhere, but among the four corners both the image and the kernel vary.
+This example tests the algebra only, since it is not shown to come from an admissible pencil and exterior product.
+The next calculation should use the higher-degree comparisons on the Schur entries and the disjoint primary forces to handle such variation.
+One also needs a full conditional disk argument with the individual probability and area losses before drawing a conclusion on the projected logarithm.
+
+<a id="product"></a>
+### Splitting a product bound between the orientations
+
+There is a less restrictive test than (29).
+Write \(E_R(z)\) for its left side and \(E_L(z)\) for the corresponding maximum using a column of the transposed adjugate, again selected at the specified point.
+Ask for
+\[
+                        E_R(z) E_L(z)\le e^{-t+\alpha n}               \tag{30}
+\]
+on a set of fixed positive annulus probability at the member.
+The maxima are over the whole cube separately, so a product bound for each individual corner need not suffice.
+
+Here is a way to split the precision without a union over an unbounded interval of exponents.
+Restrict to the set in (30), also imposing the separate regularity tests and a reciprocal subexponential bound on the scaled deleted determinant.
+This gives \(E_R,E_L\le e^{o(n)}\) there by the scaled bordered formulas.
+Use a median \(M\) of \(E_R\) on this set.
+On at least half the conditional mass \(E_R\le M\).
+On at least half the conditional mass \(E_L\le e^{-t+\alpha n}/M\) when \(M>0\).
+If \(M=0\) the second bound may be replaced by the original subexponential bound.
+Cap both bounds above by the subexponential bound and raise either smaller bound to \(e^{-t}\).
+Writing the resulting two bounds as \(e^{-m_R},e^{-m_L}\), we have
+\[
+                  m_R+m_L\ge t-\alpha n-o(n),\qquad
+                  -o(n)\le m_R,m_L\le t .
+\]
+The product after raising the lower cutoff is at most the maximum of the original product bound and \(e^{-t+o(n)}\).
+The medians and thresholds are attached to a member before comparing it with any alternative.
+
+Use the positive-measure comparison separately for these two availability sets.
+Take the fraction of excluded centers small enough that each orientation still supplies the required positive proportion of centers at each qualifying member.
+The estimates from [the one-packet rule](../claims/Yin_C_F0562_v1.md#argument) would give both certificates at one base by a union bound, using a sufficiently large exponent relative to the probability of the exterior event.
+The comparisons, directions, deletions and observation sets need not agree across orientations.
+In each direction the definition of the qualifying fiber must include the availability condition of that direction for the ordered pair argument.
+The preceding proposed recovery now has desired errors \(e^{-m_R+O(\alpha n)}\) and \(e^{-m_L+O(\alpha n)}\).
+Even when one error is trivial the product would cancel the leading inverse term up to the chosen tolerance.
+The projected trailing terms would be treated by the full one-sided estimates from index two.
+This remains a proposed reduction pending a proof of the complete disk implication and of the required frequency of (30).
+
+For discriminating the next branch, write a normalized order-two Schur matrix in bases adapted to its largest base entry.
+The two tests see the second column and second row if the base has kernel and cokernel equal to the second axis.
+The family
+\[
+   S(x)=\binom{1}{\lambda x_1}(1,\mu x_2)
+\]
+has those directions at zero and zero determinant at every corner.
+The product in these tests has size at least \(|\lambda\mu|\), with no lower restriction from the determinant error.
+Both parameters can tend to zero exponentially without satisfying (30).
+This leaves a range between common directions at the required precision and the uniformly well-conditioned Gram hypotheses in (24).
+A useful next test is to normalize the two variations separately, using the ordered preservation of all linear combinations of the four entries to compare the normalizations between members.
+The precision of the recovered right and left columns must still be estimated after undoing those normalizations.
 
 <a id="limits"></a>
 ## What remains to test
