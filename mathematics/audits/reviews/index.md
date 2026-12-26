@@ -2354,6 +2354,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0539](Yin_R_F0539_v1.md#finding) | Independent review of the simultaneous sign criterion, fixed-level exclusion, planar passage and marked polynomial tests. | [v1](Yin_R_F0539_v1.md) |
 | [Yin_R_F0540](Yin_R_F0540_v1.md#finding) | Independent review of the quadratic Lindeberg converse, the conditional estimates for mixed terms and the degree threshold in two variables. | [v1](Yin_R_F0540_v1.md) |
 | [Yin_R_F0541](Yin_R_F0541_v1.md#finding) | Independent review of the finite systems for selfadjoint matrix polynomials, profile realization, signed counts and convergence modes. | [v1](Yin_R_F0541_v1.md) |
+| [Yin_R_F0542](Yin_R_F0542_v1.md#finding) | Independent review of polynomial observations on ordinary sites and the complex volume estimate for real Gaussian inputs. | [v1](Yin_R_F0542_v1.md) |
+| [Yin_R_F0543](Yin_R_F0543_v1.md#finding) | Independent review of the rank cutoff for strict pencils, measurable projections and the affine Brown criterion. | [v1](Yin_R_F0543_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

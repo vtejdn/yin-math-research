@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test summability for the original arrays in Yin_C_F0510_v1, concentrating on simultaneous near-skew signs after Yin_C_F0536_v1 and higher-rank star comparisons. Keep restricted-law and modified-entry branches curtailed. The negative universal converse in Yin_C_F0535_v1 leaves an individual-polynomial classification in F0012 v4. F0013 v3 and F0014 v3 remain completed. |
+| priority | Test summability for the original arrays at the shorter cutoff in Yin_C_F0540_v1, concentrating on the first r directions and on simultaneous near-skew signs after Yin_C_F0536_v1. Keep restricted-law and modified-entry branches curtailed. The criterion in Yin_C_F0538_v1 covers selfadjoint polynomial necessity. F0013 v3 and F0014 v3 remain completed. |
 
 <a id="structural-separation-of-planar-and-prescribed-level-problems"></a>
 <a id="settled-baselines-across-the-three-contracts"></a>
@@ -29,8 +29,10 @@ On triangular arrays, [Yin_C_F0418_v6](../claims/Yin_C_F0418_v6.md#statement) es
 
 ## Central Obstruction and Key Open Points
 
+The [polynomial site estimate](../claims/Yin_C_F0539_v1.md#statement), independently checked in [Yin_R_F0542_v1](../audits/reviews/Yin_R_F0542_v1.md#finding), detects arbitrary fixed-degree homogeneous polynomials of an entire fixed frame on almost all ordinary sites.
+The [full projection from index r+1](../claims/Yin_C_F0540_v1.md#ordinary), checked in [Yin_R_F0543_v1](../audits/reviews/Yin_R_F0543_v1.md#finding), reduces the [summability test](../claims/Yin_C_F0540_v1.md#statement) to the first r terms per strict block, with r the least active noise rank.
 The following two questions control the present allocation for [F0012 v4](../tasks/Yin_T_F0012_v4.md#contract).
-First, between universal probability convergence ([Yin_C_F0418_v6](../claims/Yin_C_F0418_v6.md#statement)) and arbitrary-coupling almost-sure convergence ([Yin_C_F0510_v1](../claims/Yin_C_F0510_v1.md#statement) eq. (2)), partial almost-sure closures on additive/nested inverses ([Yin_C_F0478_v1](../claims/Yin_C_F0478_v1.md#statement)), reversal-symmetric products ([Yin_C_F0513_v1](../claims/Yin_C_F0513_v1.md#statement)), sparse directional mixtures ([Yin_C_F0517_v1](../claims/Yin_C_F0517_v1.md#statement)), marked-letter/rank-one positive phase energy ([Yin_C_F0526_v1](../claims/Yin_C_F0526_v1.md#statement), [Yin_C_F0527_v1](../claims/Yin_C_F0527_v1.md#statement)), and $O(\log n)$-modified arrays ([Yin_C_F0530_v1](../claims/Yin_C_F0530_v1.md#changes)) do not decide whether **unmodified** qualitative `(L-off)+(D-trunc)` with arbitrarily slow decay forces summable single-$n$ disk oscillation probabilities for $\mathcal R_n$ (subject also to the measurability/independence boundary in [Yin_L_F0080_v15](../ledger/Yin_L_F0080_v15.md)).
+First, between universal probability convergence ([Yin_C_F0418_v6](../claims/Yin_C_F0418_v6.md#statement)) and arbitrary-coupling almost-sure convergence ([Yin_C_F0540_v1](../claims/Yin_C_F0540_v1.md#criterion)), partial almost-sure closures on additive/nested inverses ([Yin_C_F0478_v1](../claims/Yin_C_F0478_v1.md#statement)), reversal-symmetric products ([Yin_C_F0513_v1](../claims/Yin_C_F0513_v1.md#statement)), sparse directional mixtures ([Yin_C_F0517_v1](../claims/Yin_C_F0517_v1.md#statement)), marked-letter/rank-one positive phase energy ([Yin_C_F0526_v1](../claims/Yin_C_F0526_v1.md#statement), [Yin_C_F0527_v1](../claims/Yin_C_F0527_v1.md#statement)), and $O(\log n)$-modified arrays ([Yin_C_F0530_v1](../claims/Yin_C_F0530_v1.md#changes)) do not decide whether **unmodified** qualitative `(L-off)+(D-trunc)` with arbitrarily slow decay forces summable single-$n$ disk oscillation probabilities for $\mathcal R_n$ (subject also to the measurability/independence boundary in [Yin_L_F0080_v15](../ledger/Yin_L_F0080_v15.md)).
 Second, the necessity question now has both positive and negative answers for genuinely active scalar polynomials.
 [Yin_C_F0397_v2](../claims/Yin_C_F0397_v2.md#exact) gives converses for products of linear and positive quadratic factors.
 [Yin_C_F0535_v1](../claims/Yin_C_F0535_v1.md#statement), checked in [Yin_R_F0538_v1](../audits/reviews/Yin_R_F0538_v1.md#profile), gives scalar examples of every degree at least three, already a selfadjoint cubic with both colors changing the target and both violating the condition.
@@ -49,8 +51,9 @@ Enforce strict branch curtailment: pause adding further restricted entry-mixture
    In a block with a rank-one noise coefficient, persistent alignment requires negative transpose signs for the entire pencil with the same site phases on every active input.
    For a marked polynomial the necessary algebraic identities include all the words tested in [the contraction argument](../claims/Yin_C_F0536_v1.md#letter).
    Compare the residual in the compatible case to the signed minors of [Yin_C_F0422_v2](../claims/Yin_C_F0422_v2.md#statement), allowing arbitrarily small input defects and odd ordinary dimensions.
-   For higher rank test local minors of near-kernel frames by comparing fresh rows to neighborhoods of lower-dimensional complex polynomial images, including real Gaussian supports.
-   Use any resulting rank bound on the reflected star changes.
+   For higher rank test the first remaining index r by deleting all r marked coordinates at a central site and using the matrix of right and left responses to simultaneous star changes.
+   The local minor estimates now apply to any fixed number of forced columns whose forcing sites are outside the reserved interval and whose normalized residuals vanish elsewhere.
+   Determine whether the matrix identity from two successful stars forces an observable linear relation or a genuine simultaneous symmetry, keeping the precision relative to the measured loss.
 3. *Planar necessity by polynomial:* test which nonnormal outputs permit exact transport of the [signed half-line counts](../claims/Yin_C_F0538_v1.md#limit) through Hermitian representations.
    A product with a reversed product given by a polynomial of a selfadjoint matrix permits a spectral pushforward and a deterministic mass at zero.
    A general nonnormal output has no direct Hermitian inertia count for its eigenvalues.
