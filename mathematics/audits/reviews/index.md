@@ -1868,6 +1868,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1889](Yin_R_A1889_v1.md#finding) | Independent review of local uniqueness, movable commutator terms and the first possible rank of a failure | [v1](Yin_R_A1889_v1.md) |
 | [Yin_R_A1890](Yin_R_A1890_v1.md#finding) | Independent review identifying the reversed cyclic generator in the six-entry test | [v1](Yin_R_A1890_v1.md) |
 | [Yin_R_A1891](Yin_R_A1891_v1.md#finding) | Independent review of the cyclic quotient bound and projection transfer with the revised substitution | [v1](Yin_R_A1891_v1.md) |
+| [Yin_R_A1892](Yin_R_A1892_v1.md#finding) | Independent review of conditional normalization and the three changes of coordinates on intersections | [v1](Yin_R_A1892_v1.md) |
+| [Yin_R_A1893](Yin_R_A1893_v1.md#finding) | Independent review of the projected endpoint partitions and the tree and path bounds | [v1](Yin_R_A1893_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
