@@ -16,7 +16,10 @@ Here the two principal deletion sizes lead to different tests.
   With three nondegenerate directions and a joint surjectivity test they give an observation at half the original logarithmic height.
   The unforced column is the coefficient of a pure cube in the product of a linear response and a quadratic matrix.
 
-These are unreviewed conditional arguments.
+The [joint observation theorem](../claims/Yin_C_F0561_v1.md#statement) and [full exterior product estimate](../claims/Yin_C_F0563_v2.md#statement) now supply new inputs in the absence of all compatible signed transposes.
+In that case (17) below can use bounded responses at almost all available centers at a specified point, with the subexponential costs there.
+The earlier small deletion investigation remains relevant when the two orientations fail the separation test.
+The calculations in this draft are unreviewed conditional arguments.
 The tests for the two branches, their quantitative precision and the unresolved passage to the [planar comparison](../claims/Yin_C_F0542_v1.md#area) are detailed below.
 In particular, bounds on inverse norms in a selected configuration are hypotheses of the relevant calculations.
 No change to the entry laws or cross-size coupling is proposed.
@@ -993,20 +996,71 @@ After (22) the \(L_0\) values on any retained triple differ by \(O_*(h)\) from t
 The common-line outcome in this section only gives an unspecified exponential accuracy.
 An estimate with exponent \(t/2\) does not follow from the field calculation.
 
+<a id="example"></a>
+## A separated rank-two test case
+
+The strategy comparison suggested the following matrix polynomial and a test of rigidity on the cube.
+Use real symmetric inputs with the original array hypotheses and put
+\[
+           P=\begin{pmatrix}x_1&x_2+x_3\\ x_2-x_3&-x_1\end{pmatrix}.
+\]
+It is nonnormal already at the scalar values \(1,0,1\).
+The three coefficients have rank two.
+At a nonzero spectral parameter the drift is scalar and invertible, so strict expansion follows because the diagonal coefficient of \(x_1\) and the interchange matrix of \(x_2\) have no common invariant line.
+The only pattern near the physical phases is the all-positive one.
+Indeed an attempted negative sign gives average defect tending to at least one by expanding the sum of the squared modulus of the sum of the phases.
+For the positive pattern the drift gives a common intertwiner on the two sides.
+It must commute with the first two matrices, so is scalar.
+The last matrix is skew-symmetric, forcing that scalar to vanish.
+Thus the [joint site test](../claims/Yin_C_F0561_v1.md#statement) applies, and the [principal minors](../claims/Yin_C_F0563_v2.md#statement) may be used without the assumption on the second inverse norm in (2) above.
+This makes the example useful for the common-kernel and common-image alternatives in (17).
+The coefficient calculation alone does not give the planar answer.
+
+<a id="transfer"></a>
+## Testing the whole Schur matrix on the corners
+
+Use (17) for two members at a center.
+The difference of any two corresponding entries of their Schur matrices belongs to the space of functions on the Boolean cube spanned by the eight scalar forms of \(F,Y\) multiplied by arbitrary affine forms.
+Take \(x_0=1\) here.
+If the quotient by this space is bounded below on the span of the four entries of the second Schur matrix, then
+\[
+                 \|S'(\cdot)v\|_{\rm cube}\le C\|S(\cdot)v\|_{\rm cube}
+\]
+for every fixed \(v\), where \(C\) is the inverse lower bound up to a dimension factor.
+Indeed each component has the same quotient as the corresponding first component.
+If a single \(v\) nearly kills every value of \(S\), the difference therefore kills it up to that same loss.
+The [polarization step](../claims/Yin_C_F0562_v1.md#division) would then control \(U(\cdot)v\) on the kernel of \(F\) without a square root loss.
+The transpose calculation concerns a common left kernel.
+
+The matrix of the products of eight forms by the \(m+1\) coordinates has rank at most \(8(m+1)-28\) when the forms are independent, by the pairwise commutativity relations.
+For the specific forms \(x_j+x_{j+8}\), \(1\le j\le8\), on a cube of dimension at least sixteen, this upper bound is attained.
+Indeed any vanishing homogeneous quadratic on the corners is a combination of \(x_a^2-x_0 x_a\) over the positive indices.
+After setting \(x_{j+8}=-x_j\), testing the square and mixed coefficients with \(x_0\) kills each pair of those coefficients, and the unpaired coefficients vanish as well.
+Thus a relation is a polynomial identity in ordinary variables before restriction to the cube.
+Completing the eight forms to a basis shows that only the skew coefficient matrix gives these identities.
+A function not vanishing at zero lies outside this particular product span.
+For a fixed finite-dimensional space of functions, one could use several evaluation points separating the functions, keeping the sixteen variables disjoint from their supports.
+The mixed comparison between a member and an alternative must preserve the bound at the appropriate scale with the direction fixed in the base.
+A lower bound on the joint determinant of eight forms by itself does not ensure the required rank of this product span.
+
 <a id="limits"></a>
 ## What remains to test
 
 The reduction to one logarithm per rank-two block remains the [established cutoff](../claims/Yin_C_F0542_v1.md#statement).
 This draft has not established its disappearance or exhibited a counterexample to almost-sure convergence under the original assumptions.
 
-1. The calculation with \(E^{-1}\) currently pays the cost \(s_2^{-1}\).
+1. Outside the scope of the [principal deletion bound](../claims/Yin_C_F0563_v2.md#statement), the calculation with \(E^{-1}\) currently pays the cost \(s_2^{-1}\).
    The [existing gap estimate](../claims/Yin_C_F0542_v1.md#gap) controls projected directions at index two.
    It does not imply a subexponential bound on the unprojected second inverse singular value.
    The normalization and force tests in this draft require further work at large second heights.
 2. The simultaneous small-deletion test leads to (15) with a possible transpose.
    A useful next test is to propagate the transpose alternative through simultaneous changes at several centers and compare its site factors with the signed transposition in [the one-channel problem](../claims/Yin_C_F0536_v1.md#statement).
    In particular the two kinds in (15) cannot be exchanged in (16).
-3. For the direct deletion, the rank of the pair of forms at a common site after annihilating the displayed linear features is the missing input in (25) and its variant.
+3. For the direct deletion, the rank of the pair of forms at a common site after annihilating the displayed linear features is the missing input in (25) and its variant when no joint test applies.
+   Under separation one can choose eight directions in the kernel of the common features on the base.
+   Use [the mixed determinant selection](../claims/Yin_C_F0562_v1.md#mixed) on this list, with its row choice depending on the base member and with the ordinary fixed-width tests applied before changing members.
+   In this way the determinants for the two different configurations retain any prescribed small exponential cost, provided the lists were fixed before testing sites.
+   There are only boundedly many axis deletions in the indicated calculations, but the selected functions must also be suitable for the annulus transfer.
    The individual polynomial site estimates do not rule out \(Y_i=F_i^{\mathsf T}\), for example.
    The common-image and common-kernel cases in the preceding section also require an argument at the actual height.
 4. The estimates on a selected point still need to hold in comparisons on a disk with the appropriate exceptional probabilities and areas.

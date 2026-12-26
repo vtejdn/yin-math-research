@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | After [the rank-one comparison](../claims/Yin_C_F0560_v1.md#statement), test joint polynomial observation of the original and transposed frames for higher ranks. At rank two compare simultaneous small deletions with a nondegenerate direct deletion. The other active test is a rare failure under the original laws. |
+| priority | Use the [full exterior deletion estimate](../claims/Yin_C_F0563_v2.md#statement) for blocks separated from both signed transposes. Test whether changes at a second center recover the leading column at rank two even if the central Schur matrices have a common kernel or image. Keep the signed case and rare joint failures in view. |
 
 <a id="structural-separation-of-planar-and-prescribed-level-problems"></a>
 <a id="settled-baselines-across-the-three-contracts"></a>
@@ -78,14 +78,19 @@ Enforce strict branch curtailment: pause adding further restricted entry-mixture
    [Yin_C_F0559_v1](../claims/Yin_C_F0559_v1.md#comparison), checked in [Yin_R_F0562_v1](../audits/reviews/Yin_R_F0562_v1.md#finding), converts the pointwise fits to one scale and a bounded-degree change of channels on the field.
    The [full rank-one theorem](../claims/Yin_C_F0560_v1.md#statement), independently checked in [Yin_R_F0563_v1](../audits/reviews/Yin_R_F0563_v1.md#finding), now resolves this case for every choice of auxiliary coefficients and entry directions.
    Use the [new affine assembly](../claims/Yin_C_F0560_v1.md#assembly) and its [generic common divisor criterion](../claims/Yin_C_F0560_v1.md#generic) before testing a block for remaining inverse losses.
-   The [direct single-vector calculation](../drafts/Yin_D_F0050.md#limits) remains available when multiple simultaneous columns cannot be produced. Its independent use would require the stated frozen estimates.
+   The [direct single-vector calculation](../drafts/Yin_D_F0050.md#limits) remains available when multiple simultaneous columns cannot be produced.
+   Its independent use would require the stated frozen estimates.
    For higher rank the next case has fewer small directions than the active rank.
    Deleting that many channels leaves the central star in the remaining matrix, so the common linear response used at equal rank no longer follows.
-   The local minor estimates now apply to any fixed number of forced columns whose forcing sites are outside the reserved interval and whose normalized residuals vanish elsewhere.
-   The [bordered calculation](../drafts/Yin_D_F0049.md#border) and [square-zero multiplication test](../drafts/Yin_D_F0049.md#multiplication) give two approaches to comparing the orientations.
-   First test whether a joint extension of the polynomial site estimate is possible outside common transpose symmetries.
-   A joint observation could exclude the [transpose possibility](../drafts/Yin_D_F0049.md#limits) by testing minors in both frames at once.
-   Also address the second inverse height cost, which survives the projected cutoff.
+   The [joint polynomial site theorem](../claims/Yin_C_F0561_v1.md#statement), independently checked in [Yin_R_F0564_v1](../audits/reviews/Yin_R_F0564_v1.md#finding), now controls both orientations on the same sites whenever the active laws are separated from all compatible signed transposes.
+   This separation tests both common signs.
+   The [full one-sided estimate at the active rank](../claims/Yin_C_F0562_v1.md#statement), checked in [Yin_R_F0565_v1](../audits/reviews/Yin_R_F0565_v1.md#finding), removes the need for the other inclusion at the shortened cutoff under this assumption.
+   The [bordered elimination](../claims/Yin_C_F0563_v1.md#elimination), independently checked in [Yin_R_F0566_v1](../audits/reviews/Yin_R_F0566_v1.md#finding), gives a principal deletion lower bound even at the specified singular evaluations.
+   The [full exterior product](../claims/Yin_C_F0563_v2.md#statement), independently checked in [Yin_R_F0566_v2](../audits/reviews/Yin_R_F0566_v2.md#finding), gives a stronger bound at every invertible evaluation in its pointwise or area convention.
+   It removes the second inverse norm cost for the central response matrices without requiring a singular gap.
+   Use the [direct deletion calculation](../drafts/Yin_D_F0049.md#quantitative) in this separated case and test what happens to fixed linear combinations of the Schur entries across different members.
+   Where separation fails, the [bordered calculation](../drafts/Yin_D_F0049.md#border) and [square-zero multiplication test](../drafts/Yin_D_F0049.md#multiplication) remain possible ways to detect the transpose obstruction.
+   Resolve the [remaining direction and precision issues](../drafts/Yin_D_F0049.md#limits) before using these tests for the first singular direction.
 3. *Finite experiments.* The coefficient hierarchy now covers the nonnormal converse as well.
    Curtail further reformulations of that hierarchy.
    Use [the four-point witnesses](../claims/Yin_C_F0543_v1.md#uniform) to test whether rare events survive a reduction of the number of admissible values without losses depending exponentially on the size.
