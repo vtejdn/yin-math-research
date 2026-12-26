@@ -1945,6 +1945,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1966](Yin_R_A1966_v1.md#finding) | Independent review of the size obstruction for the singular law of cubic covers. | [v1](Yin_R_A1966_v1.md) |
 | [Yin_R_A1967](Yin_R_A1967_v1.md#finding) | Independent review of the rank estimate and the two range tests. | [v1](Yin_R_A1967_v1.md) |
 | [Yin_R_A1968](Yin_R_A1968_v1.md#finding) | Independent review of the positivity test and the radial limit under one commutator. | [v1](Yin_R_A1968_v1.md) |
+| [Yin_R_A1969](Yin_R_A1969_v1.md#finding) | Independent review of the power and exponential tests for rationality. | [v1](Yin_R_A1969_v1.md) |
+| [Yin_R_A1970](Yin_R_A1970_v1.md#finding) | Independent review of logarithmic resolvents on separate tensor factors. | [v1](Yin_R_A1970_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

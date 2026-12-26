@@ -176,6 +176,9 @@ For the original equation, [C1924](../claims/Yin_C_A1924_v1.md#decision-reviewed
 For arbitrary inputs [C2000 (2)](../claims/Yin_C_A2000_v1.md#decision-reviewed-two-ranges) gives a different test using one positive denominator and one finite-rank tuple.
 It checks both ranges of the projected commutator sum against the input, the ranges of the tuple and powers of one fixed operator chosen before the input.
 This eliminates the local map test and the auxiliary relation matrix, allowing higher rank of the sum.
+[C2002](../claims/Yin_C_A2002_v1.md#decision-reviewed-power-translates) uses only right translates of the denominator in steps of length \(N\) along an infinite cyclic subgroup.
+For each fixed input, rationality is equivalent to bounded required rank on an infinite set of steps, with witnesses allowed to vary.
+Alternatively, one exponential test suffices at every real parameter outside a countable exceptional set for the group.
 
 For any group in this Task, complete deletion is equivalent to the following two conditions together.
 The ranks of complex group-ring matrices taken modulo the integers form a subgroup of \(\mathbb R/\mathbb Z\), and every group-ring matrix of integer rank has its kernel projection over the division closure.
