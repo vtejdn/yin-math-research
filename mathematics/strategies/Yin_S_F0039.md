@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Extend Yin_C_F0557_v1 beyond a projectively constant auxiliary determinant by lifting a scalar numerical rank bound through the other channels. For higher rank, continue the single small direction test at active rank two. F0013 v3 and F0014 v3 remain completed.
+| priority | After [the rank-one comparison](../claims/Yin_C_F0560_v1.md#statement), test joint polynomial observation of the original and transposed frames for higher ranks. At rank two compare simultaneous small deletions with a nondegenerate direct deletion. The other active test is a rare failure under the original laws. |
 
 <a id="structural-separation-of-planar-and-prescribed-level-problems"></a>
 <a id="settled-baselines-across-the-three-contracts"></a>
@@ -74,16 +74,18 @@ Enforce strict branch curtailment: pause adding further restricted entry-mixture
    The [complex-entry preparation](../claims/Yin_C_F0555_v1.md#statement), checked in [Yin_R_F0558_v1](../audits/reviews/Yin_R_F0558_v1.md#finding), and the [simultaneous column test](../claims/Yin_C_F0556_v2.md#statement), checked in [Yin_R_F0559_v2](../audits/reviews/Yin_R_F0559_v2.md#finding), now give complementary bounds at the sample scale.
    Use the jointly measurable version for the area assertion.
    The [single factorized occurrence theorem](../claims/Yin_C_F0557_v1.md#statement), independently checked in [Yin_R_F0560_v1](../audits/reviews/Yin_R_F0560_v1.md#finding), proves almost-sure weak convergence for every fixed scalar polynomial of the form \(A(y)+B(y)xC(y)\) with nonzero \(B,C\), for arbitrary input directions.
-   Its [strict comparison](../claims/Yin_C_F0557_v1.md#strict) still requires the auxiliary determinant property.
-   The [first experiment](../claims/Yin_C_F0557_v1.md#columns) now supplies agreement of the first scalar equations at a relative numerical threshold.
-   For a level-dependent auxiliary inverse the signed small minors in the existing scalar calculation may have degree of order the matrix size.
-   For a general discrepancy the [three boundary samples](../drafts/Yin_D_F0050.md#three) are a possible way to pass from the first channel back to the full block.
-   This transfer and its [probability estimates](../drafts/Yin_D_F0050.md#limits) are still under investigation.
+   In [Yin_C_F0558_v1](../claims/Yin_C_F0558_v1.md#statement), independently checked in [Yin_R_F0561_v1](../audits/reviews/Yin_R_F0561_v1.md#finding), three independent fillings of boundary data lift a scalar comparison to all channels at a single evaluation, allowing a drift correction.
+   [Yin_C_F0559_v1](../claims/Yin_C_F0559_v1.md#comparison), checked in [Yin_R_F0562_v1](../audits/reviews/Yin_R_F0562_v1.md#finding), converts the pointwise fits to one scale and a bounded-degree change of channels on the field.
+   The [full rank-one theorem](../claims/Yin_C_F0560_v1.md#statement), independently checked in [Yin_R_F0563_v1](../audits/reviews/Yin_R_F0563_v1.md#finding), now resolves this case for every choice of auxiliary coefficients and entry directions.
+   Use the [new affine assembly](../claims/Yin_C_F0560_v1.md#assembly) and its [generic common divisor criterion](../claims/Yin_C_F0560_v1.md#generic) before testing a block for remaining inverse losses.
+   The [direct single-vector calculation](../drafts/Yin_D_F0050.md#limits) remains available when multiple simultaneous columns cannot be produced. Its independent use would require the stated frozen estimates.
    For higher rank the next case has fewer small directions than the active rank.
    Deleting that many channels leaves the central star in the remaining matrix, so the common linear response used at equal rank no longer follows.
    The local minor estimates now apply to any fixed number of forced columns whose forcing sites are outside the reserved interval and whose normalized residuals vanish elsewhere.
    The [bordered calculation](../drafts/Yin_D_F0049.md#border) and [square-zero multiplication test](../drafts/Yin_D_F0049.md#multiplication) give two approaches to comparing the orientations.
-   Resolve the [transpose possibility and the second inverse height cost](../drafts/Yin_D_F0049.md#limits) before using the proposed angular tests as estimates.
+   First test whether a joint extension of the polynomial site estimate is possible outside common transpose symmetries.
+   A joint observation could exclude the [transpose possibility](../drafts/Yin_D_F0049.md#limits) by testing minors in both frames at once.
+   Also address the second inverse height cost, which survives the projected cutoff.
 3. *Finite experiments.* The coefficient hierarchy now covers the nonnormal converse as well.
    Curtail further reformulations of that hierarchy.
    Use [the four-point witnesses](../claims/Yin_C_F0543_v1.md#uniform) to test whether rare events survive a reduction of the number of admissible values without losses depending exponentially on the size.

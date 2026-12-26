@@ -2395,6 +2395,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0558](Yin_R_F0558_v1.md#finding) | Independent review of the two-output scalar enlargement and candidate graph for general complex entries. | [v1](Yin_R_F0558_v1.md) |
 | [Yin_R_F0559](Yin_R_F0559_v2.md#finding) | Numerical transpose bound from simultaneous column agreement. The [first finding](Yin_R_F0559_v1.md#finding) gives a counterexample under pointwise measurability alone. The recheck uses joint measurability. | [v1](Yin_R_F0559_v1.md), [v2](Yin_R_F0559_v2.md) |
 | [Yin_R_F0560](Yin_R_F0560_v1.md#finding) | Independent review of Brown convergence for one factorized occurrence under arbitrary upper laws. | [v1](Yin_R_F0560_v1.md) |
+| [Yin_R_F0561](Yin_R_F0561_v1.md#finding) | Independent review of the fixed-level lift from one scalar Schur equation to all channels, including the drift correction. | [v1](Yin_R_F0561_v1.md) |
+| [Yin_R_F0562](Yin_R_F0562_v1.md#finding) | Independent review of the common scale, fitted drift, enlarged sites and uniform comparison in area. | [v1](Yin_R_F0562_v1.md) |
+| [Yin_R_F0563](Yin_R_F0563_v1.md#finding) | Independent review of the general rank-one comparison, realization consequences and generic common divisor test. | [v1](Yin_R_F0563_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
