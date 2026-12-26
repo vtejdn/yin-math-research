@@ -1861,6 +1861,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1882](Yin_R_A1882_v1.md#finding) | Independent review of the simultaneous cycle restrictions in C1917 | [v1](Yin_R_A1882_v1.md) |
 | [Yin_R_A1883](Yin_R_A1883_v1.md#finding) | Independent review of the one-sided matrix size bound for tensor intersections | [v1](Yin_R_A1883_v1.md) |
 | [Yin_R_A1884](Yin_R_A1884_v1.md#finding) | Independent review of the tensor intersections in C1919 | [v1](Yin_R_A1884_v1.md) |
+| [Yin_R_A1885](Yin_R_A1885_v1.md#finding) | Independent review of the two completions and the scalar tail in C1920 | [v1](Yin_R_A1885_v1.md) |
+| [Yin_R_A1886](Yin_R_A1886_v1.md#finding) | Independent review of matrix multiplication at the sites of a smallest fractional kernel | [v1](Yin_R_A1886_v1.md) |
+| [Yin_R_A1887](Yin_R_A1887_v1.md#finding) | Periodic automorphisms, logarithmic tails and modular factorizations | [v1](Yin_R_A1887_v1.md) |
+| [Yin_R_A1888](Yin_R_A1888_v1.md#finding) | Independent review of the sharp mean intersection bound and its strict improvement for tensor arrays | [v1](Yin_R_A1888_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

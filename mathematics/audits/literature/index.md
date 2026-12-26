@@ -812,3 +812,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Lin82 unaudited discovery overview](Lin82/readme.md#unaudited-discovery-overview) | The transcendence of the circle constant in the original opening page. |
 | [TT20 unaudited discovery overview](TT20/readme.md#unaudited-discovery-overview) | Uniform growth of balls, isoperimetry, resistance and escape on vertex-transitive graphs. |
 | [Ram30 unaudited discovery overview](Ram30/readme.md#unaudited-discovery-overview) | Finite and infinite colorings of subsets of fixed cardinality and the decision problem in logic. |
+| [KPS01 unaudited discovery overview](KPS01/readme.md#unaudited-discovery-overview) | Arithmetic Nullstellensatz, degree and height of an integer certificate, and sparse systems. |

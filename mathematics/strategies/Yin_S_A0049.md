@@ -7,7 +7,7 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Decide individual determinant class and bounds at fixed size and coefficient sum on torsion-free groups. C1894 rules out controlling all translated frames or using only Gram integrality, integral ranks and trace congruences. C1895 bounds the cost of the exceptional scales and C1898 removes the parts admitting long paths with two active terms. C1901–C1903 separate fixed independent deletion from the full logarithmic loss. C1906 v2 and C1908 bound the logarithmic loss after lifting the indicated formulas or collected terms. C1909–C1911 isolate the first uncontrolled order in the mean kernel projection at small retention. The three-site test uses the original group. C1912 and C1917 restrict both sides of each cycle with nontrivial label after excluding scales of loss bounded in terms of single deletions. |
+| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Decide individual determinant class and bounds at fixed size and coefficient sum on torsion-free groups. C1894 rules out controlling all translated frames or using only Gram integrality, integral ranks and trace congruences. C1895 bounds the cost of the exceptional scales and C1898 removes the parts admitting long paths with two active terms. C1901–C1903 separate fixed independent deletion from the full logarithmic loss. C1906 v2 and C1908 bound the logarithmic loss after lifting the indicated formulas or collected terms. C1909–C1911 isolate the first uncontrolled order in the mean kernel projection at small retention. The three-site test uses the original group. C1912 and C1917 restrict both sides of each cycle with nontrivial label after excluding scales of loss bounded in terms of single deletions. C1920 identifies the common divergent part in two prescribed directions at the first failing list length. C1922 gives a conditional obstruction from a pair of finite periods. |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | After C1222 refuted `-C'k` on general boundedly invertible row/column-sum-$\le 3$ pencils over $V_*$ (C773), test fixed-size singular-tail lower bounds (C608(4)) and restricted fixed-path-list (C736) or single-matrix number-field specialization pencil bounds feeding complex rank continuity (C726, with Yin_S_A0003). |
 | [Yin_T_A0004_v2](../tasks/Yin_T_A0004_v2.md#contract) | Test fixed-size singular-tail costs, single-matrix Gaussian-covariance duality (C461 and C1203), single-moving-power geometric-nullity witnesses (C1603), and fixed-determinant inverse-square tail coefficients (C1852) on Chiodo's universal group $U$ and the representation-trivial torsion-free group $V_*$ (C561 and C1222). |
 
@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | For torsion-free A0006 test the square integral of C1911 at order three where three triangles meet an edge. Compare with the bound two in C1910. Keep the remaining cancellations in C1898 and the arithmetic cost in C1902 in scope. For A0001 the single diagonal on S72 has reached the obstruction of C1899. The separate A0004 objective and its allocation are unchanged. |
+| priority | For torsion-free A0006 test whether the width deficit in C1922 can be realized without a common rational kernel column, using its coefficient restrictions in characteristic zero. In parallel use the two scalar completions in C1920 to test cancellations in the logarithmic loss that survive the three-term restrictions of C1917. For A0001 the single diagonal on S72 has reached the obstruction of C1899. The separate A0004 objective and its allocation are unchanged. |
 
 ## Feedback and lineage
 
@@ -114,7 +114,12 @@ Concentrate work strictly on tests that operate on arbitrary torsion-free groups
    The remaining rows together reduce to independent scalar rows with a null vector nonzero in all coordinates, and the same holds on the other side with a separate choice of representatives.
    The loss excluded in (2) is bounded by the losses of single deletions and a constant.
    The two visits need not be adjacent, and the integral is weighted by total mass.
-   Test whether elimination of the scalar rows can control repeated projected pairs at the remaining rows without requiring two large angles on the same edge.
+   In [C1920](../claims/Yin_C_A1920_v1.md#decision-reviewed-completions) eliminate all constant equations while minimizing the number of occurrences over the union of rank and logarithmic failures.
+   If a rank failure comes first, its nullity is strictly between zero and one and replacing any column by any nonzero constant gives a unit, also for the complementary matrix.
+   In the remaining case the same replacements have inverses with bounded positive logarithmic integral.
+   The two factors in (3) then omit independently prescribed occurrences and recover the same divergent part from every pair of fixed nonzero rational directions on the quotient spaces.
+   This minimum cannot be assumed to agree with the sparse minimum.
+   Test whether compatibility of the factorizations for different omissions can force the common scalar to have finite positive logarithm.
    A separate test on 26 December 2026 concerned transferring the negative result of C1114 to a torsion-free group.
    [C1905](../claims/Yin_C_A1905_v1.md#decision-reviewed-orbit-logarithms) bounds the loss per occurrence for specialization in a graph product even under arbitrary permutation actions.
    [C1906 v2](../claims/Yin_C_A1906_v2.md#decision-reviewed-marker-heights) rules out retaining the unbounded logarithmic losses of the family with two marker computations under any torsion-free lift of the letters in the indicated formulas before the Gram product.
@@ -124,6 +129,13 @@ Concentrate work strictly on tests that operate on arbitrary torsion-free groups
    A divergent scalar there acquires a finite lower bound on every torsion-free lift of the collected terms because the ratio at one extreme height has infinite order.
    The extra normal torsion in this test prevents concluding anything about determinant class from that lower bound on the lifts.
    Revisit such a transfer only with a mechanism preserving low spectral mass while escaping the constant-coefficient argument at the exposed height.
+   For a different route to a counterexample, on 26 December 2026 [C1922](../claims/Yin_C_A1922_v1.md#decision-reviewed-orbit-products) gave two orbit identities at periods two and three forcing both logarithmic tails to have mass at least of order the reciprocal depth.
+   They hold on a commutative probability space.
+   For an actual torsion-free group, seek the strict width deficit for the three rows in (4), checking the zero entries as well as the six prescribed entries.
+   The criterion (6) allows many repetitions at a single modulus.
+   The construction following (5) rules out transfer from unrestricted modular factorizations even when their width ratios tend to zero.
+   A finite rational kernel column would require a scalar zero divisor in characteristic two.
+   Test the rectangular factorization without imposing that extra condition.
 3. **Relative-inverse-coupled comultiplication and $*$-regular zero-product base tests for `A0004` (joint with [Yin_S_A0072](Yin_S_A0072.md#route)/[Yin_S_A0111](Yin_S_A0111.md#route) and [Yin_S_A0099](Yin_S_A0099.md#route)/[Yin_S_A0112](Yin_S_A0112.md#route)).**
    After [L168](../ledger/Yin_L_A0168_v1.md) refuted direct scalar `C1619` on `C1700`'s gapless $D$, standalone $s=0$ homogeneous matrix `C1619` (`L168 Proposition 3`), and $\mathcal S_1$-continuous `C1355(4)`/`C1353` tests (`L168 Proposition 1`), pierce the base finite-group-ring block system [C1603 (9)](../claims/Yin_C_A1603_v1.md#fixing-every-other-entry) (rather than the outer wreath shift $V^n$ in [C1611](../claims/Yin_C_A1611_v1.md#decision-reviewed-atomless-replacement)) by coupling [C1057](../claims/Yin_C_A1057_v1.md#statement) $*$-regular zero-product witnesses ($uv=0$) and relative-inverse kernel maximality ($I_n-ZT=P$) with [C935 (3)](../claims/Yin_C_A0935_v1.md#a-torsion-free-group) cross-corner comultiplication injectivity.
 4. **Escalation and route-switching rule when hitting recurring barriers.**
