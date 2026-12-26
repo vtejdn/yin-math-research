@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether a relation on many packets forces a single signed channel comparison at its numerical precision. Use that comparison with [the capped projections](../claims/Yin_C_F0582_v1.md#statement) to remove the precision loss from the active columns. Check the last negative direction by the two signed inverse tests. |
+| priority | Use [exact common observations](../claims/Yin_C_F0586_v1.md#test) on the unmodified arrays to remove the projection cap. Keep the two leaf weights separate, and test the symmetric part of a deleted inverse at the last negative direction. |
 
 <a id="structural-separation-of-planar-and-prescribed-level-problems"></a>
 <a id="settled-baselines-across-the-three-contracts"></a>
@@ -126,8 +126,11 @@ Enforce strict branch curtailment: pause adding further restricted entry-mixture
    The [descending estimates](../claims/Yin_C_F0582_v1.md#statement), independently checked in [Yin_R_F0585_v1](../audits/reviews/Yin_R_F0585_v1.md#finding), use a finer grid to normalize the actual analytic rows.
    With any prescribed sublinear rank allowance they give the centered comparison for the positive sign, including defects of unbounded magnitude, and leave one logarithm for the negative sign with both enlarged spaces.
    Their [angle estimate](../claims/Yin_C_F0582_v1.md#angles) distinguishes the two signs only when the leading lines are close.
-   For an arbitrary numerical scale test the two full matrices of positive differences on many packets.
-   A joint right inverse of cost reciprocal to that scale could correct the errors in a common prescription.
+   The [many-column comparison](../claims/Yin_C_F0583_v1.md#statement), independently checked in [Yin_R_F0586_v1](../audits/reviews/Yin_R_F0586_v1.md#finding), turns a single scalar relation per site into two site-diagonal matrix multipliers, one nontrivial on a positive fraction.
+   The [training and validation argument](../claims/Yin_C_F0584_v1.md#statement), independently checked in [Yin_R_F0587_v1](../audits/reviews/Yin_R_F0587_v1.md#finding), reduces those to phases chosen by one input law and a channel pair at each fixed evaluation.
+   The [single-corner comparison](../claims/Yin_C_F0585_v1.md#statement), independently checked in [Yin_R_F0588_v1](../audits/reviews/Yin_R_F0588_v1.md#finding), obtains analytic directions scaled by their own site volumes.
+   The [common field scale](../claims/Yin_C_F0586_v1.md#statement), independently checked in [Yin_R_F0589_v1](../audits/reviews/Yin_R_F0589_v1.md#finding), gives exact common values at subexponential cost.
+   In applying the [trial](../claims/Yin_C_F0586_v1.md#sites), count all leaf sites of both alternatives and use a later erasure only for the enlarged range estimates.
    For two distinct unpivoted coordinates one common prescription would then separate the lifts in the actual row and column weights.
    For a single unpivoted coordinate test a combination depending on the observed Boolean variables that annihilates one weight identically.
    For the negative sign, test how the [signed inverse criterion](../claims/Yin_C_F0544_v1.md#statement) uses cancellation when that angle is small.

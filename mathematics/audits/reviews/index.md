@@ -2443,6 +2443,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0583](Yin_R_F0583_v1.md#finding) | Independent review of regularized common prescriptions on a truncated span, including the inactive-slot conditions. | [v1](Yin_R_F0583_v1.md) |
 | [Yin_R_F0584](Yin_R_F0584_v1.md#finding) | Independent review of growth envelopes, moment modes and sharp examples for Wigner polynomials. | [v1](Yin_R_F0584_v1.md) |
 | [Yin_R_F0585](Yin_R_F0585_v1.md#finding) | Independent review of the projections under an approximate signed transpose relation and both conditional comparisons. | [v1](Yin_R_F0585_v1.md) |
+| [Yin_R_F0586](Yin_R_F0586_v1.md#finding) | Independent review of the packet test, the inverse repairs and the two site-diagonal maps. | [v1](Yin_R_F0586_v1.md) |
+| [Yin_R_F0587](Yin_R_F0587_v1.md#finding) | Independent review of the validation rectangles, site phases and the two channel matrices. | [v1](Yin_R_F0587_v1.md) |
+| [Yin_R_F0588](Yin_R_F0588_v1.md#finding) | Independent review of the derivative at a common corner, analytic observations and the order of the mark fractions. | [v1](Yin_R_F0588_v1.md) |
+| [Yin_R_F0589](Yin_R_F0589_v1.md#finding) | Independent review of the signed field preparation and the exact common values at every numerical scale. | [v1](Yin_R_F0589_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
