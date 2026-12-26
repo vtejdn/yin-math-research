@@ -1934,6 +1934,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1955](Yin_R_A1955_v1.md#finding) | Independent review of resolvents under affiliated dilation | [v1](Yin_R_A1955_v1.md) |
 | [Yin_R_A1956](Yin_R_A1956_v1.md#finding) | Independent review of the inverse norms recovering the negative logarithmic integral | [v1](Yin_R_A1956_v1.md) |
 | [Yin_R_A1957](Yin_R_A1957_v1.md#finding) | Independent review of six invariant summands and an integral pencil for the order-six test in C1990. | [v1](Yin_R_A1957_v1.md) |
+| [Yin_R_A1958](Yin_R_A1958_v1.md#finding) | Independent review of the simultaneous approximation of intertwiner dimensions in C1991. | [v1](Yin_R_A1958_v1.md) |
+| [Yin_R_A1959](Yin_R_A1959_v1.md#finding) | Independent review of two-sided formal inverses and scalar actions in C1992. | [v1](Yin_R_A1959_v1.md) |
+| [Yin_R_A1960](Yin_R_A1960_v1.md#finding) | Independent review of interpolation rates on powers of one weighted shift in C1993. | [v1](Yin_R_A1960_v1.md) |
+| [Yin_R_A1961](Yin_R_A1961_v1.md#finding) | Independent review of the Fourier threshold, shear weights and periodic numerator in C1994. | [v1](Yin_R_A1961_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

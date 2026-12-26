@@ -3,6 +3,20 @@
 The entries below locate reusable definitions and conventions, including those used in the [definition-use record](../ledger/Yin_L_F0004_v1.md#claim-definition-uses).
 The linked responsible materials retain the complete formulations, source editions, passages, adaptations and inspection limits.
 Grouping related entries supplies navigation without identifying their constructions or normalizations.
+### Intertwiners and choices of modules
+
+[C1991](../claims/Yin_C_A1991_v1.md#separate-choices) specifies the submodule and quotient chosen using only the dimension of the acting algebra and the original size.
+Its [two-sided choice](../claims/Yin_C_A1991_v1.md#selecting-both-modules) instead uses the whole space of intertwiners.
+
+### Interpolation on powers of a shift
+
+[C1993](../claims/Yin_C_A1993_v1.md#the-two-tests) defines the costs at a single site and on all finite sets with the same error.
+[C1902 (2)](../claims/Yin_C_A1902_v1.md#statement) gives the finite-set condition for a general bounded operator.
+
+### Abelian coefficients of finite sums of shifts
+
+[C1994](../claims/Yin_C_A1994_v1.md#finite-sums-with-abelian-coefficients) uses the Fourier classes of [C1393](../claims/Yin_C_A1393_v1.md#statement) on the normal subgroup, with the length measured in the supporting lattice.
+
 ### Negative logarithms and the dilation test
 
 [C1987](../claims/Yin_C_A1987_v1.md#six-pairs-of-directions) fixes the truncated logarithms for arbitrary columns and the cyclic ordering of the six monomials.
