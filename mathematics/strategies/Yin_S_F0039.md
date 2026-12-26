@@ -93,6 +93,8 @@ The [relative derivative on polynomials](../claims/Yin_C_F0648_v1.md#polynomials
 The [joint convergence theorem with the marked letters in the denominator](../claims/Yin_C_F0652_v1.md#statement) now applies at every fixed multiplicity under either set of hypotheses, with the size indicator in the local version.
 For transposed factors use [the constrained comparison](../claims/Yin_C_F0651_v1.md#statement) with equal physical perturbations on equivalent copies and transposed perturbations on the partners.
 The [joint signed comparison](../claims/Yin_C_F0655_v1.md#statement) now gives the almost sure conclusion for arbitrary fixed multiplicities under the exact off-diagonal signs, with the specified diagonal exceptions and the action or noise condition.
+The [test on the actual columns](../claims/Yin_C_F0657_v1.md#statement) gives [almost sure convergence through noiseless extensions](../claims/Yin_C_F0659_v1.md#statement) under the stated concentration and phase hypotheses.
+Keep the [unrestricted problem on singular samples](Yin_S_F0042.md#noiseless) active.
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.
 Curtail restricted mixture and logarithmically modified input cases while working on the original laws.

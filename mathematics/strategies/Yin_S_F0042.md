@@ -169,7 +169,11 @@ The [independent review](../audits/reviews/Yin_R_F0656_v1.md#finding) also cover
 
 For a single type occurring twice the [trace criterion](../claims/Yin_C_F0646_v1.md#statement) bounds the fixed common determinant once the first trace and four derivatives of the bordered trace are controlled.
 The [independent review](../audits/reviews/Yin_R_F0650_v1.md#finding) verifies the width selection, the formula for recovering the unmodified derivative and the two-dimensional trace identities.
+The [bordered trace derivative](../claims/Yin_C_F0658_v1.md#statement) now gives the four tests with one normalization at a single prescribed width in the separated case with the mark absent from the denominator.
+The [independent review](../audits/reviews/Yin_R_F0662_v1.md#finding) checks the initial equations and both coefficient recoveries.
 The higher derivative argument also covers this case directly.
+For three copies [four power traces on a rank-two insertion](../claims/Yin_C_F0656_v1.md#statement) suffice, even when individual words of length four have unbounded traces.
+The [independent review](../audits/reviews/Yin_R_F0660_v1.md#finding) checks the deterministic criterion and its example.
 For signed transposes the [constrained comparison](../claims/Yin_C_F0651_v1.md#statement) preserves the paired perturbations through the determinant expansion and rank reduction, even for unequal multiplicities.
 The [independent review](../audits/reviews/Yin_R_F0655_v1.md#finding) verifies both bounds with this restricted coefficient norm and the fixed rank on both sides.
 The [linked channel maps](../claims/Yin_C_F0653_v1.md#statement) recover the two terms in a paired trace even across nonsplit extensions, and the [independent review](../audits/reviews/Yin_R_F0657_v1.md#finding) also verifies both cutoff estimates in those bases.
@@ -177,4 +181,14 @@ The [two-sided determinant](../claims/Yin_C_F0654_v1.md#determinants) uses the s
 Its [independent review](../audits/reviews/Yin_R_F0658_v1.md#finding) covers nonvanishing after a rank correction and the conditional convergence criterion.
 The [relative derivative on signed arrays](../claims/Yin_C_F0655_v1.md#statement) supplies the hypothesis and gives convergence for every fixed multiplicity, even when the transpose partners occur different numbers of times.
 The [independent review](../audits/reviews/Yin_R_F0659_v1.md#finding) covers the common projection and [the smaller system](../claims/Yin_C_F0655_v1.md#unprojected).
-The remaining cases include noiseless extensions failing the action tests, nearly signed entries and phase relations that hold on only some of the colors.
+
+<a id="noiseless"></a>
+## Matching at noiseless extensions
+
+For a fixed tuple of actual solution columns, [spread on the transformed columns](../claims/Yin_C_F0657_v1.md#statement) suffices to realize the marked responses at all ordinary sites using a fixed number of primary sites.
+The test uses the [stable power of the noise ideal](../claims/Yin_C_F0657_v1.md#forcing) and permits [aggregating the concentration bounds over colors and edges](../claims/Yin_C_F0657_v1.md#partial).
+The [independent review](../audits/reviews/Yin_R_F0661_v1.md#finding) covers the single-site and larger sparse supports and the submean estimate on the chosen columns.
+The [resulting convergence theorem](../claims/Yin_C_F0659_v1.md#statement) works through noiseless factors without a channel identity, for all fixed multiplicities under the indicated separation or signing.
+The [independent review](../audits/reviews/Yin_R_F0663_v1.md#finding) verifies both orientations on the common pool and the probability and area bounds.
+Investigate changes of variables on the two kernel equations when this concentration condition fails.
+Further problems include nearly signed entries and phase relations holding on only some of the colors.
