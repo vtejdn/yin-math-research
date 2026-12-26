@@ -1175,6 +1175,145 @@ This leaves a range between common directions at the required precision and the 
 A useful next test is to normalize the two variations separately, using the ordered preservation of all linear combinations of the four entries to compare the normalizations between members.
 The precision of the recovered right and left columns must still be estimated after undoing those normalizations.
 
+<a id="balance"></a>
+### Testing separate angular scales in the Gram argument
+
+The following conditional calculation concerns the range left by (30).
+It uses the precision convention of (17)–(26) at a single point.
+Make unitary changes of the two central bases so that \(S(0)=\operatorname{diag}(a,\nu)\), \(a\ge|\nu|\) and \(a>0\).
+Here zero denotes the base corner.
+Suppose
+\[
+ \max_x\|S(x)\|\lesssim_* a,\qquad
+ \max_x |\det S(x)|\lesssim_* a\epsilon,\qquad
+                  |\nu|\lesssim_* \epsilon ,
+\]
+where \(\lesssim_*\) allows a subexponential multiplier, \(\epsilon=e^{-t}\), and maxima are over the corners.
+Let \(b,c\) be upper bounds for the second column and second row respectively, between zero and \(a\), both strictly positive.
+Consider the range
+\[
+     \eta=\frac{a\epsilon}{bc}\le e^{-\tau n},\qquad \tau>0 .
+\]
+If all upper left entries have modulus at least \(a e^{-o(n)}\), expanding each determinant gives \(|S_{22}(x)|\lesssim_* bc/a\).
+This last entry bound by itself is sufficient.
+Set
+\[
+         D=\operatorname{diag}(1,a/c),\quad E=\operatorname{diag}(1,a/b),
+       \qquad \widehat S=D S E/a,\qquad \widehat S'=D S' E/a .
+\]
+Then \(\|\widehat S(x)\|\lesssim_*1\) and \(|\det\widehat S(x)|\lesssim_*\eta\).
+For a comparison with [the simultaneous corner test](../claims/Yin_C_F0564_v1.md#statement) for all entries and the determinant, these two bounds pass to the second member with its prescribed exponential allowance.
+This uses the original unscaled entries in a fixed basis as the list and subsequent linear combinations for the basis changes and scalings.
+The determinant is included separately at weight four.
+At a fixed positive allowance this is not yet a subexponential bound.
+The calculation below assumes the two displayed estimates with subexponential multipliers on both members, for instance in a sequence with the allowances decreasing sufficiently slowly.
+
+Write (17) in the form
+\[
+         \widehat S'-\widehat S
+                     =D Y \widehat U+\widehat V F E,\qquad
+               \widehat U=U E/a,\qquad \widehat V=D V/a ,
+\]
+absorbing the unitary changes in the unscaled factors.
+Assume (24) for these normalized matrices, with \(\varepsilon=\eta,\ h=\sqrt\eta\) in that formula.
+Use the original unscaled \(F,Y\) for the right inverse in (25).
+Assume the three Gram witnesses of (24) can be taken with upper left entries of modulus at least \(e^{-o(n)}\).
+The completion at zero must retain the actual normalized value there.
+These hypotheses require verification after the deletions and any low-rank interpolation.
+
+On \(\ker F\) the scaled difference is \(DY\widehat U\).
+Use the same section \(x=z+J_0 W,\ W=Y(x)\) with \(F(z)=Y(z)=0\).
+The difference \(D W(\widehat U_z+T(W))\) is bounded in coefficient norm by \(e^{o(n)}\) under the bounds on the completed polynomials in (24).
+This bound uses the identity on the retained linear space, so it requires controlling the diagonal terms hidden on the cube.
+Since \(\|D^{-1}\|\le1\), setting \(W=I\) in the term linear in \(W\) bounds \(\widehat U_z\) by \(e^{o(n)}\) for bounded \(z\).
+The linear coefficient of the determinant comparison yields
+\[
+              \widehat U_z\operatorname{adj} S_z\,D=O_*(\eta)
+\]
+where \(S_z\) is the value of the normalized completion \(L\) at \(z\) in (24).
+Thus \(\widehat U_z\operatorname{adj} S_z=O_*(\eta)\) as well.
+At the three test points moved by the section into the common kernel, the upper left entry of \(S_z\) is still at least \(e^{-o(n)}\) in modulus.
+Consequently
+\(\|\operatorname{adj} S_z\, D\|\ge e^{-o(n)}a/c\).
+Multiplying the first linear estimate by \(\operatorname{adj}\widehat U_z\) now gives
+\[
+                      |\det D\,\det\widehat U_z|\lesssim_* \eta .
+\]
+This cancels the large factor in the quadratic coefficient exactly in order of magnitude.
+The term involving \(D_1(W)\) in the notation of (24) costs \(O_*(\sqrt\eta)\) by the bound on \(D W\widehat U_z\).
+Thus the three quadratic tests give \(D W T(W)=\lambda R_*+O_*(\sqrt\eta)\).
+The fourth-degree estimate bounds
+\[
+           \det(D W T(W))+[D_2(W),D W T(W)]=O_*(\eta).
+\]
+Since the complementary line has \(|\det R_*|\ge e^{-o(n)}\), one obtains \(|\lambda|\lesssim_*\sqrt\eta\) on a fixed basis of invertible \(W\)'s.
+Multiplication by \(W^{-1} D^{-1}\) gives \(T=O_*(\sqrt\eta)\).
+As in (26), this yields
+\[
+              \widehat U(x)\operatorname{adj} L_0(x)=O_*(\sqrt\eta)
+                                 \quad(x\in\ker F,\ \|x\|\le1).
+\]
+Only the final observation is multiplied by \(b\).
+Its unforced coefficient is the forced-row observation of the original second column, since \((b/a)E\operatorname{adj}\widehat S(0)e_2=e_2\).
+The resulting target error in (27) is \(O_*(b\sqrt\eta)\), and applying the transposed argument with the roles of the two directions exchanged would give \(O_*(c\sqrt\eta)\).
+Their product is \(O_*(a\epsilon)\), sufficient at the level of exponents for bounded \(a\).
+Using an unscaled Gram bound alone would lose the ratio of the two angular scales in this argument.
+
+This calculation does not justify choosing the unitary changes, the two scales and the completions independently at every point in a disk recovery.
+It also requires the mixed tests in both orientations at the appropriate members.
+In particular a lower bound at three points away from the zero corner, survival of those witnesses under all required bounded deletions, and the absence of a common upper left pivot at other corners are live issues.
+The ordered preservation of fixed polynomials on the cube only controls their norms over the cube.
+It supplies no lower bound for a specified entry at each separate corner.
+
+<a id="pivot-scale"></a>
+### Testing the upper left entry without lower bounds on all corners
+
+For the proposed normalization there is a way to dispense with the individual upper left lower bounds at a bounded deletion cost.
+Here are the details to check together with the other uses of the [square-zero multiplication calculation](#multiplication).
+The starting corner must be retained.
+
+Take fixed degrees \(p,q\) and multilinear representatives \(f,g\) of those maximum degrees on any Boolean cube.
+Normalize \(f(0)=1\) and suppose \(\max|f g|\le \zeta\).
+The proposed conclusion is that after setting a bounded number of coordinates equal to zero one has \(\max |g|\le C_m\zeta\), where the constant can depend on the original cube dimension \(m\), but the number of deletions depends only on \(p,q\).
+No bound on the other values of \(f\) or any reciprocal is needed.
+
+First, if \(fg=0\) exactly on the corners, after setting at most \(K(p,q)\) coordinates to zero we have \(g=0\).
+Indeed if both functions have positive degree, the two highest terms multiply to zero in the square-zero algebra by taking their highest possible mixed differences.
+The highest part of \(f\) therefore lacks a matching of the size in the multiplication calculation for these two degrees.
+Erase all variables in a maximal matching to decrease the degree of \(f\), and repeat.
+The degree of \(g\) cannot increase, and \(f(0)=1\) persists.
+A nonzero constant \(g\) is impossible at zero, and constant \(f\) implies \(g=0\).
+A bound is obtained by summing \(a\max_{1\le b\le q} M(a,b)\) for \(1\le a\le p\), with no deletions needed for either zero degree.
+
+Set \(L=K(p,q)+1\).
+On the \(L\)-cube there is a constant \(C\) such that at least one singleton has \(|g(e_i)|\le C\zeta\).
+To see this for positive \(\zeta\), divide \(g\) by \(\zeta\).
+Otherwise there is a sequence with product bounded by one and every singleton value of \(g\) tending to infinity in modulus.
+Pass to a subsequence so that on each of the finitely many corners \(f\) either tends to zero or has modulus bounded below positively.
+Write \(A\) for the first set and \(B\) for its complement.
+Every singleton belongs to \(A\), zero belongs to \(B\), and \(g\) stays bounded on \(B\).
+There is an exact function \(f_*\) of degree at most \(p\) vanishing on \(A\) with \(f_*(0)=1\), by closedness of the evaluation image on \(A\cup\{0\}\).
+For every singleton there is a degree at most \(q\) function vanishing on \(B\) but nonzero at that singleton.
+Otherwise singleton evaluation would be a fixed linear combination of the evaluations on \(B\), contradicting the divergence.
+A single such function \(g_*\) nonzero on every singleton exists by taking a generic linear combination.
+This contradicts the exact result for \(f_*g_*=0\), since a surviving axis retains its singleton.
+The argument with \(\zeta=0\) uses the exact result directly.
+
+In the original cube, take the bad nonempty supports of size at most \(q\) with \(|g(\mathbf1_S)|>C\zeta\).
+There cannot be \(L\) disjoint such supports.
+Indeed replacing all variables of a support by one common binary variable, and setting unused variables to zero, gives the forbidden singleton test with degrees still at most \(p,q\).
+Remove the variables of a maximal matching, at cost at most \(qK(p,q)\).
+All values at supports of size at most \(q\) are now bounded by \(\max(C,1)\zeta\), including the origin.
+Mixed differences bound every remaining coefficient by \(2^q\max(C,1)\zeta\), proving the indicated conclusion.
+
+For the scaled Schur test use \(f=S_{11}/a,\ g=S_{22}\) and \(p=q=2\), taking Boolean representatives.
+Expansion gives \(\max |fg|\lesssim_* \epsilon+bc/a\).
+Thus the required fourth entry bound holds on a further cube in the range of the angular calculation.
+Use the quotient comparison for the entry and determinant lists on all the finitely many retained subcubes as well, taking the original axis count large enough for each after the fixed deletions.
+This assigns the scales \(b,c\) from before those deletions.
+Losing the witnesses attaining either angular scale can still prevent the three normalized Gram tests.
+The remaining issue is to order the deletions and normalization so that both the product estimate and the witnesses needed for it survive, or to obtain a different bound for the resulting restricted family.
+
 <a id="limits"></a>
 ## What remains to test
 

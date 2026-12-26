@@ -94,7 +94,10 @@ Enforce strict branch curtailment: pause adding further restricted entry-mixture
    In [the annulus proposal](../drafts/Yin_D_F0049.md#transfer) test [the product of the two directional errors](../drafts/Yin_D_F0049.md#product).
    The proposed median split would allow separate observation sets without partitioning an unbounded range of exponents.
    Separate cornerwise singularity is insufficient, as illustrated by the rank-one matrix function there.
-   In the [direct deletion calculation](../drafts/Yin_D_F0049.md#quantitative), compare the scales of the two angular variations and test recovery using both orientations on the [separated matrix example](../drafts/Yin_D_F0049.md#example).
+   In the [direct deletion calculation](../drafts/Yin_D_F0049.md#quantitative), test [separate normalization of the two angular scales](../drafts/Yin_D_F0049.md#balance) on the [separated matrix example](../drafts/Yin_D_F0049.md#example).
+   The conditional Gram calculation predicts a product of errors of order the determinant scale provided the normalized tests have three surviving witnesses and the mixed maps admit the stated sections.
+   The [bounded deletion proposal](../drafts/Yin_D_F0049.md#pivot-scale) addresses small upper left entries using the constant corner and low-degree Boolean functions.
+   Determine which configurations lose their angular witnesses after the deletions and whether the normalization can be used in the disk argument.
    Where separation fails, the [bordered calculation](../drafts/Yin_D_F0049.md#border) and [square-zero multiplication test](../drafts/Yin_D_F0049.md#multiplication) remain possible ways to detect the transpose obstruction.
    Resolve the [remaining direction and precision issues](../drafts/Yin_D_F0049.md#limits) before using these tests for the first singular direction.
 3. *Finite experiments.* The coefficient hierarchy now covers the nonnormal converse as well.
