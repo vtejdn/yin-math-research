@@ -41,7 +41,10 @@ It uses one fixed odd tuple of minimum nullity and an [even principal matrix wit
 A [conditional sublevel bound](../claims/Yin_C_F0599_v1.md#substitution) transfers the disconnected lower bound to the actual stars for both determinants.
 The odd-dimensional projected volumes then have sublinear logarithmic loss.
 For atoms the determinant can vanish on the product of the available outcomes even if the disconnected value is nonzero.
-Test whether independent panels can replace the sublevel bound, keeping track of the actual attainable nullity.
+The [fixed-index estimate](../claims/Yin_C_F0604_v1.md#statement), independently checked in [Yin_R_F0608_v1](../audits/reviews/Yin_R_F0608_v1.md#finding), gives a polynomial inverse bound at the even prefix and the exact positive singular count on a single obstructed strict block at odd sizes.
+For several interacting singular factors, test maximal minors of the last-site Schur complement.
+Separate the polynomial functions of the old inputs before applying small interval estimates.
+The relevant rank may be tested with arbitrarily long products only if shorter observations do not affect the maximal rank on their translates.
 For atoms and unrestricted arrays keep the [middle prescription](../drafts/Yin_D_F0063.md#direct) as a distinct way to test the same enlarged system.
 It requires simultaneous selection of the relevant minors and a loss estimate at the actual nullity, which need not be bounded.
 Check these conditions before using any singular-size argument as a general theorem.

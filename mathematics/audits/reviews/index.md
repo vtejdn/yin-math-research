@@ -2487,6 +2487,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0605](Yin_R_F0605_v1.md#finding) | Affine pencils with a growing border, exact constant relations on the kernel and constrained alternation. | [v1](Yin_R_F0605_v1.md) |
 | [Yin_R_F0606](Yin_R_F0606_v1.md#finding) | Infinite supports with a border and a common set meeting every identically singular attachment outside the odd alternating case. | [v1](Yin_R_F0606_v1.md) |
 | [Yin_R_F0607](Yin_R_F0607_v1.md#finding) | Singularity probability and the sharp series for every-coupling exactness at arbitrary atomless mass lower bounds. | [v1](Yin_R_F0607_v1.md) |
+| [Yin_R_F0608](Yin_R_F0608_v1.md#finding) | Polynomial inverse bounds at the original normalization and the one-coordinate deletion at odd strict alternating blocks. | [v1](Yin_R_F0608_v1.md) |
+| [Yin_R_F0609](Yin_R_F0609_v1.md#finding) | Isolated colors with small diagonals, uniform pivot maps and the two parity tests at a growing border. | [v1](Yin_R_F0609_v1.md) |
+| [Yin_R_F0610](Yin_R_F0610_v1.md#finding) | Bounded isolation count for some coupling, the diagonal contribution to singularity and sharp thresholds for fixed decay rates. | [v1](Yin_R_F0610_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

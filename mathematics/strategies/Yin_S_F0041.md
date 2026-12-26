@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Decide the universal guarantee for some coupling when the expected number of isolated sites stays bounded away from zero and infinity. |
+| priority | Determine the cost of interacting low-degree sites for varying mass bounds when the average raw diagonal second moments are bounded. |
 | parent | [Planar convergence and the prescribed-level obstruction](Yin_S_F0039.md#structural-separation-of-planar-and-prescribed-level-problems) |
 
 ## Mechanism
@@ -49,10 +49,12 @@ The [common set of neighbors](../claims/Yin_C_F0602_v1.md#attachments), independ
 The [sharp series](../claims/Yin_C_F0603_v1.md#statement), independently checked in [Yin_R_F0607_v1](../audits/reviews/Yin_R_F0607_v1.md#finding), results by conditioning on the regular graph before disclosing the incident masks.
 For a lower bound \(p_n\) on every atomless mass, summability of \(\theta_n=n(1-p_n)^{n-1}\) characterizes the universal guarantee of eventual exactness under every coupling in the bounded free tier under diagonal truncation.
 This settles even irregular lower bounds for that guarantee.
-For the existence of some coupling, \(\theta_n\to0\) suffices.
-If \(\theta_n\) is unbounded, take the isolated-site example on a subsequence and let the fraction of exceptional diagonals vanish sufficiently slowly to keep the isolation probability bounded below.
-The critical test for this second question is therefore a bounded expected count of isolated sites that does not tend to zero.
-Study a site isolated in just one color, keeping its diagonal close to the unshifted drift.
-Compare the parity after eliminating that site with the transpose signs on the remaining graph.
+The [two parity tests](../claims/Yin_C_F0605_v1.md#statement), independently checked in [Yin_R_F0609_v1](../audits/reviews/Yin_R_F0609_v1.md#finding), cover isolated colors when the submatrix on those sites is close to the unshifted drift.
+One test uses generic nullity on the core, the other uses the same border after cancelling the fixed crossing coefficients.
+The [one-size bound](../claims/Yin_C_F0606_v1.md#statement), independently checked in [Yin_R_F0610_v1](../audits/reviews/Yin_R_F0610_v1.md#finding), resolves the universal guarantee for some coupling with centered unit-variance uppers.
+It requires exactly \(\theta_n=O(1)\) with bare diagonal truncation.
+With an average raw diagonal second moment bound, the threshold for every coupling at fixed multiples of \(\log n/n\) is strictly above one.
+For varying bounds at this endpoint, determine how much of the loss in the graph error can be eliminated.
+Use pairs isolated in two colors and nearby low sites as tests before treating a one-color obstruction as decisive.
 The within-size data determine the singularity probabilities.
 Keep the distinction between an independent choice across sizes, a prescribed coupling and the existence of some coupling.
