@@ -27,3 +27,8 @@ The [ER00 source notes](audits/literature/ER00/readme.md) and [BLM04 source note
 Yin: Save local copies of the open-access AMS papers `Sti55` ([Proc. Amer. Math. Soc. 6 (1955), no. 2, 211–216](https://www.ams.org/journals/proc/1955-006-02/S0002-9939-1955-0069403-4/)) and `Seg47` ([Bull. Amer. Math. Soc. 53 (1947), no. 2, 73–88](https://www.ams.org/journals/bull/1947-053-02/S0002-9904-1947-08742-5/)) as `Sti55.pdf` and `Seg47.pdf` in `mathematics/literature/pdf/`.
 Both papers are open access on AMS, but automated retrieval encountered anti-bot verification gates on AMS and Project Euclid.
 The [Sti55 source notes](audits/literature/Sti55/readme.md) and [Seg47 source notes](audits/literature/Seg47/readme.md) record the Crossref-verified metadata and inspection limits until local copies are saved.
+
+Yin needs an authorized original of [Pataki's 1998 article](https://doi.org/10.1287/moor.23.2.339) to locate and compare the real extreme point rank inequality with [the rank argument in C1935](claims/Yin_C_A1935_v1.md#low-ranks-of-trace-one-solutions).
+The Crossref record and abstract confirm the topic and publication, but the publisher and university pages returned HTTP 403 and the public search yielded no verified full text.
+Check the precise hypotheses and rank count in the article before attributing a particular theorem or formula to Pat98.
+The [source notes](audits/literature/Pat98/readme.md#yin) delimit the current attribution.
