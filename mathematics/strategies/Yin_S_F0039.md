@@ -89,6 +89,7 @@ For a matching signed numerator and input, [two linked channel actions](../claim
 For arbitrary flags test [the common determinant after a fixed rank reduction](../claims/Yin_C_F0639_v1.md#statement), which retains cancellations between equivalent factors and strengthens the [logarithmic rank reduction](../claims/Yin_C_F0632_v1.md#statement).
 For [distinct nonconstant types](../claims/Yin_C_F0647_v1.md#statement) the joint test gives almost sure convergence under pairwise separation and the marked-letter hypotheses there.
 The [weighted estimate](../claims/Yin_C_F0647_v1.md#frames) also works for repetitions if prescribed directions give well conditioned frames in the varying column norms.
+The [relative derivative on polynomials](../claims/Yin_C_F0648_v1.md#polynomials) and [its two extensions to moving or locally fixed kernels](../claims/Yin_C_F0649_v1.md#statement) supply a common test independent of the conditioning of those frames.
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.
 Curtail restricted mixture and logarithmically modified input cases while working on the original laws.

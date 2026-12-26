@@ -154,7 +154,12 @@ The [prescribed column estimate](../claims/Yin_C_F0647_v1.md#statement) proves a
 It estimates each column relative to its own unprojected size and measures all components of the response in their respective column norms.
 The [independent review](../audits/reviews/Yin_R_F0651_v1.md#finding) also covers the [extension to prescribed frames](../claims/Yin_C_F0647_v1.md#frames) and the [example with growing nullity](../claims/Yin_C_F0647_v1.md#example).
 With repetitions the best input directions can move with the sample and level.
-Seek a test invariant under the changes of basis on the copies.
+The [exterior derivative test](../claims/Yin_C_F0648_v1.md#exterior) avoids selecting the best directions when each column combination retains enough singular values at its own scale.
+The [relative polynomial bound](../claims/Yin_C_F0648_v1.md#polynomials) holds at the initial inverse with no such condition and allows [either endpoint](../claims/Yin_C_F0648_v1.md#dual) in the final complement.
+The [independent review](../audits/reviews/Yin_R_F0652_v1.md#finding) checks the two coefficient recoveries and the zero norm cases.
+The [versions with the marked letters in the denominator](../claims/Yin_C_F0649_v1.md#statement) have the same polynomial conclusion.
+The [independent review](../audits/reviews/Yin_R_F0653_v1.md#finding) verifies both the enlarged list of strict factors and the restriction to sizes meeting the two kernel conditions for each chosen mark.
+Use the bounded rank in the two physical variables of a single insertion to estimate higher derivatives.
 
 For a single type occurring twice the [trace criterion](../claims/Yin_C_F0646_v1.md#statement) bounds the fixed common determinant once the first trace and four derivatives of the bordered trace are controlled.
 The [independent review](../audits/reviews/Yin_R_F0650_v1.md#finding) verifies the width selection, the formula for recovering the unmodified derivative and the two-dimensional trace identities.
