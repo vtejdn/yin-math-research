@@ -7,7 +7,7 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Decide individual determinant class and bounds at fixed size and coefficient sum on torsion-free groups. C1894 rules out controlling all translated frames or using only Gram integrality, integral ranks and trace congruences. C1895 bounds the cost of the exceptional scales and C1898 removes the parts admitting long paths with two active terms. Test cancellations on the remaining quotient and the unweighted terminal loss. |
+| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Decide individual determinant class and bounds at fixed size and coefficient sum on torsion-free groups. C1894 rules out controlling all translated frames or using only Gram integrality, integral ranks and trace congruences. C1895 bounds the cost of the exceptional scales and C1898 removes the parts admitting long paths with two active terms. C1901–C1903 separate fixed independent deletion from the full logarithmic loss. Test whether finite integral equations control the dependence on the deletion probability. |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | After C1222 refuted `-C'k` on general boundedly invertible row/column-sum-$\le 3$ pencils over $V_*$ (C773), test fixed-size singular-tail lower bounds (C608(4)) and restricted fixed-path-list (C736) or single-matrix number-field specialization pencil bounds feeding complex rank continuity (C726, with Yin_S_A0003). |
 | [Yin_T_A0004_v2](../tasks/Yin_T_A0004_v2.md#contract) | Test fixed-size singular-tail costs, single-matrix Gaussian-covariance duality (C461 and C1203), single-moving-power geometric-nullity witnesses (C1603), and fixed-determinant inverse-square tail coefficients (C1852) on Chiodo's universal group $U$ and the representation-trivial torsion-free group $V_*$ (C561 and C1222). |
 
@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | For torsion-free A0006 test the unweighted terminal loss in C1414 on the remaining templates of C1898. Use the summed estimate (7) to distinguish constraints on the third and later terms from changes to the lengths of paths. Return to Gram frames only with a selection principle exploiting convolution. For A0001 compare the diagonal product on an actual kernel with its relative inverse on S72. The separate A0004 objective and its allocation are unchanged. |
+| priority | For torsion-free A0006 test whether integral group-ring arithmetic bounds the cost of the ordered interpolation in C1902 at small errors or excludes the rapid endpoint growth in C1903. Keep the remaining cancellations in C1898 in scope. For A0001 the single diagonal on S72 has reached the obstruction of C1899. The separate A0004 objective and its allocation are unchanged. |
 
 ## Feedback and lineage
 
@@ -91,6 +91,13 @@ Concentrate work strictly on tests that operate on arbitrary torsion-free groups
    For fixed-size injective integral matrices on $U$ test integrability of the unweighted terminal loss $W_0$ in [C1414](../claims/Yin_C_A1414_v1.md#distances), or seek an example carrying the excess-rank loss of [C1477](../claims/Yin_C_A1477_v1.md#decision-reviewed-sharp-sections)–[C1478](../claims/Yin_C_A1478_v1.md#decision-reviewed-prescribed-section-limits) on the predicted rank at fixed width.
    The mean positive entry time in [C1650](../claims/Yin_C_A1650_v1.md#diagonalizing-up-to-an-integrable-error) tests the logarithmic integral.
    A finite $W_\beta$ for one $\beta>0$ only controls the integral of a higher power of the tail mass by C1414 (3).
+   On 26 December 2026 [C1901](../claims/Yin_C_A1901_v1.md#decision-reviewed-sparse-concentration) showed that unbounded loss after any fixed positive deletion requires low spectral vectors carrying a definite fraction of their mass on logarithmically few coordinates in the logarithmic depth.
+   For an injective integral matrix the outside norm is still bounded below by a power of the reciprocal depth.
+   The [ordered interpolation of C1902](../claims/Yin_C_A1902_v1.md#decision-reviewed-ordered-interpolation) instead controls all inverse moments after deletion if one can solve a deterministic interpolation problem at one chosen site of each finite set with uniformly small exterior error.
+   In [C1903 v2](../claims/Yin_C_A1903_v2.md#decision-reviewed-radial-inverses) every injective measurable function of free tree adjacency passes this test.
+   Its losses can grow faster than any prescribed rate as the deletion probability tends to zero.
+   Thus further bounds with uncontrolled dependence on that probability cannot decide the original question.
+   Test whether the cost in C1902 (2) is constrained by integral coefficients on a fixed group-ring matrix or whether the measured loss can be large despite this additional restriction.
 3. **Relative-inverse-coupled comultiplication and $*$-regular zero-product base tests for `A0004` (joint with [Yin_S_A0072](Yin_S_A0072.md#route)/[Yin_S_A0111](Yin_S_A0111.md#route) and [Yin_S_A0099](Yin_S_A0099.md#route)/[Yin_S_A0112](Yin_S_A0112.md#route)).**
    After [L168](../ledger/Yin_L_A0168_v1.md) refuted direct scalar `C1619` on `C1700`'s gapless $D$, standalone $s=0$ homogeneous matrix `C1619` (`L168 Proposition 3`), and $\mathcal S_1$-continuous `C1355(4)`/`C1353` tests (`L168 Proposition 1`), pierce the base finite-group-ring block system [C1603 (9)](../claims/Yin_C_A1603_v1.md#fixing-every-other-entry) (rather than the outer wreath shift $V^n$ in [C1611](../claims/Yin_C_A1611_v1.md#decision-reviewed-atomless-replacement)) by coupling [C1057](../claims/Yin_C_A1057_v1.md#statement) $*$-regular zero-product witnesses ($uv=0$) and relative-inverse kernel maximality ($I_n-ZT=P$) with [C935 (3)](../claims/Yin_C_A0935_v1.md#a-torsion-free-group) cross-corner comultiplication injectivity.
 4. **Escalation and route-switching rule when hitting recurring barriers.**

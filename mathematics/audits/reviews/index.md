@@ -1839,6 +1839,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1860](Yin_R_A1860_v1.md#finding) | Independent review of compression, simplicity and ranks for iterated wreath products | [v1](Yin_R_A1860_v1.md) |
 | [Yin_R_A1861](Yin_R_A1861_v1.md#finding) | Independent review of recovery from full complementary projections | [v1](Yin_R_A1861_v1.md) |
 | [Yin_R_A1862](Yin_R_A1862_v1.md#finding) | Independent review of paths with two terms at each step of a fixed convolution matrix | [v1](Yin_R_A1862_v1.md) |
+| [Yin_R_A1863](Yin_R_A1863_v1.md#finding) | Ordinary rank of diagonal lifts and the Hilbert–Schmidt minimum | [v1](Yin_R_A1863_v1.md) |
+| [Yin_R_A1864](Yin_R_A1864_v1.md#finding) | Independent review of finite joins in extensions with amenable quotient | [v1](Yin_R_A1864_v1.md) |
+| [Yin_R_A1865](Yin_R_A1865_v1.md#finding) | Independent review of concentration and logarithmic loss after deletion | [v1](Yin_R_A1865_v1.md) |
+| [Yin_R_A1866](Yin_R_A1866_v1.md#finding) | Independent review of ordered interpolation after independent deletion | [v1](Yin_R_A1866_v1.md) |
+| [Yin_R_A1867](Yin_R_A1867_v1.md#finding) | Inverse moments and the logarithmic loss for restricted radial operators | [v1](Yin_R_A1867_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

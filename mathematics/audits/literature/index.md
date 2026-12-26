@@ -487,6 +487,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [KM16 unaudited discovery overview](KM16/readme.md#unaudited-discovery-overview) | Graph-wreath products and the finite presentation criterion. |
 | [FGS26 unaudited discovery overview](FGS26/readme.md#unaudited-discovery-overview) | Division rings for certain graphs and stable finiteness via characteristic quotients. |
 | [Ben22 unaudited discovery overview](Ben22/readme.md#unaudited-discovery-overview) | Regular tree moments and free group Fuglede–Kadison determinants. |
+| [BS11 unaudited discovery overview](BS11/readme.md#unaudited-discovery-overview) | Lifshitz tails, random regular graphs and the high moment comparison for disordered adjacency operators. |
 | [MD26b/Yin_U002](MD26b/Yin_U002.md#md26b-u002) | Line matrices over the triangle group, the two attachments and the subgroup in Proposition 7.2. |
 | [Bar17 unaudited discovery overview](Bar17/readme.md#unaudited-discovery-overview) | Invariant means and the Følner and Reiter conditions for group actions. |
 | [MZ24 unaudited discovery overview](MZ24/readme.md#unaudited-discovery-overview) | Spanning tree normalization of labels, closed walks and the local group. |
@@ -509,6 +510,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [KW16/Yin_U001](KW16/Yin_U001.md#kw16-u001) and [KW16 unaudited discovery overview](KW16/readme.md#unaudited-discovery-overview) | Spherical link and hyperbolic group tests, with the positive curvature convention specified. |
 | [NR97 unaudited discovery overview](NR97/readme.md#unaudited-discovery-overview) | Bounded cocycles on hyperbolic bases with a central infinite cyclic kernel. |
 | [Cro05 unaudited discovery overview](Cro05/readme.md#unaudited-discovery-overview) | Faithful field actions and the simplicity criterion for a skew group ring. |
+| [HL76 unaudited discovery overview](HL76/readme.md#unaudited-discovery-overview) | Right insulators, strong primeness and left and right zero divisors in free products. |
 | [Voi21/Yin_U001](Voi21/Yin_U001.md#voi21-u001) and [Voi21 unaudited discovery overview](Voi21/readme.md#unaudited-discovery-overview) | Elementary generation of special linear groups over Euclidean domains in Chapter 28. |
 | [Voi21/Yin_U002](Voi21/Yin_U002.md#voi21-u002) | Precision in Hensel lifting and valuation of the field norm. |
 | [Oza04 unaudited discovery overview](Oza04/readme.md#unaudited-discovery-overview) | Proposition 7.1 for countable groups, recovery of the regular trace and the distinction between local titles. |
