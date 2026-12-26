@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test exact growth envelopes under bounded average raw second moments, including the critical scale for arbitrary couplings, then separate one-variable spectral growth from effects requiring more than one rare entry. |
+| priority | Test how the power envelopes change when every highest-degree word uses several colors. Separate one rare entry from effects requiring a second large factor and check rational pole obstructions. |
 | parent | [Planar convergence and the prescribed-level obstruction](Yin_S_F0039.md#structural-separation-of-planar-and-prescribed-level-problems) |
 
 ## Mechanism and scope
@@ -39,6 +39,10 @@ Its [corrected case](../claims/Yin_C_F0578_v2.md#mean) allows an exceptional dia
 
 For higher moments the [integral criterion](../claims/Yin_C_F0578_v2.md#statement) is sharp for each matrix polynomial with a visible direction, with the almost-sure weak premise where indicated.
 The [independent re-review](../audits/reviews/Yin_R_F0581_v2.md#finding) confirms the full scope and resolves the [original objections](../audits/reviews/Yin_R_F0581_v1.md#finding).
-For bounded raw second moments, test a majorant that is concave in the squared singular value and comparable to a convex function of its logarithm.
+For bounded average raw diagonal second moments the [exact envelope table](../claims/Yin_C_F0581_v1.md#statement), independently checked in [Yin_R_F0584_v1](../audits/reviews/Yin_R_F0584_v1.md#finding), gives the sharp guarantees by degree.
+The dyadic integral in the almost-sure row distinguishes arbitrary arrays from fixed laws.
+The mean and probability rows use no almost-sure weak premise.
+The [leading coefficient argument](../claims/Yin_C_F0581_v1.md#edge) applies separately to every polynomial with a pure highest-degree word having a coefficient with a nonzero eigenvalue.
+For mixed words test the need for a second large entry before using the same exponents as necessary for an individual polynomial.
 For rational functions keep the [reachable pole test](../claims/Yin_C_F0466_v1.md#statement) in view before transferring any upper growth argument.
 For power growth distinguish the [degree bounds](../claims/Yin_C_F0393_v1.md#statement) from the [characteristic exponent of one affine form](../claims/Yin_C_F0467_v1.md#statement).

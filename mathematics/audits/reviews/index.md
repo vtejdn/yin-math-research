@@ -2437,6 +2437,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0580](Yin_R_F0580_v1.md#finding) | Independent review of the two product characterizations and the interpolation counterexample at the second diagonal log moment. | [v1](Yin_R_F0580_v1.md) |
 | [Yin_R_F0581](Yin_R_F0581_v2.md#finding) | Independent re-review of logarithmic growth envelopes and the individual product tests, including the corrected countable mixture. | [v1](Yin_R_F0581_v1.md), [v2](Yin_R_F0581_v2.md) |
 | [Yin_R_F0582](Yin_R_F0582_v1.md#finding) | Independent review of the adjacent principal orders and nonprincipal deletion with two different auxiliary sites. | [v1](Yin_R_F0582_v1.md) |
+| [Yin_R_F0583](Yin_R_F0583_v1.md#finding) | Independent review of regularized common prescriptions on a truncated span, including the inactive-slot conditions. | [v1](Yin_R_F0583_v1.md) |
+| [Yin_R_F0584](Yin_R_F0584_v1.md#finding) | Independent review of growth envelopes, moment modes and sharp examples for Wigner polynomials. | [v1](Yin_R_F0584_v1.md) |
+| [Yin_R_F0585](Yin_R_F0585_v1.md#finding) | Independent review of the projections under an approximate signed transpose relation and both conditional comparisons. | [v1](Yin_R_F0585_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

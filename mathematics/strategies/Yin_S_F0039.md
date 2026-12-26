@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Use the [nonprincipal exterior bound](../claims/Yin_C_F0579_v1.md#different) with [two dependent response frames](../claims/Yin_C_F0576_v1.md#statement). Test the common active slots for a transpose defect of sublinear rank, then at its actual numerical precision. Distinguish the two signs at the last singular direction. |
+| priority | Test whether a relation on many packets forces a single signed channel comparison at its numerical precision. Use that comparison with [the capped projections](../claims/Yin_C_F0582_v1.md#statement) to remove the precision loss from the active columns. Check the last negative direction by the two signed inverse tests. |
 
 <a id="structural-separation-of-planar-and-prescribed-level-problems"></a>
 <a id="settled-baselines-across-the-three-contracts"></a>
@@ -121,9 +121,15 @@ Enforce strict branch curtailment: pause adding further restricted entry-mixture
    The [two different auxiliary sites](../claims/Yin_C_F0579_v1.md#different), independently checked in [Yin_R_F0582_v1](../audits/reviews/Yin_R_F0582_v1.md#finding), preserve the full exterior product without a signed identity or a joint test.
    The [deterministic obstruction](../ledger/Yin_L_F0080_v21.md#limit) allows a fixed principal order to miss this product even with many local tests.
    It leaves the original product law open.
-   Test whether every observable cofactor can be chosen using only active slots, with the remaining columns of the two padded lists held fixed.
-   If a regularized exterior product supplies relative bounds, normalize it on finer disks where the true data still have polynomial degree.
-   For the positive sign, compare the two leading directions through their angle.
+   The [regularized common values](../claims/Yin_C_F0580_v1.md#statement), independently checked in [Yin_R_F0583_v1](../audits/reviews/Yin_R_F0583_v1.md#finding), allow a numerical transpose error smaller than the prescribed accuracy.
+   The [inactive columns](../claims/Yin_C_F0580_v1.md#application) must have zero positive differences in the auxiliary variables.
+   The [descending estimates](../claims/Yin_C_F0582_v1.md#statement), independently checked in [Yin_R_F0585_v1](../audits/reviews/Yin_R_F0585_v1.md#finding), use a finer grid to normalize the actual analytic rows.
+   With any prescribed sublinear rank allowance they give the centered comparison for the positive sign, including defects of unbounded magnitude, and leave one logarithm for the negative sign with both enlarged spaces.
+   Their [angle estimate](../claims/Yin_C_F0582_v1.md#angles) distinguishes the two signs only when the leading lines are close.
+   For an arbitrary numerical scale test the two full matrices of positive differences on many packets.
+   A joint right inverse of cost reciprocal to that scale could correct the errors in a common prescription.
+   For two distinct unpivoted coordinates one common prescription would then separate the lifts in the actual row and column weights.
+   For a single unpivoted coordinate test a combination depending on the observed Boolean variables that annihilates one weight identically.
    For the negative sign, test how the [signed inverse criterion](../claims/Yin_C_F0544_v1.md#statement) uses cancellation when that angle is small.
    For [ordinary potentials and unbounded tests](Yin_S_F0040.md#route), distinguish control of the scalar part from the almost-sure weak premise.
 3. *Finite experiments.* The coefficient hierarchy now covers the nonnormal converse as well.
