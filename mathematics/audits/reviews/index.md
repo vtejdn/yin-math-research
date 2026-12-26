@@ -1902,6 +1902,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1923](Yin_R_A1923_v1.md#finding) | Independent review of C1956 v1 on graph systems for a central root | [v1](Yin_R_A1923_v1.md) |
 | [Yin_R_A1924](Yin_R_A1924_v1.md#finding) | Independent review of C1957 v1 on a fixed central quotient and the sign of a change of slope | [v1](Yin_R_A1924_v1.md) |
 | [Yin_R_A1925](Yin_R_A1925_v1.md#finding) | Independent review of C1958 v1 on orbit frames and continuation of a central rank | [v1](Yin_R_A1925_v1.md) |
+| [Yin_R_A1926](Yin_R_A1926_v1.md#finding) | Independent review of C1959 v1 on coefficient ideals and all maximal column selections | [v1](Yin_R_A1926_v1.md) |
+| [Yin_R_A1927](Yin_R_A1927_v1.md#finding) | Independent review of C1960 v1 on the sixth power relation and single left fractions | [v1](Yin_R_A1927_v1.md) |
+| [Yin_R_A1928](Yin_R_A1928_v1.md#finding) | Independent review of C1961 v1 on moving intervals and the two supports of a fraction | [v1](Yin_R_A1928_v1.md) |
+| [Yin_R_A1929](Yin_R_A1929_v1.md#finding) | Independent review of C1962 v1 on area bounds after separate similarities | [v1](Yin_R_A1929_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
