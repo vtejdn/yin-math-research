@@ -172,4 +172,9 @@ The [independent review](../audits/reviews/Yin_R_F0650_v1.md#finding) verifies t
 The higher derivative argument also covers this case directly.
 For signed transposes the [constrained comparison](../claims/Yin_C_F0651_v1.md#statement) preserves the paired perturbations through the determinant expansion and rank reduction, even for unequal multiplicities.
 The [independent review](../audits/reviews/Yin_R_F0655_v1.md#finding) verifies both bounds with this restricted coefficient norm and the fixed rank on both sides.
-Test the same physical variable in a row and a column of the initial inverse to recover the two terms in a paired trace.
+The [linked channel maps](../claims/Yin_C_F0653_v1.md#statement) recover the two terms in a paired trace even across nonsplit extensions, and the [independent review](../audits/reviews/Yin_R_F0657_v1.md#finding) also verifies both cutoff estimates in those bases.
+The [two-sided determinant](../claims/Yin_C_F0654_v1.md#determinants) uses the same physical argument on both sides.
+Its [independent review](../audits/reviews/Yin_R_F0658_v1.md#finding) covers nonvanishing after a rank correction and the conditional convergence criterion.
+The [relative derivative on signed arrays](../claims/Yin_C_F0655_v1.md#statement) supplies the hypothesis and gives convergence for every fixed multiplicity, even when the transpose partners occur different numbers of times.
+The [independent review](../audits/reviews/Yin_R_F0659_v1.md#finding) covers the common projection and [the smaller system](../claims/Yin_C_F0655_v1.md#unprojected).
+The remaining cases include noiseless extensions failing the action tests, nearly signed entries and phase relations that hold on only some of the colors.
