@@ -115,7 +115,9 @@ The [comparison with arbitrary denominator factors](../claims/Yin_C_F0685_v2.md#
 It allows denominators singular at every size and keeps the original unconditioned array law.
 For general numerators the [power loss on repeated types](../claims/Yin_C_F0689_v1.md#statement) suggests varying all triangular entries allowed by the channel algebra.
 The [comparison for scalar shifts of a signed tuple](../claims/Yin_C_F0694_v1.md#statement) now keeps these entries throughout the determinant expansion.
-The remaining step for this class is to realize the coupled derivative directions on the original samples.
+The [sample comparison for a transpose defect of sublinear rank up to a scalar shift](../claims/Yin_C_F0698_v1.md#statement) gives the full probability and centered limits on every size for arbitrary multiplicities and extensions.
+This includes the repeated Jordan example.
+Test whether one can use several diagonal shifts for the same letter without losing visibility on the two cuts.
 Continue also the test of summability for two-point laws.
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.

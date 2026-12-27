@@ -316,7 +316,7 @@ This condition does not require the two idempotents to be conjugate through the 
 
 ## Current assessment
 
-[Selected decision](#decision-bounded-products-candidate)
+[Selected decision](#decision-bounded-products-reviewed)
 
 ## Assessment history
 
@@ -347,3 +347,32 @@ This condition does not require the two idempotents to be conjugate through the 
 | dependency | [monomial count](Yin_C_F0693_v2.md#array) | Dimension bound from the fixed number of scalar variables in this iteration. |
 | dependency | [the identity-drive argument](Yin_C_F0626_v1.md#linear) | Comparison with the scalar constraint on identity sources. |
 | dependency | [the sparse forcing argument](Yin_C_F0647_v1.md#forcing) | Coordinate selection and the restricted input test before using arbitrary forces. |
+
+### Decision bounded-products-reviewed
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-27T05:54 |
+| status | proved |
+| reason | The independent review verifies persistence of the cyclic observation in the quotient norms. Recovering the noise images suffices for the closed equations on the selected products even when the common noise kernel changes. The two sparse tests preserve their stated absolute errors. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Uniform estimates](#statement) | Recovery of bounded products on all sites, including the sparse forces and all prescribed choices. |
+| argument | [Proof](#argument) | Whole argument from the finite lists to the uniform spaces. |
+| support | [Cyclic system](#orbit) | Limiting cyclicity in quotient norms without a rank stability requirement. |
+| support | [Identity sources](#drives) | Fixed-row estimates and the noise images including drift in the maximum. |
+| support | [Sparse test](#operator) | Operator recovery from a large input subspace for forces in the selected output. |
+| support | [singular evaluations](../tasks/Yin_T_F0012_v4.md#axis-b-operators) | Use for the full Moore–Penrose comparison. |
+| dependency | [common ordinary sites](Yin_C_F0680_v1.md#statement) | Input, ordinary preparation, common translations, sparse sites, bounds and quantifiers. |
+| dependency | [the normalized actions](Yin_C_F0643_v1.md#actions) | Normalized generators and the channel bimodules at a substitution. |
+| dependency | [polynomial module argument](Yin_C_F0688_v1.md#words) | Finite product lists by the Noetherian argument with the same polynomial ring hypotheses. |
+| dependency | [drift inclusion for the source correction](Yin_C_F0643_v1.md#prescription) | Role of the noise span in the identity-drive prescription. |
+| dependency | [the uniform finite equations](Yin_C_F0693_v2.md#statement) | Existence, specialization and uniform injectivity of the finite maps for cyclic systems. |
+| dependency | [the first inverse](Yin_C_F0680_v1.md#first) | Inverse with free omitted columns for the two types of sites. |
+| dependency | [its application](Yin_C_F0680_v1.md#initial) | Projection on the finite coordinates and enlargement of the correction spaces. |
+| dependency | [exterior iteration](Yin_C_F0680_v1.md#exterior) | Site iteration using jointly injective noises and arbitrary bounded drifts. |
+| dependency | [monomial count](Yin_C_F0693_v2.md#array) | Dimension bound from the fixed number of scalar variables in this iteration. |
+| dependency | [the identity-drive argument](Yin_C_F0626_v1.md#linear) | Comparison with the scalar constraint on identity sources. |
+| dependency | [the sparse forcing argument](Yin_C_F0647_v1.md#forcing) | Coordinate selection and the restricted input test before using arbitrary forces. |
+| review | [Independent review](../audits/reviews/Yin_R_F0699_v1.md#finding) | Independent review of recovery through an idempotent and the sparse tests for varying tuples. |

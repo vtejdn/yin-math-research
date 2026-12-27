@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Realize coupled perturbations for shifted signed arrays and test the actual diagonal correction on two-point laws. |
+| priority | Test recovery with several classes of diagonal entries and the summability question for bounded alphabets. |
 | parent | [Planar convergence and the prescribed-level obstruction](Yin_S_F0039.md#structural-separation-of-planar-and-prescribed-level-problems) |
 
 ## Why the singular sizes require a separate comparison
@@ -282,7 +282,16 @@ The [first proof for arbitrary cyclic tuples](../claims/Yin_C_F0693_v1.md#second
 The [joint minimum](../claims/Yin_C_F0693_v2.md#boundary) gives the weighted inequality directly and a single finite test for every cyclic tuple of the prescribed order.
 The [new independent review](../audits/reviews/Yin_R_F0697_v2.md#finding) checks the projected drift and verifies the repair, including the uniform all-site bound with jointly injective noises.
 The stronger [two separate dimension estimates](../drafts/Yin_D_F0105.md#objective) are an exploratory alternative, unnecessary for this deduction.
-For arbitrary kernels, test [recovery on products through the active idempotent](../claims/Yin_C_F0695_v1.md#statement) using coefficient bounds even if the dimension of their span drops.
+For arbitrary common noise kernels, [recovery on products through the active idempotent](../claims/Yin_C_F0695_v1.md#statement) uses coefficient bounds even if the dimension of their span drops.
+The [independent review](../audits/reviews/Yin_R_F0699_v1.md#finding) checks the two distinct sparse tests and the restriction to products of prescribed complexity.
+The [identity prescriptions for varying coefficients](../claims/Yin_C_F0696_v1.md#statement) correct each matrix of the prescribed list with no lower bound for its norm.
+The [independent review](../audits/reviews/Yin_R_F0700_v1.md#finding) checks the rank and degree costs and the reverse assignment probabilities.
+For a [transpose defect of sublinear rank after subtracting a scalar](../claims/Yin_C_F0697_v1.md#statement) one can choose deterministic shifts and retain exact signs on the changes used in both cuts.
+The [independent review](../audits/reviews/Yin_R_F0701_v1.md#finding) checks the order of the exposures and the zero-threshold criterion.
+Together these yield [the probability and centered limits for an arbitrary flag](../claims/Yin_C_F0698_v1.md#statement) under that rank hypothesis.
+The [independent review](../audits/reviews/Yin_R_F0702_v1.md#finding) verifies both orientations on the original samples and the rank reduction after the common compression.
+The next case has finitely many distinct diagonal values in the same letter, with no restriction on the speeds at which they coalesce.
+Test the [joint finite minimum with several classes](../claims/Yin_C_F0699_v1.md#statement) and seek a rectangular estimate for different drift maps on the classes.
 For two-point laws the [two orientations in the doubled example](../drafts/Yin_D_F0100.md#obstruction) suggest testing the actual quadratic correction before asking for cancellation on all matrices.
 The [estimate on the actual doubled example](../drafts/Yin_D_F0103.md#scope) is a working argument for odd sizes, with a specific direction on the remaining site and a conditional frequency estimate.
 Its old inverse tests and the uniformity of that estimate still need independent checking before use.

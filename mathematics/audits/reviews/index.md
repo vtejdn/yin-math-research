@@ -2653,6 +2653,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0696](Yin_R_F0696_v1.md#finding) | Independent review of the determinant comparison in varying channel algebras and its quotient form. | [v1](Yin_R_F0696_v1.md) |
 | [Yin_R_F0697](Yin_R_F0697_v2.md#finding) | Independent review of the joint minimum and the simultaneous recovery theorem for cyclic tuples, including closure of the previous objection. | [v1](Yin_R_F0697_v1.md), [v2](Yin_R_F0697_v2.md) |
 | [Yin_R_F0698](Yin_R_F0698_v1.md#finding) | Independent review of the determinant comparison and the moving compression for shifted signed letters. | [v1](Yin_R_F0698_v1.md) |
+| [Yin_R_F0699](Yin_R_F0699_v1.md#finding) | Independent review of recovery through an idempotent and the sparse tests for varying tuples. | [v1](Yin_R_F0699_v1.md) |
+| [Yin_R_F0700](Yin_R_F0700_v1.md#finding) | Independent review of identity responses with variable product lists and the reverse average. | [v1](Yin_R_F0700_v1.md) |
+| [Yin_R_F0701](Yin_R_F0701_v1.md#finding) | Independent review of scalar shift selection, the entry criterion and the two products of changes. | [v1](Yin_R_F0701_v1.md) |
+| [Yin_R_F0702](Yin_R_F0702_v1.md#finding) | Independent review of convergence in probability on the original samples under the shifted transpose rank condition. | [v1](Yin_R_F0702_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
