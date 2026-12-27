@@ -129,7 +129,7 @@ Take a basis column \(w_0=(1,u,w_3,\ldots,w_{b'})^{\mathsf T}\) of the second, a
              \Delta=\operatorname{diag}(g_i),\qquad r=(r_i)_i .
 \]
 The stacked constant matrix with blocks \(C,D_0\) has independent columns by definition.
-Writing \(l=(l_i)_i\) as a row, comparison of the second factors gives
+Writing \(l=(-l_i)_i\) as a row, comparison of the second factors gives
 \[
       J=\Delta C-D_0=[J_1\quad J'],\qquad
       Jw_0=0,\qquad lJ=(-u,1,0,\ldots,0).                            \tag{6}
