@@ -837,3 +837,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Tsa23/Yin_U001](Tsa23/Yin_U001.md#tsa23-u001) | Embedding hypotheses and a rank qualification in the second preprint version. |
 | [NS18 unaudited discovery overview](NS18/readme.md#unaudited-discovery-overview) | Regular powers, cleanness and simultaneous inner inverses. |
 | [NS18/Yin_U001](NS18/Yin_U001.md#ns18-u001) | Symmetric finite relations in the revised preprint and the earlier statement. |
+| [GKS94 unaudited discovery overview](GKS94/readme.md#unaudited-discovery-overview) | Interpolation of quotients of sparse polynomials and minimal presentations. |
+| [GKS94/Yin_U001](GKS94/Yin_U001.md#gks94-u001) | Graph of a normalized quotient and a missing exception in the Vandermonde test. |
