@@ -2754,6 +2754,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0747](Yin_R_F0747_v1.md#finding) | Independent review of the almost sure comparison with rotating phases and a bounded part of the fluctuations. | [v1](Yin_R_F0747_v1.md) |
 | [Yin_R_F0748](Yin_R_F0748_v1.md#finding) | Independent review of the three ordered systems and first recovery on almost all sites. | [v1](Yin_R_F0748_v1.md) |
 | [Yin_R_F0749](Yin_R_F0749_v1.md#finding) | Independent review of both ordered signs on almost all sites and the loss of the uniform column bound. | [v1](Yin_R_F0749_v1.md) |
+| [Yin_R_F0750](Yin_R_F0750_v1.md#finding) | Independent review of the repeated last color, affine middle corrections and the shorter terminal list. | [v1](Yin_R_F0750_v1.md) |
+| [Yin_R_F0751](Yin_R_F0751_v1.md#finding) | Independent review of the conditional prescription and reverse average for arbitrary positions in the order. | [v1](Yin_R_F0751_v1.md) |
+| [Yin_R_F0752](Yin_R_F0752_v1.md#finding) | Independent review of the weighted exterior tests and common omission. | [v1](Yin_R_F0752_v1.md) |
+| [Yin_R_F0753](Yin_R_F0753_v1.md#finding) | Independent review of the simultaneous selection of the drive pools, reserved intervals and reference. | [v1](Yin_R_F0753_v1.md) |
+| [Yin_R_F0754](Yin_R_F0754_v1.md#finding) | Independent review of recovery of active products and sparse forces on the common ordinary set. | [v1](Yin_R_F0754_v1.md) |
+| [Yin_R_F0755](Yin_R_F0755_v1.md#finding) | Independent review of the common-phase limit with arbitrary diagonal variations and singular samples. | [v1](Yin_R_F0755_v1.md) |
+| [Yin_R_F0756](Yin_R_F0756_v1.md#finding) | Independent review of the ordered observations and exterior tests for correlated components. | [v1](Yin_R_F0756_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

@@ -142,6 +142,10 @@ Its output probabilities still converge in every coupling.
 With [one phase per letter and size](../claims/Yin_C_F0743_v1.md#statement) the varying-scale result includes the two rotated components with zero diagonals, under (1) and the eventual size bound (2) on the coupling.
 For one real upper direction and arbitrary (D-trunc) the [first transfer](../claims/Yin_C_F0744_v1.md#statement) uses a repeated color to obtain observations on almost all sites even with noiseless layers.
 The remaining exceptional columns can depend on the solution.
+The [equations at the remaining sites](../claims/Yin_C_F0750_v1.md#statement) now recover the active products and sparse drives on a common set missing \(o(n)\) sites.
+The response in [the dispersed observations argument](../claims/Yin_C_F0747_v1.md#statement) uses precisely this identity-drive bound.
+This proves [convergence in probability on all singular and nonsingular sizes](../claims/Yin_C_F0751_v1.md#statement) for common upper phases, arbitrary diagonal order under (D-trunc) and all strict flags.
+The [ordinary averages](../claims/Yin_C_F0751_v1.md#example) can still diverge on every odd size.
 Retain arbitrary slow Lindeberg decay, heterogeneous phases and varying diagonal effects in the [singular evaluation problem](Yin_S_F0042.md#noiseless).
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.

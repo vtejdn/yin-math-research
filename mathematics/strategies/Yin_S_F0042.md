@@ -400,7 +400,28 @@ The [working argument for restoring the exceptional sites](../drafts/Yin_D_F0118
 With [three choices of the normalization](../claims/Yin_C_F0745_v1.md#statement) both signs are recovered off any prescribed small fraction.
 The [independent review](../audits/reviews/Yin_R_F0749_v1.md#finding) also verifies the [physical example](../claims/Yin_C_F0745_v1.md#bad-profile) at a jump of the diagonal profile.
 There the norm of the incoming coefficients of one column can tend to zero in mean square while a required terminal coordinate stays equal to one.
-Use the equations at the remaining sites to test which combinations suffice at the drive positions.
+The [new choice of selector](../claims/Yin_C_F0746_v1.md#statement) leaves a repeated color at the end of each word and permits a diagonal correction at the first inverse of the middle map.
+The [independent review](../audits/reviews/Yin_R_F0750_v1.md#finding) checks the auxiliary contractions and the condition on the prefix at the observed shift.
+A [single set of columns](../claims/Yin_C_F0747_v1.md#statement) suffices for the response at sites in arbitrary order, provided (1) holds on the actual identity solution.
+The [independent review](../audits/reviews/Yin_R_F0751_v1.md#finding) checks the different row spans, the deleted rows and the averaging of exchanges.
+
+The [weighted products of triangles](../claims/Yin_C_F0748_v1.md#statement) allow a change of order on the first step and a common omission for a finite collection of intervals.
+The [independent review](../audits/reviews/Yin_R_F0752_v1.md#finding) verifies the path and interpolation counts, including the separate bounds on the coefficients at each word.
+In the [selection at two scales](../claims/Yin_C_F0749_v1.md#statement) a projection trace argument protects the positive fractions for all the drive pools.
+The [independent review](../audits/reviews/Yin_R_F0753_v1.md#finding) verifies the weighted estimates and the order of the tolerances.
+The [full equations at the remaining sites](../claims/Yin_C_F0750_v1.md#statement) keep the difference of the two directions in the prefix during elimination.
+This gives the needed active products and the actual sparse drives without estimating each unweighted terminal value at every column.
+The [independent review](../audits/reviews/Yin_R_F0754_v1.md#finding) checks why the common omission can be sublinear while the initial observation tolerance is fixed.
+The extra central leaf in each group controls the unscaled forces and the other pools recover the affine coefficients.
+For [one common upper phase per letter](../claims/Yin_C_F0751_v1.md#statement) these estimates give the full weak and centered conclusions in probability with arbitrary (D-trunc) and arbitrary flags.
+Use the actual Moore–Penrose convention including every singular size.
+The [independent review](../audits/reviews/Yin_R_F0755_v1.md#finding) checks the uses of the same probe tuple, the directions on the original unit balls and the passage from one level to the limit.
+The [example with a sparse third letter](../claims/Yin_C_F0751_v1.md#example) has two silent layers, distinct diagonal data and a singular denominator on every odd size.
+Its ordinary unit disk averages diverge along those sizes.
+The result leaves arbitrary variation of the phases among pairs and full-sequence almost sure convergence open in general.
+For [two correlated components with a common rotation](../claims/Yin_C_F0752_v1.md#statement) the first observation, the estimate on both signs and the weighted exterior test use the entire pair records.
+The [independent review](../audits/reviews/Yin_R_F0756_v1.md#finding) checks that the normalization may use the joint maximum even when a component weight vanishes.
+The remaining local equations must control the second direction without dividing by the smaller weight.
 The [uniform alternative](../drafts/Yin_D_F0111.md#scope) is a working proposal for a family of parameters with an arbitrary predicted space.
 At smaller degrees the rectangular estimate still needs a quantitative gain over the cost of the input parameters.
 A separate possibility is to choose a larger family of primary changes without increasing the number of specified secondary leaves.
