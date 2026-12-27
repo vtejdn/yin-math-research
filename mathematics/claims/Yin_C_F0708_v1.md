@@ -7,7 +7,7 @@ author: Yin
 <a id="statement"></a>
 ## A block diagonal correction chosen on the sample
 
-For [singular evaluations](../tasks/Yin_T_F0012_v4.md#axis-b-operators) use [the affine realization and independent Hermitian triangular arrays](Yin_C_F0698_v1.md#statement) with (L-off), (D-trunc), centered upper entries of second absolute moment \(1/n\) and injective \(Q(s)\).
+For [singular evaluations](../tasks/Yin_T_F0012_v4.md#axis-b-operators) use [the affine realization and independent Hermitian triangular arrays](Yin_C_F0698_v1.md#statement) with (L-off), (D-trunc), centered strict upper entries of second absolute moment \(1/n\) and injective \(Q(s)\).
 Write
 \[
   M_z=M_{0,z}+\sum_{j=1}^g M_j x_j
@@ -259,7 +259,7 @@ The example distinguishes the hypotheses of the comparisons and gives no necessi
 
 ## Current assessment
 
-[Selected decision](#decision-pencil-candidate)
+[Selected decision](#decision-pencil-reviewed)
 
 ## Assessment history
 
@@ -297,3 +297,39 @@ The example distinguishes the hypotheses of the comparisons and gives no necessi
 | dependency | [final site exclusion](Yin_C_F0703_v2.md#limit) | Final exclusion, ranks, centered estimates and subsequences. |
 | dependency | [determinant calculation (8)](Yin_C_F0707_v1.md#determinant) | The active center, coefficient estimates and roles of the signed identity. |
 | dependency | [individual rank proof](Yin_C_F0701_v1.md#off) | Choosing signs for the separate test in the example. |
+
+### Decision pencil-reviewed
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-27T07:10 |
+| status | proved |
+| reason | The independent review verifies real coordinates at fixed signs, the median test on the original letters, the aggregate error in the actual equations and both separations in every diagonal gauge. The opening now spells out strict upper entries as in the reviewed array convention. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Block test](#statement) | All probability, mean and centered assertions under (1), the equivalent coordinate test and strict separation in the example. |
+| argument | [Proof](#argument) | Whole argument for the fixed pencil and its original independent letters. |
+| support | [Coordinates](#coordinates) | Transposing on the sites before taking real coefficient coordinates. |
+| support | [Entry laws](#conditioning) | Applying the single-letter criterion without independence between combinations. |
+| support | [Compression](#aggregate) | The physical equation and sign identity after summing the errors in each sign group. |
+| support | [Example](#example) | Three independent two-point arrays and all deterministic diagonal conjugations. |
+| support | [singular evaluations](../tasks/Yin_T_F0012_v4.md#axis-b-operators) | Full-size evaluation including singular denominators. |
+| dependency | [the affine realization and independent Hermitian triangular arrays](Yin_C_F0698_v1.md#statement) | Array, trace and inverse conventions. |
+| dependency | [the finite-label comparison](Yin_C_F0703_v2.md#statement) | The probability conclusions and the comparison whose hypotheses are extended. |
+| dependency | [real quantifier elimination](Yin_C_F0583_v1.md#convention) | Measurable minima and real parameters. |
+| dependency | [row concentration](Yin_C_F0697_v1.md#shift) | Bounded differences for deterministic sign selection. |
+| dependency | [finite diagonal criterion](Yin_C_F0701_v1.md#statement) | Single-coordinate median and partition choices. |
+| dependency | [conditional subsequence reduction](Yin_C_F0701_v1.md#reduction) | Conditional laws and reassignment of classes of vanishing proportions. |
+| dependency | [sublinear schedules](Yin_C_F0697_v1.md#median) | Endpoint counts and their concentration. |
+| dependency | [two products of marks](Yin_C_F0703_v2.md#sites) | Candidate exposure, individual letters and surviving cuts. |
+| dependency | [physical equations](Yin_C_F0707_v1.md#observations) | Original transpose equation and sitewise channels. |
+| dependency | [original observation setup](Yin_C_F0703_v2.md#directions) | Transfer on the original letters with new translation ranges. |
+| dependency | [prescribed responses](Yin_C_F0703_v2.md#primary) | Group drives and the original physical edge coefficients. |
+| dependency | [two observations on a disk](Yin_C_F0703_v2.md#disk) | Positive sections, incidence and operator bounds. |
+| dependency | [coefficient estimates and the derivative bound (5)](Yin_C_F0703_v2.md#derivative) | Coefficient estimates with the same conditional data. |
+| dependency | [stack estimate](Yin_C_F0705_v1.md#statement) | Simultaneous cutoff independent of sign identities. |
+| dependency | [final site exclusion](Yin_C_F0703_v2.md#limit) | Final exclusion, ranks, centered estimates and subsequences. |
+| dependency | [determinant calculation (8)](Yin_C_F0707_v1.md#determinant) | The active center, coefficient estimates and roles of the signed identity. |
+| dependency | [individual rank proof](Yin_C_F0701_v1.md#off) | Choosing signs for the separate test in the example. |
+| review | [Independent review](../audits/reviews/Yin_R_F0712_v1.md#finding) | Independent review of the signed transpose criterion for the entire pencil and its distinction from the individual tests. |

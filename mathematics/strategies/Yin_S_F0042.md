@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test cancellation in the full pencil, signed components at different scales and summability for two-point entries. |
+| priority | Test dependent directions within one upper entry and summability for two-point entries. |
 | parent | [Planar convergence and the prescribed-level obstruction](Yin_S_F0039.md#structural-separation-of-planar-and-prescribed-level-problems) |
 
 ## Why the singular sizes require a separate comparison
@@ -307,7 +307,11 @@ The [independent review](../audits/reviews/Yin_R_F0710_v1.md#finding) distinguis
 The [independent review](../audits/reviews/Yin_R_F0711_v1.md#finding) checks the determinant comparison and original transpose equation.
 Together these remove the noise restriction in the [finite diagonal theorem](../claims/Yin_C_F0703_v2.md#statement).
 The [independent review](../audits/reviews/Yin_R_F0707_v2.md#finding) verifies both cuts within one class and the common final compression.
-Test cancellation on the full affine pencil and the direction lists for mixtures at arbitrarily different scales.
+[A block correction on the whole pencil](../claims/Yin_C_F0708_v1.md#statement) only tests the sum of errors with their actual coefficients.
+Its [independent review](../audits/reviews/Yin_R_F0712_v1.md#finding) checks the conditional median argument for the original independent letters and the separation in every allowed diagonal basis.
+For [independent signed summands](../claims/Yin_C_F0709_v1.md#statement) keep all the generators while taking both marks from a single large coefficient.
+The [independent review](../audits/reviews/Yin_R_F0713_v1.md#finding) verifies uniformity when a component vanishes, and the example at an exponentially small relative scale.
+When the components at a single pair are dependent, test the [rectangular and exterior estimates for entry vectors](../claims/Yin_C_F0710_v1.md#statement) and sample a conditional change of a large component.
 For two-point laws the [two orientations in the doubled example](../drafts/Yin_D_F0100.md#obstruction) suggest testing the actual quadratic correction before asking for cancellation on all matrices.
 The [estimate on the actual doubled example](../drafts/Yin_D_F0103.md#scope) is a working argument for odd sizes, with a specific direction on the remaining site and a conditional frequency estimate.
 Its old inverse tests and the uniformity of that estimate still need independent checking before use.

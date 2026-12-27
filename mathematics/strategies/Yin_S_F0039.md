@@ -118,7 +118,9 @@ The [comparison for scalar shifts of a signed tuple](../claims/Yin_C_F0694_v1.md
 The [sample comparison for a transpose defect of sublinear rank up to a scalar shift](../claims/Yin_C_F0698_v1.md#statement) gives the full probability and centered limits on every size for arbitrary multiplicities and extensions.
 This includes the repeated Jordan example.
 The [finite-value comparison](../claims/Yin_C_F0703_v2.md#statement) now allows any fixed number of values chosen on the sample, with arbitrary noiseless layers, multiplicities and extensions.
-Test cancellations of the transpose errors in the whole realization and sums of independent signed components with varying coefficients.
+The [test on the whole pencil](../claims/Yin_C_F0708_v1.md#statement) permits cancellation between letters within each sign.
+The [independent sum theorem](../claims/Yin_C_F0709_v1.md#statement) includes a real part at an arbitrarily small scale beside a skew symmetric part.
+Test dependent components of a single upper entry, keeping the original independent unordered pairs.
 Continue also the test of summability for two-point laws.
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.
