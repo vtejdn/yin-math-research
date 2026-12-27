@@ -822,3 +822,6 @@ Mathematical content, source inspections, finite computation limits and review r
 | [AGKP25/Yin_U001](AGKP25/Yin_U001.md#agkp25-u001) | Cuntz subequivalence, trace dimensions and the scope of Theorems A and B. |
 | [BV98b unaudited discovery overview](BV98b/readme.md#unaudited-discovery-overview) | Zalesskii's trace theorem and the idempotent conjecture for complex group rings. |
 | [BV98b/Yin_U001](BV98b/Yin_U001.md#bv98b-u001) | Corollary 1.2 for arbitrary groups, the unnormalized matrix trace and the finite-group reduction. |
+| [Pas01 unaudited discovery overview](Pas01/readme.md#unaudited-discovery-overview) | Identity traces of idempotents and nilpotents in algebraic twisted group rings. |
+| [Pas01/Yin_U001](Pas01/Yin_U001.md#pas01-u001) | Characteristic-zero scalar rationality in Theorem 5(i) and the matrix trace convention. |
+| [OP02 unaudited discovery overview](OP02/readme.md#unaudited-discovery-overview) | Cyclotomic fields for normalized class traces in twisted group algebras. |
