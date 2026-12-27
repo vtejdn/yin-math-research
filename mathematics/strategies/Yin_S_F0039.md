@@ -258,8 +258,8 @@ A counterexample has to match the full law there.
 In addition, a [single opposite pair](../claims/Yin_C_F0849_v1.md#statement) must have both positive overlap and a positive excess in its row bound, with both quantities separated from zero.
 The [independent review](../audits/reviews/Yin_R_F0853_v1.md#finding) also verifies the [two-class example](../claims/Yin_C_F0849_v1.md#example) with negative second moment difference before interpolation.
 The next bounded test uses [complementary missing tables](../drafts/Yin_D_F0132.md#scope).
-The working third moment calculation suggests that this example fails at order three and isolates a smaller interval for the mean deficit within that family.
-Verify the remaining third-order estimate against the [degree constraint](../drafts/Yin_D_F0132.md#next).
+The working third moment calculation suggests that the first two moments cannot be supplemented by the third anywhere in this complementary family.
+Verify the [proposed cubic degree estimate](../drafts/Yin_D_F0132.md#cubic) and its use in that calculation before relying on this exclusion.
 Keep the restriction to this family separate from the unrestricted table problem.
 This progress concerns necessity.
 The main almost sure question for singular evaluations still requires a bound on the unmodified samples, in particular on [the single remaining singular loss](../claims/Yin_C_F0833_v1.md#statement) in the homogeneous long chain.
