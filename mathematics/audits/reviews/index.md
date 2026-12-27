@@ -2067,6 +2067,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2088](Yin_R_A2088_v1.md#finding) | Independent review of the critical case of 65 ordinary pairs and the lengths of missing letters. | [v1](Yin_R_A2088_v1.md) |
 | [Yin_R_A2089](Yin_R_A2089_v1.md#finding) | Independent review of height gaps, sublinear support tests and finite spectra for selfadjoint powers. | [v1](Yin_R_A2089_v1.md) |
 | [Yin_R_A2090](Yin_R_A2090_v1.md#finding) | Independent review of the dichotomy for fixed immersed graphs and the uniform gap at bounded rank. | [v1](Yin_R_A2090_v1.md) |
+| [Yin_R_A2091](Yin_R_A2091_v1.md#finding) | Independent review of proper subgroups of any fixed rank bound, generating tuples and matrix consequences. | [v1](Yin_R_A2091_v1.md) |
+| [Yin_R_A2092](Yin_R_A2092_v1.md#finding) | Independent review of lifting solutions built from arbitrary powers of short periods. | [v1](Yin_R_A2092_v1.md) |
+| [Yin_R_A2093](Yin_R_A2093_v1.md#finding) | Independent review of uniform hyperbolicity and acylindricity after adjoining powers of short periods. | [v1](Yin_R_A2093_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

@@ -839,3 +839,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [NS18/Yin_U001](NS18/Yin_U001.md#ns18-u001) | Symmetric finite relations in the revised preprint and the earlier statement. |
 | [GKS94 unaudited discovery overview](GKS94/readme.md#unaudited-discovery-overview) | Interpolation of quotients of sparse polynomials and minimal presentations. |
 | [GKS94/Yin_U001](GKS94/Yin_U001.md#gks94-u001) | Graph of a normalized quotient and a missing exception in the Vandermonde test. |
+| [KS24b unaudited discovery overview](KS24b/readme.md#unaudited-discovery-overview) | Universal sentences, lifting and shortening in the density model. |
+| [KS24b/Yin_U001](KS24b/Yin_U001.md#ks24b-u001) | Which solution is lifted and the role of the density restriction. |
+| [GH19 unaudited discovery overview](GH19/readme.md#unaudited-discovery-overview) | Uniformly acylindrical families and reduction to nondivergent sequences. |
+| [GH19/Yin_U001](GH19/Yin_U001.md#gh19-u001) | Uniform actions, factorization through a limit and the shortening theorem with trivial limiting kernel. |
