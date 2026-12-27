@@ -2004,6 +2004,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2025](Yin_R_A2025_v1.md#finding) | Independent review of translated lattice boxes in Fourier supports | [v1](Yin_R_A2025_v1.md) |
 | [Yin_R_A2026](Yin_R_A2026_v1.md#finding) | Independent review of character differences and additive cancellation on abelian cosets | [v1](Yin_R_A2026_v1.md) |
 | [Yin_R_A2027](Yin_R_A2027_v1.md#finding) | Independent review of uniqueness on the given generators and descent to free factors | [v1](Yin_R_A2027_v1.md) |
+| [Yin_R_A2028](Yin_R_A2028_v1.md#finding) | Independent review of polynomial growth on every abelian coset of a rational sum | [v1](Yin_R_A2028_v1.md) |
+| [Yin_R_A2029](Yin_R_A2029_v1.md#finding) | Independent review of measurable character equations and transfers on virtually abelian cosets | [v1](Yin_R_A2029_v1.md) |
+| [Yin_R_A2030](Yin_R_A2030_v1.md#finding) | Independent review of the four-label sign and the overlap criterion | [v1](Yin_R_A2030_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

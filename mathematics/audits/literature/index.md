@@ -825,3 +825,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Pas01 unaudited discovery overview](Pas01/readme.md#unaudited-discovery-overview) | Identity traces of idempotents and nilpotents in algebraic twisted group rings. |
 | [Pas01/Yin_U001](Pas01/Yin_U001.md#pas01-u001) | Characteristic-zero scalar rationality in Theorem 5(i) and the matrix trace convention. |
 | [OP02 unaudited discovery overview](OP02/readme.md#unaudited-discovery-overview) | Cyclotomic fields for normalized class traces in twisted group algebras. |
+| [Aus13 unaudited discovery overview](Aus13/readme.md#unaudited-discovery-overview) | Measurable partial differences and zero-sum tuples on compact abelian groups. |
+| [Aus13/Yin_U001](Aus13/Yin_U001.md#aus13-u001) | Polish modules, coinduction, measurable cohomology and the untwisted Euclidean comparison. |
+| [AM13 unaudited discovery overview](AM13/readme.md#unaudited-discovery-overview) | Comparison, continuity and regularization for measurable group cohomology. |
+| [AM13/Yin_U001](AM13/Yin_U001.md#am13-u001) | Positive-degree vanishing on a compact group with a complex line as coefficients. |

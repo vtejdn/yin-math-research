@@ -1357,3 +1357,13 @@ Consumer navigation: comparison with bounded diffuse-unitary inverse-layer linea
 
 Exact source homes in [Shl00 published journal edition](../audits/literature/Shl00/readme.md#yin-journal-edition): the [normal self-adjoint CP-map correspondence \(H(B[X],\eta_X)\) and conjugate-linear-first inner product](../audits/literature/Shl00/Yin_U001.md#cp-map-bimodule-and-derivation) (Section 2.1, pp. 46--47), the [\(\eta\)-derivation \(\partial_X\) and \(\eta\)-conjugate variable \(J(X:B,\eta)\)](../audits/literature/Shl00/Yin_U001.md#eta-derivation-and-conjugate-variable) (Section 3.1, Lemma 3.2, and Definition 3.3, pp. 49--50), the [relative free Fisher information \(\Phi^*(X_1,\dots,X_n:B,\eta)\)](../audits/literature/Shl00/Yin_U001.md#relative-fisher-and-scaling-corrections) (Definition 4.1, pp. 55--56), the [CP-map Fisher information \(\Phi^*(\mu:\eta)\) and Radon--Nikodym derivative \(J(\mu:\eta)\)](../audits/literature/Shl00/Yin_U001.md#absolute-continuity-and-jones-index) (Definition 7.1, p. 71), and the [relative free entropy \(\chi^*(X_1,\dots,X_n:B,\eta)\)](../audits/literature/Shl00/Yin_U001.md#relative-free-entropy-and-applicability-boundaries) (Definition 8.1, p. 78).
 Consumer navigation: comparison with scaling-HNN covariance singularity and group relations in [Shl00-U001](../audits/literature/Shl00/Yin_U001.md#relative-free-entropy-and-applicability-boundaries) and [L94](../ledger/Yin_L_A0094_v1.md#abstract-semifir-versus-affiliated-closure).
+
+### Measurable cohomology and coinduced Polish modules
+
+The [definitions from Austin](../audits/literature/Aus13/Yin_U001.md#aus13-u001) specify convergence in probability, the inhomogeneous cochains and the quotient by measurable coboundaries.
+The [coinduction convention](../audits/literature/Aus13/Yin_U001.md#coinduction-and-shapiro) fixes both translation signs for the [character equations on abelian cosets](../claims/Yin_C_A2062_v1.md#statement).
+
+### Thickness in a lattice coset
+
+The [translated box condition](../claims/Yin_C_A2058_v1.md#statement) tests translates of every finite subset of one fixed subgroup inside one fixed coset.
+The [growth argument for rational sums](../claims/Yin_C_A2061_v1.md#statement) obtains this property on each positive-dimensional component of the algebraic closure of the support.
