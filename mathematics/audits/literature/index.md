@@ -820,3 +820,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [WW17/Yin_U001](WW17/Yin_U001.md#ww17-u001) | Definition for real and complex spaces and the construction recalled in the introduction. |
 | [AGKP25 unaudited discovery overview](AGKP25/readme.md#unaudited-discovery-overview) | Strict comparison, selflessness, rapid decay and norm ultrapowers of reduced group algebras. |
 | [AGKP25/Yin_U001](AGKP25/Yin_U001.md#agkp25-u001) | Cuntz subequivalence, trace dimensions and the scope of Theorems A and B. |
+| [BV98b unaudited discovery overview](BV98b/readme.md#unaudited-discovery-overview) | Zalesskii's trace theorem and the idempotent conjecture for complex group rings. |
+| [BV98b/Yin_U001](BV98b/Yin_U001.md#bv98b-u001) | Corollary 1.2 for arbitrary groups, the unnormalized matrix trace and the finite-group reduction. |
