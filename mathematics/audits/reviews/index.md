@@ -2936,6 +2936,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0850](Yin_R_F0850_v1.md#finding) | Independent review of the star expansion, infinitesimal test, sharp realization, finite search and perturbation radius. | [v1](Yin_R_F0850_v1.md) |
 | [Yin_R_F0851](Yin_R_F0851_v1.md#finding) | Independent review of the local four-moment estimate with three squares of each sign and the failure of every smaller order for the class. | [v1](Yin_R_F0851_v1.md) |
 | [Yin_R_F0852](Yin_R_F0852_v1.md#finding) | Independent review of the positive deficit test, complementary clique structure, fourth moment computation and row tail hypotheses. | [v1](Yin_R_F0852_v1.md) |
+| [Yin_R_F0853](Yin_R_F0853_v1.md#finding) | Independent review of the simultaneous opposite-pair tests, equality cases, row tail transfer and interpolation example. | [v1](Yin_R_F0853_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

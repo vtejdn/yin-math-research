@@ -255,7 +255,12 @@ It treats the weak and ordinary converse separately under diagonal truncation an
 Curtail equivalent reformulations.
 For three square terms of each sign, retain the original independent arrays and test variance profiles with both total deficit bounded below and the ratio \(Q/L\) in the [row condition](../claims/Yin_C_F0848_v1.md#statement) separated above \(1/2\).
 A counterexample has to match the full law there.
-Check whether the residual terms in the signed pair decomposition or the fourth moment rule out those profiles before increasing the moment order.
+In addition, a [single opposite pair](../claims/Yin_C_F0849_v1.md#statement) must have both positive overlap and a positive excess in its row bound, with both quantities separated from zero.
+The [independent review](../audits/reviews/Yin_R_F0853_v1.md#finding) also verifies the [two-class example](../claims/Yin_C_F0849_v1.md#example) with negative second moment difference before interpolation.
+The next bounded test uses [complementary missing tables](../drafts/Yin_D_F0132.md#scope).
+The working third moment calculation suggests that this example fails at order three and isolates a smaller interval for the mean deficit within that family.
+Verify the remaining third-order estimate against the [degree constraint](../drafts/Yin_D_F0132.md#next).
+Keep the restriction to this family separate from the unrestricted table problem.
 This progress concerns necessity.
 The main almost sure question for singular evaluations still requires a bound on the unmodified samples, in particular on [the single remaining singular loss](../claims/Yin_C_F0833_v1.md#statement) in the homogeneous long chain.
 
