@@ -146,7 +146,11 @@ The [equations at the remaining sites](../claims/Yin_C_F0750_v1.md#statement) no
 The response in [the dispersed observations argument](../claims/Yin_C_F0747_v1.md#statement) uses precisely this identity-drive bound.
 This proves [convergence in probability on all singular and nonsingular sizes](../claims/Yin_C_F0751_v1.md#statement) for common upper phases, arbitrary diagonal order under (D-trunc) and all strict flags.
 The [ordinary averages](../claims/Yin_C_F0751_v1.md#example) can still diverge on every odd size.
-Retain arbitrary slow Lindeberg decay, heterogeneous phases and varying diagonal effects in the [singular evaluation problem](Yin_S_F0042.md#noiseless).
+For [two real components at different scales](../claims/Yin_C_F0754_v1.md#statement) this includes all letters whose normalized covariance has a fixed positive lower bound off \(o(n^2)\) pairs, with no restriction on the orientation there.
+The same result covers approach to a line under the stated bounds after rescaling both components.
+With noise on every strict layer in the three groups, [the pair-dependent argument](../claims/Yin_C_F0761_v1.md#statement) now gives [the probability and centered limits for arbitrary Hermitian entry laws](../claims/Yin_C_F0762_v1.md#statement) under (L-off) and (D-trunc).
+This includes the actual Moore–Penrose sample at every size and makes no demand on the frequency of singular denominators.
+For [the remaining singular evaluations](Yin_S_F0042.md#noiseless) address layers with no noise in that argument and the almost sure conclusion under arbitrarily slow Lindeberg decay.
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.
 Curtail restricted mixture and logarithmically modified input cases while working on the original laws.

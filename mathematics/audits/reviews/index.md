@@ -2765,6 +2765,16 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0754](Yin_R_F0754_v1.md#finding) | Independent review of recovery of active products and sparse forces on the common ordinary set. | [v1](Yin_R_F0754_v1.md) |
 | [Yin_R_F0755](Yin_R_F0755_v1.md#finding) | Independent review of the common-phase limit with arbitrary diagonal variations and singular samples. | [v1](Yin_R_F0755_v1.md) |
 | [Yin_R_F0756](Yin_R_F0756_v1.md#finding) | Independent review of the ordered observations and exterior tests for correlated components. | [v1](Yin_R_F0756_v1.md) |
+| [Yin_R_F0757](Yin_R_F0757_v1.md#finding) | Independent review of active recovery and joint prescribed responses for the two component orders. | [v1](Yin_R_F0757_v1.md) |
+| [Yin_R_F0758](Yin_R_F0758_v1.md#finding) | Independent review of convergence under the rotated component conditions and uniformly nondegenerate planar covariances. | [v1](Yin_R_F0758_v1.md) |
+| [Yin_R_F0759](Yin_R_F0759_v1.md#finding) | Independent review of positive returns covering almost all leaves and center directions. | [v1](Yin_R_F0759_v1.md) |
+| [Yin_R_F0760](Yin_R_F0760_v1.md#finding) | Independent review of the simultaneous diagonal fit and selection of site phases. | [v1](Yin_R_F0760_v1.md) |
+| [Yin_R_F0761](Yin_R_F0761_v1.md#finding) | Independent review of the simultaneous estimate for site-dependent insertions and extractions. | [v1](Yin_R_F0761_v1.md) |
+| [Yin_R_F0762](Yin_R_F0762_v1.md#finding) | Independent review of recovery in the two orientations with arbitrary phases and noise on every layer. | [v1](Yin_R_F0762_v1.md) |
+| [Yin_R_F0763](Yin_R_F0763_v1.md#finding) | Independent review of the common channel coordinates and the degree bounds on the active maps. | [v1](Yin_R_F0763_v1.md) |
+| [Yin_R_F0764](Yin_R_F0764_v1.md#finding) | Independent review of common primary profiles and prescribed responses with arbitrary pair phases. | [v1](Yin_R_F0764_v1.md) |
+| [Yin_R_F0765](Yin_R_F0765_v1.md#finding) | Independent review of the singular sample limit at arbitrary pair phases with every strict layer noisy. | [v1](Yin_R_F0765_v1.md) |
+| [Yin_R_F0766](Yin_R_F0766_v1.md#finding) | Independent review of the singular sample limit for arbitrary Hermitian entry laws with noise on every strict layer. | [v1](Yin_R_F0766_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

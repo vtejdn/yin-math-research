@@ -421,7 +421,44 @@ Its ordinary unit disk averages diverge along those sizes.
 The result leaves arbitrary variation of the phases among pairs and full-sequence almost sure convergence open in general.
 For [two correlated components with a common rotation](../claims/Yin_C_F0752_v1.md#statement) the first observation, the estimate on both signs and the weighted exterior test use the entire pair records.
 The [independent review](../audits/reviews/Yin_R_F0756_v1.md#finding) checks that the normalization may use the joint maximum even when a component weight vanishes.
-The remaining local equations must control the second direction without dividing by the smaller weight.
+The [primary difference in both equations](../claims/Yin_C_F0753_v1.md#statement) now gives the active observations and the response on either of two drives per axis.
+The [independent review](../audits/reviews/Yin_R_F0757_v1.md#finding) checks the recurrence and the least stretch required on both sets of positions.
+The [physical limit](../claims/Yin_C_F0754_v1.md#statement) verifies those stretches by separating the real candidate vectors in each mask pool.
+The [independent review](../audits/reviews/Yin_R_F0758_v1.md#finding) checks the two tests at one exchange, including the case of arbitrarily small second weight.
+In particular a fixed positive gap between the absolute pseudovariance and one outside \(o(n^2)\) pairs suffices, allowing any orientation there.
+The conclusion under the stated component hypotheses is in probability.
+It allows other letters on individual lines with one common phase per letter.
+
+For phases varying among pairs, the [return estimate for almost all leaves](../claims/Yin_C_F0755_v1.md#statement) supplies observations on a common member with a bounded number of possible replacements.
+The [independent review](../audits/reviews/Yin_R_F0759_v1.md#finding) checks the simultaneous representation of the center vectors and the exposure on the two cuts.
+To use this estimate one needs the prescribed dependence on the center even at pairs that were never marked.
+The [joint linear fit](../claims/Yin_C_F0756_v1.md#statement) follows an entire combination of signed transpose differences with a free fitted diagonal.
+The [independent review](../audits/reviews/Yin_R_F0760_v1.md#finding) checks the linear dependence on the threshold without a lower bound for the limiting coefficient matrix.
+With [deterministic site multipliers](../claims/Yin_C_F0757_v1.md#statement) the simultaneous stack estimate does not need finitely many distinct site values.
+The [independent review](../audits/reviews/Yin_R_F0761_v1.md#finding) verifies both Gaussian widths and the source and adjoint on the enlarged kernel spaces.
+For arbitrary pair phases, zero diagonal and noise on every strict layer, [the two measured equations](../claims/Yin_C_F0758_v1.md#statement) give linear precision on both paths and sparse forces.
+The [independent review](../audits/reviews/Yin_R_F0762_v1.md#finding) verifies that each remaining root controls all ordinary sites, with sublinear root exceptions allowed for each solution.
+The [common coordinates](../claims/Yin_C_F0759_v1.md#statement) then keep the spectral degree bounded after choosing the reference.
+The [independent review](../audits/reviews/Yin_R_F0763_v1.md#finding) distinguishes the explicit site changes and fixed reference lists from the local inverse expressions used only for the path identities.
+The [two prescribed responses](../claims/Yin_C_F0760_v1.md#statement) test the original letter and the scaled second orientation together.
+The [independent review](../audits/reviews/Yin_R_F0764_v1.md#finding) checks that the grouped primary changes share one representation and that an interpolated change uses the actual increments.
+On [arbitrary pair-dependent lines with zero diagonal](../claims/Yin_C_F0761_v1.md#statement), use the scaled estimate from the **same exchange** to replace the ratio of the two increments by the site ratio in the direct reading.
+This gives a common dependence on the center even at the pairs not selected for exchange.
+The [independent review](../audits/reviews/Yin_R_F0765_v1.md#finding) checks both endpoint transfers and the determinant comparison through all sizes.
+The result is in probability for every realization with noise on every strict layer.
+For [arbitrary entry laws under (L-off) and (D-trunc)](../claims/Yin_C_F0762_v1.md#statement), use deterministic medians only to validate the rank comparison.
+Each actual exchange uses its own pair of increments.
+The drift absorbs both the small diagonal on ordinary sites and the fitted diagonal in the signed difference.
+The [independent review](../audits/reviews/Yin_R_F0766_v1.md#finding) verifies these three uses and the retention of all original diagonal outliers in the actual kernel and determinant.
+This gives weak convergence in probability, convergence of the mean probabilities and convergence of all finite centered disk norms in every positive finite moment when every strict layer in the three groups carries noise.
+
+The absence of noise on a strict layer obstructs two separate steps of this proof.
+On a layer with drift one and no noise every sum in [the identity (23)](../claims/Yin_C_F0759_v1.md#frames) is zero.
+The noise maps on the full dual in [the two measured equations](../claims/Yin_C_F0758_v1.md#transport) can also lose joint injectivity.
+The [first noise power](../claims/Yin_C_F0688_v1.md#pair) avoids the full dual in part of the transfer, but can exclude the identity required in [the evaluation of the bilinear form at the identity](../claims/Yin_C_F0758_v1.md#full).
+In particular a larger observation set or a smaller error in the fit does not suffice by itself.
+Keep the last physical letter when crossing a layer without noise and test the extra force at that letter.
+
 The [uniform alternative](../drafts/Yin_D_F0111.md#scope) is a working proposal for a family of parameters with an arbitrary predicted space.
 At smaller degrees the rectangular estimate still needs a quantitative gain over the cost of the input parameters.
 A separate possibility is to choose a larger family of primary changes without increasing the number of specified secondary leaves.
