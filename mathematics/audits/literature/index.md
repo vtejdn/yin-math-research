@@ -831,3 +831,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [AM13/Yin_U001](AM13/Yin_U001.md#am13-u001) | Positive-degree vanishing on a compact group with a complex line as coefficients. |
 | [KP23 unaudited discovery overview](KP23/readme.md#unaudited-discovery-overview) | Almost invariant subspaces, invariant sets and linear operators. |
 | [KP23/Yin_U001](KP23/Yin_U001.md#kp23-u001) | Scope of the orbit bounds and a subtraction in the graph lemma of the preprint. |
+| [Ber18 unaudited discovery overview](Ber18/readme.md#unaudited-discovery-overview) | Strong inner inverses of linear maps and the free inverse monoid. |
+| [Ber18/Yin_U001](Ber18/Yin_U001.md#ber18-u001) | Relations on two generators and the question about existence in all Pierce stalks. |
+| [Tsa23 unaudited discovery overview](Tsa23/readme.md#unaudited-discovery-overview) | Small graphs generating subgroups in the Gromov density model. |
+| [Tsa23/Yin_U001](Tsa23/Yin_U001.md#tsa23-u001) | Embedding hypotheses and a rank qualification in the second preprint version. |
+| [NS18 unaudited discovery overview](NS18/readme.md#unaudited-discovery-overview) | Regular powers, cleanness and simultaneous inner inverses. |
+| [NS18/Yin_U001](NS18/Yin_U001.md#ns18-u001) | Symmetric finite relations in the revised preprint and the earlier statement. |
