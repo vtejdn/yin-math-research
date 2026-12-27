@@ -2101,6 +2101,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2122](Yin_R_A2122_v1.md#finding) | Independent review of triangular changes of signed incidence equations | [v1](Yin_R_A2122_v1.md) |
 | [Yin_R_A2123](Yin_R_A2123_v1.md#finding) | Independent review of path products with a fixed excess count | [v1](Yin_R_A2123_v1.md) |
 | [Yin_R_A2124](Yin_R_A2124_v1.md#finding) | Independent review of long identical returns and harmonic sums | [v1](Yin_R_A2124_v1.md) |
+| [Yin_R_A2125](Yin_R_A2125_v1.md#finding) | Independent review of singular distributions on a product of two subgroups | [v1](Yin_R_A2125_v1.md) |
+| [Yin_R_A2126](Yin_R_A2126_v1.md#finding) | Independent review of long progressions and loss of rank on subgroup products | [v1](Yin_R_A2126_v1.md) |
+| [Yin_R_A2127](Yin_R_A2127_v1.md#finding) | Independent review of products at each threshold and the forest criterion | [v1](Yin_R_A2127_v1.md) |
+| [Yin_R_A2128](Yin_R_A2128_v1.md#finding) | Independent review of Fourier multipliers and transfer on unions of double cosets | [v1](Yin_R_A2128_v1.md) |
+| [Yin_R_A2129](Yin_R_A2129_v1.md#finding) | Independent review of integrability on both sides of finite sums of double cosets | [v1](Yin_R_A2129_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
