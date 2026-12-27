@@ -2931,6 +2931,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0845](Yin_R_F0845_v1.md#finding) | Independent review of the two mixed forms on disjoint lists, retained eigenspaces, uniform contraction and limiting comparisons. | [v1](Yin_R_F0845_v1.md) |
 | [Yin_R_F0846](Yin_R_F0846_v1.md#finding) | Independent review of the indefinite quadratic converse, tangent estimate, scalar constraint, uniform continuation and stated array hypotheses. | [v1](Yin_R_F0846_v1.md) |
 | [Yin_R_F0847](Yin_R_F0847_v1.md#finding) | Independent review of the variance table reduction, mixed product isolation, truncation, varying-table realization and size bounds at each tolerance. | [v1](Yin_R_F0847_v1.md) |
+| [Yin_R_F0848](Yin_R_F0848_v1.md#finding) | Independent review of unitary word coefficients, separate linear terms, the constrained derivative and the transfer without a band assumption. | [v1](Yin_R_F0848_v1.md) |
+| [Yin_R_F0849](Yin_R_F0849_v1.md#finding) | Independent review of every sign pattern on up to five quadratic letters, with the marginal bound clarified after (4), spectral test and matrix extensions. | [v1](Yin_R_F0849_v1.md) |
+| [Yin_R_F0850](Yin_R_F0850_v1.md#finding) | Independent review of the star expansion, infinitesimal test, sharp realization, finite search and perturbation radius. | [v1](Yin_R_F0850_v1.md) |
+| [Yin_R_F0851](Yin_R_F0851_v1.md#finding) | Independent review of the local four-moment estimate with three squares of each sign and the failure of every smaller order for the class. | [v1](Yin_R_F0851_v1.md) |
+| [Yin_R_F0852](Yin_R_F0852_v1.md#finding) | Independent review of the positive deficit test, complementary clique structure, fourth moment computation and row tail hypotheses. | [v1](Yin_R_F0852_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

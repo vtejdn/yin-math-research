@@ -222,6 +222,27 @@ This excludes any positive overlap of a fixed band with the retained row varianc
 The [independent review](../audits/reviews/Yin_R_F0847_v1.md#finding) also verifies the [realization on changing tables](../claims/Yin_C_F0843_v1.md#realization) and the [site bound at each tolerance](../claims/Yin_C_F0843_v1.md#finite).
 Consequently the deterministic implications in the constrained pole test can be applied without the extra band condition.
 For coefficient matrices not covered by the pole or degree tests, the unknowns in the converse can now be taken to be symmetric variance tables alone.
+
+The [unitary coefficient theorem](../claims/Yin_C_F0844_v1.md#statement) combines the constrained argument with this reduction.
+It includes separate linear letters of arbitrary weights and permits zero diagonal coefficients on mixed letters.
+The [independent review](../audits/reviews/Yin_R_F0848_v1.md#finding) checks the cancellation in each pairing and the extra nonnegative form in the derivative.
+For [up to five quadratic letters](../claims/Yin_C_F0845_v1.md#statement), all Hermitian scalar coefficient matrices now pass, with the same extension to matrix coefficients and disjoint linear terms.
+This conclusion covers arbitrary mixed coefficients in the homogeneous quadratic, and allows a uniform perturbation of all word coefficients.
+The [independent review of the five-letter argument](../audits/reviews/Yin_R_F0849_v1.md#finding) checks the marginal probability estimate and the pole inequality on the actual set of positive limiting shares.
+Linear terms on those same letters remain subject to the stated scope of each result.
+
+For the [finite search for a uniform estimate](../claims/Yin_C_F0846_v1.md#certificate), first separate zero from the [convex hull of the normalized small losses](../claims/Yin_C_F0846_v1.md#stars).
+The [independent review](../audits/reviews/Yin_R_F0850_v1.md#finding) covers realization of every direction and the explicit perturbation radius.
+With algebraic scalar coefficients this gives a terminating search on the five-letter homogeneous class, since the finite order bound is proved there.
+Do not infer termination on a failed test of the converse.
+
+In the three-positive and three-negative case, [four moments separate all sufficiently small deficits](../claims/Yin_C_F0847_v1.md#statement), even with linear and mixed terms.
+The only directions surviving the second moment calculation have three equal coefficients of one sign and no other term on those letters.
+The [independent review](../audits/reviews/Yin_R_F0851_v1.md#finding) checks that the fourth cumulant differences have the same strict sign on all those directions.
+The first three differences can cancel.
+At a positive limiting deficit the [sum over the nine opposite pairs](../claims/Yin_C_F0848_v1.md#quadratic) gives a second region where four moments suffice.
+The [independent review of the positive deficit test](../audits/reviews/Yin_R_F0852_v1.md#finding) checks the rigidity of the two complementary cliques, their fourth moment \(303/4\) against the full value \(78\), and the passage to the row tails.
+
 To test a proposed finite profile in any degree, the [word path calculation](../claims/Yin_C_F0824_v1.md#statement) bounds the required comparison by \(4^d\) moments, with \(d\) determined by the two lists of matrix states and site classes.
 Its [independent review](../audits/reviews/Yin_R_F0828_v1.md#finding) checks the order argument and realizations of all the variance deficits with exact upper variances.
 Under the [matrix coefficient condition](../claims/Yin_C_F0825_v1.md#condition) there is a finite decision for each active letter by testing all deletions of letters having square terms.
@@ -232,7 +253,11 @@ No stopping bound for this hierarchy is known here.
 [Yin_C_F0543_v1](../claims/Yin_C_F0543_v1.md#statement), checked in [Yin_R_F0546_v1](../audits/reviews/Yin_R_F0546_v1.md#finding), extends the coefficient classification to every fixed nonnormal matrix or scalar polynomial, allowing an unbounded search over sizes at each tolerance.
 It treats the weak and ordinary converse separately under diagonal truncation and identifies them under bounded raw diagonal second moments on average.
 Curtail equivalent reformulations.
-For the remaining quadratics outside these coefficient tests, distinguish lost variance in several square letters using more of the spectral law.
+For three square terms of each sign, retain the original independent arrays and test variance profiles with both total deficit bounded below and the ratio \(Q/L\) in the [row condition](../claims/Yin_C_F0848_v1.md#statement) separated above \(1/2\).
+A counterexample has to match the full law there.
+Check whether the residual terms in the signed pair decomposition or the fourth moment rule out those profiles before increasing the moment order.
+This progress concerns necessity.
+The main almost sure question for singular evaluations still requires a bound on the unmodified samples, in particular on [the single remaining singular loss](../claims/Yin_C_F0833_v1.md#statement) in the homogeneous long chain.
 
 ## Evidence Pointers
 
