@@ -130,6 +130,10 @@ The [two-point test](../claims/Yin_C_F0719_v1.md#limit) obstructs a uniform argu
 The [full equations](../claims/Yin_C_F0724_v1.md#statement) control the omitted sites before testing the old equations.
 The [count of failed site and level pairs](../claims/Yin_C_F0725_v1.md#statement) permits arbitrary supports and all flags in the signed fluctuation regime.
 For example it proves almost sure convergence on centered standardized Bernoulli letters with zero diagonals and parameters in \([n^{-1+\delta},1/2]\) for any fixed \(0<\delta<1\), even varying by position.
+For arbitrary flags in probability the [two end intervals](../claims/Yin_C_F0726_v1.md#statement) allow any one phase per letter at each size when all but a vanishing fraction of diagonal entries share one value in that letter.
+The [two-component comparison](../claims/Yin_C_F0728_v1.md#statement) and [rotating directions](../claims/Yin_C_F0732_v1.md#statement) give the almost sure conclusion with zero diagonals and the stated covariance and fluctuation bounds on the retained real coordinates.
+The latter includes a single upper line approaching an axis at an arbitrary rate.
+For the same class, [a single large eigenvalue](../claims/Yin_C_F0732_v1.md#example) can make the ordinary disk averages diverge even with a bounded free expression.
 Retain arbitrary slow Lindeberg decay, heterogeneous phases and varying diagonal effects in the [singular evaluation problem](Yin_S_F0042.md#noiseless).
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.

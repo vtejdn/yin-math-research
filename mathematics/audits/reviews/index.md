@@ -2714,6 +2714,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0727](Yin_R_F0727_v1.md#finding) | Independent review of the signed rank theorem with arbitrary diagonal corrections and all strict factors. | [v1](Yin_R_F0727_v1.md) |
 | [Yin_R_F0728](Yin_R_F0728_v1.md#finding) | Independent review of the full equations for sparse signed arrays and the conditional fluctuation test. | [v1](Yin_R_F0728_v1.md) |
 | [Yin_R_F0729](Yin_R_F0729_v1.md#finding) | Independent review of the simultaneous site and level count and the signed theorem for unrestricted supports. | [v1](Yin_R_F0729_v1.md) |
+| [Yin_R_F0730](Yin_R_F0730_v1.md#finding) | Independent review of the common phase comparison including noiseless factors and one prevalent diagonal shift. | [v1](Yin_R_F0730_v1.md) |
+| [Yin_R_F0731](Yin_R_F0731_v1.md#finding) | Independent review of the simultaneous prescription for dependent components on shrinking disks. | [v1](Yin_R_F0731_v1.md) |
+| [Yin_R_F0732](Yin_R_F0732_v1.md#finding) | Independent review of the almost sure comparison with dependent components and arbitrary relative component scales. | [v1](Yin_R_F0732_v1.md) |
+| [Yin_R_F0733](Yin_R_F0733_v1.md#finding) | Independent review of the common inverse for compact systems on ordered sites. | [v1](Yin_R_F0733_v1.md) |
+| [Yin_R_F0734](Yin_R_F0734_v1.md#finding) | Independent review of the common interior recovery and full-square test with both orders of real entry vectors. | [v1](Yin_R_F0734_v1.md) |
+| [Yin_R_F0735](Yin_R_F0735_v1.md#finding) | Independent review of the simultaneous disk prescription for both orders with rotating components. | [v1](Yin_R_F0735_v1.md) |
+| [Yin_R_F0736](Yin_R_F0736_v1.md#finding) | Independent review of the almost sure limit with rotating components and the zero-diagonal failure of ordinary log potential convergence. | [v1](Yin_R_F0736_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

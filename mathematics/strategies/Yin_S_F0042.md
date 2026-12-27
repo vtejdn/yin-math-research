@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the full equations under dependent signed components and reach sparser entries without a fixed power of the average degree. |
+| priority | Test singular samples at subpower average degree and with directions or diagonal values varying by position. |
 | parent | [Planar convergence and the prescribed-level obstruction](Yin_S_F0039.md#structural-separation-of-planar-and-prescribed-level-problems) |
 
 ## Why the singular sizes require a separate comparison
@@ -346,15 +346,31 @@ The [ordered observation and response](../claims/Yin_C_F0718_v1.md#statement) re
 The [independent review](../audits/reviews/Yin_R_F0722_v1.md#finding) checks the rank paid for the omitted output rows and the reverse average.
 The [common direction estimate](../claims/Yin_C_F0720_v1.md#statement) allows the weights to vary among centers and uses just one tuple of probes after full recovery at a prescribed level.
 Its [independent review](../audits/reviews/Yin_R_F0724_v1.md#finding) requires the contraction identity on every selected leaf even if its edge to the chosen common center was never marked.
-For a simultaneous recovery in an entire family, the [working calculation on ordered systems](../drafts/Yin_D_F0112.md#scope) leaves a restriction on unbounded inputs in the finite systems.
+The [separate projected scalar calculation](../drafts/Yin_D_F0112.md#scalar) is a working alternative after the old output projection has been fixed.
 The [second scale for the ordered equations](../claims/Yin_C_F0721_v1.md#statement) gives recovery on all ordinary sites using regular rows in the last step.
 The [independent review](../audits/reviews/Yin_R_F0725_v1.md#finding) checks both directions separately at equality and the dependence of the admissible irregular fraction on the desired tolerances.
 This proves the [probability limit for one common upper phase per letter](../claims/Yin_C_F0722_v1.md#statement) when every strict factor carries noise.
 The [independent review](../audits/reviews/Yin_R_F0726_v1.md#finding) includes the [nonnormal sample with singular odd denominators](../claims/Yin_C_F0722_v1.md#example).
 For the [signed rank condition with arbitrary real diagonal shifts](../claims/Yin_C_F0723_v1.md#statement) every strict flag is allowed.
 Its [independent review](../audits/reviews/Yin_R_F0727_v1.md#finding) checks the contracted terminal indices, simultaneous choice at the center and the recovery of each prescribed direction.
+The [two-order theorem with noiseless factors](../claims/Yin_C_F0726_v1.md#statement) gives convergence in probability for a common upper phase on each letter and one prevalent diagonal value per letter.
+Its [independent review](../audits/reviews/Yin_R_F0730_v1.md#finding) checks the repeated-color identity and recovery in both directions from the two ends.
+The [simultaneous disk prescription](../claims/Yin_C_F0727_v1.md#prescription) treats the responses for two dependent real components on each axis as one column.
+The [independent review](../audits/reviews/Yin_R_F0731_v1.md#finding) checks its full force conditions and the level count.
+This proves [almost sure convergence for dependent components](../claims/Yin_C_F0728_v1.md#statement) at arbitrary relative weights under the normalized fluctuation and covariance assumptions with zero diagonals.
+Its [independent review](../audits/reviews/Yin_R_F0732_v1.md#finding) checks the two replacements and the relative area after choosing leaves.
+For rotating directions the [finite systems on ordered sites](../claims/Yin_C_F0729_v1.md#statement) give a common recovery space even for unbounded input coordinates.
+The [independent review](../audits/reviews/Yin_R_F0733_v1.md#finding) checks the rank test with added Gaussian sources.
+Use [the two estimates for ordered real vectors](../claims/Yin_C_F0730_v1.md#statement) separately.
+The [independent review](../audits/reviews/Yin_R_F0734_v1.md#finding) checks the common space on the interior and the unprojected estimate on the full square with zero additional observation space.
+The [prescription for the two orders](../claims/Yin_C_F0731_v1.md#statement) uses the latter to recover the Gaussian coefficients and then tests successive intervals at both ends.
+Its [independent review](../audits/reviews/Yin_R_F0735_v1.md#finding) checks the use of full forces, the middle half for the primary and secondary sites, and the rank count on disks of radius at least \(n^{-1/4}\).
+The [almost sure comparison with rotating phases](../claims/Yin_C_F0732_v1.md#statement) applies on both one and two directions per letter under the zero diagonal and fluctuation hypotheses.
+Its [independent review](../audits/reviews/Yin_R_F0736_v1.md#finding) includes the [divergence of the uncentered disk averages](../claims/Yin_C_F0732_v1.md#example) with a singular triangular denominator, bounded raw entries and bounded free output.
 The [uniform alternative](../drafts/Yin_D_F0111.md#scope) is a working proposal for a family of parameters with an arbitrary predicted space.
-Test the full equations first with the actual dependent components, keeping the ordered case with noiseless layers separate from a positive covariance test.
+At smaller degrees test whether a larger family of primary changes can be chosen without increasing the number of specified secondary leaves.
+The exceptional centers for a prescribed primary list can depend on that list.
+Control this dependence before using a different list at each member.
 [The two orientations in the doubled example](../drafts/Yin_D_F0100.md#obstruction) suggest testing the actual quadratic correction before asking for cancellation on all matrices.
 The [estimate on the actual doubled example](../drafts/Yin_D_F0103.md#scope) is a working argument for odd sizes, with a specific direction on the remaining site and a conditional frequency estimate.
 Its old inverse tests and the uniformity of that estimate still need independent checking before use.
