@@ -2783,6 +2783,16 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0764](Yin_R_F0764_v1.md#finding) | Independent review of common primary profiles and prescribed responses with arbitrary pair phases. | [v1](Yin_R_F0764_v1.md) |
 | [Yin_R_F0765](Yin_R_F0765_v1.md#finding) | Independent review of the singular sample limit at arbitrary pair phases with every strict layer noisy. | [v1](Yin_R_F0765_v1.md) |
 | [Yin_R_F0766](Yin_R_F0766_v1.md#finding) | Independent review of the singular sample limit for arbitrary Hermitian entry laws with noise on every strict layer. | [v1](Yin_R_F0766_v1.md) |
+| [Yin_R_F0767](Yin_R_F0767_v1.md#finding) | Independent review of simultaneous matrix restrictions, diagonal readings and masked Gaussian tests. | [v1](Yin_R_F0767_v1.md) |
+| [Yin_R_F0768](Yin_R_F0768_v1.md#finding) | Independent review of the exterior estimate with prescribed matrices acting on whole random columns. | [v1](Yin_R_F0768_v1.md) |
+| [Yin_R_F0769](Yin_R_F0769_v1.md#finding) | Independent review of correction equations on overlapping site spaces and the polynomial evaluation count. | [v1](Yin_R_F0769_v1.md) |
+| [Yin_R_F0770](Yin_R_F0770_v1.md#finding) | Independent review of first-power comparisons at arbitrary strict flags with missing observations. | [v1](Yin_R_F0770_v1.md) |
+| [Yin_R_F0771](Yin_R_F0771_v1.md#finding) | Independent review of the reference coordinates through strict layers with and without noise. | [v1](Yin_R_F0771_v1.md) |
+| [Yin_R_F0772](Yin_R_F0772_v1.md#finding) | Independent review of physical terminal letters and all ordinary sites under separate phase norm bounds. | [v1](Yin_R_F0772_v1.md) |
+| [Yin_R_F0773](Yin_R_F0773_v1.md#finding) | Independent review of the singular sample limit under phase norm bounds with arbitrary strict flags. | [v1](Yin_R_F0773_v1.md) |
+| [Yin_R_F0774](Yin_R_F0774_v1.md#finding) | Independent review of the conditional rectangular estimate with a contraction selected using the tested entries. | [v1](Yin_R_F0774_v1.md) |
+| [Yin_R_F0775](Yin_R_F0775_v1.md#finding) | Independent review of matrix restrictions modulo arbitrary diagonal terms and the joint continuous choice. | [v1](Yin_R_F0775_v1.md) |
+| [Yin_R_F0776](Yin_R_F0776_v1.md#finding) | Independent review of terminal readings under the squared-difference direction law. | [v1](Yin_R_F0776_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

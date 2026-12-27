@@ -201,6 +201,9 @@ The endpoint concerns the first equations in that implementation.
 
 The [quadratic invariant on a secondary star](../claims/Yin_C_F0662_v1.md#statement) obstructs a deduction of two vanishing responses from rank and prescribed assignments alone.
 The [independent review](../audits/reviews/Yin_R_F0666_v1.md#finding) checks the embedding at a constant triangular block, outside the target on a nonconstant type.
+The [Gram matrix test for simultaneous changes](../drafts/Yin_D_F0124.md#returns) is an unreviewed extension to events of nonsummable mass.
+It uses several stars and retains the [restriction to the constant triangular block](../drafts/Yin_D_F0124.md#scope-limit).
+Any use against the spectral question must address the nonconstant targets or the event of spectral failure itself.
 The [positive return comparison](../claims/Yin_C_F0664_v1.md#statement) now gives convergence in probability through all fixed extensions without first matching, under either pairwise separation on the nonconstant types or the indicated signs on all active letters.
 The extra two leaf equations use a reverse exchange at the alternative.
 The [independent review](../audits/reviews/Yin_R_F0668_v1.md#finding) checks both the uniform average over these exchanges and the transfer using an arbitrary successful half of the probe tuples.
@@ -458,6 +461,43 @@ The noise maps on the full dual in [the two measured equations](../claims/Yin_C_
 The [first noise power](../claims/Yin_C_F0688_v1.md#pair) avoids the full dual in part of the transfer, but can exclude the identity required in [the evaluation of the bilinear form at the identity](../claims/Yin_C_F0758_v1.md#full).
 In particular a larger observation set or a smaller error in the fit does not suffice by itself.
 Keep the last physical letter when crossing a layer without noise and test the extra force at that letter.
+
+<a id="terminal"></a>
+### The physical last letter and layers without noise
+
+The [first-power comparison](../claims/Yin_C_F0766_v1.md#statement) now applies directly to the original entry laws, including all constant extensions, and to an observation missing a sufficiently small fixed fraction.
+The [independent review](../audits/reviews/Yin_R_F0770_v1.md#finding) checks the linear precision and the localized inverse on the minimal system with its scalar observation.
+It gives the required identity at the last physical letter on almost all pairs.
+For [the reverse map at an arbitrary site](../claims/Yin_C_F0767_v1.md#reverse) border the physical drift by the input read on the noisy layers and its flip.
+On a layer without noise this square reduces to the invertible drift.
+The [independent review](../audits/reviews/Yin_R_F0771_v1.md#finding) verifies the right inverse on the noisy part and the common degree bound under the stated assumptions on the terminal blocks.
+Under [separate phase norm bounds](../claims/Yin_C_F0768_v1.md#statement) the physical equation retains its original last noise and gives every ordinary site and the indicated sparse sources.
+The [independent review](../audits/reviews/Yin_R_F0772_v1.md#finding) checks the two ranges of the exterior test and the example with unboundedly many different phase columns.
+For [arbitrary flags under those phase bounds](../claims/Yin_C_F0769_v1.md#statement) this proves weak convergence in probability of the original singular samples, convergence of their mean probabilities and convergence of the centered local norms in all positive finite moments.
+The [independent review](../audits/reviews/Yin_R_F0773_v1.md#finding) confirms that the two corrections use the same exchange and checks the volume at all strict layers.
+Here the diagonal is zero.
+
+A phase discrepancy supported even on a matching can violate the separate norm bounds.
+For a sparse set of exceptional pairs with no degree bound, substitute the physical equation until its last term has reached the stable noise ideal.
+Use the [matrix restriction](../claims/Yin_C_F0763_v1.md#statement) to compare a whole matrix acting on each random column, with the right projection used only to read a diagonal.
+The [independent review](../audits/reviews/Yin_R_F0767_v1.md#finding) verifies that a zero diagonal alone does not permit the two contributions to be separated.
+The [column estimate](../claims/Yin_C_F0764_v1.md#statement) permits an omission common to different changes in the first range.
+The [independent review](../audits/reviews/Yin_R_F0768_v1.md#finding) checks the second range and the additional Gaussian probes for one sampled member.
+When the corrections overlap, the [site spaces and polynomial count](../claims/Yin_C_F0765_v1.md#statement) permit testing disjoint triples without requiring disjoint correction supports.
+The [independent review](../audits/reviews/Yin_R_F0769_v1.md#finding) requires nonzero triple sums and joint differential independence at the evaluation points.
+The sparse forces still require a prescription using those same corrected terminals.
+
+For a coefficient space depending on the unexposed entries one must account for the restoration of the exterior inputs in the original equation.
+The [conditional test using the restoration cost](../claims/Yin_C_F0770_v1.md#statement) permits an operator selected using the rectangle in the lower bound.
+The [independent review](../audits/reviews/Yin_R_F0774_v1.md#finding) checks the finite parameter count and points out that terms using intermediate sites of the tested support still need separate control.
+The [matrix restriction modulo arbitrary diagonals](../claims/Yin_C_F0771_v1.md#statement) gives a sufficient singular count after removing scalar components from the columns.
+The [independent review](../audits/reviews/Yin_R_F0775_v1.md#finding) checks the same conclusion under continuous dependence on the right contraction.
+Keep the distinction between the singular count, the error in the original equations and the choice of a common omission before the remaining changes.
+The [weighted last direction](../claims/Yin_C_F0772_v1.md#statement) now gives a reading on most sites with small exceptional mass for the squared-difference law, for arbitrary upper entries and all strict layers.
+The [independent review](../audits/reviews/Yin_R_F0776_v1.md#finding) checks the conditional candidate distribution and the application on the first noise power.
+For sign and site ratios outside \(o(n^2)\) pairs it gives every regular final site.
+For the other laws the remaining question is how to recover the ordinary and sparse readings while respecting that exceptional mass, including a common choice of the retained inputs for all changes used in the derivative comparison.
+
 
 The [uniform alternative](../drafts/Yin_D_F0111.md#scope) is a working proposal for a family of parameters with an arbitrary predicted space.
 At smaller degrees the rectangular estimate still needs a quantitative gain over the cost of the input parameters.

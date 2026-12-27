@@ -150,7 +150,10 @@ For [two real components at different scales](../claims/Yin_C_F0754_v1.md#statem
 The same result covers approach to a line under the stated bounds after rescaling both components.
 With noise on every strict layer in the three groups, [the pair-dependent argument](../claims/Yin_C_F0761_v1.md#statement) now gives [the probability and centered limits for arbitrary Hermitian entry laws](../claims/Yin_C_F0762_v1.md#statement) under (L-off) and (D-trunc).
 This includes the actual Moore–Penrose sample at every size and makes no demand on the frequency of singular denominators.
-For [the remaining singular evaluations](Yin_S_F0042.md#noiseless) address layers with no noise in that argument and the almost sure conclusion under arbitrarily slow Lindeberg decay.
+For all strict flags with zero diagonal, [a separate bound on the scalar phase spaces](../claims/Yin_C_F0769_v1.md#statement) suffices for the same probability and centered limits.
+The bound permits [arbitrarily small discrepancies in infinitely many column patterns](../claims/Yin_C_F0768_v1.md#example).
+For [the remaining singular evaluations](Yin_S_F0042.md#terminal) keep the last physical letter when passing through a layer without noise.
+Test also the almost sure conclusion under arbitrarily slow Lindeberg decay.
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.
 Curtail restricted mixture and logarithmically modified input cases while working on the original laws.
