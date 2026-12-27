@@ -2696,6 +2696,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0718](Yin_R_F0718_v1.md#finding) | Independent review of the loss of the two uniform observation estimates as covariance degenerates. | [v1](Yin_R_F0718_v1.md) |
 | [Yin_R_F0719](Yin_R_F0719_v1.md#finding) | Independent review of the simultaneous prescription and almost sure Moore–Penrose comparison on bounded signed arrays. | [v1](Yin_R_F0719_v1.md) |
 | [Yin_R_F0720](Yin_R_F0720_v1.md#finding) | Independent review of the positive return selection and recovery with the exposed prediction space. | [v1](Yin_R_F0720_v1.md) |
+| [Yin_R_F0721](Yin_R_F0721_v1.md#finding) | Independent review of the rectangular estimate with ordered coefficients and a prescribed space of translations. | [v1](Yin_R_F0721_v1.md) |
+| [Yin_R_F0722](Yin_R_F0722_v1.md#finding) | Independent review of recovery and identity prescription at a prescribed parameter for the two ordered lists. | [v1](Yin_R_F0722_v1.md) |
+| [Yin_R_F0723](Yin_R_F0723_v1.md#finding) | Independent review of the sparse signed sufficient conditions and the limitations of uniform tests on two-point rows. | [v1](Yin_R_F0723_v1.md) |
+| [Yin_R_F0724](Yin_R_F0724_v1.md#finding) | Independent review of the common direction and derivative implication at a prescribed level. | [v1](Yin_R_F0724_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

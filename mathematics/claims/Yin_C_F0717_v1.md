@@ -307,7 +307,7 @@ It gives the stated inverse outside at most \(\theta n\) sites.
 
 ## Current assessment
 
-[Selected decision](#decision-ordered-coefficients-candidate)
+[Selected decision](#decision-ordered-coefficients-reviewed)
 
 ## Assessment history
 
@@ -337,3 +337,31 @@ It gives the stated inverse outside at most \(\theta n\) sites.
 | dependency | [the projection of the old equations](Yin_C_F0700_v1.md#old) | Old projections and the trace comparison adapted in (9)–(10). |
 | dependency | [the Gaussian comparison and lower tail test](Yin_C_F0700_v1.md#cross) | Realification and fixed-accuracy row coupling. |
 | dependency | [the common inverse row argument](Yin_C_F0700_v1.md#inverse) | Order statistic and simultaneous inverse outside the small set. |
+
+### Decision ordered-coefficients-reviewed
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-27T08:32 |
+| status | proved |
+| reason | The independent review verifies the rank margin on cells of fixed rank, the cap using either triangle, the rank and trace costs of the old projection and the conditional Gaussian comparison. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Ordered array](#statement) | Both bounds under (1), separate injective stacks and the prescribed tests. |
+| argument | [Proof](#argument) | Whole proof for upper and lower coefficients in increasing order of the sites. |
+| support | [Largest inputs](#cap) | Each direction sees the input uniformly on the opposite half. |
+| support | [Cell ranks](#planes) | Fixed grid and choice of cross columns. |
+| support | [Projection](#old) | Truncation of old triangles, small edge intervals and passage to the noise. |
+| support | [Cross rows](#cross) | Covariance, coupling and recovery. |
+| support | [singular evaluations](../tasks/Yin_T_F0012_v4.md#axis-b-operators) | Use for a pair of conjugate orientations. |
+| support | [(L-off)](../tasks/Yin_T_F0013_v2.md#input-model) | Independent centered strict upper entries with unit raw second moment and the averaged tail condition. |
+| dependency | [linear inverse outside \(\theta n\) sites](Yin_C_F0700_v1.md#statement) | Norm and meaning of the inverse on the measured image. |
+| dependency | [uniform marginal estimates](Yin_C_F0399_v1.md#proof) | Clipped norms and singular counts on both triangles. |
+| dependency | [the proof with specified lists](Yin_C_F0700_v1.md#cap) | Conditional parameters and size allowances in the large-coordinate reduction. |
+| dependency | [the copied-row count](Yin_C_F0428_v1.md#rows) | Independent copies with real linear row tests. |
+| dependency | [the selection by covariances](Yin_C_F0700_v1.md#planes) | Nets for a small union of groups with the same covariance lower bounds. |
+| dependency | [the projection of the old equations](Yin_C_F0700_v1.md#old) | Old projections and the trace comparison adapted in (9)–(10). |
+| dependency | [the Gaussian comparison and lower tail test](Yin_C_F0700_v1.md#cross) | Realification and fixed-accuracy row coupling. |
+| dependency | [the common inverse row argument](Yin_C_F0700_v1.md#inverse) | Order statistic and simultaneous inverse outside the small set. |
+| review | [Independent review](../audits/reviews/Yin_R_F0721_v1.md#finding) | Independent review of the rectangular estimate with ordered coefficients and a prescribed space of translations. |

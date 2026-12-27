@@ -124,8 +124,10 @@ The [conditional variance argument](../claims/Yin_C_F0711_v1.md#statement) allow
 [Two transverse primary changes](../claims/Yin_C_F0713_v1.md#statement) give the probability theorem without a common slope under a lower covariance bound in the normalized component coordinates.
 The remaining tests include a [single oblique line approaching an axis](../drafts/Yin_D_F0109.md#line) and more general negative component diagonals.
 For [bounded signed entries](../claims/Yin_C_F0715_v1.md#statement) the simultaneous prescription now proves almost sure weak convergence, including the heterogeneous two-point case with both masses bounded below.
-The sparse example at the end of that argument defeats the uniform estimate on every small set.
-Test the effective number of samples in a sum over a fraction of the entries and retain the original coupling requirements.
+The [sparse signed comparison](../claims/Yin_C_F0719_v1.md#statement) permits standardized Bernoulli parameters from finitely many values per letter down to \(c n^{-1/2+\delta}\) for fixed \(\delta>0\), and independent fair signs at a subexponential scale on an arbitrary signed background satisfying the array conditions.
+The [two-point test](../claims/Yin_C_F0719_v1.md#limit) obstructs a uniform argument on all ordinary solutions at smaller parameters.
+Test the actual inverse or a different choice of exposed data there.
+In probability use [ordered recovery](../claims/Yin_C_F0718_v1.md#statement) and [the derivative test at one prescribed level](../claims/Yin_C_F0720_v1.md#derivative) on the paired physical actions.
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.
 Curtail restricted mixture and logarithmically modified input cases while working on the original laws.

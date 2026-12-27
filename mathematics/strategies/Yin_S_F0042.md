@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Extend the bounded signed comparison to sparse entries and test the original equations for nearly collinear components. |
+| priority | Use the ordered paired equations for vanishing phase differences and test the actual inverse for the remaining sparse laws. |
 | parent | [Planar convergence and the prescribed-level obstruction](Yin_S_F0039.md#structural-separation-of-planar-and-prescribed-level-problems) |
 
 ## Why the singular sizes require a separate comparison
@@ -328,9 +328,20 @@ For [bounded signed entries](../claims/Yin_C_F0715_v1.md#statement) one can use 
 The [independent review](../audits/reviews/Yin_R_F0719_v1.md#finding) checks the complex lift and the rank estimate for approximate interpolation.
 This gives almost sure weak convergence even for two-point laws with both masses bounded below.
 The [sparse example](../claims/Yin_C_F0715_v1.md#conclusion) rules out the same bound on arbitrary small sets.
+The [sparse signed result](../claims/Yin_C_F0719_v1.md#statement) uses a common quantile and an augmented Gram determinant to remove a sublinear number of sites before sampling each row.
+Its [independent review](../audits/reviews/Yin_R_F0723_v1.md#finding) checks the conditional fair signs, the Bernoulli range above the power \(1/2\) in the sense \(p_n\ge c n^{-1/2+\delta}\), and the [failure on arbitrary corrected solutions](../claims/Yin_C_F0719_v1.md#limit) when \(np_n^2\le n^{o(1)}\) and \(np_n\to\infty\).
+That example has an invertible denominator and selfadjoint output.
+Retain the actual inverse constraints in looking for a broader estimate.
 For near-collinear entries in probability, [a single replacement and few exposed centers](../claims/Yin_C_F0716_v1.md#statement) reduce the prediction to a prescribed space.
 The [independent review](../audits/reviews/Yin_R_F0720_v1.md#finding) checks the conditional test and the need for the noises alone to be jointly injective.
-Test [the ordered rectangular bound](../claims/Yin_C_F0717_v1.md#statement) on the paired physical actions before trying to impose an unrestricted lower covariance bound.
+The [ordered rectangular bound](../claims/Yin_C_F0717_v1.md#statement) uses both directions of the same edge with one independent scalar.
+The [independent review](../audits/reviews/Yin_R_F0721_v1.md#finding) checks the rank gain and the old projection across the ordered intervals.
+The [ordered observation and response](../claims/Yin_C_F0718_v1.md#statement) restore the exposed centers and use one direction throughout the fresh rectangle.
+The [independent review](../audits/reviews/Yin_R_F0722_v1.md#finding) checks the rank paid for the omitted output rows and the reverse average.
+The [common direction estimate](../claims/Yin_C_F0720_v1.md#statement) allows the weights to vary among centers and uses just one tuple of probes after full recovery at a prescribed level.
+Its [independent review](../audits/reviews/Yin_R_F0724_v1.md#finding) requires the contraction identity on every selected leaf even if its edge to the chosen common center was never marked.
+For a simultaneous recovery in an entire family, the [working calculation on ordered systems](../drafts/Yin_D_F0112.md#scope) leaves a restriction on unbounded inputs in the finite systems.
+For the probability question first use one prescribed level and verify the estimates after integration.
 [The two orientations in the doubled example](../drafts/Yin_D_F0100.md#obstruction) suggest testing the actual quadratic correction before asking for cancellation on all matrices.
 The [estimate on the actual doubled example](../drafts/Yin_D_F0103.md#scope) is a working argument for odd sizes, with a specific direction on the remaining site and a conditional frequency estimate.
 Its old inverse tests and the uniformity of that estimate still need independent checking before use.
