@@ -378,6 +378,13 @@ Its [independent review](../audits/reviews/Yin_R_F0740_v1.md#finding) checks the
 For [signed components at subpower degrees](../claims/Yin_C_F0737_v1.md#statement) this proves almost sure weak and centered convergence under the displayed bound with zero diagonals, without a lower bound on the smaller weight.
 Its [independent review](../audits/reviews/Yin_R_F0741_v1.md#finding) checks the separation of \(h\) levels by products of two-level actions.
 This use of the same leaf assignment at many levels avoids changing the primary lists across alternatives.
+For unbounded input tails [the conditional difference estimate](../claims/Yin_C_F0738_v1.md#statement) uses a common record for both copies at one pair and independent new records for the additional row tests.
+The [independent review](../audits/reviews/Yin_R_F0742_v1.md#finding) checks clipping for the rank estimate and use of the original columns and forces in the recovery.
+The [spectral comparison with unbounded offsets](../claims/Yin_C_F0739_v1.md#statement) permits a decreasing variance share in the bounded part.
+The [independent review](../audits/reviews/Yin_R_F0743_v1.md#finding) checks the conditional occupancy costs and the additional old variables, under the fixed lower bound on full component covariance.
+At [logarithmic expected degree](../claims/Yin_C_F0740_v1.md#statement), even the responses of the physical inverse can have a growing number of independent coordinates supported on only a subpower number of values in one fresh row.
+The [independent review](../audits/reviews/Yin_R_F0744_v1.md#finding) verifies the loss for the previous estimate and the [spectral limit in the example](../claims/Yin_C_F0740_v1.md#spectrum).
+The [checked Fock model](../audits/literature/Miy22/Yin_U001.md#mathematical-setting) supplies the requested attribution for the local proof of the free lower bound.
 The [uniform alternative](../drafts/Yin_D_F0111.md#scope) is a working proposal for a family of parameters with an arbitrary predicted space.
 At smaller degrees the rectangular estimate still needs a quantitative gain over the cost of the input parameters.
 A separate possibility is to choose a larger family of primary changes without increasing the number of specified secondary leaves.

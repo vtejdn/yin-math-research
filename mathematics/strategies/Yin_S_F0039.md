@@ -136,6 +136,9 @@ The latter includes a single upper line approaching an axis at an arbitrary rate
 For the same class, [a single large eigenvalue](../claims/Yin_C_F0732_v1.md#example) can make the ordinary disk averages diverge even with a bounded free expression.
 For [bounded signed components at a varying scale](../claims/Yin_C_F0737_v1.md#statement) the minimum expected Bernoulli degree \(d_n\) before centering can even satisfy \(\log d_n=(\log n)^\alpha\) for any \(1/2<\alpha<1\), with zero diagonals.
 This uses a number of simultaneous spectral parameters of order \(\log n/\log d_n\).
+The [conditional fluctuation extension](../claims/Yin_C_F0739_v1.md#statement) allows unbounded offsets and the stated one-component diagonals.
+At logarithmic average degree the [isolated-site calculation](../claims/Yin_C_F0740_v1.md#statement) already obstructs the uniform sampling estimate on an actual singular inverse with a boundedly invertible free denominator.
+Its output probabilities still converge in every coupling.
 Retain arbitrary slow Lindeberg decay, heterogeneous phases and varying diagonal effects in the [singular evaluation problem](Yin_S_F0042.md#noiseless).
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.
