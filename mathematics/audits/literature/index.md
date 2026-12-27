@@ -843,3 +843,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [KS24b/Yin_U001](KS24b/Yin_U001.md#ks24b-u001) | Which solution is lifted and the role of the density restriction. |
 | [GH19 unaudited discovery overview](GH19/readme.md#unaudited-discovery-overview) | Uniformly acylindrical families and reduction to nondivergent sequences. |
 | [GH19/Yin_U001](GH19/Yin_U001.md#gh19-u001) | Uniform actions, factorization through a limit and the shortening theorem with trivial limiting kernel. |
+| [Loi95 unaudited discovery overview](Loi95/readme.md#unaudited-discovery-overview) | Analytic cells in the real exponential field and inequalities for definable data. |
+| [Loi95/Yin_U001](Loi95/Yin_U001.md#loi95-u001) | Uniform analytic pieces after fixing parameters in Theorem 1.5(I) and the missing hypothesis in part II. |

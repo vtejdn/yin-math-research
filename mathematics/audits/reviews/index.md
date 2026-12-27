@@ -2075,6 +2075,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2096](Yin_R_A2096_v1.md#finding) | Independent review of the quotient of lattices, the sharp column estimate and a second cyclic descent. | [v1](Yin_R_A2096_v1.md) |
 | [Yin_R_A2097](Yin_R_A2097_v1.md#finding) | Independent review of unrestricted lifting through extensions of cyclic centralizers. | [v1](Yin_R_A2097_v1.md) |
 | [Yin_R_A2098](Yin_R_A2098_v1.md#finding) | Independent review of lifting with prescribed coefficients built by bounded calculations with arbitrary powers. | [v1](Yin_R_A2098_v1.md) |
+| [Yin_R_A2099](Yin_R_A2099_v1.md#finding) | Independent review of the uniform bound on strict decreases and a simultaneous lift for every exponent. | [v1](Yin_R_A2099_v1.md) |
+| [Yin_R_A2100](Yin_R_A2100_v1.md#finding) | Independent review of kernel lifts on observed sites and the exact discrepancy of logarithms. | [v1](Yin_R_A2100_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
