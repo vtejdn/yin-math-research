@@ -1973,6 +1973,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1994](Yin_R_A1994_v1.md#finding) | Finite-site approximation, orbit growth and mixed conjugacy classes | [v1](Yin_R_A1994_v1.md) |
 | [Yin_R_A1995](Yin_R_A1995_v1.md#finding) | Regular and augmented determinants with bounded supports | [v1](Yin_R_A1995_v1.md) |
 | [Yin_R_A1996](Yin_R_A1996_v1.md#finding) | Independent review of sparse matrix powers and Brown radii | [v1](Yin_R_A1996_v1.md) |
+| [Yin_R_A1997](Yin_R_A1997_v1.md#finding) | Independent review of logarithmic tests on two rows of dilated monomials | [v1](Yin_R_A1997_v1.md) |
+| [Yin_R_A1998](Yin_R_A1998_v1.md#finding) | Fixed lines and the two homogeneous dimensions | [v1](Yin_R_A1998_v1.md) |
+| [Yin_R_A1999](Yin_R_A1999_v1.md#finding) | Rank comparison over a surviving subgroup and the nonsplit example | [v1](Yin_R_A1999_v1.md) |
+| [Yin_R_A2000](Yin_R_A2000_v1.md#finding) | Sparse powers, abelian cosets and the lower Brown radius | [v1](Yin_R_A2000_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
