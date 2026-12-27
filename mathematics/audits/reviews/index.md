@@ -2728,6 +2728,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0734](Yin_R_F0734_v1.md#finding) | Independent review of the common interior recovery and full-square test with both orders of real entry vectors. | [v1](Yin_R_F0734_v1.md) |
 | [Yin_R_F0735](Yin_R_F0735_v1.md#finding) | Independent review of the simultaneous disk prescription for both orders with rotating components. | [v1](Yin_R_F0735_v1.md) |
 | [Yin_R_F0736](Yin_R_F0736_v1.md#finding) | Independent review of the almost sure limit with rotating components and the zero-diagonal failure of ordinary log potential convergence. | [v1](Yin_R_F0736_v1.md) |
+| [Yin_R_F0737](Yin_R_F0737_v1.md#finding) | Independent review of the growing-order rectangular estimate, the fixed-order nullity bound and the amplified test. | [v1](Yin_R_F0737_v1.md) |
+| [Yin_R_F0738](Yin_R_F0738_v1.md#finding) | Independent review of the squared norm identity and quantitative real dimension gain for the weighted product spaces. | [v1](Yin_R_F0738_v1.md) |
+| [Yin_R_F0739](Yin_R_F0739_v1.md#finding) | Independent review of recovery from a scalar observation on almost all sites with growing channel dimensions. | [v1](Yin_R_F0739_v1.md) |
+| [Yin_R_F0740](Yin_R_F0740_v1.md#finding) | Independent review of the conditional prescription and row sampling with a growing number of levels. | [v1](Yin_R_F0740_v1.md) |
+| [Yin_R_F0741](Yin_R_F0741_v1.md#finding) | Independent review of the almost sure comparison with some degrees below every positive power. | [v1](Yin_R_F0741_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

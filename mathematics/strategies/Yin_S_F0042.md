@@ -367,8 +367,20 @@ The [prescription for the two orders](../claims/Yin_C_F0731_v1.md#statement) use
 Its [independent review](../audits/reviews/Yin_R_F0735_v1.md#finding) checks the use of full forces, the middle half for the primary and secondary sites, and the rank count on disks of radius at least \(n^{-1/4}\).
 The [almost sure comparison with rotating phases](../claims/Yin_C_F0732_v1.md#statement) applies on both one and two directions per letter under the zero diagonal and fluctuation hypotheses.
 Its [independent review](../audits/reviews/Yin_R_F0736_v1.md#finding) includes the [divergence of the uncentered disk averages](../claims/Yin_C_F0732_v1.md#example) with a singular triangular denominator, bounded raw entries and bounded free output.
+The [rectangular estimate with growing channel dimension](../claims/Yin_C_F0733_v1.md#statement) uses both orders of each independent vector before taking the Fourier bound.
+The [independent review](../audits/reviews/Yin_R_F0737_v1.md#finding) checks the codimension cost of their cross terms and the entropy of the projected singular values.
+The [weighted spaces of products](../claims/Yin_C_F0734_v1.md#statement) give a lower bound proportional to \((1+p)^{-3}\) for the gain on the kernel of one observed scalar, with \(p\) the complex dimension.
+The [independent review](../audits/reviews/Yin_R_F0738_v1.md#finding) checks the decay in \(5p^2\) steps and the use of real subspaces.
+For [recovery on the full square](../claims/Yin_C_F0735_v1.md#statement) normalize after selecting consecutive comparable row norms and then restore the long words on all sites.
+The [independent review](../audits/reviews/Yin_R_F0739_v1.md#finding) verifies the independent translations at each fixed restriction and the length bound for arbitrary noiseless flags.
+The [row count for a growing tuple](../claims/Yin_C_F0736_v1.md#statement) keeps the loss in logarithmic interpolation rank at \(O(hn\log\log n)\).
+Its [independent review](../audits/reviews/Yin_R_F0740_v1.md#finding) checks the event on all rows before choosing the subset where the samples pass.
+For [signed components at subpower degrees](../claims/Yin_C_F0737_v1.md#statement) this proves almost sure weak and centered convergence under the displayed bound with zero diagonals, without a lower bound on the smaller weight.
+Its [independent review](../audits/reviews/Yin_R_F0741_v1.md#finding) checks the separation of \(h\) levels by products of two-level actions.
+This use of the same leaf assignment at many levels avoids changing the primary lists across alternatives.
 The [uniform alternative](../drafts/Yin_D_F0111.md#scope) is a working proposal for a family of parameters with an arbitrary predicted space.
-At smaller degrees test whether a larger family of primary changes can be chosen without increasing the number of specified secondary leaves.
+At smaller degrees the rectangular estimate still needs a quantitative gain over the cost of the input parameters.
+A separate possibility is to choose a larger family of primary changes without increasing the number of specified secondary leaves.
 The exceptional centers for a prescribed primary list can depend on that list.
 Control this dependence before using a different list at each member.
 [The two orientations in the doubled example](../drafts/Yin_D_F0100.md#obstruction) suggest testing the actual quadratic correction before asking for cancellation on all matrices.

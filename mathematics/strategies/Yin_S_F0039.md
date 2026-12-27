@@ -134,6 +134,8 @@ For arbitrary flags in probability the [two end intervals](../claims/Yin_C_F0726
 The [two-component comparison](../claims/Yin_C_F0728_v1.md#statement) and [rotating directions](../claims/Yin_C_F0732_v1.md#statement) give the almost sure conclusion with zero diagonals and the stated covariance and fluctuation bounds on the retained real coordinates.
 The latter includes a single upper line approaching an axis at an arbitrary rate.
 For the same class, [a single large eigenvalue](../claims/Yin_C_F0732_v1.md#example) can make the ordinary disk averages diverge even with a bounded free expression.
+For [bounded signed components at a varying scale](../claims/Yin_C_F0737_v1.md#statement) the minimum expected Bernoulli degree \(d_n\) before centering can even satisfy \(\log d_n=(\log n)^\alpha\) for any \(1/2<\alpha<1\), with zero diagonals.
+This uses a number of simultaneous spectral parameters of order \(\log n/\log d_n\).
 Retain arbitrary slow Lindeberg decay, heterogeneous phases and varying diagonal effects in the [singular evaluation problem](Yin_S_F0042.md#noiseless).
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.
