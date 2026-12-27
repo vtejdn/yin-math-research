@@ -451,6 +451,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [CGK09 unaudited discovery overview](CGK09/readme.md#unaudited-discovery-overview) | Rank-one spectral averaging and Anderson eigenvalue counts. |
 | [SGY09 unaudited discovery overview](SGY09/readme.md#unaudited-discovery-overview) | Fujiwara's complex root bound in a comparison of root estimates. |
 | [BB12 unaudited discovery overview](BB12/readme.md#unaudited-discovery-overview) | Counting sign conditions using the dimension of a real algebraic variety. |
+| [BvH16 unaudited discovery overview](BvH16/readme.md#unaudited-discovery-overview) | Comparing trace powers by walk shapes and injective vertex labelings. |
+| [AF26 unaudited discovery overview](AF26/readme.md#unaudited-discovery-overview) | Binary check columns, the parity extension and disjoint Hamming balls. |
 | [HB00 unaudited discovery overview](HB00/readme.md#unaudited-discovery-overview) | HB00, indexed pages on completion and the fourth moment of Kloosterman sums, with the original retrieval limit. |
 | [AJ23 unaudited discovery overview](AJ23/readme.md#unaudited-discovery-overview) | AJ23, Theorem 1.1 in arXiv v4 for scalar logarithmic potentials and couplings. |
 | [SZ15 unaudited discovery overview](SZ15/readme.md#unaudited-discovery-overview) | SZ15, the Magnus embedding and edge flows on the quotient in arXiv v1. |

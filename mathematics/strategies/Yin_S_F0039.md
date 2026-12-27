@@ -165,6 +165,9 @@ The [local component equations](Yin_S_F0042.md#resonance) give examples outside 
 For the [two-channel equation and a bounded free inverse enlargement](../claims/Yin_C_F0813_v1.md#statement), use the [separate thresholds for vanishing and summability](../claims/Yin_C_F0814_v1.md#statement).
 These thresholds apply to specified sufficient conditions and matching tests.
 Keep the weak question open on resonant inputs where those tests fail.
+For the [longer centered chain](Yin_S_F0042.md#long-weights), the [positive row weight theorem](../claims/Yin_C_F0821_v1.md#statement) gives almost sure convergence for each fixed positive weight outside a deterministic set of Hausdorff dimension zero.
+At the original weight it gives ordinary potential convergence in every positive finite moment, and the almost sure question for this chain reduces to [one scalar cancellation](../claims/Yin_C_F0822_v1.md#single).
+Keep [sparse changes in one letter](Yin_S_F0042.md#one-rectangle) separate from the question for the original homogeneous law.
 Any prescribed [coupling of the diagonals](../claims/Yin_C_F0806_v1.md#statement) admits a common extension with almost sure weak convergence for any given countable family of nested expressions.
 For the universal quantifier, test the [tail unions](../claims/Yin_C_F0806_v1.md#tests) when part of the law is prescribed, or summability of unconditioned errors when the sizes can be independent.
 The [two-site construction](../claims/Yin_C_F0807_v1.md#statement) separates eventual exactness and ordinary disk convergence between extensions of the same diagonal law while both weak limits persist.

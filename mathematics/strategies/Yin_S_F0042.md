@@ -629,6 +629,47 @@ The [independent review](../audits/reviews/Yin_R_F0819_v1.md#finding) checks the
 The remaining problem at a resonance is a weak limit for the original singular realization.
 An estimate transferring ordinary disk averages by continuity in the degree would contradict these examples.
 
+<a id="one-rectangle"></a>
+### Fluctuations confined to some entries of one letter
+
+The [one-rectangle comparison](../claims/Yin_C_F0817_v1.md#statement) keeps the equations outside the tested rows and counts only the choices in a fixed rectangle.
+Its [independent review](../audits/reviews/Yin_R_F0821_v1.md#finding) checks the correction with the fresh columns and the assigned leaves fixed and the dimension saved on the retained rows.
+For the [longer chain with the same extra rank](../claims/Yin_C_F0818_v1.md#statement), use the [weighted design](../claims/Yin_C_F0818_v1.md#design) and [eliminate untested letters](../claims/Yin_C_F0818_v1.md#few).
+For each \(0<\epsilon<1\), replacing just \(O(n^{1+\epsilon})\) deterministic pairs in one letter by independent fair signs at the matrix scale suffices.
+Ten letters can keep the logarithmic degree, while the other fifteen permit the indicated qualitative laws away from the replacements.
+The [review of these applications](../audits/reviews/Yin_R_F0822_v1.md#finding) also covers the [doubled two-point example](../claims/Yin_C_F0818_v1.md#doubled) from the [earlier calculation](../drafts/Yin_D_F0100.md#example).
+This settles its weak limit even on odd sizes without the pointwise frequency argument.
+The [lower bound for the replacement count](../claims/Yin_C_F0819_v1.md#minimum) applies to that sufficient variance test at a fixed power.
+
+The [exchange on letters nine and ten](../claims/Yin_C_F0819_v1.md#centers) fixes the denominator and leaves a linear change of the output even on singular samples.
+On a matching with one fair bit on each edge, [four changes](../claims/Yin_C_F0819_v1.md#statement) can return to an arbitrary event through almost every prescribed pair, outside summable unconditional failures on good records.
+Three changes can be insufficient.
+The [independent review](../audits/reviews/Yin_R_F0823_v1.md#finding) also checks the [two-row restriction](../claims/Yin_C_F0819_v1.md#obstruction) for full strings and partial assignments.
+The obstruction from the [Gram matrix of the constant part](../drafts/Yin_D_F0124.md#gram) permits many returns.
+In either case a return count alone leaves the derivative estimate open.
+
+<a id="long-weights"></a>
+### The unmodified homogeneous law in the longer chain
+
+Use the [positive singular product](../claims/Yin_C_F0820_v1.md#statement) at degrees comparable to \(\log n\).
+At \(p=7\log n/(64n)\) the dimension of the kernel of the four differences is almost surely asymptotic to \(n^{1/8}\), with at most one dimension beyond the isolated coordinates eventually.
+The [independent review](../audits/reviews/Yin_R_F0824_v1.md#finding) includes the conditional net estimate, taken first at fixed choices of rows and columns, and the integer minor argument for the omitted columns.
+
+The [weight argument](../claims/Yin_C_F0821_v1.md#statement) rescales the last three denominator equations by \(t^{-1/2}\) and keeps the original entry laws.
+For every fixed \(t>0\) the ordinary potentials converge in probability and in every positive finite moment of each finite local norm.
+Outside a deterministic set of Hausdorff dimension zero each fixed weight gives almost sure convergence under every coupling.
+The [independent review](../audits/reviews/Yin_R_F0825_v1.md#finding) checks the reference realization, determinant identity, cover and integrability estimate.
+The common exceptional set is independent of the coupling.
+The event of probability one may depend on both the coupling and the weight.
+An argument for \(t=1\) must cover a specified parameter even if it belongs to that set.
+
+At that weight the [sparse border](../claims/Yin_C_F0822_v1.md#argument) keeps the supported part of the kernel columns and removes a single common mean term.
+Its auxiliary root probability already has the desired limit.
+By the [scalar identity (15)](../claims/Yin_C_F0822_v1.md#single), the open step for this example is summability, for each fixed disk and positive rational tolerances, of the probability that the set where \(|1+\psi_n|<e^{-\epsilon n}\) has area above the prescribed tolerance.
+The [independent review](../audits/reviews/Yin_R_F0826_v1.md#finding) checks the conditional law after the adaptive omissions and the estimates with the enlarged principal block.
+The [bounded deterministic example](../claims/Yin_C_F0822_v1.md#deterministic) moves one quarter of the mass to zero.
+Use randomness of the specified input laws before trying to discard that small correction.
+
 <a id="couplings"></a>
 ### Which path laws are being extended
 
@@ -643,5 +684,6 @@ A separate possibility is to choose a larger family of primary changes without i
 The exceptional centers for a prescribed primary list can depend on that list.
 Control this dependence before using a different list at each member.
 [The two orientations in the doubled example](../drafts/Yin_D_F0100.md#obstruction) suggest testing the actual quadratic correction before asking for cancellation on all matrices.
-The [estimate on the actual doubled example](../drafts/Yin_D_F0103.md#scope) is a working argument for odd sizes, with a specific direction on the remaining site and a conditional frequency estimate.
+The [estimate on the actual doubled example](../drafts/Yin_D_F0103.md#scope) is a separate working argument for odd sizes, with a specific direction on the remaining site and a conditional frequency estimate.
 Its old inverse tests and the uniformity of that estimate still need independent checking before use.
+Use the [direct rectangular proof](../claims/Yin_C_F0818_v1.md#doubled) for the weak limit under its stated laws.

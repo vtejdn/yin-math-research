@@ -2877,6 +2877,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0818](Yin_R_F0818_v1.md#finding) | Independent review of the sharp degree thresholds and endpoint corrections for the local kernel events. | [v1](Yin_R_F0818_v1.md) |
 | [Yin_R_F0819](Yin_R_F0819_v1.md#finding) | Independent review of nearby centered laws, different ranks and the two spectral escape estimates. | [v1](Yin_R_F0819_v1.md) |
 | [Yin_R_F0820](Yin_R_F0820_v1.md#finding) | Independent review of the simultaneous escape estimates on both sides of integer resonances and of the computable drift. | [v1](Yin_R_F0820_v1.md) |
+| [Yin_R_F0821](Yin_R_F0821_v1.md#finding) | Independent review of the signed comparison with one fluctuating rectangle per nonconstant orbit. | [v1](Yin_R_F0821_v1.md) |
+| [Yin_R_F0822](Yin_R_F0822_v1.md#finding) | Independent review of sparse replacements, weighted tests and elimination of letters in the signed comparison. | [v1](Yin_R_F0822_v1.md) |
+| [Yin_R_F0823](Yin_R_F0823_v1.md#finding) | Independent review of prescribed returns, the four-change obstruction, the original switches and the cost of a fluctuation rectangle. | [v1](Yin_R_F0823_v1.md) |
+| [Yin_R_F0824](Yin_R_F0824_v1.md#finding) | Independent review of the positive singular product, kernel support, isolated sites and inverse bounds for four sparse differences. | [v1](Yin_R_F0824_v1.md) |
+| [Yin_R_F0825](Yin_R_F0825_v1.md#finding) | Independent review of the positive row weights, exceptional set, potential moments and obstruction on the longer chain. | [v1](Yin_R_F0825_v1.md) |
+| [Yin_R_F0826](Yin_R_F0826_v1.md#finding) | Independent review of the sparse border, one scalar condition at weight one and deterministic cancellation. | [v1](Yin_R_F0826_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
