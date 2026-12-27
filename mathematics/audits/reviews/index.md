@@ -2620,4 +2620,6 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
+| [Yin_R_F0683](Yin_R_F0683_v1.md#finding) | Independent review of finite equations for a trace with variable upper triangular couplings. | [v1](Yin_R_F0683_v1.md) |
+| [Yin_R_F0684](Yin_R_F0684_v1.md#finding) | Independent review of recovery on all ordinary sites with logarithmic dimension cost on a finite extension. | [v1](Yin_R_F0684_v1.md) |
 | [Yin_R_G0004](Yin_R_G0004_v1.md) | Complete current single-Haar scalar identity constructor self-finding | [v1](Yin_R_G0004_v1.md) |
