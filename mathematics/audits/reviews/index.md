@@ -2034,6 +2034,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2055](Yin_R_A2055_v1.md#finding) | Independent review of the full edge and the rectangle with one resolvent | [v1](Yin_R_A2055_v1.md) |
 | [Yin_R_A2056](Yin_R_A2056_v1.md#finding) | Independent review of power graphs, rectangular graphs and integral completions | [v1](Yin_R_A2056_v1.md) |
 | [Yin_R_A2057](Yin_R_A2057_v1.md#finding) | Universal deletion and rank complements on the same group | [v1](Yin_R_A2057_v1.md) |
+| [Yin_R_A2058](Yin_R_A2058_v1.md#finding) | Independent review of the diagonal derivative under sparse changes of the input | [v1](Yin_R_A2058_v1.md) |
+| [Yin_R_A2059](Yin_R_A2059_v1.md#finding) | Independent review of the diagonal derivative of a kernel projection | [v1](Yin_R_A2059_v1.md) |
+| [Yin_R_A2060](Yin_R_A2060_v1.md#finding) | Independent review of the rank formula for correlated diagonal coefficients | [v1](Yin_R_A2060_v1.md) |
+| [Yin_R_A2061](Yin_R_A2061_v1.md#finding) | Rank complements with a cyclic center and a prescribed word problem degree | [v1](Yin_R_A2061_v1.md) |
+| [Yin_R_A2062](Yin_R_A2062_v1.md#finding) | Independent review of measurable cuts and Hilbert space displacements | [v1](Yin_R_A2062_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
