@@ -829,3 +829,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Aus13/Yin_U001](Aus13/Yin_U001.md#aus13-u001) | Polish modules, coinduction, measurable cohomology and the untwisted Euclidean comparison. |
 | [AM13 unaudited discovery overview](AM13/readme.md#unaudited-discovery-overview) | Comparison, continuity and regularization for measurable group cohomology. |
 | [AM13/Yin_U001](AM13/Yin_U001.md#am13-u001) | Positive-degree vanishing on a compact group with a complex line as coefficients. |
+| [KP23 unaudited discovery overview](KP23/readme.md#unaudited-discovery-overview) | Almost invariant subspaces, invariant sets and linear operators. |
+| [KP23/Yin_U001](KP23/Yin_U001.md#kp23-u001) | Scope of the orbit bounds and a subtraction in the graph lemma of the preprint. |

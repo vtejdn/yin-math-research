@@ -2027,6 +2027,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2048](Yin_R_A2048_v1.md#finding) | Exact comparison by varying one edge | [v1](Yin_R_A2048_v1.md) |
 | [Yin_R_A2049](Yin_R_A2049_v1.md#finding) | Independent review of the localized index obstruction and power trace realization | [v1](Yin_R_A2049_v1.md) |
 | [Yin_R_A2050](Yin_R_A2050_v1.md#finding) | Independent review of interval restrictions on signed squares and the conditional rank test | [v1](Yin_R_A2050_v1.md) |
+| [Yin_R_A2051](Yin_R_A2051_v1.md#finding) | Independent review of comparison from cuts in the kernel of a free product quotient | [v1](Yin_R_A2051_v1.md) |
+| [Yin_R_A2052](Yin_R_A2052_v1.md#finding) | Independent review of central cuts and comparison with all quotient letters | [v1](Yin_R_A2052_v1.md) |
+| [Yin_R_A2053](Yin_R_A2053_v1.md#finding) | Independent review of signed squares over central layers and unitriangular images | [v1](Yin_R_A2053_v1.md) |
+| [Yin_R_A2054](Yin_R_A2054_v1.md#finding) | Independent review of the least squared norm for matching power traces | [v1](Yin_R_A2054_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
