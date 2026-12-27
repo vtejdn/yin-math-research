@@ -246,7 +246,7 @@ Thus neither result settles the respective universal questions, even on each ind
 
 ## Current assessment
 
-[Selected decision](#decision-reviewed-uniform-markings)
+[Selected decision](#decision-scope-on-the-whole-sample)
 
 ## Assessment history
 
@@ -293,4 +293,28 @@ Thus neither result settles the respective universal questions, even on each ind
 | dependency | [C958](Yin_C_A0958_v1.md#decision-reviewed-uniform-slopes) | Projected solution spaces, trace words, relative inverse templates and ranks under uniform comparison of the affine slopes. |
 | dependency | [C131](Yin_C_A0131_v1.md#decision-group-algebra-criterion) | Complete deletion from the division ring property for the finitely generated limit subgroups. |
 | dependency | [L1](../ledger/Yin_L_A0001_v1.md#formulation-and-algebraic-interface) | Division ring property from integer ranks over the complex group algebra. |
+| review | [R2095](../audits/reviews/Yin_R_A2095_v1.md#finding) | Independent review of every assertion and the marked, free and algebraic inputs, including the distinction between the two limit settings and the individual samples. |
+
+### Decision scope-on-the-whole-sample
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-27T21:04 |
+| status | proved |
+| reason | The estimates and their proofs remain valid. The closing discussion and the earlier assessment concern only what the inequalities alone permit. I withdraw the suggestion that a small positive rank loss may remain in this model at the stated fixed bounds. C2137 excludes it by C1165 and proves exact agreement even for the relative inverse tests. The logarithmic tail remains uncontrolled by this argument. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Uniform comparisons (1)–(5), fixed radius, ceilings, actual rationality and complexity, limits and ultraproduct assertions. |
+| argument | [Argument](#argument) | The marked subsequence, free integer ranks, (6)–(9), all projection and rational operations, the diagonal argument, opposites and the logarithmic estimates. |
+| dependency | [C2125](Yin_C_A2125_v1.md#decision-reviewed-unrestricted-lifts) | Original events, finite subsystems across the family, eventual lifting from a fixed source, and fully residually free subgroups in algebraic ultraproducts. |
+| dependency | [C2111](Yin_C_A2111_v1.md#decision-reviewed-adaptive-subgroups) | Free determinant sign, with the finite permutation argument, and preservation of singular measures on right cosets. |
+| dependency | [C476](Yin_C_A0476_v1.md#decision-reviewed-complex-ranks) | Part 3 at constant zero, for fixed complex word matrices in convergent free markings. |
+| dependency | [C833](Yin_C_A0833_v1.md#decision-reviewed-free-pair) | Free ranks, polynomial factorization and Schur realizations over the positive basis including ordinary inverses. |
+| dependency | [C1985](Yin_C_A1985_v1.md#decision-reviewed-free-factor-residues) | Rational Gram inverses, invariance of rational kernel projections under invertible rational operations, and relative inverses. |
+| dependency | [C972](Yin_C_A0972_v1.md#decision-reviewed-pointwise-uniformity) | The pointwise criterion including the summed trace convention and the bounded input case. |
+| dependency | [C958](Yin_C_A0958_v1.md#decision-reviewed-uniform-slopes) | Projected solution spaces, trace words, relative inverse templates and ranks under uniform comparison of the affine slopes. |
+| dependency | [C131](Yin_C_A0131_v1.md#decision-group-algebra-criterion) | Complete deletion from the division ring property for the finitely generated limit subgroups. |
+| dependency | [L1](../ledger/Yin_L_A0001_v1.md#formulation-and-algebraic-interface) | Division ring property from integer ranks over the complex group algebra. |
+| support | [C2137](Yin_C_A2137_v1.md#scope-correction-for-the-matching-groups) | Correction of the surrounding scope only, with no change to the proof or its selected inputs. |
 | review | [R2095](../audits/reviews/Yin_R_A2095_v1.md#finding) | Independent review of every assertion and the marked, free and algebraic inputs, including the distinction between the two limit settings and the individual samples. |

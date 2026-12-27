@@ -655,7 +655,7 @@ The two-generator statement alone gives no reduction of all potential counterexa
 
 ## Current assessment
 
-[Selected decision](#decision-reviewed-free-pairs)
+[Selected decision](#decision-scope-on-the-whole-sample)
 
 ## Assessment history
 
@@ -700,4 +700,27 @@ The two-generator statement alone gives no reduction of all potential counterexa
 | support | [L54](../ledger/Yin_L_A0054_v1.md#the-geometric-input-and-its-application-to-the-planted-laws) | Earlier application of the geometric input including the constant in the cone length. |
 | support | [Tsa23](../audits/literature/Tsa23/Yin_U001.md#tsa23-u001) | Comparison with the density model, with no use of its conclusions. |
 | support | [KM02](../literature/pdf/KM02--arxiv-v1.pdf#page=7) | The folding construction of Lemma 3.4 and Proposition 3.8, also used in C2108. |
+| review | [R2083](../audits/reviews/Yin_R_A2083_v1.md#finding) | Independent review of every step including the exceptional letters, the uniformity of (3) and (5), the changes of basis and the geometric input. |
+
+### Decision scope-on-the-whole-sample
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-27T21:04 |
+| status | proved |
+| reason | The freeness and matrix assertions here stand with the same proof and scope. I withdraw the accompanying description of whole-sample integrality as open. Torsion-freeness and ordinary hyperbolicity on the specified events already permit C1165, as checked in C2137. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Simultaneous freeness of all two-generator image subgroups in the original matching law and the three stated matrix consequences, with no restriction on the generating words. |
+| argument | [Argument](#argument) | The count (1)–(2) with the exceptional turns, the uniform lifting estimate (3)–(4), both metric estimates, minimization, the three marked cases of (5), and the passage to all loop lengths. |
+| dependency | [C2106](Yin_C_A2106_v1.md#decision-reviewed-weighted-words) | The graph law, its turn bounds and embedding count, the immersed inner boundaries and interval conventions. |
+| dependency | [C2108](Yin_C_A2108_v1.md#decision-reviewed-strong-convergence) | Folding with a moving basepoint and the weighted continuation bound (6) on a core graph of degree at most 122. |
+| dependency | [C2111](Yin_C_A2111_v1.md#decision-reviewed-adaptive-subgroups) | The simultaneous literal case and the applications of freeness to kernel projections, deletion and the determinant bound. |
+| dependency | [C833](Yin_C_A0833_v1.md#decision-reviewed-free-pair) | Integer ranks and the division ring for free groups, including the cyclic case. |
+| dependency | [MD26](../literature/pdf/MD26.pdf#page=10) | ArXiv v1, Lemmas 3.5, 3.8, 4.2 and 4.3, Proposition 4.4 and Corollary 5.3 on the original law, hyperbolicity, free cone pictures and the characteristic-two example. |
+| support | [L54](../ledger/Yin_L_A0054_v1.md#the-geometric-input-and-its-application-to-the-planted-laws) | Earlier application of the geometric input including the constant in the cone length. |
+| support | [Tsa23](../audits/literature/Tsa23/Yin_U001.md#tsa23-u001) | Comparison with the density model, with no use of its conclusions. |
+| support | [KM02](../literature/pdf/KM02--arxiv-v1.pdf#page=7) | The folding construction of Lemma 3.4 and Proposition 3.8, also used in C2108. |
+| support | [C2137](Yin_C_A2137_v1.md#scope-correction-for-the-matching-groups) | Correction of the surrounding scope only, with no change to the proof or its selected inputs. |
 | review | [R2083](../audits/reviews/Yin_R_A2083_v1.md#finding) | Independent review of every step including the exceptional letters, the uniformity of (3) and (5), the changes of basis and the geometric input. |
