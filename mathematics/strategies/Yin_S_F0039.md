@@ -106,7 +106,7 @@ For a strict numerator, [a quantitative sample defect](../claims/Yin_C_F0671_v1.
 The [selection of a signed pair from a flag](../claims/Yin_C_F0674_v1.md#statement) now gives [two quantitative measurements](../claims/Yin_C_F0675_v1.md#statement) for systems with repetitions and arbitrary triangular extensions.
 The [criterion using entry differences and their medians](../claims/Yin_C_F0676_v1.md#statement) characterizes the subexponential lower bound on the sample defect used in those estimates.
 The [almost sure comparison at subexponential cost](../claims/Yin_C_F0678_v1.md#statement) applies with the specified actions or concentration conditions, including a [discrete example with a singular denominator of high probability](../claims/Yin_C_F0678_v1.md#example).
-The [separate comparison using only nonconstant types](../claims/Yin_C_F0677_v1.md#statement) is open pending independent review.
+With [the law criterion only on nonconstant types](../claims/Yin_C_F0677_v1.md#statement) the comparison gives convergence in probability and, with the summable conditional direction test, almost sure convergence.
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.
 Curtail restricted mixture and logarithmically modified input cases while working on the original laws.

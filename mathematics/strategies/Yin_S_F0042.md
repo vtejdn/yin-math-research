@@ -238,8 +238,10 @@ The [law criterion](../claims/Yin_C_F0676_v1.md#statement) separates the cost of
 The [independent review](../audits/reviews/Yin_R_F0680_v1.md#finding) also verifies the deterministic rank fraction on the simultaneous estimates.
 The [almost sure comparison at a sublinear logarithmic cost](../claims/Yin_C_F0678_v1.md#statement) uses this criterion with the specified ideal action or all-site concentration tests.
 The [independent review](../audits/reviews/Yin_R_F0682_v1.md#finding) verifies the change of coordinates keeping the observed component fixed, the original scale in the higher-rank cutoffs and the discrete example.
-The [nonconstant-only probability and conditional direction argument](../claims/Yin_C_F0677_v1.md#statement) awaits a finding on the full comparison.
+With [the criterion on just the nonconstant types](../claims/Yin_C_F0677_v1.md#statement), use the reverse exchange argument for convergence in probability and the summable single direction hypothesis for almost sure convergence.
+The [independent review](../audits/reviews/Yin_R_F0681_v1.md#finding) checks the order of the area integral and the choice of a section.
 The [multiple-level count](../drafts/Yin_D_F0096.md#statement) has an unresolved final passage under its proposed summability bound.
 The [nearly signed prescription](../drafts/Yin_D_F0097.md#scope) is a working argument under the noise hypothesis on all denominator factors.
-The [observation with homogeneous layers](../drafts/Yin_D_F0098.md#scope) records the remaining recovery question on the base member.
+For [the observation with homogeneous layers](../drafts/Yin_D_F0098.md#scope) test whether the adjacent spaces of finite equations have a quotient that makes the recovery uniform over levels, even with arbitrarily large kernel components.
+A separate success on the prescription and this recovery would still require the same choices of sites, level regions and weights on the actual member and its alternatives.
 At zero defect retain the common direction throughout the argument.

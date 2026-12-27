@@ -212,7 +212,7 @@ This proves (2) and the mean conclusion, including an empty nonconstant list by 
 
 ## Current assessment
 
-[Selected decision](#decision-comparison-candidate)
+[Selected decision](#decision-comparison-reviewed)
 
 ## Assessment history
 
@@ -262,3 +262,51 @@ This proves (2) and the mean conclusion, including an empty nonconstant list by 
 | dependency | [the fixed-rank determinant comparison](Yin_C_F0664_v1.md#limit) | Assembly with the original cutoffs and convergence on further subsequences. |
 | dependency | [higher derivative calculation](Yin_C_F0650_v1.md#trace) | Only fixed products of the changed exponent are needed. |
 | dependency | [centered kernel bound](Yin_C_F0510_v1.md#centering) | Mean measures and all finite positive moments for the centered errors. |
+
+### Decision comparison-reviewed
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-27T03:48 |
+| status | proved |
+| reason | The independent review verifies the use of only the nonconstant types in the law test, the integral of the reverse exchange fractions before taking sections and the conditional direction argument. The extra summability assumption is retained for the almost sure conclusion. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [A test on the nonconstant factors](#statement) | Full sequence in probability under (1), almost sure with the specified extra component, mean and centered conclusions. |
+| argument | [Common scales](#argument) | Whole proof for both modes with no phase hypothesis on constants. |
+| support | [One direction](#one) | Using the actual-column test on good levels and summable conditional losses. |
+| support | [Positive probability](#probability) | Choosing logarithmic costs and applying the averaged reverse exchange argument. |
+| support | [Changed losses](#loss) | Fixed-rank determinant bound with an arbitrary sublinear logarithmic cost. |
+| support | [singular evaluations](../tasks/Yin_T_F0012_v4.md#axis-b-operators) | Singular affine realizations and normalization. |
+| dependency | [joint hypotheses](Yin_C_F0628_v1.md#statement) | Array hypotheses, common flag and free target. |
+| dependency | [the two deterministic gauges](Yin_C_F0674_v1.md#statement) | Deterministic gauges used only in the defect tests. |
+| dependency | [the criterion on the laws](Yin_C_F0676_v1.md#statement) | Condition on median matrices and difference probabilities. |
+| dependency | [one conditional direction assumption](Yin_C_F0673_v1.md#statement) | Conditional line laws and their support requirements. |
+| dependency | [three-group system](Yin_C_F0664_v1.md#initial) | Original inverse with unprojected probe columns and width fixed by nullity. |
+| dependency | [sample criterion and its almost sure form](Yin_C_F0676_v1.md#equivalence) | Almost sure assertions on almost every level on one event. |
+| dependency | [joint estimates (3) and (4)](Yin_C_F0675_v1.md#statement) | Two scalar tests, independent prescriptions and the scope of the reverse average. |
+| dependency | [regular charts](Yin_C_F0583_v1.md#convention) | Measurable tests on the charts. |
+| dependency | [single-direction sampling argument](Yin_C_F0673_v1.md#sampling) | Uniform entry sampling at any fixed pair tolerance. |
+| dependency | [transversality argument](Yin_C_F0659_v1.md#slots) | Unbordered equations at all sites. |
+| dependency | [two-coordinate propagation](Yin_C_F0673_v1.md#transfer) | Order of the two propagation steps on the actual columns. |
+| dependency | [one-orientation scalar estimate](Yin_C_F0668_v1.md#scalar) | Single transposed observation at a positive fraction of sites. |
+| dependency | [unrestricted fixed-rank argument](Yin_C_F0668_v1.md#conclusion) | Passage from the relative bounds to the full weak and centered conclusions. |
+| dependency | [the two secondary conditions (4) and (5)](Yin_C_F0664_v1.md#axes) | Site target, deletions and the extra leaf equations. |
+| dependency | [pure common units from output to input](Yin_C_F0647_v1.md#support) | Common maps on all copies of the selected type. |
+| dependency | [reverse exchange averaging](Yin_C_F0675_v1.md#prescription) | Average at the cost of the sample defect before taking any sections. |
+| dependency | [Boolean calculation](Yin_C_F0664_v1.md#derivative) | A single factor of the new cost in the derivative inequality. |
+| dependency | [site and cube selection](Yin_C_F0664_v1.md#selection) | Bounded widths and initial height and representation tests. |
+| dependency | [the exchange test](Yin_C_F0664_v1.md#exchange) | Assignment and support conventions and the reverse fraction. |
+| dependency | [the scale choice for one strict factor](Yin_C_F0671_v1.md#limit) | Integrating the fractions on the covering by disks. |
+| dependency | [the positive mass proof](Yin_C_F0664_v1.md#positive) | Primary cube, common width and positive probability after the section. |
+| dependency | [one common member with many observations](Yin_C_F0664_v1.md#leaves) | Using a positive fraction of returning exchanges on one member. |
+| dependency | [the prescribed-coordinate test](Yin_C_F0635_v1.md#statement) | Keeping the original exponent in the one-dimensional kernel test. |
+| dependency | [the passage using any successful half of the probe tuples](Yin_C_F0664_v1.md#transfer) | Successful half of the probe tuples, projection loss and removal of the floor. |
+| dependency | [the rational filter estimate](Yin_C_F0639_v1.md#transfer) | Rational filter bound with the original mesh. |
+| dependency | [the forcing calculation](Yin_C_F0647_v1.md#forcing) | Sparse coefficient and common dimension estimates. |
+| dependency | [two coefficient recoveries](Yin_C_F0648_v1.md#interpolation) | Interpolation of tested coefficients and the transfer after projection. |
+| dependency | [the fixed-rank determinant comparison](Yin_C_F0664_v1.md#limit) | Assembly with the original cutoffs and convergence on further subsequences. |
+| dependency | [higher derivative calculation](Yin_C_F0650_v1.md#trace) | Only fixed products of the changed exponent are needed. |
+| dependency | [centered kernel bound](Yin_C_F0510_v1.md#centering) | Mean measures and all finite positive moments for the centered errors. |
+| review | [Independent review](../audits/reviews/Yin_R_F0681_v1.md#finding) | Independent review of convergence from the defect laws on nonconstant factors. |
