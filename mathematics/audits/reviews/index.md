@@ -2085,6 +2085,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2106](Yin_R_A2106_v1.md#finding) | Independent review of exact comparisons on growing balls and of the group-wide rank and deletion conclusions. | [v1](Yin_R_A2106_v1.md) |
 | [Yin_R_A2107](Yin_R_A2107_v1.md#finding) | Independent review of the word series and the realization of all point projections in the original division closure. | [v1](Yin_R_A2107_v1.md) |
 | [Yin_R_A2108](Yin_R_A2108_v1.md#finding) | Independent review of the two gap criteria from rational matrices commuting with a selfadjoint Laurent matrix. | [v1](Yin_R_A2108_v1.md) |
+| [Yin_R_A2109](Yin_R_A2109_v1.md#finding) | Independent review of the least output cut on the support of a kernel column | [v1](Yin_R_A2109_v1.md) |
+| [Yin_R_A2110](Yin_R_A2110_v1.md#finding) | Independent review of rationality from one column with finitely many deleted outputs | [v1](Yin_R_A2110_v1.md) |
+| [Yin_R_A2111](Yin_R_A2111_v1.md#finding) | Independent review of damped counts for square summable series of bounded Hankel rank | [v1](Yin_R_A2111_v1.md) |
+| [Yin_R_A2112](Yin_R_A2112_v1.md#finding) | Independent review of exponential spectral estimates and logarithmic cutoffs in graphical presentations | [v1](Yin_R_A2112_v1.md) |
+| [Yin_R_A2113](Yin_R_A2113_v1.md#finding) | Independent review of weighted division and the logarithmic tail over word-hyperbolic groups | [v1](Yin_R_A2113_v1.md) |
+| [Yin_R_A2114](Yin_R_A2114_v1.md#finding) | Independent review of power bounds for products of spectral projections near free generators | [v1](Yin_R_A2114_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
