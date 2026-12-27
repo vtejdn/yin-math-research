@@ -136,7 +136,8 @@ author: Yin
    The torsion-free module construction permits cancellation of central poles from a formal selfadjoint idempotent.
    [C2049 (1)–(6)](../claims/Yin_C_A2049_v1.md#decision-reviewed-virtually-abelian-entries) permits finite extensions as the inducing subgroups and arbitrary affiliated coefficients on them in the inverse equation.
    Distinct directions, including conjugates outside the corresponding inducing subgroup, can meet in any finite extension of the specified central subgroup.
-   The remaining issue is to obtain a suitable row from support information on the kernel projection alone, or handle larger intersections.
+   [L172](../ledger/Yin_L_A0172_v1.md#keeping-the-original-matrix) rules out deducing the row test for the original matrix even from a constant kernel projection.
+   Seek a different group-ring presentation of the same kernel, a direct lift of the projection or a way to handle larger intersections.
    The retraction acts on linear equations and does not automatically preserve a product of two unknown entries.
 2. **Test `C1055`–`C1056` algebraic-parameter vector approximation against `C840` diagonal invariance (`T1`; joint with [Yin_S_A0112](Yin_S_A0112.md#route)).**
    Test whether exact coarse-versus-diagonal group action ([C840](../claims/Yin_C_A0840_v1.md#decision-reviewed-trace-test)) forces $\sum_i\langle A_i\xi,\eta\rangle\,\mathrm{d}c_i=0$ on minimal rational-pencil kernel pairs $(\xi,\eta)\in\ker X\times\ker X^*$.
