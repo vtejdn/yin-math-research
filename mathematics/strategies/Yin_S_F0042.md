@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Use the ordered paired equations for vanishing phase differences and test the actual inverse for the remaining sparse laws. |
+| priority | Test the full equations under dependent signed components and reach sparser entries without a fixed power of the average degree. |
 | parent | [Planar convergence and the prescribed-level obstruction](Yin_S_F0039.md#structural-separation-of-planar-and-prescribed-level-problems) |
 
 ## Why the singular sizes require a separate comparison
@@ -331,7 +331,13 @@ The [sparse example](../claims/Yin_C_F0715_v1.md#conclusion) rules out the same 
 The [sparse signed result](../claims/Yin_C_F0719_v1.md#statement) uses a common quantile and an augmented Gram determinant to remove a sublinear number of sites before sampling each row.
 Its [independent review](../audits/reviews/Yin_R_F0723_v1.md#finding) checks the conditional fair signs, the Bernoulli range above the power \(1/2\) in the sense \(p_n\ge c n^{-1/2+\delta}\), and the [failure on arbitrary corrected solutions](../claims/Yin_C_F0719_v1.md#limit) when \(np_n^2\le n^{o(1)}\) and \(np_n\to\infty\).
 That example has an invertible denominator and selfadjoint output.
-Retain the actual inverse constraints in looking for a broader estimate.
+The [full equations on the omitted sites](../claims/Yin_C_F0724_v1.md#statement) restore the Gaussian terms before the second exterior test.
+The [independent review](../audits/reviews/Yin_R_F0728_v1.md#finding) checks the conditional fluctuation calculation and both restorations.
+The [order statistic calculation](../drafts/Yin_D_F0115.md#normalization) retains another possible normalization for the smaller degrees.
+A [count over site and level pairs](../claims/Yin_C_F0725_v1.md#statement) now permits arbitrary supports and every flag under the stated signed fluctuation and diagonal conditions.
+The [independent review](../audits/reviews/Yin_R_F0729_v1.md#finding) verifies the physical bound on restoration length and the cost of the missing coordinates in every row.
+For a pure standardized Bernoulli upper entry this permits a different success parameter in \([n^{-1+\delta},1/2]\) at every position with zero diagonals.
+The [isolated vertex example](../claims/Yin_C_F0724_v1.md#pairs) tests the limit of one paired-row argument at slower degree growth.
 For near-collinear entries in probability, [a single replacement and few exposed centers](../claims/Yin_C_F0716_v1.md#statement) reduce the prediction to a prescribed space.
 The [independent review](../audits/reviews/Yin_R_F0720_v1.md#finding) checks the conditional test and the need for the noises alone to be jointly injective.
 The [ordered rectangular bound](../claims/Yin_C_F0717_v1.md#statement) uses both directions of the same edge with one independent scalar.
@@ -341,7 +347,14 @@ The [independent review](../audits/reviews/Yin_R_F0722_v1.md#finding) checks the
 The [common direction estimate](../claims/Yin_C_F0720_v1.md#statement) allows the weights to vary among centers and uses just one tuple of probes after full recovery at a prescribed level.
 Its [independent review](../audits/reviews/Yin_R_F0724_v1.md#finding) requires the contraction identity on every selected leaf even if its edge to the chosen common center was never marked.
 For a simultaneous recovery in an entire family, the [working calculation on ordered systems](../drafts/Yin_D_F0112.md#scope) leaves a restriction on unbounded inputs in the finite systems.
-For the probability question first use one prescribed level and verify the estimates after integration.
+The [second scale for the ordered equations](../claims/Yin_C_F0721_v1.md#statement) gives recovery on all ordinary sites using regular rows in the last step.
+The [independent review](../audits/reviews/Yin_R_F0725_v1.md#finding) checks both directions separately at equality and the dependence of the admissible irregular fraction on the desired tolerances.
+This proves the [probability limit for one common upper phase per letter](../claims/Yin_C_F0722_v1.md#statement) when every strict factor carries noise.
+The [independent review](../audits/reviews/Yin_R_F0726_v1.md#finding) includes the [nonnormal sample with singular odd denominators](../claims/Yin_C_F0722_v1.md#example).
+For the [signed rank condition with arbitrary real diagonal shifts](../claims/Yin_C_F0723_v1.md#statement) every strict flag is allowed.
+Its [independent review](../audits/reviews/Yin_R_F0727_v1.md#finding) checks the contracted terminal indices, simultaneous choice at the center and the recovery of each prescribed direction.
+The [uniform alternative](../drafts/Yin_D_F0111.md#scope) is a working proposal for a family of parameters with an arbitrary predicted space.
+Test the full equations first with the actual dependent components, keeping the ordered case with noiseless layers separate from a positive covariance test.
 [The two orientations in the doubled example](../drafts/Yin_D_F0100.md#obstruction) suggest testing the actual quadratic correction before asking for cancellation on all matrices.
 The [estimate on the actual doubled example](../drafts/Yin_D_F0103.md#scope) is a working argument for odd sizes, with a specific direction on the remaining site and a conditional frequency estimate.
 Its old inverse tests and the uniformity of that estimate still need independent checking before use.

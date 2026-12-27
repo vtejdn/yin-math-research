@@ -122,12 +122,15 @@ The [test on the whole pencil](../claims/Yin_C_F0708_v1.md#statement) permits ca
 The [independent sum theorem](../claims/Yin_C_F0709_v1.md#statement) includes a real part at an arbitrarily small scale beside a skew symmetric part.
 The [conditional variance argument](../claims/Yin_C_F0711_v1.md#statement) allows dependence within one upper entry.
 [Two transverse primary changes](../claims/Yin_C_F0713_v1.md#statement) give the probability theorem without a common slope under a lower covariance bound in the normalized component coordinates.
-The remaining tests include a [single oblique line approaching an axis](../drafts/Yin_D_F0109.md#line) and more general negative component diagonals.
+The [single upper direction comparison](../claims/Yin_C_F0722_v1.md#statement) now gives the probability conclusion at arbitrary phases and diagonal values under the noisy strict factor assumption.
+The [signed rank comparison](../claims/Yin_C_F0723_v1.md#statement) removes the restriction on the number of diagonal values for every flag.
 For [bounded signed entries](../claims/Yin_C_F0715_v1.md#statement) the simultaneous prescription now proves almost sure weak convergence, including the heterogeneous two-point case with both masses bounded below.
 The [sparse signed comparison](../claims/Yin_C_F0719_v1.md#statement) permits standardized Bernoulli parameters from finitely many values per letter down to \(c n^{-1/2+\delta}\) for fixed \(\delta>0\), and independent fair signs at a subexponential scale on an arbitrary signed background satisfying the array conditions.
 The [two-point test](../claims/Yin_C_F0719_v1.md#limit) obstructs a uniform argument on all ordinary solutions at smaller parameters.
-Test the actual inverse or a different choice of exposed data there.
-In probability use [ordered recovery](../claims/Yin_C_F0718_v1.md#statement) and [the derivative test at one prescribed level](../claims/Yin_C_F0720_v1.md#derivative) on the paired physical actions.
+The [full equations](../claims/Yin_C_F0724_v1.md#statement) control the omitted sites before testing the old equations.
+The [count of failed site and level pairs](../claims/Yin_C_F0725_v1.md#statement) permits arbitrary supports and all flags in the signed fluctuation regime.
+For example it proves almost sure convergence on centered standardized Bernoulli letters with zero diagonals and parameters in \([n^{-1+\delta},1/2]\) for any fixed \(0<\delta<1\), even varying by position.
+Retain arbitrary slow Lindeberg decay, heterogeneous phases and varying diagonal effects in the [singular evaluation problem](Yin_S_F0042.md#noiseless).
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.
 Curtail restricted mixture and logarithmically modified input cases while working on the original laws.

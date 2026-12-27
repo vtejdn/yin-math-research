@@ -2703,6 +2703,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0722](Yin_R_F0722_v1.md#finding) | Independent review of recovery and identity prescription at a prescribed parameter for the two ordered lists. | [v1](Yin_R_F0722_v1.md) |
 | [Yin_R_F0723](Yin_R_F0723_v1.md#finding) | Independent review of the sparse signed sufficient conditions and the limitations of uniform tests on two-point rows. | [v1](Yin_R_F0723_v1.md) |
 | [Yin_R_F0724](Yin_R_F0724_v1.md#finding) | Independent review of the common direction and derivative implication at a prescribed level. | [v1](Yin_R_F0724_v1.md) |
+| [Yin_R_F0725](Yin_R_F0725_v1.md#finding) | Independent review of the ordered drift system, its integrated rank inequality and the two uses of regular sites. | [v1](Yin_R_F0725_v1.md) |
+| [Yin_R_F0726](Yin_R_F0726_v1.md#finding) | Independent review of the common phase theorem and its nonnormal singular example. | [v1](Yin_R_F0726_v1.md) |
+| [Yin_R_F0727](Yin_R_F0727_v1.md#finding) | Independent review of the signed rank theorem with arbitrary diagonal corrections and all strict factors. | [v1](Yin_R_F0727_v1.md) |
+| [Yin_R_F0728](Yin_R_F0728_v1.md#finding) | Independent review of the full equations for sparse signed arrays and the conditional fluctuation test. | [v1](Yin_R_F0728_v1.md) |
+| [Yin_R_F0729](Yin_R_F0729_v1.md#finding) | Independent review of the simultaneous site and level count and the signed theorem for unrestricted supports. | [v1](Yin_R_F0729_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
