@@ -2742,6 +2742,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0742](Yin_R_F0742_v1.md#finding) | Independent review of the rectangular, nullity and full recovery estimates under bounded conditional fluctuations. | [v1](Yin_R_F0742_v1.md) |
 | [Yin_R_F0743](Yin_R_F0743_v1.md#finding) | Independent review of the singular sample comparison under conditional fluctuation bounds with unbounded offsets. | [v1](Yin_R_F0743_v1.md) |
 | [Yin_R_F0744](Yin_R_F0744_v1.md#finding) | Independent review of the logarithmic degree obstruction on the actual inverse and its separate spectral limit. | [v1](Yin_R_F0744_v1.md) |
+| [Yin_R_F0745](Yin_R_F0745_v1.md#finding) | Independent review of the ordered rectangular estimate and kernel dimension with two different triangular channel maps. | [v1](Yin_R_F0745_v1.md) |
+| [Yin_R_F0746](Yin_R_F0746_v1.md#finding) | Independent review of growing-dimensional recovery from a positive fraction on ordered arrays and the short-product quotient. | [v1](Yin_R_F0746_v1.md) |
+| [Yin_R_F0747](Yin_R_F0747_v1.md#finding) | Independent review of the almost sure comparison with rotating phases and a bounded part of the fluctuations. | [v1](Yin_R_F0747_v1.md) |
+| [Yin_R_F0748](Yin_R_F0748_v1.md#finding) | Independent review of the three ordered systems and first recovery on almost all sites. | [v1](Yin_R_F0748_v1.md) |
+| [Yin_R_F0749](Yin_R_F0749_v1.md#finding) | Independent review of both ordered signs on almost all sites and the loss of the uniform column bound. | [v1](Yin_R_F0749_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

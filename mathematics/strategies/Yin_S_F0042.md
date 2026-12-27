@@ -385,6 +385,22 @@ The [independent review](../audits/reviews/Yin_R_F0743_v1.md#finding) checks the
 At [logarithmic expected degree](../claims/Yin_C_F0740_v1.md#statement), even the responses of the physical inverse can have a growing number of independent coordinates supported on only a subpower number of values in one fresh row.
 The [independent review](../audits/reviews/Yin_R_F0744_v1.md#finding) verifies the loss for the previous estimate and the [spectral limit in the example](../claims/Yin_C_F0740_v1.md#spectrum).
 The [checked Fock model](../audits/literature/Miy22/Yin_U001.md#mathematical-setting) supplies the requested attribution for the local proof of the free lower bound.
+The [ordered rectangular estimate](../claims/Yin_C_F0741_v1.md#statement) allows the measured row spaces to change between intervals.
+Its [independent review](../audits/reviews/Yin_R_F0745_v1.md#finding) checks the projected tests on the different rectangles with one common choice of the unknown columns.
+In the [recovery from a positive fraction](../claims/Yin_C_F0742_v1.md#statement) the additional short products on the drive sites have dimension bounded independently of the number of levels.
+The [independent review](../audits/reviews/Yin_R_F0746_v1.md#finding) checks both propagation in squared norm and the quotient by these extra products.
+For [rotating phases with zero diagonal](../claims/Yin_C_F0743_v1.md#statement) this gives almost sure weak convergence with both components under (1) and the eventual entry bound (2).
+The [independent review](../audits/reviews/Yin_R_F0747_v1.md#finding) checks this coupling condition, the loss in the two ordered observations and the centered comparisons.
+The [working calculation](../drafts/Yin_D_F0120.md#scope) also includes [an alternative sufficient condition](../drafts/Yin_D_F0120.md#recovery) for support anywhere in the order.
+That alternative has no separate review here.
+
+For a single upper direction with an arbitrary diagonal and noiseless factors, the [three systems](../claims/Yin_C_F0744_v1.md#statement) separate ordinary products, phase differences and diagonal variations.
+The [independent review](../audits/reviews/Yin_R_F0748_v1.md#finding) verifies the gain at a separated source and recovery with a repeated color on all but a small fraction.
+The [working argument for restoring the exceptional sites](../drafts/Yin_D_F0118.md#ends) uses additional hypotheses on the distribution of the diagonal data in the site order.
+With [three choices of the normalization](../claims/Yin_C_F0745_v1.md#statement) both signs are recovered off any prescribed small fraction.
+The [independent review](../audits/reviews/Yin_R_F0749_v1.md#finding) also verifies the [physical example](../claims/Yin_C_F0745_v1.md#bad-profile) at a jump of the diagonal profile.
+There the norm of the incoming coefficients of one column can tend to zero in mean square while a required terminal coordinate stays equal to one.
+Use the equations at the remaining sites to test which combinations suffice at the drive positions.
 The [uniform alternative](../drafts/Yin_D_F0111.md#scope) is a working proposal for a family of parameters with an arbitrary predicted space.
 At smaller degrees the rectangular estimate still needs a quantitative gain over the cost of the input parameters.
 A separate possibility is to choose a larger family of primary changes without increasing the number of specified secondary leaves.

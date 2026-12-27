@@ -139,6 +139,9 @@ This uses a number of simultaneous spectral parameters of order \(\log n/\log d_
 The [conditional fluctuation extension](../claims/Yin_C_F0739_v1.md#statement) allows unbounded offsets and the stated one-component diagonals.
 At logarithmic average degree the [isolated-site calculation](../claims/Yin_C_F0740_v1.md#statement) already obstructs the uniform sampling estimate on an actual singular inverse with a boundedly invertible free denominator.
 Its output probabilities still converge in every coupling.
+With [one phase per letter and size](../claims/Yin_C_F0743_v1.md#statement) the varying-scale result includes the two rotated components with zero diagonals, under (1) and the eventual size bound (2) on the coupling.
+For one real upper direction and arbitrary (D-trunc) the [first transfer](../claims/Yin_C_F0744_v1.md#statement) uses a repeated color to obtain observations on almost all sites even with noiseless layers.
+The remaining exceptional columns can depend on the solution.
 Retain arbitrary slow Lindeberg decay, heterogeneous phases and varying diagonal effects in the [singular evaluation problem](Yin_S_F0042.md#noiseless).
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.
