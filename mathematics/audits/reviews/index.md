@@ -2024,6 +2024,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2045](Yin_R_A2045_v1.md#finding) | Independent review of comparison by lifts of free quotient generators | [v1](Yin_R_A2045_v1.md) |
 | [Yin_R_A2046](Yin_R_A2046_v1.md#finding) | Kernel projections for free quotients with a conjugation gap | [v1](Yin_R_A2046_v1.md) |
 | [Yin_R_A2047](Yin_R_A2047_v1.md#finding) | Integer ranks under a conjugation gap in a large group | [v1](Yin_R_A2047_v1.md) |
+| [Yin_R_A2048](Yin_R_A2048_v1.md#finding) | Exact comparison by varying one edge | [v1](Yin_R_A2048_v1.md) |
+| [Yin_R_A2049](Yin_R_A2049_v1.md#finding) | Independent review of the localized index obstruction and power trace realization | [v1](Yin_R_A2049_v1.md) |
+| [Yin_R_A2050](Yin_R_A2050_v1.md#finding) | Independent review of interval restrictions on signed squares and the conditional rank test | [v1](Yin_R_A2050_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
