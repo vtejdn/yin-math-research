@@ -2660,6 +2660,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0700](Yin_R_F0700_v1.md#finding) | Independent review of identity responses with variable product lists and the reverse average. | [v1](Yin_R_F0700_v1.md) |
 | [Yin_R_F0701](Yin_R_F0701_v1.md#finding) | Independent review of scalar shift selection, the entry criterion and the two products of changes. | [v1](Yin_R_F0701_v1.md) |
 | [Yin_R_F0702](Yin_R_F0702_v1.md#finding) | Independent review of convergence in probability on the original samples under the shifted transpose rank condition. | [v1](Yin_R_F0702_v1.md) |
+| [Yin_R_F0703](Yin_R_F0703_v1.md#finding) | Independent review of the finite systems for an observation in one of several classes. | [v1](Yin_R_F0703_v1.md) |
+| [Yin_R_F0704](Yin_R_F0704_v1.md#finding) | Independent review of the rectangular estimate for arbitrary maps between finitely many site classes. | [v1](Yin_R_F0704_v1.md) |
+| [Yin_R_F0705](Yin_R_F0705_v1.md#finding) | Independent review of adaptive finite diagonal corrections and the conditional exposure of signed changes. | [v1](Yin_R_F0705_v1.md) |
+| [Yin_R_F0706](Yin_R_F0706_v1.md#finding) | Independent review of recovery and identity drives for common noises and several drifts. | [v1](Yin_R_F0706_v1.md) |
+| [Yin_R_F0707](Yin_R_F0707_v1.md#finding) | Independent review of the finite-label probability theorem when every strict factor carries noise. | [v1](Yin_R_F0707_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

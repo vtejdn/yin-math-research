@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test recovery with several classes of diagonal entries and the summability question for bounded alphabets. |
+| priority | Extend the finite diagonal comparison to arbitrary constant factors and test summability on two-point laws. |
 | parent | [Planar convergence and the prescribed-level obstruction](Yin_S_F0039.md#structural-separation-of-planar-and-prescribed-level-problems) |
 
 ## Why the singular sizes require a separate comparison
@@ -290,8 +290,15 @@ For a [transpose defect of sublinear rank after subtracting a scalar](../claims/
 The [independent review](../audits/reviews/Yin_R_F0701_v1.md#finding) checks the order of the exposures and the zero-threshold criterion.
 Together these yield [the probability and centered limits for an arbitrary flag](../claims/Yin_C_F0698_v1.md#statement) under that rank hypothesis.
 The [independent review](../audits/reviews/Yin_R_F0702_v1.md#finding) verifies both orientations on the original samples and the rank reduction after the common compression.
-The next case has finitely many distinct diagonal values in the same letter, with no restriction on the speeds at which they coalesce.
-Test the [joint finite minimum with several classes](../claims/Yin_C_F0699_v1.md#statement) and seek a rectangular estimate for different drift maps on the classes.
+For [several classes of sites](../claims/Yin_C_F0699_v1.md#statement) the [independent review](../audits/reviews/Yin_R_F0703_v1.md#finding) verifies the common input on the noise rows and the first factor on an observed class.
+The [rectangular estimate](../claims/Yin_C_F0700_v1.md#statement) gives a common inverse outside a small set for each prescribed test.
+Its [independent review](../audits/reviews/Yin_R_F0704_v1.md#finding) checks the conditional law on the two rectangles and differing dimensions of the class outputs.
+A [sample choice of finitely many diagonal shifts](../claims/Yin_C_F0701_v1.md#statement) can be transferred to classes chosen on the diagonal data alone.
+The [independent review](../audits/reviews/Yin_R_F0705_v1.md#finding) checks the disjoint square and the conditional subsequences.
+For [several drifts with two identity expansions](../claims/Yin_C_F0702_v1.md#statement) the [independent review](../audits/reviews/Yin_R_F0706_v1.md#finding) checks the word coefficients and the two uses of sparsity.
+The resulting [finite-label probability limit](../claims/Yin_C_F0703_v1.md#statement) assumes noise on every strict factor.
+Its [independent review](../audits/reviews/Yin_R_F0707_v1.md#finding) checks the enlarged determinant algebra and the example with two values.
+To remove that noise hypothesis test an [extra coordinate on the observed class](../claims/Yin_C_F0704_v1.md#statement) and [a different change of channels on each class](../claims/Yin_C_F0705_v1.md#statement).
 For two-point laws the [two orientations in the doubled example](../drafts/Yin_D_F0100.md#obstruction) suggest testing the actual quadratic correction before asking for cancellation on all matrices.
 The [estimate on the actual doubled example](../drafts/Yin_D_F0103.md#scope) is a working argument for odd sizes, with a specific direction on the remaining site and a conditional frequency estimate.
 Its old inverse tests and the uniformity of that estimate still need independent checking before use.

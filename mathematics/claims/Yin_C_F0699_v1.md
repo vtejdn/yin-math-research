@@ -203,7 +203,7 @@ The observed sites can be chosen in the prescribed class without using the value
 
 ## Current assessment
 
-[Selected decision](#decision-several-classes-candidate)
+[Selected decision](#decision-several-classes-reviewed)
 
 ## Assessment history
 
@@ -224,3 +224,22 @@ The observed sites can be chosen in the prescribed class without using the value
 | support | [singular evaluations](../tasks/Yin_T_F0012_v4.md#axis-b-operators) | Use for different site classes in the Moore–Penrose comparison. |
 | dependency | [the two-space minimum](Yin_C_F0693_v2.md#boundary) | Minimum on simultaneous spaces with the intersection condition for noises. |
 | dependency | [specialization of a finite system](Yin_C_F0693_v2.md#specialization) | Evaluation on the dense parameter set and compactness of normalized maps. |
+
+### Decision several-classes-reviewed
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-27T06:15 |
+| status | proved |
+| reason | The independent review verifies the class weights, the common input on the noise rows and the order of the first factor in the observed class. This proves the claimed transfers uniformly without assuming that the additional output map is injective. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Uniform systems](#statement) | All finite equation properties, one observed class, normalized maps and the finite list across the indicated weights. |
+| argument | [Proof](#argument) | Whole argument through generic equations, loss of dimensions, specialization and compact families. |
+| support | [Common space](#dual) | Rank differences for the intersection of noise rows and individual drift tests. |
+| support | [Recovery](#specialization) | Why the observed first factor removes the kernel even without an injectivity conclusion for the corresponding output transfer. |
+| support | [singular evaluations](../tasks/Yin_T_F0012_v4.md#axis-b-operators) | Use for different site classes in the Moore–Penrose comparison. |
+| dependency | [the two-space minimum](Yin_C_F0693_v2.md#boundary) | Minimum on simultaneous spaces with the intersection condition for noises. |
+| dependency | [specialization of a finite system](Yin_C_F0693_v2.md#specialization) | Evaluation on the dense parameter set and compactness of normalized maps. |
+| review | [Independent review](../audits/reviews/Yin_R_F0703_v1.md#finding) | Independent review of the finite systems for an observation in one of several classes. |
