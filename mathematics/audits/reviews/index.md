@@ -2913,6 +2913,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0836](Yin_R_F0836_v1.md#finding) | Independent review of correlated column pairs, the sharp positive correction and a fixed expression vanishing in norm. | [v1](Yin_R_F0836_v1.md) |
 | [Yin_R_F0837](Yin_R_F0837_v1.md#finding) | Independent review of the one singular value criterion and rank-one positive regularization at all fixed weights. | [v1](Yin_R_F0837_v1.md) |
 | [Yin_R_F0838](Yin_R_F0838_v1.md#finding) | Independent review of the support geometry, comparison of upper tails and sufficient bounded-size test. | [v1](Yin_R_F0838_v1.md) |
+| [Yin_R_F0839](Yin_R_F0839_v1.md#finding) | Independent review of both boundary criteria, deterministic classification, realization, trace budget, sources and expression tests. | [v1](Yin_R_F0839_v1.md) |
+| [Yin_R_F0840](Yin_R_F0840_v1.md#finding) | Independent review of the least logarithmic cost, rank-one interpolation, grouping on the given sizes, sharp excesses and sample path application. | [v1](Yin_R_F0840_v1.md) |
+| [Yin_R_F0841](Yin_R_F0841_v1.md#finding) | Independent review of the converse for four equal positive squares and one arbitrary negative square, including the third moment and all constants. | [v1](Yin_R_F0841_v1.md) |
+| [Yin_R_F0842](Yin_R_F0842_v1.md#finding) | Independent review of the weighted five-square converse, including all transferred estimates and modes. | [v1](Yin_R_F0842_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

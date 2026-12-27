@@ -719,6 +719,18 @@ For unbounded support use [one sector per complementary component](../claims/Yin
 The [bounded-size norm test](../claims/Yin_C_F0834_v1.md#bounded) suffices when the compact support has the required geometry, in particular for a selfadjoint free value, even with nonnormal finite evaluations.
 The [independent review](../audits/reviews/Yin_R_F0838_v1.md#finding) also verifies the three deterministic examples limiting this inference.
 
+For a [free unitary or selfadjoint value](../claims/Yin_C_F0835_v1.md#statement), use an asymptotic contraction or a one-sided imaginary part bound, respectively.
+The boundary law must dominate no positive multiple of uniform arc length or of the standard Cauchy probability in the corresponding test.
+These alternatives give almost sure convergence on the original samples without estimating the logarithmic tails.
+The [independent review](../audits/reviews/Yin_R_F0839_v1.md#finding) also verifies the [complete deterministic range](../claims/Yin_C_F0835_v1.md#classification) and its sharpness by matrices with at most one defect direction.
+The sharpness concerns the comparison hypotheses alone.
+
+For a proposed weak limit \(\lambda\) of finite positive logarithmic moment, measure the obstruction by the [essential supremum of the excess potential](../claims/Yin_C_F0836_v1.md#statement) over the free Brown potential.
+At vanishing relative rank it is the minimum excess of the singular logarithmic moment after subtracting the escaping eigenvalue logarithms.
+Under convergence of the input singular logarithmic moment it is also the least limit of the normalized trace of \(\log(I+|B-A|)\) for changing \(A\) to \(B\).
+The [independent review](../audits/reviews/Yin_R_F0840_v1.md#finding) verifies both groupings and the [attainment with arbitrary common escape](../claims/Yin_C_F0836_v1.md#escape).
+Any exclusion beyond this bound on the unmodified path has to use more information than the translated weak singular laws and the indicated logarithmic excesses.
+
 <a id="couplings"></a>
 ### Which path laws are being extended
 

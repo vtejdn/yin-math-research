@@ -178,6 +178,8 @@ A bound proved on a positive fraction of the original samples cannot by itself h
 There is a [fixed modification of vanishing norm](../claims/Yin_C_F0828_v1.md#amplitude) at [some sublinear rank](../claims/Yin_C_F0828_v1.md#floor) for every fixed nested evaluation on a prescribed sequence of one-size laws.
 Keep the added independent Gaussian letters in this statement.
 The [free support and upper tails](Yin_S_F0042.md#geometry) yield almost sure limits without any additional letters for a class of nonnormal finite evaluations.
+A [boundary test](../claims/Yin_C_F0835_v1.md#statement) for contractions or dissipative evaluations also works with no upper tail condition.
+For general rank changes the [least logarithmic cost](../claims/Yin_C_F0836_v1.md#statement) specifies how far the potential can exceed the free potential and when that bound is attained.
 The [row weight comparison](Yin_S_F0042.md#projective-weights) also gives a test for the original parameters outside a set of dimension zero under its degree condition.
 The [growth and ordinary potential route](Yin_S_F0040.md#route) now gives the [unconditional radius criterion](../claims/Yin_C_F0805_v1.md#statement) for the universal ordinary disk moment guarantee under each of the three input assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.
@@ -195,6 +197,11 @@ This locates the first failure at degree three in two selfadjoint variables with
 The [two-endpoint calculation](../claims/Yin_C_F0823_v1.md#argument) now gives the converse with any number of mixed and linear terms when at most four letters occur squared.
 The [review](../audits/reviews/Yin_R_F0827_v1.md#finding) also covers the [five-square profile](../claims/Yin_C_F0823_v1.md#five), which matches the first two moments of the free law and fails at the third.
 This is a limit of the two-moment inference.
+The [third moment argument](../claims/Yin_C_F0837_v1.md#third) now excludes every positive limiting loss for four equally weighted positive squares and one negative square of any weight.
+The [independent review](../audits/reviews/Yin_R_F0841_v1.md#finding) also verifies the application to that five-square profile.
+For [arbitrary positive weights on those four squares](../claims/Yin_C_F0838_v1.md#statement), normalize by the missing variance and retain three variances in the tree expansion.
+They control the new covariance terms as checked in the [weighted review](../audits/reviews/Yin_R_F0842_v1.md#finding).
+These two results concern sums of squares, with any permutation and invertible complex affine change of the output.
 To test a proposed finite profile in any degree, the [word path calculation](../claims/Yin_C_F0824_v1.md#statement) bounds the required comparison by \(4^d\) moments, with \(d\) determined by the two lists of matrix states and site classes.
 Its [independent review](../audits/reviews/Yin_R_F0828_v1.md#finding) checks the order argument and realizations of all the variance deficits with exact upper variances.
 Under the [matrix coefficient condition](../claims/Yin_C_F0825_v1.md#condition) there is a finite decision for each active letter by testing all deletions of letters having square terms.
