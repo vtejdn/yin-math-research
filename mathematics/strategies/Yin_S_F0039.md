@@ -120,7 +120,8 @@ This includes the repeated Jordan example.
 The [finite-value comparison](../claims/Yin_C_F0703_v2.md#statement) now allows any fixed number of values chosen on the sample, with arbitrary noiseless layers, multiplicities and extensions.
 The [test on the whole pencil](../claims/Yin_C_F0708_v1.md#statement) permits cancellation between letters within each sign.
 The [independent sum theorem](../claims/Yin_C_F0709_v1.md#statement) includes a real part at an arbitrarily small scale beside a skew symmetric part.
-Test dependent components of a single upper entry, keeping the original independent unordered pairs.
+The [conditional variance argument](../claims/Yin_C_F0711_v1.md#statement) allows dependence within one upper entry.
+Test whether [transverse primary changes](../claims/Yin_C_F0713_v1.md#statement) suffice when the usable directions depend on the position.
 Continue also the test of summability for two-point laws.
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.

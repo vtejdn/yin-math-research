@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test dependent directions within one upper entry and summability for two-point entries. |
+| priority | Test changing directions at different upper entries and summability for two-point entries. |
 | parent | [Planar convergence and the prescribed-level obstruction](Yin_S_F0039.md#structural-separation-of-planar-and-prescribed-level-problems) |
 
 ## Why the singular sizes require a separate comparison
@@ -311,7 +311,12 @@ The [independent review](../audits/reviews/Yin_R_F0707_v2.md#finding) verifies b
 Its [independent review](../audits/reviews/Yin_R_F0712_v1.md#finding) checks the conditional median argument for the original independent letters and the separation in every allowed diagonal basis.
 For [independent signed summands](../claims/Yin_C_F0709_v1.md#statement) keep all the generators while taking both marks from a single large coefficient.
 The [independent review](../audits/reviews/Yin_R_F0713_v1.md#finding) verifies uniformity when a component vanishes, and the example at an exponentially small relative scale.
-When the components at a single pair are dependent, test the [rectangular and exterior estimates for entry vectors](../claims/Yin_C_F0710_v1.md#statement) and sample a conditional change of a large component.
+The [vector entry estimates](../claims/Yin_C_F0710_v1.md#statement) allow dependent coefficients at one unordered pair with a lower covariance bound in the normalized coordinates.
+The [independent review](../audits/reviews/Yin_R_F0714_v1.md#finding) checks the fresh rectangle and the additional signs required for the exterior estimates.
+With [one oblique direction of conditional variation](../claims/Yin_C_F0711_v1.md#statement) the two resolvent terms use reciprocal phases.
+The [independent review](../audits/reviews/Yin_R_F0715_v1.md#finding) checks both orders, the expansion after flipping the direction and the three-point separation.
+Test [a common direction on a positive fraction of the entries](../claims/Yin_C_F0712_v1.md#statement) using different classes for centers and leaves.
+For [two transverse primary changes](../claims/Yin_C_F0713_v1.md#statement) check the count with a single set of parameters, and the prediction on the two scalar lists without dividing by the smaller coefficient.
 For two-point laws the [two orientations in the doubled example](../drafts/Yin_D_F0100.md#obstruction) suggest testing the actual quadratic correction before asking for cancellation on all matrices.
 The [estimate on the actual doubled example](../drafts/Yin_D_F0103.md#scope) is a working argument for odd sizes, with a specific direction on the remaining site and a conditional frequency estimate.
 Its old inverse tests and the uniformity of that estimate still need independent checking before use.

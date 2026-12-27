@@ -207,7 +207,7 @@ This proves the second assertion with the stated restrictions.
 
 ## Current assessment
 
-[Selected decision](#decision-entry-vectors-candidate)
+[Selected decision](#decision-entry-vectors-reviewed)
 
 ## Assessment history
 
@@ -254,3 +254,48 @@ This proves the second assertion with the stated restrictions.
 | dependency | [the complementary equations on the fresh rectangle](Yin_C_F0696_v1.md#rectangle) | Old equations and the fresh variables. |
 | dependency | [interpolation rank comparison](Yin_C_F0696_v1.md#interpolation) | Degree and variable counts. |
 | dependency | [the reverse average](Yin_C_F0696_v1.md#reverse) | Distribution on assignments before taking positive sections. |
+
+### Decision entry-vectors-reviewed
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-27T07:22 |
+| status | proved |
+| reason | The independent review verifies the whole-vector row bounds and the covariance projection, the signed exterior tests, and the original interpolation and reverse counts with full records on unordered pairs. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Independent unordered pairs](#statement) | Both conclusions under the stated covariance and sign hypotheses, including the prescribed reverse distribution. |
+| argument | [Proof](#argument) | Whole proof for joint components on a single unordered pair. |
+| support | [Rectangular test](#rectangular) | Covariance lower bound, exceptional rows and Gaussian transfer. |
+| support | [Ordinary sites](#ordinary) | Two class-restricted ranges for signed components. |
+| support | [Prescriptions](#observation) | Resampling whole vectors in the interpolation and reverse counts. |
+| support | [singular evaluations](../tasks/Yin_T_F0012_v4.md#axis-b-operators) | Use for the physical observations in the singular evaluation problem. |
+| support | [the marginal triangular array hypotheses](../tasks/Yin_T_F0013_v2.md#input-model) | Individual upper and diagonal hypotheses. |
+| dependency | [rectangular estimate (4)–(5)](Yin_C_F0700_v1.md#statement) | Target rectangular statement and the deterministic parts of its proof. |
+| dependency | [positive observation estimate](Yin_C_F0706_v1.md#statement) | Target all-site bounds and coefficient conventions. |
+| dependency | [the response calculation](Yin_C_F0706_v1.md#responses) | Restrictions on designated sites and reversals. |
+| dependency | [the scalar concentration inequality (6)](Yin_C_F0398_v1.md#proof) | Single scalar comparison on retained row coordinates. |
+| dependency | [uniform clipped and singular bounds](Yin_C_F0399_v1.md#proof) | One matrix at a time for clipped leakage and large singular counts. |
+| dependency | [cap on the remaining input](Yin_C_F0700_v1.md#cap) | Relative bound on the largest input away from an exceptional set. |
+| dependency | [choice of input planes](Yin_C_F0700_v1.md#planes) | Old coordinates and nets for each class. |
+| dependency | [elimination of the old equations](Yin_C_F0700_v1.md#old) | Elimination before exposing the new vectors. |
+| dependency | [the comparison at fixed accuracy](Yin_C_F0700_v1.md#cross) | Covariance, realification and Gaussian small probabilities. |
+| dependency | [the Gaussian comparison](Yin_C_F0399_v1.md#cross) | Coupling after freezing the old variables. |
+| dependency | [common exceptional set for the inverse](Yin_C_F0700_v1.md#inverse) | Selection of one exceptional coordinate set. |
+| dependency | [ordinary preparation with class-restricted tests](Yin_C_F0706_v1.md#preparation) | Prescribed larger support range and designated outputs. |
+| dependency | [the scalar test (4)–(6)](Yin_C_F0419_v1.md#direction) | Copied-row argument with a new energy. |
+| dependency | [count of real linear tests](Yin_C_F0401_v1.md#linear) | The parameter dimension and number of output patterns. |
+| dependency | [the combination of disjoint witnesses](Yin_C_F0419_v1.md#exterior) | Gaussian combination of nested omissions and exterior leakage. |
+| dependency | [summable choice of stages](Yin_C_F0545_v1.md#sites) | Exponential bounds and stage selection. |
+| dependency | [positive lists and scalar extension](Yin_C_F0706_v1.md#lists) | Uniformity for the finite systems with extra scalar. |
+| dependency | [first recovery](Yin_C_F0706_v1.md#first) | Use of the rectangular inverse for the measured columns. |
+| dependency | [successive deletion step](Yin_C_F0706_v1.md#iteration) | Exterior iteration and dimensions of residual spaces. |
+| dependency | [operator estimate](Yin_C_F0706_v1.md#operator) | The sparse forcing argument. |
+| dependency | [fresh-row test (9)](Yin_C_F0626_v1.md#fresh) | The two polynomial comparisons from row concentration. |
+| dependency | [the logarithmic precision](Yin_C_F0626_v1.md#precision) | Allowed ratio of perturbation to coefficient size. |
+| dependency | [uniform tables](Yin_C_F0626_v1.md#adaptive) | Postselection over lists and table probabilities. |
+| dependency | [the complementary equations on the fresh rectangle](Yin_C_F0696_v1.md#rectangle) | Old equations and the fresh variables. |
+| dependency | [interpolation rank comparison](Yin_C_F0696_v1.md#interpolation) | Degree and variable counts. |
+| dependency | [the reverse average](Yin_C_F0696_v1.md#reverse) | Distribution on assignments before taking positive sections. |
+| review | [Independent review](../audits/reviews/Yin_R_F0714_v1.md#finding) | Independent review of the rectangular and signed observation estimates for dependent components within one entry. |
