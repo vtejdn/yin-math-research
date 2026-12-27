@@ -2854,6 +2854,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0807](Yin_R_F0807_v1.md#finding) | Independent review of the ordinary matching obstruction and its cyclic variant. | [v1](Yin_R_F0807_v1.md) |
 | [Yin_R_F0808](Yin_R_F0808_v1.md#finding) | Independent review of the one-rank example, the parity count and the shorter border. | [v1](Yin_R_F0808_v1.md) |
 | [Yin_R_F0809](Yin_R_F0809_v1.md#finding) | Independent review of universal nested disk moments and uniform estimates for continuous tests. | [v1](Yin_R_F0809_v1.md) |
+| [Yin_R_F0810](Yin_R_F0810_v1.md#finding) | Independent review of prescribed diagonal paths, extension probabilities and the simultaneous spectral application. | [v1](Yin_R_F0810_v1.md) |
+| [Yin_R_F0811](Yin_R_F0811_v1.md#finding) | Independent review of singularities and exact potential moment thresholds on two exceptional sites. | [v1](Yin_R_F0811_v1.md) |
+| [Yin_R_F0812](Yin_R_F0812_v1.md#finding) | Independent review of individual coefficient tests for disk errors and doubling envelopes. | [v1](Yin_R_F0812_v1.md) |
+| [Yin_R_F0813](Yin_R_F0813_v1.md#finding) | Independent review of local sparse kernels, component estimates and the spectral transfer. | [v1](Yin_R_F0813_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

@@ -161,6 +161,9 @@ The [rectangular graph](../claims/Yin_C_F0798_v1.md#statement) extends these con
 For [sparse supports](Yin_S_F0042.md#sparse-degree) the comparison of two quantiles [gives almost sure convergence](../claims/Yin_C_F0800_v1.md#statement) for signed letters at arbitrarily slowly growing expected degree.
 The [nested conclusion](../claims/Yin_C_F0802_v1.md#statement) also allows the four equiprobable phases on nonzero entries.
 For centered indicators keep the [subspace test](../claims/Yin_C_F0801_v1.md#criterion) separate from the [obstruction to matching](../claims/Yin_C_F0804_v1.md#statement) when one rank is lost.
+Any prescribed [coupling of the diagonals](../claims/Yin_C_F0806_v1.md#statement) admits a common extension with almost sure weak convergence for any given countable family of nested expressions.
+For the universal quantifier, test the [tail unions](../claims/Yin_C_F0806_v1.md#tests) when part of the law is prescribed, or summability of unconditioned errors when the sizes can be independent.
+The [two-site construction](../claims/Yin_C_F0807_v1.md#statement) separates eventual exactness and ordinary disk convergence between extensions of the same diagonal law while both weak limits persist.
 For the [remaining almost sure problem](Yin_S_F0042.md#graphs) test failures of vanishing but nonsummable probability.
 A bound proved on a positive fraction of the original samples cannot by itself handle them.
 The [growth and ordinary potential route](Yin_S_F0040.md#route) now gives the [unconditional radius criterion](../claims/Yin_C_F0805_v1.md#statement) for the universal ordinary disk moment guarantee under each of the three input assumptions.

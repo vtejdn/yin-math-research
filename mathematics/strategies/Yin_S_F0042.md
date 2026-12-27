@@ -603,6 +603,18 @@ Even at the [same homogeneous probabilities and with bounded free inverses](../c
 The [independent review](../audits/reviews/Yin_R_F0808_v1.md#finding) includes the spectral limit for the shorter version by a change of the border.
 For the longer version, determine the contribution of the mean subtractions on the actual finite kernels.
 A failure of this matching alone gives no conclusion against weak convergence.
+The [local equations on connected sets](../claims/Yin_C_F0809_v1.md#test) address centered indicators with probabilities constant within each letter.
+Successive deletions using [private edges in every color](../claims/Yin_C_F0809_v1.md#graph) leave components of order at most \(\lceil 400\log n/d\rceil\) when the degrees are comparable to \(d\).
+The [independent review](../audits/reviews/Yin_R_F0813_v1.md#finding) checks the local equations, the possibility of cancellation between components and the transfer after changing an outer group.
+A test of [only the required components](../claims/Yin_C_F0809_v1.md#shorter) can suffice even with nonzero local kernels.
+
+<a id="couplings"></a>
+### Which path laws are being extended
+
+The [diagonal path theorem](../claims/Yin_C_F0806_v1.md#statement) constructs some extension with almost sure weak convergence even when the diagonal process is prescribed.
+The [independent review](../audits/reviews/Yin_R_F0810_v1.md#finding) verifies both conditional and unrestricted extension criteria.
+For a result valid under arbitrary couplings, control all the one-size error probabilities in the [unrestricted test](../claims/Yin_C_F0806_v1.md#tests) with all entries still random.
+The [two-site example](../claims/Yin_C_F0807_v1.md#argument) shows the risk of switching the conditioning in the ordinary disk problem.
 
 The [uniform alternative](../drafts/Yin_D_F0111.md#scope) is a working proposal for a family of parameters with an arbitrary predicted space.
 At smaller degrees the rectangular estimate still needs a quantitative gain over the cost of the input parameters.

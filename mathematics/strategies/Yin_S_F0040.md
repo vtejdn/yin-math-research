@@ -75,8 +75,13 @@ The [probability limit including singular samples](../claims/Yin_C_F0799_v1.md#s
 Hence the [universal disk moment criterion](../claims/Yin_C_F0805_v1.md#statement) only requires the finite radius test over every rank of the expression.
 Even one disk and one pair of exponents for each input sequence suffice.
 The [independent review](../audits/reviews/Yin_R_F0809_v1.md#finding) also verifies the [uniform estimates](../claims/Yin_C_F0805_v1.md#uniform) for test families with a common bound.
-For a single array test the positive logarithm separately.
-Almost sure growth bounds on the full sequence require the corresponding [pathwise weak conclusion](Yin_S_F0042.md#graphs).
+The [two exceptional sites](../claims/Yin_C_F0807_v1.md#statement) give any prescribed positive cutoff for moments of ordinary disk errors with bounded free inverses, and either behavior at the endpoint.
+Their [independent review](../audits/reviews/Yin_R_F0811_v1.md#finding) checks the conditional probabilities, the bounds on minors even off the typical event and the logarithmic test thresholds.
+For an individual array the [affine minors at the realized rank](../claims/Yin_C_F0808_v1.md#minors) give the full disk criterion.
+The [integrated coefficient estimate](../claims/Yin_C_F0808_v1.md#comparison) tests every doubling envelope using a fixed power of the chosen expression.
+Its [independent review](../audits/reviews/Yin_R_F0812_v1.md#finding) covers even the possibility of an unbounded target.
+For the pathwise version retain weak convergence as a separate requirement.
+For nested inverses under the qualitative hypotheses this is known in [a suitable extension of any given diagonal law](../claims/Yin_C_F0806_v1.md#statement).
 Retain the distinction between uniform guarantees by exponent and optimal growth for an individual expression.
 The exact and Moore–Penrose conventions can have different sets of finite witnesses.
 For rational functions keep the [reachable pole test](../claims/Yin_C_F0466_v1.md#statement) in view before transferring any upper growth argument.
