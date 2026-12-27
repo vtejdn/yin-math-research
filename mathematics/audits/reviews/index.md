@@ -2685,6 +2685,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0713](Yin_R_F0713_v1.md#finding) | Independent review of convergence for signed independent summands with arbitrarily small coefficients. | [v1](Yin_R_F0713_v1.md) |
 | [Yin_R_F0714](Yin_R_F0714_v1.md#finding) | Independent review of the rectangular and signed observation estimates for dependent components within one entry. | [v1](Yin_R_F0714_v1.md) |
 | [Yin_R_F0715](Yin_R_F0715_v1.md#finding) | Independent review of the oblique phase argument, conditional changes of a whole record and the three-point example. | [v1](Yin_R_F0715_v1.md) |
+| [Yin_R_F0716](Yin_R_F0716_v1.md#finding) | Independent review of oblique changes on a positive fraction of the entries with different center and leaf classes. | [v1](Yin_R_F0716_v1.md) |
+| [Yin_R_F0717](Yin_R_F0717_v1.md#finding) | Independent review of the covariance criterion using two transverse changes and paired matrix responses. | [v1](Yin_R_F0717_v1.md) |
+| [Yin_R_F0718](Yin_R_F0718_v1.md#finding) | Independent review of the loss of the two uniform observation estimates as covariance degenerates. | [v1](Yin_R_F0718_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

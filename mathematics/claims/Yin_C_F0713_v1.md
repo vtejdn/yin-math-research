@@ -37,6 +37,8 @@ Logarithmic potentials centered by their respective unit disk averages converge 
 <a id="setup"></a>
 ## The fixed comparison to be tested
 
+All convergence and moment assertions here test the laws at individual sizes against deterministic limits.
+Realize the size samples independently before conditioning on an entire sequence of diagonal data, which preserves those laws.
 Condition on the diagonal data as in [the reference argument](Yin_C_F0711_v1.md#reference), using just the exact signs off the diagonal and the finite-value assumption on the negative component diagonal.
 Take the fixed signs, positive classes and vanishing shifts along the indicated conditional subsequences.
 The original letters \(W\) satisfy the independent array assumptions there, since the upper variances add pointwise with the squared coefficients and the diagonal values are now deterministic.
@@ -313,7 +315,7 @@ This proves the local area assertion up to a scalar and the stated weak and cent
 
 ## Current assessment
 
-[Selected decision](#decision-two-drives-candidate)
+[Selected decision](#decision-two-drives-reviewed)
 
 ## Assessment history
 
@@ -360,3 +362,48 @@ This proves the local area assertion up to a scalar and the stated weak and cent
 | dependency | [the prescribed-coordinate incidence theorem](Yin_C_F0635_v1.md#statement) | Arbitrary graph and scalar direction applied on doubled indices. |
 | dependency | [coefficient calculation](Yin_C_F0703_v2.md#derivative) | Restoring initial derivatives and eliminating the floor. |
 | dependency | [the two ranks and limit on the actual letters](Yin_C_F0709_v1.md#limit) | Stack, final compression and transfer to the centered measures. |
+
+### Decision two-drives-reviewed
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-27T07:40 |
+| status | proved |
+| reason | The independent review verifies the two transverse pools, the saving per corrected site for a paired response, the determinant of the two scalar equations and the predictor indices. The proof explicitly makes the one-size law reduction before conditioning. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Covariance condition](#statement) | All stated conclusions under (1), with arbitrarily small summand coefficients. |
+| argument | [Proof](#argument) | Whole proof for paired drives and scalar leaf predictions. |
+| support | [Candidate differences](#records) | Two separated primary pools, simultaneous exchanges and the secondary scale. |
+| support | [Axis parameters](#drives) | Two prescribed matrix responses per axis, correction and interpolation. |
+| support | [Leaf equation](#equations) | The two actual observations and scalar elimination without loss from the smaller coefficient. |
+| support | [Incidence](#prediction) | Prescribed predictors on doubled indices with the original leaves. |
+| support | [Limit](#limit) | Transfer to the original inverse, weights and convergence. |
+| support | [singular evaluations](../tasks/Yin_T_F0012_v4.md#axis-b-operators) | Full-size evaluation including singular denominators. |
+| dependency | [the oblique direction comparison](Yin_C_F0711_v1.md#statement) | Coefficient and entry model without its directional requirement. |
+| dependency | [the reference argument](Yin_C_F0711_v1.md#reference) | Conditional projection and treatment of the diagonals. |
+| dependency | [reference signs and coefficients](Yin_C_F0709_v1.md#reference) | Reference signs and substitution. |
+| dependency | [full algebra and factorization (5)](Yin_C_F0709_v1.md#algebra) | Both markers in the reference component and the full word list. |
+| dependency | [volume and degree comparison (6)](Yin_C_F0709_v1.md#center) | Actual diagonal copies and the quantitative determinant comparison. |
+| dependency | [vector observation statement](Yin_C_F0710_v1.md#statement) | Observation estimates for jointly varying coordinates. |
+| dependency | [the sampling argument](Yin_C_F0709_v1.md#sample) | Physical slots, projections and nullity bounds. |
+| dependency | [squared difference sampling](Yin_C_F0441_v1.md#sampling) | Construction of records with independent Bernoulli marks. |
+| dependency | [reverse weight count for a whole vector](Yin_C_F0711_v1.md#sample) | Ordered cuts, old data and averaging over the two leaves. |
+| dependency | [positive probability box selection](Yin_C_F0630_v1.md#grids) | Product words and the positive lower bound. |
+| dependency | [grouping at both maxima](Yin_C_F0624_v1.md#selection) | Finite grouping using both polynomial lists. |
+| dependency | [identity prescription with two extra leaf equations](Yin_C_F0706_v1.md#responses) | Corrections at a site with a designated class. |
+| dependency | [directional count](Yin_C_F0696_v1.md#correction) | The dual count for failures before correcting the list. |
+| dependency | [fixed-row estimate on identity drives](Yin_C_F0695_v1.md#drives) | Least stretch for separate forces and scalar rows. |
+| dependency | [the cross rectangle](Yin_C_F0696_v1.md#rectangle) | Full repeated columns and containment of the correction. |
+| dependency | [the old variable bound (6)](Yin_C_F0696_v1.md#count) | Eliminating all but the stated number of old parameters. |
+| dependency | [entry vector version of the interpolation](Yin_C_F0710_v1.md#observation) | Uniform interpolation test with the entire entry vector. |
+| dependency | [two ordered responses](Yin_C_F0698_v1.md#observation) | The two targets, Boolean forms and two orders of the resolvent identity. |
+| dependency | [the disk calculation](Yin_C_F0698_v1.md#selection) | Heights, normalization and degree bounds. |
+| dependency | [phase calculation](Yin_C_F0711_v1.md#phase) | How the two secondary weights enter a contraction. |
+| dependency | [the leaf operator and probe estimates](Yin_C_F0703_v2.md#disk) | Common event, finite menu, averaging and operator estimates. |
+| dependency | [return estimate](Yin_C_F0630_v1.md#returns) | The common member with a logarithmic replacement pool. |
+| dependency | [the prescribed-coordinate incidence theorem](Yin_C_F0635_v1.md#statement) | Arbitrary graph and scalar direction applied on doubled indices. |
+| dependency | [coefficient calculation](Yin_C_F0703_v2.md#derivative) | Restoring initial derivatives and eliminating the floor. |
+| dependency | [the two ranks and limit on the actual letters](Yin_C_F0709_v1.md#limit) | Stack, final compression and transfer to the centered measures. |
+| review | [Independent review](../audits/reviews/Yin_R_F0717_v1.md#finding) | Independent review of the covariance criterion using two transverse changes and paired matrix responses. |

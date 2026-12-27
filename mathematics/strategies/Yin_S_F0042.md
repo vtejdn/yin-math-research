@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test changing directions at different upper entries and summability for two-point entries. |
+| priority | Test nearly collinear components in the physical equations and summability for two-point entries. |
 | parent | [Planar convergence and the prescribed-level obstruction](Yin_S_F0039.md#structural-separation-of-planar-and-prescribed-level-problems) |
 
 ## Why the singular sizes require a separate comparison
@@ -315,8 +315,14 @@ The [vector entry estimates](../claims/Yin_C_F0710_v1.md#statement) allow depend
 The [independent review](../audits/reviews/Yin_R_F0714_v1.md#finding) checks the fresh rectangle and the additional signs required for the exterior estimates.
 With [one oblique direction of conditional variation](../claims/Yin_C_F0711_v1.md#statement) the two resolvent terms use reciprocal phases.
 The [independent review](../audits/reviews/Yin_R_F0715_v1.md#finding) checks both orders, the expansion after flipping the direction and the three-point separation.
-Test [a common direction on a positive fraction of the entries](../claims/Yin_C_F0712_v1.md#statement) using different classes for centers and leaves.
-For [two transverse primary changes](../claims/Yin_C_F0713_v1.md#statement) check the count with a single set of parameters, and the prediction on the two scalar lists without dividing by the smaller coefficient.
+[A common direction on a positive fraction of the entries](../claims/Yin_C_F0712_v1.md#statement) suffices on one marked letter per nonconstant type.
+The [independent review](../audits/reviews/Yin_R_F0716_v1.md#finding) checks the source on the leaf class, the correction on the center class and the four-edge separation under all diagonal changes of basis.
+[Two transverse primary changes](../claims/Yin_C_F0713_v1.md#statement) remove the directional and conditional variance assumptions, keeping the normalized covariance and diagonal conditions.
+The [independent review](../audits/reviews/Yin_R_F0717_v1.md#finding) checks the correction with two matrices on each axis and the scalar system with determinant equal to the squared modulus of the actual increment.
+The [three-point test on all quadruples](../drafts/Yin_D_F0109.md#scope) examines how few parallel differences can remain in any common diagonal basis.
+The [triangular combination](../claims/Yin_C_F0714_v1.md#statement) rules out both auxiliary observation estimates without a covariance restriction, even at positive definite covariance tending to a singular limit.
+The [independent review](../audits/reviews/Yin_R_F0718_v1.md#finding) checks each failure rate and the distinction from a spectral counterexample.
+For the [single oblique line](../drafts/Yin_D_F0109.md#line) retain the two physical orientations and their actual channel coefficients.
 For two-point laws the [two orientations in the doubled example](../drafts/Yin_D_F0100.md#obstruction) suggest testing the actual quadratic correction before asking for cancellation on all matrices.
 The [estimate on the actual doubled example](../drafts/Yin_D_F0103.md#scope) is a working argument for odd sizes, with a specific direction on the remaining site and a conditional frequency estimate.
 Its old inverse tests and the uniformity of that estimate still need independent checking before use.

@@ -235,7 +235,7 @@ The separation concerns only the stated hypotheses.
 
 ## Current assessment
 
-[Selected decision](#decision-cross-classes-candidate)
+[Selected decision](#decision-cross-classes-reviewed)
 
 ## Assessment history
 
@@ -286,3 +286,52 @@ The separation concerns only the stated hypotheses.
 | dependency | [rank bounds and limiting step](Yin_C_F0709_v1.md#limit) | Actual array estimates, compression and convergence. |
 | dependency | [the realization on the singular odd sizes](Yin_C_F0709_v1.md#example) | Fixed example of the denominator and output. |
 | dependency | [product-law obstruction](Yin_C_F0711_v1.md#example) | Distance from product laws for rotated three-point supports. |
+
+### Decision cross-classes-reviewed
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-27T07:36 |
+| status | proved |
+| reason | The independent review verifies recovery on the terminal class with a different observation class, the two ordered responses, the transported direction and the obstruction on four edges under every permitted diagonal basis change. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Positive density](#statement) | All stated limits and separation under any diagonal unitary choices. |
+| argument | [Proof](#argument) | Whole argument allowing different endpoint classes for every marked letter. |
+| support | [Drives](#response) | Corrected centers and terminal inverse blocks on potentially different classes. |
+| support | [Transports](#directions) | The four active transports in (3) and their use in (4). |
+| support | [Derivative](#transfer) | Both endpoint tests and the common list. |
+| support | [Four-edge test](#example) | The changing three-point supports and the phase obstruction. |
+| support | [singular evaluations](../tasks/Yin_T_F0012_v4.md#axis-b-operators) | Full-size evaluation including singular denominators. |
+| dependency | [the conditional variance comparison](Yin_C_F0711_v1.md#statement) | Realization, entry laws, first covariance inequality and limiting conclusions. |
+| dependency | [flag of the middle pencil](Yin_C_F0628_v1.md#statement) | The strict flag and nonconstant types. |
+| dependency | [oblique marker calculation](Yin_C_F0711_v1.md#reference) | Reference signs, conditional partition, shifts and nonvanishing directional sum. |
+| dependency | [the two-candidate construction](Yin_C_F0711_v1.md#record) | Construction restricted to each prescribed graph. |
+| dependency | [the common preparation](Yin_C_F0706_v1.md#preparation) | Class-restricted projection bounds. |
+| dependency | [positive observation spaces (1)–(4)](Yin_C_F0706_v1.md#statement) | All-site recovery and force bounds separately for each terminal class. |
+| dependency | [entry vector extension](Yin_C_F0710_v1.md#observation) | Observation and interpolation with the entire entry vector. |
+| dependency | [response argument](Yin_C_F0706_v1.md#responses) | The local response proof extended to a different source class. |
+| dependency | [the construction of the lists](Yin_C_F0706_v1.md#lists) | Finite product expressions with specified terminal inverse blocks. |
+| dependency | [fixed-row bound for the identity drive](Yin_C_F0695_v1.md#drives) | Least stretch and scalar force recovery on identity drives. |
+| dependency | [directional count and correction](Yin_C_F0696_v1.md#correction) | Correction on an observed class. |
+| dependency | [selection of cross columns](Yin_C_F0696_v1.md#rectangle) | Containment of the coefficient images before interpolation. |
+| dependency | [old-parameter count](Yin_C_F0696_v1.md#count) | Use of the whole system and disjoint extra rows. |
+| dependency | [interpolation rank comparison](Yin_C_F0696_v1.md#interpolation) | Uniform conditional exponential bounds. |
+| dependency | [reverse test for a change of a vector record](Yin_C_F0711_v1.md#sample) | Reverse averages with fixed lower fractions of eligible neighbors and degrees. |
+| dependency | [active coordinate identifications (3)](Yin_C_F0707_v1.md#selectors) | The two active changes of class. |
+| dependency | [reference marker construction](Yin_C_F0694_v1.md#words) | Choice of the marker, supported factors and active invertibility. |
+| dependency | [the enlarged algebra](Yin_C_F0709_v1.md#algebra) | All component generators in the finite word lists. |
+| dependency | [the path reduction (2)](Yin_C_F0707_v1.md#paths) | Spaces with specified initial and final classes. |
+| dependency | [force identity (7)](Yin_C_F0707_v1.md#directions) | The force map at either endpoint from the original reference direction. |
+| dependency | [the two resolvent identities and phases](Yin_C_F0711_v1.md#phase) | Oblique phase factors at the alternative and base. |
+| dependency | [the primary row selection](Yin_C_F0703_v2.md#primary) | Representation of all right terms by the full primary row. |
+| dependency | [the operator on the secondary leaves](Yin_C_F0703_v2.md#disk) | Use of the second observation class and the weighted operator. |
+| dependency | [common return at positive probability](Yin_C_F0630_v1.md#returns) | Common secondary member with degree counts. |
+| dependency | [incidence estimate on any given graph](Yin_C_F0635_v1.md#statement) | Arbitrary bipartite graph before observing the marks. |
+| dependency | [the physical identity (11)](Yin_C_F0707_v1.md#observations) | Bilinear insertion after contraction on both classes. |
+| dependency | [center and volume calculation](Yin_C_F0709_v1.md#center) | Center, volume and field degrees. |
+| dependency | [rank bounds and limiting step](Yin_C_F0709_v1.md#limit) | Actual array estimates, compression and convergence. |
+| dependency | [the realization on the singular odd sizes](Yin_C_F0709_v1.md#example) | Fixed example of the denominator and output. |
+| dependency | [product-law obstruction](Yin_C_F0711_v1.md#example) | Distance from product laws for rotated three-point supports. |
+| review | [Independent review](../audits/reviews/Yin_R_F0716_v1.md#finding) | Independent review of oblique changes on a positive fraction of the entries with different center and leaf classes. |

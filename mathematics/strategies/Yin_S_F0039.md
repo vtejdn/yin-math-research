@@ -121,7 +121,8 @@ The [finite-value comparison](../claims/Yin_C_F0703_v2.md#statement) now allows 
 The [test on the whole pencil](../claims/Yin_C_F0708_v1.md#statement) permits cancellation between letters within each sign.
 The [independent sum theorem](../claims/Yin_C_F0709_v1.md#statement) includes a real part at an arbitrarily small scale beside a skew symmetric part.
 The [conditional variance argument](../claims/Yin_C_F0711_v1.md#statement) allows dependence within one upper entry.
-Test whether [transverse primary changes](../claims/Yin_C_F0713_v1.md#statement) suffice when the usable directions depend on the position.
+[Two transverse primary changes](../claims/Yin_C_F0713_v1.md#statement) give the probability theorem without a common slope under a lower covariance bound in the normalized component coordinates.
+The remaining tests include a [single oblique line approaching an axis](../drafts/Yin_D_F0109.md#line) and more general negative component diagonals.
 Continue also the test of summability for two-point laws.
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.
