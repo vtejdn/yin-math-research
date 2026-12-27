@@ -8,28 +8,34 @@ author: Yin
 ## Recovering the part seen on the middle block
 
 Working calculation by the main agent for Yin on 2026-12-26 and 2026-12-27 for [Axis B on singular samples](../tasks/Yin_T_F0012_v4.md#axis-b-operators).
-The [common prescription under investigation](Yin_D_F0097.md#scope) would still need a comparison of the observed rows on the initial member.
-In the [three-group equations](../claims/Yin_C_F0659_v1.md#slots) a raw middle source eliminates the Gaussian border.
-Before the triangular changes the auxiliary variable entering the middle row belongs to the kernel of a fixed denominator equation.
-Its site components are therefore in an \(O(k)\)-dimensional physical space independent of level, \(k=\dim\ker Q=o(n)\).
-Taking arbitrary level-dependent images by the inverse of the middle pencil would lose this simple bound.
+The [finite equations](../claims/Yin_C_F0679_v1.md#statement), [row restriction](../claims/Yin_C_F0682_v1.md#statement) and [ordinary estimates](../claims/Yin_C_F0684_v1.md#statement) settle the base comparison under the assumption that all strict factors of the denominator have noise.
+For the [prescription at the alternative](../claims/Yin_C_F0683_v1.md#statement) a separate extension would also be needed.
+Here consider the base member with arbitrary constant factors.
 
 <a id="extension"></a>
-## A proposed comparison on the measured row spaces
+## Adding a factor with zero noise
 
-The [finite equations](../claims/Yin_C_F0679_v1.md#statement) now handle arbitrary couplings to the noisy auxiliary factors.
-The [ordinary estimate](../claims/Yin_C_F0680_v1.md#statement) can be used twice with the same ordinary sites.
-To apply it, first recover the separate reduced lists multiplied by the fitted weight \(\zeta\), modulo spaces of dimension \(O((1+\log n)\dim Z)\) for a prescribed observation error space \(Z\).
-Only the separate row spaces generated in the normalized input algebra are controlled, so reduce to them before replacing the second list of letters by the first with the fitted scalar shifts.
+The only strict tuple without noise is scalar and can be taken to be \((1,0,\ldots,0)\).
+Use the same column quotient in (5) of the finite equations.
+After adding all representatives for this factor the combined map of the new noises and observation into \(H_{\rm old}^g\oplus L\) is bijective, because the free change of the output eliminates an arbitrary drift column.
+In particular the new common noise kernel maps isomorphically to \(L\) by the observation.
 
-The residual of this replacement is expected to be of polynomial norm times \(\zeta\) after removing the fitted output translations.
-The images of the separate recovered spaces are contained in the span of their images under the letters in both directions and identity, taken channel by channel.
-Allow this span as an additional equation error space for the common observation.
-One further ordinary estimate would then cost \(O((1+\log n)^2\dim Z)\) dimensions in total.
-For zero weight use exact replacement modulo the translations.
-Use sparse inputs first to bound the sitewise force in these same reduced equations as in [the observation calculation](../claims/Yin_C_F0647_v1.md#forcing).
+For the weighted gain use the unprojected images and enlarge the type-zero input by its full common noise kernel, adding the same dimension to input and output.
+An equality test must have type-one intersection with the old inputs zero and no excess in the old output in type one.
+All its noises on the added scalar copies land in that old output.
+The type-one test input then lies in the common noise kernel and is killed by the observation, forcing zero.
+Type zero alone cannot give equality with a nonzero projected input.
+One must check the old kernel contribution explicitly.
 
-The required coordinate in the sum uses the transpose sign on the second middle input.
-It must be obtained by a common normalized word up to error of order \(\zeta\) on the separate reduced lists.
-An uncontrolled auxiliary coordinate in that error would prevent this application.
-This comparison and the matching of the two weights in the mixed derivative remain to be verified.
+In the first square system define \(K_0=0\) and \(K_{i+1}=\{v:B_jv\in B_0K_i,\ j>0\}\).
+At a noisy addition these spaces stay unchanged.
+At a scalar addition the new \(K_i\) intersects the old inputs in the old \(K_i\), and the new \(B_0 K_i\) intersects the old outputs in the old \(B_0 K_i\).
+This follows inductively because the added drift is identity on the quotient.
+By the bijection above
+\[
+           \dim K_{i+1}^{\rm new}=\dim L+g\dim K_i^{\rm old}.
+\]
+Thus all dimensions should stay fixed under variations of the noisy lower tuples.
+Use the full system for the first finite test and the quotient by the stabilized \(K_i\) for the exterior iteration and sparse force.
+The target rows should pass through that quotient by taking the selector expression with arbitrarily many noise letters.
+The estimates in this procedure and the error on the two reduced lists still need a full check.

@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test singular samples at the smallest transpose defects and control changes returning to an event of small probability. |
+| priority | Test how noiseless factors affect the two measured equations and whether almost sure convergence extends to bounded entry alphabets. |
 | parent | [Planar convergence and the prescribed-level obstruction](Yin_S_F0039.md#structural-separation-of-planar-and-prescribed-level-problems) |
 
 ## Why the singular sizes require a separate comparison
@@ -240,12 +240,20 @@ The [almost sure comparison at a sublinear logarithmic cost](../claims/Yin_C_F06
 The [independent review](../audits/reviews/Yin_R_F0682_v1.md#finding) verifies the change of coordinates keeping the observed component fixed, the original scale in the higher-rank cutoffs and the discrete example.
 With [the criterion on just the nonconstant types](../claims/Yin_C_F0677_v1.md#statement), use the reverse exchange argument for convergence in probability and the summable single direction hypothesis for almost sure convergence.
 The [independent review](../audits/reviews/Yin_R_F0681_v1.md#finding) checks the order of the area integral and the choice of a section.
-The [multiple-level count and recovery for small mixture components](../claims/Yin_C_F0681_v1.md#statement) is under independent review, including the summability test when the number of available values grows slowly along a subsequence.
-The [nearly signed prescription](../drafts/Yin_D_F0097.md#scope) is a working argument under the noise hypothesis on all denominator factors.
+For [the several-level count](../claims/Yin_C_F0681_v1.md#statement) the indices of the changed leaves are paid for only once.
+The [independent review](../audits/reviews/Yin_R_F0685_v1.md#finding) checks the correction rank, the three sparse mixture conditions and the application when concentration gains grow arbitrarily slowly on a subsequence.
+The [remaining restriction](../claims/Yin_C_F0681_v1.md#remaining) is serious for discrete laws with bounded supports.
+A new test must justify summability on those laws or produce an obstruction for the actual spectrum.
+The [common prescription](../claims/Yin_C_F0683_v1.md#statement) applies at arbitrarily small or zero transpose defect when the numerator is strict and every denominator factor carries noise.
+Its [independent review](../audits/reviews/Yin_R_F0687_v1.md#finding) verifies both transfers, the restriction to the two ideals and the use of one replacement on the return to a positive event.
 The [finite equations for variable couplings](../claims/Yin_C_F0679_v1.md#statement) retain the physical system as the kernel of the map between consecutive orders after each added layer.
 The [independent review](../audits/reviews/Yin_R_F0683_v1.md#finding) checks the weighted dimension gain and exactness of the construction at zero or positive coupling.
 The [estimate on all ordinary sites](../claims/Yin_C_F0680_v1.md#statement) uses the prepared exterior rows to avoid a separate exceptional coordinate space.
 Its [independent review](../audits/reviews/Yin_R_F0684_v1.md#finding) verifies both ranges, the treatment of the sparse sources and the logarithmic dimension cost for each extra direction.
-Use these results for [the two measured rows with auxiliary homogeneous equations](../drafts/Yin_D_F0098.md#scope), tracking the row spaces actually controlled by the weighted observations.
-A separate success on the prescription and this recovery would still require the same choices of sites, level regions and weights on the actual member and its alternatives.
-At zero defect retain the common direction throughout the argument.
+The [reduction to measured rows](../claims/Yin_C_F0682_v1.md#statement) keeps the common drift error on the two reduced lists.
+Its [independent review](../audits/reviews/Yin_R_F0686_v1.md#finding) verifies the bounded words and the signed extraction.
+The [simultaneous recovery on the base member](../claims/Yin_C_F0684_v1.md#statement) uses these estimates twice.
+The [independent review](../audits/reviews/Yin_R_F0688_v1.md#finding) checks the absolute error at weight zero, sparse forcing and two logarithmic factors in dimension.
+The [full comparison for this strict case](../claims/Yin_C_F0685_v1.md#statement) is under independent review.
+The next test on the [base member with noiseless factors](../drafts/Yin_D_F0098.md#scope) is whether the final observation can be recovered after eliminating the common noise kernels.
+For the alternative member the [restriction in the prescription](../claims/Yin_C_F0683_v1.md#limit-of-the-argument) is the use of all actions in the two transports.

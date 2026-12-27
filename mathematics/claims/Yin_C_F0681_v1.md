@@ -144,6 +144,7 @@ In particular \(k=o(n)\) almost surely for the actual sample by free injectivity
 Work in the [common channel coordinates](Yin_C_F0628_v1.md#units), using [the signed coordinates](Yin_C_F0653_v1.md#signed) in option 1.
 Write \(H\) for the changed unbordered pencil, \(G\) for the inverse with the transformed border, and \(\Delta:=\det G^{-1}\).
 All fixed channel coefficients are evaluated on regular compact subsets of the sheets of the level field, excluding the finitely many poles, rank drops and other exceptional levels of each fixed construction.
+Discard any formal letter absent from all four pencils before forming the ordinary equations and the crossing ranges.
 Use \(O=T^c\) for [the ordinary sites](Yin_C_F0502_v1.md#ordinary), \(A_{\rm res}\) for the reserved sites and \(O_1:=O\setminus A_{\rm res}\).
 In the signed option include the exceptional diagonal sites in \(T\).
 These omissions have size \(o(n)\) almost surely.
@@ -1545,6 +1546,7 @@ Use the [fixed rank cutoff](Yin_C_F0639_v1.md#statement) in the separate cases a
 These are applied in their original form, including their own singular indices and probe counts.
 The new counts \(k_n,l_n\) affect only the proof of (D).
 Take the sum of the exclusions for (D), the cutoff spaces, all omitted and reserved axes and the site images of the two kernels and their conjugates.
+In the separate cases include the conjugates of these exclusions as well, at most doubling the loss, so the endpoint tests with \(w^{\mathsf T}\) and \(w^*\) agree after conjugating \(w\).
 In option 1 adjoin all conjugate spaces and, if necessary, one more real dimension, to give a common real isometry with even remaining site dimension.
 The cutoff estimates persist under these further common compressions, and the right side of (D) is still computed on the initial balls.
 The initial matrix now has the pairing of the completed inverse on this compression by [the three-group identity](Yin_C_F0655_v1.md#unprojected).
@@ -1747,7 +1749,7 @@ The method does not give the almost sure result for the unrestricted laws or an 
 
 ## Current assessment
 
-[Selected decision](#decision-several-levels-candidate)
+[Selected decision](#decision-several-levels-reviewed)
 
 ## Assessment history
 
@@ -1886,3 +1888,140 @@ The method does not give the almost sure result for the unrestricted laws or an 
 | support | [local site test](Yin_C_F0644_v1.md#statement) | Earlier site condition for comparison. |
 | support | [aggregate concentration condition](Yin_C_F0657_v1.md#partial) | Aggregate concentration requirement for comparison. |
 | dependency | [density argument](Yin_C_F0623_v1.md#active) | Normalized action on the varying strict type. |
+
+### Decision several-levels-reviewed
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-27T04:22 |
+| status | proved |
+| reason | The independent review verifies the correction and rank calculation at the same leaf assignment over several levels. It checks the conditional sections and transfer even for a sparse sequence of slow concentration gains, with crossing columns restricted to the letters of the realization and conjugation-invariant final exclusions. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Sparse mixtures](#statement) | All three options, combinations of options 2 and 3, arbitrary coupling, means, centered potentials and deterministic subsequences. |
+| argument | [Simultaneous prescriptions and their application](#targets) | The argument through the joint actions, local tests, corrected ranks, interpolation, ordered changes and transfer to the common determinant. |
+| support | [Partial observations](#partial) | Joint scalar estimates on a positive fraction. |
+| support | [Rank](#rank) | Repeated levels at the corrected points. |
+| support | [Application](#ordered) | Ordered changes on an event of small probability. |
+| support | [Transfer](#filters) | Probe recovery with a sublinear-dimensional error space. |
+| support | [Examples](#scope) | Discrete and slow growth tests, distinctions between the hypotheses and remaining restriction. |
+| support | [singular evaluations in Axis B](../tasks/Yin_T_F0012_v4.md#axis-b-operators) | Role in the singular denominator question. |
+| dependency | [three-group system](Yin_C_F0664_v1.md#statement) | Three-group problem and scope of the probability comparison. |
+| dependency | [ordered alternatives](Yin_C_F0497_v1.md#statement) | Ordered changes within a rare event. |
+| dependency | [site prescriptions (5) or (6)](Yin_C_F0664_v1.md#axes) | The two prescribed responses and leaf equations. |
+| support | [quadratic invariant](Yin_C_F0662_v1.md#returns) | Failure of simultaneous prescription on some auxiliary targets, for comparison. |
+| support | [the two array hypotheses (L-off) and (D-trunc)](../tasks/Yin_T_F0013_v2.md#input-model) | Array normalization, independence and qualitative hypotheses. |
+| dependency | [the common comparison](Yin_C_F0628_v1.md#statement) | Joint flag, multiplicities and final determinant criterion. |
+| dependency | [exact signs](Yin_C_F0655_v1.md#statement) | Sign convention and negative diagonal exceptions in option 1. |
+| dependency | [pairwise separation on the nonconstant types](Yin_C_F0647_v1.md#statement) | Deterministic separation test in option 2. |
+| support | [the reverse exchange estimate](Yin_C_F0664_v1.md#exchange) | Average control on exchanges, for comparison. |
+| support | [the one-direction derivative proof](Yin_C_F0673_v1.md#statement) | Earlier single-direction criterion, for comparison. |
+| dependency | [three-group system with Gaussian border](Yin_C_F0621_v1.md#border) | Rank border and physical inverse identity. |
+| dependency | [the pure units construction](Yin_C_F0628_v1.md#units) | Common units in the separated construction. |
+| dependency | [the two orientations together](Yin_C_F0653_v1.md#signed) | Common units for signed transpose partners. |
+| dependency | [ordinary schedule](Yin_C_F0502_v1.md#ordinary) | Ordinary sets, exposure and two exterior ranges. |
+| dependency | [exterior data](Yin_C_F0631_v1.md#gaussian) | Full Gaussian pools and allowed output directions. |
+| dependency | [initial omissions](Yin_C_F0623_v1.md#certificates) | Initial omissions and width schedule for the border. |
+| dependency | [signed actions](Yin_C_F0655_v1.md#actions) | Signed targets on repeated groups. |
+| dependency | [the weak singular test for the full flag](Yin_C_F0647_v1.md#prescription) | Weak singular control for the flag. |
+| dependency | [the ideal argument](Yin_C_F0643_v1.md#fewer) | Using the ideal on selected actions. |
+| dependency | [output-to-input action](Yin_C_F0643_v1.md#actions) | Stable output-to-input actions. |
+| dependency | [the action space](Yin_C_F0643_v1.md#prescription) | Right multiplication and the stable ideal in a prescription. |
+| dependency | [its one-list version](Yin_C_F0626_v1.md#algebra) | One-list action for a specified source. |
+| dependency | [the faithful representation argument](Yin_C_F0631_v1.md#notation) | Faithful channel representation and normalized spaces. |
+| dependency | [the two additional responses](Yin_C_F0631_v1.md#changes) | The additional leaf constraints and their dependence on the sites. |
+| dependency | [the strict pair property](Yin_C_F0424_v1.md#pairs) | Rigidity of an intertwining pair and dual noise ranks. |
+| dependency | [the inverse substitution argument](Yin_C_F0661_v1.md#slots) | Induced action on an invertible substitution. |
+| dependency | [the simultaneous density and idempotent construction](Yin_C_F0628_v1.md#actions) | Separation of inequivalent simple factors by the joint action. |
+| dependency | [that joint estimate](Yin_C_F0631_v1.md#row) | Starting joint estimate on the rows. |
+| dependency | [smaller observed fraction argument](Yin_C_F0631_v1.md#transport) | Transport by exposure of the first equation. |
+| dependency | [normalization of the second observation](Yin_C_F0631_v1.md#balanced) | Normalizing the second list of observations. |
+| dependency | [the disjoint cut proof](Yin_C_F0631_v1.md#inputs) | Transport in the other direction with a disjoint cut. |
+| dependency | [the localized proof](Yin_C_F0631_v1.md#observability) | Localized inverse bound on sparse inputs. |
+| dependency | [the two-type vector estimate (2)](Yin_C_F0494_v1.md#statement) | Vector exclusion for the two site types. |
+| dependency | [the erasure of a sufficiently small set of rows](Yin_C_F0495_v1.md#omissions) | Omitted columns as extra variables. |
+| dependency | [the weighted inequality (2)](Yin_C_F0493_v1.md#statement) | Weighted output gain on the two subspaces. |
+| dependency | [cap and projected rank proof](Yin_C_F0494_v1.md#cap) | Cap and rank margins after projection. |
+| dependency | [second and fourth moment argument](Yin_C_F0623_v1.md#spread) | Gaussian test of a family of columns by one combination. |
+| dependency | [the row comparison](Yin_C_F0494_v1.md#cross) | Cross-row comparison after the old projection. |
+| dependency | [tall rectangle estimate](Yin_C_F0583_v1.md#source) | Tall tests with sparse forcing. |
+| dependency | [the fixed precision](Yin_C_F0631_v1.md#precision) | Constants in the two transports. |
+| dependency | [the disjoint pivot estimate](Yin_C_F0414_v2.md#pivot) | Disjoint pivot and restricted inverse. |
+| dependency | [the independent rectangle bound (13)](Yin_C_F0583_v1.md#random) | Uniform test on an independent rectangle. |
+| dependency | [strict quotient argument](Yin_C_F0631_v1.md#graph) | Taking a strict quotient of the limiting relation. |
+| dependency | [two-type triangle argument](Yin_C_F0643_v1.md#separation) | Separation tests for inequivalent types and phases. |
+| dependency | [weak singular convergence](Yin_C_F0397_v1.md#weak) | Weak singular limit of the auxiliary equations. |
+| dependency | [free injectivity](Yin_C_F0385_v15.md#statement) | Free kernel test of the strict factors. |
+| dependency | [the scalar estimate (5)](Yin_C_F0626_v1.md#linear) | Recovering multiples of one observed scalar. |
+| dependency | [the polynomial product sampling proof](Yin_C_F0629_v1.md#sample) | Sampling a polynomial product on the entries. |
+| dependency | [the word estimate](Yin_C_F0498_v1.md#words) | Counting words for the selected coordinates. |
+| dependency | [hyperplane count](Yin_C_F0398_v1.md#spread) | Hyperplane count after taking copies of the rows. |
+| dependency | [the old variable count](Yin_C_F0626_v1.md#variables) | Number of auxiliary variables in the rank comparison. |
+| dependency | [the dual test for failure](Yin_C_F0626_v1.md#failure) | Dual certificate for a failed prescription. |
+| dependency | [product interpolation at adjusted points](Yin_C_F0662_v1.md#count) | Interpolation grids at corrected points. |
+| dependency | [the finite-dimensional measurable choices](Yin_C_F0583_v1.md#convention) | Measurable choices in the fixed-order tests. |
+| support | [the proof in probability](Yin_C_F0664_v1.md#argument) | Initial inverse and the probability argument used for comparison. |
+| dependency | [the smaller initial inverse](Yin_C_F0659_v1.md#slots) | Three-group inverse without further auxiliary slots. |
+| dependency | [the complementary rank calculation](Yin_C_F0647_v1.md#probes) | Rank loss and common compression. |
+| dependency | [the derivative criterion](Yin_C_F0650_v1.md#derivatives) | Relative derivative criterion for unpaired actions. |
+| dependency | [the determinant test for paired insertions](Yin_C_F0654_v1.md#statement) | Relative derivative criterion for linked actions. |
+| dependency | [the proof of (10)](Yin_C_F0647_v1.md#pivots) | Site estimates for prescribed sources. |
+| dependency | [fixed rank cutoff](Yin_C_F0639_v1.md#statement) | Fixed rank common cutoff. |
+| dependency | [determinant argument](Yin_C_F0668_v1.md#conclusion) | Direct determinant argument for physical probes. |
+| dependency | [the degree after differentiation](Yin_C_F0664_v1.md#derivative) | Degree and support of the mixed derivative. |
+| dependency | [the goodness tests at \(z_*\)](Yin_C_F0664_v1.md#selection) | Tests at the reference point of a disk. |
+| dependency | [simultaneous grouping](Yin_C_F0624_v1.md#selection) | Simultaneous grouping with common linear equations. |
+| dependency | [the candidate representation for this one color](Yin_C_F0441_v1.md#sampling) | Conditional candidate pairs for the marks. |
+| dependency | [two disjoint cuts and exposure](Yin_C_F0633_v1.md#primary) | Disjoint cuts and fresh labels. |
+| dependency | [degree and eligibility tests](Yin_C_F0647_v1.md#cubes) | Eligibility and degree bounds on the selected stars. |
+| dependency | [the uniform cut bound](Yin_C_F0441_v1.md#statement) | Uniform count of retained candidates across cuts. |
+| dependency | [the exponential moment bound for marks](Yin_C_F0635_v1.md#count) | Exponential moment estimate for the number of marked pairs. |
+| dependency | [the order of exposure for ordinary sites](Yin_C_F0504_v1.md#application) | Reveal order for the initial and omitted sites. |
+| dependency | [the combined rows and projected coordinates (10)](Yin_C_F0655_v1.md#second) | Primary signed rows and their projected versions. |
+| dependency | [successive span calculation](Yin_C_F0647_v1.md#sampling) | Successive choices spanning the sites. |
+| dependency | [coordinate rows (28)](Yin_C_F0648_v1.md#volume) | Coordinate extraction after the row test. |
+| dependency | [choice of rows by volume](Yin_C_F0643_v1.md#sites) | Choosing a well-conditioned basis by volume. |
+| dependency | [the height argument](Yin_C_F0664_v1.md#positive) | Height control and fixing a common member. |
+| dependency | [rank bound for differences of stars](Yin_C_F0630_v1.md#dimensions) | Rank cost of changing a star. |
+| dependency | [the cube argument](Yin_C_F0442_v1.md#box) | Product boxes with all corners retained. |
+| dependency | [word argument for ordered grids](Yin_C_F0497_v1.md#fiber) | Ordered word alternatives in a fiber. |
+| dependency | [random partition proof](Yin_C_F0497_v1.md#base) | Partition of the coordinates into blocks. |
+| dependency | [second moment argument for a common pool](Yin_C_F0497_v1.md#pool) | Common pool by the second moment calculation. |
+| dependency | [the Boolean derivative estimate](Yin_C_F0570_v1.md#statement) | Polynomial test on a Boolean cube. |
+| dependency | [the arbitrary subdisk deficit](Yin_C_F0492_v1.md#deficit) | Deficit estimate on a smaller disk. |
+| dependency | [the transfer for these polynomial tests](Yin_C_F0664_v1.md#transfer) | List selection and probe transfer. |
+| dependency | [the oscillation bound (4)](Yin_C_F0500_v1.md#oscillation) | Oscillation and exceptional area for functions of the level. |
+| dependency | [the separated](Yin_C_F0647_v1.md#disk) | Unpaired disk choice and normalization. |
+| dependency | [signed selections](Yin_C_F0655_v1.md#selection) | Paired selection on the disk. |
+| dependency | [the unrestricted transfer](Yin_C_F0648_v1.md#weights) | Weighted unpaired observation operators. |
+| dependency | [the polynomial transfer](Yin_C_F0648_v1.md#polarization) | Reduction to multilinear probe groups. |
+| dependency | [their paired versions](Yin_C_F0655_v1.md#transfer) | Paired operators with common arguments. |
+| dependency | [uniform filter bound](Yin_C_F0639_v1.md#transfer) | Uniform Gaussian bound for a family of projections. |
+| dependency | [the sparse input and output estimates](Yin_C_F0647_v1.md#forcing) | Sparse forcing and full output recovery. |
+| dependency | [the recovery of the fixed rows](Yin_C_F0622_v1.md#reconstruct) | Finite row recovery before inverse iteration. |
+| dependency | [the iteration for additional exceptions](Yin_C_F0495_v1.md#iteration) | Reduction of the remaining exceptional set. |
+| dependency | [the fixed-row construction](Yin_C_F0622_v1.md#statement) | Minimal row pair and regular level convention. |
+| dependency | [the two simultaneous coefficient estimates](Yin_C_F0648_v1.md#interpolation) | Two coefficient estimates on successful probes. |
+| dependency | [the paired transfer](Yin_C_F0655_v1.md#interpolation) | Coefficient estimates with shared arguments. |
+| dependency | [endpoint reversal](Yin_C_F0648_v1.md#dual) | Exchanging endpoints in the unpaired case. |
+| dependency | [the finite-menu argument](Yin_C_F0648_v1.md#polynomials) | Removing a positive floor using finite choices. |
+| dependency | [the two signed cutoffs](Yin_C_F0653_v1.md#cutoffs) | Signed cutoff estimates. |
+| dependency | [the three-group identity](Yin_C_F0655_v1.md#unprojected) | Identification after compression of the three-group inverse. |
+| dependency | [the power trace calculation](Yin_C_F0650_v1.md#trace) | Higher derivatives and traces. |
+| dependency | [the array application](Yin_C_F0650_v1.md#arrays) | Common perturbations on the arrays. |
+| dependency | [its nonvanishing calculation](Yin_C_F0654_v1.md#nonzero) | Nonvanishing of the initial test. |
+| dependency | [the real compression argument](Yin_C_F0655_v1.md#conclusion) | Compression by a common real space. |
+| dependency | [centered local bounds](Yin_C_F0506_v1.md#limit) | Centering local potential limits. |
+| dependency | [the constrained comparison](Yin_C_F0651_v1.md#statement) | Determinants with linked perturbations. |
+| dependency | [centered kernel estimate](Yin_C_F0510_v1.md#centering) | Disk bounds and moments of the centered kernels. |
+| dependency | [the path witness](Yin_C_F0663_v1.md#dynamic) | The path example and its nonconstant type. |
+| dependency | [its logarithmic endpoint](Yin_C_F0663_v1.md#threshold) | Endpoint test in the path example. |
+| support | [the sixteen-letter array with a large diagonal](Yin_C_F0663_v1.md#largediagonal) | Array with exceptional diagonal for comparison. |
+| dependency | [the small-radius example on exceptional edges](Yin_C_F0663_v1.md#smallradius) | Role of small exceptional edges in the example. |
+| dependency | [entry derivative criterion](Yin_C_F0668_v1.md#statement) | Comparison with the criterion for entry derivatives. |
+| dependency | [the polynomial kernel formula](Yin_C_F0663_v1.md#obstruction) | Kernel coordinates in the example. |
+| support | [local site test](Yin_C_F0644_v1.md#statement) | Earlier site condition for comparison. |
+| support | [aggregate concentration condition](Yin_C_F0657_v1.md#partial) | Aggregate concentration requirement for comparison. |
+| dependency | [density argument](Yin_C_F0623_v1.md#active) | Normalized action on the varying strict type. |
+| review | [Independent review](../audits/reviews/Yin_R_F0685_v1.md#finding) | Independent review of the simultaneous changes at several levels and almost sure convergence under three sparse mixture hypotheses. |

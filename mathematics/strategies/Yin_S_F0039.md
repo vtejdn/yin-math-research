@@ -107,8 +107,11 @@ The [selection of a signed pair from a flag](../claims/Yin_C_F0674_v1.md#stateme
 The [criterion using entry differences and their medians](../claims/Yin_C_F0676_v1.md#statement) characterizes the subexponential lower bound on the sample defect used in those estimates.
 The [almost sure comparison at subexponential cost](../claims/Yin_C_F0678_v1.md#statement) applies with the specified actions or concentration conditions, including a [discrete example with a singular denominator of high probability](../claims/Yin_C_F0678_v1.md#example).
 With [the law criterion only on nonconstant types](../claims/Yin_C_F0677_v1.md#statement) the comparison gives convergence in probability and, with the summable conditional direction test, almost sure convergence.
-For the remaining nearly signed case, [the finite equations with variable upper triangular couplings](../claims/Yin_C_F0679_v1.md#statement) and [recovery on all ordinary sites](../claims/Yin_C_F0680_v1.md#statement) give a common space costing at most logarithmically many dimensions for each additional direction.
-The application to two observations still needs a simultaneous treatment of the common and weighted rows.
+The [several-level argument](../claims/Yin_C_F0681_v1.md#statement) now gives almost sure convergence with the stated sparse conditional components under exact signs, separation, or two available directions.
+The concentration error need only have a summable fixed positive power.
+The [bounded alphabet obstruction to this argument](../claims/Yin_C_F0681_v1.md#remaining) concerns the price of counting postselected leaves.
+For a nearly signed strict numerator with noisy denominator factors, [a common prescription](../claims/Yin_C_F0683_v1.md#statement) and [the actual observations](../claims/Yin_C_F0684_v1.md#statement) now cover all weights down to zero.
+The [passage to the weak limit in probability](../claims/Yin_C_F0685_v1.md#statement) is under independent review.
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.
 Curtail restricted mixture and logarithmically modified input cases while working on the original laws.

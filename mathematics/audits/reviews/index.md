@@ -2621,9 +2621,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0680](Yin_R_F0680_v1.md#finding) | Independent review of the distributional criterion, rank thresholds and coupling quantifiers. | [v1](Yin_R_F0680_v1.md) |
 | [Yin_R_F0681](Yin_R_F0681_v1.md#finding) | Independent review of convergence from the defect laws on nonconstant factors. | [v1](Yin_R_F0681_v1.md) |
 | [Yin_R_F0682](Yin_R_F0682_v1.md#finding) | Independent review of almost sure convergence at subexponential cost for simultaneous prescriptions. | [v1](Yin_R_F0682_v1.md) |
+| [Yin_R_F0683](Yin_R_F0683_v1.md#finding) | Independent review of finite equations for a trace with variable upper triangular couplings. | [v1](Yin_R_F0683_v1.md) |
+| [Yin_R_F0684](Yin_R_F0684_v1.md#finding) | Independent review of recovery on all ordinary sites with logarithmic dimension cost on a finite extension. | [v1](Yin_R_F0684_v1.md) |
+| [Yin_R_F0685](Yin_R_F0685_v1.md#finding) | Independent review of the simultaneous changes at several levels and almost sure convergence under three sparse mixture hypotheses. | [v1](Yin_R_F0685_v1.md) |
+| [Yin_R_F0686](Yin_R_F0686_v1.md#finding) | Independent review of combining the measured rows at a nearly signed strict numerator. | [v1](Yin_R_F0686_v1.md) |
+| [Yin_R_F0687](Yin_R_F0687_v1.md#finding) | Independent review of the joint and weighted prescriptions and return observations at a nearly signed strict numerator. | [v1](Yin_R_F0687_v1.md) |
+| [Yin_R_F0688](Yin_R_F0688_v1.md#finding) | Independent review of all-site and operator recovery of the signed sum and both weighted terms. | [v1](Yin_R_F0688_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
-| [Yin_R_F0683](Yin_R_F0683_v1.md#finding) | Independent review of finite equations for a trace with variable upper triangular couplings. | [v1](Yin_R_F0683_v1.md) |
-| [Yin_R_F0684](Yin_R_F0684_v1.md#finding) | Independent review of recovery on all ordinary sites with logarithmic dimension cost on a finite extension. | [v1](Yin_R_F0684_v1.md) |
 | [Yin_R_G0004](Yin_R_G0004_v1.md) | Complete current single-Haar scalar identity constructor self-finding | [v1](Yin_R_G0004_v1.md) |
