@@ -2895,6 +2895,18 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0824](Yin_R_F0824_v1.md#finding) | Independent review of the positive singular product, kernel support, isolated sites and inverse bounds for four sparse differences. | [v1](Yin_R_F0824_v1.md) |
 | [Yin_R_F0825](Yin_R_F0825_v1.md#finding) | Independent review of the positive row weights, exceptional set, potential moments and obstruction on the longer chain. | [v1](Yin_R_F0825_v1.md) |
 | [Yin_R_F0826](Yin_R_F0826_v1.md#finding) | Independent review of the sparse border, one scalar condition at weight one and deterministic cancellation. | [v1](Yin_R_F0826_v1.md) |
+| [Yin_R_F0827](Yin_R_F0827_v1.md#finding) | Independent review of the quadratic converse with four squares and the five-square moment comparison. | [v1](Yin_R_F0827_v1.md) |
+| [Yin_R_F0828](Yin_R_F0828_v1.md#finding) | Independent review of the finite moment cutoff and witnesses with prescribed variance deficits. | [v1](Yin_R_F0828_v1.md) |
+| [Yin_R_F0829](Yin_R_F0829_v1.md#finding) | Independent review of the finite deletion test and matrix examples under the trace balance condition. | [v1](Yin_R_F0829_v1.md) |
+| [Yin_R_F0830](Yin_R_F0830_v1.md#finding) | Independent review of subpower inverse norms and all finite positive singular moments in the long centered chain. | [v1](Yin_R_F0830_v1.md) |
+| [Yin_R_F0831](Yin_R_F0831_v1.md#finding) | Independent review of effective projection degree, the two-level parameter theorem and its sharpness. | [v1](Yin_R_F0831_v1.md) |
+| [Yin_R_F0832](Yin_R_F0832_v1.md#finding) | Independent review of Gaussian corrections at sufficient ranks and fixed realizations tending to zero in norm. | [v1](Yin_R_F0832_v1.md) |
+| [Yin_R_F0833](Yin_R_F0833_v1.md#finding) | Independent review of the minimum marked ranks, interpolation degrees and Bernoulli support obstructions. | [v1](Yin_R_F0833_v1.md) |
+| [Yin_R_F0834](Yin_R_F0834_v1.md#finding) | Independent review of the translated Gaussian determinant estimate and the two compressed corrections. | [v1](Yin_R_F0834_v1.md) |
+| [Yin_R_F0835](Yin_R_F0835_v1.md#finding) | Independent review of the sharp ordered amplitude condition with a rank and logarithmic size bound. | [v1](Yin_R_F0835_v1.md) |
+| [Yin_R_F0836](Yin_R_F0836_v1.md#finding) | Independent review of correlated column pairs, the sharp positive correction and a fixed expression vanishing in norm. | [v1](Yin_R_F0836_v1.md) |
+| [Yin_R_F0837](Yin_R_F0837_v1.md#finding) | Independent review of the one singular value criterion and rank-one positive regularization at all fixed weights. | [v1](Yin_R_F0837_v1.md) |
+| [Yin_R_F0838](Yin_R_F0838_v1.md#finding) | Independent review of the support geometry, comparison of upper tails and sufficient bounded-size test. | [v1](Yin_R_F0838_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

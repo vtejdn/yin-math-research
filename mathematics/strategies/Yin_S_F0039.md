@@ -168,11 +168,17 @@ Keep the weak question open on resonant inputs where those tests fail.
 For the [longer centered chain](Yin_S_F0042.md#long-weights), the [positive row weight theorem](../claims/Yin_C_F0821_v1.md#statement) gives almost sure convergence for each fixed positive weight outside a deterministic set of Hausdorff dimension zero.
 At the original weight it gives ordinary potential convergence in every positive finite moment, and the almost sure question for this chain reduces to [one scalar cancellation](../claims/Yin_C_F0822_v1.md#single).
 Keep [sparse changes in one letter](Yin_S_F0042.md#one-rectangle) separate from the question for the original homogeneous law.
+For the original long chain it is enough to rule out [one exponentially small singular value on a macroscopic area](../claims/Yin_C_F0833_v1.md#loss).
+This is a test of the actual shifted output through all sizes, with every other sublinear sum of negative logarithms controlled after removing that first term.
 Any prescribed [coupling of the diagonals](../claims/Yin_C_F0806_v1.md#statement) admits a common extension with almost sure weak convergence for any given countable family of nested expressions.
 For the universal quantifier, test the [tail unions](../claims/Yin_C_F0806_v1.md#tests) when part of the law is prescribed, or summability of unconditioned errors when the sizes can be independent.
 The [two-site construction](../claims/Yin_C_F0807_v1.md#statement) separates eventual exactness and ordinary disk convergence between extensions of the same diagonal law while both weak limits persist.
 For the [remaining almost sure problem](Yin_S_F0042.md#graphs) test failures of vanishing but nonsummable probability.
 A bound proved on a positive fraction of the original samples cannot by itself handle them.
+There is a [fixed modification of vanishing norm](../claims/Yin_C_F0828_v1.md#amplitude) at [some sublinear rank](../claims/Yin_C_F0828_v1.md#floor) for every fixed nested evaluation on a prescribed sequence of one-size laws.
+Keep the added independent Gaussian letters in this statement.
+The [free support and upper tails](Yin_S_F0042.md#geometry) yield almost sure limits without any additional letters for a class of nonnormal finite evaluations.
+The [row weight comparison](Yin_S_F0042.md#projective-weights) also gives a test for the original parameters outside a set of dimension zero under its degree condition.
 The [growth and ordinary potential route](Yin_S_F0040.md#route) now gives the [unconditional radius criterion](../claims/Yin_C_F0805_v1.md#statement) for the universal ordinary disk moment guarantee under each of the three input assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.
 Curtail restricted mixture and logarithmically modified input cases while working on the original laws.
@@ -186,12 +192,20 @@ The [geometric example](../ledger/Yin_L_F0080_v19.md#separated-scales) and [one-
 The construction uses exact entry variances and works in every coupling.
 [Yin_C_F0537_v1](../claims/Yin_C_F0537_v1.md#statement), checked in [Yin_R_F0540_v1](../audits/reviews/Yin_R_F0540_v1.md#finding), proves necessity in all two-variable selfadjoint quadratics and in the larger class given by its subset inequalities.
 This locates the first failure at degree three in two selfadjoint variables with a selfadjoint scalar output.
+The [two-endpoint calculation](../claims/Yin_C_F0823_v1.md#argument) now gives the converse with any number of mixed and linear terms when at most four letters occur squared.
+The [review](../audits/reviews/Yin_R_F0827_v1.md#finding) also covers the [five-square profile](../claims/Yin_C_F0823_v1.md#five), which matches the first two moments of the free law and fails at the third.
+This is a limit of the two-moment inference.
+To test a proposed finite profile in any degree, the [word path calculation](../claims/Yin_C_F0824_v1.md#statement) bounds the required comparison by \(4^d\) moments, with \(d\) determined by the two lists of matrix states and site classes.
+Its [independent review](../audits/reviews/Yin_R_F0828_v1.md#finding) checks the order argument and realizations of all the variance deficits with exact upper variances.
+Under the [matrix coefficient condition](../claims/Yin_C_F0825_v1.md#condition) there is a finite decision for each active letter by testing all deletions of letters having square terms.
+Only the normalized scalar trace need balance.
+The [review of the criterion](../audits/reviews/Yin_R_F0829_v1.md#finding) includes the example with an arbitrary number of anticommuting coefficients, where the fourth moment excludes every nonempty deletion.
 [Yin_C_F0538_v1](../claims/Yin_C_F0538_v1.md#statement), checked in [Yin_R_F0541_v1](../audits/reviews/Yin_R_F0541_v1.md#finding), gives an exact per-letter criterion for every selfadjoint matrix polynomial by a countable hierarchy of finite polynomial systems.
 No stopping bound for this hierarchy is known here.
 [Yin_C_F0543_v1](../claims/Yin_C_F0543_v1.md#statement), checked in [Yin_R_F0546_v1](../audits/reviews/Yin_R_F0546_v1.md#finding), extends the coefficient classification to every fixed nonnormal matrix or scalar polynomial, allowing an unbounded search over sizes at each tolerance.
 It treats the weak and ordinary converse separately under diagonal truncation and identifies them under bounded raw diagonal second moments on average.
 Curtail equivalent reformulations.
-A stronger test would distinguish a structural obstruction from a search over unbounded finite sizes.
+For the remaining quadratics outside these coefficient tests, distinguish lost variance in several square letters using more of the spectral law.
 
 ## Evidence Pointers
 

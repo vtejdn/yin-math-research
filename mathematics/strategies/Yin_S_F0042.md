@@ -669,6 +669,55 @@ By the [scalar identity (15)](../claims/Yin_C_F0822_v1.md#single), the open step
 The [independent review](../audits/reviews/Yin_R_F0826_v1.md#finding) checks the conditional law after the adaptive omissions and the estimates with the enlarged principal block.
 The [bounded deterministic example](../claims/Yin_C_F0822_v1.md#deterministic) moves one quarter of the mass to zero.
 Use randomness of the specified input laws before trying to discard that small correction.
+The [sharp marked ranks](../claims/Yin_C_F0829_v1.md#ranks) rule out the full rank equality of the two kernel changes with this fixed middle pencil, even allowing both shears.
+The [independent review](../audits/reviews/Yin_R_F0833_v1.md#finding) verifies the attaining pencils, the two-dimensional tests and the restriction to actual Bernoulli support.
+For the first eight marks at the specified parameter the dimension test alone fails with probability tending to one.
+For the other marks the inverse power lower bound could be summable, so keep the size-restricted possibility open.
+The [stronger bounds on inverse moments](Yin_S_F0040.md#long-inverses) apply on the original samples even at weight one.
+
+At each fixed weight the [smallest singular value criterion](../claims/Yin_C_F0833_v1.md#statement) now applies directly to the original output.
+The sums of negative log singular values from the second through any sublinear cutoff, divided by \(n\), vanish almost surely in all finite local area norms.
+The [independent review](../audits/reviews/Yin_R_F0837_v1.md#finding) also verifies the clipped loss after a positive rank-one Gaussian correction.
+An amplitude \(e^{-o(n)}\) suffices for almost sure convergence.
+With amplitudes at most \(e^{-c n}\) for fixed \(c>0\), the corrected and original almost sure questions are equivalent.
+Seek a probability estimate for the actual smallest singular value over an area of levels, retaining the single real coupling of the two ends of each edge.
+
+<a id="projective-weights"></a>
+### General row projections and Gaussian corrections
+
+For a fixed projection \(E\) of the row channels and \(L=\ker Q^*\), the [effective degree](../claims/Yin_C_F0827_v1.md#rows) is bounded by the rank of the map from \(L\) to \(L^\perp\) induced by \(E\).
+Use [the exponential summability condition (2)](../claims/Yin_C_F0827_v1.md#transfer) at that rank to reduce every fixed weight outside one deterministic set of dimension zero to the same difference of log maxima.
+The [independent review](../audits/reviews/Yin_R_F0831_v1.md#finding) includes the examples where that series is necessary for a general scalar comparison.
+These sharpness examples are outside the Wigner model.
+
+The [Gaussian comparison](../claims/Yin_C_F0828_v1.md#statement) uses a correction of the same rank as a possible error relative to a reference satisfying (6).
+Without a reference it gives a deterministic sublinear sufficient rank for each fixed nested expression and the specified laws.
+The [independent review](../audits/reviews/Yin_R_F0832_v1.md#finding) includes a fixed realization tending to the original output in norm and the version with a variable amplitude conditional on the original data.
+Use orthogonal projections and fresh conditional Gaussian matrices.
+For row projections and the family in (7), the [compressed determinant test](../claims/Yin_C_F0830_v1.md#statement) can instead work on the existing kernel directions.
+The [independent review](../audits/reviews/Yin_R_F0834_v1.md#finding) checks the translated Gaussian estimate and the normalization that ensures a vanishing correction.
+These modified outputs can have different spectra on singular samples.
+
+For a bound \(r=o(n)\) on the rank of an error relative to a qualifying reference, the [sharp condition on the ordered amplitudes](../claims/Yin_C_F0831_v1.md#statement) tests each suffix of the first \(r\) directions, with the cap determined by the log budget on the error.
+The [independent review](../audits/reviews/Yin_R_F0835_v1.md#finding) checks the two fixed quantiles on each disk and the constructions attaining the threshold.
+With unit amplitudes and bounded error norm a relative rank shortage tending to zero is allowed under the reference log bound.
+With unrestricted errors even one missing direction infinitely often prevents a uniform guarantee.
+The examples proving necessity use deterministic matrices before adding the noise.
+For comparison, [Śniady, Theorems 6 and 7](../audits/literature/Sni02/readme.md#yin-on-deterministic-matrix-sequences) treat norm approximation at bounded limits with convergence of star moments.
+The correction here has a separate rank restriction.
+The [two phase extractions](../claims/Yin_C_F0832_v1.md#argument) first separate the selected Gaussian columns and then select the largest singular directions.
+By the [independent review](../audits/reviews/Yin_R_F0836_v1.md#finding) the same thresholds hold when the outside Gaussian lists coincide.
+This gives a [positive semidefinite correction of vanishing norm](../claims/Yin_C_F0832_v1.md#positive) in a fixed expression, again at both sufficient ranks.
+
+<a id="geometry"></a>
+### Convergence on the original samples from the free support
+
+Use the [tail difference](../claims/Yin_C_F0834_v1.md#statement) when the free Brown support has area zero.
+The upper comparison permits common divergent tails in the singular and eigenvalue logarithms.
+For compact support and connected complement that comparison gives the original almost sure conclusion.
+For unbounded support use [one sector per complementary component](../claims/Yin_C_F0834_v1.md#sectors) with the indicated decay on circles.
+The [bounded-size norm test](../claims/Yin_C_F0834_v1.md#bounded) suffices when the compact support has the required geometry, in particular for a selfadjoint free value, even with nonnormal finite evaluations.
+The [independent review](../audits/reviews/Yin_R_F0838_v1.md#finding) also verifies the three deterministic examples limiting this inference.
 
 <a id="couplings"></a>
 ### Which path laws are being extended

@@ -90,6 +90,15 @@ With \(r\) the nullity lost and \(L\) the negative logarithm of the displacement
 The unit disk average is \(2rL/n+O(\log n)\).
 The [independent review](../audits/reviews/Yin_R_F0820_v1.md#finding) checks the prefix estimates, the single determinant denominator and the existence of a computable choice of drift.
 The weak conclusion has a separate event for each deterministic sequence of perturbed probabilities.
+
+<a id="long-inverses"></a>
+### Inverse moments and unbounded spectral tests
+
+For the [longer twenty-five-letter chain](../claims/Yin_C_F0826_v1.md#statement) with the original homogeneous degree comparable to \(\log n\), all finite positive singular moments and all compatible joint moments converge almost surely.
+At every fixed positive weight this gives convergence in probability for continuous eigenvalue tests of polynomial growth, and almost surely for the holomorphic powers.
+For general such tests almost sure convergence follows on the almost sure weak event.
+The [independent review](../audits/reviews/Yin_R_F0830_v1.md#finding) checks the arbitrary exponents in the order statistics bound and the transfer to the unbounded tests.
+The pathwise estimates leave moment bounds over the sample probability space open.
 Retain the distinction between uniform guarantees by exponent and optimal growth for an individual expression.
 The exact and Moore–Penrose conventions can have different sets of finite witnesses.
 For rational functions keep the [reachable pole test](../claims/Yin_C_F0466_v1.md#statement) in view before transferring any upper growth argument.
