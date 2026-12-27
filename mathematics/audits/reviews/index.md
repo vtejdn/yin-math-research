@@ -2079,6 +2079,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2100](Yin_R_A2100_v1.md#finding) | Independent review of kernel lifts on observed sites and the exact discrepancy of logarithms. | [v1](Yin_R_A2100_v1.md) |
 | [Yin_R_A2101](Yin_R_A2101_v1.md#finding) | Independent review of a single regularized inverse as a test for the full singular law. | [v1](Yin_R_A2101_v1.md) |
 | [Yin_R_A2102](Yin_R_A2102_v1.md#finding) | Independent review of exact matrix tests on infinite sets of calculated words in the matching law. | [v1](Yin_R_A2102_v1.md) |
+| [Yin_R_A2103](Yin_R_A2103_v1.md#finding) | Independent review of rational atoms and algebraic omitted-zero determinants from algebraic moment series. | [v1](Yin_R_A2103_v1.md) |
+| [Yin_R_A2104](Yin_R_A2104_v1.md#finding) | Independent review of finite determination and quantitative bounds from the bidegrees of a moment equation. | [v1](Yin_R_A2104_v1.md) |
+| [Yin_R_A2105](Yin_R_A2105_v1.md#finding) | Independent review of algebraic moment series from finitely many discrepancies in a lifted inverse equation. | [v1](Yin_R_A2105_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

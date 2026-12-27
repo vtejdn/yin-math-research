@@ -847,3 +847,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [GH19/Yin_U001](GH19/Yin_U001.md#gh19-u001) | Uniform actions, factorization through a limit and the shortening theorem with trivial limiting kernel. |
 | [Loi95 unaudited discovery overview](Loi95/readme.md#unaudited-discovery-overview) | Analytic cells in the real exponential field and inequalities for definable data. |
 | [Loi95/Yin_U001](Loi95/Yin_U001.md#loi95-u001) | Uniform analytic pieces after fixing parameters in Theorem 1.5(I) and the missing hypothesis in part II. |
+| [DR25 unaudited discovery overview](DR25/readme.md#unaudited-discovery-overview) | Abel's problem and two arithmetic criteria for a logarithmic derivative. |
+| [DR25/Yin_U001](DR25/Yin_U001.md#dr25-u001) | Cartier congruences at prime ideals and algebraic solutions over the algebraic numbers. |
