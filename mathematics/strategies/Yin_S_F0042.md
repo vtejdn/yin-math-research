@@ -608,6 +608,27 @@ Successive deletions using [private edges in every color](../claims/Yin_C_F0809_
 The [independent review](../audits/reviews/Yin_R_F0813_v1.md#finding) checks the local equations, the possibility of cancellation between components and the transfer after changing an outer group.
 A test of [only the required components](../claims/Yin_C_F0809_v1.md#shorter) can suffice even with nonzero local kernels.
 
+<a id="resonance"></a>
+### Exact resonances of the centered equations
+
+The [calculation with two different outer pencils](../claims/Yin_C_F0810_v1.md#border) leaves only one component of the leading kernel to be controlled on every site.
+The [independent review](../audits/reviews/Yin_R_F0814_v1.md#finding) checks the two orientations, arbitrary copies, the [example at every diverging degree](../claims/Yin_C_F0810_v1.md#all-degrees) and the [principal and exterior rows](../claims/Yin_C_F0810_v1.md#exact) when no separation from a root is available.
+For a [boundedly invertible free example](../claims/Yin_C_F0811_v1.md#third) the sum of the second coordinate on the actual kernel is enough.
+The [independent review](../audits/reviews/Yin_R_F0815_v1.md#finding) also checks the obstruction on ordinary lists containing a primary center outside the first neighborhood of the kernel support.
+
+A [sharp support bound](../claims/Yin_C_F0812_v1.md#statement) separates trees and graphs with one cycle.
+The [independent review](../audits/reviews/Yin_R_F0816_v1.md#finding) includes the distinction between the quadratic identity and an eigenvalue equation for the eliminated matrix.
+The [configuration counts](../claims/Yin_C_F0813_v1.md#statement) determine which of the permitted degrees can give a failure or a divergent series near the two thresholds.
+The [review of the counts](../audits/reviews/Yin_R_F0817_v1.md#finding) covers cancellations, the exterior rows and the exact factors for signs and symmetry.
+The [uniform bounds](../claims/Yin_C_F0814_v1.md#statement) and [their review](../audits/reviews/Yin_R_F0818_v1.md#finding) give the sharp leading constants and the endpoint corrections for these local tests.
+For (29) the constant for summability is \(4^{-2/3}\) at degree \(c(\log n)^{2/3}\), including equality.
+A single cycle matters to this conclusion even where tree obstructions are already summable.
+
+The [nearby probability construction](../claims/Yin_C_F0815_v1.md#near) allows eventually identical indicator graphs and arbitrarily small differences of the two expected degrees.
+The [independent review](../audits/reviews/Yin_R_F0819_v1.md#finding) checks the rank difference and escaping eigenvalues on the nonresonant model.
+The remaining problem at a resonance is a weak limit for the original singular realization.
+An estimate transferring ordinary disk averages by continuity in the degree would contradict these examples.
+
 <a id="couplings"></a>
 ### Which path laws are being extended
 

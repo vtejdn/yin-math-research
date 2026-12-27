@@ -2864,6 +2864,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0811](Yin_R_F0811_v1.md#finding) | Independent review of singularities and exact potential moment thresholds on two exceptional sites. | [v1](Yin_R_F0811_v1.md) |
 | [Yin_R_F0812](Yin_R_F0812_v1.md#finding) | Independent review of individual coefficient tests for disk errors and doubling envelopes. | [v1](Yin_R_F0812_v1.md) |
 | [Yin_R_F0813](Yin_R_F0813_v1.md#finding) | Independent review of local sparse kernels, component estimates and the spectral transfer. | [v1](Yin_R_F0813_v1.md) |
+| [Yin_R_F0814](Yin_R_F0814_v1.md#finding) | Independent review of the transmitted component, repeated blocks, explicit examples and exact local kernel test. | [v1](Yin_R_F0814_v1.md) |
+| [Yin_R_F0815](Yin_R_F0815_v1.md#finding) | Independent review of exact local resonances and the actual obstruction to first matching. | [v1](Yin_R_F0815_v1.md) |
+| [Yin_R_F0816](Yin_R_F0816_v1.md#finding) | Independent review of sharp support bounds and rigidity for the two local equations. | [v1](Yin_R_F0816_v1.md) |
+| [Yin_R_F0817](Yin_R_F0817_v1.md#finding) | Independent review of the two sharp configuration probabilities and their relation to the realized kernels. | [v1](Yin_R_F0817_v1.md) |
+| [Yin_R_F0818](Yin_R_F0818_v1.md#finding) | Independent review of the sharp degree thresholds and endpoint corrections for the local kernel events. | [v1](Yin_R_F0818_v1.md) |
+| [Yin_R_F0819](Yin_R_F0819_v1.md#finding) | Independent review of nearby centered laws, different ranks and the two spectral escape estimates. | [v1](Yin_R_F0819_v1.md) |
+| [Yin_R_F0820](Yin_R_F0820_v1.md#finding) | Independent review of the simultaneous escape estimates on both sides of integer resonances and of the computable drift. | [v1](Yin_R_F0820_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

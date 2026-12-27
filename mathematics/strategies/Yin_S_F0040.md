@@ -82,6 +82,14 @@ The [integrated coefficient estimate](../claims/Yin_C_F0808_v1.md#comparison) te
 Its [independent review](../audits/reviews/Yin_R_F0812_v1.md#finding) covers even the possibility of an unbounded target.
 For the pathwise version retain weak convergence as a separate requirement.
 For nested inverses under the qualitative hypotheses this is known in [a suitable extension of any given diagonal law](../claims/Yin_C_F0806_v1.md#statement).
+The [nearby laws on a long centered chain](../claims/Yin_C_F0815_v1.md#near) give different nullities and disk averages even when the indicators eventually agree at every position.
+For one fixed cubic drift the trace already forces an exponentially large eigenvalue.
+The weak limit on the nonresonant model allows this escape.
+A [single set of drifts independent of the sequences](../claims/Yin_C_F0816_v1.md#statement) gives an exact count for all sufficiently small nonzero real perturbations from either side.
+With \(r\) the nullity lost and \(L\) the negative logarithm of the displacement of the scaled degree parameter, exactly \(r\) eigenvalues have log modulus above \(L\).
+The unit disk average is \(2rL/n+O(\log n)\).
+The [independent review](../audits/reviews/Yin_R_F0820_v1.md#finding) checks the prefix estimates, the single determinant denominator and the existence of a computable choice of drift.
+The weak conclusion has a separate event for each deterministic sequence of perturbed probabilities.
 Retain the distinction between uniform guarantees by exponent and optimal growth for an individual expression.
 The exact and Moore–Penrose conventions can have different sets of finite witnesses.
 For rational functions keep the [reachable pole test](../claims/Yin_C_F0466_v1.md#statement) in view before transferring any upper growth argument.

@@ -161,6 +161,10 @@ The [rectangular graph](../claims/Yin_C_F0798_v1.md#statement) extends these con
 For [sparse supports](Yin_S_F0042.md#sparse-degree) the comparison of two quantiles [gives almost sure convergence](../claims/Yin_C_F0800_v1.md#statement) for signed letters at arbitrarily slowly growing expected degree.
 The [nested conclusion](../claims/Yin_C_F0802_v1.md#statement) also allows the four equiprobable phases on nonzero entries.
 For centered indicators keep the [subspace test](../claims/Yin_C_F0801_v1.md#criterion) separate from the [obstruction to matching](../claims/Yin_C_F0804_v1.md#statement) when one rank is lost.
+The [local component equations](Yin_S_F0042.md#resonance) give examples outside that subspace test.
+For the [two-channel equation and a bounded free inverse enlargement](../claims/Yin_C_F0813_v1.md#statement), use the [separate thresholds for vanishing and summability](../claims/Yin_C_F0814_v1.md#statement).
+These thresholds apply to specified sufficient conditions and matching tests.
+Keep the weak question open on resonant inputs where those tests fail.
 Any prescribed [coupling of the diagonals](../claims/Yin_C_F0806_v1.md#statement) admits a common extension with almost sure weak convergence for any given countable family of nested expressions.
 For the universal quantifier, test the [tail unions](../claims/Yin_C_F0806_v1.md#tests) when part of the law is prescribed, or summability of unconditioned errors when the sizes can be independent.
 The [two-site construction](../claims/Yin_C_F0807_v1.md#statement) separates eventual exactness and ordinary disk convergence between extensions of the same diagonal law while both weak limits persist.
