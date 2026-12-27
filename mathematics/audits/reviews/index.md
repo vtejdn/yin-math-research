@@ -1980,6 +1980,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2001](Yin_R_A2001_v1.md#finding) | Independent review of the exclusion of a zero Brown radius for sparse powers | [v1](Yin_R_A2001_v1.md) |
 | [Yin_R_A2002](Yin_R_A2002_v1.md#finding) | Independent review of bounded support along a subsequence of powers | [v1](Yin_R_A2002_v1.md) |
 | [Yin_R_A2003](Yin_R_A2003_v1.md#finding) | Exact rank comparison for permutation actions on graph products | [v1](Yin_R_A2003_v1.md) |
+| [Yin_R_A2004](Yin_R_A2004_v1.md#finding) | Independent review of the finite sparse polynomial criterion | [v1](Yin_R_A2004_v1.md) |
+| [Yin_R_A2005](Yin_R_A2005_v1.md#finding) | Sparse powers, stable images, Brown measures and polynomial tests | [v1](Yin_R_A2005_v1.md) |
+| [Yin_R_A2006](Yin_R_A2006_v1.md#finding) | Independent review of kernel projections near finitely many cyclic cosets | [v1](Yin_R_A2006_v1.md) |
+| [Yin_R_A2007](Yin_R_A2007_v1.md#finding) | Independent review of sparse powers with a fixed commuting multiplier | [v1](Yin_R_A2007_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
