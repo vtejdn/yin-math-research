@@ -2668,7 +2668,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0704](Yin_R_F0704_v1.md#finding) | Independent review of the rectangular estimate for arbitrary maps between finitely many site classes. | [v1](Yin_R_F0704_v1.md) |
 | [Yin_R_F0705](Yin_R_F0705_v1.md#finding) | Independent review of adaptive finite diagonal corrections and the conditional exposure of signed changes. | [v1](Yin_R_F0705_v1.md) |
 | [Yin_R_F0706](Yin_R_F0706_v1.md#finding) | Independent review of recovery and identity drives for common noises and several drifts. | [v1](Yin_R_F0706_v1.md) |
-| [Yin_R_F0707](Yin_R_F0707_v1.md#finding) | Independent review of the finite-label probability theorem when every strict factor carries noise. | [v1](Yin_R_F0707_v1.md) |
+| [Yin_R_F0707](Yin_R_F0707_v2.md#finding) | Independent review of convergence in probability for finite diagonal corrections and arbitrary strict layers. | [v1](Yin_R_F0707_v1.md), [v2](Yin_R_F0707_v2.md) |
+| [Yin_R_F0708](Yin_R_F0708_v1.md#finding) | Independent review of the finite equation systems with one additional scalar coordinate at the observed site. | [v1](Yin_R_F0708_v1.md) |
+| [Yin_R_F0709](Yin_R_F0709_v1.md#finding) | Independent review of the simultaneous stack estimate for changes of channels on finitely many site classes. | [v1](Yin_R_F0709_v1.md) |
+| [Yin_R_F0710](Yin_R_F0710_v1.md#finding) | Independent review of the positive word observations, class-dependent forces and corrections on one designated class. | [v1](Yin_R_F0710_v1.md) |
+| [Yin_R_F0711](Yin_R_F0711_v1.md#finding) | Independent review of the determinant comparison and original equations for several diagonal shifts with arbitrary constant factors. | [v1](Yin_R_F0711_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

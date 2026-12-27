@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Extend the finite diagonal comparison to arbitrary constant factors and test summability on two-point laws. |
+| priority | Test cancellation in the full pencil, signed components at different scales and summability for two-point entries. |
 | parent | [Planar convergence and the prescribed-level obstruction](Yin_S_F0039.md#structural-separation-of-planar-and-prescribed-level-problems) |
 
 ## Why the singular sizes require a separate comparison
@@ -298,7 +298,16 @@ The [independent review](../audits/reviews/Yin_R_F0705_v1.md#finding) checks the
 For [several drifts with two identity expansions](../claims/Yin_C_F0702_v1.md#statement) the [independent review](../audits/reviews/Yin_R_F0706_v1.md#finding) checks the word coefficients and the two uses of sparsity.
 The resulting [finite-label probability limit](../claims/Yin_C_F0703_v1.md#statement) assumes noise on every strict factor.
 Its [independent review](../audits/reviews/Yin_R_F0707_v1.md#finding) checks the enlarged determinant algebra and the example with two values.
-To remove that noise hypothesis test an [extra coordinate on the observed class](../claims/Yin_C_F0704_v1.md#statement) and [a different change of channels on each class](../claims/Yin_C_F0705_v1.md#statement).
+The [extra scalar on the observed class](../claims/Yin_C_F0704_v1.md#statement) separates the empty word from the positive products.
+Its [independent review](../audits/reviews/Yin_R_F0708_v1.md#finding) checks exactly which maps must stay injective.
+For [a different change of channels on each class](../claims/Yin_C_F0705_v1.md#statement) the [independent review](../audits/reviews/Yin_R_F0709_v1.md#finding) checks the simultaneous stack estimate for the actual pencil.
+[Observations starting on one class](../claims/Yin_C_F0706_v1.md#statement) recover the positive products through its active selector.
+The [independent review](../audits/reviews/Yin_R_F0710_v1.md#finding) distinguishes sparse forces on every class from corrections allowed on just the designated one.
+[Maps between the active coordinates](../claims/Yin_C_F0707_v1.md#directions) on different classes have bounded expressions even in the presence of noiseless summands.
+The [independent review](../audits/reviews/Yin_R_F0711_v1.md#finding) checks the determinant comparison and original transpose equation.
+Together these remove the noise restriction in the [finite diagonal theorem](../claims/Yin_C_F0703_v2.md#statement).
+The [independent review](../audits/reviews/Yin_R_F0707_v2.md#finding) verifies both cuts within one class and the common final compression.
+Test cancellation on the full affine pencil and the direction lists for mixtures at arbitrarily different scales.
 For two-point laws the [two orientations in the doubled example](../drafts/Yin_D_F0100.md#obstruction) suggest testing the actual quadratic correction before asking for cancellation on all matrices.
 The [estimate on the actual doubled example](../drafts/Yin_D_F0103.md#scope) is a working argument for odd sizes, with a specific direction on the remaining site and a conditional frequency estimate.
 Its old inverse tests and the uniformity of that estimate still need independent checking before use.

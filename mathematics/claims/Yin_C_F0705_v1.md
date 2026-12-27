@@ -513,7 +513,7 @@ Countable exhaustion yields the result, and it descends to the original arrays b
 
 ## Current assessment
 
-[Selected decision](#decision-class-stack-candidate)
+[Selected decision](#decision-class-stack-reviewed)
 
 ## Assessment history
 
@@ -563,3 +563,51 @@ Countable exhaustion yields the result, and it descends to the original arrays b
 | dependency | [Gaussian transfer (21)–(23)](Yin_C_F0632_v1.md#transfer) | Simultaneous transfer through repeated Gaussian matrices. |
 | dependency | [the same stretch estimate on the \(m\) and \(Lm\) components](Yin_C_F0691_v1.md#transfer) | Both repetition counts and uniform filters. |
 | dependency | [the area argument](Yin_C_F0632_v1.md#large) | Larger indices and summable area estimates. |
+
+### Decision class-stack-reviewed
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-27T06:50 |
+| status | proved |
+| reason | The independent review verifies the fixed partition, joint estimate on the two Gaussian restrictions, variable subspace counts and uniformity for all permitted lists, changes and further compressions. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Classwise changes](#statement) | The simultaneous estimate on the stack of a fixed number of compressed inverse images with different changes on the classes. |
+| argument | [Proof](#argument) | Whole proof for both Gaussian widths, all levels and the stated common compressions. |
+| support | [One witness pair](#pairing) | Same left output witness on every class through the cross products. |
+| support | [Projected Gaussian columns](#exterior) | Lower stretches in every fixed class after omissions in both ranges. |
+| support | [Visibility](#visibility) | Common row visibility in the larger fixed system. |
+| support | [Conditional row test](#deletion) | Independent rows and polynomial signs over the class-dependent maps. |
+| support | [singular evaluation problem](../tasks/Yin_T_F0012_v4.md#axis-b-operators) | Use for different changes in the singular evaluation problem. |
+| dependency | [array, realization and completion hypotheses](Yin_C_F0628_v1.md#statement) | Affine realization, completion and input conditions. |
+| dependency | [three groups in upper triangular order](Yin_C_F0628_v1.md#actions) | Upper triangular physical equations and normalization. |
+| dependency | [the fixed coordinates](Yin_C_F0694_v1.md#selectors) | Fixed active coordinates. |
+| dependency | [individual algebras](Yin_C_F0694_v1.md#fixed) | Individual algebras and corner support. |
+| dependency | [insertion and extraction maps](Yin_C_F0694_v1.md#sources) | Moving source and extraction convention. |
+| dependency | [the stable power calculation](Yin_C_F0691_v1.md#corner) | Both fixed algebra inclusions and lifting of the corner. |
+| dependency | [the source schedule](Yin_C_F0632_v1.md#sources) | Schedules for the two tests and the kernel images. |
+| dependency | [varying domain argument](Yin_C_F0694_v1.md#stack) | Changing domain with boundedly many parameters, also for the single change. |
+| dependency | [coupled rank comparison](Yin_C_F0690_v1.md#statement) | Placement of the matrices and target logarithmic estimate. |
+| dependency | [the middle solution formula](Yin_C_F0628_v1.md#middle) | Projected solution, both kernel constraints and filling. |
+| dependency | [rectangular balancing](Yin_C_F0691_v1.md#balance) | Rectangular balance and the weighted frame estimates. |
+| dependency | [pure selector argument](Yin_C_F0632_v1.md#observations) | Extended pure selectors. |
+| dependency | [trace row on \(D\) copies and successive quotients](Yin_C_F0623_v1.md#active) | Final quotient action of long products. |
+| dependency | [common column restriction (6)](Yin_C_F0691_v1.md#pairing) | Choice of a common column restriction and the noise pairing. |
+| dependency | [Gaussian net argument](Yin_C_F0623_v1.md#certificates) | Norm and stretch estimates and deterministic schedules. |
+| dependency | [ordinary estimate (4)](Yin_C_F0502_v1.md#ordinary) | Two exterior ranges and the initial deletion. |
+| dependency | [denominator rank convergence](Yin_C_F0477_v1.md#arrays) | Deterministic sublinear bound on the kernel dimensions. |
+| dependency | [the singular value count above three](Yin_C_F0399_v1.md#proof) | High singular count on the letters. |
+| dependency | [the evaluation and quotient maps](Yin_C_F0622_v1.md#reconstruct) | Recovered input coordinates at the finite system. |
+| dependency | [exterior recurrence (15)](Yin_C_F0623_v1.md#spread) | Propagation of squared tails after deleting large observations. |
+| dependency | [finite dual maps for the minimal row pair](Yin_C_F0622_v1.md#noise) | Finite tests and projections at the original observation. |
+| dependency | [the rectangular vector estimate (4)](Yin_C_F0700_v1.md#statement) | Uniform vector estimate and prescribed translations. |
+| dependency | [the two-class specialization](Yin_C_F0700_v1.md#scope-check) | Two-type application with extra projected columns. |
+| dependency | [simultaneous deletion](Yin_C_F0632_v1.md#rows) | Common principal restriction and random subset. |
+| dependency | [the restored row estimate](Yin_C_F0623_v1.md#row) | Linear concentration of the dual tests. |
+| dependency | [the sign count and independent row swaps](Yin_C_F0632_v1.md#uniform) | Symmetrization and fixed parameter sign counting. |
+| dependency | [Gaussian transfer (21)–(23)](Yin_C_F0632_v1.md#transfer) | Simultaneous transfer through repeated Gaussian matrices. |
+| dependency | [the same stretch estimate on the \(m\) and \(Lm\) components](Yin_C_F0691_v1.md#transfer) | Both repetition counts and uniform filters. |
+| dependency | [the area argument](Yin_C_F0632_v1.md#large) | Larger indices and summable area estimates. |
+| review | [Independent review](../audits/reviews/Yin_R_F0709_v1.md#finding) | Independent review of the simultaneous stack estimate for changes of channels on finitely many site classes. |
