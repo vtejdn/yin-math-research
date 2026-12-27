@@ -323,6 +323,7 @@ The [three-point test on all quadruples](../drafts/Yin_D_F0109.md#scope) examine
 The [triangular combination](../claims/Yin_C_F0714_v1.md#statement) rules out both auxiliary observation estimates without a covariance restriction, even at positive definite covariance tending to a singular limit.
 The [independent review](../audits/reviews/Yin_R_F0718_v1.md#finding) checks each failure rate and the distinction from a spectral counterexample.
 For the [single oblique line](../drafts/Yin_D_F0109.md#line) retain the two physical orientations and their actual channel coefficients.
+The [triangular reduction in the working example](../drafts/Yin_D_F0109.md#triangular) suggests retaining a nonnormal diagonal block on the singular samples when testing the spectral conclusion itself.
 For two-point laws the [two orientations in the doubled example](../drafts/Yin_D_F0100.md#obstruction) suggest testing the actual quadratic correction before asking for cancellation on all matrices.
 The [estimate on the actual doubled example](../drafts/Yin_D_F0103.md#scope) is a working argument for odd sizes, with a specific direction on the remaining site and a conditional frequency estimate.
 Its old inverse tests and the uniformity of that estimate still need independent checking before use.

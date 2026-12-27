@@ -59,3 +59,27 @@ For the actual scalar letter the two signed components enter the physical channe
 Their reflected signs differ on the reverse orientation.
 It remains to check whether the particular products needed between these channels admit a recovery bound in this last example.
 A failure for arbitrary auxiliary coefficients alone does not answer this question.
+
+<a id="triangular"></a>
+## The spectra of the two tests can be treated separately
+
+The distinction between the two methods above does not by itself separate the spectral limits.
+In fact the [particular output](../claims/Yin_C_F0709_v1.md#example) is upper triangular in the channel index even on singular sizes.
+Its diagonal has \(r\) copies of \(W_1\), \(r-1\) copies of \(-W_1\) and one copy of \(-W_1-W_2^\dagger\).
+All three are selfadjoint.
+The determinant of a finite upper triangular block matrix is the product of those of the diagonal blocks, including at a spectral shift.
+Thus [selfadjoint spectral convergence](../claims/Yin_C_F0477_v1.md#arrays) gives almost sure weak convergence of these probabilities under every coupling to
+\[
+  \frac{r}{2r}\mu_{s_1}+\frac{r-1}{2r}\mu_{-s_1}
+                            +\frac1{2r}\mu_{-s_1-s_2^{-1}} .
+\]
+The three measures here are the spectral laws in the free model.
+
+One can identify this mixture without an extra formula for affiliated triangular determinants.
+Use the same realization on independent real symmetric letters with fair strict upper signs scaled by \(1/\sqrt n\) and zero diagonal.
+Its free evaluation is unchanged.
+The preceding selfadjoint argument gives the same deterministic limit there, while [the finite diagonal theorem](../claims/Yin_C_F0703_v2.md#statement) with positive signs and zero corrections gives weak convergence in probability to the Brown measure.
+Uniqueness of the limit in probability identifies the two.
+This reasoning applies to any fixed realization with freely injective denominator whose Moore–Penrose output has a fixed upper triangular block decomposition with selfadjoint diagonal expressions on every Hermitian tuple.
+Thus the two examples above distinguish observation methods even though their spectral limits follow from the same argument.
+For an obstruction to spectral convergence one should retain an actual nonnormal diagonal block after finite triangular decomposition on the singular samples.
