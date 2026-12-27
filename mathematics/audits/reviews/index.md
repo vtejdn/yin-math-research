@@ -1968,6 +1968,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1989](Yin_R_A1989_v1.md#finding) | Independent review of the denominator determined by the two ranges | [v1](Yin_R_A1989_v1.md) |
 | [Yin_R_A1990](Yin_R_A1990_v1.md#finding) | Independent review of the scalar transfer, deleted outputs and simultaneous paths | [v1](Yin_R_A1990_v1.md) |
 | [Yin_R_A1991](Yin_R_A1991_v1.md#finding) | Independent review of opposite rank residues and approximations with many changes | [v1](Yin_R_A1991_v1.md) |
+| [Yin_R_A1992](Yin_R_A1992_v1.md#finding) | Independent review of three common coefficients for two fractions commuting up to a dilation | [v1](Yin_R_A1992_v1.md) |
+| [Yin_R_A1993](Yin_R_A1993_v1.md#finding) | Independent review of the pair tests, two triples and the graph at period six | [v1](Yin_R_A1993_v1.md) |
+| [Yin_R_A1994](Yin_R_A1994_v1.md#finding) | Finite-site approximation, orbit growth and mixed conjugacy classes | [v1](Yin_R_A1994_v1.md) |
+| [Yin_R_A1995](Yin_R_A1995_v1.md#finding) | Regular and augmented determinants with bounded supports | [v1](Yin_R_A1995_v1.md) |
+| [Yin_R_A1996](Yin_R_A1996_v1.md#finding) | Independent review of sparse matrix powers and Brown radii | [v1](Yin_R_A1996_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
