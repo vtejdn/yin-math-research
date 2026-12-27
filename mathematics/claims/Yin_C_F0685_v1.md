@@ -523,7 +523,7 @@ Finally [the centered kernel estimate](Yin_C_F0510_v1.md#centering) gives the fi
 
 ## Current assessment
 
-[Selected decision](#decision-strict-probability-candidate)
+[Selected decision](#decision-strict-probability-reviewed)
 
 ## Assessment history
 
@@ -585,3 +585,63 @@ Finally [the centered kernel estimate](Yin_C_F0510_v1.md#centering) gives the fi
 | dependency | [complementary polynomial (7)](Yin_C_F0666_v1.md#clip) | Coefficient degree at the number of excluded axes. |
 | dependency | [passage from area to potentials](Yin_C_F0666_v1.md#conclusion) | Normalization, local powers and weak consequence of the determinant bound. |
 | dependency | [the centered kernel estimate](Yin_C_F0510_v1.md#centering) | Centered limits and moments on disks. |
+
+### Decision strict-probability-reviewed
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-27T04:33 |
+| status | proved |
+| reason | The independent review verifies the assembly under a vanishing compatible phase distance, including the score order in the exchange, the simultaneous three-term transfer and the compression with a varying fit. Together with the separated and constant cases every deterministic subsequence has a further one giving the stated limit in probability and its consequences. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Strict numerator](#statement) | Independent triangular arrays under the stated two qualitative conditions, with noisy denominator factors, on all sizes or a subsequence. |
+| argument | [Coordinates and comparison](#argument) | Reduction to a vanishing phase distance, simultaneous derivative estimates, fixed rank comparison and all limits. |
+| support | [Primary sites](#primary) | Three rows on one pool and the representations uniform in the physical coordinate. |
+| support | [Return to the event](#exchange) | Equality of the labels, score, grouped changes, small disks and three predictions. |
+| support | [Transfer](#transfer) | Simultaneous filters, restrictions, weight changes and projection costs. |
+| support | [Coefficients](#coefficients) | Two recoveries on the same variables, endpoint test and floor. |
+| support | [Limit](#comparison) | Schedules, fixed cutoffs, varying basis and normalization. |
+| support | [the Moore–Penrose question](../tasks/Yin_T_F0012_v4.md#axis-b-operators) | Role of the Moore–Penrose convention. |
+| support | [independent Hermitian triangular arrays](../tasks/Yin_T_F0013_v2.md#input-model) | Independence, scaling and qualitative array hypotheses. |
+| dependency | [strictly expanding](Yin_C_F0424_v1.md#statement) | Strict expansion for the numerator. |
+| dependency | [constant-type argument](Yin_C_F0621_v1.md#constant) | Limit when there is no nonconstant type. |
+| dependency | [phase distances for compatible signs](Yin_C_F0561_v1.md#statement) | Signings tested against all active letters. |
+| dependency | [the separated comparison](Yin_C_F0633_v1.md#statement) | Probability limit on separated subsequences. |
+| dependency | [the nearly signed preparation and prescription](Yin_C_F0683_v1.md#statement) | Responses, preparation, reverse averaging and uniform cost at the alternative. |
+| dependency | [shifted selector](Yin_C_F0683_v1.md#units) | Selector expression in the shifted algebra. |
+| dependency | [the reduction to measured rows](Yin_C_F0682_v1.md#statement) | Uniform measured rows and transfer of the sign. |
+| dependency | [enlarged output space](Yin_C_F0683_v1.md#sites) | Second ordinary set and exposure with fitted translations. |
+| dependency | [the operator estimate (4)](Yin_C_F0684_v1.md#statement) | All-site estimate with masked probes and operator estimate without these probes. |
+| dependency | [initial inverse in three groups](Yin_C_F0664_v1.md#initial) | Choice of slots and rank on the three groups. |
+| dependency | [the raw source equations](Yin_C_F0659_v1.md#slots) | Equations for both actual columns on pure middle forces. |
+| dependency | [middle inverse identity](Yin_C_F0628_v1.md#middle) | Effect of triangular bases and final common compression. |
+| dependency | [the array determinant test](Yin_C_F0667_v1.md#arrays) | Initial rank condition and determinant identity on the arrays. |
+| dependency | [the determinant bound (5)](Yin_C_F0667_v1.md#statement) | One fixed list of tests for the joint and the weighted perturbations. |
+| dependency | [polarization with shared variables](Yin_C_F0655_v1.md#polynomials) | Polarizing a form with a common variable in both positions. |
+| dependency | [primary site selection by minors](Yin_C_F0643_v1.md#sites) | Positive count of choices by pivot distances and replacement counts. |
+| dependency | [the integrated deficit test](Yin_C_F0664_v1.md#selection) | Reference point and integrated minor deficits. |
+| dependency | [positive probability primary cube](Yin_C_F0664_v1.md#positive) | Fixing the same primary tuple and grouped stars on a positive section. |
+| dependency | [the weighted leaf calculation (31)](Yin_C_F0683_v1.md#base) | Choice of score, two ordered responses, three leaf terms, common small sets and finite menus. |
+| dependency | [the integrated reverse argument](Yin_C_F0671_v1.md#limit) | Converting the expected area to a reverse test for each disk. |
+| dependency | [two cuts and exposure](Yin_C_F0633_v1.md#primary) | Independence of the two remaining products. |
+| dependency | [rank change on these stars](Yin_C_F0630_v1.md#dimensions) | Equality of the kernel labels under the residue constraint. |
+| dependency | [mixed derivative (8)](Yin_C_F0664_v1.md#derivative) | One mixed derivative with common linear equations and bounded deletions. |
+| dependency | [the averaging over successful tuples](Yin_C_F0664_v1.md#transfer) | Area loss tested on a fraction of the Gaussian tuples. |
+| dependency | [the uniform Gaussian filter](Yin_C_F0639_v1.md#transfer) | Singular estimate with a bounded number of real parameters. |
+| dependency | [the shared variable application](Yin_C_F0655_v1.md#transfer) | Linear families with shared row and column variables. |
+| dependency | [the two coefficient recoveries for shared variables](Yin_C_F0655_v1.md#interpolation) | Two simultaneous coefficient bounds and the leading subspace selection. |
+| dependency | [finite-menu removal of the floor](Yin_C_F0648_v1.md#polynomials) | Removal at small norms including zero. |
+| dependency | [the order of the preparations](Yin_C_F0683_v1.md#order) | Order of rank tolerances, fixed widths, compact requirements and array preparations. |
+| dependency | [weighted determinant comparison (1)–(3)](Yin_C_F0666_v1.md#statement) | Weighted maximum and required error of the remaining square. |
+| dependency | [logarithmic cutoff (2)](Yin_C_F0632_v1.md#statement) | Logarithmic index bound on the compressed inverse. |
+| dependency | [fixed index estimate (1)](Yin_C_F0639_v1.md#statement) | Bound at fixed index after enlargement. |
+| dependency | [complementary minor calculation](Yin_C_F0628_v1.md#polynomial) | Degree bounds and disappearance of the completion on retained rows and columns. |
+| dependency | [the projected defect identity](Yin_C_F0586_v1.md#field) | Level-independent fit and projected size of the signed error. |
+| dependency | [the rank reduction with the weights](Yin_C_F0666_v1.md#reduction) | Sufficiency of the singular estimates under bounded changes of basis. |
+| dependency | [joint potential calculation](Yin_C_F0628_v1.md#joint) | Free and finite basis determinants and subtraction of the level constant. |
+| dependency | [complementary polynomial (7)](Yin_C_F0666_v1.md#clip) | Coefficient degree at the number of excluded axes. |
+| dependency | [passage from area to potentials](Yin_C_F0666_v1.md#conclusion) | Normalization, local powers and weak consequence of the determinant bound. |
+| dependency | [the centered kernel estimate](Yin_C_F0510_v1.md#centering) | Centered limits and moments on disks. |
+| review | [Independent review](../audits/reviews/Yin_R_F0689_v1.md#finding) | Independent review of convergence in probability for a strict numerator and noisy denominator factors at every phase distance. |

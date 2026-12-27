@@ -2627,6 +2627,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0686](Yin_R_F0686_v1.md#finding) | Independent review of combining the measured rows at a nearly signed strict numerator. | [v1](Yin_R_F0686_v1.md) |
 | [Yin_R_F0687](Yin_R_F0687_v1.md#finding) | Independent review of the joint and weighted prescriptions and return observations at a nearly signed strict numerator. | [v1](Yin_R_F0687_v1.md) |
 | [Yin_R_F0688](Yin_R_F0688_v1.md#finding) | Independent review of all-site and operator recovery of the signed sum and both weighted terms. | [v1](Yin_R_F0688_v1.md) |
+| [Yin_R_F0689](Yin_R_F0689_v1.md#finding) | Independent review of convergence in probability for a strict numerator and noisy denominator factors at every phase distance. | [v1](Yin_R_F0689_v1.md) |
+| [Yin_R_F0690](Yin_R_F0690_v1.md#finding) | Independent review of the extension to noiseless factors, quotient recovery and the two-layer example. | [v1](Yin_R_F0690_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

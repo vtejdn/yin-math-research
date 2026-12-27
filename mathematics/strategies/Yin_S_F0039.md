@@ -111,7 +111,9 @@ The [several-level argument](../claims/Yin_C_F0681_v1.md#statement) now gives al
 The concentration error need only have a summable fixed positive power.
 The [bounded alphabet obstruction to this argument](../claims/Yin_C_F0681_v1.md#remaining) concerns the price of counting postselected leaves.
 For a nearly signed strict numerator with noisy denominator factors, [a common prescription](../claims/Yin_C_F0683_v1.md#statement) and [the actual observations](../claims/Yin_C_F0684_v1.md#statement) now cover all weights down to zero.
-The [passage to the weak limit in probability](../claims/Yin_C_F0685_v1.md#statement) is under independent review.
+The [comparison for a strict numerator and noisy denominator factors](../claims/Yin_C_F0685_v1.md#statement) gives convergence in probability, mean weak convergence and centered potential convergence without a phase or concentration assumption.
+It allows denominators singular at every size and keeps the original unconditioned array law.
+Test the contributions of noiseless factors in the same comparison and the summability problem for bounded alphabets.
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.
 Curtail restricted mixture and logarithmically modified input cases while working on the original laws.

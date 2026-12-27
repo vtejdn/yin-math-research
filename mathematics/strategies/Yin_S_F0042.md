@@ -254,6 +254,9 @@ The [reduction to measured rows](../claims/Yin_C_F0682_v1.md#statement) keeps th
 Its [independent review](../audits/reviews/Yin_R_F0686_v1.md#finding) verifies the bounded words and the signed extraction.
 The [simultaneous recovery on the base member](../claims/Yin_C_F0684_v1.md#statement) uses these estimates twice.
 The [independent review](../audits/reviews/Yin_R_F0688_v1.md#finding) checks the absolute error at weight zero, sparse forcing and two logarithmic factors in dimension.
-The [full comparison for this strict case](../claims/Yin_C_F0685_v1.md#statement) is under independent review.
-The next test on the [base member with noiseless factors](../drafts/Yin_D_F0098.md#scope) is whether the final observation can be recovered after eliminating the common noise kernels.
+The [strict numerator comparison](../claims/Yin_C_F0685_v1.md#statement) gives the full probability limit for noisy denominator factors.
+The [independent review](../audits/reviews/Yin_R_F0689_v1.md#finding) checks the three derivative tests on a single inverse, the cost of the same observations on selected probes and the compression with a varying change of basis.
+With [noiseless auxiliary factors](../claims/Yin_C_F0686_v1.md#statement) the first finite test must observe the original scalar before quotienting by the successive common kernels.
+The [independent review](../audits/reviews/Yin_R_F0690_v1.md#finding) also verifies the [two-layer example](../claims/Yin_C_F0686_v1.md#example) excluding recovery of the whole input.
+The [extension of the three base estimates](../claims/Yin_C_F0687_v1.md#statement) is under independent review.
 For the alternative member the [restriction in the prescription](../claims/Yin_C_F0683_v1.md#limit-of-the-argument) is the use of all actions in the two transports.
