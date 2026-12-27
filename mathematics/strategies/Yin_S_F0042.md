@@ -15,14 +15,15 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test singular samples at subpower average degree and with directions or diagonal values varying by position. |
+| priority | Determine almost sure convergence on singular samples at arbitrarily slowly growing degrees and on rare events in the qualitative array model. |
 | parent | [Planar convergence and the prescribed-level obstruction](Yin_S_F0039.md#structural-separation-of-planar-and-prescribed-level-problems) |
 
 ## Why the singular sizes require a separate comparison
 
 The [input perturbations and Taylor limits](../claims/Yin_C_F0592_v1.md#regularization) give full-sequence weak limits under the qualitative array assumptions.
 One can also test [slow positive denominator regularization](../claims/Yin_C_F0394_v3.md#tikhonov) by using the free limit there and the new weak theorem at each fixed parameter.
-The exact Moore–Penrose expression is covered for [selfadjoint outputs](../claims/Yin_C_F0477_v1.md#arrays) and for the [independent additive case](../claims/Yin_C_F0478_v1.md#statement).
+The [general probability limit](#arbitrary-laws) applies to every fixed affine realization with injective free denominator, at the actual Moore–Penrose evaluation on singular samples.
+The almost sure results include [selfadjoint outputs](../claims/Yin_C_F0477_v1.md#arrays) and [the independent additive case](../claims/Yin_C_F0478_v1.md#statement).
 A negligible rank fraction at all inverse nodes by itself gives no general nonnormal eigenvalue comparison.
 
 On 2026-12-26 the [moving kernel example](../drafts/Yin_D_F0062.md#exterior) exposed the problem with restricting the original trial to constant nullity.
@@ -68,7 +69,7 @@ The [reconstruction from one observation](../claims/Yin_C_F0622_v1.md#statement)
 The [logarithmic cutoff](../claims/Yin_C_F0623_v1.md#statement) uses independent Gaussian sources with the two projection constraints included as additional equations.
 The [fixed cutoff](../claims/Yin_C_F0625_v1.md#statement) then uses several columns on an ordered grid and one common projection across the level disks.
 The checks are [R626](../audits/reviews/Yin_R_F0626_v1.md#finding), [R627](../audits/reviews/Yin_R_F0627_v1.md#finding) and [R629](../audits/reviews/Yin_R_F0629_v1.md#finding).
-For a nonconstant strictly expanding numerator of order \(p=m+q\) it remains to control the centered sum of the first \(2(p+2q+2p q^2)\) positive singular logarithms after projection.
+For a nonconstant strictly expanding numerator of order \(p=m+q\) this approach asks for control of the centered sum of the first \(2(p+2q+2p q^2)\) positive singular logarithms after projection.
 This number does not depend on the nullity.
 
 The [square projection system and its derivative](../claims/Yin_C_F0624_v1.md#statement), checked in [R628](../audits/reviews/Yin_R_F0628_v1.md#finding), let one test a single column if two simultaneous responses at a second center are available.
@@ -485,7 +486,7 @@ The [column estimate](../claims/Yin_C_F0764_v1.md#statement) permits an omission
 The [independent review](../audits/reviews/Yin_R_F0768_v1.md#finding) checks the second range and the additional Gaussian probes for one sampled member.
 When the corrections overlap, the [site spaces and polynomial count](../claims/Yin_C_F0765_v1.md#statement) permit testing disjoint triples without requiring disjoint correction supports.
 The [independent review](../audits/reviews/Yin_R_F0769_v1.md#finding) requires nonzero triple sums and joint differential independence at the evaluation points.
-The sparse forces still require a prescription using those same corrected terminals.
+The [response with the corrected terminals](#arbitrary-laws) now provides this prescription in the comparison at a fixed level.
 
 For a coefficient space depending on the unexposed entries one must account for the restoration of the exterior inputs in the original equation.
 The [conditional test using the restoration cost](../claims/Yin_C_F0770_v1.md#statement) permits an operator selected using the rectangle in the lower bound.
@@ -546,8 +547,44 @@ In [the selection of common angular targets](../claims/Yin_C_F0789_v1.md#stateme
 The [independent review](../audits/reviews/Yin_R_F0793_v1.md#finding) charges low-degree centers by the number of their marks and requires the positive box for the chosen target.
 The [criterion for one omission](../claims/Yin_C_F0790_v1.md#statement) combines disjoint violations on the original equations.
 Its [independent review](../audits/reviews/Yin_R_F0794_v1.md#finding) checks the common restoration and distinguishes the short test for all choices from the long test on the sampled member.
-It remains to verify the representation and singular counts on the final support for the physical solutions, recover the ordinary and sparse readings, and give the response at the actual two changes.
 
+<a id="arbitrary-laws"></a>
+### From typical columns to the full probability limit
+
+The [preliminary readings](../claims/Yin_C_F0791_v1.md#statement) separate the direct and child costs at a typical column.
+Their [independent review](../audits/reviews/Yin_R_F0795_v1.md#finding) checks the first pure crossing and the additional exceptional roots of an incident observation.
+Use [the two common omissions](../claims/Yin_C_F0792_v1.md#statement) to restore these costs on the sampled member.
+The [independent review](../audits/reviews/Yin_R_F0796_v1.md#finding) verifies both singular counts after reapplying the original equations to the final supports.
+The individual readings extended to every retained input use the stable ideal.
+The general last-noise test is only needed on typical columns.
+
+The [adjusted input and sparse terminal](../claims/Yin_C_F0793_v1.md#statement) have different uses.
+The [independent review](../audits/reviews/Yin_R_F0797_v1.md#finding) checks the left contraction before separating sparse forces.
+For the numerical terminal at a changed leaf keep the right noise when converting to a path at that leaf.
+The [first directions on a receiving row](../claims/Yin_C_F0794_v1.md#directions) include the auxiliary directions needed even if no actual changes into that row are available.
+Their [independent review](../audits/reviews/Yin_R_F0798_v1.md#finding) verifies the root extension and the separate test for all admissible exterior changes.
+The [response prescription](../claims/Yin_C_F0795_v1.md#statement) pays the rank cost of the exterior equations before testing a smaller reverse tolerance.
+The [independent review](../audits/reviews/Yin_R_F0799_v1.md#finding) verifies the interpolation on the original sample, including the common derivative lists.
+Only the active diagonal corrections need to vanish.
+
+Use [the ordered derivative bounds](../claims/Yin_C_F0796_v1.md#statement) on the full inverse.
+Two observations use separate completed phase lists and the earlier derivative arguments keep their own masks.
+The [independent review](../audits/reviews/Yin_R_F0800_v1.md#finding) checks the two exchanges and the order of the sections.
+The [all-size limit in probability](../claims/Yin_C_F0797_v1.md#statement) then follows for arbitrary strict flags, entry directions and diagonal values under (L-off) and (D-trunc).
+Its [independent review](../audits/reviews/Yin_R_F0801_v1.md#finding) checks the common compression, determinant volumes and passage to the original law.
+The [dense example](../claims/Yin_C_F0797_v1.md#example) separates this result from ordinary disk convergence even when each entry is supported on just two values.
+For the development history and distinct estimates on withholding entries see [the comparisons with pair-dependent phases](../drafts/Yin_D_F0123.md#uses).
+
+<a id="graphs"></a>
+### Rectangular and nested inverses
+
+The [rectangular graph completion](../claims/Yin_C_F0798_v1.md#statement) preserves every output even when the affine graph drops rank.
+The [independent review](../audits/reviews/Yin_R_F0802_v1.md#finding) checks the free rank bound and the generic transversality at **each fixed** finite tuple.
+The [nested expression result](../claims/Yin_C_F0799_v1.md#statement) consequently allows arbitrary free kernels at the intermediate nodes, with a full probability limit and several almost sure conclusions.
+Its [independent review](../audits/reviews/Yin_R_F0803_v1.md#finding) checks the enlarged input laws and the transfer back to the original experiment.
+For the qualitative almost sure question the single affine denominator with injective free evaluation still suffices.
+Control the original probability of failed comparisons at every fixed accuracy across sizes, allowing for events whose probabilities tend to zero without being summable.
+The positive sections of the probability proof currently depend on a fixed lower bound for the probability of failure.
 
 The [uniform alternative](../drafts/Yin_D_F0111.md#scope) is a working proposal for a family of parameters with an arbitrary predicted space.
 At smaller degrees the rectangular estimate still needs a quantitative gain over the cost of the input parameters.

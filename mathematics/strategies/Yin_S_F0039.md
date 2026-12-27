@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Determine weak convergence on singular heterogeneous samples and compare ordinary moments under the exact and Moore–Penrose conventions. |
+| priority | Determine almost sure convergence on singular samples under qualitative decay, and compare ordinary moments under the exact and Moore–Penrose conventions. |
 
 <a id="structural-separation-of-planar-and-prescribed-level-problems"></a>
 <a id="settled-baselines-across-the-three-contracts"></a>
@@ -78,7 +78,7 @@ For bounded free inverses the [sharp series with a diagonal rate](../claims/Yin_
 The [enlarged inverse route](Yin_S_F0042.md#route) gives [all-size Moore–Penrose convergence](../claims/Yin_C_F0614_v1.md#statement) for fixed entry laws by the [positive singular products](../claims/Yin_C_F0614_v1.md#argument).
 The [nested theorem](../claims/Yin_C_F0619_v1.md#statement) covers even rectangular inverse nodes with a free kernel.
 It computes two ranks of affine systems before passing to the logarithms.
-Its central remaining question concerns nonnormal outputs on singular samples of heterogeneous arrays.
+For heterogeneous arrays the almost sure behavior on singular samples is still unsettled in general.
 For the original realization with a nonconstant strict numerator, [the middle comparison](../claims/Yin_C_F0621_v1.md#statement) and [the fixed cutoff](../claims/Yin_C_F0625_v1.md#statement) reduce this question to a fixed number of singular logarithms even with unbounded sublinear nullity.
 The comparison uses local oscillations after centering.
 Under [separation from signed transposes](../claims/Yin_C_F0561_v1.md#statement), this now yields [all-size convergence in probability](../claims/Yin_C_F0633_v1.md#statement) in this regime.
@@ -154,11 +154,12 @@ For all strict flags with zero diagonal, [a separate bound on the scalar phase s
 The bound permits [arbitrarily small discrepancies in infinitely many column patterns](../claims/Yin_C_F0768_v1.md#example).
 With [site phase relations outside a subquadratic set of pairs](../claims/Yin_C_F0777_v1.md#statement) the probability and centered limits hold for arbitrary strict flags and (D-trunc).
 This includes [an odd-size example](../claims/Yin_C_F0777_v1.md#example) with exceptional pairs at every site and divergent ordinary disk averages.
-For [the remaining singular evaluations](Yin_S_F0042.md#terminal) the probability question combines unrestricted phases with silent layers.
-Use [ordered derivative tests](../claims/Yin_C_F0781_v1.md#statement) so each letter can use a separate site set, retaining all earlier argument domains on the same matrix.
-The [finite correction on silent inputs](../claims/Yin_C_F0788_v1.md#statement) gives the physical column equation.
-The remaining work includes recovering its coefficients for the actual changes and proving the response estimates before applying the determinant bound.
-Test also the almost sure conclusion under arbitrarily slow Lindeberg decay.
+The [ordered derivative estimate](../claims/Yin_C_F0796_v1.md#statement) tests the two physical endpoints on the mask for the current letter while retaining the earlier masks.
+This gives [weak convergence in probability on every size](../claims/Yin_C_F0797_v1.md#statement) with arbitrary entry directions, all strict flags and the original Moore–Penrose convention.
+It also gives convergence of the means and of every finite moment of the centered local norm errors.
+The [rectangular graph](../claims/Yin_C_F0798_v1.md#statement) extends these conclusions to [nested inverses including nonzero free kernels](../claims/Yin_C_F0799_v1.md#statement).
+For the [remaining almost sure problem](Yin_S_F0042.md#graphs) test failures of vanishing but nonsummable probability.
+A bound proved on a positive fraction of the original samples cannot by itself handle them.
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.
 Curtail restricted mixture and logarithmically modified input cases while working on the original laws.

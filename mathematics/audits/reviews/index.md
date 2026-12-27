@@ -2831,6 +2831,15 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0792](Yin_R_F0792_v1.md#finding) | Independent review of the finite silent correction and the physical identity for either choice of centers. | [v1](Yin_R_F0792_v1.md) |
 | [Yin_R_F0793](Yin_R_F0793_v1.md#finding) | Independent review of angular representations with a fixed loss at each exceptional input. | [v1](Yin_R_F0793_v1.md) |
 | [Yin_R_F0794](Yin_R_F0794_v1.md#finding) | Independent review of common omissions from violations on the original equations. | [v1](Yin_R_F0794_v1.md) |
+| [Yin_R_F0795](Yin_R_F0795_v1.md#finding) | Independent review of the initial costs for the finite correction on the silent input. | [v1](Yin_R_F0795_v1.md) |
+| [Yin_R_F0796](Yin_R_F0796_v1.md#finding) | Independent review of the two common omissions and restored costs for arbitrary entry directions. | [v1](Yin_R_F0796_v1.md) |
+| [Yin_R_F0797](Yin_R_F0797_v1.md#finding) | Independent review of the adjusted input map and the separated numerical sparse terminal. | [v1](Yin_R_F0797_v1.md) |
+| [Yin_R_F0798](Yin_R_F0798_v1.md#finding) | Independent review of first directions for the two physical responses and the exterior eligibility test. | [v1](Yin_R_F0798_v1.md) |
+| [Yin_R_F0799](Yin_R_F0799_v1.md#finding) | Independent review of physical response targets, overlapping restrictions and reverse weights for arbitrary directions. | [v1](Yin_R_F0799_v1.md) |
+| [Yin_R_F0800](Yin_R_F0800_v1.md#finding) | Independent review of the ordered derivative estimates with arbitrary entry directions and strict flags. | [v1](Yin_R_F0800_v1.md) |
+| [Yin_R_F0801](Yin_R_F0801_v1.md#finding) | Independent review of the full probability limit for the Moore–Penrose realization under qualitative array hypotheses. | [v1](Yin_R_F0801_v1.md) |
+| [Yin_R_F0802](Yin_R_F0802_v1.md#finding) | Independent review of the completion of a nested rectangular graph and the auxiliary coefficient ranks. | [v1](Yin_R_F0802_v1.md) |
+| [Yin_R_F0803](Yin_R_F0803_v1.md#finding) | Independent review of the nested Moore–Penrose results for heterogeneous triangular Wigner arrays. | [v1](Yin_R_F0803_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
