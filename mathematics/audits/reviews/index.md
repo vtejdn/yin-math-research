@@ -2645,6 +2645,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0692](Yin_R_F0692_v1.md#finding) | Independent review of the three identity responses with arbitrary denominator factors. | [v1](Yin_R_F0692_v1.md) |
 | [Yin_R_F0693](Yin_R_F0693_v1.md#finding) | Independent review of the power loss for pure repeated units on separate identity drives. | [v1](Yin_R_F0693_v1.md) |
 | [Yin_R_F0694](Yin_R_F0694_v1.md#finding) | Independent review of the two rank reductions and the derivative test for coupled channel coefficients. | [v1](Yin_R_F0694_v1.md) |
+| [Yin_R_F0695](Yin_R_F0695_v1.md#finding) | Independent review of the simultaneous singular value estimate for coupled channel maps. | [v1](Yin_R_F0695_v1.md) |
+| [Yin_R_F0696](Yin_R_F0696_v1.md#finding) | Independent review of the determinant comparison in varying channel algebras and its quotient form. | [v1](Yin_R_F0696_v1.md) |
+| [Yin_R_F0697](Yin_R_F0697_v2.md#finding) | Independent review of the joint minimum and the simultaneous recovery theorem for cyclic tuples, including closure of the previous objection. | [v1](Yin_R_F0697_v1.md), [v2](Yin_R_F0697_v2.md) |
+| [Yin_R_F0698](Yin_R_F0698_v1.md#finding) | Independent review of the determinant comparison and the moving compression for shifted signed letters. | [v1](Yin_R_F0698_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

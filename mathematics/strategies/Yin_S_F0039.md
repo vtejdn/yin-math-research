@@ -114,7 +114,9 @@ For a nearly signed strict numerator with noisy denominator factors, [a common p
 The [comparison with arbitrary denominator factors](../claims/Yin_C_F0685_v2.md#statement) gives convergence in probability, mean weak convergence and centered potential convergence for every strictly expanding numerator without a phase or concentration assumption.
 It allows denominators singular at every size and keeps the original unconditioned array law.
 For general numerators the [power loss on repeated types](../claims/Yin_C_F0689_v1.md#statement) suggests varying all triangular entries allowed by the channel algebra.
-Test this comparison alongside the summability problem for bounded alphabets.
+The [comparison for scalar shifts of a signed tuple](../claims/Yin_C_F0694_v1.md#statement) now keeps these entries throughout the determinant expansion.
+The remaining step for this class is to realize the coupled derivative directions on the original samples.
+Continue also the test of summability for two-point laws.
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.
 Curtail restricted mixture and logarithmically modified input cases while working on the original laws.

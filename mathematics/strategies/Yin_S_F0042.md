@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test joint perturbations of triangular entries on repeated types and summability for two-point laws on the actual samples. |
+| priority | Realize coupled perturbations for shifted signed arrays and test the actual diagonal correction on two-point laws. |
 | parent | [Planar convergence and the prescribed-level obstruction](Yin_S_F0039.md#structural-separation-of-planar-and-prescribed-level-problems) |
 
 ## Why the singular sizes require a separate comparison
@@ -272,6 +272,17 @@ The [independent review](../audits/reviews/Yin_R_F0693_v1.md#finding) checks the
 Allow upper triangular entries to accompany the diagonal ones.
 The [rank reduction with coupled perturbations](../claims/Yin_C_F0690_v1.md#statement) allows arbitrary coefficients on both orientations of a site matrix.
 The [independent review](../audits/reviews/Yin_R_F0694_v1.md#finding) checks the compression for each eigenvalue and both asymptotic implications of the derivative test.
-Seek a simultaneous singular value bound on the resulting stack of channel maps.
+The [singular estimate for the stack](../claims/Yin_C_F0691_v1.md#statement) uses a common pair of scalar Gaussian lists and a noise pairing extracted from the measured quotient.
+The [independent review](../audits/reviews/Yin_R_F0695_v1.md#finding) checks the conditional test uniformly over all admitted coefficients.
+The [determinant comparison in varying algebras](../claims/Yin_C_F0692_v1.md#statement) uses the simple matrix quotient of the limiting representation to repair small singular values.
+The [independent review](../audits/reviews/Yin_R_F0696_v1.md#finding) checks both orientations without adding an unwanted second determinant.
+For [scalar shifts of signed arrays](../claims/Yin_C_F0694_v1.md#statement) group the sites in pairs internally and return to individual sites before applying the rank test.
+The [independent review](../audits/reviews/Yin_R_F0698_v1.md#finding) verifies the degree bounds for the whole active square and the singular estimate on the moving compression.
+The [first proof for arbitrary cyclic tuples](../claims/Yin_C_F0693_v1.md#second) failed in the [second optimization](../audits/reviews/Yin_R_F0697_v1.md#finding).
+The [joint minimum](../claims/Yin_C_F0693_v2.md#boundary) gives the weighted inequality directly and a single finite test for every cyclic tuple of the prescribed order.
+The [new independent review](../audits/reviews/Yin_R_F0697_v2.md#finding) checks the projected drift and verifies the repair, including the uniform all-site bound with jointly injective noises.
+The stronger [two separate dimension estimates](../drafts/Yin_D_F0105.md#objective) are an exploratory alternative, unnecessary for this deduction.
+For arbitrary kernels, test [recovery on products through the active idempotent](../claims/Yin_C_F0695_v1.md#statement) using coefficient bounds even if the dimension of their span drops.
 For two-point laws the [two orientations in the doubled example](../drafts/Yin_D_F0100.md#obstruction) suggest testing the actual quadratic correction before asking for cancellation on all matrices.
-This remains an exploratory test for the proof, with no negative conclusion about the spectrum.
+The [estimate on the actual doubled example](../drafts/Yin_D_F0103.md#scope) is a working argument for odd sizes, with a specific direction on the remaining site and a conditional frequency estimate.
+Its old inverse tests and the uniformity of that estimate still need independent checking before use.
