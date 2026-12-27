@@ -2810,6 +2810,17 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0781](Yin_R_F0781_v1.md#finding) | Independent review of the singular sample limit with exceptional pairs and the example on odd sizes. | [v1](Yin_R_F0781_v1.md) |
 | [Yin_R_F0782](Yin_R_F0782_v1.md#finding) | Independent review of successive common diagonal choices, singular counts and the zero-ridge requirement. | [v1](Yin_R_F0782_v1.md) |
 | [Yin_R_F0783](Yin_R_F0783_v1.md#finding) | Independent review of triangular changes on the silent input complement. | [v1](Yin_R_F0783_v1.md) |
+| [Yin_R_F0784](Yin_R_F0784_v1.md#finding) | Independent review of angular prediction and simultaneous testing on physical columns and their signed reflections. | [v1](Yin_R_F0784_v1.md) |
+| [Yin_R_F0785](Yin_R_F0785_v1.md#finding) | Independent review of the ordered derivative tests and determinant bound on different site subspaces. | [v1](Yin_R_F0785_v1.md) |
+| [Yin_R_F0786](Yin_R_F0786_v1.md#finding) | Independent review of the last diagonal signal and the limiting matrix test for general laws. | [v1](Yin_R_F0786_v1.md) |
+| [Yin_R_F0787](Yin_R_F0787_v2.md#finding) | Independent review of sparse angular representations with the exceptional leaves selected for each common family. | [v1](Yin_R_F0787_v1.md), [v2](Yin_R_F0787_v2.md) |
+| [Yin_R_F0788](Yin_R_F0788_v1.md#finding) | Independent review of Gaussian probes with masks chosen from the draws. | [v1](Yin_R_F0788_v1.md) |
+| [Yin_R_F0789](Yin_R_F0789_v1.md#finding) | Independent review of algebraic unit phases in the first-power comparisons. | [v1](Yin_R_F0789_v1.md) |
+| [Yin_R_F0790](Yin_R_F0790_v1.md#finding) | Independent review of the test integrated over the actual angular laws at exceptional inputs. | [v1](Yin_R_F0790_v1.md) |
+| [Yin_R_F0791](Yin_R_F0791_v1.md#finding) | Independent review of unit completion on a common row set by a logarithmic list. | [v1](Yin_R_F0791_v1.md) |
+| [Yin_R_F0792](Yin_R_F0792_v1.md#finding) | Independent review of the finite silent correction and the physical identity for either choice of centers. | [v1](Yin_R_F0792_v1.md) |
+| [Yin_R_F0793](Yin_R_F0793_v1.md#finding) | Independent review of angular representations with a fixed loss at each exceptional input. | [v1](Yin_R_F0793_v1.md) |
+| [Yin_R_F0794](Yin_R_F0794_v1.md#finding) | Independent review of common omissions from violations on the original equations. | [v1](Yin_R_F0794_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

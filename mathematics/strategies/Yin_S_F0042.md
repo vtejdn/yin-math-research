@@ -514,7 +514,39 @@ For arbitrary upper laws the [successive expected matrix estimates](../claims/Yi
 The [independent review](../audits/reviews/Yin_R_F0782_v1.md#finding) specifies why the full coefficient estimate uses the limit at zero regularization.
 A [change on the silent input complement](../claims/Yin_C_F0779_v1.md#statement) permits an additional strictly triangular term while preserving the original diagonal blocks and a common degree bound.
 Its [independent review](../audits/reviews/Yin_R_F0783_v1.md#finding) separates the bounded expansions in the determinant comparison from the polynomial cost of testing the old paths.
-The next steps are to produce these readings from the physical equations with arbitrary final directions, restore the exterior columns with the same numerical corrections and justify one choice of retained inputs before all remaining changes.
+
+<a id="ordered"></a>
+### Testing different letters on their own sets of sites
+
+The [angular projections and the conditional test](../claims/Yin_C_F0780_v1.md#statement) keep each physical entry and its signed reflection together.
+The [independent review](../audits/reviews/Yin_R_F0784_v1.md#finding) checks the conditional lower bound, including the cost of using two independent copies.
+Use [separate domains in a fixed order](../claims/Yin_C_F0781_v1.md#statement) when the choice for one mark needs the sampled values of earlier letters.
+The [independent review](../audits/reviews/Yin_R_F0785_v1.md#finding) verifies the mixed derivative induction and choice of earliest insertion in the trace.
+This permits a common smaller compression after all the tests, provided each derivative uses the same matrix and retains the earlier variable domains.
+The [direct diagonal step](../claims/Yin_C_F0782_v1.md#statement) retains a signal that could vanish if the diagonal itself were projected away.
+Its [independent review](../audits/reviews/Yin_R_F0786_v1.md#finding) checks that the numerical sizes pass to general laws with a witness for each specified collection.
+
+In [the first version of the angular representations](../claims/Yin_C_F0783_v1.md#incidence) the exceptional set in (2) preceded the choice of a common family.
+The [counterexample](../audits/reviews/Yin_R_F0787_v1.md#finding) chooses the family to vanish just at one selected leaf's neighbors.
+The [repaired test](../claims/Yin_C_F0783_v2.md#incidence) has one probability event on which each common family has its own exceptional leaves.
+The [new review](../audits/reviews/Yin_R_F0787_v2.md#finding) verifies both representations with this order, including the weighted draw of the two endpoints.
+When the masks use the probe draws, the [simultaneous Gaussian estimate](../claims/Yin_C_F0784_v1.md#statement) allows a subsequent independent choice of one tuple.
+The [independent review](../audits/reviews/Yin_R_F0788_v1.md#finding) checks the earlier masks and the requirement to use one complementary square at the end of the selection.
+
+A [logarithmic number of additional parameters](../claims/Yin_C_F0785_v1.md#statement) in the phase list is allowed by both the polynomial count and the finer mesh in the input comparison.
+Its [independent review](../audits/reviews/Yin_R_F0789_v1.md#finding) checks the prescribed root domain, which can be smaller than the set of observed sites.
+For exceptional input columns use [the full distribution of directions](../claims/Yin_C_F0786_v1.md#statement).
+The [independent review](../audits/reviews/Yin_R_F0790_v1.md#finding) verifies that a common matrix witness can be used before integrating the directional tests.
+The [unit completion on a common set](../claims/Yin_C_F0787_v1.md#statement) gives targets from a logarithmic list of rows.
+Its [independent review](../audits/reviews/Yin_R_F0791_v1.md#finding) checks the rational unit formula and the costs of all the discrete choices.
+
+The [physical equation on the silent complement](../claims/Yin_C_F0788_v1.md#equation) now uses only finitely many successive corrections.
+The [independent review](../audits/reviews/Yin_R_F0792_v1.md#finding) verifies the drift identity, the previous noise and the two limits for the numerical choices.
+In [the selection of common angular targets](../claims/Yin_C_F0789_v1.md#statement) the permitted small-pool loss can be chosen before the arbitrarily small large-pool loss.
+The [independent review](../audits/reviews/Yin_R_F0793_v1.md#finding) charges low-degree centers by the number of their marks and requires the positive box for the chosen target.
+The [criterion for one omission](../claims/Yin_C_F0790_v1.md#statement) combines disjoint violations on the original equations.
+Its [independent review](../audits/reviews/Yin_R_F0794_v1.md#finding) checks the common restoration and distinguishes the short test for all choices from the long test on the sampled member.
+It remains to verify the representation and singular counts on the final support for the physical solutions, recover the ordinary and sparse readings, and give the response at the actual two changes.
 
 
 The [uniform alternative](../drafts/Yin_D_F0111.md#scope) is a working proposal for a family of parameters with an arbitrary predicted space.

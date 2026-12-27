@@ -155,7 +155,9 @@ The bound permits [arbitrarily small discrepancies in infinitely many column pat
 With [site phase relations outside a subquadratic set of pairs](../claims/Yin_C_F0777_v1.md#statement) the probability and centered limits hold for arbitrary strict flags and (D-trunc).
 This includes [an odd-size example](../claims/Yin_C_F0777_v1.md#example) with exceptional pairs at every site and divergent ordinary disk averages.
 For [the remaining singular evaluations](Yin_S_F0042.md#terminal) the probability question combines unrestricted phases with silent layers.
-Retain the actual final letter in each physical equation and keep the ordinary site set common across the changes.
+Use [ordered derivative tests](../claims/Yin_C_F0781_v1.md#statement) so each letter can use a separate site set, retaining all earlier argument domains on the same matrix.
+The [finite correction on silent inputs](../claims/Yin_C_F0788_v1.md#statement) gives the physical column equation.
+The remaining work includes recovering its coefficients for the actual changes and proving the response estimates before applying the determinant bound.
 Test also the almost sure conclusion under arbitrarily slow Lindeberg decay.
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.
