@@ -2051,6 +2051,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2072](Yin_R_A2072_v1.md#finding) | Independent review of rank, rationality and positive singular tails from submatrices of the blocks | [v1](Yin_R_A2072_v1.md) |
 | [Yin_R_A2073](Yin_R_A2073_v1.md#finding) | Independent review of uniform logarithmic tests for two free projections | [v1](Yin_R_A2073_v1.md) |
 | [Yin_R_A2074](Yin_R_A2074_v1.md#finding) | Independent review of the reduced word rank bound and complex kernels on matching graphs | [v1](Yin_R_A2074_v1.md) |
+| [Yin_R_A2075](Yin_R_A2075_v1.md#finding) | Independent review of weighted counts of trivial words and free subalphabets | [v1](Yin_R_A2075_v1.md) |
+| [Yin_R_A2076](Yin_R_A2076_v1.md#finding) | Independent review of width bounds from the three links and from pairs of point labels | [v1](Yin_R_A2076_v1.md) |
+| [Yin_R_A2077](Yin_R_A2077_v1.md#finding) | Independent review of strong convergence, exact rank transfer and the full signed-letter test | [v1](Yin_R_A2077_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
