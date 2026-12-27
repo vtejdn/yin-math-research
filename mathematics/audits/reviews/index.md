@@ -2091,6 +2091,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2112](Yin_R_A2112_v1.md#finding) | Independent review of exponential spectral estimates and logarithmic cutoffs in graphical presentations | [v1](Yin_R_A2112_v1.md) |
 | [Yin_R_A2113](Yin_R_A2113_v1.md#finding) | Independent review of weighted division and the logarithmic tail over word-hyperbolic groups | [v1](Yin_R_A2113_v1.md) |
 | [Yin_R_A2114](Yin_R_A2114_v1.md#finding) | Independent review of power bounds for products of spectral projections near free generators | [v1](Yin_R_A2114_v1.md) |
+| [Yin_R_A2115](Yin_R_A2115_v1.md#finding) | Independent review of weighted estimates modulo the kernel and exponential projection decay | [v1](Yin_R_A2115_v1.md) |
+| [Yin_R_A2116](Yin_R_A2116_v1.md#finding) | Independent review of scalar inverse entries and limiting determinant slopes on one group | [v1](Yin_R_A2116_v1.md) |
+| [Yin_R_A2117](Yin_R_A2117_v1.md#finding) | Independent review of moving cuts and one lift for arbitrary markings at a discrete rank limit | [v1](Yin_R_A2117_v1.md) |
+| [Yin_R_A2118](Yin_R_A2118_v1.md#finding) | Independent review of products on paths of at most three edges | [v1](Yin_R_A2118_v1.md) |
+| [Yin_R_A2119](Yin_R_A2119_v1.md#finding) | Independent review of the nilpotent representation with paths of at most four edges | [v1](Yin_R_A2119_v1.md) |
+| [Yin_R_A2120](Yin_R_A2120_v1.md#finding) | Independent review of one four-dimensional reflection and signed permutation tests | [v1](Yin_R_A2120_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
