@@ -158,9 +158,12 @@ The [ordered derivative estimate](../claims/Yin_C_F0796_v1.md#statement) tests t
 This gives [weak convergence in probability on every size](../claims/Yin_C_F0797_v1.md#statement) with arbitrary entry directions, all strict flags and the original Moore–Penrose convention.
 It also gives convergence of the means and of every finite moment of the centered local norm errors.
 The [rectangular graph](../claims/Yin_C_F0798_v1.md#statement) extends these conclusions to [nested inverses including nonzero free kernels](../claims/Yin_C_F0799_v1.md#statement).
+For [sparse supports](Yin_S_F0042.md#sparse-degree) the comparison of two quantiles [gives almost sure convergence](../claims/Yin_C_F0800_v1.md#statement) for signed letters at arbitrarily slowly growing expected degree.
+The [nested conclusion](../claims/Yin_C_F0802_v1.md#statement) also allows the four equiprobable phases on nonzero entries.
+For centered indicators keep the [subspace test](../claims/Yin_C_F0801_v1.md#criterion) separate from the [obstruction to matching](../claims/Yin_C_F0804_v1.md#statement) when one rank is lost.
 For the [remaining almost sure problem](Yin_S_F0042.md#graphs) test failures of vanishing but nonsummable probability.
 A bound proved on a positive fraction of the original samples cannot by itself handle them.
-The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
+The [growth and ordinary potential route](Yin_S_F0040.md#route) now gives the [unconditional radius criterion](../claims/Yin_C_F0805_v1.md#statement) for the universal ordinary disk moment guarantee under each of the three input assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.
 Curtail restricted mixture and logarithmically modified input cases while working on the original laws.
 The [single-vector alternative](../drafts/Yin_D_F0050.md#limits), [bordered test](../drafts/Yin_D_F0049.md#limits) and [correlated error test](../drafts/Yin_D_F0052.md#relative) are reserve calculations for failures of simultaneous columns, the first direction or matching the leaf observations.

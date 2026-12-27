@@ -586,6 +586,24 @@ For the qualitative almost sure question the single affine denominator with inje
 Control the original probability of failed comparisons at every fixed accuracy across sizes, allowing for events whose probabilities tend to zero without being summable.
 The positive sections of the probability proof currently depend on a fixed lower bound for the probability of failure.
 
+<a id="sparse-degree"></a>
+### Almost sure comparison at arbitrarily slowly growing degrees
+
+The [two quantiles of actual solutions](../claims/Yin_C_F0800_v1.md#quantile) allow the largest coordinates to occur on isolated sites.
+Through the layers without noise one needs only fixed neighborhoods of a small exceptional set.
+The [independent review](../audits/reviews/Yin_R_F0804_v1.md#finding) checks the choices on a disk and the allowed loss of centers in the original comparison.
+The [dense direction test](../claims/Yin_C_F0801_v1.md#criterion) recovers the Gaussian forces at every site and permits a subspace of letter directions to be dropped from the graph.
+Its [independent review](../audits/reviews/Yin_R_F0805_v1.md#finding) verifies both the general propagation and the sufficient rank equality for a horizontal concatenation.
+For the [nested sparse theorem](../claims/Yin_C_F0802_v1.md#statement) the auxiliary letters occupy strict diagonal blocks and can all be dropped from the graph.
+The [independent review](../audits/reviews/Yin_R_F0806_v1.md#finding) checks this separately in both orientations.
+
+The [centered indicator example](../claims/Yin_C_F0803_v1.md#statement) has growing nullity and prevents direct reproduction on the ordinary sites.
+Its [independent review](../audits/reviews/Yin_R_F0807_v1.md#finding) checks why restricting the forcing space independently of level still encounters the cyclic obstruction.
+Even at the [same homogeneous probabilities and with bounded free inverses](../claims/Yin_C_F0804_v1.md#statement), one extra rank can obstruct the first matching on almost every site.
+The [independent review](../audits/reviews/Yin_R_F0808_v1.md#finding) includes the spectral limit for the shorter version by a change of the border.
+For the longer version, determine the contribution of the mean subtractions on the actual finite kernels.
+A failure of this matching alone gives no conclusion against weak convergence.
+
 The [uniform alternative](../drafts/Yin_D_F0111.md#scope) is a working proposal for a family of parameters with an arbitrary predicted space.
 At smaller degrees the rectangular estimate still needs a quantitative gain over the cost of the input parameters.
 A separate possibility is to choose a larger family of primary changes without increasing the number of specified secondary leaves.

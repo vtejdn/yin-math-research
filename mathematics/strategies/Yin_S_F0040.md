@@ -71,8 +71,13 @@ The [maximal rank increase](../claims/Yin_C_F0618_v1.md#gain) allows a common co
 The [resulting bound](../claims/Yin_C_F0618_v1.md#statement), independently reviewed in [R620](../audits/reviews/Yin_R_F0620_v1.md#finding), uses the perturbation singular values alone at every exponent admissible for the radius, including the least one.
 The [grid obstruction](../claims/Yin_C_F0611_v1.md#obstruction) concerns many simultaneous actions, so the final comparison in this interpolation uses successive rank-one changes.
 The [nested criterion](../claims/Yin_C_F0620_v1.md#statement), independently reviewed in [R624](../audits/reviews/Yin_R_F0624_v1.md#finding), applies this estimate through the system of equations for any given expression.
-This closes the disk moment test under fixed input laws.
-For arrays, the all-rank radius test together with weak convergence in probability is equivalent to the universal disk moment guarantee.
-The separate weak question on singular samples belongs to the [enlarged inverse route](Yin_S_F0042.md#remaining-array-question).
+The [probability limit including singular samples](../claims/Yin_C_F0799_v1.md#statement) now supplies the weak hypothesis for both array classes as well.
+Hence the [universal disk moment criterion](../claims/Yin_C_F0805_v1.md#statement) only requires the finite radius test over every rank of the expression.
+Even one disk and one pair of exponents for each input sequence suffice.
+The [independent review](../audits/reviews/Yin_R_F0809_v1.md#finding) also verifies the [uniform estimates](../claims/Yin_C_F0805_v1.md#uniform) for test families with a common bound.
+For a single array test the positive logarithm separately.
+Almost sure growth bounds on the full sequence require the corresponding [pathwise weak conclusion](Yin_S_F0042.md#graphs).
+Retain the distinction between uniform guarantees by exponent and optimal growth for an individual expression.
+The exact and Moore–Penrose conventions can have different sets of finite witnesses.
 For rational functions keep the [reachable pole test](../claims/Yin_C_F0466_v1.md#statement) in view before transferring any upper growth argument.
 For power growth distinguish the [degree bounds](../claims/Yin_C_F0393_v1.md#statement) from the [characteristic exponent of one affine form](../claims/Yin_C_F0467_v1.md#statement).

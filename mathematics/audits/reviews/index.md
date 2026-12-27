@@ -2844,6 +2844,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0801](Yin_R_F0801_v1.md#finding) | Independent review of the full probability limit for the Moore–Penrose realization under qualitative array hypotheses. | [v1](Yin_R_F0801_v1.md) |
 | [Yin_R_F0802](Yin_R_F0802_v1.md#finding) | Independent review of the completion of a nested rectangular graph and the auxiliary coefficient ranks. | [v1](Yin_R_F0802_v1.md) |
 | [Yin_R_F0803](Yin_R_F0803_v1.md#finding) | Independent review of the nested Moore–Penrose results for heterogeneous triangular Wigner arrays. | [v1](Yin_R_F0803_v1.md) |
+| [Yin_R_F0804](Yin_R_F0804_v1.md#finding) | Independent review of the two quantiles, propagation through the silent layers and almost sure sparse limit. | [v1](Yin_R_F0804_v1.md) |
+| [Yin_R_F0805](Yin_R_F0805_v1.md#finding) | Independent review of dense directions, simultaneous rank tests and centered Bernoulli applications. | [v1](Yin_R_F0805_v1.md) |
+| [Yin_R_F0806](Yin_R_F0806_v1.md#finding) | Independent review of the nested all-size limit on signed and phase-separated sparse arrays. | [v1](Yin_R_F0806_v1.md) |
+| [Yin_R_F0807](Yin_R_F0807_v1.md#finding) | Independent review of the ordinary matching obstruction and its cyclic variant. | [v1](Yin_R_F0807_v1.md) |
+| [Yin_R_F0808](Yin_R_F0808_v1.md#finding) | Independent review of the one-rank example, the parity count and the shorter border. | [v1](Yin_R_F0808_v1.md) |
+| [Yin_R_F0809](Yin_R_F0809_v1.md#finding) | Independent review of universal nested disk moments and uniform estimates for continuous tests. | [v1](Yin_R_F0809_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
