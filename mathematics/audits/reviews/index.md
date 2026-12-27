@@ -2106,6 +2106,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2127](Yin_R_A2127_v1.md#finding) | Independent review of products at each threshold and the forest criterion | [v1](Yin_R_A2127_v1.md) |
 | [Yin_R_A2128](Yin_R_A2128_v1.md#finding) | Independent review of Fourier multipliers and transfer on unions of double cosets | [v1](Yin_R_A2128_v1.md) |
 | [Yin_R_A2129](Yin_R_A2129_v1.md#finding) | Independent review of integrability on both sides of finite sums of double cosets | [v1](Yin_R_A2129_v1.md) |
+| [Yin_R_A2130](Yin_R_A2130_v1.md#finding) | Independent review of finite equations for an inverse approximable on double cosets | [v1](Yin_R_A2130_v1.md) |
+| [Yin_R_A2131](Yin_R_A2131_v1.md#finding) | Independent review of nonabelian inverse equations and bounded heights | [v1](Yin_R_A2131_v1.md) |
+| [Yin_R_A2132](Yin_R_A2132_v1.md#finding) | Independent review of finite single coset covers for a kernel projection | [v1](Yin_R_A2132_v1.md) |
+| [Yin_R_A2133](Yin_R_A2133_v1.md#finding) | Independent review of relative inverses approximable on double cosets | [v1](Yin_R_A2133_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
