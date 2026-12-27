@@ -2014,6 +2014,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2035](Yin_R_A2035_v1.md#finding) | Independent review of the one-ended orbit argument and the two-direction countermodel | [v1](Yin_R_A2035_v1.md) |
 | [Yin_R_A2036](Yin_R_A2036_v1.md#finding) | Independent review of necessary conditions on a rectangle covered using a third subgroup | [v1](Yin_R_A2036_v1.md) |
 | [Yin_R_A2037](Yin_R_A2037_v1.md#finding) | Independent review of integer kernel dimension from restrictions on abelian subgroups in the quotient | [v1](Yin_R_A2037_v1.md) |
+| [Yin_R_A2038](Yin_R_A2038_v1.md#finding) | Independent review of complementary ranks, finite attainment and the binary lamplighter | [v1](Yin_R_A2038_v1.md) |
+| [Yin_R_A2039](Yin_R_A2039_v1.md#finding) | Exact comparison on kernels over a direct product with a free product | [v1](Yin_R_A2039_v1.md) |
+| [Yin_R_A2040](Yin_R_A2040_v1.md#finding) | Persistence of the binary obstruction in a direct product | [v1](Yin_R_A2040_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
