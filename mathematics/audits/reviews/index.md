@@ -2097,6 +2097,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2118](Yin_R_A2118_v1.md#finding) | Independent review of products on paths of at most three edges | [v1](Yin_R_A2118_v1.md) |
 | [Yin_R_A2119](Yin_R_A2119_v1.md#finding) | Independent review of the nilpotent representation with paths of at most four edges | [v1](Yin_R_A2119_v1.md) |
 | [Yin_R_A2120](Yin_R_A2120_v1.md#finding) | Independent review of one four-dimensional reflection and signed permutation tests | [v1](Yin_R_A2120_v1.md) |
+| [Yin_R_A2121](Yin_R_A2121_v1.md#finding) | Independent review of shortening by surface fillings | [v1](Yin_R_A2121_v1.md) |
+| [Yin_R_A2122](Yin_R_A2122_v1.md#finding) | Independent review of triangular changes of signed incidence equations | [v1](Yin_R_A2122_v1.md) |
+| [Yin_R_A2123](Yin_R_A2123_v1.md#finding) | Independent review of path products with a fixed excess count | [v1](Yin_R_A2123_v1.md) |
+| [Yin_R_A2124](Yin_R_A2124_v1.md#finding) | Independent review of long identical returns and harmonic sums | [v1](Yin_R_A2124_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
