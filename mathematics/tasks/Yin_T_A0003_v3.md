@@ -186,6 +186,13 @@ On a nontrivial free product only the subgroup condition is needed, and it suffi
 For a free product with an infinite cyclic factor, one may replace full row rank in the relation matrix criterion for (1) by rationality of the rank as a number. [Marked equation](../claims/Yin_C_A1980_v1.md#decision-reviewed-free-cyclic-ranks)
 The two conditions remain unproved for general torsion-free groups.
 
+### Universal deletion and integrality
+
+[C2090 (1)–(8)](../claims/Yin_C_A2090_v1.md#decision-reviewed-universal-deletion) proves that complete deletion for every finitely generated torsion-free group is equivalent to [complex strong Atiyah for torsion-free groups](Yin_T_A0001_v1.md#contract).
+The subgroup condition alone, required on every such group, is also equivalent.
+From any noninteger rank, a family of central extensions would give a rank with no complement even allowing arbitrary complex coefficients, possibly on a different group.
+This leaves the common truth value and the distinction between the two conditions on an individual group open.
+
 ## Current decision
 
 [Reopened research](#decision-reopened)

@@ -2032,6 +2032,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2053](Yin_R_A2053_v1.md#finding) | Independent review of signed squares over central layers and unitriangular images | [v1](Yin_R_A2053_v1.md) |
 | [Yin_R_A2054](Yin_R_A2054_v1.md#finding) | Independent review of the least squared norm for matching power traces | [v1](Yin_R_A2054_v1.md) |
 | [Yin_R_A2055](Yin_R_A2055_v1.md#finding) | Independent review of the full edge and the rectangle with one resolvent | [v1](Yin_R_A2055_v1.md) |
+| [Yin_R_A2056](Yin_R_A2056_v1.md#finding) | Independent review of power graphs, rectangular graphs and integral completions | [v1](Yin_R_A2056_v1.md) |
+| [Yin_R_A2057](Yin_R_A2057_v1.md#finding) | Universal deletion and rank complements on the same group | [v1](Yin_R_A2057_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

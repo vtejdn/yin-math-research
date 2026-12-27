@@ -74,6 +74,14 @@ Vanishing would transfer a given rank lattice from the algebraic numbers.
 The [exact boundary approximation](../ledger/Yin_L_A0162_v1.md#exact-boundary-equations) keeps every ordinary input and output rank on the original marking, with coefficients over the algebraic closure of the rank field.
 The field and the smaller rank lattice remain to be determined.
 
+### Universal deletion
+
+[C2090 (1)–(8)](../claims/Yin_C_A2090_v1.md#decision-reviewed-universal-deletion) proves that the original question is equivalent to [complete deletion in A0003](Yin_T_A0003_v3.md#contract).
+It suffices that on each finitely generated torsion-free group, every complex group-ring matrix rank have its negative modulo the integers realized on that same group.
+One noninteger rank would yield a failure of this requirement on a possibly different finitely generated torsion-free group.
+The equivalence also holds under simultaneous restriction to amenable groups.
+The common assertion remains open.
+
 ## Current decision
 
 [Selected decision](#decision-initial)
