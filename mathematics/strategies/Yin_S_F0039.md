@@ -202,6 +202,26 @@ The [independent review](../audits/reviews/Yin_R_F0841_v1.md#finding) also verif
 For [arbitrary positive weights on those four squares](../claims/Yin_C_F0838_v1.md#statement), normalize by the missing variance and retain three variances in the tree expansion.
 They control the new covariance terms as checked in the [weighted review](../audits/reviews/Yin_R_F0842_v1.md#finding).
 These two results concern sums of squares, with any permutation and invertible complex affine change of the output.
+The [degree profile estimate](../claims/Yin_C_F0839_v1.md#covariance) covers three positive and two negative squares, up to reversing signs, with unrestricted mixed and linear terms.
+Its [independent review](../audits/reviews/Yin_R_F0843_v1.md#finding) checks the strict negative covariance bound and both corrected constant terms in the graph computation.
+Together these tests cover every real combination of up to five squares.
+
+For an arbitrary number of squares, apply the [pole test](../claims/Yin_C_F0840_v1.md#statement) on the indices with a positive share of the missing variance.
+One negative term suffices for the strict test, regardless of the positive list.
+The [independent review](../audits/reviews/Yin_R_F0844_v1.md#finding) verifies both the qualitative result and the finite moment bound under strictness.
+The [matrix version on disjoint lists](../claims/Yin_C_F0841_v1.md#statement) permits a difference of two positive forms.
+In particular one negative Hermitian square of a linear form suffices there.
+The [review of the matrix argument](../audits/reviews/Yin_R_F0845_v1.md#finding) verifies the restriction to the eigenspaces seen from the specified coordinates and the estimate at the retained pole.
+For a [general Hermitian coefficient matrix](../claims/Yin_C_F0842_v1.md#statement), use an exact scalar mean constraint and test the derivative on the mean zero space.
+The [independent review of the derivative and pole](../audits/reviews/Yin_R_F0846_v1.md#finding) covers the common variables of the positive and negative forms.
+Its array application requires the extra band condition on letters without a square.
+
+The [general quadratic reduction](../claims/Yin_C_F0843_v1.md#statement) now permits truncating every letter for a compact selfadjoint output limit.
+The [two independent exchanges](../claims/Yin_C_F0843_v1.md#resampling) isolate a product of rectangular matrices.
+This excludes any positive overlap of a fixed band with the retained row variance of a letter paired to it.
+The [independent review](../audits/reviews/Yin_R_F0847_v1.md#finding) also verifies the [realization on changing tables](../claims/Yin_C_F0843_v1.md#realization) and the [site bound at each tolerance](../claims/Yin_C_F0843_v1.md#finite).
+Consequently the deterministic implications in the constrained pole test can be applied without the extra band condition.
+For coefficient matrices not covered by the pole or degree tests, the unknowns in the converse can now be taken to be symmetric variance tables alone.
 To test a proposed finite profile in any degree, the [word path calculation](../claims/Yin_C_F0824_v1.md#statement) bounds the required comparison by \(4^d\) moments, with \(d\) determined by the two lists of matrix states and site classes.
 Its [independent review](../audits/reviews/Yin_R_F0828_v1.md#finding) checks the order argument and realizations of all the variance deficits with exact upper variances.
 Under the [matrix coefficient condition](../claims/Yin_C_F0825_v1.md#condition) there is a finite decision for each active letter by testing all deletions of letters having square terms.
