@@ -2039,6 +2039,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2060](Yin_R_A2060_v1.md#finding) | Independent review of the rank formula for correlated diagonal coefficients | [v1](Yin_R_A2060_v1.md) |
 | [Yin_R_A2061](Yin_R_A2061_v1.md#finding) | Rank complements with a cyclic center and a prescribed word problem degree | [v1](Yin_R_A2061_v1.md) |
 | [Yin_R_A2062](Yin_R_A2062_v1.md#finding) | Independent review of measurable cuts and Hilbert space displacements | [v1](Yin_R_A2062_v1.md) |
+| [Yin_R_A2063](Yin_R_A2063_v1.md#finding) | Rank residues, kernel projections and the input marking | [v1](Yin_R_A2063_v1.md) |
+| [Yin_R_A2064](Yin_R_A2064_v1.md#finding) | Realizing the residue of an analytic function of ranks | [v1](Yin_R_A2064_v1.md) |
+| [Yin_R_A2065](Yin_R_A2065_v1.md#finding) | Independent review of the derivative criterion for rank residues | [v1](Yin_R_A2065_v1.md) |
+| [Yin_R_A2066](Yin_R_A2066_v1.md#finding) | Rank residues, kernel projections and two fixed tests | [v1](Yin_R_A2066_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
