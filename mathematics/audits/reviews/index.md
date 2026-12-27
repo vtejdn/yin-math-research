@@ -2634,8 +2634,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0686](Yin_R_F0686_v1.md#finding) | Independent review of combining the measured rows at a nearly signed strict numerator. | [v1](Yin_R_F0686_v1.md) |
 | [Yin_R_F0687](Yin_R_F0687_v1.md#finding) | Independent review of the joint and weighted prescriptions and return observations at a nearly signed strict numerator. | [v1](Yin_R_F0687_v1.md) |
 | [Yin_R_F0688](Yin_R_F0688_v1.md#finding) | Independent review of all-site and operator recovery of the signed sum and both weighted terms. | [v1](Yin_R_F0688_v1.md) |
-| [Yin_R_F0689](Yin_R_F0689_v1.md#finding) | Independent review of convergence in probability for a strict numerator and noisy denominator factors at every phase distance. | [v1](Yin_R_F0689_v1.md) |
+| [Yin_R_F0689](Yin_R_F0689_v2.md#finding) | Independent review of convergence in probability for a strict numerator and arbitrary denominator factors. | [v1](Yin_R_F0689_v1.md), [v2](Yin_R_F0689_v2.md) |
 | [Yin_R_F0690](Yin_R_F0690_v1.md#finding) | Independent review of the extension to noiseless factors, quotient recovery and the two-layer example. | [v1](Yin_R_F0690_v1.md) |
+| [Yin_R_F0691](Yin_R_F0691_v1.md#finding) | Independent review of base recovery with noiseless denominator factors and its full equation estimates. | [v1](Yin_R_F0691_v1.md) |
+| [Yin_R_F0692](Yin_R_F0692_v1.md#finding) | Independent review of the three identity responses with arbitrary denominator factors. | [v1](Yin_R_F0692_v1.md) |
+| [Yin_R_F0693](Yin_R_F0693_v1.md#finding) | Independent review of the power loss for pure repeated units on separate identity drives. | [v1](Yin_R_F0693_v1.md) |
+| [Yin_R_F0694](Yin_R_F0694_v1.md#finding) | Independent review of the two rank reductions and the derivative test for coupled channel coefficients. | [v1](Yin_R_F0694_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |

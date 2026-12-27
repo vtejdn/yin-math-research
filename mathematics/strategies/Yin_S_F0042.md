@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test how noiseless factors affect the two measured equations and whether almost sure convergence extends to bounded entry alphabets. |
+| priority | Test joint perturbations of triangular entries on repeated types and summability for two-point laws on the actual samples. |
 | parent | [Planar convergence and the prescribed-level obstruction](Yin_S_F0039.md#structural-separation-of-planar-and-prescribed-level-problems) |
 
 ## Why the singular sizes require a separate comparison
@@ -258,5 +258,20 @@ The [strict numerator comparison](../claims/Yin_C_F0685_v1.md#statement) gives t
 The [independent review](../audits/reviews/Yin_R_F0689_v1.md#finding) checks the three derivative tests on a single inverse, the cost of the same observations on selected probes and the compression with a varying change of basis.
 With [noiseless auxiliary factors](../claims/Yin_C_F0686_v1.md#statement) the first finite test must observe the original scalar before quotienting by the successive common kernels.
 The [independent review](../audits/reviews/Yin_R_F0690_v1.md#finding) also verifies the [two-layer example](../claims/Yin_C_F0686_v1.md#example) excluding recovery of the whole input.
-The [extension of the three base estimates](../claims/Yin_C_F0687_v1.md#statement) is under independent review.
-For the alternative member the [restriction in the prescription](../claims/Yin_C_F0683_v1.md#limit-of-the-argument) is the use of all actions in the two transports.
+The [extension of the three base estimates](../claims/Yin_C_F0687_v1.md#statement) uses words that vanish on the discarded inputs.
+The [independent review](../audits/reviews/Yin_R_F0691_v1.md#finding) checks how the full sparse force is recovered after applying the quotient.
+On the alternative member use the [first two powers of the noise ideal](../claims/Yin_C_F0688_v1.md#statement) and a variation on a fixed column.
+The [independent review](../audits/reviews/Yin_R_F0692_v1.md#finding) checks exact correction, the finite products and uniformity for possible choices of the replaced leaf.
+Together these give [convergence in probability on every size for a strictly expanding numerator](../claims/Yin_C_F0685_v2.md#statement).
+The [independent review](../audits/reviews/Yin_R_F0689_v2.md#finding) verifies both substitutions on a common schedule, including the different sets of sites for the two equations.
+
+## Coupled perturbations and two-point laws
+
+For repeated factors the [cost of prescribing an isolated repeated unit](../claims/Yin_C_F0689_v1.md#statement) need not be linear in the reciprocal of the defect.
+The [independent review](../audits/reviews/Yin_R_F0693_v1.md#finding) checks the multiple zero on the opposite block and the realization with the two prescribed gauges.
+Allow upper triangular entries to accompany the diagonal ones.
+The [rank reduction with coupled perturbations](../claims/Yin_C_F0690_v1.md#statement) allows arbitrary coefficients on both orientations of a site matrix.
+The [independent review](../audits/reviews/Yin_R_F0694_v1.md#finding) checks the compression for each eigenvalue and both asymptotic implications of the derivative test.
+Seek a simultaneous singular value bound on the resulting stack of channel maps.
+For two-point laws the [two orientations in the doubled example](../drafts/Yin_D_F0100.md#obstruction) suggest testing the actual quadratic correction before asking for cancellation on all matrices.
+This remains an exploratory test for the proof, with no negative conclusion about the spectrum.

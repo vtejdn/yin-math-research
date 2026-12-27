@@ -282,7 +282,7 @@ This proves (4) of the simultaneous recovery and completes the proof.
 
 ## Current assessment
 
-[Selected decision](#decision-base-quotient-candidate)
+[Selected decision](#decision-base-quotient-reviewed)
 
 ## Assessment history
 
@@ -321,3 +321,40 @@ This proves (4) of the simultaneous recovery and completes the proof.
 | dependency | [the all-site estimate on the quotient](Yin_C_F0686_v1.md#recovery) | First test with the original measurements and exterior argument on the quotient. |
 | dependency | [the sparse force argument](Yin_C_F0684_v1.md#sparse) | Coordinate minor and tests in the common input. |
 | dependency | [the two successive recoveries](Yin_C_F0684_v1.md#spaces) | Application to variable forces with one family of spaces. |
+
+### Decision base-quotient-reviewed
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-27T04:47 |
+| status | proved |
+| reason | The independent review verifies that the measured sum is fixed up to the drift error by a bounded expression containing a noise. Iterating that expression restores the full force and measured contributions from the quotient, including the case of zero weight and the original sparse inputs. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Base recovery](#statement) | Both original site and operator estimates for arbitrary denominator factors, and the four deterministic bounds in (1). |
+| argument | [Reductions](#argument) | Whole proof from the individual row spaces to sparse sources and recovery on the original right sides. |
+| support | [Noise products](#vanishing) | Vanishing through the successive kernels, including common shifts. |
+| support | [Common row](#fixed) | A bounded right expression with a noise fixes the measured sum up to the drift error. |
+| support | [Force](#outputs) | Input and output inequalities for the full coefficients. |
+| support | [Application](#application) | Three ordinary equations, sparse and general inputs, dimensions and masks. |
+| dependency | [the simultaneous recovery of three observations](Yin_C_F0684_v1.md#statement) | Hypotheses and original conclusions to extend. |
+| support | [singular evaluations](../tasks/Yin_T_F0012_v4.md#axis-b-operators) | Context on the base member. |
+| dependency | [shifted coordinate conventions](Yin_C_F0682_v1.md#statement) | Middle fit, coordinate and row conventions. |
+| dependency | [the extension allowing noiseless factors](Yin_C_F0686_v1.md#statement) | Enlarged systems with arbitrary constant factors and their input and output quotient maps. |
+| dependency | [individual row spaces](Yin_C_F0682_v1.md#rows) | Row surjections, lower tuples and strict diagonal factors. |
+| dependency | [the simultaneous action (S4)](Yin_C_F0653_v1.md#signed) | Pure units through every power of the noise ideal. |
+| dependency | [trace conversion](Yin_C_F0682_v1.md#words) | Maps through the normalized words and trace copies. |
+| dependency | [common shift and correction](Yin_C_F0682_v1.md#common) | Signed shift, bounded correction on the reduced inputs and common coupling. |
+| dependency | [extraction by common input words](Yin_C_F0682_v1.md#error) | Extraction before quotienting. |
+| dependency | [successive kernels](Yin_C_F0686_v1.md#successive) | Filtration lowered by normalized noises. |
+| dependency | [weighted test](Yin_C_F0686_v1.md#weighted) | Unprojected formulation and strict gain. |
+| dependency | [substitution invariance](Yin_C_F0653_v1.md#flip) | Choice of substitutions, transpose and changes of bases. |
+| dependency | [the simultaneous construction (24)](Yin_C_F0683_v1.md#units) | Construction of approximate middle maps, only the bounded algebraic calculation with the two selectors. |
+| dependency | [the observation identity (S10)](Yin_C_F0653_v1.md#recovery) | Measured scalar under the right action of the marked coefficient. |
+| dependency | [the projected discrepancy (5)](Yin_C_F0684_v1.md#residual) | Projected operator bound by conjugation and coefficient identities. |
+| dependency | [the three equations (6)](Yin_C_F0684_v1.md#three) | Measured equations and sparse right sides. |
+| dependency | [the all-site estimate on the quotient](Yin_C_F0686_v1.md#recovery) | First test with the original measurements and exterior argument on the quotient. |
+| dependency | [the sparse force argument](Yin_C_F0684_v1.md#sparse) | Coordinate minor and tests in the common input. |
+| dependency | [the two successive recoveries](Yin_C_F0684_v1.md#spaces) | Application to variable forces with one family of spaces. |
+| review | [Independent review](../audits/reviews/Yin_R_F0691_v1.md#finding) | Independent review of base recovery with noiseless denominator factors and its full equation estimates. |
