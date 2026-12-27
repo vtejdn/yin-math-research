@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test nearly collinear components in the physical equations and summability for two-point entries. |
+| priority | Extend the bounded signed comparison to sparse entries and test the original equations for nearly collinear components. |
 | parent | [Planar convergence and the prescribed-level obstruction](Yin_S_F0039.md#structural-separation-of-planar-and-prescribed-level-problems) |
 
 ## Why the singular sizes require a separate comparison
@@ -324,6 +324,13 @@ The [triangular combination](../claims/Yin_C_F0714_v1.md#statement) rules out bo
 The [independent review](../audits/reviews/Yin_R_F0718_v1.md#finding) checks each failure rate and the distinction from a spectral counterexample.
 For the [single oblique line](../drafts/Yin_D_F0109.md#line) retain the two physical orientations and their actual channel coefficients.
 The [triangular reduction in the working example](../drafts/Yin_D_F0109.md#triangular) suggests retaining a nonnormal diagonal block on the singular samples when testing the spectral conclusion itself.
-For two-point laws the [two orientations in the doubled example](../drafts/Yin_D_F0100.md#obstruction) suggest testing the actual quadratic correction before asking for cancellation on all matrices.
+For [bounded signed entries](../claims/Yin_C_F0715_v1.md#statement) one can use polynomially many copies of each conditional row and count the chosen leaves once over several levels.
+The [independent review](../audits/reviews/Yin_R_F0719_v1.md#finding) checks the complex lift and the rank estimate for approximate interpolation.
+This gives almost sure weak convergence even for two-point laws with both masses bounded below.
+The [sparse example](../claims/Yin_C_F0715_v1.md#conclusion) rules out the same bound on arbitrary small sets.
+For near-collinear entries in probability, [a single replacement and few exposed centers](../claims/Yin_C_F0716_v1.md#statement) reduce the prediction to a prescribed space.
+The [independent review](../audits/reviews/Yin_R_F0720_v1.md#finding) checks the conditional test and the need for the noises alone to be jointly injective.
+Test [the ordered rectangular bound](../claims/Yin_C_F0717_v1.md#statement) on the paired physical actions before trying to impose an unrestricted lower covariance bound.
+[The two orientations in the doubled example](../drafts/Yin_D_F0100.md#obstruction) suggest testing the actual quadratic correction before asking for cancellation on all matrices.
 The [estimate on the actual doubled example](../drafts/Yin_D_F0103.md#scope) is a working argument for odd sizes, with a specific direction on the remaining site and a conditional frequency estimate.
 Its old inverse tests and the uniformity of that estimate still need independent checking before use.

@@ -2689,6 +2689,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_F0716](Yin_R_F0716_v1.md#finding) | Independent review of oblique changes on a positive fraction of the entries with different center and leaf classes. | [v1](Yin_R_F0716_v1.md) |
 | [Yin_R_F0717](Yin_R_F0717_v1.md#finding) | Independent review of the covariance criterion using two transverse changes and paired matrix responses. | [v1](Yin_R_F0717_v1.md) |
 | [Yin_R_F0718](Yin_R_F0718_v1.md#finding) | Independent review of the loss of the two uniform observation estimates as covariance degenerates. | [v1](Yin_R_F0718_v1.md) |
+| [Yin_R_F0719](Yin_R_F0719_v1.md#finding) | Independent review of the simultaneous prescription and almost sure Moore–Penrose comparison on bounded signed arrays. | [v1](Yin_R_F0719_v1.md) |
+| [Yin_R_F0720](Yin_R_F0720_v1.md#finding) | Independent review of the positive return selection and recovery with the exposed prediction space. | [v1](Yin_R_F0720_v1.md) |
 | [Yin_R_G0001](Yin_R_G0001_v1.md) | Scalar positive-weight functional interface checked in the multiplier review | [v1](Yin_R_G0001_v1.md) |
 | [Yin_R_G0002](Yin_R_G0002_v1.md) | Complete retained orbit-Gram check | [v1](Yin_R_G0002_v1.md) |
 | [Yin_R_G0003](Yin_R_G0003_v1.md) | Original orbit-Gram targeted findings | [v1](Yin_R_G0003_v1.md) |
