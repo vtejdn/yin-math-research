@@ -1957,6 +1957,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A1978](Yin_R_A1978_v1.md#finding) | Independent review of opposite rank residues from polynomial relations and derivations | [v1](Yin_R_A1978_v1.md) |
 | [Yin_R_A1979](Yin_R_A1979_v1.md#finding) | Independent review of exact division and bounded integral representatives on distant shells | [v1](Yin_R_A1979_v1.md) |
 | [Yin_R_A1980](Yin_R_A1980_v1.md#finding) | Independent review of one extra coordinate for simultaneous identity augmentation and congruence | [v1](Yin_R_A1980_v1.md) |
+| [Yin_R_A1981](Yin_R_A1981_v1.md#finding) | Independent review of the repeated block determinant test | [v1](Yin_R_A1981_v1.md) |
+| [Yin_R_A1982](Yin_R_A1982_v1.md#finding) | Independent review of short cycles forced by a product discrepancy or a saving of width | [v1](Yin_R_A1982_v1.md) |
+| [Yin_R_A1983](Yin_R_A1983_v1.md#finding) | Independent review of real derivations nonnegative on the matrix ranks of a universal torsion-free group | [v1](Yin_R_A1983_v1.md) |
+| [Yin_R_A1984](Yin_R_A1984_v1.md#finding) | Independent review of rank comparison by conjugating a vertex of an amalgam | [v1](Yin_R_A1984_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
