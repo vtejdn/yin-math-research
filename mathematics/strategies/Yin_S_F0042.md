@@ -495,8 +495,26 @@ The [independent review](../audits/reviews/Yin_R_F0775_v1.md#finding) checks the
 Keep the distinction between the singular count, the error in the original equations and the choice of a common omission before the remaining changes.
 The [weighted last direction](../claims/Yin_C_F0772_v1.md#statement) now gives a reading on most sites with small exceptional mass for the squared-difference law, for arbitrary upper entries and all strict layers.
 The [independent review](../audits/reviews/Yin_R_F0776_v1.md#finding) checks the conditional candidate distribution and the application on the first noise power.
-For sign and site ratios outside \(o(n^2)\) pairs it gives every regular final site.
-For the other laws the remaining question is how to recover the ordinary and sparse readings while respecting that exceptional mass, including a common choice of the retained inputs for all changes used in the derivative comparison.
+With sign and site ratios outside \(o(n^2)\) pairs the following argument now recovers both readings and gives the limit.
+The [first sampling proof](../claims/Yin_C_F0773_v1.md#statement) used a sign estimate with an insufficient dependence on dimension, as the [first review](../audits/reviews/Yin_R_F0777_v1.md#finding) explains.
+The [repaired count](../claims/Yin_C_F0773_v2.md#signs) gives the needed divisor in the estimate for sign patterns.
+The [new review](../audits/reviews/Yin_R_F0777_v2.md#finding) checks the sparse graph, the count, the packet representations and the reverse weights.
+Predictions from [a sublinear number of numerical coordinates](../claims/Yin_C_F0774_v1.md#statement) can now include the values of the chosen centers.
+The [independent review](../audits/reviews/Yin_R_F0778_v1.md#finding) verifies the exact equations and their use before taking positive sections.
+
+The [physical and sparse readings](../claims/Yin_C_F0775_v1.md#statement) recover the terminal through the exceptional pairs by keeping the original defect and testing its small part in a second equation.
+The [independent review](../audits/reviews/Yin_R_F0779_v1.md#finding) checks the right evaluation and the separate spanning on every active diagonal copy.
+The [overlapping response prescription](../claims/Yin_C_F0776_v1.md#statement) charges the rank remainder before choosing how small the reverse error probability must be.
+The [independent review](../audits/reviews/Yin_R_F0780_v1.md#finding) verifies the net saving at disjoint triples and the reverse average on the original law.
+Together these yield [the probability limit through all sizes](../claims/Yin_C_F0777_v1.md#statement) for arbitrary extensions and (D-trunc), with mean weak convergence and all finite positive moments for the centered local norm errors.
+The [independent review](../audits/reviews/Yin_R_F0781_v1.md#finding) checks the original completion, the compression at all levels and the [odd singular example](../claims/Yin_C_F0777_v1.md#example).
+There the exceptional real off-diagonal part has rank \(n-o(n)\) and the ordinary disk averages diverge.
+
+For arbitrary upper laws the [successive expected matrix estimates](../claims/Yin_C_F0778_v1.md#statement) fix the diagonal corrections from the laws, with a left contraction that may depend on the actual records.
+The [independent review](../audits/reviews/Yin_R_F0782_v1.md#finding) specifies why the full coefficient estimate uses the limit at zero regularization.
+A [change on the silent input complement](../claims/Yin_C_F0779_v1.md#statement) permits an additional strictly triangular term while preserving the original diagonal blocks and a common degree bound.
+Its [independent review](../audits/reviews/Yin_R_F0783_v1.md#finding) separates the bounded expansions in the determinant comparison from the polynomial cost of testing the old paths.
+The next steps are to produce these readings from the physical equations with arbitrary final directions, restore the exterior columns with the same numerical corrections and justify one choice of retained inputs before all remaining changes.
 
 
 The [uniform alternative](../drafts/Yin_D_F0111.md#scope) is a working proposal for a family of parameters with an arbitrary predicted space.

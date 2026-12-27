@@ -152,7 +152,10 @@ With noise on every strict layer in the three groups, [the pair-dependent argume
 This includes the actual Moore–Penrose sample at every size and makes no demand on the frequency of singular denominators.
 For all strict flags with zero diagonal, [a separate bound on the scalar phase spaces](../claims/Yin_C_F0769_v1.md#statement) suffices for the same probability and centered limits.
 The bound permits [arbitrarily small discrepancies in infinitely many column patterns](../claims/Yin_C_F0768_v1.md#example).
-For [the remaining singular evaluations](Yin_S_F0042.md#terminal) keep the last physical letter when passing through a layer without noise.
+With [site phase relations outside a subquadratic set of pairs](../claims/Yin_C_F0777_v1.md#statement) the probability and centered limits hold for arbitrary strict flags and (D-trunc).
+This includes [an odd-size example](../claims/Yin_C_F0777_v1.md#example) with exceptional pairs at every site and divergent ordinary disk averages.
+For [the remaining singular evaluations](Yin_S_F0042.md#terminal) the probability question combines unrestricted phases with silent layers.
+Retain the actual final letter in each physical equation and keep the ordinary site set common across the changes.
 Test also the almost sure conclusion under arbitrarily slow Lindeberg decay.
 The [growth and ordinary potential route](Yin_S_F0040.md#route) uses the spectral criterion for expected potentials and isolates the difference between the qualitative diagonal and moment assumptions.
 For the original samples keep eventual exactness, convergence on exact events and the choice of a full-sequence prescription distinct.

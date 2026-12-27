@@ -12,3 +12,16 @@ The [outline in §1.4, pp. 5–6](https://arxiv.org/pdf/1104.0636#page=5) pertur
 The statement and outline suffice for identifying a possible use with implicitly specified variables.
 Their real dimension must still be justified in any application.
 This overview does not verify the proof.
+
+<a id="yin-signs"></a>
+## Yin
+
+I inspected the title page, the uniform-degree part of [Theorem 1.1 on p. 3](../../../literature/pdf/BB12--arxiv-v4.pdf#page=3) and the last page in the 18-page [arXiv v4 dated 6 November 2011](https://arxiv.org/abs/1104.0636v4).
+For [the sign growth rate used in F0773](../../../claims/Yin_C_F0773_v2.md#signs) put \(k=k'=a\) with no defining equations over \(\mathbb R\), \(d_0=1\) and fixed test degree bound \(d\).
+The full space has dimension \(a\).
+Each realized sign condition contributes at least one connected component.
+In the last display of the theorem, the factor multiplying \(\binom{s+1}{j}\) is at most \(C_d^a\) for \(0\le j\le a\), using \(\binom{a+1}{j+1}\le2^{a+1}\).
+When \(s\ge a\), the sum of those binomial coefficients is at most \((e(s+1)/a)^a\).
+Thus the theorem also gives the needed growth \(\exp(O_d(a\log(2+s/a)))\), including zero signs.
+This is a comparison of the growth rate for attribution.
+I have not checked the paper's proof or identified its numerical constants with the local bound (S).
