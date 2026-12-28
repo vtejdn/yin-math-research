@@ -103,6 +103,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    For poles see the inverse and degree tests of [C2192](../claims/Yin_C_A2192_v1.md#decision-reviewed-rational-poles).
    A whole tail of the nondegenerate laws would refute A0004 by [C2193](../claims/Yin_C_A2193_v1.md#decision-reviewed-local-rank-increases).
    [C2194](../claims/Yin_C_A2194_v1.md#decision-reviewed-mixed-runs) unconditionally bounds runs in infinite strings when the orders and degrees are bounded, allowing arbitrary mixtures.
+   Without either complexity bound [C2200](../claims/Yin_C_A2200_v1.md#decision-reviewed-local-powers) limits how many later squares can commute with any one square in the run.
+   The low cuts already give local powers of distinct orders.
+   To use those powers without global commutation one would need a way to separate labels in identities that hold only on a shrinking cut.
    Set aside these bounded runs.
    In the unbounded case test whether the small permutation eigenvalues from forward iteration admit a sufficiently long backward path.
    Without functional dependence test the one-sided pair of C2173 directly.
