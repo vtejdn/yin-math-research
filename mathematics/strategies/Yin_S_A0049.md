@@ -77,6 +77,8 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    Reconsider modular compression for a right factor escaping the local inversion estimates, such as a deficient square of identity augmentation in C2013, or if many scales can be compressed simultaneously without producing a small individual residual.
    [C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) shows that failure of A0002 already gives arbitrarily slow decay of \(tF_B(t)\) on single torsion-free amenable scalar squares with nonzero kernel, where \(F_B(t)\) counts positive singular values below \(e^{-t}\).
    The entire logarithm remains finite because each cut interval has summable cost.
+   For the constant coefficient of a scalar kernel projection [C2204](../claims/Yin_C_A2204_v1.md#decision-reviewed-averaged-scalar) under the same hypothesis gives divergence of every positive moment of the absolute logarithm off zero.
+   On this amenable example the constant coefficient lies outside the regular closure even for complex coefficients, so it cannot be substituted into an integral graph.
    A test using this method would have to pass that integrability barrier.
    Give the next direct divergence test to the one-sided spectral intervals in step 2.
 2. **Counterexample realization versus exclusion on period-six scalar-commutation fractions and descending positive-Gram conjugate-intersection chains (`C1922`, `C1959`–`C1962`, `C2030`, `C2074`–`C2100`, `C2113`, `C2171 v2`).**

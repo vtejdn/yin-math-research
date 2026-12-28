@@ -75,7 +75,9 @@ Focus strictly on discriminating tests applicable to barrier-bearing torsion-fre
    [C2201](../claims/Yin_C_A2201_v1.md#decision-reviewed-central-windows) uses just one occurrence of an infinite central letter in a fixed matrix.
    A0004 is equivalent to generation of its kernel on two consecutive heights over the universal base, or to computability in the halting oracle of the sum of the missing dimensions.
    Under failure each term can be computable in that oracle while the sum has degree \(0''\).
-   Test whether the whole sum is a dimension of a finite system over the base, with a matching method to bound that dimension from above.
+   [C2203](../claims/Yin_C_A2203_v1.md#decision-reviewed-window-cost) identifies the sum with the rank of the constant coefficient of one diagonal entry of the kernel projection.
+   Under failure its support can lie outside the division closure even on the full product with computable complex coefficients.
+   Test whether every such support trace admits an upper approximation in the halting oracle, for example by a kernel over the base.
    A separate test for groups close in the marked topology comes from [C2193](../claims/Yin_C_A2193_v1.md#decision-reviewed-local-rank-increases).
    A finite string of ordered polynomial identities can force strictly decreasing positive nullities throughout one marked neighborhood.
    Test whether such a string can be obtained from a small spectral sector alone without prescribing rational conditional moments.

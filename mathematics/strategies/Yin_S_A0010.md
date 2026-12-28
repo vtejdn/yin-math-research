@@ -85,7 +85,10 @@ Each annihilator ideal in that construction has no element attaining its suprema
 A proof of attainment on scalar squares of rank one half would suffice for the Task.
 [C2202](../claims/Yin_C_A2202_v1.md#decision-reviewed-amenable-periods) gives this rank with a **central** height and exact increases in the generated dimensions, on a scalar square supported in three heights.
 Under failure even though each dimension is computable in the word problem, the sum of errors can have the degree of its jump.
-Test whether the support after taking the constant coefficient of the kernel projection detects this sum.
+[C2204](../claims/Yin_C_A2204_v1.md#decision-reviewed-averaged-scalar) identifies the support trace of the constant coefficient of the scalar kernel projection as this sum plus the scalar nullity.
+Under failure even its support can lie outside the complex regular closure of the whole product.
+This gives a nonzero pure tensor killed by multiplication even when balancing over the whole intersection with the base affiliated ring.
+Test whether a single integral scalar equation on a torsion-free amenable group can force that tensor to vanish.
 [C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) uses such bits at a fixed determinant cost to prescribe logarithms on an interval with the same nonzero kernel.
 Under failure even the word problem need not compute the value or a rate of decay for the scaled tail.
 Look for an effective bound on this subclass using exact finite solutions, allowing constants depending on the individual square.
