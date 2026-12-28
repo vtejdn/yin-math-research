@@ -851,3 +851,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Loi95/Yin_U001](Loi95/Yin_U001.md#loi95-u001) | Uniform analytic pieces after fixing parameters in Theorem 1.5(I) and the missing hypothesis in part II. |
 | [DR25 unaudited discovery overview](DR25/readme.md#unaudited-discovery-overview) | Abel's problem and two arithmetic criteria for a logarithmic derivative. |
 | [DR25/Yin_U001](DR25/Yin_U001.md#dr25-u001) | Cartier congruences at prime ideals and algebraic solutions over the algebraic numbers. |
+| [BGW21 unaudited discovery overview](BGW21/readme.md#unaudited-discovery-overview) | Dold congruences, periodic points and integrality of a formal exponential. |
