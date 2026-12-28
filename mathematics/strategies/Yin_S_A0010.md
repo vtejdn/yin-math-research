@@ -97,6 +97,7 @@ Use the finite solution description to test whether a positive limit below one i
 [C2211](../claims/Yin_C_A2211_v1.md#decision-reviewed-first-height-moment) makes every unbounded nondecreasing nonnegative extra weight on the first height moment of scalar kernel projections an equivalent test for A0002.
 Under failure one scalar square of rank \(1/2\) gives divergence for all positive logarithmic powers, and the sum without the extra weight computes the jump together with the word problem.
 Test whether finite integral solutions on the base yield a computable upper approximation to the first moment on that rank class.
+[L175](../ledger/Yin_L_A0175_v1.md#periodic-tests) records a comparison with the return coefficients before packing the periods into a scalar.
 [C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) uses such bits at a fixed determinant cost to prescribe logarithms on an interval with the same nonzero kernel.
 Under failure even the word problem need not compute the value or a rate of decay for the scaled tail.
 Look for an effective bound on this subclass using exact finite solutions, allowing constants depending on the individual square.
