@@ -2150,6 +2150,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2171](Yin_R_A2171_v1.md) | Orthogonal rows, a commutator and a geometric sum | [v1](Yin_R_A2171_v1.md) |
 | [Yin_R_A2172](Yin_R_A2172_v1.md) | Independent review of positive power traces and divisibility in C2207 | [v1](Yin_R_A2172_v1.md) |
 | [Yin_R_A2173](Yin_R_A2173_v1.md) | Independent review of the simultaneous trace congruences and rank comparison in C2208 | [v1](Yin_R_A2173_v1.md) |
+| [Yin_R_A2174](Yin_R_A2174_v1.md) | Divergent unitary traces and congruences on the integral functions | [v1](Yin_R_A2174_v1.md) |
+| [Yin_R_A2175](Yin_R_A2175_v1.md) | Independent review of the sharp logarithmic estimate for height coefficients | [v1](Yin_R_A2175_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
