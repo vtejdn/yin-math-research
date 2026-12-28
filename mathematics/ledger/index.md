@@ -177,6 +177,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_L_A0171](Yin_L_A0171_v1.md) | Testing a tensor intersection through an independent third factor | [v1](Yin_L_A0171_v1.md) |
 | [Yin_L_A0172](Yin_L_A0172_v1.md) | The kernel projection does not supply an inverse row for the same matrix | [v1](Yin_L_A0172_v1.md) |
 | [Yin_L_A0173](Yin_L_A0173_v3.md) | Ordered coefficients in Heisenberg encodings and a torsion-free quotient of the wreath benchmark | [v1](Yin_L_A0173_v1.md), [v2](Yin_L_A0173_v2.md), [v3](Yin_L_A0173_v3.md) |
+| [Yin_L_A0174](Yin_L_A0174_v1.md) | What a gapped cover loses about the nullity on the quotient | [v1](Yin_L_A0174_v1.md) |
 | [Yin_L_F0001](Yin_L_F0001_v1.md) | Original normal polynomial-domain contract comparison | [v1](Yin_L_F0001_v1.md) |
 | [Yin_L_F0002](Yin_L_F0002_v1.md) | Bounded Linearization: Exploratory Evidence | [v1](Yin_L_F0002_v1.md) |
 | [Yin_L_F0003](Yin_L_F0003_v1.md) | Boundedness after the Affiliated Main Theorem | [v1](Yin_L_F0003_v1.md) |
