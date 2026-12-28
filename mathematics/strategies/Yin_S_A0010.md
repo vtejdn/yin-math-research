@@ -16,13 +16,13 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Primary root for third-priority A0002 v2 torsion-free amenable complex domain structure (coordinating child subroute Yin_S_A0115 on finite-index Tamari--Ore crossed-product descent and $G_{\mathrm{test}}(\mathcal B)$, after Yin_S_A0015 paused; curtailing $t\ge 6$ pair-table spectral-equality enumerations C818–C829, single-measure rewritings C784/C796, standalone C1402 wreath torsion-index blowup, and standalone $w_L=B+LZ$ prime-pencil divergence C2168 v2): pair the sign-free all-rank torsion-free determinant-entropy lower bound $-a\log a+\frac{a}{172800}$ (C2165 v2 and C2168 v2) with upper determinant bounds on least-support zero divisors and cleared denominators, couple the two finite supports and C1133(2) first-variation states in the C1092 half-rank sign case beyond C1135, test $n=1$ scalar `C1619(5)` and $\Delta(D)$ slice identities (with Yin_S_A0111) separating both models of C771, and pair the amenable $C^*_r(G)$-assembly pinch (L95) with C1057 rank-one boundary quantization (Yin_S_A0099). |
+| priority | Third priority, A0002. Compare the determinant bounds of C2165 and C2168 with upper estimates on both supports of a minimal zero product. Use the first variations in C1133, the diagonal slices in S111 and the assembly constraint in S99. The finite-index test in S115 is paused. |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
-| feedback | [Yin_S_A0115](Yin_S_A0115.md#route) | Child subroute governing index-2 Tamari--Ore crossed-product descent ($\alpha_t(v)n_0 v=1$), anti-invariant skew-Euclidean zero-width equations $w_\eta(v)=0$, and the non-elementary torsion-free amenable benchmark $G_1\triangleleft_4 G_{\mathrm{test}}(\mathcal B)$ (`C2169 v2` and `L173 v2`). |
+| feedback | [Yin_S_A0115](Yin_S_A0115.md#route) | The [projection onto \(P\)](../ledger/Yin_L_A0173_v3.md#the-projection-onto-the-top-group) settles the locally indicable input benchmark. Repeated reflection descent still lacks a decreasing invariant. |
 | feedback | [Yin_S_A0111](Yin_S_A0111.md#route) | Pairs $n=1$ scalar comultiplication-Jacobian cubic excess (`C1618`–`C1619(5)`, free of $n\ge 2$ subprojection inheritance) and `C935(3)` cross-corner injectivity with `C1092` half-rank zero-divisor supports. |
 | feedback | [Yin_S_A0099](Yin_S_A0099.md#route) | Pairs `C1057` $*$-regular zero-product boundary quantization and `C2166 v2`/`C2172` Hopf-square defects in $R_{G\times G}$ with the amenable $C^*_r(G)$-assembly pinch (`L95`). |
 
@@ -84,7 +84,9 @@ Inside the amenable class [C1402](../claims/Yin_C_A1402_v1.md#the-amenable-quest
 Each annihilator ideal in that construction has no element attaining its supremal rank, with an explicit positive loss at every finite height width.
 A proof of attainment on scalar squares of rank one half would suffice for the Task.
 [C1391](../claims/Yin_C_A1391_v1.md#integral-denominators) forces the determinant of either parity part above \(9/8\) for integral pairs over the integers and charges the common rank losses at every prime power, while [C2165 v2](../claims/Yin_C_A2165_v2.md#decision-reviewed-covolume-entropy) and [C2168 v2](../claims/Yin_C_A2168_v2.md#statement) extend the torsion-free determinant lower bound unconditionally to $\frac{1}{D}\sum_\sigma\mathcal P_H(x^\sigma)\ge -a\log a+\frac{a}{172800}$ across all number fields and all ranks $r\in(0,1)$ without any sign character.
-Test upper determinant and spectral-flattening bounds for least-support zero divisors and for denominators chosen among all finite vectors in the same graph (rather than wreath saturation torsion indices, which have vanishing density by `C2168 v2 (4)`), comparing their determinants against `-a\log a + \frac{a}{172800}` and the least absolute norms of nonzero maximal minors on Følner sets, while child subroute [Yin_S_A0115](Yin_S_A0115.md#route) tests anti-invariant skew-Euclidean width-zero descent across the index-two Tamari--Ore tower $G_1\triangleleft_4 G_{\mathrm{test}}(\mathcal B)$ ([C2169 v2](../claims/Yin_C_A2169_v2.md#statement)).
+Test upper determinant bounds for least-support zero divisors and for denominators chosen among the finite vectors in the same graph.
+Compare them with \(-a\log a+a/172800\) and with the least absolute norms of nonzero maximal minors on Følner sets.
+The [index-two approach](Yin_S_A0115.md#route) is paused because the [right ideal descent](../ledger/Yin_L_A0173_v3.md#how-far-the-anti-invariant-height-descends) removes the initial Laurent degree without controlling the next witness.
 The [small determinant alternative](../claims/Yin_C_A1391_v1.md#application-to-a-least-support-zero-divisor) also makes denominators with integral even part and nonintegral odd part relevant.
 Test the exact twisted orthogonality at all differences, including those outside the vanishing region.
 If a minimum of \(m-2\) is forced, it still takes a separate argument to rule out equality on the original support.
