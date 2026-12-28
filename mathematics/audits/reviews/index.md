@@ -2110,6 +2110,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2131](Yin_R_A2131_v1.md#finding) | Independent review of nonabelian inverse equations and bounded heights | [v1](Yin_R_A2131_v1.md) |
 | [Yin_R_A2132](Yin_R_A2132_v1.md#finding) | Independent review of finite single coset covers for a kernel projection | [v1](Yin_R_A2132_v1.md) |
 | [Yin_R_A2133](Yin_R_A2133_v1.md#finding) | Independent review of relative inverses approximable on double cosets | [v1](Yin_R_A2133_v1.md) |
+| [Yin_R_A2134](Yin_R_A2134_v1.md) | Initial independent review of amenable covolume bounds, Hopf-square and hyperbolic fiber bridges, and torsion-free resolvent conductance | [v1](Yin_R_A2134_v1.md) |
+| [Yin_R_A2135](Yin_R_A2135_v1.md) | Independent gap-repair recheck of C2165 v2--C2169 v2 and initial whole-argument review of C2168 v1--C2169 v1 | [v1](Yin_R_A2135_v1.md) |
+| [Yin_R_A2136](Yin_R_A2136_v1.md) | Independent whole-argument review and v2 gap-repair recheck of Markov-Gram vs wreath resolvent profiles, non-selfadjoint automorphism-chain obstructions, and Hopf-defect and two-pole integral pencils | [v1](Yin_R_A2136_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

@@ -176,6 +176,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_L_A0170](Yin_L_A0170_v1.md) | Large tensor intersections without a vector of bounded slice rank | [v1](Yin_L_A0170_v1.md) |
 | [Yin_L_A0171](Yin_L_A0171_v1.md) | Testing a tensor intersection through an independent third factor | [v1](Yin_L_A0171_v1.md) |
 | [Yin_L_A0172](Yin_L_A0172_v1.md) | The kernel projection does not supply an inverse row for the same matrix | [v1](Yin_L_A0172_v1.md) |
+| [Yin_L_A0173](Yin_L_A0173_v2.md) | Countermodel three-pillar separation, negative cycle-cutting and Weyl-multiplexing obstructions, nine-probe exploration discrimination, and the amenable finite-index crossed-product tower | [v1](Yin_L_A0173_v1.md), [v2](Yin_L_A0173_v2.md) |
 | [Yin_L_F0001](Yin_L_F0001_v1.md) | Original normal polynomial-domain contract comparison | [v1](Yin_L_F0001_v1.md) |
 | [Yin_L_F0002](Yin_L_F0002_v1.md) | Bounded Linearization: Exploratory Evidence | [v1](Yin_L_F0002_v1.md) |
 | [Yin_L_F0003](Yin_L_F0003_v1.md) | Boundedness after the Affiliated Main Theorem | [v1](Yin_L_F0003_v1.md) |
