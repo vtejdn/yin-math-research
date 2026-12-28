@@ -89,6 +89,9 @@ Under failure even though each dimension is computable in the word problem, the 
 Under failure even its support can lie outside the complex regular closure of the whole product.
 This gives a nonzero pure tensor killed by multiplication even when balancing over the whole intersection with the base affiliated ring.
 Test whether a single integral scalar equation on a torsion-free amenable group can force that tensor to vanish.
+[C2205](../claims/Yin_C_A2205_v1.md#decision-reviewed-solvable-descent) makes injectivity on such tensors a test equivalent to A0002 for products with a two-generator solvable factor.
+It also gives an equivalent test using only descent of projections on these products.
+A projection supported on the base could already encode the full word problem of the factor if A0002 fails.
 [C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) uses such bits at a fixed determinant cost to prescribe logarithms on an interval with the same nonzero kernel.
 Under failure even the word problem need not compute the value or a rate of decay for the scaled tail.
 Look for an effective bound on this subclass using exact finite solutions, allowing constants depending on the individual square.

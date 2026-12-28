@@ -2146,6 +2146,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2167](Yin_R_A2167_v1.md) | Independent review of the prescribed increases for a scalar of rank one half | [v1](Yin_R_A2167_v1.md) |
 | [Yin_R_A2168](Yin_R_A2168_v1.md) | Independent review of the window cost and the rank at a cut | [v1](Yin_R_A2168_v1.md) |
 | [Yin_R_A2169](Yin_R_A2169_v1.md) | Independent review of the positive small spectrum of a scalar kernel's constant term | [v1](Yin_R_A2169_v1.md) |
+| [Yin_R_A2170](Yin_R_A2170_v1.md) | Exact descent and the two multiplication maps for solvable direct factors | [v1](Yin_R_A2170_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

@@ -78,6 +78,9 @@ Focus strictly on discriminating tests applicable to barrier-bearing torsion-fre
    [C2203](../claims/Yin_C_A2203_v1.md#decision-reviewed-window-cost) identifies the sum with the rank of the constant coefficient of one diagonal entry of the kernel projection.
    Under failure its support can lie outside the division closure even on the full product with computable complex coefficients.
    Test whether every such support trace admits an upper approximation in the halting oracle, for example by a kernel over the base.
+   For exact descent in [C2205](../claims/Yin_C_A2205_v1.md#decision-reviewed-solvable-descent) the base is still the fixed universal group.
+   Even allowing all complex coefficients on the base, descent from the specified solvable products is equivalent to A0004.
+   The products themselves need not be finitely presented.
    A separate test for groups close in the marked topology comes from [C2193](../claims/Yin_C_A2193_v1.md#decision-reviewed-local-rank-increases).
    A finite string of ordered polynomial identities can force strictly decreasing positive nullities throughout one marked neighborhood.
    Test whether such a string can be obtained from a small spectral sector alone without prescribing rational conditional moments.
