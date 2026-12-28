@@ -2136,6 +2136,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2157](Yin_R_A2157_v1.md) | Resolvents and finite permutations along a rational spectral branch | [v1](Yin_R_A2157_v1.md) |
 | [Yin_R_A2158](Yin_R_A2158_v1.md) | Strict rank increases in nearby marked groups and the conditional Gram test | [v1](Yin_R_A2158_v1.md) |
 | [Yin_R_A2159](Yin_R_A2159_v1.md) | Mixed conditional orders in signed Gram strings | [v1](Yin_R_A2159_v1.md) |
+| [Yin_R_A2160](Yin_R_A2160_v1.md) | Summable rank losses along a free family of conjugates | [v1](Yin_R_A2160_v1.md) |
+| [Yin_R_A2161](Yin_R_A2161_v1.md) | Effective decay of rank losses along powers | [v1](Yin_R_A2161_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

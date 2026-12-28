@@ -63,7 +63,10 @@ Focus strictly on discriminating tests applicable to barrier-bearing torsion-fre
    For the fixed comparison of [C2189](../claims/Yin_C_A2189_v1.md#decision-reviewed-two-letters), integrality is equivalent to excluding a loss of exactly \(1/2\) on making two letters commute, even from the Heisenberg group.
    Each letter occurs once.
    The [square sum in C2188](../claims/Yin_C_A2188_v1.md#decision-reviewed-commutation-losses) controls the total loss squared over different positions of a commuting subgroup meeting only in the base.
-   Test whether the tail can vanish identically when these subgroups are given by a single orbit of conjugates, separating convergence to zero from recognition of zero.
+   On conjugates of a free factor, [C2195](../claims/Yin_C_A2195_v1.md#decision-reviewed-summed-losses) strengthens this to absolute summability and proves \(n d_n\to0\) for the losses along powers of a free generator.
+   [C2196](../claims/Yin_C_A2196_v1.md#decision-reviewed-ineffective-decay) gives the equivalence with eventual vanishing in this case.
+   Even a separate rate of convergence to zero computable in the halting oracle for each fixed test would suffice for integrality.
+   Test whether one can control the error by a finite test on the cut in C2195 with such a rate, including possible kernel changes at that cut.
    A separate test for groups close in the marked topology comes from [C2193](../claims/Yin_C_A2193_v1.md#decision-reviewed-local-rank-increases).
    A finite string of ordered polynomial identities can force strictly decreasing positive nullities throughout one marked neighborhood.
    Test whether such a string can be obtained from a small spectral sector alone without prescribing rational conditional moments.
