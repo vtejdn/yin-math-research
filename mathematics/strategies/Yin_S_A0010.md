@@ -92,6 +92,8 @@ Test whether a single integral scalar equation on a torsion-free amenable group 
 [C2205](../claims/Yin_C_A2205_v1.md#decision-reviewed-solvable-descent) makes injectivity on such tensors a test equivalent to A0002 for products with a two-generator solvable factor.
 It also gives an equivalent test using only descent of projections on these products.
 A projection supported on the base could already encode the full word problem of the factor if A0002 fails.
+The amenable test of [C2207](../claims/Yin_C_A2207_v1.md#decision-reviewed-positive-powers) detects failure by a strictly decreasing sequence of rational traces below one with positive limit.
+Use the finite solution description to test whether a positive limit below one is possible.
 [C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) uses such bits at a fixed determinant cost to prescribe logarithms on an interval with the same nonzero kernel.
 Under failure even the word problem need not compute the value or a rate of decay for the scaled tail.
 Look for an effective bound on this subclass using exact finite solutions, allowing constants depending on the individual square.

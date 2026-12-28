@@ -81,6 +81,9 @@ Focus strictly on discriminating tests applicable to barrier-bearing torsion-fre
    For exact descent in [C2205](../claims/Yin_C_A2205_v1.md#decision-reviewed-solvable-descent) the base is still the fixed universal group.
    Even allowing all complex coefficients on the base, descent from the specified solvable products is equivalent to A0004.
    The products themselves need not be finitely presented.
+   [C2207](../claims/Yin_C_A2207_v1.md#decision-reviewed-positive-powers) gives rational traces strictly decreasing along powers of two.
+   Once any trace is below one, convergence to zero is equivalent at universal scope to the indicated rank assertion.
+   Under failure on the finitely presented group even the zero-limit test on one orbit can be complete at the second universal level of the arithmetical hierarchy.
    A separate test for groups close in the marked topology comes from [C2193](../claims/Yin_C_A2193_v1.md#decision-reviewed-local-rank-increases).
    A finite string of ordered polynomial identities can force strictly decreasing positive nullities throughout one marked neighborhood.
    Test whether such a string can be obtained from a small spectral sector alone without prescribing rational conditional moments.
