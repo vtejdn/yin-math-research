@@ -94,6 +94,9 @@ It also gives an equivalent test using only descent of projections on these prod
 A projection supported on the base could already encode the full word problem of the factor if A0002 fails.
 The amenable test of [C2207](../claims/Yin_C_A2207_v1.md#decision-reviewed-positive-powers) detects failure by a strictly decreasing sequence of rational traces below one with positive limit.
 Use the finite solution description to test whether a positive limit below one is possible.
+[C2211](../claims/Yin_C_A2211_v1.md#decision-reviewed-first-height-moment) makes every unbounded nondecreasing nonnegative extra weight on the first height moment of scalar kernel projections an equivalent test for A0002.
+Under failure one scalar square of rank \(1/2\) gives divergence for all positive logarithmic powers, and the sum without the extra weight computes the jump together with the word problem.
+Test whether finite integral solutions on the base yield a computable upper approximation to the first moment on that rank class.
 [C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) uses such bits at a fixed determinant cost to prescribe logarithms on an interval with the same nonzero kernel.
 Under failure even the word problem need not compute the value or a rate of decay for the scaled tail.
 Look for an effective bound on this subclass using exact finite solutions, allowing constants depending on the individual square.
