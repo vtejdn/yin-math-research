@@ -103,6 +103,9 @@ For example this holds for locally virtually polycyclic commensurators.
 For a nonzero sum of \(m\) translated abelian fractions the lower bound \(2^{1-m}\) is independent of all degrees.
 The unresolved equality would give a kernel of a finite free map over the commensurator for which the resolution argument fails.
 Test whether one can resolve the actual summand after evaluation when the entire kernel has no finite projective resolution.
+For a finite conjugacy class of \(g\), [C2183](../claims/Yin_C_A2183_v1.md#decision-reviewed-central-commutators) leaves at most two points above the C2178 threshold, on one line of constant augmentation.
+A pair would force \(g\) into the commutator subgroup and the conjugate product of \(1-g\) to vanish in every torsion-free image with integral ranks.
+Test the surviving denominator in images that preserve its support but simplify the other coefficients.
 The [example with torsion](../claims/Yin_C_A2177_v1.md#a-limit-on-forcing-more-singular-points) shows why even a square-zero relation cannot by itself supply a second singular point.
 
 Test whether coupling the finitely many comultiplication slices of $\Delta(D)$ with the domain-quotient first-moment identities of [C425](../claims/Yin_C_A0425_v1.md#decision-reviewed-first-order-tests) forces a proper support reduction on a minimal square-zero witness while separating both models of [C771](../claims/Yin_C_A0771_v1.md#decision-reviewed-two-models).
