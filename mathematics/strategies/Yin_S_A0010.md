@@ -83,6 +83,9 @@ The proof uses free products and gives no such integrability test confined to am
 Inside the amenable class [C1402](../claims/Yin_C_A1402_v1.md#the-amenable-question) realizes simultaneous orthogonal scalar ranks with sum below one if A0002 fails.
 Each annihilator ideal in that construction has no element attaining its supremal rank, with an explicit positive loss at every finite height width.
 A proof of attainment on scalar squares of rank one half would suffice for the Task.
+[C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) uses such bits at a fixed determinant cost to prescribe logarithms on an interval with the same nonzero kernel.
+Under failure even the word problem need not compute the value or a rate of decay for the scaled tail.
+Look for an effective bound on this subclass using exact finite solutions, allowing constants depending on the individual square.
 [C1391](../claims/Yin_C_A1391_v1.md#integral-denominators) forces the determinant of either parity part above \(9/8\) for integral pairs over the integers and charges the common rank losses at every prime power, while [C2165 v2](../claims/Yin_C_A2165_v2.md#decision-reviewed-covolume-entropy) and [C2168 v2](../claims/Yin_C_A2168_v2.md#statement) extend the torsion-free determinant lower bound unconditionally to $\frac{1}{D}\sum_\sigma\mathcal P_H(x^\sigma)\ge -a\log a+\frac{a}{172800}$ across all number fields and all ranks $r\in(0,1)$ without any sign character.
 Test upper determinant bounds for least-support zero divisors and for denominators chosen among the finite vectors in the same graph.
 Compare them with \(-a\log a+a/172800\) and with the least absolute norms of nonzero maximal minors on Følner sets.
