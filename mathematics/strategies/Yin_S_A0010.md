@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Sole active root for A0002 v2 torsion-free amenable complex domain structure (after Yin_S_A0015 paused; curtailing case-by-case $t\ge 6$ pair-table spectral-equality enumerations C818–C829 and witness-independent single-measure rewritings C784 and C796): couple the two finite supports and C1133(2) positive-definite first-variation states in the C1092 half-rank sign case beyond the C1135 virtually abelian countermodel, test comultiplication slice identities $\Delta(D)$ separating both models of C771, and pair the amenable $C^*_r(G)$-assembly versus Mahler-determinant pinch (L95) with C1057 rank-one boundary quantization (Yin_S_A0099) on non-elementary amenable torsion-free $\mathcal S_{\mathrm{fa}}(G)$ groups. |
+| priority | Sole active root for third-priority A0002 v2 torsion-free amenable complex domain structure (after Yin_S_A0015 paused; curtailing case-by-case $t\ge 6$ pair-table spectral-equality enumerations C818–C829 and witness-independent single-measure rewritings C784 and C796): couple the two finite supports and C1133(2) positive-definite first-variation states in the C1092 half-rank sign case beyond the C1135 virtually abelian countermodel, test $n=1$ scalar `C1619(5)` comultiplication-Jacobian and $\Delta(D)$ slice identities (joint with Yin_S_A0111, avoiding $n\ge 2$ subprojection inheritance) separating both models of C771, and pair the amenable $C^*_r(G)$-assembly versus Mahler-determinant pinch (L95) with C1057 rank-one boundary quantization (Yin_S_A0099) on non-elementary amenable torsion-free $\mathcal S_{\mathrm{fa}}(G)$ groups. |
 
 <a id="current-allocation"></a>
 ## Breakthrough Target and Mechanism
