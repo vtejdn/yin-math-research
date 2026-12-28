@@ -72,6 +72,10 @@ Focus strictly on discriminating tests applicable to barrier-bearing torsion-fre
    Test whether one can control the error by a finite test on the cut in C2195 with such a rate, including possible kernel changes at that cut.
    In [C2199](../claims/Yin_C_A2199_v1.md#a-fixed-epimorphism-with-one-moving-marking) the same sparse test uses one fixed epimorphism and powers of one automorphism on its source.
    Test whether estimates for the regular representation can exploit the free kernel and the explicit action on its abelianization.
+   [C2201](../claims/Yin_C_A2201_v1.md#decision-reviewed-central-windows) uses just one occurrence of an infinite central letter in a fixed matrix.
+   A0004 is equivalent to generation of its kernel on two consecutive heights over the universal base, or to computability in the halting oracle of the sum of the missing dimensions.
+   Under failure each term can be computable in that oracle while the sum has degree \(0''\).
+   Test whether the whole sum is a dimension of a finite system over the base, with a matching method to bound that dimension from above.
    A separate test for groups close in the marked topology comes from [C2193](../claims/Yin_C_A2193_v1.md#decision-reviewed-local-rank-increases).
    A finite string of ordered polynomial identities can force strictly decreasing positive nullities throughout one marked neighborhood.
    Test whether such a string can be obtained from a small spectral sector alone without prescribing rational conditional moments.

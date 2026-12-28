@@ -83,6 +83,9 @@ The proof uses free products and gives no such integrability test confined to am
 Inside the amenable class [C1402](../claims/Yin_C_A1402_v1.md#the-amenable-question) realizes simultaneous orthogonal scalar ranks with sum below one if A0002 fails.
 Each annihilator ideal in that construction has no element attaining its supremal rank, with an explicit positive loss at every finite height width.
 A proof of attainment on scalar squares of rank one half would suffice for the Task.
+[C2202](../claims/Yin_C_A2202_v1.md#decision-reviewed-amenable-periods) gives this rank with a **central** height and exact increases in the generated dimensions, on a scalar square supported in three heights.
+Under failure even though each dimension is computable in the word problem, the sum of errors can have the degree of its jump.
+Test whether the support after taking the constant coefficient of the kernel projection detects this sum.
 [C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) uses such bits at a fixed determinant cost to prescribe logarithms on an interval with the same nonzero kernel.
 Under failure even the word problem need not compute the value or a rate of decay for the scaled tail.
 Look for an effective bound on this subclass using exact finite solutions, allowing constants depending on the individual square.
