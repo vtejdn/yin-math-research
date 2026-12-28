@@ -98,7 +98,11 @@ The example of C1135 rules out an argument relying only on the finite part of th
 
 [C2177](../claims/Yin_C_A2177_v1.md#decision-reviewed-plane-nullities) bounds the sum of squared nullities on an affine plane of scalar perturbations by one, counting higher orders along one arbitrary smooth jet at each point.
 For \(X+z+w g\) with \(m=2+|\operatorname{supp}X|\) and \(g\ne1\), at most three points can have nullity at least \(1/2-1/(1000m^2)\).
-Test whether the affiliated idempotent from two points of total nullity one gives a finite or bounded idempotent after splitting its cyclic denominator.
+The [module construction of C2178](../claims/Yin_C_A2178_v1.md#decision-reviewed-commensurator-resolutions) excludes two such points of total nullity one with both values nonzero whenever the commensurator of \(\langle g\rangle\) satisfies its finite resolution condition.
+For example this holds for locally virtually polycyclic commensurators.
+For a nonzero sum of \(m\) translated abelian fractions the lower bound \(2^{1-m}\) is independent of all degrees.
+The unresolved equality would give a kernel of a finite free map over the commensurator for which the resolution argument fails.
+Test whether one can resolve the actual summand after evaluation when the entire kernel has no finite projective resolution.
 The [example with torsion](../claims/Yin_C_A2177_v1.md#a-limit-on-forcing-more-singular-points) shows why even a square-zero relation cannot by itself supply a second singular point.
 
 Test whether coupling the finitely many comultiplication slices of $\Delta(D)$ with the domain-quotient first-moment identities of [C425](../claims/Yin_C_A0425_v1.md#decision-reviewed-first-order-tests) forces a proper support reduction on a minimal square-zero witness while separating both models of [C771](../claims/Yin_C_A0771_v1.md#decision-reviewed-two-models).

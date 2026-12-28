@@ -329,9 +329,9 @@ Thus the search for extra points in A0002 would need more than these hypotheses.
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Statement](#statement) | Plane pencils over finite von Neumann algebras with jets, the square-zero and four-point bounds, and the distinction between hypotheses. |
-| statement | [Coefficient fields](#consequences-over-a-coefficient-field) | Degree of a pair of singular coefficients under amenability. |
-| statement | [Example with torsion](#a-limit-on-forcing-more-singular-points) | A square-zero element with only the origin singular in all infinite-order directions. |
+| statement | [Statement](#statement) | Plane pencils over finite von Neumann algebras with jets, the square-zero and four-point bounds, the degree bounds under amenability and the isolated singular point in the example with torsion. |
+| argument | [Coefficient fields](#consequences-over-a-coefficient-field) | Degree of a pair of singular coefficients under amenability. |
+| argument | [Example with torsion](#a-limit-on-forcing-more-singular-points) | A square-zero element with only the origin singular in all infinite-order directions. |
 | argument | [Argument](#argument) | Plane curve filtration, local monomial ideals, rank estimates for the cross ratio, reduction on double cosets, idempotent and applications. |
 | dependency | [C378 v2](Yin_C_A0378_v2.md#decision-reviewed-infinite-square-zero-orbits) | Its finite scalar idempotent trace deduction and the support theorem adopted there, only for (3). |
 | dependency | [C1092](Yin_C_A1092_v1.md#decision-reviewed-exact-products) | The amenable finite kernel criterion, Følner limit and invariance under coefficient automorphisms. |
@@ -346,9 +346,9 @@ Thus the search for extra points in A0002 would need more than these hypotheses.
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Statement](#statement) | Plane pencils over finite von Neumann algebras with jets, the square-zero and four-point bounds, and the distinction between hypotheses. |
-| statement | [Coefficient fields](#consequences-over-a-coefficient-field) | Degree of a pair of singular coefficients under amenability. |
-| statement | [Example with torsion](#a-limit-on-forcing-more-singular-points) | A square-zero element with only the origin singular in all infinite-order directions. |
+| statement | [Statement](#statement) | Plane pencils over finite von Neumann algebras with jets, the square-zero and four-point bounds, the degree bounds under amenability and the isolated singular point in the example with torsion. |
+| argument | [Coefficient fields](#consequences-over-a-coefficient-field) | Degree of a pair of singular coefficients under amenability. |
+| argument | [Example with torsion](#a-limit-on-forcing-more-singular-points) | A square-zero element with only the origin singular in all infinite-order directions. |
 | argument | [Argument](#argument) | Plane curve filtration, local monomial ideals, rank estimates for the cross ratio, reduction on double cosets, idempotent and applications. |
 | dependency | [C378 v2](Yin_C_A0378_v2.md#decision-reviewed-infinite-square-zero-orbits) | Its finite scalar idempotent trace deduction and the support theorem adopted there, only for (3). |
 | dependency | [C1092](Yin_C_A1092_v1.md#decision-reviewed-exact-products) | The amenable finite kernel criterion, Følner limit and invariance under coefficient automorphisms. |
