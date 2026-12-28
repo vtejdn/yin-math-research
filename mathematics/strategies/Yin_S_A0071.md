@@ -15,7 +15,7 @@ author: Yin
 | --- | --- |
 | disposition | completed |
 | priority | The conditional projection law, free rank comparison and quotient reduction have independent reviews at the stated hypotheses. |
-| parent | [S69](Yin_S_A0069.md#route) |
+| parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
 

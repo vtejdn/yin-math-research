@@ -15,13 +15,14 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | Paused under paused S73 and completed S74 (with child S76 completed) after L137 and L138 established plurisubharmonic joint order for holomorphic norms, full star-norm equivalence on rationally convex supports, and uniform affine rank classification of commuting normal matrices; reopen only if non-rationally-convex compact supports arise in an active touchstone test. |
-| parent | [S74](Yin_S_A0074.md#route) |
+| priority | Paused under umbrella root Yin_S_A0050 (continuing paused S73 and completed S74, with S76 completed) after L137 and L138 established plurisubharmonic joint order for holomorphic norms, full star-norm equivalence on rationally convex supports, and uniform affine rank classification of commuting normal matrices; reopen only if non-rationally-convex compact supports arise in an active touchstone test. |
+| parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
+| predecessor | [Yin_S_A0073](Yin_S_A0073.md#route) | Continues the planar-area and normal-interpolation sideline of Yin_S_A0073 and Yin_S_A0074. |
 | feedback | [S55](Yin_S_A0055.md#route) | Normal spectral mapping is the benchmark for the joint law. A nonnormal approximation can have a different joint law. |
 | feedback | [S74](Yin_S_A0074.md#route) | [C951](../claims/Yin_C_A0951_v1.md#decision-reviewed-original-rank-class) can prescribe one coordinate at vanishing relative rank but that construction can break exact commutation. |
 | feedback | [S59](Yin_S_A0059.md#route) | Use [joint Brown spectral mapping](../claims/Yin_C_A0869_v1.md#a-measure-with-values-in-the-affiliated-algebra) before taking one-variable limits. |

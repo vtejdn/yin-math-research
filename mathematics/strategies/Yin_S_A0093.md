@@ -19,12 +19,13 @@ author: Yin
 | --- | --- |
 | disposition | completed |
 | priority | The maximal boundary is determined by the separable algebraic data. In the discrete case the contribution from averaging is computed exactly. |
-| parent | [S92](Yin_S_A0092.md#route) |
+| parent | [Yin_S_A0024](Yin_S_A0024.md#route) |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
+| predecessor | [Yin_S_A0092](Yin_S_A0092.md#route) | Derived directly from completed parent step Yin_S_A0092 under umbrella root Yin_S_A0024. |
 | feedback | [S83](Yin_S_A0083.md#route) | The convex decomposition of a tracial matrix rank is controlled by central projections of its completed regular ring. |
 | feedback | [S66](Yin_S_A0066.md#route) | Compare with actual matrix sizes over division rings under a finite initial denominator. |
 

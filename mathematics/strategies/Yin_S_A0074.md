@@ -16,7 +16,7 @@ author: Yin
 | --- | --- |
 | disposition | completed |
 | priority | Every lower potential with the required moment is attainable by perturbing the given matrices within their asymptotic rank class. |
-| parent | [S73](Yin_S_A0073.md#route) |
+| parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
 

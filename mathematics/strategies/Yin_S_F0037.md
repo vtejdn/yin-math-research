@@ -15,14 +15,19 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| parent | [Ordinary spectral shifts of cyclic linearizations of scalar polynomials](Yin_S_F0035.md#route) |
 | disposition | completed |
-| priority | Completed erased-entry observation substrategy establishing all three Wigner limits whenever every strict upper law has a fixed positive absolutely continuous component and diagonals have finite variance (Yin_C_F0186_v45). |
+| priority | Completed erased-entry observation strategy (derived from Yin_S_F0035) establishing all three Wigner limits whenever every strict upper law has a fixed positive absolutely continuous component and diagonals have finite variance (Yin_C_F0186_v45). |
+
+## Feedback and lineage
+
+| Relation | Source | Scope |
+| --- | --- | --- |
+| predecessor | [Yin_S_F0035](Yin_S_F0035.md#route) | Continuous-component erased-entry Wigner observation branch derived from Yin_S_F0035 and establishing F0012–F0014 limits under positive absolutely continuous strict upper laws (Yin_C_F0186_v45). |
 
 <a id="positive-continuous-components-and-arbitrary-diagonals"></a>
 ## Breakthrough Target and Mechanism
 
-As the continuous-component child of [Yin_S_F0035](Yin_S_F0035.md#route), this substrategy omits irregular upper entries and arbitrary finite-variance diagonals while retaining a macroscopic set of marked strict upper edges drawn from a fixed positive absolutely continuous component in each upper law ([Yin_L_F0070 v1](../ledger/Yin_L_F0070_v1.md#erased)).
+Derived from [Yin_S_F0035](Yin_S_F0035.md#route), this completed strategy omits irregular upper entries and arbitrary finite-variance diagonals while retaining a macroscopic set of marked strict upper edges drawn from a fixed positive absolutely continuous component in each upper law ([Yin_L_F0070 v1](../ledger/Yin_L_F0070_v1.md#erased)).
 Using grouped witnesses allowing singular drift ([Yin_C_F0186_v44](../claims/Yin_C_F0186_v44.md#witness)), observed-gradient bounds restricted to retained upper edges ([Yin_C_F0186_v44](../claims/Yin_C_F0186_v44.md#floor)), disjoint anchor extraction ([Yin_C_F0186_v45](../claims/Yin_C_F0186_v45.md#robust)), and rank-descent peeling of exceptional sites ([Yin_C_F0186_v45](../claims/Yin_C_F0186_v45.md#peel)), [Yin_C_F0186_v45](../claims/Yin_C_F0186_v45.md#statement) establishes full-sequence almost-sure Brown convergence (`F0012`) and the affine-pencil and scalar-polynomial determinant upper limits (`F0013`, `F0014`) for arbitrary finite-variance diagonals whenever every strict upper law has positive absolutely continuous mass.
 
 ## Central Obstruction and Key Open Points

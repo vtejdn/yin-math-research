@@ -16,12 +16,13 @@ author: Yin
 | --- | --- |
 | disposition | completed |
 | priority | Scalar ideal powers control all ranks on the curve. The local orders add on full matrices, and the curve calculation classifies field extensions in dimension at most one. |
-| parent | [S94](Yin_S_A0094.md#route) |
+| parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
+| predecessor | [Yin_S_A0094](Yin_S_A0094.md#route) | Derived directly from completed parent step Yin_S_A0094 under umbrella root Yin_S_A0050. |
 | feedback | [S91](Yin_S_A0091.md#route) | A central variable over a complete simple regular ring is controlled by its values over the center. |
 | feedback | [S96](Yin_S_A0096.md#route) | The terminal rank increments converge to the generic rank and give the losses of each order separately. |
 

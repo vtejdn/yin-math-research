@@ -16,12 +16,13 @@ author: Yin
 | --- | --- |
 | disposition | completed |
 | priority | Scalar normalization and compactness of rational projections characterize continuity of the unrestricted comparison at full free field realizations. |
-| parent | [S77](Yin_S_A0077.md#route) |
+| parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
+| predecessor | [Yin_S_A0077](Yin_S_A0077.md#route) | Derived directly from completed parent step Yin_S_A0077 under umbrella root Yin_S_A0050. |
 | feedback | [S76](Yin_S_A0076.md#route) | For normal matrices moving coefficients can find hidden algebraic sets. A free field admits no nonzero scalar of intermediate rank. |
 | feedback | [S50](Yin_S_A0050.md#route) | [C851](../claims/Yin_C_A0851_v1.md#uniform-control-on-rank-strata) uses a compact family of fixed free rank for logarithmic control. Approaching lower rank can require unbounded coefficient rescaling. |
 

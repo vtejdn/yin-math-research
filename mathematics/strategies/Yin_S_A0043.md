@@ -16,21 +16,21 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| parent | [Central-extension cocycle permanence over sofic quotients and the hyperlinear or linear-sofic boundary](Yin_S_A0022.md#route) |
 | disposition | paused |
-| priority | Paused under Yin_S_A0022 (with no subroutes) after C696, C697, C700, and C702 delivered finitely presented (and two-generator torsion-free) hyperlinear nonsofic groups with $D^\infty$ and mixed-product integral complex ranks while C707, C708, and C719 excluded coloring/tree-normalizer detection of the C467 involution. |
+| priority | Paused root route (decoupled from paused Yin_S_A0022, with no subroutes) after C696, C697, C700, and C702 delivered finitely presented (and two-generator torsion-free) hyperlinear nonsofic groups with $D^\infty$ and mixed-product integral complex ranks while C707, C708, and C719 excluded coloring/tree-normalizer detection of the C467 involution. |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
+| predecessor | [Yin_S_A0022](Yin_S_A0022.md#route) | Decoupled from Yin_S_A0022 after C696, C697, C700, and C702 settled two-generator torsion-free hyperlinear nonsofic $D^\infty$ and mixed-product integral complex ranks across A0001, A0005, A0007, and A0008. |
 | predecessor | [Yin_S_A0032](Yin_S_A0032.md#route) | Upgrades the finitely presented nonsofic diagonal separation of C590 to hyperlinear central-dyadic-line and torsion-free hyperlinear families. |
 | feedback | [Yin_S_A0038](Yin_S_A0038.md#route) | Demonstrates that the abelian sofic-radical restriction of finite-unitary ultraproducts fails for hyperlinear groups whose sofic radical is a nonabelian free product. |
 | feedback | [Yin_S_A0042](Yin_S_A0042.md#route) | Supplies hyperlinear examples with amalgamated edges inside the sofic radical where simultaneous wreath and direct-product determinant bounds hold by construction. |
 
 ## Breakthrough Target and Mechanism
 
-This paused substrategy of [Yin_S_A0022](Yin_S_A0022.md#route) constructed explicit finitely presented hyperlinear nonsofic groups satisfying $D^\infty$ and $\mathrm{EF}_p^\infty$ with central Prüfer $2$-subgroup sofic radical ([C696](../claims/Yin_C_A0696_v1.md#decision-reviewed-hyperlinear-family), [C697](../claims/Yin_C_A0697_v1.md#decision-reviewed-finite-presentations)), and lifted them via Property-(T) central products and dyadic congruence-lattice edge separation prior to restoring scaling letters to two-generator finitely presented **torsion-free hyperlinear nonsofic** groups whose sofic radical is a finite direct product of free groups and which satisfy both $D^\infty$ and complex strong Atiyah across all mixed products ([C700](../claims/Yin_C_A0700_v1.md#decision-reviewed-torsion-free-hyperlinear-family), [C702](../claims/Yin_C_A0702_v1.md#decision-reviewed-integral-ranks)).
+This paused strategy (derived from [Yin_S_A0022](Yin_S_A0022.md#route)) constructed explicit finitely presented hyperlinear nonsofic groups satisfying $D^\infty$ and $\mathrm{EF}_p^\infty$ with central Prüfer $2$-subgroup sofic radical ([C696](../claims/Yin_C_A0696_v1.md#decision-reviewed-hyperlinear-family), [C697](../claims/Yin_C_A0697_v1.md#decision-reviewed-finite-presentations)), and lifted them via Property-(T) central products and dyadic congruence-lattice edge separation prior to restoring scaling letters to two-generator finitely presented **torsion-free hyperlinear nonsofic** groups whose sofic radical is a finite direct product of free groups and which satisfy both $D^\infty$ and complex strong Atiyah across all mixed products ([C700](../claims/Yin_C_A0700_v1.md#decision-reviewed-torsion-free-hyperlinear-family), [C702](../claims/Yin_C_A0702_v1.md#decision-reviewed-integral-ranks)).
 
 ## Central Obstruction and Key Open Points
 

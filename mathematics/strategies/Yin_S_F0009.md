@@ -7,9 +7,7 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [R-diagonal and transport contract](../tasks/Yin_T_F0009_v1.md#contract) | Holomorphic R-diagonal positive-word evaluation, coefficient recognizability and bounded scalar reconstruction, with the unrestricted rational-L2 obstruction retained. |
-| [Expanded model contract](../tasks/Yin_T_F0001_v1.md#expanded-affiliated-and-boundedness-contract) | Historical selected model scope: Holomorphic recognizable-series theorem and unrestricted affiliated-L2 inverse obstruction; positive-word evaluation remains a separate test |
-| [General bounded-closure contract](../tasks/Yin_T_F0003_v1.md#contract) | Bounded scalar reconstruction component for holomorphic R-diagonal models; this general sufficient-condition contract does not cover the distinct rational L2 target |
+| [Yin_T_F0009_v1](../tasks/Yin_T_F0009_v1.md#contract) | Decide multivariable holomorphic R-diagonal positive-word evaluation, coefficient recognizability, and bounded scalar reconstruction while retaining the unrestricted rational-$L^2$ obstruction (`Yin_C_F0019`). |
 
 ## Route
 
@@ -17,7 +15,7 @@ author: Yin
 | --- | --- |
 | parent | [Structural Conditions for Analytic Rationality](Yin_S_F0007.md#route) |
 | disposition | active |
-| priority | Inherited model substrategy under Yin_T_F0009_v1 testing multivariable positive-word recognizability and bounded scalar reconstruction for free R-diagonal tuples. |
+| priority | Inherited model substrategy under Yin_T_F0009_v1 (carrying forward the R-diagonal boundedness scope from completed `Yin_T_F0001` and retired `Yin_T_F0003`) testing multivariable positive-word recognizability and bounded scalar reconstruction for free R-diagonal tuples. |
 
 <a id="s_f0009"></a>
 ## Breakthrough Target and Mechanism

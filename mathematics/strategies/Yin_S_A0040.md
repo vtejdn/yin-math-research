@@ -7,14 +7,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0008_v2](../tasks/Yin_T_A0008_v2.md#contract) | Determine what positive-cone projective-class and $p$-adic evaluation-faithfulness conditions beyond all-power modular stable finiteness force normalized finite-subgroup and coset ranks after C753-C755 separated $\mathrm{SF}_+^\infty$ from $D$ and $\mathrm{EF}^\infty$ (Branch 2). |
+| [Yin_T_A0008_v2](../tasks/Yin_T_A0008_v2.md#contract) | Analyze general-group converse sufficiency $\mathrm{EF}^\infty(G)\stackrel{?}{\Longrightarrow}\sigma(G)=0\stackrel{?}{\Longrightarrow}D^\infty(G)$ (`C1096`–`C1100` and `C1203`) and positive-cone projective-class normalization beyond $\mathrm{SF}_+^\infty$ in Branch 2 (complementing explicit `C755`/`C765` candidate-group evaluations in Yin_S_A0048). |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Active converse root for A0008 v2 Branch 2 (paired directly with Yin_S_A0048 after C753–C755 refuted $\mathrm{SF}_+^\infty\Longrightarrow D, \mathrm{EF}^\infty$ and Yin_S_A0046 completed): separate and decide the two converse implications $\mathrm{EF}^\infty(G)\stackrel{?}{\Longrightarrow}\sigma(G)=0$ and $\sigma(G)=0\stackrel{?}{\Longrightarrow}D^\infty(G)$ (C1096–C1097 and C1100) via the intrinsic multi-prime tight integral-frame rank-loss criterion of C1203 alongside positive-cone projective-class normalization beyond C757 and C758. |
+| priority | General-group converse sufficiency root for A0008 v2 Branch 2 (dividing labor cleanly with Yin_S_A0048, which tests $\mathrm{EF}_p$ on the explicit $\mathcal P<0$ punctured-triangle and central-extension candidates `C755` and `C765`): separate and decide the two general-group implications $\mathrm{EF}^\infty(G)\stackrel{?}{\Longrightarrow}\sigma(G)=0$ and $\sigma(G)=0\stackrel{?}{\Longrightarrow}D^\infty(G)$ (C1096–C1097 and C1100) via the intrinsic multi-prime tight integral-frame rank-loss criterion of C1203 alongside positive-cone projective-class normalization beyond C757 and C758. |
 
 ## Feedback and lineage
 
@@ -22,12 +22,13 @@ author: Yin
 | --- | --- | --- |
 | feedback | [Yin_S_A0037](Yin_S_A0037.md#route) | The converse test to $D^\infty\Longrightarrow\mathrm{SF}_+^\infty,\mathrm{EF}^\infty$ requires compatible Sylvester ranks across all direct powers in positive characteristic. |
 | feedback | [Yin_S_A0033](Yin_S_A0033.md#route) | Finite-line incidence deficits constrain positive-characteristic quotient ranks through finite-subgroup projective dimensions. |
+| feedback | [Yin_S_A0048](Yin_S_A0048.md#route) | Evaluates $\mathrm{EF}_p$ and algebraic $(1-z)$-localization directly on the explicit $\mathcal P<0$ candidate groups `C755` and `C765`, while Yin_S_A0040 governs general-group converse implications from $\mathrm{EF}^\infty(G)$ and $\sigma(G)=0$ to $D^\infty(G)$. |
 
 <a id="current-question"></a>
 <a id="the-remaining-test-on-finite-subgroups"></a>
 ## Breakthrough Target and Mechanism
 
-This main strategy (whose extension child [Yin_S_A0046](Yin_S_A0046.md#route) completed the $\mathrm{SF}_+^\infty$ separation and handed off un-enlarged base-group tests to promoted root [Yin_S_A0048](Yin_S_A0048.md#route)) governs Branch 2 of [Yin_T_A0008_v2](../tasks/Yin_T_A0008_v2.md#completion-criteria): characterizing what positive-characteristic and $p$-adic evaluation invariants force $D^\infty(G)$.
+This main strategy (whose extension child [Yin_S_A0046](Yin_S_A0046.md#route) completed the $\mathrm{SF}_+^\infty$ separation and handed off explicit candidate-group tests to promoted root [Yin_S_A0048](Yin_S_A0048.md#route)) governs the general-group sufficiency side of Branch 2 of [Yin_T_A0008_v2](../tasks/Yin_T_A0008_v2.md#completion-criteria): characterizing what positive-characteristic and $p$-adic evaluation invariants force $D^\infty(G)$.
 Under $\mathrm{SF}_+^\infty(G)$, tensor-power block conditioning and diagonal shifts extend projective states to multiplicative Sylvester matrix ranks across all powers $\overline{\mathbb F}_p[G^n]$ ([C650](../claims/Yin_C_A0650_v1.md#decision-reviewed-tensor-ranks), [C651](../claims/Yin_C_A0651_v1.md#decision-reviewed-common-quotient), [C662](../claims/Yin_C_A0662_v1.md#decision-reviewed-single-ring)), exclude $\mathrm{SF}_+^\infty$ on connected affine incidence groups where strict deficits survive every nontrivial image ([C652](../claims/Yin_C_A0652_v1.md#decision-reviewed-split-inclusions)–[C654](../claims/Yin_C_A0654_v1.md#decision-reviewed-enlargement)), transfer $\mathrm{SF}_+^\infty$ across site-deletion permutation actions and single all-power test overgroups ([C701](../claims/Yin_C_A0701_v1.md#decision-reviewed-finite-sets-of-sites), [C744 v2](../claims/Yin_C_A0744_v2.md#decision-reviewed-power-tests)), and reduce full finite-subgroup and coset rank normalization to Sylow $p$-subgroup averaging tests $r_1(\sum_{g\in U}g)=1/|U|$ ([C661](../claims/Yin_C_A0661_v1.md#decision-reviewed-sylow-norm), [C704](../claims/Yin_C_A0704_v1.md#hypotheses-giving-the-comparisons)) and integral-lift domination $\operatorname{rk}_G(I+pB)=k$ ([C738](../claims/Yin_C_A0738_v1.md#decision-reviewed-modular-inverses), [C742](../claims/Yin_C_A0742_v1.md#decision-reviewed-walk-weights)).
 
 [C1096](../claims/Yin_C_A1096_v1.md#decision-reviewed-moment-threshold) supplies a common exponent \(\sigma(G)\) for normalized positive moments of integral matrices congruent to the identity on the direct powers.
@@ -55,21 +56,19 @@ The remaining converse from evaluation faithfulness asks whether that qualitativ
 
 ## Central Obstruction and Key Open Points
 
-All-power modular stable finiteness $\mathrm{SF}_+^\infty(G)$ alone implies **neither** $D(G)$ **nor** $\mathrm{EF}^\infty(G)$:
+All-power modular stable finiteness $\mathrm{SF}_+^\infty(G)$ alone implies neither $D(G)$ nor $\mathrm{EF}^\infty(G)$:
 - Augmentation-weighted residual \(p\)-group ranks give \(\operatorname{rk}(g-1)\le z<1\) while keeping all finite-subgroup idempotents regular ([C660](../claims/Yin_C_A0660_v1.md#decision-reviewed-augmentation-path)).
   In [C755](../claims/Yin_C_A0755_v1.md#decision-reviewed-hyperbolic-examples) the word-hyperbolic diffuse groups \(H_p\) violate \(D\) and pass stable finiteness over every stably finite coefficient ring on all powers.
   The extensions \(W_p\) fail the inverse test at \(p\).
   The single two-generated finitely presented diffuse group there passes stable finiteness on all powers over all fields and fails the inverse test at every prime.
-  Whether \(H_p\) itself passes every evaluation test on its powers remains open.
+  Whether \(H_p\) itself passes every evaluation test on its powers remains open in [Yin_S_A0048](Yin_S_A0048.md#route).
 - Even localized $K_0$-freeness ($K_0(T)[1/p]\cong\mathbb Z[1/p]$) fails to prevent genuine projectives from representing negative multiples of the unit class before inverting $p$ ([C757](../claims/Yin_C_A0757_v1.md#the-projective-class-groups)), and polynomial-translate fraction localization over an abelian normal subgroup already creates properly infinite matrix units ([C758](../claims/Yin_C_A0758_v1.md#scalar-inverses-after-localization)).
 
 <a id="next-step-and-decision-conditions"></a>
 ## Next Discriminating Step and Decision Conditions
 
-1. **Decide $\mathrm{EF}^\infty(G)\stackrel{?}{\Longrightarrow}D^\infty(G)$ via un-enlarged base groups ([Yin_S_A0048](Yin_S_A0048.md#route)).**
-   Curtail attempts to derive normalized difference-rank sums from $\mathrm{SF}_+^\infty$ alone, and test with `Yin_S_A0048` whether $\mathrm{EF}^\infty$ already holds on an un-enlarged negative-determinant base or Property-(T) central-extension group of `C753`–`C756` and `C765` (which would refute $\mathrm{EF}^\infty\Longrightarrow D^\infty$ and complete the separation alternative of `A0008 v2` Branch 2).
-   In view of C1096 and C1097, treat separately the implications from evaluation faithfulness to \(\sigma(G)=0\) and from \(\sigma(G)=0\) to \(D^\infty(G)\).
-   For the second, test reductions beyond C1100, especially when neither a product of differences nor a kernel projection over the group ring is available.
+1. **Dissect general-group implications $\mathrm{EF}^\infty(G)\stackrel{?}{\Longrightarrow}\sigma(G)=0$ and $\sigma(G)=0\stackrel{?}{\Longrightarrow}D^\infty(G)$ (`C1096`–`C1097`, `C1100`, `C1203`; coordinated with explicit candidate tests in [Yin_S_A0048](Yin_S_A0048.md#route)).**
+   Curtail attempts to derive normalized difference-rank sums from $\mathrm{SF}_+^\infty$ alone; test whether qualitative evaluation faithfulness $\mathrm{EF}^\infty(G)$ forces $\sigma(G)=0$ or multi-prime tight-frame nonnegativity in [C1203](../claims/Yin_C_A1203_v1.md#decision-reviewed-integral-frames), and for $\sigma(G)=0\stackrel{?}{\Longrightarrow}D^\infty(G)$ test general matrix reductions beyond the triangular-lift class of [C1100](../claims/Yin_C_A1100_v1.md#decision-reviewed-triangular-lifts) when neither a product of differences nor a group-ring kernel projection is available.
 2. **Positive-cone projective-class plus integral-lift normalization ([C738](../claims/Yin_C_A0738_v1.md#decision-reviewed-modular-inverses), [C757](../claims/Yin_C_A0757_v1.md#statement)).**
    Determine what exact positive-cone projective-class condition combined with $\mathrm{EF}^\infty(G)$ enforces the Sylow and integral-lift rank bounds of `C661`, `C704`, and `C738` without losing difference-element normalization.
 

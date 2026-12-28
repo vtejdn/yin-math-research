@@ -18,12 +18,13 @@ author: Yin
 | --- | --- |
 | disposition | completed |
 | priority | The trace of the lifting obstruction gives the full differential span. Approximation of finite lists of vectors detects the algebraic closure of the coefficient field. |
-| parent | [S96](Yin_S_A0096.md#route) |
+| parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
+| predecessor | [Yin_S_A0096](Yin_S_A0096.md#route) | Derived directly from completed parent step Yin_S_A0096 under umbrella root Yin_S_A0050. |
 | feedback | [S69](Yin_S_A0069.md#route) | Coarse derivations respect both kernel projections. |
 | feedback | [S72](Yin_S_A0072.md#route) | Use the same ordinary finite-rank variables as in the inhomogeneous rank-one problem. |
 

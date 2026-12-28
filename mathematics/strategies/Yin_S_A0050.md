@@ -13,13 +13,14 @@ author: Yin
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | Coordinate first-order scalar-differential vanishing ($\mathrm dF(G)\stackrel{?}{=}0$), common-orbit product bounds, and rank-one commutator boundary exclusion (Touchstones `T1` and `T4`) on finitely generated torsion-free $\mathcal S_{\mathrm{fa}}(G)$ groups. |
 | [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Coordinate central rank decompositions, scalar-field extensions, and finite-rank commutator range separation comparing $D_G$ with $R_G$. |
 | [Yin_T_A0005_v1](../tasks/Yin_T_A0005_v1.md#contract) | Coordinate central tensor decompositions and extreme Taylor-lift denominator comparisons on bounded-torsion groups. |
+| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Coordinate positive-scale conditional submodularity and free-Itô liberation smoothing (Touchstone `T3`, completed on $[t_0,\infty)$ via Yin_S_A0063, C885, and C907) while static $t=0$ arithmetic bounds proceed in Yin_S_A0049. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | Paused as an umbrella root route (with all remaining children completed, superseded, or paused after promoting active A0001 and A0004 touchstone routes Yin_S_A0099 and Yin_S_A0072 to independent roots and pausing Yin_S_A0069 in reserve). A0009 v1 (C844) and A0009 v2 (Yin_S_A0100) coordination are complete, A0009 v4 adaptable base frameworks and coupled Atiyah-targeted tool spaces proceed in independent root Yin_S_A0109 (superseding A0009 v3 root Yin_S_A0104), and active group-ring attacks on Touchstones T1–T4 proceed directly in roots Yin_S_A0099, Yin_S_A0072, Yin_S_A0049, Yin_S_A0042, and Yin_S_A0002. Reopen only if cross-scale matrix-functional synthesis requires a shared umbrella outside those roots. |
+| priority | Paused as an umbrella root route (with all remaining children flattened to depth 1 and completed, superseded, or paused after promoting active A0001 and A0004 touchstone route Yin_S_A0099 to an independent root, pausing and consolidating Yin_S_A0072 into Yin_S_A0111, and pausing Yin_S_A0069 in reserve). A0009 v1 (C844) and A0009 v2 (Yin_S_A0100) coordination are complete, A0009 v4 adaptable base frameworks and coupled Atiyah-targeted tool spaces proceed in independent root Yin_S_A0109 (superseding A0009 v3 root Yin_S_A0104), and active group-ring attacks on Touchstones T1–T4 proceed directly in Yin_S_A0109–Yin_S_A0112, Yin_S_A0099, Yin_S_A0049, Yin_S_A0042, and Yin_S_A0002. Reopen only if cross-scale matrix-functional synthesis requires a shared umbrella outside those roots. |
 
 ## Feedback and lineage
 

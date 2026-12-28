@@ -17,12 +17,13 @@ author: Yin
 | --- | --- |
 | disposition | completed |
 | priority | Integral and complex rank denominators have the same exponential growth on powers of every fixed discrete group. |
-| parent | [S66](Yin_S_A0066.md#route) |
+| parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
+| predecessor | [Yin_S_A0066](Yin_S_A0066.md#route) | Derived directly from completed parent step Yin_S_A0066 under umbrella root Yin_S_A0050. |
 | feedback | [S24](Yin_S_A0024.md#route) | Alternation can determine a scalar on a nonzero projection even when it cannot invert the full determinant. Reuse a single auxiliary projection for all the copies of one rank. |
 | feedback | [S13](Yin_S_A0013.md#route) | The integral growth test of C799 detects nontrivial central projections in the torsion-free case. The new scalar transfer suggests extending that test across finite normal subgroups. Under Yin's authority the scope is this comparison and the direct implications for the associated tasks. |
 

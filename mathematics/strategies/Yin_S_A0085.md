@@ -18,7 +18,7 @@ author: Yin
 | --- | --- |
 | disposition | completed |
 | priority | Two fixed tests measure the finite indecomposable weights and control independent substitution with sharp exponents. |
-| parent | [S84](Yin_S_A0084.md#route) |
+| parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
 

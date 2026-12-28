@@ -7,9 +7,7 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [R-diagonal and transport contract](../tasks/Yin_T_F0009_v1.md#contract) | Analytic-transport hypotheses for rational L2 boundedness and bounded scalar reconstruction, with the projective-Jacobian and finite-rank boundaries retained. |
-| [Expanded model contract](../tasks/Yin_T_F0001_v1.md#expanded-affiliated-and-boundedness-contract) | Historical selected model scope: Projective-Jacobian bounded-dual transport and finite-rank obstruction; general rational reconstruction unresolved |
-| [General bounded-closure contract](../tasks/Yin_T_F0003_v1.md#contract) | Bounded scalar reconstruction component for analytic transport; the completed general sufficient-condition round leaves the general model question open and does not cover rational L2 boundedness |
+| [Yin_T_F0009_v1](../tasks/Yin_T_F0009_v1.md#contract) | Test analytic-transport hypotheses beyond Banach projective Jacobian invertibility (`Yin_C_F0018`) for rational $L^2$ boundedness and bounded scalar reconstruction on nonrational perturbations of semicircular tuples. |
 
 ## Route
 
@@ -17,7 +15,13 @@ author: Yin
 | --- | --- |
 | parent | [Structural Conditions for Analytic Rationality](Yin_S_F0007.md#route) |
 | disposition | active |
-| priority | Inherited model substrategy under Yin_T_F0009_v1 testing rational L2 boundedness and bounded scalar reconstruction under small invertible analytic free transports of semicircular tuples. |
+| priority | Inherited model substrategy under Yin_T_F0009_v1 (superseding birational baseline Yin_S_F0003 and carrying forward the analytic-transport scope from completed `Yin_T_F0001` and retired `Yin_T_F0003`) testing rational $L^2$ boundedness and bounded scalar reconstruction under small invertible analytic free transports of semicircular tuples. |
+
+## Feedback and lineage
+
+| Relation | Source | Scope |
+| --- | --- | --- |
+| predecessor | [Yin_S_F0003](Yin_S_F0003.md#route) | Extends birational dual-system generator-change transfers (`Yin_C_F0006`) to small invertible nonrational analytic free transports (`GS14-U001` and `Yin_C_F0018`). |
 
 <a id="s_f0010"></a>
 ## Breakthrough Target and Mechanism

@@ -16,12 +16,13 @@ author: Yin
 | --- | --- |
 | disposition | completed |
 | priority | Central powers give a lower bound with an exact order. Finite neighborhoods recover all primary ranks over Noetherian parameters. |
-| parent | [S91](Yin_S_A0091.md#route) |
+| parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
+| predecessor | [Yin_S_A0091](Yin_S_A0091.md#route) | Derived directly from completed parent step Yin_S_A0091 under umbrella root Yin_S_A0050. |
 | feedback | [S93](Yin_S_A0093.md#route) | The probability description of maximal field extensions suggests looking for probability measures even before maximality. |
 | feedback | [S88](Yin_S_A0088.md#route) | For one commuting operator the chain lengths are additional data at a scalar point. |
 | feedback | [S81](Yin_S_A0081.md#route) | The dimensions of finite projected equations can be applied on subquotients of a finite filtration. |

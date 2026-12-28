@@ -7,14 +7,20 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_F0001_v1](../tasks/Yin_T_F0001_v1.md#yin_t_f0001) | Transfer bounded scalar finite-rank rationality criteria across generator tuples via dual-system bijections; proved coordinatewise Möbius, polynomial-shear, and affine-linear transfers remain valid while further exploration is paused after goal resolution. |
+| [Yin_T_F0001_v1](../tasks/Yin_T_F0001_v1.md#yin_t_f0001) | Transfer bounded scalar finite-rank rationality criteria across generator tuples via dual-system bijections; proved coordinatewise Möbius, polynomial-shear, and affine-linear transfers stand as baseline special cases while broader transport questions were superseded by Yin_S_F0010 and Yin_S_F0007. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Paused after resolution of Yin_T_F0001_v1; proved generator-change families in Yin_C_F0006 stand as baseline special cases. |
+| disposition | superseded |
+| priority | Superseded by Yin_S_F0010 and Yin_S_F0007 under Yin_T_F0009_v1 after completion of Yin_T_F0001; proved birational generator-change families in Yin_C_F0006 stand as baseline results. |
+
+## Feedback and lineage
+
+| Relation | Source | Scope |
+| --- | --- | --- |
+| feedback | [Yin_S_F0010](Yin_S_F0010.md#route) | Extends generator-change analysis beyond birational dual-system bijections to invertible analytic free transports under Yin_T_F0009_v1. |
 
 <a id="s_f0003"></a>
 ## Breakthrough Target and Mechanism
@@ -29,8 +35,8 @@ General analytic transports or norm-convergent infinite Jacobian series need not
 
 ## Next Discriminating Step and Decision Conditions
 
-Keep this route paused unless an active model Task requires testing a concrete birational substitution whose inverse and dual Jacobian both admit bounded finite right-multiplier formulas.
-Route nonrational analytic perturbations instead through [Yin_S_F0010](Yin_S_F0010.md#route) under [Yin_T_F0009_v1](../tasks/Yin_T_F0009_v1.md#contract).
+No further work proceeds on this superseded birational transfer route.
+Route all nonrational analytic free-transport boundedness questions through [Yin_S_F0010](Yin_S_F0010.md#route) and [Yin_S_F0007](Yin_S_F0007.md#route) under [Yin_T_F0009_v1](../tasks/Yin_T_F0009_v1.md#contract).
 
 ## Evidence Pointers
 

@@ -15,12 +15,13 @@ author: Yin
 | --- | --- |
 | disposition | completed |
 | priority | Classical and free sum tests, equivariant weights and the single-density estimate hold for finite tracial states. |
-| parent | [S61](Yin_S_A0061.md#route) |
+| parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
+| predecessor | [Yin_S_A0061](Yin_S_A0061.md#route) | Derived directly from completed parent step Yin_S_A0061 under umbrella root Yin_S_A0050. |
 | feedback | [S60](Yin_S_A0060.md#route) | The conditional resolvent estimate supplies a way to remove the auxiliary probability space after a random compression. |
 | feedback | [S55](Yin_S_A0055.md#route) | The commutative test is factorization of maps to measurable functions, including an invariant weight. |
 

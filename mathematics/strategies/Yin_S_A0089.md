@@ -16,12 +16,13 @@ author: Yin
 | --- | --- |
 | disposition | completed |
 | priority | Stationarity within the rank-complete ring eliminates the purely transcendental part from every abstract kernel comparison. |
-| parent | [S88](Yin_S_A0088.md#route) |
+| parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
+| predecessor | [Yin_S_A0088](Yin_S_A0088.md#route) | Derived directly from completed parent step Yin_S_A0088 under umbrella root Yin_S_A0050. |
 | feedback | [S80](Yin_S_A0080.md#route) | [C976](../claims/Yin_C_A0976_v1.md#a-first-variation) detects a possible rank increase. A change of variable that witnesses it may itself have full rank. |
 | feedback | [S66](Yin_S_A0066.md#route) | The division ring argument of [C898](../claims/Yin_C_A0898_v1.md#how-many-copies-can-be-generated) uses the action on a finite list of independent vectors. |
 | feedback | [S83](Yin_S_A0083.md#route) | The projection comparison of [C991](../claims/Yin_C_A0991_v1.md#central-projections-and-comparison-inside-the-closure) uses rank completeness. Its central cuts need not see all measurable functions of the center. |

@@ -7,14 +7,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_F0001_v1](../tasks/Yin_T_F0001_v1.md#yin_t_f0001) | Construct a non-semicircular normal model where finite-rank dual commutators yield a finite-dimensional residual space and bounded scalar rational realization; paused upon goal resolution and succeeded by Yin_S_F0007. |
+| [Yin_T_F0001_v1](../tasks/Yin_T_F0001_v1.md#yin_t_f0001) | Construct a non-semicircular normal model where finite-rank dual commutators yield a finite-dimensional residual space and bounded scalar rational realization; superseded upon Yin_T_F0001 completion by Yin_S_F0007. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Paused model-specific predecessor under Yin_T_F0001_v1; broader structural residual and regularity coordination now proceeds in Yin_S_F0007. |
+| disposition | superseded |
+| priority | Superseded model-specific predecessor under completed Yin_T_F0001; structural residual, Haagerup-bound, and differential-regularity coordination now proceeds in Yin_S_F0007 and Yin_S_F0008–Yin_S_F0010. |
 
 <a id="s_f0004"></a>
 ## Breakthrough Target and Mechanism
@@ -28,7 +28,7 @@ Moreover, holomorphic polynomials fail totality in general normal models (such a
 
 ## Next Discriminating Step and Decision Conditions
 
-Keep this initial single-model record paused; direct all structural residual, Haagerup-bound, $q$-Gaussian, holomorphic $R$-diagonal, and analytic-transport model work through its active successor [Yin_S_F0007](Yin_S_F0007.md#route) and focused routes [Yin_S_F0008](Yin_S_F0008.md#route)–[Yin_S_F0010](Yin_S_F0010.md#route).
+No further work proceeds on this superseded single-model record; direct all structural residual, Haagerup-bound, $q$-Gaussian, holomorphic R-diagonal, and analytic-transport model work through its active successor [Yin_S_F0007](Yin_S_F0007.md#route) and focused routes [Yin_S_F0008](Yin_S_F0008.md#route)–[Yin_S_F0010](Yin_S_F0010.md#route).
 
 ## Evidence Pointers
 

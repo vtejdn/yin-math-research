@@ -19,12 +19,13 @@ author: Yin
 | --- | --- |
 | disposition | completed |
 | priority | A single coefficient derivation gives the maximality criterion on all matrices. Its tracial defect identifies the entire space spanned by differentials of the rank field. |
-| parent | [S95](Yin_S_A0095.md#route) |
+| parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
+| predecessor | [Yin_S_A0095](Yin_S_A0095.md#route) | Derived directly from completed parent step Yin_S_A0095 under umbrella root Yin_S_A0050. |
 | feedback | [S92](Yin_S_A0092.md#route) | The greatest lift fixing the algebraic part has a formula by specialization. |
 | feedback | [S94](Yin_S_A0094.md#route) | A high order neighborhood at a fixed point can approach a more general rank. |
 | feedback | [S50](Yin_S_A0050.md#route) | The first singular variation measures the actual map from the kernel to the cokernel. |

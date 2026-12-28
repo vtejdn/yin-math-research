@@ -15,12 +15,13 @@ author: Yin
 | --- | --- |
 | disposition | completed |
 | priority | The two tests recover the first-moment resolution, optimal metric and the matrix calculus. |
-| parent | [S55](Yin_S_A0055.md#route) |
+| parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
+| predecessor | [Yin_S_A0055](Yin_S_A0055.md#route) | Derived directly from completed parent step Yin_S_A0055 under umbrella root Yin_S_A0050. |
 | feedback | [S56](Yin_S_A0056.md#route) | The Brown atom can strictly exceed all generalized kernel counts. Find a spectral condition preventing the loss. |
 | feedback | [S53](Yin_S_A0053.md#route) | Test whether a positive scalar mass bound controls the full operator-valued measure. |
 

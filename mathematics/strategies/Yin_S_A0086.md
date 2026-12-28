@@ -16,7 +16,7 @@ author: Yin
 | --- | --- |
 | disposition | completed |
 | priority | A compressed linear constraint determines the support. Its dual uses a positive spectral part in the prescribed corner. |
-| parent | [S81](Yin_S_A0081.md#route) |
+| parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
 

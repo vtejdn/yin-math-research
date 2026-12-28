@@ -16,7 +16,7 @@ author: Yin
 | --- | --- |
 | disposition | completed |
 | priority | The same unrestricted relative coefficients in every fixed size of the original affine test characterize simultaneous identification for commuting normal matrices. |
-| parent | [S75](Yin_S_A0075.md#route) |
+| parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
 

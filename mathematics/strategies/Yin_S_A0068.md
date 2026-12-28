@@ -15,12 +15,13 @@ author: Yin
 | --- | --- |
 | disposition | completed |
 | priority | Both partial traces, the actual ranks and the operator of harmonic inner products are recovered. A polynomial column gives a simultaneous fixed-size test. |
-| parent | [S65](Yin_S_A0065.md#route) |
+| parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
+| predecessor | [Yin_S_A0065](Yin_S_A0065.md#route) | Derived directly from completed parent step Yin_S_A0065 under umbrella root Yin_S_A0050. |
 | feedback | [S52](Yin_S_A0052.md#route) | The regular two-sided Fox map is the diagonal copy of the one-sided cocycle map after unitary changes of variables. Test a whole quotient by inner directions. |
 | feedback | [S61](Yin_S_A0061.md#route) | Pairing the first free letter gives two covariance recursions. Use the distribution of word lengths and the harmonic representative to compute both. |
 

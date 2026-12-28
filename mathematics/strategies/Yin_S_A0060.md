@@ -15,12 +15,13 @@ author: Yin
 | --- | --- |
 | disposition | completed |
 | priority | A uniform bound on the individual upper tails suffices for arbitrary subgroups, and one symmetric walk suffices for countable groups. |
-| parent | [S59](Yin_S_A0059.md#route) |
+| parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
+| predecessor | [Yin_S_A0059](Yin_S_A0059.md#route) | Derived directly from completed parent step Yin_S_A0059 under umbrella root Yin_S_A0050. |
 | feedback | [S58](Yin_S_A0058.md#route) | A bound in measure can hold far beyond the finite tracial cost range. |
 | feedback | [S55](Yin_S_A0055.md#route) | In the commuting case the group of all spectral signs admits invariant averages. Use them to test continuity of the simple integral. |
 

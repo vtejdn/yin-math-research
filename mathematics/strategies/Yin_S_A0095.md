@@ -19,12 +19,13 @@ author: Yin
 | --- | --- |
 | disposition | completed |
 | priority | Every rank over the original tracial rank transfers with its order to the central parameters. One free unitary gives a test for a single coefficient conjugate. |
-| parent | [S94](Yin_S_A0094.md#route) |
+| parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
+| predecessor | [Yin_S_A0094](Yin_S_A0094.md#route) | Derived directly from completed parent step Yin_S_A0094 under umbrella root Yin_S_A0050. |
 | feedback | [S93](Yin_S_A0093.md#route) | Maximal extensions of an extreme rank have already been classified. |
 | feedback | [S90](Yin_S_A0090.md#route) | The completed regular ring detects the scalar field of the original rank. |
 | feedback | [S81](Yin_S_A0081.md#route) | Use a coproduct over the original algebra to compare formulas on arbitrary left modules. |

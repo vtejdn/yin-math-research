@@ -16,7 +16,7 @@ author: Yin
 | --- | --- |
 | disposition | completed |
 | priority | The central tests determine and realize all ranks, with exact distances and a criterion for normal realization. |
-| parent | [S87](Yin_S_A0087.md#route) |
+| parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
 

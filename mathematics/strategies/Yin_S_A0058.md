@@ -15,12 +15,13 @@ author: Yin
 | --- | --- |
 | disposition | completed |
 | priority | The common cost, its deterministic sampling for commuting families and the sharp threshold for individual word tests have been determined. |
-| parent | [S57](Yin_S_A0057.md#route) |
+| parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
+| predecessor | [Yin_S_A0057](Yin_S_A0057.md#route) | Derived directly from completed parent step Yin_S_A0057 under umbrella root Yin_S_A0050. |
 | feedback | [S55](Yin_S_A0055.md#route) | Recover the usual joint spectral theorem when the original metric has cost one and the coordinates commute. |
 | feedback | [S53](Yin_S_A0053.md#route) | Compare a variational bound from scalar pairings with the actual Hilbert space geometry of a whole family. |
 

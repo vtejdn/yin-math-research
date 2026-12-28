@@ -15,12 +15,13 @@ author: Yin
 | --- | --- |
 | disposition | completed |
 | priority | The two obstructions, the unstarred polynomial test and the extension to measurable matrices are established. |
-| parent | [S55](Yin_S_A0055.md#route) |
+| parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
+| predecessor | [Yin_S_A0055](Yin_S_A0055.md#route) | Derived directly from completed parent step Yin_S_A0055 under umbrella root Yin_S_A0050. |
 | feedback | [S58](Yin_S_A0058.md#route) | The least finite tracial cost can fail to exist even when one common metric has all moments of order below two. |
 | feedback | [S57](Yin_S_A0057.md#route) | Keep the first moment requirement with integrals taken in measure. Test how much of the spectral measure remains intrinsic. |
 

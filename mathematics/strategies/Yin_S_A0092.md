@@ -21,12 +21,13 @@ author: Yin
 | --- | --- |
 | disposition | completed |
 | priority | Two free factors give an equivalence for marked convergence. Individual numerical recovery uses a fixed enlargement without direct powers of the input. |
-| parent | [S90](Yin_S_A0090.md#route) |
+| parent | [Yin_S_A0024](Yin_S_A0024.md#route) |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
+| predecessor | [Yin_S_A0090](Yin_S_A0090.md#route) | Derived directly from completed parent step Yin_S_A0090 under umbrella root Yin_S_A0024. |
 | feedback | [S24](Yin_S_A0024.md#route) | [C458](../claims/Yin_C_A0458_v1.md#statement) uses spatial products of a number of models depending on the scalar parameters. |
 | feedback | [S81](Yin_S_A0081.md#route) | Use the equality of vertex and graph computations in the reverse implication. |
 

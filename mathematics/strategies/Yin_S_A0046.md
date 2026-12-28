@@ -14,9 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| parent | [Projective states and ranks on all direct powers in positive characteristic](Yin_S_A0040.md#route) |
 | disposition | completed |
-| priority | Completed all-power stable-finiteness extension construction refuting $\mathrm{SF}_+^\infty\Longrightarrow D, \mathrm{EF}^\infty$ via C753-C755; remaining un-sheared base-group $\mathrm{EF}^\infty$-versus-$D^\infty$ and pre-shear logarithm-scaling obligations (D96 and D100) proceed in promoted root Yin_S_A0048 (with all-modulus presentation route Yin_S_A0047 decoupled as a paused root). |
+| priority | Completed all-power stable-finiteness extension construction (derived from Yin_S_A0040) refuting $\mathrm{SF}_+^\infty\Longrightarrow D, \mathrm{EF}^\infty$ via C753-C755; remaining un-sheared base-group $\mathrm{EF}^\infty$-versus-$D^\infty$ and pre-shear logarithm-scaling obligations (D96 and D100) proceed in promoted root Yin_S_A0048 (with all-modulus presentation route Yin_S_A0047 decoupled as a paused root). |
 
 ## Feedback and lineage
 
@@ -31,7 +30,7 @@ author: Yin
 <a id="simultaneous-moduli"></a>
 ## Breakthrough Target and Mechanism
 
-This completed substrategy of [Yin_S_A0040](Yin_S_A0040.md#route) constructs modular rank-compression extensions preserving all-power stable finiteness $\mathrm{SF}_+^\infty$ across every prime field.
+This completed strategy (derived from [Yin_S_A0040](Yin_S_A0040.md#route) and succeeded on un-sheared base groups by [Yin_S_A0048](Yin_S_A0048.md#route)) constructs modular rank-compression extensions preserving all-power stable finiteness $\mathrm{SF}_+^\infty$ across every prime field.
 Combining strict walk-weight width deficits ([C740](../claims/Yin_C_A0740_v1.md#decision-reviewed-explicit-pivot)–[C743](../claims/Yin_C_A0743_v1.md#decision-reviewed-diffuse-lifts)) and all-modulus presentations ([C745](../claims/Yin_C_A0745_v1.md#decision-reviewed-all-moduli), [C750](../claims/Yin_C_A0750_v1.md#decision-reviewed-simultaneous-presentation)) with retractive incidence presentations whose omitted triangle words generate a free abelian ([C753](../claims/Yin_C_A0753_v1.md#decision-reviewed-stable-counterexample)) or free ([C754](../claims/Yin_C_A0754_v1.md#decision-reviewed-free-kernel), [C755](../claims/Yin_C_A0755_v1.md#decision-reviewed-hyperbolic-examples)) normal subgroup separated by augmentation-ideal powers over a residually finite matrix quotient, this route **refuted** $\mathrm{SF}_+^\infty(G)\Longrightarrow D(G)$ and $\mathrm{SF}_+^\infty(G)\Longrightarrow\mathrm{EF}^\infty(G)$ even on two-generated finitely presented torsion-free diffuse hyperbolic groups, settling the $\mathrm{SF}_+^\infty$ separation in Branch 2 of [Yin_T_A0008_v2](../tasks/Yin_T_A0008_v2.md#completion-criteria).
 
 ## Central Obstruction and Key Open Points

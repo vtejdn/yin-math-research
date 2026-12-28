@@ -16,12 +16,13 @@ author: Yin
 | --- | --- |
 | disposition | completed |
 | priority | Positive time, the finite order calculation, the uniform scale comparison and the two calibrations have independent checks. |
-| parent | [S61](Yin_S_A0061.md#route) |
+| parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
+| predecessor | [Yin_S_A0061](Yin_S_A0061.md#route) | Derived directly from completed parent step Yin_S_A0061 under umbrella root Yin_S_A0050. |
 | feedback | [S35](Yin_S_A0035.md#route) | On 20 December 2026 the new two-kernel calculation of A0009 suggested a group-independent estimate for the entire positive-time part of the free unitary Brownian interpolation. Yin authorized taking over corresponding strategies on a possible substantial advance. The current scope is this estimate and its implications for the initial-time limit. |
 | feedback | [S56](Yin_S_A0056.md#route) | Quantitative decay of the small singular mass should bound the order at which the dimensions of initial vectors stabilize. |
 

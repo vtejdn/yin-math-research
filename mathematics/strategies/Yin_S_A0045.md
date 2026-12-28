@@ -18,14 +18,14 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| parent | [Heights of subspaces and actions on a group with the determinant bound](Yin_S_A0041.md#route) |
 | disposition | paused |
-| priority | Paused under Yin_S_A0041 (with no subroutes) after C724, C725, and C728 completed single-group $D(G)$ rational-filtration equality on all abelian subgroups and amenable quotients modulo $S(G)$; reopen only when a concrete test group presents a nonabelian locally virtually abelian subgroup inside $S(G)$. |
+| priority | Paused root route (decoupled from Yin_S_A0041 across A0001, A0003, and A0005–A0008, with no subroutes) after C724, C725, and C728 completed single-group $D(G)$ rational-filtration equality on all abelian subgroups and amenable quotients modulo $S(G)$; reopen only when a concrete test group presents a nonabelian locally virtually abelian subgroup inside $S(G)$. |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
+| predecessor | [Yin_S_A0041](Yin_S_A0041.md#route) | Applies single-group $D(G)$ subspace heights (C676) to abelian and sofic-kernel-amenable subgroup filtration equality across A0001, A0003, and A0005–A0008. |
 | predecessor | [Yin_S_A0044](Yin_S_A0044.md#route) | Separates single-group $D(G)$ lattice-height polynomial selection from the individual-determinant-class descent retained in Yin_S_A0044. |
 | feedback | [Yin_S_A0002](Yin_S_A0002.md#route) | Supplies edge-filtration agreement under single-vertex $D(V)$ even when the edge is invisible in finite quotients. |
 | feedback | [Yin_S_A0013](Yin_S_A0013.md#route) | Extends Haar spectral distribution on commuting projections (C711) to full rational-filtration equality on abelian subgroups with arbitrary torsion. |
@@ -34,7 +34,7 @@ author: Yin
 <a id="the-remaining-subgroup-question"></a>
 ## Breakthrough Target and Mechanism
 
-This paused substrategy of [Yin_S_A0041](Yin_S_A0041.md#route) uses single-group $D(G)$ subspace heights ([C676](../claims/Yin_C_A0676_v1.md#statement))—where the last recurrence row can carry arbitrary frequencies and coefficient sizes at zero height penalty ([C710](../claims/Yin_C_A0710_v1.md#decision-reviewed-abelian-functions))—together with companion-matrix exponential root-weight equality ([C721](../claims/Yin_C_A0721_v1.md#decision-reviewed-root-weights)–[C723](../claims/Yin_C_A0723_v1.md#decision-reviewed-second-approximation)) and common-supremum joint tracial limits ([C726](../claims/Yin_C_A0726_v1.md#decision-reviewed-tracial-limits), [C727](../claims/Yin_C_A0727_v1.md#decision-reviewed-common-supremum), [C729](../claims/Yin_C_A0729_v1.md#decision-reviewed-minimax)) to prove from single-copy $D(G)$ alone (with no $D(G^2)$ or $D(G*_A G)$ premise) that rational-filtration equality holds across every abelian subgroup $A\le G$ with arbitrary torsion ([C724](../claims/Yin_C_A0724_v1.md#decision-reviewed-arbitrary-torsion)), every conjugation-stable coefficient field $K\subseteq\mathbb C$ ([C725](../claims/Yin_C_A0725_v1.md#decision-reviewed-changes-of-field)), and every subgroup $H\le G$ with $H/(H\cap S(G))$ amenable and $H\cap S(G)$ virtually abelian ([C728](../claims/Yin_C_A0728_v1.md#decision-reviewed-sofic-kernel)).
+This paused strategy (derived from [Yin_S_A0041](Yin_S_A0041.md#route)) uses single-group $D(G)$ subspace heights ([C676](../claims/Yin_C_A0676_v1.md#statement))—where the last recurrence row can carry arbitrary frequencies and coefficient sizes at zero height penalty ([C710](../claims/Yin_C_A0710_v1.md#decision-reviewed-abelian-functions))—together with companion-matrix exponential root-weight equality ([C721](../claims/Yin_C_A0721_v1.md#decision-reviewed-root-weights)–[C723](../claims/Yin_C_A0723_v1.md#decision-reviewed-second-approximation)) and common-supremum joint tracial limits ([C726](../claims/Yin_C_A0726_v1.md#decision-reviewed-tracial-limits), [C727](../claims/Yin_C_A0727_v1.md#decision-reviewed-common-supremum), [C729](../claims/Yin_C_A0729_v1.md#decision-reviewed-minimax)) to prove from single-copy $D(G)$ alone (with no $D(G^2)$ or $D(G*_A G)$ premise) that rational-filtration equality holds across every abelian subgroup $A\le G$ with arbitrary torsion ([C724](../claims/Yin_C_A0724_v1.md#decision-reviewed-arbitrary-torsion)), every conjugation-stable coefficient field $K\subseteq\mathbb C$ ([C725](../claims/Yin_C_A0725_v1.md#decision-reviewed-changes-of-field)), and every subgroup $H\le G$ with $H/(H\cap S(G))$ amenable and $H\cap S(G)$ virtually abelian ([C728](../claims/Yin_C_A0728_v1.md#decision-reviewed-sofic-kernel)).
 
 ## Central Obstruction and Key Open Points
 

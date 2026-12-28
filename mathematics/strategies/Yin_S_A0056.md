@@ -15,12 +15,13 @@ author: Yin
 | --- | --- |
 | disposition | completed |
 | priority | The analytic count, classical test and two limiting obstructions are established. |
-| parent | [S55](Yin_S_A0055.md#route) |
+| parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
+| predecessor | [Yin_S_A0055](Yin_S_A0055.md#route) | Derived directly from completed parent step Yin_S_A0055 under umbrella root Yin_S_A0050. |
 | feedback | [S54](Yin_S_A0054.md#route) | A change of joint trace can preserve extensive observations on one finite presentation. Ask whether it can preserve even the whole division rank while changing an analytic multiplicity. |
 | feedback | [S53](Yin_S_A0053.md#route) | The distinction between small mass and logarithmic mass suggests a gap between kernel and Riesz counts. |
 

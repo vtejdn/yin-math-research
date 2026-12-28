@@ -16,12 +16,13 @@ author: Yin
 | --- | --- |
 | disposition | completed |
 | priority | Every extra obstruction to attaining the Haar ranks on given conjugacy classes is detected by a linear or quadratic test. |
-| parent | [S81](Yin_S_A0081.md#route) |
+| parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
+| predecessor | [Yin_S_A0081](Yin_S_A0081.md#route) | Derived directly from completed parent step Yin_S_A0081 under umbrella root Yin_S_A0050. |
 | feedback | [S86](Yin_S_A0086.md#route) | [C1004](../claims/Yin_C_A1004_v1.md#decision-reviewed-prescribed-support) gives simultaneous finite alternating tests by conjugating in a subalgebra, with arbitrary outside coefficients. |
 | feedback | [S85](Yin_S_A0085.md#route) | [C1000](../claims/Yin_C_A1000_v1.md#the-calculation-on-blocks) identifies the generic residual of an independent matrix pair. Check what replaces independence when the coefficients and unitary commute over a common center. |
 | feedback | [S80](Yin_S_A0080.md#route) | [C975](../claims/Yin_C_A0975_v1.md#unitary-tuples) supplies the simultaneous rank comparison. Here the conjugating variables must stay in their individual subalgebras. |

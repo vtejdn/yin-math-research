@@ -16,12 +16,13 @@ author: Yin
 | --- | --- |
 | disposition | completed |
 | priority | Every polynomial rank on the center extends uniquely, and the complete regular extension is compatible with every tower of fields. |
-| parent | [S89](Yin_S_A0089.md#route) |
+| parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
+| predecessor | [Yin_S_A0089](Yin_S_A0089.md#route) | Derived directly from completed parent step Yin_S_A0089 under umbrella root Yin_S_A0050. |
 | feedback | [S90](Yin_S_A0090.md#route) | The single-group application needs a theorem that can be iterated over fields of definition. |
 | feedback | [S81](Yin_S_A0081.md#route) | Test the combination of two ranks over a common subring when one side has been completed. |
 

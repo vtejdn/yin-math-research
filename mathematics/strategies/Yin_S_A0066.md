@@ -19,12 +19,13 @@ author: Yin
 | --- | --- |
 | disposition | completed |
 | priority | The central test alone gives maximal specialization. Central zero sets and field extensions describe the finite stages of the larger ring. |
-| parent | [S65](Yin_S_A0065.md#route) |
+| parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
+| predecessor | [Yin_S_A0065](Yin_S_A0065.md#route) | Derived directly from completed parent step Yin_S_A0065 under umbrella root Yin_S_A0050. |
 | feedback | [S13](Yin_S_A0013.md#route) | A bound on the nilpotence index over the smaller field does not by itself control the translates used in C783 over the larger field. |
 | feedback | [S24](Yin_S_A0024.md#route) | On 20 December 2026 the search for an atom invisible over the original coefficient field gave a way to test it by stacking many copies of one solution space. Under Yin's authority to take over strategies on a possible substantial advance, the present work addresses this scalar extension step and its direct consequences. |
 

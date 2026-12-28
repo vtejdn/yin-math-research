@@ -15,12 +15,13 @@ author: Yin
 | --- | --- |
 | disposition | completed |
 | priority | The comparison separates normal extension from weak containment. A triangular extension implements continuous derivatives and the star case gives a central projection. |
-| parent | [S60](Yin_S_A0060.md#route) |
+| parent | [Yin_S_A0050](Yin_S_A0050.md#route) |
 
 ## Feedback and lineage
 
 | Relation | Source | Scope |
 | --- | --- | --- |
+| predecessor | [Yin_S_A0060](Yin_S_A0060.md#route) | Derived directly from completed parent step Yin_S_A0060 under umbrella root Yin_S_A0050. |
 | feedback | [S55](Yin_S_A0055.md#route) | Use the classical implication from absolute continuity to convergence in measure as a test of the choice of spectrum. |
 | feedback | [S54](Yin_S_A0054.md#route) | Bounded tests at the regular representation can miss a faithful fractional rank. Identify a separating observable requiring neither fixed matrix bounds on all the input probes nor access to adjoints of the target marks. |
 
