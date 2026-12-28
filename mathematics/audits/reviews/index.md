@@ -2118,6 +2118,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2139](Yin_R_A2139_v1.md) | Injectivity and lower bounds on a single conjugation orbit | [v1](Yin_R_A2139_v1.md) |
 | [Yin_R_A2140](Yin_R_A2140_v1.md) | Independent review of polynomial separation and growth of modular error powers | [v1](Yin_R_A2140_v1.md) |
 | [Yin_R_A2141](Yin_R_A2141_v1.md) | Independent review of weighted separation and cyclic products for the full point set | [v1](Yin_R_A2141_v1.md) |
+| [Yin_R_A2142](Yin_R_A2142_v1.md) | Plane nullity bounds and exclusion of four large kernels | [v1](Yin_R_A2142_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
