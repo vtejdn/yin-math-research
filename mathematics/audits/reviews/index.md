@@ -2121,6 +2121,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2142](Yin_R_A2142_v1.md) | Plane nullity bounds and exclusion of four large kernels | [v1](Yin_R_A2142_v1.md) |
 | [Yin_R_A2143](Yin_R_A2143_v1.md) | Independent review of C2178 on abelian denominators and integer ranks | [v1](Yin_R_A2143_v1.md) |
 | [Yin_R_A2144](Yin_R_A2144_v1.md) | Independent review of the divergent logarithm near a torsion-free solvable marking | [v1](Yin_R_A2144_v1.md) |
+| [Yin_R_A2145](Yin_R_A2145_v1.md) | Independent review of self-intersections and mixed moments at computable orders | [v1](Yin_R_A2145_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
