@@ -59,6 +59,9 @@ Focus strictly on discriminating tests applicable to barrier-bearing torsion-fre
    Even when every computable length of alternating subgroup tests eventually agrees with the injective sample \(n=1\), eventual injectivity at odd indices is equivalent as a universal statement to A0004 in the first scope and A0001 in the second.
    Test whether an exact intersection of the two kernel subspaces can be detected by equations across the entire orbit.
    A convergence rate for each computable order of moments alone would still need to control a possible positive intersection below that resolution.
+   [C2199](../claims/Yin_C_A2199_v1.md#decision-reviewed-one-commutator) keeps every pair group finitely presented in the A0004 test and uses at most one extra commutator, invisible to all finite matrix representations over commutative rings.
+   Its length need not have an eventual upper bound even computable in the halting oracle.
+   Thus a presentation bound would need to use the matrix test or a further structural hypothesis.
    A regular gap and symmetric finite spectra of a cover are insufficient to recover the rescaled rank by [L174](../ledger/Yin_L_A0174_v1.md#the-vanishing-scale).
    For the fixed comparison of [C2189](../claims/Yin_C_A2189_v1.md#decision-reviewed-two-letters), integrality is equivalent to excluding a loss of exactly \(1/2\) on making two letters commute, even from the Heisenberg group.
    Each letter occurs once.
@@ -67,6 +70,8 @@ Focus strictly on discriminating tests applicable to barrier-bearing torsion-fre
    [C2196](../claims/Yin_C_A2196_v1.md#decision-reviewed-ineffective-decay) gives the equivalence with eventual vanishing in this case.
    Even a separate rate of convergence to zero computable in the halting oracle for each fixed test would suffice for integrality.
    Test whether one can control the error by a finite test on the cut in C2195 with such a rate, including possible kernel changes at that cut.
+   In [C2199](../claims/Yin_C_A2199_v1.md#a-fixed-epimorphism-with-one-moving-marking) the same sparse test uses one fixed epimorphism and powers of one automorphism on its source.
+   Test whether estimates for the regular representation can exploit the free kernel and the explicit action on its abelianization.
    A separate test for groups close in the marked topology comes from [C2193](../claims/Yin_C_A2193_v1.md#decision-reviewed-local-rank-increases).
    A finite string of ordered polynomial identities can force strictly decreasing positive nullities throughout one marked neighborhood.
    Test whether such a string can be obtained from a small spectral sector alone without prescribing rational conditional moments.

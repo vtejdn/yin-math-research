@@ -2140,6 +2140,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2161](Yin_R_A2161_v1.md) | Effective decay of rank losses along powers | [v1](Yin_R_A2161_v1.md) |
 | [Yin_R_A2162](Yin_R_A2162_v1.md) | Scalar logarithms with a common kernel and prescribed tails | [v1](Yin_R_A2162_v1.md) |
 | [Yin_R_A2163](Yin_R_A2163_v1.md) | Independent review of dilation bounds from cyclic poles | [v1](Yin_R_A2163_v1.md) |
+| [Yin_R_A2164](Yin_R_A2164_v1.md) | Independent review of the invisible commutator and the two rank tests | [v1](Yin_R_A2164_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
