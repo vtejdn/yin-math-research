@@ -2129,6 +2129,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2150](Yin_R_A2150_v1.md) | Independent review of the row graph criterion for integer rank | [v1](Yin_R_A2150_v1.md) |
 | [Yin_R_A2151](Yin_R_A2151_v1.md) | Independent review of reduction at a prime for abelian denominators | [v1](Yin_R_A2151_v1.md) |
 | [Yin_R_A2152](Yin_R_A2152_v1.md) | Independent review of the spectral bounds for an integral member of a scaling relation | [v1](Yin_R_A2152_v1.md) |
+| [Yin_R_A2153](Yin_R_A2153_v1.md) | Independent review of square summability of rank losses from imposing commutation | [v1](Yin_R_A2153_v1.md) |
+| [Yin_R_A2154](Yin_R_A2154_v1.md) | Independent review of the two-letter test for square-zero elements | [v1](Yin_R_A2154_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

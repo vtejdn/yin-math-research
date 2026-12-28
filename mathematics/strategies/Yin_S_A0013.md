@@ -70,6 +70,9 @@ On any finite marking $S$ of $G$, `A0001` ($D_G$ a division ring) is equivalent 
    Apply [C1195](../claims/Yin_C_A1195_v1.md#decision-reviewed-first-variations) four-reading first variations and [C131 v4](../claims/Yin_C_A0131_v4.md#statement) $\ker(KK^*)=0$ to $q(v)$ ($\lVert q(v)-rI\rVert<\epsilon r$) in [C1486](../claims/Yin_C_A1486_v1.md#statement) alongside [C1852](../claims/Yin_C_A1852_v1.md#decision-reviewed-transient-coefficients) post-cutoff uniform decay, [C1057](../claims/Yin_C_A1057_v1.md#decision-reviewed-boundary-approximation) $*$-regular zero-product boundary approximation, and [C694](../claims/Yin_C_A0694_v1.md#decision-reviewed-cyclic-trace-divergence) cyclic-trace divergence bounds.
    For the [unrestricted orbit test](../claims/Yin_C_A2174_v1.md#decision-reviewed-injectivity-orbit), use the fixed rational inverse at an injective index to compare a single affiliated operator with the translated free generators.
    Separate any contribution of rationality from what holds for arbitrary measurable coefficients, since the isometric restrictions in [the packing step](../claims/Yin_C_A2174_v1.md#keeping-just-one-occurrence-of-the-variable) only need endpoint masses.
+   By [C2189](../claims/Yin_C_A2189_v1.md#decision-reviewed-two-letters) the two-letter comparison detects a noncentral projection in the regular closure of a single group, with graph witnesses contributing the same auxiliary kernel before and after the change.
+   In the unrestricted question one can even require the extremal difference \(1/2\).
+   Test what changes when the auxiliary kernel must vanish in the free product of the two cyclic factors.
 
 ### Curtailed Sub-branches and Reconsideration Conditions
 
