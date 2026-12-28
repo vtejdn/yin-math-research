@@ -2131,6 +2131,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2152](Yin_R_A2152_v1.md) | Independent review of the spectral bounds for an integral member of a scaling relation | [v1](Yin_R_A2152_v1.md) |
 | [Yin_R_A2153](Yin_R_A2153_v1.md) | Independent review of square summability of rank losses from imposing commutation | [v1](Yin_R_A2153_v1.md) |
 | [Yin_R_A2154](Yin_R_A2154_v1.md) | Independent review of the two-letter test for square-zero elements | [v1](Yin_R_A2154_v1.md) |
+| [Yin_R_A2155](Yin_R_A2155_v1.md) | Half the conditional mass at the least root and the repeated Gram test | [v1](Yin_R_A2155_v1.md) |
+| [Yin_R_A2156](Yin_R_A2156_v1.md) | Uniform length bound for polynomial spectral branches | [v1](Yin_R_A2156_v1.md) |
+| [Yin_R_A2157](Yin_R_A2157_v1.md) | Resolvents and finite permutations along a rational spectral branch | [v1](Yin_R_A2157_v1.md) |
+| [Yin_R_A2158](Yin_R_A2158_v1.md) | Strict rank increases in nearby marked groups and the conditional Gram test | [v1](Yin_R_A2158_v1.md) |
+| [Yin_R_A2159](Yin_R_A2159_v1.md) | Mixed conditional orders in signed Gram strings | [v1](Yin_R_A2159_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

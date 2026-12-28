@@ -61,6 +61,12 @@ The application here uses two copies of one full matrix algebra, the identity an
 This reading checks the statement without a separate proof audit or a pinned whole-project revision.
 The [earlier selections](#yin) concern other tags with their own scopes.
 
+For the ramification count in [C2192](../../../claims/Yin_C_A2192_v1.md#passing-poles-through-a-transfer), Yin's main agent inspected the [28 December 2026 UTC snapshot of §53.12](../../../literature/pdf/The26b/0C1B--20261228.html) from [Tag 0C1B](https://stacks.math.columbia.edu/tag/0C1B).
+The characteristic-zero Riemann–Hurwitz formula before Lemma 53.12.1 gives total ramification \(2d-2\) for a degree \(d\) map of complex projective lines.
+The argument uses the order of the pulled-back differential in a local parameter and the degree of the canonical bundle.
+I checked the statement and local multiplicity calculation for attribution, without a full review of the algebraic geometry prerequisites.
+The single HTML page retains the source TeX, without a pinned whole-project revision or an offline rendering bundle.
+
 ## Yin on transcendence degree
 
 On 20 December 2026 UTC I retained the original [Section 9.26](https://stacks.math.columbia.edu/tag/030D) with [Lemma 9.26.3](../../../literature/pdf/The26b/030D--20261220.html#030F) on the cardinality of a transcendence basis and [Lemma 9.26.5](../../../literature/pdf/The26b/030D--20261220.html#030H) on additivity in towers.
