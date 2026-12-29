@@ -91,6 +91,8 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2340](../claims/Yin_C_A2340_v1.md#decision-reviewed-small-rank-divisibility) drops both requirements on the first directions in the modulus bound when at most two occur per row.
    At an amenable limit one can clear all first differences with arbitrarily small loss of rank.
    This also works for more first directions when their subgroup stays amenable at every limit, in which case there is no common power condition on the second directions.
+   [C2343](../claims/Yin_C_A2343_v1.md#decision-reviewed-varying-powers) replaces the common power condition throughout by preservation of the absolute value of each exponent in a conjugacy of powers.
+   The normalizing powers can vary without bound, even with both groups finitely generated and torsion-free.
    Test the remaining cases of three first directions, especially a commuting pair with one free neighbor, and the effect of changes of scale under conjugation by the fixed subgroup.
    [C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) shows that failure of A0002 already gives arbitrarily slow decay of \(tF_B(t)\) on single torsion-free amenable scalar squares with nonzero kernel, where \(F_B(t)\) counts positive singular values below \(e^{-t}\).
    The entire logarithm remains finite because each cut interval has summable cost.
