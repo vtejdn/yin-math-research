@@ -105,7 +105,12 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    At fixed group, block supports, automorphisms and word the possible multipliers form a finite set.
    For ordinary products the finite set can be chosen uniformly across groups and automorphisms at fixed size, support bound and length.
    Set aside continuous variation of the multiplier.
-   For two ordinary factors test path partitions with unequal magnitudes in a cancelling class of at least three terms, checking also whether the factor supports can carry the required isomorphisms.
+   For two ordinary factors some cancelling class must contain at least three terms, including two of unequal magnitude.
+   Under the two strict turn tests, [C2224](../claims/Yin_C_A2224_v1.md#decision-reviewed-overlap-degrees) requires a large common translation on the complete product table.
+   For equal moduli in each factor and multiplier two the geometric mean of the two covered proportions exceeds \(0.256\).
+   In constructions by invertible class weights the mean active degree on either side is less than \(2+\sqrt 2\).
+   Set aside the high-degree constructions with such weights.
+   Reconsider matching graphs for this discrepancy if the required subgroup isomorphisms can coexist with a large overlap, or with cancellations on components that evade both tests.
    [C2186](../claims/Yin_C_A2186_v1.md#decision-reviewed-prime-reduction) gives reduction at every prime for additive relations of abelian fractions integral at that prime.
    In particular two left fractions with denominators on one abelian lattice at the target scale require \(\mathbb F_2G\) to have no division ring embedding, and the separated cells there force ordinary zero divisors.
    If \(Q=d\) is integral, [C2187](../claims/Yin_C_A2187_v1.md#decision-reviewed-spectral-rectangles) excludes \(P\) admitting opposite ordinary denominators at unbounded powers even if the denominators are arbitrarily large.
