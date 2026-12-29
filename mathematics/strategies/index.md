@@ -342,7 +342,7 @@ Each Task entrance includes only that route's explicit Task associations.
 
 | Route | Title | Author | Disposition | Priority | Exact Task contract | Association scope | Organization |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Yin_S_E0007](Yin_S_E0007.md) | Finite-rank graph defects and positive-word reconstruction by cuts in a free product | Yin | active | Third in the assigned order after the &#91;E0004 decision&#93;(../tasks/Yin_T_E0004_v1.md#decision-reviewed-parent-and-response). | [Yin_T_E0003_v1: Gapless dual-trace noncommutative index theory and discontinuous algebraic complexity](../tasks/Yin_T_E0003_v1.md#contract) | Criterion 1(d) through the intrinsic multivariable holomorphic R-diagonal question, with strict finite-rank and gapless group tests. | Root |
+| [Yin_S_E0007](Yin_S_E0007.md) | Finite-rank graph defects and positive-word reconstruction by cuts in a free product | Yin | completed | No further allocation after the independent full-chain review. | [Yin_T_E0003_v1: Gapless dual-trace noncommutative index theory and discontinuous algebraic complexity](../tasks/Yin_T_E0003_v1.md#contract) | Completed criterion 1(d) through the intrinsic multivariable holomorphic R-diagonal question, with strict finite-rank and gapless group tests. | Root |
 
 <a id="task-yin_t_e0004"></a>
 ## Yin_T_E0004

@@ -47,7 +47,7 @@ Resolve this contract symmetrically, with an independent full-chain review `R` v
 
 ## Current decision
 
-[Selected decision](#decision-assigned)
+[Selected decision](#decision-reviewed-holomorphic-realization)
 
 ## Lifecycle and completion
 
@@ -76,3 +76,21 @@ Resolve this contract symmetrically, with an independent full-chain review `R` v
 | Relation | Target | Scope |
 | --- | --- | --- |
 | contract | [Contract](#contract) | Gapless dual-trace index and nonlinear finite-rank amplification theory across starred and unstarred `A` and `F` domains, mandatory \(\mathcal{F}/\mathcal{S}_1\) discontinuity, torsion, and gapless-integer-rank compatibility gates, and symmetric completion criteria. |
+
+### Decision reviewed-holomorphic-realization
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-29T15:41 |
+| status | completed |
+| authority | Yin assigned the main researcher to complete E0001, E0004 and E0003 in this order on 29 December 2026 UTC. |
+| reason | Criterion 1(d) holds. The ordinary graph rank bounds the actual positive-word Hankel ranks and gives exact costs for holomorphic outputs. Every square-integrable affiliated rational evaluation in the positive-word space of a finite free family of nonzero bounded R-diagonal elements has a bounded scalar realization. The same test distinguishes strict finite rank, and the result retains the non-holomorphic and gapless limitations. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| contract | [Contract](#contract) | Entire gapless dual-trace question, gates and exclusions, with completion under the holomorphic R-diagonal alternative 1(d). |
+| support | [E10 statement](../claims/Yin_C_E0010_v1.md#statement) | Ordinary graph displacement, the vacuum trace, tensor powers and boundary ranks. |
+| support | [E10 argument](../claims/Yin_C_E0010_v1.md#argument) | Exact domains and projection, strict failures, calibrated group tests and gapless compatibility. |
+| support | [E11 statement](../claims/Yin_C_E0011_v1.md#statement) | Reconstruction on the full multivariable positive-word class and the precise projected version for general inputs. |
+| support | [E11 argument](../claims/Yin_C_E0011_v1.md#argument) | Actual graph tests, norm decay and scalar elimination, simultaneous minima, transfer and sharp examples. |
+| review | [R11](../audits/reviews/Yin_R_E0011_v1.md#finding) | Independent full-chain check of the contract, both statements and proofs and the dependencies, with the commutator-only convention. |

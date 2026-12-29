@@ -7,14 +7,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_E0003_v1](../tasks/Yin_T_E0003_v1.md#contract) | Criterion 1(d) through the intrinsic multivariable holomorphic R-diagonal question, with strict finite-rank and gapless group tests. |
+| [Yin_T_E0003_v1](../tasks/Yin_T_E0003_v1.md#contract) | Completed criterion 1(d) through the intrinsic multivariable holomorphic R-diagonal question, with strict finite-rank and gapless group tests. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Third in the assigned order after the [E0004 decision](../tasks/Yin_T_E0004_v1.md#decision-reviewed-parent-and-response). |
+| disposition | completed |
+| priority | No further allocation after the independent full-chain review. |
 
 ## Feedback and lineage
 
@@ -25,24 +25,22 @@ author: Yin
 
 ## Breakthrough Target and Mechanism
 
-Measure how far a bounded operator on the Hilbert space takes a closed solution space out of itself.
-This rank can be bounded before projecting away hidden variables and can be amplified on finite tensor powers.
-In a free product, cut at a terminal negative Haar power and test an affiliated graph on adjoints of positive words.
+A projection testing the last cyclic power has a rank-one commutator with one letter.
+Testing the full closed graph on adjoint words gives every column of the corresponding Hankel matrix.
+The cut at the first positive power supplies norm bounds for reconstructing the series.
 
 ## Central Obstruction and Key Open Points
 
-Unbounded rational expressions do not act on every test vector.
-Finite rank must survive projection and closure without assuming a spectral gap.
-A finite rank estimate on a formal Taylor series does not identify the actual square-integrable coefficients.
-The group tests must separate smooth trace-class fillings and unconstrained projections without requiring any bounded relator filling.
+The graph argument removed the need to identify an actual evaluation with a formal series at zero.
+It recovers the positive projection of a general square-integrable rational input and gives an exact realization of the original input when it is holomorphic.
+The strict rank test fails for smooth trace-class fillings and does not require bounded relator fillings.
 
 ## Next Discriminating Step and Decision Conditions
 
-Check the rank comparison on full graphs, strict commutator boundaries and the two traces.
-Test whether compressing a graph at each final Haar letter bounds all actual Hankel ranks, including the columns with that first letter.
-Then test the inverse scalar reconstruction and the optimality of the letter counts.
-An identification that needs a bounded inverse at each intermediate step would leave the main implication open.
+On 29 December 2026 UTC I closed the route under the [E0003 decision](../tasks/Yin_T_E0003_v1.md#decision-reviewed-holomorphic-realization).
+Reopen for a concrete challenge to the graph domains, word cuts, realization or sharpness.
+The separate analytic-transport, raw Wick, group deletion and integrality problems are outside this conclusion.
 
 ## Evidence Pointers
 
-Use [F17](../claims/Yin_C_F0017_v1.md#statement) for the known reconstruction direction, [F21](../claims/Yin_C_F0021_v1.md#statement) for the single-variable case, [L168](../ledger/Yin_L_A0168_v1.md) for smooth boundaries and [A2238](../claims/Yin_C_A2238_v1.md#statement) for the obstruction to bounded relator fillings.
+See [E10](../claims/Yin_C_E0010_v1.md#decision-reviewed-graph-displacement), [R10](../audits/reviews/Yin_R_E0010_v1.md#finding), [E11](../claims/Yin_C_E0011_v1.md#decision-reviewed-holomorphic-realization) and [R11](../audits/reviews/Yin_R_E0011_v1.md#finding).

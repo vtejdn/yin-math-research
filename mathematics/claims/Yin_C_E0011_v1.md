@@ -362,7 +362,7 @@ No claim of a bounded relator filling, complete group-ring deletion, general ran
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-holomorphic-realization)
 
 ## Assessment history
 
@@ -385,3 +385,24 @@ No claim of a bounded relator filling, complete group-ring deletion, general ran
 | dependency | [F84](Yin_C_F0084_v1.md#decision-isolated-whole-review-2026-10-22) | The false positive after omitting a component of arbitrarily small positive trace. |
 | dependency | [F103](Yin_C_F0103_v1.md#decision-isolated-current-review-20261022) | Failure of recognizability for actual raw Wick coefficients. |
 | dependency | [F19](Yin_C_F0019_v1.md#decision-isolated-whole-review-2026-10-22) | The unbounded square-integrable inverse and its distributional model. |
+
+### Decision reviewed-holomorphic-realization
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-29T15:40 |
+| status | proved |
+| reason | R11 verifies the letter ranks and scalar reconstruction for the actual positive coefficients. For a general input the simultaneous minimum concerns its positive projection. The dual example prescribes only the commutators. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Actual positive coefficients, exact minimum letter counts, holomorphic reconstruction and sharp boundaries. |
+| argument | [Argument](#argument) | Both cuts of the free product, full-graph Hankel tests, homogeneous norm growth, state realization, scalar inverses and domain limits. |
+| dependency | [E10](Yin_C_E0010_v1.md#decision-reviewed-graph-displacement) | Off-diagonal ranks, vertical quotient, observation bounds through inverses, and the graph trace and tensor tests. |
+| dependency | [E7](Yin_C_E0007_v1.md#decision-reviewed-support-interval) | Trace-preserving transport of affiliated operations and projection formulas. |
+| dependency | [NS06 U001](../audits/literature/NS06/Yin_U001.md#ns06-u001) | Proposition 15.13 on pp. 246–247, checked for the distributional positive-factor realization including a kernel. |
+| dependency | [Miy22 U005](../audits/literature/Miy22/Yin_U005.md#miy22-u005) | Lemma 3.8, scalar bounded elimination when the powers of the matrix tend to zero in norm. |
+| dependency | [F84](Yin_C_F0084_v1.md#decision-isolated-whole-review-2026-10-22) | The false positive after omitting a component of arbitrarily small positive trace. |
+| dependency | [F103](Yin_C_F0103_v1.md#decision-isolated-current-review-20261022) | Failure of recognizability for actual raw Wick coefficients. |
+| dependency | [F19](Yin_C_F0019_v1.md#decision-isolated-whole-review-2026-10-22) | The unbounded square-integrable inverse and its distributional model. |
+| review | [R11](../audits/reviews/Yin_R_E0011_v1.md#finding) | Independent review of the statement, argument, actual dependencies and scope for the original Task. |
