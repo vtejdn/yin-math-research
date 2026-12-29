@@ -110,6 +110,8 @@ Focus strictly on discriminating tests applicable to barrier-bearing torsion-fre
    A separate implication of [C2292 (6)–(9)](../claims/Yin_C_A2292_v1.md#decision-reviewed-finite-chains) needs no bounds on first witnesses.
    Test whether every fixed injective integral Gram input on the universal group gives a positive error for the comparison with the prescribed atomic law at each fixed power.
    Arbitrarily small trace square errors would already suffice for exact comparison in a diffuse factor.
+   With the implementing unitary over the rational regular closure and the positive operator unrestricted, excluding the exact dyadic recursion on a corner of trace \(1/8\) is equivalent to A0004 by [C2296](../claims/Yin_C_A2296_v1.md#decision-reviewed-dyadic-recursion).
+   An obstruction requiring both operators to be finite expressions would leave this test open.
    [C2217](../claims/Yin_C_A2217_v1.md#decision-reviewed-joint-kernel) would already give A0004 from one vector with word problem computable decay in each nonzero common kernel.
    Under failure every rate on one such kernel computes the second jump together with the halting oracle, even on an example with join of arbitrarily small trace.
    Test whether the one-entry system controls a vector of the kernel of the expected coordinate from the equations on finite windows.

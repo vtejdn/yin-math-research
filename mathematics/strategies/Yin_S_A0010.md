@@ -101,7 +101,9 @@ Test whether finite integral solutions on the base yield a computable upper appr
 All scalar contractions in the rational regular closure with injective defect have finite entropy of norm loss on an amenable group.
 The extension to a singular defect and vanishing powers in the tracial 2-norm would already imply A0002.
 [C2294](../claims/Yin_C_A2294_v1.md#decision-reviewed-eigenvalue-heights) excludes even complex regular expressions realizing the dyadic law of [C2292](../claims/Yin_C_A2292_v1.md#decision-reviewed-finite-chains) on any amenable group.
-For the period construction, distinguish the possible regularity of the unitary implementing (2) there from that of the positive contraction itself.
+[C2296](../claims/Yin_C_A2296_v1.md#decision-reviewed-dyadic-recursion) allows the implementing unitary over the rational regular closure under failure of A0002.
+The contraction can then be truncated with optimal linear cost in the logarithm of the reciprocal rank error.
+Seek an obstruction using the unitary alone, even when every individual atom projection is rational regular.
 [C2213](../claims/Yin_C_A2213_v1.md#decision-reviewed-centralizer-support) requires just one translating element and commuting translates for the support test.
 Under failure no amenable torsion-free enlargement of the same word problem degree need recover their join by a finite regular expression.
 With all auxiliary coefficients allowed in a larger finite factor, [C2290](../claims/Yin_C_A2290_v1.md#decision-reviewed-projection-delays) instead tests how many translates must be available to each Fourier coefficient.
