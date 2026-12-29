@@ -219,6 +219,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    Seek a finite rational pair with \(\sum_{n\ge0}(n+1)\tau((I-T^2)((I+U)/2)^n)\le4\), or test the weighted upper spectral intervals of \(U\) in (2) there.
    [C2215](../claims/Yin_C_A2215_v1.md#decision-reviewed-signed-cycles) forces simultaneous divergence with each of \(1-T\) and \(1+T\), including all coset parts of \(1-T^2\) over the group of \(U\).
    The reverse upper test is impossible and any finite cycle requires a tail strictly heavier than \(1/t\).
+   [C2308](../claims/Yin_C_A2308_v1.md#decision-reviewed-intersection-cuts) passes both lists of coset parts of \(1-U\) and \(1-T^2\) to their common subgroup when the discarded labels switch two sides of the coset graph.
+   At any positive density of an invariant random independent set the same conclusion holds unless the common spectral tail has the heavier power bound (2) there.
+   Test the intersection without a coloring by comparing the two endpoint projections on all translates of the support groups.
    For the scalar case first exclude pairs for which the two character evaluations separate a nonconstant element of a locally indicable division closure.
    In particular no nonzero real multiple of \(U\) can be subtracted from \(T\) to leave a single coset of a locally indicable subgroup.
    For the weaker stationary law \(T^2\sim1-c(1-T)^2\), [C2218](../claims/Yin_C_A2218_v1.md#decision-reviewed-stationary-law) limits \(c>0\) to a computable finite set for each size and support count even with complex entries.

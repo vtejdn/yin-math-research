@@ -2252,6 +2252,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2273](Yin_R_A2273_v1.md) | Independent review of the inverse counts for conjugate cyclic subgroups | [v1](Yin_R_A2273_v1.md) |
 | [Yin_R_A2274](Yin_R_A2274_v1.md) | Stabilizers and a persistent involution in the three-column case | [v1](Yin_R_A2274_v1.md) |
 | [Yin_R_A2275](Yin_R_A2275_v1.md) | Independent review of exact rational corners of sparse inverses | [v1](Yin_R_A2275_v1.md) |
+| [Yin_R_A2276](Yin_R_A2276_v1.md) | Independent review of the one-sided test on an intersection of subgroups | [v1](Yin_R_A2276_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
