@@ -95,7 +95,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    The normalizing powers can vary without bound, even with both groups finitely generated and torsion-free.
    [C2345](../claims/Yin_C_A2345_v1.md#decision-reviewed-two-sides) allows the exponent condition on either side separately for each summand.
    Conjugations by the first directions and their products can suffice even when the fixed subgroup doubles an exponent.
-   Test three first directions, especially a commuting pair with one free neighbor, and the case where both groups change the scale of a second direction.
+   With scalar coefficients [C2348](../claims/Yin_C_A2348_v1.md#decision-reviewed-successive-products) allows commuting products on each side of an arbitrary translation.
+   The first products need the column gap and at most one list with a finite orbit at each coset of an individual second subgroup.
+   Even a vanishing lower limit of \(t\) times the spectral mass above \(t\) forces descent to the group ring with the original coefficient group.
+   Test the resulting uniform logarithmic bounds, the commuting pair with one free neighbor for fixed affiliated coefficients, and changes of scale on both sides.
    [C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) shows that failure of A0002 already gives arbitrarily slow decay of \(tF_B(t)\) on single torsion-free amenable scalar squares with nonzero kernel, where \(F_B(t)\) counts positive singular values below \(e^{-t}\).
    The entire logarithm remains finite because each cut interval has summable cost.
    For the constant coefficient of a scalar kernel projection [C2204](../claims/Yin_C_A2204_v1.md#decision-reviewed-averaged-scalar) under the same hypothesis gives divergence of every positive moment of the absolute logarithm off zero.

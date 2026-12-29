@@ -1404,3 +1404,8 @@ The same verification permits complex and matrix coefficients.
 [E3](../claims/Yin_C_E0003_v1.md#uniform-data-and-the-two-endpoints) specifies the scale parameters, normalization exponents and graph sums for uniform convergence.
 [E4](../claims/Yin_C_E0004_v1.md#definition-of-the-tests-at-fixed-filters) uses the scalar compression of a solution column to set the width for a fixed filter.
 [E6](../claims/Yin_C_E0006_v1.md#definition-of-the-class-of-tests) distinguishes upper estimates at prescribed caps, closed upper estimates at fixed filters and stable observations of marked rows.
+
+### Simultaneous translations and structural choices on spectra
+
+[C2346](../claims/Yin_C_A2346_v1.md#spaces-sections-and-arrows) defines the compact additive envelope, its visible points, the comparison of pairs, admissible sections and arrows for arbitrary unital rings.
+[C2349](../claims/Yin_C_A2349_v1.md#statement) tests the two Bloch axioms of [C1281 v2](../claims/Yin_C_A1281_v2.md#bloch-probed-compact-convex-spaces-and-quadratic-lower-envelopes) using oriented three-dimensional subspaces of Euclidean balls.
