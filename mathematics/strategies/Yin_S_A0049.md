@@ -186,7 +186,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    On torsion-free groups the rank attains the largest value over all scalar replacements in extensions.
    Finite subgroups give the exact correction on other groups.
    If a common scalar shift makes the two ranks sum to at most one, the logarithmic singular functions of the difference and the shifted direct sum have absolute integral distance at most \(4\log 2\).
-   Compare a free scalar replacement in arbitrary width with restrictions to subspaces and with classical couplings of commuting coefficients.
+   [C2471](../claims/Yin_C_A2471_v1.md#decision-reviewed-free-products) gives a sharp comparison with every coupling in arbitrary width.
+   For products free over a common tracial algebra the leading logarithms differ from the infimum over intermediate metrics by at most one binary entropy term per interface.
+   A single free letter repeated across all coordinates works for two matrices over any group.
+   Determine which cuts control the logarithmic loss and relate it to classical couplings when each family of coefficients commutes.
    [C2399](../claims/Yin_C_A2399_v1.md#decision-reviewed-relative-tails) treats abelian fractions with arbitrary affiliated right coefficients over a subgroup.
    A vanishing lower limit of \(t\,d_T(t)\) forces a finite coset sum whose coefficients use only integral abelian fractions of the subgroup acting on the original coefficients.
    Thus for trace-integrable values one can place the ring of C2396 on one side and abelian fractions of any overgroup on the other, with soficity needed only in the subgroup.
