@@ -2281,6 +2281,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2302](Yin_R_A2302_v1.md) | Independent review of the spectral and denominator bounds for abelian fractions | [v1](Yin_R_A2302_v1.md) |
 | [Yin_R_A2303](Yin_R_A2303_v1.md) | Independent review of the moving interval estimate for free sums | [v1](Yin_R_A2303_v1.md) |
 | [Yin_R_A2304](Yin_R_A2304_v1.md) | Independent review of the signed products and singular measures in C2336 | [v1](Yin_R_A2304_v1.md) |
+| [Yin_R_A2305](Yin_R_A2305_v1.md) | Independent review of logarithmic losses on a spectral cut | [v1](Yin_R_A2305_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
