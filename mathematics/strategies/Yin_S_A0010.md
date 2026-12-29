@@ -114,7 +114,9 @@ It is rational in a torsion-free overgroup and cannot lie in the complex regular
 Test whether the regularity of such a series can be detected from its finite height components and its overgroup expression.
 [C2323](../claims/Yin_C_A2323_v1.md#decision-reviewed-one-shift) gives a separate coefficient inequality with lower bound one, equivalent to A0002.
 Its violating trials need only a single shift in a torsion-free amenable wreath product and positive squares on independent sites.
-Test the cost of making two products small when one factor approximates an inverse.
+[C2325](../claims/Yin_C_A2325_v1.md#decision-reviewed-inverse-cost) controls the shifted product by the ordinary determinant and the squared inverse error times a logarithm of coefficient norms.
+For the identity any prescribed exponential reduction is attainable at this sharp cost, already on a torsion-free amenable group.
+Test how a scalar of positive nullity changes the cost under polynomial growth of the input norms.
 [C2213](../claims/Yin_C_A2213_v1.md#decision-reviewed-centralizer-support) requires just one translating element and commuting translates for the support test.
 Under failure no amenable torsion-free enlargement of the same word problem degree need recover their join by a finite regular expression.
 With all auxiliary coefficients allowed in a larger finite factor, [C2290](../claims/Yin_C_A2290_v1.md#decision-reviewed-projection-delays) instead tests how many translates must be available to each Fourier coefficient.
