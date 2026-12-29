@@ -182,7 +182,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2319](../claims/Yin_C_A2319_v1.md#decision-reviewed-middle-subgroups) computes the least subgroups of the middle fraction from the two finite coefficient systems independently.
    At every width some computed subgroup must already carry an injective divergent Gram matrix within that width.
    For scalars under both strict tests all simultaneous translations belong to the least family.
-   Test whether the linear relations on either side leave enough independent translates for a nonunit multiplier.
+   [C2322](../claims/Yin_C_A2322_v1.md#decision-reviewed-partial-translations) tests the translates by inner products and the absence of eigenvectors in every partial translation.
+   Failure gives a uniform power estimate for fixed finite data.
+   For real data in C2319, each projection onto a signed four-term factor must be one-dimensional.
+   Try to use the simultaneous module in C2322 to compare the tests for different factors or rotations of the same matrix.
    [C2246](../claims/Yin_C_A2246_v1.md#decision-reviewed-series-identities) compares affiliated identities with Novikov series using an invariant random order compatible with a homogeneous quasimorphism.
    A nonunit modulus in the scaling equation forces the least height of the product of the two \(n\)-th powers to grow at least quadratically, and exponentially for inverses of \(1-g\) with \(\phi(g)\ne0\).
    The stated commuting abelian denominators permit transfer of the identity to series even without an order.
