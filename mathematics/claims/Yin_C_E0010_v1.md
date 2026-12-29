@@ -317,7 +317,7 @@ This does not challenge (6), and no implication from passing the calibration to 
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-graph-displacement)
 
 ## Assessment history
 
@@ -339,3 +339,23 @@ This does not challenge (6), and no implication from passing the calibration to 
 | dependency | [C1899](Yin_C_A1899_v1.md#decision-reviewed-diagonal-lifts) | The separation between diagonal data and least-norm ordinary rank on the integer example. |
 | dependency | [C834](Yin_C_A0834_v1.md#decision-reviewed-amalgam-tests) | Faithfulness and nonregularity of the tracial deformation. |
 | dependency | [C173](Yin_C_A0173_v1.md#decision-two-run-kernel) | The positive scalar on the binary lamplighter whose kernel projection lies outside the division closure. |
+
+### Decision reviewed-graph-displacement
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-29T15:25 |
+| status | proved |
+| reason | R10 verifies the ordinary-rank and vacuum bounds on full solutions, including the precise domain restrictions, both strict failures and the group tests. No multi-term cancellation exclusion is inferred. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Displacement bounds, tensor and trace ranks, boundary inequality, strict failures and gapless examples. |
+| argument | [Argument](#argument) | Projection and domain arguments, two-sided rank tests, simultaneous calibration and countermodels. |
+| dependency | [E7](Yin_C_E0007_v1.md#decision-reviewed-support-interval) | Projected solution modules over the affiliated ring and the relative-inverse equations. |
+| dependency | [C1355](Yin_C_A1355_v1.md#decision-reviewed-local-correction) | Trace-norm distance in the factor example, with one label. |
+| dependency | [C2238](Yin_C_A2238_v1.md#decision-reviewed-skew-thresholds) | Skew kernel and the actual finite-rank cycles without bounded-factor fillings. |
+| dependency | [C1899](Yin_C_A1899_v1.md#decision-reviewed-diagonal-lifts) | The separation between diagonal data and least-norm ordinary rank on the integer example. |
+| dependency | [C834](Yin_C_A0834_v1.md#decision-reviewed-amalgam-tests) | Faithfulness and nonregularity of the tracial deformation. |
+| dependency | [C173](Yin_C_A0173_v1.md#decision-two-run-kernel) | The positive scalar on the binary lamplighter whose kernel projection lies outside the division closure. |
+| review | [R10](../audits/reviews/Yin_R_E0010_v1.md#finding) | Independent review of the statement, argument, actual dependencies and scope for the original Task. |
