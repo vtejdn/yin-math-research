@@ -2277,6 +2277,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2298](Yin_R_A2298_v1.md) | Critical integrability and removal of a leading pole on a torus | [v1](Yin_R_A2298_v1.md) |
 | [Yin_R_A2299](Yin_R_A2299_v1.md) | Integer ranks from assembly on a quotient of a group permuting trees | [v1](Yin_R_A2299_v1.md) |
 | [Yin_R_A2300](Yin_R_A2300_v1.md) | Independent review of separation over abelian subgroups in C2332 | [v1](Yin_R_A2300_v1.md) |
+| [Yin_R_A2301](Yin_R_A2301_v1.md) | Independent review of direction and coefficient control for abelian fractions | [v1](Yin_R_A2301_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

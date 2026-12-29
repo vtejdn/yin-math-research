@@ -81,7 +81,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    One critical intersection can be removed if the leading coefficient uses fewer tangential directions.
    [C2332](../claims/Yin_C_A2332_v1.md#decision-reviewed-abelian-separation) obtains this leading relation on the quotient of the centralizer by the normal lattice.
    With transverse endpoints, finite splitting and collection now reduce any such exact relation to terms on smaller subgroups, even when the different abelian subgroups overlap.
-   For transfer across marked groups, test whether the reduction can always keep the denominator directions among powers of the original labels.
+   [C2333](../claims/Yin_C_A2333_v1.md#decision-reviewed-retained-directions) retains only powers of the original directions in the lattice reduction and only integer operations on the coefficients.
+   Each relation with fixed affiliated right coefficients therefore persists under finitely many true word equalities and the original infinite orders.
+   Test whether one finite list controls all such linear relations and gives a uniform spectral count for the nonzero values.
    [C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) shows that failure of A0002 already gives arbitrarily slow decay of \(tF_B(t)\) on single torsion-free amenable scalar squares with nonzero kernel, where \(F_B(t)\) counts positive singular values below \(e^{-t}\).
    The entire logarithm remains finite because each cut interval has summable cost.
    For the constant coefficient of a scalar kernel projection [C2204](../claims/Yin_C_A2204_v1.md#decision-reviewed-averaged-scalar) under the same hypothesis gives divergence of every positive moment of the absolute logarithm off zero.
