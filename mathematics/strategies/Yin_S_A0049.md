@@ -268,7 +268,11 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    A linear circuit pays \((m+n)(\log 2)/2\) for an integral \(m\)-by-\(n\) gate at a vertex outside a chosen clique and nothing for arbitrary integral gates on the clique.
    The estimate survives the stated actions, including the passage through a quotient with Følner sets.
    This bounds the loss by the width of the computations in vertex groups, which can still grow with fixed group-ring support.
-   Test whether an obstruction to bounded width in the vertices can instead force transport of the loss through a smaller number of group labels.
+   [C2369](../claims/Yin_C_A2369_v1.md#decision-reviewed-flag-prices) determines the exact prices for a free quotient given prices on the kernel.
+   One use of a basis letter tests the total positive variation of the change in height along any one flag of subspaces, divided by the ambient width.
+   The converse uses the angles between successive spaces and requires no extra charge.
+   An invariant height makes all free words available at zero cost, but finite positive prices on a basis can still charge for a long word.
+   Test how a fixed loss behaves when a tensor product permits many individual translations to be applied as a single diagonal matrix of group labels.
    [C2246](../claims/Yin_C_A2246_v1.md#decision-reviewed-series-identities) compares affiliated identities with Novikov series using an invariant random order compatible with a homogeneous quasimorphism.
    A nonunit modulus in the scaling equation forces the least height of the product of the two \(n\)-th powers to grow at least quadratically, and exponentially for inverses of \(1-g\) with \(\phi(g)\ne0\).
    The stated commuting abelian denominators permit transfer of the identity to series even without an order.
