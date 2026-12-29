@@ -2305,6 +2305,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_E0005](Yin_R_E0005_v1.md#finding) | Independent review of the twelve-generator extension, support generation and transport of the comparisons. | [v1](Yin_R_E0005_v1.md) |
 | [Yin_R_E0006](Yin_R_E0006_v1.md#finding) | Independent full-chain review of the multiscale obstruction and completion of E0002 under criterion 2(b). | [v1](Yin_R_E0006_v1.md) |
 | [Yin_R_E0007](Yin_R_E0007_v1.md#finding) | Independent full-chain review of the sharp linear cost of diagonal support and the six strict failures for E0001, criterion 2(b). | [v1](Yin_R_E0007_v1.md) |
+| [Yin_R_E0008](Yin_R_E0008_v1.md#finding) | Independent review of the common parent on the full selfadjoint domain and its role in E0004. | [v1](Yin_R_E0008_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
