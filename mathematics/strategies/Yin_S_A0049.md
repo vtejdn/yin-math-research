@@ -527,6 +527,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2450](../claims/Yin_C_A2450_v1.md#decision-reviewed-finite-matched-parts) gives finite matched parts on a quotient with a proper cocycle in copies of the regular representation.
    They use all terms between the selected sites, and the rank loss on the retained graph is witnessed by exact kernels on finitely many quotient sites.
    With nonnegative determinants on the kernel group, test whether repeated changes of the matching or of the input basis can eliminate the rank loss without imposing nonsingularity of every finite matched minor.
+   For approximately treeable quotients [C2453](../claims/Yin_C_A2453_v1.md#decision-reviewed-forest-quotients) removes the minor test when there is a conjugation-invariant height on the kernel.
+   This height is also necessary for the determinant sign on the extension.
+   The proof transfers finite circuits through marked forests, with the expected cost of each lifted path in (4).
+   For individual finiteness test whether one can control the cost of the displacements actually used in the circuit when the outer action is infinite.
    [C2231](../claims/Yin_C_A2231_v1.md#decision-reviewed-free-and-averaged) computes the free logarithm from that metric and isolates the loss on the full group in positive averages of signed primitive returns.
    Test cancellation in (6) there on the original letters when all weights are positive, allowing the doubling with repeated labels otherwise.
    Individual traces can grow exponentially even in the cyclic example, so a bound on the unaveraged traces would exclude legitimate inputs.
