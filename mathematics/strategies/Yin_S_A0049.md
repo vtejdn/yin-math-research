@@ -469,7 +469,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    This excludes all nonzero multipliers off the unit circle when the joint exponent bound of C2281 is \(N^{1+o(1)}\).
    [C2473](../claims/Yin_C_A2473_v1.md#decision-reviewed-finite-paired-lists) requires a nonzero row of the product at some unpaired phase for the target multiplier, regardless of distortion.
    With the order chosen to make the multiplier \(64\), no finite list containing the extra column in its right span can satisfy the stated multiplication identities.
-   Test whether growth of the powers with a nonzero row multiplier is compatible with the induced action on their leading coefficients at a prime of the multiplier.
+   [C2475](../claims/Yin_C_A2475_v1.md#decision-reviewed-prime-power-comparison) requires an unpaired pole of \(Q\) with no outgoing transition to an unpaired pole in \(Q^2\), in the order \(P Q=2^{-6} Q P\).
+   A nonzero row multiplier for \(P\) whose selected powers never reduce to earlier powers forces the selected powers of \(Q\) at the same phase to remain outside the earlier spans as well.
+   Both distances to the earlier powers then decay at least as fast as \(C^n 64^{-n(n-1)/2}\) in the weighted \(2\)-adic norm of (4).
+   Test transitions that first occur after the second power.
    If \(Q=d\) is integral, [C2187](../claims/Yin_C_A2187_v1.md#decision-reviewed-spectral-rectangles) excludes \(P\) admitting opposite ordinary denominators at unbounded powers even if the denominators are arbitrarily large.
    At scale \(1/64\), even one left denominator \(1-g\) for \(P\) requires a spectral Chebyshev constant of at least \(64\) and \(\|d\|_{\ell^1}\ge65\).
    For this denominator [C2198](../claims/Yin_C_A2198_v1.md#decision-reviewed-cyclic-jumps) requires at least \(64^m\) in absolute coefficients on the commensurator of \(\langle g\rangle\) alone in every \(d^m\).
