@@ -80,6 +80,9 @@ Focus strictly on discriminating tests applicable to barrier-bearing torsion-fre
    Thus the tensor test now uses just the fixed finitely presented pair \(U\le U\times\mathbb Z\).
    Test directly whether the join of commuting translates of one rational regular projection by one group element must be regular after a recursively presented torsion-free enlargement.
    A construction must handle arbitrarily late first witnesses in (6) of C2213.
+   [C2217](../claims/Yin_C_A2217_v1.md#decision-reviewed-joint-kernel) would already give A0004 from one vector with word problem computable decay in each nonzero common kernel.
+   Under failure every rate on one such kernel computes the second jump together with the halting oracle, even on an example with join of arbitrarily small trace.
+   Test whether the one-entry system controls a vector of the kernel of the expected coordinate from the equations on finite windows.
    [C2212](../claims/Yin_C_A2212_v1.md#decision-reviewed-loss-entropy) detects failure by a single stopped shift whose powers are partial isometries with squared tracial 2-norms tending to zero but infinite entropy of the losses.
    For exact descent in [C2205](../claims/Yin_C_A2205_v1.md#decision-reviewed-solvable-descent) the base is still the fixed universal group.
    Even allowing all complex coefficients on the base, descent from the specified solvable products is equivalent to A0004.

@@ -102,7 +102,11 @@ All scalar contractions in the rational regular closure with injective defect ha
 The extension to a singular defect and vanishing powers in the tracial 2-norm would already imply A0002.
 [C2213](../claims/Yin_C_A2213_v1.md#decision-reviewed-centralizer-support) requires just one translating element and commuting translates for the support test.
 Under failure no amenable torsion-free enlargement of the same word problem degree need recover their join by a finite regular expression.
-Test whether finite solutions give an upper approximation to this join in the word problem.
+[C2217](../claims/Yin_C_A2217_v1.md#decision-reviewed-joint-kernel) excludes an upper approximation by regular majorants under failure.
+On an example with arbitrarily small join the only projection majorant even in the norm closure of the bounded regular expressions is one, in every countable amenable overgroup.
+Set aside this use of finite solutions.
+A numerical upper estimate from finite restrictions would have to work even when no nonzero vector in the complement belongs to any \(\ell^p\) with \(1\le p<2\).
+Test whether the finite restrictions have a common bound for their excess dimensions when the orbit is truncated first.
 [C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) uses such bits at a fixed determinant cost to prescribe logarithms on an interval with the same nonzero kernel.
 Under failure even the word problem need not compute the value or a rate of decay for the scaled tail.
 Look for an effective bound on this subclass using exact finite solutions, allowing constants depending on the individual square.
