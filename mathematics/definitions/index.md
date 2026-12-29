@@ -1457,3 +1457,7 @@ Its [relative linear presentations](../claims/Yin_C_E0007_v1.md#algebraic-realiz
 [C2409](../claims/Yin_C_A2409_v1.md#stalks-and-maps-between-them) gives a finite linear test for proposed ranked stalks, the canonical localization and [the maps recovered at a detecting point](../claims/Yin_C_A2409_v1.md#arrows).
 [C2411](../claims/Yin_C_A2411_v1.md#faces-with-dense-extreme-points) identifies the closed faces with dense extreme points in the ordered group tensor convention and tests them on rank spaces.
 [C2413](../claims/Yin_C_A2413_v1.md#equations-over-a-compact-convex-set-of-ranks) defines the uniform distance on projected equations and gives [a reconstruction from compatible families](../claims/Yin_C_A2413_v1.md#recovery-of-regular-rings-and-maps).
+[C2417](../claims/Yin_C_A2417_v1.md#detecting-invertibility) gives the least number of faithful extreme ranks needed to test invertibility over free algebras with specified units.
+[C2419](../claims/Yin_C_A2419_v1.md#exact-costs) measures changes of the coordinates of unitary tuples by their ranks under tracial couplings.
+[C2420](../claims/Yin_C_A2420_v1.md#finite-observations-of-ranks-and-traces) tests relative interior for every finite list of rank or tracial observations at once.
+[C2422](../claims/Yin_C_A2422_v1.md#two-spaces-of-joint-limits) defines two joint closures for tracial laws and their matrix ranks, with lifting of convex decompositions.

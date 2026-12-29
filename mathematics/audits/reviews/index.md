@@ -2366,6 +2366,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2388](Yin_R_A2388_v1.md) | Independent review of the Gram determinant bound and its equality cases | [v1](Yin_R_A2388_v1.md) |
 | [Yin_R_A2391](Yin_R_A2391_v1.md) | Independent review of the Gram determinant bounds in arbitrary size | [v1](Yin_R_A2391_v1.md) |
 | [Yin_R_A2392](Yin_R_A2392_v1.md) | Five-coordinate entropy and two free factors with private columns | [v1](Yin_R_A2392_v1.md) |
+| [Yin_R_A2387](Yin_R_A2387_v1.md#finding) | Extreme ranks testing invertibility in free algebras with specified units | [v1](Yin_R_A2387_v1.md) |
+| [Yin_R_A2389](Yin_R_A2389_v1.md#finding) | Rank costs for matrix atoms and approximation by factors | [v1](Yin_R_A2389_v1.md) |
+| [Yin_R_A2390](Yin_R_A2390_v1.md#finding) | Extreme ranks and traces in the relative interiors of all finite projections | [v1](Yin_R_A2390_v1.md) |
+| [Yin_R_A2393](Yin_R_A2393_v1.md#finding) | Lifting convex decompositions of limiting ranks at a prescribed trace | [v1](Yin_R_A2393_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
