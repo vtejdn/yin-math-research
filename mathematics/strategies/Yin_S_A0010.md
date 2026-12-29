@@ -153,6 +153,11 @@ Both factors can have arbitrarily small regular rank and the formula needs no di
 Every maximal coordinate index of full rank and the Euclidean covolume then have sublinear logarithms on pairs of Følner sets.
 Before slicing the dimension is at most one quarter of the area.
 Thus any cost argument using these equations must control the common factors or a particular choice of lifts, beyond the span after slicing.
+[C2381](../claims/Yin_C_A2381_v1.md#decision-reviewed-tensor-circuits) shows that the tensor cube of every scalar witness has every prime-field configuration as a column minor up to rescaling.
+The construction contracts an independent set and uses two layers of points.
+[C2384](../claims/Yin_C_A2384_v1.md#decision-reviewed-universal-columns) shows that failure also gives one signed convolution presenting every integral configuration with the same specified labels over every coefficient ring, allowing dependencies among imposed columns.
+The worst-case cost is of order \(L\log L\) for the size convention there.
+Test whether the forced residue losses for sampled bases extend to every prime, and whether a conflicting estimate can hold for full column sets even though arbitrary selections admit these presentations.
 [C2225](../claims/Yin_C_A2225_v1.md#decision-reviewed-minor-dispersion) proves linear rank loss modulo two on all but an exponentially small fraction of nonzero maximal minors for integral coefficients, both for uniform sampling and for squared volume.
 In fields without \(\sqrt{-3}\) it also gives a positive per-site gap between the entropy of squared volume and the logarithm of the number of such minors, and another between that count bound and the logarithmic determinant after the minimum minor cost.
 The estimates have effective positive constants for an individual integer input given group word tests.
