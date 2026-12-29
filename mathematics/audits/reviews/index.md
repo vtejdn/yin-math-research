@@ -2323,6 +2323,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2345](Yin_R_A2345_v1.md) | Independent review of the commutator grid for metabelian powers | [v1](Yin_R_A2345_v1.md) |
 | [Yin_R_A2346](Yin_R_A2346_v1.md) | Repeated first differences on finite orbits and uniform tests for pairs | [v1](Yin_R_A2346_v1.md) |
 | [Yin_R_A2349](Yin_R_A2349_v1.md) | Independent review of nullity and signed addition bounds for sparse tensor selections | [v1](Yin_R_A2349_v1.md) |
+| [Yin_R_A2344](Yin_R_A2344_v1.md#finding) | Independent review of the scalar Cauchy–Schwarz criterion for Bloch probes | [v1](Yin_R_A2344_v1.md) |
+| [Yin_R_A2347](Yin_R_A2347_v1.md#finding) | Independent review of automatic bilinearity of the polarized Bloch envelope | [v1](Yin_R_A2347_v1.md) |
+| [Yin_R_A2348](Yin_R_A2348_v1.md#finding) | Independent review of associative matrix probe families | [v1](Yin_R_A2348_v1.md) |
+| [Yin_R_A2350](Yin_R_A2350_v1.md#finding) | Independent review of C2379 v2 and the scope of probe preservation | [v1](Yin_R_A2350_v1.md) |
+| [Yin_R_A2352](Yin_R_A2352_v1.md#finding) | Independent review of reconstruction on the visible points | [v1](Yin_R_A2352_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

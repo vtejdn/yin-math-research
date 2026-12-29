@@ -889,3 +889,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Rod80 unaudited discovery overview](Rod80/readme.md#unaudited-discovery-overview) | Numerical ranges, Hermitian elements and the natural involution. |
 | [BEZ02 unaudited discovery overview](BEZ02/readme.md#unaudited-discovery-overview) | The column criterion for contractive left multipliers. |
 | [Mey97 unaudited discovery overview](Mey97/readme.md#unaudited-discovery-overview) | Cayley transforms, unitizations, fixed-level contractions and operator spaces with zero multiplication. |
+| [Nic13b unaudited discovery overview](Nic13b/readme.md#unaudited-discovery-overview) | Reflection proof of the Mazur–Ulam theorem. |
+| [Xha11 unaudited discovery overview](Xha11/readme.md#unaudited-discovery-overview) | Super operator systems and dual cones at a prescribed matrix level. |
+| [Kir23 unaudited discovery overview](Kir23/readme.md#unaudited-discovery-overview) | Subhomogeneity and matrix convex generation from one level. |
+| [LM10 unaudited discovery overview](LM10/readme.md#unaudited-discovery-overview) | Scorza's theorem on three proper subgroups recalled in the introduction. |
