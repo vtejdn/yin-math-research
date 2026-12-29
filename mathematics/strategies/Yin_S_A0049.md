@@ -130,6 +130,8 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    In particular two left fractions with denominators on one abelian lattice at the target scale require \(\mathbb F_2G\) to have no division ring embedding, and the separated cells there force ordinary zero divisors.
    [C2251](../claims/Yin_C_A2251_v1.md#decision-reviewed-cyclic-gap) extends this restriction to two arbitrary cyclic differences of any orders with rational numerators, and to complex numerators by allowing a finite extension of the residue field.
    If the two labels generate a nonamenable group, the product of the fractions belongs to the space of finite sums of cyclic fractions with the same right poles as the two cleared equations.
+   [C2284](../claims/Yin_C_A2284_v1.md#decision-reviewed-commensurator-splitting) forces ordinary zero divisors over \(\mathbb F_2\) for rational numerators at \(1/64\) when the first cyclic direction has abelian commensurator.
+   For a normal cyclic subgroup the alternative can lie in the group ring of the quotient.
    [C2253](../claims/Yin_C_A2253_v1.md#decision-reviewed-sparse-cyclic-coefficients) detects the largest coefficient in an oriented expansion with simple poles at a cost polynomial in the number of terms.
    [C2255](../claims/Yin_C_A2255_v1.md#decision-reviewed-malnormal-scaling) excludes a nonunit modulus for two simple left denominators on malnormal cyclic subgroups whenever the product belongs to their space of simple fractions.
    This holds in particular when the two denominator labels generate a nonamenable group.
