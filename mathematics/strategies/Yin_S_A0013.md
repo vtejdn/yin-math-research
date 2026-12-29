@@ -58,6 +58,8 @@ On any finite marking $S$ of $G$, `A0001` ($D_G$ a division ring) is equivalent 
    [C2256](../claims/Yin_C_A2256_v1.md#decision-reviewed-power-blocks) preserves the word problem degree with both orders, giving the same three universal assertions of C2099 at every prescribed degree even with these restrictions.
    Under the changing markings of [C2261](../claims/Yin_C_A2261_v1.md#decision-reviewed-free-restrictions), [C2263](../claims/Yin_C_A2263_v1.md#decision-reviewed-finite-freeness) compares even expressions with relative inverses to their free ranks with error at most \(K/(1+\lfloor m_j/8\rfloor)\), counting all \(K\) variables in their graph systems.
    Test for a fixed expression with positive ranks tending to zero, allowing the scalar coefficients and powers to vary.
+   For [C2267](../claims/Yin_C_A2267_v1.md#decision-reviewed-rank-stability) on the different groups \(Q\times G_{L,D}\), failure of universal deletion gives a square integral template with free nullity zero and positive nullities of order \(1/L\) at the full set of commutations.
+   Try to realize the same rate when only the marking varies in C2261.
    For a double with integral edge and equal filtrations use the two vertex residues together to test rationality of the kernel projection whenever the vertex criterion holds.
    [C2205](../claims/Yin_C_A2205_v1.md#decision-reviewed-solvable-descent) reduces complete deletion to descent of scalar projections from products with two-generator solvable groups.
    Only the central extension by an infinite cyclic group varies on the second factor.

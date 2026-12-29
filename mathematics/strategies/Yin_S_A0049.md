@@ -277,7 +277,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    For a fixed loss in the power patterns of C2261 one must therefore reach \(s\le e^{-c m_j}\) for some \(c>0\).
    Test the remaining logarithmic integral of the Brown measure on the disk of radius \(1/N\) about \(1\) in C2264 (2), allowing the base to contain an arbitrary torsion-free group algebra.
    [C2266](../claims/Yin_C_A2266_v1.md#decision-reviewed-distant-commutations) supplies torsion-free virtually nilpotent pairs passing all free tests through \(2L+1\) powers while an arbitrary subset of \([L,2L]\) records commutation of one letter with its translates by powers of the product.
-   Use interval lengths to read these commutations on a common coefficient group.
+   [C2267](../claims/Yin_C_A2267_v1.md#decision-reviewed-rank-stability) reads these commutations on random intervals in a common coefficient group.
+   Under failure the difference of the limiting logarithmic slopes has order \(1/L\) for the full set of commutations.
+   Test whether one can instead fix the kernel and transfer a discrepancy of the positive logarithms through the bit equations.
    Check which substitutions preserve a nonzero fixed translation while killing the other word.
    Test the remaining pairs for such orders, including affine actions as in (1) there, before seeking a singular target.
    [C2240](../claims/Yin_C_A2240_v1.md#decision-reviewed-logarithm-shifts) gives the circuit comparison with a sharp general logarithmic shift of order \(N^{-2}\) under a height test on words through length \(4N\).

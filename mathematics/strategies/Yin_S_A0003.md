@@ -59,6 +59,9 @@ Focus strictly on discriminating tests applicable to barrier-bearing torsion-fre
    By [C2263](../claims/Yin_C_A2263_v1.md#decision-reviewed-finite-freeness) and [the free rank in C833](../claims/Yin_C_A0833_v1.md#decision-reviewed-free-pair), transporting a rank at distance \(\eta>0\) from the integers requires at least \(\eta(1+\lfloor m_j/8\rfloor)\) coordinates in any row description by the two cyclic group rings, counting the witnesses.
    The same obstruction applies to coordinate images.
    Test for moving positive defects of order \(1/m_j\) on descriptions of bounded size.
+   For the different tests of [C2267](../claims/Yin_C_A2267_v1.md#decision-reviewed-rank-stability) on \(U\times G_{L,D}\), a single power \(u^{\lfloor\log_2 L\rfloor}\) in the coefficient group suffices.
+   A0004 is equivalent to finding a repeated rank among the \(2^{L+1}\) choices of \(D\) for infinitely many \(L\) for each fixed template.
+   Seek a bound on the number of ranks by eliminating the virtually nilpotent factor while retaining the two marked elements.
    [C2174](../claims/Yin_C_A2174_v1.md#decision-reviewed-injectivity-orbit) reduces A0004 to enumerating the injective indices separately on each sparse orbit with one moving conjugate \(s^e x s^{-e}\), given the word problem of the universal group.
    Test whether elimination at one injective index permits an effective lower bound on the positive nullities of the remaining scalar differences.
    Under failure one orbit defeats every such bound even with the halting oracle.
