@@ -202,7 +202,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2478](../claims/Yin_C_A2478_v1.md#decision-reviewed-product-field) determines the common field of rank loci on finite products using only rational pencils there.
    Strict drops form its algebraic closure, and determinant class on the products extends to that coefficient field, including fixed-template uniformity.
    Individual determinant class thus passes to free products and graphs with finite edge groups without any rank condition.
-   Compare the field with scalar recovery on the restricted direct sum, and test the uniform transfer where ranks need not be locally constant.
+   [C2479](../claims/Yin_C_A2479_v1.md#decision-reviewed-commuting-recovery) identifies that least field with the scalar part of the rank closure on the restricted direct sum of repeated copies.
+   An error of rank less than one half in a normalized matrix suffices for exponential decay of the rank error in a single entry as the number of copies grows.
+   There is no bound here on the cost in integral equations.
+   Test whether direct products give uniform transfer when the ranks in [C1275](../claims/Yin_C_A1275_v1.md#statement) need not be locally constant.
    [C2399](../claims/Yin_C_A2399_v1.md#decision-reviewed-relative-tails) treats abelian fractions with arbitrary affiliated right coefficients over a subgroup.
    A vanishing lower limit of \(t\,d_T(t)\) forces a finite coset sum whose coefficients use only integral abelian fractions of the subgroup acting on the original coefficients.
    Thus for trace-integrable values one can place the ring of C2396 on one side and abelian fractions of any overgroup on the other, with soficity needed only in the subgroup.
