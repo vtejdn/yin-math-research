@@ -193,8 +193,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    Failure gives a uniform power estimate for fixed finite data.
    For real data in C2319, each projection onto a signed four-term factor must be one-dimensional.
    [C2324](../claims/Yin_C_A2324_v1.md#decision-reviewed-conditional-threshold) forces one of the two stacks of corresponding adjoints across layers to have divergent negative logarithm.
-   For products compared only in law, the conditional small probabilities on common product levels must overlap, with one exceeding any fixed threshold below \(1/2\).
-   Test the strict endpoint by the logarithm of the sum of the two positive operators free over the product algebra.
+   [C2327](../claims/Yin_C_A2327_v1.md#decision-reviewed-sharp-intervals) retains the full log discrepancy using only the excess above one of the sum of the two conditional small probabilities at common product levels.
+   Thus the strict symmetric threshold \(1/2\) holds and is optimal in tracial states.
+   Test whether this excess can occur for the finite translations above and whether restrictions to individual subspaces can control the necessary logarithmic integral over a diffuse base.
    [C2246](../claims/Yin_C_A2246_v1.md#decision-reviewed-series-identities) compares affiliated identities with Novikov series using an invariant random order compatible with a homogeneous quasimorphism.
    A nonunit modulus in the scaling equation forces the least height of the product of the two \(n\)-th powers to grow at least quadratically, and exponentially for inverses of \(1-g\) with \(\phi(g)\ne0\).
    The stated commuting abelian denominators permit transfer of the identity to series even without an order.
