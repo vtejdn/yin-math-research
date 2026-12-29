@@ -129,8 +129,12 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    Without either complexity bound [C2200](../claims/Yin_C_A2200_v1.md#decision-reviewed-local-powers) limits how many later squares can commute with any one square in the run.
    The low cuts already give local powers of distinct orders.
    To use those powers without global commutation one would need a way to separate labels in identities that hold only on a shrinking cut.
+   [C2216](../claims/Yin_C_A2216_v1.md#decision-reviewed-terminal-denominators) sends the earlier squares to rational functions of the last one, where commutation is automatic.
+   Long runs require many irreducible quadratic steps or unbounded denominators.
+   Each denominator prime forces a finite support eigenvector for the last integral square over a finite field, and a single multiplier clears all products at every power.
    Set aside these bounded runs.
-   In the unbounded case test whether the small permutation eigenvalues from forward iteration admit a sufficiently long backward path.
+   In the unbounded case test whether the conditional moments that survive subgroup deletion can stay nonscalar for arbitrarily long intervals.
+   This bears on the permutation eigenvalues needed for the backward paths in C2194.
    Without functional dependence test the one-sided pair of C2173 directly.
 3. **Unweighted terminal prediction loss, two-direction omission completions, and single-reflection / excess-count-one trinomial bounds (`C1414`, `C1650`, `C1917`, `C1920`, `C2053`, `C2137`, `C2144`, `C2151`, `C2154`).**
    Test integrability of the unweighted terminal loss $W_0$ ([C1414](../claims/Yin_C_A1414_v1.md#distances), [C1650](../claims/Yin_C_A1650_v1.md#diagonalizing-up-to-an-integrable-error)) and single-site tolerance bounds ([C1993 (2)](../claims/Yin_C_A1993_v1.md#decision-reviewed-interpolation-rates)) on [C1697](../claims/Yin_C_A1697_v1.md#statement) scalar coordinates, test whether [C1920](../claims/Yin_C_A1920_v1.md#decision-reviewed-completions)'s two-direction omission completions can cancel while obeying [C1917](../claims/Yin_C_A1917_v1.md#decision-reviewed-cycle-constraints)'s three-plane cycle restrictions, and test finite harmonic return sums for [C2151](../claims/Yin_C_A2151_v1.md#decision-reviewed-reflection-walks)'s single four-dimensional reflection walk alongside [C2154](../claims/Yin_C_A2154_v1.md#decision-reviewed-path-count)'s excess-count-one signed trinomials ([C2053](../claims/Yin_C_A2053_v1.md#decision-reviewed-primitive-walks), [C2155](../claims/Yin_C_A2155_v1.md#decision-reviewed-long-returns)).
