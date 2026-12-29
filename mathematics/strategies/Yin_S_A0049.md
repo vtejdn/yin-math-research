@@ -74,7 +74,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    Yet [C2175](../claims/Yin_C_A2175_v1.md#decision-reviewed-polynomial-separation) forces exponentially many cyclic cosets for the indicated right factors from C1358, even in a collected power of the error.
    With other representatives on the same legs, [C2176](../claims/Yin_C_A2176_v1.md#decision-reviewed-weighted-separation) forces exponential concentration in the polynomial matrix labels and a circuit lower bound with cyclic sums when the labeling extends.
    Set aside searches for shorter central targets on those lifts.
-   Reconsider modular compression for a right factor escaping the local inversion estimates, such as a deficient square of identity augmentation in C2013, or if many scales can be compressed simultaneously without producing a small individual residual.
+   [C2328](../claims/Yin_C_A2328_v1.md#decision-reviewed-coefficient-lattices) gives a modulus bound by replacing the coefficient lattice of all products of two geometric sums in the test by bounded generators.
+   Even on a deficient square of identity augmentation in C2013, modulo \(b^a\) one fixed row of the multiplier needs at least \(c a^{1/3}\) such products of arbitrary lengths.
+   For the divided residual itself, test whether the single cyclic function result of [C764](../claims/Yin_C_A0764_v1.md#decision-reviewed-cyclic-functions) persists with several directions in one product.
+   The case of commuting directions within each product still allows unrelated subgroups in different summands.
    [C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) shows that failure of A0002 already gives arbitrarily slow decay of \(tF_B(t)\) on single torsion-free amenable scalar squares with nonzero kernel, where \(F_B(t)\) counts positive singular values below \(e^{-t}\).
    The entire logarithm remains finite because each cut interval has summable cost.
    For the constant coefficient of a scalar kernel projection [C2204](../claims/Yin_C_A2204_v1.md#decision-reviewed-averaged-scalar) under the same hypothesis gives divergence of every positive moment of the absolute logarithm off zero.
