@@ -140,7 +140,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    For simple roots on one direction the remaining case has a shared pole and an exclusive pole on each side.
    [C2278](../claims/Yin_C_A2278_v1.md#decision-reviewed-vanishing-regular-values) requires a nonzero regular value at some exclusive pole in this remaining simple-root case.
    The regular values are read on the cyclic subgroup itself.
-   Test whether the two-sided denominator identity can bound the growth on the remaining pairs of pole coordinates using the distortion of this subgroup.
+   [C2281](../claims/Yin_C_A2281_v1.md#decision-reviewed-double-coset-lengths) confines the diagonal products to translates of one fixed vector by words of linear length even with nonzero regular values.
+   It excludes all simple poles on one such subgroup for every nonzero multiplier off the unit circle whenever both exponent bounds in (1) there are polynomial.
+   A surviving example requires at least exponential growth of some fixed iterate of the joint length bound.
+   Look for sustained growth of the coefficients at a fixed number of inverses without repeated visits to long intervals on one cyclic coset.
    [C2265](../claims/Yin_C_A2265_v1.md#decision-reviewed-cyclic-shifts) requires a drop in a maximum pole order from each factor when the actual cyclic denominators are coprime on one subgroup or are full power differences in two nonconjugate malnormal directions.
    This applies at the target multiplier and uses a scalar recurrence for one of the two exponents.
    [C2268](../claims/Yin_C_A2268_v1.md#decision-reviewed-diagonal-cyclic-poles) excludes the target multiplier even with simultaneous loss for two nonconjugate malnormal cyclic directions with simple poles at roots of unity.

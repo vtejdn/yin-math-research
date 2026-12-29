@@ -2224,6 +2224,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2245](Yin_R_A2245_v1.md) | Bounded tensor tests and the two marked trace readings | [v1](Yin_R_A2245_v1.md) |
 | [Yin_R_A2246](Yin_R_A2246_v1.md) | Independent review of spectral cuts and trimmed logarithmic means in C2279 | [v1](Yin_R_A2246_v1.md) |
 | [Yin_R_A2247](Yin_R_A2247_v1.md) | Regular coefficients from a change of angular coordinate | [v1](Yin_R_A2247_v1.md) |
+| [Yin_R_A2248](Yin_R_A2248_v1.md) | Scaling, diagonal products and cyclic double coset lengths | [v1](Yin_R_A2248_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
