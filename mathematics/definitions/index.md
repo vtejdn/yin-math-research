@@ -1461,3 +1461,6 @@ Its [relative linear presentations](../claims/Yin_C_E0007_v1.md#algebraic-realiz
 [C2419](../claims/Yin_C_A2419_v1.md#exact-costs) measures changes of the coordinates of unitary tuples by their ranks under tracial couplings.
 [C2420](../claims/Yin_C_A2420_v1.md#finite-observations-of-ranks-and-traces) tests relative interior for every finite list of rank or tracial observations at once.
 [C2422](../claims/Yin_C_A2422_v1.md#two-spaces-of-joint-limits) defines two joint closures for tracial laws and their matrix ranks, with lifting of convex decompositions.
+[C2424](../claims/Yin_C_A2424_v1.md#two-faces-and-their-isolated-extreme-points) identifies the isolated extreme ranks in the two tracial faces and describes the faces left by their removal.
+[C2428](../claims/Yin_C_A2428_v1.md#a-uniform-quotient-with-matrix-units) gives one triangle group for marked quotients recovering all finitely generated rings up to matrix amplification.
+[C2429](../claims/Yin_C_A2429_v1.md#two-distances-and-one-correction) gives simultaneous correction in two distances and identifies the resulting faces in the tracial closures.

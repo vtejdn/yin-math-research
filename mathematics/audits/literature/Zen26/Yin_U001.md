@@ -1,39 +1,72 @@
 ---
 author: Yin
 ---
-# Zeng: torsion-free non-hyperlinear split extension and twisted crossed-product QWEP permanence
+
+# Torsion-free non-hyperlinear split extensions and QWEP for scalar twists
 
 <a id="zen26-u001"></a>
-## Torsion-free Kazhdan infranormal pair, split permutational wreath extension, and QWEP permanence
+## Torsion-free Kazhdan infranormal pair, split permutational wreath extension, and QWEP
 
-The inspected edition is [arXiv:2610.03424v2](readme.md#yin) (2 November 2026, 20 pages), read across all 20 pages on 15 December 2026 UTC at full statement, proof-mechanism, and dependency depth (not yet an independent full-chain proof review).
-Page 19 carries an explicit AI-assistance disclosure for OpenAI's GPT-5.4 Pro during literature discussion and writing.
+The [version inspected](readme.md#yin) is Kai Zeng's arXiv:2610.03424v2 of 2 November 2026.
+The reading of 15 December 2026 UTC covered all 20 pages at the level of statements, proof mechanisms and dependencies.
+On 29 December 2026 UTC I checked the statements on p. 2 and the use of the normalization theorem on pp. 3–6 against this edition.
+These inspections do not constitute an independent review of the entire chain.
+The disclosure on p. 19 mentions ChatGPT and proof-development ideas from GPT-6 Astra.
 
-### Section 3: Explicit finitely generated torsion-free non-hyperlinear groups (pp. 4--6)
+### The pair in Section 3
 
-`Zen26` Section 3 replaces the characteristic-\(p\) polynomial ring of `KT26` Theorem E by the integral Laurent polynomial ring \(R=\mathbb Z[x_1^{\pm 1},x_2^{\pm 1},x_3^{\pm 1}]\) and subring \(R_+=\mathbb Z[x_1,x_2,x_3]\), forming \(\Gamma=\operatorname{EL}_3(R)\rtimes\operatorname{SL}_3(\mathbb Z)\) (where \(A=(a_{ij})\in\operatorname{SL}_3(\mathbb Z)\) acts by monomial automorphisms \(x_j\mapsto\prod_{i=1}^3 x_i^{a_{ij}}\)) and \(H=\operatorname{EL}_3(R_+)<\Gamma\).
-Evaluating at \((x_1,x_2,x_3)=(1,1,1)\) and reducing modulo \(3\) gives a surjective group homomorphism \(\Phi:\Gamma\rightarrow\operatorname{SL}_3(\mathbb F_3)\times\operatorname{SL}_3(\mathbb F_3)\), \((M(x),A)\mapsto(M(1)\bmod 3,\,A\bmod 3)\); put \(\Gamma_0=\ker\Phi\) and \(H_0=H\cap\Gamma_0\) (finite-index normal subgroups of \(\Gamma\) and \(H\), respectively).
+[Proposition 3.1, p. 4](../../../literature/pdf/Zen26.pdf#page=4) uses
+\[
+ R_+=\mathbb Z[x_1,x_2,x_3],\quad
+ R=\mathbb Z[x_1^{\pm1},x_2^{\pm1},x_3^{\pm1}],\quad
+ H_{\mathbb Z}=\operatorname{EL}_3(R_+),\quad
+ \Gamma_{\mathbb Z}=\operatorname{EL}_3(R)\rtimes\operatorname{SL}_3(\mathbb Z).
+\]
+Here \(S\) sends \(x^v\) to \(x^{Sv}\).
+Let \(\Gamma_0\) be the kernel of evaluation of both components at \((1,1,1)\) followed by reduction modulo \(3\), and put \(H_0=H_{\mathbb Z}\cap\Gamma_0\).
+The groups \(\Gamma_0,H_0\) are finitely generated, residually finite, torsion-free and Kazhdan.
+The proof uses the universal lattice theorem of Ershov and Jaikin-Zapirain and permanence under extensions and passage to finite index.
+Reduction of coefficients modulo integers and of exponents modulo finite lattices separates elements.
+For torsion, the level-three integral congruence argument first forces \(S=I\) and \(g(1,1,1)=I\) in a finite order pair \((g,S)\).
+Then substitute \(x_i=1+y_i\) into formal series over \(\mathbb Q\).
+A first nonzero homogeneous term of \(g-I\) would persist in each positive power with coefficient multiplied by the exponent.
 
-1. **Torsion-free Kazhdan infranormal nonnormal pair (Propositions 3.1--3.3, pp. 4--5):**
-   - By `EJZ10` Theorem 1.1 and finite-index/semidirect-product permanence of Kazhdan's Property (T) (`BHV08` Theorems 1.7.1 and 1.4.5 and `EJZ10` Corollary 1.2), both \(\Gamma_0\) and \(H_0\) are finitely generated Kazhdan groups (`Proposition 3.2`).
-   - By Minskii's congruence torsion-freeness argument (`Proposition 3.1`: if \((I+3X)^p=I\) for a prime \(p\) over the UFD \(R\), \(3\)-adic valuation of binomial terms rules out both \(p\ne 3\) and \(p=3\)), both \(\ker(\operatorname{EL}_3(R)\rightarrow\operatorname{SL}_3(\mathbb F_3))\) and \(\ker(\operatorname{SL}_3(\mathbb Z)\rightarrow\operatorname{SL}_3(\mathbb F_3))\) are torsion-free, so \(\Gamma_0\) and \(H_0\) are **torsion-free**.
-   - Using unimodular matrices \(A\in\ker(\operatorname{SL}_3(\mathbb Z)\rightarrow\operatorname{SL}_3(\mathbb F_3))\) with nonnegative entries (which map \(R_+\) into \(R_+\), hence satisfy \(A H_0 A^{-1}\le H_0\)) together with elementary conjugates shifting negative monomial exponents into \(R_+\) (`Proposition 3.3`, adapting `KT26` Theorem E modulo \(3\)), the compression semigroup \(P_{H_0}=\{t\in\Gamma_0 : tH_0 t^{-1}\le H_0\}\) generates \(\Gamma_0\), while \(E_{12}(3x_1^{-1})\in\Gamma_0\) fails to normalize \(H_0\) (and \(H_0\) has infinite index in \(\Gamma_0\)).
-2. **Ten-line proof of non-hyperlinearity for the split permutational wreath extension (Proposition 3.4, p. 5):**
-   Form the split extension
-   \[
-      E=\Biggl(\bigoplus_{\Gamma_0/H_0}\mathbb Z\Biggr)\rtimes\Gamma_0,
-   \]
-   where \(\Gamma_0\) permutes the coordinates indexed by left cosets \(\Gamma_0/H_0\) by left translation; let \(a\in\bigoplus_{\Gamma_0/H_0}\mathbb Z\) be the generator of the base coset \(eH_0\).
-   Because \(H_0\) stabilizes \(eH_0\), \(a\) commutes with \(H_0\), and \(E\) is finitely generated (by finite generating sets of \(\Gamma_0\) together with \(a\)) and torsion-free (as an extension of torsion-free groups).
-   Choose \(t\in\Gamma_0\) and \(r\in H_0\) with \(r\notin tH_0 t^{-1}\) (valid since \(t^{-1}H_0 t\not\ge H_0\) when \(t^{-1}\notin N_{\Gamma_0}(H_0)\), or choose \(g\in\Gamma_0\setminus P_{H_0}^{-1}\) so \(gH_0\ne eH_0\) is moved by some \(r\in H_0\): explicitly, pick \(t\in\Gamma_0\) and \(r\in H_0\) such that \(rtH_0\ne tH_0\), i.e. \(t^{-1}rt\notin H_0\)).
-   Then in \(E\), \(tat^{-1}\) is the generator at coset \(tH_0\), while \(r(tat^{-1})r^{-1}=(rt)a(rt)^{-1}\) is the generator at the distinct coset \(rtH_0\ne tH_0\), so the commutator \(w:=[r,tat^{-1}]\in\bigoplus_{\Gamma_0/H_0}\mathbb Z\) is **nontrivial** in \(E\).
-   Yet for **every** homomorphism \(\pi:E\rightarrow U(\mathcal M)\), since \(\pi(a)\in\pi(H_0)'\cap\mathcal M\) and [ALT26/Yin_U001](../ALT26/Yin_U001.md#alt26-u001) Corollary D (= Theorem B + [Tho26/Yin_U001](../Tho26/Yin_U001.md#tho26-u001) Theorem 1.2) forces \(\pi(\Gamma_0)\) to normalize \(\pi(H_0)'\cap\mathcal M\), the conjugate \(\pi(tat^{-1})=\pi(t)\pi(a)\pi(t)^{-1}\) STILL lies in \(\pi(H_0)'\cap\mathcal M\) and therefore commutes with \(\pi(r)\) for all \(r\in H_0\)!
-   Hence \(\pi(w)=I\) in **every** tracial matrix-ultraproduct representation \(\pi:E\rightarrow U(\mathcal M)\), proving in ten lines (without Bass--Serre normal forms) that \(E\) is not hyperlinear!
-   `Proposition 3.5` (pp. 5--6) likewise records that the torsion-free amalgamated double \(\Delta=\Gamma_0*_{H_0}\Gamma_0\) is finitely generated, torsion-free, and non-hyperlinear (and its group von Neumann algebra \(\mathcal N(\Delta)\) is non-QWEP).
+[Lemma 3.2 and Proposition 3.3, p. 5](../../../literature/pdf/Zen26.pdf#page=5) prove infranormality and nonnormality of \(H_0\) in \(\Gamma_0\).
+The nonnegative elementary substitutions and \(H_{\mathbb Z}\) belong to the compression monoid of \(H_{\mathbb Z}\).
+The substitutions generate the full substitution group, whose conjugates of polynomial elementary matrices supply the Laurent monomials.
+Lemma 3.2 passes generation by the compression monoid to the finite-index normal subgroup using representatives in the monoid.
+In (3.2) Zeng's choices, written using matrix units, are
+\[
+     t=(I,I+3E_{12}),\qquad r=(I+3x_2E_{12},I).
+\]
+Then \(tH_0t^{-1}\subset H_0\) but \(t^{-1}rt=(I+3x_1^{-3}x_2E_{12},I)\notin H_0\).
+The distinct substitution components of the powers of \(t\) give infinitely many cosets.
 
-### Sections 4--7: QWEP permanence for twisted crossed products (pp. 6--19)
+### The two non-hyperlinear groups
 
-- **Main QWEP permanence results (Theorems 1.2--1.3, pp. 2, 11--18):**
-  Using Ozawa's characterization of QWEP von Neumann algebras ([Oza04](../../../literature/pdf/Oza04.pdf#page=23), Corollary 6.2), `Zen26` proves that if \(G\) acts on a QWEP von Neumann algebra \(M\) with 2-cocycle \(\omega\), then the twisted crossed product \(M\rtimes_{\alpha,\omega}G\) is QWEP whenever \(G\) is amenable (`Proposition 4.1`), whenever \((G,\omega)\) is cocycle-sofic—and in particular whenever \(G\) is sofic and \(\omega\equiv 1\) (`Theorem 1.2` / `Corollary 5.5`, covering regular wreath products \(A\wr G\) over **sofic** acting groups \(G\)), or under free products and amenable-amalgamated decompositions under mild projection/trace hypotheses (`Theorem 1.3`).
-- **Relevance to [Yin_T_A0007_v3](../../../tasks/Yin_T_A0007_v3.md#contract):**
-  Theorem 1.2 highlights why the regular wreath product \(G_D=C_3\wr H_2\) of [C462](../../../claims/Yin_C_A0462_v1.md#statement) faces a genuine hyperlinearity barrier when \(H_2\) is non-sofic (known regular-wreath QWEP permanence requires a sofic acting group), motivating the wreath-free hyperbolic HNN reduction via [JZ26/Yin_U001](../JZ26/Yin_U001.md#jz26-u001) and [CF26/Yin_U001](../CF26/Yin_U001.md#cf26-u001).
+[Proposition 3.4](../../../literature/pdf/Zen26.pdf#page=5) uses
+\[
+                  E=\left(\bigoplus_{\Gamma_0/H_0}\mathbb Z\right)\rtimes\Gamma_0
+\]
+with the left translation action and \(a\) the generator at the identity coset.
+The word \(w=[r,tat^{-1}]\) is nontrivial since \(rtH_0\ne tH_0\).
+For a representation \(\pi\) in a tracial matrix ultraproduct, \(\pi(a)\) commutes with \(\pi(H_0)\).
+The normalization theorem applied to \(\Gamma_0,H_0\) gives the same for \(\pi(tat^{-1})\), hence \(\pi(w)=1\).
+The input is [Theorems 2.2–2.3, p. 3](../../../literature/pdf/Zen26.pdf#page=3), using [ALT26, Theorem B](../ALT26/Yin_U001.md#tracial-ultraproducts-and-the-group-consequences) and [Tho26, Theorem 1.2](../../../literature/pdf/Tho26.pdf#page=2).
+The group \(E\) is finitely generated by \(a\) and generators of \(\Gamma_0\), and torsion-free by extension.
+
+[Proposition 3.5 and Corollary 3.6, p. 6](../../../literature/pdf/Zen26.pdf#page=6) give the finitely generated torsion-free non-hyperlinear double \(\Delta=\Gamma_0*_{H_0}\Gamma_0\) and the non-QWEP conclusions for \(L(E),L(\Delta)\).
+Both extensions split with residually finite kernel and quotient.
+For the double the quotient is the fold onto \(\Gamma_0\) and its kernel is free of countably infinite rank.
+
+### Scope of the crossed product statements
+
+[Theorem 1.1 on p. 2](../../../literature/pdf/Zen26.pdf#page=2) gives negative examples for QWEP permanence, already for actions of a residually finite group, including an action on the hyperfinite \(\mathrm{II}_1\) factor.
+Theorem 1.2 concerns a **scalar** cocycle \(\sigma\).
+For a trace-preserving action on a finite von Neumann algebra, and more generally an action admitting an invariant normal state, QWEP of \(M\rtimes_{\alpha,\sigma}G\) is equivalent to QWEP of both \(M\rtimes_\alpha G\) and \(L_\sigma(G)\).
+It still requires the conclusion for the untwisted crossed product.
+
+[Theorem 1.3, also Theorem 7.1 on p. 12](../../../literature/pdf/Zen26.pdf#page=12) treats a regular wreath product \(W=A^{(\Gamma)}\rtimes\Gamma\) of countable groups with **residually finite** acting group \(\Gamma\).
+For a scalar cocycle on \(W\), QWEP of its twisted group algebra is equivalent to QWEP of the twisted group algebras for the two restrictions to the identity lamp and to \(\Gamma\).
+These hypotheses do not give a general wreath product theorem for arbitrary sofic or hyperlinear acting groups.
+They therefore cannot justify a permanence step at that generality in the [earlier determinant discussion](../../../tasks/Yin_T_A0007_v3.md#starting-evidence-and-decisive-mechanisms).

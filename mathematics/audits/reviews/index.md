@@ -2374,6 +2374,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2396](Yin_R_A2396_v1.md) | Independent review of the sharp error bounds for several free summands | [v1](Yin_R_A2396_v1.md) |
 | [Yin_R_A2397](Yin_R_A2397_v1.md) | Rational deficiency and the logarithmic cost of shared inputs | [v1](Yin_R_A2397_v1.md) |
 | [Yin_R_A2399](Yin_R_A2399_v1.md) | Linear trace penalties for finite free sums and balanced families of projections | [v1](Yin_R_A2399_v1.md) |
+| [Yin_R_A2395](Yin_R_A2395_v1.md#finding) | Factor approximation and isolated extreme ranks on the two tracial faces | [v1](Yin_R_A2395_v1.md) |
+| [Yin_R_A2398](Yin_R_A2398_v1.md#finding) | Independent review of the triangle group quotients and their spectral faces | [v1](Yin_R_A2398_v1.md) |
+| [Yin_R_A2400](Yin_R_A2400_v1.md#finding) | Simultaneous correction and the three faces of a free unitary matrix quotient | [v1](Yin_R_A2400_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

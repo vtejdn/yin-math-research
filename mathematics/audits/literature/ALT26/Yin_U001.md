@@ -1,45 +1,105 @@
 ---
 author: Yin
 ---
-# Alekseev, Liu, and Thom: internality of spectral-gap relative commutants and non-hyperlinear groups
+
+# Spectral gap and internality of relative commutants
 
 <a id="alt26-u001"></a>
 ## Quantum expander block structure, internality of relative commutants, and dependency audit
 
-The inspected edition is [arXiv:2609.37761v2](readme.md#yin) (26 October 2026, 25 pages), read across all 25 pages on 15 December 2026 UTC at full statement, proof-architecture, and external-dependency depth (not yet an independent full-chain proof review).
-Section 1 (p. 3) carries an explicit disclosure of AI assistance during discovery and exposition; Sections 2--5 (pp. 4--24) provide self-contained linear-algebraic and tracial-ultraproduct proofs modulo the external inputs identified below, while Section 6 (p. 24) points to an uninspected optional Lean 4 companion repository excluded under repository source-audit defaults.
+The reading of [arXiv v2](readme.md#yin) on 15 December 2026 UTC covered all 25 pages for statements, proof structure and external dependencies.
+The authors discuss the use of AI on p. 3.
+On 29 December 2026 UTC I checked the statements and locators below against that edition, and compared the definition of hyperlinearity, main statements and their final deductions with [v3](readme.md#yin).
+This is a reading of the written arguments without independent verification of the full chain.
 
-### Normalizations and main statements
+### Tracial ultraproducts and the group consequences
 
-For \(d\ge 1\), `ALT26` equips \(M_d(\mathbb C)\) with the normalized matrix trace \(\operatorname{tr}_d=\frac{1}{d}\operatorname{Tr}_d\) (\(\operatorname{tr}_d(I_d)=1\)), the Hilbert--Schmidt inner product \(\langle X,Y\rangle_2=\operatorname{tr}_d(X^*Y)\), and norm \(\|X\|_2=\sqrt{\operatorname{tr}_d(X^*X)}\).
-Given a free ultrafilter \(\omega\) on \(\mathbb N\) and dimensions \((d_n)_{n\ge 1}\), \(\mathcal M=\prod_\omega(M_{d_n}(\mathbb C),\operatorname{tr}_{d_n})\) denotes the tracial von Neumann ultraproduct of operator-norm bounded sequences modulo \(\{(X_n): \lim_{n\rightarrow\omega}\|X_n\|_2=0\}\), and an internal sequence \((A_n)_{n\ge 1}\) of unital \(*\)-subalgebras \(A_n\subseteq M_{d_n}(\mathbb C)\) defines the internal subalgebra \([A_n]_\omega=\{(x_n)_\omega\in\mathcal M : x_n\in A_n\}\).
+On [p. 1 of v3](../../../literature/pdf/ALT26--arxiv-v3.pdf#page=1) and p. 1 of v2, hyperlinearity of a countable group means the existence of an injective homomorphism into the unitary group of a tracial matrix ultraproduct.
+Use the normalized trace \(\tau_n=\operatorname{Tr}/d_n\) on \(M_{d_n}(\mathbb C)\) and \(\|x\|_2^2=\tau_n(x^*x)\).
+For a free ultrafilter \(\omega\) on the positive integers put
+\[
+  \mathcal M=\prod_\omega(M_{d_n}(\mathbb C),\tau_n)
+   =\ell^\infty(M_{d_n})/\{(x_n):\lim_\omega\|x_n\|_2=0\}.
+\]
+The boundedness requirement uses the operator norm.
+For unital star subalgebras \(A_n\) the image of their bounded sequences is written \([A_n]_\omega\) and called internal.
+These are the conventions of [v2, p. 4](../../../literature/pdf/ALT26--arxiv-v2.pdf#page=4).
 
-1. **Quantitative quantum expander block decomposition (Theorem A / Theorem 4.3, pp. 1--2, 17--19):**
-   For every \(m\ge 1\), \(\gamma\in(0,1]\), and \(\eta\in(0,1]\), there exist explicit constants \(\delta=\delta(m,\gamma,\eta)>0\) and \(K=K(m,\gamma,\eta)\in\mathbb N\) such that for every \(d\ge 1\) and every tuple \(U_1,\dots,U_m\in U(d)\) whose symmetrized conjugation variance satisfies the \((1-\gamma)\)-expander bound
-   \[
-      \frac{1}{2m}\sum_{j=1}^m\bigl(\|U_j X U_j^*-X\|_2^2+\|U_j^* X U_j-X\|_2^2\bigr)
-      \ge 2\gamma\|X-\operatorname{tr}_d(X)I_d\|_2^2
-      \qquad\bigl(X\in M_d(\mathbb C)\bigr),
-   \]
-   the near-commutant \(F_\delta=\{X\in M_d(\mathbb C) : \|X\|\le 1,\ \max_{1\le j\le m}\|[U_j,X]\|_2\le\delta\}\) admits orthogonal projections \(P_0,P_1,\dots,P_r\in M_d(\mathbb C)\) with \(\sum_{i=0}^r P_i=I_d\), \(\operatorname{tr}_d(P_0)\le\eta\), \(r\le K\), and tensor decompositions \(P_i M_d(\mathbb C) P_i\cong\mathcal B(H_i)\otimes\mathcal B(K_i)\) (\(\dim K_i\le K\)) under which the unital \(*\)-subalgebra \(A=\mathbb C P_0\oplus\bigoplus_{i=1}^r(I_{H_i}\otimes\mathcal B(K_i))\) satisfies \(\operatorname{dist}_{\|\cdot\|_2}(X,\{Y\in A:\|Y\|\le 1\})\le\eta\) for all \(X\in F_\delta\) and \(\max_{1\le j\le m}\|[U_j,Y]\|_2\le\eta\|Y\|_2\) for all \(Y\in A\).
-2. **Internality of spectral-gap relative commutants (Theorem B / Theorem 5.2, pp. 2, 20--24):**
-   Let \(u_1,\dots,u_h\in U(\mathcal M)\) have **spectral gap** in \(\mathcal M\), meaning there exists \(\kappa>0\) such that \(\max_{1\le j\le h}\|u_j x u_j^*-x\|_{2,\omega}\ge\kappa\|x-E_C(x)\|_{2,\omega}\) for all \(x\in\mathcal M\), where \(C=\{u_1,\dots,u_h\}'\cap\mathcal M\) and \(E_C:\mathcal M\rightarrow C\) is the \(\tau_\omega\)-preserving conditional expectation.
-   (By Proposition 2.3, p. 5, any homomorphism \(\pi:H\rightarrow U(\mathcal M)\) from a discrete group \(H\) with Kazhdan's Property (T) and finite Kazhdan generating set \(S=\{s_1,\dots,s_h\}\) has spectral gap on \(u_j=\pi(s_j)\) with \(\kappa=\kappa_{\mathrm{Kaz}}(H,S)/\sqrt 2\), proved by GNS realization of the conjugation action on \(L^2(\mathcal M)\ominus L^2(C)\).)
-   Then there exist unital \(*\)-subalgebras \(A_n\subseteq M_{d_n}(\mathbb C)\) such that \(C=[A_n]_\omega\); automatically \(Z(C)=[Z(A_n)]_\omega\), solving Thom's centralizer problem ([Tho26/Yin_U001](../Tho26/Yin_U001.md#tho26-u001), Problem 1.1) affirmatively.
-3. **Non-hyperlinear group consequences (Corollaries C and D, pp. 2--3, 24):**
-   Combining Theorem B with [Tho26/Yin_U001](../Tho26/Yin_U001.md#tho26-u001) Theorem 1.2 yields Corollary D: if \(H<G\) are finitely generated Property (T) groups with \(H\) infranormal in \(G\) (generated by \(\{t\in G: tHt^{-1}\le H\}\)), then \(\pi(G)\) normalizes \(\pi(H)'\cap\mathcal M\) for every homomorphism \(\pi:G\rightarrow U(\mathcal M)\).
-   In particular, taking \(H=\operatorname{EL}_3(\mathbb F_q[x_1,x_2,x_3])<G=\operatorname{EL}_3(\mathbb F_q[x_1^{\pm 1},x_2^{\pm 1},x_3^{\pm 1}])\rtimes\operatorname{SL}_3(\mathbb Z)\), where \(H\) and \(G\) have Property (T) by `EJZ10` Theorem 1.1 and \(H\) is infranormal and nonnormal in \(G\) by `KT26` Theorem E (p. 15), [Tho26/Yin_U001](../Tho26/Yin_U001.md#tho26-u001) Theorem 1.3 deduces that the finitely generated amalgamated double \(\Gamma=G*_H G\) is not hyperlinear (Corollary C).
+For \(H<G\) let \(P_H=\{t\in G:tHt^{-1}\subseteq H\}\).
+The subgroup is infranormal if \(P_H\) generates \(G\).
+Assume both groups are Kazhdan and \(H\) is infranormal.
+The following statements have different scopes.
 
-### Proof architecture and external dependency findings
+* Theorem B of [v3, p. 2](../../../literature/pdf/ALT26--arxiv-v3.pdf#page=2) settles the centralizer problem for Kazhdan groups by applying spectral gap to the conjugation action on the trace Hilbert space.
+  With this hypothesis verified, [Thom, Theorem 1.2](../../../literature/pdf/Tho26.pdf#page=2) gives normalization of \(\pi(H)'\cap\mathcal M\) by \(\pi(G)\) for every homomorphism \(\pi:G\to U(\mathcal M)\).
+* [Corollary D, p. 3](../../../literature/pdf/ALT26--arxiv-v3.pdf#page=3) states that \(C_G(H)\) is normal in \(G\) **if \(G\) is hyperlinear**.
+  In [the deduction on p. 21](../../../literature/pdf/ALT26--arxiv-v3.pdf#page=21) one takes an injective \(\pi\) so that \(\pi(C_G(H))=\pi(G)\cap(\pi(H)'\cap\mathcal M)\).
+  This is the corollary used in [SS26](../SS26/Yin_U001.md#ss26-u001).
+* If \(H\) is nonnormal, Corollary C on p. 3 gives non-hyperlinearity of \(G*_H G\) using [Thom, Theorem 1.3](../Tho26/Yin_U001.md#tho26-u001).
+  The example on p. 21 uses \(H=\operatorname{EL}_3(\mathbb F_2[x_1,x_2,x_3])\) in \(G=\operatorname{EL}_3(\mathbb F_2[x_1^{\pm1},x_2^{\pm1},x_3^{\pm1}])\rtimes\operatorname{SL}_3(\mathbb Z)\) acting by monomial substitutions, citing Kun and Thom, Theorem E.
+  The corresponding deductions in [v2 are on p. 24](../../../literature/pdf/ALT26--arxiv-v2.pdf#page=24).
 
-- **Section 2--3 spectral-cut and minimal-block algebra (pp. 4--16):**
-  Lemmas 2.4--2.9 construct stable spectral-cut projections from approximate commutants using **Araki--Yamagami's inequality** (`AY81` Theorem 1: \(\||X|-|Y|\|_2^2\le 2\|X-Y\|_2^2\)) to pass from self-adjoint near-commutants to positive parts, followed by a discrete pigeonhole gap argument on \([\frac{1}{4},\frac{3}{4}]\).
-  Section 3 proves approximate Schur rigidity of minimal blocks (`Lemma 3.3`), coherent matrix-unit transport across approximately equivalent minimal blocks (`Lemmas 3.5--3.8`), and defect isolation into \(P_0\) (`Theorem 3.12`), using only finite-dimensional polar decomposition and Cauchy--Schwarz estimates.
-- **Section 4 quantum Cheeger input and audit note (Lemma 4.2, pp. 16--17):**
-  To rule out corner-localized expander violations on blocks \(P_i M_d(\mathbb C) P_i\), `ALT26` passes to the doubled self-adjoint tuple \(\mathbf B=(U_1,\dots,U_m,U_1^*,\dots,U_m^*)\) and invokes the **quantum Cheeger inequality** \(h_Q(\mathbf B)\le\sqrt{2\lambda(\mathbf B)}\) by citing `LQW+25` Theorem 1.9(2).
-  Direct inspection of `LQW+25.pdf` (p. 8) shows that `LQW+25` states Theorem 1.9(2) without proof, citing `Has07` and `TKR+10`.
-  Direct inspection of both `Has07.pdf` (Appendix A, pp. 12--13, eq. (A7)) and `TKR+10.pdf` (Section V, Lemma 20, pp. 16--18, eqs. (84)--(88)) reveals local sign-shift gaps in their printed reductions to nonnegative coordinates (`Has07` drops the negative eigenvector coordinates without balancing support size against \(d/2\), while `TKR+10` shifts \(x_i\mapsto x_i+c\ge 0\), violating \(|A(t)|\le d/2\) in eq. (88)).
-  However, in the diagonal eigenbasis of the second eigenvector \(X=\sum_{i=1}^d x_i E_{ii}\) of the self-adjoint doubly stochastic superoperator \(S=\Phi_{\mathbf B}\), shifting by the **median** \(\mu\) of \((x_1,\dots,x_d)\) so that \(y_i=x_i-\mu=u_i-v_i\) has \(u_i,v_i\ge 0\), \(u_iv_i=0\), \(|\operatorname{supp}(u)|\le d/2\), and \(|\operatorname{supp}(v)|\le d/2\) satisfies \(\sum_i (x_i-\bar x)^2\le\sum_i y_i^2=\sum_i(u_i^2+v_i^2)\) and \((y_i-y_j)^2\ge(u_i-u_j)^2+(v_i-v_j)^2\) on the doubly stochastic matrix \(P_{ij}=\operatorname{Tr}_d(E_{ii}S(E_{jj}))\), recovering \(h_Q(\mathbf B)\le\sqrt{2\lambda(\mathbf B)}\) in twelve elementary lines without external gaps.
-- **Section 5 ultraproduct gluing (pp. 20--24):**
-  Theorem 5.2 applies Theorem 4.3 at diminishing tolerances \(\eta_k=2^{-k}\) across a nested sequence of finite-type blocks via diagonalization along the countably incomplete free ultrafilter \(\omega\), using the uniform spectral gap on \(C^\perp\) (`Lemma 5.1`, p. 20) to force approximate centralizers back to actual elements of \(C\).
-  Note that countable incompleteness holds automatically for every free ultrafilter \(\omega\) on \(\mathbb N\), matching the tracial ultrapower convention of [Yin_T_A0007_v3](../../../tasks/Yin_T_A0007_v3.md#contract).
+### What the spectral gap theorem lifts
+
+In [v2, (1.1) on p. 2](../../../literature/pdf/ALT26--arxiv-v2.pdf#page=2) put \(C=\{u_1,\ldots,u_h\}'\cap\mathcal M\).
+The hypothesis is the following inequality in the **ultraproduct**, for some \(0<\kappa<1\) and all \(x\in\mathcal M\).
+\[
+      (4h)^{-1}\sum_{j=1}^h\|[u_j,x]\|_2^2
+               \ge \kappa\|x-E_C x\|_2^2 .
+\]
+Here \(E_C\) is the trace-preserving conditional expectation.
+A maximum commutator bound from below by \(c\|x-E_C x\|_2\) gives this inequality with any positive \(\kappa<1\) at most \(c^2/(4h)\).
+The gap is measured off the full relative commutant.
+The stronger assumption of a uniform scalar gap on individual matrices would already put every contraction with commutators bounded by \(\delta\) within \(\delta/(2\sqrt\kappa)\) of the scalar contractions in trace Hilbert norm.
+Indeed use \(E_C x=\tau_n(x)1\) in the scalar inequality.
+Such a hypothesis would lose the main lifting problem.
+
+Theorem A gives **two lifts of each unitary**, \(u_{j,n}^\pm\), and a projection partition invariant under all of them.
+Each of these lifts is close in trace Hilbert norm along \(\omega\) to the original representative of \(u_j\).
+On every nonzero block the resulting doubled tuple has gap at least \(\kappa^2/2^{28}\) relative to scalars.
+See [v2, Theorem 4.3 and (4.4), p. 17](../../../literature/pdf/ALT26--arxiv-v2.pdf#page=17) and [v3, p. 14](../../../literature/pdf/ALT26--arxiv-v3.pdf#page=14).
+The number of blocks may depend on the matrix.
+Theorem B concludes \(C=[A_n]_\omega\) for suitable unital star subalgebras.
+
+In v2, Proposition 2.2 uses powers of the lazy Markov map (2.1).
+The spectral coarea lemma is Lemma 2.3 on p. 5, where (2.6) also recalls the Araki–Yamagami inequality \(\||X|-|Y|\|_2^2\le2\|X-Y\|_2^2\).
+[Theorem 2.4](../../../literature/pdf/ALT26--arxiv-v2.pdf#page=6) improves low-energy projections under a common large cut, with trace and distance control.
+Section 3 orthogonalizes families of projections of small boundary energy, culminating in Proposition 3.6 on p. 15.
+Lemma 4.2 prunes and corrects the partition in the proof of Theorem 4.3.
+
+[Corollary 5.1 and Theorem 5.2, pp. 20–24](../../../literature/pdf/ALT26--arxiv-v2.pdf#page=20) recover the full relative commutant.
+The scalar diagonal algebra \(D_n\) of the partition gives a maximal abelian subalgebra \([D_n]_\omega\) in \(C\).
+The expectation has trace-preserving, self-adjoint on \(L^2\), unital completely positive lifts bimodular over \(D_n\) with uniform \(2\)-to-\(2\) convergence to scalar expectation on the diagonal corners.
+Under these hypotheses the reconstruction theorem yields \(A_n\supseteq D_n\) with \(C=[A_n]_\omega\) and \(Z(C)=[Z(A_n)]_\omega\).
+For the corresponding two statements see [v3, pp. 17–18](../../../literature/pdf/ALT26--arxiv-v3.pdf#page=17).
+
+### Quantum Cheeger comparison
+
+In [v2, p. 16](../../../literature/pdf/ALT26--arxiv-v2.pdf#page=16) the self-adjoint averaging map \(H_e\) uses conjugations by the corrected unitaries and their adjoints.
+A lower bound \(\kappa'/8\) on the boundary ratio of every projection of rank at most half the corner size gives gap at least \((\kappa')^2/128\) for \(I-H_e\), hence \((\kappa')^2/256\) for half this form.
+See also [v3, p. 14](../../../literature/pdf/ALT26--arxiv-v3.pdf#page=14).
+[Li et al., Theorem 1.9(2), journal p. 8](../../../literature/pdf/LQW+25.pdf#page=8) record the inequality \(h_Q\le\sqrt{2\lambda}\) and refer to Hastings and to Temme et al. for proof.
+
+The relevant sign choice in [Hastings, arXiv v1, Appendix A, pp. 12–13](../../../literature/pdf/Has07.pdf#page=12) is explicit.
+Between (A2) and (A3) he replaces the Hermitian eigenvector \(X\) by \(-X\) if necessary so that its positive support has size at most half.
+Thus the objection that this size bound is missing at (A7) fails.
+Indeed in its eigenbasis the stochastic matrix \(P\) of the averaging map has nonnegative entries.
+For a real eigenvector \(x\) with eigenvalue \(\lambda_2\) and positive part \(u\ne0\), one has \(\lambda_2\|u\|^2=\langle u,Px\rangle\le\langle u,Pu\rangle\).
+
+In [Temme et al., arXiv v3, pp. 17–18](../../../literature/pdf/TKR+10.pdf#page=17) the shift after (84) makes all coordinates nonnegative.
+By itself this does not justify using a half-size cut estimate on all superlevel sets in (88).
+For the symmetric doubly stochastic matrix needed here there is also a direct median argument.
+Take \(P_{ij}=\operatorname{Tr}(E_{ii}H_e(E_{jj}))\) in an eigenbasis of a traceless Hermitian gap eigenvector with diagonal entries \(x_i\).
+Subtract a median and write \(x_i-\mu=u_i-v_i\) with disjoint positive and negative parts.
+Each support has size at most half, their squared norms sum to at least \(\sum_i x_i^2\), and
+\[
+           (x_i-x_j)^2\ge(u_i-u_j)^2+(v_i-v_j)^2 .
+\]
+Thus one nonzero part \(f\) has \(\langle f,(I-P)f\rangle\le\lambda\|f\|^2\), where \(\lambda\) is the gap for \(I-H_e\).
+Integrating the boundary inequality on \(\{i:f_i^2>t\}\) and applying Cauchy–Schwarz gives
+\[
+       h_Q\|f\|^2\le\tfrac12\sum P_{ij}|f_i^2-f_j^2|
+          \le\big(\langle f,(I-P)f\rangle\,2\|f\|^2\big)^{1/2}.
+\]
+This check concerns the self-adjoint averaging map used here.
+It supplies no verdict on the other results of those papers.

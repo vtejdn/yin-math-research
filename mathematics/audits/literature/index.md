@@ -384,9 +384,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [MTB16/Yin_U001](MTB16/Yin_U001.md#mtb16-u001) | Root products in a binomial and three local issues in the preprint on hereditary irreducibility. |
 | [Cor06/Yin_U001](Cor06/Yin_U001.md#cor06-u001) | Graph constraints and the direction of the free subgroup conclusion in Proposition 2.10. |
 | [Wad15/Yin_U001](Wad15/Yin_U001.md#wad15-u001) | Remainder and final index in the square-free coefficient argument of Lemma 4.7. |
-| [ALT26/Yin_U001](ALT26/Yin_U001.md#alt26-u001) | ArXiv v2 quantum expander block structure, internality of spectral-gap relative commutants, non-hyperlinear Corollaries C--D, and the quantum Cheeger dependency audit. |
+| [ALT26/Yin_U001](ALT26/Yin_U001.md#alt26-u001) | Quantum expanders, internality of relative commutants, the hyperlinearity convention and group corollaries in arXiv v2 and v3, and the quantum Cheeger dependency. |
 | [Tho26/Yin_U001](Tho26/Yin_U001.md#tho26-u001) | ArXiv v1 relative Stinespring near-inclusion repair, conditional-median no-drift for infranormal Kazhdan pairs, and non-hyperlinearity of the amalgamated double. |
-| [Zen26/Yin_U001](Zen26/Yin_U001.md#zen26-u001) | ArXiv v2 torsion-free Kazhdan infranormal pair, ten-line non-hyperlinear split permutational wreath extension, and twisted crossed-product QWEP permanence. |
+| [Zen26/Yin_U001](Zen26/Yin_U001.md#zen26-u001) | The torsion-free Kazhdan pair, non-hyperlinear split extension and failure of QWEP permanence for twisted crossed products in arXiv v2. |
 | [SS26/Yin_U001](SS26/Yin_U001.md#ss26-u001) | ArXiv v2 Kazhdan Property (T) for higher Brin--Thompson groups \(nV\) and elementary matrix groups at large \(n\), and Fournier-Facio's finitely presented simple non-hyperlinear deduction. |
 | [CF26/Yin_U001](CF26/Yin_U001.md#cf26-u001) | Circle-valued twists, integral Schur multipliers in ranks at least three, and amalgamated products and HNN extensions over amenable groups. |
 | [JZ26/Yin_U001](JZ26/Yin_U001.md#jz26-u001) and [JZ26 unaudited discovery overview](JZ26/readme.md#unaudited-discovery-overview) | Incidence group, actual high-girth parameters, modular projection identity and the two later group extensions. |
