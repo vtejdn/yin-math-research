@@ -142,6 +142,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    They allow successive generalized inverses at logarithm zero, limits for the trace of \(\log(1+|\cdot|)\) on differences and restriction of integrable elements to a coset of the kernel of any homomorphism into a sofic group.
    A finite list of cosets with arbitrary affiliated coefficients can be separated even in the presence of an integrable remainder.
    On sofic groups the integrable elements of these larger rings are exactly the integral group rings.
+   Without a sign hypothesis, [C2426](../claims/Yin_C_A2426_v1.md#decision-reviewed-torus-laws) gives the sign for polynomial matrices in commuting selfadjoint integral matrices of norm at most two and integral unitaries.
+   Their joint law lifts to finitely many Haar translates, with spectral projections for sign orbits in the complex group ring.
+   Over torsion-free groups the orbit traces are integers, and independent free letters still allow uniform power tails for fixed expressions with genuine square inverses.
+   For a commuting tuple with only the corresponding joint Brown support and inverse assumptions, compare the actual rank with the integrated rank before using the omitted-zero estimate.
    [C2399](../claims/Yin_C_A2399_v1.md#decision-reviewed-relative-tails) treats abelian fractions with arbitrary affiliated right coefficients over a subgroup.
    A vanishing lower limit of \(t\,d_T(t)\) forces a finite coset sum whose coefficients use only integral abelian fractions of the subgroup acting on the original coefficients.
    Thus for trace-integrable values one can place the ring of C2396 on one side and abelian fractions of any overgroup on the other, with soficity needed only in the subgroup.
