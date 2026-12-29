@@ -104,6 +104,8 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    The coefficients stay in the additive group of one chosen difference and its length bound increases by at most one, even for an increasing union of cyclic subgroups.
    For an infinite cyclic quotient [C2358](../claims/Yin_C_A2358_v1.md#decision-reviewed-cyclic-cosets) allows arbitrary affiliated coefficients on the normal subgroup.
    After an invertible multiplier there, the weak tail test forces cancellation of all cyclic denominators by finite sums of translates.
+   For torsion-free amenable first groups [C2360](../claims/Yin_C_A2360_v1.md#decision-reviewed-coset-cocycle) isolates the obstruction from nonprincipal cocycles on cosets of virtually polycyclic subgroups.
+   A noncyclic group with this obstruction has a series starting at a cyclic subgroup whose generator lies in a noncyclic abelian group.
    Test the commuting pair with one free neighbor for fixed affiliated coefficients and changes of scale on both sides.
    [C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) shows that failure of A0002 already gives arbitrarily slow decay of \(tF_B(t)\) on single torsion-free amenable scalar squares with nonzero kernel, where \(F_B(t)\) counts positive singular values below \(e^{-t}\).
    The entire logarithm remains finite because each cut interval has summable cost.
