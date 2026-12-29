@@ -910,3 +910,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Sze75 unaudited discovery overview](Sze75/readme.md#unaudited-discovery-overview) | Strongly regular rings and division rings over the Boolean space of central idempotents. |
 | [Edw67 unaudited discovery overview](Edw67/readme.md#unaudited-discovery-overview) | Affine separation and exposure of closed faces of Choquet simplices. |
 | [TZ12 unaudited discovery overview](TZ12/readme.md#unaudited-discovery-overview) | Linear relaxations of local costs on finite domains, including lattice costs. |
+| [GH86 unaudited discovery overview](GH86/readme.md#unaudited-discovery-overview) | Ordered tensor products, extreme states, dimension group realization and the question about closed faces on pp. 657–658. |
