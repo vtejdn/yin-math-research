@@ -58,6 +58,8 @@ Focus strictly on discriminating tests applicable to barrier-bearing torsion-fre
    Thus any failure can coexist with eventual exact agreement on all matrices over each of those fixed subgroups of infinite index.
    By [C2263](../claims/Yin_C_A2263_v1.md#decision-reviewed-finite-freeness) and [the free rank in C833](../claims/Yin_C_A0833_v1.md#decision-reviewed-free-pair), transporting a rank at distance \(\eta>0\) from the integers requires at least \(\eta(1+\lfloor m_j/8\rfloor)\) coordinates in any row description by the two cyclic group rings, counting the witnesses.
    The same obstruction applies to coordinate images.
+   [C2275](../claims/Yin_C_A2275_v1.md#decision-reviewed-projection-comparison) replaces the number of coordinates by the free rank of the full system and also controls the kernel projection after expectation onto the base.
+   Its graph comparison works with any number of algebras and any real affine rescaling of a self-adjoint expression.
    Test for moving positive defects of order \(1/m_j\) on descriptions of bounded size.
    For the different tests of [C2267](../claims/Yin_C_A2267_v1.md#decision-reviewed-rank-stability) on \(U\times G_{L,D}\), a single power \(u^{\lfloor\log_2 L\rfloor}\) in the coefficient group suffices.
    A0004 is equivalent to finding a repeated rank among the \(2^{L+1}\) choices of \(D\) for infinitely many \(L\) for each fixed template.

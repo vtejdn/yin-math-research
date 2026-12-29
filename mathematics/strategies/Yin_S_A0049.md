@@ -277,6 +277,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2263](../claims/Yin_C_A2263_v1.md#decision-reviewed-finite-freeness) bounds the excess zero mass by the number of input and auxiliary coordinates divided by \(1+\lfloor m_j/8\rfloor\), uniformly even for arbitrary bounded functions of the individual letters.
    [C2264](../claims/Yin_C_A2264_v1.md#decision-reviewed-local-logarithms) gives an upper error \(O(1/m_j)\) and a lower error \(O((1+\log^+(1/s))/m_j)\) at shift \(s\) for each fixed format with bounded coefficient norm sum, even for arbitrary unitary functions of the individual letters.
    For a fixed loss in the power patterns of C2261 one must therefore reach \(s\le e^{-c m_j}\) for some \(c>0\).
+   [C2275](../claims/Yin_C_A2275_v1.md#decision-reviewed-projection-comparison) controls the slope on the entire logarithmic axis with error \(h/(L+1)\), even at a changing real center for self-adjoint tests.
+   Here \(h\) is the free rank of a linear system presenting the graph.
+   Look for uniform concentration on a bounded number of intervals on the logarithmic axis, so the slope estimate can be integrated without a prescribed lower cutoff.
    Test the remaining logarithmic integral of the Brown measure on the disk of radius \(1/N\) about \(1\) in C2264 (2), allowing the base to contain an arbitrary torsion-free group algebra.
    [C2266](../claims/Yin_C_A2266_v1.md#decision-reviewed-distant-commutations) supplies torsion-free virtually nilpotent pairs passing all free tests through \(2L+1\) powers while an arbitrary subset of \([L,2L]\) records commutation of one letter with its translates by powers of the product.
    [C2267](../claims/Yin_C_A2267_v1.md#decision-reviewed-rank-stability) reads these commutations on random intervals in a common coefficient group.
