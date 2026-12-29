@@ -2284,6 +2284,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2305](Yin_R_A2305_v1.md) | Independent review of logarithmic losses on a spectral cut | [v1](Yin_R_A2305_v1.md) |
 | [Yin_R_A2306](Yin_R_A2306_v1.md) | Sharp spectral tails and the two angle estimates for scaled products | [v1](Yin_R_A2306_v1.md) |
 | [Yin_R_A2307](Yin_R_A2307_v1.md) | Independent review of two successive inverse differences with fixed right coefficients | [v1](Yin_R_A2307_v1.md) |
+| [Yin_R_A2308](Yin_R_A2308_v1.md) | Independent review of the strict Gram inequality and the finite binary tree test | [v1](Yin_R_A2308_v1.md) |
 | [Yin_R_A2309](Yin_R_A2309_v1.md) | Small ranks and divisibility with two arbitrary first directions | [v1](Yin_R_A2309_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
