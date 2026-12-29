@@ -111,6 +111,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    When the first subgroup is not virtually abelian, each primitive is itself a sum of abelian fractions at the input length bound.
    For generalized inverses in this format [C2364](../claims/Yin_C_A2364_v1.md#decision-reviewed-row-bounds) bounds the logarithmic determinant of a nonzero integral matrix by the minors of the ordinary coefficient systems for the rows of the support projection.
    If each system has rank at most one, the lower bound is \((\log H)/h-K\) for coefficient height \(H\) and at most \(h\) terms per entry.
+   [C2371 v2](../claims/Yin_C_A2371_v2.md#decision-reviewed-normal-abelian) handles arbitrary repetitions of both first differences when some nonzero powers generate a group with torsion-free abelian kernel and cyclic quotient.
+   A comparison of polynomial sequences supplies denominators in the kernel that suffice to reduce all positive transverse ranks.
+   Clear the remaining left denominators before applying the cyclic estimate, as required by [the first review](../audits/reviews/Yin_R_A2341_v1.md#the-rank-zero-remainder).
    Test the commuting pair with one free neighbor for fixed affiliated coefficients and changes of scale on both sides.
    [C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) shows that failure of A0002 already gives arbitrarily slow decay of \(tF_B(t)\) on single torsion-free amenable scalar squares with nonzero kernel, where \(F_B(t)\) counts positive singular values below \(e^{-t}\).
    The entire logarithm remains finite because each cut interval has summable cost.
