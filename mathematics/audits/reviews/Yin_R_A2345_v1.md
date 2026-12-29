@@ -84,4 +84,4 @@ This review does not independently establish its full dependency chain or assess
 | --- | --- | --- |
 | [Finding](#finding) | [Statement](../../claims/Yin_C_A2378_v1.md#statement) | Both module rank ranges, all localizations for noncyclic derived group, tail implication, direction bounds and equality transfer. |
 | [Finding](#finding) | [Argument](../../claims/Yin_C_A2378_v1.md#argument) | Whole proof from the shifted grid minors through the common divisor and field arguments to the operator conclusions. |
-| [Finding](#finding) | [C2371 v2](../../claims/Yin_C_A2371_v2.md#decision-reviewed-normal-abelian) | Commuting powers, cyclic quotient, localization, common cutoff, ideal criterion, recovery and positive tests at their uses in C2373. |
+| [Finding](#finding) | [C2371 v2](../../claims/Yin_C_A2371_v2.md#decision-reviewed-normal-abelian) | Commuting powers, cyclic quotient, localization, common cutoff, ideal criterion, recovery and positive tests at their uses in C2378. |
