@@ -60,6 +60,8 @@ Focus strictly on discriminating tests applicable to barrier-bearing torsion-fre
    The same obstruction applies to coordinate images.
    [C2275](../claims/Yin_C_A2275_v1.md#decision-reviewed-projection-comparison) replaces the number of coordinates by the free rank of the full system and also controls the kernel projection after expectation onto the base.
    Its graph comparison works with any number of algebras and any real affine rescaling of a self-adjoint expression.
+   For the pairs in C2261, [C2279](../claims/Yin_C_A2279_v1.md#decision-reviewed-logarithmic-means) gives a uniform \(O(\log m_j/m_j)\) error even on spectral cuts of rational expressions in unrestricted powers.
+   This locates a possible small extra atom without excluding it.
    Test for moving positive defects of order \(1/m_j\) on descriptions of bounded size.
    For the different tests of [C2267](../claims/Yin_C_A2267_v1.md#decision-reviewed-rank-stability) on \(U\times G_{L,D}\), a single power \(u^{\lfloor\log_2 L\rfloor}\) in the coefficient group suffices.
    A0004 is equivalent to finding a repeated rank among the \(2^{L+1}\) choices of \(D\) for infinitely many \(L\) for each fixed template.

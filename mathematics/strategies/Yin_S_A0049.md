@@ -283,7 +283,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    Here \(h\) is the free rank of a linear system presenting the graph.
    [C2276](../claims/Yin_C_A2276_v1.md#decision-reviewed-unit-powers) gives two uniform power bounds after scaling each unit of positive singular mass by its own geometric mean on any fixed tree of free products and direct products by torsion-free abelian groups.
    The scalar step uses two alternative rows of weight one half and the integer rank of each trial restriction.
-   Test whether integrating over neighborhoods of these means controls the logarithms outside a set of order \(1/L\) at arbitrary complex coefficients.
+   [C2279](../claims/Yin_C_A2279_v1.md#decision-reviewed-logarithmic-means) gives a uniform \(O(\log L/L)\) error at every spectral cut and for each logarithmic mean after trimming mass \(D/(L+1)\) at each end of its unit interval and restoring length one.
+   For a fixed integral template on the powers the remaining lower bound problem is concentrated at the last positive endpoint, because the free positive tails have common power bounds.
+   Seek a further decomposition of that last piece by rank and by conditions on the actual group.
    Test the remaining logarithmic integral of the Brown measure on the disk of radius \(1/N\) about \(1\) in C2264 (2), allowing the base to contain an arbitrary torsion-free group algebra.
    [C2266](../claims/Yin_C_A2266_v1.md#decision-reviewed-distant-commutations) supplies torsion-free virtually nilpotent pairs passing all free tests through \(2L+1\) powers while an arbitrary subset of \([L,2L]\) records commutation of one letter with its translates by powers of the product.
    [C2267](../claims/Yin_C_A2267_v1.md#decision-reviewed-rank-stability) reads these commutations on random intervals in a common coefficient group.
