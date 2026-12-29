@@ -56,7 +56,9 @@ Focus strictly on discriminating tests applicable to barrier-bearing torsion-fre
    Integrality there suffices even though the two extreme coefficient estimates only control special matrices.
    [C2261](../claims/Yin_C_A2261_v1.md#decision-reviewed-free-restrictions) changes the marking of this same group so that every fixed finitely generated subgroup of infinite index in the free group eventually injects, while each subgroup of finite index always maps onto the whole group.
    Thus any failure can coexist with eventual exact agreement on all matrices over each of those fixed subgroups of infinite index.
-   Test whether a nonintegral rank can be transported at bounded cost in the number of powers of the changing pair.
+   By [C2263](../claims/Yin_C_A2263_v1.md#decision-reviewed-finite-freeness) and [the free rank in C833](../claims/Yin_C_A0833_v1.md#decision-reviewed-free-pair), transporting a rank at distance \(\eta>0\) from the integers requires at least \(\eta(1+\lfloor m_j/8\rfloor)\) coordinates in any row description by the two cyclic group rings, counting the witnesses.
+   The same obstruction applies to coordinate images.
+   Test for moving positive defects of order \(1/m_j\) on descriptions of bounded size.
    [C2174](../claims/Yin_C_A2174_v1.md#decision-reviewed-injectivity-orbit) reduces A0004 to enumerating the injective indices separately on each sparse orbit with one moving conjugate \(s^e x s^{-e}\), given the word problem of the universal group.
    Test whether elimination at one injective index permits an effective lower bound on the positive nullities of the remaining scalar differences.
    Under failure one orbit defeats every such bound even with the halting oracle.
