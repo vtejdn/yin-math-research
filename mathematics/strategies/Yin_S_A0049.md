@@ -77,7 +77,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2328](../claims/Yin_C_A2328_v1.md#decision-reviewed-coefficient-lattices) gives a modulus bound by replacing the coefficient lattice of all products of two geometric sums in the test by bounded generators.
    Even on a deficient square of identity augmentation in C2013, modulo \(b^a\) one fixed row of the multiplier needs at least \(c a^{1/3}\) such products of arbitrary lengths.
    For the divided residual itself, test whether the single cyclic function result of [C764](../claims/Yin_C_A0764_v1.md#decision-reviewed-cyclic-functions) persists with several directions in one product.
-   The case of commuting directions within each product still allows unrelated subgroups in different summands.
+   [C2330](../claims/Yin_C_A2330_v1.md#decision-reviewed-critical-poles) gives the exact integrability exponent when the directions commute within each product.
+   One critical intersection can be removed if the leading coefficient uses fewer tangential directions.
+   Test whether restricting to small spectral regions at that intersection yields a relation on the quotient by its normal lattice, even with other products on unrelated subgroups.
    [C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) shows that failure of A0002 already gives arbitrarily slow decay of \(tF_B(t)\) on single torsion-free amenable scalar squares with nonzero kernel, where \(F_B(t)\) counts positive singular values below \(e^{-t}\).
    The entire logarithm remains finite because each cut interval has summable cost.
    For the constant coefficient of a scalar kernel projection [C2204](../claims/Yin_C_A2204_v1.md#decision-reviewed-averaged-scalar) under the same hypothesis gives divergence of every positive moment of the absolute logarithm off zero.
