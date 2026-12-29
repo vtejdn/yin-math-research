@@ -136,6 +136,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    A vanishing lower limit of \(t\,d_T(t)\) forces a finite coset sum whose coefficients use only integral abelian fractions of the subgroup acting on the original coefficients.
    Thus for trace-integrable values one can place the ring of C2396 on one side and abelian fractions of any overgroup on the other, with soficity needed only in the subgroup.
    At fixed subgroup coefficients and lengths a trace norm bound gives a finite list of formulas across all overgroups.
+   [C2404](../claims/Yin_C_A2404_v1.md#decision-reviewed-varying-subgroups) lets the subgroup and its rational regular expressions vary under the determinant sign.
+   Even with a small spectral error there are effective divisibility tests for a target of rank bounded below.
+   A fixed rank denominator on the subgroup gives exact finite word tests for the weight kernel in every ambient group.
    Test whether an ideal of the required size persists over more general solvable kernels.
    Test the commuting pair with one free neighbor for fixed affiliated coefficients and changes of scale on both sides.
    [C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) shows that failure of A0002 already gives arbitrarily slow decay of \(tF_B(t)\) on single torsion-free amenable scalar squares with nonzero kernel, where \(F_B(t)\) counts positive singular values below \(e^{-t}\).
