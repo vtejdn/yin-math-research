@@ -244,7 +244,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    Their entropy and orbit conditions leave that case open.
    [C2352](../claims/Yin_C_A2352_v1.md#decision-reviewed-twisted-metrics) compares the infimum over all subspaces for a metric twisted by a finite action with the original infimum.
    For a metric over a subgroup \(A\), the limiting minimizing projections have support in the profinite closure of \(A\) and on finite orbits of height symmetries fixing \(A\) pointwise.
-   Use these projections directly over the edge von Neumann algebra to control free sums at fixed integral complexity.
+   [C2354 v2](../claims/Yin_C_A2354_v2.md#decision-reviewed-single-crossing) uses these projections at the two ends of an edge, including nonabelian edges with the stated isomorphism and support tests.
+   One shared input per crossing reduces the loss to \((\log 2)/2\) per unit of width.
+   The closed path argument gives zero expectation even on private blocks, where the compression itself may survive.
+   Test whether the same estimate can be iterated with a cost for earlier vertex operations and a common height after enlarging the groups.
    [C2246](../claims/Yin_C_A2246_v1.md#decision-reviewed-series-identities) compares affiliated identities with Novikov series using an invariant random order compatible with a homogeneous quasimorphism.
    A nonunit modulus in the scaling equation forces the least height of the product of the two \(n\)-th powers to grow at least quadratically, and exponentially for inverses of \(1-g\) with \(\phi(g)\ne0\).
    The stated commuting abelian denominators permit transfer of the identity to series even without an order.
