@@ -193,7 +193,11 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    A uniform bound requires control of all cuts up to the product rank.
    For two factors the best coefficient on the largest such loss is one plus the maximum number of nonzero orthogonal projections in the base.
    Even a uniform bound on the leading losses can fail to give individual finiteness for an infinite dimensional abelian base.
-   Compare the free logarithm with classical couplings when each family of coefficients commutes.
+   [C2474](../claims/Yin_C_A2474_v1.md#decision-reviewed-classical-couplings) treats two abelian coefficient algebras with all first factors on the left.
+   A classical coupling attains the free rank and the best logarithm at that rank among all tracial couplings.
+   The free logarithm is within a sharp entropy term.
+   For a single expression finite logarithm on the direct product implies finite logarithm on the free product.
+   Test whether direct powers suffice for a transfer to noncommuting coefficients via the exceptional scalars of rank pencils.
    [C2399](../claims/Yin_C_A2399_v1.md#decision-reviewed-relative-tails) treats abelian fractions with arbitrary affiliated right coefficients over a subgroup.
    A vanishing lower limit of \(t\,d_T(t)\) forces a finite coset sum whose coefficients use only integral abelian fractions of the subgroup acting on the original coefficients.
    Thus for trace-integrable values one can place the ring of C2396 on one side and abelian fractions of any overgroup on the other, with soficity needed only in the subgroup.
