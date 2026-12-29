@@ -64,7 +64,7 @@ Resolve this contract symmetrically, with an independent full-chain review `R` c
 
 ## Current decision
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-assigned)
 
 ## Lifecycle and completion
 
@@ -76,6 +76,19 @@ Resolve this contract symmetrically, with an independent full-chain review `R` c
 | status | proposed |
 | authority | On 29 December 2026 UTC Yin instructed auditing and refining the unexecuted Yin_T_E0001_v1 contract following the registration of the four E-series theoretical Tasks and activation of Yin_T_E0002_v1. |
 | reason | Tighten the unexecuted Yin_T_E0001_v1 contract in place with Kac-type two-sided Haar and finite-tensor-rank Hopf-algebra axioms, regular Kneser connectivity separating quantum-permutation clopen cosets, infinite-cost analytic and trace-slice countermodel gates, and loophole-free symmetric completion criteria while keeping lifecycle status proposed pending activation. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| contract | [Contract](#contract) | Kac-type two-sided Haar Hopf-bialgebra dual connectivity, \(r\)-fold Hopf-web amplification versus finite algebraic realization cost, six-class countermodel and anti-collapse gates, and symmetric completion criteria. |
+
+### Decision assigned
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-29T13:51 |
+| status | active |
+| authority | Yin assigned the main researcher to complete E0001, E0004 and E0003 in this order on 29 December 2026 UTC. |
+| reason | The first objective is the original higher Hopf-web question with its discrimination and non-collapse conditions. |
 
 | Relation | Target | Scope |
 | --- | --- | --- |

@@ -49,7 +49,7 @@ Resolve this contract symmetrically, with an independent full-chain review `R` c
 
 ## Current decision
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-assigned)
 
 ## Lifecycle and completion
 
@@ -61,6 +61,19 @@ Resolve this contract symmetrically, with an independent full-chain review `R` c
 | status | proposed |
 | authority | On 29 December 2026 UTC Yin instructed sequentially auditing and refining the unexecuted Yin_T_E0003_v1 and Yin_T_E0004_v1 contracts following the refinement of Yin_T_E0001_v1. |
 | reason | Tighten the unexecuted Yin_T_E0004_v1 contract in place by separating fixed-format 2L-free decay (C2267 and C2270) from legitimate integer commutator jumps at K asymp L, adding C2270's torsion-free measurable-projection doubly-exponential scale barrier, aligning open F0012 and F0018 interfaces, and closing trivial saturation loopholes in Criterion 2 while keeping lifecycle status proposed. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| contract | [Contract](#contract) | Finite-order amalgamated freeness perturbation capacity, near-unit Brown-measure singularity control across exponential and doubly-exponential scales, fractional-rank versus integer-jump separation at \(K\asymp L\), finite-support versus measurable-base countermodel gates, and symmetric completion criteria. |
+
+### Decision assigned
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-29T13:51 |
+| status | active |
+| authority | Yin assigned the main researcher to complete E0001, E0004 and E0003 in this order on 29 December 2026 UTC. |
+| reason | The finite-order freeness and Brown-measure question is assigned for research after completion of E0001. |
 
 | Relation | Target | Scope |
 | --- | --- | --- |
