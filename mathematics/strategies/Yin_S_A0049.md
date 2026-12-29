@@ -182,7 +182,11 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2469](../claims/Yin_C_A2469_v1.md#decision-reviewed-singular-flows) computes the best leading logarithms for disjoint edge coordinates in an acyclic network by maximizing a sum of leading edge integrals at the assigned flows.
    With cycles, counting the feedback determinant gives an error of at most \(\log 2\) per internal output coordinate.
    Only edges saturated in every maximum flow need finite logarithms.
-   Test how a repeated scalar lamp changes the logarithmic loss when vertex channels cannot be mixed independently.
+   [C2470](../claims/Yin_C_A2470_v1.md#decision-reviewed-one-phase) repeats a single phase on up to three coordinates in a product.
+   On torsion-free groups the rank attains the largest value over all scalar replacements in extensions.
+   Finite subgroups give the exact correction on other groups.
+   If a common scalar shift makes the two ranks sum to at most one, the logarithmic singular functions of the difference and the shifted direct sum have absolute integral distance at most \(4\log 2\).
+   Compare a free scalar replacement in arbitrary width with restrictions to subspaces and with classical couplings of commuting coefficients.
    [C2399](../claims/Yin_C_A2399_v1.md#decision-reviewed-relative-tails) treats abelian fractions with arbitrary affiliated right coefficients over a subgroup.
    A vanishing lower limit of \(t\,d_T(t)\) forces a finite coset sum whose coefficients use only integral abelian fractions of the subgroup acting on the original coefficients.
    Thus for trace-integrable values one can place the ring of C2396 on one side and abelian fractions of any overgroup on the other, with soficity needed only in the subgroup.
