@@ -1,0 +1,680 @@
+\section{Regime III: descending projections for both signs and the positive-sign comparison}\label{sec:positive-sign}
+
+In Regimes~III and~IV of Proposition~\ref{prop:four-regimes}, a strictly expanding $q$-channel block $M$ of least active rank $r \ge 2$ approaches a compatible signed transpose ($e_n \rightarrow 0$) and has been normalized by fixed channel congruence and deterministic diagonal unitary site conjugation into coordinates obeying $K_0^\T = \tau K_0$, $K_j^\T = \tau \sigma_j K_j$ ($1 \le j \le g$), $K_{d_*} = \diag(B_0, 0)$ with $B_0 \in GL_r(\mathbb K)$, and $\sum_{j=1}^g \E\|W_j^\circ - \sigma_j (W_j^\circ)^\T\|_{\HS}^2 = o(n)$ for fixed signs $\tau, \sigma_j \in \{1, -1\}$.
+Working inside the signed field preparation of Proposition~\ref{prop:signed-prep} with no decay rate on the signed discrepancy or truncation errors, this section carries out the descending projection induction from index $a = r$ down to $a = 1$ for both signs $\tau \in \{+1, -1\}$ and resolves Theorem~\ref{thm:strict-block} in Regime~III ($\tau = +1$).
+
+Specifically, Subsection~\ref{subsec:pos-heights} transfers the unconditional nonprincipal order-$2r$ deletion and intermediate height grouping of Lemma~\ref{lem:sp-nonprincipal-del} through the rational channel matrix $G$, derives the lifted active-difference identity on $\Omega$, and establishes the degree-$2$ angular designation at the first index.
+Subsection~\ref{subsec:pos-descending} proves Proposition~\ref{prop:signed-proj}: full projection bounds from the second index onward for both signs (\eqref{eq:signed-proj-high}), half-precision projection at the first index for $\tau = +1$ (\eqref{eq:signed-proj-pos}), leading projection at the height $m_-$ for $\tau = -1$ (\eqref{eq:signed-proj-neg}, together with the channel-invariant and $\Omega$-restricted form consumed in Section~\ref{sec:negative-sign}), and the cutoff-one projected determinant comparison for both signs.
+Subsection~\ref{subsec:pos-comparison} then combines Proposition~\ref{prop:signed-proj} with Lemma~\ref{lem:principal-shift}, Proposition~\ref{prop:proj-least-rank}, Proposition~\ref{prop:prescribed-comparison}, and Lemma~\ref{lem:area-to-lv} to prove Theorem~\ref{thm:positive-sign}.
+
+Throughout this section we keep the site-first tensor convention of Section~\ref{sec:linearization} and the standing setting of Proposition~\ref{prop:signed-prep}: independent Hermitian Wigner triangular arrays $W^{(n)} = (W_1^{(n)}, \ldots, W_g^{(n)})$ ($g \ge 1$) satisfying Definition~\ref{def:wigner-array} (\eqref{eq:loff}--\eqref{eq:dtrunc}) under an arbitrary coupling across sizes, a connected branched surface $\mathcal X$ over $\C \setminus F_0$ for $\mathbb K / \C(z)$ (Proposition~\ref{prop:strict-flag}), $b := \log n$, $h := \lceil 400 q^2 b \rceil$, $w := n^{1 - 1 / 1000}$, $g_0 := n / b^6$, and $R := 2r$.
+As in Proposition~\ref{prop:signed-prep}, channel matrices act identically across sites, and we write $O := T_0^c$ ($N_O := q |O|$), $\mathcal T_0 := (\C^q)^{T_0}$, and $\mathcal J_0 := \sum_{j=1}^g \ran W_{j, O, T_0}^{(n)}$ for the original ordinary preparation of Proposition~\ref{prop:ordinary-sites}.
+
+\subsection{Channel-transformed minors, height grouping, and angular designation}\label{subsec:pos-heights}
+
+We first record the polynomial degree bounds, complementary minor comparisons, intermediate height grouping, and lifted active-difference identity after left multiplication by $G^{-1}$ on a three-site one-changing-star cube.
+
+\begin{lemma}\label{lem:pos-channel-heights}
+Work on a compact regular chart disk $U_0 \subset \C \setminus F_0$ on one sheet branch (with concentric enlargement inside a larger regular chart) in the setting of Proposition~\ref{prop:signed-prep}, with $G \in GL_q(\mathbb K)$ having bounded-degree polynomial expressions and a bounded-degree common polynomial denominator $\Delta_G$ uniformly bounded above and away from zero on the larger chart, $G K_{d_*} = K_{d_*} G^\T$ where $K_{d_*} = \diag(B_0, 0)$ ($B_0 \in GL_r(\mathbb K)$, $r \ge 2$), and $G = \begin{pmatrix} G_{11} & G_{12} \\ 0 & G_{22} \end{pmatrix}$ in $(r, q - r)$ blocks with $G, G^{-1}$ uniformly bounded on the larger chart.
+Let $H := M_{T_0, T_0} + \delta_n I$ for a deterministic scalar $\delta_n$, let $L := M_{O, O} - M_{O, T_0} H^{-1} M_{T_0, O}$ (on sizes where $H$ and $L$ are invertible over $\mathbb K$), put $L' := G^{-1} L$, $C := (L')^{-1} = L^{-1} G$, and
+\[
+ \mathcal H := (\det H) (\det G)^{|O|} \Delta_G^{R + 1}.
+\]
+Let $D$ be a grid disk of Proposition~\ref{prop:grid-heights} with $D^+ := n^{2 / 2500} D$ inside the larger chart and bordered minor heights $v_0, \ldots, v_{R + 1}$ for the original $L$.
+\begin{enumerate}
+ \item For every $0 \le i \le R + 1$, every $(N_O - i) \times (N_O - i)$ minor of $L'$ multiplied by $\mathcal H$ extends across isolated poles as a polynomial expression of algebraic degree $O(n)$ in the fixed generators with modulus at most $e^{v_i + O_r(\log n)}$ on $D^+$.
+ \item Let $(i_0, i_1, i_2)$ be distinct sites in $O$, set $I_{\mathrm{row}} := (I_{i_0}, I_{i_1})$ and $I_{\mathrm{col}} := (I_{i_0}, I_{i_2})$ (each $I_v$ denoting the first $r$ channels at site $v$), and in these ordered central coordinates write
+ \[
+  L' = \begin{pmatrix} A_* & b_* \\ c_* & D_* \end{pmatrix},
+  \qquad f := -D_*^{-1} c_*,
+  \qquad g := -b_* D_*^{-1},
+  \qquad S := A_* + b_* f,
+  \qquad X := \binom{I_R}{f},
+  \qquad Y := \binom{I_R}{g^\T},
+ \]
+ returning the rows of $X$ and $Y$ to the ambient order on $O$.
+ Then
+ \begin{equation}\label{eq:pos-dstar-id}
+  \mathcal H \det D_* = \pm \Delta_G^{R + 1} (\det G_{11})^2 (\det H) \det L_{\widehat{I_{\mathrm{row}}}, \widehat{I_{\mathrm{col}}}}.
+ \end{equation}
+ In particular, at any good point $z_* \in D$ (for $v_0, \ldots, v_R$) where $(i_0, i_1, i_2)$ passes the nonprincipal order-$R$ deletion bound \eqref{eq:sp-nonprinc-del}, the block $D_*$ is invertible at $z_*$, $\log|\mathcal H \det D_*|(z_*) = v_R + O_r(w)$, and for every $0 \le j \le R$ the maximum modulus $M_j(S)$ of an order-$j$ minor of $S$ ($M_0 := 1$) satisfies
+ \begin{equation}\label{eq:pos-intermed-g}
+  \log\bigl(|\mathcal H \det D_*|\, M_j(S)\bigr)(z_*) = v_{R - j} + O_r(w).
+ \end{equation}
+ \item Let $L(\nu)$ ($\nu \in \{0, 1\}^{m_0}$) be a cube of ordinary Schur complements varying only the marked star at $i_0$ in color $d_*$ on pairwise disjoint nonempty leaf sets in $O \setminus \{i_0, i_1, i_2\}$ (so $D_*$ is common across corners and $A_*, b_*(\nu), c_*(\nu)$ are affine in $\nu$, changing only in their first $r$ columns and rows respectively), with every corner passing \eqref{eq:sp-nonprinc-del} and good at $z_* \in D$.
+ For any target dimension $m_1 \ge 1$, if $m_0$ is chosen sufficiently large in $(m_1, r)$, there exist $R$ successive axis groupings reducing $\{0, 1\}^{m_0}$ to an $m_1$-subcube (retaining pairwise disjoint nonempty leaf changes on every axis) on which every corner height satisfies $v_i^\nu = v_i + O_r(w)$ ($0 \le i \le R$), where $v_i$ denotes the base height at $\nu = 0$.
+ Fix $1 \le a \le r$, put $k := R - a$, $J := \{a + 1, \ldots, R\}$, $p_*(S) := \det S_{J, J}$, $t := v_a - v_{a - 1}$, $u := (v_{a + 1} - v_a)^+$, $\rho := v_R - v_a$, and $d_0 := e^{-v_R} \mathcal H \det D_*$.
+ If at every corner $\nu$ of the grouped subcube we have $t^\nu \ge u^\nu + 100 \alpha n$ (for a fixed $\alpha > 0$) and both leading $a$-frame determinants on the first $a$ channels of $i_0$ satisfy
+ \begin{equation}\label{eq:pos-lead-det}
+  \bigl|\det\bigl([y_1^\nu, \ldots, y_a^\nu]_{(i_0, [a])}\bigr)\bigr| \ge e^{-2 b^3},
+  \qquad
+  \bigl|\det\bigl([G^\T \widetilde y_1^\nu, \ldots, G^\T \widetilde y_a^\nu]_{(i_0, [a])}\bigr)\bigr| \ge e^{-2 b^3}
+ \end{equation}
+ at $z_*$, then $d_0, d_0 X, d_0 Y, d_0 \bigwedge^k S, d_0 \bigwedge^{k + 1} S$ are polynomial expressions of algebraic degree $O(n)$ in the fixed generators satisfying on $D^+$
+ \begin{equation}\label{eq:pos-poly-bounds}
+  |d_0|,\quad \|d_0 X\|_c,\quad \|d_0 Y\|_c,\quad e^\rho \bigl\|d_0 \bigwedge^k S\bigr\|_\square,\quad e^{\rho + t} \bigl\|d_0 \bigwedge^{k + 1} S\bigr\|_\square \le e^{O_r(w)},
+ \end{equation}
+ and at $z_*$
+ \begin{equation}\label{eq:pos-pivot-lower}
+  |d_0(z_*)|,\qquad \min_\nu e^\rho |d_0 p_*(S^\nu)(z_*)| \ge e^{-O_r(w)}.
+ \end{equation}
+ \item For $a = 1$, $i_0 \in \Omega$, and any corner $\nu$, let $e_{\mathrm{piv}}$ insert the first channel coordinate $\mathrm{piv} := (i_0, 1)$ in $(\C^q)^O$, let $H_1(S) := p_*(S) e_1 - \iota_J \adj(S_{J, J}) S_{J, 1}$, $h := H_1(S^\nu) / p_*(S^\nu)$, $h' := H_1((S^\nu)^\T) / p_*(S^\nu)$, $U := X^\nu h$, and $V := Y^\nu h'$, and define $Z^\nu := e^{-v_1^\nu} (\det H)(\adj L^\nu) G$ and $\beta^\nu := Z^\nu_{\mathrm{piv}, \mathrm{piv}}$.
+ Then on the invertible locus,
+ \begin{equation}\label{eq:pos-lift-diff}
+  \beta^\nu (U - V)_\Omega = \bigl((Z^\nu - (Z^\nu)^\T) e_{\mathrm{piv}}\bigr)_\Omega,
+  \qquad
+  \beta^\nu = \pm e^{v_1 - v_1^\nu} \Delta_G^{-(R + 1)} e^\rho d_0 p_*(S^\nu),
+ \end{equation}
+ and reading coordinate $(i_0, 2)$ gives $\beta^\nu (h_2 - h'_2) = (Z^\nu - (Z^\nu)^\T)_{(i_0, 2), (i_0, 1)}$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For (1), take any $(N_O - i) \times (N_O - i)$ submatrix $L'_{I', J'}$ with $0 \le i \le R + 1$.
+On the invertible locus of $H$ and $L$, since $\det L' = (\det G)^{-|O|} \det L$, Jacobi's complementary minor identity gives
+\[
+ (\det G)^{|O|} \det L'_{I', J'}
+ = \pm (\det L) \det\bigl((L^{-1} G)_{(J')^c, (I')^c}\bigr).
+\]
+Expanding $\det((L^{-1} G)_{(J')^c, (I')^c})$ by the Cauchy--Binet formula over all $i$-element subsets $K$ of coordinates in $O \times \{1, \ldots, q\}$ expresses it as a sum of $\binom{N_O}{i} \le (q n)^{R + 1}$ terms, each equal to $\det((L^{-1})_{(J')^c, K}) \det(G_{K, (I')^c})$.
+Applying Jacobi's complementary minor identity back to $(\det L) \det((L^{-1})_{(J')^c, K})$ converts each term into a signed order-$(N_O - i)$ minor of $L$ multiplied by an order-$i$ minor of $I_O \otimes G$.
+Multiplying by $(\det H) \Delta_G^{R + 1}$ clears all denominators of the $i \le R + 1$ entries of $G$ while turning $(\det H)$ times each order-$(N_O - i)$ minor of $L$ into a bordered minor of algebraic degree $O(n)$ bounded in modulus by $e^{v_i}$ on $D^+$ (Proposition~\ref{prop:grid-heights}(1)).
+Since $G$ and $\Delta_G$ are uniformly bounded on the larger chart, each summand has modulus at most $C^{R + 1} e^{v_i}$ on $D^+$, so summing over $\binom{N_O}{i}$ terms yields modulus at most $e^{v_i + O_r(\log n)}$ and polynomial continuation extends the identity across isolated poles.
+
+For (2), because $G_{21} = 0$, the columns of $I_O \otimes G$ indexed by the full active blocks $I_{\mathrm{row}} = (I_{i_0}, I_{i_1})$ are supported entirely on $I_{\mathrm{row}}$ with block-diagonal restriction $\diag(G_{11}, G_{11})$.
+Hence $(L^{-1} G)_{I_{\mathrm{col}}, I_{\mathrm{row}}} = (L^{-1})_{I_{\mathrm{col}}, I_{\mathrm{row}}} \diag(G_{11}, G_{11})$.
+Taking determinants and multiplying by $(\det H) (\det G)^{|O|} (\det L') \Delta_G^{R + 1} = (\det H)(\det L) \Delta_G^{R + 1}$ gives \eqref{eq:pos-dstar-id} via Jacobi's complementary minor identity.
+Since $\Delta_G$ and $\det G_{11}$ are uniformly bounded above and away from zero on the chart, at any good point $z_* \in D$ passing \eqref{eq:sp-nonprinc-del} we have
+\[
+ c_0 e^{-C_r b^4} |\det H|\, H_R(L) \le |\mathcal H \det D_*|(z_*) \le C_0 |\det H| \prod_{u > R} s_u(L),
+\]
+where $H_R(L) = |\det L| \prod_{u = 1}^R a_u \ge \prod_{u > R} s_u(L)$ ($a_u := \max(1, s_u(L)^{-1})$).
+Because $\log(|\det H| \prod_{u > R} s_u(L)) = v_R + O_r(w)$ at $z_*$ (Proposition~\ref{prop:grid-heights}(2)--(3)), $D_*$ is invertible at $z_*$ and $\log|\mathcal H \det D_*|(z_*) = v_R + O_r(w)$.
+Moreover, $S^{-1} = ((L')^{-1})_{I_{\mathrm{col}}, I_{\mathrm{row}}} = (L^{-1} G)_{I_{\mathrm{col}}, I_{\mathrm{row}}}$ has decreasing singular values at most $\|G\| s_u(L)^{-1}$ ($1 \le u \le R$), so the increasing singular values $u_1 \le \cdots \le u_R$ of $S$ satisfy $u_u \ge \|G\|^{-1} s_u(L)$.
+Thus for every $0 \le j \le R$,
+\[
+ \binom{R}{j} M_j(S) \ge \Bigl\|\bigwedge^j S\Bigr\| = \prod_{u = R - j + 1}^R u_u \ge \|G\|^{-j} \prod_{u = R - j + 1}^R s_u(L).
+\]
+Multiplying by $|\mathcal H \det D_*|(z_*) \ge c_0 e^{-C_r b^4} |\det H|\, H_R(L)$ and using $a_u s_u(L) \ge 1$ gives $|\mathcal H \det D_*|\, M_j(S) \ge e^{-O_r(b^4)} |\det H|\, H_{R - j}(L) \ge e^{-O_r(w)} e^{v_{R - j}}$ at $z_*$.
+Conversely, Schur complementation equates $(\mathcal H \det D_*) \det S_{I', J'}$ to $\pm \mathcal H$ times an order-$(N_O - R + j)$ minor of $L'$, which has modulus at most $e^{v_{R - j} + O_r(\log n)}$ on $D^+$ by (1), proving \eqref{eq:pos-intermed-g}.
+
+For (3), at each corner $\nu$ the matrix $S^\nu$ is quadratic in the Boolean cube coordinates, so every order-$j$ minor of $S^\nu$ ($1 \le j \le R$) has Boolean degree at most $2j$.
+Just as in Lemma~\ref{lem:sp-nonprincipal-del}(2), perform $R$ successive Gowers box-norm groupings at $z_*$ (one for each $1 \le j \le R$, choosing initial axis counts backwards from $m_1$): at a step from $K = m' L_1$ axes to $m'$ axes, pick a fixed order-$j$ minor attaining $M := \max_\nu M_j(S^\nu)(z_*)$, expand in the $D_j := \sum_{i \le 2j} \binom{K}{i}$ orthonormal Walsh sign monomials so that at least a $1 / (2 D_j)$ fraction of corners achieve modulus at least $M / \sqrt{2 D_j}$, and apply the Gowers box-norm inequality (proved in Lemma~\ref{lem:central-cube}) to $m'$ blocks of $L_1$ axes with $m' 2^{-L_1} < (2 D_j)^{-2^{m'}}$.
+This produces an $m_1$-subcube retaining pairwise disjoint nonempty leaf changes on every axis on which $M_j(S^\nu)(z_*)$ lies within a fixed $(r, m_0)$-constant of its maximum for all $1 \le j \le R$; since $\mathcal H \det D_*$ is identical across corners, \eqref{eq:pos-intermed-g} yields $v_i^\nu = v_i + O_r(w)$ for all $0 \le i \le R$.
+
+For the partial active pivot $p_*(S^\nu) = \det S^\nu_{J, J}$, restoring $J = \{a + 1, \ldots, R\}$ yields
+\[
+ \mathcal H (\det D_*) p_*(S^\nu)
+ = \pm \mathcal H \det (L'^\nu)_{\widehat{I_{\mathrm{first}, a}}, \widehat{I_{\mathrm{first}, a}}}
+ = \pm (\det H)(\det L^\nu) \Delta_G^{R + 1} \det\bigl(((L^\nu)^{-1} G)_{I_{\mathrm{first}, a}, I_{\mathrm{first}, a}}\bigr),
+\]
+where $I_{\mathrm{first}, a} := (i_0, [a])$ denotes the first $a$ channels at $i_0$.
+Expanding $(L^\nu)^{-1} G = \sum_{u = 1}^{N_O} s_u^{-1} y_u^\nu (G^\T \widetilde y_u^\nu)^\T$ in the $a$-th exterior power $\bigwedge^a ((L^\nu)^{-1} G) = (\bigwedge^a (L^\nu)^{-1})(\bigwedge^a G)$, the leading term from $\{1, \ldots, a\}$ contributes
+\[
+ \Bigl(\prod_{u = 1}^a s_u^{-1}\Bigr) \det\bigl([y_1^\nu, \ldots, y_a^\nu]_{I_{\mathrm{first}, a}}\bigr) \det\bigl([G^\T \widetilde y_1^\nu, \ldots, G^\T \widetilde y_a^\nu]_{I_{\mathrm{first}, a}}\bigr),
+\]
+whose modulus at $z_*$ is at least $e^{-4 b^3} \prod_{u = 1}^a s_u^{-1}$ by \eqref{eq:pos-lead-det}, whereas the remainder involves at least one singular index exceeding $a$ and therefore has norm at most $\|G\|^a (s_a / s_{a + 1}) \prod_{u = 1}^a s_u^{-1} \le e^{-100 \alpha n + O_r(w)} \prod_{u = 1}^a s_u^{-1}$ by the gap $t^\nu \ge u^\nu + 100 \alpha n$.
+Multiplying by $|\det H \det L^\nu| \Delta_G^{R + 1}$ yields $\log(|\mathcal H \det D_*|\, |p_*(S^\nu)|)(z_*) = v_a^\nu + O_r(w) = v_a + O_r(w)$, proving \eqref{eq:pos-pivot-lower}.
+For \eqref{eq:pos-poly-bounds}, Cramer's rule expresses every entry of $d_0 X$ and $d_0 Y$ at each corner $\nu$ as $0$, $d_0$, or $\pm e^{-v_R} \mathcal H$ times an order-$(N_O - R)$ minor of $L'^\nu$, which is polynomial of degree $O(n)$ and bounded by $e^{v_R^\nu - v_R + O_r(\log n)} = e^{O_r(w)}$ on $D^+$ by (1); taking first differences from $\nu = 0$ bounds the affine coefficient norms $\|d_0 X\|_c, \|d_0 Y\|_c$.
+Likewise, Schur restoration identifies $d_0 \bigwedge^k S^\nu$ and $d_0 \bigwedge^{k + 1} S^\nu$ with $e^{-v_R} \mathcal H$ times order-$(N_O - a)$ and order-$(N_O - a + 1)$ minors of $L'^\nu$, giving polynomiality of degree $O(n)$ and the remaining upper bounds in \eqref{eq:pos-poly-bounds} via $v_a^\nu - v_R = -\rho + O_r(w)$ and $v_{a - 1}^\nu - v_R = -\rho - t + O_r(w)$.
+
+For (4), at $a = 1$ we have $J = \{2, \ldots, R\}$, so $L'^\nu U = \binom{S^\nu h}{0}$ vanishes on all coordinates except $\mathrm{piv} = (i_0, 1)$, while $U_{\mathrm{piv}} = h_1 = 1$.
+Hence $U = C^\nu e_{\mathrm{piv}} / C^\nu_{\mathrm{piv}, \mathrm{piv}}$, and identically $(L'^\nu)^\T V$ is supported on $\mathrm{piv}$ with $V_{\mathrm{piv}} = 1$, giving $V = (C^\nu)^\T e_{\mathrm{piv}} / C^\nu_{\mathrm{piv}, \mathrm{piv}}$.
+Since $Z^\nu = e^{-v_1^\nu} (\det H \det L^\nu) C^\nu$, multiplying $U - V$ by $\beta^\nu = Z^\nu_{\mathrm{piv}, \mathrm{piv}} = e^{-v_1^\nu} (\det H \det L^\nu) C^\nu_{\mathrm{piv}, \mathrm{piv}}$ yields $\beta^\nu (U - V) = (Z^\nu - (Z^\nu)^\T) e_{\mathrm{piv}}$, whose restriction to $\Omega$ is the first identity in \eqref{eq:pos-lift-diff}.
+The second identity in \eqref{eq:pos-lift-diff} is the $a = 1$ specialization of the pivot restoration above:
+\[
+ e^\rho d_0 p_*(S^\nu)
+ = e^{-v_1} \mathcal H (\det D_*) p_*(S^\nu)
+ = \pm e^{-v_1} (\det H)(\det L^\nu) \Delta_G^{R + 1} C^\nu_{\mathrm{piv}, \mathrm{piv}}
+ = \pm e^{v_1^\nu - v_1} \Delta_G^{R + 1} \beta^\nu.
+\]
+Finally, since $r \ge 2$ and $i_0 \in \Omega$, coordinate $(i_0, 2)$ lies in $I_{i_0} \subseteq \Omega$, where $U_{(i_0, 2)} = h_2$ and $V_{(i_0, 2)} = h'_2$, yielding $\beta^\nu(h_2 - h'_2) = (Z^\nu - (Z^\nu)^\T)_{(i_0, 2), (i_0, 1)}$.
+\end{proof}
+
+Next we prove the degree-$2$ angular designation at the specified point $z_* \in D$ for $a = 1$.
+
+\begin{lemma}\label{lem:pos-angle-desig}
+Keep the setting of Lemma~\ref{lem:pos-channel-heights} and Proposition~\ref{prop:signed-prep} on a compact regular chart disk $U_0$, with $A, T, O' := T^c$, $\Omega := O' \setminus A$, $\mathcal E = \mathcal D \otimes \C^q$, $\varepsilon \ge 0$, and $\zeta := \min(1, \varepsilon)$ satisfying \eqref{eq:sp-prep-defect}.
+On a grid disk $D$ with bordered minor heights $v_0, v_1, v_2$ of $L$, set
+\[
+ t := v_1 - v_0,
+ \qquad u := (v_2 - v_1)^+,
+ \qquad Z := e^{-v_1} (\det H)(\adj L) G,
+ \qquad \chi := \|(Z - Z^\T)_{\Omega, \Omega}\|_{D^+},
+\]
+\[
+ d_* := \log^+(e^t \chi),
+ \qquad a_* := \log^+(e^t \zeta).
+\]
+Fix $\alpha > 0$, let $v := t / 2$ if $\tau = +1$ and $v := u$ if $\tau = -1$, and assume
+\begin{equation}\label{eq:pos-angle-hyp}
+ t \ge 2 u + 100 \alpha n,
+ \qquad
+ d_* > \max(v, a_*) + 20 \alpha n.
+\end{equation}
+Then for all sufficiently large $n$:
+\begin{enumerate}
+ \item We have $\chi = e^{-t + d_*}$, $\varepsilon = \zeta$, and
+ \begin{equation}\label{eq:pos-angle-ratio}
+  e^{-t + u} + \varepsilon \le 2 e^{-20 \alpha n} \chi.
+ \end{equation}
+ \item Fix any site-loss fraction $0 < \eta_0 < 1$.
+ At any good point $z_* \in D$ (for $v_0, v_1, v_2$ and the algebraic degree-$O(n)$ matrix $\Delta_G (Z - Z^\T)_{\Omega, \Omega}$) where \eqref{eq:sp-prep-defect} and the enlarged homogeneous polynomial visibility test \eqref{eq:enlarged-poly} of Proposition~\ref{prop:signed-prep}(2) hold for $M$ modulo $\mathcal E$ at width $2$, degree $2$, no sources, and fraction $\eta_0$, there exists a fixed constant $C_1 > 0$ such that
+ \begin{equation}\label{eq:pos-angle-desig}
+  \bigl|(Z - Z^\T)_{(i_0, 2), (i_0, 1)}(z_*)\bigr| \ge e^{-C_1 w} \chi
+ \end{equation}
+ outside fewer than $\eta_0 n$ sites $i_0 \in O'$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For (1), because $d_* > \max(v, a_*) + 20 \alpha n \ge 20 \alpha n > 0$, we have $d_* = \log(e^t \chi)$, i.e., $\chi = e^{-t + d_*}$.
+By Proposition~\ref{prop:grid-heights}(1), every entry of $e^{-v_1} (\det H) \adj L$ has modulus at most $1$ on $D^+$, so $\|Z\|_{D^+} \le \|G\|_{D^+} N_O$ and hence $\chi \le 2 \|G\|_{D^+} N_O = e^{O(\log n)}$.
+Consequently $d_* = t + \log \chi \le t + O(\log n)$, which implies $a_* < d_* - 20 \alpha n < t$ for large $n$.
+From $a_* = \log^+(e^t \zeta) < t$ we obtain $\zeta < 1$, forcing $\varepsilon = \zeta \le e^{-t + a_*} \le e^{-20 \alpha n} \chi$.
+Since $u \le v < d_* - 20 \alpha n$ (as $t / 2 > u$ on \eqref{eq:pos-angle-hyp}), we also have $e^{-t + u} \le e^{-20 \alpha n} \chi$, proving \eqref{eq:pos-angle-ratio}.
+
+For (2), note first the skew rank-one norm identity: for any vectors $x, y$ in a complex Hilbert space, expressing them in an orthonormal basis of $\spn(x, y)$ as $x = \lambda_1 e_1$, $y = \lambda_2 e_1 + \lambda_3 e_2$ gives $x y^\T - y x^\T = \lambda_1 \lambda_3 (e_1 e_2^\T - e_2 e_1^\T)$, whose operator norm equals $|\lambda_1 \lambda_3| = \|x \wedge y\|$.
+At the good point $z_* \in D$, expanding $Z = e^{-v_1}(\det H \det L) L^{-1} G$ in paired right singular bases of $L, L^\T$ yields
+\[
+ Z(z_*) = \alpha_1 y_1 (G^\T \widetilde y_1)^\T + Z_{\ge 2},
+ \qquad \alpha_1 := e^{-v_1} (\det H \det L) s_1(L)^{-1},
+\]
+where $e^{-O(w)} \le |\alpha_1| \le e^{O(w)}$ (by \eqref{eq:height-ell}) and $\|Z_{\ge 2}\| \le C |\alpha_1| s_1(L) / s_2(L) \le e^{-t + u + O(w)}$.
+Since $\Delta_G$ is uniformly bounded above and away from zero on $D^+$ and $z_*$ is good for $\Delta_G (Z - Z^\T)_{\Omega, \Omega}$, we have $\|(Z - Z^\T)_{\Omega, \Omega}(z_*)\| \ge e^{-2 w - O(1)} \chi$.
+Applying the skew rank-one identity to $(y_1)_\Omega$ and $(G^\T \widetilde y_1)_\Omega$ and absorbing $2 \|Z_{\ge 2}\| \le 2 e^{-t + u + O(w)} \ll e^{-2 w} \chi$ via \eqref{eq:pos-angle-ratio} gives
+\[
+ \bigl\|(y_1)_{O'} \wedge (G^\T \widetilde y_1)_{O'}\bigr\|
+ \ge \bigl\|(y_1)_\Omega \wedge (G^\T \widetilde y_1)_\Omega\bigr\|
+ \ge e^{-O(w)} \chi.
+\]
+
+Set $W := [(y_1)_{O'},\ (G^\T \widetilde y_1)_{O'}] \in M_{q |O'|, 2}(\C)$.
+Both columns of $W$ have uniformly bounded norm, so $s_2^\downarrow(W) \ge e^{-O(w)} \chi$.
+Compute the residuals of $W$ under $N_{O', O'}$ modulo $\mathcal E = \mathcal D \otimes \C^q$:
+since $L' = N_{O, O} - G^{-1} M_{O, T_0} H^{-1} M_{T_0, O}$, $T_0 \subseteq T$, $O \setminus O' \subseteq T$, and $\mathcal D = \overline{\mathcal D}$ contains $\ran W_{j, O', T}^{(n)}$ for all $1 \le j \le g$ (Proposition~\ref{prop:signed-prep}(2)), restricting $L' y_1 = G^{-1} L y_1$ and $(L')^\T (G^\T \widetilde y_1) = L^\T \widetilde y_1$ to $O'$ kills both original corrections and all columns from $O \setminus O'$ modulo $\mathcal E$, yielding
+\[
+ \bigl\|\pi_{\mathcal E^\perp} N_{O', O'} (y_1)_{O'}\bigr\| \le e^{-t + O(w)},
+ \qquad
+ \bigl\|\pi_{\mathcal E^\perp} (N^\T)_{O', O'} (G^\T \widetilde y_1)_{O'}\bigr\| \le e^{-t + O(w)}.
+\]
+Applying \eqref{eq:sp-prep-defect} to the second column gives $\|\pi_{\mathcal E^\perp} N_{O', O'} (G^\T \widetilde y_1)_{O'}\| \le e^{-t + O(w)} + C n^4 \varepsilon$.
+Let $W_0 := W (W^* W)^{-1 / 2}$ be the orthonormalized $2$-column frame on $O'$; then $\|(W^* W)^{-1 / 2}\| = s_2^\downarrow(W)^{-1} \le e^{O(w)} \chi^{-1}$, and multiplying back by $G$ (which preserves $\mathcal E = \mathcal D \otimes \C^q$) gives
+\[
+ \bigl\|\pi_{\mathcal E^\perp} M_{O', O'} W_0\bigr\|
+ \le C e^{O(w)} \frac{e^{-t + O(w)} + n^4 \varepsilon}{\chi}
+ \le e^{-19 \alpha n} \le e^{-b^4}
+\]
+for large $n$ by \eqref{eq:pos-angle-ratio}.
+Since $r \ge 2$, the determinant of the first two active rows at site $i_0$ of a $q \times 2$ block is a homogeneous degree-$2$ polynomial of coefficient norm $\sqrt{2}$.
+By the enlarged polynomial visibility test \eqref{eq:enlarged-poly} applied to $W_0$, outside fewer than $\eta_0 n$ sites $i_0 \in O'$ we have $|\det((W_0)_{(i_0, [2]), :})| > e^{-b^3}$.
+Multiplying by $|\det((W^* W)^{1 / 2})| = \|(y_1)_{O'} \wedge (G^\T \widetilde y_1)_{O'}\| \ge e^{-O(w)} \chi$ gives $|\det([y_1, G^\T \widetilde y_1]_{(i_0, [2]), :})| \ge e^{-O(w)} \chi$.
+Finally, since $(Z - Z^\T)_{(i_0, 2), (i_0, 1)}(z_*) = -\alpha_1 \det([y_1, G^\T \widetilde y_1]_{(i_0, [2]), :}) + (Z_{\ge 2} - Z_{\ge 2}^\T)_{(i_0, 2), (i_0, 1)}$ and $2 \|Z_{\ge 2}\| \le 2 e^{-t + u + O(w)} \ll e^{-O(w)} \chi$, absorbing the remainder establishes \eqref{eq:pos-angle-desig}.
+\end{proof}
+
+\subsection{Descending projections for both signs}\label{subsec:pos-descending}
+
+We now prove the full descending projection estimates from index $a = r$ down to $a = 1$ for both signs $\tau \in \{+1, -1\}$, together with their channel-invariant $\Omega$-restricted form and the resulting cutoff-one determinant comparison.
+
+\begin{proposition}\label{prop:signed-proj}
+Work in the setting of Proposition~\ref{prop:signed-prep} with least active rank $r \ge 2$, fixed signs $\tau, \sigma_1, \ldots, \sigma_g \in \{1, -1\}$, $K_0^\T = \tau K_0$, $K_j^\T = \tau \sigma_j K_j$ ($1 \le j \le g$), marked rank-$r$ coefficient $K_{d_*} = \diag(B_0, 0)$ with $B_0 \in GL_r(\mathbb K)$, $\sum_{j=1}^g \E\|W_j^\circ - \sigma_j (W_j^\circ)^\T\|_{\HS}^2 = o(n)$, and the deterministic diagonal unitary site gauge $D_n$ of Proposition~\ref{prop:site-gauge} applied.
+Let $O := T_0^c$ ($N_O := q |O|$) be the original ordinary sites, let $H := M_{T_0, T_0} + \delta_n I$ for any prescribed deterministic scalar sequence $\delta_n$ (such as Lemma~\ref{lem:principal-shift}, or $\delta_n = 0$ when $M_{T_0, T_0}$ is invertible over $\mathbb K$), and let $L := M_{O, O} - M_{O, T_0} H^{-1} M_{T_0, O}$ on sizes where $H$ and $L$ are invertible over $\mathbb K$.
+Let $G, N := G^{-1} M, A \supseteq I_0, T \supseteq T_0, O' := T^c, \Omega := O' \setminus A, \mathcal E := \mathcal D \otimes \C^q, \varepsilon \ge 0$, and $\zeta := \min(1, \varepsilon)$ be supplied by Proposition~\ref{prop:signed-prep}, where the stage bounds after each width $h_j$ in Proposition~\ref{prop:signed-prep}(1) incorporate the trial parameters chosen in the proof below (and may simultaneously incorporate any additional fixed stage bounds after the same width $h_j$).
+Write
+\[
+ L^{-1} = \sum_{i = 1}^{N_O} s_i(L)^{-1} y_i \widetilde y_i^\T,
+ \qquad s_1(L) \le \cdots \le s_{N_O}(L),
+ \qquad \ell_i := \log^- s_i(L),
+\]
+in Borel paired right singular bases of $L$ and $L^\T$, with $\Pi_a := \pi_{\spn(y_1, \ldots, y_a)}$ and $\widetilde \Pi_a := \pi_{\spn(\widetilde y_1, \ldots, \widetilde y_a)}$.
+On each regular chart disk covered by the small-disk grid $D$ of Proposition~\ref{prop:grid-heights} (with bordered minor heights $v_i$ of $L$ on $D^+ = n^{2 / 2500} D$), define on each grid disk $D$
+\begin{equation}\label{eq:pos-neg-defs}
+\begin{aligned}
+ t &:= v_1 - v_0,
+ & u &:= (v_2 - v_1)^+,
+ & Z &:= e^{-v_1} (\det H)(\adj L) G, \\
+ \chi &:= \|(Z - Z^\T)_{\Omega, \Omega}\|_{D^+},
+ & d_* &:= \log^+(e^t \chi),
+ & a_* &:= \log^+(e^t \zeta), \\
+ m_- &:= \min\bigl(t / 2,\ \max(u, d_*, a_*)\bigr).
+\end{aligned}
+\end{equation}
+Then off a fixed finite set of base points, on every compact regular region of $\mathcal X$, for every fixed $\delta > 0$ and every fixed dimension allowance $\epsilon_{\mathrm{dim}} > 0$, almost surely eventually on sizes where $H$ and $L$ are invertible over $\mathbb K$, there exist level-independent ordinary subspaces $V_0, \widetilde V_0 \subseteq (\C^q)^O$ of total dimension at most $\epsilon_{\mathrm{dim}} n$, with orthogonal complementary projections $P := \pi_{V_0^\perp}$ and $\widetilde P := \pi_{\widetilde V_0^\perp}$, such that outside a base set of area $o(1)$ simultaneously on all sheets:
+\begin{enumerate}
+ \item For both signs $\tau \in \{+1, -1\}$ and every $2 \le a \le r$,
+ \begin{equation}\label{eq:signed-proj-high}
+  \max\bigl(\|P \Pi_a\|,\ \|\widetilde P \widetilde \Pi_a\|\bigr) \le e^{-\ell_a + \delta n}.
+ \end{equation}
+ \item For $\tau = +1$ at index $a = 1$,
+ \begin{equation}\label{eq:signed-proj-pos}
+  \max\bigl(\|P y_1\|,\ \|\widetilde P \widetilde y_1\|\bigr) \le e^{-\ell_1 / 2 + \delta n}.
+ \end{equation}
+ \item For $\tau = -1$ at index $a = 1$, on the grid disks $D$ covering each regular chart,
+ \begin{equation}\label{eq:signed-proj-neg}
+  \max\bigl(\|P y_1\|,\ \|\widetilde P \widetilde y_1\|\bigr) \le e^{-m_- + \delta n}.
+ \end{equation}
+ \item \emph{(Channel-invariant and $\Omega$-restricted form.)}
+ Taking a single level-independent subspace $W_0 \subseteq (\C^q)^O$ of dimension at most $\epsilon_{\mathrm{dim}} n$ containing $V_0 + \widetilde V_0$, all its images under the sitewise channel matrix units $I_O \otimes e_{\mu \nu}$ ($1 \le \mu, \nu \le q$), and all coordinate axes on $O \setminus \Omega$, its orthogonal complementary projection $P_0 := \pi_{W_0^\perp}$ satisfies \eqref{eq:signed-proj-high}--\eqref{eq:signed-proj-neg} simultaneously on $y_i, \widetilde y_i$ and (up to bounded factors absorbed into $\delta n$) on the transformed columns $y_i, G^\T \widetilde y_i$.
+ \item \emph{(Cutoff-one projected comparison.)}
+ For either sign $\tau \in \{+1, -1\}$, almost surely on sizes where $M$ is invertible over $\mathbb K$, there exist level-independent ordinary subspaces $V, W \subseteq (\C^q)^O$ of dimension sum $o(n)$ such that for every admissible pair $X, Y \supseteq \mathcal T_0$ of dimension sum $o(n)$ and exterior degree $o(n)$ satisfying $X \supseteq \mathcal T_0 \oplus V$ or $Y \supseteq \mathcal T_0 \oplus W$, the projected determinant comparison \eqref{eq:strict-cutoff-comparison} holds at cutoff $k = 1$ (with $\beta_{X, Y}$ replaceable by a level- and sheet-independent real scalar).
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Note first that in \eqref{eq:pos-neg-defs}, replacing $\zeta = \min(1, \varepsilon)$ by $\varepsilon$ in $a_*$ leaves $m_-$ unchanged whenever $t > 0$ (since $\varepsilon \ge 1$ makes $\log^+(e^t \varepsilon) \ge t > t / 2$).
+By covering any compact regular region with finitely many regular chart disks with concentric room for enlargement inside larger regular charts (avoiding the finite exclusions of Propositions~\ref{prop:ordinary-sites}, \ref{prop:separate-poly}, \ref{prop:proj-least-rank}, and \ref{prop:signed-prep} and Lemma~\ref{lem:ordinary-recovery}), it suffices to prove (1)--(3) on a single compact regular chart disk $U_0$ and sheet branch.
+
+\emph{Step 1: Initial projections, qualification, and the four-case split on grid disks.}
+By Proposition~\ref{prop:proj-least-rank}(1) (which applies directly to $K_{d_*} = \diag(B_0, 0)$ with $B_0 \in GL_r(\mathbb K)$) and Proposition~\ref{prop:ordinary-sites}(3), on the original ordinary sites $O$ we begin with level-independent subspaces of arbitrarily small fixed dimension fraction whose complementary projections satisfy
+\begin{equation}\label{eq:pos-init-proj}
+ e^{\ell_i} \max\bigl(\|P \Pi_i\|,\ \|\widetilde P \widetilde \Pi_i\|\bigr) \le e^{2 n / b^2} \quad (r < i \le h),
+ \qquad \ell_{h + 1} \le C_0 b^2
+\end{equation}
+off vanishing base area on $U_0$, independently of any later thinning of marks.
+
+We prove (1)--(3) by downward induction on $a = r, r - 1, \ldots, 1$, establishing the step at index $a$ for every fixed $\delta > 0$ and $\epsilon_{\mathrm{dim}} > 0$.
+Fix $1 \le a \le r$, $0 < \alpha < \delta / 1000$, a small relative area allowance $0 < \omega < 1 / 10$, and dimension budget $\epsilon_{\mathrm{dim}} > 0$.
+Assume the estimates at indices $a < i \le r$ hold for every fixed exponent and dimension allowance.
+Select Borel on each single sample the first pair of rational complex subspaces $(V_{\mathrm{prev}}, \widetilde V_{\mathrm{prev}})$ of $(\C^q)^O$ of total dimension at most $\epsilon_{\mathrm{dim}} n / 4$ in a fixed countable enumeration whose failure area on $U_0$ for
+\[
+ \max\bigl(\|P_0 \Pi_i\|,\ \|\widetilde P_0 \widetilde \Pi_i\|\bigr) \le e^{-\ell_i + \alpha n} \quad (a < i \le r),
+ \qquad
+ e^{\ell_i} \max\bigl(\|P_0 \Pi_i\|,\ \|\widetilde P_0 \widetilde \Pi_i\|\bigr) \le e^{2 n / b^2} \quad (r < i \le h)
+\]
+is within $1 / n$ of the infimum failure area over all rational pairs of that dimension, where $P_0 := \pi_{V_{\mathrm{prev}}^\perp}$ and $\widetilde P_0 := \pi_{\widetilde V_{\mathrm{prev}}^\perp}$.
+Because the induction hypothesis at exponent $\frac{1}{2} \alpha n$ and Proposition~\ref{prop:proj-least-rank}(1) at exponent $n / b^2$ provide witnesses with slack, approximating them by rational spans shows that $(P_0, \widetilde P_0)$ fail on total area $o(1)$ almost surely.
+Call a point $z \in U_0$ \emph{qualified} if $H, L$ are invertible, $P_0, \widetilde P_0$ satisfy the displayed bounds above, and $\ell_{h + 1} \le C_0 b^2$.
+At every qualified point, any enlarged removals yielding projections $P \le P_0$ and $\widetilde P \le \widetilde P_0$ satisfy
+\begin{equation}\label{eq:pos-qual-tail}
+ \max\biggl(\Bigl\|P \sum_{i > a} s_i^{-1} y_i \widetilde y_i^\T\Bigr\|,\ \Bigl\|\widetilde P \sum_{i > a} s_i^{-1} \widetilde y_i y_i^\T\Bigr\|\biggr)
+ \le r e^{\alpha n} + h e^{2 n / b^2} + e^{C_0 b^2}
+ \le e^{\alpha n + o(n)}.
+\end{equation}
+
+Cover $U_0$ by the bounded-overlap grid of $O(n^{1 / 100})$ disks $D$ of radius $r_D := n^{-1 / 200}$ from Proposition~\ref{prop:grid-heights}, with $D_1 := n^{1 / 2500} D$ and $D^+ := n^{1 / 2500} D_1$, using bordered minor heights $v_0, \ldots, v_{R + 1}$ of $L$ on $D^+$.
+At $a = 1$, include the algebraic degree-$O(n)$ matrix function $\Delta_G (Z - Z^\T)_{\Omega, \Omega}$ among the extra functions in Proposition~\ref{prop:grid-heights}(2) (so at every good point $z \in D$, all $v_0, \ldots, v_{R + 1}$ are attained within $w$, and when $\chi > 0$ we also have $\|\Delta_G(Z - Z^\T)_{\Omega, \Omega}(z)\| \ge e^{-2 w} \|\Delta_G(Z - Z^\T)_{\Omega, \Omega}\|_{D^+}$).
+By Proposition~\ref{prop:grid-heights}(2), outside grid disks of total area $o(1)$, at least $1 - b^{-60}$ of each disk $D$ consists of good points.
+On each disk $D$, set $t := v_a - v_{a - 1}$ and $u := (v_{a + 1} - v_a)^+$ (agreeing with \eqref{eq:pos-neg-defs} at $a = 1$), so that $|\ell_a - t^+| \le 3 w$ and $|\ell_{a + 1} - u| \le 3 w$ at every good point by \eqref{eq:height-ell}.
+
+Test only grid disks satisfying the gap condition
+\begin{equation}\label{eq:pos-gap}
+ t \ge \begin{cases}
+  u + 100 \alpha n, & a \ge 2, \\
+  2 u + 100 \alpha n, & a = 1.
+ \end{cases}
+\end{equation}
+Indeed, off \eqref{eq:pos-gap}, at every qualified good point: when $a \ge 2$, $\ell_a \le t^+ + 3 w \le \ell_{a + 1} + 100 \alpha n + 6 w$, so $\|P_0 \Pi_a\| \le \|P_0 \Pi_{a + 1}\| \le e^{-\ell_{a + 1} + \alpha n} \le e^{-\ell_a + 101 \alpha n + 6 w} \le e^{-\ell_a + \delta n}$ (and identically for $\widetilde P_0 \widetilde \Pi_a$); when $a = 1$ and $\tau = +1$, $\ell_1 / 2 \le t^+ / 2 + 2 w \le \ell_2 + 50 \alpha n + 5 w$, so $\max(\|P_0 y_1\|, \|\widetilde P_0 \widetilde y_1\|) \le e^{-\ell_2 + \alpha n} \le e^{-\ell_1 / 2 + 51 \alpha n + 5 w} \le e^{-\ell_1 / 2 + \delta n}$; and when $a = 1$ and $\tau = -1$, either $t \le 0$ (so $m_- \le 0$ and the bound is trivial) or $0 < t < 2 u + 100 \alpha n$ (so $m_- \le t / 2 < u + 50 \alpha n \le \ell_2 + 50 \alpha n + 3 w$, giving $\max(\|P_0 y_1\|, \|\widetilde P_0 \widetilde y_1\|) \le e^{-\ell_2 + \alpha n} \le e^{-m_- + 51 \alpha n + 3 w} \le e^{-m_- + \delta n}$).
+On \eqref{eq:pos-gap}, every good point satisfies $s_a(L) / s_{a + 1}(L) \le e^{-(t - u) + 6 w} \le e^{-100 \alpha n + 6 w}$, so the leading $a$-planes $\spn(y_1, \ldots, y_a)$ and $\spn(\widetilde y_1, \ldots, \widetilde y_a)$ are uniquely determined.
+
+On a disk $D$ satisfying \eqref{eq:pos-gap}, define the target exponent $m := t$ for $a \ge 2$, $m := t / 2$ for $a = 1, \tau = +1$, and $m := m_-$ for $a = 1, \tau = -1$ (noting $m \le t$ in every case).
+For $a \ge 2$ we apply the \emph{two-distinct-coordinates} test.
+For $a = 1$, set $v := t / 2$ if $\tau = +1$ and $v := u$ if $\tau = -1$, and partition disks satisfying \eqref{eq:pos-gap} into four exhaustive cases:
+\begin{itemize}
+ \item \emph{Case 0:} $\max(d_*, a_*) \le v + 20 \alpha n$ and $\tau = -1$.
+ Here $m_- = \min(t / 2, \max(u, d_*, a_*)) \le u + 20 \alpha n$, so at every qualified good point $\max(\|P_0 y_1\|, \|\widetilde P_0 \widetilde y_1\|) \le e^{-\ell_2 + \alpha n} \le e^{-m_- + 21 \alpha n + 3 w} \le e^{-m_- + \delta n}$ and no disk test is needed.
+ \item \emph{Sum case:} $\max(d_*, a_*) \le v + 20 \alpha n$ and $\tau = +1$.
+ Here $v = t / 2$, and by \eqref{eq:pos-gap} we have $-t / 2 + 20 \alpha n \le -30 \alpha n < 0$; hence $e^t \chi \le e^{t / 2 + 20 \alpha n}$ and $e^t \zeta \le e^{t / 2 + 20 \alpha n}$, giving $\chi \le e^{-t / 2 + 20 \alpha n}$ and $\zeta \le e^{-t / 2 + 20 \alpha n} < 1$, whence $\varepsilon = \zeta \le e^{-t / 2 + 20 \alpha n}$.
+ \item \emph{Angle case:} $\max(d_*, a_*) > v + 20 \alpha n$ and $d_* > a_* + 20 \alpha n$.
+ Then $d_* > \max(v, a_*) + 20 \alpha n$, so Lemma~\ref{lem:pos-angle-desig}(1) gives $\chi = e^{-t + d_*}$, $\varepsilon = \zeta$, and \eqref{eq:pos-angle-ratio}: $e^{-t + u} + \varepsilon \le 2 e^{-20 \alpha n} \chi$.
+ Moreover $m \le d_*$ for both signs (since $t / 2 = v < d_*$ for $\tau = +1$, and $m_- \le \max(u, d_*, a_*) = d_*$ for $\tau = -1$).
+ \item \emph{Independent-values case:} $\max(d_*, a_*) > v + 20 \alpha n$ and $d_* \le a_* + 20 \alpha n$.
+ Necessarily $a_* > v \ge 0$ (otherwise $\max(d_*, a_*) \le v + 20 \alpha n$), so $\zeta = e^{-t + a_*} > 0$, $\chi \le e^{20 \alpha n} \zeta$ (both when $d_* > 0$ and when $d_* = 0$), and $m \le a_* + 20 \alpha n$ for both signs (since $t / 2 = v < a_*$ for $\tau = +1$, and $m_- \le \max(u, d_*, a_*) \le a_* + 20 \alpha n$ for $\tau = -1$).
+\end{itemize}
+
+\emph{Step 2: Acyclic parameter choices, stage schedule, and disk failure event.}
+Set $k := R - a$ and $J := \{a + 1, \ldots, R\}$.
+Fix the combinatorial constants in strict non-circular order before selecting the widths of Proposition~\ref{prop:signed-prep}:
+\begin{enumerate}
+ \item From Lemma~\ref{lem:ordered-packets} with center fraction $1 / 2$ and pool exponent $1 / 100$, fix the distinguished mark fraction $\theta := 1 / 2000$ (independent of failure exponent and packet length).
+ \item From Lemma~\ref{lem:marked-graph} with mark fraction $\theta = 1 / 2000$, $A = 6$, $\xi = \lambda = 1 / 100$, and $\gamma = 1 / 2500$, fix the direction-loss fraction $\kappa > 0$ and the recovered leaf fraction $\eta_{\mathrm{leaf}} > 0$ (both depending solely on $\theta$, prior to any dimension or menu exponent).
+ \item From Lemma~\ref{lem:equal-scaled-presc}(1)--(2) with parameters $r$, active slot count $b_0 := r$, $R = 2r$, quadratic vector length $m_{\mathrm{quad}} := R^2$, degree $d_{\mathrm{row}} := 3k$ (so $E_{\mathrm{bool}} := V_{6k + 1}$), and input coefficient count $s_{\mathrm{row}} \le 4 r R$, let $C_0 = C_0(R^2, r, r, R, 3k)$ be the constant in Lemma~\ref{lem:equal-scaled-presc}(1) (independent of $s_{\mathrm{row}}$, subspace width, and axis count).
+ Choose the site-loss allowance $\eta > 0$ in Proposition~\ref{prop:signed-prep} small enough that $C_0 \eta < \kappa / 16$ simultaneously for all $1 \le a \le r$ and $2 \eta < 1 / 100$.
+ \item Fix the common Borel recovery coordinate sets $S, \widetilde S \subseteq O$ of Lemma~\ref{lem:ordinary-recovery}(2) at leaf fraction $\eta_{\mathrm{leaf}} / 2$ and dimension exponent $1 / 10$, with coordinate fraction small enough that $q(|S| + |\widetilde S|) \le \epsilon_{\mathrm{dim}} n / 4$ on $U_0$.
+\end{enumerate}
+
+Now invoke Proposition~\ref{prop:signed-prep} at site-loss allowance $\eta$: at stage $j = j(n)$, Proposition~\ref{prop:signed-prep}(1) fixes the width $h_j \ge 2 r^2$ from $\eta$ and the first $j$ compact patches alone.
+With $h_j$ fixed, choose the remaining stage-$j$ parameters (taking the largest required bounds over $1 \le a \le r$):
+\begin{itemize}
+ \item observed axis count $p \ge C_0(h_j + C_0)$;
+ \item deletion bound $M_* := M_*(r, R, p, k + 1)$ from Lemma~\ref{lem:cofactor-deriv}(2) (the bound of Lemma~\ref{lem:cofactor-deriv}(1) for $R^2$ quadratics, $(p + 1) R^2 + 8 r R$ linear forms, zero initial deletions, and weighted degree $2k + 2$, independent of the auxiliary count);
+ \item $2(M_* + 1)$ pairwise disjoint groups of auxiliary axes, each of size $h_j + (p + 2k + 2) R^2$, giving total auxiliary count $m_{\mathrm{aux}} := 2(M_* + 1)(h_j + (p + 2k + 2) R^2)$ (so every group retains dimension at least $h_j$ after the at most $(p + 2k + 2) R^2$ common excluded forms of Lemma~\ref{lem:cofactor-deriv}(2));
+ \item initial primary cube dimension $m_0$ large enough to retain $p + m_{\mathrm{aux}}$ axes after the $R$ successive intermediate-height groupings of Lemma~\ref{lem:pos-channel-heights}(3);
+ \item primary cube parameters $B_1 := 8$, packet length $k' > 4 \cdot 2^{m_0}(8 + 6)$, source bound $k_j \ge 3 + 2 m_0 k'$, and axis bound $p_j \ge \max(p, m_{\mathrm{aux}})$ for Proposition~\ref{prop:signed-prep}(1) and (6);
+ \item exterior ordered-selection exponent $B_2 > 14 \cdot 2^{m_0} + 12$ in Lemma~\ref{lem:ordered-packets} (which determines the stage-$j$ exterior packet length $k_{\mathrm{ext}}$ and polynomial menus of size $n^{O(k_{\mathrm{ext}})}$ for both forward and reversed increments, while keeping $\theta = 1 / 2000$).
+\end{itemize}
+By Proposition~\ref{prop:signed-prep}(1), we take the deterministic stage-$j$ starts sufficiently late that $k_j \le \log n$, all stage-$j$ constants multiplying $w / g_0$, $b^{-60}$, oscillation errors, and marked-graph area losses $O_j(n^{-\rho_j})$ yield vanishing quantities, all stage-$j$ dimension counts $O_j(n^{16 / 100})$ fit inside $n^{1 / 4}$, and all fixed-stage original tests hold (nonprincipal deletion Lemma~\ref{lem:sp-nonprincipal-del}(1), separate polynomial visibility Proposition~\ref{prop:separate-poly}, force and recovery bounds Lemma~\ref{lem:ordinary-recovery}, mark cuts and upper counts Lemma~\ref{lem:marks}(2), and initial projections Proposition~\ref{prop:proj-least-rank}(1)).
+Hereafter we write $A \lesssim B$ for $A \le e^{o(n)} B$ uniformly over the tested configurations at the current stage (where every new $o(n)$ logarithmic prescription cost from Proposition~\ref{prop:signed-prep}(4)--(5) enters with bounded multiplicity independent of $j$), and $A \gtrsim B$ for $B \lesssim A$.
+
+Call a grid disk $D$ satisfying \eqref{eq:pos-gap} (and outside Case~0) \emph{failing} if there do not exist rational complex subspaces $U_D, \widetilde U_D \subseteq (\C^q)^O$ of dimension at most $n^{1 / 4}$ each such that, letting $P, \widetilde P$ project orthogonally off $V_{\mathrm{prev}} + (\C^q)^S + U_D$ and $\widetilde V_{\mathrm{prev}} + (\C^q)^{\widetilde S} + \widetilde U_D$ respectively,
+\begin{equation}\label{eq:pos-disk-target}
+ \max\bigl(\|P \Pi_a\|,\ \|\widetilde P \widetilde \Pi_a\|\bigr) \le e^{-m + 150 \alpha n}
+\end{equation}
+holds on all qualified good points of $D$ outside a subset of $D$ of relative area at most $\omega$.
+
+\emph{Step 3: Specified-point trial, three-site greedy-colored cube, and retained points.}
+Fix a deterministic grid disk $D$, a deterministic point $z_* \in D$, and one of the testing cases (two distinct coordinates if $a \ge 2$, or one of the Sum, Angle, and Independent-values cases if $a = 1$).
+Let $\mathcal E_{\mathrm{case}}(D, z_*)$ be the Borel event that $H, L$ are invertible over $\mathbb K$, the good points of $D$ have relative area at least $1 - b^{-60}$, \eqref{eq:pos-gap} and the chosen testing case hold, $D$ fails \eqref{eq:pos-disk-target}, $z_* \in D$ is good, and the following single-member tests hold:
+\begin{itemize}
+ \item $|V'| \ge 0.99 n$, $u_n \le \varepsilon$, the uniform compact bounds on $G, G^{-1}, \Delta_G^{\pm 1}, B, B^{-1}$ and defect bound \eqref{eq:sp-prep-defect} of Proposition~\ref{prop:signed-prep}(2)--(3), the force bound \eqref{eq:force-bound} through $k_j$ sources, and the scalar recovery tests \eqref{eq:scalar-recovery} with $S, \widetilde S$;
+ \item at $z_*$: the nonprincipal order-$R$ deletion bound \eqref{eq:sp-nonprinc-del} (Lemma~\ref{lem:sp-nonprincipal-del}(1)) with triple exception fraction $10^{-4}$; the separate polynomial visibility tests (Proposition~\ref{prop:separate-poly}) for $L$ and $L^\T$ at width $a$, degree $a$, no sources, and site exception fraction $10^{-4}$; and, in the Angle case, the enlarged width-$2$ degree-$2$ polynomial visibility test \eqref{eq:enlarged-poly} (Proposition~\ref{prop:signed-prep}(2)) modulo $\mathcal E$ at $z_*$ with site exception fraction $10^{-4}$ (independent of $m_0$);
+ \item on $D$: the simultaneous independent and common-force prescription bounds \eqref{eq:signed-presc-indep}--\eqref{eq:signed-presc-force} of Proposition~\ref{prop:signed-prep}(4)--(5) hold outside a single exceptional parameter subset $E_{\mathrm{presc}} \cap D$ of relative area at most $\eta_{\mathrm{area}}(\omega)$, where $\eta_{\mathrm{area}}(\omega) > 0$ is fixed below depending solely on $\omega$ (independent of $m_0$ and $j$).
+\end{itemize}
+All conditions in $\mathcal E_{\mathrm{case}}(D, z_*)$ are Borel measurable by finite rank-stratum representations, real quantifier elimination \cite[Theorem 2.6]{Cos00}, countable rational spans, and Fubini's theorem.
+We claim that $\Pb(\mathcal E_{\mathrm{case}}(D, z_*)) \le n^{-6}$ uniformly over $D$, $z_* \in D$, and the testing case for all sufficiently large $n$.
+
+Suppose to the contrary that $\Pb(\mathcal E_{\mathrm{case}}(D, z_*)) > n^{-6}$ along a subsequence.
+Pass to the single-color candidate mark representation on color $d_*$ with the thinned eligible graph and available set $V' \subseteq V_0 \cap \Omega$ of Proposition~\ref{prop:signed-prep}(3) and (6).
+On $\mathcal E_{\mathrm{case}}(D, z_*)$ at $z_*$, designate an ordered distinct triple $(i_0, i_1, i_2)$ in $V'$ if:
+\begin{enumerate}
+ \item $(i_0, i_1, i_2)$ passes the nonprincipal order-$R$ deletion bound \eqref{eq:sp-nonprinc-del};
+ \item $i_0$ passes both leading $a$-minor lower bounds in \eqref{eq:pos-lead-det};
+ \item in the Angle case, $i_0$ passes the angular lower bound \eqref{eq:pos-angle-desig}.
+\end{enumerate}
+Let us check that fewer than $10^{-3} n^3$ ordered distinct triples in $V'$ are undesignated.
+Condition~(1) excludes fewer than $10^{-4} n^3$ triples in $O$ (hence in $V'$).
+For condition~(2), on \eqref{eq:pos-gap} we have $s_a(L) \le e^{-t + 3 w} \le e^{-b^4}$ at $z_*$, so the $a$-column isometries $[y_1, \ldots, y_a]$ and $[\widetilde y_1, \ldots, \widetilde y_a]$ have residuals at most $e^{-b^4}$ under $L$ and $L^\T$ respectively; extracting the first $a$ channels at $i_0$ gives a degree-$a$ determinant of coefficient norm $\sqrt{a!} \ge 1$ in the first orientation, while multiplying by $E_a G^\T$ (where $E_a : \C^q \rightarrow \C^a$ extracts the first $a$ rows, having a uniformly bounded right inverse on the compact patch since $G$ is uniformly invertible) gives a homogeneous degree-$a$ polynomial $\det(E_a G^\T Z_{i_0})$ of uniformly bounded-below coefficient norm in the transpose orientation, so Proposition~\ref{prop:separate-poly} enforces \eqref{eq:pos-lead-det} outside fewer than $2 \cdot 10^{-4} n$ sites $i_0$.
+In the Angle case, Lemma~\ref{lem:pos-angle-desig}(2) enforces \eqref{eq:pos-angle-desig} outside fewer than $10^{-4} n$ sites $i_0 \in O'$ (hence in $V'$).
+Together these leave fewer than $10^{-3} n^3$ excluded triples in $V'$.
+
+Intersecting $\mathcal E_{\mathrm{case}}(D, z_*)$ with the retained cut and upper-count bounds of Proposition~\ref{prop:signed-prep}(3) (at fraction $1 / 1000$, losing exponentially small probability) and conditioning on all data fixed before exposing the marks within $V'$ leaves conditional probability at least $n^{-8}$ on the remaining independent product of retained eligible marks in $V'$.
+Applying Proposition~\ref{prop:signed-prep}(6) (combining the greedy coloring on $V'$ with Lemma~\ref{lem:sp-nonprincipal-del}(2) at $B_1 = 8$, $m_0$ axes, and packet length $k' > 4 \cdot 2^{m_0}(8 + 6)$) yields a fixed designated triple $(i_0, i_1, i_2)$ in $V'$, fixed complete marked stars at $i_1$ and $i_2$, and a fixed $m_0$-cube of marked stars at $i_0$ such that:
+under the original product law on retained eligible marks within $V' \setminus \{i_0, i_1, i_2\}$, the event $\mathcal E_{\mathrm{ext}}$ that all $2^{m_0}$ corners belong to $\mathcal E_{\mathrm{case}}(D, z_*)$ with $(i_0, i_1, i_2)$ designated has probability at least $n^{-14 \cdot 2^{m_0}}$;
+moreover, the entire source union $J_{\mathrm{src}}$ of $\{i_0, i_1, i_2\}$ and all changed leaves across the cube has size at most $3 + 2 m_0 k' \le k_j$ and satisfies $\|\pi_{\mathcal E}|_{J_{\mathrm{src}}}\| \le 1 / 2$.
+
+On $\mathcal E_{\mathrm{ext}}$, form the channel-transformed Schur complement $S^\nu$ and lifts $X^\nu, Y^\nu$ of Lemma~\ref{lem:pos-channel-heights}(2).
+Notice that $D_*$ is common across all $2^{m_0}$ corners of each exterior member (because $N = G^{-1} M$ has marked color-$d_*$ block $\diag(B, 0)$ supported exclusively on the first $r$ channels), while $A_*, b_*(\nu), c_*(\nu)$ are common across exterior members and change only in the first $r$ columns of $c_*$ and first $r$ rows of $b_*$.
+Apply Lemma~\ref{lem:pos-channel-heights}(3) to group the $m_0$ axes down to $p + m_{\mathrm{aux}}$ axes so that $v_i^\nu = v_i + O_r(w)$ ($0 \le i \le R$) across all corners at each exterior member, and reverse axes so that a corner maximizing $\zeta^\nu$ on the grouped $(p + m_{\mathrm{aux}})$-cube sits at the origin $(0, 0)$ (requiring no lower bound on $\zeta^\nu$, and guaranteeing $\zeta^\nu \le \zeta := \zeta(0, 0)$ at every corner $\nu$).
+Pigeonholing the finitely many choices of grouping and axis reversal across $\mathcal E_{\mathrm{ext}}$ fixes one grouping and reversal on a subevent $\mathcal E'_{\mathrm{ext}} \subseteq \mathcal E_{\mathrm{ext}}$ of product probability at least $n^{-14 \cdot 2^{m_0} - 1}$.
+Split the resulting $p + m_{\mathrm{aux}}$ axes into $p$ observed axes $x \in \{0, 1\}^p$ and $m_{\mathrm{aux}}$ auxiliary axes $y \in \{0, 1\}^{m_{\mathrm{aux}}}$ (partitioned into $2(M_* + 1)$ pairwise disjoint groups of size $h_j + (p + 2k + 2) R^2$).
+Write unsuperscripted $v_i, t, u, \chi, d_*, a_*, m, \varepsilon, \zeta$ for the base $(0, 0)$ of each exterior member, and set $\rho := v_R - v_a$ and $d_0 := e^{-v_R} \mathcal H \det D_*$.
+Then \eqref{eq:pos-poly-bounds} and \eqref{eq:pos-pivot-lower} hold on $D^+$ and at $z_*$ respectively.
+
+At any exterior member in $\mathcal E'_{\mathrm{ext}}$, apply the supermean inequality at $z_* \in D$ (Proposition~\ref{prop:grid-heights}(4)) to the polynomials $d_0$ and $e^\rho d_0 p_*(S^\nu)$ across all $2^{p + m_{\mathrm{aux}}}$ corners (using \eqref{eq:pos-poly-bounds}--\eqref{eq:pos-pivot-lower}), and in the Angle case also to the polynomials $\Delta_G (Z^\nu - (Z^\nu)^\T)_{(i_0, 2), (i_0, 1)} / \chi^\nu$ across all corners (each bounded by a fixed constant on $D^+$ and bounded below by $e^{-C_1 w}$ at $z_*$ by \eqref{eq:pos-angle-desig}).
+Off a subset of $D$ of relative area $O_{m_0}(w / g_0) = o(1)$ (vanishing by our late stage-$j$ starts), every retained point $z \in D$ satisfies
+\begin{equation}\label{eq:pos-retained-submean}
+ |d_0(z)| \ge e^{-g_0},
+ \qquad
+ \min_\nu e^\rho |d_0 p_*(S^\nu)(z)| \ge e^{-g_0},
+\end{equation}
+and, in the Angle case, $|\Delta_G(Z^\nu - (Z^\nu)^\T)_{(i_0, 2), (i_0, 1)}(z)| \ge e^{-g_0} \chi^\nu$ at every corner $\nu$.
+Put $S_x := S(x, 0)$, $p_x := p_*(S_x)$, $b_0(x) := e^\rho d_0 p_x$, $h_j(x) := H_j(S_x) / p_x$, $h'_l(x) := H_l(S_x^\T) / p_x$, $U_j(x) := X(x, 0) h_j(x)$, and $V_l(x) := Y(x, 0) h'_l(x)$ ($1 \le j, l \le a$), where $H_j(S) := p_*(S) e_j - \iota_J \adj(S_{J, J}) S_{J, j}$.
+At every point satisfying \eqref{eq:pos-retained-submean}:
+\begin{itemize}
+ \item $b_0(x), b_0(x)^{-1}, h_j(x), h'_l(x), U_j(x), V_l(x)$ all have norms $\lesssim 1$ (since $e^\rho d_0 H_j(S_x)$ and $d_0 X(x, 0)$ are bounded by $e^{O_r(w)}$ via \eqref{eq:pos-poly-bounds});
+ \item the first $a$ channels at $i_0$ of $U_j(x)$ and $V_l(x)$ equal $e_j$ and $e_l$ respectively;
+ \item the residuals $L'(x, 0) U_j(x) = \binom{S_x H_j(S_x) / p_x}{0}$ and $L'(x, 0)^\T V_l(x) = \binom{S_x^\T H_l(S_x^\T) / p_x}{0}$ have entries equal to zero or order-$(k + 1)$ minors of $S_x$ divided by $p_x$, hence have norms at most $e^{-t + o(n)}$ by \eqref{eq:pos-poly-bounds} and \eqref{eq:pos-retained-submean}, and converting back to the original $L(x, 0) = G L'(x, 0)$ preserves the residual bounds $\|L(x, 0) U_j(x)\|, \|L(x, 0)^\T (G^{-\T} V_l(x))\| \le e^{-t + o(n)}$;
+ \item at $a = 1$ (abbreviating $h := h_1, h' := h'_1, U := U_1, V := V_1$), since $v_1^\nu = v_1 + O_r(w)$ and $i_0 \in V' \subseteq \Omega$, \eqref{eq:pos-lift-diff} gives $|\beta^\nu| \le e^{O_r(w)}$ on $D^+$, $|\beta^\nu|^{-1} \lesssim 1$ at retained points, and hence $\|(U - V)_\Omega\| \lesssim \chi^\nu$ at every observed corner $\nu = (x, 0)$.
+\end{itemize}
+In particular, at every retained point and every observed corner $\nu = (x, 0)$ at $a = 1$:
+in the Angle case, \eqref{eq:pos-lift-diff} and the submean lower bound on $(Z^\nu - (Z^\nu)^\T)_{(i_0, 2), (i_0, 1)}$ give
+\begin{equation}\label{eq:pos-ang-retained}
+ |h_2 - h'_2| \gtrsim \chi^\nu,
+ \qquad
+ \|(U - V)_\Omega\| \lesssim |h_2 - h'_2|;
+\end{equation}
+in the Independent-values case, every corner lies in the same case and obeys $\zeta^\nu \le \zeta$, giving $\|(U - V)_\Omega\| \lesssim \chi^\nu \le e^{20 \alpha n} \zeta^\nu \le e^{20 \alpha n} \zeta$;
+and in the Sum case, every corner lies in the Sum case and obeys $v_0^\nu = v_0 + O_r(w)$, $v_1^\nu = v_1 + O_r(w)$, giving $\|(U - V)_\Omega\| \lesssim \chi^\nu \le e^{-t^\nu / 2 + 20 \alpha n} = e^{-t / 2 + 20 \alpha n + O_r(w)}$.
+
+\emph{Step 4: Verifying the group prescriptions, fine-disk selection, and ordered alternatives.}
+At an exterior member in $\mathcal E'_{\mathrm{ext}}$ and any parameter $z \in D$ with $|d_0(z)| \ge e^{-g_0}$, consider either the $p$ observed axes $x$ or the $m_{\mathrm{aux}}$ auxiliary axes $y$, and form the lists $\mathcal X_{\mathrm{pos}}, \mathcal Y_{\mathrm{pos}}$ of positive differences of the first $r$ active columns of $X, Y$ (padded by zero on their respective central rows, where $I_R$ is constant).
+We verify all hypotheses of Proposition~\ref{prop:signed-prep}(4) and (5) at the base $(0, 0)$:
+\begin{itemize}
+ \item by \eqref{eq:pos-poly-bounds} and $|d_0| \ge e^{-g_0}$, $\|\mathcal X_{\mathrm{pos}}\|, \|\mathcal Y_{\mathrm{pos}}\| \le e^{2 g_0} \le e^{10 g_0}$;
+ \item under $L'(0, 0)$ and $L'(0, 0)^\T$, the outputs of $\mathcal X_{\mathrm{pos}}$ and $\mathcal Y_{\mathrm{pos}}$ are supported on $J_c := \{i_0, i_1, i_2\}$ and the pairwise disjoint nonempty leaf sets $J_{p'} \subseteq V' \setminus J_c$ ($J_{\mathrm{src}} = J_c \cup \bigcup_{p'} J_{p'}$ has size at most $k_j$ and obeys $\|\pi_{\mathcal E}|_{J_{\mathrm{src}}}\| \le 1 / 2$);
+ \item on each leaf $l' \in J_{p'}$, the force block of $L'(0, 0) X^{(p')}$ is $-\Delta_{l', i_0} \binom{B}{0}$ and that of $L'(0, 0)^\T Y^{(p')}$ is $-\Delta_{i_0, l'} \binom{B^\T}{0}$ (where $|\Delta_{l', i_0}| = |\Delta_{i_0, l'}| \ge 1 / (3 n)$ and $B, B^{-1}$ are uniformly bounded), giving separate minimum force stretch at least $c / n$ on all $r p$ (or $r m_{\mathrm{aux}}$) columns and hence $s_{\min}(\mathcal X_{\mathrm{pos}}), s_{\min}(\mathcal Y_{\mathrm{pos}}) \ge n^{-6} \ge e^{-10 g_0}$ by \eqref{eq:force-bound};
+ \item on $O'$, the original corrections $G^{-1} K_0, K_0^\T G^{-\T}$ and all input columns from $O \setminus O' \subseteq T$ vanish modulo $\mathcal E$, so $N_{O', O'} \mathcal X_{\mathrm{pos}}|_{O'}$ and $\tau (N_{O', O'})^\T \mathcal Y_{\mathrm{pos}}|_{O'}$ match $(L'(0, 0) \mathcal X_{\mathrm{pos}})|_{O'}$ and $\tau (L'(0, 0)^\T \mathcal Y_{\mathrm{pos}})|_{O'}$ modulo $\mathcal E$;
+ \item since $B^\T = \tau \sigma_{d_*} B$ (Proposition~\ref{prop:signed-prep}(2)), at each leaf $l' \in J_{p'}$ the multiplied transpose force is $-\tau \Delta_{i_0, l'} B^\T = -\sigma_{d_*} \Delta_{i_0, l'} B$, whose difference from $-\Delta_{l', i_0} B$ has norm at most $C u_n \le C \varepsilon$ per edge by \eqref{eq:sp-prep-marks} and $u_n \le \varepsilon$, bounding the total force discrepancy by $\varepsilon e^{20 g_0}$.
+\end{itemize}
+Therefore, at every parameter $z \in D \setminus E_{\mathrm{presc}}$ with $|d_0(z)| \ge e^{-g_0}$, the simultaneous prescriptions \eqref{eq:signed-presc-indep} and \eqref{eq:signed-presc-force} apply on both the $x$-axes and the $y$-axes.
+In particular, on the $2(M_* + 1)$ pairwise disjoint auxiliary $y$-groups, after restricting each group to $\ker \Gamma_{s'}$ (the at most $(p + 2k + 2) R^2$ common excluded forms of Lemma~\ref{lem:cofactor-deriv}(2), leaving dimension at least $h_j$ per group), Proposition~\ref{prop:signed-prep}(6) ensures that outside fewer than $2 \eta n$ sites $i \in V' \setminus \{i_0, i_1, i_2\}$, at least $M_* + 1$ disjoint groups satisfy \eqref{eq:signed-presc-indep}--\eqref{eq:signed-presc-force} at $i$ (so at least one passing group survives any deletion of at most $M_*$ axes).
+
+Cover $D$ by a bounded-overlap grid of $O(n^{2 / 100})$ finer disks $E_0$ of radius $r_{E_0} := n^{-1 / 100} r_D$ and step $r_{E_0} / 4$, retaining those with $E_0^+ := n^{2 / 2500} E_0 \subset D$ (leaving a boundary strip of $D$ of relative area $o(1)$), and set $E_{0, 1} := n^{1 / 2500} E_0$ with annulus law $\Lambda_{E_{0, 1}}$ between $E_{0, 1}$ and $E_0^+$ (Lemma~\ref{lem:oscillation}(3)).
+For any measurable set $E_{\mathrm{bad}} \subseteq D$, at every annulus radius $R' = 4^\nu n^{1 / 2500} r_{E_0}$, each point of $D$ lies in at most $C (R' / r_{E_0})^2$ annuli $\{R' \le |z - z_{E_0}| \le 2 R'\}$ while each annulus has area density $(3 \pi (R')^2)^{-1}$, so multiplying by $|E_0| = \pi r_{E_0}^2$ and averaging over $\nu$ yields the weighted-overlap bound
+\begin{equation}\label{eq:pos-fine-overlap}
+ \sum_{E_0} |E_0|\,\Lambda_{E_{0, 1}}(E_{\mathrm{bad}}) \le C_2 |E_{\mathrm{bad}}|
+\end{equation}
+for an absolute constant $C_2 > 0$.
+Take $E_{\mathrm{bad}} := (E_{\mathrm{presc}} \cap D) \cup \{z \in D : |d_0(z)| < e^{-g_0}\}$ and fix $\eta_{\mathrm{area}}(\omega) := \omega / (4000 C_2)$ in the definition of $\mathcal E_{\mathrm{case}}(D, z_*)$.
+For each member $s \in \mathcal E'_{\mathrm{ext}}$, retain a fine disk $E_0$ if $\Lambda_{E_{0, 1}}(D \setminus E_{\mathrm{bad}}) \ge 0.99$; by \eqref{eq:pos-fine-overlap}, Markov's inequality, and $|\{|d_0| < e^{-g_0}\}| = O_r(w / g_0)|D| = o(|D|)$, the discarded fine disks have total area at most $100 C_2 |E_{\mathrm{bad}}| \le \omega |D| / 20$ for large $n$.
+On each retained fine disk $E_0$, label an exterior center $i \in V' \setminus \{i_0, i_1, i_2\}$ \emph{regular} for $s$ if the set of annulus points $z \in D \setminus E_{\mathrm{bad}}$ at which $i$ passes at least $M_* + 1$ of the $2(M_* + 1)$ disjoint auxiliary $y$-groups has $\Lambda_{E_{0, 1}}$-mass at least $3 / 4$, and \emph{exceptional} otherwise.
+Since fewer than $2 \eta n < n / 100$ sites fail at each point of $D \setminus E_{\mathrm{bad}}$ and $|V'| \ge 0.99 n$, averaging over $i$ leaves at least $n / 2$ regular available centers on every retained fine disk $E_0$.
+
+Apply Lemma~\ref{lem:ordered-packets} on $V' \setminus \{i_0, i_1, i_2\}$ separately on each of the $O(n^{2 / 100})$ fine disks $E_0$ (with center fraction $1 / 2$, pool exponent $1 / 100$, failure exponent $B_2 > 14 \cdot 2^{m_0} + 12$, score $\zeta$ of the member's zero corner at every center, and the deterministic binary regular/exceptional label permitting equal labels), together with Lemma~\ref{lem:marked-graph} on both directions of the fixed index bipartition of $V' \setminus \{i_0, i_1, i_2\}$ and both forward and reversed weight menus (of size $n^{O(k_{\mathrm{ext}})}$, prescribed from candidates before exposing marks in $V'$).
+The combined failure probability across all fine disks, directions, and menu orientations is at most $O(n^{2 / 100 - B_2}) + O(e^{-c_j n b_n}) < n^{-14 \cdot 2^{m_0} - 1} \le \Pb(\mathcal E'_{\mathrm{ext}})$ for large $n$.
+Fix one passing member $s \in \mathcal E'_{\mathrm{ext}}$.
+For every fine disk $E_0$ retained by $s$, Lemma~\ref{lem:ordered-packets} provides one direction across the bipartition of $V' \setminus \{i_0, i_1, i_2\}$, a common leaf pool $U_*$ ($|U_*| \le n^{1 / 100}$), and at least $2 \theta n b_n$ distinct ordered marks $i \rightarrow l$ from regular centers $i$ of $s$ to leaves in the opposite half, each equipped with two alternatives $s'_1, s'_2 \in \mathcal E'_{\mathrm{ext}}$ differing from $s$ only at the star of $i$ in color $d_*$, both regular at $i$ on $E_0$ with $\zeta(s'_1), \zeta(s'_2) \ge \zeta(s)$ and row-$i$ increment difference \eqref{eq:packet-diff}.
+In particular, for each alternative $s' \in \{s'_1, s'_2\}$, the passing annulus sets of $s$ and $s'$ at center $i$ each have $\Lambda_{E_{0, 1}}$-mass at least $3 / 4$ and therefore intersect in a set of $\Lambda_{E_{0, 1}}$-mass at least $1 / 2$.
+
+\emph{Step 5: Cofactor derivatives, exact column combinations, and analytic rows.}
+Suppress the subscript $s$ for the selected base member, setting $X^0 := X(x, 0)$ and $Y^0 := Y(x, 0)$.
+For $a \ge 2$, consider every ordered pair of distinct $j, l \in \{1, \ldots, a\}$; for $a = 1$, take $j = l = 1$.
+For each observed corner $x \in \{0, 1\}^p$, define the matrix polynomial of degree $k + 1$
+\[
+ P_x(W) := e^{2 \rho}\bigl(p_x q_{l j}(W) - q_{l j}(S_x) p_*(W)\bigr),
+ \qquad q_{l j}(W) := \det W_{(J, l), (J, j)},
+\]
+whose trace gradient at $W = S_x$ is $D P_x(S_x)[Z_0] = \Tr(A_x Z_0)$ with $A_x := e^{2 \rho} H_j(S_x) H_l(S_x^\T)^\T$ (as verified in Lemma~\ref{lem:poly-row-recovery}(3)).
+At every common passing annulus point $z \in E_0^+$ for an alternative $s'$, \eqref{eq:pos-poly-bounds} and $|d_0| \ge e^{-g_0}$ give $\max_{x, y} |P_x(S(x, y))| \le e^{-t + o(n)}$, while all response coefficients and gradients at $s$ and $s'$ have norm $\lesssim 1$.
+
+At center $i$ for alternative $s'$, write $D_{s'} - D_s = \iota u_0 + v_0 \pi$, where $\pi$ extracts the first $r$ channels at site $i$, $\iota := \pi^\T$, and $u_0, v_0$ are padded by zero to the ambient order on $O$ (so at leaf $l'$, $u_0$ has $r \times q$ block $w_{i l'}^{\mathrm{row}} [B, 0]$ and $v_0^\T$ has $r \times q$ block $w_{l' i}^{\mathrm{col}} [B^\T, 0]$).
+Set $F_i := \pi X^0$ and $G_i := \pi Y^0$ (so $g_s^0 \iota = G_i^\T$), and similarly let $F_{s', i}^+(y) := \pi f_{s'}^+(y)$ and $G_{s', i}^+(y) := \pi (g_{s'}^+(y))^\T$ denote the linear-in-$y$ parts at $s'$ (vanishing on the last $r$ columns).
+Let $\Gamma_{s'}$ be the at most $(p + 2k + 2) R^2$ common excluded linear forms on $\C^{m_{\mathrm{aux}}}$ determined by $S_{s'}$ via Lemma~\ref{lem:cofactor-deriv}(2), and let $M_*$ be its deletion bound.
+Because $i$ passes at least $M_* + 1$ of the $2(M_* + 1)$ disjoint auxiliary groups at $z$, at least one passing group avoids all at most $M_*$ coordinate deletions of Lemma~\ref{lem:cofactor-deriv}(1) (common to all $x$ and $P_x$ since the linear $y$-lists are independent of $x$).
+On that passing group's subspace inside $\ker \Gamma_{s'}$ (of dimension at least $h_j$), for any target $Q_1, Q_2 \in M_r(\C)$ (padded by $r$ zero columns to $M_{r, R}(\C)$) solvable at norm $\|y\| \le K'$ ($K' \ge 1$) with $F_{s', i}^+(y) = Q_1$ and $G_{s', i}^+(y) = Q_2$, the two resolvent identities for $\Delta(x, y) := S_{s'}(x, y) - S_s(x, y) = b_*(x, y)(D_s^{-1} - D_{s'}^{-1}) c_*(x, y)$ give linear-in-$y$ part
+\[
+ L_\Delta(x; y) = Q_2^\T u_0 X^0 + V_{s'}^+ F_i + G_i^\T U_{s'}^+ + (Y^0)^\T v_0 Q_1,
+\]
+where $V_{s'}^+ := g_{s'}^+(y) v_0$ and $U_{s'}^+ := u_0 f_{s'}^+(y)$ are independent of $x$ and have norms $\lesssim K'$.
+Applying Lemma~\ref{lem:cofactor-deriv}(1) (\eqref{eq:boolean-deriv}) to $P_x(S_{s'}^0(x) + C_{s'}(x) y + B_{s'}(y) - \Delta(x, y)) = P_x(S_s(x, y))$ kills $C_{s'}(x) y$ on $\ker \Gamma_{s'}$ and yields $|\Tr(A_x L_\Delta(x; y))| \lesssim e^{-t} K'$ simultaneously for all $x \in \{0, 1\}^p$.
+
+Set $\mathcal X := d_0 X^0$, $\mathcal Y := d_0 Y^0$, $\mathcal A := d_0^2 A_x = b_0(x)^2 h_j(x) h'_l(x)^\T$, $J_X := \mathcal X \mathcal A = d_0 b_0(x)^2 U_j(x) h'_l(x)^\T$, and $J_Y := \mathcal Y \mathcal A^\T = d_0 b_0(x)^2 V_l(x) h_j(x)^\T$.
+Multiplying $\Tr(A_x L_\Delta(x; y))$ by $d_0^3$ and cycling traces converts the first and fourth terms into $\Tr(Q_2^\T u_0 J_X)$ and $\Tr(Q_1^\T v_0^\T J_Y)$, while the second and third terms are $\Tr(V_{s'}^+ (\pi_i \mathcal X) \mathcal A)$ and $\Tr((U_{s'}^+)^\T (\pi_i \mathcal Y) \mathcal A^\T)$.
+Moving the latter two traces to the right-hand side (absorbing signs into $c$) yields, in square-free Boolean coefficients on $\{0, 1\}^p$,
+\begin{equation}\label{eq:pos-trace-rep}
+ \Tr(Q_2^\T u_0 J_X) + \Tr(Q_1^\T v_0^\T J_Y) = T_i c + z,
+ \qquad \|c\| \lesssim K',
+ \qquad \|z\|_c \lesssim e^{-t} K',
+\end{equation}
+where $T_i : \C^{2 r R} \rightarrow V_{6k + 1}$ is the linear map of Lemma~\ref{lem:equal-scaled-presc} built from the scaled affine lists $\pi_i \mathcal X, \pi_i \mathcal Y$ and cofactor matrices $\mathcal A, \mathcal A^\T$ (or, in the Angle case below, the sum of two bounded polynomial-in-$S_x$ multiples of this map on $s_{\mathrm{row}} = 4 r R$ coefficient slots).
+
+We now select $(Q_1, Q_2)$, the regularizing parameter $e_{\mathrm{reg}}$, and the observed leaf columns in each of the four cases, varying the row index $1 \le a' \le r$ of the $r \times r$ matrix units $E_{a', b'}$ to obtain the full $r$-vector of active entries:
+\begin{enumerate}
+ \item \emph{Two distinct coordinates ($a \ge 2$, $j \ne l$).}
+ Set $e_{\mathrm{reg}} := e^{-t}$ and take $Q_1 = Q_2 = E_{a', b'}$ at cost $K' \lesssim 1$ via \eqref{eq:signed-presc-force}.
+ Because $(h'_l)_l = 1$ and $(h_j)_l = 0$, taking $b' = l$ kills $J_Y e_l$ identically and isolates $u_0 (J_X e_l) = u_0 (d_0 b_0^2 U_j)$; symmetrically, taking $b' = j$ kills $J_X e_j$ identically and isolates $v_0^\T (J_Y e_j) = v_0^\T (d_0 b_0^2 V_l)$.
+ \item \emph{Angle case ($a = 1$, $j = l = 1$).}
+ Set $e_{\mathrm{reg}} := e^{-t}$ and take $Q_1 = Q_2 = E_{a', 2}$ and $Q_1 = Q_2 = E_{a', 1}$ at cost $K' \lesssim 1$ via \eqref{eq:signed-presc-force}.
+ Both $b_0(x) = e^\rho d_0 p_*(S_x)$ and $b_0(x) h_2(x) = e^\rho d_0 e_2^\T H_1(S_x)$ (as well as $b_0(x) h'_2(x)$) are polynomials of degree $k$ in $S_x$ bounded by $e^{O_r(w)}$ on $D^+$ by \eqref{eq:pos-poly-bounds}.
+ Multiplying the $b' = 2$ identity \eqref{eq:pos-trace-rep} by $b_0(x)$ and subtracting $b_0(x) h_2(x)$ times the $b' = 1$ identity cancels the $J_Y$ term identically (since $J_Y (e_2 - h_2 e_1) = d_0 b_0^2 V (h_2 - h_2) = 0$) and isolates $u_0 \bigl(d_0 b_0^3 U (h'_2 - h_2)\bigr)$ as $T_i^{\mathrm{ang}, 1}(c^{(2)}, c^{(1)}) + (b_0 z^{(2)} - b_0 h_2 z^{(1)})$, where $T_i^{\mathrm{ang}, 1}(c^{(2)}, c^{(1)}) := b_0(x) T_i c^{(2)} - b_0(x) h_2(x) T_i c^{(1)}$ has $s_{\mathrm{row}} = 4 r R$ slots, degree $3k$ in $S_x$, and residual $\|b_0 z^{(2)} - b_0 h_2 z^{(1)}\|_c \lesssim e^{-t}$; replacing $h_2$ by $h'_2$ cancels the $J_X$ term identically and isolates $v_0^\T \bigl(d_0 b_0^3 V (h_2 - h'_2)\bigr)$ via the analogous map $T_i^{\mathrm{ang}, 2}$.
+ \item \emph{Independent-values case ($a = 1$, $j = l = 1$).}
+ Set $e_{\mathrm{reg}} := e^{-t}$ and take $(Q_1, Q_2) = (0, E_{a', 1})$ and $(E_{a', 1}, 0)$ separately.
+ Because $\zeta(s') \ge \zeta(s) > 0$, \eqref{eq:signed-presc-indep} allows $K' \lesssim 1 / \zeta$, isolating $u_0 (J_X e_1) = u_0 (d_0 b_0^2 U)$ and $v_0^\T (J_Y e_1) = v_0^\T (d_0 b_0^2 V)$ separately.
+ \item \emph{Sum case ($a = 1$, $j = l = 1$, $\tau = +1$).}
+ Set $e_{\mathrm{reg}} := e^{-t / 2}$ and take $Q_1 = Q_2 = E_{a', 1}$ at cost $K' \lesssim 1$ via \eqref{eq:signed-presc-force}, obtaining $u_0 J_X e_1 + v_0^\T J_Y e_1$.
+ Because $\tau = +1$, $B^\T = \sigma_{d_*} B$, and $u_n \le \varepsilon \le e^{-t / 2 + 20 \alpha n}$, \eqref{eq:sp-prep-marks} across the at most $k_{\mathrm{ext}}$ changed edges of an exterior step gives $\|v_0^\T - u_0\| \le C k_{\mathrm{ext}} u_n \lesssim e^{-t / 2 + 20 \alpha n}$.
+ Replacing $v_0^\T J_Y e_1$ by $u_0 J_Y e_1$ isolates $u_0 (J_X + J_Y) e_1 = u_0 \bigl(d_0 b_0^2 (U + V)\bigr)$ while adding at most $e^{-t / 2 + 20 \alpha n + o(n)}$ to $\|z\|_c$ in \eqref{eq:pos-trace-rep}.
+\end{enumerate}
+
+We now construct the analytic scalar rows via Lemma~\ref{lem:equal-scaled-presc}(2) on the base member $s$ with site set $\mathcal I := V' \setminus \{i_0, i_1, i_2\}$ and measurable parameter set $H_{\mathrm{par}} \subseteq D$ consisting of the retained points of \eqref{eq:pos-retained-submean} (and \eqref{eq:pos-ang-retained} in the Angle case) outside $E_{\mathrm{presc}} \cap D$.
+By Lemma~\ref{lem:pos-channel-heights}(3), every entry of $\pi_i \mathcal X, \pi_i \mathcal Y, \mathcal A, b_0(x), b_0(x) h_2(x)$, and $b_0(x) h'_2(x)$ has a polynomial expression of algebraic degree $O(n)$ in the fixed generators, so each operator $T_i$ (and $T_i^{\mathrm{ang}, 1}, T_i^{\mathrm{ang}, 2}$) has algebraic degree $O(n)$.
+On $H_{\mathrm{par}}$, $|d_0|$ and $|d_0|^{-1}$ are $\lesssim 1$, so \eqref{eq:signed-presc-force} on the $x$-axes supplies hypothesis~(i) of Lemma~\ref{lem:equal-scaled-presc} at cost $e^{o(n)}$ with site loss $\eta$ ($C_0 \eta < \kappa / 16$).
+We check hypothesis~(ii) (\eqref{eq:equal-scaled-comp}) with $K := e^{21 \alpha n}$:
+for $j \ne l$, $(h_j)_j = (h'_l)_l = 1$ and $(h_j)_l = (h'_l)_j = 0$, so Lemma~\ref{lem:equal-scaled-presc}(3) yields \eqref{eq:equal-scaled-comp} with subexponential cost;
+for $a = 1$, at every site $i \in \mathcal I \subseteq \Omega$ and every observed corner $\nu = (x, 0)$, combining the three $a = 1$ estimates at the end of Step~3 yields
+\[
+ \|\pi_i \mathcal X h - \pi_i \mathcal Y h'\|
+ = |d_0|\, \|\pi_i (U - V)\|
+ \le |d_0|\, \|(U - V)_\Omega\|
+ \lesssim |h_2 - h'_2| + e^{20 \alpha n}(\zeta + e_{\mathrm{reg}}).
+\]
+Hence for every $c = (v_{a'}, v'_{a'})$ (and in the Angle case, applying the identical pointwise calculation to the combined vectors $\widetilde v_{a'} := b_0(x) v^{(2)}_{a'} - b_0(x) h_2(x) v^{(1)}_{a'}$ and $\widetilde v'_{a'} := b_0(x) (v')^{(2)}_{a'} - b_0(x) h_2(x) (v')^{(1)}_{a'}$, or with $h'_2$, which satisfy $\|\widetilde v_{a'}\|, \|\widetilde v'_{a'}\| \lesssim \|c\|$), writing $\mathcal A v_{a'} = z_{1, a'} h$ and $\mathcal A^\T v'_{a'} = z_{2, a'} h'$ gives $|z_{2, a'}| \lesssim \|c\|$, $|z_{1, a'} + z_{2, a'}| \le \|C(x) c\|$ from active coordinate $1$, $|z_{2, a'}|\,|h_2 - h'_2| \lesssim \|C(x) c\|$ after subtracting $(z_{1, a'} + z_{2, a'}) \pi_r h$, and $\zeta |z_{2, a'}| \le \|C(x) c\|$ from the third block of $C(x) c$; therefore
+\[
+ |(\pi_i \mathcal X)_{a', :} (z_{1, a'} h) + (\pi_i \mathcal Y)_{a', :} (z_{2, a'} h')|
+ \lesssim |z_{1, a'} + z_{2, a'}| + |z_{2, a'}|\bigl(|h_2 - h'_2| + e^{20 \alpha n}(\zeta + e_{\mathrm{reg}})\bigr)
+ \lesssim e^{20 \alpha n}\bigl(\|C(x) c\| + e_{\mathrm{reg}} \|c\|\bigr),
+\]
+so the factor $e^{20 \alpha n}$ enters linearly and \eqref{eq:equal-scaled-comp} holds with $K := e^{21 \alpha n}$ for large $n$ (in all four cases, including $T_i^{\mathrm{ang}, 1}$ and $T_i^{\mathrm{ang}, 2}$).
+
+Applying Lemma~\ref{lem:equal-scaled-presc}(2) (with $\kappa / 2$ in place of $\kappa$, since $C_0 \eta < (\kappa / 2) / 8$) on each fine disk $E_0$ for each fixed choice of $T_i$ produces scalar rows $a_i^\T$ ($i \in \mathcal I$, assigning $a_i := 0$ outside $\mathcal I$) of algebraic degree $O(n)$ satisfying, everywhere on $E_0^+$ (with no pointwise lower hypothesis required there),
+\begin{equation}\label{eq:pos-row-upper}
+ \bigl|a_i^\T (T_i c + z)\bigr|
+ \lesssim K^2\bigl(\|z\|_c + e_{\mathrm{reg}} \|c\|\bigr)
+ = e^{42 \alpha n}\bigl(\|z\|_c + e_{\mathrm{reg}} \|c\|\bigr),
+\end{equation}
+and such that on $H_{\mathrm{par}} \cap E_0$, off sets of total area $o(|D|)$ summed over the fine-disk grid, every unit $P \in V_{6k + 1}$ satisfies $|a_i^\T P| > e^{-g_0 / 2}$ off fewer than $(\kappa / 2) n$ sites in $\mathcal I$ (and hence off fewer than $\kappa n$ centers in the center half of the bipartition of $\mathcal I$).
+
+\emph{Step 6: Annulus transfer, marked-graph recovery, and ordinary recovery.}
+Let $\Delta_B$ be a bounded-degree common polynomial denominator clearing all entries of $B^{-1}$ and $(B^\T)^{-1}$, uniformly bounded above and away from zero on the compact patch.
+For each selected column vector above, remove the fixed active channel block from the $r$-vector of tested entries by multiplying on the left by $\Delta_B B^{-1}$ for $u_0$-weighted terms (including the Sum case) and by $\Delta_B (B^\T)^{-1}$ for $v_0^\T$-weighted terms.
+To extract the first channel of the original-orientation vector ($U_j$) or of the transposed-orientation vector ($G^{-\T} V_l$), apply one fixed channel reading at every leaf $l' \in \mathcal I$:
+for the original orientation take the first coordinate $e_1^\T$;
+for the transpose orientation notice that since $G = \begin{pmatrix} G_{11} & G_{12} \\ 0 & G_{22} \end{pmatrix}$ is block upper-triangular, $G^{-\T} = \begin{pmatrix} G_{11}^{-\T} & 0 \\ -(G_{11}^{-1} G_{12} G_{22}^{-1})^\T & G_{22}^{-\T} \end{pmatrix}$ has its first $r$ rows supported exclusively on the first $r$ active channels, so multiplying by $\Delta_1 e_1^\T G_{11}^{-\T}$ (where $\Delta_1$ is a bounded-degree common polynomial denominator for $G_{11}^{-\T}$ uniformly bounded above and away from zero on the compact patch) extracts $\Delta_1$ times the first channel of $G^{-\T}$ applied to the vector.
+In the Sum case, apply both readings separately.
+Because these channel operations are independent of $x$ and $l'$, they commute with $a_i^\T$.
+
+For each choice, let $\mathcal Y_{l'}^{\mathrm{obs}}(z) \in \C^{\dim V_{6k + 1}}$ denote the square-free Boolean coefficient column (through degree $6k + 1$) of the resulting scalar at leaf $l' \in \mathcal I$ (padded by zero outside $\mathcal I$).
+By \eqref{eq:pos-poly-bounds} and Proposition~\ref{prop:grid-heights}(1), each $\mathcal Y_{l'}^{\mathrm{obs}}$ has a polynomial expression of algebraic degree $O(n)$ in the fixed generators and satisfies $\|\mathcal Y_{l'}^{\mathrm{obs}}\|_{E_0} \le e^{O_r(w)} \le e^{g_0}$.
+Writing $w_{l'}$ for the actual scalar increment weight in the chosen orientation ($w_{i l'}^{\mathrm{row}}$ or $w_{l' i}^{\mathrm{col}}$), combining \eqref{eq:pos-trace-rep} with \eqref{eq:pos-row-upper} on the common passing annulus set of $\Lambda_{E_{0, 1}}$-mass at least $1 / 2$ for each alternative gives
+\begin{equation}\label{eq:pos-annulus-obs}
+ \Bigl|a_i^\T \sum_{l'} w_{l'} \mathcal Y_{l'}^{\mathrm{obs}}\Bigr|
+ \lesssim e^{42 \alpha n} e^{-\sigma},
+ \qquad
+ \sigma := \begin{cases}
+  t, & \text{two distinct coordinates or Angle case}, \\
+  a_*, & \text{Independent-values case}, \\
+  t / 2 - 20 \alpha n, & \text{Sum case},
+ \end{cases}
+\end{equation}
+using $e^{-t} K' \lesssim e^{-t} / \zeta = e^{-a_*}$ in the Independent-values case and the $v_0^\T - u_0$ mismatch error in the Sum case.
+Applying annulus transfer (Lemma~\ref{lem:oscillation}(3), \eqref{eq:annulus-transfer} with $\delta = 1 / 2$) passes \eqref{eq:pos-annulus-obs} to $E_{0, 1}$ for each of the two alternatives separately (with the same base functions $\mathcal Y_{l'}^{\mathrm{obs}}$ and row $a_i^\T$) at additional cost $e^{o(n)}$.
+Subtracting the two alternatives on $E_{0, 1}$ and dividing by the distinguished mark weight ($d_{i l'}$ or $d_{l' i}$, whose reciprocal modulus is at most $3 n$) verifies the marked-graph hypothesis \eqref{eq:marked-graph-hyp} of Lemma~\ref{lem:marked-graph} on $E_{0, 1}$ at exponent $\sigma - 45 \alpha n$ across all $2 \theta n b_n$ supplied marks.
+
+By Lemma~\ref{lem:marked-graph} (\eqref{eq:marked-graph-conc}), on each retained fine disk $E_0$ and for each choice, outside a subset of $E_0$ of relative area $O_j(n^{-\rho_j})$, the retained direction-condition points of $H_{\mathrm{par}} \cap E_0$ are covered by $O(n^{2 / 100})$ families, each carrying a fixed leaf set $J'$ ($|J'| \ge \eta_{\mathrm{leaf}} n$) and a fixed subspace of $\C^{J'}$ of dimension at most $n^{2 / 100}$ within distance $e^{-\sigma + 45 \alpha n + 10 g_0}$ of the degree-$0$ Boolean coefficient of $(\mathcal Y_{l'}^{\mathrm{obs}})_{l' \in J'}$.
+Restricting $J'$ to $J' \cap \mathcal I \subseteq V' \subseteq \Omega$ removes at most $o(n)$ sites, leaving at least $(\eta_{\mathrm{leaf}} / 2) n$ leaves inside $\Omega$.
+Divide the degree-$0$ observation at $x = 0$ by the corresponding pointwise scalar (which preserves distances to a linear subspace up to the reciprocal modulus):
+\begin{itemize}
+ \item in the two-distinct-coordinates and Independent-values cases, divide by $\Delta_B d_0 b_0(0)^2$ (and $\Delta_1$ for the transpose reading), costing $\lesssim 1$, which gives distance at most $e^{-m + 66 \alpha n + o(n)}$ (since $\sigma = t = m$ for $a \ge 2$ and $\sigma = a_* \ge m - 20 \alpha n$ in the Independent-values case);
+ \item in the Angle case, divide by $\pm \Delta_B d_0 b_0(0)^3 (h'_2(0) - h_2(0))$ (and $\Delta_1$ for the transpose reading), costing $\lesssim \chi^{-1} = e^{t - d_*}$ by \eqref{eq:pos-ang-retained} at $x = 0$, which gives distance at most $e^{-t + 45 \alpha n + 10 g_0 + t - d_* + o(n)} = e^{-d_* + 45 \alpha n + o(n)} \le e^{-m + 46 \alpha n}$ (since $d_* \ge m$);
+ \item in the Sum case ($\tau = +1$), divide by $2 \Delta_B d_0 b_0(0)^2$ (and $\Delta_1$ for the transpose reading) to obtain $\frac{1}{2}(U(0) + V(0))_{l', 1}$ and $\frac{1}{2}(G^{-\T}(U(0) + V(0)))_{l', 1}$ on $l' \in J' \cap \mathcal I \subseteq \Omega$ at distance at most $e^{-t / 2 + 65 \alpha n + o(n)}$; replacing $\frac{1}{2}(U(0) + V(0))$ by $U(0)$ (resp.\ $V(0)$) on $J' \cap \mathcal I \subseteq \Omega$ incurs at most $\|(U(0) - V(0))_\Omega\| \lesssim \chi \le e^{-t / 2 + 20 \alpha n}$ by \eqref{eq:pos-lift-diff}, yielding distance at most $e^{-t / 2 + 70 \alpha n} = e^{-m + 70 \alpha n}$.
+\end{itemize}
+In every case, at $x = 0$ we obtain first-channel observations of $U_j(0)$ and $G^{-\T} V_l(0)$ on a fixed subset of at least $(\eta_{\mathrm{leaf}} / 2) n$ leaves at distance at most $e^{-m + 70 \alpha n}$ from a fixed subspace of dimension at most $n^{2 / 100}$.
+Applying Lemma~\ref{lem:ordinary-recovery}(2) (\eqref{eq:scalar-recovery} with the common coordinate sets $S, \widetilde S$ and the separate original residuals $\|L(0, 0) U_j(0)\|, \|L(0, 0)^\T (G^{-\T} V_l(0))\| \le e^{-t + o(n)}$) to each family adds a level-independent subspace of dimension $O(n^{1 / 10 + 2 / 100}) = O(n^{12 / 100})$ per family.
+Summing over $O(n^{2 / 100})$ families, $O(n^{2 / 100})$ fine disks $E_0$, and $O_r(1)$ choices yields level-independent subspaces $U_D, \widetilde U_D \subseteq (\C^q)^O$ of dimension $O_j(n^{16 / 100}) \le n^{1 / 4}$ each (by late stage-$j$ starts) such that the complementary projections $P, \widetilde P$ orthogonal to $V_{\mathrm{prev}} + (\C^q)^S + U_D$ and $\widetilde V_{\mathrm{prev}} + (\C^q)^{\widetilde S} + \widetilde U_D$ satisfy $\|P U_j(0)\|, \|\widetilde P (G^{-\T} V_l(0))\| \le e^{-m + 70 \alpha n + o(n)}$.
+
+\emph{Step 7: Descending planes, disk summation, ties, channel invariance, and cutoff-one comparison.}
+Assemble the $a$ lifted columns at $x = 0$ into $Z_0 := [U_1(0), \ldots, U_a(0)]$ and $\widetilde Z_0 := [G^{-\T} V_1(0), \ldots, G^{-\T} V_a(0)]$ (pairing each index $1 \le j \le a$ with one distinct partner $l \ne j$ when $a \ge 2$).
+The first $a$ rows of $Z_0$ at $i_0$ equal $I_a$, so $s_{\min}(Z_0) \ge 1$; the first $r$ rows of $\widetilde Z_0$ at $i_0$ equal $G_{11}^{-\T} [I_a; 0_{r - a, a}]$, so $s_{\min}(\widetilde Z_0) \ge \|G_{11}^\T\|^{-1} \ge c_G > 0$.
+Write $Z_0 = Z_1 + Z_2$ orthogonally onto $\spn(y_1, \ldots, y_a)$ and its orthogonal complement.
+At every qualified good point, $\|Z_2\| \le s_{a + 1}(L)^{-1} \|L(0, 0) Z_0\| \le e^{-t + u + o(n)} \le e^{-100 \alpha n + o(n)}$ by \eqref{eq:pos-gap}, so $Z_1$ maps onto $\spn(y_1, \ldots, y_a)$ with $s_{\min}(Z_1) \ge 1 / 2$.
+Applying \eqref{eq:pos-qual-tail} to $P Z_2 = \bigl(P \sum_{i > a} s_i^{-1} y_i \widetilde y_i^\T\bigr) L(0, 0) Z_0$ yields $\|P Z_2\| \le e^{-t + \alpha n + o(n)} \le e^{-m + \alpha n + o(n)}$ (since $m \le t$).
+Thus $\|P Z_1\| \le \|P Z_0\| + \|P Z_2\| \le e^{-m + 71 \alpha n}$, and dividing by $s_{\min}(Z_1) \ge 1 / 2$ yields $\|P \Pi_a\| \le e^{-m + 75 \alpha n}$; the identical calculation for $\widetilde Z_0$ and $L(0, 0)^\T$ yields $\|\widetilde P \widetilde \Pi_a\| \le e^{-m + 75 \alpha n}$.
+
+Check the total relative area excluded within the qualified good points of $D$:
+the boundary strip outside the retained fine disks contributes $o(1)$;
+the discarded fine disks contribute at most $\omega / 20$;
+the prescription exceptional set $E_{\mathrm{presc}} \cap D$ contributes at most $\eta_{\mathrm{area}}(\omega) < \omega / 20$;
+the submean exclusions \eqref{eq:pos-retained-submean}--\eqref{eq:pos-ang-retained} contribute $O_{m_0}(w / g_0) = o(1)$;
+the row-normalization losses from Lemma~\ref{lem:equal-scaled-presc}(2) contribute $o(1)$;
+and the marked-graph area losses $O_j(n^{-\rho_j}) |E_0|$ summed over bounded-overlap fine disks and boundedly many choices contribute $o(1)$.
+Together the excluded relative area is strictly below $\omega / 2 < \omega$ for large $n$.
+Approximating $U_D, \widetilde U_D$ by rational complex spans preserves \eqref{eq:pos-disk-target} (with slack $75 \alpha n$), contradicting failure of $D$ at member $s$ and proving $\Pb(\mathcal E_{\mathrm{case}}(D, z_*)) \le n^{-6}$.
+
+Integrate $\Pb(\mathcal E_{\mathrm{case}}(D, z_*)) \le n^{-6}$ over $z_* \in D$, apply Markov's inequality at relative area $1 / 2$, and sum over the finitely many testing cases, the $O(n^{1 / 100})$ grid disks $D$, and $n \ge 1$: by the first Borel--Cantelli lemma, almost surely eventually no grid disk $D$ has $\mathcal E_{\mathrm{case}}(D, z_*)$ holding on more than half of $D$.
+On the other hand, all global member requirements (ordinary sites, $|V'| \ge 0.99 n$, $u_n \le \varepsilon$ by \eqref{eq:sp-prep-marks}, force and recovery bounds, uniform compact bounds on $G, G^{-1}, \Delta_G^{\pm 1}, B, B^{-1}$, and \eqref{eq:sp-prep-defect}) hold eventually almost surely; the good-point fraction $1 - b^{-60}$ holds outside disks of total area $o(1)$ by Proposition~\ref{prop:grid-heights}(2); and the vanishing-area pointwise tests on $U_0$ (nonprincipal deletion Lemma~\ref{lem:sp-nonprincipal-del}(1), separate $a$-frame tests Proposition~\ref{prop:separate-poly}, enlarged degree-$2$ test Proposition~\ref{prop:signed-prep}(2), and simultaneous prescriptions Proposition~\ref{prop:signed-prep}(4)--(5)) imply by bounded overlap of the coarse grid disks and Markov's inequality that outside disks of total area $o(1)$, we have $|E_{\mathrm{presc}} \cap D| \le \eta_{\mathrm{area}}(\omega)|D|$ and all remaining tests at $z_*$ hold on more than $3 / 4$ of $D$.
+Hence on every retained grid disk $D$ requiring a test, more than half of its points satisfy every member hypothesis, which rules out failure of \eqref{eq:pos-disk-target}.
+
+Summing the spaces $U_D, \widetilde U_D$ over all $O(n^{1 / 100})$ grid disks adds dimension $O(n^{26 / 100}) = o(n)$ per orientation on $U_0$, keeping the total dimension with $V_{\mathrm{prev}}, \widetilde V_{\mathrm{prev}}, (\C^q)^S, (\C^q)^{\widetilde S}$ at most $\epsilon_{\mathrm{dim}} n$.
+Combining \eqref{eq:pos-disk-target} (with $150 \alpha < \delta$) on tested disks with the complementary bounds off \eqref{eq:pos-gap} and in Case~0 yields \eqref{eq:signed-proj-high}--\eqref{eq:signed-proj-neg} outside area $O(\omega) + o(1)$.
+Sending $\omega \downarrow 0$ in countable stages at fixed $\alpha, \epsilon_{\mathrm{dim}}$ eliminates the $O(\omega)$ loss.
+Ties in singular values are covered by the last tied index $a' \ge a$: if $a' \le r$ then \eqref{eq:signed-proj-high} at index $a'$ governs the unique $a'$-eigenspace containing $\spn(y_1, \ldots, y_a)$ (and for $a = 1$ with $s_1(L) = s_2(L)$, $\ell_1 = \ell_2$ falls off \eqref{eq:pos-gap} and is covered by index $2$); if $r < a' \le h$ then \eqref{eq:pos-init-proj} governs it; and if $a' > h$ then $\ell_a = \ell_{a'} \le C_0 b^2$ makes the bound trivial.
+This closes the downward induction and proves (1)--(3).
+
+For (4), apply (1)--(3) with dimension allowance $\epsilon_{\mathrm{dim}} / (2 q^2)$ and exponent allowance $\delta / 2$, and set
+\[
+ W_0 := (\C^q)^{O \setminus \Omega} + \sum_{\mu, \nu = 1}^q (I_O \otimes e_{\mu \nu})\bigl(V_0 + \widetilde V_0\bigr).
+\]
+Because $|O \setminus \Omega| \le |A| + |T| = o(n)$ and there are $q^2$ channel matrix units, $\dim W_0 \le \epsilon_{\mathrm{dim}} n$ eventually.
+Since $W_0$ contains both $V_0$ and $\widetilde V_0$, its orthogonal complementary projection $P_0 := \pi_{W_0^\perp}$ satisfies $P_0 \le P$ and $P_0 \le \widetilde P$, preserving \eqref{eq:signed-proj-high}--\eqref{eq:signed-proj-neg}.
+Moreover, because $W_0$ is invariant under every sitewise channel map, $P_0 (I_O \otimes G^\T) = P_0 (I_O \otimes G^\T) P_0$, giving $\|P_0 (I_O \otimes G^\T) \widetilde y_i\| \le \|G^\T\| \|P_0 \widetilde y_i\|$, where the uniform compact bound $\|G^\T\| \le C$ is absorbed into $\delta n / 2$ for large $n$.
+
+For (5), take $\delta_n \in (0, 1 / n)$ from Lemma~\ref{lem:principal-shift} so that almost surely on sizes where $M$ is invertible over $\mathbb K$, $H'$ and $L'$ are invertible over $\mathbb K$ and $\|(L')^{-1} - (M^{-1})_{O, O}\| \le 1$ on all sheets above $\{|z| \le n\}$ outside base area at most $1 / n$.
+Diagonalize (1), Proposition~\ref{prop:proj-least-rank}(1), and Proposition~\ref{prop:ordinary-sites}(3) along a countable compact regular exhaustion of $\C \setminus F_0$ with $\delta \downarrow 0$ and $\epsilon_{\mathrm{dim}} \downarrow 0$, advancing stages sufficiently slowly along each path to obtain level-independent ordinary subspaces $V_1, \widetilde V_1 \subseteq (\C^q)^O$ of dimension $o(n)$ with $P := \pi_{V_1^\perp}$ and $\widetilde P := \pi_{\widetilde V_1^\perp}$.
+Dropping the rank-one leading term $s_1(L')^{-1} (P y_1) \widetilde y_1^\T$ from $P (L')^{-1}$ bounds the second singular value by
+\[
+ s_2^\downarrow\bigl(P (L')^{-1}\bigr)
+ \le \sum_{i = 2}^r s_i(L')^{-1} \|P y_i\| + \sum_{i = r + 1}^h s_i(L')^{-1} \|P y_i\| + s_{h + 1}(L')^{-1}
+ \le r e^{\delta n} + h e^{2 n / b^2} + e^{C_0 b^2}
+\]
+at each stage off vanishing area (and identically for $s_2^\downarrow((L')^{-1} \widetilde P^\T)$).
+Hence $n^{-1} \log^+ s_2^\downarrow(P (L')^{-1}) \rightarrow 0$ and $n^{-1} \log^+ s_2^\downarrow((L')^{-1} \widetilde P^\T) \rightarrow 0$ in planar measure on every bounded disk (taking the maximum over sheets), and Lemma~\ref{lem:principal-shift} transfers both limits to $P (M^{-1})_{O, O}$ and $(M^{-1})_{O, O} \widetilde P^\T$ (using $s_2^\downarrow(A + E) \le s_2^\downarrow(A) + \|E\|$).
+Let $V_{\mathrm{lr}}, W_{\mathrm{lr}} \subseteq (\C^q)^O$ be the level-independent subspaces of dimension sum $o(n)$ from Proposition~\ref{prop:proj-least-rank}(2), and set $V := V_{\mathrm{lr}} + V_1$ and $W := W_{\mathrm{lr}} + \overline{\widetilde V_1}$ (noting $\pi_{\overline{\widetilde V_1}^\perp} = \widetilde P^\T$).
+For any admissible pair $X, Y \supseteq \mathcal T_0$ of dimension sum $o(n)$ and exterior degree $o(n)$ satisfying $X \supseteq \mathcal T_0 \oplus V$ or $Y \supseteq \mathcal T_0 \oplus W$, the compression $C := \pi_{X^\perp} M^{-1}|_{Y^\perp}$ obeys
+\[
+ 0 \le \frac{J_r(C) - J_1(C)}{n} \le \frac{r - 1}{n} \log^+ s_2^\downarrow(C) \rightarrow 0
+\]
+in planar measure on every bounded disk (maximum over sheets).
+By Proposition~\ref{prop:prescribed-comparison}(2) and Cauchy--Schwarz, $n^{-1}(J_r(C) - J_1(C))$ satisfies a centered exponential area bound, so Lemma~\ref{lem:area-to-lv}(2) upgrades this convergence to $L^v_{\mathrm{loc}}(\C)$ for every $1 \le v < \infty$.
+Combining with \eqref{eq:strict-cutoff-r} at $k = r$ establishes \eqref{eq:strict-cutoff-comparison} at cutoff $k = 1$.
+\end{proof}
+
+\subsection{Centered strict-block comparison for the positive sign}\label{subsec:pos-comparison}
+
+Combining the two half-precision leading projections \eqref{eq:signed-proj-pos} on the left and right eliminates the remaining rank-one singular term when $\tau = +1$ and establishes Theorem~\ref{thm:strict-block} in Regime~III.
+
+\begin{theorem}\label{thm:positive-sign}
+Work in the setting of Theorem~\ref{thm:strict-block} with $g \ge 1$ active noise coefficients of least algebraic rank $r := \min_{1 \le j \le g} \rank_{\mathbb K}(K_j) \ge 2$, fixed signs $\sigma_1, \ldots, \sigma_g \in \{1, -1\}$, and positive transpose sign $\tau = +1$ such that
+\[
+ K_0^\T = K_0,
+ \qquad
+ K_j^\T = \sigma_j K_j \quad (1 \le j \le g),
+ \qquad
+ \sum_{j = 1}^g \E\bigl[\|W_j^\circ - \sigma_j (W_j^\circ)^\T\|_{\HS}^2\bigr] = o(n),
+\]
+with a marked rank-$r$ coefficient $K_{d_*} = \diag(B_0, 0)$ ($B_0 \in GL_r(\mathbb K)$) and $M(W^{(n)}; \omega) := I_n \otimes K_0(\omega) + \sum_{j = 1}^g W_j^{(n)} \otimes K_j(\omega)$ (in particular, covering the $\tau = +1$, $e_n \rightarrow 0$ regime of Proposition~\ref{prop:four-regimes}).
+Then almost surely, along all sizes $n$ where $M(W^{(n)})$ is invertible over $\mathbb K$, there exist real scalars $b_n$ (independent of $z$, the disk, and the sheet $\omega$) such that \eqref{eq:strict-block-limit} holds for every bounded disk $D \subset \C$ and every $1 \le v < \infty$.
+\end{theorem}
+
+\begin{proof}
+Apply the deterministic diagonal unitary site gauge $D_n$ of Proposition~\ref{prop:site-gauge} constructed from color $d_*$, denoting the transformed arrays again by $W_j^{(n)}$; by Proposition~\ref{prop:site-gauge}(1), this preserves Definition~\ref{def:wigner-array}, leaves $\det M$ unchanged, and retains $\sum_{j = 1}^g \E\|W_j^\circ - \sigma_j (W_j^\circ)^\T\|_{\HS}^2 = o(n)$.
+Let $\delta_n \in (0, 1 / n)$ be the deterministic scalar shift of Lemma~\ref{lem:principal-shift} for $M$, yielding $H' := M_{T_0, T_0} + \delta_n I$ and $L' := M_{O, O} - M_{O, T_0} (H')^{-1} M_{T_0, O}$ such that almost surely eventually on all sizes where $M$ is invertible over $\mathbb K$, both $H'$ and $L'$ are invertible over $\mathbb K$ and
+\begin{equation}\label{eq:pos-true-approx}
+ \bigl\|(L')^{-1} - (M^{-1})_{O, O}\bigr\| \le 1
+\end{equation}
+on all sheets above $\{|z| \le n\}$ outside a base set of area at most $1 / n$.
+
+Diagonalize Proposition~\ref{prop:signed-proj}(1)--(2) (with $\tau = +1$) together with Proposition~\ref{prop:proj-least-rank}(1) and Proposition~\ref{prop:ordinary-sites}(3) along a countable compact regular exhaustion of $\C \setminus F_0$ with $\delta \downarrow 0$ and $\epsilon_{\mathrm{dim}} \downarrow 0$, advancing stages sufficiently slowly along each path to obtain level-independent ordinary subspaces $V_1, \widetilde V_1 \subseteq (\C^q)^O$ of dimension $o(n)$ with orthogonal complementary projections $P := \pi_{V_1^\perp}$ and $\widetilde P := \pi_{\widetilde V_1^\perp}$.
+At every passing stage on each compact regular region, outside vanishing base area, expanding $P (L')^{-1} \widetilde P^\T = \sum_{i = 1}^{N_O} s_i(L')^{-1} (P y_i)(\widetilde P \widetilde y_i)^\T$ and applying \eqref{eq:signed-proj-pos} to $i = 1$, \eqref{eq:signed-proj-high} to $2 \le i \le r$, \eqref{eq:proj-beyond-r} to $r < i \le h$, and \eqref{eq:ordinary-tail} to $i > h$ yields
+\[
+ \bigl\|P (L')^{-1} \widetilde P^\T\bigr\|
+ \le s_1(L')^{-1} \|P y_1\|\, \|\widetilde P \widetilde y_1\|
+ + \sum_{i = 2}^r s_i(L')^{-1} \|P y_i\|
+ + \sum_{i = r + 1}^h s_i(L')^{-1} \|P y_i\|
+ + s_{h + 1}(L')^{-1}
+ \le e^{2 \delta n} + r e^{\delta n} + h e^{2 n / b^2} + e^{C_0 b^2},
+\]
+because $s_1(L')^{-1} \|P y_1\| \|\widetilde P \widetilde y_1\| \le e^{\ell_1} \cdot e^{-\ell_1 / 2 + \delta n} \cdot e^{-\ell_1 / 2 + \delta n} = e^{2 \delta n}$ (and $s_1(L')^{-1} \le 1$ when $s_1(L') > 1$).
+Consequently,
+\[
+ \frac{1}{n} \log^+ \bigl\|P (L')^{-1} \widetilde P^\T\bigr\| \rightarrow 0
+\]
+in planar measure on every bounded disk (taking the maximum over all sheets).
+By \eqref{eq:pos-true-approx}, $\|P (M^{-1})_{O, O} \widetilde P^\T\| \le \|P (L')^{-1} \widetilde P^\T\| + 1$ off vanishing area on every bounded disk, so $n^{-1} \log^+ \|P (M^{-1})_{O, O} \widetilde P^\T\| \rightarrow 0$ in planar measure as well.
+
+Let $V_{\mathrm{lr}}, W_{\mathrm{lr}} \subseteq (\C^q)^O$ be the level-independent subspaces of dimension sum $o(n)$ supplied by Proposition~\ref{prop:proj-least-rank}(2) for $M$, and define $X := \mathcal T_0 \oplus (V_{\mathrm{lr}} + V_1)$ and $Y := \mathcal T_0 \oplus (W_{\mathrm{lr}} + \overline{\widetilde V_1})$.
+Then $X, Y \supseteq \mathcal T_0$ are level-independent with $\dim X + \dim Y = o(n)$ and $X \supseteq \mathcal T_0 \oplus V_{\mathrm{lr}}$.
+Since $\pi_{X^\perp} \le P$ and $\pi_{Y^\perp} \le \pi_{\overline{\widetilde V_1}^\perp} = \widetilde P^\T$ on $(\C^q)^O$, the compressed inverse $C := \pi_{X^\perp} M^{-1}|_{Y^\perp}$ satisfies
+\[
+ 0 \le \frac{1}{n} J_r(C)
+ \le \frac{r}{n} \log^+ \|C\|
+ \le \frac{r}{n} \log^+ \bigl\|P (M^{-1})_{O, O} \widetilde P^\T\bigr\|
+ \rightarrow 0
+\]
+in planar measure on every bounded disk (taking the maximum over all sheets).
+By Proposition~\ref{prop:prescribed-comparison}(2), $n^{-1} J_r(C)$ satisfies the centered exponential area bound of Proposition~\ref{prop:algebraic-exp}, so Lemma~\ref{lem:area-to-lv}(2) upgrades $n^{-1} J_r(C) \rightarrow 0$ to $L^v_{\mathrm{loc}}(\C)$ for every $1 \le v < \infty$ (with maximum absolute error over all sheets).
+Finally, Proposition~\ref{prop:proj-least-rank}(2) (\eqref{eq:strict-cutoff-r} with $k = r$, replacing $\beta_{X, Y}$ by a level- and sheet-independent real scalar $b_n$) gives
+\[
+ \frac{1}{n} \log|\det M| + \frac{1}{n} J_r(C) - b_n \rightarrow q\,l(M(s; \cdot))
+\]
+in $L^v_{\mathrm{loc}}(\C)$ for every $1 \le v < \infty$ (with maximum absolute error over all sheets).
+Subtracting $n^{-1} J_r(C) \rightarrow 0$ establishes \eqref{eq:strict-block-limit} and completes the proof.
+\end{proof}

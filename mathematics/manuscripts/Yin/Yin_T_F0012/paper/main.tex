@@ -5,6 +5,7 @@
 \usepackage[margin=1.05in]{geometry}
 \usepackage{microtype}
 \usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{proposition}[theorem]{Proposition}
 \newtheorem{lemma}[theorem]{Lemma}
@@ -16,45 +17,64 @@
 \theoremstyle{remark}
 \newtheorem{remark}[theorem]{Remark}
 \numberwithin{equation}{section}
+\setcounter{tocdepth}{1}
+
 \newcommand{\C}{\mathbb C}
 \newcommand{\R}{\mathbb R}
 \newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
 \newcommand{\E}{\mathbb E}
+\newcommand{\Pb}{\mathbb P}
 \newcommand{\M}{\mathcal M}
 \newcommand{\dd}{\,d}
+\newcommand{\T}{\mathsf T}
+\newcommand{\HS}{\mathrm{HS}}
+\newcommand{\Br}{\mathrm{Br}}
+\newcommand{\ind}{\mathbf 1}
+
 \DeclareMathOperator{\Tr}{Tr}
 \DeclareMathOperator{\tr}{tr}
 \DeclareMathOperator{\Rea}{Re}
 \DeclareMathOperator{\Ima}{Im}
 \DeclareMathOperator{\rank}{rank}
 \DeclareMathOperator{\spn}{span}
-\title[Brown measure limits for finite-variance Wigner polynomials]{Almost sure Brown measure limits for polynomials in Wigner matrices with finite variance}
-\date{}
+\DeclareMathOperator{\ran}{ran}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator{\adj}{adj}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\dist}{dist}
+\DeclareMathOperator{\id}{id}
+
+\title[Brown measure limits for Lindeberg Wigner polynomials]{Almost sure Brown measure limits for polynomials in Wigner arrays under qualitative Lindeberg decay}
+\author{Sheng Yin}
+\address{Institute for Advanced Study in Mathematics, Harbin Institute of Technology}
+\email{sheng.yin@hit.edu.cn}
+\date{\today}
+
 \begin{document}
+
 \begin{abstract}
-Let $P$ be a fixed noncommutative polynomial, not necessarily self-adjoint, in independent Wigner matrices whose entries have fixed centered laws with finite variance, with no further moment, density or nonatomicity assumption.
-We prove that the empirical eigenvalue distribution of $P$ converges almost surely to the Brown measure of $P$ evaluated at free semicircular elements, under every coupling of the different matrix sizes.
-The logarithmic potentials converge in local $L^1$ of the plane, and the integrated contribution of the smallest singular values has summable large deviations.
-The proof linearizes $P$, decomposes the linearization into irreducible triangular blocks at each spectral parameter, and restores the smallest singular values site by site, testing several spectral parameters simultaneously on the same random entries.
+Let $W^{(n)} = (W_1^{(n)}, \ldots, W_d^{(n)})$ be independent $n \times n$ Hermitian Wigner triangular arrays whose strict upper entries are centered with variance $1/n$ and satisfy qualitative Lindeberg decay, whose real diagonal entries satisfy truncated second-moment decay, and whose laws are otherwise unrestricted in pseudovariances, atoms, diagonal centering, rates, and cross-size coupling.
+For every fixed matrix-valued noncommutative polynomial $P \in M_m(\C)\langle x_1, \ldots, x_d\rangle$, not necessarily selfadjoint, we prove that the empirical eigenvalue measure of $P(W^{(n)})$ converges weakly almost surely to the Brown measure of $P(s)$ evaluated at free standard semicircular elements $s = (s_1, \ldots, s_d)$, together with convergence of the centered logarithmic potentials in $L^v_{\mathrm{loc}}(\C)$ for all $1 \le v < \infty$ almost surely and in every positive finite moment.
+Under bounded average raw diagonal second moments, the uncentered ordinary logarithmic potentials converge in the same modes.
+The proof linearizes $P$ into an affine pencil with unit upper-triangular denominator, decomposes it over a finite algebraic extension of $\C(z)$ into strictly expanding blocks, reduces each block to a finite number of projected inverse singular values at the least active coefficient rank, and eliminates the remaining small singular directions across four structural regimes determined by active rank and proximity to compatible signed transposes.
 \end{abstract}
+
 \maketitle
+\tableofcontents
+
 \input{sections/introduction}
-\input{sections/reduction}
 \input{sections/linearization}
-\input{sections/separation}
-\input{sections/trims}
-\input{sections/detection}
-\input{sections/restoration}
-\input{sections/area}
-\appendix
-\input{sections/appendix-hermitian}
-\input{sections/appendix-small-mass}
-\input{sections/appendix-low-space}
-\input{sections/appendix-trims}
-\input{sections/appendix-detection}
-\input{sections/appendix-axial}
-\input{sections/appendix-initial}
-\input{sections/appendix-regular}
+\input{sections/ordinary}
+\input{sections/observations}
+\input{sections/rank-one}
+\input{sections/separated}
+\input{sections/signed-prep}
+\input{sections/positive-sign}
+\input{sections/negative-sign}
+
 \bibliographystyle{yin-amsalpha}
 \bibliography{references}
+
 \end{document}

@@ -1,150 +1,413 @@
-\section{Linearization and triangular blocks}\label{sec:linearization}
+\section{Linearization, strict blocks, and reduction to four regimes}\label{sec:linearization}
 
-\subsection{A linearization of the scalar polynomial}
-
-Write the fixed polynomial as
+Throughout the remainder of the paper we adopt the site-first tensor convention: for a tuple $X = (X_1, \ldots, X_d) \in M_n(\C)^d$ and channel coefficients $A_0, A_1, \ldots, A_d \in M_q(\C)$, the affine pencil
 \[
- P=c_0+\sum_{m=1}^Mc_m\,x_{i_{m,1}}x_{i_{m,2}}\cdots x_{i_{m,k_m}}
+ M(X) := I_n \otimes A_0 + \sum_{j=1}^d X_j \otimes A_j
 \]
-with $c_0\in\C$, distinct nonempty words, and $c_m\ne0$.
-If $M=0$, then $P$ is constant, $\mu_N=\mu_p=\delta_{c_0}$, and $L_N=u=\log|c_0-\cdot|$, so both theorems hold trivially; we assume from now on that $P$ is not constant.
-Let $q:=1+\sum_{m:k_m\ge2}(k_m-1)$.
-
-\begin{lemma}\label{lem:linearization}
-There are matrices $A_1,\ldots,A_d\in M_q(\C)$ with the following property.
-For $w\in\C$ put $M(w):=\operatorname{diag}(P(0)-w,I_{q-1})$ and, for a $d$-tuple $X=(X_1,\ldots,X_d)$ in a unital algebra $\mathcal A$,
+acts on $\C^n \otimes \C^q \cong (\C^q)^n$, with $(i, l)$ site block $(M(X))_{il} = \delta_{il} A_0 + \sum_{j=1}^d (X_j)_{il} A_j \in M_q(\C)$.
+For an operator tuple $s = (s_1, \ldots, s_d) \in \M^d$ in $(\M, \tau)$, the corresponding element $M(s) := 1 \otimes A_0 + \sum_{j=1}^d s_j \otimes A_j \in \M \otimes M_q(\C) \cong M_q(\M)$ carries the normalized trace $\tau_q := \tau \otimes \tr_q$, and we abbreviate its normalized free logarithmic determinant by
 \[
- L(w;X):=M(w)\otimes1+\sum_{a=1}^dA_a\otimes X_a\in M_q(\mathcal A).
+ l(M(s)) := \log \Delta_{\tau_q}(M(s)) = (\tau \otimes \tr_q)\log|M(s)| \in [-\infty, \infty).
 \]
+In particular, multiplying $M$ on the left or right by $I_n \otimes U$ (or $1 \otimes U$) for an invertible $U \in M_q(\C)$ adds $\log|\det U|$ to both $\frac{1}{n}\log|\det M(X)|$ and $q\,l(M(s))$, by multiplicativity of the Fuglede--Kadison determinant \cite{FK52}.
+
+\subsection{Word-chain linearization}\label{subsec:word-chain}
+
+\begin{lemma}\label{lem:word-chain}
+Let $m, d \ge 1$ and $P \in M_m(\C)\langle x_1, \ldots, x_d\rangle$.
+There exist an integer $h \ge 0$ and affine linear pencils $D(x) \in M_m(\C)\langle x\rangle$, $C(x) \in M_{m, h}(\C)\langle x\rangle$, $B(x) \in M_{h, m}(\C)\langle x\rangle$, and $Q(x) \in M_h(\C)\langle x\rangle$ of degree at most one such that $Q(x)$ is unit upper triangular (diagonal entries equal to $1$, lower-triangular entries equal to $0$) and
+\[
+ P(x) = D(x) - C(x) Q(x)^{-1} B(x)
+\]
+as an identity of matrix polynomials.
+Consequently, setting $q_0 := m + h$ and defining the $q_0 \times q_0$ affine pencil
+\[
+ L_z(x) := \begin{pmatrix} D(x) - z I_m & C(x) \\ B(x) & Q(x) \end{pmatrix},
+\]
+the following hold for every $z \in \C$:
 \begin{enumerate}
-\item If $\mathcal A=M_N(\C)$, then $\det L(w;X)=\det(P(X)-w)$.
-\item If $\mathcal A=\M$, then $\log\Delta_{\tr_q\otimes\tau}(L(w;s))=q^{-1}\log\Delta(p-w)$.
+ \item For every $n \ge 1$ and every $X \in M_n(\C)^d$, $\det Q(X) = 1$ and $\det L_z(X) = \det(P(X) - z I_{mn})$, which is a monic polynomial of degree $mn$ in $-z$.
+ \item For the free semicircular tuple $s \in \M^d$, $Q(s) \in M_h(\M)$ has a bounded polynomial inverse with $\Delta_{\tau_h}(Q(s)) = 1$, and
+ \begin{equation}\label{eq:free-schur-lin}
+  q_0\,l(L_z(s)) = m\,l(P(s) - z) = m U_{\mu_{P(s)}^{\Br}}(z).
+ \end{equation}
 \end{enumerate}
 \end{lemma}
 
 \begin{proof}
-If $q=1$, take $L(w;X)=P(X)-w$; both statements are immediate, so assume $q\ge2$.
-For each word with $k:=k_m\ge2$ let $Q_m(x):=I_{k-1}-N_m(x)$, where $N_m(x)$ has entries $x_{i_{m,r+1}}$ in the positions $(r,r+1)$, $1\le r\le k-2$, and zeros elsewhere.
-Let $b_m(x)$ be the row vector of length $k-1$ with first entry $-c_mx_{i_{m,1}}$ and other entries zero, and let $e_m(x)$ be the column vector of length $k-1$ with last entry $x_{i_{m,k}}$ and other entries zero.
-Since $N_m$ is strictly upper triangular, $Q_m^{-1}=\sum_{s\ge0}N_m^s$ is a polynomial matrix and its $(1,k-1)$ entry is $x_{i_{m,2}}\cdots x_{i_{m,k-1}}$.
-Hence $b_mQ_m^{-1}e_m=-c_mx_{i_{m,1}}\cdots x_{i_{m,k}}$.
-Put $a(x):=c_0+\sum_{m:k_m=1}c_mx_{i_{m,1}}$, let $Q$, $b$ and $e$ be the block diagonal matrix, row and column assembled from all words with $k_m\ge2$, and set
-\[
- L(w;x):=\begin{pmatrix}a(x)-w&b(x)\\e(x)&Q(x)\end{pmatrix}.
-\]
-Its constant part is $M(w)$, its other entries are linear in $x$, and
-\begin{equation}\label{eq:schur-identity}
- L(w;x)=\begin{pmatrix}1&bQ^{-1}\\0&1\end{pmatrix}
- \begin{pmatrix}P(x)-w&0\\0&Q\end{pmatrix}
- \begin{pmatrix}1&0\\Q^{-1}e&1\end{pmatrix}
+Write $P(x) = D(x) + \sum_{\nu=1}^M E_\nu w_\nu(x)$, where $D(x)$ collects the constant and degree-one terms of $P$ and each $w_\nu(x) = x_{j_{\nu,1}} \cdots x_{j_{\nu,k_\nu}}$ is a monomial of degree $k_\nu \ge 2$ with matrix coefficient $E_\nu \in M_m(\C)$.
+For each $\nu$, form the $(k_\nu + 1) \times (k_\nu + 1)$ unit upper-triangular matrix $Q_\nu(x)$ whose diagonal entries are $1$, whose $(a, a+1)$ entry is $-x_{j_{\nu,a}}$ for $1 \le a \le k_\nu$, and whose remaining entries are $0$.
+Then $Q_\nu(x) = I_{k_\nu+1} - N_\nu(x)$ with $N_\nu(x)^{k_\nu+1} = 0$, so $Q_\nu(x)^{-1} = \sum_{r=0}^{k_\nu} N_\nu(x)^r$ is a matrix polynomial whose $(1, k_\nu+1)$ entry equals $w_\nu(x)$.
+For each nonzero entry $(E_\nu)_{rs}$ ($1 \le r, s \le m$), insert a direct summand copy of $Q_\nu(x)$ into $Q(x)$, placing $-(E_\nu)_{rs}$ in row $r$ and the first column of that block inside $C$, and placing $1$ in the last row of that block and column $s$ inside $B$.
+If $M = 0$, take $h = 0$ and $L_z(x) = D(x) - z I_m$.
+The Schur complement $D(x) - C Q(x)^{-1} B$ then equals $P(x)$ identically over $\C\langle x_1, \ldots, x_d\rangle$.
+
+For any $X \in M_n(\C)^d$, $Q(X)$ is block unit upper triangular with $I_n$ on the diagonal, so $\det Q(X) = 1$ and the Schur factorization
+\begin{equation}\label{eq:schur-factor}
+ L_z = \begin{pmatrix} I_m & C Q^{-1} \\ 0 & I_h \end{pmatrix}
+ \begin{pmatrix} P - z I_m & 0 \\ 0 & Q \end{pmatrix}
+ \begin{pmatrix} I_m & 0 \\ Q^{-1} B & I_h \end{pmatrix}
 \end{equation}
-because $a-bQ^{-1}e=P$.
-This identity holds after substitution in any unital algebra.
-
-For matrices, $Q(X)$ is block upper triangular with identity diagonal blocks, and the two outer factors in \eqref{eq:schur-identity} have determinant one, which gives (1).
-For $\M$, the Fuglede--Kadison determinant is multiplicative on all bounded operators \cite{FK52}.
-Each outer factor has the form $e^{\mathcal N}$ with $\mathcal N$ nilpotent of trace zero, so its determinant is $|e^{\tau(\mathcal N)}|=1$, and the same holds for $Q(s)$.
-Since $\log\Delta_{\tr_q\otimes\tau}(\operatorname{diag}(p-w,Q(s)))=q^{-1}\log\Delta(p-w)+q^{-1}(q-1)\log\Delta_{\tr_{q-1}\otimes\tau}(Q(s))$, statement (2) follows.
+holds in $M_n(\C) \otimes M_{q_0}(\C)$, giving $\det L_z(X) = \det(P(X) - z I_{mn})$.
+Likewise, $Q(s)$ is boundedly invertible in $M_h(\M)$ with unit upper-triangular inverse, so \eqref{eq:schur-factor} holds in $M_{q_0}(\M)$.
+Each unit triangular factor $V$ in \eqref{eq:schur-factor} is conjugate to its inverse by a diagonal sign unitary (or is block upper triangular with identity diagonal blocks), so $\Delta_{\tau_{q_0}}(V) = 1$ and $\Delta_{\tau_h}(Q(s)) = 1$ by \cite[Proposition 2.24]{HS07} and multiplicativity \cite{FK52}.
+Applying multiplicativity \cite{FK52} and the block-diagonal determinant identity \cite[Proposition 2.24]{HS07} to \eqref{eq:schur-factor} gives $q_0\,l(L_z(s)) = m\,l(P(s) - z) + h\,l(Q(s)) = m\,l(P(s) - z)$.
+The second equality in \eqref{eq:free-schur-lin} is the Brown potential representation \cite[Theorem 2.7]{HS07}.
 \end{proof}
 
-\subsection{Monic pencils and their triangular blocks}
+\subsection{Strict expansion and algebraic two-sided flags}\label{subsec:strict-flag}
 
-For $w\ne P(0)$ the matrix $M(w)$ is invertible, and
-\[
- L(w;x)=M(w)\Bigl(I_q+\sum_{a=1}^dB_a(w)x_a\Bigr),\qquad B_a(w):=M(w)^{-1}A_a .
-\]
-We call $(B_a(w))_{a=1}^d$ the \emph{monic tuple} at $w$.
-A tuple $(B_a)_{a=1}^d$ in $M_j(\C)$ is \emph{irreducible} if its only common invariant subspaces are $0$ and $\C^j$.
+\begin{definition}\label{def:strict-expansion}
+Let $\mathbb F$ be a field and let $A = (A_0, A_1, \ldots, A_g)$ be a tuple of matrices in $M_q(\mathbb F)$ ($q \ge 1$, $g \ge 0$).
+For any subspace $U \subseteq \mathbb F^q$, write $A U := \sum_{p=0}^g A_p U \subseteq \mathbb F^q$.
+We say that $A$ is \emph{strictly expanding} if
+\begin{equation}\label{eq:strict-expansion}
+ A \mathbb F^q = \mathbb F^q
+ \qquad\text{and}\qquad
+ \dim(A U) > \dim U \quad \text{for every subspace } U \subset \mathbb F^q \text{ with } 0 < \dim U < q.
+\end{equation}
+A noise coefficient $A_j$ ($1 \le j \le g$) is called \emph{active} if $A_j \ne 0$.
+\end{definition}
 
-\begin{lemma}\label{lem:triangular}
-There is a Borel choice, for $w\in\C\setminus\{P(0)\}$, of an integer $r(w)$, sizes $j_1(w),\ldots,j_{r(w)}(w)$ with sum $q$, and a unitary $U(w)\in M_q(\C)$ such that the matrices $U(w)^*B_a(w)U(w)$, $a=1,\ldots,d$, are block upper triangular with respect to these sizes, and each tuple of diagonal blocks $B^{(b)}(w)=(B^{(b)}_a(w))_a$ is either zero or irreducible.
-\end{lemma}
+Note that the drift $A_0$ in Definition~\ref{def:strict-expansion} is allowed to be singular or zero.
 
-\begin{proof}
-Choose a nonzero common invariant subspace $V_1$ of minimal dimension; the restricted tuple on $V_1$ is zero or irreducible.
-Repeat with the induced tuple on $\C^q/V_1$, identified with $V_1^\perp$ through the orthogonal projection.
-An orthonormal basis adapted to the resulting flag gives $U(w)$.
-For a fixed dimension $k$, the set of pairs $(w,E)$, with $E$ the orthogonal projection onto a $k$-dimensional common invariant subspace, is a closed semialgebraic subset of $(\C\setminus\{P(0)\})\times M_q(\C)$, defined by $E=E^*=E^2$, $\Tr E=k$ and $B_a(w)E=EB_a(w)E$.
-The minimal dimension is therefore a Borel function of $w$, a measurable selection of $E$ exists, and Gram--Schmidt applied to the first linearly independent columns of $E$ and $I-E$ is Borel.
-Finitely many repetitions give the claim.
-\end{proof}
-
-\begin{lemma}\label{lem:irreducible}
-Let $B=(B_a)_{a=1}^d$ be a nonzero irreducible tuple in $M_j(\C)$.
+\begin{lemma}\label{lem:strict-algebra}
+Let $\mathbb F$ be an algebraically closed field (or $\mathbb F = \C$) and let $A = (A_0, A_1, \ldots, A_g) \in M_q(\mathbb F)^{g+1}$ be strictly expanding.
 \begin{enumerate}
-\item The linear span of all nonempty words in $B_1,\ldots,B_d$ is $M_j(\C)$.
-\item $\bigcap_a\ker B_a=0$ and $\sum_a\operatorname{ran}B_a=\C^j$.
-\item If $j\ge2$, then $\dim\bigl(U+\sum_aB_aU\bigr)>\dim U$ for every subspace $0\ne U\ne\C^j$.
-\item The tuples $(B_a^*)_a$, $(B_a^{\mathsf T})_a$ and $(\overline{B_a})_a$ are irreducible.
+ \item The transpose tuple $A^\T := (A_0^\T, \ldots, A_g^\T)$ is strictly expanding; when $\mathbb F = \C$, the adjoint tuple $A^* := (A_0^*, \ldots, A_g^*)$ is also strictly expanding, and if at least one $A_j$ ($j \ge 1$) is nonzero then both $\sum_{j=1}^g A_j^* A_j$ and $\sum_{j=1}^g A_j A_j^*$ are positive definite.
+ \item If $A' = (A'_0, \ldots, A'_g) \in M_q(\mathbb F)^{g+1}$ is also strictly expanding and $U, V \in M_q(\mathbb F)$ satisfy $A_p U = V A'_p$ for all $0 \le p \le g$, then either $U = V = 0$ or both $U$ and $V$ are invertible.
+ If $A = A'$, then $U = V = \lambda I_q$ for some $\lambda \in \mathbb F$.
+ \item For every integer $d' \ge 1$ and every subspace $E \subseteq M_{q, d'}(\mathbb F)$, the left-multiplication image $A E := \sum_{p=0}^g A_p E$ satisfies $\dim(A E) \ge \dim E$, with equality if and only if $E = \{Y \in M_{q, d'}(\mathbb F) : \text{every row of } Y \text{ lies in } R\}$ for some subspace $R \subseteq \mathbb F^{1 \times d'}$.
+ In particular, when $\mathbb F = \C$, uniformly over any compact family of strictly expanding tuples $A$ and any proper nonzero $h'$-dimensional subspace $E \subset M_{q, d'}(\C)$ whose orthonormal basis $\mathcal B_E$ satisfies $\inf_{\|v\|=1} \sum_{Y \in \mathcal B_E} \|Yv\|^2 \ge c > 0$, the $(h'+1)$-st largest eigenvalue of $\sum_{p=0}^g \mathcal A_p \pi_E \mathcal A_p^*$ is bounded below by a positive constant (where $\mathcal A_p(Y) := A_p Y$).
 \end{enumerate}
 \end{lemma}
 
 \begin{proof}
-By Burnside's theorem the unital algebra generated by $B$ is $M_j(\C)$.
-The span $S$ of nonempty words is invariant under left and right multiplication by words, hence a two-sided ideal of $M_j(\C)$; it is nonzero, hence equal to $M_j(\C)$.
-The subspaces $\bigcap_a\ker B_a$ and $\sum_a\operatorname{ran}B_a$ are invariant, and neither is trivial in the excluded direction because $B\ne0$.
-If $U+\sum_aB_aU=U$, then $U$ is invariant.
-Finally, $U$ is invariant under $(B_a^*)$ if and only if $U^\perp$ is invariant under $(B_a)$, $U$ is invariant under $(\overline{B_a})$ if and only if $\overline U$ is invariant under $(B_a)$, and $B_a^{\mathsf T}=\overline{B_a}^{\,*}$.
+For (1), if $W \subset \mathbb F^q$ has $0 < \dim W < q$ and $\dim(A^\T W) \le \dim W$, then the annihilator $U := (A^\T W)^\perp$ satisfies $A U \subseteq W^\perp$, so $\dim(A U) \le q - \dim W \le q - \dim(A^\T W) = \dim U$.
+Since $0 < \dim W < q$, we have $\dim U < q$; if $U = 0$ then $\dim(A^\T W) = q$, contradicting $\dim(A^\T W) \le \dim W < q$, so $0 < \dim U < q$, contradicting \eqref{eq:strict-expansion}.
+Similarly, if $A^\T \mathbb F^q \ne \mathbb F^q$, its nonzero annihilator $U$ satisfies $A U = 0$, contradicting \eqref{eq:strict-expansion} for $q > 1$ and $A \mathbb F = \mathbb F$ for $q = 1$.
+Taking complex conjugates gives the adjoint case when $\mathbb F = \C$.
+If $v \ne 0$ belonged to $\ker(\sum_{j=1}^g A_j^* A_j)$, then $A_j v = 0$ for all $j \ge 1$, so $A(\C v) = A_0(\C v)$ has dimension at most $1$, violating \eqref{eq:strict-expansion} if $q > 1$ and contradicting $A_j \ne 0$ if $q = 1$.
+Applying this to $A^*$ gives $\sum_{j=1}^g A_j A_j^* > 0$.
+
+For (2), $A_p U = V A'_p$ implies $A(\ran U) \subseteq \ran V$ and $A'(\ker U) \subseteq \ker V$.
+Thus $\dim(\ran V) \ge \dim(A(\ran U)) \ge \dim(\ran U)$ and $\dim(\ker V) \ge \dim(A'(\ker U)) \ge \dim(\ker U)$.
+Since both pairs sum to $q$, equality holds throughout: $\dim(A(\ran U)) = \dim(\ran U)$ and $\dim(A'(\ker U)) = \dim(\ker U)$.
+By \eqref{eq:strict-expansion}, $\rank U \in \{0, q\}$.
+If $U = 0$ then $V A'_p = 0$ for all $p$, hence $V = 0$ because $A' \mathbb F^q = \mathbb F^q$; if $U$ is invertible then $\rank V = q$.
+When $A = A'$, choose an eigenvalue $\lambda \in \mathbb F$ of $U$; then $(U - \lambda I_q, V - \lambda I_q)$ satisfies the same intertwining identities with $U - \lambda I_q$ singular, forcing $U = V = \lambda I_q$.
+
+For (3), induct on $d'$, the base case $d' = 1$ being \eqref{eq:strict-expansion}.
+For $d' \ge 2$, let $U \subseteq \mathbb F^q$ be the projection of $E$ onto the first column and let $F \subseteq E$ be the subspace of matrices with zero first column.
+Then the projection of $A E$ onto the first column is $A U$, while the zero-first-column part of $A E$ contains $A F$, so $\dim(A E) \ge \dim(A U) + \dim(A F) \ge \dim U + \dim F = \dim E$.
+If equality holds, then $U \in \{0, \mathbb F^q\}$, $F$ has the asserted form on the last $d' - 1$ columns by induction, and the zero-first-column part of $A E$ equals $A F$ with $\dim(A F) = \dim F$.
+If $U = 0$ we are done.
+Otherwise $U = \mathbb F^q$; change coordinates on the last $d' - 1$ columns so that $F$ consists of arbitrary vectors in some columns and zeros in the remaining columns.
+Modulo the free columns of $F$, both $E$ and $A E$ are graphs over the first column $\mathbb F^q$, so each constrained column $c$ defines linear maps $U_c, V_c \in M_q(\mathbb F)$ satisfying $A_p U_c = V_c A_p$ for all $p$.
+By (2), $U_c = V_c = \lambda_c I_q$, yielding the claimed form after restoring the column coordinates.
+The converse is immediate from $A \mathbb F^q = \mathbb F^q$.
+Finally, when $\mathbb F = \C$, the condition $\inf_{\|v\|=1} \sum_{Y \in \mathcal B_E} \|Yv\|^2 \ge c > 0$ excludes any common nonzero right kernel $v$, hence excludes all equality subspaces other than $E = M_{q, d'}(\C)$.
+It defines a compact subset of the Grassmannian of $h'$-planes, and the range of $\sum_{p=0}^g \mathcal A_p \pi_E \mathcal A_p^*$ is $A E$, whose dimension is at least $h' + 1$; continuity of the $(h'+1)$-st ordered eigenvalue gives a uniform positive lower bound.
 \end{proof}
 
-For a block $b$ of size $j_b$ at $w$ and an integer $m\le N$ we write
-\[
- \mathbf L^{(b)}_m(w):=I_{j_b}\otimes I_m+\sum_{a=1}^dB^{(b)}_a(w)\otimes W^{(N)}_{a,[m]},
-\]
-where $W^{(N)}_{a,[m]}$ is the principal $m\times m$ submatrix of $W^{(N)}_a$ on the first $m$ indices, with its original normalization $N^{-1/2}$.
-The free counterpart is $\mathbf L^{(b)}(w):=I_{j_b}\otimes1+\sum_aB^{(b)}_a(w)\otimes s_a$.
-Put
-\[
- \ell_{N,b}(w):=\frac1N\log\bigl|\det\mathbf L^{(b)}_N(w)\bigr|,
- \qquad
- f_b(w):=j_b\log\Delta_{\tr_{j_b}\otimes\tau}\bigl(\mathbf L^{(b)}(w)\bigr).
-\]
-For a zero block both functions vanish.
-
-\begin{lemma}\label{lem:free-blocks}
-Let $T\in M_q(\M)$ be block upper triangular with diagonal blocks $T_b\in M_{j_b}(\M)$.
-Then $q\log\Delta_{\tr_q\otimes\tau}(T)=\sum_bj_b\log\Delta_{\tr_{j_b}\otimes\tau}(T_b)$ in $[-\infty,\infty)$.
-\end{lemma}
-
-\begin{proof}
-This is the bounded case of \cite[Proposition~2.24]{HS07}; we recall its proof.
-For two blocks, write $\Delta=\Delta_{\tr_q\otimes\tau}$ and factor
-\[
- T=\begin{pmatrix}A&B\\0&D\end{pmatrix}
-  =\begin{pmatrix}1&0\\0&D\end{pmatrix}
-   \underbrace{\begin{pmatrix}1&B\\0&1\end{pmatrix}}_{V}
-   \begin{pmatrix}A&0\\0&1\end{pmatrix}.
-\]
-Conjugation by the unitary $\operatorname{diag}(1,-1)$ sends $V$ to $V^{-1}$, so $\Delta(V)=\Delta(V^{-1})$.
-Bounded multiplicativity \cite{FK52} gives $\Delta(V)\Delta(V^{-1})=1$, hence $\Delta(V)=1$.
-The direct-sum trace formula assigns weights $j_1/q$ and $j_2/q$ to the logarithmic determinants of $A$ and $D$ in the two remaining factors.
-Multiplicativity gives the two-block identity, and iteration in the remaining corner proves the assertion.
-No inverse of $A$ or $D$ is used, so zero determinants are included.
-\end{proof}
-
-\begin{corollary}\label{cor:block-sum}
-For $w\ne P(0)$,
-\[
- L_N(w)=\log|P(0)-w|+\sum_{b=1}^{r(w)}\ell_{N,b}(w),
- \qquad
- u(w)=\log|P(0)-w|+\sum_{b=1}^{r(w)}f_b(w).
-\]
-\end{corollary}
-
-\begin{proof}
-The finite identity follows from Lemma~\ref{lem:linearization}(1), $\det(M(w)\otimes I_N)=(P(0)-w)^N$, invariance of the determinant under the unitary $U(w)\otimes I_N$, and the block triangular structure.
-For the free identity, Lemma~\ref{lem:linearization}(2) and multiplicativity of $\Delta$ give $u(w)=\log|P(0)-w|+q\log\Delta_{\tr_q\otimes\tau}(I_q\otimes1+\sum_aB_a(w)\otimes s_a)$.
-Conjugation by $U(w)\otimes1$ preserves the determinant, so Lemma~\ref{lem:free-blocks} and the definition of $f_b$ give the second identity.
-\end{proof}
-
-Since $u$ is locally integrable and each $f_b(w)<\infty$, Corollary~\ref{cor:block-sum} gives $f_b(w)>-\infty$ for almost every $w$ and every block.
-
-\begin{proposition}\label{prop:block-reduction}
-Suppose that for every $R>0$ and $\eta>0$, almost surely, the area of the set of $w$ with $|w|\le R$, $w\ne P(0)$, for which some nonzero block satisfies $\ell_{N,b}(w)<f_b(w)-\eta$, tends to zero.
-Then \eqref{eq:bad-area} holds.
+\begin{proposition}\label{prop:strict-flag}
+Let $L_z(x) = I \otimes A_0(z) + \sum_{j=1}^d x_j \otimes A_j$ be the $q_0 \times q_0$ word-chain linearization of $P \in M_m(\C)\langle x_1, \ldots, x_d\rangle$ from Lemma~\ref{lem:word-chain}.
+There exist a finite algebraic extension $\mathbb K = \C(z)[u]$ of $\C(z)$ of degree $s \ge 1$ (with monic irreducible minimal polynomial $p(z, u) = 0$ over $\C(z)$), a finite set $F_0 \subset \C$ of exceptional base points, and invertible matrices $U_0, V_0 \in GL_{q_0}(\mathbb K)$ with the following properties.
+\begin{enumerate}
+ \item Over $\Omega := \C \setminus F_0$, the branched surface $\mathcal X := \{(z, \xi) \in \Omega \times \C : p(z, \xi) = 0\}$ is connected and covers $\Omega$ by $s$ locally holomorphic sheets; every nonzero element of $\mathbb K$ is holomorphic and nonvanishing on every sheet over $\Omega$ (after enlarging $F_0$ by finitely many points as needed).
+ \item The transformed pencil $U_0 L_z V_0$ is block upper triangular over $\mathbb K$ with square diagonal blocks $M_1, \ldots, M_K$ of channel orders $q_1, \ldots, q_K \ge 1$ ($\sum_{\alpha=1}^K q_\alpha = q_0$).
+ For every $\alpha \in \{1, \ldots, K\}$, the coefficient tuple of $M_\alpha$ is strictly expanding at every sheet $\omega \in \mathcal X$ over $\Omega$, has constant active color set across $\mathcal X$, and for every sign pattern $\sigma \in \{1, -1\}^g$ over its active colors the existence and transpose sign $\tau \in \{1, -1\}$ of an invertible solution $S$ to
+ \begin{equation}\label{eq:compat-sign-sys}
+  (S A_{\alpha, 0})^\T = \tau S A_{\alpha, 0},
+  \qquad
+  (S A_{\alpha, j})^\T = \tau \sigma_j S A_{\alpha, j} \quad (j \text{ active})
+ \end{equation}
+ are independent of $\omega \in \mathcal X$, with a solution $S \in GL_{q_\alpha}(\mathbb K)$ whenever one exists.
+ \item For every $n \ge 1$ and every matrix tuple $X \in M_n(\C)^d$, every diagonal block $M_\alpha(X)$ is deterministically invertible over $\mathbb K$.
+ Writing $\beta(\omega) := -\log|\det U_0(\omega)| - \log|\det V_0(\omega)|$, the exact finite and free identities
+ \begin{equation}\label{eq:block-identities}
+  \frac{1}{n} \log|\det(P(X) - z I_{mn})| = \beta(\omega) + \sum_{\alpha=1}^K \frac{1}{n} \log|\det M_\alpha(X)|,
+  \qquad
+  m U_{\mu_{P(s)}^{\Br}}(z) = \beta(\omega) + \sum_{\alpha=1}^K q_\alpha l(M_\alpha(s; \omega))
+ \end{equation}
+ hold at every $\omega \in \mathcal X$ above $z \in \Omega$ (ignoring the finite zero set of $\det(P(X) - z I_{mn})$).
+ \item For every $\alpha \in \{1, \ldots, K\}$, every compact set $E \subset \Omega$, and every $1 \le v < \infty$, the function $\omega \mapsto l(M_\alpha(s; \omega))$ is finite almost everywhere on $\mathcal X$ and satisfies $\sup_{\omega \mid z} |l(M_\alpha(s; \omega))| \in L^v(E)$.
+\end{enumerate}
 \end{proposition}
 
 \begin{proof}
-If $\ell_{N,b}(w)\ge f_b(w)-\eta/q$ for every nonzero block, then, since $r(w)\le q$ and zero blocks contribute nothing, Corollary~\ref{cor:block-sum} gives $L_N(w)\ge\log|P(0)-w|+\sum_bf_b(w)-\eta=u(w)-\eta$.
-The single point $w=P(0)$ has measure zero.
+Work first over an algebraic closure $\mathbb F$ of $\C(z)$.
+At $X = 0 \in M_1(\C)^d$, Lemma~\ref{lem:word-chain}(1) gives $\det L_z(0) = \det(P(0) - z I_m) \ne 0$ in $\C(z)$, so $L_z(0)$ is invertible over $\mathbb F$.
+More generally, if an affine pencil $L(x) = I_b \otimes A_0 + \sum_{j=1}^d x_j \otimes A_j$ has an invertible evaluation $L(X)$ over $\mathbb F$ for some $X \in M_b(\C)^d$, then for every subspace $U \subseteq \mathbb F^q$ we have $L(X)(\mathbb F^b \otimes U) \subseteq \mathbb F^b \otimes (A U)$, whence $\dim(A U) \ge \dim U$ and $A \mathbb F^q = \mathbb F^q$.
+If a proper nonzero subspace $U \subset \mathbb F^q$ satisfies $\dim(A U) = \dim U$, choose bases of $\mathbb F^q$ starting with bases of $U$ and $A U$ respectively; this conjugates $L$ by constant left and right matrices over $\mathbb F$ into a $2 \times 2$ block upper-triangular pencil whose diagonal blocks both remain invertible at $X$.
+Iterating this decomposition produces $U_0, V_0 \in GL_{q_0}(\mathbb F)$ putting $L_z$ into block upper-triangular form with strictly expanding diagonal blocks $M_1, \ldots, M_K$ over $\mathbb F$.
+All finitely many entries of $U_0, V_0$ lie in a single finite extension $\mathbb K / \C(z)$, which is simple by the primitive element theorem \cite[Theorem V.6.15]{Hun74}: $\mathbb K = \C(z)[u]$ for a root $u$ of a monic irreducible polynomial $p(z, \xi) \in \C(z)[\xi]$ of degree $s$.
+
+Remove from $\C$ all poles of the coefficients of $p$, all zeros of its discriminant, and all poles and zeros of $\det U_0$, $\det V_0$, and the nonzero entries of $M_\alpha$ to form an initial finite set $F_0$ and $\Omega = \C \setminus F_0$.
+Over $\Omega$ the roots of $p(z, \cdot)$ are simple, so $\mathcal X$ is a disjoint union of $s$ holomorphic graphs over small disks in $\Omega$.
+If $\mathcal X$ decomposed into two nonempty open-and-closed pieces, the monic polynomial formed from the roots in one piece would have single-valued holomorphic coefficients on $\Omega$ with at most polynomial growth at $F_0$ and $\infty$, hence rational coefficients, contradicting irreducibility of $p$ over $\C(z)$.
+Thus $\mathcal X$ is connected.
+For any nonzero $f \in \mathbb K$, the multiplication matrix of $f$ in the basis $1, u, \ldots, u^{s-1}$ is conjugated by the invertible Vandermonde evaluation matrix at the $s$ distinct roots to $\diag(f(\omega_1), \ldots, f(\omega_s))$; its determinant is a nonzero rational function of $z$, so $f$ vanishes above only finitely many base points across all sheets.
+
+To certify strict expansion at all sheets over $\Omega$, fix a diagonal block $M_\alpha$ of order $q_\alpha$ with invertible evaluation $P_0 := M_\alpha(0) \in GL_{q_\alpha}(\mathbb K)$.
+Consider the family of matrices $\mathcal S := \{P_0^{-1} A_{\alpha, p} : 0 \le p \le d\}$ in $M_{q_\alpha}(\mathbb F)$ (using $b = 1$, $X = 0$).
+If $V \subseteq \mathbb F^{q_\alpha}$ is a nonzero $\mathcal S$-invariant subspace, then $P_0 V \supseteq A_\alpha V$, so $\dim(A_\alpha V) \le \dim V$, forcing $V = \mathbb F^{q_\alpha}$ by strict expansion of $A_\alpha$ over $\mathbb F$.
+Thus the unital $\mathbb F$-algebra generated by $\mathcal S$ acts simply on $\mathbb F^{q_\alpha}$; by the Jacobson density theorem \cite[Theorem IX.1.12]{Hun74}, some $q_\alpha^2$ words in $\mathcal S$ form a basis of $M_{q_\alpha}(\mathbb F)$ over $\mathbb F$.
+Their entries lie in $\mathbb K$ and their determinant in the matrix-unit basis is nonzero in $\mathbb K$.
+Adjoining the finitely many base points where this determinant or $\det P_0$ vanishes or has a pole to $F_0$ guarantees that $\mathcal S(\omega)$ generates $M_{q_\alpha}(\C)$ at every $\omega \in \mathcal X$.
+At any such $\omega$, invertibility of $P_0(\omega)$ excludes $\dim(A_\alpha(\omega) U) < \dim U$, while a proper nonzero subspace with $\dim(A_\alpha(\omega) U) = \dim U$ would satisfy $A_\alpha(\omega) U = P_0(\omega) U$, making $U$ a proper nonzero $\mathcal S(\omega)$-invariant subspace, impossible.
+Hence $A_\alpha(\omega)$ is strictly expanding at every $\omega \in \mathcal X$.
+
+For each sign pattern $\sigma$ over the active colors of $M_\alpha$, the linear system $A_{\alpha, 0} T = H A_{\alpha, 0}^\T$ and $A_{\alpha, j} T = \sigma_j H A_{\alpha, j}^\T$ has solution space of dimension $0$ or $1$ over $\mathbb F$ (and at every $\omega \in \mathcal X$) by Lemma~\ref{lem:strict-algebra}(2): any nonzero solution $(T, H)$ is invertible and unique up to scalar, and $(H^\T, T^\T)$ is another solution, hence equals $\tau(T, H)$ for a unique $\tau \in \{1, -1\}$, giving \eqref{eq:compat-sign-sys} with $S = H^{-1}$.
+Adjoining the finitely many zeros and poles of the pivot minors of this linear system and of $\det H$ to $F_0$ yields (2).
+
+For (3), at every $n \ge 1$ and $X \in M_n(\C)^d$, block upper triangularity over $\mathbb K$ gives
+\[
+ \det(U_0)^n \det(V_0)^n \det L_z(X) = \prod_{\alpha=1}^K \det M_\alpha(X) \qquad \text{in } \mathbb K.
+\]
+By Lemma~\ref{lem:word-chain}(1), $\det L_z(X) = \det(P(X) - z I_{mn}) \ne 0$ in $\C(z)$, so every factor $\det M_\alpha(X)$ is nonzero in $\mathbb K$.
+Taking $\frac{1}{n}\log|\cdot|$ gives the finite identity in \eqref{eq:block-identities}.
+For the free identity, evaluating $U_0(\omega) L_z(s) V_0(\omega)$ in $M_{q_0}(\M)$ at $\omega \in \mathcal X$ and applying \cite{FK52}, \cite[Proposition 2.24]{HS07}, and \eqref{eq:free-schur-lin} gives
+\[
+ m U_{\mu_{P(s)}^{\Br}}(z) = q_0\,l(L_z(s)) = \beta(\omega) + \sum_{\alpha=1}^K q_\alpha l(M_\alpha(s; \omega)).
+\]
+
+Finally, for (4), fix a compact set $E \subset \Omega$.
+Because the coefficients of $M_\alpha$ are continuous on the compact preimage $\pi^{-1}(E) \subset \mathcal X$ and $\|s_j\| = 2$, there is a finite constant $C_E > 0$ such that $f_\alpha(\omega) := q_\alpha l(M_\alpha(s; \omega)) \le C_E$ for every $\alpha$ and every $\omega \in \pi^{-1}(E)$.
+On the other hand, $\beta$ is continuous and bounded on $\pi^{-1}(E)$, and $\mu_{P(s)}^{\Br}$ is compactly supported, so $z \mapsto U_{\mu_{P(s)}^{\Br}}(z)$ belongs to $L^v(E)$ for every $1 \le v < \infty$.
+By \eqref{eq:block-identities}, for each $\alpha$ and every $\omega \in \pi^{-1}(E)$ above $z \in E$,
+\[
+ m U_{\mu_{P(s)}^{\Br}}(z) - \beta(\omega) - (K - 1) C_E \le f_\alpha(\omega) \le C_E.
+\]
+Hence $\sup_{\omega \mid z} |l(M_\alpha(s; \omega))| \in L^v(E)$ for every $1 \le v < \infty$, and $l(M_\alpha(s; \omega)) > -\infty$ almost everywhere on $\mathcal X$.
+\end{proof}
+
+\subsection{Centered strict-block comparison and proof of Theorem~\ref{thm:main}}\label{subsec:reduction}
+
+The core analytic theorem of this paper is the following centered logarithmic determinant comparison for a single strictly expanding block.
+
+\begin{theorem}\label{thm:strict-block}
+Let $W^{(n)} = (W_1^{(n)}, \ldots, W_g^{(n)})$ be independent Hermitian Wigner triangular arrays as in Definition~\ref{def:wigner-array}, satisfying \eqref{eq:loff} and \eqref{eq:dtrunc} under an arbitrary coupling across sizes.
+Let $\mathbb K / \C(z)$ be a finite algebraic extension with connected branched surface $\mathcal X$ over $\Omega = \C \setminus F_0$ as in Proposition~\ref{prop:strict-flag}(1), and let
+\[
+ M(W^{(n)}; \omega) := I_n \otimes A_0(\omega) + \sum_{j=1}^g W_j^{(n)} \otimes A_j(\omega)
+\]
+be a $q$-channel affine pencil over $\mathbb K$ ($q \ge 1$) that is strictly expanding at every $\omega \in \mathcal X$ with constant active color set and constant sign-compatibility structure as in Proposition~\ref{prop:strict-flag}(2), and with $l(M(s; \cdot))$ finite almost everywhere on $\mathcal X$ and locally in $L^1$.
+Then almost surely, along all sizes $n$ where $M(W^{(n)})$ is invertible over $\mathbb K$, there exist real scalars $b_n$ (possibly depending on the sample, but independent of $z$, the disk, and the sheet $\omega$) such that for every bounded disk $D \subset \C$ and every $1 \le v < \infty$,
+\begin{equation}\label{eq:strict-block-limit}
+ \left\| \max_{\omega \mid z} \left| \frac{1}{n} \log|\det M(W^{(n)}; \omega)| - q\,l(M(s; \omega)) - b_n \right| \right\|_{L^v(D)} \longrightarrow 0.
+\end{equation}
+Moreover, on any compact regular disk $D_0 \subset \Omega$ of positive radius and any fixed measurable sheet selection $\omega_0 : D_0 \rightarrow \mathcal X$, one may take $b_n$ to be the area average of $\frac{1}{n}\log|\det M(W^{(n)}; \omega_0(z))| - q\,l(M(s; \omega_0(z)))$ on $D_0$.
+\end{theorem}
+
+We record the elementary continuity property of the centered logarithmic kernel before deducing Theorem~\ref{thm:main} and Corollary~\ref{cor:ordinary-potentials} from Theorem~\ref{thm:strict-block}.
+
+\begin{lemma}\label{lem:centered-kernel}
+For every bounded disk $D_R := \{z \in \C : |z| < R\}$ ($R > 0$) and every $1 \le v < \infty$, the map $y \mapsto g_y$ given by
+\[
+ g_y(z) := \log|z - y| - \log^+|y| \quad (y \in \C),
+ \qquad g_\infty(z) := 0
+\]
+is bounded and continuous from the Riemann sphere $\C \cup \{\infty\}$ into $L^v(D_R)$.
+Consequently, if a sequence of Borel probability measures $\nu_n$ on $\C$ converges weakly to a probability measure $\nu$, then $\|V_{\nu_n} - V_\nu\|_{L^v(D_R)} \rightarrow 0$, and $\sup_{\nu} \|V_\nu\|_{L^v(D_R)} < \infty$ over all probability measures $\nu$ on $\C$.
+\end{lemma}
+
+\begin{proof}
+For $|y| \le 2R + 1$, the function $z \mapsto \log|z|$ lies in $L^v(D_{3R+1})$ by polar integration, so $y \mapsto \log|\cdot - y|$ is continuous into $L^v(D_R)$ by continuity of translation in $L^v$, and $y \mapsto \log^+|y|$ is continuous.
+For $|y| > 2R + 1$ and $z \in D_R$, we have $|g_y(z)| = |\log|1 - z/y|| \le 2R/|y| \rightarrow 0$ uniformly on $D_R$ as $|y| \rightarrow \infty$.
+Thus $y \mapsto g_y$ is continuous on the compact space $\C \cup \{\infty\}$ into $L^v(D_R)$, hence uniformly bounded by some constant $C_{R, v}$.
+Given $\varepsilon > 0$, a continuous partition of unity on $\C \cup \{\infty\}$ yields finitely many continuous functions $\varphi_k : \C \cup \{\infty\} \rightarrow [0, 1]$ and fixed functions $h_k \in L^v(D_R)$ such that $\sup_{y \in \C} \|g_y - \sum_k \varphi_k(y) h_k\|_{L^v(D_R)} \le \varepsilon$.
+Since $V_\nu = \int_\C g_y \dd\nu(y)$ in $L^v(D_R)$ by Minkowski's integral inequality, we obtain $\|V_{\nu_n} - V_\nu\|_{L^v(D_R)} \le 2\varepsilon + \sum_k \|h_k\|_{L^v(D_R)} \bigl|\int \varphi_k \dd(\nu_n - \nu)\bigr|$, whose $\limsup$ as $n \rightarrow \infty$ is at most $2\varepsilon$.
+\end{proof}
+
+\begin{proposition}\label{prop:reduction-main}
+Theorem~\ref{thm:strict-block} implies Theorem~\ref{thm:main} and Corollary~\ref{cor:ordinary-potentials}.
+\end{proposition}
+
+\begin{proof}
+Apply Proposition~\ref{prop:strict-flag} to the word-chain linearization $L_z$ of $P \in M_m(\C)\langle x_1, \ldots, x_d\rangle$.
+By Proposition~\ref{prop:strict-flag}(3)--(4), every diagonal block $M_\alpha(W^{(n)})$ ($1 \le \alpha \le K$) is deterministically invertible over $\mathbb K$ for every $n \ge 1$, and $l(M_\alpha(s; \cdot))$ is locally in $L^1$ and finite almost everywhere on $\mathcal X$.
+Applying Theorem~\ref{thm:strict-block} to each of the finitely many blocks $M_1, \ldots, M_K$ simultaneously on one event $\mathcal E_0$ of probability one, and subtracting the two identities in \eqref{eq:block-identities}, the basis factor $\beta(\omega)$ cancels and yields real scalars $B_n := \sum_{\alpha=1}^K b_{\alpha, n}$ such that for every bounded disk $D \subset \C$ and every $1 \le v < \infty$,
+\begin{equation}\label{eq:uncentered-minus-scalar}
+ \left\| m(U_{\mu_n} - U_\mu) - B_n \right\|_{L^v(D)} \longrightarrow 0
+ \qquad \text{on } \mathcal E_0.
+\end{equation}
+
+Work pathwise on $\mathcal E_0$.
+For any smooth compactly supported test function $\varphi \in C_c^\infty(\C)$, choose a disk $D$ containing $\supp \varphi$.
+Since $\int_D B_n \nabla^2 \varphi \dd A = 0$, integrating \eqref{eq:uncentered-minus-scalar} against $\frac{1}{2\pi m}\nabla^2 \varphi$ and using the distributional Laplacian identities $\frac{1}{2\pi}\nabla^2 U_{\mu_n} = \mu_n$ and $\frac{1}{2\pi}\nabla^2 U_\mu = \mu$ \cite[Theorem 2.7]{HS07} gives
+\[
+ \int_{\C} \varphi \dd\mu_n - \int_{\C} \varphi \dd\mu
+ = \frac{1}{2\pi m} \int_D \bigl(m(U_{\mu_n} - U_\mu) - B_n\bigr) \nabla^2 \varphi \dd A
+ \longrightarrow 0.
+\]
+By uniform approximation of compactly supported continuous functions by $C_c^\infty(\C)$, $\mu_n$ converges vaguely to $\mu$ on $\C$.
+Since $\mu$ is a probability measure on $\C$, choosing compactly supported continuous cutoffs $0 \le \chi \le 1$ with $\int \chi \dd\mu$ arbitrarily close to $1$ shows that $\mu_n$ is tight and converges weakly to $\mu$ on $\C$ (for every bounded continuous test simultaneously on $\mathcal E_0$).
+Bounded convergence immediately yields weak convergence of $\E[\mu_n]$ to $\mu$.
+By Lemma~\ref{lem:centered-kernel}, weak convergence on $\mathcal E_0$ implies $\|V_{\mu_n} - V_\mu\|_{L^v(D)} \rightarrow 0$ simultaneously for all bounded disks $D$ and all $1 \le v < \infty$ (via integer radii and exponents, restriction, and H\"{o}lder's inequality).
+Moreover $\|V_{\mu_n} - V_\mu\|_{L^v(D)} \le 2 C_{R, v}$ deterministically by Lemma~\ref{lem:centered-kernel}, so bounded convergence gives \eqref{eq:centered-moments} for all $0 < r < \infty$.
+This proves Theorem~\ref{thm:main}.
+
+We now deduce Corollary~\ref{cor:ordinary-potentials} under \eqref{eq:diag-raw-l2}.
+If $\deg P = 0$, $P(W^{(n)})$ and $P(s)$ are the same constant matrix and all assertions are trivial; assume $k = \deg P \ge 1$.
+For a list of nonnegative numbers, say that its $a$-power tails vanish if $\lim_{M \rightarrow \infty} \limsup_{n \rightarrow \infty} \text{(average of } x^a \ind_{\{x > M\}}\text{)} = 0$, and similarly for expected tails after taking $\E$ before $\limsup$.
+Write $s_1^\downarrow(A) \ge s_2^\downarrow(A) \ge \cdots$ for the singular values of a matrix $A$ in nonincreasing order and $|\lambda_1^\downarrow| \ge |\lambda_2^\downarrow| \ge \cdots$ for its eigenvalue moduli in nonincreasing order, and set $t_i := \max(1, \max_{1 \le j \le d} s_i^\downarrow(W_j^{(n)}))$ for $1 \le i \le n$.
+Deleting the top $i - 1$ singular directions of every $W_j^{(n)}$ leaves a tuple of operator norm at most $t_i$; telescoping each monomial word in $P$ changes $P(W^{(n)})$ by rank at most $B_P (i - 1)$ (where $B_P := m \max(1, \sum_{w \in P} |w|)$), while the truncated evaluation has operator norm at most $C_P t_i^k$.
+Hence $s_{1 + B_P(i-1)}^\downarrow(P(W^{(n)})) \le C_P t_i^k$.
+Grouping blocks of $B_P$ consecutive singular values shows that vanishing $a$-power tails of the input singular values $s_i^\downarrow(W_j^{(n)})$ imply vanishing $(a/k)$-power tails of $s_i^\downarrow(P(W^{(n)}))$, both pathwise and in expectation.
+Moreover, Weyl's multiplicative inequality $\prod_{i=1}^l |\lambda_i^\downarrow| \le \prod_{i=1}^l s_i^\downarrow$ gives $\sum_i \log^+(|\lambda_i|/u) \le \sum_i \log^+(s_i/u)$ for every $u > 0$; integrating against $u^{r-1} \dd u$ on $[M, \infty)$ (with $M \ge 0$) bounds $\sum_{|\lambda_i| > 2M} |\lambda_i|^r \le C_r \sum_{s_i > M} s_i^r$ for every $r > 0$.
+
+It remains to verify input singular-value tails for each single color $W = W_j^{(n)}$:
+\begin{itemize}
+ \item \emph{Mean second-power tails ($a = 2$).}
+ Let $B_n$ be the zero-diagonal Hermitian matrix obtained by truncating the strict upper entries of $W$ at modulus $1$, recentering them, and reflecting.
+ Then $\E\circ\tr_n(|W - B_n|^2) \rightarrow 0$ by \eqref{eq:loff} (at $\eta = 1$) and \eqref{eq:diag-raw-l2}.
+ Expanding $\E\circ\tr_n(B_n^4)$ over closed walks of length $4$, every edge must appear at least twice for a nonzero expectation: walks on two distinct edges number $O(n^3)$ with expectation $O(n^{-2})$, and walks on one edge number $O(n^2)$ with expectation at most $4/n$ (since $|(B_n)_{il}| \le 2$), giving $\E\circ\tr_n(B_n^4) = O(1)$.
+ Pairing $s_{2i-1}^\downarrow(W) \le s_i^\downarrow(B_n) + s_i^\downarrow(W - B_n)$ gives vanishing expected $2$-power tails of $W$ and hence vanishing expected $(2/k)$-power eigenvalue tails of $P(W^{(n)})$, with $\sup_n \E\int |y|^{2/k} \dd\mu_n(y) < \infty$.
+ \item \emph{Pathwise $a$-power tails ($0 < a < 1$, and $a = 1$ for fixed laws).}
+ Split $W = S_n + H_n$ by truncating all entries (off-diagonal and diagonal) at modulus $1$ without recentering.
+ Writing $Y$ for each independent upper or diagonal entry with weight $h = 2$ or $1$, we have $\sum h \E[|Y|^2] = O(n)$ and $\sum h \E[|Y|^2 \ind_{\{|Y| > 1\}}] = o(n)$ by \eqref{eq:loff} and \eqref{eq:diag-raw-l2}.
+ The sum $\tr_n(|S_n|^2) = \frac{1}{n}\sum h |Y|^2 \ind_{\{|Y| \le 1\}}$ has bounded mean, summands at most $2/n$, and variance $O(1/n)$, so Bernstein's inequality yields $\limsup_n \tr_n(|S_n|^2) < \infty$ almost surely, giving vanishing $a$-power tails of $S_n$ for all $0 < a \le 1$.
+ For $H_n$, concavity of $t \mapsto t^{a/2}$ on the diagonal entries of $H_n H_n^*$ in its spectral basis and subadditivity give $\tr_n(|H_n|^a) \le \frac{1}{n}\sum h |Y|^a \ind_{\{|Y| > 1\}}$, whose mean tends to $0$.
+ For $0 < a < 1$, choose $0 < \delta < 1/a - 1$ and discard $|Y| > n^{1/a - \delta}$: the probability of any discard is $O(n^{1 - 2/a + 2\delta})$ (summable by Markov on $\sum h \E|Y|^2 = O(n)$), while the retained summands are at most $2 n^{-a\delta}$ with total variance $O(1/n)$, so Bernstein's inequality and Borel--Cantelli yield $\tr_n(|H_n|^a) \rightarrow 0$ almost surely.
+ For fixed laws at $a = 1$, discarding raw entries $|X| > n^{3/2}$ has summable probability $\sum_n n^2 \Pb(|X| > n^{3/2}) \le C \E|X|^2$, while the fourth centered moment of the remaining sum is bounded by $C n^{-4} \E[|X|^4 \ind_{\{|X| \le n^{3/2}\}}] + C n^{-2} (\E|X|^2)^2$, which is summable in $n$ since $\sum_{n \ge \max(1, x^{2/3})} n^{-4} \le C/(1 + x^2)$, so Markov and Borel--Cantelli again give $\tr_n(|H_n|) \rightarrow 0$ almost surely.
+\end{itemize}
+Combining these tail bounds with weak convergence $\mu_n \Rightarrow \mu$ from Theorem~\ref{thm:main} via continuous cutoffs proves (2) and (3) of Corollary~\ref{cor:ordinary-potentials}.
+Since $\log^+|y| \le C_r(1 + |y|^r)$ for $0 < kr < 1$, part (2) gives $\ell(\mu_n) \rightarrow \ell(\mu)$ almost surely, so $U_{\mu_n} - U_\mu = (V_{\mu_n} - V_\mu) + (\ell(\mu_n) - \ell(\mu))$ converges to $0$ in $L^v(D)$ almost surely.
+Finally, for every $b \ge 1$, $\E[\ell(\mu_n)^b] \le \E\int (\log^+|y|)^b \dd\mu_n(y) \le C_{b, k}(1 + \E\int |y|^{2/k} \dd\mu_n(y)) = O(1)$, giving uniform integrability of $\|U_{\mu_n} - U_\mu\|_{L^v(D)}^r$ for every $0 < r < \infty$ and completing the proof of (1).
+\end{proof}
+
+\subsection{Compatible signed transposes, synchronization, and the four regimes}\label{subsec:four-regimes}
+
+We first record the deterministic interval principle that lets us split a full-sequence almost sure statement into deterministic subsequences without assuming independence across matrix sizes.
+
+\begin{lemma}\label{lem:interval-subseq}
+Let $(E_n)_{n \ge 1}$ be a sequence of events on one probability space, and let $(e_n)_{n \ge 1}$ be a deterministic sequence in $[0, \infty]$.
+Suppose that $\Pb(E_n \text{ i.o.} \text{ along } \{n : e_n \ge 1/k\}) = 0$ for every integer $k \ge 1$, and that $\Pb(E_n \text{ i.o.} \text{ along } S) = 0$ for every deterministic infinite subsequence $S \subseteq \N$ along which $e_n \rightarrow 0$.
+Then $\Pb(E_n \text{ i.o.}) = 0$.
+\end{lemma}
+
+\begin{proof}
+Let $A := \{E_n \text{ i.o.}\}$ and suppose $\Pb(A) > 0$.
+Because $\Pb(E_n \text{ i.o. along } \{n : e_n \ge 1/k\}) = 0$ for every $k \ge 1$, on an event $A' \subseteq A$ with $\Pb(A') = \Pb(A) > 0$ every path experiences infinitely many $E_n$ with $e_n < 1/k$, for every $k \ge 1$.
+Construct successive disjoint deterministic finite intervals $I_k = \{N_{k-1} + 1, \ldots, N_k\} \subset \N$ inductively so that
+\[
+ \Pb\Bigl(A' \setminus \bigcup_{n \in I_k,\ e_n < 1/k} E_n\Bigr) \le 2^{-k}
+ \qquad (k \ge 1),
+\]
+which is possible by continuity of probability since $\bigcup_{n > N_{k-1},\ e_n < 1/k} E_n \supseteq A'$.
+Let $S := \bigcup_{k=1}^\infty \{n \in I_k : e_n < 1/k\}$.
+Then $S$ is a deterministic infinite subsequence along which $e_n \rightarrow 0$, and by the first Borel--Cantelli lemma almost every outcome in $A'$ lies in $E_n$ for infinitely many $n \in S$, contradicting $\Pb(E_n \text{ i.o. along } S) = 0$.
+\end{proof}
+
+\begin{definition}\label{def:signed-distance}
+Let $A = (A_0, A_1, \ldots, A_g) \in M_q(\C)^{g+1}$ be a strictly expanding tuple with $g \ge 1$ and all $A_1, \ldots, A_g$ active.
+For each sign pattern $\sigma = (\sigma_1, \ldots, \sigma_g) \in \{1, -1\}^g$, define the channel compatibility functional
+\[
+ r(A, \sigma) := \min_{\|T\|_{\HS}^2 + \|H\|_{\HS}^2 = 1}
+ \left( \|A_0 T - H A_0^\T\|_{\HS}^2 + \sum_{j=1}^g \|A_j T - \sigma_j H A_j^\T\|_{\HS}^2 \right).
+\]
+Let $\Sigma = \Sigma(A) \subseteq \{1, -1\}^g$ be the set of compatible sign patterns $\sigma$ for which $r(A, \sigma) = 0$, equivalently (by Lemma~\ref{lem:strict-algebra}(2)) for which there exist $\tau \in \{1, -1\}$ and $S \in GL_q(\C)$ satisfying \eqref{eq:compat-sign-sys}.
+For independent Hermitian arrays $W^{(n)}$ with off-diagonal pseudovariances $\rho_{il, j} := n \E[(W_{j, il}^{(n)})^2]$ ($i \ne l$, so $|\rho_{il, j}| \le 1$ and $\rho_{li, j} = \overline{\rho_{il, j}}$), define for each $\sigma \in \{1, -1\}^g$ the phase distance
+\[
+ d_n(\sigma) := \min_{|\lambda_1| = \cdots = |\lambda_n| = 1}
+ \frac{1}{n^2} \sum_{\substack{1 \le i, l \le n \\ i \ne l}} \sum_{j=1}^g
+ \bigl(1 - \Rea(\sigma_j \overline{\lambda_i} \lambda_l \rho_{il, j})\bigr),
+\]
+and set the minimum compatible signed-transpose distance
+\begin{equation}\label{eq:signed-distance}
+ e_n := \min_{\sigma \in \Sigma} d_n(\sigma) \in [0, \infty],
+\end{equation}
+with the convention $\min \varnothing := \infty$.
+For a strictly expanding block over $\mathbb K / \C(z)$ as in Proposition~\ref{prop:strict-flag}(2), $\Sigma$ is common to all sheets over $\Omega$, so $e_n$ depends only on the block and the size-$n$ entry laws.
+\end{definition}
+
+The next deterministic synchronization lemma connects approximate sitewise signed-transpose relations to the phase distance $d_n(\sigma)$ and the channel compatibility functional $r(A, \sigma)$; it is used in Section~\ref{sec:separated} to establish joint polynomial visibility.
+
+\begin{lemma}\label{lem:triangle-sync}
+Fix a compact family $\mathcal K \subset M_q(\C)^{g+1}$ of strictly expanding tuples with $g \ge 1$ and all $A_1, \ldots, A_g$ active.
+Consider along $n \rightarrow \infty$ tuples $A^{(n)} \in \mathcal K$, numbers $|\rho_{il, j}| \le 1$ with $\rho_{li, j} = \overline{\rho_{il, j}}$ ($i \ne l$), and uniformly bounded site matrices $T_i, H_i \in M_q(\C)$ ($1 \le i \le n$) with $\liminf_{n \rightarrow \infty} \frac{1}{n}\sum_{i=1}^n \|H_i\|_{\HS}^2 > 0$.
+If
+\begin{equation}\label{eq:site-map-err}
+ \frac{1}{n} \sum_{i=1}^n \|A_0^{(n)} T_i - H_i (A_0^{(n)})^\T\|_{\HS}^2
+ + \frac{1}{n^2} \sum_{i \ne l} \sum_{j=1}^g
+ \Bigl( \|A_j^{(n)} T_l - \overline{\rho_{il, j}} H_i (A_j^{(n)})^\T\|_{\HS}^2
+  + (1 - |\rho_{il, j}|^2) \|H_i (A_j^{(n)})^\T\|_{\HS}^2 \Bigr)
+ \longrightarrow 0,
+\end{equation}
+then
+\begin{equation}\label{eq:phase-r-vanish}
+ \min_{\sigma \in \{1, -1\}^g} \bigl(d_n(\sigma) + r(A^{(n)}, \sigma)\bigr) \longrightarrow 0.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Work along an arbitrary subsequence of $n$, passing to a further subsequence so that $A^{(n)} \rightarrow A \in \mathcal K$.
+By Markov's inequality with slowly vanishing thresholds, all but $o(n)$ sites are \emph{good}, meaning that $\|A_0^{(n)} T_i - H_i (A_0^{(n)})^\T\|_{\HS} = o(1)$ and all but $o(n)$ neighbors $l$ form \emph{good edges} $(i, l)$ where both $(i, l)$ and $(l, i)$ have all color summands in \eqref{eq:site-map-err} equal to $o(1)$.
+Set $u_{il, j} := \overline{\rho_{il, j}}/|\rho_{il, j}|$ (with $u_{il, j} := 1$ if $\rho_{il, j} = 0$), so $u_{li, j} = \overline{u_{il, j}}$.
+Since $(1 - |\rho|)^2 \le 1 - |\rho|^2$, every good edge $(i, l)$ satisfies
+\begin{equation}\label{eq:good-edge-sync}
+ A_j T_l = u_{il, j} H_i A_j^\T + o(1) \qquad (1 \le j \le g).
+\end{equation}
+By the lower bound on $\frac{1}{n}\sum_i \|H_i\|_{\HS}^2$ and uniform boundedness, there exists a good reference site $i_0$ with $\|H_{i_0}\|_{\HS}$ bounded away from $0$, and a good triangle $(i_0, a, b)$ of pairwise good edges.
+Passing to a further subsequence, let $(T_{i_0}, H_{i_0}) \rightarrow (T, H)$ with $H \ne 0$.
+Traversing the triangle $i_0 \rightarrow b \rightarrow a \rightarrow i_0$ via \eqref{eq:good-edge-sync} gives
+\[
+ A_j T_{i_0} = u_{a i_0, j} \overline{u_{ab, j}} u_{i_0 b, j} H_{i_0} A_j^\T + o(1),
+\]
+while reversing $(a, b)$ replaces the phase product by its complex conjugate.
+Passing to limits of these finitely many phases gives $\omega_j \in \mathbb T := \{z \in \C : |z| = 1\}$ such that $A_0 T = H A_0^\T$ and $A_j T = \omega_j H A_j^\T = \overline{\omega_j} H A_j^\T$ for all $1 \le j \le g$.
+By Lemma~\ref{lem:strict-algebra}(2), $T$ and $H$ are invertible (since $H \ne 0$), so each $H A_j^\T \ne 0$, forcing $\omega_j = \overline{\omega_j} =: \sigma_j \in \{1, -1\}$.
+Thus $r(A, \sigma) = 0$ and $r(A^{(n)}, \sigma) \rightarrow 0$.
+
+For any other good site $l$, pick a common good neighbor $a$ of $i_0$ and $l$.
+Applying \eqref{eq:good-edge-sync} along $(a, l)$ and $(a, i_0)$ in both orientations yields
+\[
+ A_j T_l = v_{l, j} A_j T_{i_0} + o(1),
+ \qquad
+ H_l A_j^\T = v_{l, j} H_{i_0} A_j^\T + o(1),
+ \qquad v_{l, j} := u_{al, j} \overline{u_{a i_0, j}}.
+\]
+We claim that there exist unit scalars $\lambda_l \in \mathbb T$ such that $(T_l, H_l) = \lambda_l (T_{i_0}, H_{i_0}) + o(1)$ uniformly over good sites $l$.
+Indeed, if a sequence of good sites violated this with distance bounded below, passing to limits $(T_l, H_l) \rightarrow (T', H')$ and $v_{l, j} \rightarrow v_j \in \mathbb T$ and setting $X := T' T^{-1}$, $Y := H' H^{-1}$ gives $A_0 X = Y A_0$ and $A_j X = v_j A_j = Y A_j$ (using $A_j T = \sigma_j H A_j^\T$); by Lemma~\ref{lem:strict-algebra}(2), $X = Y = \lambda I_q$, and any active color forces $\lambda = v_j \in \mathbb T$, a contradiction.
+Substituting $(T_l, H_l) = \lambda_l (T, H) + o(1)$ back into \eqref{eq:site-map-err} on the $n^2 - o(n^2)$ good edges between good sites, and using $\|H A_j^\T\|_{\HS} > 0$, gives $\rho_{il, j} = \sigma_j \lambda_i \overline{\lambda_l} + o(1)$ on all such pairs.
+Extending $\lambda_i \in \mathbb T$ arbitrarily to bad sites proves $d_n(\sigma) \rightarrow 0$ along the subsequence, yielding \eqref{eq:phase-r-vanish}.
+\end{proof}
+
+We now reduce Theorem~\ref{thm:strict-block} to the four specialized theorems established in Sections~\ref{sec:rank-one}, \ref{sec:separated}, \ref{sec:positive-sign}, and \ref{sec:negative-sign}.
+
+\begin{proposition}\label{prop:four-regimes}
+Theorem~\ref{thm:strict-block} follows from Theorem~\ref{thm:rank-one} (Regime I: some active coefficient has rank $1$), Theorem~\ref{thm:separated} (Regime II: $r \ge 2$ and $\liminf_n e_n > 0$), Theorem~\ref{thm:positive-sign} (Regime III: $r \ge 2$, $\tau = +1$, and $e_n \rightarrow 0$), and Theorem~\ref{thm:negative-sign} (Regime IV: $r \ge 2$, $\tau = -1$, and $e_n \rightarrow 0$).
+\end{proposition}
+
+\begin{proof}
+Discard all zero noise coefficients $A_j = 0$ ($j \ge 1$).
+If no active noise coefficients remain, strict expansion forces $q = 1$ and $A_0 \ne 0$, in which case $\frac{1}{n}\log|\det M(W^{(n)}; \omega)| = \log|A_0(\omega)| = l(M(s; \omega))$ identically with $b_n = 0$.
+Assume henceforth $g \ge 1$ with all $A_1, \ldots, A_g$ active, and let $r := \min_{1 \le j \le g} \rank_{\mathbb K}(A_j) \ge 1$.
+
+If $r = 1$, Theorem~\ref{thm:rank-one} gives \eqref{eq:strict-block-limit} directly.
+Assume $r \ge 2$, and mark an active color $d_*$ of rank $r$.
+First note that for any compact regular disk $D_0 \subset \Omega$ of positive radius and measurable sheet selection $\omega_0 : D_0 \rightarrow \mathcal X$, the function $z \mapsto \frac{1}{n}\log|\det M(W^{(n)}; \omega_0(z))|$ is in $L^1(D_0)$ whenever $M(W^{(n)})$ is invertible over $\mathbb K$ (by Proposition~\ref{prop:algebraic-exp}), and $l(M(s; \omega_0(\cdot))) \in L^1(D_0)$ by hypothesis; hence whenever \eqref{eq:strict-block-limit} holds for some scalars $b_n$, the difference between $b_n$ and the $D_0$-average $\bar b_n$ of $\frac{1}{n}\log|\det M(W^{(n)}; \omega_0(z))| - q\,l(M(s; \omega_0(z)))$ tends to $0$, so $\bar b_n$ always works as the centering scalar.
+
+Let $e_n$ be the deterministic distance \eqref{eq:signed-distance}.
+To prove \eqref{eq:strict-block-limit} on the full sequence, by countable rational tolerances $\varepsilon > 0$ and integer disks $D_R$ and exponents $v \in \N$, it suffices by Lemma~\ref{lem:interval-subseq} to verify \eqref{eq:strict-block-limit} on every deterministic infinite subsequence $S$ with either $\inf_{n \in S} e_n > 0$ or $\lim_{n \in S} e_n = 0$.
+On any subsequence with $\inf_{n \in S} e_n > 0$, Theorem~\ref{thm:separated} yields \eqref{eq:strict-block-limit} directly.
+
+Now let $S \subseteq \N$ be an infinite deterministic subsequence along which $e_n \rightarrow 0$.
+Then $\Sigma \ne \varnothing$; partition $S$ into finitely many subsequences according to a minimizing sign pattern $\sigma \in \Sigma$ attaining $e_n = d_n(\sigma)$ (using a fixed tie-breaking rule), and work on any infinite piece $S'$.
+By Proposition~\ref{prop:strict-flag}(2), fix $\tau \in \{1, -1\}$ and $S_0 \in GL_q(\mathbb K)$ satisfying $(S_0 A_0)^\T = \tau S_0 A_0$ and $(S_0 A_j)^\T = \tau \sigma_j S_0 A_j$ ($1 \le j \le g$).
+The marked matrix $S_0 A_{d_*}$ has rank $r$ and is either symmetric or alternating, so its left and right kernels coincide.
+Choose $T_0 \in GL_q(\mathbb K)$ sending the last $q - r$ standard basis vectors to a basis of $\ker(S_0 A_{d_*})$ and the first $r$ to a complement; setting $K_j := T_0^\T S_0 A_j T_0$ preserves strict expansion, field invertibility, and the symmetry relations $K_0^\T = \tau K_0$, $K_j^\T = \tau \sigma_j K_j$, while putting $K_{d_*} = \diag(B_0, 0)$ with $B_0 \in GL_r(\mathbb K)$.
+Because multiplying $M$ on the left by $I_n \otimes (T_0^\T S_0)$ and on the right by $I_n \otimes T_0$ adds the identical function $\log|\det(T_0^\T S_0)| + \log|\det T_0|$ to both $\frac{1}{n}\log|\det M|$ and $q\,l(M(s))$ pointwise on $\mathcal X$, \eqref{eq:strict-block-limit} is invariant under this channel transformation.
+
+For each $n \in S'$, choose deterministic phases $\lambda_1, \ldots, \lambda_n \in \mathbb T$ minimizing $d_n(\sigma)$ and form the diagonal unitary $U_n := \diag(u_1, \ldots, u_n)$ with $u_i \in \mathbb T$, $u_i^2 = \overline{\lambda_i}$.
+Setting $X_j^{(n)} := U_n W_j^{(n)} U_n^*$ preserves Definition~\ref{def:wigner-array} and $\det M$, while its zero-diagonal part $(X_j^{(n)})^\circ$ satisfies
+\[
+ \sum_{j=1}^g \E\bigl[\|(X_j^{(n)})^\circ - \sigma_j ((X_j^{(n)})^\circ)^\T\|_{\HS}^2\bigr]
+ = \frac{2}{n} \sum_{i \ne l} \sum_{j=1}^g \bigl(1 - \Rea(\sigma_j \overline{\lambda_i} \lambda_l \rho_{il, j})\bigr)
+ = 2 n e_n = o(n)
+\]
+along $n \in S'$.
+Fill the omitted sizes $n \notin S'$ with independent zero-diagonal Hermitian arrays whose strict upper entries are independent Rademacher signs $\pm 1/\sqrt{n}$ multiplied by $1$ if $\sigma_j = 1$ and by $\mathrm i$ if $\sigma_j = -1$ (so the signed error vanishes identically for $n \notin S'$), and apply the deterministic site gauge of Proposition~\ref{prop:site-gauge} (which preserves both the input assumptions, $\det M$, and the $o(n)$ signed-error bound).
+Applying Theorem~\ref{thm:positive-sign} when $\tau = +1$ and Theorem~\ref{thm:negative-sign} when $\tau = -1$, and restricting the resulting almost sure convergence to $n \in S'$, proves \eqref{eq:strict-block-limit} along $S'$ and completes the reduction.
 \end{proof}

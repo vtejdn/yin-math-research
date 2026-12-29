@@ -1,0 +1,1002 @@
+\section{Ordinary sites, algebraic area bounds, and projection to the least active rank}\label{sec:ordinary}
+
+Throughout this section we work with independent Hermitian Wigner triangular arrays $W^{(n)} = (W_1^{(n)}, \ldots, W_g^{(n)})$ ($g \ge 1$) satisfying Definition~\ref{def:wigner-array}, namely the off-diagonal Lindeberg condition \eqref{eq:loff} and the truncated diagonal condition \eqref{eq:dtrunc} under an arbitrary coupling across sizes.
+Write $W_j^\circ := W_j^{(n)} - \diag(W_j^{(n)})$ for the zero-diagonal part of $W_j^{(n)}$, and keep the site-first tensor convention from Section~\ref{sec:linearization}, so that an affine pencil $M(W^{(n)}) = I_n \otimes A_0 + \sum_{j=1}^g W_j^{(n)} \otimes A_j$ acts on $\C^n \otimes \C^q \cong (\C^q)^n$, while its free counterpart $M(s) = 1 \otimes A_0 + \sum_{j=1}^g s_j \otimes A_j \in \M \otimes M_q(\C)$ carries the trace $\tau_q = \tau \otimes \tr_q$.
+When coefficients vary algebraically, we work over a fixed finite extension $\mathbb K = \C(z)[u]$ of $\C(z)$ of degree $s \ge 1$ with connected branched surface $\mathcal X$ over $\Omega = \C \setminus F_0$ as in Proposition~\ref{prop:strict-flag}(1), using a fixed finite list of generators in $\mathbb K$.
+
+The section develops six foundational tools used throughout the remainder of the paper: absence of kernels for nonshrunk free affine pencils and almost sure weak singular-value limits (Subsection~\ref{subsec:weak-singular}); uniform exponential area bounds for logarithms of algebraic norms across branch points and poles (Subsection~\ref{subsec:algebraic-exp}); row anti-concentration, uniform zero-diagonal leakage, multivariate Lindeberg cross-row Gaussian couplings, amplified rectangular exclusions, and partial scalar recovery (Subsection~\ref{subsec:cross-row-recovery}); ordinary site selection, logarithmic singular tails, and simultaneous linear visibility (Subsection~\ref{subsec:ordinary-sites}); prescribed-space regularized determinant comparisons passing through singular principal blocks (Subsection~\ref{subsec:prescribed-comparison}); and separate polynomial visibility together with projection down to the least active coefficient rank $r$ (Subsection~\ref{subsec:proj-least-rank}).
+Subsections~\ref{subsec:weak-singular}--\ref{subsec:prescribed-comparison} and Proposition~\ref{prop:separate-poly} are completely self-contained and feed into Section~\ref{sec:observations}, while the final projection theorem (Proposition~\ref{prop:proj-least-rank}) combines them with the small-disk height grids, variance marks, and ordered packet recovery established in Section~\ref{sec:observations} without circularity.
+
+\subsection{Nonshrunk free pencils and weak singular-value limits}\label{subsec:weak-singular}
+
+We say that a coefficient tuple $(A_0, A_1, \ldots, A_g) \in M_q(\C)^{g+1}$ ($q \ge 1$, $g \ge 1$) is \emph{nonshrunk} if
+\[
+ \dim\Bigl(\sum_{j=0}^g A_j U\Bigr) \ge \dim U
+ \qquad \text{for every subspace } U \subseteq \C^q.
+\]
+In particular, every strictly expanding tuple (Definition~\ref{def:strict-expansion}) is nonshrunk, and deleting one row and one column of a strictly expanding tuple still leaves a nonshrunk tuple of order $q - 1$.
+
+\begin{lemma}\label{lem:free-nonshrunk}
+Let $s = (s_1, \ldots, s_g)$ be freely independent standard semicircular elements in a tracial von Neumann algebra $(\M, \tau)$ with faithful normal tracial state $\tau$, and let $(A_0, A_1, \ldots, A_g) \in M_q(\C)^{g+1}$ be nonshrunk.
+Then the affine linear operator $H(s) := 1 \otimes A_0 + \sum_{j=1}^g s_j \otimes A_j \in \M \otimes M_q(\C)$ has trivial kernel in $L^2(\M, \tau) \otimes \C^q$, its singular-value distribution $\mu_{|H(s)|}$ under $\tau_q = \tau \otimes \tr_q$ has no atom at $0$, and $H(s)$ is invertible in the algebra of operators affiliated with $\M \otimes M_q(\C)$.
+\end{lemma}
+
+\begin{proof}
+Consider the formal affine linear matrix $H(x) := A_0 + \sum_{j=1}^g A_j x_j \in M_q(\C\langle x_1, \ldots, x_g\rangle)$.
+We first verify that $H(x)$ is full over $\C\langle x_1, \ldots, x_g\rangle$, meaning that its inner rank $r$ equals $q$.
+If $r = 0$, then $H(x) = 0$, so $A_j = 0$ for all $0 \le j \le g$ and taking $U = \C^q$ contradicts the nonshrunk hypothesis.
+If $0 < r < q$, then \cite[Theorem 2.10]{MSY23} yields invertible scalar matrices $U_1, V_1 \in GL_q(\C)$ and an integer $0 \le K \le r$ such that $U_1 H(x) V_1$ has a zero $(q - K) \times (q - r + K)$ upper-right block.
+Because the formal monomials $1, x_1, \ldots, x_g$ are linearly independent over $\C$, every matrix $U_1 A_j V_1$ ($0 \le j \le g$) vanishes on that same $(q - K) \times (q - r + K)$ block.
+Letting $U \subseteq \C^q$ be the image under $V_1$ of the span of the last $q - r + K$ standard basis vectors, we obtain $\dim U = q - r + K$, whereas $U_1 \bigl(\sum_{j=0}^g A_j U\bigr)$ is contained in the span of the last $K$ standard basis vectors; thus $\dim\bigl(\sum_{j=0}^g A_j U\bigr) \le K < q - r + K = \dim U$, contradicting the nonshrunk assumption.
+Hence $H(x)$ is full.
+
+Realize the von Neumann subalgebra $\mathcal N := W^*(s_1, \ldots, s_g) \subseteq \M$ on the full Fock space $\mathcal F(\C^g) := \bigoplus_{k \ge 0} (\C^g)^{\otimes k}$ with vacuum unit vector $\Omega$, left creation operators $\ell_j$, right creation operators $r_j$, and $s_j = \ell_j + \ell_j^*$ as in \cite[Section 2.1]{Miy22}, where $\tau(a) = \langle a\Omega, \Omega\rangle$ and $a \mapsto a\Omega$ extends to a unitary $L^2(\mathcal N, \tau) \rightarrow \mathcal F(\C^g)$.
+On the orthonormal word basis $\{e_w\}$ of $\mathcal F(\C^g)$, we have $[\ell_i, r_j] = 0$ on every $e_w$, while $[\ell_i^*, r_j]\Omega = \ell_i^* e_j = \delta_{ij}\Omega$ and for any nonempty word $w = a u$ we have $\ell_i^* r_j e_{au} = \delta_{ia} e_{uj} = r_j \ell_i^* e_{au}$.
+Therefore the bounded operators $D_j := r_j \in \mathcal B(\mathcal F(\C^g))$ satisfy $[s_i, D_j] = \delta_{ij} P_\Omega$ for all $1 \le i, j \le g$, where $P_\Omega$ is the orthogonal projection onto $\C \Omega$, forming a bounded dual system in the sense of \cite[Definition 6.1]{MSY23}.
+By \cite[Proposition 6.2]{MSY23}, the tuple $(s_1, \ldots, s_g)$ admits no nonzero finite-rank commutator cycle, and therefore \cite[Theorem 3.1]{MSY23} (see also \cite[Theorem 1.1]{MSY23}) implies that every full affine linear matrix over $\C\langle x_1, \ldots, x_g\rangle$ evaluates at $s$ to an operator with trivial kernel in $L^2(\mathcal N, \tau) \otimes \C^q$.
+Thus the kernel projection $p_{\ker H(s)} \in \mathcal N \otimes M_q(\C) \subseteq \M \otimes M_q(\C)$ satisfies $\tau_q(p_{\ker H(s)}) = 0$.
+By faithfulness of $\tau$ on $\M$, we obtain $p_{\ker H(s)} = 0$ in $\M \otimes M_q(\C)$, so $\ker H(s) = \{0\}$ in $L^2(\M, \tau) \otimes \C^q$, $\mu_{|H(s)|}(\{0\}) = \tau_q(p_{\ker H(s)}) = 0$, and $H(s)$ is invertible in the affiliated algebra of $\M \otimes M_q(\C)$ by finite-tracial polar decomposition \cite[Lemma 5.2]{MSY23}.
+\end{proof}
+
+We next establish almost sure weak singular and spectral convergence for fixed matrix polynomials and affine pencils under \eqref{eq:loff}--\eqref{eq:dtrunc}, together with the exponential singular-value tail and principal-submatrix bounds required later.
+
+\begin{proposition}\label{prop:weak-singular}
+Let $W^{(n)} = (W_1^{(n)}, \ldots, W_g^{(n)})$ satisfy Definition~\ref{def:wigner-array} under an arbitrary coupling across sizes.
+\begin{enumerate}
+ \item For every fixed integer $m \ge 1$ and every fixed matrix polynomial $Q \in M_m(\C)\langle x_1, \ldots, x_g\rangle$ (in particular any affine pencil $H(x) = 1 \otimes A_0 + \sum_{j=1}^g x_j \otimes A_j$), the empirical singular-value measure $\mu_{|Q(W^{(n)})|}$ converges weakly almost surely to $\mu_{|Q(s)|}$ (and likewise for the zero-diagonal tuple $(W^{(n)})^\circ$); when $Q$ is formally selfadjoint, the empirical eigenvalue measure $\mu_{Q(W^{(n)})}$ converges weakly almost surely to $\mu_{Q(s)}$.
+ Moreover, for every fixed real function $f$ of finite total variation $\operatorname{Var}(f) < \infty$ and every $\varepsilon > 0$,
+ \begin{equation}\label{eq:row-bd-conc}
+  \Pb\Bigl(\bigl|\tr_{mn} f(|Q(W^{(n)})|) - \E[\tr_{mn} f(|Q(W^{(n)})|)]\bigr| > \varepsilon\Bigr)
+  \le 2 \exp\Bigl(- \frac{c_Q n \varepsilon^2}{\operatorname{Var}(f)^2}\Bigr)
+ \end{equation}
+ for a constant $c_Q > 0$ depending only on $Q$, with the same bound for $Q(W^{(n)})$ when selfadjoint and for $(W^{(n)})^\circ$.
+ \item For every $1 \le j \le g$, almost surely $\limsup_{n \rightarrow \infty} \frac{1}{n} \sum_{i=1}^n s_i^\downarrow(W_j^\circ)^{1/2} < \infty$ and $\|W_j^\circ\| \le n^2$ eventually.
+ Furthermore, for every fixed $\varepsilon > 0$ and $\eta > 0$, outside probability $O(e^{-c_{\varepsilon, \eta} n})$, each $W_j^\circ$ and $W_j^{(n)}$ has at most $\varepsilon n$ singular values exceeding $3$, at most $\varepsilon n$ diagonal entries of $W_j^{(n)}$ exceed $\eta$ in modulus, and $\frac{1}{n}\sum_{i=1}^n \min(1, |W_{j, ii}^{(n)}|^2) \le \varepsilon$.
+ \item If $H(s) = 1 \otimes A_0 + \sum_{j=1}^g s_j \otimes A_j$ is nonshrunk, then for every $\xi > 0$ there exists $\lambda > 0$ such that almost surely eventually $H(W^{(n)})$ has fewer than $\xi n$ singular values below $\lambda$, and its truncated pseudoinverse $J := f_\lambda(H^* H) H^*$ (where $f_\lambda(t) := t^{-1} \ind_{\{t \ge \lambda^2\}}$) satisfies $\|J\| \le \lambda^{-1}$ and $\rank(I_{qn} - J H) < \xi n$.
+ More strongly, for every compact family $\mathcal K \subset M_q(\C)^{g+1}$ of nonshrunk tuples and every $\eta > 0$, there exist $b, c > 0$ such that outside probability $O(e^{-c n})$, simultaneously for all $A \in \mathcal K$ and all subsets $J \subseteq \{1, \ldots, n\}$ with $|J| \ge n / 2$, the principal submatrix $M(A)_{J, J}$ has at most $\eta n$ singular values below $b$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+We begin with (1).
+Passing to the selfadjoint Hermitian dilation $\widetilde Q(X) := \begin{pmatrix} 0 & Q(X) \\ Q(X)^* & 0 \end{pmatrix}$ of order $2mn$ (whose eigenvalues are $\pm s_i(Q(X))$), it suffices to prove the statement for a fixed selfadjoint matrix polynomial $\widetilde Q$ of order $m'$.
+For any Hermitian matrices $B, C$ of order $M$, the min-max principle implies that their cumulative spectral distribution functions satisfy $\sup_x |F_B(x) - F_C(x)| \le \frac{1}{M}\rank(B - C)$; Stieltjes integration by parts then yields $|\tr_M f(B) - \tr_M f(C)| \le \frac{1}{M}\rank(B - C)\operatorname{Var}(f)$ for every real function $f$ of finite total variation.
+For any two matrix tuples $X, Y \in M_n(\C)^g$, telescoping each monomial word in $\widetilde Q$ gives $\rank(\widetilde Q(X) - \widetilde Q(Y)) \le C_{\widetilde Q} m' \sum_{j=1}^g \rank(X_j - Y_j)$.
+Partition the independent entries of $W^{(n)}$ into $gn$ independent blocks, where block $(j, k)$ consists of $W_{j, kk}^{(n)}$ and the strict upper entries $(W_{j, kl}^{(n)})_{l > k}$.
+Modifying a single block changes $W_j^{(n)}$ by rank at most $2$, hence changes $\tr_{m'n} f(\widetilde Q(W^{(n)}))$ by at most $2 C_{\widetilde Q} \operatorname{Var}(f) / n$.
+McDiarmid's bounded-differences inequality \cite[Theorem 1]{War16} immediately gives \eqref{eq:row-bd-conc}, and the same holds for $(W^{(n)})^\circ$ and for any deterministic entry truncation.
+
+Next we establish weak convergence in probability.
+Suppose two tuples $X^{(n)}, Y^{(n)} \in M_n(\C)^g$ satisfy $X_j^{(n)} - Y_j^{(n)} = B_j^{(n)} + E_j^{(n)}$ where $\rank(B_j^{(n)}) / n \rightarrow 0$ in probability and $\|E_j^{(n)}\| \le \varepsilon$, and suppose the empirical singular-value laws of $Y_j^{(n)}$ are tight in probability.
+Given any $\delta > 0$, choose $M$ large enough that the probability that some $Y_j^{(n)}$ has more than $\delta n$ singular values exceeding $M$ is at most $\delta$ for large $n$.
+Splitting each $Y_j^{(n)}$ into its singular directions above $M$ (contributing rank $O_{\widetilde Q}(\delta n)$) and its part of norm at most $M$, and telescoping $\widetilde Q$ on the bounded parts, decomposes $\widetilde Q(X^{(n)}) - \widetilde Q(Y^{(n)})$ into a Hermitian matrix of rank $O_{\widetilde Q}(\delta m' n)$ plus a Hermitian matrix of operator norm $O_{\widetilde Q, M}(\varepsilon)$ outside probability $o(1) + \delta$.
+For any bounded Lipschitz function $f$, Weyl's perturbation bound and the rank inequality above show that $|\tr_{m'n} f(\widetilde Q(X^{(n)})) - \tr_{m'n} f(\widetilde Q(Y^{(n)}))|$ is arbitrarily small in probability upon taking $\delta \downarrow 0$ and then $\varepsilon \downarrow 0$.
+
+Apply this stability transfer twice.
+First, by \eqref{eq:dtrunc} and Markov's inequality, removing the diagonal of $W_j^{(n)}$ changes $W_j^{(n)}$ to $W_j^\circ$ by a diagonal matrix splitting into a part of norm at most $\varepsilon$ and a part of rank at most $\varepsilon^{-2} \sum_{i=1}^n \min(1, |W_{j, ii}^{(n)}|^2) = o_{\Pb}(n)$, while $\E[\tr_n(|W_j^\circ|^2)] = 1 - 1/n$ ensures tightness in probability of $\mu_{|W_j^\circ|}$.
+Second, by \eqref{eq:loff}, pick a deterministic sequence $\eta_n \downarrow 0$ slowly enough that
+\[
+ \delta_n := \max_{1 \le j \le g} \frac{1}{n} \sum_{1 \le a < b \le n} \E\bigl[|W_{j, ab}^{(n)}|^2 \ind_{\{|W_{j, ab}^{(n)}| > \eta_n\}}\bigr] \longrightarrow 0.
+\]
+Define $\widehat W_j^{(n)}$ with zero diagonal by truncating each strict upper entry of $W_j^\circ$ at modulus $\eta_n$, recentering it, and reflecting across the diagonal.
+Then $\E[\tr_n(|W_j^\circ - \widehat W_j^{(n)}|^2)] \le 2 \delta_n \rightarrow 0$, so cutting singular values of $W_j^\circ - \widehat W_j^{(n)}$ at $\varepsilon$ yields rank at most $2 \varepsilon^{-2} \tr_n(|W_j^\circ - \widehat W_j^{(n)}|^2) = o_{\Pb}(n)$ and norm at most $\varepsilon$, with $\mu_{|\widehat W_j^{(n)}|}$ tight in probability.
+Each off-diagonal entry of $\widehat W_j^{(n)}$ is centered with modulus at most $2\eta_n$, variance $v_{j, ab} \le 1/n$, and average variance deficit $\frac{1}{n} \sum_{a \ne b} (1/n - v_{j, ab}) \le 4\delta_n \rightarrow 0$ (since $|\E[Y \ind_{\{|Y| \le \eta_n\}}]|^2 = |\E[Y \ind_{\{|Y| > \eta_n\}}]|^2 \le \E[|Y|^2 \ind_{\{|Y| > \eta_n\}}]$).
+
+For any fixed colored word of length $k \ge 1$, expand $\E[\tr_n(\widehat W_{j_1}^{(n)} \cdots \widehat W_{j_k}^{(n)})]$ over closed walks $(i_0, i_1, \ldots, i_k = i_0)$ with colored unoriented edges.
+Every walk containing a colored edge of multiplicity $1$ vanishes by centering, and a colored edge of multiplicity $l \ge 2$ contributes absolute expectation at most $(2\eta_n)^{l - 2} / n$.
+Thus a walk pattern with $v$ distinct vertices and $e$ distinct colored edges contributes at most $n^{v - 1 - e} (2\eta_n)^{k - 2e}$.
+Since the walk graph is connected, $v \le e + 1$ and $2e \le k$; hence every pattern with $v \le e$ or $k > 2e$ vanishes as $n \rightarrow \infty$.
+The surviving patterns are rooted double-traversed colored trees ($k = 2e$, $v = e + 1$), in which each edge is traversed once in each direction in the same color, contributing its variance $v_{j, ab}$ regardless of pseudovariances.
+Replacing each $v_{j, ab}$ by $1/n$ one edge at a time changes the tree sum by at most $e \cdot \frac{1}{n} \sum_{a \ne b} (1/n - v_{j, ab}) \rightarrow 0$ (bounding the remaining $e - 1$ edge variances by $1/n$ and summing over the two endpoints of the replaced edge).
+The remaining count of rooted double-traversed colored trees equals the number of color-respecting noncrossing pairings of $\{1, \ldots, k\}$, which is $\tau(s_{j_1} \cdots s_{j_k})$.
+Expanding the matrix coefficients of $\widetilde Q$ gives $\E[\tr_{m'n}(\widetilde Q(\widehat W^{(n)})^k)] \rightarrow (\tr_{m'} \otimes \tau)(\widetilde Q(s)^k)$ for every $k \ge 1$.
+Because $\widetilde Q(s)$ is bounded, its spectral distribution $\mu_{\widetilde Q(s)}$ is compactly supported and determined by its moments, whence $\E[\mu_{\widetilde Q(\widehat W^{(n)})}] \Rightarrow \mu_{\widetilde Q(s)}$.
+Combining this with \eqref{eq:row-bd-conc} for $\widehat W^{(n)}$ yields $\mu_{\widetilde Q(\widehat W^{(n)})} \Rightarrow \mu_{\widetilde Q(s)}$ in probability; the stability transfer above then gives $\mu_{\widetilde Q(W^{(n)})} \Rightarrow \mu_{\widetilde Q(s)}$ and $\mu_{\widetilde Q((W^{(n)})^\circ)} \Rightarrow \mu_{\widetilde Q(s)}$ in probability, hence convergence of $\E[\tr_{m'n} f(\widetilde Q(W^{(n)}))] \rightarrow \int f \dd\mu_{\widetilde Q(s)}$ for every bounded continuous $f$.
+Applying \eqref{eq:row-bd-conc} on $W^{(n)}$ to a countable weak-convergence-determining family of compactly supported piecewise-linear functions and invoking the first Borel--Cantelli lemma proves (1) under every cross-size coupling.
+
+For (2), fix $1 \le j \le g$ and split $W_j^\circ = S_n + H_n$ by truncating every off-diagonal entry at modulus $1$ without recentering.
+Writing $Y$ for each independent strict upper entry with weight $2$, we have $\sum 2 \E[|Y|^2] = n - 1$ and $\sum 2 \E[|Y|^2 \ind_{\{|Y| > 1\}}] = o(n)$ by \eqref{eq:loff}.
+Thus $\tr_n(|S_n|^2) = \frac{1}{n} \sum 2 |Y|^2 \ind_{\{|Y| \le 1\}}$ has mean at most $1$, independent summands at most $2/n$, and variance $O(1/n)$, so Bernstein's inequality and Borel--Cantelli give $\limsup_n \tr_n(|S_n|^2) \le 2$ almost surely; by H\"{o}lder's inequality $\tr_n(|S_n|^{1/2}) \le \tr_n(|S_n|^2)^{1/4}$ is eventually bounded.
+For $H_n$, concavity of $t \mapsto t^{1/4}$ on the diagonal entries of $H_n H_n^*$ in its spectral basis and subadditivity yield $\tr_n(|H_n|^{1/2}) \le \frac{1}{n} \sum 2 |Y|^{1/2} \ind_{\{|Y| > 1\}}$, whose expectation tends to $0$.
+Discarding entries with $|Y| > n^{3/2}$ has probability at most $\sum 2 \E[|Y|^2] / n^3 = O(n^{-2})$ (summable), while the remaining summands are at most $2 n^{-1/4}$ with total variance $O(1/n)$, so Bernstein's inequality and Borel--Cantelli give $\tr_n(|H_n|^{1/2}) \rightarrow 0$ almost surely.
+Since $s_{2i - 1}^\downarrow(W_j^\circ) \le s_i^\downarrow(S_n) + s_i^\downarrow(H_n)$, we obtain $\limsup_n \frac{1}{n} \sum_{i=1}^n s_i^\downarrow(W_j^\circ)^{1/2} < \infty$ almost surely.
+Moreover $\Pb(\|W_j^\circ\| > n^2) \le \E[\|W_j^\circ\|_{\HS}^2] / n^4 \le n^{-3}$ is summable, so $\|W_j^\circ\| \le n^2$ eventually almost surely.
+Applying \eqref{eq:row-bd-conc} to $f(t) := \min(1, (t - 2.5)^+ / 0.5)$ on $W_j^\circ$ and $W_j^{(n)}$ (noting $\int f \dd\mu_{|s_j|} = 0$ since $\|s_j\| = 2$) yields $\#\{i : s_i^\downarrow(W_j^\circ) > 3\} \le \varepsilon n$ and $\#\{i : s_i^\downarrow(W_j^{(n)}) > 3\} \le \varepsilon n$ outside probability $O(e^{-c_\varepsilon n})$.
+Finally, the diagonal counts and truncated diagonal averages are sums of $n$ independent bounded $[0, 1]$-valued random variables whose expectations are $o(n)$ by \eqref{eq:dtrunc}, so Hoeffding's inequality gives their stated $O(e^{-c_{\varepsilon, \eta} n})$ failure bounds.
+
+For (3), the first assertion is immediate from Lemma~\ref{lem:free-nonshrunk} and part (1): since $\mu_{|H(s)|}(\{0\}) = 0$, choosing $\lambda > 0$ so that $\mu_{|H(s)|}([0, 2\lambda]) < \xi / 2$ guarantees that eventually $H(W^{(n)})$ has fewer than $\xi n$ singular values below $\lambda$, whence $J = f_\lambda(H^* H) H^*$ satisfies $\|J\| \le \lambda^{-1}$ and $\rank(I_{qn} - J H) < \xi n$.
+For the uniform principal-submatrix bound over a compact nonshrunk family $\mathcal K \subset M_q(\C)^{g+1}$, use \eqref{eq:loff} and Markov's inequality to pick a deterministic sequence $\epsilon_n \downarrow 0$ so slowly that $\frac{1}{n} \sum_{1 \le i < l \le n} \sum_{j=1}^g \Pb(|W_{j, il}^{(n)}| > \epsilon_n) \rightarrow 0$.
+Form $\widetilde M(A)$ from $M(A)$ by zeroing all diagonal entries and erasing every off-diagonal entry exceeding $\epsilon_n$ in modulus (together with its conjugate).
+By exponential Markov on the independent erasure indicators (which have total mean $o(n)$) and part (2) for the diagonals, for any fixed $\rho_0, \tau_0 > 0$, outside probability $O(e^{-c n})$ the difference $M(A) - \widetilde M(A)$ decomposes simultaneously for all $A \in \mathcal K$ as a sum of a matrix of rank at most $3 q \rho_0 n$ and a matrix of operator norm at most $\tau_0$.
+
+For any deterministic sequence $A^{(n)} \rightarrow A \in \mathcal K$ and subsets $J_n \subseteq \{1, \ldots, n\}$ with $|J_n| / n \rightarrow u \in [1/2, 1]$, rescaling $W_{j, J_n, J_n}^{(n)}$ by $\sqrt{n / |J_n|}$ preserves \eqref{eq:loff}--\eqref{eq:dtrunc} (since each restricted tail is bounded by a full tail at a fixed smaller cutoff up to a constant); part (1) and the rank-and-norm transfer above therefore show that $\E[\mu_{|\widetilde M(A^{(n)})_{J_n, J_n}|}] \Rightarrow \mu_{|1 \otimes A_0 + \sqrt u \sum_{j=1}^g s_j \otimes A_j|}$.
+Because positive rescaling preserves the nonshrunk condition, Lemma~\ref{lem:free-nonshrunk} implies that none of these limiting laws has an atom at $0$.
+Setting $f_b(t) := \min(1, (3b - t)^+ / b)$ for $t \ge 0$, compactness of $\mathcal K \times [1/2, 1]$ yields $b > 0$ such that $\E[\sum_i f_b(s_i(\widetilde M(A)_{J, J}))] \le \eta n / 4$ uniformly for all $A \in \mathcal K$, all $|J| \ge n / 2$, and all sufficiently large $n$.
+For any square matrix $B$ and $t \ge 0$, the function $\sum_i (s_i(B) - t)^+ = \max_{k \ge 0} \max_{U} (\Rea\Tr(U^* B) - k t)$ (with $U$ ranging over rank-$k$ partial isometries, which satisfy $\|U\|_{\HS} = \sqrt k$) is convex and $\sqrt{\dim B}$-Lipschitz in Hilbert--Schmidt norm.
+Since $\sum_i f_b(s_i(B)) = \dim B + b^{-1}\bigl(\sum_i (s_i(B) - 3b)^+ - \sum_i (s_i(B) - 2b)^+\bigr)$, as a function of the independent bounded complex coordinate blocks (each of Euclidean diameter at most $2 \epsilon_n$) of the erased upper entries, $\sum_i f_b(s_i(\widetilde M(A)_{J, J}))$ is the difference of two convex $O(\sqrt n / b)$-Lipschitz functions.
+By bounded-product convex concentration \cite[Theorem 3.7 and Corollary 3.8]{GNT14} (with median differing from mean by $O(\sqrt n \, \epsilon_n / b)$), the probability that $\sum_i f_b(s_i(\widetilde M(A)_{J, J}))$ exceeds $\E[\sum_i f_b(s_i(\widetilde M(A)_{J, J}))] + \eta n / 4$ is at most $C \exp(-c_b n / \epsilon_n^2)$.
+Taking a union bound over all at most $2^n$ subsets $J$ and a polynomial-size $n^{-2}$-net in $\mathcal K$ (using that the erased matrices have operator norm at most $n$, so the net perturbation shifts singular values by $O(n^{-1}) < b / 2$) yields fewer than $3 \eta n / 4$ singular values of $\widetilde M(A)_{J, J}$ below $3 b / 2$ outside probability $O(e^{-c n})$.
+Choosing $3 q \rho_0 < \eta / 4$ and applying the rank-and-norm decomposition above with $\tau_0 = b / 2$ restores $M(A)_{J, J}$ with fewer than $\eta n$ singular values below $b$ by singular-value interlacing, completing the proof of (3).
+\end{proof}
+
+\subsection{Algebraic norm exponential area bounds}\label{subsec:algebraic-exp}
+
+We next prove uniform exponential integrability of logarithms of norms of polynomial expressions over the algebraic extension $\mathbb K / \C(z)$ across branch points and poles, together with the consequence lifting convergence in planar measure to all $L^v_{\mathrm{loc}}(\C)$ ($1 \le v < \infty$).
+
+\begin{proposition}\label{prop:algebraic-exp}
+Let $\mathbb K = \C(z)[u]$ be a finite algebraic extension of $\C(z)$ of degree $s \ge 1$ with connected branched surface $\mathcal X$ over $\Omega = \C \setminus F_0$ as in Proposition~\ref{prop:strict-flag}(1), and fix a finite list of generators in $\mathbb K$.
+\begin{enumerate}
+ \item Let $(E, \|\cdot\|)$ be an arbitrary finite-dimensional complex normed space, and let $F \ne 0$ be a polynomial expression of degree at most $l \ge 0$ in the fixed generators with coefficients in $E$.
+ Then there exist a real scalar $a_F$ (independent of disks and sheets), a constant $\gamma > 0$ depending only on $\mathbb K$ and the fixed generators, and for every bounded disk $D \subset \C$ (which may meet branch points and poles in $F_0$) a constant $C_D < \infty$ independent of $(E, \|\cdot\|)$, $l$, and the coefficients of $F$, such that
+ \begin{equation}\label{eq:alg-exp-bound}
+  \int_D \exp\biggl(\frac{\gamma}{l + 1} \max_{\omega \mid z} \bigl|\log\|F(\omega)\| - a_F\bigr|\biggr) \dd A(z) \le C_D,
+ \end{equation}
+ where $\omega \mid z$ ranges over all $s$ sheets above $z \in D \setminus F_0$.
+ \item Let $M$ be a square matrix of order $m \le C_0 n$ over $\mathbb K$ with $\det M \ne 0$ in $\mathbb K$ whose entries are polynomial expressions of uniformly bounded degree in the fixed generators, let $U, V$ be constant complex matrices of compatible sizes, and set $C_M := U M^{-1} V$ and $J_h(C_M) := \sum_{i=1}^h \log^+ s_i^\downarrow(C_M)$ for any integer $h \ge 0$ (padding missing singular values by $0$).
+ Then there exists a fixed exponent $\gamma' > 0$ independent of $n$, $h$, $M$, $U$, and $V$ such that each of the three functions
+ \[
+  \frac{1}{n}\bigl(\log|\det M| + J_h(C_M)\bigr),
+  \qquad
+  \frac{1}{n} J_h(C_M),
+  \qquad
+  \frac{1}{n} \log|\det M|
+ \]
+ differs from a real constant (independent of disks and sheets) by a function satisfying \eqref{eq:alg-exp-bound} with $l + 1$ replaced by $1$ and $\gamma$ replaced by $\gamma'$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+For (1), fix a nonzero polynomial $Q(z) \in \C[z]$ clearing all denominators in the multiplication matrices of the fixed generators with respect to the power basis $1, u, \ldots, u^{s-1}$ of $\mathbb K / \C(z)$, and fix a nonzero polynomial $S(z) \in \C[z]$ clearing all denominators in the multiplication matrices of $1, u, \ldots, u^{s-1}$ themselves.
+Multiplying matrices along monomials and padding with $Q$ yields
+\[
+ Q(z)^l F = \sum_{i=0}^{s-1} p_i(z) u^i,
+\]
+where each $p_i(z)$ is an $E$-valued polynomial of degree at most $C_1(l + 1)$ for a constant $C_1$ depending only on the fixed generators.
+Define $e^{a_F} > 0$ to be the largest norm among all polynomial coefficients of $p_0, \ldots, p_{s-1}$, and put $F_1 := e^{-a_F} F$.
+Choose an index $i_0$ and a coefficient $v_* \in E$ of $p_{i_0}$ with $\|v_*\| = e^{a_F}$; by the Hahn--Banach theorem, choose a dual unit functional $\varphi \in E^*$ satisfying $|\varphi(v_*)| = e^{a_F}$, and set $f := \varphi \circ F_1 \in \mathbb K \setminus \{0\}$.
+
+We first bound the integral of $\sum_{\omega \mid z} |\log|f(\omega)||$ on one fixed closed regular disk $E_0 \subset \Omega$ of positive radius avoiding the zeros of $S Q$.
+In $Q^l f = \sum_{i=0}^{s-1} \tilde p_i(z) u^i$, every scalar polynomial $\tilde p_i$ has coefficients of modulus at most $1$, and $\tilde p_{i_0}$ has a coefficient of modulus $1$.
+By Cauchy's coefficient estimate about the center of $E_0$ and binomial translation to $0$, we obtain $\sup_{E_0} |\tilde p_{i_0}| \ge e^{-C_2(l+1)}$.
+Because the $s$ sheets are distinct over $E_0$, the Vandermonde evaluation matrix of $(1, u, \ldots, u^{s-1})$ has uniformly bounded inverse on $E_0$, so $h_0 := Q^l f$ satisfies $\log|h_0(\omega_*)| \ge -C_3(l + 1)$ at some point $\omega_* \in \mathcal X$ above $E_0$.
+Cover the compact preimage $\pi^{-1}(E_0)$ in the connected surface $\mathcal X$ by finitely many open single-sheet coordinate disks $\Delta_1, \ldots, \Delta_m$ of radii $r_a > 0$ whose concentric $4$-dilates remain in single-sheet charts and whose intersection graph is connected.
+Because the coefficients of $\tilde p_i$ have modulus at most $1$ and $u$ is bounded on the union of the enlarged disks, there is a constant $B$ independent of $l$ and $f$ such that $v := B(l + 1) - \log|h_0| \ge 0$ on every enlarged disk.
+Whenever a point $\omega_0 \in \Delta_a$ satisfies $v(\omega_0) \le B_a(l + 1)$, the disk of radius $2 r_a$ centered at $\omega_0$ contains $\Delta_a$ and lies inside the $4$-dilate of $\Delta_a$; separating the finitely many zeros of $h_0$ in that disk and combining the harmonic mean-value identity with the circular mean $\frac{1}{2\pi}\int_0^{2\pi} \log|r e^{\mathrm i \theta} - \zeta|\dd\theta = \log\max(r, |\zeta|)$ gives $\int_{\Delta_a} v \dd A \le 4\pi r_a^2 B_a(l + 1)$.
+Each overlap $\Delta_a \cap \Delta_{a'}$ of adjacent disks has fixed positive area, hence contains a point where $v \le B'(l + 1)$.
+Propagating from the disk containing $\omega_*$ along the finite connected graph yields $\int_{E_0} \sum_{\omega \mid z} |\log|f(\omega)|| \dd A(z) \le C_4(l + 1)$ after removing $l\log|Q|$ (which is bounded on $E_0$).
+
+Now let $D \subset \C$ be any bounded disk.
+For every unit functional $\psi \in E^*$, the multiplication matrix of $S Q^l (\psi \circ F_1)$ on the power basis $1, u, \ldots, u^{s-1}$ is a linear combination of the fixed cleared multiplication matrices with scalar polynomial coefficients of degree at most $C_1(l + 1)$ and coefficient moduli at most $1$; hence its operator norm is bounded by $e^{C_D(l + 1)}$ on $D$.
+Since its eigenvalues at regular $z \in D \setminus F_0$ are the sheet evaluations $S(z) Q(z)^l \psi(F_1(\omega))$, maximizing over unit $\psi \in E^*$ gives
+\[
+ |S(z) Q(z)^l| \, \|F_1(\omega)\| \le e^{C_D(l + 1)}
+ \qquad (\omega \mid z,\ z \in D \setminus F_0).
+\]
+Let $P(z) \in \C[z] \setminus \{0\}$ be the determinant of the multiplication matrix of $S Q^l f$; then $\deg P \le C_5(l + 1)$ and $P(z) = \prod_{\omega \mid z} S(z) Q(z)^l f(\omega)$ for $z \in \Omega$.
+Combining the product formula with the upper bound on the other $s - 1$ sheets gives
+\[
+ |S(z) Q(z)^l| \, \|F_1(\omega)\| \ge |S(z) Q(z)^l f(\omega)| \ge e^{-C'_D(l + 1)} |P(z)|
+ \qquad (\omega \mid z,\ z \in D \setminus F_0).
+\]
+By the integral bound on $E_0$, there is a point $z_0 \in E_0$ avoiding the zeros of $S Q$ where $\sum_{\omega \mid z_0} |\log|f(\omega)|| \le C_6(l + 1)$, hence $|P(z_0)| \ge e^{-C_7(l + 1)}$.
+Factoring $P(z) / P(z_0) = \prod_{\zeta} \frac{z - \zeta}{z_0 - \zeta}$ over the roots $\zeta$ of $P$ counted with multiplicity, every factor satisfies $\bigl|\frac{z - \zeta}{z_0 - \zeta}\bigr| \ge c_D \min(1, |z - \zeta|)$ for $z \in D$ (as $|z - \zeta|/|z_0 - \zeta| \ge 1/2$ for $|\zeta|$ large and $|z_0 - \zeta|$ is bounded otherwise).
+Together with the upper bound, this implies
+\[
+ \max_{\omega \mid z} \bigl|\log\|F_1(\omega)\|\bigr|
+ \le C''_D (l + 1) + \sum_{\zeta} \log^- |z - \zeta|
+ \qquad (z \in D \setminus F_0),
+\]
+where $\zeta$ runs over the roots of $P$, $S$, and $Q^l$ with multiplicity, a list of length at most $C_*(l + 1)$ with $C_* \ge 1$ independent of $D$.
+Padding the sum by zeros to $K := \lceil C_*(l + 1) \rceil$ terms and applying Jensen's inequality to $\exp$, for any $0 < \gamma \le (C_* + 1)^{-1}$ we obtain
+\[
+ \int_D \exp\biggl(\frac{\gamma}{l + 1} \max_{\omega \mid z} \bigl|\log\|F_1(\omega)\|\bigr|\biggr) \dd A(z)
+ \le e^{\gamma C''_D} \cdot \frac{1}{K} \sum_{\zeta} \int_D \max\bigl(1, |z - \zeta|^{-1}\bigr) \dd A(z)
+ \le C'''_D,
+\]
+proving \eqref{eq:alg-exp-bound}.
+
+For (2), define $F := \bigl((\det M) \bigwedge^j C_M\bigr)_{0 \le j \le \min(h, m)}$ in the direct sum of operator-norm spaces equipped with the maximum norm (with order-$0$ component $\det M$, omitting orders exceeding either dimension of $C_M$).
+We verify Jacobi's complementary minor identity: for any $A \in GL_m(\C)$ and index sets $I, J \subseteq \{1, \ldots, m\}$ of size $j$, $(\det A) \det((A^{-1})_{I, J}) = \pm \det(A_{J^c, I^c})$.
+Indeed, permuting $I$ and $J$ to the leading $j$ positions in $A^{-1}$ (and inversely in $A$) reduces to $I = J = \{1, \ldots, j\}$; when the complementary block $A_{22}$ is invertible, Schur complementation gives $(A^{-1})_{11} = (A_{11} - A_{12} A_{22}^{-1} A_{21})^{-1}$ and $\det A = \det(A_{22}) \det((A^{-1})_{11}^{-1})$, and continuity extends the identity to all $A \in GL_m(\C)$.
+Since $U$ and $V$ have constant entries, every entry of $F$ is a polynomial expression of degree $O(n)$ in the fixed generators.
+By the rectangular singular value decomposition, $\|\bigwedge^j C_M\| = \prod_{i=1}^j s_i^\downarrow(C_M)$, so $\max_{0 \le j \le \min(h, m)} \log\|\bigwedge^j C_M\| = J_h(C_M)$ and therefore $\log\|F\| = \log|\det M| + J_h(C_M)$.
+Applying (1) with $l = O(n)$ yields the centered exponential bound for $n^{-1}(\log|\det M| + J_h(C_M))$, and setting $h = 0$ yields the bound for $n^{-1}\log|\det M|$; subtracting and applying Cauchy--Schwarz (halving the exponent) yields $n^{-1} J_h(C_M)$.
+\end{proof}
+
+\begin{lemma}\label{lem:area-to-lv}
+Let $(f_n)$ be a sequence of real-valued measurable functions on $\mathcal X$ and $(a_n)$ real scalars such that for some fixed $\gamma > 0$ and every bounded disk $D \subset \C$,
+\[
+ \sup_{n \ge 1} \int_D \exp\Bigl(\gamma \max_{\omega \mid z} |f_n(\omega) - a_n|\Bigr) \dd A(z) \le C_D < \infty.
+\]
+\begin{enumerate}
+ \item If $\max_{\omega \mid z} |f_n(\omega) - f(\omega)| \rightarrow 0$ in planar measure on every bounded disk $D$ for a measurable function $f$ that is finite almost everywhere on $\mathcal X$, then $\max_{\omega \mid z} |f(\omega)| \in L^v(D)$ and $\|\max_{\omega \mid z} |f_n(\omega) - f(\omega)|\|_{L^v(D)} \rightarrow 0$ for every bounded disk $D$ and every $1 \le v < \infty$.
+ \item If $\max_{\omega \mid z} (f_n(\omega))^+ \rightarrow 0$ in planar measure on every bounded disk $D$, then $\limsup_{n \rightarrow \infty} a_n < \infty$ and $\|\max_{\omega \mid z} (f_n(\omega))^+\|_{L^v(D)} \rightarrow 0$ for every bounded disk $D$ and every $1 \le v < \infty$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For (1), fix a bounded disk $D_0$ of positive area.
+Because $f$ is finite almost everywhere and $\max_{\omega \mid z} |f_n - f| \rightarrow 0$ in measure on $D_0$, there exists $M < \infty$ such that the set $E_n := \{z \in D_0 : \max_{\omega \mid z} |f_n(\omega)| \le M\}$ has area at least $\frac{1}{2} A(D_0)$ for all sufficiently large $n$.
+On $E_n$ we have $|a_n| \le M + \max_{\omega \mid z} |f_n(\omega) - a_n|$, so $\frac{1}{2} A(D_0) e^{\gamma(|a_n| - M)} \le C_{D_0}$, proving $\sup_n |a_n| < \infty$.
+Consequently $\sup_n \int_D \exp(\gamma \max_{\omega \mid z} |f_n(\omega)|) \dd A(z) < \infty$ on every bounded disk $D$, which gives uniform $L^p(D)$ bounds on $\max_{\omega \mid z} |f_n|$ for every $1 \le p < \infty$.
+Passing to an almost-everywhere convergent subsequence and applying Fatou's lemma shows $\max_{\omega \mid z} |f| \in L^p(D)$ for all $p$, and uniform integrability of $(\max_{\omega \mid z} |f_n - f|)^v$ upgrades convergence in measure to $L^v(D)$ convergence.
+
+For (2), on $E_n^+ := \{z \in D_0 : \max_{\omega \mid z} (f_n(\omega))^+ \le 1\}$ (which has area at least $\frac{1}{2} A(D_0)$ for large $n$) we have $a_n \le 1 + \max_{\omega \mid z} |f_n(\omega) - a_n|$, whence $\sup_n a_n < \infty$.
+Since $(f_n)^+ \le a_n^+ + |f_n - a_n|$, we obtain $\sup_n \int_D \exp(\gamma \max_{\omega \mid z} (f_n(\omega))^+) \dd A(z) < \infty$ on every bounded disk $D$, and uniform integrability again upgrades convergence in measure to $L^v(D)$.
+\end{proof}
+
+\subsection{Row anti-concentration, cross-row coupling, and partial scalar recovery}\label{subsec:cross-row-recovery}
+
+We next collect the five Lindeberg row-level probabilistic estimates that drive both the ordinary site selection in Subsection~\ref{subsec:ordinary-sites} and the polynomial visibility estimates in Subsection~\ref{subsec:proj-least-rank} and Sections~\ref{sec:rank-one}--\ref{sec:signed-prep}.
+
+\begin{lemma}\label{lem:cross-row}
+Let $W^{(n)} = (W_1^{(n)}, \ldots, W_g^{(n)})$ satisfy Definition~\ref{def:wigner-array}, and let $X_j := W_j^\circ$ ($1 \le j \le g$).
+There exist deterministic sequences $\eta_n \downarrow 0$ with $\eta_n \ge n^{-1/4}$ and a deterministic set $G_{\mathrm{row}} \subseteq \{1, \ldots, n\}$ of \emph{good rows} with $|G_{\mathrm{row}}^c| = o(n)$ such that the following hold.
+\begin{enumerate}
+ \item \emph{Row anti-concentration and adaptive exterior-power bound.}
+ For every fixed $\theta > 0$, every $i \in G_{\mathrm{row}}$, every $1 \le j \le g$, every $z_0 \in \C$, every $u, a > 0$, and every deterministic vector $c \in \C^n$ having at least $\theta n$ off-diagonal coordinates with $|c_l| \ge a$,
+ \begin{equation}\label{eq:row-anti}
+  \Pb\Bigl(\Bigl|\sum_{l \ne i} c_l X_{j, il} - z_0\Bigr| \le u a\Bigr)
+  \le C \theta^{-1/2} (u + \eta_n)
+ \end{equation}
+ for an absolute constant $C$ (and the same holds on any deterministic subset of indices carrying at least $\theta n$ such coordinates).
+ If $Q$ is an orthogonal projection on $\C^P$ ($P \subseteq \{1, \ldots, n\} \setminus \{i\}$) independent of the entries of row $i$ on a deterministic subset $P' \subseteq P$ carrying at least $\theta n$ indices $l \in P'$ with $Q_{ll} \ge a^2$, then for every deterministic vector $v$ and $0 < u < 1$,
+ \[
+  \Pb\bigl(\|X_{j, i, P'} \pi_{P'} Q - v\| \le u a\bigr) \le C_\theta (\sqrt u + \eta_n).
+ \]
+ More generally, for any compact family $\mathcal K \subset M_q(\C)^g$ of noise tuples, any orthogonal projection $Q$ on $\C^P \otimes \C^q$ independent of the entries of good row $i \notin P$ on a deterministic subset $P' \subseteq P$, and the random map $T_0 : \C^q \rightarrow \ran Q$ given by $T_0 a := Q \sum_{j=1}^g \sum_{l \in P'} \overline{X_{j, il}} (e_l \otimes A_j^* a)$, suppose that for some $\beta, b_0 > 0$, every unit $a \in \C^q$ and every subspace $F \subseteq \ran Q$ with $\dim F \le q^2$ satisfy $\#\{l \in P' : \max_j \|\pi_{F^\perp} Q(e_l \otimes A_j^* a)\| \ge b_0\} \ge \beta n$; then for every $p_0 > 0$ we have $\Pb(s_{\min}(T_0) \le u) \le p_0$ whenever $n$ is sufficiently large and $u / b_0^q$ is sufficiently small (depending only on $\beta, p_0, \mathcal K$).
+ \item \emph{Uniform zero-diagonal leakage.}
+ For every fixed $\tau > 0$, there exist $C_\tau, c_\tau > 0$ such that outside probability $O(e^{-c_\tau n})$, simultaneously for all $1 \le j \le g$ and all $y \in \C^n$, fewer than $\tau n$ sites $i$ satisfy $|(X_j y)_i| > C_\tau \|y\| / \sqrt n$.
+ \item \emph{Multivariate Lindeberg cross-row coupling.}
+ Fix $p \ge 1$, $L, M < \infty$, and $\varepsilon, \rho_0 > 0$.
+ Uniformly over all subsets $J \subset \{1, \ldots, n\}$, all deterministic vectors $(w_l)_{l \in J}$ in $\C^p$ with $\max_{l \in J} \|w_l\| \le L / \sqrt n$ and $\sum_{l \in J} \|w_l\|^2 \le M$, and all linear maps $\mathcal A_1, \ldots, \mathcal A_g \in M_p(\C)$ with $\|\mathcal A_j\| \le M$, the centered independent cross-row vectors
+ \[
+  Z_i := \sqrt n \sum_{j=1}^g \sum_{l \in J} X_{j, il} \mathcal A_j w_l
+  \qquad (i \in I := J^c)
+ \]
+ (which are independent of the principal submatrices $(X_{j, I, I})$) can be coupled independently across $i \in I$ with centered realified Gaussian vectors $G_i \in \C^p \cong \R^{2p}$ having the exact same real covariance matrices as $Z_i$, so that for all sufficiently large $n$ every good row $i \in I \cap G_{\mathrm{row}}$ satisfies $\Pb(\|Z_i - G_i\| > \varepsilon) \le \rho_0$.
+ \item \emph{Independent rectangle test with small coefficient space.}
+ Fix $0 < \beta < 1/4$, $\alpha_0 > 0$, and $q \ge 1$.
+ There exists $\gamma > 0$ (depending only on $\alpha_0, \beta, q, g$) such that for every $\theta_0, a_0 > 0$ there exists $h_0 > 0$ with the following property: for any partition $\{1, \ldots, n\} = I \sqcup J \sqcup E$ with $|I| = \lfloor \beta n \rfloor$ and any complex subspace $\mathcal V$ of arrays $u = (u_{j, l})_{1 \le j \le g,\, l \in J \cup E}$ in $\C^q$ of dimension at most $\gamma n$ independent of the edges from $I$ to $J \cup E$, the conditional probability that there exists $u \in \mathcal V$ with $\#\{l \in J : \max_j \|u_{j, l}\| \ge a_0 / \sqrt n\} \ge \theta_0 n$ and $\bigl\|\sum_{j=1}^g \sum_{l \in J \cup E} X_{j, il} u_{j, l}\bigr\| \le h_0 / \sqrt n$ on at least $|I| / 2$ sites $i \in I$ is at most $e^{-\alpha_0 n}$ for all sufficiently large $n$.
+ \item \emph{Amplified rectangular exclusion with arbitrary drift.}
+ Let $\mathcal K \subset M_q(\C)^{g+1}$ be a compact family of strictly expanding tuples with at least one active noise coefficient, and fix an integer $d \ge 1$.
+ There exist $\delta, \kappa > 0$ (independent of $L$) such that for each fixed $A \in \mathcal K$ and $L < \infty$, outside probability $C_L e^{-c_L n}$ (uniform in $A \in \mathcal K$), there exist no set $F \subseteq \{1, \ldots, n\}$ of size $|F| \le \delta n$, no $Y = (Y_i)_{i=1}^n$ with $Y_i \in M_{q, d}(\C)$, and no arrays $V_1, \ldots, V_g$ supported on $F$ satisfying
+ \[
+  \sum_{i \notin F} Y_i^* Y_i = I_d,
+  \qquad
+  \max_{i \notin F} \|Y_i\|_{\HS} \le \frac{L}{\sqrt n},
+  \qquad
+  \lambda_{\min}\Bigl(\sum_{i \notin F} \operatorname{vec}(Y_i)\operatorname{vec}(Y_i)^*\Bigr) \le \kappa,
+ \]
+ and
+ \[
+  \Bigl\|\pi_{F^c} \Bigl((I_n \otimes A_0) Y + \sum_{j=1}^g (X_j \otimes A_j) Y + \sum_{j=1}^g (X_j \otimes I_q) V_j\Bigr)\Bigr\|_{\HS} \le \kappa,
+ \]
+ where $\pi_{F^c}$ restricts to sites outside $F$ (keeping all channels).
+ The same holds for the adjoint tuple $A^*$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+We first construct $\eta_n$ and $G_{\mathrm{row}}$.
+By \eqref{eq:loff}, choose deterministic sequences $\eta_n \downarrow 0$ with $\eta_n \ge n^{-1/4}$ and $\beta_n \downarrow 0$ such that at most $o(n^2)$ off-diagonal pairs $(i, l)$ violate $\max_{1 \le j \le g} \E[|X_{j, il}|^2 \ind_{\{|X_{j, il}| > \eta_n\}}] \le \beta_n / n$.
+Call a pair $(i, l)$ ($i \ne l$) \emph{good} when this bound holds, and define $G_{\mathrm{row}}$ to be the set of sites $i$ incident to at most $n \sqrt{\gamma_n}$ bad pairs (where $\gamma_n = o(1)$ is the fraction of bad pairs); then $|G_{\mathrm{row}}^c| \le n \sqrt{\gamma_n} = o(n)$ by Markov's inequality.
+At every good pair $(i, l)$ and every $1 \le j \le g$, the difference $\Delta_{j, il} := X_{j, il} - X'_{j, il}$ with an independent copy satisfies
+\[
+ \E\bigl[|\Delta_{j, il}|^2 \ind_{\{|\Delta_{j, il}| \le 2 \eta_n\}}\bigr]
+ \ge 2 \Pb(|X_{j, il}| \le \eta_n) \E\bigl[|X_{j, il}|^2 \ind_{\{|X_{j, il}| \le \eta_n\}}\bigr] - 2\bigl|\E[X_{j, il} \ind_{\{|X_{j, il}| \le \eta_n\}}]\bigr|^2
+ \ge \frac{1}{n}
+\]
+for all sufficiently large $n$.
+
+\emph{Proof of (1).}
+We first derive the elementary Esseen anti-concentration inequality for any sum $S = \sum_{m=1}^k Z_m$ of independent real random variables with independent symmetrizations $\Delta_m := Z_m - Z'_m$ and $r > 0$.
+Set $D := \sum_{m=1}^k \E[\min(1, (\Delta_m / r)^2)] = D_0 + D_1$, where $D_0 := \sum_m \E[(\Delta_m / r)^2 \ind_{\{|\Delta_m| \le r\}}]$ and $D_1 := \sum_m \Pb(|\Delta_m| > r)$.
+Using the triangular kernel $\varphi(t) := (1 - |t|)_+$ on $[-1, 1]$, whose Fourier transform is $\int_{-1}^1 (1 - |t|) e^{\mathrm i t x} \dd t = \frac{2(1 - \cos x)}{x^2} \ge \frac{1}{2} \ind_{[-1, 1]}(x)$, we obtain for every $x_0 \in \R$
+\[
+ \Pb(|S - x_0| \le r)
+ \le 2 \int_{-1}^1 (1 - |t|) \bigl|\E[e^{\mathrm i t S / r}]\bigr| \dd t
+ \le 2 \int_{-1}^1 (1 - |t|) e^{-\psi_0(t) - \psi_1(t)} \dd t,
+\]
+where $\psi_0(t) := \frac{1}{2} \sum_m \E[(1 - \cos(t \Delta_m / r)) \ind_{\{|\Delta_m| \le r\}}]$ and $\psi_1(t) := \frac{1}{2} \sum_m \E[(1 - \cos(t \Delta_m / r)) \ind_{\{|\Delta_m| > r\}}]$ (using $|\E[e^{\mathrm i t Z_m / r}]|^2 = \E[\cos(t \Delta_m / r)] \le e^{-\E[1 - \cos(t \Delta_m / r)]}$).
+If $D_0 \ge D / 2$, then $1 - \cos y \ge y^2 / 3$ for $|y| \le 1$ gives $\psi_0(t) \ge D_0 t^2 / 6$ on $[-1, 1]$, so the integral is at most $2 \int_{\R} e^{-D_0 t^2 / 6} \dd t \le C / \sqrt D$.
+If $D_1 \ge D / 2 > 0$, dropping $\psi_0 \ge 0$ identifies $e^{-\psi_1(t)} = \E[e^{\mathrm i t Y}]$ for the compound Poisson variable $Y := \sum_{a=1}^N \xi_a$, where $N \sim \operatorname{Poisson}(D_1 / 2)$ and the steps $\xi_a$ are i.i.d.\ symmetric with $|\xi_a| > 1$ almost surely.
+By Fubini, $2 \int_{-1}^1 (1 - |t|) e^{-\psi_1(t)} \dd t = 2 \E\bigl[\frac{2(1 - \cos Y)}{Y^2}\bigr] \le \sum_{m \in \Z} \frac{16}{1 + m^2} \Pb(Y \in [2m - 1, 2m + 1])$.
+Conditioning on $N$ and $|\xi_1|, \ldots, |\xi_N| > 1$, the signs $\varepsilon_a = \pm 1$ are independent Rademacher variables; flipping any sign changes $Y = \sum_{a=1}^N \varepsilon_a |\xi_a|$ by $2|\xi_a| > 2$, so for each $m \in \Z$ the sign vectors yielding $Y \in [2m - 1, 2m + 1]$ form an antichain in $\{0, 1\}^N$.
+By Sperner's theorem (summing $\binom{N}{|A|}^{-1}$ over maximal chains), any antichain has size at most $\binom{N}{\lfloor N / 2 \rfloor} \le 2^{N+1} / \sqrt{N + 1}$, whence $\Pb(Y \in [2m - 1, 2m + 1] \mid N) \le 2 / \sqrt{N + 1}$ and therefore $\Pb(Y \in [2m - 1, 2m + 1]) \le 2 (\E[(N + 1)^{-1}])^{1/2} = 2((1 - e^{-D_1/2})/(D_1/2))^{1/2} \le 4 / \sqrt D$.
+Summing over $m \in \Z$ gives $\Pb(|S - x_0| \le r) \le C / \sqrt D$ in all cases.
+For a sum of independent complex variables $Z_m$, since $\min(1, |\Delta_m|^2 / r^2) \le \min(1, 2(\Rea \Delta_m)^2 / r^2) + \min(1, 2(\Ima \Delta_m)^2 / r^2)$, applying the real bound to the part carrying at least half the sum gives $\Pb(|S - z_0| \le r) \le C / \sqrt{\sum_m \E[\min(1, |\Delta_m|^2 / r^2)]}$.
+
+Now take $i \in G_{\mathrm{row}}$ and $c \in \C^n$ with at least $\theta n$ off-diagonal coordinates satisfying $|c_l| \ge a$.
+Set $r := \sqrt{u^2 + 4\eta_n^2} \, a$.
+For each of the at least $\theta n / 2$ good pairs $(i, l)$ with $|c_l| \ge a$, on $\{|\Delta_{j, il}| \le 2\eta_n\}$ we have $\min(1, |c_l \Delta_{j, il}|^2 / r^2) \ge |\Delta_{j, il}|^2 / (u^2 + 4\eta_n^2)$ (checking both $|c_l \Delta_{j, il}| \le r$ and $> r$), so its expectation is at least $n^{-1}(u^2 + 4\eta_n^2)^{-1}$.
+Summing yields $D \ge \frac{\theta}{2(u^2 + 4\eta_n^2)}$, proving \eqref{eq:row-anti}.
+For the projection bound, draw an independent standard complex Gaussian vector $\zeta \in \C^P$: for every $l \in P'$ with $Q_{ll} \ge a^2$, we have $\Pb(|(Q \zeta)_l| < a \sqrt u) = 1 - e^{-u Q_{ll} / a^2} \le u$, so Markov's inequality implies that at least $\theta n / 2$ coordinates of $\pi_{P'} Q \zeta$ have modulus at least $a \sqrt u$ outside probability $2u$.
+Conditioning on $\zeta$ and applying \eqref{eq:row-anti} on $P'$ at radius $u a$ (with $a' = a \sqrt u$ and $u' = \sqrt u$) bounds $\Pb(|(X_{j, i, P'} \pi_{P'} Q - v) \zeta| \le u a)$ by $2u + C_\theta(\sqrt u + \eta_n)$, while conditionally on $\|X_{j, i, P'} \pi_{P'} Q - v\| \le u a$ we have $\Pb(|(X_{j, i, P'} \pi_{P'} Q - v) \zeta| \le u a) \ge 1 - e^{-1}$, proving the projection inequality (and the same Gaussian test applies to vector-valued sums $\sum_{l \in P'} X_{j, il} w_l$ with $\ge c n$ vectors $w_l$ of norm $\ge b'$).
+
+For the adaptive exterior-power bound on $T_0$, choose $K_0$ large enough that $\Pb(\|T_0\| > K_0) \le p_0 / 2$ by $\E[\|T_0\|_{\HS}^2] = O_{\mathcal K}(1)$, and let $p := \Pb(s_{\min}(T_0) \le u,\ \|T_0\| \le K_0)$.
+On this event $\|\bigwedge^q T_0\| \le K_0^{q - 1} u$.
+Choose $q$ disjoint subsets $P_1, \ldots, P_q \subset P'$, each of size $\lfloor \beta n / (4q) \rfloor$, uniformly at random independently of the row entries on $P'$, and resample the row entries on each $P_r$ with an independent copy.
+For any fixed $P_1, \ldots, P_q$, successive Cauchy--Schwarz on the $q$ independent resamplings and Jensen on the rest imply that the event holds at all $2^q$ vertices of the resulting hypercube with probability at least $p^{2^q}$.
+Let $T_r$ ($1 \le r \le q$) denote the difference map on $P_r$ (composed with $Q$); the alternating difference of $\bigwedge^q T_0$ at an orthonormal basis $e_1, \ldots, e_q$ of $\C^q$ is $\sum_{\sigma \in \mathfrak S_q} T_{\sigma(1)} e_1 \wedge \cdots \wedge T_{\sigma(q)} e_q$, whose norm on the hypercube event is at most $2^q K_0^{q - 1} u$.
+For $0 \le r \le q$, let $H_r$ be the maximum norm over $r$-element subsets of $\{1, \ldots, q\}$ of the corresponding mixed wedge of $T_1, \ldots, T_r$, with $H_0 := 1$.
+Expose $(P_r, T_r)$ sequentially for $r = 1, \ldots, q$: given $T_1, \ldots, T_{r - 1}$ with $H_{r - 1} > 0$, let $F := \sum_{m < r} \ran T_m$ (so $\dim F \le q^2$), pick a maximizing $(r - 1)$-subset and adjoin one remaining basis vector, project the resulting $r$-wedge to $\bigwedge^{r-1} F \otimes F^\perp$, and contract the first $r - 1$ factors against a unit functional attaining $H_{r - 1}$.
+This produces $\pi_{F^\perp} T_r a$ for a vector $a$ measurable in the past with $\|a\| \ge H_{r - 1}$ and norm bounded above by $H_r$.
+At least $3 \beta n / 4$ sites $l \in P' \setminus \bigcup_{m < r} P_m$ satisfy $\max_j \|\pi_{F^\perp} Q(e_l \otimes A_j^* a / \|a\|)\| \ge b_0$; by hypergeometric concentration, $P_r$ captures a fixed positive fraction of $n$ such sites in one color outside probability $o(1)$, and conditioning on the resampled copy in $T_r$ and applying the vector Gaussian anti-concentration bound above gives $\Pb(H_r \le v b_0 H_{r - 1} \mid \text{past}) \le C_\beta (\sqrt v + \eta_n) + o(1)$.
+Choosing $v > 0$ small and $n$ large makes the sum of these $q$ failure probabilities less than $(p_0 / 2)^{2^q}$, whence $2^q K_0^{q - 1} u < (v b_0)^q$ forces $p < p_0 / 2$ and $\Pb(s_{\min}(T_0) \le u) \le p_0$.
+
+\emph{Proof of (2).}
+Fix $1 \le j \le g$ and split $X_j = T^{(+)} + T^{(-)}$ into its strict upper and strict lower triangles; the rows within each triangle $T$ are independent.
+For $K' > 0$, let $\Psi := \sup_{\|y\| \le 1} \frac{1}{n} \sum_{i=1}^n \min(1, \sqrt n |\Rea(T y)_i| / K')$.
+For each fixed $y$, Markov and the row variance give $\frac{1}{n} \sum_{i=1}^n \E[\min(1, \sqrt n |\Rea(T y)_i| / K')] \le 1 / K'$.
+Symmetrizing the centered empirical process with an independent copy $T'$ and independent Rademacher signs $\varepsilon_i = \pm 1$, and applying Rademacher contraction for the $1$-Lipschitz function $t \mapsto \min(1, |t|)$, yields
+\[
+ \E[\Psi] \le \frac{1}{K'} + \frac{4}{K' \sqrt n} \E\Bigl[\sup_{\|y\| \le 1} \Bigl|\Rea \sum_{i=1}^n \varepsilon_i (T y)_i\Bigr|\Bigr]
+ \le \frac{1}{K'} + \frac{4}{K' \sqrt n} \E[\|T^* \varepsilon\|]
+ \le \frac{5}{K'},
+\]
+since $\E[\|T^* \varepsilon\|^2] = \E[\|T\|_{\HS}^2] \le n$.
+Changing one row of $T$ changes $\Psi$ by at most $1/n$, so McDiarmid's inequality \cite[Theorem 1]{War16} bounds $\Pb(\Psi > 5 / K' + \tau / 16)$ by $e^{-c_\tau n}$.
+Taking $K'$ large and combining the real and imaginary parts of $T^{(+)}$ and $T^{(-)}$ proves (2).
+
+\emph{Proof of (3).}
+Suppose (3) failed along a subsequence of sizes $n_k$, good rows $i_k \in I_k \cap G_{\mathrm{row}}$, subsets $J_k$, capped vectors $w^{(k)}$, and bounded maps $\mathcal A_j^{(k)}$.
+Passing to a further subsequence, the $2p \times 2p$ real covariance matrices $\Sigma_k$ of $Z_{i_k}$ converge to a positive semidefinite matrix $\Sigma$.
+For every $u \in \R^{2p}$, write $\langle u, Z_{i_k} \rangle = \sum_{j=1}^g \sum_{l \in J_k} \xi_{k, j, l}$ as a sum of independent centered real random variables with $|\xi_{k, j, l}| \le C_{L, M, p} |u| |X_{j, i_k l}|$.
+If $u^\T \Sigma u = 0$, then $\langle u, Z_{i_k} \rangle \rightarrow 0$ in $L^2$.
+If $u^\T \Sigma u > 0$, then because $i_k \in G_{\mathrm{row}}$ has only $o(n_k)$ bad pairs, the sum of truncated second moments $\sum_{j, l} \E[\xi_{k, j, l}^2 \ind_{\{|\xi_{k, j, l}| > \delta\}}]$ tends to $0$ for every $\delta > 0$.
+Replacing $\xi_{k, j, l}$ one at a time by independent centered Gaussians of matching variances against any $\varphi \in C_b^3(\R)$ matches the first two Taylor terms and yields total error at most $\frac{1}{6}\|\varphi'''\|_\infty \delta + o(1)$ as $k \rightarrow \infty$, proving $\langle u, Z_{i_k} \rangle \Rightarrow \mathcal N(0, u^\T \Sigma u)$ by Cram\'{e}r--Wold.
+Thus both $Z_{i_k}$ and $G_{i_k}$ converge in distribution to $\mathcal N(0, \Sigma)$.
+Partitioning a large box in $\R^{2p}$ (carrying mass at least $1 - \rho_0 / 4$ under $\mathcal N(0, \Sigma)$) into finitely many cells of diameter at most $\varepsilon$ with $\mathcal N(0, \Sigma)$-null boundaries, and coupling the common probability mass in each cell identically while coupling the remainder arbitrarily, gives $\Pb(\|Z_{i_k} - G_{i_k}\| > \varepsilon) \le \rho_0$ for large $k$, a contradiction.
+
+\emph{Proof of (4).}
+Condition on all data outside the edges from $I$ to $J \cup E$.
+For any fixed $u \in \mathcal V$ with $\#\{l \in J : \max_j \|u_{j, l}\| \ge a_0 / (2 \sqrt n)\} \ge \theta_0 n$, some color $j$ and channel coordinate have at least $\theta_0 n / (gq)$ entries of modulus at least $a_0 / (2 \sqrt{q n})$; conditioning on all other summands, \eqref{eq:row-anti} implies that for every good row $i \in I \cap G_{\mathrm{row}}$, the probability that all $2q$ real and imaginary coordinates of $\sum_{j, l} X_{j, il} u_{j, l}$ have modulus at most $2 h_0 / \sqrt n$ is at most any prescribed $p > 0$ once $h_0$ is small and $n$ is large.
+Fix a large integer $L \ge 2$ and test a countable dense set of $u \in \mathcal V$ at the relaxed thresholds $a_0 / 2$ and $2 h_0 / \sqrt n$.
+Any witness to the bad event yields a first dense witness $u$ passing the coordinate tests on at least $|I| / 3$ good rows of $I$.
+Draw $L - 1$ independent copies of the edges from $I$ to $J \cup E$; taking $p < 1 / (2 L)$, Markov's inequality implies that conditionally on $u$, the total number of passing good rows across all $L$ copies is at most $2 |I|$ with probability at least $1/2$.
+Because the $L$ copies in each row are exchangeable and independent across rows, for any fixed indicator pattern having at most $2 |I|$ successes in total, the probability that at least $|I| / 3$ successes land in the original copy is at most $\binom{2|I|}{\lceil |I|/3 \rceil} L^{-\lceil |I|/3 \rceil}$.
+On the other hand, as $u$ varies in the $2\gamma n$-real-dimensional space $\mathcal V$, the linear coordinate inequalities define at most $4 q L n$ hyperplanes in $\R^{2\gamma n}$ (clearing boundary equalities by an arbitrarily small contraction of $u$, since $2 h_0 / \sqrt n > 0$), which partition $\R^{2\gamma n}$ into at most $\sum_{a \le 2\gamma n} \binom{4 q L n}{a}$ sign patterns.
+Choosing $L$ large so the permutation probability is at most $e^{-(\alpha_0 + 2) n}$, then $\gamma$ small so the pattern count is at most $e^n$, and finally $h_0$ small so $p < 1 / (2L)$, proves (4).
+
+\emph{Proof of (5).}
+Set $p := q d$ and identify $M_{q, d}(\C)$ with $\C^p$ via the Hilbert--Schmidt inner product, writing $\mathcal A_j(Y) := A_j Y$ for left multiplication ($0 \le j \le g$).
+When $p = 1$, the normalization $\sum_{i \notin F} |Y_i|^2 = 1$ rules out $\lambda_{\min} \le \kappa < 1$.
+Assume $p \ge 2$.
+Setting $Q_0 := d^{-1} \sum_{i \notin F} \operatorname{vec}(Y_i)\operatorname{vec}(Y_i)^*$ gives $\Tr Q_0 = 1$ and $\sum_{i \notin F} \|Y_i v / \sqrt d\|^2 = 1/d$ for every unit $v \in \C^d$.
+Fix a large integer $H$, put $\eta_1 := 1 / (4 p d)$, and define $\eta_{r + 1} := c_* \eta_r / H^2$ for $1 \le r < p$ with small $c_* > 0$.
+If $\kappa < \eta_p$, choose $1 \le r < p$ with $\lambda_r^\downarrow(Q_0) \ge \eta_r$ and $\lambda_{r + 1}^\downarrow(Q_0) < \eta_{r + 1}$, and let $E \subset M_{q, d}(\C)$ be the leading $r$-dimensional eigenspace of $Q_0$.
+Since $Q_0 \preceq \pi_E + \eta_{r + 1} I_p$ and $\eta_{r + 1} \le 1 / (4 p d)$, any orthonormal basis $\mathcal B_E$ of $E$ satisfies $\sum_{B \in \mathcal B_E} \|B v\|^2 \ge 1 / (2d)$ for every unit $v \in \C^d$; by Lemma~\ref{lem:strict-algebra}(3), the $(r + 1)$-st largest eigenvalue of $\mathcal A_0 \pi_E \mathcal A_0^* + \Phi(\pi_E)$ (where $\Phi(Q) := \sum_{j=1}^g \mathcal A_j Q \mathcal A_j^*$) is bounded below by a constant $\kappa_0 > 0$ uniform over $\mathcal K$.
+
+Partition $F^c$ into $H$ groups of size at most $\lceil n / H \rceil$; by Carath\'{e}odory's theorem in the $p^2$-real-dimensional space of Hermitian matrices, some union $J$ of at most $p^2 + 1$ groups satisfies $Q_J := d^{-1} \sum_{i \in J} \operatorname{vec}(Y_i)\operatorname{vec}(Y_i)^* \succeq Q_0 / H \succeq (\eta_r / H) \pi_E$.
+Set $I := J^c$, so $F \subseteq I$.
+Fix $F, J$ and choose $\epsilon$-nets ($\epsilon := c_0 \eta_r / H$) for the compact Grassmannian of admissible $r$-planes and for the $L / \sqrt n$-capped unit ball of cross arrays on $J$ (total cardinality at most $(C / \epsilon)^{C_p (1 + |J|)}$); let $E'$ and $w = (w_l)_{l \in J}$ be the net centers approximating $E$ and $Y|_J / \sqrt d$, so $Q_w := \sum_{l \in J} w_l w_l^* \succeq (\eta_r / H) \pi_{E'} - 3 \epsilon I_p$.
+
+Freeze the principal arrays $(X_{j, I, I})$.
+By Proposition~\ref{prop:weak-singular}(2), outside probability $O(e^{-c n})$ each $X_{j, I, I}$ has at most $n / (100 g p)$ singular values above $3$.
+For each fixed subset $R \subseteq I$ with $|R| \le 4 \tau n$, let $P$ be the orthogonal projection on $\C^I \otimes \C^p$ perpendicular to: (i) the image of $\C^I \otimes E'$ under $M_{I, I}^\circ := I_I \otimes \mathcal A_0 + \sum_{j=1}^g X_{j, I, I} \otimes \mathcal A_j$; (ii) the image of all columns on $F$ under $M_{I, I}^\circ$ and all ranges of $X_{j, I, F} \otimes I_p$; (iii) all output coordinates on $F \cup R$; and (iv) the tensor products with $\C^p$ of the left singular spaces of $X_{j, I, I}$ above $3$.
+The rank removed is at most $r |I| + p((g + 2)\delta + 4\tau) n + n / 100$.
+For $\delta, \tau$ small and $H$ large, the $(r + 1)$-st eigenvalue bound $\kappa_0$ implies $\Tr(P(I_I \otimes (\mathcal A_0 \pi_{E'} \mathcal A_0^* + \Phi(\pi_{E'})))) \ge 2 c_1 n$.
+Because $P$ annihilates $M_{I, I}^\circ(\C^I \otimes E')$ and all singular directions of $X_{j, I, I}$ above $3$, we have
+\[
+ P(I_I \otimes \mathcal A_0 \pi_{E'}) = -\sum_{j=1}^g P(X_{j, I, I}^{\mathrm{low}} \otimes \mathcal A_j \pi_{E'}),
+\]
+where $\|X_{j, I, I}^{\mathrm{low}}\| \le 3$; taking squared Hilbert--Schmidt norms shows that the drift trace is at most $9 g$ times the noise trace, whence $\Tr(P(I_I \otimes \Phi(\pi_{E'}))) \ge c_2 n$.
+Consequently $P(I_I \otimes \Phi(Q_w)) P$ has at least $c_3 n$ eigenvalues at least $c_4 \eta_r / H$ for small $c_0$.
+
+By (3), couple the independent cross rows $Z_i = \sqrt n \sum_{j=1}^g \sum_{l \in J} X_{j, il} \mathcal A_j w_l$ ($i \in I$) with matching realified Gaussians $G_i$.
+Adding the real covariance $\Sigma$ of $P G$ to its conjugate under multiplication by $\mathrm i$ yields the realification of $P(I_I \otimes \Phi(Q_w)) P$, so $\Sigma$ has at least $c_3 n / 2$ eigenvalues at least $c_4 \eta_r / (2 H)$, giving $\Pb(\|P G\| \le c_5 \sqrt{n \eta_r / H}) \le e^{-c_6 n}$ with $c_5, c_6 > 0$ independent of $H, L, \delta, \tau, r$.
+Erasing the $o(n)$ bad rows, at most $\tau n$ coupling failures (probability $\le e^{-n}$ by binomial concentration for small failure probability per good row), and at most $\tau n$ leakage rows for replacing $Y|_J / \sqrt d$ by $w$ (by (2)) fits inside some $R$ of size at most $4 \tau n$.
+On the remaining rows, $P M_{I, I}^\circ$ annihilates all $V_j$ terms and all $F$ columns, has bounded norm, and leaves residual at most $C(\sqrt{p \eta_{r+1}} + \epsilon)$ from $Y|_I / \sqrt d$; hence $\|P G\| / \sqrt n \le \kappa + C(\sqrt{p \eta_{r + 1}} + \epsilon) + C_\tau \epsilon + c_5 \sqrt{\eta_r / H} / 8 < c_5 \sqrt{\eta_r / H}$ for $c_0, c_*$ small, $H$ large, and $\kappa$ small.
+Choosing $\delta, \tau$ small to pay for the choices of $F, R$, then $H$ large so the net cost $O((\log H) n / H)$ fits the exponent $c_6 n$, and finally taking $n$ large (after fixing $L$) proves (5).
+By Lemma~\ref{lem:strict-algebra}(1), the adjoint tuple $A^*$ is also strictly expanding, giving the adjoint assertion.
+\end{proof}
+
+We now prove the partial scalar recovery lemma over $\mathbb K / \C(z)$, which allows recovering an entire pencil vector (or matrix combination) up to a common small coordinate set and an algebraically controlled low-dimensional subspace from a single scalar observation on any positive fraction of ordinary sites.
+
+\begin{lemma}\label{lem:partial-recovery}
+Let $W^{(n)} = (W_1^{(n)}, \ldots, W_g^{(n)})$ satisfy Definition~\ref{def:wigner-array}, and let $A = (A_0, A_1, \ldots, A_g) \in M_q(\mathbb K)^{g+1}$ be strictly expanding on every sheet of $\mathcal X$ over $\Omega = \C \setminus F_0$ with at least one active noise coefficient.
+Form the $q$-fold block diagonal amplification $C_j := I_q \otimes A_j \in M_p(\mathbb K)$ ($p := q^2$, $0 \le j \le g$) and let $\phi_{\mathrm{tr}} \in \C^{1 \times p}$ be the trace row $\phi_{\mathrm{tr}}(x_1, \ldots, x_q) := \sum_{a=1}^q (x_a)_a$.
+Fix $0 < \eta < 1$ and $\alpha > 0$.
+After enlarging the finite base set $F_0$ (depending on $\eta$), on any compact set $E \subset \Omega$ the following holds: for every sufficiently small fixed $\theta > 0$ there exist $\delta > 0$ and $C < \infty$ such that almost surely eventually, simultaneously for every site set $T_* \subseteq \{1, \ldots, n\}$ with $|T_*| \le \delta n$ (putting $O := T_*^c$, $M^{(q)}(\omega) := I_O \otimes C_0(\omega) + \sum_{j=1}^g W_{j, O, O}^{(n)} \otimes C_j(\omega)$, and $\mathcal J_* := \sum_{j=1}^g \ran W_{j, O, T_*}^{(n)} \subseteq \C^O$), there exists a single site set $S \supseteq T_*$ with $|S| \le 2\theta n$ (which may also be required to contain any prescribed initial set of at most $\lfloor \theta n \rfloor / 2$ sites containing $T_*$ and all sites with $\max_j |W_{j, ii}^{(n)}| > 1$) such that for every $J \subseteq O$ with $|J| \ge \eta n$ and every subspace $U \subseteq \C^J$, there exists a level-independent subspace $U' \subseteq (\C^p)^O$ with $\dim U' \le C n^\alpha \dim U$ satisfying
+\begin{equation}\label{eq:partial-recovery}
+ \dist\bigl(x, (\C^p)^{S \cap O} + U'\bigr)
+ \le e^{C(\log n)^2} \Bigl(\dist\bigl(M^{(q)}(\omega) x, \mathcal J_* \otimes \C^p\bigr) + \dist\bigl((\phi_{\mathrm{tr}} x_i)_{i \in J}, U\bigr)\Bigr)
+\end{equation}
+simultaneously for all $\omega \in \pi^{-1}(E)$ and all $x \in (\C^p)^O$ (with subspaces on subsets extended by zero).
+In particular, restricting to the first copy $x = (y, 0, \ldots, 0) \in (\C^q)^O \oplus 0$ recovers any single-copy vector $y \in (\C^q)^O$ from its first-channel observation $(y_{i, 1})_{i \in J}$ with the same dimension bound and precision.
+\end{lemma}
+
+\begin{proof}
+Fix $0 < \rho < \min(\eta / 3, 1 / 4)$.
+The proof has four steps.
+
+\emph{Step 1: Constant-coefficient two-type system over $\mathbb K$.}
+We construct finite-dimensional complex inner product spaces $V, H, L$, constant complex linear maps $D, B_1, \ldots, B_g : V \rightarrow H$ and $T : V \rightarrow L$, and algebraic matrices $Y : \mathbb K^p \rightarrow V_{\mathbb K}$, $Z : \mathbb K^p \rightarrow H_{\mathbb K}$, $u \in L_{\mathbb K}$ satisfying
+\begin{equation}\label{eq:const-coeff-lift}
+ D Y = Z C_0, \qquad B_j Y = Z C_j \quad (1 \le j \le g), \qquad T Y = u \phi_{\mathrm{tr}},
+\end{equation}
+such that setting $K := \bigcap_{j=1}^g \ker B_j$, $V_0 := K^\perp$, $V_1 := \ker T$, $P_0 := \pi_{(D K)^\perp}$, and $P_1 := I_H$, we have $K \cap V_1 = 0$, $D|_K$ injective, $\pi_{V_0} Y$ left-invertible over $\mathbb K$, and for every pair of subspaces $E_0 \subseteq V_0$, $E_1 \subseteq V_1$ not both zero and every $v \in [\rho, 1 - \rho]$,
+\begin{equation}\label{eq:weighted-gain}
+ (1 - v)(\dim G_0 - \dim E_0) + v(\dim G_1 - \dim E_1) > 0,
+ \qquad
+ G_s := P_s\Bigl(D E_s + \sum_{j=1}^g B_j(E_0 + E_1)\Bigr).
+\end{equation}
+
+To construct these maps, let $\mathcal A := \mathbb K^{1 \times p}$ as a $\C$-vector space; for any finite-dimensional $\C$-subspace $Q \subset \mathcal A$, set $R(Q) := \{r \in \mathcal A : r C_j \in Q\ (0 \le j \le g)\}$ and $\partial Q := \dim_\C Q - \dim_\C R(Q)$.
+Because the combined coefficient image spans at regular points, $r \mapsto (r C_j)_{0 \le j \le g}$ is injective and $R(Q)$ is finite-dimensional.
+We claim $\partial Q \ge 0$.
+Indeed, choose $\C$-bases $a_1, \ldots, a_{m_1}$ of $R(Q)$ and $b_1, \ldots, b_{m_2}$ of $Q$, and write $a_\alpha C_j = \sum_{\beta=1}^{m_2} \Lambda_{\alpha \beta}^{(j)} b_\beta$ with constant matrices $\Lambda^{(j)} \in M_{m_1, m_2}(\C)$.
+Consider the bounded operator $\mathcal S := 1 \otimes (\Lambda^{(0)})^* + \sum_{j=1}^g s_j \otimes (\Lambda^{(j)})^* \in \M \otimes M_{m_2, m_1}(\C)$.
+For any $\zeta = (\zeta_1, \ldots, \zeta_{m_1})^\T \in L^2(\M, \tau)^{m_1}$ and every regular $\omega \in \mathcal X$ avoiding the poles of $a_\alpha, b_\beta, C_j$, direct substitution yields
+\[
+ \sum_{\beta=1}^{m_2} (\mathcal S \zeta)_\beta \otimes b_\beta(\omega)^*
+ = \Bigl(1 \otimes C_0(\omega)^* + \sum_{j=1}^g s_j \otimes C_j(\omega)^*\Bigr) \Bigl(\sum_{\alpha=1}^{m_1} \zeta_\alpha \otimes a_\alpha(\omega)^*\Bigr).
+\]
+If $\mathcal S \zeta = 0$, then Lemma~\ref{lem:strict-algebra}(1) and Lemma~\ref{lem:free-nonshrunk} force $\sum_{\alpha=1}^{m_1} \zeta_\alpha \otimes a_\alpha(\omega)^* = 0$ at every regular $\omega$; pairing with any $x \in L^2(\M, \tau)$ and using $\C$-linear independence of $a_1, \ldots, a_{m_1}$ gives $\zeta = 0$.
+By polar decomposition $\mathcal S = V_{\mathcal S} |\mathcal S|$ in the finite tracial algebra (zero-padding to square size $\max(m_1, m_2)$), $V_{\mathcal S}^* V_{\mathcal S} = I_{m_1}$ and $V_{\mathcal S} V_{\mathcal S}^* \le I_{m_2}$, so taking $\tau \otimes \Tr$ gives $m_1 \le m_2$, i.e., $\partial Q \ge 0$.
+Moreover $\partial(f Q) = \partial Q$ for every $f \in \mathbb K^\times$, and submodularity $\partial(Q + Q') + \partial(Q \cap Q') \le \partial Q + \partial Q'$ holds because $R(Q \cap Q') = R(Q) \cap R(Q')$ and $R(Q) + R(Q') \subseteq R(Q + Q')$.
+In a $\C(z)$-basis of $\mathcal A$ of size $s p$, clearing a common polynomial denominator $a_*(z)$ for all $C_j$ with numerator degree at most $d_*$ and taking rows of numerator degree at most $m$ with a common denominator covering any prescribed finite list shows $\min_{Q \supseteq \mathcal F} \partial Q \le s p d_*$.
+
+Let $b_* := \max_{U} \min_{Q \supseteq U \phi_{\mathrm{tr}}} \partial Q < \infty$ over finite-dimensional $\C$-subspaces $U \subset \mathbb K$, choose $U_* \ni 1$ achieving $b_*$, put $U' := U_* + z U_*$, and choose $Q_* \supseteq U' \phi_{\mathrm{tr}}$ of minimum dimension $h_* := \dim_\C Q_* > 0$ with $\partial Q_* = b_*$.
+For $m \ge 1$, put $Q_m := \sum_{i=0}^m z^i Q_*$ and $S_m := \sum_{i=0}^m z^i U' \phi_{\mathrm{tr}} \subseteq Q_m$.
+Inductively $\partial Q_m = b_*$ by submodularity, since $(Q_{i-1}) \cap (z^i Q_*) \supseteq z^i U_* \phi_{\mathrm{tr}}$ has boundary at least $b_*$.
+For any $W$ with $S_m \subseteq W \subseteq Q_m$, adjoining missing translates $z^i Q_*$ one by one intersects each translate in a proper subspace containing $z^i U' \phi_{\mathrm{tr}}$, which has boundary at least $b_* + 1$ by minimality of $Q_*$; thus $\partial W - b_* \ge (\dim_\C Q_m - \dim_\C W) / h_*$.
+Likewise, for any integer $t \ge 1$, if $m + 1 > t \dim_\C U_*$ and $W \subseteq Q_m$ has $\dim_\C S_m - \dim_\C(S_m \cap W) \le t$, there exists a nonzero polynomial $f(z)$ of degree at most $m$ with $f U_* \phi_{\mathrm{tr}} \subseteq W$, giving $\partial W \ge b_*$.
+
+Let $Q_\infty := \spn_{\C(z)} Q_*$ and $R_\infty := \spn_{\C(z)} \bigcup_m R(Q_m)$.
+The same tracial polar-decomposition argument over $\C(z)$ (specializing a $\C(z)$-basis of $R_\infty$ and $Q_\infty$ at one generic $z_0 \in \Omega$ where the $s$-sheet evaluations remain independent) gives $\dim_{\C(z)} R_\infty \le r_0 := \dim_{\C(z)} Q_\infty$.
+On the other hand, $\dim_\C Q_m = r_0(m + 1) + O(1)$, $\dim_\C R(Q_m) = \dim_\C Q_m - b_*$, and solving $\sum_{j=0}^g C_j H_j = I_p$ over $\mathbb K$ yields $\dim_\C R(Q_m) \le (m + O(1)) \dim_{\C(z)} R_\infty$, forcing $\dim_{\C(z)} R_\infty = r_0$.
+Specializing at a generic $z_0 \in \Omega$ gives equal-dimensional subspaces $R_\infty(z_0), Q_\infty(z_0) \subseteq \bigoplus_{\omega \mid z_0} \C^{1 \times p}$ with $R_\infty(z_0) C_j(z_0) \subseteq Q_\infty(z_0)$ and the diagonal copy of $\phi_{\mathrm{tr}}$ in $Q_\infty(z_0)$.
+On a single sheet, transposing each block of a row in $\C^{1 \times q^2}$ identifies right multiplication by $I_q \otimes A_j(\omega)$ with left multiplication on $M_q(\C)$ by $A_j(\omega)^\T$, sending $\phi_{\mathrm{tr}}$ to $I_q$; by Lemma~\ref{lem:strict-algebra}(1) and (3), dimension equality forces the subspace to consist of all matrices with rows in a fixed row space, on which the noise images alone already span the entire subspace, and containing $I_q$ forces it to be all of $M_q(\C)$.
+Inducting over the $s$ sheets via projection to one sheet and restriction to its kernel shows $\sum_{j=1}^g R_\infty C_j = Q_\infty$ and $\spn_{\mathbb K} Q_\infty = \mathcal A$.
+Hence $N_m := \sum_{j=1}^g R(Q_m) C_j$ satisfies $\dim_\C Q_m - \dim_\C N_m \le c_0$ and $\spn_{\mathbb K} N_m = \mathcal A$ for all $m \ge m_0$ and a fixed $c_0$.
+
+Take $V := Q_m^*$, $H := R(Q_m)^*$, $L := S_m^*$ (with arbitrary inner products), let $D, B_j : V \rightarrow H$ be the duals of right multiplication by $C_0, C_j$, let $T : V \rightarrow L$ be restriction to $S_m$, and define $Y, Z$ by evaluation $r \mapsto r x$ and $u(f \phi_{\mathrm{tr}}) := f$.
+Then \eqref{eq:const-coeff-lift} holds, $K = N_m^\perp$ has $\dim K \le c_0$, and $\spn_{\mathbb K} N_m = \mathcal A$ implies that $\pi_{V_0} Y$ is injective over $\mathbb K$, hence left-invertible over $\mathbb K$.
+For any $E \subseteq V$ with annihilator $W := E^\perp \subseteq Q_m$, the annihilator of $D E + \sum_j B_j E$ is $R(W)$, so $a(E) := \dim(D E + \sum_j B_j E) - \dim E = \partial W - b_* \ge -b_*$; moreover $a(E) \ge \dim E / h_*$ for $E \subseteq V_1$, and $a(E) \ge 0$ whenever $\dim T E \le t$ and $m + 1 > t \dim_\C U_*$.
+In particular $K \cap V_1 = 0$ and $D|_K$ is injective once $t \ge \max(1, c_0)$.
+For $E_0 \subseteq V_0$, $E_1 \subseteq V_1$ not both zero, setting $U_E := E_0 + K$, $e_s := \dim E_s$, and $d_s := \dim G_s - e_s$ yields $d_0 \ge a(U_E)$ (since $P_0$ removes precisely $D K$ from $D U_E + \sum_j B_j U_E$) and $d_1 \ge \max(e_1 / h_*, e_0 / g - e_1) \ge e_0 / (g(h_* + 1))$ (since the combined noise map is injective on $E_0$).
+Choosing $t > c_0 + g(h_* + 1) b_* / \rho$ and then fixing $m \ge m_0$ with $m + 1 > t \dim_\C U_*$ ensures that either $\dim U_E \le t$ (giving $d_0 \ge 0$ and $d_1 > 0$) or $\dim U_E > t$ (giving $\rho d_1 > b_*$ and $d_0 \ge -b_*$), proving \eqref{eq:weighted-gain}.
+Enlarge $F_0$ by the finitely many poles of $Y, Z, u$, of a left inverse of $\pi_{V_0} Y$, and of the inverse of $\sum_{j=1}^g C_j^* C_j$.
+
+\emph{Step 2: Two-type rectangular test with free omitted columns.}
+For any $T_* \subseteq \{1, \ldots, n\}$ with $|T_*| \le \delta n$ ($O := T_*^c$) and any $J \subseteq O$ with $|J| = \lceil \rho n \rceil$, put $s(i) := 1$ on $J$ and $s(i) := 0$ on $O \setminus J$, admit inputs $v_i \in V_0$ on $O \setminus J$, $v_i \in V$ on $J$, and free columns $f_{j, l} \in H$ ($1 \le j \le g$, $l \in T_*$), and define the linear map
+\[
+ \mathcal A_{T_*, J}(v, f) := \biggl(\Bigl(P_{s(i)}\Bigl(D v_i + \sum_{j=1}^g \sum_{l \in O} W_{j, il}^{(n)} B_j v_l + \sum_{j=1}^g \sum_{l \in T_*} W_{j, il}^{(n)} f_{j, l}\Bigr)\Bigr)_{i \in O},\ (T v_i)_{i \in J}\biggr).
+\]
+We claim that for any fixed $\theta_1 > 0$, if $\delta > 0$ is sufficiently small, then outside exponentially small probability, simultaneously for all admissible $(T_*, J)$, there exist $R \subseteq O$ with $|R| \le \theta_1 n$ and a linear map $L_J$ with $\|L_J\| \le n^2$ such that $v_{O \setminus R} = L_J \mathcal A_{T_*, J}(v, f)$ for all $(v, f)$.
+
+First we prove that for small enough $c_1 > 0$, simultaneously for all $(T_*, J)$, $\#\{i \in O : \|v_i\| \ge 1\} \ge \theta_1 n / 8$ implies $\|\mathcal A_{T_*, J}(v, f)\| \ge c_1 \sqrt n$.
+Indeed, suppose the opposite with $c_1$ small, and let $F_0' \subset O$ be the $\lfloor \delta_1 n \rfloor$ largest sites of $v$ on $O$ ($\delta_1 < \theta_1 / 16$) with minimum norm $a \ge 1$ on $F_0'$.
+Because $\bigcap_j \ker B_j \cap \ker T = 0$, at least $\delta_1 n / 2$ sites in $F_0'$ have $\max_j \|B_j v_l\| \ge c_0 a$ (for small $c_1$).
+Taking $\lfloor \rho n / 4 \rfloor$ rows $I_1 \subset J \setminus F_0'$ and applying Lemma~\ref{lem:cross-row}(4) to the arrays $u_{j, l} := B_j v_l / (a \sqrt n)$ on $F_0'$ and $u_{j, l} := f_{j, l} / (a \sqrt n)$ on $T_*$ (dimension $\le (\delta_1 \dim V + g \delta \dim H) n$, exponent $\alpha_0 = 10$), together with uniform leakage Lemma~\ref{lem:cross-row}(2) and the diagonal count of Proposition~\ref{prop:weak-singular}(2), forces $\|v_{O \setminus F_0'}\| \ge b_1 \sqrt n \, a$ for fixed $b_1 > 0$.
+Rescaling by $\|v_{O \setminus F_0'}\|$ reduces to excluding, for fixed $M := 1 / b_1$ and small $a_* > 0$, any $(T_*, J)$, $F_0' \subseteq O$ with $|F_0'| \le \delta_1 n$, and $(v, f)$ satisfying $\|v_{O \setminus F_0'}\| = 1$, $\max_{i \in O \setminus F_0'} \|v_i\| \le M / \sqrt n$, and $\|\mathcal A_{T_*, J}(v, f)\| \le a_*$.
+
+To exclude this, set $F := F_0' \cup T_*$, define $\Pi_s := \pi_{E_s}$ and $C_s := P_s(D \Pi_s D^* + \sum_{j, t} B_j \Pi_t B_j^*) P_s$ for nonzero pairs $(E_0, E_1) \subseteq V_0 \times V_1$; compactness and \eqref{eq:weighted-gain} yield $\lambda, \zeta > 0$ such that the eigenvalue counts $d_s$ of $C_s$ at threshold $\lambda$ satisfy $(1 - v)(d_0 - \dim E_0) + v(d_1 - \dim E_1) \ge 4\zeta$ on $[\rho, 1 - \rho]$.
+Project $y_i := \pi_{V_{s(i)}} v_i$ on $F^c$ (so $\|v_{F^c} - y\| \le C a_*$), form the direct-sum covariance $Q = Q_0 \oplus Q_1$ of trace in $[1/2, 1]$, select a gap tier $(E_0, E_1)$ and a Carath\'{e}odory cross union $U_1 \subset F^c$ of size at most $(d_V^2 + 1) \lceil n / h_1 \rceil$, and approximate $E_0, E_1, v|_{U_1}$ on nets of mesh $\epsilon = c_0 \eta_r / h_1$ as in Lemma~\ref{lem:cross-row}(5).
+On $I_2 := U_1^c \supseteq F$, freeze $(X_{j, I_2, I_2})$, let $\mathcal P$ project orthogonally in $H^{I_2}$ off the old image of $\bigoplus_{i \in I_2} E'_{s(i)}$, the old images of all columns on $F_0'$ and all free columns $X_{j, I_2, T_*} \otimes I_H$ (costing at most $g \delta n \dim H$), all output coordinates on $F \cup R$ ($|R| \le 4\tau n$), and the high left singular spaces of $X_{j, I_2, I_2}$ above $3$.
+For $\delta_1, \delta, \tau$ small and $h_1$ large, the weighted surplus yields $\Tr(\mathcal P \bigoplus_{i \in I_2} C'_{s(i)}) \ge 2 \zeta \lambda n$, and annihilating the old image of $E'_0 \oplus E'_1$ bounds the drift trace by $9 g$ times the noise trace, leaving a linear noise-trace lower bound.
+Applying Lemma~\ref{lem:cross-row}(3) to couple the cross rows $Z_i = \sqrt n \sum_{j, l \in U_1} X_{j, il} B_j w_l$ with realified Gaussians $G_i$ (having failure probability $\le e^{-12 n}$ by the eigenvalue lower bound) and taking a union over all at most $2^{5 n}$ choices of $T_*, J, F_0', U_1, R$ and the nets yields the desired exponential exclusion.
+
+Now set $A := \mathcal A_{T_*, J}$ and consider $B := [A^\dagger,\ t \pi_{\ker A}]$ for $t > 0$, using the Moore--Penrose inverse $A^\dagger$, so $\|A B\|_{\HS}^2 \le C n$.
+If at least $\theta_1 n$ site blocks of the $v$-part of $B$ had Hilbert--Schmidt norm above $n$, applying $B$ to a standard complex Gaussian vector $\zeta$ would yield norm at least $n / 2$ on each such block with probability at least $9 / 32$ (by Paley--Zygmund on the squared norm, whose fourth moment is at most twice the squared mean), hence on at least $\theta_1 n / 8$ sites with fixed positive probability, forcing $\|A B \zeta\|^2 \ge c_1^2 n^3 / 4$ in contradiction to $\E[\|A B \zeta\|^2] \le C n$.
+Taking $t$ large enough that every nonzero site block of $t \pi_{\ker A}$ exceeds $n$ in Hilbert--Schmidt norm and letting $R \subseteq O$ be the fewer than $\theta_1 n$ exceptional sites gives $\pi_{O \setminus R} v = L_J A(v, f)$ with $\|L_J\| \le n^{3/2} \le n^2$.
+
+\emph{Step 3: Lift to a $J$-dependent exceptional set.}
+Given $J \subseteq O$ with $|J| \ge \eta n$, pass to a subset of size $\lceil \rho n \rceil$ (still denoted $J$) and restrict $U$ accordingly.
+For $x \in (\C^p)^O$, set $v_i := Y(\omega) x_i$ on $J$ and $v_i := \pi_{V_0} Y(\omega) x_i$ on $O \setminus J$ (which preserves $B_j v_i$ and leaves $P_0 D v_i = P_0 D Y(\omega) x_i$ unchanged), and choose $f_{j, l}$ on $T_*$ subtracting the $Z(\omega)$-image of a nearest vector in $\mathcal J_* \otimes \C^p$ to $M^{(q)}(\omega) x$.
+By \eqref{eq:const-coeff-lift}, $\dist(\mathcal A_{T_*, J}(v, f), 0 \oplus (U \otimes L)) \le C \epsilon$, where $\epsilon$ is the sum of the two distances on the right-hand side of \eqref{eq:partial-recovery}.
+Applying $L_J$, projecting by $\pi_{V_0}$ and the uniformly bounded left inverse of $\pi_{V_0} Y(\omega)$, and defining $V' \subseteq (\C^p)^O$ as the span of the images of $L_J(0 \oplus (U \otimes L))$ under a fixed basis of constant maps $V \rightarrow \C^p$ applied identically at every site of $O \setminus R$, gives $\dim V' \le C \dim U$ and
+\begin{equation}\label{eq:lift-R}
+ \dist\bigl(x, (\C^p)^R + V'\bigr) \le C n^2 \epsilon.
+\end{equation}
+
+\emph{Step 4: Common exceptional set $S$ and geometric reduction of $R \setminus S$.}
+Fix a large integer $a \ge 2$ (to be chosen depending only on $\alpha, q, g$) and then a small $\theta > 0$ depending on $a, q, g$, putting $m := \lfloor \theta n \rfloor$.
+Applying Lemma~\ref{lem:cross-row}(4) on $\lfloor n / 8 \rfloor$ exterior rows with exponent $\alpha_0 = 10$ shows that outside exponentially small probability, for every support $F_1$ of size at most $(a + 2) m$ and every scalar tuple $z = (z_1, \ldots, z_g)$ supported on $F_1$ with at least $m / (4a)$ sites of stacked norm at least $1/2$, we have $\|H_{F_1} z\|^2 \ge c' n$, where $H_{F_1} z := \sum_{j=1}^g W_{j, F_1^c, F_1}^{(n)} z_j$.
+Greedily enlarging any initial set of size at most $m / 2$ (containing $T_*$ and all sites with $\max_j |W_{j, ii}^{(n)}| > 1$) by disjoint sets $E_1 \subseteq S^c$ violating $\|H_{S \cup E_1} Z\|_{\HS}^2 \ge c l u_l(Z; E_1)^2$ ($1 \le l \le m$, $l \le |E_1| \le a l$, $u_l$ the $l$-th largest stacked site norm on $E_1$) must terminate before adding $m$ sites: otherwise combining normalized ($u_l = 1$) witnesses with independent standard complex Gaussian columns gives at least $m / a$ sites of expected squared norm at least $1$, each achieving norm at least $1/2$ with probability at least $9 / 32$, hence at least $m / (4a)$ large sites with fixed positive probability while the expected exterior squared output norm is at most $c (a + 1) m$, contradicting $\|H_{F_1} z\|^2 \ge c' n$ for small $c$.
+Thus there exists $S \supseteq T_*$ of size at most $2m$ (independent of $J, U$) satisfying $\|H_{F_1} Z\|_{\HS}^2 \ge c l u_l(Z; E_1)^2$ for all $E_1 \subseteq S^c$, $1 \le l \le m$, $l \le |E_1| \le a l$.
+
+Take $\theta_1 \le \theta$ in Step 2, start with $E_1 := R \setminus S$ and $V'$ from \eqref{eq:lift-R}, and iterate while $E_1 \ne \varnothing$: set $l := \lceil |E_1| / a \rceil \le m$, $F_1 := S \cup E_1$, $H_1 := H_{F_1}$, $P_H := H_1^\dagger$, and $Q_H := \pi_{\ker H_1}$.
+Applying the exterior bound to $[P_H, t Q_H]$ (for which $\|H_1 [P_H, t Q_H]\|_{\HS}^2 \le n$) with $t$ arbitrarily large yields a subset $E'_1 \subset E_1$ of size less than $l$ outside which $Q_H$ vanishes and $P_H$ has site blocks of Hilbert--Schmidt norm at most $\sqrt{n / (c l)}$, so $\pi_{E_1 \setminus E'_1} z = \pi_{E_1 \setminus E'_1} P_H H_1 z$ with restricted norm at most $n / \sqrt c$.
+Setting $z_{j, i} := C_j(\omega) x_i$ on $F_1 \cap O$ and choosing $z_{j, i}$ on $T_*$ to subtract the nearest vector in $\mathcal J_* \otimes \C^p$ to $M^{(q)}(\omega) x$, the equation on $F_1^c$ shows that $(H_1 \otimes I_p) z$ lies within $C (1 + n^3) \epsilon'$ of the subspace $\mathcal W := \sum_{j=0}^g \sum_{u, v = 1}^p (X_j^{(F_1^c)} \otimes e_{uv}) (V'|_{F_1^c})$ (where $X_0^{(F_1^c)} := I_{F_1^c}$, $X_j^{(F_1^c)} := W_{j, F_1^c, F_1^c}^{(n)}$, and $\|X_j^{(F_1^c)}\| \le n^2 + 1$ eventually by Proposition~\ref{prop:weak-singular}(2) and inclusion of large diagonals in $S$).
+Applying $\pi_{E_1 \setminus E'_1} P_H \otimes I_p$ to $\mathcal W$, taking the span of images under constant maps $(\C^p)^g \rightarrow \C^p$ (which include a uniformly bounded left inverse of $u \mapsto (C_j(\omega) u)_{j=1}^g$ on $E$), and adding $V'|_{F_1^c}$ replaces $E_1$ by $E'_1$ at precision cost $C (1 + n)^4$ and dimension multiplier $C_0 := 1 + g(g + 1) p^4$ independent of $a$.
+After at most $1 + \log_a n$ steps, $E_1$ becomes empty; choosing $a$ with $\log_a C_0 \le \alpha$ before fixing $\theta$ yields \eqref{eq:partial-recovery}.
+\end{proof}
+
+\subsection{Ordinary site selection, logarithmic singular tails, and linear visibility}\label{subsec:ordinary-sites}
+
+We now construct the level- and coefficient-independent ordinary site set $O = T_0^c$ and establish its recurrence, simultaneous linear visibility, and logarithmic singular tail beyond $h = \lceil 400 q^2 \log n \rceil$.
+
+\begin{proposition}\label{prop:ordinary-sites}
+Let $W^{(n)} = (W_1^{(n)}, \ldots, W_g^{(n)})$ satisfy Definition~\ref{def:wigner-array} under an arbitrary coupling across sizes, and set $b := \log n$.
+There exist a deterministic initial interval $I_0 := \{1, \ldots, \lfloor \sigma_n n \rfloor\}$ with $\sigma_n \downarrow 0$ and a measurable random site set $T_0 \subseteq \{1, \ldots, n\}$ determined solely by the diagonals of $W^{(n)}$ and the edges touching $I_0$ (containing all sites with $\max_{1 \le j \le g} |W_{j, ii}^{(n)}| > 1$ and any prescribed fixed initial interval) such that outside probability $O(n^{-B})$ for every fixed $B > 0$, we have $|T_0| \le 2 m_n$ for a deterministic sequence $m_n \rightarrow \infty$ with $m_n = o(n)$ (so $|I_0| + |T_0| = o(n)$), and the two-range exterior estimate
+\begin{equation}\label{eq:two-range-ext}
+ \sum_{j=1}^g \|(Y_j)_{F^c}\|_{\HS}^2 + \Bigl\|\pi_{U_l \setminus F} \sum_{j=1}^g W_j^\circ Y_j\Bigr\|_{\HS}^2
+ \ge c_l l r_l^2
+\end{equation}
+holds for all $n$-row matrices $Y_1, \ldots, Y_g$ of any common width, all $E \subseteq O := T_0^c$, $l \le |E| \le 4l$, and $F := T_0 \cup E$ (where $r_l$ is the $l$-th largest stacked site norm on $E$), with $U_l := I_0$, $c_l := c_{\sigma_n} > 0$ for $1 \le l \le m_n$ and $U_l := \{1, \ldots, n\}$, $c_l := c_* > 0$ for $m_n < l \le \lfloor \xi_* n \rfloor$, where $c_*, \xi_* > 0$ depend only on $g$, $1 + c_{\sigma_n}^{-1} \le b$, and $(1 + c_{\sigma_n}^{-1}) m_n / n \rightarrow 0$.
+The sets $I_0$ and $T_0$ are independent of any coefficient tuple and spectral parameter.
+
+Now let $A = (A_0, A_1, \ldots, A_g) \in M_q(\mathbb K)^{g+1}$ be strictly expanding on every sheet of $\mathcal X$ over $\Omega = \C \setminus F_0$ with at least one active noise coefficient, set $N := q |O|$, $h := \lceil 400 q^2 b \rceil$, and $\mathcal J_0 := \sum_{j=1}^g \ran W_{j, O, T_0}^{(n)} \subseteq \C^O$, and consider any ordinary operator
+\[
+ L := M_{O, O} - K_0,
+ \qquad
+ \ran K_0,\ \ran K_0^* \subseteq \mathcal J_0 \otimes \C^q
+\]
+(and its transpose $L^\T$, with conjugated range $\overline{\mathcal J_0} \otimes \C^q$).
+\begin{enumerate}
+ \item \emph{Ordinary recurrence.}
+ On any compact regular set in $\mathcal X$, almost surely eventually, simultaneously for all corrections $K_0$, all $J \subseteq O \setminus I_0$ of bounded size, and all unit vectors $v \in (\C^q)^O$ with $\|(L v)_{O \setminus J}\| \le e^{-b^4}$, deleting any $\lfloor \xi_* n \rfloor$ ordinary sites leaves norm at least $e^{-C b^2}$.
+ \item \emph{Simultaneous linear visibility.}
+ For every fixed $0 < \eta < 1$ and integer $k \ge 0$, after enlarging $F_0$ (depending on $\eta$), on every compact regular set in $\mathcal X$ the following holds almost surely eventually, simultaneously for all corrections $K_0$ (with no measurability assumption), all points $\omega$ in the compact set, all $J \subseteq O \setminus I_0$ with $|J| \le k$, all widths $d \ge 1$, and all ordinary isometries $Z : \C^d \rightarrow (\C^q)^O$ satisfying $\|(L Z)_{O \setminus J}\| \le e^{-b^4}$: for every $u \in M_{q, d}(\C)$ with $\|u\|_{\HS} = 1$,
+ \begin{equation}\label{eq:ordinary-vis}
+  \#\bigl\{l \in O : \bigl|\Tr(u^\T Z_l)\bigr| \le e^{-b^3}\bigr\} < \eta n.
+ \end{equation}
+ The same holds for $L^\T$ and $L^*$.
+ \item \emph{Logarithmic singular tail.}
+ Suppose $K_0$ is determined measurably by $\omega$, the diagonals, and the edges touching $I_0 \cup T_0$ (for example the Schur complement correction when $M_{T_0, T_0}$ is invertible, set to $0$ at singular evaluations).
+ Write $s_1(L) \le \cdots \le s_N(L)$ and $\ell_j(L) := \log^- s_j(L)$.
+ Then on every compact regular chart, almost surely eventually outside a base set of area at most $n^{-10}$ (and at any single deterministic regular point with no area exclusion),
+ \begin{equation}\label{eq:ordinary-tail}
+  \ell_j(L) \le C \log\Bigl(\frac{2 e q n}{j}\Bigr) + C' + C_n \log^+\Bigl(\frac{8 q m_n}{j}\Bigr)
+  \qquad (h < j \le N),
+ \end{equation}
+ for fixed $C, C'$ and deterministic $C_n \le C b$ satisfying $C_n m_n / n \rightarrow 0$; in particular, $\ell_{h + 1}(L) = O(b^2)$ and $\lim_{H \rightarrow \infty} \limsup_n \sup_{\text{remaining}} \frac{1}{n} \sum_{j > h} (\ell_j(L) - H)^+ = 0$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\emph{Step 1: Two-range exterior selection.}
+First fix small $0 < \sigma < 1/2$, put $I_0 := \{1, \ldots, \lfloor \sigma n \rfloor\}$, take $0 < \theta < \sigma / 100$ small enough depending on $\sigma$, and put $m := \lfloor \theta n \rfloor$.
+Let $T_{\mathrm{init}}$ be the union of any prescribed fixed initial interval and all sites with $\max_j |W_{j, ii}^{(n)}| > 1$; by Proposition~\ref{prop:weak-singular}(2), $|T_{\mathrm{init}}| \le m / 2$ outside probability $O(e^{-c n})$.
+For each support $F$ of size at most $6 m$, test scalar inputs $y = (y_1, \ldots, y_g)$ supported on $F$ having at least $m / 10$ sites of stacked modulus at least $1/2$ (hence at least $m / (10 g)$ sites of modulus at least $1 / (2 \sqrt g)$ in one color).
+The rows in $I_0 \setminus F$ (at least $\sigma n / 2$ rows) use disjoint unordered edges; by Lemma~\ref{lem:cross-row}(1), each good row has probability at most $1 / 20$ of modulus at most $c_g \sqrt \theta$ for small $c_g > 0$.
+Applying the copied-row swap argument of Lemma~\ref{lem:cross-row}(4) (with $2$ copies, counting at most $\sum_{a \le 2 g |F|} \binom{8 n}{a}$ hyperplane patterns across both copies against the independent swap probability $e^{-c \sigma n}$), choosing $\theta$ small depending on $\sigma$ ensures that outside probability $O(e^{-c'_\sigma n})$ (using only edges touching $I_0$), at least $\sigma n / 5$ rows in $I_0 \setminus F$ exceed $c_g \sqrt\theta$ simultaneously for all such $F$ and $y$.
+Restoring arbitrary exterior inputs of squared norm at most $c'_\sigma m$ adds leakage exceeding $C_{\sigma, g} \sqrt{c'_\sigma \theta}$ on at most $\sigma n / 10$ rows by Lemma~\ref{lem:cross-row}(2), so the left-hand side of \eqref{eq:two-range-ext} (with $U_l = I_0$) is at least $c'_\sigma m$.
+Greedily adjoining disjoint violating sets $E$ to $T_{\mathrm{init}}$ (normalizing $r_l = 1$) must stop before adding $m$ sites: otherwise combining witnesses with independent standard complex Gaussian columns yields at least $m / 4$ sites of expected squared norm at least $1$, each achieving squared norm at least $1/4$ with probability at least $1 - e^{3/4} / 4 > 0.46$ (by diagonalizing the covariance as a weighted sum $\sum a_r E_r$ of independent unit exponentials and applying exponential Markov at parameter $3$), hence at least $m / 10$ successes with positive probability while the expected exterior squared sum is at most $5 c_\sigma m$, a contradiction for small $c_\sigma > 0$ (independent of $\theta$).
+Choose $T_0$ to be the first admissible enlargement of $T_{\mathrm{init}}$ of size at most $2m$ in a fixed order (testable over a countable dense set of rational matrices, hence measurable in the diagonals and edges touching $I_0$), with fallback $T_{\mathrm{init}}$ on failure.
+
+For the second range $m < l \le \lfloor \xi_* n \rfloor$, repeating the same scalar test at each size $l$ with support $|F| \le 6 l$, threshold $c_g \sqrt{l / n}$, and output on all of $F^c$ costs $\exp(O_g(\xi_* \log(1 / \xi_*)) n)$ against a fixed exponential $e^{-c n}$ (uniformly over all $l \ge m$ at fixed $\theta > 0$); taking a single Gaussian column for any violating matrix witness proves \eqref{eq:two-range-ext} with $U_l = \{1, \ldots, n\}$ and absolute $c_*, \xi_* > 0$ simultaneously for all $T_0$ of size at most $2m$, outside exponentially small failure.
+Now decrease $\sigma \downarrow 0$ in discrete stages with $\theta(\sigma)$ small enough that $\theta(1 + c_\sigma^{-1}) \rightarrow 0$, starting stage $j$ late enough that all failure probabilities at that stage (including the diagonal average bound $\frac{1}{n} \sum_{i \in O} \sum_{j=1}^g |W_{j, ii}^{(n)}|^2 \le 1 / j$ from Proposition~\ref{prop:weak-singular}(2)) sum to at most $n^{-j}$, $m_n \ge j$, and $1 + c_\sigma^{-1} \le b$.
+This produces $I_0$ and $T_0$ with failure $O(n^{-B})$ for every fixed $B > 0$.
+
+\emph{Step 2: Ordinary recurrence and linear visibility.}
+On a compact regular set in $\mathcal X$, Lemma~\ref{lem:strict-algebra}(1) ensures that the stacked noise map $u \mapsto (A_j(\omega) u)_{j=1}^g$ is uniformly bounded above and below in both orientations.
+For any unit vector $v \in (\C^q)^O$ with $\|(L v)_{O \setminus J}\| \le e^{-b^4}$ ($J \subseteq O \setminus I_0$, $|J| \le k$), let $u_1 \ge u_2 \ge \cdots$ be the decreasing site norms of $v$ on $O$ and set $f(l) := \sum_{i > l} u_i^2 + e^{-2 b^4}$.
+Define $Y_j$ on $O$ by the site blocks $A_j v_i$, and choose $Y_j$ on $T_0$ so that $\sum_{j=1}^g W_{j, O, T_0}^{(n)} (Y_j)_{T_0} = -K_0 v$ (possible by $\ran K_0 \subseteq \mathcal J_0 \otimes \C^q$).
+Then on $O \setminus J$, the output $\sum_{j=1}^g W_j^\circ Y_j$ equals $L v$ minus the drift and bounded diagonal terms (since $|W_{j, ii}^{(n)}| \le 1$ on $O$).
+Applying \eqref{eq:two-range-ext} to the top $l$ sites (adjoining $J$ in the second range $l > m_n$, while $J \cap I_0 = \varnothing$ in the first range $l \le m_n$) gives $l u_l^2 \le C_l f(l)$ and $f(l - 1) \le (1 + C_l / l) f(l)$ for $1 \le l \le \lfloor \xi_* n \rfloor$, where $C_l := C(1 + c_l^{-1})$.
+Since $\sum_{l=1}^{m_n} C_l / l \le C b^2$ and $\sum_{l = m_n + 1}^{\lfloor \xi_* n \rfloor} C_l / l \le C' b$, multiplying the recurrence yields $f(\lfloor \xi_* n \rfloor) \ge e^{-C'' b^2} f(0)$, proving (1).
+
+For (2), suppose \eqref{eq:ordinary-vis} failed at some regular $\omega$, correction $K_0$, source set $J \subseteq O \setminus I_0$ ($|J| \le k$), isometry $Z$ of width $d$, and unit $u \in M_{q, d}(\C)$.
+Set $x_a := Z u_a^\T \in (\C^q)^O$ ($1 \le a \le q$), where $u_a$ is row $a$ of $u$, and stack $x := (x_1, \ldots, x_q) \in (\C^{q^2})^O$ restricted to $O \setminus J$.
+Then $\phi_{\mathrm{tr}} x_l = \Tr(u^\T Z_l)$ satisfies $|\phi_{\mathrm{tr}} x_l| \le e^{-b^3}$ on a subset $J' \subseteq O \setminus J$ of size at least $\eta n / 2$ (for large $n$), while $M^{(q)}(\omega) x$ on $O \setminus J$ lies within $e^{-b^4}$ of the correction range for the omitted set $T_* := T_0 \cup J$.
+Applying Lemma~\ref{lem:partial-recovery} at fraction $\eta / 2$ with $U := 0$ and $\theta < \xi_* / 4$ produces a set $S \supseteq T_0 \cup J$ of size at most $\xi_* n / 2$ outside which $\|x_{(O \setminus J) \setminus S}\| \le e^{C b^2}(e^{-b^4} + \sqrt n \, e^{-b^3})$.
+On the other hand, since $\sum_{a=1}^q \|u_a\|^2 = 1$, part (1) applied to each normalized $x_a$ implies $\|x_{(O \setminus J) \setminus S}\|^2 \ge e^{-2 C'' b^2}$, a contradiction for large $n$.
+Applying the same argument to the transposed tuple on the conjugated inputs (and to the adjoint tuple) proves (2).
+
+\emph{Step 3: Dimension-sensitive visibility and reverse restoration.}
+Fix a compact regular chart and set $\gamma_0 := 1 / (16(q + 1))$.
+For any isometry $Z$ of width $d \ge 1$ with $\|L Z\| \le e^{-t}$ (no sources), applying \eqref{eq:two-range-ext} as in Step 2 to the flattened blocks $A_j Z_i$ with $f(l) := \sum_{i > l} u_i^2 + d e^{-2t}$ ($u_i \le \sqrt q$) gives $f(\lfloor d / (2q) \rfloor) \ge d / 2$ and hence, for any fixed $0 < \xi_0 \le \xi_*$,
+\[
+ f(\lfloor \xi_0 n \rfloor) \ge \frac{d}{2} \exp\Bigl(-C_1 \log\frac{e q n}{d} - C_n \log^+\frac{4 q m_n}{d}\Bigr),
+\]
+where $C_n := C_2 (1 + c_{\sigma_n}^{-1}) \le C b$ satisfies $C_n m_n / n \rightarrow 0$.
+Take $T_n(d) := C_3 \log(e q n / d) + C_n \log^+(4 q m_n / d)$ with $C_3$ large.
+We claim there exists $\beta > 0$ such that at each fixed $\omega$ in the chart, outside probability $O(e^{-c n})$ (uniformly in $\omega$) plus the scheduled failure $O(n^{-B})$, whenever $t \ge T_n(d)$, every unit $a_0 \in \C^q$ satisfies
+\begin{equation}\label{eq:dim-vis}
+ \#\bigl\{i \in O \setminus I_0 : \max_{1 \le j \le g} \|Z_i^* A_j(\omega)^* a_0\| \ge e^{-\gamma_0 t}\bigr\} \ge \beta n,
+\end{equation}
+and the same holds for $L^*$.
+Indeed, omitting $T_0$ and the top $m_0 := \lfloor \xi_0 n \rfloor$ sites leaves squared mass $s^2 \ge d e^{-\gamma_0 t} / 2$ with maximum site norm at most $\sqrt{2 C_* / m_0}\, s$.
+If \eqref{eq:dim-vis} failed for some unit $a_0$, let $e \in \C^q$ be a top unit eigenvector of $\sum_{j=1}^g A_j^* a_0 a_0^* A_j$ (whose top eigenvalue is uniformly bounded below by Lemma~\ref{lem:strict-algebra}(1)); discarding $I_0$ and the fewer than $\beta n$ detected sites leaves a set $I_1$ with mass at least $3 s^2 / 4$ (for small $\beta$) on which $\sum_{i \in I_1} \|e^* Z_i\|^2 \le C n e^{-2 \gamma_0 t}$.
+Drawing a standard complex Gaussian $\zeta \in \C^d$ and setting $y := Z \zeta$, Paley--Zygmund and Markov yield a realization with $\sum_{i \in I_1} \|y_i\|^2 \ge s^2 / 4$, $\|L y\|^2 \le C d e^{-2t}$, $\sum_{i \in I_1} |e^* y_i|^2 \le C n e^{-2 \gamma_0 t}$, and $\sum_{i \in I_1} \|y_i\|^4 \le C s^4 / m_0$.
+Erasing sites in $I_1$ with $\|y_i\| > H_0 s / \sqrt n$ (for large fixed $H_0$) retains squared mass at least $s^2 / 8$ while erasing at most $\xi_0 n$ sites.
+Normalizing $y$ by its retained norm produces a vector capped by $3 H_0 / \sqrt n$ outside a set $F$ of size at most $3 \xi_0 n$ (taken below $\delta n$ of Lemma~\ref{lem:cross-row}(5) at $d = 1$), with residual at most $C e^{-t + \gamma_0 t / 2} + o(1)$ (absorbing the diagonal sum on $O$ via the scheduled bound $\frac{1}{n}\sum_{i \in O} \sum_j |W_{j, ii}^{(n)}|^2 \rightarrow 0$) and smallest covariance eigenvalue along $e$ at most $C (n / d) e^{-\gamma_0 t}$, contradicting Lemma~\ref{lem:cross-row}(5) for large $C_3$.
+
+Now fix a deterministic $\omega$ in the chart, reveal the diagonals and edges touching $I_0$, then reveal the edges touching $T_0$; the correction $K_0$ is now frozen while all edges inside $O \setminus I_0$ retain their original independent laws.
+For each $h < k \le N$, set $t_k := C_3 \log(2 e q n / k) + C' + C_n \log^+(8 q m_n / k)$ with $C'$ large, and put $j_k := \lfloor k / (4 q) \rfloor$ if $q > 1$ and $j_k := \lfloor k / 2 \rfloor$ if $q = 1$.
+On the event $\{\ell_k(L) > t_k\}$ intersected with \eqref{eq:dim-vis} for $L$ and $L^*$, inductively pick an ordered list $(i_1, \ldots, i_{j_k})$ of distinct good sites in $(O \setminus I_0) \cap G_{\mathrm{row}}$: at step $\nu$, restricting the left singular space of $L$ below $e^{-t_k}$ to vectors vanishing on $\{i_1, \ldots, i_{\nu - 1}\}$ retains dimension at least $k / 2$, so \eqref{eq:dim-vis} for $L^*$ supplies at least $\beta n / 2$ choices of $i_\nu \in (O \setminus I_0) \cap G_{\mathrm{row}}$ admitting a unit vector in this restricted space with site norm at least $c e^{-\gamma_0 t_k}$ at $i_\nu$.
+Let $P_\nu := O \setminus \{i_1, \ldots, i_\nu\}$, let $Q_\nu$ be the right singular projection of $L_{P_\nu, P_\nu}$ up to $e^{-t_k / 2}$, and decompose $Q_\nu L_{i_\nu, P_\nu}^* = G_\nu + T^{(\nu)}_0$ into its frozen part $G_\nu$ (from $-K_0$ and edges into $I_0$) and its fresh part $T^{(\nu)}_0$ (from edges into $P_\nu \setminus I_0$).
+Set $Q'_\nu := Q_\nu - \pi_{\ran G_\nu}$ if $q > 1$, and $Q'_\nu := Q_\nu$ if $q = 1$.
+Applying the restricted left vector to $P_\nu$ and projecting by $Q_\nu$ yields
+\[
+ s_{\min}(Q_\nu L_{i_\nu, P_\nu}^*) \le C e^{-t_k / 2 + \gamma_0 t_k}
+\]
+(and hence the same bound on $s_{\min}(Q'_\nu T^{(\nu)}_0)$ when $q > 1$).
+Simultaneously, restricting the right singular space of $L$ below $e^{-t_k}$ to vectors vanishing on $\{i_1, \ldots, i_\nu\}$ and orthogonal on $P_\nu$ to $\ran G_\nu$ and to any subspace $F \subseteq \ran Q'_\nu$ of dimension at most $q^2$ (taking $F = 0$ if $q = 1$) retains dimension at least $k / 2$ (as $q j_k + q^2 + q \le k / 2$ for large $n$); each unit vector lies within $e^{-t_k / 2}$ of its $Q_\nu$-projection, so \eqref{eq:dim-vis} gives
+\[
+ \#\bigl\{l \in P_\nu \setminus I_0 : \max_{1 \le j \le g} \|\pi_{F^\perp} Q'_\nu (e_l \otimes A_j(\omega)^* a_0)\| \ge e^{-\gamma_0 t_k} / 2\bigr\} \ge \beta n
+\]
+for every unit $a_0 \in \C^q$ and every such $F$.
+Notice that this visibility condition on $Q'_\nu$ is a first-order real semialgebraic predicate in the matrix entries of $Q'_\nu$, hence Borel measurable by quantifier elimination \cite[Theorem 2.6]{Cos00}.
+
+For any fixed ordered list $(i_1, \ldots, i_{j_k})$, reveal the edges inside $O \setminus I_0$ in reverse order from $L_{P_{j_k}, P_{j_k}}$ outward, exposing both orientations of every edge incident to $i_\nu$ simultaneously at step $\nu$.
+Prior to exposing row $i_\nu$, both $Q_\nu$ and $G_\nu$ are completely known and independent of the fresh edges into $P_\nu \setminus I_0$; by Lemma~\ref{lem:cross-row}(1) (using the adaptive exterior-power bound on $P' := P_\nu \setminus I_0$ for $q > 1$, and for $q = 1$ fixing a color $j$ covering at least $\beta n / g$ of the detected sites in $P_\nu \setminus I_0$, conditioning on the remaining colors so they enter the deterministic translation alongside $G_\nu$, dividing by $A_j(\omega)$, and applying the projection bound on $P' := P_\nu \setminus I_0$, noting $e^{-t_k / 2 + \gamma_0 t_k} / (e^{-\gamma_0 t_k} / 2)^q \rightarrow 0$ since $\gamma_0 (q + 1) = 1 / 16 < 1 / 2$), the conditional probability that step $\nu$ satisfies both tests is at most $\beta / 4$ for large $C'$ and $n$.
+Thus the expected number of passing ordered lists is at most $(n \beta / 4)^{j_k}$, whereas a violation of $\ell_k(L) \le t_k$ on the visibility events supplies at least $(n \beta / 2)^{j_k}$ lists; Markov's inequality bounds the probability of violation by $2^{-j_k}$.
+Summing over $k > h = \lceil 400 q^2 b \rceil$ gives $O_q(n^{-60})$, and adding the scheduled and exponential visibility failures yields $O(n^{-40})$ uniformly on the compact chart.
+Borel--Cantelli proves \eqref{eq:ordinary-tail} at any fixed regular point, and Fubini plus Markov at area $n^{-10}$ followed by Borel--Cantelli proves \eqref{eq:ordinary-tail} on any compact regular chart.
+Finally, integrability of $\log(1 / x)$ on $(0, 1]$ and $C_n m_n / n \rightarrow 0$ give the normalized excess limit and $\ell_{h + 1}(L) = O(b^2)$.
+\end{proof}
+
+\subsection{Prescribed-space regularized determinant comparison}\label{subsec:prescribed-comparison}
+
+To pass from the ordinary singular tail \eqref{eq:ordinary-tail} to a local $L^v$ determinant comparison without assuming invertibility of the eliminated principal block $M_{T_0, T_0}$, we first construct a deterministic scalar shift on the principal block.
+
+\begin{lemma}\label{lem:principal-shift}
+In the setting of Proposition~\ref{prop:ordinary-sites}, let $M = I_n \otimes A_0 + \sum_{j=1}^g W_j^{(n)} \otimes A_j$ be a strictly expanding block over $\mathbb K$ with at least one active noise coefficient.
+There exists a deterministic sequence $0 < \delta_n < 1 / n$ such that, setting $H' := M_{T_0, T_0} + \delta_n I_{q |T_0|}$ and letting $M'$ denote $M$ with its $(T_0, T_0)$ principal block replaced by $H'$ (with $M' := M$ when $T_0 = \varnothing$), the following hold almost surely on every size $n$ where $M$ is invertible over $\mathbb K$:
+\begin{enumerate}
+ \item both $H'$ and $M'$ are invertible over $\mathbb K$, and the Schur complement $L' := M_{O, O} - M_{O, T_0} (H')^{-1} M_{T_0, O}$ satisfies the measurability and range hypotheses of Proposition~\ref{prop:ordinary-sites}(3) (hence \eqref{eq:ordinary-tail});
+ \item eventually almost surely on all such sizes,
+ \[
+  \bigl\|(L')^{-1} - (M^{-1})_{O, O}\bigr\| = \bigl\|((M')^{-1})_{O, O} - (M^{-1})_{O, O}\bigr\| \le 1
+ \]
+ on all sheets above $\{|z| \le n\}$ outside a base set of area at most $1 / n$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Fix $n \ge 1$.
+For each fixed sample, $\det(M_{T_0, T_0} + \delta I)$ is monic in $\delta$ over $\mathbb K$ and hence nonzero in $\mathbb K$ for all but finitely many $\delta \in (0, 1 / n)$.
+Likewise, whenever $\det M \ne 0$ in $\mathbb K$, the polynomial $\delta \mapsto \det(M + \delta (\pi_{T_0} \otimes I_q))$ has nonzero constant term $\det M$ and vanishes in $\mathbb K$ for at most finitely many $\delta \in (0, 1 / n)$.
+By Fubini's theorem, almost every $\delta \in (0, 1 / n)$ makes both $H'$ and $M'$ invertible over $\mathbb K$ almost surely on the event $\{\det M \ne 0 \text{ in } \mathbb K\}$.
+Moreover, on that event, for every regular evaluation avoiding the finitely many zeros of $\det M$, the Schur complement satisfies $((M')^{-1})_{O, O} = (L')^{-1} \rightarrow (M^{-1})_{O, O}$ as $\delta \downarrow 0$.
+By bounded convergence, the base area in $\{|z| \le n\}$ where $\|(L')^{-1} - (M^{-1})_{O, O}\| > 1$ (or either inverse is undefined), multiplied by $\ind_{\{\det M \ne 0 \text{ in } \mathbb K\}}$, tends to $0$ almost surely and in probability as $\delta \downarrow 0$.
+Hence we can choose a deterministic $\delta_n \in (0, 1 / n)$ outside the null set of bad shifts so that the probability that this failure area exceeds $1 / n$ is at most $n^{-3}$.
+Since $H'$ depends only on $\omega$, the diagonals, and edges within $T_0$ (which are revealed with $I_0 \cup T_0$), the correction $M_{O, T_0} (H')^{-1} M_{T_0, O}$ satisfies the measurability and range conditions of Proposition~\ref{prop:ordinary-sites}(3).
+The first Borel--Cantelli lemma completes the proof.
+\end{proof}
+
+We now establish the deterministic and algebraic prescribed-space regularized determinant comparison, together with its almost sure local $L^v$ limit down to cutoff $h = \lceil 400 q^2 \log n \rceil$ and the general mechanism reducing the cutoff further (in particular down to $2r - 1$ and $r$ via Proposition~\ref{prop:proj-least-rank}).
+
+\begin{proposition}\label{prop:prescribed-comparison}
+\begin{enumerate}
+ \item \emph{Deterministic prescribed-space comparison.}
+ Let $M, P \in M_m(\C)$ with $M$ invertible, and let $X, Y \subseteq \C^m$ be subspaces of dimensions $d_1, d_2$ with $d := d_1 + d_2 \le m$ and $\pi_{Y^\perp}(M - P)\pi_{X^\perp} = 0$.
+ In orthonormal bases adapted to $X, Y$ (placed first), define
+ \[
+  C := \pi_{X^\perp} M^{-1}|_{Y^\perp},
+  \qquad
+  B(M) := \biggl(\sum_{\substack{I \supseteq [d_2],\, J \supseteq [d_1] \\ |I| = |J| \le d}} |\det M_{I, J}|^2\biggr)^{1/2},
+ \]
+ using the empty determinant $1$, and put $f_t(P) := \frac{1}{2}\log\det(P^* P + t^2 I)$, $g_t(C) := \frac{1}{2}\log\det(I + t^2 C^* C)$, and $H_d(P) := \sum_{j=1}^d \log(1 + s_j^\downarrow(P))$.
+ Then $B(M) > 0$ is independent of the adapted orthonormal coordinates, and for every $0 < t \le 1$,
+ \begin{equation}\label{eq:prescribed-det}
+  \bigl|\log|\det M| + g_t(C) - \log B(M) - f_t(P)\bigr|
+  \le 6 d |\log t| + 5 H_d(P) + \log\biggl(\sum_{j=0}^d \binom{m}{j}\biggr).
+ \end{equation}
+ \item \emph{Algebraic moving spaces.}
+ Suppose $M$ has order $m \le C_0 n$ with bounded-degree polynomial entries over $\mathbb K$ and $\det M \ne 0$ in $\mathbb K$, and suppose $X, Y$ are represented almost everywhere on $\mathcal X$ by column and adjoint-row exterior polynomial vectors $x, y$ of degree at most $u$ in the fixed generators (up to nonzero scalar multiples on each sheet).
+ Then $\log B(M)$ differs from a real scalar (independent of disks and sheets) by a function of $L^v(D)$ norm $O_{D, v}(1 + d + u)$ on every bounded disk $D$ and $1 \le v < \infty$ (taking the maximum over all sheets).
+ Moreover, if $u = O(n)$ and $0 \le k = o(n)$, then $n^{-1}(\log|\det M| + J_k(C))$ and $n^{-1} J_k(C)$ satisfy the centered exponential bounds of Proposition~\ref{prop:algebraic-exp} with a fixed exponent $\gamma' > 0$ and uniform disk constants.
+ \item \emph{Almost sure comparison down to $h$ and cutoff reduction.}
+ Work in the setting of Theorem~\ref{thm:strict-block}, with $O = T_0^c$ from Proposition~\ref{prop:ordinary-sites}, $\mathcal T_0 := (\C^q)^{T_0}$, $b := \log n$, and $h := \lceil 400 q^2 b \rceil$, pathwise on sizes where $M$ is invertible over $\mathbb K$.
+ Almost surely, for every pair of admissible subspaces $X, Y \supseteq \mathcal T_0$ of dimension sum $d = o(n)$ and exterior degree $u = o(n)$ (in particular any level-independent subspaces containing $\mathcal T_0$ of dimension $o(n)$), writing $C := \pi_{X^\perp} M^{-1}|_{Y^\perp}$ and $\beta_{X, Y} := n^{-1} \log B(M)$, we have for every $k = o(n)$ with $k \ge h$,
+ \begin{equation}\label{eq:strict-cutoff-comparison}
+  \frac{1}{n} \log|\det M| + \frac{1}{n} J_k(C) - \beta_{X, Y} \longrightarrow q\,l(M(s; \cdot))
+ \end{equation}
+ in $L^v_{\mathrm{loc}}(\C)$ for all $1 \le v < \infty$ (with maximum absolute error over all sheets), and $\beta_{X, Y}$ may be replaced by a level- and sheet-independent real scalar.
+ Furthermore, if $V, W \subseteq (\C^q)^O$ are level-independent subspaces of dimension sum $o(n)$ such that for some fixed integer $k_0 \ge 0$,
+ \[
+  \frac{h}{n} \log^+ s_{k_0 + 1}^\downarrow\bigl(\pi_{V^\perp} (M^{-1})_{O, O}\bigr) \longrightarrow 0
+  \qquad\text{and}\qquad
+  \frac{h}{n} \log^+ s_{k_0 + 1}^\downarrow\bigl((M^{-1})_{O, O} \pi_{W^\perp}\bigr) \longrightarrow 0
+ \]
+ in planar measure on every bounded disk (taking the maximum over all sheets), then \eqref{eq:strict-cutoff-comparison} holds for every $k_0 \le k = o(n)$ whenever $X \supseteq \mathcal T_0 \oplus V$ or $Y \supseteq \mathcal T_0 \oplus W$.
+ In particular, by Proposition~\ref{prop:proj-least-rank}, this holds with $k_0 = r$ (and hence for all $k \ge 2r - 1$ as well as all $k \ge r$), where $r := \min_{1 \le j \le g} \rank_{\mathbb K}(A_j)$ is the least active rank.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\emph{Proof of (1).}
+For any $A \in M_m(\C)$ and $0 \le l \le m$, define
+\[
+ S_l(A)^2 := \sum_{\substack{I \supseteq [d_2],\, J \supseteq [d_1] \\ |I| = |J| = l}} |\det A_{I, J}|^2,
+ \qquad
+ F_t(A)^2 := \sum_{l=0}^m t^{2(m - l)} S_l(A)^2,
+\]
+taking nonnegative square roots.
+Each $S_l(A)$ is the Hilbert--Schmidt norm of the block of $\bigwedge^l A$ containing the prescribed orthonormal frames of $X$ and $Y$, so $S_l(A)$, $F_t(A)$, and $B(M) = (\sum_{l=0}^d S_l(M)^2)^{1/2}$ are independent of the adapted orthonormal bases.
+For invertible $M$, Jacobi's complementary minor identity (verified in Proposition~\ref{prop:algebraic-exp}(2)) yields $S_{m - j}(M) = |\det M|\,\|\bigwedge^j C\|_{\HS}$ (for $0 \le j \le m - \max(d_1, d_2)$, and $0$ for larger $j$), and evaluating the elementary symmetric polynomials of the squared singular values of $C$ gives $\log F_t(M) = \log|\det M| + g_t(C)$.
+Without prescribed spaces ($d_1 = d_2 = 0$), the same computation gives $\log F_t(A) = f_t(A)$ for every $A \in M_m(\C)$.
+
+If $A$ is perturbed by a rank-one operator of norm $\sigma$ mapping $X^\perp$ into $Y^\perp$ and vanishing on $X$, rotating the complementary bases so that the perturbation occupies a single entry shows that every weighted minor in $F_t$ changes by $\sigma / t$ times an existing weighted minor with that row and column deleted (injectively across affected positions, preserving $I \supseteq [d_2]$ and $J \supseteq [d_1]$); hence $F_t$ changes by at most a factor $1 + \sigma / t$ in both directions.
+By the singular value decomposition, any perturbation of rank at most $d$ from $X^\perp$ into $Y^\perp$ whose singular values are dominated by those of $P$ changes $\log F_t$ by at most $d |\log t| + H_d(P)$.
+
+Set $D_1 := \pi_{Y^\perp} P \pi_{X^\perp}$ and $M_* := M - D_1$.
+Because $\pi_{Y^\perp} M_* \pi_{X^\perp} = 0$, we can choose $d$-dimensional subspaces $\widehat X \supseteq X + \ran(M_*^*|_{Y})$ and $\widehat Y \supseteq Y + \ran(M_*|_{X})$, and put $D_0 := \pi_{\widehat Y^\perp} P \pi_{\widehat X^\perp}$.
+Writing $D_1 - D_0 = (\pi_{Y^\perp} - \pi_{\widehat Y^\perp}) P \pi_{X^\perp} + \pi_{\widehat Y^\perp} P (\pi_{X^\perp} - \pi_{\widehat X^\perp})$ decomposes both $D_1 - D_0$ and $P - D_0$ as sums of two perturbations of rank at most $d$ dominated in singular values by $P$; four applications of the rank-$d$ bound cost at most $4 d |\log t| + 4 H_d(P)$ in passing from $(M, P)$ to $(M_* + D_0, D_0)$.
+In bases adapted to $\widehat X$ and $\widehat Y$, $M_* + D_0 = A_* \oplus P_0$ is block diagonal with $d \times d$ block $A_*$ and $(m - d) \times (m - d)$ block $P_0$; grouping minors by block counts gives $F_t(M_* + D_0) = F_t^{\mathrm{small}}(A_*) e^{f_t(P_0)}$ and $f_t(D_0) = d \log t + f_t(P_0)$.
+Because $M$ is invertible, $F_t(M) > 0$, hence $F_t^{\mathrm{small}}(A_*) > 0$; at $t = 1$, $F_1^{\mathrm{small}}(A_*) = B(M_*)$ since every minor involving the zero complementary block of $M_*$ vanishes, and $|\log F_t^{\mathrm{small}}(A_*) - \log B(M_*)| \le d |\log t|$, contributing at most $2 d |\log t|$ together with $d \log t$.
+Finally, in complementary singular bases of $D_1$, expanding every minor of order at most $d$ in $M = M_* + D_1$ (and $M_* = M - D_1$) over subsets of at most $d$ diagonal positions of $D_1$ shows that each subset contributes a product bounded by $e^{H_d(P)}$ times an injective deletion of contributing index pairs; summing over all subsets of size at most $d$ gives $B(M)$ and $B(M_*)$ within a factor $e^{H_d(P)} \sum_{j=0}^d \binom{m}{j}$ in both directions (in particular $B(M) > 0$).
+Combining all comparisons proves \eqref{eq:prescribed-det}.
+
+\emph{Proof of (2).}
+For $l \ge \max(d_1, d_2)$, form the vector $Z_l$ of all entries $(y \wedge e_{I'}^*)\bigl((\bigwedge^l M)(x \wedge e_{J'})\bigr)$ over all increasing index lists $|I'| = l - d_2$, $|J'| = l - d_1$ (putting $Z_l := 0$ for smaller $l$).
+In adapted orthonormal bases, the wedge products kill every overlapping list and yield $\|Z_l\|_2 = \|x\| \|y\| S_l(M)$, while every entry of $Z_l$ is a polynomial expression of degree $O(l + u)$.
+Applying Proposition~\ref{prop:algebraic-exp}(1) to the concatenation $(Z_l)_{0 \le l \le d}$ (which is nonzero since $B(M) > 0$) and to $x$ and $y$ separately, then subtracting their normalizations and taking $L^v(D)$ norms, proves the assertion for $\log B(M)$.
+Similarly, concatenating $(Z_{m - j})_{0 \le j \le \min(k, m)}$ gives a vector of degree $O(n)$ whose log norm minus $\log\|x\| + \log\|y\|$ lies between $\log|\det M| + J_k(C)$ and $\log|\det M| + J_k(C) + \frac{1}{2} \log\sum_{j=0}^{\min(k, m)} \binom{m}{j}$; since $k = o(n)$ and $m = O(n)$, the binomial remainder is $o(n)$.
+Applying Proposition~\ref{prop:algebraic-exp}(1) to this concatenation, $x$, $y$, and $\det M$ separately, and combining via H\"{o}lder's inequality, proves the centered exponential bounds for $n^{-1}(\log|\det M| + J_k(C))$ and $n^{-1} J_k(C)$.
+
+\emph{Proof of (3).}
+Work pathwise on the event of probability one where Proposition~\ref{prop:weak-singular}, Proposition~\ref{prop:ordinary-sites}, and Lemma~\ref{lem:principal-shift} hold across a countable compact exhaustion of $\Omega$.
+Take $P$ to be $M$ with the rows and columns of $T_0$ zeroed, so $\pi_{Y^\perp}(M - P)\pi_{X^\perp} = 0$ for every $X, Y \supseteq \mathcal T_0$.
+By Proposition~\ref{prop:weak-singular}(1), Fubini's theorem, and the rank bound $\rank(M - P) \le 2 q |T_0| = o(n)$, the empirical singular-value measure of $P(\omega)$ converges weakly to $\mu_{|M(s; \omega)|}$ for almost every $\omega \in \mathcal X$.
+By Proposition~\ref{prop:weak-singular}(2) (the pathwise $1/2$-power singular bound for $W_j^\circ$ and the subadditivity $s_{i + j - 1}^\downarrow(D + E) \le s_i^\downarrow(D) + s_j^\downarrow(E)$) together with boundedness of $A_0(\omega)$, $A_j(\omega)$, and $|W_{j, ii}^{(n)}| \le 1$ on $O$, the positive singular logarithms of $P(\omega)$ are uniformly integrable with weight $1 / n$ on every compact regular set, and $H_d(P) = o(n)$ whenever $d = o(n)$.
+Hence for every $t$ in a countable sequence $t \downarrow 0$ in $(0, 1]$,
+\[
+ \frac{1}{n} f_t(P(\omega)) \longrightarrow \frac{q}{2} \int_0^\infty \log(x^2 + t^2) \dd\mu_{|M(s; \omega)|}(x)
+ \qquad \text{for almost every } \omega \in \mathcal X,
+\]
+and the right-hand side decreases pointwise to $q\,l(M(s; \omega))$ (finite almost everywhere by hypothesis) as $t \downarrow 0$.
+
+Apply \eqref{eq:prescribed-det} with $m = q n$: since $d = o(n)$ and $H_d(P) = o(n)$, the right-hand side divided by $n$ tends to $0$ for every fixed $t \in (0, 1]$.
+Now compare $g_t(C)$ with $J_k(C)$ for $k \ge h$, $k = o(n)$: for each of the first $k$ singular values, $|\frac{1}{2}\log(1 + t^2 x^2) - \log^+ x| \le |\log t| + 1$ contributes $o(n)$ in total.
+For $i > k$, using $\frac{1}{2}\log(1 + t^2 x^2) \le \frac{1}{2}\log(1 + t^2 e^{2A}) + (\log^+ x - A)^+$ (for any $A \ge 0$), together with $s_i^\downarrow(C) \le s_i^\downarrow((M^{-1})_{O, O}) \le s_i^\downarrow((L')^{-1}) + 1$ from Lemma~\ref{lem:principal-shift} (giving $\log^+ s_i^\downarrow(C) \le \ell_i(L') + \log 2$) and the tail estimate \eqref{eq:ordinary-tail} for $L'$, shows that outside an exceptional base set of area $o(1)$ on each compact regular set, the tail $\frac{1}{n} \sum_{i > k} \frac{1}{2}\log(1 + t^2 s_i^\downarrow(C)^2)$ can be made arbitrarily small by choosing $A$ large and then $t \downarrow 0$.
+This proves \eqref{eq:strict-cutoff-comparison} in planar measure on every compact regular set, hence on every bounded disk.
+By part (2) with $d + u = o(n)$, $\beta_{X, Y}$ differs from a level- and sheet-independent real scalar by $o(1)$ in $L^v(D)$ for all $1 \le v < \infty$; replacing $\beta_{X, Y}$ by that scalar and applying Lemma~\ref{lem:area-to-lv} to the centered exponential bounds of part (2) upgrades convergence in measure to $L^v_{\mathrm{loc}}(\C)$ for all $1 \le v < \infty$, and restoring $\beta_{X, Y}$ proves \eqref{eq:strict-cutoff-comparison}.
+
+Finally, suppose $V, W \subseteq (\C^q)^O$ satisfy the stated measure-convergence hypothesis at cutoff $k_0$.
+Whenever $X \supseteq \mathcal T_0 \oplus V$ or $Y \supseteq \mathcal T_0 \oplus W$, singular-value monotonicity under projection and restriction yields $s_{k_0 + 1}^\downarrow(C) \le s_{k_0 + 1}^\downarrow(\pi_{V^\perp} (M^{-1})_{O, O})$ or $s_{k_0 + 1}^\downarrow((M^{-1})_{O, O} \pi_{W^\perp})$ respectively, so for any $k_0 \le k \le h$,
+\[
+ 0 \le \frac{J_h(C) - J_k(C)}{n} \le \frac{h}{n} \log^+ s_{k_0 + 1}^\downarrow(C) \longrightarrow 0
+\]
+in planar measure on every bounded disk (max over sheets).
+Because the difference $n^{-1}(J_h(C) - J_k(C))$ has centered exponential bounds by part (2) and Cauchy--Schwarz, Lemma~\ref{lem:area-to-lv} upgrades this to $L^v_{\mathrm{loc}}(\C)$ for all $1 \le v < \infty$, extending \eqref{eq:strict-cutoff-comparison} to all $k_0 \le k = o(n)$.
+\end{proof}
+
+\subsection{Separate polynomial observations and projection to the least active rank}\label{subsec:proj-least-rank}
+
+To upgrade the linear visibility \eqref{eq:ordinary-vis} to homogeneous polynomials of arbitrary fixed degree $D$ (such as the maximal minors of $r$ rows needed in Proposition~\ref{prop:proj-least-rank}), we first establish a uniform exponential small-ball bound for real Gaussian vectors near complex affine images of polynomial zero sets, and then apply it to whitened ordinary frames.
+
+\begin{proposition}\label{prop:separate-poly}
+Work in the setting of Proposition~\ref{prop:ordinary-sites} at a fixed regular evaluation $\omega \in \mathcal X$ where the tuple $A(\omega) = (A_0(\omega), \ldots, A_g(\omega)) \in M_q(\C)^{g+1}$ is strictly expanding with at least one active noise coefficient, and set $b := \log n$.
+Fix integers $h_0, D \ge 1$, an integer $k \ge 0$, and $0 < \eta < 1$.
+Almost surely eventually, simultaneously for all corrections $K_0$ with $\ran K_0 \subseteq \mathcal J_0 \otimes \C^q$ (with no norm or measurability bound), all $J_0 \subseteq O \setminus I_0$ with $|J_0| \le k$, all ordinary isometries $Z : \C^{h_0} \rightarrow (\C^q)^O$ satisfying $\|(L Z)_{O \setminus J_0}\| \le e^{-b^4}$, and every complex homogeneous polynomial $f$ of degree $D$ in the $q h_0$ entries of a site block $Z_i \in M_{q, h_0}(\C)$ with Euclidean coefficient norm $1$,
+\begin{equation}\label{eq:separate-poly}
+ \#\bigl\{i \in O : |f(Z_i)| \le e^{-b^3}\bigr\} < \eta n.
+\end{equation}
+The same holds for $L^\T$ (with conjugated correction range $\overline{\mathcal J_0} \otimes \C^q$).
+Moreover, on any compact regular region of $\mathcal X$, almost surely outside a base set of area $o(1)$, \eqref{eq:separate-poly} holds simultaneously on all sheets at all remaining points.
+\end{proposition}
+
+\begin{proof}
+\emph{Step 1: Real Gaussian distance to complex polynomial zero-set images.}
+We first prove a geometric volume estimate.
+Consider $\C^s$ with $u$ disjoint coordinate blocks, each carrying a nonzero homogeneous polynomial of positive degree at most $D$ (with the remaining coordinates free); let $\mathcal Z \subset \C^s$ be their common zero set, put $l := s - u$, and let $F : \C^s \rightarrow \C^N$ be any complex affine map.
+Suppose $s \le C N$ and $l \le (1 - \alpha) N$ with $\alpha > 0$.
+We claim that for any $A_* > 0$ there exists $\delta > 0$ depending only on $C, D, \alpha, A_*$ such that a standard real Gaussian $G \sim \mathcal N(0, I_N)$ in $\R^N \subset \C^N$ satisfies
+\begin{equation}\label{eq:real-gauss-poly}
+ \Pb\bigl(\dist(G, F(\mathcal Z)) < \delta \sqrt N\bigr) \le e^{-A_* N}
+\end{equation}
+for all sufficiently large $N$, uniformly in the polynomial coefficients and affine map $F$.
+
+To prove \eqref{eq:real-gauss-poly}, fix $R \ge 2$ and $0 < \delta < 1$, and let $x_1, \ldots, x_M$ be a maximal $10 \delta \sqrt N$-separated subset of $\{x \in \R^N : \|x\| \le R \sqrt N,\ \dist(x, F(\mathcal Z)) < \delta \sqrt N\}$, with preimage witnesses $z_1, \ldots, z_M \in \mathcal Z$.
+Replace each block polynomial equation $p = 0$ by $p = \epsilon$ for a small common $\epsilon \ne 0$: along any complex line through a witness in a direction where $p$ is nonzero, the resulting nonconstant one-variable polynomial maps arbitrarily small neighborhoods onto neighborhoods of $0$, and disjointness of blocks makes the perturbed set a closed smooth complex submanifold of dimension $l$ (by Euler's identity $z \cdot \nabla p(z) = (\deg p) p(z) = (\deg p)\epsilon \ne 0$).
+Embedding this submanifold into $\C^{N + s}$ via $z \mapsto (F(z), \epsilon' z)$ for sufficiently small $\epsilon' > 0$ yields a closed smooth complex $l$-dimensional submanifold $\mathcal V \subset \C^{N + s}$ having a point $y_a \in \mathcal V$ within $2 \delta \sqrt N$ of $(x_a, 0)$ for every $1 \le a \le M$.
+
+We verify the Euclidean volume lower bound $\operatorname{Vol}_{2l}(\mathcal V \cap B_r(y_a)) \ge v_{2l} r^{2l}$ for every $r > 0$, where $v_j$ denotes the volume of the Euclidean unit ball in $\R^j$ ($v_0 := 1$).
+For $l = 0$ this is immediate; for $l \ge 1$, translate $y_a$ to $0$, set $\phi(z) := |z|^2$ and $d^c := \frac{\mathrm i}{4}(\bar\partial - \partial)$, so that $d d^c \phi = \frac{\mathrm i}{2} \sum_j dz_j \wedge d\bar z_j$ and $(d d^c \phi)^l / l!$ is the Euclidean $2l$-volume form on $\mathcal V$.
+On $\mathcal V \setminus \{0\}$, $d d^c \log \phi = \frac{\mathrm i}{2} \partial\bar\partial \log|z|^2$ is positive semidefinite by Cauchy--Schwarz, so $(d d^c \log\phi)^l \ge 0$.
+At any regular radius $r > 0$ of $|z|_{\mathcal V}$, $d\phi = 0$ on $\mathcal V \cap \partial B_r$, so Stokes's theorem gives
+\[
+ r^{-2l} l!\,\operatorname{Vol}_{2l}(\mathcal V \cap B_r)
+ = r^{-2l} \int_{\mathcal V \cap \partial B_r} d^c \phi \wedge (d d^c \phi)^{l-1}
+ = \int_{\mathcal V \cap \partial B_r} d^c \log\phi \wedge (d d^c \log\phi)^{l-1}.
+\]
+Between any two regular radii $0 < \varepsilon < r$, Stokes's theorem on the shell $\mathcal V \cap (B_r \setminus B_\varepsilon)$ equates the difference of the right-hand side to $\int_{\mathcal V \cap (B_r \setminus B_\varepsilon)} (d d^c \log\phi)^l \ge 0$.
+Letting $\varepsilon \downarrow 0$ through regular values (dense by Sard's theorem) and using smoothness of $\mathcal V$ at $0$ gives $r^{-2l} \operatorname{Vol}_{2l}(\mathcal V \cap B_r) \ge v_{2l}$ for every regular $r > 0$, hence for all $r > 0$ by left-continuity.
+
+The $M$ disjoint balls $B_{\delta \sqrt N}(y_a)$ lie inside the thin-imaginary region $\mathcal R := \{z \in \C^{N + s} : \|\Rea z\| \le (R + 3)\sqrt N,\ \|\Ima z\| \le 3 \delta \sqrt N\}$.
+By Cauchy--Binet on an orthonormal basis of each complex tangent plane, the real Jacobians of all $\binom{N + s}{l}$ projections onto $l$ complex coordinate axes sum to $1$ everywhere on $\mathcal V$.
+We bound the number of regular preimages of any coordinate projection $\pi_I : \mathcal V \rightarrow \C^l$ at a regular value by $(D + 1)^u$: if a regular preimage exists, the $l$ projected affine equations in $\C^s$ are independent, and on their $u$-dimensional affine fiber with coordinates $w = (w_1, \ldots, w_u)$, the $u$ block equations $q_i(w) = 0$ ($\deg q_i \le D$) have nonsingular Jacobian at every regular preimage.
+Perturbing to $q_i(w) + \lambda w_i^{D + 1} = 0$ ($\lambda \ne 0$ small) preserves any finite set of $K$ distinct nonsingular solutions by the implicit function theorem; modulo the perturbed ideal, every $w_i^{D + 1}$ reduces to strictly lower total degree, so the quotient ring is spanned by the $(D + 1)^u$ monomials $w_1^{\alpha_1} \cdots w_u^{\alpha_u}$ ($0 \le \alpha_i \le D$), and surjectivity of evaluation onto $\C^K$ yields $K \le (D + 1)^u$.
+Integrating the Jacobian sum over $\mathcal V \cap \mathcal R$ via change of variables on regular charts therefore yields
+\[
+ M v_{2l} (\delta \sqrt N)^{2l}
+ \le \binom{N + s}{l} (D + 1)^u v_l^2 \bigl((R + 3)\sqrt N\bigr)^l (3 \delta \sqrt N)^l,
+\]
+whence $M \le C_{R, C, D}^N \delta^{-l}$ (using $v_l^2 \le 2^l v_{2l}$, since $B_1(\R^l) \times B_1(\R^l) \subseteq B_{\sqrt 2}(\R^{2l})$).
+Each real ball $B_{10 \delta \sqrt N}(x_a)$ has Gaussian mass at most $(2\pi)^{-N / 2} v_N (10 \delta \sqrt N)^N \le (10 \sqrt e \, \delta)^N$ (using $\int_{B_{\sqrt N}} (2\pi)^{-N/2} e^{-|x|^2 / 2} \dd x \le 1$, so $v_N N^{N/2} \le (2\pi e)^{N/2}$).
+Choosing $R$ large so that $\Pb(\|G\| > R \sqrt N) \le e^{-(A_* + 1) N}$ and then $\delta$ small so that $M (10 \sqrt e \, \delta)^N \le C'_{R, C, D}{}^N \delta^{\alpha N} \le e^{-(A_* + 1) N}$ proves \eqref{eq:real-gauss-poly}.
+
+Furthermore, \eqref{eq:real-gauss-poly} extends with adjusted $\delta$ to $m$ independent centered realified Gaussian rows in $\C^p$ ($N = p m$) whose complex covariances satisfy $c I_p \preceq \Sigma_{\C} \preceq C' I_p$ (with no lower bound on the real covariances): writing each row as $\sum_{a=1}^{2p} v_a g_a$ with independent standard real Gaussians $g_a$ gives $\Sigma_{\C} = \sum_{a=1}^{2p} v_a v_a^*$; by Cauchy--Binet, some $p$-column submatrix $V_I$ has $|\det V_I| \ge c^{p/2} \binom{2p}{p}^{-1/2}$ and $\|V_I\| \le \sqrt{C'}$, so conditioning on the remaining $p$ real coordinates per row and applying $V_I^{-1}$ reduces to a standard real Gaussian in $\R^N$ up to a fixed distance factor.
+
+\emph{Step 2: Whitening and full covariance.}
+Set $p := q h_0$ and vectorize site blocks in $\C^p$.
+By Proposition~\ref{prop:ordinary-sites}(1), deleting any $\lfloor \xi_* n \rfloor$ ordinary sites leaves the least singular value of $Z$ at least $e^{-C b^2}$.
+Fix small $\theta > 0$ (below $\min(\xi_* / 2, \eta / 20, \delta_{\mathrm{rect}} / 2)$ where $\delta_{\mathrm{rect}}$ comes from Lemma~\ref{lem:cross-row}(5) at width $h_0$, and also small compared with $\eta / (p(g + 1))$), put $m_0 := \lfloor \theta n \rfloor$, and choose $H_{\mathrm{min}} \subseteq O \setminus J_0$ of size $m_0$ minimizing $\det R$ for $R := \sum_{i \notin F} Z_i^* Z_i$, where $F := T_0 \cup J_0 \cup H_{\mathrm{min}}$.
+Then $e^{-2 C b^2} I_{h_0} \preceq R \preceq I_{h_0}$.
+Set $Y := Z R^{-1/2}$ on $O$ (extended by $0$ to $T_0$), so $\sum_{i \notin F} Y_i^* Y_i = I_{h_0}$ and off $F$ we have
+\begin{equation}\label{eq:whitened-eq}
+ (I_n \otimes \mathcal A_0) Y + \sum_{j=1}^g (W_j^\circ \otimes \mathcal A_j) Y + \sum_{j=1}^g (W_j^\circ \otimes I_p) V_j + D_{\mathrm{diag}} Y = E,
+\end{equation}
+where $\mathcal A_j$ is left multiplication by $A_j(\omega)$, $V_j$ is supported on $T_0$, $D_{\mathrm{diag}}$ is the bounded diagonal part on $O$, and $\|E\|_{\HS} \le \sqrt{h_0} e^{-b^4 + C b^2}$.
+Applying the second range of \eqref{eq:two-range-ext} to the stacked inputs $\mathcal A_j Y + V_j$ with erased set $F \setminus T_0$ and index $m_0$ yields a site $l_0 \in H_{\mathrm{min}}$ with $\|Y_{l_0}\|_{\HS}^2 \le C' / m_0$.
+Swapping $l_0$ with any $i \notin F$ and using minimality of $\det R$ gives
+\[
+ 1 \le \det\bigl(I_{h_0} - Y_i^* Y_i + Y_{l_0}^* Y_{l_0}\bigr) \le \exp\bigl(\|Y_{l_0}\|_{\HS}^2 - \|Y_i\|_{\HS}^2\bigr),
+\]
+whence $\max_{i \notin F} \|Y_i\|_{\HS} \le L / \sqrt n$ for a fixed $L = L_\theta$.
+Then $\|D_{\mathrm{diag}} Y_{F^c}\|_{\HS} = o(1)$ by the scheduled diagonal bound $\frac{1}{n} \sum_{i \in O} \sum_j |W_{j, ii}^{(n)}|^2 \rightarrow 0$, so Lemma~\ref{lem:cross-row}(5) yields a fixed $\kappa > 0$ such that almost surely eventually
+\begin{equation}\label{eq:whitened-cov}
+ \kappa I_p \preceq \sum_{i \notin F} \operatorname{vec}(Y_i)\operatorname{vec}(Y_i)^* \preceq h_0 I_p.
+\end{equation}
+
+\emph{Step 3: Excluding many polynomial zeros via cross rows.}
+Suppose \eqref{eq:separate-poly} fails.
+Set $z_i := \sqrt n\,\operatorname{vec}(Y_i)$ for $i \notin F$, and let $f_0$ be the Euclidean-unit normalization of the homogeneous degree-$D$ polynomial obtained from $f$ by substituting right multiplication by $R^{1/2} / \sqrt n$; since the inverse substitution on degree-$D$ polynomials has norm at most $C_{p, D} (\sqrt n \|R^{-1/2}\|)^D$, we have $|f_0(z_i)| \le e^{-b^3 + C_D b^2}$ and $\|z_i\| \le L$ on at least $4 \eta n / 5$ sites outside $F$.
+For small fixed $s_0 > 0$, independent Bernoulli($s_0$) sampling of $F^c$ (with $O_{L, h_0}(1/n)$ variance) selects a cross subset $J \subseteq F^c$ of size $|J| \le 2 s_0 n$ satisfying $(s_0 \kappa / 2) I_p \preceq \sum_{i \in J} \operatorname{vec}(Y_i)\operatorname{vec}(Y_i)^* \preceq 2 s_0 h_0 I_p$ while leaving a subset $S \subseteq (F \cup J)^c$ of size $\lfloor \eta n / 2 \rfloor$ of sites with $|f_0(z_i)| \le e^{-b^3 + C_D b^2}$ and $\|z_i\| \le L$.
+
+Fix a small accuracy $\epsilon > 0$.
+Choose a finite $\epsilon'$-net of unit homogeneous degree-$D$ polynomials on $\C^p$: because every unit homogeneous polynomial attains modulus at least $c_{p, D} > 0$ on the unit sphere, restricting a net center $p_0$ approximating $f_0$ to a complex line through $z_i$ in a maximizing unit direction yields a polynomial whose leading coefficient has modulus at least $c_{p, D}$ and whose constant term has modulus at most $c_{p, D} \epsilon^D$ (for large $n$), hence a root within $\epsilon$ of $z_i$.
+Moving every $z_i$ ($i \in S$) by at most $\epsilon$ to a zero of $p_0$ changes the old output in \eqref{eq:whitened-eq} on $I := J^c$ by at most $C_\tau \epsilon \sqrt n$ off at most $\tau n$ rows by Lemma~\ref{lem:cross-row}(2).
+Likewise, approximating $(Y_l)_{l \in J}$ by a center $w$ of a Euclidean $\epsilon$-net in the capped covariance region (cardinality at most $(C / \epsilon)^{2 p |J|}$) changes the cross rows by at most $C_\tau \epsilon \sqrt n$ off at most $\tau n$ rows.
+
+Freeze $(W_{j, I, I}^\circ)$ for prescribed $(F, J, S)$ and net centers.
+The scaled cross rows $Z_i := \sqrt n \sum_{j=1}^g \sum_{l \in J} W_{j, il}^\circ \mathcal A_j w_l$ ($i \in I \setminus F$) are centered and independent, with complex covariance between $c s_0 I_p$ and $C s_0 I_p$ by Lemma~\ref{lem:strict-algebra}(1); by Lemma~\ref{lem:cross-row}(3), couple them independently with matching realified Gaussian rows $G_i$ at accuracy $\epsilon$ and failure probability per good row small enough that more than $\tau n$ failures occur with probability at most $e^{-B_* n}$.
+Let $H_1 \subseteq I \setminus F$ omit at most $3 \tau n$ rows (covering bad rows, coupling failures, and both leakage sets).
+On $H_1$, the complex output dimension is $N_1 := p |H_1| \ge p n / 2$, while the old variable space on $I$ (including free variables for $z_i$ on $F$ and $V_j$ on $F$) has dimension $s_1 := p |I| + p g |F|$, and imposing $p_0(z_i) = 0$ on $i \in S$ leaves $l_1 := s_1 - |S| \le N_1 - \eta n / 4$ (for $\theta, \tau, s_0$ small).
+On the witness, the rescaled Gaussian $G / \sqrt{s_0}$ lies within $C'_\tau (\epsilon / \sqrt{s_0}) \sqrt{N_1}$ of the complex affine image of the common zero set of $p_0$ on the $|S|$ disjoint blocks.
+Choose $B_*$ large enough to absorb all at most $2^{4n}$ choices of $(F, J, S, H_1)$ plus $e^{2n}$, invoke \eqref{eq:real-gauss-poly} (in its real-covariance form) with $A_* := 2 B_*$, set $\epsilon := c_1 s_0$ with $c_1 > 0$ small enough for the tube radius, and then fix $s_0 > 0$ small enough that the net log-cardinality $O(s_0 \log(1 / s_0) n)$ is below $n$.
+The resulting union bound is summable in $n$, proving \eqref{eq:separate-poly} at fixed $\omega$ (and likewise for $L^\T$).
+
+Finally, for fixed $T_0, J_0$, the existence of $K_0$ with $\|(L Z)_{O \setminus J_0}\| \le e^{-b^4}$ is equivalent to bounding the operator norm of the uncorrected residual projected orthogonally off $\pi_{O \setminus J_0}(\mathcal J_0 \otimes \C^q)$ (a Borel projection by rank strata); since the remaining quantifiers range over compact spheres and finite site sets, failure of \eqref{eq:separate-poly} is measurable jointly in the sample and $\omega$.
+Fubini's theorem and dominated convergence therefore yield the simultaneous area conclusion on any compact regular region of $\mathcal X$.
+\end{proof}
+
+We now complete Section~\ref{sec:ordinary} by proving the projection bounds down to the least active rank $r$, invoking the small-disk height grids (Proposition~\ref{prop:grid-heights}), independent variance marks (Lemma~\ref{lem:marks}), and available sites, ordered packets, and marked-graph recovery (Lemmas~\ref{lem:ordinary-recovery}(1), \ref{lem:marked-graph}, and \ref{lem:ordered-packets}) from Section~\ref{sec:observations}---all of which depend only on Propositions~\ref{prop:weak-singular}, \ref{prop:algebraic-exp}, \ref{prop:ordinary-sites}, and \ref{prop:separate-poly}.
+
+\begin{proposition}\label{prop:proj-least-rank}
+Work in the setting of Theorem~\ref{thm:strict-block} with least active coefficient rank $r := \min_{1 \le j \le g} \rank_{\mathbb K}(A_j) \ge 1$, ordinary sites $O = T_0^c$ from Proposition~\ref{prop:ordinary-sites}, $\mathcal T_0 := (\C^q)^{T_0}$, $N := q |O|$, $b := \log n$, and $h := \lceil 400 q^2 b \rceil$.
+\begin{enumerate}
+ \item \emph{Full projection estimates beyond index $r$.}
+ Suppose one active coefficient $A_{d_*}$ of rank $r$ has the block form $A_{d_*} = \diag(B_0, 0)$ with $B_0 \in GL_r(\mathbb K)$ (in particular, $B_0 = I_r$).
+ Let $H := M_{T_0, T_0} + \delta_n I_{q |T_0|}$ for any prescribed deterministic scalar sequence $\delta_n$ (including $\delta_n = 0$ when $M_{T_0, T_0}$ is invertible over $\mathbb K$, or the sequence of Lemma~\ref{lem:principal-shift}), and set $L := M_{O, O} - M_{O, T_0} H^{-1} M_{T_0, O}$ on sizes where $H$ and $L$ are invertible over $\mathbb K$.
+ Write $s_1(L) \le \cdots \le s_N(L)$, $\ell_j := \log^- s_j(L)$, and $L^{-1} = \sum_{j=1}^N s_j(L)^{-1} y_j \widetilde y_j^\T$ for any paired right singular bases of $L$ and $L^\T$, with $\Pi_j := \pi_{\spn(y_1, \ldots, y_j)}$ and $\widetilde \Pi_j := \pi_{\spn(\widetilde y_1, \ldots, \widetilde y_j)}$.
+ Off a fixed finite base set, on each compact regular region of $\mathcal X$ and for every fixed $\varepsilon > 0$, almost surely eventually there exist level-independent ordinary subspaces $V_0, \widetilde V_0 \subseteq (\C^q)^O$ of total dimension at most $\varepsilon n$ such that, setting $P := \pi_{V_0^\perp}$ and $\widetilde P := \pi_{\widetilde V_0^\perp}$, outside a base set of area $o(1)$ on all sheets simultaneously for every $r < j \le h$:
+ \begin{itemize}
+  \item if $\ell_j \ge n / b^3$, there is a $j$-dimensional subspace on which every unit $v$ satisfies $\|L v\|, \|P v\| \le e^{-\ell_j + n / b^4}$ (and likewise for $L^\T, \widetilde P$);
+  \item for any paired right singular bases as above,
+  \begin{equation}\label{eq:proj-beyond-r}
+   e^{\ell_j} \max\bigl(\|P \Pi_j\|,\ \|\widetilde P \widetilde \Pi_j\|\bigr) \le e^{n / b^2} \le e^{2 n / b^2}
+   \qquad (r < j \le h),
+  \end{equation}
+  and consequently, for every $1 \le i \le r$,
+  \[
+   \log^+ s_i^\downarrow\bigl(P L^{-1} \widetilde P^\T\bigr) \le (\ell_i - 2 \ell_{r + 1})^+ + \frac{3 n}{b^2}.
+  \]
+ \end{itemize}
+ \item \emph{Strict comparison at cutoff $r$.}
+ For an arbitrary strictly expanding block $M$ over $\mathbb K$ with least active rank $r \ge 1$ (without requiring normalization of $A_{d_*}$), almost surely on sizes where $M$ is invertible over $\mathbb K$ there exist level-independent subspaces $V, W \subseteq (\C^q)^O$ of dimension sum $o(n)$ (with a choice measurable in the size-$n$ inputs and deterministic data alone) such that for every admissible pair $X, Y \supseteq \mathcal T_0$ of dimension sum $d = o(n)$ and exterior degree $u = o(n)$ satisfying $X \supseteq V$ or $Y \supseteq W$, and every $r \le k = o(n)$,
+ \begin{equation}\label{eq:strict-cutoff-r}
+  \frac{1}{n} \log|\det M| + \frac{1}{n} J_k(C) - \beta_{X, Y} \longrightarrow q\,l(M(s; \cdot))
+ \end{equation}
+ in $L^v_{\mathrm{loc}}(\C)$ for all $1 \le v < \infty$ (with maximum absolute error over all sheets), where $C := \pi_{X^\perp} M^{-1}|_{Y^\perp}$, and $\beta_{X, Y} = n^{-1} \log B(M)$ may be replaced by a level- and sheet-independent real scalar.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+\emph{Step 1: Small-disk heights, scaled pivot columns, and transpose determinant test.}
+For (1), enlarge $F_0$ to exclude all zeros and poles of $B_0$ and $\det B_0$ as well as the finite exclusions required by Lemma~\ref{lem:partial-recovery} and Proposition~\ref{prop:ordinary-sites}.
+Set the ordered-packet parameters in Lemma~\ref{lem:ordered-packets} to center fraction $s := 1 / 2$ and failure exponent $B := 20$ (producing the fixed mark fraction $\theta > 0$ and menu exponent $C$), and then apply Lemma~\ref{lem:marked-graph} with vector dimension $d := r + 1$, exponent parameter $A := 6$, edge and density parameters $\lambda = \xi := 1 / 100$, and chart-enlargement exponent $\gamma := 1 / 2500$, fixing $\kappa, \eta, \rho > 0$ independently of the sample and size.
+Cover the compact regular region by finitely many regular chart disks with room for enlargement, and work on one such disk and sheet.
+
+By Proposition~\ref{prop:grid-heights}, cover this disk by $O(n^{1 / 100})$ grid disks $D$ of radius $n^{-1 / 200}$ with bounded overlap, setting $D_1 := n^\gamma D$, $D^+ := n^\gamma D_1$, $g_0 := n / b^6$, $w := n^{1 - 1 / 1000}$, and bordered minor heights
+\[
+ F_j(\omega) := \log \max_{|I| = |J| = N - j} \bigl|(\det H) \det L_{I, J}\bigr|,
+ \qquad
+ v_j(D) := \sup_{D^+} F_j
+ \qquad (0 \le j \le h).
+\]
+Except on grid disks of total area $o(1)$, the set of good points in $D$ where the inverses exist and $0 \le v_j - F_j \le w$ ($0 \le j \le h$) has relative area at least $1 - b^{-60}$, and at every good point $|\ell_j - (v_j - v_{j - 1})^+| \le 3 w$ (by \eqref{eq:height-ell}).
+
+Fix a grid disk $D$ and an index $r < j \le h$ with $t := v_j - v_{j - 1} \ge n / (2 b^3)$.
+Choose (first in a fixed countable dense list) a minor attaining modulus at least $e^{v_j - 2 w}$ at some invertible point $z_* \in D$, let $p$ be its value multiplied by $e^{-v_j}$, and form the adjugate pivot column matrices $Z, \widetilde Z$ of width $j$ for $L$ and $L^\T$ with common scale $e^{-v_j} \det H$: the nonpivot rows form $p I_j$ (in suitable order), and the pivot rows equal the negative scaled pivot adjugate applied to the nonpivot columns on pivot rows.
+Every entry of $Z, \widetilde Z, L Z, L^\T \widetilde Z$ is zero or a signed scaled bordered minor of order $N - j$ or $N - j + 1$, hence a polynomial expression of degree $O(n)$ satisfying
+\begin{equation}\label{eq:pivot-bounds}
+ \|Z\|,\ \|\widetilde Z\| \le e^w,
+ \qquad
+ \|L Z\|,\ \|L^\T \widetilde Z\| \le e^{-t + w},
+ \qquad
+ |p| \le 1
+ \qquad \text{on } D^+
+\end{equation}
+(extending holomorphically across isolated poles).
+By the subharmonic mean-value inequality for $\log|p|$ on the triple-radius disk centered at $z_*$, the deficit $-\log|p|$ integrates on $D$ to at most $18 w\, A(D)$.
+
+Let $W_*$ be the first $r$ columns of $\widetilde Z$, and write $[W_*]_i \in M_r(\C)$ for its first $r$ rows at site $i$.
+We claim that outside grid disks of total area $o(1)$, simultaneously for all tested $j$,
+\begin{equation}\label{eq:trans-det-test}
+ \sup_D |\det [W_*]_i| \ge e^{-C_r w}
+ \qquad \text{outside at most } \frac{n}{100} \text{ ordinary sites},
+\end{equation}
+with $C_r := 101 r + 1$.
+Indeed, apply Proposition~\ref{prop:separate-poly} in both orientations with widths $r$ and $r + 1$, polynomial degree $r$, no sources, and fractions $1 / 100$ and $\kappa / 2$; discard grid disks on which more than half the area fails these tests (total area $o(1)$ by bounded overlap).
+On every remaining disk with an admissible pivot, the integrated deficit supplies a nonexceptional point $z' \in D$ where $|p(z')| \ge e^{-100 w}$ and the inverses exist.
+Orthonormalizing $W_*(z')$ via right multiplication by $(W_*^* W_*)^{-1/2}$ (of norm at most $e^{100 w}$ by the nonpivot block $p I_j$) yields an isometry with transpose residual less than $e^{-b^4}$, so applying \eqref{eq:separate-poly} to the determinant of the first $r$ rows (coefficient norm $\sqrt{r!}$) gives \eqref{eq:trans-det-test}.
+
+\emph{Step 2: Cancelling the reflected column via maximal minors and ordered recovery.}
+Introduce the independent variance marks of Lemma~\ref{lem:marks} on the marked color $d_*$ alone.
+Reveal the other colors, candidate data, and diagonals, then marks touching $I_0$, then marks touching $T_0$, and let $\mathcal V \subseteq O \setminus I_0$ be the available site set of Lemma~\ref{lem:ordinary-recovery}(1); then reveal all remaining marks outside pairs within $\mathcal V$.
+Thus $H$ and the Schur correction through $H$ are frozen on the remaining product space of marks within $\mathcal V$.
+
+For fixed $(D, j)$, consider the event on the remaining marks requiring field invertibilities, $N > h$, $t \ge n / (2 b^3)$, existence of the pivot, the ordinary Borel tests of Lemma~\ref{lem:ordinary-recovery}, and \eqref{eq:trans-det-test}.
+At each center $i \in \mathcal V$, assign score $t$ and the binary label recording whether \eqref{eq:trans-det-test} holds at $i$ (permitting equal labels); every member has at least $n / 2$ passing centers in $\mathcal V$.
+Lemma~\ref{lem:ordered-packets} (with $s = 1 / 2$ and $B = 20$) supplies, outside conditional probability $n^{-20}$, a bipartition of $\mathcal V$, a common leaf pool $U_*$ of size at most $n^{1 / 100}$, and at least $2 \theta n b_n$ distinct ordered marks $i \rightarrow l$ across the bipartition, each equipped with two permitted alternatives in the event (changing only row/column $i$ of $W_{d_*}^{(n)}$ with score $t_* \ge t$ and passing \eqref{eq:trans-det-test} at center $i$) whose row-$i$ difference in color $d_*$ is $d_{il} e_l + \sum_{v \in U_* \setminus \{l\}} \beta_v d_{iv} e_v$ ($\beta_v \in \{-1, 0, 1\}$, $|\supp \beta| \le 2 k_{\mathrm{pkt}}$).
+
+Now let $Z'$ consist of any $r + 1$ columns of $Z$, write $R_i \in M_{r, r + 1}(\C)$ for its first $r$ rows at site $i$, and define the cofactor vector $a_i \in \C^{r + 1}$ by $(a_i)_k := (-1)^{k - 1} \det (R_i)_{\widehat k}$ ($1 \le k \le r + 1$, deleting column $k$).
+By Laplace expansion, $R_i a_i = 0$ identically, so $A_{d_*} Z'_i a_i = \begin{pmatrix} B_0 R_i a_i \\ 0 \end{pmatrix} = 0$.
+Consequently, for any alternative with ordinary operator $L_*$, row-$i$ increments $\Delta_{il}$ in color $d_*$, and its own $r$-column transpose witness $W'_*$, the reflected column in $(L_* - L) Z' a_i$ vanishes identically, leaving only the center row $i$:
+\[
+ \Bigl\|[W'_*]_i^\T B_0 \sum_l \Delta_{il} R_l a_i\Bigr\|
+ = \bigl\|(W'_*)^\T (L_* - L) Z' a_i\bigr\|
+ \le e^{-t + O_r(w)}
+ \qquad \text{on } D^+,
+\]
+by \eqref{eq:pivot-bounds} at the two members and $\|a_i\| \le e^{O_r(w)}$.
+Multiplying on the left by $\adj([W'_*]_i^\T B_0)$ bounds every entry of $(\det B_0) (\det [W'_*]_i) \sum_l \Delta_{il} R_l a_i$ by $e^{-t + O_r(w)}$ on $D^+$.
+Because $\det B_0$ is uniformly bounded above and below on the compact regular chart while $\log|\det [W'_*]_i|$ is bounded above by $O_r(w)$ on $D^+$ and attains at least $-C_r w - O(1)$ somewhere in $D$ by \eqref{eq:trans-det-test}, the submean inequality on a disk of radius $4 \operatorname{rad}(D_1) \subset D^+$ about that point bounds the integrated deficit of $\log|(\det B_0)\det [W'_*]_i|$ on $2 D_1$ by $O_r(w) A(2 D_1)$.
+Applying the submean inequality to the logarithm of the modulus of each holomorphic entry of $\sum_l \Delta_{il} R_l a_i$ on a disk of radius $\operatorname{rad}(D_1)$ about any point in $D_1$ then removes the denominator and yields $\sup_{D_1} \bigl\|\sum_l \Delta_{il} R_l a_i\bigr\| \le e^{-t + O_r(w)}$.
+Taking the first row of each $R_l$, transposed to $Y_l \in \C^{r + 1}$, subtracting the bounds for the two alternatives, and dividing by the distinguished mark weight $d_{il}$ (whose reciprocal modulus is at most $3 n$) yields
+\begin{equation}\label{eq:marked-r-obs}
+ \sup_{D_1} \Bigl|a_i^\T \Bigl(Y_l + \sum_{v \in U_* \setminus \{l\}} \beta_v \frac{d_{iv}}{d_{il}} Y_v\Bigr)\Bigr|
+ \le e^{-t + g_0}
+\end{equation}
+on all $2 \theta n b_n$ selected marks, with the same algebraic degree-$O_r(n)$ vector $a_i$ at every comparison of center $i$.
+
+Consider any point of $D$ where the inverses exist, $|p| \ge e^{-g_0 / (100(r + 1))}$ (excluding relative area $O_r(w / g_0)$), and the degree-$r$ polynomial site test \eqref{eq:separate-poly} holds for $Z'$.
+Setting $B := ((Z')^* Z')^{1/2}$ gives an isometry $Z'_0 := Z' B^{-1}$ with residual less than $e^{-b^4}$ and first $r$ rows $R_i = R_i^0 B$.
+For every $v \in \C^{r + 1}$, $\det \binom{R_i}{v^\T} = (-1)^r v^\T a_i$, whence $a_i = (\det B) B^{-1} a(R_i^0)$, where the linear map $T_B := (\det B) B^{-1}$ has least singular value at least $s_{\min}(B)^r \ge |p|^r$.
+For every unit $u \in \C^{r + 1}$, writing $\tilde u := T_B^\T u / \|T_B^\T u\|$, the polynomial $\tilde u^\T a(R_i^0)$ is homogeneous of degree $r$ in the entries of $(Z'_0)_i$ with squared Euclidean coefficient norm $r! \sum_{k=1}^{r + 1} |\tilde u_k|^2 = r! \ge 1$ (since the $r + 1$ maximal minors use disjoint monomials); hence \eqref{eq:separate-poly} gives $|u^\T a_i| > |p|^r e^{-b^3} > e^{-g_0 / 2}$ outside fewer than $\kappa n$ centers.
+Lemma~\ref{lem:marked-graph} applied to \eqref{eq:marked-r-obs} at threshold $t - g_0$ therefore covers these points, up to relative area $O(n^{-\rho})$, by $O(n^{2 / 100})$ families, each with a fixed leaf set $J'$ of size at least $\eta n$ and a fixed subspace of $\C^{J'}$ of dimension at most $n^{2 / 100}$ within $e^{-t + 11 g_0}$ of every one of the $r + 1$ first-channel columns of $Z'$.
+Applying the single-copy specialization of Lemma~\ref{lem:partial-recovery} (with coordinate parameter sufficiently small for $\varepsilon$) to each family recovers every column of $Z'$ within $e^{-t + 12 g_0}$ of the common coordinate axes $(\C^q)^S$ plus an additional space of dimension at most $n^{3 / 20}$ per subset.
+
+Passing to a Borel relaxation at distance $e^{-t + 14 g_0}$ (using spans of rational complex columns for the additional spaces, valid by boundedness of $Z'$ on $D$) gives a Borel implication on the original input arrays alone whose conditional failure probability $O(n^{-20})$ sums over disks, indices, orientations, and sizes, together with the summable graph-prerequisite failures of Proposition~\ref{prop:marks-cube}.
+Hence the implication holds eventually almost surely under any cross-size coupling, and intersecting with the eventual polynomial visibility Proposition~\ref{prop:separate-poly} yields the recovery across all charts, disks, indices $r < j \le h$, and $(r + 1)$-subsets.
+Summing the common coordinate axes (allocated total dimension at most $\varepsilon n / 2$ across charts and orientations) and all additional spaces (total dimension $O(n^{1 / 100} h^{r + 2} n^{3 / 20}) = o(n)$) produces $V_0, \widetilde V_0$ of total dimension at most $\varepsilon n$.
+Outside base area $o(1)$ (collecting the polynomial-test exceptions, bad grid disks, and $O_r(h^{r + 2}(n^{-\rho} + w / g_0))$ relative area), every column of $Z$ has $\|P Z_{:, k}\| \le e^{-t + 14 g_0}$ whenever $\ell_j \ge n / b^3$ (as $t \ge n / (2 b^3)$ by \eqref{eq:height-ell}); since $s_{\min}(Z) \ge |p| \ge e^{-g_0 / (100(r + 1))}$, every unit vector $v$ in the $j$-dimensional span of $Z$ satisfies $\|L v\|, \|P v\| \le \sqrt j\, e^{-t + 15 g_0} \le e^{-\ell_j + n / b^4}$.
+The transpose orientation follows identically since $A_{d_*}^\T = \diag(B_0^\T, 0)$ has the same block form.
+
+\emph{Step 3: Descending projection recursion and proof of \eqref{eq:proj-beyond-r}.}
+By Proposition~\ref{prop:ordinary-sites}(3), outside an additional base set of area $o(1)$ we have $a_{h + 1} := e^{\ell_{h + 1}} \le e^{O(b^2)}$.
+Put $c_j := a_j \|P \Pi_j\|$ ($r < j \le h$), $c_{h + 1} := a_{h + 1}$, and $E := e^{n / b^4}$, and descend from $j = h$ down to $j = r + 1$.
+If $\ell_j < n / b^3$, then $c_j \le e^{n / b^3}$.
+Otherwise, let $U_j$ be the $j$-dimensional subspace from Step 2.
+If $\Pi_j|_{U_j}$ has least singular value below $1 / 2$, some unit $u \in U_j$ has $\|(I - \Pi_j) u\| \ge 1 / 2$, so $s_{j + 1}(L) \le 2 \|L u\| \le 2 E / a_j$, whence $a_j \le 2 E a_{j + 1}$ and $c_j \le 2 E c_{j + 1}$.
+Otherwise every unit $v \in \ran \Pi_j$ lifts to $u \in U_j$ with $\Pi_j u = v$ and $\|u\| \le 2$; then
+\[
+ \|P v\| = \|P \Pi_j u\| \le \|P u\| + \|P (I - \Pi_j) L^{-1}\| \, \|L u\|,
+\]
+and expanding $P(I - \Pi_j) L^{-1} = \sum_{i = j + 1}^h s_i(L)^{-1} P y_i \widetilde y_i^\T + P \sum_{i > h} s_i(L)^{-1} y_i \widetilde y_i^\T$ bounds $\|P(I - \Pi_j) L^{-1}\|$ by $a_{h + 1} + \sum_{i = j + 1}^h c_i$, yielding $c_j \le 2 E(1 + a_{h + 1} + \sum_{i = j + 1}^h c_i)$.
+In both cases, induction from $j = h$ down to $j = r + 1$ gives
+\[
+ \log^+ c_j \le \frac{n}{b^3} + O(b^2) + h \log\bigl(2 E(h + 2)\bigr) \le \frac{n}{b^2}
+\]
+for all large $n$, proving \eqref{eq:proj-beyond-r} (with the identical recursion for $\widetilde P \widetilde \Pi_j$).
+In $P L^{-1} \widetilde P^\T = \sum_{m=1}^r s_m^{-1} (P y_m)(\widetilde P \widetilde y_m)^\T + \sum_{m = r + 1}^h s_m^{-1} (P y_m)(\widetilde P \widetilde y_m)^\T + P \bigl(\sum_{m > h} s_m^{-1} y_m \widetilde y_m^\T\bigr) \widetilde P^\T$, dropping the first $i - 1$ rank-one terms leaves terms $i \le m \le r$ bounded in norm by $a_m e^{2 n / b^2} / a_{r + 1}^2$ (by \eqref{eq:proj-beyond-r} at $j = r + 1$), terms $r < m \le h$ bounded by $e^{n / b^2}$, and the tail bounded in operator norm by $a_{h + 1}$, yielding $\log^+ s_i^\downarrow(P L^{-1} \widetilde P^\T) \le (\ell_i - 2 \ell_{r + 1})^+ + 3 n / b^2$.
+
+\emph{Step 4: General blocks, measurable single-size selection, and proof of \eqref{eq:strict-cutoff-r}.}
+For an arbitrary strictly expanding block $M$ over $\mathbb K$ with active rank-$r$ coefficient $A_{d_*}$, choose invertible matrices $U_1, U_2 \in GL_q(\mathbb K)$ putting $U_1 A_{d_*} U_2 = \diag(I_r, 0)$, and apply part (1) with the deterministic shift $\delta_n$ of Lemma~\ref{lem:principal-shift} to the normalized pencil $M_{\mathrm{norm}} := (I_n \otimes U_1) M (I_n \otimes U_2)$.
+Writing $\mathcal B_{\mathrm{norm}} := (M_{\mathrm{norm}}^{-1})_{O, O}$, Lemma~\ref{lem:principal-shift} and \eqref{eq:proj-beyond-r} (dropping the first $r$ terms of $(L')^{-1}$) yield $\log^+ s_{r + 1}^\downarrow(P \mathcal B_{\mathrm{norm}}) \le 2 n / b^2$ and $\log^+ s_{r + 1}^\downarrow(\mathcal B_{\mathrm{norm}} \widetilde P^\T) \le 2 n / b^2$ outside area $o(1)$ on each compact regular region.
+Returning to the original ordinary inverse $\mathcal B := (M^{-1})_{O, O} = (I_O \otimes U_2) \mathcal B_{\mathrm{norm}} (I_O \otimes U_1)$, define $V_1$ as the span of all images of $V_0$ under all channel matrix units $I_O \otimes e_{ab}$ ($1 \le a, b \le q$), and $W_1$ as the span of all images of $\overline{\widetilde V_0}$ under all channel matrix units (multiplying dimensions by at most $q^2$).
+Then $\pi_{V_1^\perp} (I_O \otimes U_2) = \pi_{V_1^\perp} (I_O \otimes U_2) P$ and $(I_O \otimes U_1) \pi_{W_1^\perp} = \widetilde P^\T (I_O \otimes U_1) \pi_{W_1^\perp}$ pointwise on every regular sheet, so $\log^+ s_{r + 1}^\downarrow(\pi_{V_1^\perp} \mathcal B) \le 3 n / b^2$ and $\log^+ s_{r + 1}^\downarrow(\mathcal B \pi_{W_1^\perp}) \le 3 n / b^2$ outside area $o(1)$ on each compact regular set (since $U_1, U_2$ are bounded on compact sets).
+Diagonalizing along a countable regular compact exhaustion of $\Omega$ with $\varepsilon \downarrow 0$ shows that almost surely there exist ordinary level-independent subspaces $V, W$ of dimension sum $o(n)$ satisfying
+\begin{equation}\label{eq:r-plus-1-measure}
+ \frac{h}{n} \log^+ s_{r + 1}^\downarrow\bigl(\pi_{V^\perp} \mathcal B\bigr) \longrightarrow 0
+ \qquad\text{and}\qquad
+ \frac{h}{n} \log^+ s_{r + 1}^\downarrow\bigl(\mathcal B \pi_{W^\perp}\bigr) \longrightarrow 0
+\end{equation}
+in planar measure on every bounded disk (taking the maximum over all sheets).
+
+To obtain a Borel selection of $(V, W)$ using only the size-$n$ inputs and deterministic data, define on sizes where $M$ is invertible over $\mathbb K$ the functional
+\[
+ \Psi_n(V, W) := \frac{\dim V + \dim W}{n}
+ + \int_{\C} \min\biggl(1,\ \frac{h}{n} \max_{\omega \mid z} \max\Bigl(\log^+ s_{r + 1}^\downarrow\bigl(\pi_{V^\perp} \mathcal B(\omega)\bigr),\ \log^+ s_{r + 1}^\downarrow\bigl(\mathcal B(\omega) \pi_{W^\perp}\bigr)\Bigr)\biggr) \frac{e^{-|z|^2}}{\pi} \dd A(z).
+\]
+Choosing the first pair $(V, W)$ spanned by rational complex columns in a fixed countable enumeration achieving $\Psi_n(V, W) \le \inf \Psi_n + 1 / n$ (and $V = W = 0$ off the field-invertibility event) produces a measurable single-size selection whose value tends to $0$ almost surely on invertible sizes (by continuity of singular values, tightness of the Gaussian density, and the pathwise existence just proved), hence satisfies $\dim V + \dim W = o(n)$ and \eqref{eq:r-plus-1-measure} on every bounded disk.
+Applying Proposition~\ref{prop:prescribed-comparison}(3) with $k_0 = r$ immediately establishes \eqref{eq:strict-cutoff-r}.
+\end{proof}

@@ -1,0 +1,859 @@
+\section{Regime IV: the last singular direction for the negative transpose sign}\label{sec:negative-sign}
+
+This section completes the proof of Theorem~\ref{thm:strict-block} in Regime~IV of Proposition~\ref{prop:four-regimes}, where the least active coefficient rank satisfies $r \ge 2$, the compatible transpose sign is $\tau = -1$, and the signed-transpose distance $e_n$ tends to zero.
+Proposition~\ref{prop:signed-proj} already absorbs all singular directions from index $2$ through $r$ (\eqref{eq:signed-proj-high}) and improves the first singular direction to the height $m_- := \min(t/2, \max(u, d_*, a_*))$ (\eqref{eq:signed-proj-neg}).
+In contrast to the symmetric case $\tau = +1$, when $\tau = -1$ the common variation of a principal cofactor can vanish identically if the two normalized pivot columns coincide, leaving the symmetric part $D_j := R_j + R_j^\T$ of a scalar-deleted inverse uncontrolled in the rank-two test $K_*$ of Proposition~\ref{prop:rank-two-test}.
+We resolve this obstruction in five steps:
+first we reduce $K_*$ to the symmetric deleted-inverse scale $s_j^*$, designate a regular primary site, transfer the pivot, and construct a fixed row-interpolation list $J \subseteq \Omega$ (Subsection~\ref{subsec:neg-pivot});
+next we build a three-site one-changing-star trial cube with aligned heights and $m_0$ extra available sources, and differentiate the skew pivot-column difference on auxiliary axes to detect the symmetric combination $\vartheta u_0 U - v_0^\T V$ (Subsection~\ref{subsec:neg-diff});
+we then control the coefficients of that combination on a common source subspace via volume differentiation, three-regime singular-value removal with the one-column independent prescription \eqref{eq:signed-presc-indep}, and column-minor interpolation, and differentiate a second time on observed axes to prove a relative functional distance bound (Subsection~\ref{subsec:neg-source-dist});
+afterwards we prove a multi-direction single-functional variant of Lemma~\ref{lem:marked-graph}, construct analytic exterior-volume rows on fine disks, transfer two-weight alternatives through a split leaf pool, and recover the leading columns without incurring the deleted inverse norm $e^u$ (Subsection~\ref{subsec:neg-marked-recovery});
+finally we assemble the non-circular stage schedule, conditional member selection, disk summation, strengthened exterior-square principal shift, and rank-two reduction \eqref{eq:rank-two-reduction} to prove Theorem~\ref{thm:negative-sign} (Subsection~\ref{subsec:neg-proof}).
+
+Throughout this section we work in the prepared signed setting of Proposition~\ref{prop:signed-prep} with $\tau = -1$ and least active rank $r \ge 2$.
+Specifically, $W^{(n)} = (W_1^{(n)}, \ldots, W_g^{(n)})$ ($g \ge 1$) are independent Hermitian Wigner triangular arrays satisfying Definition~\ref{def:wigner-array} (\eqref{eq:loff}--\eqref{eq:dtrunc}) under an arbitrary coupling across sizes, and $(K_0, K_1, \ldots, K_g) \in M_q(\mathbb K)^{g+1}$ is a strictly expanding $q$-channel tuple over the finite algebraic extension $\mathbb K / \C(z)$ with connected branched surface $\mathcal X$ over $\Omega_0 := \C \setminus F_0$ (Proposition~\ref{prop:strict-flag}) such that all $g$ noise coefficients are active,
+\[
+ K_0^\T = -K_0,
+ \qquad
+ K_j^\T = -\sigma_j K_j \quad (1 \le j \le g),
+ \qquad
+ \sum_{j=1}^g \E\bigl[\|W_j^\circ - \sigma_j (W_j^\circ)^\T\|_{\HS}^2\bigr] = o(n)
+\]
+for fixed signs $\sigma_j \in \{1, -1\}$, and one marked color $d_{\mathrm{m}} \in \{1, \ldots, g\}$ of rank $r \ge 2$ has block form $K_{d_{\mathrm{m}}} = \diag(B_0, 0)$ with $B_0 \in GL_r(\mathbb K)$ and input sign $\sigma := \sigma_{d_{\mathrm{m}}}$.
+Applying the deterministic diagonal unitary site gauge $D_n$ of Proposition~\ref{prop:site-gauge} constructed from color $d_{\mathrm{m}}$ preserves Definition~\ref{def:wigner-array}, $\det M$, and the $o(n)$ signed-error bound; we write $W^{(n)}$ again for the gauged arrays and set $M := I_n \otimes K_0 + \sum_{j=1}^g W_j^{(n)} \otimes K_j$.
+
+We retain from Proposition~\ref{prop:ordinary-sites}, Lemma~\ref{lem:ordinary-recovery}(1), and Lemma~\ref{lem:principal-shift} the original ordinary site preparation $I_0$, $T_0$, $O := T_0^c$, $\mathcal J_0 := \sum_{j=1}^g \ran W_{j, O, T_0}^{(n)}$, $V_0 \subseteq O \setminus I_0$, and for any prescribed deterministic scalar sequence $\delta_n$ (on sizes where both $H$ and $L$ are invertible over $\mathbb K$, with the empty-block convention when $T_0 = \varnothing$) the shifted principal block and ordinary Schur complement
+\[
+ H := M_{T_0, T_0} + \delta_n I_{q|T_0|},
+ \qquad
+ L := M_{O, O} - M_{O, T_0} H^{-1} M_{T_0, O}.
+\]
+From Proposition~\ref{prop:signed-prep} (at deterministic stages $\nu = \nu(n) \rightarrow \infty$ with width $h_0 := h_\nu \ge 2 r^2$ and fixed stage choices specified in Subsection~\ref{subsec:neg-proof}), we retain the channel matrix $G \in GL_q(\mathbb K)$, the transformed operators
+\[
+ N := G^{-1} M,
+ \qquad
+ L' := G^{-1} L,
+ \qquad
+ C := (L')^{-1} = L^{-1} G,
+\]
+the enlarged ordinary preparation $A \supseteq I_0$, $T \supseteq T_0$, $O' := T^c$, $\Omega := O' \setminus A$, the level-independent output space $\mathcal E := \mathcal D \otimes \C^q$ on $O'$, the level-independent scale $\varepsilon \ge 0$ with $\zeta := \min(1, \varepsilon)$, the deterministic mark threshold $u_n \ge 0$ satisfying \eqref{eq:sp-prep-marks}, and the available site set $V' \subseteq V_0 \cap \Omega$.
+We use the same letter $G$ for the channel matrix and its sitewise repetitions; on each compact regular patch of $\mathcal X$ (off the fixed finite base exclusions of Propositions~\ref{prop:ordinary-sites}, \ref{prop:proj-least-rank}, and \ref{prop:signed-prep}), $G$ and $G^{-1}$ are uniformly bounded with bounded-degree polynomial expressions and common denominators uniformly bounded above and away from zero, $G$ preserves the active coordinate space (having zero lower-left $(q - r) \times r$ block), and $G^{-1} K_{d_{\mathrm{m}}} = \diag(B, 0)$ where $B, B^{-1}$ are uniformly bounded and satisfy $B^\T = -\sigma B$.
+All site sets carry all $q$ channels unless a coordinate is specified.
+In particular, because the two original correction ranges lie in $\mathcal J_0 \otimes \C^q$ and $\overline{\mathcal J_0} \otimes \C^q$, both vanish modulo $\mathcal E$ upon restricting to $O'$, as do all columns from $O \setminus O' \subseteq T$ since $\mathcal D = \overline{\mathcal D}$ contains $\ran W_{j, O', T}^{(n)}$ and its conjugate for all $1 \le j \le g$; combining this with \eqref{eq:sp-prep-defect} ($\tau = -1$) gives, modulo $\mathcal E$ on $O'$,
+\begin{equation}\label{eq:neg-quotient-eq}
+ N_{O', O'} v|_{O'} =
+ \begin{cases}
+  f|_{O'} & \text{if } L' v = f, \\
+  -f|_{O'} + O(n^4 \varepsilon \|v|_{O'}\|) & \text{if } (L')^\T v = f.
+ \end{cases}
+\end{equation}
+Multiplying \eqref{eq:neg-quotient-eq} on the left by $G$ preserves $\mathcal E$ and restores $M_{O', O'}$ for the enlarged polynomial visibility test \eqref{eq:enlarged-poly} of Proposition~\ref{prop:signed-prep}(2), while ordinary force and recovery bounds continue to use the original correction ranges $\mathcal J_0 \otimes \C^q$ and $\overline{\mathcal J_0} \otimes \C^q$.
+
+Fix a compact regular chart disk (with room for concentric enlargement inside a larger regular chart on one sheet branch of $\mathcal X$), set $b_* := \log n$, $g_0 := n / b_*^6$, $w := n^{1 - 1/1000}$, $\gamma := 1 / 2500$, and $h_* := \lceil 400 q^2 b_* \rceil$, and cover the chart by the bounded-overlap grid of disks $D$ of radius $n^{-1/200}$ from Proposition~\ref{prop:grid-heights}, with $D_1 := n^\gamma D$, $D^+ := n^{2\gamma} D$, and bordered minor heights $v_0, \ldots, v_{h_*}$ for $L$ weighted by $|\det H|$ on $D^+$.
+On each disk $D$, define
+\begin{equation}\label{eq:neg-heights}
+ \begin{split}
+  t &:= v_1 - v_0,
+  \qquad
+  u := (v_2 - v_1)^+,
+  \qquad
+  Z := e^{-v_1} (\det H) (\adj L) G, \\
+  \chi &:= \bigl\|(Z - Z^\T)_{\Omega, \Omega}\bigr\|_{D^+},
+  \qquad
+  d_* := \log^+(e^t \chi),
+  \qquad
+  a_* := \log^+(e^t \zeta), \\
+  m &:= \max(u, d_*, a_*),
+  \qquad
+  m_- := \min(t / 2, m),
+  \qquad
+  e_0 := e^{-t + \max(d_*, a_*)}.
+ \end{split}
+\end{equation}
+Write $s_1(L) \le \cdots \le s_{q|O|}(L)$ for the increasing singular values of $L$, $\ell_a := \log^- s_a(L)$, and $L^{-1} = \sum_{a = 1}^{q|O|} s_a(L)^{-1} y_a \widetilde y_a^\T$ for Borel paired right singular bases of $L$ and $L^\T$, with $\Pi_a := \pi_{\spn(y_1, \ldots, y_a)}$ and $\widetilde\Pi_a := \pi_{\spn(\widetilde y_1, \ldots, \widetilde y_a)}$; at every good point of $D$, \eqref{eq:height-ell} yields $|\ell_1 - t^+|, |\ell_2 - u| \le 3 w$.
+
+Fix a log allowance $\alpha > 0$, put $B_\alpha := e^{\alpha n}$, and fix an arbitrarily small dimension-fraction budget.
+By Proposition~\ref{prop:proj-least-rank}(1) (\eqref{eq:proj-beyond-r} for $r < a \le h_*$) and Proposition~\ref{prop:signed-proj}(1), (3), and (4) (\eqref{eq:signed-proj-high} for $2 \le a \le r$ and \eqref{eq:signed-proj-neg} for $a = 1$, applied at preliminary exponent tolerance $\alpha / 2$), almost surely on sizes where $H$ and $L$ are invertible over $\mathbb K$, there exist level-independent ordinary removed spaces within the dimension budget such that, closing their sum under all channel matrix units $I_O \otimes e_{ab}$ ($1 \le a, b \le q$) and adjoining $(\C^q)^{O \setminus \Omega}$ to form the complementary orthogonal projection $P_0$ supported on $\Omega$, the following hold at good points off vanishing base area:
+\begin{align}
+ e^{\ell_a} \max\bigl(\|P_0 \Pi_a\|,\ \|P_0 \widetilde\Pi_a\|\bigr) &\le B_\alpha
+ \qquad (2 \le a \le h_*),
+ \label{eq:neg-init-high} \\
+ \max\bigl(\|P_0 y_1\|,\ \|P_0 G^\T \widetilde y_1\|\bigr) &\lesssim B_\alpha e^{-m_-}
+ \qquad \text{whenever } t > 2 u + 100 \alpha n.
+ \label{eq:neg-init-first}
+\end{align}
+To obtain a Borel selection of $P_0$ depending solely on the size-$n$ inputs, minimize the joint failure area of \eqref{eq:neg-init-high}--\eqref{eq:neg-init-first} over rational complex spans within the dimension budget to within $1 / n$ (taking the first qualifying tuple in a fixed enumeration before closing under channel matrix units and adjoining $(\C^q)^{O \setminus \Omega}$); by continuity at each fixed rank and bounded convergence of the failure indicators, the stricter $\alpha / 2$ witnesses guarantee the $\alpha$ bounds off vanishing area.
+Call a point of $D$ \emph{qualified} if it is a good point of $D$, obeys the ordinary tail bound $\ell_{h_* + 1} = O(b_*^2)$ of Proposition~\ref{prop:ordinary-sites}(3) (\eqref{eq:ordinary-tail}), and satisfies \eqref{eq:neg-init-high}; note that \eqref{eq:neg-init-first} is used only in the final comparison and that $P_0$ need not be frozen before exposing marks.
+In the local arguments below, we write $X \lesssim Y$ for an upper bound $X \le e^{o(n)} Y$ with a deterministic sublinear exponent uniform over the tested configurations on the chart (displaying all factors of $B_\alpha$ explicitly), $X \gtrsim Y$ for $Y \lesssim X$, and $X \asymp Y$ for both inequalities; as verified in Subsection~\ref{subsec:neg-proof}, all stage-fixed sublinear log losses and prescription costs (beyond the explicit factor $1 / \zeta$) are $o(m_n)$ for a deterministic sequence $m_n = o(n)$ with $g_0 = o(m_n)$, and all downstream multiples of $m_n$ have bounded exponents independent of the stage width.
+
+\subsection{Pivot reduction, primary designation, and row interpolation}\label{subsec:neg-pivot}
+
+We begin by reducing the rank-two test $K_*$ to the symmetric part $D_j := R_j + R_j^\T$ of a scalar-deleted inverse, transferring the pivot to a designated primary site with a visible active entry, and constructing a bounded-size spatial row list $J \subseteq \Omega$ controlling all minors of $\lambda R_i + \mu R_i^\T$ up to order $k_0$.
+
+\begin{lemma}\label{lem:neg-pivot-reduction}
+Work on a grid disk $D$ in the standing setting above with $C = s_1(L)^{-1} y_1 (G^\T \widetilde y_1)^\T + C_2$.
+\begin{enumerate}
+ \item At every qualified point, $\|C_2\| \lesssim e^u$, $\|P_0 C_2\| + \|P_0 C_2^\T\| \lesssim B_\alpha$, and $\|P_0 y_1\| + \|P_0 G^\T \widetilde y_1\| \lesssim B_\alpha e^{-u}$.
+ In particular, whenever $t \le 2 u + 100 \alpha n$, we have $\log^+ \|P_0 C P_0^\T\| \le 102 \alpha n + o(n)$.
+ \item Assume $t > 2 u + 100 \alpha n$, and call the first channel coordinate $j$ of an available site in $V' \subseteq \Omega$ (with insertion $e_j$) a \emph{regular pivot} at a qualified point $z_* \in D$ if $|(y_1)_j|, |(G^\T \widetilde y_1)_j| \ge e^{-b_*^4}$ at $z_*$.
+ Define
+ \[
+  \beta_j := Z_{jj},
+  \qquad
+  x_j := \frac{C e_j}{C_{jj}},
+  \qquad
+  y'_j := \frac{C^\T e_j}{C_{jj}},
+  \qquad
+  R_j := C - C_{jj} x_j (y'_j)^\T,
+  \qquad
+  D_j := R_j + R_j^\T,
+ \]
+ together with $\Gamma_j := \|\beta_j (D_j)_{\Omega, :} P_0^\T\|_{D^+}$ and $s_j^* := \min(t, t + \log \Gamma_j)$.
+ Call a regular pivot \emph{passing} at $z_*$ if each nonzero norm among $\Gamma_j$, $\|\beta_j R_j P_0^\T\|_{D^+}$, and $\|\beta_j R_j^\T P_0^\T\|_{D^+}$ is attained within a factor $e^w$ at $z_*$.
+ Then after clearing a fixed bounded-degree denominator $\Delta_G$ of $G$ to power $2$, $\beta_j x_j$, $\beta_j y'_j$, and $\beta_j R_j$ are polynomial expressions of algebraic degree $O(n)$ in the fixed generators with suprema at most $e^{O(\log n)}$, $e^{O(\log n)}$, and $e^{u + O(\log n)}$ on $D^+$ respectively.
+ At a passing pivot $j$, we have $|\beta_j(z_*)| \ge e^{-O(w)}$, and on $D$ off relative area $O(w / g_0)$ we have $|\beta_j| \ge e^{-g_0}$; at every good point where $|\beta_j| \ge e^{-g_0}$,
+ \begin{equation}\label{eq:neg-pivot-bounds}
+  |C_{jj}| \asymp e^t,
+  \qquad
+  \|x_j\| + \|y'_j\| \lesssim 1,
+  \qquad
+  \|R_j\| \lesssim e^u,
+  \qquad
+  \|(x_j - y'_j)_\Omega\| \lesssim e^{-t + d_*},
+ \end{equation}
+ while at qualified points $\|P_0 R_j\| + \|P_0 R_j^\T\| \lesssim B_\alpha$ and $\Gamma_j \lesssim B_\alpha e^{s_j^* - t}$.
+ Moreover, if an orthogonal projection $P \le P_0$ satisfies $\|P x_j\| + \|P y'_j\| \lesssim B_\alpha e^{-m'}$ for some $0 \le m' \le t / 2$, then
+ \begin{equation}\label{eq:neg-kstar-bound}
+  K_*(P C P^\T) \lesssim B_\alpha^3 \bigl(1 + e^{d_* - m'} + e^{s_j^* - 2 m'}\bigr)
+ \end{equation}
+ (and $K_*(P C P^\T) \lesssim B_\alpha^4$ when $m' = t / 2$).
+ Consequently, under \eqref{eq:neg-init-first}, the only case where \eqref{eq:neg-kstar-bound} does not already yield $\log K_*(P_0 C P_0^\T) \le O(\alpha n) + o(n)$ is
+ \begin{equation}\label{eq:neg-remaining-case}
+  s_j^* > 2 m + 60 \alpha n \qquad \text{at every passing pivot } j,
+ \end{equation}
+ on which $\varepsilon = \zeta < 1$, $e_0 = \max(e^{-t + d_*}, \varepsilon)$, and for any passing pivot $j$ (writing $s := s_j^*$, $\Gamma := \Gamma_j$),
+ \begin{equation}\label{eq:neg-scale-ineq}
+  \Gamma \ge e^{-t + s},
+  \qquad
+  \frac{e_0}{\Gamma} \le e^{-s + \max(d_*, a_*)},
+  \qquad
+  \frac{\varepsilon e^u}{\Gamma} \le e^{a_* + u - s} \le e^{-60 \alpha n},
+  \qquad
+  \varepsilon e^u \le e^{-60 \alpha n}.
+ \end{equation}
+ \item Suppose \eqref{eq:neg-remaining-case} holds at $z_*$ for a chosen passing pivot $j$, and pick a coordinate vector $e$ such that $A_1 := P_0^\T e$ satisfies $\|(\beta_j D_j A_1)_\Omega\|(z_*) \ge e^{-w} \Gamma / \sqrt{q|O|}$.
+ Under the enlarged degree-two polynomial test \eqref{eq:enlarged-poly} at $z_*$ (width $2$, one source $j$), outside an arbitrarily small fixed fraction of sites in $V'$, the first two active rows of $[x_j, D_j A_1]$ have $2 \times 2$ determinant of modulus $\gtrsim \Gamma$ at $z_*$.
+ Designating any such primary site distinct from the site of $j$ (with first and second active coordinates $i, l$, requiring regularity at $i$), on $D$ off relative area $O(w / g_0)$ we have $|\beta_i|, |\beta_j|, |(\beta_j x_j)_i|, |(\beta_j y'_j)_i| \ge e^{-O(g_0)}$ and that $2 \times 2$ determinant remains $\gtrsim \Gamma$; at every resulting good point, setting $A' := A_1 - e_j x_j^\T A_1$, $X := I - x_j e_i^\T / (x_j)_i$, and $Y := I - y'_j e_i^\T / (y'_j)_i$, we have
+ \begin{equation}\label{eq:neg-pivot-transfer}
+  \|A'\| \lesssim 1,
+  \qquad
+  \|R_i A'\| + \|R_i^\T A'\| \lesssim B_\alpha,
+  \qquad
+  \|(D_i A')_\Omega\| \lesssim \Gamma,
+  \qquad
+  |(D_i A')_l| \gtrsim \Gamma.
+ \end{equation}
+ \item Fix $k_0 := 4 r + 6 h_0 + 2$, let $R_0 := R_i$ at a designated primary site with active coordinate set $I$ ($|I| = r$), and put $K(\lambda, \mu) := \lambda R_0 + \mu R_0^\T$ and $K_\Omega := K(\lambda, \mu)_{\Omega, \Omega}$ ($\lambda, \mu \in \C$).
+ Under the integrated oscillation tests at $z_*$ for the $(k + 1)$-column coefficient matrices of all $k$-minors of $\beta_i K_\Omega$ ($1 \le k \le k_0$, all minor orders through $k + 1$, costing an arbitrarily small fixed fraction of sites off vanishing base area), there exists a single spatial row list $J \subseteq \Omega$ of size at most $J_{\max} := r + \sum_{k = 1}^{k_0} k(k + 1)$ containing $I$ such that, off relative area $O_{k_0}(w / g_0)$ in $D$, simultaneously for all $(\lambda, \mu) \in \C^2$ and $1 \le k \le k_0$, every $k$-minor of $K_\Omega$ is bounded up to $e^{o(m_n)}$ by the largest absolute $k$-minor of $K_J := (K_\Omega)_{J, :}$.
+ Consequently, whenever $s_{k_0}^\downarrow(K_J) \lesssim \delta$, we have
+ \begin{equation}\label{eq:neg-row-interp}
+  s_{k_0}^\downarrow(K_\Omega) \lesssim \delta,
+  \qquad
+  \|K_\Omega v\| \lesssim \|K_J v\| + \delta \|v\|
+  \qquad \text{for all } v.
+ \end{equation}
+ The same statement holds with rows and columns interchanged.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For (1), at every qualified point we have $\|C_2\| = \|(\sum_{a = 2}^{q|O|} s_a(L)^{-1} y_a \widetilde y_a^\T) G\| \le \|G\| s_2(L)^{-1} \lesssim e^u$.
+Because $\ker P_0$ is invariant under all channel matrix units, $P_0$ commutes with $I_O \otimes G$ and $I_O \otimes G^\T$; applying \eqref{eq:neg-init-high} to each singular summand $2 \le a \le h_*$ and using the tail bound $\ell_{h_* + 1} = O(b_*^2)$ in operator norm gives $\|P_0 C_2\| + \|P_0 C_2^\T\| \lesssim B_\alpha$, while \eqref{eq:neg-init-high} at $a = 2$ yields $\|P_0 y_1\| + \|P_0 G^\T \widetilde y_1\| \lesssim B_\alpha e^{-u}$.
+When $t \le 2 u + 100 \alpha n$, expanding $P_0 C P_0^\T = s_1(L)^{-1} (P_0 y_1)(P_0 G^\T \widetilde y_1)^\T + P_0 C_2 P_0^\T$ gives $\|P_0 C P_0^\T\| \lesssim B_\alpha + e^{t - 2 u + O(w)} B_\alpha^2 \lesssim e^{102 \alpha n}$.
+
+For (2), note first that by Jacobi's complementary minor identity, for any order-$k$ minor of $C = L^{-1} G$, expanding in the $k$-minors of $G$ expresses $\Delta_G^k (\det H) (\det L)$ times that minor as a sum of products of bordered minors $(\det H) \det L_{\widehat{I'}, \widehat{J'}}$ of order $q|O| - k$ and $k$-minors of $\Delta_G G$, hence as a polynomial expression of algebraic degree $O_k(n)$ with supremum on $D^+$ at most $e^{v_k + O_k(\log n)}$.
+Applying this at $k = 1$ gives the polynomial representations and upper bounds for $\beta_j = e^{-v_1} (\det H)(\det L) C_{jj}$, $\beta_j x_j = Z e_j$, and $\beta_j y'_j = Z^\T e_j$.
+At $k = 2$, because $\beta_j / C_{jj} = e^{-v_1} (\det H)(\det L)$, every entry $(\beta_j R_j)_{ab} = e^{-v_1} (\det H)(\det L) \det C_{\{a, j\}, \{b, j\}}$ cancels $C_{jj}$ and therefore admits a polynomial expression of algebraic degree $O(n)$ (after clearing $\Delta_G^2$) of supremum at most $e^{v_2 - v_1 + O(\log n)} = e^{u + O(\log n)}$ on $D^+$.
+At a regular pivot $j$ at $z_*$, the singular gap $t - u > 50 \alpha n$ gives $\log|C_{jj}| = t + O(w)$ and $\log|e^{-v_1} \det H \det L| = -t + O(w)$, whence $|\beta_j(z_*)| \ge e^{-O(w)}$.
+Notice that because $y_1, \widetilde y_1$ have residuals at most $e^{-t + 3 w} \le e^{-b_*^4}$ under $L, L^\T$ and the first row of $G^\T$ has norm bounded below on the patch, Proposition~\ref{prop:separate-poly} (width $1$, degree $1$, no sources) ensures that all but an arbitrarily small fixed fraction of sites in $V'$ are regular pivots at $z_*$; moreover, since $e^{-v_1}$ cancels in ratios to $D^+$ suprema and $P_0$ is level-independent, averaging Lemma~\ref{lem:oscillation}(2) over $j$ and applying Markov's inequality shows that requiring the three norms to be attained within $e^w$ at $z_*$ excludes only an arbitrarily small fixed fraction of pivots off vanishing base area.
+Applying the supermean inequality to the nonnegative superharmonic deficit $\log \sup_{D^+} |\Delta_G \beta_j| - \log |\Delta_G \beta_j|$ on the triple-radius disk centered at $z_*$ (contained in $D^+$, as in Proposition~\ref{prop:grid-heights}(4)) and using Markov's inequality yields $|\beta_j| \ge e^{-g_0}$ on $D$ off relative area $O(w / g_0)$.
+
+At every good point where $|\beta_j| \ge e^{-g_0}$, the gap forces $|(y_1)_j|, |(G^\T \widetilde y_1)_j| \ge e^{-O(g_0 + w)}$ and $|C_{jj}| \asymp e^t$; hence $x_j$ and $y'_j$ agree with $y_1 / (y_1)_j$ and $G^\T \widetilde y_1 / (G^\T \widetilde y_1)_j$ up to error $e^{-t + u + O(g_0 + w)}$, giving $\|x_j\| + \|y'_j\| \lesssim 1$, while $R_j = C(I - e_j (y'_j)^\T)$ suppresses the leading rank-one term by the same factor, giving $\|R_j\| \lesssim e^u$.
+Moreover, $(x_j - y'_j)_\Omega$ is the $j$-th column of $(Z - Z^\T)_{\Omega, \Omega} / \beta_j$, giving $\|(x_j - y'_j)_\Omega\| \lesssim e^{-t + d_*}$ and establishing \eqref{eq:neg-pivot-bounds}.
+At qualified points, combining the rank-one suppression with part~(1) gives $\|P_0 R_j\| + \|P_0 R_j^\T\| \lesssim B_\alpha$; thus at a passing pivot $j$, all three $D^+$ suprema in the definition of passing are $\lesssim B_\alpha$, and in particular $\Gamma_j \lesssim B_\alpha e^{s_j^* - t}$.
+
+Now let $P \le P_0$ (so $\ran P \subseteq \Omega$) satisfy $\|P x_j\| + \|P y'_j\| \lesssim B_\alpha e^{-m'}$ with $0 \le m' \le t / 2$.
+In $P C P^\T = P R_j P^\T + C_{jj} (P x_j)(P y'_j)^\T$, we have $\|P R_j P^\T\| \lesssim B_\alpha$ and $\|P D_j P^\T\| \lesssim B_\alpha e^{s_j^* - t}$ (using $\Gamma_j / |\beta_j|$ when $\Gamma_j < 1$, and $2\|P R_j\|$ when $\Gamma_j \ge 1$).
+For the skew norm, $P(C - C^\T) P^\T = P(R_j - R_j^\T) P^\T + C_{jj}[(P x_j)(P(y'_j - x_j))^\T - (P(y'_j - x_j))(P x_j)^\T]$ has norm $\lesssim B_\alpha + B_\alpha e^{d_* - m'}$.
+For any unit vectors $u_1, u_2$ with $W := [u_1, u_2]$, set $M_R := W^\T P R_j P^\T W$, $p := W^\T P x_j$, and $q' := W^\T P y'_j$; then
+\[
+ \det(W^\T P C P^\T W) = \det M_R + C_{jj} (q')^\T \adj(M_R) p.
+\]
+Here $|\det M_R| \lesssim B_\alpha^2$, replacing $q'$ by $p$ costs at most $|C_{jj}| \|q' - p\| \|\adj(M_R)\| \|p\| \lesssim B_\alpha^2 e^{d_* - m'}$, and for any $2 \times 2$ matrix $M_R$ the symmetric part of its adjugate equals $\frac{1}{2} \adj(M_R + M_R^\T)$, whose norm is $\frac{1}{2} \|M_R + M_R^\T\| \lesssim B_\alpha e^{s_j^* - t}$; hence $|C_{jj} p^\T \adj(M_R) p| \lesssim B_\alpha^3 e^{s_j^* - 2 m'}$.
+Taking the maximum in \eqref{eq:rank-two-ratio} proves \eqref{eq:neg-kstar-bound} (and at $m' = t / 2$, $\|P C P^\T\| \lesssim B_\alpha^2$ gives $K_*(P C P^\T) \lesssim B_\alpha^4$ directly).
+Under \eqref{eq:neg-init-first}, since $t - u > t / 2 + 50 \alpha n$, transferring from $y_1, G^\T \widetilde y_1$ to $x_j, y'_j$ allows $m' := m_-$; if $m_- = t / 2$ or some passing pivot violates \eqref{eq:neg-remaining-case}, then \eqref{eq:neg-kstar-bound} already gives $\log K_*(P_0 C P_0^\T) \le O(\alpha n) + o(n)$.
+On \eqref{eq:neg-remaining-case}, since $s_j^* \le t$, we have $2 m + 60 \alpha n < t$, so $a_* \le m < t / 2 < t$, which forces $\varepsilon = \zeta < 1$ and $e_0 = \max(e^{-t + d_*}, \varepsilon)$; all four inequalities in \eqref{eq:neg-scale-ineq} follow immediately from $s = \min(t, t + \log \Gamma)$ and $u, d_*, a_* \le m < (s - 60 \alpha n) / 2$.
+
+For (3), restrict $[x_j, D_j A_1]$ to $O'$.
+Because $L' x_j = C_{jj}^{-1} e_j$, $L'(R_j A_1) = A_1 - ((y'_j)^\T A_1) e_j$, and $(L')^\T (R_j^\T A_1) = A_1 - (x_j^\T A_1) e_j$, applying \eqref{eq:neg-quotient-eq} cancels the two $A_1|_{O'}$ forces off $j$, showing that modulo $\mathcal E + (\C^q)^{\{j\}}$, $N_{O', O'} (x_j|_{O'})$ vanishes and $N_{O', O'} ((D_j A_1)|_{O'})$ has norm at most $C n^4 \varepsilon \|R_j^\T A_1\| \lesssim \varepsilon B_\alpha$.
+Since $(x_j)_j = 1$ and $(D_j A_1)_j = 0$, the two-column exterior volume satisfies $\|x_j|_{O'} \wedge (D_j A_1)|_{O'}\| \ge \|(D_j A_1)_{O'}\| \ge \|(D_j A_1)_\Omega\| \gtrsim \Gamma$ at $z_*$, while $\|D_j A_1\| \le \|R_j P_0^\T\| + \|R_j^\T P_0^\T\| \lesssim B_\alpha$.
+Thus orthonormalizing $[x_j, D_j A_1]|_{O'} = Z_{\mathrm{piv}} R_{\mathrm{piv}}$ costs $\|R_{\mathrm{piv}}^{-1}\| \lesssim B_\alpha / \Gamma$ and satisfies $|\det R_{\mathrm{piv}}| \gtrsim \Gamma$, giving $Z_{\mathrm{piv}}$ a residual under $M_{O', O'} = G N_{O', O'}$ off $j$ modulo $\mathcal E$ at most $\lesssim \varepsilon B_\alpha^2 / \Gamma \le e^{-58 \alpha n} \ll e^{-b_*^4}$ by \eqref{eq:neg-scale-ineq}.
+By the enlarged degree-two polynomial test \eqref{eq:enlarged-poly} on the first two active rows of $Z_{\mathrm{piv}}$, outside an arbitrarily small fixed fraction of sites in $V'$, the $2 \times 2$ determinant of the first two active rows of $Z_{\mathrm{piv}}$ exceeds $e^{-b_*^3}$; multiplying by $|\det R_{\mathrm{piv}}| \gtrsim \Gamma$ bounds the original $2 \times 2$ determinant below by $\gtrsim \Gamma$ with no factor of $B_\alpha$.
+Multiplying this $2 \times 2$ determinant by $\beta_j^2$ yields a degree-$O(n)$ polynomial (after clearing $\Delta_G^2$) whose $D^+$ supremum is at most $e^{O(w)} \Gamma$ (since rows $i, l$ lie in $\Omega$); the supermean inequality from $z_*$ preserves this lower bound up to $e^{O(g_0)}$ on $D$ off relative area $O(w / g_0)$, and the same argument bounds $|\beta_i|, |\beta_j|, |(\beta_j x_j)_i|, |(\beta_j y'_j)_i|$ below by $e^{-O(g_0)}$.
+
+At every resulting good point, we have $X R_i Y^\T = R_i$ (as row $i$ and column $i$ of $R_i$ vanish) and $X C = X R_j$, $C Y^\T = R_j Y^\T$ (as $X x_j = Y y'_j = 0$), yielding the exact pivot-transfer identity
+\[
+ R_i = X R_j Y^\T - \frac{(X R_j e_i)(e_i^\T R_j Y^\T)}{C_{ii}}.
+\]
+Here $\|A'\| \lesssim 1$, $X^\T A' = A'$ (since $x_j^\T A' = 0$), $Y^\T A' - A' = -((y'_j - x_j)^\T A' / (y'_j)_i) e_i$ has norm $\lesssim e^{-t + d_*}$ (as $A'$ is supported on $\Omega$), and $R_j A' = R_j A_1$, $R_j^\T A' = R_j^\T A_1$ have norms $\lesssim B_\alpha$.
+Using $\|R_j\| \lesssim e^u$, $|C_{ii}| \asymp e^t$, and $u + d_* < t$, each product correction in $R_i A'$ and $R_i^\T A'$ has norm $\lesssim (B_\alpha + e^{-t + d_* + u}) e^{u - t} \lesssim B_\alpha e^{u - t}$, giving $\|R_i A'\| + \|R_i^\T A'\| \lesssim B_\alpha$.
+Furthermore, on output rows in $\Omega$, $\|(Y - X)_{\Omega, :}\| \lesssim \|(x_j - y'_j)_\Omega\| \lesssim e^{-t + d_*}$, whence
+\[
+ \|(D_i A' - X D_j A_1)_\Omega\| \lesssim B_\alpha \bigl(e^{-t + d_* + u} + e^{-t + u}\bigr),
+\]
+which is exponentially smaller than $\Gamma$ by \eqref{eq:neg-remaining-case}--\eqref{eq:neg-scale-ineq}.
+Since $\|(X D_j A_1)_\Omega\| \lesssim \Gamma$ and $(X D_j A_1)_l$ equals the tested $2 \times 2$ determinant divided by $(x_j)_i$, this proves \eqref{eq:neg-pivot-transfer}.
+
+For (4), for each $1 \le k \le k_0$ form the matrix $M^{(k)}$ with $k + 1$ columns whose rows list the $(\lambda, \mu)$-monomial coefficients of all $k$-minors of $\beta_i K_\Omega$.
+After clearing $\Delta_G^{2k}$, every minor of $M^{(k)}$ of order $r' \le k + 1$ is a polynomial expression of algebraic degree $O_{k_0}(n)$, and the disk scalar $e^{-v_1}$ cancels in ratios of values to $D^+$ suprema; averaging Lemma~\ref{lem:oscillation}(2) over sites $i$ and applying Markov's inequality shows that requiring each nonzero $M^{(k)}$ and each order $r' \le k + 1$ to attain its $D^+$ supremum within $e^w$ at $z_*$ excludes an arbitrarily small fixed fraction of sites off vanishing base area.
+At a passing site $i$, pick for each nonzero $M^{(k)}$ a largest absolute minor of its rank $r_k \le k + 1$ at $z_*$ (which is maximal on $D^+$ by the oscillation test).
+By the supermean inequality from $z_*$, each chosen minor remains within $e^{O(g_0)}$ of the $D^+$ supremum of all order-$r_k$ minors of $M^{(k)}$ off relative area $O_{k_0}(w / g_0)$ in $D$.
+By row replacement in that pivot minor, every coefficient row of $M^{(k)}$ expands in the $r_k$ selected rows with coefficients of modulus at most $e^{O(g_0)}$.
+Collecting all spatial row indices occurring in those selected $k$-minors across $1 \le k \le k_0$ together with $I$ forms $J \subseteq \Omega$ of size at most $J_{\max}$, and evaluating against $(\lambda^k, \lambda^{k-1} \mu, \ldots, \mu^k)^\T$ and dividing by $\beta_i^k$ yields the stated $k$-minor dominance.
+
+To deduce \eqref{eq:neg-row-interp} when $s_{k_0}^\downarrow(K_J) \lesssim \delta$, note that the case $\rank K_\Omega < k_0$ gives $s_{k_0}^\downarrow(K_\Omega) = 0$ immediately; otherwise,
+\[
+ \Bigl\|\bigwedge^{k_0} K_\Omega\Bigr\|
+ \le (q|O|)^{k_0} \max |k_0\text{-minor of } K_\Omega|
+ \lesssim \max |k_0\text{-minor of } K_J|
+ \le \Bigl\|\bigwedge^{k_0} K_J\Bigr\|,
+\]
+while $\|\bigwedge^{k_0 - 1} K_J\| \le \|\bigwedge^{k_0 - 1} K_\Omega\|$, so dividing consecutive exterior norms gives $s_{k_0}^\downarrow(K_\Omega) \lesssim s_{k_0}^\downarrow(K_J) \lesssim \delta$.
+For the vector bound (trivial when $K_\Omega = 0$), put $k := \min(k_0 - 1, \rank K_\Omega) \ge 1$ and choose a largest absolute $k$-minor of $K_J$ on rows $I_k \subseteq J$ and columns $J_k$, so $|\det (K_\Omega)_{I_k, J_k}| \gtrsim \|\bigwedge^k K_\Omega\|$.
+Matching every row of $K_\Omega$ on columns $J_k$ by a linear combination of rows $I_k$ costs coefficients $\lesssim 1$ by Cramer's rule, while the residual at any other column is an appended $(k + 1)$-minor divided by the $k$-minor, which vanishes if $k = \rank K_\Omega$ and otherwise has modulus at most $\|\bigwedge^{k_0} K_\Omega\| / |\det (K_\Omega)_{I_k, J_k}| \lesssim s_{k_0}^\downarrow(K_\Omega) \lesssim \delta$.
+Summing over rows gives $\|K_\Omega v\| \lesssim \|K_J v\| + \delta \|v\|$, proving \eqref{eq:neg-row-interp}; transposing yields the column version.
+\end{proof}
+
+\subsection{Three-site trial cube, extra sources, and first differentiation}\label{subsec:neg-diff}
+
+We next set up the three-site one-changing-star trial cube with aligned heights, verify the common-force prescription hypothesis on its positive differences, approximate the selected rows $N_J$ by $m_0$ extra available sources $B_{\mathrm{src}}$, and differentiate the skew pivot-column difference on the auxiliary axes.
+
+\begin{lemma}\label{lem:neg-cube-sources}
+Work on a grid disk $D$ under the standing setting, and consider a fixed designated triple $(i_0, i_1, i_2)$ of distinct sites in $V'$ and an $m_1$-cube of marked stars at $i_0$ (with fixed stars at $i_1, i_2$) produced by Proposition~\ref{prop:signed-prep}(6) and Lemma~\ref{lem:sp-nonprincipal-del}(2), where $i_0$ is a designated primary site (with active block $I$, first two active coordinates $i, l$) passing \eqref{eq:sp-nonprinc-del} for $L$, all corners satisfy the member tests (including \eqref{eq:neg-remaining-case} at their own reference pivots), and the joint set $J_{\mathrm{cube}}$ of central sites and changed leaves obeys $\|\pi_{\mathcal E}|_{J_{\mathrm{cube}}}\| \le 1 / 2$.
+Order $I_{\mathrm{row}} := (I_{i_0}, I_{i_1})$ and $I_{\mathrm{col}} := (I_{i_0}, I_{i_2})$ (each of size $R := 2 r$) first in row and column coordinates, and write
+\[
+ L' = \begin{pmatrix} A_* & b_1 \\ c_1 & D_* \end{pmatrix},
+ \qquad
+ f := -D_*^{-1} c_1,
+ \qquad
+ g := -b_1 D_*^{-1},
+ \qquad
+ S := A_* + b_1 f,
+ \qquad
+ \mathcal X := \binom{I_R}{f},
+ \qquad
+ \mathcal Y := \binom{I_R}{g^\T}
+\]
+(restoring spatial orders in $\mathcal X, \mathcal Y$).
+\begin{enumerate}
+ \item \emph{(Channel-change height alignment and positive-difference prescription.)}
+ For every $0 \le j' \le R$, the maximum order-$j'$ minor modulus $M_{j'}(S)$ obeys
+ \[
+  \binom{R}{j'}^{-1} e^{-O_r(b_*^4)} e^{v_{R - j'} - O_r(w)}
+  \le \bigl|\det H (\det G)^{|O|} \det D_*\bigr|\, M_{j'}(S)
+  \le e^{v_{R - j'} + O_r(\log n)}
+ \]
+ at $z_*$, so the $R$ successive height groupings of Lemma~\ref{lem:sp-nonprincipal-del}(2) align all corner heights $v_0, \ldots, v_R$ within $O_r(w)$ while preserving disjoint nonempty leaf changes across axes.
+ Reversing axes so a corner maximizing $e_0$ sits at $0$ (using its $v_1, j, A_1, J, \Gamma, s$ henceforth), splitting the remaining axes into observed $\xi \in \{0, 1\}^{p_1}$ and auxiliary $\eta \in \{0, 1\}^{p_2}$, and setting
+ \[
+  d_D := e^{-v_R} \det H (\det G)^{|O|} \det D_*,
+  \qquad
+  \varpi := \pm e^{-v_1} \det H (\det G)^{|O|} \det D_*,
+  \qquad
+  p_0(S) := \det S_{\widehat i, \widehat i}
+ \]
+ (with sign matching $\varpi p_0(S) = \beta_i$), the quantities $d_D$, the affine coefficients of $d_D f, d_D g$, and the corner values of $\beta_i, \beta_i x_i, \beta_i y'_i$ have moduli at most $e^{O_r(w)}$ on $D^+$, $|d_D(z_*)| \ge e^{-O_r(w)}$, and every corner obeys $\|(\beta_i (x_i - y'_i))_\Omega\|_{D^+} \le e^{O_r(w)} e_0$.
+ Moreover, on either axis group, only the first $r$ columns $I$ have nonzero linear parts in $\mathcal X, \mathcal Y$, and at every point with $|d_D| \ge e^{-g_0}$ the two positive-difference lists satisfy all hypotheses of Proposition~\ref{prop:signed-prep}(5) (\eqref{eq:signed-presc-force}) with cost $e^{o(m_n)}(\|H_1\| + \|H_2\| + \|H_1 - H_2\| / \zeta)$ on every common subspace of dimension at least $h_0$ (and identically for any exterior alternative at its own base corner and scale $\varepsilon$).
+ \item \emph{(Extra sources and bounded-coefficient lift.)}
+ Fix $m_0 > 4 J_{\max} + 2 k_0 + 6 h_0 + 10 r$ (tending to $\infty$ with the stage), let $R_0 := R_i$ at the unforced corner, and set
+ \[
+  N_J := \binom{(R_0)_{J, \Omega}}{(R_0^\T)_{J, \Omega}},
+  \qquad
+  \rho_0 := e^{2 m_n} (\varepsilon e^u + e_0).
+ \]
+ Drawing $m_0$ distinct first-channel coordinates $b_1^\circ, \ldots, b_{m_0}^\circ$ sequentially from available sites in $V'$ avoiding the three central sites, all primary leaves, and their bad-projection neighbors from Proposition~\ref{prop:signed-prep}(6) (forming the insertion matrix $B_{\mathrm{src}}$ and preserving $\|\pi_{\mathcal E}|_{J_{\mathrm{all}}}\| \le 1 / 2$ on the joint source union), under the enlarged linear visibility test \eqref{eq:enlarged-poly} (fraction $\theta_0 < 1 / 32$, width $1$, degree $1$, source set $J \cup \{i\} \subseteq \Omega$), with draw probability at least $1 - 2^{-m_0}$ at each passing point we have
+ \begin{equation}\label{eq:neg-src-interp}
+  \|v^\T N_J\| \lesssim \|v^\T N_J B_{\mathrm{src}}\| + \rho_0 \|v\|
+  \qquad \text{for all } v \in \C^{2|J|}.
+ \end{equation}
+ Consequently, averaging in area yields a deterministic list $B_{\mathrm{src}}$ for each member such that \eqref{eq:neg-src-interp} holds off additional relative area at most $2^{-m_0 / 2}$.
+ Whenever \eqref{eq:neg-src-interp} holds, there exists a column $c_b \in \C^{m_0}$ (selected from a fixed finite stage list of Cramer-rule quotients of degree-$O_{m_0}(n)$ polynomials on $D$) such that $b := B_{\mathrm{src}} c_b$ obeys
+ \begin{equation}\label{eq:neg-b-lift}
+  \|c_b\| \lesssim 1,
+  \qquad
+  \|N_J (b - A')\| \lesssim \rho_0,
+ \end{equation}
+ and $k := (R_0 b)_I$, $k' := (R_0^\T b)_I$ satisfy
+ \begin{equation}\label{eq:neg-k-bounds}
+  \|k\| + \|k'\| \lesssim B_\alpha,
+  \qquad
+  |(k + k')_l| \gtrsim \Gamma.
+ \end{equation}
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+For (1), because $G$ has zero lower-left $(q - r) \times r$ block and invertible upper-left block $G_{11}$, the columns of $G$ indexed by $I_{\mathrm{row}}$ lie inside $I_{\mathrm{row}}$ with block $\diag(G_{11}, G_{11})$, so Jacobi's complementary minor identity for $L' = G^{-1} L$ yields
+\[
+ \bigl|\det H (\det G)^{|O|} \det D_*\bigr|
+ = \bigl|\det H (\det L) \det C_{I_{\mathrm{col}}, I_{\mathrm{row}}}\bigr|
+ = |\det G_{11}|^2 \bigl|\det H \det L_{\widehat{I_{\mathrm{row}}}, \widehat{I_{\mathrm{col}}}}\bigr|.
+\]
+Since $G_{11}, G_{11}^{-1}$ are uniformly bounded on the compact patch, the full deletion bound \eqref{eq:sp-nonprinc-del} for $L$ transfers to $D_*$.
+Moreover, $S^{-1} = C_{I_{\mathrm{col}}, I_{\mathrm{row}}}$ has decreasing singular values bounded above by $\|G\| s_a(L)^{-1}$, so the increasing singular values $u_1 \le \cdots \le u_R$ of $S$ satisfy $u_a \ge \|G\|^{-1} s_a(L)$.
+Multiplying $\binom{R}{j'} M_{j'}(S) \ge \|\bigwedge^{j'} S\| = \prod_{a = R - j' + 1}^R u_a$ by $|\det H (\det G)^{|O|} \det D_*|$ and comparing with the order-$(q|O| - R + j')$ bordered minors of $L'$ (expanded via Jacobi's identity into minors of $L$ and $G$ as in Lemma~\ref{lem:neg-pivot-reduction}(2)) proves the two-sided height estimate for $M_{j'}(S)$ at $z_*$.
+The $R$ Gowers box-norm groupings of Lemma~\ref{lem:sp-nonprincipal-del}(2) therefore align $v_0, \ldots, v_R$ across all surviving corners within $O_r(w)$ while preserving disjoint nonempty leaf changes.
+
+Because $G^{-1} K_{d_{\mathrm{m}}} = \diag(B, 0)$ is supported strictly in the active block $I$, the block $D_*$ is constant across the cube and only the first $r$ columns of $c_1$ and rows of $b_1$ vary.
+By Cramer's rule, every entry of $d_D f$ and $d_D g$ is a scaled order-$(q|O| - R)$ minor of $L'$, hence bounded by $e^{O_r(w)}$ on $D^+$ (after bounded clearing $\Delta_G^R$); similarly, $\beta_i = \varpi p_0(S)$ (from block Schur complementation of $L'_{\widehat i, \widehat i}$) and $\beta_i x_i, \beta_i y'_i$ have corner moduli at most $e^{O_r(w)}$ on $D^+$, $|d_D(z_*)| \ge e^{-O_r(w)}$, and maximizing $e_0$ at the unforced corner gives $\|(\beta_i (x_i - y'_i))_\Omega\|_{D^+} \le e^{O_r(w)} e_0$ at every corner because the base height $v_1$ agrees with every corner height up to $O_r(w)$.
+
+To verify Proposition~\ref{prop:signed-prep}(5) for the positive differences of $\mathcal X$ and $\mathcal Y$ (on the $r$ changing columns $I$) at any point with $|d_D| \ge e^{-g_0}$, pad the positive differences by zero on the $R$ central rows and apply $L'$ and $(L')^\T$ at the unforced corner.
+Off the three central sites, the outputs equal $-\Delta c_1$ and $-\Delta b_1^\T$.
+At any leaf $v$ changing on edge $\{i_0, v\}$ with sign $\epsilon_v \in \{1, -1\}$, the force of $L'$ is $-\epsilon_v d_{v i_0} B$, while the force of $-(L')^\T$ ($\tau = -1$) is $\epsilon_v d_{i_0 v} B^\T = -\epsilon_v \sigma d_{i_0 v} B$ (using $B^\T = -\sigma B$).
+By \eqref{eq:sp-prep-marks} and the disjoint nonempty leaf supports across axes (with $|d_{v i_0}| \ge 1 / (3n)$ and bounded $B^{-1}$), the first force matrix has minimum stretch at least $c / n$ on the leaves and agrees with the second up to error at most $C u_n \le C \varepsilon$ (on the member test $u_n \le \varepsilon$).
+Multiplying the first equation by $G$ (for $L$) and substituting $G^{-\T}$ into the second (for $L^\T$), the ordinary force bound \eqref{eq:force-bound} gives minimum stretch at least $n^{-6}$ on both positive-difference lists, while $|d_D| \ge e^{-g_0}$ bounds their norms by $e^{2 g_0}$.
+Passing to $N_{O', O'}$ and $-(N_{O', O'})^\T$ modulo $\mathcal E$ via \eqref{eq:neg-quotient-eq} preserves both leaf forces up to error $O(n^4 \varepsilon e^{2 g_0})$, and $\|\pi_{\mathcal E}|_{J_{\mathrm{cube}}}\| \le 1 / 2$ holds on the joint source set by the greedy-colored trial construction.
+Thus Proposition~\ref{prop:signed-prep}(5) yields \eqref{eq:signed-presc-force} with cost $e^{o(m_n)}(\|H_1\| + \|H_2\| + \|H_1 - H_2\| / \zeta)$ on every common subspace of dimension at least $h_0$.
+
+For (2), replace $\Omega$ by $O'$ in the columns of $N_J$, and let $Z_J$ be an isometry onto the left singular space of $N_J^\T|_{O'}$ for singular values strictly exceeding $\rho_0$ (of dimension $d_J \le 2 |J| \le 2 J_{\max} < m_0 / 2$).
+Because $L' (R_0)_{:, J} = E_J - e_i (y'_i)_J^\T$ and $(L')^\T (R_0^\T)_{:, J} = E_J - e_i (x_i)_J^\T$ are supported strictly on $J \cup \{i\} \subseteq \Omega$, \eqref{eq:neg-quotient-eq} and $\|R_0\| \lesssim e^u$ imply that the residual of $Z_J$ under $N_{O', O'}$ (and hence $M_{O', O'}$) off $J \cup \{i\}$ modulo $\mathcal E$ has norm at most $C n^4 \varepsilon e^{u + O(g_0 + w)} / \rho_0 \le e^{-m_n} \ll e^{-b_*^4}$.
+Draw $m_0$ sites sequentially and uniformly from the remaining available sites in $V'$ avoiding occupied sites and their bad-projection neighbors (excluding $O(k_n^3) = o(n)$ positions per step by Proposition~\ref{prop:signed-prep}(6), which guarantees $\|\pi_{\mathcal E}|_{J_{\mathrm{all}}}\| \le 1 / 2$ on the final union).
+At each step before the observations of $Z_J$ reach rank $d_J$, pick a unit vector in the kernel of the previously accepted first-channel rows; by enlarged linear visibility \eqref{eq:enlarged-poly} at fraction $\theta_0 < 1 / 32$, the next draw's first-channel entry has modulus at least $e^{-b_*^3}$ with conditional probability at least $1 - 2 \theta_0$, in which case we accept the row.
+Failing to reach rank $d_J$ requires at least $m_0 - d_J + 1 > m_0 / 2$ rejected steps, which has probability at most $2^{m_0} (2 \theta_0)^{m_0 / 2} < 2^{-m_0}$.
+On success, the selected $d_J$-row Gram determinant yields a restriction inverse of norm at most $e^{O(m_0 b_*^3)}$; restoring the singular values $\le \rho_0$ and restricting to $\Omega$ establishes \eqref{eq:neg-src-interp}.
+Averaging over passing points of $D$ and applying Markov's inequality fixes one list $B_{\mathrm{src}}$ with additional relative area loss at most $2^{-m_0 / 2}$.
+
+Finally, \eqref{eq:neg-src-interp} bounds the row quadratic form of $N_J$ by a subexponential multiple of that of the full-row-rank matrix $[N_J B_{\mathrm{src}},\ \rho_0 I_{2|J|}]$.
+Lifting $N_J A'$ by a minimum-norm solution $(c', d')$ (with $\|c'\| + \|d'\| \lesssim \|A'\| \lesssim 1$) and then replacing it by the basic solution supported on the $2|J|$ columns of a largest absolute full-row minor of $[N_J B_{\mathrm{src}},\ \rho_0 I_{2|J|}]$ multiplies coefficients by at most $\sqrt{2|J|}$ via Cramer's rule and yields $c_b$ (the $B_{\mathrm{src}}$-part) satisfying \eqref{eq:neg-b-lift}.
+Multiplying the system by $\beta_i \beta_j$ and clearing $\Delta_G^2$ expresses each basic solution $c_b$ as a polynomial column divided by a scalar polynomial of degree $O_{m_0}(n)$ on $D$, ranging over the at most $\binom{m_0 + 2 J_{\max}}{2 J_{\max}}$ choices of column subsets (fixed at the stage).
+Since $I \subseteq J$ and $\rho_0 / \Gamma \le e^{2 m_n} (\varepsilon e^u + e_0) / \Gamma \le e^{-50 \alpha n}$ by \eqref{eq:neg-scale-ineq}, combining \eqref{eq:neg-b-lift} with \eqref{eq:neg-pivot-transfer} gives \eqref{eq:neg-k-bounds}.
+\end{proof}
+
+We now differentiate the skew difference $(b_s^\circ)^\T (x_i - y'_i)$ on the auxiliary Boolean axes to detect the symmetric combination $\vartheta u_0 U - v_0^\T V$ of two exterior alternatives at a supplied mark.
+
+\begin{lemma}\label{lem:neg-first-diff}
+Keep the setting of Lemma~\ref{lem:neg-cube-sources} at a base exterior member $a$ with fixed extra sources $B_{\mathrm{src}} = [b_1^\circ, \ldots, b_{m_0}^\circ]$.
+At each observed corner $(\xi, 0)$ ($\xi \in \{0, 1\}^{p_1}$), abbreviate $x := x_i$, $y := y'_i$, $h := x_I$, $h' := y_I$, $R_\xi := R_i$, and $\beta := \beta_i$, and for each extra source $b_s^\circ$ ($1 \le s \le m_0$) set $z := R_\xi b_s^\circ$, $z' := R_\xi^\T b_s^\circ$, $k := z_I$, and $k' := z'_I$, defining
+\[
+ U := \beta^2 \bigl(z (h')^\T - x (k')^\T\bigr),
+ \qquad
+ V := \beta^2 \bigl(z' h^\T - y k^\T\bigr).
+\]
+Let $E := \C^{m_0 \cdot 2^{p_1}}$ be the Euclidean space of scalar arrays indexed by $(b_s^\circ, \xi)$.
+For any available site $p \in V' \setminus \{i_0, i_1, i_2\}$, let $\pi_p$ extract its first $r$ (active) rows and define $T_p : \C^{2 r^2} \rightarrow E$ by
+\begin{equation}\label{eq:neg-Tp-def}
+ (T_p c)(b_s^\circ, \xi) := \sum_{\nu = 1}^r (\pi_p)_{\nu, :} \bigl(U v_\nu + V v'_\nu\bigr),
+ \qquad
+ c = (v_\nu, v'_\nu)_{\nu = 1}^r \in \C^{2 r^2}.
+\end{equation}
+Consider two exterior alternatives at a supplied mark of center $p$ and distinguished leaf $v$ from Lemma~\ref{lem:ordered-packets} with scalar row and column differences $d_1, d_2$ on $(p, v)$, and set $\vartheta := \sigma d_2 / d_1$ (so $|\vartheta| = 1$, $|\vartheta - 1| \le C n u_n$, and $|d_1|^{-1} \le 3 n$).
+Let $a'$ be either alternative, write $D_{*, a'} - D_{*, a} = \pi_p^\T u_0 + v_0 \pi_p$ (extended by zero on the central coordinates), and assume the auxiliary axes are partitioned into $2(M_2 + 1)$ disjoint groups of length at least $h_0 + (2 R + p_1) (R + m_0)^2$, where $M_2 := M((R + m_0)^2, (p_1 + 1)(R + m_0)^2 + 8 r^2, 0, 2 R)$ is the deletion bound of Lemma~\ref{lem:cofactor-deriv}(1).
+At any parameter where $|d_D| \ge e^{-g_0}$ holds at both $a$ and $a'$, $u_n \le \varepsilon$ holds at $a'$, and $a'$ satisfies the common-force prescription \eqref{eq:signed-presc-force} at site $p$ on at least $M_2 + 1$ of the auxiliary groups restricted to the common kernel determined by $\widehat S_{a'}$ below, every active matrix entry $(c, d) \in \{1, \ldots, r\}^2$ satisfies
+\begin{equation}\label{eq:neg-first-diff}
+ [\vartheta u_0 U - v_0^\T V]_{c d} = T_p c_0 + e,
+ \qquad
+ \|c_0\| \lesssim 1,
+ \qquad
+ \|e\| \lesssim e_0,
+\end{equation}
+as an equality of arrays in $E$ (with $c_0, e$ allowed to depend on $a'$, $(c, d)$, and the parameter).
+\end{lemma}
+
+\begin{proof}
+Adjoin $B_{\mathrm{src}}$ as $m_0$ extra columns and $B_{\mathrm{src}}^\T$ as $m_0$ extra rows (with zero $m_0 \times m_0$ bottom-right block) to $L'$ before eliminating $D_*$, obtaining the $(R + m_0) \times (R + m_0)$ enlarged Schur complement
+\[
+ \widehat S := \begin{pmatrix} A_* + b_1 f & -b_1 D_*^{-1} B_{\mathrm{src}} \\ -B_{\mathrm{src}}^\T D_*^{-1} c_1 & -B_{\mathrm{src}}^\T D_*^{-1} B_{\mathrm{src}} \end{pmatrix}
+\]
+and the enlarged lifts $\widehat{\mathcal X}, \widehat{\mathcal Y}$ (whose extra $m_0$ columns are constant in the primary cube variables, so their only changing positive differences remain the $r$ columns $I$).
+Eliminate all original central coordinates $\widehat i$ other than $i$ from $\widehat S$, keeping coordinate $i$ and the $m_0$ extra slots; the pivot determinant of this second elimination is $p_0(\widehat S) := \det S_{\widehat i, \widehat i} = p_0(S)$.
+Since eliminating $\widehat i$ from the enlarged matrix is equivalent to eliminating $L'_{\widehat i, \widehat i}$ (whose zero-padded inverse is $R_\xi$), the $(s, i)$ entry of the resulting $(1 + m_0) \times (1 + m_0)$ Schur complement equals $-(b_s^\circ)^\T (L'_{\widehat i, \widehat i})^{-1} L'_{\widehat i, i} = (b_s^\circ)^\T x$ and its $(i, s)$ entry equals $-L'_{i, \widehat i} (L'_{\widehat i, \widehat i})^{-1} b_s^\circ = (b_s^\circ)^\T y$.
+Hence, letting $q_s(W)$ be the difference between the minors of $W$ adjoining row $s$, column $i$ and adjoining row $i$, column $s$ (placed last) to the pivot $(\widehat i, \widehat i)$, we have $q_s(\widehat S) / p_0(\widehat S) = (b_s^\circ)^\T (x - y)$.
+
+For each $1 \le s \le m_0$ and each observed corner $\xi \in \{0, 1\}^{p_1}$, put $\widehat S_\xi := \widehat S_a(\xi, 0)$ and define the degree-$R$ polynomial on $M_{R + m_0}(\C)$
+\[
+ P_{s, \xi}(W) := \varpi^2 \bigl(p_0(\widehat S_\xi) q_s(W) - q_s(\widehat S_\xi) p_0(W)\bigr).
+\]
+At every auxiliary corner $\eta \in \{0, 1\}^{p_2}$ of the base member $a$, we have $\varpi p_0 = \beta_i$ and $|\varpi q_s(\widehat S_a(\xi, \eta))| = |(b_s^\circ)^\T \beta_i (x_i - y'_i)| \le e^{O_r(w)} e_0$ by Lemma~\ref{lem:neg-cube-sources}(1), so $\max_\eta |P_{s, \xi}(\widehat S_a(\xi, \eta))| \lesssim e_0$.
+Differentiating $q_s / p_0$ at $\widehat S_\xi$ pairs a variation $\delta \widehat S$ with the second-stage left and right lifts of $i$ and $s$; composing with the first-stage lifts $\widehat{\mathcal X}_a^0, \widehat{\mathcal Y}_a^0$ yields ordinary lifts $x, -z$ on the right (with $I$-slot entries $h, -k$) and $y, -z'$ on the left (with $I$-slot entries $h', -k'$), so for any variation $W_0$ on the ordinary matrix $L'$ the differential of $P_{s, \xi}$ at $\widehat S_\xi$ equals $\beta^2(-(z')^\T W_0 x + y^\T W_0 z)$ (extending across singular pivots by polynomiality).
+
+Expand $\widehat S_{a'}(\xi, \eta) = \widehat S_{a'}(\xi, 0) + C_{a'}(\xi) \eta + B_{a'}(\eta)$ in the auxiliary variables $\eta$, where $B_{a'}(\eta)$ is homogeneous square-free quadratic in the $a_2 := (R + m_0)^2$ entries of $\widehat S_{a'}$ and $C_{a'}(\xi)$ is affine in $\xi$ (encoding $(p_1 + 1) a_2$ linear forms in $\eta$).
+By the two resolvent factorizations for $\Delta := \pi_p^\T u_0 + v_0 \pi_p$,
+\[
+ \widehat S_{a'} - \widehat S_a
+ = \widehat{\mathcal Y}_{a'}^\T \Delta \widehat{\mathcal X}_a
+ = \widehat{\mathcal Y}_a^\T \Delta \widehat{\mathcal X}_{a'},
+\]
+the unreduced quadratic difference $\Delta_{\widehat S}(\xi, \eta) := \widehat S_{a'}(\xi, \eta) - \widehat S_a(\xi, \eta)$ uses the first factorization for $\eta$ in the left border and the second for $\eta$ in the right border, so its linear part in $\eta$ at $\eta = 0$ is
+\[
+ L_\Delta(\xi; \eta) := (\widehat{\mathcal Y}_{a'}^+(\eta))^\T \Delta \widehat{\mathcal X}_a^0(\xi) + (\widehat{\mathcal Y}_a^0(\xi))^\T \Delta \widehat{\mathcal X}_{a'}^+(\eta).
+\]
+Apply Lemma~\ref{lem:cofactor-deriv}(1) to the weighted degree-$\le 2 R$ polynomial $P_{s, \xi}(\widehat S_{a'}(\xi, 0) + C_{a'}(\xi) \eta + B_{a'}(\eta) - \Delta_{\widehat S}(\xi, \eta))$ (which equals $P_{s, \xi}(\widehat S_a(\xi, \eta))$ at all corners $\eta$), taking the $a_2$ quadratics of $B_{a'}$ and the $(p_1 + 1) a_2 + 8 r^2$ linear forms consisting of $C_{a'}$ and the eight $r \times r$ positive-difference observations $\pi_p \mathcal X^+, \pi_p \mathcal Y^+, u_0 \mathcal X^+, v_0^\T \mathcal Y^+$ for both $a$ and $a'$ on the changing slots $I$ (all independent of $\xi$ and $s$).
+Let the common kernel in each auxiliary group annihilate both the at most $(2 R - 1) a_2$ excluded forms $\Lambda(B_{a'})$ and the $(p_1 + 1) a_2$ linear forms of $C_{a'}$ (at most $(2 R + p_1) a_2$ constraints, determined solely by $\widehat S_{a'}$, leaving dimension at least $h_0$ per group).
+By assumption, at least $M_2 + 1$ disjoint auxiliary groups pass the prescription \eqref{eq:signed-presc-force} at site $p$, so at least one passing group avoids all at most $M_2$ coordinate deletions (which are common to all $s$ and $\xi$).
+
+On that surviving group's common kernel, choose a direction $\dot\eta$ prescribing, on the $r$ changing slots $I$,
+\[
+ \pi_p \mathcal X_{a'}^+(\dot\eta) = W_1,
+ \qquad
+ \pi_p \mathcal Y_{a'}^+(\dot\eta) = \vartheta W_1,
+\]
+where $W_1 := e_c e_d^\T$ is the $(c, d)$ matrix unit.
+Because $|\vartheta - 1| \le C n u_n \le C n \varepsilon$ (and $|\vartheta - 1| \le 2$ when $\varepsilon \ge 1$), \eqref{eq:signed-presc-force} yields $\|\dot\eta\| \lesssim 1$ (including when $\varepsilon = 0$, where $u_n = 0$ and $\vartheta = 1$).
+Putting $H_1 := u_0 \mathcal X_{a'}^+(\dot\eta)$ and $H_2 := v_0^\T \mathcal Y_{a'}^+(\dot\eta)$ on the changing slots $I$, we have $\|H_1\| + \|H_2\| \lesssim 1$ by the response bounds at $a'$ and the increment bounds (no new inverse entry enters since extra columns have zero positive differences).
+Evaluating the differential of $P_{s, \xi}$ at $\widehat S_\xi$ on $L_\Delta(\xi; \dot\eta)$ splits into the two lift pairings (before multiplying by $\beta^2$):
+\begin{align*}
+ &-\vartheta (W_1 k')^\T u_0 x - (H_2 k')^\T \pi_p x - (\pi_p z')^\T H_1 h - (v_0^\T z')^\T W_1 h, \\
+ &\phantom{-}\vartheta (W_1 h')^\T u_0 z + (H_2 h')^\T \pi_p z + (\pi_p y)^\T H_1 k + (v_0^\T y)^\T W_1 k.
+\end{align*}
+Summing these two lines and multiplying by $\beta^2$ yields
+\[
+ \Tr\bigl(W_1^\T (\vartheta u_0 U - v_0^\T V)\bigr) + \Tr(H_2^\T \pi_p U) - \Tr(H_1^\T \pi_p V),
+\]
+which by \eqref{eq:boolean-deriv} has modulus at most $\lesssim \|\dot\eta\| e_0 \lesssim e_0$ at every $(b_s^\circ, \xi)$ (with the same $H_1, H_2$ across all $s$ and $\xi$).
+Setting $v_\nu := -(H_2)_{\nu, :}^\T$ and $v'_\nu := (H_1)_{\nu, :}^\T$ ($1 \le \nu \le r$) gives $T_p c_0 = -\Tr(H_2^\T \pi_p U) + \Tr(H_1^\T \pi_p V)$ with $\|c_0\| \lesssim 1$, establishing \eqref{eq:neg-first-diff}.
+\end{proof}
+
+\subsection{Common source-subspace estimates and relative functional distance}\label{subsec:neg-source-dist}
+
+We now control the coefficients $(\lambda, \mu)$ of the linear combination $\lambda^\T \pi_p X + \mu^\T \pi_p Y$ on a common source subspace $\mathcal A \subseteq \C^{m_0}$, and combine this with a second Boolean differentiation on the observed axes to prove the relative functional distance bound $|\ell(P)| \lesssim B_\alpha \delta_p(P)$.
+
+\begin{lemma}\label{lem:neg-source-subspace}
+Work at the unforced corner $\xi = 0$ at a passing parameter of the base member $a$ from Lemma~\ref{lem:neg-cube-sources}, assuming the fixed source sites $B_{\mathrm{src}}$ and pivot $i$ obey $\|\pi_{\mathcal E}|_{J_{\mathrm{all}}}\| \le 1 / 2$ and that the enlarged polynomial tests \eqref{eq:enlarged-poly} (widths at most $2 \sum_{k = 1}^{2 r + 1} k(k + 1)$, degrees at most $2 r$), the original polynomial tests \eqref{eq:separate-poly} (width $r$, degree $r$, at most $m_0 + 1$ sources), and the one-column independent prescription \eqref{eq:signed-presc-indep} hold at fixed small site-loss fractions chosen before $h_0$.
+Let $\mathcal A \subseteq \C^{m_0}$ be any subspace of codimension at most $2 r + 1$, let $Q$ be an isometric insertion of orthonormal coordinates on $\mathcal A$, and put $X := R_0 B_{\mathrm{src}} Q$ and $Y := R_0^\T B_{\mathrm{src}} Q$ (on full ordinary rows $O$).
+Then outside a fixed small fraction of exterior sites $p \in V'$ (bounded by a fixed multiple of those input site-loss fractions, possibly depending on $\mathcal A$), simultaneously for all $\lambda, \mu \in \C^r$ and $\delta \ge 0$ satisfying
+\begin{equation}\label{eq:neg-source-hyp}
+ \|\lambda^\T \pi_p X + \mu^\T \pi_p Y\| \le \delta,
+ \qquad
+ e_0 (\|\lambda\| + \|\mu\|) \le \delta,
+\end{equation}
+one has
+\begin{equation}\label{eq:neg-source-conc}
+ \|\lambda - \mu\| \le e^{o(n)} \delta,
+ \qquad
+ s_{k_0}^\downarrow\bigl((\lambda_\nu R_0 + \mu_\nu R_0^\T)_{\Omega, :} B_{\mathrm{src}}\bigr) \le e^{o(n)} \delta
+ \qquad (1 \le \nu \le r),
+\end{equation}
+where $k_0 = 4 r + 6 h_0 + 2$.
+\end{lemma}
+
+\begin{proof}
+We establish \eqref{eq:neg-source-conc} in three steps, choosing all subspaces before testing the site $p$.
+
+\emph{Step 1: Volume differentiation at the actual site.}
+Let $Q_1$ be any isometry onto a subspace of the column coordinates of $X, Y$ of dimension $d_Q$ with $2 r < d_Q \le \sum_{k = 1}^{2 r + 1} k(k + 1)$, set $X_1 := X Q_1$ and $Y_1 := Y Q_1$, and let $\rho > 0$ satisfy $\rho \ge e^{m_n} \varepsilon (\|X_1\| + \|Y_1\|)$.
+We claim that off a single fixed enlarged-test site-loss fraction of sites $p \in V'$, every $(\lambda, \mu, \delta)$ obeying \eqref{eq:neg-source-hyp} satisfies
+\begin{equation}\label{eq:neg-vol-diff}
+ \|\lambda - \mu\|,
+ \qquad
+ s_{2 r + 1}^\downarrow\bigl((\lambda_\nu X_1 + \mu_\nu Y_1)|_{O'}\bigr)
+ \le e^{o(n)}\bigl(\delta + \rho (\|\lambda\| + \|\mu\|)\bigr)
+ \qquad (1 \le \nu \le r).
+\end{equation}
+
+To prove \eqref{eq:neg-vol-diff}, let $Z_1$ be an isometry onto the left singular space of $[X_1, Y_1]|_{O'}$ corresponding to singular values strictly exceeding $\rho$ (of width at most $2 d_Q \le 2 \sum_{k = 1}^{2 r + 1} k(k + 1)$).
+By \eqref{eq:neg-quotient-eq}, $X_1|_{O'}$ has zero residual and $Y_1|_{O'}$ has residual $O(n^4 \varepsilon \|Y_1\|)$ under $N_{O', O'}$ off $B_{\mathrm{src}} \cup \{i\}$ modulo $\mathcal E$, so $Z_1$ has residual under $M_{O', O'} = G N_{O', O'}$ off those sources modulo $\mathcal E$ at most $C n^4 \varepsilon \|Y_1\| / \rho \le C n^4 e^{-m_n} \ll e^{-b_*^4}$.
+For a formal $r$-row list $w$ on $(\C^q)^{O'}$ (normed by $\|w\| := \max_{1 \le \nu \le r} \|w_\nu\|$) and $c = (\lambda, \mu) \in \C^{2 r}$, define
+\[
+ T(w) c := (\lambda^\T w X_1 + \mu^\T w Y_1)^\T \in \C^{d_Q},
+ \qquad
+ \widehat T(w) c := (T(w) c,\ \rho c) \in \C^{d_Q} \oplus \C^{2 r},
+ \qquad
+ F(w) := \bigwedge_{a = 1}^{2 r} \widehat T(w) e_a,
+\]
+and write $T'(w), \widehat T'(w), F'(w)$ when $X_1, Y_1$ are replaced by $Z_1 Z_1^* X_1, Z_1 Z_1^* Y_1$.
+Because $\|(I - Z_1 Z_1^*)[X_1, Y_1]|_{O'}\| \le \rho$, the two augmented operators satisfy
+\[
+ \widehat T(w) = \begin{pmatrix} I_{d_Q} & (T(w) - T'(w)) / \rho \\ 0 & I_{2 r} \end{pmatrix} \widehat T'(w),
+\]
+where the upper-right block has norm bounded by $C_r$ on $\|w\| \le 1$; hence the triangular factor and its inverse have bounded norms, yielding $C_r^{-1} \|F'(w)\| \le \|F(w)\| \le C_r \|F'(w)\|$ on $\|w\| \le 1$.
+
+Each coordinate of $F'(w)$ is a homogeneous polynomial of fixed degree $a \in \{0, \ldots, 2 r\}$ in the entries of $w Z_1$ (whose entries have modulus $\le 1$ on $\|w\| \le 1$).
+Selecting a coordinate polynomial $P_0(w Z_1)$ of maximum Euclidean coefficient norm gives $\|P_0\|_c \ge c_r \sup_{\|w\| \le 1} \|F'(w)\|$ (since coordinate count and degree depend only on $r$).
+If $\deg P_0 \ge 1$, applying the enlarged polynomial test \eqref{eq:enlarged-poly} to $Z_1$ gives $|P_0(\pi_p Z_1)| > e^{-b_*^3} \|P_0\|_c$ off the prescribed small fraction of sites $p$ (and the degree-$0$ case holds trivially everywhere); by the triangular equivalence, $\|F(\pi_p)\| \ge e^{-o(n)} \sup_{\|w\| \le 1} \|F(w)\|$.
+
+At any such passing site $p$, differentiate the polynomial identity $F(w) \wedge \widehat T(w) c = 0$ at $w = \pi_p$ in any direction $v$ with $\|v\| \le 1$:
+\[
+ F(\pi_p) \wedge (T(v) c, 0) = -(DF(\pi_p)[v]) \wedge \widehat T(\pi_p) c.
+\]
+Because $t \mapsto F(\pi_p + t v)$ has degree at most $2 r$ and $\|\pi_p\| = 1$, polynomial interpolation across $2 r + 1$ radii bounds $\|DF(\pi_p)[v]\| \le C'_r \sup_{\|w\| \le 1} \|F(w)\|$.
+Since $\|\widehat T(\pi_p) c\| \le \delta + \rho (\|\lambda\| + \|\mu\|)$ by \eqref{eq:neg-source-hyp} and $\|F(\pi_p) \wedge (T(v) c, 0)\| = \|F(\pi_p)\| \dist((T(v) c, 0), \ran \widehat T(\pi_p))$, dividing by $\|F(\pi_p)\|$ yields
+\[
+ \dist\bigl((T(v) c, 0),\ \ran \widehat T(\pi_p)\bigr) \le e^{o(n)}\bigl(\delta + \rho (\|\lambda\| + \|\mu\|)\bigr)
+ \qquad (\|v\| \le 1).
+\]
+Let $U_p \subseteq \C^{d_Q}$ be the first-component projection of $\ran \widehat T(\pi_p)$, so $\dim U_p \le 2 r$.
+Varying only row $\nu$ of $v$ over unit vectors in $(\C^q)^{O'}$ yields $\|\pi_{U_p^\perp} ((\lambda_\nu X_1 + \mu_\nu Y_1)|_{O'})^\T\| \le e^{o(n)}(\delta + \rho(\|\lambda\| + \|\mu\|))$, proving the singular-value bound in \eqref{eq:neg-vol-diff}.
+
+For $\|\lambda - \mu\|$, put $\iota := [B_{\mathrm{src}}, e_i]$ on $O'$, let $R_b$ drop the last coordinate $e_i$, and set $\Pi := \pi_{\mathcal E^\perp}$.
+Because $\|\pi_{\mathcal E}|_{J_{\mathrm{all}}}\| \le 1 / 2$, we have $\|\Pi \iota z\| \ge \|z\| / 2$, so $\Pi \iota$ admits a left inverse $J_b$ of norm at most $2$ (extended by zero on its orthogonal complement).
+Define $V_b := (Q Q_1)^* R_b J_b \Pi N_{O', O'}$; then $\|V_b\| \le C n^3$, and \eqref{eq:neg-quotient-eq} gives
+\[
+ V_b X_1|_{O'} = I_{d_Q},
+ \qquad
+ V_b Y_1|_{O'} = -I_{d_Q} + O(n^4 \varepsilon \|Y_1\|),
+\]
+since the pivot force $e_i$ is annihilated by $R_b$.
+Inserting each row of $V_b / \|V_b\|$ into row $\nu$ of $v$ (costing only a polynomial factor) places $(\lambda_\nu - \mu_\nu) e_s$ ($1 \le s \le d_Q$) within $e^{o(n)}(\delta + \rho (\|\lambda\| + \|\mu\|))$ of $U_p$ (absorbing $O(n^4 \varepsilon \|Y_1\| \|\mu\|)$ into $\rho \|\mu\|$).
+Since $d_Q > 2 r \ge \dim U_p$, testing a unit vector in $U_p^\perp \subseteq \C^{d_Q}$ yields $|\lambda_\nu - \mu_\nu| \le e^{o(n)}(\delta + \rho (\|\lambda\| + \|\mu\|))$, completing the proof of \eqref{eq:neg-vol-diff}.
+
+Applying \eqref{eq:neg-vol-diff} first to any $2 r + 1$ column coordinates with $\rho := \rho_0 = e^{2 m_n} (\varepsilon e^u + e_0) = o(1)$ (from \eqref{eq:neg-scale-ineq}) yields $\|\lambda - \mu\| \le e^{o(n)} \delta + o(1) (\|\lambda\| + \|\mu\|)$; hence either $\|\lambda\| + \|\mu\| \le e^{o(n)} \delta$ or $\frac{1}{2} \|\mu\| \le \|\lambda\| \le 2 \|\mu\|$.
+
+\emph{Step 2: Removing $3 h_0$ large singular directions.}
+We next prove that off a fixed number of small site-loss fractions (independent of $h_0$),
+\begin{equation}\label{eq:neg-sing-remove}
+ \varepsilon (\|\lambda\| + \|\mu\|) \max\bigl(s_{3 h_0}^\downarrow(X),\ s_{3 h_0}^\downarrow(Y)\bigr) \le e^{o(n)} \delta.
+\end{equation}
+This is immediate when $\varepsilon = 0$ or when $\|\lambda\| + \|\mu\| \le e^{o(n)} \delta$ (since $\varepsilon (\|X\| + \|Y\|) \lesssim \varepsilon e^u \le e^{-60 \alpha n}$).
+Assume therefore $\varepsilon > 0$, $\frac{1}{2} \|\mu\| \le \|\lambda\| \le 2 \|\mu\|$, and $r_X := s_{3 h_0}^\downarrow(X) > 0$.
+Choose $U_0$ mapping $\C^{3 h_0}$ onto the top $3 h_0$ right singular subspace of $X$ scaled so that $X U_0$ is an isometry and $\|U_0\| = 1 / r_X$; then $\|\lambda^\T \pi_p X U_0 + \mu^\T \pi_p Y U_0\| \le \delta / r_X$.
+At least $h_0$ singular values of $Y U_0$ fall into one of the three intervals
+\[
+ [0, e^{-b_*^4}),
+ \qquad
+ [e^{-b_*^4}, e^{b_*^4}],
+ \qquad
+ (e^{b_*^4}, \infty).
+\]
+Restrict on the right by an isometry $V_0$ onto $h_0$ orthonormal right singular vectors of $Y U_0$ in that interval, putting $\widetilde X := X U_0 V_0$ and $\widetilde Y := Y U_0 V_0$:
+\begin{itemize}
+ \item In the middle interval $[e^{-b_*^4}, e^{b_*^4}]$, both $\widetilde X$ and $\widetilde Y$ have norms in $[e^{-b_*^4}, e^{b_*^4}] \subseteq [e^{-10 g_0}, e^{10 g_0}]$ and satisfy $N_{O, O} \widetilde X \in \mathcal J_0 \otimes \C^q$ and $(N_{O, O})^\T \widetilde Y \in \overline{\mathcal J_0} \otimes \C^q$ off $B_{\mathrm{src}} \cup \{i\}$.
+ The one-column independent prescription \eqref{eq:signed-presc-indep} of Proposition~\ref{prop:signed-prep}(4) (with $\zeta = \varepsilon$) bounds the minimum row stretch of the stacked observation $(\pi_p \widetilde X, \pi_p \widetilde Y)$ below by $\varepsilon e^{-o(n)}$, giving $\varepsilon e^{-o(n)} (\|\lambda\| + \|\mu\|) \le C \delta / r_X$.
+ \item In the lower interval $[0, e^{-b_*^4})$, select any $r$ columns of the isometry $\widetilde X$ (whose residual under $L = G L'$ vanishes off $B_{\mathrm{src}} \cup \{i\}$).
+ Applying the original polynomial test \eqref{eq:separate-poly} (width $r$, degree $r$) to the determinant of the $r$ active rows at site $p$ bounds $s_{\min}((\pi_p \widetilde X)^\T) \ge e^{-O_r(b_*^3)}$, while $\|\pi_p \widetilde Y\| < e^{-b_*^4}$; comparability $\|\mu\| \le 2 \|\lambda\|$ gives $\|\lambda\| \le e^{O_r(b_*^3)} \delta / r_X$.
+ \item In the upper interval $(e^{b_*^4}, \infty)$, divide each of the $h_0$ columns by its singular value of $\widetilde Y$ to obtain an isometry $\widehat Y$ and a matrix $\widehat X$ with $\|\widehat X\| < e^{-b_*^4}$ while decreasing the right-hand side to $\le \delta / r_X$.
+ Undoing $G^\T$ via $\widehat Y_0 := G^{-\T} \widehat Y$ (whose residual under $L^\T$ vanishes off $B_{\mathrm{src}} \cup \{i\}$), orthonormalizing $r$ columns at bounded cost, and applying \eqref{eq:separate-poly} in the transpose orientation to the determinant of the first $r$ rows of $G^\T$ (which have full rank $r$ and uniformly bounded right inverse) bounds $s_{\min}((\pi_p \widehat Y)^\T) \ge e^{-O_r(b_*^3)}$; comparability $\|\lambda\| \le 2 \|\mu\|$ gives $\|\mu\| \le e^{O_r(b_*^3)} \delta / r_X$.
+\end{itemize}
+In all three cases we obtain $\varepsilon (\|\lambda\| + \|\mu\|) r_X \le e^{o(n)} \delta$; interchanging $X$ and $Y$ proves \eqref{eq:neg-sing-remove}.
+
+\emph{Step 3: Column-minor interpolation and restoration of all source columns.}
+Restrict the domain of $X, Y$ to the orthogonal complement of the top $3 h_0$ right singular vectors of $X$ and the top $3 h_0$ right singular vectors of $Y$, denoting the restricted lists by $X_2, Y_2$ (retaining dimension at least $m_0 - (2 r + 1) - 6 h_0 > 4 J_{\max} > \sum_{k = 1}^{2 r + 1} k(k + 1)$).
+Then $\|X_2\| \le s_{3 h_0}^\downarrow(X)$ and $\|Y_2\| \le s_{3 h_0}^\downarrow(Y)$, so setting $\rho := e^{2 m_n} (e_0 + \varepsilon (\|X_2\| + \|Y_2\|))$ satisfies $\rho \ge e^{m_n} \varepsilon (\|X_2\| + \|Y_2\|)$ and $\rho (\|\lambda\| + \|\mu\|) \le e^{o(n)} \delta$ by \eqref{eq:neg-source-hyp} and \eqref{eq:neg-sing-remove}.
+Applying the pointwise column-minor selection of Lemma~\ref{lem:neg-pivot-reduction}(4) to $(\lambda X_2 + \mu Y_2)|_{O'}$ through order $2 r + 1$ selects at most $\sum_{k = 1}^{2 r + 1} k(k + 1)$ spatial columns (padding to at least $2 r + 1$ columns if needed) whose $k$-minors dominate all $k$-minors of $(\lambda X_2 + \mu Y_2)|_{O'}$ up to fixed factors for every $(\lambda, \mu) \in \C^2$ and $1 \le k \le 2 r + 1$.
+Applying Step~1 on this column subspace yields $\|\lambda - \mu\| \le e^{o(n)} \delta$ and $s_{2 r + 1}^\downarrow((\lambda_\nu X_2 Q_1 + \mu_\nu Y_2 Q_1)|_{O'}) \le e^{o(n)} \delta$.
+By the ratio of consecutive exterior norms (as in Lemma~\ref{lem:neg-pivot-reduction}(4)), we obtain $s_{2 r + 1}^\downarrow((\lambda_\nu X_2 + \mu_\nu Y_2)|_{O'}) \le e^{o(n)} \delta$ on all columns of $X_2, Y_2$.
+Restoring the at most $(2 r + 1) + 6 h_0$ deleted domain dimensions increases the singular value index to $(2 r + 1) + (6 h_0 + 2 r + 1) = 4 r + 6 h_0 + 2 = k_0$, and restricting rows from $O'$ to $\Omega$ can only decrease singular values, proving \eqref{eq:neg-source-conc}.
+\end{proof}
+
+We now combine Lemma~\ref{lem:neg-source-subspace} with a second Boolean differentiation on the observed axes to bound the target functional $\ell(P) := \sum_{s = 1}^{m_0} (c_b)_s P(b_s^\circ, 0)$ relative to the augmented distance to $\ran \widehat T_p$.
+
+\begin{lemma}\label{lem:neg-two-site-dist}
+Work at a good point of the unforced corner $\xi = 0$ of the base member $a$ where $|d_D| \ge e^{-g_0}$, the bounds \eqref{eq:neg-pivot-transfer}, \eqref{eq:neg-row-interp}, \eqref{eq:neg-src-interp}--\eqref{eq:neg-k-bounds}, and the hypotheses of Lemma~\ref{lem:neg-source-subspace} hold, and the observed axes are partitioned into $2(M_1 + 1)$ disjoint groups of length at least $h_0 + d_{\mathrm{obs}} a_1 + 2 r^2$, where $a_1 := (R + 1)^2$, $d_{\mathrm{obs}} := 4(R - 1) + 1$, and $M_1 := M(a_1, a_1 + 4 r^2, 0, d_{\mathrm{obs}})$ is the deletion bound of Lemma~\ref{lem:cofactor-deriv}(1).
+Define $\widehat T_p : \C^{2 r^2} \rightarrow E \oplus \C^{2 r^2}$ by $\widehat T_p c := (T_p c, e_0 c)$, and for every $P \in E$ set
+\[
+ \delta_p(P) := \dist\bigl((P, 0),\ \ran \widehat T_p\bigr),
+ \qquad
+ \ell(P) := \sum_{s = 1}^{m_0} (c_b)_s P(b_s^\circ, 0).
+\]
+Then for every $P \in E$, outside a small fixed fraction of exterior sites $p \in V'$ (bounded by the exception fraction of Lemma~\ref{lem:neg-source-subspace} plus $2 \eta$ from Proposition~\ref{prop:signed-prep}(6), allowed to depend on $P$),
+\begin{equation}\label{eq:neg-dist-bound}
+ |\ell(P)| \lesssim B_\alpha \delta_p(P).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Fix $P \in E$, select an exterior site $o \in V' \setminus \{i_0, i_1, i_2\}$ minimizing $\delta_o(P)$, and for any second site $p \in V' \setminus \{i_0, i_1, i_2\}$ put $\delta := \delta_p(P) \ge \delta_o(P)$ and pick minimizing vectors $c_o, c_p \in \C^{2 r^2}$.
+Then $\|P - T_p c_p\| \le \delta$, $\|P - T_o c_o\| \le \delta$, and
+\begin{equation}\label{eq:neg-two-site-diff}
+ \|T_p c_p - T_o c_o\| \le 2 \delta,
+ \qquad
+ e_0 (\|c_o\| + \|c_p\|) \le 2 \delta.
+\end{equation}
+Writing $c_p = (v_\nu, v'_\nu)_{\nu = 1}^r$, define at the unforced corner $\xi = 0$
+\[
+ \lambda_\nu := (h')^\T v_\nu,
+ \qquad
+ \mu_\nu := h^\T v'_\nu,
+ \qquad
+ c_\nu^{(1)}(b_s^\circ) := (k')^\T v_\nu,
+ \qquad
+ c_\nu^{(2)}(b_s^\circ) := k^\T v'_\nu
+ \qquad (1 \le \nu \le r),
+\]
+so that row $\nu$'s summand in $(T_p c_p)(b_s^\circ, 0)$ equals $(\pi_p)_{\nu, :}$ applied to
+\begin{equation}\label{eq:neg-row-summand}
+ \beta^2 \bigl(K(\lambda_\nu, \mu_\nu) b_s^\circ - c_\nu^{(1)}(b_s^\circ) x - c_\nu^{(2)}(b_s^\circ) y\bigr).
+\end{equation}
+Let $\mathcal A \subseteq \C^{m_0}$ be the common kernel of the two $r$-row maps $c \mapsto (R_0 B_{\mathrm{src}} c)_I$ and $c \mapsto (R_0^\T B_{\mathrm{src}} c)_I$ together with the scalar row $c \mapsto \sum_{s = 1}^{m_0} c_s P(b_s^\circ, 0)$; then $\mathcal A$ has codimension at most $2 r + 1$ and is independent of $p$.
+On $\mathcal A$, $P(\cdot, 0)$, $c_\nu^{(1)}$, and $c_\nu^{(2)}$ all vanish, so $\|P - T_p c_p\| \le \delta$, $|\beta(0)|^{-2} \lesssim 1$, $\|h\| + \|h'\| \lesssim 1$, and \eqref{eq:neg-two-site-diff} imply \eqref{eq:neg-source-hyp} up to a subexponential factor.
+Hence Lemma~\ref{lem:neg-source-subspace} gives \eqref{eq:neg-source-conc} off its small fixed fraction of sites $p$.
+
+We next show that for the combined source $b := B_{\mathrm{src}} c_b$ of \eqref{eq:neg-b-lift} (denoting $k := (R_0 b)_I$, $k' := (R_0^\T b)_I$, and $c_\nu^{(1)} := (k')^\T v_\nu$, $c_\nu^{(2)} := k^\T v'_\nu$ at $b$), outside fewer than $2 \eta n$ sites $p$,
+\begin{equation}\label{eq:neg-obs-deriv}
+ \|\lambda_\nu k + \mu_\nu k' - c_\nu^{(1)} h - c_\nu^{(2)} h'\| \lesssim \delta
+ \qquad (1 \le \nu \le r).
+\end{equation}
+Sum $(T_p c_p - T_o c_o)(b_s^\circ, \xi)$ against $(c_b)_s$ to obtain a scalar function on the observed cube $\xi \in \{0, 1\}^{p_1}$ whose modulus at every corner $\xi$ is at most $\|c_b\| \|T_p c_p - T_o c_o\| \lesssim \delta$ and which involves only the single source $b$.
+Form the $(R + 1) \times (R + 1)$ enlarged Schur matrix $\widehat S_b(\xi)$ obtained by adjoining column $b$ and row $b^\T$ before eliminating $D_*$ (keeping $\eta = 0$), with first-stage affine lifts $\mathcal X_b(\xi), \mathcal Y_b(\xi)$ (constant on column $b$, varying only on the $r$ active columns $I$).
+Eliminating $\widehat i$ from $\widehat S_b$ expresses each of $\beta x, \beta y, -\beta z, -\beta z'$ as $\mathcal X_b(\xi)$ or $\mathcal Y_b(\xi)$ applied to a polynomial column of degree $R - 1$ in $\widehat S_b$ (multiplied by $\varpi$), and in particular expresses $\beta h, \beta h', \beta k, \beta k'$ as degree-$(R - 1)$ polynomials in $\widehat S_b$ alone.
+Each term of the summed difference $(T_p c_p - T_o c_o)(b, \xi)$ is therefore a product of one affine observation ($\pi_p \mathcal X_b, \pi_p \mathcal Y_b, \pi_o \mathcal X_b$, or $\pi_o \mathcal Y_b$, weight $1$) and two degree-$(R - 1)$ polynomials in $\widehat S_b$ (weight $2(R - 1)$ each), for total weighted degree at most $4(R - 1) + 1 = d_{\mathrm{obs}}$.
+Apply Lemma~\ref{lem:cofactor-deriv}(1) with $(h, l, k, d) = (a_1, a_1 + 4 r^2, 0, d_{\mathrm{obs}})$ to the $a_1$ square-free homogeneous quadratic entries of $\widehat S_b$ and the $a_1 + 4 r^2$ linear entries of $\widehat S_b$ and the four positive observations $\pi_o \mathcal X_b^+, \pi_o \mathcal Y_b^+, \pi_p \mathcal X_b^+, \pi_p \mathcal Y_b^+$ on the changing slots $I$.
+Annihilating the at most $(d_{\mathrm{obs}} - 1) a_1$ excluded forms $\Lambda$, the $a_1$ linear entries of $\widehat S_b$, and the $2 r^2$ linear entries of $(\pi_o \mathcal X_b^+, \pi_o \mathcal Y_b^+)$ imposes at most $d_{\mathrm{obs}} a_1 + 2 r^2$ linear constraints common to all sites $p$, leaving dimension at least $h_0$ in every one of the $2(M_1 + 1)$ disjoint observed groups.
+By Proposition~\ref{prop:signed-prep}(6) and Lemma~\ref{lem:neg-cube-sources}(1), outside fewer than $2 \eta n$ sites $p$, at least one observed group passes the common-force prescription \eqref{eq:signed-presc-force} and avoids all at most $M_1$ deletions for $p$.
+On that surviving kernel, the first derivative at $\xi = 0$ annihilates $\widehat S_b$ and site $o$, changing only $\pi_p \mathcal X_b^+$ and $\pi_p \mathcal Y_b^+$ on the $r$ slots $I$, which in row $\nu$ pair with $\beta(0)^2 (\lambda_\nu k - c_\nu^{(1)} h)$ and $\beta(0)^2 (\mu_\nu k' - c_\nu^{(2)} h')$ respectively.
+Prescribing exact equal targets $\pi_p \mathcal X_b^+(\dot\xi) = \pi_p \mathcal Y_b^+(\dot\xi) = W$ for each $r \times r$ matrix unit $W$ at cost $e^{o(m_n)}$ via \eqref{eq:signed-presc-force} and dividing by $|\beta(0)|^2 \gtrsim 1$ proves \eqref{eq:neg-obs-deriv}.
+
+Now combine \eqref{eq:neg-source-conc} and \eqref{eq:neg-obs-deriv} at any site $p$ passing both tests.
+Since $k_i = k'_i = 0$ and $h_i = h'_i = 1$, coordinate $i$ of \eqref{eq:neg-obs-deriv} gives $|c_\nu^{(1)} + c_\nu^{(2)}| \lesssim \delta$.
+Meanwhile $|c_\nu^{(1)}| + |c_\nu^{(2)}| \le (\|k'\| + \|k\|) \|c_p\| \lesssim B_\alpha \delta / e_0$ by \eqref{eq:neg-k-bounds} and \eqref{eq:neg-two-site-diff}; using $\|(x - y)_\Omega\| \lesssim e_0$ gives
+\[
+ \|(c_\nu^{(1)} x + c_\nu^{(2)} y)_\Omega\|
+ \le |c_\nu^{(1)} + c_\nu^{(2)}| \|x_\Omega\| + |c_\nu^{(2)}| \|(x - y)_\Omega\|
+ \lesssim B_\alpha \delta,
+\]
+and substituting its restriction on $I \subseteq \Omega$ into \eqref{eq:neg-obs-deriv} yields $\|\lambda_\nu k + \mu_\nu k'\| \lesssim B_\alpha \delta$.
+Reading coordinate $l \in I$ and applying $\|\lambda - \mu\| \lesssim \delta$ from \eqref{eq:neg-source-conc} together with \eqref{eq:neg-k-bounds} gives $|\lambda_\nu| \Gamma \lesssim B_\alpha \delta$, whence $|\lambda_\nu| + |\mu_\nu| \lesssim B_\alpha \delta (1 + \Gamma^{-1})$.
+Writing $K := K(\lambda_\nu, \mu_\nu) = \lambda_\nu D_i + (\mu_\nu - \lambda_\nu) R_0^\T$, \eqref{eq:neg-pivot-transfer} yields
+\[
+ \|(K A')_\Omega\| \le |\lambda_\nu| \|(D_i A')_\Omega\| + |\mu_\nu - \lambda_\nu| \|R_0^\T A'\| \lesssim B_\alpha \delta.
+\]
+Crucially, by \eqref{eq:neg-scale-ineq},
+\begin{equation}\label{eq:neg-rho0-absorb}
+ (|\lambda_\nu| + |\mu_\nu|) \rho_0 \lesssim B_\alpha \delta (1 + \Gamma^{-1}) \rho_0 \lesssim \delta,
+\end{equation}
+so \eqref{eq:neg-b-lift} yields $\|(K b)_J\| \le \|(K A')_J\| + (|\lambda_\nu| + |\mu_\nu|) \|N_J(b - A')\| \lesssim B_\alpha \delta$.
+Likewise, applying \eqref{eq:neg-src-interp} to $(K_\Omega)_{J, :}$ with \eqref{eq:neg-rho0-absorb} gives $\|v^\T (K_\Omega)_{J, :}\| \lesssim \|v^\T (K_\Omega)_{J, :} B_{\mathrm{src}}\| + \delta \|v\|$ for all $v$, so min-max and \eqref{eq:neg-source-conc} yield $s_{k_0}^\downarrow((K_\Omega)_{J, :}) \lesssim \delta$.
+By \eqref{eq:neg-row-interp} applied to $v := b$ (with $\|b\| = \|c_b\| \lesssim 1$), we obtain $\|(K b)_\Omega\| \lesssim \|(K b)_J\| + \delta \|b\| \lesssim B_\alpha \delta$.
+Since $p \in \Omega$, summing \eqref{eq:neg-row-summand} at $b$ over $1 \le \nu \le r$ yields $|\sum_{s = 1}^{m_0} (c_b)_s (T_p c_p)(b_s^\circ, 0)| \lesssim B_\alpha \delta$, and adding $|\sum_{s = 1}^{m_0} (c_b)_s (P - T_p c_p)(b_s^\circ, 0)| \le \|c_b\| \|P - T_p c_p\| \lesssim \delta$ proves \eqref{eq:neg-dist-bound}.
+\end{proof}
+
+\subsection{Multi-direction marked functional recovery and leading-column improvement}\label{subsec:neg-marked-recovery}
+
+To convert \eqref{eq:neg-first-diff} and \eqref{eq:neg-dist-bound} into a recovery bound for the leading singular column, we first prove the variant of Lemma~\ref{lem:marked-graph} handling a fixed-length list of directions per center and a single meromorphic target functional $\ell(P) = v_*^\T P$ with no norm bound on $P$.
+
+\begin{lemma}\label{lem:neg-marked-func}
+Keep the graph, independent mark probabilities $\le b_n / n$, menu of at most $n^C$ coefficient vectors per pair, fixed integers $d, L_{\mathrm{dir}} \ge 1$, constants $0 < \theta < 1$, $\gamma > 0$, $0 < \lambda, \xi < 1$, $A > 0$, $C_1 > 0$, and $g := n / (\log n)^A$ from Lemma~\ref{lem:marked-graph}.
+Then there exist constants $\kappa, \eta_{\mathrm{leaf}}, \rho, c' > 0$ depending only on the fixed constants---with $\kappa$ and $\eta_{\mathrm{leaf}}$ depending solely on $\theta$, independently of $d$, $L_{\mathrm{dir}}$, $C$, $C_1$, and the chart---such that outside probability $O(e^{-c' n b_n})$, the following holds simultaneously for every disk $D$ with $D^+ = n^\gamma D$ in the chart, every $t' \in \R$, every $U \subseteq [n]$ with $|U| \le n^\xi$, all $\C^d$-valued functions $a_{p u}$ ($p$ a center, $1 \le u \le L_{\mathrm{dir}}$) and $Y_l$ ($l \in [n]$) of algebraic degree at most $C_1 n$ with $\|Y_l\|_D \le e^g$, and every meromorphic column $v_* = v_{\mathrm{num}} / v_{\mathrm{den}}$ (a $\C^d$-valued polynomial column divided by a nonzero scalar polynomial of algebraic degree at most $C_1 n$, setting $\ell(P) := v_*^\T P$):
+if on at least $\theta n b_n$ distinct marked pairs $(p, l)$ there exists a single menu vector $c$ supported on $U$ satisfying
+\[
+ \max_{1 \le u \le L_{\mathrm{dir}}} \Bigl\|a_{p u}^\T \Bigl(Y_l - \sum_{v \in U} c_v Y_v\Bigr)\Bigr\|_{D^+} \le e^{-t'},
+\]
+then outside a subset of $D$ of relative area $O(n^{-\rho})$, the set of points $z \in D$ with $v_{\mathrm{den}}(z) \ne 0$ at which
+\begin{equation}\label{eq:neg-marked-dir}
+ \#\bigl\{p : \max_{1 \le u \le L_{\mathrm{dir}}} |a_{p u}(z)^\T P| \le e^{-g / 2}\bigr\} < \kappa n
+ \qquad \text{for every } P \in \C^d \text{ with } |\ell(P)| = 1
+\end{equation}
+is covered by $O(n^{2 \lambda})$ families, each carrying a fixed set $J_0$ of at least $\eta_{\mathrm{leaf}} n$ leaves and a fixed subspace $V \subseteq \C^{J_0}$ of dimension at most $n^{\xi + \lambda}$ such that at every point $z$ of the family,
+\begin{equation}\label{eq:neg-marked-conc}
+ \dist\bigl((\ell(Y_l(z)))_{l \in J_0},\ V\bigr) \le e^{-t' + 10 g}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+We follow the three steps of Lemma~\ref{lem:marked-graph} with the required modifications for multiple directions and the single functional $\ell$.
+
+First, in the constant-fraction word count of Step~1 of Lemma~\ref{lem:marked-graph} (with $\delta := \theta / 8$), replace $P := |u_l(v_i)|^2$ by $P := \sum_{u = 1}^{L_{\mathrm{dir}}} |a_{p u}^\T P_l|^2$ and keep $Q := e^{-2 g}$ on allowed pairs (with $P := 1, Q := e^{-2 g}$ on disallowed pairs), in the $O_{d, L_{\mathrm{dir}}}(n) = o(n b_n)$ real variables of $a_{p u}$ and arbitrary $P_l \in \C^d$ obeying $|\ell(P_l)| = 1$.
+Because the constant-fraction word bound imposes no norm bound on the real variables and its polynomial degree $D_0 = 4$ is independent of $L_{\mathrm{dir}}$, choosing $M$ and $\kappa := 1 / (2 M)$ solely from $\delta = \theta / 8$ (and $\eta_{\mathrm{leaf}} > 0$ solely from $\delta$ via the leaf incidence Chernoff bound) ensures that outside probability $O(e^{-c' n b_n})$, whenever \eqref{eq:neg-marked-dir} holds, fewer than $\delta n b_n$ marked pairs $(p, l)$ can satisfy $\max_u |a_{p u}^\T P_l| \le e^{-3 g}$ (since the strong test $\sum_u |a_{p u}^\T P_l|^2 \le L_{\mathrm{dir}} e^{-6 g} \le e^{-100} e^{-2 g}$ holds while the weak test implies $\max_u |a_{p u}^\T P_l| \le e^{-g / 2}$).
+
+Second, in Step~2 of Lemma~\ref{lem:marked-graph}, fix $\chi > 0$ small enough that $3 \chi (d + 1) < \lambda / 8$, define the $L_{\mathrm{dir}}$-vector $f_{p l c}(z) := (a_{p u}(z)^\T (Y_l(z) - \sum_{v \in U} c_v Y_v(z)))_{u = 1}^{L_{\mathrm{dir}}}$ and $r_{p l} := (\sum_{u = 1}^{L_{\mathrm{dir}}} \|B_l a_{p u}\|^2)^{1/2}$, and apply the sparse-labeled word count with the same concentric disks $D_a$ and polynomials $P := 4 d L_{\mathrm{dir}} e^{(1 - (a + 1/2)/L) g} + w_0 r_{p l}^2 \|f_{p l c}(z')\|^2$, $Q := r_{p l}^2$ (degree $4$, real dimension $O_{d, L_{\mathrm{dir}}}(n) = o(n b_n)$).
+Sampling $N := \lceil n^{2 \chi} \rceil$ centers independently with replacement, retain at each leaf $l$ all $L_{\mathrm{dir}}$ directions $a_{p u}$ from every sampled center $p$ admitting a common menu vector $c$ with $\|f_{p l c}\|_D \le e^{-t' + g}$, adjoin $e^{-t'} e_1, \ldots, e^{-t'} e_d$, and let $H_l(z)$ maximize $|\det H_l(z)|$ over $d$-tuples of retained and standard columns.
+Among $N + 1$ exchangeable center draws, at most $d$ centers supply columns of $H_l(z)$ and hence can lower the maximum upon removal, so the probability that an extra center $p$ achieves $\|f_{p l c}\|_D \le e^{-t' + g}$ and $\max_u \|H_l(z)^{-1} a_{p u}(z)\| \ge 2 \sqrt d$ is at most $d / (N + 1)$.
+Hence some deterministic sample of centers leaves fewer than $\delta n b_n$ marked pairs passing the hypothesis with $\max_u \|H_l(z)^{-1} a_{p u}(z)\| \ge \sqrt d \, e^g$, outside relative area $n^{-\chi / 2}$ in $D$.
+
+Third, at any retained point $z \in D$ passing \eqref{eq:neg-marked-dir} with $v_*(z) \ne 0$, for every leaf $l$ having $\|H_l(z)^{-1} v_*(z)\| > e^{5 g}$, choose a row $r^\T$ of $H_l(z)^{-1}$ with $|r^\T v_*(z)| > e^{5 g} / \sqrt d$ and set $P_l^\T := r^\T / (r^\T v_*(z))$, so $|\ell(P_l)| = 1$ (assigning arbitrary normalized vectors on other leaves).
+At every such leaf with $\max_u \|H_l(z)^{-1} a_{p u}(z)\| < \sqrt d \, e^g$, we have $\max_u |a_{p u}(z)^\T P_l| < d e^{-4 g} \le e^{-3 g}$, so the first step bounds the count of such marked pairs by $< \delta n b_n$.
+Thus at least $(\theta - 2 \delta) n b_n$ marked pairs land on leaves with $\|H_l(z)^{-1} v_*(z)\| \le e^{5 g}$, giving at least $\eta_{\mathrm{leaf}} n$ such leaves.
+
+Finally, cover $D$ by $O(n^{2 \lambda})$ disks of relative radius $n^{-\lambda}$ and apply Lemma~\ref{lem:oscillation}(2) to the two degree-$O(C_1 n)$ functions $\adj(H) v_{\mathrm{num}}$ and $(\det H) v_{\mathrm{den}}$ as $H$ ranges over ordered $d$-tuples from the sampled list of size at most $L_{\mathrm{dir}} N + d \le n^{3 \chi}$ (at most $2 (L_{\mathrm{dir}} N + d)^d \le n^{\lambda / 8}$ functions for large $n$).
+Outside relative area $O(n^{-\lambda / 4})$, every nonzero member stays within $e^g$ of its supremum on the relative-radius-$3 n^{-\lambda}$ disk.
+On each small disk, if $v_* \equiv 0$ on all retained points then any $\eta_{\mathrm{leaf}} n$-leaf set and $V := \{0\}$ suffice; otherwise pick a reference point $z_0$ with $v_*(z_0) \ne 0$ to fix $J_0$ ($|J_0| \ge \eta_{\mathrm{leaf}} n$) and its bases $H_l$, yielding $\|H_l(z)^{-1} v_*(z)\| \le e^{7 g}$ for all $l \in J_0$ at every other retained point $z$ in the small disk.
+Multiplying the $d$ stacked inequalities at each $l \in J_0$ by $(H_l(z)^{-1} v_*(z))^\T$ (whose entries depend only on the ordered tuple $H_l$ and $z$, not on $l$) shows that $(\ell(Y_l(z)))_{l \in J_0}$ lies within distance $\sqrt{n d} \, e^{-t' + 8 g} \le e^{-t' + 10 g}$ of the fixed subspace $V \subseteq \C^{J_0}$ spanned by the menu-coefficient vectors indexed by $(H, a, v)$ (of dimension at most $d (L_{\mathrm{dir}} N + d)^d |U| \le n^{\xi + \lambda}$), proving \eqref{eq:neg-marked-conc} off relative area $O(n^{-\rho})$ with $\rho := \min(\chi / 2, \lambda / 4)$.
+\end{proof}
+
+We now assemble the analytic exterior-volume rows on fine disks, encode the two-weight alternatives into a split leaf pool, apply Lemma~\ref{lem:neg-marked-func}, and recover the leading singular columns without incurring $e^u$.
+
+\begin{lemma}\label{lem:neg-analytic-recovery}
+Cover $D$ by a bounded-overlap grid of fine disks $D'$ of radius $n^{-1/100}$ times the radius of $D$, putting $D'_{\mathrm{in}} := n^\gamma D'$ and $D_{\mathrm{out}} := n^\gamma D'_{\mathrm{in}}$ and keeping all $D'$ with $D_{\mathrm{out}} \subset D$ (which cover $D$ off a boundary strip of relative area $o(1)$).
+Work at the base exterior member $a$ of Lemmas~\ref{lem:neg-cube-sources}--\ref{lem:neg-two-site-dist} on an available fine disk $D'$ possessing a bipartition of $V' \setminus \{i_0, i_1, i_2\}$, a common pool $U_*$ of size at most $n^{1/200}$, and at least $2 \theta n b_n$ supplied marks $p \rightarrow v$ from Lemma~\ref{lem:ordered-packets} (with $\theta := 1 / 2000$ and packet length $k$) such that for each mark, each of the two alternatives satisfies the hypotheses of Lemma~\ref{lem:neg-first-diff} with $a$ on mass at least $1 / 2$ of the annulus law $\Lambda_{D'_{\mathrm{in}}}$ between $D'_{\mathrm{in}}$ and $D_{\mathrm{out}}$ (possibly at different parameters).
+Suppose also that Lemma~\ref{lem:neg-marked-func} (with $\lambda = \xi = 1 / 100$, $A = 6$, and the candidate menus below) holds on $D'$ and that Lemma~\ref{lem:ordinary-recovery}(2) holds on the original sites $O$ at leaf fraction $\eta_{\mathrm{leaf}}$ and exponent $1 / 10$ with common coordinate set $S \subseteq O$.
+Then for each Cramer choice of $c_b$ from Lemma~\ref{lem:neg-cube-sources}(2), there exists a level-independent subspace $U_{D', c_b} \subseteq (\C^q)^O$ of dimension $O(n^{14 / 100})$ (beyond $P_0$ and $(\C^q)^S$) such that, setting $P$ to be the orthogonal projection off $\ker P_0 + (\C^q)^S + U_{D', c_b}$, on $D'$ outside relative area $O(n^{-\rho})$ plus the area of points failing the parameter, oscillation, or two-site distance hypotheses, at every qualified good point where that Cramer choice realizes \eqref{eq:neg-b-lift}--\eqref{eq:neg-k-bounds},
+\begin{equation}\label{eq:neg-final-proj}
+ \|P x\| \lesssim B_\alpha \frac{e_0}{\Gamma},
+ \qquad
+ \|P y\| \lesssim B_\alpha \frac{e_0}{\Gamma} + e_0,
+\end{equation}
+and consequently $\max(\|P y_1\|, \|P G^\T \widetilde y_1\|) \le e^{-s / 2 - 20 \alpha n + o(n)}$.
+\end{lemma}
+
+\begin{proof}
+At each exterior center $p$, form the exterior product $F_p := \bigwedge_{a = 1}^{2 r^2} \widehat T_p e_a$ multiplied by a common bounded-degree clearing polynomial (bounded above and away from zero on the patch) so that $F_p$ has polynomial entries of algebraic degree $O(n)$ in the fixed generators, with $\|F_p\| > 0$ everywhere by the bottom block $e_0 I_{2 r^2}$ of $\widehat T_p$.
+On the fine disk $D'$, define the list of analytic rows $a_{p u}^\T$ ($1 \le u \le L_{\mathrm{dir}} := \binom{\dim E + 2 r^2}{2 r^2 + 1}$, fixed at the stage) as all coordinate rows of
+\begin{equation}\label{eq:neg-analytic-rows}
+ P \longmapsto B_\alpha e^{C_1 m_n} \frac{F_p \wedge (P, 0)}{\sup_{D_{\mathrm{out}}} \|F_p\|},
+\end{equation}
+where $C_1$ is a bounded deterministic constant chosen large enough to absorb the fixed subexponential factor in \eqref{eq:neg-dist-bound}.
+Since $\|F_p \wedge (P, 0)\| = \|F_p\| \delta_p(P)$ identically, applying Lemma~\ref{lem:oscillation}(2) on $D$ at relative radius $3 n^{-1/100 + 2\gamma}$ to each $F_p$, averaging over centers $p$, and applying Markov's inequality shows that off vanishing relative area of $D$ (for all fine disks containing the point simultaneously), all but an arbitrarily small fixed fraction of centers satisfy $\sup_{D_{\mathrm{out}}} \|F_p\| \le e^{g_0} \|F_p\|$.
+Combining this with Lemma~\ref{lem:neg-two-site-dist} (\eqref{eq:neg-dist-bound}, whose site exception fraction is below $\kappa / 2$) verifies the direction condition \eqref{eq:neg-marked-dir} of Lemma~\ref{lem:neg-marked-func} for the meromorphic column $v_*$ corresponding to the Cramer choice of $c_b$ (with $g = g_0$).
+
+Next set $c_* := \beta(0) (e_l - h_l(0) e_i)$ in the $r$ active slots $I$ (constant across all extra sources $b_s^\circ$ and observed corners $\xi$, of norm $\le e^{O_r(w)}$ on $D^+$), and write $Y_v^U, Y_v^V \in E$ for the arrays of first-channel entries at leaf $v$ of $U c_*$ and $V c_*$ (using a common bounded polynomial clearing if needed).
+In Lemma~\ref{lem:neg-first-diff}, for either alternative $a'$ at a supplied mark $p \rightarrow v$, changing star $p$ of color $d_{\mathrm{m}}$ by row increments $d_{p v'}^{(a')}$ and column increments $d_{v' p}^{(a')}$ gives $u_0 = \sum_{v'} d_{p v'}^{(a')} B \pi_{v'}$ and $v_0^\T = \sum_{v'} d_{v' p}^{(a')} B^\T \pi_{v'} = -\sigma \sum_{v'} d_{v' p}^{(a')} B \pi_{v'}$ (since $B^\T = -\sigma B$), whence
+\[
+ \vartheta u_0 U - v_0^\T V
+ = B \sum_{v'} \bigl(\vartheta d_{p v'}^{(a')} \pi_{v'} U + \sigma d_{v' p}^{(a')} \pi_{v'} V\bigr).
+\]
+At any parameter in $D_{\mathrm{out}}$ where $a'$ passes Lemma~\ref{lem:neg-first-diff} with $a$, applying \eqref{eq:neg-analytic-rows} to \eqref{eq:neg-first-diff} satisfies $\|F_p \wedge (T_p c_0 + e, 0)\| = \|F_p \wedge (e, -e_0 c_0)\| \le \|F_p\| (\|e\| + e_0 \|c_0\|) \lesssim e_0 \sup_{D_{\mathrm{out}}} \|F_p\|$ (with no dependence on $\ell$).
+Contracting \eqref{eq:neg-first-diff} on the right by $c_*$ and multiplying on the left by $B^{-1}$ before reading the first channel therefore gives
+\[
+ \max_{1 \le u \le L_{\mathrm{dir}}} \Bigl|a_{p u}^\T \sum_{v'} \bigl(\vartheta d_{p v'}^{(a')} Y_{v'}^U + \sigma d_{v' p}^{(a')} Y_{v'}^V\bigr)\Bigr|
+ \lesssim B_\alpha e_0
+\]
+on mass at least $1 / 2$ of $\Lambda_{D'_{\mathrm{in}}}$.
+By Lemma~\ref{lem:oscillation}(3) (\eqref{eq:annulus-transfer}), each alternative's polynomial inequality transfers separately to $D'_{\mathrm{in}}$ at subexponential cost.
+
+Subtract the two transferred inequalities on $D'_{\mathrm{in}}$ and divide by $\vartheta d_1$ (with $|d_1|^{-1} \le 3 n$).
+On the distinguished leaf $v$, since $\vartheta d_1 = \sigma d_2$, the coefficient on both $Y_v^U$ and $Y_v^V$ equals $1$, yielding $Y_v^U + Y_v^V$; on each of the at most $2 k$ other changed leaves $v' \in U_* \setminus \{v\}$, $Y_{v'}^U$ and $Y_{v'}^V$ carry their own candidate weight ratios $\beta_{v'} d_{p v'} / d_1$ and $\beta_{v'} (\sigma d_{v' p}) / (\vartheta d_1)$ ($\beta_{v'} \in \{-1, 0, 1\}$).
+Define the leaf-function list $(Y_l)_{l \in [n]}$ by setting $Y_v := Y_v^U + Y_v^V$ on every leaf-side position $v$ of the bipartition, assigning two distinct unused positions on the center side of the bipartition to each pool leaf $v' \in U_*$ (at most $2 |U_*| \le n^{1/100}$ slots in total) carrying $Y_{v'}^U$ and $Y_{v'}^V$ respectively, and setting $Y_l := 0$ on all remaining unused positions.
+Prescribing in the menu for each eligible pair $(p, v)$ (before drawing exterior marks) all assignments of up to $2 k$ other changed leaves and their two value kinds to center-side slots with their signed candidate weight ratios $-\beta_{v'} d_{p v'} / d_1$ and $-\beta_{v'} (\sigma d_{v' p}) / (\vartheta d_1)$ yields menus of size $n^{O(k)}$ satisfying the hypothesis of Lemma~\ref{lem:neg-marked-func} simultaneously for all $1 \le u \le L_{\mathrm{dir}}$ with one menu vector per pair.
+If $\max_l \|Y_l\|_{D'} > 1$, scale the entire leaf-function list by a single constant $0 < c \le 1$ so $\max_l \|c Y_l\|_{D'} \le 1$, apply Lemma~\ref{lem:neg-marked-func} at threshold $e^{-t'} = c B_\alpha e_0 e^{C_2 m_n}$ (using $D'_{\mathrm{in}} = n^\gamma D'$ as the enlarged disk), and divide the resulting distance by $c$ (and undo any common polynomial clearing, which preserves the linear subspace).
+Thus, off relative area $O(n^{-\rho})$ in $D'$, the passing points are covered by $O(n^{2/100})$ families, each with a fixed leaf set $J_0$ (contained in the leaf side of the bipartition $\subseteq V' \subseteq \Omega$, $|J_0| \ge \eta_{\mathrm{leaf}} n$) and a fixed subspace $V_{\mathrm{fam}} \subseteq \C^{J_0}$ of dimension at most $n^{2/100}$ satisfying
+\[
+ \dist\bigl((\ell(Y_v^U + Y_v^V))_{v \in J_0},\ V_{\mathrm{fam}}\bigr) \lesssim B_\alpha e_0.
+\]
+
+At $\xi = 0$, note that $h_i = h'_i = 1$ and $k_i = k'_i = 0$ (for the combined source $b = B_{\mathrm{src}} c_b$), so $(h')^\T c_* = \beta(0)(h'_l - h_l)$, $(k')^\T c_* = \beta(0) k'_l$, $h^\T c_* = 0$, and $k^\T c_* = \beta(0) k_l$.
+Consequently, dividing $\ell(U c_* + V c_*)$ by $\beta(0)^3$ kills $R_0^\T b$ identically and yields
+\begin{equation}\label{eq:neg-W-decomp}
+ \beta(0)^{-3} \ell(U c_* + V c_*)
+ = (h'_l - h_l) R_0 b - k'_l x - k_l y
+ = W + k_l (x - y),
+ \qquad
+ W := (h'_l - h_l) R_0 b - (k_l + k'_l) x.
+\end{equation}
+On $J_0 \subseteq \Omega$, we have $|k_l| \lesssim B_\alpha$ by \eqref{eq:neg-k-bounds} and $\|(x - y)_\Omega\| \lesssim e_0$, so the first-channel vector $(W_{v, 1})_{v \in J_0}$ lies within distance $\lesssim B_\alpha e_0$ of $V_{\mathrm{fam}}$.
+On the full original ordinary rows $O$, we have $L' R_0 b = b - e_i y^\T b$ (of norm $\lesssim 1$) and $L' x = C_{ii}^{-1} e_i$ (of norm $\lesssim e^{-t} \le e_0$); since $|h'_l - h_l| \le \|(x - y)_\Omega\| \lesssim e_0$ and $|k_l + k'_l| \lesssim B_\alpha$, multiplying by $G$ gives $\|L W\| \lesssim B_\alpha e_0$, hence $\dist(M_{O, O} W, \mathcal J_0 \otimes \C^q) \lesssim B_\alpha e_0$.
+Applying Lemma~\ref{lem:ordinary-recovery}(2) (\eqref{eq:scalar-recovery}) to $W$ on each of the $O(n^{2/100})$ families produces subspaces of dimension $O(n^{12/100})$ each, whose sum $U_{D', c_b}$ has dimension $O(n^{14/100})$ and yields $\|P W\| \lesssim B_\alpha e_0$.
+
+Only at this final step do we apply $P \le P_0$ to the first term of $W$: at qualified points, $\|P_0 R_0\| \lesssim B_\alpha$ and $\|b\| \lesssim 1$, so $\|P((h'_l - h_l) R_0 b)\| \le |h'_l - h_l| \|P_0 R_0\| \|b\| \lesssim B_\alpha e_0$ with no factor of $e^u$.
+Therefore $|k_l + k'_l| \|P x\| \le \|P W\| + \|P((h'_l - h_l) R_0 b)\| \lesssim B_\alpha e_0$; dividing by $|k_l + k'_l| \gtrsim \Gamma$ from \eqref{eq:neg-k-bounds} proves the first inequality in \eqref{eq:neg-final-proj}, and adding $\|(x - y)_\Omega\| \lesssim e_0$ (as $\ran P \subseteq \Omega$) proves the second.
+By \eqref{eq:neg-remaining-case}--\eqref{eq:neg-scale-ineq}, both $e_0 / \Gamma$ and $e_0$ are at most $e^{-s / 2 - 30 \alpha n}$, and since $t - u > t / 2 + 50 \alpha n \ge s / 2 + 50 \alpha n$, transferring from $x = x_i$ and $y = y'_i$ to $y_1$ and $G^\T \widetilde y_1$ yields $\max(\|P y_1\|, \|P G^\T \widetilde y_1\|) \le e^{-s / 2 - 20 \alpha n + o(n)}$.
+\end{proof}
+
+\subsection{Stage schedule, conditional member selection, and proof of Theorem~\ref{thm:negative-sign}}\label{subsec:neg-proof}
+
+We now assemble the non-circular stage schedule and establish the summable single-point failure bound on each grid disk $D$, before deducing Theorem~\ref{thm:negative-sign}.
+
+\begin{proposition}\label{prop:neg-disk-bound}
+Keep the standing setting of Section~\ref{sec:negative-sign} on a fixed compact regular chart disk with log allowance $\alpha > 0$, dimension-fraction budget for $P_0$ and the common recovery axes $(\C^q)^S$, and relative area allowance $0 < \omega_0 < 1 / 10$.
+Specify the deterministic stages $\nu = \nu(n) \rightarrow \infty$ of Proposition~\ref{prop:signed-prep} in the following non-circular order:
+\begin{enumerate}
+ \item \emph{(Stage-independent fractions fixed before all widths.)}
+ Take center fraction $1 / 2$, pool exponent $1 / 200$, and marked fraction $\theta := 1 / 2000$ in Lemma~\ref{lem:ordered-packets}, which fixes the direction exception fraction $\kappa > 0$ and recovered leaf fraction $\eta_{\mathrm{leaf}} > 0$ in Lemma~\ref{lem:neg-marked-func} prior to all widths, dimensions, and menu exponents.
+ Fix the prescription site-loss fraction $\eta > 0$ in Proposition~\ref{prop:signed-prep} and the site-loss fractions for the original (\eqref{eq:separate-poly}) and enlarged (\eqref{eq:enlarged-poly}) polynomial tests (using only fixed widths bounded in terms of $r$: width $\le 2 \sum_{k = 1}^{2 r + 1} k(k + 1)$ and degree $\le 2 r$ in Lemma~\ref{lem:neg-source-subspace}, width and degree $2$ in Lemma~\ref{lem:neg-pivot-reduction}(3), width and degree $1$ with $\theta_0 < 1 / 32$ in Lemma~\ref{lem:neg-cube-sources}(2), and the bounded tests of Proposition~\ref{prop:signed-prep}(5)) small enough that: $2 \eta < 1 / 100$ for the auxiliary disjoint groups; the total site-loss fraction in Lemma~\ref{lem:neg-two-site-dist} plus the center oscillation loss is strictly below $\kappa / 2$; and the primary-designation plus nonprincipal-deletion losses total fewer than $10^{-3} n^3$ triples in $V'$.
+ \item \emph{(Stage-dependent counts fixed after $h_0 := h_\nu$ and before stage starts.)}
+ Given $h_0 = h_\nu$ at stage $\nu$, set $k_0 := 4 r + 6 h_0 + 2$, $J_{\max} := r + \sum_{k = 1}^{k_0} k(k + 1)$, and $m_0 := \max(4 J_{\max} + 2 k_0 + 6 h_0 + 10 r + 1,\ \nu)$ (so $m_0 \rightarrow \infty$ with $\nu$).
+ Set $a_1 := (R + 1)^2$, $d_{\mathrm{obs}} := 4(R - 1) + 1$, $M_1 := M(a_1, a_1 + 4 r^2, 0, d_{\mathrm{obs}})$, and $p_1 := 2(M_1 + 1)(h_0 + d_{\mathrm{obs}} a_1 + 2 r^2)$; set $a_2 := (R + m_0)^2$, $d_{\mathrm{aux}} := 2 R$, $M_2 := M(a_2, (p_1 + 1) a_2 + 8 r^2, 0, d_{\mathrm{aux}})$, and $p_2 := 2(M_2 + 1)(h_0 + (d_{\mathrm{aux}} + p_1) a_2)$.
+ Choose $m_1$ backwards from $p_1 + p_2$ through the $R$ height groupings of Lemma~\ref{lem:sp-nonprincipal-del}(2), set $B_1 := 10$, $k' > 4 \cdot 2^{m_1}(B_1 + 6)$, $B_2 > (B_1 + 6) 2^{m_1} + m_0 + 12$ (fixing the packet length $k$ in Lemma~\ref{lem:ordered-packets}), and prescribe total source bound $k_\nu \ge 3 + 2 m_1 k' + m_0 + J_{\max}$ and axis bound $p_\nu \ge p_1 + p_2$ (taking the maximum with the stage bounds already required for Proposition~\ref{prop:signed-proj} at the same width $h_\nu$) before starting stage $\nu$ and constructing the second preparation $(A, T, \mathcal E)$ of Proposition~\ref{prop:signed-prep}.
+ Take deterministic stage starts late enough that $k_n := k_{\nu(n)} \le \log n$, all fixed-stage original tests hold, all stage-fixed multiples of $g_0, w / g_0, b_*^{-60}$, oscillation and marked area losses vanish along $n \rightarrow \infty$, and $\binom{m_0 + 2 J_{\max}}{2 J_{\max}}$ times the $O(n^{16/100})$ per-disk recovery dimensions (closed under channel matrix units) fit inside $n^{1/4}$.
+ Choose a deterministic sequence $m_n = o(n)$ with $g_0 = o(m_n)$ so that all preceding sublinear log losses (including both prescription costs after removing $1 / \zeta$) are $o(m_n)$.
+\end{enumerate}
+For any grid disk $D$ and deterministic point $z_* \in D$, define the Borel disk-failure event $\mathcal E_{\mathrm{fail}}(D, z_*)$ requiring:
+\begin{itemize}
+ \item the original site, force, recovery, and size tests, the second preparation including $u_n \le \varepsilon$ and $|V'| \ge 0.99 n$, qualification and goodness at $z_*$, the large gap $t > 2 u + 100 \alpha n$, the passing-pivot count, nonprincipal deletion \eqref{eq:sp-nonprinc-del}, primary designations, and enlarged degree-two visibility at $z_*$;
+ \item good points on relative area at least $1 - b_*^{-60}$ of $D$, and the prescription, original polynomial, and enlarged polynomial tests on $D$ off a sufficiently small fixed relative area $\delta_{\mathrm{par}}(\omega_0) > 0$;
+ \item every passing pivot $j$ at $z_*$ satisfies \eqref{eq:neg-remaining-case}, and no passing pivot $j$ admits a rational complex subspace $U_D \subseteq (\C^q)^O$ of dimension at most $n^{1/4}$ such that the projection $P$ orthogonal to $\ker P_0 + (\C^q)^S + U_D$ satisfies $\max(\|P y_1\|, \|P G^\T \widetilde y_1\|) \le e^{-s_j^* / 2 + 2 \alpha n}$ on all qualified good points of $D$ outside relative area $\omega_0$.
+\end{itemize}
+Then for all sufficiently large $n$ and every grid disk $D$ and deterministic $z_* \in D$,
+\begin{equation}\label{eq:neg-point-prob}
+ \Pb\bigl(\mathcal E_{\mathrm{fail}}(D, z_*)\bigr) \le n^{-6}.
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Measurability of $\mathcal E_{\mathrm{fail}}(D, z_*)$ follows from Borel paired singular bases, polynomial suprema, countable rational subspace enumeration, area integrals, and real quantifier elimination \cite[Theorem~2.6]{Cos00}.
+Note also that in the downstream bounds of Lemmas~\ref{lem:neg-cube-sources}--\ref{lem:neg-analytic-recovery}, the explicit factor $e^{2 m_n}$ enters only in $\rho_0$ and in Step~3 of Lemma~\ref{lem:neg-source-subspace}; it multiplies only a bounded number of fixed-order exterior ratios (of order bounded in terms of $r$), single Cramer replacements (coefficients bounded by $1$ irrespective of $\rho_0$), and normalized exterior distances, so all downstream logarithmic losses are $O(m_n) + o(n)$ with a bounded multiple of $m_n$ independent of the stage width $h_0$.
+
+Suppose \eqref{eq:neg-point-prob} fails at some $(D, z_*)$ for arbitrarily large $n$.
+Work in the retained candidate-mark representation of Proposition~\ref{prop:signed-prep}(3) on color $d_{\mathrm{m}}$ within $V'$.
+Intersecting $\mathcal E_{\mathrm{fail}}(D, z_*)$ with the lower cut and upper count bounds of Lemma~\ref{lem:marks}(2) for the retained eligible graph leaves probability at least $n^{-7}$.
+Expose in order the diagonals, other colors, candidate data, edges meeting $A \cup T$, and all marks outside pairs within $V'$; by Proposition~\ref{prop:signed-prep}(3) and (6), this freezes $A, T, O', V', G, \mathcal E$, the original Schur correction through $H$, the retained eligible graph, and all scalar increments $d_{il}$, while leaving marks within $V'$ with their original independent product law of probability $b_n / n$.
+Averaging selects a realization of the revealed data on which the conditioned event $\mathcal F$ retains probability at least $n^{-10} = n^{-B_1}$.
+Neither $\varepsilon$ nor $P_0$ needs to be fixed on this exposure; their conditions simply restrict $\mathcal F$.
+
+At every member of $\mathcal F$, select the reference pivot $j$ in \eqref{eq:neg-remaining-case} by fixed order; fewer than $10^{-3} n^3$ ordered distinct triples $(i_0, i_1, i_2)$ in $V'$ fail nonprincipal deletion \eqref{eq:sp-nonprinc-del} or the primary-site designations of Lemma~\ref{lem:neg-pivot-reduction}(3)--(4).
+By Proposition~\ref{prop:signed-prep}(6) and Lemma~\ref{lem:sp-nonprincipal-del}(2), there exist a fixed triple $(i_0, i_1, i_2)$ in $V'$ and a fixed $m_1$-cube of marked stars at $i_0$ (with fixed stars at $i_1, i_2$) whose entire union $J_{\mathrm{cube}}$ of central sites and changed leaves lies in one color class avoiding neighbors of $\{i_0, i_1, i_2\}$ (so $\|\pi_{\mathcal E}|_{J_{\mathrm{cube}}}\| \le 1 / 2$), such that under the original product law on marks within $V' \setminus \{i_0, i_1, i_2\}$, every corner belongs to $\mathcal F$ and designates $(i_0, i_1, i_2)$ on an exterior event $\mathcal F_{\mathrm{ext}}$ of probability at least $n^{-(B_1 + 6) 2^{m_1}}$.
+Applying Lemma~\ref{lem:neg-cube-sources}(1)--(2) to each member of $\mathcal F_{\mathrm{ext}}$ (using the unforced corner's own $j, A_1, J$ and drawing the $m_0$ extra sources avoiding occupied sites and their bad-projection neighbors) and fixing the height grouping, base corner, and single extra-source list $B_{\mathrm{src}}$ by finite selection (costing a fixed factor times at most $n^{m_0}$) produces a subevent $\mathcal F'_{\mathrm{ext}} \subseteq \mathcal F_{\mathrm{ext}}$ of product probability at least $n^{-(B_1 + 6) 2^{m_1} - m_0 - 1}$ on which all members share the same primary borders, grouping, zero corner, and extra-source list $B_{\mathrm{src}}$.
+
+For each member of $\mathcal F'_{\mathrm{ext}}$ and each fine disk $D'$ in the grid of Lemma~\ref{lem:neg-analytic-recovery} (with $D_{\mathrm{out}} \subset D$), call $D'$ \emph{available} for that member if the member's parameter tests (including $|d_D| \ge e^{-g_0}$ and the prescription and polynomial tests) hold on mass at least $0.99$ of the annulus law $\Lambda_{D'_{\mathrm{in}}}$ between $D'_{\mathrm{in}}$ and $D_{\mathrm{out}}$.
+To bound the total area of unavailable fine disks, let $B_{\mathrm{bad}} \subset D$ be the set of failing parameters in $D$ (of area at most $(\delta_{\mathrm{par}}(\omega_0) + O_r(w / g_0)) |D|$).
+For each scale $R = 4^s n^\gamma r'$ in $\Lambda_{D'_{\mathrm{in}}}$ (where $r' = n^{-1/100} \operatorname{rad}(D)$ is the fine-disk radius), any point $z \in D$ lies in at most $C (R / r')^2$ annuli $\{R \le |z - c(D')| \le 2 R\}$ of the fine square grid, while each annulus carries area density $(3 \pi R^2)^{-1}$; multiplying by $|D'| = \pi (r')^2$ and averaging over scales gives $\sum_{D'} |D'| \Lambda_{D'_{\mathrm{in}}}(B_{\mathrm{bad}}) \le C' |B_{\mathrm{bad}}|$.
+By Markov's inequality at mass $0.01$, choosing $\delta_{\mathrm{par}}(\omega_0)$ small enough ensures that unavailable fine disks have total area strictly less than $\omega_0 |D| / 20$ for every member of $\mathcal F'_{\mathrm{ext}}$.
+
+For each fine disk $D'$, assign an exterior center $p \in V' \setminus \{i_0, i_1, i_2\}$ the \emph{regular} label on a member of $\mathcal F'_{\mathrm{ext}}$ if $D'$ is available for that member and the auxiliary disjoint-group prescription tests (on the member's own common kernels determined by $\widehat S$ in Lemma~\ref{lem:neg-first-diff}) together with the parameter bounds pass at site $p$ on mass at least $3 / 4$ of $\Lambda_{D'_{\mathrm{in}}}$, and the \emph{exceptional} label otherwise.
+Because fewer than $2 \eta n < n / 100$ exterior centers fail on at least $M_2 + 1$ auxiliary groups at every passing parameter, averaging over $\Lambda_{D'_{\mathrm{in}}}$ leaves at least $n / 2$ regular centers on every available fine disk $D'$.
+On the product space of marks in $V' \setminus \{i_0, i_1, i_2\}$, apply Lemma~\ref{lem:ordered-packets} (with constant score, equality of the binary regular/exceptional label, center fraction $1 / 2$, pool exponent $1 / 200$, and failure exponent $B_2$) and Lemma~\ref{lem:neg-marked-func} (for all bipartitions of $V' \setminus \{i_0, i_1, i_2\}$ and the candidate menus of Lemma~\ref{lem:neg-analytic-recovery}) separately for each of the $O(n^{2/100})$ fine disks $D'$.
+By a union bound, the total exceptional probability across all fine disks and bipartitions is at most
+\[
+ O\bigl(n^{2 / 100 - B_2}\bigr) + \exp\bigl(O(n) - c n b_n\bigr)
+ \ll n^{-(B_1 + 6) 2^{m_1} - m_0 - 1}
+\]
+by our choice of $B_2$ and $b_n \rightarrow \infty$.
+Hence there exists a single base member $a \in \mathcal F'_{\mathrm{ext}}$ enjoying the ordered selections and marked-graph conclusion simultaneously on all of its available fine disks.
+
+At every supplied mark $p \rightarrow v$ on an available fine disk $D'$ of $a$, both alternatives belong to $\mathcal F'_{\mathrm{ext}}$ and share the regular label at $p$, so each passes Lemma~\ref{lem:neg-first-diff} jointly with $a$ on mass at least $1 - (1/4 + 1/4) = 1 / 2$ of $\Lambda_{D'_{\mathrm{in}}}$.
+Summing the subspaces $U_{D', c_b}$ returned by Lemma~\ref{lem:neg-analytic-recovery} across all $O(n^{2/100})$ available fine disks $D'$ and all at most $\binom{m_0 + 2 J_{\max}}{2 J_{\max}}$ Cramer choices of $c_b$ (and approximating by rational complex spans, using the slack between $-s / 2 - 20 \alpha n + o(n)$ and $-s / 2 + 2 \alpha n$) yields a single rational complex subspace $U_D \subseteq (\C^q)^O$ of dimension $O_{\mathrm{stage}}(n^{16/100}) \le n^{1/4}$ such that the complementary projection $P$ satisfies $\max(\|P y_1\|, \|P G^\T \widetilde y_1\|) \le e^{-s / 2 + 2 \alpha n}$ at every qualified good point of $D$ outside:
+the unavailable fine disks (area $< \omega_0 |D| / 20$), the boundary strip (relative area $o(1)$), the parameter test failures (relative area $\le \delta_{\mathrm{par}}(\omega_0)$), the marked-graph failures summed with area weights ($o(|D|)$), the oscillation and submean losses ($o(|D|)$), and the extra-source loss ($2^{-m_0 / 2} |D| = o(|D|)$ as $m_0 \rightarrow \infty$ along the stages).
+For small $\delta_{\mathrm{par}}(\omega_0)$ and large $n$, the total lost area is strictly below $\omega_0 |D| / 2$, contradicting $a \in \mathcal E_{\mathrm{fail}}(D, z_*)$ at the base corner and proving \eqref{eq:neg-point-prob}.
+\end{proof}
+
+We now complete the proof of Theorem~\ref{thm:strict-block} in Regime~IV.
+
+\begin{theorem}\label{thm:negative-sign}
+Work in the setting of Theorem~\ref{thm:strict-block} with $g \ge 1$ active noise coefficients of least algebraic rank $r \ge 2$, fixed signs $\sigma_1, \ldots, \sigma_g \in \{1, -1\}$, and channel normalization $K_0^\T = -K_0$, $K_j^\T = -\sigma_j K_j$ ($1 \le j \le g$), $K_{d_{\mathrm{m}}} = \diag(B_0, 0)$ ($B_0 \in GL_r(\mathbb K)$) such that $\sum_{j = 1}^g \E\|W_j^\circ - \sigma_j (W_j^\circ)^\T\|_{\HS}^2 = o(n)$, and apply the deterministic site gauge of Proposition~\ref{prop:site-gauge} to form $M := I_n \otimes K_0 + \sum_{j = 1}^g W_j^{(n)} \otimes K_j$.
+Let $O = T_0^c$ be the ordinary site set of Proposition~\ref{prop:ordinary-sites} and let $G \in GL_q(\mathbb K)$ be the fitted channel matrix of Proposition~\ref{prop:signed-prep}.
+Then almost surely, on all sizes $n$ where $M$ is invertible over $\mathbb K$:
+\begin{enumerate}
+ \item there exist level-independent ordinary subspaces of $(\C^q)^O$ of dimension $o(n)$ whose complementary orthogonal projections $P$ satisfy
+ \begin{equation}\label{eq:neg-kstar-limit}
+  \frac{1}{n} \log K_*\bigl(P (M^{-1})_{O, O} G P^\T\bigr) \longrightarrow 0
+ \end{equation}
+ in planar measure on every compact regular region of $\mathcal X$ (taking the maximum over all sheets);
+ \item there exist real scalars $b_n$ (independent of $z$, the disk, and the sheet $\omega$) such that the centered strict-block comparison \eqref{eq:strict-block-limit} holds in $L^v(D_0)$ for every bounded disk $D_0 \subset \C$ and every $1 \le v < \infty$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+First strengthen the deterministic scalar shift sequence $\delta_n \in (0, 1 / n)$ of Lemma~\ref{lem:principal-shift} on $T_0$ so that almost surely on every size $n$ where $M$ is invertible over $\mathbb K$, both $H = M_{T_0, T_0} + \delta_n I_{q|T_0|}$ and $L = M_{O, O} - M_{O, T_0} H^{-1} M_{T_0, O}$ are invertible over $\mathbb K$, and eventually almost surely on all such sizes,
+\begin{equation}\label{eq:neg-ext2-shift}
+ \bigl\|L^{-1} - (M^{-1})_{O, O}\bigr\| \le 1
+ \qquad \text{and} \qquad
+ \Bigl\|\bigwedge^2 L^{-1} - \bigwedge^2 (M^{-1})_{O, O}\Bigr\| \le 1
+\end{equation}
+on all sheets above $\{|z| \le n\}$ outside a base set of area at most $1 / n$.
+Indeed, on $\{\det M \ne 0 \text{ in } \mathbb K\}$, at every regular evaluation avoiding the finitely many zeros of $\det M$, both $L^{-1}$ and $\bigwedge^2 L^{-1}$ converge to $(M^{-1})_{O, O}$ and $\bigwedge^2 (M^{-1})_{O, O}$ as $\delta \downarrow 0$; by bounded convergence, choosing a deterministic $\delta_n \in (0, 1 / n)$ outside the null set of singular shifts makes the probability that the failing area in $\{|z| \le n\}$ exceeds $1 / n$ at most $n^{-3}$, which is summable in $n$.
+None of the preceding steps depended on the magnitude of $\delta_n$.
+
+Fix a compact regular chart disk, a log allowance $\alpha > 0$, a small dimension-fraction budget, and $0 < \omega_0 < 1 / 10$.
+Integrating \eqref{eq:neg-point-prob} over $z_* \in D$ and applying Markov's inequality at half the area of $D$ shows that the probability that $\mathcal E_{\mathrm{fail}}(D, z_*)$ holds on more than $|D| / 2$ is at most $2 n^{-6}$.
+Summing over all $O(n^{1/100})$ grid disks $D$ and over all $n$ implies by the first Borel--Cantelli lemma that almost surely eventually, on every grid disk $D$, $\mathcal E_{\mathrm{fail}}(D, z_*)$ holds on at most $|D| / 2$.
+Meanwhile, the site, size, force, recovery, and $u_n \le \varepsilon$ tests hold eventually almost surely (by Proposition~\ref{prop:ordinary-sites}, Lemma~\ref{lem:ordinary-recovery}, and Proposition~\ref{prop:signed-prep}, noting $\Pb(\varepsilon < u_n) \le n^{-4}$ is summable), while the good-point fraction $1 - b_*^{-60}$, nonprincipal deletion \eqref{eq:sp-nonprinc-del}, oscillation and primary-designation tests, prescription tests, polynomial tests, and point qualification hold on more than half of every disk outside disks of total area $o(1)$ (by Proposition~\ref{prop:grid-heights}(2), Lemma~\ref{lem:sp-nonprincipal-del}(1), Proposition~\ref{prop:signed-prep}(4)--(5), Proposition~\ref{prop:signed-proj}, and bounded overlap of the grid).
+
+Hence on every remaining disk $D$ satisfying $t > 2 u + 100 \alpha n$, there exists a point $z_* \in D$ passing all member tests where $\mathcal E_{\mathrm{fail}}(D, z_*)$ fails, supplying a passing pivot $j$ that either violates \eqref{eq:neg-remaining-case} or admits a rational subspace $U_D \subseteq (\C^q)^O$ of dimension at most $n^{1/4}$ giving $\max(\|P y_1\|, \|P G^\T \widetilde y_1\|) \le e^{-s_j^* / 2 + 2 \alpha n}$ off relative area $\omega_0$ among qualified good points.
+Summing the spaces $U_D$ across all $O(n^{1/100})$ grid disks adds dimension $O(n^{1/100 + 1/4}) = o(n)$ per chart beyond $P_0$ and the common recovery axes $(\C^q)^S$; call the complementary orthogonal projection $P_{\mathrm{ch}} \le P_0$.
+Evaluating \eqref{eq:neg-kstar-bound} at every qualified good point off the excluded areas:
+\begin{itemize}
+ \item when $t \le 2 u + 100 \alpha n$, Lemma~\ref{lem:neg-pivot-reduction}(1) gives $\log K_*(P_{\mathrm{ch}} C P_{\mathrm{ch}}^\T) \le 204 \alpha n + o(n)$;
+ \item when $t > 2 u + 100 \alpha n$ and $m_- = t / 2$, \eqref{eq:neg-init-first} and \eqref{eq:neg-kstar-bound} give $\log K_*(P_{\mathrm{ch}} C P_{\mathrm{ch}}^\T) \le 4 \alpha n + o(n)$;
+ \item when $t > 2 u + 100 \alpha n$, $m_- = m < t / 2$, and the selected pivot $j$ violates \eqref{eq:neg-remaining-case}, \eqref{eq:neg-init-first} gives $m' := m$ with $d_* - m \le 0$ and $s_j^* - 2 m \le 60 \alpha n$, so \eqref{eq:neg-kstar-bound} gives $\log K_*(P_{\mathrm{ch}} C P_{\mathrm{ch}}^\T) \le 63 \alpha n + o(n)$;
+ \item when the selected pivot $j$ satisfies \eqref{eq:neg-remaining-case}, the improved bound on $P_{\mathrm{ch}} y_1, P_{\mathrm{ch}} G^\T \widetilde y_1$ transfers to $P_{\mathrm{ch}} x_j, P_{\mathrm{ch}} y'_j$ with $m' := s_j^* / 2 - \alpha n$ (since $t - u > t / 2 + 50 \alpha n \ge s_j^* / 2 + 50 \alpha n$), yielding $d_* - m' < 0$ and $s_j^* - 2 m' = 2 \alpha n$, so \eqref{eq:neg-kstar-bound} gives $\log K_*(P_{\mathrm{ch}} C P_{\mathrm{ch}}^\T) \le 5 \alpha n + o(n)$.
+\end{itemize}
+Thus $\log K_*(P_{\mathrm{ch}} C P_{\mathrm{ch}}^\T) \le 205 \alpha n + o(n)$ outside base area $O(\omega_0) + o(1)$.
+Sending $\alpha, \omega_0$, and the dimension budgets to $0$ over a countable exhaustion of compact regular regions (advancing sufficiently slowly along each path and noting that $K_*$ can only decrease under further orthogonal compression) produces level-independent ordinary subspaces of dimension $o(n)$ with complementary projections $P_1$ such that $n^{-1} \log K_*(P_1 C P_1^\T) \rightarrow 0$ in planar measure on every compact regular region on all sheets.
+
+On every compact regular patch, $G$ is uniformly bounded, so \eqref{eq:neg-ext2-shift} implies that replacing $C = L^{-1} G$ by $(M^{-1})_{O, O} G$ alters both the skew norm (via the first bound in \eqref{eq:neg-ext2-shift}) and every $2 \times 2$ directional determinant $\det([u_1, u_2]^\T B [u_1, u_2]) = (u_1 \wedge u_2)^\T (\bigwedge^2 B)(u_1 \wedge u_2)$ (via the second bound in \eqref{eq:neg-ext2-shift}) by at most a bounded constant off area $1 / n$.
+Therefore $n^{-1} \log K_*(P_1 (M^{-1})_{O, O} G P_1^\T) \rightarrow 0$ in planar measure on every compact regular region on all sheets, proving (1).
+
+For (2), let $V_0', W_0' \subseteq (\C^q)^O$ be the level-independent $o(n)$-dimensional subspaces of Proposition~\ref{prop:proj-least-rank}(2), and form $E \subseteq (\C^q)^O$ as the smallest subspace containing $\ker P_1$, $V_0'$, $\overline{W_0'}$, and the $o(n)$-dimensional removed spaces of Propositions~\ref{prop:proj-least-rank}(1) and \ref{prop:signed-proj} (\eqref{eq:signed-proj-high}, diagonalized along a countable compact exhaustion) that is closed under complex conjugation and all channel matrix units $I_O \otimes e_{ab}$ ($1 \le a, b \le q$).
+Then $E$ is level-independent of dimension $o(n)$, satisfies $E \supseteq V_0'$ and $(I_O \otimes G^{-*}) \bar E = \bar E \supseteq W_0'$, and its complementary projection $P := \pi_{E^\perp} \le P_1$ still obeys \eqref{eq:neg-kstar-limit} by monotonicity of $K_*$ under further compression.
+Moreover, dropping the rank-one leading term $s_1(L)^{-1} y_1 (G^\T \widetilde y_1)^\T$ of $C = L^{-1} G$ and applying \eqref{eq:signed-proj-high}, \eqref{eq:proj-beyond-r}, \eqref{eq:ordinary-tail}, and the first bound of \eqref{eq:neg-ext2-shift} yields $n^{-1} \log^+ s_2^\downarrow(P (M^{-1})_{O, O} G P^\T) \rightarrow 0$ in planar measure on every compact regular region (maximizing over sheets).
+Finally, because $G$ and $G^{-1}$ have bounded-degree rational expressions in the fixed generators with bounded-degree common denominators and converge uniformly to $I_q$ on compact regular patches (Proposition~\ref{prop:signed-prep}(2)), Proposition~\ref{prop:algebraic-exp}(1) (\eqref{eq:alg-exp-bound}) implies $\|\log^+(\|G\| + \|G^{-1}\|)\|_{L^v(D_0)} = O_{D_0, v}(1)$ on every bounded disk $D_0 \subset \C$ and hence $n^{-1} \log^+(\|I_O \otimes G^{-1}\| + \|I_O \otimes G\|) \rightarrow 0$ in local $L^v$ on all sheets.
+Applying Proposition~\ref{prop:rank-two-test}(2) (\eqref{eq:rank-two-reduction} with $p = 1$ and $D_O := I_O \otimes G^{-1}$) yields real scalars $b_n$ (independent of $z$, the disk, and the sheet) such that \eqref{eq:strict-block-limit} holds in $L^v(D_0)$ for every bounded disk $D_0 \subset \C$ and every $1 \le v < \infty$, completing the proof of Theorem~\ref{thm:negative-sign}.
+\end{proof}

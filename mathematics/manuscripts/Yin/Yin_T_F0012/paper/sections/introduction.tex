@@ -1,78 +1,142 @@
-\section{Introduction}\label{sec:introduction}
+\section{Introduction}\label{sec:intro}
 
-For a non-self-adjoint random matrix, weak convergence of the singular value distributions of all shifts does not by itself determine the limit of the eigenvalue distribution.
-The eigenvalues are governed by the logarithmic potential, and the smallest singular values of the shifted matrices can carry a non-negligible part of it.
-For a polynomial in independent Wigner matrices, the natural limit is the Brown measure of the same polynomial evaluated at free semicircular elements.
-This paper proves this convergence almost surely when the entries have fixed laws with only a finite second moment, under every coupling of the different matrix sizes.
+\subsection{Setting and main result}\label{subsec:setting}
 
-\subsection{The model}\label{subsec:model}
+This paper establishes almost sure convergence of the empirical eigenvalue distribution of a fixed matrix-valued noncommutative polynomial in independent Hermitian Wigner triangular arrays to the Brown measure of the same polynomial in free semicircular elements.
+We work under qualitative off-diagonal Lindeberg decay and truncated diagonal decay, with no assumption of identical distributions, bounded densities, higher moments, vanishing pseudovariances, diagonal centering, nonatomicity, quantitative decay rates, or specific coupling across matrix sizes.
 
-Fix an integer $d\ge1$.
-For each $a\in\{1,\ldots,d\}$ fix a complex random variable $\xi_a$ with $\E\xi_a=0$ and $\E|\xi_a|^2=1$, and a real random variable $\zeta_a$ with $\E\zeta_a=0$ and $\E\zeta_a^2<\infty$.
-The real and imaginary parts of $\xi_a$ may be dependent, and the laws may have atoms.
-For every $N\ge1$, let $W^{(N)}=(W^{(N)}_1,\ldots,W^{(N)}_d)$ be a $d$-tuple of $N\times N$ Hermitian random matrices with the following law:
-the families $\{(W_a^{(N)})_{kl}:1\le k\le l\le N\}$, $a=1,\ldots,d$, are independent; within the $a$-th family the entries are independent, the entries with $k<l$ are distributed as $N^{-1/2}\xi_a$, and the diagonal entries are distributed as $N^{-1/2}\zeta_a$.
-The entries below the diagonal are the complex conjugates of those above it.
-All $W^{(N)}$, $N\ge1$, are defined on one probability space, and no assumption is made on the joint law of $W^{(N)}$ and $W^{(N')}$ for $N\ne N'$.
-We call such a choice of joint law a \emph{coupling}.
+\begin{definition}\label{def:wigner-array}
+Fix an integer $d \ge 1$.
+For each integer $n \ge 1$, let $W^{(n)} := (W_1^{(n)}, \ldots, W_d^{(n)}) \in M_n(\C)^d$ be a tuple of random Hermitian matrices whose strict upper entries $W_{j,il}^{(n)} = \xi_{j,il}^{(n)}/\sqrt{n}$ ($1 \le i < l \le n$) and real diagonal entries $W_{j,ii}^{(n)}$ ($1 \le i \le n$), across all $1 \le j \le d$, are jointly independent within size $n$, with $W_{j,li}^{(n)} = \overline{W_{j,il}^{(n)}}$, $\E[\xi_{j,il}^{(n)}] = 0$, and $\E[|\xi_{j,il}^{(n)}|^2] = 1$.
+We assume the qualitative off-diagonal Lindeberg condition
+\begin{equation}\label{eq:loff}
+ \lim_{n \rightarrow \infty}
+ \frac{1}{n} \sum_{1 \le i < l \le n}
+ \E\bigl[|W_{j,il}^{(n)}|^2 \ind_{\{|W_{j,il}^{(n)}| > \eta\}}\bigr] = 0
+ \qquad (1 \le j \le d,\ \eta > 0)
+\end{equation}
+and the truncated diagonal decay condition
+\begin{equation}\label{eq:dtrunc}
+ \lim_{n \rightarrow \infty}
+ \frac{1}{n} \sum_{i=1}^n
+ \E\bigl[\min\bigl(1, |W_{j,ii}^{(n)}|^2\bigr)\bigr] = 0
+ \qquad (1 \le j \le d).
+\end{equation}
+The joint probability space coupling the tuples $W^{(n)}$ across different sizes $n$ is arbitrary.
+\end{definition}
 
-Let $P\in\C\langle x_1,\ldots,x_d\rangle$ be a fixed noncommutative polynomial in self-adjoint indeterminates; $P$ need not be self-adjoint.
-Put $P_N:=P(W^{(N)})$ and let
+In particular, \eqref{eq:loff}--\eqref{eq:dtrunc} allow arbitrary entry-dependent laws, discrete or atomic laws, arbitrary dependence between real and imaginary parts of $\xi_{j,il}^{(n)}$, arbitrary complex pseudovariances $\rho_{il,j}^{(n)} := \E[(\xi_{j,il}^{(n)})^2]$ in the closed unit disk, and uncentered or heavy-tailed diagonal entries.
+Every fixed-law Wigner tuple with centered off-diagonal entries of variance $1/n$ and real diagonal entries $d_{j,i}/\sqrt{n}$ drawn from fixed finite-variance laws satisfies \eqref{eq:loff}--\eqref{eq:dtrunc} by dominated convergence.
+
+To state the limiting object and the accompanying logarithmic potentials, we recall the Fuglede--Kadison determinant \cite{FK52} and the Brown measure \cite{HS07}.
+
+\begin{definition}\label{def:brown-potential}
+Let $(\M, \tau)$ be a finite von Neumann algebra with a faithful normal tracial state $\tau$, and let $s := (s_1, \ldots, s_d) \in \M^d$ be a tuple of freely independent standard semicircular elements (each selfadjoint with $\tau(s_j^{2k}) = \frac{1}{k+1}\binom{2k}{k}$ and $\tau(s_j^{2k+1}) = 0$).
+For any integer $m \ge 1$, equip $M_m(\M)$ with the faithful normal tracial state $\tau_m := \tr_m \otimes \tau$, where $\tr_m := \frac{1}{m}\Tr_m$.
+The Fuglede--Kadison determinant of $T \in M_m(\M)$ is
 \[
- \mu_N:=\frac1N\sum_{k=1}^N\delta_{\lambda_k(P_N)}
+ \Delta_{\tau_m}(T) := \exp\bigl(\tau_m(\log |T|)\bigr) \in [0, \infty),
+ \qquad |T| := (T^* T)^{1/2},
 \]
-be its empirical eigenvalue distribution, counted with algebraic multiplicity.
-
-Let $(\M,\tau)$ be a finite von Neumann algebra with a faithful normal tracial state, containing free standard semicircular elements $s_1,\ldots,s_d$, and put $p:=P(s_1,\ldots,s_d)\in\M$.
-For $x\in\M$ the Fuglede--Kadison determinant is $\Delta(x):=\exp\tau(\log|x|)\in[0,\infty)$ \cite{FK52}, and the Brown measure $\mu_x$ is the probability measure on $\C$ given in the sense of distributions by
+and its Brown measure is the unique compactly supported Borel probability measure $\mu_T^{\Br}$ on $\C$ satisfying the distributional identity $\frac{1}{2\pi}\nabla^2 \log \Delta_{\tau_m}(T - z) = \mu_T^{\Br}$ on $\C$, where $T - z := T - z I_m$ \cite[Theorem 2.7]{HS07}.
+For any Borel probability measure $\nu$ on $\C$, we define its centered logarithmic potential and positive logarithmic moment by
 \[
- \mu_x:=\frac1{2\pi}\nabla^2\log\Delta(x-w),
+ V_\nu(z) := \int_{\C} \bigl(\log |z - y| - \log^+ |y|\bigr) \dd\nu(y),
+ \qquad
+ \ell(\nu) := \int_{\C} \log^+ |y| \dd\nu(y),
 \]
-where $\nabla^2$ is the Laplacian in the real coordinates of $w$; see \cite{HL00}.
-For an $N\times N$ matrix $A$ and the normalized trace, $\Delta(A-w)=|\det(A-w)|^{1/N}$ and $\mu_A$ is the empirical eigenvalue distribution of $A$.
-We write
+where $\log^+ t := \max(0, \log t)$ and $\log^- t := \max(0, -\log t)$ for $t > 0$, with $\log^+ 0 := 0$.
+When $\ell(\nu) < \infty$, the ordinary logarithmic potential is $U_\nu(z) := \int_{\C} \log |z - y| \dd\nu(y) = V_\nu(z) + \ell(\nu)$.
+\end{definition}
+
+For any fixed integer $m \ge 1$ and matrix-valued noncommutative polynomial $P \in M_m(\C)\langle x_1, \ldots, x_d\rangle$, we evaluate $P$ at $W^{(n)}$ by tensoring each scalar monomial word $w(W^{(n)}) \in M_n(\C)$ with its matrix coefficient in $M_m(\C)$ (explicitly, $P(W^{(n)}) \in M_n(\C) \otimes M_m(\C) \cong M_{mn}(\C)$).
+Let $\lambda_1(P(W^{(n)})), \ldots, \lambda_{mn}(P(W^{(n)}))$ be the eigenvalues of $P(W^{(n)})$ counted with algebraic multiplicities, and define the empirical eigenvalue measure
 \[
- L_N(w):=\frac1N\log|\det(P_N-w)|,\qquad u(w):=\log\Delta(p-w),
+ \mu_n := \frac{1}{mn} \sum_{a=1}^{mn} \delta_{\lambda_a(P(W^{(n)}))}.
 \]
-so that $\mu_N=\frac1{2\pi}\nabla^2L_N$ and $\mu_p=\frac1{2\pi}\nabla^2u$.
-Area measure on $\C$ is denoted by $dA$, and $\sigma_1(X)\ge\sigma_2(X)\ge\cdots$ denote the singular values of a square matrix $X$.
+Its ordinary logarithmic potential is $U_{\mu_n}(z) = \frac{1}{mn} \log |\det(P(W^{(n)}) - z I_{mn})| = \log \Delta_{mn}(P(W^{(n)}) - z I_{mn})$, while for the bounded operator $P(s) \in M_m(\M)$ the Brown representation \cite[Theorem 2.7]{HS07} gives $U_{\mu_{P(s)}^{\Br}}(z) = \log \Delta_{\tau_m}(P(s) - z)$ for all $z \in \C$.
 
-\subsection{Main results}\label{subsec:main-results}
-
-\begin{maintheorem}\label{thm:A}
-In the model of Section~\ref{subsec:model}, fix a polynomial $P\in\C\langle x_1,\ldots,x_d\rangle$ and a coupling.
-Almost surely, $L_N\to u$ in $L^1_{\mathrm{loc}}(\C,dA)$ as $N\to\infty$, and $\mu_N$ converges weakly to the Brown measure $\mu_p$.
-In particular there is one event of probability one on which $\int f\,d\mu_N\to\int f\,d\mu_p$ for every bounded continuous function $f\colon\C\to\R$.
+\begin{maintheorem}\label{thm:main}
+Let $W^{(n)} = (W_1^{(n)}, \ldots, W_d^{(n)})$ be independent Hermitian Wigner triangular arrays as in Definition~\ref{def:wigner-array}, satisfying \eqref{eq:loff} and \eqref{eq:dtrunc} under an arbitrary coupling across sizes.
+Let $m \ge 1$ and let $P \in M_m(\C)\langle x_1, \ldots, x_d\rangle$ be a fixed matrix-valued noncommutative polynomial, not necessarily selfadjoint.
+Set $\mu := \mu_{P(s)}^{\Br}$.
+Then there exists a single event of probability one on which, as $n \rightarrow \infty$,
+\begin{enumerate}
+ \item the empirical eigenvalue measures $\mu_n$ converge weakly to $\mu$, and
+ \item for every bounded disk $D \subset \C$ and every $1 \le v < \infty$, the centered logarithmic potentials satisfy
+ \begin{equation}\label{eq:centered-lv}
+  \|V_{\mu_n} - V_\mu\|_{L^v(D)} \longrightarrow 0.
+ \end{equation}
+\end{enumerate}
+Moreover, the mean empirical measures $\E[\mu_n]$ converge weakly to $\mu$, and for every bounded disk $D \subset \C$, every $1 \le v < \infty$, and every $0 < r < \infty$,
+\begin{equation}\label{eq:centered-moments}
+ \E\bigl[\|V_{\mu_n} - V_\mu\|_{L^v(D)}^r\bigr] \longrightarrow 0.
+\end{equation}
 \end{maintheorem}
 
-The convergence holds through all $N$, not only along a subsequence.
-Since the coupling is arbitrary, Theorem~\ref{thm:A} is equivalent to summability of the probabilities of fixed deviations (Lemma~\ref{lem:couplings}).
-The following quantitative consequence concerns the smallest singular values.
+Under an additional uniform average second-moment bound on the raw diagonal entries, the positive logarithmic moment $\ell(\mu_n)$ converges to $\ell(\mu)$, upgrading Theorem~\ref{thm:main} to the uncentered ordinary logarithmic potentials and unbounded polynomial test functions.
 
-\begin{maintheorem}\label{thm:B}
-In the setting of Theorem~\ref{thm:A}, put $h_N:=\lceil\log(N+3)\log\log(N+3)\rceil$.
-For every $R>0$ and $\varepsilon>0$,
-\[
- \sum_{N>h_N}\Pr\Bigl\{\frac1N\int_{|w|\le R}\sum_{k=1}^{h_N}\log^-\sigma_{N+1-k}(P_N-w)\dd A(w)>\varepsilon\Bigr\}<\infty .
-\]
-\end{maintheorem}
+\begin{corollary}\label{cor:ordinary-potentials}
+In the setting of Theorem~\ref{thm:main}, assume further that
+\begin{equation}\label{eq:diag-raw-l2}
+ \sup_{n \ge 1} \frac{1}{n} \sum_{i=1}^n \E\bigl[\bigl(\sqrt{n}\,W_{j,ii}^{(n)}\bigr)^2\bigr] < \infty
+ \qquad (1 \le j \le d).
+\end{equation}
+Let $k := \max(1, \deg P)$.
+Then on a single event of probability one, as $n \rightarrow \infty$,
+\begin{enumerate}
+ \item for every bounded disk $D \subset \C$ and every $1 \le v < \infty$,
+ \begin{equation}\label{eq:ordinary-lv}
+  \|U_{\mu_n} - U_\mu\|_{L^v(D)} \longrightarrow 0,
+ \end{equation}
+ and $\E[\|U_{\mu_n} - U_\mu\|_{L^v(D)}^r] \rightarrow 0$ for every $0 < r < \infty$;
+ \item $\int_{\C} f \dd\mu_n \rightarrow \int_{\C} f \dd\mu$ for every continuous function $f : \C \rightarrow \R$ satisfying $|f(z)| \le C(1 + |z|^r)$ with $0 < kr < 1$ (and also with $kr = 1$ if each color has fixed off-diagonal and diagonal raw entry laws across all sites and sizes);
+ \item $\E\bigl[\bigl|\int_{\C} f \dd\mu_n - \int_{\C} f \dd\mu\bigr|\bigr] \rightarrow 0$ for every continuous function $f : \C \rightarrow \R$ satisfying $|f(z)| \le C(1 + |z|^r)$ with $0 < kr \le 2$.
+\end{enumerate}
+\end{corollary}
 
-\subsection{Outline of the proof}\label{subsec:outline}
+\begin{remark}\label{rem:diag-example}
+Under \eqref{eq:loff}--\eqref{eq:dtrunc} alone, centered potentials $V_{\mu_n}$ cannot in general be replaced by uncentered ordinary potentials $U_{\mu_n}$ in \eqref{eq:centered-lv}.
+Already for $d = m = 1$ and $P(x_1) = x_1$, take independent Rademacher signs $\pm 1/\sqrt{n}$ in the strict upper triangle, set $W_{1,11}^{(n)} = e^n$, and set $W_{1,ii}^{(n)} = 0$ for $2 \le i \le n$.
+Both \eqref{eq:loff} and \eqref{eq:dtrunc} hold, because $\frac{1}{n}\min(1, e^{2n}) = \frac{1}{n} \rightarrow 0$.
+Yet testing on the first standard basis vector shows that the largest eigenvalue of $W_1^{(n)}$ is at least $e^n$, so $\ell(\mu_n) \ge \frac{1}{n}\log(e^n) = 1$ for every $n$, whereas for the standard semicircular law $\mu$ we have $\ell(\mu) \le \log 2 < 1$.
+Thus $U_{\mu_n} - U_\mu = (V_{\mu_n} - V_\mu) + (\ell(\mu_n) - \ell(\mu))$ does not converge to zero in $L^1(D)$ on any disk $D$ of positive radius, even though $\mu_n \Rightarrow \mu$ and $V_{\mu_n} \rightarrow V_\mu$ in $L^v_{\mathrm{loc}}(\C)$.
+\end{remark}
 
-The weak convergence of the singular value distributions of $P_N-w$ is a statement about self-adjoint polynomials, and it controls the logarithmic potential from above and after removing the smallest singular values (Proposition~\ref{prop:hermitian}).
-Section~\ref{sec:reduction} reduces Theorem~\ref{thm:A} to the following lower bound: for every disk $D$ and every $\eta>0$, the area of the set of $w\in D$ with $L_N(w)<u(w)-\eta$ tends to zero almost surely.
-Theorem~\ref{thm:B} follows from Theorem~\ref{thm:A} and the arbitrariness of the coupling.
+\subsection{Background and context}\label{subsec:background}
 
-To prove the lower bound we linearize $P$ (Section~\ref{sec:linearization}).
-For $w\ne P(0)$, the linearization becomes, after a constant normalization, a monic pencil $I+\sum_aB_a(w)\otimes x_a$.
-A unitary change of basis simultaneously makes its coefficient matrices block upper triangular, with zero or irreducible diagonal tuples.
-After accounting for the constant normalization, both the finite and the free logarithmic determinants split into sums over their diagonal blocks (Corollary~\ref{cor:block-sum}), so it suffices to bound each block from below.
+For a single non-Hermitian matrix with independent entries, Girko's Hermitization method and the Tao--Vu replacement principle reduce weak convergence to the circular law to controlling the smallest singular values of shifted matrices; recently Bai, Cui, and Hu \cite{BCH24} proved that qualitative Lindeberg decay is both necessary and sufficient for the almost sure circular law.
+For general nonselfadjoint noncommutative polynomials $P$ in independent random matrices, the limiting spectral distribution is the Brown measure $\mu_{P(s)}^{\Br}$ introduced via the Fuglede--Kadison determinant \cite{FK52, HS07}.
+Prior convergence theorems for general polynomials required either Gaussian or smooth-density assumptions, or additive regularization: \'{S}niady \cite{Sni02} established convergence after adding a vanishing independent Ginibre perturbation; Han \cite{Han26, Han26b} proved convergence in probability for holomorphic polynomials in Ginibre or bounded-density i.i.d.\ matrices and for fixed-law Wigner matrices whose entry laws admit bounded real or planar densities; and Collins, Kitagawa, Miyagawa, Yuan, and Zhong \cite{CKMYZ26} obtained almost sure Brown measure convergence for scalar noncommutative polynomials in GUE matrices via holomorphic Gaussian rotations and second eigenvalue moments.
 
-For a block of size $j$ we compare the full $jN$-dimensional matrix with its principal submatrix on the first $n=N-k_N$ sites, where $k_N$ is of order $\log^2N$.
-On the old sites, the logarithmic product of all but the smallest $O(\log^2N)$ singular values converges almost surely to the free value through all sizes (Section~\ref{sec:trims}).
-The remaining part is controlled by restoring the omitted sites one at a time: the ratio of determinants at each step is a polynomial in the fresh entries connecting the new site to the old ones.
-Its anticoncentration uses only the second moments of the entry laws and gives a failure probability that is a small negative power of $N$ (Section~\ref{sec:restoration}).
-This bound is not summable, so we test several spectral parameters at once.
-For almost every finite family of spectral parameters, the blocks at different parameters, and their reflections by conjugation and transposition, are pairwise inequivalent (Section~\ref{sec:separation}).
-The fresh entries then detect all chosen blocks independently (Section~\ref{sec:detection}), and simultaneous failure at many parameters has summable probability.
-A moment bound for the area of the bad set completes the proof (Section~\ref{sec:area}).
+Three structural difficulties separate Theorem~\ref{thm:main} from both the circular law and the bounded-density or Gaussian polynomial settings.
+First, Hermitian Wigner polynomials have correlated rows and columns across both matrix transposes and nonlinear monomials, and under arbitrary complex pseudovariances a shifted linearization block can exhibit exact or approximate signed-transpose symmetries $(S A_0)^\T = \tau S A_0$ and $(S A_j)^\T = \tau \sigma_j S A_j$ with $\tau, \sigma_j \in \{1, -1\}$.
+For instance, a skew-symmetric block of odd size is deterministically singular at every odd $n$, so pointwise-in-$z$ least-singular-value bounds cannot hold uniformly at fixed spectral parameters.
+Second, under qualitative Lindeberg decay \eqref{eq:loff} with no density or higher-moment assumptions, arbitrary atomic or rank-one-supported entry laws can appear, and rare large entries can perturb individual rows or diagonals by arbitrarily large amounts without violating \eqref{eq:loff}--\eqref{eq:dtrunc}.
+Third, establishing almost sure convergence under arbitrary cross-size couplings forbids relying on concentration inequalities that only deliver convergence in probability or assume independence between successive matrix sizes.
+
+\subsection{Structure of the proof}\label{subsec:outline}
+
+The proof proceeds through four main stages across Sections~\ref{sec:linearization}--\ref{sec:negative-sign}.
+
+\begin{itemize}
+ \item \emph{Algebraic linearization and strict-block reduction (Section~\ref{sec:linearization}).}
+ We represent $P(x) - z I_m$ as the Schur complement of an affine linear pencil $L_z(x)$ whose auxiliary block $Q(x)$ is unit upper triangular and therefore deterministically invertible with $\det Q(X) = 1$ at every $X \in M_n(\C)^d$.
+ Over a fixed finite algebraic extension $\mathbb K / \C(z)$, $L_z$ admits a two-sided block upper triangularization whose diagonal blocks $M_\alpha$ are strictly expanding (Definition~\ref{def:strict-expansion}) on every regular sheet outside a finite base set, and every $M_\alpha(W^{(n)})$ is deterministically invertible over $\mathbb K$.
+ This reduces Theorem~\ref{thm:main} (and Corollary~\ref{cor:ordinary-potentials}) to a centered local $L^v$ determinant comparison (Theorem~\ref{thm:strict-block}) for a single strictly expanding block $M$ of channel order $q$, allowing a level- and sheet-independent scalar shift $b_n$ that cancels upon taking the distributional Laplacian.
+ A deterministic interval subsequence argument splits Theorem~\ref{thm:strict-block} into four structural regimes according to the least active coefficient rank $r := \min_{A_j \ne 0} \rank A_j$ and the minimum phase distance $e_n$ to compatible signed transposes.
+
+ \item \emph{Ordinary sites, regularized comparison, and shared observation tools (Sections~\ref{sec:ordinary}--\ref{sec:observations}).}
+ In Section~\ref{sec:ordinary}, qualitative Lindeberg and diagonal decay supply weak singular-value limits and allow deleting a small random set $T_0$ of $o(n)$ exceptional sites, leaving an ordinary Schur complement $L$ with logarithmic singular tail $\ell_{h+1}(L) = O(\log^2 n)$ ($h = \lceil 400 q^2 \log n\rceil$) and uniform linear and polynomial visibility.
+ Algebraic exponential area bounds across branch points and poles then equate $\frac1n \log|\det M| - q\,l(M(s))$ (up to a scalar) to the sum of the first $r$ projected inverse singular logarithms $J_r(\pi_{X^\perp} M^{-1}|_{Y^\perp})/n$ for level-independent spaces $X, Y$ of dimension $o(n)$ containing the eliminated sites.
+ Section~\ref{sec:observations} collects the small-disk height grids, variance-marked candidate graphs, central cubes, ordered packet selection, Boolean cofactor derivatives, and the rank-two skew perturbation ratio $K_*(B)$ needed to remove the remaining $r$ singular directions.
+
+ \item \emph{Regimes I and II: rank-one blocks and separated higher-rank blocks (Sections~\ref{sec:rank-one}--\ref{sec:separated}).}
+ When some active coefficient has rank $1$ (Section~\ref{sec:rank-one}), eliminating the remaining $q-1$ channels reduces the last singular direction to a scalar equation in the marked color; using an enlarged ordinary site preparation, deterministic diagonal gauge, and simultaneous multi-column observations eliminates the final rank-two obstruction without any pseudovariance restriction.
+ When $r \ge 2$ and $\liminf_n e_n > 0$ (Section~\ref{sec:separated}), joint polynomial visibility in both orientations $M$ and $M^\T$ simultaneously lets a descending induction from index $a = r$ down to $a = 1$ absorb every remaining singular direction into $o(n)$-dimensional level-independent subspaces.
+
+ \item \emph{Regimes III and IV: approaching compatible signed transposes for $r \ge 2$ (Sections~\ref{sec:signed-prep}--\ref{sec:negative-sign}).}
+ When $r \ge 2$ and $e_n \rightarrow 0$, Section~\ref{sec:signed-prep} constructs a deterministic site gauge, a fitted channel matrix $G$ close to $I_q$, a numerical signed-defect scale $\varepsilon \ge 0$, and an enlarged ordinary preparation with independent and common-force group prescriptions across multiple axes.
+ Section~\ref{sec:positive-sign} carries out the descending induction from $a = r$ down to $a = 2$ for both transpose signs $\tau \in \{+1, -1\}$ and resolves the final index $a = 1$ for $\tau = +1$ (completing Regime III), while recording the exact height threshold $m_-$ at $a = 1$ for $\tau = -1$.
+ Finally, Section~\ref{sec:negative-sign} resolves the last singular direction for $\tau = -1$ via second-order cofactor differentiation, independent/common-force transfers on the symmetric combination of deleted inverses, and the rank-two skew perturbation bound $n^{-1} \log K_* \rightarrow 0$.
+\end{itemize}
