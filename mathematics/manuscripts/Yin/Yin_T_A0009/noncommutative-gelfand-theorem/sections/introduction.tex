@@ -16,11 +16,15 @@ Since point evaluation $\Gamma(a)(\varphi):=\varphi(a)$ already gives this ident
 
 Our approach is to test scalar functions in $\Aff(S(\cA))$ against a single fixed three-dimensional compact convex test object, namely the Bloch ball $B^3:=S(M_2(\C))$.
 Any continuous affine map $\gamma\colon B^3\rightarrow S(\cA)$ pulls each scalar function $f\in\Aff(S(\cA))$ back to a unique $2\times 2$ matrix $\gamma^\#(f)\in M_2(\C)$ determined by $f(\gamma(\rho))=\rho(\gamma^\#(f))$ for all $\rho\in B^3$.
-For a unital $C^*$-algebra $\cA$, each unital $2$-positive linear map $\Phi\colon\cA\rightarrow M_2(\C)$ induces such a continuous affine map $\gamma_\Phi\colon B^3\rightarrow S(\cA)$ by $\gamma_\Phi(\rho):=\rho\circ\Phi$, and we collect all of these into a family $\cG(\cA)\subseteq\Aff(B^3,S(\cA))$.
-Writing $\Aff_{\R}(S(\cA))$ for the real-valued functions in $\Aff(S(\cA))$, this family equips $\Aff(S(\cA))$ with the norm $\|f\|_{\cG(\cA)}:=\sup_{\gamma\in\cG(\cA)}\|\gamma^\#(f)\|$ and determines, for each $f\in\Aff(S(\cA))$, the quadratic majorant set
+For a unital $C^*$-algebra $\cA$, each unital $2$-positive linear map $\Phi\colon\cA\rightarrow M_2(\C)$ induces such a continuous affine map $\gamma_\Phi\colon B^3\rightarrow S(\cA)$ by $\gamma_\Phi(\rho):=\rho\circ\Phi$, giving the set
 \[
- \cU_{\cG(\cA)}(f):=\bigl\{h\in\Aff_{\R}(S(\cA))\;\big|\;\gamma^\#(h)\ge\gamma^\#(f)^*\gamma^\#(f)\text{ in }M_2(\C)\text{ for all }\gamma\in\cG(\cA)\bigr\}.
+ \cG(\cA):=\bigl\{\gamma_\Phi\;\big|\;\Phi\colon\cA\rightarrow M_2(\C)\text{ is unital and }2\text{-positive}\bigr\}.
 \]
+In turn, $\cG(\cA)$ equips $\Aff(S(\cA))$ with the norm $\|f\|_{\cG(\cA)}:=\sup_{\gamma\in\cG(\cA)}\|\gamma^\#(f)\|$ and determines, for each $f\in\Aff(S(\cA))$, the quadratic majorant set
+\[
+ \cU_{\cG(\cA)}(f):=\bigl\{h\in\Aff_{\R}(S(\cA))\;\big|\;\gamma^\#(h)\ge\gamma^\#(f)^*\gamma^\#(f)\text{ in }M_2(\C)\text{ for all }\gamma\in\cG(\cA)\bigr\},
+\]
+where $\Aff_{\R}(S(\cA))$ denotes the real-valued functions in $\Aff(S(\cA))$.
 Here is our main theorem.
 The precise definitions of all objects appearing in its statement will be given in Sections~\ref{sec:bloch-envelopes} and \ref{sec:main-theorem}.
 
