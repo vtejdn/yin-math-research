@@ -8,17 +8,16 @@ When one moves from commutative to general unital $C^*$-algebras, the standard n
 In the Takesaki--Bichteler duality theorem \cite{Tak67,Bic69}, scalar functions are replaced by operator-valued fields acting on Hilbert spaces of varying dimension.
 In the matrix-convexity approach to operator systems \cite{EW97,WW99} (see also \cite{Pau02}), a single compact space is replaced by the sequence of all $n\times n$ matrix state spaces ($n\ge 1$).
 Elements of $\cA$ then become compatible families of matrix-valued affine maps, capturing the matrix-ordered linear structure rather than an associative product.
-Kadison's representation \cite{Kad51} stays with scalar functions on the state space $S(\cA)$, identifying the self-adjoint part $\cA_{\mathrm{sa}}$ with the space $\Aff_{\R}(S(\cA))$ of continuous real-valued affine functions as an ordered Banach space, without recovering the product.
+Kadison's representation \cite{Kad51} identifies $\cA$ linearly with the space $\Aff(S(\cA))$ of continuous complex-valued affine functions on the state space $S(\cA)$, preserving the involution, but recovers neither the $C^*$-norm on $\cA$ nor the product.
 Alfsen and Shultz \cite{AS01} recover the $C^*$-product on $S(\cA)$, but give up defining the norm and multiplication directly on these scalar functions, relying instead on Jordan-algebraic compressors and dynamical orientations.
 
 We show that every unital $C^*$-algebra $\cA$ can be realized directly and elementarily as an algebra of scalar-valued continuous affine functions on its single compact convex state space $S(\cA)$.
-By Kadison's representation, point evaluation $\Gamma(a)(\varphi):=\varphi(a)$ already identifies $\cA$ linearly with the space $\Aff(S(\cA))$ of continuous complex-valued affine functions on $S(\cA)$, preserving the involution.
-The question is therefore how to recover the $C^*$-norm and the noncommutative associative product directly on $\Aff(S(\cA))$.
+Since point evaluation $\Gamma(a)(\varphi):=\varphi(a)$ already gives this identification of $\cA$ with $\Aff(S(\cA))$, the question is how to recover the $C^*$-norm and the noncommutative associative product directly on $\Aff(S(\cA))$.
 
 Our approach is to test scalar functions in $\Aff(S(\cA))$ against a single fixed three-dimensional compact convex test object, namely the Bloch ball $B^3:=S(M_2(\C))$.
 Any continuous affine map $\gamma\colon B^3\rightarrow S(\cA)$ pulls each scalar function $f\in\Aff(S(\cA))$ back to a unique $2\times 2$ matrix $\gamma^\#(f)\in M_2(\C)$ determined by $f(\gamma(\rho))=\Tr_2(\rho\,\gamma^\#(f))$ for all $\rho\in B^3$.
 For a unital $C^*$-algebra $\cA$, each unital $2$-positive linear map $\Phi\colon\cA\rightarrow M_2(\C)$ induces such a continuous affine map $\gamma_\Phi\colon B^3\rightarrow S(\cA)$ by $\gamma_\Phi(\rho)(a):=\Tr_2(\rho\,\Phi(a))$, and we collect all of these into a family $\cG(\cA)\subseteq\Aff(B^3,S(\cA))$.
-This family equips $\Aff(S(\cA))$ with the norm $\|f\|_{\cG(\cA)}:=\sup_{\gamma\in\cG(\cA)}\|\gamma^\#(f)\|$ and determines, for each $f\in\Aff(S(\cA))$, the quadratic majorant set
+Writing $\Aff_{\R}(S(\cA))$ for the real-valued functions in $\Aff(S(\cA))$, this family equips $\Aff(S(\cA))$ with the norm $\|f\|_{\cG(\cA)}:=\sup_{\gamma\in\cG(\cA)}\|\gamma^\#(f)\|$ and determines, for each $f\in\Aff(S(\cA))$, the quadratic majorant set
 \[
  \cU_{\cG(\cA)}(f):=\bigl\{h\in\Aff_{\R}(S(\cA))\;\big|\;\gamma^\#(h)\ge\gamma^\#(f)^*\gamma^\#(f)\text{ in }M_2(\C)\text{ for all }\gamma\in\cG(\cA)\bigr\}.
 \]
