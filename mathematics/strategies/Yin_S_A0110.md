@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Primary cross-scale operator-amplification branch under Yin_S_A0109 paired with Yin_S_A0049 (Priority-1 torsion-free `A0006`) and Yin_S_A0013 (`A0003` $D_G=R_G$): after L168 Proposition 4 proved $H^1(P(Q);\mathcal H')=0$ on `C1359 v2` groups, L169 Proposition 1 collapsed `C1507` + `C1700` onto $G$ alone, and `C2170 v2` refuted single-scale ODEs $-\widetilde\psi'(s)\ge c_1 e^s\widetilde\psi(s)^\kappa$ on $\mathbb Z\wr\mathbb Z$, couple `C2167 v2` Freiman resolvent conductance and bilinear $\ell^1(G)$ polarization on $M(c)=(1+c)T_0 T_0^*+EE^*\in M_m(\mathbb Z[G])$ across dyadic integer scales $c=2^k$ with `C1203(7)` all-prime frames and `C2013` congruences, and test `C1486` near-scalar cubic-vertex projections $q(v)$ against `C1195` four-reading first variations. |
+| priority | For A0006 test the translation estimates on the integer Gram pencil with S49. For A0003 retain the near-scalar projection test with S13. The comparison across scales for A0009 is complete. |
 | parent | [Yin_S_A0109](Yin_S_A0109.md#route) |
 
 ## Feedback and lineage
@@ -47,6 +47,12 @@ author: Yin
    Even with $\lVert r^{-1}q(v)-I\rVert<\epsilon$ and trivial $m$-ball neighborhood around $v$, graph size $N$ is unbounded and recovering $q(v)\in D_G$ must exploit the finite cubic-graph equations ahead of $\mathbf 1_{\{0\}}(\mathcal A)$ rather than sequential normal states.
 
 ## Next Discriminating Step and Decision Conditions
+
+The [A0009 decision](../tasks/Yin_T_A0009_v4.md#decision-reviewed-marked-walks) uses the [range alternatives](../claims/Yin_C_A2257_v1.md#three-alternatives) obtained with [S111](Yin_S_A0111.md#route).
+At all column counts the weighted sums in (3) detect integrality together with finiteness of the positive logarithmic integral.
+At the three-copy indices [a delayed response](../claims/Yin_C_A2258_v1.md#verification-and-quantitative-loss) costs a quantified logarithmic loss unless the nullity is strictly between zero and one.
+The [uniform precision estimate](../claims/Yin_C_A2260_v1.md#uniform-precision) uses different thresholds and supplies no bound on that loss.
+The remaining tests below concern the separate A0006 and A0003 objectives.
 
 1. **Test cross-scale right-translation-equivariant torsion-free lower bounds on $M(c)=(1+c)T_0 T_0^*+EE^*\in M_m(\mathbb Z[G])$ ([L169 Proposition 1](../ledger/Yin_L_A0169_v1.md#subordination-collapse-to-g), [C1700](../claims/Yin_C_A1700_v1.md#statement), [C2167 v2](../claims/Yin_C_A2167_v2.md#decision-reviewed-resolvent-conductance), [C2170 v2](../claims/Yin_C_A2170_v2.md#statement); joint with [S49](Yin_S_A0049.md#route)).**
    In rolling `D`, keep multi-step free-letter trials in $\mathbb Z[G*\mathbb Z]$, standalone Voiculescu dual-group symmetries, non-equivariant translated-frame changes ([C1894](../claims/Yin_C_A1894_v1.md#decision-reviewed-translated-frames)), and single-scale superlevel/coarea ODEs $-\widetilde\psi'(s)\ge c_1 e^s\widetilde\psi(s)^\kappa$ ([C2170 v2 (4)](../claims/Yin_C_A2170_v2.md#statement)) curtailed, and couple the bilinear $\ell^1(G)$ polarization residual and Freiman $3/2$ conductance of [C2167 v2 (2)--(3)](../claims/Yin_C_A2167_v2.md#decision-reviewed-resolvent-conductance) across dyadic integer scales $c=2^k$ directly with [C1203 (7)](../claims/Yin_C_A1203_v1.md#the-rank-losses-at-the-primes) all-prime finite-integer-Gram frames and [C2013](../claims/Yin_C_A2013_v1.md#decision-reviewed-congruence-graph) fixed-modulus congruences.

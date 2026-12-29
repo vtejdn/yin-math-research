@@ -35,7 +35,10 @@ Require an independent full-chain review `R` verifying every modified-base or am
 ## Working directions
 
 The baseline compatible space \((\mathcal{R},s,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})\) ([C1078](../claims/Yin_C_A1078_v1.md#statement), [C1186 v2](../claims/Yin_C_A1186_v2.md#statement), [C1258 v2](../claims/Yin_C_A1258_v2.md#statement)) and its rational stalks and upper-triangular variations ([C844](../claims/Yin_C_A0844_v1.md#ranks-and-rational-charts), [L163](../ledger/Yin_L_A0163_v1.md#definition-submodular-matrix-functionals)) provide an initial matrix-functional chassis, while [L166](../ledger/Yin_L_A0166_v1.md), [L167](../ledger/Yin_L_A0167_v1.md), and [C1352](../claims/Yin_C_A1352_v1.md#statement)–[C1355](../claims/Yin_C_A1355_v1.md#statement) pinpoint exactly where that unadjusted chassis is too coarse for `Yin_T_A0001` and `Yin_T_A0004`: bare \((\mathbb{C}[G],s,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})\) fails to isolate \(\tau_G\) from faithful fractional extreme amalgam ranks ([C834](../claims/Yin_C_A0834_v1.md#statement)), unconstrained diffuse-factor Fox-commutator distances \(\inf_{\operatorname{rank}L=n,K}\lVert P e_J P-L-\partial K\rVert_1=\lvert r-n\rvert\) ([C1355](../claims/Yin_C_A1355_v1.md#statement)) fail to quantize \(r=\tau_G(P)\in\mathbb{Z}\), scalar spatial cutoffs fail exponentially already on \(\mathbb{Z}\) and on \(V_*\) ([C1352](../claims/Yin_C_A1352_v1.md#an-integral-example-forcing-the-defect-for-all-choices), [C1354](../claims/Yin_C_A1354_v1.md#statement)), abstract Witt-congruent \(\mathbb{Z}\)-orders such as \(\Lambda=\mathbb{Z}(1,1)\oplus\mathbb{Z}(4,0)\) ([L167](../ledger/Yin_L_A0167_v1.md#eulergausswitt-power-trace-congruences-on-torsion-free-group-matrices-and-an-explicit-commutative-lattice-barrier-to-idempotent-integrality)) still admit trace-\(1/2\) rational projections, and [C1359 v2](../claims/Yin_C_A1359_v2.md#what-changes-in-the-universal-embedding) rules out reaching Chiodo's universal finitely presented torsion-free group \(U\) via benign Bass–Serre HNN/amalgam towers.
-Coordinating root strategy [S109](../strategies/Yin_S_A0109.md#route) organizes four specialized, non-unified tool-building branches—primary direct quantization/amplification branches [S112](../strategies/Yin_S_A0112.md#route) and [S111](../strategies/Yin_S_A0111.md#route) together with two-stage gapless-localization and group-basis modular partner branches [S110](../strategies/Yin_S_A0110.md#route) and [S113](../strategies/Yin_S_A0113.md#route)—each authorized to modify its base space axioms independently as needed to attack `Yin_T_A0001` and `Yin_T_A0004` alongside active group-ring roots [S99](../strategies/Yin_S_A0099.md#route), [S72](../strategies/Yin_S_A0072.md#route), [S13](../strategies/Yin_S_A0013.md#route), [S37](../strategies/Yin_S_A0037.md#route), [S02](../strategies/Yin_S_A0002.md#route), [S03](../strategies/Yin_S_A0003.md#route), and [S49](../strategies/Yin_S_A0049.md#route).
+The [completed route](../strategies/Yin_S_A0109.md#route) combined the comparison across scales of [S110](../strategies/Yin_S_A0110.md#route) with the matching of equal translations in [S111](../strategies/Yin_S_A0111.md#route).
+It leaves the other milestones available for separate questions.
+Beyond the evidence used for completion, [C2260](../claims/Yin_C_A2260_v1.md#uniform-precision) gives a time-independent precision guarantee with modified thresholds, checked in [R2227](../audits/reviews/Yin_R_A2227_v1.md#finding).
+[The exact examples](../computations/programs/Yin_J_A0020/readme.md#results-and-limits) illustrate the difference between triggering the implication and obtaining a witness.
 
 ### Flexible working milestones
 
@@ -55,7 +58,7 @@ Branches need not share a single unified base formalism and may be reprioritized
 
 ## Current decision
 
-[Selected decision](#decision-adaptable-base-and-atiyah-touchstones)
+[Selected decision](#decision-reviewed-marked-walks)
 
 ## Lifecycle and completion
 
@@ -71,3 +74,22 @@ Branches need not share a single unified base formalism and may be reprioritized
 | Relation | Target | Scope |
 | --- | --- | --- |
 | contract | [Contract](#contract) | On-demand base-space redesign and coupled tool-space construction without forced cross-domain unification, evaluated by fine-structure separation, necessity countermodels, and non-tautological unconditional obstruction reduction or sharp barrier classification on core touchstones `Yin_T_A0001` and `Yin_T_A0004`, with independent full-chain review. |
+
+### Decision reviewed-marked-walks
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-29T05:59 |
+| status | completed |
+| authority | Yin explicitly resumed A0009 on 29 December 2026 UTC and assigned me the main research role. I apply the approved v4 contract and its independent review requirement. |
+| reason | Criterion 1 is met. The group grading distinguishes two integral, trace-preserving isomorphic examples by a regular spectral gap. Changing the placement destroys the prescribed readings, and removing the mixing permits a failure of actual lifting even at integral rank. For both torsion-free classes the three-copy test excludes the two transition ranks on integral inputs and gives explicit domination or a spectral gap. Failure of the complex assertion forces one restricted test with positive distance from the range. Neither strong Atiyah assertion is decided. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| contract | [Contract](#contract) | Criterion 1 in full, including necessity, strict separation and an unconditional improvement of the tests for A0001 and A0004. |
+| support | [C2254 v2](../claims/Yin_C_A2254_v2.md#decision-reviewed-two-translations) | Graded matrix space, two fixed translations with corrected signs, Laplacian bounds and separation from the ungraded comparisons. |
+| support | [C2257](../claims/Yin_C_A2257_v1.md#decision-reviewed-three-ranges) | Three range alternatives, actual bounded lifts, gap and domination estimates and the endpoint loss. |
+| support | [C2258 statement](../claims/Yin_C_A2258_v1.md#statement) | Both complex assertions, allowed restrictions, finite comparisons, quantitative consequences and omission tests. |
+| support | [C2258 argument](../claims/Yin_C_A2258_v1.md#argument) | Whole proof including the avoidance of transition ranks, a single strict obstruction, finite witnesses and necessity countermodels. |
+| dependency | [C781](../claims/Yin_C_A0781_v1.md#decision-reviewed-fixed-sparse) | Sparse interval witnesses on the two torsion-free classes, with the respective marking and template restrictions. |
+| review | [R2225](../audits/reviews/Yin_R_A2225_v1.md#completion-finding) | Independent full-chain review of criterion 1, all selected inputs, earlier coverage, source interfaces and limits. |

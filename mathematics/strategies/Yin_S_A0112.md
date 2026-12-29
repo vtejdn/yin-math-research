@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Two-trace Fox tool-space and $G*\mathbb Z$ two-comultiplication branch under Yin_S_A0109 on Priority-2 `A0004` and `A0001` (dividing labor with Yin_S_A0099 on base $\mathbb C[G]$ pencil equations and Yin_S_A0111 on balanced frames / $R_{G\times G}$ three-webs): after `L168` eliminated $\mathcal S_1$-continuous $\partial_1 T$ functionals and `C1353` $z\uparrow 1^-$ residues, couple $(\Delta_0,\tilde{\partial}_u)$ on the irrational-inclusive bounded rank-one free-derivative witness $g_{12}=p_e u(1-p_e)\in\mathcal N(\widetilde P*\mathbb Z)\cap D_{\widetilde P*\mathbb Z}$ ($\tilde\partial_u(g_{12})=(p_e u)\otimes(1-p_e)^{\mathrm{op}}$, `C2166 v2(3)` and `C2172 v2 Part 3`) inside $\mathfrak Q(\widetilde P*\mathbb Z,S)$, and test `C840` diagonal invariance on $\phi(Z_H)=\mathbb C\cdot\mathrm dF(G)$ (`C1055`–`C1056`). |
+| priority | For A0004 and A0001 test the two-trace Fox equations on the bounded scalar square-zero witness with S111 and S99. The A0009 construction used a different branch. |
 | parent | [Yin_S_A0109](Yin_S_A0109.md#route) |
 
 ## Feedback and lineage
@@ -48,6 +48,10 @@ author: Yin
    Extracting a contradiction from $g_{12}^2=0\in\mathcal N(G*\mathbb Z)\cap D_{L+1}(G*\mathbb Z)$ or $uv=0\in\mathcal N(G)\cap R_k(G)$ on $U$, $P_{\mathrm{fp}}$, and $V_*$ must track finite-depth rational-inversion tower complexity under both $\Delta_0$ and $\tilde{\partial}_u$ (or $\partial_S$) simultaneously without falling back into $\mathcal S_1$-continuous closures.
 
 ## Next Discriminating Step and Decision Conditions
+
+The [A0009 decision](../tasks/Yin_T_A0009_v4.md#decision-reviewed-marked-walks) leaves the following two-trace questions to A0004 and A0001.
+Its [positive-distance witness](../claims/Yin_C_A2258_v1.md#a-simultaneous-obstruction) specifies one obstruction that a new invariant would need to exclude.
+No transition from the Fox equations to that exclusion has been proved here.
 
 1. **Test joint $(\Delta_0,\tilde{\partial}_u)$ and Hopf-square tower propagation on the irrational-inclusive bounded rank-one witness $g_{12}=p_e u(1-p_e)\in\mathcal N(\widetilde P*\mathbb Z)\cap D_{\widetilde P*\mathbb Z}$ and integral two-pole pencil $B_0-\mu E_{j+1,j+1}\in M_{j+1}(\mathbb Z[\widetilde P])$ ([C2166 v2 Part 3](../claims/Yin_C_A2166_v2.md#decision-reviewed-hopf-fiber-bridges), [C2172 v2 Part 3](../claims/Yin_C_A2172_v2.md#statement); coordinated with [S111](Yin_S_A0111.md#route) and [S99](Yin_S_A0099.md#route)).**
    In rolling `D`, couple $\Delta_0$ (via the denominator-free $R_{G\times G}$ Hopf-square three-web of `C2166 v2 (1)` and `C2172 v2 (1)`, where $\Omega_1(p_e)\ne 0$ whenever $\langle\operatorname{supp}(\widehat p_e)\rangle$ is non-abelian) with $\tilde\partial_u(g_{12})=(p_e u)\otimes(1-p_e)^{\mathrm{op}}$ and the integral two-pole realization $\tilde d_0-\tilde c_0 A_0^{-1}\tilde b_0=qp_e$ over $\mathbb Z[\widetilde P]$ (leaving concrete base-ring $\mathbb C[G]$ abelian-denominator and kernel-column equations to [S99](Yin_S_A0099.md#route)) to test whether torsion-free canonical-basis comultiplication obstructs all fractional complex ranks on $\widetilde P$, $U$, $P_{\mathrm{fp}}$, and $V_*$.

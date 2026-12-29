@@ -1387,3 +1387,7 @@ The same verification permits complex and matrix coefficients.
 
 [The definition in C2254 v2](../claims/Yin_C_A2254_v2.md#group-coefficients-and-the-two-walks) retains the group grading of a matrix group algebra, pairs corresponding coefficients of two positive powers and uses the weights on the support of the initial column Gram matrix to define a Laplacian.
 [Its choice of columns](../claims/Yin_C_A2254_v2.md#a-rational-choice-of-columns) specifies the two fixed translation directions and the normalization for the coefficient estimates.
+
+[C2257](../claims/Yin_C_A2257_v1.md#a-finite-system-and-one-coefficient) defines a lifting problem and reads its three possible range conditions from one translation.
+[C2258](../claims/Yin_C_A2258_v1.md#tests) fixes the input and thresholds for the two complex strong Atiyah problems.
+[C2260](../claims/Yin_C_A2260_v1.md#computation-at-the-two-original-column-counts) computes both coefficients from moments before adding the free generators.

@@ -18,8 +18,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | First test whether the same two marked directions detect a fractional rank and a divergent positive logarithmic integral, with S110 and S111. Use the resulting alternatives on the two torsion-free classes in A0001 and A0004. Keep the two-trace questions of S112 and arithmetic tests of S113 as alternatives under their own restart conditions. |
+| disposition | completed |
+| priority | The A0009 construction and both strong Atiyah reductions have passed independent review. The associated conjectures retain their own routes and decisions. |
 
 ## Feedback and lineage
 
@@ -29,7 +29,7 @@ author: Yin
 | feedback | [Yin_S_A0050](Yin_S_A0050.md#route) | Supplies rational-closure division stalks $U_\rho$ ([C844](../claims/Yin_C_A0844_v1.md#ranks-and-rational-charts)), conditional increments and upper-triangular variations $\Delta_{\mathcal V}$ ([L163](../ledger/Yin_L_A0163_v1.md#definition-submodular-matrix-functionals)), and the four-tier group-ring closure hierarchy ([L110 v6](../ledger/Yin_L_A0110_v6.md#intrinsic-sylvester-kvv-architecture)). |
 | feedback | [Yin_S_A0100](Yin_S_A0100.md#route) | Supplies the baseline compatible noncommutative space $(\mathcal R,s,\preceq_{\mathrm r},\preceq_{\mathrm c})$ ([C1078](../claims/Yin_C_A1078_v1.md#statement), [C1186 v2](../claims/Yin_C_A1186_v2.md#statement), [C1258 v2](../claims/Yin_C_A1258_v2.md#statement)) and semifinite corner-trace weight valuations ([C1253](../claims/Yin_C_A1253_v1.md#decision-reviewed-weights)–[C1265](../claims/Yin_C_A1265_v1.md#decision-reviewed-trace-comparison)) used here as malleable starting components rather than fixed axioms. |
 | feedback | [Yin_S_A0099](Yin_S_A0099.md#route) | Partners directly with [Yin_S_A0112](Yin_S_A0112.md#route) (`L167` Architecture I), owning concrete $\mathbb C[G]$ rational-pencil zero-product, abelian-denominator trace-descent, and kernel-column equations while Yin_S_A0112 owns two-trace Fox space axioms, countermodels, and $G*\mathbb Z$ scalar nilpotent frames. |
-| feedback | [Yin_S_A0072](Yin_S_A0072.md#route) | Paused after `C1899` and `L168`, with 1D regular Kneser cross-corner product injectivity ([C935](../claims/Yin_C_A0935_v1.md#statement)), inverse-moment / integral-shell bounds (`C1895` and `C2012`), and relative-inverse-coupled matrix balancing consolidated into active [Yin_S_A0111](Yin_S_A0111.md#route). |
+| feedback | [Yin_S_A0072](Yin_S_A0072.md#route) | Paused after `C1899` and `L168`, with 1D regular Kneser cross-corner product injectivity ([C935](../claims/Yin_C_A0935_v1.md#statement)), inverse-moment / integral-shell bounds (`C1895` and `C2012`), and relative-inverse-coupled matrix balancing consolidated into [Yin_S_A0111](Yin_S_A0111.md#route). |
 | feedback | [Yin_S_A0049](Yin_S_A0049.md#route) | Supplies single-coordinate nearly-orthogonal nullity-one $C^*_r(G)$ reductions ([C1697](../claims/Yin_C_A1697_v1.md#statement), [C1700](../claims/Yin_C_A1700_v1.md#statement)), subordination-collapsed $G$-only integer-Gram pencils $M(c)$ ([L169 Proposition 1](../ledger/Yin_L_A0169_v1.md#subordination-collapse-to-g)), all-prime finite-integer-Gram frames ([C1203](../claims/Yin_C_A1203_v1.md#statement)), single-vertex near-scalar cubic projections ([C1486](../claims/Yin_C_A1486_v1.md#statement)), and the `C1603`/`C1611`/`C1884`/`C1894` structural boundary constraints. |
 
 ## Breakthrough Target and Mechanism
@@ -40,37 +40,37 @@ The bare space $(\mathcal R,s,\preceq_{\mathrm r},\preceq_{\mathrm c})$ ([C1258 
 `(c)` single-prime mod-$p^k$ bordered-pencil reductions and mod-$p^2$ Bockstein lifts fail on $G=\mathbb Z$ (`C587` trace sign reversal and $\mathrm{Ob}_p\equiv 0$), pausing [S113](Yin_S_A0113.md#route); and
 `(d)` $H^1(P(Q);\mathcal H')=0$ on all [C1359 v2](../claims/Yin_C_A1359_v2.md#statement) quotients kills Popa generator deformations, while free subordination collapses `C1507` + `C1700` on $G*\mathbb Z$ back to $G$ alone ([L169 Proposition 1](../ledger/Yin_L_A0169_v1.md#subordination-collapse-to-g)).
 
-Under [A0009 v4](../tasks/Yin_T_A0009_v4.md#contract), the three active tool-space branches are locked onto mechanisms passing every filter above:
-
-1. **Cross-scale subordination-collapsed integer-Gram and near-scalar cubic-vertex spaces ([S110](Yin_S_A0110.md#route), `(WM3)`, partner with [S49](Yin_S_A0049.md#route) and [S13](Yin_S_A0013.md#route)).**
-   Combine `(i)` [L169 Proposition 1](../ledger/Yin_L_A0169_v1.md#subordination-collapse-to-g)'s uniformly gapped fixed-size integer-Gram pencil $M(c)=(1+c)T_0 T_0^*+EE^*\in M_m(\mathbb Z[G])$ and single-step $G$-functional $\Phi(c)$ with [C1203 (7)](../claims/Yin_C_A1203_v1.md#the-rank-losses-at-the-primes) all-prime integer-Gram frames and [C2013](../claims/Yin_C_A2013_v1.md#decision-reviewed-congruence-graph) congruences for first-priority torsion-free `A0006`, and `(ii)` [C1486](../claims/Yin_C_A1486_v1.md#statement)'s gapped near-scalar cubic-vertex projection $q(v)$ ($\lVert r^{-1}q(v)-I\rVert<\epsilon$) paired with [C1195](../claims/Yin_C_A1195_v1.md#statement) and [C0131 v4](../claims/Yin_C_A0131_v4.md#statement) for `A0003`.
-2. **Joint $\mathcal S_1$-discontinuous two-trace Fox and comultiplicative relative-inverse spaces ([S112](Yin_S_A0112.md#route)+[S99](Yin_S_A0099.md#route) and [S111](Yin_S_A0111.md#route), `(WM1)`+`(WM2)`).**
-   Couple two-trace Fox space axioms, `L169 Proposition 2` $G*\mathbb Z$ scalar nilpotent witnesses $g_{12}^2=0$ under $(\Delta_0,\tilde{\partial}_u)$, [C1057](../claims/Yin_C_A1057_v1.md#decision-reviewed-boundary-approximation)'s bounded $*$-regular zero-product boundary factors ($uv=0$ in $B=\mathcal N(G)\cap R_k(G)$), [C157 v2](../claims/Yin_C_A0157_v2.md#statement)'s cleared relative-inverse system ($I_n-ZT=P$), and [C1603 (9)](../claims/Yin_C_A1603_v1.md#fixing-every-other-entry)'s base finite-group-ring block equations directly with canonical cross-corner injectivity $\ker(p\odot(1-p))=\{0\}$ ([C935 (3)](../claims/Yin_C_A0935_v1.md#a-torsion-free-group)) and $\mathcal S_1$-discontinuous first-order free-field differentials $\phi(Z_H)=\mathbb C\cdot\mathrm dF(G)$ ([C1055](../claims/Yin_C_A1055_v1.md#statement)–[C1056](../claims/Yin_C_A1056_v1.md#statement), [C840](../claims/Yin_C_A0840_v1.md#statement)) for second-priority `A0004`, third-priority `A0002` (via $n=1$ amenable zero-divisor slices in [S111](Yin_S_A0111.md#route)+[S10](Yin_S_A0010.md#route)), and unrestricted `A0001`.
-3. **Paused modular bordered-pencil branch ([S113](Yin_S_A0113.md#route), `(WM4)`).**
-   Paused at the $G=\mathbb Z$ Stage-0 Probe A barrier ([L168](../ledger/Yin_L_A0168_v1.md#bordered-pencil-falsification)), with `C1203(7)` all-prime finite-integer-Gram couplings operating directly in [S49](Yin_S_A0049.md#route), [S110](Yin_S_A0110.md#route), and [S37](Yin_S_A0037.md#route).
+The successful construction pairs two finite walks at equal group labels.
+It combines the comparison across scales in [S110](Yin_S_A0110.md#route) with the diagonal pairing in [S111](Yin_S_A0111.md#route).
+In [L176](../ledger/Yin_L_A0176_v1.md#which-words-carry-a-crossing) cancellation in the augmentation first located an unspecified nonidentity coefficient in the limit.
+The [free change of basis](../claims/Yin_C_A2254_v2.md#a-rational-choice-of-columns) makes two labels work at every step.
+The [grading example](../claims/Yin_C_A2254_v2.md#statement) separates integral trace-preserving isomorphic inputs by a spectral gap.
+The [omission examples](../claims/Yin_C_A2258_v1.md#removing-the-placement-or-the-free-change-of-basis) test the positioning of the free generators and the mixing separately.
 
 ## Central Obstruction and Key Open Points
 
-1. **Small-spectrum $c$-scaling and right-translation specificity on the $G$-collapsed pencil $M(c)=(1+c)T_0 T_0^*+EE^*$ (`L169 Proposition 1`, `C1894`).**
-   Because Voiculescu–Biane subordination collapses $\mathbb E_{\mathcal N(G)}[H_N]=D(I+c_{N,0}D)^{-1}$ onto $G$ alone ([L169 Proposition 1](../ledger/Yin_L_A0169_v1.md#subordination-collapse-to-g)), the free Haar letter $u\in G*\mathbb Z$ supplies no extra arithmetic rigidity beyond $G$.
-   Bounding $\mathrm t_G\log M(c)-m\log(1+c)$ below as $c\rightarrow+\infty$ (where unweighted minimizer energy scales like $c$ on layers $D\sim c^{-1}$) must explicitly use the right-translation action of $G$ on $\mathbb Z[G]$ coordinates to escape abstract integer-Gram divergence models ([C1894](../claims/Yin_C_A1894_v1.md#decision-reviewed-translated-frames)).
-2. **Propagating $*$-regular relative inverses through non-bimodular comultiplication $\Delta_0$ across unbounded matrix size.**
-   Excluding $uv=0$ ($u,v\in\mathcal N(G)\cap R_k(G)\setminus\{0\}$) or proving $\mathrm dF(G)=0$ on $U$, $P_{\mathrm{fp}}$, and $V_*$ must combine rational-pencil relative inverses with $\Delta_0$ (`C840`, `C935(3)`) strictly outside $\mathcal S_1$-continuous closures ([L168 Propositions 1 and 3](../ledger/Yin_L_A0168_v1.md#schwartz-rank-one-boundary)), while outer wreath shifts remain consistent for any fractional base contraction ([C1611](../claims/Yin_C_A1611_v1.md#statement)).
+A loss of summability can come from an endpoint with approximate solvability or from a strict crossing with positive distance.
+[C2257](../claims/Yin_C_A2257_v1.md#three-alternatives) distinguishes them and finds the logarithmic loss at the upper endpoint.
+Three copies and two consecutive column counts exclude both endpoints for every integral input rank.
+[C2258](../claims/Yin_C_A2258_v1.md#equivalent-assertions) then gives a bounded lift or a single obstruction with positive distance at the level of each family.
+This argument needs no preliminary lower bound on the positive spectrum and no choice of an invertible leading block.
+
+The remaining problem for A0001 and A0004 is to force the finite response after \(S_L>1/3\), or to realize an input with no response in the respective class.
+[C2260](../claims/Yin_C_A2260_v1.md#uniform-precision) controls moment errors uniformly in time with adjusted thresholds.
+It leaves the waiting time open, as illustrated by [J20](../computations/programs/Yin_J_A0020/readme.md#results-and-limits).
 
 ## Next Discriminating Step and Decision Conditions
 
-Use the [current execution scope](../../profiles/Yin/execution.md#current-active-stops) for A0009.
-The determinant test below comes first because a lower bound that distinguishes a small positive eigenvalue from a kernel would also constrain regular ranks.
-Keep the rank implication explicit when judging that test.
+The [decision of 29 December 2026](../tasks/Yin_T_A0009_v4.md#decision-reviewed-marked-walks) closes the coordinating objective on the basis of [R2225](../audits/reviews/Yin_R_A2225_v1.md#completion-finding).
+Reopen it if a concrete defect affects separation, either omission example or the bridge to the two complex assertions.
+The continuing uses of S110, S111 and [S112](Yin_S_A0112.md#route) belong to their other listed Tasks under the applicable [execution limits](../../profiles/Yin/execution.md#current-active-stops).
+The modular approach [S113](Yin_S_A0113.md#route) retains its own restart condition.
 
-1. **Priority 1 (torsion-free `A0006` -> `A0001`/`A0004` via [S110](Yin_S_A0110.md#route)+[S49](Yin_S_A0049.md#route)):**
-   Test right-translation-equivariant torsion-free lower bounds on the subordination-collapsed uniformly gapped fixed-size integer-Gram pencil $M(c)=(1+c)T_0 T_0^*+EE^*\in M_m(\mathbb Z[G])$ ($c\in\mathbb Z_{\ge 1}$) and single-step $G$-functional $\Phi(c)$ of [L169 Proposition 1](../ledger/Yin_L_A0169_v1.md#subordination-collapse-to-g) paired with [C1203 (7)](../claims/Yin_C_A1203_v1.md#the-rank-losses-at-the-primes) all-prime integer-Gram frames and [C2013](../claims/Yin_C_A2013_v1.md#decision-reviewed-congruence-graph) single-pivot congruences.
-2. **Priority 2 (`A0004` via joint [S112](Yin_S_A0112.md#route)+[S99](Yin_S_A0099.md#route) and [S111](Yin_S_A0111.md#route)):**
-   Couple [C1057](../claims/Yin_C_A1057_v1.md#statement) $*$-regular zero-product witnesses ($uv=0$), [C157 v2](../claims/Yin_C_A0157_v2.md#statement) cleared relative-inverse systems, rational-rank scalar square-zero witnesses $g_{12}^2=0\in D(G*\mathbb Z)$ under $(\Delta_0,\tilde{\partial}_u)$ ([L169 Proposition 2](../ledger/Yin_L_A0169_v1.md#base-blindness-and-two-comultiplications)), and [C1603 (9)](../claims/Yin_C_A1603_v1.md#fixing-every-other-entry) base equations with cross-corner comultiplication injectivity $\ker(p\odot(1-p))=\{0\}$ ([C935 (3)](../claims/Yin_C_A0935_v1.md#a-torsion-free-group)) and $\mathcal S_1$-discontinuous free-field scalar differentials ([C1055](../claims/Yin_C_A1055_v1.md#statement)–[C1056](../claims/Yin_C_A1056_v1.md#statement), [C840](../claims/Yin_C_A0840_v1.md#statement)).
-3. **Priority 3 (`A0002` via [S111](Yin_S_A0111.md#route)+[S10](Yin_S_A0010.md#route)):**
-   Test $n=1$ scalar [C1619 (5)](../claims/Yin_C_A1619_v1.md#statement) comultiplication-Jacobian inequalities, $\Delta(D)$ slices, and [C1092](../claims/Yin_C_A1092_v1.md#statement)/[C1133 (2)](../claims/Yin_C_A1133_v1.md#statement) half-rank sign states on torsion-free amenable zero-divisor candidates where $n=1$ avoids subprojection inheritance.
-4. **Unrestricted active Tasks (`A0003` and `A0001` via [S110](Yin_S_A0110.md#route)+[S13](Yin_S_A0013.md#route), plus `A0007`–`A0008` spillovers):**
-   Test [C1195](../claims/Yin_C_A1195_v1.md#statement) four-reading first variations and [C0131 v4](../claims/Yin_C_A0131_v4.md#statement) $\ker(KK^*)=0$ on [C1486](../claims/Yin_C_A1486_v1.md#statement)'s gapped near-scalar cubic-vertex projection $q(v)$ without fixed relative priority restrictions.
+For the determinant problem, S110 and [S49](Yin_S_A0049.md#route) still need a lower bound that uses actual right translations on the integer Gram pencil of [L169](../ledger/Yin_L_A0169_v1.md#subordination-collapse-to-g).
+The near-scalar tests of S110 and [S13](Yin_S_A0013.md#route) for A0003 remain separate.
+For the rank problems, S111 and S112 can test the relative-inverse and two-trace obstructions with [S99](Yin_S_A0099.md#route).
+The scalar amenable case still has the distinct product-growth test of S111 and [S10](Yin_S_A0010.md#route).
+No other Task changes status through this decision.
 
 ## Evidence Pointers
 
