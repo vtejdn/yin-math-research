@@ -330,6 +330,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    In a nearly minimizing metric the quotient along a short vector contributes at least \(-\log(1-r/n)\) up to vanishing error at rank \(r<n\).
    This gives the sign for two factors with at most five common inputs, including the remaining logarithmic contribution of each private matrix after its image height is subtracted.
    For larger widths test the angle loss beyond the scalar Jensen bound and the possibility that a quotient no longer satisfies the rational intersection test.
+   For several factors [C2425](../claims/Yin_C_A2425_v1.md#decision-reviewed-many-summands) gives the sharp uniform excess of the two-summand variational expression over the full logarithm of the sum.
+   This excess per common input is at most \(\max_{0<x\le1}[x\log x-(1-x)\log(1-x)]/(2x)\).
+   A real planar triple already gives a positive excess, whereas commuting normalized subordination operators give none.
+   Test whether distributing the common perturbation according to ranks can recover the sign.
    An invariant height makes all free words available at zero cost, but finite positive prices on a basis can still charge for a long word.
    [C2372](../claims/Yin_C_A2372_v1.md#decision-reviewed-tensor-selection) turns any negative integral logarithm on \(J\) into losses of order at least \(\sqrt n\) per translation on \(J^n\) with scalar operations free.
    A single selfadjoint signed permutation of group elements between a zero-one matrix and its transpose suffices.
