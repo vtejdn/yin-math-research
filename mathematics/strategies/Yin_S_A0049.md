@@ -346,6 +346,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2431](../claims/Yin_C_A2431_v1.md#decision-reviewed-addition-flags) splits this addition test at equality on any rational input space.
    If the summands lie in rational spaces of dimensions \(d_i\), passing to their complements there replaces \(n\) by \(\sum_i d_i-n\).
    At each metric we may estimate the different summands on separate rational flags or refine a common flag, and mix these bounds independently for each summand.
+   [C2433](../claims/Yin_C_A2433_v1.md#decision-reviewed-five-residual-ranks) proves the addition inequality through dimension five for every number of factors satisfying the determinant sign and integer ranks over the algebraic numbers.
+   This retains the full private terms for every stack of residual rank at most five, even with more common inputs and nonzero kernels.
+   The proof uses the unit of slack at every proper rational prefix after splitting at equality.
    An invariant height makes all free words available at zero cost, but finite positive prices on a basis can still charge for a long word.
    [C2372](../claims/Yin_C_A2372_v1.md#decision-reviewed-tensor-selection) turns any negative integral logarithm on \(J\) into losses of order at least \(\sqrt n\) per translation on \(J^n\) with scalar operations free.
    A single selfadjoint signed permutation of group elements between a zero-one matrix and its transpose suffices.
