@@ -76,14 +76,16 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    Set aside searches for shorter central targets on those lifts.
    [C2328](../claims/Yin_C_A2328_v1.md#decision-reviewed-coefficient-lattices) gives a modulus bound by replacing the coefficient lattice of all products of two geometric sums in the test by bounded generators.
    Even on a deficient square of identity augmentation in C2013, modulo \(b^a\) one fixed row of the multiplier needs at least \(c a^{1/3}\) such products of arbitrary lengths.
-   For the divided residual itself, test whether the single cyclic function result of [C764](../claims/Yin_C_A0764_v1.md#decision-reviewed-cyclic-functions) persists with several directions in one product.
+   For the divided residual itself, the following steps extend the single cyclic function result of [C764](../claims/Yin_C_A0764_v1.md#decision-reviewed-cyclic-functions) to several commuting inverse differences in one product.
    [C2330](../claims/Yin_C_A2330_v1.md#decision-reviewed-critical-poles) gives the exact integrability exponent when the directions commute within each product.
    One critical intersection can be removed if the leading coefficient uses fewer tangential directions.
    [C2332](../claims/Yin_C_A2332_v1.md#decision-reviewed-abelian-separation) obtains this leading relation on the quotient of the centralizer by the normal lattice.
    With transverse endpoints, finite splitting and collection now reduce any such exact relation to terms on smaller subgroups, even when the different abelian subgroups overlap.
    [C2333](../claims/Yin_C_A2333_v1.md#decision-reviewed-retained-directions) retains only powers of the original directions in the lattice reduction and only integer operations on the coefficients.
    Each relation with fixed affiliated right coefficients therefore persists under finitely many true word equalities and the original infinite orders.
-   Test whether one finite list controls all such linear relations and gives a uniform spectral count for the nonzero values.
+   [C2334](../claims/Yin_C_A2334_v1.md#decision-reviewed-uniform-fractions) obtains a finite list for all weights and a uniform spectral count, computable for trivial right coefficients.
+   In particular the divided residual of a fixed deficient square in C2013 requires unboundedly many products of geometric sums at any fixed number of commuting factors, even with the stated small rank tolerance for each term cap.
+   Test whether just two noncommuting factors preserve the relation space under nearby markings or can encode unbounded denominators on one fixed kernel.
    [C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) shows that failure of A0002 already gives arbitrarily slow decay of \(tF_B(t)\) on single torsion-free amenable scalar squares with nonzero kernel, where \(F_B(t)\) counts positive singular values below \(e^{-t}\).
    The entire logarithm remains finite because each cut interval has summable cost.
    For the constant coefficient of a scalar kernel projection [C2204](../claims/Yin_C_A2204_v1.md#decision-reviewed-averaged-scalar) under the same hypothesis gives divergence of every positive moment of the absolute logarithm off zero.

@@ -1,0 +1,291 @@
+---
+author: Yin
+---
+
+# Uniform tests and denominator bounds for products of commuting inverse differences
+
+On 29 December 2026 UTC I used [C2333](Yin_C_A2333_v1.md#positive-word-tests) to test the divided residual in the [S49](../strategies/Yin_S_A0049.md#route) approach to [A0006](../tasks/Yin_T_A0006_v2.md#contract) for Yin.
+The argument combines the compactness step of [C764](Yin_C_A0764_v1.md#uniformity-as-the-group-varies) with the effective linearization test of [C2293](Yin_C_A2293_v1.md#finite-tests-for-linear-independence).
+Here each term can have many independent directions and distinct terms need not commute.
+All groups below are discrete and may have torsion.
+
+## Statement
+
+### Uniformity
+
+Fix a subgroup \(H\), a finite list of fixed right coefficients \(\eta_i\in U_H\) and nonnegative lengths \(d_i\), for \(1\le i\le s\).
+Use the affiliated and trace conventions of [C764](Yin_C_A0764_v1.md#linear-relations-with-cyclic-functions).
+In any overgroup \(G\) choose abelian fractions
+\[
+             a_i=\left(\prod_{j=1}^{d_i}(1-u_{ij})^{-1}\right)x_i
+\]
+as in [C2333 (2)](Yin_C_A2333_v1.md#subgroups-and-integral-coefficients).
+The \(u_{ij}\) have infinite order and commute for fixed \(i\).
+The \(x_i\) are arbitrary.
+Put
+\[
+                T(c)=\sum_i c_i a_i\eta_i,\qquad
+                  K=\ker(T:\mathbb C^s\longrightarrow U_G).
+\]
+
+1. There is a fixed finite collection of lists of word equalities on the labels and constants in \(H\), each list carrying a complex subspace of \(\mathbb C^s\).
+   The sum of the subspaces whose lists hold is exactly \(K\).
+   In particular there are only finitely many possible \(K\).
+2. There is a fixed rational \(\gamma>0\) such that
+   \[
+        \boxed{\quad\tau\mathbf1_{[\gamma\,\operatorname{dist}(c,K),\,\infty)}
+                             (|T(c)|)\ge\gamma
+                            \quad\text{if } c\notin K.\quad}         \tag{1}
+   \]
+   Use Euclidean distance.
+   In particular every nonzero value has rank at least \(\gamma\).
+3. For \(\eta_i=1\) the subspaces have rational bases, and the lists, bases and \(\gamma\) are computable from the lengths.
+   For integer weights in this case there is a computable rational \(\gamma'>0\) such that every nonzero \(T(c)\) has trace at least \(\gamma'\) above the fixed threshold \(\gamma'\).
+
+The same conclusions hold for fixed matrix sizes and positions of the summands, with the sum of the diagonal traces.
+An expression using one weight in several positions can be treated by restriction of the coefficient space, in particular with a fixed rational substitution for part 3.
+Computability produces the finite word questions and constants.
+It does not decide the word problem in a supplied group.
+
+### Divided residuals
+
+Take any two fixed formats of this kind with the same \(H\) and matrix shape.
+Allow any choices of labels satisfying their individual conditions.
+Use integral weights \(n\) for the first expression \(T(n)\), and a prescribed integral vector \(m\) for the second expression \(Y(m)\).
+There are a constant \(C\), a fixed finite list of integral linear forms \(L_j\) on the second weight space and a rational \(\rho>0\) with the following property.
+Whenever
+\[
+          Y(m)\ne0,\qquad q\in\mathbb Z_{>0},\qquad
+          \operatorname{rk}\big(T(n)-q^{-1}Y(m)\big)<\rho,           \tag{2}
+\]
+the difference is zero and
+\[
+                 q\mid L_j(m)\ne0\quad\text{for some }j,\qquad
+                 q\le C\|m\|_\infty .                              \tag{3}
+\]
+For the same weights \(m\), all possible \(q\) across the groups and markings divide a single integer of size at most \((1+C\|m\|_\infty)^C\).
+The data of (3) and \(\rho\) are computable in the setting of part 3.
+
+For example take any fixed nonzero matrix \(P\) over \(U_H\) and consider
+\[
+      \operatorname{rk}\big((Z-q^{-1}(1-b)I)P\big)<\rho
+              \quad\text{or}\quad
+      \operatorname{rk}\big((Z-q^{-1}I)P\big)<\rho.                   \tag{4}
+\]
+Here \(b\) has infinite order, and \(Z\) is a square matrix of the requisite size.
+Suppose each entry of \(Z\) is an integral linear combination of at most \(k\) translates of products of at most \(d\) geometric sums
+\[
+           S_l(u)=1+u+\cdots+u^{l-1},\qquad l\ge1,
+\]
+with directions of infinite order commuting within each product.
+Then \(q\) is bounded for a suitable \(\rho>0\) depending only on \(P,k,d\).
+All lengths \(l\), integer prefactors, directions, translations and the overgroup may vary.
+
+## Argument
+
+### A lower spectral count from ordinary moments
+
+As in C764 right multiply by a fixed contraction in \(\mathcal N(H)\) invertible in \(U_H\) to make all the \(\eta_i\) bounded.
+This preserves \(K\), and a lower count after multiplication holds also before it by the [inverse image argument](Yin_C_A0764_v1.md#uniformity-as-the-group-varies).
+For now take scalar entries.
+We can use just the countable subgroup generated by the Fourier supports of the bounded coefficients, by C764.
+A test valid over all overgroups of that subgroup suffices for the original problem.
+
+Use all word answers on the labels and this countable subgroup as coordinates.
+The admissible markings form a compact space.
+Indeed the words declared trivial must form a normal subgroup of the free product of the fixed group with the free group on the labels, intersecting the fixed group trivially.
+Include the prescribed commutations and the nontriviality of every positive power of each designated direction.
+Violation of any condition is witnessed by finitely many answers, and the quotient realizes each admissible point.
+
+Use a square linearization \(M(c)\) with \(a\) auxiliary coordinates and one input coordinate, as in C2293.
+Introduce an unknown for each value needed in applying \(a_i\eta_i\) to the input, with equations for the bounded right coefficient, the translation and each successive inverse difference.
+The auxiliary block is triangular with diagonal entries \(1\) and \(1-u_{ij}\).
+Use the weighted sum of the outputs as the last row.
+Thus \(M(c)\) is bounded, its Schur complement over \(U_G\) is \(T(c)\), and
+\[
+                \operatorname{rk}M(c)=a+\operatorname{rk}T(c).       \tag{5}
+\]
+On the coefficient unit ball choose a fixed rational \(D>\max(1,\|M(c)\|^2)\) using the bounds on the entries.
+For a positive integer \(h\) put
+\[
+           b_h(c)=a+1-\operatorname{Tr}_G
+                          (I-M(c)^* M(c)/D)^h .
+\]
+This increases to the right side of (5).
+It is continuous jointly in \(c\) and the marking.
+For each trace word approximate each occurrence of a fixed coefficient in \(L^2(H)\) by a finite group sum.
+Choose the approximations successively with earlier choices fixed, using the product of the other operator norms to bound the trace error.
+This is uniform in the marking and on the unit ball.
+For finite sums the trace uses only finitely many word coordinates.
+
+If \(0<t<1\), then
+\[
+              \tau\mathbf1_{(t,\infty)}(|T(c)|)
+                    \ \ge\ b_h(c)-a-h t^2/D .                       \tag{6}
+\]
+On the spectral input subspace for \(|T(c)|\le t\), take the graph of all the auxiliary outputs.
+First intersect with bounded spectral cuts of the absolute values of all the affiliated auxiliary maps on the input.
+This loses dimension tending to zero.
+On that intersection the graph map is bounded and bounded below by the last coordinate.
+Its trace dimension is the input dimension by polar decomposition and the equations hold by multiplication of the affiliated identities by the cut projection.
+Only the last row of the image survives, of norm at most \(t\) times the input norm.
+The dimension of that graph cannot exceed the spectral count of \(|M(c)|\) at most \(t\), by intersection with the strictly larger spectral subspace.
+Remove the cuts.
+In \(b_h(c)\) the spectral weight is bounded by one and is at most \(h t^2/D\) on values at most \(t\).
+Apply the small weight bound on mass \(1-\tau\mathbf1_{(t,\infty)}(|T(c)|)\), which is at most one, and bound the rest by one.
+This proves (6).
+
+### Lists that determine the relation space
+
+Fix one marking.
+For a basis of \(K\), take the union of the finite lists of equalities from C2333 (4).
+Any marking satisfying the list has relation space containing \(K\).
+On the compact unit sphere in \(K^\perp\), (5) and the monotone moment test give a single \(h\) and a rational \(\delta>0\) with
+\[
+                            b_h(c)>a+2\delta                         \tag{7}
+\]
+throughout that sphere and throughout a neighborhood of the marking.
+Indeed each point has a strict bound for some \(h\) in a neighborhood of the pair.
+Use a finite subcover of the sphere, take the largest \(h\), decrease \(\delta\) if necessary and intersect the marking neighborhoods.
+If the sphere is empty no such test is needed.
+Choose \(0<t<1\) rational with \(h t^2/D<\delta\).
+By (6) the count above \(t\) is at least \(\delta\) there.
+Intersect the neighborhood with the condition that all the listed equalities hold.
+Throughout the resulting open set the relation space is exactly \(K\).
+Subtracting the component in \(K\) and rescaling now gives (1) with any positive rational \(\gamma<\min(t,\delta)\).
+
+Take a finite subcover of the markings by such open sets.
+Use the minimum of the spectral constants, taking one for vacuous bounds.
+Retain only the positive word lists with their subspaces for part 1.
+Even if the additional neighborhood conditions fail, the indicated subspace consists of relations.
+At every marking at least one covering list supplies the entire relation space, proving the sum assertion.
+
+### Effective data
+
+When all \(\eta_i=1\), use \(H=\{1\}\) and no preliminary contraction.
+At every marking the kernel has a rational basis.
+Indeed the reductions of C2333 for a given relation change scalar coefficients only by integral operations.
+Each abelian replacement can be checked by clearing denominators in commuting variables and comparing the resulting finite coefficients.
+All required coefficient equalities, including the final cancellations, are homogeneous integral linear equations in \(c\).
+Thus the given relation lies in a rationally defined subspace contained in \(K\).
+Take the sum for a complex basis of \(K\).
+
+More explicitly enumerate rational subspaces with positive lists certifying the relations of their rational bases.
+One may enumerate finite derivations with the following operations on rational combinations of fractions.
+
+* Substitute words using the required group equalities and collect identical summands.
+* Replace a subexpression at one endpoint by an equal sum at that endpoint in formal commuting variables.
+  Require the commutations of their word values and check the equality as a Laurent polynomial identity on clearing denominators.
+  Require explicit word identities expressing each inverted direction as a nonzero power of a promised label.
+
+Finite geometric sums, splitting and collecting on subgroups and the final lower rank replacements of C2333 all have such records, with expanded numerators.
+For monomials moved into endpoints, the word substitutions use the commutations with the denominators at that step.
+There are no returns to a nontrivial right subgroup.
+Hence these readily checked sufficient tests include a witness for every rational basis needed above.
+
+For each certified subspace, additionally enumerate finite patterns of word answers and rational data for (7).
+Expand the moment, requiring all word answers used there.
+This gives a rational polynomial in the real and imaginary parts of \(c\).
+A strict lower bound on the unit sphere perpendicular to the indicated rational subspace can be certified by rational interval arithmetic on successive subdivisions of a box.
+Discard a subbox if an equation of the sphere or the orthogonality equalities is separated from zero there.
+On each remaining box require the strict lower bound.
+This succeeds for a strict bound by compactness, since interval widths for these fixed polynomials tend uniformly to zero with the mesh.
+As in the [effective covering argument of C2293](Yin_C_A2293_v1.md#uniform-and-effective-choice), search for a finite cover among these patterns together with their positive lists, enumerating finite subsets of the normal subgroup, commutation and infinite-order constraints.
+A proposed cover is sufficient if every assignment on the finitely many queried words and constraint words satisfying those constraints meets the cover.
+A genuine finite cover eventually passes this test by compactness of the product of the word bits.
+Enumerating all finite proposals and checks in parallel therefore terminates.
+
+Finally, for each rational kernel take a finite set of integral rows defining it.
+At a vector of integer weights outside it, at least one row takes a nonzero integral value.
+The reciprocal of its Euclidean norm bounds the distance from below.
+This yields a computable positive rational lower bound over the whole finite list, hence \(\gamma'\) by (1), decreasing the threshold strictly.
+
+For matrices, intersect the scalar kernels in the common weight space, using the given linear maps from the weights to the entry coefficients.
+For the positive lists take all combinations of one list per entry, with the corresponding intersection of inverse images.
+One such combination gives the full kernel and every applicable combination gives a subspace of it.
+On the unit sphere perpendicular to that full kernel the maximum entry distance has positive minimum whenever the sphere is nonempty.
+Use the finitely many possibilities for the scalar kernels, with rational lower bounds found in the effective case by the same subdivision argument using the rational orthogonal projections.
+The count of an entry at a threshold is a lower bound for the count of the matrix at that threshold by [C764](Yin_C_A0764_v1.md#linear-relations-with-cyclic-functions).
+This gives all matrix assertions.
+
+### The arithmetic consequence
+
+Apply (1) to the combined list for \(T,Y\), so that (2) forces exact equality for a fixed choice of \(\rho\).
+For each possible kernel \(K\) of the combined map take the rational span of the images of the coordinate vectors in the complex quotient by \(K\).
+Choose rational coordinates on this finite dimensional **rational** space and multiply the coordinate map by a common denominator so each coordinate vector has integral image.
+Write \(A,B\) for the integral matrices of these images for the two sets of variables.
+As in [C764](Yin_C_A0764_v1.md#exclusion-of-a-fixed-number-of-long-sums-in-the-integral-residual), this uses no rationality of the Fourier coefficients.
+The equation reads
+\[
+                               q A n=B m\ne0 .
+\]
+Take all the rows of the finitely many possible \(B\)'s for the \(L_j\).
+This gives divisibility in (3).
+Take \(C\ge1\) at least their number and each row's sum of absolute values.
+The product of all nonzero \(|L_j(m)|\), taken to be one for an empty list, gives the common multiple bound.
+For rational subspaces all these operations can be done by rational linear algebra, allowing even the unused combinations of lists.
+
+For (4), expand each geometric sum as \((1-u^l)(1-u)^{-1}\).
+Each product gives at most \(2^d\) summands with their signs.
+A translation on the left conjugates all the directions together and the translated numerator monomials become endpoints.
+Thus only finitely many formats are needed and the entries of \(P\) supply fixed right coefficients.
+The targets are nonzero since \(1-b\) has an affiliated inverse.
+Take the minimum of the positive rank constants and use (3).
+
+In particular, suppose \(V\) is a fixed square integral group-ring matrix of deficient regular rank with \(V\equiv I\bmod b\) for an integer \(b\ge2\).
+Use \(P\) the nonzero projection onto its kernel, \(q=b^a\) and
+\[
+                              Z=(I-M V)/q
+\]
+for any integral lift \(M\) of a modular left inverse.
+Then \(ZP=P/q\).
+Such tests occur on finitely presented torsion-free groups by [C2013 (1)](Yin_C_A2013_v1.md#statement).
+The modular left inverses exist at every precision by the finite geometric series in \(I-V\).
+For each fixed \(d\) the required number of products for \(Z\) tends to infinity as \(a\to\infty\), even allowing the small rank error of (4) and arbitrary overgroups.
+[C2328](Yin_C_A2328_v1.md#a-modular-factorization) tests the other matrix \(M\) by a different argument.
+The first target in (4) also applies to the fixed right factors in the [central binomial tests of C764](Yin_C_A0764_v1.md#exclusion-of-a-fixed-number-of-long-sums-in-the-integral-residual).
+
+No assertion of effectivity for an arbitrary fixed \(P\), of uniformity in a changing kernel projection or of a logarithmic integral bound on the remaining small spectrum follows here.
+
+## Current assessment
+
+[Selected decision](#decision-reviewed-uniform-fractions)
+
+## Assessment history
+
+### Decision initial
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-29T13:17 |
+| status | open |
+| reason | The proposed argument awaits independent review. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Finite positive tests, uniform spectral count, effective scalar data and bounds on divided residuals. |
+| argument | [Argument](#argument) | Linearization and graph estimate, finite cover, enumeration and rational coordinates for the modulus. |
+| dependency | [C2333](Yin_C_A2333_v1.md#decision-reviewed-retained-directions) | Algebraic reduction and positive word certificates, including powers and the integral operations. |
+| dependency | [C764](Yin_C_A0764_v1.md#decision-reviewed-cyclic-functions) | Affiliated calculus, bounded coefficients, scalar to matrix comparison and application to fixed right factors. |
+| dependency | [C2293](Yin_C_A2293_v1.md#decision-reviewed-cyclic-rank-gap) | Linearization and effective word-cover argument. |
+| dependency | [C2013](Yin_C_A2013_v1.md#decision-reviewed-congruence-graph) | Existence of deficient squares congruent to identity on finitely presented torsion-free groups. |
+| support | [C2328](Yin_C_A2328_v1.md#a-modular-factorization) | Comparison with the cost for the multiplier. |
+
+### Decision reviewed-uniform-fractions
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-29T13:21 |
+| status | proved |
+| reason | R2302 verified the dimension and moment bounds for the auxiliary graph, sufficiency and coverage of the finite word lists, enumeration in the rational case, and the denominator argument. For a fixed projection the rank tolerance in (4) also depends on the term and length caps. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Finite positive tests, uniform spectral count, effective scalar data and bounds on divided residuals. |
+| argument | [Argument](#argument) | Linearization and graph estimate, finite cover, enumeration and rational coordinates for the modulus. |
+| dependency | [C2333](Yin_C_A2333_v1.md#decision-reviewed-retained-directions) | Algebraic reduction and positive word certificates, including powers and the integral operations. |
+| dependency | [C764](Yin_C_A0764_v1.md#decision-reviewed-cyclic-functions) | Affiliated calculus, bounded coefficients, scalar to matrix comparison and application to fixed right factors. |
+| dependency | [C2293](Yin_C_A2293_v1.md#decision-reviewed-cyclic-rank-gap) | Linearization and effective word-cover argument. |
+| dependency | [C2013](Yin_C_A2013_v1.md#decision-reviewed-congruence-graph) | Existence of deficient squares congruent to identity on finitely presented torsion-free groups. |
+| support | [C2328](Yin_C_A2328_v1.md#a-modular-factorization) | Comparison with the cost for the multiplier. |
+| review | [R2302](../audits/reviews/Yin_R_A2302_v1.md#finding) | Whole argument, matrix conclusion and direct dependency interfaces. |
