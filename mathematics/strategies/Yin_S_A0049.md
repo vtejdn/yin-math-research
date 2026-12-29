@@ -168,7 +168,11 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    On an integral Gram matrix the pivots are bounded and positive.
    In a smallest failure the last two carry the divergent loss, and at integral rank the last one suffices.
    The inversions in the formulas still prevent a reduction to integral scalars.
-   Test whether a single matrix of fresh lamps can realize the best logarithmic bounds available from arbitrary contractions between given matrices.
+   [C2459 v2](../claims/Yin_C_A2459_v2.md#decision-reviewed-network-cuts) treats a transfer matrix with arbitrary bounded coefficients and feedback.
+   A single family of rational contractions attains maximum rank and approximates the best regularized logarithms over finite tracial extensions at every scale, counting the feedback denominator.
+   In particular the integral equations with one fresh lamp per relay coefficient have finite logarithm exactly when all cuts of minimum rank do.
+   For families take the leading singular values up to that rank on every cut.
+   Test whether explicit optimal couplings of the singular spaces yield estimates for successive products and sums with independent relays.
    [C2399](../claims/Yin_C_A2399_v1.md#decision-reviewed-relative-tails) treats abelian fractions with arbitrary affiliated right coefficients over a subgroup.
    A vanishing lower limit of \(t\,d_T(t)\) forces a finite coset sum whose coefficients use only integral abelian fractions of the subgroup acting on the original coefficients.
    Thus for trace-integrable values one can place the ring of C2396 on one side and abelian fractions of any overgroup on the other, with soficity needed only in the subgroup.
