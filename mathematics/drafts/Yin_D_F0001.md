@@ -7,10 +7,11 @@ author: Yin
 Date of the original comparison: 2026-10-10.
 Continuation: 2026-12-06.
 Authoring agent: root.
-Status: rolling comparison and parent-action research; the common two-elimination theorem remains unproved.
+This draft records the attempts through 6 December 2026.
+The [later common parent](../claims/Yin_C_E0008_v1.md#a-single-action) resolves the question in [F0018](../tasks/Yin_T_F0018_v2.md#decision-reviewed-common-parent).
 Sections 1–7 use the retained 2026-10-10 deduction, not an adopted Claim or a new independent proof of the full C_F0124 determinant theorem.
 Sections 9–10 received a fresh-agent local proof check against the Dyson and certificate inputs, without using either earlier optimization equality.
-That first-round check covers (P5)–(P14), not the unresolved common-elimination claim, the entire draft, or the later calculations.
+That first-round check covered only (P5)–(P14) and left the common elimination unresolved.
 The additional round under [Task F0018](../tasks/Yin_T_F0018_v1.md#contract) is retained in Sections 14–18; its fixed mathematical extractions own their actual assessments and review scope.
 
 ## Question and scope
@@ -647,6 +648,10 @@ The agreement at the global optimum does not extend to all trial matrices.
 
 Equation (P24) proves a genuine HS-side elimination of asymmetric positive variables for one stable quadratic envelope.
 Equation (P26) refutes elimination through the tested positive-reference metric fiber, and (P27)–(P31) explain independent failures of stable-domain substitution and symmetry-only repair.
-These are precise partial results and candidate obstructions, not a proof that no natural common parent can exist.
-Finishing this route would still require a partial-duality or repolarization theorem connecting the signed-Schur ordered problem and the stable-envelope fibers while preserving the actual domains and extremum orders.
-The [Task](../tasks/Yin_T_F0018_v1.md#contract) therefore remains uncompleted; the two fixed extractions own their actual review findings, while the additional draft calculations retain only their explicitly stated local-check scope.
+At the end of the 6 December round the signed-Schur and stable-envelope problems still lacked a common elimination on their actual domains.
+[R393](../audits/reviews/Yin_R_F0393_v1.md#pauli-fiber-finding) verifies the [one-sided elimination](../claims/Yin_C_F0389_v1.md#statement) and [separately checks](../audits/reviews/Yin_R_F0393_v1.md#metric-fiber-finding) the [positive-reference obstruction](../claims/Yin_C_F0390_v1.md#statement).
+The further calculations in Section 17 retain their local scope.
+
+On 29 December 2026 [E8](../claims/Yin_C_E0008_v1.md#argument) resolved the common-parent question by letting the second response depend on the adjoint choice in one order and requiring a common response in the other.
+This yields the two exact objectives while allowing them to differ before global minimization.
+The [F0018 completion decision](../tasks/Yin_T_F0018_v2.md#decision-reviewed-common-parent) records the independent reviews of this construction.

@@ -31,7 +31,8 @@ Global lower comparison maximizes a regularized logarithmic potential minus a qu
 ## Central Obstruction and Key Open Points
 
 The unguarded inverse in the external blog proposal [Spe26-U001](../audits/literature/Spe26/Yin_U001.md) fails without restricting the feasible domain to strict Hilbert–Schmidt dominance $C_b-\eta>0$; [Yin_C_F0124](../claims/Yin_C_F0124_v1.md#yin_c_f0124) repairs that domain and supplies a complete proof ([Yin_R_F0124](../audits/reviews/Yin_R_F0124_v1.md#obligations-and-evidence), [Yin_R_F0178](../audits/reviews/Yin_R_F0178_v1.md#affine-infimum-whole-proof)).
-Because Yin requested an independent unconstrained formulation beyond `Spe26`, [Yin_C_F0124](../claims/Yin_C_F0124_v1.md#yin_c_f0124) stands as the attributed Hilbert–Schmidt benchmark alongside the independent unconstrained positive-matrix theorem [Yin_C_F0126](../claims/Yin_C_F0126_v1.md#yin_c_f0126) ([Yin_S_F0022](Yin_S_F0022.md#route)), and common-parent unification of the two actions is tracked separately under [Yin_S_F0038](Yin_S_F0038.md#route).
+Because Yin requested an independent unconstrained formulation beyond `Spe26`, [Yin_C_F0124](../claims/Yin_C_F0124_v1.md#yin_c_f0124) stands as the attributed Hilbert–Schmidt benchmark alongside the independent unconstrained positive-matrix theorem [Yin_C_F0126](../claims/Yin_C_F0126_v1.md#yin_c_f0126) ([Yin_S_F0022](Yin_S_F0022.md#route)).
+On the common selfadjoint domain, [E8](../claims/Yin_C_E0008_v1.md#two-orders-and-the-global-assertion) recovers both objectives by changing the order of optimization, resolving [F0018](../tasks/Yin_T_F0018_v2.md#decision-reviewed-common-parent).
 
 ## Next Discriminating Step and Decision Conditions
 

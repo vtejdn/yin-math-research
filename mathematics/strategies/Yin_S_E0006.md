@@ -8,6 +8,7 @@ author: Yin
 | Task | Scope |
 | --- | --- |
 | [Yin_T_E0004_v1](../tasks/Yin_T_E0004_v1.md#contract) | Completed criterion 1(b) through the common parent on the whole selfadjoint cone and a quantitative comparison on finite-order perturbations. |
+| [Yin_T_F0018_v2](../tasks/Yin_T_F0018_v2.md#contract) | Resolved the positive alternative by both exact orders of one action, common regularized minima and equality of the limiting infima. |
 
 ## Route
 
@@ -20,7 +21,7 @@ author: Yin
 
 | Relation | Source | Scope |
 | --- | --- | --- |
-| feedback | [Yin_S_F0038](Yin_S_F0038.md#route) | The positive-reference and symmetry-only attempts left a pointwise discrepancy. The test here instead changes the information available about the adjoint when optimizing a second response. This E-series allocation leaves that route's disposition unchanged. |
+| feedback | [Yin_S_F0038](Yin_S_F0038.md#route) | The positive-reference example ruled out the proposed metric. Varying when the adjoint choice is revealed gives two objectives whose values need agree only after global minimization. |
 
 ## Breakthrough Target and Mechanism
 
@@ -36,9 +37,9 @@ The estimate permits logarithmic loss at deeper scales and leaves the general fr
 
 ## Next Discriminating Step and Decision Conditions
 
-On 29 December 2026 UTC I closed the route under the [E0004 decision](../tasks/Yin_T_E0004_v1.md#decision-reviewed-parent-and-response).
-Reopen for a concrete challenge to the two eliminations, the positive-scale improvement or its dependence on the free comparison.
-The separate F-series lifecycle decisions are unchanged.
+On 29 December 2026 UTC the [E0004 decision](../tasks/Yin_T_E0004_v1.md#decision-reviewed-parent-and-response) adopted both the common parent and the quantitative perturbation bound.
+The [F0018 decision](../tasks/Yin_T_F0018_v2.md#decision-reviewed-common-parent) adopted the common parent alone, superseding the earlier search in [S_F0038](Yin_S_F0038.md#route).
+Reconsider the affected conclusion if a concrete challenge arises to either elimination, the global argument or the quantitative comparison.
 
 ## Evidence Pointers
 

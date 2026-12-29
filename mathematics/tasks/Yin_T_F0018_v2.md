@@ -40,7 +40,7 @@ An obstruction to a single trial ansatz or a partial one-sided elimination remai
 
 ## Current decision
 
-[Selected decision](#decision-symmetric-completion-criteria)
+[Selected decision](#decision-reviewed-common-parent)
 
 ## Lifecycle and completion
 
@@ -60,6 +60,23 @@ An obstruction to a single trial ansatz or a partial one-sided elimination remai
 | support | [Pauli-fiber HS elimination](../claims/Yin_C_F0389_v1.md#statement) | Independently reviewed unregularized stable HS-side asymmetric-variable elimination ([Yin_R_F0393_v1](../audits/reviews/Yin_R_F0393_v1.md#pauli-fiber-finding)). |
 | support | [Positive-reference fiber gap](../claims/Yin_C_F0390_v1.md#statement) | Independently reviewed exact 16/45 gap excluding the tested positive-reference auxiliary-metric fiber at c = I ([Yin_R_F0393_v1](../audits/reviews/Yin_R_F0393_v1.md#metric-fiber-finding)). |
 
+### Decision reviewed-common-parent
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-29T16:48 |
+| status | completed |
+| authority | Yin explicitly requested completion of F0018 and synchronization of the related materials on 29 December 2026 UTC. |
+| reason | The positive alternative holds for every selfadjoint coefficient list. A single quadratic action gives both objectives by exact partial optimization. At positive regularization they share a global minimum, and their infima agree in the limit at zero. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| contract | [Contract](#contract) | Full positive alternative for the common parent on the entire selfadjoint coefficient domain. |
+| support | [E8 statement](../claims/Yin_C_E0008_v1.md#statement) | Equations (1)–(3) specify the trial domains, the action and the two orders yielding the signed-Schur and Hilbert–Schmidt objectives. |
+| support | [E8 argument](../claims/Yin_C_E0008_v1.md#argument) | Positive coordinates, both exact eliminations, simultaneous global minimization for positive regularization and limiting infima at zero. |
+| review | [R8](../audits/reviews/Yin_R_E0008_v1.md#finding) | Independent full-chain review of the positive alternative, including non-tautology, domains, both orders, the global proof and the limit. |
+| review | [R9](../audits/reviews/Yin_R_E0009_v1.md#finding) | Independent verification of the same contract and proof in the review of E0004, restricted here to the common-parent result. |
+
 ## Inputs
 
 - [Initial contract Yin_T_F0018_v1](Yin_T_F0018_v1.md#contract) retains the original construction-only formulation referenced for scope in [Yin_R_F0393_v1](../audits/reviews/Yin_R_F0393_v1.md).
@@ -68,7 +85,16 @@ An obstruction to a single trial ansatz or a partial one-sided elimination remai
 
 ## Current mathematical position
 
-The [Pauli-fiber extraction](../claims/Yin_C_F0389_v1.md#statement) gives an exact asymmetric-variable elimination for the unregularized stable HS envelope without connecting that envelope to the signed-Schur domain or recovering \(V(b)\).
-The [positive-reference extraction](../claims/Yin_C_F0390_v1.md#statement) proves an exact \(16/45\) gap for the tested auxiliary-metric fiber at \(c=I\), ruling out that candidate bridge rather than every finite-dimensional parent class.
-The [research continuation](../drafts/Yin_D_F0001.md#14-source-recognition-and-the-additional-authorized-round) records further domain and congruence-gauge obstructions at local-check status.
-The associated route [Yin_S_F0038](../strategies/Yin_S_F0038.md) remains paused after the 2026-12-06 round while this Task stays active under its symmetric completion criteria.
+The [parent action](../claims/Yin_C_E0008_v1.md#a-single-action) uses pairs \(b,c>0\) satisfying \(cbc=I+\eta(b)\) and two unrestricted complex matrix variables \(X,Y\).
+A sign \(\sigma\) selects \(X\) or \(X^*\) in a single cross term.
+The [two exact orders](../claims/Yin_C_E0008_v1.md#two-orders-and-the-global-assertion) give
+\[
+  \min_\sigma\max_{X,Y}\mathcal A_\varepsilon=V(b)+\varepsilon^2\operatorname{Tr}b,\qquad
+  \max_{X,Y}\min_\sigma\mathcal A_\varepsilon=W(c)+\varepsilon^2\operatorname{Tr}b_c.
+\]
+At a fixed pair these values can differ.
+For \(\varepsilon>0\), stationarity at any minimizer of the second objective forces the commutation that makes the two values equal there.
+The [global argument](../claims/Yin_C_E0008_v1.md#global-order-and-the-limit-at-zero) then gives equal infima at zero, including \(-\infty\), without assuming attainment or using a determinant formula.
+
+[The adjoint choice](../strategies/Yin_S_E0006.md#route) resolves the question left by the [earlier geometric approach](../strategies/Yin_S_F0038.md#route).
+The [Pauli-fiber elimination](../claims/Yin_C_F0389_v1.md#statement) applies to the stable Hilbert–Schmidt envelope alone, and the [gap of \(16/45\)](../claims/Yin_C_F0390_v1.md#statement) excludes the tested positive-reference construction at \(c=I\).

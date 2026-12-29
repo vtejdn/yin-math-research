@@ -26,7 +26,8 @@ Through the signed-Schur derivation ([Yin_S_F0022](Yin_S_F0022.md#route)), [Yin_
 ## Central Obstruction and Key Open Points
 
 Complete positivity of an operator-valued semicircular covariance map does not make its Hilbert–Schmidt quadratic form positive on Hermitian matrices, defeating raw convex-concave saddle postulates and unrestricted $U/V$ minimax extensions ([Yin_C_F0125](../claims/Yin_C_F0125_v1.md#negative-hs-minimax-obstruction)), while covariance-only formulas discarding mixed drift-noise phase information fail on non-selfadjoint pencils ([Yin_C_F0119](../claims/Yin_C_F0119_v1.md#yin_c_f0119)).
-All first-milestone proof obligations under [Yin_T_F0008_v1](../tasks/Yin_T_F0008_v1.md#yin_t_f0008) are discharged; whether [Yin_C_F0126](../claims/Yin_C_F0126_v1.md#yin_c_f0126) and [Yin_C_F0124](../claims/Yin_C_F0124_v1.md#yin_c_f0124) descend as partial optimizations of a single finite-dimensional parent action is tracked separately in [Yin_T_F0018_v2](../tasks/Yin_T_F0018_v2.md#contract) and [Yin_S_F0038](Yin_S_F0038.md#route).
+All first-milestone proof obligations under [Yin_T_F0008_v1](../tasks/Yin_T_F0008_v1.md#yin_t_f0008) are discharged.
+For selfadjoint coefficients, [E8](../claims/Yin_C_E0008_v1.md#two-orders-and-the-global-assertion) recovers the objectives of [Yin_C_F0126](../claims/Yin_C_F0126_v1.md#yin_c_f0126) and [Yin_C_F0124](../claims/Yin_C_F0124_v1.md#yin_c_f0124) as two partial optimizations of one action, completing [F0018](../tasks/Yin_T_F0018_v2.md#decision-reviewed-common-parent).
 
 ## Next Discriminating Step and Decision Conditions
 

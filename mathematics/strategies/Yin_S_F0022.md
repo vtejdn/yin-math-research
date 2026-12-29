@@ -32,7 +32,8 @@ In [Yin_C_F0126](../claims/Yin_C_F0126_v1.md#yin_c_f0126), maximizing over a fre
 ## Central Obstruction and Key Open Points
 
 Because the signed Schur pencil has indefinite $(+m,-m)$ inertia, positive-pencil supersolution inequalities ([Yin_C_F0121](../claims/Yin_C_F0121_v1.md#yin_c_f0121)) do not apply unchanged, and raw $U/V$ minimax fails without Hilbert–Schmidt positivity ([Yin_C_F0125](../claims/Yin_C_F0125_v1.md#negative-hs-minimax-obstruction)).
-Both obstacles are fully overcome in [Yin_C_F0126](../claims/Yin_C_F0126_v1.md#yin_c_f0126) and [Yin_C_F0127](../claims/Yin_C_F0127_v1.md#yin_c_f0127); whether the resulting positive-matrix action shares a common finite-dimensional parent with [Yin_C_F0124](../claims/Yin_C_F0124_v1.md#yin_c_f0124) is investigated separately in [Yin_S_F0038](Yin_S_F0038.md#route).
+Both obstacles are fully overcome in [Yin_C_F0126](../claims/Yin_C_F0126_v1.md#yin_c_f0126) and [Yin_C_F0127](../claims/Yin_C_F0127_v1.md#yin_c_f0127).
+For selfadjoint coefficients, [E8](../claims/Yin_C_E0008_v1.md#two-orders-and-the-global-assertion) derives the signed-Schur objective and the Hilbert–Schmidt objective of [Yin_C_F0124](../claims/Yin_C_F0124_v1.md#yin_c_f0124) from a single action, as required by [F0018](../tasks/Yin_T_F0018_v2.md#decision-reviewed-common-parent).
 
 ## Next Discriminating Step and Decision Conditions
 

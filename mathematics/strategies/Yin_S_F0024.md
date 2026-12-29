@@ -25,7 +25,8 @@ This parallel route under [Yin_T_F0008_v1](../tasks/Yin_T_F0008_v1.md#yin_t_f000
 ## Central Obstruction and Key Open Points
 
 Covariance-only information-plus-noise formulas that omit mixed drift-noise covariance terms fail on phase-sensitive complex pencils ([Yin_C_F0119](../claims/Yin_C_F0119_v1.md#yin_c_f0119), [Yin_C_F0166](../claims/Yin_C_F0166_v1.md#statement), [Yin_C_F0168](../claims/Yin_C_F0168_v1.md#statement)), and reformulations algebraically derived from [Yin_C_F0124](../claims/Yin_C_F0124_v1.md#yin_c_f0124) (such as [Yin_C_F0164](../claims/Yin_C_F0164_v1.md#statement)) inherit its `Spe26` provenance rather than supplying an independent proof.
-[Yin_C_F0126](../claims/Yin_C_F0126_v1.md#yin_c_f0126) resolves both issues independently; finite-dimensional parent unification between [Yin_C_F0126](../claims/Yin_C_F0126_v1.md#yin_c_f0126) and [Yin_C_F0124](../claims/Yin_C_F0124_v1.md#yin_c_f0124) belongs to [Yin_S_F0038](Yin_S_F0038.md#route).
+[Yin_C_F0126](../claims/Yin_C_F0126_v1.md#yin_c_f0126) resolves both issues independently.
+For selfadjoint coefficients, the [common parent](../claims/Yin_C_E0008_v1.md#a-single-action) also recovers the Hilbert–Schmidt objective of [Yin_C_F0124](../claims/Yin_C_F0124_v1.md#yin_c_f0124) through the other extremum order, completing [F0018](../tasks/Yin_T_F0018_v2.md#decision-reviewed-common-parent).
 
 ## Next Discriminating Step and Decision Conditions
 
