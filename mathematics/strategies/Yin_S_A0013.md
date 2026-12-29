@@ -71,6 +71,8 @@ On any finite marking $S$ of $G$, `A0001` ($D_G$ a division ring) is equivalent 
    A solution through a series must bypass this restriction or show that the long delays cannot occur on torsion-free groups.
    Alternatively, [C2296 (2)](../claims/Yin_C_A2296_v1.md#decision-reviewed-dyadic-recursion) reduces universal deletion to the first row of a two by two regular unitary implementing an approximate dyadic recursion.
    The positive operator may be arbitrary in a trace preserving extension.
+   [C2299](../claims/Yin_C_A2299_v1.md#decision-reviewed-two-parameters) gives an equivalent positive lower bound in tracial 2-norm for each fixed unitary.
+   Failure would already give norm approximation over the rational regular closure with two varying coefficients and fixed labels.
    The example in [C2217](../claims/Yin_C_A2217_v1.md#decision-reviewed-joint-kernel) has no nonzero vector in the complementary space in any \(\ell^p\) for \(1\le p<2\), even in overgroups.
    Thus an argument realizing the support by a regular expression must allow such kernels or exclude them using torsion-freeness.
    In [C2220](../claims/Yin_C_A2220_v1.md#decision-reviewed-relative-fox) universal deletion is equivalent to integer nullity after retraction of the relative Fox matrices.
