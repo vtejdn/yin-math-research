@@ -47,7 +47,7 @@ Resolve this contract symmetrically, with an independent full-chain review `R` v
 
 ## Current decision
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-assigned)
 
 ## Lifecycle and completion
 
@@ -59,6 +59,19 @@ Resolve this contract symmetrically, with an independent full-chain review `R` v
 | status | proposed |
 | authority | On 29 December 2026 UTC Yin instructed sequentially auditing and refining the unexecuted Yin_T_E0003_v1 and Yin_T_E0004_v1 contracts following the refinement of Yin_T_E0001_v1. |
 | reason | Tighten the unexecuted Yin_T_E0003_v1 contract in place by unifying starred and unstarred F-series dual-commutator domains with A-series Fox boundary systems modulo syzygy cycles, adding the C0173 torsion-lamplighter and C2238 integer-nullity skew-pencil gates, fencing existing A0003 equivalences, and sharpening symmetric completion criteria while keeping lifecycle status proposed. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| contract | [Contract](#contract) | Gapless dual-trace index and nonlinear finite-rank amplification theory across starred and unstarred `A` and `F` domains, mandatory \(\mathcal{F}/\mathcal{S}_1\) discontinuity, torsion, and gapless-integer-rank compatibility gates, and symmetric completion criteria. |
+
+### Decision assigned
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-29T13:51 |
+| status | active |
+| authority | Yin assigned the main researcher to complete E0001, E0004 and E0003 in this order on 29 December 2026 UTC. |
+| reason | The gapless dual-trace question is assigned for research after completion of E0001 and then E0004. |
 
 | Relation | Target | Scope |
 | --- | --- | --- |
