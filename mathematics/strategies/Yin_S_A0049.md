@@ -142,6 +142,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    They allow successive generalized inverses at logarithm zero, limits for the trace of \(\log(1+|\cdot|)\) on differences and restriction of integrable elements to a coset of the kernel of any homomorphism into a sofic group.
    A finite list of cosets with arbitrary affiliated coefficients can be separated even in the presence of an integrable remainder.
    On sofic groups the integrable elements of these larger rings are exactly the integral group rings.
+   [C2443](../claims/Yin_C_A2443_v1.md#decision-reviewed-unitary-laws) gives a countable mixture of Haar measures on translates by torsion points for commuting unitaries in these rings.
+   For a single unitary the spectral projection for each component of the orders joined by prime power ratios is in the ring.
+   Under the sign on \(\mathbb Z^{(X)}\rtimes G\) for any faithful permutation action of \(G\) on \(X\), every scalar contraction in the ring on \(G\) is zero or a signed group element.
+   It remains to recover more general trace-integrable entries without a separating sofic homomorphism.
    Without a sign hypothesis, [C2426](../claims/Yin_C_A2426_v1.md#decision-reviewed-torus-laws) gives the sign for polynomial matrices in commuting selfadjoint integral matrices of norm at most two and integral unitaries.
    Their joint law lifts to finitely many Haar translates, with spectral projections for sign orbits in the complex group ring.
    Over torsion-free groups the orbit traces are integers, and independent free letters still allow uniform power tails for fixed expressions with genuine square inverses.
