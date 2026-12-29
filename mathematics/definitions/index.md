@@ -1367,3 +1367,9 @@ The [coinduction convention](../audits/literature/Aus13/Yin_U001.md#coinduction-
 
 The [translated box condition](../claims/Yin_C_A2058_v1.md#statement) tests translates of every finite subset of one fixed subgroup inside one fixed coset.
 The [growth argument for rational sums](../claims/Yin_C_A2061_v1.md#statement) obtains this property on each positive-dimensional component of the algebraic closure of the support.
+
+### Represented matroids and separations
+
+[Column configurations in C2223](../claims/Yin_C_A2223_v1.md#column-configurations-and-finite-restrictions) specify independence, circuits, minors, duality and the value of a partition by algebraic spans, also for infinite configurations.
+[The finite conventions of Seymour](../audits/literature/Sey80/Yin_U001.md#conventions) give regularity, connectivity and the minimum over partitions of prescribed sets.
+[Oxley's alternatives](../audits/literature/Oxl87/Yin_U001.md#oxl87-u001) specify the four-point line and [the two bases of the rank-three whirl](../audits/literature/Oxl87/Yin_U001.md#wheel-and-whirl).

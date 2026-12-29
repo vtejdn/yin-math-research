@@ -852,3 +852,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [DR25 unaudited discovery overview](DR25/readme.md#unaudited-discovery-overview) | Abel's problem and two arithmetic criteria for a logarithmic derivative. |
 | [DR25/Yin_U001](DR25/Yin_U001.md#dr25-u001) | Cartier congruences at prime ideals and algebraic solutions over the algebraic numbers. |
 | [BGW21 unaudited discovery overview](BGW21/readme.md#unaudited-discovery-overview) | Dold congruences, periodic points and integrality of a formal exponential. |
+| [Sey80 unaudited discovery overview](Sey80/readme.md#unaudited-discovery-overview) | Decomposition of regular matroids into graph classes and ten-element pieces. |
+| [Sey80/Yin_U001](Sey80/Yin_U001.md#sey80-u001) | Splitter and prescribed six-element sides of the separation at a twelve-element minor. |
+| [Oxl85 unaudited discovery overview](Oxl85/readme.md#unaudited-discovery-overview) | Independent triples as bases or cobases of connected nonbinary minors. |
+| [Oxl87 unaudited discovery overview](Oxl87/readme.md#unaudited-discovery-overview) | A four-point line or a whirl using a specified triple. |
+| [Oxl87/Yin_U001](Oxl87/Yin_U001.md#oxl87-u001) | Theorem (1.9) and the two bases in the rank-three whirl. |

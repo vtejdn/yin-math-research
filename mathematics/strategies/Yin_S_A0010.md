@@ -111,6 +111,10 @@ Test whether the finite restrictions have a common bound for their excess dimens
 Under failure even the word problem need not compute the value or a rate of decay for the scaled tail.
 Look for an effective bound on this subclass using exact finite solutions, allowing constants depending on the individual square.
 [C1391](../claims/Yin_C_A1391_v1.md#integral-denominators) forces the determinant of either parity part above \(9/8\) for integral pairs over the integers and charges the common rank losses at every prime power, while [C2165 v2](../claims/Yin_C_A2165_v2.md#decision-reviewed-covolume-entropy) and [C2168 v2](../claims/Yin_C_A2168_v2.md#statement) extend the torsion-free determinant lower bound unconditionally to $\frac{1}{D}\sum_\sigma\mathcal P_H(x^\sigma)\ge -a\log a+\frac{a}{172800}$ across all number fields and all ranks $r\in(0,1)$ without any sign character.
+[C2223](../claims/Yin_C_A2223_v1.md#decision-reviewed-prescribed-products) excludes binary representations of the column dependencies of every nonzero scalar zero divisor, with no minimum support hypothesis.
+In each component any prescribed pair extends to a four-point line after finite contraction.
+On those four sites every function of sum zero is one pointwise product of a finite output and a conjugated finite orthogonal relation.
+Test whether disjoint translates force a positive density of losses in reduction modulo two among the maximal minors.
 Test upper determinant bounds for least-support zero divisors and for denominators chosen among the finite vectors in the same graph.
 Compare them with \(-a\log a+a/172800\) and with the least absolute norms of nonzero maximal minors on Følner sets.
 The [index-two approach](Yin_S_A0115.md#route) is paused because the [right ideal descent](../ledger/Yin_L_A0173_v3.md#how-far-the-anti-invariant-height-descends) removes the initial Laurent degree without controlling the next witness.
