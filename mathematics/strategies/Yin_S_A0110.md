@@ -8,7 +8,7 @@ author: Yin
 | Task | Scope |
 | --- | --- |
 | [Yin_T_A0009_v4](../tasks/Yin_T_A0009_v4.md#contract) | Advance `(WM3)` toward core touchstones `Yin_T_A0001` and `Yin_T_A0004` via torsion-free `Yin_T_A0006` singular-tail amplification and Stage 1 of `L167` Architecture III (`Yin_T_A0003` gapless closure equality $D_G=R_G$), equipping cross-scale closure spaces with the subordination-collapsed $G$-only integer-Gram variational family $M(c)$ (L169 Proposition 1) and `C1486` norm-near-scalar single-vertex cubic-cover projections $q(v)$ paired with `C1195` first-variation jets. |
-| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Couple the subordination-collapsed fixed-size uniformly gapped integer-Gram pencil $M(c)=(1+c)T_0 T_0^*+EE^*\in M_m(\mathbb Z[G])$ and single-step $G$-functional $\Phi(c)$ (L169 Proposition 1) with `C1203(7)` all-prime frames, `C2013` congruences, and right-translation-equivariant comultiplication invariants (joint with Yin_S_A0049). |
+| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Couple the subordination-collapsed fixed-size uniformly gapped integer-Gram pencil $M(c)=(1+c)T_0 T_0^*+EE^*\in M_m(\mathbb Z[G])$ and single-step $G$-functional $\Phi(c)$ (L169 Proposition 1) with `C1203(7)` all-prime frames, `C2013` congruences, and right-translation-equivariant comultiplication invariants (joint with Yin_S_A0049). Defer the walk comparison alone until a finite-support estimate can control the delay sum. |
 | [Yin_T_A0003_v3](../tasks/Yin_T_A0003_v3.md#contract) | Test `C1195` four-reading first variations and `C0131 v4` $\ker(KK^*)=0$ on `C1486`'s gapped norm-near-scalar single-vertex cubic-cover projection $q(v)$ ($\lVert r^{-1}q(v)-I\rVert<\epsilon$) alongside `C1852` post-cutoff $t^{-2}$-tail decay (joint with Yin_S_A0013). |
 
 ## Route
@@ -53,6 +53,18 @@ At all column counts the weighted sums in (3) detect integrality together with f
 At the three-copy indices [a delayed response](../claims/Yin_C_A2258_v1.md#verification-and-quantitative-loss) costs a quantified logarithmic loss unless the nullity is strictly between zero and one.
 The [uniform precision estimate](../claims/Yin_C_A2260_v1.md#uniform-precision) uses different thresholds and supplies no bound on that loss.
 The remaining tests below concern the separate A0006 and A0003 objectives.
+
+For A0006 the [delay sum of C2269](../claims/Yin_C_A2269_v1.md#decision-reviewed-delay-sum) separates individual responses from their total cost.
+The [two time bounds](../claims/Yin_C_A2272_v1.md#decision-reviewed-extreme-times) limit growth estimates in the size, leaving the uniform problem at each fixed size open.
+The [prime examples](../claims/Yin_C_A2274_v1.md#decision-reviewed-uniform-walks) rule out relying on agreement of fixed probes at all times and torsion tests at finitely many primes.
+Even with [all primes at bounded tensor orders](../claims/Yin_C_A2277_v1.md#decision-reviewed-diagonal-orders), the arithmetic tests on the specified subrings permit an infinite sum with all ranks unchanged.
+The [regular examples](../claims/Yin_C_A2280_v1.md#decision-reviewed-angular-changes) retain those tests with rapidly decreasing coefficients of infinite support.
+
+Defer further use of these comparisons alone.
+A return to the marked test needs a mechanism using the actual finite integer coefficients and the group diagonal together.
+For the first test below, try to charge the relative cost at each multiplicity to disjoint ranges of the regularization parameter in the same integer Gram pencil, with finite total charge for each fixed input.
+For uniform bounds the first absolute cost must also be controlled at fixed size.
+The other branches retain their own allocations.
 
 1. **Test cross-scale right-translation-equivariant torsion-free lower bounds on $M(c)=(1+c)T_0 T_0^*+EE^*\in M_m(\mathbb Z[G])$ ([L169 Proposition 1](../ledger/Yin_L_A0169_v1.md#subordination-collapse-to-g), [C1700](../claims/Yin_C_A1700_v1.md#statement), [C2167 v2](../claims/Yin_C_A2167_v2.md#decision-reviewed-resolvent-conductance), [C2170 v2](../claims/Yin_C_A2170_v2.md#statement); joint with [S49](Yin_S_A0049.md#route)).**
    In rolling `D`, keep multi-step free-letter trials in $\mathbb Z[G*\mathbb Z]$, standalone Voiculescu dual-group symmetries, non-equivariant translated-frame changes ([C1894](../claims/Yin_C_A1894_v1.md#decision-reviewed-translated-frames)), and single-scale superlevel/coarea ODEs $-\widetilde\psi'(s)\ge c_1 e^s\widetilde\psi(s)^\kappa$ ([C2170 v2 (4)](../claims/Yin_C_A2170_v2.md#statement)) curtailed, and couple the bilinear $\ell^1(G)$ polarization residual and Freiman $3/2$ conductance of [C2167 v2 (2)--(3)](../claims/Yin_C_A2167_v2.md#decision-reviewed-resolvent-conductance) across dyadic integer scales $c=2^k$ directly with [C1203 (7)](../claims/Yin_C_A1203_v1.md#the-rank-losses-at-the-primes) all-prime finite-integer-Gram frames and [C2013](../claims/Yin_C_A2013_v1.md#decision-reviewed-congruence-graph) fixed-modulus congruences.

@@ -45,6 +45,6 @@ This order applies within Yin's active assignments and leaves the individual Tas
 
 ## Current Active Stops
 
-- Yin resumed [A0009 v4](../../mathematics/tasks/Yin_T_A0009_v4.md#contract) on 29 December 2026 UTC, including its tests on the other group-ring problems.
-  The earlier run's independent pursuit of A0001 through A0008 remains paused unless separately authorized by Yin.
+- On 29 December 2026 UTC Yin requested a pause after the round applying [A0009](../../mathematics/tasks/Yin_T_A0009_v4.md#decision-reviewed-marked-walks) to [A0001](../../mathematics/tasks/Yin_T_A0001_v1.md#a-response-at-a-single-translation) and [A0006](../../mathematics/tasks/Yin_T_A0006_v2.md#measuring-the-time-between-two-observations).
+  This run is paused after that round, including the earlier independent pursuit of A0001 through A0008, pending renewed direction from Yin.
   This limit leaves other assignments and the Task decisions unchanged.

@@ -82,6 +82,17 @@ One noninteger rank would yield a failure of this requirement on a possibly diff
 The equivalence also holds under simultaneous restriction to amenable groups.
 The common assertion remains open.
 
+### A response at a single translation
+
+[The two walks of A0009](Yin_T_A0009_v4.md#decision-reviewed-marked-walks) reduce the full question to [a finite implication](../claims/Yin_C_A2258_v1.md#equivalent-assertions) on sparse signed matrices over a pair.
+In [C2269](../claims/Yin_C_A2269_v1.md#estimates-and-two-scopes) it is equivalent to finiteness of the first cost alone on each test, even allowing the prescribed moment errors.
+A single fixed multiplicity suffices here because a failure permits changing the input matrix to place its nullity in a prescribed interval.
+
+[C2273](../claims/Yin_C_A2273_v1.md#decision-reviewed-uniform-cuts) gives simultaneous approximation of ranks for all complex coefficients on a fixed list of words near an amenable marking whose complex group ring is a domain.
+[C2274](../claims/Yin_C_A2274_v1.md#decision-reviewed-uniform-walks) shows why even this accuracy and agreement at all times on fixed probes can miss a small fractional nullity in the presence of prime torsion.
+On the torsion-free side [C2280](../claims/Yin_C_A2280_v1.md#decision-reviewed-angular-changes) tests the need for the group letters to have their actual finite support.
+The remaining issue on [S111](../strategies/Yin_S_A0111.md#next-discriminating-step-and-decision-conditions) is the implication for genuine finite inputs and the regular trace on torsion-free groups.
+
 ## Current decision
 
 [Selected decision](#decision-initial)

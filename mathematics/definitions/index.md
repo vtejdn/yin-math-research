@@ -1391,3 +1391,7 @@ The same verification permits complex and matrix coefficients.
 [C2257](../claims/Yin_C_A2257_v1.md#a-finite-system-and-one-coefficient) defines a lifting problem and reads its three possible range conditions from one translation.
 [C2258](../claims/Yin_C_A2258_v1.md#tests) fixes the input and thresholds for the two complex strong Atiyah problems.
 [C2260](../claims/Yin_C_A2260_v1.md#computation-at-the-two-original-column-counts) computes both coefficients from moments before adding the free generators.
+
+[C2269](../claims/Yin_C_A2269_v1.md#two-finite-observations) defines the trigger and response degrees for repeated inputs, the first absolute cost and the weighted sum of the later logarithmic delays.
+[C2277](../claims/Yin_C_A2277_v1.md#traces-on-the-same-algebra) specifies the integral subrings for simultaneous diagonal tests.
+[C2280](../claims/Yin_C_A2280_v1.md#two-small-changes-of-a-cyclic-unitary) distinguishes repeated copies of a substituted unitary from its image under the ambient group diagonal.

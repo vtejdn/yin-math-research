@@ -645,6 +645,21 @@ The examples include torsion-free groups for which the least index of a subgroup
 [C1606](../claims/Yin_C_A1606_v1.md#decision-reviewed-triangle-quotients) gives a lower bound for three homogeneous terms with pairwise differences of infinite order whose normalized degrees map to the standard pair of any triangle group with \(1/p+1/q+1/r\le1\).
 In particular this gives the nonnegative full logarithm for scalar trinomials with nonzero Gaussian integer coefficients in that class.
 
+## Measuring the time between two observations
+
+For the torsion-free class, [C2269](../claims/Yin_C_A2269_v1.md#decision-reviewed-delay-sum) uses the [two walks of A0009](Yin_T_A0009_v4.md#decision-reviewed-marked-walks) on sparse signed matrices in two letters.
+The individual problem is equivalent to finiteness of a weighted sum of delays at growing multiplicities on each test.
+The uniform problem requires a common bound at each fixed size, including the first absolute cost.
+Every lower estimate uses only finite observations, and both equivalences allow fixed precision at each multiplicity.
+
+[C2272](../claims/Yin_C_A2272_v1.md#decision-reviewed-extreme-times) rules out subexponential waiting after a trigger even on cyclic integral units and puts superlinear logarithmic depth on trace one over a fixed finitely presented torsion-free group.
+Both examples use growing sizes.
+The [bounded tests](../claims/Yin_C_A2274_v1.md#agreement-of-the-bounded-tests-and-failure-at-growing-multiplicity) can miss divergence on groups with torsion.
+The [diagonal tests](../claims/Yin_C_A2277_v1.md#decision-reviewed-diagonal-orders) can miss divergence on smaller integral rings with a changed trace.
+The [regular realization](../claims/Yin_C_A2280_v1.md#decision-reviewed-angular-changes) requires infinite support.
+Neither torsion-free question has been decided.
+See [S110](../strategies/Yin_S_A0110.md#next-discriminating-step-and-decision-conditions) for the remaining estimate.
+
 ## Current decision
 
 [Selected decision](#decision-reopened-lower-bounds)

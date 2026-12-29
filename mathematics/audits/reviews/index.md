@@ -2212,12 +2212,18 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2233](Yin_R_A2233_v1.md) | Independent review of distant commutations and short products of powers | [v1](Yin_R_A2233_v1.md) |
 | [Yin_R_A2234](Yin_R_A2234_v1.md) | Diagonal recurrence for cyclic fractions | [v1](Yin_R_A2234_v1.md) |
 | [Yin_R_A2235](Yin_R_A2235_v1.md) | Rank stability under virtually nilpotent tests of two free letters | [v1](Yin_R_A2235_v1.md) |
+| [Yin_R_A2236](Yin_R_A2236_v1.md) | Independent review of the delay sum at one translation | [v1](Yin_R_A2236_v1.md) |
 | [Yin_R_A2237](Yin_R_A2237_v1.md) | Scaling for nested cyclic pole sets | [v1](Yin_R_A2237_v1.md) |
+| [Yin_R_A2238](Yin_R_A2238_v1.md) | Independent review of the exponential delay and concentration on one trace unit | [v1](Yin_R_A2238_v1.md) |
 | [Yin_R_A2239](Yin_R_A2239_v1.md) | Fixed kernels and logarithmic loss at two scales | [v1](Yin_R_A2239_v1.md) |
+| [Yin_R_A2240](Yin_R_A2240_v1.md) | Uniform spectral cuts at an amenable marking | [v1](Yin_R_A2240_v1.md) |
 | [Yin_R_A2241](Yin_R_A2241_v1.md) | Kernel projections and resolvents from finitely many free moments | [v1](Yin_R_A2241_v1.md) |
+| [Yin_R_A2242](Yin_R_A2242_v1.md) | Independent review of uniform walk agreement and the two failures at increasing multiplicity | [v1](Yin_R_A2242_v1.md) |
 | [Yin_R_A2243](Yin_R_A2243_v1.md) | Scaling with vanishing regular values at exclusive poles | [v1](Yin_R_A2243_v1.md) |
 | [Yin_R_A2244](Yin_R_A2244_v1.md) | Independent review of uniform powers on each unit of singular mass | [v1](Yin_R_A2244_v1.md) |
+| [Yin_R_A2245](Yin_R_A2245_v1.md) | Bounded tensor tests and the two marked trace readings | [v1](Yin_R_A2245_v1.md) |
 | [Yin_R_A2246](Yin_R_A2246_v1.md) | Independent review of spectral cuts and trimmed logarithmic means in C2279 | [v1](Yin_R_A2246_v1.md) |
+| [Yin_R_A2247](Yin_R_A2247_v1.md) | Regular coefficients from a change of angular coordinate | [v1](Yin_R_A2247_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
