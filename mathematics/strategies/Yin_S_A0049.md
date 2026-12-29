@@ -189,7 +189,11 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2471](../claims/Yin_C_A2471_v1.md#decision-reviewed-free-products) gives a sharp comparison with every coupling in arbitrary width.
    For products free over a common tracial algebra the leading logarithms differ from the infimum over intermediate metrics by at most one binary entropy term per interface.
    A single free letter repeated across all coordinates works for two matrices over any group.
-   Determine which cuts control the logarithmic loss and relate it to classical couplings when each family of coefficients commutes.
+   [C2472](../claims/Yin_C_A2472_v1.md#decision-reviewed-critical-chain) reduces finiteness for a product free over a finite dimensional algebra to one maximal chain of minimum rank cuts.
+   A uniform bound requires control of all cuts up to the product rank.
+   For two factors the best coefficient on the largest such loss is one plus the maximum number of nonzero orthogonal projections in the base.
+   Even a uniform bound on the leading losses can fail to give individual finiteness for an infinite dimensional abelian base.
+   Compare the free logarithm with classical couplings when each family of coefficients commutes.
    [C2399](../claims/Yin_C_A2399_v1.md#decision-reviewed-relative-tails) treats abelian fractions with arbitrary affiliated right coefficients over a subgroup.
    A vanishing lower limit of \(t\,d_T(t)\) forces a finite coset sum whose coefficients use only integral abelian fractions of the subgroup acting on the original coefficients.
    Thus for trace-integrable values one can place the ring of C2396 on one side and abelian fractions of any overgroup on the other, with soficity needed only in the subgroup.
