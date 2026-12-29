@@ -325,7 +325,7 @@ Each Task entrance includes only that route's explicit Task associations.
 
 | Route | Title | Author | Disposition | Priority | Exact Task contract | Association scope | Organization |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Yin_S_E0005](Yin_S_E0005.md) | Relative linear presentations of full kernels across iterated coproducts | Yin | active | First in the assigned order. Resolve the simultaneous sharpness and discrimination test before allocating work to other Tasks. | [Yin_T_E0001_v1: Noncommutative dual-group connectivity and higher Hopf-web amplification](../tasks/Yin_T_E0001_v1.md#contract) | Test the structural impossibility alternative 2(b) for arbitrary arity, including the six strict failures and the downstream limits. | Root |
+| [Yin_S_E0005](Yin_S_E0005.md) | Relative linear presentations of full kernels across iterated coproducts | Yin | completed | No further allocation after the independent full-chain review. | [Yin_T_E0001_v1: Noncommutative dual-group connectivity and higher Hopf-web amplification](../tasks/Yin_T_E0001_v1.md#contract) | Completed criterion 2(b) for arbitrary arity, including the six strict failures and the downstream limits. | Root |
 
 <a id="task-yin_t_e0002"></a>
 ## Yin_T_E0002
