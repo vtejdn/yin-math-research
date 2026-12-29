@@ -49,7 +49,7 @@ Resolve this contract symmetrically, with an independent full-chain review `R` c
 
 ## Current decision
 
-[Selected decision](#decision-assigned)
+[Selected decision](#decision-reviewed-parent-and-response)
 
 ## Lifecycle and completion
 
@@ -78,3 +78,21 @@ Resolve this contract symmetrically, with an independent full-chain review `R` c
 | Relation | Target | Scope |
 | --- | --- | --- |
 | contract | [Contract](#contract) | Finite-order amalgamated freeness perturbation capacity, near-unit Brown-measure singularity control across exponential and doubly-exponential scales, fractional-rank versus integer-jump separation at \(K\asymp L\), finite-support versus measurable-base countermodel gates, and symmetric completion criteria. |
+
+### Decision reviewed-parent-and-response
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-29T15:02 |
+| status | completed |
+| authority | Yin assigned the main researcher to complete E0001, E0004 and E0003 in this order on 29 December 2026 UTC. |
+| reason | Criterion 1(b) holds. The adjoint choice gives both exact partial optimizations for every selfadjoint coefficient list and the same global value. The minimizing matrix controls perturbations with finitely many free moments. With fixed format and the stated comparison response bound the lower error at \(s\asymp L^{-2}\) improves from \(O(\log L/L)\) to \(O(1/L)\). No improved rank or uniform omitted-zero determinant estimate is asserted. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| contract | [Contract](#contract) | Entire question, exclusions and completion through the common parent and quantitative perturbation alternative 1(b). |
+| support | [E8 statement](../claims/Yin_C_E0008_v1.md#statement) | One parent for the two exact orders on the whole selfadjoint domain. |
+| support | [E8 argument](../claims/Yin_C_E0008_v1.md#argument) | Positive coordinates, two eliminations, common extremum, limiting infima and derivative of the positive-scale value. |
+| support | [E9 statement](../claims/Yin_C_E0009_v1.md#statement) | Quantitative conditional comparison and improved positive-scale estimates, including nonnormal shifts. |
+| support | [E9 argument](../claims/Yin_C_E0009_v1.md#argument) | Exact matrix response, logarithmic bounds, sharp examples, genuine finite freeness and countermodel limits. |
+| review | [R9](../audits/reviews/Yin_R_E0009_v1.md#finding) | Independent full-chain review of the original contract, both statements and proofs and their dependencies. |

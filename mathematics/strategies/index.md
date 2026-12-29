@@ -342,7 +342,7 @@ Each Task entrance includes only that route's explicit Task associations.
 
 | Route | Title | Author | Disposition | Priority | Exact Task contract | Association scope | Organization |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Yin_S_E0006](Yin_S_E0006.md) | Adjoint ambiguity in one quadratic action and capacity estimates at finite order | Yin | active | Second in the assigned order after the &#91;E0001 decision&#93;(../tasks/Yin_T_E0001_v1.md#decision-reviewed-support-interval). | [Yin_T_E0004_v1: Finite-order local freeness, Brown-measure singularities, and noncommutative tensor-scaling capacity](../tasks/Yin_T_E0004_v1.md#contract) | Criterion 1(b) through the common parent on the whole selfadjoint cone and a quantitative comparison on finite-order perturbations. | Root |
+| [Yin_S_E0006](Yin_S_E0006.md) | Adjoint ambiguity in one quadratic action and capacity estimates at finite order | Yin | completed | No further allocation after the independent full-chain review. | [Yin_T_E0004_v1: Finite-order local freeness, Brown-measure singularities, and noncommutative tensor-scaling capacity](../tasks/Yin_T_E0004_v1.md#contract) | Completed criterion 1(b) through the common parent on the whole selfadjoint cone and a quantitative comparison on finite-order perturbations. | Root |
 
 <a id="task-yin_t_f0001"></a>
 ## Yin_T_F0001
