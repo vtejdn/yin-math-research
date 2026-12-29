@@ -147,6 +147,9 @@ One product suffices when every nonempty proper subset has nonzero sum.
 The norm estimate is sharp for finite representations.
 In the presence of zero subsums a single product can fail on the six-element whirl.
 To cover such values test whether the same sites admit different minors using the translation action.
+Allowing a larger group, [C2336](../claims/Yin_C_A2336_v1.md#decision-reviewed-spectral-encoding) obtains a single signed scalar working for every zero-sum vector on a prescribed finite set, assuming A0002 fails.
+Both factors can have arbitrarily small regular rank and the formula needs no division.
+Test the rank of the individual output equations in finite rectangles of translates before imposing the common factor constraint.
 [C2225](../claims/Yin_C_A2225_v1.md#decision-reviewed-minor-dispersion) proves linear rank loss modulo two on all but an exponentially small fraction of nonzero maximal minors for integral coefficients, both for uniform sampling and for squared volume.
 In fields without \(\sqrt{-3}\) it also gives a positive per-site gap between the entropy of squared volume and the logarithm of the number of such minors, and another between that count bound and the logarithmic determinant after the minimum minor cost.
 The estimates have effective positive constants for an individual integer input given group word tests.

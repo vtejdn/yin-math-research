@@ -135,6 +135,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    Set aside norm approximation with unrestricted coefficient heights as a test for integral divergence.
    [C2307](../claims/Yin_C_A2307_v1.md#decision-reviewed-rational-corners) gives an exact rational scalar in a corner of an inverse, with strictly sublinear size per coordinate in the bit length over finitely presented torsion-free groups.
    The sign condition on determinants would require linear size on reduced inputs.
+   Under failure of A0002, [C2336](../claims/Yin_C_A2336_v1.md#decision-reviewed-spectral-encoding) gives a scalar with the positive singular law of an \(n\)-row square matrix multiplied by an independent weight.
+   The trace factor lies between \(c_\epsilon n^{-1-\epsilon}\) and \(1/n\) with polynomial growth in the coefficient sum.
+   To transfer this to fixed coefficient size one still needs to absorb the size of the encoding and the logarithm of the weight.
    [C2309 v2](../claims/Yin_C_A2309_v2.md#decision-reviewed-return-corners) makes the compression simultaneous on all successive return events.
    Three rotating segments in prescribed bits suffice to evaluate all instructions, with the inverse taken before the address cut.
    [C2312](../claims/Yin_C_A2312_v1.md#decision-reviewed-full-partition) realizes a countable list of rational sequences on the same full Bernoulli partition.
