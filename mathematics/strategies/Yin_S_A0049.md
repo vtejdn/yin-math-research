@@ -110,6 +110,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    One instance would force a fixed integral matrix with a divergent logarithm on a torsion-free group.
    At fixed group, block supports, automorphisms and word the possible multipliers form a finite set.
    For ordinary products the finite set can be chosen uniformly across groups and automorphisms at fixed size, support bound and length.
+   [C2282](../claims/Yin_C_A2282_v1.md#decision-reviewed-projected-multipliers) extends finiteness at fixed operator coefficients to projected systems with arbitrary relative inverses and small rank error.
+   The tolerance and the number bound are uniform across the algebras and coefficients, though the exceptional values can depend on them.
+   Thus for \(PQ=e^{-c}QP\), \(c>0\), nonzero scalar multiples of distant \(P^a Q^b\) stay a positive rank distance from any bounded expression form on a fixed tuple.
    Set aside continuous variation of the multiplier.
    For two ordinary factors some cancelling class must contain at least three terms, including two of unequal magnitude.
    Under the two strict turn tests, [C2224](../claims/Yin_C_A2224_v1.md#decision-reviewed-overlap-degrees) requires a large common translation on the complete product table.

@@ -2226,6 +2226,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2247](Yin_R_A2247_v1.md) | Regular coefficients from a change of angular coordinate | [v1](Yin_R_A2247_v1.md) |
 | [Yin_R_A2248](Yin_R_A2248_v1.md) | Scaling, diagonal products and cyclic double coset lengths | [v1](Yin_R_A2248_v1.md) |
 | [Yin_R_A2249](Yin_R_A2249_v1.md) | Scaling in distinct conjugate cyclic directions | [v1](Yin_R_A2249_v1.md) |
+| [Yin_R_A2250](Yin_R_A2250_v1.md) | Review of uniform finiteness for balanced products of projected relations | [v1](Yin_R_A2250_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
