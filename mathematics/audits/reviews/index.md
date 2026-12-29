@@ -2424,6 +2424,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2445](Yin_R_A2445_v1.md) | Minimum rank cuts and leading logarithms of free products | [v1](Yin_R_A2445_v1.md) |
 | [Yin_R_A2446](Yin_R_A2446_v1.md) | Independent review of classical couplings for ordered products | [v1](Yin_R_A2446_v1.md) |
 | [Yin_R_A2447](Yin_R_A2447_v1.md) | Independent review of the two power sequences and cyclic pole graphs | [v1](Yin_R_A2447_v1.md) |
+| [Yin_R_A2448](Yin_R_A2448_v1.md) | Independent review of the scalar summand on the direct square | [v1](Yin_R_A2448_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

@@ -197,7 +197,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    A classical coupling attains the free rank and the best logarithm at that rank among all tracial couplings.
    The free logarithm is within a sharp entropy term.
    For a single expression finite logarithm on the direct product implies finite logarithm on the free product.
-   Test whether direct powers suffice for a transfer to noncommuting coefficients via the exceptional scalars of rank pencils.
+   [C2476](../claims/Yin_C_A2476_v1.md#decision-reviewed-scalar-summand) realizes exceptional scalars of regular rank pencils on the direct square, allowing infinitely many eigenvalues.
+   A bounded splitting gives uniform comparison of both singular tails for a fixed scalar substitution and transports further rank drops.
+   Determine the resulting field of definition and test whether determinant class on finite direct powers transfers to free products.
    [C2399](../claims/Yin_C_A2399_v1.md#decision-reviewed-relative-tails) treats abelian fractions with arbitrary affiliated right coefficients over a subgroup.
    A vanishing lower limit of \(t\,d_T(t)\) forces a finite coset sum whose coefficients use only integral abelian fractions of the subgroup acting on the original coefficients.
    Thus for trace-integrable values one can place the ring of C2396 on one side and abelian fractions of any overgroup on the other, with soficity needed only in the subgroup.
