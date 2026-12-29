@@ -11,6 +11,7 @@ Both a system of linear equations and a commutator boundary have this form.
 
 ### Displacement of an observed space
 
+**Definition of the displacement rank.**
 Write \(\operatorname{rk}\) for ordinary complex rank, with value \(\infty\) for any infinite-dimensional range.
 For an operator \(D\) on a complex Hilbert space \(H\), use \(D^{(m)}\) for its diagonal action on \(H^m\).
 For a closed subspace with projection \(E\) of \(H^m\) and a bounded \(D\) set
@@ -76,6 +77,8 @@ Then
  \operatorname{Tr}(Ee^{(m)}E)=t,\qquad
    \mathbf1_{t\notin\mathbb Z}\ \le\ f=d_e(E)\le m.                   \tag{4}
 \]
+
+**Definition of the two rank tests on tensor powers.**
 Adjoin the complementary space before tensoring, put \(E_r=(E\oplus(I-E))^{\otimes r}\), \(e_r=P_{\Omega^{\otimes r}}\), and take the direct sum
 \[
  \mathcal T_{r,D}(E)= K_D(E)^{\otimes r}\ \oplus\ K_{e_r}(E_r).

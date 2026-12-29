@@ -32,6 +32,7 @@ Use the real Hilbert–Schmidt inner product \((X,Y)=\operatorname{Re}\operatorn
 \]
 The bracket is a real inner product, even when \(\eta\) has a negative eigenvalue as a Hilbert–Schmidt operator.
 
+**Definition of the parent action.**
 The two response variables \(X,Y\) range independently over **all** complex \(m\)-by-\(m\) matrices.
 Put \(h=\operatorname{Re} X,\ k=\operatorname{Im} X\), the two Hermitian parts, and \(D(X)=\operatorname{Im}(P^{1/2}XP^{-1/2})\).
 Use the two possible adjoint choices \(X_+=X,\ X_-=X^*\).

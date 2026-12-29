@@ -26,6 +26,7 @@ These are separate inequalities in the two algebras.
 For \(A=T^*T\), with \(T\) a matrix polynomial of word length at most \(k\ge1\) in the individual algebras with common base coefficients, take \(n=1+\lfloor L/k\rfloor\) when \(L\ge k\).
 For \(A\) itself a positive affine sum take \(n=2L+1\).
 
+**Definition of the comparison scale and responses.**
 Write
 \[
  \begin{split}

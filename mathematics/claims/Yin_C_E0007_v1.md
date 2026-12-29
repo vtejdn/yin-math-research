@@ -26,6 +26,7 @@ The scalar connectivity hypothesis is
 The two nonzero inputs are essential, as in [C935 (3)](Yin_C_A0935_v1.md#a-torsion-free-group).
 If zero inputs were included, \(0,1\) would contradict the hypothesis in every example.
 
+**Definition of the lifts.**
 Use the following class \(\mathfrak W\) of lifts.
 Objects are finite lists of rectangular matrices at specified tensor powers, with affiliated entries and distinguished regular entries.
 A word acts on its domain by the following operations.
@@ -46,6 +47,7 @@ There is no total regular calculus with unrestricted bounded expectations as int
 
 ### Algebraic realization and observable supports
 
+**Definition of relative realization cost.**
 For \(T\in M_{b,a}(U_r)\) use the right module graph
 \(\Gamma_T=\{(x,Tx):x\in U_r^a\}\).
 Use the same letter for a finitely generated submodule and its range projection when taking traces or expectations.
@@ -64,6 +66,7 @@ There is no restriction on feedback, singular systems, polynomial degrees or rep
 In particular the price of an expectation is determined by the resulting graph when it is observed.
 Cost is finite exactly on the regular matrices, hence also on the division closure.
 
+**Definition of observations and support tests.**
 An observation \(P\) of \(T\) uses arbitrary free equations over \(R_N\), one constraint \((x,y)\in\Gamma_T\) and projection of the **entire** solution set onto \(n\) visible coordinates.
 It includes the graph, image and kernel.
 For a kernel the requirement is \(TP=0,\ I-ZT=P\), with \(P\) an orthogonal projection and \(Z\) affiliated.

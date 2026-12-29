@@ -25,6 +25,8 @@ Let \(U=L^0(M)\), \(D_U=\operatorname{Div}_{U} A_+\), \(D_M=\operatorname{Div}_{
 Division closures use scalar inverses existing in the indicated ambient ring.
 
 The positive words are orthonormal.
+
+**Definition of the letter ranks.**
 For \(f\in L^2(M)\) put \(\alpha_w=\tau(x_w^* f)\) and define
 \[
     H_i(f)=(\alpha_{u i v})_{u,v},\qquad
@@ -60,6 +62,7 @@ The other three algebras \(A_+,D_U,D_M\) still use just the unstarred \(x_i\).
 This permits, for instance, \(h_i=\sqrt2 p\) for the very same half-trace projection \(p\in B\) on every letter, when \(d\ge2\).
 Then \(x_i^*x_i=2p\) for every \(i\), precluding freeness of the generated factors.
 
+**Definition of the terminal projections and the cost per letter.**
 For an \(a\)-input, \(b\)-output matrix \(F\) of square-integrable entries in (3), take its full closed graph \(\Gamma_F\) on \(L^2(N)^a\).
 Let \(\Pi_i\) be the orthogonal projection retaining the vacuum and all reduced words **except** those with last block \(U_i^{-l}\), \(l\ge1\).
 Use rank \(d_D(E)=\operatorname{rk}((I-E)D^{(a+b)}E)\) of [E10 (1)](Yin_C_E0010_v1.md#displacement-of-an-observed-space).
@@ -327,7 +330,8 @@ On positive-word input vectors alone the commutators for this \(g\) vanish, sinc
 Such a partial test would give a false positive.
 
 **Duals, omitted subspaces and nonrecognizable coefficients.**
-In the boundedly invertible subfamily of (3) there are even normalized bounded duals
+Only the commutators are prescribed here, with no condition on the value at the vacuum.
+In the boundedly invertible subfamily of (3) we have bounded duals satisfying
 \[
             D_i=(I-\Pi_i)R_{x_i^{-1}}, \qquad
                    [x_j,D_i]=\delta_{ij}P_\Omega ,
@@ -335,7 +339,7 @@ In the boundedly invertible subfamily of (3) there are even normalized bounded d
 where \(R_b\) denotes right multiplication by \(b\).
 Indeed (5) gives the pairing \(\tau(x_i \xi x_i^{-1})=\tau(\xi)\).
 Compression to the cyclic space of the generated von Neumann algebra preserves these relations since it reduces left multiplication by the generators.
-No such normalization is assumed at a singular letter.
+No bounded dual is assumed at a singular letter.
 The actual test vectors in (7) and the graph core in (8) are essential to the proof.
 [The positive-trace omission of F84](Yin_C_F0084_v1.md#statement) gives a bounded projection outside division closure despite a rank-one test on a proper left module of arbitrarily large trace.
 [The raw Wick coefficients in F103](Yin_C_F0103_v1.md#statement) fail recognizability even for a bounded rational resolvent at nonzero \(q\).
