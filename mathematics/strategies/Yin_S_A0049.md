@@ -85,7 +85,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    Each relation with fixed affiliated right coefficients therefore persists under finitely many true word equalities and the original infinite orders.
    [C2334](../claims/Yin_C_A2334_v1.md#decision-reviewed-uniform-fractions) obtains a finite list for all weights and a uniform spectral count, computable for trivial right coefficients.
    In particular the divided residual of a fixed deficient square in C2013 requires unboundedly many products of geometric sums at any fixed number of commuting factors, even with the stated small rank tolerance for each term cap.
-   Test whether just two noncommuting factors preserve the relation space under nearby markings or can encode unbounded denominators on one fixed kernel.
+   [C2338](../claims/Yin_C_A2338_v1.md#decision-reviewed-two-directions) allows two noncommuting factors when the first directions are separated and satisfy a gap for simultaneous differences with a sum row.
+   It suffices that prescribed powers freely generate on every pair.
+   Each second direction must satisfy the common power condition (3) there for the conjugations by the fixed subgroup.
+   Test whether clearing the first differences with a small loss of rank can replace the gap in the modulus bound.
    [C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) shows that failure of A0002 already gives arbitrarily slow decay of \(tF_B(t)\) on single torsion-free amenable scalar squares with nonzero kernel, where \(F_B(t)\) counts positive singular values below \(e^{-t}\).
    The entire logarithm remains finite because each cut interval has summable cost.
    For the constant coefficient of a scalar kernel projection [C2204](../claims/Yin_C_A2204_v1.md#decision-reviewed-averaged-scalar) under the same hypothesis gives divergence of every positive moment of the absolute logarithm off zero.
