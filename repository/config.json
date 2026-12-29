@@ -168,7 +168,7 @@
     "U/You13/Yin": 2,
     "U/You61/Yin": 2,
     "U/dO14/Yin": 2,
-    "Yin_C_A": 2243,
+    "Yin_C_A": 2244,
     "Yin_C_F": 850,
     "Yin_C_G": 3,
     "Yin_J_A": 20,
@@ -177,7 +177,7 @@
     "Yin_L_A": 176,
     "Yin_L_F": 81,
     "Yin_L_G": 3,
-    "Yin_R_A": 2208,
+    "Yin_R_A": 2209,
     "Yin_R_F": 854,
     "Yin_R_G": 6,
     "Yin_S_A": 116,
@@ -290,7 +290,8 @@
     "U/Loi95/Yin": 2,
     "U/DR25/Yin": 2,
     "U/Sey80/Yin": 2,
-    "U/Oxl87/Yin": 2
+    "U/Oxl87/Yin": 2,
+    "U/DS24/Yin": 2
   },
   "repository": "yin-math-research",
   "repository_abbr": "YMR",

@@ -858,3 +858,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Oxl85 unaudited discovery overview](Oxl85/readme.md#unaudited-discovery-overview) | Independent triples as bases or cobases of connected nonbinary minors. |
 | [Oxl87 unaudited discovery overview](Oxl87/readme.md#unaudited-discovery-overview) | A four-point line or a whirl using a specified triple. |
 | [Oxl87/Yin_U001](Oxl87/Yin_U001.md#oxl87-u001) | Theorem (1.9) and the two bases in the rank-three whirl. |
+| [DS24 unaudited discovery overview](DS24/readme.md#unaudited-discovery-overview) | Return rates for nonsymmetric random walks and their abelian quotients. |
+| [DS24/Yin_U001](DS24/Yin_U001.md#ds24-u001) | Corollary 1.2 for centred walks of exponential moment with semigroup generation. |
