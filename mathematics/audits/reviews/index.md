@@ -2288,6 +2288,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2309](Yin_R_A2309_v1.md) | Small ranks and divisibility with two arbitrary first directions | [v1](Yin_R_A2309_v1.md) |
 | [Yin_R_A2310](Yin_R_A2310_v1.md) | Independent review of coordinate recovery from the slices of one zero product | [v1](Yin_R_A2310_v1.md) |
 | [Yin_R_A2312](Yin_R_A2312_v1.md) | Independent review of separation without a common normalizing power | [v1](Yin_R_A2312_v1.md) |
+| [Yin_R_A2313](Yin_R_A2313_v1.md) | Independent review of the two conjugacy tests for successive differences | [v1](Yin_R_A2313_v1.md) |
 | [Yin_R_A2311](Yin_R_A2311_v1.md) | Independent review of the entropy bound for a scaled Gram identity | [v1](Yin_R_A2311_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
