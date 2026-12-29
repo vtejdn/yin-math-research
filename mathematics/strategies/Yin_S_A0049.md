@@ -310,6 +310,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2369](../claims/Yin_C_A2369_v1.md#decision-reviewed-flag-prices) determines the exact prices for a free quotient given prices on the kernel.
    One use of a basis letter tests the total positive variation of the change in height along any one flag of subspaces, divided by the ambient width.
    The converse uses the angles between successive spaces and requires no extra charge.
+   For the entropy test of [C692](../claims/Yin_C_A0692_v1.md#statement), use all integral forms compressed to the same subspace.
+   [C2414](../claims/Yin_C_A2414_v1.md#decision-reviewed-weighted-differences) bounds a weighted product of determinants of positive operators and their pairwise differences.
+   For three positive operators the smallest of the six full determinants is at most half the determinant of their weighted sum when the three pairwise products of weights sum to one.
+   Apply this to a reduced basis in two coordinates and examine separately the case of a zero difference.
    An invariant height makes all free words available at zero cost, but finite positive prices on a basis can still charge for a long word.
    [C2372](../claims/Yin_C_A2372_v1.md#decision-reviewed-tensor-selection) turns any negative integral logarithm on \(J\) into losses of order at least \(\sqrt n\) per translation on \(J^n\) with scalar operations free.
    A single selfadjoint signed permutation of group elements between a zero-one matrix and its transpose suffices.

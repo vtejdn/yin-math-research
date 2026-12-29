@@ -2358,6 +2358,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2380](Yin_R_A2380_v1.md) | Independent review of subgroup solutions for systems of abelian fractions | [v1](Yin_R_A2380_v1.md) |
 | [Yin_R_A2382](Yin_R_A2382_v1.md) | Independent review of generalized inverse tests with subgroup coefficients | [v1](Yin_R_A2382_v1.md) |
 | [Yin_R_A2384](Yin_R_A2384_v1.md) | Finite coset support and the correction terms for the kernel projection | [v1](Yin_R_A2384_v1.md) |
+| [Yin_R_A2385](Yin_R_A2385_v1.md) | Independent review of the weighted determinant inequality and the three-operator bound | [v1](Yin_R_A2385_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
