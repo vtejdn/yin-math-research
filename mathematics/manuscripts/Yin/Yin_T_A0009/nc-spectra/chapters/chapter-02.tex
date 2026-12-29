@@ -34,6 +34,13 @@ A \emph{normalized Sylvester matrix rank} on $\cR$ is a function $r\colon\Mat(\c
 We denote by $\mathbb{P}(\cR)\subseteq\R^{\Mat(\cR)}$ the set of all normalized Sylvester matrix ranks on $\cR$, equipped with the pointwise topology and the pointwise partial order of Definition~\ref{def:pointwise-topology-order}.
 \end{definition}
 
+\begin{remark}\label{rem:sylvester-rank-kernel}
+For each $r\in\mathbb{P}(\cR)$, the set $\ker(r):=\{a\in\cR\mid r(a)=0\}$ is a proper two-sided ideal of $\cR$; one calls $r$ \emph{faithful} if $\ker(r)=\{0\}$ (see \cite[Sections~5.1 and~5.3]{JZ19} and \cite[Section~2.4]{JZLA20}).
+Moreover, $r(A)=0$ for a matrix $A\in\Mat(\cR)$ if and only if every entry of $A$ lies in $\ker(r)$, so $r$ induces a faithful normalized Sylvester matrix rank on the quotient ring $\cR/\ker(r)$.
+Conversely, pulling back a faithful normalized Sylvester matrix rank on $\cR/I$ along the quotient map $\cR\rightarrow\cR/I$ yields a rank in $\mathbb{P}(\cR)$ with kernel $I$.
+Hence a two-sided ideal $I$ of $\cR$ is of the form $\ker(r)$ for some $r\in\mathbb{P}(\cR)$ if and only if the quotient ring $\cR/I$ admits a faithful normalized Sylvester matrix rank (which in particular requires $I\neq\cR$).
+\end{remark}
+
 \begin{definition}\label{def:partial-permutation-preorders}
 Let $\cR$ be a unital associative ring.
 The \emph{partial-permutation preorders} $(\preceq_{\mathrm{r}}^0,\preceq_{\mathrm{c}}^0)$ on $\Mat(\cR)$ are defined as follows:
