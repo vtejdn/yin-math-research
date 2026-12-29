@@ -1,7 +1,7 @@
 \chapter{Noncommutative Algebraic Spaces}
 \label{ch:algebraic-spaces}
 
-\section{Partial-Permutation Bootstrap at Zero Scale}
+\section{Sylvester Matrix Ranks at Zero Scale}
 \label{sec:minimal-partial-permutation-bootstrap}
 
 \begin{definition}\label{def:exact-factorization-preorder}
@@ -68,7 +68,7 @@ Then $(\cR,s,\preceq_{\mathrm{r}}^0,\preceq_{\mathrm{c}}^0)$ is the smallest non
 for all matrices $A,B\in\Mat(\cR)$ with the same number of rows and with the same number of columns, respectively.
 \end{proposition}
 
-Before stating the bootstrap theorem, we record the identification of both spectra for the zero-scale noncommutative space $(\cR,0,\preceq_{\mathrm{r}}^{\mathrm{ex}},\preceq_{\mathrm{c}}^{\mathrm{ex}})$ given by Definition~\ref{def:exact-factorization-preorder}.
+We first record the identification of both spectra for the zero-scale noncommutative space $(\cR,0,\preceq_{\mathrm{r}}^{\mathrm{ex}},\preceq_{\mathrm{c}}^{\mathrm{ex}})$ given by Definition~\ref{def:exact-factorization-preorder}.
 
 \begin{theorem}[Zero-scale spectra and Sylvester matrix ranks]\label{thm:exact-spectrum-sylvester-ranks}
 Let $\cR$ be a unital associative ring.
@@ -88,7 +88,7 @@ gives an affine homeomorphism from $\mathbb{P}(\cR)$ onto $\Spec(\cR,0,\preceq_{
 \end{enumerate}
 \end{theorem}
 
-\begin{theorem}[Partial-permutation bootstrap at zero scale]\label{thm:minimal-partial-permutation-bootstrap}
+\begin{theorem}[Invariance of zero-scale spectra]\label{thm:minimal-partial-permutation-bootstrap}
 Let $\cR$ be a unital associative ring, and let $(\cR,0,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})$ be a zero-scale noncommutative space satisfying
 \[
  A\preceq_{\mathrm{r}}^0 B \implies A\preceq_{\mathrm{r}} B \implies A\preceq_{\mathrm{r}}^{\mathrm{ex}} B
@@ -125,6 +125,6 @@ For every unital complex algebra $\cA$, the quadruple $(\cA,0,\preceq_{\mathrm{r
 \end{corollary}
 
 \begin{remark}\label{rem:bootstrap-scale-one-contrast}
-The bootstrap in Theorem~\ref{thm:minimal-partial-permutation-bootstrap} is specific to zero scale.
+Theorem~\ref{thm:minimal-partial-permutation-bootstrap} is specific to zero scale.
 At unit scale $s=1$, any noncommutative space $(\cR,1,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})$ satisfying $(1\ \,1)\preceq_{\mathrm{r}} 1$ or $\binom{1}{1}\preceq_{\mathrm{c}} 1$ has $\Spec(\cR,1,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})=\varnothing$ and $\Spec_{\mathrm{tr}}(\cR,1,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})=\varnothing$; in particular, pairing $(\preceq_{\mathrm{r}}^{\mathrm{ex}},\preceq_{\mathrm{c}}^{\mathrm{ex}})$ with unit scale $s=1$ collapses both spectra to the empty set.
 \end{remark}
