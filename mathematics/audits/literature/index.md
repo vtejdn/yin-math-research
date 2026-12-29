@@ -868,3 +868,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [SS03 unaudited discovery overview](SS03/readme.md#unaudited-discovery-overview) | Algebraic regular neighbourhoods, JSJ decompositions, coends and commensurisers. |
 | [SS03/Yin_U001](SS03/Yin_U001.md#ss03-u001) | Ends of a pair and the splitting with a large commensuriser in Theorem 8.3. |
 | [SS05 unaudited discovery overview](SS05/readme.md#unaudited-discovery-overview) | The linear Burnside theorem, bounded exponent and the trace test for finiteness. |
+| [Epp03 unaudited discovery overview](Epp03/readme.md#unaudited-discovery-overview) | Disjoint primal and dual trees and the single boundary relation from the remaining edges. |
