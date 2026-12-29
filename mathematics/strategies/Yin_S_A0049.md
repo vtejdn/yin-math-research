@@ -231,7 +231,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    With the two unshifted guard rows retained, [C2243](../claims/Yin_C_A2243_v1.md#decision-reviewed-realized-tests) now excludes any replacements of those two markers by elements of infinite order.
    It gives nonnegative full logarithm and a uniform \(O(t^{1/6})\) small spectrum bound on the realized Gram matrix.
    For an arbitrary scalar circuit on one pair the bound before further calls is \(O(t^{1/(2k)})\) when the only determinant roots on the interval are endpoints with inverse pole orders at most \(k\ge1\).
-   Drop or change the guards before pursuing a divergent lift.
+   [C2249](../claims/Yin_C_A2249_v1.md#decision-reviewed-one-guard) requires only the guard \(f(1-f)\xi\) on the first input in the presence of the second interval equation.
+   It gives nonnegative logarithm and \(O(t^{1/8})\) small spectrum on the Gram matrix even for a feedback contraction mixing the coordinates in (7).
+   With the endpoint guard in the periodic marker, its two-call system has a uniform \(O(t^{1/3})\) bound before taking the Gram matrix.
+   Seek divergence only after removing or changing the remaining guards, taking account of the two kinds of feedback in (1) there.
    Even without the guards, [C2214](../claims/Yin_C_A2214_v1.md#decision-reviewed-marker-cost) excludes replacing those two elements by infinite-order elements of common height one with infinite-order quotient inside a vertex group.
    The integral interval equations alone then have nonnegative full logarithm even with no global real character.
    [C2232](../claims/Yin_C_A2232_v1.md#decision-reviewed-correlated-cost) gives the sharp cost for correlated equivariant substitutions with the stated coefficient commutations.
