@@ -35,4 +35,10 @@ The text immediately around the theorem attributes the combined result to Dunwoo
 I did not recheck those proofs.
 A search for corrections affecting this splitting statement turned up no specific objection.
 I could not inspect the separate errata at the old Michigan address.
+The authors give a [correction to the proof of Theorem 8.2 on pp. 145–146 of SS25](../../../literature/pdf/SS25.pdf#page=145).
+They require proper refinements for accessibility and weaken the assertion about conjugacy of an edge splitting.
+They explain why the next step of that proof still follows.
+I found no change to the statement of Theorem 8.3 there.
+The same appendix on pp. 143–145 identifies false statements elsewhere, including Theorems 10.8, 12.6, 13.15 and 14.11.
+For a splitting alternative with no commensuriser hypothesis see [SS25, Yin U001](../SS25/Yin_U001.md#ss25-u001).
 The passage from a cocycle to the coset cut and the implications of amenability for the splitting require separate arguments.

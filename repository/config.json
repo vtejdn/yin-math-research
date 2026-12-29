@@ -298,7 +298,8 @@
     "Yin_T_E": 5,
     "Yin_S_E": 7,
     "Yin_C_E": 10,
-    "Yin_R_E": 10
+    "Yin_R_E": 10,
+    "U/SS25/Yin": 2
   },
   "repository": "yin-math-research",
   "repository_abbr": "YMR",
