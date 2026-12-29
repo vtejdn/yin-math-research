@@ -132,6 +132,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2401](../claims/Yin_C_A2401_v1.md#decision-reviewed-two-nullities) obtains a gap on any torsion-free group satisfying the integral determinant sign.
    After zero rows and columns are removed, the logarithm dominates the sum of the two nullities divided by \(H^2\log(2H)\), up to an absolute factor, for \(H\) bounding all row and column sums of absolute coefficients.
    The trace estimate on a contraction uses all derivatives of a single integral polynomial on successive kernels with just one height cost for their common trajectory.
+   [C2416](../claims/Yin_C_A2416_v1.md#decision-reviewed-gram-area) uses the sign on \(G*\mathbb Z\) and the restriction of a height there, allowing torsion in \(G\).
+   Two independent square integrable elements with \(q=0\) have Gram determinant at least one, with equality only on integral bases of a pair of group elements.
+   For an element outside the integral group ring the squared rounding errors must sum to more than one even after omitting any one coefficient.
    [C2399](../claims/Yin_C_A2399_v1.md#decision-reviewed-relative-tails) treats abelian fractions with arbitrary affiliated right coefficients over a subgroup.
    A vanishing lower limit of \(t\,d_T(t)\) forces a finite coset sum whose coefficients use only integral abelian fractions of the subgroup acting on the original coefficients.
    Thus for trace-integrable values one can place the ring of C2396 on one side and abelian fractions of any overgroup on the other, with soficity needed only in the subgroup.

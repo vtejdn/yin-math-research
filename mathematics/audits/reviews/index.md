@@ -2363,6 +2363,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2381](Yin_R_A2381_v1.md#finding) | Closed faces of tensor products and the rank counterexamples | [v1](Yin_R_A2381_v1.md) |
 | [Yin_R_A2383](Yin_R_A2383_v1.md#finding) | Uniform approximation of formulas and recovery from ranked stalks | [v1](Yin_R_A2383_v1.md) |
 | [Yin_R_A2386](Yin_R_A2386_v1.md) | Independent review of the entropy estimate and the determinant sign with two shared inputs | [v1](Yin_R_A2386_v1.md) |
+| [Yin_R_A2388](Yin_R_A2388_v1.md) | Independent review of the Gram determinant bound and its equality cases | [v1](Yin_R_A2388_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
