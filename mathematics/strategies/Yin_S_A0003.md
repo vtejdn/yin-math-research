@@ -75,8 +75,10 @@ Focus strictly on discriminating tests applicable to barrier-bearing torsion-fre
    [C2220](../claims/Yin_C_A2220_v1.md#decision-reviewed-relative-fox) realizes every integral nullity on \(U\) after retracting a relative Fox matrix to \(U\times F_r\), even with permutation bases of the free kernel on restriction to \(U\) times each subgroup of rank below \(r\).
    The unretracted matrix is injective.
    Direct summands before retraction force finite columns to be dense and already miss a free tree.
-   Test whether compatibility of the bases over intersections can bound the dimension of equivariant homomorphisms from the abelianization.
-   Separate bases allow any fixed finite list of finitely generated infinite-index subgroups.
+   [C2228](../claims/Yin_C_A2228_v1.md#decision-reviewed-compatible-bases) still allows any input with common labels, two choices per label, exact composition and agreement on common basis elements.
+   An invariant random basis of the abelianization is impossible in this version and would force an integral inverse for the original input in C2220 by [C2226](../claims/Yin_C_A2226_v1.md#decision-reviewed-invariant-bases).
+   Set aside these basis tests.
+   For a fixed change of relators in C2228 (2), test quantization of the limiting logarithmic difference by comparing the actual and retracted regular representations.
    [C2201](../claims/Yin_C_A2201_v1.md#decision-reviewed-central-windows) uses just one occurrence of an infinite central letter in a fixed matrix.
    A0004 is equivalent to generation of its kernel on two consecutive heights over the universal base, or to computability in the halting oracle of the sum of the missing dimensions.
    Under failure each term can be computable in that oracle while the sum has degree \(0''\).

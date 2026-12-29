@@ -164,7 +164,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    For both torsion-free determinant questions [C2220](../claims/Yin_C_A2220_v1.md#decision-reviewed-relative-fox) suffices with the quotient of a relative Fox matrix of nonnegative full logarithm.
    Retraction preserves the arbitrary input logarithm exactly in the injective case and up to a size cost in general.
    A comparison must control the retraction even when the kernel is free with permutation bases on each of the indicated restrictions.
-   Test compatibility on subgroup intersections together with [S3](Yin_S_A0003.md#next-discriminating-step-and-decision-conditions).
+   [C2228](../claims/Yin_C_A2228_v1.md#decision-reviewed-compatible-bases) retains every singular scale up to bounded factors with just two choices per label and compatible changes on intersections.
+   In (2) there the regularized difference for one change of relators has a bounded sum before retraction.
+   Test whether one can control the sum after retraction by comparing the resolvents of those two presentations on the free kernel, allowing for the limiting atom.
+   An invariant random basis cannot supply the comparison by [C2226](../claims/Yin_C_A2226_v1.md#decision-reviewed-invariant-bases).
    If steps 1–3 stall on outer-disk Brown-measure or unbounded-size word-encoding barriers, reallocate directly to [Yin_S_A0109](Yin_S_A0109.md#route)–[Yin_S_A0112](Yin_S_A0112.md#route) and [Yin_S_A0099](Yin_S_A0099.md#route) rather than reopening the curtailed sub-branches below.
 
 ### Curtailed Sub-branches and Reconsideration Conditions
