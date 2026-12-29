@@ -1469,3 +1469,7 @@ Its [relative linear presentations](../claims/Yin_C_E0007_v1.md#algebraic-realiz
 [C2437](../claims/Yin_C_A2437_v1.md#relative-density-criteria) tests density of extreme ranks and of factorial traces while keeping the observations on a prescribed tuple fixed.
 [C2439](../claims/Yin_C_A2439_v1.md#testing-a-word-by-matrix-limits) relates word identities in groups of matrix limits to uniform bounds at prescribed spectral scales.
 [C2441](../claims/Yin_C_A2441_v1.md#a-uniform-centralizer) recovers countable rings as centralizers of two fixed expressions in a quotient of one group ring, with unique extension of all ranks.
+[C2442](../claims/Yin_C_A2442_v1.md#a-compact-test-space-from-three-vectors) recovers a unital operator space and tests for a product using contractions of one Banach space with three marked vectors.
+[C2444](../claims/Yin_C_A2444_v1.md#two-generators-and-a-single-defect) detects multiplicativity on a separable unital operator algebra by one square after tensoring with a fixed uniformly hyperfinite algebra.
+[C2445](../claims/Yin_C_A2445_v1.md#a-trace-gap-and-a-rank-gap) separates three tracial faces from finite matrix models by a single integral sum of squares in two unitary variables.
+[C2446](../claims/Yin_C_A2446_v1.md#one-list-of-equations) compresses countably many unitaries to two while preserving the joint trace and rank comparisons.
