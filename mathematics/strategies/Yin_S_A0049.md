@@ -206,6 +206,8 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2324](../claims/Yin_C_A2324_v1.md#decision-reviewed-conditional-threshold) forces one of the two stacks of corresponding adjoints across layers to have divergent negative logarithm.
    [C2327](../claims/Yin_C_A2327_v1.md#decision-reviewed-sharp-intervals) retains the full log discrepancy using only the excess above one of the sum of the two conditional small probabilities at common product levels.
    Thus the strict symmetric threshold \(1/2\) holds and is optimal in tracial states.
+   [C2335](../claims/Yin_C_A2335_v1.md#decision-reviewed-local-intervals) bounds the integrated excess of the free sum tail over the conditional test on any moving interval by a constant times the total individual mass below its initial cutoff.
+   When this mass is comparable to the tail, a fixed proportional shortfall in the conditional test forces power decay.
    [C2329](../claims/Yin_C_A2329_v1.md#decision-reviewed-all-restriction-moments) rules out a test of the free sum over a diffuse subgroup by any collection of finite logarithmic moments of the individual restrictions, even allowing a different subspace at each threshold and arbitrarily fast decay of the dimension deficit.
    The example uses measurable coefficients.
    For group-ring inputs test whether the conditional excess in C2327 is compatible with the finite translations above.
