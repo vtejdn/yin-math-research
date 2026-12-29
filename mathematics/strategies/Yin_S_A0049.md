@@ -188,7 +188,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2322](../claims/Yin_C_A2322_v1.md#decision-reviewed-partial-translations) tests the translates by inner products and the absence of eigenvectors in every partial translation.
    Failure gives a uniform power estimate for fixed finite data.
    For real data in C2319, each projection onto a signed four-term factor must be one-dimensional.
-   Try to use the simultaneous module in C2322 to compare the tests for different factors or rotations of the same matrix.
+   [C2324](../claims/Yin_C_A2324_v1.md#decision-reviewed-conditional-threshold) forces one of the two stacks of corresponding adjoints across layers to have divergent negative logarithm.
+   For products compared only in law, the conditional small probabilities on common product levels must overlap, with one exceeding any fixed threshold below \(1/2\).
+   Test the strict endpoint by the logarithm of the sum of the two positive operators free over the product algebra.
    [C2246](../claims/Yin_C_A2246_v1.md#decision-reviewed-series-identities) compares affiliated identities with Novikov series using an invariant random order compatible with a homogeneous quasimorphism.
    A nonunit modulus in the scaling equation forces the least height of the product of the two \(n\)-th powers to grow at least quadratically, and exponentially for inverses of \(1-g\) with \(\phi(g)\ne0\).
    The stated commuting abelian denominators permit transfer of the identity to series even without an order.
