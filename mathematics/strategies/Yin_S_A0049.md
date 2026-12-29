@@ -216,7 +216,11 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    Even a uniform power estimate with additive error \(O(p^{-N-2})\) holds throughout.
    The two marked elements used for the guard still have order \(p\).
    This rules out replacing torsion-freeness by excluding any fixed finite list of primes, even with exact local multiplication and a finite limiting logarithm.
-   [C2214](../claims/Yin_C_A2214_v1.md#decision-reviewed-marker-cost) excludes replacing those two elements by infinite-order elements of common height one with infinite-order quotient inside a vertex group.
+   With the two unshifted guard rows retained, [C2243](../claims/Yin_C_A2243_v1.md#decision-reviewed-realized-tests) now excludes any replacements of those two markers by elements of infinite order.
+   It gives nonnegative full logarithm and a uniform \(O(t^{1/6})\) small spectrum bound on the realized Gram matrix.
+   For an arbitrary scalar circuit on one pair the bound before further calls is \(O(t^{1/(2k)})\) when the only determinant roots on the interval are endpoints with inverse pole orders at most \(k\ge1\).
+   Drop or change the guards before pursuing a divergent lift.
+   Even without the guards, [C2214](../claims/Yin_C_A2214_v1.md#decision-reviewed-marker-cost) excludes replacing those two elements by infinite-order elements of common height one with infinite-order quotient inside a vertex group.
    The integral interval equations alone then have nonnegative full logarithm even with no global real character.
    [C2232](../claims/Yin_C_A2232_v1.md#decision-reviewed-correlated-cost) gives the sharp cost for correlated equivariant substitutions with the stated coefficient commutations.
    After the integral pivots each call gains the mean of \(-\log\max(t,1-t)\) at every positive regularization.
