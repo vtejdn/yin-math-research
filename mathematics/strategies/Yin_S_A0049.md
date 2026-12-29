@@ -88,7 +88,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2338](../claims/Yin_C_A2338_v1.md#decision-reviewed-two-directions) allows two noncommuting factors when the first directions are separated and satisfy a gap for simultaneous differences with a sum row.
    It suffices that prescribed powers freely generate on every pair.
    Each second direction must satisfy the common power condition (3) there for the conjugations by the fixed subgroup.
-   Test whether clearing the first differences with a small loss of rank can replace the gap in the modulus bound.
+   [C2340](../claims/Yin_C_A2340_v1.md#decision-reviewed-small-rank-divisibility) drops both requirements on the first directions in the modulus bound when at most two occur per row.
+   At an amenable limit one can clear all first differences with arbitrarily small loss of rank.
+   This also works for more first directions when their subgroup stays amenable at every limit, in which case there is no common power condition on the second directions.
+   Test the remaining cases of three first directions, especially a commuting pair with one free neighbor, and the effect of changes of scale under conjugation by the fixed subgroup.
    [C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) shows that failure of A0002 already gives arbitrarily slow decay of \(tF_B(t)\) on single torsion-free amenable scalar squares with nonzero kernel, where \(F_B(t)\) counts positive singular values below \(e^{-t}\).
    The entire logarithm remains finite because each cut interval has summable cost.
    For the constant coefficient of a scalar kernel projection [C2204](../claims/Yin_C_A2204_v1.md#decision-reviewed-averaged-scalar) under the same hypothesis gives divergence of every positive moment of the absolute logarithm off zero.
@@ -221,7 +224,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2339](../claims/Yin_C_A2339_v1.md#decision-reviewed-critical-angles) gives the sharp lower bound \(\log r/\log 2\) for the upper limit of \(T F_{P_0}(T)\) at multiplier \(r>1\).
    Equality forces full singular counts on the scale \(1/T\) for the product of the two small input projections in layer zero and negligible counts in layer one at every threshold \(e^{-\theta T}\), \(0<\theta<1\).
    The example uses smooth circle functions with infinite Fourier series.
-   Test whether finite support forbids the equal factors in this example under separate automorphisms.
+   [C2341](../claims/Yin_C_A2341_v1.md#decision-reviewed-strict-gram-test) rules out identical initial normal factors of finite support under separate group automorphisms.
+   For an injective factor \(A\) in \(AA^*=\lambda\alpha(A)\beta(A)^*\) with \(|\lambda|>1\), neither the two input Grams nor the two output Grams of the transported factors can commute.
+   Test whether one can iterate the product identity without commuting the two middle factors.
    [C2246](../claims/Yin_C_A2246_v1.md#decision-reviewed-series-identities) compares affiliated identities with Novikov series using an invariant random order compatible with a homogeneous quasimorphism.
    A nonunit modulus in the scaling equation forces the least height of the product of the two \(n\)-th powers to grow at least quadratically, and exponentially for inverses of \(1-g\) with \(\phi(g)\ne0\).
    The stated commuting abelian denominators permit transfer of the identity to series even without an order.
