@@ -254,7 +254,11 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2356](../claims/Yin_C_A2356_v1.md#decision-reviewed-iterated-cost) carries a bound for integral linear circuits through a graph of groups when the vertex groups embed in one group and each edge is detected by infinite orbits there.
    The price of each earlier operation enters once, even with repeated use of its outputs.
    For instance determinant signs on finite powers suffice for a bound on doubles over intersections of equalizers, including retracts.
-   Apply the iteration to graph products by enlarging earlier vertices at the sites outside a link.
+   [C2359](../claims/Yin_C_A2359_v1.md#decision-reviewed-graph-products) obtains individual determinant class for arbitrary graph products assuming determinant signs on the finite products of vertex groups with repetitions.
+   A linear circuit pays \((m+n)(\log 2)/2\) for an integral \(m\)-by-\(n\) gate at a vertex outside a chosen clique and nothing for arbitrary integral gates on the clique.
+   The estimate survives the stated actions, including the passage through a quotient with Følner sets.
+   This bounds the loss by the width of the computations in vertex groups, which can still grow with fixed group-ring support.
+   Test whether an obstruction to bounded width in the vertices can instead force transport of the loss through a smaller number of group labels.
    [C2246](../claims/Yin_C_A2246_v1.md#decision-reviewed-series-identities) compares affiliated identities with Novikov series using an invariant random order compatible with a homogeneous quasimorphism.
    A nonunit modulus in the scaling equation forces the least height of the product of the two \(n\)-th powers to grow at least quadratically, and exponentially for inverses of \(1-g\) with \(\phi(g)\ne0\).
    The stated commuting abelian denominators permit transfer of the identity to series even without an order.
