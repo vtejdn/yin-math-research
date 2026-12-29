@@ -132,6 +132,8 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2314](../claims/Yin_C_A2314_v1.md#decision-reviewed-two-conjugates) realizes the exact dyadic recursion and a product of two commutators with the same positive operator under either failure.
    The two conjugating letters can generate a restricted wreath product.
    The signed chain there satisfies the endpoint criterion with arbitrarily small trace ratio, but its Fourier support need not be finite.
+   [C2316](../claims/Yin_C_A2316_v1.md#decision-reviewed-amenable-series) uses the original lamp sites and actual inverses after adjoining free copies.
+   Under failure of A0002 an element with doubly exponentially decreasing dyadic Fourier coefficients on an amenable subgroup has divergent logarithmic integral and lies in the division closure of a finitely generated torsion-free overgroup.
    Determine which periods of the product of the two automorphisms in step 2 can preserve this order of logarithmic tail.
    Give the next direct divergence test to the one-sided spectral intervals in step 2.
 2. **Counterexample realization versus exclusion on period-six scalar-commutation fractions and descending positive-Gram conjugate-intersection chains (`C1922`, `C1959`–`C1962`, `C2030`, `C2074`–`C2100`, `C2113`, `C2171 v2`).**

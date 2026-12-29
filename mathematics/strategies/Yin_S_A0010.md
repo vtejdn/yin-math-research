@@ -108,6 +108,10 @@ By [C2299](../claims/Yin_C_A2299_v1.md#decision-reviewed-two-parameters) the dya
 By [C2300](../claims/Yin_C_A2300_v1.md#decision-reviewed-limiting-heights) these pairs must leave every fixed algebraic curve, even if the group and labels vary.
 A single real slot always has a positive error bound for each fixed expression.
 Look for an obstruction using the fixed unitary or an obstruction to that real divergence locus on torsion-free amenable groups.
+[C2316](../claims/Yin_C_A2316_v1.md#decision-reviewed-amenable-series) gives a different test in the simultaneous rank and coefficient sum closure of the rational group ring.
+Under failure even a selfadjoint series with doubly exponentially decreasing dyadic coefficients gives divergent logarithmic loss.
+It is rational in a torsion-free overgroup and cannot lie in the complex regular closure of the amenable subgroup.
+Test whether the regularity of such a series can be detected from its finite height components and its overgroup expression.
 [C2213](../claims/Yin_C_A2213_v1.md#decision-reviewed-centralizer-support) requires just one translating element and commuting translates for the support test.
 Under failure no amenable torsion-free enlargement of the same word problem degree need recover their join by a finite regular expression.
 With all auxiliary coefficients allowed in a larger finite factor, [C2290](../claims/Yin_C_A2290_v1.md#decision-reviewed-projection-delays) instead tests how many translates must be available to each Fourier coefficient.
