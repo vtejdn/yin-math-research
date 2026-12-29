@@ -322,7 +322,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2415](../claims/Yin_C_A2415_v1.md#decision-reviewed-two-shared-inputs) proves the entropy estimate on two coordinates for every height under the determinant sign and integral ranks over the algebraic numbers.
    If a difference vanishes, a unimodular change gives the graph of a unitary, and integer polynomials after a circle automorphism give the required constant.
    This yields the determinant sign for stacks on any free product of such factors with arbitrary private coordinates and at most two common inputs.
-   Test higher dimensions by projecting to a quotient along a short lattice vector.
+   [C2421](../claims/Yin_C_A2421_v1.md#decision-reviewed-five-coordinates) proves the entropy inequality up to five coordinates under the same hypotheses, testing only rational scalar intersections.
+   In a nearly minimizing metric the quotient along a short vector contributes at least \(-\log(1-r/n)\) up to vanishing error at rank \(r<n\).
+   This gives the sign for two factors with at most five common inputs, including the remaining logarithmic contribution of each private matrix after its image height is subtracted.
+   For larger widths test the angle loss beyond the scalar Jensen bound and the possibility that a quotient no longer satisfies the rational intersection test.
    An invariant height makes all free words available at zero cost, but finite positive prices on a basis can still charge for a long word.
    [C2372](../claims/Yin_C_A2372_v1.md#decision-reviewed-tensor-selection) turns any negative integral logarithm on \(J\) into losses of order at least \(\sqrt n\) per translation on \(J^n\) with scalar operations free.
    A single selfadjoint signed permutation of group elements between a zero-one matrix and its transpose suffices.
