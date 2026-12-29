@@ -867,3 +867,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Bow02/Yin_U001](Bow02/Yin_U001.md#bow02-u001) | Self-commensurating subgroups, coends and the two alternatives of Proposition 14.3. |
 | [SS03 unaudited discovery overview](SS03/readme.md#unaudited-discovery-overview) | Algebraic regular neighbourhoods, JSJ decompositions, coends and commensurisers. |
 | [SS03/Yin_U001](SS03/Yin_U001.md#ss03-u001) | Ends of a pair and the splitting with a large commensuriser in Theorem 8.3. |
+| [SS05 unaudited discovery overview](SS05/readme.md#unaudited-discovery-overview) | The linear Burnside theorem, bounded exponent and the trace test for finiteness. |
