@@ -14,7 +14,7 @@ for all integers $p,n,m\ge 0$, all $A\in M_{p,n}(\cA)$, and all $B\in M_{n,m}(\c
 
 \begin{example}\label{ex:missing-partial-permutation-bound}
 On $\cA=\C$, set $c_0:=c_1:=1$ and $c_p:=100$ for every integer $p\ge 2$, and define a matrix-normed space structure on $\C$ by setting $\|A\|:=c_p c_n^{-1}\|A\|_2$ for $A\in M_{p,n}(\C)$ when $p,n\ge 1$ (where $\|A\|_2$ denotes the Euclidean operator norm of $A\colon\C^n\rightarrow\C^p$) and $\|A\|:=0$ when $p=0$ or $n=0$.
-Then $\|1\|=1$ and $\|AB\|\le\|A\|\,\|B\|$ for all compatible matrix products, yet the partial permutation matrix $\Pi:=\binom{1}{0}\in M_{2,1}(\C)$ satisfies $\|\Pi\|=100>1$, violating the partial-permutation contractivity axiom of Definition~\ref{def:matrix-normed-algebra}.
+Then $\|1\|=1$ and $\|AB\|\le\|A\|\,\|B\|$ for all compatible matrix products, yet the partial permutation matrix $\Pi:=\binom{1}{0}\in M_{2,1}(\C)$ satisfies $\|\Pi\|=100>1$, violating the condition $\|\Pi\|\le 1$ of Definition~\ref{def:matrix-normed-algebra}.
 Under the preorders $A\preceq_{\mathrm{r}} B\iff \|YA\|\le\|YB\|$ ($\forall q,Y$) and $A\preceq_{\mathrm{c}} B\iff \|AX\|\le\|BX\|$ ($\forall m,X$), axiom~\textup{(iii-c)} of Definition~\ref{def:noncommutative-space} fails since $\|\Pi\|=100>1=\|I_1\|$; moreover, even if axioms~\textup{(iii-r)} and \textup{(iii-c)} are omitted, the identities $\bigl\|\binom{\lambda}{0}X\bigr\|=\|(100\lambda)X\|$ and $\|Y(\lambda\ \,0)\|=\|Y(\lambda/100)\|$ ($\lambda\in\C$) force any function $V\colon\Mat(\C)\rightarrow\R$ satisfying Definition~\ref{def:tracial-valuation} relative to $(\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})$ to satisfy $V(100\lambda)=V(\lambda)$, which collapses the set of such tracial valuations on $\C$ to the empty set.
 \end{example}
 
@@ -57,7 +57,7 @@ for all such $A,B\in\Mat(\cA)$.
 We refer to $(\cA,1,\preceq_{\mathrm{r}}^{\mathrm{nm}},\preceq_{\mathrm{c}}^{\mathrm{nm}})$ as the \emph{stabilized multiplier-norm space} associated with the matrix-normed algebra $\cA$.
 
 \begin{example}\label{ex:missing-direct-sum-stabilization}
-Inside $M_{3,3}(\C)$ equipped with the Euclidean operator matrix norms on $M_{p,n}(M_{3,3}(\C))\cong M_{3p,3n}(\C)$, let $\cA:=\operatorname{span}_{\C}\{I_3,E_{12},E_{13}\}$, where $E_{ij}\in M_{3,3}(\C)$ denote the standard matrix units; equipped with the restricted matrix norms, $\cA$ is a three-dimensional non-selfadjoint matrix-normed algebra.
+Inside $M_{3,3}(\C)$ equipped with the Euclidean operator norms on $M_{p,n}(M_{3,3}(\C))\cong M_{3p,3n}(\C)$, let $\cA:=\operatorname{span}_{\C}\{I_3,E_{12},E_{13}\}$, where $E_{ij}\in M_{3,3}(\C)$ denote the standard matrix units; equipped with the restricted matrix norms, $\cA$ is a three-dimensional non-selfadjoint matrix-normed algebra.
 For every integer $m\ge 0$ and every $X=(a_1 I_3+b_1 E_{12}+c_1 E_{13},\dots,a_m I_3+b_m E_{12}+c_m E_{13})\in M_{1,m}(\cA)$, one has $E_{13}X=(a_1 E_{13},\dots,a_m E_{13})$ and $E_{12}X=(a_1 E_{12},\dots,a_m E_{12})$, both of norm $\bigl(\sum_{j=1}^m |a_j|^2\bigr)^{1/2}$.
 Thus the unstabilized column comparison $\|AX\|\le\|BX\|$ (for all $m\ge 0$ and $X\in M_{n,m}(\cA)$) declares $E_{13}$ and $E_{12}$ equivalent at $n=1$; yet for $X:=\binom{I_3}{I_3}\in M_{2,1}(\cA)$ one has
 \[
