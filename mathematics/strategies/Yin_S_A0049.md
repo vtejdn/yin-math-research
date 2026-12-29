@@ -281,7 +281,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2266](../claims/Yin_C_A2266_v1.md#decision-reviewed-distant-commutations) supplies torsion-free virtually nilpotent pairs passing all free tests through \(2L+1\) powers while an arbitrary subset of \([L,2L]\) records commutation of one letter with its translates by powers of the product.
    [C2267](../claims/Yin_C_A2267_v1.md#decision-reviewed-rank-stability) reads these commutations on random intervals in a common coefficient group.
    Under failure the difference of the limiting logarithmic slopes has order \(1/L\) for the full set of commutations.
-   Test whether one can instead fix the kernel and transfer a discrepancy of the positive logarithms through the bit equations.
+   [C2270](../claims/Yin_C_A2270_v1.md#decision-reviewed-spectral-scales) gives a fixed discrepancy even with a common kernel and with two virtually nilpotent choices for the varying direct factor.
+   A bounded projection of trace one half suffices for the operator version, while the integral version uses the failure hypothesis and separates out a possible fixed pivot of logarithm \(-\infty\).
+   The discrepancy occurs at singular scales exponential in \(-L\) with the changing power, or doubly exponential with fixed labels.
+   Test whether the same phenomenon can occur with integral coefficients without using a projection of trace one half.
    Check which substitutions preserve a nonzero fixed translation while killing the other word.
    Test the remaining pairs for such orders, including affine actions as in (1) there, before seeking a singular target.
    [C2240](../claims/Yin_C_A2240_v1.md#decision-reviewed-logarithm-shifts) gives the circuit comparison with a sharp general logarithmic shift of order \(N^{-2}\) under a height test on words through length \(4N\).
