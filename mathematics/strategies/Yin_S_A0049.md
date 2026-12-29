@@ -142,6 +142,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2407](../claims/Yin_C_A2407_v1.md#decision-reviewed-module-recovery) makes the subgroup coefficients themselves unknown, with no bound on their norms or expression lengths.
    The image on affiliated subgroup columns is closed in measure.
    For abelian fractions the subgroup kernel has a finite system over the subgroup, and under subgroup logarithmic bounds and a rank denominator a uniform spectral tolerance forces exact solvability.
+   [C2410](../claims/Yin_C_A2410_v1.md#decision-reviewed-subgroup-inverse) applies this to \(CAA^*=A^*\), with arbitrary affiliated coefficients on a possibly different subgroup in each row before the translated abelian fractions.
+   Under the determinant sign and a rank denominator on these subgroups, a single spectral error test at inverse polynomial scale in the integral height \(h\) gives \(\mathcal P_G(A)\ge-K\log(2h)\).
+   More generally the subgroup tests require integral matrices of bounded size and coefficient sum \(O(h)\), even though the residual contains two copies of \(A\).
    Test whether an ideal of the required size persists over more general solvable kernels.
    Test the commuting pair with one free neighbor for fixed affiliated coefficients and changes of scale on both sides.
    [C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) shows that failure of A0002 already gives arbitrarily slow decay of \(tF_B(t)\) on single torsion-free amenable scalar squares with nonzero kernel, where \(F_B(t)\) counts positive singular values below \(e^{-t}\).

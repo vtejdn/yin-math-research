@@ -2356,6 +2356,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2377](Yin_R_A2377_v1.md#finding) | Division rings over the integer rank space and rational stalks on the support of a measure | [v1](Yin_R_A2377_v1.md) |
 | [Yin_R_A2378](Yin_R_A2378_v1.md#finding) | Independent review of the matching trace and rank faces | [v1](Yin_R_A2378_v1.md) |
 | [Yin_R_A2380](Yin_R_A2380_v1.md) | Independent review of subgroup solutions for systems of abelian fractions | [v1](Yin_R_A2380_v1.md) |
+| [Yin_R_A2382](Yin_R_A2382_v1.md) | Independent review of generalized inverse tests with subgroup coefficients | [v1](Yin_R_A2382_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
