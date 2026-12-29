@@ -149,6 +149,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2434](../claims/Yin_C_A2434_v1.md#decision-reviewed-cosine-coordinates) recovers a diagonal matrix of \(g_j+g_j^{-1}\) in the original coordinates by a Chebyshev polynomial of computable degree depending only on the size.
    The pure point subspace is coordinate.
    For commuting inputs a further common multiple and a change of group labels make these values central on blocks, with an abelian normal subgroup and conjugation by signs.
+   [C2438](../claims/Yin_C_A2438_v1.md#decision-reviewed-finite-images) gives the sign when infinitely many Gram powers use boundedly many moving cosets of selected subgroups which can be made finite while separating arbitrary finite sets.
+   One virtually abelian subgroup also gives a finite test on the original powers with stable first kernel.
+   This proves the sign for all integral matrix polynomials in commuting selfadjoint integral matrices when each has a nonconstant real polynomial taking an integral matrix value of norm at most two, even with independent sofic coefficients.
    [C2399](../claims/Yin_C_A2399_v1.md#decision-reviewed-relative-tails) treats abelian fractions with arbitrary affiliated right coefficients over a subgroup.
    A vanishing lower limit of \(t\,d_T(t)\) forces a finite coset sum whose coefficients use only integral abelian fractions of the subgroup acting on the original coefficients.
    Thus for trace-integrable values one can place the ring of C2396 on one side and abelian fractions of any overgroup on the other, with soficity needed only in the subgroup.

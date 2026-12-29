@@ -2382,6 +2382,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2404](Yin_R_A2404_v1.md) | Independent review of the determinant sign through five coordinates for any number of factors | [v1](Yin_R_A2404_v1.md) |
 | [Yin_R_A2406](Yin_R_A2406_v1.md) | Independent review of the Chebyshev diagonal form and simultaneous transport | [v1](Yin_R_A2406_v1.md) |
 | [Yin_R_A2407](Yin_R_A2407_v1.md) | The half-rank bound for residual stacks on free factors | [v1](Yin_R_A2407_v1.md) |
+| [Yin_R_A2410](Yin_R_A2410_v1.md) | Independent review of determinant signs from finite subgroup images | [v1](Yin_R_A2410_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
