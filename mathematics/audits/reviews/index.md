@@ -2327,6 +2327,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2347](Yin_R_A2347_v1.md#finding) | Independent review of automatic bilinearity of the polarized Bloch envelope | [v1](Yin_R_A2347_v1.md) |
 | [Yin_R_A2348](Yin_R_A2348_v1.md#finding) | Independent review of associative matrix probe families | [v1](Yin_R_A2348_v1.md) |
 | [Yin_R_A2350](Yin_R_A2350_v1.md#finding) | Independent review of C2379 v2 and the scope of probe preservation | [v1](Yin_R_A2350_v1.md) |
+| [Yin_R_A2351](Yin_R_A2351_v1.md) | Independent review of concentration for sparse tensor selections | [v1](Yin_R_A2351_v1.md) |
 | [Yin_R_A2352](Yin_R_A2352_v1.md#finding) | Independent review of reconstruction on the visible points | [v1](Yin_R_A2352_v1.md) |
 | [Yin_R_A2353](Yin_R_A2353_v1.md) | Independent review of prime-field configurations in a tensor cube | [v1](Yin_R_A2353_v1.md) |
 | [Yin_R_A2355](Yin_R_A2355_v1.md) | Independent review of integral column presentations by one signed convolution | [v1](Yin_R_A2355_v1.md) |
