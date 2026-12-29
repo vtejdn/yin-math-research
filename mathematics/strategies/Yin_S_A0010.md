@@ -114,7 +114,10 @@ Look for an effective bound on this subclass using exact finite solutions, allow
 [C2223](../claims/Yin_C_A2223_v1.md#decision-reviewed-prescribed-products) excludes binary representations of the column dependencies of every nonzero scalar zero divisor, with no minimum support hypothesis.
 In each component any prescribed pair extends to a four-point line after finite contraction.
 On those four sites every function of sum zero is one pointwise product of a finite output and a conjugated finite orthogonal relation.
-Test whether disjoint translates force a positive density of losses in reduction modulo two among the maximal minors.
+[C2225](../claims/Yin_C_A2225_v1.md#decision-reviewed-minor-dispersion) proves linear rank loss modulo two on all but an exponentially small fraction of nonzero maximal minors for integral coefficients, both for uniform sampling and for squared volume.
+In fields without \(\sqrt{-3}\) it also gives a positive per-site gap between the entropy of squared volume and the logarithm of the number of such minors, and another between that count bound and the logarithmic determinant after the minimum minor cost.
+The estimates have effective positive constants for an individual integer input given group word tests.
+A test of the full rectangular rank modulo two must also bound how many exceptional bases can carry that rank.
 Test upper determinant bounds for least-support zero divisors and for denominators chosen among the finite vectors in the same graph.
 Compare them with \(-a\log a+a/172800\) and with the least absolute norms of nonzero maximal minors on Følner sets.
 The [index-two approach](Yin_S_A0115.md#route) is paused because the [right ideal descent](../ledger/Yin_L_A0173_v3.md#how-far-the-anti-invariant-height-descends) removes the initial Laurent degree without controlling the next witness.
