@@ -1,4 +1,4 @@
-% Responsible local source: Yin_C_A1281_v2 (Theorem 1).
+% Responsible local sources: Yin_C_A1281_v2 (Theorem 1) and Yin_C_A2395_v1 (Theorem 1, Clause 3).
 \section{Proof of the main theorem}\label{sec:main-theorem}
 
 We now specialize the framework of Section~\ref{sec:bloch-envelopes} to the state space of a unital $C^*$-algebra and prove Theorem~\ref{thm:main}, followed by its specialization to commutative $C^*$-algebras.
@@ -31,7 +31,7 @@ Then $S(\cA)$ is a compact convex space, every $\Phi\in S_2(\cA)$ defines a cont
  \gamma_\Phi^\#(\Gamma(a))=\Phi(a)
  \qquad(a\in\cA),
 \end{equation}
-and $\cG(\cA)$ contains every constant map $\gamma_\varphi$ ($\varphi\in S(\cA)$).
+and $\cG(\cA)$ is unitarily invariant and contains every constant map $\gamma_\varphi$ ($\varphi\in S(\cA)$).
 \end{lemma}
 
 \begin{proof}
@@ -40,6 +40,7 @@ Let $\Phi\in S_2(\cA)$.
 For any $a\in\cA_+$, the diagonal matrix $\operatorname{diag}(a,0)$ belongs to $M_2(\cA)_+$, so $\Phi_2(\operatorname{diag}(a,0))=\operatorname{diag}(\Phi(a),0)\in M_4(\C)_+$ and thus $\Phi(a)\in M_2(\C)_+$.
 Hence for every $\rho\in B^3$, we have $\gamma_\Phi(\rho)(a)=\Tr_2(\rho^{1/2}\Phi(a)\rho^{1/2})\ge 0$ and $\gamma_\Phi(\rho)(1)=\Tr_2(\rho)=1$, so $\gamma_\Phi(\rho)\in S(\cA)$.
 Since $\rho\mapsto\Tr_2(\rho\,\Phi(a))$ is continuous and affine on $B^3$ for each $a\in\cA$, it follows that $\gamma_\Phi\in\Aff(B^3,S(\cA))$, and Lemma~\ref{lem:bloch-pullback} yields \eqref{eq:probe-pullback-is-phi}.
+Moreover, for every $U\in U(2)$, the map $\Phi_U(a):=U^*\Phi(a)U$ ($a\in\cA$) satisfies $\Phi_U(1)=I_2$ and $(\Phi_U)_2(A)=\operatorname{diag}(U,U)^*\Phi_2(A)\operatorname{diag}(U,U)\in M_4(\C)_+$ for all $A\in M_2(\cA)_+$, so $\Phi_U\in S_2(\cA)$ and $(\gamma_\Phi)_U=\gamma_{\Phi_U}\in\cG(\cA)$, showing that $\cG(\cA)$ is unitarily invariant.
 
 Finally, for any state $\varphi\in S(\cA)$, define $\Phi_\varphi\colon\cA\rightarrow M_2(\C)$ by $\Phi_\varphi(a):=\varphi(a)I_2$.
 Then $\Phi_\varphi(1)=I_2$, and for any $D=(d_{pq})_{p,q=1}^2\in M_2(\cA)$ and any vector $\xi=(u_{1,1},u_{1,2},u_{2,1},u_{2,2})^{\mathsf{T}}\in\C^4$,
@@ -91,35 +92,35 @@ Because $\Gamma(\cA_{\mathrm{sa}})$ is closed in $\Aff_{\R}(S(\cA))$, we conclud
 We now have all ingredients in place to prove our main theorem.
 
 \begin{proof}[Proof of Theorem~\ref{thm:main}]
-Let $a\in\cA$.
-We first establish that $\cQ_{\cG(\cA)}(\Gamma(a))$ exists and equals $\Gamma(a^*a)$.
-
-For the upper bound $\Gamma(a^*a)\in\cU_{\cG(\cA)}(\Gamma(a))$, let $\Phi\in S_2(\cA)$.
-Since
+First, for every $\Phi\in S_2(\cA)$ and $x\in\cA$, the matrix
 \[
- \begin{pmatrix}1&a\\a^*&a^*a\end{pmatrix}
- =\begin{pmatrix}1&a\\0&0\end{pmatrix}^*\begin{pmatrix}1&a\\0&0\end{pmatrix}\in M_2(\cA)_+,
+ \begin{pmatrix}1&x\\x^*&x^*x\end{pmatrix}
+ =\begin{pmatrix}1&x\\0&0\end{pmatrix}^*\begin{pmatrix}1&x\\0&0\end{pmatrix}\in M_2(\cA)_+
 \]
-$2$-positivity of $\Phi$ gives $\bigl(\begin{smallmatrix}I_2&\Phi(a)\\\Phi(a)^*&\Phi(a^*a)\end{smallmatrix}\bigr)\in M_4(\C)_+$.
-Evaluating this $4\times 4$ positive matrix on the vector $\binom{-\Phi(a)u}{u}\in\C^4$ for any $u\in\C^2$ yields
+is mapped by $2$-positivity of $\Phi$ to $\bigl(\begin{smallmatrix}I_2&\Phi(x)\\\Phi(x)^*&\Phi(x^*x)\end{smallmatrix}\bigr)\in M_4(\C)_+$.
+Evaluating this $4\times 4$ positive matrix on $\binom{-\Phi(x)u}{u}\in\C^4$ for any $u\in\C^2$ gives
 \[
- 0\le\begin{pmatrix}-\Phi(a)u\\u\end{pmatrix}^*\begin{pmatrix}I_2&\Phi(a)\\\Phi(a)^*&\Phi(a^*a)\end{pmatrix}\begin{pmatrix}-\Phi(a)u\\u\end{pmatrix}
- =u^*\bigl(\Phi(a^*a)-\Phi(a)^*\Phi(a)\bigr)u.
+ 0\le\begin{pmatrix}-\Phi(x)u\\u\end{pmatrix}^*\begin{pmatrix}I_2&\Phi(x)\\\Phi(x)^*&\Phi(x^*x)\end{pmatrix}\begin{pmatrix}-\Phi(x)u\\u\end{pmatrix}
+ =u^*\bigl(\Phi(x^*x)-\Phi(x)^*\Phi(x)\bigr)u,
 \]
-This gives Choi's $2$-positive operator Schwarz inequality $\Phi(a^*a)\ge\Phi(a)^*\Phi(a)$ \cite{Cho74} (see also \cite[Chapter~3, Exercise~3.4]{Pau02}).
-By \eqref{eq:probe-pullback-is-phi}, we have $\gamma_\Phi^\#(\Gamma(a^*a))\ge\gamma_\Phi^\#(\Gamma(a))^*\gamma_\Phi^\#(\Gamma(a))$ for every $\Phi\in S_2(\cA)$, which means $\Gamma(a^*a)\in\cU_{\cG(\cA)}(\Gamma(a))$.
+which yields Choi's $2$-positive operator Schwarz inequality $\Phi(x^*x)\ge\Phi(x)^*\Phi(x)$ \cite{Cho74} (see also \cite[Chapter~3, Exercise~3.4]{Pau02}).
 
-For the reverse inequality, let $h\in\cU_{\cG(\cA)}(\Gamma(a))$ and fix an arbitrary state $\varphi\in S(\cA)$.
-By Lemma~\ref{lem:kadison-surjectivity}, we may write $h=\Gamma(c)$ for a unique $c\in\cA_{\mathrm{sa}}$.
-Consider the positive semidefinite sesquilinear form $[x,y]_\varphi:=\varphi(x^*y)$ on $\cA$, which satisfies the Cauchy--Schwarz inequality $|[x,y]_\varphi|^2\le[x,x]_\varphi[y,y]_\varphi$ \cite[Proposition~VIII.5.11]{Con90} and $[1,1]_\varphi=1$.
+Now fix $a\in\cA$ and $\varphi\in S(\cA)$.
+For every $\gamma_\Phi\in\cG(\cA)$ ($\Phi\in S_2(\cA)$) satisfying $\gamma_\Phi(e_1 e_1^*)=\varphi$, \eqref{eq:probe-pullback-is-phi} and $\Phi(a^*a)\ge\Phi(a)^*\Phi(a)$ tested on $e_1$ give
+\[
+ \bigl\|\gamma_\Phi^\#(\Gamma(a))e_1\bigr\|_2^2
+ =e_1^*\Phi(a)^*\Phi(a)e_1
+ \le e_1^*\Phi(a^*a)e_1
+ =\gamma_\Phi(e_1 e_1^*)(a^*a)
+ =\varphi(a^*a).
+\]
+To show that this upper bound is attained, consider the positive semidefinite sesquilinear form $[x,y]_\varphi:=\varphi(x^*y)$ on $\cA$ \cite[Proposition~VIII.5.11]{Con90}, which satisfies $[1,1]_\varphi=1$.
 Put $\alpha:=\varphi(a)=[1,a]_\varphi$ and $y_0:=a-\alpha 1$, so that $[1,y_0]_\varphi=0$ and
 \[
  \beta:=[y_0,y_0]_\varphi^{1/2}=\bigl(\varphi(a^*a)-|\varphi(a)|^2\bigr)^{1/2}\ge 0.
 \]
-If $\beta=0$, then testing $h\in\cU_{\cG(\cA)}(\Gamma(a))$ at the constant map $\gamma_\varphi\in\cG(\cA)$ (Lemma~\ref{lem:cstar-probes-basic}) gives $h(\varphi)I_2\ge|\varphi(a)|^2 I_2=\varphi(a^*a)I_2$, hence $h(\varphi)\ge\varphi(a^*a)$.
-Suppose now that $\beta>0$.
-Setting $x_1:=1$ and $x_2:=\beta^{-1}y_0$, we obtain $[x_i,x_j]_\varphi=\delta_{ij}$ for $i,j\in\{1,2\}$ and $a=\alpha x_1+\beta x_2$.
-Define the linear map $\Phi\colon\cA\rightarrow M_2(\C)$ by
+If $\beta=0$, the constant map $\gamma_\varphi\in\cG(\cA)$ (Lemma~\ref{lem:cstar-probes-basic}) satisfies $\gamma_\varphi(e_1 e_1^*)=\varphi$ and $\|\gamma_\varphi^\#(\Gamma(a))e_1\|_2^2=|\alpha|^2=\varphi(a^*a)$.
+If $\beta>0$, set $x_1:=1$ and $x_2:=\beta^{-1}y_0$, so $[x_i,x_j]_\varphi=\delta_{ij}$ ($i,j\in\{1,2\}$) and $a=\alpha x_1+\beta x_2$, and define $\Phi\colon\cA\rightarrow M_2(\C)$ by
 \[
  \Phi(b):=\bigl(\varphi(x_i^*bx_j)\bigr)_{i,j=1}^2
  \qquad(b\in\cA).
@@ -130,15 +131,11 @@ Then $\Phi(1)=([x_i,x_j]_\varphi)_{i,j=1}^2=I_2$, and for every $D=(d_{pq})_{p,q
  =\sum_{r=1}^2\varphi\Biggl(\biggl(\sum_{q,j=1}^2 d_{rq}x_j u_{q,j}\biggr)^*\biggl(\sum_{q,j=1}^2 d_{rq}x_j u_{q,j}\biggr)\Biggr)\ge 0,
 \]
 so $\Phi\in S_2(\cA)$ and $\gamma_\Phi\in\cG(\cA)$.
-With $e_1:=\binom{1}{0}\in\C^2$, we have $\Phi(a)e_1=\binom{[x_1,a]_\varphi}{[x_2,a]_\varphi}=\binom{\alpha}{\beta}$.
-Evaluating the matrix inequality $\Phi(c)=\gamma_\Phi^\#(h)\ge\gamma_\Phi^\#(\Gamma(a))^*\gamma_\Phi^\#(\Gamma(a))=\Phi(a)^*\Phi(a)$ on $e_1$ therefore yields
-\[
- h(\varphi)=\varphi(x_1^*cx_1)=e_1^*\Phi(c)e_1\ge e_1^*\Phi(a)^*\Phi(a)e_1=|\alpha|^2+\beta^2=\varphi(a^*a)=\Gamma(a^*a)(\varphi).
-\]
-Since $\varphi\in S(\cA)$ was arbitrary, we conclude that $\cQ_{\cG(\cA)}(\Gamma(a))$ exists and equals $\Gamma(a^*a)$.
-Because $\Gamma\colon\cA\rightarrow\Aff(S(\cA))$ is surjective by Lemma~\ref{lem:kadison-surjectivity}, $\cQ_{\cG(\cA)}(f)$ exists for every $f\in\Aff(S(\cA))$.
+Moreover, $\gamma_\Phi(e_1 e_1^*)(b)=e_1^*\Phi(b)e_1=\varphi(b)$ for all $b\in\cA$, so $\gamma_\Phi(e_1 e_1^*)=\varphi$, and $\gamma_\Phi^\#(\Gamma(a))e_1=\Phi(a)e_1=\binom{\alpha}{\beta}$, attaining $\|\gamma_\Phi^\#(\Gamma(a))e_1\|_2^2=|\alpha|^2+\beta^2=\varphi(a^*a)$.
+Thus the supremum defining $\cQ_{\cG(\cA)}(\Gamma(a))(\varphi)$ is attained at every $\varphi\in S(\cA)$ and $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)\in\Aff_{\R}(S(\cA))$.
+Since $\Gamma\colon\cA\rightarrow\Aff(S(\cA))$ is surjective by Lemma~\ref{lem:kadison-surjectivity}, the supremum defining $\cQ_{\cG(\cA)}(f)(\varphi)$ is attained at every $\varphi\in S(\cA)$ and $\cQ_{\cG(\cA)}(f)\in\Aff_{\R}(S(\cA))$ for every $f\in\Aff(S(\cA))$.
 
-It remains to verify that $\Gamma$ preserves multiplication and the norm.
+We next verify that $\Gamma$ preserves multiplication and the norm, and establish \eqref{eq:intro-single-probe-product}.
 For any $a,b\in\cA$, expanding the four-term polarization sum in $\cA$ gives
 \[
  \frac{1}{4}\sum_{k=0}^3\mathrm{i}^k\bigl(b+\mathrm{i}^k a^*\bigr)^*\bigl(b+\mathrm{i}^k a^*\bigr)=ab.
@@ -150,7 +147,22 @@ Using linearity and involution-preservation of $\Gamma$ together with $\cQ_{\cG(
  =\frac{1}{4}\sum_{k=0}^3\mathrm{i}^k\,\Gamma\bigl((b+\mathrm{i}^k a^*)^*(b+\mathrm{i}^k a^*)\bigr)
  =\Gamma(ab).
 \]
-Finally, combining Proposition~\ref{prop:probe-norm-and-envelope}(ii) with Lemma~\ref{lem:kadison-surjectivity} (applied to the self-adjoint element $a^*a\in\cA_{\mathrm{sa}}$) gives
+Furthermore, let $f=\Gamma(a)$ and $g=\Gamma(b)$ ($a,b\in\cA$), let $\varphi\in S(\cA)$, and let $\gamma=\gamma_\Phi\in\cG(\cA)$ ($\Phi\in S_2(\cA)$) satisfy $\gamma(e_1 e_1^*)=\varphi$ and $\|\gamma^\#(g)e_1\|_2^2=\cQ_{\cG(\cA)}(g)(\varphi)=\varphi(b^*b)$.
+For every $t\in\C$, applying Choi's inequality $D(w):=\Phi(w^*w)-\Phi(w)^*\Phi(w)\ge 0$ to $w=b+ta^*$ and noting that $e_1^*D(b)e_1=\varphi(b^*b)-\|\Phi(b)e_1\|_2^2=0$ yields
+\[
+ 0\le e_1^*D(b+ta^*)e_1
+ =2\operatorname{Re}\Bigl(t\,e_1^*\bigl(\Phi(b^*a^*)-\Phi(b)^*\Phi(a^*)\bigr)e_1\Bigr)+|t|^2 e_1^*D(a^*)e_1,
+\]
+which forces $\varphi(b^*a^*)=e_1^*\Phi(b^*a^*)e_1=e_1^*\Phi(b)^*\Phi(a^*)e_1$.
+Taking complex conjugates and expanding along $\{e_1,e_2\}$ gives
+\[
+ (f\star g)(\varphi)
+ =\varphi(ab)
+ =e_1^*\Phi(a)\Phi(b)e_1
+ =f(\varphi)\,g(\varphi)+\bigl(e_1^*\gamma^\#(f)e_2\bigr)\bigl(e_2^*\gamma^\#(g)e_1\bigr),
+\]
+proving \eqref{eq:intro-single-probe-product}.
+Finally, combining Proposition~\ref{prop:probe-norm-and-envelope}(ii) with Lemma~\ref{lem:kadison-surjectivity} (applied to $a^*a\in\cA_{\mathrm{sa}}$) gives
 \[
  \|\Gamma(a)\|_{\cG(\cA)}^2
  =\|\cQ_{\cG(\cA)}(\Gamma(a))\|_\infty
@@ -162,7 +174,7 @@ Thus $\Gamma\colon\cA\rightarrow(\Aff(S(\cA)),+,\star,*,\|\cdot\|_{\cG(\cA)})$ i
 \end{proof}
 
 To conclude, we examine what happens to the representation of Theorem~\ref{thm:main} when $\cA$ is commutative.
-In this case, non-constant maps from $B^3$ are no longer needed, the norm $\|\cdot\|_{\cG(\cA)}$ collapses to the uniform norm, and restricting to the extreme points of $S(\cA)$ recovers the classical Gelfand--Naimark isomorphism.
+In this case, the off-diagonal fluctuation term in $\cQ_{\cG(\cA)}(f)$ vanishes at every extreme state, the norm $\|\cdot\|_{\cG(\cA)}$ collapses to the uniform norm, and restricting to the extreme points of $S(\cA)$ recovers the classical Gelfand--Naimark isomorphism.
 
 \begin{corollary}\label{cor:commutative-case}
 Let $\cA$ be a unital $C^*$-algebra.
@@ -171,25 +183,27 @@ The following conditions are equivalent:
 \item $\cA$ is commutative;
 \item $f\star g=g\star f$ for all $f,g\in\Aff(S(\cA))$;
 \item $\cQ_{\cG(\cA)}(f)=\cQ_{\cG(\cA)}(f^*)$ for all $f\in\Aff(S(\cA))$;
-\item for every $f\in\Aff(S(\cA))$, the least quadratic majorant $\cQ_{\cG(\cA)}(f)$ is the pointwise least element of $\{h\in\Aff_{\R}(S(\cA))\mid h(\varphi)\ge|f(\varphi)|^2\text{ for all }\varphi\in S(\cA)\}$.
+\item $\cQ_{\cG(\cA)}(f)(\psi)=|f(\psi)|^2$ for all $f\in\Aff(S(\cA))$ and all $\psi\in\partial_{\mathrm{e}}S(\cA)$;
+\item for every $f\in\Aff(S(\cA))$, the function $\cQ_{\cG(\cA)}(f)$ is the pointwise least element of $\{h\in\Aff_{\R}(S(\cA))\mid h(\varphi)\ge|f(\varphi)|^2\text{ for all }\varphi\in S(\cA)\}$.
 \end{enumerate}
-Whenever \textup{(i)}--\textup{(iv)} hold, one has $\|f\|_{\cG(\cA)}=\|f\|_\infty$ for all $f\in\Aff(S(\cA))$, and the extreme boundary $X:=\partial_{\mathrm{e}}S(\cA)$ is a non-empty closed (hence compact Hausdorff) subset of $S(\cA)$.
+Whenever \textup{(i)}--\textup{(v)} hold, one has $\|f\|_{\cG(\cA)}=\|f\|_\infty$ for all $f\in\Aff(S(\cA))$, and the extreme boundary $X:=\partial_{\mathrm{e}}S(\cA)$ is a non-empty closed (hence compact Hausdorff) subset of $S(\cA)$.
 Moreover, the restriction map $f\mapsto f|_X$ is an isometric $*$-isomorphism from $(\Aff(S(\cA)),+,\star,*,\|\cdot\|_{\cG(\cA)})$ onto $(C(X),+,\cdot,\overline{\,\cdot\,},\|\cdot\|_\infty)$.
 \end{corollary}
 
 \begin{proof}
 By Theorem~\ref{thm:main}, the equivalence \textup{(i)} $\Longleftrightarrow$ \textup{(ii)} and the implication \textup{(i)} $\Longrightarrow$ \textup{(iii)} are immediate.
 If \textup{(iii)} holds, then Theorem~\ref{thm:main} implies $a^*a=aa^*$ for every $a\in\cA$; expanding $(h+\mathrm{i}k)^*(h+\mathrm{i}k)=(h+\mathrm{i}k)(h+\mathrm{i}k)^*$ for any $h,k\in\cA_{\mathrm{sa}}$ gives $hk=kh$, and hence $\cA$ is commutative, proving \textup{(iii)} $\Longrightarrow$ \textup{(i)}.
-If \textup{(iv)} holds, then since $|f^*(\varphi)|^2=|f(\varphi)|^2$ for all $\varphi\in S(\cA)$, the majorant sets for $f$ and $f^*$ in \textup{(iv)} coincide, yielding \textup{(iii)}.
+If \textup{(iv)} holds, then for every $f,g\in\Aff(S(\cA))$ and every $\psi\in\partial_{\mathrm{e}}S(\cA)$, substituting $\cQ_{\cG(\cA)}(g+\mathrm{i}^k f^*)(\psi)=|g(\psi)+\mathrm{i}^k\overline{f(\psi)}|^2$ into \eqref{eq:intro-polarized-product} gives $(f\star g)(\psi)=f(\psi)g(\psi)=(g\star f)(\psi)$; since $f\star g-g\star f\in\Aff(S(\cA))$ is continuous and affine on $S(\cA)$ and vanishes on $\partial_{\mathrm{e}}S(\cA)$, the Krein--Milman theorem \cite[Theorem~V.7.4]{Con90} yields $f\star g=g\star f$ on $S(\cA)$, proving \textup{(iv)} $\Longrightarrow$ \textup{(ii)}.
+If \textup{(v)} holds, then since $|f^*(\varphi)|^2=|f(\varphi)|^2$ for all $\varphi\in S(\cA)$, the majorant sets for $f$ and $f^*$ in \textup{(v)} coincide, yielding \textup{(iii)}.
 
 Now assume \textup{(i)}.
 By the commutative Gelfand--Naimark theorem \cite[Theorem~VIII.2.1]{Con90}, we may identify $\cA$ isometrically and $*$-isomorphically with $C(\Sigma)$ for a non-empty compact Hausdorff space $\Sigma$.
 For each $\chi\in\Sigma$, let $\delta_\chi\in S(C(\Sigma))$ denote point evaluation $\delta_\chi(g):=g(\chi)$.
 Let $a\in C(\Sigma)$ and set $f:=\Gamma(a)$.
-By Theorem~\ref{thm:main} and Proposition~\ref{prop:probe-norm-and-envelope}, we already have $\cQ_{\cG(\cA)}(f)=\Gamma(a^*a)$ and $\Gamma(a^*a)(\varphi)\ge|f(\varphi)|^2$ for all $\varphi\in S(C(\Sigma))$.
+By Theorem~\ref{thm:main} and Proposition~\ref{prop:probe-norm-and-envelope}(i), we already have $\cQ_{\cG(\cA)}(f)=\Gamma(a^*a)$ and $\Gamma(a^*a)(\varphi)\ge|f(\varphi)|^2$ for all $\varphi\in S(C(\Sigma))$.
 Conversely, suppose that $h\in\Aff_{\R}(S(C(\Sigma)))$ satisfies $h(\varphi)\ge|f(\varphi)|^2$ on $S(C(\Sigma))$, and write $h=\Gamma(c)$ with $c\in C_{\R}(\Sigma)$ via Lemma~\ref{lem:kadison-surjectivity}.
 Evaluating at every $\delta_\chi$ gives $c(\chi)=h(\delta_\chi)\ge|a(\chi)|^2=(a^*a)(\chi)$ for all $\chi\in\Sigma$, so $c-a^*a\in C(\Sigma)_+$ and hence $h(\varphi)=\varphi(c)\ge\varphi(a^*a)=\Gamma(a^*a)(\varphi)$ for all $\varphi\in S(C(\Sigma))$.
-This proves \textup{(iv)}.
+This proves \textup{(v)}.
 
 Moreover, for every $a\in C(\Sigma)$, Theorem~\ref{thm:main} and Proposition~\ref{prop:probe-norm-and-envelope}(i) yield
 \[
@@ -202,7 +216,7 @@ Moreover, for every $a\in C(\Sigma)$, Theorem~\ref{thm:main} and Proposition~\re
 \]
 so $\|f\|_{\cG(\cA)}=\|f\|_\infty$ for all $f\in\Aff(S(\cA))$.
 
-It remains to identify $X:=\partial_{\mathrm{e}}S(C(\Sigma))$ with $\Sigma$.
+It remains to identify $X:=\partial_{\mathrm{e}}S(C(\Sigma))$ with $\Sigma$ and deduce \textup{(iv)}.
 For each $\chi\in\Sigma$, if $\delta_\chi=\frac{1}{2}\varphi_1+\frac{1}{2}\varphi_2$ with $\varphi_1,\varphi_2\in S(C(\Sigma))$, then for any $g\in C(\Sigma)$ applying this to $u^*u$ with $u:=g-g(\chi)1$ forces $\varphi_1(u^*u)=\varphi_2(u^*u)=0$, hence $\varphi_1(u)=\varphi_2(u)=0$ by the Cauchy--Schwarz inequality, so $\delta_\chi\in\partial_{\mathrm{e}}S(C(\Sigma))$.
 Conversely, let $\varphi\in\partial_{\mathrm{e}}S(C(\Sigma))$.
 By compactness of $\Sigma$, there exists $\chi_0\in\Sigma$ such that $\varphi(u)>0$ whenever $u\in C_{\R}(\Sigma)$ satisfies $u\ge 0$ and $u(\chi_0)>0$ (otherwise a finite subcover would yield a strictly positive $u\in C_{\R}(\Sigma)$ with $\varphi(u)=0$, contradicting $\varphi(1)=1$).
@@ -213,5 +227,6 @@ Now, for any $g\in C(\Sigma)$ and $\varepsilon>0$, the compact set $\{\chi\in\Si
 Then $v:=\sum_j v_j$ satisfies $\varphi(v)=0$ and $v\ge\eta>0$ on that compact set for some $\eta>0$, whence $|g-g(\chi_0)1|^2\le\varepsilon^2 1+(4\|g\|_\infty^2/\eta)v$ on $\Sigma$.
 Applying $\varphi$ and the Cauchy--Schwarz inequality yields $|\varphi(g)-g(\chi_0)|\le\varepsilon$, and since $\varepsilon>0$ was arbitrary we obtain $\varphi=\delta_{\chi_0}$.
 Thus $X=\{\delta_\chi\mid\chi\in\Sigma\}$ is the continuous injective image of the compact space $\Sigma$ in the Hausdorff space $S(C(\Sigma))$, hence homeomorphic to $\Sigma$ and closed in $S(C(\Sigma))$ \cite[Theorem~26.6]{Mun00}.
-Since $\Gamma(a)(\delta_\chi)=a(\chi)$, restriction $f\mapsto f|_X$ corresponds to $\Gamma^{-1}$ under $X\cong\Sigma$, and is therefore an isometric $*$-isomorphism onto $(C(X),+,\cdot,\overline{\,\cdot\,},\|\cdot\|_\infty)$.
+In particular, for every $f=\Gamma(a)\in\Aff(S(C(\Sigma)))$ and every $\delta_\chi\in X$, $\cQ_{\cG(\cA)}(f)(\delta_\chi)=\Gamma(a^*a)(\delta_\chi)=|a(\chi)|^2=|f(\delta_\chi)|^2$, proving \textup{(i)} $\Longrightarrow$ \textup{(iv)}.
+Finally, since $\Gamma(a)(\delta_\chi)=a(\chi)$, restriction $f\mapsto f|_X$ corresponds to $\Gamma^{-1}$ under $X\cong\Sigma$, and is therefore an isometric $*$-isomorphism onto $(C(X),+,\cdot,\overline{\,\cdot\,},\|\cdot\|_\infty)$.
 \end{proof}
