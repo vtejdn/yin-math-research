@@ -2,75 +2,129 @@
 author: Yin
 ---
 
-# Independent review of C2370 v1: automatic algebraicity from Bloch-probe \(2\)-positivity and three-axiom \(C^*\)-duality
+# Independent review of sharp probe sizes and the two square-zero constructions
 
 ## Finding
 
-On 2026-12-29T15:46 UTC an isolated independent whole-claim mathematical review inspected [C2370 v1](../../claims/Yin_C_A2370_v1.md) (`#statement` and `#argument`, inspected at pre-adoption Git blob `49d129de686c8629f22b7b59fd967dbe406b5328` prepared on base commit `76a35bcf872e1fa72c2e127b0113a5f97d98e17f` and relocated byte-identically to `Yin_C_A2370_v1.md` upon integrating `origin/main`), together with its declared Claim dependencies and literature support records.
-The review establishes that the proof is mathematically complete and non-circular across all hypotheses, quantifiers, locally convex topological arguments, and degenerate cases, and that all external citations and internal Claim interfaces are complete and exact.
+At 2026-12-29T15:55 UTC I independently reviewed the entire [statement](../../claims/Yin_C_A2370_v1.md#statement) and [argument](../../claims/Yin_C_A2370_v1.md#argument) of C2370 v1 for Yin.
+The working file had Git blob identifier `68291dd9adbf46b1624f61faeccb7f07abb7de27` at the start of review with checkout HEAD `d8a5f7b74718c9871cd1881c78890a4aab8c2746`.
+I worked in isolation outside proof development with this fixed Claim, the contract and the necessary mathematical inputs.
+I received no earlier verdict on C2370, development discussion or author defense.
+After forming my findings I consulted R2314, R2318, R2321, R2326 and R1219 on the earlier Claims at the interfaces below.
 
-### Arrangement and inputs
+**The argument proves both sharp bounds and both categorical correspondences.**
+For \(p,n>0\) the least sufficient level is \(\max(p,n)\) for unital linear probes with the product retained, and \(p+n\) for multiplicative probes on the stated square-zero extensions.
+The review covers the Banach and operator space applications of the [analytic module](../../tasks/Yin_T_A0009_v6.md#contract) only.
+It makes no Task completion judgment.
 
-The reviewer operated in an isolated context outside substantive proof development, reading only the governing ACME proof-audit and format rules and the five scoped mathematical and source inputs declared by [C2370 v1](../../claims/Yin_C_A2370_v1.md):
-- Target Claim under review: [Statement](../../claims/Yin_C_A2370_v1.md#statement) and [Argument](../../claims/Yin_C_A2370_v1.md#argument);
-- Proved Claim dependencies: [C1281 v2](../../claims/Yin_C_A1281_v2.md#decision-reviewed-bloch-ball-noncommutative-gelfand) and [C2349 v1](../../claims/Yin_C_A2349_v1.md#decision-reviewed-balls-and-associativity), reusing their unchanged prior independent reviews at their recorded scopes while verifying every invoked definition, identity, and interface directly;
-- Inspected literature records: [Mun00](../literature/Mun00/readme.md#yin) and [Con90](../literature/Con90/readme.md#yin).
+### Recovering a norm at the same level
 
-Proposer discussion, working drafts, strategy records, profile guidance, terminology notes, and unrequested repository files were excluded from the review context, while reusing the main agent's startup metadata check (`framework/version.json` at `0.15.3`, `mathematics/erratum.md` absent, and no `mathematics/maintenance.md` entry affecting the declared inputs).
+In C2346 the graph of left translation forces the admissible right translations to have the original multiplication order.
+The pair inclusion on \(x,L_{h(u)}x\) tests \(x(h(ua))=x(h(u)h(a))\) for every additive character, which detects multiplicativity even for nonsurjective maps.
+The central action gives scalar multiplication on sections.
+For \(x\in F_k\) the values on all real multiples of a matrix determine the real slope uniquely.
+Multiplication by \(\mathrm i\) also reads the imaginary part, so C2353 (4) recovers the linear map without a prior norm measurement.
+The trace restriction gives the identity matrix at the unit.
 
-### Mathematical validity
+The extension step of C2357 applies to the unital linear subspace in its generated cover.
+Indeed the functional from C2353 (7) extends with norm and unit value one, hence positively, and still restricts to the normalized trace on scalar matrices.
+Testing against \((S\otimes I_k)k^{-1/2}\sum_i e_i\otimes e_i\) for arbitrary \(S\) gives positivity of the extended amplification on every positive \(k\)-block.
+Compression of first-factor supports gives complete positivity.
+This proves the forward implication of (4), since the extension preserves adjoints.
+Conversely a vector in \(H^k\) has at most \(k\) components, and their span suffices to retain its entire quadratic form.
+Direct sums with vector states pad the map to size \(k\) because the norm-one unit condition excludes the zero algebra.
 
-1. *Backward obligation structure and setup.*
-   The standing conventions for a compact convex space \(K\subseteq E\) (non-empty compact convex in a real locally convex Hausdorff topological vector space \(E\)), the Bloch ball \(B^3\), Pauli basis, matrix pullback \(\gamma^\#(f)\), \(M_2\)-convex combinations \(\mathcal C_{(W_1,\dots,W_r)}(\gamma_1,\dots,\gamma_r)\), probe norm \(\|\cdot\|_{\mathcal G}\), upper-bound sets \(\mathcal U_{\mathcal G}(f)\), quadratic lower envelope \(\mathcal Q_{\mathcal G}(f)\), and polarized product \(u\star v=\frac{1}{4}\sum_{k=0}^3\mathrm i^k\mathcal Q_{\mathcal G}(v+\mathrm i^k u^*)\) match Lemma 1 and Definition 1 of [C1281 v2](../../claims/Yin_C_A1281_v2.md#decision-reviewed-bloch-ball-noncommutative-gelfand) verbatim.
-   In Definition 1 of [C1281 v2](../../claims/Yin_C_A1281_v2.md#decision-reviewed-bloch-ball-noncommutative-gelfand), \(\star\) and `(G3b)` are defined as soon as `(G1)` and `(G2)` hold, without presupposing `(G3a)`, and forward \(2\)-positivity `(2-Pos)` in (2) is precisely the forward ("only if") implication of `(G3b)`.
+In (5) the congruence by \(I+Z\) gives \(I-Z^*Z\).
+For \(s>\|X\|\) completeness ensures inversion inside the matrix algebra.
+Every successful \(s\) is at least \(\|X\|\), so the infimum works also at zero or when the endpoint fails invertibility.
+A unital homomorphism carries the inverse and the rational expression to the corresponding ones before any probe is applied.
+Precomposition therefore transfers the tests, proving the bound in (1).
+In the other direction the composite is unital and contractive at size \(k\), sufficient by the matrix-target test of C2353.
 
-2. *Theorem 1, Clause 1 (extreme-point contact and Hilbert-seminorm criterion).*
-   - *Joint evaluation continuity and \(N_e\).*
-     From the \(7\)-point octahedral expansion \(\gamma(\rho)=\gamma(\rho_0)+\frac{1}{2}\sum_{k=1}^3\operatorname{Tr}_2(\rho\sigma_k)(\gamma(\rho_k^+)-\gamma(\rho_k^-))\) in \(E\) established in Proposition 2, Clause 1 of [C1281 v2](../../claims/Yin_C_A1281_v2.md#decision-reviewed-bloch-ball-noncommutative-gelfand), continuity of the seven coordinate projections \(\mathcal G\rightarrow E\), continuity of \(\rho\mapsto\operatorname{Tr}_2(\rho\sigma_k)\) on \(B^3\), and continuity of vector addition and real scalar multiplication in \(E\) prove joint continuity of \((\gamma,\rho)\mapsto\gamma(\rho)\) from \(\mathcal G\times B^3\) to \(K\) without any finite-dimensionality or metrizability assumption on \(E\).
-     For every \(e\in\partial_{\mathrm e}K\) (with \(e_1 e_1^*\in B^3\)), \(\mathcal G_e=\{\gamma\in\mathcal G\mid\gamma(e_1 e_1^*)=e\}\) contains \(\gamma_e\) by `(G1)` and is closed in compact Hausdorff \(\mathcal G\), hence is non-empty and compact, so \(N_e(f)\) in (3) is attained; complex-linearity of \(f\mapsto e_2^*\gamma^\#(f)e_1\), \(\gamma^\#(1)=I_2\) (\(e_2^*e_1=0\)), and \(|e_2^*\gamma^\#(f)e_1|\le\|\gamma^\#(f)\|\le\|f\|_{\mathcal G}\le 2\|f\|_\infty\) establish that \(N_e\) is a complex seminorm on \(\operatorname{Aff}(K)\) with \(N_e(1)=0\) and \(N_e(f)\le 2\|f\|_\infty\) (including when \(K=\{e\}\) is a singleton, where \(N_e=0\)).
-   - *Fiber maximum \(F_f\), upper semicontinuity, and extreme-point contact.*
-     For each \(x\in K\), \(\mathcal F_x=\{(\gamma,\rho)\in\mathcal G\times B^3\mid\gamma(\rho)=x\}\) contains \((\gamma_x,\rho_0)\) and is closed in compact Hausdorff \(\mathcal G\times B^3\), so \(F_f(x)\in[0,\|f\|_{\mathcal G}^2]\) is attained.
-     For \(h\in\operatorname{Aff}_{\mathbb R}(K)\) and \(M=\gamma^\#(h)-\gamma^\#(f)^*\gamma^\#(f)\in M_2(\mathbb C)_{\mathrm{sa}}\), trace pairing against \(\rho=\rho^{1/2}\rho^{1/2}\in B^3\) when \(M\ge 0\) gives \(h\ge F_f\) on \(K\), while testing pure states \(\rho=uu^*\in B^3\) (\(\|u\|_2=1\)) when \(h\ge F_f\) gives \(u^*Mu\ge F_f(\gamma(uu^*))-F_f(\gamma(uu^*))=0\) and hence \(M\in M_2(\mathbb C)_+\).
-     Extracting convergent subnets of maximizers \((\gamma_\alpha,\rho_\alpha)\in\mathcal F_{x_\alpha}\) in compact \(\mathcal G\times B^3\) establishes closedness of \(\{x\in K\mid F_f(x)\ge c\}\) (upper semicontinuity of \(F_f\) on \(K\)) and closedness of the non-empty bounded hypograph \(H_0=\{(x,s)\in K\times[-1,M_0]\mid s\le F_f(x)\}\) (\(M_0=\|f\|_{\mathcal G}^2\ge 0\)).
-     Crucially, even without completeness of \(E\), both \(K\times[-1,M_0]\subseteq E\times\mathbb R\) and \(K\subseteq E\) are already compact (hence closed in Hausdorff \(E\times\mathbb R\) and \(E\)) and convex, so \(C_-=\overline{\operatorname{co}}(H_0)\subseteq K\times[-1,M_0]\) and (when \(U\ne K\)) \(C_U=\overline{\operatorname{co}}(K\setminus U)\subseteq K\) are closed subsets of compact spaces and therefore genuinely compact and convex.
-     Both cases \(U=\{x\in K\mid F_f(x)<F_f(e)+\delta\}=K\) (covering singleton \(K\) and constant \(F_f\)) and \(U\ne K\) are handled explicitly: when \(U\ne K\), compact convexity of \(C_U\) satisfies the exact hypothesis of Milman's theorem to exclude \(e\in\partial_{\mathrm e}K\) from \(C_U\), and any cofinal failure of \(\Lambda_\alpha\rightarrow 0\) yields a subnet with \(\Lambda_\beta\rightarrow\Lambda\in(0,1]\) decomposing \(e=\Lambda y+(1-\Lambda)z\) with \(y\in C_U\) (whether \(\Lambda=1\), giving \(e=y\in C_U\), or \(\Lambda\in(0,1)\), contradicting \(e\in\partial_{\mathrm e}K\)).
-     Hence \((e,F_f(e)+\varepsilon)\notin C_-\) for all \(\varepsilon>0\), Hahn–Banach separation on \(E\times\mathbb R\) evaluated at \((e,F_f(e))\in H_0\subseteq C_-\) forces \(c>0\), and \(h_\varepsilon(x)=c^{-1}(\alpha-\ell(x))\in\mathcal U_{\mathcal G}(f)\) yields \(\mathcal Q_{\mathcal G}(f)(e)=F_f(e)\).
-   - *Pure-state contact probe and Jordan–von Neumann criterion.*
-     Decomposing \(\rho=\lambda u_1 u_1^*+(1-\lambda)u_2 u_2^*\) for a maximizer \((\gamma_0,\rho)\in\mathcal F_e\) covers \(\lambda\in\{0,1\}\) and \(\lambda\in(0,1)\) uniformly, producing a positive-weight index \(i\in\{1,2\}\) with \(\gamma_0(u_i u_i^*)=e\) and \(\|\gamma_0^\#(f)u_i\|_2^2\ge F_f(e)\).
-     For unitary \(U\in M_2(\mathbb C)\) with \(Ue_1=u_i\) (\(U^*U=I_2\)), Lemma 1, Clause 2 of [C1281 v2](../../claims/Yin_C_A1281_v2.md#decision-reviewed-bloch-ball-noncommutative-gelfand) gives \(\gamma_1=\mathcal C_{(U)}(\gamma_0)\in\mathcal G\) with \(\gamma_1(e_1 e_1^*)=\gamma_0(Ue_1 e_1^* U^*)=\gamma_0(u_i u_i^*)=e\) and \(\gamma_1^\#(f)e_1=U^*\gamma_0^\#(f)Ue_1=U^*\gamma_0^\#(f)u_i\), so \(\|\gamma_1^\#(f)e_1\|_2^2=F_f(e)\), while Parseval's identity \(\|\gamma^\#(f)e_1\|_2^2=|f(e)|^2+|e_2^*\gamma^\#(f)e_1|^2\le F_f(e)\) on \(\mathcal G_e\) together with \(f^*\star f=\mathcal Q_{\mathcal G}(f)\) establishes (4).
-     In the converse direction of the parallelogram criterion, \(q_e(w)=|w(e)|^2+N_e(w)^2\) satisfies \(q_e(\lambda w)=|\lambda|^2 q_e(w)\), the parallelogram law, and \(q_e(w)^{1/2}\le\|w\|_{\mathcal G}\) with \(q_e^{1/2}\) subadditive by the \(\mathbb R^2\) triangle inequality; the standard difference identity yields \(S_e(2u_1,v)=2S_e(u_1,v)\) and additivity \(S_e(u_1+u_2,v)=S_e(u_1,v)+S_e(u_2,v)\), \(\|\cdot\|_{\mathcal G}\)-continuity extends \(\mathbb Q\)-homogeneity to \(\mathbb R\), and \(B_e(u,v)=S_e(u,v)+\mathrm i S_e(u,-\mathrm i v)=\frac{1}{4}\sum_{k=0}^3\mathrm i^k q_e(v+\mathrm i^k u)=(u^*\star v)(e)\) is conjugate-linear in \(u\) and complex-linear in \(v\), making \((f\star g)(e)=B_e(f^*,g)\) complex-bilinear at every \(e\in\partial_{\mathrm e}K\) and hence on \(K=\overline{\operatorname{co}}(\partial_{\mathrm e}K)\) by continuity and affinity.
+Padding and compression preserve the rectangular norm.
+For \(k=\max(p,n)>1\), the example in C2353 norms each transformed column at size \(m<k\) using a contraction isometric on the span of at most \(m\) output components.
+At size \(k\times1\) the column of basis vectors has squared norms \(k\) and \(k-1\), by the trace bound on a contraction into \(\mathbb C^{k-1}\).
+This persists for every orthonormal basis, excluding a completely isometric algebra isomorphism since an algebra isometry acts unitarily on the ideal.
+When \(n=k>p\), the map \(a^*\mapsto\Phi(a)^*\) on the conjugate opposite algebra is complex-linear and intertwines full block adjoints at every size.
+Thus the equal lower levels and the isomorphism obstruction persist, with the distinguishing column now a row.
+At \(k=1\) the primitive idempotent norms \(1,1\) and \(\sqrt2,\sqrt2\) cannot be matched by permutation.
+On \(\mathcal B(\ell^2)\) the two coordinate inclusions \(S_i\) satisfy \(S_i^*S_j=\delta_{ij}I\).
+A unital multiplicative probe would give a left inverse for a \(k\times2k\) matrix, without needing to preserve adjoints.
 
-3. *Theorem 1, Clause 2 (automatic complex-bilinearity and associativity under `(2-Pos)`).*
-   - *Non-circularity of the scalar-shift identity (7).*
-     Identity (7), \((f+\alpha 1)^*\star(c+\tilde\beta 1)=f^*\star c+\bar\alpha c+\tilde\beta f^*+\bar\alpha\tilde\beta 1\), is derived directly from definition (1) and the shift law \(\mathcal Q_{\mathcal G}(w+\nu 1)=\mathcal Q_{\mathcal G}(w)+\bar\nu w+\nu w^*+|\nu|^2 1\) of [C1281 v2](../../claims/Yin_C_A1281_v2.md#decision-reviewed-bloch-ball-noncommutative-gelfand) (Proposition 2, Clause 2, (16), proved under `(G1) + (G2)` alone) using \(\sum_{k=0}^3\mathrm i^{mk}=4\delta_{4\mid m}\), with zero prior assumption of additivity, homogeneity, or associativity of \(\star\).
-   - *Verification of the \(4\times 4\) perturbation argument and degenerate cases.*
-     For any \(f\in\operatorname{Aff}(K)\), \(e\in\partial_{\mathrm e}K\), any \(\gamma_1\in\mathcal G\) satisfying \(\gamma_1(e_1 e_1^*)=e\) and (4) (\(\Phi_1=\gamma_1^\#\)), any \(c\in\operatorname{Aff}(K)\), and any \(u\in\mathbb C^2\) linearly independent of \(e_1\), the expansion \(-\Phi_1(f)e_1=\alpha e_1+\beta u\) in (8) and \(\tilde\beta=\varepsilon^{-1}\bar\omega\beta\) (\(\varepsilon>0\), \(|\omega|=1\)) are well-defined in all degenerate cases, including \(\Phi_1(f)e_1=0\), \(\alpha=0\), and \(\beta=0\).
-     Using \((g_{2,\varepsilon}^*\star g_1)^*=g_1^*\star g_{2,\varepsilon}\) from [C1281 v2](../../claims/Yin_C_A1281_v2.md#decision-reviewed-bloch-ball-noncommutative-gelfand) (17) and complex-linearity of \(\Phi_1\), the three block expansions of \(\eta_\varepsilon^* M_{\gamma_1}(g_1,g_{2,\varepsilon})\eta_\varepsilon\ge 0\) for \(\eta_\varepsilon=(e_1,\varepsilon\omega u)^{\mathsf T}\) retain the inner-product cross term \(2\operatorname{Re}(\bar\alpha\beta e_1^* u)\) when \(u\not\perp e_1\), so the \(\varepsilon^0\) coefficient equals \(e_1^*\Phi_1(f^*\star f)e_1+2\operatorname{Re}(e_1^*\Phi_1(f)^*(\alpha e_1+\beta u))+\|\alpha e_1+\beta u\|_2^2=\|\Phi_1(f)e_1\|_2^2-2\|\Phi_1(f)e_1\|_2^2+\|\Phi_1(f)e_1\|_2^2=0\) by (4) and (8).
-     Because \(z=e_1^*\Phi_1(f^*\star c)u-(\Phi_1(f)e_1)^*\Phi_1(c)u\) and \(u^*\Phi_1(c^*\star c)u\) do not depend on \(\varepsilon\) or \(\omega\), dividing by \(\varepsilon>0\), letting \(\varepsilon\downarrow 0\), and varying \(|\omega|=1\) forces \(z=0\); testing the two vectors \(u=e_2\) and \(u=e_1+e_2\) (each linearly independent of \(e_1\)) and subtracting in \(\mathbb C^2\) yields \(e_1^*\Phi_1(f^*\star c)=(\Phi_1(f)e_1)^*\Phi_1(c)\), whose matrix adjoint with \(a=c^*\) gives (5).
-   - *Deduction of `(G3a)` and \(C^*\)-duality.*
-     Left-multiplying (5) by \(e_1^*\) gives \((a\star f)(e)=e_1^*\Phi_1(a)\Phi_1(f)e_1\) in (9) with \(\Phi_1\) depending only on \((e,f)\), whence complex-linearity of \(\Phi_1\) and Krein–Milman density \(K=\overline{\operatorname{co}}(\partial_{\mathrm e}K)\) force complex-linearity of \(\star\) in its first variable, and \((u\star v)^*=v^*\star u^*\) transfers complex-linearity to the second variable.
-     Applying (9) with \(a=f^*\star c=(c^*\star f)^*\) and (5) with \(a=c^*\) on the same contact probe \(\gamma_1\) for \((e,f)\) yields \(((f^*\star c)\star f)(e)=(\Phi_1(f)e_1)^*\Phi_1(c)\Phi_1(f)e_1\); replacing \(c\) by \(c^*\) and taking complex conjugates via \(((f^*\star c^*)\star f)^*=f^*\star(c\star f)\) gives \((f^*\star(c\star f))(e)=((f^*\star c)\star f)(e)\) on \(\partial_{\mathrm e}K\) and hence on \(K\).
-     With complex-bilinearity of \(\star\) already proved, expanding \(\frac{1}{4}\sum_{k=0}^3\mathrm i^k f_k^*\star(c\star f_k)=\frac{1}{4}\sum_{k=0}^3\mathrm i^k(f_k^*\star c)\star f_k\) for \(f_k=d+\mathrm i^k a^*\) (\(f_k^*=d^*+\mathrm i^{-k}a\)) cancels the \(\mathrm i^k\) and \(\mathrm i^{2k}\) summands and isolates the \(k\)-invariant \(\mathrm i^k\mathrm i^{-k}=1\) term \(a\star(c\star d)=(a\star c)\star d\).
-     Thus `(G3a)` holds, and Theorem 2, Clause 1 of [C1281 v2](../../claims/Yin_C_A1281_v2.md#decision-reviewed-bloch-ball-noncommutative-gelfand) applies directly (with \(\|1\|_{\mathcal G}=1\) ensured by \(K\ne\varnothing\)).
+### The two categories
 
-4. *Theorem 1, Clause 3 (redundancy of `(G3a)` under `(G1) + (G2) + (G3b)`).*
-   Because `(G3b)` includes `(2-Pos)`, Clause 2 implies `(G3a)` for every Bloch-probed compact convex space satisfying `(G1)`, `(G2)`, and `(G3b)`.
-   Consequently, the class of Bloch-probed compact convex spaces satisfying `(G1)`, `(G2)`, and `(G3b)` coincides identically with the class satisfying `(G1)`–`(G3b)`, and Theorem 2, Clause 2 together with Theorem 1, Clause 1 of [C1281 v2](../../claims/Yin_C_A1281_v2.md#decision-reviewed-bloch-ball-noncommutative-gelfand) yields \(\mathrm{ev}_*(\mathcal G)=\mathcal G(\mathcal A_K)\), the unital \(2\)-positive morphism correspondence, and the contravariant equivalence of categories without change.
+The scalar coordinate of a square forces every square-zero element into the ideal.
+The ideal is closed by continuity of squaring and the unital linear homomorphisms are precisely the scalar extensions of linear maps on it.
+For the sum norm the product estimate follows by dropping the nonnegative term \(\|x\|\|y\|\) from the product of the two norms and applying the triangle inequality.
+Completeness and contractivity reduce to the two summands over either field.
+In the complex case restriction to the ideal identifies the unital norm-one functionals with its dual ball by the triangle inequality.
+Commutativity gives traciality.
+For C1268 item 4 the single-column test persists under stabilization, and transposition gives exponent \(p'\) on rows, including \(1,\infty\).
+At scale one the bilateral condition requires equal finite exponents and the tracial one requires both equal to two, so each fails for \(p\ne2\).
 
-5. *Proposition 1 (universal failure of `(2-Pos)` on \(B^7\)).*
-   For any \(\mathcal G\subseteq\operatorname{Aff}(B^3,B^7)\) satisfying `(G1)` and `(G2)`, [C2349 v1](../../claims/Yin_C_A2349_v1.md#decision-reviewed-balls-and-associativity) supplies the unique real-bilinear alternating cross product \(\times\) on \(\mathbb R^7\) satisfying \(a\times b\perp a,b\) and \(|a\times b|^2=|a|^2|b|^2-\langle a,b\rangle^2\), skew-adjoint orthogonal operators \(J_x(b)=x\times b\) on \(x^\perp\) with \(J_x^2=-I_{x^\perp}\) (\(|x|=1\)), alternation of \(\langle a\times b,c\rangle\), membership in \(\mathcal G\) of \(\gamma(\rho(t))=t_1 e_1+t_2 e_2+t_3 e_3\) for orthonormal \(e_1,e_2\in\mathbb R^7\) with \(e_3=e_1\times e_2\), and complex-bilinearity of \(\star\) on \(\operatorname{Aff}(B^7)\) with \(a\star b=\langle a,b\rangle 1+\mathrm i(a\times b)\) (\(a,b\in\mathbb R^7\)).
-   On \(P=\operatorname{span}\{e_1,e_2,e_3\}\), \(e_2\times e_3=-J_{e_2}^2(e_1)=e_1\) and \(e_3\times e_1=-J_{e_1}^2(e_2)=e_2\), and alternation gives \(P\times P^\perp\subseteq P^\perp\); for unit \(e_4\in P^\perp\) (\(\dim P^\perp=4\)), \(e_{4+j}=e_j\times e_4=-J_{e_4}(e_j)\) (\(j=1,2,3\)) maps the orthonormal triple \(\{e_1,e_2,e_3\}\subseteq P\subseteq e_4^\perp\) orthogonally into \(P^\perp\cap e_4^\perp\), making \(\{e_1,\dots,e_7\}\) an orthonormal basis of \(\mathbb R^7\) with \(e_4\times e_{4+j}=-J_{e_4}^2(e_j)=e_j\).
-   Expanding \(J_{(u+v)/\sqrt 2}^2(w)=-w\) for pairwise orthogonal \(u,v,w\) with \(|u|=|v|=1\) yields \(u\times(v\times w)=-v\times(u\times w)\); applying this to \((e_4,e_1,e_6)\), \((e_4,e_2,e_7)\), and \((e_4,e_3,e_5)\) and using injectivity of \(J_{e_4}\) on \(e_4^\perp\) gives \(e_1\times e_6=-e_7\), \(e_2\times e_7=-e_5\), and \(e_3\times e_5=-e_6\), whence unit norms and trilinear alternation force \(e_5\times e_6=-e_3\), \(e_6\times e_7=-e_1\), and \(e_7\times e_5=-e_2\) (\(e_5\times e_7=e_2\)).
-   Independent recomputation for \(f_1=e_4+\mathrm i e_5\) and \(f_2=e_6+\mathrm i e_7\) gives \(f_1^*\star f_1=2\cdot 1-2e_1\), \(f_2^*\star f_2=2\cdot 1+2e_1\), \(f_1^*\star f_2=2\mathrm i e_2-2e_3\), and \(f_2^*\star f_1=-2\mathrm i e_2-2e_3\); applying \(\gamma^\#\) (\(\gamma^\#(1)=I_2\), \(\gamma^\#(e_j)=\sigma_j\) for \(j=1,2,3\)) gives \(\gamma^\#(f_1^*\star f_1)=2(I_2-\sigma_1)\), \(\gamma^\#(f_2^*\star f_2)=2(I_2+\sigma_1)\), and \(\gamma^\#(f_1^*\star f_2)=2\mathrm i\sigma_2-2\sigma_3=\bigl(\begin{smallmatrix}-2&2\\-2&2\end{smallmatrix}\bigr)\), confirming every entry of \(M_\gamma(f_1,f_2)\) in (6) and \(M_\gamma(f_1,f_2)(1,1,1,-1)^{\mathsf T}=-4(1,1,1,-1)^{\mathsf T}\) (\(\xi^*M_\gamma(f_1,f_2)\xi=-16<0\)).
-   Combining this exclusion of \(d=7\) with the \(d\in\{0,1,3,7\}\) classification of [C2349 v1](../../claims/Yin_C_A2349_v1.md#decision-reviewed-balls-and-associativity) and Theorem 1, Clause 1 of [C1281 v2](../../claims/Yin_C_A1281_v2.md#decision-reviewed-bloch-ball-noncommutative-gelfand) transported along the affine homeomorphisms \(S(\mathbb C)\cong B^0\), \(S(\mathbb C^2)\cong B^1\), and \(S(M_2(\mathbb C))\cong B^3\) establishes existence of a probe family on \(B^d\) satisfying `(G1) + (G2) + (G3b)` (or `(G1) + (G2) + (2-Pos)`) if and only if \(d\in\{0,1,3\}\).
+In (6) the finite family of state bounds has compact convex image.
+A strict separator from the required upper orthant must have nonnegative coefficients because every positive coordinate ray stays in the orthant.
+Absorbing their square roots on both sides and adjusting phases turns the weighted sum into one functional evaluation on a block product.
+The middle direct sum has norm at most one, and independent norming states for the two positive scalar sums attain the arithmetic mean bound, contradicting separation.
+Compactness gives one pair for all sizes.
+The infimum over reciprocal scalings gives the geometric mean even if a factor vanishes.
 
-### Source completeness
+The pairing \(f(u^*zv)\) is conjugate-linear in \(u\) and separately linear in \(v\) and \(z\).
+The estimate kills both null spaces and gives a linear operator on the row quotients.
+For any amplification the two squared row lengths sum separately to \(\alpha(AA^*)\) and \(\beta(B^*B)\), so (6) bounds every coefficient.
+With the two identity matrices the coordinate row tuples both have norm one and attain \(f(X)=\|X\|\).
+Padding therefore gives norming complete contractions into \(M_{p,n}\).
+Their direct sum is uniformly bounded at every size and has closed image by completeness.
+The concrete axioms follow by taking direct sums and multiplying by scalar operators.
 
-All external textbook citations in [C2370 v1](../../claims/Yin_C_A2370_v1.md) match the inspected editions, theorem numbers, printed pages, and hypotheses recorded in the repository's literature audit records:
-- [Mun00](../literature/Mun00/readme.md#yin) (Munkres, *Topology*, 2nd ed., 2000): Theorem 26.2 (printed p. 165, compactness of closed subsets of compact spaces), Theorem 27.4 (printed p. 174, attainment of extrema of continuous real-valued functions on non-empty compact spaces), and Theorem 37.3 (printed p. 234, Tychonoff product compactness), together with §46 on the pointwise-convergence product topology;
-- [Con90](../literature/Con90/readme.md#yin) (Conway, *A Course in Functional Analysis*, 2nd ed., 1990): Theorem IV.3.9 (printed p. 111, strict Hahn–Banach separation of disjoint closed convex and compact convex sets in a locally convex space), Theorem V.7.4 (printed p. 142, Krein–Milman theorem), Theorem V.7.8 (printed p. 144, Milman's theorem when both the subset and its closed convex hull are compact), and Theorem VIII.3.8 (printed p. 242, numerical-range positivity characterization \(\langle T\xi,\xi\rangle\ge 0\)).
+Every represented ideal annihilates the closed span of its ranges, yielding the upper corner even for a nonfaithful representation.
+For \(s>\|Z\|\), elimination in \(I-W^*W/s^2\) leaves
+\[
+ I-Z^*Z/s^2-(X/s)^*(I-ZZ^*/s^2)^{-1}(X/s)
+\]
+with the scalar operators amplified on the appropriate Hilbert spaces.
+Conjugating by the inverse square root of the first defect gives precisely the factor \(s\) in (7).
+The diagonal already gives the lower bound \(\|Z\|\), so these strict thresholds determine the norm including the zero ideal case.
+Entrywise maps commute with both scalar factors, proving contractivity of the extension at every size where the ideal map is contractive.
+Restriction proves necessity.
+The largest root in (3) gives the infimum, including \(x=0\) or \(\lambda=0\).
+At \(|\lambda|=\|x\|=1\) it is strictly below two, excluding the sum norm on every nonzero complex ideal.
+C2353 identifies ball preservation with contractivity in the opposite direction by double polarity.
+Restricting to the two classes above gives the stated presentations without an involution.
 
-The Jordan–von Neumann polarization from the parallelogram law of \(N_e\) to real- and complex-bilinearity is proved completely locally in Clause 1 without relying on any unverified external theorem, and all internal Claim dependencies are resolved proved decisions ([C1281 v2](../../claims/Yin_C_A1281_v2.md#decision-reviewed-bloch-ball-noncommutative-gelfand) and [C2349 v1](../../claims/Yin_C_A2349_v1.md#decision-reviewed-balls-and-associativity)).
+### Multiplicative probes and sharpness
+
+Every complete contraction \(E\to M_{p,n}\) yields a triangular probe of size \(p+n\) by (7).
+For any \(s\) above the supremum of their norms on \(W\), (7) bounds by one the norms of the transformed ideal array after applying these contractions entrywise.
+These maps norm that size by (6), so (7) applies back in the original algebra.
+This proves (2) since complete contractivity gives the other inequality.
+
+For a map into \(M_{r,s}\), the two testing vectors use at most \(r,s\) dimensions of their respective first factors.
+Partial isometries onto those supports preserve the coefficient and reduce the input to \(U^*XV\) without increasing its norm, even when a support is smaller than the available dimension.
+Thus contractivity at that one rectangular size suffices.
+For \(d=p+n>2\) the compression model includes scalar corners and preserves the original norm at every size \(r+s<d\) by using the component spans of a norming pair.
+It follows that the two structures give the same complete contractions into each such corner.
+The range decomposition of every multiplicative probe of size \(j<d\) gives such a corner with \(r+s=j\) or the repeated scalar quotient, proving equality of all smaller probe families.
+
+The array of matrix units has rank one with squared norm \(pn\).
+After compression its squared norm is \(\operatorname{Tr}(U^*U)\operatorname{Tr}(V^*V)\).
+The maxima \(\min(r,p)\) and \(\min(s,n)\) are simultaneously attainable, but at least one falls short of its respective target for every allowed pair.
+There are finitely many dimension pairs, so the gap is strict also if \(p=1\) or \(n=1\).
+The defining direct sum of the compressed algebra shows that the smaller probes norm it at all sizes.
+This property passes through any completely isometric algebra isomorphism by composition and fails for the original algebra on the displayed array.
+Both algebras have finite dimension \(1+pn\).
+For \(d=2\) use the \(2\times1\) example, whose two structures have the same unique scalar character and admit no completely isometric algebra isomorphism between them.
+Doubling the second ideal norms changes the scalar norm of a nonzero ideal element and preserves that structure up to complete isometry by \(x\mapsto2x\) from the rescaled ideal to the old one.
+
+### Source scope
+
+I checked the cited editions and found no unresolved source issue for these uses.
+I accept Conway's norming functional, strict separation and Hilbert space results, with the inner product written linear in the second variable here.
+Paulsen's Theorem 13.4 gives Ruan's realization under the rectangular scalar bounds and direct sum rule.
+The sizes of the norming corners follow from the local proof.
+Meyer's Section 2 gives the open-ball comparison and trivial unitization, with the codomain of Theorem 2.7 read as the second unitization as explained in the source note.
+The fixed square levels of JKPP11 provide a comparison only.
+I checked the project arguments independently and did not audit the original external proofs in full.
 
 ## Review relationships
 
@@ -82,9 +136,17 @@ The Jordan–von Neumann polarization from the parallelogram law of \(N_e\) to r
 
 | Review | Target | Scope |
 | --- | --- | --- |
-| [Finding](#finding) | [Statement](../../claims/Yin_C_A2370_v1.md#statement) | Setup, forward \(2\)-positivity `(2-Pos)` in (2), Theorem 1 (Clauses 1–3), and Proposition 1, including all hypotheses, quantifiers, and boundary cases. |
-| [Finding](#finding) | [Argument](../../claims/Yin_C_A2370_v1.md#argument) | Complete proofs of Theorem 1 (Clauses 1–3) and Proposition 1, including extreme-point contact, the \(4\times 4\) scalar-shift perturbation for (5), automatic complex-bilinearity and associativity, and the universal \(-4\) eigenvalue obstruction on \(B^7\). |
-| [Finding](#finding) | [C1281 v2](../../claims/Yin_C_A1281_v2.md#decision-reviewed-bloch-ball-noncommutative-gelfand) | Interface verification for Lemma 1, Definition 1, Proposition 2 (including the \(7\)-point affine probe expansion and unconditional identities (14) and (16)–(18)), Theorem 1 (Clause 1), and Theorem 2 (Clauses 1–2), reusing unchanged independent coverage at its recorded scope. |
-| [Finding](#finding) | [C2349 v1](../../claims/Yin_C_A2349_v1.md#decision-reviewed-balls-and-associativity) | Interface verification for the \(d\in\{0,1,3,7\}\) Euclidean-ball classification under `(G1) + (G2)`, uniqueness and properties of the alternating cross product on \(\mathbb R^7\), forced oriented \(3\)-plane probes, and complex-bilinear product formula \(a\star b=\langle a,b\rangle 1+\mathrm i(a\times b)\) on \(B^7\), reusing unchanged independent coverage at its recorded scope. |
-| [Finding](#finding) | [Mun00](../literature/Mun00/readme.md#yin) | Source-completeness and hypothesis verification for Theorems 26.2 (p. 165), 27.4 (p. 174), and 37.3 (p. 234). |
-| [Finding](#finding) | [Con90](../literature/Con90/readme.md#yin) | Source-completeness and hypothesis verification for Theorems IV.3.9 (p. 111), V.7.4 (p. 142), V.7.8 (p. 144), and VIII.3.8 (p. 242). |
+| [Finding](#finding) | [C2370 statement](../../claims/Yin_C_A2370_v1.md#statement) | All hypotheses and conclusions, both sharp sizes, the failure in general and both categories. |
+| [Finding](#finding) | [C2370 argument](../../claims/Yin_C_A2370_v1.md#argument) | Whole argument including (1)–(7), rectangular realization, extension, all examples and endpoints. |
+| [Finding](#finding) | [A0009 v6](../../tasks/Yin_T_A0009_v6.md#contract) | Analytic calibration for Banach spaces and complex operator spaces with product and scalar action retained. |
+| [Finding](#finding) | [C2346](../../claims/Yin_C_A2346_v1.md#decision-reviewed-pair-reconstruction) | Order of multiplication, character separation and pair inclusion for arrows. |
+| [Finding](#finding) | [C2351](../../claims/Yin_C_A2351_v1.md#decision-reviewed-central-order-and-state-tests) | Central action and slopes in the polar construction. |
+| [Finding](#finding) | [C2353](../../claims/Yin_C_A2353_v1.md#decision-reviewed-polar-balls-and-probes) | Polar recognition, concrete representation, normalized maps, compression, Schur test and finite-level examples. |
+| [Finding](#finding) | [C2357](../../claims/Yin_C_A2357_v1.md#decision-reviewed-bloch-and-generated-cover) | Completely positive extension on the generated cover for finite matrix targets. |
+| [Finding](#finding) | [C1268](../../claims/Yin_C_A1268_v1.md#decision-reviewed-gauge-rigidity) | Item 4 and its exponent criteria for both spectra. |
+| [Finding](#finding) | [C1258 v2](../../claims/Yin_C_A1258_v2.md#decision-reviewed-compatible-spaces-and-minimal-valuations) | Stabilized multiplier preorders and normalized valuations at scale one. |
+| [Finding](#finding) | [Con90](../literature/Con90/readme.md#yin) | Second edition, I.3.4, I §6, III.6.5–6.7 and IV.3.9 for Hilbert duality, direct sums, norm attainment and strict separation. |
+| [Finding](#finding) | [Pau02](../../literature/pdf/Pau02.pdf#page=195) | Theorem 13.4 and the rectangular definitions on printed pp. 180–181. |
+| [Finding](#finding) | [Pau02 on maps](../literature/Pau02/readme.md#yin) | Printed pp. 73–75, 87 and 113 for normalized functionals, positive extension and the square matrix-target test. |
+| [Finding](#finding) | [Mey97](../literature/Mey97/readme.md) | Preprint v1, pp. 9–12, Lemma 2.2 and Theorems 2.3, 2.5 and 2.7, for attribution of the transform and unitization. |
+| [Finding](#finding) | [JKPP11](../literature/JKPP11/readme.md) | Preprint v1, Section 3, p. 4, fixed-level norms and Theorem 1 for comparison. |

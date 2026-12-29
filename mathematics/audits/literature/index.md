@@ -263,6 +263,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Sin07/Yin_U001](Sin07/Yin_U001.md) | Sin07-U001: Fixed-degree continuity of Mahler measure |
 | [Spe26/Yin_U001](Spe26/Yin_U001.md) | Spe26: Affine Determinant Proposal and Its Domain |
 | [Wei94/Yin_U002](Wei94/Yin_U002.md) | The tensor-algebra bimodule resolution of length one |
+| [Wei94/Yin_U003](Wei94/Yin_U003.md#wei94-u003) | Hochschild coface indices and scalar-preserving isomorphisms of square-zero extensions. |
 | [AEK19 source notes](AEK19/readme.md) | AEK19: the linear stability operator of the matrix Dyson equation |
 | [AK26 source notes](AK26/readme.md) | AK26: commutative covariance and spectral-radius boundaries |
 | [AZGL+18 source notes](AZGL+18/readme.md) | AZGL+18: capacity as a geodesically convex optimization problem |
@@ -886,3 +887,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [JKPP11 unaudited discovery overview](JKPP11/readme.md#unaudited-discovery-overview) | Extremal operator space norms with levels through a given size prescribed. |
 | [Rod80 unaudited discovery overview](Rod80/readme.md#unaudited-discovery-overview) | Numerical ranges, Hermitian elements and the natural involution. |
 | [BEZ02 unaudited discovery overview](BEZ02/readme.md#unaudited-discovery-overview) | The column criterion for contractive left multipliers. |
+| [Mey97 unaudited discovery overview](Mey97/readme.md#unaudited-discovery-overview) | Cayley transforms, unitizations, fixed-level contractions and operator spaces with zero multiplication. |
