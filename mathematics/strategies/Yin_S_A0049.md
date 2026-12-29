@@ -251,7 +251,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2354 v2](../claims/Yin_C_A2354_v2.md#decision-reviewed-single-crossing) uses these projections at the two ends of an edge, including nonabelian edges with the stated isomorphism and support tests.
    One shared input per crossing reduces the loss to \((\log 2)/2\) per unit of width.
    The closed path argument gives zero expectation even on private blocks, where the compression itself may survive.
-   Test whether the same estimate can be iterated with a cost for earlier vertex operations and a common height after enlarging the groups.
+   [C2356](../claims/Yin_C_A2356_v1.md#decision-reviewed-iterated-cost) carries a bound for integral linear circuits through a graph of groups when the vertex groups embed in one group and each edge is detected by infinite orbits there.
+   The price of each earlier operation enters once, even with repeated use of its outputs.
+   For instance determinant signs on finite powers suffice for a bound on doubles over intersections of equalizers, including retracts.
+   Apply the iteration to graph products by enlarging earlier vertices at the sites outside a link.
    [C2246](../claims/Yin_C_A2246_v1.md#decision-reviewed-series-identities) compares affiliated identities with Novikov series using an invariant random order compatible with a homogeneous quasimorphism.
    A nonunit modulus in the scaling equation forces the least height of the product of the two \(n\)-th powers to grow at least quadratically, and exponentially for inverses of \(1-g\) with \(\phi(g)\ne0\).
    The stated commuting abelian denominators permit transfer of the identity to series even without an order.
