@@ -117,6 +117,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    Infinitely many multipliers even on the unit circle at the stated small rank tolerance would force a fixed positive mass approaching zero on the two-letter orbit of C413.
    This would disprove the uniform lower bound on one finitely presented torsion-free group.
    Test whether the number of values can be made unbounded while holding the system sizes and support counts fixed.
+   [C2286](../claims/Yin_C_A2286_v1.md#decision-reviewed-moving-denominators) gives a finite set even across groups and labels for exact scaling with a common cyclic difference, or with two different cyclic directions under the stated intersection and product conditions.
+   It covers powers in distinct malnormal cyclic subgroups in the torsion-free case.
+   For this exact test look next at commensurate unequal denominators and at products lacking a finite expansion with simple poles.
    Set aside continuous variation of the multiplier.
    For two ordinary factors some cancelling class must contain at least three terms, including two of unequal magnitude.
    Under the two strict turn tests, [C2224](../claims/Yin_C_A2224_v1.md#decision-reviewed-overlap-degrees) requires a large common translation on the complete product table.
