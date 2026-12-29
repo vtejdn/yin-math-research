@@ -1069,6 +1069,9 @@ Recorded comparison consumers: [Yin_L_F0053 v1](../ledger/Yin_L_F0053_v1.md#whic
 <a id="series-residuals-and-hankel-conventions"></a>
 ### Formal series, residuals and Hankel conventions
 
+[E11 (1)](../claims/Yin_C_E0011_v1.md#holomorphic-reconstruction) uses the [formal Hankel convention](../audits/literature/BR10/Yin_U002.md#formal-hankel-rank) on actual positive-word coefficients.
+Its [letter counts](../claims/Yin_C_E0011_v1.md#exact-cost-in-a-larger-algebra) allow free base coefficients and distinguish the terminal negative powers of each Haar generator.
+
 Exact definition homes and conventions: [Complex formal-series interfaces](../audits/literature/Miy22/Yin_U002.md#formal-series-and-exact-interfaces), [recognizable representations and residuals](../audits/literature/BR10/Yin_U002.md#representations-and-residuals), [algebraic Hankel rank](../audits/literature/BR10/Yin_U002.md#formal-hankel-rank), and the separate [bounded Hankel operator and symbol conventions](../audits/literature/Par88/Yin_U001.md#hankel-symbol-conventions).
 
 Recorded consumer navigation: Statement/proof use: [Yin_C_F0015](../ledger/Yin_L_F0004_v1.md#yin_c_f0015-definitions); Hardy/Hankel comparison only: [Yin_C_F0004](../ledger/Yin_L_F0004_v1.md#yin_c_f0004-definitions).
@@ -1090,6 +1093,9 @@ Recorded consumer navigation: Statement/proof uses: [Yin_C_F0018](../ledger/Yin_
 
 <a id="commutator-domains"></a>
 ### Maximal bounded commutator derivatives
+
+[E10](../claims/Yin_C_E0010_v1.md#displacement-of-an-observed-space) defines the off-diagonal map of an observed space, its ordinary rank and the [vacuum compression on tensor powers](../claims/Yin_C_E0010_v1.md#tensor-powers-and-the-two-traces).
+[E11](../claims/Yin_C_E0011_v1.md#exact-cost-in-a-larger-algebra) uses this rank on closed graphs in the [Hankel test](../claims/Yin_C_E0011_v1.md#an-actual-hankel-matrix-inside-the-graph-test).
 
 Exact definition homes and conventions: [Yin_C_F0002, Statement (3), equation (M)](../claims/Yin_C_F0002_v1.md#statement) defines the maximal bounded commutator domain and its derivative; the minimal graph closure remains a separate construction.
 
@@ -1172,6 +1178,9 @@ Yin_C_F0111 uses it in the [nilpotent-vector criterion](../claims/Yin_C_F0111_v1
 
 <a id="capacity-and-affine-determinants"></a>
 ### Capacity, scaling and affine determinant constructions
+
+[E8](../claims/Yin_C_E0008_v1.md#a-single-action) defines the quadratic action with the two adjoint choices and its [two extremum orders](../claims/Yin_C_E0008_v1.md#two-orders-and-the-global-assertion).
+[E9](../claims/Yin_C_E0009_v1.md#the-capacity-test-and-nonnormal-shifts) uses the minimizing pair in its [conditional resolvent comparison](../claims/Yin_C_E0009_v1.md#conditional-comparisons) at positive regularization.
 
 These entries identify complete source definitions and local constructions.
 Their determinant identities, existence, uniqueness, attainment and review status remain assertions of the responsible materials.
@@ -1396,6 +1405,12 @@ The same verification permits complex and matrix coefficients.
 [C2269](../claims/Yin_C_A2269_v1.md#two-finite-observations) defines the trigger and response degrees for repeated inputs, the first absolute cost and the weighted sum of the later logarithmic delays.
 [C2277](../claims/Yin_C_A2277_v1.md#traces-on-the-same-algebra) specifies the integral subrings for simultaneous diagonal tests.
 [C2280](../claims/Yin_C_A2280_v1.md#two-small-changes-of-a-cyclic-unitary) distinguishes repeated copies of a substituted unitary from its image under the ambient group diagonal.
+
+### Relative linear presentations along a coproduct
+
+[E7](../claims/Yin_C_E0007_v1.md#operations-and-admissible-evaluations) specifies the iterated coproduct operations and their regular endpoints.
+Its [relative linear presentations](../claims/Yin_C_E0007_v1.md#algebraic-realization-and-observable-supports) count simple tensor multiplications outside the diagonal and measure the excess of the containing support.
+[E10](../claims/Yin_C_E0010_v1.md#full-kernels-and-rational-depth) uses the corresponding regular elimination on full solution spaces.
 
 ### Multiscale resolvent coefficients on graphs
 
