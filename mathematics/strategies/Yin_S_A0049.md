@@ -100,6 +100,8 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    Even a vanishing lower limit of \(t\) times the spectral mass above \(t\) forces descent to the group ring with the original coefficient group.
    [C2350](../claims/Yin_C_A2350_v1.md#decision-reviewed-inverse-tails) applies the descent to \(CAA^*=A^*\) with this format in each row of \(C\).
    With \(s\) weights a small spectral error above \(\gamma H^{-2s}\) gives a logarithmic lower bound of \(-(2s-1)\operatorname{rk}(A)\log H-O(1)\) for integral \(A\) of height at most \(H\), under the fixed uniform hypotheses.
+   [C2355](../claims/Yin_C_A2355_v1.md#decision-reviewed-commuting-primitive) recovers a common primitive from abelian fraction differences along any noncyclic torsion-free abelian subgroup.
+   The coefficients stay in the additive group of one chosen difference and its length bound increases by at most one, even for an increasing union of cyclic subgroups.
    Test the commuting pair with one free neighbor for fixed affiliated coefficients and changes of scale on both sides.
    [C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) shows that failure of A0002 already gives arbitrarily slow decay of \(tF_B(t)\) on single torsion-free amenable scalar squares with nonzero kernel, where \(F_B(t)\) counts positive singular values below \(e^{-t}\).
    The entire logarithm remains finite because each cut interval has summable cost.
