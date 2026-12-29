@@ -2267,6 +2267,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2288](Yin_R_A2288_v1.md) | Independent review of two commutators and the action on 168 coordinates | [v1](Yin_R_A2288_v1.md) |
 | [Yin_R_A2289](Yin_R_A2289_v1.md) | Independent review of the finite test for slow singular decay | [v1](Yin_R_A2289_v1.md) |
 | [Yin_R_A2290](Yin_R_A2290_v1.md) | Independent review of the determinant formula for two commuting shifts | [v1](Yin_R_A2290_v1.md) |
+| [Yin_R_A2291](Yin_R_A2291_v1.md) | Independent review of the one-shift coefficient formula | [v1](Yin_R_A2291_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
