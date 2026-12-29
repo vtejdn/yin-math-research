@@ -1433,3 +1433,7 @@ Its [relative linear presentations](../claims/Yin_C_E0007_v1.md#algebraic-realiz
 [C2366](../claims/Yin_C_A2366_v1.md#a-differential-without-a-choice-of-coefficients) describes differentials by commutators and [cochains with coefficients](../claims/Yin_C_A2366_v1.md#coefficients-and-cochains) by additive families of maps.
 [C2367](../claims/Yin_C_A2367_v1.md#triples-and-bounded-data) recovers spectral triples from a compact resolvent and a two by two order test.
 [C2370](../claims/Yin_C_A2370_v1.md#probes-with-the-product-retained) gives sharp probe sizes and the [square-zero presentations](../claims/Yin_C_A2370_v1.md#banach-and-operator-spaces) of Banach and operator spaces.
+[C2374](../claims/Yin_C_A2374_v1.md#a-maximum-on-each-fibre) recovers the Bloch envelope by maximizing a column norm and proves [automatic bilinearity](../claims/Yin_C_A2374_v1.md#automatic-algebraic-structure).
+[C2376](../claims/Yin_C_A2376_v1.md#recognition-from-the-given-probes) gives a scalar test for associativity and saturation together.
+[C2379 v2](../claims/Yin_C_A2379_v2.md#a-whole-interval-of-families) classifies the families giving the same associative product, with [separate tests for arrows](../claims/Yin_C_A2379_v2.md#the-standard-family-and-the-arrows).
+[C2383](../claims/Yin_C_A2383_v1.md#data-on-the-point-set) defines the spectrum on visible points alone, with [a preferred answer](../claims/Yin_C_A2383_v1.md#reading-translations-and-testing-the-relation) recovering translations.

@@ -1,0 +1,266 @@
+---
+author: Yin
+---
+
+# Reconstruction using only visible points
+
+The spectrum of [C2346](Yin_C_A2346_v1.md#decision-reviewed-pair-reconstruction) is built from an open part of a compact group.
+On 29 December 2026 UTC I asked on [S116](../strategies/Yin_S_A0116.md#route) how much structure one must specify on the complement for [A0009 v6](../tasks/Yin_T_A0009_v6.md#contract).
+None is needed.
+A partial sum and a comparison with **all four entries visible** suffice.
+The choice of a diagonal point when two answers compete is essential in characteristic two.
+
+## Statement
+
+### Data on the point set
+
+Take a Hausdorff space \(U\), possibly empty, and a continuous function \(e:U\to\mathbb T\setminus\{0\}\) for \(\mathbb T=\mathbb R/\mathbb Z\).
+Require the inverse image of each compact subset of that punctured circle to be compact.
+Use an extra formal zero as a possible input, with \(e(0)=0\).
+Take one partial operation \(s\) with values in \(U\), defined on triples \(x,y,z\) of inputs exactly when
+\[
+            e(x)+e(y)+e(z)\ne0,
+       \qquad e(s(x,y,z))=e(x)+e(y)+e(z)
+\]
+where the displayed equality is required whenever defined.
+Finally take a relation \(\preceq\) on \(U^2\).
+
+Let \(D\) consist of all continuous functions \(b:U\to\mathbb T\) with \(b(0)=0\) by convention, satisfying
+\[
+                 b(s(x,y,z))=b(x)+b(y)+b(z)
+ \tag{1}
+\]
+whenever defined.
+In particular \(e\in D\).
+Require \(D\) to separate \(U\).
+With pointwise addition and the discrete topology on \(D\), put \(X=\widehat D=\operatorname{Hom}(D,\mathbb T)\) with pointwise convergence, and \(\epsilon(x)=x(e)\) on \(X\).
+Then evaluation identifies \(U\) homeomorphically with the visible part \(\{\epsilon\ne0\}\) of \(X\).
+Write \(b(x)=x(b)\) in this identification.
+The compact group and all its characters are now available without any further data.
+
+### Reading translations and testing the relation
+
+For \(x\in U,\ b\in D,\ b(x)\ne0\), consider the possible answers \(y\in U\) to
+\[
+          b(u)=e(v)\qquad
+          \text{for all }(u,v)\preceq(x,y).
+ \tag{2}
+\]
+If \(x\) itself is an answer choose \(x\).
+Otherwise require a unique answer and choose it.
+Write \(\sigma_b(x)\) for the choice and require \(e(\sigma_b(x))=b(x)\).
+Define a map on \(U\) with values in \(X\) by
+\[
+        L_b x=
+        \begin{cases}
+           \sigma_b(x),& b(x)\ne0,\\
+           \sigma_{b+e}(x)-x,& b(x)=0 .
+        \end{cases}
+ \tag{3}
+\]
+Impose the following tests.
+
+1. Each \(L_b\) is continuous on \(U\) into \(X\) and respects (1) with addition in \(X\), using zero at the formal zero.
+   Thus \(L_b\) extends uniquely to a continuous additive endomorphism of \(X\).
+2. Among continuous additive endomorphisms \(T\) of \(X\) commuting with all \(L_b\), the characters \(\epsilon T\) separate points of \(X\).
+3. For all \(x,y,u,v\in U\),
+   \[
+     (u,v)\preceq(x,y)
+       \quad\Longleftrightarrow\quad
+     \bigl(L_a x+L_b y=0\ \Longrightarrow\ L_a u+L_b v=0
+                                      \text{ for every }a,b\in D\bigr),
+   \tag{4}
+   \]
+   where the quantifier governs the whole implication.
+
+These spaces give exactly the spectra of all unital associative rings, including the zero ring.
+The ring of sections is \(D\) with pointwise addition, unit \(e\) and product
+\[
+                    ab=b L_a .
+ \tag{5}
+\]
+On a ring \(A\), take the visible part of \(\widehat{A_{\rm add}}\) as in C2346, restrict the unit test and use the specified partial sums of characters.
+The relation is the restriction to visible entries of
+\[
+   P_A(x,y)=\overline{\{(T_c x,T_c y):c\in A\}},
+       \qquad (T_c x)(t)=x(tc).
+ \tag{6}
+\]
+In particular a section is an honest circle-valued function on the point set.
+Extending (4) to all points of \(X\) recovers the full structure of C2346.
+
+### Arrows
+
+For spaces \(U_B,U_A\) with the recovered sections \(B,A\), take continuous maps \(f:U_B\to U_A\) preserving \(e\) and \(s\), with \(f(0)=0\) on the extra input.
+Require
+\[
+             f(\sigma_{b f}(x))=\sigma_b(fx)
+                  \qquad(x\in U_B,\ b\in A,\ b(fx)\ne0).
+ \tag{7}
+\]
+These are precisely pullbacks under unital homomorphisms \(A\to B\).
+Together with (5)–(6) this gives a contravariant equivalence, with the same structural additions as in C2346 and its subsequent specializations.
+In particular a homeomorphism preserving the three data \(e,s,\preceq\) in both directions already gives an isomorphism.
+
+## Argument
+
+### The additive envelope from partial sums
+
+In the abstract construction the evaluation map \(i:U\to X\) is continuous and injective.
+Its image is closed relative to \(\{\epsilon\ne0\}\).
+In fact for each compact neighbourhood \(C\) of a nonzero circle value avoiding zero, the image of \(e^{-1}(C)\) is compact, and on this compact set evaluation is a homeomorphism onto its image.
+Such neighbourhoods also prove continuity of the inverse on the whole image.
+
+The subgroup generated by the image is dense in \(X\) since any character vanishing there is zero, by the character and closed subgroup separation results in [C2346](Yin_C_A2346_v1.md#character-separation-used-in-both-directions).
+Even finite sums without negatives, including the empty sum, are dense.
+Indeed the closure of that monoid contains the negative of each generator \(w\).
+For any neighbourhood of zero, compactness puts two distinct positive multiples, with possibly equal values, within a common translate of a smaller neighbourhood whose differences lie in the given one.
+Subtracting the earlier multiple from the later gives a positive multiple arbitrarily close to zero, and reducing its coefficient by one approximates \(-w\).
+
+Every such sum with nonzero unit test is a single point of the image.
+For two terms use the third input zero.
+For three or more, combine the first two if their unit tests have nonzero sum.
+Otherwise combine them with the third, whose test is nonzero.
+Induction finishes and the image is dense in the open visible part, hence equals it.
+The empty case gives the trivial group directly.
+For a continuous map from \(U\) into \(X\) respecting the sums, compose with each \(b\in D\).
+The resulting functions belong to \(D\) and depend additively on \(b\).
+They define an additive endomorphism of \(D\), whose dual extends the map as asserted in test 1.
+Density of the generated subgroup gives uniqueness.
+
+Conversely, start with the actual visible part of a compact group from a ring.
+Properness of the unit test and separation are immediate from compactness and evaluation.
+We must show that an arbitrary function \(b\) as in (1) comes from an additive character.
+Work in the nonempty case.
+On visible \(x\) we have \(b(-x)=-b(x)\) by testing \(x,-x,x\).
+For \(z\) in the kernel of the unit test put
+\[
+                    \widetilde b(z)=b(w+z)-b(w)
+\]
+for any visible \(w\).
+The value is independent of \(w\) by testing \(w+z,-w,w'\) at a second visible \(w'\).
+Use \(b\) unchanged on visible points.
+This extension is additive on the kernel by taking two successive differences.
+It is additive on a visible point plus an element of the kernel by definition.
+Two visible points with visible sum use (1), and if \(x+y\) is invisible use \(w=-y\) in the definition.
+The extension is continuous near the kernel since for fixed \(w\) the same difference formula works also on nearby visible \(z\) with \(w+z\) visible.
+That follows from the partial sum with third input zero.
+It is the unique continuous character extending \(b\) since these differences exhaust the kernel.
+Thus \(D\) recovers the original additive group, by C2346.
+
+### Why the preferred answer is left translation
+
+For two visible points \(x,y\) of a ring \(A\), let \(H\) be the subgroup of the additive group of \(A\) generated by
+\[
+        \{c\in A:x(c)\ne0,\ y(c)\ne0\}.
+\]
+It is the whole group unless \(x,y\) are distinct characters of order two.
+In that case \(H=\ker(x+y)\).
+
+Here are details of the three-subgroup argument, the abelian case of Scorza's theorem as recorded in [Lucchini and Maróti](../audits/literature/LM10/readme.md#yin).
+If \(H\) is proper, the group is covered by the three proper subgroups \(H,\ker x,\ker y\).
+Two proper subgroups never cover, as is seen by adding elements from their two differences when they are incomparable.
+Thus each of the three has an element outside the other two.
+An element in two subgroups belongs to the third, by adding an element exclusive to the third and using the cover.
+Modulo their common intersection, all pairwise intersections are now trivial.
+Pick a nonzero element of one subgroup in this quotient.
+Adding it to any nonzero element of a second gives an element of the third.
+The difference for two choices in the second would lie in both the second and third, so those choices coincide.
+By symmetry each subgroup has order two in the quotient and the quotient has order four.
+In particular both characters have order two and different kernels.
+Conversely for such characters the simultaneous nonzero set is the common fibre with both values \(1/2\).
+It contains \(1\), and its differences fill the common kernel.
+This gives \(H=\ker(x+y)\).
+
+Write \(L_b^0 x\) for the actual character \(t\mapsto x(bt)\) on \(A\).
+For (2) it suffices to test lower pairs of the form \((T_c x,T_c y)\) which are visible.
+They are dense in the visible lower set by (6) and openness of visibility.
+Thus the test is precisely
+\[
+                          (L_b^0 x-y)|_H=0 .
+ \tag{8}
+\]
+If \(b(x)\ne0\), the choice \(y=L_b^0x\) always works.
+There is no other choice unless the exception for \(H\) applies.
+In that case any character vanishing on \(H\) is zero or \(x+y\) since the quotient has order two.
+Hence either \(L_b^0x=y\) or \(L_b^0x=x\).
+For \(y=x\), the test holds exactly when \(L_b^0x=x\).
+This proves the preferred answer rule, including the value of \(e\) on the answer.
+For example in \(A=\mathbb F_2\times\mathbb F_2\) take the two coordinate characters as \(x,y\) and \(b=1\).
+Both answers work, and only the diagonal gives the correct action of the unit.
+When \(b(x)=0\), subtracting \(x\) in (3) recovers \(L_b^0x\) as well.
+
+This proves test 1 on a ring.
+The \(T_c\) commute with all \(L_b^0\) and give separating characters at the unit, proving test 2.
+For (4), transfer of the two-term relations under simultaneous right translations and closed subgroup separation give exactly (6), by [the converse in C2346](Yin_C_A2346_v1.md#from-a-space-to-its-sections).
+This proves test 3.
+
+### Recognition and functoriality
+
+Starting instead with the abstract data, the prescribed unit values and (3) give \(\epsilon L_b=b\) on \(U\), hence on \(X\).
+Let \(\mathscr T\) be the commutant of the \(L_b\) in the continuous additive endomorphisms, and \(\mathscr L=\mathscr T'\).
+Both are unital subrings under composition.
+The characters \(\epsilon L\) for \(L\in\mathscr L\) contain all of \(D\).
+Moreover \(\epsilon L=0\) implies \(\epsilon TL=\epsilon LT=0\) for all \(T\in\mathscr T\), so \(L=0\) by test 2.
+Consequently \(\mathscr L=\{L_b:b\in D\}\), and \(\mathscr T\) is its commutant.
+The additive family \(\epsilon\mathscr T\) is all of \(D\) by test 2 and compact character separation in C2346.
+The map \(T\mapsto\epsilon T\) is also injective by symmetry.
+
+Write \(T_b\) for its inverse at \(b\).
+Commutation gives
+\[
+           b L_a=\epsilon T_b L_a=\epsilon L_a T_b=a T_b .
+\]
+Thus (5) transports composition in \(\mathscr T\) to \(D\), including the unit and both distributive laws.
+The maps \(T_b,L_a\) are the translations of the resulting ring by evaluation of this equality on \(X\).
+The right side of (4) now describes (6) by closed subgroup separation as before.
+Thus the original point relation is recovered exactly.
+The partial sum is recovered by (1) and separation.
+There is no need to specify a group law outside the given partial operation or any tests indexed by a prescribed ring.
+
+A map preserving the given unit tests and partial sums pulls sections back to sections by composition, giving an additive unital \(h:A\to B\).
+If \(h\) is multiplicative then the dual map satisfies \(f L_{h(b)}=L_b f\) on the compact groups, so (7) holds.
+Conversely the original point map is the restriction of this dual group map by evaluation.
+By (3), condition (7) gives the displayed intertwining at visible points even for \(b(fx)=0\), by using \(b+e\) and subtracting \(fx\).
+It then holds on the whole group.
+Testing on any section \(a\in A\) gives \(h(ba)=h(b)h(a)\).
+The given maps compose by ordinary composition, and the evaluation identifications are natural by evaluation on composites.
+A structure-preserving homeomorphism with structure-preserving inverse transports the full test (2) and the priority of the diagonal, so satisfies (7).
+Finally the formulas recover the objects and arrows of C2346 on the compact groups, so each specified additional structure there can be transported without any new choice of the base.
+
+## Current assessment
+
+[Selected decision](#decision-reviewed-visible-reconstruction)
+
+## Assessment history
+
+### Decision initial
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-29T16:28 |
+| status | open |
+| reason | The presentation on the visible part and the exact arrow rule await independent review. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Intrinsic visible sums, comparison, sections, diagonal preference and conditional intertwining. |
+| argument | [Argument](#argument) | Completion, extension, three subgroups, preferred translation, commutants, relation transfer and arrows. |
+| dependency | [C2346](Yin_C_A2346_v1.md#decision-reviewed-pair-reconstruction) | Character extension and separation, orbit and opposite actions, equivalence and recovery of the pair relation. |
+| support | [LM10](../audits/literature/LM10/readme.md#yin) | Scorza's three-subgroup theorem for attribution, proved here for abelian groups. |
+
+### Decision reviewed-visible-reconstruction
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-29T16:34 |
+| status | proved |
+| reason | I accept the proof with no auxiliary group or invisible pair entries in the initial data. Ambiguity in the point choice comes from order-two characters, which can occur even for rings of characteristic zero. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Intrinsic visible sums, comparison, sections, diagonal preference and conditional intertwining. |
+| argument | [Argument](#argument) | Completion, extension, three subgroups, preferred translation, commutants, relation transfer and arrows. |
+| dependency | [C2346](Yin_C_A2346_v1.md#decision-reviewed-pair-reconstruction) | Character extension and separation, orbit and opposite actions, equivalence and recovery of the pair relation. |
+| support | [LM10](../audits/literature/LM10/readme.md#yin) | Scorza's three-subgroup theorem for attribution, proved here for abelian groups. |
+| review | [R2352](../audits/reviews/Yin_R_A2352_v1.md#finding) | Whole reconstruction, forward and reverse, the three-subgroup argument, topology, selection at the diagonal and precise arrow test. |
