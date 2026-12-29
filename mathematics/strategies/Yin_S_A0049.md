@@ -168,6 +168,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    On an integral Gram matrix the pivots are bounded and positive.
    In a smallest failure the last two carry the divergent loss, and at integral rank the last one suffices.
    The inversions in the formulas still prevent a reduction to integral scalars.
+   [C2466](../claims/Yin_C_A2466_v1.md#decision-reviewed-lamp-compression) reduces either finiteness test on torsion-free groups to integral squares of size equal to the ceiling of the rank, allowing two wreath extensions.
+   With fewer rows the discarded squared mass sets a lower threshold for the comparison of logarithms.
+   With many rows the first correction uses only the rank and the diagonal traces of the range projection.
+   Test whether an integral transformation can preserve the last fraction of rank in a full square without an input of complementary rank.
    [C2459 v2](../claims/Yin_C_A2459_v2.md#decision-reviewed-network-cuts) treats a transfer matrix with arbitrary bounded coefficients and feedback.
    A single family of rational contractions attains maximum rank and approximates the best regularized logarithms over finite tracial extensions at every scale, counting the feedback denominator.
    In particular the integral equations with one fresh lamp per relay coefficient have finite logarithm exactly when all cuts of minimum rank do.
