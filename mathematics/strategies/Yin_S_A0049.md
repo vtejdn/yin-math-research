@@ -139,6 +139,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2404](../claims/Yin_C_A2404_v1.md#decision-reviewed-varying-subgroups) lets the subgroup and its rational regular expressions vary under the determinant sign.
    Even with a small spectral error there are effective divisibility tests for a target of rank bounded below.
    A fixed rank denominator on the subgroup gives exact finite word tests for the weight kernel in every ambient group.
+   [C2407](../claims/Yin_C_A2407_v1.md#decision-reviewed-module-recovery) makes the subgroup coefficients themselves unknown, with no bound on their norms or expression lengths.
+   The image on affiliated subgroup columns is closed in measure.
+   For abelian fractions the subgroup kernel has a finite system over the subgroup, and under subgroup logarithmic bounds and a rank denominator a uniform spectral tolerance forces exact solvability.
    Test whether an ideal of the required size persists over more general solvable kernels.
    Test the commuting pair with one free neighbor for fixed affiliated coefficients and changes of scale on both sides.
    [C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) shows that failure of A0002 already gives arbitrarily slow decay of \(tF_B(t)\) on single torsion-free amenable scalar squares with nonzero kernel, where \(F_B(t)\) counts positive singular values below \(e^{-t}\).
