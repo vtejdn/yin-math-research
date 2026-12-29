@@ -49,12 +49,40 @@ This gives (1) by the image intersection in C2218 and linear extension.
 The weights are in the finite field and need not be nonnegative or supported on squares.
 The no-stationary-probability argument of [C2235](../claims/Yin_C_A2235_v1.md#the-finite-field-statement) cannot be applied directly.
 
+## A second form of the test
+
+Write \(m=(p-1)/2\) and \(\chi=q^m\).
+For a normalized solution through \(p-1\), the additional equation is also equivalent to
+\[
+           \Lambda\big((y^{m+1}-\chi(y-1)^{m+1}) B h\big)=0 .         \tag{2}
+\]
+Indeed \(L h=(q-1)B h\) and \(\Lambda R=0\) give \(\Lambda B h=0\) and \(\Lambda(x\Delta h)=0\).
+Use \(y^{m+1}h\) as input of degree \(m+r\le p-1\).
+In the two translated powers \((x\pm1)^{p+1}\) the even part is \(y^{m+1}+1\) and the odd part is \(x^p+x\).
+The \(B\)-image of the additional factor \(y^{m+1}\) is \(q\chi(y-1)^{m+1}\).
+Substituting \(A h=q B h\) and integrating against \(\Lambda\) gives
+\[
+ \Lambda(x^p\Delta h)
+        =-q\,\Lambda\big((y^{m+1}-\chi(y-1)^{m+1})B h\big).
+\]
+In particular for square \(q\) this tests only moments of degree at most \(m+r-1\).
+In the allowed range the condition \(\chi=1\) is equivalent to \(r\mid m\), which is stronger than \(r\le m\).
+
+The Frobenius identity also iterates.
+For \(j\ge1\),
+\[
+ L((y^{p^j}-y)h)=2(x^{p^j}-x)\Delta h ,
+\]
+since \(A(y^{p^j}-y)=y^{p^j}-y\), \(B(y^{p^j}-y)=q(y^{p^j}-y)\) and the odd difference of the added factor is \(2(x^{p^j}-x)\).
+Thus an annihilator on the full polynomial ring must have zero values on every \(x^{p^j}\Delta h\).
+This does not show that the higher conditions are independent.
+
 ## Finite evidence
 
-For \(7\le p<1051\) prime and all the indicated \(q\), there are 52118 pairs.
-In 129 cases the constant is absent through degree \(r\).
+For \(7\le p<3001\) prime and all the indicated \(q\), there are 368246 pairs.
+In 287 cases the constant is absent through degree \(r\).
 Of these exactly \((p,q,r)=(11,4,5),(31,15,10),(41,14,8)\) first give the constant at degree \(p-1\).
-In the other 126 cases the first such degree is \(p+r-1\).
+In the other 284 cases the first such degree is \(p+r-1\).
 Thus the additional test is needed in this range.
 
 Here are two computations used to check the counts.
@@ -84,6 +112,21 @@ The second used factorials below \(p\) and binomial expansion with \((1+x)^p=1+x
   by the same pivots.
   The only inputs of degrees between \(p\) and \(p+r-2\) mapping to the old range have zero high part by C2218, so a new constant here is first available at \(p+r-1\).
 
-The subtotals below and above 550 were 15160 and 36958 pairs, with 80 and 49 first-row survivors respectively.
+The subtotals on \([7,550),[550,1051),[1051,3001)\) were 15160, 36958 and 316128 pairs, with 80, 49 and 158 first-row survivors respectively.
+Both computations gave the same totals and the same three early failures.
+For the extended check the first pass used blocks of 45 forward rows or 49 reverse columns, reducing each solved moment or multiplier before reusing it.
+In the reverse pass the terms for already processed columns of a block can be stored in two lists of multipliers, one for \(A\) and one for \(B^0\).
+The two products with the remaining columns are then subtracted with opposite signs.
+All matrix products performed with binary64 entries before reduction had integer summands and absolute sums below \(2^{53}\), since each dot product of reduced entries has length at most \(p\) and absolute sum at most \(p^3\).
+The other modular operations used integer arithmetic.
+
+One cannot use the same proposed stopping degree for primitive \(q\).
+For \(p=41,\ q=15,\ r=40\), the first constant row occurs at degree 1120.
+The forward recurrence checked this through degree 1681.
+A second calculation formed the ordinary rows through 1120 using base-41 digits for each binomial coefficient, with no truncation of the upper digits.
+Apply the descending-column elimination just described, keeping the same row operations on the unit coordinate vectors indexing the inputs.
+The first constant pivot is at 1120 and the normalized combination uses 1082 nonzero coefficients.
+Summing those multiples of the original rows gives 1 in column zero and 0 in all other columns.
+The lower bound on the first degree follows from the absence of an earlier pivot in column zero.
 This computation is finite and does not settle the question about infinitely many primes.
 The remaining issue is to exclude a normalized left solution satisfying (1), or to explain exactly which further obstruction is needed.
