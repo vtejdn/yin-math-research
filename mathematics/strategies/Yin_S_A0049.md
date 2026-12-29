@@ -138,7 +138,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    The two orders of multiplication can be compared on one fixed quotient with permutation actions, even when some low degrees admit exact coincidences of pole ratios.
    [C2271](../claims/Yin_C_A2271_v1.md#decision-reviewed-nested-poles) excludes the target multiplier also when the actual pole sets are nested with matching maximum orders at the shared poles.
    For simple roots on one direction the remaining case has a shared pole and an exclusive pole on each side.
-   Test whether growth on a pair of different pole coordinates can persist under the two shift recurrences.
+   [C2278](../claims/Yin_C_A2278_v1.md#decision-reviewed-vanishing-regular-values) requires a nonzero regular value at some exclusive pole in this remaining simple-root case.
+   The regular values are read on the cyclic subgroup itself.
+   Test whether the two-sided denominator identity can bound the growth on the remaining pairs of pole coordinates using the distortion of this subgroup.
    [C2265](../claims/Yin_C_A2265_v1.md#decision-reviewed-cyclic-shifts) requires a drop in a maximum pole order from each factor when the actual cyclic denominators are coprime on one subgroup or are full power differences in two nonconjugate malnormal directions.
    This applies at the target multiplier and uses a scalar recurrence for one of the two exponents.
    [C2268](../claims/Yin_C_A2268_v1.md#decision-reviewed-diagonal-cyclic-poles) excludes the target multiplier even with simultaneous loss for two nonconjugate malnormal cyclic directions with simple poles at roots of unity.
