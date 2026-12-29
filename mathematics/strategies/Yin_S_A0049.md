@@ -113,6 +113,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2282](../claims/Yin_C_A2282_v1.md#decision-reviewed-projected-multipliers) extends finiteness at fixed operator coefficients to projected systems with arbitrary relative inverses and small rank error.
    The tolerance and the number bound are uniform across the algebras and coefficients, though the exceptional values can depend on them.
    Thus for \(PQ=e^{-c}QP\), \(c>0\), nonzero scalar multiples of distant \(P^a Q^b\) stay a positive rank distance from any bounded expression form on a fixed tuple.
+   [C2285](../claims/Yin_C_A2285_v1.md#decision-reviewed-common-list) permits all group labels and automorphisms to vary.
+   Infinitely many multipliers even on the unit circle at the stated small rank tolerance would force a fixed positive mass approaching zero on the two-letter orbit of C413.
+   This would disprove the uniform lower bound on one finitely presented torsion-free group.
+   Test whether the number of values can be made unbounded while holding the system sizes and support counts fixed.
    Set aside continuous variation of the multiplier.
    For two ordinary factors some cancelling class must contain at least three terms, including two of unequal magnitude.
    Under the two strict turn tests, [C2224](../claims/Yin_C_A2224_v1.md#decision-reviewed-overlap-degrees) requires a large common translation on the complete product table.
