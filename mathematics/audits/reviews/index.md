@@ -2230,6 +2230,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2251](Yin_R_A2251_v1.md) | Ordinary zero products after grouping by the commensurator | [v1](Yin_R_A2251_v1.md) |
 | [Yin_R_A2252](Yin_R_A2252_v1.md) | Independent review of the common multiplier list and the conjugacy orbit in C2285 | [v1](Yin_R_A2252_v1.md) |
 | [Yin_R_A2253](Yin_R_A2253_v1.md) | Uniform multipliers for moving cyclic denominators | [v1](Yin_R_A2253_v1.md) |
+| [Yin_R_A2254](Yin_R_A2254_v1.md) | Independent review of integer scales and spectral cuts in C2287 v1 | [v1](Yin_R_A2254_v1.md) |
+| [Yin_R_A2255](Yin_R_A2255_v1.md) | Integer scales and moving spectral cuts for one real parameter per sign | [v1](Yin_R_A2255_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

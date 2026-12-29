@@ -299,6 +299,11 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    For a fixed loss in the power patterns of C2261 one must therefore reach \(s\le e^{-c m_j}\) for some \(c>0\).
    [C2275](../claims/Yin_C_A2275_v1.md#decision-reviewed-projection-comparison) controls the slope on the entire logarithmic axis with error \(h/(L+1)\), even at a changing real center for self-adjoint tests.
    Here \(h\) is the free rank of a linear system presenting the graph.
+   For fixed letters in fixed factors, letting the tested length grow gives the pointwise rank and slope hypotheses of [C2287 v2](../claims/Yin_C_A2287_v2.md#decision-reviewed-integer-scales) by C2275 (3), using scalar dilates for the rank.
+   Thus products of spectral projections of fixed self-adjoint expressions compare uniformly at moving cuts even without a discrete rank assumption on the free model.
+   More generally each sign allows a fixed rational curve of coefficients in one real variable.
+   The integer scales have finite first moment in (2) there.
+   A norm ratio on a mixed subspace cannot locate the spectral mass for several independent variables.
    [C2276](../claims/Yin_C_A2276_v1.md#decision-reviewed-unit-powers) gives two uniform power bounds after scaling each unit of positive singular mass by its own geometric mean on any fixed tree of free products and direct products by torsion-free abelian groups.
    The scalar step uses two alternative rows of weight one half and the integer rank of each trial restriction.
    [C2279](../claims/Yin_C_A2279_v1.md#decision-reviewed-logarithmic-means) gives a uniform \(O(\log L/L)\) error at every spectral cut and for each logarithmic mean after trimming mass \(D/(L+1)\) at each end of its unit interval and restoring length one.
