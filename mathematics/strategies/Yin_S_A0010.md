@@ -100,6 +100,9 @@ Test whether finite integral solutions on the base yield a computable upper appr
 [C2212](../claims/Yin_C_A2212_v1.md#decision-reviewed-loss-entropy) proves the return comparison of [L175](../ledger/Yin_L_A0175_v1.md#periodic-tests).
 All scalar contractions in the rational regular closure with injective defect have finite entropy of norm loss on an amenable group.
 The extension to a singular defect and vanishing powers in the tracial 2-norm would already imply A0002.
+[C2213](../claims/Yin_C_A2213_v1.md#decision-reviewed-centralizer-support) requires just one translating element and commuting translates for the support test.
+Under failure no amenable torsion-free enlargement of the same word problem degree need recover their join by a finite regular expression.
+Test whether finite solutions give an upper approximation to this join in the word problem.
 [C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) uses such bits at a fixed determinant cost to prescribe logarithms on an interval with the same nonzero kernel.
 Under failure even the word problem need not compute the value or a rate of decay for the scaled tail.
 Look for an effective bound on this subclass using exact finite solutions, allowing constants depending on the individual square.

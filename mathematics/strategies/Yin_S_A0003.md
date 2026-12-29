@@ -76,8 +76,10 @@ Focus strictly on discriminating tests applicable to barrier-bearing torsion-fre
    A0004 is equivalent to generation of its kernel on two consecutive heights over the universal base, or to computability in the halting oracle of the sum of the missing dimensions.
    Under failure each term can be computable in that oracle while the sum has degree \(0''\).
    [C2203](../claims/Yin_C_A2203_v1.md#decision-reviewed-window-cost) identifies the sum with the rank of the constant coefficient of one diagonal entry of the kernel projection.
-   Under failure its support can lie outside the division closure even on the full product with computable complex coefficients.
-   Test whether every such support trace admits an upper approximation in the halting oracle, for example by a kernel over the base.
+   [C2213](../claims/Yin_C_A2213_v1.md#decision-reviewed-centralizer-support) excludes the support even from the complex regular closure of every finitely generated recursively presented torsion-free overgroup on an example under failure.
+   Thus the tensor test now uses just the fixed finitely presented pair \(U\le U\times\mathbb Z\).
+   Test directly whether the join of commuting translates of one rational regular projection by one group element must be regular after a recursively presented torsion-free enlargement.
+   A construction must handle arbitrarily late first witnesses in (6) of C2213.
    [C2212](../claims/Yin_C_A2212_v1.md#decision-reviewed-loss-entropy) detects failure by a single stopped shift whose powers are partial isometries with squared tracial 2-norms tending to zero but infinite entropy of the losses.
    For exact descent in [C2205](../claims/Yin_C_A2205_v1.md#decision-reviewed-solvable-descent) the base is still the fixed universal group.
    Even allowing all complex coefficients on the base, descent from the specified solvable products is equivalent to A0004.
