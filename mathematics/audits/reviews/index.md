@@ -2262,6 +2262,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2283](Yin_R_A2283_v1.md) | Opposite endpoint bounds and both orders of odd mixed moments | [v1](Yin_R_A2283_v1.md) |
 | [Yin_R_A2284](Yin_R_A2284_v1.md) | Independent review of the dyadic series on the original lamp sites | [v1](Yin_R_A2284_v1.md) |
 | [Yin_R_A2285](Yin_R_A2285_v1.md) | Independent review of the three-period commutator criterion | [v1](Yin_R_A2285_v1.md) |
+| [Yin_R_A2286](Yin_R_A2286_v1.md) | Positive solutions for hyperbolic triples and the two logarithmic tails | [v1](Yin_R_A2286_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
