@@ -91,6 +91,8 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2340](../claims/Yin_C_A2340_v1.md#decision-reviewed-small-rank-divisibility) drops both requirements on the first directions in the modulus bound when at most two occur per row.
    At an amenable limit one can clear all first differences with arbitrarily small loss of rank.
    This also works for more first directions when their subgroup stays amenable at every limit, in which case there is no common power condition on the second directions.
+   [C2343](../claims/Yin_C_A2343_v1.md#decision-reviewed-varying-powers) replaces the common power condition throughout by preservation of the absolute value of each exponent in a conjugacy of powers.
+   The normalizing powers can vary without bound, even with both groups finitely generated and torsion-free.
    Test the remaining cases of three first directions, especially a commuting pair with one free neighbor, and the effect of changes of scale under conjugation by the fixed subgroup.
    [C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) shows that failure of A0002 already gives arbitrarily slow decay of \(tF_B(t)\) on single torsion-free amenable scalar squares with nonzero kernel, where \(F_B(t)\) counts positive singular values below \(e^{-t}\).
    The entire logarithm remains finite because each cut interval has summable cost.
@@ -226,7 +228,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    The example uses smooth circle functions with infinite Fourier series.
    [C2341](../claims/Yin_C_A2341_v1.md#decision-reviewed-strict-gram-test) rules out identical initial normal factors of finite support under separate group automorphisms.
    For an injective factor \(A\) in \(AA^*=\lambda\alpha(A)\beta(A)^*\) with \(|\lambda|>1\), neither the two input Grams nor the two output Grams of the transported factors can commute.
-   Test whether one can iterate the product identity without commuting the two middle factors.
+   [C2344](../claims/Yin_C_A2344_v1.md#decision-reviewed-gram-entropy) iterates by compressing the inverse of \(AA^*\) at one projection throughout the walk.
+   It excludes virtually cyclic actions and bounds the lower limit of \(L_T(AA^*)/\log T\) below by \(\log|\lambda|\) divided by the entropy rate.
+   The periods two and three raise the necessary constant by a factor greater than twelve.
+   Test whether the common small spectral spaces for the inverse semigroup force a restriction of the supports.
    [C2246](../claims/Yin_C_A2246_v1.md#decision-reviewed-series-identities) compares affiliated identities with Novikov series using an invariant random order compatible with a homogeneous quasimorphism.
    A nonunit modulus in the scaling equation forces the least height of the product of the two \(n\)-th powers to grow at least quadratically, and exponentially for inverses of \(1-g\) with \(\phi(g)\ne0\).
    The stated commuting abelian denominators permit transfer of the identity to series even without an order.
