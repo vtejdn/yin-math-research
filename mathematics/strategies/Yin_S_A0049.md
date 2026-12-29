@@ -117,6 +117,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2378](../claims/Yin_C_A2378_v1.md#decision-reviewed-metabelian-grid) extends the conclusion to a pair with nonzero powers generating any torsion-free metabelian group.
    Comparing the row and column polynomials on a grid of powers gives minors in the annihilator of the primitive modulo abelian fractions and small tails.
    At rational rank at least two of the derived group the minors have no common nonunit factor on a finite lattice, and at rank one every difference there has a power in the annihilator.
+   [C2377](../claims/Yin_C_A2377_v1.md#decision-reviewed-interpolation) handles a column of repeated first differences generating a nonamenable group, using rational interpolation on each finite orbit and separate integral recovery.
+   The row bounds of C2364 thus extend to repeated powers for a pair on a closed family with the stated effective promises, including all torsion-free metabelian first groups.
+   Test whether an ideal of the required size persists over more general solvable kernels.
    Test the commuting pair with one free neighbor for fixed affiliated coefficients and changes of scale on both sides.
    [C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) shows that failure of A0002 already gives arbitrarily slow decay of \(tF_B(t)\) on single torsion-free amenable scalar squares with nonzero kernel, where \(F_B(t)\) counts positive singular values below \(e^{-t}\).
    The entire logarithm remains finite because each cut interval has summable cost.
