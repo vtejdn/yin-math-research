@@ -138,6 +138,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2418](../claims/Yin_C_A2418_v1.md#decision-reviewed-gram-flags) extends the bound to \(n\) vectors with constant \(c_n=(n^{n-2}/(n-1)^{n-1})^{n/2}\) for \(n\ge2\).
    The bound improves with a common kernel and limits the index of the integral lattice on any \(n\) group elements to \(c_n^{-1/2}\).
    For the entire two dimensional result the sign on \(G\) itself and integral ranks over the algebraic numbers suffice, with any height.
+   [C2423](../claims/Yin_C_A2423_v1.md#decision-reviewed-fourier-restriction) constructs rings containing the integral group rings on all groups with the sign, retaining the sign for every matrix.
+   They allow successive generalized inverses at logarithm zero, limits for the trace of \(\log(1+|\cdot|)\) on differences and restriction of integrable elements to a coset of the kernel of any homomorphism into a sofic group.
+   A finite list of cosets with arbitrary affiliated coefficients can be separated even in the presence of an integrable remainder.
+   On sofic groups the integrable elements of these larger rings are exactly the integral group rings.
    [C2399](../claims/Yin_C_A2399_v1.md#decision-reviewed-relative-tails) treats abelian fractions with arbitrary affiliated right coefficients over a subgroup.
    A vanishing lower limit of \(t\,d_T(t)\) forces a finite coset sum whose coefficients use only integral abelian fractions of the subgroup acting on the original coefficients.
    Thus for trace-integrable values one can place the ring of C2396 on one side and abelian fractions of any overgroup on the other, with soficity needed only in the subgroup.
