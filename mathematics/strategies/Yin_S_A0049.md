@@ -235,7 +235,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    No nesting or upper tail bound is required, but the width can grow exponentially.
    [C2313](../claims/Yin_C_A2313_v1.md#decision-reviewed-doubled-cuts) requires at least \(2^m\) cosets after \(m\) signed steps unless the common tail has a lower power bound strictly heavier than \(1/t\).
    Without such a heavier bound the infinite intersection contains a proper copy of itself under the inverse automorphism, and the spectral projections obey the reconstruction in (4) there along a sequence.
-   Test a single pair by odd and even mixed moments, including the heavier tails where this reconstruction is unavailable.
+   [C2315](../claims/Yin_C_A2315_v1.md#decision-reviewed-opposite-endpoint) excludes a square root estimate at the other endpoint and fixes its sharp first logarithmic correction, even for the heavier tails.
+   It requires large positive odd moments against \(T^2\) and a divergent harmonic sum with the powers interchanged.
+   The sharp probability models leave the group-ring realization open.
+   Set aside refinements of the endpoint exponents and return to the two-product construction in this step.
    For the scalar case first exclude pairs for which the two character evaluations separate a nonconstant element of a locally indicable division closure.
    In particular no nonzero real multiple of \(U\) can be subtracted from \(T\) to leave a single coset of a locally indicable subgroup.
    For the weaker stationary law \(T^2\sim1-c(1-T)^2\), [C2218](../claims/Yin_C_A2218_v1.md#decision-reviewed-stationary-law) limits \(c>0\) to a computable finite set for each size and support count even with complex entries.
