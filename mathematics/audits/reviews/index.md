@@ -2420,6 +2420,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2441](Yin_R_A2441_v1.md) | Independent review of singular values and flows in networks with feedback | [v1](Yin_R_A2441_v1.md) |
 | [Yin_R_A2442](Yin_R_A2442_v1.md) | Independent review of the repeated phase in widths one to three | [v1](Yin_R_A2442_v1.md) |
 | [Yin_R_A2443](Yin_R_A2443_v1.md) | Sharp logarithmic loss and rank cuts for products free over a common algebra | [v1](Yin_R_A2443_v1.md) |
+| [Yin_R_A2444](Yin_R_A2444_v1.md) | Finite lists at paired cyclic poles and the necessary unpaired row | [v1](Yin_R_A2444_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
