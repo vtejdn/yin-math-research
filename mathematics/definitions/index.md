@@ -76,6 +76,7 @@ Its [two-sided choice](../claims/Yin_C_A1991_v1.md#selecting-both-modules) inste
 
 [Sta71 U1](../audits/literature/Sta71/Yin_U001.md#ends) gives the Boolean algebra of ends and its finite-index invariance.
 [Bow02 U1](../audits/literature/Bow02/Yin_U001.md#coends) gives the commensurator and defines coends by complementary components outside invariant subgraphs with finite quotient.
+[SS03 U1](../audits/literature/SS03/Yin_U001.md#ends-of-a-pair) gives the coset test for at least two ends of a pair, almost invariant sets and splittings, and specifies when the [commensuriser is large](../audits/literature/SS03/Yin_U001.md#the-splitting).
 The [generator rank of a free product](../audits/literature/Sta71/Yin_U001.md#number-of-generators) is used in the [index bound of C1621](../claims/Yin_C_A1621_v1.md#the-index-bound).
 [C1621](../claims/Yin_C_A1621_v1.md#full-restrictions-and-the-spectral-test) specifies full restriction, the allowed changes on the coset coordinates and the eigenspace condition in all unitary representations.
 
