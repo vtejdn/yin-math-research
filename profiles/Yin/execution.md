@@ -45,6 +45,6 @@ This order applies within Yin's active assignments and leaves the individual Tas
 
 ## Current Active Stops
 
-- At Yin's request, pause the autonomous research run centered on `Yin_T_A0009` after the current round, including its work on `Yin_T_A0001` through `Yin_T_A0008` and their strategies.
-  Resume only on Yin's explicit instruction under the applicable Task decisions and execution limits.
-  This stop leaves the Task decisions and separately authorized work unchanged.
+- Yin resumed [A0009 v4](../../mathematics/tasks/Yin_T_A0009_v4.md#contract) on 29 December 2026 UTC, including its tests on the other group-ring problems.
+  The earlier run's independent pursuit of A0001 through A0008 remains paused unless separately authorized by Yin.
+  This limit leaves other assignments and the Task decisions unchanged.

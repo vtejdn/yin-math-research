@@ -19,7 +19,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Coordinating root for Yin_T_A0009_v4 on barrier-bearing torsion-free groups outside class $\mathcal X$ ($U$, $P_{\mathrm{fp}}$, and $V_*$) under the `A0006 -> A0004 -> A0002` priority order (with execution stops in `profiles/Yin/execution.md` remaining in force): (1) pair Yin_S_A0110 + Yin_S_A0049 on right-translation-equivariant lower bounds for $M(c)=(1+c)T_0 T_0^*+EE^*\in M_m(\mathbb Z[G])$ (L169 Proposition 1, C1203(7), and C2013) for Priority-1 `A0006`; (2) pair Yin_S_A0112 + Yin_S_A0099 and Yin_S_A0111 (consolidating paused Yin_S_A0072) on $\mathcal S_1$-discontinuous $*$-regular zero-product boundaries (`C1057`), cleared relative inverses (`C157 v2`), $G*\mathbb Z$ scalar nilpotents (`L169 Proposition 2`), and `C935(3)`/`C840` comultiplication for Priority-2 `A0004`, plus $n=1$ amenable `C1619(5)` + `C1092` slices with Yin_S_A0010 for Priority-3 `A0002`; and (3) pair Yin_S_A0110 + Yin_S_A0013 on `C1486` + `C1195` near-scalar cubic-vertex projections for unrestricted `A0003` and `A0001`. |
+| priority | First test whether the same two marked directions detect a fractional rank and a divergent positive logarithmic integral, with S110 and S111. Use the resulting alternatives on the two torsion-free classes in A0001 and A0004. Keep the two-trace questions of S112 and arithmetic tests of S113 as alternatives under their own restart conditions. |
 
 ## Feedback and lineage
 
@@ -59,8 +59,9 @@ Under [A0009 v4](../tasks/Yin_T_A0009_v4.md#contract), the three active tool-spa
 
 ## Next Discriminating Step and Decision Conditions
 
-Keep the autonomous-execution stops in [execution policy](../../profiles/Yin/execution.md#current-active-stops) strictly in force until Yin explicitly resumes execution.
-Upon resumption, execute in priority order using rolling `D` for probes before minting `C`:
+Use the [current execution scope](../../profiles/Yin/execution.md#current-active-stops) for A0009.
+The determinant test below comes first because a lower bound that distinguishes a small positive eigenvalue from a kernel would also constrain regular ranks.
+Keep the rank implication explicit when judging that test.
 
 1. **Priority 1 (torsion-free `A0006` -> `A0001`/`A0004` via [S110](Yin_S_A0110.md#route)+[S49](Yin_S_A0049.md#route)):**
    Test right-translation-equivariant torsion-free lower bounds on the subordination-collapsed uniformly gapped fixed-size integer-Gram pencil $M(c)=(1+c)T_0 T_0^*+EE^*\in M_m(\mathbb Z[G])$ ($c\in\mathbb Z_{\ge 1}$) and single-step $G$-functional $\Phi(c)$ of [L169 Proposition 1](../ledger/Yin_L_A0169_v1.md#subordination-collapse-to-g) paired with [C1203 (7)](../claims/Yin_C_A1203_v1.md#the-rank-losses-at-the-primes) all-prime integer-Gram frames and [C2013](../claims/Yin_C_A2013_v1.md#decision-reviewed-congruence-graph) single-pivot congruences.

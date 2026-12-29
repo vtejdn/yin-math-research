@@ -1381,3 +1381,8 @@ The [growth argument for rational sums](../claims/Yin_C_A2061_v1.md#statement) o
 The same verification permits complex and matrix coefficients.
 [C2246](../claims/Yin_C_A2246_v1.md#two-evaluations) uses both conventions to compare the minimum height of a formal series with the affiliated evaluation of the same expression.
 [C2248](../claims/Yin_C_A2248_v1.md#evaluations-and-coefficients) uses the same conventions to compare two cyclic fractions without an order.
+
+### Group coefficients of two compressed walks
+
+[The definition in C2254 v2](../claims/Yin_C_A2254_v2.md#group-coefficients-and-the-two-walks) retains the group grading of a matrix group algebra, pairs corresponding coefficients of two positive powers and uses the weights on the support of the initial column Gram matrix to define a Laplacian.
+[Its choice of columns](../claims/Yin_C_A2254_v2.md#a-rational-choice-of-columns) specifies the two fixed translation directions and the normalization for the coefficient estimates.
