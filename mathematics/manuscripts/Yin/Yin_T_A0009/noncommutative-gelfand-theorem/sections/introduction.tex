@@ -6,17 +6,19 @@ What makes this representation particularly transparent is the combination of th
 
 When one moves from commutative to general unital $C^*$-algebras, the standard noncommutative generalizations of Gelfand duality give up at least one of these three features.
 In the Takesaki--Bichteler duality theorem \cite{Tak67,Bic69}, scalar functions are replaced by operator-valued fields acting on Hilbert spaces of varying dimension.
-In the matrix-convexity approach to operator systems \cite{EW97,WW99} (see also \cite{Pau02}), a single compact space is replaced by the full graded tower $(S_n(\cA))_{n\ge 1}$ of $n\times n$ matrix state spaces, and elements of $\cA$ become compatible families of matrix-valued affine maps capturing the matrix-ordered linear structure rather than an associative product.
-On the scalar single-space side, Kadison's function representation \cite{Kad51} identifies the self-adjoint part $\cA_{\mathrm{sa}}$ linearly, in order, and isometrically with the space $\Aff_{\R}(S(\cA))$ of continuous real-valued affine functions on the compact convex state space $S(\cA)$, and Alfsen and Shultz \cite{AS01} recover the $C^*$-product on $S(\cA)$ through Jordan-algebraic compressors and dynamical orientations.
+In the matrix-convexity approach to operator systems \cite{EW97,WW99} (see also \cite{Pau02}), a single compact space is replaced by the sequence of all $n\times n$ matrix state spaces ($n\ge 1$).
+Elements of $\cA$ then become compatible families of matrix-valued affine maps, capturing the matrix-ordered linear structure rather than an associative product.
+Kadison's representation \cite{Kad51} stays with scalar functions on the state space $S(\cA)$, identifying the self-adjoint part $\cA_{\mathrm{sa}}$ with the space $\Aff_{\R}(S(\cA))$ of continuous real-valued affine functions as an ordered Banach space, without recovering the product.
+Alfsen and Shultz \cite{AS01} recover the $C^*$-product on $S(\cA)$, but give up defining the norm and multiplication directly on these scalar functions, relying instead on Jordan-algebraic compressors and dynamical orientations.
 
 In this note, we show that every unital $C^*$-algebra $\cA$ can be realized directly and elementarily as an algebra of scalar-valued continuous affine functions on its single compact convex state space $S(\cA)$.
-By Kadison's representation, point evaluation $\Gamma(a)(\varphi):=\varphi(a)$ already identifies $\cA$ linearly and involution-preservingly with the space $\Aff(S(\cA))$ of continuous complex-valued affine functions on $S(\cA)$.
+By Kadison's representation, point evaluation $\Gamma(a)(\varphi):=\varphi(a)$ already identifies $\cA$ linearly with the space $\Aff(S(\cA))$ of continuous complex-valued affine functions on $S(\cA)$, preserving the involution.
 The question is therefore how to recover the $C^*$-norm and the noncommutative associative product directly on $\Aff(S(\cA))$.
 
 Our approach is to test scalar functions in $\Aff(S(\cA))$ against a single fixed three-dimensional compact convex test object, namely the Bloch ball $B^3:=S(M_2(\C))$.
 Any continuous affine map $\gamma\colon B^3\rightarrow S(\cA)$ pulls each scalar function $f\in\Aff(S(\cA))$ back to a unique $2\times 2$ matrix $\gamma^\#(f)\in M_2(\C)$ determined by $f(\gamma(\rho))=\Tr_2(\rho\,\gamma^\#(f))$ for all $\rho\in B^3$.
 For a unital $C^*$-algebra $\cA$, each unital $2$-positive linear map $\Phi\colon\cA\rightarrow M_2(\C)$ induces such a continuous affine map $\gamma_\Phi\colon B^3\rightarrow S(\cA)$ by $\gamma_\Phi(\rho)(a):=\Tr_2(\rho\,\Phi(a))$, and we collect all of these into a family $\cG(\cA)\subseteq\Aff(B^3,S(\cA))$.
-This family equips $\Aff(S(\cA))$ with the probe norm $\|f\|_{\cG(\cA)}:=\sup_{\gamma\in\cG(\cA)}\|\gamma^\#(f)\|$ and determines, for each $f\in\Aff(S(\cA))$, the quadratic majorant set
+This family equips $\Aff(S(\cA))$ with the norm $\|f\|_{\cG(\cA)}:=\sup_{\gamma\in\cG(\cA)}\|\gamma^\#(f)\|$ and determines, for each $f\in\Aff(S(\cA))$, the quadratic majorant set
 \[
  \cU_{\cG(\cA)}(f):=\bigl\{h\in\Aff_{\R}(S(\cA))\;\big|\;\gamma^\#(h)\ge\gamma^\#(f)^*\gamma^\#(f)\text{ in }M_2(\C)\text{ for all }\gamma\in\cG(\cA)\bigr\}.
 \]
@@ -31,7 +33,7 @@ Equipped with the polarized product
  f\star g:=\frac{1}{4}\sum_{k=0}^3\mathrm{i}^k\,\cQ_{\cG(\cA)}\bigl(g+\mathrm{i}^k f^*\bigr)
  \qquad\bigl(f,g\in\Aff(S(\cA))\bigr),
 \end{equation}
-pointwise complex conjugation $f^*(\varphi):=\overline{f(\varphi)}$, and the probe norm $\|\cdot\|_{\cG(\cA)}$, the function space $(\Aff(S(\cA)),+,\star,*,\|\cdot\|_{\cG(\cA)})$ is a unital $C^*$-algebra.
+pointwise complex conjugation $f^*(\varphi):=\overline{f(\varphi)}$, and the norm $\|\cdot\|_{\cG(\cA)}$, the function space $(\Aff(S(\cA)),+,\star,*,\|\cdot\|_{\cG(\cA)})$ is a unital $C^*$-algebra.
 Moreover, the evaluation map
 \[
  \Gamma\colon\cA\rightarrow\Aff(S(\cA)),\qquad
@@ -41,17 +43,19 @@ is an isometric $*$-isomorphism of unital $C^*$-algebras satisfying $\cQ_{\cG(\c
 \end{theorem}
 
 Let us briefly explain the mechanism behind Theorem~\ref{thm:main}.
-The central identity is $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)$: on the function space $\Aff(S(\cA))$, the noncommutative square $a^*a$ is characterized variationally as the smallest continuous real-valued affine function whose $2\times 2$ matrix pullback along every probe $\gamma\in\cG(\cA)$ dominates $\gamma^\#(\Gamma(a))^*\gamma^\#(\Gamma(a))$.
-Once $a^*a$ is recovered in this way, the four-term complex polarization formula \eqref{eq:intro-polarized-product} produces the full associative multiplication $\Gamma(a)\star\Gamma(b)=\Gamma(ab)$, while the $C^*$-norm identity $\|\cQ_{\cG(\cA)}(f)\|_\infty=\|f\|_{\cG(\cA)}^2$ forces $\Gamma$ to be an isometry.
+The central identity is $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)$: on the function space $\Aff(S(\cA))$, the noncommutative square $a^*a$ is characterized as the smallest continuous real-valued affine function whose $2\times 2$ matrix pullback along every $\gamma\in\cG(\cA)$ dominates $\gamma^\#(\Gamma(a))^*\gamma^\#(\Gamma(a))$.
+Once $a^*a$ is recovered in this way, the four-term complex polarization formula \eqref{eq:intro-polarized-product} produces the full associative multiplication $\Gamma(a)\star\Gamma(b)=\Gamma(ab)$.
+Moreover, combining the identity $\|\cQ_{\cG(\cA)}(\Gamma(a))\|_\infty=\|\Gamma(a)\|_{\cG(\cA)}^2$ with Kadison's isometry $\|\Gamma(a^*a)\|_\infty=\|a^*a\|=\|a\|^2$ forces $\Gamma$ to be an isometry.
 
-It is perhaps surprising that probes of fixed matrix size $2$ suffice to recover the entire noncommutative multiplication of an arbitrary unital $C^*$-algebra, without passing to higher matrix levels $M_n(\C)$ ($n\ge 3$) and without invoking the GNS Hilbert-space construction or Stinespring dilation.
+It is perhaps surprising that $2\times 2$ matrix pullbacks suffice to recover the entire noncommutative multiplication of an arbitrary unital $C^*$-algebra, without passing to higher matrix levels $M_n(\C)$ ($n\ge 3$) and without invoking the GNS Hilbert-space construction or Stinespring dilation.
 The reason is that the two inequalities establishing $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)$ are both inherently two-dimensional.
 In one direction, Choi's $2$-positive operator Schwarz inequality \cite{Cho74} gives $\Phi(a^*a)\ge\Phi(a)^*\Phi(a)$ for every unital $2$-positive map $\Phi\colon\cA\rightarrow M_2(\C)$, which immediately places $\Gamma(a^*a)$ in $\cU_{\cG(\cA)}(\Gamma(a))$.
-In the opposite direction, for any single state $\varphi\in S(\cA)$ and any $a\in\cA$, applying Gram--Schmidt to the pair $\{1,a\}$ with respect to the positive semidefinite form $[x,y]_\varphi:=\varphi(x^*y)$ produces a unital $2$-positive compression $\Phi\colon\cA\rightarrow M_2(\C)$ at which the matrix inequality $\Phi(c)\ge\Phi(a)^*\Phi(a)$ forces $\varphi(c)\ge\varphi(a^*a)$.
+In the opposite direction, fix a state $\varphi\in S(\cA)$ and an element $a\in\cA$.
+Applying Gram--Schmidt to $\{1,a\}$ with respect to the positive semidefinite form $[x,y]_\varphi:=\varphi(x^*y)$ produces a unital $2$-positive map $\Phi\colon\cA\rightarrow M_2(\C)$ such that, for every $c\in\cA_{\mathrm{sa}}$, the matrix inequality $\Phi(c)\ge\Phi(a)^*\Phi(a)$ implies $\varphi(c)\ge\varphi(a^*a)$.
 
-When $\cA$ is commutative, the matrix probes become redundant: as we show in Corollary~\ref{cor:commutative-case}, commutativity of $\cA$ is equivalent to symmetry $\cQ_{\cG(\cA)}(f)=\cQ_{\cG(\cA)}(f^*)$ and also to $\cQ_{\cG(\cA)}(f)$ coinciding with the pointwise least continuous affine majorant of $|f|^2$ on $S(\cA)$.
+When $\cA$ is commutative, non-constant Bloch-ball maps become redundant: as we show in Corollary~\ref{cor:commutative-case}, commutativity of $\cA$ is equivalent to the symmetry $\cQ_{\cG(\cA)}(f)=\cQ_{\cG(\cA)}(f^*)$ for all $f\in\Aff(S(\cA))$, and also to $\cQ_{\cG(\cA)}(f)$ coinciding with the pointwise least continuous affine majorant of $|f|^2$ on $S(\cA)$.
 In that case $\|f\|_{\cG(\cA)}=\|f\|_\infty$, the extreme boundary $\partial_{\mathrm{e}}S(\cA)$ is closed in $S(\cA)$, and restricting functions in $\Aff(S(\cA))$ to $\partial_{\mathrm{e}}S(\cA)$ recovers the classical Gelfand--Naimark isomorphism onto $C(\partial_{\mathrm{e}}S(\cA))$.
 
 The note is organized as follows.
-In Section~\ref{sec:bloch-envelopes}, we introduce the convex-geometric setting on a compact convex space $K$, prove the Bloch-ball matrix pullback formula, and establish the basic norm and polarization identities for quadratic lower envelopes.
-In Section~\ref{sec:main-theorem}, we construct the canonical Bloch-probe family $\cG(\cA)$ on the state space $S(\cA)$ of a unital $C^*$-algebra, give a self-contained proof of Kadison's affine bijection $\Gamma\colon\cA\xrightarrow{\sim}\Aff(S(\cA))$, prove Theorem~\ref{thm:main}, and deduce the commutative specialization in Corollary~\ref{cor:commutative-case}.
+In Section~\ref{sec:bloch-envelopes}, we introduce the convex-geometric setting on a compact convex space $K$, prove the Bloch-ball matrix pullback formula, and establish the basic norm and polarization identities for least quadratic majorants.
+In Section~\ref{sec:main-theorem}, we introduce the family $\cG(\cA)$ of continuous affine maps $B^3\rightarrow S(\cA)$ induced by unital $2$-positive maps $\cA\rightarrow M_2(\C)$, give a self-contained proof of Kadison's affine bijection $\Gamma\colon\cA\xrightarrow{\sim}\Aff(S(\cA))$, prove Theorem~\ref{thm:main}, and deduce the commutative specialization in Corollary~\ref{cor:commutative-case}.

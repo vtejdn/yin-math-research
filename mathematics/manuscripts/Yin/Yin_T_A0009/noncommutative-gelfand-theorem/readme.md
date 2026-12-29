@@ -1,10 +1,10 @@
-# Note Source: A Noncommutative Gelfand Theorem
+# Note Source: A Noncommutative Gelfand Duality by Bloch Balls
 
 Author: Yin (`Sheng Yin`).
 
 ## Purpose and Inputs
 
-This directory holds the standalone mathematical note **A noncommutative Gelfand theorem** inside the [Yin_T_A0009 manuscript project](../readme.md), focused exclusively on the main function-space representation theorem for general unital $C^*$-algebras and its commutative specialization.
+This directory holds the standalone mathematical note **A noncommutative Gelfand duality by Bloch balls** inside the [Yin_T_A0009 manuscript project](../readme.md), focused exclusively on the main function-space representation theorem for general unital $C^*$-algebras and its commutative specialization.
 The entry file is [main.tex](main.tex).
 It inputs the three section files in `sections/` ([introduction.tex](sections/introduction.tex), [bloch-envelopes.tex](sections/bloch-envelopes.tex), and [main-theorem.tex](sections/main-theorem.tex)) and the local cited-items-only BibTeX subset [references.bib](references.bib).
 Complete bibliographic data remains in the [canonical bibliography](../../../../literature/references.bib).
@@ -13,7 +13,7 @@ No figures or external network inputs are required.
 ## Writing Choices
 
 The note follows Yin's [author-wide writing policy](../../../../../profiles/Yin/writing/readme.md) and [terminology and notation](../../../../../profiles/Yin/terminology.md), with `MSY23` ([MSY23 presentation observations](../../../../audits/literature/MSY23/readme.md#presentation-observations)) as the primary style model (stating the main theorem directly in the introduction followed by conceptual explanation and a short section roadmap, with clear transitions and self-contained proofs) and `Con90`, `Pau02`, and `Mun00` as primary foundational terminology sources.
-It uses `amsart` (`11pt,reqno`), `\date{\today}`, omitted TeX author byline by default, defining equality `:=`, unboxed displayed equations, definition environments without bracketed titles, modular `Definition -> Lemma/Proposition -> Theorem -> Corollary` statement hierarchy, and complete self-contained proofs in the state-space Bloch-probe setting $(S(\mathcal{A}),\mathcal{G}(\mathcal{A}))$.
+It uses `amsart` (`11pt,reqno`), `\date{\today}`, omitted TeX author byline by default, defining equality `:=`, unboxed displayed equations, definition environments without bracketed titles, modular `Definition -> Lemma/Proposition -> Theorem -> Corollary` statement hierarchy, and complete self-contained proofs in the state-space Bloch-ball setting $(S(\mathcal{A}),\mathcal{G}(\mathcal{A}))$.
 
 ## Build
 
