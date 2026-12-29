@@ -242,7 +242,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    The scalar restrictions also force a single occupied coset for each inverse image when the support has at most five labels.
    Defer further tests of identical initial factors until a construction or an obstruction addresses noncommuting Grams inside one invariant support group.
    Their entropy and orbit conditions leave that case open.
-   Give the next general test to the loss on free sums at fixed integral complexity, including diffuse common subgroups.
+   [C2352](../claims/Yin_C_A2352_v1.md#decision-reviewed-twisted-metrics) compares the infimum over all subspaces for a metric twisted by a finite action with the original infimum.
+   For a metric over a subgroup \(A\), the limiting minimizing projections have support in the profinite closure of \(A\) and on finite orbits of height symmetries fixing \(A\) pointwise.
+   Use these projections directly over the edge von Neumann algebra to control free sums at fixed integral complexity.
    [C2246](../claims/Yin_C_A2246_v1.md#decision-reviewed-series-identities) compares affiliated identities with Novikov series using an invariant random order compatible with a homogeneous quasimorphism.
    A nonunit modulus in the scaling equation forces the least height of the product of the two \(n\)-th powers to grow at least quadratically, and exponentially for inverses of \(1-g\) with \(\phi(g)\ne0\).
    The stated commuting abelian denominators permit transfer of the identity to series even without an order.

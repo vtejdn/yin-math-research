@@ -14,3 +14,6 @@ I inspected the preliminary material and the statements and short arguments on p
 The local scan has 136 pages and those pages are PDF positions 73–74.
 This locates the classical character facts for [S116](../../../strategies/Yin_S_A0116.md#route).
 The project supplies its own finite-torus proof of the required forms and uses no general locally compact structure theorem.
+
+I also checked [Chapter 3, Example 3, p. 48](../../../literature/pdf/Mor77.pdf#page=56) on 29 December 2026 UTC for the real characters used to recover linear functionals.
+The statement identifies them by their real slope, with the circle in multiplicative notation there.
