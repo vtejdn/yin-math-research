@@ -925,3 +925,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [HH21b unaudited discovery overview](HH21b/readme.md#unaudited-discovery-overview) | Compact subgroups detected by local compactness of subsemigroups. |
 | [Weh98 unaudited discovery overview](Weh98/readme.md#unaudited-discovery-overview) | Interpolation vector spaces of large cardinality and obstructions to ordered group realization. |
 | [Weh06 unaudited discovery overview](Weh06/readme.md#unaudited-discovery-overview) | Free interpolators, dimension monoids of lattices and the free set argument on pairs. |
+| [SW23 unaudited discovery overview](SW23/readme.md#unaudited-discovery-overview) | Gaussian sketches for eigenvalues of real symmetric matrices and the trace of the discarded part. |
