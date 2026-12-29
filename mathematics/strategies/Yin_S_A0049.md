@@ -127,7 +127,8 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    In particular two left fractions with denominators on one abelian lattice at the target scale require \(\mathbb F_2G\) to have no division ring embedding, and the separated cells there force ordinary zero divisors.
    [C2251](../claims/Yin_C_A2251_v1.md#decision-reviewed-cyclic-gap) extends this restriction to two arbitrary cyclic differences of any orders with rational numerators, and to complex numerators by allowing a finite extension of the residue field.
    If the two labels generate a nonamenable group, the product of the fractions belongs to the space of finite sums of cyclic fractions with the same right poles as the two cleared equations.
-   Test whether separated directions force all mixed powers into that space.
+   [C2253](../claims/Yin_C_A2253_v1.md#decision-reviewed-sparse-cyclic-coefficients) detects the largest coefficient in an oriented expansion with simple poles at a cost polynomial in the number of terms.
+   Test whether separated directions force all mixed powers into that space with at most exponentially many terms.
    If \(Q=d\) is integral, [C2187](../claims/Yin_C_A2187_v1.md#decision-reviewed-spectral-rectangles) excludes \(P\) admitting opposite ordinary denominators at unbounded powers even if the denominators are arbitrarily large.
    At scale \(1/64\), even one left denominator \(1-g\) for \(P\) requires a spectral Chebyshev constant of at least \(64\) and \(\|d\|_{\ell^1}\ge65\).
    For this denominator [C2198](../claims/Yin_C_A2198_v1.md#decision-reviewed-cyclic-jumps) requires at least \(64^m\) in absolute coefficients on the commensurator of \(\langle g\rangle\) alone in every \(d^m\).
