@@ -2262,6 +2262,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2283](Yin_R_A2283_v1.md) | Opposite endpoint bounds and both orders of odd mixed moments | [v1](Yin_R_A2283_v1.md) |
 | [Yin_R_A2284](Yin_R_A2284_v1.md) | Independent review of the dyadic series on the original lamp sites | [v1](Yin_R_A2284_v1.md) |
 | [Yin_R_A2285](Yin_R_A2285_v1.md) | Independent review of the three-period commutator criterion | [v1](Yin_R_A2285_v1.md) |
+| [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
+| [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
+| [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
+| [Yin_R_E0004](Yin_R_E0004_v1.md#finding) | Independent review of the comparison at fixed filters and the approximation of the scalar law. | [v1](Yin_R_E0004_v1.md) |
+| [Yin_R_E0005](Yin_R_E0005_v1.md#finding) | Independent review of the twelve-generator extension, support generation and transport of the comparisons. | [v1](Yin_R_E0005_v1.md) |
+| [Yin_R_E0006](Yin_R_E0006_v1.md#finding) | Independent full-chain review of the multiscale obstruction and completion of E0002 under criterion 2(b). | [v1](Yin_R_E0006_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

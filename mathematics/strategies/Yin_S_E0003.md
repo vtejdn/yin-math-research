@@ -7,7 +7,7 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_E0002_v1](../tasks/Yin_T_E0002_v1.md#contract) | Operator-algebraic renormalization route exploiting basis-coordinate Walsh unitary squaring recurrences, bounded-rank block-Toeplitz Verblunsky window doubling, and amortized non-$D(G)$ trajectory heights toward Completion Criterion 1. |
+| [Yin_T_E0002_v1](../tasks/Yin_T_E0002_v1.md#contract) | E0002 was completed by the comparison on S4. Its obstruction leaves exact dyadic recursions at unbounded word length open. |
 | [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Bound C2207 dyadic unitary power-trace series and C2210/C2230 dyadic height-window compressions unconditionally via finite-support $\mathcal{B}$-coordinates, and remove the $D(G)\ge 0$ sign assumption from C2294/C2296 dyadic-recursion obstructions. |
 
 ## Route
@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | proposed |
-| priority | Operator-RG and multi-height Toeplitz secondary root for Yin_T_E0002_v1; run two low-cost discriminating probes (Walsh inversion-versus-shift dispersion and amortized C2294 Toeplitz deficit on C755's non-D(G) hyperbolic group H_p) before multi-round expansion. |
+| priority | Proposed for a separate A0006 assignment. Compare dyadic inversion and shift with the growth of the Toeplitz boundary cost. |
 
 ## Feedback and lineage
 
@@ -49,11 +49,17 @@ Break [C2209](../claims/Yin_C_A2209_v1.md#decision-reviewed-integral-unitary-fun
 
 ## Next Discriminating Step and Decision Conditions
 
-Run two focused probes before committing multi-round derivations:
-1. **Probe 3A (Walsh RG inversion-versus-shift dispersion)**: compare the exact Fourier identity $A_j(b^{-1})=\sum_{s_1,s_2\in S_4}\Phi(s_2)^* A_j(s_1^{-1}b s_2^{-1})^*\Phi(s_1)^*$ on `C2207`'s unitary $U$ between `C1114`/`C2209`'s $2$-torsion input ($b=b^{-1}$) and a torsion-free scalar signed trinomial $A=1+\sigma_1 b_1+\sigma_2 b_2$.
-2. **Probe 3B (Amortized boundary and Toeplitz deficit on non-$D(G)$ hyperbolic $H_p$)**: compute the actual negative determinant deficit of the length-$n$ Toeplitz trajectory $\mathcal{L}_n(\lambda)$ (`C2294`) and the rank-$\le 2k$ Verblunsky boundary reflection space $\operatorname{ran}(P^{[2^j]}(I_{2^j}-P^{[2^j]}))$ on [C755](../claims/Yin_C_A0755_v1.md#decision-reviewed-hyperbolic-examples)'s torsion-free $\neg D(H_p)$ matrix $A$.
-- **Continuation condition**: promote whichever half (`3A` or `3B`) shows bounded/summable per-step cost—specifically, if `Probe 3B` shows $O(n)$ (rather than super-exponential) negative deficit along $\mathcal{L}_n(\lambda)$ on $H_p$, immediately extend `C2294` and `C2296` unconditionally to non-$D(G)$ torsion-free hyperbolic groups.
-- **Redirection condition**: if the negative deficit on `C755`'s $H_p$ scales as $O(2^j)$ across dyadic windows $P^{[2^j]}$, hand that exponentially growing deficit directly to [Yin_S_E0004](Yin_S_E0004.md#route) as a non-$D(G)$ torsion-free divergence cascade candidate and curtail `3B` on `Yin_S_E0003`.
+[The tests of E6](../claims/Yin_C_E0006_v1.md#definition-of-the-class-of-tests) allow arbitrary fixed marked balls and positive tolerances on signed products of the indicated resolvents.
+The dyadic trajectories below use arbitrarily long words with exact relations.
+The comparison does not settle their costs.
+
+On a separate assignment, test the two proposals before expanding either one.
+
+1. For the unitary in [C2207](../claims/Yin_C_A2207_v1.md#decision-reviewed-positive-powers), compare the inversion formula for \(A_j(b^{-1})\) above on the inputs of [C1114](../claims/Yin_C_A1114_v1.md#statement) and [C2209](../claims/Yin_C_A2209_v1.md#statement) and on a torsion-free signed trinomial.
+   A useful distinction would have to survive the odd-prime examples in [C2179](../claims/Yin_C_A2179_v1.md#statement), where inversion also has no nonidentity fixed point.
+2. On the torsion-free hyperbolic example in [C755](../claims/Yin_C_A0755_v1.md#decision-reviewed-hyperbolic-examples), compare the negative determinant contribution of the length-\(n\) trajectory in [C2294](../claims/Yin_C_A2294_v1.md#decision-reviewed-eigenvalue-heights) with that of the boundary space of rank at most \(2k\).
+   If a linear bound in \(n\) holds, check the exact uniformity needed to apply the recursion of [C2296](../claims/Yin_C_A2296_v1.md#decision-reviewed-dyadic-recursion) without assuming \(D(G)\).
+   If the cost still grows like the window width, check whether it comes from the same boundary term at successive scales before inferring any divergence.
 
 ## Evidence Pointers
 

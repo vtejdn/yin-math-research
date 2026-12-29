@@ -7,7 +7,7 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_E0002_v1](../tasks/Yin_T_E0002_v1.md#contract) | Non-Archimedean and arithmetic multi-scale frame renormalization route telescoping relative log-determinant increments and all-prime Smith rank losses across nested right-$\mathcal{B}$-equivariant rational subspaces toward Completion Criterion 1. |
+| [Yin_T_E0002_v1](../tasks/Yin_T_E0002_v1.md#contract) | The fixed-window frame tests are covered by E6 for criterion 2(b). No further work is allocated under E0002. |
 | [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Target individual and complexity-controlled lower bounds $\mathcal{P}_G(B)\ge -F(k,\lVert B\rVert_{\ell^1})$ on nonsofic, non-$D(G)$ diffuse word-hyperbolic and graphical torsion-free benchmarks (C755 and C2143) and universal `(FA)` torsion-free groups. |
 | [Yin_T_A0008_v2](../tasks/Yin_T_A0008_v2.md#contract) | Isolate the finite coarse-scale all-prime $\mathrm{EF}_p$ rank-loss deficit separating bounded negative logarithmic potentials $\mathcal{P}_G(B)\ge -F(k,\lVert B\rVert_{\ell^1})$ from exact determinant-conjecture positivity $\mathcal{P}_G(B)\ge 0$. |
 
@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | proposed |
-| priority | High-priority non-Archimedean secondary root for Yin_T_E0002_v1; activate after or alongside Yin_S_E0001's two-scale probe to test relative dyadic coordinate-compression increments on F_2, Z wr Z, C755's hyperbolic H_p, and C2179's p-torsion family. |
+| priority | Proposed for separate work on A0006 or A0008 if assigned. Test a comparison of growing frames across scales. |
 
 ## Feedback and lineage
 
@@ -47,9 +47,15 @@ Because [C2179](../claims/Yin_C_A2179_v1.md#decision-reviewed-prime-intervals) h
 
 ## Next Discriminating Step and Decision Conditions
 
-Evaluate the two-scale relative coordinate-compression ratio comparing $\det R_{2^k}[W_k F]$ against $\det R_{2^{k+1}}[W_k F]$ and the canonical refinement overhead $W_k\subset W_{k+1}$ on four explicit benchmarks: `(a)` the nonamenable $F_2$ trinomial $T_0=1+a+b_{\mathrm{gen}}$ ($m=1$, [C2170 v2](../claims/Yin_C_A2170_v2.md#decision-reviewed-markov-wreath-profiles)), `(b)` the signed wreath pencil $T_0=1-(1-x_0)U$ over $\mathbb{Z}\wr\mathbb{Z}$ ($\delta_k\asymp k^{-2}$), `(c)` [C755](../claims/Yin_C_A0755_v1.md#decision-reviewed-hyperbolic-examples)'s diffuse torsion-free hyperbolic negative-determinant matrix $A\in M_{a(m+n)}(\mathbb{Z}H_p)$ (testing whether prime-$p$ rank losses stabilize above a finite coarse scale $k_0$), and `(d)` [C2179](../claims/Yin_C_A2179_v1.md#decision-reviewed-prime-intervals)'s $p$-torsion lamp group $K_p=L_p\rtimes C_p$.
-- **Continuation condition**: if relative multi-scale compression eliminates `C1894`'s linear nonamenable boundary penalty $(\dim W-m\lvert F\rvert)\log K$ on $F_2$ and `C755`'s $H_p$ up to summable refinement errors while exposing unbounded mod-$p$ index collapse on $K_p$, activate `Yin_S_E0002` to target Completion Criterion 1(b) on `C755` / [C2143](../claims/Yin_C_A2143_v1.md#decision-reviewed-exponential-spectra) and universal `(FA)` groups.
-- **Redirection condition**: if every polynomial right-$\mathcal{B}$-equivariant frame refinement $W_k\to W_{k+1}$ still incurs an unsummable $O(1)$ tree-boundary loss per dyadic step on $F_2$, restrict `Yin_S_E0002` to relative mod-$b$ congruence pivots ([C2013](../claims/Yin_C_A2013_v1.md#decision-reviewed-congruence-graph)) feeding [Yin_S_E0001](Yin_S_E0001.md#route) and [Yin_S_E0003](Yin_S_E0003.md#route).
+[The marked comparison in E6](../claims/Yin_C_E0006_v1.md#marked-and-uniform-observations) preserves all prime-power losses for frames supported in any fixed ball, even with no bound on the number of such tests there.
+This leaves the cost of passing to increasing frame supports open.
+No positive budget on A0006 or A0008 has been obtained from this comparison.
+
+For a separate assignment, compare \(\det R_{2^k}[W_k F]\) with \(\det R_{2^{k+1}}[W_k F]\) and charge the refinement from \(W_k\) to \(W_{k+1}\).
+Start with the free-group trinomial \(1+a+b\) and the signed wreath pencil of [C2170 v2](../claims/Yin_C_A2170_v2.md#statement).
+Check the coarse-scale losses on the negative-determinant examples of [C755](../claims/Yin_C_A0755_v1.md#decision-reviewed-hyperbolic-examples) and the cost of exposing the omitted prime on [C2179](../claims/Yin_C_A2179_v1.md#statement) as the radius grows.
+Continue if the relative estimate pays for the nonamenable boundary with a summable error and detects the divergence on the last family.
+An unavoidable fixed loss per step on the free group would favor testing the relative congruence pivots of [C2013](../claims/Yin_C_A2013_v1.md#decision-reviewed-congruence-graph) instead.
 
 ## Evidence Pointers
 

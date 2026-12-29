@@ -1396,3 +1396,11 @@ The same verification permits complex and matrix coefficients.
 [C2269](../claims/Yin_C_A2269_v1.md#two-finite-observations) defines the trigger and response degrees for repeated inputs, the first absolute cost and the weighted sum of the later logarithmic delays.
 [C2277](../claims/Yin_C_A2277_v1.md#traces-on-the-same-algebra) specifies the integral subrings for simultaneous diagonal tests.
 [C2280](../claims/Yin_C_A2280_v1.md#two-small-changes-of-a-cyclic-unitary) distinguishes repeated copies of a substituted unitary from its image under the ambient group diagonal.
+
+### Multiscale resolvent coefficients on graphs
+
+[E1 v2](../claims/Yin_C_E0001_v2.md#definition-of-the-graph-sums-and-their-integer-comparison) specifies the graph sums, ordered vertex weights and geometric kernels on the integers.
+[E2](../claims/Yin_C_E0002_v1.md#definition-of-the-normalized-coefficient-products) defines the coefficient probabilities of nonzero columns, their trace bounds and the products obtained by identifying sites.
+[E3](../claims/Yin_C_E0003_v1.md#uniform-data-and-the-two-endpoints) specifies the scale parameters, normalization exponents and graph sums for uniform convergence.
+[E4](../claims/Yin_C_E0004_v1.md#definition-of-the-tests-at-fixed-filters) uses the scalar compression of a solution column to set the width for a fixed filter.
+[E6](../claims/Yin_C_E0006_v1.md#definition-of-the-class-of-tests) distinguishes upper estimates at prescribed caps, closed upper estimates at fixed filters and stable observations of marked rows.

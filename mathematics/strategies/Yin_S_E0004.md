@@ -7,15 +7,15 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_E0002_v1](../tasks/Yin_T_E0002_v1.md#contract) | Symmetric refutation, multi-scale resonance-amplification, and full-axiom bounded-$(r,Q_0)$ class-impossibility root targeting Completion Criterion 2 while serving as the fast-falsification oracle for Yin_S_E0001–Yin_S_E0003. |
-| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Test individual torsion-free divergence $\mathcal{P}_G(B)=-\infty$ and fixed-template unboundedness $\inf_G\mathcal{P}_G(Y(G))=-\infty$ across non-$D(G)$ modular rank-drop cascades (C755), non-commuting unguarded interval returns, and higher-pole or $\lambda=1/64$ scaled-commutation fractions. |
+| [Yin_T_E0002_v1](../tasks/Yin_T_E0002_v1.md#contract) | Completed the class obstruction in criterion 2(b) with E6. The positive budget and torsion-free divergence alternatives were not needed. |
+| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | The obstruction limits methods for A0006. Global torsion-free divergence and fixed-complexity unboundedness remain open here, with no current allocation to these separate tests. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Co-primary symmetric falsification and impossibility root for Yin_T_E0002_v1 (paired with Yin_S_E0001); run low-cost cocycle-twisted Z*_omega G and fixed-arity q=2 Freiman-compatible separating-model probes immediately to bound required tensor orders and test Completion Criterion 2. |
+| disposition | completed |
+| priority | No further allocation after the independent full-chain check of E0002 criterion 2(b). |
 
 ## Feedback and lineage
 
@@ -28,26 +28,51 @@ author: Yin
 
 ## Breakthrough Target and Mechanism
 
-Attack Completion Criterion 2 of [Yin_T_E0002_v1](../tasks/Yin_T_E0002_v1.md#contract) symmetrically along two coupled fronts strictly outside all curtailed `S49` templates (also informing the local-freeness saturation frontier of [Yin_T_E0004_v1](../tasks/Yin_T_E0004_v1.md#contract)):
-1. **Front A — Torsion-free and cocycle-twisted multi-scale resonance amplification**:
-   - *(A1) Sign-twisted central-cocycle resonance $\mathbb{Z}*_\omega G$*: test whether a central sign $2$-cocycle $\omega\in Z^2(G;\{\pm 1\})$ over a **torsion-free** group $G$ ($1\to\{\pm 1\}\to\widetilde{G}\to G\to 1$, which lies inside `E0002`'s projectively torsion-free monomial-basis scope while forbidding $(\mathbb{Z}/2\mathbb{Z})^2$ subgroups) can sustain [C1114](../claims/Yin_C_A1114_v1.md#statement)'s involution-pair multi-scale phase locking, or whether absence of elementary abelian $2$-subgroups in $G$ already blocks product trapping.
-   - *(A2) Modular rank-drop and dyadic-recursion cascades on [C755](../claims/Yin_C_A0755_v1.md#decision-reviewed-hyperbolic-examples)'s non-$D(G)$ torsion-free group $P$*: because [C2296](../claims/Yin_C_A2296_v1.md#decision-reviewed-dyadic-recursion)'s linear $\ell^1$-complexity lower bound obstructing the divergent dyadic law $\sum_{j\ge 0}2^{-j-1}\delta_{2^{-2^j}}$ relies essentially on $D(G)$, test packing `C755`'s multi-modulus deficient-rank matrices ($S\equiv I_h\bmod r$, $0<\operatorname{rk}_P S<\epsilon h$) across scales to construct either a fixed-complexity template sequence with $\inf_G\mathcal{P}_G(Y(G))=-\infty$ or a single torsion-free matrix with $\mathcal{P}_P(B)=-\infty$.
-   - *(A3) Surviving non-commuting unguarded interval circuits and higher-pole / $\lambda=1/64$ scaled commutations*: test the exact unexcluded windows left after [C2249](../claims/Yin_C_A2249_v1.md#decision-reviewed-one-guard) and [C2288](../claims/Yin_C_A2288_v1.md#decision-reviewed-unguarded-return) (non-commuting unguarded interval returns over finite-abelianization torsion-free runs escaping [C2214](../claims/Yin_C_A2214_v1.md#decision-reviewed-marker-cost) and [C2233](../claims/Yin_C_A2233_v1.md#decision-reviewed-unequal-heights)) and after [C2291](../claims/Yin_C_A2291_v1.md#decision-reviewed-commuting-powers), [C2293](../claims/Yin_C_A2293_v1.md#decision-reviewed-cyclic-rank-gap), and [C2295](../claims/Yin_C_A2295_v1.md#decision-reviewed-effective-scaling) ($\lambda=1/64$ on non-malnormal rows, order-$d\ge 2$ cyclic poles $(1-\alpha g)^{-d}$ feeding [C2171 v2](../claims/Yin_C_A2171_v2.md#decision-reviewed-automorphism-cofactor) Part 4, and [C2173](../claims/Yin_C_A2173_v1.md#decision-reviewed-one-sided-tests) one-sided contraction pairs).
-2. **Front B — Sharp bounded-$(r,Q_0)$ renormalization class impossibility ($\mathfrak{R}_{r,Q_0}$)**:
-   Construct separating tracial, discrete-hypergroup, or local-freeness scale-glued models ([C2266](../claims/Yin_C_A2266_v1.md#decision-reviewed-distant-commutations) and [C2270](../claims/Yin_C_A2270_v1.md#decision-reviewed-spectral-scales)) that **simultaneously preserve** exact $\tau$-orthonormality of $\mathcal{B}$, strict finite $\Lambda$-support, unitary right-$\mathcal{B}$-translation equivariance, compatibility with $\mathbb{Z}\wr\mathbb{Z}$'s $s^{-2}$ profile, and single-scale [C2167 v2](../claims/Yin_C_A2167_v2.md#decision-reviewed-resolvent-conductance) Freiman $3/2$ conductance and $\ell^1(\mathcal{B})$ polarization across $r$ coupled scales and $Q_0$ tensor copies while still achieving $\int_0^\infty\widetilde{\psi}(s)\,ds=\infty$, strictly strengthening [C2274](../claims/Yin_C_A2274_v1.md#decision-reviewed-uniform-walks), [C2277](../claims/Yin_C_A2277_v1.md#decision-reviewed-diagonal-orders), and [C2280](../claims/Yin_C_A2280_v1.md#decision-reviewed-angular-changes).
+On 29 December 2026 UTC I tested whether all bounded-order spatial estimates in a concrete class could hold simultaneously on a divergent input.
+The proposed route allowed models built by joining different windows.
+The comparison works on actual regular rows and keeps one finite word template for all primes, marking parameters and scales for fixed \(Q,B\).
+
+* [E1 v2](../claims/Yin_C_E0001_v2.md#decision-reviewed-graph-comparison) passes from rectangles to forests and counts the remaining cycles when each component after deleting bridges has a bounded number of edges.
+  [E2](../claims/Yin_C_E0002_v1.md#decision-reviewed-row-comparison) supplies the simultaneous estimates by changing the row while preserving the spectral law.
+  The geometric tails are needed for rectangles with very unequal sides.
+* [E3](../claims/Yin_C_E0003_v1.md#decision-reviewed-wreath-limit) includes the signed wreath block once in the summed trace before the free-column compression.
+  This preserves its leading constant and exposes the two critical norm exponents.
+* [E4](../claims/Yin_C_E0004_v1.md#decision-reviewed-fixed-filters) uses the quantile of the spectral law on the circle so that the comparison can retain the original filters.
+  Here the test needs closedness in the weak law and the finite tuple of sums.
+  [E5](../claims/Yin_C_E0005_v1.md#decision-reviewed-marked-extension) places the rows and their torsion-free comparisons under the same two lists of relations, with the input sites and each solution support generating the group separately.
 
 ## Central Obstruction and Key Open Points
 
-- **Preventing kernel opening or power-law damping when removing guards**: dropping the remaining endpoint guard in [C2249](../claims/Yin_C_A2249_v1.md#decision-reviewed-one-guard) and [C2288](../claims/Yin_C_A2288_v1.md#decision-reviewed-unguarded-return) or cascading `C755` modular rank drops risks either opening an exact kernel ($\nu>0$, omitted by $\mathcal{P}_G$) or collapsing near-zero singular mass back to $O(u^\alpha)$ unless cross-scale feedback stays strictly nonzero and exponentially small.
-- **Simultaneous $\tau$-orthonormality, finite support, and Freiman conductance in Front B**: unlike `C2277` (which drops $\tau$-orthonormality above tensor order $D$) and `C2280` (which uses infinite Gevrey support), a valid Completion Criterion 2(b) separating model for $\mathfrak{R}_{r,Q_0}$ must keep finite $\Lambda$-support and exact $\tau$-orthonormality while mimicking torsion-free $3/2$-conductance on every tested $Q_0$-copy window.
+[E6](../claims/Yin_C_E0006_v1.md#decision-reviewed-separation) shows that the two classes of upper estimates and any one stable joint test cannot force integrability.
+[The three-scale return](../claims/Yin_C_E0006_v1.md#an-exact-test-that-detects-a-finite-subgroup) detects concentration on a finite cyclic subgroup even among rows with identical scalar laws.
+The counterfamily can nevertheless pass every such upper test.
+This restricts the use of [S1](Yin_S_E0001.md#current-scope-of-the-comparison) for absolute boxes and of [S2](Yin_S_E0002.md#next-discriminating-step-and-decision-conditions) for bounded support windows.
+It leaves exact signed tests at the excluded exponents, unbounded frame supports and the long-word recursions in [S3](Yin_S_E0003.md#next-discriminating-step-and-decision-conditions) open.
+
+The literal sign extension in the proposed cocycle construction cannot supply two independent basis involutions.
+Every finite-order element projects to a finite-order element of the torsion-free quotient and hence lies in the central sign group.
+This leaves questions about sums of basis elements open.
 
 ## Next Discriminating Step and Decision Conditions
 
-Run two immediate low-cost discriminating probes that directly inform resource allocation across all four `E0002` routes:
-1. **Probe 4A (Cocycle-twisted $\mathbb{Z}*_\omega G$ versus elementary-abelian $2$-torsion test)**: check whether `C1114`'s involution-pair circuit identity can be realized inside a sign-twisted integral group ring $\mathbb{Z}*_\omega G$ over a **torsion-free** group $G$ ($1\to\{\pm 1\}\to\widetilde{G}\to G\to 1$), or prove that projectively torsion-free central extensions cannot trap multi-scale Schur–Hadamard products because every commuting lift pair generates at most one central involution.
-2. **Probe 4B (Fixed-arity $Q_0=2$ Freiman-compatible separating model test)**: test whether a finitely supported torsion-free discrete hypergroup convolution algebra (or two-window scale gluing of `C2270` profiles) satisfies exact $\tau$-orthonormality, right-translation equivariance, $\mathbb{Z}\wr\mathbb{Z}$ $s^{-2}$-compatibility, and `C2167 v2` single-scale Freiman $3/2$ conductance at tensor arity $Q_0=2$ while achieving $\int_0^\infty\widetilde{\psi}(s)\,ds=\infty$.
-- **Continuation condition**: if `Probe 4A` realizes divergence in $\mathbb{Z}*_\omega G$ over torsion-free $G$, audit whether it descends to untwisted $\mathbb{Z}[\widetilde{G}_0]$ or proves a cocycle-separation theorem under Completion Criterion 2(a); if `Probe 4B` constructs a $Q_0=2$ separating model, immediately notify [Yin_S_E0001](Yin_S_E0001.md#route) that fixed-$q$ bounds are impossible (requiring $q\to\infty$ with depth) and generalize `Probe 4B` to arbitrary fixed $(r,Q_0)$ to close Completion Criterion 2(b).
-- **Redirection condition**: if `Probe 4A` proves central sign cocycles cannot trap multi-scale products and `Probe 4B` reveals that exact $\tau$-orthonormality plus finite support already obstructs $Q_0=2$ hypergroup divergence, feed that structural obstruction directly into [Yin_S_E0001](Yin_S_E0001.md#route) and focus `Yin_S_E0004` on `C755` modular rank-drop cascades (`A2`) and $\lambda=1/64$ / order-$2$-pole cyclic fractions (`A3`).
+The class obstruction completes this route.
+Reopen its E0002 use if a concrete objection identifies a missing comparison, hypothesis or review obligation.
+The separating rows have torsion, so the global A0006 question survives.
+On a separate assignment, check the current status of the following proposals before using them.
+
+* Try combining the small ranks at several moduli in [C755](../claims/Yin_C_A0755_v1.md#statement) at bounded size and coefficient sum, beyond the sign assumption of [C2296](../claims/Yin_C_A2296_v1.md#decision-reviewed-dyadic-recursion).
+* For noncommuting unguarded returns after [C2249](../claims/Yin_C_A2249_v1.md#decision-reviewed-one-guard) and [C2288](../claims/Yin_C_A2288_v1.md#decision-reviewed-unguarded-return), first check whether loss of a guard opens an exact kernel or restores power decay.
+  The original alternative proposals concerned higher cyclic poles \((1-\alpha g)^{-d}\) with \(d\ge2\) and scaling \(\lambda=1/64\) outside malnormal rows after [C2295](../claims/Yin_C_A2295_v1.md#decision-reviewed-effective-scaling).
+  These probes would have to provide small nonzero singular values at a nonsummable sequence of scales.
+
+## Search scope
+
+On 29 December 2026 UTC I checked the local free-column, marked-limit, conductance and walk results and the Powers, Freiman and rearrangement terminology in the project source records.
+The public GitHub topic query for acme-math returned the framework only.
+Searches for free-product norm bounds, nonabelian Littlewood–Offord estimates, nonabelian flows and discrete rearrangement led to related conjugacy averages, atom estimates and rearrangement within a fixed lattice.
+The comparison from an arbitrary group to an integral row over the integers at the required scope remained unresolved by those searches.
+The proof uses direct estimates and the project inputs identified in E1 through E6.
+The search leaves external priority open.
 
 ## Evidence Pointers
 

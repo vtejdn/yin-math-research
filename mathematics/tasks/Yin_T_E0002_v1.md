@@ -46,9 +46,23 @@ Resolve this contract symmetrically, with an independent full-chain review `R` v
 - Freiman \(3/2\) resolvent conductance, Hopf-square three-web cocycle cancellation, bilinear \(\ell^1(G)\) polarization residual, unconditional Nash decay \(\psi(c)\le C c^{-1/2}\) on unsigned Markov-Gram pencils, and exact signed wreath asymptotics (\(\widetilde{\psi}(s)\asymp_d (\log s)^{d-1}s^{-2}\) with exponential blow-up of higher log-moments) refuting single-scale ODEs: [C1220](../claims/Yin_C_A1220_v1.md#integral-examples-of-each-depth), [C1223](../claims/Yin_C_A1223_v1.md#profile-and-rates), [C2166 v2](../claims/Yin_C_A2166_v2.md#decision-reviewed-hopf-fiber-bridges), [C2167 v2](../claims/Yin_C_A2167_v2.md#decision-reviewed-resolvent-conductance), [C2170 v2](../claims/Yin_C_A2170_v2.md#statement), and [L173 v2](../ledger/Yin_L_A0173_v2.md#three-pillar-separation-and-negative-obstructions).
 - All-prime \(p\)-torsion marked-limit divergence, non-\(D(G)\) torsion-free hyperbolic negative potentials, class-\(\mathcal{X}\) `(FA)` barriers, all-prime integer-Gram frame losses, non-monomial or non-finitely-supported countermodels, and recent dyadic unitary, cyclic-height, delay, and diffuse-chain operator reductions: [C755](../claims/Yin_C_A0755_v1.md#statement), [C1108](../claims/Yin_C_A1108_v1.md#decision-reviewed-divergence), [C1114](../claims/Yin_C_A1114_v1.md#statement), [C1203](../claims/Yin_C_A1203_v1.md#statement), [C1359 v2](../claims/Yin_C_A1359_v2.md#statement), [C1894](../claims/Yin_C_A1894_v1.md#decision-reviewed-translated-frames), [C2087](../claims/Yin_C_A2087_v1.md#decision-reviewed-hankel-cost), [C2179](../claims/Yin_C_A2179_v1.md#decision-reviewed-prime-intervals), [C2207](../claims/Yin_C_A2207_v1.md#decision-reviewed-positive-powers), [C2208](../claims/Yin_C_A2208_v1.md#decision-reviewed-prime-congruences), [C2209](../claims/Yin_C_A2209_v1.md#decision-reviewed-integral-unitary-functions), [C2210](../claims/Yin_C_A2210_v1.md#decision-reviewed-logarithmic-crossing), [C2230](../claims/Yin_C_A2230_v1.md#decision-reviewed-height-displacements), [C2274](../claims/Yin_C_A2274_v1.md#statement), [C2277](../claims/Yin_C_A2277_v1.md#statement), [C2280](../claims/Yin_C_A2280_v1.md#statement), [C2290](../claims/Yin_C_A2290_v1.md#decision-reviewed-projection-delays), [C2292](../claims/Yin_C_A2292_v1.md#decision-reviewed-finite-chains), [C2294](../claims/Yin_C_A2294_v1.md#decision-reviewed-eigenvalue-heights), and [C2296](../claims/Yin_C_A2296_v1.md#decision-reviewed-dyadic-recursion).
 
+## Resolution by a class obstruction
+
+For each fixed \(Q,B\), [E6](../claims/Yin_C_E0006_v1.md#statement) gives one finite integral template on twelve letters.
+Its torsion-free evaluation has the signed wreath asymptotic.
+Its divergent evaluations have nontrivial torsion of just one prime order, which can be chosen arbitrarily large.
+They satisfy all the valid upper estimates in the first two parts of [the test class](../claims/Yin_C_E0006_v1.md#definition-of-the-class-of-tests), together with the structural identities.
+Every prescribed stable joint test in the third part also holds eventually.
+The first comparison fixes the cap on each edge.
+The second keeps the filters and uses closedness in the weak spectral law and the graph sums.
+
+The conclusion resolves criterion 2(b).
+The global torsion-free logarithmic bound remains open here.
+[The endpoint comparison](../claims/Yin_C_E0003_v1.md#the-critical-pair) identifies information lost under the stable tests, even for the two scales \(s,2s\).
+
 ## Current decision
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-class-obstruction)
 
 ## Lifecycle and completion
 
@@ -64,3 +78,19 @@ Resolve this contract symmetrically, with an independent full-chain review `R` v
 | Relation | Target | Scope |
 | --- | --- | --- |
 | contract | [Contract](#contract) | Projectively torsion-free monomial-basis multi-scale resolvent renormalization, Diophantine zero-repulsion sum rules, all-prime torsion and non-equivariant countermodel gates, compatibility with wreath tails, anti-reformulation fences, and symmetric completion criteria. |
+
+### Decision reviewed-class-obstruction
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-29T11:44 |
+| status | completed |
+| authority | On 29 December 2026 UTC Yin assigned responsibility for E0002 to the main research agent under the active contract. |
+| reason | Criterion 2(b) holds for the class in E6. The same regular rows preserve the required structural facts, pass both exact upper comparisons and eventually pass each prescribed stable joint test while their logarithmic integrals diverge. The signed wreath asymptotic holds at their torsion-free limit. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| contract | [Contract](#contract) | Entire original question, scope and exclusions, with completion by the independent class obstruction alternative 2(b). |
+| support | [E6 statement](../claims/Yin_C_E0006_v1.md#statement) | Test class, orders of quantification, joint separation and sharpness. |
+| support | [E6 argument](../claims/Yin_C_E0006_v1.md#argument) | Full deduction through E1 v2 and E2 through E5, compatibility, scope of the earlier obstructions and limits for the torsion-free question. |
+| review | [R6](../audits/reviews/Yin_R_E0006_v1.md#finding) | Independent full-chain check of the contract and both parts of the selected support for criterion 2(b). |
