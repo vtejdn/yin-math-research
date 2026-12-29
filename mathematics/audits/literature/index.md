@@ -860,3 +860,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Oxl87/Yin_U001](Oxl87/Yin_U001.md#oxl87-u001) | Theorem (1.9) and the two bases in the rank-three whirl. |
 | [DS24 unaudited discovery overview](DS24/readme.md#unaudited-discovery-overview) | Return rates for nonsymmetric random walks and their abelian quotients. |
 | [DS24/Yin_U001](DS24/Yin_U001.md#ds24-u001) | Corollary 1.2 for centred walks of exponential moment with semigroup generation. |
+| [HK26 unaudited discovery overview](HK26/readme.md#unaudited-discovery-overview) | Quasi-BNS invariants, approximate kernels and first Novikov homology. |
+| [HK26/Yin_U001](HK26/Yin_U001.md#hk26-u001) | Homogeneous quasimorphisms, the defect and convolution with finite support below each height. |

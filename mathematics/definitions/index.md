@@ -1373,3 +1373,9 @@ The [growth argument for rational sums](../claims/Yin_C_A2061_v1.md#statement) o
 [Column configurations in C2223](../claims/Yin_C_A2223_v1.md#column-configurations-and-finite-restrictions) specify independence, circuits, minors, duality and the value of a partition by algebraic spans, also for infinite configurations.
 [The finite conventions of Seymour](../audits/literature/Sey80/Yin_U001.md#conventions) give regularity, connectivity and the minimum over partitions of prescribed sets.
 [Oxley's alternatives](../audits/literature/Oxl87/Yin_U001.md#oxl87-u001) specify the four-point line and [the two bases of the rank-three whirl](../audits/literature/Oxl87/Yin_U001.md#wheel-and-whirl).
+
+### Quasimorphisms and Novikov rings
+
+[HK26, Definition 2.6](../audits/literature/HK26/Yin_U001.md#definition-of-a-homogeneous-quasimorphism) specifies the defect and homogeneity.
+[The Novikov ring in Section 4](../audits/literature/HK26/Yin_U001.md#definition-of-the-novikov-ring) uses finite support below every real height.
+The same verification permits complex and matrix coefficients.
