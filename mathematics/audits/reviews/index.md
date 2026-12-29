@@ -2394,6 +2394,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2414](Yin_R_A2414_v1.md#finding) | Testing multiplicativity by one square in a matrix stabilization | [v1](Yin_R_A2414_v1.md) |
 | [Yin_R_A2416](Yin_R_A2416_v1.md#finding) | The matrix gap and the fibers of the two-letter tracial faces | [v1](Yin_R_A2416_v1.md) |
 | [Yin_R_A2417](Yin_R_A2417_v1.md#finding) | Countable unitary tuples, simultaneous rank and trace faces and the full quotient | [v1](Yin_R_A2417_v1.md) |
+| [Yin_R_A2418](Yin_R_A2418_v1.md) | Independent review of the stationary determinant comparison and finite cycle approximation | [v1](Yin_R_A2418_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
