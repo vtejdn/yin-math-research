@@ -548,7 +548,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2464](../claims/Yin_C_A2464_v1.md#decision-reviewed-first-neighbors) computes this optimum for trinomials with the row and column of each pair consecutive under the hypotheses there.
    It equals the largest probability that a row comes first at some incident column.
    Full coverage gives a logarithmic bound for arbitrary nonzero complex coefficients, and failure of coverage has a finite linear programming certificate.
-   Check whether other orders can improve the count, especially when every cut is a forest.
+   [C2465](../claims/Yin_C_A2465_v1.md#decision-reviewed-simultaneous-matchings) proves that no order with finite forest components at every cut can improve on first neighbors, even for arbitrary finite supports.
+   When all finite cut components have the maximum ranks allowed by their supports, the counts in C2462 are exactly the sizes of stationary triangular selections of finite full rank blocks.
+   Test whether one can reach the original rank by those selections or exploit a cancellation on a cut component.
    For approximately treeable quotients [C2453](../claims/Yin_C_A2453_v1.md#decision-reviewed-forest-quotients) removes the minor test when there is a conjugation-invariant height on the kernel.
    This height is also necessary for the determinant sign on the extension.
    The proof transfers finite circuits through marked forests, with the expected cost of each lifted path in (4).
