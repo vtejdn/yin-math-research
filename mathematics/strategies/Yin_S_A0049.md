@@ -129,6 +129,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    Vanishing \(s\,d_T(s)\) at infinity also suffices if a family of integral left or right multipliers with common kernel zero clears \(T\).
    For the generalized inverse of one matrix it suffices that this function be bounded with lower limit zero.
    In that case determinant equality requires an integral inverse after deletion of zero rows and columns.
+   [C2401](../claims/Yin_C_A2401_v1.md#decision-reviewed-two-nullities) obtains a gap on any torsion-free group satisfying the integral determinant sign.
+   After zero rows and columns are removed, the logarithm dominates the sum of the two nullities divided by \(H^2\log(2H)\), up to an absolute factor, for \(H\) bounding all row and column sums of absolute coefficients.
+   The trace estimate on a contraction uses all derivatives of a single integral polynomial on successive kernels with just one height cost for their common trajectory.
    [C2399](../claims/Yin_C_A2399_v1.md#decision-reviewed-relative-tails) treats abelian fractions with arbitrary affiliated right coefficients over a subgroup.
    A vanishing lower limit of \(t\,d_T(t)\) forces a finite coset sum whose coefficients use only integral abelian fractions of the subgroup acting on the original coefficients.
    Thus for trace-integrable values one can place the ring of C2396 on one side and abelian fractions of any overgroup on the other, with soficity needed only in the subgroup.
