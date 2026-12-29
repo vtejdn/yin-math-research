@@ -92,7 +92,13 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2210](../claims/Yin_C_A2210_v1.md#decision-reviewed-logarithmic-crossing) bounds the logarithmically weighted sum of the squared norms across a height cut by one quarter of the negative logarithm of a finite compression.
    The constant is sharp, and the graph in (2) recovers the original logarithm exactly.
    [C2211](../claims/Yin_C_A2211_v1.md#decision-reviewed-first-height-moment) shows that the extra logarithmic weight can already fail on a single scalar on a torsion-free amenable base if A0002 fails, despite the ordinary determinant bound there.
-   Test the estimate on the graph of C2210 (2) directly, where the base logarithm controls the extra cost exactly, or rule out such spread in the scalar case using the group action.
+   [C2229](../claims/Yin_C_A2229_v1.md#decision-reviewed-subgroup-sampling) allows the worst right difference separately at each height after one free extension.
+   Even a positive contraction of trace above \(q+\delta M\) in size \(M\), over the base with \(q\) further generators, retains at least a fraction \(\delta\) of each cost.
+   On the original graph [C2230](../claims/Yin_C_A2230_v1.md#decision-reviewed-height-displacements) suffices with cyclic powers up to \(M_j\) on the block starting at \(2^j\) when the reciprocal lengths are summable.
+   With \(M_j=j\) a finite tested sum would still force integer rank if available for every injective Gram input.
+   The sharp obstruction on integral rows allows growing coefficient sums.
+   Test whether the fixed integral equations bound one admissible sequence of differences, using their simultaneous constraints at different heights.
+   On the scalar examples of C2211 keep the distinction from the graph of C2210 (2).
    [C2212](../claims/Yin_C_A2212_v1.md#decision-reviewed-loss-entropy) resolves the comparison of [L175](../ledger/Yin_L_A0175_v1.md#two-quantities-on-the-same-contraction) by adding one coordinate at a time on the original group, with linear cost in each system.
    The entropies of the resulting decreasing probability distributions test both lower bounds.
    Bounds based solely on the nonzero spectrum of a singular defect would miss the long returns in (5).
