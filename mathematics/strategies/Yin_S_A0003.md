@@ -72,6 +72,11 @@ Focus strictly on discriminating tests applicable to barrier-bearing torsion-fre
    Test whether one can control the error by a finite test on the cut in C2195 with such a rate, including possible kernel changes at that cut.
    In [C2199](../claims/Yin_C_A2199_v1.md#a-fixed-epimorphism-with-one-moving-marking) the same sparse test uses one fixed epimorphism and powers of one automorphism on its source.
    Test whether estimates for the regular representation can exploit the free kernel and the explicit action on its abelianization.
+   [C2220](../claims/Yin_C_A2220_v1.md#decision-reviewed-relative-fox) realizes every integral nullity on \(U\) after retracting a relative Fox matrix to \(U\times F_r\), even with permutation bases of the free kernel on restriction to \(U\) times each subgroup of rank below \(r\).
+   The unretracted matrix is injective.
+   Direct summands before retraction force finite columns to be dense and already miss a free tree.
+   Test whether compatibility of the bases over intersections can bound the dimension of equivariant homomorphisms from the abelianization.
+   Separate bases allow any fixed finite list of finitely generated infinite-index subgroups.
    [C2201](../claims/Yin_C_A2201_v1.md#decision-reviewed-central-windows) uses just one occurrence of an infinite central letter in a fixed matrix.
    A0004 is equivalent to generation of its kernel on two consecutive heights over the universal base, or to computability in the halting oracle of the sum of the missing dimensions.
    Under failure each term can be computable in that oracle while the sum has degree \(0''\).
