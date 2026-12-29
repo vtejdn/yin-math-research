@@ -296,9 +296,9 @@
     "U/Bow02/Yin": 2,
     "U/SS03/Yin": 2,
     "Yin_T_E": 5,
-    "Yin_S_E": 6,
-    "Yin_C_E": 8,
-    "Yin_R_E": 8
+    "Yin_S_E": 7,
+    "Yin_C_E": 9,
+    "Yin_R_E": 9
   },
   "repository": "yin-math-research",
   "repository_abbr": "YMR",
