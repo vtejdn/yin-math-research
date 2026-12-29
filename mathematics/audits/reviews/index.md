@@ -2312,6 +2312,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2334](Yin_R_A2334_v1.md) | Row bounds for the logarithmic determinant with two unrestricted first directions | [v1](Yin_R_A2334_v1.md) |
 | [Yin_R_A2337](Yin_R_A2337_v1.md) | Independent review of determinant prices for a free quotient | [v1](Yin_R_A2337_v1.md) |
 | [Yin_R_A2338](Yin_R_A2338_v1.md) | Independent review of rational scalars from translates of one positive operator | [v1](Yin_R_A2338_v1.md) |
+| [Yin_R_A2339](Yin_R_A2339_v1.md#finding) | Independent review of C2370 v1: automatic algebraicity from Bloch-probe 2-positivity and three-axiom C*-duality | [v1](Yin_R_A2339_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
