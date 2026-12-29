@@ -1379,3 +1379,4 @@ The [growth argument for rational sums](../claims/Yin_C_A2061_v1.md#statement) o
 [HK26, Definition 2.6](../audits/literature/HK26/Yin_U001.md#definition-of-a-homogeneous-quasimorphism) specifies the defect and homogeneity.
 [The Novikov ring in Section 4](../audits/literature/HK26/Yin_U001.md#definition-of-the-novikov-ring) uses finite support below every real height.
 The same verification permits complex and matrix coefficients.
+[C2246](../claims/Yin_C_A2246_v1.md#two-evaluations) uses both conventions to compare the minimum height of a formal series with the affiliated evaluation of the same expression.

@@ -117,6 +117,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    In constructions by invertible class weights the mean active degree on either side is less than \(2+\sqrt 2\).
    Set aside the high-degree constructions with such weights.
    Reconsider matching graphs for this discrepancy if the required subgroup isomorphisms can coexist with a large overlap, or with cancellations on components that evade both tests.
+   [C2246](../claims/Yin_C_A2246_v1.md#decision-reviewed-series-identities) compares affiliated identities with Novikov series using an invariant random order compatible with a homogeneous quasimorphism.
+   A nonunit modulus in the scaling equation forces the least height of the product of the two \(n\)-th powers to grow at least quadratically, and exponentially for inverses of \(1-g\) with \(\phi(g)\ne0\).
+   The stated commuting abelian denominators permit transfer of the identity to series even without an order.
+   Test the transfer and nonvanishing of the powers for noncommuting denominators, first for \(1-g\) and \(1-h\).
    [C2186](../claims/Yin_C_A2186_v1.md#decision-reviewed-prime-reduction) gives reduction at every prime for additive relations of abelian fractions integral at that prime.
    In particular two left fractions with denominators on one abelian lattice at the target scale require \(\mathbb F_2G\) to have no division ring embedding, and the separated cells there force ordinary zero divisors.
    If \(Q=d\) is integral, [C2187](../claims/Yin_C_A2187_v1.md#decision-reviewed-spectral-rectangles) excludes \(P\) admitting opposite ordinary denominators at unbounded powers even if the denominators are arbitrarily large.
