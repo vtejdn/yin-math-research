@@ -107,6 +107,9 @@ Focus strictly on discriminating tests applicable to barrier-bearing torsion-fre
    [C2290](../claims/Yin_C_A2290_v1.md#decision-reviewed-projection-delays) computes the cost if the Fourier coefficient at height \(j\) sees only the first \(r(|j|)\) translates, even with arbitrary auxiliary operators in a larger finite factor.
    Under failure the schedule can require the second jump, or the first jump even if the join is one, also with summable squared errors and a finite logarithm.
    Set aside finite rational systems with a computable schedule unless the first missing translates can be bounded independently.
+   A separate implication of [C2292 (6)–(9)](../claims/Yin_C_A2292_v1.md#decision-reviewed-finite-chains) needs no bounds on first witnesses.
+   Test whether every fixed injective integral Gram input on the universal group gives a positive error for the comparison with the prescribed atomic law at each fixed power.
+   Arbitrarily small trace square errors would already suffice for exact comparison in a diffuse factor.
    [C2217](../claims/Yin_C_A2217_v1.md#decision-reviewed-joint-kernel) would already give A0004 from one vector with word problem computable decay in each nonzero common kernel.
    Under failure every rate on one such kernel computes the second jump together with the halting oracle, even on an example with join of arbitrarily small trace.
    Test whether the one-entry system controls a vector of the kernel of the expected coordinate from the equations on finite windows.
