@@ -535,7 +535,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    Its square summable flows are limits of finite cycles, and contracting the matching leaves no finite directed cut.
    [C2450](../claims/Yin_C_A2450_v1.md#decision-reviewed-finite-matched-parts) gives finite matched parts on a quotient with a proper cocycle in copies of the regular representation.
    They use all terms between the selected sites, and the rank loss on the retained graph is witnessed by exact kernels on finitely many quotient sites.
-   With nonnegative determinants on the kernel group, test whether repeated changes of the matching or of the input basis can eliminate the rank loss without imposing nonsingularity of every finite matched minor.
+   [C2460](../claims/Yin_C_A2460_v1.md#decision-reviewed-successive-weights) recovers the lost rank for a deletion given by integer weights with zero alternating sums along closed walks.
+   At each degree it uses only the new directions in the last output and subtracts the logarithm of first projection on a kernel.
+   If a finite degree recovers all rank, a height on just the coefficients used up to that degree suffices for (7).
+   For stationary selections test whether local changes in kernel height still cancel when only the restrictions at individual levels have finite components.
    For approximately treeable quotients [C2453](../claims/Yin_C_A2453_v1.md#decision-reviewed-forest-quotients) removes the minor test when there is a conjugation-invariant height on the kernel.
    This height is also necessary for the determinant sign on the extension.
    The proof transfers finite circuits through marked forests, with the expected cost of each lifted path in (4).
