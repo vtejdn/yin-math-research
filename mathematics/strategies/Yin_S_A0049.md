@@ -333,7 +333,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    For several factors [C2425](../claims/Yin_C_A2425_v1.md#decision-reviewed-many-summands) gives the sharp uniform excess of the two-summand variational expression over the full logarithm of the sum.
    This excess per common input is at most \(\max_{0<x\le1}[x\log x-(1-x)\log(1-x)]/(2x)\).
    A real planar triple already gives a positive excess, whereas commuting normalized subordination operators give none.
-   Test whether distributing the common perturbation according to ranks can recover the sign.
+   [C2430](../claims/Yin_C_A2430_v1.md#decision-reviewed-linear-penalty) gives an exact formula for any number of summands over any finite tracial base.
+   A linear trace penalty allows singular inner maximizers, whose kernel traces go to zero near the outer infimum for strictly positive data.
+   On addition of subspaces with matching total dimension it suffices to optimize compressed logarithms on the orthogonal complements.
    [C2427](../claims/Yin_C_A2427_v1.md#decision-reviewed-rational-deficiency) identifies the kernel dimension after eliminating private images as the supremum of the rational input dimension minus the sum of the factor ranks on that input.
    The negative logarithm costs at most \(n(1+\log n)/2\) beyond the private terms for \(n\) common inputs, uniformly in the number of factors, under their determinant signs alone.
    With integral ranks, the sign question reduces to addition of subspaces whose dimensions sum to the output dimension.
