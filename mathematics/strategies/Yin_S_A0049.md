@@ -474,7 +474,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2475](../claims/Yin_C_A2475_v1.md#decision-reviewed-prime-power-comparison) requires an unpaired pole of \(Q\) with no outgoing transition to an unpaired pole in \(Q^2\), in the order \(P Q=2^{-6} Q P\).
    A nonzero row multiplier for \(P\) whose selected powers never reduce to earlier powers forces the selected powers of \(Q\) at the same phase to remain outside the earlier spans as well.
    Both distances to the earlier powers then decay at least as fast as \(C^n 64^{-n(n-1)/2}\) in the weighted \(2\)-adic norm of (4).
-   Test transitions that first occur after the second power.
+   [C2477](../claims/Yin_C_A2477_v1.md#decision-reviewed-all-pole-sequences) requires an unpaired pole of \(Q\) with no transition to an unpaired pole at any power.
+   First occurrence times of pairs determine the first occurrence of every list, even with specified interior representatives.
+   At the persistent phase of \(P\) above, every list for \(Q\) starting there must also occur for \(P\) with the same interior representatives.
+   Further progress by these tests requires controlling the final rows even when no new transition occurs.
    If \(Q=d\) is integral, [C2187](../claims/Yin_C_A2187_v1.md#decision-reviewed-spectral-rectangles) excludes \(P\) admitting opposite ordinary denominators at unbounded powers even if the denominators are arbitrarily large.
    At scale \(1/64\), even one left denominator \(1-g\) for \(P\) requires a spectral Chebyshev constant of at least \(64\) and \(\|d\|_{\ell^1}\ge65\).
    For this denominator [C2198](../claims/Yin_C_A2198_v1.md#decision-reviewed-cyclic-jumps) requires at least \(64^m\) in absolute coefficients on the commensurator of \(\langle g\rangle\) alone in every \(d^m\).
