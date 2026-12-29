@@ -260,6 +260,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    Thus the obstruction can persist on other words of a pair with both orders.
    For the marked embeddings of [C2256](../claims/Yin_C_A2256_v1.md#decision-reviewed-power-blocks), relations through length \(16kN\) in the original group determine all Gram moments through \(N\) on words of \(k\) powers of the pair, simultaneously for arbitrary exponents.
    Apply C2240 on that entire family before estimating any discrepancy below the resulting scale.
+   [C2261](../claims/Yin_C_A2261_v1.md#decision-reviewed-free-restrictions) realizes the free tests on generating pairs of the very same group up to \(m_j/4\) powers, with \(m_j\) growing as a Fibonacci sequence.
+   Changing the pair costs only \(O(m_j)\) in the length of the words recovering the original marks.
+   The shifted logarithm after removing the free zero mass approaches the free value at a power rate for every fixed pattern, even with arbitrary exponents.
+   To find a prescribed large loss one must therefore allow complexity to grow or test smaller scales.
    Check which substitutions preserve a nonzero fixed translation while killing the other word.
    Test the remaining pairs for such orders, including affine actions as in (1) there, before seeking a singular target.
    [C2240](../claims/Yin_C_A2240_v1.md#decision-reviewed-logarithm-shifts) gives the circuit comparison with a sharp general logarithmic shift of order \(N^{-2}\) under a height test on words through length \(4N\).
