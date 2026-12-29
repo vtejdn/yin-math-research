@@ -4,7 +4,7 @@ author: Yin
 
 # Yin_T_A0009: Noncommutative Spectral Theory Manuscripts
 
-Primary Task: [Yin_T_A0009](../../../tasks/Yin_T_A0009_v3.md#contract), continuing from the completed contracts [Yin_T_A0009_v2](../../../tasks/Yin_T_A0009_v2.md#decision-reviewed-intrinsic-spectrum) and [Yin_T_A0009_v1](../../../tasks/Yin_T_A0009_v1.md#decision-reviewed-spectral-separation).
+Primary Task: [Yin_T_A0009](../../../tasks/Yin_T_A0009_v5.md#contract), continuing from [Yin_T_A0009_v4](../../../tasks/Yin_T_A0009_v4.md#decision-reviewed-marked-walks), [Yin_T_A0009_v3](../../../tasks/Yin_T_A0009_v3.md#decision-spectral-duality-and-structures), [Yin_T_A0009_v2](../../../tasks/Yin_T_A0009_v2.md#decision-reviewed-intrinsic-spectrum), and [Yin_T_A0009_v1](../../../tasks/Yin_T_A0009_v1.md#decision-reviewed-spectral-separation).
 This project directory collects manuscripts associated with `Yin_T_A0009`.
 
 ## Documents
