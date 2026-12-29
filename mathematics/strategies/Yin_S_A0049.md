@@ -114,6 +114,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2371 v2](../claims/Yin_C_A2371_v2.md#decision-reviewed-normal-abelian) handles arbitrary repetitions of both first differences when some nonzero powers generate a group with torsion-free abelian kernel and cyclic quotient.
    A comparison of polynomial sequences supplies denominators in the kernel that suffice to reduce all positive transverse ranks.
    Clear the remaining left denominators before applying the cyclic estimate, as required by [the first review](../audits/reviews/Yin_R_A2341_v1.md#the-rank-zero-remainder).
+   [C2378](../claims/Yin_C_A2378_v1.md#decision-reviewed-metabelian-grid) extends the conclusion to a pair with nonzero powers generating any torsion-free metabelian group.
+   Comparing the row and column polynomials on a grid of powers gives minors in the annihilator of the primitive modulo abelian fractions and small tails.
+   At rational rank at least two of the derived group the minors have no common nonunit factor on a finite lattice, and at rank one every difference there has a power in the annihilator.
    Test the commuting pair with one free neighbor for fixed affiliated coefficients and changes of scale on both sides.
    [C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) shows that failure of A0002 already gives arbitrarily slow decay of \(tF_B(t)\) on single torsion-free amenable scalar squares with nonzero kernel, where \(F_B(t)\) counts positive singular values below \(e^{-t}\).
    The entire logarithm remains finite because each cut interval has summable cost.

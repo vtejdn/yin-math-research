@@ -2319,6 +2319,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2340](Yin_R_A2340_v1.md) | Independent review of logarithmic amplification on direct powers | [v1](Yin_R_A2340_v1.md) |
 | [Yin_R_A2341](Yin_R_A2341_v2.md#finding) | Repeated first differences above an abelian normal subgroup and the correction at transverse rank zero | [v1](Yin_R_A2341_v1.md), [v2](Yin_R_A2341_v2.md) |
 | [Yin_R_A2342](Yin_R_A2342_v1.md#finding) | Independent review of C2373 v1: automatic algebraicity from Bloch-probe 2-positivity and three-axiom C*-duality | [v1](Yin_R_A2342_v1.md) |
+| [Yin_R_A2345](Yin_R_A2345_v1.md) | Independent review of the commutator grid for metabelian powers | [v1](Yin_R_A2345_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
