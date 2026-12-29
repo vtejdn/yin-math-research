@@ -168,3 +168,10 @@ On 24 December 2026 UTC I read and retained [Lemma 15.22.11, part (3)](../../../
 I checked its statement and the induction on the number of ambient free coordinates, without auditing the preceding embedding lemma.
 For [C1668](../../../claims/Yin_C_A1668_v1.md#general-projections) the coefficient domain is the integers and the group is a finitely generated torsion-free module.
 The source is an individual tag snapshot without a pinned whole-project revision.
+
+### Affine schemes on basic opens
+
+On 29 December 2026 UTC I read [the retained Section 26.5](../../../literature/pdf/The26b/01HR-20261229.html) from [Tag 01HR](https://stacks.math.columbia.edu/tag/01HR).
+Lemma 26.5.1, the subsequent construction on the basis, Definition 26.5.3 and Lemma 26.5.4 describe localization, gluing and stalks for a commutative ring.
+This individual snapshot supplies attribution for the direct proof in [C2346](../../../claims/Yin_C_A2346_v1.md#commutative-specialization).
+I did not inspect the whole project revision.

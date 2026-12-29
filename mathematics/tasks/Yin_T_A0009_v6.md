@@ -59,9 +59,21 @@ These working milestones and touchstones are explicitly open-ended and self-corr
 5. **`(WM5)` Evolving external touchstone bridges to division closures and group-ring conjectures.**
    Test whether cross-module forgetful projections between `Analytic`/affiliated spectra and `Base Ring`/`Involutive` arithmetic spectra yield intrinsic spectral cutting criteria for \(\mathcal{A}\subseteq D_{\mathcal{A}}\subseteq R_{\mathcal{A}}\subseteq L^0(\mathcal{M})\) ([Yin_T_A0003](Yin_T_A0003_v3.md#contract), [Yin_T_F0003](Yin_T_F0003_v2.md#contract)) or new invariants for zero-divisor exclusion, rank integrality, and Fuglede–Kadison determinant bounds on \(\mathbb{Z}[G]\subset\mathbb{C}[G]\) ([Yin_T_A0001](Yin_T_A0001_v1.md#contract), [Yin_T_A0002](Yin_T_A0002_v2.md#contract), [Yin_T_A0004](Yin_T_A0004_v2.md#contract), [Yin_T_A0006](Yin_T_A0006_v2.md#contract)–[Yin_T_A0008](Yin_T_A0008_v2.md#contract)), adapting or replacing specific bridge tests freely according to what the new foundational theory actually illuminates.
 
+### Revised working priorities on 29 December 2026 UTC
+
+The pair comparison of [C2346](../claims/Yin_C_A2346_v1.md#decision-reviewed-pair-reconstruction) resolves the base question across all unital rings.
+The optional stalk comparison now means constructing localizations within that duality.
+The seven-dimensional example of [C2349](../claims/Yin_C_A2349_v1.md#decision-reviewed-balls-and-associativity) settles the joint implication in WM4(a) negatively.
+Keep the separate question of bilinearity open outside the Euclidean calculation.
+The immediate tests are now independent scalar and order data, the analytic reconstruction and the scope of finite truncation.
+
+For further calibration keep the five directions of infinite measures and semifinite or general weights, real involutive algebras and ordered spectra, non-Archimedean seminorms, Banach and operator space norms including non-Hilbert examples, and differential data such as derivations.
+In each case distinguish the extra choice from what the base comparison forces.
+These working priorities leave the contract and the separate Task boundaries unchanged.
+
 ## Current decision
 
-[Selected decision](#decision-composable-unified-reconstruction)
+[Selected decision](#decision-resumed-reconstruction)
 
 ## Lifecycle and completion
 
@@ -77,3 +89,16 @@ These working milestones and touchstones are explicitly open-ended and self-corr
 | Relation | Target | Scope |
 | --- | --- | --- |
 | contract | [Contract](#contract) | Rewritten unified noncommutative space axioms, composable structural modules (`Base Ring`, `Linear`, `Involutive`, and `Analytic` specializing naturally to the Bloch-ball \(C^*\)-duality), functoriality and sharp obstruction classifications, adaptive milestone/touchstone flexibility, forgetful comparison to scalar valuation spectra, and independent full-chain review. |
+
+### Decision resumed-reconstruction
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-29T13:58 |
+| status | active |
+| authority | On 29 December 2026 UTC Yin explicitly asked the main research agent to take over A0009. |
+| reason | Resume the paused v6 contract with the independent structural modules and the original completion criteria. The separate group-ring assignments keep their existing limits. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| contract | [Contract](#contract) | All four criteria of the unified reconstruction question, including independent full-chain review. |
