@@ -88,7 +88,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2338](../claims/Yin_C_A2338_v1.md#decision-reviewed-two-directions) allows two noncommuting factors when the first directions are separated and satisfy a gap for simultaneous differences with a sum row.
    It suffices that prescribed powers freely generate on every pair.
    Each second direction must satisfy the common power condition (3) there for the conjugations by the fixed subgroup.
-   Test whether clearing the first differences with a small loss of rank can replace the gap in the modulus bound.
+   [C2340](../claims/Yin_C_A2340_v1.md#decision-reviewed-small-rank-divisibility) drops both requirements on the first directions in the modulus bound when at most two occur per row.
+   At an amenable limit one can clear all first differences with arbitrarily small loss of rank.
+   This also works for more first directions when their subgroup stays amenable at every limit, in which case there is no common power condition on the second directions.
+   Test the remaining cases of three first directions, especially a commuting pair with one free neighbor, and the effect of changes of scale under conjugation by the fixed subgroup.
    [C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) shows that failure of A0002 already gives arbitrarily slow decay of \(tF_B(t)\) on single torsion-free amenable scalar squares with nonzero kernel, where \(F_B(t)\) counts positive singular values below \(e^{-t}\).
    The entire logarithm remains finite because each cut interval has summable cost.
    For the constant coefficient of a scalar kernel projection [C2204](../claims/Yin_C_A2204_v1.md#decision-reviewed-averaged-scalar) under the same hypothesis gives divergence of every positive moment of the absolute logarithm off zero.
