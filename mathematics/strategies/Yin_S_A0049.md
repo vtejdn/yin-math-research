@@ -569,7 +569,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    On word-hyperbolic and random-matching benchmarks (where [C2137](../claims/Yin_C_A2137_v1.md#decision-reviewed-exact-marked-ranks) settled exact all-size ranks and [C2143](../claims/Yin_C_A2143_v1.md#decision-reviewed-exponential-spectra) controls exponentially large log depths), test only uniformity of [C2144](../claims/Yin_C_A2144_v1.md#decision-reviewed-weighted-division)'s weighted division as weight $\rightarrow 0$ and integrability of the remaining unbounded-depth slope error in [C2126 (4)–(5)](../claims/Yin_C_A2126_v1.md#decision-reviewed-uniform-markings).
    [C2481](../claims/Yin_C_A2481_v1.md#decision-reviewed-prediction-powers) gives the exponential rates of positive moments of prediction distances on tensor powers for independent labels.
    For a finite lower bound on the scalar coordinates it suffices to realize distances at least \(e^{-Cn}\) on \(n\) copies at a density \(e^{-o(n)}\) in some stationary orders.
-   Test how much error finite column combinations can leave on earlier rows and still give this bound.
+   [C2483](../claims/Yin_C_A2483_v1.md#decision-reviewed-earlier-errors) computes the optimal cost of finite column combinations with a prescribed density of successful rows and an error budget on earlier rows.
+   With normalized rank \(r>0\), it suffices to attain density \(r^ne^{-o(n)}\), squared error \(e^{o(n)}\) and cost \(e^{O(n)}\) on tensor powers.
+   The construction from the spectrum still uses the unknown logarithm.
+   Test whether one can achieve this density by rank on stationary triangular selections of finite restrictions, even when a positive fraction is lost on a single copy.
    [C2227](../claims/Yin_C_A2227_v1.md#decision-reviewed-edge-estimates) gives linear low spectral mass for the strict paired dimension condition of C1920 on immersed graphs with sufficiently few readings of long words before half the girth.
    On each original matching graph it bounds every fixed inverse moment with high probability, even with arbitrary unitary edge transports and deletions.
    This excludes transfer of deep small spaces on those graphs before collecting equal group labels.
