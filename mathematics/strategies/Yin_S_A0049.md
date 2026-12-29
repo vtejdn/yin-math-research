@@ -215,7 +215,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    The example uses measurable coefficients.
    [C2337](../claims/Yin_C_A2337_v1.md#decision-reviewed-single-product-cuts) locates the full discrepancy on the small spectrum of the larger product.
    Its own two factors must exceed the strict conditional threshold there after alignment, which can be tested using only their Grams and the two product Grams.
-   For group-ring inputs compare the angles of the two small spectral spaces on the intermediate coordinates across layers with the finite translations above.
+   [C2339](../claims/Yin_C_A2339_v1.md#decision-reviewed-critical-angles) gives the sharp lower bound \(\log r/\log 2\) for the upper limit of \(T F_{P_0}(T)\) at multiplier \(r>1\).
+   Equality forces full singular counts on the scale \(1/T\) for the product of the two small input projections in layer zero and negligible counts in layer one at every threshold \(e^{-\theta T}\), \(0<\theta<1\).
+   The example uses smooth circle functions with infinite Fourier series.
+   Test whether finite support forbids the equal factors in this example under separate automorphisms.
    [C2246](../claims/Yin_C_A2246_v1.md#decision-reviewed-series-identities) compares affiliated identities with Novikov series using an invariant random order compatible with a homogeneous quasimorphism.
    A nonunit modulus in the scaling equation forces the least height of the product of the two \(n\)-th powers to grow at least quadratically, and exponentially for inverses of \(1-g\) with \(\phi(g)\ne0\).
    The stated commuting abelian denominators permit transfer of the identity to series even without an order.
