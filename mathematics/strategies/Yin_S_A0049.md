@@ -339,6 +339,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2427](../claims/Yin_C_A2427_v1.md#decision-reviewed-rational-deficiency) identifies the kernel dimension after eliminating private images as the supremum of the rational input dimension minus the sum of the factor ranks on that input.
    The negative logarithm costs at most \(n(1+\log n)/2\) beyond the private terms for \(n\) common inputs, uniformly in the number of factors, under their determinant signs alone.
    With integral ranks, the sign question reduces to addition of subspaces whose dimensions sum to the output dimension.
+   [C2431](../claims/Yin_C_A2431_v1.md#decision-reviewed-addition-flags) splits this addition test at equality on any rational input space.
+   If the summands lie in rational spaces of dimensions \(d_i\), passing to their complements there replaces \(n\) by \(\sum_i d_i-n\).
+   At each metric we may estimate the different summands on separate rational flags or refine a common flag, and mix these bounds independently for each summand.
    An invariant height makes all free words available at zero cost, but finite positive prices on a basis can still charge for a long word.
    [C2372](../claims/Yin_C_A2372_v1.md#decision-reviewed-tensor-selection) turns any negative integral logarithm on \(J\) into losses of order at least \(\sqrt n\) per translation on \(J^n\) with scalar operations free.
    A single selfadjoint signed permutation of group elements between a zero-one matrix and its transpose suffices.
