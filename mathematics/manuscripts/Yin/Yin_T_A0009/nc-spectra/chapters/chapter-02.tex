@@ -4,7 +4,22 @@
 \section{Minimal Partial-Permutation Bootstrap at Zero Scale}
 \label{sec:minimal-partial-permutation-bootstrap}
 
-At zero scale $s=0$, every unital associative ring $\cR$ carries the exact factorization preorders of Example~\ref{ex:exact-space}, which we denote here by $(\preceq_{\mathrm{r}}^{\mathrm{ex}},\preceq_{\mathrm{c}}^{\mathrm{ex}})$.
+\begin{definition}\label{def:exact-factorization-preorder}
+Let $\cR$ be a unital associative ring.
+The \emph{exact factorization preorders} $(\preceq_{\mathrm{r}}^{\mathrm{ex}},\preceq_{\mathrm{c}}^{\mathrm{ex}})$ on $\Mat(\cR)$ are defined as follows:
+\begin{enumerate}[align=left,leftmargin=3.4em,labelwidth=2.9em,labelsep=0.5em]
+\item[\textup{(r)}] for each integer $p\ge 0$ and all $A\in M_{p,n}(\cR)$, $B\in M_{p,m}(\cR)$ ($n,m\ge 0$),
+\begin{equation}\label{eq:exact-row-preorder}
+ A\preceq_{\mathrm{r}}^{\mathrm{ex}} B \iff A=BW \quad\text{for some } W\in M_{m,n}(\cR);
+\end{equation}
+\item[\textup{(c)}] for each integer $n\ge 0$ and all $A\in M_{p,n}(\cR)$, $B\in M_{q,n}(\cR)$ ($p,q\ge 0$),
+\begin{equation}\label{eq:exact-column-preorder}
+ A\preceq_{\mathrm{c}}^{\mathrm{ex}} B \iff A=UB \quad\text{for some } U\in M_{p,q}(\cR).
+\end{equation}
+\end{enumerate}
+\end{definition}
+
+At zero scale $s=0$, the quadruple $(\cR,0,\preceq_{\mathrm{r}}^{\mathrm{ex}},\preceq_{\mathrm{c}}^{\mathrm{ex}})$ is a noncommutative space.
 The main result of this section shows that the valuation spectrum and the tracial spectrum at zero scale do not depend on prescribing general matrix factorization inside the space preorders: any compatible pair of preorders lying between the minimal $\{0,1\}$-partial-permutation preorders and $(\preceq_{\mathrm{r}}^{\mathrm{ex}},\preceq_{\mathrm{c}}^{\mathrm{ex}})$ already recovers the entire space of normalized Sylvester matrix ranks on $\cR$.
 
 \begin{definition}\label{def:sylvester-matrix-rank}
@@ -45,7 +60,7 @@ Then $(\cR,s,\preceq_{\mathrm{r}}^0,\preceq_{\mathrm{c}}^0)$ is the smallest non
 for all matrices $A,B\in\Mat(\cR)$ with the same number of rows and with the same number of columns, respectively.
 \end{proposition}
 
-Before stating the bootstrap theorem, we record the identification of both spectra for the exact factorization space $(\cR,0,\preceq_{\mathrm{r}}^{\mathrm{ex}},\preceq_{\mathrm{c}}^{\mathrm{ex}})$ of Example~\ref{ex:exact-space}.
+Before stating the bootstrap theorem, we record the identification of both spectra for the zero-scale noncommutative space $(\cR,0,\preceq_{\mathrm{r}}^{\mathrm{ex}},\preceq_{\mathrm{c}}^{\mathrm{ex}})$ given by Definition~\ref{def:exact-factorization-preorder}.
 
 \begin{theorem}[Exact zero-scale spectra and Sylvester matrix ranks]\label{thm:exact-spectrum-sylvester-ranks}
 Let $\cR$ be a unital associative ring.

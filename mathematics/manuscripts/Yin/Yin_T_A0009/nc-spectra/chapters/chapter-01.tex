@@ -23,18 +23,7 @@ satisfying the following compatibility axioms:
 We write such a noncommutative space as a quadruple $(\cR,s,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})$, and say that it has \emph{zero scale} if $s=0$ and \emph{unit scale} if $s=1$.
 \end{definition}
 
-We record three basic examples of noncommutative spaces.
-
-\begin{example}\label{ex:exact-space}
-For any unital associative ring $\cR$, take $s=0$, define the row domination $\preceq_{\mathrm{r}}$ on $\bigsqcup_{n\ge 0} M_{p,n}(\cR)$ ($p\ge 0$) by setting, for $A\in M_{p,n}(\cR)$ and $B\in M_{p,m}(\cR)$,
-\begin{equation}\label{eq:exact-row-preorder}
- A\preceq_{\mathrm{r}} B \iff A=BW \quad\text{for some } W\in M_{m,n}(\cR),
-\end{equation}
-and define the column domination $\preceq_{\mathrm{c}}$ on $\bigsqcup_{p\ge 0} M_{p,n}(\cR)$ ($n\ge 0$) by setting, for $A\in M_{p,n}(\cR)$ and $B\in M_{q,n}(\cR)$,
-\begin{equation}\label{eq:exact-column-preorder}
- A\preceq_{\mathrm{c}} B \iff A=UB \quad\text{for some } U\in M_{p,q}(\cR).
-\end{equation}
-\end{example}
+We record two basic unit-scale examples of noncommutative spaces; zero-scale spaces are introduced in Chapter~\ref{ch:algebraic-spaces}.
 
 \begin{example}\label{ex:complex-algebra-space}
 For any unital complex algebra $\cA$, take $s=1$, define the row domination $\preceq_{\mathrm{r}}$ on $\bigsqcup_{n\ge 0} M_{p,n}(\cA)$ ($p\ge 0$) by setting, for $A\in M_{p,n}(\cA)$ and $B\in M_{p,m}(\cA)$,
@@ -64,7 +53,7 @@ and define the column domination $\preceq_{\mathrm{c}}$ on $\bigsqcup_{p\ge 0} M
 \end{equation}
 \end{example}
 
-\section{Valuations}
+\section{Valuations and Spectra}
 \label{sec:valuations}
 
 \begin{definition}\label{def:valuation}
@@ -146,7 +135,7 @@ The \emph{spectrum} of $(\cR,s,\preceq_{\mathrm{r}},\preceq_{\mathrm{c}})$ is th
 identifying each pair $(V_{\mathrm{r}},V_{\mathrm{c}})$ with the corresponding function $\mathcal{D}_{\mathrm{r}}(\cR)\sqcup\mathcal{D}_{\mathrm{c}}(\cR)\rightarrow\R$, equipped with the pointwise topology inherited from $\R^{\mathcal{D}_{\mathrm{r}}(\cR)\sqcup\mathcal{D}_{\mathrm{c}}(\cR)}$ and the pointwise partial order.
 \end{definition}
 
-\section{Tracial Valuations}
+\section{Tracial Valuations and Spectra}
 \label{sec:tracial-valuations}
 
 \begin{definition}\label{def:tracial-valuation}
