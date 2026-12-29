@@ -100,6 +100,17 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    Even a vanishing lower limit of \(t\) times the spectral mass above \(t\) forces descent to the group ring with the original coefficient group.
    [C2350](../claims/Yin_C_A2350_v1.md#decision-reviewed-inverse-tails) applies the descent to \(CAA^*=A^*\) with this format in each row of \(C\).
    With \(s\) weights a small spectral error above \(\gamma H^{-2s}\) gives a logarithmic lower bound of \(-(2s-1)\operatorname{rk}(A)\log H-O(1)\) for integral \(A\) of height at most \(H\), under the fixed uniform hypotheses.
+   [C2355](../claims/Yin_C_A2355_v1.md#decision-reviewed-commuting-primitive) recovers a common primitive from abelian fraction differences along any noncyclic torsion-free abelian subgroup.
+   The coefficients stay in the additive group of one chosen difference and its length bound increases by at most one, even for an increasing union of cyclic subgroups.
+   For an infinite cyclic quotient [C2358](../claims/Yin_C_A2358_v1.md#decision-reviewed-cyclic-cosets) allows arbitrary affiliated coefficients on the normal subgroup.
+   After an invertible multiplier there, the weak tail test forces cancellation of all cyclic denominators by finite sums of translates.
+   For torsion-free amenable first groups [C2360](../claims/Yin_C_A2360_v1.md#decision-reviewed-coset-cocycle) isolates the obstruction from nonprincipal cocycles on cosets of virtually polycyclic subgroups.
+   A noncyclic group with this obstruction has a series starting at a cyclic subgroup whose generator lies in a noncyclic abelian group.
+   [C2362](../claims/Yin_C_A2362_v1.md#decision-reviewed-arbitrary-pair) now removes the gap and finite orbit requirements for two arbitrary simple first differences followed by abelian fractions.
+   For every group the weak tail test forces a finite sum with the original additive coefficients, and equality to zero follows from finitely many true word equalities.
+   When the first subgroup is not virtually abelian, each primitive is itself a sum of abelian fractions at the input length bound.
+   For generalized inverses in this format [C2364](../claims/Yin_C_A2364_v1.md#decision-reviewed-row-bounds) bounds the logarithmic determinant of a nonzero integral matrix by the minors of the ordinary coefficient systems for the rows of the support projection.
+   If each system has rank at most one, the lower bound is \((\log H)/h-K\) for coefficient height \(H\) and at most \(h\) terms per entry.
    Test the commuting pair with one free neighbor for fixed affiliated coefficients and changes of scale on both sides.
    [C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) shows that failure of A0002 already gives arbitrarily slow decay of \(tF_B(t)\) on single torsion-free amenable scalar squares with nonzero kernel, where \(F_B(t)\) counts positive singular values below \(e^{-t}\).
    The entire logarithm remains finite because each cut interval has summable cost.
@@ -244,7 +255,17 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    Their entropy and orbit conditions leave that case open.
    [C2352](../claims/Yin_C_A2352_v1.md#decision-reviewed-twisted-metrics) compares the infimum over all subspaces for a metric twisted by a finite action with the original infimum.
    For a metric over a subgroup \(A\), the limiting minimizing projections have support in the profinite closure of \(A\) and on finite orbits of height symmetries fixing \(A\) pointwise.
-   Use these projections directly over the edge von Neumann algebra to control free sums at fixed integral complexity.
+   [C2354 v2](../claims/Yin_C_A2354_v2.md#decision-reviewed-single-crossing) uses these projections at the two ends of an edge, including nonabelian edges with the stated isomorphism and support tests.
+   One shared input per crossing reduces the loss to \((\log 2)/2\) per unit of width.
+   The closed path argument gives zero expectation even on private blocks, where the compression itself may survive.
+   [C2356](../claims/Yin_C_A2356_v1.md#decision-reviewed-iterated-cost) carries a bound for integral linear circuits through a graph of groups when the vertex groups embed in one group and each edge is detected by infinite orbits there.
+   The price of each earlier operation enters once, even with repeated use of its outputs.
+   For instance determinant signs on finite powers suffice for a bound on doubles over intersections of equalizers, including retracts.
+   [C2359](../claims/Yin_C_A2359_v1.md#decision-reviewed-graph-products) obtains individual determinant class for arbitrary graph products assuming determinant signs on the finite products of vertex groups with repetitions.
+   A linear circuit pays \((m+n)(\log 2)/2\) for an integral \(m\)-by-\(n\) gate at a vertex outside a chosen clique and nothing for arbitrary integral gates on the clique.
+   The estimate survives the stated actions, including the passage through a quotient with Følner sets.
+   This bounds the loss by the width of the computations in vertex groups, which can still grow with fixed group-ring support.
+   Test whether an obstruction to bounded width in the vertices can instead force transport of the loss through a smaller number of group labels.
    [C2246](../claims/Yin_C_A2246_v1.md#decision-reviewed-series-identities) compares affiliated identities with Novikov series using an invariant random order compatible with a homogeneous quasimorphism.
    A nonunit modulus in the scaling equation forces the least height of the product of the two \(n\)-th powers to grow at least quadratically, and exponentially for inverses of \(1-g\) with \(\phi(g)\ne0\).
    The stated commuting abelian denominators permit transfer of the identity to series even without an order.
