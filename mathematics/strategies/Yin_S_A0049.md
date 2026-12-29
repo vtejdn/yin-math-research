@@ -129,6 +129,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    Vanishing \(s\,d_T(s)\) at infinity also suffices if a family of integral left or right multipliers with common kernel zero clears \(T\).
    For the generalized inverse of one matrix it suffices that this function be bounded with lower limit zero.
    In that case determinant equality requires an integral inverse after deletion of zero rows and columns.
+   [C2399](../claims/Yin_C_A2399_v1.md#decision-reviewed-relative-tails) treats abelian fractions with arbitrary affiliated right coefficients over a subgroup.
+   A vanishing lower limit of \(t\,d_T(t)\) forces a finite coset sum whose coefficients use only integral abelian fractions of the subgroup acting on the original coefficients.
+   Thus for trace-integrable values one can place the ring of C2396 on one side and abelian fractions of any overgroup on the other, with soficity needed only in the subgroup.
+   At fixed subgroup coefficients and lengths a trace norm bound gives a finite list of formulas across all overgroups.
    Test whether an ideal of the required size persists over more general solvable kernels.
    Test the commuting pair with one free neighbor for fixed affiliated coefficients and changes of scale on both sides.
    [C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) shows that failure of A0002 already gives arbitrarily slow decay of \(tF_B(t)\) on single torsion-free amenable scalar squares with nonzero kernel, where \(F_B(t)\) counts positive singular values below \(e^{-t}\).
