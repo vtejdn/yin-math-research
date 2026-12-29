@@ -194,6 +194,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    In (2) there the regularized difference for one change of relators has a bounded sum before retraction.
    Test whether one can control the sum after retraction by comparing the resolvents of those two presentations on the free kernel, allowing for the limiting atom.
    An invariant random basis cannot supply the comparison by [C2226](../claims/Yin_C_A2226_v1.md#decision-reviewed-invariant-bases).
+   [C2247 (3)](../claims/Yin_C_A2247_v1.md#decision-reviewed-signed-cycles) gives exactly the loss up to an explicit bounded term by joining signed cycles in one central parameter, subtracting the limiting difference and summing at powers of two.
+   Both matrices have a uniform linear small spectrum bound per site and all word traces below the cycle length agree.
+   The comparison must control the unnormalized difference across lengths.
+   Under failure of A0004 one injective input already forces convergence to zero no faster than the nonsummable bound in (6) there.
    If steps 1–3 stall on outer-disk Brown-measure or unbounded-size word-encoding barriers, reallocate directly to [Yin_S_A0109](Yin_S_A0109.md#route)–[Yin_S_A0112](Yin_S_A0112.md#route) and [Yin_S_A0099](Yin_S_A0099.md#route) rather than reopening the curtailed sub-branches below.
 
 ### Curtailed Sub-branches and Reconsideration Conditions
