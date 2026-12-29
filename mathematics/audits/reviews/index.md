@@ -2340,6 +2340,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2361](Yin_R_A2361_v1.md#finding) | Endomorphisms at the sup norm endpoint and contractive actions on sequence spaces | [v1](Yin_R_A2361_v1.md) |
 | [Yin_R_A2362](Yin_R_A2362_v1.md) | Integer translates at fixed spectral law near a group element | [v1](Yin_R_A2362_v1.md) |
 | [Yin_R_A2364](Yin_R_A2364_v1.md) | Matrix coefficients on colored paths and sharp singular value bounds | [v1](Yin_R_A2364_v1.md) |
+| [Yin_R_A2363](Yin_R_A2363_v1.md#finding) | Division points, their closed face and the comparison with the prime spectrum | [v1](Yin_R_A2363_v1.md) |
+| [Yin_R_A2366](Yin_R_A2366_v1.md#finding) | Matrix size and division points on a free algebra with two generators | [v1](Yin_R_A2366_v1.md) |
+| [Yin_R_A2369](Yin_R_A2369_v1.md#finding) | Division points, their closed face and the prime spectrum comparison | [v1](Yin_R_A2369_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

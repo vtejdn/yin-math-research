@@ -1446,3 +1446,5 @@ Its [relative linear presentations](../claims/Yin_C_E0007_v1.md#algebraic-realiz
 [C2388](../claims/Yin_C_A2388_v1.md#adjoining-the-symmetry) attaches a symmetry to an involutive algebra and gives [tests for bounded Krein representations and their indices](../claims/Yin_C_A2388_v1.md#tests-and-consequences).
 [C2390](../claims/Yin_C_A2390_v1.md#statement) distinguishes the pure ring spectra of sequence space operators and defines the two multiplicities at finite exponents.
 [C2391](../claims/Yin_C_A2391_v1.md#a-subspace-of-the-bidual) defines the stable complements for the sup norm endpoint and [compares them with contractive actions](../claims/Yin_C_A2391_v1.md#the-classification).
+[C2393 v2](../claims/Yin_C_A2393_v2.md#two-tests-on-the-same-equations) defines a splitting test on unary equations and identifies the [division face](../claims/Yin_C_A2393_v2.md#the-division-face) of the rank spectrum.
+[C2398](../claims/Yin_C_A2398_v1.md#a-compact-family-of-faithful-extreme-ranks) gives a compact family of faithful extreme ranks on one free algebra and Hankel tests of unbounded matrix size.

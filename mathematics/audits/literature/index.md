@@ -905,3 +905,6 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Lau22 unaudited discovery overview](Lau22/readme.md#unaudited-discovery-overview) | Almost disjoint families and automatic continuity for algebras of operators. |
 | [HT20 unaudited discovery overview](HT20/readme.md#unaudited-discovery-overview) | Almost orthogonal projections and injectivity of separable representations. |
 | [Sch23 unaudited discovery overview](Sch23/readme.md#unaudited-discovery-overview) | Banach space bases, block approximation and complemented subspaces. |
+| [Rey12 unaudited discovery overview](Rey12/readme.md#unaudited-discovery-overview) | Set-valued extensions of the prime spectrum and the matrix obstruction. |
+| [Sze75 unaudited discovery overview](Sze75/readme.md#unaudited-discovery-overview) | Strongly regular rings and division rings over the Boolean space of central idempotents. |
+| [Edw67 unaudited discovery overview](Edw67/readme.md#unaudited-discovery-overview) | Affine separation and exposure of closed faces of Choquet simplices. |
