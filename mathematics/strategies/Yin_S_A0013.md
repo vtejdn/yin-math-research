@@ -66,6 +66,9 @@ On any finite marking $S$ of $G$, `A0001` ($D_G$ a division ring) is equivalent 
    Test whether every such projection supported on the first factor can be obtained there with complex coefficients by eliminating the central powers, allowing relative inverses in the result.
    [C2213](../claims/Yin_C_A2213_v1.md#decision-reviewed-centralizer-support) gives an equivalent question for the equation \(4X-tXt^{-1}=4e\) over the complex regular closure.
    Test whether a finite regular solution exists for rational regular projections \(e\) with commuting translates by powers of \(t\), even after an extension preserving the degree of the word problem.
+   For the support of such a solution [C2290](../claims/Yin_C_A2290_v1.md#decision-reviewed-projection-delays) tests the missing dimensions before each Fourier coefficient.
+   Under failure even an input with full support may defeat every computable schedule, allowing any auxiliary finite factor.
+   A solution through a series must bypass this restriction or show that the long delays cannot occur on torsion-free groups.
    The example in [C2217](../claims/Yin_C_A2217_v1.md#decision-reviewed-joint-kernel) has no nonzero vector in the complementary space in any \(\ell^p\) for \(1\le p<2\), even in overgroups.
    Thus an argument realizing the support by a regular expression must allow such kernels or exclude them using torsion-freeness.
    In [C2220](../claims/Yin_C_A2220_v1.md#decision-reviewed-relative-fox) universal deletion is equivalent to integer nullity after retraction of the relative Fox matrices.

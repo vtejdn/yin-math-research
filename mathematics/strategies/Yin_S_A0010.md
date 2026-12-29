@@ -102,6 +102,10 @@ All scalar contractions in the rational regular closure with injective defect ha
 The extension to a singular defect and vanishing powers in the tracial 2-norm would already imply A0002.
 [C2213](../claims/Yin_C_A2213_v1.md#decision-reviewed-centralizer-support) requires just one translating element and commuting translates for the support test.
 Under failure no amenable torsion-free enlargement of the same word problem degree need recover their join by a finite regular expression.
+With all auxiliary coefficients allowed in a larger finite factor, [C2290](../claims/Yin_C_A2290_v1.md#decision-reviewed-projection-delays) instead tests how many translates must be available to each Fourier coefficient.
+Even with join one, a computable schedule for every input would imply A0002.
+Under failure the required bounds can dominate any prescribed sequence, with the group depending on it.
+Thus one needs information on the finite windows themselves to use this construction.
 [C2217](../claims/Yin_C_A2217_v1.md#decision-reviewed-joint-kernel) excludes an upper approximation by regular majorants under failure.
 On an example with arbitrarily small join the only projection majorant even in the norm closure of the bounded regular expressions is one, in every countable amenable overgroup.
 Set aside this use of finite solutions.

@@ -104,6 +104,9 @@ Focus strictly on discriminating tests applicable to barrier-bearing torsion-fre
    Thus the tensor test now uses just the fixed finitely presented pair \(U\le U\times\mathbb Z\).
    Test directly whether the join of commuting translates of one rational regular projection by one group element must be regular after a recursively presented torsion-free enlargement.
    A construction must handle arbitrarily late first witnesses in (6) of C2213.
+   [C2290](../claims/Yin_C_A2290_v1.md#decision-reviewed-projection-delays) computes the cost if the Fourier coefficient at height \(j\) sees only the first \(r(|j|)\) translates, even with arbitrary auxiliary operators in a larger finite factor.
+   Under failure the schedule can require the second jump, or the first jump even if the join is one, also with summable squared errors and a finite logarithm.
+   Set aside finite rational systems with a computable schedule unless the first missing translates can be bounded independently.
    [C2217](../claims/Yin_C_A2217_v1.md#decision-reviewed-joint-kernel) would already give A0004 from one vector with word problem computable decay in each nonzero common kernel.
    Under failure every rate on one such kernel computes the second jump together with the halting oracle, even on an example with join of arbitrarily small trace.
    Test whether the one-entry system controls a vector of the kernel of the expected coordinate from the equations on finite windows.
