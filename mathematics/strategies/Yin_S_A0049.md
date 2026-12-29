@@ -138,6 +138,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    To produce infinitely many exact values one must go beyond that format, for example to denominators with higher order poles.
    [C2293](../claims/Yin_C_A2293_v1.md#decision-reviewed-cyclic-rank-gap) gives a computable positive lower bound on every nonzero rank error for the two simple outer differences, even with moving phases on the circle and arbitrary fixed orders of poles on the right sides.
    A bounded number of word tests selects finite polynomial systems for equality which remain sufficient under nonzero complex specializations of the phases.
+   [C2295](../claims/Yin_C_A2295_v1.md#decision-reviewed-effective-scaling) gives a computable tolerance and a finite algebraic list even with small nullities, moving unit phases and one simple denominator per row.
+   It covers \(PQ=\lambda\varphi(Q)\psi(P)\) with commuting group automorphisms, using two paths of length \(2m\) that differ by \(m^2\) interchanges.
+   Thus pairs of good approximations to two monomials in an original scaling pair can realize only finitely many exponent determinants at a fixed multiplier of infinite order.
    The single target \(1/64\) remains open in general.
    Set aside continuous variation of the multiplier.
    For two ordinary factors some cancelling class must contain at least three terms, including two of unequal magnitude.

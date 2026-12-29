@@ -2239,6 +2239,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2260](Yin_R_A2260_v1.md) | Independent review of the finite system for divergence of the logarithm | [v1](Yin_R_A2260_v1.md) |
 | [Yin_R_A2261](Yin_R_A2261_v1.md) | Independent review of the uniform rank gap for cyclic differences | [v1](Yin_R_A2261_v1.md) |
 | [Yin_R_A2262](Yin_R_A2262_v1.md) | Heights of generalized eigenvalues and pencil multiplicities in C2294 | [v1](Yin_R_A2262_v1.md) |
+| [Yin_R_A2263](Yin_R_A2263_v1.md) | Effective multiplier bounds and moving cyclic fractions in C2295 | [v1](Yin_R_A2263_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
