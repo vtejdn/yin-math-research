@@ -250,6 +250,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2250](../claims/Yin_C_A2250_v1.md#decision-reviewed-random-extremes) gives the full comparison with no loss whenever each letter is strictly monotone along its lines in a random preorder of invariant law tying the other letter.
    The preorders can be different.
    This works even when all solvable quotients are finite and the first subgroup index with a nonzero character is an arbitrarily large prime.
+   [C2252](../claims/Yin_C_A2252_v1.md#decision-reviewed-two-actions) gives both orders on a generating pair with all finite-dimensional linear images trivial, even on a single finitely presented torsion-free group realizing the unrestricted infimum of every template.
+   Thus the obstruction can persist on other words of a pair with both orders.
+   Check which substitutions preserve a nonzero fixed translation while killing the other word.
    Test the remaining pairs for such orders, including affine actions as in (1) there, before seeking a singular target.
    [C2240](../claims/Yin_C_A2240_v1.md#decision-reviewed-logarithm-shifts) gives the circuit comparison with a sharp general logarithmic shift of order \(N^{-2}\) under a height test on words through length \(4N\).
    For the pencil \(Y-cX\) the remaining obstruction lies below a singular scale of order \(\sqrt c/N+N^{-2}\).
