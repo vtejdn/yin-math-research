@@ -146,6 +146,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    Their joint law lifts to finitely many Haar translates, with spectral projections for sign orbits in the complex group ring.
    Over torsion-free groups the orbit traces are integers, and independent free letters still allow uniform power tails for fixed expressions with genuine square inverses.
    For a commuting tuple with only the corresponding joint Brown support and inverse assumptions, compare the actual rank with the integrated rank before using the omitted-zero estimate.
+   [C2434](../claims/Yin_C_A2434_v1.md#decision-reviewed-cosine-coordinates) recovers a diagonal matrix of \(g_j+g_j^{-1}\) in the original coordinates by a Chebyshev polynomial of computable degree depending only on the size.
+   The pure point subspace is coordinate.
+   For commuting inputs a further common multiple and a change of group labels make these values central on blocks, with an abelian normal subgroup and conjugation by signs.
    [C2399](../claims/Yin_C_A2399_v1.md#decision-reviewed-relative-tails) treats abelian fractions with arbitrary affiliated right coefficients over a subgroup.
    A vanishing lower limit of \(t\,d_T(t)\) forces a finite coset sum whose coefficients use only integral abelian fractions of the subgroup acting on the original coefficients.
    Thus for trace-integrable values one can place the ring of C2396 on one side and abelian fractions of any overgroup on the other, with soficity needed only in the subgroup.
