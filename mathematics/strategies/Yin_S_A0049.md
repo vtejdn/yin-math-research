@@ -172,6 +172,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2314](../claims/Yin_C_A2314_v1.md#decision-reviewed-two-conjugates) realizes the exact dyadic recursion and a product of two commutators with the same positive operator under either failure.
    The two conjugating letters can generate a restricted wreath product.
    The signed chain there satisfies the endpoint criterion with arbitrarily small trace ratio, but its Fourier support need not be finite.
+   [C2368](../claims/Yin_C_A2368_v1.md#decision-reviewed-integer-translates) shows that under either failure a single positive invertible scalar in the corresponding rational closure gives every rational multiple of the identity by integer sums of left and right translates.
+   Its law can have a continuous density on one interval.
+   The logarithms of the extracted denominators can grow faster than the number of signed terms, which bounds the size and coefficient cost of an integral matrix with at least one unit of positive spectral mass up to the reciprocal denominator.
    [C2316](../claims/Yin_C_A2316_v1.md#decision-reviewed-amenable-series) uses the original lamp sites and actual inverses after adjoining free copies.
    Under failure of A0002 an element with doubly exponentially decreasing dyadic Fourier coefficients on an amenable subgroup has divergent logarithmic integral and lies in the division closure of a finitely generated torsion-free overgroup.
    [C2317](../claims/Yin_C_A2317_v1.md#decision-reviewed-three-periods) classifies the two orbit products by the three periods of the automorphisms and their quotient.
