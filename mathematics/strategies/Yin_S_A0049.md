@@ -158,6 +158,12 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    This proves the sign for all integral matrix polynomials in commuting selfadjoint integral matrices when each has a nonconstant real polynomial taking an integral matrix value of norm at most two, even with independent sofic coefficients.
    [C2440](../claims/Yin_C_A2440_v1.md#decision-reviewed-root-choices) gives uniform power tails with independent free letters and generalized inverses even for commuting bounded selfadjoints with the specified integral polynomial values, over torsion-free groups.
    The lowest nonzero coefficient in the polynomial of all root choices controls a small nonzero value without knowing the conditional probabilities of the roots.
+   [C2449](../claims/Yin_C_A2449_v1.md#decision-reviewed-random-rows) estimates all regularized logarithms after independently combining a block of rows at each group element.
+   It suffices to optimize one positive weight per block on the original group.
+   Finiteness is equivalent to finiteness for the deterministic stacks minimizing the rank formula.
+   For families one must also test the positive singular counts above the rank excess for the other stacks.
+   In particular the origin lamp between arbitrary scalar projections costs at most \(\log 2\) in omitted-zero logarithm and gives the smaller rank.
+   Test whether random rows can recover successive portions of an arbitrary singular distribution with bounded total logarithmic error.
    [C2399](../claims/Yin_C_A2399_v1.md#decision-reviewed-relative-tails) treats abelian fractions with arbitrary affiliated right coefficients over a subgroup.
    A vanishing lower limit of \(t\,d_T(t)\) forces a finite coset sum whose coefficients use only integral abelian fractions of the subgroup acting on the original coefficients.
    Thus for trace-integrable values one can place the ring of C2396 on one side and abelian fractions of any overgroup on the other, with soficity needed only in the subgroup.
