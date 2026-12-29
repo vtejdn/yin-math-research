@@ -163,7 +163,12 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    Finiteness is equivalent to finiteness for the deterministic stacks minimizing the rank formula.
    For families one must also test the positive singular counts above the rank excess for the other stacks.
    In particular the origin lamp between arbitrary scalar projections costs at most \(\log 2\) in omitted-zero logarithm and gives the smaller rank.
-   Test whether random rows can recover successive portions of an arbitrary singular distribution with bounded total logarithmic error.
+   [C2452](../claims/Yin_C_A2452_v1.md#decision-reviewed-scalar-pivots) uses these rows to form scalar rational pivots following successive units of trace of an arbitrary affiliated matrix, even with both logarithmic tails infinite.
+   At rank \(r\) and \(q=\lceil r\rceil\) the total absolute logarithmic error is \(\log(q!)+O(q)\), independent of the ambient sizes.
+   On an integral Gram matrix the pivots are bounded and positive.
+   In a smallest failure the last two carry the divergent loss, and at integral rank the last one suffices.
+   The inversions in the formulas still prevent a reduction to integral scalars.
+   Test whether a single matrix of fresh lamps can realize the best logarithmic bounds available from arbitrary contractions between given matrices.
    [C2399](../claims/Yin_C_A2399_v1.md#decision-reviewed-relative-tails) treats abelian fractions with arbitrary affiliated right coefficients over a subgroup.
    A vanishing lower limit of \(t\,d_T(t)\) forces a finite coset sum whose coefficients use only integral abelian fractions of the subgroup acting on the original coefficients.
    Thus for trace-integrable values one can place the ring of C2396 on one side and abelian fractions of any overgroup on the other, with soficity needed only in the subgroup.
