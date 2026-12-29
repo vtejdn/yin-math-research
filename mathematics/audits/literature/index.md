@@ -863,3 +863,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [HK26 unaudited discovery overview](HK26/readme.md#unaudited-discovery-overview) | Quasi-BNS invariants, approximate kernels and first Novikov homology. |
 | [HK26/Yin_U001](HK26/Yin_U001.md#hk26-u001) | Homogeneous quasimorphisms, the defect and convolution with finite support below each height. |
 | [Var15 unaudited discovery overview](Var15/readme.md#unaudited-discovery-overview) | Critical point equations and the condition on projective edge weights. |
+| [Bow02 unaudited discovery overview](Bow02/readme.md#unaudited-discovery-overview) | Coends, crossing axes and splittings of one-ended groups over two-ended subgroups. |
+| [Bow02/Yin_U001](Bow02/Yin_U001.md#bow02-u001) | Self-commensurating subgroups, coends and the two alternatives of Proposition 14.3. |
