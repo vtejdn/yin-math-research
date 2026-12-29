@@ -2181,6 +2181,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2202](Yin_R_A2202_v1.md) | Trace norm distance and the cost of filling cycles after adjoining a free direct factor | [v1](Yin_R_A2202_v1.md) |
 | [Yin_R_A2203](Yin_R_A2203_v1.md) | Sharp filling thresholds for the integral skew pencil | [v1](Yin_R_A2203_v1.md) |
 | [Yin_R_A2204](Yin_R_A2204_v1.md) | Three-column determinant bounds from the subgroup of ratios | [v1](Yin_R_A2204_v1.md) |
+| [Yin_R_A2207](Yin_R_A2207_v1.md) | Three columns and conjugation on the common coefficients | [v1](Yin_R_A2207_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
