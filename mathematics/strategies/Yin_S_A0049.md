@@ -124,6 +124,11 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2387](../claims/Yin_C_A2387_v1.md#decision-reviewed-orbit-intersections) permits two first lists with finite orbits at a position, each through one direction with arbitrary multiplicity.
    At such a position taking complex phases preserves the homogeneous equations, yielding rational recovery on finite sets and the same row bounds for commuting products under the gap.
    Several observed linear combinations can also be treated when the local kernels have disjoint signed bases.
+   [C2396](../claims/Yin_C_A2396_v1.md#decision-reviewed-integer-recovery) treats all sofic groups and the ring obtained by adjoining generalized inverses of integral matrices of zero omitted-zero logarithmic determinant.
+   Its trace-integrable elements are precisely the integral group ring.
+   Vanishing \(s\,d_T(s)\) at infinity also suffices if a family of integral left or right multipliers with common kernel zero clears \(T\).
+   For the generalized inverse of one matrix it suffices that this function be bounded with lower limit zero.
+   In that case determinant equality requires an integral inverse after deletion of zero rows and columns.
    Test whether an ideal of the required size persists over more general solvable kernels.
    Test the commuting pair with one free neighbor for fixed affiliated coefficients and changes of scale on both sides.
    [C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) shows that failure of A0002 already gives arbitrarily slow decay of \(tF_B(t)\) on single torsion-free amenable scalar squares with nonzero kernel, where \(F_B(t)\) counts positive singular values below \(e^{-t}\).
