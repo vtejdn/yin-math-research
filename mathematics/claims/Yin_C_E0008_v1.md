@@ -242,7 +242,7 @@ Indeed every summand is the trace of the square of \(x^{1/2}a_jx^{1/2}\), and fo
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-adjoint-choice)
 
 ## Assessment history
 
@@ -259,3 +259,18 @@ Indeed every summand is the trace of the square of \(x^{1/2}a_jx^{1/2}\), and fo
 | statement | [Statement](#statement) | One quadratic action, its two exact orders, the global proof, limiting values and derivative control. |
 | argument | [Argument](#argument) | Domain, the adjoint choice, partial optimizations, strict gap, coercivity and normalization. |
 | dependency | [Kar26 U001](../audits/literature/Kar26/Yin_U001.md#kar26-u001) | Theorem 7.5 in v1 identifies the regularized minimum in (4) in the selfadjoint setting, after the two global reductions have been proved. |
+
+### Decision reviewed-adjoint-choice
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-29T14:46 |
+| status | proved |
+| reason | Both partial optimizations and the common global minimum hold without using either optimized expression to define the parent. R8 checked the full selfadjoint domain, limiting infima and the positive-scale derivative. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | One quadratic action, its two exact orders, the global proof, limiting values and derivative control. |
+| argument | [Argument](#argument) | Domain, the adjoint choice, partial optimizations, strict gap, coercivity and normalization. |
+| dependency | [Kar26 U001](../audits/literature/Kar26/Yin_U001.md#kar26-u001) | Theorem 7.5 in v1 identifies the regularized minimum in (4) in the selfadjoint setting, after the two global reductions have been proved. |
+| review | [R8](../audits/reviews/Yin_R_E0008_v1.md#finding) | Independent review of the statement, argument, actual dependencies and scope for the original Task. |
