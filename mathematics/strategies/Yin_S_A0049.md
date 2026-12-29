@@ -255,6 +255,8 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    This works even when all solvable quotients are finite and the first subgroup index with a nonzero character is an arbitrarily large prime.
    [C2252](../claims/Yin_C_A2252_v1.md#decision-reviewed-two-actions) gives both orders on a generating pair with all finite-dimensional linear images trivial, even on a single finitely presented torsion-free group realizing the unrestricted infimum of every template.
    Thus the obstruction can persist on other words of a pair with both orders.
+   For the marked embeddings of [C2256](../claims/Yin_C_A2256_v1.md#decision-reviewed-power-blocks), relations through length \(16kN\) in the original group determine all Gram moments through \(N\) on words of \(k\) powers of the pair, simultaneously for arbitrary exponents.
+   Apply C2240 on that entire family before estimating any discrepancy below the resulting scale.
    Check which substitutions preserve a nonzero fixed translation while killing the other word.
    Test the remaining pairs for such orders, including affine actions as in (1) there, before seeking a singular target.
    [C2240](../claims/Yin_C_A2240_v1.md#decision-reviewed-logarithm-shifts) gives the circuit comparison with a sharp general logarithmic shift of order \(N^{-2}\) under a height test on words through length \(4N\).
