@@ -17,3 +17,7 @@ Do not set a conjectured or guessed one-sided outcome as the completion criterio
 Frame completion criteria symmetrically around resolving the mathematical question, such as proving or refuting a proposed assertion, constructing a desired object or proving an impossibility theorem within a stated admissibility class, or classifying the feasible and obstructed regimes.
 Do not write concrete working milestones into the fixed `## Contract` of an exploratory Task; organize working milestones as flexible, mutable guidance strictly outside the protected contract sections (and in the associated rolling Strategies) so they can be refined or redirected in place as exploration progresses.
 When refining or adjusting a newly drafted or reset Task version before any mathematical work, Claims, Ledgers, or Reviews have been recorded against it, update that unexecuted Task version directly rather than minting an empty intermediate `vN` Task file.
+
+## Math rendering in replies
+
+Display mathematical formulas in chat replies as rendered math rather than inside raw LaTeX code blocks, unless Yin explicitly requests raw TeX source.
