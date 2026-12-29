@@ -246,6 +246,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    At distinct positive heights it gives a finite bound depending on both heights, allowing a loss that grows as the ratio tends to zero.
    Set aside divergence by these replacements whenever the test circuit has finite full logarithm, including twists preserving the marker and the comparison hypotheses.
    For a new pair first test the pencil in C2214 (4) with no local height, or at heights \(1,0\) with a consecutive finite run generating a group of finite abelianization.
+   [C2250](../claims/Yin_C_A2250_v1.md#decision-reviewed-random-extremes) gives the full comparison with no loss whenever each letter is strictly monotone along its lines in a random preorder of invariant law tying the other letter.
+   The preorders can be different.
+   This works even when all solvable quotients are finite and the first subgroup index with a nonzero character is an arbitrarily large prime.
+   Test the remaining pairs for such orders, including affine actions as in (1) there, before seeking a singular target.
    [C2240](../claims/Yin_C_A2240_v1.md#decision-reviewed-logarithm-shifts) gives the circuit comparison with a sharp general logarithmic shift of order \(N^{-2}\) under a height test on words through length \(4N\).
    For the pencil \(Y-cX\) the remaining obstruction lies below a singular scale of order \(\sqrt c/N+N^{-2}\).
    At primitive heights \(m>l>0\) on the generated subgroup, [C2241](../claims/Yin_C_A2241_v1.md#decision-reviewed-critical-returns) bounds the loss by \(O(1/m)\) through the closed critical disk of radius \(\gamma\asymp(l/m)^2\).
