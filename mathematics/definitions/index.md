@@ -1380,3 +1380,4 @@ The [growth argument for rational sums](../claims/Yin_C_A2061_v1.md#statement) o
 [The Novikov ring in Section 4](../audits/literature/HK26/Yin_U001.md#definition-of-the-novikov-ring) uses finite support below every real height.
 The same verification permits complex and matrix coefficients.
 [C2246](../claims/Yin_C_A2246_v1.md#two-evaluations) uses both conventions to compare the minimum height of a formal series with the affiliated evaluation of the same expression.
+[C2248](../claims/Yin_C_A2248_v1.md#evaluations-and-coefficients) uses the same conventions to compare two cyclic fractions without an order.
