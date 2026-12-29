@@ -866,6 +866,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Var15 unaudited discovery overview](Var15/readme.md#unaudited-discovery-overview) | Critical point equations and the condition on projective edge weights. |
 | [Bow02 unaudited discovery overview](Bow02/readme.md#unaudited-discovery-overview) | Coends, crossing axes and splittings of one-ended groups over two-ended subgroups. |
 | [Bow02/Yin_U001](Bow02/Yin_U001.md#bow02-u001) | Self-commensurating subgroups, coends and the two alternatives of Proposition 14.3. |
+| [KZ77 unaudited discovery overview](KZ77/readme.md#unaudited-discovery-overview) | Extreme positive quadratic forms and representations of the minimum by integer vectors. |
+| [KZ77/Yin_U001](KZ77/Yin_U001.md#kz77-u001) | Upper bounds on the minimum in dimensions three, four and five at fixed Gram determinant. |
 | [GN18 unaudited discovery overview](GN18/readme.md#unaudited-discovery-overview) | Superadditivity of the full determinant, its equality condition and determinant-preserving maps. |
 | [SS03 unaudited discovery overview](SS03/readme.md#unaudited-discovery-overview) | Algebraic regular neighbourhoods, JSJ decompositions, coends and commensurisers. |
 | [SS03/Yin_U001](SS03/Yin_U001.md#ss03-u001) | Ends of a pair and the splitting with a large commensuriser in Theorem 8.3. |
