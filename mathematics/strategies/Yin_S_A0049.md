@@ -432,6 +432,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2227](../claims/Yin_C_A2227_v1.md#decision-reviewed-edge-estimates) gives linear low spectral mass for the strict paired dimension condition of C1920 on immersed graphs with sufficiently few readings of long words before half the girth.
    On each original matching graph it bounds every fixed inverse moment with high probability, even with arbitrary unitary edge transports and deletions.
    This excludes transfer of deep small spaces on those graphs before collecting equal group labels.
+   [C2394](../claims/Yin_C_A2394_v1.md#decision-reviewed-matrix-paths) applies on a finite set of input cosets to any fixed injective matrix of translations with \(k\) input coordinates per site.
+   If each pair of endpoints occurs at most \(b\) times through length \(2L\), and the sum of the reciprocal bounds on the number of readings of one word at each positive even length through \(2L\) is at least \(2bk\), the spectral mass through \(s\) per input site is \(O(s^{1/k})\).
+   The power is sharp even for two colors on a path.
+   To encode arithmetic circuits at fixed width, test the repeated words and repeated pairs of endpoints that violate these bounds, retaining the actual group labels on the closed paths.
    [C2231](../claims/Yin_C_A2231_v1.md#decision-reviewed-free-and-averaged) computes the free logarithm from that metric and isolates the loss on the full group in positive averages of signed primitive returns.
    Test cancellation in (6) there on the original letters when all weights are positive, allowing the doubling with repeated labels otherwise.
    Individual traces can grow exponentially even in the cyclic example, so a bound on the unaveraged traces would exclude legitimate inputs.
