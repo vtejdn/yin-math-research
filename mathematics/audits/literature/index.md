@@ -870,6 +870,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [KZ77/Yin_U001](KZ77/Yin_U001.md#kz77-u001) | Upper bounds on the minimum in dimensions three, four and five at fixed Gram determinant. |
 | [GST25 unaudited discovery overview](GST25/readme.md#unaudited-discovery-overview) | Approximately treeable groups, invariant forest laws and existentially closed measure-preserving actions. |
 | [EL10 unaudited discovery overview](EL10/readme.md#unaudited-discovery-overview) | Sofic equivalence relations, the measurable determinant conjecture and the construction of finite models for treeings. |
+| [Wir18 unaudited discovery overview](Wir18/readme.md#unaudited-discovery-overview) | Entropy for quantum Markov semigroups and Klein's trace inequality for finite traces. |
+| [Sta19 unaudited discovery overview](Sta19/readme.md#unaudited-discovery-overview) | Sperner's theorem and Lubell's maximal-chain proof for antichains of subsets. |
 | [AS19 unaudited discovery overview](AS19/readme.md#unaudited-discovery-overview) | Simultaneous couplings by common exponential variables and a pairwise disagreement bound in total variation. |
 | [GN18 unaudited discovery overview](GN18/readme.md#unaudited-discovery-overview) | Superadditivity of the full determinant, its equality condition and determinant-preserving maps. |
 | [SS03 unaudited discovery overview](SS03/readme.md#unaudited-discovery-overview) | Algebraic regular neighbourhoods, JSJ decompositions, coends and commensurisers. |
