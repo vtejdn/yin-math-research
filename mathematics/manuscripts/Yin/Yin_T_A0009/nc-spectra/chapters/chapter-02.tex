@@ -20,25 +20,26 @@ The \emph{exact factorization preorders} $(\preceq_{\mathrm{r}}^{\mathrm{ex}},\p
 \end{definition}
 
 At zero scale $s=0$, the quadruple $(\cR,0,\preceq_{\mathrm{r}}^{\mathrm{ex}},\preceq_{\mathrm{c}}^{\mathrm{ex}})$ is a noncommutative space.
-The main result of this section shows that the spectrum and the tracial spectrum at zero scale do not depend on prescribing general matrix factorization inside the preorders of the noncommutative space: any compatible pair of preorders lying between the partial-permutation preorders $(\preceq_{\mathrm{r}}^0,\preceq_{\mathrm{c}}^0)$ and $(\preceq_{\mathrm{r}}^{\mathrm{ex}},\preceq_{\mathrm{c}}^{\mathrm{ex}})$ already recovers the entire space of normalized Sylvester matrix ranks on $\cR$.
+The main result of this section shows that the spectrum and the tracial spectrum at zero scale do not depend on prescribing general matrix factorization inside the preorders of the noncommutative space: any compatible pair of preorders lying between the partial-permutation preorders $(\preceq_{\mathrm{r}}^0,\preceq_{\mathrm{c}}^0)$ and $(\preceq_{\mathrm{r}}^{\mathrm{ex}},\preceq_{\mathrm{c}}^{\mathrm{ex}})$ already recovers the entire space of Sylvester matrix ranks on $\cR$.
 
 \begin{definition}\label{def:sylvester-matrix-rank}
-Let $\cR$ be a unital associative ring, and for integers $p,n\ge 0$ let $0_{p,n}\in M_{p,n}(\cR)$ denote the zero matrix (which is the unique empty matrix when $p=0$ or $n=0$).
-A \emph{normalized Sylvester matrix rank} on $\cR$ is a function $r\colon\Mat(\cR)\rightarrow[0,\infty)$ satisfying the following conditions (compare \cite[Section~2.4]{JZLA20}, extended by zero on empty matrices):
+Let $\cR$ be a unital associative ring.
+A \emph{Sylvester matrix rank} on $\cR$ is a function $r\colon\Mat(\cR)\rightarrow[0,\infty)$ satisfying the following conditions (see also \cite[Section~2.4]{JZLA20}):
 \begin{enumerate}
 \item $r(0_{p,n})=0$ for all integers $p,n\ge 0$, and $r(1)=1$ for the unit $1\in M_{1,1}(\cR)$;
 \item $r(AB)\le\min\{r(A),r(B)\}$ for all integers $p,n,m\ge 0$, all $A\in M_{p,n}(\cR)$, and all $B\in M_{n,m}(\cR)$;
 \item $r(A\oplus B)=r(A)+r(B)$ for all $A,B\in\Mat(\cR)$;
 \item $r\bigl(\begin{smallmatrix}A&C\\0&B\end{smallmatrix}\bigr)\ge r(A)+r(B)$ for all integers $p_1,p_2,n_1,n_2\ge 0$, all $A\in M_{p_1,n_1}(\cR)$, all $B\in M_{p_2,n_2}(\cR)$, and all $C\in M_{p_1,n_2}(\cR)$.
 \end{enumerate}
-We denote by $\mathbb{P}(\cR)\subseteq\R^{\Mat(\cR)}$ the set of all normalized Sylvester matrix ranks on $\cR$, equipped with the pointwise topology and the pointwise partial order of Definition~\ref{def:pointwise-topology-order}.
+A Sylvester matrix rank $r$ is called \emph{faithful} if its kernel $\ker(r):=\{a\in\cR\mid r(a)=0\}$ is $\{0\}$ (see \cite[Sections~5.1 and~5.3]{JZ19} and \cite[Section~2.4]{JZLA20}).
+We denote by $\mathbb{P}(\cR)\subseteq\R^{\Mat(\cR)}$ the set of all Sylvester matrix ranks on $\cR$, equipped with the pointwise topology and the pointwise partial order of Definition~\ref{def:pointwise-topology-order}.
 \end{definition}
 
 \begin{remark}\label{rem:sylvester-rank-kernel}
-For each $r\in\mathbb{P}(\cR)$, the set $\ker(r):=\{a\in\cR\mid r(a)=0\}$ is a proper two-sided ideal of $\cR$; one calls $r$ \emph{faithful} if $\ker(r)=\{0\}$ (see \cite[Sections~5.1 and~5.3]{JZ19} and \cite[Section~2.4]{JZLA20}).
-Moreover, $r(A)=0$ for a matrix $A\in\Mat(\cR)$ if and only if every entry of $A$ lies in $\ker(r)$, so $r$ induces a faithful normalized Sylvester matrix rank on the quotient ring $\cR/\ker(r)$.
-Conversely, pulling back a faithful normalized Sylvester matrix rank on $\cR/I$ along the quotient map $\cR\rightarrow\cR/I$ yields a rank in $\mathbb{P}(\cR)$ with kernel $I$.
-Hence a two-sided ideal $I$ of $\cR$ is of the form $\ker(r)$ for some $r\in\mathbb{P}(\cR)$ if and only if the quotient ring $\cR/I$ admits a faithful normalized Sylvester matrix rank (which in particular requires $I\neq\cR$).
+For each $r\in\mathbb{P}(\cR)$, the kernel $\ker(r)$ is a proper two-sided ideal of $\cR$.
+Moreover, $r(A)=0$ for a matrix $A\in\Mat(\cR)$ if and only if every entry of $A$ lies in $\ker(r)$, so $r$ induces a faithful Sylvester matrix rank on the quotient ring $\cR/\ker(r)$.
+Conversely, pulling back a faithful Sylvester matrix rank on $\cR/I$ along the quotient map $\cR\rightarrow\cR/I$ yields a rank in $\mathbb{P}(\cR)$ with kernel $I$.
+Hence a two-sided ideal $I$ of $\cR$ is of the form $\ker(r)$ for some $r\in\mathbb{P}(\cR)$ if and only if the quotient ring $\cR/I$ admits a faithful Sylvester matrix rank (which in particular requires $I\neq\cR$).
 \end{remark}
 
 \begin{definition}\label{def:partial-permutation-preorders}
