@@ -172,6 +172,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2314](../claims/Yin_C_A2314_v1.md#decision-reviewed-two-conjugates) realizes the exact dyadic recursion and a product of two commutators with the same positive operator under either failure.
    The two conjugating letters can generate a restricted wreath product.
    The signed chain there satisfies the endpoint criterion with arbitrarily small trace ratio, but its Fourier support need not be finite.
+   [C2368](../claims/Yin_C_A2368_v1.md#decision-reviewed-integer-translates) shows that under either failure a single positive invertible scalar in the corresponding rational closure gives every rational multiple of the identity by integer sums of left and right translates.
+   Its law can have a continuous density on one interval.
+   The logarithms of the extracted denominators can grow faster than the number of signed terms, which bounds the size and coefficient cost of an integral matrix with at least one unit of positive spectral mass up to the reciprocal denominator.
    [C2316](../claims/Yin_C_A2316_v1.md#decision-reviewed-amenable-series) uses the original lamp sites and actual inverses after adjoining free copies.
    Under failure of A0002 an element with doubly exponentially decreasing dyadic Fourier coefficients on an amenable subgroup has divergent logarithmic integral and lies in the division closure of a finitely generated torsion-free overgroup.
    [C2317](../claims/Yin_C_A2317_v1.md#decision-reviewed-three-periods) classifies the two orbit products by the three periods of the automorphisms and their quotient.
@@ -265,7 +268,11 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    A linear circuit pays \((m+n)(\log 2)/2\) for an integral \(m\)-by-\(n\) gate at a vertex outside a chosen clique and nothing for arbitrary integral gates on the clique.
    The estimate survives the stated actions, including the passage through a quotient with Følner sets.
    This bounds the loss by the width of the computations in vertex groups, which can still grow with fixed group-ring support.
-   Test whether an obstruction to bounded width in the vertices can instead force transport of the loss through a smaller number of group labels.
+   [C2369](../claims/Yin_C_A2369_v1.md#decision-reviewed-flag-prices) determines the exact prices for a free quotient given prices on the kernel.
+   One use of a basis letter tests the total positive variation of the change in height along any one flag of subspaces, divided by the ambient width.
+   The converse uses the angles between successive spaces and requires no extra charge.
+   An invariant height makes all free words available at zero cost, but finite positive prices on a basis can still charge for a long word.
+   Test how a fixed loss behaves when a tensor product permits many individual translations to be applied as a single diagonal matrix of group labels.
    [C2246](../claims/Yin_C_A2246_v1.md#decision-reviewed-series-identities) compares affiliated identities with Novikov series using an invariant random order compatible with a homogeneous quasimorphism.
    A nonunit modulus in the scaling equation forces the least height of the product of the two \(n\)-th powers to grow at least quadratically, and exponentially for inverses of \(1-g\) with \(\phi(g)\ne0\).
    The stated commuting abelian denominators permit transfer of the identity to series even without an order.
