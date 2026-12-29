@@ -1,0 +1,316 @@
+---
+author: Yin
+---
+
+# No bounded size detects division among factorial extreme ranks on the free group of rank two
+
+An index two subgroup gives access to the three free generators of [C2403](Yin_C_A2403_v1.md#statement).
+Two issues remain.
+Induction can average two ranks, and in general extremality need not survive induction.
+On 29 December 2026 UTC I tested both issues for [A0009 v6](../tasks/Yin_T_A0009_v6.md#flexible-working-milestones) along [S116](../strategies/Yin_S_A0116.md#route).
+In this case one matrix test works differently on the two cosets and distinguishes them by projected equations.
+
+## Statement
+
+### A family on one group
+
+Let \(G=F(r,s)\) be the free group on two generators, let \(g\) be the group trace rank on \(\mathbb C G\), and use normalized Sylvester matrix ranks with pointwise convergence.
+Thus \(g\) is the greatest rank by [C977](Yin_C_A0977_v1.md#greatest-rank-with-the-coefficient-algebra-fixed).
+Put \(J_d=\{d,d+1,\ldots,\infty\}\) with its one-point compactification topology and write \(\mathcal P(J_d)\) for its Borel probabilities with the weak star topology.
+
+There are continuous embeddings of \(\mathcal P(J_2)\) into the extreme tracial states of the **full** group \(C^*\)-algebra of \(G\) and into the extreme normalized Sylvester ranks on \(\mathbb C G\).
+The trace \(\tau_\mu\) and rank \(p_\mu\) at the same parameter satisfy the following properties.
+
+1. The trace gives the rank by the dimensions of ranges, with summed matrix trace.
+   The generated von Neumann algebra is a \(\mathrm{II}_1\) factor.
+   Each matrix rank is the minimum of finitely many affine functions in finitely many initial masses with coefficients in \(\tfrac12\mathbb Z\).
+2. There are fixed square matrices \(D_m\) of sizes \(d_m\) over \(\mathbb Q(\mathrm i) G\) for \(m\ge1\) such that
+   \[
+                 d_m-p_\mu(D_m)=\tfrac12\sum_j \mu_j(m-j)_+ .
+   \tag{1}
+   \]
+   The term for infinity is zero.
+   Thus the only division point in this family is \(p_{\delta_\infty}=g\).
+3. For every integer \(N\ge1\) and \(\mu\in\mathcal P(J_{2N+2})\),
+   \[
+               p_\mu(M)=g(M)\qquad\text{whenever }g(M)\le N.
+   \tag{2}
+   \]
+   This includes all rectangular matrices with at most \(N\) rows or at most \(N\) columns.
+   In particular the ranks in (2) are faithful.
+   Even among faithful extreme ranks of factorial unitary representations on this one group, all these tests together cannot detect division.
+
+The statement concerns agreement of matrix ranks.
+It does not impose agreement of the traces on words or change any assertion about the canonical group trace itself.
+
+### The two cosets
+
+Let \(K\) be the kernel of the parity of the exponent of \(s\), with free generators
+\[
+                        u=r,\qquad v=srs^{-1},\qquad w=s^2.
+\]
+Use the operators \(U,Y,Z\) of [C2403, (1)](Yin_C_A2403_v1.md#two-rings-with-the-same-ranks-on-a-rational-chart) for \(u,v,w\).
+The required representations send
+\[
+           r\longmapsto
+              \begin{pmatrix}U&0\\0&Y\end{pmatrix},
+      \qquad
+           s\longmapsto
+              \begin{pmatrix}0&1\\ Z&0\end{pmatrix}
+ \tag{3}
+\]
+and use half the sum of the two diagonal traces.
+
+## Argument
+
+### Matrix restriction and the factor
+
+One can check the generators of \(K\) by the two-vertex covering of the bouquet of two circles.
+There is an \(r\)-loop at each vertex and an \(s\)-edge from either vertex to the other.
+A closed path from the first vertex says exactly that the parity is even.
+Collapsing the first \(s\)-edge as a tree leaves the three displayed generators.
+Equivalently, insert the tree paths at each step of any closed walk.
+The tree steps cancel and reduced walks in the three remaining edges give the free basis.
+
+Write \(\alpha\) for conjugation by \(s\) on \(K\), so
+\[
+           \alpha(u)=v,\qquad \alpha(v)=w u w^{-1},\qquad \alpha(w)=w.
+\]
+Use \(1,s^{-1}\) as a right \(\mathbb C K\)-basis of \(\mathbb C G\).
+Writing the matrix of left multiplication in these coordinates gives \(\widetilde M\) over \(\mathbb C K\) for every group ring matrix \(M\).
+In particular \(k\in K\) gives \(\operatorname{diag}(k,\alpha(k))\) and \(s\) gives the second matrix of (3) with \(w\) for \(Z\).
+Thus if \(\rho\) denotes the rank on \(\mathbb C K\) at \(\mu\) in C2403,
+\[
+               p_\mu(M)=\tfrac12\rho(\widetilde M).
+ \tag{4}
+\]
+The representation is unitary on the generators.
+Its traces vary continuously by (3) and C2403, and its ranks have the stated finite minima by (4).
+For \(\mu=\delta_\infty\), \(\rho\) is group trace rank, so (4) gives \(g\) by the same coset decomposition of the regular representation.
+For general \(\mu\), \(g(M)\le N\) means that \(\widetilde M\) has group trace rank at most \(2N\).
+This gives (2) by [C2403, (2)](Yin_C_A2403_v1.md#statement).
+Faithfulness in (2) follows from that of the group trace.
+
+Let \(P\) denote the factor generated by \(U,Y,Z\).
+In \(M_2(P)\) the two diagonal restrictions of the subgroup have von Neumann closures \(P\) in each coordinate.
+The spectrum of \(Y\) misses an open arc by the norm bound in C2402 and the Cayley formula.
+A spectral projection of the first matrix in (3) on such an arc is nonzero in the first component and zero in the second, since \(U\) is Haar.
+The join of its conjugates by \(K\) has first component one by factoriality, because that component commutes with the generating unitaries.
+Thus both diagonal matrix units belong to the generated von Neumann algebra, and (3) gives the off-diagonal ones.
+The full \(M_2(P)\) results.
+The tracial state is extreme by the tracial factor criterion, or by the Hilbert space argument for dominated traces in [C2402](Yin_C_A2402_v1.md#a-uniform-estimate) applied to the two by two amplification.
+Indeed a central vector commutes with the matrix units, hence is a repeated diagonal vector central in \(L^2(P)\).
+
+### A Hankel matrix distinguishing the two cosets
+
+On the subgroup take the \(m\times m\) rational matrix
+\[
+           H_m(u,\eta(v)+\mathrm i\eta(w)),\qquad
+       H_m(t,z)=[\,t^{a+b}z t^{2m-2-a-b}\,]_{0\le a,b<m},
+\]
+with \(\eta\) as in C2403.
+Define \(D_m\) by replacing this expression by a polynomial border.
+For definiteness introduce a new column for each occurrence of \((v+1)^{-1}\) and \((w+1)^{-1}\) acting on an input multiplied by a power of \(u\), using its defining equation with pivot \(v+1\) or \(w+1\).
+Retain the original outputs using those columns, giving a square of size \(d_m=m+2m^2\).
+The border uses only \(\mathbb Q(\mathrm i)K\).
+Both pivots are invertible in the first component.
+In the second they are \(Z(U+1)Z^{-1}\) and \(Z+1\), invertible among affiliated operators since \(U\) is Haar.
+In the first component the Hankel matrix has rank \(\sum_j\mu_j\min(m,j)\) by [C2402](Yin_C_A2402_v1.md#statement).
+We claim
+\[
+                            \rho(\alpha(D_m))=d_m .
+ \tag{5}
+\]
+It suffices to prove (5) at all point masses with \(j\ge2\) and at infinity.
+In fact the finite minimum of affine functions in C2403 is concave, and finite mixtures approximate any probability with this support.
+At infinity use invariance of the group trace under \(\alpha\) and the first component formula.
+
+Fix a finite \(j\ge2\).
+In the inner graph of C2402 take the Laurent polynomial vertex on \(u,v_1,\ldots,v_j\), with the usual edge rings in one variable.
+The greatest compatible rank there computes the model by [C2400](Yin_C_A2400_v1.md#a-consequence-for-graphs).
+Specialize all vertex coordinates to a single scalar indeterminate \(t\), and send stable letters to arbitrary invertible \(m\)-by-\(m\) matrices \(S_b\) over an extension of \(\mathbb C(t)\).
+Take ordinary rank divided by \(m\).
+The vertex rank has only decreased by the minor test, and no edge rank has changed.
+Hence the original graph rank dominates this rank by [C983](Yin_C_A0983_v1.md#compatible-ranks-and-the-graph-ring).
+We use the comparison on bare ring matrices.
+There is no requirement that the specialization preserve adjoints.
+
+Take matrices \(S_b\) with independent indeterminate entries over \(\mathbb C(t)\).
+Set
+\[
+       X_+=\frac{\sum_b S_b}{4\sqrt j},\qquad
+       X_-=\frac{\sum_b S_b^{-1}}{4\sqrt j},\qquad
+       A=(X_++X_-)/2,\quad B=(X_+-X_-)/(2\mathrm i).
+\]
+The entries of \(A,B\) together are algebraically independent over \(\mathbb C(t)\).
+Indeed at \(S_1=a I,S_2=b I\) with \(ab\ne0,\ a^2\ne b^2\), holding the other matrices fixed, the derivative of the unscaled two sums is
+\[
+                  (E,F)\longmapsto(E+F,-a^{-2}E-b^{-2}F).
+\]
+This is invertible.
+A polynomial relation would therefore vanish on an open set by the inverse function theorem, and \(t\) is independently adjoined.
+In particular the Cayley denominators on \(A,B\) are invertible here.
+The graph rank comparison passes to these rational expressions by using common full borders, as in [C2398](Yin_C_A2398_v1.md#rank-conventions-and-one-loop).
+The model before specialization has invertible Cayley denominators by selfadjointness.
+
+After applying \(\alpha\), the two arguments of the Hankel expression in this specialization are
+\[
+                             \gamma(A),\qquad \eta(t)I+\mathrm i B ,
+\]
+because the scalar \(t\) is fixed by conjugation by \(\gamma(B)\).
+All border pivots have full rank.
+To see that the generic Hankel matrix has full rank it suffices to take \(t=1\), take \(A\) real diagonal with distinct entries and \(B\) the matrix of all ones.
+Indeed at this test point all the relevant denominators still exist.
+Put \(L=\gamma(A)\) and let \(e\) be the column of ones.
+Left multiplication of block row \(a\) by \(L^{-a}\) and right multiplication of block column \(b\) by \(L^{b-2m+2}\) give blocks
+\[
+                             \mathrm i L^b e\,e^{\mathsf T} L^{-a}.
+\]
+The columns \(L^b e\) form a basis, and the rows \(e^{\mathsf T} L^{-a}\) also form a basis by the Vandermonde determinant.
+The output in every block row can vanish only if every one of these rows kills every input block.
+Thus the matrix is invertible.
+This proves (5) by domination and then proves (1) by (4).
+
+The first differences of twice the deficits in (1), starting with zero deficit at \(m=0\), give the cumulative masses below the current index.
+They recover \(\mu\), proving both embeddings by compactness, since identical traces would give identical ranks.
+If \(j_0\) is the first finite index of positive mass, the deficit at \(j_0+1\) belongs to \((0,1/2]\).
+The division assertion follows, including the case at infinity by integrality in C2403.
+
+### Recovering one component inside any decomposition
+
+At infinity \(p_\mu=g\) is extreme.
+Indeed an integral normalized rank gives an extreme point by [C2393 v2](Yin_C_A2393_v2.md#the-division-face), or [C988](Yin_C_A0988_v1.md#extreme-extensions) applies directly to the group rank.
+Now fix any \(\mu\) having positive finite mass.
+Write \(p=p_\mu\) and take a proper convex decomposition \(p=t\beta+(1-t)\delta\) in the space of normalized Sylvester ranks on \(\mathbb C G\).
+
+Use dimensions of projected equations from [C982](Yin_C_A0982_v1.md#dimensions-of-projected-equations), writing \(d_\beta(V)\) and similarly for the other ranks.
+If \(V\subseteq V'\) are formulas by inclusion on all left modules, the difference of their dimensions is affine and nonnegative.
+Thus any such difference tending to zero at \(p\) tends to zero at each component.
+The same applies to the dimension lost on applying a matrix to a formula by the kernel identity.
+
+For \(m=j_0+1\), project the kernel of \(D_m\) onto a coordinate of positive dimension in the first component of (3).
+Such a coordinate exists by (1), (5) and subadditivity over coordinates.
+Call this unary formula \(E\).
+It has zero dimension in the second component by (5).
+Take \(E_n\) to be the sum of the images of \(E\) under the first \(n\) group elements of an enumeration of \(K\).
+These remain unary formulas over \(\mathbb C K\).
+In the representation (3) the corresponding projections increase to the first diagonal unit \(e_{11}\).
+Indeed formulas on affiliated columns have the dimensions and images of their projections, by solving finite systems with inverses on supports.
+The first component increases to the join of all translates of a nonzero projection, which commutes with the generating unitaries and equals one in the factor.
+The second is zero throughout.
+
+Here are the consequences for either component \(\zeta=\beta,\delta\).
+
+* \(d_\zeta(E_n)\to 1/2\).
+  The formula \(s^{-1}E_n\) has the same dimension at every rank.
+  Under \(p\) it increases to the other diagonal unit, so the intersection has dimension zero and the sum has dimension tending to one.
+  The two nonnegative errors transfer as just explained.
+* For every matrix \(A\) of size \(h\times d\) over \(\mathbb C K\),
+  \[
+       d_\zeta(A E_n^d)-d_\zeta(A E_n^d\cap E_n^h)\longrightarrow0.
+   \tag{6}
+  \]
+  Indeed in the tracial model both \(A E_n^d\) and \(E_n^h\) lie under the first coordinate in each output.
+  The dimension difference is at most \(h(1/2-d_p(E_n))\) by dimension addition.
+  This proves (6) by domination.
+* In that same calculation
+  \[
+                  2d_p(A E_n^d)\longrightarrow \rho(A).
+   \tag{7}
+  \]
+  The image over the full first input has half the subgroup rank, and the loss is bounded by \(d(1/2-d_p(E_n))\).
+
+Take any simultaneous cluster limits of \(2d_\zeta(A E_n^d)\) on subgroup matrices for both components, using subnets by compactness of the product of bounded intervals.
+They are normalized Sylvester ranks.
+Normalization was proved above, zero and block sums hold exactly and the triangular lower bound follows by projecting the image to the block row with one zero block and using the other diagonal image inside the kernel.
+For a product \(AB\) the bound by the second rank follows from monotonicity on taking images.
+To bound by the first, first intersect \(B E_n^k\) with the appropriate power of \(E_n\).
+This loses a dimension tending to zero by (6), and application of \(A\) cannot increase that loss.
+This proves the product rule.
+By (7) the resulting ranks have convex combination \(\rho\), extreme by C2403.
+They both equal \(\rho\).
+Since every simultaneous cluster limit does so, we have (7) with \(p\) replaced by either \(\zeta\).
+
+### Recovering the rank on the whole group
+
+For a matrix \(M\) of size \(h\times d\) over \(\mathbb C G\) let \(J_d'\) denote the row of blocks \([I_d\ \ s^{-1}I_d]\), using the two cosets in that order.
+The matrix identity
+\[
+                        M J_d'=J_h'\widetilde M
+\]
+holds over \(\mathbb C G\).
+For \(p\),
+\[
+ \begin{split}
+       d_p\big(M J_d' E_n^{2d}\big)&\longrightarrow p(M),\\
+       d_p\big(\widetilde M E_n^{2d}\big)&\longrightarrow
+                   \tfrac12\rho(\widetilde M)=p(M).
+ \end{split}
+\]
+The first uses that \(E_n+s^{-1}E_n\) fills the input up to vanishing dimension, and the second uses (7).
+Both
+\[
+  \zeta(M)-d_\zeta(M J_d' E_n^{2d}),\qquad
+  d_\zeta(\widetilde M E_n^{2d})-d_\zeta(M J_d' E_n^{2d})
+\]
+are nonnegative by inclusion and the matrix identity respectively.
+They therefore tend to zero in each component by the two limits at \(p\).
+The limit for subgroup matrices already proved for the components gives
+\[
+                      \zeta(M)=\tfrac12\rho(\widetilde M)=p(M).
+\]
+Thus the induced rank is extreme among all normalized ranks.
+This part uses no representability assumption on \(\beta,\delta\).
+
+## Current assessment
+
+[Selected decision](#decision-reviewed-induced-free-ranks)
+
+## Assessment history
+
+### Decision initial
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-29T18:17 |
+| status | open |
+| reason | The coset test, projection approximation and all assertions about the induced rank await independent review. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Factorial rank family on two generators, explicit deficits, extremality and small matrix agreement. |
+| argument | [Argument](#argument) | Restriction to two cosets, a full conjugate test, translates of projected equations and transfer of dimension estimates to every convex component. |
+| dependency | [C977](Yin_C_A0977_v1.md#decision-reviewed-internal-free-ranks) | Greatest rank at free Haar generators. |
+| dependency | [C982](Yin_C_A0982_v1.md#decision-reviewed-arbitrary-base) | Dimensions of projected equations, their matrix images, products, intersections, sums and projection rule. |
+| dependency | [C983](Yin_C_A0983_v1.md#decision-reviewed-graph-maximum) | Monotonicity of greatest graph ranks with edge ranks fixed. |
+| dependency | [C988](Yin_C_A0988_v1.md#decision-reviewed-free-extremes) | Extremality of the greatest free group rank. |
+| dependency | [C2393 v2](Yin_C_A2393_v2.md#decision-reviewed-division-face) | Division points are extreme. |
+| dependency | [C2398](Yin_C_A2398_v1.md#decision-reviewed-unbounded-matrix-tests) | Rank comparison across common inverses. |
+| dependency | [C2400](Yin_C_A2400_v1.md#decision-reviewed-rational-optimizers) | Tracial evaluation of greatest compatible ranks on the inner Haar graphs. |
+| dependency | [C2402](Yin_C_A2402_v1.md#decision-reviewed-factorial-realization) | Model, Hankel formula, continuity and commutant test in the trace Hilbert space. |
+| dependency | [C2403](Yin_C_A2403_v1.md#decision-reviewed-star-ranks) | All conclusions for the three-generator subgroup, including the finite minimum and small matrix agreement. |
+
+### Decision reviewed-induced-free-ranks
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-29T18:23 |
+| status | proved |
+| reason | I accept the proof on the fixed free group of rank two. It establishes both embeddings, the exact deficits, extremality among all ranks and faithfulness on the indicated tails. Agreement is only claimed on matrix ranks in the stated range. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Factorial rank family on two generators, explicit deficits, extremality and small matrix agreement. |
+| argument | [Argument](#argument) | Restriction to two cosets, a full conjugate test, translates of projected equations and transfer of dimension estimates to every convex component. |
+| dependency | [C977](Yin_C_A0977_v1.md#decision-reviewed-internal-free-ranks) | Greatest rank at free Haar generators. |
+| dependency | [C982](Yin_C_A0982_v1.md#decision-reviewed-arbitrary-base) | Dimensions of projected equations, their matrix images, products, intersections, sums and projection rule. |
+| dependency | [C983](Yin_C_A0983_v1.md#decision-reviewed-graph-maximum) | Monotonicity of greatest graph ranks with edge ranks fixed. |
+| dependency | [C988](Yin_C_A0988_v1.md#decision-reviewed-free-extremes) | Extremality of the greatest free group rank. |
+| dependency | [C2393 v2](Yin_C_A2393_v2.md#decision-reviewed-division-face) | Division points are extreme. |
+| dependency | [C2398](Yin_C_A2398_v1.md#decision-reviewed-unbounded-matrix-tests) | Rank comparison across common inverses. |
+| dependency | [C2400](Yin_C_A2400_v1.md#decision-reviewed-rational-optimizers) | Tracial evaluation of greatest compatible ranks on the inner Haar graphs. |
+| dependency | [C2402](Yin_C_A2402_v1.md#decision-reviewed-factorial-realization) | Model, Hankel formula, continuity and commutant test in the trace Hilbert space. |
+| dependency | [C2403](Yin_C_A2403_v1.md#decision-reviewed-star-ranks) | All conclusions for the three-generator subgroup, including the finite minimum and small matrix agreement. |
+| dependency | [C837](Yin_C_A0837_v1.md#decision-reviewed-projected-volumes) | Images of projected equations over affiliated columns. |
+| support | [de Oliveira, Theorem 5](../audits/literature/dO14/Yin_U001.md#do14-u001) | Local solvability for the real and imaginary parts of the two matrix sums. |
+| review | [R2375](../audits/reviews/Yin_R_A2375_v1.md#finding) | Entire proof and sources, including the specialization for the other coset, the projection estimates in arbitrary convex components and the bound of twice the tested rank plus two. |

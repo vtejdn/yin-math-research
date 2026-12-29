@@ -2352,6 +2352,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2373](Yin_R_A2373_v1.md) | The determinant bound for both nullities via a contraction trace estimate | [v1](Yin_R_A2373_v1.md) |
 | [Yin_R_A2374](Yin_R_A2374_v1.md#finding) | Extreme ranks on star polynomials and the free group algebra | [v1](Yin_R_A2374_v1.md) |
 | [Yin_R_A2376](Yin_R_A2376_v1.md) | Independent review of finite word tests with regular expressions in a varying subgroup | [v1](Yin_R_A2376_v1.md) |
+| [Yin_R_A2375](Yin_R_A2375_v1.md#finding) | Division and bounded matrix tests for extreme ranks on the free group of rank two | [v1](Yin_R_A2375_v1.md) |
+| [Yin_R_A2377](Yin_R_A2377_v1.md#finding) | Division rings over the integer rank space and rational stalks on the support of a measure | [v1](Yin_R_A2377_v1.md) |
+| [Yin_R_A2378](Yin_R_A2378_v1.md#finding) | Independent review of the matching trace and rank faces | [v1](Yin_R_A2378_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
