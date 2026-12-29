@@ -586,7 +586,7 @@ No use is made of a complex-coefficient determinant-class assertion or of a limi
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-support-interval)
 
 ## Assessment history
 
@@ -616,3 +616,31 @@ No use is made of a complex-coefficient determinant-class assertion or of a limi
 | dependency | [C1135](Yin_C_A1135_v1.md#decision-reviewed-sign-model) | The nonzero pair with zero product in the virtually abelian group. |
 | dependency | [KLM88 U001](../audits/literature/KLM88/Yin_U001.md#klm88-u001) | Ordinary group-ring domain theorem on the direct power of each torsion-free virtually abelian group. |
 | dependency | [C512](Yin_C_A0512_v1.md#decision-reviewed-matching-bounds) | Convex decomposition of a finite fractional matching, used with both vertex sums one. |
+
+### Decision reviewed-support-interval
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-29T14:27 |
+| status | proved |
+| reason | The full-chain check verifies the support interval at every arity, the optimal coefficient, the growing inverse-state lower bound and all six strict failures. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | The regular web class, support interval, sharpness, six failures and downstream estimates. |
+| argument | [Argument](#argument) | The full proof of (1) through (10) at the stated scope, including the obstruction under all recompilations. |
+| dependency | [C935](Yin_C_A0935_v1.md#decision-reviewed-regular-kneser) | Diagonal compression, its normalization and regular Kneser for all torsion-free groups. |
+| dependency | [C1359 v2](Yin_C_A1359_v2.md#decision-reviewed-local-development) | The torsion-free group with no nontrivial homomorphisms into the indicated class and its nontrivial quotients. |
+| dependency | [C2166 v2](Yin_C_A2166_v2.md#decision-reviewed-hopf-fiber-bridges) | Torsion-freeness and opposite multipliers of the fiber-square construction. |
+| dependency | [C834](Yin_C_A0834_v1.md#decision-reviewed-amalgam-tests) | Faithfulness and departure from the regular trace on the amalgam. |
+| dependency | [C1330](Yin_C_A1330_v1.md#decision-reviewed-faithful-algebras) | The faithful nonregular free group-algebra example. |
+| dependency | [C2277](Yin_C_A2277_v1.md#decision-reviewed-diagonal-orders) | The two faithful nonregular tracial deformations. |
+| dependency | [C1114](Yin_C_A1114_v1.md#decision-reviewed-scalar-tail) | Order-two elements in the constructed group. |
+| dependency | [C2179](Yin_C_A2179_v1.md#decision-reviewed-prime-intervals) | Prime-order elements and the marked torsion-free solvable limit. |
+| dependency | [C2274](Yin_C_A2274_v1.md#decision-reviewed-uniform-walks) | Prime-order elements and the second marked solvable limit. |
+| dependency | [C2172 v2](Yin_C_A2172_v2.md#decision-reviewed-hopf-twopole-pencils) | The precise four-factor example and Klein bottle projection. |
+| dependency | [C771](Yin_C_A0771_v1.md#decision-reviewed-two-models) | Nonzero square-zero summable series in the virtually abelian group. |
+| dependency | [C1135](Yin_C_A1135_v1.md#decision-reviewed-sign-model) | The nonzero pair with zero product in the virtually abelian group. |
+| dependency | [KLM88 U001](../audits/literature/KLM88/Yin_U001.md#klm88-u001) | Ordinary group-ring domain theorem on the direct power of each torsion-free virtually abelian group. |
+| dependency | [C512](Yin_C_A0512_v1.md#decision-reviewed-matching-bounds) | Convex decomposition of a finite fractional matching, used with both vertex sums one. |
+| review | [R7](../audits/reviews/Yin_R_E0007_v1.md#finding) | Independent review of the statement, argument, actual dependencies and scope for the original Task. |

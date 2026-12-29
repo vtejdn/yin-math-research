@@ -64,7 +64,7 @@ Resolve this contract symmetrically, with an independent full-chain review `R` c
 
 ## Current decision
 
-[Selected decision](#decision-assigned)
+[Selected decision](#decision-reviewed-support-interval)
 
 ## Lifecycle and completion
 
@@ -93,3 +93,19 @@ Resolve this contract symmetrically, with an independent full-chain review `R` c
 | Relation | Target | Scope |
 | --- | --- | --- |
 | contract | [Contract](#contract) | Kac-type two-sided Haar Hopf-bialgebra dual connectivity, \(r\)-fold Hopf-web amplification versus finite algebraic realization cost, six-class countermodel and anti-collapse gates, and symmetric completion criteria. |
+
+### Decision reviewed-support-interval
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-29T14:27 |
+| status | completed |
+| authority | Yin assigned the main researcher to complete E0001, E0004 and E0003 in this order on 29 December 2026 UTC. |
+| reason | Criterion 2(b) holds. For arbitrary compositions at regular endpoints, the exact diagonal support gain is at most the minimum number of scalar multiplication channels outside the diagonal. Equality persists at every arity with full kernel certificates, and a scalar inverse already has unbounded cost at gain one. The six failures concern the full support interval. The result leaves the downstream existence questions open. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| contract | [Contract](#contract) | Complete question, scope and exclusions, with the structural impossibility alternative 2(b). |
+| support | [E7 statement](../claims/Yin_C_E0007_v1.md#statement) | Operations, domains, algebraic cost, projected solution spaces and full inequality. |
+| support | [E7 argument](../claims/Yin_C_E0007_v1.md#argument) | Exact elimination and sharpness, the six strict failures, non-collapse and the downstream comparisons at their stated scopes. |
+| review | [R7](../audits/reviews/Yin_R_E0007_v1.md#finding) | Independent full-chain check of the contract, both selected supports and their dependencies. |
