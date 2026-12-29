@@ -178,8 +178,8 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2262](../claims/Yin_C_A2262_v1.md#decision-reviewed-equal-cyclic-poles) excludes all common sets of actual poles at roots of unity with matching maximum orders on a single malnormal cyclic subgroup.
    The two orders of multiplication can be compared on one fixed quotient with permutation actions, even when some low degrees admit exact coincidences of pole ratios.
    [C2271](../claims/Yin_C_A2271_v1.md#decision-reviewed-nested-poles) excludes the target multiplier also when the actual pole sets are nested with matching maximum orders at the shared poles.
-   For simple roots on one direction the remaining case has a shared pole and an exclusive pole on each side.
-   [C2278](../claims/Yin_C_A2278_v1.md#decision-reviewed-vanishing-regular-values) requires a nonzero regular value at some exclusive pole in this remaining simple-root case.
+   For simple roots on one direction this left the case with a shared pole and an exclusive pole on each side.
+   [C2278](../claims/Yin_C_A2278_v1.md#decision-reviewed-vanishing-regular-values) requires a nonzero regular value at some exclusive pole in that case.
    The regular values are read on the cyclic subgroup itself.
    [C2281](../claims/Yin_C_A2281_v1.md#decision-reviewed-double-coset-lengths) confines the diagonal products to translates of one fixed vector by words of linear length even with nonzero regular values.
    It excludes all simple poles on one such subgroup for every nonzero multiplier off the unit circle whenever both exponent bounds in (1) there are polynomial.
@@ -187,7 +187,11 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2298](../claims/Yin_C_A2298_v1.md#decision-reviewed-cyclic-ratios) uses long blocks of powers to exclude an unbounded sequence of diagonal products in the first level for algebraic multipliers off the unit circle that are not algebraic units.
    For simple poles at \(1/64\), two nonzero ratios at shared poles or two nonzero regular values in the same exclusive set must differ by a factor \(64^j\) with \(j\ge1\).
    With rational data the two roots must have different orders, excluding denominators \(1-g^p,1-g^q\) for distinct primes and rational numerators.
-   For the remaining cases test whether a product using several inverses still has a coefficient detectable at exponential trace cost.
+   [C2303](../claims/Yin_C_A2303_v1.md#decision-reviewed-separate-pole-sets) now excludes \(1/64\) for all simple poles at roots of unity on one malnormal infinite cyclic subgroup, even for complex numerators.
+   Each word of a diagonal product uses only one of the three pole sets.
+   Growth in the recurrence would require different sets at the two ends of the same word.
+   For repeated poles the same proof applies with the full orders and regular value conditions of C2281.
+   Test unequal orders at a shared pole or an intermediate order of vanishing at an exclusive pole.
    [C2265](../claims/Yin_C_A2265_v1.md#decision-reviewed-cyclic-shifts) requires a drop in a maximum pole order from each factor when the actual cyclic denominators are coprime on one subgroup or are full power differences in two nonconjugate malnormal directions.
    This applies at the target multiplier and uses a scalar recurrence for one of the two exponents.
    [C2268](../claims/Yin_C_A2268_v1.md#decision-reviewed-diagonal-cyclic-poles) excludes the target multiplier even with simultaneous loss for two nonconjugate malnormal cyclic directions with simple poles at roots of unity.
