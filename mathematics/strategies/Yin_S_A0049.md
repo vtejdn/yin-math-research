@@ -200,7 +200,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2283](../claims/Yin_C_A2283_v1.md#decision-reviewed-conjugate-residues) requires both proportional and unpaired residues for distinct conjugate directions with simple poles at the target multiplier.
    At a proportional pair the product must use a third coset for at least one phase.
    Neither member can satisfy a monic left recurrence over the group ring after formally adjoining the cyclic inverse.
-   Test whether growth at this third coset can satisfy the two first-difference equations while avoiding a recurrence for one of the members.
+   [C2305](../claims/Yin_C_A2305_v1.md#decision-reviewed-conjugate-inverse-counts) confines phases with such rows to the last inverse in each word and bounds all other inverse counts by a finite list of ratios.
+   This excludes all nonzero multipliers off the unit circle when the joint exponent bound of C2281 is \(N^{1+o(1)}\).
+   Test the remaining growth by separating the first coordinates from the last inverse, allowing arbitrary distortion.
    If \(Q=d\) is integral, [C2187](../claims/Yin_C_A2187_v1.md#decision-reviewed-spectral-rectangles) excludes \(P\) admitting opposite ordinary denominators at unbounded powers even if the denominators are arbitrarily large.
    At scale \(1/64\), even one left denominator \(1-g\) for \(P\) requires a spectral Chebyshev constant of at least \(64\) and \(\|d\|_{\ell^1}\ge65\).
    For this denominator [C2198](../claims/Yin_C_A2198_v1.md#decision-reviewed-cyclic-jumps) requires at least \(64^m\) in absolute coefficients on the commensurator of \(\langle g\rangle\) alone in every \(d^m\).
