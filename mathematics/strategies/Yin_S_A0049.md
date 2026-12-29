@@ -292,7 +292,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2382](../claims/Yin_C_A2382_v1.md#decision-reviewed-all-traces) exhibits one boundedly invertible torsion-free input with sparse thresholds for which the loss per ambient coordinate grows as a positive power of \(n\), but the positive logarithms per ambient coordinate tend to zero uniformly in all tracial representations.
    Thus the positive logarithm test alone cannot give a matching addition bound for a direct computation in the constant construction.
    Revisit this cost only with a different lower bound or an explicit circuit.
-   Test whether the same threshold amplification can force the determinant sign from a finite charge per translation in groups with a free quotient.
+   [C2386](../claims/Yin_C_A2386_v1.md#decision-reviewed-shift-prices) proves this implication on restricted direct sums extended by a free shift and one action of finite support.
+   A failed finite comparison on a product of the site groups amplifies by a threshold on subspaces, forcing losses at least of order \(\sqrt R\) per coordinate on integer matrices plus a diagonal of group labels of length at most \(R\).
+   The width and the scalar coefficients are unrestricted.
+   Return to this amplification for bounded templates only if the projection step can be performed at fixed width and cost.
    [C2246](../claims/Yin_C_A2246_v1.md#decision-reviewed-series-identities) compares affiliated identities with Novikov series using an invariant random order compatible with a homogeneous quasimorphism.
    A nonunit modulus in the scaling equation forces the least height of the product of the two \(n\)-th powers to grow at least quadratically, and exponentially for inverses of \(1-g\) with \(\phi(g)\ne0\).
    The stated commuting abelian denominators permit transfer of the identity to series even without an order.
