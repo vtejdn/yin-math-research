@@ -2159,6 +2159,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2180](Yin_R_A2180_v1.md) | Both signs of the one-sided test and the sharp cycle bound | [v1](Yin_R_A2180_v1.md) |
 | [Yin_R_A2181](Yin_R_A2181_v1.md) | Independent review of simultaneous denominators at the last Gram square | [v1](Yin_R_A2181_v1.md) |
 | [Yin_R_A2182](Yin_R_A2182_v1.md) | Independent review of the joint kernel tests and sharp norm distance | [v1](Yin_R_A2182_v1.md) |
+| [Yin_R_A2183](Yin_R_A2183_v1.md) | Independent review of the stationary quadratic law and the finite parameter restriction | [v1](Yin_R_A2183_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |

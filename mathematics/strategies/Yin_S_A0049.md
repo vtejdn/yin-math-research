@@ -117,6 +117,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    The reverse upper test is impossible and any finite cycle requires a tail strictly heavier than \(1/t\).
    For the scalar case first exclude pairs for which the two character evaluations separate a nonconstant element of a locally indicable division closure.
    In particular no nonzero real multiple of \(U\) can be subtracted from \(T\) to leave a single coset of a locally indicable subgroup.
+   For the weaker stationary law \(T^2\sim1-c(1-T)^2\), [C2218](../claims/Yin_C_A2218_v1.md#decision-reviewed-stationary-law) limits \(c>0\) to a computable finite set for each size and support count even with complex entries.
+   The law itself has a divergent endpoint logarithm.
+   Set aside parameter searches at fixed support.
+   For \(c=1/8\) test whether the obstructions in (5)–(6) there detect infinitely many denominator primes, which would exclude every support at once.
    [C2181](../claims/Yin_C_A2181_v1.md#decision-reviewed-conditional-laws) excludes infinite exact rational iterations with uniform contact and, for C2074, any tail with the stated finite equal-weight conditional laws.
    The surviving moments give integer power sums in the coset representation even for subgroups of infinite index.
    In particular [C2182](../claims/Yin_C_A2182_v1.md#decision-reviewed-three-moments) rules out a tail with a sign on each combined support and just three rational conditional moments.
