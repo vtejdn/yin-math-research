@@ -196,6 +196,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Wei94/Yin_U001](Wei94/Yin_U001.md) | Hochschild Boundary with Bimodule Coefficients |
 | [Xia23/Yin_U001](Xia23/Yin_U001.md) | Xia23-U001: Disk-Cauchy Commutators and the Adjoint Obstruction |
 | [Yin20/Yin_U001](Yin20/Yin_U001.md) | Yin20: rational expressions, the free field and linear representations |
+| [FK86 unaudited discovery overview](FK86/readme.md#unaudited-discovery-overview) | Generalized singular values, trace convergence and majorization. |
 | [FK86/Yin_U001](FK86/Yin_U001.md) | FK86-U001: The finite-tracial affiliated measure topology |
 | [Lyn73/Yin_U001](Lyn73/Yin_U001.md) | Lyn73-U001: The finite-index free subgroup of a finite free product |
 | [The26b/Yin_U001](The26b/Yin_U001.md) | Local normal-domain, DVR and finite-extension valuation-normalization interfaces |
