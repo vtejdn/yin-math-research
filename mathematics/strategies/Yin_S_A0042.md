@@ -41,6 +41,11 @@ Across amalgamated edges killed by every sofic quotient, cyclic-wreath local-emb
 
 1. **Test the binary-entropy gap $\frac{n}{2}H(\rho)$ on $D$-positive groups ([C692](../claims/Yin_C_A0692_v1.md#statement), [C731](../claims/Yin_C_A0731_v1.md#the-loss-in-the-entropy-test)).**
    Test finite-dimensional incompatibility between the upper defining inequalities of $\mathscr H(G)$ and the $\frac{n}{2}H(\rho)$ lower bound—or construct an internal coordinate-exchange matrix over $\mathbb ZG$ accounting for its compressed kernel—noting that any hyperlinear $G$ with $D(G)$ and $\neg D(G*\mathbb Z)$ immediately refutes `hyperlinear => D(G)` (`A0007 v4`).
+   For [A0006](../tasks/Yin_T_A0006_v2.md#contract), [C2421](../claims/Yin_C_A2421_v1.md#decision-reviewed-five-coordinates) proves the entropy bound through five coordinates for every height under the rational subspace test there when matrices over \(\overline{\mathbb Q}G\) have integer ranks.
+   In a stack \(T(z_1,\ldots,z_m,x)=(X_i z_i+Y_i x)_i\) over free factors satisfying \(D\), let \(r\) be the rank of the common columns after projecting away the private images.
+   [C2433](../claims/Yin_C_A2433_v1.md#decision-reviewed-five-residual-ranks) gives the sign for \(r\le5\) with that integer rank hypothesis on each factor.
+   [C2436](../claims/Yin_C_A2436_v1.md#decision-reviewed-half-residual-rank) gives \(\mathcal P(T)\ge-r/2\) without the rank hypothesis or any restriction on \(r\).
+   Test the entropy inequality in dimension six and whether unitary steps in a long word can be charged only at their endpoints when the minimizing scalar metric mixes intermediate coordinates.
 2. **Test undetected-edge doubles ([C695](../claims/Yin_C_A0695_v1.md#decision-reviewed-amenable-edges), [C1288](../claims/Yin_C_A1288_v1.md#decision-reviewed-invisible-edges), [D115](../drafts/Yin_D_A0115.md#finitely-presented-groups-with-a-nonabelian-free-edge)).**
    Test whether $D(-)$ transfers across the finitely presented doubles over sofic-undetected nonabelian free or finite-$p$ edges of `D115` beyond the torsion-free abelian centralizer setting of `C1287`–`C1288` (coordinated with [Yin_S_A0049](Yin_S_A0049.md#route)) without assuming cyclic-wreath tower bounds in advance.
 
