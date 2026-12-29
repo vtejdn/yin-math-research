@@ -915,3 +915,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [GH86 unaudited discovery overview](GH86/readme.md#unaudited-discovery-overview) | Ordered tensor products, extreme states, dimension group realization and the question about closed faces on pp. 657–658. |
 | [Cho80b unaudited discovery overview](Cho80b/readme.md#unaudited-discovery-overview) | Finite dimensional representations of the full free group algebra on two generators. |
 | [FNT14 unaudited discovery overview](FNT14/readme.md#unaudited-discovery-overview) | Attainment of free group norms on finite dimensional unitary tuples. |
+| [Rud59 unaudited discovery overview](Rud59/readme.md#unaudited-discovery-overview) | Convolution idempotents, Fourier support and the coset ring of the dual of a torus. |
