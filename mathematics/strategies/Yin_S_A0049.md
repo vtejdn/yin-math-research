@@ -131,7 +131,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2255](../claims/Yin_C_A2255_v1.md#decision-reviewed-malnormal-scaling) excludes a nonunit modulus for two simple left denominators on malnormal cyclic subgroups whenever the product belongs to their space of simple fractions.
    This holds in particular when the two denominator labels generate a nonamenable group.
    Equality of the cyclic subgroups or an ordinary member also suffices.
-   For distinct subgroups generating an amenable group, test closure by the ends of the coset graphs in the equations for the leading coefficients.
+   [C2259](../claims/Yin_C_A2259_v1.md#decision-reviewed-amenable-cyclic-differences) gives the same exclusion in the remaining amenable case by vanishing of the first cohomology with coefficients supported on finitely many cosets.
+   This settles the test for two simple denominators on malnormal cyclic subgroups.
+   For denominators on powers of their generators the closure argument still applies to distinct directions, but several poles can occur on one cyclic subgroup.
+   Test simultaneous cancellation of the principal parts in the products of linear combinations of the two fractions.
    If \(Q=d\) is integral, [C2187](../claims/Yin_C_A2187_v1.md#decision-reviewed-spectral-rectangles) excludes \(P\) admitting opposite ordinary denominators at unbounded powers even if the denominators are arbitrarily large.
    At scale \(1/64\), even one left denominator \(1-g\) for \(P\) requires a spectral Chebyshev constant of at least \(64\) and \(\|d\|_{\ell^1}\ge65\).
    For this denominator [C2198](../claims/Yin_C_A2198_v1.md#decision-reviewed-cyclic-jumps) requires at least \(64^m\) in absolute coefficients on the commensurator of \(\langle g\rangle\) alone in every \(d^m\).

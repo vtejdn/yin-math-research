@@ -2200,6 +2200,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2221](Yin_R_A2221_v1.md) | Independent recheck of the signed coefficients of the two compressed walks | [v1](Yin_R_A2221_v1.md) |
 | [Yin_R_A2222](Yin_R_A2222_v1.md) | Scaling for two malnormal cyclic denominators | [v1](Yin_R_A2222_v1.md) |
 | [Yin_R_A2223](Yin_R_A2223_v1.md) | Relation length and metric control for arbitrary powers of a marked pair | [v1](Yin_R_A2223_v1.md) |
+| [Yin_R_A2226](Yin_R_A2226_v1.md) | Cyclic differences and scaling with malnormal denominators | [v1](Yin_R_A2226_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
