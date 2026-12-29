@@ -51,6 +51,11 @@ I checked the statement for a finite set of distinct multiplicative characters o
 The [weighted isolation argument](../../../claims/Yin_C_A0687_v1.md#weighted-isolation-in-a-twisted-group-algebra) uses this result also for noncommutative groups and gives its own proof.
 No separate proof audit or whole-project revision is claimed.
 
+On 29 December 2026 UTC I checked the monoid formulation of [the same lemma](../../../literature/pdf/The26b/0CKL--20261215.html#0CKL) against [Tag 0CKL](https://stacks.math.columbia.edu/tag/0CKL).
+For [C2385](../../../claims/Yin_C_A2385_v1.md#statement) take the multiplicative monoid of the ring and the full multiplicative monoid of \(\mathbb F_2\), including zero.
+The statement applies to the distinct unital ring maps used there.
+The proof in C2385 isolates each such map by a finite product.
+
 ## Unaudited discovery overview
 
 For [conjugacy of full matrix algebras](../../../claims/Yin_C_F0489_v1.md#attribution), Yin's lead and independent reviewer checked [Theorem 11.6.1, Tag 074Q](https://stacks.math.columbia.edu/tag/074Q) on 2026-12-16 UTC.

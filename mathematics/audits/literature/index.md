@@ -897,3 +897,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Xha11 unaudited discovery overview](Xha11/readme.md#unaudited-discovery-overview) | Super operator systems and dual cones at a prescribed matrix level. |
 | [Kir23 unaudited discovery overview](Kir23/readme.md#unaudited-discovery-overview) | Subhomogeneity and matrix convex generation from one level. |
 | [LM10 unaudited discovery overview](LM10/readme.md#unaudited-discovery-overview) | Scorza's theorem on three proper subgroups recalled in the introduction. |
+| [Kaw06 unaudited discovery overview](Kaw06/readme.md#unaudited-discovery-overview) | Covariant representations and changes of involution in Krein space. |
+| [IS16 unaudited discovery overview](IS16/readme.md#unaudited-discovery-overview) | Shifts, normal form and the Laurent quotient for a one-sided inverse. |
+| [Lau22 unaudited discovery overview](Lau22/readme.md#unaudited-discovery-overview) | Almost disjoint families and automatic continuity for algebras of operators. |
+| [HT20 unaudited discovery overview](HT20/readme.md#unaudited-discovery-overview) | Almost orthogonal projections and injectivity of separable representations. |
+| [Sch23 unaudited discovery overview](Sch23/readme.md#unaudited-discovery-overview) | Banach space bases, block approximation and complemented subspaces. |

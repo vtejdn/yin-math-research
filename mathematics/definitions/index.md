@@ -1441,3 +1441,7 @@ Its [relative linear presentations](../claims/Yin_C_E0007_v1.md#algebraic-realiz
 [C2376](../claims/Yin_C_A2376_v1.md#recognition-from-the-given-probes) gives a scalar test for associativity and saturation together.
 [C2379 v2](../claims/Yin_C_A2379_v2.md#a-whole-interval-of-families) classifies the families giving the same associative product, with [separate tests for arrows](../claims/Yin_C_A2379_v2.md#the-standard-family-and-the-arrows).
 [C2383](../claims/Yin_C_A2383_v1.md#data-on-the-point-set) defines the spectrum on visible points alone, with [a preferred answer](../claims/Yin_C_A2383_v1.md#reading-translations-and-testing-the-relation) recovering translations.
+[C2385](../claims/Yin_C_A2385_v1.md#visible-lifting) defines lifting on visible pairs and [classifies its exceptions](../claims/Yin_C_A2385_v1.md#classification-of-all-failures).
+[C2388](../claims/Yin_C_A2388_v1.md#adjoining-the-symmetry) attaches a symmetry to an involutive algebra and gives [tests for bounded Krein representations and their indices](../claims/Yin_C_A2388_v1.md#tests-and-consequences).
+[C2390](../claims/Yin_C_A2390_v1.md#statement) distinguishes the pure ring spectra of sequence space operators and defines the two multiplicities at finite exponents.
+[C2391](../claims/Yin_C_A2391_v1.md#a-subspace-of-the-bidual) defines the stable complements for the sup norm endpoint and [compares them with contractive actions](../claims/Yin_C_A2391_v1.md#the-classification).
