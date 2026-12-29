@@ -148,8 +148,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    A whole tail of the nondegenerate laws would refute A0004 by [C2193](../claims/Yin_C_A2193_v1.md#decision-reviewed-local-rank-increases).
    [C2194](../claims/Yin_C_A2194_v1.md#decision-reviewed-mixed-runs) unconditionally bounds runs in infinite strings when the orders and degrees are bounded, allowing arbitrary mixtures.
    Without either complexity bound [C2200](../claims/Yin_C_A2200_v1.md#decision-reviewed-local-powers) limits how many later squares can commute with any one square in the run.
-   The low cuts already give local powers of distinct orders.
-   To use those powers without global commutation one would need a way to separate labels in identities that hold only on a shrinking cut.
+   [C2234](../claims/Yin_C_A2234_v1.md#decision-reviewed-cut-separation) separates labels on the cut without global commutation unless matrices of single group elements satisfying its ratio condition have arbitrarily small positive nullity.
+   Even a sufficiently long finite run of two-point laws within an infinite string would refute A0004, as would any sufficiently long mixed run.
+   The neighborhood test uses the same arrays or small positive rank increases between stacks of short commutator rows.
    [C2216](../claims/Yin_C_A2216_v1.md#decision-reviewed-terminal-denominators) sends the earlier squares to rational functions of the last one, where commutation is automatic.
    Long runs require many irreducible quadratic steps or unbounded denominators.
    Each denominator prime forces a finite support eigenvector for the last integral square over a finite field, and a single multiplier clears all products at every power.
