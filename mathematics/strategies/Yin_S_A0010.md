@@ -105,6 +105,8 @@ The extension to a singular defect and vanishing powers in the tracial 2-norm wo
 The contraction can then be truncated with optimal linear cost in the logarithm of the reciprocal rank error.
 [C2297](../claims/Yin_C_A2297_v1.md#decision-reviewed-analytic-curve) gives a separate necessary consequence of failure, an affine matrix with divergence exactly on a transcendental analytic curve in the indicated strip.
 By [C2299](../claims/Yin_C_A2299_v1.md#decision-reviewed-two-parameters) the dyadic recursion can then be approximated in operator norm by varying two rational scalars, with one regular unitary.
+By [C2300](../claims/Yin_C_A2300_v1.md#decision-reviewed-limiting-heights) these pairs must leave every fixed algebraic curve, even if the group and labels vary.
+A single real slot always has a positive error bound for each fixed expression.
 Look for an obstruction using the fixed unitary or an obstruction to that real divergence locus on torsion-free amenable groups.
 [C2213](../claims/Yin_C_A2213_v1.md#decision-reviewed-centralizer-support) requires just one translating element and commuting translates for the support test.
 Under failure no amenable torsion-free enlargement of the same word problem degree need recover their join by a finite regular expression.
