@@ -281,7 +281,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2372](../claims/Yin_C_A2372_v1.md#decision-reviewed-tensor-selection) turns any negative integral logarithm on \(J\) into losses of order at least \(\sqrt n\) per translation on \(J^n\) with scalar operations free.
    A single selfadjoint signed permutation of group elements between a zero-one matrix and its transpose suffices.
    Retaining a binomial threshold of tensor coordinates maximizes the derivative governing this loss, including in the finite section formula for singular inputs.
-   Check the cost of the scalar operations before using this amplification for bounded coefficient sums.
+   [C2375](../claims/Yin_C_A2375_v1.md#decision-reviewed-signed-additions) shows that any increasing selection of density bounded below costs at least order \(\sqrt n\) signed additions per ambient coordinate for fixed nonzero input of finite logarithm.
+   Even a circuit computing the final matrix up to the stated errors has this cost, by a second selection exposing a positive fraction of large singular values.
+   Test whether a vanishing selection density avoids the cost.
    [C2246](../claims/Yin_C_A2246_v1.md#decision-reviewed-series-identities) compares affiliated identities with Novikov series using an invariant random order compatible with a homogeneous quasimorphism.
    A nonunit modulus in the scaling equation forces the least height of the product of the two \(n\)-th powers to grow at least quadratically, and exponentially for inverses of \(1-g\) with \(\phi(g)\ne0\).
    The stated commuting abelian denominators permit transfer of the identity to series even without an order.
