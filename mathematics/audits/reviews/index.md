@@ -2255,6 +2255,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2276](Yin_R_A2276_v1.md) | Independent review of the one-sided test on an intersection of subgroups | [v1](Yin_R_A2276_v1.md) |
 | [Yin_R_A2277](Yin_R_A2277_v2.md#finding) | Independent reviews of inverse corners on successive return events and the affiliated register calculation | [v1](Yin_R_A2277_v1.md), [v2](Yin_R_A2277_v2.md) |
 | [Yin_R_A2278](Yin_R_A2278_v1.md) | Independent review of the separation of coset parts on small subspaces | [v1](Yin_R_A2278_v1.md) |
+| [Yin_R_A2279](Yin_R_A2279_v1.md) | Independent review of compression along a one-sided chain | [v1](Yin_R_A2279_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
