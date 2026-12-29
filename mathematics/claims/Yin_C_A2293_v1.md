@@ -303,7 +303,7 @@ This proves computability without a size estimate.
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-cyclic-rank-gap)
 
 ## Assessment history
 
@@ -324,3 +324,22 @@ This proves computability without a size estimate.
 | dependency | [C2259](Yin_C_A2259_v1.md#decision-reviewed-amenable-cyclic-differences) | One end, virtual cyclicity, coset cocycles and their affine potentials. |
 | dependency | [C2289](Yin_C_A2289_v1.md#decision-reviewed-disjoint-directions) | Passage from a splitting over an infinite cyclic group to (8). |
 | dependency | [SS03 U1](../audits/literature/SS03/Yin_U001.md#ss03-u001) | Ends of a pair and Theorem 8.3 for a cyclic subgroup with large commensurator. |
+
+### Decision reviewed-cyclic-rank-gap
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-29T09:08 |
+| status | proved |
+| reason | Independent review verified the closure and both local tests, including the finite moment certificates and termination of the search. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Computable uniform rank gap and uniform finite polynomial tests, including their sufficiency for nonzero complex parameters. |
+| argument | [Argument](#argument) | Moment tests, moving poles, twisted cocycles and splitting, finite supports, exceptional groups and the cover algorithm. |
+| dependency | [C513](Yin_C_A0513_v1.md#decision-reviewed-indicable-logarithms) | Invertibility for nonzero ordinary elements on locally indicable subgroups. |
+| dependency | [C2251](Yin_C_A2251_v1.md#decision-reviewed-cyclic-gap) | Separation of poles and closure in the nonamenable case. |
+| dependency | [C2259](Yin_C_A2259_v1.md#decision-reviewed-amenable-cyclic-differences) | One end, virtual cyclicity, coset cocycles and their affine potentials. |
+| dependency | [C2289](Yin_C_A2289_v1.md#decision-reviewed-disjoint-directions) | Passage from a splitting over an infinite cyclic group to (8). |
+| dependency | [SS03 U1](../audits/literature/SS03/Yin_U001.md#ss03-u001) | Ends of a pair and Theorem 8.3 for a cyclic subgroup with large commensurator. |
+| review | [R2261](../audits/reviews/Yin_R_A2261_v1.md#finding) | The uniform rank gap, necessary and sufficient finite tests on the torus, sufficiency for nonzero phases and all declared dependencies. |

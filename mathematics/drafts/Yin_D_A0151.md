@@ -8,7 +8,7 @@ I am testing the endpoint mechanism of [S49](../strategies/Yin_S_A0049.md#route)
 A rational group matrix with the law in [C2218](../claims/Yin_C_A2218_v1.md#a-single-law) would give a single divergent logarithm.
 At the target \(c=1/8\), take \(q=-8\) in (4) there.
 For arbitrary complex coefficients a realization still requires that only finitely many primes divide any of the rational moment denominators.
-The [operator](../claims/Yin_C_A2235_v1.md#statement) and [formal determinant](../claims/Yin_C_A2244_v1.md#statement) need not be algebraic in finite characteristic.
+Under the respective hypotheses on reduction, both the [operator](../claims/Yin_C_A2235_v1.md#statement) and the [formal determinant](../claims/Yin_C_A2244_v1.md#statement) must be transcendental in finite characteristic.
 I am looking for an obstruction using the equations before any algebraicity restriction.
 
 Use \(y=x^2\) and \(A,B,L,\Delta\) of [C2218 (5)](../claims/Yin_C_A2218_v1.md#a-test-at-good-primes).

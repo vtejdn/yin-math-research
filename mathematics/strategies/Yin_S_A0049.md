@@ -136,6 +136,8 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2291](../claims/Yin_C_A2291_v1.md#decision-reviewed-commuting-powers) gives the same finiteness whenever some positive powers commute, by bounding both geometric sums at each label for a suitable choice of powers.
    This settles the finite set test for all torsion-free groups with two simple left denominators \(1-g,1-h\), even for matrix numerators.
    To produce infinitely many exact values one must go beyond that format, for example to denominators with higher order poles.
+   [C2293](../claims/Yin_C_A2293_v1.md#decision-reviewed-cyclic-rank-gap) gives a computable positive lower bound on every nonzero rank error for the two simple outer differences, even with moving phases on the circle and arbitrary fixed orders of poles on the right sides.
+   A bounded number of word tests selects finite polynomial systems for equality which remain sufficient under nonzero complex specializations of the phases.
    The single target \(1/64\) remains open in general.
    Set aside continuous variation of the multiplier.
    For two ordinary factors some cancelling class must contain at least three terms, including two of unequal magnitude.
