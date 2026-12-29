@@ -2273,6 +2273,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2294](Yin_R_A2294_v1.md) | Independent review of reciprocal thresholds and small singular values | [v1](Yin_R_A2294_v1.md) |
 | [Yin_R_A2295](Yin_R_A2295_v1.md) | Independent review of the sharp free-sum bound and strict conditional threshold | [v1](Yin_R_A2295_v1.md) |
 | [Yin_R_A2296](Yin_R_A2296_v1.md) | Independent review of coefficient lattices and the growth of modular multipliers | [v1](Yin_R_A2296_v1.md) |
+| [Yin_R_A2297](Yin_R_A2297_v1.md) | Independent review of logarithmic moments for individual restrictions of a free pair | [v1](Yin_R_A2297_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
