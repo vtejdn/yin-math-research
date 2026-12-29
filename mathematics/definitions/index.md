@@ -1409,3 +1409,5 @@ The same verification permits complex and matrix coefficients.
 
 [C2346](../claims/Yin_C_A2346_v1.md#spaces-sections-and-arrows) defines the compact additive envelope, its visible points, the comparison of pairs, admissible sections and arrows for arbitrary unital rings.
 [C2349](../claims/Yin_C_A2349_v1.md#statement) tests the two Bloch axioms of [C1281 v2](../claims/Yin_C_A1281_v2.md#bloch-probed-compact-convex-spaces-and-quadratic-lower-envelopes) using oriented three-dimensional subspaces of Euclidean balls.
+[C2351](../claims/Yin_C_A2351_v1.md#structural-choices) specifies central actions, reversal and matrix cones, and [its state tests](../claims/Yin_C_A2351_v1.md#paths-and-state-tests) use one-parameter subgroups, cyclic bounds and uniform bounds.
+[C2353](../claims/Yin_C_A2353_v1.md#polarity-and-the-analytic-choices) uses C2346 and C2351 for polar balls, [normalized matrix probes](../claims/Yin_C_A2353_v1.md#intrinsic-normalized-tests) and [ultrametric radii](../claims/Yin_C_A2353_v1.md#a-radius-version-for-ultrametric-seminorms).

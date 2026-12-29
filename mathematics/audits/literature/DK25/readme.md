@@ -18,3 +18,9 @@ In Sections 6--10, nc extreme points $\partial K$ are identified with Arveson bo
 ## Yin
 
 The preprint PDF [DK25--arxiv-v4.pdf](../../../literature/pdf/DK25--arxiv-v4.pdf) was retrieved from `https://arxiv.org/pdf/1905.08436` (`v4`, dated 10 June 2025) on 29 December 2026 UTC and inspected at statement and structural-comparison depth; no independent proof audit has been performed.
+
+### Maximal dilations
+
+For [S116](../../../strategies/Yin_S_A0116.md#route) I checked the Dritschel–McCullough result in [Theorem 5.1.3, p. 33](../../../literature/pdf/DK25--arxiv-v4.pdf#page=33) and the start of its proof in [Section 8.6, p. 67](../../../literature/pdf/DK25--arxiv-v4.pdf#page=67) on 29 December 2026 UTC.
+It gives a maximal dilation for each point of a compact noncommutative convex set in the paper's size conventions.
+Our direct argument for unital completely contractive maps works by successive vector tests, independently of those conventions.

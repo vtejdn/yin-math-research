@@ -879,3 +879,6 @@ Mathematical content, source inspections, finite computation limits and review r
 | [BRS90 unaudited discovery overview](BRS90/readme.md#unaudited-discovery-overview) | The unital operator algebra representation criterion in the published abstract. |
 | [EoM26b unaudited discovery overview](EoM26b/readme.md#unaudited-discovery-overview) | Characteristic-zero Weyl algebras, filtration and fractions. |
 | [Bae02 unaudited discovery overview](Bae02/readme.md#unaudited-discovery-overview) | Doubling, Clifford representations and cross products on imaginary octonions, with edition limits. |
+| [BSS12 unaudited discovery overview](BSS12/readme.md#unaudited-discovery-overview) | Pure states and strict positivity for an Archimedean semiring. |
+| [Oza13 unaudited discovery overview](Oza13/readme.md#unaudited-discovery-overview) | Algebraically bounded involutive algebras, the Archimedean cone and GNS representation. |
+| [JKPP11 unaudited discovery overview](JKPP11/readme.md#unaudited-discovery-overview) | Extremal operator space norms with levels through a given size prescribed. |
