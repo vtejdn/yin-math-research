@@ -2305,6 +2305,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2327](Yin_R_A2327_v1.md) | Independent review of the logarithmic bound for graph products | [v1](Yin_R_A2327_v1.md) |
 | [Yin_R_A2328](Yin_R_A2328_v1.md) | Independent review of cyclic denominator cancellation on finitely many cosets | [v1](Yin_R_A2328_v1.md) |
 | [Yin_R_A2330](Yin_R_A2330_v1.md) | Independent review of the group structure forced by a coset cocycle | [v1](Yin_R_A2330_v1.md) |
+| [Yin_R_A2326](Yin_R_A2326_v1.md#finding) | Independent review of the generated cover and the Bloch specialization | [v1](Yin_R_A2326_v1.md) |
+| [Yin_R_A2329](Yin_R_A2329_v1.md#finding) | Independent review of equation kernels, scalar valuations and trace ranks | [v1](Yin_R_A2329_v1.md) |
+| [Yin_R_A2331](Yin_R_A2331_v1.md#finding) | Independent review of multiplier comparisons and valuation restriction | [v1](Yin_R_A2331_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

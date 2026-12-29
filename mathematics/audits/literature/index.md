@@ -884,3 +884,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [BSS12 unaudited discovery overview](BSS12/readme.md#unaudited-discovery-overview) | Pure states and strict positivity for an Archimedean semiring. |
 | [Oza13 unaudited discovery overview](Oza13/readme.md#unaudited-discovery-overview) | Algebraically bounded involutive algebras, the Archimedean cone and GNS representation. |
 | [JKPP11 unaudited discovery overview](JKPP11/readme.md#unaudited-discovery-overview) | Extremal operator space norms with levels through a given size prescribed. |
+| [Rod80 unaudited discovery overview](Rod80/readme.md#unaudited-discovery-overview) | Numerical ranges, Hermitian elements and the natural involution. |
+| [BEZ02 unaudited discovery overview](BEZ02/readme.md#unaudited-discovery-overview) | The column criterion for contractive left multipliers. |
