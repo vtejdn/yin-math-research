@@ -927,3 +927,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Weh06 unaudited discovery overview](Weh06/readme.md#unaudited-discovery-overview) | Free interpolators, dimension monoids of lattices and the free set argument on pairs. |
 | [SW23 unaudited discovery overview](SW23/readme.md#unaudited-discovery-overview) | Gaussian sketches for eigenvalues of real symmetric matrices and the trace of the discarded part. |
 | [APS17 unaudited discovery overview](APS17/readme.md#unaudited-discovery-overview) | Logarithmic sums of singular values and maximum weights of disjoint paths in planar networks. |
+| [FF56 unaudited discovery overview](FF56/readme.md#unaudited-discovery-overview) | Maximum flow and minimum cut capacity for flows on undirected chains. |
+| [Gal57 unaudited discovery overview](Gal57/readme.md#unaudited-discovery-overview) | Minimum cut theorem with separate real capacities for the two directions of an arc. |
