@@ -2338,6 +2338,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2358](Yin_R_A2358_v1.md#finding) | Bounded Krein representations and finite indices | [v1](Yin_R_A2358_v1.md) |
 | [Yin_R_A2360](Yin_R_A2360_v1.md#finding) | Review of the exponent and multiplicities for rings of sequence space operators | [v1](Yin_R_A2360_v1.md) |
 | [Yin_R_A2361](Yin_R_A2361_v1.md#finding) | Endomorphisms at the sup norm endpoint and contractive actions on sequence spaces | [v1](Yin_R_A2361_v1.md) |
+| [Yin_R_A2362](Yin_R_A2362_v1.md) | Integer translates at fixed spectral law near a group element | [v1](Yin_R_A2362_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

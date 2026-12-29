@@ -1396,6 +1396,7 @@ The same verification permits complex and matrix coefficients.
 ### Group Laplacian for a symmetric probability measure
 
 [Oza16, Yin U001](../audits/literature/Oza16/Yin_U001.md#group-laplacian) specifies the finite support, generation and normalization and distinguishes the full and regular spectral gaps.
+[The proof of C2392](../claims/Yin_C_A2392_v1.md#an-integral-operator-with-rational-squares-for-the-inverse-bound) uses the uniform measure on a finite symmetric generating set of the commutator subgroup and clears the normalization to perform integer operations.
 
 ### Group coefficients of two compressed walks
 
