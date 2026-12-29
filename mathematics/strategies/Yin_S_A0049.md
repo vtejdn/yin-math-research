@@ -538,7 +538,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2460](../claims/Yin_C_A2460_v1.md#decision-reviewed-successive-weights) recovers the lost rank for a deletion given by integer weights with zero alternating sums along closed walks.
    At each degree it uses only the new directions in the last output and subtracts the logarithm of first projection on a kernel.
    If a finite degree recovers all rank, a height on just the coefficients used up to that degree suffices for (7).
-   For stationary selections test whether local changes in kernel height still cancel when only the restrictions at individual levels have finite components.
+   [C2462](../claims/Yin_C_A2462_v1.md#decision-reviewed-ordered-cuts) proves cancellation for a stationary order of row and column sites when every cut from earlier rows to later columns has finite components.
+   The average rank added at row events then controls the regularized logarithms, with one charge per row over the kernel under the stated invariances.
+   Test whether these averages approach the original rank after changing the order, in particular when successive finite restrictions have cancellations.
    For approximately treeable quotients [C2453](../claims/Yin_C_A2453_v1.md#decision-reviewed-forest-quotients) removes the minor test when there is a conjugation-invariant height on the kernel.
    This height is also necessary for the determinant sign on the extension.
    The proof transfers finite circuits through marked forests, with the expected cost of each lifted path in (4).
