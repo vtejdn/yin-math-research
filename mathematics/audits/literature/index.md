@@ -870,3 +870,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [SS05 unaudited discovery overview](SS05/readme.md#unaudited-discovery-overview) | The linear Burnside theorem, bounded exponent and the trace test for finiteness. |
 | [Epp03 unaudited discovery overview](Epp03/readme.md#unaudited-discovery-overview) | Disjoint primal and dual trees and the single boundary relation from the remaining edges. |
 | [KW26 unaudited discovery overview](KW26/readme.md#unaudited-discovery-overview) | Real log canonical thresholds and multiplicities for products of real linear forms. |
+| [Mil09 unaudited discovery overview](Mil09/readme.md#unaudited-discovery-overview) | Partial fractions, lattice translates, cone boundaries and quasipolynomials for vector partition functions. |
