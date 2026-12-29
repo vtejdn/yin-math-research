@@ -2173,6 +2173,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2194](Yin_R_A2194_v1.md) | Independent review of uniform spectral sampling over subgroups | [v1](Yin_R_A2194_v1.md) |
 | [Yin_R_A2195](Yin_R_A2195_v1.md) | Independent review of the displacement estimates and sharpness examples in C2230 | [v1](Yin_R_A2195_v1.md) |
 | [Yin_R_A2196](Yin_R_A2196_v1.md) | Independent review of the free determinant and averaged returns for paired columns | [v1](Yin_R_A2196_v1.md) |
+| [Yin_R_A2197](Yin_R_A2197_v1.md) | Independent review of sharp correlated substitution costs and the regularized integral realization | [v1](Yin_R_A2197_v1.md) |
+| [Yin_R_A2198](Yin_R_A2198_v1.md) | Independent review of the two-letter bounds for unequal heights and intervals of conjugates | [v1](Yin_R_A2198_v1.md) |
+| [Yin_R_A2199](Yin_R_A2199_v1.md) | Independent review of the sparse spectral tests in C2234 | [v1](Yin_R_A2199_v1.md) |
+| [Yin_R_A2200](Yin_R_A2200_v1.md) | Independent review of transcendence after finite field reduction | [v1](Yin_R_A2200_v1.md) |
+| [Yin_R_A2201](Yin_R_A2201_v1.md) | Common singular value bands and rank growth in signed Gram strings | [v1](Yin_R_A2201_v1.md) |
 | [Yin_R_F0001](Yin_R_F0001_v1.md) | Yin_C_F0002 — Independent Review of the Dual-System Derivative Formula | [v1](Yin_R_F0001_v1.md) |
 | [Yin_R_F0002](Yin_R_F0002_v1.md) | Yin_C_F0003 - Independent Review of the Adjoint-Generated Variant | [v1](Yin_R_F0002_v1.md) |
 | [Yin_R_F0003](Yin_R_F0003_v1.md) | Yin_C_F0004: Independent Review of the One-Normal-Generator Proof | [v1](Yin_R_F0003_v1.md) |
