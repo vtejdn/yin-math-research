@@ -114,6 +114,11 @@ Look for an effective bound on this subclass using exact finite solutions, allow
 [C2223](../claims/Yin_C_A2223_v1.md#decision-reviewed-prescribed-products) excludes binary representations of the column dependencies of every nonzero scalar zero divisor, with no minimum support hypothesis.
 In each component any prescribed pair extends to a four-point line after finite contraction.
 On those four sites every function of sum zero is one pointwise product of a finite output and a conjugated finite orthogonal relation.
+[C2245 v2](../claims/Yin_C_A2245_v2.md#decision-reviewed-prescribed-support) gives two products on any prescribed finite subset of a component, with one factor of each fixed and the other factors linear in the target.
+One product suffices when every nonempty proper subset has nonzero sum.
+The norm estimate is sharp for finite representations.
+In the presence of zero subsums a single product can fail on the six-element whirl.
+To cover such values test whether the same sites admit different minors using the translation action.
 [C2225](../claims/Yin_C_A2225_v1.md#decision-reviewed-minor-dispersion) proves linear rank loss modulo two on all but an exponentially small fraction of nonzero maximal minors for integral coefficients, both for uniform sampling and for squared volume.
 In fields without \(\sqrt{-3}\) it also gives a positive per-site gap between the entropy of squared volume and the logarithm of the number of such minors, and another between that count bound and the logarithmic determinant after the minimum minor cost.
 The estimates have effective positive constants for an individual integer input given group word tests.

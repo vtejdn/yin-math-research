@@ -862,3 +862,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [DS24/Yin_U001](DS24/Yin_U001.md#ds24-u001) | Corollary 1.2 for centred walks of exponential moment with semigroup generation. |
 | [HK26 unaudited discovery overview](HK26/readme.md#unaudited-discovery-overview) | Quasi-BNS invariants, approximate kernels and first Novikov homology. |
 | [HK26/Yin_U001](HK26/Yin_U001.md#hk26-u001) | Homogeneous quasimorphisms, the defect and convolution with finite support below each height. |
+| [Var15 unaudited discovery overview](Var15/readme.md#unaudited-discovery-overview) | Critical point equations and the condition on projective edge weights. |
