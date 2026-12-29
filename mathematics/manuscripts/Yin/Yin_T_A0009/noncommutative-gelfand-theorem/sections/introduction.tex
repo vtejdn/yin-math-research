@@ -1,38 +1,57 @@
-% Responsible local source: Yin_C_A1281_v2.
+% Responsible local source: Yin_C_A1281_v2 (Theorem 1).
 \section{Introduction}\label{sec:introduction}
 
-The commutative Gelfand--Naimark theorem \cite{GN43} (see \cite[Theorem~VIII.2.1]{Con90}) identifies every commutative unital $C^*$-algebra $\cA$ isometrically and $*$-isomorphically with the algebra $C(X)$ of continuous complex-valued functions on a compact Hausdorff space $X$ equipped with the supremum norm, pointwise complex conjugation, and pointwise multiplication, and yields a contravariant equivalence between commutative unital $C^*$-algebras and compact Hausdorff spaces.
-Three features make this representation transparent: the spectrum $X$ is a single compact Hausdorff space, elements of $\cA$ are represented by scalar-valued functions $X\rightarrow\C$, and the algebra structure on those scalar functions is defined intrinsically on $X$ without referring back to $\cA$.
+The classical commutative Gelfand--Naimark theorem \cite{GN43} (see \cite[Theorem~VIII.2.1]{Con90}) identifies every commutative unital $C^*$-algebra $\cA$ isometrically and $*$-isomorphically with the algebra $C(X)$ of continuous complex-valued functions on a compact Hausdorff space $X$, equipped with pointwise multiplication, pointwise complex conjugation, and the supremum norm.
+What makes this representation particularly transparent is the combination of three features: the underlying spectrum $X$ is a single compact Hausdorff space, elements of $\cA$ are represented as scalar-valued functions $X\rightarrow\C$, and both the norm and the multiplication on those scalar functions are determined intrinsically on $X$.
 
-Known extensions of Gelfand duality to general noncommutative unital $C^*$-algebras relinquish at least one of these three features.
-Bundle representations over representation spaces, such as the Takesaki--Bichteler duality theorem \cite{Tak67,Bic69}, abandon scalar function values in favor of operator-valued fields acting across Hilbert spaces of varying dimension.
-Operator-system dualities based on matrix convexity \cite{EW97,WW99} replace a single compact space by the infinite graded sequence $(S_n(\cA))_{n\ge 1}$ of $n\times n$ matrix state spaces (see \cite{Pau02}), representing elements of $\cA$ by compatible towers of matrix-valued affine maps while encoding only the matrix-ordered linear structure rather than an associative multiplication.
-At the scalar single-space level, Kadison's function representation \cite{Kad51} identifies the self-adjoint part $\cA_{\mathrm{sa}}$ of a unital $C^*$-algebra $\cA$ linearly, in order, and isometrically with the space $\Aff_{\R}(S(\cA))$ of continuous real-valued affine functions on the compact convex state space $S(\cA)$, and Alfsen and Shultz \cite{AS01} characterize state spaces of unital $C^*$-algebras among compact convex sets by combining Jordan-algebraic compressor axioms with three-dimensional Euclidean ball faces and dynamical orientations.
+When one moves from commutative to general unital $C^*$-algebras, the standard noncommutative generalizations of Gelfand duality give up at least one of these three features.
+In the Takesaki--Bichteler duality theorem \cite{Tak67,Bic69}, scalar functions are replaced by operator-valued fields acting on Hilbert spaces of varying dimension.
+In the matrix-convexity approach to operator systems \cite{EW97,WW99} (see also \cite{Pau02}), a single compact space is replaced by the full graded tower $(S_n(\cA))_{n\ge 1}$ of $n\times n$ matrix state spaces, and elements of $\cA$ become compatible families of matrix-valued affine maps capturing the matrix-ordered linear structure rather than an associative product.
+On the scalar single-space side, Kadison's function representation \cite{Kad51} identifies the self-adjoint part $\cA_{\mathrm{sa}}$ linearly, in order, and isometrically with the space $\Aff_{\R}(S(\cA))$ of continuous real-valued affine functions on the compact convex state space $S(\cA)$, and Alfsen and Shultz \cite{AS01} recover the $C^*$-product on $S(\cA)$ through Jordan-algebraic compressors and dynamical orientations.
 
-Before seeking an intrinsic noncommutative product on scalar functions over a single compact Hausdorff space, it is natural to ask whether one can represent $\cA$ as a closed linear subspace of $C(X)$ and express multiplication pointwise by a family of convolution kernels $(\mu_x)_{x\in X}$ of complex Borel measures on $X\times X$,
+In this note, we show that every unital $C^*$-algebra $\cA$ can be realized directly and elementarily as an algebra of scalar-valued continuous affine functions on its single compact convex state space $S(\cA)$.
+By Kadison's representation, point evaluation $\Gamma(a)(\varphi):=\varphi(a)$ already identifies $\cA$ linearly and involution-preservingly with the space $\Aff(S(\cA))$ of continuous complex-valued affine functions on $S(\cA)$.
+The question is therefore how to recover the $C^*$-norm and the noncommutative associative product directly on $\Aff(S(\cA))$.
+
+Our approach is to test scalar functions in $\Aff(S(\cA))$ against a single fixed three-dimensional compact convex test object, namely the Bloch ball $B^3:=S(M_2(\C))$.
+Any continuous affine map $\gamma\colon B^3\rightarrow S(\cA)$ pulls each scalar function $f\in\Aff(S(\cA))$ back to a unique $2\times 2$ matrix $\gamma^\#(f)\in M_2(\C)$ determined by $f(\gamma(\rho))=\Tr_2(\rho\,\gamma^\#(f))$ for all $\rho\in B^3$.
+For a unital $C^*$-algebra $\cA$, each unital $2$-positive linear map $\Phi\colon\cA\rightarrow M_2(\C)$ induces such a continuous affine map $\gamma_\Phi\colon B^3\rightarrow S(\cA)$ by $\gamma_\Phi(\rho)(a):=\Tr_2(\rho\,\Phi(a))$, and we collect all of these into a family $\cG(\cA)\subseteq\Aff(B^3,S(\cA))$.
+This family equips $\Aff(S(\cA))$ with the probe norm $\|f\|_{\cG(\cA)}:=\sup_{\gamma\in\cG(\cA)}\|\gamma^\#(f)\|$ and determines, for each $f\in\Aff(S(\cA))$, the quadratic majorant set
 \[
- \iota(ab)(x)=\int_{X\times X}\iota(a)(y)\,\iota(b)(z)\,\mathrm{d}\mu_x(y,z)
- \qquad(a,b\in\cA,\ x\in X),
+ \cU_{\cG(\cA)}(f):=\bigl\{h\in\Aff_{\R}(S(\cA))\;\big|\;\gamma^\#(h)\ge\gamma^\#(f)^*\gamma^\#(f)\text{ in }M_2(\C)\text{ for all }\gamma\in\cG(\cA)\bigr\}.
 \]
-with uniformly bounded total variation $\sup_{x\in X}\|\mu_x\|_{\TV}<\infty$, where $\|\mu_x\|_{\TV}:=|\mu_x|(X\times X)$.
-In Section~\ref{sec:kernel-obstruction} we rule out any such representation by a short elementary argument: whenever $\iota\colon M_N(\C)\rightarrow C(X)$ satisfies $\|\iota(A)\|_\infty\le c_1\|A\|$ and $\|A\|\le c_2\|\iota(A)\|_\infty$ on $M_N(\C)$ and $\iota(AB)(x)=\Lambda_x(\iota(A)\boxtimes\iota(B))$ for bounded linear functionals $\Lambda_x\in C(X\times X)^*$, one must have $\sup_{x\in X}\|\Lambda_x\|_{C(X\times X)^*}\ge N/(c_1^2 c_2)$ (Proposition~\ref{prop:kernel-obstruction}).
-Consequently, no $C^*$-algebra containing $*$-subalgebras $*$-isomorphic to $M_N(\C)$ for arbitrarily large integers $N\ge 1$ admits a uniformly bounded bilinear-kernel product on any compact Hausdorff space $X$ (Corollary~\ref{cor:infinite-matrix-obstruction}).
+Here is our main theorem.
+The precise definitions of all objects appearing in its statement will be given in Sections~\ref{sec:bloch-envelopes} and \ref{sec:main-theorem}.
 
-The purpose of this note is to show that every unital $C^*$-algebra $\cA$ nevertheless admits a direct, elementary Gelfand representation by scalar-valued continuous affine functions $\Aff(S(\cA))$ on the single compact convex space $S(\cA)$, in which both the $C^*$-norm and the associative noncommutative product are defined directly on $\Aff(S(\cA))$ via probes from a single fixed three-dimensional compact convex test object---the Bloch ball $B^3:=S(M_2(\C))$---and a quadratic lower-envelope variational principle.
-Specifically, any continuous affine map $\gamma\colon B^3\rightarrow K$ into a compact convex space $K$ pulls back each scalar function $f\in\Aff(K)$ to a unique $2\times 2$ complex matrix $\gamma^\#(f)\in M_2(\C)$ satisfying $f(\gamma(\rho))=\Tr_2(\rho\,\gamma^\#(f))$ for all $\rho\in B^3$ (Lemma~\ref{lem:bloch-pullback}).
-Given a closed $M_2(\C)$-convex bundle $\cG\subseteq\Aff(B^3,K)$ containing all constant maps (Definition~\ref{def:bloch-probe-bundle}), we equip $\Aff(K)$ with the complete norm $\|f\|_{\cG}:=\sup_{\gamma\in\cG}\|\gamma^\#(f)\|$ and consider, for each $f\in\Aff(K)$, the pointwise least element $\cQ_{\cG}(f)\in\Aff_{\R}(K)$ of the majorant set
+\begin{theorem}\label{thm:main}
+Let $\cA$ be a unital $C^*$-algebra, let $S(\cA)$ be its compact convex state space, and let $\cG(\cA)\subseteq\Aff(B^3,S(\cA))$ be the family of continuous affine maps induced by all unital $2$-positive linear maps $\cA\rightarrow M_2(\C)$.
+Then for every $f\in\Aff(S(\cA))$, the quadratic majorant set $\cU_{\cG(\cA)}(f)$ admits a pointwise least element $\cQ_{\cG(\cA)}(f)\in\Aff_{\R}(S(\cA))$.
+Equipped with the polarized product
+\begin{equation}\label{eq:intro-polarized-product}
+ f\star g:=\frac{1}{4}\sum_{k=0}^3\mathrm{i}^k\,\cQ_{\cG(\cA)}\bigl(g+\mathrm{i}^k f^*\bigr)
+ \qquad\bigl(f,g\in\Aff(S(\cA))\bigr),
+\end{equation}
+pointwise complex conjugation $f^*(\varphi):=\overline{f(\varphi)}$, and the probe norm $\|\cdot\|_{\cG(\cA)}$, the function space $(\Aff(S(\cA)),+,\star,*,\|\cdot\|_{\cG(\cA)})$ is a unital $C^*$-algebra.
+Moreover, the evaluation map
 \[
- \cU_{\cG}(f):=\bigl\{h\in\Aff_{\R}(K)\;\big|\;\gamma^\#(h)\ge\gamma^\#(f)^*\gamma^\#(f)\text{ in }M_2(\C)\text{ for all }\gamma\in\cG\bigr\}.
+ \Gamma\colon\cA\rightarrow\Aff(S(\cA)),\qquad
+ \Gamma(a)(\varphi):=\varphi(a)\quad\bigl(a\in\cA,\ \varphi\in S(\cA)\bigr),
 \]
-Whenever $\cQ_{\cG}(f)$ exists for every $f\in\Aff(K)$, four-term complex polarization
-\[
- f\star g:=\frac{1}{4}\sum_{k=0}^3\mathrm{i}^k\,\cQ_{\cG}\bigl(g+\mathrm{i}^k f^*\bigr)
-\]
-defines a unital involution-preserving binary operation on $\Aff(K)$ that automatically satisfies $f^*\star f=\cQ_{\cG}(f)\ge 0$ on $K$ and the $C^*$-norm identity $\|f^*\star f\|_{\cG}=\|f\|_{\cG}^2$ (Definition~\ref{def:quadratic-envelope} and Proposition~\ref{prop:g2-identities}).
+is an isometric $*$-isomorphism of unital $C^*$-algebras satisfying $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)$ for all $a\in\cA$.
+\end{theorem}
 
-For any unital $C^*$-algebra $\cA$, let $\cG(\cA)\subseteq\Aff(B^3,S(\cA))$ be the bundle of affine maps $\gamma_\Phi(\rho)(a):=\Tr_2(\rho\,\Phi(a))$ induced by all unital $2$-positive linear maps $\Phi\colon\cA\rightarrow M_2(\C)$.
-Combining Choi's $2$-positive operator Schwarz inequality \cite{Cho74,Pau02} with a single-state two-dimensional Gram--Schmidt compression, we prove in Theorem~\ref{thm:forward-nc-gelfand} without invoking Stinespring dilation, the Gelfand--Naimark Hilbert-space embedding, or Jordan orientation theory that $(S(\cA),\cG(\cA))$ admits quadratic lower envelopes with $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)$, making $(\Aff(S(\cA)),+,\star,*,\|\cdot\|_{\cG(\cA)})$ a unital $C^*$-algebra isometrically $*$-isomorphic to $\cA$ via point evaluation $\Gamma(a)(\varphi):=\varphi(a)$.
-In Corollary~\ref{cor:commutative-collapse} we prove that $\cA$ is commutative if and only if $\cG(\cA)$ collapses to the minimal probe bundle $\cG_{\mathrm{min}}(S(\cA))$ generated by constant probes (and equivalently if and only if $\cQ_{\cG(\cA)}(f)=\cQ_{\cG(\cA)}(f^*)$ for all $f$), in which case $\partial_{\mathrm{e}}S(\cA)$ is compact and restriction to $\partial_{\mathrm{e}}S(\cA)$ recovers the classical Gelfand transform onto $C(\partial_{\mathrm{e}}S(\cA))$ with pointwise multiplication.
+Let us briefly explain the mechanism behind Theorem~\ref{thm:main}.
+The central identity is $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)$: on the function space $\Aff(S(\cA))$, the noncommutative square $a^*a$ is characterized variationally as the smallest continuous real-valued affine function whose $2\times 2$ matrix pullback along every probe $\gamma\in\cG(\cA)$ dominates $\gamma^\#(\Gamma(a))^*\gamma^\#(\Gamma(a))$.
+Once $a^*a$ is recovered in this way, the four-term complex polarization formula \eqref{eq:intro-polarized-product} produces the full associative multiplication $\Gamma(a)\star\Gamma(b)=\Gamma(ab)$, while the $C^*$-norm identity $\|\cQ_{\cG(\cA)}(f)\|_\infty=\|f\|_{\cG(\cA)}^2$ forces $\Gamma$ to be an isometry.
 
-In Theorems~\ref{thm:intrinsic-converse} and \ref{thm:functoriality} we establish the converse characterization and categorical duality: if $(K,\cG)$ satisfies Bloch-probe closure, existence of quadratic lower envelopes, and bilinearity and associativity of $\star$, then norm submultiplicativity $\|f\star g\|_{\cG}\le\|f\|_{\cG}\,\|g\|_{\cG}$ holds automatically, $\cA_K:=(\Aff(K),+,\star,*,\|\cdot\|_{\cG})$ is a unital $C^*$-algebra whose positive cone is $\{h\in\Aff_{\R}(K)\mid h\ge 0\text{ on }K\}$, and point evaluation identifies $K$ affinely and homeomorphically with $S(\cA_K)$; adding $2$-positivity saturation of $\cG$ identifies $\cG$ with $\cG(\cA_K)$ and yields contravariant dualities for both unital $2$-positive maps and unital $*$-homomorphisms.
-Finally, in Section~\ref{sec:minimal-probes-and-examples} we prove that in the minimal-probe regime $\cG=\cG_{\mathrm{min}}(K)$ existence of quadratic lower envelopes alone forces $\partial_{\mathrm{e}}K$ to be closed and $\star$ to be automatically bilinear and associative, characterizing Bauer simplices (Proposition~\ref{prop:bauer-simplex}), and we present three explicit $2\times 2$ matrix examples illustrating failure of quadratic lower envelopes on non-$C^*$ operator systems and unoriented state spaces, independence of $2$-positivity saturation via Choi-type Schwarz maps \cite{Cho80}, and the remaining open question of automatic associativity in full noncommutative generality (Examples~\ref{ex:symmetric-spin-factor}--\ref{ex:schwarz-non-2-positive} and Remark~\ref{rem:open-associativity}).
+It is perhaps surprising that probes of fixed matrix size $2$ suffice to recover the entire noncommutative multiplication of an arbitrary unital $C^*$-algebra, without passing to higher matrix levels $M_n(\C)$ ($n\ge 3$) and without invoking the GNS Hilbert-space construction or Stinespring dilation.
+The reason is that the two inequalities establishing $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)$ are both inherently two-dimensional.
+In one direction, Choi's $2$-positive operator Schwarz inequality \cite{Cho74} gives $\Phi(a^*a)\ge\Phi(a)^*\Phi(a)$ for every unital $2$-positive map $\Phi\colon\cA\rightarrow M_2(\C)$, which immediately places $\Gamma(a^*a)$ in $\cU_{\cG(\cA)}(\Gamma(a))$.
+In the opposite direction, for any single state $\varphi\in S(\cA)$ and any $a\in\cA$, applying Gram--Schmidt to the pair $\{1,a\}$ with respect to the positive semidefinite form $[x,y]_\varphi:=\varphi(x^*y)$ produces a unital $2$-positive compression $\Phi\colon\cA\rightarrow M_2(\C)$ at which the matrix inequality $\Phi(c)\ge\Phi(a)^*\Phi(a)$ forces $\varphi(c)\ge\varphi(a^*a)$.
+
+When $\cA$ is commutative, the matrix probes become redundant: as we show in Corollary~\ref{cor:commutative-case}, commutativity of $\cA$ is equivalent to symmetry $\cQ_{\cG(\cA)}(f)=\cQ_{\cG(\cA)}(f^*)$ and also to $\cQ_{\cG(\cA)}(f)$ coinciding with the pointwise least continuous affine majorant of $|f|^2$ on $S(\cA)$.
+In that case $\|f\|_{\cG(\cA)}=\|f\|_\infty$, the extreme boundary $\partial_{\mathrm{e}}S(\cA)$ is closed in $S(\cA)$, and restricting functions in $\Aff(S(\cA))$ to $\partial_{\mathrm{e}}S(\cA)$ recovers the classical Gelfand--Naimark isomorphism onto $C(\partial_{\mathrm{e}}S(\cA))$.
+
+The note is organized as follows.
+In Section~\ref{sec:bloch-envelopes}, we introduce the convex-geometric setting on a compact convex space $K$, prove the Bloch-ball matrix pullback formula, and establish the basic norm and polarization identities for quadratic lower envelopes.
+In Section~\ref{sec:main-theorem}, we construct the canonical Bloch-probe family $\cG(\cA)$ on the state space $S(\cA)$ of a unital $C^*$-algebra, give a self-contained proof of Kadison's affine bijection $\Gamma\colon\cA\xrightarrow{\sim}\Aff(S(\cA))$, prove Theorem~\ref{thm:main}, and deduce the commutative specialization in Corollary~\ref{cor:commutative-case}.
