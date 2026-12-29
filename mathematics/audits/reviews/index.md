@@ -2415,6 +2415,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2436](Yin_R_A2436_v1.md) | Independent review of first neighbors and rank gains in C2464 | [v1](Yin_R_A2436_v1.md) |
 | [Yin_R_A2437](Yin_R_A2437_v1.md) | Independent review of simultaneous cut matchings and triangular selections | [v1](Yin_R_A2437_v1.md) |
 | [Yin_R_A2438](Yin_R_A2438_v1.md) | Independent review of logarithmic errors for compression by lamp rows | [v1](Yin_R_A2438_v1.md) |
+| [Yin_R_A2439](Yin_R_A2439_v1.md) | Independent review of finite triangular selections from affine actions and actions on trees | [v1](Yin_R_A2439_v1.md) |
 | [Yin_R_A2440](Yin_R_A2440_v1.md) | Transfer logarithms, trace balance and the endpoint integral | [v1](Yin_R_A2440_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |

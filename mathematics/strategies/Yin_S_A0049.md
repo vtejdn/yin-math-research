@@ -553,7 +553,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    Full coverage gives a logarithmic bound for arbitrary nonzero complex coefficients, and failure of coverage has a finite linear programming certificate.
    [C2465](../claims/Yin_C_A2465_v1.md#decision-reviewed-simultaneous-matchings) proves that no order with finite forest components at every cut can improve on first neighbors, even for arbitrary finite supports.
    When all finite cut components have the maximum ranks allowed by their supports, the counts in C2462 are exactly the sizes of stationary triangular selections of finite full rank blocks.
-   Test whether one can reach the original rank by those selections or exploit a cancellation on a cut component.
+   [C2467](../claims/Yin_C_A2467_v1.md#decision-reviewed-triangular-actions) gives triangular selections of finite matched blocks with arbitrarily small loss for the supports over its class of quotients.
+   This includes groups built by extensions and actions on trees from groups with proper cocycles in copies of the regular representation.
+   For an injective input under the kernel sign hypothesis of C2465, a negative logarithm would force a positive density of rank loss on such blocks.
+   Test whether one can remove these cancellations by changing the selection or recover their rank at cuts where the support bound is strict.
    For approximately treeable quotients [C2453](../claims/Yin_C_A2453_v1.md#decision-reviewed-forest-quotients) removes the minor test when there is a conjugation-invariant height on the kernel.
    This height is also necessary for the determinant sign on the extension.
    The proof transfers finite circuits through marked forests, with the expected cost of each lifted path in (4).
