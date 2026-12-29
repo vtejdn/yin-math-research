@@ -158,7 +158,10 @@ The construction contracts an independent set and uses two layers of points.
 [C2384](../claims/Yin_C_A2384_v1.md#decision-reviewed-universal-columns) shows that failure also gives one signed convolution presenting every integral configuration with the same specified labels over every coefficient ring, allowing dependencies among imposed columns.
 The worst-case cost is of order \(L\log L\) for the size convention there.
 [C2461](../claims/Yin_C_A2461_v1.md#decision-reviewed-tensor-square) realizes all rational configurations in the tensor square of each such witness on a torsion-free amenable group, up to column scaling.
-Test whether a prescribed integral cross ratio costs only its bit length up to a constant, forcing large elementary divisors in sampled bases.
+[C2463](../claims/Yin_C_A2463_v1.md#decision-reviewed-smith-tails) realizes an integral cross ratio of magnitude \(Q\ge2\) in a strip of length \(O(\log Q)\), optimal for algebraic coefficients.
+For integer coefficients, typical restrictions of both primitive lattices of the tensor square have a common tail of Smith factors divisible by every integer up to a growing bound.
+Some fixed higher moment of the logarithms then diverges in probability on every Følner sequence.
+Test boundedness of these moments for the primitive row lattice on a selected sequence, including the case of squared volume.
 Seek a conflicting estimate for full column sets even though arbitrary selections admit these presentations.
 [C2225](../claims/Yin_C_A2225_v1.md#decision-reviewed-minor-dispersion) proves linear rank loss modulo two on all but an exponentially small fraction of nonzero maximal minors for integral coefficients, both for uniform sampling and for squared volume.
 In fields without \(\sqrt{-3}\) it also gives a positive per-site gap between the entropy of squared volume and the logarithm of the number of such minors, and another between that count bound and the logarithmic determinant after the minimum minor cost.
