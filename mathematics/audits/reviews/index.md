@@ -2294,6 +2294,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2314](Yin_R_A2314_v1.md#finding) | Independent review of ring recognition by simultaneous translations | [v1](Yin_R_A2314_v1.md) |
 | [Yin_R_A2316](Yin_R_A2316_v1.md#finding) | Independent review of Euclidean balls and the obstruction to automatic associativity | [v1](Yin_R_A2316_v1.md) |
 | [Yin_R_A2317](Yin_R_A2317_v1.md) | Independent review of successive commuting differences at the weak trace endpoint | [v1](Yin_R_A2317_v1.md) |
+| [Yin_R_A2319](Yin_R_A2319_v1.md) | Independent review of finite kernel projections and logarithmic bounds from a generalized inverse | [v1](Yin_R_A2319_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
