@@ -74,6 +74,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    Yet [C2175](../claims/Yin_C_A2175_v1.md#decision-reviewed-polynomial-separation) forces exponentially many cyclic cosets for the indicated right factors from C1358, even in a collected power of the error.
    With other representatives on the same legs, [C2176](../claims/Yin_C_A2176_v1.md#decision-reviewed-weighted-separation) forces exponential concentration in the polynomial matrix labels and a circuit lower bound with cyclic sums when the labeling extends.
    Set aside searches for shorter central targets on those lifts.
+   With varying widths [C2484](../claims/Yin_C_A2484_v1.md#decision-reviewed-fixed-labels) factors a fixed central difference modulo every \(p^m\) with both factors supported on fixed finite sets.
+   Both widths grow as \(m^5\), with arbitrarily small ratio chosen before the precision.
+   Test rank comparisons on these fixed products by first fixing a finite matrix model and only then increasing \(m\).
+   For the logarithm, estimate the cost of the scalar entries left after separating the group labels.
    [C2328](../claims/Yin_C_A2328_v1.md#decision-reviewed-coefficient-lattices) gives a modulus bound by replacing the coefficient lattice of all products of two geometric sums in the test by bounded generators.
    Even on a deficient square of identity augmentation in C2013, modulo \(b^a\) one fixed row of the multiplier needs at least \(c a^{1/3}\) such products of arbitrary lengths.
    For the divided residual itself, the following steps extend the single cyclic function result of [C764](../claims/Yin_C_A0764_v1.md#decision-reviewed-cyclic-functions) to several commuting inverse differences in one product.

@@ -2432,6 +2432,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2453](Yin_R_A2453_v1.md) | Short prefixes under negative logarithmic drift | [v1](Yin_R_A2453_v1.md) |
 | [Yin_R_A2454](Yin_R_A2454_v1.md) | Independent review of the two-sided cut bound for negative factors | [v1](Yin_R_A2454_v1.md) |
 | [Yin_R_A2455](Yin_R_A2455_v1.md) | Finite column combinations on tensor powers at a prescribed density | [v1](Yin_R_A2455_v1.md) |
+| [Yin_R_A2456](Yin_R_A2456_v1.md) | Fixed group supports at all prime-power precisions | [v1](Yin_R_A2456_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
