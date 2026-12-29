@@ -93,7 +93,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    This also works for more first directions when their subgroup stays amenable at every limit, in which case there is no common power condition on the second directions.
    [C2343](../claims/Yin_C_A2343_v1.md#decision-reviewed-varying-powers) replaces the common power condition throughout by preservation of the absolute value of each exponent in a conjugacy of powers.
    The normalizing powers can vary without bound, even with both groups finitely generated and torsion-free.
-   Test the remaining cases of three first directions, especially a commuting pair with one free neighbor, and the effect of changes of scale under conjugation by the fixed subgroup.
+   [C2345](../claims/Yin_C_A2345_v1.md#decision-reviewed-two-sides) allows the exponent condition on either side separately for each summand.
+   Conjugations by the first directions and their products can suffice even when the fixed subgroup doubles an exponent.
+   Test three first directions, especially a commuting pair with one free neighbor, and the case where both groups change the scale of a second direction.
    [C2197](../claims/Yin_C_A2197_v1.md#decision-reviewed-common-kernel-determinants) shows that failure of A0002 already gives arbitrarily slow decay of \(tF_B(t)\) on single torsion-free amenable scalar squares with nonzero kernel, where \(F_B(t)\) counts positive singular values below \(e^{-t}\).
    The entire logarithm remains finite because each cut interval has summable cost.
    For the constant coefficient of a scalar kernel projection [C2204](../claims/Yin_C_A2204_v1.md#decision-reviewed-averaged-scalar) under the same hypothesis gives divergence of every positive moment of the absolute logarithm off zero.
