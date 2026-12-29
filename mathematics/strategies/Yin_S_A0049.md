@@ -535,7 +535,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    For approximately treeable quotients [C2453](../claims/Yin_C_A2453_v1.md#decision-reviewed-forest-quotients) removes the minor test when there is a conjugation-invariant height on the kernel.
    This height is also necessary for the determinant sign on the extension.
    The proof transfers finite circuits through marked forests, with the expected cost of each lifted path in (4).
-   For individual finiteness test whether one can control the cost of the displacements actually used in the circuit when the outer action is infinite.
+   [C2456](../claims/Yin_C_A2456_v1.md#decision-reviewed-outer-action-comparison) transfers prices without any dependence on path length from a second extension realizing the prescribed action, provided the corrections in (1) there are free.
+   For a common outer action of the same quotient this gives equal normalized infima after arbitrary finite permutations of copies and center corrections.
+   To use it for individual finiteness test charges for the finite list of multipliers in the split case when the action lifts, allowing all kernel gates for free.
    [C2231](../claims/Yin_C_A2231_v1.md#decision-reviewed-free-and-averaged) computes the free logarithm from that metric and isolates the loss on the full group in positive averages of signed primitive returns.
    Test cancellation in (6) there on the original letters when all weights are positive, allowing the doubling with repeated labels otherwise.
    Individual traces can grow exponentially even in the cyclic example, so a bound on the unaveraged traces would exclude legitimate inputs.
