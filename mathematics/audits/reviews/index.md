@@ -2384,6 +2384,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2407](Yin_R_A2407_v1.md) | The half-rank bound for residual stacks on free factors | [v1](Yin_R_A2407_v1.md) |
 | [Yin_R_A2410](Yin_R_A2410_v1.md) | Independent review of determinant signs from finite subgroup images | [v1](Yin_R_A2410_v1.md) |
 | [Yin_R_A2411](Yin_R_A2411_v1.md) | Independent review of ranks and inverses over polynomial preimages of intervals | [v1](Yin_R_A2411_v1.md) |
+| [Yin_R_A2403](Yin_R_A2403_v1.md#finding) | Matrix summands in the tracial limit of varying rational expressions | [v1](Yin_R_A2403_v1.md) |
+| [Yin_R_A2405](Yin_R_A2405_v1.md#finding) | Diffuseness and the ambient commutant of one additional projection | [v1](Yin_R_A2405_v1.md) |
+| [Yin_R_A2408](Yin_R_A2408_v1.md#finding) | Density of extreme ranks with a prescribed restriction | [v1](Yin_R_A2408_v1.md) |
+| [Yin_R_A2409](Yin_R_A2409_v1.md#finding) | Uniform word estimates and separation of matrix ranks from a factor rank | [v1](Yin_R_A2409_v1.md) |
+| [Yin_R_A2412](Yin_R_A2412_v1.md#finding) | Countable marked algebras as centralizers and extension of Sylvester ranks | [v1](Yin_R_A2412_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

@@ -1464,3 +1464,8 @@ Its [relative linear presentations](../claims/Yin_C_E0007_v1.md#algebraic-realiz
 [C2424](../claims/Yin_C_A2424_v1.md#two-faces-and-their-isolated-extreme-points) identifies the isolated extreme ranks in the two tracial faces and describes the faces left by their removal.
 [C2428](../claims/Yin_C_A2428_v1.md#a-uniform-quotient-with-matrix-units) gives one triangle group for marked quotients recovering all finitely generated rings up to matrix amplification.
 [C2429](../claims/Yin_C_A2429_v1.md#two-distances-and-one-correction) gives simultaneous correction in two distances and identifies the resulting faces in the tracial closures.
+[C2432](../claims/Yin_C_A2432_v1.md#bounded-outputs-of-fixed-expressions) identifies matrix summands after taking bounded outputs of rational operations with varying scalar coefficients.
+[C2435](../claims/Yin_C_A2435_v1.md#testing-diffuseness-in-an-ambient-ultraproduct) tests diffuseness by adjoining a projection of arbitrarily small trace.
+[C2437](../claims/Yin_C_A2437_v1.md#relative-density-criteria) tests density of extreme ranks and of factorial traces while keeping the observations on a prescribed tuple fixed.
+[C2439](../claims/Yin_C_A2439_v1.md#testing-a-word-by-matrix-limits) relates word identities in groups of matrix limits to uniform bounds at prescribed spectral scales.
+[C2441](../claims/Yin_C_A2441_v1.md#a-uniform-centralizer) recovers countable rings as centralizers of two fixed expressions in a quotient of one group ring, with unique extension of all ranks.
