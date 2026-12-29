@@ -350,7 +350,7 @@ The rational-denominator alternatives and the other Tasks retain their own scope
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-conditional-response)
 
 ## Assessment history
 
@@ -371,3 +371,22 @@ The rational-denominator alternatives and the other Tasks retain their own scope
 | dependency | [C2264](Yin_C_A2264_v1.md#decision-reviewed-local-logarithms) | Two-measurement Brown localization and comparison with the earlier unitary-letter logarithm estimates. |
 | dependency | [C2261](Yin_C_A2261_v1.md#decision-reviewed-free-restrictions) | Recovery words and preservation of the subgroup used to test the word-length restriction. |
 | dependency | [C2270](Yin_C_A2270_v1.md#decision-reviewed-spectral-scales) | The injective measurable example and the depth of its logarithmic obstruction. |
+
+### Decision reviewed-conditional-response
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-29T15:02 |
+| status | proved |
+| reason | R9 checked the matrix comparison, the scale selected by the minimizing pair, the nonnormal estimates and sharpness, including the limits on all zero-scale uses. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Matrix inequalities (1)–(8), sharp models, positive-scale comparisons including the nonnormal case, and the precise limitations. |
+| argument | [Argument](#argument) | Matched conditional moments, relative polynomial estimate, integration, recovery of the matrix optimizer, perturbation estimates and all sharpness checks. |
+| dependency | [E8](Yin_C_E0008_v1.md#decision-reviewed-adjoint-choice) | The parent on the full domain, global value, all minimizing pairs, their equation (8) and the response estimate. |
+| dependency | [Kar26 U001](../audits/literature/Kar26/Yin_U001.md#faithful-setting) | Semicircular Dyson equation in the faithful tracial setting, with the sign reversed for the resolvent used here. |
+| dependency | [C2264](Yin_C_A2264_v1.md#decision-reviewed-local-logarithms) | Two-measurement Brown localization and comparison with the earlier unitary-letter logarithm estimates. |
+| dependency | [C2261](Yin_C_A2261_v1.md#decision-reviewed-free-restrictions) | Recovery words and preservation of the subgroup used to test the word-length restriction. |
+| dependency | [C2270](Yin_C_A2270_v1.md#decision-reviewed-spectral-scales) | The injective measurable example and the depth of its logarithmic obstruction. |
+| review | [R9](../audits/reviews/Yin_R_E0009_v1.md#finding) | Independent review of the statement, argument, actual dependencies and scope for the original Task. |
