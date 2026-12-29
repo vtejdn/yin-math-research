@@ -94,6 +94,9 @@ On any finite marking $S$ of $G$, `A0001` ($D_G$ a division ring) is equivalent 
    The subgroup rings need finite resolutions for finitely generated submodules of free modules of finite rank, and the conclusion includes nonabelian free subgroups.
    Even if tensoring fails to preserve exactness, the error dimensions are in the subgroup rank groups because the part outside the subgroups acts through a free module.
    Test whether overlaps on infinite intersections can be separated while keeping those dimensions local.
+   [C2440](../claims/Yin_C_A2440_v1.md#decision-reviewed-root-choices) handles compatible systems whose matrix is built from commuting complex group-ring selfadjoints with small integral polynomial values and independent free letters.
+   The matrix can use generalized inverses.
+   Each scalar test projection has a denominator regular at the trivial character on each block, giving integer ranks on torsion-free groups and entries in the division closure even with torsion.
    For a central denominator [C2183](../claims/Yin_C_A2183_v1.md#decision-reviewed-central-commutators) identifies the trace modulo additive commutators and preserves rank in every torsion-free image where the denominator survives.
    This allows noncentral labels in finite conjugacy classes.
    Test whether one can detect such a denominator in a quotient with integer rank even if no finite-dimensional representation detects it invertibly.

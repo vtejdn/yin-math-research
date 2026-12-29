@@ -152,6 +152,8 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2438](../claims/Yin_C_A2438_v1.md#decision-reviewed-finite-images) gives the sign when infinitely many Gram powers use boundedly many moving cosets of selected subgroups which can be made finite while separating arbitrary finite sets.
    One virtually abelian subgroup also gives a finite test on the original powers with stable first kernel.
    This proves the sign for all integral matrix polynomials in commuting selfadjoint integral matrices when each has a nonconstant real polynomial taking an integral matrix value of norm at most two, even with independent sofic coefficients.
+   [C2440](../claims/Yin_C_A2440_v1.md#decision-reviewed-root-choices) gives uniform power tails with independent free letters and generalized inverses even for commuting bounded selfadjoints with the specified integral polynomial values, over torsion-free groups.
+   The lowest nonzero coefficient in the polynomial of all root choices controls a small nonzero value without knowing the conditional probabilities of the roots.
    [C2399](../claims/Yin_C_A2399_v1.md#decision-reviewed-relative-tails) treats abelian fractions with arbitrary affiliated right coefficients over a subgroup.
    A vanishing lower limit of \(t\,d_T(t)\) forces a finite coset sum whose coefficients use only integral abelian fractions of the subgroup acting on the original coefficients.
    Thus for trace-integrable values one can place the ring of C2396 on one side and abelian fractions of any overgroup on the other, with soficity needed only in the subgroup.
