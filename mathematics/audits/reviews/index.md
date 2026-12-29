@@ -2312,6 +2312,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2334](Yin_R_A2334_v1.md) | Row bounds for the logarithmic determinant with two unrestricted first directions | [v1](Yin_R_A2334_v1.md) |
 | [Yin_R_A2337](Yin_R_A2337_v1.md) | Independent review of determinant prices for a free quotient | [v1](Yin_R_A2337_v1.md) |
 | [Yin_R_A2338](Yin_R_A2338_v1.md) | Independent review of rational scalars from translates of one positive operator | [v1](Yin_R_A2338_v1.md) |
+| [Yin_R_A2333](Yin_R_A2333_v1.md#finding) | Independent review of weight coordinates and normality in C2365 | [v1](Yin_R_A2333_v1.md) |
+| [Yin_R_A2335](Yin_R_A2335_v1.md#finding) | Independent review of derivations and Hochschild cochains on the compact group | [v1](Yin_R_A2335_v1.md) |
+| [Yin_R_A2336](Yin_R_A2336_v1.md#finding) | Independent review of spectral triples from a compact resolvent | [v1](Yin_R_A2336_v1.md) |
+| [Yin_R_A2339](Yin_R_A2339_v1.md#finding) | Independent review of sharp probe sizes and the two square-zero constructions | [v1](Yin_R_A2339_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

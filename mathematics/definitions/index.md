@@ -1414,3 +1414,7 @@ The same verification permits complex and matrix coefficients.
 [C2357](../claims/Yin_C_A2357_v1.md#generated-covers) recovers the minimal generated cover from all normalized probes and [uses just two levels](../claims/Yin_C_A2357_v1.md#two-levels-and-the-two-categories-of-arrows) in the selfadjoint case.
 [C2361](../claims/Yin_C_A2361_v1.md#equations-on-the-compact-group) specifies the functors to ranks, states and traces, and [the threshold integral](../claims/Yin_C_A2361_v1.md#when-a-rank-lies-above-a-trace) tests for a rank coming from a trace.
 [C2363](../claims/Yin_C_A2363_v1.md#separate-and-joint-comparisons) distinguishes separate preservation, extension to the cover and [restriction of scalar valuations](../claims/Yin_C_A2363_v1.md#restricting-valuations-at-scale-one).
+[C2365](../claims/Yin_C_A2365_v1.md#a-closed-coset) gives two descriptions of weights and tests for [normality](../claims/Yin_C_A2365_v1.md#recognizing-the-normal-case).
+[C2366](../claims/Yin_C_A2366_v1.md#a-differential-without-a-choice-of-coefficients) describes differentials by commutators and [cochains with coefficients](../claims/Yin_C_A2366_v1.md#coefficients-and-cochains) by additive families of maps.
+[C2367](../claims/Yin_C_A2367_v1.md#triples-and-bounded-data) recovers spectral triples from a compact resolvent and a two by two order test.
+[C2370](../claims/Yin_C_A2370_v1.md#probes-with-the-product-retained) gives sharp probe sizes and the [square-zero presentations](../claims/Yin_C_A2370_v1.md#banach-and-operator-spaces) of Banach and operator spaces.
