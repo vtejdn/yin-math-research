@@ -920,5 +920,6 @@ Mathematical content, source inspections, finite computation limits and review r
 | [FNT14 unaudited discovery overview](FNT14/readme.md#unaudited-discovery-overview) | Attainment of free group norms on finite dimensional unitary tuples. |
 | [RTW25 unaudited discovery overview](RTW25/readme.md#unaudited-discovery-overview) | Sharp negative moments and the geometric mean of Steinhaus sums. |
 | [PS13b unaudited discovery overview](PS13b/readme.md#unaudited-discovery-overview) | Algebraic minimum cut, transfer rank and network linearization with feedback. |
+| [BKT26 unaudited discovery overview](BKT26/readme.md#unaudited-discovery-overview) | Hypercube graph minors and factorization of permutations of a box. |
 | [Rud59 unaudited discovery overview](Rud59/readme.md#unaudited-discovery-overview) | Convolution idempotents, Fourier support and the coset ring of the dual of a torus. |
 | [HH21b unaudited discovery overview](HH21b/readme.md#unaudited-discovery-overview) | Compact subgroups detected by local compactness of subsemigroups. |
