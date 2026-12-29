@@ -923,3 +923,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [BKT26 unaudited discovery overview](BKT26/readme.md#unaudited-discovery-overview) | Hypercube graph minors and factorization of permutations of a box. |
 | [Rud59 unaudited discovery overview](Rud59/readme.md#unaudited-discovery-overview) | Convolution idempotents, Fourier support and the coset ring of the dual of a torus. |
 | [HH21b unaudited discovery overview](HH21b/readme.md#unaudited-discovery-overview) | Compact subgroups detected by local compactness of subsemigroups. |
+| [Weh98 unaudited discovery overview](Weh98/readme.md#unaudited-discovery-overview) | Interpolation vector spaces of large cardinality and obstructions to ordered group realization. |
+| [Weh06 unaudited discovery overview](Weh06/readme.md#unaudited-discovery-overview) | Free interpolators, dimension monoids of lattices and the free set argument on pairs. |

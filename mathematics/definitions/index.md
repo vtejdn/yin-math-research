@@ -1475,3 +1475,7 @@ Its [relative linear presentations](../claims/Yin_C_E0007_v1.md#algebraic-realiz
 [C2446](../claims/Yin_C_A2446_v1.md#one-list-of-equations) compresses countably many unitaries to two while preserving the joint trace and rank comparisons.
 [C2448](../claims/Yin_C_A2448_v1.md#a-compact-space-with-one-function-and-one-preorder) recovers the group law from three simultaneous observations and proves the arity bound.
 [C2451](../claims/Yin_C_A2451_v1.md#the-base-definition) gives the unified spectrum of a unital ring, [independent structural choices](../claims/Yin_C_A2451_v1.md#independent-choices-on-the-same-space), [normalized observations](../claims/Yin_C_A2451_v1.md#norms-and-normalized-observations) and [the scalar comparisons](../claims/Yin_C_A2451_v1.md#ranks-states-and-traces).
+[C2454](../claims/Yin_C_A2454_v1.md#distances-between-affine-measurements) compares affine measurements on invariant rank and trace spaces and constructs simplices violating a simultaneous distance bound.
+[C2455](../claims/Yin_C_A2455_v1.md#a-single-diagram-over-every-field) realizes a simplex of weight at most \(\aleph_1\) by one diagram of matrix blocks for ranks and traces.
+[C2457](../claims/Yin_C_A2457_v1.md#no-realization-even-by-closed-faces) gives the least weight of a nonrealizable simplex for Sylvester ranks on arbitrary unital rings.
+[C2458](../claims/Yin_C_A2458_v1.md#compatible-exposed-faces) realizes each nonempty metrizable Choquet simplex as matching exposed faces for ranks and traces of two unitaries.

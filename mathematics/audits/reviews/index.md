@@ -2404,6 +2404,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2427](Yin_R_A2427_v1.md) | Independent review of the extension comparison in C2456 | [v1](Yin_R_A2427_v1.md) |
 | [Yin_R_A2430](Yin_R_A2430_v1.md) | Transfer matrices and the loss from completing a block of rows | [v1](Yin_R_A2430_v1.md) |
 | [Yin_R_A2431](Yin_R_A2431_v1.md) | Transfer matrices and logarithmic losses at network cuts | [v1](Yin_R_A2431_v1.md) |
+| [Yin_R_A2424](Yin_R_A2424_v1.md#finding) | Affine distances on rank and trace spaces and the obstruction at large weight | [v1](Yin_R_A2424_v1.md) |
+| [Yin_R_A2426](Yin_R_A2426_v1.md#finding) | Review of simultaneous realizations of rank and trace spaces | [v1](Yin_R_A2426_v1.md) |
+| [Yin_R_A2428](Yin_R_A2428_v1.md#finding) | Independent review of the obstruction to realizing a simplex by Sylvester ranks | [v1](Yin_R_A2428_v1.md) |
+| [Yin_R_A2429](Yin_R_A2429_v1.md#finding) | Common exposed faces for ranks and traces of two unitaries | [v1](Yin_R_A2429_v1.md) |
 | [Yin_R_A2432](Yin_R_A2432_v1.md) | Independent review of rank recovery and logarithmic volume in C2460 | [v1](Yin_R_A2432_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |

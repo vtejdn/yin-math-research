@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | First test whether the same two-point relation forces both the product and the arrows, even for quotients and noncentral inclusions. Then test the analytic specialization before expanding the optional milestones. |
+| disposition | completed |
+| priority | The [unified reconstruction](../claims/Yin_C_A2451_v1.md#statement) and its [full review](../audits/reviews/Yin_R_A2422_v1.md#finding) meet the route's objective. |
 
 ## Feedback and lineage
 
@@ -30,21 +30,10 @@ On 29 December 2026 UTC I chose a test with values in the single circle group.
 Keep the compact group of additive characters, the character evaluating at one and a closed subgroup for each **pair of points**.
 Use the joint orbit closure under one common right multiplier and discard the multipliers.
 A continuous endomorphism moving every pair into its subgroup is a candidate section.
-Graphs of opposite translations should enforce uniqueness of a section from its value at the unit test.
+Graphs of opposite translations enforce uniqueness of a section from its value at the unit test.
 This avoids choosing a restricted family of field or simple quotients, which might erase nilpotents before the recognition question can be asked.
 
-## Tests and decisions
-
-Check whether inclusion of pair orbits under pullback is sufficient for multiplicativity of arbitrary maps of the dual groups.
-Test forgetting the pairing or its handedness, using a field and its additive lookalikes and a finite ring with unequal dimensions of the two annihilators of its radical.
-A failure for full pairs would require testing longer tuples or a different mechanism before considering enrichments.
-
-For the analytic comparison, recover linear functionals from one-parameter subgroups of the same character group.
-Test whether unit-preserving contraction at its own matrix level extracts each matrix state and whether the two-point relation still detects the envelope-preserving arrows.
-Distinguish a norm test without involution from a square inequality using the involution.
-Demand explicit losses under omission of each extra structure and treat generalized order, weights and differential observations as separate tests whose relevance depends on these results.
-
-## What the two tests settled on 29 December 2026 UTC
+## What the tests settled on 29 December 2026 UTC
 
 [C2346](../claims/Yin_C_A2346_v1.md#decision-reviewed-pair-reconstruction) proves that a single preorder on pairs and the unit character suffice for every unital associative ring.
 The converse uses transfer of linear relations in place of a density assumption.
@@ -57,4 +46,20 @@ Their orientations give a bilinear cross product.
 Dimension seven admits such probes and fails associativity.
 The search for a cross product on imaginary octonions led to [Bae02](../audits/literature/Bae02/readme.md) for the classical comparison.
 This test makes it essential to check compatibility of the observed envelopes with the recovered associative product.
-The general question of automatic bilinearity alone remains distinct.
+[C2374](../claims/Yin_C_A2374_v1.md#statement) settles the separate bilinearity question affirmatively.
+[C2376](../claims/Yin_C_A2376_v1.md#statement) obtains associativity and all missing probes from one scalar Cauchy–Schwarz inequality.
+Compare also the parallel [positivity criterion](../claims/Yin_C_A2373_v1.md#statement) and [pointwise product formula](../claims/Yin_C_A2395_v1.md#statement).
+
+[C2448](../claims/Yin_C_A2448_v1.md#statement) gives a shorter choice of primitive data when the additive group must itself be detected.
+Use three observations in place of two.
+The same inclusion of lower sets now forces additivity of arrows as well as multiplicativity of pullbacks.
+The distinction is sharp even on a finite commutative local ring.
+
+For the other structures, the decisive step was to take the unit ball in the dual through a short circle arc.
+Fixing the scalar values inside those sets yields exactly the normalized matrix probes of [C2353](../claims/Yin_C_A2353_v1.md#intrinsic-normalized-tests).
+[C2357](../claims/Yin_C_A2357_v1.md#two-levels-and-the-two-categories-of-arrows) then identifies the two Bloch levels, including the distinction between preserving the probes and preserving the product.
+[C2451](../claims/Yin_C_A2451_v1.md#argument) checks that the algebraic, positive and analytic choices compose and locates the precise restrictions on the scalar functors.
+
+The [comparison of the working milestones](../ledger/Yin_L_A0177_v1.md) records the other uses of the same observations and why some weaker tests fail.
+These calibrations leave no missing premise in the reconstruction argument.
+No further test is required on this route.
