@@ -879,6 +879,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Oza16 unaudited discovery overview](Oza16/readme.md#unaudited-discovery-overview) | Kazhdan's property (T), order units in augmentation ideals and finite sums of hermitian squares. |
 | [Oza16/Yin_U001](Oza16/Yin_U001.md#oza16-u001) | Rational squares for a normalized group Laplacian with a strict gap in the full group algebra. |
 | [Sun17 unaudited discovery overview](Sun17/readme.md#unaudited-discovery-overview) | Four squares with additional perfect power conditions. |
+| [CL15 unaudited discovery overview](CL15/readme.md#unaudited-discovery-overview) | Summable homoclinic points, independence and strict determinants over amenable groups. |
+| [Hay17 unaudited discovery overview](Hay17/readme.md#unaudited-discovery-overview) | Independence tuples and strict determinants for boundedly invertible matrices over sofic groups. |
+| [Hay21 unaudited discovery overview](Hay21/readme.md#unaudited-discovery-overview) | Square summable homoclinic points, weak containment and entropy in the presence. |
 | [DK25 unaudited discovery overview](DK25/readme.md#unaudited-discovery-overview) | Noncommutative convex sets across infinite cardinalities, operator-system duality, continuous nc functions $C(K)\simeq C^*_{\max}(A(K))$ modeled on Takesaki--Bichteler duality, multivalued convex envelopes, and nc Choquet--Bishop--de Leeuw theorems. |
 | [KS22 unaudited discovery overview](KS22/readme.md#unaudited-discovery-overview) | Noncommutative Choquet simplices, spectral topology on irreducible points, and the nc Bauer-simplex characterization of nc state spaces of unital $C^*$-algebras. |
 | [KKM23 unaudited discovery overview](KKM23/readme.md#unaudited-discovery-overview) | Pointed compact nc convex sets, nonunital operator-system duality, maximal and minimal $C^*$-covers on nc quasistate spaces, and the pointed nc Bauer-simplex characterization of general $C^*$-algebras. |
