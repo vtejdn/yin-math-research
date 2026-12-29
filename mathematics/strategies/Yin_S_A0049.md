@@ -268,7 +268,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    The shifted logarithm after removing the free zero mass approaches the free value at a power rate for every fixed pattern, even with arbitrary exponents.
    To find a prescribed large loss one must therefore allow complexity to grow or test smaller scales.
    [C2263](../claims/Yin_C_A2263_v1.md#decision-reviewed-finite-freeness) bounds the excess zero mass by the number of input and auxiliary coordinates divided by \(1+\lfloor m_j/8\rfloor\), uniformly even for arbitrary bounded functions of the individual letters.
-   Test whether the same short centered products locate the logarithm loss after this rank comparison.
+   [C2264](../claims/Yin_C_A2264_v1.md#decision-reviewed-local-logarithms) gives an upper error \(O(1/m_j)\) and a lower error \(O((1+\log^+(1/s))/m_j)\) at shift \(s\) for each fixed format with bounded coefficient norm sum, even for arbitrary unitary functions of the individual letters.
+   For a fixed loss in the power patterns of C2261 one must therefore reach \(s\le e^{-c m_j}\) for some \(c>0\).
+   Test the remaining logarithmic integral of the Brown measure on the disk of radius \(1/N\) about \(1\) in C2264 (2), allowing the base to contain an arbitrary torsion-free group algebra.
    Check which substitutions preserve a nonzero fixed translation while killing the other word.
    Test the remaining pairs for such orders, including affine actions as in (1) there, before seeking a singular target.
    [C2240](../claims/Yin_C_A2240_v1.md#decision-reviewed-logarithm-shifts) gives the circuit comparison with a sharp general logarithmic shift of order \(N^{-2}\) under a height test on words through length \(4N\).
