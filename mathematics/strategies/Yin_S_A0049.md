@@ -274,7 +274,11 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2249](../claims/Yin_C_A2249_v1.md#decision-reviewed-one-guard) requires only the guard \(f(1-f)\xi\) on the first input in the presence of the second interval equation.
    It gives nonnegative logarithm and \(O(t^{1/8})\) small spectrum on the Gram matrix even for a feedback contraction mixing the coordinates in (7).
    With the endpoint guard in the periodic marker, its two-call system has a uniform \(O(t^{1/3})\) bound before taking the Gram matrix.
-   Seek divergence only after removing or changing the remaining guards, taking account of the two kinds of feedback in (1) there.
+   [C2288](../claims/Yin_C_A2288_v1.md#decision-reviewed-unguarded-return) removes that guard when the return or the forward shift commutes with the marker.
+   The realized matrix has a uniform logarithmic lower bound and small spectrum \(O(t^{1/4})\), sharp for two arbitrary Haar shifts.
+   For a power return \(V^l\) the logarithm always equals that of \(X^*(\sum_{j=1}^{l-1}V^{-j})X-Y^*Y\).
+   Already at \(l=2\) the latter can have a kernel under just the three Haar marginals.
+   Set aside the commuting periodic test and examine only mechanisms using the regular trace when the marker fails to commute with \(V^l\), or interval systems with the remaining guard removed or changed.
    Even without the guards, [C2214](../claims/Yin_C_A2214_v1.md#decision-reviewed-marker-cost) excludes replacing those two elements by infinite-order elements of common height one with infinite-order quotient inside a vertex group.
    The integral interval equations alone then have nonnegative full logarithm even with no global real character.
    [C2232](../claims/Yin_C_A2232_v1.md#decision-reviewed-correlated-cost) gives the sharp cost for correlated equivariant substitutions with the stated coefficient commutations.
