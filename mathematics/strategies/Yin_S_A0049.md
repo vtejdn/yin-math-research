@@ -135,6 +135,7 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    For every fixed \(R\ge3\), at sufficiently large \(q\) a positive proportion of the sites must lie in disjoint induced subgraphs of sizes \(R\le h<KR\), each connected after any one vertex deletion and having at least \(h-1+(h-2)/(K-2)\) edges.
    The coverage and \(K\) are independent of \(R\).
    This leaves dense interactions and the cost of computing the residual open.
+   [D151](../drafts/Yin_D_A0151.md#local-order) tests a separate scaling inside each member to put ordinary acyclic circuit terms within reach of the incidence estimate.
    [C2328](../claims/Yin_C_A2328_v1.md#decision-reviewed-coefficient-lattices) gives a modulus bound by replacing the coefficient lattice of all products of two geometric sums in the test by bounded generators.
    Even on a deficient square of identity augmentation in C2013, modulo \(b^a\) one fixed row of the multiplier needs at least \(c a^{1/3}\) such products of arbitrary lengths.
    For the divided residual itself, the following steps extend the single cyclic function result of [C764](../claims/Yin_C_A0764_v1.md#decision-reviewed-cyclic-functions) to several commuting inverse differences in one product.
