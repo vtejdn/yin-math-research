@@ -456,6 +456,10 @@ Test simultaneous use of the same multiplication table at different cosets, keep
    On torsion-free groups the rank attains the largest value over all scalar replacements in extensions.
    Finite subgroups give the exact correction on other groups.
    If a common scalar shift makes the two ranks sum to at most one, the logarithmic singular functions of the difference and the shifted direct sum have absolute integral distance at most \(4\log 2\).
+   [C2625](../claims/Yin_C_A2625_v1.md#decision-reviewed-orbit-dimensions) extends the rank comparison through width five when both intersection dimensions are integers.
+   Width six already admits a strict difference with integral intersection dimensions.
+   [C2626](../claims/Yin_C_A2626_v1.md#decision-reviewed-phase-scalar) shows that a difference through width five even for arbitrary operator projections would force a scalar group-ring nullity strictly between zero and one half and thus a torsion-free integral divergence.
+   This leaves open a lower bound for the repeated phase logarithm even at common full rank.
    [C2471](../claims/Yin_C_A2471_v1.md#decision-reviewed-free-products) gives a sharp comparison with every coupling in arbitrary width.
    For products free over a common tracial algebra the leading logarithms differ from the infimum over intermediate metrics by at most one binary entropy term per interface.
    A single free letter repeated across all coordinates works for two matrices over any group.
