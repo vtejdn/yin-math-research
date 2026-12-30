@@ -211,7 +211,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    With integral input the atoms are algebraic integers, and in the presence of a continuous part the reciprocal leading coefficient must be integral.
    [C2500](../claims/Yin_C_A2500_v1.md#decision-reviewed-periodic-paths) gives such polynomial values blockwise for real monic polynomials of degree \(d\) with norm below \(\sqrt{2+\sqrt{65}/4}\) when no shortest-walk sum at distances \(d,2d\) vanishes on an infinite component.
    The infinite components then have periodic diagonals on two-sided lines, and every commuting group matrix respects their partition by discriminant.
-   Test whether one long geodesic with nonzero contributions at intervals of length \(d\) suffices to obtain a common integral polynomial.
+   [C2503](../claims/Yin_C_A2503_v1.md#decision-reviewed-diameter) allows integral polynomial values of norm below \(2.019\) or spectral diameter below \(4.019\), without restrictions on shortest walks.
+   For an integral value of infinite spectrum the only diameters below \(4.019\) are four and twice the spectral radius of the tree with arms of lengths \(1,2,6\).
+   The coordinate projection onto the point subspace includes every exceptional finite component.
+   Test whether one long geodesic with nonzero contributions at intervals of length \(d\) suffices to obtain a common integral polynomial from a real monic one.
    [C2449](../claims/Yin_C_A2449_v1.md#decision-reviewed-random-rows) estimates all regularized logarithms after independently combining a block of rows at each group element.
    It suffices to optimize one positive weight per block on the original group.
    Finiteness is equivalent to finiteness for the deterministic stacks minimizing the rank formula.
