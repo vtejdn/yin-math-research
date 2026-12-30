@@ -14,9 +14,9 @@ We denote by $S_2(\cA)$ the set of all \emph{unital $2$-positive} complex-linear
  \Phi_2(A):=\begin{pmatrix}\Phi(a_{11})&\Phi(a_{12})\\\Phi(a_{21})&\Phi(a_{22})\end{pmatrix}\in M_4(\C)_+
  \qquad\text{for all }A=(a_{ij})_{i,j=1}^2\in M_2(\cA)_+.
 \]
-For each $\Phi\in S_2(\cA)$ and $\rho\in B^3$, we define a linear functional $\gamma_\Phi(\rho)\colon\cA\rightarrow\C$ by $\gamma_\Phi(\rho)(a):=\Tr_2(\rho\,\Phi(a))$ ($a\in\cA$), and we set
+For each $\Phi\in S_2(\cA)$ and $\rho\in B^3$, we define a linear functional $\Theta_\Phi(\rho)\colon\cA\rightarrow\C$ by $\Theta_\Phi(\rho)(a):=\Tr_2(\rho\,\Phi(a))$ ($a\in\cA$), and we set
 \begin{equation}\label{eq:canonical-bloch-probes}
- \cG(\cA):=\bigl\{\gamma_\Phi\;\big|\;\Phi\in S_2(\cA)\bigr\}.
+ \cG(\cA):=\bigl\{\Theta_\Phi\;\big|\;\Phi\in S_2(\cA)\bigr\}.
 \end{equation}
 We also define the evaluation map $\Gamma\colon\cA\rightarrow\Aff(S(\cA))$ by $\Gamma(a)(\varphi):=\varphi(a)$ ($a\in\cA$, $\varphi\in S(\cA)$).
 \end{definition}
@@ -26,21 +26,21 @@ We first verify that $(S(\cA),\cG(\cA))$ fits into the setting of Section~\ref{s
 
 \begin{lemma}\label{lem:cstar-probes-basic}
 Let $\cA$ be a unital $C^*$-algebra.
-Then $S(\cA)$ is a compact convex space, every $\Phi\in S_2(\cA)$ defines a continuous affine map $\gamma_\Phi\in\Aff(B^3,S(\cA))$ satisfying
+Then $S(\cA)$ is a compact convex space, every $\Phi\in S_2(\cA)$ defines a continuous affine map $\Theta_\Phi\in\Aff(B^3,S(\cA))$ satisfying
 \begin{equation}\label{eq:probe-pullback-is-phi}
- \gamma_\Phi^\#(\Gamma(a))=\Phi(a)
+ \Theta_\Phi^\#(\Gamma(a))=\Phi(a)
  \qquad(a\in\cA),
 \end{equation}
-and $\cG(\cA)$ is unitarily invariant and contains every constant map $\gamma_\varphi$ ($\varphi\in S(\cA)$).
+and $\cG(\cA)$ is unitarily invariant and contains every constant map $\Theta_\varphi$ ($\varphi\in S(\cA)$).
 \end{lemma}
 
 \begin{proof}
 By \cite[Proposition~VIII.5.15]{Con90}, $S(\cA)$ is a non-empty weak$^*$-compact convex subset of $\cA^*$, hence a compact convex space.
 Let $\Phi\in S_2(\cA)$.
 For any $a\in\cA_+$, the diagonal matrix $\operatorname{diag}(a,0)$ belongs to $M_2(\cA)_+$, so $\Phi_2(\operatorname{diag}(a,0))=\operatorname{diag}(\Phi(a),0)\in M_4(\C)_+$ and thus $\Phi(a)\in M_2(\C)_+$.
-Hence for every $\rho\in B^3$, we have $\gamma_\Phi(\rho)(a)=\Tr_2(\rho^{1/2}\Phi(a)\rho^{1/2})\ge 0$ and $\gamma_\Phi(\rho)(1)=\Tr_2(\rho)=1$, so $\gamma_\Phi(\rho)\in S(\cA)$.
-Since $\rho\mapsto\Tr_2(\rho\,\Phi(a))$ is continuous and affine on $B^3$ for each $a\in\cA$, it follows that $\gamma_\Phi\in\Aff(B^3,S(\cA))$, and Lemma~\ref{lem:bloch-pullback} yields \eqref{eq:probe-pullback-is-phi}.
-Moreover, for every $U\in U(2)$, the map $\Phi_U(a):=U^*\Phi(a)U$ ($a\in\cA$) satisfies $\Phi_U(1)=I_2$ and $(\Phi_U)_2(A)=\operatorname{diag}(U,U)^*\Phi_2(A)\operatorname{diag}(U,U)\in M_4(\C)_+$ for all $A\in M_2(\cA)_+$, so $\Phi_U\in S_2(\cA)$ and $(\gamma_\Phi)_U=\gamma_{\Phi_U}\in\cG(\cA)$, showing that $\cG(\cA)$ is unitarily invariant.
+Hence for every $\rho\in B^3$, we have $\Theta_\Phi(\rho)(a)=\Tr_2(\rho^{1/2}\Phi(a)\rho^{1/2})\ge 0$ and $\Theta_\Phi(\rho)(1)=\Tr_2(\rho)=1$, so $\Theta_\Phi(\rho)\in S(\cA)$.
+Since $\rho\mapsto\Tr_2(\rho\,\Phi(a))$ is continuous and affine on $B^3$ for each $a\in\cA$, it follows that $\Theta_\Phi\in\Aff(B^3,S(\cA))$, and Lemma~\ref{lem:bloch-pullback} yields \eqref{eq:probe-pullback-is-phi}.
+Moreover, for every $U\in U(2)$, the map $\Phi_U(a):=U^*\Phi(a)U$ ($a\in\cA$) satisfies $\Phi_U(1)=I_2$ and $(\Phi_U)_2(A)=\operatorname{diag}(U,U)^*\Phi_2(A)\operatorname{diag}(U,U)\in M_4(\C)_+$ for all $A\in M_2(\cA)_+$, so $\Phi_U\in S_2(\cA)$ and $(\Theta_\Phi)_U=\Theta_{\Phi_U}\in\cG(\cA)$, showing that $\cG(\cA)$ is unitarily invariant.
 
 Finally, for any state $\varphi\in S(\cA)$, define $\Phi_\varphi\colon\cA\rightarrow M_2(\C)$ by $\Phi_\varphi(a):=\varphi(a)I_2$.
 Then $\Phi_\varphi(1)=I_2$, and for any $D=(d_{pq})_{p,q=1}^2\in M_2(\cA)$ and any vector $\xi=(u_{1,1},u_{1,2},u_{2,1},u_{2,2})^{\mathsf{T}}\in\C^4$,
@@ -49,7 +49,7 @@ Then $\Phi_\varphi(1)=I_2$, and for any $D=(d_{pq})_{p,q=1}^2\in M_2(\cA)$ and a
  =\sum_{r=1}^2\sum_{k=1}^2\varphi\Biggl(\biggl(\sum_{q=1}^2 d_{rq}u_{q,k}\biggr)^*\biggl(\sum_{q=1}^2 d_{rq}u_{q,k}\biggr)\Biggr)\ge 0,
 \]
 so $\Phi_\varphi\in S_2(\cA)$.
-Since $\gamma_{\Phi_\varphi}(\rho)(a)=\Tr_2(\rho\,\varphi(a)I_2)=\varphi(a)$ for all $\rho\in B^3$ and $a\in\cA$, we have $\gamma_\varphi=\gamma_{\Phi_\varphi}\in\cG(\cA)$.
+Since $\Theta_{\Phi_\varphi}(\rho)(a)=\Tr_2(\rho\,\varphi(a)I_2)=\varphi(a)$ for all $\rho\in B^3$ and $a\in\cA$, we have $\Theta_\varphi=\Theta_{\Phi_\varphi}\in\cG(\cA)$.
 \end{proof}
 
 Next, we record Kadison's affine function representation \cite{Kad51} in the complexified form needed here.
@@ -106,12 +106,12 @@ Evaluating this $4\times 4$ positive matrix on $\binom{-\Phi(x)u}{u}\in\C^4$ for
 which yields Choi's $2$-positive operator Schwarz inequality $\Phi(x^*x)\ge\Phi(x)^*\Phi(x)$ \cite{Cho74} (see also \cite[Chapter~3, Exercise~3.4]{Pau02}).
 
 Now fix $a\in\cA$ and $\varphi\in S(\cA)$.
-For every $\gamma_\Phi\in\cG(\cA)$ ($\Phi\in S_2(\cA)$) satisfying $\gamma_\Phi(e_1 e_1^*)=\varphi$, \eqref{eq:probe-pullback-is-phi} and $\Phi(a^*a)\ge\Phi(a)^*\Phi(a)$ tested on $e_1$ give
+For every $\Theta_\Phi\in\cG(\cA)$ ($\Phi\in S_2(\cA)$) satisfying $\Theta_\Phi(e_1 e_1^*)=\varphi$, \eqref{eq:probe-pullback-is-phi} and $\Phi(a^*a)\ge\Phi(a)^*\Phi(a)$ tested on $e_1$ give
 \[
- \bigl\|\gamma_\Phi^\#(\Gamma(a))e_1\bigr\|_2^2
+ \bigl\|\Theta_\Phi^\#(\Gamma(a))e_1\bigr\|_2^2
  =e_1^*\Phi(a)^*\Phi(a)e_1
  \le e_1^*\Phi(a^*a)e_1
- =\gamma_\Phi(e_1 e_1^*)(a^*a)
+ =\Theta_\Phi(e_1 e_1^*)(a^*a)
  =\varphi(a^*a).
 \]
 To show that this upper bound is attained, consider the positive semidefinite sesquilinear form $[x,y]_\varphi:=\varphi(x^*y)$ on $\cA$ \cite[Proposition~VIII.5.11]{Con90}, which satisfies $[1,1]_\varphi=1$.
@@ -119,7 +119,7 @@ Put $\alpha:=\varphi(a)=[1,a]_\varphi$ and $y_0:=a-\alpha 1$, so that $[1,y_0]_\
 \[
  \beta:=[y_0,y_0]_\varphi^{1/2}=\bigl(\varphi(a^*a)-|\varphi(a)|^2\bigr)^{1/2}\ge 0.
 \]
-If $\beta=0$, the constant map $\gamma_\varphi\in\cG(\cA)$ (Lemma~\ref{lem:cstar-probes-basic}) satisfies $\gamma_\varphi(e_1 e_1^*)=\varphi$ and $\|\gamma_\varphi^\#(\Gamma(a))e_1\|_2^2=|\alpha|^2=\varphi(a^*a)$.
+If $\beta=0$, the constant map $\Theta_\varphi\in\cG(\cA)$ (Lemma~\ref{lem:cstar-probes-basic}) satisfies $\Theta_\varphi(e_1 e_1^*)=\varphi$ and $\|\Theta_\varphi^\#(\Gamma(a))e_1\|_2^2=|\alpha|^2=\varphi(a^*a)$.
 If $\beta>0$, set $x_1:=1$ and $x_2:=\beta^{-1}y_0$, so $[x_i,x_j]_\varphi=\delta_{ij}$ ($i,j\in\{1,2\}$) and $a=\alpha x_1+\beta x_2$, and define $\Phi\colon\cA\rightarrow M_2(\C)$ by
 \[
  \Phi(b):=\bigl(\varphi(x_i^*bx_j)\bigr)_{i,j=1}^2
@@ -130,8 +130,8 @@ Then $\Phi(1)=([x_i,x_j]_\varphi)_{i,j=1}^2=I_2$, and for every $D=(d_{pq})_{p,q
  \xi^*\Phi_2(D^*D)\xi
  =\sum_{r=1}^2\varphi\Biggl(\biggl(\sum_{q,j=1}^2 d_{rq}x_j u_{q,j}\biggr)^*\biggl(\sum_{q,j=1}^2 d_{rq}x_j u_{q,j}\biggr)\Biggr)\ge 0,
 \]
-so $\Phi\in S_2(\cA)$ and $\gamma_\Phi\in\cG(\cA)$.
-Moreover, $\gamma_\Phi(e_1 e_1^*)(b)=e_1^*\Phi(b)e_1=\varphi(b)$ for all $b\in\cA$, so $\gamma_\Phi(e_1 e_1^*)=\varphi$, and $\gamma_\Phi^\#(\Gamma(a))e_1=\Phi(a)e_1=\binom{\alpha}{\beta}$, attaining $\|\gamma_\Phi^\#(\Gamma(a))e_1\|_2^2=|\alpha|^2+\beta^2=\varphi(a^*a)$.
+so $\Phi\in S_2(\cA)$ and $\Theta_\Phi\in\cG(\cA)$.
+Moreover, $\Theta_\Phi(e_1 e_1^*)(b)=e_1^*\Phi(b)e_1=\varphi(b)$ for all $b\in\cA$, so $\Theta_\Phi(e_1 e_1^*)=\varphi$, and $\Theta_\Phi^\#(\Gamma(a))e_1=\Phi(a)e_1=\binom{\alpha}{\beta}$, attaining $\|\Theta_\Phi^\#(\Gamma(a))e_1\|_2^2=|\alpha|^2+\beta^2=\varphi(a^*a)$.
 Thus the supremum defining $\cQ_{\cG(\cA)}(\Gamma(a))(\varphi)$ is attained at every $\varphi\in S(\cA)$ and $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)\in\Aff_{\R}(S(\cA))$.
 Since $\Gamma\colon\cA\rightarrow\Aff(S(\cA))$ is surjective by Lemma~\ref{lem:kadison-surjectivity}, the supremum defining $\cQ_{\cG(\cA)}(f)(\varphi)$ is attained at every $\varphi\in S(\cA)$ and $\cQ_{\cG(\cA)}(f)\in\Aff_{\R}(S(\cA))$ for every $f\in\Aff(S(\cA))$.
 
@@ -147,7 +147,7 @@ Using linearity and involution-preservation of $\Gamma$ together with $\cQ_{\cG(
  =\frac{1}{4}\sum_{k=0}^3\mathrm{i}^k\,\Gamma\bigl((b+\mathrm{i}^k a^*)^*(b+\mathrm{i}^k a^*)\bigr)
  =\Gamma(ab).
 \]
-Furthermore, let $f=\Gamma(a)$ and $g=\Gamma(b)$ ($a,b\in\cA$), let $\varphi\in S(\cA)$, and let $\gamma=\gamma_\Phi\in\cG(\cA)$ ($\Phi\in S_2(\cA)$) satisfy $\gamma(e_1 e_1^*)=\varphi$ and $\|\gamma^\#(g)e_1\|_2^2=\cQ_{\cG(\cA)}(g)(\varphi)=\varphi(b^*b)$.
+Furthermore, let $f=\Gamma(a)$ and $g=\Gamma(b)$ ($a,b\in\cA$), let $\varphi\in S(\cA)$, and let $\Theta=\Theta_\Phi\in\cG(\cA)$ ($\Phi\in S_2(\cA)$) satisfy $\Theta(e_1 e_1^*)=\varphi$ and $\|\Theta^\#(g)e_1\|_2^2=\cQ_{\cG(\cA)}(g)(\varphi)=\varphi(b^*b)$.
 For every $t\in\C$, applying Choi's inequality $D(w):=\Phi(w^*w)-\Phi(w)^*\Phi(w)\ge 0$ to $w=b+ta^*$ and noting that $e_1^*D(b)e_1=\varphi(b^*b)-\|\Phi(b)e_1\|_2^2=0$ yields
 \[
  0\le e_1^*D(b+ta^*)e_1
@@ -159,7 +159,7 @@ Taking complex conjugates and expanding along $\{e_1,e_2\}$ gives
  (f\star g)(\varphi)
  =\varphi(ab)
  =e_1^*\Phi(a)\Phi(b)e_1
- =f(\varphi)\,g(\varphi)+\bigl(e_1^*\gamma^\#(f)e_2\bigr)\bigl(e_2^*\gamma^\#(g)e_1\bigr),
+ =f(\varphi)\,g(\varphi)+\bigl(e_1^*\Theta^\#(f)e_2\bigr)\bigl(e_2^*\Theta^\#(g)e_1\bigr),
 \]
 proving \eqref{eq:intro-single-probe-product}.
 Finally, combining Proposition~\ref{prop:probe-norm-and-envelope}(ii) with Lemma~\ref{lem:kadison-surjectivity} (applied to $a^*a\in\cA_{\mathrm{sa}}$) gives
@@ -174,7 +174,7 @@ Thus $\Gamma\colon\cA\rightarrow(\Aff(S(\cA)),+,\star,*,\|\cdot\|_{\cG(\cA)})$ i
 \end{proof}
 
 \begin{remark}[Localization of the multiplicative domain]\label{rem:multiplicative-domain}
-In the proof of \eqref{eq:intro-single-probe-product}, any $\gamma_\Phi\in\cG(\cA)$ ($\Phi\in S_2(\cA)$) attaining $\cQ_{\cG(\cA)}(\Gamma(b))(\varphi)$ with $\gamma_\Phi(e_1 e_1^*)=\varphi$ satisfies $e_1^*(\Phi(b^*b)-\Phi(b)^*\Phi(b))e_1=0$.
+In the proof of \eqref{eq:intro-single-probe-product}, any $\Theta_\Phi\in\cG(\cA)$ ($\Phi\in S_2(\cA)$) attaining $\cQ_{\cG(\cA)}(\Gamma(b))(\varphi)$ with $\Theta_\Phi(e_1 e_1^*)=\varphi$ satisfies $e_1^*(\Phi(b^*b)-\Phi(b)^*\Phi(b))e_1=0$.
 This is a single-vector localization of Choi's multiplicative-domain criterion \cite{Cho74} (see \cite[Theorem~3.18]{Pau02}): without requiring the matrix equality $\Phi(b^*b)=\Phi(b)^*\Phi(b)$ on all of $\C^2$, vanishing at $e_1$ already forces $e_1^*\Phi(ab)e_1=e_1^*\Phi(a)\Phi(b)e_1$ for every $a\in\cA$.
 Likewise, the norm identity $\|\Gamma(a)\|_{\cG(\cA)}=\|a\|$ reflects the fact that $2\times 2$ compressions suffice to compute the operator norm, while pairing $\cG(\cA)$ with the pointwise functional $\cQ_{\cG(\cA)}$ upgrades these two-dimensional compressions to a recovery of $a\mapsto a^*a$ and the full product on $\Aff(S(\cA))$.
 \end{remark}
@@ -241,7 +241,7 @@ Finally, since $\Gamma(a)(\delta_\chi)=a(\chi)$, restriction $f\mapsto f|_X$ cor
 Theorem~\ref{thm:main} and Corollary~\ref{cor:commutative-case} can be compared along three axes with existing convex-geometric approaches to unital $C^*$-algebras.
 \begin{enumerate}
 \item \emph{Level-two operator system structures.}
-Under the correspondence $\Phi\mapsto\gamma_\Phi$, the family $\cG(\cA)$ is the level-$2$ matrix state space $S_2(\cA)$ of $\cA$ \cite{EW97,WW99}.
+Under the correspondence $\Phi\mapsto\Theta_\Phi$, the family $\cG(\cA)$ is the level-$2$ matrix state space $S_2(\cA)$ of $\cA$ \cite{EW97,WW99}.
 Xhabli \cite{Xha11} studied minimal and maximal matrix-order structures determined by $k$-positive maps into $M_k(\C)$ (in particular at $k=2$), capturing linear matrix-order properties.
 Here, adjoining the quadratic functional $\cQ_{\cG(\cA)}$ on $\Aff(S(\cA))$ and polarizing recovers not only the linear $2$-positive order and $C^*$-norm, but also the associative multiplication.
 \item \emph{Noncommutative Choquet theory and Bauer simplices.}
@@ -250,6 +250,6 @@ For a given unital $C^*$-algebra $\cA$, Theorem~\ref{thm:main} shows that to rec
 In the commutative case, Corollary~\ref{cor:commutative-case}\textup{(v)} reduces $\cQ_{\cG(\cA)}(f)$ to the classical least continuous affine majorant of $|f|^2$ on the Bauer simplex $S(\cA)$ \cite{Alf71}.
 \item \emph{Orientations of $3$-balls in state spaces.}
 Alfsen and Shultz \cite{AS01} distinguish $\cA$ from its opposite algebra and reconstruct the $C^*$-product on $S(\cA)$ via globally consistent orientations on facial $3$-balls together with Jordan-algebraic compressors.
-In Theorem~\ref{thm:main}, the maps $\gamma\in\cG(\cA)$ are arbitrary continuous affine probes $B^3\rightarrow S(\cA)$ induced by unital $2$-positive maps rather than facial embeddings, and $2$-positivity automatically fixes the orientation (excluding the transpose map on $M_2(\C)$) while yielding explicit pointwise formulas for $a^*a$ and $ab$ at both pure and mixed states.
+In Theorem~\ref{thm:main}, the maps $\Theta\in\cG(\cA)$ are arbitrary continuous affine probes $B^3\rightarrow S(\cA)$ induced by unital $2$-positive maps rather than facial embeddings, and $2$-positivity automatically fixes the orientation (excluding the transpose map on $M_2(\C)$) while yielding explicit pointwise formulas for $a^*a$ and $ab$ at both pure and mixed states.
 \end{enumerate}
 \end{remark}
