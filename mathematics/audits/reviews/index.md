@@ -2502,6 +2502,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2523](Yin_R_A2523_v1.md) | Independent review of upper singular bands and translates in a scalar transfer | [v1](Yin_R_A2523_v1.md) |
 | [Yin_R_A2524](Yin_R_A2524_v1.md) | Independent review of the integer estimate for a separated band of a signed kernel | [v1](Yin_R_A2524_v1.md) |
 | [Yin_R_A2525](Yin_R_A2525_v1.md) | Independent review of the cubic band and divisibility of matrix size | [v1](Yin_R_A2525_v1.md) |
+| [Yin_R_A2526](Yin_R_A2526_v1.md) | Independent review of nearly parallel translates and an obstruction at the small singular values | [v1](Yin_R_A2526_v1.md) |
+| [Yin_R_A2527](Yin_R_A2527_v1.md) | Independent review of uniform separation of translates on wreath products | [v1](Yin_R_A2527_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
