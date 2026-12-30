@@ -2447,6 +2447,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2468](Yin_R_A2468_v1.md) | Exact low spectra and the tests for actual and limiting nullities | [v1](Yin_R_A2468_v1.md) |
 | [Yin_R_A2469](Yin_R_A2469_v1.md) | Independent review of the positive singular mass forced by a pencil rank drop | [v1](Yin_R_A2469_v1.md) |
 | [Yin_R_A2470](Yin_R_A2470_v1.md) | Relative maximality of regular rank over iterated graph quotients | [v1](Yin_R_A2470_v1.md) |
+| [Yin_R_A2471](Yin_R_A2471_v1.md) | Independent review of mixed rank limits and the integral approximation criterion | [v1](Yin_R_A2471_v1.md) |
 | [Yin_R_A2472](Yin_R_A2472_v1.md) | Independent review of the joint branch weights and the one-variable law | [v1](Yin_R_A2472_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |

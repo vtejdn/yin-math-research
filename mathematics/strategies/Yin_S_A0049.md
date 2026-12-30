@@ -111,7 +111,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    A bounded limit then gives a nonzero trace-class commutator cycle for each sufficiently long chain.
    [C2497](../claims/Yin_C_A2497_v1.md#decision-reviewed-relative-maximality) forces mixed rank convergence for a fixed regular copy of \(G\) tensored with unitary approximations to \(H\in\mathcal R\) with regular trace limit and vanishing ranks of relator differences, when \(d(G\times H)<\infty\).
    This follows from relative maximality of regular rank over normal subgroups with quotient in \(\mathcal R\), using finite rank denominators on the total group.
-   Test whether one can detect such group algebras inside the rank closure of a scalar limit without prescribed unitary lifts.
+   [C2499](../claims/Yin_C_A2499_v1.md#decision-reviewed-mixed-rank-limits) proves convergence of all separate complex ranks at each tracial limit under a bound on mean logarithmic volume of the integral coefficient matrices.
+   The mixed ultralimit rank on the tensor product of the rank closures dominates the spatial rank and is multiplicative on elementary tensors of matrices.
+   Agreement on two star subalgebras passes to the rank closures of their regular closures, and agreement holds when one factor is commutative.
+   Test whether the scalar limit can be built from such algebras and regular group representations without prescribed unitary lifts.
    [C2328](../claims/Yin_C_A2328_v1.md#decision-reviewed-coefficient-lattices) gives a modulus bound by replacing the coefficient lattice of all products of two geometric sums in the test by bounded generators.
    Even on a deficient square of identity augmentation in C2013, modulo \(b^a\) one fixed row of the multiplier needs at least \(c a^{1/3}\) such products of arbitrary lengths.
    For the divided residual itself, the following steps extend the single cyclic function result of [C764](../claims/Yin_C_A0764_v1.md#decision-reviewed-cyclic-functions) to several commuting inverse differences in one product.
