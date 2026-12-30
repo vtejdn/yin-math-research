@@ -120,8 +120,17 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    A bounded additive error above the logarithm of the energy at one column is equivalent to the corresponding original bound.
    [C2560](../claims/Yin_C_A2560_v1.md#decision-reviewed-polynomial-model) shows why even an arbitrarily slow unbounded additive error is insufficient in the model with an extra real variable.
    The model permits arbitrary translations from the stated groups but its group unitaries do not span the full integral algebra.
-   Test the missing use of a complete group basis and the inverse rounding conditions in C2559 (2)–(3) on actual groups.
-   In particular distinguish the trace Hilbert error from the logarithmic error, and retain the need to bound the energy of the rounded product.
+   [C2561](../claims/Yin_C_A2561_v1.md#decision-reviewed-rounding) forces the trace square rounding cost in C2559 (3) arbitrarily high with a scalar on the two-dimensional torus, even allowing every right coisometry and every real dilation at least one.
+   It can be added to any positive boundedly invertible input with one extra coordinate, preserving its augmentation up to an identity summand and adding at most \(\log17\) to its logarithm.
+   Set aside a bound on this error alone.
+   The logarithmic error in C2559 (2) still needs a simultaneous bound on the product energy.
+   For the full group basis, [C2563](../claims/Yin_C_A2563_v1.md#decision-reviewed-forests) reduces arbitrary inputs on the same torsion-free group to order at most the excess of the summed second moment over twice the nonatomic mass and coefficient sum at most three times that excess.
+   In particular the uniform question can be tested at bounded excess.
+   At centered second moment two, an atomless weak limit under a bounded normalized second moment has the logarithmic sign by approximation with finite forests, with the respective singular and selfadjoint conclusions there.
+   [C2564](../claims/Yin_C_A2564_v1.md#decision-reviewed-threshold-models) gives such a second moment and both logarithmic losses in the polynomial model even with the two initial coefficient vectors prescribed and every fixed moment eventually correct.
+   This rules out weak approximation of the individual bad laws under that moment bound.
+   Stop the polynomial model test there.
+   Check whether positive integral matrices themselves can be reduced at bounded excess of the first moment, including when a large finite block leaves a small denominator in the Schur complement.
    [C2543](../claims/Yin_C_A2543_v1.md#decision-reviewed-quadratic-exchange) allows sublinear quadratic excess, with a smaller analytic matrix for the remaining logarithm but no integral bound for its coefficients.
    On 28 December 2026 the reverse use of [C564](../claims/Yin_C_A0564_v1.md#a-determinant-from-an-increase-in-rank) separated two costs.
    Equal power sums replace the distant central binomial of [C642](../claims/Yin_C_A0642_v1.md#raising-the-precision) by a target of polynomial degree and height one.

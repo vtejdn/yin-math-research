@@ -948,4 +948,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [BG26 unaudited discovery overview](BG26/readme.md#unaudited-discovery-overview) | Inverse Littlewood conjecture on the integers, additive energy and the McGehee–Pigno–Smith test. |
 | [Gup26 unaudited discovery overview](Gup26/readme.md#unaudited-discovery-overview) | Quantitative structure of approximate groups, coset nilprogressions and quasipolynomial coverings. |
 | [HK15 unaudited discovery overview](HK15/readme.md#unaudited-discovery-overview) | Radial spherical functions, positive and conditionally negative definite functions on free groups. |
+| [Bac08 unaudited discovery overview](Bac08/readme.md#unaudited-discovery-overview) | Lattice minima, Mordell's inequality and successive Hermite constants. |
 | [Gup26/Yin_U001](Gup26/Yin_U001.md#gup26-u001) | Global nilpotent coset covering for a torsion-free group in Corollary 1.2 (1) of v2. |

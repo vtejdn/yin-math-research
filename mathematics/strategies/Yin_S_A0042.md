@@ -44,6 +44,8 @@ Across amalgamated edges killed by every sofic quotient, cyclic-wreath local-emb
    For [A0006](../tasks/Yin_T_A0006_v2.md#contract), [C2421](../claims/Yin_C_A2421_v1.md#decision-reviewed-five-coordinates) proves the entropy bound through five coordinates for every height under the rational subspace test there when matrices over \(\overline{\mathbb Q}G\) have integer ranks.
    In a stack \(T(z_1,\ldots,z_m,x)=(X_i z_i+Y_i x)_i\) over free factors satisfying \(D\), let \(r\) be the rank of the common columns after projecting away the private images.
    [C2433](../claims/Yin_C_A2433_v1.md#decision-reviewed-five-residual-ranks) gives the sign for \(r\le5\) with that integer rank hypothesis on each factor.
+   [C2562](../claims/Yin_C_A2562_v1.md#decision-reviewed-six-coordinates) proves the entropy inequality through six coordinates under the same rank and rational subspace assumptions by applying two orders of projection to one plane.
+   For two factors satisfying the sign and rank hypotheses this gives the sign with six common coordinates even with private variables and kernels.
    [C2436](../claims/Yin_C_A2436_v1.md#decision-reviewed-half-residual-rank) gives \(\mathcal P(T)\ge-r/2\) without the rank hypothesis or any restriction on \(r\).
    On 30 December 2026 UTC I tested the contribution of the paired interior coordinates in [C736](../claims/Yin_C_A0736_v1.md#eliminating-the-word-variables).
    On disjoint pairs \(x_i-g x_j=0\) with \(g\ne1\), the kernel \(P\) has scalar expectation \(I/2\) and \(2h(P)=\tfrac n2\log 2\) on their \(n\) coordinates by integral projection onto one side and inclusion of the two copies.
@@ -70,7 +72,14 @@ Across amalgamated edges killed by every sofic quotient, cyclic-wreath local-emb
    A finite sum of translations with bounded measurable integer coefficients belongs to the ring of C2423 exactly when it is already in the integral group ring.
    Set aside simultaneous or fixed representation approximation of that kind.
    To test the implication, try a comparison of the singular law alone, an estimate amortizing the cost over powers, or an entropy inequality on the original group without adjoining the diagonal functions.
-   Return to the scalar pivot method with an estimate on the actual endpoint metrics or a new inequality on the dimension-six test.
+   [C2565](../claims/Yin_C_A2565_v1.md#decision-reviewed-word-powers) limits the singular law comparison for the C736 models with the same coefficient matrices.
+   If a free product of groups with the sign fails the sign, a fixed template on a finitely generated subgroup uses powers \(t^N\) as its only varying marks.
+   Even approximating that single law for each fixed \(N\) over other such free products requires a positive total fraction of labels of length at least \(N\), uniformly in \(N\).
+   Thus a universal bounded length estimate for these replacements would already give the full sign.
+   Set that approach aside.
+   Ordering pairs along the paths still conditions on unused endpoints in the same factor.
+   Adding a common first letter to all the paths leaves the problem on the reversed reference path.
+   Resume the scalar pivot method for long paths only with an estimate on these endpoint metrics or a dimension-independent entropy argument.
    [C2543](../claims/Yin_C_A2543_v1.md#decision-reviewed-quadratic-exchange) limits the exchange using many copies when its free comparison has sublinear total squared excess.
    Even allowing the scalar metrics there, the limiting laws for a fixed compression are precisely the closed convex hull of those from single translations.
    Check the kernel terms of (5)–(6) before using a weak limit in the height inequality.
