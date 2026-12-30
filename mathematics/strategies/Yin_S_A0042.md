@@ -71,6 +71,12 @@ Across amalgamated edges killed by every sofic quotient, cyclic-wreath local-emb
    Set aside simultaneous or fixed representation approximation of that kind.
    To test the implication, try a comparison of the singular law alone, an estimate amortizing the cost over powers, or an entropy inequality on the original group without adjoining the diagonal functions.
    Return to the scalar pivot method with an estimate on the actual endpoint metrics or a new inequality on the dimension-six test.
+   [C2543](../claims/Yin_C_A2543_v1.md#decision-reviewed-quadratic-exchange) limits the exchange using many copies when its free comparison has sublinear total squared excess.
+   Even allowing the scalar metrics there, the limiting laws for a fixed compression are precisely the closed convex hull of those from single translations.
+   Check the kernel terms of (5)–(6) before using a weak limit in the height inequality.
+   The simultaneous conjugation test recovers the free moments exactly in the absence of a mixed identity.
+   For an injective input, (7) isolates the actual remaining loss on a smaller matrix of analytic expressions when the number of labels is fixed.
+   Set aside weak approximation by such exchanges until there is control of the kernel and of the logarithm on that smaller matrix.
 2. **Test undetected-edge doubles ([C695](../claims/Yin_C_A0695_v1.md#decision-reviewed-amenable-edges), [C1288](../claims/Yin_C_A1288_v1.md#decision-reviewed-invisible-edges), [D115](../drafts/Yin_D_A0115.md#finitely-presented-groups-with-a-nonabelian-free-edge)).**
    Test whether $D(-)$ transfers across the finitely presented doubles over sofic-undetected nonabelian free or finite-$p$ edges of `D115` beyond the torsion-free abelian centralizer setting of `C1287`–`C1288` (coordinated with [Yin_S_A0049](Yin_S_A0049.md#route)) without assuming cyclic-wreath tower bounds in advance.
 

@@ -940,3 +940,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [BGT12 unaudited discovery overview](BGT12/readme.md#unaudited-discovery-overview) | Small product sets, right cosets and subgroups with nilpotent quotients by finite normal subgroups. |
 | [Rav20 unaudited discovery overview](Rav20/readme.md#unaudited-discovery-overview) | Restricted invertibility by principal submatrix deletion, interlacing and the trace of the resolvent. |
 | [LSW10 unaudited discovery overview](LSW10/readme.md#unaudited-discovery-overview) | Measured equivalence relations, integral groupoid rings, the determinant conjecture and Bernoulli actions. |
+| [Ver08 unaudited discovery overview](Ver08/readme.md#unaudited-discovery-overview) | Probability lower bounds for centered variables, quadratic chaos and Hilbert space norms. |
+| [Ver08/Yin_U001](Ver08/Yin_U001.md#ver08-u001) | Fourth moments and sharpness in Lemma 3.1, with corrections in the journal and arXiv v2 formulas. |
+| [IKQS13 unaudited discovery overview](IKQS13/readme.md#unaudited-discovery-overview) | Symbolic rank, matrix spaces and singularity witnesses. |
+| [IKQS13/Yin_U001](IKQS13/Yin_U001.md#ikqs13-u001) | First and second Wong sequences and the inverse image convention in Definition 4. |
+| [Bra18 unaudited discovery overview](Bra18/readme.md#unaudited-discovery-overview) | Profinite Solovay–Kitaev method, approximation by commutators and diameter bounds. |

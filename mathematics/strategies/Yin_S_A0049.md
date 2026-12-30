@@ -77,6 +77,13 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    The first remaining obstacle is to find trials for general $A$ for which the missing trace is integrable against $du/u$ and the subgroup costs are controlled.
    [C2514](../claims/Yin_C_A2514_v1.md#decision-reviewed-free-trinomial) and [C2515](../claims/Yin_C_A2515_v1.md#decision-reviewed-boundary-trajectories) show why neither the full change on growing approximation spaces nor a bound on the boundary rank pays for all scales.
    For conditions on resuming these alternatives see [S2](Yin_S_E0002.md#next-discriminating-step-and-decision-conditions) and [S3](Yin_S_E0003.md#next-discriminating-step-and-decision-conditions) in line E.
+   For an injective input one can change the measure of complexity to the unrooted capacity of the integral coefficient tuple.
+   [C2540](../claims/Yin_C_A2540_v1.md#decision-reviewed-capacity-gap) gives a gap above one, with integral triangularization and zero logarithm in the equality case.
+   By [C2541](../claims/Yin_C_A2541_v1.md#decision-reviewed-finite-tuples) bounded capacity reduces the actual logarithm to a sum on a bounded number of rationally strict blocks of bounded integral complexity on the same labels.
+   For the torsion-free class, a finite lower bound on these injective inputs by capacity alone is equivalent to the full uniform question.
+   Test whether an operation controlling the regular logarithm also reduces the capacity or the possible relations on the strict blocks.
+   Sharpening their size bound alone leaves the original fixed inputs.
+   [C2543](../claims/Yin_C_A2543_v1.md#decision-reviewed-quadratic-exchange) allows sublinear quadratic excess, with a smaller analytic matrix for the remaining logarithm but no integral bound for its coefficients.
    On 28 December 2026 the reverse use of [C564](../claims/Yin_C_A0564_v1.md#a-determinant-from-an-increase-in-rank) separated two costs.
    Equal power sums replace the distant central binomial of [C642](../claims/Yin_C_A0642_v1.md#raising-the-precision) by a target of polynomial degree and height one.
    Yet [C2175](../claims/Yin_C_A2175_v1.md#decision-reviewed-polynomial-separation) forces exponentially many cyclic cosets for the indicated right factors from C1358, even in a collected power of the error.
@@ -89,6 +96,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    Thus linear soficity cannot supply the regular rank in general.
    [C2487](../claims/Yin_C_A2487_v1.md#decision-reviewed-diffuse-rank) preserves the obstruction even for a diffuse word-hyperbolic group with stably finite group ring over every stably finite ring.
    Its central quotient construction gives fixed supports and a single central target on an infinite cyclic extension of a diffuse hyperbolic group.
+   [C2542](../claims/Yin_C_A2542_v1.md#decision-reviewed-fixed-hyperbolic-prices) gives a fixed-support modular factorization on every original group of C755.
+   Even for disjoint diagonal masks on a prescribed generating set, the logarithmic loss can grow as \(n^{1+1/399}\) in size \(n\), with logarithmic coefficient cost of order \(n^{1/399}\).
+   Thus set aside bounds by finite charges for the generators on these groups with free scalar operations.
+   A transfer must also account for the scalar cost and the growing dimensions.
    [C2489](../claims/Yin_C_A2489_v1.md#decision-reviewed-incompatible-coefficients) gives a simple complete unit-regular complex coefficient ring with a faithful rank, but no rank on the group ring extends the regular group rank.
    The group ring is stably finite on all tensor powers, yet inverting one central difference makes a matrix ring properly infinite.
    [C2490](../claims/Yin_C_A2490_v1.md#decision-reviewed-tracial-gap) isolates a single integer affine pencil with a strict gap between the minimum over tracial affiliated rings and that over the coefficient ring.
@@ -734,6 +745,16 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    Test independence of the finite trial columns at different automorphisms when the early rows occupy almost all of the relevant orbits, where the lower estimate of (13) can fail to improve the original count.
    Alternatively, restrict the possible finite extensions of the actual closed path subgroups from the equations at distinct stages.
    Set aside collision counts alone until they restrict the equations on those orbits.
+   [C2544 (12)–(14)](../claims/Yin_C_A2544_v1.md#intersections-after-taking-the-right-multiples-out) counts actual translates even modulo the right multiples in C2006, without integer ranks or dependence on the power.
+   For \(n\) retained inputs the sum of complex dimensions over the output cosets exceeds \(n+C n^{1-\alpha}\) for all fixed \(C,\alpha>0\) at large size.
+   Test whether relations across several output lists force a smaller excess.
+   A single cancellation on each part need not do so.
+   The upper band test in C2544 also leads to [C2545](../claims/Yin_C_A2545_v1.md#decision-reviewed-isolated-band) for real positive semidefinite kernels of absolute row sums at most one.
+   A sufficiently small intermediate trace forces the summed upper trace close to an integer, uniformly in the stated size range.
+   For the specified final replacements in C1484, [C2546](../claims/Yin_C_A2546_v1.md#decision-reviewed-top-band) now requires \(1+3l_g\) to divide the target size through \(L^{1/17}\) under C1999 (1) for absolute row and column sums at most three.
+   This holds on every sufficiently large girth in the construction and even on disconnected signed targets.
+   Transfer of only the small values can destroy the upper band entirely, as in the fixed girth test of C2544.
+   Set aside further counts of this band unless they restrict the small values or bear on operators not satisfying the degree bound.
    [C2447](../claims/Yin_C_A2447_v1.md#decision-reviewed-finite-cycles) retains a stationary subgraph with a perfect matching for a lower bound at every regularization and all coefficient matrices together.
    Its square summable flows are limits of finite cycles, and contracting the matching leaves no finite directed cut.
    [C2450](../claims/Yin_C_A2450_v1.md#decision-reviewed-finite-matched-parts) gives finite matched parts on a quotient with a proper cocycle in copies of the regular representation.

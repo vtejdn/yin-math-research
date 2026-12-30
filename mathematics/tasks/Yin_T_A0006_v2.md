@@ -660,6 +660,21 @@ The [regular realization](../claims/Yin_C_A2280_v1.md#decision-reviewed-angular-
 Neither torsion-free question has been decided.
 See [S110](../strategies/Yin_S_A0110.md#next-discriminating-step-and-decision-conditions) for the remaining estimate.
 
+## Bounding the coefficient matrices by their capacity
+
+Collect an injective integral square input as \(A=\sum_i A_i g_i\) and put
+\[
+           c(A)=\inf_{V>0}\frac{\det(\sum_i A_i V A_i^*)}{\det V}.
+\]
+For the torsion-free class, the uniform question in (2) is equivalent to asking for a finite lower bound in terms of \(c(A)\) alone on injective inputs.
+An explicit bound in either direction gives one in the other by [C2541 (10)](../claims/Yin_C_A2541_v1.md#consequences-for-the-original-questions).
+The individual question in (1) can be tested on injective inputs with capacity strictly above one and with \(\dim\sum_i A_i E>\dim E\) for every proper nonzero rational subspace \(E\).
+At bounded capacity there are only finitely many such coefficient tuples up to two unimodular changes of basis and deletion of zeros.
+The reduction uses the [gap above one](../claims/Yin_C_A2540_v1.md#decision-reviewed-capacity-gap) and [lattice bounds for the strict blocks](../claims/Yin_C_A2541_v1.md#decision-reviewed-finite-tuples), reviewed in [R2519](../audits/reviews/Yin_R_A2519_v1.md#finding) and [R2520](../audits/reviews/Yin_R_A2520_v1.md#finding).
+It leaves the relations among the group elements \(g_i\) unrestricted.
+Even on each fixed group of C755, [C2542](../claims/Yin_C_A2542_v1.md#decision-reviewed-fixed-hyperbolic-prices) excludes a bound proportional to the number of generator applications if all scalar integer operations are free.
+Both the sizes and the scalar coefficients grow in those examples.
+
 ## Current decision
 
 [Selected decision](#decision-reopened-lower-bounds)

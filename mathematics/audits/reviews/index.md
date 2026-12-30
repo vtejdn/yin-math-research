@@ -2495,6 +2495,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2516](Yin_R_A2516_v1.md) | Independent review of projected right modules at the scalar divisibility test | [v1](Yin_R_A2516_v1.md) |
 | [Yin_R_A2517](Yin_R_A2517_v1.md) | Independent review of weighted solutions and finite ball tests on hyperbolic groups | [v1](Yin_R_A2517_v1.md) |
 | [Yin_R_A2518](Yin_R_A2518_v1.md) | Independent review of the costs of a Bernoulli bit and simultaneous models | [v1](Yin_R_A2518_v1.md) |
+| [Yin_R_A2519](Yin_R_A2519_v1.md) | Independent review of the capacity gap for integral matrix tuples | [v1](Yin_R_A2519_v1.md) |
+| [Yin_R_A2520](Yin_R_A2520_v1.md) | Independent review of finiteness at bounded capacity | [v1](Yin_R_A2520_v1.md) |
+| [Yin_R_A2521](Yin_R_A2521_v1.md) | Independent review of generator prices on the original hyperbolic groups | [v1](Yin_R_A2521_v1.md) |
+| [Yin_R_A2522](Yin_R_A2522_v1.md) | Independent review of exchanges under small quadratic excess | [v1](Yin_R_A2522_v1.md) |
+| [Yin_R_A2523](Yin_R_A2523_v1.md) | Independent review of upper singular bands and translates in a scalar transfer | [v1](Yin_R_A2523_v1.md) |
+| [Yin_R_A2524](Yin_R_A2524_v1.md) | Independent review of the integer estimate for a separated band of a signed kernel | [v1](Yin_R_A2524_v1.md) |
+| [Yin_R_A2525](Yin_R_A2525_v1.md) | Independent review of the cubic band and divisibility of matrix size | [v1](Yin_R_A2525_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
