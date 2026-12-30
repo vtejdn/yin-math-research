@@ -243,6 +243,7 @@ These choices are author-wide, conditional on the mathematical objects and kind 
 | MSY23 | Primary style model for introductions, definitions, theorem statements, proof exposition and transitions. | [MSY23](../../../mathematics/audits/literature/MSY23/readme.md#presentation-observations) |
 | Yin20 | Additional style model for background, definitions and detailed exposition. | [Yin20](../../../mathematics/audits/literature/Yin20/readme.md#presentation-observations) |
 | ACSY24 | Additional style model for questions, theorem scope and article exposition; MSY23 remains primary. | [ACSY24](../../../mathematics/audits/literature/ACSY24/readme.md#presentation-observations) |
+| Yin_T_F0001 manuscript | Additional style model for article organization, subsectioned preliminaries, definitions, theorem statements and proof exposition; MSY23 remains primary. | [Rationality criteria of affiliated operators](../../../mathematics/manuscripts/Yin/Yin_T_F0001/paper/readme.md) |
 | Hun74 | Algebraic terminology and definitions: modules, bases, Hom, bimodules, algebraic duals and tensor products. Nonexclusive and not a style model. Other chapters require passage-level checking before mathematical use. | [Module and algebraic-dual conventions](../../../mathematics/definitions/index.md#modules-and-algebraic-duals), [balanced tensor products](../../../mathematics/definitions/index.md#balanced-tensor-products) |
 
 The linked source records describe observed practice, not a fifth policy layer.
