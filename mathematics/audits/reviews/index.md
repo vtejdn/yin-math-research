@@ -2551,6 +2551,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2572](Yin_R_A2572_v1.md) | Independent review of conditional means and retained coordinates in C2593 | [v1](Yin_R_A2572_v1.md) |
 | [Yin_R_A2573](Yin_R_A2573_v1.md) | Independent review of the spelling and lift comparisons in C2594 | [v1](Yin_R_A2573_v1.md) |
 | [Yin_R_A2574](Yin_R_A2574_v1.md) | Independent review of both interval equations under rational matrix combinations in C2595 | [v1](Yin_R_A2574_v1.md) |
+| [Yin_R_A2575](Yin_R_A2575_v1.md) | Independent review of long path removal and the scalar reduction in C2596 | [v1](Yin_R_A2575_v1.md) |
+| [Yin_R_A2576](Yin_R_A2576_v1.md) | Independent review of absolute values and the rational test for a fixed conditional mean in C2597 | [v1](Yin_R_A2576_v1.md) |
+| [Yin_R_A2577](Yin_R_A2577_v1.md) | Independent review of cyclic projections in rational right kernel relations in C2598 | [v1](Yin_R_A2577_v1.md) |
+| [Yin_R_A2578](Yin_R_A2578_v1.md) | Independent review of finite powers and separation from positive means in C2599 | [v1](Yin_R_A2578_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

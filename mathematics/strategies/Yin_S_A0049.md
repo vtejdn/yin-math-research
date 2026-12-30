@@ -94,6 +94,14 @@ This loses the required exponential accuracy.
 [C2592](../claims/Yin_C_A2592_v1.md#decision-reviewed-formula-gap) and [C2593](../claims/Yin_C_A2593_v1.md#decision-reviewed-conditional-means) bound this mass for rational operations with a prescribed conditional mean.
 [C2594](../claims/Yin_C_A2594_v1.md#decision-reviewed-short-conjugates) realizes the needed locally indicable subgroup by making each of the conjugating words longer than the prescribed radius.
 This allows interleaving the marker with short words in the measured system.
+[C2597](../claims/Yin_C_A2597_v1.md#decision-reviewed-fixed-target) makes divergence of the negative logarithmic integral for the mean of an absolute value at fixed rational cost an equivalent test over the torsion-free class.
+For a fixed filtered target it locates the remaining loss on a rational matrix over the original group.
+[C2598](../claims/Yin_C_A2598_v1.md#decision-reviewed-cyclic-cells) shows that relations with a rational column on the right survive replacing the cyclic projections of free generators by the values on chosen cells.
+For the first \(h\) powers in the spelling chosen at radius \(h\), the positive arc gives just propagation in the interval system.
+Thus [C2599](../claims/Yin_C_A2599_v1.md#decision-reviewed-positive-powers) excludes even approximation in measure of these even powers by positive means from the indicated rational observations.
+Signed means still give them exactly, with a necessary contribution of the negative part on the same small spaces.
+Stop this positive approximation at the stated finite coset decompositions.
+An inverse involving ordinary letters need not have such a decomposition.
 [C2595](../claims/Yin_C_A2595_v1.md#decision-reviewed-matrix-intervals) allows mixing both interval equations by fixed rational matrix expressions without any prescribed mean.
 With the separate letters and subgroup intersection there, even a perturbation of the interval input leaves relative error at least \(e^{-C 2^j}\) under injectivity.
 The measured example needs \(e^{-c P_j}\), with \(P_j/2^j\) tending to infinity.
@@ -188,7 +196,12 @@ Test simultaneous use of the same multiplication table at different cosets, keep
    A lower bound uniform at bounded \(b\) requires the original uniform bound and the additional estimate of [C2567 (3)](../claims/Yin_C_A2567_v1.md#decision-reviewed-endpoints).
    Fixed evaluated coefficient matrices allow a finite choice of denominators, but the necessary cutoff can grow even on a fixed free group with trace excess five.
    If the additional estimate alone fails, (4) and (6) there require a large logarithmic loss beyond all fixed inverse powers and simultaneous near equality with the real endpoints of admissibility.
-   Set aside a uniform cutoff or spectral gap.
+   [C2596](../claims/Yin_C_A2596_v1.md#decision-reviewed-long-paths) removes the extra requirement when \(b<2\), including singular inputs, by reducing to an integral positive scalar on the same group of bounded coefficient sum.
+   A nonzero correction from a path with \(n\ge13824\) then leaves at most a signed trinomial to test.
+   Dropping the correction leaves integral diagonal coefficients at most two, where the order ten obstruction supplies a uniform gap.
+   The same gap removes several rows at once under (3) there.
+   A remaining test is how close to \(b=2\) one can make the negative part tend to zero without vanishing.
+   This would locate the obstruction to this use of positivity, with the logarithmic test still necessary if the gap fails.
    A violation on this larger class alone would still require removing the denominator dependence to answer the original question.
    [C2543](../claims/Yin_C_A2543_v1.md#decision-reviewed-quadratic-exchange) allows sublinear quadratic excess, with a smaller analytic matrix for the remaining logarithm but no integral bound for its coefficients.
    On 28 December 2026 the reverse use of [C564](../claims/Yin_C_A0564_v1.md#a-determinant-from-an-increase-in-rank) separated two costs.

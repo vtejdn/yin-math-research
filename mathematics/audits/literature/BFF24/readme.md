@@ -15,3 +15,5 @@ No full proof review is intended.
 
 The [preprint](https://arxiv.org/abs/2211.01510v2) provides the page locator.
 We checked the [journal identification](https://doi.org/10.1007/s00209-024-03589-3) separately.
+On 30 December 2026 UTC I checked the definition of the Hopf property and the attribution to Mal’cev for finitely generated residually finite groups on [p. 1 of v2](../../../literature/pdf/BFF24--arxiv.pdf#page=1).
+I use this only for attribution in [C2599](../../../claims/Yin_C_A2599_v1.md#the-rational-kernel-of-the-coefficient-row), which proves the free group case directly.
