@@ -48,34 +48,78 @@ For each fixed $\Theta\in\Aff(B^3,K)$, the map $f\mapsto\Theta^\#(f)$ is complex
 \end{lemma}
 
 \begin{proof}
-The matrices $\{I_2,\sigma_1,\sigma_2,\sigma_3\}$ form a complex basis of $M_2(\C)$ and a real basis of $M_2(\C)_{\mathrm{sa}}$ satisfying $\Tr_2(\sigma_k)=0$ and $\Tr_2(\sigma_j\sigma_k)=2\delta_{jk}$ ($1\le j,k\le 3$).
+The matrices $\{I_2,\sigma_1,\sigma_2,\sigma_3\}$ form a complex basis of $M_2(\C)$ and a real basis of $M_2(\C)_{\mathrm{sa}}$.
+They satisfy $\Tr_2(\sigma_k)=0$ and $\Tr_2(\sigma_j\sigma_k)=2\delta_{jk}$ for $1\le j,k\le 3$.
 Consequently, every $\rho\in M_2(\C)_{\mathrm{sa}}$ with $\Tr_2(\rho)=1$ expands uniquely as
 \[
  \rho=\frac{1}{2}\biggl(I_2+\sum_{k=1}^3 r_k\sigma_k\biggr),
  \qquad r_k:=\Tr_2(\rho\sigma_k)\in\R.
 \]
-Since this $2\times 2$ Hermitian matrix has trace $1$ and determinant $\frac{1}{4}(1-r_1^2-r_2^2-r_3^2)$, it lies in $B^3$ if and only if $r_1^2+r_2^2+r_3^2\le 1$.
+This Hermitian matrix has trace $1$ and determinant $\frac{1}{4}(1-r_1^2-r_2^2-r_3^2)$.
+Hence $\rho\in B^3$ if and only if $r_1^2+r_2^2+r_3^2\le 1$.
 In particular, $\rho_0,\rho_k^\pm\in B^3$ and $\frac{1}{2}\rho_k^++\frac{1}{2}\rho_k^-=\rho_0$ for $k\in\{1,2,3\}$.
 
-Let $\alpha\colon B^3\rightarrow\C$ be affine, and set $c_k:=\frac{1}{2}(\alpha(\rho_k^+)-\alpha(\rho_k^-))=\alpha(\rho_k^+)-\alpha(\rho_0)$ for $1\le k\le 3$.
+Let $\alpha\colon B^3\rightarrow\C$ be an affine function.
+Set
+\[
+ c_k:=\frac{1}{2}\bigl(\alpha(\rho_k^+)-\alpha(\rho_k^-)\bigr)
+ =\alpha(\rho_k^+)-\alpha(\rho_0)
+ \qquad(1\le k\le 3).
+\]
 Suppose first that $\rho=\frac{1}{2}\bigl(I_2+\sum_{k=1}^3 r_k\sigma_k\bigr)\in B^3$ satisfies $s:=|r_1|+|r_2|+|r_3|\le 1$.
-Choosing signs $\varepsilon_k\in\{+1,-1\}$ with $r_k=\varepsilon_k|r_k|$, we can write $\rho$ as the convex combination
+Choose signs $\varepsilon_k\in\{+1,-1\}$ with $r_k=\varepsilon_k|r_k|$.
+Then $\rho$ is the convex combination
 \[
  \rho=(1-s)\rho_0+\sum_{k=1}^3|r_k|\rho_k^{\varepsilon_k}
 \]
-in $B^3$, so affinity of $\alpha$ yields
+in $B^3$.
+Since $\alpha$ is affine, we obtain
 \[
- \alpha(\rho)=(1-s)\alpha(\rho_0)+\sum_{k=1}^3|r_k|\bigl(\alpha(\rho_0)+\varepsilon_k c_k\bigr)
+ \alpha(\rho)
+ =(1-s)\alpha(\rho_0)+\sum_{k=1}^3|r_k|\bigl(\alpha(\rho_0)+\varepsilon_k c_k\bigr)
  =\alpha(\rho_0)+\sum_{k=1}^3 r_k c_k.
 \]
-For an arbitrary $\rho\in B^3$, the Cauchy--Schwarz inequality gives $|r_1|+|r_2|+|r_3|\le\sqrt{3}(r_1^2+r_2^2+r_3^2)^{1/2}\le\sqrt{3}<2$.
-Hence the midpoint $\tilde{\rho}:=\frac{1}{2}\rho_0+\frac{1}{2}\rho\in B^3$ has coordinates $\tilde{r}_k=\frac{1}{2}r_k$ satisfying $|\tilde{r}_1|+|\tilde{r}_2|+|\tilde{r}_3|<1$.
+For an arbitrary $\rho\in B^3$, the Cauchy--Schwarz inequality gives
+\[
+ |r_1|+|r_2|+|r_3|\le\sqrt{3}(r_1^2+r_2^2+r_3^2)^{1/2}\le\sqrt{3}<2.
+\]
+Thus the midpoint $\tilde{\rho}:=\frac{1}{2}\rho_0+\frac{1}{2}\rho\in B^3$ has coordinates $\tilde{r}_k=\frac{1}{2}r_k$ satisfying $|\tilde{r}_1|+|\tilde{r}_2|+|\tilde{r}_3|<1$.
 Applying the preceding identity to $\tilde{\rho}$ and using $\alpha(\tilde{\rho})=\frac{1}{2}\alpha(\rho_0)+\frac{1}{2}\alpha(\rho)$ yields $\alpha(\rho)=\alpha(\rho_0)+\sum_{k=1}^3 r_k c_k$ for all $\rho\in B^3$.
-Defining $M$ by \eqref{eq:pauli-pullback}, we therefore obtain $\Tr_2(\rho M)=\alpha(\rho)$ on $B^3$.
-Uniqueness follows because evaluating $\Tr_2(\rho M')$ at $\rho_0$ and $\rho_k^\pm$ determines $\Tr_2(M')$ and $\Tr_2(\sigma_k M')$ for $1\le k\le 3$.
-Applying this representation to $\alpha:=f\circ\Theta$ gives \eqref{eq:matrix-pullback} and the algebraic identities for $\Theta^\#$.
-For $h\in\Aff_{\R}(K)$, the matrix $\Theta^\#(h)$ is Hermitian, and for every unit vector $u\in\C^2$ the projection $uu^*$ lies in $B^3$ with $u^*\Theta^\#(h)u=\Tr_2(uu^*\Theta^\#(h))=h(\Theta(uu^*))$, whence $\|\Theta^\#(h)\|=\max_{\|u\|_2=1}|u^*\Theta^\#(h)u|\le\|h\|_\infty$; splitting any $f\in\Aff(K)$ into $h_1:=\frac{1}{2}(f+f^*)\in\Aff_{\R}(K)$ and $h_2:=\frac{1}{2\mathrm{i}}(f-f^*)\in\Aff_{\R}(K)$ yields $\|\Theta^\#(f)\|\le\|\Theta^\#(h_1)\|+\|\Theta^\#(h_2)\|\le 2\|f\|_\infty$.
-Finally, for $U\in U(2)$ and $\rho=D^*D\in B^3$, one has $U\rho U^*=(DU^*)^*(DU^*)\in M_2(\C)_+$ and $\Tr_2(U\rho U^*)=\Tr_2(\rho U^*U)=\Tr_2(\rho)=1$, so $\rho\mapsto U\rho U^*$ is a continuous affine self-map of $B^3$; hence $\Theta_U\in\Aff(B^3,K)$, and $f(\Theta_U(\rho))=\Tr_2(U\rho U^*\Theta^\#(f))=\Tr_2(\rho\,U^*\Theta^\#(f)U)$ yields $\Theta_U^\#(f)=U^*\Theta^\#(f)U$ by uniqueness.
+
+Defining $M$ by \eqref{eq:pauli-pullback}, we therefore obtain $\Tr_2(\rho M)=\alpha(\rho)$ for all $\rho\in B^3$.
+If $M'\in M_2(\C)$ also satisfies $\Tr_2(\rho M')=\alpha(\rho)$ on $B^3$, then evaluating at $\rho_0$ and $\rho_k^\pm$ determines $\Tr_2(M')$ and $\Tr_2(\sigma_k M')$ for $1\le k\le 3$, so $M'=M$.
+Applying this representation to $\alpha:=f\circ\Theta$ gives \eqref{eq:matrix-pullback}, complex-linearity of $f\mapsto\Theta^\#(f)$, and the identities $\Theta^\#(1)=I_2$, $\Theta^\#(f^*)=\Theta^\#(f)^*$, and $\Theta_x^\#(f)=f(x)I_2$.
+
+To verify the norm bounds, let $h\in\Aff_{\R}(K)$.
+Then $\Theta^\#(h)$ is Hermitian.
+For every unit vector $u\in\C^2$, the rank-one projection $uu^*$ belongs to $B^3$ and satisfies
+\[
+ u^*\Theta^\#(h)u=\Tr_2\bigl(uu^*\Theta^\#(h)\bigr)=h\bigl(\Theta(uu^*)\bigr).
+\]
+Hence
+\[
+ \|\Theta^\#(h)\|
+ =\max_{\|u\|_2=1}\bigl|u^*\Theta^\#(h)u\bigr|
+ \le\|h\|_\infty.
+\]
+For an arbitrary $f\in\Aff(K)$, write $f=h_1+\mathrm{i}h_2$ with $h_1:=\frac{1}{2}(f+f^*)\in\Aff_{\R}(K)$ and $h_2:=\frac{1}{2\mathrm{i}}(f-f^*)\in\Aff_{\R}(K)$.
+Then $\|h_1\|_\infty,\|h_2\|_\infty\le\|f\|_\infty$, and therefore
+\[
+ \|\Theta^\#(f)\|
+ \le\|\Theta^\#(h_1)\|+\|\Theta^\#(h_2)\|
+ \le 2\|f\|_\infty.
+\]
+
+Finally, let $U\in U(2)$ and $\rho=D^*D\in B^3$.
+We have $U\rho U^*=(DU^*)^*(DU^*)\in M_2(\C)_+$ and $\Tr_2(U\rho U^*)=\Tr_2(\rho U^*U)=\Tr_2(\rho)=1$.
+Thus $\rho\mapsto U\rho U^*$ is a continuous affine self-map of $B^3$, so $\Theta_U\in\Aff(B^3,K)$.
+For every $\rho\in B^3$,
+\[
+ f\bigl(\Theta_U(\rho)\bigr)
+ =\Tr_2\bigl(U\rho U^*\Theta^\#(f)\bigr)
+ =\Tr_2\bigl(\rho\,U^*\Theta^\#(f)U\bigr).
+\]
+Uniqueness in \eqref{eq:matrix-pullback} yields $\Theta_U^\#(f)=U^*\Theta^\#(f)U$.
 \end{proof}
 
 \subsection{Norms and products induced by affine maps from \texorpdfstring{$B^3$}{B3}}\label{subsec:bloch-functionals}
@@ -143,16 +187,44 @@ holds.
 \end{proposition}
 
 \begin{proof}
-(i) By Lemma~\ref{lem:bloch-pullback}, we already have $\|\Theta^\#(h)\|\le\|h\|_\infty$ for every $h\in\Aff_{\R}(K)$ and $\|\Theta^\#(f)\|\le 2\|f\|_\infty$ for every $f\in\Aff(K)$ and $\Theta\in\cG$.
-On the other hand, evaluating at the constant maps $\Theta_x\in\cG$ yields $\sup_{x\in K}\|\Theta_x^\#(f)\|=\sup_{x\in K}|f(x)|=\|f\|_\infty$.
-This proves \eqref{eq:probe-norm-bounds} and the equality $\|h\|_{\cG}=\|h\|_\infty$ for $h\in\Aff_{\R}(K)$, while $\|f^*\|_{\cG}=\|f\|_{\cG}$ and $\|1\|_{\cG}=1$ follow directly from Lemma~\ref{lem:bloch-pullback}.
-Since $\Aff(K)$ is a closed subspace of $(C(K),\|\cdot\|_\infty)$, equivalence of $\|\cdot\|_{\cG}$ with $\|\cdot\|_\infty$ implies that $(\Aff(K),\|\cdot\|_{\cG})$ is a Banach space.
-Finally, testing $\Theta_x$ in \eqref{eq:explicit-envelope} gives $\cQ_{\cG}(f)(x)\ge\|\Theta_x^\#(f)e_1\|_2^2=|f(x)|^2$, while $\|\Theta^\#(f)e_1\|_2^2\le\|\Theta^\#(f)\|^2\le\|f\|_{\cG}^2$ gives $\cQ_{\cG}(f)(x)\le\|f\|_{\cG}^2$.
+(i) Let $f\in\Aff(K)$ and $h\in\Aff_{\R}(K)$.
+By Lemma~\ref{lem:bloch-pullback}, we have $\|\Theta^\#(h)\|\le\|h\|_\infty$ and $\|\Theta^\#(f)\|\le 2\|f\|_\infty$ for every $\Theta\in\cG$.
+On the other hand, evaluating at the constant maps $\Theta_x\in\cG$ gives
+\[
+ \|f\|_{\cG}
+ \ge\sup_{x\in K}\|\Theta_x^\#(f)\|
+ =\sup_{x\in K}|f(x)|
+ =\|f\|_\infty.
+\]
+This establishes the inequalities in \eqref{eq:probe-norm-bounds} and the equality $\|h\|_{\cG}=\|h\|_\infty$.
+The equalities $\|f^*\|_{\cG}=\|f\|_{\cG}$ and $\|1\|_{\cG}=1$ follow directly from Lemma~\ref{lem:bloch-pullback}.
+Since $\Aff(K)$ is a closed subspace of $(C(K),\|\cdot\|_\infty)$, equivalence of $\|\cdot\|_{\cG}$ and $\|\cdot\|_\infty$ implies that $(\Aff(K),\|\cdot\|_{\cG})$ is a Banach space.
+For every $x\in K$, testing $\Theta_x$ in \eqref{eq:explicit-envelope} gives $\cQ_{\cG}(f)(x)\ge\|\Theta_x^\#(f)e_1\|_2^2=|f(x)|^2$.
+Conversely, $\|\Theta^\#(f)e_1\|_2^2\le\|\Theta^\#(f)\|^2\le\|f\|_{\cG}^2$ for all $\Theta\in\cG$, so $\cQ_{\cG}(f)(x)\le\|f\|_{\cG}^2$.
 
 (ii) Fix $f\in\Aff(K)$ and $x\in K$.
-For every $\Theta\in\cG$ with $\Theta(e_1 e_1^*)=x$, \eqref{eq:matrix-pullback} gives $e_1^*\Theta^\#(f)e_1=\Tr_2(e_1 e_1^*\Theta^\#(f))=f(x)$, so $\Theta^\#(f)e_1=\binom{f(x)}{e_2^*\Theta^\#(f)e_1}$ and $\|\Theta^\#(f)e_1\|_2^2=|f(x)|^2+|e_2^*\Theta^\#(f)e_1|^2$, proving the first equality in \eqref{eq:envelope-equivalences}.
-For the second equality, taking $u=e_1$ gives $\cQ_{\cG}(f)(x)\le\sup_{\Theta\in\cG,\,\|u\|_2=1,\,\Theta(uu^*)=x}\|\Theta^\#(f)u\|_2^2$.
-Conversely, for any $\Theta\in\cG$ and any unit vector $u=\binom{u_1}{u_2}\in\C^2$ with $\Theta(uu^*)=x$, the unitary matrix $U:=\bigl(\begin{smallmatrix}u_1&-\bar{u}_2\\u_2&\bar{u}_1\end{smallmatrix}\bigr)\in U(2)$ satisfies $Ue_1=u$, so Lemma~\ref{lem:bloch-pullback} and unitary invariance of $\cG$ give $\Theta_U\in\cG$ with $\Theta_U(e_1 e_1^*)=\Theta(uu^*)=x$ and $\|\Theta^\#(f)u\|_2^2=\|U^*\Theta^\#(f)Ue_1\|_2^2=\|\Theta_U^\#(f)e_1\|_2^2\le\cQ_{\cG}(f)(x)$.
+Let $\Theta\in\cG$ satisfy $\Theta(e_1 e_1^*)=x$.
+By \eqref{eq:matrix-pullback}, we have $e_1^*\Theta^\#(f)e_1=\Tr_2(e_1 e_1^*\Theta^\#(f))=f(x)$, and thus
+\[
+ \Theta^\#(f)e_1=\begin{pmatrix}f(x)\\ e_2^*\Theta^\#(f)e_1\end{pmatrix}.
+\]
+Hence $\|\Theta^\#(f)e_1\|_2^2=|f(x)|^2+|e_2^*\Theta^\#(f)e_1|^2$, which gives the first equality in \eqref{eq:envelope-equivalences}.
+For the second equality, taking $u=e_1$ yields
+\[
+ \cQ_{\cG}(f)(x)
+ \le\sup_{\substack{\Theta\in\cG,\ \|u\|_2=1\\\Theta(uu^*)=x}}\bigl\|\Theta^\#(f)u\bigr\|_2^2.
+\]
+For the reverse inequality, let $\Theta\in\cG$ and let $u=\binom{u_1}{u_2}\in\C^2$ be a unit vector with $\Theta(uu^*)=x$.
+Set $U:=\bigl(\begin{smallmatrix}u_1&-\bar{u}_2\\u_2&\bar{u}_1\end{smallmatrix}\bigr)\in U(2)$, so that $Ue_1=u$.
+By unitary invariance of $\cG$, we have $\Theta_U\in\cG$, and $\Theta_U(e_1 e_1^*)=\Theta(uu^*)=x$.
+Using Lemma~\ref{lem:bloch-pullback}, we obtain
+\[
+ \bigl\|\Theta^\#(f)u\bigr\|_2^2
+ =\bigl\|U^*\Theta^\#(f)Ue_1\bigr\|_2^2
+ =\bigl\|\Theta_U^\#(f)e_1\bigr\|_2^2
+ \le\cQ_{\cG}(f)(x).
+\]
+This proves \eqref{eq:envelope-equivalences}.
 
 Partitioning $\{(\Theta,u)\in\cG\times\C^2\mid\|u\|_2=1\}$ according to $x:=\Theta(uu^*)\in K$ and applying the second equality of \eqref{eq:envelope-equivalences} yields
 \[
@@ -161,23 +233,43 @@ Partitioning $\{(\Theta,u)\in\cG\times\C^2\mid\|u\|_2=1\}$ according to $x:=\The
  =\sup_{\Theta\in\cG}\bigl\|\Theta^\#(f)\bigr\|^2
  =\|f\|_{\cG}^2.
 \]
-Moreover, for any $f,g\in\Aff(K)$, $\lambda\in\C$, $x\in K$, and $\Theta\in\cG$ with $\Theta(e_1 e_1^*)=x$, one has $\|\Theta^\#(\lambda f)e_1\|_2^2=|\lambda|^2\|\Theta^\#(f)e_1\|_2^2$ and $\Theta^\#(g+\lambda 1)e_1=\binom{g(x)+\lambda}{e_2^*\Theta^\#(g)e_1}$, so
+
+We next verify \eqref{eq:star-basic-identities}.
+Let $f,g\in\Aff(K)$, $\lambda\in\C$, and $x\in K$.
+For every $\Theta\in\cG$ with $\Theta(e_1 e_1^*)=x$, we have $\|\Theta^\#(\lambda f)e_1\|_2^2=|\lambda|^2\|\Theta^\#(f)e_1\|_2^2$ and
+\[
+ \Theta^\#(g+\lambda 1)e_1
+ =\begin{pmatrix}g(x)+\lambda\\ e_2^*\Theta^\#(g)e_1\end{pmatrix}.
+\]
+Expanding the squared norm gives
 \[
  \bigl\|\Theta^\#(g+\lambda 1)e_1\bigr\|_2^2
  =\bigl\|\Theta^\#(g)e_1\bigr\|_2^2+\bar{\lambda}g(x)+\lambda\overline{g(x)}+|\lambda|^2.
 \]
-Taking suprema over $\{\Theta\in\cG\mid\Theta(e_1 e_1^*)=x\}$ gives the two covariance identities
-\begin{equation}\label{eq:q-scaling}
- \cQ_{\cG}(\lambda f)=|\lambda|^2\cQ_{\cG}(f),
-\end{equation}
-\begin{equation}\label{eq:q-shift}
- \cQ_{\cG}(g+\lambda 1)=\cQ_{\cG}(g)+\bar{\lambda}g+\lambda g^*+|\lambda|^2 1.
-\end{equation}
-Substituting $(f^*,f)$ into \eqref{eq:polarized-product} and applying \eqref{eq:q-scaling} gives $f^*\star f=\frac{1}{4}\sum_{k=0}^3\mathrm{i}^k|1+\mathrm{i}^k|^2\cQ_{\cG}(f)=\cQ_{\cG}(f)\ge 0$.
-Applying \eqref{eq:q-shift} with $\lambda=\mathrm{i}^k$ in \eqref{eq:polarized-product} gives $1\star f=\frac{1}{4}\sum_{k=0}^3\mathrm{i}^k(\cQ_{\cG}(f)+\mathrm{i}^{-k}f+\mathrm{i}^k f^*+1)=f$.
-Since $\cQ_{\cG}$ is real-valued and $|\mathrm{i}^{-k}|=1$, \eqref{eq:q-scaling} gives $\cQ_{\cG}(g+\mathrm{i}^k f^*)=\cQ_{\cG}(f^*+\mathrm{i}^{-k}g)$, so taking complex conjugates in \eqref{eq:polarized-product} and re-indexing $m\equiv -k\pmod{4}$ yields $\overline{(f\star g)(x)}=(g^*\star f^*)(x)$ and hence $(f\star 1)(x)=\overline{(1\star f^*)(x)}=f(x)$ ($x\in K$), proving \eqref{eq:star-basic-identities}.
+Taking the supremum over all $\Theta\in\cG$ with $\Theta(e_1 e_1^*)=x$ yields the covariance identities
+\begin{align}
+ \cQ_{\cG}(\lambda f)&=|\lambda|^2\cQ_{\cG}(f),\label{eq:q-scaling}\\
+ \cQ_{\cG}(g+\lambda 1)&=\cQ_{\cG}(g)+\bar{\lambda}g+\lambda g^*+|\lambda|^2 1.\label{eq:q-shift}
+\end{align}
+Substituting $(f^*,f)$ into \eqref{eq:polarized-product} and applying \eqref{eq:q-scaling} gives
+\[
+ f^*\star f
+ =\frac{1}{4}\sum_{k=0}^3\mathrm{i}^k|1+\mathrm{i}^k|^2\cQ_{\cG}(f)
+ =\cQ_{\cG}(f)\ge 0.
+\]
+Applying \eqref{eq:q-shift} with $\lambda=\mathrm{i}^k$ in \eqref{eq:polarized-product} gives
+\[
+ 1\star f
+ =\frac{1}{4}\sum_{k=0}^3\mathrm{i}^k\bigl(\cQ_{\cG}(f)+\mathrm{i}^{-k}f+\mathrm{i}^k f^*+1\bigr)
+ =f.
+\]
+Since $\cQ_{\cG}$ is real-valued and $|\mathrm{i}^{-k}|=1$, identity \eqref{eq:q-scaling} gives $\cQ_{\cG}(g+\mathrm{i}^k f^*)=\cQ_{\cG}(f^*+\mathrm{i}^{-k}g)$.
+Taking complex conjugates in \eqref{eq:polarized-product} and re-indexing $m\equiv -k\pmod{4}$ yields $\overline{(f\star g)(x)}=(g^*\star f^*)(x)$ for all $x\in K$.
+Setting $g=1$ then gives $(f\star 1)(x)=\overline{(1\star f^*)(x)}=f(x)$, proving \eqref{eq:star-basic-identities}.
 
-Finally, if $\cQ_{\cG}(f)\in\Aff_{\R}(K)$ for every $f\in\Aff(K)$, then \eqref{eq:polarized-product} places $f\star g$ in $\Aff(K)$, and part~(i) applied to $f^*\star f=\cQ_{\cG}(f)\in\Aff_{\R}(K)$ yields \eqref{eq:automatic-cstar-identity}.
+Finally, suppose that $\cQ_{\cG}(f)\in\Aff_{\R}(K)$ for every $f\in\Aff(K)$.
+Then \eqref{eq:polarized-product} implies that $f\star g\in\Aff(K)$ for all $f,g\in\Aff(K)$.
+Applying part~(i) to $f^*\star f=\cQ_{\cG}(f)\in\Aff_{\R}(K)$ and using $\sup_{x\in K}\cQ_{\cG}(f)(x)=\|f\|_{\cG}^2$ yields \eqref{eq:automatic-cstar-identity}.
 \end{proof}
 
 We also record two alternative descriptions of $\cQ_{\cG}(f)$: a direct expression in terms of scalar values of $f\circ\Theta$ at $\rho_1^\pm,\rho_2^\pm$ (with a simplified form for real-valued functions) and a characterization as the pointwise least element of $\cU_{\cG}(f)$.
@@ -199,18 +291,48 @@ and for every $h\in\Aff_{\R}(K)$ and every $x\in K$,
 \end{proposition}
 
 \begin{proof}
-(i) By \eqref{eq:pauli-pullback}, the $(2,1)$ entry $e_2^*\Theta^\#(f)e_1$ of $\Theta^\#(f)$ equals $\frac{1}{2}(f(\Theta(\rho_1^+))-f(\Theta(\rho_1^-)))+\frac{\mathrm{i}}{2}(f(\Theta(\rho_2^+))-f(\Theta(\rho_2^-)))$, which together with $e_1 e_1^*=\rho_3^+$ and \eqref{eq:envelope-equivalences} proves \eqref{eq:scalar-envelope-formula}.
-When $h\in\Aff_{\R}(K)$ and $\Theta(\rho_3^+)=x$, the quantities $d_j(\Theta):=\frac{1}{2}(h(\Theta(\rho_j^+))-h(\Theta(\rho_j^-)))$ ($j=1,2$) are real.
-Choosing $\omega\in\C$ with $|\omega|=1$ and $\bar{\omega}(d_1(\Theta)+\mathrm{i}d_2(\Theta))=(d_1(\Theta)^2+d_2(\Theta)^2)^{1/2}$ and setting $U:=\operatorname{diag}(1,\omega)\in U(2)$ gives $\Theta_U\in\cG$ with $\Theta_U(\rho_3^+)=x$ and $d_1(\Theta_U)+\mathrm{i}d_2(\Theta_U)=e_2^*\Theta_U^\#(h)e_1=\bar{\omega}(d_1(\Theta)+\mathrm{i}d_2(\Theta))\in[0,\infty)$, so $d_2(\Theta_U)=0$ and $d_1(\Theta_U)^2=d_1(\Theta)^2+d_2(\Theta)^2$, proving \eqref{eq:real-envelope-chord}.
+(i) By \eqref{eq:pauli-pullback}, the $(2,1)$ entry of $\Theta^\#(f)$ is
+\[
+ e_2^*\Theta^\#(f)e_1
+ =\frac{f(\Theta(\rho_1^+))-f(\Theta(\rho_1^-))}{2}+\mathrm{i}\,\frac{f(\Theta(\rho_2^+))-f(\Theta(\rho_2^-))}{2}.
+\]
+Since $e_1 e_1^*=\rho_3^+$, substituting this expression into \eqref{eq:envelope-equivalences} proves \eqref{eq:scalar-envelope-formula}.
 
-(ii) For any $h\in\cU_{\cG}(f)$, $x\in K$, and $\Theta\in\cG$ with $\Theta(e_1 e_1^*)=x$, testing $\Theta^\#(h)\ge\Theta^\#(f)^*\Theta^\#(f)$ on $e_1$ gives $h(x)=e_1^*\Theta^\#(h)e_1\ge\|\Theta^\#(f)e_1\|_2^2$, whence $h(x)\ge\cQ_{\cG}(f)(x)$.
-Conversely, for every $\Theta\in\cG$ and every unit vector $u\in\C^2$, putting $x:=\Theta(uu^*)\in K$ and using \eqref{eq:envelope-equivalences} gives
+Suppose now that $h\in\Aff_{\R}(K)$ and $\Theta\in\cG$ satisfies $\Theta(\rho_3^+)=x$.
+Set $d_j(\Theta):=\frac{1}{2}(h(\Theta(\rho_j^+))-h(\Theta(\rho_j^-)))\in\R$ for $j\in\{1,2\}$.
+Choose $\omega\in\C$ with $|\omega|=1$ such that
+\[
+ \bar{\omega}\bigl(d_1(\Theta)+\mathrm{i}d_2(\Theta)\bigr)
+ =\bigl(d_1(\Theta)^2+d_2(\Theta)^2\bigr)^{1/2},
+\]
+and put $U:=\operatorname{diag}(1,\omega)\in U(2)$.
+By unitary invariance of $\cG$, we have $\Theta_U\in\cG$, and $\Theta_U(\rho_3^+)=\Theta(Ue_1 e_1^*U^*)=\Theta(\rho_3^+)=x$.
+By Lemma~\ref{lem:bloch-pullback},
+\[
+ d_1(\Theta_U)+\mathrm{i}d_2(\Theta_U)
+ =e_2^*\Theta_U^\#(h)e_1
+ =e_2^*U^*\Theta^\#(h)Ue_1
+ =\bar{\omega}\bigl(d_1(\Theta)+\mathrm{i}d_2(\Theta)\bigr)\in[0,\infty).
+\]
+Thus $d_2(\Theta_U)=0$ and $d_1(\Theta_U)^2=d_1(\Theta)^2+d_2(\Theta)^2$.
+Taking suprema in \eqref{eq:scalar-envelope-formula} yields \eqref{eq:real-envelope-chord}.
+
+(ii) Let $h\in\cU_{\cG}(f)$ and $x\in K$.
+For every $\Theta\in\cG$ with $\Theta(e_1 e_1^*)=x$, testing $\Theta^\#(h)\ge\Theta^\#(f)^*\Theta^\#(f)$ on $e_1$ gives
+\[
+ h(x)=e_1^*\Theta^\#(h)e_1\ge\bigl\|\Theta^\#(f)e_1\bigr\|_2^2.
+\]
+Taking the supremum over all such $\Theta$ yields $h(x)\ge\cQ_{\cG}(f)(x)$.
+
+Conversely, let $\Theta\in\cG$ and let $u\in\C^2$ be a unit vector.
+Put $x:=\Theta(uu^*)\in K$.
+By \eqref{eq:matrix-pullback} and \eqref{eq:envelope-equivalences}, we have
 \[
  u^*\bigl(\Theta^\#(\cQ_{\cG}(f))-\Theta^\#(f)^*\Theta^\#(f)\bigr)u
- =\cQ_{\cG}(f)(x)-\bigl\|\Theta^\#(f)u\bigr\|_2^2\ge 0,
+ =\cQ_{\cG}(f)(x)-\bigl\|\Theta^\#(f)u\bigr\|_2^2\ge 0.
 \]
-so $\Theta^\#(\cQ_{\cG}(f))\ge\Theta^\#(f)^*\Theta^\#(f)$ in $M_2(\C)$ \cite[Theorem~VIII.3.8]{Con90}.
-Thus $\cQ_{\cG}(f)\in\cU_{\cG}(f)$ is the pointwise least element of $\cU_{\cG}(f)$.
+Hence $\Theta^\#(\cQ_{\cG}(f))\ge\Theta^\#(f)^*\Theta^\#(f)$ in $M_2(\C)$ \cite[Theorem~VIII.3.8]{Con90}.
+Therefore $\cQ_{\cG}(f)\in\cU_{\cG}(f)$ is the pointwise least element of $\cU_{\cG}(f)$.
 \end{proof}
 
 \subsection{State spaces, \texorpdfstring{$2$}{2}-positive maps, and Kadison's representation}\label{subsec:cstar-state-spaces}
@@ -243,21 +365,38 @@ and $\cG(\cA)$ is unitarily invariant and contains every constant map $\Theta_\v
 \end{lemma}
 
 \begin{proof}
-By \cite[Proposition~VIII.5.15]{Con90}, $S(\cA)$ is a non-empty weak$^*$-compact convex subset of $\cA^*$, hence a compact convex space.
-Let $\Phi\in S_2(\cA)$.
-For any $a\in\cA_+$, the diagonal matrix $\operatorname{diag}(a,0)$ belongs to $M_2(\cA)_+$, so $\Phi_2(\operatorname{diag}(a,0))=\operatorname{diag}(\Phi(a),0)\in M_4(\C)_+$ and thus $\Phi(a)\in M_2(\C)_+$.
-Hence for every $\rho\in B^3$, we have $\Theta_\Phi(\rho)(a)=\Tr_2(\rho^{1/2}\Phi(a)\rho^{1/2})\ge 0$ and $\Theta_\Phi(\rho)(1)=\Tr_2(\rho)=1$, so $\Theta_\Phi(\rho)\in S(\cA)$.
-Since $\rho\mapsto\Tr_2(\rho\,\Phi(a))$ is continuous and affine on $B^3$ for each $a\in\cA$, it follows that $\Theta_\Phi\in\Aff(B^3,S(\cA))$, and Lemma~\ref{lem:bloch-pullback} yields \eqref{eq:probe-pullback-is-phi}.
-Moreover, for every $U\in U(2)$, the map $\Phi_U(a):=U^*\Phi(a)U$ ($a\in\cA$) satisfies $\Phi_U(1)=I_2$ and $(\Phi_U)_2(A)=\operatorname{diag}(U,U)^*\Phi_2(A)\operatorname{diag}(U,U)\in M_4(\C)_+$ for all $A\in M_2(\cA)_+$, so $\Phi_U\in S_2(\cA)$ and $(\Theta_\Phi)_U=\Theta_{\Phi_U}\in\cG(\cA)$, showing that $\cG(\cA)$ is unitarily invariant.
+By \cite[Proposition~VIII.5.15]{Con90}, $S(\cA)$ is a non-empty weak$^*$-compact convex subset of $\cA^*$, and hence a compact convex space.
 
-Finally, for any state $\varphi\in S(\cA)$, define $\Phi_\varphi\colon\cA\rightarrow M_2(\C)$ by $\Phi_\varphi(a):=\varphi(a)I_2$.
-Then $\Phi_\varphi(1)=I_2$, and for any $D=(d_{pq})_{p,q=1}^2\in M_2(\cA)$ and any vector $\xi=(u_{1,1},u_{1,2},u_{2,1},u_{2,2})^{\mathsf{T}}\in\C^4$,
+Let $\Phi\in S_2(\cA)$.
+For any $a\in\cA_+$, the diagonal matrix $\operatorname{diag}(a,0)$ lies in $M_2(\cA)_+$.
+Since $\Phi$ is $2$-positive, $\Phi_2(\operatorname{diag}(a,0))=\operatorname{diag}(\Phi(a),0)\in M_4(\C)_+$, which gives $\Phi(a)\in M_2(\C)_+$.
+For every $\rho\in B^3$, we therefore have
+\[
+ \Theta_\Phi(\rho)(a)=\Tr_2\bigl(\rho^{1/2}\Phi(a)\rho^{1/2}\bigr)\ge 0,
+ \qquad
+ \Theta_\Phi(\rho)(1)=\Tr_2(\rho)=1.
+\]
+Thus $\Theta_\Phi(\rho)\in S(\cA)$.
+Since $\rho\mapsto\Tr_2(\rho\,\Phi(a))$ is continuous and affine on $B^3$ for each $a\in\cA$, we have $\Theta_\Phi\in\Aff(B^3,S(\cA))$.
+Uniqueness in Lemma~\ref{lem:bloch-pullback} then gives \eqref{eq:probe-pullback-is-phi}.
+
+To verify unitary invariance, let $U\in U(2)$ and define $\Phi_U(a):=U^*\Phi(a)U$ for $a\in\cA$.
+Then $\Phi_U(1)=I_2$.
+For every $A\in M_2(\cA)_+$, we have
+\[
+ (\Phi_U)_2(A)=\operatorname{diag}(U,U)^*\Phi_2(A)\operatorname{diag}(U,U)\in M_4(\C)_+.
+\]
+Hence $\Phi_U\in S_2(\cA)$ and $(\Theta_\Phi)_U=\Theta_{\Phi_U}\in\cG(\cA)$, so $\cG(\cA)$ is unitarily invariant.
+
+Finally, fix a state $\varphi\in S(\cA)$ and define $\Phi_\varphi\colon\cA\rightarrow M_2(\C)$ by $\Phi_\varphi(a):=\varphi(a)I_2$.
+Then $\Phi_\varphi(1)=I_2$.
+For any $D=(d_{pq})_{p,q=1}^2\in M_2(\cA)$ and any $\xi=(u_{1,1},u_{1,2},u_{2,1},u_{2,2})^{\mathsf{T}}\in\C^4$, direct expansion gives
 \[
  \xi^*(\Phi_\varphi)_2(D^*D)\xi
- =\sum_{r=1}^2\sum_{k=1}^2\varphi\Biggl(\biggl(\sum_{q=1}^2 d_{rq}u_{q,k}\biggr)^*\biggl(\sum_{q=1}^2 d_{rq}u_{q,k}\biggr)\Biggr)\ge 0,
+ =\sum_{r=1}^2\sum_{k=1}^2\varphi\Biggl(\biggl(\sum_{q=1}^2 d_{rq}u_{q,k}\biggr)^*\biggl(\sum_{q=1}^2 d_{rq}u_{q,k}\biggr)\Biggr)\ge 0.
 \]
-so $\Phi_\varphi\in S_2(\cA)$.
-Since $\Theta_{\Phi_\varphi}(\rho)(a)=\Tr_2(\rho\,\varphi(a)I_2)=\varphi(a)$ for all $\rho\in B^3$ and $a\in\cA$, we have $\Theta_\varphi=\Theta_{\Phi_\varphi}\in\cG(\cA)$.
+Hence $\Phi_\varphi\in S_2(\cA)$.
+Since $\Theta_{\Phi_\varphi}(\rho)(a)=\Tr_2(\rho\,\varphi(a)I_2)=\varphi(a)$ for all $\rho\in B^3$ and $a\in\cA$, we obtain $\Theta_\varphi=\Theta_{\Phi_\varphi}\in\cG(\cA)$.
 \end{proof}
 
 Next, we record Kadison's affine function representation \cite{Kad51} in the complexified form needed here.
@@ -269,20 +408,25 @@ For every unital $C^*$-algebra $\cA$, the evaluation map $\Gamma\colon\cA\righta
 
 \begin{proof}
 Let $h\in\cA_{\mathrm{sa}}$.
-Applying the commutative Gelfand--Naimark theorem \cite[Theorem~VIII.2.1]{Con90} to the commutative unital $C^*$-subalgebra $C^*(1,h)\subseteq\cA$, we have $\|h\|=\sup_\chi|\chi(h)|$, where $\chi$ ranges over the multiplicative linear functionals on $C^*(1,h)$.
-Every such functional is a state on $C^*(1,h)$ and therefore extends to a state $\varphi\in S(\cA)$ \cite[Proposition~VIII.5.16]{Con90}.
-Conversely, every $\varphi\in S(\cA)$ satisfies $\varphi(h)\in\R$ (since $\|h\|1\pm h\in\cA_+$ by \cite[Theorem~VIII.3.6]{Con90}) and $|\varphi(h)|\le\|h\|$ \cite[Corollary~VIII.5.12]{Con90}.
-Thus $\Gamma\colon\cA_{\mathrm{sa}}\rightarrow\Aff_{\R}(S(\cA))$ is a real-linear isometry onto a closed subspace of $\Aff_{\R}(S(\cA))$.
-Complexifying $\cA=\cA_{\mathrm{sa}}\oplus\mathrm{i}\cA_{\mathrm{sa}}$ shows that $\Gamma\colon\cA\rightarrow\Aff(S(\cA))$ is injective and preserves the involution.
+Consider the commutative unital $C^*$-subalgebra $C^*(1,h)\subseteq\cA$.
+By the commutative Gelfand--Naimark theorem \cite[Theorem~VIII.2.1]{Con90}, we have $\|h\|=\sup_\chi|\chi(h)|$, where $\chi$ ranges over the multiplicative linear functionals on $C^*(1,h)$.
+Every such functional is a state on $C^*(1,h)$, and therefore extends to a state $\varphi\in S(\cA)$ \cite[Proposition~VIII.5.16]{Con90}.
+Conversely, let $\varphi\in S(\cA)$.
+By \cite[Theorem~VIII.3.6]{Con90}, we have $\|h\|1\pm h\in\cA_+$, so $\varphi(h)\in\R$.
+By \cite[Corollary~VIII.5.12]{Con90}, we also have $|\varphi(h)|\le\|h\|$.
+It follows that $\|\Gamma(h)\|_\infty=\|h\|$, so $\Gamma\colon\cA_{\mathrm{sa}}\rightarrow\Aff_{\R}(S(\cA))$ is a real-linear isometry onto a closed subspace of $\Aff_{\R}(S(\cA))$.
+Complexifying via $\cA=\cA_{\mathrm{sa}}\oplus\mathrm{i}\cA_{\mathrm{sa}}$ shows that $\Gamma\colon\cA\rightarrow\Aff(S(\cA))$ is injective and preserves the involution.
 
-To prove surjectivity onto $\Aff_{\R}(S(\cA))$, let $f\in\Aff_{\R}(S(\cA))$ and $0<\varepsilon\le 1$.
-View $S(\cA)$, via restriction to $\cA_{\mathrm{sa}}$, as a compact convex subset of the weak$^*$-topologized real dual $E:=(\cA_{\mathrm{sa}}^*,\mathrm{wk}^*)$, whose continuous dual is $E^*=\cA_{\mathrm{sa}}$ \cite[Theorem~V.1.3]{Con90}.
-In $E\times\R$, consider the two sets
+We next show that $\Gamma(\cA_{\mathrm{sa}})=\Aff_{\R}(S(\cA))$.
+Let $f\in\Aff_{\R}(S(\cA))$ and $0<\varepsilon\le 1$.
+Restricting states to $\cA_{\mathrm{sa}}$ identifies $S(\cA)$ with a compact convex subset of the real dual $E:=(\cA_{\mathrm{sa}}^*,\mathrm{wk}^*)$, whose continuous dual is $E^*=\cA_{\mathrm{sa}}$ \cite[Theorem~V.1.3]{Con90}.
+In $E\times\R$, define
 \begin{align*}
  H_-&:=\bigl\{(\varphi,t)\in S(\cA)\times\R\;\big|\;-\|f\|_\infty-1\le t\le f(\varphi)-\varepsilon\bigr\}, \\
  H_+&:=\bigl\{(\varphi,t)\in S(\cA)\times\R\;\big|\;f(\varphi)\le t\le\|f\|_\infty+1\bigr\}.
 \end{align*}
-Since $f$ is continuous and affine, $H_-$ and $H_+$ are disjoint, non-empty, convex, and closed in the compact space $S(\cA)\times[-\|f\|_\infty-1,\|f\|_\infty+1]$, hence compact.
+Since $f$ is continuous and affine, $H_-$ and $H_+$ are disjoint, non-empty, convex, and closed in the compact space $S(\cA)\times[-\|f\|_\infty-1,\|f\|_\infty+1]$.
+Hence $H_-$ and $H_+$ are compact.
 By Hahn--Banach separation \cite[Theorem~IV.3.9]{Con90}, there exist $h_0\in\cA_{\mathrm{sa}}$ and $r,s_0\in\R$ such that
 \[
  \varphi(h_0)+rt_-<s_0<\psi(h_0)+rt_+
@@ -293,8 +437,10 @@ Taking $\psi=\varphi\in S(\cA)$, $t_-=f(\varphi)-\varepsilon$, and $t_+=f(\varph
  \varphi(h_0)+r\bigl(f(\varphi)-\varepsilon\bigr)<s_0<\varphi(h_0)+rf(\varphi)
  \qquad\bigl(\varphi\in S(\cA)\bigr).
 \]
-This forces $r>0$, and setting $a_\varepsilon:=r^{-1}(s_0 1-h_0)\in\cA_{\mathrm{sa}}$ yields $\|f-\Gamma(a_\varepsilon)\|_\infty\le\varepsilon$.
-Because $\Gamma(\cA_{\mathrm{sa}})$ is closed in $\Aff_{\R}(S(\cA))$, we conclude that $\Gamma(\cA_{\mathrm{sa}})=\Aff_{\R}(S(\cA))$, and complexifying gives $\Gamma(\cA)=\Aff(S(\cA))$.
+This forces $r>0$.
+Setting $a_\varepsilon:=r^{-1}(s_0 1-h_0)\in\cA_{\mathrm{sa}}$ then yields $\|f-\Gamma(a_\varepsilon)\|_\infty\le\varepsilon$.
+Since $\varepsilon\in(0,1]$ was arbitrary and $\Gamma(\cA_{\mathrm{sa}})$ is closed in $\Aff_{\R}(S(\cA))$, we conclude that $\Gamma(\cA_{\mathrm{sa}})=\Aff_{\R}(S(\cA))$.
+Complexifying gives $\Gamma(\cA)=\Aff(S(\cA))$.
 \end{proof}
 
 Finally, we include the short proof of Choi's $2$-positive operator Schwarz inequality used in Section~\ref{sec:main-theorem}.
@@ -305,16 +451,19 @@ For every $\Phi\in S_2(\cA)$ and every $a\in\cA$, one has $\Phi(a^*a)\ge\Phi(a)^
 \end{lemma}
 
 \begin{proof}
-Since
+In $M_2(\cA)$, we have
 \[
  \begin{pmatrix}1&a\\a^*&a^*a\end{pmatrix}
- =\begin{pmatrix}1&a\\0&0\end{pmatrix}^*\begin{pmatrix}1&a\\0&0\end{pmatrix}\in M_2(\cA)_+,
+ =\begin{pmatrix}1&a\\0&0\end{pmatrix}^*\begin{pmatrix}1&a\\0&0\end{pmatrix}\in M_2(\cA)_+.
 \]
-$2$-positivity of $\Phi$ yields $\bigl(\begin{smallmatrix}I_2&\Phi(a)\\\Phi(a)^*&\Phi(a^*a)\end{smallmatrix}\bigr)\in M_4(\C)_+$.
-Evaluating this $4\times 4$ positive matrix on $\binom{-\Phi(a)u}{u}\in\C^4$ for any $u\in\C^2$ gives
+Since $\Phi\in S_2(\cA)$, applying $\Phi_2$ yields
+\[
+ \begin{pmatrix}I_2&\Phi(a)\\\Phi(a)^*&\Phi(a^*a)\end{pmatrix}\in M_4(\C)_+.
+\]
+Testing this matrix on $\binom{-\Phi(a)u}{u}\in\C^4$ for any $u\in\C^2$ gives
 \[
  0\le\begin{pmatrix}-\Phi(a)u\\u\end{pmatrix}^*\begin{pmatrix}I_2&\Phi(a)\\\Phi(a)^*&\Phi(a^*a)\end{pmatrix}\begin{pmatrix}-\Phi(a)u\\u\end{pmatrix}
- =u^*\bigl(\Phi(a^*a)-\Phi(a)^*\Phi(a)\bigr)u,
+ =u^*\bigl(\Phi(a^*a)-\Phi(a)^*\Phi(a)\bigr)u.
 \]
-so $\Phi(a^*a)\ge\Phi(a)^*\Phi(a)$.
+Hence $\Phi(a^*a)\ge\Phi(a)^*\Phi(a)$.
 \end{proof}
