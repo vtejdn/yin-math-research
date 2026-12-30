@@ -92,7 +92,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2488](../claims/Yin_C_A2488_v1.md#decision-reviewed-factor-cost) charges each factor at least order \(mn\) signed additions at precision \(p^m\) and outer width \(n\) for the fixed supports of C2484.
    This holds for the scalar coefficient maps modulo \(p^m\) and for each lift on those supports even with free unitary multipliers.
    For a fixed left factor and target with a regular rank deficit, right supports expand every finite subset of every coset set with a stabilizer satisfying the determinant sign by at least order \(\log q\) at modulus \(q\).
-   Test whether direct computation of the divided residual avoids the individual costs.
+   [C2492](../claims/Yin_C_A2492_v1.md#decision-reviewed-common-flag) tests the divided residual itself in \(UV=X\otimes I_N+qY\) on fixed group labels.
+   For a fixed proportional rank deficit and large \(q\), two of the scalar \(N\)-square matrices in \(Y\) have a commutator of rank at least \(cN\).
+   The proof gives a common flag after small rank perturbations of arbitrary almost commuting matrices, with prescribed polynomial tests on every diagonal tuple.
+   Test whether stronger restrictions on the coefficient matrices force high cost for direct computation of the residual.
    [C2328](../claims/Yin_C_A2328_v1.md#decision-reviewed-coefficient-lattices) gives a modulus bound by replacing the coefficient lattice of all products of two geometric sums in the test by bounded generators.
    Even on a deficient square of identity augmentation in C2013, modulo \(b^a\) one fixed row of the multiplier needs at least \(c a^{1/3}\) such products of arbitrary lengths.
    For the divided residual itself, the following steps extend the single cyclic function result of [C764](../claims/Yin_C_A0764_v1.md#decision-reviewed-cyclic-functions) to several commuting inverse differences in one product.
