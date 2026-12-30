@@ -7,7 +7,7 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Decide individual determinant class and fixed-size, bounded-coefficient-sum omitted-zero logarithmic lower bounds on torsion-free groups via subordination-collapsed integer-Gram pencils $M(c)$ (L169), all-prime integral frames (C1203(7)), identity-congruence pivots (C2013), and Hankel moment costs (C2087). Combine random-ordering and determinantal-projection entropy bounds (C1414, C1646, and C2102) with counterexample-versus-exclusion tests on period-six scalar-commutation fractions (C1922 and C1960) and descending conjugate-intersection chains (C2074–C2100). Use the all-length estimate of C2519 v4 where it applies. After C2526 and C2529–C2530, test fixed-size Gram identities without sign characters, including the scalar multiplier and the possible placement of a fixed negative factor. Use C2527 and C2528 on proposed cancellations for products and circuits. |
+| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Decide individual determinant class and fixed-size, bounded-coefficient-sum omitted-zero logarithmic lower bounds on torsion-free groups via subordination-collapsed integer-Gram pencils $M(c)$ (L169), all-prime integral frames (C1203(7)), identity-congruence pivots (C2013), and Hankel moment costs (C2087). Combine random-ordering and determinantal-projection entropy bounds (C1414, C1646, and C2102) with counterexample-versus-exclusion tests on period-six scalar-commutation fractions (C1922 and C1960) and descending conjugate-intersection chains (C2074–C2100). Use the all-length estimate of C2519 v4 where it applies. After C2529–C2531, test fixed-size Gram identities at the last two levels with a fixed nonscalar negative factor and track the cost of expanding the width. Use C2527 and C2528 on proposed cancellations for products and circuits. |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | After C1222 refuted `-C'k` on general boundedly invertible row/column-sum-$\le 3$ pencils over $V_*$ (C773), test fixed-size singular-tail lower bounds (C608(4)) and restricted fixed-path-list (C736) or single-matrix number-field specialization pencil bounds feeding complex rank continuity (C726, with Yin_S_A0003). |
 | [Yin_T_A0004_v2](../tasks/Yin_T_A0004_v2.md#contract) | Test fixed-size singular-tail costs, single-matrix Gaussian-covariance duality (C461 and C1203), single-moving-power geometric-nullity witnesses (C1603), and fixed-determinant inverse-square tail coefficients (C1852) on Chiodo's universal group $U$ and the representation-trivial torsion-free group $V_*$ (C561 and C1222). |
 
@@ -592,8 +592,16 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    In particular the normalized last link with terminal zero admits only bounded length for integral entries, using ordinary augmentation alone.
    With fixed rational denominators the augmented equations for that very last link allow arbitrary length at width sixteen and its multiples.
    This does not produce a lift or any negative factor of prescribed size.
-   Prioritize the test without characters, including the case of a scalar multiplier strictly between zero and one with no selfadjointness requirement on the individual matrices.
-   For an actual negative Gram factor test whether the same equations can be realized while avoiding the integral quotient obstruction.
+   [C2531](../claims/Yin_C_A2531_v1.md#decision-reviewed-scalar-factors) excludes arbitrarily long signed strings for any fixed rational scalar multiplier strictly between zero and one, without normality or conditional laws.
+   The integral test without characters would force the late matrices to become identities in every image with the determinant sign.
+   It would also require the valuation gap in (4), a skew difference with the conflicting exact and modular kernel behavior in (5), and the power conjugacies for every odd prime in the reduced denominator.
+   In particular a coefficient bound on the scalar iteration cannot be checked using only the two equal spectral laws.
+   For \(c=1/m\), (7) there gives \(m^{2^l-1}\mid X_j^{2^l}\) by induction for \(j\ge l\) at interior indices, using commutation at each step.
+   Thus for \(s<2^{j+1}\) the denominator of \((X_j/m)^s\) divides \(m\) to the number of ones in the binary expansion of \(s\).
+   The zero-trace construction test also allows \(\mathrm t T_i<k\) in the integral case, since (7) of C2529 gives an eventual kernel of dimension at most \(k-1\) and (8) of C2531 then has strictly negative drift on its complement.
+   Return to the scalar test with evidence about such divisibility or an actual realization of the unsigned equations.
+   For an actual negative Gram factor test the existence of even one predecessor of the normalized last link as the two embeddings vary.
+   In the other direction test whether finite strings without characters can avoid commutation of adjacent squares without requiring repeated doubling of the size.
    The [one-sided criteria of C2173](../claims/Yin_C_A2173_v1.md#decision-reviewed-one-sided-tests) need only an equal-law pair of symmetric contractions.
    Seek a finite rational pair with \(\sum_{n\ge0}(n+1)\tau((I-T^2)((I+U)/2)^n)\le4\), or test the weighted upper spectral intervals of \(U\) in (2) there.
    [C2215](../claims/Yin_C_A2215_v1.md#decision-reviewed-signed-cycles) forces simultaneous divergence with each of \(1-T\) and \(1+T\), including all coset parts of \(1-T^2\) over the group of \(U\).
