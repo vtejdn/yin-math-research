@@ -88,7 +88,11 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    In the free product the greatest extending rank stays faithful and the scalar infimum on reduced words is exactly the infimum on the letter spaces by [C2491](../claims/Yin_C_A2491_v1.md#decision-reviewed-reduced-words).
    Even a two-generated prime algebra with a faithful rank may have a properly infinite tensor square.
    Set aside a general transfer through abstract ranks without a way to control the commuting copies.
-   Return to integral logarithms by combining the short modular decompositions across distinct primes and by controlling the cost of carries at one prime.
+   [C2494](../claims/Yin_C_A2494_v1.md#decision-reviewed-common-grid) uses all field labels in C782 across primes in one interval.
+   In size \(k\asymp N^4\), exponentially many rational scalars occur on one common reducing subspace of relative trace arbitrarily close to one.
+   The normalized logarithmic loss at the smallest numerator is of order \(N\) at coefficient cost \(O(N^{23/2}/\sqrt{\log N})\).
+   The transfer to fixed size still assumes failure of A0001.
+   Test whether one can prescribe prime powers while also separating the remaining spectrum from zero, and control the cost of carries at one prime.
    [C2488](../claims/Yin_C_A2488_v1.md#decision-reviewed-factor-cost) charges each factor at least order \(mn\) signed additions at precision \(p^m\) and outer width \(n\) for the fixed supports of C2484.
    This holds for the scalar coefficient maps modulo \(p^m\) and for each lift on those supports even with free unitary multipliers.
    For a fixed left factor and target with a regular rank deficit, right supports expand every finite subset of every coset set with a stabilizer satisfying the determinant sign by at least order \(\log q\) at modulus \(q\).
