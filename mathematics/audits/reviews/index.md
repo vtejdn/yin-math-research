@@ -2546,6 +2546,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2567](Yin_R_A2567_v1.md) | Independent review of the determinant bound and the sofic dichotomy in C2588 | [v1](Yin_R_A2567_v1.md) |
 | [Yin_R_A2568](Yin_R_A2568_v1.md) | Independent review of the isometric enlargement and simultaneous determinant tests in C2589 | [v1](Yin_R_A2568_v1.md) |
 | [Yin_R_A2569](Yin_R_A2569_v1.md) | Independent review of two-generator groups and the fixed determinant tests in C2590 | [v1](Yin_R_A2569_v1.md) |
+| [Yin_R_A2570](Yin_R_A2570_v1.md) | Independent review of the auxiliary and input logarithms in C2591 | [v1](Yin_R_A2570_v1.md) |
+| [Yin_R_A2571](Yin_R_A2571_v1.md) | Independent review of the rational column separation in C2592 | [v1](Yin_R_A2571_v1.md) |
+| [Yin_R_A2572](Yin_R_A2572_v1.md) | Independent review of conditional means and retained coordinates in C2593 | [v1](Yin_R_A2572_v1.md) |
+| [Yin_R_A2573](Yin_R_A2573_v1.md) | Independent review of the spelling and lift comparisons in C2594 | [v1](Yin_R_A2573_v1.md) |
+| [Yin_R_A2574](Yin_R_A2574_v1.md) | Independent review of both interval equations under rational matrix combinations in C2595 | [v1](Yin_R_A2574_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
