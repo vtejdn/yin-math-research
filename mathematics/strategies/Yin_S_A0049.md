@@ -76,7 +76,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    Set aside searches for shorter central targets on those lifts.
    With varying widths [C2484](../claims/Yin_C_A2484_v1.md#decision-reviewed-fixed-labels) factors a fixed central difference modulo every \(p^m\) with both factors supported on fixed finite sets.
    Both widths grow as \(m^5\), with arbitrarily small ratio chosen before the precision.
-   Test rank comparisons on these fixed products by first fixing a finite matrix model and only then increasing \(m\).
+   Fixing the model before increasing \(m\) gives the finite rank inequality of [C2485](../claims/Yin_C_A2485_v1.md#decision-reviewed-linear-sofic).
+   All complex rank ultraproduct representations kill this central element.
+   Thus linear soficity cannot supply the regular rank in general.
+   Test whether the same obstruction is compatible with diffuseness, and whether scalar rank extensions can preserve independent commuting copies.
    For the logarithm, estimate the cost of the scalar entries left after separating the group labels.
    [C2328](../claims/Yin_C_A2328_v1.md#decision-reviewed-coefficient-lattices) gives a modulus bound by replacing the coefficient lattice of all products of two geometric sums in the test by bounded generators.
    Even on a deficient square of identity augmentation in C2013, modulo \(b^a\) one fixed row of the multiplier needs at least \(c a^{1/3}\) such products of arbitrary lengths.

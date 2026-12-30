@@ -14,6 +14,7 @@ Lemma 5.2 and Proposition 5.6 estimate the algebraic multiplicity of one under r
 
 The [local copy](../../../literature/pdf/AP17.pdf) is the [author manuscript](https://www.mat.univie.ac.at/~arjantseva/Abs/sofic.pdf) with internal pagination.
 [Yin U001](Yin_U001.md#ap17-u001) checks one index in the tensor calculation on p. 18.
+It also checks the [identity in the separation condition](Yin_U001.md#separation-at-the-identity) on pp. 13–15.
 On 29 December 2026 UTC I checked the opening of §5, Definition 5.5 and Proposition 5.6 in the author manuscript for comparison with the varying scales in [A0009 v6](../../../tasks/Yin_T_A0009_v6.md#flexible-working-milestones).
 The comparison uses the tensor operation on matrices.
 The uniform estimates for unitaries are proved separately.
