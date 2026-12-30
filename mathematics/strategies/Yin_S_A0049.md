@@ -82,7 +82,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2487](../claims/Yin_C_A2487_v1.md#decision-reviewed-diffuse-rank) preserves the obstruction even for a diffuse word-hyperbolic group with stably finite group ring over every stably finite ring.
    Its central quotient construction gives fixed supports and a single central target on an infinite cyclic extension of a diffuse hyperbolic group.
    Test whether a rank for the scalar entries of the modular factors can coexist with the regular rank of the group labels on commuting copies.
-   For the logarithm, estimate the cost of the scalar entries left after separating the group labels.
+   [C2488](../claims/Yin_C_A2488_v1.md#decision-reviewed-factor-cost) charges each factor at least order \(mn\) signed additions at precision \(p^m\) and outer width \(n\) for the fixed supports of C2484.
+   This holds for the scalar coefficient maps modulo \(p^m\) and for each lift on those supports even with free unitary multipliers.
+   For a fixed left factor and target with a regular rank deficit, right supports expand every finite subset of every coset set with a stabilizer satisfying the determinant sign by at least order \(\log q\) at modulus \(q\).
+   Test whether direct computation of the divided residual avoids the individual costs.
    [C2328](../claims/Yin_C_A2328_v1.md#decision-reviewed-coefficient-lattices) gives a modulus bound by replacing the coefficient lattice of all products of two geometric sums in the test by bounded generators.
    Even on a deficient square of identity augmentation in C2013, modulo \(b^a\) one fixed row of the multiplier needs at least \(c a^{1/3}\) such products of arbitrary lengths.
    For the divided residual itself, the following steps extend the single cyclic function result of [C764](../claims/Yin_C_A0764_v1.md#decision-reviewed-cyclic-functions) to several commuting inverse differences in one product.
