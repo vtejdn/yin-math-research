@@ -8,14 +8,14 @@ author: Yin
 | Task | Scope |
 | --- | --- |
 | [Yin_T_E0002_v1](../tasks/Yin_T_E0002_v1.md#contract) | E0002 was completed by the comparison on S4. Its obstruction leaves exact dyadic recursions at unbounded word length open. |
-| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Bound C2207 dyadic unitary power-trace series and C2210/C2230 dyadic height-window compressions unconditionally via finite-support group-basis (or monomial-basis $\mathcal{B}_0$) coordinates, and remove the $D(G)\ge 0$ sign assumption from C2294/C2296 dyadic-recursion obstructions. |
+| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Compare exact inversion of the coefficients in C2207 with the cost of trajectories on the boundary of the graph in C2210. Both tests are deferred after the odd prime comparison and C2515. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | proposed |
-| priority | Proposed for a separate A0006 assignment. Compare dyadic inversion and shift with the growth of the Toeplitz boundary cost. |
+| disposition | paused |
+| priority | Resume with information on long products beyond the absence of involutions, or a bound on selected projected trajectories that avoids the loss in C2515. |
 
 ## Feedback and lineage
 
@@ -27,40 +27,53 @@ author: Yin
 
 ## Breakthrough Target and Mechanism
 
-Work over an arithmetic monomial-basis tracial $*$-algebra $(\Lambda\subset\mathcal{A},\mathcal{B}_0,\tau)$ as in [Yin_T_E0002_v1](../tasks/Yin_T_E0002_v1.md#contract), where $\mathcal{B}_0\subset\mathcal{U}(\mathcal{A})$ is the $\tau$-orthonormal unitary monomial basis (written $\mathcal{B}_0$ to distinguish it from the locally indicable factor group $\mathcal{B}$ in `A0006`), projectively torsion-free means $b^n\notin\mathbb{C}\cdot 1$ for all $b\in\mathcal{B}_0\setminus\{1\}$ and $n\ge 1$, and in the untwisted group-ring case $\mathcal{B}_0=G$, $\Lambda=\mathbb{Z}[G]$, and $\Lambda[\mathbb{Z}^4]=\mathbb{Z}[G\times\mathbb{Z}^4]$.
-Break [C2209](../claims/Yin_C_A2209_v1.md#decision-reviewed-integral-unitary-functions)'s basis-blind single-unitary congruence barrier and [C2294](../claims/Yin_C_A2294_v1.md#decision-reviewed-eigenvalue-heights)/[C2296](../claims/Yin_C_A2296_v1.md#decision-reviewed-dyadic-recursion)'s $D(G)\ge 0$ sign barrier by coupling exact dyadic renormalization symmetries directly to the **finitely supported $\tau$-orthonormal basis coordinates $\mathcal{B}_0$** (also bridging toward near-unit Brown-measure repulsion in [Yin_T_E0004_v1](../tasks/Yin_T_E0004_v1.md#contract) and bounded-rank Hankel commutators in [Yin_T_E0003_v1](../tasks/Yin_T_E0003_v1.md#contract)):
-1. **Walsh dyadic squaring inversion-versus-shift RG ([C2207](../claims/Yin_C_A2207_v1.md#decision-reviewed-positive-powers))**: on the four-phase Walsh unitary $U=R_4 R_4'\in M_{128k}(2^{-12}\Lambda[\mathbb{Z}^4])$ with $-\mathcal{P}(B)\asymp\sum_{j\ge 0}(T_{2^j}-D)$ ($T_l=\mathrm{t}(U^l)>T_{ml}>D$), the reflection identity $(U^m)^*=R_4 U^m R_4$ with $m$-independent finite $\mathcal{B}_0$-support $S_4=\operatorname{supp}_{\mathcal{B}_0}(R_4)$ yields the exact Fourier RG recurrence
-   \[
-     T_{2^{j+1}}=\sum_{b\in\mathcal{B}_0}\mathrm{t}_{\mathbb{Z}^4}\bigl(A_j(b)A_j(b^{-1})\bigr)
-     =\sum_{s_1,s_2\in S_4}\sum_{b\in\mathcal{B}_0}\mathrm{t}_{\mathbb{Z}^4}\bigl(A_j(b)\Phi(s_2)^* A_j(s_1^{-1}b s_2^{-1})^*\Phi(s_1)^*\bigr),
-   \]
-   coupling inversion $b\leftrightarrow b^{-1}$ (which fixes every $2$-torsion element $b=b^{-1}$ in [C1114](../claims/Yin_C_A1114_v1.md#statement) and [C2209](../claims/Yin_C_A2209_v1.md#decision-reviewed-integral-unitary-functions) while moving every $b\ne 1$ on projectively torsion-free $\mathcal{B}_0$) with $4096^{2^j}$-integrality and Parseval conservation $\sum_{b\in\mathcal{B}_0}\lVert A_j(b)\rVert_{\mathrm{HS}}^2=128k$.
-2. **Block-Toeplitz Szegő–Verblunsky dyadic window doubling ([C2210](../claims/Yin_C_A2210_v1.md#decision-reviewed-logarithmic-crossing) and [C2230](../claims/Yin_C_A2230_v1.md#decision-reviewed-height-displacements))**: compressing the unitary graph projection $P=\pi_{\ker L}$ ($L=[-(Dz+C),\ D+Cz]$, $T_0=(I-A^*A)(I+A^*A)^{-1}$) to dyadic height intervals $P^{[2^j]}=I_{2^j}P I_{2^j}$ keeps the boundary defect rank $\operatorname{rk}_{\mathcal{A}}(P^{[2^j]}(I_{2^j}-P^{[2^j]}))\le 2k$ **uniformly bounded across all $2^j\to\infty$** ([C406 v1](../claims/Yin_C_A0406_v1.md#decision-reviewed-hankel-crossings), [C406 v2](../claims/Yin_C_A0406_v2.md#decision-reviewed-finite-reconstruction)) while telescoping $\Lambda_j:=L_-(P^{[2^j]})-r(A)\log 4=-\mathrm{t}\log(I-T_0^{2^{j+1}})$ via
-   \[
-     \Lambda_0=\Lambda_r+\sum_{j=0}^{r-1}(\Lambda_j-\Lambda_{j+1})
-     =\Lambda_r+\sum_{j=0}^{r-1}\mathrm{t}\log\bigl(I+T_0^{2^{j+1}}\bigr),
-     \qquad\lim_{r\to\infty}\Lambda_r=0\quad(\ker A=0).
-   \]
-3. **Amortized trajectory subspace heights without $D(G)$ ([C676](../claims/Yin_C_A0676_v1.md#decision-reviewed-heights), [C769](../claims/Yin_C_A0769_v1.md#decision-reviewed-pencil-height), [C2294](../claims/Yin_C_A2294_v1.md#decision-reviewed-eigenvalue-heights), and [C2296](../claims/Yin_C_A2296_v1.md#decision-reviewed-dyadic-recursion))**: replace `C676`'s nonnegative $D(G)$ subspace height on length-$n$ Toeplitz trajectories $\mathcal{L}_n(\lambda)$ by amortized per-step deficit accounting (`C769`), exploiting the gap between super-exponential dyadic eigenvalue-height growth $\sum_{j=0}^J b_j 2^j\log 2$ and linear-in-$n$ Toeplitz pencil complexity to obstruct [C2292](../claims/Yin_C_A2292_v1.md#decision-reviewed-finite-chains) dyadic chains even when $D(G)$ fails ([C755](../claims/Yin_C_A0755_v1.md#decision-reviewed-hyperbolic-examples)).
+Use the untwisted group basis on the A0006 inputs.
+For the unitary \(U=R_4 R_4'\) of [C2207](../claims/Yin_C_A2207_v1.md#four-conjugations), write \(U^{2^j}=\sum_b A_j(b)b\), \(R_4=\sum_{s\in S}\Phi(s)s\) with coefficients over the four circle variables.
+Inversion and \((U^l)^*=R_4 U^l R_4\) give
+\[
+  T_{2^{j+1}}=\sum_b\mathrm t_{\mathbb Z^4}(A_j(b)A_j(b^{-1})),\qquad
+  A_j(b^{-1})^*=\sum_{s,t\in S}\Phi(s) A_j(s^{-1} b t^{-1})\Phi(t).
+\]
+Here \(\mathrm t\) is summed on the matrix diagonal.
+The sum of squared coefficient norms is \(128k\) by unitarity, and \(4096^{2^j}A_j(b)\) is integral.
+For a sparse input \(A\), [C2207 (2)](../claims/Yin_C_A2207_v1.md#a-single-sequence) compares \(\sum_j (T_{2^j}-32\nu(A))\) with \(k-\mathcal P(A/4)\).
+For a twisted basis the displayed products would require their phases.
+
+For the other test take the graph in [C2210](../claims/Yin_C_A2210_v1.md#an-exact-example-for-every-square-matrix) with \(T_0=(I-A^*A)(I+A^*A)^{-1}\).
+On the positive support \(Q\) of \(|A|\), write \(\Lambda_j=-\mathrm t_Q\log(I-T_0^{2^{j+1}})\).
+By the scalar identity for \(1-x^{2n}\), for each finite \(r\)
+\[
+ \Lambda_0=\Lambda_r+\sum_{j=0}^{r-1}\mathrm t_Q\log(I+T_0^{2^{j+1}}).
+\]
+The nonnegative sum tends to \(\Lambda_0\) by scalar telescoping and monotone convergence, allowing infinity.
+Only for finite \(\Lambda_0\) does domination give \(\Lambda_r\to0\).
+If \(\Lambda_0=\infty\), every \(\Lambda_r\) is infinite since the summands are bounded, even for an injective input.
 
 ## Central Obstruction and Key Open Points
 
-- **Separating $T_{2^j}\asymp j^{-2}$ returns near $b=1$ from $j^{-1+\gamma}$ trapping**: on signed torsion-free $\mathbb{Z}\wr\mathbb{Z}$, identity-neighborhood returns still produce $T_{2^j}-D\asymp j^{-2}$, so bounding $\sum_j(T_{2^j}-D)$ via the Walsh RG map must couple $b\ne b^{-1}$ dispersion off $\{1\}$ with finite-support $4096^{2^j}$-integrality rather than forbidding near-identity concentration outright.
-- **Per-window negative deficit scaling and affiliated-versus-rational realization**: naive letter counting in [C769](../claims/Yin_C_A0769_v1.md#decision-reviewed-pencil-height) across a window of width $2^j$ charges $O(2^j k)$ negative deficit unless rank-$\le 2k$ boundary localization compresses the active deficit to $O(k)$ per doubling step, while bridging [C2296](../claims/Yin_C_A2296_v1.md#decision-reviewed-dyadic-recursion) from rational-closure witnesses $X\in R_{\mathbb{C}}(G)$ to general affiliated chains $(X,C,V)\in\mathcal{N}(G*F_2)$ in [C2292](../claims/Yin_C_A2292_v1.md#decision-reviewed-finite-chains) remains open when $A$ has continuous spectrum.
+On 30 December 2026 UTC the two tests gave distinct obstructions.
+In [C2179](../claims/Yin_C_A2179_v1.md#statement) take an odd prime, so inversion on the group has only the identity fixed.
+Apply the [finite sparse construction](../claims/Yin_C_A2206_v1.md#reduction-and-the-restriction-to-injective-inputs) to its one Gram template before evaluating.
+It preserves injectivity and divergence on the approximating groups and finiteness at the torsion-free limit.
+The formulas above hold in both cases.
+Even a prescribed finite initial segment of the coefficient calculations agrees for sufficiently large \(p,N\), since all labels, inverses and products in it have bounded word length.
+The sums in C2207 therefore cannot be controlled by such a segment and the absence of nonidentity fixed points of inversion.
+
+On the group of [C755](../claims/Yin_C_A0755_v1.md#statement), [C2515](../claims/Yin_C_A2515_v1.md#decision-reviewed-boundary-trajectories) gives a bounded logarithmic loss on the compressed graph projection, with boundary rank \(2k\) at all widths.
+The same forward boundary requires a total error at least \(n\gamma\) for the integral equations and the binomial observation at \(n\) transitions.
+The charge doubles with \(n\) because the same diagonal occurs once per transition.
+It gives no positive excess over two already charged copies.
 
 ## Next Discriminating Step and Decision Conditions
 
 [The tests of E6](../claims/Yin_C_E0006_v1.md#definition-of-the-class-of-tests) allow arbitrary fixed marked balls and positive tolerances on signed products of the indicated resolvents.
-The dyadic trajectories below use arbitrarily long words with exact relations.
-The comparison does not settle their costs.
+The dyadic trajectories use arbitrarily long words with exact relations.
 
-On a separate assignment, test the two proposals before expanding either one.
-
-1. For the unitary in [C2207](../claims/Yin_C_A2207_v1.md#decision-reviewed-positive-powers), compare the inversion formula for \(A_j(b^{-1})\) above on the inputs of [C1114](../claims/Yin_C_A1114_v1.md#statement) and [C2209](../claims/Yin_C_A2209_v1.md#statement) and on a torsion-free signed trinomial.
-   A useful distinction would have to survive the odd-prime examples in [C2179](../claims/Yin_C_A2179_v1.md#statement), where inversion also has no nonidentity fixed point.
-2. On the torsion-free hyperbolic example in [C755](../claims/Yin_C_A0755_v1.md#decision-reviewed-hyperbolic-examples), compare the negative determinant contribution of the length-\(n\) trajectory in [C2294](../claims/Yin_C_A2294_v1.md#decision-reviewed-eigenvalue-heights) with that of the boundary space of rank at most \(2k\).
-   If a linear bound in \(n\) holds, check the exact uniformity needed to apply the recursion of [C2296](../claims/Yin_C_A2296_v1.md#decision-reviewed-dyadic-recursion) without assuming \(D(G)\).
-   If the cost still grows like the window width, check whether it comes from the same boundary term at successive scales before inferring any divergence.
+Resume the inversion test only with a proposed signed estimate using longer words and a torsion-free property that fails on the odd prime examples.
+For the trajectory test, [C2515 (4)–(5)](../claims/Yin_C_A2515_v1.md#what-linear-estimate-would-control-the-dyadic-recursion) requires first taking long trajectories at a fixed number of atoms and then controlling the loss uniformly in that number.
+Requiring the bound for all integral presentations would already imply A0006 by adjoining independent equations.
+Resume with a way of measuring the projected trajectories alone or with a specific family of presentations for which a uniform estimate can be tested.
+The auxiliary contraction of [C2292](../claims/Yin_C_A2292_v1.md#group-inputs) need not come with a finite graph presentation.
 
 ## Evidence Pointers
 

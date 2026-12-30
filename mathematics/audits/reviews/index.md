@@ -2461,6 +2461,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2482](Yin_R_A2482_v1.md) | Independent review of the incidence rank comparison and disjoint dense subgraphs | [v1](Yin_R_A2482_v1.md) |
 | [Yin_R_A2483](Yin_R_A2483_v1.md) | Independent review of the finite support growth test and nilpotent coset decomposition | [v1](Yin_R_A2483_v1.md) |
 | [Yin_R_A2484](Yin_R_A2484_v1.md) | Independent review of local orders and circuit ranks in C2513 | [v1](Yin_R_A2484_v1.md) |
+| [Yin_R_A2485](Yin_R_A2485_v1.md) | Independent review of the Laurent polynomial in C2511 | [v1](Yin_R_A2485_v1.md) |
+| [Yin_R_A2486](Yin_R_A2486_v1.md) | Independent review of monic integral recovery at norm two in C2512 | [v1](Yin_R_A2486_v1.md) |
+| [Yin_R_A2487](Yin_R_A2487_v1.md) | Full and restricted determinant changes for the free trinomial in C2514 | [v1](Yin_R_A2487_v1.md) |
+| [Yin_R_A2488](Yin_R_A2488_v1.md) | Boundary trajectories and the cost of the terminal observation in C2515 | [v1](Yin_R_A2488_v1.md) |
+| [Yin_R_A2489](Yin_R_A2489_v1.md) | Independent review of the splitting at a singular threshold in C2516 | [v1](Yin_R_A2489_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

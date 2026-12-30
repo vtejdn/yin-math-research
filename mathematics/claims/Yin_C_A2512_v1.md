@@ -111,7 +111,7 @@ Now [C2505 (3)](Yin_C_A2505_v1.md#the-full-inverse-image) yields (1), contradict
 
 ## Current assessment
 
-[Selected decision](#decision-initial)
+[Selected decision](#decision-reviewed-integral-recovery)
 
 ## Assessment history
 
@@ -132,3 +132,22 @@ Now [C2505 (3)](Yin_C_A2505_v1.md#the-full-inverse-image) yields (1), contradict
 | dependency | [C2505](Yin_C_A2505_v1.md#decision-reviewed-one-segment) | Full inverse image and sharp stability (3). |
 | dependency | [C2503](Yin_C_A2503_v1.md#decision-reviewed-diameter) | Uniform gap above two for integral symmetric matrices and commuting family conclusions. |
 | dependency | [C2498](Yin_C_A2498_v1.md#decision-reviewed-branch-weights) | Single matrix spectral law and logarithmic bound. |
+
+### Decision reviewed-integral-recovery
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-30T06:18 |
+| status | proved |
+| reason | Reciprocity and the two logarithmic averages force both extreme coefficients to be units. The resulting product of outer roots recovers the polynomial, and the integral norm gap then makes the compactness argument uniform. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | Exact integrality, uniform recovery and consequences for commuting matrices. |
+| argument | [Argument](#argument) | Two averages, product of outer roots and compactness argument. |
+| dependency | [C2511](Yin_C_A2511_v1.md#decision-reviewed-laurent-family) | Laurent family for an infinite spectrum and a linearly growing union of supports. |
+| dependency | [C2510](Yin_C_A2510_v1.md#the-spectral-test) | Bound for new positions at every degree when the norm is at most two. |
+| dependency | [C2505](Yin_C_A2505_v1.md#decision-reviewed-one-segment) | Full inverse image and sharp stability (3). |
+| dependency | [C2503](Yin_C_A2503_v1.md#decision-reviewed-diameter) | Uniform gap above two for integral symmetric matrices and commuting family conclusions. |
+| dependency | [C2498](Yin_C_A2498_v1.md#decision-reviewed-branch-weights) | Single matrix spectral law and logarithmic bound. |
+| review | [R2486](../audits/reviews/Yin_R_A2486_v1.md#finding) | Independent verification of the full statement and argument, the input interfaces, exact integrality and the uniform approximation including its applications. |
