@@ -111,7 +111,23 @@ If the same formula gives the required accuracy on the initial input and on the 
 For approximate graph equations either this cost persists or their matrix with the input fixed to zero already has the required positive small spectrum.
 The bound counts differences of exponents under rotation and need not hold for the count of monomials with unrestricted coefficients.
 Stop repeating this test for a common low degree formula.
-Instead try to read the ordered instructions without either first return and test the joint output without prescribing the two separate responses.
+[C2619](../claims/Yin_C_A2619_v1.md#decision-reviewed-geometric-clock) removes both first returns.
+The clock uses one common threshold for two arrays, two sums of powers of genuine group elements and one equation per input.
+The selected starting event costs only the inverse cube of the number of times.
+All translates of the comparisons commute.
+[C2620](../claims/Yin_C_A2620_v1.md#decision-reviewed-common-permutation-action) retains this commutation in one system on a finitely generated torsion-free group with the divergent tail at all large depths.
+[C2621](../claims/Yin_C_A2621_v1.md#decision-reviewed-simultaneous-rounding) gives a positive smooth function and its reciprocal with dyadic Fourier coefficients, a reflection recovering the comparison and an integrable logarithm of its denominator.
+It also limits the decay for this particular comparison.
+In [C2622](../claims/Yin_C_A2622_v1.md#decision-reviewed-single-dyadic-coefficient) one smooth coefficient \(D\) on a copy of \(\mathbb Z^6\) gives \(\mathcal P(A+DI)=-\infty\) for an integral selfadjoint matrix \(A\), with \(A+DI\) injective.
+That coefficient has logarithm zero, double exponential decay in the stated ambient word length and only dyadic rational Fourier coefficients.
+Every fixed polynomial matrix in it over the abelian normal subgroup has a power estimate for positive small singular values.
+The comparison uses conjugates of \(D\), and \(D\) has infinite support.
+[C2623](../claims/Yin_C_A2623_v1.md#decision-reviewed-geometric-guard) tests the final output after replacing the time comparisons, with no separate control of the intermediate readings.
+Keep the same left factor between each call and its added equation, allowing different factors with separate equations.
+With the added identity instruction, integral tests over the virtually abelian clock and nonnegative main auxiliary pivot logarithm give a nonnegative logarithm for the full square.
+Even for arbitrary integral tests a uniform failure would force smaller squares with unbounded loss or one nonintegral nullity.
+Stop these replacements with matching equations.
+Return to this compression with a different way of testing the times, a joint expression outside the stated height evaluation, or a mechanism retaining the small spaces after removing the infinite support in the new abelian normal subgroup.
 The earlier circuits still concern the uniform question without any interval test.
 [C2575](../claims/Yin_C_A2575_v1.md#decision-reviewed-independent-outputs) realizes the whole finite section when every nonidentity right translate has trivial transport on its closed walks.
 With an independent coordinate group per translate and the full matrix injective, the section gives the desired upper bound on the logarithm.
