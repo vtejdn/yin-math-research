@@ -115,6 +115,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    The mixed ultralimit rank on the tensor product of the rank closures dominates the spatial rank and is multiplicative on elementary tensors of matrices.
    Agreement on two star subalgebras passes to the rank closures of their regular closures, and agreement holds when one factor is commutative.
    Test whether the scalar limit can be built from such algebras and regular group representations without prescribed unitary lifts.
+   [C2501](../claims/Yin_C_A2501_v1.md#decision-reviewed-short-cycles) forces linearly many cycles of length at most \(4L\), disjoint even in the matching labels, in the bipartite graph of the deficient product when \((1+1/L)\alpha<r_G(X)\).
+   This works after **any** simultaneous grouping of the matching pairs into blocks of bounded size, for sufficiently large \(q\) and without any cost hypothesis.
+   It uses only fixed supports on the resulting diagonal blocks.
+   Test whether an obstruction persists on the graph identifying each row with its matched column and ignoring repeated undirected edges.
    [C2328](../claims/Yin_C_A2328_v1.md#decision-reviewed-coefficient-lattices) gives a modulus bound by replacing the coefficient lattice of all products of two geometric sums in the test by bounded generators.
    Even on a deficient square of identity augmentation in C2013, modulo \(b^a\) one fixed row of the multiplier needs at least \(c a^{1/3}\) such products of arbitrary lengths.
    For the divided residual itself, the following steps extend the single cyclic function result of [C764](../claims/Yin_C_A0764_v1.md#decision-reviewed-cyclic-functions) to several commuting inverse differences in one product.
