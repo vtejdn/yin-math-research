@@ -126,7 +126,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    Even allowing one-way edges, for fixed nonzero scalar \(X\) and fixed coefficients over that division ring, this nullity is \(o(N)\) as \(q\) tends to infinity, uniformly in the integer matrices.
    [C2506](../claims/Yin_C_A2506_v1.md#decision-reviewed-weighted-edges) bounds the gain in rank from these labels by \(5(n+m)/(2(L+1))\) on an \(m\)-by-\(n\) block matrix over any finite tracial algebra when the simple graph has girth greater than \(2L\).
    Thus a fixed proportional deficit in the scalar division ring case forces linearly many vertex-disjoint short cycles in the simple graph, without any bound on degrees or heights.
-   Test whether the same exclusion holds for fixed rectangular coefficients in place of scalars over the division ring.
+   [C2507](../claims/Yin_C_A2507_v1.md#decision-reviewed-simultaneous-pivots) chooses coordinate sets for right subspaces over a complex division ring, simultaneously for any fixed list of local rank tests with arbitrary integral multiples of \(q\).
+   The required bases have entries in a fixed finite-dimensional complex space.
+   Test whether the maximizing subspaces for fixed rectangular coefficients can be restricted to such bases at small total loss.
    [C2328](../claims/Yin_C_A2328_v1.md#decision-reviewed-coefficient-lattices) gives a modulus bound by replacing the coefficient lattice of all products of two geometric sums in the test by bounded generators.
    Even on a deficient square of identity augmentation in C2013, modulo \(b^a\) one fixed row of the multiplier needs at least \(c a^{1/3}\) such products of arbitrary lengths.
    For the divided residual itself, the following steps extend the single cyclic function result of [C764](../claims/Yin_C_A0764_v1.md#decision-reviewed-cyclic-functions) to several commuting inverse differences in one product.
