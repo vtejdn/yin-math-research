@@ -9,7 +9,6 @@ The entry file is [main.tex](main.tex).
 It inputs the three section files in `sections/` ([introduction.tex](sections/introduction.tex), [preliminaries.tex](sections/preliminaries.tex), and [main-theorem.tex](sections/main-theorem.tex)) and the local cited-items-only BibTeX subset [references.bib](references.bib).
 Complete bibliographic data remains in the [canonical bibliography](../../../../literature/references.bib).
 No figures or external network inputs are required.
-Current writing opinions are in [revisions.md](revisions.md).
 
 ## Writing Choices
 
