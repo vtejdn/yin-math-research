@@ -495,7 +495,15 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2519 v4](../claims/Yin_C_A2519_v4.md#decision-reviewed-monomial-models) first partitions the permutation sites, then partitions the sites of the finite regular representations.
    A trace pairing suffices in the second partition, where the subspaces need not be invariant under the finite group.
    This gives the sign on arbitrary graphs with those vertices and amenable edges, even if every sofic quotient kills the edge images.
-   Set aside further enlargements of the vertex class until they can address the negative examples of [C755](../claims/Yin_C_A0755_v1.md#decision-reviewed-hyperbolic-examples) or supply a new estimate on uncontrolled groups.
+   The endpoint question on [S42](Yin_S_A0042.md#next-discriminating-step-and-decision-conditions) led to a vertex estimate for an arbitrary essentially free probability preserving action in [C2534](../claims/Yin_C_A2534_v1.md#decision-reviewed-measured-blocks).
+   It uses a determinant hypothesis allowing all measurable integer coefficients.
+   The Bernoulli case of this hypothesis is given by effectively closed tests and holds on a simultaneous choice of the finitely presented torsion-free family of C590 by [C2535](../claims/Yin_C_A2535_v1.md#decision-reviewed-bernoulli-tests).
+   [C2536](../claims/Yin_C_A2536_v1.md#decision-reviewed-measured-graphs) passes this condition through graphs with arbitrary amenable edges, allowing repeated applications.
+   The finite partitions are identical at both ends, and their center colors control the error on each full corner in C2534.
+   These conclusions leave open the price of changing selected coefficients for vertices with only the group-ring hypothesis.
+   Neither sign hypothesis can hold for [C755](../claims/Yin_C_A0755_v1.md#decision-reviewed-hyperbolic-examples), whose fixed inputs have negative logarithm.
+   For such groups test an actual finite loss per use of the original labels, allowing arbitrary integer matrix size within a fixed list only when the loss scales at most linearly in that size.
+   Set aside further enlargements of the vertex class until they can address the negative examples of C755 or supply a new estimate on uncontrolled groups.
    In the [Higman group example](../claims/Yin_C_A1601_v1.md#markings) the edge itself is free nonabelian, and the finite quotients at the vertices do not separate that edge as shown in [C2519 v1](../claims/Yin_C_A2519_v1.md#limits-of-the-argument).
    For fixed integral polynomials on the four generators and their conjugates by $(abcd)^n$, return to a uniform bound in $n$ when an estimate can handle that nonamenable edge or avoid its repeated crossings.
    For the entropy test of [C692](../claims/Yin_C_A0692_v1.md#statement), use all integral forms compressed to the same subspace.

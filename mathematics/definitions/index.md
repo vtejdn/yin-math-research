@@ -7,6 +7,26 @@ Consumer links identify recorded statement uses, preserved proof versions or com
 
 ## Group index
 
+### Measured determinants and integer coefficients
+
+[C2535](../claims/Yin_C_A2535_v1.md#definition-of-the-measured-determinant-condition) gives the measured determinant condition for an action and for a group, and writes \(\mathsf B\) for the Bernoulli shift with nonatomic base.
+The [LSW10 source notes](../audits/literature/LSW10/readme.md#yin) record the orbit ring, finite translation convention and conversion from right to left multiplication.
+The [finite word tests](../claims/Yin_C_A2535_v1.md#conclusions) use the [monomial column distance](../claims/Yin_C_A0708_v1.md#column-distance) with no restriction on the entries at fixed positions.
+The [graph assertion](../claims/Yin_C_A2536_v1.md#statement) uses the action, group and Bernoulli conditions separately.
+
+### Heights and minimizing projections for lattice metrics
+
+[C676](../claims/Yin_C_A0676_v1.md#statement) gives the subspace height for the group ring.
+The [integral ring and admissible subspaces of C2534](../claims/Yin_C_A2534_v1.md#the-ring-and-height) allow measurable diagonal functions in the [block estimate](../claims/Yin_C_A2534_v1.md#the-estimate-on-blocks) applied in [C2536](../claims/Yin_C_A2536_v1.md#regularizing-and-applying-the-common-forms).
+[C2521](../claims/Yin_C_A2521_v1.md#statement) defines the projection by the lattice minima of inverse compressions.
+The [vertex proof in C2519 v4](../claims/Yin_C_A2519_v4.md#statement) uses these projections with the [fixed-position subgroups of C2524](../claims/Yin_C_A2524_v1.md#statement).
+
+### Stationary selections and repeated Gram identities
+
+The [stationary projections of C2525](../claims/Yin_C_A2525_v1.md#statement) have density measured in expectation, with the normalized trace on the site coordinates.
+The [signed recursion of C2074](../claims/Yin_C_A2074_v1.md#a-fixed-negative-factor-at-every-step) and the [integral condition of C2529](../claims/Yin_C_A2529_v1.md#an-ungraded-construction-test) have different hypotheses on their supports.
+[C2532 v2](../claims/Yin_C_A2532_v2.md#statement) fixes a last link and [C2533](../claims/Yin_C_A2533_v1.md#statement) gives the finite constructions at growing width.
+
 ### Intertwiners and choices of modules
 
 [C1991](../claims/Yin_C_A1991_v1.md#separate-choices) specifies the submodule and quotient chosen using only the dimension of the acting algebra and the original size.

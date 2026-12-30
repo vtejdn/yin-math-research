@@ -45,7 +45,26 @@ Across amalgamated edges killed by every sofic quotient, cyclic-wreath local-emb
    In a stack \(T(z_1,\ldots,z_m,x)=(X_i z_i+Y_i x)_i\) over free factors satisfying \(D\), let \(r\) be the rank of the common columns after projecting away the private images.
    [C2433](../claims/Yin_C_A2433_v1.md#decision-reviewed-five-residual-ranks) gives the sign for \(r\le5\) with that integer rank hypothesis on each factor.
    [C2436](../claims/Yin_C_A2436_v1.md#decision-reviewed-half-residual-rank) gives \(\mathcal P(T)\ge-r/2\) without the rank hypothesis or any restriction on \(r\).
-   Test the entropy inequality in dimension six and whether unitary steps in a long word can be charged only at their endpoints when the minimizing scalar metric mixes intermediate coordinates.
+   On 30 December 2026 UTC I tested the contribution of the paired interior coordinates in [C736](../claims/Yin_C_A0736_v1.md#eliminating-the-word-variables).
+   On disjoint pairs \(x_i-g x_j=0\) with \(g\ne1\), the kernel \(P\) has scalar expectation \(I/2\) and \(2h(P)=\tfrac n2\log 2\) on their \(n\) coordinates by integral projection onto one side and inclusion of the two copies.
+   For a real positive scalar metric \(B\), compressing the logarithm gives \(\ell_P(B)\ge\tfrac12\log\det B\).
+   Indeed the inverse after compression of \(B+tI\) is at most the compression of the inverse by the Schur complement.
+   Integrate this inequality with the usual common subtraction for the logarithm and use the scalar expectation of \(P\).
+   This pays the entropy term even with mixed coordinates.
+   Alternatively apply [C2431 (7)](../claims/Yin_C_A2431_v1.md#estimating-the-variational-terms) before the monotonicity substitution, with one coordinate per step and rank increments zero or one.
+   It charges the first pivot of each pair, since its entropy penalty vanishes in these two cases.
+   Ordering along the separate paths then charges each interior pivot just once.
+   Neither calculation controls the remaining endpoint pivots for a metric conditioning on the whole path.
+   A single exchange in C692 also needs control of its kernel, even if one attempts it on several copies with a determinant hypothesis on products.
+   The search covered C691–C693, the height and matching tests, D112 and D113, the local literature on mixed identities, the public discovery in C2516 and external work on arithmetic subspaces and free products.
+   There is now a different sufficient hypothesis for a zero cost at every length.
+   With all integer functions of a common essentially free action, [C2534](../claims/Yin_C_A2534_v1.md#decision-reviewed-measured-blocks) identifies the minimizing subspaces in every finite measurable block.
+   [C2535](../claims/Yin_C_A2535_v1.md#decision-reviewed-bernoulli-tests) supplies the required Bernoulli tests for a simultaneous choice in C590.
+   [C2536](../claims/Yin_C_A2536_v1.md#decision-reviewed-measured-graphs) gives the measured bound on any countable graph with amenable edge groups whenever the action has it on each vertex.
+   In particular the Bernoulli condition survives the graph operation itself.
+   No hypothesis about detecting the incidences in a sofic quotient is needed.
+   For the original single-group question test whether the diagonal integer functions can be paid for using determinant bounds on iterated cyclic wreath products, or whether the ordinary sign can control the entropy cost without those functions.
+   Return to the scalar pivot method with an estimate on the actual endpoint metrics or a new inequality on the dimension-six test.
 2. **Test undetected-edge doubles ([C695](../claims/Yin_C_A0695_v1.md#decision-reviewed-amenable-edges), [C1288](../claims/Yin_C_A1288_v1.md#decision-reviewed-invisible-edges), [D115](../drafts/Yin_D_A0115.md#finitely-presented-groups-with-a-nonabelian-free-edge)).**
    Test whether $D(-)$ transfers across the finitely presented doubles over sofic-undetected nonabelian free or finite-$p$ edges of `D115` beyond the torsion-free abelian centralizer setting of `C1287`–`C1288` (coordinated with [Yin_S_A0049](Yin_S_A0049.md#route)) without assuming cyclic-wreath tower bounds in advance.
 
