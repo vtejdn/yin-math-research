@@ -932,3 +932,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [APS17 unaudited discovery overview](APS17/readme.md#unaudited-discovery-overview) | Logarithmic sums of singular values and maximum weights of disjoint paths in planar networks. |
 | [FF56 unaudited discovery overview](FF56/readme.md#unaudited-discovery-overview) | Maximum flow and minimum cut capacity for flows on undirected chains. |
 | [Gal57 unaudited discovery overview](Gal57/readme.md#unaudited-discovery-overview) | Minimum cut theorem with separate real capacities for the two directions of an arc. |
+| [DKS10 unaudited discovery overview](DKS10/readme.md#unaudited-discovery-overview) | Periodic Jacobi matrices, the discriminant and the isospectral torus. |
