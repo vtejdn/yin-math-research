@@ -936,3 +936,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [MS12 unaudited discovery overview](MS12/readme.md#unaudited-discovery-overview) | The spectral gap above two for integer symmetric matrices and the finite list below 2.019. |
 | [CSZ20 unaudited discovery overview](CSZ20/readme.md#unaudited-discovery-overview) | Equality for the monic Chebyshev norm on real sets and full polynomial inverse images. |
 | [KP10 unaudited discovery overview](KP10/readme.md#unaudited-discovery-overview) | Strong uniqueness of best approximations and the sharp constant at the interval Chebyshev polynomial. |
+| [Tao08c unaudited discovery overview](Tao08c/readme.md#unaudited-discovery-overview) | Multiplicative energy and the noncommutative Balog–Szemerédi–Gowers theorem. |
+| [BGT12 unaudited discovery overview](BGT12/readme.md#unaudited-discovery-overview) | Small product sets, right cosets and subgroups with nilpotent quotients by finite normal subgroups. |
