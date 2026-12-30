@@ -597,6 +597,9 @@ Test simultaneous use of the same multiplication table at different cosets, keep
    A linear circuit pays \((m+n)(\log 2)/2\) for an integral \(m\)-by-\(n\) gate at a vertex outside a chosen clique and nothing for arbitrary integral gates on the clique.
    The estimate survives the stated actions, including the passage through a quotient with Følner sets.
    This bounds the loss by the width of the computations in vertex groups, which can still grow with fixed group-ring support.
+   [C2586](../claims/Yin_C_A2586_v1.md#decision-reviewed-product-actions) eliminates this loss for the product of the separate Bernoulli actions, with no repetitions required beyond the actual list of vertices.
+   With just one potentially nonsofic vertex its own Bernoulli bound suffices.
+   The distinction between that product action and a single shift on the whole product matters for the random permutations in (2) there.
    [C2369](../claims/Yin_C_A2369_v1.md#decision-reviewed-flag-prices) determines the exact prices for a free quotient given prices on the kernel.
    One use of a basis letter tests the total positive variation of the change in height along any one flag of subspaces, divided by the ambient width.
    The converse uses the angles between successive spaces and requires no extra charge.
@@ -625,6 +628,15 @@ Test simultaneous use of the same multiplication table at different cosets, keep
    [C2539](../claims/Yin_C_A2539_v1.md#decision-reviewed-lamp-costs) rules out vanishing normalized graph costs to make this change in the regular lamp representation unless the chosen operator already belongs to the integral group ring.
    Even allowing other representations, simultaneous inexpensive models of the translations and one fair bit would require soficity.
    See [S42](Yin_S_A0042.md#next-discriminating-step-and-decision-conditions) for the limits of these obstructions.
+   [C2588](../claims/Yin_C_A2588_v1.md#decision-reviewed-no-sofic-images) gives one family of finitely presented torsion-free groups with the Bernoulli bound and integer complex ranks.
+   Depending on halting, they are sofic or every homomorphism to a sofic group is trivial.
+   [C2589](../claims/Yin_C_A2589_v1.md#decision-reviewed-isometric) achieves the latter restriction by isometric enlargement of any countable group, preserving the Bernoulli test in both directions and the full singular law of every original matrix.
+   Thus the restriction still retains all the negative examples and the entire lower-bound problem.
+   [C2590 (2)](../claims/Yin_C_A2590_v1.md#decision-reviewed-two-letters) retains the exact infimum of every template on one fixed two-generator finitely presented torsion-free group with only trivial sofic images.
+   Appending a positive block of order two and cost at most 26 keeps the logarithm and makes the support generate the entire group.
+   Part (3) permits simultaneous positivity and identity augmentation when testing finiteness.
+   An infinite negative infimum still need not yield an individual example by this argument.
+   Set aside distinctions based only on the presence of these images.
    Neither sign hypothesis can hold for [C755](../claims/Yin_C_A0755_v1.md#decision-reviewed-hyperbolic-examples), whose fixed inputs have negative logarithm.
    For such groups test an actual finite loss per use of the original labels, allowing arbitrary integer matrix size within a fixed list only when the loss scales at most linearly in that size.
    Set aside further enlargements of the vertex class until they can address the negative examples of C755 or supply a new estimate on uncontrolled groups.

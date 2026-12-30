@@ -950,4 +950,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [HK15 unaudited discovery overview](HK15/readme.md#unaudited-discovery-overview) | Radial spherical functions, positive and conditionally negative definite functions on free groups. |
 | [Bac08 unaudited discovery overview](Bac08/readme.md#unaudited-discovery-overview) | Lattice minima, Mordell's inequality and successive Hermite constants. |
 | [MY14 unaudited discovery overview](MY14/readme.md#unaudited-discovery-overview) | Trace lower bound for connected positive definite symmetric integer matrices. |
+| [CHR14 unaudited discovery overview](CHR14/readme.md#unaudited-discovery-overview) | Soficity of graph products and graphs of groups with amenable edges. |
+| [CDH+25b unaudited discovery overview](CDH%2B25b/readme.md#unaudited-discovery-overview) | Graph independence, diagonal centering and permutation models of graph products. |
+| [GKP26 unaudited discovery overview](GKP26/readme.md#unaudited-discovery-overview) | Orbit tests for graph actions, transitive actions with amenable stabilizer and sofic graph wreath products. |
+| [Rol13 unaudited discovery overview](Rol13/readme.md#unaudited-discovery-overview) | Split quasicocycles and quasimorphisms on free products. |
 | [Gup26/Yin_U001](Gup26/Yin_U001.md#gup26-u001) | Global nilpotent coset covering for a torsion-free group in Corollary 1.2 (1) of v2. |

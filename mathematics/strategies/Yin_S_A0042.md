@@ -88,6 +88,18 @@ Across amalgamated edges killed by every sofic quotient, cyclic-wreath local-emb
    Set aside weak approximation by such exchanges until there is control of the kernel and of the logarithm on that smaller matrix.
 2. **Test undetected-edge doubles ([C695](../claims/Yin_C_A0695_v1.md#decision-reviewed-amenable-edges), [C1288](../claims/Yin_C_A1288_v1.md#decision-reviewed-invisible-edges), [D115](../drafts/Yin_D_A0115.md#finitely-presented-groups-with-a-nonabelian-free-edge)).**
    Test whether $D(-)$ transfers across the finitely presented doubles over sofic-undetected nonabelian free or finite-$p$ edges of `D115` beyond the torsion-free abelian centralizer setting of `C1287`–`C1288` (coordinated with [Yin_S_A0049](Yin_S_A0049.md#route)) without assuming cyclic-wreath tower bounds in advance.
+   [C2584](../claims/Yin_C_A2584_v1.md#decision-reviewed-finite-orbits) gives the Bernoulli bound on extensions with a free kernel, assuming the measured bound for every essentially free action of the quotient.
+   This includes a fold injective on the vertex groups, since its kernel acts freely on the tree.
+   Other kernels can use the random finite index test there.
+   [C2585](../claims/Yin_C_A2585_v1.md#decision-reviewed-graph-colors) uses only a specific action for a permuted free family.
+   In particular the HNN extension centralizing \(A\le J\) is the semidirect product of the free group on \(J/A\) by \(J\), by the coset presentation in [C557 (6)](../claims/Yin_C_A0557_v1.md#soficity-of-the-group-with-the-extra-letter).
+   The required action has independent labels on \(J/A\) and on \(J\).
+   [C2587](../claims/Yin_C_A2587_v1.md#decision-reviewed-invisible-edges) settles the indicated D115 examples with the selection of C2535 and no advance tower hypothesis.
+   It matches the kernels on both incidences even for arbitrary twists, for the retractions or the two finite tests there.
+   Every finitely generated residually finite group occurs as an invisible edge in these examples.
+   Set aside these instances.
+   For an arbitrary vertex with only the group ring sign, the cost of the extra measurable coefficients remains open.
+   Test whether the two endpoints can be treated together without the retractions or the measured hypothesis.
 
 ## Evidence Pointers
 

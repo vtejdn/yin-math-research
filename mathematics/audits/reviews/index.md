@@ -2539,6 +2539,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2560](Yin_R_A2560_v1.md) | Independent review of the shortest relation comparison at every order in C2581 | [v1](Yin_R_A2560_v1.md) |
 | [Yin_R_A2561](Yin_R_A2561_v1.md) | Independent review of growing matrices and common lifts for matching groups in C2582 | [v1](Yin_R_A2561_v1.md) |
 | [Yin_R_A2562](Yin_R_A2562_v1.md) | Independent review of successive residuals and translated supports in C2583 | [v1](Yin_R_A2562_v1.md) |
+| [Yin_R_A2563](Yin_R_A2563_v1.md) | Independent review of random finite index subgroups and finite orbits in C2584 | [v1](Yin_R_A2563_v1.md) |
+| [Yin_R_A2564](Yin_R_A2564_v1.md) | Independent review of graph colors and measured permutation tests in C2585 | [v1](Yin_R_A2564_v1.md) |
+| [Yin_R_A2565](Yin_R_A2565_v1.md) | Independent review of graph products and products of Bernoulli actions in C2586 | [v1](Yin_R_A2565_v1.md) |
+| [Yin_R_A2566](Yin_R_A2566_v1.md) | Independent review of compatible invisible edges and the prescribed groups in C2587 | [v1](Yin_R_A2566_v1.md) |
+| [Yin_R_A2567](Yin_R_A2567_v1.md) | Independent review of the determinant bound and the sofic dichotomy in C2588 | [v1](Yin_R_A2567_v1.md) |
+| [Yin_R_A2568](Yin_R_A2568_v1.md) | Independent review of the isometric enlargement and simultaneous determinant tests in C2589 | [v1](Yin_R_A2568_v1.md) |
+| [Yin_R_A2569](Yin_R_A2569_v1.md) | Independent review of two-generator groups and the fixed determinant tests in C2590 | [v1](Yin_R_A2569_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
