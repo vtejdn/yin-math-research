@@ -200,7 +200,12 @@ Test simultaneous use of the same multiplication table at different cosets, keep
    [C2602](../claims/Yin_C_A2602_v1.md#decision-reviewed-column-growth) rules out limiting the search in C2559 to polynomial energy or support on growing sparse pencils.
    For some \(\delta>0\), detecting the mean loss \(\asymp\log N\) costs at least \(\exp(N^\delta)\) in both resources even at three terms per row and column with a bounded inverse.
    With torsion one integral scalar admits unbounded scores that grow sublinearly in the logarithm of the energy cutoff.
-   Test a bound on the integral in C2601 using the right translation structure of the original torsion-free labels, with no restriction to a polynomial number of occupied sites.
+   [C2628 v2](../claims/Yin_C_A2628_v2.md#decision-reviewed-exceptional-orbit) bounds the mixed Gram matrices at two real shifts on any two incoming families, although their sum with the third recovers the original inverse.
+   On cyclic orbits the upper bounds persist and the uniform input lower bound has the exception (5a), which refutes [v1](../claims/Yin_C_A2628_v1.md#decision-cyclic-counterexample).
+   [C2629](../claims/Yin_C_A2629_v1.md#decision-reviewed-cyclic-window) uses just one cyclic orbit in a conjugate of the original subgroup.
+   With integral polynomials of degree growing linearly in the resolution parameter, both questions reduce to the weighted sum of the circle maxima in (2).
+   A fixed torsion-free example of zero logarithm rules out both a uniform bound on the individual ratios and a bound on the sum of the squared maxima.
+   Test whether concentration at the maximizing angles can be charged across intervals using the common integer recurrence for the coefficients.
    [C2560](../claims/Yin_C_A2560_v1.md#decision-reviewed-polynomial-model) shows why even an arbitrarily slow unbounded additive error is insufficient in the model with an extra real variable.
    The model permits arbitrary translations from the stated groups but its group unitaries do not span the full integral algebra.
    [C2561](../claims/Yin_C_A2561_v1.md#decision-reviewed-rounding) forces the trace square rounding cost in C2559 (3) arbitrarily high with a scalar on the two-dimensional torus, even allowing every right coisometry and every real dilation at least one.
@@ -459,7 +464,9 @@ Test simultaneous use of the same multiplication table at different cosets, keep
    [C2625](../claims/Yin_C_A2625_v1.md#decision-reviewed-orbit-dimensions) extends the rank comparison through width five when both intersection dimensions are integers.
    Width six already admits a strict difference with integral intersection dimensions.
    [C2626](../claims/Yin_C_A2626_v1.md#decision-reviewed-phase-scalar) shows that a difference through width five even for arbitrary operator projections would force a scalar group-ring nullity strictly between zero and one half and thus a torsion-free integral divergence.
-   This leaves open a lower bound for the repeated phase logarithm even at common full rank.
+   [C2627](../claims/Yin_C_A2627_v1.md#decision-reviewed-closed-walks) compares the whole logarithmic curve to the leading unit of the two by two matrix whenever closed walks surviving one phase also survive two independent phases.
+   In particular the two incidence maps in (5) permit a sum of ranks above one even on connected support.
+   For an unrestricted lower bound one still needs to handle walks where the two phase exponents cancel only after identification, including the commutator with equal coefficients.
    [C2471](../claims/Yin_C_A2471_v1.md#decision-reviewed-free-products) gives a sharp comparison with every coupling in arbitrary width.
    For products free over a common tracial algebra the leading logarithms differ from the infimum over intermediate metrics by at most one binary entropy term per interface.
    A single free letter repeated across all coordinates works for two matrices over any group.
