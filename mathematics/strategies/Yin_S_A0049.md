@@ -235,7 +235,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2510](../claims/Yin_C_A2510_v1.md#decision-reviewed-linear-growth) gives a finite test for covering the supports of all powers by boundedly many right cosets of nilpotent subgroups on torsion-free groups.
    Linear growth of the union through a sufficiently long initial segment suffices, as does a real monic polynomial of norm sufficiently close to two.
    After multiplying by a fixed scalar polynomial, all rows split into trajectories of finite matrices over these subgroups.
-   Look for a nonconstant family of eigenvalues on the circle by retaining one distant height in a small quotient of a nilpotent subgroup.
+   [C2511](../claims/Yin_C_A2511_v1.md#decision-initial) proposes retaining a distant height in a small quotient to find a nonconstant integral Laurent family in every infinite spectrum under linear support growth.
+   [C2512](../claims/Yin_C_A2512_v1.md#decision-initial) proposes recovering a monic integral polynomial at norm two by averaging over that family and the full inverse image.
+   Check the two arguments independently in this order, especially the restriction to the row trajectory and integrality of the product of outer roots.
+   Even if both hold, the test restricts the spectrum and leaves the unrestricted torsion-free determinant problem open.
    [C2449](../claims/Yin_C_A2449_v1.md#decision-reviewed-random-rows) estimates all regularized logarithms after independently combining a block of rows at each group element.
    It suffices to optimize one positive weight per block on the original group.
    Finiteness is equivalent to finiteness for the deterministic stacks minimizing the rank formula.
