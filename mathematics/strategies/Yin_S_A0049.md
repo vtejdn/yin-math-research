@@ -81,7 +81,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    Thus linear soficity cannot supply the regular rank in general.
    [C2487](../claims/Yin_C_A2487_v1.md#decision-reviewed-diffuse-rank) preserves the obstruction even for a diffuse word-hyperbolic group with stably finite group ring over every stably finite ring.
    Its central quotient construction gives fixed supports and a single central target on an infinite cyclic extension of a diffuse hyperbolic group.
-   Test whether a rank for the scalar entries of the modular factors can coexist with the regular rank of the group labels on commuting copies.
+   [C2489](../claims/Yin_C_A2489_v1.md#decision-reviewed-incompatible-coefficients) gives a simple complete unit-regular complex coefficient ring with a faithful rank, but no rank on the group ring extends the regular group rank.
+   The group ring is stably finite on all tensor powers, yet inverting one central difference makes a matrix ring properly infinite.
+   Isolate a finite pencil detecting the obstruction to tracial realization and compare the rank cost of imposing commutation with adjoining a free copy.
    [C2488](../claims/Yin_C_A2488_v1.md#decision-reviewed-factor-cost) charges each factor at least order \(mn\) signed additions at precision \(p^m\) and outer width \(n\) for the fixed supports of C2484.
    This holds for the scalar coefficient maps modulo \(p^m\) and for each lift on those supports even with free unitary multipliers.
    For a fixed left factor and target with a regular rank deficit, right supports expand every finite subset of every coset set with a stabilizer satisfying the determinant sign by at least order \(\log q\) at modulus \(q\).
