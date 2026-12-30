@@ -501,6 +501,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2536](../claims/Yin_C_A2536_v1.md#decision-reviewed-measured-graphs) passes this condition through graphs with arbitrary amenable edges, allowing repeated applications.
    The finite partitions are identical at both ends, and their center colors control the error on each full corner in C2534.
    These conclusions leave open the price of changing selected coefficients for vertices with only the group-ring hypothesis.
+   [C2539](../claims/Yin_C_A2539_v1.md#decision-reviewed-lamp-costs) rules out vanishing normalized graph costs to make this change in the regular lamp representation unless the chosen operator already belongs to the integral group ring.
+   Even allowing other representations, simultaneous inexpensive models of the translations and one fair bit would require soficity.
+   See [S42](Yin_S_A0042.md#next-discriminating-step-and-decision-conditions) for the limits of these obstructions.
    Neither sign hypothesis can hold for [C755](../claims/Yin_C_A0755_v1.md#decision-reviewed-hyperbolic-examples), whose fixed inputs have negative logarithm.
    For such groups test an actual finite loss per use of the original labels, allowing arbitrary integer matrix size within a fixed list only when the loss scales at most linearly in that size.
    Set aside further enlargements of the vertex class until they can address the negative examples of C755 or supply a new estimate on uncontrolled groups.
@@ -689,6 +692,14 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
 3. **Unweighted terminal prediction loss, two-direction omission completions, and single-reflection / excess-count-one trinomial bounds (`C1414`, `C1650`, `C1917`, `C1920`, `C2053`, `C2137`, `C2144`, `C2151`, `C2154`).**
    Test integrability of the unweighted terminal loss $W_0$ ([C1414](../claims/Yin_C_A1414_v1.md#distances), [C1650](../claims/Yin_C_A1650_v1.md#diagonalizing-up-to-an-integrable-error)) and single-site tolerance bounds ([C1993 (2)](../claims/Yin_C_A1993_v1.md#decision-reviewed-interpolation-rates)) on [C1697](../claims/Yin_C_A1697_v1.md#statement) scalar coordinates, test whether [C1920](../claims/Yin_C_A1920_v1.md#decision-reviewed-completions)'s two-direction omission completions can cancel while obeying [C1917](../claims/Yin_C_A1917_v1.md#decision-reviewed-cycle-constraints)'s three-plane cycle restrictions, and test finite harmonic return sums for [C2151](../claims/Yin_C_A2151_v1.md#decision-reviewed-reflection-walks)'s single four-dimensional reflection walk alongside [C2154](../claims/Yin_C_A2154_v1.md#decision-reviewed-path-count)'s excess-count-one signed trinomials ([C2053](../claims/Yin_C_A2053_v1.md#decision-reviewed-primitive-walks), [C2155](../claims/Yin_C_A2155_v1.md#decision-reviewed-long-returns)).
    On word-hyperbolic and random-matching benchmarks (where [C2137](../claims/Yin_C_A2137_v1.md#decision-reviewed-exact-marked-ranks) settled exact all-size ranks and [C2143](../claims/Yin_C_A2143_v1.md#decision-reviewed-exponential-spectra) controls exponentially large log depths), test only uniformity of [C2144](../claims/Yin_C_A2144_v1.md#decision-reviewed-weighted-division)'s weighted division as weight $\rightarrow 0$ and integrability of the remaining unbounded-depth slope error in [C2126 (4)–(5)](../claims/Yin_C_A2126_v1.md#decision-reviewed-uniform-markings).
+   For the first question [C2538](../claims/Yin_C_A2538_v1.md#decision-reviewed-local-solutions) gives upper and lower series estimates from the local null equations on balls.
+   With polynomial costs for the two local least squares problems, summability of the smaller squared root norm divided by the radius is equivalent to finiteness.
+   In general impose the two local equations, the mass budget and all the translated angular tests of (17) at once.
+   Divergence forces solutions at arbitrarily large radii with both roots normalized, squared norms at most \(m(\log m)^{1+\delta}\) and exponentially small pairings, for every \(\delta>0\).
+   The version for all columns keeps proximity to positive definite kernels as well.
+   Local solutions for \(B\) pass the exponential pairing tests on \(B^*B\), and any fixed polynomial tolerance can be ineffective for sufficiently high powers.
+   Test the original factor before squaring when local costs grow faster than every polynomial, or control the full depth increments in (14) or (19) there.
+   Set aside estimates using just the unrestricted angular tests on the square, in view of (10)–(11).
    [C2481](../claims/Yin_C_A2481_v1.md#decision-reviewed-prediction-powers) gives the exponential rates of positive moments of prediction distances on tensor powers for independent labels.
    For a finite lower bound on the scalar coordinates it suffices to realize distances at least \(e^{-Cn}\) on \(n\) copies at a density \(e^{-o(n)}\) in some stationary orders.
    [C2483](../claims/Yin_C_A2483_v1.md#decision-reviewed-earlier-errors) computes the optimal cost of finite column combinations with a prescribed density of successful rows and an error budget on earlier rows.
@@ -715,7 +726,13 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    With \(D\) distinguished inputs and \(N\) original sites, after deleting up to \(D/2\) inputs there are at least \(cD/h\) words agreeing on endpoints and actual transport, each with more than \(h\) starts, of length at most \(2\lceil N/h\rceil\) for \(1\le h\le cD\).
    This excludes ordinary graphical \(C(3)\) on these equations.
    For \(Gr(3)\), all but \(O_K(h)\) distinguished inputs lie in automorphism orbits of size greater than \(h\), and all but \(o(D)\) have nonsofic groups of closed paths fixing each coset of the orbit.
-   Test whether such a common subgroup can move the prescribed rows while preserving the injection in C2006 (3).
+   [C2537](../claims/Yin_C_A2537_v1.md#decision-reviewed-projected-rows) realizes the movement by projected right translations, with a direct sum injection at each single automorphism.
+   For overlap at a distinguished input the conjugation on the free subgroups must come from an isomorphism of rooted directed coset graphs.
+   Overlap through half the stages forces the same binomial diagonal entry outside a vanishing fraction of source columns.
+   The images at many targets must therefore leave the prescribed module, and literal right multiplication preserving the module gives index at most two.
+   Regular scalar extension kills the induced domains.
+   Test independence of the finite trial columns at different automorphisms when the early rows occupy almost all of the relevant orbits, where the lower estimate of (13) can fail to improve the original count.
+   Alternatively, restrict the possible finite extensions of the actual closed path subgroups from the equations at distinct stages.
    Set aside collision counts alone until they restrict the equations on those orbits.
    [C2447](../claims/Yin_C_A2447_v1.md#decision-reviewed-finite-cycles) retains a stationary subgraph with a perfect matching for a lower bound at every regularization and all coefficient matrices together.
    Its square summable flows are limits of finite cycles, and contracting the matching leaves no finite directed cut.

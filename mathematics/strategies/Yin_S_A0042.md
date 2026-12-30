@@ -63,7 +63,13 @@ Across amalgamated edges killed by every sofic quotient, cyclic-wreath local-emb
    [C2536](../claims/Yin_C_A2536_v1.md#decision-reviewed-measured-graphs) gives the measured bound on any countable graph with amenable edge groups whenever the action has it on each vertex.
    In particular the Bernoulli condition survives the graph operation itself.
    No hypothesis about detecting the incidences in a sofic quotient is needed.
-   For the original single-group question test whether the diagonal integer functions can be paid for using determinant bounds on iterated cyclic wreath products, or whether the ordinary sign can control the entropy cost without those functions.
+   [C2539](../claims/Yin_C_A2539_v1.md#decision-reviewed-lamp-costs) tests the implication from the ordinary sign on all finite product and cyclic wreath iterations.
+   For normalized costs tending to zero, modeling all the tested translations and a single fair bit with the disagreement test (3) is equivalent to soficity.
+   This fails even for the mixed moments of one integral four by four unipotent matrix with measured logarithm zero on the nonsofic examples of C2535.
+   In the fixed binary lamp representation the cost of a single fair bit is at least \((\log 2)/2\), with equality for the first digit.
+   A finite sum of translations with bounded measurable integer coefficients belongs to the ring of C2423 exactly when it is already in the integral group ring.
+   Set aside simultaneous or fixed representation approximation of that kind.
+   To test the implication, try a comparison of the singular law alone, an estimate amortizing the cost over powers, or an entropy inequality on the original group without adjoining the diagonal functions.
    Return to the scalar pivot method with an estimate on the actual endpoint metrics or a new inequality on the dimension-six test.
 2. **Test undetected-edge doubles ([C695](../claims/Yin_C_A0695_v1.md#decision-reviewed-amenable-edges), [C1288](../claims/Yin_C_A1288_v1.md#decision-reviewed-invisible-edges), [D115](../drafts/Yin_D_A0115.md#finitely-presented-groups-with-a-nonabelian-free-edge)).**
    Test whether $D(-)$ transfers across the finitely presented doubles over sofic-undetected nonabelian free or finite-$p$ edges of `D115` beyond the torsion-free abelian centralizer setting of `C1287`–`C1288` (coordinated with [Yin_S_A0049](Yin_S_A0049.md#route)) without assuming cyclic-wreath tower bounds in advance.
