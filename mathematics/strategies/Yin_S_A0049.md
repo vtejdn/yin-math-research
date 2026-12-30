@@ -668,6 +668,13 @@ Test simultaneous use of the same multiplication table at different cosets, keep
    Appending a positive block of order two and cost at most 26 keeps the logarithm and makes the support generate the entire group.
    Part (3) permits simultaneous positivity and identity augmentation when testing finiteness.
    An infinite negative infimum still need not yield an individual example by this argument.
+   [C2604](../claims/Yin_C_A2604_v1.md#decision-reviewed-finite-prefix) puts arbitrary input tuples with all their mutual relations at consecutive odd displacements.
+   Under the integer rank hypothesis the cost of each fixed rational expression on the resulting two-generator group is bounded using just a finite initial segment of the tuples.
+   Thus the later losses cannot be combined directly by a fixed list of such expressions, even with arbitrarily small prescribed positive weights.
+   [C2605](../claims/Yin_C_A2605_v1.md#decision-reviewed-orbit-sampling) gives one group on which the uniform question needs only partial upper bounds computed from the word problem along selected orbits.
+   The domain may be sparse with infinite total weight under its prescribed sampling, and no bound on the growth of the estimates is imposed.
+   Individual finiteness alone gives positive upper semicontinuous reciprocal weights, whereas the neighborhood test needs positive local lower bounds.
+   Resume this combination only by obtaining such partial estimates or by avoiding the extension with a locally indicable quotient and the finite initial segment bound.
    Set aside distinctions based only on the presence of these images.
    Neither sign hypothesis can hold for [C755](../claims/Yin_C_A0755_v1.md#decision-reviewed-hyperbolic-examples), whose fixed inputs have negative logarithm.
    For such groups test an actual finite loss per use of the original labels, allowing arbitrary integer matrix size within a fixed list only when the loss scales at most linearly in that size.
