@@ -136,7 +136,7 @@ Thus the supremum defining $\cQ_{\cG(\cA)}(\Gamma(a))(\varphi)$ is attained at e
 Since $\Gamma\colon\cA\rightarrow\Aff(S(\cA))$ is surjective by Lemma~\ref{lem:kadison-surjectivity}, the supremum defining $\cQ_{\cG(\cA)}(f)(\varphi)$ is attained at every $\varphi\in S(\cA)$ and $\cQ_{\cG(\cA)}(f)\in\Aff_{\R}(S(\cA))$ for every $f\in\Aff(S(\cA))$.
 
 It remains to verify that $\Gamma$ preserves multiplication and the norm.
-For any $a,b\in\cA$, expanding the four-term polarization sum in $\cA$ gives
+For any $a,b\in\cA$, direct expansion gives
 \[
  \frac{1}{4}\sum_{k=0}^3\mathrm{i}^k\bigl(b+\mathrm{i}^k a^*\bigr)^*\bigl(b+\mathrm{i}^k a^*\bigr)=ab.
 \]
@@ -192,7 +192,7 @@ where the last equality uses \eqref{eq:probe-pullback-is-phi} together with $e_1
 \begin{remark}[Localization of the multiplicative domain]\label{rem:multiplicative-domain}
 In Proposition~\ref{prop:single-map-product}, any $\Theta_\Phi\in\cG(\cA)$ ($\Phi\in S_2(\cA)$) attaining $\cQ_{\cG(\cA)}(\Gamma(b))(\varphi)$ with $\Theta_\Phi(e_1 e_1^*)=\varphi$ satisfies $e_1^*(\Phi(b^*b)-\Phi(b)^*\Phi(b))e_1=0$.
 This is a single-vector localization of Choi's multiplicative-domain criterion \cite{Cho74} (see \cite[Theorem~3.18]{Pau02}): without requiring the matrix equality $\Phi(b^*b)=\Phi(b)^*\Phi(b)$ on all of $\C^2$, vanishing at $e_1$ already forces $e_1^*\Phi(ab)e_1=e_1^*\Phi(a)\Phi(b)e_1$ for every $a\in\cA$, yielding \eqref{eq:single-map-product}.
-Likewise, the norm identity $\|\Gamma(a)\|_{\cG(\cA)}=\|a\|$ reflects the fact that $2\times 2$ compressions suffice to compute the operator norm, while pairing $\cG(\cA)$ with the pointwise functional $\cQ_{\cG(\cA)}$ upgrades these two-dimensional compressions to a recovery of $a\mapsto a^*a$ and the full product on $\Aff(S(\cA))$.
+Likewise, the norm identity $\|\Gamma(a)\|_{\cG(\cA)}=\|a\|$ reflects the fact that $2\times 2$ compressions suffice to compute the operator norm, while pairing $\cG(\cA)$ with $\cQ_{\cG(\cA)}$ upgrades these two-dimensional compressions to a recovery of $a\mapsto a^*a$ and the product on $\Aff(S(\cA))$.
 \end{remark}
 
 To conclude, we examine what happens to the representation of Theorem~\ref{thm:main} when $\cA$ is commutative.
@@ -259,13 +259,13 @@ Theorem~\ref{thm:main} and Corollary~\ref{cor:commutative-case} can be compared 
 \item \emph{Level-two operator system structures.}
 Under the correspondence $\Phi\mapsto\Theta_\Phi$, the family $\cG(\cA)$ is the level-$2$ matrix state space $S_2(\cA)$ of $\cA$ \cite{EW97,WW99}.
 Xhabli \cite{Xha11} studied minimal and maximal matrix-order structures determined by $k$-positive maps into $M_k(\C)$ (in particular at $k=2$), capturing linear matrix-order properties.
-Here, adjoining the quadratic functional $\cQ_{\cG(\cA)}$ on $\Aff(S(\cA))$ and polarizing recovers not only the linear $2$-positive order and $C^*$-norm, but also the associative multiplication.
+Here, adjoining the quadratic functional $\cQ_{\cG(\cA)}$ on $\Aff(S(\cA))$ and polarizing recovers not only the linear $2$-positive order and $C^*$-norm, but also the multiplication.
 \item \emph{Noncommutative Choquet theory and Bauer simplices.}
 In the noncommutative convexity framework of \cite{DK25,KS22}, unital $C^*$-algebras are characterized via noncommutative Bauer simplices in the category of compact noncommutative convex sets spanning all finite and infinite Hilbert-space levels, with convex noncommutative envelopes formed across all levels.
-For a given unital $C^*$-algebra $\cA$, Theorem~\ref{thm:main} shows that to recover the norm, the map $a\mapsto a^*a$, and the product directly on scalar functions in $\Aff(S(\cA))$, it suffices to truncate to the single three-dimensional test ball $B^3$.
+For a given unital $C^*$-algebra $\cA$, Theorem~\ref{thm:main} shows that to recover the norm, the map $a\mapsto a^*a$, and the product directly on scalar functions in $\Aff(S(\cA))$, it suffices to restrict to the Bloch ball $B^3$.
 In the commutative case, Corollary~\ref{cor:commutative-case}\textup{(v)} reduces $\cQ_{\cG(\cA)}(f)$ to the classical least continuous affine majorant of $|f|^2$ on the Bauer simplex $S(\cA)$ \cite{Alf71}.
 \item \emph{Orientations of $3$-balls in state spaces.}
-Alfsen and Shultz \cite{AS01} distinguish $\cA$ from its opposite algebra and reconstruct the $C^*$-product on $S(\cA)$ via globally consistent orientations on facial $3$-balls together with Jordan-algebraic compressors.
-In Theorem~\ref{thm:main}, the maps $\Theta\in\cG(\cA)$ are arbitrary continuous affine maps $B^3\rightarrow S(\cA)$ induced by unital $2$-positive maps rather than facial embeddings, and $2$-positivity automatically fixes the orientation (excluding the transpose map on $M_2(\C)$) while yielding explicit pointwise formulas for $a^*a$ and $ab$ at both pure and mixed states.
+Alfsen and Shultz \cite{AS01} distinguish $\cA$ from its opposite algebra and reconstruct the $C^*$-product on $S(\cA)$ via orientations on facial $3$-balls together with Jordan-algebraic compressors.
+In Theorem~\ref{thm:main}, the maps $\Theta\in\cG(\cA)$ are arbitrary continuous affine maps $B^3\rightarrow S(\cA)$ induced by unital $2$-positive maps rather than facial embeddings, and $2$-positivity automatically fixes the orientation (excluding the transpose map on $M_2(\C)$) while yielding explicit formulas for $a^*a$ and $ab$ at both pure and mixed states.
 \end{enumerate}
 \end{remark}

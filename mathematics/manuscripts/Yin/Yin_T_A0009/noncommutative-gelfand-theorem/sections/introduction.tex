@@ -7,15 +7,15 @@ What makes this representation particularly transparent is the combination of th
 When one moves from commutative to general unital $C^*$-algebras, the standard noncommutative generalizations of Gelfand duality give up at least one of these three features.
 In the Takesaki--Bichteler duality theorem \cite{Tak67,Bic69}, scalar functions are replaced by operator-valued fields acting on Hilbert spaces of varying dimension.
 In the matrix-convexity approach to operator systems \cite{EW97,WW99} (see also \cite{Pau02}), a single compact space is replaced by the sequence of all $n\times n$ matrix state spaces ($n\ge 1$).
-Elements of $\cA$ then become compatible families of matrix-valued affine maps, capturing the matrix-ordered linear structure rather than an associative product.
-In the noncommutative Choquet theory of Davidson and Kennedy \cite{DK25} and Kennedy and Shamovich \cite{KS22}, extending matrix convex sets to include infinite Hilbert-space levels yields a characterization of unital $C^*$-algebras through noncommutative Bauer simplices, again relying on the full graded hierarchy of matrix and operator levels rather than a single compact convex space.
+Elements of $\cA$ then become compatible families of matrix-valued affine maps, capturing the matrix-ordered linear structure rather than multiplication.
+In the noncommutative Choquet theory of Davidson and Kennedy \cite{DK25} and Kennedy and Shamovich \cite{KS22}, extending matrix convex sets to include infinite Hilbert-space levels yields a characterization of unital $C^*$-algebras through noncommutative Bauer simplices, again relying on the hierarchy of matrix and operator levels rather than a single compact convex space.
 Kadison's representation \cite{Kad51} identifies $\cA$ linearly with the space $\Aff(S(\cA))$ of continuous complex-valued affine functions on the state space $S(\cA)$, preserving the involution, but recovers neither the $C^*$-norm on $\cA$ nor the product.
 Alfsen and Shultz \cite{AS01} recover the $C^*$-product on $S(\cA)$, but give up defining the norm and multiplication directly on these scalar functions, relying instead on Jordan-algebraic compressors and orientations of facial $3$-balls.
 
-We show that every unital $C^*$-algebra $\cA$ can be realized directly and elementarily as an algebra of scalar-valued continuous affine functions on its single compact convex state space $S(\cA)$.
-Since point evaluation $\Gamma(a)(\varphi):=\varphi(a)$ already gives this identification of $\cA$ with $\Aff(S(\cA))$, the question is how to recover the $C^*$-norm and the noncommutative associative product explicitly on $\Aff(S(\cA))$.
+We show that every unital $C^*$-algebra $\cA$ can be realized as an algebra of continuous affine functions on its state space $S(\cA)$.
+Since point evaluation $\Gamma(a)(\varphi):=\varphi(a)$ already gives this identification of $\cA$ with $\Aff(S(\cA))$, the question is how to recover the $C^*$-norm and the multiplication on $\Aff(S(\cA))$.
 
-Our approach is to test scalar functions in $\Aff(S(\cA))$ against a single fixed three-dimensional compact convex test object, namely the Bloch ball $B^3:=\{\rho\in M_2(\C)_+\mid\Tr_2(\rho)=1\}\cong S(M_2(\C))$, where $\Tr_2$ denotes the unnormalized trace on $M_2(\C)$ ($\Tr_2(I_2)=2$).
+Our approach is to test scalar functions in $\Aff(S(\cA))$ against the Bloch ball $B^3:=\{\rho\in M_2(\C)_+\mid\Tr_2(\rho)=1\}\cong S(M_2(\C))$, where $\Tr_2$ denotes the unnormalized trace on $M_2(\C)$ ($\Tr_2(I_2)=2$).
 Any continuous affine map $\Theta\colon B^3\rightarrow S(\cA)$ pulls each scalar function $f\in\Aff(S(\cA))$ back to a unique $2\times 2$ matrix $\Theta^\#(f)\in M_2(\C)$ determined by $f(\Theta(\rho))=\Tr_2(\rho\,\Theta^\#(f))$ for all $\rho\in B^3$.
 
 \begin{notation}\label{not:bloch-probes}
@@ -53,14 +53,12 @@ is an isometric $*$-isomorphism satisfying $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*
 \end{theorem}
 
 Let us briefly explain the mechanism behind Theorem~\ref{thm:main}.
-The central identity is $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)$: at every state $\varphi\in S(\cA)$, the value $\varphi(a^*a)$ splits into $|\varphi(a)|^2$ plus the maximum of $|e_2^*\Theta^\#(\Gamma(a))e_1|^2$ over all $\Theta\in\cG(\cA)$ with $\Theta(e_1 e_1^*)=\varphi$.
-As we show in Proposition~\ref{prop:probe-norm-and-envelope}, for any $f\in\Aff(S(\cA))$ this off-diagonal term can also be expressed purely through scalar evaluations of $f\circ\Theta$ at four points of $B^3$ without matrices.
-Moreover, $\cQ_{\cG(\cA)}(f)$ coincides with the pointwise least function $h\in\Aff_{\R}(S(\cA))$ satisfying $\Theta^\#(h)\ge\Theta^\#(f)^*\Theta^\#(f)$ for all $\Theta\in\cG(\cA)$.
-Once $a\mapsto a^*a$ is recovered on $\Aff(S(\cA))$, the four-term polarization formula \eqref{eq:intro-polarized-product} produces the associative multiplication $\Gamma(a)\star\Gamma(b)=\Gamma(ab)$.
-In addition, Proposition~\ref{prop:single-map-product} shows that at any state $\varphi\in S(\cA)$, computing $(f\star g)(\varphi)$ requires only a single maximizer $\Theta\in\cG(\cA)$ for $\cQ_{\cG(\cA)}(g)(\varphi)$.
-Finally, combining $\sup_{\varphi\in S(\cA)}\cQ_{\cG(\cA)}(\Gamma(a))(\varphi)=\|\Gamma(a)\|_{\cG(\cA)}^2$ with Kadison's isometry $\|\Gamma(a^*a)\|_\infty=\|a^*a\|=\|a\|^2$ forces $\Gamma$ to be an isometry.
+The key identity is $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)$: at every state $\varphi\in S(\cA)$, the value $\varphi(a^*a)$ splits into $|\varphi(a)|^2$ plus the maximum of $|e_2^*\Theta^\#(\Gamma(a))e_1|^2$ over all $\Theta\in\cG(\cA)$ with $\Theta(e_1 e_1^*)=\varphi$.
+From this identity, formula~\eqref{eq:intro-polarized-product} yields $\Gamma(a)\star\Gamma(b)=\Gamma(ab)$, while combining $\sup_{\varphi\in S(\cA)}\cQ_{\cG(\cA)}(\Gamma(a))(\varphi)=\|\Gamma(a)\|_{\cG(\cA)}^2$ with Kadison's isometry $\|\Gamma(a^*a)\|_\infty=\|a^*a\|=\|a\|^2$ shows that $\Gamma$ is an isometry.
+In addition, Proposition~\ref{prop:probe-norm-and-envelope} shows that for any $f\in\Aff(S(\cA))$, the off-diagonal term in $\cQ_{\cG(\cA)}(f)$ can be expressed purely through scalar evaluations of $f\circ\Theta$ at four points of $B^3$ without matrices, and that $\cQ_{\cG(\cA)}(f)$ coincides with the pointwise least function $h\in\Aff_{\R}(S(\cA))$ satisfying $\Theta^\#(h)\ge\Theta^\#(f)^*\Theta^\#(f)$ for all $\Theta\in\cG(\cA)$.
+Moreover, by Proposition~\ref{prop:single-map-product}, evaluating $(f\star g)(\varphi)$ at any state $\varphi\in S(\cA)$ requires only a single maximizer $\Theta\in\cG(\cA)$ for $\cQ_{\cG(\cA)}(g)(\varphi)$.
 
-It is perhaps surprising that $2\times 2$ matrix pullbacks suffice to recover the entire noncommutative multiplication of an arbitrary unital $C^*$-algebra, without passing to higher matrix levels $M_n(\C)$ ($n\ge 3$) and without invoking the GNS Hilbert-space construction or Stinespring dilation.
+It is perhaps surprising that $2\times 2$ matrix pullbacks suffice to recover the multiplication of an arbitrary unital $C^*$-algebra, without passing to higher matrix levels $M_n(\C)$ ($n\ge 3$) and without invoking the GNS Hilbert-space construction or Stinespring dilation.
 The reason is that both directions of the pointwise equality $\cQ_{\cG(\cA)}(\Gamma(a))(\varphi)=\varphi(a^*a)$ are inherently two-dimensional.
 For the upper bound, Choi's $2$-positive operator Schwarz inequality \cite{Cho74} gives $\Phi(a^*a)\ge\Phi(a)^*\Phi(a)$ for every unital $2$-positive map $\Phi\colon\cA\rightarrow M_2(\C)$, so testing on $e_1$ yields $\|\Phi(a)e_1\|_2^2\le\varphi(a^*a)$ whenever $\Theta_\Phi(e_1 e_1^*)=\varphi$.
 For attainment, applying Gram--Schmidt to $\{1,a\}$ with respect to the positive semidefinite form $[x,y]_\varphi:=\varphi(x^*y)$ produces a unital $2$-positive map $\Phi\colon\cA\rightarrow M_2(\C)$ with $\Theta_\Phi(e_1 e_1^*)=\varphi$ and $e_2^*\Phi(a)e_1=(\varphi(a^*a)-|\varphi(a)|^2)^{1/2}$, attaining $|\varphi(a)|^2+|e_2^*\Phi(a)e_1|^2=\varphi(a^*a)$.
