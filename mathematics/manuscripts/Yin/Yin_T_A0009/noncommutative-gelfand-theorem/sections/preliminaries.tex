@@ -1,11 +1,12 @@
-% Responsible local sources: Yin_C_A1281_v2 (Lemma 1, Definition 1, Proposition 2) and Yin_C_A2395_v1 (Theorem 1, Clause 1).
-\section{Bloch-ball pullbacks and quadratic functionals}\label{sec:bloch-envelopes}
+% Responsible local sources: Yin_C_A1281_v2 (Lemma 1, Definition 1, Proposition 2, Theorem 1) and Yin_C_A2395_v1 (Theorem 1, Clauses 1 and 3).
+\section{Preliminaries}\label{sec:preliminaries}
 
-In this section, we collect the elementary convex-geometric ingredients needed for Theorem~\ref{thm:main}.
-Working on an arbitrary compact convex space $K$, we show how continuous affine maps from the Bloch ball $B^3$ into $K$ lift continuous affine scalar functions on $K$ to $2\times 2$ complex matrices.
-We then show how a unitarily invariant family of such maps defines a norm, a quadratic functional, and a product on $\Aff(K)$.
+We first review compact convex spaces, Bloch-ball matrix pullbacks, and the norms, quadratic functionals, and products induced by unitarily invariant families of Bloch-ball maps.
+We then specialize to the state space of a unital $C^*$-algebra, establishing basic properties of unital $2$-positive maps and recalling Kadison's affine function representation together with Choi's $2$-positive operator Schwarz inequality.
 
-Throughout, we write $\Tr_2\colon M_2(\C)\rightarrow\C$ for the unnormalized trace on $2\times 2$ complex matrices ($\Tr_2(I_2)=2$), set $M_2(\C)_{\mathrm{sa}}:=\{M\in M_2(\C)\mid M^*=M\}$ and $M_2(\C)_+:=\{D^*D\mid D\in M_2(\C)\}$, and write $U(2):=\{U\in M_2(\C)\mid U^*U=I_2\}$ for the $2\times 2$ unitary group.
+\subsection{Compact convex spaces and Bloch-ball pullbacks}\label{subsec:compact-convex-bloch}
+
+Throughout, we write $\Tr_2\colon M_2(\C)\rightarrow\C$ for the unnormalized trace on $2\times 2$ complex matrices, set $M_2(\C)_{\mathrm{sa}}:=\{M\in M_2(\C)\mid M^*=M\}$, $M_2(\C)_+:=\{D^*D\mid D\in M_2(\C)\}$, and $U(2):=\{U\in M_2(\C)\mid U^*U=I_2\}$.
 For $M,N\in M_2(\C)_{\mathrm{sa}}$, we write $M\le N$ (or $N\ge M$) when $N-M\in M_2(\C)_+$.
 We denote by $e_1:=\binom{1}{0}$ and $e_2:=\binom{0}{1}$ the standard orthonormal basis of $\C^2$, and equip $M_2(\C)$ with the operator norm $\|\cdot\|$ induced by the Euclidean norm $\|\cdot\|_2$ on $\C^2$.
 
@@ -76,6 +77,8 @@ Applying this representation to $\alpha:=f\circ\Theta$ gives \eqref{eq:matrix-pu
 For $h\in\Aff_{\R}(K)$, the matrix $\Theta^\#(h)$ is Hermitian, and for every unit vector $u\in\C^2$ the projection $uu^*$ lies in $B^3$ with $u^*\Theta^\#(h)u=\Tr_2(uu^*\Theta^\#(h))=h(\Theta(uu^*))$, whence $\|\Theta^\#(h)\|=\max_{\|u\|_2=1}|u^*\Theta^\#(h)u|\le\|h\|_\infty$; splitting any $f\in\Aff(K)$ into $h_1:=\frac{1}{2}(f+f^*)\in\Aff_{\R}(K)$ and $h_2:=\frac{1}{2\mathrm{i}}(f-f^*)\in\Aff_{\R}(K)$ yields $\|\Theta^\#(f)\|\le\|\Theta^\#(h_1)\|+\|\Theta^\#(h_2)\|\le 2\|f\|_\infty$.
 Finally, for $U\in U(2)$ and $\rho=D^*D\in B^3$, one has $U\rho U^*=(DU^*)^*(DU^*)\in M_2(\C)_+$ and $\Tr_2(U\rho U^*)=\Tr_2(\rho U^*U)=\Tr_2(\rho)=1$, so $\rho\mapsto U\rho U^*$ is a continuous affine self-map of $B^3$; hence $\Theta_U\in\Aff(B^3,K)$, and $f(\Theta_U(\rho))=\Tr_2(U\rho U^*\Theta^\#(f))=\Tr_2(\rho\,U^*\Theta^\#(f)U)$ yields $\Theta_U^\#(f)=U^*\Theta^\#(f)U$ by uniqueness.
 \end{proof}
+
+\subsection{Norms and quadratic functionals from Bloch-ball maps}\label{subsec:bloch-functionals}
 
 With the matrix pullback $\Theta^\#(f)$ in hand, we associate to any unitarily invariant family $\cG\subseteq\Aff(B^3,K)$ containing the constant maps a norm, a quadratic functional, and a product on $\Aff(K)$.
 
@@ -190,4 +193,114 @@ Conversely, for every $\Theta\in\cG$ and every unit vector $u\in\C^2$, putting $
 \]
 so $\Theta^\#(\cQ_{\cG}(f))\ge\Theta^\#(f)^*\Theta^\#(f)$ in $M_2(\C)$ \cite[Theorem~VIII.3.8]{Con90}.
 Thus $\cQ_{\cG}(f)\in\cU_{\cG}(f)$ is the pointwise least element of $\cU_{\cG}(f)$.
+\end{proof}
+
+\subsection{State spaces, \texorpdfstring{$2$}{2}-positive maps, and Kadison's representation}\label{subsec:cstar-state-spaces}
+
+Recall that a \emph{unital $C^*$-algebra} is a unital complex $*$-algebra $\cA$ equipped with a complete norm $\|\cdot\|\colon\cA\rightarrow[0,\infty)$ satisfying $\|1\|=1$ (in particular $1\ne 0$), $\|ab\|\le\|a\|\,\|b\|$, and $\|a^*a\|=\|a\|^2$ for all $a,b\in\cA$ \cite[Chapter~VIII]{Con90}.
+We denote its self-adjoint part by $\cA_{\mathrm{sa}}:=\{a\in\cA\mid a^*=a\}$, its positive cone by $\cA_+:=\{b^*b\mid b\in\cA\}$, and the positive cone of $2\times 2$ matrices over $\cA$ by $M_2(\cA)_+:=\{D^*D\mid D\in M_2(\cA)\}$.
+
+\begin{definition}\label{def:cstar-probes}
+Let $\cA$ be a unital $C^*$-algebra.
+The \emph{state space} of $\cA$ is the set $S(\cA)$ of all complex-linear functionals $\varphi\colon\cA\rightarrow\C$ satisfying $\varphi(1)=1$ and $\varphi(a)\ge 0$ for all $a\in\cA_+$ \cite[Definition~VIII.5.10]{Con90}, equipped with the weak$^*$ (pointwise) topology inherited from $\cA^*$ viewed as a real locally convex Hausdorff topological vector space.
+We denote by $S_2(\cA)$ the set of all \emph{unital $2$-positive} complex-linear maps $\Phi\colon\cA\rightarrow M_2(\C)$, meaning complex-linear maps satisfying $\Phi(1)=I_2$ and
+\[
+ \Phi_2(A):=\begin{pmatrix}\Phi(a_{11})&\Phi(a_{12})\\\Phi(a_{21})&\Phi(a_{22})\end{pmatrix}\in M_4(\C)_+
+ \qquad\text{for all }A=(a_{ij})_{i,j=1}^2\in M_2(\cA)_+.
+\]
+For each $\Phi\in S_2(\cA)$ and $\rho\in B^3$, we define a linear functional $\Theta_\Phi(\rho)\colon\cA\rightarrow\C$ by $\Theta_\Phi(\rho)(a):=\Tr_2(\rho\,\Phi(a))$ ($a\in\cA$), and we set
+\begin{equation}\label{eq:canonical-bloch-probes}
+ \cG(\cA):=\bigl\{\Theta_\Phi\;\big|\;\Phi\in S_2(\cA)\bigr\}.
+\end{equation}
+We also define the evaluation map $\Gamma\colon\cA\rightarrow\Aff(S(\cA))$ by $\Gamma(a)(\varphi):=\varphi(a)$ ($a\in\cA$, $\varphi\in S(\cA)$).
+\end{definition}
+
+Let us note in passing that by a theorem of Choi (see \cite[Theorem~6.1]{Pau02}), the set $S_2(\cA)$ of unital $2$-positive maps into $M_2(\C)$ coincides with the set of all unital completely positive maps $\cA\rightarrow M_2(\C)$; however, our arguments below use only $2$-positivity directly.
+We first verify that $(S(\cA),\cG(\cA))$ fits into the setting of Subsections~\ref{subsec:compact-convex-bloch} and~\ref{subsec:bloch-functionals}.
+
+\begin{lemma}\label{lem:cstar-probes-basic}
+Let $\cA$ be a unital $C^*$-algebra.
+Then $S(\cA)$ is a compact convex space, every $\Phi\in S_2(\cA)$ defines a continuous affine map $\Theta_\Phi\in\Aff(B^3,S(\cA))$ satisfying
+\begin{equation}\label{eq:probe-pullback-is-phi}
+ \Theta_\Phi^\#(\Gamma(a))=\Phi(a)
+ \qquad(a\in\cA),
+\end{equation}
+and $\cG(\cA)$ is unitarily invariant and contains every constant map $\Theta_\varphi$ ($\varphi\in S(\cA)$).
+\end{lemma}
+
+\begin{proof}
+By \cite[Proposition~VIII.5.15]{Con90}, $S(\cA)$ is a non-empty weak$^*$-compact convex subset of $\cA^*$, hence a compact convex space.
+Let $\Phi\in S_2(\cA)$.
+For any $a\in\cA_+$, the diagonal matrix $\operatorname{diag}(a,0)$ belongs to $M_2(\cA)_+$, so $\Phi_2(\operatorname{diag}(a,0))=\operatorname{diag}(\Phi(a),0)\in M_4(\C)_+$ and thus $\Phi(a)\in M_2(\C)_+$.
+Hence for every $\rho\in B^3$, we have $\Theta_\Phi(\rho)(a)=\Tr_2(\rho^{1/2}\Phi(a)\rho^{1/2})\ge 0$ and $\Theta_\Phi(\rho)(1)=\Tr_2(\rho)=1$, so $\Theta_\Phi(\rho)\in S(\cA)$.
+Since $\rho\mapsto\Tr_2(\rho\,\Phi(a))$ is continuous and affine on $B^3$ for each $a\in\cA$, it follows that $\Theta_\Phi\in\Aff(B^3,S(\cA))$, and Lemma~\ref{lem:bloch-pullback} yields \eqref{eq:probe-pullback-is-phi}.
+Moreover, for every $U\in U(2)$, the map $\Phi_U(a):=U^*\Phi(a)U$ ($a\in\cA$) satisfies $\Phi_U(1)=I_2$ and $(\Phi_U)_2(A)=\operatorname{diag}(U,U)^*\Phi_2(A)\operatorname{diag}(U,U)\in M_4(\C)_+$ for all $A\in M_2(\cA)_+$, so $\Phi_U\in S_2(\cA)$ and $(\Theta_\Phi)_U=\Theta_{\Phi_U}\in\cG(\cA)$, showing that $\cG(\cA)$ is unitarily invariant.
+
+Finally, for any state $\varphi\in S(\cA)$, define $\Phi_\varphi\colon\cA\rightarrow M_2(\C)$ by $\Phi_\varphi(a):=\varphi(a)I_2$.
+Then $\Phi_\varphi(1)=I_2$, and for any $D=(d_{pq})_{p,q=1}^2\in M_2(\cA)$ and any vector $\xi=(u_{1,1},u_{1,2},u_{2,1},u_{2,2})^{\mathsf{T}}\in\C^4$,
+\[
+ \xi^*(\Phi_\varphi)_2(D^*D)\xi
+ =\sum_{r=1}^2\sum_{k=1}^2\varphi\Biggl(\biggl(\sum_{q=1}^2 d_{rq}u_{q,k}\biggr)^*\biggl(\sum_{q=1}^2 d_{rq}u_{q,k}\biggr)\Biggr)\ge 0,
+\]
+so $\Phi_\varphi\in S_2(\cA)$.
+Since $\Theta_{\Phi_\varphi}(\rho)(a)=\Tr_2(\rho\,\varphi(a)I_2)=\varphi(a)$ for all $\rho\in B^3$ and $a\in\cA$, we have $\Theta_\varphi=\Theta_{\Phi_\varphi}\in\cG(\cA)$.
+\end{proof}
+
+Next, we record Kadison's affine function representation \cite{Kad51} in the complexified form needed here.
+To keep the note self-contained, we include a short direct proof via Hahn--Banach separation.
+
+\begin{lemma}\label{lem:kadison-surjectivity}
+For every unital $C^*$-algebra $\cA$, the evaluation map $\Gamma\colon\cA\rightarrow\Aff(S(\cA))$ is an involution-preserving complex-linear bijection whose restriction to $\cA_{\mathrm{sa}}$ maps onto $\Aff_{\R}(S(\cA))$ and satisfies $\|\Gamma(h)\|_\infty=\|h\|$ for all $h\in\cA_{\mathrm{sa}}$.
+\end{lemma}
+
+\begin{proof}
+Let $h\in\cA_{\mathrm{sa}}$.
+Applying the commutative Gelfand--Naimark theorem \cite[Theorem~VIII.2.1]{Con90} to the commutative unital $C^*$-subalgebra $C^*(1,h)\subseteq\cA$, we have $\|h\|=\sup_\chi|\chi(h)|$, where $\chi$ ranges over the multiplicative linear functionals on $C^*(1,h)$.
+Every such functional is a state on $C^*(1,h)$ and therefore extends to a state $\varphi\in S(\cA)$ \cite[Proposition~VIII.5.16]{Con90}.
+Conversely, every $\varphi\in S(\cA)$ satisfies $\varphi(h)\in\R$ (since $\|h\|1\pm h\in\cA_+$ by \cite[Theorem~VIII.3.6]{Con90}) and $|\varphi(h)|\le\|h\|$ \cite[Corollary~VIII.5.12]{Con90}.
+Thus $\Gamma\colon\cA_{\mathrm{sa}}\rightarrow\Aff_{\R}(S(\cA))$ is a real-linear isometry onto a closed subspace of $\Aff_{\R}(S(\cA))$.
+Complexifying $\cA=\cA_{\mathrm{sa}}\oplus\mathrm{i}\cA_{\mathrm{sa}}$ shows that $\Gamma\colon\cA\rightarrow\Aff(S(\cA))$ is injective and preserves the involution.
+
+To prove surjectivity onto $\Aff_{\R}(S(\cA))$, let $f\in\Aff_{\R}(S(\cA))$ and $0<\varepsilon\le 1$.
+View $S(\cA)$, via restriction to $\cA_{\mathrm{sa}}$, as a compact convex subset of the weak$^*$-topologized real dual $E:=(\cA_{\mathrm{sa}}^*,\mathrm{wk}^*)$, whose continuous dual is $E^*=\cA_{\mathrm{sa}}$ \cite[Theorem~V.1.3]{Con90}.
+In $E\times\R$, consider the two sets
+\begin{align*}
+ H_-&:=\bigl\{(\varphi,t)\in S(\cA)\times\R\;\big|\;-\|f\|_\infty-1\le t\le f(\varphi)-\varepsilon\bigr\}, \\
+ H_+&:=\bigl\{(\varphi,t)\in S(\cA)\times\R\;\big|\;f(\varphi)\le t\le\|f\|_\infty+1\bigr\}.
+\end{align*}
+Since $f$ is continuous and affine, $H_-$ and $H_+$ are disjoint, non-empty, convex, and closed in the compact space $S(\cA)\times[-\|f\|_\infty-1,\|f\|_\infty+1]$, hence compact.
+By Hahn--Banach separation \cite[Theorem~IV.3.9]{Con90}, there exist $h_0\in\cA_{\mathrm{sa}}$ and $c,\alpha\in\R$ such that
+\[
+ \varphi(h_0)+ct_-<\alpha<\psi(h_0)+ct_+
+ \qquad\text{for all }(\varphi,t_-)\in H_-\text{ and }(\psi,t_+)\in H_+.
+\]
+Taking $\psi=\varphi\in S(\cA)$, $t_-=f(\varphi)-\varepsilon$, and $t_+=f(\varphi)$ gives
+\[
+ \varphi(h_0)+c\bigl(f(\varphi)-\varepsilon\bigr)<\alpha<\varphi(h_0)+cf(\varphi)
+ \qquad\bigl(\varphi\in S(\cA)\bigr).
+\]
+This forces $c>0$, and setting $a_\varepsilon:=c^{-1}(\alpha 1-h_0)\in\cA_{\mathrm{sa}}$ yields $\|f-\Gamma(a_\varepsilon)\|_\infty\le\varepsilon$.
+Because $\Gamma(\cA_{\mathrm{sa}})$ is closed in $\Aff_{\R}(S(\cA))$, we conclude that $\Gamma(\cA_{\mathrm{sa}})=\Aff_{\R}(S(\cA))$, and complexifying gives $\Gamma(\cA)=\Aff(S(\cA))$.
+\end{proof}
+
+Finally, we include the short proof of Choi's $2$-positive operator Schwarz inequality used in Section~\ref{sec:main-theorem}.
+
+\begin{lemma}[{\cite{Cho74}; see also \cite[Chapter~3, Exercise~3.4]{Pau02}}]\label{lem:choi-schwarz}
+Let $\cA$ be a unital $C^*$-algebra.
+For every $\Phi\in S_2(\cA)$ and every $x\in\cA$, one has $\Phi(x^*x)\ge\Phi(x)^*\Phi(x)$ in $M_2(\C)$.
+\end{lemma}
+
+\begin{proof}
+Since
+\[
+ \begin{pmatrix}1&x\\x^*&x^*x\end{pmatrix}
+ =\begin{pmatrix}1&x\\0&0\end{pmatrix}^*\begin{pmatrix}1&x\\0&0\end{pmatrix}\in M_2(\cA)_+,
+\]
+$2$-positivity of $\Phi$ yields $\bigl(\begin{smallmatrix}I_2&\Phi(x)\\\Phi(x)^*&\Phi(x^*x)\end{smallmatrix}\bigr)\in M_4(\C)_+$.
+Evaluating this $4\times 4$ positive matrix on $\binom{-\Phi(x)u}{u}\in\C^4$ for any $u\in\C^2$ gives
+\[
+ 0\le\begin{pmatrix}-\Phi(x)u\\u\end{pmatrix}^*\begin{pmatrix}I_2&\Phi(x)\\\Phi(x)^*&\Phi(x^*x)\end{pmatrix}\begin{pmatrix}-\Phi(x)u\\u\end{pmatrix}
+ =u^*\bigl(\Phi(x^*x)-\Phi(x)^*\Phi(x)\bigr)u,
+\]
+so $\Phi(x^*x)\ge\Phi(x)^*\Phi(x)$.
 \end{proof}
