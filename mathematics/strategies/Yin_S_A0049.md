@@ -85,7 +85,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    The group ring is stably finite on all tensor powers, yet inverting one central difference makes a matrix ring properly infinite.
    [C2490](../claims/Yin_C_A2490_v1.md#decision-reviewed-tracial-gap) isolates a single integer affine pencil with a strict gap between the minimum over tracial affiliated rings and that over the coefficient ring.
    Even unital images of the two indicated complete regular rings cannot commute in a nonzero directly finite ring.
-   Compare with the cost of adjoining a free copy.
+   In the free product the greatest extending rank stays faithful and the scalar infimum on reduced words is exactly the infimum on the letter spaces by [C2491](../claims/Yin_C_A2491_v1.md#decision-reviewed-reduced-words).
+   Even a two-generated prime algebra with a faithful rank may have a properly infinite tensor square.
+   Set aside a general transfer through abstract ranks without a way to control the commuting copies.
+   Return to integral logarithms by combining the short modular decompositions across distinct primes and by controlling the cost of carries at one prime.
    [C2488](../claims/Yin_C_A2488_v1.md#decision-reviewed-factor-cost) charges each factor at least order \(mn\) signed additions at precision \(p^m\) and outer width \(n\) for the fixed supports of C2484.
    This holds for the scalar coefficient maps modulo \(p^m\) and for each lift on those supports even with free unitary multipliers.
    For a fixed left factor and target with a regular rank deficit, right supports expand every finite subset of every coset set with a stabilizer satisfying the determinant sign by at least order \(\log q\) at modulus \(q\).
