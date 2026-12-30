@@ -34,23 +34,22 @@ The precise definitions of all objects appearing in its statement will be given 
 
 \begin{theorem}\label{thm:main}
 Let $\cA$ be a unital $C^*$-algebra, let $S(\cA)$ be its compact convex state space, and let $\cG(\cA)\subseteq\Aff(B^3,S(\cA))$ be the family of continuous affine maps induced by all unital $2$-positive linear maps $\cA\rightarrow M_2(\C)$.
-Then for every $f\in\Aff(S(\cA))$, the supremum defining $\cQ_{\cG(\cA)}(f)(\varphi)$ is attained at every $\varphi\in S(\cA)$ and $\cQ_{\cG(\cA)}(f)$ belongs to $\Aff(S(\cA))$.
-Equipped with the polarized product
+Then $\Aff(S(\cA))$, equipped with the product
 \begin{equation}\label{eq:intro-polarized-product}
  f\star g:=\frac{1}{4}\sum_{k=0}^3\mathrm{i}^k\,\cQ_{\cG(\cA)}\bigl(g+\mathrm{i}^k f^*\bigr)
  \qquad\bigl(f,g\in\Aff(S(\cA))\bigr),
 \end{equation}
-pointwise complex conjugation $f^*(\varphi):=\overline{f(\varphi)}$, and the norm $\|\cdot\|_{\cG(\cA)}$, the function space $(\Aff(S(\cA)),+,\star,*,\|\cdot\|_{\cG(\cA)})$ is a unital $C^*$-algebra; moreover, for any $\varphi\in S(\cA)$ and any $\Theta\in\cG(\cA)$ attaining $\cQ_{\cG(\cA)}(g)(\varphi)$ with $\Theta(e_1 e_1^*)=\varphi$,
-\begin{equation}\label{eq:intro-single-probe-product}
- (f\star g)(\varphi)=f(\varphi)\,g(\varphi)+\bigl(e_1^*\Theta^\#(f)e_2\bigr)\bigl(e_2^*\Theta^\#(g)e_1\bigr)
- \qquad\bigl(f\in\Aff(S(\cA))\bigr).
-\end{equation}
-Finally, the evaluation map
+pointwise complex conjugation $f^*(\varphi):=\overline{f(\varphi)}$, and the norm $\|\cdot\|_{\cG(\cA)}$, is a unital $C^*$-algebra, and the evaluation map
 \[
  \Gamma\colon\cA\rightarrow\Aff(S(\cA)),\qquad
  \Gamma(a)(\varphi):=\varphi(a)\quad\bigl(a\in\cA,\ \varphi\in S(\cA)\bigr),
 \]
-is an isometric $*$-isomorphism of unital $C^*$-algebras satisfying $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)$ for all $a\in\cA$.
+is an isometric $*$-isomorphism satisfying $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)$ for all $a\in\cA$.
+Moreover, for any $g\in\Aff(S(\cA))$, any $\varphi\in S(\cA)$, and any $\Theta\in\cG(\cA)$ attaining $\cQ_{\cG(\cA)}(g)(\varphi)$ with $\Theta(e_1 e_1^*)=\varphi$,
+\begin{equation}\label{eq:intro-single-probe-product}
+ (f\star g)(\varphi)=f(\varphi)\,g(\varphi)+\bigl(e_1^*\Theta^\#(f)e_2\bigr)\bigl(e_2^*\Theta^\#(g)e_1\bigr)
+ \qquad\bigl(f\in\Aff(S(\cA))\bigr).
+\end{equation}
 \end{theorem}
 
 Let us briefly explain the mechanism behind Theorem~\ref{thm:main}.
