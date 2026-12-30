@@ -2486,6 +2486,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2507](Yin_R_A2507_v1.md) | Independent review of odd traces, persistent kernels and ungraded Gram strings in C2529 | [v1](Yin_R_A2507_v1.md) |
 | [Yin_R_A2508](Yin_R_A2508_v1.md) | Independent review of the quotient estimate and the rational sixteen-dimensional example in C2530 | [v1](Yin_R_A2508_v1.md) |
 | [Yin_R_A2509](Yin_R_A2509_v1.md) | Independent review of scalar Gram multipliers, coefficient divisibility and power conjugacy in C2531 | [v1](Yin_R_A2509_v1.md) |
+| [Yin_R_A2510](Yin_R_A2510_v1.md) | Independent check of the top eigenspace and the last implication in C2532 v1 | [v1](Yin_R_A2510_v1.md) |
+| [Yin_R_A2511](Yin_R_A2511_v1.md) | Independent check of the two finite Gram constructions in C2533 | [v1](Yin_R_A2511_v1.md) |
+| [Yin_R_A2512](Yin_R_A2512_v1.md) | Independent recheck of the separated determinant conclusions in C2532 v2 | [v1](Yin_R_A2512_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

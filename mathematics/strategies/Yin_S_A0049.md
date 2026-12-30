@@ -600,8 +600,19 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    Thus for \(s<2^{j+1}\) the denominator of \((X_j/m)^s\) divides \(m\) to the number of ones in the binary expansion of \(s\).
    The zero-trace construction test also allows \(\mathrm t T_i<k\) in the integral case, since (7) of C2529 gives an eventual kernel of dimension at most \(k-1\) and (8) of C2531 then has strictly negative drift on its complement.
    Return to the scalar test with evidence about such divisibility or an actual realization of the unsigned equations.
-   For an actual negative Gram factor test the existence of even one predecessor of the normalized last link as the two embeddings vary.
-   In the other direction test whether finite strings without characters can avoid commutation of adjacent squares without requiring repeated doubling of the size.
+   On 30 December 2026 UTC [C2532 v2](../claims/Yin_C_A2532_v2.md#decision-reviewed-separate-witnesses) supplied one normalized input for which a single real group-ring predecessor of the specified last link in any torsion-free overgroup suffices for individual divergence.
+   The two columns of blocks at the top use the intersection of three eigenspaces.
+   The increase in rank on adding the last tensor coordinate is at most \(3/4\), so either the ranks fail integrality or a real predecessor splits an odd trace dimension into conjugate halves.
+   With coincident top eigenspaces even overgroups with torsion are excluded by real coinvariants of dimension twenty-one.
+   For other placements the rank conclusion is conditional on a predecessor.
+   This gives the two separate determinant conclusions in v2, leaving the stronger simultaneous requirements of v1 open.
+   In the other direction [C2533](../claims/Yin_C_A2533_v1.md#decision-reviewed-finite-strings) realizes every finite length \(n\) with adjacent nonterminal squares noncommuting and only a scalar constant commutant for the undoubled Gram.
+   The integral examples have no sign on any of the support groups.
+   The signed examples have denominator dividing four and the specified last link, even when two equal blocks are impossible by similarity over the original real group ring.
+   The larger group realizes this repetition by conjugating independent factors.
+   These constructions still cost \(O(n2^n)\) coordinates, and their coefficient sums grow.
+   Set aside further changes of coordinates retaining a separate duplication per step.
+   Resume with a mechanism reusing the same coordinates through unboundedly many squares, or with constraints on a predecessor for genuinely different top eigenspaces in C2532 v2.
    The [one-sided criteria of C2173](../claims/Yin_C_A2173_v1.md#decision-reviewed-one-sided-tests) need only an equal-law pair of symmetric contractions.
    Seek a finite rational pair with \(\sum_{n\ge0}(n+1)\tau((I-T^2)((I+U)/2)^n)\le4\), or test the weighted upper spectral intervals of \(U\) in (2) there.
    [C2215](../claims/Yin_C_A2215_v1.md#decision-reviewed-signed-cycles) forces simultaneous divergence with each of \(1-T\) and \(1+T\), including all coset parts of \(1-T^2\) over the group of \(U\).
