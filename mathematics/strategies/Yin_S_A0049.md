@@ -105,7 +105,11 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    The proof gives a common flag after small rank perturbations of arbitrary almost commuting matrices, with prescribed polynomial tests on every diagonal tuple.
    [C2493](../claims/Yin_C_A2493_v1.md#decision-reviewed-residual-growth) proves that a direct computation in \(o(N\log q)\) signed additions at product rank at most \(\alpha N<r_G(X)N\) forces the word spaces of the scalar matrices to grow at least as \((r_G(X)/\alpha)^R\) at each fixed radius \(R\) in the normalized rank limit.
    The same holds for logarithmic volume \(o(N\log q)\), even allowing errors of vanishing relative rank on the individual words.
-   Test whether this growth is compatible with a small cost at fixed supports, especially for bounded scalar matrices with a tracial limit.
+   [C2496](../claims/Yin_C_A2496_v1.md#decision-reviewed-positive-mass) uses a chain of \(j\) copies of the residual \(Y\) with \(X\) on the first superdiagonal.
+   Positive singular mass at scale \(\|X\|/q\) is at least \((r_G(X)-\alpha-\alpha/j)_+\) after division by \(N\), sharp for arbitrary pencils.
+   At linear cost every tracial limit of the scalar tuple must lose at least this much mixed rank on that fixed chain.
+   A bounded limit then gives a nonzero trace-class commutator cycle for each sufficiently long chain.
+   Determine which algebras of the scalar tuple force convergence of the mixed ranks.
    [C2328](../claims/Yin_C_A2328_v1.md#decision-reviewed-coefficient-lattices) gives a modulus bound by replacing the coefficient lattice of all products of two geometric sums in the test by bounded generators.
    Even on a deficient square of identity augmentation in C2013, modulo \(b^a\) one fixed row of the multiplier needs at least \(c a^{1/3}\) such products of arbitrary lengths.
    For the divided residual itself, the following steps extend the single cyclic function result of [C764](../claims/Yin_C_A0764_v1.md#decision-reviewed-cyclic-functions) to several commuting inverse differences in one product.
