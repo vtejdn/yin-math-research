@@ -488,6 +488,11 @@ Test simultaneous use of the same multiplication table at different cosets, keep
    This uses the rotation of actual paths, with only finitely many prime torsion orders allowed.
    On C2207 every comparison is strict, so even the best such denominator leaves a proportion tending to one.
    Set aside absolute summation of these proportions for the sparse reduction.
+   [C2608 (3)–(5)](../claims/Yin_C_A2608_v1.md#decision-reviewed-translated-columns) adds independence of the finite columns under every right translate from the original group and the first three phases.
+   The integral slot columns have only unit Smith factors at every prime.
+   This still allows divergence with torsion and retains both torsion-free questions, since the finite column test misses the trace-one kernel of the tree boundary.
+   The fixed group in that result is sufficient for uniformity.
+   Further column tests would have to see the real singular sizes or the coupling to the last phase.
    [C2210](../claims/Yin_C_A2210_v1.md#decision-reviewed-logarithmic-crossing) bounds the logarithmically weighted sum of the squared norms across a height cut by one quarter of the negative logarithm of a finite compression.
    The constant is sharp, and the graph in (2) recovers the original logarithm exactly.
    [C2211](../claims/Yin_C_A2211_v1.md#decision-reviewed-first-height-moment) shows that the extra logarithmic weight can already fail on a single scalar on a torsion-free amenable base if A0002 fails, despite the ordinary determinant bound there.
@@ -516,7 +521,21 @@ Test simultaneous use of the same multiplication table at different cosets, keep
    [C2607 (1)–(6)](../claims/Yin_C_A2607_v1.md#decision-reviewed-trajectory-costs) charges the continuous spectral energy and all atomic heights to the same trajectories for a unitary in the rational regular closure.
    In particular a rational group matrix with subexponential simultaneous denominators of the powers has only uniform primitive orbits and Haar measure under the sign assumption.
    This excludes concentrating the phase by a central commutator with rational factors even in an arbitrary overgroup if its own support group satisfies the sign.
-   Test whether the scalar integral inequalities on the remaining continuous measure transfer to matrix polynomials with coefficients on an independent group, keeping all costs of algebraic orbits and any rank loss.
+   [C2609](../claims/Yin_C_A2609_v1.md#decision-reviewed-scalar-transfer) transfers the full integral tests on scalar polynomials to arbitrary rectangular polynomial matrices with independent continuous coordinates and coefficients over another group satisfying the sign.
+   [C2610](../claims/Yin_C_A2610_v1.md#decision-reviewed-brown-trajectories) gives those tests for the continuous Brown part of any rational regular matrix under the sign, after deducting the leading-coefficient heights of its atoms.
+   [C2611](../claims/Yin_C_A2611_v1.md#decision-reviewed-orbit-transfer) restores the algebraic orbits with the cost weighted by the actual average rank even at singular specializations.
+   Thus [C2612 v2](../claims/Yin_C_A2612_v2.md#decision-reviewed-rank-and-costs) gives the sign for all injective substitutions of one integral matrix per independent group factor, using the separate signs.
+   The estimate reaches the full omitted logarithm also for normal inputs, or when all atomic eigenvalues have only ordinary eigenvectors in their generalized kernels.
+   In general it covers the largest singular values up to the integral of the scalar ranks.
+   [C2613](../claims/Yin_C_A2613_v1.md#decision-reviewed-projected-layers) pays for both ordered projections of the kernel layers in the sum of logarithms over embeddings.
+   [C2614](../claims/Yin_C_A2614_v1.md#decision-reviewed-finite-chains) uses this on each Jordan block and charges the change of basis to integral polynomials of total weighted degree at most the degree times the maximum rank.
+   [C2615 (1)–(3)](../claims/Yin_C_A2615_v1.md#decision-reviewed-full-one-variable) now gives the full lower bound \(-kdr\log^+(2\|X\|)\) for any rectangular polynomial of degree at most \(d\) and maximum rank \(r\) on one independent integral matrix \(X\) of order \(k\).
+   No length bound on generalized eigenvector chains is needed, and a single Brown atom carrying the whole mass gives the sign.
+   For a tensor difference the refined cost is confined to the common eigenvalues.
+   The separate signs on the two groups are still essential inputs to this proof.
+   This does not control general matrices on torsion-free groups without the sign.
+   Defer extensions in the number of variables until a test either transports the kernel projection costs through noncommuting coefficients or deals with the failure of the sign on an actual factor.
+   Return to fixed-size equations using the right translates in the original group, in particular the remaining transfer from measured addresses to integral matrices.
    [C2296](../claims/Yin_C_A2296_v1.md#decision-reviewed-dyadic-recursion) gives a uniform positive rank error for every fixed form of the contraction, allowing the labels, coefficients, group and conjugating unit to vary.
    In the amenable examples the least number of signed group terms in a projected integral kernel for error \(O(2^{-n})\) has linear order in \(n\).
    [C2297](../claims/Yin_C_A2297_v1.md#decision-reviewed-analytic-curve) realizes divergence at maximal rank along a transcendental analytic curve in an affine matrix on an amenable group.

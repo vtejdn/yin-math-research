@@ -957,4 +957,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Jia25 unaudited discovery overview](Jia25/readme.md#unaudited-discovery-overview) | Least eigenvalues of symmetric integer matrices with zero diagonal and bounded principal tests. |
 | [CEF19 unaudited discovery overview](CEF19/readme.md#unaudited-discovery-overview) | Circle averages over primes, nonconstant polynomials and the subsequential Wiener lemma. |
 | [Smi24 unaudited discovery overview](Smi24/readme.md#unaudited-discovery-overview) | Integral polynomial tests for distributions of conjugates and the real logarithmic energy bound. |
+| [OS23 unaudited discovery overview](OS23/readme.md#unaudited-discovery-overview) | Arithmetic probabilities on the complex plane and approximation by conjugate algebraic integers. |
 | [Gup26/Yin_U001](Gup26/Yin_U001.md#gup26-u001) | Global nilpotent coset covering for a torsion-free group in Corollary 1.2 (1) of v2. |

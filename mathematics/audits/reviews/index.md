@@ -2564,6 +2564,15 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2585](Yin_R_A2585_v1.md) | Independent review of partial bounds on the selected orbits and the local weight test in C2605 | [v1](Yin_R_A2585_v1.md) |
 | [Yin_R_A2586](Yin_R_A2586_v1.md) | Independent review of linear common denominators and prime traces in C2606 | [v1](Yin_R_A2586_v1.md) |
 | [Yin_R_A2587](Yin_R_A2587_v1.md) | Independent review of trajectory heights, algebraic atoms and logarithmic energy in C2607 | [v1](Yin_R_A2587_v1.md) |
+| [Yin_R_A2588](Yin_R_A2588_v1.md) | Independent review of finite translates of unitary powers in C2608 | [v1](Yin_R_A2588_v1.md) |
+| [Yin_R_A2589](Yin_R_A2589_v1.md) | Independent review of scalar tests and matrix substitution in C2609 | [v1](Yin_R_A2589_v1.md) |
+| [Yin_R_A2590](Yin_R_A2590_v1.md) | Independent review of the Brown law and trajectory costs in C2610 | [v1](Yin_R_A2590_v1.md) |
+| [Yin_R_A2591](Yin_R_A2591_v1.md) | Independent review of orbit averages at arbitrary rank in C2611 | [v1](Yin_R_A2591_v1.md) |
+| [Yin_R_A2592](Yin_R_A2592_v1.md) | Purely atomic weight objection and surviving rank bounds in C2612 v1 | [v1](Yin_R_A2592_v1.md) |
+| [Yin_R_A2593](Yin_R_A2593_v1.md) | Independent review of the tensor rank and logarithm estimates in C2612 v2 | [v1](Yin_R_A2593_v1.md) |
+| [Yin_R_A2594](Yin_R_A2594_v1.md) | Independent review of the averaged kernel layer costs in C2613 | [v1](Yin_R_A2594_v1.md) |
+| [Yin_R_A2595](Yin_R_A2595_v1.md) | Independent review of the truncated generalized eigenspaces and the uniform degree bound in C2614 | [v1](Yin_R_A2595_v1.md) |
+| [Yin_R_A2596](Yin_R_A2596_v1.md) | Independent review of the complete one-variable tensor logarithm in C2615 | [v1](Yin_R_A2596_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
