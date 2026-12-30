@@ -439,6 +439,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2246](../claims/Yin_C_A2246_v1.md#decision-reviewed-series-identities) compares affiliated identities with Novikov series using an invariant random order compatible with a homogeneous quasimorphism.
    A nonunit modulus in the scaling equation forces the least height of the product of the two \(n\)-th powers to grow at least quadratically, and exponentially for inverses of \(1-g\) with \(\phi(g)\ne0\).
    The stated commuting abelian denominators permit transfer of the identity to series even without an order.
+   [C2486](../claims/Yin_C_A2486_v1.md#decision-reviewed-first-heights) bounds the first height times regular rank by a linear function of word length for products of expressions admitting their inversions at an additive character.
+   Under \(P Q=\lambda Q P\) for any infinite-order multiplier, \(r(P^n Q^m)\le C(1/n+1/m)\), with exponential decay in \(nm/(n+m)\) for inverses of \(1-g\) in detected directions.
+   Thus for affiliated units built using abelian denominators some support ratio of a denominator must remain invisible at every power to real characters of finite-index subgroups.
+   For a quasimorphism one still needs an upper bound on the height that accommodates cancellation of initial coefficients.
    [C2248](../claims/Yin_C_A2248_v1.md#decision-reviewed-cyclic-comparison) transfers the scaling equation in both directions for two possibly noncommuting cyclic denominators with arbitrary orders of poles.
    For an affiliated unit of this form, the first two powers are nonzero in series.
    Test whether every power remains nonzero, or whether the height obstruction can use fewer powers.
