@@ -2529,6 +2529,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2550](Yin_R_A2550_v1.md) | Independent review of the single diagonal modulus and centered kernel average in C2571 | [v1](Yin_R_A2550_v1.md) |
 | [Yin_R_A2551](Yin_R_A2551_v1.md) | Independent review of the free tree bounds and matrix alternative in C2572 | [v1](Yin_R_A2551_v1.md) |
 | [Yin_R_A2552](Yin_R_A2552_v1.md) | Independent review of the cyclic changes and kernel test in C2573 | [v1](Yin_R_A2552_v1.md) |
+| [Yin_R_A2553](Yin_R_A2553_v1.md) | Independent review of sparse replacements on the lifted interval vectors in C2574 | [v1](Yin_R_A2553_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
