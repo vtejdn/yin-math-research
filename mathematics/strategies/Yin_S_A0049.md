@@ -109,7 +109,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    Positive singular mass at scale \(\|X\|/q\) is at least \((r_G(X)-\alpha-\alpha/j)_+\) after division by \(N\), sharp for arbitrary pencils.
    At linear cost every tracial limit of the scalar tuple must lose at least this much mixed rank on that fixed chain.
    A bounded limit then gives a nonzero trace-class commutator cycle for each sufficiently long chain.
-   Determine which algebras of the scalar tuple force convergence of the mixed ranks.
+   [C2497](../claims/Yin_C_A2497_v1.md#decision-reviewed-relative-maximality) forces mixed rank convergence for a fixed regular copy of \(G\) tensored with unitary approximations to \(H\in\mathcal R\) with regular trace limit and vanishing ranks of relator differences, when \(d(G\times H)<\infty\).
+   This follows from relative maximality of regular rank over normal subgroups with quotient in \(\mathcal R\), using finite rank denominators on the total group.
+   Test whether one can detect such group algebras inside the rank closure of a scalar limit without prescribed unitary lifts.
    [C2328](../claims/Yin_C_A2328_v1.md#decision-reviewed-coefficient-lattices) gives a modulus bound by replacing the coefficient lattice of all products of two geometric sums in the test by bounded generators.
    Even on a deficient square of identity augmentation in C2013, modulo \(b^a\) one fixed row of the multiplier needs at least \(c a^{1/3}\) such products of arbitrary lengths.
    For the divided residual itself, the following steps extend the single cyclic function result of [C764](../claims/Yin_C_A0764_v1.md#decision-reviewed-cyclic-functions) to several commuting inverse differences in one product.
