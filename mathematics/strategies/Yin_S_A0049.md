@@ -232,7 +232,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2505](../claims/Yin_C_A2505_v1.md#decision-reviewed-one-segment) recovers a degree \(d\) monic integral polynomial of norm at most two from a real monic one of norm at most \(2+\eta\) and a single sufficiently long geodesic with nonzero contributions at intervals of length \(d\).
    The required length and positive tolerance depend only on \(d\) and the input norm bound.
    Without a path hypothesis, at norm two and with infinite spectrum the full inverse image still equals the spectrum, with sharp stability factor \(2d-1\).
-   Examine whether the bounded number of new group positions per power forces the missing arithmetic conclusion even when propagation loses a fixed proportion of distance.
+   [C2510](../claims/Yin_C_A2510_v1.md#decision-reviewed-linear-growth) gives a finite test for covering the supports of all powers by boundedly many right cosets of nilpotent subgroups on torsion-free groups.
+   Linear growth of the union through a sufficiently long initial segment suffices, as does a real monic polynomial of norm sufficiently close to two.
+   After multiplying by a fixed scalar polynomial, all rows split into trajectories of finite matrices over these subgroups.
+   Look for a nonconstant family of eigenvalues on the circle by retaining one distant height in a small quotient of a nilpotent subgroup.
    [C2449](../claims/Yin_C_A2449_v1.md#decision-reviewed-random-rows) estimates all regularized logarithms after independently combining a block of rows at each group element.
    It suffices to optimize one positive weight per block on the original group.
    Finiteness is equivalent to finiteness for the deterministic stacks minimizing the rank formula.
