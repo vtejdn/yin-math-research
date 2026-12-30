@@ -120,7 +120,11 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2501](../claims/Yin_C_A2501_v1.md#decision-reviewed-short-cycles) forces linearly many cycles of length at most \(4L\), disjoint even in the matching labels, in the bipartite graph of the deficient product when \((1+1/L)\alpha<r_G(X)\).
    This works after **any** simultaneous grouping of the matching pairs into blocks of bounded size, for sufficiently large \(q\) and without any cost hypothesis.
    It uses only fixed supports on the resulting diagonal blocks.
-   Test whether an obstruction persists on the graph identifying each row with its matched column and ignoring repeated undirected edges.
+   Identify each row with its matched column and keep just one undirected edge for either or both directions between distinct vertices.
+   [C2504](../claims/Yin_C_A2504_v1.md#decision-reviewed-singular-forest) computes the nullity after independent free group labels on these edges over a division ring when each edge has two nonzero entries.
+   Maximize the number of components minus the exterior vertex boundary size over induced forests whose components are all singular.
+   Even allowing one-way edges, for fixed nonzero scalar \(X\) and fixed coefficients over that division ring, this nullity is \(o(N)\) as \(q\) tends to infinity, uniformly in the integer matrices.
+   Compare the actual and freely labelled ranks without a degree restriction.
    [C2328](../claims/Yin_C_A2328_v1.md#decision-reviewed-coefficient-lattices) gives a modulus bound by replacing the coefficient lattice of all products of two geometric sums in the test by bounded generators.
    Even on a deficient square of identity augmentation in C2013, modulo \(b^a\) one fixed row of the multiplier needs at least \(c a^{1/3}\) such products of arbitrary lengths.
    For the divided residual itself, the following steps extend the single cyclic function result of [C764](../claims/Yin_C_A0764_v1.md#decision-reviewed-cyclic-functions) to several commuting inverse differences in one product.
