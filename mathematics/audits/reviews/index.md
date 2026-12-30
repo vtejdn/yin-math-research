@@ -2588,6 +2588,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2609](Yin_R_A2609_v1.md) | Counterexample to the cyclic lower bounds of C2628 v1 | [v1](Yin_R_A2609_v1.md) |
 | [Yin_R_A2610](Yin_R_A2610_v1.md) | Independent review of C2628 v2 and the refutation of v1 | [v1](Yin_R_A2610_v1.md) |
 | [Yin_R_A2611](Yin_R_A2611_v1.md) | Independent review of the single cyclic orbit comparison and example in C2629 | [v1](Yin_R_A2611_v1.md) |
+| [Yin_R_A2612](Yin_R_A2612_v1.md) | Independent review of the early output and clock replacement in C2630 | [v1](Yin_R_A2612_v1.md) |
+| [Yin_R_A2613](Yin_R_A2613_v1.md) | Independent review of degree limits and backward periods in C2631 | [v1](Yin_R_A2613_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

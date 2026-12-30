@@ -127,7 +127,15 @@ Keep the same left factor between each call and its added equation, allowing dif
 With the added identity instruction, integral tests over the virtually abelian clock and nonnegative main auxiliary pivot logarithm give a nonnegative logarithm for the full square.
 Even for arbitrary integral tests a uniform failure would force smaller squares with unbounded loss or one nonintegral nullity.
 Stop these replacements with matching equations.
-Return to this compression with a different way of testing the times, a joint expression outside the stated height evaluation, or a mechanism retaining the small spaces after removing the infinite support in the new abelian normal subgroup.
+After dropping those equations, [C2630](../claims/Yin_C_A2630_v1.md#decision-reviewed-first-output) tests the first fifteen outputs if the instructions have zero time degree, allowing both signs of the other shift.
+The trace increments on the selected measured space are strictly between zero and one.
+The actual integral alternatives are a fractional rank or a logarithmic test of bounded size independent of the prescribed delay.
+With the raw selector and a final identity instruction the first output gives the sign under the stated pivot condition.
+[C2631](../claims/Yin_C_A2631_v1.md#decision-reviewed-backward-periods) allows additional backward periods without using those terms in the two coefficient tests.
+At the reverse end the cost is on the range of the fifteenth power and the scalar at the top degree.
+The two degree thresholds in (2) are sharp in general.
+Set aside clock replacements under the resulting sign conditions.
+Test joint instructions whose leading data operations can carry loss, or shorter backward shifts crossing those degree thresholds while preserving the original times.
 The earlier circuits still concern the uniform question without any interval test.
 [C2575](../claims/Yin_C_A2575_v1.md#decision-reviewed-independent-outputs) realizes the whole finite section when every nonidentity right translate has trivial transport on its closed walks.
 With an independent coordinate group per translate and the full matrix injective, the section gives the desired upper bound on the logarithm.
