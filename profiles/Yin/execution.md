@@ -48,3 +48,6 @@ This order applies within Yin's active assignments and leaves the individual Tas
 - On 29 December 2026 UTC Yin requested a pause after the round applying [A0009](../../mathematics/tasks/Yin_T_A0009_v4.md#decision-reviewed-marked-walks) to [A0001](../../mathematics/tasks/Yin_T_A0001_v1.md#a-response-at-a-single-translation) and [A0006](../../mathematics/tasks/Yin_T_A0006_v2.md#measuring-the-time-between-two-observations).
   This run is paused after that round, including the earlier independent pursuit of A0001 through A0008, pending renewed direction from Yin.
   This limit leaves other assignments and the Task decisions unchanged.
+- On 30 December 2026 UTC Yin requested a pause after the [A0006](../../mathematics/tasks/Yin_T_A0006_v2.md#contract) round on scaling triangular circuit equations in [S49](../../mathematics/strategies/Yin_S_A0049.md#route).
+  Pause this main research run at that boundary until Yin requests continuation.
+  Other assignments and the Task decision remain unchanged.
