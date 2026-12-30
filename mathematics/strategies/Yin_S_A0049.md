@@ -92,7 +92,11 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    In size \(k\asymp N^4\), exponentially many rational scalars occur on one common reducing subspace of relative trace arbitrarily close to one.
    The normalized logarithmic loss at the smallest numerator is of order \(N\) at coefficient cost \(O(N^{23/2}/\sqrt{\log N})\).
    The transfer to fixed size still assumes failure of A0001.
-   Test whether one can prescribe prime powers while also separating the remaining spectrum from zero, and control the cost of carries at one prime.
+   [C2495](../claims/Yin_C_A2495_v1.md#decision-reviewed-low-spectra) handles all denominators at polynomial cost in the largest prime and the logarithm of the denominator.
+   Integral matrices with prescribed augmentation and congruence realize the whole low singular spectrum of a rational matrix, with multiplicity selectable from one to almost the full auxiliary size.
+   The complement has a prescribed gap.
+   At fixed \(N\) on the group of C1359 v2, actual nullities test A0004 and limiting zero masses test A0001 even when at least \(1-1/N\) of the normalized mass is in \((0,2^{-N}]\) and the remaining positive spectrum starts at \(N\).
+   To test the fixed-size obstruction, examine integral polynomials on a single rational eigenspace and the growth of the supports needed for their action on the complement.
    [C2488](../claims/Yin_C_A2488_v1.md#decision-reviewed-factor-cost) charges each factor at least order \(mn\) signed additions at precision \(p^m\) and outer width \(n\) for the fixed supports of C2484.
    This holds for the scalar coefficient maps modulo \(p^m\) and for each lift on those supports even with free unitary multipliers.
    For a fixed left factor and target with a regular rank deficit, right supports expand every finite subset of every coset set with a stabilizer satisfying the determinant sign by at least order \(\log q\) at modulus \(q\).

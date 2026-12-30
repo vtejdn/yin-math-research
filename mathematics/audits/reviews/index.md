@@ -2444,6 +2444,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2465](Yin_R_A2465_v1.md) | Independent review of reduced word ranks and the properly infinite tensor square | [v1](Yin_R_A2465_v1.md) |
 | [Yin_R_A2466](Yin_R_A2466_v1.md) | Independent review of word growth for a divided residual | [v1](Yin_R_A2466_v1.md) |
 | [Yin_R_A2467](Yin_R_A2467_v1.md) | Independent review of the common eigenspace for a rational grid | [v1](Yin_R_A2467_v1.md) |
+| [Yin_R_A2468](Yin_R_A2468_v1.md) | Exact low spectra and the tests for actual and limiting nullities | [v1](Yin_R_A2468_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
