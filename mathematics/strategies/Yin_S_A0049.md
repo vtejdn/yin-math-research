@@ -220,7 +220,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2503](../claims/Yin_C_A2503_v1.md#decision-reviewed-diameter) allows integral polynomial values of norm below \(2.019\) or spectral diameter below \(4.019\), without restrictions on shortest walks.
    For an integral value of infinite spectrum the only diameters below \(4.019\) are four and twice the spectral radius of the tree with arms of lengths \(1,2,6\).
    The coordinate projection onto the point subspace includes every exceptional finite component.
-   Test whether one long geodesic with nonzero contributions at intervals of length \(d\) suffices to obtain a common integral polynomial from a real monic one.
+   [C2505](../claims/Yin_C_A2505_v1.md#decision-reviewed-one-segment) recovers a degree \(d\) monic integral polynomial of norm at most two from a real monic one of norm at most \(2+\eta\) and a single sufficiently long geodesic with nonzero contributions at intervals of length \(d\).
+   The required length and positive tolerance depend only on \(d\) and the input norm bound.
+   Without a path hypothesis, at norm two and with infinite spectrum the full inverse image still equals the spectrum, with sharp stability factor \(2d-1\).
+   Examine whether the bounded number of new group positions per power forces the missing arithmetic conclusion even when propagation loses a fixed proportion of distance.
    [C2449](../claims/Yin_C_A2449_v1.md#decision-reviewed-random-rows) estimates all regularized logarithms after independently combining a block of rows at each group element.
    It suffices to optimize one positive weight per block on the original group.
    Finiteness is equivalent to finiteness for the deterministic stacks minimizing the rank formula.
