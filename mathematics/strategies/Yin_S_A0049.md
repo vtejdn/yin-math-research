@@ -650,7 +650,13 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2483](../claims/Yin_C_A2483_v1.md#decision-reviewed-earlier-errors) computes the optimal cost of finite column combinations with a prescribed density of successful rows and an error budget on earlier rows.
    With normalized rank \(r>0\), it suffices to attain density \(r^ne^{-o(n)}\), squared error \(e^{o(n)}\) and cost \(e^{O(n)}\) on tensor powers.
    The construction from the spectrum still uses the unknown logarithm.
-   Test whether one can achieve this density by rank on stationary triangular selections of finite restrictions, even when a positive fraction is lost on a single copy.
+   On 30 December 2026 UTC [C2525](../claims/Yin_C_A2525_v1.md#decision-reviewed-stationary-selections) gave nested stationary principal submatrices with the finite resolvent lower bound on every group.
+   [C2526](../claims/Yin_C_A2526_v1.md#decision-reviewed-correction-rates) excludes attaining the required density by the unmodified ranks of finite cuts on any integral input with negative logarithm.
+   Even allowing all cancellations, the fraction of rank recovered is exponentially small.
+   When we first act on the inputs, the sharp exponent of the squared cost per recovered row is the negative of C2483 (5).
+   This holds from any fixed improvement over unit mean squared error up to exact simultaneous interpolation at almost the whole rank.
+   Allowing an output contraction gives the negative of the conditional mean of the logarithm of the squared singular values.
+   Set aside the direct rank construction until there is an independent way to control the cost, for example by finding a stationary selection which avoids every finite vector of too small a Rayleigh quotient.
    [C2227](../claims/Yin_C_A2227_v1.md#decision-reviewed-edge-estimates) gives linear low spectral mass for the strict paired dimension condition of C1920 on immersed graphs with sufficiently few readings of long words before half the girth.
    On each original matching graph it bounds every fixed inverse moment with high probability, even with arbitrary unitary edge transports and deletions.
    This excludes transfer of deep small spaces on those graphs before collecting equal group labels.
@@ -685,7 +691,8 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2467](../claims/Yin_C_A2467_v1.md#decision-reviewed-triangular-actions) gives triangular selections of finite matched blocks with arbitrarily small loss for the supports over its class of quotients.
    This includes groups built by extensions and actions on trees from groups with proper cocycles in copies of the regular representation.
    For an injective input under the kernel sign hypothesis of C2465, a negative logarithm would force a positive density of rank loss on such blocks.
-   Test whether one can remove these cancellations by changing the selection or recover their rank at cuts where the support bound is strict.
+   For ordinary finite cuts on tensor powers the estimate of C2526 already includes every choice of selection, with no requirement of maximum support rank.
+   For cuts over a nontrivial kernel return to the cancellation test if there is a price estimate on the actual coefficients after restriction.
    For approximately treeable quotients [C2453](../claims/Yin_C_A2453_v1.md#decision-reviewed-forest-quotients) removes the minor test when there is a conjugation-invariant height on the kernel.
    This height is also necessary for the determinant sign on the extension.
    The proof transfers finite circuits through marked forests, with the expected cost of each lifted path in (4).

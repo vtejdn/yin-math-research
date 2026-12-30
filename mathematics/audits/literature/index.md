@@ -938,3 +938,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [KP10 unaudited discovery overview](KP10/readme.md#unaudited-discovery-overview) | Strong uniqueness of best approximations and the sharp constant at the interval Chebyshev polynomial. |
 | [Tao08c unaudited discovery overview](Tao08c/readme.md#unaudited-discovery-overview) | Multiplicative energy and the noncommutative Balog–Szemerédi–Gowers theorem. |
 | [BGT12 unaudited discovery overview](BGT12/readme.md#unaudited-discovery-overview) | Small product sets, right cosets and subgroups with nilpotent quotients by finite normal subgroups. |
+| [Rav20 unaudited discovery overview](Rav20/readme.md#unaudited-discovery-overview) | Restricted invertibility by principal submatrix deletion, interlacing and the trace of the resolvent. |
