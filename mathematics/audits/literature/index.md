@@ -933,3 +933,4 @@ Mathematical content, source inspections, finite computation limits and review r
 | [FF56 unaudited discovery overview](FF56/readme.md#unaudited-discovery-overview) | Maximum flow and minimum cut capacity for flows on undirected chains. |
 | [Gal57 unaudited discovery overview](Gal57/readme.md#unaudited-discovery-overview) | Minimum cut theorem with separate real capacities for the two directions of an arc. |
 | [DKS10 unaudited discovery overview](DKS10/readme.md#unaudited-discovery-overview) | Periodic Jacobi matrices, the discriminant and the isospectral torus. |
+| [MS12 unaudited discovery overview](MS12/readme.md#unaudited-discovery-overview) | The spectral gap above two for integer symmetric matrices and the finite list below 2.019. |
