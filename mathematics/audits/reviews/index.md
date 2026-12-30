@@ -2555,6 +2555,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2576](Yin_R_A2576_v1.md) | Independent review of absolute values and the rational test for a fixed conditional mean in C2597 | [v1](Yin_R_A2576_v1.md) |
 | [Yin_R_A2577](Yin_R_A2577_v1.md) | Independent review of cyclic projections in rational right kernel relations in C2598 | [v1](Yin_R_A2577_v1.md) |
 | [Yin_R_A2578](Yin_R_A2578_v1.md) | Independent review of finite powers and separation from positive means in C2599 | [v1](Yin_R_A2578_v1.md) |
+| [Yin_R_A2579](Yin_R_A2579_v1.md) | Independent review of the failure of the first integral realization in C2600 v1 | [v1](Yin_R_A2579_v1.md) |
+| [Yin_R_A2580](Yin_R_A2580_v1.md) | Independent review of the single tree and the integral of a scalar root cost in C2601 | [v1](Yin_R_A2580_v1.md) |
+| [Yin_R_A2581](Yin_R_A2581_v1.md) | Independent review of energy and support costs on invertible sparse pencils in C2602 | [v1](Yin_R_A2581_v1.md) |
+| [Yin_R_A2582](Yin_R_A2582_v1.md) | Independent review of the last integer at trace excess three in C2603 | [v1](Yin_R_A2582_v1.md) |
+| [Yin_R_A2583](Yin_R_A2583_v1.md) | Independent review of the corrected simultaneous integer endpoint example in C2600 v2 | [v1](Yin_R_A2583_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

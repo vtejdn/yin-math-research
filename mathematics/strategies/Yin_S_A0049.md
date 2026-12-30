@@ -171,6 +171,14 @@ Test simultaneous use of the same multiplication table at different cosets, keep
    [C2559 (1)](../claims/Yin_C_A2559_v1.md#decision-reviewed-graph-energies) tests both original questions on the actual input group, including singular matrices, with a residual for the kernel.
    The trace and operator norm costs give the same supremum for each number of columns.
    A bounded additive error above the logarithm of the energy at one column is equivalent to the corresponding original bound.
+   [C2601](../claims/Yin_C_A2601_v1.md#decision-reviewed-scalar-root) tests both questions on injective integral positive matrices bounded below on every coefficient space \(\ell^p\), \(1\le p<2\), with the constant allowed to depend on the input and on \(p\).
+   The same tree gives the exact logarithm by minimizing the output with one scalar input fixed and integrating the logarithm of the cost over a radial parameter.
+   Positivity of the cost throughout the open disk already follows from injectivity.
+   An estimate near the circle needs control of the integral, or equivalently the growth of the number of generations in (11) there.
+   [C2602](../claims/Yin_C_A2602_v1.md#decision-reviewed-column-growth) rules out limiting the search in C2559 to polynomial energy or support on growing sparse pencils.
+   For some \(\delta>0\), detecting the mean loss \(\asymp\log N\) costs at least \(\exp(N^\delta)\) in both resources even at three terms per row and column with a bounded inverse.
+   With torsion one integral scalar admits unbounded scores that grow sublinearly in the logarithm of the energy cutoff.
+   Test a bound on the integral in C2601 using the right translation structure of the original torsion-free labels, with no restriction to a polynomial number of occupied sites.
    [C2560](../claims/Yin_C_A2560_v1.md#decision-reviewed-polynomial-model) shows why even an arbitrarily slow unbounded additive error is insufficient in the model with an extra real variable.
    The model permits arbitrary translations from the stated groups but its group unitaries do not span the full integral algebra.
    [C2561](../claims/Yin_C_A2561_v1.md#decision-reviewed-rounding) forces the trace square rounding cost in C2559 (3) arbitrarily high with a scalar on the two-dimensional torus, even allowing every right coisometry and every real dilation at least one.
@@ -200,8 +208,12 @@ Test simultaneous use of the same multiplication table at different cosets, keep
    A nonzero correction from a path with \(n\ge13824\) then leaves at most a signed trinomial to test.
    Dropping the correction leaves integral diagonal coefficients at most two, where the order ten obstruction supplies a uniform gap.
    The same gap removes several rows at once under (3) there.
-   A remaining test is how close to \(b=2\) one can make the negative part tend to zero without vanishing.
-   This would locate the obstruction to this use of positivity, with the logarithmic test still necessary if the gap fails.
+   [C2603](../claims/Yin_C_A2603_v1.md#decision-reviewed-excess-three) makes the long path necessary already at excess three on a fixed finitely presented torsion-free group, using one other root of fixed length.
+   At the last admissible integer the gap is of order \(n^{-2}\) and the original logarithm is \(\log(4n)+o(1)\).
+   [C2600 v2](../claims/Yin_C_A2600_v2.md#decision-reviewed-exact-contact) attains equality with every real endpoint simultaneously in one bounded-order integral template.
+   At this contact the inverse trace stays bounded and the integral below each fixed inverse power tends to zero.
+   Thus even exact endpoint contact does not supply the required mass.
+   Set aside arithmetic exclusion of the endpoints alone and further changes in the excess threshold unless they also address the logarithmic loss.
    A violation on this larger class alone would still require removing the denominator dependence to answer the original question.
    [C2543](../claims/Yin_C_A2543_v1.md#decision-reviewed-quadratic-exchange) allows sublinear quadratic excess, with a smaller analytic matrix for the remaining logarithm but no integral bound for its coefficients.
    On 28 December 2026 the reverse use of [C564](../claims/Yin_C_A0564_v1.md#a-determinant-from-an-increase-in-rank) separated two costs.
