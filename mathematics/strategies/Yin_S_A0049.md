@@ -64,7 +64,16 @@ The signed potential is the omitted-zero Fuglede–Kadison logarithm $\mathcal P
 
 ## Next Discriminating Step and Decision Conditions
 
-Concentrate strictly on mechanisms that act on arbitrary torsion-free groups without class-$\mathcal X$ quotients and explicitly exploit the right-translation action on $\mathbb Z[G]$:
+Concentrate strictly on mechanisms that act on arbitrary torsion-free groups without class-$\mathcal X$ quotients and explicitly exploit the right-translation action on $\mathbb Z[G]$.
+
+On 30 December 2026 UTC I chose a new test of the torsion-free construction.
+[C2570](../claims/Yin_C_A2570_v1.md#decision-reviewed-central-average) combines the shifts of C1906 v2 in a group with finite abelianization for the three shifts.
+One central average of a fixed rational matrix on torsion-free groups now gives the entire loss of the measured circuit.
+Before averaging a different evaluation of the same inverse equations still gives a uniform lower bound.
+Thus neither that change of shifts nor exact averaging transfers the loss.
+Use the affine equations for the measured bits directly.
+The test is to put all their scales into one matrix with a single absolute value of a group polynomial, then decide whether this operation can be removed with the required logarithmic precision and dimension.
+A construction only after this extra operation does not suffice for A0006.
 
 1. **Cross-scale right-translation-equivariant lower bounds on gapped integer-Gram pencils $M(c)$, fixed-modulus congruences, and Hankel / relative-inverse costs (`L169`, `C1203(7)`, `C2013`, `C2021`, `C2087`, `C2164`, `C2167 v2`, `C2170 v2`; joint with [Yin_S_A0110](Yin_S_A0110.md#route)).**
    Couple the fixed-size uniformly gapped pencil $M(c)=(1+c)T_0 T_0^*+EE^*\in M_m(\mathbb Z[G])$, Freiman $3/2$ resolvent conductance, and bilinear $\ell^1(G)$ polarization residual $\lVert T_0^* z_c\rVert_2^2\le c^{-1}(-\widetilde\psi'(\log c))$ ([L169 Proposition 1](../ledger/Yin_L_A0169_v1.md#subordination-collapse-to-g), [C2167 v2 Part 1](../claims/Yin_C_A2167_v2.md#decision-reviewed-resolvent-conductance)) across dyadic integer scales $c=2^k$—curtailing single-scale Cheeger/coarea ODEs $-\widetilde\psi'(s)\ge c_1 e^s\widetilde\psi(s)^\kappa$, which hold on unsigned Markov-Gram pencils (`C2170 v2 (1)`) but are refuted by $\widetilde\psi(s)=\frac{\pi^2}{6s^2}+O(s^{-5/2}\sqrt{\log s})$ on $\mathbb Z\wr\mathbb Z$ ([C2170 v2 (4)](../claims/Yin_C_A2170_v2.md#statement))—with [C1203 (7)](../claims/Yin_C_A1203_v1.md#the-rank-losses-at-the-primes) all-prime frames and [C2013](../claims/Yin_C_A2013_v1.md#decision-reviewed-congruence-graph)'s single-pivot identity augmentation and congruence at one fixed modulus, selecting frames equivariantly in $c$ so as to escape [C1894](../claims/Yin_C_A1894_v1.md#decision-reviewed-translated-frames) and the [countermodels](../ledger/Yin_L_A0173_v2.md#three-pillar-separation-and-negative-obstructions) at the [scope in v3](../ledger/Yin_L_A0173_v3.md#what-the-regular-trace-sees).
@@ -124,13 +133,27 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    It can be added to any positive boundedly invertible input with one extra coordinate, preserving its augmentation up to an identity summand and adding at most \(\log17\) to its logarithm.
    Set aside a bound on this error alone.
    The logarithmic error in C2559 (2) still needs a simultaneous bound on the product energy.
+   [C2569](../claims/Yin_C_A2569_v1.md#decision-reviewed-conditional-covariance) gives an equivalent test for the whole torsion-free class by freeing a coordinate of an integer Gaussian field in an independent random order.
+   The change of conditional means has no contribution arbitrarily far away.
+   The integral of the change in conditional covariance there can be positive even with bounded inverse and a fixed positive penalty.
+   For fixed displacements and fixed absolute coefficients, periodic changes of signs already preclude a uniform bound, and an ergodic field can have infinite loss.
+   Resume this test only with a bound using the same signed columns at every right translate and torsion-freeness.
    For the full group basis, [C2563](../claims/Yin_C_A2563_v1.md#decision-reviewed-forests) reduces arbitrary inputs on the same torsion-free group to order at most the excess of the summed second moment over twice the nonatomic mass and coefficient sum at most three times that excess.
    In particular the uniform question can be tested at bounded excess.
    At centered second moment two, an atomless weak limit under a bounded normalized second moment has the logarithmic sign by approximation with finite forests, with the respective singular and selfadjoint conclusions there.
    [C2564](../claims/Yin_C_A2564_v1.md#decision-reviewed-threshold-models) gives such a second moment and both logarithmic losses in the polynomial model even with the two initial coefficient vectors prescribed and every fixed moment eventually correct.
    This rules out weak approximation of the individual bad laws under that moment bound.
    Stop the polynomial model test there.
-   Check whether positive integral matrices themselves can be reduced at bounded excess of the first moment, including when a large finite block leaves a small denominator in the Schur complement.
+   [C2566](../claims/Yin_C_A2566_v1.md#decision-reviewed-first-moment) gives the first moment threshold two on positive integral matrices at an atomless limit, with the lower limit taken on the input traces divided by the order.
+   At equality the limiting laws are the squares of the forest laws.
+   Its excess \(b\) includes the nullity and the number of constant components.
+   [C2568](../claims/Yin_C_A2568_v1.md#decision-reviewed-exact-elimination) keeps the actual logarithm in the elimination, including the contribution from the kernel.
+   At bounded \(b\) it leaves a matrix of bounded order with only the denominators from finite type \(A\) components unbounded.
+   A lower bound uniform at bounded \(b\) requires the original uniform bound and the additional estimate of [C2567 (3)](../claims/Yin_C_A2567_v1.md#decision-reviewed-endpoints).
+   Fixed evaluated coefficient matrices allow a finite choice of denominators, but the necessary cutoff can grow even on a fixed free group with trace excess five.
+   If the additional estimate alone fails, (4) and (6) there require a large logarithmic loss beyond all fixed inverse powers and simultaneous near equality with the real endpoints of admissibility.
+   Set aside a uniform cutoff or spectral gap.
+   A violation on this larger class alone would still require removing the denominator dependence to answer the original question.
    [C2543](../claims/Yin_C_A2543_v1.md#decision-reviewed-quadratic-exchange) allows sublinear quadratic excess, with a smaller analytic matrix for the remaining logarithm but no integral bound for its coefficients.
    On 28 December 2026 the reverse use of [C564](../claims/Yin_C_A0564_v1.md#a-determinant-from-an-increase-in-rank) separated two costs.
    Equal power sums replace the distant central binomial of [C642](../claims/Yin_C_A0642_v1.md#raising-the-precision) by a target of polynomial degree and height one.
