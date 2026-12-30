@@ -2454,6 +2454,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2475](Yin_R_A2475_v1.md) | Rank distance from scalar models in a tracial limit | [v1](Yin_R_A2475_v1.md) |
 | [Yin_R_A2476](Yin_R_A2476_v1.md) | Independent review of the singular forest index and its arithmetic application | [v1](Yin_R_A2476_v1.md) |
 | [Yin_R_A2477](Yin_R_A2477_v1.md) | Independent review of the spectral diameter gap and atomic coordinates | [v1](Yin_R_A2477_v1.md) |
+| [Yin_R_A2478](Yin_R_A2478_v1.md) | Independent review of the kernel comparison for graphs of large girth | [v1](Yin_R_A2478_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

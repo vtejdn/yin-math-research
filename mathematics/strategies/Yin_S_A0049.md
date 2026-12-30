@@ -124,7 +124,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2504](../claims/Yin_C_A2504_v1.md#decision-reviewed-singular-forest) computes the nullity after independent free group labels on these edges over a division ring when each edge has two nonzero entries.
    Maximize the number of components minus the exterior vertex boundary size over induced forests whose components are all singular.
    Even allowing one-way edges, for fixed nonzero scalar \(X\) and fixed coefficients over that division ring, this nullity is \(o(N)\) as \(q\) tends to infinity, uniformly in the integer matrices.
-   Compare the actual and freely labelled ranks without a degree restriction.
+   [C2506](../claims/Yin_C_A2506_v1.md#decision-reviewed-weighted-edges) bounds the gain in rank from these labels by \(5(n+m)/(2(L+1))\) on an \(m\)-by-\(n\) block matrix over any finite tracial algebra when the simple graph has girth greater than \(2L\).
+   Thus a fixed proportional deficit in the scalar division ring case forces linearly many vertex-disjoint short cycles in the simple graph, without any bound on degrees or heights.
+   Test whether the same exclusion holds for fixed rectangular coefficients in place of scalars over the division ring.
    [C2328](../claims/Yin_C_A2328_v1.md#decision-reviewed-coefficient-lattices) gives a modulus bound by replacing the coefficient lattice of all products of two geometric sums in the test by bounded generators.
    Even on a deficient square of identity augmentation in C2013, modulo \(b^a\) one fixed row of the multiplier needs at least \(c a^{1/3}\) such products of arbitrary lengths.
    For the divided residual itself, the following steps extend the single cyclic function result of [C764](../claims/Yin_C_A0764_v1.md#decision-reviewed-cyclic-functions) to several commuting inverse differences in one product.
