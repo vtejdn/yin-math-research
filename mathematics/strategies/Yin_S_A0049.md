@@ -483,6 +483,11 @@ Test simultaneous use of the same multiplication table at different cosets, keep
    [C2209](../claims/Yin_C_A2209_v1.md#decision-reviewed-integral-unitary-functions) retains all the stated prime power congruences for every matrix over all integral functions of the four-phase unitary itself, yet its positive dyadic traces decrease to zero with infinite sum.
    Here the group has elements of order two.
    A positive proof by these congruences must use further structure, for example their compatibility with the actual group letters in the unitary test.
+   [C2606 (1)–(3)](../claims/Yin_C_A2606_v1.md#decision-reviewed-prime-coverage) isolates exactly the signed logarithmic cost using prime averages of power traces.
+   For a fixed \(m\), a common denominator of order \(R\) for the traces at \(mp\) can cover only a vanishing fraction of extra primes \(p\le R\) beyond those giving the trace at \(m\).
+   This uses the rotation of actual paths, with only finitely many prime torsion orders allowed.
+   On C2207 every comparison is strict, so even the best such denominator leaves a proportion tending to one.
+   Set aside absolute summation of these proportions for the sparse reduction.
    [C2210](../claims/Yin_C_A2210_v1.md#decision-reviewed-logarithmic-crossing) bounds the logarithmically weighted sum of the squared norms across a height cut by one quarter of the negative logarithm of a finite compression.
    The constant is sharp, and the graph in (2) recovers the original logarithm exactly.
    [C2211](../claims/Yin_C_A2211_v1.md#decision-reviewed-first-height-moment) shows that the extra logarithmic weight can already fail on a single scalar on a torsion-free amenable base if A0002 fails, despite the ordinary determinant bound there.
@@ -508,6 +513,10 @@ Test simultaneous use of the same multiplication table at different cosets, keep
    Restricting the other operators to a regular closure would require a new realization argument.
    [C2294](../claims/Yin_C_A2294_v1.md#decision-reviewed-eigenvalue-heights) forbids the prescribed law for the auxiliary \(X\) in the complex regular closure of any group satisfying the determinant sign, even on a nonzero reducing corner.
    The obstruction is the sum of absolute heights of all algebraic eigenvalues with their generalized multiplicities.
+   [C2607 (1)–(6)](../claims/Yin_C_A2607_v1.md#decision-reviewed-trajectory-costs) charges the continuous spectral energy and all atomic heights to the same trajectories for a unitary in the rational regular closure.
+   In particular a rational group matrix with subexponential simultaneous denominators of the powers has only uniform primitive orbits and Haar measure under the sign assumption.
+   This excludes concentrating the phase by a central commutator with rational factors even in an arbitrary overgroup if its own support group satisfies the sign.
+   Test whether the scalar integral inequalities on the remaining continuous measure transfer to matrix polynomials with coefficients on an independent group, keeping all costs of algebraic orbits and any rank loss.
    [C2296](../claims/Yin_C_A2296_v1.md#decision-reviewed-dyadic-recursion) gives a uniform positive rank error for every fixed form of the contraction, allowing the labels, coefficients, group and conjugating unit to vary.
    In the amenable examples the least number of signed group terms in a projected integral kernel for error \(O(2^{-n})\) has linear order in \(n\).
    [C2297](../claims/Yin_C_A2297_v1.md#decision-reviewed-analytic-curve) realizes divergence at maximal rank along a transcendental analytic curve in an affine matrix on an amenable group.

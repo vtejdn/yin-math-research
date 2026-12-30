@@ -2562,6 +2562,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2583](Yin_R_A2583_v1.md) | Independent review of the corrected simultaneous integer endpoint example in C2600 v2 | [v1](Yin_R_A2583_v1.md) |
 | [Yin_R_A2584](Yin_R_A2584_v1.md) | Independent review of tuple encoding and finite logarithmic tests in C2604 | [v1](Yin_R_A2584_v1.md) |
 | [Yin_R_A2585](Yin_R_A2585_v1.md) | Independent review of partial bounds on the selected orbits and the local weight test in C2605 | [v1](Yin_R_A2585_v1.md) |
+| [Yin_R_A2586](Yin_R_A2586_v1.md) | Independent review of linear common denominators and prime traces in C2606 | [v1](Yin_R_A2586_v1.md) |
+| [Yin_R_A2587](Yin_R_A2587_v1.md) | Independent review of trajectory heights, algebraic atoms and logarithmic energy in C2607 | [v1](Yin_R_A2587_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
