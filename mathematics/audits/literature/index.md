@@ -934,3 +934,5 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Gal57 unaudited discovery overview](Gal57/readme.md#unaudited-discovery-overview) | Minimum cut theorem with separate real capacities for the two directions of an arc. |
 | [DKS10 unaudited discovery overview](DKS10/readme.md#unaudited-discovery-overview) | Periodic Jacobi matrices, the discriminant and the isospectral torus. |
 | [MS12 unaudited discovery overview](MS12/readme.md#unaudited-discovery-overview) | The spectral gap above two for integer symmetric matrices and the finite list below 2.019. |
+| [CSZ20 unaudited discovery overview](CSZ20/readme.md#unaudited-discovery-overview) | Equality for the monic Chebyshev norm on real sets and full polynomial inverse images. |
+| [KP10 unaudited discovery overview](KP10/readme.md#unaudited-discovery-overview) | Strong uniqueness of best approximations and the sharp constant at the interval Chebyshev polynomial. |
