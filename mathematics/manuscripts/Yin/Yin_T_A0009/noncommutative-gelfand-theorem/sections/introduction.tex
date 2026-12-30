@@ -50,27 +50,24 @@ pointwise complex conjugation $f^*(\varphi):=\overline{f(\varphi)}$, and the nor
  \Gamma(a)(\varphi):=\varphi(a)\quad\bigl(a\in\cA,\ \varphi\in S(\cA)\bigr),
 \]
 is an isometric $*$-isomorphism satisfying $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)$ for all $a\in\cA$.
-Moreover, for any $g\in\Aff(S(\cA))$, any $\varphi\in S(\cA)$, and any $\Theta\in\cG(\cA)$ attaining $\cQ_{\cG(\cA)}(g)(\varphi)$ with $\Theta(e_1 e_1^*)=\varphi$,
-\begin{equation}\label{eq:intro-single-probe-product}
- (f\star g)(\varphi)=f(\varphi)\,g(\varphi)+\bigl(e_1^*\Theta^\#(f)e_2\bigr)\bigl(e_2^*\Theta^\#(g)e_1\bigr)
- \qquad\bigl(f\in\Aff(S(\cA))\bigr).
-\end{equation}
 \end{theorem}
 
 Let us briefly explain the mechanism behind Theorem~\ref{thm:main}.
-The central identity is $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)$: at every state $\varphi\in S(\cA)$, the value $\varphi(a^*a)$ decomposes into the classical squared mean $|\varphi(a)|^2$ plus the maximum squared off-diagonal modulus $|e_2^*\Theta^\#(\Gamma(a))e_1|^2$ over all maps $\Theta\in\cG(\cA)$ anchored at $\Theta(e_1 e_1^*)=\varphi$.
-As we show in Proposition~\ref{prop:probe-norm-and-envelope}, that off-diagonal entry can also be written purely in terms of scalar evaluations of $f\circ\Theta$ at the four equatorial poles of $B^3$ without matrices, and $\cQ_{\cG(\cA)}(f)$ coincides with the pointwise least real-valued function $h\in\Aff(S(\cA))$ satisfying $\Theta^\#(h)\ge\Theta^\#(f)^*\Theta^\#(f)$ for all $\Theta\in\cG(\cA)$.
-Once $a\mapsto a^*a$ is recovered explicitly on $\Aff(S(\cA))$, the four-term polarization formula \eqref{eq:intro-polarized-product} produces the full associative multiplication $\Gamma(a)\star\Gamma(b)=\Gamma(ab)$, while any single maximizer $\Theta$ for $g$ at $\varphi$ exhibits $(f\star g)(\varphi)$ in \eqref{eq:intro-single-probe-product} as the pointwise product $f(\varphi)g(\varphi)$ plus an off-diagonal coupling term.
-Furthermore, combining $\sup_{\varphi\in S(\cA)}\cQ_{\cG(\cA)}(\Gamma(a))(\varphi)=\|\Gamma(a)\|_{\cG(\cA)}^2$ with Kadison's isometry $\|\Gamma(a^*a)\|_\infty=\|a^*a\|=\|a\|^2$ forces $\Gamma$ to be an isometry.
+The central identity is $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)$: at every state $\varphi\in S(\cA)$, the value $\varphi(a^*a)$ splits into $|\varphi(a)|^2$ plus the maximum of $|e_2^*\Theta^\#(\Gamma(a))e_1|^2$ over all $\Theta\in\cG(\cA)$ with $\Theta(e_1 e_1^*)=\varphi$.
+As we show in Proposition~\ref{prop:probe-norm-and-envelope}, for any $f\in\Aff(S(\cA))$ this off-diagonal term can also be expressed purely through scalar evaluations of $f\circ\Theta$ at four points of $B^3$ without matrices.
+Moreover, $\cQ_{\cG(\cA)}(f)$ coincides with the pointwise least function $h\in\Aff_{\R}(S(\cA))$ satisfying $\Theta^\#(h)\ge\Theta^\#(f)^*\Theta^\#(f)$ for all $\Theta\in\cG(\cA)$.
+Once $a\mapsto a^*a$ is recovered on $\Aff(S(\cA))$, the four-term polarization formula \eqref{eq:intro-polarized-product} produces the associative multiplication $\Gamma(a)\star\Gamma(b)=\Gamma(ab)$.
+In addition, Proposition~\ref{prop:single-map-product} shows that at any state $\varphi\in S(\cA)$, computing $(f\star g)(\varphi)$ requires only a single maximizer $\Theta\in\cG(\cA)$ for $\cQ_{\cG(\cA)}(g)(\varphi)$.
+Finally, combining $\sup_{\varphi\in S(\cA)}\cQ_{\cG(\cA)}(\Gamma(a))(\varphi)=\|\Gamma(a)\|_{\cG(\cA)}^2$ with Kadison's isometry $\|\Gamma(a^*a)\|_\infty=\|a^*a\|=\|a\|^2$ forces $\Gamma$ to be an isometry.
 
 It is perhaps surprising that $2\times 2$ matrix pullbacks suffice to recover the entire noncommutative multiplication of an arbitrary unital $C^*$-algebra, without passing to higher matrix levels $M_n(\C)$ ($n\ge 3$) and without invoking the GNS Hilbert-space construction or Stinespring dilation.
 The reason is that both directions of the pointwise equality $\cQ_{\cG(\cA)}(\Gamma(a))(\varphi)=\varphi(a^*a)$ are inherently two-dimensional.
 For the upper bound, Choi's $2$-positive operator Schwarz inequality \cite{Cho74} gives $\Phi(a^*a)\ge\Phi(a)^*\Phi(a)$ for every unital $2$-positive map $\Phi\colon\cA\rightarrow M_2(\C)$, so testing on $e_1$ yields $\|\Phi(a)e_1\|_2^2\le\varphi(a^*a)$ whenever $\Theta_\Phi(e_1 e_1^*)=\varphi$.
 For attainment, applying Gram--Schmidt to $\{1,a\}$ with respect to the positive semidefinite form $[x,y]_\varphi:=\varphi(x^*y)$ produces a unital $2$-positive map $\Phi\colon\cA\rightarrow M_2(\C)$ with $\Theta_\Phi(e_1 e_1^*)=\varphi$ and $e_2^*\Phi(a)e_1=(\varphi(a^*a)-|\varphi(a)|^2)^{1/2}$, attaining $|\varphi(a)|^2+|e_2^*\Phi(a)e_1|^2=\varphi(a^*a)$.
 
-When $\cA$ is commutative, the off-diagonal fluctuation term vanishes at every extreme state: as we show in Corollary~\ref{cor:commutative-case}, commutativity of $\cA$ is equivalent to $\cQ_{\cG(\cA)}(f)(\psi)=|f(\psi)|^2$ for all $f\in\Aff(S(\cA))$ and all $\psi\in\partial_{\mathrm{e}}S(\cA)$, to the symmetry $\cQ_{\cG(\cA)}(f)=\cQ_{\cG(\cA)}(f^*)$ on $S(\cA)$, and to $\cQ_{\cG(\cA)}(f)$ coinciding with the pointwise least continuous affine majorant of $|f|^2$ on $S(\cA)$.
+When $\cA$ is commutative, the off-diagonal term vanishes at every extreme state: as we show in Corollary~\ref{cor:commutative-case}, commutativity of $\cA$ is equivalent to $\cQ_{\cG(\cA)}(f)(\psi)=|f(\psi)|^2$ for all $f\in\Aff(S(\cA))$ and all $\psi\in\partial_{\mathrm{e}}S(\cA)$, to the symmetry $\cQ_{\cG(\cA)}(f)=\cQ_{\cG(\cA)}(f^*)$ on $S(\cA)$, and to $\cQ_{\cG(\cA)}(f)$ coinciding with the pointwise least continuous affine majorant of $|f|^2$ on $S(\cA)$.
 In that case $\|f\|_{\cG(\cA)}=\|f\|_\infty$, the extreme boundary $\partial_{\mathrm{e}}S(\cA)$ is closed in $S(\cA)$, and restricting functions in $\Aff(S(\cA))$ to $\partial_{\mathrm{e}}S(\cA)$ recovers the classical Gelfand--Naimark isomorphism onto $C(\partial_{\mathrm{e}}S(\cA))$.
 
 The note is organized as follows.
 In Section~\ref{sec:bloch-envelopes}, we introduce the convex-geometric setting on a compact convex space $K$, prove the Bloch-ball matrix pullback formula, and establish the equivalent scalar representations, norm identity, polarization formulas, and least-majorant characterization for $\cQ_{\cG}(f)$.
-In Section~\ref{sec:main-theorem}, we introduce the family $\cG(\cA)$ of continuous affine maps $B^3\rightarrow S(\cA)$ induced by unital $2$-positive maps $\cA\rightarrow M_2(\C)$, give a self-contained proof of Kadison's affine bijection $\Gamma\colon\cA\xrightarrow{\sim}\Aff(S(\cA))$, prove Theorem~\ref{thm:main}, and deduce the commutative specialization in Corollary~\ref{cor:commutative-case}.
+In Section~\ref{sec:main-theorem}, we introduce the family $\cG(\cA)$ of continuous affine maps $B^3\rightarrow S(\cA)$ induced by unital $2$-positive maps $\cA\rightarrow M_2(\C)$, give a self-contained proof of Kadison's affine bijection $\Gamma\colon\cA\xrightarrow{\sim}\Aff(S(\cA))$, prove Theorem~\ref{thm:main} and Proposition~\ref{prop:single-map-product}, and deduce the commutative specialization in Corollary~\ref{cor:commutative-case}.
