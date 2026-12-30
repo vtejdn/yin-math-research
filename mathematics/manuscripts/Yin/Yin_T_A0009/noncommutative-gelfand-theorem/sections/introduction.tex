@@ -17,9 +17,12 @@ Since point evaluation $\Gamma(a)(\varphi):=\varphi(a)$ already gives this ident
 
 Our approach is to test scalar functions in $\Aff(S(\cA))$ against a single fixed three-dimensional compact convex test object, namely the Bloch ball $B^3:=\{\rho\in M_2(\C)_+\mid\Tr_2(\rho)=1\}\cong S(M_2(\C))$, where $\Tr_2$ denotes the unnormalized trace on $M_2(\C)$ ($\Tr_2(I_2)=2$).
 Any continuous affine map $\Theta\colon B^3\rightarrow S(\cA)$ pulls each scalar function $f\in\Aff(S(\cA))$ back to a unique $2\times 2$ matrix $\Theta^\#(f)\in M_2(\C)$ determined by $f(\Theta(\rho))=\Tr_2(\rho\,\Theta^\#(f))$ for all $\rho\in B^3$.
-For a unital $C^*$-algebra $\cA$, each unital $2$-positive linear map $\Phi\colon\cA\rightarrow M_2(\C)$ induces such a continuous affine map $\Theta_\Phi\colon B^3\rightarrow S(\cA)$ by $\Theta_\Phi(\rho)(a):=\Tr_2(\rho\,\Phi(a))$ ($a\in\cA$), giving the set
+
+\begin{notation}\label{not:bloch-probes}
+Let $\cA$ be a unital $C^*$-algebra with compact convex state space $S(\cA)$.
+Each unital $2$-positive linear map $\Phi\colon\cA\rightarrow M_2(\C)$ induces a continuous affine map $\Theta_\Phi\colon B^3\rightarrow S(\cA)$ by $\Theta_\Phi(\rho)(a):=\Tr_2(\rho\,\Phi(a))$ ($a\in\cA$), and we set
 \[
- \cG(\cA):=\bigl\{\Theta_\Phi\;\big|\;\Phi\colon\cA\rightarrow M_2(\C)\text{ is unital and }2\text{-positive}\bigr\}.
+ \cG(\cA):=\bigl\{\Theta_\Phi\;\big|\;\Phi\colon\cA\rightarrow M_2(\C)\text{ is unital and }2\text{-positive}\bigr\}\subseteq\Aff(B^3,S(\cA)).
 \]
 Write $e_1:=\binom{1}{0}$ and $e_2:=\binom{0}{1}$ for the standard basis of $\C^2$, so that the rank-one projection $e_1 e_1^*$ belongs to $B^3$.
 Then $\cG(\cA)$ equips $\Aff(S(\cA))$ with the norm $\|f\|_{\cG(\cA)}:=\sup_{\Theta\in\cG(\cA)}\|\Theta^\#(f)\|$ and defines, for each $f\in\Aff(S(\cA))$, the function $\cQ_{\cG(\cA)}(f)\colon S(\cA)\rightarrow[0,\infty)$ by
@@ -29,11 +32,13 @@ Then $\cG(\cA)$ equips $\Aff(S(\cA))$ with the norm $\|f\|_{\cG(\cA)}:=\sup_{\Th
  =|f(\varphi)|^2+\sup_{\substack{\Theta\in\cG(\cA)\\\Theta(e_1 e_1^*)=\varphi}}\bigl|e_2^*\Theta^\#(f)e_1\bigr|^2
  \qquad\bigl(\varphi\in S(\cA)\bigr).
 \]
+\end{notation}
+
 Here is our main theorem.
 The precise definitions of all objects appearing in its statement will be given in Sections~\ref{sec:bloch-envelopes} and \ref{sec:main-theorem}.
 
 \begin{theorem}\label{thm:main}
-Let $\cA$ be a unital $C^*$-algebra, let $S(\cA)$ be its compact convex state space, and let $\cG(\cA)\subseteq\Aff(B^3,S(\cA))$ be the family of continuous affine maps induced by all unital $2$-positive linear maps $\cA\rightarrow M_2(\C)$.
+Let $\cA$ be a unital $C^*$-algebra with state space $S(\cA)$, and let $\cG(\cA)$, $\|\cdot\|_{\cG(\cA)}$, and $\cQ_{\cG(\cA)}$ be as in Notation~\ref{not:bloch-probes}.
 Then $\Aff(S(\cA))$, equipped with the product
 \begin{equation}\label{eq:intro-polarized-product}
  f\star g:=\frac{1}{4}\sum_{k=0}^3\mathrm{i}^k\,\cQ_{\cG(\cA)}\bigl(g+\mathrm{i}^k f^*\bigr)
