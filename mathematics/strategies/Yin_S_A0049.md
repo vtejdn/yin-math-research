@@ -71,9 +71,20 @@ On 30 December 2026 UTC I chose a new test of the torsion-free construction.
 One central average of a fixed rational matrix on torsion-free groups now gives the entire loss of the measured circuit.
 Before averaging a different evaluation of the same inverse equations still gives a uniform lower bound.
 Thus neither that change of shifts nor exact averaging transfers the loss.
-Use the affine equations for the measured bits directly.
-The test is to put all their scales into one matrix with a single absolute value of a group polynomial, then decide whether this operation can be removed with the required logarithmic precision and dimension.
-A construction only after this extra operation does not suffice for A0006.
+[C2571](../claims/Yin_C_A2571_v1.md#decision-reviewed-single-modulus) uses the affine equations at all scales to give an injective selfadjoint matrix with logarithm minus infinity on a two-generator finitely presented torsion-free group after adding just \(|u+u^{-1}|^r I\) to an integral matrix, for any positive odd \(r\).
+The group, letter and order can be fixed.
+The extra term has infinite support.
+The same proof gives a positive injective central expectation of a rational unitary with logarithm minus infinity and a divergent logarithm after shifting the average of an integral kernel projection by one half.
+Neither loss gives an integral counterexample.
+
+[C2572](../claims/Yin_C_A2572_v1.md#decision-reviewed-free-tree) rules out replacing this modulus by the repeated scalar complements on a free tree, with a uniform lower bound at bounded free word length and coefficient cost.
+Even exact local recovery on the line loses the comparison in the regular trace.
+For several coupled coordinates its criterion separates a uniform exclusion from a case admitting infinite loss at unrestricted substitutions.
+The exhibited loss uses a smooth function outside the group ring.
+[C2573](../claims/Yin_C_A2573_v1.md#decision-reviewed-cyclic-changes) excludes cyclic changes of coordinates on the full specified realization, even for one-sided approximation with the kernel test there.
+Stop those substitutions at the indicated barriers.
+Test instead the small spaces of the interval calculation in C2571 (7) directly.
+An exclusion for just these spaces leaves changes to the earlier circuits or to the lifting of their inputs open.
 
 1. **Cross-scale right-translation-equivariant lower bounds on gapped integer-Gram pencils $M(c)$, fixed-modulus congruences, and Hankel / relative-inverse costs (`L169`, `C1203(7)`, `C2013`, `C2021`, `C2087`, `C2164`, `C2167 v2`, `C2170 v2`; joint with [Yin_S_A0110](Yin_S_A0110.md#route)).**
    Couple the fixed-size uniformly gapped pencil $M(c)=(1+c)T_0 T_0^*+EE^*\in M_m(\mathbb Z[G])$, Freiman $3/2$ resolvent conductance, and bilinear $\ell^1(G)$ polarization residual $\lVert T_0^* z_c\rVert_2^2\le c^{-1}(-\widetilde\psi'(\log c))$ ([L169 Proposition 1](../ledger/Yin_L_A0169_v1.md#subordination-collapse-to-g), [C2167 v2 Part 1](../claims/Yin_C_A2167_v2.md#decision-reviewed-resolvent-conductance)) across dyadic integer scales $c=2^k$—curtailing single-scale Cheeger/coarea ODEs $-\widetilde\psi'(s)\ge c_1 e^s\widetilde\psi(s)^\kappa$, which hold on unsigned Markov-Gram pencils (`C2170 v2 (1)`) but are refuted by $\widetilde\psi(s)=\frac{\pi^2}{6s^2}+O(s^{-5/2}\sqrt{\log s})$ on $\mathbb Z\wr\mathbb Z$ ([C2170 v2 (4)](../claims/Yin_C_A2170_v2.md#statement))—with [C1203 (7)](../claims/Yin_C_A1203_v1.md#the-rank-losses-at-the-primes) all-prime frames and [C2013](../claims/Yin_C_A2013_v1.md#decision-reviewed-congruence-graph)'s single-pivot identity augmentation and congruence at one fixed modulus, selecting frames equivariantly in $c$ so as to escape [C1894](../claims/Yin_C_A1894_v1.md#decision-reviewed-translated-frames) and the [countermodels](../ledger/Yin_L_A0173_v2.md#three-pillar-separation-and-negative-obstructions) at the [scope in v3](../ledger/Yin_L_A0173_v3.md#what-the-regular-trace-sees).
