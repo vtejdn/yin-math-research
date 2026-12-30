@@ -2451,6 +2451,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2472](Yin_R_A2472_v1.md) | Independent review of the joint branch weights and the one-variable law | [v1](Yin_R_A2472_v1.md) |
 | [Yin_R_A2473](Yin_R_A2473_v1.md) | Review of periodic lines from a real polynomial with norm close to two | [v1](Yin_R_A2473_v1.md) |
 | [Yin_R_A2474](Yin_R_A2474_v1.md) | Independent review of rank after block deletion and the short cycles forced by a rank deficit | [v1](Yin_R_A2474_v1.md) |
+| [Yin_R_A2475](Yin_R_A2475_v1.md) | Rank distance from scalar models in a tracial limit | [v1](Yin_R_A2475_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

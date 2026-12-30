@@ -114,7 +114,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2499](../claims/Yin_C_A2499_v1.md#decision-reviewed-mixed-rank-limits) proves convergence of all separate complex ranks at each tracial limit under a bound on mean logarithmic volume of the integral coefficient matrices.
    The mixed ultralimit rank on the tensor product of the rank closures dominates the spatial rank and is multiplicative on elementary tensors of matrices.
    Agreement on two star subalgebras passes to the rank closures of their regular closures, and agreement holds when one factor is commutative.
-   Test whether the scalar limit can be built from such algebras and regular group representations without prescribed unitary lifts.
+   [C2502](../claims/Yin_C_A2502_v1.md#decision-reviewed-scalar-distance) bounds the distance in rank from the scalar tuple to algebras built inside its rank closure by matrix units, regular group representations with the indicated finite denominators, normalizing free actions and free amalgamation of finite blocks over a diagonal algebra.
+   Auxiliary integral coefficients of bounded mean logarithmic volume and arbitrary matrix amplifications are allowed.
+   A closer approximation using torsion-free groups in \(\mathcal R\) without the denominator restriction would force failure of complex strong Atiyah, hence individual divergence by C1114.
    [C2501](../claims/Yin_C_A2501_v1.md#decision-reviewed-short-cycles) forces linearly many cycles of length at most \(4L\), disjoint even in the matching labels, in the bipartite graph of the deficient product when \((1+1/L)\alpha<r_G(X)\).
    This works after **any** simultaneous grouping of the matching pairs into blocks of bounded size, for sufficiently large \(q\) and without any cost hypothesis.
    It uses only fixed supports on the resulting diagonal blocks.
