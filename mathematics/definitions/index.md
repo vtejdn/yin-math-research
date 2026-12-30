@@ -7,6 +7,12 @@ Consumer links identify recorded statement uses, preserved proof versions or com
 
 ## Group index
 
+### Approximate groups and the trace norm
+
+[Gupta's approximate group convention](../audits/literature/Gup26/Yin_U001.md#gup26-approximate-group) uses a symmetric covering set containing the identity in the third power.
+[C2549 (7)](../claims/Yin_C_A2549_v1.md#from-differences-to-an-ordered-subgroup) checks that convention before extracting a coset of a nilpotent subgroup.
+[The determinant at the identity](../claims/Yin_C_A2550_v1.md#statement) uses the ordinary determinant of the coefficient at the identity after collection.
+
 ### Measured determinants and integer coefficients
 
 [C2535](../claims/Yin_C_A2535_v1.md#definition-of-the-measured-determinant-condition) gives the measured determinant condition for an action and for a group, and writes \(\mathsf B\) for the Bernoulli shift with nonatomic base.

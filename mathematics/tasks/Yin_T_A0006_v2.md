@@ -674,6 +674,17 @@ The reduction uses the [gap above one](../claims/Yin_C_A2540_v1.md#decision-revi
 It leaves the relations among the group elements \(g_i\) unrestricted.
 Even on each fixed group of C755, [C2542](../claims/Yin_C_A2542_v1.md#decision-reviewed-fixed-hyperbolic-prices) excludes a bound proportional to the number of generator applications if all scalar integer operations are free.
 Both the sizes and the scalar coefficients grow in those examples.
+[The stable reduction in C2551](../claims/Yin_C_A2551_v1.md#decision-reviewed-stable-order) leaves order at most \(18\log c(A)\) using integral operations before substitution of the group letters, with no bound there on the remaining coefficients or word lengths.
+
+## Positive matrices and the determinant of their identity coefficient
+
+For the uniform question over all torsion-free groups it also suffices to bound the logarithm on **positive injective** integral matrices \(X\) in terms of \(D(X)=\det X_e\) alone.
+[C2550](../claims/Yin_C_A2550_v1.md#decision-reviewed-identity-determinant) bounds the remaining order by \(4(D(X)-1)\), allowing the empty matrix, with a bounded additive correction and an effective bound on the remaining coefficients.
+The coefficient estimate uses [C2549](../claims/Yin_C_A2549_v1.md#decision-reviewed-logarithmic-support), which bounds the total integral coefficient sum in terms of the summed regular trace norm for all rectangular sizes.
+If \(D(X)\le2\) then \(\mathcal P_G(X)\) is zero or \(\log 2\).
+At three the remaining test consists of positive injective scalars with identity coefficient three and all other coefficients in \(\{0,\pm1\}\).
+The independent findings are [R2528](../audits/reviews/Yin_R_A2528_v1.md#finding), [R2529](../audits/reviews/Yin_R_A2529_v1.md#finding) and [R2530](../audits/reviews/Yin_R_A2530_v1.md#finding) for the trace norm, the positive matrices and the stable reduction respectively.
+Neither general torsion-free bound follows from these reductions.
 
 ## Current decision
 

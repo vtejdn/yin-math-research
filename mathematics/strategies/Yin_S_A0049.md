@@ -92,6 +92,14 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    For the torsion-free class, a finite lower bound on these injective inputs by capacity alone is equivalent to the full uniform question.
    Test whether an operation controlling the regular logarithm also reduces the capacity or the possible relations on the strict blocks.
    Sharpening their size bound alone leaves the original fixed inputs.
+   [C2551](../claims/Yin_C_A2551_v1.md#decision-reviewed-stable-order) reduces the order to at most \(18\log c\) before arbitrary substitutions by units.
+   Thus preserving the original augmentation nullity \(N\) in C2542 requires \(\log c\ge N/18\).
+   A different compression uses [C2549](../claims/Yin_C_A2549_v1.md#decision-reviewed-logarithmic-support) to control the coefficient sum from the regular trace norm.
+   On positive injective integral matrices the determinant of the identity coefficient alone suffices by [C2550](../claims/Yin_C_A2550_v1.md#decision-reviewed-identity-determinant).
+   At determinant three the outstanding scalar test includes the injective signed trinomials through their Grams.
+   To test a negative construction, use the fixed modulus examples with identity augmentation in C2495 (11), the least positive-definite correction in C2550 and the allowed integral subtractions.
+   Bounded minima of the identity determinant along an unbounded subsequence would refute uniformity.
+   Test whether an almost full set of integral columns can have constant mutual Gram matrix of bounded determinant on the residual form after subtraction, including after adjoining identity summands and passing to overgroups.
    [C2543](../claims/Yin_C_A2543_v1.md#decision-reviewed-quadratic-exchange) allows sublinear quadratic excess, with a smaller analytic matrix for the remaining logarithm but no integral bound for its coefficients.
    On 28 December 2026 the reverse use of [C564](../claims/Yin_C_A0564_v1.md#a-determinant-from-an-increase-in-rank) separated two costs.
    Equal power sums replace the distant central binomial of [C642](../claims/Yin_C_A0642_v1.md#raising-the-precision) by a target of polynomial degree and height one.

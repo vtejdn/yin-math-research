@@ -945,3 +945,6 @@ Mathematical content, source inspections, finite computation limits and review r
 | [IKQS13 unaudited discovery overview](IKQS13/readme.md#unaudited-discovery-overview) | Symbolic rank, matrix spaces and singularity witnesses. |
 | [IKQS13/Yin_U001](IKQS13/Yin_U001.md#ikqs13-u001) | First and second Wong sequences and the inverse image convention in Definition 4. |
 | [Bra18 unaudited discovery overview](Bra18/readme.md#unaudited-discovery-overview) | Profinite Solovay–Kitaev method, approximation by commutators and diameter bounds. |
+| [BG26 unaudited discovery overview](BG26/readme.md#unaudited-discovery-overview) | Inverse Littlewood conjecture on the integers, additive energy and the McGehee–Pigno–Smith test. |
+| [Gup26 unaudited discovery overview](Gup26/readme.md#unaudited-discovery-overview) | Quantitative structure of approximate groups, coset nilprogressions and quasipolynomial coverings. |
+| [Gup26/Yin_U001](Gup26/Yin_U001.md#gup26-u001) | Global nilpotent coset covering for a torsion-free group in Corollary 1.2 (1) of v2. |

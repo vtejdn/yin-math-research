@@ -2504,6 +2504,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2525](Yin_R_A2525_v1.md) | Independent review of the cubic band and divisibility of matrix size | [v1](Yin_R_A2525_v1.md) |
 | [Yin_R_A2526](Yin_R_A2526_v1.md) | Independent review of nearly parallel translates and an obstruction at the small singular values | [v1](Yin_R_A2526_v1.md) |
 | [Yin_R_A2527](Yin_R_A2527_v1.md) | Independent review of uniform separation of translates on wreath products | [v1](Yin_R_A2527_v1.md) |
+| [Yin_R_A2528](Yin_R_A2528_v1.md) | Independent review of the logarithmic trace norm bound for torsion-free groups | [v1](Yin_R_A2528_v1.md) |
+| [Yin_R_A2529](Yin_R_A2529_v1.md) | Independent review of positive forms at bounded determinant of the identity coefficient | [v1](Yin_R_A2529_v1.md) |
+| [Yin_R_A2530](Yin_R_A2530_v1.md) | Independent review of stable integral reduction in logarithmic capacity | [v1](Yin_R_A2530_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
