@@ -1,5 +1,5 @@
 % Responsible local sources: Yin_C_A1281_v2 (Theorem 1) and Yin_C_A2395_v1 (Theorem 1, Clause 3).
-\section{Proof of the main theorem}\label{sec:main-theorem}
+\section{Proofs of the main results}\label{sec:main-theorem}
 
 We now prove Theorem~\ref{thm:main} and Proposition~\ref{prop:single-map-product}, followed by the commutative specialization in Corollary~\ref{cor:commutative-case}.
 
@@ -13,24 +13,24 @@ For every $\Theta_\Phi\in\cG(\cA)$ ($\Phi\in S_2(\cA)$) satisfying $\Theta_\Phi(
  =\Theta_\Phi(e_1 e_1^*)(a^*a)
  =\varphi(a^*a).
 \]
-To show that this upper bound is attained, consider the positive semidefinite sesquilinear form $[x,y]_\varphi:=\varphi(x^*y)$ on $\cA$ \cite[Proposition~VIII.5.11]{Con90}, which satisfies $[1,1]_\varphi=1$.
-Put $\alpha:=\varphi(a)=[1,a]_\varphi$ and $y_0:=a-\alpha 1$, so that $[1,y_0]_\varphi=0$ and
+To show that this upper bound is attained, consider the positive semidefinite sesquilinear form $[w_1,w_2]_\varphi:=\varphi(w_1^*w_2)$ on $\cA$ \cite[Proposition~VIII.5.11]{Con90}, which satisfies $[1,1]_\varphi=1$.
+Put $\mu:=\varphi(a)=[1,a]_\varphi$ and $y_0:=a-\mu 1$, so that $[1,y_0]_\varphi=0$ and
 \[
  \beta:=[y_0,y_0]_\varphi^{1/2}=\bigl(\varphi(a^*a)-|\varphi(a)|^2\bigr)^{1/2}\ge 0.
 \]
-If $\beta=0$, the constant map $\Theta_\varphi\in\cG(\cA)$ (Lemma~\ref{lem:cstar-probes-basic}) satisfies $\Theta_\varphi(e_1 e_1^*)=\varphi$ and $\|\Theta_\varphi^\#(\Gamma(a))e_1\|_2^2=|\alpha|^2=\varphi(a^*a)$.
-If $\beta>0$, set $x_1:=1$ and $x_2:=\beta^{-1}y_0$, so $[x_i,x_j]_\varphi=\delta_{ij}$ ($i,j\in\{1,2\}$) and $a=\alpha x_1+\beta x_2$, and define $\Phi\colon\cA\rightarrow M_2(\C)$ by
+If $\beta=0$, the constant map $\Theta_\varphi\in\cG(\cA)$ (Lemma~\ref{lem:cstar-probes-basic}) satisfies $\Theta_\varphi(e_1 e_1^*)=\varphi$ and $\|\Theta_\varphi^\#(\Gamma(a))e_1\|_2^2=|\mu|^2=\varphi(a^*a)$.
+If $\beta>0$, set $v_1:=1$ and $v_2:=\beta^{-1}y_0$, so $[v_i,v_j]_\varphi=\delta_{ij}$ ($i,j\in\{1,2\}$) and $a=\mu v_1+\beta v_2$, and define $\Phi\colon\cA\rightarrow M_2(\C)$ by
 \[
- \Phi(b):=\bigl(\varphi(x_i^*bx_j)\bigr)_{i,j=1}^2
+ \Phi(b):=\bigl(\varphi(v_i^*bv_j)\bigr)_{i,j=1}^2
  \qquad(b\in\cA).
 \]
-Then $\Phi(1)=([x_i,x_j]_\varphi)_{i,j=1}^2=I_2$, and for every $D=(d_{pq})_{p,q=1}^2\in M_2(\cA)$ and every $\xi=(u_{1,1},u_{1,2},u_{2,1},u_{2,2})^{\mathsf{T}}\in\C^4$,
+Then $\Phi(1)=([v_i,v_j]_\varphi)_{i,j=1}^2=I_2$, and for every $D=(d_{pq})_{p,q=1}^2\in M_2(\cA)$ and every $\xi=(u_{1,1},u_{1,2},u_{2,1},u_{2,2})^{\mathsf{T}}\in\C^4$,
 \[
  \xi^*\Phi_2(D^*D)\xi
- =\sum_{r=1}^2\varphi\Biggl(\biggl(\sum_{q,j=1}^2 d_{rq}x_j u_{q,j}\biggr)^*\biggl(\sum_{q,j=1}^2 d_{rq}x_j u_{q,j}\biggr)\Biggr)\ge 0,
+ =\sum_{r=1}^2\varphi\Biggl(\biggl(\sum_{q,j=1}^2 d_{rq}v_j u_{q,j}\biggr)^*\biggl(\sum_{q,j=1}^2 d_{rq}v_j u_{q,j}\biggr)\Biggr)\ge 0,
 \]
 so $\Phi\in S_2(\cA)$ and $\Theta_\Phi\in\cG(\cA)$.
-Moreover, $\Theta_\Phi(e_1 e_1^*)(b)=e_1^*\Phi(b)e_1=\varphi(b)$ for all $b\in\cA$, so $\Theta_\Phi(e_1 e_1^*)=\varphi$, and $\Theta_\Phi^\#(\Gamma(a))e_1=\Phi(a)e_1=\binom{\alpha}{\beta}$, attaining $\|\Theta_\Phi^\#(\Gamma(a))e_1\|_2^2=|\alpha|^2+\beta^2=\varphi(a^*a)$.
+Moreover, $\Theta_\Phi(e_1 e_1^*)(b)=e_1^*\Phi(b)e_1=\varphi(b)$ for all $b\in\cA$, so $\Theta_\Phi(e_1 e_1^*)=\varphi$, and $\Theta_\Phi^\#(\Gamma(a))e_1=\Phi(a)e_1=\binom{\mu}{\beta}$, attaining $\|\Theta_\Phi^\#(\Gamma(a))e_1\|_2^2=|\mu|^2+\beta^2=\varphi(a^*a)$.
 Thus the supremum defining $\cQ_{\cG(\cA)}(\Gamma(a))(\varphi)$ is attained at every $\varphi\in S(\cA)$ and $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)\in\Aff_{\R}(S(\cA))$.
 Since $\Gamma\colon\cA\rightarrow\Aff(S(\cA))$ is surjective by Lemma~\ref{lem:kadison-surjectivity}, the supremum defining $\cQ_{\cG(\cA)}(f)(\varphi)$ is attained at every $\varphi\in S(\cA)$ and $\cQ_{\cG(\cA)}(f)\in\Aff_{\R}(S(\cA))$ for every $f\in\Aff(S(\cA))$.
 
@@ -46,7 +46,7 @@ Using linearity and involution-preservation of $\Gamma$ together with $\cQ_{\cG(
  =\frac{1}{4}\sum_{k=0}^3\mathrm{i}^k\,\Gamma\bigl((b+\mathrm{i}^k a^*)^*(b+\mathrm{i}^k a^*)\bigr)
  =\Gamma(ab).
 \]
-Finally, combining Proposition~\ref{prop:probe-norm-and-envelope}(ii) with Lemma~\ref{lem:kadison-surjectivity} (applied to $a^*a\in\cA_{\mathrm{sa}}$) gives
+Finally, combining Proposition~\ref{prop:probe-norm-and-envelope}(ii) (applicable by Lemma~\ref{lem:cstar-probes-basic}) with Lemma~\ref{lem:kadison-surjectivity} (applied to $a^*a\in\cA_{\mathrm{sa}}$) gives
 \[
  \|\Gamma(a)\|_{\cG(\cA)}^2
  =\|\cQ_{\cG(\cA)}(\Gamma(a))\|_\infty
@@ -70,15 +70,15 @@ Moreover, for every $f\in\Aff(S(\cA))$ and every such maximizer $\Theta\in\cG(\c
 
 \begin{proof}
 Attainment of the supremum defining $\cQ_{\cG(\cA)}(g)(\varphi)$ was established in the proof of Theorem~\ref{thm:main}.
-Write $f=\Gamma(a)$ and $g=\Gamma(b)$ with $a,b\in\cA$ via Theorem~\ref{thm:main}, and let $\Theta=\Theta_\Phi\in\cG(\cA)$ ($\Phi\in S_2(\cA)$) satisfy $\Theta(e_1 e_1^*)=\varphi$ and $\|\Theta^\#(g)e_1\|_2^2=\cQ_{\cG(\cA)}(g)(\varphi)=\varphi(b^*b)$.
-By Lemma~\ref{lem:choi-schwarz}, the matrix $D(w):=\Phi(w^*w)-\Phi(w)^*\Phi(w)$ is positive semidefinite for every $w\in\cA$.
-Since $e_1^*D(b)e_1=\varphi(b^*b)-\|\Phi(b)e_1\|_2^2=0$, testing $D(b+ta^*)\ge 0$ on $e_1$ for every $t\in\C$ gives
+Write $f=\Gamma(a)$ and $g=\Gamma(b)$ with $a,b\in\cA$ via Lemma~\ref{lem:kadison-surjectivity}, and let $\Theta=\Theta_\Phi\in\cG(\cA)$ ($\Phi\in S_2(\cA)$) satisfy $\Theta(e_1 e_1^*)=\varphi$ and $\|\Theta^\#(g)e_1\|_2^2=\cQ_{\cG(\cA)}(g)(\varphi)=\varphi(b^*b)$.
+By Lemma~\ref{lem:choi-schwarz}, the matrix $\Delta(w):=\Phi(w^*w)-\Phi(w)^*\Phi(w)$ is positive semidefinite for every $w\in\cA$.
+Since $e_1^*\Delta(b)e_1=\varphi(b^*b)-\|\Phi(b)e_1\|_2^2=0$, testing $\Delta(b+ta^*)\ge 0$ on $e_1$ for every $t\in\C$ gives
 \[
- 0\le e_1^*D(b+ta^*)e_1
- =2\operatorname{Re}\Bigl(t\,e_1^*\bigl(\Phi(b^*a^*)-\Phi(b)^*\Phi(a^*)\bigr)e_1\Bigr)+|t|^2 e_1^*D(a^*)e_1,
+ 0\le e_1^*\Delta(b+ta^*)e_1
+ =2\operatorname{Re}\Bigl(t\,e_1^*\bigl(\Phi(b^*a^*)-\Phi(b)^*\Phi(a^*)\bigr)e_1\Bigr)+|t|^2 e_1^*\Delta(a^*)e_1,
 \]
 which forces $\varphi(b^*a^*)=e_1^*\Phi(b^*a^*)e_1=e_1^*\Phi(b)^*\Phi(a^*)e_1$.
-Taking complex conjugates and expanding along $\{e_1,e_2\}$ yields
+Since $\Phi(a^*)=\Theta_\Phi^\#(\Gamma(a^*))=\Theta_\Phi^\#(\Gamma(a))^*=\Phi(a)^*$ by \eqref{eq:probe-pullback-is-phi} and Lemma~\ref{lem:bloch-pullback}, taking complex conjugates and expanding along $\{e_1,e_2\}$ yields
 \[
  (f\star g)(\varphi)
  =\varphi(ab)
@@ -91,7 +91,6 @@ where the last equality uses \eqref{eq:probe-pullback-is-phi} together with $e_1
 \begin{remark}[Localization of the multiplicative domain]\label{rem:multiplicative-domain}
 In Proposition~\ref{prop:single-map-product}, any $\Theta_\Phi\in\cG(\cA)$ ($\Phi\in S_2(\cA)$) attaining $\cQ_{\cG(\cA)}(\Gamma(b))(\varphi)$ with $\Theta_\Phi(e_1 e_1^*)=\varphi$ satisfies $e_1^*(\Phi(b^*b)-\Phi(b)^*\Phi(b))e_1=0$.
 This is a single-vector localization of Choi's multiplicative-domain criterion \cite{Cho74} (see \cite[Theorem~3.18]{Pau02}): without requiring the matrix equality $\Phi(b^*b)=\Phi(b)^*\Phi(b)$ on all of $\C^2$, vanishing at $e_1$ already forces $e_1^*\Phi(ab)e_1=e_1^*\Phi(a)\Phi(b)e_1$ for every $a\in\cA$, yielding \eqref{eq:single-map-product}.
-Likewise, the norm identity $\|\Gamma(a)\|_{\cG(\cA)}=\|a\|$ reflects the fact that $2\times 2$ compressions suffice to compute the operator norm, while pairing $\cG(\cA)$ with $\cQ_{\cG(\cA)}$ upgrades these two-dimensional compressions to a recovery of $a\mapsto a^*a$ and the product on $\Aff(S(\cA))$.
 \end{remark}
 
 To conclude, we examine what happens to the representation of Theorem~\ref{thm:main} when $\cA$ is commutative.
@@ -113,7 +112,7 @@ Moreover, the restriction map $f\mapsto f|_X$ is an isometric $*$-isomorphism fr
 
 \begin{proof}
 By Theorem~\ref{thm:main}, the equivalence \textup{(i)} $\Longleftrightarrow$ \textup{(ii)} and the implication \textup{(i)} $\Longrightarrow$ \textup{(iii)} are immediate.
-If \textup{(iii)} holds, then Theorem~\ref{thm:main} implies $a^*a=aa^*$ for every $a\in\cA$; expanding $(h+\mathrm{i}k)^*(h+\mathrm{i}k)=(h+\mathrm{i}k)(h+\mathrm{i}k)^*$ for any $h,k\in\cA_{\mathrm{sa}}$ gives $hk=kh$, and hence $\cA$ is commutative, proving \textup{(iii)} $\Longrightarrow$ \textup{(i)}.
+If \textup{(iii)} holds, then Theorem~\ref{thm:main} implies $a^*a=aa^*$ for every $a\in\cA$; expanding $(a_1+\mathrm{i}a_2)^*(a_1+\mathrm{i}a_2)=(a_1+\mathrm{i}a_2)(a_1+\mathrm{i}a_2)^*$ for any $a_1,a_2\in\cA_{\mathrm{sa}}$ gives $a_1a_2=a_2a_1$, and hence $\cA$ is commutative, proving \textup{(iii)} $\Longrightarrow$ \textup{(i)}.
 If \textup{(iv)} holds, then for every $f,g\in\Aff(S(\cA))$ and every $\psi\in\partial_{\mathrm{e}}S(\cA)$, substituting $\cQ_{\cG(\cA)}(g+\mathrm{i}^k f^*)(\psi)=|g(\psi)+\mathrm{i}^k\overline{f(\psi)}|^2$ into \eqref{eq:intro-polarized-product} gives $(f\star g)(\psi)=f(\psi)g(\psi)=(g\star f)(\psi)$; since $f\star g-g\star f\in\Aff(S(\cA))$ is continuous and affine on $S(\cA)$ and vanishes on $\partial_{\mathrm{e}}S(\cA)$, the Krein--Milman theorem \cite[Theorem~V.7.4]{Con90} yields $f\star g=g\star f$ on $S(\cA)$, proving \textup{(iv)} $\Longrightarrow$ \textup{(ii)}.
 If \textup{(v)} holds, then since $|f^*(\varphi)|^2=|f(\varphi)|^2$ for all $\varphi\in S(\cA)$, the majorant sets for $f$ and $f^*$ in \textup{(v)} coincide, yielding \textup{(iii)}.
 
@@ -122,8 +121,8 @@ By the commutative Gelfand--Naimark theorem \cite[Theorem~VIII.2.1]{Con90}, we m
 For each $\chi\in\Sigma$, let $\delta_\chi\in S(C(\Sigma))$ denote point evaluation $\delta_\chi(g):=g(\chi)$.
 Let $a\in C(\Sigma)$ and set $f:=\Gamma(a)$.
 By Theorem~\ref{thm:main} and Proposition~\ref{prop:probe-norm-and-envelope}(i), we already have $\cQ_{\cG(\cA)}(f)=\Gamma(a^*a)$ and $\Gamma(a^*a)(\varphi)\ge|f(\varphi)|^2$ for all $\varphi\in S(C(\Sigma))$.
-Conversely, suppose that $h\in\Aff_{\R}(S(C(\Sigma)))$ satisfies $h(\varphi)\ge|f(\varphi)|^2$ on $S(C(\Sigma))$, and write $h=\Gamma(c)$ with $c\in C_{\R}(\Sigma)$ via Lemma~\ref{lem:kadison-surjectivity}.
-Evaluating at every $\delta_\chi$ gives $c(\chi)=h(\delta_\chi)\ge|a(\chi)|^2=(a^*a)(\chi)$ for all $\chi\in\Sigma$, so $c-a^*a\in C(\Sigma)_+$ and hence $h(\varphi)=\varphi(c)\ge\varphi(a^*a)=\Gamma(a^*a)(\varphi)$ for all $\varphi\in S(C(\Sigma))$.
+Conversely, suppose that $h\in\Aff_{\R}(S(C(\Sigma)))$ satisfies $h(\varphi)\ge|f(\varphi)|^2$ on $S(C(\Sigma))$, and write $h=\Gamma(b)$ with $b\in C_{\R}(\Sigma)$ via Lemma~\ref{lem:kadison-surjectivity}.
+Evaluating at every $\delta_\chi$ gives $b(\chi)=h(\delta_\chi)\ge|a(\chi)|^2=(a^*a)(\chi)$ for all $\chi\in\Sigma$, so $b-a^*a\in C(\Sigma)_+$ and hence $h(\varphi)=\varphi(b)\ge\varphi(a^*a)=\Gamma(a^*a)(\varphi)$ for all $\varphi\in S(C(\Sigma))$.
 This proves \textup{(v)}.
 
 Moreover, for every $a\in C(\Sigma)$, Theorem~\ref{thm:main} and Proposition~\ref{prop:probe-norm-and-envelope}(i) yield
@@ -158,13 +157,15 @@ Theorem~\ref{thm:main} and Corollary~\ref{cor:commutative-case} can be compared 
 \item \emph{Level-two operator system structures.}
 Under the correspondence $\Phi\mapsto\Theta_\Phi$, the family $\cG(\cA)$ is the level-$2$ matrix state space $S_2(\cA)$ of $\cA$ \cite{EW97,WW99}.
 Xhabli \cite{Xha11} studied minimal and maximal matrix-order structures determined by $k$-positive maps into $M_k(\C)$ (in particular at $k=2$), capturing linear matrix-order properties.
-Here, adjoining the quadratic functional $\cQ_{\cG(\cA)}$ on $\Aff(S(\cA))$ and polarizing recovers not only the linear $2$-positive order and $C^*$-norm, but also the multiplication.
+Here, adjoining the map $\cQ_{\cG(\cA)}$ on $\Aff(S(\cA))$ and polarizing recovers not only the linear $2$-positive order and $C^*$-norm, but also the multiplication.
 \item \emph{Noncommutative Choquet theory and Bauer simplices.}
 In the noncommutative convexity framework of \cite{DK25,KS22}, unital $C^*$-algebras are characterized via noncommutative Bauer simplices in the category of compact noncommutative convex sets spanning all finite and infinite Hilbert-space levels, with convex noncommutative envelopes formed across all levels.
-For a given unital $C^*$-algebra $\cA$, Theorem~\ref{thm:main} shows that to recover the norm, the map $a\mapsto a^*a$, and the product directly on scalar functions in $\Aff(S(\cA))$, it suffices to restrict to the Bloch ball $B^3$.
+For a given unital $C^*$-algebra $\cA$, Theorem~\ref{thm:main} shows that recovering the norm, the map $a\mapsto a^*a$, and the product directly on scalar functions in $\Aff(S(\cA))$ requires only the family $\cG(\cA)$ of maps from the Bloch ball $B^3$; we do not pursue here an intrinsic characterization of which abstract pairs $(K,\cG)$ arise from unital $C^*$-algebras.
 In the commutative case, Corollary~\ref{cor:commutative-case}\textup{(v)} reduces $\cQ_{\cG(\cA)}(f)$ to the classical least continuous affine majorant of $|f|^2$ on the Bauer simplex $S(\cA)$ \cite{Alf71}.
 \item \emph{Orientations of $3$-balls in state spaces.}
-Alfsen and Shultz \cite{AS01} distinguish $\cA$ from its opposite algebra and reconstruct the $C^*$-product on $S(\cA)$ via orientations on facial $3$-balls together with Jordan-algebraic compressors.
-In Theorem~\ref{thm:main}, the maps $\Theta\in\cG(\cA)$ are arbitrary continuous affine maps $B^3\rightarrow S(\cA)$ induced by unital $2$-positive maps rather than facial embeddings, and $2$-positivity automatically fixes the orientation (excluding the transpose map on $M_2(\C)$) while yielding explicit formulas for $a^*a$ and $ab$ at both pure and mixed states.
+Alfsen and Shultz \cite{AS01} distinguish $\cA$ from its opposite algebra $\cA^{\mathrm{op}}$ and reconstruct the $C^*$-product on $S(\cA)$ via orientations and Jordan-algebraic structure.
+In Theorem~\ref{thm:main}, the maps $\Theta\in\cG(\cA)$ are continuous affine maps $B^3\rightarrow S(\cA)$ induced by unital $2$-positive maps.
+For the opposite algebra $\cA^{\mathrm{op}}$ (which has the same state space $S(\cA^{\mathrm{op}})=S(\cA)$), a map $\Phi\colon\cA^{\mathrm{op}}\rightarrow M_2(\C)$ lies in $S_2(\cA^{\mathrm{op}})$ if and only if $T\circ\Phi\in S_2(\cA)$, where $T(M):=M^{\mathsf T}$ is the matrix transpose on $M_2(\C)$: indeed, for $D=(d_{ij})\in M_2(\cA)$ and $C:=(d_{ij}^*)$, one has $(T\circ\Phi)_2(C^*C)=\Phi_2(D^*\circ D)^{\mathsf T}$ (where $\circ$ denotes multiplication in $\cA^{\mathrm{op}}$).
+Thus $\cG(\cA^{\mathrm{op}})=\{\Theta\circ T|_{B^3}\mid\Theta\in\cG(\cA)\}$ is obtained from $\cG(\cA)$ by precomposing with the orientation-reversing reflection $\rho\mapsto\rho^{\mathsf T}$ on $B^3$; in particular, on $\cA=M_2(\C)$ the transpose $T$ is not $2$-positive (since $T_2$ maps the positive matrix $\bigl(\begin{smallmatrix}e_1 e_1^*&e_1 e_2^*\\e_2 e_1^*&e_2 e_2^*\end{smallmatrix}\bigr)$ to a matrix taking value $-2$ on $\binom{e_2}{-e_1}$), so $\Theta_T\in\cG(M_2(\C)^{\mathrm{op}})\setminus\cG(M_2(\C))$.
 \end{enumerate}
 \end{remark}
