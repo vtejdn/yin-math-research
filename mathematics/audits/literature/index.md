@@ -869,6 +869,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [KZ77 unaudited discovery overview](KZ77/readme.md#unaudited-discovery-overview) | Extreme positive quadratic forms and representations of the minimum by integer vectors. |
 | [KZ77/Yin_U001](KZ77/Yin_U001.md#kz77-u001) | Upper bounds on the minimum in dimensions three, four and five at fixed Gram determinant. |
 | [GST25 unaudited discovery overview](GST25/readme.md#unaudited-discovery-overview) | Approximately treeable groups, invariant forest laws and existentially closed measure-preserving actions. |
+| [EG21 unaudited discovery overview](EG21/readme.md#unaudited-discovery-overview) | Almost commuting unitary or self-adjoint matrices, normalized rank distance and interpolation on polynomial spaces. |
 | [EL10 unaudited discovery overview](EL10/readme.md#unaudited-discovery-overview) | Sofic equivalence relations, the measurable determinant conjecture and the construction of finite models for treeings. |
 | [Wir18 unaudited discovery overview](Wir18/readme.md#unaudited-discovery-overview) | Entropy for quantum Markov semigroups and Klein's trace inequality for finite traces. |
 | [Sta19 unaudited discovery overview](Sta19/readme.md#unaudited-discovery-overview) | Sperner's theorem and Lubell's maximal-chain proof for antichains of subsets. |
