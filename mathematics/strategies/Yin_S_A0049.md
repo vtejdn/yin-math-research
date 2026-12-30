@@ -131,7 +131,10 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2508](../claims/Yin_C_A2508_v1.md#decision-reviewed-incidence-rank) obtains these bases at arbitrarily small proportional loss by maximizing intersection dimension with a linear penalty over a finite sequence of coefficient spaces.
    It gives the simple graph cycle obstruction for arbitrary fixed rectangular coefficients over the division ring, even after any grouping of bounded size.
    The free rank bound allows all interactions inside each member of a family of bounded sets, with a separate free letter for each incidence.
-   Compare with actual ranks while ignoring short cycles entirely within individual members.
+   [C2509](../claims/Yin_C_A2509_v1.md#decision-reviewed-dense-subgraphs) controls the actual rank using incidence girth with no dependence on member sizes.
+   For every fixed \(R\ge3\), at sufficiently large \(q\) a positive proportion of the sites must lie in disjoint induced subgraphs of sizes \(R\le h<KR\), each connected after any one vertex deletion and having at least \(h-1+(h-2)/(K-2)\) edges.
+   The coverage and \(K\) are independent of \(R\).
+   This leaves dense interactions and the cost of computing the residual open.
    [C2328](../claims/Yin_C_A2328_v1.md#decision-reviewed-coefficient-lattices) gives a modulus bound by replacing the coefficient lattice of all products of two geometric sums in the test by bounded generators.
    Even on a deficient square of identity augmentation in C2013, modulo \(b^a\) one fixed row of the multiplier needs at least \(c a^{1/3}\) such products of arbitrary lengths.
    For the divided residual itself, the following steps extend the single cyclic function result of [C764](../claims/Yin_C_A0764_v1.md#decision-reviewed-cyclic-functions) to several commuting inverse differences in one product.
