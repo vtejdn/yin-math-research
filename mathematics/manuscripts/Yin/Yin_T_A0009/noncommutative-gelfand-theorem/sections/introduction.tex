@@ -29,13 +29,12 @@ Then $\cG(\cA)$ equips $\Aff(S(\cA))$ with the norm $\|f\|_{\cG(\cA)}:=\sup_{\Th
  =|f(\varphi)|^2+\sup_{\substack{\Theta\in\cG(\cA)\\\Theta(e_1 e_1^*)=\varphi}}\bigl|e_2^*\Theta^\#(f)e_1\bigr|^2
  \qquad\bigl(\varphi\in S(\cA)\bigr).
 \]
-Write $\Aff_{\R}(S(\cA))$ for the subspace of real-valued functions in $\Aff(S(\cA))$.
 Here is our main theorem.
 The precise definitions of all objects appearing in its statement will be given in Sections~\ref{sec:bloch-envelopes} and \ref{sec:main-theorem}.
 
 \begin{theorem}\label{thm:main}
 Let $\cA$ be a unital $C^*$-algebra, let $S(\cA)$ be its compact convex state space, and let $\cG(\cA)\subseteq\Aff(B^3,S(\cA))$ be the family of continuous affine maps induced by all unital $2$-positive linear maps $\cA\rightarrow M_2(\C)$.
-Then for every $f\in\Aff(S(\cA))$, the supremum defining $\cQ_{\cG(\cA)}(f)(\varphi)$ is attained at every $\varphi\in S(\cA)$ and $\cQ_{\cG(\cA)}(f)$ belongs to $\Aff_{\R}(S(\cA))$.
+Then for every $f\in\Aff(S(\cA))$, the supremum defining $\cQ_{\cG(\cA)}(f)(\varphi)$ is attained at every $\varphi\in S(\cA)$ and $\cQ_{\cG(\cA)}(f)$ belongs to $\Aff(S(\cA))$.
 Equipped with the polarized product
 \begin{equation}\label{eq:intro-polarized-product}
  f\star g:=\frac{1}{4}\sum_{k=0}^3\mathrm{i}^k\,\cQ_{\cG(\cA)}\bigl(g+\mathrm{i}^k f^*\bigr)
@@ -56,7 +55,7 @@ is an isometric $*$-isomorphism of unital $C^*$-algebras satisfying $\cQ_{\cG(\c
 
 Let us briefly explain the mechanism behind Theorem~\ref{thm:main}.
 The central identity is $\cQ_{\cG(\cA)}(\Gamma(a))=\Gamma(a^*a)$: at every state $\varphi\in S(\cA)$, the value $\varphi(a^*a)$ decomposes into the classical squared mean $|\varphi(a)|^2$ plus the maximum squared off-diagonal modulus $|e_2^*\Theta^\#(\Gamma(a))e_1|^2$ over all maps $\Theta\in\cG(\cA)$ anchored at $\Theta(e_1 e_1^*)=\varphi$.
-As we show in Proposition~\ref{prop:probe-norm-and-envelope}, that off-diagonal entry can also be written purely in terms of scalar evaluations of $f\circ\Theta$ at the four equatorial poles of $B^3$ without matrices, and $\cQ_{\cG(\cA)}(f)$ coincides with the pointwise least function $h\in\Aff_{\R}(S(\cA))$ satisfying $\Theta^\#(h)\ge\Theta^\#(f)^*\Theta^\#(f)$ for all $\Theta\in\cG(\cA)$.
+As we show in Proposition~\ref{prop:probe-norm-and-envelope}, that off-diagonal entry can also be written purely in terms of scalar evaluations of $f\circ\Theta$ at the four equatorial poles of $B^3$ without matrices, and $\cQ_{\cG(\cA)}(f)$ coincides with the pointwise least real-valued function $h\in\Aff(S(\cA))$ satisfying $\Theta^\#(h)\ge\Theta^\#(f)^*\Theta^\#(f)$ for all $\Theta\in\cG(\cA)$.
 Once $a\mapsto a^*a$ is recovered explicitly on $\Aff(S(\cA))$, the four-term polarization formula \eqref{eq:intro-polarized-product} produces the full associative multiplication $\Gamma(a)\star\Gamma(b)=\Gamma(ab)$, while any single maximizer $\Theta$ for $g$ at $\varphi$ exhibits $(f\star g)(\varphi)$ in \eqref{eq:intro-single-probe-product} as the pointwise product $f(\varphi)g(\varphi)$ plus an off-diagonal coupling term.
 Furthermore, combining $\sup_{\varphi\in S(\cA)}\cQ_{\cG(\cA)}(\Gamma(a))(\varphi)=\|\Gamma(a)\|_{\cG(\cA)}^2$ with Kadison's isometry $\|\Gamma(a^*a)\|_\infty=\|a^*a\|=\|a\|^2$ forces $\Gamma$ to be an isometry.
 
