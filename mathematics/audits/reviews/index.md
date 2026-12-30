@@ -2573,6 +2573,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2594](Yin_R_A2594_v1.md) | Independent review of the averaged kernel layer costs in C2613 | [v1](Yin_R_A2594_v1.md) |
 | [Yin_R_A2595](Yin_R_A2595_v1.md) | Independent review of the truncated generalized eigenspaces and the uniform degree bound in C2614 | [v1](Yin_R_A2595_v1.md) |
 | [Yin_R_A2596](Yin_R_A2596_v1.md) | Independent review of the complete one-variable tensor logarithm in C2615 | [v1](Yin_R_A2596_v1.md) |
+| [Yin_R_A2597](Yin_R_A2597_v1.md) | Independent review of the completed kernel and ordinary torsion in C2616 | [v1](Yin_R_A2597_v1.md) |
+| [Yin_R_A2598](Yin_R_A2598_v1.md) | Independent review of descent by a finite congruence in C2617 | [v1](Yin_R_A2598_v1.md) |
+| [Yin_R_A2599](Yin_R_A2599_v1.md) | Independent review of the common first-return formula in C2618 | [v1](Yin_R_A2599_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
