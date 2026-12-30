@@ -2512,6 +2512,10 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2533](Yin_R_A2533_v1.md) | Independent review of both separate free group multipliers in C2554 | [v1](Yin_R_A2533_v1.md) |
 | [Yin_R_A2534](Yin_R_A2534_v1.md) | Independent review of the divergent input, coefficient tests and pivot approximation in C2555 | [v1](Yin_R_A2534_v1.md) |
 | [Yin_R_A2535](Yin_R_A2535_v1.md) | Independent review of the two choices of pivot with the free pair inside its group in C2556 | [v1](Yin_R_A2535_v1.md) |
+| [Yin_R_A2536](Yin_R_A2536_v1.md) | Independent review of the squared lift, inverse rows and support expansion in C2557 | [v1](Yin_R_A2536_v1.md) |
+| [Yin_R_A2537](Yin_R_A2537_v1.md) | Independent review of integral columns, free generators and the squared lift application in C2558 | [v1](Yin_R_A2537_v1.md) |
+| [Yin_R_A2538](Yin_R_A2538_v1.md) | Independent review of the graph optimum, integral energy tests and inverse rounding in C2559 | [v1](Yin_R_A2538_v1.md) |
+| [Yin_R_A2539](Yin_R_A2539_v1.md) | Independent review of the polynomial model with group translations and slow errors in C2560 | [v1](Yin_R_A2539_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

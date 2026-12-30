@@ -110,8 +110,18 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2556](../claims/Yin_C_A2556_v1.md#decision-reviewed-inside-pivot) gives such an exclusion with the original placement of the free pair for selected fixed blocks and a varying sequence.
    The estimate depends on the block and the positions of the coordinate rows.
    Set aside the excluded choices, with other blocks still open under extension.
-   Test the square of the positive lift, where all unitary evaluations are positive and these negative index arguments give no obstruction.
-   A reduction would have to preserve small values on a large subspace while leaving a constant integral Gram on almost all coordinates.
+   On the square of the positive lift every unitary evaluation is positive.
+   [C2557](../claims/Yin_C_A2557_v1.md#decision-reviewed-support-expansion) shows that a bounded reduction would still force an integral matrix with an integral right inverse over the subgroup of the final small block.
+   Its support, even with bounded normalized error, must expand every finite set by a factor at least of order \(mk\).
+   [C2558 (10)](../claims/Yin_C_A2558_v1.md#decision-reviewed-integral-column) gives the same requirement on a single integral column \(z\) in that subgroup, with \(Az,z^*Az\) of polynomial coefficient sum but \(\tau\log(1+z^*z)\gg mk\) for a positive invertible \(A\) of bounded order and coefficient sum.
+   This would violate even the estimate with a multiplicative constant in C2558 (5).
+   [C2559 (1)](../claims/Yin_C_A2559_v1.md#decision-reviewed-graph-energies) tests both original questions on the actual input group, including singular matrices, with a residual for the kernel.
+   The trace and operator norm costs give the same supremum for each number of columns.
+   A bounded additive error above the logarithm of the energy at one column is equivalent to the corresponding original bound.
+   [C2560](../claims/Yin_C_A2560_v1.md#decision-reviewed-polynomial-model) shows why even an arbitrarily slow unbounded additive error is insufficient in the model with an extra real variable.
+   The model permits arbitrary translations from the stated groups but its group unitaries do not span the full integral algebra.
+   Test the missing use of a complete group basis and the inverse rounding conditions in C2559 (2)–(3) on actual groups.
+   In particular distinguish the trace Hilbert error from the logarithmic error, and retain the need to bound the energy of the rounded product.
    [C2543](../claims/Yin_C_A2543_v1.md#decision-reviewed-quadratic-exchange) allows sublinear quadratic excess, with a smaller analytic matrix for the remaining logarithm but no integral bound for its coefficients.
    On 28 December 2026 the reverse use of [C564](../claims/Yin_C_A0564_v1.md#a-determinant-from-an-increase-in-rank) separated two costs.
    Equal power sums replace the distant central binomial of [C642](../claims/Yin_C_A0642_v1.md#raising-the-precision) by a target of polynomial degree and height one.
