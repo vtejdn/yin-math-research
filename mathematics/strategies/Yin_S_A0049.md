@@ -79,7 +79,9 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    Fixing the model before increasing \(m\) gives the finite rank inequality of [C2485](../claims/Yin_C_A2485_v1.md#decision-reviewed-linear-sofic).
    All complex rank ultraproduct representations kill this central element.
    Thus linear soficity cannot supply the regular rank in general.
-   Test whether the same obstruction is compatible with diffuseness, and whether scalar rank extensions can preserve independent commuting copies.
+   [C2487](../claims/Yin_C_A2487_v1.md#decision-reviewed-diffuse-rank) preserves the obstruction even for a diffuse word-hyperbolic group with stably finite group ring over every stably finite ring.
+   Its central quotient construction gives fixed supports and a single central target on an infinite cyclic extension of a diffuse hyperbolic group.
+   Test whether a rank for the scalar entries of the modular factors can coexist with the regular rank of the group labels on commuting copies.
    For the logarithm, estimate the cost of the scalar entries left after separating the group labels.
    [C2328](../claims/Yin_C_A2328_v1.md#decision-reviewed-coefficient-lattices) gives a modulus bound by replacing the coefficient lattice of all products of two geometric sums in the test by bounded generators.
    Even on a deficient square of identity augmentation in C2013, modulo \(b^a\) one fixed row of the multiplier needs at least \(c a^{1/3}\) such products of arbitrary lengths.

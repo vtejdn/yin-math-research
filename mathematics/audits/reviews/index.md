@@ -2436,6 +2436,7 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2457](Yin_R_A2457_v1.md) | Fixed supports at all precisions and the finite rank obstruction to linear soficity | [v1](Yin_R_A2457_v1.md) |
 | [Yin_R_A2458](Yin_R_A2458_v1.md) | Independent review of the finitely presented torsion-free obstruction to linear soficity | [v1](Yin_R_A2458_v1.md) |
 | [Yin_R_A2459](Yin_R_A2459_v1.md) | First heights, regular ranks and scaling on finite covers | [v1](Yin_R_A2459_v1.md) |
+| [Yin_R_A2460](Yin_R_A2460_v1.md) | Independent review of the diffuse hyperbolic example obstructing linear soficity | [v1](Yin_R_A2460_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
