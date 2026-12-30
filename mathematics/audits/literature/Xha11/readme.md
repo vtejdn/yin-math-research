@@ -2,6 +2,7 @@
 
 ## Unaudited discovery overview
 
+The article was published as Blerina Xhabli, *The super operator system structures and their applications in quantum entanglement theory*, Journal of Functional Analysis 262 (2012), no. 4, pp. 1466--1497, DOI `10.1016/j.jfa.2011.11.009`; the inspected local PDF is [arXiv v1](https://arxiv.org/abs/1107.2366v1).
 In [arXiv v1](https://arxiv.org/abs/1107.2366v1), Xhabli studies minimal and maximal matrix orders relative to a chosen level \(k\).
 Theorem 3.1 uses unital \(k\)-positive maps into \(M_k\) as coordinates.
 [Theorem 3.7](../../../literature/pdf/Xha11--arxiv-v1.pdf#page=12) describes a complete positivity property of the target with the super \(k\)-minimal structure.
