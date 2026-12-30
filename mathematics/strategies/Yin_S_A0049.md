@@ -196,6 +196,11 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    This proves the sign for all integral matrix polynomials in commuting selfadjoint integral matrices when each has a nonconstant real polynomial taking an integral matrix value of norm at most two, even with independent sofic coefficients.
    [C2440](../claims/Yin_C_A2440_v1.md#decision-reviewed-root-choices) gives uniform power tails with independent free letters and generalized inverses even for commuting bounded selfadjoints with the specified integral polynomial values, over torsion-free groups.
    The lowest nonzero coefficient in the polynomial of all root choices controls a small nonzero value without knowing the conditional probabilities of the roots.
+   [C2498](../claims/Yin_C_A2498_v1.md#decision-reviewed-branch-weights) determines these probabilities for group-ring inputs.
+   Each Galois orbit has constant rational mass, integral on torsion-free groups, distributed equally among the roots of the orbit.
+   For one polynomial the continuous part of the law gives equal weight to all inverse branches of the arcsine distribution.
+   With integral input the atoms are algebraic integers, and in the presence of a continuous part the reciprocal leading coefficient must be integral.
+   Test whether an unknown real monic polynomial of small operator norm forces an integral polynomial value on each coordinate block.
    [C2449](../claims/Yin_C_A2449_v1.md#decision-reviewed-random-rows) estimates all regularized logarithms after independently combining a block of rows at each group element.
    It suffices to optimize one positive weight per block on the original group.
    Finiteness is equivalent to finiteness for the deterministic stacks minimizing the rank formula.
