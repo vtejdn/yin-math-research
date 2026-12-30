@@ -2483,6 +2483,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2504](Yin_R_A2504_v1.md) | Independent review of rank recovery, correction costs and simultaneous right inverses in C2526 | [v1](Yin_R_A2504_v1.md) |
 | [Yin_R_A2505](Yin_R_A2505_v1.md) | Independent review of determinant losses on the closed walk groups of cancellation pairings in C2527 | [v1](Yin_R_A2505_v1.md) |
 | [Yin_R_A2506](Yin_R_A2506_v1.md) | Independent review of phase constraints, exceptional circuit rows and changes of labels in C2528 | [v1](Yin_R_A2506_v1.md) |
+| [Yin_R_A2507](Yin_R_A2507_v1.md) | Independent review of odd traces, persistent kernels and ungraded Gram strings in C2529 | [v1](Yin_R_A2507_v1.md) |
+| [Yin_R_A2508](Yin_R_A2508_v1.md) | Independent review of the quotient estimate and the rational sixteen-dimensional example in C2530 | [v1](Yin_R_A2508_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |
