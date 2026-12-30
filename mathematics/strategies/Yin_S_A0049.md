@@ -7,7 +7,7 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Decide individual determinant class and fixed-size, bounded-coefficient-sum omitted-zero logarithmic lower bounds on torsion-free groups via subordination-collapsed integer-Gram pencils $M(c)$ (L169), all-prime integral frames (C1203(7)), identity-congruence pivots (C2013), and Hankel moment costs (C2087). Combine random-ordering and determinantal-projection entropy bounds (C1414, C1646, and C2102) with counterexample-versus-exclusion tests on period-six scalar-commutation fractions (C1922 and C1960) and descending conjugate-intersection chains (C2074–C2100). |
+| [Yin_T_A0006_v2](../tasks/Yin_T_A0006_v2.md#contract) | Decide individual determinant class and fixed-size, bounded-coefficient-sum omitted-zero logarithmic lower bounds on torsion-free groups via subordination-collapsed integer-Gram pencils $M(c)$ (L169), all-prime integral frames (C1203(7)), identity-congruence pivots (C2013), and Hankel moment costs (C2087). Combine random-ordering and determinantal-projection entropy bounds (C1414, C1646, and C2102) with counterexample-versus-exclusion tests on period-six scalar-commutation fractions (C1922 and C1960) and descending conjugate-intersection chains (C2074–C2100). Test whether subordination at the two ends of a crossing can remove all dependence on the word lengths for the vertices in C2519 and beyond. |
 | [Yin_T_A0001_v1](../tasks/Yin_T_A0001_v1.md#contract) | After C1222 refuted `-C'k` on general boundedly invertible row/column-sum-$\le 3$ pencils over $V_*$ (C773), test fixed-size singular-tail lower bounds (C608(4)) and restricted fixed-path-list (C736) or single-matrix number-field specialization pencil bounds feeding complex rank continuity (C726, with Yin_S_A0003). |
 | [Yin_T_A0004_v2](../tasks/Yin_T_A0004_v2.md#contract) | Test fixed-size singular-tail costs, single-matrix Gaussian-covariance duality (C461 and C1203), single-moving-power geometric-nullity witnesses (C1603), and fixed-determinant inverse-square tail coefficients (C1852) on Chiodo's universal group $U$ and the representation-trivial torsion-free group $V_*$ (C561 and C1222). |
 
@@ -479,6 +479,21 @@ Concentrate strictly on mechanisms that act on arbitrary torsion-free groups wit
    [C2369](../claims/Yin_C_A2369_v1.md#decision-reviewed-flag-prices) determines the exact prices for a free quotient given prices on the kernel.
    One use of a basis letter tests the total positive variation of the change in height along any one flag of subspaces, divided by the ambient width.
    The converse uses the angles between successive spaces and requires no extra charge.
+   On 30 December 2026 UTC [C2519](../claims/Yin_C_A2519_v1.md#decision-reviewed-abelian-incidences) obtained the zero lower bound for arbitrary path lengths on a family with torsion-free vertex groups satisfying the determinant sign.
+   At each vertex a normal abelian subgroup with sofic quotient must lie in every incident image, and these images must be abelian.
+   This includes an example where every sofic quotient kills all edges.
+   The estimate at the vertex allows a trace norm error in the inverse expectation and pays it once for all the steps of the flag.
+   [C2520](../claims/Yin_C_A2520_v1.md#decision-reviewed-concentration) excludes mixing orthogonal group labels by a unimodular basis with sublinear total variation of the logarithmic covolumes.
+   [C2521](../claims/Yin_C_A2521_v1.md#decision-reviewed-quotient-metrics) now supplies common projections by intersecting the conditions on finite sets using the inverse of each compression.
+   [C2519 v2](../claims/Yin_C_A2519_v2.md#decision-reviewed-amenable-incidences) gives the zero lower bound for all amenable edges, even when they do not contain the normal abelian subgroups.
+   This includes arbitrary free products of these vertices and cyclic edges killed by all sofic quotients.
+   [C2522](../claims/Yin_C_A2522_v1.md#decision-reviewed-lamp-comparison) compares the vertex projections to every finite restriction using an action on lamp positions.
+   [C2519 v3](../claims/Yin_C_A2519_v3.md#decision-reviewed-actions) thus covers nonabelian normal subgroups with the stated action test when the intersections with the edge images are abelian.
+   This works for arbitrary amenable incidences on subgroups of finite products of the groups $K$ in [C700 (8)](../claims/Yin_C_A0700_v1.md#a-centralizing-letter-and-two-descriptions-of-its-group).
+   To reach the multiple HNN extensions and the two-generator groups of C700, test approximations by permutation matrices with group entries, requiring the labels at the fixed sites of a finite test to generate finite groups.
+   The limit must preserve the projection comparisons for the actual edge embeddings.
+   In the [Higman group example](../claims/Yin_C_A1601_v1.md#markings) the edge itself is free nonabelian, and the finite quotients at the vertices do not separate that edge as shown in [C2519 v1](../claims/Yin_C_A2519_v1.md#limits-of-the-argument).
+   For fixed integral polynomials on the four generators and their conjugates by $(abcd)^n$, return to a uniform bound in $n$ when an estimate can handle that nonamenable edge or avoid its repeated crossings.
    For the entropy test of [C692](../claims/Yin_C_A0692_v1.md#statement), use all integral forms compressed to the same subspace.
    [C2414](../claims/Yin_C_A2414_v1.md#decision-reviewed-weighted-differences) bounds a weighted product of determinants of positive operators and their pairwise differences.
    For three positive operators the smallest of the six full determinants is at most half the determinant of their weighted sum when the three pairwise products of weights sum to one.
