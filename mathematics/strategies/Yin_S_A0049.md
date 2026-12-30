@@ -81,6 +81,10 @@ Neither loss gives an integral counterexample.
 Even exact local recovery on the line loses the comparison in the regular trace.
 For several coupled coordinates its criterion separates a uniform exclusion from a case admitting infinite loss at unrestricted substitutions.
 The exhibited loss uses a smooth function outside the group ring.
+[C2580](../claims/Yin_C_A2580_v1.md#decision-reviewed-free-blocks) charges at most \(k\log 2\) in the full logarithm for a free block of order \(k\) compared with any other coupling over the same base.
+This gives a finite lower bound on the actual integral Walsh substitution there, even with arbitrarily many copies satisfying the sign and height hypotheses.
+The diagonal expectation still realizes the modulus.
+Stop this way of passing from the expectation to the integral operator.
 [C2573](../claims/Yin_C_A2573_v1.md#decision-reviewed-cyclic-changes) excludes cyclic changes of coordinates on the full specified realization, even for one-sided approximation with the kernel test there.
 Stop those substitutions at the indicated barriers.
 [C2574](../claims/Yin_C_A2574_v1.md#decision-reviewed-interval-fractions) tests just the input vectors used in the interval calculation of C2571 (7).
@@ -95,6 +99,10 @@ For the divisibility test of C2006, all but \(O_k(\sqrt D)\) of the \(D\) output
 These tests need no integer ranks or limit on repeated walks.
 Stop the single-output construction here.
 For dispersed outputs test whether (4) there can use a common list of few words even when some words need unbounded length.
+[C2583](../claims/Yin_C_A2583_v1.md#decision-reviewed-successive-translates) tests all \(mD\) successive divisions against coefficients on infinite index intersections and gives a support bound even for arbitrary translates in the independent coordinates.
+At each output coset the actual circuit needs only boundedly many labels across the divisions.
+The total count can still accommodate \(mD\) independent outputs.
+Test simultaneous use of the same multiplication table at different cosets, keeping the successive equations in (1) there.
 
 1. **Cross-scale right-translation-equivariant lower bounds on gapped integer-Gram pencils $M(c)$, fixed-modulus congruences, and Hankel / relative-inverse costs (`L169`, `C1203(7)`, `C2013`, `C2021`, `C2087`, `C2164`, `C2167 v2`, `C2170 v2`; joint with [Yin_S_A0110](Yin_S_A0110.md#route)).**
    Couple the fixed-size uniformly gapped pencil $M(c)=(1+c)T_0 T_0^*+EE^*\in M_m(\mathbb Z[G])$, Freiman $3/2$ resolvent conductance, and bilinear $\ell^1(G)$ polarization residual $\lVert T_0^* z_c\rVert_2^2\le c^{-1}(-\widetilde\psi'(\log c))$ ([L169 Proposition 1](../ledger/Yin_L_A0169_v1.md#subordination-collapse-to-g), [C2167 v2 Part 1](../claims/Yin_C_A2167_v2.md#decision-reviewed-resolvent-conductance)) across dyadic integer scales $c=2^k$—curtailing single-scale Cheeger/coarea ODEs $-\widetilde\psi'(s)\ge c_1 e^s\widetilde\psi(s)^\kappa$, which hold on unsigned Markov-Gram pencils (`C2170 v2 (1)`) but are refuted by $\widetilde\psi(s)=\frac{\pi^2}{6s^2}+O(s^{-5/2}\sqrt{\log s})$ on $\mathbb Z\wr\mathbb Z$ ([C2170 v2 (4)](../claims/Yin_C_A2170_v2.md#statement))—with [C1203 (7)](../claims/Yin_C_A1203_v1.md#the-rank-losses-at-the-primes) all-prime frames and [C2013](../claims/Yin_C_A2013_v1.md#decision-reviewed-congruence-graph)'s single-pivot identity augmentation and congruence at one fixed modulus, selecting frames equivariantly in $c$ so as to escape [C1894](../claims/Yin_C_A1894_v1.md#decision-reviewed-translated-frames) and the [countermodels](../ledger/Yin_L_A0173_v2.md#three-pillar-separation-and-negative-obstructions) at the [scope in v3](../ledger/Yin_L_A0173_v3.md#what-the-regular-trace-sees).
@@ -228,6 +236,10 @@ For dispersed outputs test whether (4) there can use a common list of few words 
    A bounded limit then gives a nonzero trace-class commutator cycle for each sufficiently long chain.
    [C2497](../claims/Yin_C_A2497_v1.md#decision-reviewed-relative-maximality) forces mixed rank convergence for a fixed regular copy of \(G\) tensored with unitary approximations to \(H\in\mathcal R\) with regular trace limit and vanishing ranks of relator differences, when \(d(G\times H)<\infty\).
    This follows from relative maximality of regular rank over normal subgroups with quotient in \(\mathcal R\), using finite rank denominators on the total group.
+   [C2578](../claims/Yin_C_A2578_v1.md#decision-reviewed-crossed-products) gives relative maximality for twisted crossed products without restrictions on rank denominators for its class of quotients.
+   [C2579](../claims/Yin_C_A2579_v1.md#decision-reviewed-uniform-mixed) then rules out the cheap divided residual whenever the marked limits lie in that class.
+   This uses only bounded mean logarithmic volume on the integral scalar coefficients and a fixed number of group labels.
+   For applications outside that class, test maximality directly on the joint rank with these scalar coefficients.
    [C2499](../claims/Yin_C_A2499_v1.md#decision-reviewed-mixed-rank-limits) proves convergence of all separate complex ranks at each tracial limit under a bound on mean logarithmic volume of the integral coefficient matrices.
    The mixed ultralimit rank on the tensor product of the rank closures dominates the spatial rank and is multiplicative on elementary tensors of matrices.
    Agreement on two star subalgebras passes to the rank closures of their regular closures, and agreement holds when one factor is commutative.
@@ -801,6 +813,12 @@ For dispersed outputs test whether (4) there can use a common list of few words 
 3. **Unweighted terminal prediction loss, two-direction omission completions, and single-reflection / excess-count-one trinomial bounds (`C1414`, `C1650`, `C1917`, `C1920`, `C2053`, `C2137`, `C2144`, `C2151`, `C2154`).**
    Test integrability of the unweighted terminal loss $W_0$ ([C1414](../claims/Yin_C_A1414_v1.md#distances), [C1650](../claims/Yin_C_A1650_v1.md#diagonalizing-up-to-an-integrable-error)) and single-site tolerance bounds ([C1993 (2)](../claims/Yin_C_A1993_v1.md#decision-reviewed-interpolation-rates)) on [C1697](../claims/Yin_C_A1697_v1.md#statement) scalar coordinates, test whether [C1920](../claims/Yin_C_A1920_v1.md#decision-reviewed-completions)'s two-direction omission completions can cancel while obeying [C1917](../claims/Yin_C_A1917_v1.md#decision-reviewed-cycle-constraints)'s three-plane cycle restrictions, and test finite harmonic return sums for [C2151](../claims/Yin_C_A2151_v1.md#decision-reviewed-reflection-walks)'s single four-dimensional reflection walk alongside [C2154](../claims/Yin_C_A2154_v1.md#decision-reviewed-path-count)'s excess-count-one signed trinomials ([C2053](../claims/Yin_C_A2053_v1.md#decision-reviewed-primitive-walks), [C2155](../claims/Yin_C_A2155_v1.md#decision-reviewed-long-returns)).
    On word-hyperbolic and random-matching benchmarks (where [C2137](../claims/Yin_C_A2137_v1.md#decision-reviewed-exact-marked-ranks) settled exact all-size ranks and [C2143](../claims/Yin_C_A2143_v1.md#decision-reviewed-exponential-spectra) controls exponentially large log depths), test only uniformity of [C2144](../claims/Yin_C_A2144_v1.md#decision-reviewed-weighted-division)'s weighted division as weight $\rightarrow 0$ and integrability of the remaining unbounded-depth slope error in [C2126 (4)–(5)](../claims/Yin_C_A2126_v1.md#decision-reviewed-uniform-markings).
+   [C2581](../claims/Yin_C_A2581_v1.md#decision-reviewed-ordinary-length) and [C2582](../claims/Yin_C_A2582_v1.md#decision-reviewed-growing-markings) give a comparison at every order with normalized rank and slope errors \(O(1/L)\) for bounded mean spelling cost in the original letters.
+   Here \(L\) is comparable to the shortest relation length.
+   The lower comparison for the logarithm works through \(o(L)\).
+   At linear depths the comparison already loses a positive constant per coordinate on an invertible example with logarithm zero.
+   More general labels admit one common free lift with the weaker estimates (4)–(5) of C2582.
+   For growing matrices beyond the indicated ranges, seek a one-sided bound allowing a loss of the positive free logarithm.
    For the first question [C2538](../claims/Yin_C_A2538_v1.md#decision-reviewed-local-solutions) gives upper and lower series estimates from the local null equations on balls.
    With polynomial costs for the two local least squares problems, summability of the smaller squared root norm divided by the radius is equivalent to finiteness.
    In general impose the two local equations, the mass budget and all the translated angular tests of (17) at once.
