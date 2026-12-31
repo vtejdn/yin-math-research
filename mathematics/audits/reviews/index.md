@@ -2670,6 +2670,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2691](Yin_R_A2691_v1.md) | Independent review of the common vertices, twists and obstructions to virtual retractions in C2707 | [v1](Yin_R_A2691_v1.md) |
 | [Yin_R_A2692](Yin_R_A2692_v1.md) | Independent review of the derivative and small-value estimates for moving characters in C2708 | [v1](Yin_R_A2692_v1.md) |
 | [Yin_R_A2693](Yin_R_A2693_v1.md) | Independent review of the smooth coefficient and scales from the formal minors in C2709 | [v1](Yin_R_A2693_v1.md) |
+| [Yin_R_A2694](Yin_R_A2694_v1.md) | Independent review of accuracy on projections and the two reductions in C2710 | [v1](Yin_R_A2694_v1.md) |
+| [Yin_R_A2695](Yin_R_A2695_v1.md) | Independent review of finite support comparisons over arbitrary subgroups in C2711 | [v1](Yin_R_A2695_v1.md) |
+| [Yin_R_A2696](Yin_R_A2696_v1.md) | Independent review of reflection and Fourier support in each coset in C2712 | [v1](Yin_R_A2696_v1.md) |
+| [Yin_R_A2697](Yin_R_A2697_v1.md) | Independent review of the order of the first lamp and the pivot subgroups in C2713 | [v1](Yin_R_A2697_v1.md) |
+| [Yin_R_A2698](Yin_R_A2698_v1.md) | Independent review of simultaneous elimination on coset sets in C2714 | [v1](Yin_R_A2698_v1.md) |
+| [Yin_R_A2699](Yin_R_A2699_v1.md) | Independent review of observation on measurable arc sets in C2715 | [v1](Yin_R_A2699_v1.md) |
+| [Yin_R_A2700](Yin_R_A2700_v1.md) | Independent review of the first lamp direction in C2716 | [v1](Yin_R_A2700_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

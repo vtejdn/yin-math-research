@@ -93,6 +93,13 @@ The [invariant ring test](../claims/Yin_C_A2655_v1.md#statement) counts individu
 [The obstruction to a virtual retraction](../claims/Yin_C_A2707_v1.md#finite-index-subgroups) applies to all finite index subgroups and all conjugates of the edge image.
 [The small-value estimate](../claims/Yin_C_A2708_v1.md#statement) bounds the number of characters and tests nonflatness against real frequencies with polynomial factors.
 [The scales for singular values](../claims/Yin_C_A2709_v1.md#matrix-tests) use collected coefficients in the formal minors before evaluating the smooth function.
+[Integrated approximation on projections](../claims/Yin_C_A2710_v1.md#integrated-approximation) uses the supremum of attainable traces at each accuracy in the fixed algebra of a subgroup automorphism.
+[The finite comparison for positive expectations](../claims/Yin_C_A2711_v1.md#a-finite-comparison) names the observed kernel projection, the stacked integral matrices and their summed trace.
+[The two-region test](../claims/Yin_C_A2712_v1.md#a-sufficient-test-for-negative-uniformity) uses the reflection of the first lamp and trace Hilbert error relative to the square root of the observed measure.
+[The pivot subgroup](../claims/Yin_C_A2713_v1.md#the-subgroup-from-a-schur-complement) uses labels left after trivializing a spanning forest with fixed scalar output.
+[Coset expansion](../claims/Yin_C_A2714_v1.md#statement) counts the two scalar sets on free orbits separately and measures the surplus in the pivot equations.
+[The circle estimate](../claims/Yin_C_A2715_v1.md#statement) uses the endpoint difference for the width and unnormalized restricted Haar measure for the observed norm.
+[Return width and enlargement](../claims/Yin_C_A2716_v1.md#a-condition-on-a-measure-preserving-action) for the first lamp use all inverse translates by the positions in the matrix.
 
 ### Approximate groups and the trace norm
 
