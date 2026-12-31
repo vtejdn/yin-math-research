@@ -2644,6 +2644,12 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2665](Yin_R_A2665_v1.md) | Independent review of Fourier estimates at distinct cosets in C2682 | [v1](Yin_R_A2665_v1.md) |
 | [Yin_R_A2666](Yin_R_A2666_v1.md) | Independent review of the two halving equations and inverse test in C2683 | [v1](Yin_R_A2666_v1.md) |
 | [Yin_R_A2667](Yin_R_A2667_v1.md) | Independent review of the common modular right annihilators in C2684 | [v1](Yin_R_A2667_v1.md) |
+| [Yin_R_A2668](Yin_R_A2668_v1.md) | Independent review of small pieces and unitary powers in C2685 | [v1](Yin_R_A2668_v1.md) |
+| [Yin_R_A2669](Yin_R_A2669_v1.md) | Independent review of power filters and the support convention in C2686 v1 | [v1](Yin_R_A2669_v1.md) |
+| [Yin_R_A2670](Yin_R_A2670_v1.md) | Independent review of the simultaneous filters and kernel tests in C2686 v2 | [v1](Yin_R_A2670_v1.md) |
+| [Yin_R_A2671](Yin_R_A2671_v1.md) | Independent review of the finite cone and column tests in C2687 | [v1](Yin_R_A2671_v1.md) |
+| [Yin_R_A2672](Yin_R_A2672_v1.md) | Independent review of weighted couplings on finite lists in C2688 | [v1](Yin_R_A2672_v1.md) |
+| [Yin_R_A2673](Yin_R_A2673_v1.md) | Independent review of the delay threshold and moment examples in C2689 | [v1](Yin_R_A2673_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

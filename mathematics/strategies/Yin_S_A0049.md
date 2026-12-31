@@ -159,7 +159,34 @@ Modular annihilation alone gives no characteristic-zero zero divisor.
 Test how many positions must be used at the first stage and how short loops at different positions can share their products.
 For small norm without exact division, [C2682](../claims/Yin_C_A2682_v1.md#decision-reviewed-compression) detects a kernel in the limit when a dispersed small projection has sufficiently small off-diagonal Fourier coefficients at independent coordinates.
 Its two by two unitary example asks only for vanishing average squared output.
-Test short intervals of layers for repeated nontrivial loop products before passing to the limit.
+[C2685](../claims/Yin_C_A2685_v1.md#decision-reviewed-short-loops) excludes this example for injective scalars by bounded intervals.
+In fact the small output already forces an integral zero product of bounded support in the actual group if each nontrivial short product fixes only a vanishing fraction of sites.
+[C2686 v2](../claims/Yin_C_A2686_v2.md#decision-reviewed-simultaneous-filters) removes the partition when the total off-diagonal Fourier count in (1) is small enough.
+With the mass on separated sites, a numerical kernel of positive density is then forced, uniformly also in coefficient images satisfying the determinant bound.
+In the position projection of C2575 this gives a rational zero product.
+Stop seeking injective scalar transfers with the indicated decay and bounded intervals.
+For general arrays the cases of large Fourier count, repeated stabilizers or mass on unseparated inputs remain.
+Keep the finite test (6) there for any construction changing the trial columns with the scale.
+
+For the original logarithm [C2687](../claims/Yin_C_A2687_v1.md#decision-reviewed-local-squares) allows every local positive semidefinite form on a ball without requiring an extension.
+The weighted decreases of the minimum squared norms have the same convergence and uniform boundedness tests as the original negative logarithm.
+The sum of the gaps from actual integral column tests is bounded by five per input on the dyadic sequence.
+Thus work on the local problem can use the minimum over sums of squares, or just a single column on any infinite group.
+Test whether changing the word identifications at many scales can force nonsummable mass.
+
+[C2688](../claims/Yin_C_A2688_v1.md#decision-reviewed-common-minimum) couples two regular markings in rank from a matched list in their quotients and shared subgroup labels on the retained edges.
+Near an amenable marking no domain hypothesis remains for comparison of all singular thresholds.
+The cost for a unitary average is uniform in the averaging length.
+At the suggestion of a delegated strategy researcher I tested the change caused by adding long relations at successive times of the walk in C2151.
+[C2689](../claims/Yin_C_A2689_v1.md#decision-reviewed-delay) bounds the total possible change, even allowing different groups at all scales with the same reference.
+For \(e_j\le C/(j+1)\), agreement through \(c2^j(\log j)^\beta/\sqrt j\) gives summable discrepancies for \(\beta>1/2\).
+This threshold is sharp for circle measures even with the integer ranks and trace congruences in that claim.
+The model uses a nonregular trace.
+Stop optimizing the moments alone.
+For actual torsion-free pairs test a discrepancy of order \(1/j\) at time \(2^j\) with agreement through \(c2^j/\sqrt j\) and neither walk having fixed vectors.
+By C2688 this requires that every subset of the shared ball of one fourth that radius have a relative boundary at least of order \(1/j\) for some mark.
+Examine first whether the cost can still be excluded using the quotient positions and the transition labels when the groups have exponential growth.
+One successful pair would not suffice for individual divergence, which would still require compatible observations on unboundedly many scales of one marking.
 
 1. **Cross-scale right-translation-equivariant lower bounds on gapped integer-Gram pencils $M(c)$, fixed-modulus congruences, and Hankel / relative-inverse costs (`L169`, `C1203(7)`, `C2013`, `C2021`, `C2087`, `C2164`, `C2167 v2`, `C2170 v2`; joint with [Yin_S_A0110](Yin_S_A0110.md#route)).**
    Couple the fixed-size uniformly gapped pencil $M(c)=(1+c)T_0 T_0^*+EE^*\in M_m(\mathbb Z[G])$, Freiman $3/2$ resolvent conductance, and bilinear $\ell^1(G)$ polarization residual $\lVert T_0^* z_c\rVert_2^2\le c^{-1}(-\widetilde\psi'(\log c))$ ([L169 Proposition 1](../ledger/Yin_L_A0169_v1.md#subordination-collapse-to-g), [C2167 v2 Part 1](../claims/Yin_C_A2167_v2.md#decision-reviewed-resolvent-conductance)) across dyadic integer scales $c=2^k$—curtailing single-scale Cheeger/coarea ODEs $-\widetilde\psi'(s)\ge c_1 e^s\widetilde\psi(s)^\kappa$, which hold on unsigned Markov-Gram pencils (`C2170 v2 (1)`) but are refuted by $\widetilde\psi(s)=\frac{\pi^2}{6s^2}+O(s^{-5/2}\sqrt{\log s})$ on $\mathbb Z\wr\mathbb Z$ ([C2170 v2 (4)](../claims/Yin_C_A2170_v2.md#statement))—with [C1203 (7)](../claims/Yin_C_A1203_v1.md#the-rank-losses-at-the-primes) all-prime frames and [C2013](../claims/Yin_C_A2013_v1.md#decision-reviewed-congruence-graph)'s single-pivot identity augmentation and congruence at one fixed modulus, selecting frames equivariantly in $c$ so as to escape [C1894](../claims/Yin_C_A1894_v1.md#decision-reviewed-translated-frames) and the [countermodels](../ledger/Yin_L_A0173_v2.md#three-pillar-separation-and-negative-obstructions) at the [scope in v3](../ledger/Yin_L_A0173_v3.md#what-the-regular-trace-sees).
