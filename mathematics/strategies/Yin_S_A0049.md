@@ -214,6 +214,13 @@ Test simultaneous use of the same multiplication table at different cosets, keep
    With integral polynomials of degree growing linearly in the resolution parameter, both questions reduce to the weighted sum of the circle maxima in (2).
    A fixed torsion-free example of zero logarithm rules out both a uniform bound on the individual ratios and a bound on the sum of the squared maxima.
    Test whether concentration at the maximizing angles can be charged across intervals using the common integer recurrence for the coefficients.
+   [C2636](../claims/Yin_C_A2636_v1.md#decision-reviewed-prime-scalars) now realizes the loss with one positive scalar integral polynomial in two letters independent of the prime.
+   The auxiliary column sends two translates of a space of dimension \(1/p\) to the same output on different axes.
+   Tensoring keeps at least \(p^{-d}\) of the matrix mass on \(2^d\) addresses.
+   An alternative selfadjoint polynomial has just infinite-order elements in its support, while products still have torsion.
+   The images disappear at the ordered solvable limit.
+   In a torsion-free substitution, two positive axis dimensions for an injective scalar column would already give fractional nullity and the conditional counterexample of C1114.
+   Test whether the right-translation comparison can detect this loss when inverse pairs agree on every coefficient list and the original labels agree on increasing marked balls.
    [C2560](../claims/Yin_C_A2560_v1.md#decision-reviewed-polynomial-model) shows why even an arbitrarily slow unbounded additive error is insufficient in the model with an extra real variable.
    The model permits arbitrary translations from the stated groups but its group unitaries do not span the full integral algebra.
    [C2561](../claims/Yin_C_A2561_v1.md#decision-reviewed-rounding) forces the trace square rounding cost in C2559 (3) arbitrarily high with a scalar on the two-dimensional torus, even allowing every right coisometry and every real dilation at least one.
@@ -950,6 +957,19 @@ Test simultaneous use of the same multiplication table at different cosets, keep
    At linear depths the comparison already loses a positive constant per coordinate on an invertible example with logarithm zero.
    More general labels admit one common free lift with the weaker estimates (4)–(5) of C2582.
    For growing matrices beyond the indicated ranges, seek a one-sided bound allowing a loss of the positive free logarithm.
+   On 31 December 2026 UTC I separated the two uses of a height in the graph literature.
+   [C2632](../claims/Yin_C_A2632_v1.md#decision-reviewed-block-counterexamples) shows that the block comparison in Theorem 3 of [Bor26 v2](../audits/literature/Bor26/Yin_U001.md#checks-of-the-proof-and-versions) cannot supply a bound.
+   Even on the integers a second target at the same height can carry an atom lost on compression.
+   The continuous examples with divergent logarithm involve random or nonintegral coefficients.
+   [C2633](../claims/Yin_C_A2633_v1.md#decision-reviewed-full-leading-block) compares the regularized logarithms directly by retaining the whole leading block.
+   Use the omitted comparison when the nullities match, and set aside transfer through atom loss without an estimate for the discarded spectral mass.
+   In the different setting of [BLT26](../audits/literature/BLT26/Yin_U001.md#comparison-with-the-main-result), [C2634](../claims/Yin_C_A2634_v1.md#decision-reviewed-magnetic-coefficients) gives a zero lower bound at integral data when all unbalanced closed walks have trace zero.
+   Each vertex coefficient of a maximal principal determinant bounds the omitted logarithm from below after taking the logarithm of its absolute value.
+   The generic kernel is supported on a forest and a nonzero constant determinant gives a polynomial inverse for every unitary lift.
+   After subtracting the common atoms, [C2635](../claims/Yin_C_A2635_v1.md#decision-reviewed-uniform-graph-potential) controls the whole negative logarithm uniformly in the energy and the cover.
+   The gain over the interval test comes from scaling the forest null lines and their boundary in opposite directions near a rank drop.
+   For general matrices the edge counts need not vanish.
+   Test whether it suffices to separate the exponents of the scalar determinant by an available height, or whether the deformed inverse can detect a word invisible in that determinant.
    For the first question [C2538](../claims/Yin_C_A2538_v1.md#decision-reviewed-local-solutions) gives upper and lower series estimates from the local null equations on balls.
    With polynomial costs for the two local least squares problems, summability of the smaller squared root norm divided by the radius is equivalent to finiteness.
    In general impose the two local equations, the mass budget and all the translated angular tests of (17) at once.

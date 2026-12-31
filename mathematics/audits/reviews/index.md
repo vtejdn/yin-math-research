@@ -2590,6 +2590,11 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2611](Yin_R_A2611_v1.md) | Independent review of the single cyclic orbit comparison and example in C2629 | [v1](Yin_R_A2611_v1.md) |
 | [Yin_R_A2612](Yin_R_A2612_v1.md) | Independent review of the early output and clock replacement in C2630 | [v1](Yin_R_A2612_v1.md) |
 | [Yin_R_A2613](Yin_R_A2613_v1.md) | Independent review of degree limits and backward periods in C2631 | [v1](Yin_R_A2613_v1.md) |
+| [Yin_R_A2614](Yin_R_A2614_v1.md) | Independent check of the two failed block comparisons and the continuous examples in C2632 | [v1](Yin_R_A2614_v1.md) |
+| [Yin_R_A2615](Yin_R_A2615_v1.md) | Independent check of the leading block comparison and its logarithmic consequences in C2633 | [v1](Yin_R_A2615_v1.md) |
+| [Yin_R_A2616](Yin_R_A2616_v1.md) | Independent check of graph ranks, polynomial inverses and extreme magnetic coefficients in C2634 | [v1](Yin_R_A2616_v1.md) |
+| [Yin_R_A2617](Yin_R_A2617_v1.md) | Independent check of uniform graph potentials at every energy and their computable bounds in C2635 | [v1](Yin_R_A2617_v1.md) |
+| [Yin_R_A2618](Yin_R_A2618_v1.md) | Independent check of two scalar word polynomials and the prime-order examples in C2636 | [v1](Yin_R_A2618_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

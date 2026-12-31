@@ -7,6 +7,20 @@ Consumer links identify recorded statement uses, preserved proof versions or com
 
 ## Group index
 
+### Heights of stationary arrays and mass of small intervals
+
+[The height and column condition](../audits/literature/Bor26/Yin_U001.md#height-and-the-block-condition) specifies the positive displacements, their vanishing columns and the adjoint convention for the array action.
+[The interval convention](../audits/literature/Bor26/Yin_U001.md#interval-mass-and-atoms) uses a sum over coordinates and removes the atomic measure when testing logarithmic Hölder regularity of the continuous part.
+[C2632](../claims/Yin_C_A2632_v1.md#statement) tests the two block comparisons.
+[C2633](../claims/Yin_C_A2633_v1.md#a-determinant-comparison) keeps the entire matrix at the largest height after shifting columns.
+
+### Voltage assignments and magnetic operators on finite graphs
+
+[Voltage assignments and the two traces](../audits/literature/BLT26/Yin_U001.md#voltage-assignments-and-the-two-traces) distinguish the normalized spectral measure of a graph cover from the summed trace for a group matrix.
+[Magnetic Schrödinger operators](../audits/literature/BLT26/Yin_U001.md#magnetic-schrödinger-operators) use one phase for each edge and its inverse on reversal.
+[C2634](../claims/Yin_C_A2634_v1.md#two-evaluations-of-a-graph) also evaluates the edges at unitaries and gives the signed count condition for the trace of a closed walk.
+[C2635](../claims/Yin_C_A2635_v1.md#statement) bounds the negative logarithm for the continuous part and converts the interval estimate between the two trace conventions.
+
 ### Approximate groups and the trace norm
 
 [Gupta's approximate group convention](../audits/literature/Gup26/Yin_U001.md#gup26-approximate-group) uses a symmetric covering set containing the identity in the third power.

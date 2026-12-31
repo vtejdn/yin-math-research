@@ -959,4 +959,6 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Smi24 unaudited discovery overview](Smi24/readme.md#unaudited-discovery-overview) | Integral polynomial tests for distributions of conjugates and the real logarithmic energy bound. |
 | [OS23 unaudited discovery overview](OS23/readme.md#unaudited-discovery-overview) | Arithmetic probabilities on the complex plane and approximation by conjugate algebraic integers. |
 | [Hes08 unaudited discovery overview](Hes08/readme.md#unaudited-discovery-overview) | Dwork congruences for the image of the big Witt ghost map over truncation sets. |
+| [Bor26/Yin_U001](Bor26/Yin_U001.md#bor26-u001) and [Bor26 unaudited discovery overview](Bor26/readme.md#unaudited-discovery-overview) | Block labelling, two failures of Theorem 3 and the distinction between full interval mass and continuous mass. |
+| [BLT26/Yin_U001](BLT26/Yin_U001.md#blt26-u001) and [BLT26 unaudited discovery overview](BLT26/readme.md#unaudited-discovery-overview) | Normal graph covers, edge phases, voltage assignments and the two spectral trace conventions. |
 | [Gup26/Yin_U001](Gup26/Yin_U001.md#gup26-u001) | Global nilpotent coset covering for a torsion-free group in Corollary 1.2 (1) of v2. |
