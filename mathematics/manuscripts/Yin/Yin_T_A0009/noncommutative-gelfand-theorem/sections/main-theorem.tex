@@ -30,6 +30,7 @@ By \eqref{eq:probe-pullback-is-phi} and Lemma~\ref{lem:choi-schwarz}, we have
 Taking the supremum over all such $\Theta_\Phi$ gives $\cQ_{\cG(\cA)}(\Gamma(a))(\varphi)\le\varphi(a^*a)$.
 
 We next show that this upper bound is attained.
+For that purpose, we construct a $\Phi\in S_2(\cA)$ with $\Theta_\Phi(e_1 e_1^*)=\varphi$ such that $\bigl\|\Theta_\Phi^\#(\Gamma(a))e_1\bigr\|_2^2=\varphi(a^*a)$.
 Consider the positive semidefinite sesquilinear form $\langle b,c\rangle_\varphi:=\varphi(b^*c)$ ($b,c\in\cA$).
 Set $a^\circ:=a-\varphi(a)$.
 Then
@@ -46,21 +47,19 @@ By Lemma~\ref{lem:bloch-pullback}, we have $\Theta_\varphi^\#(\Gamma(a))=\varphi
 Suppose now that $\beta>0$.
 Set $c_1:=1$ and $c_2:=\beta^{-1}a^\circ$.
 Then $\langle c_i,c_j\rangle_\varphi=\delta_{ij}$ for $i,j\in\{1,2\}$, and $a=\varphi(a)c_1+\beta c_2$.
-Define a linear map $\Phi\colon\cA\rightarrow M_2(\C)$ by
+Put
 \[
- \Phi(b):=\bigl(\varphi(c_i^*bc_j)\bigr)_{i,j=1}^2
+ C:=\begin{pmatrix}c_1&c_2\\ 0&0\end{pmatrix}\in M_2(\cA),
+\]
+and write $\varphi^{(2)}\colon M_2(\cA)\rightarrow M_2(\C)$ for the entrywise amplification $\varphi^{(2)}((a_{ij})):=(\varphi(a_{ij}))$.
+Then we define a linear map $\Phi\colon\cA\rightarrow M_2(\C)$ by
+\[
+ \Phi(b):=\varphi^{(2)}\bigl(C^*(bI_2)C\bigr)=\bigl(\varphi(c_i^*bc_j)\bigr)_{i,j=1}^2
  \qquad(b\in\cA).
 \]
-We have $\Phi(1)=(\langle c_i,c_j\rangle_\varphi)_{i,j=1}^2=I_2$.
-Put $C:=\bigl(\begin{smallmatrix}c_1&c_2\\ 0&0\end{smallmatrix}\bigr)\in M_2(\cA)$, and write $\varphi^{(2)}\colon M_2(\cA)\rightarrow M_2(\C)$ for the entrywise map $\varphi^{(2)}((a_{ij})):=(\varphi(a_{ij}))$.
-Then
-\[
- \Phi(b)=\varphi^{(2)}\bigl(C^*\operatorname{diag}(b,b)C\bigr)
- \qquad(b\in\cA).
-\]
-Both the $*$-homomorphism $b\mapsto\operatorname{diag}(b,b)$ from $\cA$ into $M_2(\cA)$ and the conjugation $A\mapsto C^*AC$ on $M_2(\cA)$ are completely positive \cite[Chapter~3, pp.~28--29]{Pau02}.
-Moreover, the state $\varphi$ is completely positive \cite[Proposition~3.8]{Pau02}, so under the canonical $*$-isomorphisms $M_2(M_2(\cA))\cong M_4(\cA)$ and $M_2(M_2(\C))\cong M_4(\C)$ \cite[Chapter~3, p.~28]{Pau02} the amplification $(\varphi^{(2)})^{(2)}=\varphi^{(4)}$ is positive, which means that $\varphi^{(2)}$ is $2$-positive.
-As a composition of $2$-positive maps, $\Phi$ is $2$-positive, so $\Phi\in S_2(\cA)$ and hence $\Theta_\Phi\in\cG(\cA)$.
+Both the $*$-homomorphism $b\mapsto bI_2$ from $\cA$ into $M_2(\cA)$ and the map $A\mapsto C^*AC$ on $M_2(\cA)$ are completely positive \cite[Chapter~3, pp.~28--29]{Pau02}.
+Moreover, the state $\varphi$ is completely positive \cite[Proposition~3.8]{Pau02}, so the amplification $(\varphi^{(2)})^{(2)}=\varphi^{(4)}$ is positive, which means that $\varphi^{(2)}$ is $2$-positive.
+As a composition of $2$-positive maps, $\Phi$ is $2$-positive, and since $\Phi(1)=(\langle c_i,c_j\rangle_\varphi)_{i,j=1}^2=I_2$, we have $\Phi\in S_2(\cA)$ and hence $\Theta_\Phi\in\cG(\cA)$.
 For every $b\in\cA$, we have
 \[
  \Theta_\Phi(e_1 e_1^*)(b)=e_1^*\Phi(b)e_1=\varphi(c_1^*bc_1)=\varphi(b),
