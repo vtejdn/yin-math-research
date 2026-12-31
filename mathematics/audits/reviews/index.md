@@ -2637,6 +2637,8 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2658](Yin_R_A2658_v1.md) | Independent review of local limits and finite inputs in C2675 | [v1](Yin_R_A2658_v1.md) |
 | [Yin_R_A2659](Yin_R_A2659_v1.md) | Independent review of the rooted incidence and partition argument in C2676 | [v1](Yin_R_A2659_v1.md) |
 | [Yin_R_A2660](Yin_R_A2660_v1.md) | Independent review of permutation approximation over torsion-free labels and uniform moment exclusion in C2677 | [v1](Yin_R_A2660_v1.md) |
+| [Yin_R_A2661](Yin_R_A2661_v1.md) | Independent review of weighted translations, word rearrangements and the trace obstruction in C2678 | [v1](Yin_R_A2661_v1.md) |
+| [Yin_R_A2662](Yin_R_A2662_v1.md) | Independent review of computable rank tests and Gram comparisons for C2679 | [v1](Yin_R_A2662_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

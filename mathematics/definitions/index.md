@@ -65,6 +65,8 @@ The [invariant ring test](../claims/Yin_C_A2655_v1.md#statement) counts individu
 [Approximation of the list](../claims/Yin_C_A2675_v1.md#statement) requires convergence of all joint star moments with normalized traces on the matrix factors.
 [The layer at a group element](../claims/Yin_C_A2676_v1.md#statement) consists of the generating vectors with that first input in the positive kernel.
 [The distance of monomial matrices](../claims/Yin_C_A2677_v1.md#statement) counts the fraction of different columns, including changes only to phases or group labels.
+[The weighted translations](../claims/Yin_C_A2678_v1.md#statement) allow a point-dependent power of the multiplier.
+[The power comparisons for an ordinary product](../claims/Yin_C_A2679_v1.md#a-scaled-intertwining) use the output Gram matrices of the powers and a single coefficient field for the whole family of certificates.
 
 ### Approximate groups and the trace norm
 
