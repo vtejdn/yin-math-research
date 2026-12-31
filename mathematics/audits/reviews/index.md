@@ -2612,6 +2612,13 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2633](Yin_R_A2633_v1.md) | Independent review of the first positive determinant measure, signed trinomials and the strict cutoff in C2651 | [v1](Yin_R_A2633_v1.md) |
 | [Yin_R_A2634](Yin_R_A2634_v1.md) | Independent review of finite orders detected by Gram determinant coefficients in C2652 | [v1](Yin_R_A2634_v1.md) |
 | [Yin_R_A2635](Yin_R_A2635_v1.md) | Independent review of the component quotient, detour length and conditional spectral estimate in C2653 | [v1](Yin_R_A2635_v1.md) |
+| [Yin_R_A2636](Yin_R_A2636_v1.md) | Independent review of the interval of free conjugates, rank equality and determinant sign in C2654 | [v1](Yin_R_A2636_v1.md) |
+| [Yin_R_A2637](Yin_R_A2637_v1.md) | Independent review of the fixed subring, all formal determinants and growing ranges of free rank in C2655 | [v1](Yin_R_A2637_v1.md) |
+| [Yin_R_A2638](Yin_R_A2638_v1.md) | Independent review of the exact four-entry determinant transfer on a cycle in C2656 | [v1](Yin_R_A2638_v1.md) |
+| [Yin_R_A2639](Yin_R_A2639_v1.md) | Independent review of the squared norm four construction and the lower threshold in C2657 | [v1](Yin_R_A2639_v1.md) |
+| [Yin_R_A2640](Yin_R_A2640_v1.md) | Independent review of the fixed group and arcsine test reductions of C2658 | [v1](Yin_R_A2640_v1.md) |
+| [Yin_R_A2641](Yin_R_A2641_v1.md) | Independent review of simultaneous rank stabilization and uniform logarithmic costs in C2659 | [v1](Yin_R_A2641_v1.md) |
+| [Yin_R_A2642](Yin_R_A2642_v1.md) | Independent review of the conditional construction from a disappearing kernel in C2660 | [v1](Yin_R_A2642_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

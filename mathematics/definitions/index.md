@@ -37,6 +37,16 @@ Consumer links identify recorded statement uses, preserved proof versions or com
 [The first positive logarithmic measure](../claims/Yin_C_A2649_v1.md#statement) at width at most one has two equality forms after the indicated removals.
 [The formal determinant series](../claims/Yin_C_A2652_v1.md#statement) uses power traces with the negative sign in the exponent and distinguishes a free Hermitian presentation from symmetry after evaluation.
 
+### Free conjugates, cyclic layers and small spectral values
+
+[The free interval](../claims/Yin_C_A2654_v1.md#statement) counts consecutive conjugates by a height-one element.
+The [invariant ring test](../claims/Yin_C_A2655_v1.md#statement) counts individual labels before pairing by the involution.
+[The cyclic construction](../claims/Yin_C_A2656_v1.md#statement) uses a summed trace, with the independent phase changing the kernel correction.
+[The normalized polynomial tests](../claims/Yin_C_A2657_v1.md#the-full-integral-part-and-its-tests) sum copies of the probability trace when a further matrix space is used.
+[The comparison law](../claims/Yin_C_A2658_v1.md#the-tests) is that of \(2\sqrt2\cos\theta\) at uniform angle.
+[The marked ball condition](../claims/Yin_C_A2659_v1.md#a-marked-limit-and-a-finite-radius) tests orders of finite subgroups entirely contained in the ball.
+[The disappearing kernel condition](../claims/Yin_C_A2660_v1.md#statement) uses a single rectangular integral word matrix with positive nullities on a subsequence and nullity zero at the limit.
+
 ### Approximate groups and the trace norm
 
 [Gupta's approximate group convention](../audits/literature/Gup26/Yin_U001.md#gup26-approximate-group) uses a symmetric covering set containing the identity in the third power.

@@ -1021,6 +1021,32 @@ Test simultaneous use of the same multiplication table at different cosets, keep
    Stop the Gaussian test alone and ask whether excluding short torsion at the same time permits a fixed matrix to retain the loss in a marked limit.
    For a counterexample test whether the small endpoint spaces of C2179 can be obtained with only order-two torsion escaping every fixed word ball.
    A fixed projection to a locally indicable quotient separating all fixed words of a solvable limit would instead face [C1580](../claims/Yin_C_A1580_v1.md#moving-extensions).
+   [C2654](../claims/Yin_C_A2654_v1.md#statement) gives a finite obstruction to this construction from the height direction.
+   For a matrix of words of length at most \(l\) with smaller dimension \(r\), more than \(2l(r+1)\) consecutive levels of freely generating conjugates force the exact free rank and the determinant sign for integral inputs.
+   [C2655](../claims/Yin_C_A2655_v1.md#statement) gives such intervals of unbounded length on the very same group with a fixed invariant ring, all formal determinants integral and a fixed divergent input.
+   The length of that input must grow in the new marking.
+   In particular the simultaneous bounded tests and the restriction on the orders of torsion elements do not by themselves recover the determinant on the ring.
+   [C2656](../claims/Yin_C_A2656_v1.md#statement) reduces both original questions on the same group to simple bipartite matrices with four signed entries in each row and norm at most \(2\sqrt2\).
+   The cyclic unitary gives the exact log integral, including the zero correction.
+   With three additional cyclic directions [C2657](../claims/Yin_C_A2657_v1.md#statement) obtains the smallest second moment four in the centered selfadjoint problem under integer polynomial ranks and the stated prime congruences in the normalized trace.
+   The divergent example has torsion.
+   [C2658](../claims/Yin_C_A2658_v1.md#reductions) makes the torsion-free uniform question equivalent to a bound at zero alone on that restricted spectral family over \(V_0\).
+   First recover integer ranks over the finitely presented groups and handle kernels there.
+   Only afterwards take infima over substitutions.
+   The laws may be coupled to the scaled arcsine law with distance at most \(a(D)/D\) for any prescribed computable integer \(a(D)\to\infty\), with exact moments through \(\lfloor D^\alpha\rfloor\) for any fixed rational \(0<\alpha<1\).
+   A sequence over this group with common finite labels and growing orders has a power loss per coordinate at every point of (2) there, even with analytic densities relative to the reference law and total variation tending to zero at a power rate.
+   Thus closeness without a bound at the singularities gives no uniform control of the normalized logarithm as the order grows.
+   In response to the delegated investigation of escaping involutions, [C2659](../claims/Yin_C_A2659_v1.md#statement) establishes a radius controlling rank and both logarithmic tails on the stated series of groups.
+   The rank function agrees with the limiting one simultaneously for all complex parameters.
+   This rules out a disappearing kernel for those series, even with growing finite subgroups, as on trees of elementary abelian groups.
+   [C2660](../claims/Yin_C_A2660_v1.md#statement) gives a conditional construction beyond this obstruction.
+   If a fixed matrix has positive kernel at arbitrarily late stages and loses it at a torsion-free limit, the new injective Gram matrix has divergent logarithm on the retained stages, with all torsion of order two escaping every fixed ball.
+   The new limiting matrix inherits a finite logarithm from the original limit when the latter has one.
+   This does not put any divergence at the torsion-free limit.
+   Look for the required small kernels outside these series, testing first the role of growing holonomy in virtually abelian markings.
+   On 31 December 2026 UTC I rechecked the other roots and paused siblings in the [Task navigation](index.md#task-yin_t_a0006).
+   No eligible untested root remained.
+   Since the bounded-size tail on torsion-free groups is still the central obstruction, I also requested a separate search for a way to transport small spectral subspaces through programs of increasing length with a fixed integral matrix, avoiding fractional algebraic projections.
    [C2653](../claims/Yin_C_A2653_v1.md#decision-reviewed-abelian-coset-deletion) tests the new proposal to isolate a turn by deleting a whole abelian coset of one column type.
    If the group is perfect there are bypasses of uniformly bounded length for a given marking and base graph under the stated connectivity hypothesis.
    Thus the component character test gives nothing here, even with no charge for the number of deleted columns.

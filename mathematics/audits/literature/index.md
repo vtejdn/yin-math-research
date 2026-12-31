@@ -966,6 +966,9 @@ Mathematical content, source inspections, finite computation limits and review r
 | [ER60 unaudited discovery overview](ER60/readme.md#unaudited-discovery-overview) | Sunflowers in finite set systems, common intersections and a recurrence using disjoint subfamilies. |
 | [AlA26 unaudited discovery overview](AlA26/readme.md#unaudited-discovery-overview) | Fibers of the principal minor map, irreducible matrices, simultaneous row and column permutations and determinants with a generic diagonal. |
 | [Vou26 unaudited discovery overview](Vou26/readme.md#unaudited-discovery-overview) | Univariate irreducible nonreciprocal polynomials, trinomial classification below a cutoff and the first limit point of Mahler measures. |
+| [Wis21 unaudited discovery overview](Wis21/readme.md#unaudited-discovery-overview) | Quasiconvex hierarchies, cubulation, virtual compact specialness and limit groups in the October 2012 manuscript. |
+| [LC19 unaudited discovery overview](LC19/readme.md#unaudited-discovery-overview) | Unitary compression of linear combinations, qubitization and Hamiltonian simulation. |
+| [JW07 unaudited discovery overview](JW07/readme.md#unaudited-discovery-overview) | Powers of sparse symmetric matrices, a cyclic shift with gates and a construction with signed entries. |
 | [Gup26/Yin_U001](Gup26/Yin_U001.md#gup26-u001) | Global nilpotent coset covering for a torsion-free group in Corollary 1.2 (1) of v2. |
 | [Alf71 unaudited discovery overview](Alf71/readme.md#unaudited-discovery-overview) | Compact convex sets, continuous affine functions, Choquet and Bauer simplexes, and Kadison's representation theorem (Theorem II.1.8). |
 | [AS01 unaudited discovery overview](AS01/readme.md#unaudited-discovery-overview) | State spaces of $C^*$- and von Neumann algebras, order-unit/base-norm duality, Kadison representation (Theorem 1.20, Proposition 2.3), and orientations. |
