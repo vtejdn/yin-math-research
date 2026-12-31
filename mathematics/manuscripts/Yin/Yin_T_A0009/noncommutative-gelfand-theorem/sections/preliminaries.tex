@@ -6,11 +6,11 @@ We then specialize to the state space of a unital $C^*$-algebra, establishing ba
 
 \subsection{Compact convex spaces and Bloch-ball pullbacks}\label{subsec:compact-convex-bloch}
 
-Throughout, we write $\Tr_2\colon M_2(\C)\rightarrow\C$ for the unnormalized trace on $2\times 2$ complex matrices, set $M_2(\C)_{\mathrm{sa}}:=\{M\in M_2(\C)\mid M^*=M\}$, $M_2(\C)_+:=\{D^*D\mid D\in M_2(\C)\}$, and $U(2):=\{U\in M_2(\C)\mid U^*U=I_2\}$.
+Throughout, we write $\Tr_2\colon M_2(\C)\rightarrow\C$ for the unnormalized trace on $2\times 2$ complex matrices, set $M_2(\C)_{\mathrm{sa}}:=\{M\in M_2(\C)\mid M^*=M\}$, $M_2(\C)_+:=\{M^*M\mid M\in M_2(\C)\}$, and $U(2):=\{U\in M_2(\C)\mid U^*U=I_2\}$.
 For $M,N\in M_2(\C)_{\mathrm{sa}}$, we write $M\le N$ (or $N\ge M$) when $N-M\in M_2(\C)_+$.
 We denote by $e_1:=\binom{1}{0}$ and $e_2:=\binom{0}{1}$ the standard orthonormal basis of $\C^2$, and equip $M_2(\C)$ with the operator norm $\|\cdot\|$ induced by the Euclidean norm $\|\cdot\|_2$ on $\C^2$.
 
-Recall that for a convex subset $K$ of a real locally convex Hausdorff topological vector space $E$, a point $e\in K$ is an \emph{extreme point} of $K$ if $e=\frac{1}{2}x_1+\frac{1}{2}x_2$ with $x_1,x_2\in K$ implies $x_1=x_2=e$, and we write $\partial_{\mathrm{e}}K$ for the set of all extreme points of $K$.
+Recall that for a convex subset $K$ of a real locally convex Hausdorff topological vector space $E$, a point $x\in K$ is an \emph{extreme point} of $K$ if $x=\frac{1}{2}x_1+\frac{1}{2}x_2$ with $x_1,x_2\in K$ implies $x_1=x_2=x$, and we write $\partial_{\mathrm{e}}K$ for the set of all extreme points of $K$.
 A map $f$ from $K$ into a convex subset of a real or complex vector space is \emph{affine} if $f(tx+(1-t)y)=tf(x)+(1-t)f(y)$ for all $x,y\in K$ and $t\in[0,1]$.
 
 \begin{definition}\label{def:compact-convex-bloch}
@@ -35,19 +35,19 @@ and put $\rho_k^\pm:=\frac{1}{2}(I_2\pm\sigma_k)\in B^3$ for $k\in\{1,2,3\}$; no
 We first record the explicit matrix representation of continuous affine functions on $B^3$, and then deduce the pullback properties for $\Aff(K)$.
 
 \begin{lemma}\label{lem:bloch-affine-representation}
-Every continuous affine function $\alpha\colon B^3\rightarrow\C$ admits a unique representation $\alpha(\rho)=\Tr_2(\rho M)$ ($\rho\in B^3$) with $M\in M_2(\C)$, given explicitly by
+Every continuous affine function $f\colon B^3\rightarrow\C$ admits a unique representation $f(\rho)=\Tr_2(\rho M)$ ($\rho\in B^3$) with $M\in M_2(\C)$, given explicitly by
 \begin{equation}\label{eq:pauli-pullback}
- M=\alpha(\rho_0)I_2+\frac{1}{2}\sum_{k=1}^3\bigl(\alpha(\rho_k^+)-\alpha(\rho_k^-)\bigr)\sigma_k.
+ M=f(\rho_0)I_2+\frac{1}{2}\sum_{k=1}^3\bigl(f(\rho_k^+)-f(\rho_k^-)\bigr)\sigma_k.
 \end{equation}
 \end{lemma}
 
 \begin{proof}
-Under the affine homeomorphism $\rho\mapsto\Tr_2(\rho\,\cdot\,)$ identifying $B^3$ with $S_1(M_2(\C))$ \cite[(4.1) and Theorem~4.4]{AS01}, Kadison's representation theorem \cite[Proposition~2.3]{AS01} (complexified via $M_2(\C)=M_2(\C)_{\mathrm{sa}}\oplus\mathrm{i}M_2(\C)_{\mathrm{sa}}$) yields a unique matrix $M\in M_2(\C)$ satisfying $\alpha(\rho)=\Tr_2(\rho M)$ for all $\rho\in B^3$.
+Under the affine homeomorphism $\rho\mapsto\Tr_2(\rho\,\cdot\,)$ identifying $B^3$ with $S_1(M_2(\C))$ \cite[(4.1) and Theorem~4.4]{AS01}, Kadison's representation theorem \cite[Proposition~2.3]{AS01} (complexified via $M_2(\C)=M_2(\C)_{\mathrm{sa}}\oplus\mathrm{i}M_2(\C)_{\mathrm{sa}}$) yields a unique matrix $M\in M_2(\C)$ satisfying $f(\rho)=\Tr_2(\rho M)$ for all $\rho\in B^3$.
 The matrices $\{I_2,\sigma_1,\sigma_2,\sigma_3\}$ form a complex basis of $M_2(\C)$ satisfying $\Tr_2(\sigma_k)=0$ and $\Tr_2(\sigma_j\sigma_k)=2\delta_{jk}$ for $1\le j,k\le 3$.
-Expanding $M=c_0 I_2+\sum_{k=1}^3 c_k\sigma_k$ and using $\rho_0=\frac{1}{2}I_2$ and $\rho_k^+-\rho_k^-=\sigma_k$ gives
+Expanding $M=\lambda_0 I_2+\sum_{k=1}^3 \lambda_k\sigma_k$ and using $\rho_0=\frac{1}{2}I_2$ and $\rho_k^+-\rho_k^-=\sigma_k$ gives
 \[
- c_0=\Tr_2(\rho_0 M)=\alpha(\rho_0),\qquad
- c_k=\frac{1}{2}\Tr_2\bigl((\rho_k^+-\rho_k^-)M\bigr)=\frac{1}{2}\bigl(\alpha(\rho_k^+)-\alpha(\rho_k^-)\bigr)
+ \lambda_0=\Tr_2(\rho_0 M)=f(\rho_0),\qquad
+ \lambda_k=\frac{1}{2}\Tr_2\bigl((\rho_k^+-\rho_k^-)M\bigr)=\frac{1}{2}\bigl(f(\rho_k^+)-f(\rho_k^-)\bigr)
 \]
 for $1\le k\le 3$, which proves \eqref{eq:pauli-pullback}.
 \end{proof}
@@ -87,8 +87,8 @@ Then $\|h_1\|_\infty,\|h_2\|_\infty\le\|f\|_\infty$, and therefore
  \le 2\|f\|_\infty.
 \]
 
-Finally, let $U\in U(2)$ and $\rho=D^*D\in B^3$.
-We have $U\rho U^*=(DU^*)^*(DU^*)\in M_2(\C)_+$ and $\Tr_2(U\rho U^*)=\Tr_2(\rho U^*U)=\Tr_2(\rho)=1$.
+Finally, let $U\in U(2)$ and $\rho=M^*M\in B^3$ with $M\in M_2(\C)$.
+We have $U\rho U^*=(MU^*)^*(MU^*)\in M_2(\C)_+$ and $\Tr_2(U\rho U^*)=\Tr_2(\rho U^*U)=\Tr_2(\rho)=1$.
 Thus $\rho\mapsto U\rho U^*$ is a continuous affine self-map of $B^3$, so $\Theta_U\in\Aff(B^3,K)$.
 For every $\rho\in B^3$,
 \[
@@ -192,7 +192,7 @@ For the second equality, taking $u=e_1$ yields
  \le\sup_{\substack{\Theta\in\cG,\ \|u\|_2=1\\\Theta(uu^*)=x}}\bigl\|\Theta^\#(f)u\bigr\|_2^2.
 \]
 For the reverse inequality, let $\Theta\in\cG$ and let $u=\binom{u_1}{u_2}\in\C^2$ be a unit vector with $\Theta(uu^*)=x$.
-Set $U:=\bigl(\begin{smallmatrix}u_1&-\bar{u}_2\\u_2&\bar{u}_1\end{smallmatrix}\bigr)\in U(2)$, so that $Ue_1=u$.
+Set $U:=\bigl(\begin{smallmatrix}u_1&-\overline{u}_2\\u_2&\overline{u}_1\end{smallmatrix}\bigr)\in U(2)$, so that $Ue_1=u$.
 By unitary invariance of $\cG$, we have $\Theta_U\in\cG$, and $\Theta_U(e_1 e_1^*)=\Theta(uu^*)=x$.
 Using Lemma~\ref{lem:bloch-pullback}, we obtain
 \[
@@ -221,12 +221,12 @@ For every $\Theta\in\cG$ with $\Theta(e_1 e_1^*)=x$, we have $\|\Theta^\#(\lambd
 Expanding the squared norm gives
 \[
  \bigl\|\Theta^\#(g+\lambda 1)e_1\bigr\|_2^2
- =\bigl\|\Theta^\#(g)e_1\bigr\|_2^2+\bar{\lambda}g(x)+\lambda\overline{g(x)}+|\lambda|^2.
+ =\bigl\|\Theta^\#(g)e_1\bigr\|_2^2+\overline{\lambda}g(x)+\lambda\overline{g(x)}+|\lambda|^2.
 \]
 Taking the supremum over all $\Theta\in\cG$ with $\Theta(e_1 e_1^*)=x$ yields the covariance identities
 \begin{align}
  \cQ_{\cG}(\lambda f)&=|\lambda|^2\cQ_{\cG}(f),\label{eq:q-scaling}\\
- \cQ_{\cG}(g+\lambda 1)&=\cQ_{\cG}(g)+\bar{\lambda}g+\lambda\overline{g}+|\lambda|^2 1.\label{eq:q-shift}
+ \cQ_{\cG}(g+\lambda 1)&=\cQ_{\cG}(g)+\overline{\lambda}g+\lambda\overline{g}+|\lambda|^2 1.\label{eq:q-shift}
 \end{align}
 Substituting $(\overline{f},f)$ into \eqref{eq:polarized-product} and applying \eqref{eq:q-scaling} gives
 \[
@@ -276,22 +276,22 @@ and for every $h\in\Aff_{\R}(K)$ and every $x\in K$,
 Since $e_1 e_1^*=\rho_3^+$, substituting this expression into \eqref{eq:envelope-equivalences} proves \eqref{eq:scalar-envelope-formula}.
 
 Suppose now that $h\in\Aff_{\R}(K)$ and $\Theta\in\cG$ satisfies $\Theta(\rho_3^+)=x$.
-Set $d_j(\Theta):=\frac{1}{2}(h(\Theta(\rho_j^+))-h(\Theta(\rho_j^-)))\in\R$ for $j\in\{1,2\}$.
+Set $r_j(\Theta):=\frac{1}{2}(h(\Theta(\rho_j^+))-h(\Theta(\rho_j^-)))\in\R$ for $j\in\{1,2\}$.
 Choose $\omega\in\C$ with $|\omega|=1$ such that
 \[
- \bar{\omega}\bigl(d_1(\Theta)+\mathrm{i}d_2(\Theta)\bigr)
- =\bigl(d_1(\Theta)^2+d_2(\Theta)^2\bigr)^{1/2},
+ \overline{\omega}\bigl(r_1(\Theta)+\mathrm{i}r_2(\Theta)\bigr)
+ =\bigl(r_1(\Theta)^2+r_2(\Theta)^2\bigr)^{1/2},
 \]
 and put $U:=\operatorname{diag}(1,\omega)\in U(2)$.
 By unitary invariance of $\cG$, we have $\Theta_U\in\cG$, and $\Theta_U(\rho_3^+)=\Theta(Ue_1 e_1^*U^*)=\Theta(\rho_3^+)=x$.
 By Lemma~\ref{lem:bloch-pullback},
 \[
- d_1(\Theta_U)+\mathrm{i}d_2(\Theta_U)
+ r_1(\Theta_U)+\mathrm{i}r_2(\Theta_U)
  =e_2^*\Theta_U^\#(h)e_1
  =e_2^*U^*\Theta^\#(h)Ue_1
- =\bar{\omega}\bigl(d_1(\Theta)+\mathrm{i}d_2(\Theta)\bigr)\in[0,\infty).
+ =\overline{\omega}\bigl(r_1(\Theta)+\mathrm{i}r_2(\Theta)\bigr)\in[0,\infty).
 \]
-Thus $d_2(\Theta_U)=0$ and $d_1(\Theta_U)^2=d_1(\Theta)^2+d_2(\Theta)^2$.
+Thus $r_2(\Theta_U)=0$ and $r_1(\Theta_U)^2=r_1(\Theta)^2+r_2(\Theta)^2$.
 Taking suprema in \eqref{eq:scalar-envelope-formula} yields \eqref{eq:real-envelope-chord}.
 
 (ii) Let $h\in\cU_{\cG}(f)$ and $x\in K$.
@@ -322,7 +322,7 @@ Let $\cA$ be a unital $C^*$-algebra.
 The \emph{state space} of $\cA$ is the set $S_1(\cA)$ of all complex-linear functionals $\varphi\colon\cA\rightarrow\C$ satisfying $\varphi(1)=1$ and $\varphi(a)\ge 0$ for all $a\in\cA_+$ \cite[Definition~VIII.5.10]{Con90}, equipped with the weak$^*$ (pointwise) topology inherited from $\cA^*$ viewed as a real locally convex Hausdorff topological vector space.
 We denote by $S_2(\cA)$ the set of all \emph{unital $2$-positive} complex-linear maps $\Phi\colon\cA\rightarrow M_2(\C)$, meaning complex-linear maps satisfying $\Phi(1)=I_2$ and
 \[
- \Phi_2(A):=\begin{pmatrix}\Phi(a_{11})&\Phi(a_{12})\\\Phi(a_{21})&\Phi(a_{22})\end{pmatrix}\in M_4(\C)_+
+ \Phi^{(2)}(A):=\begin{pmatrix}\Phi(a_{11})&\Phi(a_{12})\\\Phi(a_{21})&\Phi(a_{22})\end{pmatrix}\in M_4(\C)_+
  \qquad\text{for all }A=(a_{ij})_{i,j=1}^2\in M_2(\cA)_+.
 \]
 \end{definition}
@@ -339,7 +339,7 @@ Moreover, every $\Phi\in S_2(\cA)$ is positive, $U^*\Phi(\cdot)U\in S_2(\cA)$ fo
 
 \begin{proof}
 By \cite[Proposition~VIII.5.15]{Con90} (see also \cite[Corollary~2.12]{AS01}), $S_1(\cA)$ is a non-empty weak$^*$-compact convex subset of $\cA^*$, and hence a compact convex space.
-For any $\Phi\in S_2(\cA)$ and $a\in\cA_+$, applying $\Phi_2$ to $\operatorname{diag}(a,0)\in M_2(\cA)_+$ gives $\operatorname{diag}(\Phi(a),0)\in M_4(\C)_+$, so $\Phi(a)\in M_2(\C)_+$.
+For any $\Phi\in S_2(\cA)$ and $a\in\cA_+$, applying $\Phi^{(2)}$ to $\operatorname{diag}(a,0)\in M_2(\cA)_+$ gives $\operatorname{diag}(\Phi(a),0)\in M_4(\C)_+$, so $\Phi(a)\in M_2(\C)_+$.
 For any $U\in U(2)$, conjugation $M\mapsto U^*MU$ is a unital $*$-automorphism of $M_2(\C)$ and hence completely positive \cite[Chapter~3, p.~28]{Pau02}, so $U^*\Phi(\cdot)U\in S_2(\cA)$.
 Finally, every state $\varphi\in S_1(\cA)$ is completely positive \cite[Proposition~3.8]{Pau02}; composing $\varphi$ with the unital $*$-homomorphism $\lambda\mapsto\lambda I_2$ from $\C$ into $M_2(\C)$ yields $\Phi_\varphi\in S_2(\cA)$.
 \end{proof}
@@ -366,14 +366,21 @@ Thus $\Theta_\Phi(\rho)\in S_1(\cA)$.
 Since $\rho\mapsto\Tr_2(\rho\,\Phi(a))$ is continuous and affine on $B^3$ for each $a\in\cA$, we have $\Theta_\Phi\in\Aff(B^3,S_1(\cA))$.
 Uniqueness in Lemma~\ref{lem:bloch-pullback} then gives \eqref{eq:probe-pullback-is-phi}.
 
-For any $U\in U(2)$, Lemma~\ref{lem:cstar-state-and-s2} gives $\Phi_U:=U^*\Phi(\cdot)U\in S_2(\cA)$, and $(\Theta_\Phi)_U=\Theta_{\Phi_U}\in\cG(\cA)$, so $\cG(\cA)$ is unitarily invariant.
+For any $U\in U(2)$, Lemma~\ref{lem:cstar-state-and-s2} gives $U^*\Phi(\cdot)U\in S_2(\cA)$, and for every $\rho\in B^3$ and $a\in\cA$ we have
+\[
+ (\Theta_\Phi)_U(\rho)(a)
+ =\Tr_2\bigl(U\rho U^*\Phi(a)\bigr)
+ =\Tr_2\bigl(\rho\,U^*\Phi(a)U\bigr)
+ =\Theta_{U^*\Phi(\cdot)U}(\rho)(a),
+\]
+so $(\Theta_\Phi)_U=\Theta_{U^*\Phi(\cdot)U}\in\cG(\cA)$ and $\cG(\cA)$ is unitarily invariant.
 Similarly, for any $\varphi\in S_1(\cA)$, Lemma~\ref{lem:cstar-state-and-s2} gives $\Phi_\varphi\in S_2(\cA)$, and $\Theta_{\Phi_\varphi}(\rho)(a)=\Tr_2(\rho\,\varphi(a)I_2)=\varphi(a)$ for all $\rho\in B^3$ and $a\in\cA$, so $\Theta_\varphi=\Theta_{\Phi_\varphi}\in\cG(\cA)$.
 \end{proof}
 
 Next, we record Kadison's affine function representation \cite{Kad51} in the complexified form needed here.
 
 \begin{lemma}\label{lem:kadison-surjectivity}
-For every unital $C^*$-algebra $\cA$, the evaluation map $\Gamma\colon\cA\rightarrow\Aff(S_1(\cA))$ is an involution-preserving complex-linear bijection whose restriction to $\cA_{\mathrm{sa}}$ maps onto $\Aff_{\R}(S_1(\cA))$ and satisfies $\|\Gamma(h)\|_\infty=\|h\|$ for all $h\in\cA_{\mathrm{sa}}$.
+For every unital $C^*$-algebra $\cA$, the evaluation map $\Gamma\colon\cA\rightarrow\Aff(S_1(\cA))$ is an involution-preserving complex-linear bijection whose restriction to $\cA_{\mathrm{sa}}$ maps onto $\Aff_{\R}(S_1(\cA))$ and satisfies $\|\Gamma(a)\|_\infty=\|a\|$ for all $a\in\cA_{\mathrm{sa}}$.
 \end{lemma}
 
 \begin{proof}

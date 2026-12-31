@@ -44,30 +44,30 @@ By Lemma~\ref{lem:bloch-pullback}, we have $\Theta_\varphi^\#(\Gamma(a))=\varphi
 \]
 
 Suppose now that $\beta>0$.
-Set $v_1:=1$ and $v_2:=\beta^{-1}a^\circ$.
-Then $\langle v_i,v_j\rangle_\varphi=\delta_{ij}$ for $i,j\in\{1,2\}$, and $a=\varphi(a)v_1+\beta v_2$.
+Set $c_1:=1$ and $c_2:=\beta^{-1}a^\circ$.
+Then $\langle c_i,c_j\rangle_\varphi=\delta_{ij}$ for $i,j\in\{1,2\}$, and $a=\varphi(a)c_1+\beta c_2$.
 Define a linear map $\Phi\colon\cA\rightarrow M_2(\C)$ by
 \[
- \Phi(b):=\bigl(\varphi(v_i^*bv_j)\bigr)_{i,j=1}^2
+ \Phi(b):=\bigl(\varphi(c_i^*bc_j)\bigr)_{i,j=1}^2
  \qquad(b\in\cA).
 \]
-We have $\Phi(1)=(\langle v_i,v_j\rangle_\varphi)_{i,j=1}^2=I_2$.
-For any $D=(d_{pq})_{p,q=1}^2\in M_2(\cA)$ and any $\xi=(u_{1,1},u_{1,2},u_{2,1},u_{2,2})^{\mathsf{T}}\in\C^4$, direct expansion gives
+We have $\Phi(1)=(\langle c_i,c_j\rangle_\varphi)_{i,j=1}^2=I_2$.
+For any $D=(d_{pq})_{p,q=1}^2\in M_2(\cA)$ and any $\xi=(\xi_{1,1},\xi_{1,2},\xi_{2,1},\xi_{2,2})^{\mathsf T}\in\C^4$, direct expansion gives
 \[
- \xi^*\Phi_2(D^*D)\xi
- =\sum_{r=1}^2\varphi\Biggl(\biggl(\sum_{q,j=1}^2 d_{rq}v_j u_{q,j}\biggr)^*\biggl(\sum_{q,j=1}^2 d_{rq}v_j u_{q,j}\biggr)\Biggr)\ge 0.
+ \xi^*\Phi^{(2)}(D^*D)\xi
+ =\sum_{r=1}^2\varphi\Biggl(\biggl(\sum_{q,j=1}^2 d_{rq}c_j\xi_{q,j}\biggr)^*\biggl(\sum_{q,j=1}^2 d_{rq}c_j\xi_{q,j}\biggr)\Biggr)\ge 0.
 \]
 Hence $\Phi\in S_2(\cA)$, and therefore $\Theta_\Phi\in\cG(\cA)$.
 For every $b\in\cA$, we have
 \[
- \Theta_\Phi(e_1 e_1^*)(b)=e_1^*\Phi(b)e_1=\varphi(v_1^*bv_1)=\varphi(b),
+ \Theta_\Phi(e_1 e_1^*)(b)=e_1^*\Phi(b)e_1=\varphi(c_1^*bc_1)=\varphi(b),
 \]
 so $\Theta_\Phi(e_1 e_1^*)=\varphi$.
-Moreover, using \eqref{eq:probe-pullback-is-phi} and $a=\varphi(a)v_1+\beta v_2$, we compute
+Moreover, using \eqref{eq:probe-pullback-is-phi} and $a=\varphi(a)c_1+\beta c_2$, we compute
 \[
  \Theta_\Phi^\#(\Gamma(a))e_1
  =\Phi(a)e_1
- =\begin{pmatrix}\langle v_1,a\rangle_\varphi\\ \langle v_2,a\rangle_\varphi\end{pmatrix}
+ =\begin{pmatrix}\langle c_1,a\rangle_\varphi\\ \langle c_2,a\rangle_\varphi\end{pmatrix}
  =\begin{pmatrix}\varphi(a)\\ \beta\end{pmatrix}.
 \]
 Consequently,
@@ -133,21 +133,21 @@ Let $\Theta=\Theta_\Phi\in\cG(\cA)$ with $\Phi\in S_2(\cA)$ be any such maximize
  =\varphi(b^*b).
 \]
 
-For each $w\in\cA$, set $\Delta(w):=\Phi(w^*w)-\Phi(w)^*\Phi(w)$.
-By \eqref{eq:probe-pullback-is-phi} and Lemma~\ref{lem:bloch-pullback}, we have $\Phi(w^*)=\Theta_\Phi^\#(\Gamma(w^*))=\Theta_\Phi^\#(\Gamma(w))^*=\Phi(w)^*$ for every $w\in\cA$.
-By Lemma~\ref{lem:choi-schwarz}, we have $\Delta(w)\ge 0$ in $M_2(\C)$.
+For each $c\in\cA$, set $\Delta(c):=\Phi(c^*c)-\Phi(c)^*\Phi(c)$.
+By \eqref{eq:probe-pullback-is-phi} and Lemma~\ref{lem:bloch-pullback}, we have $\Phi(c^*)=\Theta_\Phi^\#(\Gamma(c^*))=\Theta_\Phi^\#(\Gamma(c))^*=\Phi(c)^*$ for every $c\in\cA$.
+By Lemma~\ref{lem:choi-schwarz}, we have $\Delta(c)\ge 0$ in $M_2(\C)$.
 Since $\Theta(e_1 e_1^*)=\varphi$ and $\Theta^\#(g)=\Phi(b)$ by \eqref{eq:probe-pullback-is-phi}, we have
 \[
  e_1^*\Delta(b)e_1
  =\varphi(b^*b)-\bigl\|\Phi(b)e_1\bigr\|_2^2
  =0.
 \]
-Testing $\Delta(b+ta^*)\ge 0$ on $e_1$ for every $t\in\C$ therefore gives
+Testing $\Delta(b+\lambda a^*)\ge 0$ on $e_1$ for every $\lambda\in\C$ therefore gives
 \[
- 0\le e_1^*\Delta(b+ta^*)e_1
- =2\operatorname{Re}\Bigl(t\,e_1^*\bigl(\Phi(b^*a^*)-\Phi(b)^*\Phi(a^*)\bigr)e_1\Bigr)+|t|^2 e_1^*\Delta(a^*)e_1.
+ 0\le e_1^*\Delta(b+\lambda a^*)e_1
+ =2\operatorname{Re}\Bigl(\lambda\,e_1^*\bigl(\Phi(b^*a^*)-\Phi(b)^*\Phi(a^*)\bigr)e_1\Bigr)+|\lambda|^2 e_1^*\Delta(a^*)e_1.
 \]
-Since this inequality holds for all $t\in\C$, the linear term must vanish.
+Since this inequality holds for all $\lambda\in\C$, the linear term must vanish.
 Hence
 \[
  \varphi(b^*a^*)
@@ -224,12 +224,12 @@ Hence $\cQ_{\cG(\cA)}(f)=\cQ_{\cG(\cA)}(\overline{f})$.
 Assume now that \textup{(i)} holds.
 We prove \textup{(v)}, the norm equality, the identification of $X:=\partial_{\mathrm{e}}S_1(\cA)$, \textup{(iv)}, and the isomorphism onto $C(X)$.
 By the commutative Gelfand--Naimark theorem \cite[Theorem~VIII.2.1]{Con90}, we may identify $\cA$ isometrically and $*$-isomorphically with $C(\Sigma)$ for a non-empty compact Hausdorff space $\Sigma$.
-For each $\chi\in\Sigma$, let $\delta_\chi\in S_1(C(\Sigma))$ denote point evaluation $\delta_\chi(g):=g(\chi)$.
+For each $\chi\in\Sigma$, let $\delta_\chi\in S_1(C(\Sigma))$ denote point evaluation $\delta_\chi(a):=a(\chi)$.
 
 To prove \textup{(v)}, let $a\in C(\Sigma)$ and set $f:=\Gamma(a)$.
 By Theorem~\ref{thm:main} and Proposition~\ref{prop:probe-norm-and-envelope}(i), we have $\cQ_{\cG(\cA)}(f)=\Gamma(a^*a)$ and $\Gamma(a^*a)(\varphi)\ge|f(\varphi)|^2$ for all $\varphi\in S_1(C(\Sigma))$.
 Conversely, suppose that $h\in\Aff_{\R}(S_1(C(\Sigma)))$ satisfies $h(\varphi)\ge|f(\varphi)|^2$ for all $\varphi\in S_1(C(\Sigma))$.
-By Lemma~\ref{lem:kadison-surjectivity}, we may write $h=\Gamma(b)$ with $b\in C_{\R}(\Sigma)$.
+By Lemma~\ref{lem:kadison-surjectivity}, we may write $h=\Gamma(b)$ with $b\in C(\Sigma)_{\mathrm{sa}}$.
 Evaluating at each $\delta_\chi$ gives
 \[
  b(\chi)=h(\delta_\chi)\ge|a(\chi)|^2=(a^*a)(\chi)
@@ -278,7 +278,7 @@ In the commutative case, Corollary~\ref{cor:commutative-case}\textup{(v)} reduce
 \item \emph{Orientations of $3$-balls in state spaces.}
 Alfsen and Shultz \cite{AS01} distinguish $\cA$ from its opposite algebra $\cA^{\mathrm{op}}$ and reconstruct the $C^*$-product on $S_1(\cA)$ via orientations and Jordan-algebraic structure.
 In Theorem~\ref{thm:main}, the maps $\Theta\in\cG(\cA)$ are continuous affine maps $B^3\rightarrow S_1(\cA)$ induced by unital $2$-positive maps.
-For the opposite algebra $\cA^{\mathrm{op}}$ (which has the same state space $S_1(\cA^{\mathrm{op}})=S_1(\cA)$), a map $\Phi\colon\cA^{\mathrm{op}}\rightarrow M_2(\C)$ lies in $S_2(\cA^{\mathrm{op}})$ if and only if $T\circ\Phi\in S_2(\cA)$, where $T(M):=M^{\mathsf T}$ is the matrix transpose on $M_2(\C)$: indeed, for $D=(d_{ij})\in M_2(\cA)$ and $C:=(d_{ij}^*)$, one has $(T\circ\Phi)_2(C^*C)=\Phi_2(D^*\circ D)^{\mathsf T}$ (where $\circ$ denotes multiplication in $\cA^{\mathrm{op}}$).
-Thus $\cG(\cA^{\mathrm{op}})=\{\Theta\circ T|_{B^3}\mid\Theta\in\cG(\cA)\}$ is obtained from $\cG(\cA)$ by precomposing with the orientation-reversing reflection $\rho\mapsto\rho^{\mathsf T}$ on $B^3$; in particular, on $\cA=M_2(\C)$ the transpose $T$ is not $2$-positive (since $T_2$ maps the positive matrix $\bigl(\begin{smallmatrix}e_1 e_1^*&e_1 e_2^*\\e_2 e_1^*&e_2 e_2^*\end{smallmatrix}\bigr)$ to a matrix taking value $-2$ on $\binom{e_2}{-e_1}$), so $\Theta_T\in\cG(M_2(\C)^{\mathrm{op}})\setminus\cG(M_2(\C))$.
+For the opposite algebra $\cA^{\mathrm{op}}$ (which has the same state space $S_1(\cA^{\mathrm{op}})=S_1(\cA)$), a map $\Phi\colon\cA^{\mathrm{op}}\rightarrow M_2(\C)$ lies in $S_2(\cA^{\mathrm{op}})$ if and only if $T\circ\Phi\in S_2(\cA)$, where $T(M):=M^{\mathsf T}$ is the matrix transpose on $M_2(\C)$: indeed, for $D=(d_{ij})\in M_2(\cA)$ and $C:=(d_{ij}^*)$, one has $(T\circ\Phi)^{(2)}(C^*C)=\Phi^{(2)}(D^*\cdot_{\mathrm{op}} D)^{\mathsf T}$ (where $\cdot_{\mathrm{op}}$ denotes multiplication in $\cA^{\mathrm{op}}$).
+Thus $\cG(\cA^{\mathrm{op}})=\{\Theta\circ T|_{B^3}\mid\Theta\in\cG(\cA)\}$ is obtained from $\cG(\cA)$ by precomposing with the orientation-reversing reflection $\rho\mapsto\rho^{\mathsf T}$ on $B^3$; in particular, on $\cA=M_2(\C)$ the transpose $T$ is not $2$-positive (since $T^{(2)}$ maps the positive matrix $\bigl(\begin{smallmatrix}e_1 e_1^*&e_1 e_2^*\\e_2 e_1^*&e_2 e_2^*\end{smallmatrix}\bigr)$ to a matrix taking value $-2$ on $\binom{e_2}{-e_1}$), so $\Theta_T\in\cG(M_2(\C)^{\mathrm{op}})\setminus\cG(M_2(\C))$.
 \end{enumerate}
 \end{remark}
