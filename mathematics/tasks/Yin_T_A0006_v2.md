@@ -777,7 +777,23 @@ There is a separate reduction for a single list read between columns on the base
 [C2789 v2](../claims/Yin_C_A2789_v2.md#a-consequence-for-a-proposed-uniform-counterexample) uses the maximum total mass of the representatives occurring under any one prefix and [C2790](../claims/Yin_C_A2790_v1.md#boundaries) allows varying intermediate dimensions under an injectivity condition.
 A bound on the weights assigned separately to individual addresses does not suffice.
 With complementary sums of gates and a common input, [C2791](../claims/Yin_C_A2791_v1.md#kernel-and-cost) corrects the entire pair on the base and bounds the number of addresses needed by all exact solutions under the indicated rank hypothesis.
-The remaining issue for these tests is an integral realization on the full group with an unbounded logarithmic loss.
+
+[C2794](../claims/Yin_C_A2794_v1.md#lengths-and-quotients) uses short kernel words at the end of a fixed number of free group quotient tests.
+For the groups in C2619, C2620 and C2622, [C2795](../claims/Yin_C_A2795_v1.md#uniform-estimates) gives integral ranks and uniform logarithmic bounds for each fixed rational expression on the specified marks up to a positive multiple of the first address depth.
+The multiple and the necessary starting scale can depend on the expression.
+With the actual infinite support inputs in the two individual examples, [C2796](../claims/Yin_C_A2796_v1.md#statement) gives divergence at every stage and a nonnegative logarithm at the locally indicable marked limit for the indicated choices.
+
+For the direct trial columns of C1108, [C2798](../claims/Yin_C_A2798_v1.md#more-general-outputs) bounds the number of different binomial weights compatible with the specified short outputs.
+[C2799](../claims/Yin_C_A2799_v1.md#output-condition-and-cost) counts the necessary input positions.
+[C2801](../claims/Yin_C_A2801_v1.md#statement) instead attains
+\[
+                   XW=-\frac{D_0}{Q}E(\zeta-1)\operatorname{diag}(\xi_i)
+\]
+on the whole original input with the same power saving on signed additions.
+The common weight removes the earlier counting obstruction.
+[C2802](../claims/Yin_C_A2802_v1.md#the-equal-weights) tests how added positions can change the support counts for such a placement.
+The resulting restrictions concern the specified dimension estimate and do not bound the full spectral mass from above.
+A fixed-size integral realization and a universal bound on torsion-free groups both remain open.
 
 ## Current decision
 

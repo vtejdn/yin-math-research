@@ -2755,6 +2755,18 @@ Mathematical content, source inspections, finite computation limits and review r
 | [Yin_R_A2776](Yin_R_A2776_v1.md) | Independent review of the two selections per block in C2790 | [v1](Yin_R_A2776_v1.md) |
 | [Yin_R_A2777](Yin_R_A2777_v1.md) | Independent review of C2789 v2 and the weight counterexample to v1 | [v1](Yin_R_A2777_v1.md) |
 | [Yin_R_A2778](Yin_R_A2778_v1.md) | Independent review of the exact correction on the base in C2791 | [v1](Yin_R_A2778_v1.md) |
+| [Yin_R_A2779](Yin_R_A2779_v1.md) | Independent review of two nested free quotient tests in C2792 | [v1](Yin_R_A2779_v1.md) |
+| [Yin_R_A2780](Yin_R_A2780_v1.md) | Independent review of clock singular bounds and triangular pivots in C2793 | [v1](Yin_R_A2780_v1.md) |
+| [Yin_R_A2781](Yin_R_A2781_v1.md) | Independent review of the length and vertex count in C2794 | [v1](Yin_R_A2781_v1.md) |
+| [Yin_R_A2782](Yin_R_A2782_v1.md) | Independent review of rational replacements at all scales in C2795 | [v1](Yin_R_A2782_v1.md) |
+| [Yin_R_A2783](Yin_R_A2783_v1.md) | Independent review of the individual examples and their marked limits in C2796 | [v1](Yin_R_A2783_v1.md) |
+| [Yin_R_A2784](Yin_R_A2784_v1.md) | Independent review of primitive Laurent denominators and additive reduction in C2797 | [v1](Yin_R_A2784_v1.md) |
+| [Yin_R_A2785](Yin_R_A2785_v1.md) | Independent review of binomial weights across several output rows in C2798 | [v1](Yin_R_A2785_v1.md) |
+| [Yin_R_A2786](Yin_R_A2786_v1.md) | Independent review of the necessary prime positions and trace comparison in C2799 | [v1](Yin_R_A2786_v1.md) |
+| [Yin_R_A2787](Yin_R_A2787_v1.md) | Independent review of C2800 v1 with an omitted proof in the final example | [v1](Yin_R_A2787_v1.md) |
+| [Yin_R_A2788](Yin_R_A2788_v1.md) | Independent review of equal weights in the short circuits of C2801 | [v1](Yin_R_A2788_v1.md) |
+| [Yin_R_A2789](Yin_R_A2789_v1.md) | Independent review of the full Laurent action and two-factor example in C2800 v2 | [v1](Yin_R_A2789_v1.md) |
+| [Yin_R_A2790](Yin_R_A2790_v1.md) | Independent review of the cyclic profiles and table counts in C2802 | [v1](Yin_R_A2790_v1.md) |
 | [Yin_R_E0001](Yin_R_E0001_v2.md#finding) | Independent review of graph comparisons with geometric kernels and recheck of the infinite vector sum after repair. | [v1](Yin_R_E0001_v1.md), [v2](Yin_R_E0001_v2.md) |
 | [Yin_R_E0002](Yin_R_E0002_v1.md#finding) | Independent review of the integral row construction, mixed coefficient products and rectangle estimates. | [v1](Yin_R_E0002_v1.md) |
 | [Yin_R_E0003](Yin_R_E0003_v1.md#finding) | Independent review of the marked family, signed wreath profile, uniform convergence and its two endpoints. | [v1](Yin_R_E0003_v1.md) |

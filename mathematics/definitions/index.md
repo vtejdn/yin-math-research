@@ -154,6 +154,12 @@ Its [real derivatives in measure](../claims/Yin_C_A2724_v1.md#statement) and [di
 For [approximation on subgroups](../claims/Yin_C_A2785_v1.md#trials-and-conventions), the trial space is closed in measure.
 In [binary lists](../claims/Yin_C_A2789_v2.md#setup-and-initial-positions), the mass of a prefix includes the full target weight of each distinct coset representative it contains.
 The [kernel on the base](../claims/Yin_C_A2791_v1.md#a-single-output-with-a-shared-input) uses both the target and the shared input as unknowns.
+The [length in the successive lists](../claims/Yin_C_A2794_v1.md#passing-to-other-groups) prices a time shift at zero and the conjugated letter at the cost allowed for its data.
+The [full clock count](../claims/Yin_C_A2793_v1.md#clock-and-traces) includes its exact kernel only in the closed interval convention.
+[Primitive Laurent denominators](../claims/Yin_C_A2797_v1.md#coefficients-and-intersections) have content one.
+The [additive space in prime characteristic](../claims/Yin_C_A2797_v1.md#prime-characteristic) uses transfers on actual intersections.
+[Products on a row](../claims/Yin_C_A2800_v2.md#integral-consequence) may use distinct lattices.
+[Projected coefficients](../claims/Yin_C_A2802_v1.md#a-common-cyclic-subgroup) are sums on individual left cosets, separately on each coordinate.
 
 ### Approximate groups and the trace norm
 
