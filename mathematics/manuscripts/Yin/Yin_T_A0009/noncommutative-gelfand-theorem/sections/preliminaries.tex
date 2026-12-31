@@ -302,11 +302,10 @@ For every $\Theta\in\cG$ with $\Theta(e_1 e_1^*)=x$, testing $\Theta^\#(h)\ge\Th
 Taking the supremum over all such $\Theta$ yields $h(x)\ge\cQ_{\cG}(f)(x)$.
 
 Conversely, let $\Theta\in\cG$ and let $u\in\C^2$ be a unit vector.
-Put $x:=\Theta(uu^*)\in K$.
 By \eqref{eq:matrix-pullback} and \eqref{eq:envelope-equivalences}, we have
 \[
  u^*\bigl(\Theta^\#(\cQ_{\cG}(f))-\Theta^\#(f)^*\Theta^\#(f)\bigr)u
- =\cQ_{\cG}(f)(x)-\bigl\|\Theta^\#(f)u\bigr\|_2^2\ge 0.
+ =\cQ_{\cG}(f)\bigl(\Theta(uu^*)\bigr)-\bigl\|\Theta^\#(f)u\bigr\|_2^2\ge 0.
 \]
 Hence $\Theta^\#(\cQ_{\cG}(f))\ge\Theta^\#(f)^*\Theta^\#(f)$ in $M_2(\C)$ \cite[Theorem~VIII.3.8]{Con90}.
 Therefore $\cQ_{\cG}(f)\in\cU_{\cG}(f)$ is the pointwise least element of $\cU_{\cG}(f)$.
@@ -334,14 +333,14 @@ We first collect the standard properties of $S_1(\cA)$ and $S_2(\cA)$, and then 
 \begin{lemma}\label{lem:cstar-state-and-s2}
 Let $\cA$ be a unital $C^*$-algebra.
 Then $S_1(\cA)$ is a compact convex space.
-Moreover, every $\Phi\in S_2(\cA)$ is positive, $U^*\Phi(\cdot)U\in S_2(\cA)$ for every $\Phi\in S_2(\cA)$ and $U\in U(2)$, and the map $\Phi_\varphi(a):=\varphi(a)I_2$ belongs to $S_2(\cA)$ for every $\varphi\in S_1(\cA)$.
+Moreover, every $\Phi\in S_2(\cA)$ is positive, $U^*\Phi(\cdot)U\in S_2(\cA)$ for every $\Phi\in S_2(\cA)$ and $U\in U(2)$, and the map $\varphi(\cdot)I_2\colon\cA\rightarrow M_2(\C)$ belongs to $S_2(\cA)$ for every $\varphi\in S_1(\cA)$.
 \end{lemma}
 
 \begin{proof}
 By \cite[Proposition~VIII.5.15]{Con90} (see also \cite[Corollary~2.12]{AS01}), $S_1(\cA)$ is a non-empty weak$^*$-compact convex subset of $\cA^*$, and hence a compact convex space.
 For any $\Phi\in S_2(\cA)$ and $a\in\cA_+$, applying $\Phi^{(2)}$ to $\operatorname{diag}(a,0)\in M_2(\cA)_+$ gives $\operatorname{diag}(\Phi(a),0)\in M_4(\C)_+$, so $\Phi(a)\in M_2(\C)_+$.
 For any $U\in U(2)$, conjugation $M\mapsto U^*MU$ is a unital $*$-automorphism of $M_2(\C)$ and hence completely positive \cite[Chapter~3, p.~28]{Pau02}, so $U^*\Phi(\cdot)U\in S_2(\cA)$.
-Finally, every state $\varphi\in S_1(\cA)$ is completely positive \cite[Proposition~3.8]{Pau02}; composing $\varphi$ with the unital $*$-homomorphism $\lambda\mapsto\lambda I_2$ from $\C$ into $M_2(\C)$ yields $\Phi_\varphi\in S_2(\cA)$.
+Finally, every state $\varphi\in S_1(\cA)$ is completely positive \cite[Proposition~3.8]{Pau02}; composing $\varphi$ with the unital $*$-homomorphism $\lambda\mapsto\lambda I_2$ from $\C$ into $M_2(\C)$ yields $\varphi(\cdot)I_2\in S_2(\cA)$.
 \end{proof}
 
 \begin{lemma}\label{lem:cstar-probes-basic}
@@ -374,7 +373,7 @@ For any $U\in U(2)$, Lemma~\ref{lem:cstar-state-and-s2} gives $U^*\Phi(\cdot)U\i
  =\Theta_{U^*\Phi(\cdot)U}(\rho)(a),
 \]
 so $(\Theta_\Phi)_U=\Theta_{U^*\Phi(\cdot)U}\in\cG(\cA)$ and $\cG(\cA)$ is unitarily invariant.
-Similarly, for any $\varphi\in S_1(\cA)$, Lemma~\ref{lem:cstar-state-and-s2} gives $\Phi_\varphi\in S_2(\cA)$, and $\Theta_{\Phi_\varphi}(\rho)(a)=\Tr_2(\rho\,\varphi(a)I_2)=\varphi(a)$ for all $\rho\in B^3$ and $a\in\cA$, so $\Theta_\varphi=\Theta_{\Phi_\varphi}\in\cG(\cA)$.
+Similarly, for any $\varphi\in S_1(\cA)$, Lemma~\ref{lem:cstar-state-and-s2} gives $\varphi(\cdot)I_2\in S_2(\cA)$, and $\Theta_{\varphi(\cdot)I_2}(\rho)(a)=\Tr_2(\rho\,\varphi(a)I_2)=\varphi(a)$ for all $\rho\in B^3$ and $a\in\cA$, so $\Theta_\varphi=\Theta_{\varphi(\cdot)I_2}\in\cG(\cA)$.
 \end{proof}
 
 Next, we record Kadison's affine function representation \cite{Kad51} in the complexified form needed here.

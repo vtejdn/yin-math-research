@@ -115,27 +115,26 @@ In particular, $(\Aff(S_1(\cA)),+,\star,\overline{\,\cdot\,},\|\cdot\|_{\cG(\cA)
 \end{proof}
 
 \begin{proposition}\label{prop:single-map-product}
-Let $\cA$ be a unital $C^*$-algebra, let $f,g\in\Aff(S_1(\cA))$, and let $\varphi\in S_1(\cA)$.
-If $\Theta\in\cG(\cA)$ satisfies $\Theta(e_1 e_1^*)=\varphi$ and attains the supremum
+Let $\cA$ be a unital $C^*$-algebra, let $f,g\in\Aff(S_1(\cA))$, let $\varphi\in S_1(\cA)$, and let $\Phi\in S_2(\cA)$.
+If $\Theta_\Phi(e_1 e_1^*)=\varphi$ and $\Theta_\Phi$ attains the supremum
 \[
  \cQ_{\cG(\cA)}(g)(\varphi)
- =\sup_{\substack{\widetilde{\Theta}\in\cG(\cA)\\ \widetilde{\Theta}(e_1 e_1^*)=\varphi}}
- \bigl\|\widetilde{\Theta}^\#(g)e_1\bigr\|_2^2,
+ =\sup_{\substack{\Theta\in\cG(\cA)\\ \Theta(e_1 e_1^*)=\varphi}}
+ \bigl\|\Theta^\#(g)e_1\bigr\|_2^2,
 \]
 then
 \begin{equation}\label{eq:single-map-product}
  (f\star g)(\varphi)
- =e_1^*\Theta^\#(f)\Theta^\#(g)e_1
- =f(\varphi)\,g(\varphi)+\bigl(e_1^*\Theta^\#(f)e_2\bigr)\bigl(e_2^*\Theta^\#(g)e_1\bigr).
+ =e_1^*\Theta_\Phi^\#(f)\Theta_\Phi^\#(g)e_1
+ =f(\varphi)\,g(\varphi)+\bigl(e_1^*\Theta_\Phi^\#(f)e_2\bigr)\bigl(e_2^*\Theta_\Phi^\#(g)e_1\bigr).
 \end{equation}
 \end{proposition}
 
 \begin{proof}
 By Lemma~\ref{lem:kadison-surjectivity}, we may write $f=\Gamma(a)$ and $g=\Gamma(b)$ with $a,b\in\cA$.
-Write $\Theta=\Theta_\Phi$ with $\Phi\in S_2(\cA)$.
 By assumption and Proposition~\ref{prop:cstar-quadratic-envelope}, we have
 \[
- \bigl\|\Theta^\#(g)e_1\bigr\|_2^2
+ \bigl\|\Theta_\Phi^\#(g)e_1\bigr\|_2^2
  =\cQ_{\cG(\cA)}(g)(\varphi)
  =\varphi(b^*b).
 \]
@@ -143,7 +142,7 @@ By assumption and Proposition~\ref{prop:cstar-quadratic-envelope}, we have
 For each $c\in\cA$, set $\Delta(c):=\Phi(c^*c)-\Phi(c)^*\Phi(c)$.
 By \eqref{eq:probe-pullback-is-phi} and Lemma~\ref{lem:bloch-pullback}, we have $\Phi(c^*)=\Theta_\Phi^\#(\Gamma(c^*))=\Theta_\Phi^\#(\Gamma(c))^*=\Phi(c)^*$ for every $c\in\cA$.
 By Lemma~\ref{lem:choi-schwarz}, we have $\Delta(c)\ge 0$ in $M_2(\C)$.
-Since $\Theta(e_1 e_1^*)=\varphi$ and $\Theta^\#(g)=\Phi(b)$ by \eqref{eq:probe-pullback-is-phi}, we have
+Since $\Theta_\Phi(e_1 e_1^*)=\varphi$ and $\Theta_\Phi^\#(g)=\Phi(b)$ by \eqref{eq:probe-pullback-is-phi}, we have
 \[
  e_1^*\Delta(b)e_1
  =\varphi(b^*b)-\bigl\|\Phi(b)e_1\bigr\|_2^2
@@ -168,11 +167,11 @@ Using Theorem~\ref{thm:main}, \eqref{eq:probe-pullback-is-phi}, and the orthonor
  (f\star g)(\varphi)
  &=\varphi(ab)\\
  &=e_1^*\Phi(a)\Phi(b)e_1\\
- &=e_1^*\Theta^\#(f)\Theta^\#(g)e_1\\
- &=\bigl(e_1^*\Theta^\#(f)e_1\bigr)\bigl(e_1^*\Theta^\#(g)e_1\bigr)+\bigl(e_1^*\Theta^\#(f)e_2\bigr)\bigl(e_2^*\Theta^\#(g)e_1\bigr)\\
- &=f(\varphi)\,g(\varphi)+\bigl(e_1^*\Theta^\#(f)e_2\bigr)\bigl(e_2^*\Theta^\#(g)e_1\bigr).
+ &=e_1^*\Theta_\Phi^\#(f)\Theta_\Phi^\#(g)e_1\\
+ &=\bigl(e_1^*\Theta_\Phi^\#(f)e_1\bigr)\bigl(e_1^*\Theta_\Phi^\#(g)e_1\bigr)+\bigl(e_1^*\Theta_\Phi^\#(f)e_2\bigr)\bigl(e_2^*\Theta_\Phi^\#(g)e_1\bigr)\\
+ &=f(\varphi)\,g(\varphi)+\bigl(e_1^*\Theta_\Phi^\#(f)e_2\bigr)\bigl(e_2^*\Theta_\Phi^\#(g)e_1\bigr).
 \end{align*}
-The last equality uses $e_1^*\Theta^\#(f)e_1=f(\varphi)$ and $e_1^*\Theta^\#(g)e_1=g(\varphi)$.
+The last equality uses $e_1^*\Theta_\Phi^\#(f)e_1=f(\varphi)$ and $e_1^*\Theta_\Phi^\#(g)e_1=g(\varphi)$.
 This proves \eqref{eq:single-map-product}.
 \end{proof}
 
